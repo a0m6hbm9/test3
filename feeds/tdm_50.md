@@ -1,44 +1,20 @@
-### 《新安全》雜誌澳門專刊出版發行
+### 【本澳氣溫料將顯著下降】 周日最低溫7℃或以下
 
-*2026-12-25 15:13｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-25 19:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa70982d3951d9cd58f01f37fdec97702.jpg&q=75"></div>
+氣象局發出降溫提示及黃色低溫提示，預料本澳24小時內氣溫將顯著下降，未來幾日天氣持續寒冷，部分地區氣溫可降至嚴寒水平，提醒市民及時添衣，注意保暖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F322ec9e3f6efb9f173e4822079b8cee9.jpg&q=30"></div>
+氣象局氣象技術員馮健韶：“預測12月26日的天氣會是天氣寒冷及乾燥，多雲，後轉天晴，氣溫約為攝氏9至15度，相對濕度介乎百分之35至70之間。而12月27日的天氣會是天氣嚴寒及極為乾燥，天晴，氣溫約為攝氏7至14度，相對濕度介乎百分之30至65之間。展望下週中期，冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1b9875d5aae3692fce29afe1f4bfec8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F58154d3c1fdf6a80722f8065d4d8d3fc.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fad763842218a5c8dac4be54a47a88346.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28472bb9f331ae8e1bf54b55bedc88c2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F02fc4648cc3053c9bf5c97b58c21a1ec.jpg&q=75"></div>
-
-(澳門電台消息) 澳門特區政府、澳門中聯辦、人民日報《新安全》雜誌社共同推出的《新安全》澳門專刊出版發行。專刊以“深入踐行總體國家安全觀 護航‘一國兩制’事業行穩致遠”為主題，共 12篇文章，系統梳理澳門回歸祖國 27年來國家安全工作實踐成果和經驗做法。
-
-行政長官岑浩輝並在專刊中發表題為“築牢安全根基 激盪復興偉力——以高水平安全護航澳門‘一國兩制’實踐行穩致遠”的文章。文中提及維護國家主權、安全、發展利益，是“一國兩制”方針的最高原則，是澳門特區經濟社會發展的堅實基石，關乎澳門特區的根本利益和澳門同胞的切身利益。站在回歸 27周年的新起點上，總結過往、聚焦當下、謀劃未來，特區更需胸懷“國之大者”，以更宏大的視野、更堅定的意志、更創新的思維，將維護國家安全貫穿特區治理各領域全過程。 (梁舒婷 雷翠雲)
-
-
----
-### 氣象局料48小時內氣溫顯著下降
-
-*2026-12-25 13:31｜澳廣視 TDM（澳門廣播電視）*
-
-氣象局發出降溫提示，預料本澳48小時內氣溫將大幅顯著下降，晚間最低氣溫將下降至約攝氏13度，未來幾日天氣寒冷，最低氣溫約為攝氏8度，提醒市民及時添衣注意保暖。
-
-氣象局氣象技術員孫德浩：“截至中午12時，本澳各區錄得最低氣溫約為攝氏14至15度，各區錄得最高氣溫約為攝氏19至21度。另外截至中午12時，本澳各區錄得約0.2至0.4毫米雨量記錄。晚間氣溫將下降至最低約攝氏13度，晚上8時至凌晨零時，內港一帶會因天文潮出現輕微水浸。展望周末至下周初，本澳天氣寒冷及天晴乾燥。下周中期冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。”
-
-勞工事務局提醒所有工友要注意保暖，以防因嚴寒引致低溫症。僱主應盡量減少僱員身處戶外時間，以及為僱員提供適當的保暖措施。對於室內的工作環境，亦不可長期緊閉門窗或以明火取暖，避免一氧化碳或有害氣體的積聚。
+勞工事務局提醒所有工友要注意保暖，以防因嚴寒引致低溫症；僱主應盡量減少僱員身處戶外時間，以及為僱員提供適當的保暖措施。對於室內的工作環境，亦不可長期緊閉門窗或以明火取暖，避免一氧化碳或有害氣體的積聚。
 
 
 ---
 ### 不少旅客經港珠澳來澳 兩巴設特班車疏導
 
-*2026-12-25 15:30｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-25 19:03｜澳廣視 TDM（澳門廣播電視）*
 
-今日是聖誕節，不少旅客經港珠澳大橋口岸來澳。截至上午11時，逾17.7萬人次經本澳各口岸出入境，其中入境旅客逾3.2萬人次。兩巴於今日起至周日增開時節性路線，疏導往返港珠澳大橋口岸、新馬路及金光大道的客流。
+今日是聖誕節，不少旅客經港珠澳大橋口岸來澳。截至下午5時，逾42萬4千人次經本澳各口岸出入境，其中入境旅客逾11萬人次。兩巴於今日起至周日增開時節性路線，疏導往返港珠澳大橋口岸、新馬路及金光大道的客流。
 
 聖誕節，不少旅客經港珠澳大橋口岸入境，巴士站排起長龍。兩巴於12月25至27日增開時節性路線21AT及101XS特班車，疏導往返港珠澳大橋口岸、新馬路及金光大道的客流。
 
@@ -56,7 +32,47 @@
 
 澳門居民：“打算過去（香港）玩一天。（打算去哪裡？）去尖沙咀看燈飾。（今年燈飾較漂亮？）澳門的燈飾昨日（24日）已經看過了。（是否擔心離境人多？）應該都不怕，因為那邊本地人都習慣出外旅遊。”
 
-亦有居民表示，擔心假期通關人流較多，提早出門前往香港。
+亦有居民表示擔心假期通關人流較多，提早出門前往香港。
+
+
+---
+### 氣象局下調氣溫預測 週日料低至7℃
+
+*2026-12-25 17:49｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/72c87e377a11d1aa507d1b497e8a78c7.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed46be155e7a31c217a50fefea8b4d52.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 氣象局進一步下調氣溫預測，預料週日(27日)最低溫將跌至 7℃。
+
+氣象局已發出黃色低溫提示，受強烈冬季季風影響，本澳風力達 6級及有陣風，預料明日至下週一(26至 28日)天氣寒冷及極為乾燥，部分地區氣溫可降至嚴寒水平，週日(27日)最低溫約為 7℃或以下，體感溫度會較實際溫度更低，日夜溫差較大。當局呼籲市民留意天氣變化，注意保暖。
+
+氣象局展望下週中期冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。(陳依琳 梁舒婷)
+
+
+---
+### 《新安全》雜誌澳門專刊出版發行
+
+*2026-12-25 15:13｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a70982d3951d9cd58f01f37fdec97702.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/322ec9e3f6efb9f173e4822079b8cee9.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1b9875d5aae3692fce29afe1f4bfec8.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/58154d3c1fdf6a80722f8065d4d8d3fc.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ad763842218a5c8dac4be54a47a88346.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28472bb9f331ae8e1bf54b55bedc88c2.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/02fc4648cc3053c9bf5c97b58c21a1ec.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 澳門特區政府、澳門中聯辦、人民日報《新安全》雜誌社共同推出的《新安全》澳門專刊出版發行。專刊以“深入踐行總體國家安全觀 護航‘一國兩制’事業行穩致遠”為主題，共 12篇文章，系統梳理澳門回歸祖國 27年來國家安全工作實踐成果和經驗做法。
+
+行政長官岑浩輝並在專刊中發表題為“築牢安全根基 激盪復興偉力——以高水平安全護航澳門‘一國兩制’實踐行穩致遠”的文章。文中提及維護國家主權、安全、發展利益，是“一國兩制”方針的最高原則，是澳門特區經濟社會發展的堅實基石，關乎澳門特區的根本利益和澳門同胞的切身利益。站在回歸 27周年的新起點上，總結過往、聚焦當下、謀劃未來，特區更需胸懷“國之大者”，以更宏大的視野、更堅定的意志、更創新的思維，將維護國家安全貫穿特區治理各領域全過程。 (梁舒婷 雷翠雲)
 
 
 ---
@@ -64,17 +80,17 @@
 
 *2026-12-25 12:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F057c6ea7c2d3d9586f8b7969d552bf45.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/057c6ea7c2d3d9586f8b7969d552bf45.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdf5ba2021ff4ba676aea392c79f976e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cdf5ba2021ff4ba676aea392c79f976e.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7d9a5bf8a636dd720984f116d09da8f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7d9a5bf8a636dd720984f116d09da8f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd5ff044eb5f1ccb04dbc0520b10b394b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d5ff044eb5f1ccb04dbc0520b10b394b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2d740cf74c16941c4eebf37f43827e12.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2d740cf74c16941c4eebf37f43827e12.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F299fb59a997996a4a9042cb9dfe2b129.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/299fb59a997996a4a9042cb9dfe2b129.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 不少旅客趁聖誕節來澳旅遊，感受聖誕氣氛，其中在港珠澳大橋口岸人流絡繹不絕，而今日(25日)起一連 3天增開時節性巴士路線 21AT及 101XS特班車，疏導返往港珠澳大橋口岸、中區及金光大道客流。在大橋口岸巴士站大排長龍，受訪旅客認為，巴士等候時間較短，秩序良好。休企免費穿梭巴士亦見排隊人龍。
 
@@ -88,17 +104,17 @@
 
 *2026-12-25 12:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4be9d59ef14de9ba8763df1ed7879b03.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4be9d59ef14de9ba8763df1ed7879b03.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F672f35764291eedc6780d11b1095c655.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/672f35764291eedc6780d11b1095c655.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc15885150498ded1e8ebc0a92529b7ca.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c15885150498ded1e8ebc0a92529b7ca.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc8078f6681ce78677bcff2cbe96b7e54.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c8078f6681ce78677bcff2cbe96b7e54.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F504e0dc72ef17e30f661460abaa336b0.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/504e0dc72ef17e30f661460abaa336b0.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7f7ac8351f614e1a28a65fad88a77f93.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7f7ac8351f614e1a28a65fad88a77f93.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 光影節舉行至明年(2027年) 1月 10日。不少市民及旅客到各區光影節燈光裝置拍攝“打卡”留念。
 
@@ -110,81 +126,45 @@
 
 
 ---
-### 光影節多區成打卡熱點 商戶指帶旺生意
-
-*2026-12-25 10:03｜澳廣視 TDM（澳門廣播電視）*
-
-聖誕期間，本澳多處都有燈飾佈置，同時澳門國際光影節亦正在舉行，吸引市民旅客觀賞打卡。而在新口岸區，有商戶表示光影節帶動人流和生意額有所上升。
-
-一盞盞色彩繽紛的燈光，匯集成“光影花海”，成為市民旅客不可以錯過的打卡點。
-
-2026澳門國際光影節在本澳各區設置超過30組燈光、互動和燈飾裝置，其中在南灣湖這邊，以“浪漫節日”為主題，吸引不少市民來觀賞。
-
-市民植先生：“（你與裝置互動一下？）我沒有了，不過太太便有。好像有人走過，剛剛拍照的時候，覺得有一下突然之間很光的，之後就暗了一點，應該可以拍到好看的照片。剛才打算近距離拍，希望拍到一些好看的照片交到差。”
-
-市民蔣小朋友：“我覺得全亮燈很漂亮。（最喜歡哪種顏色的燈？）我最喜歡綠色。（這個花海你給多少分？）100分。”
-
-市民黎小姐：“因為我們沒有外遊，我覺得在澳門都有一些氣氛，大人小朋友都可以玩一下，還有些AI的元素，都覺得不錯，有紀念品可以拿回家紀念。”
-
-在新口岸區這邊，也設有多個的互動裝置，好像我現在身處的，就是自助拍照機，市民和旅客可以留住這刻，好好紀念。
-
-香港旅客梁先生：“第二年來看了，不錯的。（最喜歡哪一個？）這個佈置。（為什麼？）漂亮，可以打卡。今年和去年都有點不同，我與女朋友也喜歡。”
-
-沈陽旅客王先生：“這塊燈特別漂亮，節日氛圍很濃重，太好了，這個聖誕節我們過得很開心，一家人。”
-
-有在附近的商戶表示，光影活動有助帶動新口岸區客流。
-
-食肆負責人曹女士：“一般都是我們主動喊人過來吃的，我們一般人只要有人吃，他都會圍過來看。”
-
-食肆負責人譚先生：“因為光影節沒舉辦之前，客流量相對之下沒有現在上升。（生意額上升了多少？）生意額的話有約百分之十。”
-
-他又表示，露天茶座的設置有助吸客，期望政府未來在該區舉辦更多活動，盤活社區經濟。
-
-
----
-### 交通違例個案升 交諮委冀完善舉報機制
-
-*2026-12-25 10:01｜澳廣視 TDM（澳門廣播電視）*
-
-治安警數據顯示，今年首11月車輛衝紅燈以及人行橫道不讓先檢控個案均較去年上升。有議員期望加強宣教工作，提升駕駛者安全意識；有交通諮詢委員會委員建議參考鄰近地區做法，結合應用程式，完善交通違例舉報機制。
-
-根據治安警察局交通資料數據顯示，今年1至11月共有65.7萬宗交通違例檢控，當中車輛衝紅燈按年升八成八，有9,360宗；人行橫道不讓先有1,180宗，按年增加逾一倍。有議員認為數據反映現時本澳仍需要進一步提升駕駛者安全意識，期望當局持續加強教育和宣講等工作。
-
-立法議員（直選）李良汪：“要提升整體的交通意識，罰則可能，加強執法是一個方向，但是更加重要的是，要使我們市民有一個整體安全駕駛，無論你是駕駛者也好，你是行人也好，都有一個安全出行，整體的意識都要提升，我想這個才是令到整體交通可以長久有一個安全的道路交通環境，這個才是更加重要的。”
-
-有交通諮詢委員會委員建議，參考鄰近地區做法，結合手機應用程式，完善交通違例舉報機制。
-
-交通諮詢委員會委員陳昭怡：“更加想學習和參考的是，它將界線分得比較清晰，即是可能違泊等這些輕微的行為就不在這個檢舉程式裡，但是一些可能是衝紅燈、逆駛或者甚至馬路追車、互相競賽等，這些可能是透過一些片段等可以檢舉成功，我覺得政府都可以去做一個參考。”
-
-她又認為，可以適當利用人工智能，透過科技手段處理檢舉個案，輔助警方執法。
-
-
----
-### 今晚起降溫 週末至下週初天氣寒冷乾燥
-
-*2026-12-25 08:02｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf61a9f466105472e35be9b7dc275d50.jpg&q=75"></div>
-
-(澳門電台消息) 氣象局表示，今日 (25日)聖誕節有幾陣微雨，晚間氣溫下降，最低溫約 13℃，明日天色好轉，天氣寒冷。
-
-氣象局預料，明日至下週一天氣寒冷及極為乾燥，後日 (27日)最低溫降至 8℃，體感溫度會較實際溫度更低，呼籲市民留意天氣變化，注意保暖。展望下週中期雲量增多和有幾陣微雨，氣溫回升。(曾雪菲 鄭家賜)
-
-音頻：氣象局氣象技術員潘知行講述天氣
-
-
----
 ### 《澳門講場特派員》2026年12月21日
 
 *2026-12-21 15:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F905ea92db9729a0e6ed80c9502daecf9.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/905ea92db9729a0e6ed80c9502daecf9.png?w=800&ssl=1&quality=75"></div>
 
 東北大馬路空中走廊淪為狗公廁？！
 
 (澳門電台消息) 有《澳門講場》聽眾反映開通無耐嘅東北大馬路空中走廊，環境唔錯，但疑似有狗主帶狗狗在空中走廊隨處便溺!? 特派員在現場有發現......
 
 請點擊連結收看： https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all
+
+
+---
+### 外交部促美國停止對古巴武力威脅
+
+*2026-12-25 18:40｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f2ee3b27d66d694802ae291f565162ed.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 美國總統特朗普稱，將在未來幾週內決定是否對古巴採取軍事行動。在北京，外交部發言人郭嘉昆表示，美方應正視國際社會的呼聲，立即停止對古巴的武力威脅和任何形式的封鎖制裁。中方將繼續堅定支持古巴維護國家主權，反對外來干涉。
+
+郭嘉昆稱，在國際關係中使用武力或以武力相威脅，嚴重違反聯合國憲章，嚴重危及世界和地區和平與安全，中方堅決反對。有關事態已經引起國際社會普遍關注和擔憂，不少國家均明確表示反對針對古巴的武力威脅。美國國內也有觀點認為，對古巴濫用武力將對美國自身帶來難以預料的後果。 (李惠珊 林智文)
+
+
+---
+### 樂韻悠揚音樂會聖誕夜大三巴上演
+
+*2026-12-25 18:38｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/962db10cb2f302bbdeb6e326fe08e480.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1da81c9144d40e4bd4a5d5bd7912f12b.jpg?w=800&ssl=1&quality=65"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/49996dc5274d610e3eab37c1f412ca30.jpg?w=800&ssl=1&quality=65"></div>
+
+(澳門電台消息) “樂韻悠揚大三巴”音樂會在聖誕夜(25日)上演。由澳門樂團與本澳 2所學校組成合唱團隊，演出多首佳節樂曲。
+
+一連 2場音樂會分別在傍晚 5時半及 6時半舉行，吸引不少人觀賞。珠海旅客黎小姐稱，在社交平台得悉活動，特意提早半小時到場“霸位”；上海旅客鄭先生認為，音樂會在世遺建築下上演，配合演奏多首聖誕佳節曲目，很有氛圍；在澳升學的內地學生唐同學稱，首次觀賞露天音樂會，印象深刻，會多留意相關活動。 (何霆軒 梁舒婷)
 
 
 ---
@@ -202,11 +182,21 @@
 
 
 ---
+### 韓國海關系統遭網攻 86萬旅客資料或外洩
+
+*2026-12-25 17:38｜澳廣視 TDM（澳門廣播電視）*
+
+韓聯社報導，韓國海關證實，旅客攜帶物品海關申報網站遭黑客攻擊，估計約八十六萬名用戶的個人資料可能外洩。
+
+韓國海關發聲明，指周二發現網上申報系統出現異常訪問，懷疑黑客利用人工智能技術發動攻擊。當局已即時採取應對措施，正調查事故原因及實際受影響規模，估計約八十六萬名旅客的個人資訊可能外洩，涉及姓名、出生日期、護照號碼首三位數字等。當局已向所有懷疑受影響人士發出資料外洩通知，又指對此深表歉意，承諾會防止類似事件再次發生。
+
+
+---
 ### 至下午5時11萬人次旅客入境
 
 *2026-12-25 17:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faaba1ec6b2b925842422c25fc157e630.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aaba1ec6b2b925842422c25fc157e630.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 今日(25日)聖誕節，治安警公布，截至下午 5時，各口岸共錄得逾 42.4萬人次出入境，旅客佔 17.1萬多人次，當中入境旅客 11萬人次，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸來澳，出境旅客則有 6.1萬人次。 (梁舒婷 雷翠雲)
 
@@ -216,19 +206,19 @@
 
 *2026-12-25 17:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb0246da2b15c4a3758615559b921f2af.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b0246da2b15c4a3758615559b921f2af.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdced3d2767a7045d433eba8285daa21c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dced3d2767a7045d433eba8285daa21c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8ccfb1364332d0151b3a111910c0ba7e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8ccfb1364332d0151b3a111910c0ba7e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe406a9d2c6dfb7a4d5927ea914578572.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e406a9d2c6dfb7a4d5927ea914578572.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F128948b38810b46f58d139eda0303e26.jpg&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/128948b38810b46f58d139eda0303e26.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F699d7eed2bfaf8b121568271399d184c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/699d7eed2bfaf8b121568271399d184c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8075b650af04bbba24e349753aa61854.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8075b650af04bbba24e349753aa61854.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 荔枝碗冬日飄雪美食巡禮一連 3天(25日至 27日)舉行，活動結合百年船廠背景與冬日飄雪元素，有 10多個本地餐飲及文創單位參與，吸引不少市民及遊客參與。
 
@@ -244,15 +234,15 @@
 
 *2026-12-25 17:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b7e0ec2c7bf77ad5d1b6e7d37e4652c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4b7e0ec2c7bf77ad5d1b6e7d37e4652c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ec8021e77d0e8f64f7776face4e5f29.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ec8021e77d0e8f64f7776face4e5f29.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54a0f2ea893999e85f4df02e0c88ec1b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54a0f2ea893999e85f4df02e0c88ec1b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe950c62d1fa8938f81cc646bcbb17bf7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e950c62d1fa8938f81cc646bcbb17bf7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde2c99650ad68c2fa757dfc69b403b7c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/de2c99650ad68c2fa757dfc69b403b7c.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 雀仔園街市完成“微更新、輕改造”，街市內設置用餐區，並引入 3個輕食類攤位，現場亦增設節日佈置和昔日澳門市販舊照，增加歷史文化元素。
 
@@ -268,21 +258,21 @@
 
 *2026-12-25 17:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F264246559257bd9d001916e2757c2a0a.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/264246559257bd9d001916e2757c2a0a.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc2ab68248d510735109732144c9b8085.jpg&q=45"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c2ab68248d510735109732144c9b8085.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1eeba9f0b38c40f615f02a9a919dcad9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1eeba9f0b38c40f615f02a9a919dcad9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e8a3e9bd7ef705b5c529f3ff4c7744b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e8a3e9bd7ef705b5c529f3ff4c7744b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6655c6e407851e4b25ec561beb73b279.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6655c6e407851e4b25ec561beb73b279.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5beaee41d53b682ad55912b9aaa04ae7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5beaee41d53b682ad55912b9aaa04ae7.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 街總片區發展中心在 4個片區舉辦導賞活動及手作坊，期望讓參加者走進歷史街區，體驗舊城區獨特魅力。其中，在媽閣塘片區的導賞活動，由導賞員帶領參觀媽閣廟和海事工房等，以及講解相關歷史，同場設有手作坊教導製作手工香牌，吸引市民一家大細參與。
 
-市民伍女士趁假期帶子女前來參與活動，認為導賞講解清晰，有助深入了解媽閣廟歷史文化，透過手作坊可增進親子相處時間；家長陳女士稱，透過活動可體驗調香和搓香等，形容有趣和特別，亦可讓小朋友接觸傳統工藝製作，了解本澳傳統文化。市民鄭女士稱，在片區舉辦的市集遊覽期間得悉今次導賞活動，認為整體導賞體驗不錯，對本澳歷史文化有更深入了解。
+市民伍女士趁假期帶子女前來參與活動，認為導賞講解清晰，有助深入了解媽閣廟歷史文化，透過手作坊可增進親子相處時間；家長陳女士稱，透過活動可體驗調香和搓香等，形容有趣和特別，亦可讓小朋友接觸傳統工藝製作，了解本澳傳統文化。市民鄭小姐稱，在片區舉辦的市集遊覽期間得悉今次導賞活動，認為整體導賞體驗不錯，對本澳歷史文化有更深入了解。
 
 活動舉辦至下週日(27日)，其餘 3條導賞路線分別設在荔枝碗船廠片區、益隆炮竹廠片區、草堆街片區，設手作坊教導製作裝飾聖誕薑餅、印製年曆等。 (李美琪 雷翠雲)
 
@@ -292,23 +282,11 @@
 
 *2026-12-25 16:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12ff9cbacdbb85fd031e9c0618e13855.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12ff9cbacdbb85fd031e9c0618e13855.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 韓國海關旅客攜帶物品網上申報系統懷疑遭到網絡攻擊，或導致 86萬名旅客的個人資料外洩，涉及姓名、出生日期、護照號碼首 3位數字，以及部分海關申報記錄等。
 
 韓國關稅廳表示，週二 (22日)發現系統出現異常，懷疑有黑客利用人工智能技術發動攻擊。當局已即時採取緊急封鎖等安全措施，目前正調查相關原因和實際影響範圍。 (李惠珊 林智文)
-
-
----
-### 《新安全》澳門專刊出版發行
-
-*2026-12-25 16:27｜澳廣視 TDM（澳門廣播電視）*
-
-澳門回歸祖國27周年之際，由澳門特區政府、中央政府駐澳門特區聯絡辦公室、人民日報《新安全》雜誌社共同推出的《新安全》澳門專刊出版發行。行政長官岑浩輝在《新安全》發表文章表示，站在回歸27周年的新起點上，需以更宏大的視野，將維護國家安全貫穿特區治理各領域全過程。
-
-《新安全》澳門專刊以“深入踐行總體國家安全觀，護航‘一國兩制’事業行穩致遠”為主題，系統梳理澳門回歸祖國27年來各領域、各單位國家安全工作實踐成果和經驗做法。專刊共12篇文章，既有對總體國家安全觀核心要義、精神實質、實踐要求的學習認識體會，又有貼合澳門法制建設、社會治理、經濟發展、文化教育等領域的鮮活案例。
-
-行政長官岑浩輝在《新安全》撰文。岑浩輝表示，今年澳門迎來回歸祖國27周年的重要歷史節點，在中央的堅強領導和大力支持下，澳門特區始終堅守“一國”之本，善用“兩制”之利，經濟實現跨越發展，社會保持長期繁榮穩定，譜寫了具有澳門特色的“一國兩制”成功實踐華彩篇章。岑浩輝表示，回望來時路，深刻認識到維護國家主權、安全、發展利益是“一國兩制”方針的最高原則，是澳門特區經濟社會發展的堅實基石，關乎澳門特區的根本利益和澳門同胞的切身利益。長期以來，澳門特區堅定不移履行維護國家安全的憲制責任，堅持貫徹行政主導體制，以總體國家安全觀為指引，不斷推動維護國家安全工作邁上新台階。站在回歸27周年的新起點上，總結過往、聚焦當下、謀劃未來，更需胸懷“國之大者”，以更宏大的視野、更堅定的意志、更創新的思維，將維護國家安全貫穿特區治理各領域全過程。
 
 
 ---
@@ -676,6 +654,38 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 
 ---
+### 光影節多區成打卡熱點 商戶指帶旺生意
+
+*2026-12-25 10:03｜澳廣視 TDM（澳門廣播電視）*
+
+聖誕期間，本澳多處都有燈飾佈置，同時澳門國際光影節亦正在舉行，吸引市民旅客觀賞打卡。而在新口岸區，有商戶表示光影節帶動人流和生意額有所上升。
+
+一盞盞色彩繽紛的燈光，匯集成“光影花海”，成為市民旅客不可以錯過的打卡點。
+
+2026澳門國際光影節在本澳各區設置超過30組燈光、互動和燈飾裝置，其中在南灣湖這邊，以“浪漫節日”為主題，吸引不少市民來觀賞。
+
+市民植先生：“（你與裝置互動一下？）我沒有了，不過太太便有。好像有人走過，剛剛拍照的時候，覺得有一下突然之間很光的，之後就暗了一點，應該可以拍到好看的照片。剛才打算近距離拍，希望拍到一些好看的照片交到差。”
+
+市民蔣小朋友：“我覺得全亮燈很漂亮。（最喜歡哪種顏色的燈？）我最喜歡綠色。（這個花海你給多少分？）100分。”
+
+市民黎小姐：“因為我們沒有外遊，我覺得在澳門都有一些氣氛，大人小朋友都可以玩一下，還有些AI的元素，都覺得不錯，有紀念品可以拿回家紀念。”
+
+在新口岸區這邊，也設有多個的互動裝置，好像我現在身處的，就是自助拍照機，市民和旅客可以留住這刻，好好紀念。
+
+香港旅客梁先生：“第二年來看了，不錯的。（最喜歡哪一個？）這個佈置。（為什麼？）漂亮，可以打卡。今年和去年都有點不同，我與女朋友也喜歡。”
+
+沈陽旅客王先生：“這塊燈特別漂亮，節日氛圍很濃重，太好了，這個聖誕節我們過得很開心，一家人。”
+
+有在附近的商戶表示，光影活動有助帶動新口岸區客流。
+
+食肆負責人曹女士：“一般都是我們主動喊人過來吃的，我們一般人只要有人吃，他都會圍過來看。”
+
+食肆負責人譚先生：“因為光影節沒舉辦之前，客流量相對之下沒有現在上升。（生意額上升了多少？）生意額的話有約百分之十。”
+
+他又表示，露天茶座的設置有助吸客，期望政府未來在該區舉辦更多活動，盤活社區經濟。
+
+
+---
 ### 氹仔行人天橋鄰近斑馬線 意見關注無障礙設施
 
 *2026-12-25 10:02｜澳廣視 TDM（澳門廣播電視）*
@@ -704,6 +714,24 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 
 ---
+### 交通違例個案升 交諮委冀完善舉報機制
+
+*2026-12-25 10:01｜澳廣視 TDM（澳門廣播電視）*
+
+治安警數據顯示，今年首11月車輛衝紅燈以及人行橫道不讓先檢控個案均較去年上升。有議員期望加強宣教工作，提升駕駛者安全意識；有交通諮詢委員會委員建議參考鄰近地區做法，結合應用程式，完善交通違例舉報機制。
+
+根據治安警察局交通資料數據顯示，今年1至11月共有65.7萬宗交通違例檢控，當中車輛衝紅燈按年升八成八，有9,360宗；人行橫道不讓先有1,180宗，按年增加逾一倍。有議員認為數據反映現時本澳仍需要進一步提升駕駛者安全意識，期望當局持續加強教育和宣講等工作。
+
+立法議員（直選）李良汪：“要提升整體的交通意識，罰則可能，加強執法是一個方向，但是更加重要的是，要使我們市民有一個整體安全駕駛，無論你是駕駛者也好，你是行人也好，都有一個安全出行，整體的意識都要提升，我想這個才是令到整體交通可以長久有一個安全的道路交通環境，這個才是更加重要的。”
+
+有交通諮詢委員會委員建議，參考鄰近地區做法，結合手機應用程式，完善交通違例舉報機制。
+
+交通諮詢委員會委員陳昭怡：“更加想學習和參考的是，它將界線分得比較清晰，即是可能違泊等這些輕微的行為就不在這個檢舉程式裡，但是一些可能是衝紅燈、逆駛或者甚至馬路追車、互相競賽等，這些可能是透過一些片段等可以檢舉成功，我覺得政府都可以去做一個參考。”
+
+她又認為，可以適當利用人工智能，透過科技手段處理檢舉個案，輔助警方執法。
+
+
+---
 ### 坦洲果園向“賣體驗”轉變帶動增收
 
 *2026-12-25 10:00｜澳廣視 TDM（澳門廣播電視）*
@@ -726,7 +754,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 09:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ac3b35ac6b36e631120c713ef979468.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6ac3b35ac6b36e631120c713ef979468.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 土耳其表示，將會放棄俄製S-400防空系統，尋求向美國採購F-35戰機。
 
@@ -740,9 +768,23 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 08:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0add28bf44c5a16d8761cc5bfd0845a8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0add28bf44c5a16d8761cc5bfd0845a8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本神奈川縣東部早上發生 4.3級地震，至今沒有傷亡或損毀報告，東京震感明顯。 地震發生於當地早上約 8時，日本氣象廳稱，震源深度約 100公里。(鄭家賜 曾雪菲)
+
+
+---
+### 今晚起降溫 週末至下週初天氣寒冷乾燥
+
+*2026-12-25 08:02｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf61a9f466105472e35be9b7dc275d50.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 氣象局表示，今日 (25日)聖誕節有幾陣微雨，晚間氣溫下降，最低溫約 13℃，明日天色好轉，天氣寒冷。
+
+氣象局預料，明日至下週一天氣寒冷及極為乾燥，後日 (27日)最低溫降至 8℃，體感溫度會較實際溫度更低，呼籲市民留意天氣變化，注意保暖。展望下週中期雲量增多和有幾陣微雨，氣溫回升。(曾雪菲 鄭家賜)
+
+音頻：氣象局氣象技術員潘知行講述天氣
 
 
 ---
@@ -752,7 +794,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ef4de81d5536d5ba8031d1e09e48e13.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e520f443ac6d7286a3e2b1d68de4961.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e520f443ac6d7286a3e2b1d68de4961.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 剛果民主共和國首都金沙薩因暴雨引發洪災，已造成 115人死亡，另有 12人失蹤。
 
@@ -793,41 +835,3 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 特朗普在接受美國全國廣播公司 (NBC)電話採訪時，被問及美國軍事介入古巴的可能性，他稱目前還不清楚，但指出古巴問題在日程安排上還有些早。
 
 美國傳媒早前報道，華府正加緊策劃對古巴實施軍事打擊或秘密襲擊。美軍南方司令部曾指，美軍在加勒比海地區舉行了一系列海上與兩棲演習，地點包括位於古巴關塔那摩的美國海軍基地附近。(鄭家賜 曾雪菲)
-
-
----
-### 俄擴大禁入境名單回應歐日制裁
-
-*2026-12-25 06:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe9e486e5e3269212fa81c095dd6f0499.jpg&q=75"></div>
-
-(澳門電台消息) 俄羅斯外交部發言人扎哈羅娃表示，為回應歐盟對俄制裁，俄方已擴大禁止入境俄羅斯的人員名單，將歐洲機構、歐盟成員國及部分支持歐盟“反俄非法政策”的歐洲國家代表列入名單。
-
-歐盟早前通過新一輪對俄制裁措施。扎哈羅娃在記者會上表示，相關決定表明，歐盟不準備尋求以和平方式解決俄烏衝突，俄方將繼續以政治和經濟手段回應歐盟的不友好行為。
-
-另一方面，俄羅斯外交部網站公布，將無限期禁止 15名日本企業日籍高管和1名日企英國籍高管進入俄羅斯聯邦境內，涉及在日本無人機公司，以及衛星定位、人工智能、通信網絡等企業任職人士。俄方表示，舉措是回應日本官方以俄在烏克蘭實施特別軍事行動為由，持續對俄實施制裁。(曾雪菲 鄭家賜)
-
-
----
-### 秘魯山泥傾瀉增至54人死
-
-*2026-12-24 23:58｜澳廣視 TDM（澳門廣播電視）*
-
-秘魯東南部山泥傾瀉增至最少五十四人死亡，六十人失蹤，當局繼續搜救。
-
-從航拍畫面可見，大量山泥及石塊掩埋道路，有巴士翻側，多輛汽車被困泥濘中。秘魯東南部普諾地區周一晚發生山泥傾瀉，波及兩輛跨省巴士及五輛私家車，死者包括六名未成年人，另有五十五人受傷。軍方出動直升機運送傷者。有失蹤者家屬批評當局搜救力度不足，呼籲政府增派人手。受厄爾尼諾現象影響，秘魯多地出現暴雨及洪災，當局已宣布全國進入緊急狀態。
-
-
----
-### 荷蘭法院下令停售Meta智能眼鏡
-
-*2026-12-24 23:58｜澳廣視 TDM（澳門廣播電視）*
-
-荷蘭地方法院以侵犯隱私風險為由，禁止美國科技公司Meta在當地銷售智能眼鏡，Meta表明將會上訴。
-
-荷蘭阿姆斯特丹地方法院當地周四作出裁決，下令美國科技公司Meta立即停止在荷蘭銷售配備鏡頭的智能眼鏡，理由是相關產品容易助長偷拍行為，對個人隱私構成威脅。法院同時禁止Meta在沒有合法依據下，將荷蘭居民的錄影資料用作訓練人工智能模型。
-
-發起訴訟的荷蘭消費者聯盟對裁決表示歡迎，並批評Meta的智能眼鏡外型過於低調，錄影指示燈也不夠明顯，令旁觀者在毫不知情下更容易被偷拍。
-
-Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認為，雖然這項禁令目前只限於荷蘭，但已成為全球針對智能眼鏡最嚴厲的限制之一，預計將促使歐洲各國進一步收緊相關的隱私執法。

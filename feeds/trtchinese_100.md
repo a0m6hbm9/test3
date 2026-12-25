@@ -964,7 +964,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 美国财政部长斯科特·贝森特与美国贸易代表杰米森·格里尔在联合声明中表示，该协议“避免了对经济造成不必要的冲击”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F24%2F6adccf3dfd82d84a4e270440%2Foriginal%2Fa237e2ba-4c88-464b-8999-6268b49f0967-1792855869016.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/24/6adccf3dfd82d84a4e270440/original/a237e2ba-4c88-464b-8999-6268b49f0967-1792855869016.jpg?w=800&ssl=1&quality=75"></div>
 
 美国财政部长斯科特·贝森特表示，美国和中国已同意将贸易休战延长六个月，至2027年7月10日。
 

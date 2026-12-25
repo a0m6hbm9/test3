@@ -962,7 +962,7 @@ The aluminum then reacts with oxygen and moisture in the air, producing fibrous 
 
 The clip has since been reposted across social media platforms, often without its original narration (examples here and here ).
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_image1-e1786942898254.png&q=75"></div><p align="center"><em>Screenshots of the original demonstration video published in November 2024.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260804_mercuryinvaccine_image1-e1786942898254.png&q=1"></div><p align="center"><em>Screenshots of the original demonstration video published in November 2024.</em></p>
 
 The reaction in the video involves elemental aluminum (Al 0 ), or aluminum metal, and elemental liquid mercury (Hg 0 ), a liquid metal.
 
@@ -1240,7 +1240,7 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 此外，据 百度地图 显示，该商场实际位于上城区，而非西湖区，这与通报落款的“西湖区分局”不一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-1.png&q=75"></div><p align="center"><em>百度地图显示杭州湖滨银泰in77位于上城区（右），而通报署名为杭州市公安局西湖分局（左）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage1-1.png&q=1"></div><p align="center"><em>百度地图显示杭州湖滨银泰in77位于上城区（右），而通报署名为杭州市公安局西湖分局（左）。</em></p>
 
 我们查阅了杭州市上城区2018年发布的最新 分区规划报告 ，证实该商场位于上城区的管辖范围。上城公安分局的 官方微博账号 “上城警方”也并没有任何涉及大型海报或虐狗事件的相关信息。
 
@@ -2876,7 +2876,7 @@ But this is a misuse of the term. In fact, “ excess mortality ” refers to de
 
 Google SynthID watermarks indicate the footage was created or edited with a generative AI tool.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F04%2F20260330_Capture_US_1.png&q=1"></div>
 
 A viral video shared on X on March 29 claimed to show Iranian forces capturing Israeli soldiers.
 
@@ -3052,7 +3052,7 @@ In the article, Anadolu quoted an Iranian news agency naming Negev as a potentia
 
 Tzofar-Red Alert , a platform that compiles historical data from Israel’s official alert system, shows no alerts in the areas of the Negev or Soreq centers between Feb. 28 and March 5, including around 7:30 to 7:40 a.m. on March 2, when the early social media posts claiming the attack surfaced.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_2.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_2.png&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2Fisrael-nuclear_1.png&q=75"></div><p align="center"><em>Areas of alerts are marked in colors ranging from green to red, indicating increasing threat levels.</em></p>
 

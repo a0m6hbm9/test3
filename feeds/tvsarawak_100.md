@@ -114,83 +114,125 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
-### 砂明年拨2亿推免费高教 阿邦佐：拓宽学子升学之路
+### Barbarik gegar Zepp KL menerusi Periok Api Live
 
-*2026-12-24 11:02｜Mui Chin Tay*
+*2026-12-24 12:30｜Ali Toupan Rajalee*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T182338.739.jpg?w=800&ssl=1&quality=75"></div>
 
-（古晋24日讯）砂政府明年将拨款2亿令吉，继续推行砂免费高等教育计划（FTES），预计将惠及多达1万零600名学生。
+KUALA LUMPUR, 24 Dis: Peminat muzik rock tempatan bakal disajikan dengan persembahan bertenaga Barbarik menerusi konsert Periok Api Live @ Zepp KL di Zepp Kuala Lumpur pada 29 Januari tahun depan.
 
-砂总理拿督巴丁宜丹斯里阿邦佐哈里在发表2026年圣诞节及2027年新年献词时指出，这项拨款是砂政府扩大高等教育机会的举措之一，旨在让更多砂子弟有机会接受高等教育。
+Konsert anjuran Pentas Barbarik Sdn. Bhd. itu diadakan bersempena pelancaran single terbaharu kumpulan berkenaan iaitu ‘Periok Api’.
 
-“2027年，砂政府将拨款2亿令吉，继续推行免费高等教育计划，预计将惠及多达1万零600名学生。我预计，到了2030年，砂政府落实这项计划的开销将达约10亿令吉。”
+Lagu itu merupakan kesinambungan karya terdahulu mereka, ‘Peluru Cokelat’, sekali gus meneruskan naratif muzik Barbarik yang mengetengahkan mesej dan kritikan terhadap realiti kehidupan.
 
-他指出，截至今年9月30日，已有6246名学生获得砂政府旗下4所高等学府在免费高等教育计划下发出的录取通知。
+Barbarik yang kini dalam persiapan menghasilkan album kedua turut merancang mempersembahkan dua lagu baharu daripada album berkenaan pada konsert itu, menjelang pelancaran album penuh yang disasarkan pada pertengahan 2027.
 
-这4所高等学府分别为斯威本科技大学砂分校、砂科技大学、科廷大学及砂敦奥本科技大学（TAHOTECH）。
+Konsert berkenaan menampilkan barisan anggota Barbarik iaitu Jo Branko, Muss, Ainol dan Rozaimi yang akan mempersembahkan lagu daripada album sulung serta beberapa karya pilihan mereka.
 
-“更令人鼓舞的是，这项计划所涵盖的64项课程，招生人数已从2025年的1528人，大幅增加至2026年的3491人。”
+Persembahan itu turut diserikan dengan penampilan khas gitaris kumpulan rock legenda May, Abu, yang dijangka menambah kelainan kepada konsert berkenaan.
 
-阿邦佐哈里强调，砂盟政府始终致力于照顾各族群利益，确保教育机会惠及不同族群的砂子弟。
-
-他说，每一名砂子弟都是砂宝贵资产，应享有平等发展机会，通过教育改变人生，为自己创造更美好未来。
+Dalam perkembangan lain, Barbarik turut memperkenalkan kelab peminat rasmi mereka iaitu Rejim Barbarik (ORB), sebagai platform menghimpunkan peminat selain mengeratkan hubungan antara kumpulan itu dengan komuniti penyokongnya.- TVS
 
 
 ---
-### 碳山观音堂珍藏古老符咒 木雕刻印板见证文化传承
+### Masyarakat di Batu Danau harus pelihara perpaduan, keharmonian
 
-*2026-12-24 10:34｜Jeeridyne*
+*2026-12-24 13:47｜TVS*
 
-（古晋24日讯）坐落于古晋高原路的碳山观音堂，珍藏着一对难得一见的古老木雕符咒刻印板。这对具有传统宗教文化特色的文物，不仅承载着早年民间信仰的历史记忆，也见证了传统文化传承。
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T201829.325.jpg?w=800&ssl=1&quality=75"></div>
 
-碳山观音堂以观音娘娘为主神，亦被善信尊称为“碳山娘娘”。尽管目前并无明确文献记载该庙的始建年代，但据估计已有百年历史，而庙内珍藏的这对木雕符咒刻印板，相信也有相当悠久历史。
+LIMBANG, 24 Dis: Masyarakat di kawasan Dewan Undangan Negeri (DUN) Batu Danau disarankan terus memelihara keharmonian, perpaduan dan semangat saling menghormati bagi memastikan kestabilan serta keamanan terus berkekalan.
 
-碳山观音堂署理主席方文祥在展示这对木雕符咒刻印板并接受访问时指出，有关刻印板相信是早年用于在符纸上印制符咒的工具，以确保印制出来的符号准确无误，供善信使用。
+Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam berkata, kepelbagaian kaum dan agama merupakan kekuatan masyarakat yang perlu dipelihara dalam membina komuniti yang harmoni.
 
-他表示，由于年代久远，后期接管庙务的理事及执事人员，已无法确定这对符咒刻印板的实际用途，究竟是用于印制供善信随身佩戴的平安符，还是张贴于门上的护宅符。
+“Semangat toleransi, persaudaraan dan kerjasama antara masyarakat menjadi asas penting dalam menyokong pembangunan kawasan itu,” katanya menerusi perutusan sempena sambutan Hari Krismas 2026 dan Tahun Baharu 2027 hari ini.
 
-因此，庙方并未继续使用，而是将其作为具有传统宗教文化价值的文物妥善珍藏。
+Dalam perutusan sama, Jack merakamkan penghargaan kepada rakyat Batu Danau atas kepercayaan dan mandat yang diberikan kepadanya untuk terus mewakili kawasan berkenaan.
 
-方文祥指出，将符咒雕刻于木板，再印制于符纸上的方式，与中国古代的雕版印刷技术有相似之处。早在隋唐时期，中国已有雕版印刷技术，而这种传统印制方式也体现了古人智慧。
+Beliau turut menghargai mandat rakyat Sarawak kepada Gabungan Parti Sarawak (GPS) pada pilihan raya untuk meneruskan tanggungjawab mentadbir dan membangunkan negeri ini.
 
-对于符咒文化演变，方文祥表示，根据一些传统文化说法，早期符咒主要以卦象和特定符号呈现，后来随着文字发展，逐渐融入文字元素，形成流传至今的符咒文化。
+“Kepercayaan itu merupakan amanah besar yang akan dilaksanakan dengan penuh komitmen, keikhlasan dan integriti bagi memastikan suara serta kepentingan masyarakat setempat sentiasa diberi perhatian,” ujarnya.
 
-对《易经》及道家文化颇有研究的方文祥，也援引《淮南子·本经训》中“昔者苍颉作书，而天雨粟，鬼夜哭”的记载，分享有关仓颉造字的古老传说。
+Mengulas aspirasi pembangunan 2027, beliau berkata kerjasama erat antara rakyat, pemimpin masyarakat, agensi kerajaan dan sektor swasta penting bagi membuka lebih banyak peluang pembangunan serta meningkatkan taraf hidup penduduk.
 
-他指出，在部分民间信仰与神话传说中，仓颉被视为文字的创造者，也被赋予与道教文字文化相关象征意义。不过，这些说法多源于古代神话与民间传说，其实际历史背景仍有待考证。
+Beliau turut menegaskan komitmen untuk bersama-sama merealisasikan aspirasi Kerajaan Sarawak menjadi negeri maju menjelang 2030.
 
-另一方面，碳山观音堂早年只是一座建筑简朴的小庙，直至本世纪初，才由理事会在原址进行重建，并采用盐木结构，打造成为一座富有传统建筑特色的庙宇。
-
-古色古香的建筑风格，配合庙内“紫竹林中观自在”对联，更彰显出浓厚宗教文化底蕴与庄严祥和氛围。
-
-庙内至今仍供奉着据称已有百年历史的观音娘娘神像及其他神明神像，深受善信敬仰，也吸引不少游客专程前来参观、进香祈福。
-
-历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+Sehubungan itu, Jack mengajak seluruh masyarakat tanpa mengira kaum dan agama supaya terus berganding bahu menjayakan agenda pembangunan demi masa depan Batu Danau dan Sarawak.-TVS
 
 
 ---
-### 砂元首：公仆须坚守廉正 提升行政效率
+### 婆航获选东运会官方航司 承接11国健儿航班安排
 
-*2026-12-24 10:36｜Wee Sing Chia*
+*2026-12-24 18:30｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=800&ssl=1&quality=75"></div>
 
-（古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
+（古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
 
-他强调，公务员必须秉持敬业、专业和廉正精神，认真履行职责，全心全意为人民服务。
+砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，婆航届时将负责为来自11个参赛国家的运动员安排航班。
 
-“公共服务是确保政府有效施政及落实发展政策的重要支柱，因此，公务员必须时刻做好准备，不断提升知识水平、掌握科技、革新工作方式，并进一步提高公共服务素质，在履行每一项职责时，必须始终以人民利益与福祉为优先考量。”
+阿邦佐哈里在2026年圣诞节及2027年新年献词中指出，随着航线网络持续拓展，婆航不仅将为民众出行提供更多便利，也将促进旅游、贸易、投资及区域商业往来，有望为砂经济发展带来更多效益。
 
-此外，旺朱乃迪也呼吁私人界、商业团体、企业家及业界人士，继续发挥政府战略合作伙伴的角色，共同推动砂拉越经济发展。
+他也表示，砂作为本届东运会联合东道主之一，将承办43个竞赛大项中的18项，赛会正式开幕仪式也将在砂体育场举行。
 
-他说，私人界应加大对研究、创新、科技发展及技能培训的投资，同时为本地人才提供更多发展空间。
+在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
 
-与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
+随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
 
-他强调，科技进步必须与思想成熟同步发展。
+
+---
+### Menteri Kabinet ucap selamat Hari Natal, tekankan nilai kemanusiaan
+
+*2026-12-24 13:02｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T210223.649.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 24 Dis: Ahli Jemaah Menteri hari ini mengucapkan selamat menyambut Hari Natal kepada penganut Kristian, sambil mengingatkan kepentingan perpaduan dan nilai kemanusiaan dalam membina sebuah negara yang membangun.
+
+Menteri Sumber Manusia Datuk Seri R. Ramanan berkata sambutan Hari Natal membawa mesej kasih sayang, kedamaian, harapan dan solidariti sesama insan, nilai-nilai sejagat yang melangkaui batas agama, kaum dan budaya.
+
+“Malaysia dibina atas kekuatan perpaduan dalam kepelbagaian. Perbezaan antara kita bukanlah suatu jurang yang memisahkan, sebaliknya merupakan jambatan yang menghubungkan kita sebagai satu keluarga besar Malaysia.
+
+“Marilah kita terus menyemarakkan semangat solidariti, saling menghormati, meraikan kepelbagaian dan berdiri bersama dalam apa jua keadaan,” katanya menerusi hantaran di Facebook.
+
+Beliau berkata kekuatan sebenar sesebuah negara bukan hanya diukur melalui kemajuan ekonominya, tetapi juga melalui keutuhan perpaduan dan nilai kemanusiaan dalam kalangan rakyatnya.
+
+“Menjelang 2027, semoga kita terus melangkah seiring, memperkukuh persaudaraan dan membina sebuah Malaysia MADANI yang lebih harmoni, inklusif, makmur dan sejahtera untuk semua,” katanya.
+
+Menteri Digital Gobind Singh Deo berkata dalam meraikan perayaan Krismas, inilah peluang terbaik untuk mengeratkan kembali hubungan dengan insan tersayang, berkongsi detik-detik penuh kegembiraan dan mencipta kenangan indah yang akan kekal terpahat, tanpa mengira perbezaan jarak.
+
+“Dengan kemajuan teknologi digital, kini semakin mudah untuk kita terus berhubung. Marilah manfaatkan kemudahan ini untuk merapatkan hubungan, mengeratkan silaturahim dan menjadikan setiap detik lebih bermakna.
+
+“Buat seluruh rakyat Malaysia yang meraikan perayaan ini, semoga sambutan Krismas kali ini sarat dengan kasih sayang, kegembiraan dan kebersamaan bersama dengan insan tersayang,” katanya.
+
+Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) Hannah Yeoh turut mengucapkan Selamat Hari Natal kepada semua penganut Kristian.
+
+“Selamat Hari Natal kepada semua yang beragama Kristian … nikmatilah kebersamaan ini bersama-sama insan tersayang pada musim perayaan ini,” katanya. -TVS
+
+
+---
+### Perpaduan, keharmonian rakyat Sarawak terserlah sempena Krismas
+
+*2026-12-24 11:36｜Atikah Norman*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 24 Dis: Sambutan Hari Krismas mencerminkan semangat perpaduan dan keharmonian dalam kalangan rakyat Sarawak yang hidup bersama dalam suasana saling menghormati meskipun terdiri daripada pelbagai kaum, agama dan budaya.
+
+Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar berkata, kekuatan Sarawak terletak pada keupayaan rakyatnya menerima perbezaan, menghargai tradisi masing-masing serta bersama-sama meraikan perayaan.
+
+“Semangat kebersamaan itu merupakan identiti yang sekian lama menjadi pegangan rakyat Sarawak dan perlu terus dipelihara sebagai tanggungjawab bersama bagi memastikan keharmonian itu kekal sehingga generasi akan datang,” ujar beliau menerusi satu kenyataan hari ini.
+
+Dalam pada itu, beliau turut menyifatkan Krismas sebagai kesempatan untuk menghayati nilai kebaikan, belas ihsan, kemurahan hati dan sikap mengambil berat terhadap orang lain dalam usaha membina masyarakat yang prihatin serta inklusif.
+
+Sehubungan itu, beliau berharap semangat muhibah, persefahaman dan sikap saling menghormati terus memperkukuh hubungan dalam kalangan rakyat demi mengekalkan keamanan dan kemakmuran Sarawak.
+
+Di samping itu, Tun Wan Junaidi mengingatkan orang ramai supaya sentiasa berwaspada dan mematuhi peraturan keselamatan jalan raya ketika dalam perjalanan untuk bertemu keluarga dan sahabat handai sepanjang musim perayaan.
+
+Beliau turut merakamkan penghargaan kepada anggota keselamatan, pegawai penguat kuasa dan petugas perkhidmatan penting yang terus menjalankan tugas sepanjang musim perayaan bagi menjaga keselamatan serta ketenteraman awam.
+
+Tun Wan Junaidi bersama Toh Puan Datuk Patinggi Fauziah Mohd Sanus dan keluarga turut mengucapkan Selamat Hari Krismas kepada seluruh penganut Kristian, khususnya di Sarawak, sekali gus berharap perayaan itu membawa kegembiraan, kedamaian dan kebahagiaan kepada semua yang meraikannya. – TVS
 
 
 ---
@@ -226,7 +268,31 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
+
+
+---
+### 砂明年拨2亿推免费高教 阿邦佐：拓宽学子升学之路
+
+*2026-12-24 11:02｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
+
+（古晋24日讯）砂政府明年将拨款2亿令吉，继续推行砂免费高等教育计划（FTES），预计将惠及多达1万零600名学生。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里在发表2026年圣诞节及2027年新年献词时指出，这项拨款是砂政府扩大高等教育机会的举措之一，旨在让更多砂子弟有机会接受高等教育。
+
+“2027年，砂政府将拨款2亿令吉，继续推行免费高等教育计划，预计将惠及多达1万零600名学生。我预计，到了2030年，砂政府落实这项计划的开销将达约10亿令吉。”
+
+他指出，截至今年9月30日，已有6246名学生获得砂政府旗下4所高等学府在免费高等教育计划下发出的录取通知。
+
+这4所高等学府分别为斯威本科技大学砂分校、砂科技大学、科廷大学及砂敦奥本科技大学（TAHOTECH）。
+
+“更令人鼓舞的是，这项计划所涵盖的64项课程，招生人数已从2025年的1528人，大幅增加至2026年的3491人。”
+
+阿邦佐哈里强调，砂盟政府始终致力于照顾各族群利益，确保教育机会惠及不同族群的砂子弟。
+
+他说，每一名砂子弟都是砂宝贵资产，应享有平等发展机会，通过教育改变人生，为自己创造更美好未来。
 
 
 ---
@@ -234,7 +300,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-24 10:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着越来越多跨国企业进驻砂各领域，不仅进一步提升了砂投资吸引力，也为经济发展注入新动力。
 
@@ -257,26 +323,6 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 他指出，这些投资有望加快砂迈向东盟高科技经济体步伐，同时为本地商业及服务业创造更多发展机遇。
 
 阿邦佐哈里也期望，未来能有更多国际品牌看好砂发展潜力，选择在砂投资，并以此为据点拓展区域业务。
-
-
----
-### 婆航获选东运会官方航司 承接11国健儿航班安排
-
-*2026-12-24 18:30｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
-
-（古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，婆航届时将负责为来自11个参赛国家的运动员安排航班。
-
-阿邦佐哈里在2026年圣诞节及2027年新年献词中指出，随着航线网络持续拓展，婆航不仅将为民众出行提供更多便利，也将促进旅游、贸易、投资及区域商业往来，有望为砂经济发展带来更多效益。
-
-他也表示，砂作为本届东运会联合东道主之一，将承办43个竞赛大项中的18项，赛会正式开幕仪式也将在砂体育场举行。
-
-在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
-
-随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
 
 
 ---
@@ -314,13 +360,69 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg&q=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg&q=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg&q=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+
+
+---
+### 砂元首：公仆须坚守廉正 提升行政效率
+
+*2026-12-24 10:36｜Wee Sing Chia*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
+
+（古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
+
+他强调，公务员必须秉持敬业、专业和廉正精神，认真履行职责，全心全意为人民服务。
+
+“公共服务是确保政府有效施政及落实发展政策的重要支柱，因此，公务员必须时刻做好准备，不断提升知识水平、掌握科技、革新工作方式，并进一步提高公共服务素质，在履行每一项职责时，必须始终以人民利益与福祉为优先考量。”
+
+此外，旺朱乃迪也呼吁私人界、商业团体、企业家及业界人士，继续发挥政府战略合作伙伴的角色，共同推动砂拉越经济发展。
+
+他说，私人界应加大对研究、创新、科技发展及技能培训的投资，同时为本地人才提供更多发展空间。
+
+与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
+
+他强调，科技进步必须与思想成熟同步发展。
+
+
+---
+### 碳山观音堂珍藏古老符咒 木雕刻印板见证文化传承
+
+*2026-12-24 10:34｜Jeeridyne*
+
+（古晋24日讯）坐落于古晋高原路的碳山观音堂，珍藏着一对难得一见的古老木雕符咒刻印板。这对具有传统宗教文化特色的文物，不仅承载着早年民间信仰的历史记忆，也见证了传统文化传承。
+
+碳山观音堂以观音娘娘为主神，亦被善信尊称为“碳山娘娘”。尽管目前并无明确文献记载该庙的始建年代，但据估计已有百年历史，而庙内珍藏的这对木雕符咒刻印板，相信也有相当悠久历史。
+
+碳山观音堂署理主席方文祥在展示这对木雕符咒刻印板并接受访问时指出，有关刻印板相信是早年用于在符纸上印制符咒的工具，以确保印制出来的符号准确无误，供善信使用。
+
+他表示，由于年代久远，后期接管庙务的理事及执事人员，已无法确定这对符咒刻印板的实际用途，究竟是用于印制供善信随身佩戴的平安符，还是张贴于门上的护宅符。
+
+因此，庙方并未继续使用，而是将其作为具有传统宗教文化价值的文物妥善珍藏。
+
+方文祥指出，将符咒雕刻于木板，再印制于符纸上的方式，与中国古代的雕版印刷技术有相似之处。早在隋唐时期，中国已有雕版印刷技术，而这种传统印制方式也体现了古人智慧。
+
+对于符咒文化演变，方文祥表示，根据一些传统文化说法，早期符咒主要以卦象和特定符号呈现，后来随着文字发展，逐渐融入文字元素，形成流传至今的符咒文化。
+
+对《易经》及道家文化颇有研究的方文祥，也援引《淮南子·本经训》中“昔者苍颉作书，而天雨粟，鬼夜哭”的记载，分享有关仓颉造字的古老传说。
+
+他指出，在部分民间信仰与神话传说中，仓颉被视为文字的创造者，也被赋予与道教文字文化相关象征意义。不过，这些说法多源于古代神话与民间传说，其实际历史背景仍有待考证。
+
+另一方面，碳山观音堂早年只是一座建筑简朴的小庙，直至本世纪初，才由理事会在原址进行重建，并采用盐木结构，打造成为一座富有传统建筑特色的庙宇。
+
+古色古香的建筑风格，配合庙内“紫竹林中观自在”对联，更彰显出浓厚宗教文化底蕴与庄严祥和氛围。
+
+庙内至今仍供奉着据称已有百年历史的观音娘娘神像及其他神明神像，深受善信敬仰，也吸引不少游客专程前来参观、进香祈福。
+
+历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
 
 
 ---
@@ -372,7 +474,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-24 09:04｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KPN-KENYATAAN.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KPN-KENYATAAN.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡24日讯）针对马来西亚边境管制与保护机构（AKPS）前总监拿督斯里莫哈末苏海里所发出的停职令，并不属于惩罚，也不代表已裁定他涉及任何罪行。全国总警长丹斯里莫哈末卡立解释，这项行动属于公务纪律管理程序中的行政措施。
 

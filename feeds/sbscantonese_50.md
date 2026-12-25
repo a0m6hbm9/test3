@@ -1,3 +1,11 @@
+### 5%首期上車樓價即跌 兩成首置者恐淪為負資產
+
+*2026-12-25 21:59*
+
+根據估算，使用政府 5% 首期計劃的首次置業買家中，近兩成人淪為負資產。而央行估計，負資產按揭人士不足 1%。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### SBS廣東話新聞 (2026 年 12 月 25 日)
 
 *2026-12-25 12:13*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-19 10:12*
 
 2026 年 12 月 19 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS晚間新聞 (2026 年 12 月 18 日)
-
-*2026-12-18 18:58*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

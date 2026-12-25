@@ -200,13 +200,41 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 2027 APEC“越南年”：主动提出倡议，打造民间外交的具体成果
+
+*2026-12-25 17:57*
+
+据越通社报道，12月24日下午，越南外交部党委在河内召开2026年民间外交工作总结会议，并部署落实党中央书记处于2026年11月2日发布的关于加强和提升民间外交工作的第16号《指示》。会上，与会代表围绕民间组织和企业为越南主办2027年APEC“越南年”作出贡献的机遇及相关举措进行了讨论。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9695-9201.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>参加会议的代表。图自越通社</em></p>
+
+越南外交部副部长吴黎文在会上作报告时强调，由越南主办的2027年APEC“越南年”“将是推介越南民间组织和企业各项倡议的绝佳契机”。吴黎文副部长表示，各单位不应仅局限于举办交流活动，还可以遴选贴合国家需求的长期合作项目，如科学技术、人才培养、绿色转型等相关项目。
+
+越南工商联合会（VCCI）副主席阮光荣认为，VCCI将继续发挥越南企业与国际商界之间的桥梁纽带作用，主动与外交部及相关机构配合，有效开展民间外交工作，特别是在筹备和实施2027年APEC“越南年”过程中。VCCI将积极动员企业界参与，推动提出旨在改善区域营商环境的建议，并助力成功举办亚太经合组织工商领导人峰会（APEC CEO Summit）。VCCI拥有63年贸易与投资促进经验，建立了涵盖200个国际合作伙伴的网络，并长期参与包括亚太经合组织工商咨询理事会（ABAC）在内的多项区域合作机制。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9696-2201.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+
+党中央政治局委员、外交部长黎怀忠发表讲话。图自越通社
+
+在文化领域，越南电影发展促进协会主席吴芳兰建议，应充分利用越南主办2027年APEC峰会的契机，打造越南文化和越南电影的鲜明印记。吴芳兰主席介绍，第五届岘港亚洲电影节荣幸地入选面向APEC领导人会议周的15项系列活动之一，同时也是其中唯一的一项文化艺术活动。该协会目前正在筹划重点项目“APEC电影聚焦”（APEC Film Spotlight），旨在连接APEC各成员经济体，助力宣传越南形象、提升越南地位。
+
+上述面向2027年APEC“越南年”的建议，均立足于第16号《指示》所提出的创新要求：推动民间外交实现从“参与”向“贡献与创造”、从“交流、友好与动员”向“对接与利益融合”的深刻转变。
+
+党中央政治局委员、外交部长黎怀忠在作会议总结讲话时强调，必须创新思维与工作方法，狠抓组织落实。黎怀忠部长指出，民间外交工作需要明确：“与谁合作、做什么、怎么做、资源从哪里来？”黎怀忠部长建议制定有重点、有抓手的实施计划，力争在2027年第一季度形成民间外交“合作伙伴地图”。
+
+此前，越南友好组织联合会副主席童辉纲在会上发言时建议，将民间外交“合作伙伴地图”打造成为共享的管理与信息工具，以精准识别国际关系网络中的优势与空白，针对不同目标遴选合适的合作伙伴，进一步提升外交系统各单位之间的协同效能。
+
+標籤：2027年APEC、民间外交、越南外交部、越南工商联合会、越南友好组织联合会、APEC峰会、企业合作、国际合作、区域营商环境、工商领导人峰会
+
+
+---
 ### 加强胡志明市与中国广东省之间的友好合作
 
 *2026-12-25 14:30｜明珠*
 
 12月25日，胡志明市市委宣教处主任裴青仁亲切会见了中国广东省委常委、宣传部部长胡劲军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fanh-cac-dai-bieu-tham-du-buoi-tiep-5101.jpg&q=75"></div><p align="center"><em>出席会见活动的双方代表合影。图：明珠</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/anh-cac-dai-bieu-tham-du-buoi-tiep-5101.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>出席会见活动的双方代表合影。图：明珠</em></p>
 
 在会见中，裴青仁同志简要介绍了胡志明市社经发展的总体情况。他指出，胡志明市正致力于建设成为一座文明、现代、情义、充满活力与创造力，且在区域内具有重要地位的现代化都市。
 
@@ -216,7 +244,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 他提出了多项具体合作倡议，包括：加强新闻传媒领域的深度合作；交流党建工作、思想理论工作以及干部培训培养经验；大力推动文化艺术交流与民间往来，特别是青年一代之间的互动交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2F1-truong-ban-tuyen-giao-thanh-uy-tphcm-bui-thanh-nhan-tang-qua-luu-niem-toi-truong-ban-tuyen-truyen-tinh-uy-quang-dong-ho-kinh-quan-2668.jpg&q=75"></div><p align="center"><em>1-Trưởng Ban Tuyên giáo Thành ủy TPHCM Bùi Thanh Nhân tặng quà lưu niệm tới Trưởng Ban Tuyên truyền Tỉnh ủy Quảng Đông Hồ Kình Quân.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/1-truong-ban-tuyen-giao-thanh-uy-tphcm-bui-thanh-nhan-tang-qua-luu-niem-toi-truong-ban-tuyen-truyen-tinh-uy-quang-dong-ho-kinh-quan-2668.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Trưởng Ban Tuyên giáo Thành ủy TPHCM Bùi Thanh Nhân tặng quà lưu niệm tới Trưởng Ban Tuyên truyền Tỉnh ủy Quảng Đông Hồ Kình Quân.jpg</em></p>
 
 胡志明市市委宣教处主任裴青仁向中国广东省委宣传部部长胡劲军赠送纪念品。
 
@@ -236,7 +264,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 仪式在庄严肃穆的气氛中举行。与会代表敬献鲜花、焚香，并默哀一分钟，缅怀为祖国独立、自由英勇献身的烈士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9676-7498.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9676-7498.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
 
 在居民提供的线索协助下，西湖乡境内牺牲的烈士遗骸得以搜寻、归集。摄影：阮强
 
@@ -244,7 +272,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 12月7日至17日，当地与岘港市烈士遗骸搜寻归集队配合，在确定的区域展开搜寻、发掘工作，共发掘、归集14具烈士遗骸，其中包括一座安葬10名烈士的集体墓。此外，执行任务的人员还采集了4份生物样本，以供DNA鉴定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9677-8770.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9677-8770.jpeg?w=800&ssl=1&quality=75"></div>
 
 烈士遗骸安葬于三福烈士陵园。摄影：阮强
 
@@ -260,7 +288,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 *2026-12-25 16:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_02%2Fscreenshot-2026-12-02-143948-9100-7047.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/zlhnwurwq/2026_12_02/screenshot-2026-12-02-143948-9100-7047.png?w=800&ssl=1&quality=75"></div>
 
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
@@ -268,17 +296,105 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 建筑业增长率超过11.8%
+
+*2026-12-25 18:18｜碧娟*
+
+12月25日，建设部公布了2026年该行业的8项突出成就。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/tuyen-cao-toc-quang-ngai-hoai-nhon-12022026-5811-5281.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>广义-怀仁高速公路。图：N.香</em></p>
+
+据估计，建筑业较2025年增长超过11.8%。其中，建筑活动增长14.5%；运输、仓储（不含邮政、快递）增长约12%；建材生产增长约14%。
+
+据建设部评估，全行业预计拉动国内生产总值（GDP）增长的贡献超过2个百分点，约占经济增幅的五分之一以上。
+
+2026年，旅客运输量预计达72亿5100万人次，同比增长17.3%；货物运输量预计达35亿零500万吨，同比增长15.8%。
+
+2026年，全国新增395公里高速公路竣工并投入运营；东面北-南高速公路全线通车，逐步实现从高平省至金瓯角的高速公路连接。
+
+建设部表示，目前全国正在继续投资建设约2643公里高速公路，预计于2030年前竣工，为实现到2030年高速公路总里程超过5000公里的目标作出贡献。
+
+在住房领域，2026年全国共建成2万1544间出租住房，完成政府下达计划的125%，为低收入群体、工人、劳动者及年轻人创造安居机会。
+
+標籤：建筑业、建设部、运输、仓储、建材生产、国内生产总值、旅客运输量、货物运输量、高速公路、东面北-南高速公路
+
+
+---
+### 南亚银行扩大与UBOT的生态系统合作 吸引逾10家国际金融组织参与1亿美元银团贷款
+
+*2026-12-25 17:26｜阮英明*
+
+12月21日，在台湾地区台北，南亚商业股份银行（Nam A Bank，HOSE：NAB）吸引了10多家全球金融组织对其首笔规模高达1亿美元的银团贷款的关注，标志着在扩大国际连接战略中的新步伐。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/logo-nam-a-moi-8452.png?w=800&ssl=1&quality=75"></div><p align="center"><em>南亚银行扩大与UBOT的生态系统合作 吸引逾10家国际金融组织参与1亿美元银团贷款</em></p>
+
+同日，该银行与台湾地区联邦商业银行（Union Bank of Taiwan，简称UBOT）正式签署合作备忘录（MOU），为双方生态系统对接以及促进越南与台湾地区之间的多领域投资开辟机遇。
+
+南亚银行首笔国际银团贷款期限为3年，规模高达1亿美元，吸引了来自韩国、美国、欧洲和台湾地区市场的逾10家知名金融组织关注。参与方包括KB国民银行、国泰银行（Cathay Bank）、凯基银行、台北富邦银行、阳信银行以及其他多家国际伙伴。该笔贷款预计将于2027年初融资。
+
+这是南亚银行国际融资渠道多元化战略的重要里程碑，同时肯定了全球金融界对该行经营能力和治理标准的信任。新增中长期资金不仅有助于优化资金结构，还增强对实体经济的信贷供应能力，助力企业扩大生产经营，从而与政府两位数经济增长目标同行。
+
+南亚银行与UBOT ：对接生态系统，拓展跨行业合作
+
+同日下午，南亚银行与UBOT在UBOT总部签署合作备忘录（MOU），开启双方合作关系的新发展阶段。
+
+该协议的亮点不止于资金赞助、货币经营或跨境银行等传统金融—银行业务，而是面向多行业生态系统的连接。据此，双方将在多个潜力经济领域开拓合作与投资机会，包括：可再生能源、医疗、教育、度假、零售、物流、工业区和娱乐。
+
+南亚银行常务副总经理武黄海在签署仪式上致辞时表示：“此次银团贷款是肯定全球金融组织对南亚银行信任的里程碑。特别是今天签署的合作备忘录，将推动两家银行的关系突破传统合作框架，实现多领域生态系统对接。凭借双方互补的资源，双方将为企业以及越南与台湾地区经济创造可持续的协同价值。”
+
+UBOT代表强调：“台湾地区联邦银行始终重视越南市场，并对越南经济和金融市场的发展潜力充满信心。未来期间，我们期待双方发挥各自的优势和资源，本着互信互利的精神，共同把握商业机遇，致力于建立可持续、长期的战略伙伴关系。”
+
+UBOT是台湾地区最早成立的民营银行之一。截至2025年底，该银行总资产超过300亿美元，在台湾地区设有约90家分行，并在越南和中国香港开展业务。除了核心银行业务之外，UBOT还发展了涵盖证券、融资贷款和连锁便利店的多行业生态系统，为拓展商业对接和跨行业合作奠定了坚实基础。
+
+国际合作伙伴网络与稳健财务实力构筑发展平台
+
+与UBOT签署的协议以及1亿美元银团贷款，延续了南亚银行2026年活跃的对外系列活动。该银行不断拓展合作网络，并从国际领先金融组织调动资源，包括国际金融公司（IFC）、亚洲开发银行（ADB）、摩根大通（J.P. Morgan）、荷兰企业发展银行（FMO）、法国经合促进公司(PROPARCO)、挪威发展中国家投资基金会(Norfund)、Symbiotics、BlueOrchard、瑞士新兴市场投资基金（SIFEM）及responsAbility。
+
+各项协议涵盖贸易融资、国际支付、中小企业中长期信贷、绿色金融及普惠金融等领域。其中，南亚银行与摩根大通签署的贸易融资贷款框架合同（Master Trade Loan Agreement）尤为突出，有助于提升跨境支付、外汇及美元融资能力，从而引入外部资金，直接服务实体经济。
+
+与此同时，南亚银行近期公布了符合国际资本市场协会（ICMA）标准的绿色债券框架（由全球绿色增长研究所GGGI提供技术咨询， FiinRatings进行独立评估），为在国内外发行绿色债券奠定基础。秉持可持续发展战略，该银行一方面不断提升治理标准，另一方面通过发展茶文化传播自身特色，使之成为传统价值与现代创新精神的交汇点。
+
+凭借稳健的财务实力，南亚银行的国际地位不断得到巩固。根据《亚洲银行家》（The Asian Banker）公布的2026年全球最强1000家银行排行榜，南亚银行的财务实力排名大幅上升259位，跃居第569位；资产规模排名上升109位（最大升幅），列第751位。在上榜的23家越南银行中，该行跻身财务实力前12名和资产规模前15名。
+
+標籤：南亚商业股份银行、联邦商业银行、银团贷款、国际金融组织、合作备忘录、生态系统、国际融资、实体经济、可再生能源、医疗
+
+
+---
+### 建议追诉原平阳省多名原领导
+
+*2026-12-25 17:17｜阮享*
+
+公安部调查警察机关已发布调查结论，建议追诉在原平阳省以及富鸿盛房地产股份公司（以下简称“富鸿盛公司”）和相关单位、地方所发生的案件中的14名嫌犯。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/anh-man-hinh-2026-12-25-luc-111301-671png-3671.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>原平阳省省委原书记陈文南。图：T.V.</em></p>
+
+据此，调查警察机关建议追诉原平阳省多名名领导，包括：陈文南（省委原书记）、陈青廉（又称“六廉”，省人委会原主席）、梅雄勇（省人委会原常务副主席）、陈青廉（又称“二廉”，省人委会原副主席）、阮成才（市建设厅原厅长）、阮氏清好（市建设厅原副厅长）以及范名（市资源与环境厅原厅长）。上述人员均涉嫌“违反国家资产管理、使用规定，造成流失和浪费”罪名。
+
+其中，嫌犯范氏香（富鸿盛公司原董事会主席）以三项罪名被建议追诉，包括：“违反国家资产管理、使用规定，造成流失和浪费”、“违反会计规定造成严重后果”以及“滥用信任侵占财产”。
+
+据调查结论，尽管知道属于范氏香公司集团的项目不在原平阳省2016—2020阶段住房发展计划名录中且尚不具备实施条件，但原平阳省各位原领导仍作出多项违反规定的指导和决定，对国家财产造成特别重大损失。
+
+具体是，嫌犯陈文南明知各个项目不具备回收土地并将土地交付富鸿盛公司的条件，但仍指导嫌犯陈青廉（六廉）与各厅、部门配合，为项目开展创造条件。同时，陈文南还指导原资源与环境厅副厅长范春玉审议富鸿盛VI项目中的交地、缴纳土地使用费违反2014年《住房法》规定的事宜。陈文南的行为给国家资产造成超过2960亿元的损失；其个人非法获利41万8000美元及23亿3000万元。
+
+作为省人委会原主席，嫌犯陈青廉（六廉）明知各项目尚未取得合法土地使用权，但仍签署文本，批准4个项目的投资商，并批准5个项目的投资主张；批准富鸿盛X项目在未经过土地拍卖的情况下回收土地。此外，该嫌犯还决定允许5个项目从商业住房区转为分块出售地皮，但未重新制定项目方案、未调整投资主张，也未重新确定土地使用权价值。上述违规行为违反2014年《住房法》、2014年《投资法》及相关议定规定，给国家资产造成超过362亿元的损失；个人非法获利21亿元。
+
+嫌犯陈青廉（二廉）被认定签发文本，批准7个项目的投资商和5个项目的投资主张，并允许分块出售地皮，但未重新制定项目方案、未调整投资主张，也未重新确定5个项目的土地使用权价值。该行为造成国有资产损失近2540亿元，个人非法获利47亿元。
+
+標籤：调查警察机关、调查结论、追诉、嫌犯、富鸿盛公司、国家资产管理、财产损失、土地使用权
+
+
+---
 ### 隆城国际机场成功进行实机试飞
 
-*2026-12-25 16:36*
+*2026-12-25 16:36｜更新：2026-12-25 17:12*
 
 据越通社报道，在机场运营准备、启动和过渡（Operational Readiness and Airport Transfer – ORAT）计划框架内，12月25日，越南航空港总公司（ACV）与相关单位配合，在隆城国际机场（隆城机场）成功进行ORAT试飞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9693-6048.jpeg&q=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
 
 这是隆城机场ORAT计划首次引入真实飞机参与运行，标志着该机场在综合运营能力验证进程中迈出重要一步。
 
 本次试飞重点通过模拟泰国曼谷至隆城的航程，全面检验国际航班服务流程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9693-6048.jpeg&q=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
 
 为配合该计划，越捷航空（Vietjet Air）调派一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当天8时降落，并于9时30分离开隆城返回新山一。
 
@@ -382,94 +498,6 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 
 ---
-### 澳大利亚专家：2026年外交成果为越南在2027年APEC峰会创造动力
-
-*2026-12-25 14:01*
-
-据越通社报道， 2026年外交成就表明，越南日益发挥主动、积极贡献和参与塑造地区及国际议程的作用。在此基础上，担任2027年亚太经济合作组织（APEC）东道主，是越南推动地区共识、加强多边合作和提高国际地位的机会。这是澳大利亚国立大学（ANU）科拉尔贝尔亚太事务学院国际关系专业研究生潘春勇在接受越通社驻澳大利亚记者采访时的评价。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fpotal-chuyen-gia-tai-australia-dau-an-doi-ngoai-2026-tao-da-cho-viet-nam-tai-apec-2027-3368.jpg&q=75"></div><p align="center"><em>澳大利亚国立大学（ANU）科拉尔贝尔亚太事务学院国际关系专业研究生潘春勇。图自越通社</em></p>
-
-评价越南2026年对外活动时，潘春勇研究生强调了三大印记。第一，与大国关系继续朝着平衡方向巩固，取得许多务实成果。第二，伙伴网络不断扩展并走向深入。第三，越南在多边事务中的声音和作用日益受到重视，体现在对地区和国际问题的积极贡献。
-
-这些成果为越南担任2027年APEC东道主创造有利基础。潘春勇研究生表示，这一位置的最大价值不仅在于组织论坛活动，还在于建设有重点、获得成员共识并创造具体合作成果的议程能力。
-
-越南已有顺利起步。2027 APEC“越南年”主题和三大优先，包括提高生产率、推动贸易和投资、增强自主能力和提高生活质量，获得了全部21个成员经济体的支持。
-
-为发挥东道主作用并继续提高国际地位，潘春勇研究生认为越南需重视三个方向。首先，发挥桥梁作用，推动大国对话。接着，运用协调《全面与进步跨太平洋伙伴关系协定》（CPTPP）经验推动APEC框架内经济合作。同时，加强与东盟协调，从而发挥地区共同声音和中心作用。
-
-谈及海外越南学者和专家对2027 APEC“越南年”的贡献，潘春勇研究生认为这支力量可通过政策咨询和二轨外交发挥作用。
-
-他表示，当越南担任APEC东道主时，国际社会对越南的关注将增加。凭借对越南的了解和在国际学术环境中的活动经验，海外越南专家、学者可帮助国际友人更清楚了解越南在APEC的政策、发展目标和优先事项，从而为传播一个活跃、开放和负责任的越南形象作出贡献。
-
-此外，二轨外交通过非正式对话交流活动支持正式合作进程，也是重要贡献渠道。在APEC框架内，该网络通过太平洋经济合作理事会（PECC）和APEC研究中心网络等机制开展。
-
-潘春勇研究生强调，通过各论坛、研讨会和学术交流活动，越南学者可贡献将越南想法、倡议尽早纳入讨论，同时接收国际伙伴反馈。这些贡献将支持东道主筹备工作，推动共识并面向2027 APEC“越南年”切实合作成果。
-
-標籤：越南、海外越南学者和专家、2027 APEC“越南年”、潘春勇、2027年亚太经济合作组织（APEC）、澳大利亚国立大学（ANU）、科拉尔贝尔亚太事务学院、《全面与进步跨太平洋伙伴关系协定》（CPTPP）、澳大利亚
-
-
----
-### 马来西亚提高网络安全警戒级别
-
-*2026-12-25 13:38*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fanh-an-ninh-mang-564.jpg&q=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
-
-据越通社报道，12月24日，在马来西亚将国家网络安全警戒级别从“中等”上调至“警戒”的背景下，马来西亚个人数据保护委员会呼吁各机构和民众加强个人数据保护措施。
-
-越通社驻马来西亚记者援引主管部门通报称，此举旨在应对日益复杂的网络安全风险，包括人工智能（AI）滥用等风险。马来西亚个人数据保护委员会强调，各机构和企业必须审查安全系统的有效性，严格遵守《2010年个人数据保护法》（第709号法案）规定，特别是个人数据保护原则（第9条）和数据泄露事件通报义务（第12B条）。该机构重申将加强监管并查处违规行为。
-
-有关方面警告称，个人数据泄露可能导致身份盗用、冒名顶替和金融欺诈等严重后果。
-
-此前，12月22日，马来西亚通信及多媒体委员会（MCMC）与国家网络安全局（NACSA）发布联合建议，指导民众和机构提升网络防御能力。建议措施包括使用强密码、启用多因素身份验证（MFA）、不共享OTP/TAC验证码、警惕可疑链接，以及为数据和支付交易准备备份方案。
-
-针对国家安全担忧，部分马来西亚议员呼吁政府制定专门的数据主权法案，并核查公共数据在云计算平台上的存储情况。
-
-標籤：马来西亚、网络安全警戒级别、马来西亚个人数据保护委员会、人工智能（AI）滥用、《2010年个人数据保护法》（第709号法案）、马来西亚通信及多媒体委员会（MCMC）、国家网络安全局（NACSA）、数据主权法案、西贡解放日报
-
-
----
-### 推动国内木材市场朝可持续方向发展
-
-*2026-12-25 13:19*
-
-越通社河内——目前，越南国内木材市场规模预计约为50亿美元，仍有较大的增长空间，并正在迎来成为越南木材产业新增长动力的机遇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fpotal-tao-da-tang-truong-kinh-te-tuyen-quang-tu-nhung-dong-luc-moi-172511440-9224472-8399.jpg&q=75"></div><p align="center"><em>越南国内木材市场规模预计约为50亿美元，仍有较大的增长空间。图自越通社</em></p>
-
-越南木材与林产品协会（VIFOREST）秘书长吴士怀表示，越南人口超过1.02亿，国内木材市场目前规模预计约为50亿美元。如果保持年均7-9%的增长速度，到2030年，市场规模有望达到70亿至77亿美元。
-
-木材的使用需求日益多样化，不仅应用于家庭家具领域，还逐步拓展至酒店、度假区、公共工程和建筑材料等领域。
-
-然而，一个矛盾的现象是，越南企业已将木制品出口至167个国家和地区，成功进入多个要求严格的市场，但在开拓国内消费者方面仍存在局限。部分原因在于，企业尚未充分研究消费者的喜好，在产品款式和设计方面的创新力度不足，也尚未与国内分销体系建立紧密联系。
-
-河内市连河木工艺村的实际情况表明，一些生产单位正逐步调整生产方式，以适应市场需求。丹凤木业股份公司副总经理黎飞战表示，许多生产单位已转向生产雕刻较少的家具，将天然木皮与人工林木材制成的基材相结合，如拼接木材和胶合板等。
-
-除市场问题外，原材料供应的质量和结构也是需要解决的瓶颈之一，以提升木材产业的价值。
-
-VIFOREST秘书长吴士怀表示，越南目前拥有约250万公顷相思树人工林，是木制品、工业板材、木片和木质颗粒等产品的重要原料来源。然而，木片价格上涨正促使许多林木种植户缩短采伐周期。过去，相思树通常在生长7—8年后采伐，而如今，不少林地中的树木仅生长3—5年便被采伐。
-
-VIFOREST秘书长吴士怀表示，短周期采伐的木材主要按照生物量定价，用于生产木片、纸浆、能源和板材。相比之下，如果将采伐周期延长至7—15年，并结合采取适当的森林培育措施，树木就能达到更大的直径和更好的材质等级，从而满足深加工需求，生产附加值更高的木制品。
-
-为实现这一转变，需要林地经营者、合作社、加工企业和管理部门加强协调，由此建立稳定的合作关系，保障产品销路和林木种植户的利益。
-
-原材料供需平衡问题也需要进一步厘清。VIFOREST秘书长吴士怀援引越南农业与环境部的数据指出，今年集中连片人工林的木材采伐量预计约为2400万立方米，此外，零星种植树木和林业规划范围外人工林的木材产量约为800万立方米。与此同时，VIFOREST估算，仅木制品、工业板材、木片和木质颗粒四类出口产品，每年就需要近6000万立方米木材原料。
-
-在提高人工林质量的同时，技术和材料创新也是增加产品价值、减少对珍稀天然木材依赖的重要方向。
-
-SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使用的建筑材料，必须同时满足三个条件：供应量充足、价格具有竞争力、质量稳定。
-
-另一个方向是挖掘公共部门的采购需求。武光河表示，公共投资项目，尤其是学校建设项目，可以为国内生产的木制品创造销路。
-
-基于上述实际情况，专家认为，发展国内木材市场应从提高产品质量和竞争力入手，而不能仅停留在动员消费者优先购买越南商品或寄希望于试点计划。企业需要注重改进产品款式、销售价格，确保原材料来源可追溯，同时扩大与经销商、设计单位和客户的合作。
-
-更重要的是，只有将原材料供应、加工和销售等环节紧密衔接起来，市场才能实现可持续发展。当拥有稳定的销路后，企业便有条件签订长期合同，提高符合标准木材的收购价格。这也将成为推动林木种植户延长采伐周期、发展大径材林，并逐步提高人工林经济价值的动力。
-
-標籤：越南、越南木材与林产品协会（VIFOREST）、吴士怀、木材市场、连河木工艺村、木制品、工业板材、木片、木质颗粒、农业与环境部
-
-
----
 ### 进出口额突破1万亿美元，迈向可持续增长
 
 *2026-12-25 11:12｜更新：2026-12-25 14:59*
@@ -480,7 +508,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 然而，在亮眼数据的背后是一幅多维度的图景：规模越大，关于自主性、本地化率以及贸易救济风险的压力就越发凸显。这要求调控工作不仅要保持贸易额的增长势头，更要大力转向主动治理、提升质量和实现可持续发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fpotal-cong-ty-co-phan-cang-hai-phong-phan-dau-dat-tren-57-trieu-tan-hang-hoa-thong-qua-cang-nam-2025-8505741-3090.jpg&q=75"></div><p align="center"><em>进出口额突破1万亿美元，迈向可持续增长。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/potal-cong-ty-co-phan-cang-hai-phong-phan-dau-dat-tren-57-trieu-tan-hang-hoa-thong-qua-cang-nam-2025-8505741-3090.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>进出口额突破1万亿美元，迈向可持续增长。图自越通社</em></p>
 
 纵观2026年出口图景，纺织服装行业成为攻坚克难、巩固内力的突出亮点。尽管国际市场动荡不安、单价下滑、竞争压力激烈且劳动力短缺问题依然存在，全行业出口额仍达到约480亿美元，较2025年增长3.9%，贸易顺差超过210亿美元。越南纺织服装协会（VITAS）常务副主席兼秘书长张文锦分享道，值得关注的是本土企业的自主魄力——其对出口金额的贡献率达到38%至40%，远高于全国约18%的平均水平。
 
@@ -516,7 +544,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 北部地区，强冷空气仍在持续增强。据国家气象水文预报中心称，12月25日清晨，冷空气已影响北部东北面大部分地区，部分地区出现小雨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F1-8481jpeg-9430.jpg&q=75"></div><p align="center"><em>12月25日清晨，河内气温为16摄氏度，预计今晚将迎来严寒天气。图：福厚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/1-8481jpeg-9430.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月25日清晨，河内气温为16摄氏度，预计今晚将迎来严寒天气。图：福厚</em></p>
 
 在白龙尾特区，东北风风力达6级，阵风7级。清晨气温普遍为15至17摄氏度，北部山区为10至13摄氏度。河内今晨气温为16摄氏度。
 
@@ -542,7 +570,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 截至8时30分，各商业银行的美元价格继续大幅下跌。具体而言，越南外贸股份商业银行（Vietcombank）和越南投资与发展股份商业银行（BIDV）公布的美元买入价为2万5770元兑1美元，卖出价为2万6150元兑1美元，较昨天上午均下降80元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fpotal-gia-usd-tien-sat-muc-260001-usd-7914384-4583.jpg&q=75"></div><p align="center"><em>VietinBank巴亭分行正在办理业务。图：陈越／越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/potal-gia-usd-tien-sat-muc-260001-usd-7914384-4583.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>VietinBank巴亭分行正在办理业务。图：陈越／越通社</em></p>
 
 对于人民币，Vietcombank公布的买入价为3826元兑1元人民币，卖出价为3949元兑1元人民币，较12月24日上午均上涨3元。BIDV的人民币买入价为3811元兑1元人民币，上涨2元；卖出价为3958元兑1元人民币，较昨天上涨3元。
 
@@ -560,61 +588,61 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 傍晚时分，胡志明市多条街道已洋溢着浓厚的圣诞气氛。随着夜幕降临，上街的人潮逐渐增多。下班后，不少家庭带着孩子外出游玩，年轻人也相约逛街、聚餐和拍照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9654-9676.jpeg&q=75"></div><p align="center"><em>圣诞节期间，少儿拍照留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9654-9676.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节期间，少儿拍照留念。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9655-8256.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9655-8256.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 胡志明市中心涌现欢度圣诞的人潮。
 
 在胡志明市中心，崛起街、黎利街、黎笋街、阮惠街等街道灯火璀璨。各大购物中心、酒店及商店前，圣诞树、圣诞老人、驯鹿和各种主题布景装饰得格外亮眼。不少小朋友穿上圣诞老人服装，戴着红帽子，兴高采烈地跟随父母上街欢度佳节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9656-5657.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9656-5657.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9657-1218.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9657-1218.jpeg?w=800&ssl=1&quality=75"></div>
 
 民众在钻石广场购物中心前拍照。
 
 市圣母大教堂、市中心邮局及阮文平书香街是圣诞期间许多人选择前往的地点。今年，市圣母大教堂装设了多彩LED灯饰，在市中心格外醒目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9658-8167.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9658-8167.jpeg?w=800&ssl=1&quality=75"></div>
 
 民众在圣母大教堂前参观、拍照，欢度圣诞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9659-5277.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9659-5277.jpeg?w=800&ssl=1&quality=75"></div>
 
 民众在圣母大教堂前留下美好照片。
 
 除了教堂，不少购物中心也举办圣诞游乐活动及文艺表演，成为许多有小孩的家庭在平安夜聚餐、购物和游玩的好去处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9660-95.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9660-95.jpeg?w=800&ssl=1&quality=75"></div>
 
 少儿在左关教堂弥撒结束后表演圣诞舞蹈节目。
 
 胡志明市沿海街区同样洋溢着圣诞气氛。在前滩、后滩一带，海滨街区环境开阔，餐馆和酒店摆设的圣诞树及装饰灯串，为年末街景增添欢乐气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9661-7380.jpeg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9661-7380.jpeg?w=800&ssl=1&quality=70"></div>
 
 众多民众也涌向巴地主教座堂一带，共同感受热闹的圣诞节日气氛。
 
 位于统一街的头顿教堂布置了圣诞马槽、圣诞树、星星及各式装饰灯，营造浓厚的节日气氛。除了参加弥撒，市民和游客也趁此机会前来参观、拍照，感受海滨城市的圣诞气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9665-6021.jpeg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9665-6021.jpeg?w=800&ssl=1&quality=65"></div>
 
 民众在巴地坊游玩、参观。
 
 在土龙木坊，通往富强主教座堂的各条道路上人潮络绎不绝，民众纷纷前来参观，并在灯光璀璨的主题布景旁拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9662-3522.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9662-3522.jpeg?w=800&ssl=1&quality=75"></div>
 
 富强主教座堂在圣诞夜灯火璀璨。
 
 在人群中，居住在胡志明市富利坊的陈垂阳女士兴奋地分享说：“今天这里的天气比较清凉，让圣诞气氛更加欢快。祝大家度过一个平安的圣诞夜，并在新的一年里幸福美满。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9663-5577.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9663-5577.jpeg?w=800&ssl=1&quality=75"></div>
 
 富强主教座堂教区少儿表演圣诞祈祷剧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9664-195.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9664-195.jpeg?w=800&ssl=1&quality=75"></div>
 
 众多教友和民众在教堂观看文艺表演及祈祷剧。
 
@@ -630,11 +658,11 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 12月24日下午，南部气象水文台预测，周末（12月25日至27日）南部地区天气将出现一些变化，12月25日和26日可能出现反季节雷阵雨。12月26日夜间至27日清晨，冷空气向南部地区扩散，可能导致当地气温下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg&q=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
 
 在扩散至南部地区之前，冷空气将从12月24日夜间起影响越南北部天气，自12月25日起使北部各省市出现严寒天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuwobj%2F2026_12_24%2Fimg-5037-2952-5841.jpeg.webp&q=75"></div><p align="center"><em>12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuwobj/2026_12_24/img-5037-2952-5841.jpeg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚</em></p>
 
 ﻿12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚
 
@@ -654,7 +682,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 12月24日上午，在庆和省北金兰坊金兰军港，海军第四区司令部组织将数百吨年货物资与春节礼品集结装船，为即将启程运往长沙特区各个岛屿、服务军民欢度2027丁未年春节的海上航程做好充分准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F1-img-6958-2097-2485.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/1-img-6958-2097-2485.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿干部、战士将春节慰问品搬运上船，准备运往长沙服务军民迎新春。图：国雄
 
@@ -662,7 +690,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 除保障日常生活所需的各类必需品外，本趟航船还搭载了全国各地地方政府、企业及民众赠送给岛上干部、战士和人民的众多新春礼物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F2-img-6924-7956-6381.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/2-img-6924-7956-6381.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿战士们将金橘盆栽及年货物资搬运上船，准备送往长沙供军民过年。图：国雄
 
@@ -672,13 +700,13 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 战士们搬运物资装船现场一些图片。图：国雄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6870-6549.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6870-6549.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6882-4312.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6882-4312.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6926-7139.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6926-7139.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6888-7439.jpg.webp&q=75"></div><p align="center"><em>集结物资装船，准备运往长沙特区各岛屿, 保障军民欢度春节。图：国雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6888-7439.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>集结物资装船，准备运往长沙特区各岛屿, 保障军民欢度春节。图：国雄</em></p>
 
 ﻿集结物资装船，准备运往长沙特区各岛屿, 保障军民欢度春节。图：国雄
 
@@ -694,17 +722,17 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 会议以线下与线上相结合方式举行，与全国各省、市及乡、坊、特区分会场进行连线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2Ftp-go-vuong-du-an-6606-3542.jpg&q=75"></div><p align="center"><em>阮文得同志与阮生日新同志在胡志明市分会场出席会议。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/tp-go-vuong-du-an-6606-3542.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阮文得同志与阮生日新同志在胡志明市分会场出席会议。图：越勇</em></p>
 
 党中央委员、胡志明市市委常务副书记、胡志明市反腐败、反浪费、反消极指委会副主任阮文得主持胡志明市分会场会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2Ftp-go-vuong-du-an-1-2434-8708.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/tp-go-vuong-du-an-1-2434-8708.jpg?w=800&ssl=1&quality=75"></div>
 
 武文明同志与阮福禄同志在胡志明市分会场出席会议。图：越勇
 
 在胡志明市分会场发表讲话时，胡志明市市委常务副书记阮文得表示，2026年，胡志明市市委常务处及胡志明市指委会经常跟进并指导解决1338项工程及项目长期积压的困难和障碍。至今，所有工程及项目均已获得处理方向和指导意见。其中，有1046个项目已获市政府解决所有羁绊，占比78.18%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2Ftp-go-vuong-du-an-2-256-8246.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/tp-go-vuong-du-an-2-256-8246.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市市委常务副书记阮文得在胡志明市分会场发表讲话。图：越勇
 
@@ -712,11 +740,11 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 阮文得同志表示，胡志明市的创新做法之一是成立城市重点工程及项目实施监督工作组，成员包括检查、内政、监察、司法及专业管理机关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2Ftp-go-vuong-du-an-3-1054-8379.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/tp-go-vuong-du-an-3-1054-8379.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市市委常务副书记强调，胡志明市决心继续创新工作方式，提升参谋工作质量，加强指导，全面、务实地落实预防、发现和处理腐败、浪费及消极现象的各项机制。市政府将重点建设廉洁、坚强的党部和政治体系，打造廉洁、效率、效果的政府架构，为胜利落实党中央、党中央政治局各项决议，以及胡志明市党部第一届代表大会（2025—2030年任期）决议作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2Ftp-go-vuong-du-an-4-3109-1644.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/tp-go-vuong-du-an-4-3109-1644.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市市委内政处领导及各位代表在胡志明市分会场出席会议。图：越勇
 
@@ -724,27 +752,91 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 
 ---
-### 胡志明市逾500个品牌“大促销”，优惠高达八成
+### 澳大利亚专家：2026年外交成果为越南在2027年APEC峰会创造动力
 
-*2026-12-24 13:50｜更新：2026-12-24 16:02｜诗红*
+*2026-12-25 14:01*
 
-12月24日上午，胡志明市工商厅在滨城站（地铁1号线）举行2026年“城市名牌大促销——City Sale”系列活动开幕式，汇聚逾500个品牌，优惠幅度高达八成。市人委会副主席张明辉武出席活动。
+据越通社报道， 2026年外交成就表明，越南日益发挥主动、积极贡献和参与塑造地区及国际议程的作用。在此基础上，担任2027年亚太经济合作组织（APEC）东道主，是越南推动地区共识、加强多边合作和提高国际地位的机会。这是澳大利亚国立大学（ANU）科拉尔贝尔亚太事务学院国际关系专业研究生潘春勇在接受越通社驻澳大利亚记者采访时的评价。
 
-开幕式上，市工商厅副厅长阮原方表示，City Sale活动于2026年12月18日至2027年2月5日在全市范围内举行，旨在刺激消费、协助企业销售商品，同时让市民和游客有机会以优惠价格选购优质产品。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/potal-chuyen-gia-tai-australia-dau-an-doi-ngoai-2026-tao-da-cho-viet-nam-tai-apec-2027-3368.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚国立大学（ANU）科拉尔贝尔亚太事务学院国际关系专业研究生潘春勇。图自越通社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9625-8669-9406.jpg&q=75"></div><p align="center"><em>12月24日上午，市人委会副主席张明辉武视察促销展位。图片：黄雄</em></p>
+评价越南2026年对外活动时，潘春勇研究生强调了三大印记。第一，与大国关系继续朝着平衡方向巩固，取得许多务实成果。第二，伙伴网络不断扩展并走向深入。第三，越南在多边事务中的声音和作用日益受到重视，体现在对地区和国际问题的积极贡献。
 
-今年，城市名牌大促销活动在3个地点举行，分别为THISO Mall Sala购物中心（2026年12月18日至2027年1月3日）、SC VivoCity购物中心（2026年12月22日至2027年1月3日）及滨城地铁站（2026年12月24日至2027年1月5日）。重点促销商品包括时装、香水、化妆品、配饰及品牌高档产品。
+这些成果为越南担任2027年APEC东道主创造有利基础。潘春勇研究生表示，这一位置的最大价值不仅在于组织论坛活动，还在于建设有重点、获得成员共识并创造具体合作成果的议程能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9626-2050-1467.jpg&q=75"></div><p align="center"><em>Kte</em></p>
+越南已有顺利起步。2027 APEC“越南年”主题和三大优先，包括提高生产率、推动贸易和投资、增强自主能力和提高生活质量，获得了全部21个成员经济体的支持。
 
-12月24日中午，消费者选购各类促销商品。图片：黄雄
+为发挥东道主作用并继续提高国际地位，潘春勇研究生认为越南需重视三个方向。首先，发挥桥梁作用，推动大国对话。接着，运用协调《全面与进步跨太平洋伙伴关系协定》（CPTPP）经验推动APEC框架内经济合作。同时，加强与东盟协调，从而发挥地区共同声音和中心作用。
 
-此外，市工商厅还推行“一码多触点”、“一触点多优惠”等模式，将促销资讯与数码支付服务相结合，逐步构建购物、消费与服务互联互通的生态体系。市民和游客可通过Zalo或Viettel Tammi扫描“Shopping Season in Vibrant HCMC”二维码，查询优惠资讯。
+谈及海外越南学者和专家对2027 APEC“越南年”的贡献，潘春勇研究生认为这支力量可通过政策咨询和二轨外交发挥作用。
 
-阮原方副厅长表示，活动始终坚持促销优惠务实、公开、透明，保障消费者权益。市政府期望City Sale不仅能促进消费、推广品牌及推动就地出口，还能将购物发展成为特色旅游产品，进一步提升本市的吸引力及其在国际购物版图上的地位。
+他表示，当越南担任APEC东道主时，国际社会对越南的关注将增加。凭借对越南的了解和在国际学术环境中的活动经验，海外越南专家、学者可帮助国际友人更清楚了解越南在APEC的政策、发展目标和优先事项，从而为传播一个活跃、开放和负责任的越南形象作出贡献。
 
-標籤：胡志明市、城市名牌、名牌促销、City Sale、工商厅、滨城站、地铁1号线、THISO Mall Sala、SC VivoCity、消费刺激
+此外，二轨外交通过非正式对话交流活动支持正式合作进程，也是重要贡献渠道。在APEC框架内，该网络通过太平洋经济合作理事会（PECC）和APEC研究中心网络等机制开展。
+
+潘春勇研究生强调，通过各论坛、研讨会和学术交流活动，越南学者可贡献将越南想法、倡议尽早纳入讨论，同时接收国际伙伴反馈。这些贡献将支持东道主筹备工作，推动共识并面向2027 APEC“越南年”切实合作成果。
+
+標籤：越南、海外越南学者和专家、2027 APEC“越南年”、潘春勇、2027年亚太经济合作组织（APEC）、澳大利亚国立大学（ANU）、科拉尔贝尔亚太事务学院、《全面与进步跨太平洋伙伴关系协定》（CPTPP）、澳大利亚
+
+
+---
+### 马来西亚提高网络安全警戒级别
+
+*2026-12-25 13:38*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/anh-an-ninh-mang-564.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
+
+据越通社报道，12月24日，在马来西亚将国家网络安全警戒级别从“中等”上调至“警戒”的背景下，马来西亚个人数据保护委员会呼吁各机构和民众加强个人数据保护措施。
+
+越通社驻马来西亚记者援引主管部门通报称，此举旨在应对日益复杂的网络安全风险，包括人工智能（AI）滥用等风险。马来西亚个人数据保护委员会强调，各机构和企业必须审查安全系统的有效性，严格遵守《2010年个人数据保护法》（第709号法案）规定，特别是个人数据保护原则（第9条）和数据泄露事件通报义务（第12B条）。该机构重申将加强监管并查处违规行为。
+
+有关方面警告称，个人数据泄露可能导致身份盗用、冒名顶替和金融欺诈等严重后果。
+
+此前，12月22日，马来西亚通信及多媒体委员会（MCMC）与国家网络安全局（NACSA）发布联合建议，指导民众和机构提升网络防御能力。建议措施包括使用强密码、启用多因素身份验证（MFA）、不共享OTP/TAC验证码、警惕可疑链接，以及为数据和支付交易准备备份方案。
+
+针对国家安全担忧，部分马来西亚议员呼吁政府制定专门的数据主权法案，并核查公共数据在云计算平台上的存储情况。
+
+標籤：马来西亚、网络安全警戒级别、马来西亚个人数据保护委员会、人工智能（AI）滥用、《2010年个人数据保护法》（第709号法案）、马来西亚通信及多媒体委员会（MCMC）、国家网络安全局（NACSA）、数据主权法案、西贡解放日报
+
+
+---
+### 推动国内木材市场朝可持续方向发展
+
+*2026-12-25 13:19*
+
+越通社河内——目前，越南国内木材市场规模预计约为50亿美元，仍有较大的增长空间，并正在迎来成为越南木材产业新增长动力的机遇。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/potal-tao-da-tang-truong-kinh-te-tuyen-quang-tu-nhung-dong-luc-moi-172511440-9224472-8399.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国内木材市场规模预计约为50亿美元，仍有较大的增长空间。图自越通社</em></p>
+
+越南木材与林产品协会（VIFOREST）秘书长吴士怀表示，越南人口超过1.02亿，国内木材市场目前规模预计约为50亿美元。如果保持年均7-9%的增长速度，到2030年，市场规模有望达到70亿至77亿美元。
+
+木材的使用需求日益多样化，不仅应用于家庭家具领域，还逐步拓展至酒店、度假区、公共工程和建筑材料等领域。
+
+然而，一个矛盾的现象是，越南企业已将木制品出口至167个国家和地区，成功进入多个要求严格的市场，但在开拓国内消费者方面仍存在局限。部分原因在于，企业尚未充分研究消费者的喜好，在产品款式和设计方面的创新力度不足，也尚未与国内分销体系建立紧密联系。
+
+河内市连河木工艺村的实际情况表明，一些生产单位正逐步调整生产方式，以适应市场需求。丹凤木业股份公司副总经理黎飞战表示，许多生产单位已转向生产雕刻较少的家具，将天然木皮与人工林木材制成的基材相结合，如拼接木材和胶合板等。
+
+除市场问题外，原材料供应的质量和结构也是需要解决的瓶颈之一，以提升木材产业的价值。
+
+VIFOREST秘书长吴士怀表示，越南目前拥有约250万公顷相思树人工林，是木制品、工业板材、木片和木质颗粒等产品的重要原料来源。然而，木片价格上涨正促使许多林木种植户缩短采伐周期。过去，相思树通常在生长7—8年后采伐，而如今，不少林地中的树木仅生长3—5年便被采伐。
+
+VIFOREST秘书长吴士怀表示，短周期采伐的木材主要按照生物量定价，用于生产木片、纸浆、能源和板材。相比之下，如果将采伐周期延长至7—15年，并结合采取适当的森林培育措施，树木就能达到更大的直径和更好的材质等级，从而满足深加工需求，生产附加值更高的木制品。
+
+为实现这一转变，需要林地经营者、合作社、加工企业和管理部门加强协调，由此建立稳定的合作关系，保障产品销路和林木种植户的利益。
+
+原材料供需平衡问题也需要进一步厘清。VIFOREST秘书长吴士怀援引越南农业与环境部的数据指出，今年集中连片人工林的木材采伐量预计约为2400万立方米，此外，零星种植树木和林业规划范围外人工林的木材产量约为800万立方米。与此同时，VIFOREST估算，仅木制品、工业板材、木片和木质颗粒四类出口产品，每年就需要近6000万立方米木材原料。
+
+在提高人工林质量的同时，技术和材料创新也是增加产品价值、减少对珍稀天然木材依赖的重要方向。
+
+SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使用的建筑材料，必须同时满足三个条件：供应量充足、价格具有竞争力、质量稳定。
+
+另一个方向是挖掘公共部门的采购需求。武光河表示，公共投资项目，尤其是学校建设项目，可以为国内生产的木制品创造销路。
+
+基于上述实际情况，专家认为，发展国内木材市场应从提高产品质量和竞争力入手，而不能仅停留在动员消费者优先购买越南商品或寄希望于试点计划。企业需要注重改进产品款式、销售价格，确保原材料来源可追溯，同时扩大与经销商、设计单位和客户的合作。
+
+更重要的是，只有将原材料供应、加工和销售等环节紧密衔接起来，市场才能实现可持续发展。当拥有稳定的销路后，企业便有条件签订长期合同，提高符合标准木材的收购价格。这也将成为推动林木种植户延长采伐周期、发展大径材林，并逐步提高人工林经济价值的动力。
+
+標籤：越南、越南木材与林产品协会（VIFOREST）、吴士怀、木材市场、连河木工艺村、木制品、工业板材、木片、木质颗粒、农业与环境部
 
 
 ---
@@ -754,7 +846,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 2025年《人口法》自2026年7月1日起施行。该法增设了与生育和子女养育直接相关的政策。生育第二个孩子的女性劳动者可享受7个月产假，男性劳动者可享受10个工作日的陪产假。部分生育女性群体可获得经济补助，其中包括35岁前生育两个孩子的女性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fpotal-nghe-an-tao-dong-luc-moi-nang-cao-chat-luong-dan-so-4155.jpg&q=75"></div><p align="center"><em>人口政策旨在确保每一个出生的孩子都能得到悉心照料、接受良好教育并实现全面发展。图片：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/potal-nghe-an-tao-dong-luc-moi-nang-cao-chat-luong-dan-so-4155.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>人口政策旨在确保每一个出生的孩子都能得到悉心照料、接受良好教育并实现全面发展。图片：越通社</em></p>
 
 据越通社报道，越南人口日迎来65周年（1961年12月26日-2026年12月26日）之际，人口工作也面临着新的挑战。生育水平持续低于更替水平，人口老龄化进程不断加快，提高人口素质的要求日益迫切。自2026年7月1日起施行的《人口法》及相关指导性文件，正逐步将应对上述问题的各项政策具体化。
 
@@ -794,7 +886,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 通过与1022热线联动的“情义快速响应小组”模式，已协助1748个家庭在家办理去世登记摘录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fda-ho-tro-nguoi-dan-lam-thu-tuc-khai-tu-tai-nha-2856png-49.jpg&q=75"></div><p align="center"><em>该模式旨在协助民众在家办理死亡登记手续。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/da-ho-tro-nguoi-dan-lam-thu-tuc-khai-tu-tai-nha-2856png-49.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>该模式旨在协助民众在家办理死亡登记手续。图：胡志明市公安</em></p>
 
 12月25日，胡志明市公安通报了与1022热线联动的“情义快速响应小组”模式实施成果。该模式协助民众在家办理死亡登记手续。
 
@@ -818,7 +910,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 根据新规，证券、电子商务、社交网络等平台账户须在2026年12月31日前与国家电子身份识别应用程序VNeID完成绑定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fvneid-050626-5251.jpg&q=75"></div><p align="center"><em>民众在VNeID应用程序上体验多项便民数字化服务。图：越通社供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/vneid-050626-5251.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众在VNeID应用程序上体验多项便民数字化服务。图：越通社供图</em></p>
 
 政府于2026年8月13日颁布的第320号《议定》补充规定，隶属11个领域的数字平台电子交易账户必须与VNeID应用程序上的电子身份识别账户进行绑定和实名认证。
 
@@ -848,67 +940,9 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
-
-
----
-### 圣诞节当天金价每两维持1亿3550万元高位
-
-*2026-12-25 10:15｜海安*
-
-12月25日上午，在昨日每两上涨100万元、重回本周初价位后，SJC金条买卖挂牌价每两稳定在1亿3150万元至1亿3550万元。国际金价则交投于每盎司3637美元之间，主要受美元走势降温以及美中两国延长贸易休战协议支撑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fanh-216vang-6757.jpg&q=75"></div><p align="center"><em>现货黄金价格报每盎司3637.04美元，上涨11.4美元。图：新华社/越通社供图</em></p>
-
-截至12月25日上午8时36分，西贡金银珠宝公司（SJC）的金条挂牌价买入和卖出每两分别为1亿3150万元至1亿3550万元，与开盘前价格持平。
-
-在昨日交易时段，SJC买卖双向均每两上调100万元，恰好收复周二交易日的跌幅，使金条价格重返本周一早盘水平。DOJI集团、富润金银珠宝股份公司（PNJ）以及保信孟海公司均报出同等价格；富贵金银珠宝集团买入价为1亿3100万元，保信明珠公司买入价为1亿.3040万元，两者卖出价均为1亿3550万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2F1-vang13-5349.jpg&q=55"></div>
-
-媚红金店的黄金买卖价差低于其他品牌
-
-在胡志明市，媚红金店是大型黄金经营企业中今早唯一调价的单位，在昨日每两上涨100万元后，今早买卖双向每两下调20万元，报1亿3380万元至1亿3530万元。尽管如此，媚红金店的买入价仍比SJC每两高出230万元，卖出价则低20万元，买卖价差保持在150万元。
-
-与此同时，SJC品牌的1至5钱规格99.99%金戒指继昨日买卖双向均上涨100万元后，今日维持在1亿3130万元至1亿3530万元。富贵金银珠宝集团金戒指挂牌价为1亿3100万元至1亿3450万元；保信明珠为1亿3040万元至1亿3440万元；DOJI集团为1亿3000万元至1亿3400万元。PNJ金戒指昨日涨幅最为显著，每两大幅上涨150万元，升至1亿2600万元至1亿3050万元，但卖出价仍比SJC金戒指低近500万元。
-
-尽管金条价格已回升至本周初水平，但若投资者于周一早盘以1亿3550万元的价格购入，目前回售给SJC仍将亏损400万元，恰好相当于当前的买卖价差。因此，选择不同的回购渠道会产生显著收益差异：若回售给媚红金店，亏损额仅为170万元；而若在保信明珠回售，亏损额则高达510万元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2F2-bang-gia-niem-yet-vang-sjc-sang-25-12-3149.jpg&q=75"></div><p align="center"><em>2-Bảng giá niêm yết vàng SJC sáng 25-12.jpg</em></p>
-
-12月25日上午SJC黄金挂牌价格表。截图
-
-在国际市场方面，截至今日（越南时间）上午8时36分，现货黄金价格报每盎司3637.04美元，较前一交易日上涨11.4美元，涨幅达0.31%；昨日盘中贵金属价格一度冲高至3663.3美元。按越南外贸股份商业银行（Vietcombank）美元卖出汇率（每美元为2万6340元）折算，国际金价每两约合1亿1550万元（未含税费），较SJC金条卖出价低约2000万元。
-
-標籤：西贡金银珠宝公司（SJC）、金条、挂牌价、国际金价、媚红金店、DOJI集团、富润金银珠宝股份公司（PNJ）、保信孟海公司、99.99%金戒指、富贵金银珠宝集团
-
-
----
-### 胡志明市将改造160个街市 以提升服务质量
-
-*2026-12-25 09:38｜黄雪、天长 / 《新闻与民族报》*
-
-胡志明市已制定计划，拟在2026—2030年阶段改造升级160个街市并新建23个街市；同时大力推进数字化转型，提高商品与服务质量，改善营商环境，以吸引更多客流并满足民众消费购物需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fanh-chobenthanh-1596.jpg&q=75"></div><p align="center"><em>滨城市场是吸引众多国内外游客及本地市民前来购物的知名传统街市。</em></p>
-
-12月24日下午，在胡志明市人委会与市委宣教处配合举办的社经问题新闻发布会上，市工商厅通报了旨在服务2027丁未年春节购物需求的传统街市整饬与升级工作情况。
-
-胡志明市工商厅代表告知，全市现有405个街市，其中包括402个民生街市以及平田、守德、福门3个大型集散市场。其中，对现有街市进行修缮、改造和升级获确定为重点优先任务之一。
-
-胡志明市工商厅已向市人委会上呈2026—2030年阶段街市系统发展计划草案。据此，全市确定改造升级160个街市，重点涵盖地面、楼板、遮雨棚、街市大厅及消防灭火系统等工程项目；同时投资新建23个街市。
-
-胡志明市工商厅代表表示，在现代商业业态与电子商务迅猛发展的背景下，传统街市的升级改造不仅局限于改善基础设施硬件，还必须与创新管理模式、提升商品服务品质及优化市民购物体验紧密结合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2F1-hopbao-1152.jpg&q=75"></div>
-
-12月24日下午新闻发布会现场。
-
-目前，传统街市在生鲜食品供应能力、社区凝聚力以及地方文化特色等方面依然具备独特优势。若能获得合理的资金投入、科学组织与规范管理，传统街市完全可以打造成为胡志明市兼具购物、文化体验与特色旅游魅力的城市名片。
-
-標籤：胡志明市、街市系统、市工商厅、市人委会、电子商务、传统街市、文化体验、特色旅游魅力、购物、平田
 
 
 ---
@@ -918,7 +952,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 胡志明市东盛乡公安侦破一个跨区盗狗团伙，并在扩大调查过程中，发现涉及非法买卖及组织使用毒品的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9605-8512-2977.jpeg&q=75"></div><p align="center"><em>警方起诉并羁押11人展开调查。市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9605-8512-2977.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方起诉并羁押11人展开调查。市公安厅供图</em></p>
 
 12月23日，胡志明市公安厅表示，调查警察机关已立案，并对11名嫌犯作出起诉决定及签发暂时羁押令，罪名包括“盗窃财产”、“非法买卖毒品”及“组织非法使用毒品”。
 
@@ -928,7 +962,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 2026年11月，东盛乡公安与泰安坊公安配合检查时，发现涉案人正向阮文兴兜售狗只，当场查获4只狗。警方随后检查阮文兴的住所，再发现3只狗及相关工具。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9606-7153-6776.jpeg&q=75"></div><p align="center"><em>P_luat</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9606-7153-6776.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>P_luat</em></p>
 
 警方查获的赃物。市公安厅供图
 
@@ -948,7 +982,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 12月23日，胡志明市公安厅通报称，该厅调查警察机构已对犯下“非法提供或使用计算机网络、电信网络信息”罪名的TikTok账号“三煌（封杀）” (“Tam Hoàng (Phong Sát)”）运营者范鸿峰（1979年出生，常住在西宁省隆干乡，现居住在胡志明市茉莉园坊）作出嫌犯起诉《决定》并执行暂拘令。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100-5271-163.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100-5271-163.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市公安厅依法对范鸿峰作出起诉并暂拘。图：胡志明市公安厅提供
 
@@ -958,7 +992,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 警方调查核实，自2024年起，范鸿峰建立并运营上述账号，陆续发布多条视频打造“江湖老大”形象，企图令他人产生畏惧心理。截至警方核查时，该账号已积累逾2万2400名粉丝，累计有22万3200次点赞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668-3064-421.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668-3064-421.jpg?w=800&ssl=1&quality=75"></div>
 
 公安正对范鸿峰录取口供，为调查工作服务。图：胡志明市公安厅提供
 
@@ -967,32 +1001,6 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 根据依法收集的材料与证据，胡志明市公安厅调查警察机构已正式立案侦查、起诉嫌犯，并对范鸿峰实施暂拘令。目前，该案正在进一步扩大查并依法处理中。
 
 標籤：胡志明市、公安部、胡志明市公安厅、刑警科、网络空间、违法犯罪活动、网络黑帮、网络巡查、排查整治、严厉打击
-
-
----
-### 涉嫌受贿逾1220亿元及50万美元，原春和坊人委会副主席被起诉并拘押
-
-*2026-12-23 10:59｜阮新*
-
-一名曾任胡志明市春和坊干部的人员，因涉嫌受贿罪被批准起诉并执行临时拘押，另有两人一同被拘押。此案涉及行贿、受贿金额超过1220亿元及50万美元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075004-2727-8066.jpg&q=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
-
-三名嫌疑人分别为：陈氏蓉（1968年出生，常住河内市安和坊），涉嫌行贿罪；范明俊，（1988年出生，常住胡志明市吉莱坊）及黎明俊英，后者曾任春和坊人委会副主席，涉嫌受贿罪。
-
-此前，胡志明市公安厅刑事警察处在调查过程中发现，有关人员涉嫌通过行贿、受贿行为，非法干预行政档案及行政手续的办理过程，企图影响相关事项的处理结果。
-
-根据初步调查，陈氏蓉专门物色并收购地理位置优越、价值较高，且已通过具有法律效力的法院判决处理的房屋、土地资产，随后办理申请土地使用权证书的相关手续。
-
-为了使有关申请档案尽快获得处理，陈氏蓉与范明俊及其他相关人员勾结，向其行贿，涉案金额超过1220亿元及50万美元。
-
-胡志明市公安厅调查警察机关目前正进一步扩大调查范围，查明各嫌疑人的犯罪行为、具体角色及责任，同时调查相关个人和组织，以依法处理。
-
-胡志明市公安厅呼吁涉案个人、组织，或掌握案件相关信息者，主动前往胡志明市公安厅刑事警察处报案，并提供相关信息及资料，以配合调查。
-
-涉及违法犯罪行为的人员应主动向调查机关交代情况、配合调查并积极采取措施弥补损失，以争取获得法律规定的宽大处理政策。
-
-標籤：陈氏蓉、范明俊、胡志明市公安厅、刑事警察、胡志明市、春和坊、黎明俊英、原坊人委会副主席、行政手续
 
 
 ---
@@ -1764,7 +1772,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道，岁末之际，岘港处处洋溢着绚丽的圣诞色彩与喜迎2027年新年的节日装饰。从韩江两岸、教堂、机场到各大旅游区，丰富多样的节庆空间吸引了众多市民和游客前来打卡游玩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9633-6888-1780.jpeg&q=75"></div><p align="center"><em>岘港盛装迎圣诞 预计2026年接待游客近2000万人次。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9633-6888-1780.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>岘港盛装迎圣诞 预计2026年接待游客近2000万人次。图自越通社</em></p>
 
 在龙桥东岸，一棵高近20米的圣诞树及璀璨灯光秀已成为市民和游客的热门相聚点。浓厚的节庆氛围也蔓延至各座教堂。
 
@@ -2034,7 +2042,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -2160,7 +2168,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
@@ -2172,7 +2180,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
@@ -2236,7 +2244,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
 
@@ -2314,7 +2322,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：塞尔维亚、军工厂爆炸、遇难人数、贝尔格莱德、巴里奇地区、“第一火花”军工厂、西贡解放日报
 
@@ -2650,129 +2658,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 胡志明市汤圆飘香迎冬至
-
-*2026-12-22 08:31｜更新：2026-12-22 16:43｜趣儿*
-
-民间素有“冬至大过年”之说。12月22日冬至当天一早，胡志明市各街市专门售卖汤圆的小摊格外热闹，不少市民趁着节日选购汤圆，准备与家人共享应节美食，处处洋溢着浓浓的节日气氛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_22%2Fc0984894-0a2a-45f6-88b2-6fae433e5e38-2849-834.jpeg&q=75"></div><p align="center"><em>华人汤圆小摊前，顾客选购汤圆。</em></p>
-
-汤圆是冬至不可或缺的传统应节食品，圆圆的外形寓意团圆美满。对胡志明市华人家庭而言，冬至不仅是共享美食的节日，更是阖家团聚、联络亲情的重要时刻。这一代代延续下来的节庆习俗，体现了华人对中华传统文化的珍视，也让团圆的美好寓意融入日常生活。
-
-除了传统的节庆食品，现代人也通过手机传递冬至祝福。打开手机，各种冬至问候与祝福图片映入眼帘，其中以造型圆润、表情俏皮的“可爱”汤圆图案最为常见，搭配“冬至快乐”“阖家团圆”等温馨字句，让人感受到浓浓的节日暖意。亲友之间互送祝福，线上线下相互呼应，也为传统冬至增添了几分趣味与温馨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_22%2F30126f38-102e-4ce7-b189-19de414da12d-3370-6625.png&q=75"></div><p align="center"><em>Nguoi_hoa</em></p>
-
-郑氏宗祠为冬至祭祖准备汤圆。
-
-为迎接冬至，不少甜品店及汤圆小摊早在节前几天便开始忙碌起来。部分专营甜品的店铺甚至在冬至当天只售卖汤圆。许多小贩提前备料，一家人齐上阵，揉粉、搓圆、包馅、捏制，各司其职，为应付节日期间的需求而忙得不亦乐乎。
-
-冬至前夕的12月21日晚，鸣凤坊陈贵街、杜玉石街及平泰坊森德街一带已率先热闹起来。尤其是陈贵街靠近白铁街市的一段，沿街约有近10个汤圆小摊。部分小摊为了让顾客品尝到新鲜制作的汤圆，现场包馅、下锅烹煮，摊前热气腾腾，吸引不少路人驻足选购。
-
-当晚约9时，陈贵街一家经营汤圆数十年的华人小摊前，仍有不少顾客排队等候。尽管需要等待，顾客们依然乐意购买。其中，有些顾客早在数日前便已预订，专程前来取货；也有市民趁着节前热闹的气氛，临时前来选购汤圆应节。
-
-汤圆口味丰富，包括芝麻、花生、红豆及绿豆馅，每粒售价8000元。至于小巧玲珑、没有馅料的小汤圆，则按勺出售，每勺1万元。除了汤圆，小摊还售卖年糕、金黄片糖及甜大包等传统应节食品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_22%2Fcc8d4f90-5aee-48bf-86b4-5f2fbe84c696-587-3223.jpeg&q=75"></div>
-
-小汤圆每勺售价1万元。
-
-一颗颗热乎乎、圆滚滚的汤圆，配上香浓椰汁和芝麻，入口软糯香甜，令人食指大动。对华人而言，冬至吃汤圆不仅是味蕾上的节日享受，更承载着团圆、祈福的美好寓意。无论是家人围坐共享汤圆，还是通过手机向亲友送上节日祝福，都传递着团圆与关怀。通过家庭聚餐、传统食品制作及节庆习俗的延续，华人社区将中华传统文化一代接一代传承下来，让传统节日融入日常生活，也让浓厚的乡情与文化根脉得以延续。
-
-標籤：冬至、汤圆、胡志明市、鸣凤坊、陈贵街、杜玉石街、平泰坊、森德街、白铁街市、华人习俗
-
-
----
-### 胡志明市卫生厅公布2026年卫生医疗领域十大突出成就
-
-*2026-12-24 13:00｜诚山*
-
-2026年是胡志明市合并后在全新发展空间中全面运作的第一年。这一年，胡志明市卫生医疗领域取得多项重要进展，从完善民生保障政策、巩固基层医疗、投资基础设施，到发展高端医疗技术、推进数字化转型，旨在提升民众医疗保健服务质量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2F10-thanh-tuu-y-te-4431-1257.jpg&q=75"></div><p align="center"><em>黎文盛医院医生为高龄人看诊。（图：医院提供）</em></p>
-
-12月24日，胡志明市卫生厅公布2026年卫生医疗领域十大突出成就，记录本市在建设现代化、公平、人文且日益贴近民众的医疗卫生体系过程中取得的成果。具体如下：
-
-胡志明市将从2027年1月1日起，把100%医保缴费补助政策扩大至年满60岁至65岁以下的人群；同时为多次捐血者、稀有血型者及家境贫困的透析患者提供支持，并实施医疗卫生人力资源发展政策。
-
-加强高层级医院与门户医院及11个区域医疗中心之间的技术转移和专业支持，让芹耶、昆岛及濠庄等地居民能够在当地接受专科医疗服务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivpawv%2F2026_12_24%2F1000010038-3341-9264.jpg.webp&q=75"></div>
-
-民众在慈裕医院第二分院接受血液透析。（图：医院提供）
-
-截至12月23日，全市共有1120万943人接受健康检查及筛查，覆盖率达91.76%，标志着医疗卫生工作从以疾病治疗为主，转向主动开展民众健康照护与管理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivpawv%2F2026_12_24%2F1000010039-7268-8398.jpg.webp&q=75"></div>
-
-安平医院医生接待前来进行健康检查的民众。（图：医院提供）
-
-推动62家医院与168个医疗站建立联系；安排79名医生轮流前往37个人力不足的医疗站支援；在136个坊、乡成立384支持续性健康照护队伍，初步为5万9496民众开展健康管理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivpawv%2F2026_12_24%2F1000010040-4268-9114.jpg.webp&q=75"></div>
-
-胡志明市市委副书记阮福禄与前往37个医疗站提供支援的79名医生合影留念。（图：安平）
-
-多项重点医疗工程动工；批准2026年至2030年期间投资216个项目，总投资额逾96.356万亿元，目标是到2030年实现每万人拥有38张病床。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivpawv%2F2026_12_24%2F1000010041-3015-8578.jpg.webp&q=75"></div><p align="center"><em>图：西贡解放报</em></p>
-
-获卫生部批准在越南首次开展多项高端医疗技术，包括胎儿介入性心导管术、院前体外循环辅助心肺复苏（E-CPR）以及脑干听觉植入电极手术。另有3家公立医院达到国际标准。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivpawv%2F2026_12_24%2F1000010042-5945-4971.jpg.webp&q=75"></div><p align="center"><em>慈裕医院开展一例胎儿介入性心导管手术。</em></p>
-
-已有850万民众在“数字公民”应用程式上建立电子健康档案；47家医院实现诊疗数据连接与同步，为以数据为基础的医疗卫生管理奠定基础。
-
-健全预防医学体系，成功处置协福乡脑膜炎球菌病聚集性病例；组建220支市级及基层快速应对队伍，提升应对突发公共卫生事件的能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivpawv%2F2026_12_24%2F1000010043-292-7039.jpg.webp&q=75"></div>
-
-国际检疫人员在新山一机场对入境人员进行卫生检疫。
-
-在全市发展74个卫星急救站；力争到2030年，救护车抵达现场的时间在市区控制在8分钟以内，在农村地区控制在15分钟以内。
-
-按照多层级、多极点、多中心模式重组医疗卫生体系；将食品卫生安全分局并入卫生厅，加强食品安全保障、预防医学与社群健康照护之间的协调配合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbpivpawv%2F2026_12_24%2F1000010044-1371-6590.png.webp&q=75"></div>
-
-胡志明市卫生厅厅长曾志尚副教授、博士、医生表示，2026年的十大突出成就不仅是值得肯定的成果，也是本市医疗卫生干部职工队伍的责任精神、敬业奉献、创新愿望及不懈努力的结晶。今天取得的成果既是未来发展的基础，也意味着整个行业在2027年及未来期间将肩负更大的责任。
-
-本市医疗卫生部门将继续坚定建设公平、优质、高效、现代化和人性化医疗卫生体系的目标；打造一个不仅善于治病、更主动维护民众健康的医疗体系；不仅追求医学领域的新高峰，也贴近民众，为社区中的每一位居民提供健康照护。
-
-標籤：胡志明市卫生厅、2026年十大突出成就、医保政策扩大、医疗支持、高端医疗技术、健康检查、基层医疗卫生、医疗站医生支援机制、医疗基础设施、电子健康档案
-
-
----
-### 党中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁
-
-*2026-12-21 20:58*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Ftct-vhn-3472-6034.jpg&q=75"></div><p align="center"><em>越南党中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁。图自越通社</em></p>
-
-据越通社报道，12月21日下午，党中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。
-
-陈锦秀常务书记表示珍视并高度评价王沪宁主席在不同岗位上一直关心、支持推动越中两党、两国关系发展，祝贺中国共产党第二十届中央委员会第五次全体会议成功举办。
-
-王沪宁主席祝贺并高度评价越南近年来取得的新成就，特别是在整党建党和精简机构工作中取得的进展，同时分享了中国近期情况，特别是二十届五中全会关于推动全面从严治党的新点。
-
-陈锦秀常务书记表示，2026年是越南落实越南党十四大决议的开局之年，整个政治体系和全国人民均以高度决心实现“两个百年目标”。以苏林总书记、国家主席为首的越南共产党中央委员会、中央政治局、中央书记处不断发扬团结协作精神，深化认识，统一行动，集中领导、有效落实革新、精简政治体系，提高其运行效率的主张政策；落实越南共产党在提升领导、执政能力和党及国家机关运行质量方面的四大战略转变；统一治理发展空间，有效发挥国家资源；确立基于生产率、知识、技术和人的发展模式；主动预防、提高抗风险能力、适应能力和牢牢保卫国家。
-
-陈锦秀常务书记还分享了近年来整党建党、自我革新工作的重要成果和突破性措施以及越南党十四大及二中、三中、四中全会重点内容，希望双方加强在走向社会主义建设过程中的理论和实践交流。
-
-王沪宁主席建议双方有效落实两位总书记、国家主席共识以及党渠道合作机制，继续深化党建和国家发展经验交流。他强调，中国愿支持、分享经验，帮助越南建设越南共产党博物馆，迎接越南共产党成立100周年，共同努力使两党、两国关系日益深入发展，为两国人民带来切实利益。
-
-標籤：陈锦秀、王沪宁、越南党中央书记处常务书记、中国全国政协主席、越中关系、整党建党、精简机构、越南党十四大、二十届五中全会、越南共产党博物馆
-
-
----
 ### 拟试点按需接送巴士服务
 
 *2026-12-24 21:54｜锦雪*
 
 12月24日下午，胡志明市市委宣教处与胡志明市文体厅配合举行新闻发布会，通报胡志明市经济社会相关情况。发布会由胡志明市市委宣教处副主任曾友锋、胡志明市文体厅副厅长阮玉回共同主持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg&q=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
 
 胡志明市公安厅社会秩序行政管理警察科副科长胡氏领上校表示，情义快速响应小组通过连接1022热线，协助民众在家办理死亡登记，是行政改革工作与“民运巧手”运动相结合的转折点，推动服务模式从等待民众前来提交卷宗，转向主动上门服务。
 
@@ -2827,3 +2719,73 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 12月23日约17时45分，搜寻人员在德克乡462林区发现并接近这名女游客。当日约18时30分，女游客被安全带出森林，并被送往医院检查身体，之后返回住宿地点。
 
 標籤：芒登森林、外国女游客、迷路获救、广义省、芒登乡人委会、玉礼山、昆图朗村、德克乡、广义省林检分局、西贡解放日报
+
+
+---
+### 金瓯机场完成升级改造后迎来首批航班
+
+*2026-12-24 17:34*
+
+12月24日上午，越南航空港总公司与越南航空公司及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-cang-hang-khong-ca-mau-don-nhung-chuyen-bay-dau-tien-sau-nang-cap-mo-rong-9243035-1529.jpg&q=75"></div><p align="center"><em>金瓯机场完成升级改造后迎来首批航班。图自越通社</em></p>
+
+据越通社报道，12月24日上午，越南航空港总公司（ACV）与越南航空公司（Vietnam Airlines）及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
+
+历经一年多施工后，总投资超过2.39万亿元的金瓯机场扩建升级项目自2026年12月24日起正式竣工并恢复运营，标志着当地航空交通基础设施取得重要突破，有助于金瓯省破除互联互通障碍，满足人民出行需求，为经济社会发展注入新动力。
+
+越南航空港总公司副总经理陈英羽在首航欢迎仪式上表示，金瓯机场在全省乃至九龙江平原的交通体系中占据重要地位，有助于将越南最南端地区与全国各经济、文化和旅游中心紧密相连。
+
+当天上午，金瓯机场连续迎来了三家航空公司的首航航班，包括越南航空公司从胡志明市飞往金瓯的首航航班、越南服务航空公司（VASCO）从胡志明市飞往金瓯的首航航班，以及越凤凰航空（VietPhoenixAir）从首都河内飞往金瓯的首航航班。
+
+在2026年12月24日至31日期间，金瓯—胡志明市往返航线执行每周4班，其中3班由空客A321执飞，1班由ATR72执飞。自2027年1月1日起，将增至每日2班，1班使用空客A321机型执飞和1班使用ATR72机型执飞。开航初期单程票价为85万元起（含税费）。
+
+将载客量更大的机型投入商业运营将大幅缩短出行时间，同时拓展“地角”地区与全国各大经济中心之间的客货运输能力。
+
+金瓯省人委会副主席吴武升表示，金瓯机场今日恢复运营并举行首航欢迎仪式是推介当地形象、潜力与优势的良好契机，为全省吸引资金投向可再生能源、工业区基础设施、旅游、海港服务及物流等领域创造了有利条件。
+
+標籤：金瓯机场、升级改造、首批航班、越南航空港总公司（ACV）、越南航空公司（Vietnam Airlines）、金瓯省人委会、陈英羽、越南服务航空公司（VASCO）、越凤凰航空（VietPhoenixAir）、空客A321
+
+
+---
+### 中文招聘需求飙升，薪资高出10%至40%
+
+*2026-12-24 16:49｜红昭*
+
+根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fkysu-262-8257jpg-6953.jpg&q=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
+
+需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
+
+在北宁省，根据该省就业服务中心的统计，2026年前三个月，企业须招聘的近6万名劳动者中，约有1万个岗位要求具备外语能力，占17%，且以中文为主。这些岗位大多涉及工厂运营以及与企业负责人直接沟通。然而，由于多家工厂同时有招聘需求，劳动力供给难以满足用工要求。
+
+在生产、技术和商业领域，要求具备中文能力的岗位薪资比不要求外语的同等岗位高出10%至40%。
+
+收入差距在职场新人群体中尤为明显。在相同职务和工作年限下，要求具备中文能力的岗位，在经验不满一年群体中的薪资高出23%，在拥有1至3年经验群体中的薪资则高出20%。
+
+然而，随着工作年限增加，薪资优势有逐渐缩小的趋势。调查结果显示，外语能力需要与专业技能相结合，才能长期保持职业竞争优势。
+
+尽管招聘需求旺盛、薪酬待遇优厚，企业仍面临人力紧缺的难题。在接受调查的制造业、物流及进出口企业中，近45%认为懂中文的人员难招或极难招，而仅8%认为相对容易招聘。
+
+企业面临的挑战在于，找到既具备外语能力又符合专业要求的人员。
+
+標籤：中文招聘、薪资、JobOKO、薪资与招聘市场报告、外商直接投资、FDI、北宁、海防、太原、日语
+
+
+---
+### 地铁1号线列车上一充电宝突发起火
+
+*2026-12-24 15:26｜国雄*
+
+12月24日下午，胡志明市1号都市铁路一成员有限责任公司（HURC）副经理文氏友心表示，同日上午，当地铁1号线列车正从滨城站驶向市立大剧院站途中，一名乘客随身携带的充电宝突然起火。见状，列车随车安保人员与车站工作人员迅速协同处置，险情得到及时控制，未对线路正常运营造成影响。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/24-pin-9489-edit-2227-3052-9615.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>起火燃烧的充电宝。图：HURC提供</em></p>
+
+据胡志明市1号都市铁路一成员有限责任公司（HURC）通报，事故发生后，随车安保力量与车站工作人员立即启动应急处置措施，第一时间控制住火情，所幸未影响列车正常行车。全体乘客、列车设备及车站基础设施均安全无恙。
+
+针对此次事件，HURC公司劝喻广大乘客在搭乘地铁携带及使用充电宝时务必提高安全警惕。乘客应选用来源正规、符合安全标准的充电宝产品，严禁携带或使用出现鼓包、开裂、破损或变形迹象的电池设备。
+
+在使用过程中，乘客应避免将充电宝置于密闭的手提包、背包内或散热不良的环境中给电子设备充电；一旦发现充电宝出现异常发烫情况，须立即断开连接。如遇设备冒烟、散发出焦糊味或产生火花等紧急状况，乘客应保持冷静，迅速远离该设备，并第一时间通知车站工作人员、随车安保人员或按下紧急联络按钮寻求支援。
+
+標籤：胡志明市、胡志明市1号都市铁路一成员有限责任公司（HURC）、乘客、充电宝、滨城站、市立大剧院站、充电宝突然起火、地铁1号线、随车安保力量、车站工作人员

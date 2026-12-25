@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T09:43:10+00:00</updated>
+  <updated>2026-12-25T11:20:47+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
+    <title>Camilla misses traditional service at Sandringham due to flu</title>
+    <updated>2026-12-25T11:20:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
+    <summary>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.</summary>
+    <published>2026-12-25T11:20:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6eww2r589vzo</id>
     <title>Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds</title>
-    <updated>2026-12-25T09:02:53+00:00</updated>
+    <updated>2026-12-25T09:57:25+00:00</updated>
     <content type="html"><![CDATA[<p>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"/>
     <summary>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.</summary>
-    <published>2026-12-25T09:02:53+00:00</published>
+    <published>2026-12-25T09:57:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
@@ -29,16 +39,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmd77n2q87qno"/>
     <summary>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.</summary>
     <published>2026-12-24T20:56:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
-    <title>Royal Family to attend traditional service at Sandringham</title>
-    <updated>2026-12-25T08:52:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
-    <summary>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.</summary>
-    <published>2026-12-25T08:52:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
@@ -61,14 +61,14 @@
     <published>2026-12-25T00:02:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
-    <title>Storms bring flight chaos and flood warnings to US</title>
-    <updated>2026-12-25T01:21:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+    <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
+    <title>UK records its mildest Christmas Day morning on record</title>
+    <updated>2026-12-25T10:48:04+00:00</updated>
+    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o"/>
-    <summary>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</summary>
-    <published>2026-12-25T01:21:15+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
+    <summary>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains</summary>
+    <published>2026-12-25T10:48:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o</id>
@@ -151,6 +151,16 @@
     <published>2026-12-25T06:03:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
+    <title>Storms bring flight chaos and flood warnings to US</title>
+    <updated>2026-12-25T01:21:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o"/>
+    <summary>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</summary>
+    <published>2026-12-25T01:21:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo</id>
     <title>Man, 18, dies after being hit by police car</title>
     <updated>2026-12-24T20:20:43+00:00</updated>
@@ -209,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"/>
     <summary>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.</summary>
     <published>2026-12-24T19:16:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
-    <title>Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station</title>
-    <updated>2026-12-24T20:54:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"/>
-    <summary>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.</summary>
-    <published>2026-12-24T20:54:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

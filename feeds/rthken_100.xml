@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-25T17:23:00+08:00</updated>
+  <updated>2026-12-25T18:55:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,10 +11,57 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882848-20261225.htm</id>
+    <title>Hack on S Korean customs exposes 860k travellers' data</title>
+    <updated>2026-12-25T18:55:00+08:00</updated>
+    <content type="html"><![CDATA[<p>South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...
+</p>
+<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882848_1_20261225185556.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
+</p>
+<p>South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred. The potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency. It did not identify any suspects or explain why it believed AI had been used in the attack. Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882848-20261225.htm"/>
+    <summary>South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...</summary>
+    <published>2026-12-25T18:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm</id>
+    <title>China launches deep-sea expedition in Indian Ocean</title>
+    <updated>2026-12-25T18:32:00+08:00</updated>
+    <author>
+      <name>Aaron Tam</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882847_1_20261225183228.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>The Jiaolong is the nation's first manned submersible capable of operating at depths exceeding 7,000 metres. File photo: Xinhua
+</p>
+<p>A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea habitats in a central Indian Ocean region, where marine species from different regions meet. Organised by the Ministry of Natural Resources, the expedition is made up of around 20 scientists from seven countries and regions, and is expected to last about 50 days. The research vessel, Deep Sea No 1, is carrying Jiaolong, China's first manned submersible capable of operating at depths exceeding 7,000 metres. The area stretching from the Central Indian Ridge to the Saya de Malha Bank is a biogeographical crossroads. Previous research, however, has focused largely on a handful of hydrothermal zones, leaving virtually no data on habitats beyond these sites. "This expedition focuses on this data-scarce region, broadening the scope of investigation from hydrothermal zones alone to include seamounts and fracture zones," Zhou Yadong, chief scientist of the expedition said. "This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity." Seamounts are underwater mountains, while fracture zones are long, narrow features on the ocean floor formed by the movement of tectonic plates. Scientists will collect environmental data, water and seabed samples, and high-resolution imagery across these habitats. Zhou said the expedition also aims to help strengthen the deep-sea research capabilities of Indian Ocean coastal states and developing countries. Jiaolong, the manned submersible, has so far explored waters in the Pacific Ocean, Indian Ocean and Atlantic Ocean. (Xinhua)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm"/>
+    <summary>A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore littl...</summary>
+    <published>2026-12-25T18:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882841-20261225.htm</id>
+    <title>Data risk looms for 300k Japanese after hack</title>
+    <updated>2026-12-25T18:01:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882841_2_20261225180134.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
+</p>
+<p>Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services. The latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute. The "Mynaportal" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency. Most of the leaked data consists of people's names and addresses, the agency said. However, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added. Those affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa. "We sincerely apologise to the public for the considerable inconvenience and concern we have caused," Furukawa said. Mynaportal has been offline for nearly a week, with the agency aiming to restore service next month. Tokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency. Japan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882841-20261225.htm"/>
+    <summary>Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an...</summary>
+    <published>2026-12-25T18:01:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882843-20261225.htm</id>
     <title>Chilly Christmas as HK sees third cold spell of year</title>
-    <updated>2026-12-25T17:23:00+08:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"/>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882843_1_20261225171224.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees. Photo: RTHK
 </p>
@@ -27,8 +74,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882835-20261225.htm</id>
     <title>Mainland markets, Nikkei retreat as chip hit looks set</title>
-    <updated>2026-12-25T16:30:00+08:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_1_20261225162009.jpg&q=75"/>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882835_1_20261225162009.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
 </p>
@@ -41,8 +88,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882834-20261225.htm</id>
     <title>CE pledges stronger childcare and youth support</title>
-    <updated>2026-12-25T08:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"/>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882834_1_20261225161539.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
 </p>
@@ -55,11 +102,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882833-20261225.htm</id>
     <title>China urges US to cease threats of force against Cuba</title>
-    <updated>2026-12-25T08:15:00+00:00</updated>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
     <author>
       <name>Robert Yeap</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882833_2_20261225161538.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
 </p>
@@ -72,10 +119,10 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882823-20261225.htm</id>
     <title>CityU move 'not bad sign for continuing education'</title>
-    <updated>2026-12-25T07:41:00+00:00</updated>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
     <content type="html"><![CDATA[<p>City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing e...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882823_1_20261225152153.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
 </p>
@@ -1437,50 +1484,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882449-20261222.htm"/>
     <summary>Wet-market stalls have seen an uptick in business with people shopping around for family meals to celebrate the winter s...</summary>
     <published>2026-12-22T15:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882441-20261222.htm</id>
-    <title>Moonshot AI chips in with home run as US curbs deepen</title>
-    <updated>2026-12-24T18:32:19.195743+00:00</updated>
-    <author>
-      <name>Robert Yeap</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"/>
-</p>
-<p>Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
-</p>
-<p>Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chips, just as US lawmakers seek to further restrict the country's access to semiconductors. Moonshot AI said "Kimi K3.2 Flash" is designed for everyday use with a "focus on speed and cost efficiency". Large language models underpin chatbots and other AI tools by crunching digital data. "Kimi K3.2 Flash has been adapted and optimised on a variety of chips," so it can be powered by data centres using advanced silicon made by the likes of Chinese giants Huawei and Alibaba, the company said in a statement. The United States, citing national security concerns, restricts sales to China of its industry-leading chips used to train and run AI. Moonshot AI said its new model can "fully leverage" select domestic chips' computing capacity to run efficiently, "without any loss in model quality". The Beijing-based startup rattled the US tech industry in the summer with the much-hyped release of "Kimi K3". That bigger, more powerful model sparked fresh discussion over the China-US rivalry to dominate the sensitive field of artificial intelligence. US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductors crucial to AI technology, with Beijing vowing to take "resolute measures" if the legislation becomes law. It comes in the wake of a scandal at AI chip giant Nvidia, after its chief executive had an affair with a woman who is alleged to have ties to Chinese intelligence and circumvented existing export bans. Beijing denies the allegations that she is an intelligence asset. Lawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race. Before the scandal erupted, Nvidia boss Jensen Huang had lobbied US President Donald Trump to allow advanced chip sales to China – warning that the restrictions were fuelling the rise of competitive homegrown alternatives. (AFP)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882441-20261222.htm"/>
-    <summary>Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chi...</summary>
-    <published>2026-12-22T12:31:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882437-20261222.htm</id>
-    <title>Chill 'brings hot-pot boon in solstice feasts'</title>
-    <updated>2026-12-24T18:32:19.195743+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"/>
-</p>
-<p>Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
-</p>
-<p>A catering-sector representative said on Tuesday more people are opting for hot pot to celebrate the winter solstice amid the bite of cold weather. Speaking on an RTHK programme, Winston Yeung, president of the Hong Kong Federation of Restaurants and Related Trades, said businesses did well over the past weekend, while bookings for Tuesday – which is when the winter solstice falls this year – are turning out to be lower than before. "With the cold weather, some in the catering sector are saying their hot-pot business has improved in recent days," he said. "There are many all-you-can-eat restaurants and they are doing well. "As for traditional Chinese restaurants, I heard their business is just average, with Sunday being their best day." Yeung said some Chinese restaurants would only see one round of business on Tuesday night. Restaurants located in districts with residential estates may, however, see better business, he added. Reservations by companies, he pointed out, were also far lower than in the past. Restaurants have, he stressed, been rolling out discounts and adjusted prices to attract diners. A Chinese restaurant in Lok Fu is faring better though as it will be seeing two rounds of diners on Tuesday. A person in charge of the restaurant said diners were willing to spend more to celebrate the winter solstice. "Winter solstice is a major festival for Chinese, so people are generous in spending and they are ordering more expensive dishes, with more of them opting for seafood," he said.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882437-20261222.htm"/>
-    <summary>A catering-sector representative said on Tuesday more people are opting for hot pot to celebrate the winter solstice ami...</summary>
-    <published>2026-12-22T12:17:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882435-20261222.htm</id>
-    <title>Major transport push to meet Christmas festive rush</title>
-    <updated>2026-12-24T18:32:19.195743+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"/>
-</p>
-<p>Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
-</p>
-<p>MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the interdepartmental working group on festival arrangements announcing extra capacity across land transport links ahead of the holiday. The working group, led by Chief Secretary Eric Chan, said the Transport Department has been steering local and cross-boundary public transport operators to step up services before and after the Christmas holiday. That includes extra East Rail line trips between Admiralty and Lo Wu/Lok Ma Chau stations at different times based on passenger demand, and additional daily short-haul trips on the Guangzhou-Shenzhen-Hong Kong Express Rail Link between West Kowloon and Futian stations. Other cross-boundary links are also being boosted, it said. The frequency of the Hong Kong-Zhuhai-Macao Bridge shuttle bus, known as the Gold Bus, will be increased to an average of about one minute during peak hours. Cross-boundary coach services will be strengthened, and the frequency of local franchised bus B routes connecting land boundary control points will be raised beyond the normal weekend level. Operators will arrange additional vehicles and manpower to meet demand, the government said. Authorities said passenger and vehicle traffic at land control points will rise significantly before and after the holiday, especially with an inbound peak expected on Sunday afternoon and evening, when waiting times for public transport will be longer. Travellers are urged to plan their trips early, allow sufficient travelling time, avoid peak hours as far as possible, and choose suitable control points according to their needs. Motorists were also warned that the temporary link bridge connecting the HZMB Zhuhai port and Qinglu South Road has been closed to all traffic while traffic at the Zhuhai crossing and nearby roads has become very busy during holiday peaks, so they should use public transport where possible. Special traffic arrangements may be implemented at Shenzhen Bay port and Huanggang port subject to actual conditions, and cross-boundary cars may face longer waits, authorities said.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882435-20261222.htm"/>
-    <summary>MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the...</summary>
-    <published>2026-12-22T11:26:00+08:00</published>
   </entry>
 </feed>

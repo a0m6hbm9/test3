@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-25T17:23:00+08:00</updated>
+  <updated>2026-12-25T18:55:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,10 +11,57 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882848-20261225.htm</id>
+    <title>Hack on S Korean customs exposes 860k travellers' data</title>
+    <updated>2026-12-25T18:55:00+08:00</updated>
+    <content type="html"><![CDATA[<p>South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...
+</p>
+<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882848_1_20261225185556.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
+</p>
+<p>South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred. The potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency. It did not identify any suspects or explain why it believed AI had been used in the attack. Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882848-20261225.htm"/>
+    <summary>South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...</summary>
+    <published>2026-12-25T18:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm</id>
+    <title>China launches deep-sea expedition in Indian Ocean</title>
+    <updated>2026-12-25T18:32:00+08:00</updated>
+    <author>
+      <name>Aaron Tam</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882847_1_20261225183228.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>The Jiaolong is the nation's first manned submersible capable of operating at depths exceeding 7,000 metres. File photo: Xinhua
+</p>
+<p>A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea habitats in a central Indian Ocean region, where marine species from different regions meet. Organised by the Ministry of Natural Resources, the expedition is made up of around 20 scientists from seven countries and regions, and is expected to last about 50 days. The research vessel, Deep Sea No 1, is carrying Jiaolong, China's first manned submersible capable of operating at depths exceeding 7,000 metres. The area stretching from the Central Indian Ridge to the Saya de Malha Bank is a biogeographical crossroads. Previous research, however, has focused largely on a handful of hydrothermal zones, leaving virtually no data on habitats beyond these sites. "This expedition focuses on this data-scarce region, broadening the scope of investigation from hydrothermal zones alone to include seamounts and fracture zones," Zhou Yadong, chief scientist of the expedition said. "This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity." Seamounts are underwater mountains, while fracture zones are long, narrow features on the ocean floor formed by the movement of tectonic plates. Scientists will collect environmental data, water and seabed samples, and high-resolution imagery across these habitats. Zhou said the expedition also aims to help strengthen the deep-sea research capabilities of Indian Ocean coastal states and developing countries. Jiaolong, the manned submersible, has so far explored waters in the Pacific Ocean, Indian Ocean and Atlantic Ocean. (Xinhua)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882847-20261225.htm"/>
+    <summary>A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore littl...</summary>
+    <published>2026-12-25T18:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882841-20261225.htm</id>
+    <title>Data risk looms for 300k Japanese after hack</title>
+    <updated>2026-12-25T18:01:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882841_2_20261225180134.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
+</p>
+<p>Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services. The latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute. The "Mynaportal" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency. Most of the leaked data consists of people's names and addresses, the agency said. However, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added. Those affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa. "We sincerely apologise to the public for the considerable inconvenience and concern we have caused," Furukawa said. Mynaportal has been offline for nearly a week, with the agency aiming to restore service next month. Tokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency. Japan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882841-20261225.htm"/>
+    <summary>Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an...</summary>
+    <published>2026-12-25T18:01:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882843-20261225.htm</id>
     <title>Chilly Christmas as HK sees third cold spell of year</title>
-    <updated>2026-12-25T17:23:00+08:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"/>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882843_1_20261225171224.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees. Photo: RTHK
 </p>
@@ -27,8 +74,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882835-20261225.htm</id>
     <title>Mainland markets, Nikkei retreat as chip hit looks set</title>
-    <updated>2026-12-25T16:30:00+08:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_1_20261225162009.jpg&q=75"/>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882835_1_20261225162009.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
 </p>
@@ -41,8 +88,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882834-20261225.htm</id>
     <title>CE pledges stronger childcare and youth support</title>
-    <updated>2026-12-25T08:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"/>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882834_1_20261225161539.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
 </p>
@@ -55,11 +102,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882833-20261225.htm</id>
     <title>China urges US to cease threats of force against Cuba</title>
-    <updated>2026-12-25T08:15:00+00:00</updated>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
     <author>
       <name>Robert Yeap</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882833_2_20261225161538.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
 </p>
@@ -72,10 +119,10 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882823-20261225.htm</id>
     <title>CityU move 'not bad sign for continuing education'</title>
-    <updated>2026-12-25T07:41:00+00:00</updated>
+    <updated>2026-12-25T11:20:47.386780+00:00</updated>
     <content type="html"><![CDATA[<p>City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing e...
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882823_1_20261225152153.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
 </p>
@@ -702,51 +749,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882645-20261224.htm"/>
     <summary>Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the bo...</summary>
     <published>2026-12-24T07:00:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882644-20261224.htm</id>
-    <title>French presidential election brought forward a week</title>
-    <updated>2026-12-24T07:34:58.853273+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882644_1_20261224005627.jpg&q=75"/>
-</p>
-<p>The two-round election will take place on April 11 and 25, to avoid clashing with the May 1 Labour Day holiday. File photo: Reuters
-</p>
-<p>France will hold its presidential election a week earlier than planned, the Elysee said on Wednesday, after concerns that the run-off vote should not be held a day after the May 1 Labour Day public holiday. President Emmanuel Macron's office announced the election will now be held on April 11 and April 25. The May 1 holiday typically sees large-scale trade union-led street marches in France's biggest cities. After an autumn of social unrest, including some of the worst urban violence in the country for decades, there had been concerns, notably among right-wing politicians, about holding the vote so close to a day of protest. After convening political parties earlier this month, Interior Minister Laurent Nunez said a majority supported changing the calendar. Even so, some of Macron's opponents were swift to take aim at the government after the announcement. "This change illustrates once again the government's chronic failure to plan ahead," the Socialist Party said. "Rather than ensuring stability and clarity in the democratic process, the presidency improvises and passes the consequences of its lack of preparation on to citizens." Hard-left presidential candidate Jean-Luc Melenchon, who had opposed changing the timetable, described the situation as "intolerable." Raphael Glucksmann, a European lawmaker running on the centre-left ticket, said he now wanted "the campaign and the organisation of the vote to take place in the best possible conditions of calm and transparency." The race to succeed President Emmanuel Macron is fragmented, with more than 30 candidates seeking to replace him. Far-right National Rally (RN) leader Marine Le Pen is leading in the polls for the first round, with France Unbowed leader Melenchon and free-marketeer David Lisnard her closest challengers. The unrest this autumn began with a wave of student protests but morphed into a broader revolt over the cost of living and underfunded public services. France's extremely strained public finances left the government with precious little room for measures to address protesters' anger ahead of the elections. (Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882644-20261224.htm"/>
-    <summary>France will hold its presidential election a week earlier than planned, the Elysee said on Wednesday, after concerns tha...</summary>
-    <published>2026-12-24T06:57:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882637-20261224.htm</id>
-    <title>US Fed's preferred inflation gauge remains elevated</title>
-    <updated>2026-12-24T07:34:58.853273+00:00</updated>
-    <content type="html"><![CDATA[<p>The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official dat...
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882637_1_20261223234435.jpg&q=75"/>
-</p>
-<p>The US Federal Reserve's rate-hiking cycle looks set to continue, with inflation still way above its two percent target. File photo: Reuters
-</p>
-<p>The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official data showed on Wednesday, with the world's largest economy grappling with persistently high prices. Personal Consumption Expenditures (PCE) Price Index inflation came in at 3.8 percent year-on-year in November, the Bureau of Economic Analysis said. Core inflation, which strips out volatile energy and food prices, was at a three-year high of 3.4 percent, suggesting that price increases are broader than the energy price spike seen since the Iran war. The reading was slightly higher than market expectations, and comes as the US central bank is in an interest-rate hiking cycle to tame the runaway prices. The Fed has a long-term target of two-percent for PCE inflation, but it has missed that goal for almost six years. PCE inflation has fallen from its pandemic-era peak of 7.2 percent, but has quickened again since US President Donald Trump took office, fuelled by his tariff policies and the war on Iran, which has sent global energy prices skyrocketing. Inflation has also been fuelled by the boom in investments in artificial intelligence technology, which has driven up the prices of computer hardware, software and construction as companies race to build the infrastructure needed to run AI. Earlier this month, the Fed voted to raise interest rates by 0.25 percentage-points to a target range between 4.00 and 4.25 percent. The central bank has a dual mandate to keep inflation to its long-term target while also ensuring maximum employment. Its main tool to achieve those goals is setting interest rates – raising rates tends to cool prices and economic activity, while lowering them can spur growth but also fuel higher inflation. Trump has often clashed with the Fed since coming to power for his second term, demanding that the central bank lower rates despite the persistent inflation. Overall, US consumer prices are up by more than 30 percent compared to just before the pandemic, according to official data. (AFP)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882637-20261224.htm"/>
-    <summary>The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official dat...</summary>
-    <published>2026-12-24T06:52:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882656-20261224.htm</id>
-    <title>US stocks rise, stoking 'Santa Claus rally' hopes</title>
-    <updated>2026-12-24T07:34:58.853273+00:00</updated>
-    <content type="html"><![CDATA[<p>Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market...
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882656_2_20261224064824.jpg&q=75"/>
-</p>
-<p>All three major indices on Wall Street gained on Wednesday, as hopes rose for a year-end rally. File photo: Reuters
-</p>
-<p>Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was choppy as the latest inflation reading reinforced bets that the US Federal Reserve will tighten monetary policy further next year. Tech stocks on the S&P 500 rose 1.4 percent after bearing the brunt of the previous session's selloff. Nvidia climbed 4.4 percent and Broadcom gained 2.8 percent, pushing the broader chips index 1.7 percent higher. Nvidia's gains came a day after S&P Global Ratings downgraded its long-term issuer credit rating by a notch to "AA-". While Nvidia shares surged, the other megacaps were steady to lower. Apple rose 0.3 percent, while Meta and Alphabet ended lower. "The uncertainty remains. All we know is that AI is obviously growing exponentially here and we don't know whether it's going to be good or bad for the stock market. The biggest worry is cybersecurity attacks. All those just equal choppiness," said Dennis Dick, chief strategist at Stock Trader Network. Dick also noted that liquidity generally drops as markets head into the holidays, which can amplify stock moves. The S&P 500 gained 60.37 points, or 0.8 percent, to 7,378.44 points and the Nasdaq Composite gained 282.98 points, or 1.1 percent, to 25,028.96. The Dow Jones Industrial Average rose 325.23 points, or 0.7 percent, to 50,106.46. On Tuesday, Wall Street fell after a four-session rally that had marked the S&P 500's biggest such gain since April 2025. AI trade jitters returned after the US House of Representatives passed chip export-control legislation. US President Donald Trump told the Wall Street Journal the US should curb sales to China only of Nvidia's Blackwell and future elite chips. The tech sector had already been under pressure due to mounting concerns over debt-funded AI infrastructure investments, rising interest rates and uncertainty surrounding chip exports. Still, markets are betting on a "Santa Claus rally," in which the S&P 500 has often posted gains in the last five trading days of the year and the first two in January, according to the Stock Trader's Almanac. Healthcare and industrials also helped boost the benchmark index. A 1.5 percent rise in Amgen lifted the Dow. Banking stocks also climbed, with Wells Fargo rising 1.4 percent. "We remain neutral on the tech sector and favourable on healthcare, financials, industrials, and energy – a combination that provides exposure to cyclicals and defensives, rather than relying overwhelmingly on one investment theme," said Kevin Gordon, head of macro research and strategy at Schwab Center for Financial Research. "Healthcare offers relatively defensive characteristics and opportunities tied to longer-term AI demand trends, while financials and industrials provide exposure to an economy that we expect to continue expanding." Meanwhile, monthly US inflation slowed in November amid lower energy costs, but underlying price pressures persisted. Separately, data showed the US economy grew 4.3 percent in the third quarter, matching expectations. The reports together reinforced the view that the economy remained resilient despite persistent inflation, with traders adding slightly to rate-hike bets. (Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882656-20261224.htm"/>
-    <summary>Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market...</summary>
-    <published>2026-12-24T06:48:00+08:00</published>
   </entry>
 </feed>

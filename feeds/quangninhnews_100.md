@@ -1,3 +1,19 @@
+### 接收并移交10套星链卫星互联网终端设备及服务
+
+*2026-12-24 11:56｜新闻 - 广宁报纸*
+
+12月22日，越南广宁市科学技术厅举行仪式，接收并向全市5个地方和单位移交10套星链卫星互联网终端设备及服务。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEFeLSc_Jisyv6QuTuinjKSC9S5UaWBbq9u5DH5-zbUhAF__i8WKjxiIgnVjQeEAwxf9C5hqR3zqmJFXsPl271rQX92u1HVu9dNiycfruMiwklW7EhfMwp_tTCWRXTGw5JuwpsQsojW0L6x4Ax7KuWM/1797907424124-8528775477721344166-8528775477721344166-a384023fae6cff70c54848da1d7ff006-20261223.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+代表领导签署了10套“星链”卫星互联网终端设备及服务移交接收纪要。
+
+据悉，总价值2.048亿越盾的10套星链Standard 4X终端设备及6个月免费服务套餐已移交给盖煎乡、横模乡、下龙湾—安子世界遗产管理委员会、云屯特区和姑苏特区。这是为信号覆盖盲区、网络覆盖不稳定地区提供的补充互联网接入方案，以满足当地网络连接需求，同时为地面电信基础设施的投资建设和完善争取时间。科学技术厅将协调相关单位开展设备安装、激活和检测工作，确保设备于12月30日前投入使用。
+
+標籤：星链卫星互联网终端设备
+
+
+---
 ### 安子山打造四季皆宜的旅游目的地
 
 *2026-12-24 11:56｜新闻 - 广宁报纸*
@@ -6,7 +22,7 @@
 
 过去，安子山旅游主要集中在春季庙会期间，夏、秋、冬三季客流量明显减少。为克服季节性瓶颈，安子坊联合相关企业及单位构建了多样化的产品与活动体系，着力增强旅游淡季的吸引力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHqTBkk6NNLDxsmMX967trw%2Fyt11.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHqTBkk6NNLDxsmMX967trw/yt11.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 12月6日清晨，逾1.4万名代表、僧尼、信众、当地群众及游客齐聚铜寺山顶，共同迎接圣山安子山的日出。
 
@@ -16,7 +32,7 @@
 
 体验式体育活动也为不同游客群体开辟了走近遗产的新途径。“安子山徒步——征服浮云峰”登山赛吸引了1,680名运动员参与；“探索遗产——弘扬精华”超级越野赛汇聚了来自12个国家的近2,000名运动员。2026年“安子世界遗产最佳推介人”大赛共有33名选手参赛，吸引逾2,000名观众助威，有效传播了遗产价值并提升了目的地推介质量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFEF-oDUz-nBpawitplupC8%2Fyt112.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFEF-oDUz-nBpawitplupC8/yt112.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 运动员参加2026年安子山超级越野赛。
 
@@ -26,7 +42,7 @@
 
 与此同时，当地还登记实施了融合人工智能及虚拟助手的“YT-Heritage”数字平台建设任务，该任务隶属“新时代服务广宁市快速可持续发展的人文社科与教育培训领域科技研究、应用及创新计划”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH36gb7tnEixnRww_j9S3nB%2Fyt113.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH36gb7tnEixnRww_j9S3nB/yt113.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 国际游客团在安子遗产区惠光金塔禅修。
 
@@ -46,7 +62,7 @@
 
 依托上述养殖区，乳蚝、太平洋生蚝及河口生蚝等产品形成了稳定的原料供应，源源不断输送至市内外的初加工及深加工企业。2026年1月至11月底，广宁生蚝产品出口量超过5,235吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGegHMIo-hx3eUxR1nA-ongFAAdN8Mh3t8XDYYAtbLACw%2F5o7a1965-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGegHMIo-hx3eUxR1nA-ongFAAdN8Mh3t8XDYYAtbLACw/5o7a1965-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年广宁生蚝产品生产、销售与出口对接会现场。
 
@@ -54,7 +70,7 @@
 
 其中，与会代表建议市政府进一步重视产业发展，支持提升初加工、深加工、保鲜及物流能力；加强质量安全、食品安全及溯源管理；加大贸易促进力度，拓宽销售渠道并大力发展电子商务等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEUvifgXQ_90ISP7925t0noFAAdN8Mh3t8XDYYAtbLACw%2Fimg-4310-20261224.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEUvifgXQ_90ISP7925t0noFAAdN8Mh3t8XDYYAtbLACw/img-4310-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南科学技术部知识产权局向广宁市农业与环境厅颁发“广宁生蚝”商标注册证。
 
@@ -72,7 +88,7 @@
 
 12月22日上午，广宁市越兴坊举办2026年万安亭、庙历史遗迹群大祈福庙会开幕仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG3ff4le_mekDwTddEkGM2qxSno6bXJ3o-FNf3guHc3mQ%2Fdinh-6052.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG3ff4le_mekDwTddEkGM2qxSno6bXJ3o-FNf3guHc3mQ/dinh-6052.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 迎神队伍从万安庙出发前往万安亭。
 
@@ -80,13 +96,13 @@
 
 祭礼部分举行了多项重要仪式，包括上香、祭神、敲钟、宣读神谱、从万安庙迎神至万安亭，以及击鼓鸣锣宣布开会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFN6YQoPfAjBlA5T0Dp41Q9xSno6bXJ3o-FNf3guHc3mQ%2Fdinh-9702.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFN6YQoPfAjBlA5T0Dp41Q9xSno6bXJ3o-FNf3guHc3mQ/dinh-9702.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 身着传统服饰的仪仗队伍、绚丽多彩的旗幡华盖以及震耳欲聋的锣鼓声，共同营造出庄严神圣、富有文化底蕴的氛围，吸引了众多当地群众和游客的关注。
 
 庄重的祭礼过后，庙会文体活动热闹展开，包括拔河、推棍、象棋、击鼓、斗鸡、乒乓球等独具特色的民间文化体育项目。这些活动不仅营造了欢乐祥和的节庆气氛，还增进了社区各阶层群众之间的团结与交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFn_urloadxufeAliOhmEZe%2Fdinh.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFn_urloadxufeAliOhmEZe/dinh.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 亭院内举行祭神仪式。
 
@@ -110,7 +126,7 @@
 
 广宁市人民委员会副主席武氏梅英表示，近年来，越南广宁与中国广西密切配合，在经贸、旅游、文化及人文交流等领域取得了务实的合作成效。在这一合作关系中，文化、艺术与旅游发挥着尤为重要的作用，是连接民心与民心的桥梁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri%2Fvt1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri/vt1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 由音乐家德郑作曲、黎自明填越南语词、梁天宇填中文词的歌曲《友谊之河》，在歌手玉河、乔明的深情演绎以及小提琴独奏和舞蹈团的配合下，拉开了晚会的帷幕。
 
@@ -120,7 +136,7 @@
 
 广宁艺术家带来了舞蹈《东北色彩》，生动刻画了平辽地区的山间晨曦与芦苇花海，以及山只族的节庆活动和推棍、拔河、足球等传统体育项目。歌曲《圣境》（杜和安作曲）展现了安子山云雾缭绕的奇幻意境。歌舞表演《海上定情》再现了下龙湾畔熙熙攘攘、充满活力的撒网捕鱼劳动场景。穿插其间的广西艺术家节目同样精彩纷呈：舞蹈《春江水》重现了春日采茶的优美画面，器乐合奏《火之舞》《马骨胡天歌弦乐》《天曲》则充分汲取了壮族民歌的艺术精髓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAN4sY_UeyV3WX0mm2PINS%2Fvt2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAN4sY_UeyV3WX0mm2PINS/vt2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 两国模特同台展示民族服饰。
 
@@ -128,13 +144,77 @@
 
 这场文艺演出是一场文化色彩与艺术心灵的盛会，成为一座稳固的文化桥梁，助力两地友好合作关系不断向纵深发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ%2Fvt3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ/vt3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 文艺演出在两国歌手共同唱响的《广宁—广西友谊之歌》中圆满落幕。
 
 越南国家歌舞剧院歌手郭梅诗表示：“这场演出对两国艺术家之间的文化艺术交流具有重要意义。通过这个舞台，我们每一位艺术家都能向中国朋友充分展示越南民族丰富多彩的文化底蕴，尤其是居住在广宁地区的各少数民族的独特风采。”
 
 標籤：中越文艺演出
+
+
+---
+### 越南广宁市莲和保障性住房及租赁住房项目正式开工
+
+*2026-12-25 17:36｜新闻 - 广宁报纸*
+
+12月24日，由越南Hateco升龙股份公司、Hateco龙边股份公司和Hateco物流股份公司组成的联合体在广宁市莲和坊举行莲和保障性住房及租赁住房投资建设项目的开工仪式。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGiRX19NbxcRzvEfwzPdak8x4R854RfHBPiK_D19-cxMg/dsc08671-20261225.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+代表领导按下按钮，正式启动项目投资建设。
+
+该项目是目前广宁市规模最大的保障性住房及租赁住房项目，占地面积29.7公顷，总投资超过4.8万亿越盾。
+
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE2gtdFqVFCRsDSMO1PlktNfJzrZbfmlPYAXEqLPt4iAA/07-ho-dieu-hoa-20261225.jpg.avif"></div>
+
+莲和保障性住房配图
+
+项目将建设5,429套保障性住房，户型面积为32至70平方米，旨在满足低收入群体、产业工人、劳动者以及按照规定享受保障性住房政策支持人员的住房需求，可满足1万多名居民的居住需求。值得注意的是，在5,429套保障性住房中，项目专门安排594套用于出租，以丰富住房供应形式，为工业园区劳动者提供更多住房选择，更好地满足其经济条件和居住需求。
+
+標籤：莲和保障性住房
+
+
+---
+### 广宁规划建设近8.75万公顷拜子龙海洋公园
+
+*2026-12-24 17:36｜新闻 - 广宁报纸*
+
+广宁市人民委员会日前批准了拜子龙海洋公园发展规划方案，总面积约87,488公顷，空间范围涵盖拜子龙湾及云屯经济区。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHwe4BjChvpGEiJY5yyPAg8FAAdN8Mh3t8XDYYAtbLACw/image-53-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+拜子龙海洋公园定位为高质量海岛生态旅游空间，规划设立5个功能分区，将自然保护与社区旅游、度假休闲、体育娱乐及海岛历史文化价值弘扬有机结合。到2030年，拜子龙海洋公园力争接待游客约280万人次，实现旅游收入14.2万亿越盾，打造10个以上特色旅游产品。方案同时提出恢复30%珊瑚礁面积的目标，确保旅游开发与海洋生态系统保护协调发展。
+
+標籤：拜子龙海洋公园
+
+
+---
+### 广宁举办“璀璨拜寨”圣诞之夜 艺术盛宴与高空烟花秀闪耀登场
+
+*2026-12-24 17:35｜新闻 - 广宁报纸*
+
+12月24日晚，广宁市拜寨坊将迎来洋溢着热烈气氛的圣诞之夜，以“璀璨拜寨——平安圣诞——喜迎2027新年”为主题的特别文艺演出在此盛大举行。活动汇聚众多知名艺术家与歌手，呈现精彩纷呈的文艺节目及丰富的社区互动体验，压轴环节的高空烟花秀预计将为广大市民和游客献上一场充满温情与感动的圣诞狂欢。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFowxEdxI54b4yEOgAVuTAaUHUv2hveA1CJg_HGKG4Kdg/image6-20261224.jpg.avif?w=800&ssl=1&quality=60"></div>
+
+本次活动适逢圣诞佳节与2027新年即将到来之际举办，旨在营造充满活力的社区文化艺术空间，进一步丰富群众的文娱生活，同时积极推介拜寨这一广宁市在年末节日季极具吸引力的旅游目的地形象。
+
+音乐、舞蹈、杂技及多元化舞台表演的有机融合，将打造出一场丰富多彩的艺术盛宴，满足从亲子家庭到年轻群体以及喜爱节日氛围的游客等不同观众群体的观赏需求。
+
+值得一提的是，现场还将通过“铃儿响叮当”互动节目进一步传递浓浓的圣诞气息。多位圣诞老人将亲临现场，与观众近距离互动并派发圣诞礼物，带来温馨而充满惊喜的难忘瞬间。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg/image3-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+除了精彩的舞台演出，“璀璨拜寨”还专门设置了互动体验空间，鼓励参与者彼此连接、分享喜悦，共同珍藏年末的美好回忆。
+
+在体验区，游客可从30个礼品盲盒中任选其一，解锁趣味挑战。游戏系统共分为6大主题，每个主题包含5个格子，内容随机排列。
+
+为整场艺术与体验盛宴画上圆满句号的，将是由下龙太阳有限责任公司负责实施的高空烟花秀。
+
+绽放在拜寨夜空中的璀璨烟花，预计将成为当晚最令人瞩目的亮点，为市民与游客定格下欢度圣诞、喜迎2027新年的难忘时刻。
+
+標籤：璀璨拜寨
 
 
 ---
@@ -150,71 +230,13 @@
 
 
 ---
-### 广宁规划建设近8.75万公顷拜子龙海洋公园
-
-*2026-12-24 17:36｜新闻 - 广宁报纸*
-
-广宁市人民委员会日前批准了拜子龙海洋公园发展规划方案，总面积约87,488公顷，空间范围涵盖拜子龙湾及云屯经济区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHwe4BjChvpGEiJY5yyPAg8FAAdN8Mh3t8XDYYAtbLACw%2Fimage-53-20261224.jpg.avif&q=75"></div>
-
-拜子龙海洋公园定位为高质量海岛生态旅游空间，规划设立5个功能分区，将自然保护与社区旅游、度假休闲、体育娱乐及海岛历史文化价值弘扬有机结合。到2030年，拜子龙海洋公园力争接待游客约280万人次，实现旅游收入14.2万亿越盾，打造10个以上特色旅游产品。方案同时提出恢复30%珊瑚礁面积的目标，确保旅游开发与海洋生态系统保护协调发展。
-
-標籤：拜子龙海洋公园
-
-
----
-### 广宁举办“璀璨拜寨”圣诞之夜 艺术盛宴与高空烟花秀闪耀登场
-
-*2026-12-24 17:35｜新闻 - 广宁报纸*
-
-12月24日晚，广宁市拜寨坊将迎来洋溢着热烈气氛的圣诞之夜，以“璀璨拜寨——平安圣诞——喜迎2027新年”为主题的特别文艺演出在此盛大举行。活动汇聚众多知名艺术家与歌手，呈现精彩纷呈的文艺节目及丰富的社区互动体验，压轴环节的高空烟花秀预计将为广大市民和游客献上一场充满温情与感动的圣诞狂欢。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFowxEdxI54b4yEOgAVuTAaUHUv2hveA1CJg_HGKG4Kdg%2Fimage6-20261224.jpg.avif&q=75"></div>
-
-本次活动适逢圣诞佳节与2027新年即将到来之际举办，旨在营造充满活力的社区文化艺术空间，进一步丰富群众的文娱生活，同时积极推介拜寨这一广宁市在年末节日季极具吸引力的旅游目的地形象。
-
-音乐、舞蹈、杂技及多元化舞台表演的有机融合，将打造出一场丰富多彩的艺术盛宴，满足从亲子家庭到年轻群体以及喜爱节日氛围的游客等不同观众群体的观赏需求。
-
-值得一提的是，现场还将通过“铃儿响叮当”互动节目进一步传递浓浓的圣诞气息。多位圣诞老人将亲临现场，与观众近距离互动并派发圣诞礼物，带来温馨而充满惊喜的难忘瞬间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg%2Fimage3-20261224.jpg.avif&q=75"></div>
-
-除了精彩的舞台演出，“璀璨拜寨”还专门设置了互动体验空间，鼓励参与者彼此连接、分享喜悦，共同珍藏年末的美好回忆。
-
-在体验区，游客可从30个礼品盲盒中任选其一，解锁趣味挑战。游戏系统共分为6大主题，每个主题包含5个格子，内容随机排列。
-
-为整场艺术与体验盛宴画上圆满句号的，将是由下龙太阳有限责任公司负责实施的高空烟花秀。
-
-绽放在拜寨夜空中的璀璨烟花，预计将成为当晚最令人瞩目的亮点，为市民与游客定格下欢度圣诞、喜迎2027新年的难忘时刻。
-
-標籤：璀璨拜寨
-
-
----
-### 接收并移交10套星链卫星互联网终端设备及服务
-
-*2026-12-24 11:56｜新闻 - 广宁报纸*
-
-12月22日，越南广宁市科学技术厅举行仪式，接收并向全市5个地方和单位移交10套星链卫星互联网终端设备及服务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEFeLSc_Jisyv6QuTuinjKSC9S5UaWBbq9u5DH5-zbUhAF__i8WKjxiIgnVjQeEAwxf9C5hqR3zqmJFXsPl271rQX92u1HVu9dNiycfruMiwklW7EhfMwp_tTCWRXTGw5JuwpsQsojW0L6x4Ax7KuWM%2F1797907424124-8528775477721344166-8528775477721344166-a384023fae6cff70c54848da1d7ff006-20261223.jpg.avif&q=75"></div>
-
-代表领导签署了10套“星链”卫星互联网终端设备及服务移交接收纪要。
-
-据悉，总价值2.048亿越盾的10套星链Standard 4X终端设备及6个月免费服务套餐已移交给盖煎乡、横模乡、下龙湾—安子世界遗产管理委员会、云屯特区和姑苏特区。这是为信号覆盖盲区、网络覆盖不稳定地区提供的补充互联网接入方案，以满足当地网络连接需求，同时为地面电信基础设施的投资建设和完善争取时间。科学技术厅将协调相关单位开展设备安装、激活和检测工作，确保设备于12月30日前投入使用。
-
-標籤：星链卫星互联网终端设备
-
-
----
 ### 广宁市鸿基教区为迎接一个平安、温馨的圣诞节做准备
 
 *2026-12-23 12:07｜新闻 - 广宁报纸*
 
 （本报讯）距离2026年圣诞节仅剩几天，连日来，广宁市鸿基教区约4500名教民正忙着装饰家园和教堂，为迎接一个平安、温馨的圣诞节做准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw%2F2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw/2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙市鸿基教堂忙着装饰，为迎接圣诞节的到来做好准备。
 
@@ -230,45 +252,13 @@
 
 （本报讯）根据越南电子商务协会发布的《2026年越南电子商务指数报告》，广宁以14.5分位列全国34个省市第九位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9PrJ-xyXy1GGUVzqf4Msjd%2F221226a1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9PrJ-xyXy1GGUVzqf4Msjd/221226a1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 鸿基坊磷蝶墨鱼丸经营户通过直播带货销售产品。
 
 这一结果反映了当地电子商务的应用水平，同时也表明其电子商务发展仍具有较大潜力。该指数主要从三个方面进行评估，包括企业与消费者之间的电子商务交易、企业间电子商务交易，以及人力资源和信息技术基础设施。为进一步提升排名，广宁需要继续加大对企业和个体经营户的支持力度，推动数字技术应用，拓展线上经营渠道，不断提升电子商务基础设施水平。在排行榜中，胡志明市以91.1分位居榜首，河内以87.5分紧随其后，位列第二。
 
 標籤：2026年全国电子商务
-
-
----
-### 让游客念念不忘的广宁美食
-
-*2026-12-22 17:51｜新闻 - 广宁报纸*
-
-（本报讯）越南广宁地貌多样，历史悠久，文化底蕴深厚，多民族聚居于此。海洋文化、矿工文化与当地各民族文化在此交融共生，孕育出独具特色的广宁饮食文化，也让当地餐桌呈现出丰富多样的风味。许多游客正是通过一道道地道美食，记住了广宁。
-
-许多游客初到广宁，总想品尝一下当地的特色墨鱼饼。如今，芒街、云屯、姑苏等地均有制作墨鱼饼，其中尤以下龙墨鱼饼最为驰名。
-
-无论是搭配糯米饭、越式蒸粉卷，还是佐酒小酌，墨鱼饼都别具风味。刚出锅的墨鱼饼金黄热腾，蘸上少许辣椒鱼露或辣椒酱，再配上一小撮香草，更是鲜香可口。如今在广宁，几乎家家户户办喜宴都少不了这道佳肴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4%2F1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif&q=70"></div>
-
-一桌极具先安风味的特色佳肴。
-
-在广宁，制作墨鱼饼的商户众多。原料墨鱼是否新鲜、墨鱼泥中拌入多少肥肉以增香添润，以及胡椒与各类调味料的配比是否得当，都直接决定了成品的品质。经过初炸、真空包装和冷冻保鲜后，墨鱼饼得以长途运输，不仅方便游客作为伴手礼馈赠亲友，也让这道下龙特色美食远销海外多国。
-
-广宁的另一种特色海产——沙虫，如今已远销世界多个国家。这种体态柔软的海产在广宁沿海多地均有分布，其中尤以观澜沙虫个头最为肥大、肉质最为鲜美。沙虫捕捞上岸后，先洗净泥沙，再将虫体由内向外翻转，置于炭火上以适中温度烘干。食用方法十分简便，只需入锅干炒或放入空气炸锅烘烤数分钟，口感便十分酥脆，无论是蘸辣椒酱还是直接品尝，都别具风味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXbav4v73_sOoedsNIngghXEPhJsMAPIk6ZNKG91215T%2F20251102.jpg.avif&q=75"></div>
-
-在广宁各乡、坊及特区举办的文化节上，展示和推介当地特色美食与农特产品，始终是不可或缺的重要环节。
-
-多年来，在广宁东部地区的传统宴席、春节家宴乃至先人忌日祭席上，总少不了一盘沙虫干。而鲜沙虫则可与假蒟叶同煮，或搭配苤蓝、青蒜快炒；烹饪方式虽不繁复，却能最大程度保留这一海洋馈赠浓郁本真的鲜美。
-
-如今，沙虫还被用于酿制鱼露。懂行的食客常说，哪家粉店熬制高汤时放上一小把广宁沙虫干，无论用这锅汤烹制河粉还是米线，汤头都格外清甜鲜美。
-
-在广宁各乡、坊及特区举办的文化节庆活动中，“宴席评比”始终是一项不可或缺的重要内容。当地民众不仅借此向八方游客推介家乡的特色佳肴，也让祖辈代代相传的精湛烹饪技艺得以保护与传承，进一步彰显这些传统美食的文化价值。
-
-標籤：美食
 
 
 ---
@@ -378,57 +368,29 @@
 
 
 ---
-### 农业旅游可持续发展需要各方携手
-
-*2026-12-16 14:57｜新闻 - 广宁报纸*
-
-（本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s%2F1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif&q=75"></div>
-
-先安乡梯田风光。
-
-横模旅游可以说是乡村旅游的典型代表。自11月以来，当地先后举办了金色丰收节和油茶花节。节庆过后，横模依然风光旖旎：层层梯田一片金黄，洁白的油茶花开遍山野，成片的野生芒草也染上了紫红色。游客可以体验割稻、舂米，用新收获的糯米制作糍粑，还可以采摘八角、观赏油茶花，亲眼见证油茶籽榨制成健康食用油的过程。置身辽阔的山野之间，游客还可以尽情欣赏大片芒草随风起伏的壮美景致。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXV-uAAZdl3ZNgHfULCTlc1FcS9m3WhuoSlEHUuja1QrC%2Fhoanh-mo.jpg.avif&q=75"></div>
-
-广宁市农民协会与横模乡为黄山民宿授予“农业与乡村旅游点”牌匾。
-
-高山花园也为横模农业旅游增添了别样乐趣。园内数百种花卉四季次第绽放，游客可以赏花拍照、参加节庆活动，在海拔1000米的高地体验农事活动，还可以观赏巨型南瓜，其中有的重量超过200公斤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLse2xuyZaIMNE0m3R9qWs0QHAuqsedIVnJ3KNgpq9wysuiRMrBDTcDD4WgEkTk5b-odRLSTazdpvLRMC_AuSh7iHbCpFIjdQzucTDAfzssdxInnUDC3skUfXKXMYShN_Wpc%2F1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg.avif&q=75"></div>
-
-游客在黄山李子园拍照留念。
-
-凭借农业旅游优势，横模乡2026年预计接待游客超过15.2万人次，其中过夜游客超过7000人次，旅游收入预计超过650亿越南盾。2027年，该乡计划接待游客16.5万人次，其中过夜游客8000人次，力争实现旅游收入720亿越南盾。
-
-標籤：农业
-
-
----
 ### 2026年广宁市陆魂油茶花节在陆魂乡拉开帷幕
 
 *2026-12-21 08:51｜新闻 - 广宁报纸*
 
 （本报讯）12月19日，2026年广宁市陆魂油茶花节在陆魂乡正式拉开帷幕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8uitS1lrDCnVcNGLFoaQ3A%2F1.jpg.avif&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8uitS1lrDCnVcNGLFoaQ3A/1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026年广宁市陆魂油茶花节
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8r8g2fFjacp0jFjVvveXOF%2F2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8r8g2fFjacp0jFjVvveXOF/2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 开幕式活动中的天琴弹唱表演节目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q90tyxAd-RJlFlnYTYm6kyz%2F3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q90tyxAd-RJlFlnYTYm6kyz/3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 各村屯参加“新米饭美食大赛”，展示当地传统美食和独具特色的饮食文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9NNMw8Yg9LuEzVneqw0JT-%2F4.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9NNMw8Yg9LuEzVneqw0JT-/4.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 运动员们在2026年广宁市少数民族体育比赛中展开角逐。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8R5fIYEpsHXyLO_5Y94ww0%2F5.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8R5fIYEpsHXyLO_5Y94ww0/5.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 游客在陆魂乡游览，欣赏洁白的油茶花。
 
@@ -444,7 +406,7 @@
 
 （本报讯）根据广宁市人民议会刚刚通过的决议，广宁市将在每年两个特殊日子，即11月23日越南文化遗产日和11月24日越南文化日，对部分名胜古迹、文化设施及博物馆实行免门票政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU%2F2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 该政策适用于国内外游客，涵盖由地方管理的多个景点，包括下龙湾、拜子龙湾、广宁博物馆以及沙尾边境宣传信息建筑群。其中，安子名胜遗迹区将继续实行免费参观政策，直至2028年底。该决议自2026年12月18日起生效，旨在为游客提供更多接触和体验文化遗产及历史价值的机会，同时传播热爱文化遗产的理念，提高社区保护和传承文化遗产的意识。
 
@@ -458,19 +420,19 @@
 
 (本报讯）12月15日，在赴俄罗斯参加2026年全球会奖旅游大会（Meet Global MICE Congress 2026）期间，广宁市代表团在莫斯科与雅罗斯拉夫尔州政府代表举行会谈，就两地旅游合作的潜力和机遇交换意见。越南驻俄罗斯联邦特命全权大使邓明魁出席会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsesJtYhNkgLRV1MpTLy6RiLCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592YkzJXMi35pizrNgxx6Vt7e8d03ki8sAqsmXshN5LVLUBqJ0lkr4ly3vpLYT7cYCZQ%2F1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsesJtYhNkgLRV1MpTLy6RiLCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592YkzJXMi35pizrNgxx6Vt7e8d03ki8sAqsmXshN5LVLUBqJ0lkr4ly3vpLYT7cYCZQ/1797359042048-3681178362154901872-3681178362154901872-d3eba05478892013af5a41f8851c046d.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 双方就广宁市与俄罗斯雅罗斯拉夫尔州旅游合作的潜力和机遇进行交流。
 
 雅罗斯拉夫尔州副州长、州政府驻俄罗斯联邦政府代表处主任戈尔布诺夫·瓦西里·亚历山德罗维奇（Gorbunov Vasily Aleksandrovich）接待了广宁市代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsdHXHSyOFSDrUDd8mfruGCiCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592bsbxSPJoZJZ8V9RnswB4CjIGLCXwapFZh8n-MvI_Y5MznxPEbV9l2Ai2OwN8FB8ng%2F1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsdHXHSyOFSDrUDd8mfruGCiCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592bsbxSPJoZJZ8V9RnswB4CjIGLCXwapFZh8n-MvI_Y5MznxPEbV9l2Ai2OwN8FB8ng/1797359042008-3681178362154901872-3681178362154901872-59b9f1f6ac4693cfaa50d159e2287907.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会谈上，广宁市代表团代表向雅罗斯拉夫尔州代表赠送纪念品。
 
 广宁市代表团介绍了可满足俄罗斯游客需求的旅游产品，包括海岛休闲度假、乘坐游船游览下龙湾，以及在安子山体验文化与遗产等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsfKd9uABK8RWA9vvI4ayiruCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592b3imncHjgwNn3KitSdpCV5HBX_eApZO4ZlSRdoHgyjtR7VqVOdTPIYDT4FBk3bfas%2F1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLsfKd9uABK8RWA9vvI4ayiruCOBNuOkQj8vFeNLiP1A7Yzm1j-q82Uz9DrARR2D592b3imncHjgwNn3KitSdpCV5HBX_eApZO4ZlSRdoHgyjtR7VqVOdTPIYDT4FBk3bfas/1797359042032-3681178362154901872-3681178362154901872-40cc610cd05bc9a0bd9532bb3d77797b.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与会代表合影留念。
 
@@ -486,7 +448,7 @@
 
 （本报讯）12月16日至19日，2026年下龙国际帆船赛将在巡洲国际邮轮港举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_n8UDtO40OY6V72uVnPq5G%2Fanh.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q_n8UDtO40OY6V72uVnPq5G/anh.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 本届赛事吸引了来自8个国家和地区的11支参赛队伍、共44名运动员参加。
 
@@ -502,7 +464,7 @@
 
 （本报讯）12月14日，越南广宁市下龙国际邮轮港继续迎来“Luminara号”和“钻石公主号”两艘国际豪华邮轮，共搭载约3000名来自不同国家和地区的游客抵达广宁。游客主要来自美国、加拿大、英国、澳大利亚、日本以及部分欧洲和亚洲国家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9miSyILMgvP73S970wve5wNMzVvtGvftigJCA6hvyT2yNa8PZ6qF_Y2V_V0hqC6soVsuRSWola2fCCU6bkJfAU%2F2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q9miSyILMgvP73S970wve5wNMzVvtGvftigJCA6hvyT2yNa8PZ6qF_Y2V_V0hqC6soVsuRSWola2fCCU6bkJfAU/2478749-wtm-fa2205c6ef57756ca442d9bbc87cf8a0.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 “Luminara号”邮轮
 
@@ -518,13 +480,45 @@
 
 （本报讯）谷歌近日发布的《2026年度搜索报告》（Year in Search 2026）显示，在越南搜索热度增长最快的十大旅游目的地中，广宁市的下龙位居第二。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXcZZNK4-ZvjGFhHLjn6GeSaqoFhDnDmTkPoK3uXRKie4djHE-ejkV9vjjXhd2x6W2il_NRGwUsEx5Z019bGM6Iqum0GVoo5Z_EBqGeBnXMp8zMH_btjTb035ENdHaE4qSq8XOUmuh1WYrqGomCjqGuqPQCN_oaij60VPIDFXU2ZNQrVp7Fqtl0DjRJ1yJs9X_GV2SM9Ac2i7yFpVL8m5-iI%2F2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXcZZNK4-ZvjGFhHLjn6GeSaqoFhDnDmTkPoK3uXRKie4djHE-ejkV9vjjXhd2x6W2il_NRGwUsEx5Z019bGM6Iqum0GVoo5Z_EBqGeBnXMp8zMH_btjTb035ENdHaE4qSq8XOUmuh1WYrqGomCjqGuqPQCN_oaij60VPIDFXU2ZNQrVp7Fqtl0DjRJ1yJs9X_GV2SM9Ac2i7yFpVL8m5-iI/2520519-du-khach-nga-trai-nghiem-dich-vu-tren-tau-grand-pioneers-kham-pha-hanh-trinh-di-san-tren-vinh-ha-long-vinh-bai-tu-long-11302019.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 下龙是深受国内外游客喜爱的旅游目的地。
 
 乘坐游船领略世界自然遗产下龙湾的壮丽风光、探访洞穴以及享受海上休闲度假等特色体验，吸引着众多游客前往下龙。2026年，广宁预计接待游客2357万人次，其中国际游客约600万人次。下龙湾继续成为广宁旅游的重点目的地，为当地旅游业增长作出积极贡献。谷歌搜索数据反映出游客对这一目的地的关注度日益提升，同时也对广宁2027年的旅游发展提出了新的要求：继续创新旅游产品，提升服务质量，开发更具深度的旅游体验，吸引消费能力较强的游客，并延长游客在广宁的停留时间。
 
 標籤：谷歌、搜索量
+
+
+---
+### 让游客念念不忘的广宁美食
+
+*2026-12-22 17:51｜新闻 - 广宁报纸*
+
+（本报讯）越南广宁地貌多样，历史悠久，文化底蕴深厚，多民族聚居于此。海洋文化、矿工文化与当地各民族文化在此交融共生，孕育出独具特色的广宁饮食文化，也让当地餐桌呈现出丰富多样的风味。许多游客正是通过一道道地道美食，记住了广宁。
+
+许多游客初到广宁，总想品尝一下当地的特色墨鱼饼。如今，芒街、云屯、姑苏等地均有制作墨鱼饼，其中尤以下龙墨鱼饼最为驰名。
+
+无论是搭配糯米饭、越式蒸粉卷，还是佐酒小酌，墨鱼饼都别具风味。刚出锅的墨鱼饼金黄热腾，蘸上少许辣椒鱼露或辣椒酱，再配上一小撮香草，更是鲜香可口。如今在广宁，几乎家家户户办喜宴都少不了这道佳肴。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4%2F1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif&q=70"></div>
+
+一桌极具先安风味的特色佳肴。
+
+在广宁，制作墨鱼饼的商户众多。原料墨鱼是否新鲜、墨鱼泥中拌入多少肥肉以增香添润，以及胡椒与各类调味料的配比是否得当，都直接决定了成品的品质。经过初炸、真空包装和冷冻保鲜后，墨鱼饼得以长途运输，不仅方便游客作为伴手礼馈赠亲友，也让这道下龙特色美食远销海外多国。
+
+广宁的另一种特色海产——沙虫，如今已远销世界多个国家。这种体态柔软的海产在广宁沿海多地均有分布，其中尤以观澜沙虫个头最为肥大、肉质最为鲜美。沙虫捕捞上岸后，先洗净泥沙，再将虫体由内向外翻转，置于炭火上以适中温度烘干。食用方法十分简便，只需入锅干炒或放入空气炸锅烘烤数分钟，口感便十分酥脆，无论是蘸辣椒酱还是直接品尝，都别具风味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXbav4v73_sOoedsNIngghXEPhJsMAPIk6ZNKG91215T%2F20251102.jpg.avif&q=75"></div>
+
+在广宁各乡、坊及特区举办的文化节上，展示和推介当地特色美食与农特产品，始终是不可或缺的重要环节。
+
+多年来，在广宁东部地区的传统宴席、春节家宴乃至先人忌日祭席上，总少不了一盘沙虫干。而鲜沙虫则可与假蒟叶同煮，或搭配苤蓝、青蒜快炒；烹饪方式虽不繁复，却能最大程度保留这一海洋馈赠浓郁本真的鲜美。
+
+如今，沙虫还被用于酿制鱼露。懂行的食客常说，哪家粉店熬制高汤时放上一小把广宁沙虫干，无论用这锅汤烹制河粉还是米线，汤头都格外清甜鲜美。
+
+在广宁各乡、坊及特区举办的文化节庆活动中，“宴席评比”始终是一项不可或缺的重要内容。当地民众不仅借此向八方游客推介家乡的特色佳肴，也让祖辈代代相传的精湛烹饪技艺得以保护与传承，进一步彰显这些传统美食的文化价值。
+
+標籤：美食
 
 
 ---
@@ -1628,19 +1622,47 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 
 ---
+### 农业旅游可持续发展需要各方携手
+
+*2026-12-16 14:57｜新闻 - 广宁报纸*
+
+（本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s%2F1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif&q=75"></div>
+
+先安乡梯田风光。
+
+横模旅游可以说是乡村旅游的典型代表。自11月以来，当地先后举办了金色丰收节和油茶花节。节庆过后，横模依然风光旖旎：层层梯田一片金黄，洁白的油茶花开遍山野，成片的野生芒草也染上了紫红色。游客可以体验割稻、舂米，用新收获的糯米制作糍粑，还可以采摘八角、观赏油茶花，亲眼见证油茶籽榨制成健康食用油的过程。置身辽阔的山野之间，游客还可以尽情欣赏大片芒草随风起伏的壮美景致。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXV-uAAZdl3ZNgHfULCTlc1FcS9m3WhuoSlEHUuja1QrC%2Fhoanh-mo.jpg.avif&q=75"></div>
+
+广宁市农民协会与横模乡为黄山民宿授予“农业与乡村旅游点”牌匾。
+
+高山花园也为横模农业旅游增添了别样乐趣。园内数百种花卉四季次第绽放，游客可以赏花拍照、参加节庆活动，在海拔1000米的高地体验农事活动，还可以观赏巨型南瓜，其中有的重量超过200公斤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLse2xuyZaIMNE0m3R9qWs0QHAuqsedIVnJ3KNgpq9wysuiRMrBDTcDD4WgEkTk5b-odRLSTazdpvLRMC_AuSh7iHbCpFIjdQzucTDAfzssdxInnUDC3skUfXKXMYShN_Wpc%2F1797081727680-8472822373577017050-8472822373577017050-e0b1630cb4d4aada4a7de286368093bf.jpg.avif&q=75"></div>
+
+游客在黄山李子园拍照留念。
+
+凭借农业旅游优势，横模乡2026年预计接待游客超过15.2万人次，其中过夜游客超过7000人次，旅游收入预计超过650亿越南盾。2027年，该乡计划接待游客16.5万人次，其中过夜游客8000人次，力争实现旅游收入720亿越南盾。
+
+標籤：农业
+
+
+---
 ### 云屯着力提升水产品附加值
 
 *2026-12-15 15:55｜新闻 - 广宁报纸*
 
 （本报讯）越南广宁市云屯特区将海洋经济作为战略支柱产业，把以海水养殖为重点的渔业列为主导产业。2026年，云屯将继续有效落实规划管理工作，并结合海域分配以发展水产养殖；同时减少近岸捕捞，合理发展近岸和远洋捕捞，并加强对鱼港渔获物产量的监管，力争全年水产品总产量达到17万吨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXZRUJV1oN9Oj7bmOVyk_U2FLHzyTZk7gWa_8Yzm92M3YecTiu4mFV4_cgITw3Q_IDw%2Fimg-4187-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZRUJV1oN9Oj7bmOVyk_U2FLHzyTZk7gWa_8Yzm92M3YecTiu4mFV4_cgITw3Q_IDw/img-4187-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 云屯特区水产养殖面积预计达1.25万公顷。
 
 云屯规划的91个养殖区已纳入全市总体规划，水面总面积达23821公顷。其中，贝类软体养殖区33个，海水鱼养殖区5个，贝类与海水鱼混养区37个，另有16个将综合养殖与旅游体验相结合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXb1pX8T4oxA0ETZYroUcqMATuH3nSgb91XrOOKVgjcT-6N3btQQeS8Hdyz9RWn_uWOEl2ZFgvpTBLwOCEmBWVG7eQ4uio1HvF3zLFu_3bUZLQKhN55kHvTFzr4QlmfzNtA%2Fhai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXb1pX8T4oxA0ETZYroUcqMATuH3nSgb91XrOOKVgjcT-6N3btQQeS8Hdyz9RWn_uWOEl2ZFgvpTBLwOCEmBWVG7eQ4uio1HvF3zLFu_3bUZLQKhN55kHvTFzr4QlmfzNtA/hai-ha-ngay-13-thang-12-dien-ra-le-hoi-cam-van-don00-04-41-19still007-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 养殖户范文阳从事网箱养鱼，预计年底可收获鱼量共40至50吨。
 
@@ -1656,13 +1678,13 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）12月13日，越南广宁市云屯特区人民委员会将举办以“云屯橙香”为主题的2026年云屯橙子节。这项文化旅游活动旨在宣传推广云屯橙子，提升其品牌价值，向橙农致敬，同时推动农业生产与当地旅游业融合发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xulQWpfEKgts2hjFTusUyRWi3i1lMVzAam65mHt46I6LIw%2F1000139634-1311-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xulQWpfEKgts2hjFTusUyRWi3i1lMVzAam65mHt46I6LIw/1000139634-1311-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 游客在展位参观、品尝云屯橙子。
 
 本届橙子节将在万安二村文化馆举行，并结合万安地区各橙园的参观体验活动开展。今年的云屯橙子节以橙园、橙农、橙产品以及当地文化特色为主体，旨在搭建平台，让当地民众和游客参观、了解传统种橙技艺，亲身体验柑橘的管护、采摘过程，并在果园里品尝新鲜果实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw%2F1000139638-3484-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw/1000139638-3484-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 云屯橙进入收获季。
 
@@ -1678,7 +1700,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 自2026年4月起，广宁市对进口货运车辆实施口岸基础设施使用费“零收费”政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFyLeCajhuW4f3sDdrnwi9vKggi79TsocPGOgVhIBp_ybaOoy7UVLUw2CUnOwLbtmO-pPMODQJL4xwFEGYojnZzijTxJphDQC6dduH5gSwLnzD_gw0GtPvU_I8KM6ycCzD1SdtoCfx0Q585YhgkzqgNOuA4nPOra_xE1Rsb1ivN5A%2F1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFyLeCajhuW4f3sDdrnwi9vKggi79TsocPGOgVhIBp_ybaOoy7UVLUw2CUnOwLbtmO-pPMODQJL4xwFEGYojnZzijTxJphDQC6dduH5gSwLnzD_gw0GtPvU_I8KM6ycCzD1SdtoCfx0Q585YhgkzqgNOuA4nPOra_xE1Rsb1ivN5A/1796426236287-1796285361622-272023510162780068-623744950442968517-8f96e723929205c6938abab2dbae19d2-jpg-20261208.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 经芒街国际口岸北仑河二桥区域的进出口货物
 
@@ -1694,7 +1716,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 12月7日，在广宁市第十五届人民议会第二次会议（2026年年终例会）上，市人民委员会主席裴文康作了关于2026年经济社会发展情况及市人民委员会2026年指挥调度工作的报告，并提交了2027年经济社会发展计划。据此，广宁市完成了绝大多数主要指标，经济增长率创历史新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHG2lw_cQzOgP2b9_fhzE8Iaw6m7K8UBdf5Qj8JIPOPaw%2Fdh-a-khang-20261208.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHG2lw_cQzOgP2b9_fhzE8Iaw6m7K8UBdf5Qj8JIPOPaw/dh-a-khang-20261208.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市委副书记、市人民委员会主席裴文康在会议上发表讲话。
 
@@ -1710,7 +1732,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 (本报讯）目前，广宁市拥有近250个仍在有效期内的外商直接投资项目，投资者来自20个国家和地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8I_IQmOYHL7N3SwmAybq5b4eNIJcS_FjP5WN4qR9tMWuL3oljJfxUtpKYAmkBnJHoVsuRSWola2fCCU6bkJfAU%2F2537312-wtm-f869222c80ef1a46305cf14609b9d687.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q8I_IQmOYHL7N3SwmAybq5b4eNIJcS_FjP5WN4qR9tMWuL3oljJfxUtpKYAmkBnJHoVsuRSWola2fCCU6bkJfAU/2537312-wtm-f869222c80ef1a46305cf14609b9d687.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 北前锋工业园区凭借配套齐全的基础设施，正成为众多国际投资者青睐的投资乐土。
 
@@ -1726,11 +1748,11 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）12月4日，越南广宁市芒街一坊芒街市场管理委员会举行“4.0市场·数字互联”模式（简称“数字市场”）启动仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVGxMmR09P778Wz-inRXiliyzr1m4G1eZFo5gz_GJfyGJ_mBYUtXXiQqQKYNIr6UGtsZ3--uinmcWS_CZ9qNMs2Ea5HwKvlJbq1jbjpbBrirD5CIP9elkpyzRhEYl8shaYC0x1wngX4gZJmQ-w-RSZU%2F1796380039243-335246890003897626-335246890003897626-d9ead763938151dc613ae822b25d62fb-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVGxMmR09P778Wz-inRXiliyzr1m4G1eZFo5gz_GJfyGJ_mBYUtXXiQqQKYNIr6UGtsZ3--uinmcWS_CZ9qNMs2Ea5HwKvlJbq1jbjpbBrirD5CIP9elkpyzRhEYl8shaYC0x1wngX4gZJmQ-w-RSZU/1796380039243-335246890003897626-335246890003897626-d9ead763938151dc613ae822b25d62fb-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 “数字市场”模式第一阶段在芒街中心市场、二号市场和三号市场等3个市场推行，旨在推动市场经营信息数字化，提高市场管理效率，同时方便商户、居民和游客查询所需信息，促进买卖双方对接。截至目前，芒街市场管理委员会已完成门户网站建设，网址为https://mongcaimarket.com。网站界面清晰，在电脑和智能手机上均可便捷操作。目前，2106个摊位及经营户的信息已完成更新，并同步接入数字化管理系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXVGxMmR09P778Wz-inRXilgkBEyyNcYV6oC_-c0XF-SqJ_mBYUtXXiQqQKYNIr6UGtsZ3--uinmcWS_CZ9qNMs2Ryx9YcyeS0fLqNxrQrIMtRFjT2C19Cnd81nDP4rUJ-BZIv0QzIT7RPNYsrti1nV4%2F1796380039238-335246890003897626-335246890003897626-7fd3246baa362354cef3cdc1d2575643-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXVGxMmR09P778Wz-inRXilgkBEyyNcYV6oC_-c0XF-SqJ_mBYUtXXiQqQKYNIr6UGtsZ3--uinmcWS_CZ9qNMs2Ryx9YcyeS0fLqNxrQrIMtRFjT2C19Cnd81nDP4rUJ-BZIv0QzIT7RPNYsrti1nV4/1796380039238-335246890003897626-335246890003897626-7fd3246baa362354cef3cdc1d2575643-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 芒街市场管理委员会介绍“4.0市场·数字互联”模式的主要内容。
 
@@ -1746,7 +1768,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）2026年，越南广宁市财政预算收入总额达103.3万亿越南盾，首次突破100万亿越南盾大关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfSRupA76E-jZvsos8Tqxs989tpfT0saSe3SacbuEq-XeaaS-CD57hzpEaCQybdNTEWyF9D1dpYqonMMQoOLgMA%2F2024-03-13-10-29-img-0428-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfSRupA76E-jZvsos8Tqxs989tpfT0saSe3SacbuEq-XeaaS-CD57hzpEaCQybdNTEWyF9D1dpYqonMMQoOLgMA/2024-03-13-10-29-img-0428-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 在光荣陶瓷有限公司的陶瓷生产工作。
 
@@ -1762,7 +1784,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）在发展战略中，广宁继续将交通基础设施建设作为重点突破方向之一。随着城市规模不断扩大，广宁市持续优先投入资源，建设新的交通线路，在满足群众出行和货物运输需求的同时，为培育新的增长极提供支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXahiJ8u7FH3coe6EZumYQyMH-pDW_t_sikdacKvBuCls%2F8668.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXahiJ8u7FH3coe6EZumYQyMH-pDW_t_sikdacKvBuCls/8668.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 绿门大桥预计将于2027年开工建设。
 
@@ -1772,7 +1794,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 在广宁多中心城市发展布局中，绿门大桥被定位为连接各片区的重要枢纽。依托行政中心、公共设施、服务设施以及具有开发潜力的空间，海湾北岸正逐步形成新的城市功能区。建设绿门大桥将有助于改善各片区之间的交通联系，提高土地利用效率，促进城市各片区联动发展，为海湾两岸形成更加协调的空间格局创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUiXgcguNCPi8RZZElSLEh4nOXBjKJUs0GvZSYqn_o1k%2Funtitled3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUiXgcguNCPi8RZZElSLEh4nOXBjKJUs0GvZSYqn_o1k/untitled3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 中心大道—279号国道项目效果图。
 
@@ -1814,11 +1836,11 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 11月28日，在越南广宁市统一乡，隆大胜有限责任公司举行统一工业集群基础设施建设投资项目开工仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9D5qSln96kXhoKBe5BdA1g2N1hBDO1Zw2URcYHo-OaN8Up6Om1yd6PhTX94Lh3N5k%2F2811-bt-tang-hoa-20261129.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9D5qSln96kXhoKBe5BdA1g2N1hBDO1Zw2URcYHo-OaN8Up6Om1yd6PhTX94Lh3N5k/2811-bt-tang-hoa-20261129.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强向开工仪式献花表示祝贺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_A5ho8sxmFsi6pff4Vo81VT9tPE7fiaclFviYFgPV4RQ%2F2811-bam-nut-20261129.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_A5ho8sxmFsi6pff4Vo81VT9tPE7fiaclFviYFgPV4RQ/2811-bam-nut-20261129.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 出席代表共同按下开工启动键。
 
@@ -1836,7 +1858,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 当前，广宁市正集中精力破除堵点难点，全面加快各工业园区建设项目进度。这是推动工业用地尽早投入开发利用的关键举措，旨在为承接新一轮投资浪潮创造有利条件，进一步扩大产能规模，为全市经济增长注入强劲动能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9JFc1OZpfa8rlyfeurH-lw%2Fht1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9JFc1OZpfa8rlyfeurH-lw/ht1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 截至目前，北前锋工业园区技术基础设施建设已趋于完善，累计吸引38个二次投资项目落户。
 
@@ -1848,7 +1870,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 然而，由于尚处新开工阶段，上述工业园区目前大多正处于征地拆迁及场地清理阶段。为抢抓建设工期，广宁市正指导相关单位和地方集中攻坚土地征收、补偿及安置难题，明确分阶段交地时间节点；同时督促投资业主调集人力、机械设备及资金力量，做到“交地一块、开工一块”。此举不仅旨在完成投资审批手续，更致力于早日建成配套齐全的技术基础设施，具备承接二次投资项目的条件，切实把规划土地转化为现实生产力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8pTfvdx5W-1iEjZMvCIKf7%2Fht2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8pTfvdx5W-1iEjZMvCIKf7/ht2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 投资商正在加紧推进白藤工业园区的场地平整及完善工作。
 
@@ -1868,45 +1890,45 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月14日，永旺梦乐城越南有限公司在拜寨坊举行下龙永旺梦乐城开业典礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz58ggXAG4pZcvCtv9teES3SUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXRWhUyoVmQg7N6SX8S8B0KmLM7Efz6lZ-WEaFntm_tqdem2u5YO-TQvyN1qfWPoEIE%2F1794626502745-1566474188422426802-7842395203681690074-dd4856313b346ef65f5de9b45bf3f5c5-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz58ggXAG4pZcvCtv9teES3SUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXRWhUyoVmQg7N6SX8S8B0KmLM7Efz6lZ-WEaFntm_tqdem2u5YO-TQvyN1qfWPoEIE/1794626502745-1566474188422426802-7842395203681690074-dd4856313b346ef65f5de9b45bf3f5c5-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 出席下龙永旺梦乐城开业典礼的代表。
 
 位于广宁市拜寨坊钙麟路288号的下龙永旺梦乐城是永旺梦乐城在越南的第10家购物中心。项目于2025年2月开工，占地面积逾9.1公顷，总投资超过5.14万亿越南盾，总建筑面积逾14万平方米，其中可租赁面积约5.4万平方米，建筑规模为地上4层、地下1层。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz6QY7j6SJW551vuQEMKEVM6UNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXT0_bw_2sMqJBPOQeaUu9miLocF2WzxvystoawsVUVh_NX6XEPAAjsqkX-gX7Wi4-o%2F1794626503305-1566474188422426802-7842395203681690074-1515b57a5daa3e85b0ae83d4d2f7291d-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz6QY7j6SJW551vuQEMKEVM6UNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXT0_bw_2sMqJBPOQeaUu9miLocF2WzxvystoawsVUVh_NX6XEPAAjsqkX-gX7Wi4-o/1794626503305-1566474188422426802-7842395203681690074-1515b57a5daa3e85b0ae83d4d2f7291d-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 日本驻越南副大使石川勇（Ishikawa Isamu）在典礼上致辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz662oMgeo-6k7YG7ABNQ6jsUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXRXQZYPfvQcnrVxQeA8OpGnSvSGvcdFcKODkXgEtAa57SLx2UpwOqG8yIbwIGU4IxQ%2F1794626502943-1566474188422426802-7842395203681690074-47a625e5d50f38a9c5eb2d39a32603fb-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz662oMgeo-6k7YG7ABNQ6jsUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXRXQZYPfvQcnrVxQeA8OpGnSvSGvcdFcKODkXgEtAa57SLx2UpwOqG8yIbwIGU4IxQ/1794626502943-1566474188422426802-7842395203681690074-47a625e5d50f38a9c5eb2d39a32603fb-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 永旺梦乐城有限公司总经理大野圭司（Ohno Keiji）在下龙永旺梦乐城开业典礼上致辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz4yTRh_Sl7LO4FoiqibUkgFUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQin5gim37d7AL2u3UCGlp4eH8_Gh8N9EvLcy1I91VvkAh8v9uw77U7FuXNW205uMQ%2F1794626503214-1566474188422426802-7842395203681690074-d7b5182f8b66bab7dd85ac50a38263ec-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz4yTRh_Sl7LO4FoiqibUkgFUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQin5gim37d7AL2u3UCGlp4eH8_Gh8N9EvLcy1I91VvkAh8v9uw77U7FuXNW205uMQ/1794626503214-1566474188422426802-7842395203681690074-d7b5182f8b66bab7dd85ac50a38263ec-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席黎文映同志致欢迎辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz7sNi9K9umORSUrM7oguNz4UNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQyelXuEAgxbDWQuW3AU5leehyokpgKS6hRD30eQhEQncWQP740E9IoFtHROmyONh4%2F1794626503043-1566474188422426802-7842395203681690074-4d5626c3b2397041530fa89933b2a0b6-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz7sNi9K9umORSUrM7oguNz4UNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQyelXuEAgxbDWQuW3AU5leehyokpgKS6hRD30eQhEQncWQP740E9IoFtHROmyONh4/1794626503043-1566474188422426802-7842395203681690074-4d5626c3b2397041530fa89933b2a0b6-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 永旺集团执行官兼永旺越南有限公司总经理手塚大辅（Tezuka Daisuke）在典礼上致辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXcjnlbHSAsqp2NmFkRmoDS4q9EKUjLhjlgzw7jUXDt113YNchDDq_LtpQZLpdnx9Tw9ABp6T2oEvsUCLKMNfD955xOK7iYVXj9yAhPDdD8gP%2F2aoborcvl9qshdhl7wxup3yyhan3towrygvxpgja-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXcjnlbHSAsqp2NmFkRmoDS4q9EKUjLhjlgzw7jUXDt113YNchDDq_LtpQZLpdnx9Tw9ABp6T2oEvsUCLKMNfD955xOK7iYVXj9yAhPDdD8gP/2aoborcvl9qshdhl7wxup3yyhan3towrygvxpgja-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 各位代表共同按下启动按钮，标志着下龙永旺梦乐城正式开业。
 
 永旺集团购物中心开发业务执行官兼永旺梦乐城有限公司董事长、总经理大野圭司在开业致辞中表示，企业将充分运用积累的经验，运营好这座安全、安心、适应各种天气条件的购物中心，进一步丰富当地居民和游客的体验。永旺梦乐城希望通过加强与地方有关部门和企业的合作、创造更多就业机会，为区域经济发展作出积极贡献，成为连接当地居民与游客的桥梁，携手传播广宁魅力，与广宁发展同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz5xk1zqOC3LGOGRMTdWk4aRUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQpF4-RYa04Y1H8LNucKVSbpdKSIPBn9bUZHmkt7xYxOG-8T3ZFj61wBq2Duu7_bWh5xOK7iYVXj9yAhPDdD8gP%2F1794626503569-1566474188422426802-7842395203681690074-297f5a80dde5e753074d2bad9719df32-11zon-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz5xk1zqOC3LGOGRMTdWk4aRUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQpF4-RYa04Y1H8LNucKVSbpdKSIPBn9bUZHmkt7xYxOG-8T3ZFj61wBq2Duu7_bWh5xOK7iYVXj9yAhPDdD8gP/1794626503569-1566474188422426802-7842395203681690074-297f5a80dde5e753074d2bad9719df32-11zon-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市领导与永旺集团、永旺梦乐城有限公司领导代表参观下龙永旺梦乐城内的店铺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz4Narz58mUg3E1hSCg2Nv1DUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQ2AVViYXVxdc5WkoQ0wxcZhsBybta2BQC7rgsuzD_2yyGzdvkHPBxcTRzt_NX2WkU%2F1794626503772-1566474188422426802-7842395203681690074-5fb028b768732f4a8c2298e88cc3b6c7-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdtZxS2A-6Idi3iYmn0COz4Narz58mUg3E1hSCg2Nv1DUNu2_sM4-O7ExQGX1vrcJBphHCg9ArRF1BZzOaL9dXQ2AVViYXVxdc5WkoQ0wxcZhsBybta2BQC7rgsuzD_2yyGzdvkHPBxcTRzt_NX2WkU/1794626503772-1566474188422426802-7842395203681690074-5fb028b768732f4a8c2298e88cc3b6c7-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 代表们参观下龙永旺梦乐城内的日式餐饮店铺。
 
 下龙永旺梦乐城正式投入运营，为完善现代化商贸基础设施、营造文明商业环境增添重要亮点，同时为下龙—拜寨旅游增添了购物和休闲娱乐空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXcjnlbHSAsqp2NmFkRmoDS4b3BBwUTe3wS9R5o7McBbAl7y1gu0rXrHLwb1Huc7NXqMv8lnc5dCPFoxUChZYJHB5xOK7iYVXj9yAhPDdD8gP%2F2aoborcvla0sg71pwbo6ni9zjttj2jcs2igxzgee-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXcjnlbHSAsqp2NmFkRmoDS4b3BBwUTe3wS9R5o7McBbAl7y1gu0rXrHLwb1Huc7NXqMv8lnc5dCPFoxUChZYJHB5xOK7iYVXj9yAhPDdD8gP/2aoborcvla0sg71pwbo6ni9zjttj2jcs2igxzgee-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 开业当天，大批居民和游客前来下龙永旺梦乐城参观购物。
 
@@ -1920,7 +1942,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月12日，中国台湾光宝科技集团（LITE-ON Technology Corporation）在越南广宁市协和坊宋薯安美德工业园举行广宁光宝工厂一期项目竣工仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXSIjTDk-ovSzlzN-acgHNGs3e9SuNzcmiNT4v5AdP3ej%2Fpicture1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSIjTDk-ovSzlzN-acgHNGs3e9SuNzcmiNT4v5AdP3ej/picture1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁光宝工厂一期项目竣工仪式。
 
@@ -1936,7 +1958,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）据广宁市下龙湾—安子世界遗产管理委员会统计，2026年前10个月，世界遗产、自然奇观下龙湾共接待游客近300万人次，其中国际游客约占65%，旅游参观门票收入超过7000亿越盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4uWNDK7ZAsBpnDK6UKqEgQ4%2F3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4uWNDK7ZAsBpnDK6UKqEgQ4/3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 仅在8月至10月期间，国际游客占下龙湾游客总量的73%，充分彰显了这一世界遗产在秋冬旅游旺季对国际客源市场的吸引力。此外，广宁市下龙湾—海防市兰夏湾跨区域旅游线路也呈现出良好的发展势头，接待游客超过1.06万人次，其中近90%为国际游客。目前，广宁市继续推出秋冬季旅游刺激计划，力争实现2026年旅游业增长目标。
 
@@ -1950,7 +1972,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）作为庆祝矿区工人传统日暨煤炭行业传统日（1936年11月12日—2026年11月12日）90周年系列活动之一，“2026广宁秋色”OCOP产品展销会暨各地特色产品展览会于11月10日晚在广宁市规划、展销与会展宫举行开幕式。广宁市人民委员会副主席武氏梅英同志出席开幕式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3iGWNneRhDqqFVP795x7STUecTiu4mFV4_cgITw3Q_IDw%2Fduc-7332-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3iGWNneRhDqqFVP795x7STUecTiu4mFV4_cgITw3Q_IDw/duc-7332-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与会代表为“2026广宁秋色”OCOP产品展销会暨各地特色产品展览会开幕剪彩。
 
@@ -1958,11 +1980,11 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 “2026广宁秋色”的一大亮点是加强贸易促进与旅游宣传推广、旅游发展的有机衔接。为此，展销会将加大面向旅行社、酒店、餐厅以及国内外游客的宣传力度。同时，将以越南语和英语编制贸易推介资料，介绍展销会概况、产品形象与品质、生产流程及供应商信息，供旅游和服务企业用于宣传推广。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3iRdg8zltmLu8aEHv7tpW1ZecTiu4mFV4_cgITw3Q_IDw%2Fduc-7273-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3iRdg8zltmLu8aEHv7tpW1ZecTiu4mFV4_cgITw3Q_IDw/duc-7273-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与会代表参观展销会各展位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3ghL30h7dtxYy6nqPdmtCcXecTiu4mFV4_cgITw3Q_IDw%2Fduc-7390-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3ghL30h7dtxYy6nqPdmtCcXecTiu4mFV4_cgITw3Q_IDw/duc-7390-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 与会代表参观数字化转型展位，了解通过直播推介产品的活动。
 
@@ -1970,7 +1992,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 展销会还邀请了多位KOC参与，通过TikTok、Facebook等数字平台开展产品直播，介绍并体验各展位的产品和服务。此举有助于进一步扩大展销会、OCOP产品及广宁旅游服务的影响力，让国内外消费者和游客更加深入地了解相关产品与服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3jAhOZVen9bXIcK4ScDaUX6ecTiu4mFV4_cgITw3Q_IDw%2Fduc-7373-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3jAhOZVen9bXIcK4ScDaUX6ecTiu4mFV4_cgITw3Q_IDw/duc-7373-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 众多市民和游客前来“2026广宁秋色”OCOP产品展销会参观、购物。
 
@@ -1986,7 +2008,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 (本报讯）煤炭行业机械制造业的发展，正通过满足国外合作伙伴需求的产品逐步展现出来。在越南煤炭矿产工业集团机械制造股份公司，来自日本的订单以及与挪威合作伙伴开展的合作项目，正助力企业开拓新的市场，逐步彰显其制造能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tFGQ1lP250l0_Tc1wW7AcXFUurkb9WPDe509O44o2mQ99S1spBSsE00GI75X0xfcU%2Fban-tin-tieng-trung00-02-45-10still115.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tFGQ1lP250l0_Tc1wW7AcXFUurkb9WPDe509O44o2mQ99S1spBSsE00GI75X0xfcU/ban-tin-tieng-trung00-02-45-10still115.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南煤炭矿产工业集团机械制造股份公司向日本出口的第九批产品
 
@@ -2002,7 +2024,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 (本报讯）2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将于11月10日至15日在广宁市规划、展销和与展览宫举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4sai0dmRd125e1Nji_6Nyrw%2Focop.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4sai0dmRd125e1Nji_6Nyrw/ocop.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 2026广宁秋色“一乡一品” （OCOP）产品暨各地特产展销会将在广宁市规划、展销和与展览宫举行。
 
@@ -2018,13 +2040,13 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月6日下午，由广宁市人民委员会副主席黎文映同志率领的广宁市工作代表团在韩国釜山市出席了由越南驻釜山总领事馆举办的投资贸易促进圆桌会议，旨在介绍广宁的发展潜力和优势，同时加强交流对接，拓展投资和经贸合作机会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEx5TGhKqFiWZXZtsOegAyObecTiu4mFV4_cgITw3Q_IDw%2Fduc-7059-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEx5TGhKqFiWZXZtsOegAyObecTiu4mFV4_cgITw3Q_IDw/duc-7059-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 会上，广宁市人民委员会副主席黎文映同志介绍了广宁在地理区位、交通基础设施、海港、国际机场、国际口岸等方面的突出优势，以及工业、贸易、物流、海洋经济和旅游等领域的发展潜力。
 
 特别是，广宁正大力推动增长模式向绿色化、现代化方向转型，不断提高招商引资质量和效益，深化科学技术应用。当地投资营商环境持续改善，区域竞争力和地方治理水平继续保持在越南全国前列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEwKWrzjDO6mWlKbKfkodTTtecTiu4mFV4_cgITw3Q_IDw%2Fduc-7079-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEwKWrzjDO6mWlKbKfkodTTtecTiu4mFV4_cgITw3Q_IDw/duc-7079-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席黎文映同志在会上向釜山企业介绍广宁的发展潜力和优势。
 
@@ -2032,13 +2054,13 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 与会企业表示，希望尽早赴广宁市考察，深入了解当地投资环境，为今后进一步拓展双方合作、投资创造更多机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEzBMG_D8XCMEh36VO9xi1qnecTiu4mFV4_cgITw3Q_IDw%2Fduc-7102-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEzBMG_D8XCMEh36VO9xi1qnecTiu4mFV4_cgITw3Q_IDw/duc-7102-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 釜山企业代表在会上发言。
 
 广宁市人民委员会副主席、工作代表团团长黎文映同志在会上表示，欢迎釜山企业赴广宁考察，寻找投资合作机会。立足釜山的产业优势和广宁的发展方向，广宁希望双方进一步加强在出口、水产品加工、海港、物流、贸易、市场拓展及环保技术等领域的合作。同时，积极推动企业对接，加强经验交流和技术转让，促进完整供应链体系建设。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEwNdSgbp8efBJ4mIlJ-YSURecTiu4mFV4_cgITw3Q_IDw%2Fduc-7167-11zon.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdFuPYxoqxYCw3jsMAKDkEwNdSgbp8efBJ4mIlJ-YSURecTiu4mFV4_cgITw3Q_IDw/duc-7167-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南代表与釜山企业代表在会上合影留念。
 
@@ -2054,43 +2076,23 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 （本报讯）11月5日，由越南广宁市人委会副主席黎文映率领的广宁市代表团在韩国釜山市出席水产品出口对接会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4usNC2RAiNmXDBynoyytLHPxSno6bXJ3o-FNf3guHc3mQ%2Fthuy-san2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4usNC2RAiNmXDBynoyytLHPxSno6bXJ3o-FNf3guHc3mQ/thuy-san2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tE_JOLaJhS3p478Xe3rvhK%2F1a-anh.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tE_JOLaJhS3p478Xe3rvhK/1a-anh.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市人委会副主席黎文映在会议上发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4uQXsWem4-7cQhyBGarFiEA%2F2duc.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4uQXsWem4-7cQhyBGarFiEA/2duc.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁市代表团参观考察参加由釜山市在BEXCO会展中心举行的2026釜山国际水产展览会的广宁2号水产出口股份公司展位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FBgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4t_64oXagHzhagSZCHEPvwg%2F3duc.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4t_64oXagHzhagSZCHEPvwg/3duc.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广宁企业在对接会上寻求合作机会。
 
 会上，广宁市人委会副主席介绍了广宁市在海洋经济方面的优势，并表示希望进一步加强与韩国企业的合作，特别是在水产品精深加工、海洋养殖技术应用、产品保鲜、冷库建设及产品溯源等领域深化合作，加强供需对接，拓展出口市场，吸引水产领域投资。广宁市诚邀韩国企业前来实地考察，深入了解合作机遇。同日，广宁市代表团前往由釜山市在BEXCO会展中心主办的2026釜山国际水产品展览会，参观越南展区及广宁第二水产品出口股份公司的展位。
 
 標籤：水产品 韩国
-
-
----
-### 姑苏进一步扩大免费无线网络覆盖范围 可满足约1000台设备同时接入
-
-*2026-11-06 22:07｜新闻 - 广宁报纸*
-
-（本报讯）姑苏已在居民和游客较为集中的两处区域建成免费无线网络，共安装5台无线接入设备，可同时满足约1000台终端设备的上网需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXULv6OUaJ_ViFdfI_JL8j4t_oMa2xeQ_oOrxA5sOL9jd%2F3006co-to.jpg.avif&q=75"></div>
-
-姑苏码头已配备无线网络设施，进一步提升了游客出行的便利性。
-
-据悉，“Coto free Wifi”系统覆盖姑苏码头和姑苏岛国家级特别遗迹——胡志明主席纪念区。按照实施方案，这两处区域共部署了5台无线网络设备。
-
-据当地介绍，每台无线接入设备可同时支持约200台终端设备联网，5台设备合计可满足约1000台终端设备同时接入。借助该系统，居民和游客可免费连接互联网，方便快捷地查询景点信息、船舶班次、天气情况、服务热线以及姑苏各项数字旅游服务信息。
-
-下一步，当地计划将无线网络网络覆盖范围进一步延伸至红万、万斋等海滩以及辖区内的部分文化活动中心，以更好地满足居民和游客的上网需求。此举将进一步完善当地数字基础设施，提升公共服务便利化水平，为当地旅游业发展提供有力支撑。
-
-標籤：无线网络
 
 
 ---

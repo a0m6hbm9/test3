@@ -1,3 +1,75 @@
+### 英国王后卡蜜拉得流感　将缺席王室耶诞节礼拜
+
+*2026-12-25 11:20｜更新：2026-12-25 11:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596330.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦25日电） 英国白金汉宫发布声明表示，王后卡蜜拉（Queen Camilla）罹患季节性流感，目前正康复中，将缺席今天举行的王室传统耶诞节礼拜活动。
+
+法新社报导，英国王室年度耶诞节聚会将于英格兰东部、英王查尔斯三世（King Charles III）的山均汉姆堡（Sandringham Estate）举行。
+
+白金汉宫（Buckingham Palace）指出：「王后（卡蜜拉）对于无法出席这项传统教会礼拜活动，感到非常失望。」
+
+查尔斯三世的胞弟、前王子安德鲁（Andrew）也是缺席礼拜仪式的王室成员之一。他因与被定罪的性犯罪者艾普斯坦（Jeffrey Epstein）有关联，去年遭褫夺王室头衔。
+
+查尔斯三世的小儿子哈利王子（Prince Harry）也将缺席这场礼拜，预计改与妻子梅根马克尔（Meghan Markle）的母亲在美国共度耶诞假期。
+
+哈利、梅根和两名子女今夏搬回英国，距离他们与王室爆发激烈决裂已过6年。他们虽已与查尔斯三世会面，但哈利与兄长威廉王子（Prince William）关系仍疏远。
+
+
+---
+### 巴黎郊区男子从公寓3楼丢下双胞胎女婴　当地民众震怒
+
+*2026-12-25 10:05｜更新：2026-12-25 10:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596123.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社法国庞坦24日电） 法国巴黎郊区居民昨天目睹一名48岁男子，将一对3个月大双胞胎女婴从3楼窗户丢下，造成1人丧命、1人伤势危急。法国当局今天设立心理辅导小组，协助当地民众。
+
+法新社报导，这起事件发生在昨天，地点是巴黎郊区庞坦（Pantin）。事发后，目击者殴打该名男子，他因伤势严重被送往医院。这名男子并非两名女婴的父亲。
+
+20岁学生萨拉巴南（Jerome Sarabanan）说，他走出自己住的建筑物时，看见「该名男子倒在地上，浑身是血」，消防人员则在一旁照料两名女婴。
+
+检察官德博谢尔（Alexandre de Bosschere）指出，该名男子后来从医院移送警方拘留，警方目前以故意杀害未成年人罪嫌调查此案。
+
+约有100名居民今天聚集在事发大楼附近，对这起事件表达震惊与愤怒。
+
+德博谢尔表示，事发大楼附近的一处区政中心已设有心理紧急应变小组，协助「目睹这起悲剧的民众」。
+
+
+---
+### 叙利亚首都汽车炸弹攻击　酿3死7伤
+
+*2026-12-25 09:35｜更新：2026-12-25 10:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596091.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社大马士革25日电） 叙利亚当局表示，首都大马士革一处高级地段昨天发生爆炸，造成3人丧命。一名安全部门消息人士指出，这是一起汽车炸弹攻击。
+
+叙利亚国营电视台报导，大马士革梅泽赫区（Mazzeh）一辆计程车发生爆炸。该区设有多国大使馆及联合国办公室，爆炸地点邻近一处安全检查站。 官媒叙利亚新闻社（SANA）引述卫生部指出，这起爆炸造成3人死亡、7人受伤。
+
+上述两家媒体均未说明爆炸原因，但前述不具名安全部门消息人士告诉法新社，该辆计程车后车厢内放置的爆裂装置发生爆炸。
+
+
+---
+### 澳洲雪梨耶诞节异常寒冷　创2012年以来同日最低温
+
+*2026-12-25 09:05｜更新：2026-12-25 09:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596002.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社雪梨25日电） 澳洲最大城雪梨居民今天迎来多年来最寒冷的耶诞节，当地发布强风及豪雨警报。
+
+法新社报导，由于耶诞节时逢南半球盛夏，雪梨居民通常会在海滩或自家庭院烤肉并享用海鲜，欢庆耶诞佳节。
+
+但今年耶诞夜降下大雨，雪梨居民今天醒来时，迎接他们的却是寒冷天气。澳洲气象局表示，当地气温摄氏17度，体感温度仅摄氏13度。
+
+澳洲气象局指出，这是2012年以来耶诞节当日最低气温，原因是「沿海低气压系统」（coastal low pressure system）影响。
+
+强风吹袭后，雪梨部分地区数以千计住户停电，电力供应商澳电网Ausgrid通报，雪梨各地均传出停电情况。
+
+
+---
 ### 冬季风暴袭美 平安夜交通大乱
 
 *2026-12-25 06:35｜更新：2026-12-25 07:06｜SWI swissinfo.ch*
@@ -240,7 +312,7 @@
 
 人工智能提高了企业生产率，也让一些人丢了工作。研究显示，近年来 瑞士 约有两万人因此失业，拥有大学学位或高级职业资格的人也未能幸免。瑞士经济学家呼吁制定国家战略，加强职业培训，帮助劳动者适应就业市场的变化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fb61496bae303e0e6e023b9b24081391864ef432d-92576573.jpg%3Fver%3Dd451f214&q=75"></div><p align="center"><em>人工智能与失业：“我们需要一项国家战略。”</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b61496bae303e0e6e023b9b24081391864ef432d-92576573.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智能与失业：“我们需要一项国家战略。”</em></p>
 
 人工智能与失业：“我们需要一项国家战略。” Keystone-SDA
 
@@ -264,7 +336,7 @@
 
 “最让我有信心的是，人工智能终于如人们长期期待的那样，提高了生产率，为瑞士的经济繁荣提供了支撑，”他说：“不过，令我担忧的是，瑞士有可能在技术上落后于人。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -272,7 +344,7 @@
 
 *2026-12-24 08:20｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592247.jpg%3Fver%3D3efb1488&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592247.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社白夏瓦24日电） 巴基斯坦西北部开柏普赫图赫瓦省一场葬礼今天发生爆炸，紧急应变单位等官员表示，事件造成至少10人死亡、19人受伤；省政府发言人则说有13人死亡、25人受伤。
 
@@ -308,7 +380,7 @@
 
 *2026-12-24 08:05｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592262.jpg%3Fver%3D905ac52a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592262.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京24日电） 日本一名前自卫队员持刀闯入中国驻日本大使馆，并扬言会有其他爱国者杀害中国外交官，日本法院今天判他有罪，但给予缓刑。
 
@@ -328,7 +400,7 @@
 
 *2026-12-24 07:35｜更新：2026-12-24 08:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592129.jpg%3Fver%3D5a29d8dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592129.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿23日电） 美国联邦法官今天暂缓执行川普政府的一项计画，这项计画拟遣返尚未取得美国永久居留权的索马利亚难民。
 
@@ -354,7 +426,7 @@
 
 *2026-12-24 07:05｜更新：2026-12-24 07:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591931.jpg%3Fver%3D92908f3d&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591931.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那23日电） 美军在古巴外海展开演习，引发岛上居民恐惧、怀疑与反抗等不同反应。联合国也对双方「言辞升温」的风险表达关切，呼吁和平解决分歧。
 
@@ -378,7 +450,7 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591973.jpg%3Fver%3D541f4f60&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591973.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 乌克兰与俄罗斯为期两天的耶诞停火协议正式生效，美国总统川普今天表示，他期待俄罗斯与乌克兰「完全履行」数小时前生效的停火协议。
 
@@ -394,7 +466,7 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 08:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592116.jpg%3Fver%3D55ed2019&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592116.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约23日电） 暴风雪、豪雨及强风吹袭美国各地，今天打乱数百万人的假期出行计画。今天是美国机场全年最繁忙的一天，危险天候预料将持续至耶诞节当天。
 
@@ -416,7 +488,7 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591988.jpg%3Fver%3Dc33d411a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591988.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京24日电） 中国地方当局表示，中国北部一座化工厂发生爆炸，今天仍有5人失踪；社群媒体用户说，大范围地区都感受到冲击波。
 
@@ -436,7 +508,7 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591945.jpg%3Fver%3D0dd16ad8&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591945.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社拉巴斯23日电） 玻利维亚国防部长表示，军方人员今天从一座金矿救出至少25名矿工，他们先前因豪雨引发暴洪而受困。
 
@@ -458,7 +530,7 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591959.jpg%3Fver%3Dfad0b150&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591959.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社日内瓦23日电） 红十字国际委员会（ICRC）位于基辅的主要办公室今天遭无人机击中，这个人道组织对此强烈谴责，主席更强调：「不能再这样下去。」
 
@@ -478,7 +550,7 @@
 
 *2026-12-24 06:35｜更新：2026-12-24 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591791.jpg%3Fver%3D511af301&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591791.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦24日电） 英国政府今天宣布，将限制另155处国防相关设施上空的空域，以因应「敌对无人机」日益升高的威胁。
 
@@ -502,7 +574,7 @@
 
 *2026-12-24 06:05｜更新：2026-12-24 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591773.jpg%3Fver%3Dba8daa3a&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591773.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部23日电） 联合国安全理事会未能选出任期5年的新任秘书长，盖亚那外交官波拉德（Catherine Pollard）今天宣誓就任联合国临时秘书长。
 
@@ -528,7 +600,7 @@
 
 *2026-12-24 03:50｜更新：2026-12-24 04:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591636.jpg%3Fver%3D5a9fac9e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591636.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔24日电） 韩国最高法院今天维持前总统尹锡悦违反政治资金法案件的无罪判决。
 
@@ -550,7 +622,7 @@
 
 *2026-12-24 03:50｜更新：2026-12-24 04:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591622.jpg%3Fver%3D6328ca75&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591622.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔24日电） 韩国最高法院今天裁定，人工智慧（AI）晶片大亨崔泰源须支付前妻7亿600万美元，为这起历时多年的离婚财产分配官司划下句点。
 
@@ -582,7 +654,7 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 
 *2026-12-24 03:05｜更新：2026-12-24 03:45｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591604.jpg%3Fver%3Dd35c8f1e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591604.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎23日电） 法国艾里赛宫今天宣布，2027年总统大选将提前一周于4月11日及25日举行，以避免第二轮投票日落在政治色彩浓厚的五一劳动节示威隔天。
 
@@ -612,7 +684,7 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 
 *2026-12-24 02:05｜更新：2026-12-24 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591484.jpg%3Fver%3D0029e87b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591484.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩23日电） 美国总统川普今天签署一项农业法案，延长农业计画，并延后实施共和党主导的粮食援助改革。在民主党即将掌控国会之际，两党议员罕见携手通过法案。
 
@@ -640,7 +712,7 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 
 *2026-12-23 22:35｜更新：2026-12-23 23:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591291.jpg%3Fver%3D38a40fc7&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591291.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿23日综合外电报导）美国太空探索科技公司（SpaceX）今天首度承认，曾对乌克兰境内「星链」终端机限速，以阻挡未经许可的无人机使用。
 
@@ -664,7 +736,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 22:20｜更新：2026-12-23 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591253.jpg%3Fver%3Df7caa587&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591253.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎23日电） 美国总统川普今天发文悼念影星克林伊斯威特（Clint Eastwood），盛赞他勇于在好莱坞为保守派思想发声，实在「棒透了」。
 
@@ -682,7 +754,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 21:50｜更新：2026-12-23 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591200.jpg%3Fver%3D57c927d7&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591200.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 乌克兰外交部长西比哈（Andriy Sybiga）表示，在俄乌耶诞停火预定生效前数小时，俄罗斯于今天晚间发动攻击，导致红十字国际委员会（ICRC）基辅总部起火。
 
@@ -700,7 +772,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 15:20｜更新：2026-12-23 15:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92590223.jpg%3Fver%3D60be5a5e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92590223.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社曼谷23日电） 华府方面指出，日本已经将一名遭美国通缉的中国籍苏姓男子引渡赴美。他涉嫌在东南亚经营网路诈骗中心，相关犯罪组织从美国民众手中骗取数以十亿美元。
 
@@ -718,7 +790,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 14:20｜更新：2026-12-23 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92589718.jpg%3Fver%3D207e015d&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589718.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德23日电） 巴基斯坦政府今天指出，已经于夜间空袭阿富汗东部2处「巴基斯坦塔利班」（Pakistani Taliban）据点，至少19人丧命。
 
@@ -732,7 +804,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 13:50｜更新：2026-12-23 14:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92589440.jpg%3Fver%3D4eba7eb1&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589440.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 韩国政府今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，此举引发央行员工强烈反弹，宣布对政府「全面开战」。
 
@@ -749,61 +821,3 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 韩国银行也表示：「政府推动区域均衡发展的政策，不应损害韩国银行的独立性、国家的金融与经济稳定，或韩国成为全球金融中心的目标。」
 
 韩国总统李在明则驳斥央行的反对意见。他在社群平台X发文表示：「韩国银行长期以来主张，公共及行政机构有必要迁出首都圈，但如今若说『除了我以外，其他机构都该搬』，民众恐怕会觉得奇怪。」
-
-
----
-### 与那国岛邻近台湾战略地位重要　日本加强防卫部署增
-
-*2026-12-23 09:50｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92588135.jpg%3Fver%3Dd0a0c8bd&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社与那国岛23日电） 随着日本政府加强防御，因应来自中国的潜在威胁，邻近台湾的日本与那国岛近年军事部署迅速扩大，这座人口约1600人的偏远岛屿战略地位重要。
-
-日本首相高市早苗领导的政府上周推动全面检讨国家安全战略，包括大幅提高国防支出。东京也计画在与那国岛部署中程飞弹，并透过基础建设补助及增加税收回馈地方政府。
-
-与那国岛以半野生原生马匹及潜水活动闻名，但随着驻军与军事设施增加，居民逐渐担忧，岛上独特的生活型态与经济发展，未来可能愈来愈依赖军方。
-
-当地历史最悠久的泡盛酒厂第5代经营者崎元俊男（Toshio Sakimoto）表示，自2016年约200名军人及眷属进驻以来，相关人数已增至350人以上，约占全岛人口两成。他担心，军事部署扩大将使居民更难自主决定与那国岛的未来。
-
-不过，青山学院大学政治学者松田拓也（Takuya Matsuda）指出，强化与那国岛及日本西南部岛屿的防御，对反制中国施压至关重要。由于这些岛屿邻近台湾及中国，部署反舰与防空系统可能增加中国武力犯台的难度。
-
-与那国岛距东京逾2000公里，距台湾仅约110公里。中国近年频繁派遣军舰与军机在周边活动。
-
-2022年美国联邦众议院议长裴洛西（Nancy Pelosi）访台后，中国在台湾周边试射飞弹，其中一枚落在距与那国岛约80公里处。
-
-部队进驻初期曾被视为扭转人口外流的契机。与那国岛人口于1947年一度达1万2000人，2015年却跌破1500人。首批部队进驻后，人口曾回升至1700人，并带来税收及基础建设效益。
-
-然而，人口外流问题仍未解决，学生离岛升学后往往留在外地定居。当地渔业协同组合长小岛茂树（Shigeki Kojima）担忧，若人口持续减少、驻军人数增加，地方自治可能受到影响。
-
-部分居民主张，与那国岛应利用邻近台湾及中国的地理优势发展海事贸易，振兴地方经济，降低战争风险，而非过度依赖军事部署。
-
-
----
-### 俄军耶诞停火前猛轰乌克兰　狂射近30枚弹道飞弹
-
-*2026-12-23 09:20｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92588107.jpg%3Fver%3Df7dbf674&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅23日电） 俄罗斯夜间接连朝乌克兰发射多波弹道飞弹，造成多栋公寓大楼起火，首都基辅超过33万人无电可用。这波攻击发生时，距离耶诞节停火生效只剩下数个小时。
-
-俄罗斯在这场持续数小时的攻击中，发射近30枚弹道飞弹。乌克兰总统泽伦斯基（Volodymyr Zelenskyy）痛批俄罗斯「邪恶」、「渴望摧毁人命」。
-
-乌克兰紧急救援单位发布声明表示，攻击自昨天深夜展开后，救援人员在基辅两栋不同建筑的瓦砾堆中，各寻获一具遗体。
-
-根据当局说法，另有20人受伤，且基辅今天清晨有超过33万人无电可用。
-
-法新社驻基辅记者听见震耳欲聋的爆炸声，当局则一再表示，俄军正发射速度极快、难以拦截的弹道飞弹。
-
-基辅市长克里契科（Vitali Klitschko）表示，上午交通尖峰时段，弹道飞弹以市内一座主要桥梁为攻击目标。由于威胁升高，警方封闭所有跨河通道。
-
-内政部长维希夫斯基（Ivan Vygivsky）表示，「光是在首都，这波攻击就造成超过24栋住宅建筑受损」，且「死伤者中有儿童」。但他未提供人数，也未说明地点。
-
-另外，俄军今天也空袭乌克兰南部城市札波罗热（Zaporizhzhia），乌克兰国家警察表示，一架无人机击中一栋公寓，造成一名34岁女子及她11岁和13岁的两名女儿在住处丧生。地方当局另表示，市内一座加油站也遭无人机攻击，造成一名61岁男性死亡。
-
-俄国方面也表示，乌克兰夜间出动超过800架无人机进行攻击，但暂无重大损害相关通报。
-
-在美国斡旋下，乌克兰与俄罗斯同意实施3次短暂停火，分别为12月24至26日的耶诞节期间、跨年期间，以及明年1月6至8日的东正教耶诞节期间。
-
-首次停火预定于基辅时间今晚11时1分（格林威治时间21时1分）生效。 过去的停火协议成效不一。泽伦斯基昨天与美国总统川普（Donald Trump）通话，强调必须确保这次停火成功。

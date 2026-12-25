@@ -1,6 +1,14 @@
+### Camilla misses traditional service at Sandringham due to flu
+
+*2026-12-25 11:20*
+
+Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
+
+
+---
 ### Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
 
-*2026-12-25 09:02*
+*2026-12-25 09:57*
 
 The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 
@@ -11,14 +19,6 @@ The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and 
 *2026-12-24 20:56*
 
 Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
-
-
----
-### Royal Family to attend traditional service at Sandringham
-
-*2026-12-25 08:52*
-
-The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
 
 
 ---
@@ -38,11 +38,11 @@ Could sudden change come more quickly than anyone thinks, asks the BBC's world a
 
 
 ---
-### Storms bring flight chaos and flood warnings to US
+### UK records its mildest Christmas Day morning on record
 
-*2026-12-25 01:21*
+*2026-12-25 10:48*
 
-Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
 
 
 ---
@@ -110,6 +110,14 @@ Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter 
 
 
 ---
+### Storms bring flight chaos and flood warnings to US
+
+*2026-12-25 01:21*
+
+Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+
+
+---
 ### Man, 18, dies after being hit by police car
 
 *2026-12-24 20:20*
@@ -155,14 +163,6 @@ The Irish singer and actor, who died in a crash in July, organised a charity fun
 *2026-12-24 19:16*
 
 Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
-
-
----
-### Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station
-
-*2026-12-24 20:54*
-
-Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
 
 
 ---

@@ -1,3 +1,251 @@
+### Hít khí độc tại cống hộp Cao Hùng, 2 lao động nước ngoài tử vong
+
+*2026-12-25 17:17｜Tố Nga*
+
+Hôm qua, ngày 24/12, tại một công trường ở khu Yàn-cháo Cao Hùng, đã xảy ra vụ tai nạn lao động thương tâm trong lúc thi công cống hộp. Do công trường không thực hiện thông gió đầy đủ và thiếu người chuyên trách giám sát, khiến 5 lao động nước ngoài đang làm việc tại hiện trường, đã hít phải khí độc. Vụ tai nạn làm cho 2 lao động Indonesia tử vong, 1 lao động Việt Nam hiện đang phải nhập viện điều trị.
+
+Hiện trường đã được giăng dây phong tỏa để phục vụ công tác điều tra, bảo đảm an ninh. Chiều 24/12, một vụ tai nạn lao động nghiêm trọng đã xảy ra tại công trình thoát nước ở khu Yan-chao, Cao Hùng. Khi đang thi công dưới cống hộp, một nhóm lao động di trú đã hít phải khí độc, khiến 2 lao động Indonesia tử vong, dù được đưa đi cấp cứu.
+
+==Nhân chứng== Thấy có người đang la thất thanh ở phía đó. Hai người đầu tiên được khiêng ra trông như có vẻ như hơi chóng mặt. Khoảng mười mấy phút sau lại khiêng thêm một người gần như không cử động anh ấy được đưa sang bên cạnh để hồi sức tim phổi.
+
+Xác minh ban đầu cho thấy, nhóm thi công dưới cống hộp gồm 5 lao động nước ngoài quốc tịch khác nhau, nghi do phơi nhiễm khí độc. Ngoài 2 lao động Indonesia đã tử vong, 1 lao động người Việt Nam vẫn phải nằm viện điều trị, còn 2 người khác đã được xuất viện.
+
+==Phó Giám đốc Dương Sùng Vĩ // Đồn Cảnh sát Yan-chao, Cao Hùng== Vụ việc đã được trình báo với Sở Kiểm sát Địa phương Qiao-tou để khám nghiệm tử thi, vụ việc cũng được thông báo cho Cục Lao động để đến hiện trường điều tra theo quy định.
+
+Để ngăn sự cố tái diễn, Cục Lao động yêu cầu các đơn vị thi công cần đảm bảo thông gió, kiểm tra nồng độ khí và bố trí người giám sát khi người lao động làm việc trong không gian chật hẹp. Bên cạnh đó đó, Phòng Kiểm tra Lao động cũng đã cử cán bộ hỗ trợ nạn nhân và gia đình giải quyết thủ tục y tế, bồi thường.
+
+
+---
+### Mỹ thêm 3 nhóm hàng Đài Loan vào "Danh sách lao động cưỡng bức"
+
+*2026-12-25 17:17｜Tố Nga*
+
+Hiện nay, nhiều ngành sản xuất tại Đài Loan sử dụng lao động di trú. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ cập nhật "danh sách sản phẩm có sử dụng lao động trẻ em và lao động cưỡng bức", bổ sung thêm 3 nhóm hàng của Đài Loan: gồm xe đạp, sản phẩm điện tử và dệt may, bên cạnh thủy sản khai thác xa bờ đã có tên trước đó. Đây không phải lệnh cấm thương mại, nhưng là cảnh báo về "nguy cơ lao động cưỡng bức" đối với khách mua hàng quốc tế, khi thu mua những sản phẩm này.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306036/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Hình ảnh lao động nước ngoài vận hành máy đùn trong các nhà máy dây và cáp điện vốn đã rất quen thuộc tại các cơ sở sản xuất ở Đài Loan. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ vừa cập nhật "Danh sách hàng hóa do lao động trẻ em hoặc lao động cưỡng bức sản xuất". Theo đó, ngoài thủy hải sản đánh bắt xa bờ từng bị nêu tên trước đây, Đài Loan có thêm 3 nhóm sản phẩm bị đưa vào danh sách là xe đạp, sản phẩm điện tử và hàng dệt may, nâng tổng số mặt hàng bị liệt kê lên 4 nhóm.
+
+==Nhà sáng lập kiêm Giám đốc điều hành Thái Dịch Khiết // Tập đoàn Công nghệ DTF == (Phí môi giới) những năm trước đúng là có chuyện đó lúc đó chúng tôi có nói vì vấn đề chênh lệch thông tin nên nhiều người muốn tuyển dụng rất khó vì khó nên chủ sử dụng lao động phải chi một khoản tiền, và họ (lao động di trú) muốn ra nước ngoài cũng rất khó nên mức phí họ phải trả cũng tương đối cao.
+
+Nhu cầu nhân lực lớn của ngành sản xuất tại Đài Loan đã kéo theo làn sóng tuyển dụng lao động di trú, nhưng tư duy quản lý nhân sự lạc hậu ở một số doanh nghiệp đã khiến người lao động chịu ảnh hưởng bởi điều kiện làm việc chưa đảm bảo cùng mức phí môi giới cao, mặc dù các bất cập này đang từng bước được khắc phục trong những năm gần đây. Phía Bộ Kinh tế nhấn mạnh danh sách mới cập nhật của phía Mỹ chỉ mang tính "cảnh báo hành chính", không phải lệnh cấm thương mại, nhằm nâng cao nhận thức rủi ro cho doanh nghiệp, công chúng và nhắc nhở người tiêu dùng quốc tế lưu ý nguy cơ lao động cưỡng bức khi thu mua một số mặt hàng.
+
+==Đại diện đàm phán Trịnh Cẩm Tùng // Ban Đàm phán Kinh tế và Thương mại, Viện Hành chính== Các thương hiệu quốc tế cũng như các nhà bán lẻ họ có thể sẽ tăng cường kiểm tra, rà soát chuỗi cung ứng. Cơ quan Hải quan Mỹ cũng sẽ tiến hành tăng cường kiểm tra.
+
+Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác động không nhỏ. Ở ngành xe đạp, những tên tuổi như Merida hay nhà sản xuất xích lớn KMC có thể phải đối mặt với các đợt kiểm tra điều kiện lao động khắt khe hơn từ khách hàng Âu – Mỹ. Trong ngành điện tử, các tập đoàn lớn như Foxconn, Quanta hay Wistron đều sử dụng lao động di trú tại các nhà máy ở Đài Loan, do đó giới học giả dự báo chi phí tuân thủ quy định của các doanh nghiệp sẽ bị đẩy lên cao.
+
+
+---
+### Đợt không khí lạnh tràn về, miền Bắc nhiệt độ giảm sâu
+
+*2026-12-25 17:16｜Liên Hương*
+
+Đợt không khí lạnh đầu tiên của mùa đông năm nay đã bắt đầu ảnh hưởng đến Đài Loan kể từ hôm nay, khiến nhiệt độ miền Bắc giảm dần. Đến tối, khu vực miền Trung và miền Nam cũng sẽ cảm nhận rõ trời lạnh. Đợt lạnh này được dự báo sẽ đạt đỉnh vào thứ Bảy và Chủ nhật tuần này, nhiệt độ tại một số nơi có thể xuống thấp tới 6 độ C.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306035/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Đợt không khí lạnh đầu mùa đông đang tràn về khiến nhiệt độ giảm liên tục; khu vực miền Trung và miền Nam khi về đêm cũng sẽ cảm nhận rõ rệt cái rét. Không khí lạnh mang theo hơi ẩm tràn vào, nên từ thứ Sáu đến thứ Bảy, các nơi đều cảm thấy lạnh ẩm. Từ thứ Bảy đến Chủ nhật, hơi ẩm giảm dần, trời khô ráo hơn, nhưng nhiệt độ vẫn tiếp tục chạm đáy. Đây sẽ là thời điểm đợt rét đậm này ảnh hưởng rõ rệt nhất. Ngoài ra tại các vùng núi cao trên 3.000 mét trên toàn Đài Loan có khả năng mặt đường sẽ bị đóng băng và xuất hiện tuyết rơi lác đác. Các vùng núi cao từ 1500 đến 2000 mét ở miền Bắc cũng có cơ hội có tuyết. Nền nhiệt thấp của đợt rét đậm này sẽ kéo dài đến rạng sáng thứ Hai tuần tới, người dân cần chú ý giữ ấm cơ thể.
+
+
+---
+### Rò rỉ dữ liệu: Tài khoản Costco và hồ sơ bệnh nhân bị đánh cắp
+
+*2026-12-25 17:15｜Tố Nga*
+
+Hệ thống siêu thị Mỹ Costco tại Đài Loan vừa xảy ra rò rỉ thông tin cá nhân hội viên. Đội ngũ an ninh mạng của Costco Đài Loan phát hiện, có "đối tượng tấn công từ bên ngoài", đã chiếm đoạt tài khoản để xâm nhập hệ thống trái phép, khiến cho 870 hồ sơ hội viên bị ảnh hưởng. Ngoài ra, gần đây cũng có hacker Trung Quốc tuyên bố, đang nắm giữ 99 cơ sở dữ liệu, với tổng cộng 4,22 triệu hồ sơ bệnh nhân tại Đài Loan, làm dấy lên lo ngại về nguy cơ rò rỉ dữ liệu.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306034/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Là chuỗi siêu thị kiểu Mỹ sở hữu hơn 4 triệu hội viên tại Đài Loan, Costco vừa xác nhận xảy ra một sự cố an ninh mạng. Trong thông cáo ngày 24/12, hãng cho biết đội ngũ bảo mật phát hiện "đối tượng tấn công từ bên ngoài" đã chiếm đoạt tài khoản hội viên để truy cập bất thường vào hệ thống. Kết quả điều tra bước đầu ghi nhận tổng cộng 870 hồ sơ bị xâm nhập trái phép, với 511 hồ sơ lộ họ tên, email, số điện thoại, địa chỉ và số thẻ căn cước công dân; 359 hồ sơ còn lại chỉ liên quan đến số thẻ hội viên. Costco nhấn mạnh vụ việc không ảnh hưởng đến mật khẩu hay dữ liệu thẻ tín dụng đầy đủ của khách hàng.
+
+==Tổng cố vấn Trần Lượng Hoành // Công ty TNHH Tư vấn HR-Strategy== Những thứ gọi là dữ liệu cá nhân hoặc có liên quan đến tài chính nếu mục đích của tin tặc là để kiếm tiền thì chúng có thể sẽ chọn những mục tiêu này những mục tiêu có giá trị tương đối cao để tấn công và tất nhiên AI chính là một chất xúc tác tăng tốc.
+
+Không riêng Costco, từ ngày 21/12, một tin tặc đã lên diễn đàn web đen của Trung Quốc để rao bán dữ liệu bệnh nhân tại các phòng khám ở Đài Loan. Đối tượng tuyên bố nắm giữ 99 cơ sở dữ liệu với 4,22 triệu hồ sơ, rao giá 2.000 USD và đã công khai thông tin của 49 phòng khám trải dài từ Đài Bắc, Tân Bắc, Đào Viên đến Đài Trung, Cao Hùng.
+
+Tâm điểm nghi vấn rò rỉ dữ liệu lần này chủ yếu là các phòng khám tuyến cơ sở. Bộ Y tế và Phúc lợi cho biết hệ thống thông tin y tế của các phòng khám trong nước đa phần do một số nhà cung cấp phần mềm bảo trì, hiện đã đồng loạt thông báo để các đơn vị liên quan quét lỗ hổng an ninh mạng, nhằm xác minh nguy cơ bị xâm nhập, cũng như tình trạng rò rỉ dữ liệu.
+
+
+---
+### Giáng sinh xen khói lửa chiến tranh, khắp nơi cầu hòa bình đoàn tụ
+
+*2026-12-25 17:15｜Liên Hương*
+
+Không khí Giáng sinh tràn ngập khắp thế giới, với những hoạt động rộn ràng cùng những lời chúc bình an. Tại Thái Lan, các chú voi hóa thân thành ông già Noel phát quà cho người dân; Trong khi tại Ba Lan, những chuyến xe điện trang trí rực rỡ lăn bánh trên đường phố. Trái ngược với sự náo nhiệt đó, tại Beth-le-hem và Ga-za, nơi vẫn chịu ảnh hưởng của xung đột ở Trung Đông, người dân thắp đèn để cầu nguyện hòa bình trong đêm Giáng sinh.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306033/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Bầu trời Jerusalem rực sáng dưới ánh siêu trăng lớn nhất năm. Dù Bethlehem và Gaza vẫn chìm trong bất ổn, người dân vẫn đến nhà thờ và quảng trường Máng Cỏ thắp đèn cầu nguyện. Tại thủ đô Beirut của Lebanon, cây thông Giáng sinh vừa bị phóng hỏa cũng nhanh chóng được trang hoàng và thắp sáng trở lại.
+
+Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Giáng sinh diễu hành trên phố và nhảy múa cùng học sinh. Ở Budapest, Hungary, nhiều người hóa trang thành ông già Noel trong trang phục mát mẻ, tham gia chạy bộ gây quỹ từ thiện. Còn tại Warsaw, Ba Lan, những chuyến xe điện rực rỡ sắc màu mang đậm không khí lễ hội. Mỗi nơi một cách, cùng chào đón Giáng sinh.
+
+
+---
+### มวลอากาศหนาวระลอกแรกมาแล้ว ภาคเหนืออุณหภูมิลดต่อเนื่อง
+
+*2026-12-25 17:13｜พรญาณี งามจรัสฤทัย*
+
+มวลอากาศหนาวระลอกแรกเริ่มปกคลุมไต้หวันแล้วตั้งแต่วันนี้ ภาคเหนืออุณหภูมิลดลงอย่างต่อเนื่อง ส่วนภาคกลางและภาคใต้ จะเย็นลงอย่างต่อเนื่องในช่วงค่ำ คาดว่าสุดสัปดาห์นี้จะหนาวที่สุด บางพื้นที่อาจแตะ 6 องศาเซลเซียส
+
+มวลอากาศหนาวระลอกแรกของฤดูหนาวกำลังแผ่ลงมาทางใต้ ทำให้อุณหภูมิจะลดลงอย่างต่อเนื่อง โดยภาคกลางและภาคใต้จะเริ่มรู้สึกถึงความหนาวเย็นอย่างชัดเจนในช่วงค่ำ ส่วนสุดสัปดาห์แม้ความชื้นจะลดลงแต่อุณหภูมิจะลดลงอีกและเป็นช่วงที่หนาวที่สุด ในส่วนของภูเขาทั่วไต้หวันสูงตั้งแต่ 3,000 เมตรขึ้นไป อาจมีน้ำแข็งเกาะถนนและหิมะตกประปราย ขณะที่ภูเขาทางภาคเหนือที่ระดับความสูง 1,500–2,000 เมตร ก็มีโอกาสเกิดหิมะตกเช่นกัน อากาศจะยังคงหนาวเย็นไปจนถึงช่วงเช้ามืดวันจันทร์หน้า ประชาชนควรรักษาร่างกายให้อบอุ่น
+
+
+---
+### อุบัติเหตุอุโมงค์ระบายน้ำเกาสง แรงงานอินโดนีเซียสูดก๊าซพิษดับ 2 ราย
+
+*2026-12-25 17:13｜สุชาวดี ตันตารา*
+
+เมื่อวานนี้ เกิดอุบัติเหตุจากการทำงานที่ไซต์ก่อสร้างแห่งหนึ่งในเขตเยี่ยนเฉา นครเกาสง ขณะปฏิบัติงานภายในอุโมงค์ระบายน้ำ เนื่องจากไม่มีมาตรการระบายอากาศที่เหมาะสม และขาดเจ้าหน้าที่ดูแล ทำให้คนงาน 5 รายสูดดมก๊าซพิษ ส่งผลให้แรงงานอินโดนีเซียเสียชีวิต 2 ราย และแรงงานเวียดนามบาดเจ็บ 1 ราย ขณะนี้ยังอยู่ระหว่างเฝ้าสังเกตอาการ
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306031/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+เจ้าหน้าที่ตั้งแนวกั้นพื้นที่เพื่อเฝ้าระวัง หลังเกิดอุบัติเหตุจากการทำงานในโครงการก่อสร้างท่อระบายน้ำใต้ดินที่เขตเยี่ยนเฉา นครเกาสง เมื่อช่วงบ่ายวันที่ 24 ธ.ค. โดยคนงานสูดดมก๊าซพิษขณะทำงานภายในท่อระบายน้ำ ส่งผลให้แรงงานอินโดนีเซีย 2 รายถูกนำตัวส่งโรงพยาบาล แต่เสียชีวิตในเวลาต่อมา
+
+==ผู้พบเห็นเหตุการณ์ == เห็นคนตะโกนเรียกอยู่ตรงนั้น ตอนแรกมีคนงาน 2 คนถูกหามขึ้นมาก่อน ดูเหมือนจะมีอาการเวียนหัว หน้ามืด ผ่านไปประมาณ 10 กว่านาที ก็มีคนงานอีกคนถูกหามขึ้นมา ร่างกายอ่อนแรง จึงถูกพาไปด้านข้าง เพื่อปั๊มหัวใจ
+
+ขณะเกิดเหตุ มีคนงาน 5 คนกำลังทำงานติดตั้งแบบหล่อในท่อระบายน้ำ แรงงานชาวอินโดนีเซีย 2 รายเสียชีวิตหลังจากถูกนำตัวส่งโรงพยาบาล แรงงานชาวเวียดนาม 1 รายยังคงรักษาตัวอยู่ในโรงพยาบาล ส่วนอีก 2 รายได้รับอนุญาตให้กลับบ้านแล้ว
+
+==หยางฉงเหว่ย // รองผู้กำกับสถานีตำรวจเยี่ยนเฉา นครเกาสง== นอกจากแจ้งอัยการสำนักงานอัยการเฉียวโถวให้ชันสูตรศพแล้ว ยังได้แจ้งหน่วยงานตรวจสอบความปลอดภัยในที่ทำงาน เข้าตรวจสอบด้วย
+
+สำนักงานตรวจสอบความปลอดภัยในการทำงานระบุว่า ได้มอบหมายเจ้าหน้าที่ช่วยเหลือแรงงานที่ประสบเหตุและครอบครัวทั้งการรักษาพยาบาลและการจ่ายเงินชดเชย กรมแรงงานเตือนว่า การทำงานในพื้นที่อับอากาศต้องมีระบบระบายอากาศ ตรวจวัดความเข้มข้นของก๊าซ และจัดเจ้าหน้าที่เฝ้าระวังอย่างเคร่งครัดเพื่อป้องกันไม่ให้เกิดเหตุสลดซ้ำอีก
+
+
+---
+### สหรัฐฯ ขึ้นบัญชีดำสินค้าไต้หวันอีก 3 รายการ ใช้แรงงานบังคับ
+
+*2026-12-25 17:13｜สุชาวดี ตันตารา*
+
+อุตสาหกรรมการผลิตของไต้หวันมีการว่าจ้างแรงงานข้ามชาติอย่างแพร่หลาย ล่าสุดเมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าอีก 3 ประเภท ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ แม้จะไม่ใช่มาตรการห้ามทางการค้า แต่ถือว่าเป็นสัญญาณให้ผู้ซื้อระมัดระวังในการซื้อสินค้าที่อาจเกี่ยวข้องกับการบังคับใช้แรงงาน
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306030/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+โรงงานผลิตสายไฟและสายเคเบิลเป็นหนึ่งในอุตสาหกรรมการผลิตของไต้หวันที่มีการว่าจ้างแรงงานต่างชาติจำนวนมากเข้ามาช่วยในกระบวนการผลิต อย่างไรก็ตาม เมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าไต้หวันอีก 3 รายการ ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ จากเดิมที่มีเพียงผลิตภัณฑ์ประมงน้ำลึก ส่งผลให้ปัจจุบันมีสินค้าไต้หวันอยู่ในบัญชีดังกล่าวรวม 4 ประเภท
+
+==ไช่อี้เจี๋ย // ผู้ก่อตั้งและซีอีโอ เครือ DTF Tech group== (ค่าเอเยนต์) คนที่มาแรก ๆ ต้องยอมรับว่าค่อนข้างสูงมาก เพราะตอนนั้น ข้อมูลข่าวสารยังไม่ทั่วถึง ทำให้หาคนมาทำงานได้ยาก เพราะมันยาก นายจ้างจึงต้องจ่ายเงินก้อนหนึ่ง และแรงงานต่างชาติจะเดินทางมาทำงานก็ไม่ง่าย ดังนั้น ค่าใช้จ่ายที่พวกเขาต้องจ่ายจึงค่อนข้างสูง
+
+ภาคการผลิตมีความต้องการจ้างแรงงานต่างชาติสูง แต่แรงงานต่างชาติบางโรงงานกลับต้องเผชิญกับสภาพการทำงานที่ย่ำแย่และปัญหาค่าเอเยนต์ที่สูงเกินไป ทั้งนี้ ในช่วงหลายปีที่ผ่านมา สถานการณ์เริ่มได้รับการปรับปรุงให้ดีขึ้น ด้านกระทรวงเศรษฐกิจไต้หวันชี้แจงว่า บัญชีรายชื่อดังกล่าวเป็นเพียงคำเตือน ไม่ใช่การห้ามค้าขาย มีวัตถุประสงค์เพื่อสร้างความตระหนักรู้แก่สาธารณชนและภาคธุรกิจ พร้อมเตือนผู้ซื้อในต่างประเทศถึงความเสี่ยงในการใช้แรงงานบังคับในสินค้าจากบางประเทศ
+
+==เจิ้งจิ่นซง // ผู้แทนเจรจาการค้า สภาบริหารไต้หวัน แบรนด์สินค้านานาชาติ รวมถึงผู้ค้าปลีก อาจเพิ่มความเข้มงวดในการตรวจสอบห่วงโซ่อุปทาน ด้านศุลกากรสหรัฐฯ ก็จะเพิ่มความเข้มงวดในการตรวจสอบเช่นกัน
+
+อย่างไรก็ตาม หลายฝ่ายกังวลว่ามาตรการดังกล่าวจะส่งผลกระทบต่อผู้ประกอบการไต้หวันไม่น้อย โดยเฉพาะผู้ผลิตจักรยานอย่าง Merida และผู้ผลิตโซ่จักรยานรายใหญ่อย่าง KMC ซึ่งอาจถูกลูกค้าในยุโรปและสหรัฐฯ เข้มงวดในการตรวจสอบมาตรฐานแรงงานมากขึ้น ส่วนอุตสาหกรรมอิเล็กทรอนิกส์ เช่น Foxconn, Quanta และ Wistron ต่างมีการจ้างแรงงานต่างชาติจำนวนมากในโรงงานที่ไต้หวัน นักวิชาการคาดการณ์ว่า ภาคธุรกิจจะมีต้นทุนในการปฏิบัติตามกฎระเบียบเพิ่มสูงขึ้นตามไปด้วย
+
+
+---
+### ข้อมูลสมาชิก Costco ถูกแฮก ส่วนข้อมูลผู้ป่วยก็ถูกแฮกและรั่วไหล
+
+*2026-12-25 17:12｜สุชาวดี ตันตารา*
+
+เกิดเหตุข้อมูลสมาชิก Costco ห้างค้าปลีกสัญชาติอเมริกันรั่วไหล หลังทีมรักษาความปลอดภัยทางไซเบอร์ในไต้หวันตรวจพบมีผู้ลักลอบใช้บัญชีเข้าระบบอย่างผิดปกติ จากการตรวจสอบพบว่า มีข้อมูลสมาชิกถูกเข้าถึงโดยไม่ได้รับอนุญาตรวม 870 รายการขณะเดียวกันก็มีแฮกเกอร์อ้างว่า ครอบครองฐานข้อมูลถึง 99 แห่ง ซึ่งมีข้อมูลผู้ป่วยในไต้หวันรวมสูงถึง 4.22 ล้านรายการ
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306029/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Costco ห้างค้าส่งสัญชาติอเมริกัน ซึ่งมีสมาชิกในไต้หวันกว่า 4 ล้านคน กำลังเผชิญเหตุข้อมูลรั่วไหล หลังจากเมื่อวันที่ 24 ธ.ค. Costco ออกแถลงการณ์ยืนยันว่า ตรวจพบการโจมตีทางไซเบอร์จากบุคคลภายนอก โดยมีการแฮกบัญชีสมาชิกและเข้าถึงระบบอย่างผิดปกติ จากการตรวจสอบพบว่า ข้อมูลสมาชิก 870 รายการถูกเข้าถึงโดยไม่ได้รับอนุญาต ในจำนวนนี้ 511 รายการมีข้อมูลส่วนบุคคล ได้แก่ ชื่อ อีเมล หมายเลขโทรศัพท์ ที่อยู่ และเลขประจำตัวประชาชน ส่วนอีก 359 รายการมีเพียงหมายเลขบัตรสมาชิก ทั้งนี้ Costco ยืนยันว่า รหัสผ่านสมาชิกและข้อมูลบัตรเครดิตฉบับเต็มไม่ได้รับผลกระทบ
+
+==เฉินเลี่ยงหง // ที่ปรึกษาอาวุโส บริษัท HR-Strategy Consultancy== ข้อมูลส่วนบุคคล หรือข้อมูลที่เกี่ยวข้องกับการเงิน หากแฮกเกอร์มีเป้าหมายเพื่อหารายได้ พวกเขาก็อาจเลือกโจมตีข้อมูลเหล่านี้ เพราะเป็นข้อมูลที่มีมูลค่าสูง แน่นอนว่า AI เป็นตัวเร่งความเร็ว
+
+นอกจาก Costco แล้ว ตั้งแต่วันที่ 21 ธ.ค. ที่ผ่านมา ยังมีแฮกเกอร์ในเว็บใต้ดินของจีนที่ว่า "Chang'an Night" ได้โพสต์ข้อมูลส่วนบุคคลของผู้ป่วยในไต้หวัน โดยอ้างว่ามีฐานข้อมูล 99 ฐาน รวมข้อมูลผู้ป่วยชาวไต้หวันกว่า 4.22 ล้านรายการ ราคา 2,000 ดอลลาร์สหรัฐ นอกจากนี้ ยังเผยแพร่ข้อมูลของคลินิก 49 แห่ง ที่ตั้งอยู่ในไทเป นิวไทเป เถาหยวน ไทจง และเกาสง
+
+กรณีข้อมูลรั่วไหลครั้งนี้ คาดว่ามุ่งเป้าไปที่คลินิกชุมชนเป็นหลัก โดยกระทรวงสาธารณสุขและสวัสดิการไต้หวันระบุว่า ระบบสารสนเทศทางการแพทย์ของคลินิกในไต้หวันส่วนใหญ่ดูแลจากบริษัทผู้ให้บริการเพียงไม่กี่แห่ง จึงได้แจ้งให้บริษัทที่เกี่ยวข้องเร่งตรวจสอบความปลอดภัยทางไซเบอร์ เพื่อหาช่องโหว่และตรวจสอบว่ามีข้อมูลรั่วไหลหรือไม่
+
+
+---
+### คริสต์มาสท่ามกลางไฟสงคราม ทั่วโลกภาวนาขอสันติภาพ
+
+*2026-12-25 17:12｜พรญาณี งามจรัสฤทัย*
+
+ทั่วโลกเฉลิมฉลองเทศกาลคริสต์มาสท่ามกลางบรรยากาศแห่งความสุขและความหวัง ที่ไทย ช้างแปลงโฉมเป็นซานตาคลอสแจกของขวัญ ส่วนโปแลนด์มีรถรางคริสต์มาสวิ่งตามท้องถนน ขณะที่เมืองเบธเลเฮมและฉนวนกาซา แม้ยังอยู่ท่ามกลางไฟสงคราม แต่ก็มีการจุดไฟอธิษฐานในคืนคริสต์มาสอีฟเช่นกัน
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306028/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+ซูเปอร์มูนที่ใหญ่ที่สุดของปีปรากฏเหนือกรุงเยรูซาเลม แม้เบธเลเฮมและกาซายังเผชิญความไม่สงบ แต่ประชาชนยังคงไปจุดไฟภาวนาที่โบสถ์และจัตุรัสเมนเจอร์ ส่วนที่กรุงเบรุตของเลบานอน แม้ต้นคริสต์มาสใจกลางเมืองเพิ่งถูกลอบเผา แต่ประชาชนก็เร่งตกแต่งและประดับไฟใหม่
+
+ที่อยุธยา เหล่าช้างแต่งตัวตามบรรยากาศคริสต์มาสออกเดินขบวนและเต้นรำกับเด็กนักเรียน ส่วนที่กรุงบูดาเปสต์ของฮังการี ประชาชนแต่งกายชุดซานตาคลอสร่วมวิ่งการกุศล ขณะที่รถรางคริสต์มาสในกรุงวอร์ซอของโปแลนด์ ก็ช่วยเติมสีสันให้กับเทศกาล นับเป็นการต้อนรับคริสต์มาสที่มีเอกลักษณ์แตกต่างกันไปในแต่ละพื้นที่ทั่วโลก
+
+
+---
+### Kecelakaan konstruksi gorong-gorong di Kaohsiung, 2 PMA tewas, 1 terluka
+
+*2026-12-25 17:10｜Shantina*
+
+Kecelakaan kerja terjadi di sebuah konstruksi gorong-gorong di Distrik Yanchao, Kaohsiung, kemarin. Lokasi proyek tidak dilengkapi ventilasi yang memadai, dan tidak ada petugas pengawas, mengakibatkan lima pekerja terpapar gas berbahaya. Insiden ini menewaskan dua PMI, dan melukai satu PMA Vietnam yang kini dirawat di rumah sakit.
+
+Garis polisi terpasang di lokasi kejadian. Kecelakaan terjadi 24 Desember sore di proyek saluran pembuangan bawah tanah di Yanchao, Kaohsiung. Usai menghirup gas berbahaya di dalam gorong-gorong, dua pekerja migran asal Indonesia meninggal dunia meski sempat dilarikan ke rumah sakit.
+
+==Saksi Mata== Saya melihat ada yang berteriak di sana Dua orang diangkat keluar terlebih dahulu Sepertinya mereka mengalami pusing Lebih kurang sepuluh menit kemudian Satu orang lagi diangkat keluar dalam kondisi lemas Dia kemudian ditolong dengan resusitasi jantung paru
+
+Saat kejadian, lima pekerja tengah bekerja di bawah jalur kereta cepat. Selain dua PMI yang meninggal, satu pekerja Vietnam masih dirawat, sementara dua lainnya telah dipulangkan dari rumah sakit.
+
+==Yang Chung-wei // Wakil Kepala Kantor Polisi Kaohsiung Cabang Yanchao== Kasus ini dilaporkan ke Kantor Kejaksaan Distrik Qiaotou untuk pemeriksaan Dan juga ke Divisi Inspeksi Ketenagakerjaan untuk penyelidikan
+
+Divisi Inspeksi Ketenagakerjaan menugaskan petugas khusus mendampingi korban dan keluarga mengurus perawatan serta kompensasi. Biro Tenaga Kerja mengingatkan, untuk pekerjaan di ruang terbatas, perusahaan wajib memastikan ventilasi baik, memeriksa konsentrasi gas, dan menempatkan pengawas demi mencegah kecelakaan berulang.
+
+
+---
+### MOL rencana longgarkan aturan perekrutan pengasuh migran kedua
+
+*2026-12-25 17:09｜Shantina*
+
+Guna meringankan beban keluarga yang merawat penyandang disabilitas, Kementerian Ketenagakerjaan baru-baru ini berencana merevisi peraturan. Keluarga dengan kebutuhan perawatan intensif, berpeluang merekrut perawat migran kedua, paling cepat mulai bulan depan. Selain itu, ketentuan yang mewajibkan majikan menunggu 30 hari untuk mencari pengganti, setelah PMA hilang kontak, juga akan dihapus.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306026/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Perawatan pasien disabilitas berat kerap menuntut pendampingan 24 jam. Paling cepat pertengahan Januari depan, Kementerian Ketenagakerjaan (MOL) berencana memperluas izin pengasuh migran kedua bagi kebutuhan intensif, di luar kasus vegetatif atau skor Barthel nol.
+
+==Chang Shu-ching // Sekretaris Jenderal Federasi Kesejahteraan Lansia Taiwan (FWE)== Untuk perawatan intensitas tinggi selama 24 jam penuh Jika hanya mempekerjakan satu pekerja migran Tentu akan sangat memberatkan pekerja tersebut
+
+Demi mencegah kekosongan perawatan, MOL menyiapkan revisi aturan Januari depan agar majikan tak perlu menunggu 30 hari untuk mengganti pengasuh migran yang mengundurkan diri. Saat pengasuh cuti, pemberi kerja tetap bisa mengakses layanan perawatan jangka panjang (PJP) sesuai kebutuhan.
+
+Menaker Hung Sun-han, pada 24 Desember, mengakui perlindungan pengasuh migran lewat UU Standar Ketenagakerjaan masih sulit direalisasikan.
+
+==Hung Sun-han // Menteri Ketenagakerjaan Taiwan== Prioritas utama kami adalah Melakukan perbaikan sistem untuk memenuhi Kebutuhan keluarga pemberi kerja dalam hal perawatan
+
+MOL akan menyederhanakan perekrutan pekerja migran dan menghubungkannya dengan layanan perawatan PJP. Dengan sistem yang lebih mapan, pemerintah menyebut akan ada ruang yang lebih luas membahas perlindungan pekerja migran domestik.
+
+
+---
+### AS perbarui daftar produk kerja paksa, Taiwan tambah 3 kategori
+
+*2026-12-25 17:09｜Shantina*
+
+Pada tanggal 21, Departemen Tenaga Kerja AS memperbarui daftar produk yang terlibat praktik kerja paksa. Selain perikanan laut lepas yang sudah tercantum, kini tiga kategori produk Taiwan lain juga dimasukkan, yakni sepeda, elektronik, dan tekstil. Memang bukan larangan perdagangan, namun daftar ini mengingatkan pembeli global akan kemungkinan risiko kerja paksa saat membeli produk tertentu.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306025/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Pekerja migran mengoperasikan mesin ekstruder dengan hati-hati. Banyaknya pekerja migran di pabrik seperti ini sudah sangat umum di industri manufaktur Taiwan. Namun, Departemen Tenaga Kerja AS memperbarui daftar produk kerja paksa pada tanggal 21 lalu. Selain perikanan laut lepas, sepeda, elektronik dan tekstil produk Taiwan, kini juga dimasukkan, sehingga totalnya menjadi empat kategori produk.
+
+==Tsai Yi-chieh // Pendiri sekaligus Direktur Utama Grup Teknologi DTF== Pada masa awal, (biaya agen) memang cukup tinggi Saat itu, karena adanya kesenjangan informasi Banyak yang mengalami kesulitan untuk merekrut pekerja Jadi perekrut harus membayar sejumlah uang Dan pekerja migran yang mau bekerja keluar negeri juga sulit Sehingga biaya yang mereka keluarkan juga tinggi
+
+Tingginya permintaan pekerja migran di manufaktur Taiwan masih diiringi kondisi kerja kurang layak dan biaya agen tinggi, meski belakangan ini mulai diperbaiki. Kementerian Perekonomian pun menegaskan daftar tersebut bersifat peringatan administratif, bukan larangan perdagangan, guna mengingatkan publik dan pembeli internasional akan potensi risiko kerja paksa pada produk tertentu.
+
+==Cheng Chin-sung // Perwakilan Negosiasi Kantor Perundingan Perdagangan dan Ekonomi, Yuan Eksekutif== Perusahaan merek internasional dan peritel Mungkin akan memperketat pemeriksaan rantai pasok mereka Bea Cukai AS juga akan memperketat pemeriksaan
+
+Namun, kebijakan ini dikhawatirkan berdampak besar bagi perusahaan Taiwan. Produsen sepeda Merida dan produsen rantai sepeda KMC berisiko menghadapi pemeriksaan standar ketenagakerjaan lebih ketat dari pembeli Eropa dan Amerika. Sementara itu, banyak perusahaan raksasa elektronik juga mempekerjakan banyak pekerja migran. Akademisi memperkirakan biaya kepatuhan standar ketenagakerjaan akan semakin meningkat.
+
+
+---
+### Gelombang pertama udara dingin beku tiba, dan suhu di wilayah utara terus turun
+
+*2026-12-25 17:08｜Diana Lee*
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306024/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan, menyebabkan suhu anjlok. Wilayah tengah dan selatan akan merasakan hawa dingin yang kentara setelah malam tiba. Udara dingin datang bersama uap air membuat seluruh Taiwan terasa dingin dan lembap pada Jumat hingga Sabtu. Kandungan uap air berangsur berkurang pada Sabtu hingga Minggu, namun suhu terus menyentuh titik terendah, merupakan periode paling signifikan dari dampak gelombang dingin ini. Selain itu, pegunungan di atas 3.000 meter di seluruh Taiwan berpeluang mengalami jalan membeku dan salju sporadis. Pegunungan di utara setinggi 1.500 hingga 2.000 meter juga berpeluang turun salju. Massa udara dingin beku ini akan berlangsung hingga Senin pagi pekan depan, warga diimbau menjaga kehangatan tubuh.
+
+
+---
+### Sukacita Natal di tengah konflik perang, semua orang harapkan perdamaian
+
+*2026-12-25 17:08｜Diana Lee*
+
+Perayaan Natal dipenuhi suasana sukacita dan doa di seluruh dunia. Gajah mengenakan kostum Sinterklas sambil membagikan hadiah di Tailan, trem Natal melintasi jalan di Polandia. Warga di Betlehem dan Gaza yang masih dilanda konflik di Timur Tengah, juga menyalakan lampu dan berdoa pada malam Natal.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306023/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+
+Langit malam Yerusalem menyambut "bulan super" terbesar tahun ini. Kendati Betlehem dan Gaza masih dibayangi gejolak konflik, warga tetap mendatangi gereja dan Alun-alun Palungan untuk menyalakan lampu dan berdoa. Sementara itu, pohon Natal di pusat kota Beirut, Lebanon, yang sebelumnya hangus terbakar, segera dihias dan dinyalakan kembali oleh warga .
+
+Gajah di Ayutthaya, Tailan, mengenakan kostum Natal berparade di jalan dan menari bersama siswa. Warga mengenakan kostum Sinterklas tipis mengikuti lari amal di Budapest, Hungaria. Trem Natal juga menghadirkan nuansa perayaan yang hangat di Warsawa, Polandia. Berbagai wilayah di belahan dunia menyambut perayaan Natal dengan caranya masing-masing.
+
+
+---
 ### 川普承諾簽AI晶片出口管制法案 中國警告將採取反制措施
 
 *2026-12-25 12:34｜更新：2026-12-25 14:56｜張淑芬*
@@ -18,15 +266,29 @@
 ---
 ### 林姿妙涉信大水泥弊案 卸任首日遭羈押禁見
 
-*2026-12-25 14:25｜更新：2026-12-25 14:55｜郭俊麟*
+*2026-12-25 14:25｜更新：2026-12-25 17:46｜郭俊麟*
 
-宜蘭縣前縣長林姿妙因涉嫌在任內捲入信大水泥非常規交易弊案，昨（24）日遭到檢廉約談，訊後被聲押，今天法院召開羈押庭後，裁定羈押禁見。而林姿妙的兒子林宜弘也是宜蘭縣新科議員，在同案列為被告、獲得交保，他今日就職，坦言很擔心母親的身體狀況，呼籲司法還他們清白。
+宜蘭前縣長林姿妙，因涉嫌在任內，捲入信大水泥非常規交易弊案，昨日遭檢調聲押。宜蘭地院今（25）日開羈押庭，包含林姿妙的兩名兒子和前立委楊吉雄等人都交保，不過，法官認為林姿妙，涉嫌「不違背職務收受賄賂罪」等罪嫌重大，加上22日搜索時，林姿妙不接聽警調電話，卻在同一時段打電話給別人，有妨礙搜索之實，裁定羈押、禁止接見通信。
 
-宜蘭縣議員林宜弘表示，「我們全力配合檢調的調查，釐清真相，還給我們清白。」
+宜蘭縣新科議員林宜弘，參加就職典禮，一想到媽媽、前宜蘭縣長林姿妙，因涉嫌在任內，捲入信大水泥非常規交易弊案，遭宜蘭地院裁定羈押，感到相當不捨。
 
-被問及是否擔心林姿妙的身體狀況，林宜弘回應，「當然會（擔心）啊，怎麼不會。」
+林宜弘表示，「我們全力配合檢調的調查，釐清真相，還我們清白。」
 
-林姿妙昨日面對鏡頭時，不斷表示自己很冤枉。不過，根據檢方調查，林姿妙過去在擔任縣長期間，疑似利用信大水泥申請空氣汙染許可證和減排措施的機會，授意暫停核發許可，再由時任環保局長要求業者補件。過程中，林姿妙的兒子找朋友掛名成立企業社，疑似透過買賣石灰石套利。如今林姿妙在卸任縣長職位第一天，遭到法院裁定羈押禁見。
+前宜蘭縣長林姿妙，先前一度因身體不舒服，直到24日接受檢廉約談，在訊問後，遭到聲押，法院召開羈押庭後認為林姿妙，涉嫌「不違背職務收受賄賂罪」等罪嫌重大，加上22日搜索時，林姿妙不接聽警調電話，卻在同一時間，打電話給其他人，有妨礙搜索之實、裁定羈押。
+
+宜蘭地方法院庭長黃永勝表示，「因為有相關的事證還待查，有相當理由足以認為說有羈押的必要，所以就裁定羈押跟禁止接見通信。」
+
+相較林姿妙遭裁定羈押，同樣涉嫌捲入信大水泥案，遭調查的林姿妙長子林宜弘，裁定100萬元交保，得以參加議員就職，林姿妙次子林佑澤，裁定50萬元交保，前立委楊吉雄同樣裁定交保。
+
+宜蘭縣議會民進黨黨團總召林佩螢認為，「前任縣長的官司的部分，留給前任縣長跟官司自己去面對。」
+
+宜蘭縣議會國民黨黨團書記長林義剛則表示，「如果有證據就給她起訴，沒有證據羈押，這個沒有意義吧。」
+
+另外，在宜蘭縣議會就職典禮上，除了前縣長林姿妙無法參加兒子的議員就職，時隔20多年，再次罕見出現正副議長「藍綠配」，由國民黨議員張勝德，獲得全票支持、當選連任議長。
+
+張勝德表示，「黨團的協商上面，我們都會盡全力來做協商。」
+
+宜蘭縣議會議員席次，在這次地方選舉中，由上次的藍大於綠，轉為綠大於藍，但這回仍罕見談妥「藍綠配」，也為宜蘭縣議會，帶來新氣象。
 
 
 ---
@@ -90,43 +352,41 @@
 ---
 ### 何欣純就職承諾市政不中斷 將延長約聘人員合約3個月
 
-*2026-12-25 12:34｜更新：2026-12-25 14:54｜彭煥羣*
+*2026-12-25 12:34｜更新：2026-12-25 18:25｜彭煥羣*
 
-台中新任市長何欣純接棒盧秀燕，何欣純表示，市長可以交接，但市政的推動不能中斷。高雄市長交接典禮同樣熱鬧，陳其邁卸下6年市長重任，由賴瑞隆接棒。賴瑞隆表示，陳其邁為市政立下標竿，未來他將全力以赴，也強調市政無空窗期、上任即上工。
+台中市今（25）日就職的台中市長何欣純，承諾市政不中斷，並宣布延長約聘人員3個月合約，讓基層安心過年。卸任的盧秀燕則成立台中辦公室，宣布將從基隆出發展開「聽台灣」之旅。至於高雄市長賴瑞隆也正式接棒陳其邁，強調上任即上工，並宣布40位府級主管及機關首長全數到位，展現新市府團隊氣勢。
 
-台中市長就職典禮，新任市長何欣純從卸任市長盧秀燕手中接下印信，象徵承接責任。何欣純表示，市長的工作可以交接，但市政的推動不能中斷，更在台上承諾將延長現有約聘同仁3個月合約，讓基層同仁安心過年。
+台中市長就職典禮，新任市長何欣純從卸任市長盧秀燕手中接下印信，象徵承接責任。何欣純表示，市長的工作可以交接，但市政的推動不能中斷，並簽署第一份公文，延長現有約聘同仁3個月合約，讓基層同仁安心過年。
 
-台中市新任市長何欣純表示，「不管是捷運建設的進度、垃圾廚餘的處理，還是交通瓶頸的改善，每一個難題我們都不會逃避，不會報喜不報憂，我們會勇敢面對、積極處理。」
+何欣純表示，「指示各個局處首長，能夠照著我們進用的續約期間延後三個月，讓我們所有市府內的同仁們，大家都能安心好過年。」
 
-前台中市長盧秀燕說：「祝福新的市政團隊，未來新的團隊如果有需要我幫忙的地方，我非常樂意協助。」
+而卸下台中市長職務的盧秀燕，25日下午成立台中辦公室，宣佈自26日起，要從基隆出發，展開「聽台灣」之旅。表示國民黨若想要重返執政，必須要團結、勇敢、聽台灣，了解民眾的想法與不同的聲音。也被解讀瞄準2028總統大選的起手勢。
 
-一早府前廣場就湧入大批人潮，還有民眾徹夜排隊等待，就是為了要領取何欣純自費發放的就職紀念小方巾及閃卡。除了搶領紀念品，民眾也對新市長上任後的市政表現有所期待。
-
-台中市當地民眾雷先生表示，「希望是可以處理那個74的交通，因為我本身就住北屯區嘛，那就是這個部分是很需要的。」
+盧秀燕說：「我會利用我的時間，到各地去走走，跟各界人士來進行交流、傾聽大家的聲音，了解他們對於台灣有什麼樣的想法。」
 
 新任高雄市長賴瑞隆從卸任市長陳其邁手中接過印信，象徵接棒高雄。賴瑞隆表示，陳其邁為市政立下一個相當高的標竿，未來他也將全力以赴，更強調市政無空窗期、上任即上工。
 
-高雄市新任市長賴瑞隆表示，「未來我們將全力以赴，在這樣的基礎之下，全力地來推進高雄的產業、高雄的經濟、高雄的生活，讓高雄繼續地走向國際。」
+賴瑞隆說道，「未來我們將全力以赴，在這樣的基礎之下，全力地來推進高雄的產業、高雄的經濟、高雄的生活，讓高雄繼續地走向國際。」
 
-前高雄市長陳其邁說：「祝福新任的市長承擔重任，帶領高雄往前邁進。」
+陳其邁則表示，「祝福新任的市長承擔重任，帶領高雄往前邁進。」
 
 高雄市新市府人事也全數到位，40位府級主管及各機關首長正式就任。賴瑞隆強調，將秉持不分黨派、專業優先、適才適所的用人原則，帶領團隊推動市政，力拚高雄發展。
 
 
 ---
-### 入冬首波寒流報到「六日最冷」 局部地區下探6度
+### 入冬首波寒流報到「六日最冷」 局部地區下探6℃
 
-*2026-12-25 14:36｜更新：2026-12-25 14:53｜林敬倫*
+*2026-12-25 14:36｜更新：2026-12-25 17:55｜林敬倫*
 
-入冬首波寒流今（25）日起影響全台，北部地區溫度將一路下滑，入夜後中南部地區也有感，最冷的時間點會落在26日至27日，局部地區下探6度。連假交通部分，國道5號往宜蘭上午6時就開始車多，蘇花路廊也在清晨就湧現大批南下車流。
+入冬首波寒流今（25）日起影響全台，北部地區白天起溫度就一路下滑，入夜後中南部地區也有感，明日開始新竹以北和東半部地區降雨會比今日更明顯，而最冷的時間點會落在26日到27日，局部地區下探6℃，交通部分，國道五號往宜蘭，上午6時就開始車多，蘇花路廊也在清晨就湧現大批南下車流。明天連假第2天，估計國五南下，還是會一早就開始壅塞。
 
-蘇花路廊南下車流自清晨起湧現，每小時交通量約在600至800輛。而各國道也在上午就有出遊車潮，以南下車流較大，尤其國5南下可能一路壅塞到傍晚。
+連假首日，蘇花南下車流自清晨起，每小時交通量約在600至800輛。而各國道也在上午就有出遊車潮，以南下車流較大，國五南下車流持續到傍晚，預計連假第2天、26日的上午，各國道南下還是會有車多的狀況。
 
-高公局國道預報員游衣芸表示，「國5南向南港系統至頭城路段，從早上開始已經有車多的情況，並且車潮會一直持續至下午的6時左右。西部國道建議南向用路民眾在中午12時後出發，國5南向用路民眾建議在下午5時後出發。」
+高公局國道預報員游衣芸表示，「在西部國道南向的用路朋友，可以在早上6時前或中午12時後出發；國道五號部分，南向的用路朋友建議早上5時前或下午5時後出發。」
 
-天氣部分，入冬首波寒流正在南下，北部地區白天起氣溫將一路下滑，中南部地區則在入夜後會感受到明顯寒意。冷空氣伴隨水氣移入，週五到週六各地感受濕冷，週六到週日水氣逐漸收乾，但溫度持續探底，將是這波寒流影響最明顯的時間。
+天氣部分，入冬首波寒流報到，北部地區白天起氣溫一路下滑，中南部地區則在入夜後，也感受到了明顯寒意，冷空氣伴隨水氣移入，週五到週六各地感受濕冷，週六到週日，水氣逐漸收乾，但溫度持續探底，將是這一波寒流影響最明顯的時間。
 
-中央氣象署預報員曾昭誠指出，「明天一整天到週日的清晨這一段時間，可能會是寒流的冷空氣強度最強的一個時間點，所以在週日的清晨可以發現到，在台南以北還有宜蘭、花蓮地區，普遍都是有10度以下低溫出現。」
+中央氣象署預報員曾昭誠指出，「明天一整天到週日的清晨這一段時間，可能會是寒流的冷空氣強度最強的一個時間點，所以在禮拜天的清晨這段時間，可以發現到在台南以北，還有宜蘭、花蓮地區，普遍都是有10℃以下低溫出現。」
 
 冷空氣伴隨水氣移入，週六到週日清晨，全台3000公尺以上高山有路面結冰和零星降雪機會，另外北部1500公尺至2000公尺高山也有機會降雪。寒流低溫將持續到下週一清晨，請民眾務必做好保暖準備。
 
@@ -530,7 +790,7 @@
 
 對此，新竹縣政府已經安排明年1月，召開勞資爭議調解會，協助勞資雙方，尋求共識，而對於勞方的訴求，資方則暫不回應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F300887%2Fiyj34J1Z9F2KoOWy3T96yPVtEjg2wxjVggCSpN1a.jpg&q=75"></div><p align="center"><em>松下湖口廠大火尋獲2遺體 碳化程度嚴重待採DNA確認身分 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/300887/iyj34J1Z9F2KoOWy3T96yPVtEjg2wxjVggCSpN1a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>松下湖口廠大火尋獲2遺體 碳化程度嚴重待採DNA確認身分 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -622,7 +882,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 
 不過藍白加起來共13人，仍未達過半的17票。基隆市新一屆32名議員中，在日前藍敏煌、蔡旺璉退出國民黨後，藍營從13席掉到11席，民進黨11席、民眾黨2席、親民黨1席，無黨籍則從5席增加到7席。角逐正副議長寶座，藍營推出連恩典搭配呂美玲、綠營則是鄭文婷配施偉政，同時從藍營分裂的藍敏煌也宣布加入戰局，讓選情充滿變數。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305800%2FaUuUOR2szpN0NGTuwj27n7Ljla80wz30NkpNwK4I.jpg&q=75"></div><p align="center"><em>黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305800/aUuUOR2szpN0NGTuwj27n7Ljla80wz30NkpNwK4I.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -710,7 +970,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 
 公視國際記者楊虔豪報導，「2年前的12月，南韓民眾齊聚國會前，對尹錫悅前總統的戒嚴發出怒吼。而2年後的現在，大學生也在同一個地方，反對共同民主黨彈劾大法院長，民意的憤怒正排山倒海而來。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305931%2FYq13gXSK8Ztc4crMjpJJ3F9PfdmJcEPMzsIQy3Ns.jpg&q=75"></div><p align="center"><em>南韓曹喜大彈劾案引發學運 抗爭訴求與各界反應一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305931/Yq13gXSK8Ztc4crMjpJJ3F9PfdmJcEPMzsIQy3Ns.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南韓曹喜大彈劾案引發學運 抗爭訴求與各界反應一次看 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -722,7 +982,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 
 日本外交文件原則上滿30年就會公開，日本外務省昨（23）日公布1995年的外交文件，內容超過5500頁，揭露包含北京阻撓李登輝出席大阪APEC、日本私下向美國示警中國核擴張；以及當年沖繩美軍性侵案後，引發大規模抗議潮，但美日確立駐日美軍基地「不撤回美國」的原則等多起歷史秘辛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305962%2Fconversions%2F4RSSLLFR0nkH5em01W1RjEi83dk1LkQOyIwn5LAo-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305962/conversions/4RSSLLFR0nkH5em01W1RjEi83dk1LkQOyIwn5LAo-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
 
 日本外務省23日公開一疊疊印著「極秘」字樣的檔案文件，這是日本極度保密的外交文件。基於文件滿30年就會公開的原則，今年公布的文件主要以1995年為主，頁數高達5508頁。其中最讓人關注的，是當年沖繩發生美軍性侵少女事件，引發8萬5000人上街抗議，甚至出現「美軍滾出去」的強烈聲浪。
 
@@ -811,291 +1071,3 @@ PAC設備要價不斐，一套要價約8萬元，還得依靠人力徒步背運�
 台北市文化局副局長陳譽馨說明，「其實市府這邊有跟業者溝通過，那他們初步是有回應到，就是可能在免徵的部分，其實他們在服務的品質的部分，可以做得更好。」
 
 學者和官方都樂見民眾藝文參與度提升，不過也期待文化資產保存、再利用等議題，未來可以越來越受到重視；另外像是台灣在地的國際藝術節活動，也能持續發揚光大。
-
-
----
-### 南韓曹喜大彈劾案引發學運 抗爭訴求與各界反應一次看
-
-*2026-12-24 18:58｜更新：2026-12-24 18:58｜謝承恩*
-
-南韓國會10日通過最高法院院長曹喜大彈劾案，引發各界反彈，包含高麗大學、首爾大學等校在內，已有百餘所大學串聯發動學運，23日更有8千多名學生走上街頭抗議。為何南韓大學生反對這起國會彈劾案？學生們提出的抗議訴求為何？南韓執政黨如何回應？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305931%2Fconversions%2FYq13gXSK8Ztc4crMjpJJ3F9PfdmJcEPMzsIQy3Ns-cover_lg.webp&q=75"></div><p align="center"><em>南韓大學生12月23日聚集在首爾街頭抗議，要求撤銷曹喜大彈劾案。（圖／美聯社）</em></p>
-
-南韓國會12月10日通過彈劾最高法院院長曹喜大 ，並列出推翻前總統尹錫悅戒嚴案等6項理由一事，引發南韓司法界與政界反彈，在野的國民力量黨批評，這是執政黨對司法判決不滿而發動的政治報復，曹喜大也否認對自己的所有指控；至於執政黨則仍未宣布撤回彈劾案。
-
-在曹喜大彈劾案通過後，高麗大學11日率先發布聲明譴責彈劾案，並在18日召開的學生大會， 以98%的壓倒性支持率通過該決議 。南韓媒體SBS報導，在過去的兩週內，南韓各地校園活動愈演愈烈，已有超過100所大學和20多所法學院的學生組織發表類似聲明響應。
-
-截至22日為止， 包含延世大學、首爾大學、梨花女子大學、釜山大學、中央大學和西江大學 等校，均已召開學生大會通過類似決議，並組成全國性學生聯盟，要求捍衛韓國的民主憲政秩序。
-
-23日時，有超過24所學校、8千名大學生和市民走上首爾街頭抗議， 示威群眾高舉捍衛憲政秩序的標語 ，一路走到國會前展開靜坐，要求撤回彈劾案。
-
-32所大學的學生會也在當天發表 聯合聲明 ，批評執政黨試圖利用彈劾權控制司法機構，並呼籲國會停止利用席次優勢向司法施壓，同時要求憲法法庭迅速、公正地審理彈劾案。
-
-韓聯社報導指出，在南韓國會通過彈劾案前，南韓各級法院法官代表在11月30日便 以91票贊成、14票反對的表決結果通過聯合聲明 ，反對執政陣營彈劾曹喜大，認為此舉將動搖司法審判獨立根基，並讓彈劾制度淪為威脅法治與三權分立的工具。
-
-朝鮮日報則提及， 南韓1名審判長為抗議彈劾案，已向法院提出辭呈 ；首爾北部地方法院院長尹相道也於14日向大法院表達辭職意願。
-
-隸屬國民力量黨的首爾市長吳世勳則在12月20日時，獨自一人手持標語到首爾市中心的光化門廣場 抗議，並要求總統李在明撤回彈劾動議。 吳世勳也對母校高麗大學學生會的行動表達支持，呼籲政府正視年輕世代的聲音。
-
-在南韓大學生大規模上街抗議前夕，南韓執政黨共同民主黨黨魁金民錫22日召開記者會致歉， 「對於在推動彈劾過程中，未能與國民進行更多溝通與建立共識的指責，我們將虛心接受。」 至於23日抗議群眾提出的訴求，共同民主黨回應， 將謙卑等待對話機會，深刻反思人民所託付的權力所承載的分量與責任，但重申並未考慮撤回彈劾案。
-
-根據南韓法律，曹喜大在彈劾案通過後即遭到停職，憲法法院則必須在受理案件後的180天內作出最終裁決， 如果9名大法官中有至少6人投下贊成票，曹喜大就會被正式免職 。南韓憲法法庭預計於29日進行正式審理前的庭前會議審理。
-
-
----
-### 交通罰鍰淪地方小金庫？專款專用能改善道路安全？
-
-*2026-12-24 17:41｜江文慧*
-
-台灣每年交通罰鍰收入超過兩百億元，卻未必代表道路更安全。現行制度要求地方提撥部分收入改善道安，但也可支應執法設備，引發罰鍰成為地方財源的質疑。交通部預告修法，擬將地方分配款全數專用於道安，設備支出上限、成效檢驗及預算排擠問題待釐清。
-
-台北市信義交通分隊警員劉東憲說明，舊式測速照相機須由員警每週下載照片並人工篩選，若同時拍到兩車、無法辨識違規車輛，就會剔除。新式設備雖可上傳雲端，仍須確認。
-
-全台交通違規罰鍰收入從110年的217億元，增加至111年的243億元、112年的268億元，113年降至245億元，114年又回升至265億元，五年間增加約22%。111年疫情解封、車流回升及科技執法設備啟用，使罰鍰較前一年增加近12%。112年因行人安全改革、加重未停讓行人罰則及開放檢舉，收入創高。113年因民怨限縮檢舉而下降，114年則隨地方增設科技執法、加強取締再度回升。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305916%2Fphoto.png&q=75"></div><p align="center"><em>警方架設測速設備取締違規，卻引發罰款養罰單的疑慮。（圖／獨立特派員）</em></p>
-
-罰鍰增加卻未帶動交通傷亡同步下降。時代力量秘書長林邑軒指出，過去十年罰單大增，交通死亡人數卻長期在三千人上下，顯示強力開罰不必然改善道路安全。根據交通部數據，112年、114年罰鍰均逾260億元，A2受傷人數分別增加40356人、9701人。113年罰鍰降至245億元，A2受傷人數反減少15102人。民眾黨立院黨團總召陳清龍認為，單靠開罰無法改善交通安全，資源應投入交通工程。
-
-依現行《道路交通違規罰鍰收入分配及運用辦法》，罰鍰1%繳國庫、24%給處罰機關、75%分配地方政府；地方至少提撥其中12%用於交通執法及道安改善。但道安經費可優先支應執法設備購買與維護，外界擔心資源反而用於擴充開罰工具。
-
-陳清龍主張，限制以罰鍰購置科技執法設備，避免地方擴充設備、增加罰單，使罰款成為「小金庫」。民眾黨6月提出罰鍰全數用於道安的公投案，中選會8月認定涉及修法及立法原則、不符重大政策公投要件，未予成案。
-
-交通部10月預告修法，研擬將地方獲配罰鍰用於道安的比例，由至少12%提高至100%。林邑軒提醒，修法仍保留執法設備支出，未設上限，經費未必流向道路工程。他建議為設備購置及維護設定比例上限，例如不超過地方分配款的一成，其餘應優先投入直接改善道路安全的工程。
-
-林邑軒指出，部分設備曾被反映速限或位置不合理，應定期檢核並拆除不適用者；若設備長期帶來高額罰鍰，地方應說明設置依據，不能只看舉發量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305914%2Fphoto.png&q=75"></div><p align="center"><em>全台交通違規罰單暴增，一一四年罰鍰收入高達兩百億。（圖／獨立特派員）</em></p>
-
-交通部公共運輸及監理司科長林采蓁表示，道安改善應兼顧工程、教育、執法及事故分析，並考量地方特性。記者向六都詢問，地方均符合至少提撥12%的規定；台北、新北、高雄投入交通改善及道路工程的經費高於罰鍰收入，桃園近三年道安支出均逾20%，台中114年工程、執法等支出約占62.7%，台南約86.2%用於道路工程。
-
-提撥達標不代表使用有效。台灣交通安全協會副理事長林志學認為，道路改善計畫必須經過完整工程設計與成效驗證，尤其易肇事路段應先由專業團隊診斷，找出事故成因，再決定是否增設號誌、調整斑馬線或改變道路配置。若憑直覺增設設施，卻未追蹤事故變化，就無從判斷經費是否用得其所。
-
-林志學舉例，彎角半徑不當會使大型車轉彎外繞，後車若趁空隙搶行，可能發生內輪差事故；公車也可能因彎角曲率不合而騎上路緣石。這類問題須從道路設計與車流動線改善。
-
-林志學建議，結合事故分析診斷易肇事路段；日本設有獨立法人調查交通事故並提出改善建議，可供參考。林邑軒則認為，事故率高及罰單多的地點都應檢視，除確認違規，也須檢查道路型態、標誌與車道設計是否誘發違規。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305917%2Fphoto.png&q=75"></div><p align="center"><em>路口彎角半徑設計不良，大型車右轉易產生內輪差風險。（圖／獨立特派員）</em></p>
-
-台北市基河路、劍潭路口是科技執法罰單熱點，駕駛常因未依標線行駛或未依規定轉彎遭取締，114年開出五萬八千多件罰單；固定測速照相的舉發熱點則位於水源快速道路下景福匝道口，連四年舉發最多。
-
-台北市交通警察大隊大安分隊小隊長劉士湧表示，員警會核對測速照片的車速、車牌，科技執法取締未停讓行人也須人工複核；若系統誤判腳踏車影像，便會剔除。
-
-林邑軒認為，科技執法應引導安全，而非只求開單。他提出「讓罰單自己消滅罰單」的概念：地方政府應根據違規數據找出需要改善的道路，調整工程設計，讓隔年違規及罰單數量下降。若設備設置後只持續產生罰單，卻沒有帶來道路改善，就偏離交通執法的初衷。
-
-還路於民促進會秘書長吳宜蒨表示，政府應公開經費用途、改善項目及前後事故變化，定期檢核成效。他以比利時布魯塞爾為例，市中心限速30公里，生活街道限速20公里，以環境設計降低車速。陳清龍則分享，韓國在學校通學區設置減速丘，促使駕駛自然減速。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305918%2Fphoto.png&q=75"></div><p align="center"><em>借鏡韓國人本交通設計，透過減速丘引導車輛放慢速度。（圖／獨立特派員）</em></p>
-
-西班牙規定罰鍰用於道安改善、事故預防及宣導；日本則將罰鍰分配地方，專用於交通安全設施。台灣修法預計最快117年實施，但地方擔心固定比例專款專用，可能涉及《財政紀律法》第七條不得增訂固定經費比率的規定。
-
-對此，林采蓁表示，行政院先前已邀集財政及法制單位討論，這次修正是調整既有規定中的提撥比例，而非新增固定比例，因此交通部認為並未違反《財政紀律法》。至於是否進一步修正母法，林采蓁說明，立法院已有委員提出相關提案，交通部尊重立法程序；現階段部會能處理的部分，則是在子法範圍內修正。
-
-政大財政學系財稅研究中心主任陳國樑提醒，專款專用可能造成預算排擠，地方若認為罰鍰已可支應道安，可能減少一般預算，反使整體支出下降。他認為，若要確保經費用途不被變更，應考慮修正《道路交通管理處罰條例》等母法，而非僅修改罰鍰分配及運用辦法，避免地方日後因財政壓力降低提撥比例。
-
-林志學強調，應依工程、教育、執法的順序改善。吳宜蒨則提醒，經費公開及前後成效比較不可或缺。罰鍰收入應透過事故分析、工程改善及執法檢核，轉化為可驗證的道安成果。專款專用之外，更須建立設備支出上限、資訊公開與成效評估，才能降低違規及事故風險。改革關鍵就在於制度設計。制度細節也須公開檢驗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305915%2Fphoto.png&q=75"></div><p align="center"><em>執法開單只是手段，罰鍰須落實專款專用才能降低風險。（圖／獨立特派員）</em></p>
-
-
----
-### Tăng 25.000 lao động di trú ngành xây dựng, đợt đầu 10.000 người
-
-*2026-12-24 17:14｜Hải Yến*
-
-Trước tình trạng thiếu hụt nhân lực nghiêm trọng trong ngành xây dựng, Bộ Nội chính đã đề xuất Bộ Lao động tăng thêm hạn ngạch 25.000 lao động di trú cho ngành này. Bộ Lao động mới đây cho biết, việc tăng hạn ngạch sẽ được thực hiện có điều kiện và chia thành ba giai đoạn, căn cứ vào mức độ cải thiện của tình trạng lao động di trú mất liên lạc, trong đó đợt đầu tiên sẽ bổ sung thêm 10.000 lao động.
-
-Để cân bằng giữa nhu cầu bổ sung nguồn nhân lực và công tác quản lý lao động, Bộ Lao đồng đồng ý tăng thêm 25.000 lao động di trú cho ngành xây dựng kèm theo một số điều kiện nhất định. Do tỷ lệ lao động di trú mất liên lạc trong ngành xây dựng từ 6,36% vào năm 2023 xuống còn 4,42% vào năm nay, vì vậy trong thời gian tới Bộ Lao động sẽ xét duyệt và bổ sung hạn ngạch theo 3 giai đoạn, tùy theo mức độ cải thiện của tỷ lệ mất liên lạc. Đợt đầu sẽ bổ sung 10 nghìn lao động, khi tỷ lệ lao động di trú mất liên lạc giảm xuống tới 3,5% và 3%, sẽ lần lượt bổ sung thêm 8 nghìn và 7 nghìn lao động. Theo thống kê, hiện Đài Loan có tổng cộng 36 nghìn lao động di trú làm việc trong ngành xây dựng, trong đó lao động Thái Lan chiếm số lượng đông nhất với khoảng 14.800 người, Việt Nam và Indonesia lần lượt xếp thứ Hai và Ba.
-
-
----
-### 5 lao động di trú thương vong trong vụ cháy KTX ở Đài Nam
-
-*2026-12-24 17:14｜Tố Nga*
-
-Vụ cháy nghiêm trọng xảy ra hôm qua tại một ký túc xá lợp tôn ở khu Xinying thành phố Đài Nam khiến 3 người tử vong và 6 người bị thương. Ký túc xá này có 23 phòng với 34 người thuê trọ, phần lớn là lao động di trú. Trong vòng nửa năm nay, trên toàn Đài Loan đã xảy ra 5 vụ cháy chỗ ở của lao động di trú, làm gióng lên hồi chuông về an toàn chỗ ở của lao động di trú.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305911%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Vụ hỏa hoạn tại ngôi nhà tôn ba tầng ở khu Xin-ying, Đài Nam hôm qua đã để lại hậu quả đặc biệt nghiêm trọng, khi có đến 3 người tử vong và 6 người bị thương, trong đó có 5 nạn nhân là lao động di trú. Công trình này gồm 23 phòng trọ khép kín với giá thuê 4.000 Đài tệ/tháng, là nơi sinh sống của 34 người, phần lớn là lao động nhập cư. Dù các vách ngăn bên trong đều có sử dụng tấm calcium silicate chống cháy, nhưng do công trình chưa thực hiện thủ tục khai báo an toàn công cộng, nên chính quyền thành phố sẽ vào cuộc xử phạt.
-
-==Quyền Giám đốc Vương Kiến Hùng // Cục Công trình Công cộng·thành phố Đài Nam== Qua kiểm tra, công trình này chưa thực hiện khai báo an toàn công cộng cho công trình xây dựng. Cục Công trình công cộng sẽ căn cứ quy định tại Điều 91 Luật Xây dựng xử phạt chủ sở hữu công trình số tiền từ 60.000 đến 300.000 Đài tệ, và yêu cầu khắc phục hoặc hoàn tất thủ tục trong thời hạn quy định.
-
-Tính cả vụ việc tại Xin-ying, chỉ trong gần nửa năm qua, đã ghi nhận liên tiếp 5 vụ cháy chỗ ở của lao động di trú tại nhiều địa phương. Trước đó, tháng 8 tại Tân Bắc xảy ra vụ cháy nhà xưởng kết hợp nhà ở khiến 1 người tử vong, đến tháng 9, là vụ cháy tại một ký túc xá của lao động nữ tại Cao Hùng; tháng 10, vụ cháy ký túc xá tại khu An-nan (Đài Nam) làm 4 người bị thương; và gần nhất ngày 22/12 tại Đài Trung, một vụ hỏa hoạn khiến 3 lao động di trú bị mắc kẹt bên trong nhưng may mắn thoát nạn sau đó.
-
-==Giám đốc Viên Uông Anh Đạt // Ban Chính sách Lao động nước ngoài, HH Phục vụ Quần chúng Đào Viên== (Quy định hiện hành) diện tích (sinh hoạt) bình quân mỗi người chỉ cần lớn hơn khoảng 3,3 m² một chút là có thể. Bố trí để cả chục người dùng chung một (phòng ở và nhà vệ sinh), đi vệ sinh hay tắm rửa đều thường xuyên phải xếp hàng. Quy định của chính phủ không yêu cầu tách biệt nhà xưởng và nơi ở, không tách riêng ra thì rất dễ gây hỏa hoạn lớn, một vấn đề nữa là phòng có cần thông gió hay không có cần cửa sổ hay không đều không có quy định.
-
-Theo nhận định từ các tổ chức dân sự, dù chỗ ở do chủ sử dụng lao động, đơn vị môi giới sắp xếp hay do lao động tự thuê, thì Bản kế hoạch chăm sóc đời sống cho người nước ngoài cùng các quy định hiện hành liên quan đều bộc lộ thiếu sót trong việc kiểm soát chất lượng môi trường sống và an toàn cư trú. Lỗ hổng này dễ khiến một bộ phận chủ sử dụng lao động làm việc qua loa, thiếu trách nhiệm. Trước thực tế nhân lực thanh tra còn mỏng gây khó khăn cho công tác kiểm tra, các tổ chức kêu gọi chính phủ sớm siết chặt quy định để đảm bảo quyền lợi cơ bản cho lao động di trú.
-
-
----
-### Thứ 6 nhiệt độ hạ thấp, dự báo Đài Loan sẽ đón đợt rét đậm, rét hại
-
-*2026-12-24 17:13｜Hải Yến*
-
-Vào ngày mai, ngày đầu tiên của kỳ nghỉ Giáng Sinh kéo dài 3 ngày, thời tiết trên toàn Đài Loan sẽ chuyển lạnh rõ rệt, theo dự báo của Sở Khí tượng Trung ương, không loại trừ khả năng đợt không khí lạnh lần này sẽ đạt cấp độ rét đậm rét hại. Vào sáng sớm Chủ nhật, nhiệt độ tại khu vực Đài Bắc có thể giảm xuống 10 độ C, đợt rét này dự kiến sẽ kéo dài đến rạng sáng thứ Hai tuần tới.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305910%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Theo Sở Khí tượng Trung ương cho biết, mặc dù nhiệt độ tại miền Trung, miền Nam và Đài Đông trong ngày thứ Năm lên tới 28 độ C, nhưng từ thứ Sáu gió mùa Đông Bắc tràn về, khiến nhiệt độ các khu vực từ miền Trung trở lên phía Bắc và Nghi Lan giảm xuống còn khoảng 13 đến 15 độ C. Đợt không khí lạnh này ban đầu gây rét ẩm sau đó chuyển sang rét hanh, dự báo nhiệt độ của khu vực Đài Bắc sẽ giảm xuống chỉ còn 10 độ C, Sở Khí tượng cũng cho biết, do ảnh hưởng của hiệu ứng bức xạ tản nhiệt, nhiệt độ tại Tân Trúc và Miêu Lật cũng có thể xuống tới 6 độ C, có khả năng ghi nhận mức nhiệt thấp nhất kể từ đầu mùa đông tới nay.
-
-
----
-### Hai đối tượng nước ngoài nuốt heroin vào bụng để qua mặt hải quan
-
-*2026-12-24 17:13｜Tố Nga*
-
-Vì khoản tiền công 150.000 Đài tệ mỗi người, hai người đàn ông quốc tịch Latvia đã bất chấp nguy hiểm, nuốt các viên nang chứa heroin nhằm vận chuyển ma túy vào Đài Loan. Sau khi nắm được nguồn tin, cảnh sát đã mai phục và bắt giữ hai nghi phạm tại khách sạn, tổng cộng thu giữ 263 viên nang ma túy với tổng trọng lượng khoảng 2 kg. Cả hai nghi phạm cùng một đồng phạm người Đài Loan phụ trách tiếp ứng đều đã bị Viện Kiểm sát khởi tố.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305909%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Ngay khi nghi phạm vừa bước chân ra khỏi phòng khách sạn, lực lượng trinh sát mật phục sẵn lập tức ập vào khống chế. Kết quả điều tra cho thấy, hai đối tượng mang quốc tịch Latvia đã lợi dụng kỳ nghỉ dài ngày để nhận vận chuyển ma túy thuê. Nhằm qua mặt lực lượng chức năng tại cửa khẩu nhập cảnh, các đối tượng đã giấu heroin vào bên trong các viên nang rồi nuốt thẳng vào bụng.
-
-Khám xét phòng khách sạn, cảnh sát phát hiện một lượng lớn viên nang heroin cất giấu trong tủ đầu giường. Nghi phạm khai nhận đây là số ma túy đã đào thải ra khỏi cơ thể từ ngày hôm trước. Tại hiện trường, lực lượng chức năng thu giữ tổng cộng 263 viên nang heroin (ma túy thuộc danh mục nhóm 1), với tổng trọng lượng khoảng 2 kg. Vì khoản tiền công 150.000 Đài tệ mỗi người, hai đối tượng đã nuốt số heroin có độ tinh khiết cao từ nước ngoài để qua mặt máy soi hành lý và chó nghiệp vụ sân bay, sau đó về khách sạn "đào thải" chờ giao hàng, đồng thời lợi dụng vỏ bọc người nước ngoài hòng gây khó khăn cho công tác điều tra.
-
-Vì hám lợi, các đối tượng đã bất chấp nguy hiểm nuốt ma túy vào cơ thể để vận chuyển. Cơ quan chức năng cảnh báo hình thức này mang tính rủi ro cao; nếu viên nang vỡ trong đường tiêu hóa, lượng heroin có độ tinh khiết cao sẽ nhanh chóng thẩm thấu vào máu, dẫn đến ngộ độc cấp tính và đe dọa đến tính mạng. Hiện cả 3 bị can, gồm 2 nghi phạm và 1 đồng phạm quốc tịch Đài Loan, đã bị khởi tố.
-
-
----
-### Nâng ngưỡng công khai lương, hướng tới tăng mặt bằng thu nhập
-
-*2026-12-24 17:12｜Tố Nga*
-
-Từ sang năm, mức lương tháng cơ bản tại Đài Loan sẽ tăng lên 30.900 Đài tệ. Tuy nhiên, mức lương của sinh viên mới tốt nghiệp chỉ nhỉnh hơn mức này, khiến nhiều người trẻ phải làm thêm nhiều công việc để tăng thu nhập. Hôm qua, Bộ Lao động đã công bố hàng loạt biện pháp nhằm cải thiện mặt bằng tiền lương, trong đó đề xuất bắt buộc công khai mức lương khi tuyển dụng đối với các vị trí có lương tháng dưới 50.000 Đài tệ, nhằm thúc đẩy tăng lương cho người lao động.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305908%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Mức lương tối thiểu năm 2027 sẽ chính thức tăng lên 30.900 Đài tệ/tháng. Tuy nhiên, theo khảo sát của ngân hàng nhân lực, lương khởi điểm bình quân của sinh viên mới tốt nghiệp năm 2026 chỉ đạt 33.602 Đài tệ, áp lực chi phí khiến nhiều người phải làm thêm nhiều việc bán thời gian để tăng thu nhập.
-
-==Anh Trương // Người đi làm thêm== Trung bình cứ 8 tháng là (đổi việc) Lý do đổi việc chủ yếu cũng là vì tiền lương thực ra ngày càng cao, kiếm được ngày càng nhiều
-
-Mới 24 tuổi, anh Trương đã trải qua 4 nghề sau khi tốt nghiệp và hiện kiêm nhiệm quản lý tòa nhà, huấn luyện viên thể thao lẫn thợ điện nước, thu nhập trên 60.000 Đài tệ/tháng. Để nâng mặt bằng lương chung, ngày 23/12, Bộ Lao động công bố loạt chính sách thúc đẩy tăng lương, gồm đề xuất bắt buộc công khai mức lương trong thông tin tuyển dụng đối với các vị trí có thu nhập dưới 50.000 Đài tệ, ưu đãi khấu trừ thuế cho doanh nghiệp tăng lương và ban hành hướng dẫn bảo vệ quyền lợi lao động trong giai đoạn chuyển đổi AI.
-
-Chính sách tăng lương được triển khai đồng bộ trên nhiều mặt. Theo giới học giả, nâng lương tối thiểu giúp cải thiện thu nhập cho nhóm yếu thế, nhưng cũng cần chú trọng đến những nhóm lao động không nằm trong diện điều chỉnh tương ứng, tránh làm nảy sinh tâm lý bất bình đẳng.
-
-==Phó Giáo sư Tân Bỉnh Long // Viện Quản trị Nguồn nhân lực, Đại học Quốc gia Trung ương== Việc công khai mức lương không chỉ có tác dụng nâng lương cho nhân viên mới vào làm, mà quan trọng hơn là nhân viên cũ nhờ đó tiền lương cũng có thể tăng theo.
-
-Theo giới học giả, minh bạch thông tin lương và khuyến khích doanh nghiệp tăng lương tạo cơ sở để nhân viên có thâm niên đề xuất điều chỉnh thu nhập. Tuy nhiên, quá trình triển khai cần cân bằng thỏa thuận giữa lao động và chủ sử dụng, cũng như tác động thay thế nhân lực do AI, nhằm hạn chế tranh chấp cũng như bảo vệ quyền làm việc của người lao động.
-
-
----
-### ไต้หวันเปิดรับแรงงานก่อสร้างเพิ่ม 25,000 คน นำร่องก่อน 1 หมื่นคน
-
-*2026-12-24 17:10｜จารุวรรณ สุทธิธนกูล*
-
-เพื่อแก้วิกฤติขาดแคลนแรงงานในภาคก่อสร้าง กระทรวงมหาดไทยไต้หวันจึงเสนอให้กระทรวงแรงงานพิจารณาขยายโควตาแรงงานต่างชาติภาคก่อสร้างจำนวน 25,000 คน ซึ่งกระทรวงแรงงานระบุว่า จะเปิดรับแบบมีเงื่อนไขและแบ่งเป็น 3 ระยะ โดยระยะแรกจะเริ่มที่ 10,000 คน หากมาตรการป้องกันสามารถทำให้อัตราการหลบหนีลดลงอย่างต่อเนื่อง จะทยอยจัดสรรโควตาเพิ่มในระยะถัดไป
-
-เนื่องจากอัตราการหลบหนีของแรงงานภาคก่อสร้างลดลงจาก 6.36% ในปี พ.ศ. 2566 เหลือ 4.42% ในปีนี้ กระทรวงแรงงานไต้หวันจึงมีมติเห็นชอบให้เปิดรับแรงงานต่างชาติภาคก่อสร้างเพิ่ม 25,000 คน โดยมีเงื่อนไขว่าอัตราการหลบหนีต้องลดลงอย่างต่อเนื่อง ซึ่งจะแบ่งเป็น 3 ระยะ ได้แก่ ระยะนำร่อง 10,000 คน ก่อนทยอยเปิดรับเพิ่มอีก 8,000 คน และ 7,000 คน เมื่ออัตราการหลบหนีลดลงแตะ 3.5% และ 3% ตามลำดับ ทั้งนี้ ปัจจุบันมีแรงงานต่างชาติภาคก่อสร้างในไต้หวันประมาณ 36,000 คน (รวมโครงการภาครัฐ) โดยชาวไทยมีสัดส่วนสูงสุดราว 14,800 คน รองลงมาเป็นชาวเวียดนามและอินโดนีเซีย
-
-
----
-### ไถหนานเกิดเพลิงไหม้อาคารสังกะสี ดับ 3 บาดเจ็บอีก 6
-
-*2026-12-24 17:10｜พรญาณี งามจรัสฤทัย*
-
-เมื่อวานนี้ (23 ธ.ค. 69) เกิดเหตุเพลิงไหม้อาคารสังกะสีในเขตซินอิ๋ง นครไถหนาน ส่งผลให้มีผู้เสียชีวิต 3 ราย และบาดเจ็บ 6 ราย เบื้องต้นพบว่าอาคารแห่งนี้แบ่งเป็นห้องเช่า 23 ห้อง มีผู้เช่ารวม 34 คน ซึ่งส่วนใหญ่เป็นแรงงานต่างชาติ ซึ่งในรอบครึ่งปีที่ผ่านมา เกิดเหตุที่พักแรงงานต่างชาติไฟไหม้ถึง 5 ครั้ง จุดกระแสความกังวลต่อความปลอดภัยด้านที่อยู่อาศัยของแรงงานต่างชาติ
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305906%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-เมื่อวานนี้ (23 ธ.ค.) เกิดเหตุเพลิงไหม้อาคารพักอาศัยสังกะสีสูง 3 ชั้น ในเขตซินอิ๋ง นครไถหนาน ส่งผลให้มีผู้เสียชีวิต 3 ราย บาดเจ็บ 6 ราย ในจำนวนนี้เป็นแรงงานต่างชาติ 5 ราย อาคารแห่งนี้มีห้องเช่าทั้งหมด 23 ห้อง ค่าเช่าเดือนละ 4,000 เหรียญไต้หวัน มีผู้พักอาศัย 34 คน ส่วนใหญ่เป็นแรงงานข้ามชาติ แม้จะใช้แผ่นแคลเซียมซิลิเกตกันไฟสำหรับกั้นห้อง แต่เนื่องจากไม่ได้ยื่นรายงานตรวจสอบความปลอดภัย เทศบาลจึงเตรียมลงโทษปรับ
-
-==หวังเจี้ยนสง // รักษาการผอ.สำนักโยธาธิการนครไถหนาน== จากการตรวจสอบพบว่าอาคารดังกล่าวไม่ได้ ยื่นรายงานด้านความปลอดภัยของอาคาร สำนักโยธาธิการจะลงโทษ ตามกฎหมายอาคาร มาตรา 91 โดยปรับเจ้าของอาคารเป็นเงิน ตั้งแต่ 60,000 ถึง 300,000 เหรียญไต้หวัน พร้อมกำหนดระยะเวลาให้ปรับปรุงตามขั้นตอนให้ครบถ้วน
-
-ครึ่งปีที่ผ่านมา หากรวมเหตุที่ซินอิ๋ง เกิดเหตุไฟไหม้ที่พักแรงงานข้ามชาติแล้ว 5 ครั้ง เดือนสิงหาคม เกิดเหตุไฟไหม้หอพักโรงงานในนครนิวไทเป เสียชีวิต 1 ราย ต่อมาในเดือนกันยายน ไฟไหม้หอพักแรงงานหญิงในนครเกาสง ส่วนเดือนตุลาคม ไฟไหม้หอพักแรงงานในเขตอันหนาน นครไถหนาน บาดเจ็บ 4 ราย ส่วนวันที่ 22 ที่ผ่านมาก็เกิดเหตุไฟไหม้ในนครไถจง มีแรงงานข้ามชาติ 3 คนติดอยู่ภายในขณะเกิดเหตุ
-
-==วังอิงต๋า // ผอ.ฝ่ายนโยบายแรงงานข้ามชาติ สมาคมบริการมวลชนนครเถาหยวน== (ตามข้อกำหนดปัจจุบัน) แต่ละคนได้รับการจัดสรร พื้นที่พักอาศัยเพียง 1 ผิง (3.3 ตร.ม.) หลายคนก็สามารถใช้ห้องพักและห้องน้ำร่วมกันได้ จะเข้าห้องน้ำ อาบน้ำก็ต้องต่อคิว ข้อกำหนดของรัฐ ไม่ได้ระบุให้แยกโรงงานกับที่พัก แต่ถ้าไม่แยก ก็อาจเกิดเพลิงไหม้ได้ง่าย นอกจากนี้ ห้องพักจำเป็นต้องมีระบายอากาศไหม ต้องมีหน้าต่างไหม ก็ไม่ได้มีข้อกำหนดเช่นกัน
-
-ไม่ว่าจะเป็นที่พักที่นายจ้างจัดให้ หรือแรงงานหาเช่าเอง ภาคประชาสังคมชี้ว่าข้อกำหนดการดูแลความเป็นอยู่ของแรงงานต่างชาติยังไม่เข้มงวดทั้งในด้านสภาพแวดล้อมและความปลอดภัย ที่อาจทำให้นายจ้างดำเนินการตามความสะดวก ประกอบกับขาดแคลนเจ้าหน้าที่ตรวจสอบ จึงเรียกร้องให้รัฐเพิ่มมาตรการให้รัดกุม เพื่อคุ้มครองสิทธิพื้นฐานของแรงงานต่างชาติ
-
-
----
-### ศุกร์นี้อุณหภูมิเริ่มลด กรมอุตุฯ ชี้เสี่ยงแตะระดับหนาวจัด
-
-*2026-12-24 17:09｜จารุวรรณ สุทธิธนกูล*
-
-วันหยุดยาวเทศกาลคริสต์มาส 3 วันกำลังจะมาถึง แต่ตั้งแต่วันพรุ่งนี้เป็นต้นไป อากาศทั่วไต้หวันจะเย็นลงอย่างชัดเจน กรมอุตุนิยมวิทยาคาดว่า มวลอากาศเย็นระลอกนี้เสี่ยงแตะระดับหนาวจัด ช่วงเช้าวันอาทิตย์อุณหภูมิในกรุงไทเปอาจต่ำกว่า 10 องศาเซลเซียส โดยอากาศจะหนาวต่อเนื่องไปจนถึงเช้าวันจันทร์หน้า
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305905%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-กรมอุตุนิยมวิทยาไต้หวันระบุว่า วันพฤหัสบดี ภาคกลาง ภาคใต้ และเมืองไถตง จะมีอุณหภูมิสูงสุดแตะ 28 องศาเซลเซียส ขณะที่ตั้งแต่วันศุกร์เป็นต้นไป มวลอากาศเย็นกำลังแรงจะเคลื่อนตัวลงมา ส่งผลให้พื้นที่ตั้งแต่ภาคกลางขึ้นไปรวมถึงอี๋หลาน อุณหภูมิอาจลดเหลือ 13–15 องศาเซลเซียส วันศุกร์และวันเสาร์ พื้นที่ภูเขาในภาคเหนือ ภาคตะวันออก และหลายพื้นที่ จะมีปริมาณฝนเพิ่มขึ้น ขณะที่ยอดเขาสูงอาจมีหิมะตกในวันเสาร์ โดยอากาศจะเริ่มจากหนาวชื้นก่อนจะเปลี่ยนเป็นหนาวแห้งในวันอาทิตย์ กรุงไทเปอุณหภูมิอาจลดลงต่ำกว่า 10 องศาเซลเซียส ทั้งนี้ ผู้เชี่ยวชาญคาดว่า พื้นราบในซินจู๋และเหมียวลี่ อุณหภูมิอาจลดลงต่ำกว่า 6 องศาเซลเซียส ทำสถิติหนาวที่สุดนับตั้งแต่เข้าสู่ฤดูหนาว
-
-
----
-### ชายต่างชาติกลืนเฮโรอีน หวังลักลอบผ่านด่านตรวจ
-
-*2026-12-24 17:09｜พรญาณี งามจรัสฤทัย*
-
-ชาวลัตเวีย 2 ราย เสี่ยงตายกลืนเฮโรอีนหวังลักลอบนำเข้าไต้หวัน แลกค่าตอบแทนคนละ 150,000 เหรียญไต้หวัน ตำรวจซุ่มจับกุมขณะทั้งคู่เข้าพักในโรงแรม นอกจากยึดยาเสพติดที่ขับถ่ายออกมาได้แล้ว ยังพบเฮโรอีนซุกอยู่ในซอกที่นอนรวม 263 เม็ด น้ำหนักรวมราว 2 กิโลกรัม ล่าสุดอัยการสั่งฟ้อง 3 ราย รวมผู้สมรู้ร่วมคิดชาวไต้หวันที่ทำหน้าที่นกต่อด้วย
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305904%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-ทันทีที่ผู้ต้องสงสัยออกจากห้องพักในโรงแรม ตำรวจที่ซุ่มเฝ้ารออยู่ก็เข้าปิดล้อมและควบคุมตัวทันที ผู้ต้องสงสัยทั้ง 2 รายเป็นชาวลัตเวีย อาศัยช่วงวันหยุดยาวลักลอบขนยาเสพติดข้ามประเทศโดยซุกซ่อนไว้ในร่างกายด้วยการกลืนแคปซูลเฮโรอีน หวังลักลอบนำยาเสพติดเข้าไต้หวัน
-
-ตำรวจตรวจค้นห้องพัก พบแคปซูลเฮโรอีนจำนวนมากที่ตู้ข้างเตียง ผู้ต้องสงสัยยอมรับว่า ขับถ่ายออกจากร่างกายเมื่อวันก่อน ตำรวจตรวจยึดเฮโรอีนได้ทั้งหมด 263 เม็ด น้ำหนักรวมราว 2 กิโลกรัม ผู้ต้องสงสัยทั้ง 2 ราย รับจ้างลักลอบขนยาเสพติดจากต่างประเทศ แลกกับค่าตอบแทนคนละราว 150,000 เหรียญไต้หวัน โดยใช้โรงแรมเป็นจุดส่งมอบยาเสพติด และอาศัยสถานะชาวต่างชาติเพื่อให้ตำรวจตรวจสอบได้ยากขึ้น
-
-เพื่อแลกกับค่าตอบแทนคนละ 150,000 เหรียญไต้หวัน ผู้ต้องสงสัยยอมเสี่ยงกลืนยาเสพติด แต่หากแคปซูลแตกในทางเดินอาหาร เฮโรอีนความบริสุทธิ์สูงอาจเข้าสู่กระแสเลือดอย่างรวดเร็ว ทำให้เกิดภาวะพิษเฉียบพลันและอาจถึงขั้นเสียชีวิต ล่าสุด อัยการยื่นฟ้องผู้ต้องสงสัยทั้ง 3 รายแล้ว
-
-
----
-### ก.แรงงานเพิ่มเกณฑ์บังคับเปิดเผยช่วงเงินเดือน หวังกระตุ้นค่าจ้าง
-
-*2026-12-24 17:09｜พรญาณี งามจรัสฤทัย*
-
-ปีหน้าค่าจ้างขั้นต่ำในไต้หวันจะปรับขึ้นเป็น 30,900 เหรียญไต้หวัน ขณะที่เงินเดือนเด็กจบใหม่สูงกว่าค่าจ้างขั้นต่ำเพียงเล็กน้อย ทำให้หลายคนต้องทำงานพาร์ตไทม์เพื่อหารายได้เสริม เมื่อวานนี้ (23 ธ.ค. 69) กระทรวงแรงงานไต้หวันจึงประกาศมาตรการช่วยเหลือเพื่อดันฐานเงินเดือนให้เพิ่มขึ้น อาทิ การขยายเพดานเปิดเผยตัวเลขเงินเดือนในประกาศรับสมัครงานเป็น 50,000 เหรียญไต้หวัน
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305903%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-ตั้งแต่ปี 2027 เป็นต้นไป ค่าจ้างขั้นต่ำของไต้หวันจะปรับขึ้นเป็นเดือนละ 30,900 เหรียญไต้หวัน แต่จากผลสำรวจของเว็บไซต์หางานพบว่า เงินเดือนเริ่มต้นเฉลี่ยของเด็กจบใหม่ในปี 2026 อยู่ที่เพียง 33,602 เหรียญไต้หวัน หลายคนจึงหันมารับงานเสริมเพิ่มอีกหลายงานเพื่อเพิ่มรายได้ให้ตัวเอง
-
-==คุณจาง // พนักงานพาร์ตไทม์== เฉลี่ยแล้วผมเปลี่ยนงานทุก 8 เดือน สาเหตุหลักที่เปลี่ยนงานก็เพราะ อย่างแรกเลย ค่าตอบแทนสูงขึ้น หาเงินได้มากขึ้น
-
-คุณจางวัย 24 ปี ทำงานควบทั้งผู้จัดการอาคาร เทรนเนอร์ และช่างไฟฟ้าประปา หลังเรียนจบเปลี่ยนสายงานมาแล้ว 4 ประเภท มีรายได้เดือนละกว่า 60,000 เหรียญไต้หวัน เมื่อวันที่ 23 ธ.ค. กระทรวงแรงงานได้ออกมาตรการส่งเสริมการขึ้นค่าจ้างหลายประการ อาทิ เตรียมเพิ่มเกณฑ์บังคับเปิดเผยช่วงเงินเดือนเป็น 50,000 เหรียญไต้หวัน ให้สิทธิประโยชน์ทางภาษีแก่ธุรกิจที่ขึ้นค่าจ้าง พร้อมกำหนดแนวทางคุ้มครองสิทธิในการทำงานของแรงงานในช่วงเปลี่ยนผ่านสู่ยุค AI
-
-รัฐบาลเดินหน้าหลายมาตรการเพื่อผลักดันการขึ้นค่าจ้าง นักวิชาการชี้ว่า แม้การปรับขึ้นค่าจ้างขั้นต่ำจะเป็นผลดีต่อกลุ่มผู้มีรายได้น้อย แต่ก็ไม่ควรละเลยแรงงานกลุ่มอื่นที่ไม่ได้รับการปรับขึ้นค่าจ้างตามไปด้วย เพื่อป้องกันไม่ให้เกิดความรู้สึกเสียเปรียบ
-
-==รศ. ซินปิ่งหลง // สถาบันบัณฑิตศึกษาทรัพยากรมนุษย์ มหาวิทยาลัยแห่งชาติจงยาง== การเปิดเผยข้อมูลเงินเดือน ไม่เพียงช่วยให้เงินเดือนของพนักงานใหม่สูงขึ้น แต่สิ่งที่สำคัญกว่านั้นคือพนักงานเดิม ก็อาจได้รับการปรับขึ้นเงินเดือนตามไปด้วย
-
-นักวิชาการชี้ว่า การเปิดเผยข้อมูลค่าจ้างและส่งเสริมให้ธุรกิจขึ้นเงินเดือน จะช่วยให้พนักงานเดิมต่อรองขอขึ้นค่าจ้างได้ แต่ต้องคำนึงถึงข้อตกลงระหว่างนายจ้างกับลูกจ้าง ควบคู่กับการรับมือผลกระทบจาก AI ที่เข้ามาทดแทนแรงงาน เพื่อป้องกันความขัดแย้งและผลกระทบต่อสิทธิในการทำงาน
-
-
----
-### Suhu kembali turun mulai Jumat, berpotensi capai kategori massa udara dingin beku
-
-*2026-12-24 17:06｜Maidin Hindrawan*
-
-Pemirsa, apa kabar, saya Maidin Hindrawan, membawakan Warta Berita PTS tanggal 24 Desember. Mulai besok, suhu udara di seluruh Taiwan akan turun signifikan. Administrasi Cuaca Pusat (CWA) memperkirakan, gelombang udara dingin kali ini berpotensi mencapai kategori massa udara dingin beku. Suhu minimum di Taipei pada Minggu pagi diperkirakan bisa turun di bawah 10 derajat Celsius, dan cuaca dingin ini diperkirakan akan berlangsung hingga Senin pagi pekan depan.
-
-Menurut Administrasi Cuaca Pusat (CWA), seiring tibanya gelombang udara dingin dari utara, suhu terendah di wilayah tengah ke utara dan Yilan akan turun menjadi 13-15 derajat Celcius. Gelombang udara kali ini akan diawali dengan cuaca dingin dan lembap. Curah hujan diperkirakan meningkat di wilayah utara, timur, serta kawasan pegunungan di berbagai daerah yang bahkan berpeluang hujan salju pada Sabtu. Memasuki Minggu, cuaca berubah menjadi dingin dan kering. Suhu minimum di Taipei bisa turun di bawah 10 derajat, sementara kawasan dataran rendah Hsinchu dan Miaoli berpotensi mencatat 6 derajat ke bawah, suhu terendah sejak memasuki musim dingin tahun ini.
-
-
----
-### Kebakaran asrama di Tainan mengakibatkan 3 tewas, 6 luka, 5 di antaranya PMA
-
-*2026-12-24 17:05｜Shantina*
-
-Sebuah kebakaran terjadi di asrama pekerja migran di Distrik Xinying, Kota Tainan, kemarin, mengakibatkan 3 meninggal, 6 luka-luka. Diketahui, bangunan milik pribadi ini memiliki 23 kamar, disewakan kepada 34 orang, mayoritas adalah PMA.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305901%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Kebakaran bangunan berdinding seng tiga lantai di Xinying, Tainan, kemarin menewaskan tiga orang dan melukai enam lainnya, termasuk lima pekerja migran. Bangunan berisi 23 kamar sewa seharga NT$4.000 per bulan ini dihuni 34 orang, mayoritas pekerja migran. Meski bersekat papan kalsium silikat tahan api, bangunan ini belum menyelesaikan pemeriksaan keselamatan publik sehingga Pemkot Tainan akan menjatuhkan denda.
-
-==Wang Chien-hsiung // Pelaksana Tugas Kepala Biro Pekerjaan Umum Kota Tainan== Dari hasil inspeksi, bangunan tersebut belum melakukan Pelaporan pemeriksaan keselamatan publik Biro Pekerjaan Umum, berdasarkan UU Bangunan Pasal 91 Akan menjatuhkan denda NT$60.000-300.000 kepada pemilik bangunan Dan memintanya melakukan perbaikan Atau melengkapi prosedur dalam batas waktu yang ditentukan
-
-Dalam enam bulan terakhir, termasuk insiden di Xinying ini, telah terjadi lima kebakaran hunian pekerja migran di Taiwan. Kebakaran di New Taipei pada Agustus menewaskan satu orang, disusul kebakaran asrama perempuan pada September di Kaohsiung, kemudian kebakaran asrama PMA di An’nan, Tainan pada Oktober yang melukai empat orang, serta kebakaran di Taichung 22 Desember yang sempat menjebak tiga pekerja.
-
-==Wang Ying-da // Direktur Serve the People Association Kota Taoyuan== (Peraturan saat ini) mengatur bahwa setiap orang rata-rata dialokasikan Sedikit lebih dari satu ping (untuk tempat tinggal), yang artinya Satu ruangan (termasuk kamar mandi) bisa digunakan puluhan orang Akibatnya, mereka harus antre ketika mau mandi atau buang air Peraturan pemerintah belum memisahkan area kerja dan tinggal Sehingga risiko terjadinya kebakaran semakin tinggi Selain itu, apakah kamarnya harus memiliki ventilasi yang baik Atau jendela juga belum diatur
-
-Organisasi masyarakat menilai regulasi saat ini belum mampu menjamin standar keselamatan hunian pekerja migran, baik dari majikan, agen, maupun sewa pribadi. Celah ini rawan dimanfaatkan sebagian majikan untuk menekan biaya, sementara jumlah pengawas ketenagakerjaan terbatas. Ormas pun mendesak pemerintah memperketat aturan guna melindungi hak dasar pekerja migran.
-
-
----
-### 4 kapal ikan Taiwan raih penghargaan atas penyelamatan di perairan internasional
-
-*2026-12-24 17:05｜Maidin Hindrawan*
-
-Kapal penangkap ikan Taiwan beroperasi di tiga samudra dunia. Andaikata terjadi kecelakaan darurat di tengah laut, sistem penyelamatan pemerintah tidak selalu dapat memberikan bantuan dengan cepat, maka pertolongan dari kapal-kapal di sekitar lokasi menjadi sangat penting. Tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan menerima panggilan darurat dan turut melakukan penyelamatan terhadap kapal lain di perairan internasional. Ditjen Perikanan tanggal 23 Desember memberikan piagam penghargaan kepada kapal-kapal tersebut sebagai bentuk apresiasi.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305900%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Kapal penangkap ikan laut lepas berbendera Taiwan "Wen Hung Dar" dari Pingtung sedang beroperasi di perairan internasional di Samudra Hindia pada 23 September saat menemukan kapal ikan Indonesia "KM Real Anson" di depannya terbakar. Tanpa ragu, awak kapal segera meninggalkan hasil tangkapan dan beraksi untuk menyelamatkan 36 awak kapal Indonesia yang berdesakan di dalam sekoci. Dalam prosesnya, nilai kerugian akibat jaring ikan yang harus dipotong, bahan bakar yang digunakan, serta waktu kerja awak kapal diperkirakan mencapai ratusan ribu dolar Taiwan, namun pemilik kapal menegaskan bahwa nyawa manusia tidak ternilai harganya. Sepanjang tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan yang mengubah jalur pelayaran untuk membantu operasi penyelamatan setelah menerima laporan atau menemukan langsung kecelakaan kapal di perairan internasional. Sebagai bentuk apresiasi, Ditjen Perikanan pada 23 Desember memberikan piagam penghargaan kepada kapal-kapal yang berjasa dalam misi penyelamatan, juga menegaskan komitmen untuk menerapkan sistem penghargaan dan subsidi bagi kapal-kapal yang terlibat dalam operasi penyelamatan di laut.

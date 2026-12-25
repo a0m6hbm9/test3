@@ -1,8 +1,46 @@
+### Hack on S Korean customs exposes 860k travellers' data
+
+*2026-12-25 18:55*
+
+South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882848_1_20261225185556.jpg?w=800&ssl=1&quality=75"></div>
+
+Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
+
+South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred. The potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency. It did not identify any suspects or explain why it believed AI had been used in the attack. Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)
+
+
+---
+### China launches deep-sea expedition in Indian Ocean
+
+*2026-12-25 18:32｜Aaron Tam*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882847_1_20261225183228.jpg?w=800&ssl=1&quality=75"></div>
+
+The Jiaolong is the nation's first manned submersible capable of operating at depths exceeding 7,000 metres. File photo: Xinhua
+
+A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea habitats in a central Indian Ocean region, where marine species from different regions meet. Organised by the Ministry of Natural Resources, the expedition is made up of around 20 scientists from seven countries and regions, and is expected to last about 50 days. The research vessel, Deep Sea No 1, is carrying Jiaolong, China's first manned submersible capable of operating at depths exceeding 7,000 metres. The area stretching from the Central Indian Ridge to the Saya de Malha Bank is a biogeographical crossroads. Previous research, however, has focused largely on a handful of hydrothermal zones, leaving virtually no data on habitats beyond these sites. "This expedition focuses on this data-scarce region, broadening the scope of investigation from hydrothermal zones alone to include seamounts and fracture zones," Zhou Yadong, chief scientist of the expedition said. "This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity." Seamounts are underwater mountains, while fracture zones are long, narrow features on the ocean floor formed by the movement of tectonic plates. Scientists will collect environmental data, water and seabed samples, and high-resolution imagery across these habitats. Zhou said the expedition also aims to help strengthen the deep-sea research capabilities of Indian Ocean coastal states and developing countries. Jiaolong, the manned submersible, has so far explored waters in the Pacific Ocean, Indian Ocean and Atlantic Ocean. (Xinhua)
+
+
+---
+### Data risk looms for 300k Japanese after hack
+
+*2026-12-25 18:01*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882841_2_20261225180134.jpg?w=800&ssl=1&quality=75"></div>
+
+The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
+
+Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services. The latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute. The "Mynaportal" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency. Most of the leaked data consists of people's names and addresses, the agency said. However, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added. Those affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa. "We sincerely apologise to the public for the considerable inconvenience and concern we have caused," Furukawa said. Mynaportal has been offline for nearly a week, with the agency aiming to restore service next month. Tokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency. Japan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)
+
+
+---
 ### Chilly Christmas as HK sees third cold spell of year
 
 *2026-12-25 17:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882843_1_20261225171224.jpg?w=800&ssl=1&quality=75"></div>
 
 Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees. Photo: RTHK
 
@@ -14,7 +52,7 @@ The observatory issued a cold-weather warning at 4.20pm on Friday as a strong wi
 
 *2026-12-25 16:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_1_20261225162009.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882835_1_20261225162009.jpg?w=800&ssl=1&quality=75"></div>
 
 The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
 
@@ -26,7 +64,7 @@ Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week –
 
 *2026-12-25 16:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882834_1_20261225161539.jpg?w=800&ssl=1&quality=75"></div>
 
 John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
 
@@ -38,7 +76,7 @@ To mark Christmas, Chief Executive John Lee said on Friday that the government w
 
 *2026-12-25 16:15｜Robert Yeap*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882833_2_20261225161538.jpg?w=800&ssl=1&quality=75"></div>
 
 Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
 
@@ -52,7 +90,7 @@ Beijing said on Friday that Washington should cease all threats of force against
 
 City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing e...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882823_1_20261225152153.jpg?w=800&ssl=1&quality=75"></div>
 
 City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
 
@@ -575,43 +613,3 @@ Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had impo
 Sheikh Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on students during an uprising in 2024. File photo: Reuters
 
 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, according to her political aide. Despite facing a death sentence, Hasina has "expressed her determination and outlined plans" for a "homecoming" via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, said on Wednesday. "This time, we are prepared, and we believe that at least 20 million people will come forward to welcome her home," he said. "We have the organisational strength and capacity to mobilise such a historic reception." Hasina, 79, was sentenced to death in absentia for crimes against humanity over a crackdown on protesters during a student-led uprising in 2024 that ousted her. Tensions have mounted in the South Asian nation since Hasina vowed to return from neighbouring India, her old ally where she has been living in exile since August 2024. Former Bangladesh home minister Asaduzzaman Khan Kamal and former lawmaker Md Saiful Islam have booked tickets to fly to Dhaka from Kolkata on Sunday with Indian budget carrier IndiGo. Indian media have reported that more than 100 members of Hasina's Awami League party, including former ministers, are preparing to travel to Bangladesh during the same period. The prospect of her return has heightened political tensions in Bangladesh, where at least 26 people have been killed in clashes between rival political factions since November, according to police and rights groups. Hasina fled to India by helicopter in August 2024 as protesters stormed her palace, ending her 15-year rule. "The world will soon witness just how extraordinary and historic her homecoming can be," Arin said. "The magic of her return is something that words alone cannot describe." Hasina was sentenced to death by a Bangladeshi tribunal for crimes against humanity, including incitement, ordering killings and failing to prevent atrocities during the uprising. The United Nations estimates that up to 1,400 people were killed in the crackdown on protesters. Hasina has rejected the charges, dismissing her trial as a "jurisprudential joke." Her latest pledge to return is likely to present a fresh challenge for Bangladesh's government, which has urged the former premier to seek extradition from India if she is serious about coming home. Rashed Khan, political assistant to Bangladesh Prime Minister Tarique Rahman, said on Wednesday it was "not possible" for Hasina to return without valid travel documents. "Because a fugitive facing conviction cannot obtain such documents, it is not possible for her to enter Bangladesh between December 25 and 27 or at any time," Khan said in a statement, according to the NDTV news network. Thousands of Awami League members have been jailed since Hasina's overthrow, deepening political divisions in a country with a long history of bitter rivalries and political vendettas. While many Bangladeshis want Hasina to face the death penalty, others fear her return could rally her supporters and trigger a fresh confrontation between rival political camps. (AFP)
-
-
----
-### French presidential election brought forward a week
-
-*2026-12-24 06:57*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882644_1_20261224005627.jpg&q=75"></div>
-
-The two-round election will take place on April 11 and 25, to avoid clashing with the May 1 Labour Day holiday. File photo: Reuters
-
-France will hold its presidential election a week earlier than planned, the Elysee said on Wednesday, after concerns that the run-off vote should not be held a day after the May 1 Labour Day public holiday. President Emmanuel Macron's office announced the election will now be held on April 11 and April 25. The May 1 holiday typically sees large-scale trade union-led street marches in France's biggest cities. After an autumn of social unrest, including some of the worst urban violence in the country for decades, there had been concerns, notably among right-wing politicians, about holding the vote so close to a day of protest. After convening political parties earlier this month, Interior Minister Laurent Nunez said a majority supported changing the calendar. Even so, some of Macron's opponents were swift to take aim at the government after the announcement. "This change illustrates once again the government's chronic failure to plan ahead," the Socialist Party said. "Rather than ensuring stability and clarity in the democratic process, the presidency improvises and passes the consequences of its lack of preparation on to citizens." Hard-left presidential candidate Jean-Luc Melenchon, who had opposed changing the timetable, described the situation as "intolerable." Raphael Glucksmann, a European lawmaker running on the centre-left ticket, said he now wanted "the campaign and the organisation of the vote to take place in the best possible conditions of calm and transparency." The race to succeed President Emmanuel Macron is fragmented, with more than 30 candidates seeking to replace him. Far-right National Rally (RN) leader Marine Le Pen is leading in the polls for the first round, with France Unbowed leader Melenchon and free-marketeer David Lisnard her closest challengers. The unrest this autumn began with a wave of student protests but morphed into a broader revolt over the cost of living and underfunded public services. France's extremely strained public finances left the government with precious little room for measures to address protesters' anger ahead of the elections. (Reuters)
-
-
----
-### US Fed's preferred inflation gauge remains elevated
-
-*2026-12-24 06:52*
-
-The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official dat...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882637_1_20261223234435.jpg&q=75"></div>
-
-The US Federal Reserve's rate-hiking cycle looks set to continue, with inflation still way above its two percent target. File photo: Reuters
-
-The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official data showed on Wednesday, with the world's largest economy grappling with persistently high prices. Personal Consumption Expenditures (PCE) Price Index inflation came in at 3.8 percent year-on-year in November, the Bureau of Economic Analysis said. Core inflation, which strips out volatile energy and food prices, was at a three-year high of 3.4 percent, suggesting that price increases are broader than the energy price spike seen since the Iran war. The reading was slightly higher than market expectations, and comes as the US central bank is in an interest-rate hiking cycle to tame the runaway prices. The Fed has a long-term target of two-percent for PCE inflation, but it has missed that goal for almost six years. PCE inflation has fallen from its pandemic-era peak of 7.2 percent, but has quickened again since US President Donald Trump took office, fuelled by his tariff policies and the war on Iran, which has sent global energy prices skyrocketing. Inflation has also been fuelled by the boom in investments in artificial intelligence technology, which has driven up the prices of computer hardware, software and construction as companies race to build the infrastructure needed to run AI. Earlier this month, the Fed voted to raise interest rates by 0.25 percentage-points to a target range between 4.00 and 4.25 percent. The central bank has a dual mandate to keep inflation to its long-term target while also ensuring maximum employment. Its main tool to achieve those goals is setting interest rates – raising rates tends to cool prices and economic activity, while lowering them can spur growth but also fuel higher inflation. Trump has often clashed with the Fed since coming to power for his second term, demanding that the central bank lower rates despite the persistent inflation. Overall, US consumer prices are up by more than 30 percent compared to just before the pandemic, according to official data. (AFP)
-
-
----
-### US stocks rise, stoking 'Santa Claus rally' hopes
-
-*2026-12-24 06:48*
-
-Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882656_2_20261224064824.jpg&q=75"></div>
-
-All three major indices on Wall Street gained on Wednesday, as hopes rose for a year-end rally. File photo: Reuters
-
-Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was choppy as the latest inflation reading reinforced bets that the US Federal Reserve will tighten monetary policy further next year. Tech stocks on the S&P 500 rose 1.4 percent after bearing the brunt of the previous session's selloff. Nvidia climbed 4.4 percent and Broadcom gained 2.8 percent, pushing the broader chips index 1.7 percent higher. Nvidia's gains came a day after S&P Global Ratings downgraded its long-term issuer credit rating by a notch to "AA-". While Nvidia shares surged, the other megacaps were steady to lower. Apple rose 0.3 percent, while Meta and Alphabet ended lower. "The uncertainty remains. All we know is that AI is obviously growing exponentially here and we don't know whether it's going to be good or bad for the stock market. The biggest worry is cybersecurity attacks. All those just equal choppiness," said Dennis Dick, chief strategist at Stock Trader Network. Dick also noted that liquidity generally drops as markets head into the holidays, which can amplify stock moves. The S&P 500 gained 60.37 points, or 0.8 percent, to 7,378.44 points and the Nasdaq Composite gained 282.98 points, or 1.1 percent, to 25,028.96. The Dow Jones Industrial Average rose 325.23 points, or 0.7 percent, to 50,106.46. On Tuesday, Wall Street fell after a four-session rally that had marked the S&P 500's biggest such gain since April 2025. AI trade jitters returned after the US House of Representatives passed chip export-control legislation. US President Donald Trump told the Wall Street Journal the US should curb sales to China only of Nvidia's Blackwell and future elite chips. The tech sector had already been under pressure due to mounting concerns over debt-funded AI infrastructure investments, rising interest rates and uncertainty surrounding chip exports. Still, markets are betting on a "Santa Claus rally," in which the S&P 500 has often posted gains in the last five trading days of the year and the first two in January, according to the Stock Trader's Almanac. Healthcare and industrials also helped boost the benchmark index. A 1.5 percent rise in Amgen lifted the Dow. Banking stocks also climbed, with Wells Fargo rising 1.4 percent. "We remain neutral on the tech sector and favourable on healthcare, financials, industrials, and energy – a combination that provides exposure to cyclicals and defensives, rather than relying overwhelmingly on one investment theme," said Kevin Gordon, head of macro research and strategy at Schwab Center for Financial Research. "Healthcare offers relatively defensive characteristics and opportunities tied to longer-term AI demand trends, while financials and industrials provide exposure to an economy that we expect to continue expanding." Meanwhile, monthly US inflation slowed in November amid lower energy costs, but underlying price pressures persisted. Separately, data showed the US economy grew 4.3 percent in the third quarter, matching expectations. The reports together reinforced the view that the economy remained resilient despite persistent inflation, with traders adding slightly to rate-hike bets. (Reuters)

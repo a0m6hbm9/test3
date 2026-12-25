@@ -1,3 +1,33 @@
+### Sydney records coldest Christmas in 14 years
+
+*2026-12-25 11:05*
+
+Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.
+
+標籤：News
+
+
+---
+### Georgia's surrogacy industry is booming, but at what cost?
+
+*2026-12-25 10:51*
+
+Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.
+
+標籤：World
+
+
+---
+### Ukraine: Christmas ceasefire largely holding despite minor violations
+
+*2026-12-25 10:03*
+
+A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.
+
+標籤：News
+
+
+---
 ### Trump doesn't rule out US military action against Cuba
 
 *2026-12-25 04:29*
@@ -23,16 +53,6 @@ The airport, once Libya's main aviation hub, had been closed since 2014 after it
 *2026-12-24 21:31*
 
 Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.
-
-標籤：News
-
-
----
-### Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding
-
-*2026-12-24 18:59*
-
-Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of "calm" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.
 
 標籤：News
 
@@ -185,16 +205,6 @@ Authorities in Peru say at least 54 people have been killed in mudslides that be
 In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a "remigration coordination office." Not all of its proposals are feasible, but challenging them in court could be a problem.
 
 標籤：Germany
-
-
----
-### Spain to boycott Eurovision for second year in a row
-
-*2026-12-23 17:27*
-
-Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.
-
-標籤：News
 
 
 ---
@@ -485,13 +495,3 @@ China is pouring billions into an AI build-out that isn't paying off while braci
 A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.
 
 標籤：Sports
-
-
----
-### Why your parking spot could soon cost more in Germany
-
-*2026-12-17 08:25*
-
-Car owners in German cities can essentially "rent" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.
-
-標籤：Environment

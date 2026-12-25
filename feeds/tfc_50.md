@@ -892,7 +892,7 @@ Q：在 AI 生成內容氾濫的時代，事實查核還有意義嗎？ A：正�
 
 從花蓮0403大地震、馬太鞍溪堰塞湖水災，到地緣政治下潛在的軍事衝突風險，面對可能造成大量傷亡的天災或戰爭，台灣的醫療體系能否維持運作？一般民眾又該如何準備？帶著這些問題，台灣事實查核教育基金會董事長黃兆徽與製作團隊邀請韌性國家醫療計畫總主持人、台北醫學大學董事長陳瑞杰，從醫療體系的災難整備出發，帶領聽眾認識建立全民醫療韌性的內涵，以及每個人在災難發生前可預做的準備。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F157053-1.jpg&q=75"></div><p align="center"><em>圖說：韌性國家醫療計畫總主持人陳瑞杰（右）接受國立教育廣播電台節目及Podcast節目《新聞真假掰》主持人黃兆徽（左）專訪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F157053-1.jpg&q=1"></div><p align="center"><em>圖說：韌性國家醫療計畫總主持人陳瑞杰（右）接受國立教育廣播電台節目及Podcast節目《新聞真假掰》主持人黃兆徽（左）專訪。</em></p>
 
 節目中，陳瑞杰以豐富的臨床及醫療管理經驗，深入淺出地說明醫療韌性的概念，從民眾應具備的止血、傷患搬運等急救技能，到醫療機構如何在斷水、斷電及大量傷患湧入的情況下維持運作，並以雙和醫院的災害演習為例，介紹台灣醫療體系的災難整備工作。
 
@@ -1352,7 +1352,7 @@ Threads內建的Meta AI究竟可不可信？許志仲表示，目前他還沒看
 
 台灣事實查核教育基金會（查核中心）八週年舉辦 AI 論壇，彙整公視與 NOWnews 共 4 篇報導，從平台監管、查證挑戰、演算法心理到媒體素養，一次掌握 AI 時代防範假訊息關鍵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Ftfc-8th-anniversary-media-coverage-v2.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2Ftfc-8th-anniversary-media-coverage-v2.jpg&q=1"></div>
 
 台灣事實查核中心於 2026 年 11 月 14 日舉辦「AI幫你思考，還是幫你洗腦？真假難辨的 AI 時代，我們還需要追求真實嗎？」論壇／研討會，邀集新聞、醫學、科技與資訊領域專家，討論生成式 AI 錯假影像、平台監管、事實查核的實務困境與媒體素養。以下彙整外部媒體報導 4 篇。
 

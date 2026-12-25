@@ -1,3 +1,39 @@
+### 咨文的主要目标只是为人民利益服务、尊崇人的价值
+
+*2026-12-25 15:24｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表咨文。
+
+
+---
+### 节水农户和企业都将受益
+
+*2026-12-25 13:55｜Sherzod Isayev*
+
+国家元首强调，供水在实施发展经济、建设新企业的计划中具有决定性意义。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/25/18/41/C92aF1pEtywApS6asifWrtNXX6vTtqsq_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>考虑了有效利用水利用地和洪水资源的措施</em></p>
+
+
+---
+### 从明年起，医学10个方向将使用人工智能
+
+*2026-12-25 14:23｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/04/22/15/00/9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
+
+
+---
+### 明年将向每位议员和参议员拨款65亿苏姆用于社区项目
+
+*2026-12-25 15:05｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
 ### 沙夫卡特·米尔济约耶夫强调，必须建立从幼儿园到高校的统一教育和培养链条
 
 *2026-12-25 12:45｜Sherzod Isayev*
@@ -14,11 +50,21 @@
 
 
 ---
-### 科研机构将每两年在国际专家参与下接受一次科学审计。
+### 穆扎法尔别克·图拉博耶夫在“World Judo Masters”历史上创下独特成绩
 
-*2026-12-25 13:00｜Sherzod Isayev*
+*2026-12-25 15:41｜Sherzod Isayev*
 
-沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+乌兹别克斯坦柔道运动员穆扎法尔别克·图拉博耶夫被认定为在“World Judo Masters”赛事中于不同重量级别两次夺冠的唯一运动员。
+
+
+---
+### 铁尔梅兹柔道乌兹别克斯坦锦标赛开幕
+
+*2026-12-25 13:50｜Sherzod Isayev*
+
+全国锦标赛首日，男女多个重量级别的冠军已产生。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/21/20/35/z0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>世界青年柔道锦标赛隆重开幕式已举行</em></p>
 
 
 ---
@@ -38,21 +84,19 @@
 
 
 ---
+### 科研机构将每两年在国际专家参与下接受一次科学审计。
+
+*2026-12-25 13:00｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
 ### 总统与贾沃希尔·辛达罗夫及其亲属一同进入咨文发表现场
 
 *2026-12-25 11:55｜Sherzod Isayev*
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表咨文正在进行。
-
-
----
-### 铁尔梅兹柔道乌兹别克斯坦锦标赛开幕
-
-*2026-12-25 13:50｜Sherzod Isayev*
-
-全国锦标赛首日，男女多个重量级别的冠军已产生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F21%2F20%2F35%2Fz0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg&q=75"></div><p align="center"><em>世界青年柔道锦标赛隆重开幕式已举行</em></p>
 
 
 ---
@@ -96,52 +140,6 @@
 
 
 ---
-### 关于MERS病毒的传言已得到澄清
-
-*2026-12-25 08:45｜Sherzod Isayev*
-
-近日社交网络上流传着关于中国出现新病毒、邻国加强流行病学措施、我国也可能实施隔离的令人担忧的消息。那么，这些消息有多大真实性，我国的流行病学形势如何？
-
-
----
-### 库拉什：年度积极分子受到表彰
-
-*2026-12-25 08:25｜Sherzod Isayev*
-
-为庆祝青年节，卡拉卡尔帕克斯坦共和国检察长、体育库拉什联合会主席沙·阿米诺夫与从事库拉什运动项目的运动员及其教练举行了会晤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F25%2F16%2F40%2FijAE99dpiqhdQOkoyBoQCnNybximOouE_low.jpg&q=75"></div><p align="center"><em>一群体育和健身活动家获得了奖励</em></p>
-
-
----
-### 加拿大没有现金了吗？
-
-*2026-12-24 22:34｜Sherzod Isayev*
-
-加拿大居民担心数字服务中断，开始更加重视现金储备。加拿大央行证实，节前对纸币的需求异常增长。一些银行网点甚至没有5加元和面值更低的纸币。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F28%2F11%2F30%2F6mpZKdjLe2dEX2egwDRTnDNJSkfTJ095_low.jpg&q=75"></div><p align="center"><em>加拿大正在寻找美国以外的替代市场</em></p>
-
-
----
-### 默茨：乌克兰可能在春季实现停火
-
-*2026-12-24 22:25｜Sherzod Isayev*
-
-德国总理弗里德里希·默茨表示，俄罗斯与乌克兰之间建立和平的可能性可能在几个月内出现，并列举了俄军在战场上遭受重大损失、战争需要无谓开支以及存在对莫斯科的强大政治压力作为原因。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F05%2F28%2F12%2F41%2FLJe9FrglhfPHPUTs6y76sKsUg2SpmXdM_low.jpg&q=75"></div><p align="center"><em>《图片报》：德国解除对乌克兰武器禁运</em></p>
-
-
----
-### 欧洲拒绝了库什纳关于乌克兰的条件
-
-*2026-12-24 22:00｜Sherzod Isayev*
-
-欧洲将美国总统特使贾里德·库什纳向乌克兰提出的条件称为荒谬。Politico对此进行了报道。
-
-
----
 ### G20峰会上的倡议是迈向经济发展的又一重要步骤
 
 *2026-12-17 09:48｜Sherzod Isayev*
@@ -166,13 +164,21 @@
 
 
 ---
+### 关于MERS病毒的传言已得到澄清
+
+*2026-12-25 08:45｜Sherzod Isayev*
+
+近日社交网络上流传着关于中国出现新病毒、邻国加强流行病学措施、我国也可能实施隔离的令人担忧的消息。那么，这些消息有多大真实性，我国的流行病学形势如何？
+
+
+---
 ### 印度一座矿井的救援工作已持续9天
 
 *2026-12-21 21:20｜Sherzod Isayev*
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=1200&ssl=1&quality=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -254,7 +260,7 @@
 
 自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/12/17/09/51/SdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 
 ---
@@ -270,7 +276,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2Fb53180aec22b9c3541b8cd29c77273be_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/b53180aec22b9c3541b8cd29c77273be_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -320,7 +326,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F03%2F08%2F13%2F20%2FusVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---
@@ -330,7 +336,7 @@
 
 12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F18%2F36%2Ffsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
 
 
 ---
@@ -366,30 +372,6 @@
 
 
 ---
-### 我国领导人强调，进一步扩大与越南的多层面合作十分重要
-
-*2026-12-15 08:57｜Sherzod Isayev*
-
-在迈阿密举行的“二十国集团”峰会期间，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与越南共产党中央委员会总书记、越南社会主义共和国主席苏林举行了会晤。
-
-
----
-### 乌兹别克斯坦总统会见了新加坡总理
-
-*2026-12-15 05:02｜Sherzod Isayev*
-
-在“二十国集团”峰会期间，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫会见了新加坡共和国总理黄循财。
-
-
----
-### 乌兹别克斯坦总统会见了英国首相
-
-*2026-12-15 04:10｜Sherzod Isayev*
-
-在迈阿密举行的二十国集团峰会期间，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与英国首相安迪·伯纳姆举行了会晤。
-
-
----
 ### 欧安组织：国际经验将服务于乌兹别克斯坦模式
 
 *2026-12-23 19:20｜Sherzod Isayev*
@@ -420,7 +402,7 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/04/08/14/34/B72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
 
 
 ---
@@ -446,7 +428,7 @@
 
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/03/30/16/18/jdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 
 ---
@@ -550,7 +532,7 @@
 
 *2026-09-22 09:44｜Sherzod Isayev*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F30%2F20%2F24%2FXdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg&q=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/07/30/20/24/Xdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
 
 
 ---
@@ -624,7 +606,7 @@
 
 我国正在实施的大规模改革旨在开放经济、发展创业、营造有利于外国投资的环境以及提高人民福祉。尤其是在我国国家元首的倡议下，突厥语系国家之间的友好、兄弟情谊和战略伙伴关系提升到了新的水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F11%2F01%2F00%2F28%2FYvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg&q=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2024/11/01/00/28/YvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
 
 
 ---
@@ -642,7 +624,7 @@
 
 纳沃伊州努罗塔区区长阿扎马特·法伊济耶夫会见了中国投资者肖义库。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F03%2F16%2F01%2FDBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg&q=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/06/03/16/01/DBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
 
 
 ---
@@ -676,7 +658,7 @@
 
 穆巴拉克区公民K·赛义多夫名下，因一块其已未使用且早已归还区政府储备基金的土地，被核算出超过13.34亿索姆的税款欠款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F02%2F12%2F12%2F42%2FCInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg&q=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/02/12/12/42/CInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
 
 
 ---
@@ -718,7 +700,7 @@
 
 乌兹别克斯坦中央银行发行了一套特别的纪念币，以纪念该国独立35周年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F26%2Frdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/09/26/rdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp?w=1200&ssl=1&quality=75"></div>
 
 独立体现在人们的生活中，体现在年轻人的抱负中，体现在企业家的进取精神中，体现在科学家的探索中，体现在运动员的胜利中……
 
@@ -754,7 +736,7 @@
 
 我国与外国伙伴在各个重要领域共同推动的举措范围正在扩大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F05%2F02%2F10%2F47%2FXq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG&q=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/05/02/10/47/Xq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
 
 
 ---
@@ -764,7 +746,7 @@
 
 今年1月，作为总统访华的一部分，纳曼干州州长沙夫卡特·阿卜杜拉佐科夫率领的代表团与中矿（山西）能源集团有限公司达成了价值2亿美元的重大经济协议。 根据该协议，拟在楚斯特地区实施铜矿开采项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F12%2F16%2F07%2FfjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg&q=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/12/16/07/fjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
 
 
 ---
@@ -806,7 +788,7 @@
 
 由纳曼干州州长沙夫卡特·阿卜杜拉扎科夫率领的工作小组访问了纳曼干第一专业中学，并了解了新图书馆、“人工智能心理学家”平台以及旨在发展教育的多个现代化项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F23%2F14%2F27%2FXegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg&q=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/23/14/27/XegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
 
 
 ---
@@ -847,3 +829,19 @@
 *2026-05-04 20:50｜Sherzod Isayev*
 
 在亚洲开发银行理事会第 59 届年会期间，数字技术部长谢尔佐德·谢尔马托夫参加了题为“连接亚太：实现包容性和可信赖增长的数字高速公路”的会议。
+
+
+---
+### 乌兹别克斯坦和韩国扩大在人工智能领域的战略合作
+
+*2026-05-01 16:20｜Sherzod Isayev*
+
+今天，在首都乌兹别克斯坦信息技术园区举办了一场以“人工智能和数字化在教育、能源和包容性区域发展中的战略重要性”为主题的国际论坛。
+
+
+---
+### 目前正在实施约100个基于人工智能的项目
+
+*2026-05-01 15:58｜Sherzod Isayev*
+
+以“人工智能和数字化在教育、能源和包容性区域发展中的战略重要性”为主题的著名国际论坛在塔什干的乌兹别克斯坦信息技术园区广场开幕。

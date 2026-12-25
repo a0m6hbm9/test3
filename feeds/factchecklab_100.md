@@ -128,7 +128,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FThreads-on99._.love123.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook-Kanon-Yip.png&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FFacebook-Kanon-Yip.png&q=1"></div>
 
 圖1-3：Threads用戶「Numb1」、「loveloveannie」及Facebook用戶「Kanon Yip」帖文截圖。
 
@@ -138,7 +138,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX-------.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------translated.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2FX--------translated.png&q=1"></div>
 
 圖4-5：X用戶「수냥」帖文及翻譯版本截圖。
 
@@ -286,7 +286,7 @@
 
 X用戶「れみ」於留言貼上另一用戶「スーパーマダオ」（@supermada0dessy）發佈同一影片畫面的帖文截圖，根據X內置AI工具「Grok」提供的中文翻譯，帖文大意為「踩到的是這傢伙@supermada0dessy」。 [9] 搜尋「@supermada0dessy」可見該帳號因違反社區規則已遭X停用。 [10] 透過網頁備份工具Wayback Machine查看「@supermada0dessy」的X頁面過往存檔，顯示未有備份。 [11]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F6.png&q=75"></div><p align="center"><em>圖6：X用戶「れみ」帖文截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F12%2F6.png&q=1"></div><p align="center"><em>圖6：X用戶「れみ」帖文截圖。</em></p>
 
 使用Google翻譯截圖中「スーパーマダオ」的帖文內容，大意為對一位名為「最上愛」（最上あい）的人物的攻擊辱罵。 [12] 在Google搜尋「最上あい」可發現《富士新聞網》和《讀賣新聞》2025年報導，當年3月11日22歲女主播佐藤愛里在東京JR高田馬場站附近直播時遭刺殺身亡，「最上愛」為其藝名。 [13,14]
 
@@ -332,7 +332,7 @@ X用戶「れみ」於留言貼上另一用戶「スーパーマダオ」（@sup
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FFacebook-Mike-Lin.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F11%2FInstagram-bluexiefreetian.png&q=1"></div>
 
 圖1-3：Threads用戶「張峻瑜」、Facebook用戶「Mike Lin」及Instagram用戶「Tian Xie」帖文截圖。
 
@@ -1502,7 +1502,7 @@ Facebook用戶「Wen Wen」以及用戶「Keith Choy」分別於群組「TEMERLO
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Wen-Wen.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Keith-Choy.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Keith-Choy.png&q=1"></div>
 
 圖1-3：Threads用戶「愛麗的美麗空間 -愛麗的日常」、Facebook用戶「Wen Wen」和「Keith Choy」帖文截圖。
 
@@ -1692,7 +1692,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-2.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-Meta-AI-2.png&q=1"></div>
 
 圖1-3：Threads用戶「洪詠嫺」帖文及Meta AI回應截圖。
 
@@ -1710,7 +1710,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 在Google逆向搜尋「李東昇」發佈的影片截圖，可見最早出處為TikTok用戶「aistudent」於2023年8月12日發佈的影片。「aistudent」影片的白邊黑字英文字幕與「李東昇」影片相同，兩段影片的角度、畫面均相同。不過「aistudent」並未稱該男子為教授或老師，而是指「書呆子」（nerd）在課堂上失控。 [7]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-aistudent3.png&q=75"></div><p align="center"><em>圖7：TikTok用戶「aistudent」影片截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-aistudent3.png&q=1"></div><p align="center"><em>圖7：TikTok用戶「aistudent」影片截圖。</em></p>
 
 影片中男子背後螢幕投影文字「Stop using Quizard AI in class!!!」，該男子亦在發言中提及「Quizard AI」。在Google搜尋可見「Quizard AI」為一款AI功課助手[8,9]，其網站介紹頁面亦連結至其Instagram及TikTok帳戶。 [10-12]
 
@@ -1718,13 +1718,13 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-quizard.ai.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-quizard.ai.png&q=1"></div>
 
 圖8-9：「Quizard AI」Instagram及TikTok影片截圖。
 
 進一步檢視「Quizard AI」的Instagram，可見該帳戶亦曾發佈一些學生或教師在課堂上批評使用AI的短片。 [15,16]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-2.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-2.png&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai-3.png&q=75"></div>
 
@@ -1974,7 +1974,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 同日，Facebook專頁「雪行者2」亦發佈帖文，宣稱福奇曾發短訊「話COVID疫苗可能會殺死第一孕期嘅未出世嬰兒」，又宣稱「一個2021年4月嘅研究入面，有82%孕婦流產」。帖文獲得57個讚好、4個留言及14次分享。 [4]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40"></div>
 
@@ -2014,7 +2014,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 最後，2026年3月一項刊登於期刊《疫苗》（Vaccine）的研究分析了同一名冊的完整數據，其結果亦顯示在懷孕第20周前的流產風險未見顯著增加（見圖7）。 [24] 研究作者提到數據有若干限制，例如參與者較為同質（largely homogenous），未必能把結果套用到一般情況。不過，這項研究至少顯示網傳帖文宣稱「接種疫苗後流產率高達82%」除誤用有關數據外，亦沒有根據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F1-s2.0-S0264410X26001489-gr1_lrg.jpg&q=75"></div><p align="center"><em>圖7：《疫苗》研究圖表1（Figure 1）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F1-s2.0-S0264410X26001489-gr1_lrg.jpg&q=1"></div><p align="center"><em>圖7：《疫苗》研究圖表1（Figure 1）。</em></p>
 
 2026年8月，社交媒體流傳帖文，指前美國國家過敏和傳染病研究所主任福奇（Anthony Fauci）曾在私下通訊表示第二劑COVID-19疫苗「理論上可能與懷孕早期流產有關」，其後公開發言時指多名孕婦接種後沒有出現危險訊號。有關帖文又宣稱有研究作者扭曲數據，原始數據顯示82%孕婦接種疫苗後流產。
 
@@ -2132,7 +2132,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F9-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F10-1.png&q=1"></div>
 
 圖9-10：Instagram用戶「tananut」帖文截圖。
 
@@ -2272,7 +2272,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 有關片段在Instagram上亦有流傳，用戶「🌐希望 のぞみ🌐」在8月15日發佈含相同片段影片，指被捕者叫「劉立軍」並「被美國ICE遣返」。 [3]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-akirshayashi.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FThreads-akirshayashi.png&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook-------.png&q=75"></div>
 
@@ -2560,7 +2560,7 @@ Facebook用戶「張原禎」在7月22日亦有發佈相同宣稱，未有附上
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FFacebook----.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FX------Lucky-.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/07/X------Lucky-.png?w=800&ssl=1&quality=75"></div>
 
 圖1-4：Threads用戶「Bing Zhang」、「Cha｜ money is coming」 、Facebook用戶「張原禎」及X用戶「桃花岛主(Lucky) 」帖文截圖。
 
@@ -2690,7 +2690,7 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 在百度識圖逆向搜尋影片截圖，可發現類似內容同樣最早於2021年7月21日在網絡流傳，例如2021年7月21日抖音用戶「福派麻椒鸡，」發佈的影片以及微博用戶「周大静同学」發佈的帖文附圖。這些影象都是靜態圖片，而非雨中的影片。 [6,7]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75"></div>
 
@@ -2726,7 +2726,7 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 在社交媒體X（前稱Twitter）上，用戶「暱名」亦發佈了另一則包含同一圖片的帖文截圖。 [9]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-vincentchantt.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-vincentchantt.png&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2FThreads-2026_travel_world.png&q=75"></div>
 

@@ -1,8 +1,46 @@
+### Hack on S Korean customs exposes 860k travellers' data
+
+*2026-12-25 18:55*
+
+South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882848_1_20261225185556.jpg?w=1200&ssl=1&quality=75"></div>
+
+Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
+
+South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated 860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent months, targeting banks and other financial firms, the state utility and the justice ministry. The Korea Customs Service said it detected abnormal access on Tuesday and immediately took emergency security measures to block it. It is still investigating the exact scale of the breach and how it occurred. The potentially exposed data includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected to have been affected by the leak and seek a joint security inspection by South Korea's spy agency and cybersecurity agency. It did not identify any suspects or explain why it believed AI had been used in the attack. Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. (Reuters)
+
+
+---
+### China launches deep-sea expedition in Indian Ocean
+
+*2026-12-25 18:32｜Aaron Tam*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882847_1_20261225183228.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Jiaolong is the nation's first manned submersible capable of operating at depths exceeding 7,000 metres. File photo: Xinhua
+
+A Chinese research vessel carrying an international team of scientists set sail from Shenzhen on Friday to explore little-studied deep-sea habitats in a central Indian Ocean region, where marine species from different regions meet. Organised by the Ministry of Natural Resources, the expedition is made up of around 20 scientists from seven countries and regions, and is expected to last about 50 days. The research vessel, Deep Sea No 1, is carrying Jiaolong, China's first manned submersible capable of operating at depths exceeding 7,000 metres. The area stretching from the Central Indian Ridge to the Saya de Malha Bank is a biogeographical crossroads. Previous research, however, has focused largely on a handful of hydrothermal zones, leaving virtually no data on habitats beyond these sites. "This expedition focuses on this data-scarce region, broadening the scope of investigation from hydrothermal zones alone to include seamounts and fracture zones," Zhou Yadong, chief scientist of the expedition said. "This will help us gain a more systematic understanding of how different seafloor habitats shape biodiversity." Seamounts are underwater mountains, while fracture zones are long, narrow features on the ocean floor formed by the movement of tectonic plates. Scientists will collect environmental data, water and seabed samples, and high-resolution imagery across these habitats. Zhou said the expedition also aims to help strengthen the deep-sea research capabilities of Indian Ocean coastal states and developing countries. Jiaolong, the manned submersible, has so far explored waters in the Pacific Ocean, Indian Ocean and Atlantic Ocean. (Xinhua)
+
+
+---
+### Data risk looms for 300k Japanese after hack
+
+*2026-12-25 18:01*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882841_2_20261225180134.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
+
+Japan said on Friday that the personal data of around 300,000 people may have been exposed following a cyberattack on an online portal for government services. The latest global wave of cyberattacks has hit Japan hard, fuelling concerns that artificial intelligence tools are making hacks quicker and easier to execute. The "Mynaportal" service – used by millions to file taxes and other official paperwork – was taken offline after abnormalities linked to unauthorised access, according to Japan's digital agency. Most of the leaked data consists of people's names and addresses, the agency said. However, 9,000 unique identification numbers as well as 11,000 bank account numbers may have also been compromised, it added. Those affected represent a fraction of the roughly 87 million people registered on the system, according to Digital Transformation Minister Toshiharu Furukawa. "We sincerely apologise to the public for the considerable inconvenience and concern we have caused," Furukawa said. Mynaportal has been offline for nearly a week, with the agency aiming to restore service next month. Tokyo has heavily invested in promoting the use of online public services to reduce administrative costs and boost efficiency. Japan has struggled in recent months with a wave of cyber incidents, as a range of entities – from banks to supermarkets to municipal governments – reported system breaches. (AFP)
+
+
+---
 ### Chilly Christmas as HK sees third cold spell of year
 
 *2026-12-25 17:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882843_1_20261225171224.jpg?w=1200&ssl=1&quality=75"></div>
 
 Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees. Photo: RTHK
 
@@ -14,7 +52,7 @@ The observatory issued a cold-weather warning at 4.20pm on Friday as a strong wi
 
 *2026-12-25 16:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_1_20261225162009.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882835_1_20261225162009.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
 
@@ -26,7 +64,7 @@ Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week –
 
 *2026-12-25 16:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882834_1_20261225161539.jpg?w=1200&ssl=1&quality=75"></div>
 
 John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
 
@@ -38,7 +76,7 @@ To mark Christmas, Chief Executive John Lee said on Friday that the government w
 
 *2026-12-25 16:15｜Robert Yeap*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882833_2_20261225161538.jpg?w=1200&ssl=1&quality=75"></div>
 
 Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
 
@@ -52,7 +90,7 @@ Beijing said on Friday that Washington should cease all threats of force against
 
 City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing e...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882823_1_20261225152153.jpg?w=1200&ssl=1&quality=75"></div>
 
 City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
 
@@ -1187,39 +1225,3 @@ Stalls at Kowloon City Market have seen a 10 percent rise in business. Photo: RT
 Chris Chung speaks to Wallis Wang
 
 Wet-market stalls have seen an uptick in business with people shopping around for family meals to celebrate the winter solstice. At Kowloon City Market, a person managing a vegetable stall said vegetable prices had risen due to the recent cold. She said business was up by 10 to 20 percent on Tuesday but not as good as the winter solstice in previous years. More people, she added, were opting to dine out instead of cooking by themselves. A person in charge of a poultry stall also said she noticed that business had risen slightly by 10 percent. “Things are different now – fewer people are ordering chicken,” she said. “With Christmas approaching, people are taking their children out to play and take photos," she added. "It’s completely different now.” Some people are set on hot pot at home for the family meal even though things have warmed up since the big chill on Monday. One such person said he planned to spend around HK$1,000 on hot-pot ingredients for a family meal of around 10 people. Another, a woman, said she spent more than HK$3,000, buying beef and seafood for her gathering. The first vice chairman of the Institute of Dining Professionals, Chris Chung, said the catering sector saw a slight business bump of one to two percent, which was similar to last year. However, he noted people were more willing to dine out this year. Chung added he expects a five to eight percent rise in business on New Year’s Eve.
-
-
----
-### Moonshot AI chips in with home run as US curbs deepen
-
-*2026-12-22 12:31｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882441_1_20261222122633.jpg&q=75"></div>
-
-Moonshot AI says Kimi K3.2 Flash can be powered by data centres using advanced silicon from the likes of Huawei and Alibaba. File photo: Reuters
-
-Chinese mainland startup Moonshot AI launched its first lightweight model on Tuesday and said it can run on domestic chips, just as US lawmakers seek to further restrict the country's access to semiconductors. Moonshot AI said "Kimi K3.2 Flash" is designed for everyday use with a "focus on speed and cost efficiency". Large language models underpin chatbots and other AI tools by crunching digital data. "Kimi K3.2 Flash has been adapted and optimised on a variety of chips," so it can be powered by data centres using advanced silicon made by the likes of Chinese giants Huawei and Alibaba, the company said in a statement. The United States, citing national security concerns, restricts sales to China of its industry-leading chips used to train and run AI. Moonshot AI said its new model can "fully leverage" select domestic chips' computing capacity to run efficiently, "without any loss in model quality". The Beijing-based startup rattled the US tech industry in the summer with the much-hyped release of "Kimi K3". That bigger, more powerful model sparked fresh discussion over the China-US rivalry to dominate the sensitive field of artificial intelligence. US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductors crucial to AI technology, with Beijing vowing to take "resolute measures" if the legislation becomes law. It comes in the wake of a scandal at AI chip giant Nvidia, after its chief executive had an affair with a woman who is alleged to have ties to Chinese intelligence and circumvented existing export bans. Beijing denies the allegations that she is an intelligence asset. Lawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race. Before the scandal erupted, Nvidia boss Jensen Huang had lobbied US President Donald Trump to allow advanced chip sales to China – warning that the restrictions were fuelling the rise of competitive homegrown alternatives. (AFP)
-
-
----
-### Chill 'brings hot-pot boon in solstice feasts'
-
-*2026-12-22 12:17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882437_1_20261222110130.jpg&q=75"></div>
-
-Winston Yeung said business at traditional Chinese restaurants was lower than in the past. File photo: RTHK
-
-A catering-sector representative said on Tuesday more people are opting for hot pot to celebrate the winter solstice amid the bite of cold weather. Speaking on an RTHK programme, Winston Yeung, president of the Hong Kong Federation of Restaurants and Related Trades, said businesses did well over the past weekend, while bookings for Tuesday – which is when the winter solstice falls this year – are turning out to be lower than before. "With the cold weather, some in the catering sector are saying their hot-pot business has improved in recent days," he said. "There are many all-you-can-eat restaurants and they are doing well. "As for traditional Chinese restaurants, I heard their business is just average, with Sunday being their best day." Yeung said some Chinese restaurants would only see one round of business on Tuesday night. Restaurants located in districts with residential estates may, however, see better business, he added. Reservations by companies, he pointed out, were also far lower than in the past. Restaurants have, he stressed, been rolling out discounts and adjusted prices to attract diners. A Chinese restaurant in Lok Fu is faring better though as it will be seeing two rounds of diners on Tuesday. A person in charge of the restaurant said diners were willing to spend more to celebrate the winter solstice. "Winter solstice is a major festival for Chinese, so people are generous in spending and they are ordering more expensive dishes, with more of them opting for seafood," he said.
-
-
----
-### Major transport push to meet Christmas festive rush
-
-*2026-12-22 11:26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882435_1_20261222111711.jpg&q=75"></div>
-
-Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
-
-MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the interdepartmental working group on festival arrangements announcing extra capacity across land transport links ahead of the holiday. The working group, led by Chief Secretary Eric Chan, said the Transport Department has been steering local and cross-boundary public transport operators to step up services before and after the Christmas holiday. That includes extra East Rail line trips between Admiralty and Lo Wu/Lok Ma Chau stations at different times based on passenger demand, and additional daily short-haul trips on the Guangzhou-Shenzhen-Hong Kong Express Rail Link between West Kowloon and Futian stations. Other cross-boundary links are also being boosted, it said. The frequency of the Hong Kong-Zhuhai-Macao Bridge shuttle bus, known as the Gold Bus, will be increased to an average of about one minute during peak hours. Cross-boundary coach services will be strengthened, and the frequency of local franchised bus B routes connecting land boundary control points will be raised beyond the normal weekend level. Operators will arrange additional vehicles and manpower to meet demand, the government said. Authorities said passenger and vehicle traffic at land control points will rise significantly before and after the holiday, especially with an inbound peak expected on Sunday afternoon and evening, when waiting times for public transport will be longer. Travellers are urged to plan their trips early, allow sufficient travelling time, avoid peak hours as far as possible, and choose suitable control points according to their needs. Motorists were also warned that the temporary link bridge connecting the HZMB Zhuhai port and Qinglu South Road has been closed to all traffic while traffic at the Zhuhai crossing and nearby roads has become very busy during holiday peaks, so they should use public transport where possible. Special traffic arrangements may be implemented at Shenzhen Bay port and Huanggang port subject to actual conditions, and cross-boundary cars may face longer waits, authorities said.

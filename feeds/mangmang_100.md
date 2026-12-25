@@ -464,7 +464,7 @@ Bolona也同样观察到，亚裔作为抗议参与者，似乎往往因为“�
 
 “我也延伸出了一系列的疑问。比如当前的政治气候、比如接着要来的法国大选、还有整个欧洲当前的状态，都被这些一个一个的问题牵动。我觉得，自己好像从这件事之后，慢慢打开一连串的疑问。也有好多常识，是我以前完全不知道的。比如法国为什么喜欢街头斗争、比如现在法国是第五共和国，梅朗雄（Jean-Luc Mélenchon）提出的法国第六共和国又是什么概念。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YuQX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbe20f698-17b7-40ab-bc75-b7ff4040d31b_1536x2048.jpeg&q=25"></div><p align="center"><em>抗议现场的口号“我们要攻占巴士底狱”。图源 / Bolona</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21YuQX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fbe20f698-17b7-40ab-bc75-b7ff4040d31b_1536x2048.jpeg&q=1"></div><p align="center"><em>抗议现场的口号“我们要攻占巴士底狱”。图源 / Bolona</em></p>
 
 以前在中国国内，宋一多少觉得自己没有机会建立政治参与的路径。不过在巴黎目睹了一场又一场示威的发生，她开始将眼前的经历与原本陌生的政治概念连结起来。
 
@@ -2834,7 +2834,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21BD-s%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fda964126-5291-4ee8-8f5d-f7e148efc38e_2268x4032.jpeg&q=10"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=25"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21TfeC%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Faed8517e-3afa-4923-9013-6904afc33a19_2268x4032.jpeg&q=1"></div>
 
 游行开始前，更有人在舞台上的主办单位发言时大喊：“支持跨性别，反跨真丢脸。”再对照今年游行的宣传语“超·连结——跨越标签，理解差异”，不免显得讽刺。
 
@@ -2934,7 +2934,7 @@ Marwan回到大陆后，感受到强烈的落差。几天前，大陆媒体还�
 
 2025年8月，曼谷文化艺术中心（Bangkok Art and Culture Centre, BACC）举办的名为《共谋星座：视觉化威权团结的全球机器》（Constellation of Complicity: Visualising the Global Machinery of Authoritarian Solidarity）展览遭到来自中国政府的审查。联合策展人称，中国大使馆官员曾到访画廊，要求撤下藏族、香港和维吾尔族艺术家的作品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21v7sx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F37d17ae3-095b-4cdf-ae34-8c3d38f491e6_1810x2560.webp&q=50"></div><p align="center"><em>展览海报 / 图源bangkokartcity.org</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21v7sx%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F37d17ae3-095b-4cdf-ae34-8c3d38f491e6_1810x2560.webp&q=1"></div><p align="center"><em>展览海报 / 图源bangkokartcity.org</em></p>
 
 该展览于7月24日开幕。三天后，中国大使馆工作人员在曼谷市政府官员的陪同下，“进入展览现场，要求关闭展览”。展览联合策展人、缅甸艺术家Sai（化名）表示，“被移除的展品包括藏族和维吾尔族旗帜、印有习近平的明信片，以及一张描绘中以关系的明信片。”此外，展览介绍中“香港”、“西藏”和“维吾尔”等字样以及相关艺术家的名字都被黑色胶布遮挡。
 
@@ -4030,7 +4030,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 赖可被关押的地方叫作“小榄精神病治疗中心”，这是一个在香港被用来羁押精神异常或需要精神治疗的嫌疑人和囚犯的地方，既承担着收押所的功能，也承担着监狱的功能。与此同时，全香港的跨性别羁押者也都被羁押在这里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21d6Kq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F094a9877-28bf-454d-85f7-4a8f99b65a52_2494x1400.jpeg&q=75"></div><p align="center"><em>小榄精神病治疗中心 / 受访者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21d6Kq%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F094a9877-28bf-454d-85f7-4a8f99b65a52_2494x1400.jpeg&q=1"></div><p align="center"><em>小榄精神病治疗中心 / 受访者供图</em></p>
 
 2018年的时候，一名叫Navarro的菲律宾籍跨性别女性曾被关押在男监，后来她对香港惩教署提出诉讼，指控歧视和侵犯宪法赋予的人权。最终，高院原诉庭裁定没有歧视和违宪，但要求作出赔偿，并判决不得将跨性别人士关押在与自认性别不符的监室。 “小榄”作为特殊监狱，同时关押着男性和女性囚犯，且狱警也是不分性别的混在一起，于是在那之后就被同时用来关押跨性别囚犯。
 
@@ -5088,7 +5088,7 @@ MeToo事件里，发声与记录的第一阶段过去后，便会迎来第二个
 
 “我希望在有可能的地方把这种土壤再次做出来，说不定从这个泥土里面能长出些什么。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21DXVM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7313d99c-5de9-49ec-973f-c6a96fb73899_1200x400.jpeg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21DXVM%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7313d99c-5de9-49ec-973f-c6a96fb73899_1200x400.jpeg&q=1"></div>
 
 荃湾警署轮奸案：在反修例运动期间，一名少女（代号X小姐）通过律师报案，称于2019年9月27日在荃湾警署内被多名警员轮奸。
 
@@ -5324,7 +5324,7 @@ S本人也参与了该线上讨论，她说：“当初我参加这个活动是�
 
 临别前，小伙子们和我碰拳道保重，我回祝他们明天投票一切顺利。 我跟随人潮渐退，看完此情此景内心难免也开始有些触动，可这样的情绪如此微弱，实在无法于心中掀起波澜。想起那位始终坐在我旁边的小伙子，我们说着同样的语言，但关系好像也不是新认识的朋友；我们两位异国异域，即便为了讲话靠近坐在一起，彼此之间的距离似乎也隔了一个庞大的“国家裂缝”，我们对着裂缝那头的彼此瞭望、喊话，有时能听清，常常不理解，总是在分离。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21sg2l%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F742c3efc-6d7c-4370-ae9e-3e2e8a4ca1fc_1500x1432.jpeg&q=75"></div><p align="center"><em>于二二八纪念馆/風泰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21sg2l%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F742c3efc-6d7c-4370-ae9e-3e2e8a4ca1fc_1500x1432.jpeg&q=1"></div><p align="center"><em>于二二八纪念馆/風泰</em></p>
 
 “全过程人民民主”，“人民当家作主”，“中华人民共和国”，“人民万岁”……在中国的政治语言中能找到的代表“我”的表述基本上都与这些带有“人民”二字的话语有关，即我是这个国家的人民，而人民即为在这套语言中拥有实际权力的主体。“人民”随处可见，遍布中共的政治语言，我梦想中的那些实实在在的政治权利在这样抽象的政治语言中亦被“抽象”掉了。在现实的政治里，我几乎没被任何人和组织称为选民和公民。在身份证上是居民，在政治上是人民，在现实中是臣民。
 
@@ -5736,7 +5736,7 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 2016年年初，当王宇被转送到天津的看守所里，她感觉环境正在变得轻松——警察已经不再提审她，而是每天把她请到管教办公室谈话。警察继续要求她电视认罪，并以她在国内的儿子相威胁，为了换取把儿子送出中国和丈夫的释放，她在经历了无数个不眠之夜后妥协了。 5 2018年，包卓轩在原本计划出国的三年后终于踏上了澳洲的土地，接着又辗转来到美国，接受《莽莽》的采访时，他正在美国加利福尼亚州的一所社区大学攻读社会学学士学位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21X2E8%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4414a82b-423d-4599-8a70-9413484fb32f_1600x893.png&q=75"></div><p align="center"><em>王宇电视认罪视频截图。（来源：澎湃新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21X2E8%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4414a82b-423d-4599-8a70-9413484fb32f_1600x893.png&q=1"></div><p align="center"><em>王宇电视认罪视频截图。（来源：澎湃新闻）</em></p>
 
 王宇在2016年7月23号取保候审，又在天津滞留了一段时间后，一家人一起回到乌兰浩特，住进了国保安排的房子。她的一举一动都被严密监视：一旦踏出家门，国保设在附近的办公室就会警铃大响；即使只是出门买点蔬菜，便衣警察也尾随其后。
 
@@ -7992,7 +7992,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 昨晚，街面上几乎所有的电线杆、水箱，那些贴满本地政客竞选海报的墙面，还有零落街边的“大纪元”破败的报箱上，都被贴满了四款不同的贴纸。这些贴纸都是以小猫的形象出现，有些手举乌鲁木齐中路路牌、蓝星月旗和巴勒斯坦旗，有些戴有标志性的巴勒斯坦围巾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%214aiy%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F3b2e7899-251f-44b4-b2a9-7aad915cc7d9_1600x1200.jpeg&q=75"></div><p align="center"><em>当晚街头的贴纸 / 受访者供图</em></p>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!4aiy!,w_720,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3b2e7899-251f-44b4-b2a9-7aad915cc7d9_1600x1200.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>当晚街头的贴纸 / 受访者供图</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21Ed0Y%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F0ef75f6b-ccd4-4e7b-a10b-6a15063c0bdc_1200x1600.jpeg&q=75"></div>
 

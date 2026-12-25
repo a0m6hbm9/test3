@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-25T04:29:00+00:00</updated>
+  <updated>2026-12-25T11:05:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sydney records coldest Christmas in 14 years</title>
+    <updated>2026-12-25T11:05:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.</summary>
+    <category term="News"/>
+    <published>2026-12-25T11:05:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf</id>
+    <title>Georgia's surrogacy industry is booming, but at what cost?</title>
+    <updated>2026-12-25T10:51:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.
+</p>]]></content>
+    <link href="https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.</summary>
+    <category term="World"/>
+    <published>2026-12-25T10:51:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine: Christmas ceasefire largely holding despite minor violations</title>
+    <updated>2026-12-25T10:03:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.</summary>
+    <category term="News"/>
+    <published>2026-12-25T10:03:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf</id>
     <title>Trump doesn't rule out US military action against Cuba</title>
@@ -42,17 +75,6 @@
     <summary>Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.</summary>
     <category term="News"/>
     <published>2026-12-24T21:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding</title>
-    <updated>2026-12-24T18:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of "calm" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of "calm" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.</summary>
-    <category term="News"/>
-    <published>2026-12-24T18:59:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf</id>
@@ -218,17 +240,6 @@
     <summary>In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a "remigration coordination office." Not all of its proposals are feasible, but challenging them in court could be a problem.</summary>
     <category term="Germany"/>
     <published>2026-12-23T19:18:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf</id>
-    <title>Spain to boycott Eurovision for second year in a row</title>
-    <updated>2026-12-23T17:27:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.
-</p>]]></content>
-    <link href="https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.</summary>
-    <category term="News"/>
-    <published>2026-12-23T17:27:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.</summary>
     <category term="Sports"/>
     <published>2026-12-17T09:55:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/why-your-parking-spot-could-soon-cost-more-in-germany/a-80242520?maca=en-rss-en-all-1573-rdf</id>
-    <title>Why your parking spot could soon cost more in Germany</title>
-    <updated>2026-12-17T08:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Car owners in German cities can essentially "rent" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.
-</p>]]></content>
-    <link href="https://www.dw.com/en/why-your-parking-spot-could-soon-cost-more-in-germany/a-80242520?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Car owners in German cities can essentially "rent" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.</summary>
-    <category term="Environment"/>
-    <published>2026-12-17T08:25:00+00:00</published>
   </entry>
 </feed>

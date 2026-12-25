@@ -56,7 +56,7 @@
 
 66歲的Tom向《大城誌》憶述，大火當日透過居民群組得悉災情，讚揚群組管理員迅速以Excel表格統籌求救及報平安資訊。他昔日居住那一層僅兩、三戶因無人在家倖免，遺憾有鄰居一家三口不幸罹難。他引述電影《玩轉極樂園》的主題曲《Remember Me》，盼各界陪伴街坊走過傷痛，並寄語大眾銘記逝者：「直至世上無一人記得你，才是真正死亡。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2730.jpg&q=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_2730.jpg&q=1"></div>
 
 Tom引述電影《玩轉極樂園》說：「直至世上無一人記得你，才是真正死亡。」
 
@@ -712,7 +712,7 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 死者長女 去年九月受訪 ，披露報警調查父親陳輝旺受傷的過程困難重重，責問「這件涉及人命的案件，為何遲遲未有正面回應？為何一名市民身受重傷，他的家屬於其生前死後，要求立案調查是如此困難重重？」促當局就裁決嚴正處理，進行刑事調查，避免悲劇重演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F09%2F20260930_%25E6%25AD%25BB%25E5%259B%25A0%25E7%25A0%2594%25E8%25A8%258A.png&q=45"></div><p align="center"><em>20260930 死因研訊</em></p>
+<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/09/20260930_%E6%AD%BB%E5%9B%A0%E7%A0%94%E8%A8%8A.png?w=800&ssl=1&quality=45"></div><p align="center"><em>20260930 死因研訊</em></p>
 
 事發在2012年11月11日，的士司機陳輝旺與乘客爭執後報警求助，但被指襲擊乘客，遭警員「箍頸」押上警車，導致頸椎移位及全身癱瘓，留醫一個月後死亡。死因庭先在2018年裁定「非法被殺」，但涉案警員林偉榮提出司法覆核重審。
 
@@ -1860,7 +1860,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 首屆「獨立書店推薦賞」周一舉行頒獎禮，由大律師吳靄儀著作的《雨中的香港》，奪得推薦大獎冠軍。吳靄儀自言今年已經78歲，但對香港出版感到非常樂觀，因為「只有艱難的時候，才可發揮我們的力量。」她認為：「無人可以幫我們解決所有問題，但我們可以互相慰問，創作新的日常、新的關懷。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004345.jpg&q=75"></div><p align="center"><em>吳靄儀著作的《雨中的香港》，奪得獨立書店推薦大獎冠軍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004345.jpg&q=1"></div><p align="center"><em>吳靄儀著作的《雨中的香港》，奪得獨立書店推薦大獎冠軍。</em></p>
 
 吳靄儀領獎時，表明對香港的書籍出版，感到非常樂觀，因為「只有艱難的時候，才可發揮我們的力量。過去風調雨順的日子，我們出版的書，可能很商業、很普通。金庸的小說如何得來？就是戰後的香港很艱難，創造了這些作品出來。」
 
@@ -1968,7 +1968,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 「其實我已經好幸運，畢業後比起好多人得到好多機會，我會繼續拍好電影，創作發自內心的電影。」電影《不赦之罪》遭金像獎禠奪提名資格、藝穗會取消放映後，導演譚善揚首次現身英國放映會，開腔回應事件，他坦言「人生不能盡如意」，作為導演最大的光榮不是掌聲，而是從演員的對白中，帶出訊息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2F20260125_Movie_.png&q=75"></div><p align="center"><em>20260125 Movie</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2F20260125_Movie_.png&q=1"></div><p align="center"><em>20260125 Movie</em></p>
 
 《不赦之罪》導演及編劇譚善揚英國時間周六下午，出席在倫敦以北，米爾頓凱恩斯（Milton Keynes）舉行的映後談，近百名香港觀眾參與活動。他在映後談提到，電影希望探討罪行的「一環扣一環」，「由晴晴戲弄阿樂，到阿樂強姦晴晴，再到後來不同人犯罪，尾段即使牧師犯錯，有殺害阿樂的意圖，但他的確是受害者爸爸，誰有資格批判他？」他說，如果有更多資源，會加重牧師和女兒的關係，呈現更大的矛盾。
 
@@ -2248,7 +2248,7 @@ The Surreal Times／PEN SO ARTLAB
 
 看不見的畫面，聽得到的光影世界。視障者「面包」娓娓道來和初戀女友在紅磡舊區的回憶：報紙包鑰匙、老鼠周圍走、看戲滿頭瓜子殼。這些都是他看過紀錄片《十方之地》口述影像版後，勾起的回憶，跟普羅大眾一樣，都可投入電影世界。不過，他說這一切得來不易，香港發展口述影像的步伐相對滯後，不是每一區都有口述影像的放映設施，放映場次也很少，即使想再看多一次的機會都沒有，原來看一齣戲是這麼困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_1_.png&q=40"></div><p align="center"><em>20251221 Film 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_1_.png&q=1"></div><p align="center"><em>20251221 Film 1</em></p>
 
 電影文化中心為三齣電影《不赦之罪》、《毛家》及《十方之地》製作口述影像，並在10月至11月期間舉行三場放映活動。其中紀錄片《十方之地》拍下紅磡舊樓重建下，街上各種小人物的生活面貌，清潔工受收樓「強拍」影響，回收店最終結業，就連拾荒也換不到幾塊錢幣。不似得其他電影，《十方之地》沒有太多對白，就純粹捕捉和記錄街上的人，其生活面貌。加入口述影像，卻彷彿有聲音導航，帶領觀眾走進鏡頭和主角的世界。
 

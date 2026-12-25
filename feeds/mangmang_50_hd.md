@@ -3042,7 +3042,7 @@ Queen是拜访我的第一个客人，也是我在柏林的第一个朋友。记
 
 就在我绝望地准备在火车站的月台上将就一晚时，终于找到了一位好心的出租车司机，连夜把我送进了山里。永远记得那个夜晚，凌晨一点，冒冒失失的我闯进阿尔卑斯山中，抬头望见满天繁星的那一刻，真美！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212aGy%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fb0269cec-835a-4ba2-88fc-d6001b4bbe38_2048x1536.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!2aGy!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0269cec-835a-4ba2-88fc-d6001b4bbe38_2048x1536.jpeg?w=1200&ssl=1&quality=75"></div>
 
 八月的一个寻常周日，天气微凉，那天下午，和朋友约了在附近的咖啡馆见面，出门的时候还下着微微小雨，回来的路上，雨停了。
 
@@ -4326,7 +4326,7 @@ Sam说：希望这次大会就像中国共产党第一次代表大会一样，�
 
 通过这样一种方式，更多的人如律师、新闻工作者、教育者得以参与进来，站在了同志运动者的身边。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%2178hQ%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F4fddf2bf-5c33-4c1d-9cdf-80890cb57dd8_2000x1414.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!78hQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fddf2bf-5c33-4c1d-9cdf-80890cb57dd8_2000x1414.jpeg?w=1200&ssl=1&quality=75"></div>
 
 同志运动里也出现了多元的性别身份，在Lesbian和Gay之外，“LGBTQ+”一词里的内涵逐渐扩充可见，一枚小小的加号里装载了更复杂和细密的性别认同。在网络上、在线下小圈子的社群活动中，双性恋、跨性别男性、跨性别女性、性别酷儿、非二元、无性吸引等等话题在不同程度上都打开了讨论度。
 
