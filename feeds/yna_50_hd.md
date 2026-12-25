@@ -430,6 +430,10 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -592,6 +596,10 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -632,6 +640,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -653,6 +665,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -679,6 +695,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -712,6 +732,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -719,6 +743,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -744,6 +772,10 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲69.88
@@ -752,6 +784,10 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -759,6 +795,10 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -777,6 +817,10 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -802,6 +846,10 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -809,6 +857,10 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---

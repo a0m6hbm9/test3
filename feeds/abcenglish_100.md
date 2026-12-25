@@ -40,7 +40,7 @@ Sydney coach Brian Goorjian has said he cannot recall a time in his long associa
 ---
 ### The year that showed Peter Malinauskas is no longer invincible
 
-*2026-12-25 21:00*
+*2026-12-25 21:00｜Thomas Kelsall*
 
 The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
 
@@ -198,11 +198,11 @@ Ukraine and Russia have both accused each other of violating the ceasefire, but 
 
 
 ---
-### A day of contrasts: how Australians marked Christmas across the country
+### A day of contrasts: How Australians marked Christmas across the country
 
-*2026-12-25 08:21｜Susan Oong*
+*2026-12-25 08:21*
 
-From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.
+From the beach to the church, here's how Australians celebrated Christmas and braved wild weather across the country.
 
 標籤：Christmas、Holidays、Religious Festivals
 

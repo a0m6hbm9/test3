@@ -382,7 +382,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/27-9123.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/46-579.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/46-579.jpg"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
 
 除资源优势外，创新开发模式正为目的地增添新吸引力。节庆、艺术演出、互动体验与数字技术的应用，让游客不仅停留在观光层面，更能亲身探索并与遗产互动；传统艺术与当代创意的结合，也拓宽了外界接触顺化文化的渠道。
 
@@ -438,7 +438,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/41-2645.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/40-9931.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/40-9931.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnanet-201-2822.jpg?w=800&ssl=1&quality=75"></div>
 

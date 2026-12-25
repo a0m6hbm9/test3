@@ -22,7 +22,7 @@
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
@@ -98,7 +98,7 @@
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -228,7 +228,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -754,6 +754,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 *2026-12-24 11:11｜鄭佩珊*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
+
 中國官媒《人民日報》週三（23日） 發表文章 ，批評「我在某某地很想你」、「想你的風吹到了某某地」等讓人審美疲勞的「萬能」文旅宣傳句式。
 
 文章指出，這類推廣標語隨便替換城市或景區名字即可套用，「等你、想你、愛你」等雷同句式充斥全國。
@@ -769,8 +771,6 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 當時輿論集中關注 管理問題 ，至2024年，已有網絡文章直言，「路牌，我忍你很久了」，形容風向已變化，「想你」已由無數排隊打卡，成為人人嫌棄的「土味路牌」。
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 香港理工大學酒店與旅遊業管理學院副教授李恒云向BBC中文表示，相關標語打卡現象由來已久，難以確定何時開始流行。
 
@@ -1074,8 +1074,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
 世界各國紛紛譴責美國進一步限制向海外銷售最強大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的計劃。
 
 在新加坡和馬來西亞，專家警告，限制中國取得這些芯片的努力將徒勞無功。這兩個國家被指是涉嫌向中國走私 Nvidia（輝達／英偉達）芯片行動的核心地點。
@@ -1091,6 +1089,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 對當地半導體產業而言，這場風暴帶來了巨大衝擊。馬來西亞和新加坡與泰國、印尼及巴西一起被列入禁售名單，目前無法購買 Nvidia 的先進芯片。
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 

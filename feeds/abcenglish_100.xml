@@ -66,6 +66,9 @@
     <id>https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128</id>
     <title>The year that showed Peter Malinauskas is no longer invincible</title>
     <updated>2026-12-25T21:00:24+00:00</updated>
+    <author>
+      <name>Thomas Kelsall</name>
+    </author>
     <content type="html"><![CDATA[<p>The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128"/>
@@ -299,15 +302,12 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556</id>
-    <title>A day of contrasts: how Australians marked Christmas across the country</title>
+    <title>A day of contrasts: How Australians marked Christmas across the country</title>
     <updated>2026-12-25T08:21:40+00:00</updated>
-    <author>
-      <name>Susan Oong</name>
-    </author>
-    <content type="html"><![CDATA[<p>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.
+    <content type="html"><![CDATA[<p>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather across the country.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556"/>
-    <summary>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.</summary>
+    <summary>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather across the country.</summary>
     <category term="Christmas"/>
     <category term="Holidays"/>
     <category term="Religious Festivals"/>

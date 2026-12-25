@@ -2176,6 +2176,10 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-25 16:29｜Nhan Dan Online*
 
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqndQHigfppneQrdrITO_QbKi1zd2xsQeO6-tYFrjkXyg4upF3tqQDhZtxxeQEVNDE/infographic-cong-nghe-viet-nam.png.webp"></div>
+
+2026年12月25日星期五 16:29
+
 12月23日，越南科学技术新闻工作者俱乐部公布了2026年十大科学技术事件评选结果。这是越南科学技术新闻工作者俱乐部连续第21年举办这一评选活动，来自中央和地方新闻媒体机构、负责科学技术领域报道的记者和编辑参加评选。评选领域包括机制政策、自然科学、社会科学与人文科学、应用科学、推崇科学家以及国际合作。
 
 標籤：科学技术、越南科学技术新闻工作者俱乐部、'科学技术、越南科学技术新闻工作者俱乐部'

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T21:15:05+00:00</updated>
+  <updated>2026-12-25T22:23:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
     <title>Christmas truce between Russia and Ukraine ends with no reports of major strikes</title>
-    <updated>2026-12-25T21:14:34+00:00</updated>
+    <updated>2026-12-25T22:23:34+00:00</updated>
     <content type="html"><![CDATA[<p>The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
     <summary>The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.</summary>
-    <published>2026-12-25T21:14:34+00:00</published>
+    <published>2026-12-25T22:23:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o</id>

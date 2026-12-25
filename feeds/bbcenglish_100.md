@@ -16,7 +16,7 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 ---
 ### Christmas truce between Russia and Ukraine ends with no reports of major strikes
 
-*2026-12-25 21:14*
+*2026-12-25 22:23*
 
 The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
 
