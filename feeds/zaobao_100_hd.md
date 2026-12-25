@@ -670,11 +670,45 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
+### 成年子女为何与父母断联？疏离或是修复关系的契机
+
+*2026-12-25 22:44｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8?w=1200&ssl=1&quality=75"></div><p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em></p>
+
+成年子女主动切断与父母的联系，近年来在社交媒体引发广泛讨论。有人批评年轻一代不懂感恩，也有人认为这是维护个人边界的必要选择。然而，心理学专家指出，家庭成员断联的原因往往错综复杂，暂时的疏离未必意味着亲情走到尽头，也可能成为修复关系的契机。
+
+美国有线电视新闻网（CNN）报道，英国西英格兰大学心理学高级讲师布莱克（Lucy Blake）指出，尽管家庭断联现象备受关注，目前并无数据表明这种情况日益普遍。
+
+不过，亲子疏离并不像外界想象的那么罕见。数据显示，每五人就有一人会与父亲产生疏离关系；2018年的一项研究也显示，约6%的人与母亲没有维持关系。
+
+导致亲子关系破裂的原因不一定涉及虐待、遗弃等极端情况，日常生活中长期累积的矛盾、情感忽视及相处压力，同样可能促使子女选择断联。
+
+布莱克指出，亲子双方对关系破裂的原因往往存在认知落差。许多选择断联的成年子女认为，问题所在早已十分明确，父母却对孩子为何离开感到困惑。这种认知差异也凸显双方对同一段家庭关系可能有截然不同的感受。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038?w=1200&ssl=1&quality=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
+
+她说，断联并非必然是对亲子关系的最终否定，有时是为了重新建立心理安全感，或暂时脱离紧张的相处环境，给彼此留下反思的空间。家庭疏离也可能呈周期性发展，双方经历多次断联与恢复联系。
+
+居住在美国北卡罗来纳州的莉莎（Liza Ginette），两名女儿分别于2021年和2023年与她断绝联系。起初，她对女儿的决定感到痛苦和困惑，但接受心理治疗后，她逐渐意识到，过去忽视孩子的感受和情绪失控等行为，给亲子关系造成了伤害。
+
+莉莎认为，父母往往将子女断联视为一种惩罚，却忽略孩子可能需要时间和空间来疗愈创伤。
+
+另一对美国母女莱斯莉·格拉斯（Leslie Glass）和林赛·格拉斯（Lindsey Glass），则在断联四年后重修旧好。两人过去因女儿的成瘾问题形成过度依赖的关系，频繁发生争执。分开生活期间，母亲重新建立独立生活，女儿则接受心理治疗，两人逐渐认识到各自在关系中的问题，并学会尊重彼此的边界。
+
+布莱克也提醒，成年子女与父母断联后可能陷入孤立状态，因此在疏离期间建立其他人际关系和社会支持网络尤为重要。
+
+对于有意修复关系的家庭而言，重建亲情也不意味着恢复原有的相处模式。双方或须接受一些分歧无法消除、一些性格局限难以改变的现实，并通过自我反思、承担责任及调整对彼此的期待，建立更健康的关系。
+
+標籤：亲子关系、家庭、心理健康
+
+
+---
 ### 澳洲物价七年上涨28% 今年过圣诞贵了多少？
 
 *2026-12-25 21:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11?w=1200&ssl=1&quality=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
 
 生活费持续攀升，令澳大利亚民众今年过圣诞节须更加精打细算。与2019年冠病疫情暴发前相比，澳洲整体物价上涨28%，其中旅游、邮寄及交通费用涨幅显著，传统圣诞大餐和部分节日礼品的价格涨幅则相对温和。
 
@@ -686,9 +720,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 不过，部分食品和饮料的价格涨幅显著。鸡蛋价格上涨45%，牛奶上涨37%，汽水及热巧克力饮品分别上涨39%和37%。酒类饮品中，葡萄酒价格仅上涨10%，低于啤酒的27%和烈酒的30%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d&q=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367&q=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367?w=1200&ssl=1&quality=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
 
 购买圣诞礼物的开销则相对稳定，袜子和内衣裤的价格不升反降，比疫情前便宜1%，其他服装及鞋类价格受低价进口商品影响，涨幅也较小。玩具价格上涨12%，影音及电脑设备价格仅上涨3%。然而，邮寄礼物的费用却大幅上涨46%。
 
@@ -724,7 +758,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 20:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a?w=1200&ssl=1&quality=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
 
 在基督徒仅占人口约1%的日本，圣诞节并非法定假日，却是备受欢迎的节日之一。从肯德基炸鸡、草莓奶油蛋糕到情侣在灯饰下浪漫约会，日本在融合西方节庆元素与本土消费文化的过程中，发展出独具特色的圣诞传统。
 
@@ -736,9 +770,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 另一项深入日本民众生活的圣诞习俗，是享用草莓奶油蛋糕。1910年，日本糕点品牌不二家在横滨推出首款欧式水果圣诞蛋糕。创办人后来借鉴美国的草莓蛋糕，以松软的海绵蛋糕搭配鲜奶油和草莓，改良出符合日本人口味的版本，并于上世纪50年代末风靡全国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4&q=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4?w=1200&ssl=1&quality=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
 
 鲜红草莓与白色奶油的搭配，也恰好契合日本传统文化中象征喜庆的红白配色。
 
@@ -760,7 +794,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 19:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496?w=1200&ssl=1&quality=75"></div>
 
 芬兰总统斯图布说，目前没有迹象表明闯入芬兰领空的疑似俄罗斯巡航导弹是蓄意针对芬兰的。图为斯图布12月14日出席在美国佛罗里达州举行的二十国集团峰会。 （法新社）
 
@@ -780,7 +814,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 18:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
 
 俄罗斯与乌克兰达成的首轮冬季节日停火协议进入最后一天，乌克兰南部扎波罗热地区仍遭多次袭击，造成多人受伤。俄乌双方均称停火协议总体得到遵守，但互指对方违反协议。
 
@@ -792,9 +826,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 乌克兰总统泽连斯基星期四说，大部分战线保持平静，但仍有一些平民在俄军对前线地区发动的袭击中丧生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3&q=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716&q=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
 
 俄罗斯总统普京同日则说，俄乌双方总体上遵守了停火协议，但仍发生了一些轻微违规事件。
 
@@ -808,7 +842,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 18:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
 
 作为全球最繁忙的大都市之一，英国首都伦敦每逢圣诞节便仿佛按下暂停键，地铁、巴士和铁路全面停运，大部分商店关门歇业。这个独特传统既源于英国的宗教文化，也反映了民众对休息时间和家庭生活的重视。
 
@@ -822,7 +856,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9&q=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
 
 伦敦圣诞节停摆的传统并非自古就有。当地地铁和铁路运营商从上世纪六七十年代起逐步取消圣诞节服务，并利用假期开展大型维修工程。英国2004年通过立法，禁止大型商店在圣诞节营业。
 
@@ -842,7 +876,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 17:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
 
 美国总统特朗普说，他将在未来两周评估是否有必要对古巴采取军事行动，并强调美国绝不允许古巴拥有可能威胁美国安全的进攻性武器。
 
@@ -854,9 +888,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 古巴总统府星期四在社交媒体平台X发布照片，显示总统迪亚斯-卡内尔身穿军装，在首都哈瓦那听取安全事务简报。迪亚斯-卡内尔说，古巴已达到高度战备状态，但仍须进一步加强防御准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413&q=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
 
 美国今年初推翻委内瑞拉总统马杜罗的政权后，加大对古巴的施压力度，先后切断委内瑞拉对古巴的燃料供应，并扩大对古巴政府的经济制裁，导致古巴陷入严重的能源及民生危机，药品、食品等基本物资供应紧张。
 
@@ -872,7 +906,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 16:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F442e3e41b16f20e7f0e21ea06df7ad6724a8e114223af4b56089cfda1cce84a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，一名装扮成圣诞树的男子走在美国纽约街头。如今充满节庆气氛的圣诞节，直到1870年才正式成为美国联邦假日。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442e3e41b16f20e7f0e21ea06df7ad6724a8e114223af4b56089cfda1cce84a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日，一名装扮成圣诞树的男子走在美国纽约街头。如今充满节庆气氛的圣诞节，直到1870年才正式成为美国联邦假日。 （法新社）</em></p>
 
 圣诞节如今是美国最重要的节日之一，但在美国殖民时期，庆祝圣诞节一度属于违法行为。17世纪，清教徒主导的马萨诸塞湾殖民地以宗教信仰和社会秩序为由，禁止民众庆祝圣诞节长达22年。
 
@@ -886,7 +920,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc09bb74c1fc12834bc5c07f78f6844e55b706eaec527fcc817d79787beefbcdb&q=75"></div><p align="center"><em>物价上涨催生节俭风 日本圣诞蛋糕也从简</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c09bb74c1fc12834bc5c07f78f6844e55b706eaec527fcc817d79787beefbcdb?w=1200&ssl=1&quality=75"></div><p align="center"><em>物价上涨催生节俭风 日本圣诞蛋糕也从简</em></p>
 
 美国米勒斯维尔大学历史学荣休教授布雷默（Francis Bremer）指出，清教徒反对的主要是圣诞庆典中的世俗放纵行为，而马萨诸塞湾殖民地是当时新英格兰地区唯一正式颁布圣诞禁令的清教徒殖民地。
 
@@ -906,7 +940,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 15:56｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae6429311f847ca5ee3dbbf667db577de0d8524449f48f56d7de05ea2101f59f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae6429311f847ca5ee3dbbf667db577de0d8524449f48f56d7de05ea2101f59f?w=1200&ssl=1&quality=75"></div>
 
 日本当局正在调查黑客访问了哪些数据，以及有多少人受到影响，计划在查清情况后于明年1月恢复服务。 （路透社）
 
@@ -921,26 +955,6 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 这是日本今年发生的又一起网络攻击事件。随着人工智能被用于发起网络攻击，日本的网络安全也面临更大压力。
 
 標籤：日本、黑客、网络袭击
-
-
----
-### 韩国海关疑遭AI网攻 约86万旅客个资或外泄
-
-*2026-12-25 15:17｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81cd3582fa8c8d26d9fc6e8fd948390a56fbb889e121a6c08ce10744b808c2b6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-韩国关税厅披露，旅客在线申报系统疑遭网攻后，可能外泄的信息包括姓名、出生日期、随行家属人数及机组成员身份。图为11月25日，旅客在首尔明洞商圈摊位前驻足。 （法新社档案照片）
-
-韩国关税厅星期五（12月25日）通报，其旅客在线申报系统疑遭人工智能（AI）驱动网攻，估计约86万人个人数据面临外泄风险。当局暂未确认数据是否被实际读取或滥用。
-
-韩关税厅说，系统星期二（22日）监测到异常访问后已紧急阻断，入侵路径与波及范围仍在调查。可能外泄信息包括姓名、出生日期、护照号前三位、申报详情、随行家属人数及机组成员身份。
-
-官方计划通知疑似受影响者，并提请情报与网络安全机构联合检查，但未披露嫌疑人及认定动用AI的依据。
-
-近月韩国银行、金融机构、国企及法务部频遭网攻。专家警告，少干预多阶段AI智能体正加速黑客规模化渗透。
-
-標籤：韩国、人工智能、黑客入侵、旅客
 
 
 ---
@@ -2614,7 +2628,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 特朗普星期四（12月24日）说，他将在“未来两周内”决定是否有必要对古巴采取军事行动。此前有媒体报道，特朗普政府考虑在年底前动武。法新社指出，特朗普的最新表态暗示，美国可能不会在年内采取军事行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413&q=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
@@ -2642,7 +2656,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 特朗普星期四（12月24日）接受美国全国广播公司（NBC）电话采访时称，尽管上述法案可能会带来很多麻烦，但“我还是会签署它”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0&q=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
 
 中国驻美大使馆随即发出警告，称若美方不停止推进相关立法，中方将采取坚决反制措施。路透社此前也披露，若法案生效，北京正评估扩大稀土出口管制，甚至全面禁止出口的可能性。
 
@@ -2780,7 +2794,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0&q=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
 
 中国华泰证券在研报中指出，美国进一步收紧对华先进晶片及晶片制造设备出口管制，可能推高中国的算力使用成本，并制约中国晶片产能扩张。
 
@@ -2926,13 +2940,33 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
+### 韩国海关疑遭AI网攻 约86万旅客个资或外泄
+
+*2026-12-25 15:17｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81cd3582fa8c8d26d9fc6e8fd948390a56fbb889e121a6c08ce10744b808c2b6?w=1200&ssl=1&quality=75"></div>
+
+韩国关税厅披露，旅客在线申报系统疑遭网攻后，可能外泄的信息包括姓名、出生日期、随行家属人数及机组成员身份。图为11月25日，旅客在首尔明洞商圈摊位前驻足。 （法新社档案照片）
+
+韩国关税厅星期五（12月25日）通报，其旅客在线申报系统疑遭人工智能（AI）驱动网攻，估计约86万人个人数据面临外泄风险。当局暂未确认数据是否被实际读取或滥用。
+
+韩关税厅说，系统星期二（22日）监测到异常访问后已紧急阻断，入侵路径与波及范围仍在调查。可能外泄信息包括姓名、出生日期、护照号前三位、申报详情、随行家属人数及机组成员身份。
+
+官方计划通知疑似受影响者，并提请情报与网络安全机构联合检查，但未披露嫌疑人及认定动用AI的依据。
+
+近月韩国银行、金融机构、国企及法务部频遭网攻。专家警告，少干预多阶段AI智能体正加速黑客规模化渗透。
+
+標籤：韩国、人工智能、黑客入侵、旅客
+
+
+---
 ### 人口持续减少 马斯克再警告：日本正走向衰亡
 
 *2026-12-25 14:50｜联合早报*
 
 美国科技富豪马斯克星期四（12月24日）在X平台转发日本人口帖文，称日本死亡人数约为出生人数的两倍，日本正在走向衰亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69b761b91fa51c72d68fedd46686402169f7047bd004f867d760432c7e526548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/69b761b91fa51c72d68fedd46686402169f7047bd004f867d760432c7e526548?w=1200&ssl=1&quality=75"></div>
 
 育有14名子女的马斯克星期四再谈人口危机，直言日本正走向衰亡。 （法新社档案照片）
 
@@ -2954,7 +2988,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 14:26｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8816ffe95d3dd1561810347c1c06e53ab45c591b3294843ef3b3fdea07ad0e30%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>最新民调显示，MAGA阵营对AI态度呈拉锯状态，挺用者微弱领先，非MAGA特朗普选民则更排斥。图为10月7日，美国总统特朗普（中）在得克萨斯州圣安东尼奥出席中期选举造势集会。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8816ffe95d3dd1561810347c1c06e53ab45c591b3294843ef3b3fdea07ad0e30?w=1200&ssl=1&quality=75"></div><p align="center"><em>最新民调显示，MAGA阵营对AI态度呈拉锯状态，挺用者微弱领先，非MAGA特朗普选民则更排斥。图为10月7日，美国总统特朗普（中）在得克萨斯州圣安东尼奥出席中期选举造势集会。 （路透社档案照片）</em></p>
 
 最新民调显示，2028年美国总统大选前，选民对人工智能（AI）态度审慎，更倾向支持从未用过AI的候选人，为准备在新一年布局的潜在参选人敲响警钟。
 
@@ -2966,9 +3000,9 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 曾谈及个人使用AI的潜在人选首当其冲，包括即将卸任的加州州长纽森、副总统万斯、离任在即的佛州州长德桑蒂斯与硅谷选区联邦众议员康纳。唯独万斯在共和党初选中或留有一线余地。在特朗普阵营内部，自认属“ 让美国再次伟大 ”（MAGA）的选民对AI态度拉锯，非MAGA群体则更排斥。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c761138110c931e30f58f521f4c68ca95b04aa942e798c965757a3985069b13&q=75"></div><p align="center"><em>万斯保守派集会遭嘘 2028选情受考验</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c761138110c931e30f58f521f4c68ca95b04aa942e798c965757a3985069b13?w=1200&ssl=1&quality=75"></div><p align="center"><em>万斯保守派集会遭嘘 2028选情受考验</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f85ee29a157556b8ccc70fc5d625c71ed92f240b79e95b095112b4b915a889f&q=75"></div><p align="center"><em>特朗普：万斯鲁比奥若联手竞选 将无人能敌</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f85ee29a157556b8ccc70fc5d625c71ed92f240b79e95b095112b4b915a889f?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：万斯鲁比奥若联手竞选 将无人能敌</em></p>
 
 即便如此，AI未必构成绝对门槛。调查称，45%受访者表示即便候选人的AI与科技立场与己不符仍会投票，37%视之为底线。
 
@@ -2980,7 +3014,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 13:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e079791bcf69a0a45a72759ed9e8f5d7e0b25b6a7110900d647e9e9cdbe46f9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e079791bcf69a0a45a72759ed9e8f5d7e0b25b6a7110900d647e9e9cdbe46f9?w=1200&ssl=1&quality=75"></div>
 
 12月24日，NASA直播画面截图显示，美加宇航员梅农与库特里克在国际空间站外执行太空行走，尝试更换故障冷却泵。 （法新社）
 
@@ -3002,7 +3036,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 日本政府星期五（12月25日）通过2027财年预算案，防卫费逾13万亿日元，连续15年刷新纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca15bd3a6cd655754723fd71d38e32c0afbe7641fd6268d56971937c92ae1221%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca15bd3a6cd655754723fd71d38e32c0afbe7641fd6268d56971937c92ae1221?w=1200&ssl=1&quality=75"></div>
 
 日本政府12月25日通过2027财年预算案，防卫费逾13万亿日元，连续15年创新高。图为日本首相高市早苗12月18日在东京首相官邸，就内阁通过新版安保文件修订案向媒体发表讲话。 （法新社）
 
@@ -3018,11 +3052,11 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 连续四年创新高 日本新财年预算料达逾万亿新元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffef47f5c1b8cc1f240532dc0ef7d5819c108e241bffe53fcfd15b9e81beeda1d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fef47f5c1b8cc1f240532dc0ef7d5819c108e241bffe53fcfd15b9e81beeda1d?w=1200&ssl=1&quality=75"></div>
 
 日本修订安保三文件 中国军事专家称谋求先发制人打击能力
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div>
 
 防卫费连年攀升引发东京万人集会抗议及各界示警，忧高市早苗政府扩军损民生，重蹈战争覆辙。
 
@@ -3034,7 +3068,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 11:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F913014280b502d5fb75a88865daeb0a7a65b405e65c45c3c2cc7b7950b167c00%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/913014280b502d5fb75a88865daeb0a7a65b405e65c45c3c2cc7b7950b167c00?w=1200&ssl=1&quality=75"></div>
 
 日本拟将大学扩招例外范围延伸至半导体等成长产业，并探讨延长限招制度五年。图为12月21日，东京村田制作所办公室内展示的骑行机器人。 （路透社档案照片）
 
@@ -3054,7 +3088,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 10:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4bde4ee195864d30cdedf4da1fef980f76cc48ed9e435a472eac80f5381b27b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4bde4ee195864d30cdedf4da1fef980f76cc48ed9e435a472eac80f5381b27b?w=1200&ssl=1&quality=75"></div>
 
 日本五年期驻日美军分摊费创纪录达1.66万亿日元（约133亿新元），图为冲绳嘉手纳空军基地。 （路透社档案照片）
 
@@ -3076,7 +3110,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 09:57｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffff05b6d59beae59ed0348a5503c7d3f731b31eef30e78fb3c76f47763373f62%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fff05b6d59beae59ed0348a5503c7d3f731b31eef30e78fb3c76f47763373f62?w=1200&ssl=1&quality=75"></div>
 
 12月25日，悉尼勃朗特海滩掀起大浪，一名救生员在旁戒备。 （法新社）
 
@@ -3084,7 +3118,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 澳洲气象局指出，星期五（12月25日）上午悉尼沿海地区录得高达每小时117公里（约72英里）的阵风，建议公众避免前往悉尼举世闻名的海滩。在南半球盛夏期间，到海滩戏水原本是当地传统的圣诞节消遣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6fbc688d312fec35b33c49db797078889c12b0380e08a1f723ee666aa6e349e2&q=75"></div><p align="center"><em>12月25日，悉尼勃朗特海滩巨浪拍岸，几名头戴圣诞帽的女孩站在聚会警示牌前。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fbc688d312fec35b33c49db797078889c12b0380e08a1f723ee666aa6e349e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月25日，悉尼勃朗特海滩巨浪拍岸，几名头戴圣诞帽的女孩站在聚会警示牌前。（法新社）</em></p>
 
 气象局同时对新南威尔士州、维多利亚州和昆士兰州发布危险大风与巨浪预警，并预测悉尼海域将出现高达6米的巨浪。
 
@@ -3098,7 +3132,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 09:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fee51e7ff13d00f41bae0ffb164946c7c95c6ee3f257dae23cce3e214bed0c09e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee51e7ff13d00f41bae0ffb164946c7c95c6ee3f257dae23cce3e214bed0c09e?w=1200&ssl=1&quality=75"></div>
 
 美国总统特朗普周四宣称，乌克兰将很快获得美制爱国者防空导弹。图为12月15日，驻韩美军在韩国参加综合战斗指挥训练时部署的爱国者导弹。 （彭博社）
 
@@ -3120,7 +3154,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 09:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7b28f7481c289eb3a9bccbd7f996ecacffefb382cce898b93f94a93c6f8a156%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普12月24日宣称，已正式签署进口无烟煤100%关税文件，显示关税战范围进一步扩大。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7b28f7481c289eb3a9bccbd7f996ecacffefb382cce898b93f94a93c6f8a156?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普12月24日宣称，已正式签署进口无烟煤100%关税文件，显示关税战范围进一步扩大。 （路透社档案照片）</em></p>
 
 美国总统特朗普星期四（12月24日）在社媒平台Truth Social发文说，已正式签署对进口无烟煤（anthracite coal）征收100%关税的文件，称此举将带动美国煤矿繁荣发展，同时强化国家安全，并向美国煤矿工人致以节日问候。
 
@@ -3132,9 +3166,9 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 公告同时授权美国商务部长卢特尼克与贸易代表格里尔推进对外谈判。若180天内未能达成协议，或协议未能有效落实，美方保留采取进一步措施的空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0782ee2bfa45c624c25649c283bb41a65e5da02a987ce62701d4d4ec1e02f51&q=75"></div><p align="center"><em>美加“关税战”升温 特朗普在美国面临强烈反弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0782ee2bfa45c624c25649c283bb41a65e5da02a987ce62701d4d4ec1e02f51?w=1200&ssl=1&quality=75"></div><p align="center"><em>美加“关税战”升温 特朗普在美国面临强烈反弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236&q=75"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
 
 標籤：特朗普、关税、煤炭
 
@@ -3144,7 +3178,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 08:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd930611973336e8aebe8c1fc991c38f51db118df9b612c9931b9432e34c3dabe%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d930611973336e8aebe8c1fc991c38f51db118df9b612c9931b9432e34c3dabe?w=1200&ssl=1&quality=75"></div>
 
 12月24日，被称为“寒月”的年度最后一场超级月亮在印尼雅加达升起，民众在观景台赏月。 （路透社）
 
@@ -3162,7 +3196,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 07:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a3b6650f3eb1661584e9194ddea5efb96e4d12f79fa8dc032bb4c43e8ba4c52%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普12月24日在佛罗里达州棕榈滩海湖庄园，与美军官兵进行平安夜视讯通话后向记者发表讲话。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a3b6650f3eb1661584e9194ddea5efb96e4d12f79fa8dc032bb4c43e8ba4c52?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普12月24日在佛罗里达州棕榈滩海湖庄园，与美军官兵进行平安夜视讯通话后向记者发表讲话。 （法新社）</em></p>
 
 美国总统特朗普周四说，他不会否决国会刚刚通过的 晶片出口管制法案 ，尽管他对部分条款有所保留，且北京方面已发出强烈反制警告。
 
@@ -3174,44 +3208,8 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 中国外交部对此表达强烈不满。发言人郭嘉昆周四指出，相关立法严重损害双边关系，敦促美方停止将经贸与科技问题政治化、武器化，切勿推动法案实施，否则中方将采取坚决反制措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0&q=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
 
 標籤：特朗普、晶片、中美贸易
-
-
----
-### 教宗平安夜吁团结 喻今时如冷战巅峰
-
-*2026-12-25 07:29｜联合早报*
-
-教宗良十四世星期四（12月24日）晚在圣彼得大教堂主持平安夜弥撒，带领全球约14亿天主教徒迎圣诞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb42493de901cd2c774651eea725a64446aa6af6593dd8546b35fa647719d640%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-教宗良十四世（中）星期四在梵蒂冈圣彼得大教堂主持平安夜弥撒，带领全球天主教徒迎圣诞。 （路透社）
-
-星期四（12月24日）晚在圣彼得大教堂主持平安夜弥撒，带领全球约14亿天主教徒迎圣诞。
-
-他以“千头万绪”形容当前局势，把地缘政治紧张比作1960年代冷战巅峰，呼吁世人以分享、仁爱、谦卑与自我奉献回应时代。
-
-这位上任19个月的美国籍教宗，曾批评全球领导层走向，并恳请结束乌克兰、伊朗和加沙冲突。
-
-不过他此次讲道未点名战事，而是援引已故教宗保禄六世1964年圣诞文告，称当时同样处于“不亚于今时”的复杂时刻。
-
-他也感叹，人类常无力抚平自身过错，不公与欺骗造成的创伤，强调耶稣降生彰显上帝临在，助人即是侍奉上帝。
-
-教宗良十四世谈停战：谈判各方须勇于妥协以争取和平
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6930271c42e215cae2ec2dddcda53b06faa7c42e9cd982dea34b701b75b4781c&q=75"></div>
-
-教宗良十四世手术后首次公开露面 将逐步恢复公务
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9aa12e2ae3619b0a7e90f5948f1b095ed6e9ef5a97af1cc076363462808dac5&q=75"></div>
-
-弥撒前，教宗简短现身，向寒夜中在圣彼得广场看大屏幕的数千人致意，并用英语说“愿上帝保佑你们所有人”。
-
-教宗星期五将主持圣诞日弥撒，并发表《致全城与全球》（Urbi et Orbi）文告与降福。
-
-標籤：教宗、平安夜

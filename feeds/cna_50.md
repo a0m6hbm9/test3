@@ -536,7 +536,7 @@ IEA指出，這場持續中的危機正促使各國推動一系列長期政策�
 ---
 ### 芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責
 
-*2026-12-25 20:28｜更新：2026-12-25 21:53｜陳正健*
+*2026-12-25 20:28｜更新：2026-12-25 22:38｜陳正健*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x801_wmkn_7947760391_0.jpg&q=75"></div><p align="center"><em>芬蘭空軍23日在該國中部皮赫蒂普達斯與皮海耶爾維之間區域攔截一架無人機，圖為戰鬥機飛行員在攔截地點附近拍攝的現場畫面。（Ilmavoimat - The Finnish Air Force/Handout via 路透社）</em></p>
 

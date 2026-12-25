@@ -134,97 +134,23 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
-### 15 saman dikeluarkan dalam Operasi Kenderaan Perdagangan
+### Op Cegah Jenayah: Lima lelaki ditahan di Kota Samarahan
 
-*2026-12-24 14:22｜TVS*
+*2026-12-25 01:30｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T183928.573.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-SAMARAHAN-IPD-OPCEGAHJENAYAH.jpg&q=75"></div>
 
-BAU, 24 Dis: Sebanyak 15 saman dikeluarkan atas pelbagai kesalahan lalu lintas dalam Operasi Kenderaan Perdagangan sempena musim perayaan Krismas yang dijalankan Bahagian Siasatan dan Penguatkuasaan Trafik (BSPT) Ibu Pejabat Polis Daerah (IPD) Bau.
+KOTA SAMARAHAN, 25 Dis: Lima lelaki ditahan dalam Op Bersepadu Cegah Jenayah yang dilaksanakan Ibu Pejabat Polis Daerah (IPD) Kota Samarahan di sekitar daerah ini semalam.
 
-Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, operasi yang berlangsung dari jam 12.30 tengah hari hingga 2 petang semalam itu melibatkan pemeriksaan terhadap 32 kenderaan dan 35 individu di sekitar Jalan Pekan Bau, Jalan Bau-Kuching serta Jalan Bau-Lundu.
+Ketua Polis Daerah Kota Samarahan, Superintendan Mohd Irwan Hafiz Md Radzi berkata, daripada jumlah itu, tiga lelaki ditahan kerana disyaki terbabit dalam kesalahan berkaitan dadah, manakala dua lagi ditahan bagi membantu siasatan kes pecah rumah.
 
-“Seramai empat pegawai dan anggota BSPT IPD Bau terlibat dalam operasi berkenaan menerusi rondaan serta pemeriksaan di lokasi yang ditetapkan.
+“Dalam operasi berkenaan, polis turut merampas bahan disyaki syabu dengan anggaran berat kasar 1.50 gram serta beberapa barangan yang dipercayai mempunyai kaitan dengan kes pecah rumah.
 
-“Sebanyak 15 saman dikeluarkan atas pelbagai kesalahan lalu lintas, termasuk kesalahan membabitkan motosikal dan kenderaan perdagangan,” katanya dalam kenyataan hari ini.
+“Operasi yang melibatkan seramai 11 pegawai dan anggota polis itu turut menyaksikan pemeriksaan terhadap 64 kenderaan dan 74 individu,” katanya dalam kenyataan hari ini.
 
-Katanya, sepanjang operasi dijalankan, keadaan dilaporkan terkawal dengan cuaca baik dan tiada sebarang kejadian tidak diingini berlaku.
+Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu lintas hasil pemeriksaan yang dijalankan.
 
-“Sempena musim perayaan Krismas, polis turut menasihatkan pengguna jalan raya supaya merancang perjalanan lebih awal, mematuhi had laju, memastikan kenderaan berada dalam keadaan baik serta tidak memandu ketika mengantuk atau di bawah pengaruh alkohol.
-
-“Pemandu kenderaan perdagangan juga diingatkan supaya memastikan muatan dibawa dengan selamat dan tidak melebihi had yang dibenarkan,” ujarnya.
-
-Polis mengingatkan orang ramai bahawa keselamatan jalan raya merupakan tanggungjawab bersama demi memastikan setiap perjalanan berakhir dengan selamat.-TVS
-
-
----
-### Kesetiaan kepada raja dan negara perlu atasi kepentingan politik - Penganalisis
-
-*2026-12-24 14:46｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F01%2FPIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg&q=75"></div>
-
-KUALA LUMPUR, 24 Dis: Prinsip Kesetiaan kepada Raja dan Negara perlu terus menjadi pegangan setiap pemimpin serta parti politik khususnya ketika Malaysia berdepan perkembangan yang memerlukan kebijaksanaan selain kematangan kepimpinan demi menjamin kestabilan.
-
-Penganalisis Politik dan Perunding Media Datuk Anbumani Balan berkata titah Yang di-Pertuan Agong Sultan Ibrahim mengenai kepentingan kestabilan Malaysia serta kesinambungan pentadbiran perlu difahami dalam konteks tanggungjawab bersama untuk memelihara kedaulatan institusi negara.
-
-Beliau berkata kesetiaan kepada Raja dan Negara bukan sekadar ungkapan dalam Rukun Negara sebaliknya ialah prinsip asas yang perlu diterjemahkan melalui tindakan, sikap serta tanggungjawab setiap individu khususnya ketika berdepan krisis politik.
-
-“Kesetiaan kepada Raja dan Negara tidak seharusnya bersifat selektif atau dipengaruhi kepentingan politik… Yang di-Pertuan Agong ialah institusi berperlembagaan yang perlu dihormati oleh semua pihak.
-
-“Apabila Seri Paduka Baginda menyampaikan titah berkaitan kestabilan negara, semua pemimpin perlu mengambil perhatian dan menilai tanggungjawab masing-masing terhadap kepentingan rakyat serta negara… ini bukan kali pertama negara berhadapan dengan situasi seperti ini,” menurutnya dalam kenyataan hari ini.
-
-Anbumani mengulas titah Seri Paduka Baginda hari ini agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal sehingga tamat tempoh ditetapkan.
-
-Beliau berkata dalam sistem demokrasi berparlimen, perbezaan pandangan dan persaingan politik ialah perkara biasa namun ia tidak seharusnya menyebabkan prinsip kesetiaan kepada institusi Raja-Raja Melayu serta kepentingan negara diketepikan.
-
-Menyentuh mengenai perkembangan politik semasa susulan keputusan Barisan Nasional menarik sokongan terhadap Kerajaan Perpaduan, Anbumani berkata semua pihak perlu membezakan antara pendirian politik parti dengan tanggungjawab yang lebih besar terhadap negara.
-
-Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ruang muhasabah kepada semua pemimpin untuk mengamalkan politik yang lebih matang, berhemah dan bertanggungjawab.
-
-“Raja dan negara adalah asas penyatuan rakyat Malaysia… kita mungkin berbeza dari segi kaum, agama, ideologi dan fahaman politik tetapi kesetiaan kepada Raja dan Negara perlu menyatukan kita,” katanya. -TVS
-
-
----
-### Maritim patahkan cubaan seludup 155 ayam sabung di Lahad Datu
-
-*2026-12-24 14:30｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T212742.702.jpg&q=75"></div>
-
-LAHAD DATU, 24 Dis: Agensi Penguatkuasaan Maritim Malaysia (Maritim Malaysia) merampas 155 ekor ayam sabung baka Filipina yang dipercayai cuba diseludup masuk ke negara ini dalam satu operasi di perairan Kampung Sabahat, Felda Sahabat, malam tadi.
-
-Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, dalam kejadian kira-kira jam 8.25 malam itu, pasukan Maritim Zon Lahad Datu yang sedang melaksanakan rondaan menerusi Op Sejahtera 1/2022 dan Op Tiris 4.0 mengesan sebuah bot dalam keadaan mencurigakan.
-
-“Bertindak atas maklumat risikan, pasukan berkenaan segera memintas bot terbabit, namun suspek memecut ke arah daratan berhampiran Kampung Sabahat sebelum melarikan diri.
-
-“Hasil pemeriksaan menemukan 155 ekor ayam sabung baka Filipina di dalam bot berkenaan.Nilai keseluruhan rampasan membabitkan ayam sabung, bot dan enjin sangkut dianggarkan RM170,000,” katanya dalam kenyataan hari ini.
-
-Katanya, Maritim Malaysia akan terus mempergiatkan rondaan dan pemantauan di perairan negara bagi membanteras aktiviti penyeludupan serta memastikan keselamatan dan kedaulatan perairan negara sentiasa terpelihara.
-
-“Kesemua rampasan dibawa ke Jeti Pangkalan Maritim Felda Sahabat sebelum diserahkan kepada pegawai penyiasat untuk tindakan lanjut.
-
-“Pengimportan haiwan termasuk unggas ke Sabah tertakluk kepada keperluan lesen import dan pemeriksaan veterinar bagi mencegah kemasukan serta penularan penyakit haiwan,” ujarnya.
-
-Kes disiasat mengikut Akta Kastam 1967, Enakmen Haiwan 2015 (Sabah) dan Akta Binatang 1953. – TVS
-
-
----
-### Aliran trafik dijangka meningkat menjelang tengah malam ini
-
-*2026-12-24 14:30｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-70.jpg&q=75"></div>
-
-KUALA LUMPUR, 24 Dis: Aliran trafik di lebuh raya utama negara dijangka terus meningkat menjelang tengah malam ini berikutan pergerakan orang ramai pulang ke kampung bersempena dengan sambutan Hari Krismas esok serta cuti hujung minggu, di samping tempoh diskaun tol yang berakhir tengah malam ini.
-
-Jurucakap Lembaga Lebuhraya Malaysia (LLM) berkata setakat 8 malam tadi, laluan menghala ke utara sesak di kawasan Sungai Buloh, selain di Pulau Pinang membabitkan laluan selepas Plaza Tol Juru menghala ke Perai.
-
-Bagi arah selatan, beliau berkata trafik sesak dari Plaza Tol Sungai Besi menghala ke Bangi, manakala di Johor melibatkan laluan dari Kulai ke Senai susulan kerja-kerja pelebaran lebuh raya di kawasan Simpang Renggam menghala ke selatan.
-
-Bagaimanapun, aliran trafik menghala ke Pantai Timur dilaporkan lancar dan tiada sebarang insiden atau kemalangan dilaporkan berlaku.
-
-LLM turut menasihati pengguna lebuh raya supaya memandu dengan berhati-hati dan tidak tergesa-gesa semata-mata untuk mengejar tempoh diskaun tol bagi mengelakkan risiko kemalangan. -TVS
+“Operasi berkenaan bertujuan mencegah jenayah pecah rumah dan curi, selain membanteras penyalahgunaan dadah serta meningkatkan tahap keselamatan masyarakat setempat,” tegasnya. – TVS
 
 
 ---
@@ -260,7 +186,7 @@ LLM turut menasihati pengguna lebuh raya supaya memandu dengan berhati-hati dan 
 
 民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
 
 
 ---
@@ -352,33 +278,41 @@ LLM turut menasihati pengguna lebuh raya supaya memandu dengan berhati-hati dan 
 
 此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg&q=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg&q=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg&q=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
 
 
 ---
-### Op Cegah Jenayah: Lima lelaki ditahan di Kota Samarahan
+### Kesetiaan kepada raja dan negara perlu atasi kepentingan politik - Penganalisis
 
-*2026-12-25 01:30｜TVS*
+*2026-12-24 14:46｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-SAMARAHAN-IPD-OPCEGAHJENAYAH.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F01%2FPIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg&q=75"></div>
 
-KOTA SAMARAHAN, 25 Dis: Lima lelaki ditahan dalam Op Bersepadu Cegah Jenayah yang dilaksanakan Ibu Pejabat Polis Daerah (IPD) Kota Samarahan di sekitar daerah ini semalam.
+KUALA LUMPUR, 24 Dis: Prinsip Kesetiaan kepada Raja dan Negara perlu terus menjadi pegangan setiap pemimpin serta parti politik khususnya ketika Malaysia berdepan perkembangan yang memerlukan kebijaksanaan selain kematangan kepimpinan demi menjamin kestabilan.
 
-Ketua Polis Daerah Kota Samarahan, Superintendan Mohd Irwan Hafiz Md Radzi berkata, daripada jumlah itu, tiga lelaki ditahan kerana disyaki terbabit dalam kesalahan berkaitan dadah, manakala dua lagi ditahan bagi membantu siasatan kes pecah rumah.
+Penganalisis Politik dan Perunding Media Datuk Anbumani Balan berkata titah Yang di-Pertuan Agong Sultan Ibrahim mengenai kepentingan kestabilan Malaysia serta kesinambungan pentadbiran perlu difahami dalam konteks tanggungjawab bersama untuk memelihara kedaulatan institusi negara.
 
-“Dalam operasi berkenaan, polis turut merampas bahan disyaki syabu dengan anggaran berat kasar 1.50 gram serta beberapa barangan yang dipercayai mempunyai kaitan dengan kes pecah rumah.
+Beliau berkata kesetiaan kepada Raja dan Negara bukan sekadar ungkapan dalam Rukun Negara sebaliknya ialah prinsip asas yang perlu diterjemahkan melalui tindakan, sikap serta tanggungjawab setiap individu khususnya ketika berdepan krisis politik.
 
-“Operasi yang melibatkan seramai 11 pegawai dan anggota polis itu turut menyaksikan pemeriksaan terhadap 64 kenderaan dan 74 individu,” katanya dalam kenyataan hari ini.
+“Kesetiaan kepada Raja dan Negara tidak seharusnya bersifat selektif atau dipengaruhi kepentingan politik… Yang di-Pertuan Agong ialah institusi berperlembagaan yang perlu dihormati oleh semua pihak.
 
-Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu lintas hasil pemeriksaan yang dijalankan.
+“Apabila Seri Paduka Baginda menyampaikan titah berkaitan kestabilan negara, semua pemimpin perlu mengambil perhatian dan menilai tanggungjawab masing-masing terhadap kepentingan rakyat serta negara… ini bukan kali pertama negara berhadapan dengan situasi seperti ini,” menurutnya dalam kenyataan hari ini.
 
-“Operasi berkenaan bertujuan mencegah jenayah pecah rumah dan curi, selain membanteras penyalahgunaan dadah serta meningkatkan tahap keselamatan masyarakat setempat,” tegasnya. – TVS
+Anbumani mengulas titah Seri Paduka Baginda hari ini agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal sehingga tamat tempoh ditetapkan.
+
+Beliau berkata dalam sistem demokrasi berparlimen, perbezaan pandangan dan persaingan politik ialah perkara biasa namun ia tidak seharusnya menyebabkan prinsip kesetiaan kepada institusi Raja-Raja Melayu serta kepentingan negara diketepikan.
+
+Menyentuh mengenai perkembangan politik semasa susulan keputusan Barisan Nasional menarik sokongan terhadap Kerajaan Perpaduan, Anbumani berkata semua pihak perlu membezakan antara pendirian politik parti dengan tanggungjawab yang lebih besar terhadap negara.
+
+Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ruang muhasabah kepada semua pemimpin untuk mengamalkan politik yang lebih matang, berhemah dan bertanggungjawab.
+
+“Raja dan negara adalah asas penyatuan rakyat Malaysia… kita mungkin berbeza dari segi kaum, agama, ideologi dan fahaman politik tetapi kesetiaan kepada Raja dan Negara perlu menyatukan kita,” katanya. -TVS
 
 
 ---

@@ -54,19 +54,19 @@ How much attention did you pay to what happened in the world between January and
 
 
 ---
+### Couple who let a stranger in at Christmas hope their story has inspired others
+
+*2026-12-25 08:31*
+
+Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.
+
+
+---
 ### How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas
 
 *2026-12-25 00:27*
 
 From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
-### 'We're on constant combat alert': Unease near front line despite ceasefire
-
-*2026-12-24 20:56*
-
-Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
 
 
 ---

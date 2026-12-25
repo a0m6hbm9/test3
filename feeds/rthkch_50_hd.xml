@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-25T21:53:00+08:00</updated>
+  <updated>2026-12-25T22:30:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882864-20261225.htm</id>
+    <title>截至晚上9時逾114萬人次出入境　出境香港居民逾62萬人次</title>
+    <updated>2026-12-25T22:30:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882864_1_20261225223303.jpg&q=75"/>
+</p>
+<p>聖誕節假期長周末首日，截至晚上9時，本港有超過114萬5000人次出入境。（鄧穎琳攝）
+</p>
+<p>聖誕節假期長周末首日，截至晚上9時，本港有超過114萬5000人次出入境，出境人次有近74萬6000人次，入境有39萬9000多人次。 出境的香港居民有62萬6800多人次，入境的訪客有15萬3000多人次。 羅湖為最繁忙管制站，有超過20萬人次出入境。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882864-20261225.htm"/>
+    <summary>聖誕節假期長周末首日，截至晚上9時，本港有超過114萬5000人次出入境，出境人次有近74萬6000人次，入境有39萬9000多人次。 出境的香港居民有62萬6800多人次，入境的訪客有15萬3000多人次。 羅湖為最繁忙管制站，有超過20...</summary>
+    <published>2026-12-25T22:30:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882862-20261225.htm</id>
     <title>天文台料明日早晚市區最低約11度　周日早上市區最低約9度</title>
-    <updated>2026-12-25T21:53:00+08:00</updated>
+    <updated>2026-12-25T13:53:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882862_2_20261225221208.jpg&q=75"/>
 </p>
 <p>天文台預測，明日早晚市區最低氣溫約11度，新界部分地區及高地嚴寒。（施華駿攝）
@@ -672,16 +686,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882797-20261225.htm"/>
     <summary>每日搜羅本港主要報章要聞，緊貼社會動態。</summary>
     <published>2026-12-25T09:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm</id>
-    <title>金澤培：北環綫每個站點都是北都重要位置　配合規劃發展</title>
-    <updated>2026-12-25T03:01:29.805813+00:00</updated>
-    <content type="html"><![CDATA[
-<p>港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。 金澤培接受本台電視節目《廣播道會客室》訪問時表示，當港鐵規劃一個新站時，除考慮客流及社區發展，亦考慮社區接受程度等因素，才決定在哪個位置設置站點。 被問到正在屯馬綫上興建洪水橋站，鐵路加社區模式如何策劃，金澤培表示，鐵路加社區發展於數十年前只是融資模式，經過多年實踐，現時港鐵會進行詳細規劃，令車站及周邊社區得到更完善配套。而洪水橋除了住宅，亦是很大的產業園，希望車站與周邊配套能夠無縫連接，例如到產業園上班或開會，都能便利到達。 被問到未來興建新鐵路時，會否採用更多國家標準，金澤培表示，現時北環綫正採用新的香港鐵路標準，當中除參考香港現有標準，亦有參考國家標準、歐洲及國際標準等，港鐵會因應實際需要採用合適標準，相信成本及建造效率都會提升。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm"/>
-    <summary>港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。 金澤培接受本台電視節目《廣播道會客室》訪問時表示，當港鐵規劃一個新站時，除考慮客流及社區發展...</summary>
-    <published>2026-12-25T09:29:00+08:00</published>
   </entry>
 </feed>
