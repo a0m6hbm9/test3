@@ -1200,7 +1200,7 @@ Search
 
 <div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-1/
+1/2
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -1226,7 +1226,7 @@ Once classes are over, the teachers gather to talk.
 
 After school, Azizah tends to chilis she grows near her home. This additional source of income is essential to provide for her family.
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_10_WEB.jpg.webp?itok=Byj37w45"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_10_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 Night has fallen. Soon, it will be time to make dinner for her daughters.
 
@@ -2376,25 +2376,25 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 * Samet, 13 years old. © Fotohane DARKROOM * Elif, 13 years old. © Fotohane DARKROOM
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-04-WEB.jpg.webp?itok=74_iUndV"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-04-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-05-WEB.jpg.webp?itok=u0PLLY9Y"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-05-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 * Asenet, 8 years old. © Fotohane DARKROOM * Enes, 12 years old. © Fotohane DARKROOM
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-06-WEB.jpg.webp?itok=I-ccQOmM"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-06-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-07-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-08-WEB.jpg.webp?itok=Kor8Jxdk"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-08-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 Saïd, 11 years old and llknur, 7 years old.
 
 * Emir, 13 years old. © Fotohane DARKROOM * Berfin, 9 years old. © Fotohane DARKROOM
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-09-WEB.jpg.webp?itok=09G2xqUz"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-09-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-10-WEB.jpg.webp?itok=LGVY2pov"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-10-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 The world in images
 

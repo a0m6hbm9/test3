@@ -1,3 +1,23 @@
+### ABC book lovers reveal what they're reading this summer
+
+*2026-12-25 17:30｜Dee Salmin, Lisa Millar, Cassie McCullagh, Claire Nichols, Sarah L'Estrange, and Nicola Heath*
+
+Find out who wants to read the year's most talked-about book, who leans into self-help books in January, and who rips up books on holidays.
+
+標籤：Books、Arts, Culture and Entertainment、Authors、Novels、Fiction
+
+
+---
+### ABC 50/50 quiz: Regrettable 90s #1s, Trivial Pursuit and Boxing Day at the 'G
+
+*2026-12-25 17:30｜Lincoln Archer*
+
+Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
+
+標籤：Games
+
+
+---
 ### King warns of 'great harm' of new technology
 
 *2026-12-25 15:00｜Jade Macmillan*
@@ -225,23 +245,3 @@ The Victorian premier has passed three significant pieces of legislation in her 
 The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.
 
 標籤：Weather Forecasts
-
-
----
-### Indonesian church leaders raise three-finger salute before Christmas
-
-*2026-12-24 19:03｜Natasya Salim*
-
-Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.
-
-標籤：Christmas、Churches、World Politics、Christianity
-
-
----
-### Christmas special time to keep Macanese culture alive for Sydney diaspora
-
-*2026-12-24 19:00｜Nandini Dhir*
-
-For members of Sydney's Macanese community who grew up in the territory, Christmas is a chance to share the Chinese and Portuguese blend of traditions.
-
-標籤：Christmas、Cultural Identity

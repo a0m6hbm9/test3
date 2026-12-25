@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T17:00:53+00:00</updated>
+  <updated>2026-12-25T17:30:13+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -183,12 +183,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
     <title>US storms leave over 200,000 without power and travel disrupted on Christmas Day</title>
-    <updated>2026-12-25T16:19:14+00:00</updated>
-    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.
+    <updated>2026-12-25T17:30:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
-    <summary>The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.</summary>
-    <published>2026-12-25T16:19:14+00:00</published>
+    <summary>The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.</summary>
+    <published>2026-12-25T17:30:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3ewwx2r91eko</id>

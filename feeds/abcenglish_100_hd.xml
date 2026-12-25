@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T15:00:00+00:00</updated>
+  <updated>2026-12-25T17:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860</id>
+    <title>ABC book lovers reveal what they're reading this summer</title>
+    <updated>2026-12-25T17:30:00+00:00</updated>
+    <author>
+      <name>Dee Salmin, Lisa Millar, Cassie McCullagh, Claire Nichols, Sarah L'Estrange, and Nicola Heath</name>
+    </author>
+    <content type="html"><![CDATA[<p>Find out who wants to read the year's most talked-about book, who leans into self-help books in January, and who rips up books on holidays.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860"/>
+    <summary>Find out who wants to read the year's most talked-about book, who leans into self-help books in January, and who rips up books on holidays.</summary>
+    <category term="Books"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Authors"/>
+    <category term="Novels"/>
+    <category term="Fiction"/>
+    <published>2026-12-25T17:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982</id>
+    <title>ABC 50/50 quiz: Regrettable 90s #1s, Trivial Pursuit and Boxing Day at the 'G</title>
+    <updated>2026-12-25T17:30:00+00:00</updated>
+    <author>
+      <name>Lincoln Archer</name>
+    </author>
+    <content type="html"><![CDATA[<p>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982"/>
+    <summary>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.</summary>
+    <category term="Games"/>
+    <published>2026-12-25T17:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784</id>
     <title>King warns of 'great harm' of new technology</title>
@@ -318,37 +350,5 @@
     <summary>The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.</summary>
     <category term="Weather Forecasts"/>
     <published>2026-12-24T20:01:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698</id>
-    <title>Indonesian church leaders raise three-finger salute before Christmas</title>
-    <updated>2026-12-24T19:03:22+00:00</updated>
-    <author>
-      <name>Natasya Salim</name>
-    </author>
-    <content type="html"><![CDATA[<p>Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698"/>
-    <summary>Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.</summary>
-    <category term="Christmas"/>
-    <category term="Churches"/>
-    <category term="World Politics"/>
-    <category term="Christianity"/>
-    <published>2026-12-24T19:03:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/sydney-macanese-community-celebrates-cultural-mix-at-christmas/107532256</id>
-    <title>Christmas special time to keep Macanese culture alive for Sydney diaspora</title>
-    <updated>2026-12-24T19:00:00+00:00</updated>
-    <author>
-      <name>Nandini Dhir</name>
-    </author>
-    <content type="html"><![CDATA[<p>For members of Sydney's Macanese community who grew up in the territory, Christmas is a chance to share the Chinese and Portuguese blend of traditions.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/sydney-macanese-community-celebrates-cultural-mix-at-christmas/107532256"/>
-    <summary>For members of Sydney's Macanese community who grew up in the territory, Christmas is a chance to share the Chinese and Portuguese blend of traditions.</summary>
-    <category term="Christmas"/>
-    <category term="Cultural Identity"/>
-    <published>2026-12-24T19:00:00+00:00</published>
   </entry>
 </feed>

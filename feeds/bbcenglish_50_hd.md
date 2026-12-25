@@ -136,9 +136,9 @@ The victim was declared dead at the property in the Springfield area on Christma
 ---
 ### US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
-*2026-12-25 16:19*
+*2026-12-25 17:30*
 
-The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.
+The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.
 
 
 ---

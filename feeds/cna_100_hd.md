@@ -1808,7 +1808,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 20:06｜更新：2026-12-25 20:16｜曹亞沿*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000226.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北大眾捷運股份有限公司25日召開臨時董事會，通過由前新北市副市長劉和然（右2）接任董事長、前捷運工程局長李政安（左2）出任總經理。（新北捷運公司提供）中央社記者曹亞沿傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000226.jpg&q=75"></div><p align="center"><em>新北大眾捷運股份有限公司25日召開臨時董事會，通過由前新北市副市長劉和然（右2）接任董事長、前捷運工程局長李政安（左2）出任總經理。（新北捷運公司提供）中央社記者曹亞沿傳真 115年12月25日</em></p>
 
 （中央社記者 曹亞沿 、黃旭昇新北25日電）新北捷運公司今天召開臨時董事會，通過由前新北市副市長劉和然接任董事長，前新北捷運工程局長李政安出任總經理，盼借重其工程專業，讓捷運建設與營運更加緊密順暢。
 
@@ -1852,7 +1852,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 19:55｜更新：2026-12-25 21:28｜黃旭昇*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1478x900_wmkn_0_C20261225000228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市政府小內閣各一級機關首長，除副市長張麗善、交通局長邱俊龍尚未完成宣誓外，其餘皆在市長李四川（左）監誓下，於25日宣誓就職。（新北市新聞局提供）中央社記者黃旭昇傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1478x900_wmkn_0_C20261225000228.jpg&q=75"></div><p align="center"><em>新北市政府小內閣各一級機關首長，除副市長張麗善、交通局長邱俊龍尚未完成宣誓外，其餘皆在市長李四川（左）監誓下，於25日宣誓就職。（新北市新聞局提供）中央社記者黃旭昇傳真 115年12月25日</em></p>
 
 （中央社記者 黃旭昇 新北25日電）新北市副市長張麗善今天下午到市府報到，預計下星期三（30日）市政會議時補宣誓。李四川表示，張麗善當過雲林縣長，各角色應該都能夠適應，市府3名副市長也會共同治理。
 
@@ -1866,17 +1866,17 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 李四川回應中央社記者詢問表示，張麗善當過縣長，各個角色應該都能夠適應。原則上會與張麗善聊一聊，了解她希望能協助新北市府哪一部分，也會尊重她的意見。整個市政府只要副市長能協助的，3名副市長都可以共同治理，可以表達意見。（編輯：管中維）1151225
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1484x900_wmky_0_C20261225000227.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長李四川（前右2）25日受訪時被問及3名副市長如何分工時表示，會依個人專業，由副市長自己選擇要督導的局處，將先傾聽其想法與意願。而副市長本來就是團隊，也沒有特別區分一定要單獨督導哪個單位。中央社記者黃旭昇攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1484x900_wmky_0_C20261225000227.jpg&q=75"></div><p align="center"><em>新北市長李四川（前右2）25日受訪時被問及3名副市長如何分工時表示，會依個人專業，由副市長自己選擇要督導的局處，將先傾聽其想法與意願。而副市長本來就是團隊，也沒有特別區分一定要單獨督導哪個單位。中央社記者黃旭昇攝 115年12月25日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1599x900_wmky_0_C20261225000229.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市第5屆市長及各機關首長宣誓就職典禮25日舉行，法制局長楊薪頻（前左起）、社會局長許秀能、原住民族行政局長林瑋茜（Siku Yaway）、經濟發展局長盛筱蓉、秘書處長張䕒育等皆是本屆小內閣女力亮點。中央社記者黃旭昇攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1599x900_wmky_0_C20261225000229.jpg&q=75"></div><p align="center"><em>新北市第5屆市長及各機關首長宣誓就職典禮25日舉行，法制局長楊薪頻（前左起）、社會局長許秀能、原住民族行政局長林瑋茜（Siku Yaway）、經濟發展局長盛筱蓉、秘書處長張䕒育等皆是本屆小內閣女力亮點。中央社記者黃旭昇攝 115年12月25日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x743_wmky_625528268699_202612250106000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長李四川（前左3）25日宣誓就職，送別卸任市長侯友宜離開後，與副市長朱惕之（前左2）、周榆修（前右2）一起回市長室立即上工。 中央社記者黃旭昇攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x743_wmky_625528268699_202612250106000000.jpg&q=75"></div><p align="center"><em>新北市長李四川（前左3）25日宣誓就職，送別卸任市長侯友宜離開後，與副市長朱惕之（前左2）、周榆修（前右2）一起回市長室立即上工。 中央社記者黃旭昇攝 115年12月25日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x675_wmky_79346348549_202612250089000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長李四川（前排中）25日宣誓就職後，帶領新市府團隊小內閣成員，一起在市政府前合影。 中央社記者黃旭昇攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x675_wmky_79346348549_202612250089000000.jpg&q=75"></div><p align="center"><em>新北市長李四川（前排中）25日宣誓就職後，帶領新市府團隊小內閣成員，一起在市政府前合影。 中央社記者黃旭昇攝 115年12月25日</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x675_wmky_869651422549_202612250104000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長李四川（前左）25日宣誓就職，中央選舉委員會主任委員游盈隆（右站者）出席監誓。 中央社記者黃旭昇攝 115年12月25日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x675_wmky_98679031479_202612250113000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市長李四川25日宣誓就職，致詞強調市長沒有顏色與黨派，將以每天24小時的努力回報市民，並拋出「南有大巨蛋、北有科學城」等施政主軸。 中央社記者黃旭昇攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x675_wmky_98679031479_202612250113000000.jpg&q=75"></div><p align="center"><em>新北市長李四川25日宣誓就職，致詞強調市長沒有顏色與黨派，將以每天24小時的努力回報市民，並拋出「南有大巨蛋、北有科學城」等施政主軸。 中央社記者黃旭昇攝 115年12月25日</em></p>
 
 <div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmky_536264103008_202612250164000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>前雲林縣長張麗善（圖）將到新北市擔任副市長；中國國民黨籍立法委員許宇甄說，張麗善在社會福利、產業轉型、城鄉均衡及地方創生等經驗豐富，正是新北未來發展所需。 中央社記者姜宜菁攝 115年12月25日</em></p>
 
@@ -1976,7 +1976,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 18:27｜更新：2026-12-25 19:28｜曹亞沿*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1281x900_wmky_0_C20261225000218.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市校園命案事發3週年，出版社出書記錄被害少年楊承勳生命故事，25日舉行新書發表會。楊承勳父母（左1、左2）及作者范立達（右）受訪表示，盼透過這本書的記錄與反思，不要再有下個孩子受害。中央社記者曹亞沿攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1281x900_wmky_0_C20261225000218.jpg&q=75"></div><p align="center"><em>新北市校園命案事發3週年，出版社出書記錄被害少年楊承勳生命故事，25日舉行新書發表會。楊承勳父母（左1、左2）及作者范立達（右）受訪表示，盼透過這本書的記錄與反思，不要再有下個孩子受害。中央社記者曹亞沿攝 115年12月25日</em></p>
 
 （中央社記者 曹亞沿 、黃旭昇新北25日電）新北市校園命案今逢3週年，出版社出書記錄被害少年楊承勳生命故事，父母盼不再有下個孩子受害。作者說，這本書讓所有人記得楊承勳的名字與照片，「他沒有離開」。
 
@@ -2048,7 +2048,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 19:34｜更新：2026-12-25 20:31｜趙靜瑜*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1350x900_wmkn_0_C20261225000232.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新古典室內樂團推出全新製作台語歌劇「行出性命的光」，將台灣女醫師蔡阿信的傳奇人生首度搬上歌劇舞台，25日在衛武營演出，2027年將展開巡演。（新古典室內樂團提供） 中央社記者趙靜瑜傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1350x900_wmkn_0_C20261225000232.jpg&q=75"></div><p align="center"><em>新古典室內樂團推出全新製作台語歌劇「行出性命的光」，將台灣女醫師蔡阿信的傳奇人生首度搬上歌劇舞台，25日在衛武營演出，2027年將展開巡演。（新古典室內樂團提供） 中央社記者趙靜瑜傳真 115年12月25日</em></p>
 
 （中央社記者 趙靜瑜 台北25日電）新古典室內樂團推出台語歌劇「行出性命的光」，將台灣女醫師蔡阿信的傳奇人生搬上歌劇舞台。新古典室內樂團藝術總監陳欣宜表示，希望讓觀眾認識更多台灣土地的故事。
 
@@ -2072,7 +2072,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 18:54｜更新：2026-12-25 19:06｜趙靜瑜*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x1200_wmkn_0_C20261225003003.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>適逢作曲家兼指揮家吳大江（圖）逝世25週年，台北市立國樂團推出「音緣－吳大江作品音樂會」，26日將於台北市中山堂中正廳演出。（北市國提供） 中央社記者趙靜瑜傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x1200_wmkn_0_C20261225003003.jpg&q=75"></div><p align="center"><em>適逢作曲家兼指揮家吳大江（圖）逝世25週年，台北市立國樂團推出「音緣－吳大江作品音樂會」，26日將於台北市中山堂中正廳演出。（北市國提供） 中央社記者趙靜瑜傳真 115年12月25日</em></p>
 
 （中央社記者 趙靜瑜 台北25日電）從香港到台北，作曲家與指揮家吳大江是「國樂交響」開拓者，今年是吳大江逝世25週年，台北市立國樂團將推出音樂會，帶觀眾從吳大江音樂出發，探問當代國樂如何勇敢嘗試走向世界。
 
@@ -2244,7 +2244,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 17:45｜更新：2026-12-25 19:06｜蘇志畬*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1350x900_wmkn_0_C20261225000214.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>球芽基金25日舉行2026花蓮區第1階段頒獎活動，邀請花蓮出身的職棒球員張宥謙（後左黑衣者）擔任嘉賓，過去也曾領取球芽獎學金的他以自身經驗勉勵後輩。（球芽基金提供）中央社記者蘇志畬傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1350x900_wmkn_0_C20261225000214.jpg&q=75"></div><p align="center"><em>球芽基金25日舉行2026花蓮區第1階段頒獎活動，邀請花蓮出身的職棒球員張宥謙（後左黑衣者）擔任嘉賓，過去也曾領取球芽獎學金的他以自身經驗勉勵後輩。（球芽基金提供）中央社記者蘇志畬傳真 115年12月25日</em></p>
 
 （中央社記者 蘇志畬 台北25日電）球芽基金今年花蓮區第1階段頒獎活動，邀請花蓮出身的職棒球員張宥謙擔任嘉賓，過去也曾領過球芽獎學金的他以自己為例，鼓勵小球員循序漸進訓練。
 
