@@ -1,3 +1,135 @@
+### 圣诞自助餐订单增5%至10% 有顾客延后聚餐省开销
+
+*2026-12-24 21:05｜曾琬瑜*
+
+摘要：受访自助餐供应商表示，今年的圣诞订单比去年增加5%到10%，其中一家业者本月23日到25日的订单已满。不过，部分家庭和企业更精打细算。
+
+紫御餐饮公司发现，以往企业客户一般订购至少30人份的自助餐，今年则有更多企业选择分组庆祝，订购八到十人份的迷你自助餐。
+
+加东自助餐饮发现，售价200多元到300多元的配套更受欢迎，也有顾客选择在圣诞节隔天聚餐，改订最低只需168元的普通配套。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_211553.png%3Fitok%3DjcuJ9_iD&q=75"></div>
+
+紫御餐饮公司（Purple Sage）早在五六个月前就开始筹备，11月初推出圣诞菜单时就已接到订单。（图：曾琬瑜）
+
+不少人会在圣诞节期间订购自助餐，同亲朋好友欢庆佳节。受访业者表示，今年的圣诞自助餐订单比去年增加5%到10%，其中一家业者本月23日到25日的订单已满。 小型聚会的自助餐需求也有所增长。不过，部分家庭和企业今年更精打细算，有些甚至选择在圣诞节过后才聚餐，以节省开销。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_211225.png%3Fitok%3DQs3rKpVn&q=75"></div>
+
+除了食物要美味，企业讲究自助餐摆设，公司今年特别选用黑金色系作为主题。（图：曾琬瑜）
+
+从精致餐点到黑金色系的餐桌布置，紫御餐饮公司（Purple Sage）早在五六个月前就开始筹备，11月初推出圣诞菜单时就已接到订单。 公司今年推出三款自助餐菜单和两款迷你自助餐菜单，顾客也可额外订购芝士拼盘和火腿等。 公司创办人兼董事经理陈锦源观察到，以往企业客户一般订购至少30人份的自助餐，今年则有更多企业选择分组庆祝，订购八到十人份的迷你自助餐。公司从去年起也接到不少有关15人份配套的询问。 企业客户比较注重菜单搭配、餐桌布置和活动氛围，家庭顾客则倾向选择价格适中的配套。 “顾客的平均消费跟去年差不多，整体还是以中端消费为主。顾客现在会比较注重预算，但食物品质和整体体验也同样重要。” 陈锦源说，尽管过去几年食材和人力成本上涨，公司今年仍尽量吸收部分成本。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t210615.944.jpeg%3Fitok%3Dmfhy1HZ8&q=75"></div><p align="center"><em>自助餐和便当供应商加东自助餐饮（Katong Catering）除了接到企业和教堂的订单，也接到不少家庭小型聚会的订单。（图：曾琬瑜）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t210719.482.jpeg%3Fitok%3DLR9bM8GQ&q=75"></div>
+
+自助餐和便当供应商加东自助餐饮（Katong Catering）除了接到企业和教堂的订单，也接到不少家庭小型聚会的订单，其中以十人份的节庆配套较受欢迎。 公司负责人邢益盛表示，今年消费者对价格更敏感。去年售价400多元的圣诞自助餐配套售出约20套，今年至今却售出不超过八套，售价200多元到300多元的配套则更受欢迎。 今年圣诞节适逢星期五，一些顾客为了节省开销，选择在隔天（26日）聚餐，避开价格较高的圣诞配套，改订最低只需168元的普通配套。 26日的订单量同平安夜不相上下，公司甚至更早停止接受26日的订单，这在往年较为少见。 邢益盛预计，尽管较低价位配套的利润可能减少，但随着订单量增加，整体盈利仍能维持在去年的水平。
+
+面对节庆餐饮需求，两家受访业者今年都没有增派人手。 紫御餐饮公司通过调配旗下三家公司的人力及安排员工加班来应付需求，本月23日到25日的订单目前已满。 加东自助餐饮则受限于场地空间和现有人力，一旦订单达到上限，就会停止接单，以确保餐饮品质。
+
+標籤：Christmas、圣诞节、catering、purple sage、katong catering、自助餐
+
+
+---
+### 圣诞老人从天而降 俄罗斯救援人员为住院儿童送惊喜
+
+*2026-12-25 09:38｜8world*
+
+摘要：莫斯科逾50名救援和市政人员扮成圣诞老人，从儿童医院屋顶垂降，为住院儿童送上节日祝福。
+
+活动名为“新年从天而降”，已连续举办6年，是莫斯科市长“圣诞爱心树”慈善项目的一部分。
+
+圣诞老人隔窗与病童互动并表演高空动作，孩子们惊喜开心，有病童盼全世界孩子早日康复。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Frussia.jpg%3Fitok%3DDaXZIMHR&q=75"></div>
+
+莫斯科逾50名救援及市政人员化身圣诞老人，从儿童医院屋顶垂降，为住院儿童送上节日祝福。（图: 欧新社）
+
+俄罗斯莫斯科超过50名救援人员和市政服务部门工作人员化身圣诞老人，从儿童医院屋顶沿绳索垂降，为住院儿童送上节日祝福，让孩子们惊喜不已。
+
+路透社报道，这项名为“新年从天而降”的活动已在莫斯科连续举办六年，是莫斯科市长“圣诞爱心树”慈善项目的一部分，旨在为住院儿童送上节日欢乐与温暖。
+
+身穿圣诞老人服装的救援人员从高空垂降至病房窗外，向正在接受治疗的儿童挥手问好，并隔着玻璃与他们热情互动。
+
+这场别开生面的活动也出动了消防车和攀爬装备。
+
+救援人员斯卡津说，孩子们看到圣诞老人出现在窗外时非常开心，不仅与他们玩拍手游戏，还为他们鼓掌，尤其喜欢他们在空中表演的旋转动作。
+
+在莫斯科医院接受治疗的小男孩戴维说，他没想到圣诞老人不是从门口走进来，而是沿着绳索从天而降，让他大感惊喜。
+
+另一名小患者阿尔乔姆也对救援人员的表演赞叹不已。
+
+他说，自己一眼就看出这些圣诞老人是杂技高手，因为完成这些高难度动作需要非凡的技巧。
+
+標籤：Santa Claus、圣诞老人、俄罗斯、癌症、儿童
+
+
+---
+### 日本内阁批准新财政预算案 总额创新高达151万亿日元
+
+*2026-12-25 09:33｜8world*
+
+摘要：日本内阁25日批准151万7亿日元新财政预算案，规模创历来新高。
+
+新增开支用于公共投资、国防支出和临时减税，以刺激经济增长。
+
+政府计划把新发国债控制在约39万亿日元，但经济学家警告税收预测或过于乐观，利率上升也将推高偿债成本。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fscreenshot_2026-11-13_144657.png%3Fitok%3DjSSseC4t&q=75"></div><p align="center"><em>日本首相高市早苗。（图：美联社）</em></p>
+
+日本内阁批准总额高达151万7亿日元、约等于1万2170亿新元的新财政预算案，创下历来最高纪录。《路透社》报道，日本首相高市早苗领导的内阁今天（25日）批准预算案，比今年最初预算多出近30万亿日元。新增开支主要用来推动公共投资、增加国防支出，以及实施临时减税措施，以刺激经济增长。尽管开支大幅增加，日本政府还是计划把新发行的国债规模控制在39万5亿日元，履行高市早苗把借贷规模维持在40万亿日元左右的承诺。这主要是因为政府预测，随着企业盈利和工资上涨，加上通货膨胀推高税收，新财政年的税收收入将增加到99万8亿日元。不过，经济学家认为，这项预测可能过于乐观。一旦经济放缓，税收收入可能不如预期，政府将面对更大的财政压力。此外，随着利率上升，日本政府偿还债务的成本也将增加。
+
+標籤：日本、财政预算案、高市早苗、Japan、budget
+
+
+---
+### 日本北海道及东京周边等地 未来几天料迎强降雪
+
+*2026-12-25 09:30｜8world*
+
+摘要：日本气象厅预警，本季至今最强冷空气来袭，多地未来几天可能大雪，主要集中在日本海沿岸。
+
+截至26日傍晚6点的24小时内，东北和近畿降雪量可能达70公分；关东甲信包括东京或达40公分。
+
+气象厅呼吁年终假期返乡民众警惕交通中断、路面结冰和雪崩风险；寒流预计持续至新年期间。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_093003.png%3Fitok%3DI4qzVKyQ&q=75"></div><p align="center"><em>日本各地出现降雪。（图：共同社）</em></p>
+
+日本气象厅发布预警，随着本季至今最强冷空气来袭，日本多个地区未来几天可能出现大雪，降雪主要集中在日本海沿岸一带。
+
+日本《共同社》报道，适逢年终假期将至，不少民众准备返乡过节。日本气象厅呼吁公众提高警惕，留意降雪和路面结冰可能造成的交通中断，以及雪崩等风险。
+
+气象厅指出，一股低气压将在今天（25日）在日本东部太平洋沿岸形成，随后向北移动至千岛群岛附近海域，并迅速增强，促使在周末形成典型的冬季气压分布。
+
+届时，约5500米高空将有强冷空气流入，气温预计比平均水平低约10摄氏度。
+
+日本西部山阴地区至中部北陆地区的日本海沿岸，降雪可能尤其明显。平时降雪较少的太平洋沿岸部分地区也预计出现大雪，平原和山区都可能会出现积雪。
+
+当局也预计，截至明天（26日）傍晚6点的24小时内，东北部地区和近畿地区包括大阪府和京都府的降雪量可能达到70公分；北海道和北陆地区部分地方则可能达到50公分。包括东京在内的关东甲信地区，降雪量可能达到40公分。
+
+气象厅也预测，强冷空气将从年末持续笼罩日本，直到明年新年期间，至于北部和东部的日本海沿岸或将持续降雪。
+
+標籤：强降雪、heavy snow、冷空气、雪崩
+
+
+---
 ### 巴士连撞多车事件引关注 专家吁加强职业司机心理健康评估
 
 *2026-12-25 08:55｜8world*
@@ -12,7 +144,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_085405.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_085405.png%3Fitok%3DXDhh4Cgo&q=75"></div>
 
 2026年2月23日巴士连撞多车事件中肇事司机驾驶的巴士（左）以及事件中受损的车辆（右）。（图：亚洲新闻台/Alyssa Tan、社交媒体）
 
@@ -70,7 +202,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_084323.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_084323.png%3Fitok%3DhwLsIDPy&q=75"></div>
 
 澳大利亚新南威尔士州雪山地区部分地方在平安夜迎来夏季降雪，白雪覆盖当地。（图：新南威尔士州消防与救援局）
 
@@ -94,7 +226,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/2026-12-24t151500z_1107498336_rc2aepajtv35_rtrmadp_3_ukraine-crisis-ceasefire.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F2026-12-24t151500z_1107498336_rc2aepajtv35_rtrmadp_3_ukraine-crisis-ceasefire.jpg%3Fitok%3DbyycnBJt&q=75"></div>
 
 2026年12月24日，一名男子走过乌克兰境内由俄罗斯控制的顿涅茨克市一栋被摧毁的建筑。（图：路透社/Alexander Ermochenko）
 
@@ -118,7 +250,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_9.40.39_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fwhatsapp_image_2026-12-23_at_9.40.39_pm.jpeg%3Fitok%3DiAt4PeWw&q=75"></div>
 
 一辆载客巴士在中央快速公路行驶时，接连同多辆车发生碰撞。
 
@@ -174,7 +306,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/ap26341731115617.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341731115617.jpg%3Fitok%3DKgt5FOyk&q=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
 
 美国总统特朗普表示，将在未来几个星期内决定是否有必要对古巴展开军事行动，并强调不会允许古巴拥有任何可能威胁美国的攻击性武器。 特朗普昨天（24日）接受美国《全国广播公司》电话访问时说，目前还不清楚古巴是否正在制造武器，但美方将在接下来几个星期内查明情况。 针对美国的军事行动是否可能导致古巴政权更迭，特朗普表示，目前没有人知道结果。 他随后在佛罗里达州海湖庄园告诉记者，美国国务卿卢比奥一直同古巴政府沟通，并重申，古巴不能拥有任何可能对美国构成威胁的武器。 另一方面，古巴总统迪亚斯-卡内尔警告，任何针对古巴的军事攻击，都将带来严重后果。 古巴总统府昨天也发布照片，显示身穿军装的总统，在首都哈瓦那听取安全简报。 他表示，古巴军队已达到高度战备状态，但仍须进一步加强准备。 美国持续加大对古巴的施压力度，包括切断委内瑞拉向古巴供应燃油，并对古巴实施制裁，导致当地经济和民生进一步受到冲击。 随着局势升温，美军这个星期也宣布在古巴东南部关塔那摩湾海军基地附近展开演习。
 
@@ -196,7 +328,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/939744447_1742646853884434_5311418897530843706_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F939744447_1742646853884434_5311418897530843706_n.jpg%3Fitok%3Dj0A_xoaC&q=75"></div>
 
 尚达曼也附上与“长崎之钟”（The Bells of Nagasaki）有关的照片。（图：St. Kateri Institute）
 
@@ -214,30 +346,6 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 
 ---
-### 荷兰以偷拍威胁隐私为由 下令Meta停售智能眼镜
-
-*2026-12-25 07:11｜8world*
-
-摘要：荷兰法院以偷拍风险和隐私威胁为由，下令Meta立即停止在当地销售智能眼镜。
-
-法院也禁止Meta处理荷兰居民影像或用来训练AI；若下月18日起不遵守，每天可罚10万欧元。
-
-Meta坚决不同意裁决，称产品隐私保护合规并将上诉；消费者和权益组织欢迎裁决。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/2026-12-23t134935z_1899753326_rc2cpnax1aek_rtrmadp_3_netherlands-meta-smart-glasses.jpg?w=800&ssl=1&quality=75"></div>
-
-Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria）
-
-荷兰法院以智能眼镜存在偷拍风险、威胁个人隐私为理由，下令科技公司Meta立即停止在当地销售智能眼镜。 《路透社》报道，阿姆斯特丹地方法院指Meta智能眼镜的设计不显眼，加上录像指示灯无法有效提醒旁人，因此容易被用来偷拍。 法院认为，虽然使用者必须为违法行为负责，但公司也有责任确保产品具备足够的隐私保护措施。 除了禁止销售，法院也禁止Meta处理在荷兰居民的影像记录，或利用这些影像训练人工智能模型。 如果公司从下个月18日起还不遵守裁决，每天可能被罚款10万欧元，相当于约13万9000新元，罚款总额最高可达1000万欧元。 Meta过后发声明说，坚决不同意法院的裁决，认为法院错误评估了产品的运作方式和隐私保护功能，并表示将提出上诉。 公司强调，旗下智能眼镜的隐私保护措施甚至比智能手机更严格，也符合欧洲的数据保护法规。 这起案件由荷兰消费者协会和两个权益组织提出。有关组织欢迎裁决，认为科技公司不能在缺乏足够保障的情况下，把可能侵犯他人隐私的产品推出市场。
-
-標籤：Meta、智能眼镜、荷兰、Netherlands、偷拍、个人隐私、停售
-
-
----
 ### 特朗普将签法案限制中国获取AI晶片 中方警告反制
 
 *2026-12-25 06:46｜8world*
@@ -252,45 +360,11 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
 
 美国总统特朗普表示，将签署法案，进一步限制中国获取美国先进人工智能晶片。 中国随即警告将采取坚决反制措施，令美中贸易关系再添变数。 特朗普昨天（24日）接受《美国全国广播公司》的电话访问时说，这项法案可能引发许多问题，但他仍会签署。 中国驻美国大使馆随后发表声明，再次敦促美方停止把经贸和科技问题政治化，并停止推进有关法律程序，否则中方将采取坚决反制措施。 这项法案已获得美国国会参众两院通过，以加强对先进人工智能晶片和晶片制造设备的出口管制，防止相关技术流入中国。 法案也赋予美国国会更大的晶片出口监管权，并要求企业追踪晶片流向，以防止走私，同时收紧美国盟友向中国出口晶片制造设备的限制。 《路透社》早前报道，中国政府正考虑，一旦法案正式生效， 就进一步限制稀土出口 ，甚至可能全面禁止出口部分稀土产品。 分析认为，新限制可能冲击美国晶片企业的海外销售，也可能影响日本和荷兰等主要晶片制造设备供应国。 值得注意的是，美中双方刚同意把贸易休战期延长六个月。不过，美国政府官员强调，延长休战期的协议并不涵盖出口管制措施。
 
 標籤：美国、特朗普、Donald Trump、人工智能晶片、China、中国
-
-
----
-### 教宗良十四世叹国际局势复杂 吁世人团结互助
-
-*2026-12-25 06:38｜8world*
-
-摘要：教宗良十四世在平安夜圣诞子夜弥撒中，感叹国际局势复杂，呼吁世人团结互助。
-
-他促请人们以爱心、谦卑和奉献面对挑战，彼此关怀、乐于分享。
-
-教宗未直接点名国际冲突；他过去曾多次呼吁结束乌克兰、伊朗和卡萨战事。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/2026-10-22_07h13_34.png?w=800&ssl=1&quality=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：路透社）</em></p>
-
-罗马天主教教宗良十四世（Pope Leo XIV）在平安夜感叹当前国际局势复杂，并呼吁世人团结互助，以爱心和谦卑面对世界的挑战。《路透社》报道，教宗在梵蒂冈圣伯多禄大殿主持圣诞子夜弥撒，数千名信徒出席。他在弥撒开始前，走到广场向信徒问候和祝福。良十四世感叹，人类曾多次因为自身的错误、不公和欺骗造成伤害，并指人们应该彼此关怀、乐于分享，并以慈善、谦卑和奉献的精神生活。虽然教宗没有直接提到任何国际冲突，但他过去曾多次呼吁结束乌克兰、伊朗和卡萨的战事。
-
-標籤：教宗良十四世、Pope Leo XIV、平安夜弥撒、罗马天主教宗、梵蒂冈
-
-
----
-### 美国华尔街股市圣诞前夕全面上扬
-
-*2026-12-25 06:35｜8world*
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--75D3OtiM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/02/w_3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街股市。（图：路透社）</em></p>
-
-美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
-
-標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
 
 ---
@@ -308,7 +382,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/untitled_design_3_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_3_0.jpg%3Fitok%3DmB2gbMHa&q=75"></div>
 
 63岁的店主 Derrick Tan每年到了圣诞节前夕，会将店铺变成摆满各式圣诞装饰品的店铺。（图：亚洲新闻台/Lim Li Ting）
 
@@ -322,7 +396,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 Derrick说，他希望顾客走进店里时能感受到圣诞气氛，而不是像走进超市一样。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3574_0.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3574_0.jpg%3Fitok%3DgJdP0hUw&q=75"></div>
 
 店铺的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -340,7 +414,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 这个决定起初并没有获得父亲的支持。由于布置店铺需要使用大量灯饰，电费也随之增加，父亲曾多次责备他。不过，顾客反应良好，父亲后来也逐渐接受了他的经营方式。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3462_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3462_0.jpg%3Fitok%3D7oD23ciM&q=75"></div>
 
 店铺今年的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -363,38 +437,6 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 在他看来，如果要举办圣诞派对，直接邀请朋友到店里庆祝就好，因为这里的圣诞气氛更加浓厚。
 
 標籤：圣诞、芽笼、脚踏车、geylang、christmas
-
-
----
-### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
-
-*2026-12-24 23:30｜8world*
-
-摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
-
-法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
-
-Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_233022.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
-
-荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
-
-路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
-
-根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
-
-尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
-
-自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
-
-同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
-
-標籤：智能眼镜、Smart Glasses、Meta
 
 
 ---
@@ -1148,6 +1190,60 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 
 ---
+### 教宗良十四世叹国际局势复杂 吁世人团结互助
+
+*2026-12-25 06:38｜8world*
+
+摘要：教宗良十四世在平安夜圣诞子夜弥撒中，感叹国际局势复杂，呼吁世人团结互助。
+
+他促请人们以爱心、谦卑和奉献面对挑战，彼此关怀、乐于分享。
+
+教宗未直接点名国际冲突；他过去曾多次呼吁结束乌克兰、伊朗和卡萨战事。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_07h13_34.png%3Fitok%3DODzb0JgM&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：路透社）</em></p>
+
+罗马天主教教宗良十四世（Pope Leo XIV）在平安夜感叹当前国际局势复杂，并呼吁世人团结互助，以爱心和谦卑面对世界的挑战。《路透社》报道，教宗在梵蒂冈圣伯多禄大殿主持圣诞子夜弥撒，数千名信徒出席。他在弥撒开始前，走到广场向信徒问候和祝福。良十四世感叹，人类曾多次因为自身的错误、不公和欺骗造成伤害，并指人们应该彼此关怀、乐于分享，并以慈善、谦卑和奉献的精神生活。虽然教宗没有直接提到任何国际冲突，但他过去曾多次呼吁结束乌克兰、伊朗和卡萨的战事。
+
+標籤：教宗良十四世、Pope Leo XIV、平安夜弥撒、罗马天主教宗、梵蒂冈
+
+
+---
+### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
+
+*2026-12-24 23:30｜8world*
+
+摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
+
+法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
+
+Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+
+荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
+
+路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
+
+根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
+
+尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
+
+自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
+
+同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
+
+標籤：智能眼镜、Smart Glasses、Meta
+
+
+---
 ### 伊朗公开多地无人机生产画面
 
 *2026-12-24 22:25｜8world*
@@ -1164,7 +1260,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_225103.png?w=800&ssl=1&quality=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_225103.png%3Fitok%3D1ZHueC5I&q=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
 
 伊朗国家电视台展示多个生产各类无人机的车间。
 
@@ -1196,7 +1292,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/21/istock-121306620.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F21%2Fistock-121306620.jpg%3Fitok%3D4IBe1Yuu&q=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
 
 随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
 
@@ -1271,60 +1367,6 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 巴基斯坦当局今年10月宣布开伯尔-普什图省进入紧急状态，理由是省政府未能有效应对日益严重的武装活动。
 
 標籤：自杀式炸弹袭击、suicide bomb、葬礼、funeral
-
-
----
-### 欧洲五国与欧盟呼吁俄乌延长圣诞停火至明年1月8日
-
-*2026-12-24 17:51｜8world*
-
-摘要：欧洲5国和欧盟呼吁俄罗斯与乌克兰把圣诞节停火延长至明年1月8日。
-
-联合声明要求俄乌从平安夜起，在陆地、空中和海上实施全面、持续停火，并称可进一步延长。
-
-俄乌较早前同意年底和新年期间实施3轮各48小时停火，首轮已生效。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-欧洲五个国家和欧洲联盟发表联合声明，呼吁俄罗斯和乌克兰将圣诞节停火延长到明年1月8日。
-
-《法新社》报道，法国、意大利、德国、波兰和英国的领导人，以及欧盟高层官员今天（24日）在联合声明中表示，这是结束持续近五年战争的一个独特契机。
-
-他们呼吁俄乌双方从平安夜起到明年1月8日，在陆地、空中和海上实施全面、持续的停火，并表示停火期限可进一步延长。
-
-较早前 ，俄乌双方同意，在年底和新年期间实施三轮为期48小时的停火，首轮停火已正式生效。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
-### 乌克兰提议延长圣诞节停火至明年1月8日
-
-*2026-12-24 16:42｜8world*
-
-乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。他也表示，最理想的情况是停火结束后，不再恢复战争。根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
-
-摘要：乌克兰提议把原定48小时的圣诞节停火延长至明年1月8日，持续两个星期。
-
-泽连斯基表示，希望停火从圣诞节延续到明年1月的东正教圣诞节。
-
-俄乌按安排还将在元旦和东正教圣诞节期间实施短暂停火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。
-
-乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。
-
-他也表示，最理想的情况是停火结束后，不再恢复战争。
-
-根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -1722,24 +1764,12 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 
 ---
-### 晶片股走强带动 华尔街股市震荡回升
+### 美国华尔街股市圣诞前夕全面上扬
 
-*2026-12-24 09:18｜8world*
+*2026-12-25 06:35｜8world*
 
-股市动态：美国华尔街股市在反复震荡中回弹。道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--75D3OtiM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/02/w_3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街股市。（图：路透社）</em></p>
 
-摘要：美国华尔街股市震荡回弹，道指起325点，标普500和纳指也上扬。
+美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
 
-晶片类股走高带动大市，英伟达股价上扬4.4%。
-
-最新通胀数据强化市场对联储局明年进一步收紧货币政策的预期，令股市走势反复。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。
-
-交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
-
-標籤：全球股市、华尔街股市、stock market、America wall street stock
+標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数

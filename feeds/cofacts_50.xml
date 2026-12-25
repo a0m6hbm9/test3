@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-25T01:07:21.174000+00:00</updated>
+  <updated>2026-12-25T01:37:23.696000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/2fulldthvzr3j</id>
+    <title>在 YouTube 上觀看「機車待轉要走右轉車道還是直行車道？」https://youtube.com/shorts/L1StsZLVEoE?si=TVfRgg…</title>
+    <updated>2026-12-25T01:37:23.696000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>在 YouTube 上觀看「機車待轉要走右轉車道還是直行車道？」https://youtube.com/shorts/L1StsZLVEoE?si=TVfRgg_O-MZF_Ebd
+</p>]]></content>
+    <link href="https://cofacts.tw/article/2fulldthvzr3j"/>
+    <summary>在 YouTube 上觀看「機車待轉要走右轉車道還是直行車道？」https://youtube.com/shorts/L1StsZLVEoE?si=TVfRgg_O-MZF_Ebd</summary>
+    <published>2026-12-25T01:37:23.696000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/9zq8qqIBEY7yIwhp-hAi</id>
     <title>9:06</title>
@@ -1991,49 +2004,5 @@
     <link href="https://cofacts.tw/article/ujqUo6IBEY7yIwhpfgP_"/>
     <summary>e</summary>
     <published>2026-12-23T15:45:47.766000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/uTqUo6IBEY7yIwhpfgPm</id>
-    <title>若您本人正常購買,</title>
-    <updated>2026-12-24T03:59:24.456478+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>請勿繼續手動嘗試付
-</p>
-<p>款,系統將依綁定「信
-</p>
-<p>用卡/ 簽帳金融卡」自
-</p>
-<p>動扣款並寄出。
-</p>
-<p>若您本人並未授權此
-</p>
-<p>筆交易,您的 ID 帳
-</p>
-<p>號密碼可能已經外
-</p>
-<p>洩。請於 2026/12/23
-</p>
-<p>23:59 前聯絡 Apple 支
-</p>
-<p>援中心取消該筆自動
-</p>
-<p>扣款訂單。
-</p>
-<p>支援中心客服 Line:
-</p>
-<p>~@544pfrcw
-</p>
-<p>支援中心 Line ID:
-</p>
-<p>@544pfrcw
-</p>
-<p>寄件人不在你的聯絡人列表中。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/uTqUo6IBEY7yIwhpfgPm"/>
-    <summary>若您本人正常購買,</summary>
-    <published>2026-12-23T15:45:47.742000+00:00</published>
   </entry>
 </feed>

@@ -1,8 +1,28 @@
-### Two more bodies found after boating accident off Tasmania's coast
+### Who will reign supreme in our Christmas quiz tournament?
+
+*2026-12-25 02:00*
+
+Five quizzes, 50 questions ... and a partridge in a pear tree.
+
+標籤：Christmas
+
+
+---
+### Pope hopes 'peace of Christmas' will spread around the world
+
+*2026-12-25 01:53*
+
+While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.
+
+標籤：Unrest, Conflict and War、Religious Festivals、World Politics
+
+
+---
+### Breaking: Two more bodies found after boating accident off Tasmania's coast
 
 *2026-12-25 01:04*
 
-The bodies of two missing men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.
+The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.
 
 標籤：Marine Incidents
 
@@ -44,7 +64,7 @@ Declan McConchie wants the Australian government to formally declare the Reko Di
 
 Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country
 
-標籤：Weather
+標籤：Weather、Public Emergencies
 
 
 ---
@@ -225,23 +245,3 @@ Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's every
 Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
 
 標籤：Television、Arts, Culture and Entertainment、Movies、Books
-
-
----
-### Collapse of Victorian energy company referred to federal police
-
-*2026-12-24 18:30｜Elise Kinsella*
-
-Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
-
-標籤：Energy Industry、Crime
-
-
----
-### Dutch court bans sale of Meta glasses, citing privacy concerns
-
-*2026-12-24 12:59*
-
-A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.
-
-標籤：Science and Technology

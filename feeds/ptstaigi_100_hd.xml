@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.taigitv.org.tw/news</id>
   <title>公視台語台 PTS Taigi（公視基金會台語頻道）</title>
-  <updated>2026-12-24T00:00:00+00:00</updated>
+  <updated>2026-12-25T00:00:00+00:00</updated>
   <author>
     <name>公視台語台 PTS Taigi（公視基金會台語頻道）</name>
   </author>
@@ -10,6 +10,45 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.taigitv.org.tw.ico</icon>
   <subtitle>公視台語台 PTS Taigi（公視基金會台語頻道） 自動轉載 ─ 授權：版權屬公共電視文化事業基金會及公眾</subtitle>
+  <entry>
+    <id>https://www.taigitv.org.tw/news/32688</id>
+    <title>松下湖口廠頂個月火災停工 工會抗議爭取補償</title>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <author>
+      <name>「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>日本松下電器新竹湖口廠11月火燒，工廠暫時無法運作，勞資雙方補償也撨袂好勢。工會抗議，公司干焦欲提供比法定上低標準較懸一屑仔的補償，閣愛員工簽合意離職。縣府表示，已經安排明年1月開勞資爭議調解會。
+</p>]]></content>
+    <link href="https://www.taigitv.org.tw/news/32688"/>
+    <published>2026-12-25T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.taigitv.org.tw/news/32687</id>
+    <title>慶祝耶誕 泰國大象遊行、匈牙利公益馬拉松</title>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <author>
+      <name>「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>平安暝，泰國有象穿耶誕裝遊行，匈牙利有人穿耶誕裝參加公益馬拉松。佇咧加薩地區，民眾行入教堂祈禱。烏克蘭前線官兵，趁停火歇喘一下，做伙食暗頓。
+</p>]]></content>
+    <link href="https://www.taigitv.org.tw/news/32687"/>
+    <published>2026-12-25T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.taigitv.org.tw/news/32686</id>
+    <title>南非開普敦貧民窟發生大火 上千人有路無厝</title>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+    <author>
+      <name>「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>南非第二大城開普敦貧民窟火災，燒掉大約300間厝、上千人受災，好佳哉發生火災的時間逐家攏猶未睏，即時逃生，無造成任何傷亡。
+</p>]]></content>
+    <link href="https://www.taigitv.org.tw/news/32686"/>
+    <published>2026-12-25T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.taigitv.org.tw/news/32685</id>
     <title>宜蘭監所收容人做「生可可」 真材實料誠搶市</title>
@@ -487,45 +526,6 @@
 <p>臺南火車頭的公共鋼琴吸引真濟民眾去演奏，毋過臺鐵最近煞接著中華音樂著作權協會的通知，講民眾佇公開場合演奏流行樂曲，有違反著作權的疑慮，臺鐵緊急貼告示，提醒民眾愛注意。這嘛予高雄捷運決定，未來美麗島站的鋼琴，無欲閣外開放。
 </p>]]></content>
     <link href="https://www.taigitv.org.tw/news/32647"/>
-    <published>2026-12-21T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.taigitv.org.tw/news/32650</id>
-    <title>三大出版社共同聲明 煩惱AI發展衝擊出版業</title>
-    <updated>2026-12-21T00:00:00+00:00</updated>
-    <author>
-      <name>「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>臺灣的3大出版社今仔日（12/21）共同發佈聲明，強調AI的發展對出版業的衝擊，尤其政府建立「主權AI語料庫」，希望出版界免費提供授權來訓練，這恐驚會影響出版業趁錢的機制。文策院強調，會繼續溝通；學者是認為，訓練語料庫的公司佮出版社，著愛建立付費的機制。
-</p>]]></content>
-    <link href="https://www.taigitv.org.tw/news/32650"/>
-    <published>2026-12-21T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.taigitv.org.tw/news/32648</id>
-    <title>菲律賓航空馬尼拉飛福岡 艙壓異常、改歇桃園</title>
-    <updated>2026-12-21T00:00:00+00:00</updated>
-    <author>
-      <name>「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>菲律賓航空1隻對馬尼拉欲飛去日本福岡的飛行機，飛到一半，機艙內底煞出現壓力無正常的狀況，緊急降落桃園機場。佳哉171位旅客攏平安，航空公司嘛安排轉坐長榮航空的飛行機，繼續飛去日本福岡。
-</p>]]></content>
-    <link href="https://www.taigitv.org.tw/news/32648"/>
-    <published>2026-12-21T00:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.taigitv.org.tw/news/32651</id>
-    <title>12/22北半球冬節、各地風俗無仝 專家：史前人類就會觀天象</title>
-    <updated>2026-12-21T00:00:00+00:00</updated>
-    <author>
-      <name>「公視台語台（Taigi TV）官方網站，提供即時台語新聞直播、優質台語連續劇、卡通及綜藝節目。內建台語新詞辭庫與文化專</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>12/22是北半球的「冬節」，佇咧這工，各地攏有無仝的風俗。日本、韓國佮華人地區會食圓仔抑是食糜，啊若英格蘭是會佇「巨石陣」來迎接出日。
-</p>]]></content>
-    <link href="https://www.taigitv.org.tw/news/32651"/>
     <published>2026-12-21T00:00:00+00:00</published>
   </entry>
 </feed>

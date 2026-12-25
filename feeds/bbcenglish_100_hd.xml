@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T00:27:01+00:00</updated>
+  <updated>2026-12-25T01:59:32+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,6 +31,16 @@
     <published>2026-12-24T20:56:02+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
+    <title>Royal Family to attend traditional Christmas service at Sandringham</title>
+    <updated>2026-12-25T01:59:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
+    <summary>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.</summary>
+    <published>2026-12-25T01:59:32+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
     <title>'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling</title>
     <updated>2026-12-24T22:28:24+00:00</updated>
@@ -51,24 +61,14 @@
     <published>2026-12-25T00:02:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
-    <title>Spacewalk disrupted by 'finicky' connector on International Space Station</title>
-    <updated>2026-12-24T20:54:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"/>
-    <summary>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.</summary>
-    <published>2026-12-24T20:54:43+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
     <title>Storms bring flight chaos and flood warnings to US</title>
-    <updated>2026-12-24T23:14:29+00:00</updated>
+    <updated>2026-12-25T01:21:15+00:00</updated>
     <content type="html"><![CDATA[<p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o"/>
     <summary>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</summary>
-    <published>2026-12-24T23:14:29+00:00</published>
+    <published>2026-12-25T01:21:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o</id>
@@ -113,14 +113,14 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
-    <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
-    <updated>2026-12-24T15:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+    <id>https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o</id>
+    <title>Congo river floods kill dozens in Kinshasa</title>
+    <updated>2026-12-24T23:14:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
-    <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
-    <published>2026-12-24T15:31:12+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"/>
+    <summary>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.</summary>
+    <published>2026-12-24T23:14:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
@@ -131,6 +131,16 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
     <summary>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
     <published>2026-12-24T22:55:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
+    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
+    <updated>2026-12-25T01:25:04+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
+    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
+    <published>2026-12-25T01:25:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -173,16 +183,6 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T06:27:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
-    <title>Who died in 2026? Notable deaths of the year</title>
-    <updated>2026-12-24T00:09:06+00:00</updated>
-    <content type="html"><![CDATA[<p>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1j6e1w00pko"/>
-    <summary>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.</summary>
-    <published>2026-12-24T00:09:06+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
     <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
     <updated>2026-12-24T02:24:17+00:00</updated>
@@ -191,6 +191,16 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
     <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
     <published>2026-12-24T02:24:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
+    <title>Spacewalk disrupted by 'finicky' connector on International Space Station</title>
+    <updated>2026-12-24T20:54:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"/>
+    <summary>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.</summary>
+    <published>2026-12-24T20:54:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
@@ -213,6 +223,16 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
+    <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
+    <updated>2026-12-24T15:31:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
+    <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
+    <published>2026-12-24T15:31:12+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
     <title>Sharon Osbourne donation feeds hundreds at Christmas meal</title>
     <updated>2026-12-24T17:40:07+00:00</updated>
@@ -231,26 +251,6 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"/>
     <summary>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.</summary>
     <published>2026-12-24T19:16:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rrxpgqpnro</id>
-    <title>Medal thieves are scum of the earth, MP Carns says</title>
-    <updated>2026-12-24T12:32:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rrxpgqpnro"/>
-    <summary>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".</summary>
-    <published>2026-12-24T12:32:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crpddvjpyx50o</id>
-    <title>Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover</title>
-    <updated>2026-12-24T15:28:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o"/>
-    <summary>Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.</summary>
-    <published>2026-12-24T15:28:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

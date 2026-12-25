@@ -14,6 +14,14 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 
 
 ---
+### Royal Family to attend traditional Christmas service at Sandringham
+
+*2026-12-25 01:59*
+
+The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
+
+
+---
 ### 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling
 
 *2026-12-24 22:28*
@@ -30,17 +38,9 @@ Could sudden change come more quickly than anyone thinks, asks the BBC's world a
 
 
 ---
-### Spacewalk disrupted by 'finicky' connector on International Space Station
-
-*2026-12-24 20:54*
-
-Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
-
-
----
 ### Storms bring flight chaos and flood warnings to US
 
-*2026-12-24 23:14*
+*2026-12-25 01:21*
 
 Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 
@@ -78,11 +78,11 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### At least 19 people killed in suicide bombing at Pakistan funeral
+### Congo river floods kill dozens in Kinshasa
 
-*2026-12-24 15:31*
+*2026-12-24 23:14*
 
-Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
 
 
 ---
@@ -91,6 +91,14 @@ Local media reports suggest the death toll from the explosion in the Khyber Pakh
 *2026-12-24 22:55*
 
 The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+
+
+---
+### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
+
+*2026-12-25 01:25*
+
+How much attention did you pay to what happened in the world between January and March 2026?
 
 
 ---
@@ -126,19 +134,19 @@ All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas cross
 
 
 ---
-### Who died in 2026? Notable deaths of the year
-
-*2026-12-24 00:09*
-
-A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
-
-
----
 ### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
 
 *2026-12-24 02:24*
 
 December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+
+
+---
+### Spacewalk disrupted by 'finicky' connector on International Space Station
+
+*2026-12-24 20:54*
+
+Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
 
 
 ---
@@ -158,6 +166,14 @@ Exceptionally mild weather could see temperature records broken in parts of the 
 
 
 ---
+### At least 19 people killed in suicide bombing at Pakistan funeral
+
+*2026-12-24 15:31*
+
+Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+
+
+---
 ### Sharon Osbourne donation feeds hundreds at Christmas meal
 
 *2026-12-24 17:40*
@@ -171,22 +187,6 @@ More than 300 people have been served a free Christmas eve meal at Birmingham's 
 *2026-12-24 19:16*
 
 Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
-
-
----
-### Medal thieves are scum of the earth, MP Carns says
-
-*2026-12-24 12:32*
-
-Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
-
-
----
-### Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
-
-*2026-12-24 15:28*
-
-Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
 
 
 ---

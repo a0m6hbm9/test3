@@ -1,3 +1,11 @@
+### SBS廣東話新聞 (2026 年 12 月 25 日)
+
+*2026-12-25 12:13*
+
+2026 年 12 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？
 
 *2026-12-24 18:30*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 11:15*
 
 2026 年 12 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【41%中國製造】澳洲11月中國製新車銷量按年倍增
-
-*2026-12-14 11:02*
-
-澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese

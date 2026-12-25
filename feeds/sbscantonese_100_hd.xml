@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-24T18:30:00+11:00</updated>
+  <updated>2026-12-25T12:13:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sbs-cantonese-news-20261225/ojbw1dd2x</id>
+    <title>SBS廣東話新聞 (2026 年 12 月 25 日)</title>
+    <updated>2026-12-25T12:13:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sbs-cantonese-news-20261225/ojbw1dd2x"/>
+    <summary><![CDATA[2026 年 12 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-25T12:13:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/smart-glasses-data-breaches-tipping-point-for-australians-privacy/0420amuju</id>
     <title>Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-new-bulletin-20261214/aeozhce82"/>
     <summary><![CDATA[2026 年 12 月 14 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-14T11:15:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-china-built-new-car-sales-november-2026/8fih1rw1r</id>
-    <title>【41%中國製造】澳洲11月中國製新車銷量按年倍增</title>
-    <updated>2026-12-14T11:02:00+11:00</updated>
-    <content type="html"><![CDATA[<p>澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-china-built-new-car-sales-november-2026/8fih1rw1r"/>
-    <summary><![CDATA[澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-14T11:02:00+11:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T01:04:36+00:00</updated>
+  <updated>2026-12-25T02:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,13 +11,37 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316</id>
+    <title>Who will reign supreme in our Christmas quiz tournament?</title>
+    <updated>2026-12-25T02:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Five quizzes, 50 questions ... and a partridge in a pear tree.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316"/>
+    <summary>Five quizzes, 50 questions ... and a partridge in a pear tree.</summary>
+    <category term="Christmas"/>
+    <published>2026-12-25T02:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606</id>
+    <title>Pope hopes 'peace of Christmas' will spread around the world</title>
+    <updated>2026-12-25T01:53:12+00:00</updated>
+    <content type="html"><![CDATA[<p>While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606"/>
+    <summary>While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Religious Festivals"/>
+    <category term="World Politics"/>
+    <published>2026-12-25T01:53:12+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568</id>
-    <title>Two more bodies found after boating accident off Tasmania's coast</title>
+    <title>Breaking: Two more bodies found after boating accident off Tasmania's coast</title>
     <updated>2026-12-25T01:04:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The bodies of two missing men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.
+    <content type="html"><![CDATA[<p>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568"/>
-    <summary>The bodies of two missing men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.</summary>
+    <summary>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.</summary>
     <category term="Marine Incidents"/>
     <published>2026-12-25T01:04:36+00:00</published>
   </entry>
@@ -65,6 +89,7 @@
     <link href="https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434"/>
     <summary>Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country</summary>
     <category term="Weather"/>
+    <category term="Public Emergencies"/>
     <published>2026-12-24T22:30:10+00:00</published>
   </entry>
   <entry>
@@ -327,31 +352,5 @@
     <category term="Movies"/>
     <category term="Books"/>
     <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
-    <title>Collapse of Victorian energy company referred to federal police</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Elise Kinsella</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
-    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.</summary>
-    <category term="Energy Industry"/>
-    <category term="Crime"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098</id>
-    <title>Dutch court bans sale of Meta glasses, citing privacy concerns</title>
-    <updated>2026-12-24T12:59:33+00:00</updated>
-    <content type="html"><![CDATA[<p>A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"/>
-    <summary>A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.</summary>
-    <category term="Science and Technology"/>
-    <published>2026-12-24T12:59:33+00:00</published>
   </entry>
 </feed>

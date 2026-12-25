@@ -1,6 +1,6 @@
 ### 巫统1月9日召开特大 · 就元首谕旨作政策决定
 
-*2026-12-24 16:32｜BERNAMA*
+*2026-12-25 09:48｜BERNAMA*
 
 巫统1月9日召开特大 · 就元首谕旨作
 
@@ -82,7 +82,7 @@ Left and right controls
 ---
 ### 元首再度谕令正副部长留任·确保联邦政府完成本届任期
 
-*2026-12-24 11:00｜BERNAMA*
+*2026-12-25 09:50｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8&q=75"></div>
 
@@ -154,7 +154,7 @@ Left and right controls
 ---
 ### 佐哈里遵从元首谕旨 · 继续服务至任期届满
 
-*2026-12-24 15:05｜BERNAMA*
+*2026-12-25 09:49｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0&q=75"></div>
 

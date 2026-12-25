@@ -64,7 +64,7 @@ Published 24 December 2026 2:16 pm
 
 Published 24 December 2026 1:05 pm
 
-Updated 21 hrs ago, 2:50 pm
+Updated 22 hrs ago, 2:50 pm
 
 澳洲聯邦警察 (AFP) 主導的澳洲反剝削兒童中心 (ACCCE) 推出「聖誕科技檢查」指引，提醒家長及照顧者檢查孩子的新舊電子產品，尤其要留意家長監護、私隱及網上通訊功能。
 
@@ -108,7 +108,7 @@ Updated 21 hrs ago, 2:50 pm
 
 Published 24 December 2026 12:49 pm
 
-Updated 21 hrs ago, 2:55 pm
+Updated 22 hrs ago, 2:55 pm
 
 美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
 
@@ -132,47 +132,13 @@ Updated 21 hrs ago, 2:55 pm
 
 
 ---
-### 反猶主義特使促監察公營傳媒對以色列加沙報道
-
-*2026-12-23 16:13*
-
-調查反猶主義與社會凝聚力的皇家委員會，上周提交報告後，反猶主義特使作出回應，表示不同意部份建議。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8a%2F6d%2F8f116e2a469a85aa6eee5fb86060%2Fpeople.png&q=75"></div><p align="center"><em>Jillian Segal ABC SBS</em></p>
-
-西格爾建議對兩間公營傳媒有關以色列和加沙的報道，進行獨立檢討，並對未來的報道設立外部監察專員。
-
-Published 23 December 2026 4:13 pm
-
-Updated 2 days ago, 6:03 pm
-
-針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，12 月 18 日最終報告，提出 74 項建議。
-
-報告中，聯邦政府的對抗反猶主義特使西格爾 (Jillian Segal) 提出建議，對兩間公營傳媒 ABC 和 SBS 有關以色列和加沙的報道，進行獨立檢討，最終沒有被接納。
-
-報告指，兩間機構仍是澳洲最值得信賴的新聞和資訊來源。「無論特使，還是公眾意見中出現的任何觀點，都沒有對公共廣播機構報道存在的反猶主義、對猶太人的不敏感或缺乏平衡，表示任何擔憂。」
-
-報告也拒絕特使對公營傳媒設立外部監察專員的提議，認為沒有證據表明相關報道存在偏見，額外監督可能損害民眾對兩間機構獨立性的看法。
-
-西格爾在報告發表後，首次受訪作出回應，表示不同意報告的上述意見。「他們需要做到最好。不應該固步自封，應該不斷反思和提升自己。」
-
-「皇家委員會調查投訴，沒有發現任何偏見或處理投訴過程中缺乏獨立性。但這是另一個問題。」
-
-她認為相關機構可自行委託外部檢討，舉例英國廣播公司 (BBC) 也有對以哈戰爭的報道進行檢討。她相信有關傳媒的問題「持續存在分歧」。
-
-ABC 和 SBS 沒有對報告和上述訪問作出回應。
-
-另外，西格爾認同報告整體上「非常重要且具有權威性」，但當局落實建議時，需要在網上平台監管、槍支回購等方面加強。有部份自由黨政界人士批評報告「存在嚴重缺陷」，形容為「粉飾太平」。
-
-
----
 ### 【上訴失敗】涉培訓中國軍機師 澳籍前美軍機師已引渡美國受審
 
 *2026-12-21 16:59*
 
 涉嫌非法培訓中國軍方機師的澳洲籍前美軍飛行教官杜根 (Daniel Duggan)，經歷長達四年引渡法律攻防後，由澳洲正式引渡赴美，就軍備管制及洗錢等多項聯邦刑事控罪受審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F59%2Ff6ed5ab140a9bd60832cfea3430b%2F20240524182662914100-original.jpg&q=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/40/59/f6ed5ab140a9bd60832cfea3430b/20240524182662914100-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
 
 杜根 (Daniel Duggan) 妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲。 Source: AAP / Bianca De Marchi
 
@@ -208,7 +174,7 @@ Published 21 December 2026 4:59 pm
 
 生活成本壓力依然沉重，但有調查顯示，未有影響澳洲人 2027 年假期的外遊計劃。比較機票價格、住宿費用及匯率後，哪些旅遊目的地能在 2027 年脫穎而出？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F7c%2F4f%2F6d0a4e124a02a3c0818b4c80f34d%2Fgettyimages-550859205.jpg&q=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/7c/4f/6d0a4e124a02a3c0818b4c80f34d/gettyimages-550859205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An aerial shot of a small city among trees and the water.</em></p>
 
 有旅遊公司指出，斯里蘭卡是其中一個性價比較高的旅遊目的地。 Source: Getty / Tuul & Bruno Morandi
 
@@ -230,7 +196,7 @@ Skyscanner 根據經濟艙票價趨勢作出的分析，發現多個目的地機
 
 以墨西哥城居首，機票價格按年跌 27%；其次是新西蘭漢密爾頓下跌 23%、加拿大滿地可跌 19%、日本沖繩按年跌 16%，以及奧地利維也納下跌 14%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F41%2F6e%2Fa87b293f40a2b37462ef7dff1190%2Fexpedia-best-value-destinations.png&q=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/41/6e/a87b293f40a2b37462ef7dff1190/expedia-best-value-destinations.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A graph showing the travel destinations that have dropped in flight cost.</em></p>
 
 機票跌幅較大十個目的地。 Source: SBS
 
@@ -274,7 +240,7 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/48/96/1aaef1244ab889aa5424fecfec27/gettyimages-827446462.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
 
 聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
 
@@ -334,7 +300,7 @@ Updated 21 December 2026 5:27 pm
 
 維州選舉創下歷史，一名年僅 19 歲大學生成功當選，成為澳洲聯邦或州議員中，歷來最年輕，亦標誌綠黨勢力進一步擴展至工薪階層聚居的地區。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F01%2F7b%2F395d40864e7d8f1778d729fff2a8%2F20261213186313748642-original.jpg&q=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/01/7b/395d40864e7d8f1778d729fff2a8/20261213186313748642-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman wearing a pink headscarf speaks to the media. There are two women in the background.</em></p>
 
 綠黨的納西姆 (Maryam Nasim) 贏得 Broadmeadows 選區議席，成為澳洲聯邦或州議員中歷來最年輕。 Source: AAP / Jay Kogler
 
@@ -356,7 +322,7 @@ Published 14 December 2026 11:10 am
 
 在 Broadmeadows 長大的綠黨上議院議員格雷-巴貝里奧 (Anasina Gray-Barberio) 表示，納西姆創下的歷史勝利，反映多元文化社區的力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Faa%2F29%2Feba0442e4199a5b4f430f3becdd2%2F20261213181987408592-original.jpg&q=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/aa/29/eba0442e4199a5b4f430f3becdd2/20261213181987408592-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A woman in a pink headscarf speaks to the media at a press conference on a suburban street.</em></p>
 
 納西姆 (Maryam Nasim) 表示，今次勝選向與她背景相似的年輕人證明，他們「理應在政壇佔一席位」。 Source: AAP / Jay Kogler
 
@@ -388,7 +354,7 @@ Published 14 December 2026 11:10 am
 
 一名男子被指為中國政府從事間諜活動，包括監視澳洲官員和香港民主活動人士，因涉嫌外國干預罪行被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcb%2F2a%2F3722033a4825b3931cc1edaeb73d%2Fspy-presser.jpg&q=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/cb/2a/3722033a4825b3931cc1edaeb73d/spy-presser.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A police officer speaks at a press conference. The Australian Federal Police logo is behind her.</em></p>
 
 聯邦警察負責國家安全的副警務處長西雷克。 Source: AAP / Mick Tsikas
 
@@ -424,7 +390,7 @@ Published 8 December 2026 5:26 pm
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/74/d6/1a05218b497e921f1500b783a623/untitled.jpg?w=1200&ssl=1&quality=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -458,7 +424,7 @@ Published 20 August 2026 3:04 pm
 
 2026年，澳大利亚政坛经历多重挑战与变化。从邦迪恐怖袭击的政治余波、联邦自由党党魁更迭，到一国党支持率持续攀升，生活成本、住房危机和移民政策成为全年政治辩论的焦点。与此同时，联邦政府推动天然气供应、网络安全及残障保障等多项改革。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F6c%2F8b77220d449b9d9bdbf0d99c585e%2Fmajor-moments-2026-lead-img.png&q=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6b/6c/8b77220d449b9d9bdbf0d99c585e/major-moments-2026-lead-img.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
 
 SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 Source: Getty, AAP
 
@@ -628,7 +594,7 @@ Updated 23 December 2026 9:13 am
 
 澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2a%2Fd8%2F800490fd458b8aa4de2ce039b07b%2F20231224001881622757-original.jpg&q=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
 
 2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
 
@@ -638,7 +604,7 @@ Updated 22 December 2026 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F08%2F13%2F55a05a6c40d7bebace1b633694cc%2F20230120001754572442-originalwoolworths.jpg&q=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
 
 Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
 
@@ -646,7 +612,7 @@ Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下
 
 昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F62%2F9d%2Faf76f4e041309d93fff282ea9585%2Fcoles-faces-the-accc-in-court-aap.jpg&q=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
 
 Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
 
@@ -654,7 +620,7 @@ Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAG
 
 昆州、新州、維州、首都領地、塔州、西澳及北領地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbe966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg&q=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
 
 聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
 
@@ -662,7 +628,7 @@ Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先
 
 北領地、塔州及首都領地沒有 Aldi 分店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fhanif_rahimi_iga_-4.jpg&q=75"></div><p align="center"><em>Hanif Rahimi</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
 
 IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
 
@@ -672,33 +638,67 @@ IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有�
 
 不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2F3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg&q=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
 
 Kmart 聖誕節及新年假期營業時間。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Ftarget.jpg&q=75"></div><p align="center"><em>Target will be restructured</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
 
 Target 分店營業時間各有不同。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbigw.jpg&q=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
 
 消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
 
 Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fmyer_0.jpg&q=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
 
 Myer 假期調整分店營業時間。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2F21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg&q=75"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
 
 Westfield 分店於聖誕節全部休息。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fnsw_campbelltown_bunnings_has_a_covid_infected_case.jpg&q=75"></div><p align="center"><em>Bunnings store</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
 
 Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
 
 Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
+
+
+---
+### 反猶主義特使促監察公營傳媒對以色列加沙報道
+
+*2026-12-23 16:13*
+
+調查反猶主義與社會凝聚力的皇家委員會，上周提交報告後，反猶主義特使作出回應，表示不同意部份建議。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8a%2F6d%2F8f116e2a469a85aa6eee5fb86060%2Fpeople.png&q=75"></div><p align="center"><em>Jillian Segal ABC SBS</em></p>
+
+西格爾建議對兩間公營傳媒有關以色列和加沙的報道，進行獨立檢討，並對未來的報道設立外部監察專員。
+
+Published 23 December 2026 4:13 pm
+
+Updated 2 days ago, 6:03 pm
+
+針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，12 月 18 日最終報告，提出 74 項建議。
+
+報告中，聯邦政府的對抗反猶主義特使西格爾 (Jillian Segal) 提出建議，對兩間公營傳媒 ABC 和 SBS 有關以色列和加沙的報道，進行獨立檢討，最終沒有被接納。
+
+報告指，兩間機構仍是澳洲最值得信賴的新聞和資訊來源。「無論特使，還是公眾意見中出現的任何觀點，都沒有對公共廣播機構報道存在的反猶主義、對猶太人的不敏感或缺乏平衡，表示任何擔憂。」
+
+報告也拒絕特使對公營傳媒設立外部監察專員的提議，認為沒有證據表明相關報道存在偏見，額外監督可能損害民眾對兩間機構獨立性的看法。
+
+西格爾在報告發表後，首次受訪作出回應，表示不同意報告的上述意見。「他們需要做到最好。不應該固步自封，應該不斷反思和提升自己。」
+
+「皇家委員會調查投訴，沒有發現任何偏見或處理投訴過程中缺乏獨立性。但這是另一個問題。」
+
+她認為相關機構可自行委託外部檢討，舉例英國廣播公司 (BBC) 也有對以哈戰爭的報道進行檢討。她相信有關傳媒的問題「持續存在分歧」。
+
+ABC 和 SBS 沒有對報告和上述訪問作出回應。
+
+另外，西格爾認同報告整體上「非常重要且具有權威性」，但當局落實建議時，需要在網上平台監管、槍支回購等方面加強。有部份自由黨政界人士批評報告「存在嚴重缺陷」，形容為「粉飾太平」。
 
 
 ---

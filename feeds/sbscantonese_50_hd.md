@@ -1,3 +1,11 @@
+### SBS廣東話新聞 (2026 年 12 月 25 日)
+
+*2026-12-25 12:13*
+
+2026 年 12 月 25 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？
 
 *2026-12-24 18:30*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 18:58*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【AI網絡攻擊第二波】零破綻電郵與仿聲騙案將急增？
-
-*2026-12-18 16:10*
-
-本地企業及政府部門持續遭受網絡攻擊，導致客戶資料被盜，有人工智能專家擔心，黑客針對小市民個人網騙與身份盜用的第二波攻勢，將在人工智能下，變得更頻密及危險。 #sbsaudiopodcast #sbscantonese #cantonese

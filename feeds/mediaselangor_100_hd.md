@@ -1,3 +1,77 @@
+### 拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾
+
+*2026-12-25 02:04｜Nadiah Zamlus*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d0e37ee599a221e0fb16d0e4c7868e13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
+
+（莎阿南25日讯）为有效降低沿海地区的水灾发生问题，截至目前，雪兰莪州共展开26项、总长81.48公里的海岸防洪堤提升工程，涉及拨款超过2亿3200万令吉。
+
+雪州水利灌溉局（JPS）指出，其中15项工程为通过联邦政府及州政府，在第一雪州计划（RS-1）及第13大马计划（RMKe-13）下拨款落实，涉及总额为1亿98万令吉。
+
+当局表示，上述工程涉及总长40.33公里的海岸防洪堤提升项目，其中13项工程已竣工，其余两项仍在施工中。
+
+此外，雪州政府也批准拨款1亿3150万令吉，在第二雪州计划（RS-2）下落实11项工程，涉及总长41.15公里的海岸防洪堤。
+
+当局接受《雪兰莪媒体》访问时说，落实上述工程乃雪州政府持续加强沿海地区的防护能力，以及降低州内沿海地区水灾风险的努力之一。
+
+除了采取长期的防灾措施外，JPS也积极展开保养及维修工程，确保高风险区的海岸防护设施，始终保持良好运作。
+
+该局提及，雪州沿海地区的防洪堤及堤坝整体情况，仍处于可控范围，各县分局官员也会定期展开巡视及检查工作。
+
+“一旦发现任何损坏情况将进行汇报及评估，以决定采取维修或结构加固措施，并优先处理高风险地区。”
+
+此前，巴生县灾难管理委员会指出，巴生港口监测站的海水水位，预计于12月25日达5.1米的最高水位，而26日及27日的水位则预计将维持在4.9至5.0米的高位。
+
+標籤：海岸线、防洪堤、提升工程、雪州政府
+
+
+---
+### 雪一民宅沦走私香烟分销中心 警起获478万香烟·一男子落网
+
+*2026-12-25 01:49｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d23a43413f27a44a0eabfabc3c660dd2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪一民宅沦走私香烟分销中心 警起获478万香烟·一男子落网</em></p>
+
+（莎阿南25日讯）警方昨日透过“獠牙行动1”（Op Taring Alpha 1），突击搜查布特拉高原一间民宅，起获2862箱总值逾478万令吉的走私香烟。
+
+野生动物罪案局与情报特别调查小组（WCB/PSK） 指挥官拿督莫哈末扎基阿沙指出，警方于中午12时48分展开突击行动，逮捕了一名疑似负责运送香烟的27岁本地男子。
+
+他表示，警方在有关民宅内搜出各品牌的白香烟，共计57万2400支，相当于2862箱，总值超过478万令吉。
+
+他说，初步调查发现，有关民宅疑从约7个月前开始，被用作香烟收集及分类中心，以便将香烟分销至海外市场。
+
+“嫌犯及起获的物品，已移交给梳邦再也警区总部刑事调查组，以采取进一步行动及展开调查。”
+
+“此次行动之取得成功，乃马来西亚皇家警察持续打击走私及分销未缴税货品活动的努力之一，防止有关活动影响国家税收。”
+
+他强调，警方将继续采取严厉行动，识别并瓦解相关犯罪集团的网络，目前警方已援引1967年关税法令第135（1）（d）条文，调查此案。
+
+標籤：走私香烟、獠牙行动、民宅、布特拉高原
+
+
+---
+### MPAJ提升AU2美食中心 打造更整洁舒适用餐环境
+
+*2026-12-25 01:29｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/599b832fb37a152113f846caabb79422.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MPAJ提升AU2美食中心 打造更整洁舒适用餐环境</em></p>
+
+（莎阿南24日讯）安邦再也市议会（MPAJ）已于9月25日完成乌鲁冷岳AU2（联邦土地发展局）美食中心的基础设施提升工程，耗资48万5680令吉。
+
+MPAJ通过脸书发文指出，这项工程由房屋及地方政府部（KPKT）拨款资助。
+
+工程范围包括维修排水沟及排水槽系统、铺设混凝土地面、兴建周界围墙、改善行人通道，以及设置垃圾处理区。
+
+MPAJ表示，工程旨在提升排水系统效率、改善基础设施，并建立更有系统的固体废料管理方式。
+
+这项提升工程也致力于加强场地卫生与安全水平，为商贩及访客提供更舒适的环境。
+
+有关工程是MPAJ“设施焕新：公共设施改革”计划的一部分，旨在提升公共基础设施质量，打造更清洁、整齐及有序的美食中心，改善安邦再也社区的生活环境。
+
+標籤：MPAJ、美食中心
+
+
+---
 ### 维护多元社会和谐 阿米鲁丁吁各族持续相互尊重
 
 *2026-12-25 01:15｜雪兰莪媒体团队*
@@ -144,7 +218,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 12:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/4c9098f15ae08b8a1ffff1edfca18c35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F4c9098f15ae08b8a1ffff1edfca18c35.jpg&q=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
 
 （莎阿南24日讯）截至今日傍晚6时30分，雪兰莪州有一个河流监测站的水位超过危险水平，另有5个监测站达到警戒水平。
 
@@ -174,7 +248,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 75岁退休教师误信脸书股票投资广告，分批汇款98万7782令吉入3个银行户头，无法提取盈利才惊觉受骗。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d346911e41690e7ccc3096340f78bde0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>退休教师误信脸书股票广告 被骗近99万令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd346911e41690e7ccc3096340f78bde0.png&q=75"></div><p align="center"><em>退休教师误信脸书股票广告 被骗近99万令吉</em></p>
 
 （莎阿南24日讯）一名退休教师误信脸书上的股票投资广告，被拉入WhatsApp群组并按指示点击不明连结后，分批将近99万令吉汇入3个银行户头，直到无法提取所谓的盈利，才惊觉受骗。
 
@@ -198,7 +272,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:31｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5dc951de57d740f7baae3283c88b5bf1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>锂电池设备疑引发机舱冒烟 印尼客机紧急折返</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5dc951de57d740f7baae3283c88b5bf1.jpg&q=75"></div><p align="center"><em>锂电池设备疑引发机舱冒烟 印尼客机紧急折返</em></p>
 
 （雅加达24日讯）一架飞往印尼雅加达的客机因机舱内冒烟，被迫折返东爪哇省泗水，所幸所有乘客均安全。
 
@@ -226,9 +300,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:12｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/7c27a99b8ab83b2e3060cc345b9277e7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华吁国人互相尊重珍视多元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F7c27a99b8ab83b2e3060cc345b9277e7.jpg&q=75"></div><p align="center"><em>安华吁国人互相尊重珍视多元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/34a69add623bda4d3666c036a7241e9f.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F34a69add623bda4d3666c036a7241e9f.webp&q=75"></div>
 
 （吉隆坡24日讯）配合圣诞节的到来，首相拿督斯里安华呼吁国人继续强化团结精神、互相尊重，并珍视多元，因为这正是大马的优势所在。
 
@@ -246,9 +320,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:00｜Nadhirah Fattah*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d224e966ce13086389ead263a4236bae.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd224e966ce13086389ead263a4236bae.jpg&q=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/cf0524fd8f7361244e9a36421a83402d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fcf0524fd8f7361244e9a36421a83402d.jpg&q=75"></div>
 
 （莎阿南24日讯）雪兰莪州政府拨款600万令吉，推行2027年“佳节购物券”（Baucar Jom Shopping），协助减轻人民在主要节庆期间的生活负担。
 
@@ -278,7 +352,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 10:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/78d14807eaacdaaaef367fc94986ae96.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F78d14807eaacdaaaef367fc94986ae96.png&q=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
 
 （莎阿南24日讯）一名11岁男童今早在实达阿南（Setia Alam）莎阿南社区森林（Hutan Komuniti Shah Alam）登山时不慎滑倒，导致右脚踝受伤，随后由雪兰莪消拯局队伍救下山。
 
@@ -300,7 +374,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 2027年1月1日起，半岛家庭电力用户将通过分组自动燃料调整机制优先享有低成本发电资源，减轻电费压力。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/23d679fc9a7fedc374f73cd45c3d5d2e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>家庭用户明年起优先享低成本发电 缓解电费压力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F23d679fc9a7fedc374f73cd45c3d5d2e.jpg&q=75"></div><p align="center"><em>家庭用户明年起优先享低成本发电 缓解电费压力</em></p>
 
 （吉隆坡24日讯）自2027年1月1日起，马来西亚半岛的家庭电力用户将优先享有低成本发电资源，以减轻全球燃料价格波动对家庭电费的影响，从而缓解人民的生活成本压力。
 
@@ -330,7 +404,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 大马驻尼泊尔外交官涉收两家公司贿金，允许继续向尼泊尔劳工征收BMS体检费用，被延扣3天助查。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/12/18535aace648c38840d6152f1bb8aa68.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉收贿放任征收BMS费用 驻尼泊尔外交官延扣3天</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F12%2F18535aace648c38840d6152f1bb8aa68.png&q=75"></div><p align="center"><em>涉收贿放任征收BMS费用 驻尼泊尔外交官延扣3天</em></p>
 
 （吉隆坡24日讯）一名在尼泊尔任职的大马外交官被延长扣留3天，以助查其涉嫌向两家公司收取贿金，作为允许有关公司继续向有意来马工作的尼泊尔劳工征收生物医药系统（BMS）体检费用的酬劳。
 
@@ -350,7 +424,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 一名20岁男子涉嫌上周四在怡保拉惹柏迈苏里拜浓医院（HRPB）企图绑架一名13岁少女，今日被控上怡保推事庭，面对企图绑架、刑事暴力及体内摄入毒品等3项控状，惟他全部否认有罪。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3eb58ab3cf7380d9e4d7265db91088d7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>13岁少女医院复诊险遭绑架 涉案男子被控5罪名</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3eb58ab3cf7380d9e4d7265db91088d7.jpg&q=75"></div><p align="center"><em>13岁少女医院复诊险遭绑架 涉案男子被控5罪名</em></p>
 
 （怡保24日讯）一名20岁男子涉嫌上周四在怡保拜农医院（HRPB）企图绑架一名13岁少女，今日被控上怡保推事庭，面对企图绑架、刑事暴力及体内摄入毒品等3项控状，惟他全部否认有罪。
 
@@ -392,7 +466,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 09:43｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/5470dbe6301746f3a05cf06aa5635eb8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞节长周末车流增加 南北大道数路段交通缓慢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F5470dbe6301746f3a05cf06aa5635eb8.jpg&q=75"></div><p align="center"><em>圣诞节长周末车流增加 南北大道数路段交通缓慢</em></p>
 
 （吉隆坡24日讯）配合圣诞节假期及将于今晚11时59分结束的50%过路费折扣，全国多条主要大道今日下午4时的交通流量放缓，尤其是南北行方向。
 
@@ -418,7 +492,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格标签规定，不得在顾客不知情下征收额外费用。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f8896d2c47049fd5aa7b7d6f1605d134.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>东铁通车带动丹州乘客潮 内贸部促食肆遵价格规定</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff8896d2c47049fd5aa7b7d6f1605d134.jpg&q=75"></div><p align="center"><em>东铁通车带动丹州乘客潮 内贸部促食肆遵价格规定</em></p>
 
 （吉隆坡24日选）随着东海岸铁路（ECRL）投入运作，使吉兰丹的访客人数增加，吉兰丹国内贸易及生活成本部提醒食肆业者，务必遵守价格标签规定，不得在顾客不知情的情况下征收额外费用。
 
@@ -448,11 +522,11 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 *2026-12-24 09:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9346af75ec5b505007a09d3f37543cbf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f861cf299be9c3e53881b78354760a5f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff861cf299be9c3e53881b78354760a5f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/bc0814592da455f1a0ffdff66f747d0e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fbc0814592da455f1a0ffdff66f747d0e.jpg&q=75"></div>
 
 （莎阿南24日讯）尽管金銮自2024年以来已落实多项防洪工程，拨款累计达1454万令吉，但当地水灾问题仍将持续受到关注，尤其是居民依然受水患影响的地区。
 
@@ -462,7 +536,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 “尽管我们已经付出许多努力，但我不希望以拨款数字和工程清单作为掩饰。只要仍有居民受到影响，防洪工作就必须继续。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/7fe6271261f17662ba70717d6ec25269.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F7fe6271261f17662ba70717d6ec25269.jpg&q=75"></div>
 
 他说，金銮多年来持续加强排水系统及防洪设施，目前已投入运作的防洪系统包括白蒲大道（LDP）、IOI蒲种购物广场、蒲种英达1区及蒲种英达2/6区。
 
@@ -488,7 +562,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 气象局发天气警报，雪州沙白安南、瓜拉雪兰莪、乌鲁雪兰莪、八打灵、巴生、鹅唛及乌鲁冷岳预计有雷雨强风至晚上7时。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ce14779c0e1a36a8eefc170e79bae27.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州7地区料有雷雨强风 警报有效至晚上7时</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ce14779c0e1a36a8eefc170e79bae27.png&q=75"></div><p align="center"><em>雪州7地区料有雷雨强风 警报有效至晚上7时</em></p>
 
 （莎阿南24日讯）雪兰莪多个地区预计将出现雷雨、豪雨及强风，相关天气警报有效至晚上7时。
 
@@ -503,28 +577,6 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 民众受促浏览气象局官方网站、关注其社交媒体，或下载myCuaca应用程式，及时掌握最新、准确的天气资讯。
 
 標籤：气象局、雷雨、雪州
-
-
----
-### 甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救
-
-*2026-12-24 08:47｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
-
-（莎阿南24日讯）吉隆坡甲洞卫星市一间工厂今日下午约2时发生火患，现场冒出大量黑色浓烟，远至吉隆坡市中心也能清楚看见。
-
-马来西亚消拯局（JBPM）队伍于下午约2时40分抵达现场，目前仍在全力控制火势。
-
-社交媒体流传的视频显示，现场火势依然猛烈，一批相信是橡胶或塑料的物品堆积在一起，正被大火吞噬。
-
-目前，共有9辆消拯局及义务消防队消防车在现场协助灭火行动。
-
-不过，消拯局尚未发布正式声明，说明失火工厂的类型，以及事故是否造成人命伤亡或人员受伤。
-
-此前，社交媒体流传多段火灾视频及照片，引起网民关注，并纷纷询问事故详情。
-
-標籤：火灾、甲洞、消拯局
 
 
 ---
@@ -622,11 +674,11 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 巫统副主席佐哈里阿都甘尼表示遵从国家元首谕令，继续担任投资、国际贸易及工业部长至本届任期届满。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2b4b3cdbcf2b6101db474444ab33ab6e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>佐哈里：谨遵陛下谕令 继续履行部长职责至任期结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F2b4b3cdbcf2b6101db474444ab33ab6e.jpg&q=75"></div><p align="center"><em>佐哈里：谨遵陛下谕令 继续履行部长职责至任期结束</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/67ec61a47bbc8a4bf9085a0a6812219d.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F67ec61a47bbc8a4bf9085a0a6812219d.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/56854dea4e27f824dd3c4b8a327c91c2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F56854dea4e27f824dd3c4b8a327c91c2.png&q=75"></div>
 
 （吉隆坡24日讯）巫统副主席拿督斯里佐哈里阿都干尼表示，他将遵从国家元首 苏丹依布拉欣陛下 的谕令，继续担任投资、国际贸易及工业部长，直至本届任期届满。
 
@@ -660,7 +712,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 多层年龄验证机制2027年1月1日起分阶段落实，确保用户年满16岁才能拥有YouTube、面子书、IG及TikTok账号。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/af9c9af516b467ef7748994462e697fd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>元旦起分阶段推多层年龄验证 四大社媒账号持有人须满16岁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Faf9c9af516b467ef7748994462e697fd.jpg&q=75"></div><p align="center"><em>元旦起分阶段推多层年龄验证 四大社媒账号持有人须满16岁</em></p>
 
 多层年龄验证机制（MLAV）将从2027年1月1日起分阶段落实，以确保用户 年满16岁 才能拥有YouTube、脸书、Instagram及TikTok社交媒体账号。
 
@@ -688,7 +740,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 全国警察总长莫哈末卡立指出，苏海利停职令属公务纪律管理范围的行政措施，并非惩罚，也不代表已被认定犯错。
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/FW1485252_KL45_20062025_KPN-mpr.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>总警长：苏海利停职令属行政措施 并非惩罚或认定犯错</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FFW1485252_KL45_20062025_KPN-mpr.jpg&q=75"></div><p align="center"><em>总警长：苏海利停职令属行政措施 并非惩罚或认定犯错</em></p>
 
 （吉隆坡24日讯）全国警察总长丹斯里莫哈末卡立指出，向调任警察总长秘书处的马来西亚边境管制及保护机构（AKPS）前总监拿督斯里苏海利发出的 停职令 ，属于公务纪律管理范围的行政措施，并非惩罚，也不代表有关官员已被认定犯错。
 
@@ -714,31 +766,25 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 
 ---
-### 腰绑水泥桶女浮尸案 警逮捕3人包括死者孩子
+### 甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救
 
-*2026-12-24 05:17｜雪兰莪媒体团队*
+*2026-12-24 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>腰绑水泥桶女浮尸案 警逮捕3人包括死者孩子</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
 
-（道北24日讯）51岁女子被发现腰间绑着水泥桶 浮尸河中 的案件出现新进展，警方已逮捕3人助查，其中包括死者的孩子。
+（莎阿南24日讯）吉隆坡甲洞卫星市一间工厂今日下午约2时发生火患，现场冒出大量黑色浓烟，远至吉隆坡市中心也能清楚看见。
 
-根据《每日大都会》报道，吉兰丹总警长莫哈末尤索夫指出，警方援引刑事法典第302条文（谋杀）调查此案。
+马来西亚消拯局（JBPM）队伍于下午约2时40分抵达现场，目前仍在全力控制火势。
 
-“此案目前列为谋杀案调查，截至目前，警方已逮捕3人协助调查，包括死者的孩子。”
+社交媒体流传的视频显示，现场火势依然猛烈，一批相信是橡胶或塑料的物品堆积在一起，正被大火吞噬。
 
-此前，警方证实，周一在道北甘榜直落仁祖那（Kampung Teluk Renjuna）河中发现的51岁女浮尸，是当地居民。
+目前，共有9辆消拯局及义务消防队消防车在现场协助灭火行动。
 
-道北警区主任莫哈末凯里助理总监曾指出，村民于当天下午2时30分发现遗体，当时死者面部朝下，身穿完整衣物。
+不过，消拯局尚未发布正式声明，说明失火工厂的类型，以及事故是否造成人命伤亡或人员受伤。
 
-另一方面，一名名为胡先的居民受访时透露，死者在一所学校食堂担任厨师，丈夫则于去年去世。
+此前，社交媒体流传多段火灾视频及照片，引起网民关注，并纷纷询问事故详情。
 
-他说，一名居民当时准备乘坐渡船，将椰子运往对岸，途中发现河面有漂浮物，靠近查看后才发现 竟是一具浮尸 。
-
-他表示，仔细观察后，才认出死者是附近居民，当时遗体已经肿胀。
-
-此外，死者腰间缠着一条绳子，绳子另一端连接着一个装有水泥的水桶，沉在河中。
-
-標籤：警方、浮尸
+標籤：火灾、甲洞、消拯局
 
 
 ---
@@ -748,13 +794,13 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 梳邦再也市政厅与沙登警区总部突击检查史里肯邦安一间商业单位，因外籍员工销售酒类违反执照规定，开罚并充公商品及执照。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c4953116034d232500657086adf0d0c3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MBSJ与沙登警方突击 违规业者被充公商品及执照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc4953116034d232500657086adf0d0c3.jpg&q=75"></div><p align="center"><em>MBSJ与沙登警方突击 违规业者被充公商品及执照</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6d25afeadd5d4325c9fba6f431ac16c2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6d25afeadd5d4325c9fba6f431ac16c2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/170213e83f87648326f2122c70e60b54.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F170213e83f87648326f2122c70e60b54.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1d49ee174fc320f98a2cd42cd3c6513c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1d49ee174fc320f98a2cd42cd3c6513c.jpg&q=75"></div>
 
 （莎阿南24日讯）梳邦再也市政厅（MBSJ）联手沙登警区总部，于2026年12月23日突击检查史里肯邦安一间商业单位，并因业者违反营业执照规定，开出罚款通知书，充公相关商品及吊销营业执照。
 
@@ -772,9 +818,9 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 雪邦市议会全年监测显示辖区内仍有14个活跃非法垃圾场，2026年共充公120辆罗里及1台挖掘机。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/e44306f166ba58b23bcb2f53443d8d91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪邦14个非法垃圾场仍活跃 市议会吁公众维护环境整洁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fe44306f166ba58b23bcb2f53443d8d91.jpg&q=75"></div><p align="center"><em>雪邦14个非法垃圾场仍活跃 市议会吁公众维护环境整洁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3fb526d05521545c9ae83a1a97a8b33c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3fb526d05521545c9ae83a1a97a8b33c.jpg&q=75"></div>
 
 （莎阿南24日讯）雪邦市议会（MPSepang）全年监测结果显示，辖区内仍有14个活跃的非法垃圾场。
 
@@ -1154,96 +1200,6 @@ KDEBWM也感谢雪州政府及莎阿南市政厅持续给予信任，并承诺�
 
 
 ---
-### 雪州29地点列溢流高风险区 水利局备妥砂袋水泵迎战大潮
-
-*2026-12-24 01:20｜Nadhirah Fattah*
-
-雪州水利灌溉局备妥砂袋、重型机械与移动水泵，应对24至27日大潮期间29个高风险地点的溢流风险。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/1a1eb945a28ef66aea51f87a2083e3ab.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州29地点列溢流高风险区 水利局备妥砂袋水泵迎战大潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3f51d058030cc4f512b1b669e35456b8.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ff2c0c51e2b12042ba4d138f7b67abad.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/c9a41b83371c6f9b4afffcd69769e307.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南24日讯）雪兰莪水利灌溉局（JPS）已备妥砂袋、重型机械及移动水泵，以应对本月24日至27日大潮期间可能发生的溢流或 防潮堤 损坏。
-
-该局根据各县报告指出，雪州目前仍有29个地点被列为溢流或水灾高风险区，分布在沙白安南、瓜拉雪兰莪、巴生、瓜拉冷岳及雪邦5个县。
-
-一旦 防潮堤 或河堤发生溢流或受损，该局将立即展开临时抢修，防止水流向周边地区扩散。
-
-当局向《雪兰莪媒体》表示，抢修措施包括铺设砂袋作为临时屏障，并出动机械封堵及填补受损堤段，随后再开展永久修复工程。
-
-这些砂袋为土工织物制成的大型袋体，通常填装沙土，用作临时挡水设施，有助于减缓侵蚀并保护 防潮堤 结构。
-
-当局也已调派移动水泵，协助排走溢流造成的积水。所有水泵均定期保养，确保处于良好状态，随时可投入使用。
-
-整体而言，雪州沿海地区的 防潮堤 与河堤状况目前仍受控。
-
-各县水利灌溉局已指派负责官员巡查及定期检查 防潮堤 ，以便及早发现结构损坏或潜在隐患。
-
-除了例行巡查，官员也会与当地居民保持联系，及时掌握 防潮堤 状况变化或初期损坏的第一手信息。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8918e871738e2d6546727b969aca9d2f.jpg?w=1200&ssl=1&quality=75"></div>
-
-当局指出，一旦发现损坏，官员便会即时通报，以便根据受损程度展开抢修或采取缓解措施。当局补充，将根据评估确认的结构弱点，决定采取修复或加固措施，并按技术需求优先处理风险较高的地段。
-
-雪兰莪州务大臣 阿米鲁丁 本月18日曾透露，当局将加强监测雪州水利灌溉局于2023年观测确认的35个沿海淹水高风险点，为大潮做好准备。
-
-另一方面， 巴生县灾难管理委员会 指出，巴生港口站的海平面预计于25日达到5.1米的峰值，26日及27日则料维持在4.9米至5米的高位。
-
-標籤：大涨潮、堤坝、水利灌溉局
-
-
----
-### 奥尔河上游河道须拓宽加深 古纳拉促水利局尽快行动
-
-*2026-12-24 00:00｜Amni Harith Badrul Hisyam*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4b0eec5625d582de0cb6dc2239fb2936.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>奥尔河上游河道须拓宽加深 古纳拉促水利局尽快行动</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fafbdaac19987c2cab994e09ec2242ff.jpg?w=1200&ssl=1&quality=75"></div>
-
-（巴生24日讯）为降低圣淘沙镇及巴生绿林镇周边住宅区再次发生闪电水灾的风险，奥尔河（Sungai Aur）上游河段的提升工程有必要加快进行。
-
-圣淘沙州议员古纳拉促请水利灌溉局优先展开河道拓宽、加深及加固河岸工程，以提升河流的蓄水及排水能力。
-
-他说，奥尔河负责疏导多个地区的水流，包括圣淘沙镇、太子城、绿林镇、武吉丁宜及巴生再也。
-
-“第一阶段工程已在武吉丁宜展开，但上游的圣淘沙镇及绿林镇一带，河岸至今仍未进行任何工程。
-
-“河道必须拓宽、河岸必须加固，同时也要加深河床，以便容纳更多水量。”
-
-古纳拉接受《雪兰莪媒体》访问时，这么指出。
-
-他说，上周的豪雨导致奥尔河在多个地点溢流，包括武吉丁宜附近地区，引发民众对河流排水能力的担忧，尤其是当地若再次遭遇豪雨，情况可能进一步恶化。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/212b6c8dedcabe5a4758e3a4e0a1818c.jpg?w=1200&ssl=1&quality=75"></div>
-
-他于12月21日发表文告，促请水利灌溉局与巴生皇城市政厅（MBDK）联合展开实地检查，并拟定全面行动方案。
-
-古纳拉提出6项建议，包括加固及加高较低或遭侵蚀的河岸、在有需要的地点进行河道挖深工程，以及研究拓宽狭窄河段。
-
-其他建议包括检查涵洞、桥梁及排水出口，优化现有蓄水池的运作，以及定期监测水位和进行清理工作。
-
-他解释，河水排放也受到海水水位及西镇（Bandar Barat）水闸运作影响；一旦水闸关闭，就必须启动水泵排水。
-
-因此，他要求水利灌溉局重新检讨提升奥尔河的必要性，包括研究落实第二阶段工程。
-
-古纳拉指出，近期接连发生的闪电水灾显示，当局必须立即采取行动，不能只依赖长期规划。
-
-“我们还有时间展开工程，确保未来面对恶劣天气时做好准备。
-
-“如果再次下起豪雨，我们就应该已经有计划，避免闪电水灾重演。”
-
-《雪兰莪媒体》已就此事联系水利灌溉局，目前仍在等待该局回应。
-
-標籤：奥尔河、古纳拉、圣淘沙、绿林镇
-
-
----
 ### 我们的雪州救护车 为B40群开出的生命之车
 
 *2025-12-04 00:30｜雪兰莪媒体团队*
@@ -1488,7 +1444,7 @@ KDEBWM也感谢雪州政府及莎阿南市政厅持续给予信任，并承诺�
 
 “老人有权获得适当的医疗照护，也需要被尊重其意愿。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
 
 陪诊员陈运光分享，自己曾陪同一名40多岁的单身女子到医院看诊，却因对方手臂出现瘀青，被医生误以为遭受家暴，自己一度被当成施暴者。
 
@@ -1590,7 +1546,7 @@ KDEBWM也感谢雪州政府及莎阿南市政厅持续给予信任，并承诺�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -1716,7 +1672,7 @@ KDEBWM也感谢雪州政府及莎阿南市政厅持续给予信任，并承诺�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 

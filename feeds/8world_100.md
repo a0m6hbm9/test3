@@ -1,3 +1,135 @@
+### 圣诞自助餐订单增5%至10% 有顾客延后聚餐省开销
+
+*2026-12-24 21:05｜曾琬瑜*
+
+摘要：受访自助餐供应商表示，今年的圣诞订单比去年增加5%到10%，其中一家业者本月23日到25日的订单已满。不过，部分家庭和企业更精打细算。
+
+紫御餐饮公司发现，以往企业客户一般订购至少30人份的自助餐，今年则有更多企业选择分组庆祝，订购八到十人份的迷你自助餐。
+
+加东自助餐饮发现，售价200多元到300多元的配套更受欢迎，也有顾客选择在圣诞节隔天聚餐，改订最低只需168元的普通配套。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_211553.png%3Fitok%3DjcuJ9_iD&q=75"></div>
+
+紫御餐饮公司（Purple Sage）早在五六个月前就开始筹备，11月初推出圣诞菜单时就已接到订单。（图：曾琬瑜）
+
+不少人会在圣诞节期间订购自助餐，同亲朋好友欢庆佳节。受访业者表示，今年的圣诞自助餐订单比去年增加5%到10%，其中一家业者本月23日到25日的订单已满。 小型聚会的自助餐需求也有所增长。不过，部分家庭和企业今年更精打细算，有些甚至选择在圣诞节过后才聚餐，以节省开销。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_211225.png%3Fitok%3DQs3rKpVn&q=75"></div>
+
+除了食物要美味，企业讲究自助餐摆设，公司今年特别选用黑金色系作为主题。（图：曾琬瑜）
+
+从精致餐点到黑金色系的餐桌布置，紫御餐饮公司（Purple Sage）早在五六个月前就开始筹备，11月初推出圣诞菜单时就已接到订单。 公司今年推出三款自助餐菜单和两款迷你自助餐菜单，顾客也可额外订购芝士拼盘和火腿等。 公司创办人兼董事经理陈锦源观察到，以往企业客户一般订购至少30人份的自助餐，今年则有更多企业选择分组庆祝，订购八到十人份的迷你自助餐。公司从去年起也接到不少有关15人份配套的询问。 企业客户比较注重菜单搭配、餐桌布置和活动氛围，家庭顾客则倾向选择价格适中的配套。 “顾客的平均消费跟去年差不多，整体还是以中端消费为主。顾客现在会比较注重预算，但食物品质和整体体验也同样重要。” 陈锦源说，尽管过去几年食材和人力成本上涨，公司今年仍尽量吸收部分成本。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t210615.944.jpeg%3Fitok%3Dmfhy1HZ8&q=75"></div><p align="center"><em>自助餐和便当供应商加东自助餐饮（Katong Catering）除了接到企业和教堂的订单，也接到不少家庭小型聚会的订单。（图：曾琬瑜）</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t210719.482.jpeg%3Fitok%3DLR9bM8GQ&q=75"></div>
+
+自助餐和便当供应商加东自助餐饮（Katong Catering）除了接到企业和教堂的订单，也接到不少家庭小型聚会的订单，其中以十人份的节庆配套较受欢迎。 公司负责人邢益盛表示，今年消费者对价格更敏感。去年售价400多元的圣诞自助餐配套售出约20套，今年至今却售出不超过八套，售价200多元到300多元的配套则更受欢迎。 今年圣诞节适逢星期五，一些顾客为了节省开销，选择在隔天（26日）聚餐，避开价格较高的圣诞配套，改订最低只需168元的普通配套。 26日的订单量同平安夜不相上下，公司甚至更早停止接受26日的订单，这在往年较为少见。 邢益盛预计，尽管较低价位配套的利润可能减少，但随着订单量增加，整体盈利仍能维持在去年的水平。
+
+面对节庆餐饮需求，两家受访业者今年都没有增派人手。 紫御餐饮公司通过调配旗下三家公司的人力及安排员工加班来应付需求，本月23日到25日的订单目前已满。 加东自助餐饮则受限于场地空间和现有人力，一旦订单达到上限，就会停止接单，以确保餐饮品质。
+
+標籤：Christmas、圣诞节、catering、purple sage、katong catering、自助餐
+
+
+---
+### 圣诞老人从天而降 俄罗斯救援人员为住院儿童送惊喜
+
+*2026-12-25 09:38｜8world*
+
+摘要：莫斯科逾50名救援和市政人员扮成圣诞老人，从儿童医院屋顶垂降，为住院儿童送上节日祝福。
+
+活动名为“新年从天而降”，已连续举办6年，是莫斯科市长“圣诞爱心树”慈善项目的一部分。
+
+圣诞老人隔窗与病童互动并表演高空动作，孩子们惊喜开心，有病童盼全世界孩子早日康复。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Frussia.jpg%3Fitok%3DDaXZIMHR&q=75"></div>
+
+莫斯科逾50名救援及市政人员化身圣诞老人，从儿童医院屋顶垂降，为住院儿童送上节日祝福。（图: 欧新社）
+
+俄罗斯莫斯科超过50名救援人员和市政服务部门工作人员化身圣诞老人，从儿童医院屋顶沿绳索垂降，为住院儿童送上节日祝福，让孩子们惊喜不已。
+
+路透社报道，这项名为“新年从天而降”的活动已在莫斯科连续举办六年，是莫斯科市长“圣诞爱心树”慈善项目的一部分，旨在为住院儿童送上节日欢乐与温暖。
+
+身穿圣诞老人服装的救援人员从高空垂降至病房窗外，向正在接受治疗的儿童挥手问好，并隔着玻璃与他们热情互动。
+
+这场别开生面的活动也出动了消防车和攀爬装备。
+
+救援人员斯卡津说，孩子们看到圣诞老人出现在窗外时非常开心，不仅与他们玩拍手游戏，还为他们鼓掌，尤其喜欢他们在空中表演的旋转动作。
+
+在莫斯科医院接受治疗的小男孩戴维说，他没想到圣诞老人不是从门口走进来，而是沿着绳索从天而降，让他大感惊喜。
+
+另一名小患者阿尔乔姆也对救援人员的表演赞叹不已。
+
+他说，自己一眼就看出这些圣诞老人是杂技高手，因为完成这些高难度动作需要非凡的技巧。
+
+標籤：Santa Claus、圣诞老人、俄罗斯、癌症、儿童
+
+
+---
+### 日本内阁批准新财政预算案 总额创新高达151万亿日元
+
+*2026-12-25 09:33｜8world*
+
+摘要：日本内阁25日批准151万7亿日元新财政预算案，规模创历来新高。
+
+新增开支用于公共投资、国防支出和临时减税，以刺激经济增长。
+
+政府计划把新发国债控制在约39万亿日元，但经济学家警告税收预测或过于乐观，利率上升也将推高偿债成本。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fscreenshot_2026-11-13_144657.png%3Fitok%3DjSSseC4t&q=75"></div><p align="center"><em>日本首相高市早苗。（图：美联社）</em></p>
+
+日本内阁批准总额高达151万7亿日元、约等于1万2170亿新元的新财政预算案，创下历来最高纪录。《路透社》报道，日本首相高市早苗领导的内阁今天（25日）批准预算案，比今年最初预算多出近30万亿日元。新增开支主要用来推动公共投资、增加国防支出，以及实施临时减税措施，以刺激经济增长。尽管开支大幅增加，日本政府还是计划把新发行的国债规模控制在39万5亿日元，履行高市早苗把借贷规模维持在40万亿日元左右的承诺。这主要是因为政府预测，随着企业盈利和工资上涨，加上通货膨胀推高税收，新财政年的税收收入将增加到99万8亿日元。不过，经济学家认为，这项预测可能过于乐观。一旦经济放缓，税收收入可能不如预期，政府将面对更大的财政压力。此外，随着利率上升，日本政府偿还债务的成本也将增加。
+
+標籤：日本、财政预算案、高市早苗、Japan、budget
+
+
+---
+### 日本北海道及东京周边等地 未来几天料迎强降雪
+
+*2026-12-25 09:30｜8world*
+
+摘要：日本气象厅预警，本季至今最强冷空气来袭，多地未来几天可能大雪，主要集中在日本海沿岸。
+
+截至26日傍晚6点的24小时内，东北和近畿降雪量可能达70公分；关东甲信包括东京或达40公分。
+
+气象厅呼吁年终假期返乡民众警惕交通中断、路面结冰和雪崩风险；寒流预计持续至新年期间。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_093003.png%3Fitok%3DI4qzVKyQ&q=75"></div><p align="center"><em>日本各地出现降雪。（图：共同社）</em></p>
+
+日本气象厅发布预警，随着本季至今最强冷空气来袭，日本多个地区未来几天可能出现大雪，降雪主要集中在日本海沿岸一带。
+
+日本《共同社》报道，适逢年终假期将至，不少民众准备返乡过节。日本气象厅呼吁公众提高警惕，留意降雪和路面结冰可能造成的交通中断，以及雪崩等风险。
+
+气象厅指出，一股低气压将在今天（25日）在日本东部太平洋沿岸形成，随后向北移动至千岛群岛附近海域，并迅速增强，促使在周末形成典型的冬季气压分布。
+
+届时，约5500米高空将有强冷空气流入，气温预计比平均水平低约10摄氏度。
+
+日本西部山阴地区至中部北陆地区的日本海沿岸，降雪可能尤其明显。平时降雪较少的太平洋沿岸部分地区也预计出现大雪，平原和山区都可能会出现积雪。
+
+当局也预计，截至明天（26日）傍晚6点的24小时内，东北部地区和近畿地区包括大阪府和京都府的降雪量可能达到70公分；北海道和北陆地区部分地方则可能达到50公分。包括东京在内的关东甲信地区，降雪量可能达到40公分。
+
+气象厅也预测，强冷空气将从年末持续笼罩日本，直到明年新年期间，至于北部和东部的日本海沿岸或将持续降雪。
+
+標籤：强降雪、heavy snow、冷空气、雪崩
+
+
+---
 ### 巴士连撞多车事件引关注 专家吁加强职业司机心理健康评估
 
 *2026-12-25 08:55｜8world*
@@ -12,7 +144,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_085405.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_085405.png%3Fitok%3DXDhh4Cgo&q=75"></div>
 
 2026年2月23日巴士连撞多车事件中肇事司机驾驶的巴士（左）以及事件中受损的车辆（右）。（图：亚洲新闻台/Alyssa Tan、社交媒体）
 
@@ -70,7 +202,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_084323.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_084323.png%3Fitok%3DhwLsIDPy&q=75"></div>
 
 澳大利亚新南威尔士州雪山地区部分地方在平安夜迎来夏季降雪，白雪覆盖当地。（图：新南威尔士州消防与救援局）
 
@@ -94,7 +226,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/2026-12-24t151500z_1107498336_rc2aepajtv35_rtrmadp_3_ukraine-crisis-ceasefire.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F2026-12-24t151500z_1107498336_rc2aepajtv35_rtrmadp_3_ukraine-crisis-ceasefire.jpg%3Fitok%3DbyycnBJt&q=75"></div>
 
 2026年12月24日，一名男子走过乌克兰境内由俄罗斯控制的顿涅茨克市一栋被摧毁的建筑。（图：路透社/Alexander Ermochenko）
 
@@ -118,7 +250,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_9.40.39_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fwhatsapp_image_2026-12-23_at_9.40.39_pm.jpeg%3Fitok%3DiAt4PeWw&q=75"></div>
 
 一辆载客巴士在中央快速公路行驶时，接连同多辆车发生碰撞。
 
@@ -174,7 +306,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/08/ap26341731115617.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F08%2Fap26341731115617.jpg%3Fitok%3DKgt5FOyk&q=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
 
 美国总统特朗普表示，将在未来几个星期内决定是否有必要对古巴展开军事行动，并强调不会允许古巴拥有任何可能威胁美国的攻击性武器。 特朗普昨天（24日）接受美国《全国广播公司》电话访问时说，目前还不清楚古巴是否正在制造武器，但美方将在接下来几个星期内查明情况。 针对美国的军事行动是否可能导致古巴政权更迭，特朗普表示，目前没有人知道结果。 他随后在佛罗里达州海湖庄园告诉记者，美国国务卿卢比奥一直同古巴政府沟通，并重申，古巴不能拥有任何可能对美国构成威胁的武器。 另一方面，古巴总统迪亚斯-卡内尔警告，任何针对古巴的军事攻击，都将带来严重后果。 古巴总统府昨天也发布照片，显示身穿军装的总统，在首都哈瓦那听取安全简报。 他表示，古巴军队已达到高度战备状态，但仍须进一步加强准备。 美国持续加大对古巴的施压力度，包括切断委内瑞拉向古巴供应燃油，并对古巴实施制裁，导致当地经济和民生进一步受到冲击。 随着局势升温，美军这个星期也宣布在古巴东南部关塔那摩湾海军基地附近展开演习。
 
@@ -196,7 +328,7 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/939744447_1742646853884434_5311418897530843706_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F939744447_1742646853884434_5311418897530843706_n.jpg%3Fitok%3Dj0A_xoaC&q=75"></div>
 
 尚达曼也附上与“长崎之钟”（The Bells of Nagasaki）有关的照片。（图：St. Kateri Institute）
 
@@ -214,30 +346,6 @@ Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定�
 
 
 ---
-### 荷兰以偷拍威胁隐私为由 下令Meta停售智能眼镜
-
-*2026-12-25 07:11｜8world*
-
-摘要：荷兰法院以偷拍风险和隐私威胁为由，下令Meta立即停止在当地销售智能眼镜。
-
-法院也禁止Meta处理荷兰居民影像或用来训练AI；若下月18日起不遵守，每天可罚10万欧元。
-
-Meta坚决不同意裁决，称产品隐私保护合规并将上诉；消费者和权益组织欢迎裁决。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/2026-12-23t134935z_1899753326_rc2cpnax1aek_rtrmadp_3_netherlands-meta-smart-glasses.jpg?w=800&ssl=1&quality=75"></div>
-
-Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria）
-
-荷兰法院以智能眼镜存在偷拍风险、威胁个人隐私为理由，下令科技公司Meta立即停止在当地销售智能眼镜。 《路透社》报道，阿姆斯特丹地方法院指Meta智能眼镜的设计不显眼，加上录像指示灯无法有效提醒旁人，因此容易被用来偷拍。 法院认为，虽然使用者必须为违法行为负责，但公司也有责任确保产品具备足够的隐私保护措施。 除了禁止销售，法院也禁止Meta处理在荷兰居民的影像记录，或利用这些影像训练人工智能模型。 如果公司从下个月18日起还不遵守裁决，每天可能被罚款10万欧元，相当于约13万9000新元，罚款总额最高可达1000万欧元。 Meta过后发声明说，坚决不同意法院的裁决，认为法院错误评估了产品的运作方式和隐私保护功能，并表示将提出上诉。 公司强调，旗下智能眼镜的隐私保护措施甚至比智能手机更严格，也符合欧洲的数据保护法规。 这起案件由荷兰消费者协会和两个权益组织提出。有关组织欢迎裁决，认为科技公司不能在缺乏足够保障的情况下，把可能侵犯他人隐私的产品推出市场。
-
-標籤：Meta、智能眼镜、荷兰、Netherlands、偷拍、个人隐私、停售
-
-
----
 ### 特朗普将签法案限制中国获取AI晶片 中方警告反制
 
 *2026-12-25 06:46｜8world*
@@ -252,45 +360,11 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
 
 美国总统特朗普表示，将签署法案，进一步限制中国获取美国先进人工智能晶片。 中国随即警告将采取坚决反制措施，令美中贸易关系再添变数。 特朗普昨天（24日）接受《美国全国广播公司》的电话访问时说，这项法案可能引发许多问题，但他仍会签署。 中国驻美国大使馆随后发表声明，再次敦促美方停止把经贸和科技问题政治化，并停止推进有关法律程序，否则中方将采取坚决反制措施。 这项法案已获得美国国会参众两院通过，以加强对先进人工智能晶片和晶片制造设备的出口管制，防止相关技术流入中国。 法案也赋予美国国会更大的晶片出口监管权，并要求企业追踪晶片流向，以防止走私，同时收紧美国盟友向中国出口晶片制造设备的限制。 《路透社》早前报道，中国政府正考虑，一旦法案正式生效， 就进一步限制稀土出口 ，甚至可能全面禁止出口部分稀土产品。 分析认为，新限制可能冲击美国晶片企业的海外销售，也可能影响日本和荷兰等主要晶片制造设备供应国。 值得注意的是，美中双方刚同意把贸易休战期延长六个月。不过，美国政府官员强调，延长休战期的协议并不涵盖出口管制措施。
 
 標籤：美国、特朗普、Donald Trump、人工智能晶片、China、中国
-
-
----
-### 教宗良十四世叹国际局势复杂 吁世人团结互助
-
-*2026-12-25 06:38｜8world*
-
-摘要：教宗良十四世在平安夜圣诞子夜弥撒中，感叹国际局势复杂，呼吁世人团结互助。
-
-他促请人们以爱心、谦卑和奉献面对挑战，彼此关怀、乐于分享。
-
-教宗未直接点名国际冲突；他过去曾多次呼吁结束乌克兰、伊朗和卡萨战事。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/2026-10-22_07h13_34.png?w=800&ssl=1&quality=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：路透社）</em></p>
-
-罗马天主教教宗良十四世（Pope Leo XIV）在平安夜感叹当前国际局势复杂，并呼吁世人团结互助，以爱心和谦卑面对世界的挑战。《路透社》报道，教宗在梵蒂冈圣伯多禄大殿主持圣诞子夜弥撒，数千名信徒出席。他在弥撒开始前，走到广场向信徒问候和祝福。良十四世感叹，人类曾多次因为自身的错误、不公和欺骗造成伤害，并指人们应该彼此关怀、乐于分享，并以慈善、谦卑和奉献的精神生活。虽然教宗没有直接提到任何国际冲突，但他过去曾多次呼吁结束乌克兰、伊朗和卡萨的战事。
-
-標籤：教宗良十四世、Pope Leo XIV、平安夜弥撒、罗马天主教宗、梵蒂冈
-
-
----
-### 美国华尔街股市圣诞前夕全面上扬
-
-*2026-12-25 06:35｜8world*
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--75D3OtiM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/02/w_3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街股市。（图：路透社）</em></p>
-
-美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
-
-標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
 
 ---
@@ -308,7 +382,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/untitled_design_3_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_3_0.jpg%3Fitok%3DmB2gbMHa&q=75"></div>
 
 63岁的店主 Derrick Tan每年到了圣诞节前夕，会将店铺变成摆满各式圣诞装饰品的店铺。（图：亚洲新闻台/Lim Li Ting）
 
@@ -322,7 +396,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 Derrick说，他希望顾客走进店里时能感受到圣诞气氛，而不是像走进超市一样。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3574_0.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3574_0.jpg%3Fitok%3DgJdP0hUw&q=75"></div>
 
 店铺的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -340,7 +414,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 这个决定起初并没有获得父亲的支持。由于布置店铺需要使用大量灯饰，电费也随之增加，父亲曾多次责备他。不过，顾客反应良好，父亲后来也逐渐接受了他的经营方式。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3462_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3462_0.jpg%3Fitok%3D7oD23ciM&q=75"></div>
 
 店铺今年的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -363,38 +437,6 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 在他看来，如果要举办圣诞派对，直接邀请朋友到店里庆祝就好，因为这里的圣诞气氛更加浓厚。
 
 標籤：圣诞、芽笼、脚踏车、geylang、christmas
-
-
----
-### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
-
-*2026-12-24 23:30｜8world*
-
-摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
-
-法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
-
-Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_233022.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
-
-荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
-
-路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
-
-根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
-
-尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
-
-自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
-
-同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
-
-標籤：智能眼镜、Smart Glasses、Meta
 
 
 ---
@@ -1148,6 +1190,60 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 
 ---
+### 教宗良十四世叹国际局势复杂 吁世人团结互助
+
+*2026-12-25 06:38｜8world*
+
+摘要：教宗良十四世在平安夜圣诞子夜弥撒中，感叹国际局势复杂，呼吁世人团结互助。
+
+他促请人们以爱心、谦卑和奉献面对挑战，彼此关怀、乐于分享。
+
+教宗未直接点名国际冲突；他过去曾多次呼吁结束乌克兰、伊朗和卡萨战事。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_07h13_34.png%3Fitok%3DODzb0JgM&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：路透社）</em></p>
+
+罗马天主教教宗良十四世（Pope Leo XIV）在平安夜感叹当前国际局势复杂，并呼吁世人团结互助，以爱心和谦卑面对世界的挑战。《路透社》报道，教宗在梵蒂冈圣伯多禄大殿主持圣诞子夜弥撒，数千名信徒出席。他在弥撒开始前，走到广场向信徒问候和祝福。良十四世感叹，人类曾多次因为自身的错误、不公和欺骗造成伤害，并指人们应该彼此关怀、乐于分享，并以慈善、谦卑和奉献的精神生活。虽然教宗没有直接提到任何国际冲突，但他过去曾多次呼吁结束乌克兰、伊朗和卡萨的战事。
+
+標籤：教宗良十四世、Pope Leo XIV、平安夜弥撒、罗马天主教宗、梵蒂冈
+
+
+---
+### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
+
+*2026-12-24 23:30｜8world*
+
+摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
+
+法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
+
+Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+
+荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
+
+路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
+
+根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
+
+尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
+
+自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
+
+同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
+
+標籤：智能眼镜、Smart Glasses、Meta
+
+
+---
 ### 伊朗公开多地无人机生产画面
 
 *2026-12-24 22:25｜8world*
@@ -1164,7 +1260,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_225103.png?w=800&ssl=1&quality=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_225103.png%3Fitok%3D1ZHueC5I&q=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
 
 伊朗国家电视台展示多个生产各类无人机的车间。
 
@@ -1196,7 +1292,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/21/istock-121306620.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F21%2Fistock-121306620.jpg%3Fitok%3D4IBe1Yuu&q=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
 
 随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
 
@@ -1271,60 +1367,6 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 巴基斯坦当局今年10月宣布开伯尔-普什图省进入紧急状态，理由是省政府未能有效应对日益严重的武装活动。
 
 標籤：自杀式炸弹袭击、suicide bomb、葬礼、funeral
-
-
----
-### 欧洲五国与欧盟呼吁俄乌延长圣诞停火至明年1月8日
-
-*2026-12-24 17:51｜8world*
-
-摘要：欧洲5国和欧盟呼吁俄罗斯与乌克兰把圣诞节停火延长至明年1月8日。
-
-联合声明要求俄乌从平安夜起，在陆地、空中和海上实施全面、持续停火，并称可进一步延长。
-
-俄乌较早前同意年底和新年期间实施3轮各48小时停火，首轮已生效。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-欧洲五个国家和欧洲联盟发表联合声明，呼吁俄罗斯和乌克兰将圣诞节停火延长到明年1月8日。
-
-《法新社》报道，法国、意大利、德国、波兰和英国的领导人，以及欧盟高层官员今天（24日）在联合声明中表示，这是结束持续近五年战争的一个独特契机。
-
-他们呼吁俄乌双方从平安夜起到明年1月8日，在陆地、空中和海上实施全面、持续的停火，并表示停火期限可进一步延长。
-
-较早前 ，俄乌双方同意，在年底和新年期间实施三轮为期48小时的停火，首轮停火已正式生效。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
-### 乌克兰提议延长圣诞节停火至明年1月8日
-
-*2026-12-24 16:42｜8world*
-
-乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。他也表示，最理想的情况是停火结束后，不再恢复战争。根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
-
-摘要：乌克兰提议把原定48小时的圣诞节停火延长至明年1月8日，持续两个星期。
-
-泽连斯基表示，希望停火从圣诞节延续到明年1月的东正教圣诞节。
-
-俄乌按安排还将在元旦和东正教圣诞节期间实施短暂停火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。
-
-乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。
-
-他也表示，最理想的情况是停火结束后，不再恢复战争。
-
-根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -1722,6 +1764,18 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 
 ---
+### 美国华尔街股市圣诞前夕全面上扬
+
+*2026-12-25 06:35｜8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--75D3OtiM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/02/w_3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街股市。（图：路透社）</em></p>
+
+美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
+
+標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
+
+
+---
 ### 晶片股走强带动 华尔街股市震荡回升
 
 *2026-12-24 09:18｜8world*
@@ -1762,7 +1816,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/0712nvidia.jpg?w=800&ssl=1&quality=75"></div>
 
 纽约州检察长将对英伟达展开调查。（图：法新社）
 
@@ -1798,7 +1852,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
 
@@ -1822,7 +1876,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/06/14/063_1401745675.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
 
@@ -1844,7 +1898,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2Fistock-1218420840.jpg%3Fitok%3DS78nMDjv&q=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/28/istock-1218420840.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
 
 马来西亚国民阵线表示对首相安华失去信任，宣布将退出团结政府，令吉兑美元汇率应声下跌，触及一年多来的最低水平。
 
@@ -1872,7 +1926,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/12/istock-1451753827.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
 美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
 
@@ -1900,7 +1954,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/08/screenshot_2026-10-08_230848.png?w=800&ssl=1&quality=75"></div>
 
 本地三大银行 。（图：CNA/Jeremy Long）
 
@@ -1978,7 +2032,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fistock-2300345891.jpg%3Fitok%3DrRW1897L&q=55"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/istock-2300345891.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
@@ -2052,7 +2106,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/iStock-992892836_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
 
@@ -2536,6 +2590,38 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 
 ---
+### 王心凌AI亲密照疯传，工作室发声明要求下架！
+
+*2026-12-25 09:11｜vibes by 8world*
+
+摘要：王心凌近日被大批网友利用AI模板合成情侣照与互动视频，画面涉及搂抱、依偎等亲密举动，还配上“认爱”式文案在社媒传播。
+
+相关模板操作门槛低，上传照片即可生成内容。微博虽对部分视频标注AI提醒，但“拍同款”功能也让类似画面持续扩散。
+
+王心凌工作室严正声明，指合成内容已侵犯肖像及个人权益，要求立即下架、停止传播，并保留法律追诉权。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_cyndi_wang_01.jpg?w=800&ssl=1&quality=75"></div>
+
+（综合讯）随着AI生成技术越来越普及，不少艺人也深受其扰。“甜心教主”王心凌近日遭大批网友利用AI技术合成情侣照，不仅出现搂抱、依偎等亲密举动，甚至有人煞有其事地发文“认爱”。眼看相关画面不断在社媒平台流传，王心凌工作室也罕见发出严正声明，要求立即下架，并保留法律追诉权。
+
+据了解，平台上出现多款现成的AI合成模板，使用者只需上传自己的照片，就能轻松制作出和王心凌甜蜜互动的视频，让原本只能在荧幕前欣赏偶像的网友，瞬间化身女神的另一半。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_cyndi_wang_02.jpeg?w=800&ssl=1&quality=75"></div>
+
+从网络上流传的画面可见，部分网友与王心凌相互依偎，还有人直接将她搂入怀中，并搭配“摊牌了，不装了”、“和王姐的AI Honey”、“情侣日常”等文字，模仿情侣公开恋情的方式高调放闪。
+
+尽管微博已针对部分视频加注AI生成提醒，避免使用者将虚构画面误认为真实内容，但仍提供“拍同款”功能，让其他网友能够直接套用相同模板，也使得类似的亲密视频接连出现。，
+
+对此，王心凌工作室出面表态，认为相关合成内容已逾越合理使用范围，严重侵害王心凌的肖像及个人权益，要求发布者立即删除相关画面并停止传播，同时强调将保留法律追诉权，不排除透过法律途径维护艺人权益。
+
+標籤：王心凌、Cyndi Wang
+
+
+---
 ### 连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片
 
 *2026-12-25 08:35｜vibes by 8world*
@@ -2582,7 +2668,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
 
@@ -2618,9 +2704,9 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -2630,7 +2716,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=800&ssl=1&quality=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -2652,7 +2738,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_kimjongkook.jpg%3Fitok%3DogjU00V8&q=75"></div><p align="center"><em>（图：金钟国IG）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_kimjongkook.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：金钟国IG）</em></p>
 
 （综合讯）金钟国在去年9月低调迎娶小他9岁的圈外妻子，婚后生活始终保持低调，外界对两人的生子计划也相当好奇。近日他登上综艺节目《屋塔房的问题儿童们》，难得谈起生育话题，不仅透露夫妻俩预计2027年开始准备迎接新生命，更首度公开近期精子检查结果，表示医师告知他的精子数量高达2亿个，惊人数字让现场来宾全都吓了一跳。
 
@@ -2672,7 +2758,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg?w=800&ssl=1&quality=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -2690,7 +2776,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=800&ssl=1&quality=75"></div>
 
 港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。
 
@@ -2700,7 +2786,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_01.jpg%3Fitok%3DVsJFZzLA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_01.jpg?w=800&ssl=1&quality=75"></div>
 
 双金影后贾静雯与陈靖可领衔主演的都市爱情剧《紫色大丽花》，讲述中年美丽富婆辛丽花（贾静雯饰）的人生看似什么都有，实际上正站在低谷：婚姻破裂，身边还藏着家庭阴谋。她不再是等别人拯救的女主角，而是一个看得懂局、也敢下场的人。
 
@@ -2708,13 +2794,13 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 剧中两人各怀心思、彼此试探，辛丽花明知对方另有目的，却仍选择走进这场局。谈及这段复杂的情感关系，贾静雯以“始于欺骗，最终救赎”形容两人之间的情感转折。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_02.jpg%3Fitok%3DGS-_U06I&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 心理惊悚剧“The Twin”由Jamie Dornan、Mackenzie Davis、Gary Lewis、Iain De Caestecker及 Issy MacDonald主演。
 
 Jamie Dornan一人分饰疏远多年的同卵双胞胎Adam与Lee，Mackenzie Davis饰演Adam的妻子Nicola。当Lee突然回到两人生活，一段纠缠的旧情、一场突发事故与为保护孩子而维持的谎言，把3人推向一周的秘密风暴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_04.jpg%3Fitok%3DowQaZPXF&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 年度最具话题性的恐怖电影“Obsession”，凭借“愿望成真却逐渐失控”的独特设定，在全球掀起热烈讨论。这部作品以低制作成本，缔造了票房佳绩，并一举拿下西班牙锡切斯奇幻影展3项大奖，成为今年最令人惊艳的恐怖片黑马。
 
@@ -2746,15 +2832,15 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_01.jpg%3Fitok%3DB6VtcY_n&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 一开始，他每天早安晚安，关心你吃得好不好、睡得香不香；后来，他说你是生命中最重要的人，甚至描绘两个人的未来。直到某天他突然遇上困难，需要你转一笔钱……这时你才发现，这段看似浪漫的感情，从头到尾都是一场骗局。
 
 爱情诈骗又称“杀猪盘”。普通诈骗靠制造恐慌让人匆忙转账，爱情诈骗则是先让人动心，再让人舍不得怀疑——骗子不急着要钱，而是先花时间用陪伴和甜言蜜语经营感情，等你产生依赖与信任后，再一步步将感情变现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_04.jpg%3Fitok%3D80ffi8ZB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_04.jpg?w=800&ssl=1&quality=75"></div>
 
 骗子往往花上数周、数月甚至更久与你聊天，摸清你的生活、兴趣、家庭和情感需求。受害者投入的不只是钱，还有时间、感情与对未来的期待；相处越久，越觉得关系真实，也越难接受被骗的事实。
 
@@ -2764,7 +2850,7 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 被骗后除了存款蒸发，还会伴随羞愧、自责与失落。很多人不敢告诉家人、害怕被嘲笑，或因不愿面对真相而迟迟不报案——骗子利用的正是这种心理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_03.jpg%3Fitok%3Ddy-02epS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_03.jpg?w=800&ssl=1&quality=75"></div>
 
 包装成事业有成的商人、海外工程师、军官、医生、设计师或驻外专业人士。他们成熟、多金、体贴，又刚好总有时间陪你，完美得像梦中情人。
 
@@ -2786,7 +2872,7 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 不愿认赔的沉没成本：投入了数月时间和大量感情后，很多人宁愿抱着“都走到这一步了，再帮他最后一次也许就能解决”的侥幸，结果越陷越深。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_02.jpg%3Fitok%3DAdHsLNJT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_02.jpg?w=800&ssl=1&quality=75"></div>
 
 不只听甜言蜜语，务必核实身份：对方若长期拒绝见面、回避实时视频通话，却不断谈情说未来，必须提高警惕，切勿轻信对方提供的照片、职业资料和个人故事。
 
@@ -2818,7 +2904,7 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_johnathanheung.jpg%3Fitok%3DsgoT847t&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_johnathanheung.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）香港影视大亨向华强日前庆祝78岁生日，大儿子向佐昨天（23日）——惊喜晒出家庭聚会影片，曝光久未露面的弟弟向佑现身替爸爸庆生！
 
@@ -2833,54 +2919,6 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 除了母子关系趋缓，大儿子向佐一直以来也相当心疼弟弟。他曾在节目《言外之易》坦言，向佑的联络方式都被妈妈删除了，也直言不能接受父母对自己无条件包容，对弟弟却相当严苛。“我很爱我弟弟，宁愿分给他一半，但这不是我能决定。”
 
 標籤：向佑、Johnathan Heung、向华强、Charles Heung、向佐、Jacky Heung
-
-
----
-### “Jumanji: Open World” 游戏入侵现实世界，黄金班底默契依旧！
-
-*2026-12-24 13:06｜林家豪*
-
-摘要：《Jumanji: Open World》是新版三部曲最终章，把“玩家进入游戏”反转成“游戏入侵现实世界”，为横跨30年的系列开启新局。
-
-Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gillan全员回归，玩家与游戏化身首次在现实碰面，笑点与混乱升级。
-
-电影延续动作冒险与群戏喜剧特色，4位主演默契依旧，尤其Dwayne Johnson和Kevin Hart凭反差演出撑起不少笑料。
-
-新概念虽有新鲜感，但剧情仍沿用系列熟套路，角色互换的惊喜减弱；整体仍是一部轻松热闹的合家欢作品。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
-
-（图：Sony Pictures ）
-
-从1995年的神秘棋盘游戏，到2017年进化成危机四伏的电玩世界，“Jumanji”系列不断改写游戏规则，带领观众展开充满惊喜与欢笑的冒险。暌违7年推出的“Jumanji: Open World”迎来新版三部曲最终章，这一次不再只是玩家闯入游戏，而是游戏入侵现实世界，为这场横跨多年的银幕冒险掀开全新篇章。
-
-导演Jake Kasdan再次掌舵，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gillan 4位黄金班底悉数回归，当游戏中的正反派角色及凶猛野兽被意外释放到现实世界，熟悉的城市顿时沦为危机四伏的游戏场，而玩家与游戏化身更首次在现实世界碰面，为故事增添不少趣味。
-
-系列最吸引人的地方，始终不是惊险刺激的闯关过程，而是4位主角之间无可取代的喜剧默契。
-
-经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_01.jpeg%3Fitok%3DLG0z8km3&q=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_02.jpeg%3Fitok%3DP3PYpRYa&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_03.png%3Fitok%3DPnOWXSOS&q=75"></div>
-
-其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
-
-电影延续系列招牌的动作冒险元素，将野兽追逐、惊险危机与无厘头笑料融为一体。难得的是，电影并未刻意追求沉重或深奥的主题，而是保留老派冒险电影的纯粹乐趣，让不同年龄层的观众都能轻松投入其中。
-
-只是，电影虽然打出游戏入侵现实世界的全新概念，却未能充分发挥这个设定的潜力，故事发展依然离不开前作熟悉的套路。曾经令人耳目一新的角色互换桥段，经过多次重复使用后，惊喜感也难免打折。
-
-“Jumanji: Open World”或许不是系列中最精彩、最具创意的一部，却依然是一部有笑声、有动作、有温度的合家欢电影。看着4位老战友最后一次并肩作战，尽情释放彼此的喜剧魅力，也让这场陪伴观众近10年的冒险，多了一份告别的不舍。
-
-標籤：Jumanji: Open World、Dwayne Johnson、Jack Black、Kevin Hart、Karen Gillan
 
 
 ---
@@ -3042,6 +3080,54 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 
 ---
+### “Jumanji: Open World” 游戏入侵现实世界，黄金班底默契依旧！
+
+*2026-12-24 13:06｜林家豪*
+
+摘要：《Jumanji: Open World》是新版三部曲最终章，把“玩家进入游戏”反转成“游戏入侵现实世界”，为横跨30年的系列开启新局。
+
+Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gillan全员回归，玩家与游戏化身首次在现实碰面，笑点与混乱升级。
+
+电影延续动作冒险与群戏喜剧特色，4位主演默契依旧，尤其Dwayne Johnson和Kevin Hart凭反差演出撑起不少笑料。
+
+新概念虽有新鲜感，但剧情仍沿用系列熟套路，角色互换的惊喜减弱；整体仍是一部轻松热闹的合家欢作品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
+
+（图：Sony Pictures ）
+
+从1995年的神秘棋盘游戏，到2017年进化成危机四伏的电玩世界，“Jumanji”系列不断改写游戏规则，带领观众展开充满惊喜与欢笑的冒险。暌违7年推出的“Jumanji: Open World”迎来新版三部曲最终章，这一次不再只是玩家闯入游戏，而是游戏入侵现实世界，为这场横跨多年的银幕冒险掀开全新篇章。
+
+导演Jake Kasdan再次掌舵，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gillan 4位黄金班底悉数回归，当游戏中的正反派角色及凶猛野兽被意外释放到现实世界，熟悉的城市顿时沦为危机四伏的游戏场，而玩家与游戏化身更首次在现实世界碰面，为故事增添不少趣味。
+
+系列最吸引人的地方，始终不是惊险刺激的闯关过程，而是4位主角之间无可取代的喜剧默契。
+
+经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_02.jpeg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_03.png?w=800&ssl=1&quality=75"></div>
+
+其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
+
+电影延续系列招牌的动作冒险元素，将野兽追逐、惊险危机与无厘头笑料融为一体。难得的是，电影并未刻意追求沉重或深奥的主题，而是保留老派冒险电影的纯粹乐趣，让不同年龄层的观众都能轻松投入其中。
+
+只是，电影虽然打出游戏入侵现实世界的全新概念，却未能充分发挥这个设定的潜力，故事发展依然离不开前作熟悉的套路。曾经令人耳目一新的角色互换桥段，经过多次重复使用后，惊喜感也难免打折。
+
+“Jumanji: Open World”或许不是系列中最精彩、最具创意的一部，却依然是一部有笑声、有动作、有温度的合家欢电影。看着4位老战友最后一次并肩作战，尽情释放彼此的喜剧魅力，也让这场陪伴观众近10年的冒险，多了一份告别的不舍。
+
+標籤：Jumanji: Open World、Dwayne Johnson、Jack Black、Kevin Hart、Karen Gillan
+
+
+---
 ### 窦靖童翻唱五月天《拥抱》，大安森林公园拍MV，收工乐吃炒饭！
 
 *2026-12-23 12:19｜vibes by 8world*
@@ -3058,7 +3144,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=800&ssl=1&quality=70"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -3096,7 +3182,7 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
 
@@ -3122,9 +3208,9 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
 海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
 
@@ -3132,7 +3218,7 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png?w=800&ssl=1&quality=75"></div>
 
 这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
 
@@ -3144,11 +3230,11 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg?w=800&ssl=1&quality=65"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
 
 海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
 
 海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
 
@@ -3174,9 +3260,9 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek.jpg?w=800&ssl=1&quality=55"></div>
 
 （图：People People Brewing Co.）
 
@@ -3186,7 +3272,7 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek2.jpg?w=800&ssl=1&quality=60"></div>
 
 （图：People People Brewing Co.）
 
@@ -3220,9 +3306,9 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 假设你已提前订好餐厅、预留了座位，但临近用餐时突然改变主意不想去了。
 
@@ -3258,9 +3344,9 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg?w=800&ssl=1&quality=65"></div>
 
 站在杂菜饭档口前，有些人会用眼睛扫过整排菜色，最后还是点回那几样最熟悉、最爱吃的；有些人却喜欢每天换花样，什么都想试一试，吃饭也要寻求新鲜感。
 
@@ -3300,23 +3386,23 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming1a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming2.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming5.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=70"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming9.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
 
 香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
 
@@ -3362,17 +3448,17 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox03.jpg?w=800&ssl=1&quality=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox06.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=65"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox01.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox02.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox04.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox05.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
 
 这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
 
@@ -3382,31 +3468,31 @@ HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用�
 
 来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=70"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills05.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills06.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=70"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills08.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills07.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills09.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills11.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills12.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills13.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills01.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
 
 今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
 
@@ -3421,95 +3507,3 @@ Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Maka
 重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
 
 標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
-
-
----
-### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-*2026-12-22 17:54｜吴淑慧*
-
-摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
-
-车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
-
-RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！
-
-Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉
-
-痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
-
-新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
-
-RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
-
-RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
-
-標籤：新柔地铁、RTS Link
-
-
----
-### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
-
-*2026-12-18 10:46｜林家豪*
-
-摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
-
-艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
-
-艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
-
-谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
-
-在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
-
-艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
-
-艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
-
-艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
-
-“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
-
-艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
-
-艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
-
-两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
-
-虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
-
-艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
-
-她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
-
-尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
-
-艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
-
-她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
-
-艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-標籤：艾薇、Ivy Lee
