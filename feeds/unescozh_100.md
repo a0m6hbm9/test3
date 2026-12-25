@@ -2164,7 +2164,59 @@ Respond to Current Global Challenges (AI, Climate Change Biodiversity…)
 ---
 ### 以孩童之视角审视流亡现象
 
-*2026-01-28 14:33*
+*2026-01-28 14:28*
+
+联合国教科文组织《信使》
+
+<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div>
+
+<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div>
+
+快速链接
+
+联合国教科文组织《信使》
+
+* Who we are * About us * UNESCO in Brief * Our history * Key data * Laboratory of ideas * Visit us
+
+* Accountability * Core data portal * Budget & Strategy * Internal Oversight Service * Reform / Strategic transformation * Funding needs and Data * Financial regulations * Access to Information * Stakeholder Response Mechanism (SRM)
+
+* Global Priorities * Gender Equality * Priority Africa
+
+* Key Challenges * Futures of Education * Spirit of Mosul * Ethics of A.I * Biodiversity * All key challenges
+
+* Where we work * UNESCO lists and designations * Creative Cities * Biosphere Reserves * Memory of the World Register * Intangible Cultural Heritage * UNESCO Global Geoparks * World Heritage * Prizes
+
+* UNESCO in the World * Member States * Field Offices * Networks
+
+* For Member States * Governance * Executive Board * General Conference * Headquarters Committee * Country Profiles * Member States Portal * Strategic Management Board
+
+* Calendar of events * All Events * Statutory Meetings * Governing Bodies * Delegates Meetings * Cultural Events at Headquarters * UNESCO commemorations
+
+* Latest activities * News * Credentials * Calls
+
+* Statutory Documents * Headquarters Commitee * General Conference documents * Executive Board documents * Approved programme and budget 2024-2025 (42 C/5)
+
+* Resources * Documents * UNESDOC - Digital library * Art Collection * Multimedia archives * Archives * UNESCO Courier * Official Photo Gallery * Basic Texts
+
+* Databases and Statistics * Core data portal * key data * Observatory of killed Journalists * UNESCO Institute for Statistics * World Inequality Database on Education
+
+All UNESCO websites
+
+中文
+
+* 订阅教科文组织《信使》杂志
+
+Search
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/banner_mobile/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+© Fotohane DARKROOM
+
+故事
+
+照片：摄影之家暗房
+
+28 January 2026
 
 文字： 卡特琳娜·马尔可洛娃（Katerina Markelova） ，联合国教科文组织
 
@@ -2173,6 +2225,84 @@ Respond to Current Global Challenges (AI, Climate Change Biodiversity…)
 “摄影之家暗房”由叙利亚摄影师塞尔贝斯特·萨利赫（Serbest Salih）和土耳其摄影师阿马尔·克勒奇（Amar Kılıç）于2024年创立，是一个非营利项目，旨在向8—15岁曾经历战争与流亡的儿童和青少年传授摄影技艺。在为期6—8周的工作坊中，他们学习装填胶卷、构图取景以及冲洗照片。最为重要的是，他们借此学会讲述自己的故事，用影像表达难以言说的感受，并与他人分享自己的经历。
 
 一年来，已有126名儿童加入这场探索之旅。他们的作品已在伦敦、多伦多、雅典、金奈展出。无论在何处，这些影像都展现出同样的活力——一种源自儿童视角的生活新貌。“摄影之家”的力量在于它的简单朴素：一间暗房、几台相机，以及坚信艺术能够修复暴力所破坏的一切的信念。塞尔贝斯特·萨利赫坦言，每当看到孩子们在显影盘中看到图像如魔法般显现时所流露出的惊叹之情，他总是深受触动。这种魔法虽然转瞬即逝，却不可或缺。
+
+* Mahmut, 9 years old. © Fotohane DARKROOM * Yusuf, 10 years old. © Fotohane DARKROOM
+
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-02-WEB.jpg.webp?itok=fX6yEG9c"></div>
+
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-03-WEB.jpg.webp?itok=4jJL4BuQ"></div>
+
+1/
+
+Previous _chevron\_left_ Next _chevron\_right_
+
+* Samet, 13 years old. © Fotohane DARKROOM * Elif, 13 years old. © Fotohane DARKROOM
+
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-04-WEB.jpg.webp?itok=74_iUndV"></div>
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-05-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+* Asenet, 8 years old. © Fotohane DARKROOM * Enes, 12 years old. © Fotohane DARKROOM
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-06-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-07-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-08-WEB.jpg.webp?itok=Kor8Jxdk"></div>
+
+Saïd, 11 years old and llknur, 7 years old.
+
+* Emir, 13 years old. © Fotohane DARKROOM * Berfin, 9 years old. © Fotohane DARKROOM
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-09-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-10-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+The world in images
+
+印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
+
+以孩童之视角审视流亡现象 28 January 2026
+
+重拾记忆：格里特·里特韦尔德的作品演绎 31 October 2025
+
+走进艺术家韩枫的内心世界，看四季流转 28 July 2025
+
+观点 联合国教科文组织：一个大家庭 25 November 2026
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201.png.webp?w=800&ssl=1&quality=75"></div>
+
+观点 保护脑力，不容他人觊觎 25 November 2026
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201%284%29.png.webp?w=800&ssl=1&quality=75"></div>
+
+观点 的里雅斯特：理论物理正开拓新领域 25 November 2026
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/3_5.png.webp?w=800&ssl=1&quality=75"></div>
+
+观点 打破沉默的记者：迈·阿尔-阿尼 25 November 2026
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/9_1.png.webp?w=800&ssl=1&quality=75"></div>
+
+故事 印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+故事 图书馆的延伸 26 April 2026
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/COU_2_26_ZOOM_WEB_01.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+故事 走进艺术家韩枫的内心世界，看四季流转 28 July 2025
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_ZOOM_WEB_01_0.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+故事 埃尔奥拉，沙特的沙漠明珠 28 July 2025
+
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_GA_ALULA_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+We use cookies on this site to enhance your user experience. For more information on how we use cookies, read our privacy notice .
+
+Decline 接受
 
 
 ---

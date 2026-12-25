@@ -1,128 +1,8 @@
-### 俄国飞弹疑似侵犯芬兰领空　欧盟谴责鲁莽挑衅
-
-*2026-12-25 12:50｜更新：2026-12-25 13:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596513.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社布鲁塞尔25日电） 在芬兰指控俄罗斯侵犯其领空后，欧盟外交和安全政策高级代表卡拉斯（Kaja Kallas）今天谴责俄方做出「鲁莽的挑衅行为」。
-
-法新社报导，芬兰总统史塔布（Alexander Stubb）在记者会上指出：「12月23日星期三侵犯我国领空的物体，极有可能是俄罗斯KH-101巡弋飞弹，且内含炸药。」
-
-卡拉斯则在社群平台X发文表示：「芬兰迅速且果断的应对，展现芬兰及北大西洋公约组织（NATO）保持警戒，准备好捍卫盟国领土。」
-
-她提及：「任何对芬兰安全构成的威胁，都与我们所有人息息相关，赫尔辛基可以仰赖我们全力支持。」
-
-
----
-### 芬兰击落无人飞行物疑是俄国飞弹　北约秘书长谴责
-
-*2026-12-25 12:35｜更新：2026-12-25 13:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596527.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社赫尔辛基25日电） 芬兰总统史塔布（Alexander Stubb）今天表示，芬兰空军击落一架无人飞行物，可能是俄罗斯飞弹，但这起事件似乎并非蓄意针对芬兰。
-
-法新社报导，芬兰一架战斗机23日在该国中部皮赫蒂普达斯（Pihtiputaa）与皮海耶尔维（Pyhasalmi）之间区域击落一架无人飞行物。这架飞行物从芬兰与俄罗斯长达1340公里的东部边界越境进入芬兰。
-
-史塔布在记者会指出：「12月23日星期三侵犯我国领空的物体，极有可能是俄罗斯KH-101巡弋飞弹，且内含炸药。」
-
-史塔布表示，没有理由认为这是一起蓄意针对芬兰的行动。他还说，目前「芬兰并未面临直接军事威胁」，这起事件「极为严重且罕见」。
-
-北大西洋公约组织（NATO）秘书长吕特（Mark Rutte）今天在X平台发文谈及此事时写道，北约与芬兰同在，这是俄罗斯对乌克兰发动战争所引发的又一起危险事件。
-
-
----
-### 俄乌48小时耶诞停火进入尾声　双方互控违规
-
-*2026-12-25 12:05｜更新：2026-12-25 12:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596479.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅25日电） 俄罗斯与乌克兰为期48小时的耶诞停火预定今天稍晚结束，在停火进入倒数最后几个小时之际，俄乌均通报对方违反停火的情事。
-
-法新社报导，乌克兰表示，大规模攻击虽已减少，但俄军在前线顿内茨克州（Donetsk）发动攻击，造成2人死亡；俄罗斯则指控乌克兰违反停火协议逾3000次。
-
-俄乌规划在假期期间进行3次为期两日的停火，耶诞停火是第1次，第2及第3次停火预定分别于跨年夜及明年1月的东正教耶诞节实施，这些停火是由美国居中斡旋促成。 俄罗斯拒绝乌克兰及欧洲方面延长停火的呼吁。克里姆林宫今天指出，总统普丁（Vladimir Putin）尚未收到任何要求延长停火的「具体提案」。
-
-
----
-### 英国王后卡蜜拉得流感　将缺席王室耶诞节礼拜
-
-*2026-12-25 11:20｜更新：2026-12-25 11:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596330.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伦敦25日电） 英国白金汉宫发布声明表示，王后卡蜜拉（Queen Camilla）罹患季节性流感，目前正康复中，将缺席今天举行的王室传统耶诞节礼拜活动。
-
-法新社报导，英国王室年度耶诞节聚会将于英格兰东部、英王查尔斯三世（King Charles III）的山均汉姆堡（Sandringham Estate）举行。
-
-白金汉宫（Buckingham Palace）指出：「王后（卡蜜拉）对于无法出席这项传统教会礼拜活动，感到非常失望。」
-
-查尔斯三世的胞弟、前王子安德鲁（Andrew）也是缺席礼拜仪式的王室成员之一。他因与被定罪的性犯罪者艾普斯坦（Jeffrey Epstein）有关联，去年遭褫夺王室头衔。
-
-查尔斯三世的小儿子哈利王子（Prince Harry）也将缺席这场礼拜，预计改与妻子梅根马克尔（Meghan Markle）的母亲在美国共度耶诞假期。
-
-哈利、梅根和两名子女今夏搬回英国，距离他们与王室爆发激烈决裂已过6年。他们虽已与查尔斯三世会面，但哈利与兄长威廉王子（Prince William）关系仍疏远。
-
-
----
-### 巴黎郊区男子从公寓3楼丢下双胞胎女婴　当地民众震怒
-
-*2026-12-25 10:05｜更新：2026-12-25 10:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596123.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社法国庞坦24日电） 法国巴黎郊区居民昨天目睹一名48岁男子，将一对3个月大双胞胎女婴从3楼窗户丢下，造成1人丧命、1人伤势危急。法国当局今天设立心理辅导小组，协助当地民众。
-
-法新社报导，这起事件发生在昨天，地点是巴黎郊区庞坦（Pantin）。事发后，目击者殴打该名男子，他因伤势严重被送往医院。这名男子并非两名女婴的父亲。
-
-20岁学生萨拉巴南（Jerome Sarabanan）说，他走出自己住的建筑物时，看见「该名男子倒在地上，浑身是血」，消防人员则在一旁照料两名女婴。
-
-检察官德博谢尔（Alexandre de Bosschere）指出，该名男子后来从医院移送警方拘留，警方目前以故意杀害未成年人罪嫌调查此案。
-
-约有100名居民今天聚集在事发大楼附近，对这起事件表达震惊与愤怒。
-
-德博谢尔表示，事发大楼附近的一处区政中心已设有心理紧急应变小组，协助「目睹这起悲剧的民众」。
-
-
----
-### 叙利亚首都汽车炸弹攻击　酿3死7伤
-
-*2026-12-25 09:35｜更新：2026-12-25 10:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596091.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社大马士革25日电） 叙利亚当局表示，首都大马士革一处高级地段昨天发生爆炸，造成3人丧命。一名安全部门消息人士指出，这是一起汽车炸弹攻击。
-
-叙利亚国营电视台报导，大马士革梅泽赫区（Mazzeh）一辆计程车发生爆炸。该区设有多国大使馆及联合国办公室，爆炸地点邻近一处安全检查站。 官媒叙利亚新闻社（SANA）引述卫生部指出，这起爆炸造成3人死亡、7人受伤。
-
-上述两家媒体均未说明爆炸原因，但前述不具名安全部门消息人士告诉法新社，该辆计程车后车厢内放置的爆裂装置发生爆炸。
-
-
----
-### 澳洲雪梨耶诞节异常寒冷　创2012年以来同日最低温
-
-*2026-12-25 09:05｜更新：2026-12-25 09:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596002.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社雪梨25日电） 澳洲最大城雪梨居民今天迎来多年来最寒冷的耶诞节，当地发布强风及豪雨警报。
-
-法新社报导，由于耶诞节时逢南半球盛夏，雪梨居民通常会在海滩或自家庭院烤肉并享用海鲜，欢庆耶诞佳节。
-
-但今年耶诞夜降下大雨，雪梨居民今天醒来时，迎接他们的却是寒冷天气。澳洲气象局表示，当地气温摄氏17度，体感温度仅摄氏13度。
-
-澳洲气象局指出，这是2012年以来耶诞节当日最低气温，原因是「沿海低气压系统」（coastal low pressure system）影响。
-
-强风吹袭后，雪梨部分地区数以千计住户停电，电力供应商澳电网Ausgrid通报，雪梨各地均传出停电情况。
-
-
----
 ### 冬季风暴袭美 平安夜交通大乱
 
 *2026-12-25 06:35｜更新：2026-12-25 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595549.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595549.jpg%3Fver%3D0843be28&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约24日电） 美国今天在耶诞假期旅运繁忙期间遭遇大型冬季风暴侵袭，强风豪雨及降雪造成纽约等地平安夜航班大乱。
 
@@ -152,7 +32,7 @@
 
 *2026-12-25 06:35｜更新：2026-12-25 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595535.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595535.jpg%3Fver%3Deb754f6e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社古巴25日电） 古巴外交部今天表示，千里达及托巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，千里达及托巴哥成为最新一个与这个共产岛国断交的国家。
 
@@ -164,7 +44,7 @@
 
 *2026-12-25 06:20｜更新：2026-12-25 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595506.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595506.jpg%3Fver%3D6057e461&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿24日电） 美国总统川普今天表示，他不会否决国会通过的一项法案。这项法案将对半导体晶片实施严格的新出口管制，尽管川普对法案可能引发北京报复行动有所顾虑。
 
@@ -184,7 +64,7 @@
 
 *2026-12-25 03:20｜更新：2026-12-25 03:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595400.jpg%3Fver%3D5f3402f3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州棕榈滩24日电） 美国总统川普今天说，塞尔维亚炸药工厂爆炸事件原因将在「未来24小时内」厘清。「纽约时报」先前报导，美国情报单位将此事归咎于俄罗斯军事情报局（GRU）。
 
@@ -204,7 +84,7 @@
 
 *2026-12-25 02:50｜更新：2026-12-25 03:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595372.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595372.jpg%3Fver%3Db18d5dcf&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社梵蒂冈24日电） 天主教教宗良十四世（Pope Leo XIV）今天祈求「耶诞和平」传遍全球。与此同时，被尊为耶稣诞生地的伯利恒（Bethlehem）民众也欢庆佳节，期盼在多年战火后迎来更美好的未来。
 
@@ -242,7 +122,7 @@
 
 *2026-12-24 21:50｜更新：2026-12-24 22:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595226.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595226.jpg%3Fver%3D57ab2152&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿24日电） 美国总统川普今天表示，他将在「未来几周内」决定是否对古巴采取军事行动。这番说法显示，川普预期不会在年底前对古巴发动军事干预。
 
@@ -264,7 +144,7 @@
 
 *2026-12-24 13:50｜更新：2026-12-24 14:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593869.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593869.jpg%3Fver%3D68413160&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社墨西哥市23日电） 地方当局表示，墨西哥南部契亚帕斯州（Chiapas）山区今天发生巴士车祸，造成至少11人死亡、8人受伤。
 
@@ -282,7 +162,7 @@
 
 *2026-12-24 13:35｜更新：2026-12-24 14:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593883.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593883.jpg%3Fver%3D4ab95a4b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰与俄罗斯为期两天的耶诞停火已正式生效。乌克兰总统泽伦斯基（Volodymyr Zelenskyy）表示，截至今天下午， 双方停火在多数前线地区大致维持，但仍记录到部分违规情事。 泽伦斯基在社群平台X发文表示：「截至目前，今天开始以来尚未记录到俄方发动飞弹攻击、使用航空炸弹或大规模无人机攻击。前线多数地区维持平静。然而，令人遗憾的是，仍记录到俄方违规行为。」
 
@@ -292,7 +172,7 @@
 
 *2026-12-24 13:20｜更新：2026-12-24 13:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593723.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593723.jpg%3Fver%3D3ebb2d7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京24日电） 针对前日本自卫队军官村田晃大持刀闯入中国驻日本大使馆一案，日本东京地方法院今天判处其1年6个月拘禁刑，缓刑4年并附带保护观察。
 
@@ -312,7 +192,7 @@
 
 *2026-12-24 13:05｜更新：2026-12-24 13:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593709.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593709.jpg%3Fver%3D674c8a50&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰政府机构表示，在与俄罗斯的交换行动中接收251具推定为军人的遗体，并归还22具给俄方。这是交战双方少数维持合作的领域，俄乌已展开为期2天耶诞停火。
 
@@ -332,7 +212,7 @@
 
 *2026-12-24 12:05｜更新：2026-12-24 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593386.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593386.jpg%3Fver%3D1b08f152&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京24日电） 美国国会参众两院近日通过晶片出口管制法案并送交总统川普签署，中国外交部发言人郭嘉昆今天在例行记者会表示，相关法案严重损害中美两国关系。 郭嘉昆指称，「中方已经多次阐明在美国输华芯片问题上的立场，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系」。
 
@@ -346,7 +226,7 @@
 
 *2026-12-24 11:35｜更新：2026-12-24 12:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593200.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593200.jpg%3Fver%3D8931cc9e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德24日电） 地方当局发言人表示，巴基斯坦西北部开柏普赫图瓦省一场葬礼今天发生自杀炸弹攻击，死亡人数增至27人，另外有37人受伤。
 
@@ -831,3 +711,99 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 美国检方办公室提及，另有2名共同被告也遭控共谋电信诈欺罪，目前拘押于泰国。
 
 日本法务省今天透过声明指出，在美国要求下，苏元淼今年10月于东京被逮捕。
+
+
+---
+### 巴基斯坦：打击阿富汗东部2处塔利班据点　19人丧生
+
+*2026-12-23 14:20｜更新：2026-12-23 14:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589718.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伊斯兰马巴德23日电） 巴基斯坦政府今天指出，已经于夜间空袭阿富汗东部2处「巴基斯坦塔利班」（Pakistani Taliban）据点，至少19人丧命。
+
+法新社报导，巴基斯坦新闻部长塔拉（Attaullah Tarar）在社群媒体X平台发文：「目标遭到精准摧毁，初步通报显示有19人死亡。」
+
+塔拉声称，这些据点是由巴基斯坦塔利班在使用。
+
+
+---
+### 韩国174个公共机构将迁往地方　央行员工走上街头抗议
+
+*2026-12-23 13:50｜更新：2026-12-23 14:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589440.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔23日电） 韩国政府今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，此举引发央行员工强烈反弹，宣布对政府「全面开战」。
+
+韩国长期面临区域发展失衡问题，全国5100万人口中，约有半数集中在首尔首都圈，以寻求工作及教育机会。
+
+韩国中央银行韩国银行（Bank of Korea）反对搬迁计画，计画公布后，央行员工走上街头，手持写有「停止政治干预！」及「别碰韩国银行！」的标语牌。
+
+韩国银行工会在给法新社的声明中说：「面对行事仓促、违法又耍弄卑劣手段的政府，我们宣布全面开战。」
+
+这个代表央行57%员工的工会，主张中央银行是独立机构，不应被纳入这次搬迁计画。
+
+韩国银行总裁申铉松上周表示，政府迁移央行总部的计画「将损害国际社会对韩国中央银行体系的信心，并对国家的对外信誉造成不利影响」。
+
+韩国银行也表示：「政府推动区域均衡发展的政策，不应损害韩国银行的独立性、国家的金融与经济稳定，或韩国成为全球金融中心的目标。」
+
+韩国总统李在明则驳斥央行的反对意见。他在社群平台X发文表示：「韩国银行长期以来主张，公共及行政机构有必要迁出首都圈，但如今若说『除了我以外，其他机构都该搬』，民众恐怕会觉得奇怪。」
+
+
+---
+### 与那国岛邻近台湾战略地位重要　日本加强防卫部署增
+
+*2026-12-23 09:50｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92588135.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社与那国岛23日电） 随着日本政府加强防御，因应来自中国的潜在威胁，邻近台湾的日本与那国岛近年军事部署迅速扩大，这座人口约1600人的偏远岛屿战略地位重要。
+
+日本首相高市早苗领导的政府上周推动全面检讨国家安全战略，包括大幅提高国防支出。东京也计画在与那国岛部署中程飞弹，并透过基础建设补助及增加税收回馈地方政府。
+
+与那国岛以半野生原生马匹及潜水活动闻名，但随着驻军与军事设施增加，居民逐渐担忧，岛上独特的生活型态与经济发展，未来可能愈来愈依赖军方。
+
+当地历史最悠久的泡盛酒厂第5代经营者崎元俊男（Toshio Sakimoto）表示，自2016年约200名军人及眷属进驻以来，相关人数已增至350人以上，约占全岛人口两成。他担心，军事部署扩大将使居民更难自主决定与那国岛的未来。
+
+不过，青山学院大学政治学者松田拓也（Takuya Matsuda）指出，强化与那国岛及日本西南部岛屿的防御，对反制中国施压至关重要。由于这些岛屿邻近台湾及中国，部署反舰与防空系统可能增加中国武力犯台的难度。
+
+与那国岛距东京逾2000公里，距台湾仅约110公里。中国近年频繁派遣军舰与军机在周边活动。
+
+2022年美国联邦众议院议长裴洛西（Nancy Pelosi）访台后，中国在台湾周边试射飞弹，其中一枚落在距与那国岛约80公里处。
+
+部队进驻初期曾被视为扭转人口外流的契机。与那国岛人口于1947年一度达1万2000人，2015年却跌破1500人。首批部队进驻后，人口曾回升至1700人，并带来税收及基础建设效益。
+
+然而，人口外流问题仍未解决，学生离岛升学后往往留在外地定居。当地渔业协同组合长小岛茂树（Shigeki Kojima）担忧，若人口持续减少、驻军人数增加，地方自治可能受到影响。
+
+部分居民主张，与那国岛应利用邻近台湾及中国的地理优势发展海事贸易，振兴地方经济，降低战争风险，而非过度依赖军事部署。
+
+
+---
+### 俄军耶诞停火前猛轰乌克兰　狂射近30枚弹道飞弹
+
+*2026-12-23 09:20｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92588107.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅23日电） 俄罗斯夜间接连朝乌克兰发射多波弹道飞弹，造成多栋公寓大楼起火，首都基辅超过33万人无电可用。这波攻击发生时，距离耶诞节停火生效只剩下数个小时。
+
+俄罗斯在这场持续数小时的攻击中，发射近30枚弹道飞弹。乌克兰总统泽伦斯基（Volodymyr Zelenskyy）痛批俄罗斯「邪恶」、「渴望摧毁人命」。
+
+乌克兰紧急救援单位发布声明表示，攻击自昨天深夜展开后，救援人员在基辅两栋不同建筑的瓦砾堆中，各寻获一具遗体。
+
+根据当局说法，另有20人受伤，且基辅今天清晨有超过33万人无电可用。
+
+法新社驻基辅记者听见震耳欲聋的爆炸声，当局则一再表示，俄军正发射速度极快、难以拦截的弹道飞弹。
+
+基辅市长克里契科（Vitali Klitschko）表示，上午交通尖峰时段，弹道飞弹以市内一座主要桥梁为攻击目标。由于威胁升高，警方封闭所有跨河通道。
+
+内政部长维希夫斯基（Ivan Vygivsky）表示，「光是在首都，这波攻击就造成超过24栋住宅建筑受损」，且「死伤者中有儿童」。但他未提供人数，也未说明地点。
+
+另外，俄军今天也空袭乌克兰南部城市札波罗热（Zaporizhzhia），乌克兰国家警察表示，一架无人机击中一栋公寓，造成一名34岁女子及她11岁和13岁的两名女儿在住处丧生。地方当局另表示，市内一座加油站也遭无人机攻击，造成一名61岁男性死亡。
+
+俄国方面也表示，乌克兰夜间出动超过800架无人机进行攻击，但暂无重大损害相关通报。
+
+在美国斡旋下，乌克兰与俄罗斯同意实施3次短暂停火，分别为12月24至26日的耶诞节期间、跨年期间，以及明年1月6至8日的东正教耶诞节期间。
+
+首次停火预定于基辅时间今晚11时1分（格林威治时间21时1分）生效。 过去的停火协议成效不一。泽伦斯基昨天与美国总统川普（Donald Trump）通话，强调必须确保这次停火成功。

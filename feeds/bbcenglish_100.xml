@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T15:33:54+00:00</updated>
+  <updated>2026-12-25T16:07:43+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -49,6 +49,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"/>
     <summary>Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.</summary>
     <published>2026-12-25T13:03:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqy778zkn448o</id>
+    <title>Wham's Last Christmas makes history as the 75th Christmas number one</title>
+    <updated>2026-12-25T15:19:36+00:00</updated>
+    <content type="html"><![CDATA[<p>The festive classic tops the chart on the 10th anniversary of singer George Michael's death.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqy778zkn448o"/>
+    <summary>The festive classic tops the chart on the 10th anniversary of singer George Michael's death.</summary>
+    <published>2026-12-25T15:19:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
@@ -173,12 +183,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
     <title>US storms leave over 200,000 without power and travel disrupted on Christmas Day</title>
-    <updated>2026-12-25T13:26:26+00:00</updated>
-    <content type="html"><![CDATA[<p>About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.
+    <updated>2026-12-25T16:07:43+00:00</updated>
+    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
-    <summary>About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.</summary>
-    <published>2026-12-25T13:26:26+00:00</published>
+    <summary>The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.</summary>
+    <published>2026-12-25T16:07:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>

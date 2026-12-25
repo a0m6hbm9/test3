@@ -104,10 +104,6 @@
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
@@ -140,7 +136,7 @@
 
 BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華傳統文化」，師生不得在學校「過西方帶有宗教色彩的洋節或在社交媒體發佈相關內容」。
 
-紐約大學全球事務中心（Center for Global Affairs, New York University）客座教授袁紹御對BBC表示，中國一邊對聖誕節活動進行限制，一邊透過官媒集中發聲強調長津湖戰役紀念日，是典型的「競爭性安排」（counter-programming），即在同一時間推出另一個主題，爭取公眾的注意力。
+紐約大學全球事務中心（Center for Global Affairs, New York University）助理教授袁紹御對BBC表示，中國一邊對聖誕節活動進行限制，一邊透過官媒集中發聲強調長津湖戰役紀念日，是典型的「競爭性安排」（counter-programming），即在同一時間推出另一個主題，爭取公眾的注意力。
 
 美國智庫大西洋理事會（Atlantic Council）非常駐研究員宋文笛則認為，在習近平政府下，北京再三強調要「說好中國故事」，也不斷重申要「文化自信」。因此，在節日論述中突出中國主體性「是北京強化話語權的題內應有之義」。
 
@@ -468,6 +464,8 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 海格羅夫花園（Highgrove Gardens）將貫穿整個聖誕廣播。英王一直率先在莊園推行有機及可持續的園藝和農業耕作方式，並形容自己的願景是讓花園「賞心悅目，與大自然和諧共存」。人與自然之間的聯繫將成為今年聖誕文告的部分內容。
 
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+
 海格羅夫菜園（Highgrove Kitchen Garden）的高級園藝師薩布麗娜·伍德（Sabrina Wood）說：「能夠在一個對他如此特別、又可以與大家分享的地方錄製文告，實在很好。」
 
 「這座花園是他親手打造的，他把自己融入了花園之中，這正是它真正特別的地方。」
@@ -750,10 +748,6 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 布拉金斯卡婭說：「妻子告訴丈夫，如果胚胎無法存活，他們就要離婚，因為他們已經沒有其他辦法共同生育孩子。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 丈夫現在希望將胚胎轉移到鄰國亞美尼亞，但妻子擔心胚胎無法在運送途中存活。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa475%2Flive%2F5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
@@ -921,6 +915,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -1106,9 +1102,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
@@ -1186,9 +1180,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他還宣稱，休戰延長對農民也大有好處。當時他正簽署一項新法，擴大美國生產者獲得貸款與其他措施的機會。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 北京此前已同意在與白宮的休戰協議中增加購買美國農產品。
 
@@ -1248,9 +1240,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1324,9 +1314,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
@@ -1368,9 +1356,7 @@ Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片�
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1500,9 +1486,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 
@@ -1604,9 +1588,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
@@ -1682,9 +1664,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -1758,9 +1738,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -1866,9 +1844,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -2012,9 +1988,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2180,9 +2154,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -2276,9 +2248,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2374,9 +2344,7 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2510,9 +2478,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -2642,9 +2608,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 不過，關鍵始終在於取得平衡。即使聖誕節期間的活動安排得密密麻麻，肖爾仍建議大家選擇適當的日子享受美食。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
@@ -2744,9 +2708,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
@@ -2874,9 +2836,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
@@ -3024,9 +2984,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 

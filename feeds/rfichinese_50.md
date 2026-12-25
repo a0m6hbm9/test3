@@ -1,14 +1,60 @@
+### 刚果（金）首都金沙萨致命洪灾 百余人遇难
+
+*2026-12-25 16:08｜古莉*
+
+圣诞节前夕，刚果（金）首都遭遇暴雨袭击，已知至少115人死亡。车辆和房屋被泥浆吞没，建筑物倒塌：周五，金沙萨的搜救行动仍在继续。
+
+发表时间： 25/12/2026 - 17:08
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1db865b2-007d-11f2-9fd0-93f4f5b28d02/w:1024/p:16x9/AP26358424679117.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
+
+2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊） AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi
+
+据法新社周五报道，位于恩加利马市玛玛·耶莫社区，洪水已漫至建筑物屋顶，吞没了汽车、学校和卫生中心，并导致多栋建筑的墙壁坍塌。
+
+翻倒的汽车和小巴以及垃圾散落在泥泞的街道上。
+
+附近一家卫生中心的医生表示，由于泥浆完全堵塞了门窗，被困在里面的患者不得不从屋顶被救出。
+
+据金沙萨省的省长丹尼尔·邦巴（Daniel Bumba）周四至周五凌晨发布的一段视频声明中表示，周一至周二夜间，该市遭暴雨袭击，造成34人死亡；随后在周三至周四夜间，又有一场暴雨导致81人死亡。
+
+他补充说，这些降雨“主要影响了该市“地势起伏”的西部地区，并导致“河流泛滥”和建筑物“坍塌”。
+
+刚果政府发言人穆亚亚（Patrick Muyaya）在X平台上通报称，死亡人数为115人，另有12人失踪，并宣布将采取措施安置受灾群众，同时“启动紧急基础设施修复工作”。
+
+他逐一列举道：“发生了山体滑坡、水土流失，还有道路被毁”，并宣布将采取措施安置受灾居民，同时“启动紧急基础设施修复工作”。
+
+这场灾难在刚果（金）引发了全国性的关注，过去几小时内，许多公众人物在社交媒体上向受害者表达了慰问。
+
+由于缺乏适当维护，或因河道附近存在无序建筑，金沙萨的河流和排水通道经常被垃圾堵塞。
+
+据法新社说，刚果（金）首都金沙萨是一座拥有约1700万人口的超级大都市，目前面临着失控的人口激增，而现有的基础设施在很大程度上无法适应这种增长。
+
+在该国西部通常从10月持续到5月的雨季期间，降雨经常引发致命的洪水和山体滑坡。
+
+自6月以来，刚果总统府在首都街头部署了一支由数百名具有准军事性质的帮派前成员组成的特别行动队，他们被称为“建设者”，原本旨在清理城市环境，特别是疏通河道。
+
+尽管近几个月来市内多条河流已得到清理，但在暴雨来袭时，洪水灾害依然频发。位于城市外围、贫困且人口稠密的社区中，简陋的住所和未铺设柏油路的街道尤其容易受到恶劣天气的影响。
+
+金沙萨省长在视频声明中否认曾对该总统特别工作组进行任何“阻挠”。
+
+据多家当地媒体报道，该特别工作组的资金问题在省政府内部引发了紧张情绪，其成员多次遭到辱骂和投掷石块，特别是在试图清理非法集市时。
+
+標籤：刚果（金）、自然灾害、非洲
+
+
+---
 ### 特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制”
 
-*2026-12-25 15:34｜古莉*
+*2026-12-25 15:34｜更新：2026-12-25 16:13｜古莉*
 
 针对美国国会几乎全票通过管制芯片出口中国的重要法案，特朗普总统周四表示，尽管他对该法案有保留，且面临北京的反制威胁，但他不会对这个标志性法案动用总统否决权。
 
-发表时间： 25/12/2026 - 16:34
+发表时间： 25/12/2026 - 16:34 更改时间： 25/12/2026 - 17:13
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园向媒体记者发表讲话。路透社/内森·霍华德</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
 
-2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园向媒体记者发表讲话。路透社/内森·霍华德 © Nathan Howard / Reuters
+图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。 © Saul Loeb / AFP
 
 唐纳德-特朗普周四在接受美国全国广播公司新闻网（NBC News）电话采访时表示：“我认为这是一项可能会引发很多问题的法案，但我会将其签署成法”。他补充道，“我不会动用否决权”。
 
@@ -82,7 +128,7 @@
 
 *2026-12-25 13:07｜更新：2026-12-25 13:11｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 25/12/2026 - 14:07
 
@@ -262,45 +308,21 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 
 ---
-### 世卫组织：中国公布三例MERS病毒检测结果 已召集独立专家小组审查
+### AI发展掀忧　英王耶诞谈话呼吁：勿让新科技掩盖人性
 
-*2026-12-25 10:27｜更新：2026-12-25 12:17｜艾米*
+*2026-12-25 16:02｜RFI - 法国国际广播电台*
 
-世界卫生组织周四（12月24号）宣布，中国已公布对其境内发现的三例中东呼吸综合症（MERS）人感染病例的实验室分析结果。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 25/12/2026 - 11:27 更改时间： 25/12/2026 - 13:17
+（法新社伦敦25日电） 在人工智慧（AI）发展引发越来越多疑虑之际，英国国王查尔斯三世（King Charles III）今天在年度耶诞谈话中呼吁，不应让新科技「掩盖」人性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
+将 RFI 添加到 Google 收藏夹中
 
-目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。 © Kateryna KON/KKO/Science Photo Library/AFP
+以便在搜索结果中优先显示 RFI 的内容。
 
-这些病例在中国西北部新疆首府乌鲁木齐确诊，是自2015年以来中国首次报告的MERS病例。北京于12月18日向世卫组织通报了这三例病例，其中一例死亡，两例需要住院治疗。
+法新社报导，查尔斯三世在预录谈话中未明确提及AI，但他指出，足以「彻底改变」世界的新科技发展速度日益加快，却永远无法复制所有伟大宗教所教导的「同情与无私这股根本力量」。
 
-据世卫组织称，中东呼吸综合症（MERS-CoV）是一种冠状病毒，可引起严重的呼吸道疾病，主要通过单峰骆驼传播。该联合国卫生机构表示，已于周三召集病毒进化技术咨询小组（TAG-VE）审查此次发现的最新科学数据。该小组由独立专家组成，负责研究具有流行和大流行潜力的重点病毒的进化，并评估其变异是否会影响对公共卫生至关重要的病毒特性。
-
-世界卫生组织在一份声明中表示，在本次会议上，中国疾病预防控制中心“分享了对新疆三例实验室确诊的中东呼吸综合症（MERS）病例的实验室分析结果”。
-
-世卫组织指出，“中国当局表示，2026年12月18日报告的一例近期人类MERS-CoV病例的近乎完整的基因组序列与哈萨克斯坦骆驼科动物的序列有99.87%的同源性。” 但世卫组织强调，“仅凭基因相似性不足以建立流行病学联系，中国和哈萨克斯坦MERS-CoV序列之间的任何关联都需要进一步调查。”
-
-路透社之前有报道称，哈萨克斯坦和中国接壤，世界卫生组织已要求提供更多关于乌鲁木齐双峰骆驼中东呼吸综合症检测的数据。
-
-来自MERS病例报告最集中的国家沙特阿拉伯的一名专家分享了他们的经验。世卫组织还邀请了与新疆接壤的哈萨克斯坦的一位专家，介绍其在骆驼科动物群体中开展的MERS传播研究成果。
-
-路透社周一（12月21号）报道，世界卫生组织上周日晚间曾表示，在乌鲁木齐三名感染者的 367 名接触者中，尚未发现继发病例，但调查仍在进行中。
-
-报道称，这些病例很不寻常，因为所有患者在发病前14天内都没有离开乌鲁木齐的旅行史。他们也没有与中东呼吸综合症病例、骆驼或骆驼制品有过接触的报告。
-
-报道引述沙特阿拉伯阿尔费萨尔大学传染病学教授、该病毒研究权威齐亚德·梅米什（Ziad Memish）表示，就其地理背景而言，这些病例确实非常罕见，但在中东呼吸综合症（MERS）中，感染途径不明的情况并非史无前例。他引用一项研究指出，在2015年至2018年间，约有14%的病例感染途径不明。
-
-世界卫生组织顾问、荷兰病毒学家玛丽昂·库普曼斯在X上发帖表示，这份报告“在病毒学界引起了警觉”，因为中东呼吸综合症（MERS）并非中国本土流行，在阿拉伯半岛以外地区也极为罕见。她补充说：“了解事态发展至关重要。”
-
-世界卫生组织在声明中也表示，进一步调查至关重要，特别是对死亡患者体内病毒进行基因组测序显示，其与在哈萨克斯坦疫情中获得的单峰骆驼和双峰骆驼的序列有超过 99% 的基因相似性。据法国骆驼专家、联合国顾问伯纳德·费耶，2025 年 12 月的数据显示，该地区骆驼可能首次爆发了此类疫情。
-
-2012年至2015年间，中东呼吸综合症（MERS）疫情在全球造成数百人死亡，主要集中在沙特阿拉伯。
-
-2012年至2026年底，世界卫生组织共收到全球2649例MERS病例和967例死亡报告。
-
-標籤：中国、医疗卫生、国际
+他还说：「科技之光日益炽烈，但我们绝不能让它掩盖最耀眼的光芒，那就是我们内心的人性之光。」
 
 
 ---
@@ -386,23 +408,45 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 
 ---
-### 市场评估美中延长贸易休战　亚股收盘互有涨跌
+### 世卫组织：中国公布三例MERS病毒检测结果 已召集独立专家小组审查
 
-*2026-12-25 09:02｜RFI - 法国国际广播电台*
+*2026-12-25 10:27｜更新：2026-12-25 12:17｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+世界卫生组织周四（12月24号）宣布，中国已公布对其境内发现的三例中东呼吸综合症（MERS）人感染病例的实验室分析结果。
 
-（法新社东京25日电） 投资人评估美中延长贸易休战，以及半导体晶片出口紧张情势再起的影响，亚洲股市今天收盘互有涨跌，耶诞假期导致市场交易量偏低。
+发表时间： 25/12/2026 - 11:27 更改时间： 25/12/2026 - 13:17
 
-将 RFI 添加到 Google 收藏夹中
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
 
-以便在搜索结果中优先显示 RFI 的内容。
+目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。 © Kateryna KON/KKO/Science Photo Library/AFP
 
-法新社报导，在美国与中国政府同意将贸易休战再延长6个月后，美国股市昨天收高，但市场仍弥漫谨慎气氛。
+这些病例在中国西北部新疆首府乌鲁木齐确诊，是自2015年以来中国首次报告的MERS病例。北京于12月18日向世卫组织通报了这三例病例，其中一例死亡，两例需要住院治疗。
 
-全球两大经济体美中达成协议，稍稍缓解市场紧张情绪。美国国会议员此前表决通过收紧半导体晶片出口管制，相关晶片对人工智慧（AI）技术的发展至关重要。
+据世卫组织称，中东呼吸综合症（MERS-CoV）是一种冠状病毒，可引起严重的呼吸道疾病，主要通过单峰骆驼传播。该联合国卫生机构表示，已于周三召集病毒进化技术咨询小组（TAG-VE）审查此次发现的最新科学数据。该小组由独立专家组成，负责研究具有流行和大流行潜力的重点病毒的进化，并评估其变异是否会影响对公共卫生至关重要的病毒特性。
 
-香港、首尔及亚洲其他几个金融中心市场今天因耶诞节休市，投资人能够对最新发展做出反应的机会有限。
+世界卫生组织在一份声明中表示，在本次会议上，中国疾病预防控制中心“分享了对新疆三例实验室确诊的中东呼吸综合症（MERS）病例的实验室分析结果”。
+
+世卫组织指出，“中国当局表示，2026年12月18日报告的一例近期人类MERS-CoV病例的近乎完整的基因组序列与哈萨克斯坦骆驼科动物的序列有99.87%的同源性。” 但世卫组织强调，“仅凭基因相似性不足以建立流行病学联系，中国和哈萨克斯坦MERS-CoV序列之间的任何关联都需要进一步调查。”
+
+路透社之前有报道称，哈萨克斯坦和中国接壤，世界卫生组织已要求提供更多关于乌鲁木齐双峰骆驼中东呼吸综合症检测的数据。
+
+来自MERS病例报告最集中的国家沙特阿拉伯的一名专家分享了他们的经验。世卫组织还邀请了与新疆接壤的哈萨克斯坦的一位专家，介绍其在骆驼科动物群体中开展的MERS传播研究成果。
+
+路透社周一（12月21号）报道，世界卫生组织上周日晚间曾表示，在乌鲁木齐三名感染者的 367 名接触者中，尚未发现继发病例，但调查仍在进行中。
+
+报道称，这些病例很不寻常，因为所有患者在发病前14天内都没有离开乌鲁木齐的旅行史。他们也没有与中东呼吸综合症病例、骆驼或骆驼制品有过接触的报告。
+
+报道引述沙特阿拉伯阿尔费萨尔大学传染病学教授、该病毒研究权威齐亚德·梅米什（Ziad Memish）表示，就其地理背景而言，这些病例确实非常罕见，但在中东呼吸综合症（MERS）中，感染途径不明的情况并非史无前例。他引用一项研究指出，在2015年至2018年间，约有14%的病例感染途径不明。
+
+世界卫生组织顾问、荷兰病毒学家玛丽昂·库普曼斯在X上发帖表示，这份报告“在病毒学界引起了警觉”，因为中东呼吸综合症（MERS）并非中国本土流行，在阿拉伯半岛以外地区也极为罕见。她补充说：“了解事态发展至关重要。”
+
+世界卫生组织在声明中也表示，进一步调查至关重要，特别是对死亡患者体内病毒进行基因组测序显示，其与在哈萨克斯坦疫情中获得的单峰骆驼和双峰骆驼的序列有超过 99% 的基因相似性。据法国骆驼专家、联合国顾问伯纳德·费耶，2025 年 12 月的数据显示，该地区骆驼可能首次爆发了此类疫情。
+
+2012年至2015年间，中东呼吸综合症（MERS）疫情在全球造成数百人死亡，主要集中在沙特阿拉伯。
+
+2012年至2026年底，世界卫生组织共收到全球2649例MERS病例和967例死亡报告。
+
+標籤：中国、医疗卫生、国际
 
 
 ---
@@ -414,7 +458,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F526b59d8-fe2d-11f1-aa72-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-0859-1.jpeg&q=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
 
 Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
 
@@ -728,7 +772,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 19:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9bf527e0-1204-11ea-80ac-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fterres_rares_rfi_0.jpg&q=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9bf527e0-1204-11ea-80ac-005056a99247/w:1024/p:16x9/terres_rares_rfi_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
 
 存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
 
@@ -764,7 +808,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -785,36 +829,6 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 况且不屈服法兰西党已印好大批标注原日期的宣传册，只能作废，这笔费用谁来出？梅朗雄在社交媒体上直言，改期“无法接受”。他还质疑称：“那些已经预定、如今要取消的集会场地，违约金又该由谁来赔付？”梅郎雄还要在明年出成立一个独立的选举机构，希望把被动的局面扭转过来。
 
 標籤：2027法国总统选举、法国
-
-
----
-### 芯片管制新法案：“不会动用总统否决权”
-
-*2026-12-24 21:20*
-
-美洲 – 特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会动用总统否决权。该法案可能会引发北京方面的反应。这位美国总统在接受美国全国广播公司（NBC）电话采访时表示:“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。
-
-发表时间： 24/12/2026 - 22:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03e7bd64-fd8e-11f1-96f1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmiami-01.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
-
-Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
-
-特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会对国会通过的旨在限制美国芯片出口的里程碑式法案行使总统否决权。特朗普在接受NBC新闻电话采访时表示：“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。
-
-“我不会否决它，”他补充道。这位共和党总统此前曾对此问题态度暧昧，周二在回答记者提问时只是简单地回答“我们拭目以待”。长期以来，特朗普一直对限制芯片出口持保留意见。
-
-周四早些时候，他在给《华尔街日报》的一封信中重申了他对这项法案的反对。“芯片市场正在崩溃，”他写道，并补充说，这项法案“很可能会导致一场严重的贸易战，甚至更糟”。该法案周一几乎全票获得美国国会议员（包括共和党人和民主党人）通过，此前一天，参议院也以压倒性多数通过了该法案。
-
-法案通过后，中国威胁华盛顿将采取“反制措施”。
-
-中国外交部发言人郭嘉昆周四表示，美国必须“放弃执行”该法案，“否则中国将予以坚决反制”。他还补充说，该法案“将严重扰乱国际经贸秩序”。
-
-在中美贸易冲突脆弱休战之际，美国国会通过的这些限制措施可能会再次引发世界两大经济体之间的紧张关系。华盛顿和北京已同意将贸易关税休战期延长六个月，至2027年7月10日。
-
-中国商务部发言人在一份声明中表示：“此次延期符合两国人民的期望，将为中美经贸合作以及全球经济带来更大的确定性和稳定性。”
-
-標籤：芯片、美洲
 
 
 ---
@@ -914,6 +928,36 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 
 
 ---
+### 芯片管制新法案：“不会动用总统否决权”
+
+*2026-12-24 21:20*
+
+美洲 – 特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会动用总统否决权。该法案可能会引发北京方面的反应。这位美国总统在接受美国全国广播公司（NBC）电话采访时表示:“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。
+
+发表时间： 24/12/2026 - 22:20
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03e7bd64-fd8e-11f1-96f1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmiami-01.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
+
+Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
+
+特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会对国会通过的旨在限制美国芯片出口的里程碑式法案行使总统否决权。特朗普在接受NBC新闻电话采访时表示：“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。
+
+“我不会否决它，”他补充道。这位共和党总统此前曾对此问题态度暧昧，周二在回答记者提问时只是简单地回答“我们拭目以待”。长期以来，特朗普一直对限制芯片出口持保留意见。
+
+周四早些时候，他在给《华尔街日报》的一封信中重申了他对这项法案的反对。“芯片市场正在崩溃，”他写道，并补充说，这项法案“很可能会导致一场严重的贸易战，甚至更糟”。该法案周一几乎全票获得美国国会议员（包括共和党人和民主党人）通过，此前一天，参议院也以压倒性多数通过了该法案。
+
+法案通过后，中国威胁华盛顿将采取“反制措施”。
+
+中国外交部发言人郭嘉昆周四表示，美国必须“放弃执行”该法案，“否则中国将予以坚决反制”。他还补充说，该法案“将严重扰乱国际经贸秩序”。
+
+在中美贸易冲突脆弱休战之际，美国国会通过的这些限制措施可能会再次引发世界两大经济体之间的紧张关系。华盛顿和北京已同意将贸易关税休战期延长六个月，至2027年7月10日。
+
+中国商务部发言人在一份声明中表示：“此次延期符合两国人民的期望，将为中美经贸合作以及全球经济带来更大的确定性和稳定性。”
+
+標籤：芯片、美洲
+
+
+---
 ### 特朗普：古巴将会发生“非常壮观的事情”
 
 *2026-12-24 21:11*
@@ -922,7 +966,7 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 
 发表时间： 24/12/2026 - 22:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a1d744c0-ffde-11f1-a15d-216aed18483f/w:1024/p:16x9/donald-trump-g20-doral-2026-ca04e7-0-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa1d744c0-ffde-11f1-a15d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fdonald-trump-g20-doral-2026-ca04e7-0-1x.jpeg&q=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
 
 Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba AFP - OLI SCARFF
 
@@ -950,7 +994,7 @@ Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle inter
 
 发表时间： 24/12/2026 - 22:09
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8673b5cc-f86a-11f1-8bb3-67d163873a02/w:1024/p:16x9/AP26348665517885.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8673b5cc-f86a-11f1-8bb3-67d163873a02%2Fw%3A1024%2Fp%3A16x9%2FAP26348665517885.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -980,7 +1024,7 @@ Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 24/12/2026 - 22:06
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a56f52ca-fe31-11f1-8034-93f4f5b28d02/w:1024/p:16x9/AP26086608584505.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa56f52ca-fe31-11f1-8034-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26086608584505.jpg&q=75"></div><p align="center"><em>Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026.</em></p>
 
 Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026. AP - Ramon Espinosa
 
@@ -1012,7 +1056,7 @@ Des civils tirent à blanc lors d'une formation militaire de base dispensée par
 
 发表时间： 24/12/2026 - 22:05
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c5fe0d8-feb0-11f1-b416-dda51d11c6f2/w:1024/p:16x9/2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Дональд Трамп пояснив, за уких умов США можуть атакувати Кубу</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5fe0d8-feb0-11f1-b416-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>Дональд Трамп пояснив, за уких умов США можуть атакувати Кубу</em></p>
 
 Дональд Трамп пояснив, за уких умов США можуть атакувати Кубу © Nathan Howard / Reuters
 
@@ -1048,7 +1092,7 @@ Des civils tirent à blanc lors d'une formation militaire de base dispensée par
 
 发表时间： 24/12/2026 - 22:02
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/604d089c-ffdd-11f1-b300-c96e65c7c051/w:1024/p:16x9/GG3VAxGWgAA-zvz.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kaan : 1er vol de l'avion de combat turc de 5e génération</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F604d089c-ffdd-11f1-b300-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FGG3VAxGWgAA-zvz.jpg&q=75"></div><p align="center"><em>Kaan : 1er vol de l'avion de combat turc de 5e génération</em></p>
 
 Kaan : 1er vol de l'avion de combat turc de 5e génération © Aerospatium
 
@@ -1073,32 +1117,6 @@ Kaan : 1er vol de l'avion de combat turc de 5e génération © Aerospatium
 一位土耳其业内人士周三告诉法新社，土耳其和沙特阿拉伯正在合作生产可汗和安卡无人机，这两款无人机也由土耳其航空航天工业公司（TAI）制造。
 
 標籤：土耳其、国际
-
-
----
-### BHV玛黑百货：12月27日晚将永久关闭
-
-*2026-12-24 20:59*
-
-法国 – 巴黎拥有170年历史的BHV玛黑百货（里沃利街门店）将于 2026年12月27日（周日）晚 永久关闭，比此前公布的2027年1月11日提前了两周，位于伊夫林省的 BHV Parly 2 也将同步关门。与此同时，位于巴黎市政厅附近的BHV百货公司也即将进入清算程序，原因是缺乏符合其生存所有必要条件的收购要约。
-
-发表时间： 24/12/2026 - 21:59
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8fb2148-ffdc-11f1-9753-c96e65c7c051/w:1024/p:16x9/bhv-marais-b8dda5-1-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
-
-BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026 AFP - MARTIN BUREAU
-
-管理层于12月24日向法新社确认关门日期提前至12月27日晚；此前因保险和消防安全问题停业近一个月，12月初才刚恢复营业。运营公司自2026年11月2日起处于司法重整程序，巴黎经济活动法院预计于 2027年1月11日 作出裁决。两家门店合计约650—660名员工受到影响。
-
-最后一位竞购者 Cédric Meston 拟保留106个岗位并将门店转向家居与DIY定位，但未能与物业方加拿大基金 Brookfield 谈妥租金条件。
-
-多年来，BHV一直苦苦挣扎，与供应商的紧张关系以及与中国在线零售商希音Shein（将于2025年底成立）的合作关系引发的争议，使其实力进一步削弱。该公司已申请破产保护，并于11月初被巴黎商业法院下令接管。潜在的收购要约原定于12月18日举行听证会进行审查，但最终没有一项要约符合要求。听证会后，BHV总裁卡尔-斯特凡·科滕丹（Karl-Stephane Cottendin）将目前的状况形容为“一团糟”。这家商店原计划营业至1月11日，即法院宣判之日。
-
-这家百货公司于2023年被弗雷德里克·梅林(Frédéric Merlin)旗下的法国大型百货公司(Société des Grands Magasins，简称SGM)从老佛爷百货(Galeries Lafayette)手中收购。2026年6月，梅林将SEGM BHV（包括巴黎的BHV百货和位于郊区Parly 2购物中心的BHV百货）亏本出售给了几位高管，他们随后公布了一项旨在重振公司的复兴计划。
-
-然而，该计划遭遇了资金困乏，管理层将此归咎于与大楼所有者Brookfield的纠纷。但这家加拿大基金否认欠BHV任何款项，并指责这家零售商未能使其店铺符合建筑规范。
-
-標籤：贸易、法国
 
 
 ---
@@ -1374,6 +1392,32 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### BHV玛黑百货：12月27日晚将永久关闭
+
+*2026-12-24 20:59*
+
+法国 – 巴黎拥有170年历史的BHV玛黑百货（里沃利街门店）将于 2026年12月27日（周日）晚 永久关闭，比此前公布的2027年1月11日提前了两周，位于伊夫林省的 BHV Parly 2 也将同步关门。与此同时，位于巴黎市政厅附近的BHV百货公司也即将进入清算程序，原因是缺乏符合其生存所有必要条件的收购要约。
+
+发表时间： 24/12/2026 - 21:59
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8fb2148-ffdc-11f1-9753-c96e65c7c051/w:1024/p:16x9/bhv-marais-b8dda5-1-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
+
+BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026 AFP - MARTIN BUREAU
+
+管理层于12月24日向法新社确认关门日期提前至12月27日晚；此前因保险和消防安全问题停业近一个月，12月初才刚恢复营业。运营公司自2026年11月2日起处于司法重整程序，巴黎经济活动法院预计于 2027年1月11日 作出裁决。两家门店合计约650—660名员工受到影响。
+
+最后一位竞购者 Cédric Meston 拟保留106个岗位并将门店转向家居与DIY定位，但未能与物业方加拿大基金 Brookfield 谈妥租金条件。
+
+多年来，BHV一直苦苦挣扎，与供应商的紧张关系以及与中国在线零售商希音Shein（将于2025年底成立）的合作关系引发的争议，使其实力进一步削弱。该公司已申请破产保护，并于11月初被巴黎商业法院下令接管。潜在的收购要约原定于12月18日举行听证会进行审查，但最终没有一项要约符合要求。听证会后，BHV总裁卡尔-斯特凡·科滕丹（Karl-Stephane Cottendin）将目前的状况形容为“一团糟”。这家商店原计划营业至1月11日，即法院宣判之日。
+
+这家百货公司于2023年被弗雷德里克·梅林(Frédéric Merlin)旗下的法国大型百货公司(Société des Grands Magasins，简称SGM)从老佛爷百货(Galeries Lafayette)手中收购。2026年6月，梅林将SEGM BHV（包括巴黎的BHV百货和位于郊区Parly 2购物中心的BHV百货）亏本出售给了几位高管，他们随后公布了一项旨在重振公司的复兴计划。
+
+然而，该计划遭遇了资金困乏，管理层将此归咎于与大楼所有者Brookfield的纠纷。但这家加拿大基金否认欠BHV任何款项，并指责这家零售商未能使其店铺符合建筑规范。
+
+標籤：贸易、法国
+
+
+---
 ### 两只“出生”于长春市的小企鹅刚满月
 
 *2026-12-24 20:55*
@@ -1382,7 +1426,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 21:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F587f86b8-ffdc-11f1-9c64-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg&q=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/587f86b8-ffdc-11f1-9c64-216aed18483f/w:1024/p:16x9/2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
 
 Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right) © MANDAI WILDLIFE GROUP
 
@@ -1406,7 +1450,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -1438,7 +1482,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:23 更改时间： 24/12/2026 - 15:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9b21245e-ffa5-11f1-aaa9-b345180e84f4/w:1024/p:16x9/AP23156128057444-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b21245e-ffa5-11f1-aaa9-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP23156128057444-1.jpg&q=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
 
 在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。 © AP - Mass Communication Specialist 1st Class Andre T. Richard
 
@@ -1470,7 +1514,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 12:15｜更新：2026-12-24 12:15｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 24/12/2026 - 13:15
 
@@ -1576,7 +1620,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 11:21 更改时间： 24/12/2026 - 15:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb67a0670-ff83-11f1-a0ce-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP12020112508.jpg&q=75"></div><p align="center"><em>在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b67a0670-ff83-11f1-a0ce-c96e65c7c051/w:1024/p:16x9/AP12020112508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。</em></p>
 
 在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。 © AP
 
@@ -1600,47 +1644,11 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 
 ---
-### 韩国法院加重统一教会领袖刑期
-
-*2026-12-24 10:09｜更新：2026-12-24 12:15｜娜塔莎*
-
-据法新社报道，韩国一个上诉法院周四裁定，将被监禁的韩国统一教会领袖韩鹤子的刑期增加4个月。此前，韩鹤子已因相关案件被判处两年监禁。
-
-发表时间： 24/12/2026 - 11:09 更改时间： 24/12/2026 - 13:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F227ff200-ff82-11f1-ad5c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26243181346880.jpg&q=75"></div><p align="center"><em>2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。</em></p>
-
-2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。 Jeon Heon-kyun/EPA POOL via AP - Jeon Heon-kyun
-
-统一教会在韩国拥有广泛的商业利益，涉及媒体、教育和食品流通等领域。由于该组织长期被指与韩国政界存在密切联系，因此一直受到外界关注。
-
-现年83岁的韩鹤子被指控，在其丈夫尹锡悦担任韩国总统期间，向前第一夫人金建希提供包括名牌手袋在内的奢侈品，以换取政策上的支持和便利。
-
-首尔一家上诉法院周四表示，韩鹤子及其他相关人士利用统一教会的经济影响力，将总统选举转变为扩大该组织政治影响力的机会。
-
-主审法官表示，韩鹤子的行为“损害了民主以及政教分离等宪法价值”。
-
-针对韩鹤子的其他指控还包括向前国会议员权性东提供非法资金。
-
-韩鹤子于2025年被捕。今年8月，一审法院以行贿和腐败罪判处她两年有期徒刑。
-
-统一教会周四在给法新社的声明中表示，将“认真对待法院裁决”，并将审查案件中的“部分事实和法律问题”。
-
-该组织还表示，将“尽最大努力加强组织运营的透明度和问责机制”。
-
-统一教会由韩鹤子的已故丈夫文鲜明于1954年创立。该组织宣称在全球拥有约1000万名信徒，但长期以来因其宗教理念和社会影响力引发争议。其中包括将文鲜明视为耶稣基督“再临”的相关教义。
-
-韩鹤子被教会成员尊称为“真母”，并在文鲜明于2012年去世后接掌该组织领导权。
-
-標籤：韩国、宗教、亚洲
-
-
----
 ### 要闻解说 - 北京纪念毛泽东诞辰130周年：在批评与尊重毛遗产间平衡
 
 *2023-12-26 15:36｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 26/12/2023 - 16:36
 

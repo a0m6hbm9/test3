@@ -610,6 +610,34 @@
 
 
 ---
+### 中国全国政协主席王沪宁离开河内 结束访越行程
+
+*2026-12-22 11:40｜更新：2026-12-22 13:33｜Nhan Dan Online*
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2RuHTwWGiJZOb1SUjWEsttZ8KnDxZ_wY1zMAqMABs63A/1-8187.jpg.webp"></div>
+
+12月22日上午，中共中央政治局常委、中国全国政协主席王沪宁率领中国共产党代表团离开河内，圆满结束2026年12月20日至22日对越南进行的工作访问。王沪宁同志此次访越是应越共中央委员会邀请进行的。
+
+访越期间，王沪宁同志和中国共产党代表团前往胡志明主席陵敬献花圈并瞻仰胡志明主席遗容。
+
+越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏以及越共中央书记处常务书记陈锦绣分别会见了中共中央政治局常委、全国政协主席王沪宁同志。越南祖国阵线中央委员会主席裴氏明怀同中国全国政协主席王沪宁举行会谈。
+
+在各场会见和会谈中，越南领导人高度评价王沪宁同志此次访问的意义，此访标志着中共二十大召开以来中国所有高层领导人均已访越，体现了中方对越中关系的高度重视与优先方向。
+
+为继续深化两党两国关系，越南领导人建议双方保持高层常态化战略沟通，提升理论与实践研究合作水平，分享党建与治国理政经验，提高干部培训合作成效；继续拓展各渠道、各层级及两国地方间的交流与合作；保持沟通，妥善处理分歧。其中，越南领导人建议中国政协与越南祖国阵线进一步发挥重要作用，夯实社会民意基础，推动两国关系及两国人民往来朝着更加可持续、互信与友好的方向发展。
+
+越南领导人希望双方加强发展战略对接；建议双方推动更平衡、更可持续的经贸合作，中方为双边货物贸易，尤其是越南农产品提供更多便利，加快推进连接两国的大型战略基础设施项目；推动科技创新合作与高素质人才培养。越南领导人还建议中方继续支持、分享经验并与越方密切配合，共同办好2027 APEC会议年。
+
+中国全国政协主席王沪宁强调中国党和国家始终重视发扬两党两国“同志加兄弟”的传统友谊，始终将发展对越关系放在优先位置。王沪宁同志表示，中方愿同越方一道，有效落实两党两国最高领导人达成的重要共识，巩固政治互信，深化理论合作以提升党的执政能力，推进各领域务实合作走深走实，加强两国战略基础设施互联互通——特别是铁路合作，并深化文化、教育、旅游及人文交流等领域合作。
+
+双方还就共同关心的国际和地区问题交换了意见。
+
+21日晚，中共中央政治局常委、全国政协主席王沪宁和中国共产党代表团、中国驻越南大使何炜出席了《山水同鸣》中越友好音乐会。越南领导代表一同参加。（完）
+
+標籤：王沪宁访越、中共高层全访、战略基础设施、铁路合作、农产品贸易、2027 APEC、祖国阵线与政协、'王沪宁访越、祖国阵线与政协'
+
+
+---
 ### 题为“山水同鸣”的越中友好音乐会在河内举行
 
 *2026-12-22 06:06｜Nhan Dan Online*
@@ -650,31 +678,61 @@
 
 
 ---
-### 中国全国政协主席王沪宁离开河内 结束访越行程
+### 河内圣诞氛围洋溢【组图】
 
-*2026-12-22 11:40｜更新：2026-12-22 13:33｜Nhan Dan Online*
+*2026-12-24 11:33｜更新：2026-12-24 12:21｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2RuHTwWGiJZOb1SUjWEsttZ8KnDxZ_wY1zMAqMABs63A%2F1-8187.jpg.webp&q=75"></div>
+随着2026年圣诞节临近，河内多条街道装饰一新，处处洋溢着浓浓的节日气息。大批市民和游客前往各条街道和购物中心选购装饰品、观光拍照，沉浸在弥漫于首都各处的温馨圣诞氛围之中。
 
-12月22日上午，中共中央政治局常委、中国全国政协主席王沪宁率领中国共产党代表团离开河内，圆满结束2026年12月20日至22日对越南进行的工作访问。王沪宁同志此次访越是应越共中央委员会邀请进行的。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_foXtGIQqcIHDBlL--Ll52D/2-4890.jpg.avif?w=800&ssl=1&quality=65"></div>
 
-访越期间，王沪宁同志和中国共产党代表团前往胡志明主席陵敬献花圈并瞻仰胡志明主席遗容。
+圣诞主题景观吸引市民和游客驻足观赏、拍照。
 
-越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏以及越共中央书记处常务书记陈锦绣分别会见了中共中央政治局常委、全国政协主席王沪宁同志。越南祖国阵线中央委员会主席裴氏明怀同中国全国政协主席王沪宁举行会谈。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_csddWgIFVMjlkPfP0drzaw/3-6890.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-在各场会见和会谈中，越南领导人高度评价王沪宁同志此次访问的意义，此访标志着中共二十大召开以来中国所有高层领导人均已访越，体现了中方对越中关系的高度重视与优先方向。
+众多外国游客在教堂周边漫步、拍照留念。
 
-为继续深化两党两国关系，越南领导人建议双方保持高层常态化战略沟通，提升理论与实践研究合作水平，分享党建与治国理政经验，提高干部培训合作成效；继续拓展各渠道、各层级及两国地方间的交流与合作；保持沟通，妥善处理分歧。其中，越南领导人建议中国政协与越南祖国阵线进一步发挥重要作用，夯实社会民意基础，推动两国关系及两国人民往来朝着更加可持续、互信与友好的方向发展。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_f9glRgU7hCq3yZxyfllxZb/4-6985.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-越南领导人希望双方加强发展战略对接；建议双方推动更平衡、更可持续的经贸合作，中方为双边货物贸易，尤其是越南农产品提供更多便利，加快推进连接两国的大型战略基础设施项目；推动科技创新合作与高素质人才培养。越南领导人还建议中方继续支持、分享经验并与越方密切配合，共同办好2027 APEC会议年。
+外国游客一家在河内大教堂前合影留念。
 
-中国全国政协主席王沪宁强调中国党和国家始终重视发扬两党两国“同志加兄弟”的传统友谊，始终将发展对越关系放在优先位置。王沪宁同志表示，中方愿同越方一道，有效落实两党两国最高领导人达成的重要共识，巩固政治互信，深化理论合作以提升党的执政能力，推进各领域务实合作走深走实，加强两国战略基础设施互联互通——特别是铁路合作，并深化文化、教育、旅游及人文交流等领域合作。
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fxASV4pqTUW438qsYgifJ1/5-3781.jpg.avif"></div>
 
-双方还就共同关心的国际和地区问题交换了意见。
+众多外国游客在教堂周边漫步、拍照留念。
 
-21日晚，中共中央政治局常委、全国政协主席王沪宁和中国共产党代表团、中国驻越南大使何炜出席了《山水同鸣》中越友好音乐会。越南领导代表一同参加。（完）
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cgI9wt9QDafBLgj42RDDcI/6-541.jpg.avif"></div>
 
-標籤：王沪宁访越、中共高层全访、战略基础设施、铁路合作、农产品贸易、2027 APEC、祖国阵线与政协、'王沪宁访越、祖国阵线与政协'
+河内大教堂一带吸引众多年轻人前来拍照留念。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cJZF4grx2znQB_4OoAz0Qc/7-9304.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+外国游客兴致勃勃地与越南民众合影，共享圣诞季的欢乐氛围。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cZSTJ4An4IU0JtViZtSyOn/8.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+行马街色彩斑斓，洋溢着浓厚的圣诞节日气氛。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cdrCg5vISHsAV4ZEvFidNp/9.jpg.avif?w=800&ssl=1&quality=70"></div>
+
+外国游客在行马街选购纪念品。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eZG0M4mwcfD2cFuB62Tolw/10.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+咸龙教堂灯火辉煌，迎接圣诞夜的到来。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eip5HnH9_DzjMOUKcp3Nlt/1-5455.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+商场装饰风格简约，却依然绚丽多彩。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM/12.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+众多外国游客漫步街头，共享2026年圣诞节的欢乐氛围。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cbSd71Y8bUilzztCiPCOlV/13.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+咖啡馆的装饰别具特色，引人注目。
+
+標籤：圣诞节、河内大教堂、河内市民、游客、观光拍照、'圣诞节、观光拍照'
 
 
 ---
@@ -682,7 +740,7 @@
 
 *2026-12-22 17:10｜更新：2026-12-22 21:40｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7%2Ftphcm.jpg.avif&q=75"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7/tphcm.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
 
 《胡志明市百年愿景总体规划》不仅着眼于塑造这座超级都市的发展空间，还致力于提升居民生活质量。从构建多中心城市格局、发展公共交通、建设绿地空间到完善基本生活配套设施，新的规划理念充分体现了以人为本的发展导向。
 
@@ -692,7 +750,7 @@
 
 胡志明市规划与建筑局总体规划处处长李庆心草表示，制定以人为本、具有百年愿景的总体规划是一项具有紧迫性和历史意义的任务。依托连贯一体的城市空间布局，胡志明市确定了金融、高科技和工业三大主导功能，以及海港、物流、机场和旅游四大战略发展动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtat5OQ3XUO_iAyi0JfqTVcYa679KfaTc20LJVFl2LIF8C%2Fkhoi0590.jpg.avif&q=75"></div><p align="center"><em>各位代表出席“胡志明市百年愿景规划——以人民为本的城市”研讨会。（撰稿人供图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtat5OQ3XUO_iAyi0JfqTVcYa679KfaTc20LJVFl2LIF8C/khoi0590.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表出席“胡志明市百年愿景规划——以人民为本的城市”研讨会。（撰稿人供图）</em></p>
 
 规划旨在将胡志明市建设成为宜居、智慧、现代化、全面发展的全球性城市，跻身世界一流城市行列。
 
@@ -702,7 +760,7 @@
 
 到2050年，胡志明市城市轨道交通网络预计将建成约960公里地铁（MRT），以及450公里轻轨和地面有轨电车线路。公共交通客运分担率力争到2030年达到35%至50%，2045年至2050年提高至65%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarT7WfqrlH7yUFJC50pWJU8Zxri8JoCu0DUk9iWplomtjHe_o26jORjsxpN5KrOzUA%2F08ac65b4a3d02c8e75c110.jpg.avif&q=75"></div><p align="center"><em>从高空俯瞰西贡河及市中心区域。（光贵 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarT7WfqrlH7yUFJC50pWJU8Zxri8JoCu0DUk9iWplomtjHe_o26jORjsxpN5KrOzUA/08ac65b4a3d02c8e75c110.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>从高空俯瞰西贡河及市中心区域。（光贵 摄）</em></p>
 
 李庆心草先生强调，只有真正改善居民生活，城市规划才能取得实效。这种改善体现在缩短出行时间、增加就业机会、改善公园和水域环境，以及提高居民获得适宜住房的便利程度等方面。
 
@@ -710,7 +768,7 @@
 
 因此，城市增长模式要从过度依赖土地、投资资金和廉价劳动力转向以生产率、知识和创新为驱动。经济适用房、就业、公共交通、公共空间、医疗、教育和社会保障等基本需求都应在规划中统筹考虑，确保不同群体都能公平享有城市发展成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP%2Ftphcm-6581.jpg.avif&q=75"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP/tphcm-6581.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
 
 另一项重要的要求是改变对待自然的方式，尤其是在水资源管理方面。城市建设应摒弃筑堤挡水、地面硬化和一味追求快速排水的做法，转而树立与水共存、顺应自然的思路。
 
@@ -720,7 +778,7 @@
 
 就近就业、便捷互联互通和生活质量是决定各城市发展中心能否实现自主发展的三大因素。当每个发展中心具备完善的城市功能，并实现高效互联互通，多中心发展模式才能有效缓解市中心的压力，同时打造高品质生活空间，形成新的发展动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAS85qhe7VUlUOhwrzH8Skt%2Ftphcm.png.avif&q=75"></div><p align="center"><em>按照百年发展规划，胡志明市将建设成为一座现代化、便利宜居的城市。（世英 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAS85qhe7VUlUOhwrzH8Skt/tphcm.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>按照百年发展规划，胡志明市将建设成为一座现代化、便利宜居的城市。（世英 摄）</em></p>
 
 从国际实践来看，越南Keppel集团住宅房地产开发部执行董事李良成（Lee Leong Seng）认为，城市规划应始终坚持以人为本，将人的需求置于核心位置。近40年来，Keppel在越南实施了多个项目，包括Saigon Centre、Villa Riviera、The Estella、Riviera Point和Celesta Heights等。其共同特点是在规划城市空间之前都要了解居民的实际需求。
 
@@ -739,64 +797,6 @@
 技术是手段，增长是动力，人民和生活质量才是最终目标。一项成功的规划必须带来实实在在的变化，让居民在日常出行、生活空间以及改善生活的机会中切身感受到城市发展的成果，并让这种成果惠及当代居民和子孙后代。（完）
 
 標籤：胡志明市、超级都市、百年愿景总体规划、高科技、'胡志明市、高科技'
-
-
----
-### 河内圣诞氛围洋溢【组图】
-
-*2026-12-24 11:33｜更新：2026-12-24 12:21｜Nhan Dan Online*
-
-随着2026年圣诞节临近，河内多条街道装饰一新，处处洋溢着浓浓的节日气息。大批市民和游客前往各条街道和购物中心选购装饰品、观光拍照，沉浸在弥漫于首都各处的温馨圣诞氛围之中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_foXtGIQqcIHDBlL--Ll52D%2F2-4890.jpg.avif&q=60"></div>
-
-圣诞主题景观吸引市民和游客驻足观赏、拍照。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_csddWgIFVMjlkPfP0drzaw%2F3-6890.jpg.avif&q=75"></div>
-
-众多外国游客在教堂周边漫步、拍照留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_f9glRgU7hCq3yZxyfllxZb%2F4-6985.jpg.avif&q=75"></div>
-
-外国游客一家在河内大教堂前合影留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fxASV4pqTUW438qsYgifJ1%2F5-3781.jpg.avif&q=75"></div>
-
-众多外国游客在教堂周边漫步、拍照留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cgI9wt9QDafBLgj42RDDcI%2F6-541.jpg.avif&q=75"></div>
-
-河内大教堂一带吸引众多年轻人前来拍照留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cJZF4grx2znQB_4OoAz0Qc%2F7-9304.jpg.avif&q=75"></div>
-
-外国游客兴致勃勃地与越南民众合影，共享圣诞季的欢乐氛围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cZSTJ4An4IU0JtViZtSyOn%2F8.jpg.avif&q=75"></div>
-
-行马街色彩斑斓，洋溢着浓厚的圣诞节日气氛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cdrCg5vISHsAV4ZEvFidNp%2F9.jpg.avif&q=75"></div>
-
-外国游客在行马街选购纪念品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eZG0M4mwcfD2cFuB62Tolw%2F10.jpg.avif&q=75"></div>
-
-咸龙教堂灯火辉煌，迎接圣诞夜的到来。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eip5HnH9_DzjMOUKcp3Nlt%2F1-5455.jpg.avif&q=75"></div>
-
-商场装饰风格简约，却依然绚丽多彩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM%2F12.jpg.avif&q=75"></div>
-
-众多外国游客漫步街头，共享2026年圣诞节的欢乐氛围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cbSd71Y8bUilzztCiPCOlV%2F13.jpg.avif&q=75"></div>
-
-咖啡馆的装饰别具特色，引人注目。
-
-標籤：圣诞节、河内大教堂、河内市民、游客、观光拍照、'圣诞节、观光拍照'
 
 
 ---

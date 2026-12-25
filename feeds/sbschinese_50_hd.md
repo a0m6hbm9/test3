@@ -10,7 +10,7 @@
 
 Published 25 December 2026 4:03 pm
 
-Updated 3 hrs ago, 11:07 pm
+Updated 4 hrs ago, 11:07 pm
 
 2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 
@@ -78,7 +78,7 @@ Presented by Aaron Wan
 
 Published 25 December 2026 2:31 pm
 
-Updated 3 hrs ago, 11:15 pm
+Updated 4 hrs ago, 11:15 pm
 
 Presented by Aaron Wan
 
@@ -110,7 +110,7 @@ Presented by Aaron Wan
 
 Published 24 December 2026 1:05 pm
 
-Updated 1 day ago, 2:50 pm
+Updated 2 days ago, 2:50 pm
 
 澳洲聯邦警察 (AFP) 主導的澳洲反剝削兒童中心 (ACCCE) 推出「聖誕科技檢查」指引，提醒家長及照顧者檢查孩子的新舊電子產品，尤其要留意家長監護、私隱及網上通訊功能。
 
@@ -768,7 +768,7 @@ Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 B
 
 Published 24 December 2026 12:49 pm
 
-Updated 1 day ago, 2:55 pm
+Updated 2 days ago, 2:55 pm
 
 美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
 

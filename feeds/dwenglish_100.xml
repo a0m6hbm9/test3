@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-25T13:45:00+00:00</updated>
+  <updated>2026-12-25T15:42:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf</id>
+    <title>Steinmeier: German democracy 'stronger than some believe'</title>
+    <updated>2026-12-25T15:42:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
+</p>]]></content>
+    <link href="https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf"/>
+    <summary>In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.</summary>
+    <category term="TOP STORIES"/>
+    <published>2026-12-25T15:42:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf</id>
     <title>Finland downed suspected Russian cruise missile, Stubb says</title>
@@ -121,17 +132,6 @@
     <published>2026-12-24T21:31:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf</id>
-    <title>Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'</title>
-    <updated>2026-12-24T18:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
-</p>]]></content>
-    <link href="https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.</summary>
-    <category term="Germany"/>
-    <published>2026-12-24T18:17:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf</id>
     <title>Why the AfD wants to unravel the COVID debate again</title>
     <updated>2026-12-24T16:05:00+00:00</updated>
@@ -231,17 +231,6 @@
     <published>2026-12-24T08:36:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf</id>
-    <title>Steinmeier: German democracy 'stronger than some believe'</title>
-    <updated>2026-12-23T23:04:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
-</p>]]></content>
-    <link href="https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.</summary>
-    <category term="TOP STORIES"/>
-    <published>2026-12-23T23:04:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf</id>
     <title>AfD remigration plans in Saxony-Anhalt: How far can they go?</title>
     <updated>2026-12-23T19:18:00+00:00</updated>
@@ -295,6 +284,17 @@
     <summary>Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.</summary>
     <category term="News"/>
     <published>2026-12-22T20:34:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf</id>
+    <title>Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'</title>
+    <updated>2026-12-22T18:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
+</p>]]></content>
+    <link href="https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.</summary>
+    <category term="Germany"/>
+    <published>2026-12-22T18:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf</id>

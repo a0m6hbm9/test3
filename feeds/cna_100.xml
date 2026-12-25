@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-25T23:11:00+08:00</updated>
+  <updated>2026-12-25T23:47:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612250246.aspx</id>
     <title>TPBL猛士飆準大三元　特攻耶誕大戰退雲豹止2連敗</title>
-    <updated>2026-12-25T22:56:00+08:00</updated>
+    <updated>2026-12-25T14:56:00+00:00</updated>
     <author>
       <name>陳容琛</name>
     </author>
@@ -40,9 +40,81 @@
     <published>2026-12-25T22:46:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612250249.aspx</id>
+    <title>AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性</title>
+    <updated>2026-12-25T23:47:00+08:00</updated>
+    <author>
+      <name>陳正健</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社倫敦25日綜合外電報導）在人工智慧（AI）發展引發越來越多疑慮之際，英國國王查爾斯三世（King Charles III）今天在年度耶誕談話中呼籲，不應讓新科技「掩蓋」人性。
+</p>
+<p>法新社報導，查爾斯三世在預錄談話中未明確提及AI，但他指出，足以「徹底改變」世界的新科技發展速度日益加快，卻永遠無法複製所有偉大宗教所教導的「同情與無私這股根本力量」。
+</p>
+<p>他還說：「科技之光日益熾烈，但我們絕不能讓它掩蓋最耀眼的光芒，那就是我們內心的人性之光。」（編譯：）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612250249.aspx"/>
+    <summary>在人工智慧（AI）發展引發越來越多疑慮之際，英國國王查爾斯三世（King Charles III）今天在年度耶誕談話中呼籲，不應讓新科技「掩蓋」人性。</summary>
+    <category term="國王"/>
+    <category term="人工智慧"/>
+    <category term="英國"/>
+    <category term="查爾斯三世"/>
+    <published>2026-12-25T23:47:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612250248.aspx</id>
+    <title>美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國</title>
+    <updated>2026-12-25T23:42:00+08:00</updated>
+    <author>
+      <name>張正芊</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社華盛頓24日綜合外電報導）美國國防部在耶誕夜公布新版網路戰略，主張對外國敵手採取更主動應對。其中重點包括讓民間企業直接參與網路軍事任務、擴大運用人工智慧（AI）及將中國列為首要疑慮來源。
+</p>
+<p>印度「第一郵報」（Firstpost）報導，美國國防部長赫格塞斯（Pete Hegseth）在11月20日批准的這份「2026年網路戰略」，要讓軍方和業界網路專家更緊密合作，並可能改變美國數位戰作戰方式。
+</p>
+<p>新戰略的核心目標，是在敵手能入侵美國網路之前，就將其辨識並阻斷其威脅。赫格塞斯在隨附的備忘錄中寫道，美國國防部「在網路空間將不再維持被動防守姿態、只是回應敵手行動」。
+</p>
+<p>報告中警告，敵對國家正就可能對美國本土發動具重大破壞性網攻準備基礎工事，加上AI進展飛快，恐令相關威脅更精密複雜，也更難防堵和控制。
+</p>
+<p>這份新戰略規劃的最重大變革之一，是提議對民間採取「以網路戰效果為服務目標」（Cyber Effects as a Service）的合作模式，五角大廈將不再只是向企業採購資安軟體、駭客工具或技術能力，而是直接雇用對方達成特定的網路任務成果。
+</p>
+<p>這將讓民間資安公司的專業知識、基礎設施和資源能用來增強美軍作戰。美國國防部主管網路政策的助理部長沙頓（Katie Sutton）在記者會上表示：「由我們確定針對的目標，再由業界提供技術手法、基礎設施和人才。」
+</p>
+<p>沙頓補充，這種方式將在美國政府嚴格監督下運作，且不會是完全放任民間駭客對外國實體發動攻擊，「這絕不是毫無約束的私刑駭客反擊，也不是給予私掠許可」。
+</p>
+<p>不過，美軍這類作戰的承包商會有多大的行動自主權，外界仍不得而知。這次發布的新戰略摘要未列出參與的企業、行動預算及實施時程。完整戰略仍列為機密。
+</p>
+<p>資安專家已對美軍這類擴大民間參與的可能後果表達疑慮。美國哥倫比亞大學（Columbia University）學者希利（Jason Healey）便警告，監督不足恐變相鼓勵承包商對擁有核武的美國敵手採取超出合理範圍的行動。
+</p>
+<p>曾任美國網戰司令部（US Cyber Command）高階法務官的孔恩（Gary Corn）則擔心參與網攻任務的民企可能遭到報復，或是在外國司法管轄區面臨刑事起訴或告訴。
+</p>
+<p>AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器運算速度來識別網路入侵及回應威脅，同時協助人員更快速處理資訊及做出作戰決定。
+</p>
+<p>另一方面，保護美國最先進AI模型也被列為新戰略優先事項，要防止其遭到外國敵手竊取、複製或仿製。報告中說，美國國防部「必須跟隨科技變化速度來行動，而非依照官僚運作速度」。
+</p>
+<p>中國是五角大廈最新網路戰略對外公開的摘要中唯一被點名的國家，相較於2023年美國前總統拜登（Joe Biden）政府公布的戰略版本還加列俄羅斯、伊朗和北韓，反映出中國如今成為美方最擔憂的外國威脅來源。
+</p>
+<p>報告中提出1份10點行動計畫，要求將對中國的網路與情報行動加以整合，以及擴大運用美國的網路能力來促進其在西半球各地的利益。（編譯： 張正芊 ）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612250248.aspx"/>
+    <summary>美國國防部在耶誕夜公布新版網路戰略，主張對外國敵手採取更主動應對。其中重點包括讓民間企業直接參與網路軍事任務、擴大運用人工智慧（AI）及將中國列為首要疑慮來源。</summary>
+    <category term="赫格塞斯"/>
+    <category term="人工智慧"/>
+    <category term="網攻"/>
+    <category term="資安"/>
+    <category term="美國國防部"/>
+    <category term="美國防部"/>
+    <category term="駭客"/>
+    <category term="拜登"/>
+    <category term="五角大廈"/>
+    <category term="中國"/>
+    <published>2026-12-25T23:42:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/acn/202612250247.aspx</id>
     <title>中國證監會聯手多部門　強化國家隊穩市</title>
-    <updated>2026-12-25T23:11:00+08:00</updated>
+    <updated>2026-12-25T15:11:00+00:00</updated>
     <author>
       <name>陳鎧妤</name>
     </author>
@@ -211,41 +283,6 @@
     <category term="劉世芳"/>
     <category term="佛光山"/>
     <published>2026-12-25T21:49:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612250240.aspx</id>
-    <title>布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者</title>
-    <updated>2026-12-25T14:04:00+00:00</updated>
-    <author>
-      <name>劉郁葶</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_0_C20261225000236.jpg&q=70"/>
-</p>
-<p align="center"><em>匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣布，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的圖像與影片，盼保障人類創意及專業工作者的就業機會。圖為布達佩斯街景。中央社記者劉郁葶布達佩斯攝 115年12月25日</em>
-</p>
-<p>（中央社記者 劉郁葶 布拉格25日專電）匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣布，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的圖像與影片，盼保障人類創意及專業工作者的就業機會。
-</p>
-<p>根據「每日新聞匈牙利」（Daily News Hungary）報導，區長索普羅尼（Tamás Soproni）11月時表示，已向區內市政府所屬機構負責人發出相關指示，要求在製作活動邀請函、海報、傳單及各類宣傳素材時，優先由具備專業能力的人員負責，避免以生成式AI取代專業工作。
-</p>
-<p>索普羅尼指出，社群媒體及公共空間近年充斥大量制式化的AI生成內容，不僅缺乏創意，也容易流於俗套。他舉例，這類素材經常出現僵硬的笑容、雷同的圖像元素，以及不自然的食物照片。
-</p>
-<p>他也質疑AI系統的訓練方式，認為相關技術大量使用人類創作者製作的圖像，卻未必取得原創者同意。
-</p>
-<p>索普羅尼警告，AI普及可能衝擊文案撰寫、翻譯、平面設計、插畫、攝影及編輯等專業工作者的生計，尤其對剛進入職場的年輕人影響甚鉅。
-</p>
-<p>他表示，企業若將越來越多初階工作交由演算法處理，年輕工作者將難以累積經驗、培養專業技能，也將影響下一代專業人才的培育。
-</p>
-<p>索普羅尼並未全盤否定AI技術，認為人工智慧具有一定優勢，但強調人類仍應掌握技術的使用主導權。特雷茲城區也應在這方面樹立榜樣。
-</p>
-<p>不過，區政府也考量到部分機構缺乏專業設計人員，因此區長辦公室將協助沒有合適人力的幼兒園、托兒所及社會服務機構製作所需宣傳素材。
-</p>
-<p>索普羅尼坦言，聘請專業人士可能增加成本或延長作業時間，但地方政府運用公帑時，不應只考量採購價格，也應重視專業價值及對人力市場的影響。（編輯：張芷瑄）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612250240.aspx"/>
-    <summary>匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣布，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的圖像與影片，盼保障人類創意及專業工作者的就業機會。</summary>
-    <category term="人工智慧"/>
-    <category term="匈牙利"/>
-    <published>2026-12-25T21:31:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612250232.aspx</id>
@@ -585,6 +622,41 @@
     <published>2026-12-25T16:58:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612250240.aspx</id>
+    <title>布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者</title>
+    <updated>2026-12-25T14:04:00+00:00</updated>
+    <author>
+      <name>劉郁葶</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_0_C20261225000236.jpg&q=70"/>
+</p>
+<p align="center"><em>匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣布，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的圖像與影片，盼保障人類創意及專業工作者的就業機會。圖為布達佩斯街景。中央社記者劉郁葶布達佩斯攝 115年12月25日</em>
+</p>
+<p>（中央社記者 劉郁葶 布拉格25日專電）匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣布，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的圖像與影片，盼保障人類創意及專業工作者的就業機會。
+</p>
+<p>根據「每日新聞匈牙利」（Daily News Hungary）報導，區長索普羅尼（Tamás Soproni）11月時表示，已向區內市政府所屬機構負責人發出相關指示，要求在製作活動邀請函、海報、傳單及各類宣傳素材時，優先由具備專業能力的人員負責，避免以生成式AI取代專業工作。
+</p>
+<p>索普羅尼指出，社群媒體及公共空間近年充斥大量制式化的AI生成內容，不僅缺乏創意，也容易流於俗套。他舉例，這類素材經常出現僵硬的笑容、雷同的圖像元素，以及不自然的食物照片。
+</p>
+<p>他也質疑AI系統的訓練方式，認為相關技術大量使用人類創作者製作的圖像，卻未必取得原創者同意。
+</p>
+<p>索普羅尼警告，AI普及可能衝擊文案撰寫、翻譯、平面設計、插畫、攝影及編輯等專業工作者的生計，尤其對剛進入職場的年輕人影響甚鉅。
+</p>
+<p>他表示，企業若將越來越多初階工作交由演算法處理，年輕工作者將難以累積經驗、培養專業技能，也將影響下一代專業人才的培育。
+</p>
+<p>索普羅尼並未全盤否定AI技術，認為人工智慧具有一定優勢，但強調人類仍應掌握技術的使用主導權。特雷茲城區也應在這方面樹立榜樣。
+</p>
+<p>不過，區政府也考量到部分機構缺乏專業設計人員，因此區長辦公室將協助沒有合適人力的幼兒園、托兒所及社會服務機構製作所需宣傳素材。
+</p>
+<p>索普羅尼坦言，聘請專業人士可能增加成本或延長作業時間，但地方政府運用公帑時，不應只考量採購價格，也應重視專業價值及對人力市場的影響。（編輯：張芷瑄）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612250240.aspx"/>
+    <summary>匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣布，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的圖像與影片，盼保障人類創意及專業工作者的就業機會。</summary>
+    <category term="人工智慧"/>
+    <category term="匈牙利"/>
+    <published>2026-12-25T21:31:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250238.aspx</id>
     <title>雅加達連假逾122萬車出城　總統府前首設耶誕樹</title>
     <updated>2026-12-25T13:36:00+00:00</updated>
@@ -814,74 +886,13 @@
     <published>2026-12-25T20:28:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612250224.aspx</id>
-    <title>俄烏48小時耶誕停火進入尾聲　雙方互控違反協議</title>
-    <updated>2026-12-25T14:38:09.897807+00:00</updated>
-    <author>
-      <name>陳正健</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x848_wmkn_118262240252_0.jpg&q=75"/>
-</p>
-<p align="center"><em>俄羅斯與烏克蘭協議為期48小時的耶誕停火將結束。圖為烏克蘭士兵在哈爾科夫州一處陣地布置平安夜晚餐。（路透社）</em>
-</p>
-<p>（中央社基輔25日綜合外電報導）俄羅斯與烏克蘭為期48小時的耶誕停火預定今天稍晚結束，在停火進入倒數最後幾個小時之際，俄烏均通報對方違反停火的情事。
-</p>
-<p>法新社報導，烏克蘭表示，大規模攻擊雖已減少，但俄軍在前線頓內茨克州（Donetsk）發動攻擊，造成2人死亡；俄羅斯則指控烏克蘭違反停火協議逾3000次。
-</p>
-<p>俄烏規劃在假期期間進行3次為期兩日的停火，耶誕停火是第1次，第2及第3次停火預定分別於跨年夜及明年1月的東正教耶誕節實施，這些停火是由美國居中斡旋促成。
-</p>
-<p>俄羅斯拒絕烏克蘭及歐洲方面延長停火的呼籲。克里姆林宮今天指出，總統普丁（Vladimir Putin）尚未收到任何要求延長停火的「具體提案」。（編譯： 陳正健 ）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612250224.aspx"/>
-    <summary>俄羅斯與烏克蘭為期48小時的耶誕停火預定今天稍晚結束，在停火進入倒數最後幾個小時之際，俄烏均通報對方違反停火的情事。</summary>
-    <category term="頓內茨克州"/>
-    <category term="普丁"/>
-    <category term="耶誕節"/>
-    <category term="美國"/>
-    <category term="克里姆林宮"/>
-    <category term="烏克蘭"/>
-    <category term="俄羅斯"/>
-    <category term="俄烏戰爭"/>
-    <published>2026-12-25T19:59:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612250216.aspx</id>
-    <title>英國王后卡蜜拉罹患流感　將缺席王室耶誕節禮拜</title>
-    <updated>2026-12-25T11:16:00+00:00</updated>
-    <author>
-      <name>陳正健</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社倫敦25日綜合外電報導）英國白金漢宮發布聲明表示，王后卡蜜拉（Queen Camilla）罹患季節性流感，目前正康復中，將缺席今天舉行的王室傳統耶誕節禮拜活動。
-</p>
-<p>法新社報導，英國王室年度耶誕節聚會將於英格蘭東部、英王查爾斯三世（King Charles III）的山均漢姆堡（Sandringham Estate）舉行。
-</p>
-<p>白金漢宮（Buckingham Palace）指出：「王后（卡蜜拉）對於無法出席這項傳統教會禮拜活動，感到非常失望。」
-</p>
-<p>查爾斯三世的胞弟、前王子安德魯（Andrew）也是缺席禮拜儀式的王室成員之一。他因與被定罪的性犯罪者艾普斯坦（Jeffrey Epstein）有關聯，去年遭褫奪王室頭銜。
-</p>
-<p>查爾斯三世的小兒子哈利王子（Prince Harry）也將缺席這場禮拜，預計改與妻子梅根馬克爾（Meghan Markle）的母親在美國共度耶誕假期。
-</p>
-<p>哈利、梅根和兩名子女今夏搬回英國，距離他們與王室爆發激烈決裂已過6年。他們雖已與查爾斯三世會面，但哈利與兄長威廉王子（Prince William）關係仍疏遠。（編譯： 陳正健 ）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612250216.aspx"/>
-    <summary>英國白金漢宮發布聲明表示，王后卡蜜拉（Queen Camilla）罹患季節性流感，目前正康復中，將缺席今天舉行的王室傳統耶誕節禮拜活動。</summary>
-    <category term="卡蜜拉"/>
-    <category term="英國"/>
-    <category term="流感"/>
-    <category term="白金漢宮"/>
-    <category term="耶誕"/>
-    <category term="查爾斯三世"/>
-    <published>2026-12-25T19:16:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/acn/202612250152.aspx</id>
     <title>梁傑財家屬將返中國　告知梁母兒子死訊</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>李雅雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x2925_wmky_91374926867512_202612190004000000.jpg?w=800&ssl=1&quality=20"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x2925_wmky_91374926867512_202612190004000000.jpg&q=20"/>
 </p>
 <p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。（中央社檔案照片）</em>
 </p>
@@ -1110,11 +1121,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612250222.aspx</id>
     <title>龔明鑫：不擔心AI短期風雨　有廠商預定2030年後土地</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1334_wmky_67872109694844_202607220020000000.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1334_wmky_67872109694844_202607220020000000.jpg&q=75"/>
 </p>
 <p align="center"><em>經濟部長龔明鑫25日在節目上表示，人工智慧實質發展不可逆，現在部分高科技產業訂單能見度已看到2029年。（中央社檔案照片）</em>
 </p>
@@ -1153,11 +1164,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612250214.aspx</id>
     <title>總統盃無人機競賽落幕　潘孟安盼產業成另一護國神山</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>楊思瑞</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1350x900_wmky_0_C20261225000223.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1350x900_wmky_0_C20261225000223.jpg&q=75"/>
 </p>
 <p align="center"><em>2026總統盃無人機競賽總決賽25日在大台南會展中心舉行，總統府秘書長潘孟安（前左2）、經濟部長龔明鑫（前左3）出席頒獎典禮前，一同參觀會場。中央社記者楊思瑞攝 115年12月25日</em>
 </p>
@@ -1175,7 +1186,7 @@
 </p>
 <p>龔明鑫表示，舉辦競賽是培養人才重要環節，期盼參賽隊伍將競賽累積的經驗轉化成實際產品與商業應用，與政府合作打造無人機民主供應鏈的亞太中心。（編輯：龍柏安）1151225
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1350x900_wmky_0_C20261225000222.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1350x900_wmky_0_C20261225000222.jpg&q=75"/>
 </p>
 <p align="center"><em>2026總統盃無人機競賽總決賽25日在大台南會展中心舉行，經濟部辦理「無人機避障」、「無人機堆積木」及「無人機精準投放」3項競賽。圖為參賽隊伍專注挑戰。中央社記者楊思瑞攝 115年12月25日</em>
 </p>]]></content>
@@ -1262,11 +1273,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612250032.aspx</id>
     <title>分析：美晶片管制對台積電影響有限　留意台廠客戶結構</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>吳家豪</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1502_wmkn_77936450439_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1502_wmkn_77936450439_0.jpg&q=75"/>
 </p>
 <p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em>
 </p>
@@ -1649,11 +1660,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250200.aspx</id>
     <title>NASA平安夜分享宇宙「耶誕樹」　五彩恆星宛如閃爍裝飾球</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>洪培英</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/863x1282_wmkn_09495842858_0.jpg?w=800&ssl=1&quality=70"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F863x1282_wmkn_09495842858_0.jpg&q=75"/>
 </p>
 <p align="center"><em>美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。（圖取自NASA網頁nasa.gov）</em>
 </p>
@@ -1675,7 +1686,7 @@
 </p>
 <p>NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名為「雪天使」（Snow Angel）的影像。（編譯： 洪培英 ）1151225
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/864x627_wmkn_349228712190_0.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F864x627_wmkn_349228712190_0.jpg&q=75"/>
 </p>
 <p align="center"><em>NASA於耶誕節當天分享名為「雪天使」（Snow Angel）的影像。（圖取自NASA網頁nasa.gov）</em>
 </p>]]></content>
@@ -1687,11 +1698,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250162.aspx</id>
     <title>阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>施施</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1125_wmkn_24171937233950_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1125_wmkn_24171937233950_0.jpg&q=75"/>
 </p>
 <p align="center"><em>1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。（圖取自x.com/nitarshan）</em>
 </p>
@@ -1705,7 +1716,7 @@
 </p>
 <p>阿波羅8號拍攝的照片中，最廣為人知的是太空人安德斯（William Anders）在12月24日拍下的「地出」（Earthrise）影像，呈現地球從月球地平線升起的景象。這張照片是20世紀最著名的影像之一，也普遍被認為啟發了現代環保運動。
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1041x1000_wmkn_448721895166_0.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1041x1000_wmkn_448721895166_0.jpg&q=75"/>
 </p>
 <p align="center"><em>太空人安德斯拍下的「地出」影像普遍被認為啟發了現代環保運動。（圖取自NASA網頁nasa.gov）</em>
 </p>
@@ -1781,11 +1792,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250070.aspx</id>
     <title>OpenAI執行長示警AI發展已到轉捩點　籲美國政府加強監管</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>施施</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1600_wmky_512042717962_202309250116000000.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1600_wmky_512042717962_202309250116000000.jpg&q=75"/>
 </p>
 <p align="center"><em>OpenAI執行長阿特曼。（中央社檔案照片）</em>
 </p>
@@ -1864,11 +1875,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250018.aspx</id>
     <title>美通過AI晶片管制案牽連艾司摩爾　擬遊說爭取中國設備維修權</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>陳昱婷</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x800_wmkn_355323952842_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x800_wmkn_355323952842_0.jpg&q=75"/>
 </p>
 <p align="center"><em>ASML位於荷蘭費爾德霍芬的總部外觀。（路透社）</em>
 </p>
@@ -2272,11 +2283,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250188.aspx</id>
     <title>台南市區公車起火　消防局灌救撲滅</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000194.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000194.jpg&q=75"/>
 </p>
 <p align="center"><em>台南市中西區西門路1輛公車25日下午突然起火燃燒，消防局已灌救撲滅，傷亡有待確認。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em>
 </p>
@@ -2792,11 +2803,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612250235.aspx</id>
     <title>狂美交響管樂團10週年　連5年蟬聯OPENTIX音樂類冠軍</title>
-    <updated>2026-12-25T15:34:18.194136+00:00</updated>
+    <updated>2026-12-25T16:10:19.774913+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmky_0_C20261225000233.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_0_C20261225000233.jpg&q=75"/>
 </p>
 <p align="center"><em>狂美交響管樂團創團10週年，團長謝韋民（圖）宣布成立「狂美藝術發展委員會」，推動3年期藝術發展計畫，持續進化樂團。中央社記者趙靜瑜攝 115年12月25日</em>
 </p>

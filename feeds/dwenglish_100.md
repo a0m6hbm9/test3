@@ -1,3 +1,13 @@
+### Steinmeier: German democracy 'stronger than some believe'
+
+*2026-12-25 15:42*
+
+In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
+
+標籤：TOP STORIES
+
+
+---
 ### Finland downed suspected Russian cruise missile, Stubb says
 
 *2026-12-25 13:45*
@@ -98,16 +108,6 @@ Thousands of flights have been delayed or grounded at one of the busiest times o
 
 
 ---
-### Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'
-
-*2026-12-24 18:17*
-
-Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
-
-標籤：Germany
-
-
----
 ### Why the AfD wants to unravel the COVID debate again
 
 *2026-12-24 16:05*
@@ -198,16 +198,6 @@ A search was still underway for two Indian sailors missing after their oil tanke
 
 
 ---
-### Steinmeier: German democracy 'stronger than some believe'
-
-*2026-12-23 23:04*
-
-In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
-
-標籤：TOP STORIES
-
-
----
 ### AfD remigration plans in Saxony-Anhalt: How far can they go?
 
 *2026-12-23 19:18*
@@ -255,6 +245,16 @@ Being lonely is never easy, but it can be especially painful at Christmas. DW ha
 Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.
 
 標籤：News
+
+
+---
+### Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'
+
+*2026-12-22 18:17*
+
+Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
+
+標籤：Germany
 
 
 ---

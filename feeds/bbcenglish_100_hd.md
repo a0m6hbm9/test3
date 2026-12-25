@@ -30,6 +30,14 @@ Both sides accused each other of violations but neither reported major strikes o
 
 
 ---
+### Wham's Last Christmas makes history as the 75th Christmas number one
+
+*2026-12-25 15:19*
+
+The festive classic tops the chart on the 10th anniversary of singer George Michael's death.
+
+
+---
 ### China warns of global economic chaos over US chip law
 
 *2026-12-25 14:01*
@@ -128,9 +136,9 @@ The victim was declared dead at the property in the Springfield area on Christma
 ---
 ### US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
-*2026-12-25 13:26*
+*2026-12-25 16:07*
 
-About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.
+The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.
 
 
 ---
