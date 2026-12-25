@@ -1,3 +1,53 @@
+### 雪州6县发布恶劣天气预警 雷雨强风持续至下午5时
+
+*2026-12-25 08:13｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
+
+（莎阿南12日讯）马来西亚气象局预测，雪兰莪州6个县属将出现雷暴、豪雨及强风天气，预料持续至下午5时。
+
+受影响地区包括沙白安南、瓜拉雪兰莪、巴生、瓜拉冷岳、雪邦及八打灵。
+
+气象局通过脸书发文指出，布城、槟城及马六甲也预计出现相同天气，其他受影响地区则包括吉打、登嘉楼、彭亨、森美兰、柔佛及砂拉越部分地区。
+
+標籤：天气预报、气象局
+
+
+---
+### 赛城引入数码孪生城市系统 协助预测低洼地区水位变化
+
+*2026-12-25 08:13｜Adam Azman*
+
+雪邦市议会计划在赛城开发数码孪生城市系统，预计有助应对城市发展所面对的挑战，包括水灾问题。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/da2d774f58f69c5977b0e48fa3c48c30.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南25日讯）雪邦市议会计划在赛城（Cyberjaya）开发数码孪生城市系统 （Sistem bandar kembar digital） ，预计有助应对城市发展所面对的挑战，包括水灾问题。
+
+雪邦市议会主席拿汀巴杜卡阿妮阿末博士指出，这项计划目前仍处于初步阶段，未来可通过真实城市环境模拟，协助市议会掌握降雨分布及可能影响城市的开发情况。
+
+她说，系统将整合现有的排水系统、地形资料，以及马来西亚气象局提供的天气数据，以识别可能因水位上升而受影响的地区。
+
+“市议会有望预测暴雨过后两小时内，哪些低洼地区可能出现水位上升的情况。”
+
+数码孪生城市系统是通过数字技术，将城市的物理实体、基础设施、人口、环境等要素进行建模与模拟，构建一个虚拟的城市副本，以高精度、高度还原的方式呈现城市各层面与维度，协助决策者制定科学有效的城市规划与发展策略。
+
+阿妮日前在雪州地方政府大会上指出，系统将设有可视化仪表板，展示城市发展及降雨分布可能造成的影响，让城市规划人员更容易识别高风险地点，并据此作出更准确的决策。
+
+她补充，系统也将纳入排水沟深度及微型排水系统等额外资料，以提高模拟结果的准确性。
+
+不过，她表示，数码孪生城市系统的开发需要时间，因为涉及全面收集地理资讯系统（GIS）资料及其他技术信息。
+
+阿妮指出，赛城之所以获选，是因为当地已有GIS资料，以及由Cyberview制定的总体发展蓝图，可作为落实这项计划的基础。
+
+她说，这项计划未来有望成为城市规划的重要组成部分，让有关单位在实际影响发生之前，通过数码城市模型预判潜在风险。
+
+標籤：MPSepang、赛城
+
+
+---
 ### 网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗
 
 *2026-12-25 07:59｜雪兰莪媒体团队*
@@ -320,7 +370,7 @@
 
 *2026-12-25 04:21｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d346911e41690e7ccc3096340f78bde0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd346911e41690e7ccc3096340f78bde0.png&q=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
 
 （莎阿南25日讯）一名曾在政府关联公司（GLC）就职的退休人士，被冒充警员的诈骗集团以涉嫌洗黑钱为由诈骗，最终损失49万3996令吉。
 
@@ -364,7 +414,7 @@
 
 *2026-12-25 03:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>警方拦截迈薇轿车被拒 男子鲁莽驾驶撞警车被捕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>警方拦截迈薇轿车被拒 男子鲁莽驾驶撞警车被捕</em></p>
 
 （莎阿南25日讯）一名男子在双溪毛糯的武吉拉曼布特拉，因行踪可疑而被警方拦截，惟却试图逃避检查，期间更撞上警察巡逻车而遭到逮捕。
 
@@ -530,32 +580,6 @@ NACSA总执行长梅格祖海里 指出，鉴于上述公假期间面对的网�
 
 
 ---
-### 武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾
-
-*2026-12-25 02:45｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a7f38eeaadadbde9dc1bd4b9329ad91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bbfaa5510de93a7fefcabb3b64a3048.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754d36221850673f047f69c18bf675cd.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南24日讯）巴生武吉拉惹路口靠近永旺购物中心（AEON Bukit Raja）的路旁沟渠遭人乱丢垃圾，可能影响排水系统运作，增加发生闪电水灾的风险。
-
-巴生公共工程局通过脸书发文指出，当局检查后发现，沟渠内有大量垃圾，包括园艺废料、树枝、塑料袋及塑料瓶。
-
-该局表示，这些垃圾可能阻碍水流，导致沟渠堵塞。
-
-因此，巴生公共工程局人员已展开清理工作，确保排水系统正常运作，并降低有关地区发生闪电水灾的风险。
-
-该局也呼吁公众切勿将垃圾丢入沟渠或公共排水系统，并共同维护周围环境的清洁。
-
-“道路是大家共同的责任。确保道路时刻保持清洁、安全及舒适，不仅是有关当局的责任，也需要所有道路使用者共同配合及提高意识。”
-
-標籤：武吉拉惹、工程局、垃圾、沟渠
-
-
----
 ### 雪一民宅沦走私香烟分销中心 警起获478万香烟·一男子落网
 
 *2026-12-25 01:49｜雪兰莪媒体团队*
@@ -671,6 +695,32 @@ KTMB发文告说，在这13天期间将售出27万2232张票，与今年同期�
 当局也呼吁居民检查地震应急准备，包括储备瓶装饮用水及紧急粮食。日本气象厅官员则提醒民众，确保家具固定稳妥，避免地震发生时倾倒。
 
 標籤：日本、地震
+
+
+---
+### 武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾
+
+*2026-12-25 02:45｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a7f38eeaadadbde9dc1bd4b9329ad91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bbfaa5510de93a7fefcabb3b64a3048.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754d36221850673f047f69c18bf675cd.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南24日讯）巴生武吉拉惹路口靠近永旺购物中心（AEON Bukit Raja）的路旁沟渠遭人乱丢垃圾，可能影响排水系统运作，增加发生闪电水灾的风险。
+
+巴生公共工程局通过脸书发文指出，当局检查后发现，沟渠内有大量垃圾，包括园艺废料、树枝、塑料袋及塑料瓶。
+
+该局表示，这些垃圾可能阻碍水流，导致沟渠堵塞。
+
+因此，巴生公共工程局人员已展开清理工作，确保排水系统正常运作，并降低有关地区发生闪电水灾的风险。
+
+该局也呼吁公众切勿将垃圾丢入沟渠或公共排水系统，并共同维护周围环境的清洁。
+
+“道路是大家共同的责任。确保道路时刻保持清洁、安全及舒适，不仅是有关当局的责任，也需要所有道路使用者共同配合及提高意识。”
+
+標籤：武吉拉惹、工程局、垃圾、沟渠
 
 
 ---
@@ -830,9 +880,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:00｜Nadhirah Fattah*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d224e966ce13086389ead263a4236bae.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd224e966ce13086389ead263a4236bae.jpg&q=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/cf0524fd8f7361244e9a36421a83402d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fcf0524fd8f7361244e9a36421a83402d.jpg&q=75"></div>
 
 （莎阿南24日讯）雪兰莪州政府拨款600万令吉，推行2027年“佳节购物券”（Baucar Jom Shopping），协助减轻人民在主要节庆期间的生活负担。
 
@@ -862,7 +912,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 10:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/78d14807eaacdaaaef367fc94986ae96.png?w=800&ssl=1&quality=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F78d14807eaacdaaaef367fc94986ae96.png&q=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
 
 （莎阿南24日讯）一名11岁男童今早在实达阿南（Setia Alam）莎阿南社区森林（Hutan Komuniti Shah Alam）登山时不慎滑倒，导致右脚踝受伤，随后由雪兰莪消拯局队伍救下山。
 
@@ -920,7 +970,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F30b0b35940869db1ab9ec21d5f7f4ef2.jpg&q=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
 
 （莎阿南24日讯）吉隆坡甲洞卫星市一间工厂今日下午约2时发生火患，现场冒出大量黑色浓烟，远至吉隆坡市中心也能清楚看见。
 
@@ -944,13 +994,13 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 梳邦再也市政厅与沙登警区总部突击检查史里肯邦安一间商业单位，因外籍员工销售酒类违反执照规定，开罚并充公商品及执照。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c4953116034d232500657086adf0d0c3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBSJ与沙登警方突击 违规业者被充公商品及执照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc4953116034d232500657086adf0d0c3.jpg&q=75"></div><p align="center"><em>MBSJ与沙登警方突击 违规业者被充公商品及执照</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6d25afeadd5d4325c9fba6f431ac16c2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6d25afeadd5d4325c9fba6f431ac16c2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/170213e83f87648326f2122c70e60b54.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F170213e83f87648326f2122c70e60b54.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1d49ee174fc320f98a2cd42cd3c6513c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1d49ee174fc320f98a2cd42cd3c6513c.jpg&q=75"></div>
 
 （莎阿南24日讯）梳邦再也市政厅（MBSJ）联手沙登警区总部，于2026年12月23日突击检查史里肯邦安一间商业单位，并因业者违反营业执照规定，开出罚款通知书，充公相关商品及吊销营业执照。
 
@@ -968,9 +1018,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 雪邦市议会全年监测显示辖区内仍有14个活跃非法垃圾场，2026年共充公120辆罗里及1台挖掘机。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/e44306f166ba58b23bcb2f53443d8d91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪邦14个非法垃圾场仍活跃 市议会吁公众维护环境整洁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fe44306f166ba58b23bcb2f53443d8d91.jpg&q=75"></div><p align="center"><em>雪邦14个非法垃圾场仍活跃 市议会吁公众维护环境整洁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3fb526d05521545c9ae83a1a97a8b33c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3fb526d05521545c9ae83a1a97a8b33c.jpg&q=75"></div>
 
 （莎阿南24日讯）雪邦市议会（MPSepang）全年监测结果显示，辖区内仍有14个活跃的非法垃圾场。
 
@@ -1067,86 +1117,6 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 居民受促与鳄鱼保持安全距离，并立即拨打NG999紧急热线，寻求相关单位协助。
 
 標籤：鳄鱼、瓜拉冷岳、大涨潮
-
-
----
-### 6地点摆脱溢流困扰 雪州海岸防护工程见效
-
-*2026-12-24 06:57｜Nadhirah Fattah*
-
-雪州6地点溢流减少或全年未发生，溢流或水灾高风险地点从35个减至29个，海岸防护工程初见成效。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/c9a41b83371c6f9b4afffcd69769e307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6地点摆脱溢流困扰 雪州海岸防护工程见效</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ff2c0c51e2b12042ba4d138f7b67abad.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3f51d058030cc4f512b1b669e35456b8.png?w=800&ssl=1&quality=75"></div>
-
-（莎阿南24日讯）雪兰莪因大涨潮而面临溢流或水灾风险的地点，已从2023年的35个减至2026年的29个，显示海岸防护工程初见成效。
-
-雪州水利灌溉局（JPS）指出，今年有6个地点的溢流情况有所减少，或全年未发生溢流。
-
-这些地点包括沙白安南第23里海滩（Pantai Batu 23）、大港直落园（Sungai Haji Dorani）、瓜拉雪兰莪胡须港（Sungai Janggut）及胡须港码头（Jeti Sungai Janggut）、巴生甘榜杜慕达（Kampung Tok Muda），以及瓜拉冷岳摩立海滩（Pantai Morib）。
-
-归功于RS-1及RMKe-13海岸防护工程
-
-该局表示，这项积极进展归功于第一雪州计划（RS-1）及第13大马计划（RMKe-13）下推行的海岸防护工程。
-
-该局向《雪兰莪媒体》表示，上述措施显示，州政府与雪州水利灌溉局持续致力于降低溢流及沿海地区淹水风险，相关努力已取得成效。
-
-根据该局2023年《雪兰莪州海岸堤防应对海平面变化成效研究报告》，州内当时共有35个高风险地点，分别位于沙白安南（9个）、瓜拉雪兰莪（8个）、巴生（11个）、瓜拉冷岳（3个）及雪邦（4个）。
-
-该局强调，将继续推进海岸防护工作，进一步降低水灾风险，提升雪州沿海地区的安全水平。
-
-另一方面， 巴生县灾难管理委员会 早前指出，巴生港口站海平面预计于12月25日达到5.1米的峰值，并在12月26日及27日维持在4.9米至5.0米的高位。
-
-標籤：海岸线、大涨潮、水利灌溉局
-
-
----
-### 梳邦新村路面破损问题 维修工程料下周启动
-
-*2026-12-24 06:46｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/939c13169664d2c51a7305e9d144ddb0.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>梳邦新村路面破损问题 维修工程料下周启动</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d2b2d52daaae130ae86050abf36e77c6.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/01ce0a1b39cff598f6fb0ebf8e6b7350.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e320a66a95646a55280162803b885a0d.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南24日讯）梳邦新村的梳邦镇路（Jalan Pekan Subang）路面破损问题有望获得解决，维修工程预计最快于下周展开。
-
-八打灵县公共工程局指出，特许经营公司Infrasel有限公司已委任承包商，相关单位也已完成地下公共设施测绘及现场勘察工作。
-
-该局发表文告说，现场实体工程预计最快下周启动，惟仍须视已订购的建筑材料是否如期供应而定。
-
-该局指出，永久维修工程包括建造全新的排水系统、衔接现有横向涵洞，并在有需要时增建额外涵洞。
-
-此外，受影响的道路表面也将进行重新铺设工程。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/974c4602256623dfa64dbfb720078fac.jpg?w=800&ssl=1&quality=75"></div>
-
-根据该局检查结果，来自Jalan 3D的水流进入道路并积聚在路面，原因是排水系统阻塞，部分排水沟也被附近建筑物的混凝土板覆盖。
-
-因此，该局与特许经营公司自10月19日起采取多项行动，包括清理排水沟、移除混凝土障碍物及树根，以及抽走积水。
-
-其他临时措施包括铺设临时通道、设置警示牌及安全围栏，并敲除部分道路分隔设施，以改善水流排放。
-
-该局指出，12月9日也曾进行路面坑洞修补工程，但由于水流问题尚未彻底解决，路面损坏情况随后再次出现。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/857118239b272e89fefd00c467b7f25e.jpg?w=800&ssl=1&quality=75"></div>
-
-12月17日，该局与相关机构及哥打白沙罗州议员伊祖安卡欣联合巡视现场，随后展开排水沟及涵洞清理工作，并铺设及压实碎石，作为临时处理措施。
-
-八打灵县公共工程局保证，在永久维修工程展开前，将持续监督有关路段的情况。
-
-该局说，当局也会视需要设置安全告示牌及进行临时维修，以保障道路使用者安全。
-
-“我们将继续监督，并与特许经营公司协调维修工程，直到有关问题获得全面解决。”
-
-標籤：修路、梳邦新村、Infrasel有限公司
 
 
 ---
@@ -1566,7 +1536,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
@@ -1622,7 +1592,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
@@ -2808,7 +2778,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F12%2FS_TOURISMRAWANG-24-600x400-1.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_04-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_04-1.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F02%2Ftourism02.webp&q=75"></div>
 

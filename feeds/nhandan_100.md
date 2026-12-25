@@ -174,7 +174,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EoAyDRqSEDZpIve1jPzNSsg/khong-khi-giang-sinh-9216.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>市民悠闲地漫步在还剑湖步行街。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EL1NsvNKJba0jRwjLNDBHeg/khong-khi-giang-sinh-2026-23a.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>一对年轻情侣在还剑湖畔度过浪漫的圣诞之夜。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EL1NsvNKJba0jRwjLNDBHeg/khong-khi-giang-sinh-2026-23a.jpg.avif"></div><p align="center"><em>一对年轻情侣在还剑湖畔度过浪漫的圣诞之夜。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EpBVE6TGM9YcfP-YTqMx5NQ/khong-khi-giang-sinh-3011.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管并非周末，还剑湖步行街仍向市民和游客开放，方便大家休闲娱乐、欢度圣诞。</em></p>
 
@@ -262,7 +262,7 @@
 
 12月24日下午在河内，越共中央总书记、国家主席苏林出席越共中央办公厅2026年工作总结暨2027年任务部署会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dU0vBRdNVWO-hDSJiklOdE/2-7526.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dU0vBRdNVWO-hDSJiklOdE/2-7526.jpg.avif"></div>
 
 越共中央总书记、国家主席苏林同各位领导和与会代表出席会议。
 
@@ -270,7 +270,7 @@
 
 越共中央办公厅领导及与会代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_e9eYm_iTu-sLHzwQTu4s3w/4-5111.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_e9eYm_iTu-sLHzwQTu4s3w/4-5111.jpg.avif"></div>
 
 越共中央委员、中央办公厅主任阮海宁在会上发言。
 
@@ -306,7 +306,7 @@
 
 政府副总理阮文胜、国会副主席阮氏红以及中央各部委、行业负责人一同出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eX7gS8TOZbyL6iSe9BlzuE/3-4325.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eX7gS8TOZbyL6iSe9BlzuE/3-4325.jpg.avif"></div>
 
 越南政府总理黎明兴出席银行业2026年工作总结暨2027年任务部署会议。
 
@@ -314,7 +314,7 @@
 
 黎明兴总理同与会代表出席银行业2026年工作总结暨2027年任务部署会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eEuKk2vDxMPYJ9X5j7-Gb-/3-704.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eEuKk2vDxMPYJ9X5j7-Gb-/3-704.jpg.avif"></div>
 
 越南国家银行行长范德印在会上致开幕词。
 
@@ -368,9 +368,9 @@
 
 12月24日下午，越南国会主席陈青敏在国会大厦会见了越南驻外大使和代表机构负责人。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WV5l_EUedF0Td-3ON4tMeNw/20261224-bnd-8142.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WV5l_EUedF0Td-3ON4tMeNw/20261224-bnd-8142.jpg.avif"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLRFRRjCErEX7Mq9cEiRFtqB8J-EiPuD2kk4_qeYTS7rkw/20261224-bnd.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>会见场景。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLRFRRjCErEX7Mq9cEiRFtqB8J-EiPuD2kk4_qeYTS7rkw/20261224-bnd.jpg.avif"></div><p align="center"><em>会见场景。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQQDUNpaQTX1Y0Hu7yUTge7kWXja_8Al0F__jHQWAWe2w/20261224-bnd-1561.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>国防、安全与对外委员会和国会办公厅领导出席会见。</em></p>
 
@@ -382,9 +382,9 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSrM7q28AJL-2-0lxJc4p0xT6Rv7NvNdjtk5ZCGEn7nTQ/20261224-bnd-4704.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部副部长黎英俊在会见中发表讲话。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQe-30WwvdEFFI_c3hYxPlxqzmfKggf3cY-3kwPqi7b6Q/20261224-bnd-6827.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部副部长黎氏秋姮在会见中发表讲话。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQe-30WwvdEFFI_c3hYxPlxqzmfKggf3cY-3kwPqi7b6Q/20261224-bnd-6827.jpg.avif"></div><p align="center"><em>外交部副部长黎氏秋姮在会见中发表讲话。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSh33YIXGzKzAYxOvJVK04SY7rP1VsF15JbhGR854NnMA/20261224-bnd-3460.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部副部长阮明姮在会见中发表讲话。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSh33YIXGzKzAYxOvJVK04SY7rP1VsF15JbhGR854NnMA/20261224-bnd-3460.jpg.avif"></div><p align="center"><em>外交部副部长阮明姮在会见中发表讲话。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WhwpoqzTrKSMVLm_Z7JIZtQ/20261224-bnd-8145.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏发表指导性讲话。</em></p>
 
@@ -656,7 +656,7 @@
 
 *2026-12-22 17:10｜更新：2026-12-22 21:40｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7/tphcm.jpg.avif"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7/tphcm.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
 
 《胡志明市百年愿景总体规划》不仅着眼于塑造这座超级都市的发展空间，还致力于提升居民生活质量。从构建多中心城市格局、发展公共交通、建设绿地空间到完善基本生活配套设施，新的规划理念充分体现了以人为本的发展导向。
 
@@ -684,7 +684,7 @@
 
 因此，城市增长模式要从过度依赖土地、投资资金和廉价劳动力转向以生产率、知识和创新为驱动。经济适用房、就业、公共交通、公共空间、医疗、教育和社会保障等基本需求都应在规划中统筹考虑，确保不同群体都能公平享有城市发展成果。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP/tphcm-6581.jpg.avif"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP/tphcm-6581.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
 
 另一项重要的要求是改变对待自然的方式，尤其是在水资源管理方面。城市建设应摒弃筑堤挡水、地面硬化和一味追求快速排水的做法，转而树立与水共存、顺应自然的思路。
 
@@ -2726,11 +2726,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 ---
 ### 越共中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈【组图】
 
-*2026-12-22 23:00｜更新：2026-12-23 05:02｜Nhan Dan Online*
+*2026-12-22 23:00｜更新：2026-12-25 14:53｜Nhan Dan Online*
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KtCk8ADIzU0vqW4MLFn6ng2leCKtC8kGN4xFe4bjf-P4W_DsFespLQAxghkKSHOIpxGTQgBZ6zHAP6SpLl8pAGM/2aoborlvczyjd0ltaw6mbjidm24yiqhfk71plhww.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持会议。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KtCk8ADIzU0vqW4MLFn6ng2leCKtC8kGN4xFe4bjf-P4W_DsFespLQAxghkKSHOIpxGTQgBZ6zHAP6SpLl8pAGM/2aoborlvczyjd0ltaw6mbjidm24yiqhfk71plhww.jpg.avif"></div><p align="center"><em>越共中央总书记、国家主席苏林主持会议。</em></p>
 
 標籤：越共中央书记处常务书记陈锦秀、工作岗位、编制管理、越共中央组织部部长阮维玉、最高人民法院院长阮文广、'越共中央书记处常务书记陈锦秀、最高人民法院院长阮文广'
 
@@ -2772,7 +2772,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 五项要求重点包括：在机构调整后重新组织工作，明确各工作岗位的责任；以工作要求为依据选拔、安排、考核和培养干部；解决职责分工、分级和分权方面存在的问题；根据发展要求和服务人民的实际任务，合理分配2027—2031年阶段的编制；强化负责人对数据质量和人员配置方案的责任。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLGEhk5FYdcbXwmHObzscNC44ZsSasBenY-QaHISE0nAmjyFczr6B0y0fmcagHfh29Sg7QL8L_uxJLkMpBIETYBnRBTjxgL0tDzLWwyEDOBW66rJz5KdfwYmocaR0dv2-k/vnanet-potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>中央书记处常务书记陈锦秀发表总结讲话。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLGEhk5FYdcbXwmHObzscNC44ZsSasBenY-QaHISE0nAmjyFczr6B0y0fmcagHfh29Sg7QL8L_uxJLkMpBIETYBnRBTjxgL0tDzLWwyEDOBW66rJz5KdfwYmocaR0dv2-k/vnanet-potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che.jpg.avif"></div><p align="center"><em>中央书记处常务书记陈锦秀发表总结讲话。</em></p>
 
 陈锦秀同志强调，各级党委书记和机关负责人必须直接领导、指导相关工作，并对其管理范围内的数据质量、工作岗位目录和编制方案负责。对于进度滞后或未达到要求的情况，必须查明原因，明确责任人并确定整改期限。
 
@@ -2942,7 +2942,7 @@ Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希
 
 捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
 

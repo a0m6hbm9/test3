@@ -1,3 +1,35 @@
+### 圣诞玩具：中国依旧主导法国市场
+
+*2026-12-25 08:40｜夏榕*
+
+法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。
+
+发表时间： 25/12/2026 - 09:40
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+
+Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
+
+这篇报道开头写道，这篇拼图、娃娃以及各类拼装和桌面游戏并未受经济危机影响：2025年玩具销量创下纪录，使法国成为欧洲最具活力的市场。「在消费者对授权IP、收藏和拼装类玩具的强烈热情带动下，游戏和玩具市场经历了非同寻常的一年」，Circana咨询公司全球玩具市场专家弗雷德里克·图特（Frédérique Tutt）在一份介绍「2025年法国游戏和玩具市场创纪录增长」的新闻公报中评论道。该公报于今年一月发布。
+
+此外，「大儿童」（kidultes）市场，即12岁以上的青少年和成年人群体，也大获成功。
+
+自新冠疫情以来，该行业几乎持续增长。根据Circana应行业制造商和专业零售商要求提供的最新数据，2026年该市场规模预计将突破50亿欧元：11月初的销售额同比增长11%，两年增长22%。这一势头能否在圣诞季得到延续仍有待观察，圣诞季占全年营业额的43%。
+
+报道认为，在这些令人振奋的数字背后，是一个不那么光鲜的现实：一个正受到亚洲制造商竞争冲击的脆弱产业。「法国制造」如今仅剩4700名从业人员。这一数字近年来保持稳定，但远低于80年代去工业化大规模启动之前的6万人。据Circana数据，2025年法国本土制造的玩具仅占国内市场14%的份额。
+
+报道续指，要知道主要进口国来自哪里，需要从欧洲层面看数据。欧洲统计局（Eurostat）在12月23日发布的一篇文章中详细说明：「中国当年是欧盟遥遥领先的第一大玩具供应国，占欧盟玩具进口的79%（价值60亿欧元），其次是越南（6%，即5亿欧元）和英国（3%，即2亿欧元）」。
+
+《解放报》解析，这一压倒性的比重，或许还因为中国电商平台Temu和Shein等线上购物平台大获成功而被低估了：它们以小额包裹的形式，直接以低价将货物送达消费者手中。今年，欧盟加强了关税政策，对不超过150欧元的包裹按每类产品征收3欧元的固定关税。自11月起，还需额外缴纳每类商品2欧元的欧盟处理费。
+
+但行业专业人士在年初发布的另一份公报中谴责道：「不正当竞争的问题依然完全没有解决：一些经营者不按时缴纳关税和增值税，使用非法营销手段，用不符合标准的大量低价产品充斥市场，而且其生态模式与我们所有的环保承诺背道而驰。」
+
+报道最后提及，2026年5月，欧盟对Temu处以2亿欧元罚款，理由是其允许向欧洲消费者销售非法产品，其中包括危险的婴儿玩具和有缺陷的充电器。11月17日，欧盟委员会再度发出警告，认定Temu未履行其义务，即未采取措施打击其平台上销售的非法产品。
+
+標籤：中国、法国
+
+
+---
 ### 九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主
 
 *2026-12-25 07:51｜更新：2026-12-25 07:54｜台北特约记者 陈筱涵*
@@ -72,7 +104,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 ---
 ### 美国收紧移民退税资格 H-1B工作签证受影响
 
-*2026-12-24 18:01*
+*2026-12-24 18:01｜华盛顿特约记者 陈米亚*
 
 美国总统特朗普（Donald Trump）政府进一步收紧非公民领取联邦福利的资格。
 
@@ -109,6 +141,8 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 根据新规，措施将于2027年2月22日正式生效，但适用于2026年12月23日或之后结束的课税年度。国税局计划推出新的Schedule 3-A报税附表，要求申领相关抵免的纳税人申报移民身分，并在伪证罪刑罚约束下确认符合资格。
 
 新规依据特朗普政府对1996年福利法例的解释制定。美国司法部于2025年11月发表相关法律意见后，财政部及国税局认为，不符合资格的非公民不应领取联邦公共福利，税务抵免中超出应缴税款的退款亦属于这类福利。不过，纽约大学法学院税法中心去年10月曾质疑，政府的解释与美国长期以来的税务法律制度存在冲突。
+
+標籤：美国、经济、移民、政治
 
 
 ---
@@ -219,38 +253,6 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 德国复兴信贷银行（KfW）对德国的进口数据进行了分析。结果显示：2026年1月至8月，德国从欧盟以外国家进口的稀土中，有97%直接来自中国。这意味着，如果中国进一步收紧稀土出口，德国工业，尤其是汽车制造业，也可能受到明显影响。
 
 標籤：德国、美国、稀土、汽车、中国
-
-
----
-### 法总统大选日期提前一周惹怒梅朗雄
-
-*2026-12-24 21:15｜更新：2026-12-24 21:26*
-
-法国 – 法国政府宣布将2027年总统选举提前一周举行，第一轮投票从原定的2027年4月18日调整至4月11日，第二轮则从5月2日提前至4月25日。有分析认为，这是为了避免第二轮投票与5月1日国际劳动节和其他活动发生冲突，这是法兰西第五共和国成立以来首次更改选举日期。梅朗雄表示，如此武断是无法接受的。
-
-发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
-
-Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
-
-法国右翼和中间派政党认为明年选举提前是“亡羊补牢，为时未晚”；已对自己失去信心的共和党候选人勒塔约（Rotailleau）此前就炒着要改期；人气不断上升的戛纳市市长大卫·利斯纳德（David Lisnard）也觉得是明智之举。共产党和极左翼“不屈服法兰西党”总统候选人梅朗雄（Jean-Luc Mélenchon）火冒三丈。极右翼觉得会给竞选经费带来新的压力。
-
-不屈法国党议员托马斯·博尔特（ Thomas Portes）谴责这一决定是专制的：“这是专制主义的表现，是权力即将衰落的标志。是时候翻开新的一页了。”如果马克龙真的如此关心总统选举的日期、投票率和动员情况，他就应该发起我们所呼吁的：一场大规模的选民登记运动。
-
-还有一个问题：第二轮投票将在复活节假期期间举行，这可能会给一些法国选民的投票带来不便。在巴黎地区伊西莱穆利诺的一家咖啡馆里，顾客们似乎并不在意这个消息：“这对有孩子的父母来说有点麻烦。就我个人而言，我倒是不介意。”一位女士说。另一位顾客表示：“我也不介意。日期改了，我觉得无论改到哪个日期都会比较麻烦，所以我们只能适应了”。
-
-另一个困难就是候选人征集支持签名的时间缩短了。根据法国宪法及选举法规定，任何想要正式参加法国总统大选的候选人，必须在选举正式开始前，征集到至少 500名法国民选代表（élus）的正式推荐签名（parrainage）。
-
-新的选举日期带来的另一个后果是，候选人所需的500份支持信必须提前一周提交，最迟不得晚于3月5日。这会对候选人产生影响吗？
-
-巴黎先贤祠-阿萨斯大学政治学家兼公法讲师本杰明·莫雷尔（Benjamin Morel）分析道：“如果你是拉斐尔·格鲁克斯曼（Raphaël Glucksmann），并且得到了整个社会党及其民选官员的支持，那这不成问题，”。“如果你是大卫·利斯纳尔（David Lisnard），并且拥有法国市长协会的人脉，那显然也不是问题。但另一方面，如果你是娜塔莎·波洛尼（Natacha Polony）、泰迪·里内尔（Teddy Riner），甚至是像埃里克·泽穆尔（Éric Zemmour）这样处境艰难、可能无法获得支持的候选人，那么这次就真的麻烦了。”
-
-政治学家还表示说：即使对于像让-吕克·梅朗雄（Jean-Luc Mélenchon）这样的候选人来说，尽管他如今的人脉网络比以往更加强大，但由于不屈法国（LFI）的知名民选官员人数有限，他仍然面临一些挑战，这也可能成为一个问题。毫无疑问，让-吕克·梅朗雄将站在起跑线上。然而，对于我提到的其他候选人来说，这则带来了额外的风险和困难。
-
-况且不屈服法兰西党已印好大批标注原日期的宣传册，只能作废，这笔费用谁来出？梅朗雄在社交媒体上直言，改期“无法接受”。他还质疑称：“那些已经预定、如今要取消的集会场地，违约金又该由谁来赔付？”梅郎雄还要在明年出成立一个独立的选举机构，希望把被动的局面扭转过来。
-
-標籤：2027法国总统选举、法国
 
 
 ---
@@ -367,6 +369,38 @@ NASA原先指出，下一次太空漫步将于26日进行，但在今天任务�
 对此，古巴总统狄亚士－卡奈（Miguel Diaz-Canel）警告，如果有任何军队攻击古巴，侵略者将面临「人间炼狱」。
 
 美军本周宣布在古巴东南沿海的关达那摩湾（Guantanamo Bay）美国海军基地附近举行演习，但未透露演习规模与持续时间，使紧张情势进一步升高。
+
+
+---
+### 法总统大选日期提前一周惹怒梅朗雄
+
+*2026-12-24 21:15｜更新：2026-12-24 21:26*
+
+法国 – 法国政府宣布将2027年总统选举提前一周举行，第一轮投票从原定的2027年4月18日调整至4月11日，第二轮则从5月2日提前至4月25日。有分析认为，这是为了避免第二轮投票与5月1日国际劳动节和其他活动发生冲突，这是法兰西第五共和国成立以来首次更改选举日期。梅朗雄表示，如此武断是无法接受的。
+
+发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+
+Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
+
+法国右翼和中间派政党认为明年选举提前是“亡羊补牢，为时未晚”；已对自己失去信心的共和党候选人勒塔约（Rotailleau）此前就炒着要改期；人气不断上升的戛纳市市长大卫·利斯纳德（David Lisnard）也觉得是明智之举。共产党和极左翼“不屈服法兰西党”总统候选人梅朗雄（Jean-Luc Mélenchon）火冒三丈。极右翼觉得会给竞选经费带来新的压力。
+
+不屈法国党议员托马斯·博尔特（ Thomas Portes）谴责这一决定是专制的：“这是专制主义的表现，是权力即将衰落的标志。是时候翻开新的一页了。”如果马克龙真的如此关心总统选举的日期、投票率和动员情况，他就应该发起我们所呼吁的：一场大规模的选民登记运动。
+
+还有一个问题：第二轮投票将在复活节假期期间举行，这可能会给一些法国选民的投票带来不便。在巴黎地区伊西莱穆利诺的一家咖啡馆里，顾客们似乎并不在意这个消息：“这对有孩子的父母来说有点麻烦。就我个人而言，我倒是不介意。”一位女士说。另一位顾客表示：“我也不介意。日期改了，我觉得无论改到哪个日期都会比较麻烦，所以我们只能适应了”。
+
+另一个困难就是候选人征集支持签名的时间缩短了。根据法国宪法及选举法规定，任何想要正式参加法国总统大选的候选人，必须在选举正式开始前，征集到至少 500名法国民选代表（élus）的正式推荐签名（parrainage）。
+
+新的选举日期带来的另一个后果是，候选人所需的500份支持信必须提前一周提交，最迟不得晚于3月5日。这会对候选人产生影响吗？
+
+巴黎先贤祠-阿萨斯大学政治学家兼公法讲师本杰明·莫雷尔（Benjamin Morel）分析道：“如果你是拉斐尔·格鲁克斯曼（Raphaël Glucksmann），并且得到了整个社会党及其民选官员的支持，那这不成问题，”。“如果你是大卫·利斯纳尔（David Lisnard），并且拥有法国市长协会的人脉，那显然也不是问题。但另一方面，如果你是娜塔莎·波洛尼（Natacha Polony）、泰迪·里内尔（Teddy Riner），甚至是像埃里克·泽穆尔（Éric Zemmour）这样处境艰难、可能无法获得支持的候选人，那么这次就真的麻烦了。”
+
+政治学家还表示说：即使对于像让-吕克·梅朗雄（Jean-Luc Mélenchon）这样的候选人来说，尽管他如今的人脉网络比以往更加强大，但由于不屈法国（LFI）的知名民选官员人数有限，他仍然面临一些挑战，这也可能成为一个问题。毫无疑问，让-吕克·梅朗雄将站在起跑线上。然而，对于我提到的其他候选人来说，这则带来了额外的风险和困难。
+
+况且不屈服法兰西党已印好大批标注原日期的宣传册，只能作废，这笔费用谁来出？梅朗雄在社交媒体上直言，改期“无法接受”。他还质疑称：“那些已经预定、如今要取消的集会场地，违约金又该由谁来赔付？”梅郎雄还要在明年出成立一个独立的选举机构，希望把被动的局面扭转过来。
+
+標籤：2027法国总统选举、法国
 
 
 ---
@@ -620,7 +654,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -652,7 +686,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:23 更改时间： 24/12/2026 - 15:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b21245e-ffa5-11f1-aaa9-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP23156128057444-1.jpg&q=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9b21245e-ffa5-11f1-aaa9-b345180e84f4/w:1024/p:16x9/AP23156128057444-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
 
 在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。 © AP - Mass Communication Specialist 1st Class Andre T. Richard
 
@@ -677,50 +711,6 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 近月来，中国持续加强在台湾周边海空活动，包括多次派遣海警船进入金门等台湾离岛附近限制水域，并在台湾周边举行海上执法行动和军事演训。台湾则持续派遣海巡及军方力量监控应对，双方在台海周边的海上对峙已趋于常态化。
 
 標籤：中国、台湾、台海
-
-
----
-### 要闻解说 - 乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”
-
-*2026-12-24 12:15｜更新：2026-12-24 12:15｜呢喃*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
-
-发表时间： 24/12/2026 - 13:15
-
-12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7abae8ce-ff93-11f1-b609-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg&q=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
-
-乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。 © REUTERS - Alina Smutko摄影
-
-根据此前达成的安排，俄乌双方将在三个节日期间分别实施为期 48 小时的停火，分别是哪些？
-
-首轮停火涉及公历圣诞节、第二轮安排在新年元旦、第三轮涉及之后的东正教圣诞节。首轮停火生效后，乌克兰方面表示，俄罗斯在停火开始前后仍发射了攻击型无人机。乌克兰空军则称，俄罗斯于12月23日18时至23时期间发射了52架攻击型无人机，这一时间段与停火生效时间重合。截至24日巴黎时间13点30，乌军报告已录得俄方超过100次违反停火协议的行为。
-
-美国方面已经建立的相应的停火监督机制是怎样的呢？
-
-根据乌克兰议会执政党“人民公仆”党团主席、乌克兰谈判代表戴维·阿拉哈米亚的介绍，该机制设在美国武装部队欧洲司令部的内部，并已根据谈判期间达成的协议开始运作。
-
-阿拉哈米亚介绍，监督工作将由美方负责开展，相关情况每天将汇总并形成数次报告。监督小组成员包括乌克兰和俄罗斯双方的军事情报部门代表，其中包括乌克兰国防部情报总局和俄罗斯军事情报机构的代表。
-
-美国总统特朗普于12月23日晚间表示，他希望俄罗斯和乌克兰能够履行各自的承诺。此前，特朗普一直格外着重敦促乌克兰总统泽连斯基寻求与俄罗斯实现和平。
-
-对于停火期限，泽连斯基于12月24日表示，乌克兰已经提出将首轮48小时停火延长至整个两周节日期间，即至少从圣诞节持续到按照旧历法于1月庆祝的东正教圣诞节。泽连斯基在社交媒体上表示，停火对许多人具有重要意义，也能够挽救生命。
-
-如果停火结束后，双方不再重新进入战争状态，将是更好的结果。泽连斯基强调，乌克兰已经准备好结束战争，俄罗斯也必须做好相应准备，结束战争的意愿需要在俄罗斯方面体现出来。
-
-鉴于乌方提出的延长停火的建议，法国、英国、德国、意大利、波兰以及欧盟领导人发表了联合声明，支持将停火期限扩大至整个节日期间。声明呼吁从12月24日至次年1月8日，在陆地、空中和海上实现全面、持续的停火。欧洲领导人在声明中表示，这将为推动实现更加持久的和平提供独特的机遇。
-
-俄罗斯方面则对停火期间的战场情况作出了不同表述。俄罗斯国防部12月24日表示，俄军正在严格遵守为纪念西方圣诞节而实施的停火安排，但俄方记录到乌克兰方面346次违反停火协议的行为，包括337架无人机，这其中又包括201次自杀式无人机发动的袭击。俄方声称，所有这些无人机均已被摧毁。俄罗斯国防部还表示，乌克兰方面对俄军阵地投放了80次不同类型的弹药，并记录到9次使用火炮和迫击炮实施的炮击。
-
-事实上，俄乌双方此前曾多次实施临时停火，但执行效果不一，双方也曾相互指责对方违反协议。因此在民众看来，若能够执行停火，那当然更好；若违反了停火，也是意料当中的事情。
-
-对于乌方提出的延长停火，克里姆林宫12月24日晚些时候回应表示，双方此前已就三次停火达成共识，除此之外，并没有做出其他的决定。克里姆林宫发言人德米特里·佩斯科夫还表示，俄罗斯并不知晓由美国发起的任何停火监督机制。
-
-除停火外，据俄罗斯生意人报的报道，俄罗斯与乌克兰于当天开始交换阵亡士兵遗体。这是双方近期一系列此类交换行动中的最新一次。本次，俄罗斯将向乌克兰移交251具遗体，同时接收回22具遗体。
-
-標籤：乌克兰战争、俄罗斯、美国、国际、要闻解说
 
 
 ---
@@ -815,6 +805,50 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 第二次播音 2026年12月20日 北京时间19点-20点
 
 標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
+
+
+---
+### 要闻解说 - 乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”
+
+*2026-12-24 12:15｜更新：2026-12-24 12:15｜呢喃*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+
+发表时间： 24/12/2026 - 13:15
+
+12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7abae8ce-ff93-11f1-b609-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg&q=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
+
+乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。 © REUTERS - Alina Smutko摄影
+
+根据此前达成的安排，俄乌双方将在三个节日期间分别实施为期 48 小时的停火，分别是哪些？
+
+首轮停火涉及公历圣诞节、第二轮安排在新年元旦、第三轮涉及之后的东正教圣诞节。首轮停火生效后，乌克兰方面表示，俄罗斯在停火开始前后仍发射了攻击型无人机。乌克兰空军则称，俄罗斯于12月23日18时至23时期间发射了52架攻击型无人机，这一时间段与停火生效时间重合。截至24日巴黎时间13点30，乌军报告已录得俄方超过100次违反停火协议的行为。
+
+美国方面已经建立的相应的停火监督机制是怎样的呢？
+
+根据乌克兰议会执政党“人民公仆”党团主席、乌克兰谈判代表戴维·阿拉哈米亚的介绍，该机制设在美国武装部队欧洲司令部的内部，并已根据谈判期间达成的协议开始运作。
+
+阿拉哈米亚介绍，监督工作将由美方负责开展，相关情况每天将汇总并形成数次报告。监督小组成员包括乌克兰和俄罗斯双方的军事情报部门代表，其中包括乌克兰国防部情报总局和俄罗斯军事情报机构的代表。
+
+美国总统特朗普于12月23日晚间表示，他希望俄罗斯和乌克兰能够履行各自的承诺。此前，特朗普一直格外着重敦促乌克兰总统泽连斯基寻求与俄罗斯实现和平。
+
+对于停火期限，泽连斯基于12月24日表示，乌克兰已经提出将首轮48小时停火延长至整个两周节日期间，即至少从圣诞节持续到按照旧历法于1月庆祝的东正教圣诞节。泽连斯基在社交媒体上表示，停火对许多人具有重要意义，也能够挽救生命。
+
+如果停火结束后，双方不再重新进入战争状态，将是更好的结果。泽连斯基强调，乌克兰已经准备好结束战争，俄罗斯也必须做好相应准备，结束战争的意愿需要在俄罗斯方面体现出来。
+
+鉴于乌方提出的延长停火的建议，法国、英国、德国、意大利、波兰以及欧盟领导人发表了联合声明，支持将停火期限扩大至整个节日期间。声明呼吁从12月24日至次年1月8日，在陆地、空中和海上实现全面、持续的停火。欧洲领导人在声明中表示，这将为推动实现更加持久的和平提供独特的机遇。
+
+俄罗斯方面则对停火期间的战场情况作出了不同表述。俄罗斯国防部12月24日表示，俄军正在严格遵守为纪念西方圣诞节而实施的停火安排，但俄方记录到乌克兰方面346次违反停火协议的行为，包括337架无人机，这其中又包括201次自杀式无人机发动的袭击。俄方声称，所有这些无人机均已被摧毁。俄罗斯国防部还表示，乌克兰方面对俄军阵地投放了80次不同类型的弹药，并记录到9次使用火炮和迫击炮实施的炮击。
+
+事实上，俄乌双方此前曾多次实施临时停火，但执行效果不一，双方也曾相互指责对方违反协议。因此在民众看来，若能够执行停火，那当然更好；若违反了停火，也是意料当中的事情。
+
+对于乌方提出的延长停火，克里姆林宫12月24日晚些时候回应表示，双方此前已就三次停火达成共识，除此之外，并没有做出其他的决定。克里姆林宫发言人德米特里·佩斯科夫还表示，俄罗斯并不知晓由美国发起的任何停火监督机制。
+
+除停火外，据俄罗斯生意人报的报道，俄罗斯与乌克兰于当天开始交换阵亡士兵遗体。这是双方近期一系列此类交换行动中的最新一次。本次，俄罗斯将向乌克兰移交251具遗体，同时接收回22具遗体。
+
+標籤：乌克兰战争、俄罗斯、美国、国际、要闻解说
 
 
 ---
@@ -1027,36 +1061,6 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 分析人士认为，沙特更可能采取低调外交施压方式，包括要求加强出口管制、改善情报共享，以及敦促中国加强对相关商业供应链的监管，而不是采取可能影响双边经济和战略合作的强硬措施。
 
 標籤：中国、沙特阿拉伯
-
-
----
-### 比利时推迟采购美战机，美大使强烈不满，强硬言论引争议
-
-*2026-12-24 09:34｜呢喃*
-
-比利时政府推迟采购价值约40亿欧元的11架美国F35战机的决定，引发美国驻比利时大使馆强烈不满，双方在社交媒体上连番交锋。美国驻比利时大使怀特不仅公开敦促比利时尽快批准采购，还警告，两国之间的联合生产协议，和数十亿美元的商业机会可能受影响。对此，比利时外交部长普雷沃要求美国大使保持克制，并强调比利时作为主权国家，有权自行作出决定。
-
-发表时间： 24/12/2026 - 10:34
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bf6bffe8-ff7b-11f1-b22e-93f4f5b28d02/w:1024/p:16x9/AP26100784640820.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在智利圣地亚哥举行的国际航空航天博览会（FIDAE）上，美国空军少校肖恩·“兰博”·劳克林驾驶一架F-35A“闪电II”战斗机进行飞行表演。</em></p>
-
-在智利圣地亚哥举行的国际航空航天博览会（FIDAE）上，美国空军少校肖恩·“兰博”·劳克林驾驶一架F-35A“闪电II”战斗机进行飞行表演。 AP - Esteban Felix
-
-比利时早在2018年就决定采购34架F35A闪电II战机，替换老旧的F16机队。这批飞机由洛克希德·马丁制造。此后，比利时又计划将采购规模扩大至45架，预计到2035年完成机队扩充，其中额外增加的11架战机涉及约40亿欧元的支出。
-
-然而，这项采购计划目前受到比利时国内政局的影响。12月12日，比利时首相德韦弗领导的五党执政联盟因预算分歧而辞职，政府随后进入“看守”状态，只负责处理日常事务。由于各党派未能就联邦预算达成一致，比利时政府认为，现阶段“不适合”决定数十亿欧元的新增军购。
-
-这一决定迅速引发了美国方面的不满。12月21日，美国驻比利时大使比尔·怀特致函已辞职的比利时首相德韦弗，要求比利时政府立即批准采购11架F35，并表示，自己已经亲自向美国总统特朗普、国务卿鲁比奥、国防部长赫格塞思通报了比利时采购延误一事。
-
-这位美国大使随后在社交平台上多次发表强硬言论，警告比利时的决定可能影响落实北约要求的落实，同时威胁，两国之间的其他联合生产协议也可能受到影响。怀特还强调，美国此前为推动部分生产环节落户欧洲，付出了巨大的努力。
-
-怀特的强硬言论引发了比利时的强烈反应，佛兰德极右翼政党“弗拉芒利益”党有议员谴责美国做法是“敲诈勒索”，并质疑，北约盟友的忠诚度，是否应该通过向洛克希德·马丁公司签署采购订单来衡量。
-
-对此，怀特再次作出强硬回应，警告批评者不要继续发表类似言论。他还邀请比利时民选官员前往美国军事公墓，向第一次世界大战期间阵亡的美国士兵致敬，并表示：“不要试探我们，不要试探特朗普总统和我”。在另一番表态中，他甚至暗示，北约总部设在布鲁塞尔这一安排可能受到威胁。
-
-比利时外长普雷沃于12月23日再次要求怀特保持克制，并反思其公开评论驻在国内政的做法是否恰当。他指出，美国大使维护本国商业利益是合理的，但比利时作为主权国家，同样有权自主决定是否推进相关采购。他同时强调，比利时仍然是北约可靠的盟友。
-
-標籤：比利时、美国、北约、国际
 
 
 ---
@@ -1346,6 +1350,36 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 
 ---
+### 比利时推迟采购美战机，美大使强烈不满，强硬言论引争议
+
+*2026-12-24 09:34｜呢喃*
+
+比利时政府推迟采购价值约40亿欧元的11架美国F35战机的决定，引发美国驻比利时大使馆强烈不满，双方在社交媒体上连番交锋。美国驻比利时大使怀特不仅公开敦促比利时尽快批准采购，还警告，两国之间的联合生产协议，和数十亿美元的商业机会可能受影响。对此，比利时外交部长普雷沃要求美国大使保持克制，并强调比利时作为主权国家，有权自行作出决定。
+
+发表时间： 24/12/2026 - 10:34
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbf6bffe8-ff7b-11f1-b22e-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26100784640820.jpg&q=75"></div><p align="center"><em>在智利圣地亚哥举行的国际航空航天博览会（FIDAE）上，美国空军少校肖恩·“兰博”·劳克林驾驶一架F-35A“闪电II”战斗机进行飞行表演。</em></p>
+
+在智利圣地亚哥举行的国际航空航天博览会（FIDAE）上，美国空军少校肖恩·“兰博”·劳克林驾驶一架F-35A“闪电II”战斗机进行飞行表演。 AP - Esteban Felix
+
+比利时早在2018年就决定采购34架F35A闪电II战机，替换老旧的F16机队。这批飞机由洛克希德·马丁制造。此后，比利时又计划将采购规模扩大至45架，预计到2035年完成机队扩充，其中额外增加的11架战机涉及约40亿欧元的支出。
+
+然而，这项采购计划目前受到比利时国内政局的影响。12月12日，比利时首相德韦弗领导的五党执政联盟因预算分歧而辞职，政府随后进入“看守”状态，只负责处理日常事务。由于各党派未能就联邦预算达成一致，比利时政府认为，现阶段“不适合”决定数十亿欧元的新增军购。
+
+这一决定迅速引发了美国方面的不满。12月21日，美国驻比利时大使比尔·怀特致函已辞职的比利时首相德韦弗，要求比利时政府立即批准采购11架F35，并表示，自己已经亲自向美国总统特朗普、国务卿鲁比奥、国防部长赫格塞思通报了比利时采购延误一事。
+
+这位美国大使随后在社交平台上多次发表强硬言论，警告比利时的决定可能影响落实北约要求的落实，同时威胁，两国之间的其他联合生产协议也可能受到影响。怀特还强调，美国此前为推动部分生产环节落户欧洲，付出了巨大的努力。
+
+怀特的强硬言论引发了比利时的强烈反应，佛兰德极右翼政党“弗拉芒利益”党有议员谴责美国做法是“敲诈勒索”，并质疑，北约盟友的忠诚度，是否应该通过向洛克希德·马丁公司签署采购订单来衡量。
+
+对此，怀特再次作出强硬回应，警告批评者不要继续发表类似言论。他还邀请比利时民选官员前往美国军事公墓，向第一次世界大战期间阵亡的美国士兵致敬，并表示：“不要试探我们，不要试探特朗普总统和我”。在另一番表态中，他甚至暗示，北约总部设在布鲁塞尔这一安排可能受到威胁。
+
+比利时外长普雷沃于12月23日再次要求怀特保持克制，并反思其公开评论驻在国内政的做法是否恰当。他指出，美国大使维护本国商业利益是合理的，但比利时作为主权国家，同样有权自主决定是否推进相关采购。他同时强调，比利时仍然是北约可靠的盟友。
+
+標籤：比利时、美国、北约、国际
+
+
+---
 ### 侵入中国驻日大使馆原日本自卫官被判监禁刑 中国对判决强烈不满
 
 *2026-12-24 09:27｜更新：2026-12-24 10:31｜东京特约记者 楚良一*
@@ -1354,7 +1388,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 24/12/2026 - 10:27 更改时间： 24/12/2026 - 11:31
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f73f1fc0-90bf-11f1-8474-005056bfb2b6/w:1024/p:16x9/Capture-3643.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>涉案日本陆上自卫官村田晃大与中国驻日大使馆资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff73f1fc0-90bf-11f1-8474-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FCapture-3643.jpg&q=75"></div><p align="center"><em>涉案日本陆上自卫官村田晃大与中国驻日大使馆资料图片</em></p>
 
 涉案日本陆上自卫官村田晃大与中国驻日大使馆资料图片 © 网络图片
 
@@ -1396,7 +1430,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 24/12/2026 - 10:20 更改时间： 24/12/2026 - 11:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/316d7ad2-ff7b-11f1-bdd0-b345180e84f4/w:1024/p:16x9/24-12-%E6%B0%91%E4%B8%BB%E6%B4%BE%E5%88%9D%E9%80%89%E6%A1%88%E4%B8%AD11%E5%90%8D%E8%A2%AB%E5%91%8A%E8%8E%B7%E6%89%B9%E4%B8%8A%E8%AF%89%E8%AE%B8%E5%8F%AF%E8%87%B3%E7%BB%88%E5%AE%A1%E6%B3%95%E9%99%A2-%E5%BD%93%E4%B8%AD%E4%B8%83%E4%BA%BA%E6%98%AF%E5%89%8D%E7%AB%8B%E6%B3%95%E4%BC%9A%E8%AE%AE%E5%91%98%E6%88%96%E5%8C%BA%E8%AE%AE%E5%91%98-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民主派初选案中11名被告获批上诉许可至终审法院，当中七人是前立法会议员或区议员。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F316d7ad2-ff7b-11f1-bdd0-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F24-12-%25E6%25B0%2591%25E4%25B8%25BB%25E6%25B4%25BE%25E5%2588%259D%25E9%2580%2589%25E6%25A1%2588%25E4%25B8%25AD11%25E5%2590%258D%25E8%25A2%25AB%25E5%2591%258A%25E8%258E%25B7%25E6%2589%25B9%25E4%25B8%258A%25E8%25AF%2589%25E8%25AE%25B8%25E5%258F%25AF%25E8%2587%25B3%25E7%25BB%2588%25E5%25AE%25A1%25E6%25B3%2595%25E9%2599%25A2-%25E5%25BD%2593%25E4%25B8%25AD%25E4%25B8%2583%25E4%25BA%25BA%25E6%2598%25AF%25E5%2589%258D%25E7%25AB%258B%25E6%25B3%2595%25E4%25BC%259A%25E8%25AE%25AE%25E5%2591%2598%25E6%2588%2596%25E5%258C%25BA%25E8%25AE%25AE%25E5%2591%2598-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>民主派初选案中11名被告获批上诉许可至终审法院，当中七人是前立法会议员或区议员。</em></p>
 
 民主派初选案中11名被告获批上诉许可至终审法院，当中七人是前立法会议员或区议员。 © 麦燕庭提供
 
@@ -1424,7 +1458,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 24/12/2026 - 10:13 更改时间： 24/12/2026 - 14:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6dbd3ff4-fefe-11f1-9a3e-c96e65c7c051/w:1024/p:16x9/AP19284702457574.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>凯瑟琳·波拉德出任联合国秘书长代理，任期至2026年2月28日。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6dbd3ff4-fefe-11f1-9a3e-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP19284702457574.jpg&q=75"></div><p align="center"><em>凯瑟琳·波拉德出任联合国秘书长代理，任期至2026年2月28日。</em></p>
 
 凯瑟琳·波拉德出任联合国秘书长代理，任期至2026年2月28日。 AP - Bebeto Matthews
 
@@ -1466,7 +1500,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 24/12/2026 - 09:45 更改时间： 24/12/2026 - 12:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3925034e-ff76-11f1-9fc7-216aed18483f/w:1024/p:16x9/2026-12-21T054329Z-720542495-RC2SKOASQB98-RTRMADP-3-SINGAPORE-MEGASPEED.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：2026年11月10日，位于新加坡的海洋金融中心大楼，新加坡公司Megaspeed的注册办公地址即设于此。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3925034e-ff76-11f1-9fc7-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T054329Z-720542495-RC2SKOASQB98-RTRMADP-3-SINGAPORE-MEGASPEED.jpg&q=75"></div><p align="center"><em>资料图片：2026年11月10日，位于新加坡的海洋金融中心大楼，新加坡公司Megaspeed的注册办公地址即设于此。</em></p>
 
 资料图片：2026年11月10日，位于新加坡的海洋金融中心大楼，新加坡公司Megaspeed的注册办公地址即设于此。 © SUHAIMI ABDULLAH, Reuters
 
@@ -1498,7 +1532,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 24/12/2026 - 09:39 更改时间： 24/12/2026 - 13:08
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/75c1db84-ff75-11f1-b31b-dda51d11c6f2/w:1024/p:16x9/AP26271268941129.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片——2025年4月10日，在中国东部浙江省义乌市的义乌国际贸易城，展出了以美国国旗为主题的可穿戴产品。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F75c1db84-ff75-11f1-b31b-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26271268941129.jpg&q=75"></div><p align="center"><em>资料图片——2025年4月10日，在中国东部浙江省义乌市的义乌国际贸易城，展出了以美国国旗为主题的可穿戴产品。</em></p>
 
 资料图片——2025年4月10日，在中国东部浙江省义乌市的义乌国际贸易城，展出了以美国国旗为主题的可穿戴产品。 AP Photo/Ng Han Guan - Ng Han Guan
 
@@ -1532,7 +1566,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 本期的法国世界报有多篇和中国相关的报道。首先是香港民主派人士黎智英住院的消息。这名79岁的富商于2月因串谋勾结外国势力及刊印煽动性刊物两项罪名被判处20年监禁，目前被关押在一间既没有供暖设备、也没有空调的牢房当中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>习近平近照。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平近照。</em></p>
 
 习近平近照。 © 路透社照片
 
@@ -1578,7 +1612,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 24/12/2026 - 09:32 更改时间： 24/12/2026 - 09:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88a6bbbc-ff74-11f1-a8e8-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26357591865393.jpg&q=75"></div><p align="center"><em>2026年12月23日星期三，在乌克兰基辅，人们站在一所同样在俄罗斯导弹袭击中受损的幼儿园前，凝视着一栋受损的公寓楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88a6bbbc-ff74-11f1-a8e8-b345180e84f4/w:1024/p:16x9/AP26357591865393.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月23日星期三，在乌克兰基辅，人们站在一所同样在俄罗斯导弹袭击中受损的幼儿园前，凝视着一栋受损的公寓楼。</em></p>
 
 2026年12月23日星期三，在乌克兰基辅，人们站在一所同样在俄罗斯导弹袭击中受损的幼儿园前，凝视着一栋受损的公寓楼。 © AP Photo/Efrem Lukatsky
 
@@ -1602,7 +1636,7 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 发表时间： 24/12/2026 - 08:35 更改时间： 24/12/2026 - 08:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8b6b4e74-ff6c-11f1-8b64-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F24-12-%25E7%25A7%25BB%25E5%25B1%2585%25E7%25BE%258E%25E5%259B%25BD%25E7%259A%2584%25E4%25B8%25AD%25E5%259B%25BD%25E5%259C%25B0%25E4%25BA%25A7%25E5%2595%2586%25E5%25BC%25A0%25E6%25AC%25A3-%25E5%25B7%25A6-%25E8%25A2%25AB%25E4%25B8%25AD%25E5%259B%25BD%25E5%2585%25AC%25E5%2591%258A%25E8%25B7%25A8%25E5%25A2%2583%25E5%2582%25AC%25E6%258A%25A5%25E7%25A8%258E-%25E5%2585%25B6%25E5%25A4%25AB%25E6%25BD%2598%25E7%259F%25B3%25E5%25B1%25B9-%25E5%258F%25B3-%25E4%25B8%258D%25E5%259C%25A8%25E5%2590%258D%25E5%258D%2595%25E4%25B8%258A-%25E5%25AE%2598%25E5%25AA%2592%25E6%258C%2587%25E5%25BD%2593%25E5%25B1%2580%25E5%25BA%2594%25E5%25B7%25B2%25E8%2581%2594%25E7%25BB%259C%25E4%25B8%258A%25E4%25BB%2596-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>移居美国的中国地产商张欣(左)被中国公告跨境催报税，其夫潘石屹(右)不在名单上，官媒指当局应已联络上他。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8b6b4e74-ff6c-11f1-8b64-c96e65c7c051/w:1024/p:16x9/24-12-%E7%A7%BB%E5%B1%85%E7%BE%8E%E5%9B%BD%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%9C%B0%E4%BA%A7%E5%95%86%E5%BC%A0%E6%AC%A3-%E5%B7%A6-%E8%A2%AB%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%91%8A%E8%B7%A8%E5%A2%83%E5%82%AC%E6%8A%A5%E7%A8%8E-%E5%85%B6%E5%A4%AB%E6%BD%98%E7%9F%B3%E5%B1%B9-%E5%8F%B3-%E4%B8%8D%E5%9C%A8%E5%90%8D%E5%8D%95%E4%B8%8A-%E5%AE%98%E5%AA%92%E6%8C%87%E5%BD%93%E5%B1%80%E5%BA%94%E5%B7%B2%E8%81%94%E7%BB%9C%E4%B8%8A%E4%BB%96-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>移居美国的中国地产商张欣(左)被中国公告跨境催报税，其夫潘石屹(右)不在名单上，官媒指当局应已联络上他。</em></p>
 
 移居美国的中国地产商张欣(左)被中国公告跨境催报税，其夫潘石屹(右)不在名单上，官媒指当局应已联络上他。 © 麦燕庭提供
 
@@ -1627,60 +1661,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 至卡於SOHO中国，根据其2026年度中期年报，SOHO中国截至6月30日，帐面总资产约为人民币 674.70 亿元(约100.6亿美元)。不过，这不等於实际可变现价值，由於核数师曾提示，该公司涉及历史土地增值税丶滞纳金及负债等负担，出现流动负债高於流动资产的持续经营不确定性，加上商办大楼估值与变现有难度，有分析指出，12 月初，该公司的总市值曾跌至约 10.82 亿港元(1.38亿美元)。
 
 標籤：中国、金融
-
-
----
-### 因抱玩偶走红 日本小猕猴Punch离世
-
-*2026-12-11 18:22｜更新：2026-12-11 18:24｜娜塔莎*
-
-据法新社报道，日本千叶县市川市动物园星期五宣布，曾经风靡全球社交媒体的日本猕猴“Punch”已经去世，终年一岁。
-
-发表时间： 11/12/2026 - 19:22 更改时间： 11/12/2026 - 19:24
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c7b431e8-f58f-11f1-9cb4-f11af202405b/w:1024/p:16x9/2026-12-11T114251Z-1243372922-RC2UOJA75APJ-RTRMADP-3-JAPAN-PUNCH-MONKEY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年2月19日，在日本千叶县市川市市川市动物园，一只名叫“Punch”的日本猕猴幼崽站在一只猩猩毛绒玩具旁边，手里拿着一根树枝。</em></p>
-
-2026年2月19日，在日本千叶县市川市市川市动物园，一只名叫“Punch”的日本猕猴幼崽站在一只猩猩毛绒玩具旁边，手里拿着一根树枝。 © Kim Kyung-Hoon, Reuters
-
-Punch出生后遭到母猴遗弃，因为总是紧紧抱着一只宜家猩猩玩偶而意外走红。动物园今年二月开始在社交平台发布它努力融入猴群的影片，吸引了世界各地网友关注，并掀起“#HangInTherePunch”的应援热潮。
-
-法新社引述动物园消息说，Punch星期五中午12点10分在园内兽医院死亡。市川市市长田中甲也在社交平台发文证实消息，形容这是“令人无比悲伤的消息”。
-
-据报道，Punch从本周三开始出现食欲下降、身体虚弱等症状。粪便检测显示，它感染了肠道寄生虫疾病——小袋虫病。虽然接受药物治疗，并多次输液抢救，但星期五病情急剧恶化。园方表示，兽医和饲养员进行了心肺复苏、注射强心药等抢救措施，但最终仍未能挽回它的生命。
-
-法新社指出，Punch走红后，不仅让动物园游客人数大幅增加，还收到来自世界各地约2500张生日贺卡。不过，它也曾因爆红而受到骚扰，包括有人闯入猴舍拍摄，以及有人向猴群照射激光。
-
-市川市政府表示，将择日为Punch举行告别仪式，并感谢全球支持者一路以来给予它的关爱。
-
-標籤：日本、动物保护、亚洲
-
-
----
-### 爱护流浪动物 法媒关注中国暖心猫咖
-
-*2026-03-08 20:55｜更新：2026-03-08 20:55*
-
-中国 – 中国的宠物产业迅速发展，但同时也有一些养不起猫、狗的主人丢弃了它们。法国《世界报》记者8日刊文表示：在中国，很多动物因为兽医费用过高而被遗弃。95后的北京青年韩子豪创建的“山谷店”引发了法国记者的极大兴趣。
-
-发表时间： 08/03/2026 - 21:55 更改时间： 08/03/2026 - 21:55
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/168ad518-1b31-11f1-b02a-005056a90284/w:1024/p:16x9/1200x680-dog-festival.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>"Dog Eating Festival" à Yulin (Jie Zhao)</em></p>
-
-"Dog Eating Festival" à Yulin (Jie Zhao) © LP/Victoire Haffreingue Getty
-
-《世界报》写道：过去二十年来，宠物在中国城市和人们的生活中扮演着越来越重要的角色。如此庞大的市场也导致了大量的宠物被遗弃。面对监管的缺失，民间社会组织起来，给流浪动物提供一个温暖的家。
-
-法国记者表示，自2018年开始，顾客只需花几元人民币就可以尽情抚摸这些被丢弃的宠物。韩子豪告诉法国记者，他收门费是为了缴纳300平米的租金、水电费、食物费和兽医费用。这个被命名为“平行世界”的公益猫咖是为曾被遗弃的猫咪建一个新家。
-
-韩子豪和同学们还一起为这间小小的救助站起了个名字——“平行世界”。
-
-谈起这个名字的由来，韩子豪至今仍带著一分学生时代的理想主义。他希望在这个温暖的小世界里，曾被遗弃的毛孩子们能拥有平等的生存权利。“希望在猫咖这方小小天地里，小动物们的命运是公平的。在现实世界之外再创造一个新的世界，这就是‘平行世界’。
-
-韩子豪对法国记者表示，能好好对待流浪动物对她来说是一项至高无上的成就。 “韩子豪希望将自己的时间、精力和有限的资源奉献给弱势群体，帮助他们重获安全和希望！”
-
-法国记者表示，《北京青年报》报道了韩子豪的公益活动。相关报道标题为“95后小伙儿的猫咖救助站”。
-
-標籤：动物保护、中国
 
 
 ---
@@ -2184,7 +2164,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 11:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
 
 2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
 
@@ -2376,42 +2356,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 
 ---
-### 中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科
-
-*2026-12-20 21:22｜安娜*
-
-中国高校正在推广“国际学术资源访问通道”，允许师生通过合规渠道实名访问谷歌学术、维基百科等在中国被封锁多年的网站，以解决学术界获取信息和开展国际交流面临的障碍。
-
-发表时间： 20/12/2026 - 22:22
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/61cdacd2-fcbb-11f1-8163-216aed18483f/w:1024/p:16x9/images-336.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chine</em></p>
-
-Chine © 网络
-
-中央社报道，谷歌、维基百科及众多境外网站在中国已被封锁多年。在中国访问这些网站，需要借助加密、代理或漫游等技术绕过网络封锁或地区限制，通常需要付费购买VPN服务，俗称“翻墙”。
-
-《联合早报》报道称，使用“国际学术资源访问通道”的前提是进行实名登记并下载指定软件，凸显中国官方试图在开放与管控之间寻求微妙平衡。
-
-位于江苏南京的中国重点高校东南大学18日在官网发布通知，正式面向全校师生开通“国际学术资源访问通道”服务，可访问谷歌学术、谷歌邮箱（Gmail）、维基百科以及其他90多个与科研和学术活动相关的网站。
-
-报道指出，从中国教育部直属重点高校到各地职业技术学院，纷纷发布类似通知，目前已有近千所中国高校接入上述通道。
-
-这项服务由中国教育部建设和管理的“中国教育和科研计算机网”（CERNET）推出。师生须连接校园网、完成实名认证、下载专用浏览器，并通过导航页面访问相关网站。
-
-山东农业大学表示，该通道专门用于师生查阅外文文献、检索国际学术资料和开展国际学术交流，以满足教学科研对跨境资源的需求。
-
-山东烟台科技学院11月宣布开通这一通道时表示，近年来，师生在检索国际期刊数据库、使用开源开发平台以及跟踪海外研究动态时，普遍面临“访问不稳定、体验不顺畅”的问题，日益成为制约科研效率的瓶颈。
-
-不过，多所高校在通知中明确表示，“不能也不应该”利用这一通道访问含有大量中国政治信息的视频网站YouTube和社交平台X，相关访问行为将纳入学校网络安全管理范围。
-
-据《联合早报》报道，美国智库亚洲协会政策研究所中国分析中心研究助理王晟宇表示，这类软件的出现，仍是高校和科研院所“政治安全高于一切”的产物。单从技术层面来看，这类设有白名单和内容监控机制的代理服务，其安全性远不及成熟的VPN。
-
-王晟宇认为，这种“官方翻墙”的特殊开放模式，未来可能“扩展到政府部门和需要与政府合作开展科技项目的企业”。
-
-標籤：中国、教育、网控
-
-
----
 ### 法国总统选战升温：右翼候选人利斯纳集会吸引约一万多人
 
 *2026-12-13 18:13｜更新：2026-12-13 20:42｜娜塔莎*
@@ -2496,7 +2440,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 16:14 更改时间： 23/12/2026 - 16:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ca44d736-f3f1-11f1-b633-efe0e62d6892/w:1024/p:16x9/000-9W926E-Vue-Palais-Elysee.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca44d736-f3f1-11f1-b633-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F000-9W926E-Vue-Palais-Elysee.jpg&q=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
 
 巴黎爱丽舍宫总统官邸的景观，面向花园一侧。 © Eric Feferberg / AFP
 
@@ -2518,7 +2462,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 13:17 更改时间： 23/12/2026 - 16:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92a07c48-feca-11f1-a126-c96e65c7c051/w:1024/p:16x9/2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92a07c48-feca-11f1-a126-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg&q=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
 
 2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
 
@@ -2542,7 +2486,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -2566,7 +2510,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 
@@ -2592,7 +2536,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -2618,7 +2562,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -2642,7 +2586,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -2684,7 +2628,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2728,7 +2672,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2764,7 +2708,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2792,13 +2736,13 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -2840,7 +2784,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -2872,7 +2816,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -2918,7 +2862,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2948,7 +2892,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -2972,7 +2916,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -2990,13 +2934,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=800&ssl=1&quality=75"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -3038,7 +2982,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -3062,7 +3006,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0bfc35d6-f3c8-11f1-9a89-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg&q=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0bfc35d6-f3c8-11f1-9a89-39135063a4e7/w:1024/p:16x9/AFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
 
 2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。 © Hans Lucas via AFP - ANTOINE JAUSSAUD
 
@@ -3088,7 +3032,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -3114,7 +3058,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb3ceb56-f55d-11f1-97a2-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg&q=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db3ceb56-f55d-11f1-97a2-79671445f994/w:1024/p:16x9/AFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
 
 周五（12月11日），法国总理勒科尔尼在议会发言。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -3140,7 +3084,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:09 更改时间： 11/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa250feb2-f57c-11f1-8326-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg&q=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a250feb2-f57c-11f1-8326-efe0e62d6892/w:1024/p:16x9/2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
 
 2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS） via REUTERS - ADEK BERRY
 
@@ -3188,7 +3132,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 10/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F19070ae0-f4e4-11f1-88fb-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/19070ae0-f4e4-11f1-88fb-f7e012e49acf/w:1024/p:16x9/2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3216,7 +3160,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3327,3 +3271,57 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
 
 综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。
+
+
+---
+### 磋商期限逼近 WTO努力催生渔业补贴禁令 – 法国国际广播电台 - RFI
+
+*2020-11-23 06:35｜RFI - 法国国际广播电台*
+
+磋商期限逼近 WTO努力催生渔业补贴禁令
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 23/11/2020 - 07:35
+
+（法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
+
+各方歧见仍在，特别是禁止渔业补贴会对开发中国家带来何种影响，成员国间仍意见不一；与此同时，过度捕捞仍继续危害着数以百万计人们赖以为生的海洋资源。
+
+相关协商2001年在杜哈（Doha）展开，联合国2015 提出永续发展目标（UN Sustainable Development Goals）后，增添协商须加紧脚步完成的必要。
+
+当时订出2020年底做为一个不具约束力的期限，要求根除渔业补贴以免助长非法、未报准和不受监督的捕捞，也盼能禁止恐助长滥捕量与能力的特定形式补贴，但允诺会对开发中和低开发国家提供特殊待遇。
+
+WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月时已开始着手一份保密性的工作文件，但据知悉协商的消息人士透露，相关工作仍受新型冠状病毒疫情与部分国家所累而延宕，包括印度、斯里兰卡、印尼和纳米比亚等，使得禁止渔业补贴协议能否赶在期限前敲定，仍在未定之天。
+
+加拿大英属哥伦比亚大学（University of British Columbia）学者苏迈拉（Ussif Rashid Sumaila）在一份外交圈时常引用的研究中指出，2018年全球渔业补贴达到354亿美元，其中220亿用于扩充渔船船队规模。
+
+联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
+
+2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。
+
+
+---
+### 法国将订环境污染新罪祭出重罚 – 法国国际广播电台 - RFI
+
+*2020-11-22 16:20｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+发表时间： 22/11/2020 - 17:20
+
+（法新社巴黎22日电） 两名法国部长在今天刊出的访问中表示，法国政府计划订定所谓「生态灭绝」罪（eco-cide），若蓄意对环境造成严重伤害，最重可处10 年徒刑或新台币1亿5000多万元罚款。
+
+这项立法行动是法国政府一年前创立的「公民气候会议」（Citizens' Convention for the Climate）提出的建议之一。会议由150位公民组成，会后向总统马克宏（Emmanuel Macron）提交149项关于减少温室气排的建议，马克宏已表示会将其中146项订定为政策。
+
+法国司法部长杜邦-莫瑞提（Eric Dupont-Moretti ）和生态转型部（Ecological Transition Ministry）部长庞皮里（Barbara Pompili）告诉法国「星期日报」（JDD），未来若「蓄意违反」环境法规，依照「生态灭绝」罪，最重可处450万欧元（约新台币1亿5200万元）罚款或10年徒刑。
+
+杜邦-莫瑞提表示：「我们将创造一个普遍的污染罪名。依据犯罪者的意图，处罚将明显加重。」
+
+他说，立法目的是为了让违反环境法规的人遭受的处罚，「最高达到他们将废弃物投入河川所获取利益的10倍之多」。
+
+但杜邦-莫瑞提又说，法国宪法不允许将这类行为定义为重罪（crime），而只能认定为轻罪（delit）。
+
+庞皮里则表示，法国政府还将立法增订一道「危害环境」罪名，让潜在犯罪者在实际犯下非法污染行为之前，就可能遭到处罚。
+
+杜邦-莫瑞提还说，法国司法体系将增强环境专业能力，包括赋予全新的特殊环境审判权，以改善法院对污染案件和民事诉讼的处理。

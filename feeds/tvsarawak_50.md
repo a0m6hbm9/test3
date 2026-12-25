@@ -1,3 +1,53 @@
+### PC IMAGE圣诞大促销 笔电最高折扣1500令吉
+
+*2026-12-25 08:14｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
+
+PC IMAGE高级销售执行员郑嘉钜表示，这次的优惠比往年更多，凡购买任何型号的笔记型电脑，还可获得价值高达100令吉的购物礼券。
+
+“这次我们推出更多优惠，尤其是笔记型电脑，最高减价1500令吉。同时还会赠送购物礼券，凡购买任何型号的笔记型电脑，都可获得价值高达100令吉的PC IMAGE购物礼券，可用来购买店内任何商品。”
+
+他说，这项促销活动也开放给学生参与，包括有意通过砂基金局提供的援助，添购学习所需电子设备的学生。
+
+他补充，除了笔记型电脑，多款科技产品及配件，包括连接线、音箱、耳机、滑鼠及键盘等，也享有高达80%的折扣。
+
+“此外，我们也推出幸运轮盘活动，凡消费超过200令吉，就有机会转动幸运轮盘一次，赢取购物礼券及精美礼品；消费超过800令吉，还可参与掷骰子游戏，赢取购物礼券，或以超低优惠价加购商品。”
+
+郑嘉钜今日在古晋青统大厦的PC IMAGE分行，配合WOW BIG SALE大促销活动受访时，这么表示。
+
+这项促销活动从12月25号起至2027年1月3号，在全国所有参与活动的PC IMAGE分行同步举行，包括沙巴及西马。
+
+PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞节的12月举行。
+
+
+---
+### 误信积分兑换骗局 女子损失1.7万
+
+*2026-12-25 07:35｜Wee Sing Chia*
+
+一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=800&ssl=1&quality=75"></div>
+
+（美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
+
+美里警区主任李炳强助理总监指出，美里商业罪案调查组于本月22日接获该名女子投报，其遭遇TNG奖励积分兑现电话诈骗。
+
+他说，受害者接获一名陌生人的来电，对方声称她拥有6000点TNG奖励积分，可兑换成现金。他说，受害者被有关优惠吸引，随后通过手机接收一个链接，并点击进入。
+
+之后，受害者陆续通过手机收到数项来自联昌国际银行（CIMB）的银行交易验证请求，并批准了有关交易。
+
+不久后，联昌国际银行联系受害者，通知她的银行账户已进行11笔交易，总金额约2万3000令吉。
+
+“经进一步检查发现，受害者的TNG账户余额增加了约6000令吉，但她最终仍蒙受约1万7000令吉的净损失。”
+
+此案目前援引《刑事法典》第420条文（诈骗）展开调查。
+
+
+---
 ### 菲律宾再声索沙巴 大马：毫无根据
 
 *2026-12-25 03:46｜Wee Sing Chia*
@@ -42,7 +92,7 @@
 
 *2026-12-24 18:30｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
 
 （古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
 
@@ -55,42 +105,6 @@
 在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
 
 随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
-
-
----
-### 砂消协圣诞献爱心 110住院儿童获赠礼
-
-*2026-12-24 11:14｜Jeeridyne*
-
-（古晋24日讯）配合圣诞佳节，砂消费者协会（PPS）举办“砂团结与人道关怀”（Sarawak Unity for Humanity）慈善活动，为砂中央医院儿童病房110名住院儿童送上食品礼篮及圣诞礼物，让孩子们感受到佳节温暖与喜悦。
-
-该协会希望通过这项活动，为住院儿童带来欢乐，同时给予他们精神上支持与鼓励，让他们勇敢面对疾病考验，早日康复，并在这个充满意义的佳节里，感受到来自社会各界的关爱与祝福。
-
-这也是砂消费者协会连续第三年在砂中央医院儿童病房举办这项慈善活动，体现该协会持续推动社会团结、关怀与互助的承诺，不分种族、宗教及背景，为有需要群体送上温暖。
-
-除了为住院儿童送上礼物，这项活动也特别向在佳节期间依然坚守岗位的医护人员表达敬意与感谢。
-
-为此，Taka Patisserie特别赞助两粒蛋糕，赠予医生、护士及医院工作人员，以感谢他们的无私奉献，以及为病患健康与福祉所付出的努力。
-
-这项活动也获得多家企业及热心人士的支持与捐助，包括Hong Tai Seafood (Sarawak) Sdn. Bhd.、Kimyap (KCH) Sdn. Bhd.、UGS Gas Safety Malaysia、Kwong Hing Lee Sdn. Bhd.、Teo Hong Tai Sdn. Bhd.、Taka Patisserie及Borneo Planner Management Sdn. Bhd.。
-
-参与捐助的个人则包括Chieng Chuo Ting、Chong Hui Lin、Chiong Siew Ying及Goh Zi Ying。
-
-砂消费者协会衷心感谢所有慷慨解囊的企业及热心人士，让这项慈善活动得以顺利举行。有关捐助不仅为住院儿童提供食品礼篮及圣诞礼物，也体现了企业社会责任，以及社会各界对有需要群体的关怀。
-
-砂消费者协会主席王得宾指出，欢庆佳节不仅在于热闹与喜庆，更重要的是与他人分享喜悦，确保没有任何群体被遗忘。
-
-“我们希望这份心意能为孩子们带来欢乐，也为正在经历艰难时刻的孩子及其家人，带来鼓励与力量。”
-
-“同时，我们也不应忘记那些依然坚守岗位的医护人员。他们牺牲与家人团聚时间，继续为病患提供适当照护。我们相信，真正团结精神，体现在实际行动和人与人之间的相互关怀。”
-
-王得宾也强调，砂消费者协会将继续努力，把“砂团结与人道关怀”慈善活动发展为每年佳节期间举办的常年活动，确保有需要群体，尤其是面对困境的儿童及家庭，能持续获得社会关怀与支持。
-
-该协会相信，这类慈善活动不仅有助于减轻受惠者的负担，也能进一步加强社会各界、企业及非政府组织之间的联系，共同建设一个更具关怀、爱心与团结精神的社会。
-
-民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
 
 
 ---
@@ -156,7 +170,7 @@
 
 *2026-12-24 10:36｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
 
@@ -171,6 +185,42 @@
 与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
 
 他强调，科技进步必须与思想成熟同步发展。
+
+
+---
+### 砂消协圣诞献爱心 110住院儿童获赠礼
+
+*2026-12-24 11:14｜Jeeridyne*
+
+（古晋24日讯）配合圣诞佳节，砂消费者协会（PPS）举办“砂团结与人道关怀”（Sarawak Unity for Humanity）慈善活动，为砂中央医院儿童病房110名住院儿童送上食品礼篮及圣诞礼物，让孩子们感受到佳节温暖与喜悦。
+
+该协会希望通过这项活动，为住院儿童带来欢乐，同时给予他们精神上支持与鼓励，让他们勇敢面对疾病考验，早日康复，并在这个充满意义的佳节里，感受到来自社会各界的关爱与祝福。
+
+这也是砂消费者协会连续第三年在砂中央医院儿童病房举办这项慈善活动，体现该协会持续推动社会团结、关怀与互助的承诺，不分种族、宗教及背景，为有需要群体送上温暖。
+
+除了为住院儿童送上礼物，这项活动也特别向在佳节期间依然坚守岗位的医护人员表达敬意与感谢。
+
+为此，Taka Patisserie特别赞助两粒蛋糕，赠予医生、护士及医院工作人员，以感谢他们的无私奉献，以及为病患健康与福祉所付出的努力。
+
+这项活动也获得多家企业及热心人士的支持与捐助，包括Hong Tai Seafood (Sarawak) Sdn. Bhd.、Kimyap (KCH) Sdn. Bhd.、UGS Gas Safety Malaysia、Kwong Hing Lee Sdn. Bhd.、Teo Hong Tai Sdn. Bhd.、Taka Patisserie及Borneo Planner Management Sdn. Bhd.。
+
+参与捐助的个人则包括Chieng Chuo Ting、Chong Hui Lin、Chiong Siew Ying及Goh Zi Ying。
+
+砂消费者协会衷心感谢所有慷慨解囊的企业及热心人士，让这项慈善活动得以顺利举行。有关捐助不仅为住院儿童提供食品礼篮及圣诞礼物，也体现了企业社会责任，以及社会各界对有需要群体的关怀。
+
+砂消费者协会主席王得宾指出，欢庆佳节不仅在于热闹与喜庆，更重要的是与他人分享喜悦，确保没有任何群体被遗忘。
+
+“我们希望这份心意能为孩子们带来欢乐，也为正在经历艰难时刻的孩子及其家人，带来鼓励与力量。”
+
+“同时，我们也不应忘记那些依然坚守岗位的医护人员。他们牺牲与家人团聚时间，继续为病患提供适当照护。我们相信，真正团结精神，体现在实际行动和人与人之间的相互关怀。”
+
+王得宾也强调，砂消费者协会将继续努力，把“砂团结与人道关怀”慈善活动发展为每年佳节期间举办的常年活动，确保有需要群体，尤其是面对困境的儿童及家庭，能持续获得社会关怀与支持。
+
+该协会相信，这类慈善活动不仅有助于减轻受惠者的负担，也能进一步加强社会各界、企业及非政府组织之间的联系，共同建设一个更具关怀、爱心与团结精神的社会。
+
+民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
 
 
 ---
@@ -238,13 +288,13 @@
 
 此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg&q=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg&q=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg&q=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
 
 
 ---
@@ -252,7 +302,7 @@
 
 *2026-12-24 10:31｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg&q=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪促请砂人民积极提升科技能力，掌握专业技能，并拥有自主知识产权，确保科技发展所创造的经济价值，不再由他人掌控。
 
@@ -274,7 +324,7 @@
 
 *2026-12-24 09:17｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg&q=75"></div>
 
 （古晋24日讯）古晋南市市政局捐赠5台链锯予砂消拯局，以加强消拯人员处理市区树木倒塌事故及清除危险树枝的能力，进一步保障民众安全。
 
@@ -296,7 +346,7 @@
 
 *2026-12-24 09:04｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KPN-KENYATAAN.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KPN-KENYATAAN.jpg&q=75"></div>
 
 （吉隆坡24日讯）针对马来西亚边境管制与保护机构（AKPS）前总监拿督斯里莫哈末苏海里所发出的停职令，并不属于惩罚，也不代表已裁定他涉及任何罪行。全国总警长丹斯里莫哈末卡立解释，这项行动属于公务纪律管理程序中的行政措施。
 
@@ -318,7 +368,7 @@
 
 *2026-12-24 08:35｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/www.tvsarawak.my/wp-content/uploads/2026/08/AFP__20260819__C62R99D__v1__HighRes__UsPoliticsTrump-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.tvsarawak.my%2Fwp-content%2Fuploads%2F2026%2F08%2FAFP__20260819__C62R99D__v1__HighRes__UsPoliticsTrump-1.jpg&q=75"></div>
 
 （棕榈滩24日讯）美国总统特朗普签署获得两党支持的《2026年农业法案》，将各项农业计划延长5年，同时暂缓落实涉及数百万美国民众的粮食援助新规定。
 
@@ -337,31 +387,3 @@
 根据这项规定，美国各州政府必须承担部分补充营养援助计划的开销。
 
 此外，法案也允许全年销售乙醇含量达15%的E15汽油，让玉米生产商和生物燃料业者受惠。
-
-
----
-### 小型龙卷风突袭民都鲁 风速达每小时60公里
-
-*2026-12-24 08:27｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-RIBUT.jpg?w=800&ssl=1&quality=75"></div>
-
-（民都鲁24日讯）民都鲁昨午遭强风吹袭，相关视频在社交媒体广泛流传。大马气象局证实，这是由局部雷雨引发的小型龙卷风现象。
-
-砂气象局局长凯鲁纳吉发文告指出，这类现象会突然刮起强风，风速介于每小时50到60公里，足以对受影响地区造成破坏。
-
-早前，社交媒体流传的视频显示，民都鲁丹绒基杜弄一带周三中午遭类似龙卷风的强风吹袭，导致多辆轿车受损。
-
-凯鲁纳吉指出，这类小型龙卷风持续时间短，与大型龙卷风或热带气旋有所不同。
-
-他说，目前正值东北季候风高峰期，大气持续潮湿，容易突然形成雷雨。
-
-“类似雷雨和强风天气仍可能再次发生，尤其是沿海地区。”
-
-大马气象局持续监测气象雷达和卫星图像，一旦发现明显的雷雨云团，就会立即发出警报。
-
-凯鲁纳吉提醒民都鲁及邻近沿海地区的民众，一旦发现乌云密布，或开始刮起强风，应立即到坚固建筑物内避险。
-
-居民也受促固定好户外容易被风吹走的物品，并确保轻型屋顶结构稳固、安装牢靠。
-
-此外，小型船只业者和渔民也应时刻保持警惕，在出海前查看海上天气警报。

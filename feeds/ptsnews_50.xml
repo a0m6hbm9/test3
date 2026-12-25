@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.pts.org.tw/</id>
   <title>公視新聞網 PTS News</title>
-  <updated>2026-12-25T15:00:32+08:00</updated>
+  <updated>2026-12-25T14:46:26+08:00</updated>
   <author>
     <name>公視新聞網 PTS News</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841596</id>
     <title>川普承諾簽AI晶片出口管制法案 中國警告將採取反制措施</title>
-    <updated>2026-12-25T14:56:26+08:00</updated>
+    <updated>2026-12-25T06:56:26+00:00</updated>
     <author>
       <name>張淑芬</name>
     </author>
@@ -36,7 +36,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841595</id>
     <title>林姿妙涉信大水泥弊案 卸任首日遭羈押禁見</title>
-    <updated>2026-12-25T14:55:57+08:00</updated>
+    <updated>2026-12-25T06:55:57+00:00</updated>
     <author>
       <name>郭俊麟</name>
     </author>
@@ -56,7 +56,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841594</id>
     <title>蔣萬安就任要求改革不便民流程 鄭麗君邀請多出席行政院會</title>
-    <updated>2026-12-25T14:55:38+08:00</updated>
+    <updated>2026-12-25T06:55:38+00:00</updated>
     <author>
       <name>應磊奇</name>
     </author>
@@ -89,7 +89,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841593</id>
     <title>李四川就任新北市長 侯友宜贈未完成市政清單</title>
-    <updated>2026-12-25T14:55:02+08:00</updated>
+    <updated>2026-12-25T06:55:02+00:00</updated>
     <author>
       <name>張梓嘉</name>
     </author>
@@ -124,7 +124,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841592</id>
     <title>何欣純就職承諾市政不中斷 將延長約聘人員合約3個月</title>
-    <updated>2026-12-25T14:54:28+08:00</updated>
+    <updated>2026-12-25T06:54:28+00:00</updated>
     <author>
       <name>彭煥羣</name>
     </author>
@@ -155,7 +155,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841591</id>
     <title>入冬首波寒流報到「六日最冷」 局部地區下探6度</title>
-    <updated>2026-12-25T14:53:56+08:00</updated>
+    <updated>2026-12-25T06:53:56+00:00</updated>
     <author>
       <name>林敬倫</name>
     </author>
@@ -178,7 +178,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841590</id>
     <title>南迴公路安朔段設空品維護區 元旦起未檢驗車最高罰6萬</title>
-    <updated>2026-12-25T15:42:40+08:00</updated>
+    <updated>2026-12-25T07:42:40+00:00</updated>
     <author>
       <name>章明哲</name>
     </author>
@@ -202,8 +202,8 @@
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/841589</id>
-    <title>中駭客稱有422萬台灣病患個資 衛福部：已通知廠商資安掃描</title>
-    <updated>2026-12-25T15:26:30+08:00</updated>
+    <title>駭客稱有422萬台灣病患個資 衛福部：已通知廠商資安掃描</title>
+    <updated>2026-12-25T08:31:47.669172+00:00</updated>
     <author>
       <name>許家瑞</name>
     </author>
@@ -226,7 +226,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841588</id>
     <title>金融機構成駭客網攻目標 數發部強化連假資安整備</title>
-    <updated>2026-12-25T15:25:53+08:00</updated>
+    <updated>2026-12-25T07:25:53+00:00</updated>
     <author>
       <name>陳泓屹</name>
     </author>
@@ -253,7 +253,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841585</id>
     <title>台北男子在騎樓全身顫抖 警方盤查搜出K他命香煙</title>
-    <updated>2026-12-25T15:25:20+08:00</updated>
+    <updated>2026-12-25T07:25:20+00:00</updated>
     <author>
       <name>郭俊麟</name>
     </author>
@@ -271,7 +271,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841584</id>
     <title>教師產假、育兒假天數比照勞工 家長團體籲提配套避免無人代課</title>
-    <updated>2026-12-25T15:25:00+08:00</updated>
+    <updated>2026-12-25T07:25:00+00:00</updated>
     <author>
       <name>謝政霖</name>
     </author>
@@ -298,7 +298,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841583</id>
     <title>廚餘禁養豬元旦上路 環境部估仍有278公噸去化缺口</title>
-    <updated>2026-12-25T15:24:31+08:00</updated>
+    <updated>2026-12-25T07:24:31+00:00</updated>
     <author>
       <name>應磊奇</name>
     </author>
@@ -325,7 +325,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841581</id>
     <title>桃機旅運量破5000萬創新高 耶誕連假湧現出國人潮</title>
-    <updated>2026-12-25T15:23:59+08:00</updated>
+    <updated>2026-12-25T07:23:59+00:00</updated>
     <author>
       <name>詹淑雲</name>
     </author>
@@ -352,7 +352,7 @@
   <entry>
     <id>https://news.pts.org.tw/article/841577</id>
     <title>憂心助長偷拍 荷法院下令全面禁售Meta AI眼鏡</title>
-    <updated>2026-12-25T15:23:31+08:00</updated>
+    <updated>2026-12-25T07:23:31+00:00</updated>
     <author>
       <name>陳詩童</name>
     </author>
@@ -375,35 +375,6 @@
     <link href="https://news.pts.org.tw/article/841577"/>
     <summary>科技巨頭Meta主打的AI智慧眼鏡踢到鐵板。荷蘭阿姆斯特丹地方法院24日裁定，該款內建相機的眼鏡，缺乏足夠隱私保護機制，容易助長偷拍歪風，下令Meta立即在荷蘭全面禁售，並禁止使用荷蘭民眾的影像來訓練AI。如果無法在期限內改善，Meta將面臨最高超過3.5億台幣的罰款，Meta表示將提起上訴。</summary>
     <published>2026-12-25T12:34:37+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.pts.org.tw/article/841572</id>
-    <title>高雄涵洞施工事故 移工吸有害氣體2死1傷</title>
-    <updated>2026-12-25T15:00:32+08:00</updated>
-    <author>
-      <name>孟昭權</name>
-    </author>
-    <content type="html"><![CDATA[<p>高雄燕巢區成大街橋下道路工程，24日下午移工在涵洞作業時，發生一起工安意外，勞工局證實工地未落實通風換氣，也沒有專人監督等措施，導致移工吸入有害氣體，這場意外造成2名移工死亡、1人仍住院觀察。警方將釐清事故責任，勞檢處也依雇主違反《職安法》，裁處罰鍰並移送地檢署追究刑責。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306004%2Fconversions%2FXCpCScIPpkCTWaEJeyIor2lH7GqMiogxHTBdWYns-cover_lg.webp&q=75"/>
-</p>
-<p>回到燕巢區成大街工安意外現場，勞檢處已勒令停工，警方也拉起封鎖線實施警戒，24日下午移工在涵洞作業時，吸入有害氣體，2名外籍工人送醫搶救不治，檢警將進一步釐清事故發生原因與責任歸屬。
-</p>
-<p>目擊者表示，「看到人在那邊喊，2人先被抬起來，好像有些頭暈暈的這樣，差不多10幾分鐘，後來又抬一位身體無力，把他抬到旁邊做心肺復甦。」
-</p>
-<p>根據初步調查，施工人員疑似在作業過程中因氣體外洩吸入有毒氣體，共5名外籍施工人員送醫，其中2人經搶救後仍宣告不治，目前1人仍住院觀察，另外2人已出院。
-</p>
-<p>高雄燕巢分駐所副所長楊崇偉指出，「全案除報請橋頭地檢署檢察官相驗外，亦依規定通報勞工局勞動檢查處到場調查。」
-</p>
-<p>勞工局提醒，從事局限空間作業時，務必落實通風換氣、氣體濃度檢測及監視人員配置，避免憾事再次發生。
-</p>
-<p>中華民國勞動災害防止協會主任李福仁表示，「氧氣濃度要高於18%，一個是一氧化碳的濃度要小於35ppm，硫化氫濃度要低於10ppm，然後要測到可燃性氣體的濃度，這個可燃性氣體濃度就是所謂的爆炸下限，要低於30%以內。」
-</p>
-<p>勞檢處表示，已指派專人協助罹災勞工及家屬辦理續醫療與補償事宜。若雇主違反《職業安全衛生法》，最高可處新臺幣300萬元罰鍰，並移送地檢署追究刑責。工務局新工處也依工程契約及勞安規定，要求承包廠商全面加強施工安全管理。
-</p>]]></content>
-    <link href="https://news.pts.org.tw/article/841572"/>
-    <summary>高雄燕巢區成大街橋下道路工程，24日下午移工在涵洞作業時，發生一起工安意外，勞工局證實工地未落實通風換氣，也沒有專人監督等措施，導致移工吸入有害氣體，這場意外造成2名移工死亡、1人仍住院觀察。警方將釐清事故責任，勞檢處也依雇主違反《職安法》，裁處罰鍰並移送地檢署追究刑責。</summary>
-    <published>2026-12-25T15:00:32+08:00</published>
   </entry>
   <entry>
     <id>https://news.pts.org.tw/article/841569</id>
@@ -1397,5 +1368,22 @@
     <link href="https://news.pts.org.tw/article/841468"/>
     <summary>Sebuah kebakaran terjadi di asrama pekerja migran di Distrik Xinying, Kota Tainan, kemarin, mengakibatkan 3 meninggal, 6 luka-luka. Diketahui, bangunan milik pribadi ini memiliki 23 kamar, disewakan kepada 34 orang, mayoritas adalah PMA.</summary>
     <published>2026-12-24T17:05:50+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.pts.org.tw/article/841467</id>
+    <title>4 kapal ikan Taiwan raih penghargaan atas penyelamatan di perairan internasional</title>
+    <updated>2026-12-24T13:32:55.357321+00:00</updated>
+    <author>
+      <name>Maidin Hindrawan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Kapal penangkap ikan Taiwan beroperasi di tiga samudra dunia. Andaikata terjadi kecelakaan darurat di tengah laut, sistem penyelamatan pemerintah tidak selalu dapat memberikan bantuan dengan cepat, maka pertolongan dari kapal-kapal di sekitar lokasi menjadi sangat penting. Tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan menerima panggilan darurat dan turut melakukan penyelamatan terhadap kapal lain di perairan internasional. Ditjen Perikanan tanggal 23 Desember memberikan piagam penghargaan kepada kapal-kapal tersebut sebagai bentuk apresiasi.
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305900%2Fconversions%2Fcover-cover_lg.webp&q=75"/>
+</p>
+<p>Kapal penangkap ikan laut lepas berbendera Taiwan "Wen Hung Dar" dari Pingtung sedang beroperasi di perairan internasional di Samudra Hindia pada 23 September saat menemukan kapal ikan Indonesia "KM Real Anson" di depannya terbakar. Tanpa ragu, awak kapal segera meninggalkan hasil tangkapan dan beraksi untuk menyelamatkan 36 awak kapal Indonesia yang berdesakan di dalam sekoci. Dalam prosesnya, nilai kerugian akibat jaring ikan yang harus dipotong, bahan bakar yang digunakan, serta waktu kerja awak kapal diperkirakan mencapai ratusan ribu dolar Taiwan, namun pemilik kapal menegaskan bahwa nyawa manusia tidak ternilai harganya. Sepanjang tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan yang mengubah jalur pelayaran untuk membantu operasi penyelamatan setelah menerima laporan atau menemukan langsung kecelakaan kapal di perairan internasional. Sebagai bentuk apresiasi, Ditjen Perikanan pada 23 Desember memberikan piagam penghargaan kepada kapal-kapal yang berjasa dalam misi penyelamatan, juga menegaskan komitmen untuk menerapkan sistem penghargaan dan subsidi bagi kapal-kapal yang terlibat dalam operasi penyelamatan di laut.
+</p>]]></content>
+    <link href="https://news.pts.org.tw/article/841467"/>
+    <summary>Kapal penangkap ikan Taiwan beroperasi di tiga samudra dunia. Andaikata terjadi kecelakaan darurat di tengah laut, sistem penyelamatan pemerintah tidak selalu dapat memberikan bantuan dengan cepat, maka pertolongan dari kapal-kapal di sekitar lokasi menjadi sangat penting. Tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan menerima panggilan darurat dan turut melakukan penyelamatan terhadap kapal lain di perairan internasional. Ditjen Perikanan tanggal 23 Desember memberikan piagam penghargaan kepada kapal-kapal tersebut sebagai bentuk apresiasi.</summary>
+    <published>2026-12-24T17:05:28+08:00</published>
   </entry>
 </feed>

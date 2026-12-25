@@ -16,7 +16,7 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 ---
 ### Royal Family to attend traditional service at Sandringham
 
-*2026-12-25 01:59*
+*2026-12-25 07:49*
 
 The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
 
@@ -54,11 +54,19 @@ We spoke to health professionals up and down the country about why they really v
 
 
 ---
-### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
+### A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica
 
-*2026-12-25 01:25*
+*2026-12-25 02:05*
 
-How much attention did you pay to what happened in the world between January and March 2026?
+Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
+
+
+---
+### The Nairobi roundabout home to 50 churches
+
+*2026-12-25 00:09*
+
+The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
 
 
 ---
@@ -75,14 +83,6 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 *2026-12-25 00:22*
 
 Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.
-
-
----
-### A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica
-
-*2026-12-25 02:05*
-
-Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
 
 
 ---
@@ -174,6 +174,14 @@ BBC Sport predict who will be the big winners and losers this season in the Prem
 
 
 ---
+### BBC Sport's big cricket quiz of the year
+
+*2026-12-25 08:25*
+
+Test your knowledge with BBC Sport's big cricket quiz of 2026.
+
+
+---
 ### Briton Cameron outpoints Mayer in enthralling title rematch
 
 *2026-12-24 22:41*
@@ -190,11 +198,19 @@ Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe befor
 
 
 ---
-### Draper won't make injury comeback in Australia
+### What is it like to play sport on Christmas Day?
 
-*2026-12-24 18:41*
+*2026-12-25 08:13*
 
-Jack Draper decides against making a January comeback from injury at Australian Open.
+The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.
+
+
+---
+### Sutton's predictions v Everything Everything drummer Michael Spearman
+
+*2026-12-24 13:56*
+
+BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
 
 
 ---
@@ -203,19 +219,3 @@ Jack Draper decides against making a January comeback from injury at Australian 
 *2026-12-24 06:27*
 
 All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
-
-
----
-### Barry to remain with England as Ipswich move off
-
-*2026-12-24 12:59*
-
-Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
-
-
----
-### Arsenal back in for Vinicius Jr - Friday's gossip
-
-*2026-12-24 18:59*
-
-Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.

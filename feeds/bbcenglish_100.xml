@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T06:03:59+00:00</updated>
+  <updated>2026-12-25T08:25:35+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
     <title>Royal Family to attend traditional service at Sandringham</title>
-    <updated>2026-12-25T01:59:32+00:00</updated>
+    <updated>2026-12-25T07:49:35+00:00</updated>
     <content type="html"><![CDATA[<p>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
     <summary>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.</summary>
-    <published>2026-12-25T01:59:32+00:00</published>
+    <published>2026-12-25T07:49:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
@@ -81,14 +81,24 @@
     <published>2026-12-25T00:06:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
-    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
-    <updated>2026-12-25T01:25:04+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
+    <id>https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o</id>
+    <title>A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica</title>
+    <updated>2026-12-25T02:05:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
-    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
-    <published>2026-12-25T01:25:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o"/>
+    <summary>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.</summary>
+    <published>2026-12-25T02:05:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crq88298l0nlo</id>
+    <title>The Nairobi roundabout home to 50 churches</title>
+    <updated>2026-12-25T00:09:13+00:00</updated>
+    <content type="html"><![CDATA[<p>The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crq88298l0nlo"/>
+    <summary>The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.</summary>
+    <published>2026-12-25T00:09:13+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"/>
     <summary>Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.</summary>
     <published>2026-12-25T00:22:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o</id>
-    <title>A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica</title>
-    <updated>2026-12-25T02:05:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o"/>
-    <summary>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.</summary>
-    <published>2026-12-25T02:05:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cq077n740p29o</id>
@@ -231,6 +231,16 @@
     <published>2026-12-24T23:02:45+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo</id>
+    <title>BBC Sport's big cricket quiz of the year</title>
+    <updated>2026-12-25T08:25:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Test your knowledge with BBC Sport's big cricket quiz of 2026.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo"/>
+    <summary>Test your knowledge with BBC Sport's big cricket quiz of 2026.</summary>
+    <published>2026-12-25T08:25:35+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo</id>
     <title>Briton Cameron outpoints Mayer in enthralling title rematch</title>
     <updated>2026-12-24T22:41:12+00:00</updated>
@@ -251,14 +261,24 @@
     <published>2026-12-24T23:52:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do</id>
-    <title>Draper won't make injury comeback in Australia</title>
-    <updated>2026-12-24T18:41:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Jack Draper decides against making a January comeback from injury at Australian Open.
+    <id>https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo</id>
+    <title>What is it like to play sport on Christmas Day?</title>
+    <updated>2026-12-25T08:13:50+00:00</updated>
+    <content type="html"><![CDATA[<p>The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do"/>
-    <summary>Jack Draper decides against making a January comeback from injury at Australian Open.</summary>
-    <published>2026-12-24T18:41:07+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo"/>
+    <summary>The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.</summary>
+    <published>2026-12-25T08:13:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo</id>
+    <title>Sutton's predictions v Everything Everything drummer Michael Spearman</title>
+    <updated>2026-12-24T13:56:24+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo"/>
+    <summary>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.</summary>
+    <published>2026-12-24T13:56:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
@@ -269,25 +289,5 @@
     <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
     <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
     <published>2026-12-24T06:27:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>
-    <title>Barry to remain with England as Ipswich move off</title>
-    <updated>2026-12-24T12:59:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c674480gm220o"/>
-    <summary>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.</summary>
-    <published>2026-12-24T12:59:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o</id>
-    <title>Arsenal back in for Vinicius Jr - Friday's gossip</title>
-    <updated>2026-12-24T18:59:18+00:00</updated>
-    <content type="html"><![CDATA[<p>Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o"/>
-    <summary>Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.</summary>
-    <published>2026-12-24T18:59:18+00:00</published>
   </entry>
 </feed>

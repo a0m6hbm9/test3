@@ -152,9 +152,9 @@
 
 
 ---
-### 中駭客稱有422萬台灣病患個資 衛福部：已通知廠商資安掃描
+### 駭客稱有422萬台灣病患個資 衛福部：已通知廠商資安掃描
 
-*2026-12-25 12:34｜更新：2026-12-25 15:26｜許家瑞*
+*2026-12-25 12:34｜更新：2026-12-25 16:00｜許家瑞*
 
 美式賣場好市多會員個資傳出外洩。台灣好市多24日發布聲明，表示資安團隊偵測到有外部攻擊者，透過盜用會員帳號、異常存取系統，經過調查，共計870筆會員資料遭到未經授權存取，也提醒會員注意防詐。另外近期，中國的暗網長安不夜城，也有駭客宣稱掌握99個資料庫，總計高達422萬筆台灣病患資料，衛福部緊急調查當中。
 
@@ -289,30 +289,6 @@
 儘管這個裁定只限定在荷蘭，但法界與科技圈普遍認為，此案極具指標性，未來很可能引發歐盟其他國家跟進效法。但還是有部分使用者，特別是視障人士認為，AI眼鏡很實用，因為攝影鏡頭結合AI後，能夠描述周遭環境的事物，也可以協助讀取文字內容。
 
 面對荷蘭法院的裁決，Meta也發出聲明，表示不同意這項判決，強調產品的隱私保護，遠遠超過任何智慧型手機，也符合歐盟《通用資料保護規則》，將會對裁決結果提起上訴。
-
-
----
-### 高雄涵洞施工事故 移工吸有害氣體2死1傷
-
-*2026-12-25 15:00｜孟昭權*
-
-高雄燕巢區成大街橋下道路工程，24日下午移工在涵洞作業時，發生一起工安意外，勞工局證實工地未落實通風換氣，也沒有專人監督等措施，導致移工吸入有害氣體，這場意外造成2名移工死亡、1人仍住院觀察。警方將釐清事故責任，勞檢處也依雇主違反《職安法》，裁處罰鍰並移送地檢署追究刑責。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306004%2Fconversions%2FXCpCScIPpkCTWaEJeyIor2lH7GqMiogxHTBdWYns-cover_lg.webp&q=75"></div>
-
-回到燕巢區成大街工安意外現場，勞檢處已勒令停工，警方也拉起封鎖線實施警戒，24日下午移工在涵洞作業時，吸入有害氣體，2名外籍工人送醫搶救不治，檢警將進一步釐清事故發生原因與責任歸屬。
-
-目擊者表示，「看到人在那邊喊，2人先被抬起來，好像有些頭暈暈的這樣，差不多10幾分鐘，後來又抬一位身體無力，把他抬到旁邊做心肺復甦。」
-
-根據初步調查，施工人員疑似在作業過程中因氣體外洩吸入有毒氣體，共5名外籍施工人員送醫，其中2人經搶救後仍宣告不治，目前1人仍住院觀察，另外2人已出院。
-
-高雄燕巢分駐所副所長楊崇偉指出，「全案除報請橋頭地檢署檢察官相驗外，亦依規定通報勞工局勞動檢查處到場調查。」
-
-勞工局提醒，從事局限空間作業時，務必落實通風換氣、氣體濃度檢測及監視人員配置，避免憾事再次發生。
-
-中華民國勞動災害防止協會主任李福仁表示，「氧氣濃度要高於18%，一個是一氧化碳的濃度要小於35ppm，硫化氫濃度要低於10ppm，然後要測到可燃性氣體的濃度，這個可燃性氣體濃度就是所謂的爆炸下限，要低於30%以內。」
-
-勞檢處表示，已指派專人協助罹災勞工及家屬辦理續醫療與補償事宜。若雇主違反《職業安全衛生法》，最高可處新臺幣300萬元罰鍰，並移送地檢署追究刑責。工務局新工處也依工程契約及勞安規定，要求承包廠商全面加強施工安全管理。
 
 
 ---
@@ -1111,3 +1087,15 @@ Dalam enam bulan terakhir, termasuk insiden di Xinying ini, telah terjadi lima k
 ==Wang Ying-da // Direktur Serve the People Association Kota Taoyuan== (Peraturan saat ini) mengatur bahwa setiap orang rata-rata dialokasikan Sedikit lebih dari satu ping (untuk tempat tinggal), yang artinya Satu ruangan (termasuk kamar mandi) bisa digunakan puluhan orang Akibatnya, mereka harus antre ketika mau mandi atau buang air Peraturan pemerintah belum memisahkan area kerja dan tinggal Sehingga risiko terjadinya kebakaran semakin tinggi Selain itu, apakah kamarnya harus memiliki ventilasi yang baik Atau jendela juga belum diatur
 
 Organisasi masyarakat menilai regulasi saat ini belum mampu menjamin standar keselamatan hunian pekerja migran, baik dari majikan, agen, maupun sewa pribadi. Celah ini rawan dimanfaatkan sebagian majikan untuk menekan biaya, sementara jumlah pengawas ketenagakerjaan terbatas. Ormas pun mendesak pemerintah memperketat aturan guna melindungi hak dasar pekerja migran.
+
+
+---
+### 4 kapal ikan Taiwan raih penghargaan atas penyelamatan di perairan internasional
+
+*2026-12-24 17:05｜Maidin Hindrawan*
+
+Kapal penangkap ikan Taiwan beroperasi di tiga samudra dunia. Andaikata terjadi kecelakaan darurat di tengah laut, sistem penyelamatan pemerintah tidak selalu dapat memberikan bantuan dengan cepat, maka pertolongan dari kapal-kapal di sekitar lokasi menjadi sangat penting. Tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan menerima panggilan darurat dan turut melakukan penyelamatan terhadap kapal lain di perairan internasional. Ditjen Perikanan tanggal 23 Desember memberikan piagam penghargaan kepada kapal-kapal tersebut sebagai bentuk apresiasi.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305900%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Kapal penangkap ikan laut lepas berbendera Taiwan "Wen Hung Dar" dari Pingtung sedang beroperasi di perairan internasional di Samudra Hindia pada 23 September saat menemukan kapal ikan Indonesia "KM Real Anson" di depannya terbakar. Tanpa ragu, awak kapal segera meninggalkan hasil tangkapan dan beraksi untuk menyelamatkan 36 awak kapal Indonesia yang berdesakan di dalam sekoci. Dalam prosesnya, nilai kerugian akibat jaring ikan yang harus dipotong, bahan bakar yang digunakan, serta waktu kerja awak kapal diperkirakan mencapai ratusan ribu dolar Taiwan, namun pemilik kapal menegaskan bahwa nyawa manusia tidak ternilai harganya. Sepanjang tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan yang mengubah jalur pelayaran untuk membantu operasi penyelamatan setelah menerima laporan atau menemukan langsung kecelakaan kapal di perairan internasional. Sebagai bentuk apresiasi, Ditjen Perikanan pada 23 Desember memberikan piagam penghargaan kepada kapal-kapal yang berjasa dalam misi penyelamatan, juga menegaskan komitmen untuk menerapkan sistem penghargaan dan subsidi bagi kapal-kapal yang terlibat dalam operasi penyelamatan di laut.

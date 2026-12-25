@@ -1,3 +1,41 @@
+### CE pledges stronger childcare and youth support
+
+*2026-12-25 16:25*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"></div>
+
+John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
+
+To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network. In a Facebook post, Lee mentioned that he had earlier invited families from a childcare centre, alongside Strive and Rise Alumni Club mentees and mentors, to celebrate the holiday at Government House. As they made decorations together, parents told Lee that the government-funded daycare centre helps to look after their children during work hours, giving them peace of mind. Lee said that as Chief Executive, a father and grandfather, he understands the challenges of balancing work and parenting. He pledged stronger childcare and youth support, citing Policy Address plans to expand childcare places, regularise after-school care, and to launch a global youth talent exchange base. Lee encouraged people to take a break from their busy schedules to enjoy the holiday with family. “It’s Christmas – everyone wants to have a warm and happy holiday, and it’s wonderful seeing the children,” he said. “Children are our future, and I’m glad to see they are all so energetic.”
+
+
+---
+### China urges US to cease threats of force against Cuba
+
+*2026-12-25 16:15｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"></div>
+
+Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
+
+Beijing said on Friday that Washington should cease all threats of force against Cuba, after US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations was necessary. "The US side should heed the calls of the international community and immediately cease its threats of force against Cuba, as well as all forms of blockades and sanctions," Ministry of Foreign Affairs spokesman Guo Jiakun said in a regular briefing. "China will continue to firmly support Cuba in safeguarding its national sovereignty and opposing external interference." Trump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering. Washington has launched devastating new sanctions and an oil blockade against Cuba since January, crippling its economy and leading to widespread blackouts and shortages of necessities. A new wave of US sanctions on Cuba in November included for the first time Chinese companies accused of supplying the island's military with electronics and other security equipment. China at the time called the sanctions illegal and accused Washington of seeking to "sabotage" its relations with Havana. (AFP)
+
+
+---
+### CityU move 'not bad sign for continuing education'
+
+*2026-12-25 15:41*
+
+City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing e...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"></div>
+
+City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
+
+City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing education is not a sign that the channels for continuing education are drying up, lawmaker Lau Chi-pang said on Friday. He was speaking a day after the university said the school, also known as Scope, would cease operations on January 1, 2027. As part of efforts to ensure a smoother transition, the university will coordinate courses so that Scope students can finish their studies and move to ensure that all graduates’ academic records are kept centrally by CityU. The university’s self-financing continuing education arm has run local classes and joint, or articulation, programmes with overseas institutions. Speaking to RTHK, Lau said the closure reflects ongoing shifts in Hong Kong’s higher education landscape. That, he pointed out, has seen rising rankings and stronger reputations among local universities drawing more students to stay in Hong Kong or come here from the mainland. "As the reputation of Hong Kong's eight UGC-funded universities keeps rising, many people feel they might as well stay in Hong Kong rather than go abroad to study," Lau said. "Or for mainland students, instead of going abroad to study, many are now coming to Hong Kong." "So those 2+2 or 3+1 articulation schemes are less attractive, and students might as well stay at CityU for four years," Lau said, referring to structured higher education pathways that allow students to split a four-year bachelor's degree between two institutions. Despite the shift, he stressed, continuing and sub-degree education is not disappearing, with universities simply taking different approaches. "So very clearly, among the eight universities, CityU, Chinese University, at least in my impression, University of Science and Technology and Education University are all relatively focused on their own core programmes," Lau said. "The other four still have sub-degree arms, including the University of Hong Kong, Polytechnic University, Baptist University and Lingnan ... and even trying to do them better. "So it's not that continuing [or] sub-degree education is dying out, rather, everyone is taking different paths."
+
+
+---
 ### Three men arrested in anti-drink driving operation
 
 *2026-12-25 15:23*
@@ -1189,39 +1227,3 @@ A woman died and four others were injured after two vehicles collided near Pak K
 The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
 
 Asian shares weakened on Tuesday as worries about the AI trade returned after the US House of Representatives approved broad chip export-control legislation, while thin trading ahead of the holiday kept moves small. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 18 points, or 0.08 percent, at 22,196 before climbing up to be 113 points higher at one stage in early trading. The tech index fell 16 points, or 0.45 percent, to 3,626 while the China enterprises index was 18 points, or 0.25 percent, lower at 7,584. Up north, the Shanghai Composite Index opened down three points, or 0.11 percent, at 3,620. The Shenzhen Component Index was 22 points, or 0.21 percent, lower at 10,810 while the ChiNext Index fell five points, or 0.22 percent, to 2,360. In Tokyo, the Nikkei started 41 points, or percent, lower at 61,397 before finding its way up to be 121 points higher at one stage before noon. In Seoul, the Kospi opened 28 points, or 0.54 percent, down at 5,261, stayed in loss territory and was 79 points lower at one stage before lunch with losses for index-heavyweight chipmakers such as 2.86 percent for Samsung Electronics and 3.29 percent for SK Hynix. The opening losses came as sentiment towards the AI trade turned jittery again, ignoring a hyperscaler-led rally overnight, after the US House of Representatives approved broad export-control legislation to crack down on Chinese access to sensitive American technology. The legislation would also force allies such as the Netherlands and Japan to adopt tougher export controls or face unilateral US restrictions on their equipment. "The chip restrictions are likely weighing on sentiment. I think the even bigger issue right now is the risk of even tighter, growth-sapping AI regulation coming down the pipeline from what will soon be a Democrat-dominated Congress," said Kyle Rodda, senior financial market analyst at Capital.com. Futures also pointed to some weakness on Wall Street. Nasdaq futures declined 0.1 percent while the S&P 500 futures were also a shade weaker. The safe-haven dollar struggled to extend a rally after the US currency logged an eighth week of gains, its longest winning streak since July 2023, while some investors appeared to be taking profits. The US dollar index, which measures the greenback's performance against a basket of six currencies, last traded 106.15 to pull back from a 21-month high. The core personal consumption expenditures index for November, due on Wednesday, is this week's main US economic focus as traders look for signs of easing inflation. The yield on benchmark 10-year US Treasury notes rose to 5.0196 percent. The two-year note, which rises with traders' expectations of higher Federal Reserve funds rates, rose to 4.8582 percent. (Agencies)
-
-
----
-### Neymar renews Santos contract through 2027
-
-*2026-12-22 10:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882427_1_20261222095536.jpg&q=75"></div>
-
-Neymar has committed to another season with Santos despite injuries that have repeatedly disrupted his comeback. File photo: Reuters
-
-Brazilian star Neymar has extended his contract with Santos until the end of 2027, the club announced on Monday. The 34-year-old striker rejoined his boyhood club Santos last year and experienced a strong though injury-plagued 2026 campaign. Neymar had been linked with a rumoured move to North America's Major League Soccer, but will remain with Santos as they return to the Copa Libertadores for the first time since 2021. "The Santos number 10 will continue to delight football fans around the world with his magic on the pitch. The new contract runs until December 31, 2027," said the club. Neymar is Brazil's all-time leading scorer, with 80 goals, and the 222 million euros Paris Saint-Germain paid to sign him from Barcelona in 2017 remains the highest transfer fee in history. Brazilian giants Santos have won the Copa Libertadores – South America's top club competition – three times. Two victories came in the early 1960s, led by the legendary Pele, while a young Neymar led them to a third continental crown in 2011 before departing for Europe two years later. "The dream of a fourth title! Let's go," posted Santos on social media, accompanied by a photo of Neymar sitting next to the Libertadores trophy. Neymar recorded 10 goals and four assists for Santos during the 2026 league season, but was hit with injuries. Santos finished seventh in the domestic league standings, earning a spot in the preliminary stages of the Copa Libertadores. Their continental campaign opens against Chile's Everton in February. Neymar retired from international football following Brazil's disappointing World Cup this summer, which ended with a last-16 loss to Norway. (AFP)
-
-
----
-### Driver killed, minibus 'almost crushed' in Mid-Levels
-
-*2026-12-22 09:22*
-
-A vehicle reportedly crashed through the wall of a Mid-Levels housing estate and narrowly missed falling on a passing minibus before bursting into flames on Tuesday morning, killing its driver. The minibus was carrying 10 passengers as it was driving along Robinson Road at around 7.45 am when the driver saw the private vehicle "falling out of the sky" at the intersection with Old Peak Road. Dashcam footage from the minibus showed the private vehicle landed on the road, upside-down, around one second before the larger vehicle bumped into it despite braking hard. "If I had been about half a second faster, that car would have landed right on my seat," the driver said. "All of a sudden there was a loud bang, and the car was already overturned before it hit the ground. "When I reported the incident to the police, the private car hadn't caught fire or started smoking. But then after a minute or so, a faint wisp of smoke started coming out and it got thicker and thicker." The driver said he called the police and tried to douse the flames using a fire extinguisher, to no avail. The driver, a 62-year-old man, was trapped inside, and was confirmed dead after police and rescue personnel rushed to the scene and put out the fire. Part of the road was temporarily closed to traffic after the accident.
-
-
----
-### SpaceX targets first double catch after rocket launch
-
-*2026-12-22 09:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_1_20261222085935.jpg&q=75"></div>
-
-The booster rocket returns to the tower in Texas after the 16th flight of the SpaceX Starship spacecraft. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882416_2_20261222085935.jpg&q=75"></div>
-
-Starship 43 and Super Heavy v3 Booster 23 lift off from launch pad 2 at Starbase in Texas. Photo: Reuters
-
-SpaceX launched its behemoth Starship rocket on Monday and successfully caught the booster stage back at its Texas launch site, a feat it aims to repeat with the upper stage in just under a day. A livestream by Elon Musk's company showed the rocket, the world's biggest at 124 metres tall, roaring into a nearly cloudless sky from Starbase, along the South Texas coast, shortly after 5am on Tuesday morning Hong Kong time. Just minutes later, the Super Heavy booster separated from the upper stage and flew back to the launch pad, slowly coming to rest onto the tower's extended arms. The upper stage continued into space where it is set to orbit Earth several times and release 24 Starlink satellites before attempting its own return on Tuesday afternoon. SpaceX successfully caught the rocket upper stage for the first time during last month's Flight 15, but the booster catch was aborted because of a fuel issue. It splashed down in the Gulf of Mexico instead. Successfully returning both stages would represent a momentous step towards fully reusable orbital rockets, which is expected to significantly lower costs of each launch. SpaceX has been seeking to rapidly improve Starship since its maiden launch in 2023. The rocket, which is set to replace the company's groundbreaking Falcon 9 and Falcon Heavy, is vital to SpaceX's strategy to develop its money-making Starlink satellite constellation and plans to launch orbital data centres. A version of Starship is also set to be used by NASA for its much-delayed Artemis moon missions, while Musk ultimately intends for the rocket to be used to one day colonise Mars. There is still work to be done for the project, which is significantly delayed. SpaceX's next launch, Flight 17, will be the first from Florida as the company looks to scale its operations and increase launch frequency. (AFP)

@@ -1,150 +1,8 @@
-### 冬季风暴袭美 平安夜交通大乱
-
-*2026-12-25 06:35｜更新：2026-12-25 07:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595549.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约24日电） 美国今天在耶诞假期旅运繁忙期间遭遇大型冬季风暴侵袭，强风豪雨及降雪造成纽约等地平安夜航班大乱。
-
-美国中西部部分机场及道路连续第2天因天候出现延误及事故。明尼苏达州巡警通报当地在本周交通尖峰的41小时期间发生「1起致命车祸、290辆车冲出道路」，以及20辆联结车事故。
-
-美国联邦航空总署（FAA）官员表示，明尼阿波利斯-圣保罗国际机场（Minneapolis-St. Paul International Airport）今天上午因一架客机在降雪天候下滑出跑道而出现航班延误，达美航空（Delta Air Lines）乘客必须下机并搭乘巴士前往航厦。这起事件未传出人员受伤。
-
-根据航班追踪网站FlightAware资料，截至美东时间晚间10时30分，全美整天有超过7400个航班延误，749个航班取消。
-
-美国国家气象局（National Weather Service）更新预报指出，强烈风暴系统将持续影响五大湖（Great Lakes）和美国东部地区，一直到耶诞节期间部分地区将出现大雪、强阵风、豪雨、淹水及强烈雷暴。
-
-恶劣天气预报促使纽泽西州州长薛瑞尔（Mikie Sherrill）在昨夜预先宣布紧急状态。薛瑞尔在社群平台X表示：「纽泽西州各地全天将持续降下豪雨，有发生暴洪、河川泛滥及沿海淹水的风险。」她已呼吁旅客等到明天再出发。
-
-纽约市、长岛（Long Island）及纽泽西州均发布洪水警报。
-
-尽管稍早出现航班延误，甘乃迪国际机场（JFK）与拉瓜迪亚机场（LaGuardia Airport）上午暂停航班起降数小时，联邦航空总署表示，纽约地区各机场平安夜并无重大延误。
-
-美国运输部长达菲（Sean Duffy）表示，美国航空业今年应是经历20年来最繁忙的耶诞季，光是昨天就安排近5万个航班创新高。他说，本月21日至27日预计安排超过30万5000个航班。
-
-受风暴影响，美国航空业者陆续免收改票手续费，气象预报员预期风暴在平安夜持续发威，耶诞节天气则较为稳定。
-
-根据电力资讯平台Electric Choice资料，目前有超过19万5000户停电，缅因州和康乃狄克州受影响最严重。
-
-
----
-### 美国施压之际　古巴称千里达及托巴哥断交
-
-*2026-12-25 06:35｜更新：2026-12-25 07:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595535.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社古巴25日电） 古巴外交部今天表示，千里达及托巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，千里达及托巴哥成为最新一个与这个共产岛国断交的国家。
-
-古巴外交部在声明中表示：「古巴断然反对千里达及托巴哥共和国政府这项恶劣且毫无正当理由的断交决定，此举反映出…对美国政策的完全屈从。」
-
-
----
-### 川普：不会否决美国晶片出口管制法案
-
-*2026-12-25 06:20｜更新：2026-12-25 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595506.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿24日电） 美国总统川普今天表示，他不会否决国会通过的一项法案。这项法案将对半导体晶片实施严格的新出口管制，尽管川普对法案可能引发北京报复行动有所顾虑。
-
-川普接受美国NBC新闻网（NBC News）访问时表示：「我认为这项法案可能造成很多问题，但我会签署。我不会行使否决权。」
-
-美国国会本周通过这项全面性法案，收紧对半导体晶片的出口管制。半导体晶片是AI技术发展不可或缺的关键。
-
-这项法案在联邦众议院和参议院均获得跨党派广泛支持。川普先前曾暗示可能动用否决权，但若他真的否决法案，国会很可能不会让否决持续太久。
-
-中国强烈反对新的出口限制措施。中国外交部发言人今天表示，新法案「严重损害」中美关系。
-
-中国外交部发言人郭嘉昆表示：「中方再次敦促美方停止将经贸和科技问题政治化，不得推动法案落地实施，否则将坚决反制。」
-
-
----
-### 塞尔维亚炸药厂大爆炸　川普称将厘清原因
-
-*2026-12-25 03:20｜更新：2026-12-25 03:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社佛罗里达州棕榈滩24日电） 美国总统川普今天说，塞尔维亚炸药工厂爆炸事件原因将在「未来24小时内」厘清。「纽约时报」先前报导，美国情报单位将此事归咎于俄罗斯军事情报局（GRU）。
-
-塞尔维亚首都贝尔格勒（Belgrade）附近小镇巴瑞克（Baric）一座炸药工厂12日发生连环爆，最新统计显示死亡人数增至20人，估计约1800人受伤。
-
-俄罗斯否认涉案，不过纽时报导，俄罗斯军事情报局（GRU）使用的武装无人机与这起事件有关。
-
-川普在平安夜向媒体谈到这起大爆炸时表示：「这起爆炸有没有可能是意外？没人知道。据我了解，他们也不知道。」
-
-他还说：「我们会厘清。我们大概在未来24小时内会知道来龙去脉。」
-
-塞尔维亚不是北大西洋公约组织（NATO）成员，也不是欧洲联盟（EU）成员，但曾向乌克兰出售武器。乌克兰与俄罗斯战争至今已近5年。
-
-
----
-### 全球冲突阴影下迎耶诞　教宗良十四世祈愿和平传遍世界
-
-*2026-12-25 02:50｜更新：2026-12-25 03:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595372.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社梵蒂冈24日电） 天主教教宗良十四世（Pope Leo XIV）今天祈求「耶诞和平」传遍全球。与此同时，被尊为耶稣诞生地的伯利恒（Bethlehem）民众也欢庆佳节，期盼在多年战火后迎来更美好的未来。
-
-法新社报导，耶诞节让乌克兰战火暂歇，莫斯科与基辅正处于3个假期短暂停火时段中的首个。
-
-全球14亿天主教徒的领袖良十四世在圣伯多禄大教堂（St Peter’s Basilica）主持平安夜弥撒时表示，「愿耶诞和平今天开始茁壮，传遍世界各地。」
-
-在约旦河西岸伯利恒，耶路撒冷拉丁礼宗主教（Latin Patriarch of Jerusalem）皮札巴拉（Pierbattista Pizzaballa）也主持弥撒。他数天前曾探访饱受战火蹂躏的加萨（Gaza）巴勒斯坦基督徒，并称当地民众缺乏食物与医疗资源，但仍努力维持尊严。
-
-他向伯利恒的信众表示，「任何武器都无法浇熄他们对生命的渴望。」
-
-以色列总理艾森科特（Gadi Eisenkot）的新政府上任2周后迎来耶诞节。他曾承诺阻止屯垦者在约旦河西岸的暴力行为。
-
-伯利恒市长哈纳尼亚（Hanna Hanania）表示，不应期待艾森科特政府带来重大改变，「或许只会有一些让我们好过一点的小规模措施」。
-
-以色列总统赫佐格（Isaac Herzog）参观耶路撒冷的耶诞布置时，称基督徒是以色列社会「不可或缺的一部分」，并承诺保护这个少数社群。
-
-黎巴嫩当局则在首都贝鲁特（Beirut）的烈士广场（Martyrs’ Square）点亮一棵新耶诞树。先前，当地的另一棵耶诞树在首都声援真主党（Hezbollah）的示威中遭到焚毁。示威活动筹备委员会否认真主党支持者涉案；真主党则宣布，耶诞节期间暂停示威。
-
-在乌克兰方面，停火安排分为3个时段，分别为12月24日至26日、12月31日至明年1月2日，以及明年1月6日至8日。
-
-传统上，多数东正教徒在1月7日庆祝耶诞节，但俄罗斯于2022年全面入侵乌国后，为切断与俄罗斯的文化连结，已改在12月25日庆祝。
-
-据报导，美国斡旋的罕见停火似乎仍在维持。札波罗热（Zaporizhzhia）市中心的一棵耶诞树上方架设了反无人机网，以防范攻击。
-
-乌克兰总统泽伦斯基呼吁，3个停火时段之间也应持续停火，不应中断，但克里姆林宫回应，双方并未讨论延长停火。泽伦斯基随后强硬宣告，「就连俄罗斯也无法夺走我们的耶诞节。」
-
-此外，国际太空站（International Space Station）的太空人也举行了耶诞庆祝活动，并在平安夜进行太空漫步，更换故障的冷却帮浦。
-
-加拿大籍太空人库特里克（Joshua Kutryk）表示，「我们向地球上的全人类送上祝福，祝大家耶诞节非常、非常快乐。」
-
-
----
-### 川普接受NBC访问　称数周内决定是否对古巴采取军事行动
-
-*2026-12-24 21:50｜更新：2026-12-24 22:10｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿24日电） 美国总统川普今天表示，他将在「未来几周内」决定是否对古巴采取军事行动。这番说法显示，川普预期不会在年底前对古巴发动军事干预。
-
-川普（Donald Trump）在平安夜接受美国国家广播公司新闻网（NBC News）电话访问时说：「我们还不知道，但未来几周内就会有定论。」
-
-他表示，「没人知道」美国若对古巴采取军事行动，是否会促使古巴共产政权发生更迭。川普政府近一年来持续施压古巴，试图达成这个目标。
-
-川普又说：「我们不知道他们是否正在制造武器或其他东西，但我们会查清楚。」
-
-这番谈话显示，川普预期不会在年底前对古巴发动军事干预。先前有媒体报导，川普政府可能正考虑在年底前采取行动。
-
-对此，古巴总统狄亚士－卡奈（Miguel Diaz-Canel）警告，如果有任何军队攻击古巴，侵略者将面临「人间炼狱」。
-
-美军本周宣布在古巴东南沿海的关达那摩湾（Guantanamo Bay）美国海军基地附近举行演习，但未透露演习规模与持续时间，使紧张情势进一步升高。
-
-
----
 ### 墨西哥南部山区巴士车祸　至少11死8伤
 
 *2026-12-24 13:50｜更新：2026-12-24 14:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593869.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593869.jpg%3Fver%3D68413160&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社墨西哥市23日电） 地方当局表示，墨西哥南部契亚帕斯州（Chiapas）山区今天发生巴士车祸，造成至少11人死亡、8人受伤。
 
@@ -162,7 +20,7 @@
 
 *2026-12-24 13:35｜更新：2026-12-24 14:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593883.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593883.jpg%3Fver%3D4ab95a4b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰与俄罗斯为期两天的耶诞停火已正式生效。乌克兰总统泽伦斯基（Volodymyr Zelenskyy）表示，截至今天下午， 双方停火在多数前线地区大致维持，但仍记录到部分违规情事。 泽伦斯基在社群平台X发文表示：「截至目前，今天开始以来尚未记录到俄方发动飞弹攻击、使用航空炸弹或大规模无人机攻击。前线多数地区维持平静。然而，令人遗憾的是，仍记录到俄方违规行为。」
 
@@ -172,7 +30,7 @@
 
 *2026-12-24 13:20｜更新：2026-12-24 13:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593723.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593723.jpg%3Fver%3D3ebb2d7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京24日电） 针对前日本自卫队军官村田晃大持刀闯入中国驻日本大使馆一案，日本东京地方法院今天判处其1年6个月拘禁刑，缓刑4年并附带保护观察。
 
@@ -192,7 +50,7 @@
 
 *2026-12-24 13:05｜更新：2026-12-24 13:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593709.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593709.jpg%3Fver%3D674c8a50&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰政府机构表示，在与俄罗斯的交换行动中接收251具推定为军人的遗体，并归还22具给俄方。这是交战双方少数维持合作的领域，俄乌已展开为期2天耶诞停火。
 
@@ -212,7 +70,7 @@
 
 *2026-12-24 12:05｜更新：2026-12-24 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593386.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593386.jpg%3Fver%3D1b08f152&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京24日电） 美国国会参众两院近日通过晶片出口管制法案并送交总统川普签署，中国外交部发言人郭嘉昆今天在例行记者会表示，相关法案严重损害中美两国关系。 郭嘉昆指称，「中方已经多次阐明在美国输华芯片问题上的立场，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系」。
 
@@ -226,7 +84,7 @@
 
 *2026-12-24 11:35｜更新：2026-12-24 12:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593200.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593200.jpg%3Fver%3D8931cc9e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德24日电） 地方当局发言人表示，巴基斯坦西北部开柏普赫图瓦省一场葬礼今天发生自杀炸弹攻击，死亡人数增至27人，另外有37人受伤。
 
@@ -816,7 +674,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 瑞士已向德国军工企业莱茵金属采购八套“天空游侠35”防空系统火力单元，每套都配备高射炮和指挥所，合同总额达数亿瑞郎。这项采购旨在加强瑞士对民用和军事关键基础设施的防空保护。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg%3Fver%3Dd3d7235a&q=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
 
 瑞士将采购八套“天空游侠35”防空系统火力单元。 Keystone-SDA
 
@@ -842,7 +700,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 2025年 瑞士 共发生四千余起涉酒交通事故，事故总数虽有所下降，死亡人数也几乎减半，但造成人员伤亡的事故反而增加，其中自行车、电动自行车及电动滑板车等骑行者造成的严重事故占比接近一半。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d3844d0ca83780f7112b8d86a02ec6cf7f0d7f12-92576252.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日内瓦在与酒精相关的道路交通事故排行榜中位居榜首</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd3844d0ca83780f7112b8d86a02ec6cf7f0d7f12-92576252.jpg%3Fver%3D9f3ff02d&q=75"></div><p align="center"><em>日内瓦在与酒精相关的道路交通事故排行榜中位居榜首</em></p>
 
 2025年，瑞士道路上共发生4151起涉及酒后驾驶的交通事故。 Keystone-SDA
 
@@ -850,7 +708,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 2025年，瑞士道路上共发生4151起涉及酒后驾驶的交通事故，比上一年减少了2.3%。其中仅造成财产损失的事故减少了5.4%，但造成人员伤亡的事故增加了3.6%。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2024/08/foto-aus-einem-familienalbum-1960er-jahre-600x450-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>饮酒常常代表着宾主尽欢。上世纪60年代一个家庭的照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F08%2Ffoto-aus-einem-familienalbum-1960er-jahre-600x450-1.jpg%3Fver%3Dc3dba50e&q=75"></div><p align="center"><em>饮酒常常代表着宾主尽欢。上世纪60年代一个家庭的照片。</em></p>
 
 此内容发布于 2024年09月19日 酒这种饮料既能令人愉悦，也会让人上瘾，还曾被当作卫生饮品来替代水，甚至被视作清除肠道蠕虫的良药，自古以来，酒就与人类相伴。让我们从文化史角度来对这种日常有毒物质做一次浅显的了解。
 
@@ -965,3 +823,325 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 现有屋主以及透过继承取得房产的人士则将得以豁免。
 
 这项法案也限制与镇压行动或俄国侵乌有关的俄国与白俄个人及公司，在立陶宛进行文化与教育活动。
+
+
+---
+### 远离基辅　乌克兰家庭寻得安全感
+
+*2026-12-23 07:20｜更新：2026-12-23 07:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587338.jpg%3Fver%3Df6ad735d&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅23日电） 俄罗斯加强以无人机和飞弹攻击乌克兰首都基辅，潘琴科－韦普希纳（Svitlana Panchenko-Vepshyna）一家收拾行李，离开基辅郊区的住家，搬到数百公里外、靠近罗马尼亚边界且相对安全的西部城市车尼夫契（Chernivtsi），准备在当地过耶诞假期。
+
+俄乌双方同意在耶诞节、新年和明年1月的东正教耶诞节短暂停火，但她说，这不足以说服她返家，她对莫斯科当局的任何承诺都没什么信心。
+
+她在新家接受法新社访问时说：「我不会让家人冒险。」
+
+她说：「我们都看得到，和魔多（Mordor）达成的协议值多少。」她把莫斯科比作「魔戒」（The Lord of the Rings）中的邪恶国度，这是乌克兰人常用的说法。
+
+国际移民组织（IOM）秘书长波普（Amy Pope）12月中旬告诉法新社，俄罗斯对基辅的轰炸日益猛烈，已引发新一波居民逃离首都潮。
+
+基辅市当局提供给法新社的数据显示，今年已有248人在基辅遇袭身亡；俄罗斯2022年入侵以来，基辅累计593人丧生。
+
+
+---
+### 纽西兰市长威胁记者　承诺活动上不再饮酒
+
+*2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587366.jpg%3Fver%3D225ca4ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社威灵顿23日电） 纽西兰最大城市奥克兰性情多变的市长，先前扬言杀害一名询问他与中国关系的记者，如今承诺不再于公开活动上饮酒，并将接受愤怒管理谘商。
+
+奥克兰市长布朗（Wayne Brown）上周在一场耶诞活动上，对记者弗菲尔（Anna Fifield）飙出一连串脏话，引发谴责。
+
+弗菲尔随后表示，愿意和他聊聊他在中国的那段时间，布朗回说「来我办公室」，并称会在那里「杀了」她。他事后为这番言论道歉。
+
+奥克兰市议会今天召开紧急会议讨论这起风波，布朗在会前再度为失控言行道歉。
+
+80岁的布朗在给市议员的讯息中写道：「我体认到我的行为会影响他人，我必须做出改变。」
+
+他说不会辞职，但誓言努力自我改进，并将请假到明年2月。
+
+
+---
+### 孟加拉前部长遭判死刑　仍订机票返国
+
+*2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587380.jpg%3Fver%3Dbfd4aeba&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社新德里23日电） 孟加拉前总理哈希纳下台后，遭缺席判处死刑的前内政部长已订好27日从印度返国的机票，引发孟加拉恐再陷政治动荡的忧虑。
+
+法新社看到并查证的机票显示，前内政部长阿萨杜泽曼汗（Asaduzzaman Khan Kamal）和前国会议员伊斯兰（Md Saiful Islam）已订购印度廉价航空公司靛蓝航空（IndiGo）的机票，将从加尔各答飞往达卡。
+
+在他们计划返国之前，流亡印度的哈希纳（Sheikh Hasina）已承诺要在12月25日至27日间返国，尽管她自己也面临死刑。
+
+印度媒体报导，哈希纳所属的人民联盟党（Awami League）约100名成员，包括前部长和前国会议员，正准备在同一期间前往孟加拉。
+
+哈希纳可能返国，已使孟加拉政治紧张局势升高。警方和人权团体表示，自11月以来，敌对政治派系间的冲突已造成至少26人丧生。
+
+79岁的哈希纳2024年8月在示威者冲入她的官邸时，搭乘直升机逃往印度，结束15年的统治。
+
+
+---
+### 马拉度纳医疗团队6人有罪　最重判刑10年
+
+*2026-12-23 07:05｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587352.jpg%3Fver%3Dd9acb8fb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社布宜诺斯艾利斯22日电） 阿根廷足球传奇巨星马拉度纳（Diego Maradona）2020年逝世，法院今天判决他的医疗团队须为他的死负刑事责任，其中。私人医师卢克（Leopoldo Luque）判刑10年最重。
+
+精神科医师科萨霍夫（Agustina Cosachov）遭判9年徒刑，居家照护协调员佛里尼（Nancy Forlini）判刑8年，心理学家狄亚士（Carlos Diaz）判4年。护理师阿尔米隆（Ricardo Almiron）和贝洛尼（Mariano Perroni）各判3年。
+
+马拉度纳的女儿达玛（Dalma Maradona）告诉媒体，这些判决让父亲得以「安息」，也让家人「试着放下至今为他寻求正义的沉重负担，继续生活」。她的妹妹贾妮娜（Gianinna Maradona）说自己「心情五味杂陈，因为无论如何，他都不可能回来了」。
+
+马拉度纳2020年11月25日在布宜诺斯艾利斯郊区住处因心脏衰竭去世，享寿60岁，当时他正处于脑部手术后的休养期。
+
+马拉度纳曾带领阿根廷国家队夺得1986年世界杯冠军，被奉为民族英雄。他的死讯震惊全国，举国哀悼。尽管他多年饱受古柯硷与酒精成瘾问题所扰，健康状况也不佳，他的死因及照护责任仍受到外界关注。
+
+检方主张，马拉度纳健康状况持续恶化，医疗团队却未能提供适当照护，因此求处4年至12年徒刑。私人医师卢克（Leopoldo Luque）被视为马拉度纳治疗过程中的核心人物，检方对他求处的刑期最重。
+
+所有被告都否认有不法行为，他们的律师主张，马拉度纳之死并非医疗疏失所致。6名被告都表示将提出上诉。
+
+
+---
+### 圣婴现象带来豪雨　玻利维亚洪灾酿35矿工受困
+
+*2026-12-23 06:50｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587203.jpg%3Fver%3D1494a8fa&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社拉巴斯22日电） 玻利维亚政府今天表示，受与圣婴现象有关的致命暴洪影响，首都拉巴斯（La Paz）以北一座金矿共有35名矿工受困。
+
+玻利维亚民防部副部长李维罗（Roberto Rivero）表示，救援人员正全力抢救受困矿工的性命。事发地点位于马皮里镇（Mapiri），距玻利维亚政治首都拉巴斯约320公里。
+
+李维罗还说，洪水已造成该地区各城镇共6人死亡。
+
+军方紧急应变部队指挥官罗培兹（Raul Lopez）表示，洪水恐造成多达60人失踪。当局正进一步查证初步调查结果，并持续接获失踪人口通报。
+
+罗培兹表示，矿工当时在一座只有单一出入口的地下矿场作业，河水倒灌淹没了矿井。
+
+他说，矿工「已沿着通风井爬到矿坑内的地势最高处」，目前正等待「水位下降」。
+
+他表示：「我们需要专业机具才能进行救援。」
+
+李维罗表示，这波豪雨是由「圣婴现象开始发展」所致，目前圣婴现象的强度尚未达到高峰。
+
+
+---
+### 英男对前王子安德鲁做出威胁行为　遭法院定罪
+
+*2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587175.jpg%3Fver%3D202662c2&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦22日电） 英国一名男子头戴巴拉克拉瓦头套追逐前王子安德鲁，今天遭法院认定威胁行为罪名成立。这名丑闻缠身的王室成员曾为此案出庭作证。
+
+伦敦西敏区治安法庭裁定，被告詹金逊（Alex Jenkinson）以威胁行为使他人恐惧遭受暴力，两项罪名成立。
+
+法官高德斯普林（Paul Goldspring）听取一天半的证词后，将39岁的詹金逊定罪，并警告说，他正「考虑」在明年2月24日下次开庭时，判他「即刻入监服刑」。
+
+针对本案核心的5月6日事件，高德斯普林表示：「你当时可能做出什么事，我对此深感忧虑。」他并下令在量刑前，对詹金逊进行精神鉴定。
+
+在此之前，英国国王查尔斯三世（King Charles III）的弟弟安德鲁（Andrew Mountbatten-Windsor）昨天透过视讯作证，这是英国王室成员极为罕见地在英国法庭露面。
+
+安德鲁描述，詹金逊在他位于英格兰东部的住处附近，先后徒步和开车追赶他的座车，看来构成「带有敌意的威胁」。安德鲁的住处位于英王的山均汉姆堡（Sandringham Estate）庄园内。
+
+
+---
+### 雪梨「孤儿耶诞派对」垃圾成堆　当局吁群众今年别在海滩狂欢
+
+*2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587189.jpg%3Fver%3Df180dcdb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社雪梨23日电） 澳洲雪梨海滩每年都会举办「孤儿耶诞派对」，然而这类大型聚会现场留下堆积如山的垃圾与碎玻璃，带来严重环境负担与安全隐患，当局呼吁群众今年别再到海边狂欢。
+
+「孤儿耶诞派对」（Orphans’ Christmas）指的是在耶诞节期间无法返乡与家人团聚的海外游客、留学生、外派工作者或背包客，聚在一起共度佳节的传统活动。
+
+多年来，来自世界各地的游客每逢耶诞节都会涌向雪梨周边的金色沙滩，但过去几年混乱失序的情况，促使地方当局采取行动。
+
+邦代海滩（Bondi Beach）长期以来一直是背包客的主要聚集地，随着当地警方严格取缔饮酒行为并禁止携带玻璃容器，庆祝耶诞节的人潮逐渐转往规模较小的邻近海湾。
+
+负责管理布朗特海滩（Bronte Beach）的韦佛利市议会（Waverley Council）发言人告诉记者，2024年有1.5万人涌入当地，工作人员事后得通宵清理，市议会今年「呼吁群众远离此地，另寻他处狂欢」。
+
+韦佛利市议会在竖起的警示牌上写着，这里「不是今年耶诞节举办派对的地方」。
+
+位于新南威尔斯州的库吉海滩（Coogee Beach）去年首当其冲，成为垃圾问题最严重的地方，当地市议会指出，去年狂欢过后现场留下「20公吨垃圾，沿岸地区更成了露天厕所」。
+
+兰德威克市议会（Randwick Council）呼吁背包客今年「别来库吉海滩」。
+
+兰德威克市议会说，前来的人应该「把酒留在家里、使用公共厕所，并将垃圾丢进垃圾桶或自行带走」。
+
+
+---
+### 川普基金会购红十字会总部　拟扩白宫惹议
+
+*2026-12-23 06:35｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587217.jpg%3Fver%3D0c933630&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿22日电） 美国总统川普今天表示，政府将把美国红十字会总部出售给他自己的总统图书馆基金会，作为白宫扩建空间。批评人士痛斥这笔交易涉及贪腐，并誓言反对。
+
+川普表示，购入这栋位于华盛顿的建筑，将为目前在白宫狭窄西厢办公的幕僚提供额外空间，并宣称此举是为了美国纳税人的利益。
+
+但「华盛顿邮报」（The Washington Post）报导，美国政府将以2500万美元把这栋建筑出售给该基金会，售价仅为估值的四分之一。
+
+川普在自家社群平台「真实社群」（Truth Social）发文表示：「川普图书馆暨博物馆刚签署合约，将购入紧邻白宫的红十字会大楼。」
+
+「这项收购的主要目的，是将这栋大楼纳入毗邻的白宫建筑群与设施，因为白宫，尤其是西厢，空间极为狭小，迫切需要大幅增加空间。」
+
+
+---
+### 秘鲁连日豪雨　5天内第2起土石流酿31死逾百伤
+
+*2026-12-23 06:05｜更新：2026-12-23 06:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587085.jpg%3Fver%3D47f1c5a5&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社利马22日电） 秘鲁政府今天表示，安地斯山区一条公路发生土石流，冲走多辆车辆，至少造成31人丧生。这是秘鲁5天内发生的第2起重大土石流灾害。
+
+普诺地区圣加万镇（San Gaban）昨晚发生土石流，造成超过100人受伤；当局表示，当地连日豪雨与圣婴现象（El Nino）有关。圣加万镇位于安地斯（Andes）山麓。
+
+圣婴现象会使热带太平洋海水温度升高，导致全球部分地区面临严重干旱，其他地区则饱受剧烈洪患所苦。
+
+秘鲁媒体播出的画面显示，多辆被压毁、翻覆的车辆散落在布满岩石与泥沙的河床上，满身泥泞的伤者则在附近的卫生中心接受治疗。
+
+圣加万镇长艾士可瓦（Antonio Escobar）在现场对记者说，目前已寻获31具遗体，死者包括「6名儿童与25名成人」。
+
+秘鲁交通部长坦格里尼（Angello Tangherlini）告诉国营秘鲁电视台（TV Peru），这起土石流「规模巨大」，豪雨也阻碍了救援工作。
+
+这起灾难发生前5天，秘鲁中部城市宛卡瓦利（Huancavelica）一处山坡土石崩落，数十栋房屋遭掩埋，造成25人死亡。
+
+秘鲁政府表示，在最新一起事件中，大量土石与残骸形成的洪流吞噬行驶于公路的车辆，并将它们冲进河中。
+
+地方媒体报导，这条连接秘鲁与巴西的公路有超过200公尺路段坍塌。交通部证实，该路段已暂停通行。
+
+秘鲁全国民防组织（National Institute of Civil Defense）表示，遭土石流波及的车辆中，包括两辆载有数十名乘客的巴士。
+
+艾士可瓦稍早告诉媒体，部分幸存者砸破巴士车窗逃生，另有一些人被河水冲走。
+
+秘鲁部分地区正值雨季，然而包括干燥北部沿海地带等其他地区则饱受有纪录以来最强烈的圣婴现象冲击，进而引发致命洪灾。
+
+秘鲁气象当局已发布警报，提醒中南部高地地区还会持续降雨。
+
+
+---
+### 纽时：伊朗无人机内惊见辉达晶片　美管制漏洞浮上台面
+
+*2026-12-23 05:50｜更新：2026-12-23 06:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586956.jpg%3Fver%3D64001596&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约23日电） 「纽约时报」今天报导，美国情报单位检视遭拦截的伊朗无人机时，发现内部装有辉达（Nvidia）制造的晶片。
+
+纽时指出，过去6个月，这些伊朗制无人机有些在攻击行动中遭摧毁，有些则因未爆炸，得以回收部分完好的机体，美国情报机构8月检查后，发现里头装有辉达晶片。
+
+美方与盟国追查发现，这些晶片今年透过东南亚和中国大陆的中间商网络流入伊朗，包括辉达分别在2022年和2025年推出的Jetson Orin和Jetson Thor晶片。
+
+媒体先前报导，即使面临美国禁运，俄罗斯和中国军方仍取得了美国制晶片，凸显晶片走私问题日益严峻。
+
+
+---
+### 韩国宣布迁出首尔计画　央行等174个机构将搬迁
+
+*2026-12-23 05:05｜更新：2026-12-23 05:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586914.jpg%3Fver%3D2b855927&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔23日电） 韩国今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，尽管韩国银行（央行）强烈反对，政府仍决定推动这项计画。
+
+韩国长期面临区域发展失衡问题，5100万人口中，约有一半集中在首都圈，以寻求工作及教育机会。
+
+韩国银行在政府公布计画前，已表达反对立场。
+
+韩国银行总裁申铉松（Shin Hyun-song）上周表示：「政府迁移总部的计画，将损害国际社会对韩国中央银行体制的信心，并对韩国的对外信用造成不利影响。」
+
+这项计画涉及174个机构，将分别迁往全国各地城市，包括世宗市及沿海城市釜山。
+
+
+---
+### 乌克兰人习惯空袭警报　战火下仍努力维持日常生活
+
+*2026-12-23 04:05｜更新：2026-12-23 04:30｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586868.jpg%3Fver%3D387f70bc&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅22日电） 当空袭警报响彻基辅，示警俄罗斯无人机即将来袭时，瓦西柳克（Roman Vasyliuk）仍在农夫市集的摊位上整理猪肉切块，头顶仅有一顶单薄的黄蓝双色帐篷遮蔽。
+
+他抬头看着帐篷，笑着说：「这不过就是块布而已。如果有东西击中这里，我就死定了，一切就结束了。」他连一步也没有移动。
+
+其他的摊商和购物民众也一样，依然在冰冷的细雨中，仔细挑选着一周所需的食材。
+
+就像这个饱受战火摧残的国家里大多数人一样，他们早已习惯这熟悉的防空警报。自从近5年前俄罗斯入侵以来，空袭警报已成为日常生活的一部分。
+
+基辅从8月下旬到12月中旬，连续113天都有空袭警报声响起。
+
+俄乌双方同意在耶诞节、新年及1月东正教耶诞节期间实施3次短暂停火，或许能带来些许喘息空间。
+
+但在和平遥遥无期之际，乌克兰民众大多选择继续过自己的生活，而不是整天在防空洞之间来回奔走。
+
+瓦西柳克身穿厚重大衣，系着围裙，每周都会从自家农场前往首都贩售猪肉。
+
+他说：「我们只能继续把工作做好，这就是人生。」
+
+但一名顾客不认同人们并未生活在恐惧之中的说法。她抱怨道：「这里有哪个人不害怕吗？指给我看！」
+
+30岁的文化部落客贝兹韦尔卡（Sofia Bezverkha）告诉法新社：「你会觉得自己已经不在乎了，但身体仍然会受到影响。我能感觉到自己的身体不自觉地绷紧。」
+
+她知道，每一次空袭警报都可能意味着死亡，尤其是她居住的大楼。她担心，一旦大楼遭到直接击中，就会变成一座大型坟场。
+
+根据基辅市政府提供给法新社的数据，俄罗斯今年对基辅发动的攻击已造成248人丧生，自入侵以来累计死亡人数达593人。
+
+贝兹韦尔卡说：「恐惧会留在你的身体里，但你的心里已经不再担心了。」尽管如此，她并未考虑离开。
+
+她笑着说：「这是一个思考不太正常的人才会有的想法，但现在我们这些留在基辅的人，全都是这样。」
+
+
+---
+### 日本东京电车脱轨5伤　乘客沿铁轨徒步撤离
+
+*2026-12-23 03:50｜更新：2026-12-23 04:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586810.jpg%3Fver%3D3d346fbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京23日电） 日本一班列车今天上午在位于东京的京成曳舟站附近脱轨。事故车的营运商京成电铁表示，目前传出5人受伤。京成电铁将进一步调查列车出轨原因等详细情况。
+
+京成电铁表示，一班普通列车今天上午8时40分左右，在押上线的押上站与京成曳舟站之间脱轨。已知第3节车厢脱轨，目前仍在确认其他车厢的状况。
+
+警方表示，约90名乘客离开车厢后，徒步沿着铁轨撤离。
+
+京成电铁表示，事发当时列车上有130多名乘客，目前传出有5人受伤，其中1人伤势严重。而乘客上午10时前已经沿着铁轨走到最近的车站避难。
+
+受到这起事故影响，截至上午10时45分，首都圈部分铁路仍暂停行驶，包含京成电铁押上线押上站至八广站区间、东京都营地下铁浅草线全线、京急线泉岳寺站至品川站区间。
+
+
+---
+### 与以色列新总理会谈后　川普称无对伊朗动武计画
+
+*2026-12-23 01:50｜更新：2026-12-23 02:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586645.jpg%3Fver%3Dfc94b285&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社佛州棕榈滩22日电） 美国总统川普今天首度会晤以色列新任总理艾森科特，会后表示对伊朗「没有迫切计画」，淡化美以对伊朗发动新一波攻势的可能性，似乎暂时否决以色列前总理尼坦雅胡力推的新攻势。
+
+川普（Donald Trump）与艾森科特（Gadi Eisenkot）在佛罗里达州海湖俱乐部（Mar-a-Lago）会谈后，川普在宴会厅告诉记者：「我们看看情况如何发展，目前没有迫切计画，我们并未打算立即采取任何行动。伊朗现在的处境非常糟。」
+
+外界认为尼坦雅胡（Benjamin Netanyahu）原本可能在未经华府同意下再度攻打伊朗，川普对此不以为然。他说：「我不认为他会在没有我们的情况下发动攻击。」
+
+曾任以色列参谋总长的艾森科特坐在川普身旁，在简短的记者问答中发言不多，但称川普是「以色列最好的朋友」。
+
+艾森科特告诉记者：「我想感谢你对我们国家安全与繁荣的贡献。我们进行了一场非常好的会谈。」
+
+川普似乎也敦促尼坦雅胡停止煽动右翼民众示威反对艾森科特的联合政府。相关示威上周已演变成暴力事件。
+
+艾森科特政府12月10日在国会表决中过关，在阿拉伯裔以色列议员支持下，将右翼政坛老将尼坦雅胡拉下台。这波动荡爆发前，尼坦雅胡曾指控艾森科特不具正当性。
+
+川普告诉记者，尼坦雅胡「是受人敬重的人，我想这一切都会平息下来」。
+
+川普表示，双方也谈到解除加萨走廊（Gaza Strip）巴勒斯坦武装组织哈玛斯（Hamas）武装等议题。
+
+谈到以色列与叙利亚的紧张关系，川普说：「他们希望看到以色列撤出他们的土地…以色列会和叙利亚处得很好，我相当确定，而且…我相信以色列会将土地归还回去。」

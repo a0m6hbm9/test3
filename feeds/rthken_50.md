@@ -1,3 +1,41 @@
+### CE pledges stronger childcare and youth support
+
+*2026-12-25 16:25*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"></div>
+
+John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
+
+To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network. In a Facebook post, Lee mentioned that he had earlier invited families from a childcare centre, alongside Strive and Rise Alumni Club mentees and mentors, to celebrate the holiday at Government House. As they made decorations together, parents told Lee that the government-funded daycare centre helps to look after their children during work hours, giving them peace of mind. Lee said that as Chief Executive, a father and grandfather, he understands the challenges of balancing work and parenting. He pledged stronger childcare and youth support, citing Policy Address plans to expand childcare places, regularise after-school care, and to launch a global youth talent exchange base. Lee encouraged people to take a break from their busy schedules to enjoy the holiday with family. “It’s Christmas – everyone wants to have a warm and happy holiday, and it’s wonderful seeing the children,” he said. “Children are our future, and I’m glad to see they are all so energetic.”
+
+
+---
+### China urges US to cease threats of force against Cuba
+
+*2026-12-25 16:15｜Robert Yeap*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"></div>
+
+Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
+
+Beijing said on Friday that Washington should cease all threats of force against Cuba, after US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations was necessary. "The US side should heed the calls of the international community and immediately cease its threats of force against Cuba, as well as all forms of blockades and sanctions," Ministry of Foreign Affairs spokesman Guo Jiakun said in a regular briefing. "China will continue to firmly support Cuba in safeguarding its national sovereignty and opposing external interference." Trump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering. Washington has launched devastating new sanctions and an oil blockade against Cuba since January, crippling its economy and leading to widespread blackouts and shortages of necessities. A new wave of US sanctions on Cuba in November included for the first time Chinese companies accused of supplying the island's military with electronics and other security equipment. China at the time called the sanctions illegal and accused Washington of seeking to "sabotage" its relations with Havana. (AFP)
+
+
+---
+### CityU move 'not bad sign for continuing education'
+
+*2026-12-25 15:41*
+
+City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing e...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"></div>
+
+City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
+
+City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing education is not a sign that the channels for continuing education are drying up, lawmaker Lau Chi-pang said on Friday. He was speaking a day after the university said the school, also known as Scope, would cease operations on January 1, 2027. As part of efforts to ensure a smoother transition, the university will coordinate courses so that Scope students can finish their studies and move to ensure that all graduates’ academic records are kept centrally by CityU. The university’s self-financing continuing education arm has run local classes and joint, or articulation, programmes with overseas institutions. Speaking to RTHK, Lau said the closure reflects ongoing shifts in Hong Kong’s higher education landscape. That, he pointed out, has seen rising rankings and stronger reputations among local universities drawing more students to stay in Hong Kong or come here from the mainland. "As the reputation of Hong Kong's eight UGC-funded universities keeps rising, many people feel they might as well stay in Hong Kong rather than go abroad to study," Lau said. "Or for mainland students, instead of going abroad to study, many are now coming to Hong Kong." "So those 2+2 or 3+1 articulation schemes are less attractive, and students might as well stay at CityU for four years," Lau said, referring to structured higher education pathways that allow students to split a four-year bachelor's degree between two institutions. Despite the shift, he stressed, continuing and sub-degree education is not disappearing, with universities simply taking different approaches. "So very clearly, among the eight universities, CityU, Chinese University, at least in my impression, University of Science and Technology and Education University are all relatively focused on their own core programmes," Lau said. "The other four still have sub-degree arms, including the University of Hong Kong, Polytechnic University, Baptist University and Lingnan ... and even trying to do them better. "So it's not that continuing [or] sub-degree education is dying out, rather, everyone is taking different paths."
+
+
+---
 ### Three men arrested in anti-drink driving operation
 
 *2026-12-25 15:23*
@@ -581,43 +619,3 @@ The United States and China have agreed to another extension of a trade truce, f
 Caritas says the new hotline is not meant to replace social workers. Photo: RTHK
 
 Caritas has launched a round-the-clock hotline that uses artificial intelligence to help young people tackle relationship problems. Speaking to the media on Wednesday, Caritas service head Charlie Chan noted many young people hesitate to open up. "Asking for help takes a lot of courage. It's very hard to speak up, and telling a stranger is even harder," he said. Chan stressed that the new hotline, known as Love Emo, is not meant to replace social workers. "We won't mythologise what AI can do, or make people feel it can replace everything," he said. The group said more than 40 percent of calls to an earlier AI pilot for DSE students came outside office hours, and that recruiting social workers for overnight shifts remains its biggest hurdle. AI is meant to help fill that gap and ease manpower pressure. The Cantonese-language hotline is for people aged 16 and above. "In the market we don't have a Cantonese AI chatbot... and we don't have one tailored made for young people to tackle their romantic relationship [problems]," Chan said. Callers do not have to give their name or other personal details unless they want a social worker to follow up. Those in immediate danger will be told to dial 999, while others can ask for a Caritas social worker to contact them or be pointed to other support services. The service was developed with local tech firm Pureverse. The hotline will run until February 28, after which Caritas will decide whether to continue.
-
-
----
-### 'Skull found in sludge likely belongs to missing man'
-
-*2026-12-23 21:35*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882631_1_20261223224212.jpg&q=75"></div>
-
-Assistant district commander Lo Chi-lik says the skeletal remains are believed to belong to a missing man. Photo: RTHK
-
-Human remains discovered in sludge by a worker this week are believed to belong to a long-term patient who had gone missing for more than two years, police said. A worker for a Highways Department subcontractor had extracted the sludge from a manhole on Tuen Mun Road near the private residential estate Summit Terrace in Tsuen Wan. The sludge was transported to a maintenance centre along the Tai Lam section of Castle Peak Road, where another worker found a suspected skull while washing away the mud and silt. Officers cordoned off both locations for a detailed search and eventually recovered a total of 55 human bones, along with a wallet, clothing and a man's identity card. Speaking on Wednesday, assistant district commander for crime in Tsuen Wan District, Lo Chi-lik, said the items matched a missing person report filed more than two years ago. "After reviewing records, the man has been a missing person since September 2024. He was 58 years old and a long-term patient who needed regular medication and family care. The clothes he wore before he went missing match the clothes we found at the scene, so police have reason to believe the skeletal remains we found belong to that missing man," she said. Lo said the manhole was located in a fairly remote area and filled with a one-metre-deep layer of sludge, making the remains difficult to spot. While a forensic examination will be carried out to determine the exact cause of death, police said they don't believe the case was suspicious.
-
-
----
-### Evening News on TV32 - Dec 23
-
-*2026-12-23 20:45*
-
-Evening News on TV32 - Dec 23
-
-- Hong Kong's first astronaut Lai Ka-ying calls on young people to dream big and work hard. - Officials propose bringing prize games with gambling elements, such as claw machines, under a licensing regime. - Hollywood icon Clint Eastwood dies at the age of 96.
-
-
----
-### Church leaders voice AI concerns in Christmas messages
-
-*2026-12-23 19:13*
-
-Hong Kong’s religious leaders have raised concerns over the rapid advancement of artificial intelligence (AI) in t...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882610_1_20261223172913.jpg&q=75"></div>
-
-Cardinal Stephen Chow says human education must never be replaced by AI. Photo courtesy of Hong Kong Catholic Social Communications Office
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882610_2_20261223172913.jpg&q=75"></div>
-
-The Archbishop of the Hong Kong Anglican Church, Andrew Chan, says AI developments are testing what people can trust. Photo courtesy of Hong Kong Sheng Kung Hui
-
-Hong Kong’s religious leaders have raised concerns over the rapid advancement of artificial intelligence (AI) in their Christmas messages. The leader of the local Catholic Church, Cardinal Stephen Chow, said powerful AI risks making human frailty seem undesirable, adding that education must stay human. "AI does not have and cannot have enlightenment because it lacks consciousness. It cannot have experience, for it does not have a body. It can only draw on data from others' experiences to make algorithmic projections," he said. "Therefore, experiential learning is human and more important than algorithmic learning. So, how can it replace human learning? Our senses are far richer than any algorithmic descriptions. Education must remain human so we can celebrate the magnificence of humanity with our young people. We must not let AI lord over humanity and our future." Meanwhile, the Archbishop of the Hong Kong Anglican Church, Andrew Chan, warned that AI could make it harder for people to know what to trust. "Rapid technological and AI developments are reshaping our lives and livelihoods, testing what we can trust, while underlying social anxieties increasingly trap us in a constant cycle of helplessness, anxiety, and division," he said. The archbishop noted that distrust and cruelty persist around the world, with nations locked in bitter conflict and innocent lives continuing to suffer. He urged people to care for themselves, reach out in love to those in need and be a blessing for others.

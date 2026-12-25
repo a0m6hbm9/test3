@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T07:24:30+00:00</updated>
+  <updated>2026-12-25T08:21:40+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556</id>
+    <title>How Australians are spending Christmas Day</title>
+    <updated>2026-12-25T08:21:40+00:00</updated>
+    <author>
+      <name>Susan Oong</name>
+    </author>
+    <content type="html"><![CDATA[<p>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556"/>
+    <summary>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.</summary>
+    <category term="Christmas"/>
+    <category term="Holidays"/>
+    <category term="Religious Festivals"/>
+    <published>2026-12-25T08:21:40+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796</id>
     <title>Power outages, flood rescues in wild Chistmas Day weather for NSW</title>
@@ -167,7 +183,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434</id>
-    <title>Christmas Day national weather forecast: NSW pummelled by wild weather, Perth swelters</title>
+    <title>Christmas Day brings mixed bag of weather across Australia</title>
     <updated>2026-12-24T22:30:10+00:00</updated>
     <content type="html"><![CDATA[<p>Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country
 </p>]]></content>
@@ -334,21 +350,6 @@
     <summary>A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.</summary>
     <category term="Air Transport Industry"/>
     <category term="Air Incidents"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142</id>
-    <title>Friendships, fathers and sons – Caliban's Sydney-Hobart journey</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Andrew McGarry</name>
-    </author>
-    <content type="html"><![CDATA[<p>Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142"/>
-    <summary>Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.</summary>
-    <category term="Sailing"/>
-    <category term="Sport"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
 </feed>

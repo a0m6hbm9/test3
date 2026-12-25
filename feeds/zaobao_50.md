@@ -430,6 +430,80 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
+### 网传2.3亿条客户信息在暗网兜售 招商银行否认泄露
+
+*2026-12-25 16:32｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>网传有卖家在暗网挂牌出售一批据称来自招商银行的数据，涉及约2.3亿条记录。招商银行星期五（12月25日）发布声明称，经核查，网传信息与招商银行真实客户信息不符，未发生客户信息泄露。图为上海浦东金融区。 （路透社档案照片）</em></p>
+
+网传有卖家在暗网挂牌出售一批据称来自招商银行的数据，涉及约2.3亿条记录。招商银行星期五（12月25日）发布声明称，经核查，网传信息与招商银行真实客户信息不符，未发生客户信息泄露。
+
+据财新网报道，境外暗网监测账号DarkWebInformer披露，一名卖家12月23日在暗网挂牌出售上述数据库，标价780美元（1012新元）。这一账号在贴文中注明，卖家的说法未经核实（claim unverified）。
+
+卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年9月的交易。
+
+报道称，消息星期五上午传出后，招商银行回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不可能只卖780美元”。
+
+招商银行同日公开发布声明称，个别账号近期在境外网络平台发布有人贩卖所谓招行客户信息的情况；经核查，网传信息与招商银行真实客户信息不符，不存在客户信息泄露的情况。
+
+招商银行说，该行一直以来高度重视客户信息安全，按照国家有关法律和规定，制定了严格的客户信息管理制度，并配套相关系统和操作流程确保客户信息安全，防范以任何形式泄露客户信息的行为。对于相关违法违规行为，该行保留追究相关人员法律责任的权利。
+
+標籤：招商银行、财经看点
+
+
+---
+### 中国外交部吁美国停止对古巴武力威胁
+
+*2026-12-25 16:22｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e2c6a55e78d3f6ba56bb653355731da19269bbe19f4fd2a140675639b76bb00?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普称将在未来两周内决定是否有必要对古巴采取军事行动后，中国外交部呼吁美国立即停止对古巴的武力威胁和任何形式的封锁和制裁。图为古巴关塔那摩一条街道，摄于今年12月23日。 （法新社）</em></p>
+
+美国总统特朗普称将在未来两周内决定是否有必要对古巴采取军事行动后，中国外交部呼吁美国立即停止对古巴的武力威胁和任何形式的封锁和制裁。
+
+中国外交部发言人郭嘉昆星期五（12月25日）在例行记者会上说，在国际关系中使用武力或以武力相威胁，严重违反《联合国宪章》，严重危及世界和地区和平与安全，中国坚决反对。
+
+他指出，有关事态已经引起国际社会普遍关注和担忧，不少国家均明确表示，反对针对古巴的武力威胁；美国国内也有观点认为，对古巴滥用武力将对美国自身带来难以预料的后果。
+
+郭嘉昆还说，美国应该正视国际社会的呼声，立即停止对古巴的武力威胁和任何形式的封锁制裁，并指中国将继续坚定支持古巴维护国家主权，反对外来干涉。
+
+特朗普星期四（12月24日）说，他将在“未来两周内”决定是否有必要对古巴采取军事行动。此前有媒体报道，特朗普政府考虑在年底前动武。法新社指出，特朗普的最新表态暗示，美国可能不会在年内采取军事行动。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413?w=800&ssl=1&quality=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=800&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+
+今年1月以来，美国对古巴追加严厉制裁，并实施石油封锁，重创古巴经济，造成大范围停电和生活必需品短缺。
+
+美国11月对古巴实施新一轮制裁，首次将中国企业纳入对古巴相关制裁，指这些企业向古巴军方供应电子设备和其他安全设备。北京当时称这些制裁非法，并指责华盛顿企图破坏中国与古巴的关系。
+
+標籤：中国、美国、古巴
+
+
+---
+### 中国外交部促美国不得推动AI晶片法案落地生效
+
+*2026-12-25 15:43｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83ebeb7f42c049ed43c00c579a87ffcd23cc4d257c9609a99e8ebc928f110078?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（图）称，他将签署收紧对华AI晶片法案。中国外交部对此回应时，敦促美方不得推动AI晶片法案落地生效，否则将面对反制。 （路透社）</em></p>
+
+美国总统特朗普称，他将签署收紧对华AI晶片法案。中国外交部对此回应时，敦促美方不得推动AI晶片法案落地生效，否则将面对反制。
+
+中国外交部发言人郭嘉昆星期五（12月25日）在例行记者会上应询时说，中方此前已经多次阐明在美国输华晶片问题上的立场。
+
+他指出，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系，一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能（AI）合作向上向善发展，并强调“这种逆流而动的行径，损人害己，不得人心”。
+
+郭嘉昆说，中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地生效，落地实施，否则中方必将坚决反制。
+
+特朗普星期四（12月24日）接受美国全国广播公司（NBC）电话采访时称，尽管上述法案可能会带来很多麻烦，但“我还是会签署它”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
+
+中国驻美大使馆随即发出警告，称若美方不停止推进相关立法，中方将采取坚决反制措施。路透社此前也披露，若法案生效，北京正评估扩大稀土出口管制，甚至全面禁止出口的可能性。
+
+標籤：中美科技战、中美关系、特朗普、晶片
+
+
+---
 ### 台民调：2028年大选 赖清德对阵蓝营五人均领先
 
 *2026-12-25 15:36｜联合早报*
@@ -456,7 +530,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 15:07｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1981edfae0f5e05f7ccb5f713367459e0b7fd19394d4e2d49b4ca6060323ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>曾主导字节跳动大模型研发的前谷歌DeepMind研究副总裁吴永辉，据报即将离职。图为2023年7月4日拍摄的字节跳动上海办公室内的公司标识。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1981edfae0f5e05f7ccb5f713367459e0b7fd19394d4e2d49b4ca6060323ec1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾主导字节跳动大模型研发的前谷歌DeepMind研究副总裁吴永辉，据报即将离职。图为2023年7月4日拍摄的字节跳动上海办公室内的公司标识。 （路透社档案照片）</em></p>
 
 中国科技巨头字节跳动首席执行官梁汝波本月初亲自接掌人工智能（AI）大模型研发部门后，曾主导公司大模型研发的前谷歌DeepMind研究副总裁吴永辉，据报即将离职，返回美国硅谷工作和生活。
 
@@ -466,7 +540,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 吴永辉去年2月加入字节跳动，出任Seed基础研究负责人，主要从事长期、前沿的AI研究，直接向梁汝波汇报。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11218a25f76a05223aced8a4093eaa159390f3af7fee5fc239ffad51c51f4a1b?w=800&ssl=1&quality=75"></div><p align="center"><em>字节跳动大模型业务年化收入突破500亿人民币</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11218a25f76a05223aced8a4093eaa159390f3af7fee5fc239ffad51c51f4a1b&q=75"></div><p align="center"><em>字节跳动大模型业务年化收入突破500亿人民币</em></p>
 
 澎湃新闻报道，随着字节跳动AI实验室整体并入Seed，加上内部汇报关系调整，吴永辉的管理权限逐步扩大。去年10月，原本直接向梁汝波汇报的Seed原负责人朱文佳，改为向吴永辉汇报。吴永辉由此被外界视为字节跳动大模型研发的“一号人物”。
 
@@ -482,7 +556,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 14:28｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/415ece841ee1dcd5d8fe434dece0ce2292b878c5f10971e782d0f78e3ed20d5d?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会参众两院相继通过旨在进一步限制中国获取先进晶片的出口管制法案后，中共中央机关报《人民日报》发表评论称，外部打压或给中国科技发展带来一时困难，但“更会成为中国科技创新实现突破的阶梯”。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F415ece841ee1dcd5d8fe434dece0ce2292b878c5f10971e782d0f78e3ed20d5d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国会参众两院相继通过旨在进一步限制中国获取先进晶片的出口管制法案后，中共中央机关报《人民日报》发表评论称，外部打压或给中国科技发展带来一时困难，但“更会成为中国科技创新实现突破的阶梯”。 （路透社档案照片）</em></p>
 
 美国国会参众两院相继通过旨在进一步限制中国获取先进晶片的出口管制法案后，中共中央机关报《人民日报》发表评论称，外部打压或给中国科技发展带来一时困难，但“更会成为中国科技创新实现突破的阶梯”。
 
@@ -494,7 +568,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 文章指出，晶片和设备从研制成功到成熟好用，需要在实际应用中反复验证。“谁能提供丰富的应用场景，谁就拥有加快技术迭代的有利条件。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73417ead2c26bce2c57fdcc7c454d7540ae957b365ac290a62d5fe440f1f1859?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：不会否决美晶片出口管制法案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73417ead2c26bce2c57fdcc7c454d7540ae957b365ac290a62d5fe440f1f1859&q=75"></div><p align="center"><em>特朗普：不会否决美晶片出口管制法案</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8&q=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
 
@@ -516,7 +590,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 14:07｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aa3717017cfa1b6eac77c85ae165ed2fc80288fb04170f5ec2bdcf31a1bb877b?w=800&ssl=1&quality=75"></div><p align="center"><em>中国驻美国大使谢锋在中共中央机关报《人民日报》撰文，回顾今年中美关系的发展和两国元首的四次会晤。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faa3717017cfa1b6eac77c85ae165ed2fc80288fb04170f5ec2bdcf31a1bb877b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国驻美国大使谢锋在中共中央机关报《人民日报》撰文，回顾今年中美关系的发展和两国元首的四次会晤。 （路透社档案照片）</em></p>
 
 中国驻美国大使谢锋在中共中央机关报《人民日报》撰文，回顾今年中美关系的发展和两国元首的四次会晤。他称，2026年是中美关系史上具有里程碑意义的一年，期待双方明年以“钉钉子”精神落实两国元首重要共识，努力走出一条中美两个大国正确相处之道。
 
@@ -528,9 +602,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 谢锋还说，中美在联合禁毒、打击电诈、遣返追逃等执法合作不断取得积极成果，互利合作清单进一步向金融服务、能源等领域拓展。“事实充分证明，中美拥有广泛共同利益，合作是主流更是大势，双方完全可以通过对话协商解决分歧，在互利合作中实现共同发展。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=800&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b331cac13790b4469c0d767e06f9da6c4d354f5f2c52ec90c96f415285e520c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国批美国以“对等”为名重构以美为中心的贸易网络</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b331cac13790b4469c0d767e06f9da6c4d354f5f2c52ec90c96f415285e520c&q=75"></div><p align="center"><em>中国批美国以“对等”为名重构以美为中心的贸易网络</em></p>
 
 在民间交往方面，谢锋说，两国元首多次谈及中美人民在世界反法西斯战争中并肩作战、守望相助的历史情谊。他指出，“5年5万”倡议提前两年半完成目标，习近平随后发出“5年10万”的新邀约，反映两国人民渴望交流、期盼合作的愿望。
 
@@ -546,7 +620,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 14:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61c05bffc35ba4ce71436a237f017a31f26f14af9f62b54700a05c71342e8300?w=800&ssl=1&quality=75"></div><p align="center"><em>一名男子11月17日在广东深圳证券交易所大楼外一边抽烟，一边查看手机。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61c05bffc35ba4ce71436a237f017a31f26f14af9f62b54700a05c71342e8300%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名男子11月17日在广东深圳证券交易所大楼外一边抽烟，一边查看手机。 （路透社）</em></p>
 
 美国料将进一步收紧对华先进人工智能（AI）晶片及晶片制造设备出口管制，削弱投资者风险偏好。中国股市星期五（12月25日）走低，半导体设备股领跌，蓝筹股料将创下两个月来最大单周跌幅。
 
@@ -558,7 +632,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 据路透社报道，美国总统特朗普星期四（12月24日）表明，将签署进一步限制中国获取美国先进AI晶片的法案。北京此前已警告将采取反制措施，引发市场对中美贸易摩擦再度升级的担忧。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b?w=800&ssl=1&quality=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
 
@@ -580,7 +654,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 13:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b122ec38fcd0071f4fadc75e15600c8497832a85da34177e61fca6db267e0ac?w=800&ssl=1&quality=75"></div><p align="center"><em>卢秀燕星期五（12月25日）卸任台中市长时说，守护蓝天是她不会放下的承诺，未来仍愿为“台湾的蓝天”尽一份心力。 （自由时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b122ec38fcd0071f4fadc75e15600c8497832a85da34177e61fca6db267e0ac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>卢秀燕星期五（12月25日）卸任台中市长时说，守护蓝天是她不会放下的承诺，未来仍愿为“台湾的蓝天”尽一份心力。 （自由时报）</em></p>
 
 被视为国民党2028年总统大选热门人选的卢秀燕卸任台中市长时强调，守护蓝天是她不变的承诺，卸任后仍愿为“台湾的蓝天”尽一份心力。
 
@@ -594,7 +668,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e&q=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99&q=75"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
 
 蓝色是国民党的代表色。在卢秀燕卸任后的政治动向备受关注之际，这番话也引发外界对她参选总统的联想。
 
@@ -616,7 +690,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 13:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc15ed8ea40e936db0c63fb1f54917b6e47898ae48a10a82cbb0bd823f59d8cb?w=800&ssl=1&quality=75"></div><p align="center"><em>今年3月持刀翻墙闯入中国驻日大使馆的日本前陆上自卫队军官村田晃大，12月24日被判监一年半，缓刑四年。图为事发隔天（3月25日），一名日本警员在位于东京的中国驻日大使馆外站岗。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc15ed8ea40e936db0c63fb1f54917b6e47898ae48a10a82cbb0bd823f59d8cb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年3月持刀翻墙闯入中国驻日大使馆的日本前陆上自卫队军官村田晃大，12月24日被判监一年半，缓刑四年。图为事发隔天（3月25日），一名日本警员在位于东京的中国驻日大使馆外站岗。 （路透社）</em></p>
 
 日本前自卫队军官持刀闯入中国驻日大使馆被判缓刑后，中国官媒《环球时报》发表社评，批评日本政治和司法受到右翼思潮影响，并将日本当前的社会氛围与二战前军国主义盛行时期相提并论。
 
@@ -628,7 +702,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 现年24岁的村田晃大今年3月23日从宫崎县出发前往东京，隔天携带一把刀刃长约18公分的菜刀，翻墙闯入中国驻日大使馆，并威胁杀害使馆人员。案发时仍是现役军官的村田，今年8月被自卫队开除。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97c5ffa1281f7f547e66df634d085aa3e5b9abc42e50558ab7d45dd244b81634?w=800&ssl=1&quality=75"></div><p align="center"><em>持刀闯中国驻日使馆前军官被判监一年半缓刑四年 中国外交部批判决避重就轻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97c5ffa1281f7f547e66df634d085aa3e5b9abc42e50558ab7d45dd244b81634&q=75"></div><p align="center"><em>持刀闯中国驻日使馆前军官被判监一年半缓刑四年 中国外交部批判决避重就轻</em></p>
 
 综合日本时事通信社和富士新闻网报道，主审法官福岛直之指出，村田企图通过上述行径迫使中国政府改变对日外交立场，想法“自以为是”，他的行为也威胁到作为外交关系基础的使馆及工作人员的安全。
 
@@ -654,83 +728,59 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
-### 港媒：贸易休战延长敲定前 中美展开艰难谈判
+### 圣诞节也曾是禁忌？美国圣诞节的历史变迁
 
-*2026-12-25 12:32｜联合早报*
+*2026-12-25 16:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e665073735a4978e2203c74c4ed8a1fac8d3c1c652c5f388eebd32c43364855e?w=800&ssl=1&quality=75"></div><p align="center"><em>中美宣布将贸易休战延长半年后，香港媒体披露，两国高级官员此前在迈阿密就续约展开了一场“非常艰难的磋商”，休战协议一度濒临破裂。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442e3e41b16f20e7f0e21ea06df7ad6724a8e114223af4b56089cfda1cce84a1?w=800&ssl=1&quality=75"></div><p align="center"><em>12月23日，一名装扮成圣诞树的男子走在美国纽约街头。如今充满节庆气氛的圣诞节，直到1870年才正式成为美国联邦假日。 （法新社）</em></p>
 
-中美宣布将贸易休战延长半年后，香港媒体披露，两国高级官员此前在迈阿密就续约展开了一场“非常艰难的磋商”，休战协议一度濒临破裂。
+圣诞节如今是美国最重要的节日之一，但在美国殖民时期，庆祝圣诞节一度属于违法行为。17世纪，清教徒主导的马萨诸塞湾殖民地以宗教信仰和社会秩序为由，禁止民众庆祝圣诞节长达22年。
 
-美国财长贝森特与贸易代表格里尔星期三（12月23日）发表联合声明，宣布延长贸易休战。中国商务部星期四（24日）也在官网公告，根据两国元首上周在迈阿密会晤达成的共识，双方经贸团队同意将《中美吉隆坡经贸磋商联合安排》中的相关安排从明年1月10日延长至7月10日。
+英国《卫报》报道，马萨诸塞湾殖民地议会于1659年颁布圣诞节禁令，禁止民众以停工休假、举行宴会、打牌或掷骰子等方式庆祝，违者须缴付五先令罚款。禁令直至1681年才解除。
 
-香港《南华早报》星期四引述多名知情人士报道，中美高级官员一周前在迈阿密磋商续约时，美国正收紧晶片出口管制，双方在关键议题上迟迟未能取得进展，不满情绪加深，主要谈判代表之间的互信也受到削弱。
+美国普罗维登斯学院历史学教授韦默（Adrian Chastain Weimer）指出，清教主义是以《圣经》为核心的宗教运动。由于《圣经》并未明确记载耶稣的出生日期，清教徒认为，圣诞庆典更多源于异教的冬至习俗，而非基督教经典。
 
-这项贸易休战协议于2025年10月在韩国釜山达成，一年多来一直是稳定中美关系的重要支撑，也是两国元首之间“战略稳定”的重要象征。随着协议到期日临近，续约期限成为双方的一个分歧。
+哈佛大学神学院荣休教授霍尔（David Hall）说，清教徒希望恢复早期基督教的崇拜方式，并将后来融入教会的诸多仪式视为对宗教信仰的破坏。
 
-美国官员此前说，华盛顿倾向于短期续约，同时继续敦促北京增加稀土出口、扩大农产品采购。北京则希望将协议延长至特朗普任期结束。今年9月中国国家主席习近平对美国进行国事访问时，协议仅获延长两个月，美方当时称此举是为了设定“履约期”。
+除了宗教理念，当时圣诞节的庆祝方式也是清教徒抵制这一节日的重要原因。17世纪的欧洲，圣诞庆典往往伴随酗酒、赌博、暴力和破坏财物等行为，与今天强调家庭团聚的节日氛围截然不同。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=800&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b331cac13790b4469c0d767e06f9da6c4d354f5f2c52ec90c96f415285e520c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国批美国以“对等”为名重构以美为中心的贸易网络</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c09bb74c1fc12834bc5c07f78f6844e55b706eaec527fcc817d79787beefbcdb?w=800&ssl=1&quality=75"></div><p align="center"><em>物价上涨催生节俭风 日本圣诞蛋糕也从简</em></p>
 
-习近平与美国总统特朗普在迈阿密二十国集团（G20）峰会期间举行今年第四次会晤。知情人士说，会谈持续两个半小时，议题包括延长贸易休战及更广泛的双边关系。中方在磋商中对短期续约兴趣不大，令美方意外。
+美国米勒斯维尔大学历史学荣休教授布雷默（Francis Bremer）指出，清教徒反对的主要是圣诞庆典中的世俗放纵行为，而马萨诸塞湾殖民地是当时新英格兰地区唯一正式颁布圣诞禁令的清教徒殖民地。
 
-知情人士说，北京认为美国限制中国远程使用人工智能（AI）晶片，加上美国国会即将采取的行动，已“彻底破坏釜山休战协议的精神”。当时，美国国会议员正准备通过一揽子晶片出口管制法案，既要限制中国获取先进晶片，也要限制中国从第三国采购晶片制造设备。
+英国由清教徒主导的议会早在1647年就禁止庆祝圣诞节。1660年英国王室复辟后，国王查理二世恢复圣诞庆典，并向马萨诸塞湾殖民地施压，要求废除禁令。
 
-知情人士形容，北京的态度是“要延就延久一点，否则干脆别延”，以此让美国在谈判中处于被动。
+1681年，为缓和与英国王室的紧张关系，避免殖民地自治特许状遭撤销，马萨诸塞湾殖民地终于解除圣诞禁令，但查理二世后来仍收回了特许状。
 
-標籤：中美关系、习近平、特朗普、中美贸易
+尽管禁令解除，圣诞节在当地仍长期未获正式承认。直到1856年，即美国独立数十年后，马萨诸塞州才将圣诞节列为法定假日。1870年，圣诞节正式成为美国联邦假日。
 
+布雷默认为，这段历史反映了圣诞节宗教意义与世俗庆祝方式之间由来已久的分歧。当年抵制圣诞节的恰恰是一群虔诚的基督徒，只是他们并不认为12月25日具有特殊的宗教意义。
 
----
-### 被举报婚内出轨生子 江西村支书被免职
-
-*2026-12-25 12:31｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
-
-中国江西省一村支书被举报婚内出轨生子，官方通报称，涉事村支书已被免职。
-
-江西省高安市联合调查组星期四（12月24日）晚在微信公众号“高品高安”通报，近日网上有涉及该市黄沙岗镇横港村丁姓原党总支部书记的问题反映，市府已责成有关部门开展联合调查。
-
-经查，横港村丁姓党总支部书记已在今年7月被免职，9月已终止其高安市人大代表资格。目前，对丁姓原村支书的相关问题正在依规依纪依法处置中。
-
-据《新京报》报道，江西高安廖女士星期三（12月23日）反映，她今年8月起多次在网络举报高安市人大代表、丁姓横港村支书涉嫌出轨多名女子和婚外生育多名子女。廖女士称，她是该村支书的其中一名情人，和他育有三名子女，是三胞胎。
-
-丁姓原村支书星期四回复称，确实和廖女士有不当关系，但未育有小孩。
-
-据报道，去年11月，丁姓原村支书曾向法院起诉，请求判令三名非婚生子女由他抚养，经法院调节后，三名孩子由丁姓原村支书抚养，廖女士不需要支付抚养费并享有探视权。
-
-標籤：江西、出轨
+標籤：圣诞节、美国、宗教、禁令
 
 
 ---
-### 丰田汽车11月全球销量下滑7% 中国市场锐减22%
+### 日本政府网站遭黑客攻击 约30万人个人信息或外泄
 
-*2026-12-25 12:02｜联合早报*
+*2026-12-25 15:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3017ca16d824d6d4cb880097cec159c50a2cef4a6a84004214aaefd2405a3e8?w=800&ssl=1&quality=75"></div><p align="center"><em>日本车企丰田汽车公布的最新数据显示，丰田11月全球销量下滑7%，中国市场锐减22%。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae6429311f847ca5ee3dbbf667db577de0d8524449f48f56d7de05ea2101f59f?w=800&ssl=1&quality=75"></div>
 
-日本车企丰田汽车公布的最新数据显示，丰田11月全球销量下滑7%，中国市场锐减22%。
+日本当局正在调查黑客访问了哪些数据，以及有多少人受到影响，计划在查清情况后于明年1月恢复服务。 （路透社）
 
-据日本共同社报道，丰田汽车星期四（12月24日）公布的数据显示，公司11月全球销量为83万2301辆，较上年同期下滑7.6%，连续五个月同比减少。
+日本数字厅称，政府的“My Number”门户网站遭到黑客攻击，约30万人的个人编号、银行账户信息或其他个人资料可能已经泄露。
 
-在中东危机导致汽油价格飙升的背景下，燃油车在中国市场遭受冷遇，丰田持续陷入苦战。
+彭博社报道，上周六，有民众在使用该网站时遇到错误。数字厅随后发现系统遭到入侵，当天便暂停了相关服务，以防事态扩大。这个网站原本可以用来办理养老金、申请护照等业务。数字厅周五表示，可能泄露的信息包括姓名、银行账号和住址。目前已发现约1.1万个银行账号和9000个个人编号可能外泄。
 
-在全球销量中，海外销量减少7.1%至71万5596辆，连续10个月同比下滑。其中，在华销量大减22.%至12万零610辆。在美销量则由于销售店铺的营业天数减少而下降8.1%，为19万5508辆。
+数字厅正在调查黑客访问了哪些数据，以及有多少人受到影响，计划在查清情况后于明年1月恢复服务。网站暂停期间，有需要的民众可以前往当地政府办事处，或通过邮寄方式提交申请。
 
-日本国内销量减少10.4%至11万6705辆。小型SUV“RAIZE”部分改良带来的车型切换影响了销售。
+“My Number”是日本的个人编号制度。每位居民都有一个独一无二的12位编号，用于办理税务、医疗等业务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f0431f35fa0f10fbc0c7e4639bf1933b7fe4528815967eff1e7746674504ca1?w=800&ssl=1&quality=75"></div><p align="center"><em>日产汽车据报重启与本田合并谈判 周四一度涨近15％</em></p>
+这是日本今年发生的又一起网络攻击事件。随着人工智能被用于发起网络攻击，日本的网络安全也面临更大压力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc584f9fafbf0ae956796059a2e73ed27b5ebfdd468be4db011879d98b71ecc1?w=800&ssl=1&quality=75"></div><p align="center"><em>丰田回应向日产注资传闻 称目前未考虑任何资本联盟</em></p>
-
-丰田的全球产量为83万4313辆，同比增长1.5%，时隔四个月转增。海外产量为53万9555辆，减少4.3%，连续七个月下滑。在华产量减少27.4%至10万5853辆，在美产量减少1.3%至10万6545辆。
-
-日本国内产量为29万4758辆，增长14.2%。这主要得益于工厂开工天数增加，以及去年由于SUV“RAV4”车型切换压低了生产水平带来的基数效应。
-
-標籤：日本、汽车、丰田
+標籤：日本、黑客、网络袭击
 
 
 ---
@@ -919,52 +969,6 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 气温方面，悉尼周五最高预计仅21摄氏度（约70华氏度），为2007年以来最冷的圣诞节，部分地区降雨量预计可达100毫米（约3.9英寸）。
 
 標籤：悉尼、海滩、风暴
-
-
----
-### 特朗普：乌克兰将很快获得美“爱国者”导弹
-
-*2026-12-25 09:37｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee51e7ff13d00f41bae0ffb164946c7c95c6ee3f257dae23cce3e214bed0c09e?w=800&ssl=1&quality=75"></div>
-
-美国总统特朗普周四宣称，乌克兰将很快获得美制爱国者防空导弹。图为12月15日，驻韩美军在韩国参加综合战斗指挥训练时部署的爱国者导弹。 （彭博社）
-
-美国总统特朗普周四说，乌克兰将通过北约盟友接收一批新的美国“爱国者”防空导弹，并称基辅目前“迫切”需要这类拦截装备。
-
-特朗普星期四（12月24日）在佛罗里达州海湖庄园回应彭博社记者提问时说，美国将把导弹运往欧洲和北约，由北约出资购买，再设法向乌方提供爱国者系统。
-
-此前数日，俄罗斯对乌克兰发动大规模无人机与导弹袭击，包括基辅在内的多地受损严重。美制爱国者系统是基辅防御俄罗斯弹道导弹最有效的手段。
-
-乌克兰总统泽连斯基曾批评华盛顿延缓防空补给。据知情人士透露，他与特朗普本周早些时候的通话氛围比本月早些时候更积极。泽连斯基随后表示，乌克兰将很快收到拦截弹。
-
-与此同时，俄乌双方正在执行由特朗普斡旋的两天圣诞停火协议。双方都称停火大体得到维持，但泽连斯基指称前线附近仍出现违规情况，克里姆林宫则反对乌方延长停火的诉求。
-
-標籤：特朗普、俄乌战争、导弹、乌克兰
-
-
----
-### 特朗普称已签无烟煤100%关税令 贸易伙伴设上限
-
-*2026-12-25 09:03｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7b28f7481c289eb3a9bccbd7f996ecacffefb382cce898b93f94a93c6f8a156?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普12月24日宣称，已正式签署进口无烟煤100%关税文件，显示关税战范围进一步扩大。 （路透社档案照片）</em></p>
-
-美国总统特朗普星期四（12月24日）在社媒平台Truth Social发文说，已正式签署对进口无烟煤（anthracite coal）征收100%关税的文件，称此举将带动美国煤矿繁荣发展，同时强化国家安全，并向美国煤矿工人致以节日问候。
-
-特朗普早在12月21日便预告这项措施。白宫随后发布的总统公告显示，新关税将于美东时间1月11日凌晨12时01分（新加坡时间1月11日下午1时01分）生效，且是在不少国家现有关税基础上的叠加征收。
-
-这项措施依据《1962年贸易扩展法》第232条，在商务部完成调查后推出。公告指称，美国本土拥有充足的高品位无烟煤资源，但“不公平的低价外国进口”近几年显著攀升，持续渗透美国市场，危及与国内炼钢相关的国家安全。
-
-不过，税率并非“一刀切”。按照既有贸易协定约定的上限，日本、韩国、台湾、瑞士、列支敦士登及欧盟成员国的无烟煤进口关税，连同现有关税在内的综合上限为15%，英国则为10%。相比之下，秘鲁和中国等未获豁免上限的主要供应方将面临更高税负冲击。
-
-公告同时授权美国商务部长卢特尼克与贸易代表格里尔推进对外谈判。若180天内未能达成协议，或协议未能有效落实，美方保留采取进一步措施的空间。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0782ee2bfa45c624c25649c283bb41a65e5da02a987ce62701d4d4ec1e02f51?w=800&ssl=1&quality=75"></div><p align="center"><em>美加“关税战”升温 特朗普在美国面临强烈反弹</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236?w=800&ssl=1&quality=75"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
-
-標籤：特朗普、关税、煤炭
 
 
 ---

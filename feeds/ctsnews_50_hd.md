@@ -1,20 +1,22 @@
-### 藍白合一半！　藍「陳葉配」奪北市議會正副龍頭寶座 - 政治
+### 北美院線票房睽違7年破百億　台灣創疫情後新高 - 娛樂
 
-*2026-12-25 14:55｜華視新聞網*
+*2026-12-25 16:10｜華視新聞網*
 
-藍白合一半！ 藍「陳葉配」奪北市議會正副龍頭寶座
+北美院線票房睽違7年破百億 台灣創疫情後新高
 
-台北市議會議員宣誓就職典禮今（25）日登場，重頭戲是正副議長選舉投票，由於藍白在議長人選上達成合作，聯手投出36票，讓國民黨籍的陳炳甫在第一輪就無懸念當選。但藍白合一半，副議長部分民眾黨自推人選，藍營葉林傳無法第一輪就過半勝出，但第二輪還是以席次優勢出線。不過中間還有小插曲，第一輪副議長投票，無黨籍徐立信一度投給民進黨洪健益，讓洪健益開玩笑高喊要跟孫女說，「阿公當選未遂」。
+最近兩部重量級續集大片年末正面交鋒，不只帶動北美締造影史最賣座的週末，年度票房更睽違7年，首度突破百億美元大關！台灣今年的院線票房也已來到新台幣81億元，再創疫情後新高。而帶動這波院線復甦的其中一大關鍵，恰恰就是從小習慣數位娛樂的年輕世代。
 
-國民黨的「陳葉配」，台北市議員陳炳甫、葉林傳成功當選北市議會正副議長，但相對陳炳甫拿到民眾黨6票，白營在副議長部分自推張志豪，葉林傳第一輪沒拿過半票數，副議長部分無黨籍徐立信，還一度投給民進黨洪健益。
+頭上戴著末日面具，美國加州洛杉磯酋長戲院外頭早早就排起了長長人龍，大家迫不及待，因為這可不是普通的週末，一頭是超級英雄跨宇宙集結，另一頭是科幻史詩最終章，沙丘末日兩部年度重量級大片，同日上映正面交鋒，直接帶動北美整體週末票房，飆破4.6億美元衝破影史紀錄。
 
-台北市議員(民)洪健益說：「我破圈了，有一票，徐立信。」民進黨台北市議員說：「哈哈哈哈，哇。」台北市議員(無)徐立信VS.台北市議員(民)洪婉臻說：「(謝謝，謝謝你)。」台北市議員(民)洪健益說：「(跟孫女說)阿公當選未遂。」
+洛杉磯影迷Casey Dalton說：「這將會是個電影盛宴般的週末，我很高興電影又讓大家重返戲院。」這股耶誕檔期的觀影熱潮，也讓北美年度票房在當地時間22日，一舉跨過百億美元大關。
 
-儘管藍白合一半，最終國民黨沒有懸念拿下正副議長，陳炳甫第一輪36票當選台北市議會龍頭，葉林傳第二輪爭取回徐立信的一票30票贏得副議長，不過其實一早還是在君悅飯店開黨團大會叮嚀投票須知。
+而這可是疫情爆發以來，過去整整7年都沒出現過的驚人數字，即便是票房表現最亮眼的2023年，全年票房也還不到90億美元，而今年甚至還沒結束，票房就已經比去年同期成長約兩成，就算考量電影票價上漲，美國兩大連鎖影城，今年前9個月的平均票價，分別上漲約3%和5%，但實際觀影人次卻分別成長近17%和12%。
 
-但戰鬥藍領袖趙少康還在節目上爆料，有參選人用金錢綁定部分市議員，質疑是賄選買票並喊話檢調介入調查，台北市議員(國)游淑慧說：「我也有特別跟趙先生說，你這樣子就是我們會很難，很難做人，跟他開玩笑，他(說)也是就是，只是在節目上這樣子講一句而已，雙方的黨紀都是非常嚴明的，就是團進團出，所以不存在什麼一些利益的行為。」
+從暑假檔期的奧德賽、蜘蛛人，到堪稱今年影壇一大驚喜的小成本恐怖片愛你致死不渝，各類型電影接連締造票房佳績，今年全球院線總票房預估上看355億美元，而這股觀影熱潮也反映在台灣，2026全台累積票房已突破新台幣81億元，提前超越去年全年成績再創疫情後新高。
 
-藍營議員大力澄清，如今議員宣誓就職議會開議，由掌握席次多數的國民黨坐上龍頭寶座，新會期新氣象議場動向受到關注。
+電影產業分析機構執行長Stan Ruszkowski說：「年輕世代今年確實走進了電影院，他們是2026年成功的一大關鍵，而且不只是Z世代，年長世代也持續進場觀影。」
+
+出乎意料的是，這波院線復甦的主力其實是年輕世代，根據美國戲院產業協會的調查，Z世代過去一年平均進戲院6.2次，比2022年增加了35%，也證明即便在串流當道的年代，大銀幕的魅力依舊不減。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -24,43 +26,11 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113505.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111275.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113816.jpg"></div>
 
-標籤：台北市、議長、葉林傳、陳炳甫、藍白合
-
-
----
-### 因戰火停辦3年　伯利恆首恢復大規模耶誕活動 - 國際
-
-*2026-12-25 14:50｜華視新聞網*
-
-因戰火停辦3年 伯利恆首恢復大規模耶誕活動
-
-耶誕節凌晨，在以色列耶路撒冷拉丁禮宗主教皮札巴拉的帶領下，許多信眾參與在約旦河西岸伯利恆城舉行的彌撒。多位巴勒斯坦官員也出席了這場子夜彌撒，其中包括巴勒斯坦副總統謝赫。
-
-伯利恆被基督徒視為耶穌誕生的聖地，但是過去三年因為加薩戰火肆虐，未能舉辦大規模的耶誕慶祝活動。許多民眾表達對和平的渴望，然而以哈整體局勢仍然處於停火框架脆弱狀態，以色列國內對於艾森科特新政府的抗議也在持續當中，為整體情勢增添新的不確定性。
-
-耶路撒冷拉丁禮宗主教皮札巴拉說：「瑪利亞和約瑟正在旅途中，牧羊人在深夜啟程，賢士從東方出發，不久後，聖家也被迫離開伯利恆，往埃及避難，在耶誕故事中，每個人都在移動，似乎沒有人會在同一個地方停留太久。」
-
-標籤：耶誕節、以色列、伯利恆、皮札巴拉
-
-
----
-### 加拿大吊橋變身耶誕仙境　百萬燈海點亮峽谷 - 國際
-
-*2026-12-25 14:50｜華視新聞網*
-
-加拿大吊橋變身耶誕仙境 百萬燈海點亮峽谷
-
-每年到了冬天，加拿大北溫哥華市的卡比蘭努吊橋公園，就會多了上百萬盞耶誕燈的裝飾，形成「峽谷耶誕燈」的奇特景緻，搖身一變成為冬季觀光勝地。
-
-峽谷耶誕燈從11月20日點亮，會持續至2027年1月10日。民眾表示，踩著吊橋看燈時，需要隨時注意吊橋搖晃，因為一時沒走穩就可能跌倒，如果還想拿手機捕捉走吊橋的過程，也要注意手機掉落峽谷的風險。
-
-除了主吊橋外，連接高聳樹木的樹頂步道更被佈置成不同主題的燈光，每走一步再回頭，都有不同的驚喜。
-
-標籤：吊橋、加拿大、耶誕節、卡比蘭努吊橋公園
+標籤：蜘蛛人、沙丘、電影、美國、好萊塢、票房、奧德賽、愛你致死不渝
 
 
 ---
@@ -184,7 +154,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115767.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115252.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
 
 標籤：連任、高雄市議會、康裕成、高雄市議長
 
@@ -216,7 +186,7 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/25/88/6a/ae/25886aaed0f2255d8dab55c06e589219.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2F88%2F6a%2Fae%2F25886aaed0f2255d8dab55c06e589219.webp&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114663.jpg"></div>
 
@@ -424,6 +394,56 @@
 
 
 ---
+### 藍白合一半！　藍「陳葉配」奪北市議會正副龍頭寶座 - 政治
+
+*2026-12-25 14:55｜華視新聞網*
+
+藍白合一半！ 藍「陳葉配」奪北市議會正副龍頭寶座
+
+台北市議會議員宣誓就職典禮今（25）日登場，重頭戲是正副議長選舉投票，由於藍白在議長人選上達成合作，聯手投出36票，讓國民黨籍的陳炳甫在第一輪就無懸念當選。但藍白合一半，副議長部分民眾黨自推人選，藍營葉林傳無法第一輪就過半勝出，但第二輪還是以席次優勢出線。不過中間還有小插曲，第一輪副議長投票，無黨籍徐立信一度投給民進黨洪健益，讓洪健益開玩笑高喊要跟孫女說，「阿公當選未遂」。
+
+國民黨的「陳葉配」，台北市議員陳炳甫、葉林傳成功當選北市議會正副議長，但相對陳炳甫拿到民眾黨6票，白營在副議長部分自推張志豪，葉林傳第一輪沒拿過半票數，副議長部分無黨籍徐立信，還一度投給民進黨洪健益。
+
+台北市議員(民)洪健益說：「我破圈了，有一票，徐立信。」民進黨台北市議員說：「哈哈哈哈，哇。」台北市議員(無)徐立信VS.台北市議員(民)洪婉臻說：「(謝謝，謝謝你)。」台北市議員(民)洪健益說：「(跟孫女說)阿公當選未遂。」
+
+儘管藍白合一半，最終國民黨沒有懸念拿下正副議長，陳炳甫第一輪36票當選台北市議會龍頭，葉林傳第二輪爭取回徐立信的一票30票贏得副議長，不過其實一早還是在君悅飯店開黨團大會叮嚀投票須知。
+
+但戰鬥藍領袖趙少康還在節目上爆料，有參選人用金錢綁定部分市議員，質疑是賄選買票並喊話檢調介入調查，台北市議員(國)游淑慧說：「我也有特別跟趙先生說，你這樣子就是我們會很難，很難做人，跟他開玩笑，他(說)也是就是，只是在節目上這樣子講一句而已，雙方的黨紀都是非常嚴明的，就是團進團出，所以不存在什麼一些利益的行為。」
+
+藍營議員大力澄清，如今議員宣誓就職議會開議，由掌握席次多數的國民黨坐上龍頭寶座，新會期新氣象議場動向受到關注。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111275.jpg"></div>
+
+標籤：台北市、議長、葉林傳、陳炳甫、藍白合
+
+
+---
+### 因戰火停辦3年　伯利恆首恢復大規模耶誕活動 - 國際
+
+*2026-12-25 14:50｜華視新聞網*
+
+因戰火停辦3年 伯利恆首恢復大規模耶誕活動
+
+耶誕節凌晨，在以色列耶路撒冷拉丁禮宗主教皮札巴拉的帶領下，許多信眾參與在約旦河西岸伯利恆城舉行的彌撒。多位巴勒斯坦官員也出席了這場子夜彌撒，其中包括巴勒斯坦副總統謝赫。
+
+伯利恆被基督徒視為耶穌誕生的聖地，但是過去三年因為加薩戰火肆虐，未能舉辦大規模的耶誕慶祝活動。許多民眾表達對和平的渴望，然而以哈整體局勢仍然處於停火框架脆弱狀態，以色列國內對於艾森科特新政府的抗議也在持續當中，為整體情勢增添新的不確定性。
+
+耶路撒冷拉丁禮宗主教皮札巴拉說：「瑪利亞和約瑟正在旅途中，牧羊人在深夜啟程，賢士從東方出發，不久後，聖家也被迫離開伯利恆，往埃及避難，在耶誕故事中，每個人都在移動，似乎沒有人會在同一個地方停留太久。」
+
+標籤：耶誕節、以色列、伯利恆、皮札巴拉
+
+
+---
 ### 台北101點燈致敬警察　賈永婕：願每次出勤平安回家 - 綜合
 
 *2026-12-24 22:00｜華視新聞網*
@@ -435,18 +455,6 @@
 除了101點燈向警察致意,賈永婕發文喊話，「有些敬意，我們用行動表達」，謝謝警察一直站在最前線。願每一次出勤，都能平安回家。
 
 標籤：賈永婕、警察、點燈、台北101
-
-
----
-### 「不是所有付出都值得」　曾馨瑩平安夜突發長文引關注 - 娛樂
-
-*2026-12-25 09:05｜華視新聞網*
-
-「不是所有付出都值得」 曾馨瑩平安夜突發長文引關注
-
-昨(24)日晚平安夜，鴻海創辦人郭台銘妻子曾馨瑩也發文，感性回顧過去一年。曾馨瑩在社群平台寫到，這一年「有心碎，有失望，有不為人知的委屈，也有跌跌撞撞的成長。」還表示，不是所有付出都值得。她說，這些過程讓她學會放下跟看淡，也更懂得珍惜自己。曾馨瑩在最後還祝福自己與3個孩子平安，也送上耶誕祝福，但整篇發文隻字未提郭台銘。
-
-標籤：郭台銘、曾馨瑩、發文
 
 
 ---
@@ -558,9 +566,9 @@ Team Taiwan的現任主帥高志綱不把話說死。明年3月的台日交流�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115708.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -570,19 +578,19 @@ Team Taiwan的現任主帥高志綱不把話說死。明年3月的台日交流�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -592,11 +600,11 @@ Team Taiwan的現任主帥高志綱不把話說死。明年3月的台日交流�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -678,7 +686,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
 

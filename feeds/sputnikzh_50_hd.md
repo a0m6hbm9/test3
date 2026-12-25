@@ -44,7 +44,7 @@ LiveInternet counter /LiveInternet
 
 郭嘉昆指出，日方这一行径公然践踏人类良知，挑战文明底线，同美化纳粹的言行一样，必然会遭到各国共同抵制。否认历史就意味着重犯，我们敦促日方正视历史，反思纠错，不要继续失信于周边邻国和国际社会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102347/30/1023473063_0:129:1000:529_1920x0_80_0_0_a20f8619c5e8b48a8c21176f1b0c8b53.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本将加大对驻日美军基地的财政支持 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102347/30/1023473063_0:129:1000:529_1920x0_80_0_0_8a240e25c245e04cdf083adc9d1b72a9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本将加大对驻日美军基地的财政支持 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：中国外交部、日本、军事化、菲律宾、历史
 
@@ -808,7 +808,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -820,7 +820,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Alexey Malgavko
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102773/61/1027736174_0:31:1100:650_1920x0_80_0_0_9434a9bd5efe3b6126a1f436dbbc1d63.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副总理：克里米亚大桥修复工作全速推进 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102773/61/1027736174_0:31:1100:650_1920x0_80_0_0_36904290c9e20c6ad74e77aa2c24b2bb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副总理：克里米亚大桥修复工作全速推进 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯副总理马拉特·胡斯努林向俄罗斯卫星通讯社表示，克里米亚大桥修复工作正在全速进行。
 
@@ -1168,7 +1168,7 @@ LiveInternet counter /LiveInternet
 ---
 ### 中国外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制
 
-*2026-12-25 16:00｜俄罗斯卫星通讯社*
+*2026-12-25 16:00｜更新：2026-12-25 16:18｜俄罗斯卫星通讯社*
 
 俄罗斯卫星通讯社北京12月25日电 中国外交部发言人郭嘉昆12月25日在例行记者会上表示，中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地生效，落地实施，否则中方必将坚决反制。
 
@@ -1292,7 +1292,7 @@ LiveInternet counter /LiveInternet
 
 报道称，12月24日22时27分，中国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。遥感五十一号01-03星主要用于科学试验、电磁环境探测等领域。这次任务是长征系列运载火箭的第689次飞行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/19/1074812905_0:0:2275:1279_1920x0_80_0_0_a3328cb5ec267816527be8fc4aa1cda0.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国成功发射遥感五十一号01-03星 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/19/1074812905_0:0:2275:1279_1920x0_80_0_0_6365ba4c34078ce2fba71ef095dbf23b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国成功发射遥感五十一号01-03星 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 据央视新闻报道，12月24日，中国在西昌卫星发射中心成功发射遥感五十一号01-03星。
 

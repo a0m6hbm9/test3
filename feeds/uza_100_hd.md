@@ -1,3 +1,43 @@
+### 沙夫卡特·米尔济约耶夫强调，必须建立从幼儿园到高校的统一教育和培养链条
+
+*2026-12-25 12:45｜Sherzod Isayev*
+
+我国总统强调，伟大百科全书式学者优素福·哈斯·哈吉卜一千年前所说的“学习带来福气，知识带来荣耀，人因这两者而伟大”这句话，今天仍未失去意义。
+
+
+---
+### 乌兹别克斯坦历史上首次进入收入高于平均水平的国家行列
+
+*2026-12-25 12:36｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
+### 科研机构将每两年在国际专家参与下接受一次科学审计。
+
+*2026-12-25 13:00｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
+### 乌兹别克斯坦正从原料销售国转变为成品和民族品牌出口国
+
+*2026-12-25 13:25｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
+### 乌兹别克斯坦将启动国际黄金交易所、黄金储存库和成色实验室
+
+*2026-12-25 13:21｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
 ### 总统与贾沃希尔·辛达罗夫及其亲属一同进入咨文发表现场
 
 *2026-12-25 11:55｜Sherzod Isayev*
@@ -11,42 +51,6 @@
 *2026-12-25 11:42｜Sherzod Isayev*
 
 我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
-
-
----
-### 乌兹别克斯坦与土库曼斯坦领导人通电话
-
-*2026-12-24 18:25｜Sherzod Isayev*
-
-12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
-
-
----
-### 乌兹别克斯坦总统接见了伊朗外交部长
-
-*2026-12-24 19:55｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
-
-
----
-### 在我国总统倡议下，建立了与各政党的协商机制
-
-*2026-12-23 23:58｜Sherzod Isayev*
-
-12月23日，沙夫卡特·米尔济约耶夫总统与最高会议各院及各政党领导人举行了会晤。
-
-
----
-### 已审议卡什卡达里亚州2027年发展规划
-
-*2026-12-24 02:46｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统主持召开了关于加快卡什卡达里亚州经济发展、扩大投资和提高居民收入的措施会议。
 
 
 ---
@@ -136,32 +140,6 @@
 
 
 ---
-### 2027年会出现自我完善的人工智能吗？
-
-*2026-12-24 21:30｜Sherzod Isayev*
-
-美国“Anthropic”公司预测，到2027年中期将出现无需人类参与即可自我创建和自我完善的AI系统。“Financial Times”对此进行了报道。该报指出，公司强调到明年夏天，递归自我改进（RSI）技术将能够创造出可在无人监督下运行的AI模型。
-
-
----
-### 以色列义务兵役将延长至三年
-
-*2026-12-24 20:55｜Sherzod Isayev*
-
-以色列国防部长阿维格多·利伯曼宣布了将义务兵役延长至三年的计划。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/04/10/44/Ld1OjfEmfld8qhD59NBZZWDJ2FDe0qhF_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国将停止对以色列的军事援助吗？</em></p>
-
-
----
-### 职业拳击：梅利库济耶夫与哈萨克斯坦选手阿利姆哈努利之间会举行比赛吗？
-
-*2026-12-24 11:15｜Sherzod Isayev*
-
-在职业拳击WBA超中量级，现任世界冠军墨西哥人海梅·蒙吉亚与我国同胞别克捷米尔·梅利库济耶夫之间，必须于明年3月13日在美国拉斯维加斯举行强制冠军腰带争夺战。
-
-
----
 ### G20峰会上的倡议是迈向经济发展的又一重要步骤
 
 *2026-12-17 09:48｜Sherzod Isayev*
@@ -192,7 +170,7 @@
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -252,7 +230,7 @@
 
 根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/03/20/08/qmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75"></div>
 
 乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
@@ -290,7 +268,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/f62261cc4ccc4a54e4c3e39e7b78e389_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/b53180aec22b9c3541b8cd29c77273be_low.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -334,6 +312,42 @@
 
 
 ---
+### 乌兹别克斯坦总统接见了伊朗外交部长
+
+*2026-12-24 19:55｜Sherzod Isayev*
+
+乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+
+
+---
+### 乌兹别克斯坦与土库曼斯坦领导人通电话
+
+*2026-12-24 18:25｜Sherzod Isayev*
+
+12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+
+
+---
+### 已审议卡什卡达里亚州2027年发展规划
+
+*2026-12-24 02:46｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统主持召开了关于加快卡什卡达里亚州经济发展、扩大投资和提高居民收入的措施会议。
+
+
+---
+### 在我国总统倡议下，建立了与各政党的协商机制
+
+*2026-12-23 23:58｜Sherzod Isayev*
+
+12月23日，沙夫卡特·米尔济约耶夫总统与最高会议各院及各政党领导人举行了会晤。
+
+
+---
 ### 乌兹别克斯坦—塔吉克斯坦：合作在战略伙伴与同盟精神下持续发展
 
 *2026-12-16 17:55｜Sherzod Isayev*
@@ -374,46 +388,6 @@
 
 
 ---
-### 乌兹别克斯坦总统在二十国集团峰会上提出一系列倡议
-
-*2026-12-15 02:44｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫正在迈阿密市出席由美国总统唐纳德·特朗普主持的二十国集团峰会。
-
-
----
-### 乌兹别克斯坦总统出席了G20峰会开幕式
-
-*2026-12-14 23:30｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月14日出席了在佛罗里达州多拉尔市特朗普国家多拉尔迈阿密综合体举行的二十国集团（G20）峰会开幕式。
-
-
----
-### 乌兹别克斯坦总统讨论了进一步加强与美国战略伙伴关系的问题
-
-*2026-12-14 06:13｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在迈阿密市与美国商务部长霍华德·卢特尼克举行了会谈。
-
-
----
-### 国家元首与“Aspect Holdings”公司讨论了合作前景
-
-*2026-12-14 03:20｜Sherzod Isayev*
-
-在对美国进行工作访问的商业日程框架内，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫接见了“Aspect Holdings”公司创始人兼董事长亚历克斯·克兰伯格。
-
-
----
-### 乌兹别克斯坦总统接见了“Honeywell”公司负责人
-
-*2026-12-14 02:57｜Sherzod Isayev*
-
-乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在访问迈阿密市期间，接见了“Honeywell”公司董事会主席兼首席执行官维马尔·卡普尔。
-
-
----
 ### 欧安组织：国际经验将服务于乌兹别克斯坦模式
 
 *2026-12-23 19:20｜Sherzod Isayev*
@@ -444,7 +418,7 @@
 
 在近期开展的监督检查中，全国各地的建筑、住房和饮用水设施发现了违反生态规定的行为。数百项工程被叫停，并下达了整改要求。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/04/08/14/34/B72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F04%2F08%2F14%2F34%2FB72Mw9aOZs9nN1n3SpNn0Bc4WP0y4d40_low.jpg&q=75"></div><p align="center"><em>在乌兹别克斯坦，绿地减少了不到 8%</em></p>
 
 
 ---
@@ -470,7 +444,7 @@
 
 在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/03/30/16/18/jdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
 
 
 ---
@@ -648,7 +622,7 @@
 
 我国正在实施的大规模改革旨在开放经济、发展创业、营造有利于外国投资的环境以及提高人民福祉。尤其是在我国国家元首的倡议下，突厥语系国家之间的友好、兄弟情谊和战略伙伴关系提升到了新的水平。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2024/11/01/00/28/YvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F11%2F01%2F00%2F28%2FYvqLuvpITftVtKIINV6bl1UaghHsMrKe_low.jpg&q=75"></div><p align="center"><em>高效项目正在成为纳沃伊地区经济的支柱</em></p>
 
 
 ---
@@ -666,7 +640,7 @@
 
 纳沃伊州努罗塔区区长阿扎马特·法伊济耶夫会见了中国投资者肖义库。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/06/03/16/01/DBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F03%2F16%2F01%2FDBDvVDp9uVyHx91qeFOA94wdy9pir6Uo_low.jpg&q=75"></div><p align="center"><em>讨论了新的投资项目</em></p>
 
 
 ---
@@ -700,7 +674,7 @@
 
 穆巴拉克区公民K·赛义多夫名下，因一块其已未使用且早已归还区政府储备基金的土地，被核算出超过13.34亿索姆的税款欠款。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/02/12/12/42/CInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F02%2F12%2F12%2F42%2FCInFwqbY7mOCCX0eUgVcXwYL0I8oTUUp_low.jpg&q=75"></div><p align="center"><em>对不守纪律的纳税人进行了一项实验</em></p>
 
 
 ---
@@ -742,7 +716,7 @@
 
 乌兹别克斯坦中央银行发行了一套特别的纪念币，以纪念该国独立35周年。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/09/26/rdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F26%2Frdh0yvWdNCQwVutuKh9VA4JCx2Axkzs3_low.webp&q=75"></div>
 
 独立体现在人们的生活中，体现在年轻人的抱负中，体现在企业家的进取精神中，体现在科学家的探索中，体现在运动员的胜利中……
 
@@ -761,8 +735,6 @@
 *2026-08-22 22:00｜Sherzod Isayev*
 
 金价上涨显著增加了乌兹别克斯坦的国际储备。然而，贵金属价格的急剧下跌可能会对该国的储备和出口收入产生负面影响。惠誉评级已将乌兹别克斯坦列为最易受金价波动影响的国家之一。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/05/17/10/iCPQ29UnI3AzZZC9efFdEZPSrqxrJs53_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>来自合作伙伴——新乌兹别克斯坦的信息</em></p>
 
 
 ---
@@ -850,4 +822,26 @@
 
 数字技术部长谢尔佐德·谢尔马托夫会见了网络安全公司 Group-IB 的领导层。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/04/17/38/ctZWJSeJq2D55WsYXlr3x9WCuOwdOztV_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦扩大全球数字化转型合作</em></p>
+
+---
+### IT园区服务出口额超过1.91亿美元
+
+*2026-05-26 12:25｜Sherzod Isayev*
+
+据国家统计委员会统计，2026年1月至3月，IT园区参与者的服务出口额达1.918亿美元。
+
+
+---
+### 乌兹别克斯坦在日本展示其信息技术改革
+
+*2026-05-06 20:55｜Sherzod Isayev*
+
+作为在日本举行的 GovTech Tokyo 2026 论坛的一部分，乌兹别克斯坦在信息和通信技术、数字化转型、人工智能和公共行政系统现代化等领域正在进行的改革得到了展示。
+
+
+---
+### 乌兹别克斯坦扩大全球数字化转型合作
+
+*2026-05-04 20:50｜Sherzod Isayev*
+
+在亚洲开发银行理事会第 59 届年会期间，数字技术部长谢尔佐德·谢尔马托夫参加了题为“连接亚太：实现包容性和可信赖增长的数字高速公路”的会议。

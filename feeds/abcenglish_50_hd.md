@@ -1,3 +1,13 @@
+### How Australians are spending Christmas Day
+
+*2026-12-25 08:21｜Susan Oong*
+
+From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.
+
+標籤：Christmas、Holidays、Religious Festivals
+
+
+---
 ### Power outages, flood rescues in wild Chistmas Day weather for NSW
 
 *2026-12-25 07:24*
@@ -118,7 +128,7 @@ Declan McConchie wants the Australian government to formally declare the Reko Di
 
 
 ---
-### Christmas Day national weather forecast: NSW pummelled by wild weather, Perth swelters
+### Christmas Day brings mixed bag of weather across Australia
 
 *2026-12-24 22:30*
 
@@ -235,13 +245,3 @@ Ukraine and Russia have accused each other of breaking a holiday ceasefire just 
 A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
 
 標籤：Air Transport Industry、Air Incidents
-
-
----
-### Friendships, fathers and sons – Caliban's Sydney-Hobart journey
-
-*2026-12-24 18:30｜Andrew McGarry*
-
-Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.
-
-標籤：Sailing、Sport
