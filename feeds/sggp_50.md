@@ -260,7 +260,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 在此基础上，阮福禄副书记要求卫生部门紧扣第72号《决议》，着力延长人均预期寿命、提高健康水平、减轻患者医疗费用，全面推进数字化转型，提升医疗服务质量。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9689-8305.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9689-8305.jpeg"></div>
 
 党中央委员、胡志明市委副书记、市越南祖国阵线委员会主席阮福禄在会上发表指导讲话。光辉摄
 

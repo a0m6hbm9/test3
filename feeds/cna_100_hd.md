@@ -626,7 +626,7 @@ IEA指出，這場持續中的危機正促使各國推動一系列長期政策�
 
 *2026-12-25 16:05｜更新：2026-12-25 16:36｜李雅雯*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x2925_wmky_91374926867512_202612190004000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x2925_wmky_91374926867512_202612190004000000.jpg&q=75"></div><p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。（中央社檔案照片）</em></p>
 
 （中央社記者 李雅雯 上海25日電）中國公民、華裔廚師梁傑財在紐約遇襲身亡。家屬代表、梁傑財表親吳繼明表示，家屬將陸續返回中國廣東恩平，當面告知75歲梁母噩耗；規劃以梁傑財名義成立非營利基金會。
 
@@ -1200,7 +1200,7 @@ IEA指出，這場持續中的危機正促使各國推動一系列長期政策�
 
 *2026-12-25 18:01｜更新：2026-12-25 20:21｜洪培英*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/863x1282_wmkn_09495842858_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。（圖取自NASA網頁nasa.gov）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F863x1282_wmkn_09495842858_0.jpg&q=75"></div><p align="center"><em>美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。（圖取自NASA網頁nasa.gov）</em></p>
 
 （中央社華盛頓24日綜合外電報導）美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。
 
@@ -1220,7 +1220,7 @@ NASA補充：「這些亮度變化雖然可透過望遠鏡偵測，但變化幅�
 
 NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名為「雪天使」（Snow Angel）的影像。（編譯： 洪培英 ）1151225
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/864x627_wmkn_349228712190_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>NASA於耶誕節當天分享名為「雪天使」（Snow Angel）的影像。（圖取自NASA網頁nasa.gov）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F864x627_wmkn_349228712190_0.jpg&q=75"></div><p align="center"><em>NASA於耶誕節當天分享名為「雪天使」（Snow Angel）的影像。（圖取自NASA網頁nasa.gov）</em></p>
 
 標籤：美國國家航空暨太空總署
 
@@ -1230,7 +1230,7 @@ NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名�
 
 *2026-12-25 16:29｜更新：2026-12-25 17:19｜施施*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1125_wmkn_24171937233950_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。（圖取自x.com/nitarshan）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1125_wmkn_24171937233950_0.jpg&q=75"></div><p align="center"><em>1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。（圖取自x.com/nitarshan）</em></p>
 
 （中央社紐約24日綜合外電報導）1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。這個細節近60年來一直未被發現，如今透過人工智慧（AI）才得以揭曉。
 
@@ -1242,7 +1242,7 @@ NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名�
 
 阿波羅8號拍攝的照片中，最廣為人知的是太空人安德斯（William Anders）在12月24日拍下的「地出」（Earthrise）影像，呈現地球從月球地平線升起的景象。這張照片是20世紀最著名的影像之一，也普遍被認為啟發了現代環保運動。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1041x1000_wmkn_448721895166_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>太空人安德斯拍下的「地出」影像普遍被認為啟發了現代環保運動。（圖取自NASA網頁nasa.gov）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1041x1000_wmkn_448721895166_0.jpg&q=75"></div><p align="center"><em>太空人安德斯拍下的「地出」影像普遍被認為啟發了現代環保運動。（圖取自NASA網頁nasa.gov）</em></p>
 
 拉吉庫馬的發現，將1968年的尖端科技——太空飛行與氫彈——與現今的AI突破連結起來。
 
@@ -1342,7 +1342,7 @@ AI模型能力快速提升的警訊已持續數月。去年秋季，AI公司Anth
 
 （中央社華盛頓24日綜合外電報導）國際太空站（International Space Station）兩名太空人今天在平安夜進行6個多小時的太空漫步，開始更換這座軌道實驗室故障的冷卻泵。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1580x981_wmkn_731317660837_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國際太空站兩名太空人24日進行6個多小時的太空漫步，開始更換軌道實驗室故障的冷卻泵。（圖截自x.com/Space_Station）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1580x981_wmkn_731317660837_0.jpg&q=75"></div><p align="center"><em>國際太空站兩名太空人24日進行6個多小時的太空漫步，開始更換軌道實驗室故障的冷卻泵。（圖截自x.com/Space_Station）</em></p>
 
 法新社報導，加拿大太空人庫特里克（Joshua Kutryk）與美國國家航空暨太空總署（NASA）太空人梅農（Anil Menon）於美東時間上午7時22分開始太空漫步。NASA表示，由於外部冷卻迴路21日意外停止運作，可能需要進行多次出艙作業，而這是其中首次。
 
@@ -1370,7 +1370,7 @@ NASA原先指出，下一次太空漫步將於26日進行，但在今天任務�
 
 *2026-12-25 08:43｜更新：2026-12-25 09:02｜陳昱婷*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x800_wmkn_355323952842_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ASML位於荷蘭費爾德霍芬的總部外觀。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x800_wmkn_355323952842_0.jpg&q=75"></div><p align="center"><em>ASML位於荷蘭費爾德霍芬的總部外觀。（路透社）</em></p>
 
 （中央社華盛頓24日綜合外電報導）荷蘭半導體設備大廠艾司摩爾是全球先進晶片製造供應鏈的重要業者，如今對美國國會議員通過的法案相當不滿，這項法案將艾司摩爾列為美國加強管制AI晶片輸往中國的關鍵對象。
 
@@ -1458,7 +1458,7 @@ NASA JPL探測車操作員卡斯登（Joseph Carsten）說，探測車的自拍�
 
 *2026-12-24 02:35｜更新：2026-12-24 07:36｜屈享平*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/720x480_wmkn_151657370494_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F720x480_wmkn_151657370494_0.jpg&q=75"></div><p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em></p>
 
 （中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。
 
@@ -1482,7 +1482,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 20:47｜更新：2026-12-25 22:11｜黃巧雯*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1582x900_wmkn_0_C20261225000238.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台鐵苗栗南勢車站25日晚間因月台天橋遮雨棚掉落軌道，一度造成苗栗至銅鑼間東、西線列車無法通行，後續將掉落雨棚緊急移至月台，暫以西正線單線雙向行駛。（民眾提供）中央社記者管瑞平傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1582x900_wmkn_0_C20261225000238.jpg&q=75"></div><p align="center"><em>台鐵苗栗南勢車站25日晚間因月台天橋遮雨棚掉落軌道，一度造成苗栗至銅鑼間東、西線列車無法通行，後續將掉落雨棚緊急移至月台，暫以西正線單線雙向行駛。（民眾提供）中央社記者管瑞平傳真 115年12月25日</em></p>
 
 （中央社記者 黃巧雯 台北25日電）台鐵南勢站今晚發生遮雨棚掉落，一度導致苗栗至銅鑼間東、西線暫時不通。台鐵表示，經移除雨棚，晚間7時40分起苗栗至銅鑼間暫以西正線單線雙向行車，上下行列車均有延誤。
 
@@ -1526,7 +1526,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 19:26｜更新：2026-12-25 20:25｜黃巧雯*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1312_wmky_7959171556544_202612250029000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>26日是行憲紀念日連假第2天，高公局預計國道16路段雍塞。圖為國道1號泰山南下路段。中央社記者張皓安攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1312_wmky_7959171556544_202612250029000000.jpg&q=75"></div><p align="center"><em>26日是行憲紀念日連假第2天，高公局預計國道16路段雍塞。圖為國道1號泰山南下路段。中央社記者張皓安攝 115年12月25日</em></p>
 
 （中央社記者 黃巧雯 台北25日電）明天是行憲紀念日連假第2天，高公局今天表示，預計國道16路段易壅塞，國5北向宜蘭-坪林可能從下午1時將開始壅塞，並持續至深夜，建議用路人上午9時前出發，以避開車潮。
 
@@ -1556,7 +1556,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 17:13｜更新：2026-12-25 20:47｜黃巧雯*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1395_wmky_38871810694540_202612250221000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>寒流南下，25日各地氣溫逐漸下降、越夜越冷。中央氣象署預估27日清晨中部以北及宜蘭，低溫下探攝氏8至10度。圖為有民眾25日晚間帶著孩童到台北自來水園區欣賞耶誕燈飾，不忘做好保暖措施。中央社記者鄭清元攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1395_wmky_38871810694540_202612250221000000.jpg&q=75"></div><p align="center"><em>寒流南下，25日各地氣溫逐漸下降、越夜越冷。中央氣象署預估27日清晨中部以北及宜蘭，低溫下探攝氏8至10度。圖為有民眾25日晚間帶著孩童到台北自來水園區欣賞耶誕燈飾，不忘做好保暖措施。中央社記者鄭清元攝 115年12月25日</em></p>
 
 （中央社記者 黃巧雯 台北25日電）寒流今天南下，氣象署表示，預計明天至27日清晨最冷，中部以北、宜花探攝氏8度，空曠及近山區可能更低，北部1500至2000公尺、其他地區3000公尺以上的高山有零星降雪機會。
 
@@ -1580,7 +1580,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 此外，曾昭誠指出，明天至27日清晨，北部、宜蘭地區1500至2000公尺山區，其他地區3000公尺以上的高山，有路面結冰或零星降雪的機會。（編輯：管中維）1151225
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1600x1600_wmkn_420228075025_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖取自https://www.facebook.com/cwa.weather）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1600x1600_wmkn_420228075025_0.jpg&q=75"></div><p align="center"><em>（圖取自https://www.facebook.com/cwa.weather）</em></p>
 
 標籤：氣象署、曾昭誠、寒流、大陸冷氣團
 
@@ -1632,7 +1632,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 19:14｜更新：2026-12-25 19:20｜張榮祥*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1477x1108_wmkn_397314890527_202612250207000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台南市中西區西門路一輛公車25日下午行駛時突然起火燃燒，消防獲報趕往搶救，車內20多名乘客緊急疏散，駕駛疑吸入性嗆傷送醫。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1477x1108_wmkn_397314890527_202612250207000000.jpg&q=75"></div><p align="center"><em>台南市中西區西門路一輛公車25日下午行駛時突然起火燃燒，消防獲報趕往搶救，車內20多名乘客緊急疏散，駕駛疑吸入性嗆傷送醫。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em></p>
 
 （中央社記者 張榮祥 台南25日電）台南市中西區西門路1輛公車今天下午4時許行駛時突然起火燃燒，火勢猛烈，緊急疏散20多名乘客，市府表示，同批還有6輛公車立刻停駛，直到原因釐清改善。
 
@@ -1650,7 +1650,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 17:35｜更新：2026-12-25 19:23｜張榮祥*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1500_wmkn_14541925548499_202612250194000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台南市中西區西門路1輛公車25日下午突然起火燃燒，消防局已灌救撲滅，車上20多名乘客及駕駛皆已疏散。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1500_wmkn_14541925548499_202612250194000000.jpg&q=75"></div><p align="center"><em>台南市中西區西門路1輛公車25日下午突然起火燃燒，消防局已灌救撲滅，車上20多名乘客及駕駛皆已疏散。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em></p>
 
 （中央社記者 張榮祥 台南25日電）台南市中西區西門路1輛公車今天下午4時許行駛時突然起火燃燒，火勢猛烈，緊急疏散20多名乘客，消防局已灌救熄滅，駕駛疑似吸入性嗆傷送醫，原因待查。
 
@@ -1660,7 +1660,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 這起公車起火發生在中西區西門路中華電信服務處大樓前，對面是原大億麗緻酒店，不遠處是新光三越新天地店，車水馬龍，向來是市區精華地段，公車起火事故影片已在網路社群平台瘋傳。（編輯：管中維）1151225
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000207.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台南市中西區西門路一輛公車25日下午行駛時突然起火燃燒，消防獲報趕往搶救，車內20多名乘客緊急疏散，駕駛疑吸入性嗆傷送醫。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000207.jpg&q=75"></div><p align="center"><em>台南市中西區西門路一輛公車25日下午行駛時突然起火燃燒，消防獲報趕往搶救，車內20多名乘客緊急疏散，駕駛疑吸入性嗆傷送醫。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em></p>
 
 標籤：台南市、西門路、中華電信、台南市消防局、公車
 
@@ -1722,7 +1722,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 15:32｜更新：2026-12-25 18:18｜劉建邦*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmky_340035080910_202407070016000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為內政部警政署刑事警察局。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_340035080910_202407070016000000.jpg&q=75"></div><p align="center"><em>圖為內政部警政署刑事警察局。（中央社檔案照片）</em></p>
 
 （中央社記者 劉建邦 台北25日電）刑事局表示，詐騙集團近期冒用包含電信業者等民眾生活常接觸的公家機構，以個資冒用、名下門號涉刑案等話術誘導被害人視訊通話，因對話提及民眾個資，讓受害年齡族群擴大。
 
@@ -1950,7 +1950,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 18:37｜更新：2026-12-25 19:06｜張祈*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000220.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨籍新科鄉代邱惠敏（右）25日當選花蓮縣吉安鄉民代表會主席，隨即宣布退出國民黨，將以無黨籍身分問政。副主席由民眾黨籍楊靖妍（左）勝出。（邱惠敏提供）中央社記者張祈傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000220.jpg&q=75"></div><p align="center"><em>國民黨籍新科鄉代邱惠敏（右）25日當選花蓮縣吉安鄉民代表會主席，隨即宣布退出國民黨，將以無黨籍身分問政。副主席由民眾黨籍楊靖妍（左）勝出。（邱惠敏提供）中央社記者張祈傳真 115年12月25日</em></p>
 
 （中央社記者 張祈 花蓮縣25日電）花蓮縣吉安鄉代表會今天舉行正、副主席選舉，尋求連任的國民黨籍主席邱美雲意外落馬，遭同黨新科鄉代邱惠敏擊敗，藍營縣黨部主委盧新榮說「出乎意料」。邱惠敏當選後，宣布退出國民黨。
 
@@ -1966,7 +1966,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 盧新榮說，這次代表會主席選舉，邱惠敏跑票，就算沒退黨，也會依黨的制度召開考紀委員會做懲處。（編輯：龍柏安）1151225
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000219.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨籍新科鄉代邱惠敏（右）參選花蓮縣吉安鄉代表會主席，25日擊敗同黨提名、競選連任的資深鄉代邱美雲（左）。（邱惠敏提供）中央社記者張祈傳真 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000219.jpg&q=75"></div><p align="center"><em>國民黨籍新科鄉代邱惠敏（右）參選花蓮縣吉安鄉代表會主席，25日擊敗同黨提名、競選連任的資深鄉代邱美雲（左）。（邱惠敏提供）中央社記者張祈傳真 115年12月25日</em></p>
 
 標籤：國民黨、花蓮縣、傅崐萁
 
@@ -2022,7 +2022,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-25 21:02｜更新：2026-12-25 21:16｜趙靜瑜*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmky_0_C20261225000233.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>狂美交響管樂團創團10週年，團長謝韋民（圖）宣布成立「狂美藝術發展委員會」，推動3年期藝術發展計畫，持續進化樂團。中央社記者趙靜瑜攝 115年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_0_C20261225000233.jpg&q=75"></div><p align="center"><em>狂美交響管樂團創團10週年，團長謝韋民（圖）宣布成立「狂美藝術發展委員會」，推動3年期藝術發展計畫，持續進化樂團。中央社記者趙靜瑜攝 115年12月25日</em></p>
 
 （中央社記者 趙靜瑜 台北25日電）連5年蟬聯OPENTIX音樂類節目銷售冠軍，狂美交響管樂團打響市場名號，今年成立10週年，管樂團宣布成立「狂美藝術發展委員會」，推動3年期藝術發展計畫，持續進化樂團。
 

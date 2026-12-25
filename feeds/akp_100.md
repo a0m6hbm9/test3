@@ -396,7 +396,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75"></div>
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/February/18/v3.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v3.jpg?w=800&ssl=1&quality=75"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 

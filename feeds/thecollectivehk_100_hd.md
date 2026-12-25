@@ -1,3 +1,17 @@
+### 聚焦．Podcast｜35 分鐘回顧　47人案獲批終極上訴許可　周守仁評國安　ICU 被點名人員過檔新部門　李家超述職
+
+*2026-12-25 23:58｜更新：2026-12-25 23:58｜集誌社記者*
+
+終院在平安夜頒下判詞，批准 47 人案 11 名被告就四項法律議題提出終極上訴，但駁回被告就「不干預原則」的爭議、以及用「實質及嚴重不公」為由提出的申請。阿妙訪問法律學者黎恩灝分析判詞重點，以及今次終極上訴值得關注的地方。
+
+終院在平安夜頒下判詞，，但駁回被告就「不干預原則」的爭議、以及用「實質及嚴重不公」為由提出的申請。阿妙訪問法律學者黎恩灝分析判詞重點，以及今次終極上訴值得關注的地方。天主教香港教區主教周守仁在，提及過份強調國家安全，對社會造成的影響，特區政府亦有回應。阿妙訪問資深傳媒人楊健興分析事件。《聚焦一周》繼續跟進宏福苑情況，死難者家屬對政府安排被獨立委員會報告點名的 ICU 人員，過檔新部門工作感不滿。新聞學者杜耀明，則分析宏福苑紀錄片為何要在台灣公視頻度才能播放。阿妙最後歸納李家超任內最後一次有何重點，資深傳媒人楊健興如何看宏福苑大火對明年特首選舉的影響。
+
+批准 47 人案 11 名被告就四項法律議題提出終極上訴
+
+標籤：47人案、周守仁、宏福苑、李家超述職
+
+
+---
 ### 圖輯｜聖誕平安
 
 *2026-12-25 01:59｜更新：2026-12-25 02:07｜集誌社記者*
@@ -10,7 +24,7 @@
 ---
 ### 聖誕節｜子夜彌撒　周守仁樞機主禮　「上主正義建基於慈悲，不是復仇」
 
-*2026-12-25 01:25*
+*2026-12-25 01:25｜更新：2026-12-25 01:42｜集誌社記者*
 
 天主教香港教區，在平安夜至聖誕節，凌晨舉行耶穌聖誕節子夜彌撒，由周守仁樞機主禮。周守仁樞機在講道時提及，要節制、公平、公正，對主虔敬，需要以謙虛態度，祈求公平公正。他又提到，如濫用人工智能，最後受害的會是人性的尊嚴。他又指，追求公正公義，包括關係上的修補，他指，上主的正義，是建基於慈悲之上，而不是復仇之上，「係共鳴之後一齊行會更好」，也要不時檢討。
 
@@ -18,37 +32,7 @@
 
 周守仁樞機日前發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」政府發言人回應指，特區有維護國家安全憲制責任，《香港國安法》及《維護國家安全條例》只針對極少數危害國家安全犯罪分子，不影響市民依法享有的各項權利和自由。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09758-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09708-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00198-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00135-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09854-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09960-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09535-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09508-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09338-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09622-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00359-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08833-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09839-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09203-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09101-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09131-1024x683.jpeg"></div>
+標籤：周守仁、天主教香港教區、聖誕節
 
 
 ---
@@ -74,11 +58,63 @@
 ---
 ### 聖誕節｜機場外遊人士出發　估計節日 1038 萬人次進出香港
 
-*2026-12-24 15:17｜更新：2026-12-24 15:18｜集誌社記者*
+*2026-12-24 15:17*
 
-又到聖誕，今年你會出外旅遊、北上玩樂，還是留港消費？入境事務處預計，今年聖誕節及元旦假期期間，會約有 1038 萬人次的香港居民和訪客，經各海、陸、空管制站進出香港，當中預計約有 883萬人次，會經各陸路邊境管制站進出香港。政府預計陸路出境高峰期在明天，估計會有 76.9 萬人次出境，入境高峰期為周日（27日），估計約 74.4萬人次入境。今日在機場，也有大批市民提早出發，在平安夜先離港外遊「充電」。旅遊業議會計算，約有 1900 個旅行團，在節日出發，約六成為高鐵團。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
 
-標籤：外遊、機場、聖誕節
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-12-24 * 3:17 pm * 集誌社記者
+
+分享：
+
+又到聖誕，今年你會出外旅遊、北上玩樂，還是留港消費？入境事務處預計，今年聖誕節及元旦假期期間，會約有 1038 萬人次的香港居民和訪客，經各海、陸、空管制站進出香港，當中預計約有 883萬人次，會經各陸路邊境管制站進出香港。
+
+政府預計陸路出境高峰期在明天，估計會有 76.9 萬人次出境，入境高峰期為周日（27日），估計約 74.4萬人次入境。今日在機場，也有大批市民提早出發，在平安夜先離港外遊「充電」。旅遊業議會計算，約有 1900 個旅行團，在節日出發，約六成為高鐵團。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-05-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-18-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-20-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-21-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-26-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-27-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-23-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/PODCAST-500x281.png"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/BHC_4292-1-e1798173421170-500x263.jpeg?v=1798173427"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-01.06.41-3-e1798135238981-500x263.jpeg?v=1798135244"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00347-e1798133267908-500x263.jpeg?v=1798133273"></div>
+
+Prev Previous 資料外洩｜IKEA 物流供應商系統被入侵 逾 1.6 萬名顧客受影響
+
+Next 平安夜｜入夜港九封路 警察食環「聯合行動」掃蕩小販 Next
+
+深入瞭解
+
+香港新聞
+
+新聞自由指數
+
+調解服務
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -101,16 +137,6 @@
 陳兩儀又指，涉事機構未有聯絡提供協助；翻查資料，他曾在網上透露該傢俬店為 IKEA。
 
 標籤：IKEA、資料外洩
-
-
----
-### 圖輯｜燈光夢裡人
-
-*2026-12-24 13:12｜集誌社記者*
-
-燈裏面有人，在中區古蹟大館，有多項具節日氣氛的活動，其中《燈光夢裡人》，約 30 分鐘的演出，表演者踏上高蹺，燈光閃閃，為觀眾帶來結合高蹺、雜耍、街頭劇場的演出。
-
-標籤：圖輯、聖誕節
 
 
 ---

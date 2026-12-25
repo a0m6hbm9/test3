@@ -1,3 +1,55 @@
+### 塞尔维亚总统大选前瞻：选民要将权力都交给学生名单
+
+*2026-12-25 17:19｜古莉*
+
+塞尔维亚本周日举行总统选举，热门候选人是“学生名单”推举的一名前化学教授。这次总统选举的背景是12月12日一家军火厂发生原因尚未查明的大爆炸，造成至少20人死亡，数百人受伤，震惊了全国。
+
+发表时间： 25/12/2026 - 18:19
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
+
+塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
+
+据法新社报道，学生名单支持的化学教授拉多米尔·赛契奇（Radomir Saičić）被视为总统热门人选，65岁的他曾投身学术界，后转入政坛。他承诺若当选将“打击犯罪和黑手党”。
+
+塞尔维亚选民之所以要在周日再次投票，是因为该国政坛的核心人物，前总统亚历山大·武契奇（Aleksandar Vucic）缩短了自己的任期，并试图竞选总理一职，但最终未能如愿。
+
+而且，武契奇领导的塞尔维亚进步党（SNS）既未推出任何候选人与学生名单推举的赛契奇竞争，也未发布任何投票指导意见。
+
+现任内政部长伊维察·达契奇和商人博戈柳布·卡里奇虽已加入竞选，但鉴于当前社会普遍呼吁变革的氛围，他们获胜的希望被指微乎其微。
+
+自2024年火车站雨篷坍塌造成16人死亡引发近两年的反腐败示威以来，塞尔维亚人打算将议会和总统的全部权力都移交给学生名单。
+
+尽管所有候选人都因本月12日贝尔格莱德附近巴里克镇炸药厂的致命大爆炸而暂停了竞选活动，但分析人士拉萨·内德尔耶科夫（Rasa Nedeljekov）不认为这场灾难会对投票率产生影响。
+
+这位独立选举监督机构CRTA的专家告诉法新社，“这场灾难盖过了一切，因为必须紧急救助受灾的人”。“大多数人仍然处于震惊之中，并且非常担忧”。
+
+法新社报道说，在这个拥有650万人口的巴尔干国家街头，几乎看不到印有候选人肖像的横幅和海报。
+
+25岁的选民奥利维拉·尼科利奇在首都表示：“任何铺张的竞选活动都会显得不合时宜”。
+
+炸药厂的爆炸事件使该国外交政策问题重新成为焦点，尤其是塞尔维亚力图在与俄罗斯的关系和加入欧盟的雄心之间维持的微妙平衡。
+
+尽管在塞尔维亚的政治体系中，外交政策由政府主导，但国家元首同时也是军队总司令，并拥有外交特权。
+
+贝尔格莱德正处于莫斯科与西方之间紧张局势的中心。《纽约时报》周二报道称，初步证据表明俄罗斯军事情报部门涉嫌参与了针对该工厂的无人机袭击。
+
+巴里克（Baric）炸药厂作为欧洲首批TNT生产商之一，在塞尔维亚国防工业的供应链中占据核心地位；自2025年以来，俄罗斯情报部门一直指控塞尔维亚向乌克兰提供武器。
+
+莫斯科否认与此有任何牵连，塞尔维亚当局尚未查明爆炸原因，向西方寻求援助。
+
+此次危机发生之际，塞尔维亚正经历政治动荡期，这削弱了其在国际舞台上的地位。
+
+除了周日的总统选举外，学生名单”推举的经济学家德扬·索斯基奇周三被任命组建政府一事，也让人得以一窥该国未来的发展方向。
+
+59岁的德扬·索斯基奇支持通过改革使本国更接近欧洲标准，但反对对俄罗斯实施制裁。
+
+人们正期待他即将公布的内阁名单，应有助于稳定国家局势，并结束长达数月的政治动荡。
+
+標籤：塞尔维亚、选举、国际
+
+
+---
 ### 刚果（金）首都金沙萨致命洪灾 百余人遇难
 
 *2026-12-25 16:08｜古莉*
@@ -176,7 +228,7 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 11:07｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 25/12/2026 - 12:07
 
@@ -259,52 +311,6 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
 
 標籤：乌克兰战争、俄罗斯、国际
-
-
----
-### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
-
-*2026-12-25 12:03｜古莉*
-
-在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
-
-发表时间： 25/12/2026 - 13:03
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
-
-2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
-
-乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
-
-作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
-
-俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
-
-乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
-
-该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
-
-菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
-
-他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
-
-法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
-
-乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
-
-俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
-
-泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
-
-此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
-
-但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
-
-克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
-
-他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
-
-標籤：乌克兰战争、俄罗斯、乌克兰、国际
 
 
 ---
@@ -408,6 +414,52 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 
 ---
+### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
+
+*2026-12-25 12:03｜古莉*
+
+在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
+
+发表时间： 25/12/2026 - 13:03
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
+
+2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
+
+乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
+
+作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
+
+俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
+
+乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
+
+该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
+
+菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
+
+他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
+
+法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
+
+乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
+
+俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
+
+泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
+
+此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
+
+但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
+
+克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
+
+他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
+
+標籤：乌克兰战争、俄罗斯、乌克兰、国际
+
+
+---
 ### 世卫组织：中国公布三例MERS病毒检测结果 已召集独立专家小组审查
 
 *2026-12-25 10:27｜更新：2026-12-25 12:17｜艾米*
@@ -458,7 +510,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F526b59d8-fe2d-11f1-aa72-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-0859-1.jpeg&q=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
 
 Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
 
@@ -562,7 +614,7 @@ Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine �
 
 发表时间： 25/12/2026 - 10:07
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ab9faee-0042-11f2-ae12-dda51d11c6f2/w:1024/p:16x9/AP26357329822226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ab9faee-0042-11f2-ae12-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26357329822226.jpg&q=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
 
 Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
 
@@ -650,7 +702,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 ---
 ### 美国收紧移民退税资格 H-1B工作签证受影响
 
-*2026-12-24 18:01*
+*2026-12-24 18:01｜华盛顿特约记者 陈米亚*
 
 美国总统特朗普（Donald Trump）政府进一步收紧非公民领取联邦福利的资格。
 
@@ -687,6 +739,8 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 根据新规，措施将于2027年2月22日正式生效，但适用于2026年12月23日或之后结束的课税年度。国税局计划推出新的Schedule 3-A报税附表，要求申领相关抵免的纳税人申报移民身分，并在伪证罪刑罚约束下确认符合资格。
 
 新规依据特朗普政府对1996年福利法例的解释制定。美国司法部于2025年11月发表相关法律意见后，财政部及国税局认为，不符合资格的非公民不应领取联邦公共福利，税务抵免中超出应缴税款的退款亦属于这类福利。不过，纽约大学法学院税法中心去年10月曾质疑，政府的解释与美国长期以来的税务法律制度存在冲突。
+
+標籤：美国、经济、移民、政治
 
 
 ---
@@ -800,38 +854,6 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 
 ---
-### 法总统大选日期提前一周惹怒梅朗雄
-
-*2026-12-24 21:15｜更新：2026-12-24 21:26*
-
-法国 – 法国政府宣布将2027年总统选举提前一周举行，第一轮投票从原定的2027年4月18日调整至4月11日，第二轮则从5月2日提前至4月25日。有分析认为，这是为了避免第二轮投票与5月1日国际劳动节和其他活动发生冲突，这是法兰西第五共和国成立以来首次更改选举日期。梅朗雄表示，如此武断是无法接受的。
-
-发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
-
-Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
-
-法国右翼和中间派政党认为明年选举提前是“亡羊补牢，为时未晚”；已对自己失去信心的共和党候选人勒塔约（Rotailleau）此前就炒着要改期；人气不断上升的戛纳市市长大卫·利斯纳德（David Lisnard）也觉得是明智之举。共产党和极左翼“不屈服法兰西党”总统候选人梅朗雄（Jean-Luc Mélenchon）火冒三丈。极右翼觉得会给竞选经费带来新的压力。
-
-不屈法国党议员托马斯·博尔特（ Thomas Portes）谴责这一决定是专制的：“这是专制主义的表现，是权力即将衰落的标志。是时候翻开新的一页了。”如果马克龙真的如此关心总统选举的日期、投票率和动员情况，他就应该发起我们所呼吁的：一场大规模的选民登记运动。
-
-还有一个问题：第二轮投票将在复活节假期期间举行，这可能会给一些法国选民的投票带来不便。在巴黎地区伊西莱穆利诺的一家咖啡馆里，顾客们似乎并不在意这个消息：“这对有孩子的父母来说有点麻烦。就我个人而言，我倒是不介意。”一位女士说。另一位顾客表示：“我也不介意。日期改了，我觉得无论改到哪个日期都会比较麻烦，所以我们只能适应了”。
-
-另一个困难就是候选人征集支持签名的时间缩短了。根据法国宪法及选举法规定，任何想要正式参加法国总统大选的候选人，必须在选举正式开始前，征集到至少 500名法国民选代表（élus）的正式推荐签名（parrainage）。
-
-新的选举日期带来的另一个后果是，候选人所需的500份支持信必须提前一周提交，最迟不得晚于3月5日。这会对候选人产生影响吗？
-
-巴黎先贤祠-阿萨斯大学政治学家兼公法讲师本杰明·莫雷尔（Benjamin Morel）分析道：“如果你是拉斐尔·格鲁克斯曼（Raphaël Glucksmann），并且得到了整个社会党及其民选官员的支持，那这不成问题，”。“如果你是大卫·利斯纳尔（David Lisnard），并且拥有法国市长协会的人脉，那显然也不是问题。但另一方面，如果你是娜塔莎·波洛尼（Natacha Polony）、泰迪·里内尔（Teddy Riner），甚至是像埃里克·泽穆尔（Éric Zemmour）这样处境艰难、可能无法获得支持的候选人，那么这次就真的麻烦了。”
-
-政治学家还表示说：即使对于像让-吕克·梅朗雄（Jean-Luc Mélenchon）这样的候选人来说，尽管他如今的人脉网络比以往更加强大，但由于不屈法国（LFI）的知名民选官员人数有限，他仍然面临一些挑战，这也可能成为一个问题。毫无疑问，让-吕克·梅朗雄将站在起跑线上。然而，对于我提到的其他候选人来说，这则带来了额外的风险和困难。
-
-况且不屈服法兰西党已印好大批标注原日期的宣传册，只能作废，这笔费用谁来出？梅朗雄在社交媒体上直言，改期“无法接受”。他还质疑称：“那些已经预定、如今要取消的集会场地，违约金又该由谁来赔付？”梅郎雄还要在明年出成立一个独立的选举机构，希望把被动的局面扭转过来。
-
-標籤：2027法国总统选举、法国
-
-
----
 ### 第二次播音 19:00 - 20:00（北京时间） - 第二次播音 2026年12月25日 北京时间19点-20点
 
 *2026-12-25 13:33｜更新：2026-12-25 13:34｜RFI - 法国国际广播电台*
@@ -928,6 +950,38 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 
 
 ---
+### 法总统大选日期提前一周惹怒梅朗雄
+
+*2026-12-24 21:15｜更新：2026-12-24 21:26*
+
+法国 – 法国政府宣布将2027年总统选举提前一周举行，第一轮投票从原定的2027年4月18日调整至4月11日，第二轮则从5月2日提前至4月25日。有分析认为，这是为了避免第二轮投票与5月1日国际劳动节和其他活动发生冲突，这是法兰西第五共和国成立以来首次更改选举日期。梅朗雄表示，如此武断是无法接受的。
+
+发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+
+Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
+
+法国右翼和中间派政党认为明年选举提前是“亡羊补牢，为时未晚”；已对自己失去信心的共和党候选人勒塔约（Rotailleau）此前就炒着要改期；人气不断上升的戛纳市市长大卫·利斯纳德（David Lisnard）也觉得是明智之举。共产党和极左翼“不屈服法兰西党”总统候选人梅朗雄（Jean-Luc Mélenchon）火冒三丈。极右翼觉得会给竞选经费带来新的压力。
+
+不屈法国党议员托马斯·博尔特（ Thomas Portes）谴责这一决定是专制的：“这是专制主义的表现，是权力即将衰落的标志。是时候翻开新的一页了。”如果马克龙真的如此关心总统选举的日期、投票率和动员情况，他就应该发起我们所呼吁的：一场大规模的选民登记运动。
+
+还有一个问题：第二轮投票将在复活节假期期间举行，这可能会给一些法国选民的投票带来不便。在巴黎地区伊西莱穆利诺的一家咖啡馆里，顾客们似乎并不在意这个消息：“这对有孩子的父母来说有点麻烦。就我个人而言，我倒是不介意。”一位女士说。另一位顾客表示：“我也不介意。日期改了，我觉得无论改到哪个日期都会比较麻烦，所以我们只能适应了”。
+
+另一个困难就是候选人征集支持签名的时间缩短了。根据法国宪法及选举法规定，任何想要正式参加法国总统大选的候选人，必须在选举正式开始前，征集到至少 500名法国民选代表（élus）的正式推荐签名（parrainage）。
+
+新的选举日期带来的另一个后果是，候选人所需的500份支持信必须提前一周提交，最迟不得晚于3月5日。这会对候选人产生影响吗？
+
+巴黎先贤祠-阿萨斯大学政治学家兼公法讲师本杰明·莫雷尔（Benjamin Morel）分析道：“如果你是拉斐尔·格鲁克斯曼（Raphaël Glucksmann），并且得到了整个社会党及其民选官员的支持，那这不成问题，”。“如果你是大卫·利斯纳尔（David Lisnard），并且拥有法国市长协会的人脉，那显然也不是问题。但另一方面，如果你是娜塔莎·波洛尼（Natacha Polony）、泰迪·里内尔（Teddy Riner），甚至是像埃里克·泽穆尔（Éric Zemmour）这样处境艰难、可能无法获得支持的候选人，那么这次就真的麻烦了。”
+
+政治学家还表示说：即使对于像让-吕克·梅朗雄（Jean-Luc Mélenchon）这样的候选人来说，尽管他如今的人脉网络比以往更加强大，但由于不屈法国（LFI）的知名民选官员人数有限，他仍然面临一些挑战，这也可能成为一个问题。毫无疑问，让-吕克·梅朗雄将站在起跑线上。然而，对于我提到的其他候选人来说，这则带来了额外的风险和困难。
+
+况且不屈服法兰西党已印好大批标注原日期的宣传册，只能作废，这笔费用谁来出？梅朗雄在社交媒体上直言，改期“无法接受”。他还质疑称：“那些已经预定、如今要取消的集会场地，违约金又该由谁来赔付？”梅郎雄还要在明年出成立一个独立的选举机构，希望把被动的局面扭转过来。
+
+標籤：2027法国总统选举、法国
+
+
+---
 ### 芯片管制新法案：“不会动用总统否决权”
 
 *2026-12-24 21:20*
@@ -936,7 +990,7 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 
 发表时间： 24/12/2026 - 22:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03e7bd64-fd8e-11f1-96f1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmiami-01.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/03e7bd64-fd8e-11f1-96f1-216aed18483f/w:1024/p:16x9/miami-01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
 
@@ -966,7 +1020,7 @@ Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc T
 
 发表时间： 24/12/2026 - 22:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa1d744c0-ffde-11f1-a15d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fdonald-trump-g20-doral-2026-ca04e7-0-1x.jpeg&q=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a1d744c0-ffde-11f1-a15d-216aed18483f/w:1024/p:16x9/donald-trump-g20-doral-2026-ca04e7-0-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
 
 Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba AFP - OLI SCARFF
 
@@ -994,7 +1048,7 @@ Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle inter
 
 发表时间： 24/12/2026 - 22:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8673b5cc-f86a-11f1-8bb3-67d163873a02%2Fw%3A1024%2Fp%3A16x9%2FAP26348665517885.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8673b5cc-f86a-11f1-8bb3-67d163873a02/w:1024/p:16x9/AP26348665517885.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1024,7 +1078,7 @@ Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 24/12/2026 - 22:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa56f52ca-fe31-11f1-8034-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26086608584505.jpg&q=75"></div><p align="center"><em>Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a56f52ca-fe31-11f1-8034-93f4f5b28d02/w:1024/p:16x9/AP26086608584505.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026.</em></p>
 
 Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026. AP - Ramon Espinosa
 
@@ -1081,42 +1135,6 @@ Des civils tirent à blanc lors d'une formation militaire de base dispensée par
 他断言，这些企图将“严重损害我们的业务”。另一方面，美国乳制品出口商协会（USDEC）在12月初对该法案表示欢迎，并指出该法案“保护了美国生产商在出口市场使用‘帕玛森干酪’和‘菲达干酪’等常用食品名称的权利”。该协会表示，这项措施有助于“打击欧盟滥用地理标志来阻碍美国产品的行为”。
 
 標籤：欧洲、美洲
-
-
----
-### 土自主研发的国产隐身战机“可汗”（Kaan）首飞成功
-
-*2026-12-24 21:02*
-
-国际 – 土耳其总统周四证实，土耳其第五代“可汗”（Kaan）战斗机的新型原型机在安卡拉完成了首飞，并发布了该机的首批照片。该原型机已获得出口合同。“可汗”P1原型机在位于安卡拉西北数十公里处的土耳其航空航天工业公司（TAI，或称图萨斯）工厂完成了首飞，该机正是在此研发的。
-
-发表时间： 24/12/2026 - 22:02
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F604d089c-ffdd-11f1-b300-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FGG3VAxGWgAA-zvz.jpg&q=75"></div><p align="center"><em>Kaan : 1er vol de l'avion de combat turc de 5e génération</em></p>
-
-Kaan : 1er vol de l'avion de combat turc de 5e génération © Aerospatium
-
-“我们国产‘可汗’战斗机的首架原型机今天完成了首飞，它将成为批量生产的基础。”雷杰普·塔伊普·埃尔多安在X平台上发布了一段两分多钟的视频，并宣布了这一消息。“愿真主保佑，土耳其的世纪之交将在‘可汗’的翅膀下继续腾飞。”
-
-图萨斯集团表示，“可汗”P1原型机“从穆尔泰德空军基地起飞，在15分钟的飞行中达到了10000英尺（约3000米）的高度和230节（约370公里/小时）的速度。”
-
-该原型机的制造工作于2024年12月启动。在批量生产之前，将生产共六架原型机用于测试和验证活动。
-
-制造商表示：“Kaan战斗机旨在执行空对空和空对地任务，其特点是雷达探测率低、机动性高、无需加力燃烧室即可进行超音速飞行、精确目标瞄准以及开放式可扩展的航空电子架构。”它将能够“与有人和无人系统进行协同作战”。
-
-据专业网站TurDef报道，该项目“于2010年代初启动，旨在设计一款隐形空中优势战斗机，以补充土耳其空军未来的F-35A攻击战斗机”。
-
-这是土耳其国防工业众多卓越成就之一，也是安卡拉二十年来积极推行以真正战略自主为基础的威慑政策的成果。
-
-首架卡安无人机原型机P0于2024年2月21日首飞，随后进行了两次试飞。
-
-据土耳其国防部称，首份出口合同于2025年与印度尼西亚签署，订购48架卡安无人机，将于2035年前交付，该协议总价值达100亿美元。
-
-可汗无人机设计用于携带多种空对空和空对地武器。计划为其配备一门内置机炮，以补充主武器，用于近距离作战。
-
-一位土耳其业内人士周三告诉法新社，土耳其和沙特阿拉伯正在合作生产可汗和安卡无人机，这两款无人机也由土耳其航空航天工业公司（TAI）制造。
-
-標籤：土耳其、国际
 
 
 ---
@@ -1392,6 +1410,42 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 土自主研发的国产隐身战机“可汗”（Kaan）首飞成功
+
+*2026-12-24 21:02*
+
+国际 – 土耳其总统周四证实，土耳其第五代“可汗”（Kaan）战斗机的新型原型机在安卡拉完成了首飞，并发布了该机的首批照片。该原型机已获得出口合同。“可汗”P1原型机在位于安卡拉西北数十公里处的土耳其航空航天工业公司（TAI，或称图萨斯）工厂完成了首飞，该机正是在此研发的。
+
+发表时间： 24/12/2026 - 22:02
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/604d089c-ffdd-11f1-b300-c96e65c7c051/w:1024/p:16x9/GG3VAxGWgAA-zvz.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kaan : 1er vol de l'avion de combat turc de 5e génération</em></p>
+
+Kaan : 1er vol de l'avion de combat turc de 5e génération © Aerospatium
+
+“我们国产‘可汗’战斗机的首架原型机今天完成了首飞，它将成为批量生产的基础。”雷杰普·塔伊普·埃尔多安在X平台上发布了一段两分多钟的视频，并宣布了这一消息。“愿真主保佑，土耳其的世纪之交将在‘可汗’的翅膀下继续腾飞。”
+
+图萨斯集团表示，“可汗”P1原型机“从穆尔泰德空军基地起飞，在15分钟的飞行中达到了10000英尺（约3000米）的高度和230节（约370公里/小时）的速度。”
+
+该原型机的制造工作于2024年12月启动。在批量生产之前，将生产共六架原型机用于测试和验证活动。
+
+制造商表示：“Kaan战斗机旨在执行空对空和空对地任务，其特点是雷达探测率低、机动性高、无需加力燃烧室即可进行超音速飞行、精确目标瞄准以及开放式可扩展的航空电子架构。”它将能够“与有人和无人系统进行协同作战”。
+
+据专业网站TurDef报道，该项目“于2010年代初启动，旨在设计一款隐形空中优势战斗机，以补充土耳其空军未来的F-35A攻击战斗机”。
+
+这是土耳其国防工业众多卓越成就之一，也是安卡拉二十年来积极推行以真正战略自主为基础的威慑政策的成果。
+
+首架卡安无人机原型机P0于2024年2月21日首飞，随后进行了两次试飞。
+
+据土耳其国防部称，首份出口合同于2025年与印度尼西亚签署，订购48架卡安无人机，将于2035年前交付，该协议总价值达100亿美元。
+
+可汗无人机设计用于携带多种空对空和空对地武器。计划为其配备一门内置机炮，以补充主武器，用于近距离作战。
+
+一位土耳其业内人士周三告诉法新社，土耳其和沙特阿拉伯正在合作生产可汗和安卡无人机，这两款无人机也由土耳其航空航天工业公司（TAI）制造。
+
+標籤：土耳其、国际
+
+
+---
 ### BHV玛黑百货：12月27日晚将永久关闭
 
 *2026-12-24 20:59*
@@ -1450,7 +1504,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -1520,7 +1574,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7abae8ce-ff93-11f1-b609-b345180e84f4/w:1024/p:16x9/2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7abae8ce-ff93-11f1-b609-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg&q=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
 
 乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。 © REUTERS - Alina Smutko摄影
 
@@ -1558,13 +1612,13 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 24/12/2026 - 11:51
 
 美国影坛巨人克林特·伊斯特伍德以96岁高龄在自家牧场安然离世，周四12月24日出刊的法国主流日报无不推出探讨他留给世界影坛遗产的缅怀专题。与此同时，北京和华盛顿之间的贸易休战协议延长至2027年7月10日，也成为各报经济版面的焦点。除此之外，最新一期的《快报》和《观点》两份周刊不约而同地地关注中国出现神秘的中东呼吸综合征（MERS）病例。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/aca42d40-e824-11f1-8905-95e072ff0a91/w:1024/p:16x9/AP26322455619306.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faca42d40-e824-11f1-8905-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2FAP26322455619306.jpg&q=75"></div><p align="center"><em>中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。</em></p>
 
 中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。 Maxim Shemetov/Pool Reuters via - Maxim Shemetov
 
@@ -1609,38 +1663,6 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 2012年至2015年间，中东呼吸综合征冠状病毒（MERS-CoV）疫情在全球造成数百人死亡，主要集中在沙特阿拉伯。
 
 標籤：中美贸易战、中国、法国报纸摘要
-
-
----
-### 孟加拉国购20架中国战机
-
-*2026-12-24 10:21｜更新：2026-12-24 14:14｜娜塔莎*
-
-据法新社报道，孟加拉国军方周四宣布，已签署采购20架中国战斗机的合同。这是达卡与北京防务关系不断加强的最新迹象。
-
-发表时间： 24/12/2026 - 11:21 更改时间： 24/12/2026 - 15:14
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b67a0670-ff83-11f1-a0ce-c96e65c7c051/w:1024/p:16x9/AP12020112508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。</em></p>
-
-在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。 © AP
-
-该协议涉及采购多用途战斗机歼-10CE。自2024年亲印度的前总理谢赫·哈西娜下台后，中国正进一步扩大其在孟加拉国的经济和军事影响力。
-
-据当地媒体报道，这份合同价值约23亿美元，由孟加拉国空军与中国国有企业中国航空技术国际控股有限公司签署。签约仪式在孟加拉国首都达卡举行。
-
-孟加拉国三军公共关系部门在声明中表示：“将这种现代化战斗机纳入空军机队，将增强孟加拉国空军保护国家领空、开展空中行动以及执行各类军事任务的能力。”
-
-中国目前已是孟加拉国最大的武器供应国之一，也是该国重要贸易伙伴。北京不仅参与资助孟加拉国基础设施项目，还向其提供从战斗机到潜艇等多种军事装备。
-
-根据总部位于伦敦的智库查塔姆研究所（Chatham House）的数据，2019年至2023年期间，中国提供了孟加拉国超过70%的武器进口。
-
-自2024年8月学生抗议运动导致哈西娜被迫下台并逃往印度后，孟加拉国与中国的关系进一步升温。
-
-哈西娜的离任削弱了孟加拉国与印度长期以来的紧密关系，也为中国扩大其在这个南亚国家的影响力提供了机会。
-
-孟加拉国总理塔里克·拉赫曼在2月选举后上台执政，并于6月访问北京。双方均表示希望进一步深化在贸易、投资和国防领域的合作。
-
-標籤：孟加拉国、中国、亚洲
 
 
 ---
@@ -1880,7 +1902,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 *2026-12-23 10:53｜更新：2026-12-23 11:10｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 23/12/2026 - 11:53
 
@@ -2010,7 +2032,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 22/12/2026 - 11:16
 

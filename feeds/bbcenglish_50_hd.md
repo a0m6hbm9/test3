@@ -118,11 +118,11 @@ After the mildest Christmas morning on record, more temperature records are at r
 
 
 ---
-### Ignore talk of a divided society, Archbishop of Canterbury says
+### Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
 
-*2026-12-25 12:09*
+*2026-12-25 16:09*
 
-Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
+The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
 
 
 ---
@@ -136,17 +136,17 @@ The victim was declared dead at the property in the Springfield area on Christma
 ---
 ### US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
-*2026-12-25 16:07*
+*2026-12-25 16:19*
 
-The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.
+The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.
 
 
 ---
-### 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling
+### South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
 
-*2026-12-24 22:28*
+*2026-12-25 17:00*
 
-Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
+Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
 
 
 ---

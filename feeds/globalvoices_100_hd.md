@@ -1968,7 +1968,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180345.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2023%2F07%2F1690445180345.jpg&q=75"></div>
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -3816,7 +3816,7 @@ Today they destroyed the building of the main department of the State Emergency 
 
 *2022-02-22 06:00｜更新：2022-05-31 20:57｜Chaikhana.media*
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2021/09/Screen-Shot-2021-09-20-at-8.37.00-AM.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoices.org%2Fwp-content%2Fuploads%2F2021%2F09%2FScreen-Shot-2021-09-20-at-8.37.00-AM.png&q=75"></div>
 
 （攝影：Artem Mikryukov；經 Chaikhana Media 授權使用）
 

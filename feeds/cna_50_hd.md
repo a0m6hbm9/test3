@@ -626,7 +626,7 @@ IEA指出，這場持續中的危機正促使各國推動一系列長期政策�
 
 *2026-12-25 16:05｜更新：2026-12-25 16:36｜李雅雯*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x2925_wmky_91374926867512_202612190004000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x2925_wmky_91374926867512_202612190004000000.jpg&q=75"></div><p align="center"><em>梁傑財告別式場外擺設遺照供出席人士悼念。（中央社檔案照片）</em></p>
 
 （中央社記者 李雅雯 上海25日電）中國公民、華裔廚師梁傑財在紐約遇襲身亡。家屬代表、梁傑財表親吳繼明表示，家屬將陸續返回中國廣東恩平，當面告知75歲梁母噩耗；規劃以梁傑財名義成立非營利基金會。
 
@@ -1200,7 +1200,7 @@ IEA指出，這場持續中的危機正促使各國推動一系列長期政策�
 
 *2026-12-25 18:01｜更新：2026-12-25 20:21｜洪培英*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/863x1282_wmkn_09495842858_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。（圖取自NASA網頁nasa.gov）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F863x1282_wmkn_09495842858_0.jpg&q=75"></div><p align="center"><em>美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。（圖取自NASA網頁nasa.gov）</em></p>
 
 （中央社華盛頓24日綜合外電報導）美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。
 
@@ -1220,7 +1220,7 @@ NASA補充：「這些亮度變化雖然可透過望遠鏡偵測，但變化幅�
 
 NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名為「雪天使」（Snow Angel）的影像。（編譯： 洪培英 ）1151225
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/864x627_wmkn_349228712190_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>NASA於耶誕節當天分享名為「雪天使」（Snow Angel）的影像。（圖取自NASA網頁nasa.gov）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F864x627_wmkn_349228712190_0.jpg&q=75"></div><p align="center"><em>NASA於耶誕節當天分享名為「雪天使」（Snow Angel）的影像。（圖取自NASA網頁nasa.gov）</em></p>
 
 標籤：美國國家航空暨太空總署
 
@@ -1230,7 +1230,7 @@ NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名�
 
 *2026-12-25 16:29｜更新：2026-12-25 17:19｜施施*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1125_wmkn_24171937233950_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。（圖取自x.com/nitarshan）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1125_wmkn_24171937233950_0.jpg&q=75"></div><p align="center"><em>1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。（圖取自x.com/nitarshan）</em></p>
 
 （中央社紐約24日綜合外電報導）1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。這個細節近60年來一直未被發現，如今透過人工智慧（AI）才得以揭曉。
 
@@ -1242,7 +1242,7 @@ NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名�
 
 阿波羅8號拍攝的照片中，最廣為人知的是太空人安德斯（William Anders）在12月24日拍下的「地出」（Earthrise）影像，呈現地球從月球地平線升起的景象。這張照片是20世紀最著名的影像之一，也普遍被認為啟發了現代環保運動。
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1041x1000_wmkn_448721895166_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>太空人安德斯拍下的「地出」影像普遍被認為啟發了現代環保運動。（圖取自NASA網頁nasa.gov）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1041x1000_wmkn_448721895166_0.jpg&q=75"></div><p align="center"><em>太空人安德斯拍下的「地出」影像普遍被認為啟發了現代環保運動。（圖取自NASA網頁nasa.gov）</em></p>
 
 拉吉庫馬的發現，將1968年的尖端科技——太空飛行與氫彈——與現今的AI突破連結起來。
 
