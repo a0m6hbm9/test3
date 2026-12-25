@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-26T01:31:00+08:00</updated>
+  <updated>2026-12-26T02:38:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -40,9 +40,41 @@
     <published>2026-12-25T22:46:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612260003.aspx</id>
+    <title>伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽</title>
+    <updated>2026-12-26T02:38:00+08:00</updated>
+    <author>
+      <name>徐睿承</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社德黑蘭25日綜合外電報導）伊朗官方媒體今天引述伊朗首席談判代表談話報導，在美伊交戰期間，伊朗曾採取特別措施，確保中國船隻安全通過具有戰略重要性的荷莫茲海峽（Strait of Hormuz）。
+</p>
+<p>法新社報導，美國與以色列2月對伊朗發動攻擊後引發中東戰爭。伊朗對中東各地發動攻擊，並封鎖荷莫茲海峽，導致全球市場受到衝擊。
+</p>
+<p>美國則對伊朗港口實施反封鎖措施，試圖進一步打擊這個原本就因制裁而承受經濟壓力的國家。
+</p>
+<p>伊朗國會議長兼首席談判代表卡利巴夫（Mohammad Bagher Ghalibaf）接受中國媒體在伊朗進行的專訪時表示：「在美國實施封鎖期間，大量中國船隻在波斯灣遭遇困難，這些船隻包括中國籍船隻、中國船員駕駛的船隻、運載中國貨物的船隻，或同時具備上述情況的船隻。」
+</p>
+<p>他在伊朗國營電視台播出的訪談中指出：「我們採取了特別措施，協助這些船隻通行，確保它們能安全通過荷莫茲海峽。」
+</p>
+<p>卡利巴夫表示，伊朗與中國的關係並不限於一、兩個領域。「以雙方關係的層次而言，我們討論的不只是一、兩個各別議題，而是全面推動整合性的戰略合作，以達成涵蓋多個面向的目標」。
+</p>
+<p>伊朗革命衛隊經常對認定為親美國家的船隻發出警告，但允許視為友好國家的船隻通行。（編譯： 徐睿承 ）1151226
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612260003.aspx"/>
+    <summary>伊朗官方媒體今天引述伊朗首席談判代表談話報導，在美伊交戰期間，伊朗曾採取特別措施，確保中國船隻安全通過具有戰略重要性的荷莫茲海峽（Strait of Hormuz）。</summary>
+    <category term="卡利巴夫"/>
+    <category term="荷莫茲海峽"/>
+    <category term="美國"/>
+    <category term="伊朗"/>
+    <category term="伊朗革命衛隊"/>
+    <category term="中國"/>
+    <published>2026-12-26T02:38:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612260002.aspx</id>
     <title>奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷</title>
-    <updated>2026-12-26T01:31:00+08:00</updated>
+    <updated>2026-12-25T17:31:00+00:00</updated>
     <author>
       <name>徐睿承</name>
     </author>
@@ -228,27 +260,6 @@
     <category term="台彩"/>
     <category term="大樂透"/>
     <published>2026-12-25T22:08:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ahel/202612250243.aspx</id>
-    <title>今彩539第115311期　頭獎槓龜</title>
-    <updated>2026-12-25T14:07:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>（中央社台北25日電）今彩539第115311期開獎，中獎號碼36、19、04、34、06；派彩結果，頭獎槓龜。
-</p>
-<p>3星彩中獎號碼243，壹獎217注中獎，每注獎金5000元。
-</p>
-<p>4星彩中獎號碼0477，壹獎5注中獎，每注獎金5萬元。
-</p>
-<p>實際中獎獎號及派彩內容，以台彩公司公布為準。1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202612250243.aspx"/>
-    <summary>今彩539第115311期開獎，中獎號碼36、19、04、34、06；派彩結果，頭獎槓龜。</summary>
-    <category term="台彩公司"/>
-    <category term="今彩539"/>
-    <category term="4星彩"/>
-    <category term="3星彩"/>
-    <published>2026-12-25T22:07:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612250241.aspx</id>
@@ -820,40 +831,6 @@
     <category term="川普"/>
     <category term="20國集團"/>
     <published>2026-12-25T20:47:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612250228.aspx</id>
-    <title>教宗良十四世耶誕文告　籲世人正視AI風險與全球戰火</title>
-    <updated>2026-12-25T12:37:00+00:00</updated>
-    <author>
-      <name>洪培英</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社梵蒂岡25日綜合外電報導）羅馬天主教教宗良十四世（Pope Leo XIV）今天在耶誕文告中熱切呼籲世人「覺醒」，正視人工智慧（AI）帶來的風險，以及烏克蘭和加薩走廊人民在戰火中所承受的苦難。
-</p>
-<p>路透社報導，良十四世表示，在全球衝突持續之際，科技進步的速度「要求我們的良知覺醒」。他曾嚴厲批評全球領袖的領導方向，並在其19個月的教宗任期中，將AI引發的擔憂列為核心議題。
-</p>
-<p>良十四世今天在聖伯多祿大教堂（St. Peter's Basilica）的陽台發表「致全城與全球」（Urbi et Orbi）文告並降福信眾，下方廣場據估約有2萬5000名民眾。
-</p>
-<p>他說：「讓我們清醒過來、振作起來，重新體認身為人的意義，並以富有人性的方式行事！」
-</p>
-<p>良十四世譴責蘇丹、烏克蘭及加薩走廊（Gaza Strip）平民所承受的苦難，並指出加薩居民未能獲得足夠援助，全球各地衝突也出現「嚴重違反國際人道法的情況」。
-</p>
-<p>他稍早在聖伯多祿大教堂內向數以千計信徒布道時，也針對AI發出警告，並譴責企圖控制人類的經濟勢力。
-</p>
-<p>良十四世說，耶穌基督誕生於馬槽，顯示上帝重視的不是成功或市場效率，而是人類本身。
-</p>
-<p>此外，他對「將經濟利益及權力追求置於人類生命之上」這樣的傾向感到遺憾，並表示唯有將人類當作「發展的衡量指標」，科技進步才具有正面意義。（編譯： 洪培英 ）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612250228.aspx"/>
-    <summary>羅馬天主教教宗良十四世（Pope Leo XIV）今天在耶誕文告中熱切呼籲世人「覺醒」，正視人工智慧（AI）帶來的風險，以及烏克蘭和加薩走廊人民在戰火中所承受的苦難。</summary>
-    <category term="良十四世"/>
-    <category term="人工智慧"/>
-    <category term="蘇丹"/>
-    <category term="聖伯多祿大教堂"/>
-    <category term="烏克蘭"/>
-    <category term="加薩走廊"/>
-    <published>2026-12-25T20:37:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612250152.aspx</id>
@@ -1744,5 +1721,50 @@
     <category term="路易斯"/>
     <category term="美國國家航空暨太空總署"/>
     <published>2026-12-25T16:29:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ait/202612253003.aspx</id>
+    <title>SpaceX成AI基建關鍵推手　分析師看好2027年帶動AI概念股</title>
+    <updated>2026-12-25T14:38:09.897807+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261014%2F1280x717_wmkn_635657660003_0.jpg&q=75"/>
+</p>
+<p align="center"><em>示意圖。（圖取自Pixabay圖庫）</em>
+</p>
+<p>（中央社紐約24日綜合外電報導）億萬富豪馬斯克積極擴大人工智慧（AI）基礎設施，媒體報導太空探索科技公司（SpaceX）預計2027年採購輝達價值約2500億美元晶片。分析師指出，SpaceX大幅擴建資料中心，若能實現10吉瓦（GW）建置目標，將有望帶動AI產業股票重新評價，重燃投資人對AI的熱情。
+</p>
+<p>綜合「紐約時報」（The New York Times）和彭博（Bloomberg News）報導，馬斯克（Elon Musk）旗下SpaceX正成為AI產業發展的重要關鍵。
+</p>
+<p>SpaceX旗下AI部門SpaceX Super Intelligence（簡稱SpaceXSI），其資料中心目前使用約200萬顆輝達（Nvidia）先進晶片。龐大的晶片採購與資料中心建置計畫，顯示SpaceX正從太空探索與衛星通訊業務，進一步擴大在AI運算領域的布局。
+</p>
+<p>投資銀行傑富瑞集團（Jefferies）分析師在最新研究報告中表示，展望2027年，SpaceX可能是整個AI生態系統中最重要的企業。
+</p>
+<p>根據研究報告，SpaceX若達成10GW資料中心建置目標，規模將接近整體市場的40%，使其成為短期內最值得關注的大型採購商。
+</p>
+<p>分析師認為，SpaceX將是2027年新增資料中心建設需求的最大貢獻者，其建置進度可能成為推動AI產業重新獲得市場評價的重要因素。
+</p>
+<p>此外，SpaceX若進一步敲定向Bloom Energy採購設備，以及更廣泛的電力採購計畫，也將為相關企業帶來利多，包括奇異能源（GE Vernova）、Bloom Energy，以及提供用戶端電力服務的Kodiak Gas Services與Williams Companies等業者。
+</p>
+<p>傑富瑞也轉趨看好SpaceX與AI新創公司Anthropic。
+</p>
+<p>分析師指出，Anthropic等先進AI模型開發商正逐漸走向自行建置運算設施，將進一步推升能源需求；另一方面，客戶支出與AI模型詞元（Token）使用量成長，已足以抵銷價格下滑帶來的影響。
+</p>
+<p>報告指出，SpaceX財務體質穩健，加上業務模式多元，意味著公司有能力自行負擔近70%的AI運算基礎設施建置成本。
+</p>
+<p>分析師調高SpaceX股票評等與目標價，並看好這家結合火箭與AI業務企業未來的成長潛力。
+</p>
+<p>SpaceX股價今天收盤上漲0.15%收155.15美元，連續第二個交易日走高；輝達上漲0.72%收141.83美元。
+</p>
+<p>Anthropic上漲2.71%收157.05美元，盤中一度勁揚5.9%。（編譯：徐睿承）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ait/202612253003.aspx"/>
+    <summary>億萬富豪馬斯克積極擴大人工智慧（AI）基礎設施，媒體報導太空探索科技公司（SpaceX）預計2027年採購輝達價值約2500億美元晶片。分析師指出，SpaceX大幅擴建資料中心，若能實現10吉瓦（GW）建置目標，將有望帶動AI產業股票重新評價，重燃投資人對AI的熱情。</summary>
+    <category term="Anthropic"/>
+    <category term="人工智慧"/>
+    <category term="晶片"/>
+    <category term="輝達"/>
+    <category term="彭博"/>
+    <category term="馬斯克"/>
+    <category term="太空探索科技公司"/>
+    <published>2026-12-25T12:38:00+08:00</published>
   </entry>
 </feed>

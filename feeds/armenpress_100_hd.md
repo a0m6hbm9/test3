@@ -1018,6 +1018,14 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 
 ---
+### 莫斯科的帕什尼扬-普京会晤
+
+*2026-12-02 20:58*
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+
+---
 ### 亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军
 
 *2026-10-22 12:13｜阿尔梅努希·姆霍扬*

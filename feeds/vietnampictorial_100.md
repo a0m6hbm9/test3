@@ -2158,7 +2158,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 作为东南亚最大的传统节日，泼水节是吸引许多世界各国游客眼球的事件，体现社区的团结凝聚，人们聚集在一起，边歌边舞，互相泼水，尽情享受戏水带来的欢乐，祈求新年好运。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/05/20/te-nuoc20-15-24-42.jpg?w=800&ssl=1&quality=50"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/05/20/te-nuoc20-15-24-42.jpg?w=800&ssl=1&quality=45"></div>
 
 每年4月中旬，泼水节在东南亚各国举行。泼水节在东南亚每个国家都有不同的名称称呼：老挝称呼为“宋干节”，柬埔寨的“新年节”，泰国的“宋干节”和缅甸的“达降节”。
 
@@ -2606,7 +2606,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/hoguomg-627424-15-44-16.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/huguomg324-15-44-14.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/huguomg324-15-44-14.jpg?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/hoguom524-15-44-13.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2622,7 +2622,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/hungvuong24-15-46-16.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/hoilim24-15-46-15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/hoilim24-15-46-15.jpg?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/taynguyen24-15-46-12.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2730,7 +2730,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 文庙-国子监的奎文阁（1960年拍摄）。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/29/vanmieu-6694.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/29/vanmieu-6694.jpg?w=800&ssl=1&quality=70"></div>
 
 1963年 文庙-国子监。图自越通社
 

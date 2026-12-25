@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-26T01:31:00+08:00</updated>
+  <updated>2026-12-26T02:38:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -40,9 +40,41 @@
     <published>2026-12-25T22:46:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612260003.aspx</id>
+    <title>伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽</title>
+    <updated>2026-12-26T02:38:00+08:00</updated>
+    <author>
+      <name>徐睿承</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社德黑蘭25日綜合外電報導）伊朗官方媒體今天引述伊朗首席談判代表談話報導，在美伊交戰期間，伊朗曾採取特別措施，確保中國船隻安全通過具有戰略重要性的荷莫茲海峽（Strait of Hormuz）。
+</p>
+<p>法新社報導，美國與以色列2月對伊朗發動攻擊後引發中東戰爭。伊朗對中東各地發動攻擊，並封鎖荷莫茲海峽，導致全球市場受到衝擊。
+</p>
+<p>美國則對伊朗港口實施反封鎖措施，試圖進一步打擊這個原本就因制裁而承受經濟壓力的國家。
+</p>
+<p>伊朗國會議長兼首席談判代表卡利巴夫（Mohammad Bagher Ghalibaf）接受中國媒體在伊朗進行的專訪時表示：「在美國實施封鎖期間，大量中國船隻在波斯灣遭遇困難，這些船隻包括中國籍船隻、中國船員駕駛的船隻、運載中國貨物的船隻，或同時具備上述情況的船隻。」
+</p>
+<p>他在伊朗國營電視台播出的訪談中指出：「我們採取了特別措施，協助這些船隻通行，確保它們能安全通過荷莫茲海峽。」
+</p>
+<p>卡利巴夫表示，伊朗與中國的關係並不限於一、兩個領域。「以雙方關係的層次而言，我們討論的不只是一、兩個各別議題，而是全面推動整合性的戰略合作，以達成涵蓋多個面向的目標」。
+</p>
+<p>伊朗革命衛隊經常對認定為親美國家的船隻發出警告，但允許視為友好國家的船隻通行。（編譯： 徐睿承 ）1151226
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612260003.aspx"/>
+    <summary>伊朗官方媒體今天引述伊朗首席談判代表談話報導，在美伊交戰期間，伊朗曾採取特別措施，確保中國船隻安全通過具有戰略重要性的荷莫茲海峽（Strait of Hormuz）。</summary>
+    <category term="卡利巴夫"/>
+    <category term="荷莫茲海峽"/>
+    <category term="美國"/>
+    <category term="伊朗"/>
+    <category term="伊朗革命衛隊"/>
+    <category term="中國"/>
+    <published>2026-12-26T02:38:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612260002.aspx</id>
     <title>奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷</title>
-    <updated>2026-12-26T01:31:00+08:00</updated>
+    <updated>2026-12-25T17:31:00+00:00</updated>
     <author>
       <name>徐睿承</name>
     </author>
@@ -228,27 +260,6 @@
     <category term="台彩"/>
     <category term="大樂透"/>
     <published>2026-12-25T22:08:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ahel/202612250243.aspx</id>
-    <title>今彩539第115311期　頭獎槓龜</title>
-    <updated>2026-12-25T14:07:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>（中央社台北25日電）今彩539第115311期開獎，中獎號碼36、19、04、34、06；派彩結果，頭獎槓龜。
-</p>
-<p>3星彩中獎號碼243，壹獎217注中獎，每注獎金5000元。
-</p>
-<p>4星彩中獎號碼0477，壹獎5注中獎，每注獎金5萬元。
-</p>
-<p>實際中獎獎號及派彩內容，以台彩公司公布為準。1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202612250243.aspx"/>
-    <summary>今彩539第115311期開獎，中獎號碼36、19、04、34、06；派彩結果，頭獎槓龜。</summary>
-    <category term="台彩公司"/>
-    <category term="今彩539"/>
-    <category term="4星彩"/>
-    <category term="3星彩"/>
-    <published>2026-12-25T22:07:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612250241.aspx</id>
@@ -820,40 +831,6 @@
     <category term="川普"/>
     <category term="20國集團"/>
     <published>2026-12-25T20:47:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612250228.aspx</id>
-    <title>教宗良十四世耶誕文告　籲世人正視AI風險與全球戰火</title>
-    <updated>2026-12-25T12:37:00+00:00</updated>
-    <author>
-      <name>洪培英</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社梵蒂岡25日綜合外電報導）羅馬天主教教宗良十四世（Pope Leo XIV）今天在耶誕文告中熱切呼籲世人「覺醒」，正視人工智慧（AI）帶來的風險，以及烏克蘭和加薩走廊人民在戰火中所承受的苦難。
-</p>
-<p>路透社報導，良十四世表示，在全球衝突持續之際，科技進步的速度「要求我們的良知覺醒」。他曾嚴厲批評全球領袖的領導方向，並在其19個月的教宗任期中，將AI引發的擔憂列為核心議題。
-</p>
-<p>良十四世今天在聖伯多祿大教堂（St. Peter's Basilica）的陽台發表「致全城與全球」（Urbi et Orbi）文告並降福信眾，下方廣場據估約有2萬5000名民眾。
-</p>
-<p>他說：「讓我們清醒過來、振作起來，重新體認身為人的意義，並以富有人性的方式行事！」
-</p>
-<p>良十四世譴責蘇丹、烏克蘭及加薩走廊（Gaza Strip）平民所承受的苦難，並指出加薩居民未能獲得足夠援助，全球各地衝突也出現「嚴重違反國際人道法的情況」。
-</p>
-<p>他稍早在聖伯多祿大教堂內向數以千計信徒布道時，也針對AI發出警告，並譴責企圖控制人類的經濟勢力。
-</p>
-<p>良十四世說，耶穌基督誕生於馬槽，顯示上帝重視的不是成功或市場效率，而是人類本身。
-</p>
-<p>此外，他對「將經濟利益及權力追求置於人類生命之上」這樣的傾向感到遺憾，並表示唯有將人類當作「發展的衡量指標」，科技進步才具有正面意義。（編譯： 洪培英 ）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612250228.aspx"/>
-    <summary>羅馬天主教教宗良十四世（Pope Leo XIV）今天在耶誕文告中熱切呼籲世人「覺醒」，正視人工智慧（AI）帶來的風險，以及烏克蘭和加薩走廊人民在戰火中所承受的苦難。</summary>
-    <category term="良十四世"/>
-    <category term="人工智慧"/>
-    <category term="蘇丹"/>
-    <category term="聖伯多祿大教堂"/>
-    <category term="烏克蘭"/>
-    <category term="加薩走廊"/>
-    <published>2026-12-25T20:37:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612250152.aspx</id>
@@ -2046,6 +2023,27 @@
     <category term="台鐵"/>
     <category term="苗栗"/>
     <published>2026-12-25T20:47:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ahel/202612250243.aspx</id>
+    <title>今彩539第115311期　頭獎槓龜</title>
+    <updated>2026-12-25T14:07:00+00:00</updated>
+    <content type="html"><![CDATA[
+<p>（中央社台北25日電）今彩539第115311期開獎，中獎號碼36、19、04、34、06；派彩結果，頭獎槓龜。
+</p>
+<p>3星彩中獎號碼243，壹獎217注中獎，每注獎金5000元。
+</p>
+<p>4星彩中獎號碼0477，壹獎5注中獎，每注獎金5萬元。
+</p>
+<p>實際中獎獎號及派彩內容，以台彩公司公布為準。1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ahel/202612250243.aspx"/>
+    <summary>今彩539第115311期開獎，中獎號碼36、19、04、34、06；派彩結果，頭獎槓龜。</summary>
+    <category term="台彩公司"/>
+    <category term="今彩539"/>
+    <category term="4星彩"/>
+    <category term="3星彩"/>
+    <published>2026-12-25T22:07:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612250233.aspx</id>

@@ -464,10 +464,6 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=70"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122502260088100_P2.jpg&q=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
-
 
 ---
 ### 王毅致电祝贺任雄淳就任韩国外长
@@ -501,6 +497,10 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122504370088100_P2.jpg&q=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122502260088100_P2.jpg&q=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---

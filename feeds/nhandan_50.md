@@ -836,7 +836,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 距离春节还有一个多月，从现在起，各家企业、零售商和分销系统已备足货源，等待消费者踊跃采购。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudi7nb5HtJTbGxKFaYPvRvs9oW7wiEQTEGbbiysayrSLkj0TKSyS3cBzQmxvDRFz7s5_bDIa-7QFd98WPDZ4NxZxvepkKMBhGH1n5wTcl9OoiDwn4SI-4PaSTj-p5hNLuuT/vnanet-potal-hang-viet-nam-chien-ty-trong-lon-tren-thi-truong-hang-hoa-tet-tai-bac-ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudi7nb5HtJTbGxKFaYPvRvs9oW7wiEQTEGbbiysayrSLkj0TKSyS3cBzQmxvDRFz7s5_bDIa-7QFd98WPDZ4NxZxvepkKMBhGH1n5wTcl9OoiDwn4SI-4PaSTj-p5hNLuuT/vnanet-potal-hang-viet-nam-chien-ty-trong-lon-tren-thi-truong-hang-hoa-tet-tai-bac-ninh.jpg.webp"></div>
 
 尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围日渐浓厚，消费需求已显现回暖迹象。平西市场燕凤糖果糕点摊主说，目前前来购买食品、干货、春节糖果和糕点的顾客，主要是购买礼品赠送亲友的人士或准备出境的越侨。与去年相比，糖果和糕点价格没有太大调整，甚至部分商品还降价促销，以提振消费需求。
 
@@ -1388,7 +1388,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 *2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
 

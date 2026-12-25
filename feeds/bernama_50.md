@@ -180,40 +180,6 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 
 ---
-### 大马年底前料迎来17新航司·与各国网络衔接进一步加强
-
-*2026-12-25 12:32｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb9a31a338f55c489c218efb5d8a824b4624e53deb41ed&q=75"></div>
-
-（吉隆坡25日马新社讯）预计今年结束前有多达17家新航空公司在马来西亚投入营运，显示我国与其他国家的航空网络衔接日益紧密。
-
-大马机场（Malaysia Airports）市场营销及航空发展总经理再努丁莫哈末说，今年迄今共有85家航空公司在我国营运。
-
-他周四做客马新社电视制作的《对话空间》节目，谈及“大马航空业发展不局限于吉隆坡国际机场 ”主题时说：“相比之下，2025年我们只有约79家航空公司。就数量而言，飞往大马的航空公司增幅相当令人鼓舞。”
-
-他指出，促使新航空公司进驻大马的因素，包括旅游目的地的吸引力，以及销售机票所能带来的盈利。
-
-“我们有许多可推广的旅游产品。举例来说，大马旅游促进局与砂拉越、槟城等州属的旅游公司合作，有助于我们吸引这些航空公司开通飞往大马的航线。
-
-“在大马机场这方面，我们提供良好的基础设施，让这些航空公司开通飞往大马的航线。”
-
-再努丁说，外国航空公司除了视大马为乘客旅游的最终目的地，也看重大马航空网络衔接东盟邻国的优势，以及连接中国和澳洲的可能性。
-
-他提到，政府决定将2026大马旅游年延长至2027年底，为大马机场控股（MAHB）提供更多机会，进一步提升机场营运及服务素质。
-
-“2026年，我们看到航空公司及大马旅游产品业者都给予相当踊跃的响应。就机场基础设施而言，这也有助于我们提升国内机场的设施。
-
-“以槟城为例，我们正进行机场提升工程，以将每年客运容量从650万人次增至1200万人次。亚庇机场的年客运容量则将从900万人次增至1200万人次。”
-
-他说，大马放眼在2030年成为亚太区乃至全球航空连通性最高的航空枢纽，这是衡量我国航空业发展进度的指标之一，而吉隆坡国际机场则是这一航空网络的核心。
-
-“吉隆坡国际机场将始终是主要枢纽，同时我们也会继续吸引更多航空公司开通飞往槟城、浮罗交怡、古晋及亚庇的航线。这些都是我们一直重点关注的机场。”
-
-標籤：大马年底前料迎来17新航司·与各国网络衔接进一步加强、news malaysia
-
-
----
 ### 菲再声索沙主权·大马斥毫无根据
 
 *2026-12-25 12:32｜BERNAMA*
@@ -279,28 +245,6 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 圣诞节主题慈悯促销活动于本月15日至24日举行，而从本月4日持续至2027年1月10日的开学慈悯促销活动，则获得39家霸市参与，以协助家长为孩子做好开学准备。
 
 標籤：东铁通车带动丹州乘客潮·内贸部促食肆遵价格规定、news malaysia
-
-
----
-### 安华提醒家长善用学校假期教育孩子
-
-*2026-12-25 17:32｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62&q=75"></div>
-
-（浮罗交怡25日马新社讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
-
-他说，学校假期不仅是带孩子外出度假的机会，也可借此多了解孩子的成长情况，包括他们的祈祷、学业和与同龄朋友交往的情况。
-
-“因此，在假期期间，要抽出时间与孩子交流，关心他们的祈祷、学业及交友情况，这就是我们教育孩子的方式。要守护国家，就必须从家庭做起。”
-
-他今天在双溪孟胡鲁阿依沙清真寺，与民众一起完成周五聚礼后，对记者这么说。
-
-他说，培养年轻一代和守护国家未来，必须从家庭做起，而家长在教育子女方面起到重要作用。
-
-他希望各家庭能够善用假期，尤其是多关注孩子的教育和宗教信仰。
-
-標籤：安华提醒家长善用学校假期教育孩子、news malaysia
 
 
 ---
@@ -516,9 +460,17 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 ---
 ### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
-*2026-11-25 17:56｜BERNAMA*
+*2026-11-25 17:56*
 
-携手UNIMAS办青年理财嘉年华 · 保诚：
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+党团文告
+
+25/11/2026 05:56 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
@@ -550,7 +502,57 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
-標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
+KEYWORDS
+
+8h ago
+
+9h ago
+
+10h ago
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2639364#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---
@@ -698,7 +700,15 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 强化中小微企业生态系统·企合部扩大融资市场准入
 
-*2026-12-20 14:00｜BERNAMA*
+*2026-12-20 14:00*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+20/12/2026 02:00 PM
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
 
@@ -744,7 +754,57 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
-標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
+KEYWORDS
+
+8h ago
+
+9h ago
+
+10h ago
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2650158#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---

@@ -1,3 +1,63 @@
+### Australian technology set to change detection of deadly leftovers from war
+
+*2026-12-25 19:00｜Sarah Gerathy*
+
+Landmines are still scattered in fields in about 60 countries around the world, and the job of clearing them is time consuming and dangerous.
+
+標籤：Unrest, Conflict and War、Science and Technology
+
+
+---
+### Why Australia's first NBA coach has mixed feelings about getting the gig
+
+*2026-12-25 18:59｜Kamin Gock*
+
+Adam Caporn made history by becoming the first Australian-born head coach in the NBA, but he describes the moment as "unfortunate".
+
+標籤：Basketball
+
+
+---
+### The Sydney Hobart Yacht Race explained
+
+*2026-12-25 18:57｜James Dunlevie*
+
+New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.
+
+標籤：Sailing
+
+
+---
+### Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman
+
+*2026-12-25 18:52｜Velvet Winter*
+
+The actor and filmmaker talks community theatre, Oscar bait and why The Debut wouldn't exist without its star, Julianne Moore.
+
+標籤：Movies、Arts, Culture and Entertainment、Theatre
+
+
+---
+### Australia's housing crisis pushes would-be home owners overseas
+
+*2026-12-25 18:50｜April McLennan*
+
+Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.
+
+標籤：Rental Housing、Home、Housing Policy、Migration Policy、Cost of Living
+
+
+---
+### Rare rainforest restored thanks to half a century of pulling weeds
+
+*2026-12-25 18:45｜Sarah Moss*
+
+Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.
+
+標籤：Forest Regeneration
+
+
+---
 ### I watched dozens of new movies in 2026. Here are the best and the worst
 
 *2026-12-25 18:30｜Velvet Winter*
@@ -42,7 +102,7 @@ King Charles say the "light of humanity" must not be eclipsed by new technology 
 
 *2026-12-25 13:12｜Rachel Jennings and Andrew Chounding*
 
-More than one hundred residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
+More than 100 residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
 
 標籤：Bushfires、Disaster and Emergency Response
 
@@ -185,63 +245,3 @@ Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Box
 Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.
 
 標籤：Terrorist Attacks、Terrorism
-
-
----
-### Christmas Day brings mixed bag of weather across Australia
-
-*2026-12-24 22:30*
-
-Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country
-
-標籤：Weather、Public Emergencies
-
-
----
-### Why young Australians are drinking less
-
-*2026-12-24 21:18｜Shari Hams*
-
-Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and Pilates to run clubs and line dancing.
-
-標籤：Young People、Alcohol
-
-
----
-### Why these Tasmanians are heading to work on Christmas Day
-
-*2026-12-24 21:17｜Monty Jacka*
-
-From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.
-
-標籤：Christmas
-
-
----
-### How a sand grain's travel history tells a story about Earth's evolution
-
-*2026-12-24 20:56｜Leah MacLennan*
-
-Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.
-
-標籤：Earth Science、Geology、Mineral Sands、Science
-
-
----
-### At least 115 people killed in Congo during days of flooding
-
-*2026-12-24 20:34*
-
-As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.
-
-標籤：Floods
-
-
----
-### The Coalition wanted to pass six bills before Christmas. It managed three
-
-*2026-12-24 20:21｜Kate Ashton*
-
-The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.
-
-標籤：State and Territory Parliament

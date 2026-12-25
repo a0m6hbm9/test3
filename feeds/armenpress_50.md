@@ -930,7 +930,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 <div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/7MdhRz7TUzLdx6hpekn3hGrFSixFwPaz2Z5DgvlK.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/D2UDa44rxPAraZH4yOI79TvwZ1QJXS9xHLB4H32D.webp?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/D2UDa44rxPAraZH4yOI79TvwZ1QJXS9xHLB4H32D.webp?w=800&ssl=1&quality=55"></div>
 
 <div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/eB1b6krZ56NhTPISAgnYFVEioNdynY01zJ3VNN6H.webp?w=800&ssl=1&quality=75"></div>
 
@@ -1018,6 +1018,14 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 
 ---
+### 莫斯科的帕什尼扬-普京会晤
+
+*2026-12-02 20:58*
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+
+
+---
 ### 亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军
 
 *2026-10-22 12:13｜阿尔梅努希·姆霍扬*
@@ -1065,21 +1073,3 @@ GTC大会是人工智能行业的重要国际交流平台，汇聚了科技企�
 Firebird正在发展人工智能工厂的国际网络。其在亚美尼亚的第一家工厂已投入使用，配备6,144块英伟达Blackwell B200 GPU。该公司的扩展计划还设想部署英伟达Vera Rubin系统，并将GPU总数增至约70,000块。
 
 该公司还正在哈萨克斯坦建设人工智能基础设施，并探索在尼泊尔实施类似项目的可能性。在亚美尼亚启动的这一项目有助于提升亚美尼亚在全球人工智能领域的地位，并为当地企业和专业人才开展国际合作创造新的机遇。
-
-
----
-### 《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲
-
-*2026-08-13 12:43*
-
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/08/13/3ls6pdA91wmwhxQaHTCacx4bEQYJwp08xFIESgUD.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>《阿耳忒弥斯二号》登月任务的宇航员将在第八届斯塔尔慕斯节日期间发表演讲</em></p>
-
-美国宇航局最新月球任务，历史性的《阿耳忒弥斯二号》任务的两名成员美国宇航员维克多.格洛弗和加拿大宇航员杰里米.汉森将作为演讲嘉宾出席第八届斯塔尔慕斯（Starmus）节日。
-
-该节日自2011年起举办，由亚美尼亚天体物理学家加里克·伊斯拉埃良和天体物理学家兼传奇皇后乐队吉他手布赖恩·梅共同创办，今年将于10月17日至22日在西班牙特内里费岛和拉帕尔马岛举行。
-
-杰里米.汉森在一份声明中说：“能够与如此多来自科学、太空和文化领域的杰出思想家和领军人物一同出席第八届斯塔尔慕斯节，并与斯塔尔慕斯社区分享‘阿耳忒弥斯二号’的经历，我感到非常荣幸。这个节日创造了一个独特的环境，让好奇心、探索精神和人类探索的勇气汇聚一堂。我很高兴能参与这场对话——探索新思想，激励下一代仰望星空、大胆梦想、勇于探索。”
-
-第八届斯塔尔慕斯节将以“追寻真理”为主题。
-
-节日联合创始人加里克·伊斯拉埃良在12月16日举行的新闻发布会上宣布，将设立一枚以珍·古道尔命名的新奖章，名为“Jane Goodall Earth Medal。”

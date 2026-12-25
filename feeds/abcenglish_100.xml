@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T18:30:00+00:00</updated>
+  <updated>2026-12-25T19:00:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,97 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484</id>
+    <title>Australian technology set to change detection of deadly leftovers from war</title>
+    <updated>2026-12-25T19:00:37+00:00</updated>
+    <author>
+      <name>Sarah Gerathy</name>
+    </author>
+    <content type="html"><![CDATA[<p>Landmines are still scattered in fields in about 60 countries around the world, and the job of clearing them is time consuming and dangerous.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484"/>
+    <summary>Landmines are still scattered in fields in about 60 countries around the world, and the job of clearing them is time consuming and dangerous.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Science and Technology"/>
+    <published>2026-12-25T19:00:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/boomers-adam-caporn-first-aussie-nba-coach-washington-wizards/107530350</id>
+    <title>Why Australia's first NBA coach has mixed feelings about getting the gig</title>
+    <updated>2026-12-25T18:59:21+00:00</updated>
+    <author>
+      <name>Kamin Gock</name>
+    </author>
+    <content type="html"><![CDATA[<p>Adam Caporn made history by becoming the first Australian-born head coach in the NBA, but he describes the moment as "unfortunate".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/boomers-adam-caporn-first-aussie-nba-coach-washington-wizards/107530350"/>
+    <summary>Adam Caporn made history by becoming the first Australian-born head coach in the NBA, but he describes the moment as "unfortunate".</summary>
+    <category term="Basketball"/>
+    <published>2026-12-25T18:59:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538</id>
+    <title>The Sydney Hobart Yacht Race explained</title>
+    <updated>2026-12-25T18:57:26+00:00</updated>
+    <author>
+      <name>James Dunlevie</name>
+    </author>
+    <content type="html"><![CDATA[<p>New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"/>
+    <summary>New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.</summary>
+    <category term="Sailing"/>
+    <published>2026-12-25T18:57:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176</id>
+    <title>Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman</title>
+    <updated>2026-12-25T18:52:11+00:00</updated>
+    <author>
+      <name>Velvet Winter</name>
+    </author>
+    <content type="html"><![CDATA[<p>The actor and filmmaker talks community theatre, Oscar bait and why The Debut wouldn't exist without its star, Julianne Moore.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176"/>
+    <summary>The actor and filmmaker talks community theatre, Oscar bait and why The Debut wouldn't exist without its star, Julianne Moore.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Theatre"/>
+    <published>2026-12-25T18:52:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726</id>
+    <title>Australia's housing crisis pushes would-be home owners overseas</title>
+    <updated>2026-12-25T18:50:31+00:00</updated>
+    <author>
+      <name>April McLennan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"/>
+    <summary>Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.</summary>
+    <category term="Rental Housing"/>
+    <category term="Home"/>
+    <category term="Housing Policy"/>
+    <category term="Migration Policy"/>
+    <category term="Cost of Living"/>
+    <published>2026-12-25T18:50:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742</id>
+    <title>Rare rainforest restored thanks to half a century of pulling weeds</title>
+    <updated>2026-12-25T18:45:04+00:00</updated>
+    <author>
+      <name>Sarah Moss</name>
+    </author>
+    <content type="html"><![CDATA[<p>Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742"/>
+    <summary>Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.</summary>
+    <category term="Forest Regeneration"/>
+    <published>2026-12-25T18:45:04+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280</id>
     <title>I watched dozens of new movies in 2026. Here are the best and the worst</title>
@@ -79,10 +170,10 @@
     <author>
       <name>Rachel Jennings and Andrew Chounding</name>
     </author>
-    <content type="html"><![CDATA[<p>More than one hundred residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
+    <content type="html"><![CDATA[<p>More than 100 residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204"/>
-    <summary>More than one hundred residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.</summary>
+    <summary>More than 100 residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.</summary>
     <category term="Bushfires"/>
     <category term="Disaster and Emergency Response"/>
     <published>2026-12-25T13:12:21+00:00</published>
@@ -268,88 +359,5 @@
     <category term="Terrorist Attacks"/>
     <category term="Terrorism"/>
     <published>2026-12-24T23:08:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434</id>
-    <title>Christmas Day brings mixed bag of weather across Australia</title>
-    <updated>2026-12-24T22:30:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434"/>
-    <summary>Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country</summary>
-    <category term="Weather"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-24T22:30:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030</id>
-    <title>Why young Australians are drinking less</title>
-    <updated>2026-12-24T21:18:02+00:00</updated>
-    <author>
-      <name>Shari Hams</name>
-    </author>
-    <content type="html"><![CDATA[<p>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and Pilates to run clubs and line dancing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030"/>
-    <summary>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and Pilates to run clubs and line dancing.</summary>
-    <category term="Young People"/>
-    <category term="Alcohol"/>
-    <published>2026-12-24T21:18:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872</id>
-    <title>Why these Tasmanians are heading to work on Christmas Day</title>
-    <updated>2026-12-24T21:17:20+00:00</updated>
-    <author>
-      <name>Monty Jacka</name>
-    </author>
-    <content type="html"><![CDATA[<p>From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872"/>
-    <summary>From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.</summary>
-    <category term="Christmas"/>
-    <published>2026-12-24T21:17:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468</id>
-    <title>How a sand grain's travel history tells a story about Earth's evolution</title>
-    <updated>2026-12-24T20:56:17+00:00</updated>
-    <author>
-      <name>Leah MacLennan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468"/>
-    <summary>Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.</summary>
-    <category term="Earth Science"/>
-    <category term="Geology"/>
-    <category term="Mineral Sands"/>
-    <category term="Science"/>
-    <published>2026-12-24T20:56:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422</id>
-    <title>At least 115 people killed in Congo during days of flooding</title>
-    <updated>2026-12-24T20:34:38+00:00</updated>
-    <content type="html"><![CDATA[<p>As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"/>
-    <summary>As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.</summary>
-    <category term="Floods"/>
-    <published>2026-12-24T20:34:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466</id>
-    <title>The Coalition wanted to pass six bills before Christmas. It managed three</title>
-    <updated>2026-12-24T20:21:39+00:00</updated>
-    <author>
-      <name>Kate Ashton</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466"/>
-    <summary>The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.</summary>
-    <category term="State and Territory Parliament"/>
-    <published>2026-12-24T20:21:39+00:00</published>
   </entry>
 </feed>

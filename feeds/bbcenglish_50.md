@@ -14,11 +14,11 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 
 ---
-### Camilla misses traditional service at Sandringham due to flu
+### Strictly Come Dancing crowns its Christmas champions
 
-*2026-12-25 14:18*
+*2026-12-25 18:38*
 
-Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
+The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
 
 
 ---
@@ -62,27 +62,11 @@ How much attention did you pay to what happened in the world between January and
 
 
 ---
-### Couple who let a stranger in at Christmas hope their story has inspired others
+### Our story about an act of kindness went global last Christmas - we hope it inspired others
 
 *2026-12-25 08:31*
 
 Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.
-
-
----
-### How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas
-
-*2026-12-25 00:27*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
-### What it's like to work the Christmas shift - by those on the NHS front line
-
-*2026-12-25 00:06*
-
-We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
 
 
 ---
@@ -94,11 +78,27 @@ How exactly do you photograph cars racing at 200mph? Why is getting drenched som
 
 
 ---
+### How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas
+
+*2026-12-25 00:27*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+
+---
 ### Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins
 
 *2026-12-25 06:03*
 
 Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins
+
+
+---
+### What it's like to work the Christmas shift - by those on the NHS front line
+
+*2026-12-25 00:06*
+
+We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
 
 
 ---
@@ -126,6 +126,14 @@ Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
 
 
 ---
+### Camilla misses traditional service at Sandringham due to flu
+
+*2026-12-25 14:18*
+
+Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
+
+
+---
 ### US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
 *2026-12-25 17:30*
@@ -139,14 +147,6 @@ The northeast has been hardest hit, and more than 1,800 flights are delayed and 
 *2026-12-25 12:23*
 
 The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
-
-
----
-### Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-
-*2026-12-25 16:09*
-
-The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
 
 
 ---

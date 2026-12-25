@@ -836,7 +836,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 距离春节还有一个多月，从现在起，各家企业、零售商和分销系统已备足货源，等待消费者踊跃采购。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudi7nb5HtJTbGxKFaYPvRvs9oW7wiEQTEGbbiysayrSLkj0TKSyS3cBzQmxvDRFz7s5_bDIa-7QFd98WPDZ4NxZxvepkKMBhGH1n5wTcl9OoiDwn4SI-4PaSTj-p5hNLuuT/vnanet-potal-hang-viet-nam-chien-ty-trong-lon-tren-thi-truong-hang-hoa-tet-tai-bac-ninh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudi7nb5HtJTbGxKFaYPvRvs9oW7wiEQTEGbbiysayrSLkj0TKSyS3cBzQmxvDRFz7s5_bDIa-7QFd98WPDZ4NxZxvepkKMBhGH1n5wTcl9OoiDwn4SI-4PaSTj-p5hNLuuT/vnanet-potal-hang-viet-nam-chien-ty-trong-lon-tren-thi-truong-hang-hoa-tet-tai-bac-ninh.jpg.webp"></div>
 
 尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围日渐浓厚，消费需求已显现回暖迹象。平西市场燕凤糖果糕点摊主说，目前前来购买食品、干货、春节糖果和糕点的顾客，主要是购买礼品赠送亲友的人士或准备出境的越侨。与去年相比，糖果和糕点价格没有太大调整，甚至部分商品还降价促销，以提振消费需求。
 
@@ -1388,7 +1388,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 *2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
 
@@ -2176,10 +2176,6 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-25 16:29｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqndQHigfppneQrdrITO_QbKi1zd2xsQeO6-tYFrjkXyg4upF3tqQDhZtxxeQEVNDE/infographic-cong-nghe-viet-nam.png.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月25日星期五 16:29
-
 12月23日，越南科学技术新闻工作者俱乐部公布了2026年十大科学技术事件评选结果。这是越南科学技术新闻工作者俱乐部连续第21年举办这一评选活动，来自中央和地方新闻媒体机构、负责科学技术领域报道的记者和编辑参加评选。评选领域包括机制政策、自然科学、社会科学与人文科学、应用科学、推崇科学家以及国际合作。
 
 標籤：科学技术、越南科学技术新闻工作者俱乐部、'科学技术、越南科学技术新闻工作者俱乐部'
@@ -2252,7 +2248,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 今年11月中旬，为期39天38夜的越南陆路全境游正式投入商业运营的消息引起了众多旅游从业者的关注。这是一款规模罕见的长线旅游产品，由越南国内一家旅游企业负责运营，旨在串联越南北部、中部、西原、东南部及九龙江三角洲地区的各个旅游目的地。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7glh7auDubVYw3NkRH5ZhTLHkO3i02eaoDnB-9VyY4dbg/2412dulich.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7glh7auDubVYw3NkRH5ZhTLHkO3i02eaoDnB-9VyY4dbg/2412dulich.jpg.webp"></div>
 
 值得注意的是，该全境游并未将游客局限于固定的长时间旅行行程，而是将整个行程划分为五大路段，涵盖60多条子线路，在数十个固定站点每日组织散客拼团出发，并采取循环运营模式。这种运营方式使游客能够根据自身需求、兴趣和时间安排灵活选择行程，轻松地在任意一段行程中加入或退出，同时全线旅游服务仍保持有序运转。由于该产品刚刚投入运营，其可持续性和长期运营能力尚需时间检验。然而，从市场和行业管理的角度来看，这种旅游线路组织方式触及了越南旅游业多年来面临的一个核心问题，即如何通过实质性联动激发发展活力。
 

@@ -930,7 +930,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 <div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/7MdhRz7TUzLdx6hpekn3hGrFSixFwPaz2Z5DgvlK.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/D2UDa44rxPAraZH4yOI79TvwZ1QJXS9xHLB4H32D.webp?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/D2UDa44rxPAraZH4yOI79TvwZ1QJXS9xHLB4H32D.webp?w=800&ssl=1&quality=55"></div>
 
 <div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/12/eB1b6krZ56NhTPISAgnYFVEioNdynY01zJ3VNN6H.webp?w=800&ssl=1&quality=75"></div>
 
@@ -1015,6 +1015,14 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 据“亚美尼亚通讯社”报道，视频中唐纳德·特朗普指着尼科尔.帕什尼扬说：“他是冠军，是赢家。”
 
 亚美尼亚总理回应道：“非常感谢，这归功于您。”
+
+
+---
+### 莫斯科的帕什尼扬-普京会晤
+
+*2026-12-02 20:58*
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---

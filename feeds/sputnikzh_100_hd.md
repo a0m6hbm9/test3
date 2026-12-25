@@ -1434,6 +1434,22 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 媒体：北约难以对被俄罗斯潜艇利用的GIUK缺口的通行情况保持监视
+
+*2026-12-26 03:00｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月25日电 法国《世界报》援引北约驻诺福克联合部队司令部负责规划事务的副参谋长让-马兰·德布雷的话报道，北约很难对GIUK海峡通道的通行情况保持监视，包括俄罗斯潜艇在内的舰艇利用这条通道驶入大西洋。
+
+GIUK缺口（即格陵兰岛—冰岛—英国线）位于北大西洋，连接格陵兰岛、冰岛和英国之间的海域。GIUK缺口对于舰艇和在北极与北大西洋之间的航行具有重要战略意义。
+
+该报指出，北约驻诺福克联合部队司令部的任务是监视俄罗斯在从芬兰到北大西洋和北极地区这一广阔区域内的活动。为此，该司令部需协调北约在大片区域内的各类监视手段。
+
+德布雷指出：“地理条件带来了一些问题。用护卫舰监视GIUK缺口，就好比用一辆汽车来监视整个欧洲。”
+
+標籤：北约、国际、俄罗斯、潜艇
+
+
+---
 ### 俄外长：泽连斯基将欧洲领导人挟为“人质”
 
 *2026-12-25 22:20｜俄罗斯卫星通讯社*
@@ -1462,7 +1478,7 @@ LiveInternet counter /LiveInternet
 
 帕什姆奇进一步表示，为实现这一功能，用户需要在智能手机上安装支持NFC功能的银行应用程序，将银行卡信息添加到应用程序中，之后便可在俄罗斯商店进行支付。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/02/1040441039_0:56:2000:1181_1920x0_80_0_0_338e75a8d43c3e96ea925189c911b653.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗央行：俄罗斯和伊朗已完成两国支付系统整合的最后阶段 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/02/1040441039_0:56:2000:1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗央行：俄罗斯和伊朗已完成两国支付系统整合的最后阶段 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 伊朗央行副行长马苏德·帕什姆奇表示，俄罗斯支付系统“MIR”与伊朗支付系统Shetab整合工作的最后阶段已经完成，现在，伊朗公民可使用伊朗银行卡在俄罗斯商店消费。
 
@@ -1606,7 +1622,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ilya Timin
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072519784_0:91:3319:1958_1920x0_80_0_0_f5e8412530a4b69684f8c3baea2aedab.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：北极应成为合作地区 俄方愿与美国及其他国家开展合作 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072519784_0:91:3319:1958_1920x0_80_0_0_4bd6a8298028edccb4e34ba8ff4f1c16.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：北极应成为合作地区 俄方愿与美国及其他国家开展合作 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯总统新闻秘书佩斯科夫表示，北极应成为合作而非对抗的地区，莫斯科对与美国及其他国家开展合作持开放态度。
 
@@ -1668,7 +1684,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯国防部此前宣布，新年和圣诞节期间，在特别军事行动区整个战斗接触线以及全境实施停火。自莫斯科时间12月24日零时1分至12月26日零时1分天主教圣诞节期间、12月31日零时1分至2027年1月2日零时1分新年期间、2027年1月6日零时1分至1月8日零时1分东正教圣诞节期间实施停火。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102908/06/1029080623_0:605:7360:3549_1920x0_80_0_0_f0695c255edb38a80b6c4af7f0210a2b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102908%2F06%2F1029080623_0%3A605%3A7360%3A3549_1920x0_80_0_0_f0695c255edb38a80b6c4af7f0210a2b.jpg&q=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：俄罗斯、乌克兰、乌克兰冲突、国际
 
@@ -1688,7 +1704,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Vasily Batanov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101904/22/1019042229_0:62:1201:737_1920x0_80_0_0_14c4d07cb97d7e0183edcacd7004bdf2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：乌军12月19日至23日在特别军事行动中损失约6105名军人 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101904%2F22%2F1019042229_0%3A62%3A1201%3A737_1920x0_80_0_0_14c4d07cb97d7e0183edcacd7004bdf2.jpg&q=75"></div><p align="center"><em>俄国防部：乌军12月19日至23日在特别军事行动中损失约6105名军人 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 据俄罗斯国防部发布的战报，12月19日至23日，乌军在特别军事行动中损失约6105名军人。
 
@@ -1712,7 +1728,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ramil Sitdikov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/06/17/1033945142_0:0:1000:563_1920x0_80_0_0_e549d18ce5a207925950455af479fadb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军12月19-23日击中14艘向乌克兰运送军用物资的干货船 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F06%2F17%2F1033945142_0%3A0%3A1000%3A563_1920x0_80_0_0_e549d18ce5a207925950455af479fadb.jpg&q=75"></div><p align="center"><em>俄国防部：俄军12月19-23日击中14艘向乌克兰运送军用物资的干货船 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 据俄罗斯国防部消息，12月19日至23日，俄军击中14艘向乌克兰运送武器、军用设备和两用物资的干货船。
 
@@ -1720,7 +1736,7 @@ LiveInternet counter /LiveInternet
 
 俄国防部战报显示：“停火生效前，12月19日至23日，俄罗斯武装力量击中14艘向运送武器、军用设备和两用物资的干货船。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/0e/1057689675_0:410:3072:1639_1920x0_80_0_0_596c98f596060721d6b81e280b64a6c4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞停火期间顿涅茨克记录到乌军两次袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F0e%2F1057689675_0%3A410%3A3072%3A1639_1920x0_80_0_0_596c98f596060721d6b81e280b64a6c4.jpg&q=75"></div><p align="center"><em>圣诞停火期间顿涅茨克记录到乌军两次袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：俄罗斯、乌克兰、乌克兰冲突、国际
 
@@ -1759,24 +1775,6 @@ LiveInternet counter /LiveInternet
 他补充道："我相信，俄罗斯运动员只会更强大，当俄罗斯队获得参加国际赛事、与世界顶尖队伍竞争的机会时，俄罗斯运动员将崭露头角。"
 
 標籤：俄罗斯、体育、冰球、国际体育仲裁法院、欧盟、运动员
-
-
----
-### 美分析师：欧洲错误地认为基辅能够击败莫斯科
-
-*2026-12-25 15:01｜俄罗斯卫星通讯社*
-
-美国分析师帕特里克·亨宁森在YouTube频道上表示，欧洲领导人错误地认为乌克兰有能力战胜俄罗斯。
-
-亨宁森指出：“在哪个宇宙中，乌克兰能战胜俄罗斯这样的超级大国？也就是说，我们这里到底在谈论什么平行量子维度？这纯属幻想……这种魔幻的思维如今非常流行，尤其是在西方政坛。”
-
-他同时强调，对政权无限期的资助将无法挽救它的失败。
-
-这位专家补充指出：“我们还需要再提供多少千亿，才能说我们已经给了乌克兰足够的钱？”
-
-莫斯科曾多次警告西方国家，向乌克兰提供武器不会改变任何事情，只会延长冲突。俄罗斯外交部长谢尔盖·拉夫罗夫强调，任何此类货物都将成为俄罗斯的合法打击目标。
-
-標籤：乌克兰、欧洲、俄罗斯
 
 
 ---

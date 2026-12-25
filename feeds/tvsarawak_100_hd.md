@@ -114,6 +114,26 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
+### Op Cegah Jenayah: Lima lelaki ditahan di Kota Samarahan
+
+*2026-12-25 01:30｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-SAMARAHAN-IPD-OPCEGAHJENAYAH.jpg?w=1200&ssl=1&quality=75"></div>
+
+KOTA SAMARAHAN, 25 Dis: Lima lelaki ditahan dalam Op Bersepadu Cegah Jenayah yang dilaksanakan Ibu Pejabat Polis Daerah (IPD) Kota Samarahan di sekitar daerah ini semalam.
+
+Ketua Polis Daerah Kota Samarahan, Superintendan Mohd Irwan Hafiz Md Radzi berkata, daripada jumlah itu, tiga lelaki ditahan kerana disyaki terbabit dalam kesalahan berkaitan dadah, manakala dua lagi ditahan bagi membantu siasatan kes pecah rumah.
+
+“Dalam operasi berkenaan, polis turut merampas bahan disyaki syabu dengan anggaran berat kasar 1.50 gram serta beberapa barangan yang dipercayai mempunyai kaitan dengan kes pecah rumah.
+
+“Operasi yang melibatkan seramai 11 pegawai dan anggota polis itu turut menyaksikan pemeriksaan terhadap 64 kenderaan dan 74 individu,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu lintas hasil pemeriksaan yang dijalankan.
+
+“Operasi berkenaan bertujuan mencegah jenayah pecah rumah dan curi, selain membanteras penyalahgunaan dadah serta meningkatkan tahap keselamatan masyarakat setempat,” tegasnya. – TVS
+
+
+---
 ### 婆航获选东运会官方航司 承接11国健儿航班安排
 
 *2026-12-24 18:30｜Jeeridyne*
@@ -131,26 +151,6 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
 
 随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
-
-
----
-### Op Cegah Jenayah: Lima lelaki ditahan di Kota Samarahan
-
-*2026-12-25 01:30｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-SAMARAHAN-IPD-OPCEGAHJENAYAH.jpg&q=75"></div>
-
-KOTA SAMARAHAN, 25 Dis: Lima lelaki ditahan dalam Op Bersepadu Cegah Jenayah yang dilaksanakan Ibu Pejabat Polis Daerah (IPD) Kota Samarahan di sekitar daerah ini semalam.
-
-Ketua Polis Daerah Kota Samarahan, Superintendan Mohd Irwan Hafiz Md Radzi berkata, daripada jumlah itu, tiga lelaki ditahan kerana disyaki terbabit dalam kesalahan berkaitan dadah, manakala dua lagi ditahan bagi membantu siasatan kes pecah rumah.
-
-“Dalam operasi berkenaan, polis turut merampas bahan disyaki syabu dengan anggaran berat kasar 1.50 gram serta beberapa barangan yang dipercayai mempunyai kaitan dengan kes pecah rumah.
-
-“Operasi yang melibatkan seramai 11 pegawai dan anggota polis itu turut menyaksikan pemeriksaan terhadap 64 kenderaan dan 74 individu,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu lintas hasil pemeriksaan yang dijalankan.
-
-“Operasi berkenaan bertujuan mencegah jenayah pecah rumah dan curi, selain membanteras penyalahgunaan dadah serta meningkatkan tahap keselamatan masyarakat setempat,” tegasnya. – TVS
 
 
 ---
@@ -194,7 +194,7 @@ Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu li
 
 *2026-12-24 11:02｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂政府明年将拨款2亿令吉，继续推行砂免费高等教育计划（FTES），预计将惠及多达1万零600名学生。
 
@@ -218,7 +218,7 @@ Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu li
 
 *2026-12-24 10:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着越来越多跨国企业进驻砂各领域，不仅进一步提升了砂投资吸引力，也为经济发展注入新动力。
 

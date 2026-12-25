@@ -1,3 +1,13 @@
+### Nigeria: Christmas Day stampede leaves many dead
+
+*2026-12-25 18:50*
+
+Police are investigating whether the deadly gathering in Nigeria's Cross River State, an alleged food drive, was planned or the product of misinformation.
+
+標籤：News
+
+
+---
 ### Saudi pop music is thriving — but for the right reasons?
 
 *2026-12-25 18:30*
@@ -185,16 +195,6 @@ A suicide bomber blew himself up among mourners attending a funeral in the resti
 The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future "on hold," its universities are falling behind.
 
 標籤：World
-
-
----
-### Germany: Teenager 'trainsurfs' from Hamburg to Hanover
-
-*2026-12-24 12:29*
-
-A teenager was arrested after "trainsurfing" on a high-speed ICE train between two German cities. Police warned that such activities are not only illegal but also highly dangerous.
-
-標籤：News
 
 
 ---
