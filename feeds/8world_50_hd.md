@@ -1,3 +1,61 @@
+### 巴士连撞多车事件引关注 专家吁加强职业司机心理健康评估
+
+*2026-12-25 08:55｜8world*
+
+摘要：专家指出，患有精神疾病不代表不适合开车，评估时应考虑病情的严重程度、稳定性及对驾驶能力的影响。
+
+专家建议加强职业司机的心理健康评估机制，并根据司机的病情和复发风险决定复诊频率。
+
+专家建议陆路交通业可借鉴航空业的做法，引入伙伴制度、善用科技监测，并加强职场心理健康支援，及早识别潜在风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_085405.png?w=1200&ssl=1&quality=75"></div>
+
+2026年2月23日巴士连撞多车事件中肇事司机驾驶的巴士（左）以及事件中受损的车辆（右）。（图：亚洲新闻台/Alyssa Tan、社交媒体）
+
+中央快速公路（CTE）日前发生的巴士连撞多车事件引发社会对职业司机心理健康的关注。专家指出，患有精神疾病不代表不适合开车，与其一律禁止患者驾驶，不如完善心理健康评估机制，加强职场支援，及早识别潜在风险。
+
+《8视界新闻网》早前报道，一名40岁印度籍私人巴士司机星期三（23日）在快速公路上危险驾驶，期间与多辆汽车发生碰撞，导致至少21人受伤。男子遭警方开枪击中后不治。
+
+警方初步调查显示，男子事发时出现精神状态异常的迹象。
+
+接受亚洲新闻台CNA访问的专家指出，评估一个人的精神状态是否适合开车，除了考虑疾病诊断结果，也须考虑症状的严重程度和稳定性，以及病情是否影响患者开车时的判断力、专注力和反应速度。
+
+Connections MindHealth 医疗总监 Jared Ng说：“许多精神疾病患者接受有效治疗后，多年来一直保持良好的健康状况，也能过着充实且富有成效的生活。我认为，仅仅因为他们被诊断患有精神疾病，就禁止他们开车，既不公平，从临床角度来看也不恰当。事实上，病情得到良好控制并定期复诊的精神疾病患者，在公路上开车时，可能比那些尚未确诊、也未接受治疗的患者更安全。”
+
+Promises Healthcare 精神科医生 Rajesh Jacob 指出，专家在评估患者是否适合开车时，也会考虑他们是否获得足够的社会支援，以及是否有可能导致病情恶化的酗酒或药物滥用史。
+
+此外，精神科药物的副作用，例如嗜睡或注意力下降，也是评估时须考虑的因素。他指出，理论上，医生可以开出不影响驾驶能力的药物，也可在确保患者病情稳定的前提下，尽可能降低药物剂量。
+
+专家认为，职业司机须长时间开车，有必要对他们进行更严格的评估。
+
+根据陆路交通管理局的规定，职业驾照申请者必须接受体检。50岁至64岁的职业司机须每两年接受一次体检，65岁及以上的职业司机则须每年体检。
+
+有精神疾病病史的职业司机也须取得精神科医生或主治医生的证明，确认他们适合驾驶公共服务车辆。
+
+不过，专家指出，体检只能反映司机当时的健康状况，无法准确预测他们的精神健康状况何时会恶化。
+
+Annabelle Psychology的首席临床心理学家Annabelle Chow建议，应制定更明确和统一的准则，根据司机的病情和复发风险进行评估，而非单凭年龄，决定复诊的频率。
+
+她指出：“我们也须关注那些尚未被诊断患有精神疾病的人。如果制度只关注有病史的人，就会忽略那些正面对心理健康问题、却从未寻求帮助的人。”
+
+专家建议陆路交通业借鉴航空业的做法，除了安排司机接受正式的健康评估，也可建立同侪支援机制，并为司机提供保密且收费合理的心理健康服务。
+
+雇主、同事和家属也可发挥更大的作用，及早察觉司机在睡眠、行为、情绪或判断力方面的变化。
+
+南洋理工大学淡马锡实验室高级首席研究科学家Fabian Lim建议引入伙伴制度，让司机互相留意是否出现不安全的行为，并在必要时安排进一步评估。
+
+他也建议业者，可利用穿戴式设备监测司机的睡眠情况，或让司机在上班前接受认知能力测试，评估他们的警觉程度。
+
+专家也呼吁业界营造相互扶持的职场文化，鼓励司机主动反映问题，避免他们因担心受到歧视或失去生计而隐瞒病情。
+
+標籤：职业司机、CTE巴士撞多车、巴士意外、精神疾病、心理健康
+
+
+---
 ### 澳洲东南部罕见降雪 或迎20年来首个白色圣诞节
 
 *2026-12-25 08:43｜8world*
@@ -12,7 +70,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_084323.png%3Fitok%3DhwLsIDPy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_084323.png?w=1200&ssl=1&quality=75"></div>
 
 澳大利亚新南威尔士州雪山地区部分地方在平安夜迎来夏季降雪，白雪覆盖当地。（图：新南威尔士州消防与救援局）
 
@@ -138,7 +196,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F939744447_1742646853884434_5311418897530843706_n.jpg%3Fitok%3Dj0A_xoaC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/939744447_1742646853884434_5311418897530843706_n.jpg?w=1200&ssl=1&quality=75"></div>
 
 尚达曼也附上与“长崎之钟”（The Bells of Nagasaki）有关的照片。（图：St. Kateri Institute）
 
@@ -170,7 +228,7 @@ Meta坚决不同意裁决，称产品隐私保护合规并将上诉；消费者�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F2026-12-23t134935z_1899753326_rc2cpnax1aek_rtrmadp_3_netherlands-meta-smart-glasses.jpg%3Fitok%3DwWcXYIcY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/2026-12-23t134935z_1899753326_rc2cpnax1aek_rtrmadp_3_netherlands-meta-smart-glasses.jpg?w=1200&ssl=1&quality=75"></div>
 
 Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria）
 
@@ -194,7 +252,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/screenshot_2026-12-17_183447.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
 
 美国总统特朗普表示，将签署法案，进一步限制中国获取美国先进人工智能晶片。 中国随即警告将采取坚决反制措施，令美中贸易关系再添变数。 特朗普昨天（24日）接受《美国全国广播公司》的电话访问时说，这项法案可能引发许多问题，但他仍会签署。 中国驻美国大使馆随后发表声明，再次敦促美方停止把经贸和科技问题政治化，并停止推进有关法律程序，否则中方将采取坚决反制措施。 这项法案已获得美国国会参众两院通过，以加强对先进人工智能晶片和晶片制造设备的出口管制，防止相关技术流入中国。 法案也赋予美国国会更大的晶片出口监管权，并要求企业追踪晶片流向，以防止走私，同时收紧美国盟友向中国出口晶片制造设备的限制。 《路透社》早前报道，中国政府正考虑，一旦法案正式生效， 就进一步限制稀土出口 ，甚至可能全面禁止出口部分稀土产品。 分析认为，新限制可能冲击美国晶片企业的海外销售，也可能影响日本和荷兰等主要晶片制造设备供应国。 值得注意的是，美中双方刚同意把贸易休战期延长六个月。不过，美国政府官员强调，延长休战期的协议并不涵盖出口管制措施。
 
@@ -216,7 +274,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_07h13_34.png%3Fitok%3DODzb0JgM&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/22/2026-10-22_07h13_34.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：路透社）</em></p>
 
 罗马天主教教宗良十四世（Pope Leo XIV）在平安夜感叹当前国际局势复杂，并呼吁世人团结互助，以爱心和谦卑面对世界的挑战。《路透社》报道，教宗在梵蒂冈圣伯多禄大殿主持圣诞子夜弥撒，数千名信徒出席。他在弥撒开始前，走到广场向信徒问候和祝福。良十四世感叹，人类曾多次因为自身的错误、不公和欺骗造成伤害，并指人们应该彼此关怀、乐于分享，并以慈善、谦卑和奉献的精神生活。虽然教宗没有直接提到任何国际冲突，但他过去曾多次呼吁结束乌克兰、伊朗和卡萨的战事。
 
@@ -250,7 +308,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_3_0.jpg%3Fitok%3DmB2gbMHa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/untitled_design_3_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 63岁的店主 Derrick Tan每年到了圣诞节前夕，会将店铺变成摆满各式圣诞装饰品的店铺。（图：亚洲新闻台/Lim Li Ting）
 
@@ -264,7 +322,7 @@ Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria�
 
 Derrick说，他希望顾客走进店里时能感受到圣诞气氛，而不是像走进超市一样。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3574_0.jpg%3Fitok%3DgJdP0hUw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3574_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 店铺的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -282,7 +340,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 这个决定起初并没有获得父亲的支持。由于布置店铺需要使用大量灯饰，电费也随之增加，父亲曾多次责备他。不过，顾客反应良好，父亲后来也逐渐接受了他的经营方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3462_0.jpg%3Fitok%3D7oD23ciM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3462_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 店铺今年的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -322,7 +380,7 @@ Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_233022.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
 
 荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
 
@@ -337,36 +395,6 @@ Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧�
 同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
 
 標籤：智能眼镜、Smart Glasses、Meta
-
-
----
-### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
-
-*2026-12-24 23:00｜8world*
-
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_230426.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
-
-Lokman: Johari automatically lost party membership by defying UMNO and staying on as Minister
-
-UMNO supreme council member Lokman claimed that vice-president and Minister Johari had automatically lost his party membership by announcing that he would remain in his post.
-
-Lokman said the UMNO supreme council had agreed to withdraw its support for Prime Minister Anwar Ibrahim, and that all Ministers and deputy ministers must resign from the Cabinet.
-
-Malaysia's King instructed UMNO Ministers and deputy ministers this morning to remain in their posts; Johari said he would respect the directive and continue serving until the government's term ends.
-
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
-
-洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
-
-洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
-
-马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
-
-担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
-
-標籤：马国国阵退出团结政府、UMNO、巫统
 
 
 ---
@@ -692,51 +720,33 @@ Claire接受《8视界新闻网》访问时透露，当晚她看完韩国男团B
 
 
 ---
-### 星耀樟宜厕所捡他人手机 男子占为己有须坐牢五天
+### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
 
-*2026-12-24 16:01｜8world*
+*2026-12-24 23:00｜8world*
 
-摘要：一名41岁印度尼西亚籍男子在星耀樟宜的厕所捡走他人遗留的手机，先后将手机藏在座椅和盆栽后方。
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
 
-男子的一举一动被闭路电视拍下，警方约一小时后找到男子，并寻回手机归还失主。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_230426.png%3Fitok%3D2-rJdczI&q=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
 
-男子辩称藏起手机是为了避免被警方指控偷窃，最终被判罚款1800元，但因无力缴付罚款，须坐牢五天。
+Lokman: Johari automatically lost party membership by defying UMNO and staying on as Minister
 
-本摘要由AI辅助生成，仅供参考
+UMNO supreme council member Lokman claimed that vice-president and Minister Johari had automatically lost his party membership by announcing that he would remain in his post.
 
----
+Lokman said the UMNO supreme council had agreed to withdraw its support for Prime Minister Anwar Ibrahim, and that all Ministers and deputy ministers must resign from the Cabinet.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_155913.png%3Fitok%3DQkKWnW2G&q=75"></div>
+Malaysia's King instructed UMNO Ministers and deputy ministers this morning to remain in their posts; Johari said he would respect the directive and continue serving until the government's term ends.
 
-失主将手机遗留在厕所内。（图：iStock）
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
 
-一名男子在星耀樟宜的厕所里发现他人遗留的手机，竟想将手机占为己有，被判罚款1800元。由于男子无力缴罚，改为坐牢五天。
+洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
 
-根据亚洲新闻台CNA报道，41岁的印度尼西亚籍男子Panji Rizki今天（24日）承认一项不诚实盗用（dishonest misappropriation）罪名。
+洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
 
-案情显示，一名49岁男子上个月7日早上6点55分之前，到星耀樟宜一楼的男厕如厕，离开时将一台价值709元的iPhone 15 Pro手机遗留在厕所内。
+马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
 
-被告随后发现这台放在厕格马桶水箱上的手机，于是起意将手机占为己有，拿走后离开厕所。
+担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
 
-被告还将手机藏在五楼的一张座椅后方，几分钟后又折返，将手机转移到盆栽后方，打算稍后再取走。
-
-与此同时，失主致电机场警察指挥中心（Airport Police Command Centre），通报自己将手机遗留在星耀樟宜的厕所内。
-
-警方在当天早上8点左右找到被告，被告承认自己拿走了手机。警方随后从五楼的盆栽后方寻回手机，手机完好无损，并已归还失主。
-
-控方指出，被告没有犯罪前科，考虑到手机已经寻回并归还失主，因此交由法庭酌情判刑。
-
-被告没有代表律师，他通过通译员告诉法庭，对自己的行为感到懊悔。
-
-“我不了解新加坡的法律。我把手机收起来，是为了避免警方指控我偷手机。如果我想卖掉手机，早就逃离樟宜机场了，但我没有这么做。”
-
-法官认为判处罚款已足够，判被告罚款1800元。
-
-不过，被告表示自己无力缴付罚款，须以五天监禁代替缴付罚款。
-
-根据我国法律，不诚实盗用罪一旦成立，可被判坐牢长达两年、罚款，或两者兼施。
-
-標籤：星耀樟宜、Jewel Changi Airport、樟宜机场、handphone、toilet
+標籤：马国国阵退出团结政府、UMNO、巫统
 
 
 ---

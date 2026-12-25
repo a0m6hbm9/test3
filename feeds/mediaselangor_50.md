@@ -1,3 +1,23 @@
+### 维护多元社会和谐 阿米鲁丁吁各族持续相互尊重
+
+*2026-12-25 01:15｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/96cffe501053afe3b5d6aafb86a89569.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>维护多元社会和谐 阿米鲁丁吁各族持续相互尊重</em></p>
+
+（莎阿南24日讯）雪兰莪州首相署部长阿米鲁丁指出，社会各界相互尊重不同文化与信仰，是维持雪州和谐及团结的基础。
+
+他说，社会各界应继续珍惜相互尊重的精神，确保多元种族及宗教社会保持团结。
+
+因此，他希望今年的圣诞节为基督教徒及所有庆祝圣诞节的人士带来温情、喜悦与美好。
+
+阿米鲁丁也是雪州大臣，他通过脸书发布圣诞节献词时说，希望庆祝圣诞节的人士在节日期间，生活各方面都充满温情、喜悦与美好。
+
+他也希望即将到来的2027年，为马来西亚、雪兰莪州及全体人民带来安宁与繁荣。
+
+標籤：阿米鲁丁、圣诞节
+
+
+---
 ### KTMB农历新年增12趟服务 额外班次车票29日中午开售
 
 *2026-12-25 01:00｜马新社*
@@ -124,7 +144,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 12:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F4c9098f15ae08b8a1ffff1edfca18c35.jpg&q=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/4c9098f15ae08b8a1ffff1edfca18c35.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
 
 （莎阿南24日讯）截至今日傍晚6时30分，雪兰莪州有一个河流监测站的水位超过危险水平，另有5个监测站达到警戒水平。
 
@@ -154,7 +174,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 75岁退休教师误信脸书股票投资广告，分批汇款98万7782令吉入3个银行户头，无法提取盈利才惊觉受骗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd346911e41690e7ccc3096340f78bde0.png&q=75"></div><p align="center"><em>退休教师误信脸书股票广告 被骗近99万令吉</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d346911e41690e7ccc3096340f78bde0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>退休教师误信脸书股票广告 被骗近99万令吉</em></p>
 
 （莎阿南24日讯）一名退休教师误信脸书上的股票投资广告，被拉入WhatsApp群组并按指示点击不明连结后，分批将近99万令吉汇入3个银行户头，直到无法提取所谓的盈利，才惊觉受骗。
 
@@ -178,7 +198,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:31｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5dc951de57d740f7baae3283c88b5bf1.jpg&q=75"></div><p align="center"><em>锂电池设备疑引发机舱冒烟 印尼客机紧急折返</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5dc951de57d740f7baae3283c88b5bf1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>锂电池设备疑引发机舱冒烟 印尼客机紧急折返</em></p>
 
 （雅加达24日讯）一架飞往印尼雅加达的客机因机舱内冒烟，被迫折返东爪哇省泗水，所幸所有乘客均安全。
 
@@ -206,9 +226,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:12｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F7c27a99b8ab83b2e3060cc345b9277e7.jpg&q=75"></div><p align="center"><em>安华吁国人互相尊重珍视多元</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/7c27a99b8ab83b2e3060cc345b9277e7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华吁国人互相尊重珍视多元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F34a69add623bda4d3666c036a7241e9f.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/34a69add623bda4d3666c036a7241e9f.webp?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡24日讯）配合圣诞节的到来，首相拿督斯里安华呼吁国人继续强化团结精神、互相尊重，并珍视多元，因为这正是大马的优势所在。
 
@@ -226,9 +246,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:00｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd224e966ce13086389ead263a4236bae.jpg&q=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d224e966ce13086389ead263a4236bae.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fcf0524fd8f7361244e9a36421a83402d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/cf0524fd8f7361244e9a36421a83402d.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）雪兰莪州政府拨款600万令吉，推行2027年“佳节购物券”（Baucar Jom Shopping），协助减轻人民在主要节庆期间的生活负担。
 
@@ -258,7 +278,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 10:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F78d14807eaacdaaaef367fc94986ae96.png&q=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/78d14807eaacdaaaef367fc94986ae96.png?w=800&ssl=1&quality=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
 
 （莎阿南24日讯）一名11岁男童今早在实达阿南（Setia Alam）莎阿南社区森林（Hutan Komuniti Shah Alam）登山时不慎滑倒，导致右脚踝受伤，随后由雪兰莪消拯局队伍救下山。
 
@@ -280,7 +300,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 2027年1月1日起，半岛家庭电力用户将通过分组自动燃料调整机制优先享有低成本发电资源，减轻电费压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F23d679fc9a7fedc374f73cd45c3d5d2e.jpg&q=75"></div><p align="center"><em>家庭用户明年起优先享低成本发电 缓解电费压力</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/23d679fc9a7fedc374f73cd45c3d5d2e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>家庭用户明年起优先享低成本发电 缓解电费压力</em></p>
 
 （吉隆坡24日讯）自2027年1月1日起，马来西亚半岛的家庭电力用户将优先享有低成本发电资源，以减轻全球燃料价格波动对家庭电费的影响，从而缓解人民的生活成本压力。
 
@@ -310,7 +330,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 大马驻尼泊尔外交官涉收两家公司贿金，允许继续向尼泊尔劳工征收BMS体检费用，被延扣3天助查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F12%2F18535aace648c38840d6152f1bb8aa68.png&q=75"></div><p align="center"><em>涉收贿放任征收BMS费用 驻尼泊尔外交官延扣3天</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2020/12/18535aace648c38840d6152f1bb8aa68.png?w=800&ssl=1&quality=75"></div><p align="center"><em>涉收贿放任征收BMS费用 驻尼泊尔外交官延扣3天</em></p>
 
 （吉隆坡24日讯）一名在尼泊尔任职的大马外交官被延长扣留3天，以助查其涉嫌向两家公司收取贿金，作为允许有关公司继续向有意来马工作的尼泊尔劳工征收生物医药系统（BMS）体检费用的酬劳。
 
@@ -330,7 +350,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 一名20岁男子涉嫌上周四在怡保拉惹柏迈苏里拜浓医院（HRPB）企图绑架一名13岁少女，今日被控上怡保推事庭，面对企图绑架、刑事暴力及体内摄入毒品等3项控状，惟他全部否认有罪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3eb58ab3cf7380d9e4d7265db91088d7.jpg&q=75"></div><p align="center"><em>13岁少女医院复诊险遭绑架 涉案男子被控5罪名</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3eb58ab3cf7380d9e4d7265db91088d7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>13岁少女医院复诊险遭绑架 涉案男子被控5罪名</em></p>
 
 （怡保24日讯）一名20岁男子涉嫌上周四在怡保拜农医院（HRPB）企图绑架一名13岁少女，今日被控上怡保推事庭，面对企图绑架、刑事暴力及体内摄入毒品等3项控状，惟他全部否认有罪。
 
@@ -372,7 +392,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 09:43｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F5470dbe6301746f3a05cf06aa5635eb8.jpg&q=75"></div><p align="center"><em>圣诞节长周末车流增加 南北大道数路段交通缓慢</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/5470dbe6301746f3a05cf06aa5635eb8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节长周末车流增加 南北大道数路段交通缓慢</em></p>
 
 （吉隆坡24日讯）配合圣诞节假期及将于今晚11时59分结束的50%过路费折扣，全国多条主要大道今日下午4时的交通流量放缓，尤其是南北行方向。
 
@@ -398,7 +418,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格标签规定，不得在顾客不知情下征收额外费用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff8896d2c47049fd5aa7b7d6f1605d134.jpg&q=75"></div><p align="center"><em>东铁通车带动丹州乘客潮 内贸部促食肆遵价格规定</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f8896d2c47049fd5aa7b7d6f1605d134.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>东铁通车带动丹州乘客潮 内贸部促食肆遵价格规定</em></p>
 
 （吉隆坡24日选）随着东海岸铁路（ECRL）投入运作，使吉兰丹的访客人数增加，吉兰丹国内贸易及生活成本部提醒食肆业者，务必遵守价格标签规定，不得在顾客不知情的情况下征收额外费用。
 
@@ -428,11 +448,11 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 *2026-12-24 09:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9346af75ec5b505007a09d3f37543cbf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff861cf299be9c3e53881b78354760a5f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f861cf299be9c3e53881b78354760a5f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fbc0814592da455f1a0ffdff66f747d0e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/bc0814592da455f1a0ffdff66f747d0e.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）尽管金銮自2024年以来已落实多项防洪工程，拨款累计达1454万令吉，但当地水灾问题仍将持续受到关注，尤其是居民依然受水患影响的地区。
 
@@ -442,7 +462,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 “尽管我们已经付出许多努力，但我不希望以拨款数字和工程清单作为掩饰。只要仍有居民受到影响，防洪工作就必须继续。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F7fe6271261f17662ba70717d6ec25269.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/7fe6271261f17662ba70717d6ec25269.jpg?w=800&ssl=1&quality=75"></div>
 
 他说，金銮多年来持续加强排水系统及防洪设施，目前已投入运作的防洪系统包括白蒲大道（LDP）、IOI蒲种购物广场、蒲种英达1区及蒲种英达2/6区。
 
@@ -468,7 +488,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 气象局发天气警报，雪州沙白安南、瓜拉雪兰莪、乌鲁雪兰莪、八打灵、巴生、鹅唛及乌鲁冷岳预计有雷雨强风至晚上7时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ce14779c0e1a36a8eefc170e79bae27.png&q=75"></div><p align="center"><em>雪州7地区料有雷雨强风 警报有效至晚上7时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ce14779c0e1a36a8eefc170e79bae27.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州7地区料有雷雨强风 警报有效至晚上7时</em></p>
 
 （莎阿南24日讯）雪兰莪多个地区预计将出现雷雨、豪雨及强风，相关天气警报有效至晚上7时。
 
@@ -490,7 +510,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 *2026-12-24 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F30b0b35940869db1ab9ec21d5f7f4ef2.jpg&q=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
 
 （莎阿南24日讯）吉隆坡甲洞卫星市一间工厂今日下午约2时发生火患，现场冒出大量黑色浓烟，远至吉隆坡市中心也能清楚看见。
 
@@ -514,7 +534,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 农业及粮食安全部长莫哈末沙布指出，我国去年农产品进口额下降1.1%至927亿令吉，仍需加强国内产量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fe9ef68ed61abb5e2ed27c0fd910c3399.webp&q=75"></div><p align="center"><em>去年农产品进口额至927亿 末沙布：减少进口依赖处正轨</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/e9ef68ed61abb5e2ed27c0fd910c3399.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>去年农产品进口额至927亿 末沙布：减少进口依赖处正轨</em></p>
 
 （吉隆坡24日讯）农业及粮食安全部长拿督斯里莫哈末沙布说，我国去年的农产品进口额与前一年的937亿令吉相比，下降1.1%至927亿令吉。
 
@@ -536,7 +556,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 巫统将于明年1月9日召开特别代表大会，依据国家元首谕令商讨并决定党的政策方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F047c1ee0c6cb8667e06938c970125dbb.png&q=75"></div><p align="center"><em>巫统1月9日召开特别代表大会 依元首谕令决定政策方向</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/047c1ee0c6cb8667e06938c970125dbb.png?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统1月9日召开特别代表大会 依元首谕令决定政策方向</em></p>
 
 （吉隆坡24日讯）巫统将于明年1月9日（周六）召开特别代表大会，由党领导层商讨并决定党的政策方向。
 
@@ -719,36 +739,6 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 此外，死者腰间缠着一条绳子，绳子另一端连接着一个装有水泥的水桶，沉在河中。
 
 標籤：警方、浮尸
-
-
----
-### 槟警即日起展开监督行动 护航圣诞跨年人潮车流
-
-*2026-12-24 04:50｜马新社*
-
-槟城警方即日起至明年1月3日展开监督行动，力护圣诞节与跨年期间公共安全及交通顺畅。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/8554de01ca4b5b36708a1b0377c884a5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>槟警即日起展开监督行动 护航圣诞跨年人潮车流</em></p>
-
-（乔治市24日讯）槟城警方即日起至明年1月3日展开防范罪案行动（Op Pencegahan Jenayah）及顺畅行动（Op Lancar），以应对圣诞节、2027年元旦及年终假期增加的人潮与车流。
-
-槟州总警长拿督林光耿指出，这两项行动旨在加强公共安全、维护社会秩序及防范罪案，同时确保交通在访客与车辆预计增加的情况下保持顺畅。
-
-他在文告中表示，行动将重点覆盖住宅区、商业中心、购物商场、旅游热点、庆典场地，以及预料车流量上升的主要路段。这也是警方主动提升公共安全、维护秩序及保障交通顺畅的举措。
-
-他建议，计划返乡或出游的民众通过志愿智能手机巡逻应用程式（VSP）登记返乡资料，以协助警方安排巡逻与监控。
-
-林光耿提醒，民众若长时间离家，应通知可信赖的邻居或邻近警局，并确保门窗及篱笆妥善上锁。同时，切勿在社交媒体公开实时位置、行程或离家时段，以免遭不法之徒利用。
-
-家长与监护人也须时刻看顾孩子，尤其是在购物商场、旅游热点及庆典场所，避免让孩子脱离视线。
-
-他呼吁民众，一旦发现可疑活动或罪案，应立即拨打999紧急热线，或前往邻近警局报案，切勿擅自采取可能危及自身安全的行动。
-
-在道路安全方面，他促请驾驶者提早规划行程，确保车辆状况良好，遵守车速限制，并严禁酒驾或毒驾。
-
-林光耿补充，槟城警方将在行动期间持续加强巡逻、监控与执法，让民众在安全、和平及和谐的环境中欢度佳节与年终假期。
-
-標籤：警方、执法、跨年、圣诞节、槟城
 
 
 ---
@@ -1670,7 +1660,7 @@ KDEBWM也感谢雪州政府及莎阿南市政厅持续给予信任，并承诺�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
@@ -1726,7 +1716,7 @@ KDEBWM也感谢雪州政府及莎阿南市政厅持续给予信任，并承诺�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 

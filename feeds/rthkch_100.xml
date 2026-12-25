@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-25T08:24:00+08:00</updated>
+  <updated>2026-12-25T08:51:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm</id>
+    <title>日本12月東京地區核心CPI按年升3.1%　創1年半最快增速</title>
+    <updated>2026-12-25T08:51:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882794_1_20261225085131.jpg&q=75"/>
+</p>
+<p>東京地區12月撇除生鮮食品但包括燃料價格的核心CPI，按年上升3.1%，創1年半以來最大按年升幅。（法新社資料圖片）
+</p>
+<p>日本政府數據顯示，12月東京地區整體消費者物價指數（CPI）按年上升3.1%。能源成本居高不下，以及日圓走弱導致進口成本上升，進一步加劇通脹壓力。 期內，撇除生鮮食品但包括燃料價格的核心CPI，按年上升3.1%，創1年半以來最大按年升幅，連續4個月高過日本央行2%的目標，但略低過市場預期的3.2%。 12月扣除生鮮食品及燃料價格影響的CPI按年升2.6%，略高過11月的2.5%。 有調查顯示，經濟學家預計日本央行將在明年3月底前，將政策利率上調至1.75厘，並在2028年上調至2%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm"/>
+    <summary>日本政府數據顯示，12月東京地區整體消費者物價指數（CPI）按年上升3.1%。能源成本居高不下，以及日圓走弱導致進口成本上升，進一步加劇通脹壓力。 期內，撇除生鮮食品但包括燃料價格的核心CPI，按年上升3.1%，創1年半以來最大按年升幅，連...</summary>
+    <published>2026-12-25T08:51:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882793-20261225.htm</id>
     <title>日本神奈川縣早上發生4.3級地震　震源深度約100公里</title>
-    <updated>2026-12-25T08:24:00+08:00</updated>
+    <updated>2026-12-25T00:24:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882793_1_20261225082433.jpg&q=70"/>
 </p>
 <p>日本神奈川縣東部地區早上發生4.3級地震，據報首都東京有震感。 新華社引述日本氣象廳報道，地震發生在當地時間早上8時、即本港時間早上7時左右，震源深度約100公里。
@@ -25,7 +39,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882792-20261225.htm</id>
     <title>日股初段偏軟　韓股休市</title>
-    <updated>2026-12-25T08:23:00+08:00</updated>
+    <updated>2026-12-25T00:23:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882792_1_20261225082154.jpg&q=75"/>
 </p>
 <p>日經平均指數較早時報60467點，跌147點，跌幅0.24%。（法新社資料圖片）
@@ -39,7 +53,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882791-20261225.htm</id>
     <title>天文台：冷鋒已橫過廣東沿岸　本港北風增強天氣轉冷</title>
-    <updated>2026-12-25T08:13:00+08:00</updated>
+    <updated>2026-12-25T00:13:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882791_1_20261225081317.jpg&q=75"/>
 </p>
 <p>天文台表示，一道冷鋒已經橫過廣東沿岸，受到隨後的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。天文台提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於風勢頗大，空曠地方特別是高地的風寒效應明顯，星期六稍後至星期日高地氣溫更有機會接近冰點，提醒市民尤其是計劃進行戶外活動的人士要留意天氣變化，做足禦寒準備。
@@ -51,7 +65,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882790-20261225.htm</id>
     <title>《環看天下》：以色列新總理訪美冀修補關係 惟仍有不確定</title>
-    <updated>2026-12-25T07:53:00+08:00</updated>
+    <updated>2026-12-24T23:53:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882790_1_20261225075357.jpg&q=75"/>
 </p>
 <p>特朗普在海湖莊園會見到訪的艾森科特。（路透社資料圖片）
@@ -1362,19 +1376,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882667-20261224.htm"/>
     <summary>美國總統特朗普確認，美中雙方同意將貿易休戰期延長六個月，關稅水平將會維持不變至明年7月10日。 特朗普在佛羅里達州一場活動中指出，這項協議歸功於他與中國國家主席習近平之間穩固的關係，能夠避免關稅進一步升級，這種密切關係對中國好，對美國亦好，...</summary>
     <published>2026-12-24T07:55:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882666-20261224.htm</id>
-    <title>俄烏首階段節日停火生效</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882666_1_20261224073138.jpg&q=75"/>
-</p>
-<p>俄烏雙方在聖誕節停火，圖為烏克蘭首都基輔。（路透社）
-</p>
-<p>俄烏首階段節日停火生效。 俄羅斯國防部通報，從莫斯科時間星期四零時至星期六零時，俄軍在特別軍事行動的整條交火線，實施臨時停火。克里姆林宮發言人佩斯科夫說，若果烏克蘭方面企圖違反節日停火安排，俄方將會立即作出大規模回應。 烏克蘭總統澤連斯基較早時表示，烏方準備採取一切必要措施確保停火，如果俄方違反停火安排，烏方將會採取對等回應。 美國總統特朗普說，希望俄烏雙方全面履行停火承諾，繼續履行隨後的新年和東正教聖誕節停火，並致力於最終結束戰事。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882666-20261224.htm"/>
-    <summary>俄烏首階段節日停火生效。 俄羅斯國防部通報，從莫斯科時間星期四零時至星期六零時，俄軍在特別軍事行動的整條交火線，實施臨時停火。克里姆林宮發言人佩斯科夫說，若果烏克蘭方面企圖違反節日停火安排，俄方將會立即作出大規模回應。 烏克蘭總統澤連斯基較...</summary>
-    <published>2026-12-24T07:31:00+08:00</published>
   </entry>
 </feed>

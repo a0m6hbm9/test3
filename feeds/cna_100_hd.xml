@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-25T08:37:00+08:00</updated>
+  <updated>2026-12-25T08:55:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -11,9 +11,120 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.cna.com.tw.ico</icon>
   <subtitle>中央社 CNA 全球書面語新聞 自動轉載 ─ 授權：版權屬中央通訊社（中央社 CNA）及公眾</subtitle>
   <entry>
+    <id>https://www.cna.com.tw/news/ait/202612250018.aspx</id>
+    <title>美通過AI晶片管制案牽連艾司摩爾　擬遊說爭取中國設備維修權</title>
+    <updated>2026-12-25T09:02:00+08:00</updated>
+    <author>
+      <name>陳昱婷</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x800_wmkn_355323952842_0.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>ASML位於荷蘭費爾德霍芬的總部外觀。（路透社）</em>
+</p>
+<p>（中央社華盛頓24日綜合外電報導）荷蘭半導體設備大廠艾司摩爾是全球先進晶片製造供應鏈的重要業者，如今對美國國會議員通過的法案相當不滿，這項法案將艾司摩爾列為美國加強管制AI晶片輸往中國的關鍵對象。
+</p>
+<p>艾司摩爾（ASML）目前正著手籌劃下一步的反制計畫。
+</p>
+<p>美國財經媒體CNBC報導，據知情人士透露，總部位於荷蘭、全球最先進微影設備（俗稱曝光機）製造商艾司摩爾計劃遊說美國國會議員修改「硬體技術管制多邊協調法案」（MATCH Act）的執行機制，以保護目前已在中國境內的設備。
+</p>
+<p>美國國會參眾兩院分別已於20日與21日一致無異議通過這一系列晶片管制法案。
+</p>
+<p>這名知情人士表示，艾司摩爾尋求的具體修改內容，涉及該公司能否繼續維修價值1億美元（約新台幣33億元）的設備。此外，艾司摩爾也將爭取採取逐案申請許可的方式，而非全面禁止銷售。
+</p>
+<p>艾司摩爾在華盛頓設有一支小型團隊，投票前曾積極展開遊說，但截至目前，相關努力仍未奏效。
+</p>
+<p>艾司摩爾發言人告訴CNBC，有許多國會議員對艾司摩爾在「MATCH法案」的立場表示同情，但由於法案與輝達（Nvidia）相關的出口管制措施綑綁在一起，投反對票在政治上並不切實際。
+</p>
+<p>自從執行長黃仁勳與一名疑似中國間諜的女子爆出婚外情並於上月初公開後，輝達便深陷風暴之中。
+</p>
+<p>按照目前的條文內容，「MATCH法案」將阻止艾司摩爾向中國出售部分較不先進的晶片製造設備，也不得維修既有設備。
+</p>
+<p>一旦該法案經美國總統川普簽署成為法律，或是國會透過推翻總統否決的方式讓法案通過，盟國將有150天時間協調相關規範，法案之後才會實施。
+</p>
+<p>艾司摩爾希望利用這段期間大力陳述自身立場，爭取修改法案中有關設備維修服務的規定。
+</p>
+<p>艾司摩爾股價22日下跌3%，隨著AI基礎設施類股普遍走跌，艾司摩爾第4季迄今股價已下跌21%。（編譯： 陳昱婷 ）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ait/202612250018.aspx"/>
+    <summary>荷蘭半導體設備大廠艾司摩爾是全球先進晶片製造供應鏈的重要業者，如今對美國國會議員通過的法案相當不滿，這項法案將艾司摩爾列為美國加強管制AI晶片輸往中國的關鍵對象。</summary>
+    <category term="硬體技術管制多邊協調法案"/>
+    <category term="晶片"/>
+    <category term="美國國會"/>
+    <category term="半導體"/>
+    <category term="輝達"/>
+    <category term="黃仁勳"/>
+    <category term="艾司摩爾"/>
+    <category term="川普"/>
+    <category term="中國"/>
+    <published>2026-12-25T08:43:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/asoc/202612250019.aspx</id>
+    <title>嘉義縣議員當選人何秀英涉賄選遭聲押　法院裁定交保</title>
+    <updated>2026-12-25T08:55:00+08:00</updated>
+    <author>
+      <name>蔡智明</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社記者 蔡智明 嘉義市25日電）嘉義縣無黨籍議員當選人何秀英與林姓丈夫涉賄選，檢察官依犯罪嫌疑重大向嘉義地方法院聲請羈押禁見，今天凌晨法院裁定何秀英新台幣80萬元交保，其林姓丈夫收押禁見。
+</p>
+<p>嘉義地檢署今天發布新聞稿表示，65歲何秀英與66歲林姓丈夫涉嫌委託在押的何姓樁腳，以每票1000元蒐集選民名冊，投票日前夕，再委託丁姓樁腳以每票1000元向鄰居買票，因檢警調嚴格查賄取消發放賄款，涉違反選罷法行求、期約賄賂罪嫌，日前傳喚何秀英、林男到案，複訊後向地院聲請羈押禁見。
+</p>
+<p>法院表示，審酌何姓被告與相關人員間關係、聯繫情形及本案尚待調查事實，認有事實足認被告有勾串共犯及證人之虞，具羈押原因。衡量被告涉案情節、相關事證保全程度、偵查進度及人身自由保障等因素，認無羈押必要，今天凌晨1時准予何秀英80萬元交保、限制住居，並禁止對相關共犯、證人實施危害、恐嚇、騷擾、接觸、跟蹤等。
+</p>
+<p>嘉義縣第21屆議員今天上午10時宣誓就職，何秀英已交保來得及宣誓就職。另外，無黨籍議員當選人陳慶桐因涉賄遭裁定羈押禁見暫無法宣誓就職。（編輯：李錫璋）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/asoc/202612250019.aspx"/>
+    <summary>嘉義縣無黨籍議員當選人何秀英與林姓丈夫涉賄選，檢察官依犯罪嫌疑重大向嘉義地方法院聲請羈押禁見，今天凌晨法院裁定何秀英新台幣80萬元交保，其林姓丈夫收押禁見。</summary>
+    <category term="嘉義地檢署"/>
+    <category term="嘉義地方法院"/>
+    <category term="賄選"/>
+    <published>2026-12-25T08:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ahel/202612250017.aspx</id>
+    <title>吳德榮：各地越晚越冷　跨年元旦再迎強冷空氣</title>
+    <updated>2026-12-25T08:53:00+08:00</updated>
+    <author>
+      <name>黃巧雯</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1630_wmky_25443550626419_202612140055000000.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>氣象專家吳德榮說，25日鋒面挾強冷空氣南下，越晚越冷，為入冬以來首波強烈大陸冷氣團。圖為台北市萬華區民眾穿著保暖衣物。（中央社檔案照片）</em>
+</p>
+<p>（中央社記者 黃巧雯 台北25日電）氣象專家吳德榮說，今天鋒面挾強冷空氣南下，越晚越冷，為入冬以來首波強烈大陸冷氣團，不排除因輻射冷卻觸及寒流，竹苗平地探6度以下，31日至明年1月3日另波強冷空氣南下。
+</p>
+<p>根據中央氣象署網站，今天清晨平地最低溫為台東縣鹿野鄉攝氏15.7度、花蓮縣光復鄉16.4度。
+</p>
+<p>中央大學大氣科學系兼任副教授吳德榮今天在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲（ECMWF）模式模擬顯示，今天鋒面挾強冷空氣南下，北部、東半部地區及中南部山區先後轉有局部雨，各地氣溫降、越晚越冷。
+</p>
+<p>吳德榮指出，最新歐洲模式模擬顯示，明天氣溫續降，各地整天寒冷，下半天由北而南漸轉乾、西半部平地雨後多雲，山區及東半部仍有局部短暫雨，而27日至28日清晨各地轉晴冷。
+</p>
+<p>吳德榮提到，這波強冷空氣為入冬以來首波強烈大陸冷氣團，台北氣象站低溫下探12度，不排除因輻射冷卻效應，而觸及寒流機會，台南以北多個縣市的平地最低氣溫皆降至10度以下，竹苗平地甚至降至6度以下，將創入冬低溫紀錄。
+</p>
+<p>吳德榮表示，最新模式模擬顯示，明天台北上空的大氣、氣溫0度的高度降至1000公尺，太平山、拉拉山及中部大山（合歡、雪山等）降雪機會高，大屯、七星山頂雖也將逼近0度，但水氣已由濕轉乾，有霧淞、結霜發生的機會，飄雪則可遇不可求。
+</p>
+<p>吳德榮指出，最新模式模擬顯示，28日白天起至29日冷空氣減弱，氣溫回升，白天晴暖，而29日、30日南方水氣漸增，偶有零星少量降雨的機會。
+</p>
+<p>吳德榮表示，12月31日至明年1月3日另一波緩降型強冷空氣逐漸南下，跨年夜已轉東北風，但冷空氣及水氣不多，迎風面雲量偏多，偶有局部短暫降雨的機會，他提到，明年1月2日或已降至強烈大陸冷氣團，不過模式末期的模擬，不確定性較大，模式持續調整中，還需觀察。（編輯：李錫璋）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ahel/202612250017.aspx"/>
+    <summary>氣象專家吳德榮說，今天鋒面挾強冷空氣南下，越晚越冷，為入冬以來首波強烈大陸冷氣團，不排除因輻射冷卻觸及寒流，竹苗平地探6度以下，31日至明年1月3日另波強冷空氣南下。</summary>
+    <category term="歐洲"/>
+    <category term="中央氣象署"/>
+    <category term="輻射冷卻"/>
+    <category term="寒流"/>
+    <category term="吳德榮"/>
+    <category term="低溫"/>
+    <category term="鋒面"/>
+    <category term="強烈大陸冷氣團"/>
+    <category term="竹苗"/>
+    <published>2026-12-25T08:41:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/afe/202612250016.aspx</id>
     <title>從工作痛點找解方　國泰金辦集團首屆AI黑客松吸185隊競逐</title>
-    <updated>2026-12-25T08:46:00+08:00</updated>
+    <updated>2026-12-25T00:46:00+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
@@ -43,7 +154,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612250015.aspx</id>
     <title>視AI算力為新能源　國泰金聯手OpenAI搶攻法金商機</title>
-    <updated>2026-12-25T08:37:00+08:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
@@ -58,8 +169,6 @@
 </p>
 <p>第三為提升客戶體驗。金融業提供許多網路服務，能否讓智能客服不只罐頭回應，而是可以更像真人回應，也是努力方向之一。
 </p>
-<p>借力OpenAI開發技術　AI代理進軍法金高複雜場域
-</p>
 <p>國泰金今年4月宣布與OpenAI啟動長期策略合作，強化全集團AI研發、部署與治理的核心能力，更是OpenAI在台灣首家達成此規模的金融業策略合作夥伴。
 </p>
 <p>談及國泰金與OpenAI簽署戰略合作意義，劉浩翔說明，背後有2大考量，一是提前鎖定資源，避免中長期AI應用上產生不利影響；二是希望「站在巨人肩膀上」，腳步走更快。
@@ -71,8 +180,6 @@
 <p>此外，劉浩翔也說，國泰金終究本質上是金融業，此次合作也希望借助科技業的力量進行技術合作專案，不管是AI技術或是AI Agent的發展，目前遠不到技術成熟階段，只靠金融業內部團隊摸索太慢，透過合作，OpenAI團隊也有人到台灣針對特定題目與國泰金進行技術開發與交流。
 </p>
 <p>劉浩翔進一步表示，未來AI Agent的應用場景之一將著眼法人金融領域，法人金融高度仰賴領域知識、複雜度高，希望利用AI協助法金業務人員拜訪客戶前資料蒐集與方案規劃的痛點，也可提供多元整合的客戶資訊供風險評估等。目前團隊已開始導入輔助前線的AI Agent相關應用，持續蒐集回饋並優化應用場景。
-</p>
-<p>消弭員工被取代焦慮感　國泰金導入後半年月活躍度逾9成
 </p>
 <p>隨著AI算力愈來愈昂貴，外界也好奇企業如何衡量AI投資的報酬率，劉浩翔指出，國泰金經營階層將AI視為必要投資，並提前布局，不同項目對應不同指標。如果是作業流程重塑，會檢視能減少多少約當人力、提升多少服務查詢量等，若為客服等工作性質，則在意的是能否提升客戶體驗，若屬AI基礎建設等性質，則視之後可以串接多少服務等。
 </p>
@@ -95,7 +202,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250014.aspx</id>
     <title>川普稱將簽署晶片出口管制法案　強調美中關係良好</title>
-    <updated>2026-12-25T08:18:00+08:00</updated>
+    <updated>2026-12-25T00:18:00+00:00</updated>
     <author>
       <name>侯姿瑩</name>
     </author>
@@ -186,8 +293,8 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612255001.aspx</id>
     <title>早安世界》財政部免稅額調高等9大新制　最低工資、軍公教調薪明年上路</title>
-    <updated>2026-12-24T23:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20230728%2F2000x1333_wmky_352125106588_0.jpg&q=75"/>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20230728/2000x1333_wmky_352125106588_0.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>財政部24日表示，明年起將實施9項利民、便民措施，包括調高基本生活費、綜合所得稅免稅額及相關扣除額、遺產稅及贈與稅免稅額。（中央社檔案照片）</em>
 </p>
@@ -197,7 +304,7 @@
 </p>
 <p>總統賴清德24日主持全社會防衛韌性委員會第10次委員會議，會中提到，為更有效提升全社會防衛韌性，本月修正委員會設置要點，將「交通運輸持續運作」列為第6大主軸，此外， 明年的演訓 要深化軍民整合，加強公私部門協作，適度導入複合式情境； 交通部長陳世凱 補充，將納入多處交通設施受損與多重運輸中斷等複合情境； 農業部長陳駿季 報告「確保糧食安全韌性」時指出，明年起稻米安全儲備從3個月提升至4個月。此外，賴總統表示，有鑑於近期世界各國都遭遇嚴重網路駭侵攻擊，境外勢力已將破壞金融穩定作為脅迫手段之一，各金融機構須攜手強化整體金融韌性與即時備援能力。（ 看完整報導 ）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>加入好友</em>
 </p>
@@ -230,128 +337,6 @@
     <category term="馬斯克"/>
     <category term="美中貿易戰"/>
     <published>2026-12-25T07:22:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612250012.aspx</id>
-    <title>伯利恆平安夜湧入數千人　戰火陰霾稍退重現耶誕歡樂</title>
-    <updated>2026-12-25T00:52:59.874969+00:00</updated>
-    <author>
-      <name>徐睿承</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1024x682_wmkn_432820270856_0.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>巴勒斯坦童軍樂隊24日在約旦河西岸城市伯利恆的馬槽廣場參與平安夜慶祝遊行。廣場鄰近傳統上被認為是耶穌誕生地的耶穌誕生教堂。（美聯社）</em>
-</p>
-<p>（中央社約旦河西岸伯利恆24日綜合外電報導）數千民眾今天齊聚約旦河西岸伯利恆（Bethlehem）的馬槽廣場（Manger Square）參加平安夜活動，為這座被視為耶穌誕生地的城市增添節慶氣氛。伯利恆在多年戰爭與衝突後，正努力重振觀光與經濟。
-</p>
-<p>美聯社報導，民眾聚集在一座教堂外，基督徒相信耶穌就是誕生於這座教堂所在之處。街道上響起童軍演奏的鼓聲與風笛聲，熱鬧的遊行隊伍穿梭其中。廣場上布置了氣球與燈飾，市中心街道擠滿民眾，家長將孩子抱高，讓他們看得更清楚，並在遊行隊伍經過時歡呼喝采。
-</p>
-<p>住在耶路撒冷（Jerusalem）與伯利恆之間的巴勒斯坦基督徒城鎮貝特雅拉（Beit Jala）的米什里斯基（Angela Mishrisky）說：「今年比去年好得多，裝飾更多，也非常漂亮，慶祝活動真的熱鬧許多。」
-</p>
-<p>米什里斯基在耶路撒冷一家飯店工作。她表示，過去兩個月來，隨著觀光客開始陸續返回這個地區，飯店住房明顯增加。
-</p>
-<p>在一棵高聳、裝飾著紅色與金色飾品的耶誕樹下，許多巴勒斯坦人表示，經歷多年戰爭後，他們重新燃起希望，認為加薩（Gaza）最激烈的戰事已經結束。也有人期盼以色列新政府能改善他們的安全與生活條件。
-</p>
-<p>來自耶路撒冷的基督徒科普蒂（Mariam Kopti）說：「過去幾年因為戰爭，一切都非常艱難，但我們感覺生活正在逐漸恢復。」她每年都會與家人前往伯利恆慶祝平安夜。
-</p>
-<p>2023年10月7日，哈瑪斯（Hamas）領導的武裝分子突襲以色列南部，引發加薩戰爭。伯利恆因此連續兩年取消耶誕節慶祝活動。
-</p>
-<p>去年雖然恢復舉辦，但規模縮小，這座城市仍受到約旦河西岸屯墾者暴力事件激增的衝擊，多處基督教宗教場所遭到攻擊，以及巴勒斯坦人頻繁遭受暴力襲擊，引發國際社會譴責。
-</p>
-<p>隨著加薩、黎巴嫩及伊朗最激烈的戰事逐漸平息，今年耶誕慶祝活動預料比去年盛大。以色列新任總理艾森科特（Gadi Eisenkot）當選也為當地帶來一線希望，結束前總理尼坦雅胡（Benjamin Netanyahu）多年來強硬派政府的執政。
-</p>
-<p>兩週前上任的艾森科特承諾，將嚴厲打擊屯墾者暴力、縮減部分屯墾區建設，並降低與巴勒斯坦人的緊張關係。
-</p>
-<p>然而，這位前以色列軍方總參謀長指出，他與前任總理一樣，反對建立巴勒斯坦國。他也表示，本週在佛羅里達州與美國總統川普會面時，雙方並未討論巴勒斯坦獨立問題。
-</p>
-<p>在加薩市，數十名當地基督徒聚集在聖家堂（Holy Family Church），這是加薩走廊唯一的天主教堂，參加彌撒慶祝耶誕節。
-</p>
-<p>彌撒結束後，一名裝扮成耶誕老人的男子在教堂外娛樂民眾。活動期間，附近突然發生以色列空襲爆炸聲，令參加活動的信徒受到驚嚇。幾名孩童跑進教堂，但大多數人似乎已因多年戰爭而對爆炸聲麻木，仍留在教堂外交談。
-</p>
-<p>受到COVID-19（2019冠狀病毒疾病）疫情及戰爭衝擊，伯利恆觀光業多年來大幅衰退。如今外國觀光客已開始陸續回流，但人數仍遠低於過去水準。
-</p>
-<p>根據以色列觀光部資料，今年12月預計將有約14萬名來自世界各地的基督徒觀光客造訪以色列，較2025年12月的4萬人明顯增加。大多數前往約旦河西岸的旅客，都是經由以色列入境。
-</p>
-<p>在約旦河西岸約300萬人口中，基督徒占比不到2%，而且人數持續減少，許多人因衝突與暴力攻擊而選擇移居海外。（編譯： 徐睿承 ）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612250012.aspx"/>
-    <summary>數千民眾今天齊聚約旦河西岸伯利恆（Bethlehem）的馬槽廣場（Manger Square）參加平安夜活動，為這座被視為耶穌誕生地的城市增添節慶氣氛。伯利恆在多年戰爭與衝突後，正努力重振觀光與經濟。</summary>
-    <category term="艾森科特"/>
-    <category term="加薩戰爭"/>
-    <category term="耶誕節"/>
-    <category term="以色列"/>
-    <category term="約旦河西岸"/>
-    <category term="哈瑪斯"/>
-    <category term="巴勒斯坦"/>
-    <category term="尼坦雅胡"/>
-    <published>2026-12-25T07:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612250011.aspx</id>
-    <title>川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾</title>
-    <updated>2026-12-25T00:52:59.874969+00:00</updated>
-    <author>
-      <name>楊昭彥</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261120/1200x800_wmkn_216624634453_0.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>美國總統川普24日表態將簽署晶片管制法案。（示意圖／路透社）</em>
-</p>
-<p>（中央社華盛頓24日綜合外電報導）美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。全球兩大經濟體的貿易緊張情勢恐再度升溫。
-</p>
-<p>路透社報導，川普（Donald Trump）接受美國國家廣播公司新聞網（NBC News）電話訪問時表示：「我認為這項法案可能引發許多問題，但我會簽署。」
-</p>
-<p>在AI晶片龍頭輝達（Nvidia）與中國的往來爆發醜聞後，美國國會通過這項法案，擬進一步強化美國對先進晶片與晶片製造設備的出口管制。
-</p>
-<p>中國駐美大使館在聲明中表示，中方再次敦促美方停止將經貿和科技問題政治化、武器化，並停止立法進程，否則中方將堅決反制。
-</p>
-<p>美方這項法案也可能導致美國與盟邦日本、荷蘭的關係緊繃，兩國均有主要晶片製造設備供應商。
-</p>
-<p>法案還可能衝擊超微（Advanced Micro Devices）、博通（Broadcom）及艾司摩爾（ASML）等公司的銷售。
-</p>
-<p>近幾個月來，隨著這項晶片管制法案及其各項內容在華府累積更多支持，主要晶片設備製造商的股價已下跌。（編譯： 楊昭彥 ）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612250011.aspx"/>
-    <summary>美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。全球兩大經濟體的貿易緊張情勢恐再度升溫。</summary>
-    <category term="人工智慧"/>
-    <category term="博通"/>
-    <category term="美國國家廣播公司新聞網"/>
-    <category term="輝達"/>
-    <category term="艾司摩爾"/>
-    <category term="川普"/>
-    <category term="中國"/>
-    <published>2026-12-25T06:18:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aspt/202612250010.aspx</id>
-    <title>詹姆斯出脫新興青少年聯賽持股　保住Nike終身合約</title>
-    <updated>2026-12-24T21:56:00+00:00</updated>
-    <author>
-      <name>楊昭彥</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社紐約24日綜合外電報導）運動用品大廠耐吉（Nike）今天宣布，美國職籃NBA球星詹姆斯已出脫在未來籃球聯盟（FBL）的持股，將繼續擔任耐吉終身代言人。之前傳出耐吉曾因這項投資，考慮與他終止合作。
-</p>
-<p>路透社報導，耐吉發言人表示：「詹姆斯（LeBron James）已向我們確認，他並非FBL的代言門面，且已出脫持股，今後也不會再與該聯盟有任何關聯。」
-</p>
-<p>FBL是預計於2027年開打的青少年聯賽，但與耐吉支持的菁英青年籃球聯賽（EYBL）相互衝突。
-</p>
-<p>彭博（Bloomberg News）22日報導，耐吉曾討論，若詹姆斯繼續持有FBL股權，就取消他的終身代言人身分。
-</p>
-<p>彭博這篇報導刊出前，耐吉才剛結束與另一位NBA球星杜蘭特（Kevin Durant）長達近20年的合作關係。運動媒體ESPN指出，雙方長期合作的結束與杜蘭特投資並參與FBL有關。
-</p>
-<p>目前效力費城76人的詹姆斯昨天在社群媒體發文表示：「為了避免任何誤解，我與耐吉之間一切都沒變。我和幾位合夥人投資了一個新聯盟。當我在耐吉的合作夥伴對這個聯盟提出疑慮時，我告訴我的團隊，我必須出售持股。」
-</p>
-<p>「耐吉從一開始就與我並肩同行，我們會繼續推出出色的產品、訴說精采的故事，並激勵下一代孩子。」
-</p>
-<p>詹姆斯於2003年首度與耐吉簽約，2010年續約，並於2015年與這家公司簽下終身合約。（編譯： 楊昭彥 ）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aspt/202612250010.aspx"/>
-    <summary>運動用品大廠耐吉（Nike）今天宣布，美國職籃NBA球星詹姆斯已出脫在未來籃球聯盟（FBL）的持股，將繼續擔任耐吉終身代言人。之前傳出耐吉曾因這項投資，考慮與他終止合作。</summary>
-    <category term="詹姆斯"/>
-    <category term="杜蘭特"/>
-    <category term="耐吉"/>
-    <published>2026-12-25T05:56:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612240346.aspx</id>
@@ -655,6 +640,97 @@
     <published>2026-12-24T18:50:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612250012.aspx</id>
+    <title>伯利恆平安夜湧入數千人　戰火陰霾稍退重現耶誕歡樂</title>
+    <updated>2026-12-25T00:52:59.874969+00:00</updated>
+    <author>
+      <name>徐睿承</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1024x682_wmkn_432820270856_0.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>巴勒斯坦童軍樂隊24日在約旦河西岸城市伯利恆的馬槽廣場參與平安夜慶祝遊行。廣場鄰近傳統上被認為是耶穌誕生地的耶穌誕生教堂。（美聯社）</em>
+</p>
+<p>（中央社約旦河西岸伯利恆24日綜合外電報導）數千民眾今天齊聚約旦河西岸伯利恆（Bethlehem）的馬槽廣場（Manger Square）參加平安夜活動，為這座被視為耶穌誕生地的城市增添節慶氣氛。伯利恆在多年戰爭與衝突後，正努力重振觀光與經濟。
+</p>
+<p>美聯社報導，民眾聚集在一座教堂外，基督徒相信耶穌就是誕生於這座教堂所在之處。街道上響起童軍演奏的鼓聲與風笛聲，熱鬧的遊行隊伍穿梭其中。廣場上布置了氣球與燈飾，市中心街道擠滿民眾，家長將孩子抱高，讓他們看得更清楚，並在遊行隊伍經過時歡呼喝采。
+</p>
+<p>住在耶路撒冷（Jerusalem）與伯利恆之間的巴勒斯坦基督徒城鎮貝特雅拉（Beit Jala）的米什里斯基（Angela Mishrisky）說：「今年比去年好得多，裝飾更多，也非常漂亮，慶祝活動真的熱鬧許多。」
+</p>
+<p>米什里斯基在耶路撒冷一家飯店工作。她表示，過去兩個月來，隨著觀光客開始陸續返回這個地區，飯店住房明顯增加。
+</p>
+<p>在一棵高聳、裝飾著紅色與金色飾品的耶誕樹下，許多巴勒斯坦人表示，經歷多年戰爭後，他們重新燃起希望，認為加薩（Gaza）最激烈的戰事已經結束。也有人期盼以色列新政府能改善他們的安全與生活條件。
+</p>
+<p>來自耶路撒冷的基督徒科普蒂（Mariam Kopti）說：「過去幾年因為戰爭，一切都非常艱難，但我們感覺生活正在逐漸恢復。」她每年都會與家人前往伯利恆慶祝平安夜。
+</p>
+<p>2023年10月7日，哈瑪斯（Hamas）領導的武裝分子突襲以色列南部，引發加薩戰爭。伯利恆因此連續兩年取消耶誕節慶祝活動。
+</p>
+<p>去年雖然恢復舉辦，但規模縮小，這座城市仍受到約旦河西岸屯墾者暴力事件激增的衝擊，多處基督教宗教場所遭到攻擊，以及巴勒斯坦人頻繁遭受暴力襲擊，引發國際社會譴責。
+</p>
+<p>隨著加薩、黎巴嫩及伊朗最激烈的戰事逐漸平息，今年耶誕慶祝活動預料比去年盛大。以色列新任總理艾森科特（Gadi Eisenkot）當選也為當地帶來一線希望，結束前總理尼坦雅胡（Benjamin Netanyahu）多年來強硬派政府的執政。
+</p>
+<p>兩週前上任的艾森科特承諾，將嚴厲打擊屯墾者暴力、縮減部分屯墾區建設，並降低與巴勒斯坦人的緊張關係。
+</p>
+<p>然而，這位前以色列軍方總參謀長指出，他與前任總理一樣，反對建立巴勒斯坦國。他也表示，本週在佛羅里達州與美國總統川普會面時，雙方並未討論巴勒斯坦獨立問題。
+</p>
+<p>在加薩市，數十名當地基督徒聚集在聖家堂（Holy Family Church），這是加薩走廊唯一的天主教堂，參加彌撒慶祝耶誕節。
+</p>
+<p>彌撒結束後，一名裝扮成耶誕老人的男子在教堂外娛樂民眾。活動期間，附近突然發生以色列空襲爆炸聲，令參加活動的信徒受到驚嚇。幾名孩童跑進教堂，但大多數人似乎已因多年戰爭而對爆炸聲麻木，仍留在教堂外交談。
+</p>
+<p>受到COVID-19（2019冠狀病毒疾病）疫情及戰爭衝擊，伯利恆觀光業多年來大幅衰退。如今外國觀光客已開始陸續回流，但人數仍遠低於過去水準。
+</p>
+<p>根據以色列觀光部資料，今年12月預計將有約14萬名來自世界各地的基督徒觀光客造訪以色列，較2025年12月的4萬人明顯增加。大多數前往約旦河西岸的旅客，都是經由以色列入境。
+</p>
+<p>在約旦河西岸約300萬人口中，基督徒占比不到2%，而且人數持續減少，許多人因衝突與暴力攻擊而選擇移居海外。（編譯： 徐睿承 ）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612250012.aspx"/>
+    <summary>數千民眾今天齊聚約旦河西岸伯利恆（Bethlehem）的馬槽廣場（Manger Square）參加平安夜活動，為這座被視為耶穌誕生地的城市增添節慶氣氛。伯利恆在多年戰爭與衝突後，正努力重振觀光與經濟。</summary>
+    <category term="艾森科特"/>
+    <category term="加薩戰爭"/>
+    <category term="耶誕節"/>
+    <category term="以色列"/>
+    <category term="約旦河西岸"/>
+    <category term="哈瑪斯"/>
+    <category term="巴勒斯坦"/>
+    <category term="尼坦雅胡"/>
+    <published>2026-12-25T07:01:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612250011.aspx</id>
+    <title>川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾</title>
+    <updated>2026-12-25T00:52:59.874969+00:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261120/1200x800_wmkn_216624634453_0.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美國總統川普24日表態將簽署晶片管制法案。（示意圖／路透社）</em>
+</p>
+<p>（中央社華盛頓24日綜合外電報導）美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。全球兩大經濟體的貿易緊張情勢恐再度升溫。
+</p>
+<p>路透社報導，川普（Donald Trump）接受美國國家廣播公司新聞網（NBC News）電話訪問時表示：「我認為這項法案可能引發許多問題，但我會簽署。」
+</p>
+<p>在AI晶片龍頭輝達（Nvidia）與中國的往來爆發醜聞後，美國國會通過這項法案，擬進一步強化美國對先進晶片與晶片製造設備的出口管制。
+</p>
+<p>中國駐美大使館在聲明中表示，中方再次敦促美方停止將經貿和科技問題政治化、武器化，並停止立法進程，否則中方將堅決反制。
+</p>
+<p>美方這項法案也可能導致美國與盟邦日本、荷蘭的關係緊繃，兩國均有主要晶片製造設備供應商。
+</p>
+<p>法案還可能衝擊超微（Advanced Micro Devices）、博通（Broadcom）及艾司摩爾（ASML）等公司的銷售。
+</p>
+<p>近幾個月來，隨著這項晶片管制法案及其各項內容在華府累積更多支持，主要晶片設備製造商的股價已下跌。（編譯： 楊昭彥 ）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612250011.aspx"/>
+    <summary>美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。全球兩大經濟體的貿易緊張情勢恐再度升溫。</summary>
+    <category term="人工智慧"/>
+    <category term="博通"/>
+    <category term="美國國家廣播公司新聞網"/>
+    <category term="輝達"/>
+    <category term="艾司摩爾"/>
+    <category term="川普"/>
+    <category term="中國"/>
+    <published>2026-12-25T06:18:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250009.aspx</id>
     <title>川普接受NBC訪問　稱數週內決定是否對古巴動武</title>
     <updated>2026-12-24T23:27:46.299280+00:00</updated>
@@ -717,11 +793,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250007.aspx</id>
     <title>新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩</title>
-    <updated>2026-12-25T00:52:59.874969+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>高照芬</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1920x1280_wmkn_093743600034_0.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1920x1280_wmkn_093743600034_0.jpg&q=75"/>
 </p>
 <p align="center"><em>示意圖。（圖取自pixabay圖庫）</em>
 </p>
@@ -784,7 +860,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250004.aspx</id>
     <title>川普：很快會簽署晶片出口管制法案</title>
-    <updated>2026-12-25T00:52:59.874969+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>楊昭彥</name>
     </author>
@@ -859,7 +935,7 @@
 </p>
 <p align="center"><em>平安夜，參加教會活動的人士排隊進入北京基督教會崇文門堂，要做基本的安檢。中央社記者張淑伶北京攝 115年12月24日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000216.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x900_wmky_0_C20261224000216.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>位於觀光客聚集區域的北京王府井天主堂（東堂），12月24日這天在教堂周邊有十餘輛警車和數十名警力看守，不讓觀光客逗留太久，並因應可能的安全事故。中央社記者張淑伶北京攝 115年12月24日</em>
 </p>
@@ -1003,11 +1079,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612240299.aspx</id>
     <title>4中國海警船侵擾金門水域　海巡巡防艇併航監控</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>吳玟嶸</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1493x900_wmkn_0_C20261224000194.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1493x900_wmkn_0_C20261224000194.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>4艘中國海警船24日侵擾金門水域，海巡署巡防艇併航監控，並透過中英文無線電廣播要求中方船舶立即航離。（海洋委員會海巡署金馬澎分署提供）中央社記者吳玟嶸傳真 115年12月24日</em>
 </p>
@@ -1135,11 +1211,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612250008.aspx</id>
     <title>國際油價持穩　全年漲幅估至少4成</title>
-    <updated>2026-12-24T23:55:57.263371+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>楊昭彥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1920x1280_wmkn_739328083552_0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1920x1280_wmkn_739328083552_0.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>國際原油示意圖。（圖取自Pixabay圖庫）</em>
 </p>
@@ -1162,11 +1238,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612240356.aspx</id>
     <title>郭智輝接棒TITA理事長　盼培育更多具國際競爭力產業</title>
-    <updated>2026-12-25T00:52:59.874969+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>江明晏</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1387x900_wmkn_0_C20261224000208.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1387x900_wmkn_0_C20261224000208.jpg&q=75"/>
 </p>
 <p align="center"><em>台灣產業科技推動協會（TITA）第8屆理事長涂醒哲（左）交棒第9屆理事長郭智輝（右），從「根留台灣」邁向「產業多元化」。（TITA提供）中央社記者江明晏傳真 115年12月24日</em>
 </p>
@@ -1199,13 +1275,13 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612240353.aspx</id>
     <title>國安基金護盤逾月台股跌逾6%　亞股日韓漲、中港星跌</title>
-    <updated>2026-12-25T00:52:59.874969+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>蘇思云</name>
     </author>
     <content type="html"><![CDATA[<p>國安基金今年11月6日宣布進場護盤，外界關注護盤成效。金管會統計顯示，統計11月9日至12月23日，台股下跌6.12%。至於如何解讀，金管會表示，「這都是市場表現」，持續督導櫃買中心與證交所，提升「台股儀表板」的透明度。
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/2000x1333_wmky_5329628875511_202210030030000000.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F2000x1333_wmky_5329628875511_202210030030000000.jpg&q=75"/>
 </p>
 <p align="center"><em>統計顯示，台股11月9日至12月23日下跌6.12%。金管會表示「都是市場表現」。圖為台灣證券交易所。（中央社檔案照片）</em>
 </p>
@@ -1601,6 +1677,38 @@
     <published>2026-12-24T18:04:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/ait/202612240116.aspx</id>
+    <title>參考1981年紀錄救援　NASA成功修復旅行家1號恢復傳資料</title>
+    <updated>2026-12-24T04:57:00+00:00</updated>
+    <author>
+      <name>陳昱婷</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社2華盛頓23日綜合外電報導）美國國家航空暨太空總署（NASA）旅行家1號（Voyager 1）是目前距離地球最遙遠的太空船，在停止傳回科學資料逾1個月後，如今已恢復傳輸。
+</p>
+<p>美國有線電視新聞網（CNN）報導，這具服役49年、目前正在星際空間航行的探測器，11月17日起便停止傳回任何資料，當時距離它成為史上第一個與地球相隔1光日的人造物體，僅剩幾天。
+</p>
+<p>在接下來的3週內，旅行家1號僅傳回空白的「載波訊號」，也就是一種連續無線電訊號，通常會同時夾帶太空船儀器所收集到的資訊。
+</p>
+<p>12月8日，NASA工程師已部分修復問題，旅行家1號也開始恢復傳送工程資料，包括探測器的溫度、電力水準，以及機載電腦和系統的運作狀態。
+</p>
+<p>這至少讓任務團隊得以掌握旅行家1號的健康狀況，但仍無法取得探測器收集的科學資料。這些資料記錄它目前航行所在、過去尚未探索過的星際區域的相關資訊。
+</p>
+<p>工程師進一步排查問題後，再度從這艘老舊探測器的過往經歷中找到解決之道。
+</p>
+<p>旅行家1號及其姊妹探測器旅行家2號自1977年發射升空以來，寫下多項重要科學成就。這兩艘探測器原本只規劃運作5年，負責探索木星與土星，後來卻遠遠超越原定任務目標。
+</p>
+<p>旅行家1號在任務開始後幾年，也曾發生類似的資料傳輸中斷問題。NASA利用當時留下的紀錄，找出近期故障的解決方法。
+</p>
+<p>在NASA排查故障期間，位於加州巴沙迪納（Pasadena）噴射推進實驗室（Jet Propulsion Laboratory）的旅行家任務經理柏德路丁（Kareem Badaruddin）向CNN表示：「這個問題與1981年發生的狀況極為相似。1981年的文件提供極大幫助，它讓我們得以推測故障原因，並照著當年的程序進行修復。」（編譯： 陳昱婷 ）1151224
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ait/202612240116.aspx"/>
+    <summary>美國國家航空暨太空總署（NASA）旅行家1號（Voyager 1）是目前距離地球最遙遠的太空船，在停止傳回科學資料逾1個月後，如今已恢復傳輸。</summary>
+    <category term="美國國家航空暨太空總署"/>
+    <category term="美國有線電視新聞網"/>
+    <published>2026-12-24T12:57:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/ait/202612240033.aspx</id>
     <title>NASA「好奇號」寫下火星探測新紀錄　自拍照見證里程碑</title>
     <updated>2026-12-24T17:44:35.224012+00:00</updated>
@@ -1633,38 +1741,6 @@
     <summary>美國國家航空暨太空總署（NASA）火星探測車「好奇號」（Curiosity）今天打破火星地表任務運作時間最長紀錄，為了紀念這項里程碑，它特地自拍了一張照片。</summary>
     <category term="美國國家航空暨太空總署"/>
     <published>2026-12-24T09:23:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ait/202612240116.aspx</id>
-    <title>參考1981年紀錄救援　NASA成功修復旅行家1號恢復傳資料</title>
-    <updated>2026-12-24T04:57:00+00:00</updated>
-    <author>
-      <name>陳昱婷</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社2華盛頓23日綜合外電報導）美國國家航空暨太空總署（NASA）旅行家1號（Voyager 1）是目前距離地球最遙遠的太空船，在停止傳回科學資料逾1個月後，如今已恢復傳輸。
-</p>
-<p>美國有線電視新聞網（CNN）報導，這具服役49年、目前正在星際空間航行的探測器，11月17日起便停止傳回任何資料，當時距離它成為史上第一個與地球相隔1光日的人造物體，僅剩幾天。
-</p>
-<p>在接下來的3週內，旅行家1號僅傳回空白的「載波訊號」，也就是一種連續無線電訊號，通常會同時夾帶太空船儀器所收集到的資訊。
-</p>
-<p>12月8日，NASA工程師已部分修復問題，旅行家1號也開始恢復傳送工程資料，包括探測器的溫度、電力水準，以及機載電腦和系統的運作狀態。
-</p>
-<p>這至少讓任務團隊得以掌握旅行家1號的健康狀況，但仍無法取得探測器收集的科學資料。這些資料記錄它目前航行所在、過去尚未探索過的星際區域的相關資訊。
-</p>
-<p>工程師進一步排查問題後，再度從這艘老舊探測器的過往經歷中找到解決之道。
-</p>
-<p>旅行家1號及其姊妹探測器旅行家2號自1977年發射升空以來，寫下多項重要科學成就。這兩艘探測器原本只規劃運作5年，負責探索木星與土星，後來卻遠遠超越原定任務目標。
-</p>
-<p>旅行家1號在任務開始後幾年，也曾發生類似的資料傳輸中斷問題。NASA利用當時留下的紀錄，找出近期故障的解決方法。
-</p>
-<p>在NASA排查故障期間，位於加州巴沙迪納（Pasadena）噴射推進實驗室（Jet Propulsion Laboratory）的旅行家任務經理柏德路丁（Kareem Badaruddin）向CNN表示：「這個問題與1981年發生的狀況極為相似。1981年的文件提供極大幫助，它讓我們得以推測故障原因，並照著當年的程序進行修復。」（編譯： 陳昱婷 ）1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ait/202612240116.aspx"/>
-    <summary>美國國家航空暨太空總署（NASA）旅行家1號（Voyager 1）是目前距離地球最遙遠的太空船，在停止傳回科學資料逾1個月後，如今已恢復傳輸。</summary>
-    <category term="美國國家航空暨太空總署"/>
-    <category term="美國有線電視新聞網"/>
-    <published>2026-12-24T12:57:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612240008.aspx</id>
@@ -1846,7 +1922,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612230017.aspx</id>
     <title>研究示警Anthropic AI代理若失控　現有機制難以偵測</title>
-    <updated>2026-12-24T23:55:57.263371+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>陳昱婷</name>
     </author>
@@ -1874,7 +1950,7 @@
 </p>
 <p>這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/640x640_038233395304.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F500x497_590465964710.jpg&q=75"/>
 </p>
 <p>Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 </p>]]></content>
@@ -1936,51 +2012,13 @@
     <published>2026-12-22T17:05:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/ait/202612220173.aspx</id>
-    <title>AI造AI時代將至　Anthropic估最快2027夏天實現</title>
-    <updated>2026-12-24T17:44:35.224012+00:00</updated>
-    <author>
-      <name>張茗喧</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_281929849821_0.jpg&q=75"/>
-</p>
-<p align="center"><em>英國金融時報報導，Anthropic內部預期最快明年年中會出現達一定程度的「遞迴式自我改進」，屆時AI系統不需人類介入，也能自行開發並升級系統。（路透社）</em>
-</p>
-<p>（中央社舊金山21日綜合外電報導）美國AI公司Anthropic內部估計，最快明年夏天就會出現達一定程度的「遞迴式自我改進」，屆時AI系統不需人類介入，也能自行開發並升級系統。
-</p>
-<p>英國「金融時報」（Financial Times）引述多名知情人士報導，Anthropic內部預期，到了明年年中，所謂的「遞迴式自我改進」（recursive self-improvement，RSI）在技術上，將足以開發出能處理高經濟價值工作的模型。
-</p>
-<p>今年AI能力大幅躍進，若能利用AI模型推動AI技術發展，可望加快進步速度。部分企業已在使用早期的自我改進模型加速研發，但仍有人類把關。
-</p>
-<p>不過，倡議監管AI的人士擔心，「完全RSI」可能導致AI能力加速得太快，令人類研究人員再也跟不上。他們表示，如果無法理解模型如何運作或改進，要確保模型安全運作並符合人類利益將困難得多。
-</p>
-<p>曾任OpenAI治理研究員、現任加州非營利組織「AI未來計畫」（AI Futures Project）負責人柯科塔伊洛（Daniel Kokotajlo）本月稍早表示，RSI「非常可怕」並呼籲暫停相關開發。他說：「我們還沒準備好面對這件事。我們不該這麼做，也不該急著朝那個方向衝。」
-</p>
-<p>如果Anthropic明年真的達到預期的RSI水準，公司內部部分人士認為，屆時必須緊急與國會議員及大眾討論這項突破可能對工作和社會造成的衝擊。
-</p>
-<p>Anthropic拒絕評論內部討論。不過，執行長阿莫戴（Dario Amodei）先前曾提議為RSI設下「速限」，讓最新模型無法立即著手開發下一代模型。
-</p>
-<p>阿莫戴上月在一篇文章中指出，「完全RSI」指模型能在「沒有任何人類介入與理解」的情況下自我改進，可能「在不久的將來」出現，並警告：「我認為任何AI公司這麼做都很危險，也很不明智。」
-</p>
-<p>Anthropic內部的AI研究自動化程度越來越高。根據公司近期發布的報告，Claude「主導」Anthropic約26%的AI研發工作，高於3月的1%和6月的14%，並在超過90%的工作中參與「協作」。（編譯： 張茗喧 ）1151222
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ait/202612220173.aspx"/>
-    <summary>美國AI公司Anthropic內部估計，最快明年夏天就會出現達一定程度的「遞迴式自我改進」，屆時AI系統不需人類介入，也能自行開發並升級系統。</summary>
-    <category term="Claude"/>
-    <category term="阿莫戴"/>
-    <category term="Anthropic"/>
-    <category term="金融時報"/>
-    <category term="AI"/>
-    <published>2026-12-22T15:45:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/ahel/202612240361.aspx</id>
     <title>暗網傳售診所病患個資　衛福部：兵分兩路清查中</title>
-    <updated>2026-12-24T23:55:57.263371+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>沈佩瑤</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20231011/2000x1333_wmkn_67116082433106_0.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20231011%2F2000x1333_wmkn_67116082433106_0.jpg&q=75"/>
 </p>
 <p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em>
 </p>
@@ -2141,35 +2179,6 @@
     <category term="跨年"/>
     <category term="台北捷運公司"/>
     <published>2026-12-24T19:54:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ahel/202612240329.aspx</id>
-    <title>運動推手獎　長榮航空、華航獲金質獎及長期贊助獎</title>
-    <updated>2026-12-24T23:55:57.263371+00:00</updated>
-    <author>
-      <name>黃巧雯</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1350x900_wmky_0_C20261224000200.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>運動部24日舉辦運動推手獎表揚典禮，長期支持台灣運動發展的長榮航空股份有限公司、中華航空股份有限公司皆獲獎肯定。圖為在桃園國際機場的長榮與華航航班。中央社記者黃名璽攝 115年12月24日</em>
-</p>
-<p>（中央社記者 黃巧雯 台北24日電）運動部舉辦的運動推手獎表揚典禮今天登場，長期支持台灣運動發展的長榮航空股份有限公司、中華航空股份有限公司獲贊助類金質獎及長期贊助獎。
-</p>
-<p>長榮航空發布新聞稿表示，連4年獲運動推手獎贊助類金質獎，並連3年獲頒長期贊助獎，展現長期支持台灣體育豐碩成果。
-</p>
-<p>長榮航空發言人陳耀銘說，這是肯定公司長期投入體育發展，更是持續以實際行動支持台灣選手最佳見證。長榮航空希望透過完善航空運輸服務，成為選手征戰國際最堅實後盾，讓更多優秀台灣選手能無後顧之憂站上世界舞台，也持續支持國內運動賽事及基層運動發展，讓世界看見台灣體育實力與熱情。
-</p>
-<p>此外，華航以實際行動支持台灣體育發展，也獲運動推手獎贊助類金質獎及贊助類長期贊助獎。
-</p>
-<p>華航表示，獲獎是對多年來體育贊助成果的肯定，更彰顯航空本業在推動台灣運動發展中的力量，未來將持續落實企業永續發展願景與責任，投入人才培育與國際交流，共同為台灣體育未來努力。（編輯：李明宗）1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202612240329.aspx"/>
-    <summary>運動部舉辦的運動推手獎表揚典禮今天登場，長期支持台灣運動發展的長榮航空股份有限公司、中華航空股份有限公司獲贊助類金質獎及長期贊助獎。</summary>
-    <category term="運動推手獎"/>
-    <category term="運動部"/>
-    <category term="長榮航空股份有限公司"/>
-    <category term="中華航空股份有限公司"/>
-    <published>2026-12-24T19:50:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612240303.aspx</id>
@@ -2407,40 +2416,13 @@
     <published>2026-12-24T16:06:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/asoc/202612240210.aspx</id>
-    <title>王鴻薇指林飛帆喬貸款遭訴誹謗獲判無罪　林飛帆：一定上訴</title>
-    <updated>2026-12-24T08:05:00+00:00</updated>
-    <author>
-      <name>林長順</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社記者 林長順 、葉素萍台北24日電）國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，林飛帆向台北地方法院提起誹謗自訴；北院今天判處王鴻薇無罪，林飛帆表示一定上訴。
-</p>
-<p>王鴻薇於民國112年12月28日召開記者會，指稱時任民進黨主席卓榮泰曾找公股行庫，要求幫當時欲參選立委的林飛帆喬貸款，並播放錄音檔，稱內容是前合庫投信董事長林柏裕「承認」卓榮泰曾找人幫林飛帆喬貸款。
-</p>
-<p>林飛帆當時透過臉書發文指出，王鴻薇選舉選到瘋狂，誣指他透過卓榮泰向公股行庫貸款，「本人絕對提告，我人生至今，不僅沒有貸過款，更沒有向任何公股行庫貸過款」，並在律師陪同下到北院提起誹謗自訴。
-</p>
-<p>王鴻薇在北院開庭時表示，她在召開記者會和發表評論前，已盡可能的查證責任；若本案濫訴可成立，未來誰敢揭發黑幕，將違反民意代表監督義務，也阻礙社會大眾公開了解公家資源及政治人物、特權人士之間的關係，損害公共利益甚重。
-</p>
-<p>林飛帆接受中央社訪問表示，「造謠誹謗不該被姑息；本人一定上訴，遏止這種造謠抹黑的惡質政治文化。」（編輯：張國政）1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/asoc/202612240210.aspx"/>
-    <summary>國民黨立委王鴻薇於民國112年底指控公股行庫替前民進黨副秘書長林飛帆喬貸款，林飛帆向台北地方法院提起誹謗自訴；北院今天判處王鴻薇無罪，林飛帆表示一定上訴。</summary>
-    <category term="公股行庫"/>
-    <category term="卓榮泰"/>
-    <category term="林飛帆"/>
-    <category term="台北地方法院"/>
-    <category term="王鴻薇"/>
-    <published>2026-12-24T16:05:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240355.aspx</id>
     <title>侯友宜任內最後行程　感性道別不忘對新北的熱愛</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>曹亞沿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x900_wmkn_0_C20261224000206.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmkn_0_C20261224000206.jpg&q=75"/>
 </p>
 <p align="center"><em>新北市永和區公所24日舉辦「耶誕光聚－永和博愛藝術街」點燈活動，新北市長侯友宜（白衣左）與永和區長周慶珍（白衣右）沿途發送祝福小禮，這也是侯友宜任內最後一個公開行程。（新北市民政局提供）中央社記者曹亞沿傳真 115年12月24日</em>
 </p>
@@ -2452,7 +2434,7 @@
 </p>
 <p>侯友宜最後表示，自己從少年拚到老，今天是50年工作生涯最後一天，最大心願就是希望大家能持續愛永和、愛新北、愛中華民國與台灣，讓這塊土地不斷進步改變。他雖然要離開，但心永遠與大家同在，「我不會忘了對這塊土地的熱愛」，未來一定會在新北某個地方再相見。（編輯：張雅淨）1151224
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x900_wmkn_0_C20261224000207.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmkn_0_C20261224000207.jpg&q=75"/>
 </p>
 <p align="center"><em>新北市長侯友宜（前右白衣者）24日晚間出席任內最後一個公開行程，到永和參加「耶誕光聚－永和博愛藝術街」點燈活動，現場與民眾相擁、感性告別。（新北市民政局提供）中央社記者曹亞沿傳真 115年12月24日</em>
 </p>]]></content>
@@ -2466,11 +2448,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240350.aspx</id>
     <title>盧秀燕卸任前最後一場活動　平安夜出席耶誕晚會</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>郝雪卿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1350x900_wmkn_0_C20261224000205.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1350x900_wmkn_0_C20261224000205.jpg&q=75"/>
 </p>
 <p align="center"><em>台中市長盧秀燕（前中）8年市長任期最後一天，24日平安夜出席耶誕晚會，她說，今天是做好做滿的最後一天，工作到最後一天，也守護市民到最後一秒鐘，她覺得真的是好福氣。（台中市政府提供）中央社記者郝雪卿傳真 115年12月24日</em>
 </p>
@@ -2497,11 +2479,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240338.aspx</id>
     <title>李四川上任後將視察新北大巨蛋　列首項施政願景</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>黃旭昇</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x1022_wmky_201646032749_202611280024000000.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x1022_wmky_201646032749_202611280024000000.jpg&q=75"/>
 </p>
 <p align="center"><em>圖為新北市長當選人李四川。（中央社檔案照片）</em>
 </p>
@@ -2513,7 +2495,7 @@
 </p>
 <p>李四川競選期間承諾8年內打造新北大巨蛋，推動板橋第2運動場升級為新北小巨蛋，讓新北有雙巨蛋優勢，帶動經濟產業發展，打造新北成為國際指標性城市。（編輯：李明宗）1151224
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x600_wmkn_858933079718_202607223001000000.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x600_wmkn_858933079718_202607223001000000.jpg&q=75"/>
 </p>
 <p align="center"><em>新北大巨蛋將興建於樹林運動中心南側的「樹林機五」用地，將融入智慧服務、體育運動、文化展演及觀光娛樂，帶動地區周邊發展。圖為場館周邊模擬AI生成示意圖。 （新北市府體育局提供）</em>
 </p>]]></content>
@@ -2528,11 +2510,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240334.aspx</id>
     <title>花蓮新縣府人事　沈中元接文化局長、陳建村任縣長室主任</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>盧太城</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/800x1200_wmkn_0_C20261224000198.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F800x1200_wmkn_0_C20261224000198.jpg&q=75"/>
 </p>
 <p align="center"><em>花蓮縣長當選人游淑貞24日公布新縣府人事布局，延攬前空中大學副校長沈中元（圖）擔任文化局長。（沈中元提供）中央社記者盧太城傳真 115年12月24日</em>
 </p>
@@ -2562,11 +2544,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240324.aspx</id>
     <title>旗津觀光廊帶升級　海水浴場、旅服中心拚2027年暑假前啟用</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>林巧璉</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1350x900_wmkn_0_C20261224000184.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1350x900_wmkn_0_C20261224000184.jpg&q=75"/>
 </p>
 <p align="center"><em>高雄市觀光局推動「灣區大港．旗津領航」旗艦觀光改造計畫，投入新台幣逾4億元經費，將串聯旗津輪渡站、旗後山、高雄燈塔及海水浴場等景點，整體預計2027年第2季完工。（高雄市觀光局提供）中央社記者林巧璉傳真 115年12月24日</em>
 </p>
@@ -2592,11 +2574,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240321.aspx</id>
     <title>桃園航空城優先產專區　健策首階段廠房擬2027首季完工</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>葉臻</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/900x1200_wmkn_0_C20261224000186.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F900x1200_wmkn_0_C20261224000186.jpg&q=75"/>
 </p>
 <p align="center"><em>桃園航空城股份有限公司董事長張峯源24日率隊視察桃園航空城優先產業專用區各基地，了解進駐廠商建廠規劃及工程推動情形。（桃園航空城公司提供）中央社記者葉臻傳真 115年12月24日</em>
 </p>
@@ -2619,11 +2601,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240315.aspx</id>
     <title>桃園機場年旅運量再創新高　首破5000萬人次</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>葉臻</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x900_wmky_0_C20261224000185.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000185.jpg&q=75"/>
 </p>
 <p align="center"><em>桃園國際機場股份有限公司表示，桃機2026年累計旅運量自15日超越2019年歷史高峰後，24日首度破5000萬人次。中央社記者黃名璽攝 115年12月24日</em>
 </p>
@@ -2645,11 +2627,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240311.aspx</id>
     <title>彰化議長選舉　國民黨推曾温泉、民進黨挺藍綠合</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>鄭維真</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1199x900_wmky_0_C20261224000166.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1199x900_wmky_0_C20261224000166.jpg&q=75"/>
 </p>
 <p align="center"><em>彰化縣議會民進黨團及彰化縣長當選人陳素月（後右）24日開會討論即將登場的正副議長選舉，將推出副議長人選。中央社記者鄭維真攝 115年12月24日</em>
 </p>
@@ -2680,11 +2662,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612240309.aspx</id>
     <title>周春米25日連任就職典禮　結合屏東風土展現共融</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>李卉婷</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x900_wmkn_0_C20261224000197.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmkn_0_C20261224000197.jpg&q=75"/>
 </p>
 <p align="center"><em>屏東縣第20屆縣長宣誓就職典禮25日將登場，立縣以來的首名女縣長周春米順利連任，縣府主視覺設計緊扣其施政願景，以陽光、豐收為元素形成四射光芒，再巧思融入代表屏東的P字中。（屏東縣政府提供）中央社記者李卉婷傳真 115年12月24日</em>
 </p>
@@ -2713,11 +2695,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612240344.aspx</id>
     <title>故宮推主權AI與資料治理計畫　盼打造故宮學資料庫</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>王寶兒</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1515x900_wmky_0_C20261224000203.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1515x900_wmky_0_C20261224000203.jpg&q=75"/>
 </p>
 <p align="center"><em>國立故宮博物院24日舉行媒體茶敘，故宮院長蕭宗煌（圖）透露故宮完成組織改造，也將進行「故宮主權AI與資料治理」計畫，形塑人工智慧（AI）時代「故宮學」。中央社記者王寶兒攝 115年12月24日</em>
 </p>
@@ -2745,11 +2727,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612240336.aspx</id>
     <title>故宮「龍藏經」特展帶動百萬商品熱賣　2027年3月移師高雄</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>王寶兒</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1599x900_wmky_0_C20261224000199.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1599x900_wmky_0_C20261224000199.jpg&q=75"/>
 </p>
 <p align="center"><em>故宮博物院24日舉辦媒體茶敘，由院長蕭宗煌（前中）率團隊預告2027年度展覽亮點及計畫。蕭宗煌期許2027年南北院參觀人次總計可達350萬。中央社記者王寶兒攝 115年12月24日</em>
 </p>
@@ -2777,11 +2759,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612240313.aspx</id>
     <title>日本國際漫畫獎 台灣漫畫家摘1銀、2銅</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>王寶兒</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/862x1200_wmkn_0_C20261224003007.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F862x1200_wmkn_0_C20261224003007.jpg&q=75"/>
 </p>
 <p align="center"><em>日本外務省公布第20屆日本國際漫畫獎得獎名單，筆名D2的台灣漫畫家俞家燕以作品「逢之刻」（圖）拿下銀獎。（俞家燕提供）中央社記者王寶兒傳真 115年12月24日</em>
 </p>
@@ -2816,11 +2798,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612240305.aspx</id>
     <title>國圖新任館長許麗娟　期許服務更貼近民眾生活</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>邱祖胤</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1350x900_wmkn_0_C20261224000183.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1350x900_wmkn_0_C20261224000183.jpg&q=75"/>
 </p>
 <p align="center"><em>國家圖書館24日舉行「國家圖書館代理、新任館長交接典禮」，新任館長許麗娟（右）完成宣誓就職，與前代理館長翁誌聰（左起）、教育部長鄭英耀、前教育部長潘文忠合影。（國家圖書館提供）中央社記者邱祖胤傳真 115年12月24日</em>
 </p>
@@ -2880,11 +2862,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612240270.aspx</id>
     <title>北藝大揭2026十大藝文新聞　文化部預算刪凍案奪冠</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1348x900_wmky_0_C20261224000140.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1348x900_wmky_0_C20261224000140.jpg&q=75"/>
 </p>
 <p align="center"><em>台北藝術大學藝術行政與管理研究所24日在台北舉行2026年度10大藝文新聞揭曉記者會，獲選新聞包含文化政策4則、表演藝術類3則、視覺藝術類2則與文化資產類1則。中央社記者張皓安攝 115年12月24日</em>
 </p>
@@ -3005,11 +2987,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612240291.aspx</id>
     <title>新竹市國際城市拳擊賽　吳詩儀憶首次職業賽好尷尬</title>
-    <updated>2026-12-24T22:43:00.820134+00:00</updated>
+    <updated>2026-12-25T01:11:37.431122+00:00</updated>
     <author>
       <name>黎建忠</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x900_wmky_0_C20261224000181.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x900_wmky_0_C20261224000181.jpg&q=75"/>
 </p>
 <p align="center"><em>2026新竹市國際城市拳擊邀請賽25日將登場，拳擊女將吳詩儀（前右2）24日出席過磅儀式時笑說，「雖然我還是參加國際精英組（業餘），但職業賽就是要有職業賽的氛圍，像賽前過磅要和對手凝視，我就覺得有點不習慣，一直想要笑出來。」中央社記者黎建忠攝 115年12月24日</em>
 </p>
@@ -3036,6 +3018,37 @@
     <category term="吳詩儀"/>
     <category term="巴黎奧運"/>
     <published>2026-12-24T18:19:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aspt/202612250010.aspx</id>
+    <title>詹姆斯出脫新興青少年聯賽持股　保住Nike終身合約</title>
+    <updated>2026-12-24T21:56:00+00:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社紐約24日綜合外電報導）運動用品大廠耐吉（Nike）今天宣布，美國職籃NBA球星詹姆斯已出脫在未來籃球聯盟（FBL）的持股，將繼續擔任耐吉終身代言人。之前傳出耐吉曾因這項投資，考慮與他終止合作。
+</p>
+<p>路透社報導，耐吉發言人表示：「詹姆斯（LeBron James）已向我們確認，他並非FBL的代言門面，且已出脫持股，今後也不會再與該聯盟有任何關聯。」
+</p>
+<p>FBL是預計於2027年開打的青少年聯賽，但與耐吉支持的菁英青年籃球聯賽（EYBL）相互衝突。
+</p>
+<p>彭博（Bloomberg News）22日報導，耐吉曾討論，若詹姆斯繼續持有FBL股權，就取消他的終身代言人身分。
+</p>
+<p>彭博這篇報導刊出前，耐吉才剛結束與另一位NBA球星杜蘭特（Kevin Durant）長達近20年的合作關係。運動媒體ESPN指出，雙方長期合作的結束與杜蘭特投資並參與FBL有關。
+</p>
+<p>目前效力費城76人的詹姆斯昨天在社群媒體發文表示：「為了避免任何誤解，我與耐吉之間一切都沒變。我和幾位合夥人投資了一個新聯盟。當我在耐吉的合作夥伴對這個聯盟提出疑慮時，我告訴我的團隊，我必須出售持股。」
+</p>
+<p>「耐吉從一開始就與我並肩同行，我們會繼續推出出色的產品、訴說精采的故事，並激勵下一代孩子。」
+</p>
+<p>詹姆斯於2003年首度與耐吉簽約，2010年續約，並於2015年與這家公司簽下終身合約。（編譯： 楊昭彥 ）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aspt/202612250010.aspx"/>
+    <summary>運動用品大廠耐吉（Nike）今天宣布，美國職籃NBA球星詹姆斯已出脫在未來籃球聯盟（FBL）的持股，將繼續擔任耐吉終身代言人。之前傳出耐吉曾因這項投資，考慮與他終止合作。</summary>
+    <category term="詹姆斯"/>
+    <category term="杜蘭特"/>
+    <category term="耐吉"/>
+    <published>2026-12-25T05:56:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612240317.aspx</id>

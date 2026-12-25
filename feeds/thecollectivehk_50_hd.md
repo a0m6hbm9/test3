@@ -146,6 +146,32 @@
 
 
 ---
+### 圖輯｜燈光夢裡人
+
+*2026-12-24 13:12*
+
+燈裏面有人，在中區古蹟大館，有多項具節日氣氛的活動，其中《燈光夢裡人》，約 30 分鐘的演出，表演者踏上高蹺，燈光閃閃，為觀眾帶來結合高蹺、雜耍、街頭劇場的演出。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-1-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-3-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-4-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-5-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-6-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-7-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-8-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-9-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-10-1024x683.jpeg"></div>
+
+
+---
 ### 香港索償協會請願　要求日本兌換軍票　還港人公道
 
 *2026-12-24 11:36*

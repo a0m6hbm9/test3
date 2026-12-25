@@ -1,3 +1,13 @@
+### Two more bodies found after boating accident off Tasmania's coast
+
+*2026-12-25 01:04*
+
+The bodies of two missing men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.
+
+標籤：Marine Incidents
+
+
+---
 ### Doumbe hands Jake Paul another devastating knockout loss
 
 *2026-12-25 00:35*
@@ -28,11 +38,11 @@ Declan McConchie wants the Australian government to formally declare the Reko Di
 
 
 ---
-### Will the rain hold off for Christmas lunch?
+### Christmas Day national weather forecast: NSW pummelled by wild weather, Perth swelters
 
 *2026-12-24 22:30*
 
-Santa has failed to bring summery weather to much of Australia this Christmas Day, with cool conditions forecast across much of the country and rain expected along the east coast.
+Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country
 
 標籤：Weather
 
@@ -138,6 +148,16 @@ Ukraine and Russia have accused each other of breaking a holiday ceasefire just 
 
 
 ---
+### Delays, cancellations and near-misses highlight pressures on air traffic controllers
+
+*2026-12-24 18:30｜Harry Frost*
+
+A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+
+標籤：Air Transport Industry、Air Incidents
+
+
+---
 ### Friendships, fathers and sons – Caliban's Sydney-Hobart journey
 
 *2026-12-24 18:30｜Andrew McGarry*
@@ -218,16 +238,6 @@ Cyanergy, which was put into administration in March, has been referred to autho
 
 
 ---
-### Delays, cancellations and near-misses highlight pressures on air traffic controllers
-
-*2026-12-24 18:30｜Harry Frost*
-
-A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
-
-標籤：Air Transport Industry、Air Incidents
-
-
----
 ### Dutch court bans sale of Meta glasses, citing privacy concerns
 
 *2026-12-24 12:59*
@@ -235,13 +245,3 @@ A string of near-collisions, flight delays and cancellations has put the pressur
 A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.
 
 標籤：Science and Technology
-
-
----
-### Man killed and daughter rescued after kayak flips on Central Coast
-
-*2026-12-24 12:48*
-
-A 35-year-old man has died after being caught in difficult weather while kayaking with his daughter on Christmas Eve.
-
-標籤：Marine Incidents、Accidents and Emergency Incidents、Storms
