@@ -236,7 +236,7 @@
 
 城市被毁，生命被埋在废墟之下，儿童失去父母，数百万人流离失所……
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/20/6a36497f746ac0031055ed14/original/3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp?w=1200&ssl=1&quality=75"></div>
 
 自2023年10月7日以来，巴勒斯坦领土上发生的一切，被记录为人类历史上最严重的悲剧之一。以色列对加沙的袭击不仅持续三年多夺走了无数生命，更摧毁了当地人民的家园、他们的过去和未来。
 
@@ -324,7 +324,7 @@
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?w=1200&ssl=1&quality=75"></div>
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -426,7 +426,7 @@
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?w=1200&ssl=1&quality=75"></div>
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -510,7 +510,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30 07:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?w=1200&ssl=1&quality=75"></div>
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -580,7 +580,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?w=1200&ssl=1&quality=75"></div>
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -1002,7 +1002,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 古巴总统米格尔·迪亚斯-卡内尔表示，古巴仍“愿意通过认真负责的对话，寻求解决部分分歧的办法”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F02%2F69f63e9af5cf4ce3402a011d%2Foriginal%2F69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/02/69f63e9af5cf4ce3402a011d/original/69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg?w=1200&ssl=1&quality=75"></div>
 
 古巴国家主席米格尔·迪亚斯-卡内尔誓言，任何攻击古巴的人都将遭遇“人间地狱”，对来自美国的威胁作出强硬回应。
 

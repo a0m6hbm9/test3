@@ -332,13 +332,27 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 
 ---
+### 西宁省力争边境进出口额达到100亿美元
+
+*2026-12-26 01:33*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8iKDM13lTwc3f4luPBDps4OclNE_rtftG49T1A7ul80zzxFjo3Y0lHzYaX7QT_rDgFw_wgP_HhNKRQVCxunBIlWfVu3yBuAdfuU31BKnVPAh4tpNocMvJ46jXMn5ZDkVqw/tay-ninh-huong-toi-kim-ngach-xuat-nhap-khau-qua-bien-gioi-dat-10-ty-usd-vao-nam-2035.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社西宁——为发挥国际贸易门户优势，西宁省力争到2030年实现边境货物进出口总额达60亿至62亿美元，到2035年达95亿至100亿美元。 西宁省人民委员会副主席张清廉表示，该省明确按照“口岸经济—工业—贸易—旅游”模式促进边境经济发展，以泛亚经济走廊上的木牌口岸为核心，以物流为基础，以工业、贸易和旅游为带动动力。西宁省力争2026—2030年边境货物进出口额年均增长10.5%至11%，2031—2035年年均增长10%至10.5%。 西宁省确定木牌、沙马（Xa Mát）、新南和平协四个国际口岸为国际贸易发展枢纽。该省将集中资源推进战略交通干线建设，重点包括胡志明市—木牌高速公路、鹅油（Gò Dầu）—沙马（Xa Mát）高速公路、胡志明市四环路以及连接工业园区、旱港和海港的配套路线。 到2030年，西宁省力争基本完善上述四个国际口岸的基础设施，并建成8个货物查验及仓储点。到2035年，力争在木牌、沙马和隆安口岸经济区建成4至5个枢纽型物流中心，以及至少10个货物交易、仓储、分拨和检测点，实现与胡志明市及南部海港系统的直接联通。 在推进基础设施建设的同时，西宁省着力推进口岸手续数字化，实行“单一窗口”机制，研究部署数字口岸、智慧口岸模式，缩短通关时间并降低企业交易成本。 该省明确推动边境贸易由以商品交换为主向发展跨境生产和供应链转型，促进正贸进出口；研究设立越南与柬埔寨自由贸易区及边境经济合作区。力争到2030年口岸经济区内工业园区的出租率达60%以上，2035年达80%以上；到2035年实现100%经口岸流通的农产品可追溯批次来源信息。
+
+西宁省将继续扩大对柬埔寨的出口市场，以柬埔寨市场为门户进一步拓展泰国、老挝及大湄公河次区域其他国家市场 。与此同时，加强与柬埔寨柴桢、波萝勉和特本克蒙三省在贸易便利化、货物运输和物流发展方面的合作，逐步建设成为越南与柬埔寨及东盟地区的重要经贸枢纽。（完）
+
+標籤：西宁省、边境、进出口额、边境货物进出口总额、CPTPP、NQ 59、HNNG 33_2、NQ10
+
+
+---
 ### 确立越南自然洲渚系统最多地方纪录
 
 *2026-12-25 16:18｜更新：2026-12-25 16:24*
 
 越通社永隆 ——12月25日，永隆省文化、体育和旅游厅举行2026年全省旅游活动总结会议，并公布“越南自然洲渚系统最多地方”纪录。 永隆省人民委员会副主席阮黄善在会议上表示，旅游促进、宣传、对接、合作活动日益扩大，有助于提高永隆在越南旅游版图上的地位。2027年，该省力争接待游客近700万人次，逐步使旅游成为经济增长动力之一。 会议上，越南纪录组织副总秘书长武刘兰鸢公布确立“越南自然洲渚系统最多地方”纪录的决定，全省共有77个洲渚分布在所有33个乡、坊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaY_ftSwcaFAZhw7i36J-IXbgHGjIGOcM0TK7p7jz05AbEI--kkwb17CTJ3-zjVJk92QYvlnE4wYv-QvNuOjwwhYxDkqFSxJocDeBkQsgkSLRZaWsJI2uNNqDT5SBMEt3Akh7IMingtrG59HrYqAIEAGhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-vinh-long-xac-lap-ky-luc-dia-phuong-co-he-thong-con-tu-nhien-nhieu-nhat-viet-nam-9245600-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaY_ftSwcaFAZhw7i36J-IXbgHGjIGOcM0TK7p7jz05AbEI--kkwb17CTJ3-zjVJk92QYvlnE4wYv-QvNuOjwwhYxDkqFSxJocDeBkQsgkSLRZaWsJI2uNNqDT5SBMEt3Akh7IMingtrG59HrYqAIEAGhcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-vinh-long-xac-lap-ky-luc-dia-phuong-co-he-thong-con-tu-nhien-nhieu-nhat-viet-nam-9245600-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 游客参观永隆省富足乡凤洲旅游区。图自越通社
 
@@ -352,7 +366,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-25 16:09｜更新：2026-12-25 16:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt4Zj-2rO5g9RKCTFSWl-bBIQbt_o7W9bYhhpU0G3fYxfc3IXhrQTeOG4pXJikvnOM8uvPvhpO84Cr2T-343JP4f_yaK7E3jYAWD3LXAJrKfl-O5_VwOF1Y8Yyub0Aqn5t4qm1BlhCF23nRrsFXyAWa35P230rGLbZjhy2FPVD97K%2Fvnanet_potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-9241609.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt4Zj-2rO5g9RKCTFSWl-bBIQbt_o7W9bYhhpU0G3fYxfc3IXhrQTeOG4pXJikvnOM8uvPvhpO84Cr2T-343JP4f_yaK7E3jYAWD3LXAJrKfl-O5_VwOF1Y8Yyub0Aqn5t4qm1BlhCF23nRrsFXyAWa35P230rGLbZjhy2FPVD97K/vnanet_potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-9241609.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内 ——越南教育与培训部25日公布教育行业2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。 2026年，与教育培训领域有关的4部法律和1项决议同步生效，包括《教师法》《教育法》若干条款修改补充法、《高等教育法》《职业教育法》和关于促进教育培训突破性发展的若干特殊机制和政策的第248/2025/QH15号决议。 自2026—2027学年起，19个边境乡的108所九年一贯制寄宿学校投入运行，满足11.3万多名学生学习需求。该部还推进公立教育机构重组，精简牵头单位，集中投资资源。 另一值得注意的成果是自2026—2027学年起在全国统一使用一套教科书，同时加快免费教科书路线图，预计自2028—2029学年实施。3至5岁儿童学前教育普及、初中义务教育、奖学金和学费支持政策继续为学习者扩大学习机会。 在人力资源培训方面，STEM组大学确认入学人数占33.6%；约11万名学生就读关键工程和战略技术专业。该行业已批准103个天才工程师、硕士培养项目和59个半导体微电路培养项目。 科学技术和创新创造活动出现积极转变。2026年，高等教育机构有26424篇科研项目被Scopus收录，同比增长22.4%；33所机构进入QS亚洲排行榜。近520份专利申请和1022项可转让产品，其中包括5G芯片、光子芯片和机器人。 数字化转型和人工智能应用继续得到推进。该行业已数字化99%学习者数据、教育机构数据和8500万份文凭、证书；投入运行3个国家数字平台，同时在普通教育开展AI教学内容。 在国际和地区奥林匹克竞赛中，越南学生共获15枚金牌、21枚银牌、7枚铜牌和1张奖状。国际合作方面，共签署10份合作文件，推动培育培训、科学研究和技术发展对接。 上述成果为教育行业继续推进革新、提高培训质量并满足新阶段国家发展要求奠定基础。（完）
 
@@ -364,7 +378,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-25 15:41｜更新：2026-12-25 15:47*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYceKdLs1jHNhjhYAOMMo-voa-euoLVHuYBrS3xKYHjt-CnGiLKl3WWHMJ4AHtkSWZf1sayALufDibIHvabFv3XNNLglxGjQ3r5m8yybvk6L1Rf_LsYZBTnDRXAlc7i29VCin1e13YdMb8n_7815e0_oXBcGclguDNzam-04wfvJw%2Fvnanet_potal-giao-su-trung-quoc-viet-nam-dong-vai-tro-quan-trong-thuc-day-hop-tac-mekong-lan-thuong-9244970.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYceKdLs1jHNhjhYAOMMo-voa-euoLVHuYBrS3xKYHjt-CnGiLKl3WWHMJ4AHtkSWZf1sayALufDibIHvabFv3XNNLglxGjQ3r5m8yybvk6L1Rf_LsYZBTnDRXAlc7i29VCin1e13YdMb8n_7815e0_oXBcGclguDNzam-04wfvJw/vnanet_potal-giao-su-trung-quoc-viet-nam-dong-vai-tro-quan-trong-thuc-day-hop-tac-mekong-lan-thuong-9244970.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——作为湄公河下游流域的重要沿岸国家，越南不仅深度参与了澜沧江-湄公河合作机制（LMC）的形成与发展进程，更在推动实质性合作、协调利益分配及加强次区域合作框架互联互通方面作出了积极贡献。越南的积极与负责任参与，为巩固该机制的包容性、平衡性及多边化发挥了重要作用。 在湄澜合作机制成立与发展的十周年之际接受越通社驻京记者的采访时，北京外国语大学东南亚研究中心主任米良教授指出，越南是湄澜合作从初创走向成熟的核心推动力量之一。 米良教授表示，越南自机制启动之初便深度参与全流程建设。越南始终以“积极、负责任的流域沿岸国”身份参与湄澜合作，秉持自身奉行的独立、自主、多边化、多样化外交路线，既深度融入湄澜合作整体进程，又充分结合自身区位优势与发展需求，推动湄澜合作与其他湄公河次区域合作框架形成协同互补，在平衡区域利益、兼顾多元诉求方面发挥了不可替代的协调作用。 谈到越南的具体贡献与实践行动时，米良教授表示，在湄澜合作机制正式启动前的筹备期，越南是核心参与方之一，主动围绕合作基本原则、组织架构设计、优先合作领域提出系统性方案，其中关于水资源协同管理、跨境经济互联互通的具体建议，得到其他成员国的广泛认同并最终落地。 米良教授表示，自该机制启动之初，越南便以积极、负责任的沿岸国家身份深度参与了整个建设进程。基于独立自主、全方位和多边化的外交路线，越南既主动参与共同合作进程，又结合自身地理优势与发展需求，推动湄公河—澜沧江合作机制同其他大湄公河次区域合作框架之间的协调与互补。他认为，越南实现区域内各国利益平衡和关系协调，从而有助于保持该机制的开放性与包容性，并推动互利共赢的合作。 越南围绕合作原则、组织架构以及优先领域提出的各项建议，特别是关于加强水资源联合管理与深化跨境经济互联互通的倡议，为该机制的建立奠定了重要基础。 在互联互通领域，越南积极推动跨境公路、铁路、口岸升级等基础设施项目落地，打通越南—东盟—中国的跨境物流通道，大幅提升次区域供应链流通效率。 在民生领域，米良教授认为，湄澜合作专项基金在越南全国范围内落地了近百个项目，覆盖智慧农业、农村基建、教育医疗、清洁供水等多个领域，切实改善了越南多地基层民众的生活福利，助力地方经济发展。 米良教授还强调了越南作用的独特价值。越南地处湄澜流域下游，是湄公河三角洲的核心所在，其深度参与湄澜合作，让全流域从上游到下游的发展诉求得到更充分的兼顾，有效提升了湄澜合作的包容性与代表性。 越南在数字经济、跨境物流、现代农业等领域的发展经验，也通过湄澜合作平台向其他成员国分享，丰富了次区域合作的经验储备，为湄澜合作打造多元包容的2.0版本提供了重要支撑。 米良教授指出，作为奉行独立自主外交路线的负责任成员国，越南的参与也让湄澜合作的多边属性更加凸显，进一步强化了机制“六国共商、共建、共享”的核心底色，助力湄澜合作始终沿着平等协商、互利共赢的方向持续推进。（完）
 
@@ -376,7 +390,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-25 14:56｜更新：2026-12-25 15:41*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8iRGDWGJYe9N6FCm6XzMD0MHG49uyW_mVzfOkN17PoGuUSv4NZ20FkY3At9FJLv8ifMrLxTXUwS86Rz34ON7c1jbCKVf3inswPjARvqtpGOYDWKa9Z6Cv3MCQQMn43L85w/vnanet_potal-nam-2026-nganh-det-may-huong-toi-xuat-khau-dat-48-ty-usd-9201852.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8iRGDWGJYe9N6FCm6XzMD0MHG49uyW_mVzfOkN17PoGuUSv4NZ20FkY3At9FJLv8ifMrLxTXUwS86Rz34ON7c1jbCKVf3inswPjARvqtpGOYDWKa9Z6Cv3MCQQMn43L85w%2Fvnanet_potal-nam-2026-nganh-det-may-huong-toi-xuat-khau-dat-48-ty-usd-9201852.jpg.webp&q=75"></div>
 
 越通社河内——从主要依赖加工制造的产业起步，越南纺织服装业正逐步改变增长模式，提高本地化率，并更深入地参与高附加值环节。 经过40年革新开放，纺织服装业已成为越南主要出口支柱产业之一。越南纺织品服装出口额从1986年的仅数亿美元增长至2026年的约480亿美元，稳居世界三大纺织品服装出口国之列。 据越南纺织服装协会（VITAS）统计，越南纺织品服装目前已出口至130多个国家和地区。美国是最大出口市场，占比约40%；其次是欧盟（近11%）、日本（10.5%）、中国（8%）和韩国（超过7%），共创造就业岗位超过330万，同时吸引了3000多个外商直接投资（FDI）项目，总投资额约330亿美元。外资企业目前贡献了全行业64%以上的出口额。 然而，大多数企业仍主要在价值链中的来料加工和按单生产环节参与竞争，设计、产品研发、品牌建设及分销等高附加值环节尚未得到充分开发。越南纺织服装协会主席武德江认为，劳动力优势或加工能力已不足以形成长期竞争力，决定企业和整个行业地位的关键在于创新能力、适应能力以及为客户和社会创造的价值。 事实上，2026年越南纺织服装业将出口增长目标定为约6%，而全球纺织品服装消费需求年均仅增长约2%。当前行业面临的最大瓶颈之一是超过70%的原辅料仍依赖进口，直接制约了生产主动权、成本控制能力以及满足自由贸易协定（FTA）原产地规则的能力。 为提高产品附加值，越南需要继续吸引对纺织、印染、后整理及辅料生产领域的投资，以减少对进口的依赖并提升满足原产地要求的能力。越胜牛仔有限公司（Viet Thang Jean）董事长范文越表示，发展配套产业并加强国内各生产环节的联动，将有助于企业掌握原材料供应主动权、缩短生产周期并有效把控产品质量。 与此同时，企业需要将生产方式从传统加工向离岸价（FOB）、原始设计制造（ODM）等更高附加值的模式转型，同时注重投资提升设计能力和打造自主品牌。 为实现到2030年出口额达到680亿至700亿美元的目标，越南纺织服装协会建议国家和各地方出台吸引高科技、环保型项目进入纺织和印染领域的政策；支持高素质人才培养；破解自贸协定实施过程中的堵点，并推进涉及进出口和税收的行政手续改革。（完）
 
@@ -445,18 +459,6 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 越通社河内——2026年，越南岘港市采取多项有力措施，推动现代渔业建设与打击非法、不报告和不受管制（IUU）捕捞工作相结合。目前，该市共有渔船4045艘；其中，船长15米及以上渔船已100%完成船位监控设备（VMS）安装，全部渔船均按规定完成标识喷涂、编号登记、发放捕捞许可证，并将信息录入越南国家渔业数据库（Vnfishbase）。 岘港市升安社QNa-94628 TS号渔船船东兼船长黄文泰表示，每次出海前，所有渔船都必须到边防检查站办理手续，提交捕捞许可证、船舶技术安全证书和船员名单后方可出海。他认为，遵守相关规定、迈向可持续捕捞并推动解除IUU“黄牌”警告，已成为当地渔民的自觉行动。 岘港市边防部队指挥部指挥长陈进贤大校表示，2026年，边防力量继续同地方政府配合开展海域巡逻管控，并对100%进出港渔船实施严格检查。 岘港市农业与环境局副局长、市打击IUU捕捞指导委员会副主任潘文美强调，自2026年初起，岘港市已颁布2026—2030年时期转换对水产资源和生态环境造成影响的捕捞作业项目实施计划。 在海上，越南海警第二区司令部严格落实各级值班制度，加强24小时全天候观察值守，对交界海域作业的100%渔船进行发现、跟踪和监控；结合巡逻执法，提前防范和处置潜在的违反IUU规定行为，重点防止越南渔船非法捕捞，全力推动解除IUU“黄牌”警告。（完）
 
 標籤：加强渔船、防范、非法捕捞行为、越南国家渔业数据库、违反IUU规定行为、Chống khai thác IUU、Gỡ thẻ vàng IUU、IUU
-
-
----
-### 越南政府发布通知 要求同步、有效落实国家反腐败、反消极战略
-
-*2026-12-25 10:47｜更新：2026-12-25 11:27*
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt4Zj-2rO5g9RKCTFSWl-bBIkDJKg9vEVKdXCQ2E5qp7C8bbj30Zyzl0g8of_kU4QXg/6b23cae27a76e6b91328efa2.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-越通社河内 ——越南政府总理近日颁布第2459/QĐ-TTg号通知，旨在落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。 该计划旨在具体化并同步、全面、有效落实战略各项任务措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。 重点任务措施包括：完善经济社会管理和反腐败、反消极政策法律；健全组织机构，完善公务制度，建设廉洁干部、公务员和职员队伍；提高执法效率；加强检查监督；发挥社会作用和责任，提高该领域国际合作效果。 完善体制，防范潜在腐败风险 计划要求继续审查、修改、补充并同步完善国家和非国有部门经济社会管理和反腐败、反消极政策法律，重点解决重点、关键、潜在腐败消极风险高领域中的漏洞、不足、重叠问题。 同时，重视完善数字经济、数字资产和网络空间交易等新领域管理机制；建立早期识别、同步处理体制瓶颈的机制，防止其被利用进行腐败、消极行为。继续审查、精简组织机构，推进分级分权与权力控制相结合，完善公务员、职员薪酬政策。 计划要求严明纪律规矩，在检查、监督、监察、审计、调查、起诉、审判和执行活动中控制权力。同时，在反腐败职能机关，特别是专门机关、单位中践行廉洁，坚决反腐败、反消极。 检查监督方法需朝着主动预防方向革新，及时建议完善体制政策；加强早期识别、预测、预警和处理违规行为。对政策法律执行以及重要计划、项目、工程的跟踪、监督需从初期阶段加强。 发挥社会作用，提高国际合作效果 为提高社会认识和发扬社会责任，计划要求革新反腐败、反消极法律宣传普及教育内容和形式，结合数字技术应用和现代传播。反腐败、反消极和廉洁教育内容继续按不同学段和对象纳入教育培训培养计划。 与此同时，提高信息传播质量；按规定鼓励、奖励和保护提供信息、举报腐败消极行为的人，同时严肃处理故意诬告、制造混乱的虚假举报行为。 计划还鼓励、支持企业建设经营廉洁文化，加强与国家机关配合，及时预防、发现和处理腐败、消极行为，特别是在非国有部门。同时，越南继续积极参与并充分履行《联合国反腐败公约》成员国权利和义务，为提升该领域国际合作效果作出贡献。（完）
-
-標籤：反腐败、反消极、反浪费、PCTN
 
 
 ---
@@ -750,11 +752,23 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 
 ---
+### 越南政府发布通知 要求同步、有效落实国家反腐败、反消极战略
+
+*2026-12-25 10:47｜更新：2026-12-25 11:27*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt4Zj-2rO5g9RKCTFSWl-bBIkDJKg9vEVKdXCQ2E5qp7C8bbj30Zyzl0g8of_kU4QXg/6b23cae27a76e6b91328efa2.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内 ——越南政府总理近日颁布第2459/QĐ-TTg号通知，旨在落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。 该计划旨在具体化并同步、全面、有效落实战略各项任务措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。 重点任务措施包括：完善经济社会管理和反腐败、反消极政策法律；健全组织机构，完善公务制度，建设廉洁干部、公务员和职员队伍；提高执法效率；加强检查监督；发挥社会作用和责任，提高该领域国际合作效果。 完善体制，防范潜在腐败风险 计划要求继续审查、修改、补充并同步完善国家和非国有部门经济社会管理和反腐败、反消极政策法律，重点解决重点、关键、潜在腐败消极风险高领域中的漏洞、不足、重叠问题。 同时，重视完善数字经济、数字资产和网络空间交易等新领域管理机制；建立早期识别、同步处理体制瓶颈的机制，防止其被利用进行腐败、消极行为。继续审查、精简组织机构，推进分级分权与权力控制相结合，完善公务员、职员薪酬政策。 计划要求严明纪律规矩，在检查、监督、监察、审计、调查、起诉、审判和执行活动中控制权力。同时，在反腐败职能机关，特别是专门机关、单位中践行廉洁，坚决反腐败、反消极。 检查监督方法需朝着主动预防方向革新，及时建议完善体制政策；加强早期识别、预测、预警和处理违规行为。对政策法律执行以及重要计划、项目、工程的跟踪、监督需从初期阶段加强。 发挥社会作用，提高国际合作效果 为提高社会认识和发扬社会责任，计划要求革新反腐败、反消极法律宣传普及教育内容和形式，结合数字技术应用和现代传播。反腐败、反消极和廉洁教育内容继续按不同学段和对象纳入教育培训培养计划。 与此同时，提高信息传播质量；按规定鼓励、奖励和保护提供信息、举报腐败消极行为的人，同时严肃处理故意诬告、制造混乱的虚假举报行为。 计划还鼓励、支持企业建设经营廉洁文化，加强与国家机关配合，及时预防、发现和处理腐败、消极行为，特别是在非国有部门。同时，越南继续积极参与并充分履行《联合国反腐败公约》成员国权利和义务，为提升该领域国际合作效果作出贡献。（完）
+
+標籤：反腐败、反消极、反浪费、PCTN
+
+
+---
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-23 15:05｜更新：2026-12-23 15:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ%2Fu17-nu-chau-a.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ/u17-nu-chau-a.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。 在C组中，日本队属于第一档种子队，也是上届赛事的亚军。该队在2026年决赛中以1比5负于朝鲜队。澳大利亚队属于第二档种子队，是上一届赛事并列第三名的两支球队之一。印度尼西亚队则位列第四档种子队，在预选赛中获得B组第一名，从而取得参加2027年亚足联U17女足亚洲杯决赛阶段的资格。
 
@@ -784,7 +798,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-14 16:30｜更新：2026-12-14 16:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA%2F214214-phan-hien-thu-huong.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA/214214-phan-hien-thu-huong.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
@@ -796,7 +810,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-11 15:40｜更新：2026-12-11 15:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos/vnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
@@ -808,22 +822,8 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-07 11:25｜更新：2026-12-07 11:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg/aaaaaaaaaaaaaa.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
-
-
----
-### 著名舞蹈诗剧《只此青绿》首次亮相越南
-
-*2026-12-24 16:18｜更新：2026-12-24 16:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt2Ej2graJxdZLOxEYKkwRt51JPMrFNgySaIOxKeF477S%2F8x0a6069.jpg.webp&q=75"></div>
-
-越通社河内 ——著名舞蹈诗剧《只此青绿》（The Journey of a Legendary Landscape Painting）将首次亮相越南，于2027年1月12日至15日在河内还剑湖剧院演出5场。 上述信息由还剑湖剧院院长、人民艺术家阮公贝少将在12月24日举行的记者见面会上公布。 此次活动由还剑剧院与中国东方演艺集团及有关单位联合举办，向越南公众介绍中国当代表演艺术，同时促进两国文化艺术交流。
-
-《只此青绿》灵感源自《千里江山图》，是融合传统绘画、舞蹈艺术、音乐和当代舞台美术的舞蹈诗剧作品，通过富有造型感的表演语言再现东方美学之美。全剧以“展卷、问篆、唱丝、寻石、习笔、淬墨、入画”七个篇章为纲目，构筑古今时空联结。 《只此青绿》2021年8月20日在中国北京国家大剧院首演，成为中国当代突出艺术现象，获第十七届文华大奖。该作品曾在新加坡、土耳其、俄罗斯、加拿大和美国等多国巡演。 中国东方演艺集团董事长景小勇表示，2027年1月在越南的演出是一份非常有意义的文化礼物，恰逢中越建交77周年之际。组织单位希望，巡演将成为连接两国人民艺术和心灵共鸣的桥梁。舞剧还为两国艺术家开辟更广泛的艺术交流机会，有助于加深友谊，并推动从音乐、舞蹈、创作、表演到学术研究等全面合作。（完）
-
-標籤：舞蹈诗剧、只此青绿、首次亮相、还剑湖剧院、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1

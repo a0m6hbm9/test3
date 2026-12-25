@@ -158,6 +158,8 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：严打舞弊与滥权·遏制公帑流失绝不妥协、news malaysia
@@ -224,6 +226,8 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：大马年底前料迎来17新航司·与各国网络衔接进一步加强、news malaysia
 
 
@@ -252,7 +256,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-24 18:04｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡24日马新社讯）配合圣诞节的到来，首相拿督斯里安华呼吁国人继续强化团结精神、互相尊重，并珍视多元，因为这正是大马的优势所在。
 
@@ -352,8 +356,6 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：KTMB农历新年增12趟服务 · 额外班次车票29日中午开售、news malaysia
 
 
@@ -450,6 +452,8 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
 
@@ -500,8 +504,6 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -510,7 +512,7 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 *2026-12-24 18:22｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2?w=1200&ssl=1&quality=75"></div>
 
 （赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
 
@@ -588,6 +590,8 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
 
@@ -646,6 +650,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -656,7 +662,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -694,6 +700,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
@@ -704,7 +712,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -742,6 +750,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
 
@@ -750,7 +760,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -798,6 +808,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
 
@@ -808,7 +820,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=1200&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -836,6 +848,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
@@ -846,7 +860,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -870,6 +884,8 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
 
@@ -880,7 +896,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -917,6 +933,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
@@ -962,7 +980,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -988,6 +1006,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：拉赫蒙结束访问离马、news malaysia
 
 
@@ -996,7 +1016,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1032,6 +1052,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1040,7 +1062,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1062,6 +1084,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
 
@@ -1070,7 +1094,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1101,6 +1125,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1140,6 +1166,8 @@ SOURCE: HKC Corporation Limited
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：HKC、news malaysia
 
 
@@ -1177,6 +1205,8 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -1219,6 +1249,8 @@ SOURCE: YYForce Inc.
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1278,6 +1310,8 @@ SOURCE: Parabilis Medicines, Inc.
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：news malaysia
 
 
@@ -1303,6 +1337,8 @@ FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能�
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1364,6 +1400,8 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
+
 標籤：表彰年度成就、news malaysia
 
 
@@ -1385,6 +1423,8 @@ AWING 的生态体系由四大商业解决方案构成：
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
@@ -1419,5 +1459,7 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia

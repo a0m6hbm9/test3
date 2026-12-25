@@ -1120,9 +1120,9 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797929739.webp&q=65"></div><p align="center"><em>巨型甜甜圈、絞碎紙堆迷宮！桃園兒美館「巴魯巴的謎題」開展 18歲以下免費逛</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-21-1-2.webp&q=75"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-21-1-2.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-22.webp&q=55"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-22.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
 
 苗栗縣政府於12月18日召開今年度第2次苗栗縣古蹟歷史建築紀念建築聚落建築群審議會，經討論後決議，登錄歷史建築「西湖天福宮」等1件文化資產。
 
@@ -1202,11 +1202,11 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【客庄中心／綜合報導】冬天迎接草莓季，除了苗栗大湖，桃園也有不少草莓農場值得走訪！桃園市政府農業局與桃園市草莓推廣協會推出「 桃園市草莓農場地圖 」，集結全市35家草莓農場，並結合AI智慧導覽，民眾出發前就能查看果園即時畫面、草莓成熟程度及人潮資訊；此外桃園草莓農場多採溫室栽培不擔心風吹雨淋，成為冬季親子出遊的新選擇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp&q=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
 
 「桃園市草莓農場地圖」收錄的35家農場分布於桃園各行政區，其中以中壢區11家最多，新屋、大溪區各有6家，觀音區3家，楊梅、平鎮及八德區各2家，大園、蘆竹及龍潭區則各有1家；農場型態分為觀光採果型、生產型及體驗型，分別提供親手採果、認識在地草莓產業及多元農場體驗等不同選擇，民眾可依出遊需求安排行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-936173156-1642586410483647-7504234969844070608-n.webp&q=75"></div><p align="center"><em>桃園農業局與桃園市草莓推廣協會推出「桃園市草莓農場地圖」，集結全市35家草莓農場，便民眾規劃冬季採果行程。圖取自桃園好農臉書</em></p>
 
@@ -1600,7 +1600,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-10 15:31｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=800&ssl=1&quality=70"></div>
 
 【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
 

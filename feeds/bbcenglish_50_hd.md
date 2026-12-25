@@ -48,7 +48,7 @@ Trump has acknowledged that the legislation would "likely cause a large-scale tr
 ---
 ### Harry Potter fans and critics give their verdicts on new TV show
 
-*2026-12-25 13:00*
+*2026-12-25 17:42*
 
 After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 
@@ -118,19 +118,11 @@ After the mildest Christmas morning on record, more temperature records are at r
 
 
 ---
-### Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+### South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
 
-*2026-12-25 16:09*
+*2026-12-25 17:00*
 
-The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
-
-
----
-### Murder arrest after man found stabbed in Birmingham house
-
-*2026-12-25 12:23*
-
-The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
+Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
 
 
 ---
@@ -142,11 +134,19 @@ The northeast has been hardest hit, and more than 1,800 flights are delayed and 
 
 
 ---
-### South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
+### Murder arrest after man found stabbed in Birmingham house
 
-*2026-12-25 17:00*
+*2026-12-25 12:23*
 
-Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
+The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
+
+
+---
+### Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+
+*2026-12-25 16:09*
+
+The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
 
 
 ---

@@ -1322,7 +1322,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以过渡政府形式运作了一个多月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
@@ -1416,7 +1416,7 @@ Nora Zainea（小玉） , 26.09.2026, 13:01
 
 在与布加勒斯特各政党进行新一轮磋商后，罗总统尼库索尔·丹本周四任命欧洲议会议员西格弗里德·穆雷善组建新政府，接替因不信任动议而被解职并自5月5日起担任临时总理的伊利耶·博洛冉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 19.09.2026, 12:44
 

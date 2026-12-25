@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T17:30:00+00:00</updated>
+  <updated>2026-12-25T18:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280</id>
+    <title>I watched dozens of new movies in 2026. Here are the best and the worst</title>
+    <updated>2026-12-25T18:30:00+00:00</updated>
+    <author>
+      <name>Velvet Winter</name>
+    </author>
+    <content type="html"><![CDATA[<p>From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280"/>
+    <summary>From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <published>2026-12-25T18:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860</id>
     <title>ABC book lovers reveal what they're reading this summer</title>
@@ -336,19 +351,5 @@
     <summary>The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.</summary>
     <category term="State and Territory Parliament"/>
     <published>2026-12-24T20:21:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550</id>
-    <title>Christmas sunshine for most of Qld but eyes on tropical low in far north</title>
-    <updated>2026-12-24T20:01:34+00:00</updated>
-    <author>
-      <name>Hannah Walsh</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550"/>
-    <summary>The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.</summary>
-    <category term="Weather Forecasts"/>
-    <published>2026-12-24T20:01:34+00:00</published>
   </entry>
 </feed>

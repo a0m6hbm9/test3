@@ -1,3 +1,13 @@
+### I watched dozens of new movies in 2026. Here are the best and the worst
+
+*2026-12-25 18:30｜Velvet Winter*
+
+From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.
+
+標籤：Movies、Arts, Culture and Entertainment
+
+
+---
 ### ABC book lovers reveal what they're reading this summer
 
 *2026-12-25 17:30｜Dee Salmin, Lisa Millar, Cassie McCullagh, Claire Nichols, Sarah L'Estrange, and Nicola Heath*
@@ -235,13 +245,3 @@ As flooding rain falls in Congo, authorities say at least 5,600 households have 
 The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.
 
 標籤：State and Territory Parliament
-
-
----
-### Christmas sunshine for most of Qld but eyes on tropical low in far north
-
-*2026-12-24 20:01｜Hannah Walsh*
-
-The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.
-
-標籤：Weather Forecasts

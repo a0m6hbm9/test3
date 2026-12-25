@@ -2,7 +2,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb45491ab46aa95ba7b6df56defa62ee7.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b45491ab46aa95ba7b6df56defa62ee7.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔——专家和分析人士高度赞赏人民国民军参谋部军安部门成功解救六名中国公民。这六名中国公民此前已被马里“萨赫勒伊斯兰国”武装恐怖组织绑架一年多。分析人士指出，此次行动体现了阿尔及利亚在反恐领域积累的长期经验。
 
@@ -12,7 +12,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc5d364f9de0bd6164c12f22be68c1d78.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/c5d364f9de0bd6164c12f22be68c1d78.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔——据外交部发布的一份声明称，外交与海外侨民及非洲事务国务部长艾哈迈德·阿塔夫先生今天周一在外交部总部，会见了友好的中华人民共和国驻阿尔及利亚大使董广利先生。
 
@@ -22,7 +22,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F56a03997fda21e2684abdf79285e4e66.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/56a03997fda21e2684abdf79285e4e66.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔——据共和国总统府发表的一份声明称，共和国总统、武装力量最高统帅兼国防部长阿卜杜勒马吉德·特本先生今天周一主持召开了一场专门打击跨境走私的工作会议，会上作出了严厉决定，以遏制已对国民经济造成损害的“失血”现象。
 
@@ -94,7 +94,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔——共和国总统、武装部队最高统帅兼国防部长阿卜杜勒马吉德·特本先生周日主持召开部长会议，审议并讨论各部门提交的多项专题报告，共和国总统府发布的一份公报称。
 
@@ -104,7 +104,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F1f71b74f7372cb5e5a2868e4271984ab.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/1f71b74f7372cb5e5a2868e4271984ab.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生签署了2027年度财政法。该法案制定了一系列重要举措，旨在维护公民购买力和改善生活环境，支持生产性投资，并通过扩大对企业和项目发起人的税收与海关优惠政策来推动经济多元化。
 
@@ -114,7 +114,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔——周日，共和国总统阿卜杜勒马吉德·特本先生会见了美国负责近东事务的助理国务卿唐纳德·布洛姆先生及随行代表团。
 
@@ -124,7 +124,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及利亚共和国总统阿卜杜勒马吉德·特本于周四下午为第34届阿尔及利亚生产商品博览会举行了开幕仪式。本届博览会以“今天的生产，明天的阿尔及利亚”为主题。
 
@@ -134,7 +134,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=800&ssl=1&quality=75"></div>
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生向全国媒体代表发表了定期专访，该专访将于周三晚21时在国家电视台和国家广播电台各频道播出。
 
@@ -144,7 +144,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -152,6 +152,6 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=800&ssl=1&quality=75"></div>
 
 联合国教育、科学及文化组织（UNESCO）于周四在中国厦门，将“泽利杰建筑装饰艺术——釉面陶瓷：相关知识与传统技艺”以阿尔及利亚的名义列入《人类非物质文化遗产代表作名录》。

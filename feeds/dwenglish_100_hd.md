@@ -1,10 +1,30 @@
-### Steinmeier: German democracy 'stronger than some believe'
+### Saudi pop music is thriving — but for the right reasons?
 
-*2026-12-25 15:42*
+*2026-12-25 18:30*
 
-In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
+As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?
 
-標籤：TOP STORIES
+標籤：World
+
+
+---
+### Falling birth rates: Russia's controversial anti-abortion drive
+
+*2026-12-25 18:28*
+
+Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?
+
+標籤：World
+
+
+---
+### Sudan army says it repelled alleged RSF attacks from Ethiopia
+
+*2026-12-25 17:49*
+
+Sudan’s military said it repelled cross-border attacks by the Rapid Support Forces from Ethiopia. Amid fears that Sudan's civil war could spill across its borders, Khartoum has called for emergency regional meetings.
+
+標籤：News
 
 
 ---
@@ -178,23 +198,13 @@ A teenager was arrested after "trainsurfing" on a high-speed ICE train between t
 
 
 ---
-### Afghanistan claims retaliatory strikes on Pakistan
+### Steinmeier: German democracy 'stronger than some believe'
 
-*2026-12-24 10:38*
+*2026-12-23 23:04*
 
-Kabul said it carried out overnight strikes on a Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.
+In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
 
-標籤：News
-
-
----
-### India news: Indian sailors missing after attack off Oman
-
-*2026-12-24 08:36*
-
-A search was still underway for two Indian sailors missing after their oil tanker came under attack near Oman. DW has the latest.
-
-標籤：News
+標籤：TOP STORIES
 
 
 ---
@@ -735,16 +745,6 @@ As Serbia begins three days of mourning for victims, criminal prosecutors are lo
 Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
 
 標籤：News
-
-
----
-### Friedrich Merz has low expectations for Trump's G20 summit in Miami
-
-*2026-12-13 07:25*
-
-The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.
-
-標籤：Germany
 
 
 ---

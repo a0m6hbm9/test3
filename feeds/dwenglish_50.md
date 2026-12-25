@@ -1,10 +1,30 @@
-### Steinmeier: German democracy 'stronger than some believe'
+### Saudi pop music is thriving — but for the right reasons?
 
-*2026-12-25 15:42*
+*2026-12-25 18:30*
 
-In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
+As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?
 
-標籤：TOP STORIES
+標籤：World
+
+
+---
+### Falling birth rates: Russia's controversial anti-abortion drive
+
+*2026-12-25 18:28*
+
+Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?
+
+標籤：World
+
+
+---
+### Sudan army says it repelled alleged RSF attacks from Ethiopia
+
+*2026-12-25 17:49*
+
+Sudan’s military said it repelled cross-border attacks by the Rapid Support Forces from Ethiopia. Amid fears that Sudan's civil war could spill across its borders, Khartoum has called for emergency regional meetings.
+
+標籤：News
 
 
 ---
@@ -178,23 +198,13 @@ A teenager was arrested after "trainsurfing" on a high-speed ICE train between t
 
 
 ---
-### Afghanistan claims retaliatory strikes on Pakistan
+### Steinmeier: German democracy 'stronger than some believe'
 
-*2026-12-24 10:38*
+*2026-12-23 23:04*
 
-Kabul said it carried out overnight strikes on a Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.
+In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
 
-標籤：News
-
-
----
-### India news: Indian sailors missing after attack off Oman
-
-*2026-12-24 08:36*
-
-A search was still underway for two Indian sailors missing after their oil tanker came under attack near Oman. DW has the latest.
-
-標籤：News
+標籤：TOP STORIES
 
 
 ---
@@ -485,13 +495,3 @@ The European Central Bank has raised its benchmark interest rates for the eurozo
 China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?
 
 標籤：Business
-
-
----
-### MLS Final: Müller's Whitecaps fight for more than a title
-
-*2026-12-17 09:55*
-
-A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.
-
-標籤：Sports

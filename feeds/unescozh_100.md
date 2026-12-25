@@ -1200,7 +1200,7 @@ Search
 
 <div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-1/2
+1/
 
 Previous _chevron\_left_ Next _chevron\_right_
 

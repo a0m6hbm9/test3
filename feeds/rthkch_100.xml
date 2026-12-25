@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-26T01:20:00+08:00</updated>
+  <updated>2026-12-26T01:44:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,20 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882870-20261226.htm</id>
+    <title>NBA老將迪羅辛據報與金塊商分手方案　勇士及拓荒者或有意羅致</title>
+    <updated>2026-12-26T01:44:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>美國體育傳媒報道，老將迪羅辛正與丹佛金塊隊商討分道揚鑣的方案。 現年37歲的迪羅辛日前在金塊作客132:110擊敗洛杉磯湖人的比賽中，上陣賽季新低的6分鐘。他在第二節餘下7分49秒時，主動要求退下火線，在比賽未結束的情況下提早離開球場。 報道指迪羅辛目前已離隊，不會隨隊前往三藩市出戰作客金州勇士的聖誕比賽。金塊正給予他考慮職業生涯未來去向的空間，在他的經理人團隊與金塊商討交易或買斷合約方案期間，預計不會歸隊。 另有報道指，目前勇士、拓荒者及熱火隊，都對羅致迪羅辛感到興趣。他今季為金塊上陣26場，均以後備身份出戰，場均貢獻9.8分、2.3個籃板及2.2次助攻。 外界關注勇士陣中已有多名老將，包含38歲的史堤芬居里、36歲的格連、40歲的賀福特及仍在傷兵名單、37歲的占美畢拿。如果迪羅辛加入，勇士的陣容將進一步老化，在體能調配及防守活力上面臨嚴峻考驗。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882870-20261226.htm"/>
+    <summary>美國體育傳媒報道，老將迪羅辛正與丹佛金塊隊商討分道揚鑣的方案。 現年37歲的迪羅辛日前在金塊作客132:110擊敗洛杉磯湖人的比賽中，上陣賽季新低的6分鐘。他在第二節餘下7分49秒時，主動要求退下火線，在比賽未結束的情況下提早離開球場。 報...</summary>
+    <published>2026-12-26T01:44:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882869-20261226.htm</id>
     <title>山東魯能與上海中心於乒超總決賽晉級女團決賽</title>
-    <updated>2026-12-26T01:20:00+08:00</updated>
+    <updated>2026-12-25T17:20:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>中國乒乓球俱樂部超級聯賽總決賽，昨日在廣州開賽，在女團四強賽，山東魯能隊以8:3擊敗黃石東楚隊，晉級明日的女團決賽。 今次總決賽採用「先得8局者獲勝」的團體賽制，每場比賽最多打五盤，依次是雙打、單打、單打、雙打、單打，首先累計贏8局的隊伍獲勝。 在魯能隊對黃石隊的比賽中，首盤雙打，李仁思佳、胡一在先失一局下，連扳兩局，2:1逆轉擊敗楊惠澤、李益惠，為魯能隊取得領先。隨後出戰的蒯曼以3:0輕取韓菲兒。 第三盤，陳幸同以2:1戰勝範姝涵。第四盤，陳幸同、蒯曼，與王添藝、韓菲兒激戰兩局，首局5:11落敗後，以11:3扳回一局，此時魯能隊累計贏得8局，比賽結束。 另外、上海中心隊同樣以8:3擊敗山東魏橋·向尚運動隊，攜手魯能隊晉級女團決賽。
 </p>]]></content>
@@ -1338,19 +1349,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882745-20261224.htm"/>
     <summary>東華三院黃大仙醫院早前公布一個甲型流感病毒個案組群，院方經接觸追蹤調查，在同一療養病房發現多一名54歲女病人出現呼吸道感染徵狀，經病毒測試後，對甲型流感病毒呈陽性反應。病人正接受隔離治療，情況穩定。 院方已按既定指引加強執行各項感染控制措施...</summary>
     <published>2026-12-24T18:27:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882744-20261224.htm</id>
-    <title>人行明日開展2000億元人民幣MLF操作</title>
-    <updated>2026-12-24T10:23:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882744_1_20261224182357.jpg&q=75"/>
-</p>
-<p>人行公布，明日將開展2000億元人民幣中期借貸便利（MLF）操作，期限1年。（港台圖片）
-</p>
-<p>人民銀行公布，明日將開展2000億元人民幣中期借貸便利（MLF）操作，期限1年，以保持銀行體系流動性充裕。 今次操作量較本月到期量少2000億元，連續3個月淨減少。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882744-20261224.htm"/>
-    <summary>人民銀行公布，明日將開展2000億元人民幣中期借貸便利（MLF）操作，期限1年，以保持銀行體系流動性充裕。 今次操作量較本月到期量少2000億元，連續3個月淨減少。 編輯：羅煒皓</summary>
-    <published>2026-12-24T18:23:00+08:00</published>
   </entry>
 </feed>

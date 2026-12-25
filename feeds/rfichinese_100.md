@@ -1,3 +1,53 @@
+### 美民主党明年1月传召赫格塞斯　调查对伊朗战争
+
+*2026-12-25 18:08｜华盛顿特约记者 陈米亚*
+
+美国 – 美国民主党计划明年1月在国会举行一系列针对伊朗战争的监督听证会，传召国防部长赫格塞斯（Pete Hegseth）及多名高级军事官员作证，调查特朗普（Donald Trump）政府的开战决策、军事行动、伤亡及战争开支。民主党在11月中期选举后取得国会主导权，预料将加强对政府军事政策的监督，并利用国防预算谈判限制战争经费。
+
+发表时间： 25/12/2026 - 19:08
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
+
+美国国防部长赫格塞斯（Pete Hegseth） REUTERS - Evelyn Hockstein
+
+即将出任参议院军事委员会主席的民主党籍罗德岛州参议员里德（Jack Reed）表示，委员会将举行多场听证会，首场定于明年1月12日举行，由赫格塞斯单独作证。其后将传召美军中央司令部司令库珀（Brad Cooper）海军上将、国防部政策次长科尔比（Elbridge Colby），以及负责军方预算的副国防部长芬伯格（Stephen Feinberg）等官员。
+
+里德在声明中表示：“国防部领导层必须承担责任，这件事早就应该做，而且已经拖延太久。”他指出，美国与伊朗开战至今已10个月，但国会从未就战争理由、成本、执行方式及最终目标举行公开听证会。
+
+根据美联社及英国《卫报》（The Guardian）报道，里德致函赫格塞斯，要求他交代美军自2月28日发动代号“史诗之怒行动”（Operation Epic Fury）以来的战略部署，包括战争目标如何改变、如何评估军事行动成效，以及政府打算如何结束战争。
+
+里德也要求国防部解释，为何未有充分预测伊朗可能封锁霍尔木兹海峡，以及攻击美国和盟友在中东的军事设施。他要求赫格塞斯交代美军伤亡、平民伤亡争议、军事基地受损及重建费用，以及战争对先进武器库存和美军整体战备能力的影响。
+
+霍尔木兹海峡是全球重要石油运输通道，战前约五分之一全球石油供应经过该海峡。伊朗透过攻击商业船只及警告海床可能布设水雷，实际上限制海峡航运，引发全球能源供应危机。虽然目前部分石油仍透过美军护航油轮及其他管道运出，但伊朗持续威胁受美国保护的船只，令能源市场仍面临不确定性。
+
+民主党议员也关注战争初期一宗伊朗学校遭导弹击中的事件，攻击造成逾160名平民死亡，死者包括大量儿童。由于五角大楼此前曾削减负责减少平民伤亡的办公室人手，议员要求调查军方是否存在监督及防止平民伤亡方面的漏洞。
+
+此外，伊朗无人机攻击造成美军士兵死亡，加上美国先进武器库存迅速消耗，令国会担心美军应对其他潜在冲突的能力受到削弱。
+
+赫格塞斯与里德过去已多次交锋。里德今年4月曾批评赫格塞斯向特朗普汇报战况时，未有提供准确资讯，反而透过过度乐观的说法营造美军取得胜利的印象。里德当时表示：“我担心，你一直在告诉总统他想听到的事情，而不是他需要知道的事情。”他警告，缺乏完善战略的军事行动，可能导致美国长期失败。
+
+五角大楼回应听证会安排时表示，会直接回覆提出要求的议员，并期待在新一届国会讨论政府取得的成绩。
+
+除了调查战争责任，民主党也准备在国防预算上向特朗普政府施压。美国政治新闻网站《国会山报》（The Hill）报道，国会原定本月推进2026年度国防授权法案，但因两党无法就伊朗战争限制条文达成共识，法案未能通过。
+
+民主党反对没有条文限制特朗普对伊朗采取进攻性军事行动的版本，特朗普则表明，若法案加入相关限制，他将予以否决。民主党议员希望明年掌握国会两院后，限制战争开支，并削减目前高达1.15万亿美元的国防预算。
+
+即将出任众议院议长的民主党籍纽约州众议员杰弗里斯（Hakeem Jeffries）表示，确保美军人员获得应有薪酬，将是新一届国会优先处理的事项之一，国防授权法案也将是最早处理的法案之一。
+
+民主党籍科罗拉多州众议员克劳（Jason Crow）表示，选民在11月中期选举已清楚表达希望结束战争，特朗普不应将军事行动置于国家安全及军人利益之上。民主党籍加州众议员卡纳（Ro Khanna）则主张停止为伊朗战争提供任何资金，让美军士兵尽快回国。
+
+民主党议员也质疑1.15万亿美元国防预算过高，认为应削减部分大型军事项目，包括特朗普政府提出的特朗普级战舰及「金穹」（Golden Dome）导弹防御系统，将资金转投民生及就业。
+
+共和党议员则反对削减预算，警告停止对伊朗战争提供资金将是重大错误，也可能削弱美国在中东的军事影响力。共和党人同时强调，美国必须维持对中国等竞争对手的军事优势，不能因削减预算而影响武器及弹药生产。
+
+由于完整国防授权法案陷入僵局，部分议员正考虑推出缩减版法案，优先保障军人加薪及军事建设，但相关方案仍未取得共和党领袖支持。
+
+随着新一届国会明年1月展开工作，赫格塞斯将面对民主党针对战争决策、军事损失及财政开支的密集质询，而国防预算能否通过，以及两党如何处理伊朗战争，也将成为特朗普政府的重要政治考验。
+
+標籤：美国、政治
+
+
+---
 ### 塞尔维亚总统大选前瞻：选民要将权力都交给学生名单
 
 *2026-12-25 17:19｜古莉*
@@ -284,36 +334,6 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 
 ---
-### 俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆
-
-*2026-12-25 13:05｜更新：2026-12-25 13:06｜古莉*
-
-克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。
-
-发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
-
-这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
-
-俄罗斯当局宣布，克里米亚大桥公路交通已于周五恢复，此前因乌克兰的袭击，该桥自11月起一直处于封闭状态。克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，该桥多次遭乌克兰袭击。
-
-周五，俄罗斯副总理马拉特·胡斯努林在Telegram上表示：“今天上午，克里米亚大桥的公路交通已恢复”。
-
-据俄罗斯交通部的一份声明称，经安全检查后，轻型汽车、摩托车和客运小巴可通行该桥，但卡车、电动汽车和混合动力车被禁止通行。
-
-克里米亚大桥由总统弗拉基米尔·普京于2018年主持通车，自2022年俄罗斯发动军事进攻以来，该桥多次遭到乌克兰袭击，尤其是11月期间。
-
-11月的袭击导致该桥的公路交通中断——主跨坍塌入海——并严重扰乱了这座全长19公里的桥梁上的列车运行。
-
-上周，乌克兰再次袭击了这座大桥，导致列车运行受阻。
-
-乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
-
-標籤：乌克兰战争、俄罗斯、国际
-
-
----
 ### AI发展掀忧　英王耶诞谈话呼吁：勿让新科技掩盖人性
 
 *2026-12-25 16:02｜RFI - 法国国际广播电台*
@@ -414,6 +434,36 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 
 ---
+### 俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆
+
+*2026-12-25 13:05｜更新：2026-12-25 13:06｜古莉*
+
+克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。
+
+发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
+
+这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
+
+俄罗斯当局宣布，克里米亚大桥公路交通已于周五恢复，此前因乌克兰的袭击，该桥自11月起一直处于封闭状态。克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，该桥多次遭乌克兰袭击。
+
+周五，俄罗斯副总理马拉特·胡斯努林在Telegram上表示：“今天上午，克里米亚大桥的公路交通已恢复”。
+
+据俄罗斯交通部的一份声明称，经安全检查后，轻型汽车、摩托车和客运小巴可通行该桥，但卡车、电动汽车和混合动力车被禁止通行。
+
+克里米亚大桥由总统弗拉基米尔·普京于2018年主持通车，自2022年俄罗斯发动军事进攻以来，该桥多次遭到乌克兰袭击，尤其是11月期间。
+
+11月的袭击导致该桥的公路交通中断——主跨坍塌入海——并严重扰乱了这座全长19公里的桥梁上的列车运行。
+
+上周，乌克兰再次袭击了这座大桥，导致列车运行受阻。
+
+乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
+
+標籤：乌克兰战争、俄罗斯、国际
+
+
+---
 ### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
 
 *2026-12-25 12:03｜古莉*
@@ -468,7 +518,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 11:27 更改时间： 25/12/2026 - 13:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
 
 目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。 © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -614,7 +664,7 @@ Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine �
 
 发表时间： 25/12/2026 - 10:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ab9faee-0042-11f2-ae12-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26357329822226.jpg&q=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ab9faee-0042-11f2-ae12-dda51d11c6f2/w:1024/p:16x9/AP26357329822226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
 
 Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
 
@@ -636,7 +686,7 @@ Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (
 
 发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0577e850-0038-11f2-813f-c96e65c7c051/w:1024/p:16x9/AP26332173521427-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0577e850-0038-11f2-813f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26332173521427-1.jpg&q=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
 
 A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
 
@@ -670,7 +720,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 25/12/2026 - 08:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6ef581d6-0036-11f2-b1eb-c96e65c7c051/w:1024/p:16x9/25-12-%E4%B8%AD%E7%BE%8E%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%8D%8A%E5%B9%B4-%E4%B8%AD%E6%B8%AF%E5%90%8C%E6%97%B6%E5%8F%97%E6%83%A0-%E4%BD%86%E8%BF%A2%E5%B9%B6%E9%9D%9E%E6%9C%80%E7%BB%88%E5%8D%8F%E8%AE%AE-%E4%BA%A6%E6%9C%AA%E8%83%BD%E5%87%8F%E6%85%A2%E6%99%B6%E7%89%87%E6%88%98%E7%9A%84%E6%AD%A5%E4%BC%90-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ef581d6-0036-11f2-b1eb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F25-12-%25E4%25B8%25AD%25E7%25BE%258E%25E5%25BB%25B6%25E9%2595%25BF%25E8%25B4%25B8%25E6%2598%2593%25E4%25BC%2591%25E6%2588%2598%25E5%258D%258F%25E8%25AE%25AE%25E5%258D%258A%25E5%25B9%25B4-%25E4%25B8%25AD%25E6%25B8%25AF%25E5%2590%258C%25E6%2597%25B6%25E5%258F%2597%25E6%2583%25A0-%25E4%25BD%2586%25E8%25BF%25A2%25E5%25B9%25B6%25E9%259D%259E%25E6%259C%2580%25E7%25BB%2588%25E5%258D%258F%25E8%25AE%25AE-%25E4%25BA%25A6%25E6%259C%25AA%25E8%2583%25BD%25E5%2587%258F%25E6%2585%25A2%25E6%2599%25B6%25E7%2589%2587%25E6%2588%2598%25E7%259A%2584%25E6%25AD%25A5%25E4%25BC%2590-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
 
 中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。 © 麦燕庭提供
 
@@ -708,7 +758,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 19:01
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026 © Brian Snyder / Reuters
 
@@ -752,7 +802,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 16:03 更改时间： 24/12/2026 - 16:38
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57d27498-ff94-11f1-887f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26357596835947.jpg&q=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
 
 2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。 AP Photo/Majdi Mohammed - Majdi Mohammed
 
@@ -778,13 +828,13 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 *2026-12-24 16:14｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 17:14
 
 12月24号（周四）出版发行，标注日期为25，26号的法国晚报世界报的头版头条聚焦经济疲惫不堪的古巴，生活在美国军事干预的威胁之下。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3fc850-feb3-11f1-b3d6-93f4f5b28d02/w:1024/p:16x9/2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3fc850-feb3-11f1-b3d6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg&q=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
 
 2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。 REUTERS - Norlys Perez
 
@@ -815,42 +865,6 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 美国新国会也可能尝试立法，进一步规范特朗普执政期间暴露出的诸多利益冲突。作为时代变迁的标志，《华尔街日报》周三披露，由阿联酋总统本·扎耶德的兄弟领导的一个阿联酋基金，持有世界自由金融公司49%的股份，并将这些股份捐赠给了由一位前民主党参议员管理的美国慈善基金。这笔股份是在特朗普2025年1月重返总统宝座前夕，以5亿美元的价格购得的。
 
 標籤：古巴、美国、美洲、法国世界报
-
-
----
-### 中国考虑停止出口稀土—— 德国汽车业可能受影响
-
-*2026-12-24 18:25｜柏林特约记者 丹兰*
-
-据德国《焦点》周刊报道，美国试图限制中国获取高性能人工智能芯片。北京可能采取的反制措施，也可能波及德国汽车制造商。投资者已经开始在股市中感受到相关影响。
-
-发表时间： 24/12/2026 - 19:25
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9bf527e0-1204-11ea-80ac-005056a99247/w:1024/p:16x9/terres_rares_rfi_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
-
-存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
-
-据路透社周三援引两名知情人士的消息报道，在与美国的争端中，中国正在考虑大幅收紧稀土出口限制，甚至不排除实施出口禁令。
-
-北京方面还在研究，是否对含有中国稀土、但在海外制造的芯片生产设备也实施限制。目前尚不清楚中国是否会采取这些措施，以及哪些国家可能受到影响。
-
-引发中国考虑采取上述措施的原因，是美国国会于本周一通过的一项法案。该法案旨在禁止向中国企业出售性能特别强大的美国芯片。这类处理器被用于训练人工智能模型。此前，尽管美国已经实施出口管制，先进的英伟达芯片仍然流入中国，这也是推动新法案出台的原因之一。今后，美国企业将必须追踪芯片的最终流向。此外，美国还希望荷兰和日本进一步限制向中国出售芯片制造设备。
-
-美国总统唐纳德·特朗普周二尚未明确表示是否会签署这项法案。据路透社报道，特朗普周三上午在给《华尔街日报》的消息中警告称，可能爆发大规模贸易战。特朗普表示，美国应该只限制英伟达Blackwell这一代芯片以及未来的顶尖型号，而其他所有芯片仍应继续向中国出售。
-
-周二，英伟达股价在华尔街下跌了4.6%。同一天，评级机构标准普尔下调了该公司的信用评级。新的出口规定对英伟达造成的直接经济损失可能相对有限，因为此前的限制措施已经使该公司基本失去了中国数据中心市场。
-
-但荷兰芯片设备制造商ASML面临的情况则有所不同。ASML生产的设备能够将极其微小的电路图案印制到硅片上。据路透社分析，中国市场约占ASML营业收入的四分之一。美国新的出口规定甚至可能涉及已经售出设备的维护服务。如果ASML因此限制对华供货，公司将面临营业收入下降的风险。但另一方面，如果北京采取反制措施，限制稀土出口，ASML自身也可能缺少重要零部件。
-
-根据公司年度报告，自2024年以来，ASML一直在为中国可能限制磁体出口做准备。周二，ASML在阿姆斯特丹的股价下跌了3.2%。
-
-德国汽车制造商同样依赖中国稀土磁体。稀土是制造高性能永磁体的重要原材料，而这类磁体被广泛应用于许多电动汽车的驱动系统。
-
-2025年4月，中国对七种稀土实施出口许可制度。据国际能源署（IEA）称，当时一些汽车制造商不得不减少生产，甚至暂时停产。
-
-德国复兴信贷银行（KfW）对德国的进口数据进行了分析。结果显示：2026年1月至8月，德国从欧盟以外国家进口的稀土中，有97%直接来自中国。这意味着，如果中国进一步收紧稀土出口，德国工业，尤其是汽车制造业，也可能受到明显影响。
-
-標籤：德国、美国、稀土、汽车、中国
 
 
 ---
@@ -947,6 +961,42 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 目前流行的甲型H1N1病毒传播力很强，容易引发大规模流行。患者感染后，通常会出现高烧、全身酸痛、疲倦等症状，各个年龄层的人都容易感染。
 
 標籤：中国、台湾、波兰、网络袭击、太空开发、国际、要闻分析
+
+
+---
+### 中国考虑停止出口稀土—— 德国汽车业可能受影响
+
+*2026-12-24 18:25｜柏林特约记者 丹兰*
+
+据德国《焦点》周刊报道，美国试图限制中国获取高性能人工智能芯片。北京可能采取的反制措施，也可能波及德国汽车制造商。投资者已经开始在股市中感受到相关影响。
+
+发表时间： 24/12/2026 - 19:25
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9bf527e0-1204-11ea-80ac-005056a99247/w:1024/p:16x9/terres_rares_rfi_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
+
+存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
+
+据路透社周三援引两名知情人士的消息报道，在与美国的争端中，中国正在考虑大幅收紧稀土出口限制，甚至不排除实施出口禁令。
+
+北京方面还在研究，是否对含有中国稀土、但在海外制造的芯片生产设备也实施限制。目前尚不清楚中国是否会采取这些措施，以及哪些国家可能受到影响。
+
+引发中国考虑采取上述措施的原因，是美国国会于本周一通过的一项法案。该法案旨在禁止向中国企业出售性能特别强大的美国芯片。这类处理器被用于训练人工智能模型。此前，尽管美国已经实施出口管制，先进的英伟达芯片仍然流入中国，这也是推动新法案出台的原因之一。今后，美国企业将必须追踪芯片的最终流向。此外，美国还希望荷兰和日本进一步限制向中国出售芯片制造设备。
+
+美国总统唐纳德·特朗普周二尚未明确表示是否会签署这项法案。据路透社报道，特朗普周三上午在给《华尔街日报》的消息中警告称，可能爆发大规模贸易战。特朗普表示，美国应该只限制英伟达Blackwell这一代芯片以及未来的顶尖型号，而其他所有芯片仍应继续向中国出售。
+
+周二，英伟达股价在华尔街下跌了4.6%。同一天，评级机构标准普尔下调了该公司的信用评级。新的出口规定对英伟达造成的直接经济损失可能相对有限，因为此前的限制措施已经使该公司基本失去了中国数据中心市场。
+
+但荷兰芯片设备制造商ASML面临的情况则有所不同。ASML生产的设备能够将极其微小的电路图案印制到硅片上。据路透社分析，中国市场约占ASML营业收入的四分之一。美国新的出口规定甚至可能涉及已经售出设备的维护服务。如果ASML因此限制对华供货，公司将面临营业收入下降的风险。但另一方面，如果北京采取反制措施，限制稀土出口，ASML自身也可能缺少重要零部件。
+
+根据公司年度报告，自2024年以来，ASML一直在为中国可能限制磁体出口做准备。周二，ASML在阿姆斯特丹的股价下跌了3.2%。
+
+德国汽车制造商同样依赖中国稀土磁体。稀土是制造高性能永磁体的重要原材料，而这类磁体被广泛应用于许多电动汽车的驱动系统。
+
+2025年4月，中国对七种稀土实施出口许可制度。据国际能源署（IEA）称，当时一些汽车制造商不得不减少生产，甚至暂时停产。
+
+德国复兴信贷银行（KfW）对德国的进口数据进行了分析。结果显示：2026年1月至8月，德国从欧盟以外国家进口的稀土中，有97%直接来自中国。这意味着，如果中国进一步收紧稀土出口，德国工业，尤其是汽车制造业，也可能受到明显影响。
+
+標籤：德国、美国、稀土、汽车、中国
 
 
 ---
@@ -1099,42 +1149,6 @@ Des civils tirent à blanc lors d'une formation militaire de base dispensée par
 至于特朗普总统的政府，它则将古巴的现状归咎于古巴政府。
 
 標籤：古巴、美洲
-
-
----
-### 特朗普签农业法案让美乳酪外销 欧洲强烈不满
-
-*2026-12-24 21:05*
-
-美洲 – 一项旨在扶持美国农民的里程碑式新法案，却威胁到欧洲受保护的原产地名称，欧洲业内人士周四对此予以谴责。特朗普周三签署生效的新“农业法案”将在未来十年内提供约1.374万亿美元的联邦支出，从而为美国农民提供巨额补贴。
-
-发表时间： 24/12/2026 - 22:05
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5fe0d8-feb0-11f1-b416-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>Дональд Трамп пояснив, за уких умов США можуть атакувати Кубу</em></p>
-
-Дональд Трамп пояснив, за уких умов США можуть атакувати Кубу © Nathan Howard / Reuters
-
-该法案还包含一项条款，旨在推动美国政府消除与受保护地理标志相关的出口壁垒——涵盖食品和饮料。
-
-巴黎附近朗吉斯批发市场负责人斯特凡·拉亚尼（Stéphane Layani）周四表示：“美国生产商将能够以卡门贝尔奶酪、库洛米耶奶酪、芒斯特奶酪等名称出口产品，但同时，对于意大利来说，”他们也可以声称自己是帕玛森奶酪或意式培根”。
-
-“这显然对我们的农民来说是一个重大打击，”他在BFM商业电台表示，并将该法案描述为“对欧洲和法国风土的严重攻击”。
-
-尽管欧盟似乎不愿在此问题上屈服于华盛顿的要求，但全球其他市场仍将受到美国压力的影响。在一些国家，法国莫城布里奶酪可能会与美国布里奶酪一起出现在商店货架上。
-
-关于受保护原产地名称（PDO）认证的莫城布里奶酪，法国牛奶生产商联合会（FNPL，隶属于法国农民协会FNSEA的专业协会）主席约翰·巴尔贝（Yohann Barbe）告诉法新社：“目前，法国30%的莫城布里奶酪产量出口到美国。这是一个可能在一夜之间消失或被迫改变生产方向的PDO认证产品。”这位奶农担心来自美国的“不公平竞争”，因为美国“可以不遵守我们的标准进行仿制，从而在其他出口市场以更低的价格出售产品”。
-
-“如今，他们生产牛奶并不一定进行增值加工；他们将其加工成黄油和奶粉。因此，他们的目标仍然是生产奶酪，”约翰·巴尔贝解释道。
-
-巴尔贝先生尤其担心，投资美国的法国制造商可能会“直接在美国生产受保护原产地名称（PDO）奶酪，而无需任何实际规范，因为这项法律间接地包含了这种内容”，他呼吁法国农业部和欧盟委员会采取强有力的应对措施。
-
-这项美国法律列出了一系列受影响的术语，其中包括意大利的帕尔玛火腿（le prosciutto）和戈贡佐拉奶酪（ le gorgonzola ）；德国的黑森林火腿和慕尼黑啤酒节啤酒；以及荷兰的埃丹奶（l'edam）酪和高达奶酪（le gouda）。
-
-意大利农业部长弗朗切斯科·劳洛勃丽吉达（Francesco Lollobrigida）于11月初致信欧盟农业专员克里斯托夫·汉森（Christophe Hansen)，敦促他“采取具体措施，抵制将我们的地理标志（GI）转化为通用名称的企图”。
-
-他断言，这些企图将“严重损害我们的业务”。另一方面，美国乳制品出口商协会（USDEC）在12月初对该法案表示欢迎，并指出该法案“保护了美国生产商在出口市场使用‘帕玛森干酪’和‘菲达干酪’等常用食品名称的权利”。该协会表示，这项措施有助于“打击欧盟滥用地理标志来阻碍美国产品的行为”。
-
-標籤：欧洲、美洲
 
 
 ---
@@ -1410,6 +1424,42 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 特朗普签农业法案让美乳酪外销 欧洲强烈不满
+
+*2026-12-24 21:05*
+
+美洲 – 一项旨在扶持美国农民的里程碑式新法案，却威胁到欧洲受保护的原产地名称，欧洲业内人士周四对此予以谴责。特朗普周三签署生效的新“农业法案”将在未来十年内提供约1.374万亿美元的联邦支出，从而为美国农民提供巨额补贴。
+
+发表时间： 24/12/2026 - 22:05
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c5fe0d8-feb0-11f1-b416-dda51d11c6f2/w:1024/p:16x9/2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Дональд Трамп пояснив, за уких умов США можуть атакувати Кубу</em></p>
+
+Дональд Трамп пояснив, за уких умов США можуть атакувати Кубу © Nathan Howard / Reuters
+
+该法案还包含一项条款，旨在推动美国政府消除与受保护地理标志相关的出口壁垒——涵盖食品和饮料。
+
+巴黎附近朗吉斯批发市场负责人斯特凡·拉亚尼（Stéphane Layani）周四表示：“美国生产商将能够以卡门贝尔奶酪、库洛米耶奶酪、芒斯特奶酪等名称出口产品，但同时，对于意大利来说，”他们也可以声称自己是帕玛森奶酪或意式培根”。
+
+“这显然对我们的农民来说是一个重大打击，”他在BFM商业电台表示，并将该法案描述为“对欧洲和法国风土的严重攻击”。
+
+尽管欧盟似乎不愿在此问题上屈服于华盛顿的要求，但全球其他市场仍将受到美国压力的影响。在一些国家，法国莫城布里奶酪可能会与美国布里奶酪一起出现在商店货架上。
+
+关于受保护原产地名称（PDO）认证的莫城布里奶酪，法国牛奶生产商联合会（FNPL，隶属于法国农民协会FNSEA的专业协会）主席约翰·巴尔贝（Yohann Barbe）告诉法新社：“目前，法国30%的莫城布里奶酪产量出口到美国。这是一个可能在一夜之间消失或被迫改变生产方向的PDO认证产品。”这位奶农担心来自美国的“不公平竞争”，因为美国“可以不遵守我们的标准进行仿制，从而在其他出口市场以更低的价格出售产品”。
+
+“如今，他们生产牛奶并不一定进行增值加工；他们将其加工成黄油和奶粉。因此，他们的目标仍然是生产奶酪，”约翰·巴尔贝解释道。
+
+巴尔贝先生尤其担心，投资美国的法国制造商可能会“直接在美国生产受保护原产地名称（PDO）奶酪，而无需任何实际规范，因为这项法律间接地包含了这种内容”，他呼吁法国农业部和欧盟委员会采取强有力的应对措施。
+
+这项美国法律列出了一系列受影响的术语，其中包括意大利的帕尔玛火腿（le prosciutto）和戈贡佐拉奶酪（ le gorgonzola ）；德国的黑森林火腿和慕尼黑啤酒节啤酒；以及荷兰的埃丹奶（l'edam）酪和高达奶酪（le gouda）。
+
+意大利农业部长弗朗切斯科·劳洛勃丽吉达（Francesco Lollobrigida）于11月初致信欧盟农业专员克里斯托夫·汉森（Christophe Hansen)，敦促他“采取具体措施，抵制将我们的地理标志（GI）转化为通用名称的企图”。
+
+他断言，这些企图将“严重损害我们的业务”。另一方面，美国乳制品出口商协会（USDEC）在12月初对该法案表示欢迎，并指出该法案“保护了美国生产商在出口市场使用‘帕玛森干酪’和‘菲达干酪’等常用食品名称的权利”。该协会表示，这项措施有助于“打击欧盟滥用地理标志来阻碍美国产品的行为”。
+
+標籤：欧洲、美洲
+
+
+---
 ### 土自主研发的国产隐身战机“可汗”（Kaan）首飞成功
 
 *2026-12-24 21:02*
@@ -1504,7 +1554,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -1536,7 +1586,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:23 更改时间： 24/12/2026 - 15:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b21245e-ffa5-11f1-aaa9-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP23156128057444-1.jpg&q=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9b21245e-ffa5-11f1-aaa9-b345180e84f4/w:1024/p:16x9/AP23156128057444-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
 
 在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。 © AP - Mass Communication Specialist 1st Class Andre T. Richard
 
@@ -1574,7 +1624,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7abae8ce-ff93-11f1-b609-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg&q=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7abae8ce-ff93-11f1-b609-b345180e84f4/w:1024/p:16x9/2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
 
 乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。 © REUTERS - Alina Smutko摄影
 
@@ -1766,7 +1816,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 08:35 更改时间： 24/12/2026 - 08:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8b6b4e74-ff6c-11f1-8b64-c96e65c7c051/w:1024/p:16x9/24-12-%E7%A7%BB%E5%B1%85%E7%BE%8E%E5%9B%BD%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%9C%B0%E4%BA%A7%E5%95%86%E5%BC%A0%E6%AC%A3-%E5%B7%A6-%E8%A2%AB%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%91%8A%E8%B7%A8%E5%A2%83%E5%82%AC%E6%8A%A5%E7%A8%8E-%E5%85%B6%E5%A4%AB%E6%BD%98%E7%9F%B3%E5%B1%B9-%E5%8F%B3-%E4%B8%8D%E5%9C%A8%E5%90%8D%E5%8D%95%E4%B8%8A-%E5%AE%98%E5%AA%92%E6%8C%87%E5%BD%93%E5%B1%80%E5%BA%94%E5%B7%B2%E8%81%94%E7%BB%9C%E4%B8%8A%E4%BB%96-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>移居美国的中国地产商张欣(左)被中国公告跨境催报税，其夫潘石屹(右)不在名单上，官媒指当局应已联络上他。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8b6b4e74-ff6c-11f1-8b64-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F24-12-%25E7%25A7%25BB%25E5%25B1%2585%25E7%25BE%258E%25E5%259B%25BD%25E7%259A%2584%25E4%25B8%25AD%25E5%259B%25BD%25E5%259C%25B0%25E4%25BA%25A7%25E5%2595%2586%25E5%25BC%25A0%25E6%25AC%25A3-%25E5%25B7%25A6-%25E8%25A2%25AB%25E4%25B8%25AD%25E5%259B%25BD%25E5%2585%25AC%25E5%2591%258A%25E8%25B7%25A8%25E5%25A2%2583%25E5%2582%25AC%25E6%258A%25A5%25E7%25A8%258E-%25E5%2585%25B6%25E5%25A4%25AB%25E6%25BD%2598%25E7%259F%25B3%25E5%25B1%25B9-%25E5%258F%25B3-%25E4%25B8%258D%25E5%259C%25A8%25E5%2590%258D%25E5%258D%2595%25E4%25B8%258A-%25E5%25AE%2598%25E5%25AA%2592%25E6%258C%2587%25E5%25BD%2593%25E5%25B1%2580%25E5%25BA%2594%25E5%25B7%25B2%25E8%2581%2594%25E7%25BB%259C%25E4%25B8%258A%25E4%25BB%2596-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>移居美国的中国地产商张欣(左)被中国公告跨境催报税，其夫潘石屹(右)不在名单上，官媒指当局应已联络上他。</em></p>
 
 移居美国的中国地产商张欣(左)被中国公告跨境催报税，其夫潘石屹(右)不在名单上，官媒指当局应已联络上他。 © 麦燕庭提供
 
@@ -1802,7 +1852,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 23/12/2026 - 22:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dcdbccf2-fa62-11f1-b7a5-93f4f5b28d02/w:1024/p:16x9/AP26349733659015.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés du président chinois Xi Jinping et du président américain Donald Trump au G20, à Doral (Floride), le mardi 15 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdcdbccf2-fa62-11f1-b7a5-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26349733659015.jpg&q=75"></div><p align="center"><em>Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés du président chinois Xi Jinping et du président américain Donald Trump au G20, à Doral (Floride), le mardi 15 décembre 2026.</em></p>
 
 Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés du président chinois Xi Jinping et du président américain Donald Trump au G20, à Doral (Floride), le mardi 15 décembre 2026. © Oli Scarff / Pool AFP via AP
 
@@ -1828,13 +1878,13 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 *2026-12-23 16:53｜呢喃*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 23/12/2026 - 17:53
 
 本期的法国世界报有多篇和中国相关的报道。首先是香港民主派人士黎智英住院的消息。这名79岁的富商于2月因串谋勾结外国势力及刊印煽动性刊物两项罪名被判处20年监禁，目前被关押在一间既没有供暖设备、也没有空调的牢房当中。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平近照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>习近平近照。</em></p>
 
 习近平近照。 © 路透社照片
 
@@ -1908,7 +1958,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 美国影星兼导演克林特·伊斯特伍德周二在加州卡梅尔的自家牧场安然离世，享年96岁，死因为自然原因。其家庭经纪人苏西·阿龙斯发表声明：“我们怀着无比沉痛的心情宣布克林特·伊斯特伍德逝世”，并称他“在起伏的山丘与百年橡树、草莓树和松树间平静离去”，消息由《纽约时报》率先披露。法国各大日报随后迅速在头版或文化版重点报道了这一消息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5fe0d8-feb0-11f1-b416-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c5fe0d8-feb0-11f1-b416-dda51d11c6f2/w:1024/p:16x9/2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普</em></p>
 
 美国总统唐纳德·特朗普 © Nathan Howard / Reuters
 
@@ -2158,7 +2208,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -2242,7 +2292,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 *2026-12-21 21:00｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 21/12/2026 - 22:00
 
@@ -2342,7 +2392,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 21/12/2026 - 11:48
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>Президент Китаю Сі Цзіньпін. КНР, Шеньчжень, 17 листопада 2026.</em></p>
 
 2026年11月17日，中国国家主席习近平在广东省深圳市举行的亚太经合组织（APEC）领导人非正式会议期间 © Maxim Shemetov / Reuters
 
@@ -2476,7 +2526,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
 
 2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 
@@ -2528,7 +2578,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 23/12/2026 - 21:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FD74CQWLLKZHI7B5IWZMS7LXIKI.jpg&q=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2/w:1024/p:16x9/D74CQWLLKZHI7B5IWZMS7LXIKI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
 
 Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030 © LP/ Philippe Lavieille
 
@@ -3094,7 +3144,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -3118,7 +3168,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0bfc35d6-f3c8-11f1-9a89-39135063a4e7/w:1024/p:16x9/AFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0bfc35d6-f3c8-11f1-9a89-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg&q=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
 
 2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。 © Hans Lucas via AFP - ANTOINE JAUSSAUD
 
@@ -3144,7 +3194,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -3170,7 +3220,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:55
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db3ceb56-f55d-11f1-97a2-79671445f994/w:1024/p:16x9/AFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb3ceb56-f55d-11f1-97a2-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg&q=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
 
 周五（12月11日），法国总理勒科尔尼在议会发言。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -3196,7 +3246,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:09 更改时间： 11/12/2026 - 17:09
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a250feb2-f57c-11f1-8326-efe0e62d6892/w:1024/p:16x9/2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa250feb2-f57c-11f1-8326-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg&q=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
 
 2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS） via REUTERS - ADEK BERRY
 
@@ -3244,7 +3294,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 10/12/2026 - 22:53
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/19070ae0-f4e4-11f1-88fb-f7e012e49acf/w:1024/p:16x9/2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F19070ae0-f4e4-11f1-88fb-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3272,7 +3322,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3366,34 +3416,12 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社香港23日电） 前香港众志秘书长黄之锋、前主席林朗彦和成员周庭今天在法庭承认煽惑他人参加未经批准集结等罪，法官宣布12月2日判刑，各人还押监房看管。
 
 黄之锋、周庭和林朗彦遭控涉嫌于去年6月21日「反送中」运动期间鼓动支持者包围香港警察总部，分别被控煽惑他人明知而参与未经批准的集结、组织未经批准的集结及明知而参与未经批准的集结罪。案件今早在西九龙裁判法院再度审讯。
 
 综合法庭的消息，黄之锋在庭上承认前两项罪名，否认明知而参与未经批准集结罪，结果获控方撤诉；林朗彦和周庭承认所有控罪。
-
-
----
-### 磋商期限逼近 WTO努力催生渔业补贴禁令 – 法国国际广播电台 - RFI
-
-*2020-11-23 06:35｜RFI - 法国国际广播电台*
-
-发表时间： 23/11/2020 - 07:35
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1024/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>磋商期限逼近 WTO努力催生渔业补贴禁令</em></p>
-
-（法新社日内瓦22日电） 随着敲定协议的期限日渐接近，本身已问题丛生的世界贸易组织（WTO），现又得面临能否完成数十亿美元渔业补贴禁令的关键时刻。
-
-各方歧见仍在，特别是禁止渔业补贴会对开发中国家带来何种影响，成员国间仍意见不一；与此同时，过度捕捞仍继续危害着数以百万计人们赖以为生的海洋资源。
-
-相关协商2001年在杜哈（Doha）展开，联合国2015 提出永续发展目标（UN Sustainable Development Goals）后，增添协商须加紧脚步完成的必要。
-
-当时订出2020年底做为一个不具约束力的期限，要求根除渔业补贴以免助长非法、未报准和不受监督的捕捞，也盼能禁止恐助长滥捕量与能力的特定形式补贴，但允诺会对开发中和低开发国家提供特殊待遇。
-
-WTO成员国目前尚未能达成协议，随着期限逼近，谈判人员9月时已开始着手一份保密性的工作文件，但据知悉协商的消息人士透露，相关工作仍受新型冠状病毒疫情与部分国家所累而延宕，包括印度、斯里兰卡、印尼和纳米比亚等，使得禁止渔业补贴协议能否赶在期限前敲定，仍在未定之天。
-
-加拿大英属哥伦比亚大学（University of British Columbia）学者苏迈拉（Ussif Rashid Sumaila）在一份外交圈时常引用的研究中指出，2018年全球渔业补贴达到354亿美元，其中220亿用于扩充渔船船队规模。
-
-联合国农粮组织（FAO）表示，2017年有1/3的商业渔获量是透过竭泽而渔的等级取得。
-
-2018年的全球渔获量则来史上新高的9640万吨，较过去3年的平均增加5.4%，增加主要在渔获量最高7国的海洋渔获。中国、印尼，秘鲁、印度、俄罗斯、美国、越南这7国的海洋渔获已占将近全球渔获的一半。
