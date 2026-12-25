@@ -188,7 +188,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 吳德榮預估，依最新模式模擬顯示，週六（26日）台北上空的大氣、氣溫零度的高度降至1千公尺，意謂太平山、拉拉山及中部大山（合歡山、雪山…）降雪機率高，大屯、七星山頂雖也降至零度，但水氣已由濕轉乾，有霧淞、結霜發生的機率，飄雪則可遇不可求。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
 
 至於未來一週天氣走向，吳德榮則說明，下週一白天起至週二（29日）冷空氣減弱，氣溫回升，下週三（30日）水氣增多、有零星少量降雨的機率，下週四至週六（31至2日）另一波緩降型冷空氣逐漸南下，週六（2日）可降至大陸冷氣團或更強，模式調整中。
 
@@ -458,7 +458,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797996938.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
 
@@ -1350,7 +1350,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-22 17:31｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797929739.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797929739.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／桃園報導】 桃園市 兒童美術館 推出年度主題展「巴魯巴的謎題」，邀集11位國內外藝術家參與，以藝術觀念、幾何圖形、物件雕塑、錄像、大自然的聲響與故事為靈感，發想六道謎題展區，展期自23日起至2027年5月23日，邀請大小朋友入館參觀，透過觀察、體會的過程，創造屬於自己的「巴魯巴」作品。
 

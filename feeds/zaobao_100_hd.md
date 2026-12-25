@@ -412,21 +412,101 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
+### 丰田汽车11月全球销量下滑7% 中国市场锐减22%
+
+*2026-12-25 12:02｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3017ca16d824d6d4cb880097cec159c50a2cef4a6a84004214aaefd2405a3e8?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本车企丰田汽车公布的最新数据显示，丰田11月全球销量下滑7%，中国市场锐减22%。 （路透社）</em></p>
+
+日本车企丰田汽车公布的最新数据显示，丰田11月全球销量下滑7%，中国市场锐减22%。
+
+据日本共同社报道，丰田汽车星期四（12月24日）公布的数据显示，公司11月全球销量为83万2301辆，较上年同期下滑7.6%，连续五个月同比减少。
+
+在中东危机导致汽油价格飙升的背景下，燃油车在中国市场遭受冷遇，丰田持续陷入苦战。
+
+在全球销量中，海外销量减少7.1%至71万5596辆，连续10个月同比下滑。其中，在华销量大减22.%至12万零610辆。在美销量则由于销售店铺的营业天数减少而下降8.1%，为19万5508辆。
+
+日本国内销量减少10.4%至11万6705辆。小型SUV“RAIZE”部分改良带来的车型切换影响了销售。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f0431f35fa0f10fbc0c7e4639bf1933b7fe4528815967eff1e7746674504ca1?w=1200&ssl=1&quality=75"></div><p align="center"><em>日产汽车据报重启与本田合并谈判 周四一度涨近15％</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc584f9fafbf0ae956796059a2e73ed27b5ebfdd468be4db011879d98b71ecc1&q=75"></div><p align="center"><em>丰田回应向日产注资传闻 称目前未考虑任何资本联盟</em></p>
+
+丰田的全球产量为83万4313辆，同比增长1.5%，时隔四个月转增。海外产量为53万9555辆，减少4.3%，连续七个月下滑。在华产量减少27.4%至10万5853辆，在美产量减少1.3%至10万6545辆。
+
+日本国内产量为29万4758辆，增长14.2%。这主要得益于工厂开工天数增加，以及去年由于SUV“RAV4”车型切换压低了生产水平带来的基数效应。
+
+標籤：日本、汽车、丰田
+
+
+---
+### 石谋军跨省调任中共黑龙江省委副书记
+
+*2026-12-25 11:32｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e1af424f35320062eb3fd37e5808a82335d95c65da7cbd9f0cce27bd8e4c3c0?w=1200&ssl=1&quality=75"></div><p align="center"><em>原任中共甘肃省委副书记的石谋军，跨省调任黑龙江省委副书记、省政府党组书记，料将出任黑龙江省长。 （互联网）</em></p>
+
+中共甘肃省委副书记石谋军跨省调任黑龙江省委副书记、省政府党组书记，料将出任黑龙江省长。
+
+据《黑龙江日报》星期五（12月25日）报道，中共中央日前批准，石谋军任黑龙江省委委员、常委、副书记。黑龙江省委决定，石谋军任黑龙江省政府党组书记。
+
+公开资料显示，现年58岁的石谋军是苗族，湖南沅陵人，拥有农业推广硕士学位，1990年6月加入中共，1991年7月参加工作。
+
+石谋军早年长期在湖南任职，曾任常德市副市长、市委常委兼组织部部长，湖南省政府研究室主任、省政府副秘书长兼办公厅主任等职。
+
+石谋军2017年2月首次跨省任职，升任西藏自治区政府副主席，跻身副省部级，成为当时西藏自治区政府最年轻的副主席。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c4bf0481a77e334a71976bfc5488dce185872e337beb5a417e71b7d2ad12f93?w=1200&ssl=1&quality=75"></div><p align="center"><em>哈尔滨濒死病猪再引中国食安担忧 报道被删加剧信任危机</em></p>
+
+2020年7月，石谋军再度跨省调任甘肃省委常委、秘书长，成为当时甘肃省委最年轻的常委。他隔年7月出任甘肃省副省长，随后任常务副省长。
+
+石谋军2022年1月出任甘肃省委组织部部长，2023年12月升任甘肃省委副书记，直至此次履新黑龙江。
+
+標籤：黑龙江、中国、中国政治、中国政坛人事
+
+
+---
+### 向中企泄露OLED技术 LG显示三前员工二审刑期加重
+
+*2026-12-25 11:09｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+韩国显示器制造商LG Display三名前员工因向中国企业泄露OLED技术，二审刑期加重。
+
+综合韩联社和韩国每日经济新闻报道，韩国首尔高等法院星期四（12月24日）就LG Display前员工向中国企业泄露OLED面板量产技术案，作出二审判决。
+
+根据判决，尹姓主犯的刑期由一审的五年加重至八年，罚金由4000万元（韩元，下同，3万9000新元）增至7亿元。同案的韩姓、朴姓嫌犯处罚也有所加重。
+
+韩姓嫌犯一审被判处两年有期徒刑、罚款1000万元，如今刑期增至五年、罚金提高至5亿元。朴姓嫌犯一审被判处一年有期徒刑，缓刑两年，现今刑期增至两年、罚款1亿元。
+
+法院指出，三名被告向韩国最大竞争对手中国泄露核心技术，实质上属于间谍行为。企业机密外泄造成的损失可能殃及国家经济根基，若从轻处罚，此类犯罪恐将屡禁不止。
+
+上述三人均为LG Display的前职员，其中两人分别于1996年和2000年加入LG Display，后于2021年离职并在中国企业就职。他们在2020年10月用手机拍摄LG Display广州工厂设计图纸等关键技术相关资料，并提供给相关中国企业。
+
+据报道，涉案信息包括如何降低不良率、生产成本计算方法等，但未说明涉案中国企业的名称。
+
+標籤：中韩关系、LG
+
+
+---
 ### 北京在台以东海域执法演练 台湾吁船舶勿遵从管制指令
 
 *2026-12-25 11:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国大陆在台湾以东海域展开专项执法行动和救援演练后，台湾交通部航港局星期四（12月24日）呼吁在台湾周边海域航行的船舶不要遵从大陆发布的海上交通管制指令。 （路透社）</em></p>
 
-中国大陆在台湾以东海域展开专项执法行动和救援演练后，台湾交通部航港局星期四（12月24日）指责北京借演练扩大管辖权，并呼吁在台湾周边海域航行的船舶不要遵从大陆发布的海上交通管制指令。
+中国大陆在台湾以东海域展开专项执法行动和救援演练后，台湾交通部航港局指责北京借演练扩大管辖权，并呼吁在台湾周边海域航行的船舶不要遵从大陆发布的海上交通管制指令。
 
 据央视新闻报道，中国大陆交通运输部星期三（12月23日）启动第二次台湾岛以东海域海上交通专项执法，并开展海上人命安全救助演练，旨在检验海上应急救援能力，“履行我国海上行政执法管辖权”，保障船舶航行安全
 
 报道称，此次行动也是针对日本和菲律宾单方面宣布启动台湾岛以东海域划界谈判、“严重侵犯中国领土主权和海洋权益采取的必要行动”。
 
-据路透社报道，台湾交通部航港局说，根据《联合国海洋法公约》，北京无权对台湾周边海域实施“任何形式的管制或管辖”。
+台湾交通部航港局星期四（12月24日）发布新闻稿说，根据《联合国海洋法公约》，北京无权对台湾周边海域实施“任何形式的管制或管辖”，“请周边海域船舶无须理会中国海上交通管制要求，亦不必做任何回应”。
 
 航港局也指责北京以救援演练为掩护，行“假执法、真扩权、真骚扰”之实，并提醒船舶若遇到干扰，应联系台湾海巡署或海岸电台。
+
+近年来，北京加大对台军事施压，引发台北谴责，也加深西方国家对台海爆发冲突的担忧。七国集团（G7）外长上月发表联合声明说，北京在台湾以东海域的行动日益强势，威胁区域稳定与航行自由。
 
 標籤：两岸关系、台海局势
 
@@ -550,9 +630,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 香港网络星期一（12月21日）流传黎智英因急性肝衰竭被送往玛丽医院抢救的消息。消息传出后，大批媒体聚集在玛丽医院等候。医院急诊室外停放着香港惩教署的囚车及数辆警车，还有搭载警方机动部队人员的“战术巴士”。部分警员佩戴防弹头盔及身穿防弹衣，也有便衣探员查验记者证件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41ce9d9c70c5c5e8c5aefeca6808dfef035be4a11c1160718555476e04f8b97b&q=75"></div><p align="center"><em>英美促港府让黎智英保外就医 学者：可能性低</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41ce9d9c70c5c5e8c5aefeca6808dfef035be4a11c1160718555476e04f8b97b?w=1200&ssl=1&quality=75"></div><p align="center"><em>英美促港府让黎智英保外就医 学者：可能性低</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7&q=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
 
 港府发言人星期二（22日）回应媒体询问时说，凡涉及个别在囚人士隐私的信息，惩教署“均依法保障，不予透露”。美英政府和多个海外组织随后呼吁港府释放黎智英，或准许他保外就医或人道假释。
 
@@ -620,99 +700,23 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
-### 香港金管局要求银行假期加强值守 防范网络风险
+### 东京23区拟放宽大学扩招限制
 
-*2026-12-25 08:35｜联合早报*
+*2026-12-25 11:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8da23e353c7be562127ca1d746d79ef3b0668819eaa8b4cf13ead0f005fb38?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港金融管理局要求银行在假期提高警觉，确保资讯科技、安全运营和客户服务等部门有足够人手值守。图为一名工作人员走过香港金融管理局门口。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/913014280b502d5fb75a88865daeb0a7a65b405e65c45c3c2cc7b7950b167c00?w=1200&ssl=1&quality=75"></div>
 
-香港券商接连出现未经授权的交易、虚拟资产交易商也遭遇网络攻击后，香港金融管理局要求银行在假期提高警觉，确保资讯科技、安全运营和客户服务等部门有足够人手值守。
+日本拟将大学扩招例外范围延伸至半导体等成长产业，并探讨延长限招制度五年。图为12月21日，东京村田制作所办公室内展示的骑行机器人。 （路透社档案照片）
 
-据彭博社报道，金管局在致银行的信函中说，高级管理层有责任做好准备，应对各种可能导致业务中断的情况，包括银行直接遭到网络攻击，以及第三方发生网络安全事件，使银行面临资料外泄或供应链攻击的风险。
+东京23区大学扩招限制将于2028年3月底到期，日本拟将扩招例外范围从人工智能（AI）等信息类理工科延伸至半导体等成长产业，同时重点探讨将限招制度延长五年。
 
-金管局警告，诈骗分子可能利用从网络安全事件中取得的客户资料，在假期行骗，并呼吁银行加强监测可疑交易，以应对客户面临的更高风险。
+共同社引述多名相关人士报道，日本政府将在专家会议汇总报告后，细化允许扩招的院系与条件。该限制源于2018年通过的《地区大学振兴法》及政令，旨在遏制单极集中。信息类理工科自2024年度起已获准在特定条件下扩招。
 
-金管局也要求银行确保人工智能系统随时可执行应急预案和业务连续性计划，并由高级管理层及时监督。
+这项调整体现了区域均衡与产业急需之间的拉锯。日本将AI、半导体、航空航天等17个领域列为增长支柱，拟以定向扩招缓解人才缺口。
 
-今年底接连发生的网络安全事件已扰乱亚太地区一些银行的运作，并导致客户资料外泄；区内多地政府和监管机构正加紧应对。
+官方数据显示，截至2024年5月，全国大学和短期大学学生总数约271万人，近两成（约51万人）在东京23区。全国知事会等地方担忧青年外流，或表反对，东京都则要求废除限制。
 
-香港金管局星期四（12月24日）发表声明说，“网络安全一直是监管重点”；自6月以来，金管局已发布逾15份通函、警示和威胁情报通报，并正推进更多措施应对网络风险。
-
-標籤：香港、网络攻击、银行、财经看点
-
-
----
-### 中国海警强调仙宾礁常态化巡查 凸显在争议海域存在
-
-*2026-12-25 07:42｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a7ba8ff94e1a7e12cc6d38416f93f39afb825bd017cb09ba48e5a112b102fdd?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰在南中国海仙宾礁附近海域开展执法巡查，执法人员乘小艇前往走访停泊在当地的渔船。 （新华社视频截图）</em></p>
-
-中国海警强调在中菲存在争议、具有重要战略意义的南中国海仙宾礁附近开展常态化执法巡查，凸显北京致力于巩固在这一海域的存在。
-
-中国海警星期三（12月23日）在微信公众号转载新华社发布的一段视频，显示海警执法人员走访停泊在南沙群岛仙宾礁（菲律宾称埃斯科达礁）附近的渔船。视频未注明拍摄日期。
-
-据新华社报道，记者近日跟随在仁爱礁（菲律宾称阿云津礁）、仙宾礁海域开展常态化执法巡查的中国海警永暑舰，随执法人员乘小艇走访渔船，了解渔民的海上作业情况和需求，并开展普法宣传。
-
-新华社星期二也刊登多张仙宾礁的航拍及水下照片，称仙宾礁是中国的传统渔场，中国海警在当地海域开展常态化执法巡查，“持续维护珊瑚礁生态系统的多样性、稳定性和持续性”。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b0db7efc7a105b319ad3044dc249d5219b77cd5e8043b5a40eb5f58efc6013d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警近期强调在中菲存在争议的南中国海仙宾礁附近开展常态化执法巡查。图为11月27日无人机拍摄的仙宾礁及周边海域。（新华社）</em></p>
-
-香港《南华早报》分析，中国海警突出在仙宾礁附近开展常态化巡查，是北京致力于在这一争议海域维持常态化存在的一环。仙宾礁是菲律宾向驻守仁爱礁的军人运送补给的重要中转站，对马尼拉具有战略意义。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6fd6af2fe4b3a57b0a3c3fb9e93180d9d7d433851155027e3d1ead07902926e?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警编队在黄岩岛海域公祭南京大屠杀死难者</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173?w=1200&ssl=1&quality=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
-
-中国海警星期四（12月24日）还通报，在南中国海另一处中菲争议岛礁黄岩岛（菲律宾称斯卡伯勒浅滩）附近海域，救援四名马来西亚籍船员。
-
-据通报，中国海警局当天上午接获马来西亚海事执法局通报，一艘载有四名马来西亚籍船员的马国游艇在黄岩岛西北约110海里处发生电力故障，马国请求中国海警协助搜救。
-
-正在黄岩岛附近海域执法巡查的中国海警万山舰随后赶赴现场，为遇险船员提供饮食和医疗检查，并协助维修游艇。四名船员已转移至万山舰，身体状况良好。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41afcea93cd35ef29e29c2ab41a031c3a217462805a01d4e6139fd2f86e5c945?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警执法人员星期四（12月24日）在黄岩岛西北约110海里处，救援一艘发生电力故障的马来西亚籍游艇。（中国海警微博）</em></p>
-
-菲律宾GMA新闻网本月16日引述菲武装部队的消息报道，菲军方在12月8日至14日期间，在西菲律宾海多个岛礁附近监测到26艘中国军舰和海警船，其中四艘海警船在仙宾礁附近活动，另有一艘军舰和六艘海警船在仁爱礁附近活动。
-
-仙宾礁位于仁爱礁以东约65公里，是菲律宾向驻守仁爱礁的军人运送补给的重要中转站。
-
-菲律宾海岸警卫队旗舰“特雷莎·马格巴努阿”号2024年4月起在仙宾礁潟湖内停泊近五个月，期间中菲船只多次发生碰撞。这艘海警船最终因补给受阻、船体受损，以及食品和饮用水短缺等原因，于同年9月撤离。
-
-標籤：中国、菲律宾、南中国海、中菲关系、南中国海主权争端
-
-
----
-### 潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用
-
-*2026-12-25 07:04｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b1422b8593e8c75dd28ffdcb13a0ed5cbff30bc70b8039c9dcf4edf335c78cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官方提出加大力度发挥“国家队”稳市作用后，中国人民银行行长潘功胜与中国证监会主席吴清罕见举行会谈，讨论进一步优化中央汇金公司的类“平准基金”功能。图为中国央行大楼。 （中新社）</em></p>
-
-中国官方提出加大力度发挥“国家队”稳市作用后，中国人民银行行长潘功胜与中国证监会主席吴清罕见举行会谈，讨论进一步优化中央汇金公司的类“平准基金”功能，完善资本市场稳市机制。
-
-据中国央行和证监会官网消息，潘功胜和吴清星期四（12月24日）举行会谈。双方就如何用好支持资本市场的两项工具、进一步优化中央汇金公司的类“平准基金”功能、提供充足流动性保障、完善资本市场稳市机制等议题展开深入讨论。
-
-双方也讨论了深化资本市场改革、推动债券市场互联互通和协同监管等议题。中国央行副行长邹澜、证监会副主席陈华平等参加会谈。
-
-中国本月召开的中央经济工作会议提出，完善资本市场稳市机制，促进资本市场平稳健康发展。
-
-据《证券时报》报道，中共中央财经委员会办公室有关负责人近日在解读中央经济工作会议精神时强调，要加力发挥“国家队”稳市作用，用好用足两项结构性货币政策工具，充分发挥中央汇金公司类“平准基金”功能，“关键时刻该出手时就出手”，及时阻断外部市场风险冲击。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66a47e2ea12bc63bf0bb942657133c1f2ca8e5f7203e32c57caf56fedffc9895?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：国家队资金失灵？</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
-
-中国南开大学金融学教授田利辉接受《北京日报》访问时分析，两大监管部门在年末举行高层会谈，标志着中国资本市场稳市机制正从“应急托底”全面迈向“制度化、常态化”的新阶段。
-
-中国央行2024年9月宣布创设两项支持资本市场的货币政策工具，分别是证券、基金、保险公司互换便利，以及股票回购增持再贷款，旨在增强金融机构获取资金的能力，并为上市公司回购股票及主要股东增持股票提供融资支持。两项工具的额度去年5月合并为8000亿元人民币（约1549亿新元）。
-
-中国央行今年11月进一步推动股票回购增持再贷款政策由阶段性安排转为长期制度性安排，并将再贷款利率从1.25%下调至1%。
-
-去年4月，美国宣布征收对等关税引发全球股市动荡。被视为中国股市“国家队”主力的中央汇金随后宣布增持交易所挂牌基金（ETF），并首次公开明确自身类“平准基金”的定位。
-
-中国央行当时也表态，坚定支持中央汇金加大力度增持股票市场指数基金，并将在必要时向中央汇金提供充足的再贷款支持。
-
-標籤：中国经济、中国央行、中国证监会、中国股市、财经看点
+標籤：东京、大学
 
 
 ---
@@ -930,42 +934,6 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
-### 指威胁隐私 荷兰法院叫停Meta智能眼镜销售
-
-*2026-12-24 23:19｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2?w=1200&ssl=1&quality=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
-
-荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。
-
-路透社报道，荷兰阿姆斯特丹地方法院星期四（12月24日）作出这项临时裁决。Meta随后表示会提出上诉。
-
-法院在裁决摘要中指出，由于Meta智能眼镜设计隐蔽，且录制指示灯未能发挥应有作用，人们更容易在不知情的情况下被拍摄。
-
-法院还驳回Meta提出的“应由用户自行承担滥用责任”主张。
-
-Meta在一份声明中说，坚决不同意荷兰法院的这项决定，并称这是对Meta产品运作方式和隐私保护机制的错误评估。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422?w=1200&ssl=1&quality=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7?w=1200&ssl=1&quality=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
-
-智能眼镜正在全球范围面临抵制。法国已就针对女性的隐蔽拍摄行为展开调查；美国得克萨斯州和加利福尼亚州也对智能眼镜进行审查；巴基斯坦旁遮普省则实施临时禁令。
-
-韩国已出台新的隐私准则，挪威也提出在公共场所实施限制的建议。
-
-Meta智能眼镜在荷兰受到的民事诉讼，由荷兰消费者协会（Consumentenbond）以及“越线”（Offlimits）和“防火墙”（The Firewall）等维权组织共同提起。原告方认为，法院的临时裁决树立了一个重要的先例。
-
-“防火墙”组织主席斯密特（Eric Smit）说：“不能允许像Meta这样的私营企业，通过隐蔽手段带来一个‘监控国家’。”
-
-阿姆斯特丹地方法院还禁止Meta处理居住在荷兰人员的录音或录像资料，并禁止将之用于训练人工智能（AI）模型。
-
-若Meta未能遵守裁决，将面临每天10万欧元（约14万新元）的罚款，罚款总额上限为1000万欧元。规定自2026年1月18日起生效。
-
-標籤：荷兰、Meta、科技、隐私
-
-
----
 ### 美股2026年震荡收官 2027年AI盈利能否接棒？
 
 *2026-12-25 09:00｜李可爱*
@@ -1110,7 +1078,7 @@ GIFT City的发展，并不一定意味着印度企业会放弃新加坡等成�
 
 *2026-12-25 05:00｜罗美琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>在新加坡交易所挂牌的交易所挂牌基金（ETF）数量在12月达67只。今年前11个月的交易额达111亿5000万元，已经超过2025年73亿元交易额53％。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在新加坡交易所挂牌的交易所挂牌基金（ETF）数量在12月达67只。今年前11个月的交易额达111亿5000万元，已经超过2025年73亿元交易额53％。 （档案照片）</em></p>
 
 在 新加坡交易所 挂牌的交易所 挂牌基金 （ETF）的数量12月达67只，今年前11个月的交易额达111亿5000万元，已远超过2025年73亿元交易额。
 
@@ -1336,11 +1304,43 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 
 ---
+### 菲律宾再声索沙巴 马外交部斥毫无根据
+
+*2026-12-25 11:53｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9842a175e123b0203057c30ac84e1821e3d31aa42e50f17d7c4a08eaec495e5b?w=1200&ssl=1&quality=75"></div>
+
+马国外交部12月25日发文告，驳斥菲律宾重申沙巴主权声索及拟援助涉事公民的声明。 （《星报》档案照片）
+
+马来西亚外交部坚决驳斥菲律宾再度提出沙巴主权声索，指有关主张毫无根据。
+
+马国外交部星期五（12月25日）发文告指出，菲外交部23日声明重申立场，除提供领事、法律及人道援助外，还以苏禄苏丹国继承者自居，称对沙巴部分地区具历史与法律权利且从未放弃声索。
+
+马方强调：“沙巴的地位早有定论，它是马国不可分割的一部分。”
+
+事件源于本月8日，马国安全部队在沙巴拿笃海域逮捕七名菲籍男子，包括两名菲律宾警察，并查获枪械弹药。七人17日认罪，各判监禁15年，五人另判鞭笞24下，两人因年龄免鞭。
+
+菲律宾塔威塔威省省长萨利随后致函沙巴首长哈芝芝，称船只因引擎故障漂流闯入，盼人道遣返。马方重申：“在沙巴执行马国法律，纯属马国的主权事务。”
+
+在沙巴垂钓误闯菲水域 15名中国与马国游客被捕
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/812f9f072d435921b17b8296db969cc10f73e970dbd4228b85d0e9a68067138f?w=1200&ssl=1&quality=75"></div>
+
+菲省长促沙巴协助释放七名涉闯马国海域公民
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/776efab5269198c4d53e4872d862ddef5f6953ea142a4d2b90d8561acd50ccf8?w=1200&ssl=1&quality=75"></div>
+
+菲方的主张源于1878年苏禄苏丹与英商的协议，菲方认定是租赁，马方则认为是永久割让。自1963年沙巴加入马来西亚后，马方始终不予承认。
+
+標籤：菲律宾、沙巴、马来西亚
+
+
+---
 ### 马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府
 
 *2026-12-24 19:12｜萧郡瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa33f1a7e1789e4950c973fa2bf9d5d47af248e01a7f33fa4442f50bc2623f9e1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>国阵及巫统主席阿末扎希（前排左四）星期一（12月21日）晚在总部召开紧急会议后宣布，巫统最高理事会一致议决，拒绝任何内阁职位的献议，并重申不再与首相安华领导的希望联盟合作。前排左一是安华计划委任为副首相的防长莫哈末卡立。国家元首苏丹依布拉欣星期四（24日）谕令国阵正副部长继续留任，但巫统重申已退出政府。 （星洲日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a33f1a7e1789e4950c973fa2bf9d5d47af248e01a7f33fa4442f50bc2623f9e1?w=1200&ssl=1&quality=75"></div><p align="center"><em>国阵及巫统主席阿末扎希（前排左四）星期一（12月21日）晚在总部召开紧急会议后宣布，巫统最高理事会一致议决，拒绝任何内阁职位的献议，并重申不再与首相安华领导的希望联盟合作。前排左一是安华计划委任为副首相的防长莫哈末卡立。国家元首苏丹依布拉欣星期四（24日）谕令国阵正副部长继续留任，但巫统重申已退出政府。 （星洲日报）</em></p>
 
 马来西亚政局持续动荡 。为确保行政运作不受影响，国家元首苏丹依布拉欣星期四谕令国阵所有正副部长留任联邦内阁。巫统副主席佐哈里随即宣布留任至任期结束，但巫统官方重申已退出团结政府并 对首相安华失去信心 ，无法继续留任，显示党内领导层对于如何应对元首的介入已然分裂。
 
@@ -1352,9 +1352,9 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 巫统总秘书阿斯拉夫随后发文告，向元首御词致以崇高敬意，但强调巫统七名部长和五名副部长并非仅表达辞职意愿，而是已援引《联邦宪法》第43（5）及43A（3）条文，正式向首相提呈辞职信，因此已不在内阁，无法继续留任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d&q=75"></div><p align="center"><em>巫统明年1月9日召开特大 商讨正副部长留任</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bf1f0646a88a734355027e23f1be50671fddd0e834a69aebf9bfa84ca5b78c5d?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统明年1月9日召开特大 商讨正副部长留任</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F72d2b06c73d6be059ccf2ac59ea041c4fbe330ddd4d03368d990e7c0a992bc0b&q=75"></div><p align="center"><em>巫统总秘公开12名正副部长辞职信 称安华分化巫统失败</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/72d2b06c73d6be059ccf2ac59ea041c4fbe330ddd4d03368d990e7c0a992bc0b?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统总秘公开12名正副部长辞职信 称安华分化巫统失败</em></p>
 
 他在文告中说：“这也符合巫统最高理事会此前作出的决定，即退出团结政府并对首相失去信任。”
 
@@ -1392,7 +1392,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 *2026-12-24 19:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd23bbce583e204678a3333b7939ba18bcff83d40d454adabf4b244ebdd2be932%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国外长西哈萨（面向镜头者左一）星期三（12月23日）在曼谷外交部会见受招募加入俄军参战的泰国公民的家属。坐在他身旁的是泰国非营利组织“巴薇娜儿童和妇女基金会”主席巴薇娜（左二），该基金会正与政府多个部门合作，为这些家属提供援助。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d23bbce583e204678a3333b7939ba18bcff83d40d454adabf4b244ebdd2be932?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国外长西哈萨（面向镜头者左一）星期三（12月23日）在曼谷外交部会见受招募加入俄军参战的泰国公民的家属。坐在他身旁的是泰国非营利组织“巴薇娜儿童和妇女基金会”主席巴薇娜（左二），该基金会正与政府多个部门合作，为这些家属提供援助。 （法新社）</em></p>
 
 （曼谷综合电）一名在俄乌战争中为俄罗斯作战而阵亡的泰国男子的儿子相信，父亲身在异国，为了生存“可能别无选择”，只能被迫参战。泰国政府最新数据显示，已有至少43名泰国公民加入俄军。
 
@@ -1406,7 +1406,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2&q=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
 
 这名儿子说：“他可能别无选择。他已经身在别人的国家，为了生存，可能觉得自己不得不这么做。”
 
@@ -1440,7 +1440,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 *2026-12-24 17:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6045ab08d2c7b41b259b31dc87945a74b2e57e234f0c4a4fb7f4b6239461698d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚国家银行此前解释，金融机构正采取额外预防措施，加强网络安全防护，以保障客户资金与资料安全，因此部分数码及支付服务可能暂时中断，但这不代表存款安全受到威胁。 （彭博社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6045ab08d2c7b41b259b31dc87945a74b2e57e234f0c4a4fb7f4b6239461698d?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚国家银行此前解释，金融机构正采取额外预防措施，加强网络安全防护，以保障客户资金与资料安全，因此部分数码及支付服务可能暂时中断，但这不代表存款安全受到威胁。 （彭博社档案照片）</em></p>
 
 （布城综合讯）马来西亚正式将国家网络安全威胁级别从中等上调至警戒，多家银行已采取行动限制用户从海外登入或使用银行服务，部分银行及砂拉越政府网站也进行系统升级，以加强网络安全防护。
 
@@ -1452,9 +1452,9 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 马国多家银行过去几天已陆续加强网络安全防御，导致部分银行的服务至今未恢复正常。其中，安联银行（Alliance Bank）服务受阻近一周，个人及企业网上银行服务目前仅在指定时段开放。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ae67e314a0d2cd75625e7f96dd04189f4e33331562180f7cc764ad6ae5a8c06&q=75"></div><p align="center"><em>马国今年逾6300起网络攻击 武装部队维持最高戒备</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ae67e314a0d2cd75625e7f96dd04189f4e33331562180f7cc764ad6ae5a8c06?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国今年逾6300起网络攻击 武装部队维持最高戒备</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0c3b079dc7aee4fc4d50a01b68d09b7aee81b1eb552bbb7746ce1e81778e060&q=75"></div><p align="center"><em>【早知】本地网袭频发是AI惹祸？网络威胁警戒提高公众该如何应对？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0c3b079dc7aee4fc4d50a01b68d09b7aee81b1eb552bbb7746ce1e81778e060?w=1200&ssl=1&quality=75"></div><p align="center"><em>【早知】本地网袭频发是AI惹祸？网络威胁警戒提高公众该如何应对？</em></p>
 
 马来亚银行（Maybank）的官网暂时无法使用，直到星期六（26日）早上8时。
 
@@ -1472,7 +1472,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 *2026-12-24 17:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42ec135fcc2e7b0270639470539315ae32abd235001e7ec4dd05a55df3afc1b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>郭河（Kok River）流经泰国北部与缅甸东北部边境地区，泰国专家发现河流发生砷污染，河水中的砷含量达泰国安全标准的30倍，威胁下游水源、农田和社区。 （美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42ec135fcc2e7b0270639470539315ae32abd235001e7ec4dd05a55df3afc1b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>郭河（Kok River）流经泰国北部与缅甸东北部边境地区，泰国专家发现河流发生砷污染，河水中的砷含量达泰国安全标准的30倍，威胁下游水源、农田和社区。 （美联社）</em></p>
 
 （曼谷美联电）缅甸和老挝的边境矿场排出的毒水多年来持续污染泰北河流，近年人工智能与先进科技热潮推高稀土需求，更进一步加剧这一问题。泰国政府已向缅甸当局和缅甸稀土材料的主要进口国中国寻求协助，但由于缅甸长期受民族冲突和内战困扰，采矿活动几乎不受任何政府有效管控，要彻底终结跨境污染，前景充满不确定性。
 
@@ -1484,9 +1484,9 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 泰国政府已禁止向缅甸出口用于采矿的化学品，锁定至少50座造成毒水污染的矿场，并要求缅甸当局展开调查，考虑下令暂停开采至少半年。然而，缅甸境内许多矿场实际上由反军方武装组织控制，令区域协作治理难上加难。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F523550101e78086fd57d1d69ec01021926f37f5dd95d6eb0085efe50cd2d4797&q=75"></div><p align="center"><em>缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/523550101e78086fd57d1d69ec01021926f37f5dd95d6eb0085efe50cd2d4797?w=1200&ssl=1&quality=75"></div><p align="center"><em>缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc954f43d7db43a5a4c5b9227228e268e852e1d59121497b2b430703010a6bdc3&q=75"></div><p align="center"><em>美国智库：东南亚采矿活动或排放有毒物质污染河流</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c954f43d7db43a5a4c5b9227228e268e852e1d59121497b2b430703010a6bdc3?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国智库：东南亚采矿活动或排放有毒物质污染河流</em></p>
 
 美国智库史汀生中心指出，缅甸境内的持续冲突使各方无法跨越国界及不同河流系统，对这一问题形成统一的应对措施。
 
@@ -1506,7 +1506,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 *2026-12-24 17:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe14706163aed00d0be12ce05daad9f51ed648532be14f7610c7118b6819169e6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>涉嫌收受两家公司的贿赂，一名马来西亚驻尼泊尔外交官已遭扣留。 （星洲日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e14706163aed00d0be12ce05daad9f51ed648532be14f7610c7118b6819169e6?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉嫌收受两家公司的贿赂，一名马来西亚驻尼泊尔外交官已遭扣留。 （星洲日报）</em></p>
 
 一名马来西亚驻尼泊尔外交官涉嫌收受两家公司的贿赂，允许有关公司向有意赴马工作的尼泊尔劳工收费，涉案金额高达约4600万令吉（约1432万新元）。他已遭马国反贪污委员会扣留，并延扣三天助查。
 
@@ -1518,9 +1518,9 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 文告指出，这名40多岁的男子星期三（23日）下午约4时前往布城反贪会总部录供时被捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05e5835bad03ba08fc122ed5993a244efef0d3435484d84a8ef846131124b969&q=75"></div><p align="center"><em>查“企业黑手党”案 马国内阁审特委会职权</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05e5835bad03ba08fc122ed5993a244efef0d3435484d84a8ef846131124b969?w=1200&ssl=1&quality=75"></div><p align="center"><em>查“企业黑手党”案 马国内阁审特委会职权</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff84e935a75779f24d820852e9c8425bb845de19cee21f8c96fa62e9f4e7d0b41&q=75"></div><p align="center"><em>马国反贪会调查导航应用“TuJu”开发案</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f84e935a75779f24d820852e9c8425bb845de19cee21f8c96fa62e9f4e7d0b41?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国反贪会调查导航应用“TuJu”开发案</em></p>
 
 根据早前报道，尼泊尔中央调查局发现，涉事方从75万零988名尼泊尔劳工身上非法收取相关款项，而这17笔款项在2020年2月至2024年5月期间，从Macrotech私人有限公司的银行户头，汇入大马Bestinet私人有限公司户头。
 
@@ -1534,7 +1534,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 *2026-12-24 16:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fafe823a78d6d204e756058307f52656f5186007f48d322bdae6bf197f593f6e2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>自明年1月起，未满16岁的儿童不得在YouTube、脸书、Instagram及TikTok开设账号。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/afe823a78d6d204e756058307f52656f5186007f48d322bdae6bf197f593f6e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>自明年1月起，未满16岁的儿童不得在YouTube、脸书、Instagram及TikTok开设账号。 （路透社档案照片）</em></p>
 
 （布城综合讯）马国政府与三大社交媒体巨头联合宣布，2027年1月1日起分阶段强制落实多层次年龄验证机制，以禁止16岁以下儿童开设社媒账号。
 
@@ -1546,9 +1546,9 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 文告指出，最低年龄限制仅适用于个人账号的注册和使用。若平台允许，未满16岁的儿童仍可在未登入账号的情况下观看视频及浏览公开内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80def990e8388b33b2733d46e09606d6d6b10c423ce1a11aa7cd39aba8476fa8&q=75"></div><p align="center"><em>保护儿童与青少年 新马同意加强网安合作</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80def990e8388b33b2733d46e09606d6d6b10c423ce1a11aa7cd39aba8476fa8?w=1200&ssl=1&quality=75"></div><p align="center"><em>保护儿童与青少年 新马同意加强网安合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8994f6a7fa2fdd175d12e176e48225c60a6c0a7bc06f905941cb4a1e2f801440&q=75"></div><p align="center"><em>网诈仍猖獗 马国人今年首11个月被骗逾5亿新元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8994f6a7fa2fdd175d12e176e48225c60a6c0a7bc06f905941cb4a1e2f801440?w=1200&ssl=1&quality=75"></div><p align="center"><em>网诈仍猖獗 马国人今年首11个月被骗逾5亿新元</em></p>
 
 文告也建议家长及监护人监督儿童的网络活动，引导他们接触适合他们年龄的内容。
 
@@ -1562,7 +1562,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 *2026-12-24 15:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F974d8c5da3564125db8bbe08be3edda935761b0cf133c89b6f17dac598bd63e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巫统星期四（12月24日）发文告指出，将与反对党同僚展开磋商，并定于明年1月9日召开特别代表大会商讨正副部长去留一事。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/974d8c5da3564125db8bbe08be3edda935761b0cf133c89b6f17dac598bd63e5?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统星期四（12月24日）发文告指出，将与反对党同僚展开磋商，并定于明年1月9日召开特别代表大会商讨正副部长去留一事。 （彭博社）</em></p>
 
 随着马来西亚国家 元首苏丹依布拉欣谕令所有正副部长继续留任 ， 巫统 表明将与反对党同僚展开磋商，并定于明年1月9日召开特别代表大会商讨此事。
 
@@ -1574,9 +1574,9 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 文告指出，巫统目前已处于反对党阵营，将与反对党同僚展开磋商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87&q=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87?w=1200&ssl=1&quality=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F694a28143626d77ceba4fd5d66bdb7eaedf082356257efb2402dddcce4cc465b&q=75"></div><p align="center"><em>马国国家元首谕令所有正副部长留任</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/694a28143626d77ceba4fd5d66bdb7eaedf082356257efb2402dddcce4cc465b?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国国家元首谕令所有正副部长留任</em></p>
 
 巫统也将于2027年1月9日召开特别代表大会，以遵照国家元首御词作出政策决定，确保国家稳定、人民福祉与国家安宁得以维护。
 
@@ -1592,7 +1592,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 菲律宾中部朗布隆省近一个月发现超过250只海龟死亡，包括玳瑁、绿海龟和丽龟等珍稀物种。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4432bb887894bf0fb1ab8e2a7b64304ee3366da92181e5391d5faecb0426fba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4432bb887894bf0fb1ab8e2a7b64304ee3366da92181e5391d5faecb0426fba?w=1200&ssl=1&quality=75"></div>
 
 菲律宾朗布隆省近期发现大量死海龟。图为12月14日，地方官员在朗布隆省马格迪旺村的海边检查一只死海龟尸体。 （法新社）
 
@@ -1616,7 +1616,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 在马来西亚国家元首苏丹依布拉欣谕令全体巫统正副部长继续留任后，投资、贸易及工业部长兼巫统副主席佐哈里表明遵从谕令，将继续履行职务，直至本届政府届满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83553f06fddf6c1209554c5d7d7d4f0c027a4ff94c9ab4468f923da51f92ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a83553f06fddf6c1209554c5d7d7d4f0c027a4ff94c9ab4468f923da51f92ae?w=1200&ssl=1&quality=75"></div>
 
 马来西亚投资、贸易及工业部长兼巫统副主席佐哈里星期四（12月24日）表明遵从谕令，将继续履行投贸部长职务，直至本届政府任期届满为止。 （档案照片）
 
@@ -1633,32 +1633,6 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 国家王宫当天早上发布文告指出，国家元首已御准接见首相安华，并接到表达辞去联邦政府职务意愿的正副部长名单，但为了确保联邦政府的稳定与行政延续性，国家元首谕令所有正副部长继续留任至任期届满。
 
 標籤：马来西亚、巫统、国家元首
-
-
----
-### 脱钩中国供应链获美军准入 越南押注无人机推进军事现代化
-
-*2026-12-24 14:17｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07417ef6ac27f17f4f9cbb2963b0b2405fb222d43f81c3fcdf9ec21ce2da749b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>越南国防部旗下的越南电信工业集团（Viettel）在12月中旬举行的河内防务展上展示了多款用于远程侦察与作战的无人机及反无人机探测系统。 （路透社）</em></p>
-
-（河内彭博电） 越南 企业“实时机器人”（Real-time Robotics）研发的背包式无人机，近期获 美国 国防部批准进口，凸显河内正加速推进军事现代化，并致力于发展自主研发武器及摆脱对中国供应链依赖的雄心。
-
-这款名为“HERA”的无人机设有四个载荷插槽，载重可达15至20公斤，目前已售予美国警务部门及国家安全客户。
-
-公司自去年底启动商业销售以来，已售出多达80套HERA无人机系统，其中约半数销往美国。公司希望借助美国市场，将今年约200万美元（约260万新元）的营收，在2027年大幅扩大至3000万美元（约3910万新元）。
-
-实时机器人创办人兼首席执行官梁越国受访时说：“我们必须证明我们的无人机及所有零部件都不依赖中国供应链，因此我们几乎所有部件都是自主生产的。仅掌握制造无人机的技术是不够的，还必须拥有完整的制造生态系统。”
-
-实时机器人于2014年成立，最初提供无人机服务，2017年在越南设立研发中心并转型制造，目前在美国也设有业务。据梁越国透露，机身、云台、控制器及电池等关键部件全在胡志明市工厂生产，晶片则采购自非中国制造商。
-
-越南国家主席、越共总书记苏林日前在河内防务展开幕式发表讲话时说，越南正优先发展现代且自力更生的国防工业。“我们并非试图炫耀武力或助长国与国之间的竞争。相反，我们视此为展现正当自卫能力透明度的平台，并推动越南国防工业更深入地融入全球价值链。”
-
-防务展12月中旬在河内嘉林机场举行，吸引了洛克希德·马丁、空中客车公司以及以色列拉斐尔先进防务系统公司等约370家企业参展，凸显国际社会对越南军事领域日益浓厚的兴趣。
-
-波士顿学院政治学系客座研究员武康指出，越南不愿在零部件或技术上依赖任何国家，并非出于不信任，而是担心这些国家可能会耗尽越南所需的武器。军民两用的国防工业将让越南能向非苏制武器体系的国家学习并采购更多装备。
-
-標籤：越南、无人机、武器、国防、供应链、美国、军事
 
 
 ---
@@ -2538,6 +2512,102 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
+### 香港金管局要求银行假期加强值守 防范网络风险
+
+*2026-12-25 08:35｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd8da23e353c7be562127ca1d746d79ef3b0668819eaa8b4cf13ead0f005fb38?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港金融管理局要求银行在假期提高警觉，确保资讯科技、安全运营和客户服务等部门有足够人手值守。图为一名工作人员走过香港金融管理局门口。 （路透社档案照片）</em></p>
+
+香港券商接连出现未经授权的交易、虚拟资产交易商也遭遇网络攻击后，香港金融管理局要求银行在假期提高警觉，确保资讯科技、安全运营和客户服务等部门有足够人手值守。
+
+据彭博社报道，金管局在致银行的信函中说，高级管理层有责任做好准备，应对各种可能导致业务中断的情况，包括银行直接遭到网络攻击，以及第三方发生网络安全事件，使银行面临资料外泄或供应链攻击的风险。
+
+金管局警告，诈骗分子可能利用从网络安全事件中取得的客户资料，在假期行骗，并呼吁银行加强监测可疑交易，以应对客户面临的更高风险。
+
+金管局也要求银行确保人工智能系统随时可执行应急预案和业务连续性计划，并由高级管理层及时监督。
+
+今年底接连发生的网络安全事件已扰乱亚太地区一些银行的运作，并导致客户资料外泄；区内多地政府和监管机构正加紧应对。
+
+香港金管局星期四（12月24日）发表声明说，“网络安全一直是监管重点”；自6月以来，金管局已发布逾15份通函、警示和威胁情报通报，并正推进更多措施应对网络风险。
+
+標籤：香港、网络攻击、银行、财经看点
+
+
+---
+### 中国海警强调仙宾礁常态化巡查 凸显在争议海域存在
+
+*2026-12-25 07:42｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a7ba8ff94e1a7e12cc6d38416f93f39afb825bd017cb09ba48e5a112b102fdd?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰在南中国海仙宾礁附近海域开展执法巡查，执法人员乘小艇前往走访停泊在当地的渔船。 （新华社视频截图）</em></p>
+
+中国海警强调在中菲存在争议、具有重要战略意义的南中国海仙宾礁附近开展常态化执法巡查，凸显北京致力于巩固在这一海域的存在。
+
+中国海警星期三（12月23日）在微信公众号转载新华社发布的一段视频，显示海警执法人员走访停泊在南沙群岛仙宾礁（菲律宾称埃斯科达礁）附近的渔船。视频未注明拍摄日期。
+
+据新华社报道，记者近日跟随在仁爱礁（菲律宾称阿云津礁）、仙宾礁海域开展常态化执法巡查的中国海警永暑舰，随执法人员乘小艇走访渔船，了解渔民的海上作业情况和需求，并开展普法宣传。
+
+新华社星期二也刊登多张仙宾礁的航拍及水下照片，称仙宾礁是中国的传统渔场，中国海警在当地海域开展常态化执法巡查，“持续维护珊瑚礁生态系统的多样性、稳定性和持续性”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b0db7efc7a105b319ad3044dc249d5219b77cd5e8043b5a40eb5f58efc6013d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警近期强调在中菲存在争议的南中国海仙宾礁附近开展常态化执法巡查。图为11月27日无人机拍摄的仙宾礁及周边海域。（新华社）</em></p>
+
+香港《南华早报》分析，中国海警突出在仙宾礁附近开展常态化巡查，是北京致力于在这一争议海域维持常态化存在的一环。仙宾礁是菲律宾向驻守仁爱礁的军人运送补给的重要中转站，对马尼拉具有战略意义。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6fd6af2fe4b3a57b0a3c3fb9e93180d9d7d433851155027e3d1ead07902926e?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警编队在黄岩岛海域公祭南京大屠杀死难者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173?w=1200&ssl=1&quality=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
+
+中国海警星期四（12月24日）还通报，在南中国海另一处中菲争议岛礁黄岩岛（菲律宾称斯卡伯勒浅滩）附近海域，救援四名马来西亚籍船员。
+
+据通报，中国海警局当天上午接获马来西亚海事执法局通报，一艘载有四名马来西亚籍船员的马国游艇在黄岩岛西北约110海里处发生电力故障，马国请求中国海警协助搜救。
+
+正在黄岩岛附近海域执法巡查的中国海警万山舰随后赶赴现场，为遇险船员提供饮食和医疗检查，并协助维修游艇。四名船员已转移至万山舰，身体状况良好。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41afcea93cd35ef29e29c2ab41a031c3a217462805a01d4e6139fd2f86e5c945?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警执法人员星期四（12月24日）在黄岩岛西北约110海里处，救援一艘发生电力故障的马来西亚籍游艇。（中国海警微博）</em></p>
+
+菲律宾GMA新闻网本月16日引述菲武装部队的消息报道，菲军方在12月8日至14日期间，在西菲律宾海多个岛礁附近监测到26艘中国军舰和海警船，其中四艘海警船在仙宾礁附近活动，另有一艘军舰和六艘海警船在仁爱礁附近活动。
+
+仙宾礁位于仁爱礁以东约65公里，是菲律宾向驻守仁爱礁的军人运送补给的重要中转站。
+
+菲律宾海岸警卫队旗舰“特雷莎·马格巴努阿”号2024年4月起在仙宾礁潟湖内停泊近五个月，期间中菲船只多次发生碰撞。这艘海警船最终因补给受阻、船体受损，以及食品和饮用水短缺等原因，于同年9月撤离。
+
+標籤：中国、菲律宾、南中国海、中菲关系、南中国海主权争端
+
+
+---
+### 潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用
+
+*2026-12-25 07:04｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b1422b8593e8c75dd28ffdcb13a0ed5cbff30bc70b8039c9dcf4edf335c78cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官方提出加大力度发挥“国家队”稳市作用后，中国人民银行行长潘功胜与中国证监会主席吴清罕见举行会谈，讨论进一步优化中央汇金公司的类“平准基金”功能。图为中国央行大楼。 （中新社）</em></p>
+
+中国官方提出加大力度发挥“国家队”稳市作用后，中国人民银行行长潘功胜与中国证监会主席吴清罕见举行会谈，讨论进一步优化中央汇金公司的类“平准基金”功能，完善资本市场稳市机制。
+
+据中国央行和证监会官网消息，潘功胜和吴清星期四（12月24日）举行会谈。双方就如何用好支持资本市场的两项工具、进一步优化中央汇金公司的类“平准基金”功能、提供充足流动性保障、完善资本市场稳市机制等议题展开深入讨论。
+
+双方也讨论了深化资本市场改革、推动债券市场互联互通和协同监管等议题。中国央行副行长邹澜、证监会副主席陈华平等参加会谈。
+
+中国本月召开的中央经济工作会议提出，完善资本市场稳市机制，促进资本市场平稳健康发展。
+
+据《证券时报》报道，中共中央财经委员会办公室有关负责人近日在解读中央经济工作会议精神时强调，要加力发挥“国家队”稳市作用，用好用足两项结构性货币政策工具，充分发挥中央汇金公司类“平准基金”功能，“关键时刻该出手时就出手”，及时阻断外部市场风险冲击。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66a47e2ea12bc63bf0bb942657133c1f2ca8e5f7203e32c57caf56fedffc9895?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：国家队资金失灵？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
+
+中国南开大学金融学教授田利辉接受《北京日报》访问时分析，两大监管部门在年末举行高层会谈，标志着中国资本市场稳市机制正从“应急托底”全面迈向“制度化、常态化”的新阶段。
+
+中国央行2024年9月宣布创设两项支持资本市场的货币政策工具，分别是证券、基金、保险公司互换便利，以及股票回购增持再贷款，旨在增强金融机构获取资金的能力，并为上市公司回购股票及主要股东增持股票提供融资支持。两项工具的额度去年5月合并为8000亿元人民币（约1549亿新元）。
+
+中国央行今年11月进一步推动股票回购增持再贷款政策由阶段性安排转为长期制度性安排，并将再贷款利率从1.25%下调至1%。
+
+去年4月，美国宣布征收对等关税引发全球股市动荡。被视为中国股市“国家队”主力的中央汇金随后宣布增持交易所挂牌基金（ETF），并首次公开明确自身类“平准基金”的定位。
+
+中国央行当时也表态，坚定支持中央汇金加大力度增持股票市场指数基金，并将在必要时向中央汇金提供充足的再贷款支持。
+
+標籤：中国经济、中国央行、中国证监会、中国股市、财经看点
+
+
+---
 ### 韩咏红：越来越多落马中共高干私看“禁书”？
 
 *2026-12-25 05:00｜韩咏红*
@@ -2562,7 +2632,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 22:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2d7b9591292b48a46c9c7b3d19cb10754e04729625c5b8881f0ed8c757f481e?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾海基会秘书长罗文嘉（左二）星期一（12月21日）在日本大阪举行的经贸论坛上致开幕辞。 （台湾海基会官网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2d7b9591292b48a46c9c7b3d19cb10754e04729625c5b8881f0ed8c757f481e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾海基会秘书长罗文嘉（左二）星期一（12月21日）在日本大阪举行的经贸论坛上致开幕辞。 （台湾海基会官网）</em></p>
 
 台湾海峡交流基金会赴日本主办经贸论坛，秘书长罗文嘉在会上致辞时说，海基会将持续主办这样的活动，协助台商布局全球。
 
@@ -2584,7 +2654,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 22:13｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/972c84ad5ea5c6bfed7c99213f128288f485ccbe7d2ee57413b22c52fb5f5618?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟加拉总理国防顾问沙姆苏尔（左三）和中国驻孟加拉临时代办刘玉印（右二）等出席星期四（12月24日）在达卡举行的孟加拉从中国采购20架歼-10CE战机协议的签署仪式。 （孟加拉三军公共关系局官方脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F972c84ad5ea5c6bfed7c99213f128288f485ccbe7d2ee57413b22c52fb5f5618%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>孟加拉总理国防顾问沙姆苏尔（左三）和中国驻孟加拉临时代办刘玉印（右二）等出席星期四（12月24日）在达卡举行的孟加拉从中国采购20架歼-10CE战机协议的签署仪式。 （孟加拉三军公共关系局官方脸书）</em></p>
 
 南亚国家孟加拉宣布，向中国采购20架歼-10CE战机，在该国空军现代化进程迈出重要的一步。
 
@@ -2596,9 +2666,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 孟加拉军方在ISPR脸书发布的新闻稿中写道，这批采用现代技术的战斗机的加入，将提升孟加拉空军的防空能力、空中行动管理能力，以及多军种联合作战能力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/222241c1538e3b59a6d322f2af848258d7c6fef6f9c8e6fbac3387d3ab55ccb5?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦成为歼-10CE第二个海外用户</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F222241c1538e3b59a6d322f2af848258d7c6fef6f9c8e6fbac3387d3ab55ccb5&q=75"></div><p align="center"><em>乌兹别克斯坦成为歼-10CE第二个海外用户</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c241081de11d70cbf61c6d789f07a4eb2b151866ed74b750251c2ae0af13d9e6?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国首批歼-10CE战机交付巴基斯坦空军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc241081de11d70cbf61c6d789f07a4eb2b151866ed74b750251c2ae0af13d9e6&q=75"></div><p align="center"><em>中国首批歼-10CE战机交付巴基斯坦空军</em></p>
 
 上述协议将在提高现代战斗机管理与维护效率、推进孟加拉空军长期现代化计划的实施，以及捍卫国家领空主权方面，发挥至关重要的作用。协议将进一步巩固孟中两国的友好关系及双边防务合作。
 
@@ -2620,7 +2690,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 21:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 针对有报道指四川一名中学生在课堂上吃馒头后被罚停课一个月，官方通报，有关处理与规定不符，涉事学校已道歉，该学生也已返校上课。
 
@@ -2658,7 +2728,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 乌拉圭政府表示，此举旨在便利中国公民入境乌拉圭，促进旅游、文化、经贸和科技交流，进一步加强两国关系。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/947eaa993832bd10d856b23823a783d652e087667fb9525b21ab960189e50952?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国对49国单免政策延长至2028年底</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F947eaa993832bd10d856b23823a783d652e087667fb9525b21ab960189e50952&q=75"></div><p align="center"><em>中国对49国单免政策延长至2028年底</em></p>
 
 乌拉圭政府早前已通过对华免签政策的决议。今年6月，乌拉圭外交部长卢贝特金在首都蒙得维的亚一场活动上宣布，乌拉圭将对持普通护照的中国公民实施免签入境政策。
 
@@ -2674,7 +2744,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 20:12｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8623c071caf2f41445faa340ed6ce4a6f8f17ab4a19f6c78c5c03365c4637594?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名斯里兰卡女佣在香港工作三年间遭雇主劳役，平均每天工作17个小时，她控告雇主后获胜诉，法院星期一（12月21日）裁定她可获近195万港元（逾32万新元）及利息的赔偿。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8623c071caf2f41445faa340ed6ce4a6f8f17ab4a19f6c78c5c03365c4637594%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名斯里兰卡女佣在香港工作三年间遭雇主劳役，平均每天工作17个小时，她控告雇主后获胜诉，法院星期一（12月21日）裁定她可获近195万港元（逾32万新元）及利息的赔偿。 （互联网）</em></p>
 
 （香港综合讯）一名斯里兰卡女佣在香港工作三年间遭雇主劳役，平均每天工作17个小时，她控告雇主后获胜诉，法院裁定她可获近195万港元（逾32万新元）及利息的赔偿。
 
@@ -2686,7 +2756,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 期间女佣曾反映薪资过低、欠缺休假和工时过长等问题，反遭威胁解雇，她因此不敢投诉。她在2014年因过劳入院，翌年离职后出现严重的精神病，并开始寻求法律援助。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0c0f64ccbbe369ed6cd87ce85050acb7294161a0b2f559b32c61012fb4a356b?w=1200&ssl=1&quality=75"></div><p align="center"><em>借名非法请女佣 男子判监36周</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0c0f64ccbbe369ed6cd87ce85050acb7294161a0b2f559b32c61012fb4a356b&q=75"></div><p align="center"><em>借名非法请女佣 男子判监36周</em></p>
 
 精神科专家报告认为，被迫劳动是这名女佣病情的主因，判案法官最终接纳意见。
 
@@ -2700,7 +2770,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 19:42｜缪宗翰*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a36cbb56c69bc401699e10de312c0a8ecf4bb7976f17f44ce2f9ce867ada125a?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美两国12月24日相继宣布，将贸易休战再延半年至明年7月10日。图为中国江苏省连云港的集装箱码头。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa36cbb56c69bc401699e10de312c0a8ecf4bb7976f17f44ce2f9ce867ada125a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中美两国12月24日相继宣布，将贸易休战再延半年至明年7月10日。图为中国江苏省连云港的集装箱码头。 （法新社）</em></p>
 
 美国圣诞节假期前夕，中美两国相继宣布，将贸易休战再延半年至2027年7月10日。不过，美国国会通过收紧对华晶片出口的法案，北京也据报正评估扩大稀土出口管制，为两国经贸关系缓和增添变数。
 
@@ -2748,7 +2818,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 特稿：找猫找车位就找“12345” 是投诉窗口也是情绪出口 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/747b27a538d3e70717dcfa39aed94b68c88779d28f5314e77223d937da847888?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京市市民热线服务中心办公大厅里，1700名话务员24小时轮班接听市民电话网络诉求，日均接诉量超过7万件。 （孟丹丹摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F747b27a538d3e70717dcfa39aed94b68c88779d28f5314e77223d937da847888%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>北京市市民热线服务中心办公大厅里，1700名话务员24小时轮班接听市民电话网络诉求，日均接诉量超过7万件。 （孟丹丹摄）</em></p>
 
 家里的猫丢了，动物园的大熊猫瘦了，手机接打不了电话，胡同找不到停车位......一些看起来无厘头的诉求，或是多年解决不了的烦心事，北京民众都有地方诉说，那就是拨打“12345”市民热线，向政府寻求帮助。
 
@@ -2792,7 +2862,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 19:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20afd0a418937e2e2c23a0635755f19768d1d54e25f3587532845b66bdf08e24?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯混元裁员40%? 知情者称，网传消息是谣言。图为腾讯公司标志，摄于2025年2月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20afd0a418937e2e2c23a0635755f19768d1d54e25f3587532845b66bdf08e24%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>腾讯混元裁员40%? 知情者称，网传消息是谣言。图为腾讯公司标志，摄于2025年2月。 （路透社档案照）</em></p>
 
 中国社交媒体近期出现科技巨企腾讯旗下核心大模型混元团队启动裁员40%的消息，知情人士透露，相关消息是谣言。
 
@@ -2804,9 +2874,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 在组织整合的同时，混元也加快产品迭代。今年7月，Hy3正式版上线；Hy4及轻量版Hy4 Flash11月相继发布。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fe5e4682091d7622ad2f8a0018524efb97b029d751827c704d48036c4f7944f?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯否认裁员50% 称为适应AI时代重新调度资源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fe5e4682091d7622ad2f8a0018524efb97b029d751827c704d48036c4f7944f&q=75"></div><p align="center"><em>腾讯否认裁员50% 称为适应AI时代重新调度资源</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f625ab0ba31405b502d662bf86dcc2aca9b47a659adcb23228133f422ffb8d92?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯混元发布新一代大语言模型Hy4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff625ab0ba31405b502d662bf86dcc2aca9b47a659adcb23228133f422ffb8d92&q=75"></div><p align="center"><em>腾讯混元发布新一代大语言模型Hy4</em></p>
 
 在腾讯11月成立28周年之际传出将裁员50%的消息。腾讯公关人员辟谣称，有关说法纯属“误会和谣言”，并强调公司只是为了适应人工智能（AI）时代而重新调度资源。
 
@@ -2818,7 +2888,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 18:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。 （互联网）
 
@@ -2834,7 +2904,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 下午察：中共打虎再破纪录 “还有很多人等着处理”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div>
 
 中管干部指的是由中共中央组织部管理的干部，大多数为副部级以上官员。
 
@@ -2846,7 +2916,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 18:13｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 今年6月25日，一名员工在上海一家追觅门店向顾客演示扫地机器人的用法。 （路透社）
 
@@ -2860,109 +2930,39 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
-### 中国央企资产总额首次突破百万亿人民币
+### 指威胁隐私 荷兰法院叫停Meta智能眼镜销售
 
-*2026-12-24 18:08｜联合早报*
+*2026-12-24 23:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
 
-中国公布，中央企业资产总额首次突破百万亿元（人民币，下同，19亿新元）。
+荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。
 
-综合央视新闻和新华社报道，中国国务院国资委主任程福波在本周举行的中央企业负责人会议上说，今年1至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业资产总额首次突破百万亿元。
+路透社报道，荷兰阿姆斯特丹地方法院星期四（12月24日）作出这项临时裁决。Meta随后表示会提出上诉。
 
-这场会议在星期三至四（12月23日至24日）举行。程福波称，2026年在中共中央坚强领导下，国资央企积极应对内外部困难挑战，全力抓好改革发展和党的建设，各项工作取得积极进展和明显成效，实现“十五五”（2026年至2030年）良好开局。
+法院在裁决摘要中指出，由于Meta智能眼镜设计隐蔽，且录制指示灯未能发挥应有作用，人们更容易在不知情的情况下被拍摄。
 
-程福波说，科技自立自强水平持续提高，并指出1至11月中央企业研发经费投入8935.5亿元、同比增长0.6%；其中，基础研究投入823.2亿元、同比增长6.5%。此外，1至11月中央企业完成新兴产业投资1.9万亿元。
+法院还驳回Meta提出的“应由用户自行承担滥用责任”主张。
 
-程福波也说，2027年中央企业要坚持稳中求进、以进促稳。着力推动营业收现率、净资产收益率、研发投入强度等指标持续优化。牵头承担更多国家科技重大专项和重点任务，积极落实制造业重点产业链高质量发展行动。加强与高校院所等创新合作，推动创新联合体更好形成攻关合力。
+Meta在一份声明中说，坚决不同意荷兰法院的这项决定，并称这是对Meta产品运作方式和隐私保护机制的错误评估。
 
-標籤：中国国企
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422&q=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7&q=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
 
----
-### 中国国家宗教事务局发圣诞贺信 吁增进对中共认同
+智能眼镜正在全球范围面临抵制。法国已就针对女性的隐蔽拍摄行为展开调查；美国得克萨斯州和加利福尼亚州也对智能眼镜进行审查；巴基斯坦旁遮普省则实施临时禁令。
 
-*2026-12-24 17:29｜联合早报*
+韩国已出台新的隐私准则，挪威也提出在公共场所实施限制的建议。
 
-圣诞节前夕，中国国家宗教事务局向天主教和基督教界发出贺信，呼吁宗教界高举爱国主义旗帜，系统推进天主教和基督教中国化，不断增进对中共和中国特色社会主义的认同。
+Meta智能眼镜在荷兰受到的民事诉讼，由荷兰消费者协会（Consumentenbond）以及“越线”（Offlimits）和“防火墙”（The Firewall）等维权组织共同提起。原告方认为，法院的临时裁决树立了一个重要的先例。
 
-据中国国家宗教事务局官网，这封落款日期为星期三（12月23日）的圣诞贺信中，向天主教和基督教界致以诚挚问候和良好祝愿。
+“防火墙”组织主席斯密特（Eric Smit）说：“不能允许像Meta这样的私营企业，通过隐蔽手段带来一个‘监控国家’。”
 
-贺信称，过去一年，天主教和基督教界全面贯彻新时代中共宗教工作理论和方针政策，坚持宗教中国化方向、独立自主自办原则和依法依规治教，巩固拓展“学法规、守戒律、重修为、树形象”教育活动成果。
+阿姆斯特丹地方法院还禁止Meta处理居住在荷兰人员的录音或录像资料，并禁止将之用于训练人工智能（AI）模型。
 
-贺信也肯定天主教和基督教界弘扬爱国爱教优良传统，积极推动天主教和基督教与社会主义社会相适应，各方面工作取得明显成效。
+若Meta未能遵守裁决，将面临每天10万欧元（约14万新元）的罚款，罚款总额上限为1000万欧元。规定自2026年1月18日起生效。
 
-展望2027年，贺信说，中国国家宗教事务局希望天主教和基督教界深入学习贯彻中共总书记习近平的新时代中国特色社会主义思想，始终高举爱国主义旗帜，牢牢坚持独立自主自办原则，积极践行社会主义核心价值观。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c&q=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
-
-贺信也呼吁宗教界持续深化中华优秀传统文化浸润，系统推进天主教和基督教中国化，切实提升依法依规治教水平，“不断增进对伟大祖国、中华民族、中华文化、中国共产党、中国特色社会主义的认同”。
-
-贺信最后祝愿天主教和基督教界人士“节日快乐、平安喜乐”。
-
-中国国家宗教事务局去年发表的圣诞贺信也要求天主教和基督教界高举爱国主义、社会主义旗帜，系统推进宗教中国化，并“不断增进‘五个认同’”。今年的贺信则逐一列明“五个认同”的具体内容。
-
-中国多地统战部门及官方基督教组织也通过微信公众号转发了今年的圣诞贺信。
-
-標籤：中国、天主教、基督教、宗教
-
-
----
-### 韩正会见沙特国防大臣：中国愿同沙特持续增进战略互信
-
-*2026-12-24 17:15｜联合早报*
-
-中国国家副主席韩正会见沙特阿拉伯国王特使、国防大臣哈立德时说，中国愿同沙特持续增进战略互信，推动中沙关系不断向前发展。
-
-据新华社报道，韩正星期四（12月24日）在北京会见哈立德。韩正称，在两国最高领导人战略引领下，中沙全面战略伙伴关系稳步发展。
-
-韩正说，今年以来，中国国家主席习近平同沙特领导人保持沟通，充分体现了两国领导人之间的互信和友谊。
-
-他表示，中国愿同沙特持续增进战略互信，深化务实合作，密切多边协作，推动中沙关系不断向前发展。
-
-中国国防部长董军也在当天会见哈立德。董军说，近年来中沙两国关系的广度深度持续拓展。双方应以中沙建立全面战略伙伴关系10周年为契机，推动两军关系提质增效。
-
-也门胡塞武装袭击不断 中国驻沙特大使馆发布安全提醒
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc12dd74ba2d4eb6291e6dda6c3d9883d430cde6f8de11224f49a0c8d56f45d9a&q=75"></div>
-
-董军称，中国将秉持习近平提出的一系列倡议主张，继续为恢复中东地区和平安宁发挥建设性作用。
-
-据路透社报道，哈立德此次访问正值沙特阿拉伯遭到与伊朗结盟的也门胡塞武装袭击，袭击目标包括能源基础设施。
-
-標籤：沙特阿拉伯、韩正
-
-
----
-### 中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断
-
-*2026-12-24 16:42｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe70a7f1e1237a2d5e109489f6f7d4737a3a88f84c2233ac3ea6c478c79a3689c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对美国国会通过收紧对华晶片出口管制的法案，中国贸促会表明中国工商界坚决反对，并批评美国以国家安全为名维护技术垄断、遏制他国产业发展。图为中美国旗显示在一块电脑主板上。 （路透社档案照片）</em></p>
-
-针对美国国会通过收紧对华晶片出口管制的法案，中国贸促会表明中国工商界坚决反对，并批评美国以国家安全为名维护技术垄断、遏制他国产业发展。
-
-据央视新闻报道，中国国际贸易促进委员会星期四（12月24日）下午回应美国国会通过《2026年出口管制现代化法案》时，批评这项法案将经贸科技问题政治化、工具化，是美国推行单边主义和保护主义的又一例证。
-
-中国贸促会指出，这项法案对向中国等所谓“受关注国家”及相关企业出口特定晶片设置严格的许可限制，同时通过扩大域外管辖，迫使其他国家同步实施半导体设备管制措施，实施差别待遇，具有明显歧视性。
-
-中国贸促会称，这是美国泛化国家安全概念、滥用出口管制的集中体现，“实质是以国家安全之名维护技术垄断、遏制他国产业发展，严重损害各国企业自主经营权和正当发展权益”。
-
-中国贸促会强调，全球分工合作促进了半导体和人工智能（AI）产业快速发展，人为切割产业链和供应链，将推高生产和研发成本，阻断跨境协作，既损害中国企业的正当权益，也使美国及第三国企业失去市场和订单，最终损害全球产业创新和各国工商界的共同利益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8&q=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>美国晶片出口管制冲击扩大 设备供应商及盟友恐首当其冲</em></p>
-
-中国工商界敦促美国立即停止“长臂管辖”的错误做法，尊重市场经济规律，遵守国际经贸规则，为中美经贸合作创造良好环境。
-
-中国贸促会也呼吁中美工商界加强沟通协作，共同反对单边限制措施，维护公平竞争和开放合作，保障全球产业链供应链稳定畅通。
-
-美国众议院星期一（12月21日）压倒性通过《2026年出口管制现代化法案》，进一步收紧对华先进晶片、算力及半导体制造设备的出口管制。
-
-目前还不能确定特朗普会否签署法案。特朗普星期二（12月22日）回应说：“我们走着瞧。”他隔天进一步表示，美国将保留英伟达Blackwell系列等最先进的晶片供本国使用，同时向世界各地出口技术水平稍低、但性能依然优异的晶片。
-
-標籤：中国、美国、晶片、中美科技战、中美关系
+標籤：荷兰、Meta、科技、隐私
 
 
 ---
@@ -3108,7 +3108,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 印度航空公司计划从明年4月起，把从印度金融中心孟买出发的国际航班数量增加一倍以上，以便削减成本，应对邻国巴基斯坦关闭领空带来的冲击。
 

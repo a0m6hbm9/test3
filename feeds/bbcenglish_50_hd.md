@@ -1,8 +1,8 @@
-### Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
+### Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
 
-*2026-12-24 17:14*
+*2026-12-25 03:16*
 
-The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
+The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 
 
 ---
@@ -54,11 +54,11 @@ We spoke to health professionals up and down the country about why they really v
 
 
 ---
-### Warning for festive swims as large waves and high tides forecast
+### Exceptionally mild Christmas puts century-old record at risk
 
-*2026-12-24 18:10*
+*2026-12-24 13:22*
 
-The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -70,11 +70,11 @@ The Irish singer and actor, who died in a crash in July, organised a charity fun
 
 
 ---
-### 'Absolutely dumping': Australians revel in rare Christmas snowfall
+### Man arrested over teenager's stab death in Eltham
 
-*2026-12-24 17:33*
+*2026-12-24 16:28*
 
-Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
 
 
 ---
@@ -86,11 +86,11 @@ The Norad tradition began 71 years ago when a child accidentally called a milita
 
 
 ---
-### Exceptionally mild Christmas puts century-old record at risk
+### Warning for festive swims as large waves and high tides forecast
 
-*2026-12-24 13:22*
+*2026-12-24 18:10*
 
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
 
 
 ---
@@ -150,6 +150,14 @@ Two astronauts floated outside for the urgent mission but could not disconnect o
 
 
 ---
+### 'Absolutely dumping': Australians revel in rare Christmas snowfall
+
+*2026-12-24 17:33*
+
+Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+
+
+---
 ### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
 
 *2026-12-24 02:24*
@@ -163,14 +171,6 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 *2026-12-24 12:08*
 
 Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
-
-
----
-### At least 19 people killed in suicide bombing at Pakistan funeral
-
-*2026-12-24 15:31*
-
-Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
 
 
 ---

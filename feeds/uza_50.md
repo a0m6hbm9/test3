@@ -46,6 +46,34 @@
 
 
 ---
+### 关于MERS病毒的传言已得到澄清
+
+*2026-12-25 08:45｜Sherzod Isayev*
+
+近日社交网络上流传着关于中国出现新病毒、邻国加强流行病学措施、我国也可能实施隔离的令人担忧的消息。那么，这些消息有多大真实性，我国的流行病学形势如何？
+
+
+---
+### 库拉什：年度积极分子受到表彰
+
+*2026-12-25 08:25｜Sherzod Isayev*
+
+为庆祝青年节，卡拉卡尔帕克斯坦共和国检察长、体育库拉什联合会主席沙·阿米诺夫与从事库拉什运动项目的运动员及其教练举行了会晤。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/25/16/40/ijAE99dpiqhdQOkoyBoQCnNybximOouE_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一群体育和健身活动家获得了奖励</em></p>
+
+
+---
+### 默茨：乌克兰可能在春季实现停火
+
+*2026-12-24 22:25｜Sherzod Isayev*
+
+德国总理弗里德里希·默茨表示，俄罗斯与乌克兰之间建立和平的可能性可能在几个月内出现，并列举了俄军在战场上遭受重大损失、战争需要无谓开支以及存在对莫斯科的强大政治压力作为原因。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/05/28/12/41/LJe9FrglhfPHPUTs6y76sKsUg2SpmXdM_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《图片报》：德国解除对乌克兰武器禁运</em></p>
+
+
+---
 ### 职业拳击：梅利库济耶夫与哈萨克斯坦选手阿利姆哈努利之间会举行比赛吗？
 
 *2026-12-24 11:15｜Sherzod Isayev*
@@ -68,7 +96,7 @@
 
 为巩固乌兹别克斯坦运动员在世界赛场上的胜利，讨论了科学研究和新战略。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F31%2F195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg&q=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/09/31/195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
 
 
 ---
@@ -78,7 +106,7 @@
 
 沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/28/17/42/MqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
 
 
 ---
@@ -96,7 +124,7 @@
 
 如果燃料短缺加剧，瑞士可能被迫让驾驶员减速行驶。瑞士政府正在研究将高速公路最高限速从现行的120公里/小时降至80公里/小时的可能性。该措施旨在减少燃料消耗，并为可能出现的短缺做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/29/18/44/3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -106,7 +134,7 @@
 
 目前没有针对伊朗的新军事行动计划。美国总统唐纳德·特朗普在与以色列新总理加迪·艾森科特会晤后表示，近期不预计会再次对德黑兰发动打击。同时，他还就两国军事合作的未来发表了重要声明：他认为，2028年现行协议到期后，以色列将不再需要美国的财政援助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F19%2F14%2F42%2FaZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg&q=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/19/14/42/aZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
 
 
 ---
@@ -132,7 +160,7 @@
 
 美利坚合众国与巴西已就消除相互外交分歧、特别是恢复外交官签证制度达成协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F12%2F12%2F12%2FSD698WsSFGxw4qn9y5BIqiG7VIR2h0zK_low.jpg&q=75"></div><p align="center"><em>讨论乌兹别克斯坦和巴西之间的合作</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/12/12/12/SD698WsSFGxw4qn9y5BIqiG7VIR2h0zK_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>讨论乌兹别克斯坦和巴西之间的合作</em></p>
 
 
 ---
@@ -149,32 +177,6 @@
 *2026-12-23 16:04｜Sherzod Isayev*
 
 联合国宣布，2027年需要在全球范围内为1.48亿人提供人道主义援助，共需370亿美元。
-
-
----
-### 阿塞拜疆与英国在国防领域联合
-
-*2026-12-23 15:55｜Sherzod Isayev*
-
-阿塞拜疆与大不列颠正在将军事合作推向新阶段。双方签署了面向2027年的国防合作计划。该文件被评价为两国国防体系历史上最大的联合计划。
-
-
----
-### 美国和伊朗之间又要爆发大规模冲突了吗？
-
-*2026-12-23 15:55｜Sherzod Isayev*
-
-波斯湾局势再度紧张。导弹和无人机袭击、与油轮相关的事件正在加剧霍尔木兹海峡的风险。在这种形势下，华盛顿呼吁在中东的本国公民加强防范措施，并警告军事冲突“可能非常迅速地升级”。
-
-
----
-### 丰田从美国召回14.6万辆混合动力汽车
-
-*2026-12-23 15:40｜Sherzod Isayev*
-
-日本“丰田汽车”公司因可能导致发动机意外熄火的缺陷，从美国召回146,819辆“Tundra”和“Sequoia”混合动力汽车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F20%2Fcc0c4e95901c6c607cbeb4db9bb2eeb6_low.png&q=75"></div><p align="center"><em>美国参议院禁止进口中国汽车至2042年</em></p>
 
 
 ---
@@ -238,14 +240,6 @@
 
 
 ---
-### 乌兹别克斯坦—哈萨克斯坦：战略伙伴与同盟关系将进一步巩固
-
-*2026-12-12 10:00｜Sherzod Isayev*
-
-哈萨克斯坦共和国驻乌兹别克斯坦特命全权大使叶拉利·图格扎诺夫访问了最高会议参议院。
-
-
----
 ### 乌兹别克斯坦—中国农业协议：20万头牛、40万只羊和3亿美元投资
 
 *2026-12-21 13:53｜Sherzod Isayev*
@@ -288,7 +282,7 @@
 
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -314,7 +308,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F15%2F52e158169df595cdcf33ed1252ee3e21_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/15/52e158169df595cdcf33ed1252ee3e21_low.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -324,7 +318,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -334,7 +328,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=800&ssl=1&quality=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -346,7 +340,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -419,6 +413,14 @@
 *2026-12-13 20:20｜Sherzod Isayev*
 
 值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
+
+
+---
+### 乌兹别克斯坦—哈萨克斯坦：战略伙伴与同盟关系将进一步巩固
+
+*2026-12-12 10:00｜Sherzod Isayev*
+
+哈萨克斯坦共和国驻乌兹别克斯坦特命全权大使叶拉利·图格扎诺夫访问了最高会议参议院。
 
 
 ---
