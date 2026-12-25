@@ -1,24 +1,24 @@
 ### Camilla misses traditional service at Sandringham due to flu
 
-*2026-12-25 11:27*
+*2026-12-25 13:25*
 
 Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
 
 
 ---
-### Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
+### Watch: Royals attend Christmas Day church service without Queen Camilla
 
-*2026-12-25 12:09*
+*2026-12-25 12:35*
 
-Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
+Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.
 
 
 ---
-### 'We're on constant combat alert': Unease near front line as ceasefire begins
+### Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
 
-*2026-12-24 20:56*
+*2026-12-25 13:03*
 
-Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
+Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
 
 
 ---
@@ -30,19 +30,19 @@ After the mildest Christmas morning on record, more temperature records are at r
 
 
 ---
-### Ignore talk of a divided society, Archbishop of Canterbury says
+### China threatens reprisals as Trump says he'll sign chip controls law
 
-*2026-12-25 12:09*
+*2026-12-25 12:50*
 
-Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
+Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 
 
 ---
-### Why the world's seemingly unshakeable powers may be more fragile than they look
+### Harry Potter fans and critics give their verdicts on new TV show
 
-*2026-12-25 00:02*
+*2026-12-25 13:00*
 
-Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 
 
 ---
@@ -54,35 +54,27 @@ How much attention did you pay to what happened in the world between January and
 
 
 ---
-### What it's like to work the Christmas shift - by those on the NHS front line
-
-*2026-12-25 00:06*
-
-We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
-
-
----
-### A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica
-
-*2026-12-25 02:05*
-
-Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
-
-
----
-### The Nairobi roundabout home to 50 churches
-
-*2026-12-25 00:09*
-
-The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
-
-
----
 ### How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas
 
 *2026-12-25 00:27*
 
 From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+
+---
+### 'We're on constant combat alert': Unease near front line despite ceasefire
+
+*2026-12-24 20:56*
+
+Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
+
+
+---
+### What it's like to work the Christmas shift - by those on the NHS front line
+
+*2026-12-25 00:06*
+
+We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
 
 
 ---
@@ -102,11 +94,35 @@ Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter 
 
 
 ---
+### Why the world's seemingly unshakeable powers may be more fragile than they look
+
+*2026-12-25 00:02*
+
+Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+
+
+---
 ### Hundreds brave wintery waters for Christmas Day dips
 
 *2026-12-25 12:21*
 
 Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
+
+
+---
+### Ignore talk of a divided society, Archbishop of Canterbury says
+
+*2026-12-25 12:09*
+
+Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
+
+
+---
+### Murder arrest after man found stabbed in Birmingham house
+
+*2026-12-25 12:23*
+
+The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
 
 
 ---
@@ -118,43 +134,11 @@ Alongside travel disruption, flood warnings were in place for coastal areas of t
 
 
 ---
-### Man, 18, dies after being hit by police car
-
-*2026-12-24 20:20*
-
-The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.
-
-
----
 ### 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling
 
 *2026-12-24 22:28*
 
 Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
-
-
----
-### Where's Santa? Trump answers kids' calls to Norad tracker
-
-*2026-12-24 22:55*
-
-The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-
-
----
-### Congo river floods kill dozens in Kinshasa
-
-*2026-12-24 23:14*
-
-Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-
-
----
-### Demand for cash jumps in Canada after cyber-attack warning
-
-*2026-12-24 19:16*
-
-Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
 
 
 ---

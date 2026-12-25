@@ -418,7 +418,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/tt.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Ftt.jpg&q=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 

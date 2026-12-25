@@ -114,28 +114,6 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
-### Barbarik gegar Zepp KL menerusi Periok Api Live
-
-*2026-12-24 12:30｜Ali Toupan Rajalee*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T182338.739.jpg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 24 Dis: Peminat muzik rock tempatan bakal disajikan dengan persembahan bertenaga Barbarik menerusi konsert Periok Api Live @ Zepp KL di Zepp Kuala Lumpur pada 29 Januari tahun depan.
-
-Konsert anjuran Pentas Barbarik Sdn. Bhd. itu diadakan bersempena pelancaran single terbaharu kumpulan berkenaan iaitu ‘Periok Api’.
-
-Lagu itu merupakan kesinambungan karya terdahulu mereka, ‘Peluru Cokelat’, sekali gus meneruskan naratif muzik Barbarik yang mengetengahkan mesej dan kritikan terhadap realiti kehidupan.
-
-Barbarik yang kini dalam persiapan menghasilkan album kedua turut merancang mempersembahkan dua lagu baharu daripada album berkenaan pada konsert itu, menjelang pelancaran album penuh yang disasarkan pada pertengahan 2027.
-
-Konsert berkenaan menampilkan barisan anggota Barbarik iaitu Jo Branko, Muss, Ainol dan Rozaimi yang akan mempersembahkan lagu daripada album sulung serta beberapa karya pilihan mereka.
-
-Persembahan itu turut diserikan dengan penampilan khas gitaris kumpulan rock legenda May, Abu, yang dijangka menambah kelainan kepada konsert berkenaan.
-
-Dalam perkembangan lain, Barbarik turut memperkenalkan kelab peminat rasmi mereka iaitu Rejim Barbarik (ORB), sebagai platform menghimpunkan peminat selain mengeratkan hubungan antara kumpulan itu dengan komuniti penyokongnya.- TVS
-
-
----
 ### Masyarakat di Batu Danau harus pelihara perpaduan, keharmonian
 
 *2026-12-24 13:47｜TVS*
@@ -166,7 +144,7 @@ Sehubungan itu, Jack mengajak seluruh masyarakat tanpa mengira kaum dan agama su
 
 *2026-12-24 18:30｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
 
 （古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
 
@@ -179,36 +157,6 @@ Sehubungan itu, Jack mengajak seluruh masyarakat tanpa mengira kaum dan agama su
 在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
 
 随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
-
-
----
-### Menteri Kabinet ucap selamat Hari Natal, tekankan nilai kemanusiaan
-
-*2026-12-24 13:02｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T210223.649.jpg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 24 Dis: Ahli Jemaah Menteri hari ini mengucapkan selamat menyambut Hari Natal kepada penganut Kristian, sambil mengingatkan kepentingan perpaduan dan nilai kemanusiaan dalam membina sebuah negara yang membangun.
-
-Menteri Sumber Manusia Datuk Seri R. Ramanan berkata sambutan Hari Natal membawa mesej kasih sayang, kedamaian, harapan dan solidariti sesama insan, nilai-nilai sejagat yang melangkaui batas agama, kaum dan budaya.
-
-“Malaysia dibina atas kekuatan perpaduan dalam kepelbagaian. Perbezaan antara kita bukanlah suatu jurang yang memisahkan, sebaliknya merupakan jambatan yang menghubungkan kita sebagai satu keluarga besar Malaysia.
-
-“Marilah kita terus menyemarakkan semangat solidariti, saling menghormati, meraikan kepelbagaian dan berdiri bersama dalam apa jua keadaan,” katanya menerusi hantaran di Facebook.
-
-Beliau berkata kekuatan sebenar sesebuah negara bukan hanya diukur melalui kemajuan ekonominya, tetapi juga melalui keutuhan perpaduan dan nilai kemanusiaan dalam kalangan rakyatnya.
-
-“Menjelang 2027, semoga kita terus melangkah seiring, memperkukuh persaudaraan dan membina sebuah Malaysia MADANI yang lebih harmoni, inklusif, makmur dan sejahtera untuk semua,” katanya.
-
-Menteri Digital Gobind Singh Deo berkata dalam meraikan perayaan Krismas, inilah peluang terbaik untuk mengeratkan kembali hubungan dengan insan tersayang, berkongsi detik-detik penuh kegembiraan dan mencipta kenangan indah yang akan kekal terpahat, tanpa mengira perbezaan jarak.
-
-“Dengan kemajuan teknologi digital, kini semakin mudah untuk kita terus berhubung. Marilah manfaatkan kemudahan ini untuk merapatkan hubungan, mengeratkan silaturahim dan menjadikan setiap detik lebih bermakna.
-
-“Buat seluruh rakyat Malaysia yang meraikan perayaan ini, semoga sambutan Krismas kali ini sarat dengan kasih sayang, kegembiraan dan kebersamaan bersama dengan insan tersayang,” katanya.
-
-Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) Hannah Yeoh turut mengucapkan Selamat Hari Natal kepada semua penganut Kristian.
-
-“Selamat Hari Natal kepada semua yang beragama Kristian … nikmatilah kebersamaan ini bersama-sama insan tersayang pada musim perayaan ini,” katanya. -TVS
 
 
 ---
@@ -233,6 +181,52 @@ Katanya, sepanjang operasi dijalankan, keadaan dilaporkan terkawal dengan cuaca 
 “Pemandu kenderaan perdagangan juga diingatkan supaya memastikan muatan dibawa dengan selamat dan tidak melebihi had yang dibenarkan,” ujarnya.
 
 Polis mengingatkan orang ramai bahawa keselamatan jalan raya merupakan tanggungjawab bersama demi memastikan setiap perjalanan berakhir dengan selamat.-TVS
+
+
+---
+### Kesetiaan kepada raja dan negara perlu atasi kepentingan politik - Penganalisis
+
+*2026-12-24 14:46｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/01/PIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 24 Dis: Prinsip Kesetiaan kepada Raja dan Negara perlu terus menjadi pegangan setiap pemimpin serta parti politik khususnya ketika Malaysia berdepan perkembangan yang memerlukan kebijaksanaan selain kematangan kepimpinan demi menjamin kestabilan.
+
+Penganalisis Politik dan Perunding Media Datuk Anbumani Balan berkata titah Yang di-Pertuan Agong Sultan Ibrahim mengenai kepentingan kestabilan Malaysia serta kesinambungan pentadbiran perlu difahami dalam konteks tanggungjawab bersama untuk memelihara kedaulatan institusi negara.
+
+Beliau berkata kesetiaan kepada Raja dan Negara bukan sekadar ungkapan dalam Rukun Negara sebaliknya ialah prinsip asas yang perlu diterjemahkan melalui tindakan, sikap serta tanggungjawab setiap individu khususnya ketika berdepan krisis politik.
+
+“Kesetiaan kepada Raja dan Negara tidak seharusnya bersifat selektif atau dipengaruhi kepentingan politik… Yang di-Pertuan Agong ialah institusi berperlembagaan yang perlu dihormati oleh semua pihak.
+
+“Apabila Seri Paduka Baginda menyampaikan titah berkaitan kestabilan negara, semua pemimpin perlu mengambil perhatian dan menilai tanggungjawab masing-masing terhadap kepentingan rakyat serta negara… ini bukan kali pertama negara berhadapan dengan situasi seperti ini,” menurutnya dalam kenyataan hari ini.
+
+Anbumani mengulas titah Seri Paduka Baginda hari ini agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal sehingga tamat tempoh ditetapkan.
+
+Beliau berkata dalam sistem demokrasi berparlimen, perbezaan pandangan dan persaingan politik ialah perkara biasa namun ia tidak seharusnya menyebabkan prinsip kesetiaan kepada institusi Raja-Raja Melayu serta kepentingan negara diketepikan.
+
+Menyentuh mengenai perkembangan politik semasa susulan keputusan Barisan Nasional menarik sokongan terhadap Kerajaan Perpaduan, Anbumani berkata semua pihak perlu membezakan antara pendirian politik parti dengan tanggungjawab yang lebih besar terhadap negara.
+
+Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ruang muhasabah kepada semua pemimpin untuk mengamalkan politik yang lebih matang, berhemah dan bertanggungjawab.
+
+“Raja dan negara adalah asas penyatuan rakyat Malaysia… kita mungkin berbeza dari segi kaum, agama, ideologi dan fahaman politik tetapi kesetiaan kepada Raja dan Negara perlu menyatukan kita,” katanya. -TVS
+
+
+---
+### 79 warga Indonesia dihantar pulang melalui ICQS Tebedu
+
+*2026-12-24 13:32｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-18.37.40.jpeg?w=800&ssl=1&quality=75"></div>
+
+SERIAN, 24 Dis: Seramai 79 warga negara Indonesia dari Depot Imigresen Semuja dihantar pulang ke negara asal melalui Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS) Tebedu, semalam.
+
+Menurut kenyataan JIM Sarawak, operasi pemindahan yang bermula pada jam 8 pagi itu dilaksanakan Jabatan Imigresen Malaysia (JIM) Sarawak menerusi jalan darat dengan kawalan serta pengiringan anggota imigresen.
+
+“Komandan Depot Imigresen Semuja, Muhammad Salman Jafri turut menyertai operasi berkenaan bersama anggota pengiring bagi memastikan proses pemindahan berjalan lancar, teratur dan terkawal.
+
+“Kesemua mereka diserahkan secara rasmi kepada wakil Konsulat Jeneral Republik Indonesia (KJRI), Dimas, dalam keadaan baik dan terkawal untuk urusan kepulangan ke negara asal,” kata kenyataan itu.
+
+Pelaksanaan pemindahan itu mencerminkan komitmen berterusan JIM Sarawak dalam memastikan pengurusan tahanan serta proses penghantaran pulang warga asing dilaksanakan dengan selamat dan mengikut prosedur serta peraturan imigresen yang berkuat kuasa.-TVS
 
 
 ---
@@ -300,7 +294,7 @@ Polis mengingatkan orang ramai bahawa keselamatan jalan raya merupakan tanggungj
 
 *2026-12-24 10:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着越来越多跨国企业进驻砂各领域，不仅进一步提升了砂投资吸引力，也为经济发展注入新动力。
 
@@ -370,34 +364,6 @@ Polis mengingatkan orang ramai bahawa keselamatan jalan raya merupakan tanggungj
 
 
 ---
-### Kesetiaan kepada raja dan negara perlu atasi kepentingan politik - Penganalisis
-
-*2026-12-24 14:46｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/01/PIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 24 Dis: Prinsip Kesetiaan kepada Raja dan Negara perlu terus menjadi pegangan setiap pemimpin serta parti politik khususnya ketika Malaysia berdepan perkembangan yang memerlukan kebijaksanaan selain kematangan kepimpinan demi menjamin kestabilan.
-
-Penganalisis Politik dan Perunding Media Datuk Anbumani Balan berkata titah Yang di-Pertuan Agong Sultan Ibrahim mengenai kepentingan kestabilan Malaysia serta kesinambungan pentadbiran perlu difahami dalam konteks tanggungjawab bersama untuk memelihara kedaulatan institusi negara.
-
-Beliau berkata kesetiaan kepada Raja dan Negara bukan sekadar ungkapan dalam Rukun Negara sebaliknya ialah prinsip asas yang perlu diterjemahkan melalui tindakan, sikap serta tanggungjawab setiap individu khususnya ketika berdepan krisis politik.
-
-“Kesetiaan kepada Raja dan Negara tidak seharusnya bersifat selektif atau dipengaruhi kepentingan politik… Yang di-Pertuan Agong ialah institusi berperlembagaan yang perlu dihormati oleh semua pihak.
-
-“Apabila Seri Paduka Baginda menyampaikan titah berkaitan kestabilan negara, semua pemimpin perlu mengambil perhatian dan menilai tanggungjawab masing-masing terhadap kepentingan rakyat serta negara… ini bukan kali pertama negara berhadapan dengan situasi seperti ini,” menurutnya dalam kenyataan hari ini.
-
-Anbumani mengulas titah Seri Paduka Baginda hari ini agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal sehingga tamat tempoh ditetapkan.
-
-Beliau berkata dalam sistem demokrasi berparlimen, perbezaan pandangan dan persaingan politik ialah perkara biasa namun ia tidak seharusnya menyebabkan prinsip kesetiaan kepada institusi Raja-Raja Melayu serta kepentingan negara diketepikan.
-
-Menyentuh mengenai perkembangan politik semasa susulan keputusan Barisan Nasional menarik sokongan terhadap Kerajaan Perpaduan, Anbumani berkata semua pihak perlu membezakan antara pendirian politik parti dengan tanggungjawab yang lebih besar terhadap negara.
-
-Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ruang muhasabah kepada semua pemimpin untuk mengamalkan politik yang lebih matang, berhemah dan bertanggungjawab.
-
-“Raja dan negara adalah asas penyatuan rakyat Malaysia… kita mungkin berbeza dari segi kaum, agama, ideologi dan fahaman politik tetapi kesetiaan kepada Raja dan Negara perlu menyatukan kita,” katanya. -TVS
-
-
----
 ### 砂元首：公仆须坚守廉正 提升行政效率
 
 *2026-12-24 10:36｜Wee Sing Chia*
@@ -450,7 +416,7 @@ Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ru
 
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
 
 
 ---
@@ -458,7 +424,7 @@ Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ru
 
 *2026-12-24 10:31｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg&q=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪促请砂人民积极提升科技能力，掌握专业技能，并拥有自主知识产权，确保科技发展所创造的经济价值，不再由他人掌控。
 
@@ -480,7 +446,7 @@ Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ru
 
 *2026-12-24 09:17｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg&q=75"></div>
 
 （古晋24日讯）古晋南市市政局捐赠5台链锯予砂消拯局，以加强消拯人员处理市区树木倒塌事故及清除危险树枝的能力，进一步保障民众安全。
 

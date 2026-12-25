@@ -1,6 +1,34 @@
+### 天氣轉冷無阻市民外出歡度聖誕節　多區市集人頭湧湧
+
+*2026-12-25 21:00*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882861_1_20261225211100.jpg?w=1200&ssl=1&quality=75"></div>
+
+天氣轉冷，無阻市民外出歡度節日。不少人穿著紅色或綠色衣物，又帶了聖誕頭飾、聖誕帽等。（施華駿攝）
+
+今日聖誕節，下午開始天氣轉冷，但無阻市民外出歡度節日。 不少人穿著紅色或綠色衣物，除了聖誕頭飾、聖誕帽外，很多小朋友化身聖誕老人，甚至裝扮成聖誕樹。 天氣轉冷，有出外慶祝的市民表示，已經做足準備。有市民說，穿著了羽絨，亦帶備厚外套，覺得天氣冷令節日氣氛更濃厚，感到十分開心。 在尖沙咀天星碼頭附近的小食店，負責人表示，生意比平常多，售賣的小食很受遊客歡迎。小食店已經預備製作奶茶的材料，可以製作熱奶茶應市，期望隨著天氣轉冷，生意會再增加。 多區都設有市集，其中西九市集全日都人頭湧湧，中環冬日小鎮的聖誕樹亦吸引很多市民影相留念。
+
+
+---
+### 商務部稱堅決反對美擬簽署出口管制法案　中方必將堅決反制
+
+*2026-12-25 20:47*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882859_1_20261225204759.jpg?w=1200&ssl=1&quality=75"></div>
+
+商務部說，中方堅定維護國家主權、安全、發展利益。（港台圖片）
+
+在北京，商務部回應美國總統特朗普表示，將會簽署《2026年出口管制現代化法案》，強調中方必將堅決反制，堅定維護國家主權、安全、發展利益。 新聞發言人說，中方已多次闡明嚴正立場，重申美國會推動的相關立法嚴重干涉他國主權，嚴重破壞國際經貿秩序，嚴重衝擊全球産供鏈穩定，嚴重阻礙科技普惠發展與良性競爭。相關立法如果實施，必將引發國際產供鏈的巨大震蕩和混亂，美方對此應承擔全部責任。 編輯︰張萬燕
+
+
+---
 ### 破邊洲段第二階段預約制約1740人預約　約550人爽約
 
 *2026-12-25 20:23*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882857_1_20261225211307.jpg?w=1200&ssl=1&quality=75"></div>
+
+漁護署表示，與早前試行預約制期間相比，爽約人數有所減少。（漁護署社交專頁）
 
 漁護署表示，今日約1740人預約到訪破邊洲段，實際到訪約1200人，約550人爽約，約730人在預約時段開始前24小時取消預約。署方說，與早前試行預約制期間相比，爽約人數有所減少。萬宜水庫東壩一帶的山徑同觀景台人流與預期相若，整體情況大致暢順，秩序良好。 署方表示，明天的破邊洲段預約已全日滿額。署方說，如公眾在預約後行程有變，應在預約時段開始前24小時取消，爽約者6個月內不可再預約。 漁護署表示，就早前有遊人在萬宜水庫副壩翻越水馬和鐵閘，署方已在相關位置設置顯眼警告牌並圍封，亦加強管理措施以減低意外風險。 截至今日下午5時，漁護署在西貢東郊野公園一共有5宗執法個案，包括亂拋垃圾及非法露營等。
 
@@ -42,7 +70,7 @@
 
 *2026-12-25 19:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882855_1_20261225201836.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882855_1_20261225201836.jpg?w=1200&ssl=1&quality=75"></div>
 
 習近平主持會議並發表重要講話。（央視新聞）
 
@@ -54,7 +82,7 @@
 
 *2026-12-25 19:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882854_1_20261225192008.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882854_1_20261225192008.jpg?w=1200&ssl=1&quality=75"></div>
 
 姜靜分析，國際品牌擴展出現策略轉變，從以往努力增加銷售點，轉變為在重點位置加大投資。（港台圖片）
 
@@ -66,7 +94,7 @@
 
 *2026-12-25 19:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882852_1_20261225190909.jpg&q=75"></div><p align="center"><em>海關檢獲的部分大麻花。（政府新聞處）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882852_1_20261225190909.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海關檢獲的部分大麻花。（政府新聞處）</em></p>
 
 海關一連兩日在機場偵破3宗涉及航空入境旅客的販毒案件，檢獲約18.4公斤懷疑大麻花，市值約390萬元，拘捕兩男一女。 3名被捕人均為內地旅客，他們昨日及今日均分別由泰國曼谷抵港，關員清關時在他們的手提行李發現懷疑大麻花。 首宗案件的被捕男子已被控以一項販運危險藥物罪。案件明日在九龍城裁判法院提堂。第二及第三宗案件仍在調查中。
 
@@ -76,7 +104,7 @@
 
 *2026-12-25 18:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882849_1_20261225191151.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882849_1_20261225191151.jpg?w=1200&ssl=1&quality=75"></div>
 
 在尖沙咀海傍，大批市民與親友外出歡度聖誕節。（鄧穎琳攝）
 
@@ -88,7 +116,7 @@
 
 *2026-12-25 18:02*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882846_1_20261225183741.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882846_1_20261225183741.jpg?w=1200&ssl=1&quality=75"></div>
 
 截至下午4時，本港出入境總數有近82萬人次，當中出境人次超過60萬。（郭志強攝）
 
@@ -100,11 +128,11 @@
 
 *2026-12-25 17:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882845_1_20261225175906.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882845_1_20261225175906.jpg?w=1200&ssl=1&quality=75"></div>
 
 大口環根德公爵夫人兒童醫院的醫護人員及義工向住院病童派發聖誕禮物，為病童帶來歡樂聖誕。（政府新聞處）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882845_2_20261225175906.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882845_2_20261225175906.jpg?w=1200&ssl=1&quality=75"></div>
 
 大口環根德公爵夫人兒童醫院舉行派對。（政府新聞處）
 
@@ -124,7 +152,7 @@
 
 *2026-12-25 17:03*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882842_1_20261225170329.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882842_1_20261225170329.jpg?w=1200&ssl=1&quality=75"></div>
 
 中方稱將繼續堅定支持古巴維護國家主權，反對外來干涉。（港台圖片）
 
@@ -136,7 +164,7 @@
 
 *2026-12-25 16:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882838_1_20261225162944.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882838_1_20261225162944.jpg?w=1200&ssl=1&quality=75"></div>
 
 上證指數收報3557點，跌25點，跌幅0.73%。（港台圖片）
 
@@ -148,7 +176,7 @@
 
 *2026-12-25 16:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882840_1_20261225174914.jpg&q=75"></div><p align="center"><em>寒冷天氣警告現正生效。（郭志強攝）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882840_1_20261225174914.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>寒冷天氣警告現正生效。（郭志強攝）</em></p>
 
 寒冷天氣警告現正生效。 衞生署表示，由於天氣寒冷，市民特別是重點人群包括長者、長期病患者、戶外工作人士、孕婦、嬰幼兒和兒童應採取適當措施，保障健康。 社署特別提醒長者注意保重身體，呼籲其親友和鄰居多關心及慰問體弱長者的身體狀況，尤其是獨居長者。有需要時可致電社署熱線求助，電話2343 2255。 勞工處提醒僱主，僱主應採取適當的預防措施，例如提醒須在戶外或偏遠地方工作的僱員穿著合適的禦寒衣物。僱員要留意天氣報告，如有不適，應盡快通知主管和看醫生。
 
@@ -158,11 +186,11 @@
 
 *2026-12-25 16:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882839_1_20261225175037.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882839_1_20261225175037.jpg?w=1200&ssl=1&quality=75"></div>
 
 有人小朋友打扮配合聖誕節目氣氛。（梁禎祥攝）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882839_2_20261225175940.jpg&q=75"></div><p align="center"><em>在皇崗口岸，出境人流不絕。（鄧穎琳攝）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882839_2_20261225175940.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在皇崗口岸，出境人流不絕。（鄧穎琳攝）</em></p>
 
 聖誕節不少市民外遊，入境處預計今日是陸路出境高峰期，出境人次約76萬9千。在皇崗口岸，出境人流不絕，有人盛裝打扮，有人帶聖誕帽，亦有人身穿印有聖誕老人及聖誕鹿的套裝出遊。 市民何小姐說，今年聖誕只有3日假期，約了朋友一行9人到深圳遊玩，打算帶小朋友參觀深圳科學技術館及世界之窗，預算花費3至5千元。 帶著兩名小朋友的林先生表示，早前已在中環感受聖誕氣氛，今日帶小朋友到中山與父親會合，計劃享受農家樂，體驗煨番薯、釣蝦等，相信花費較香港同類活動便宜一半。龔先生一家四日先到深圳打匹克球，因為心儀的酒店已預約爆滿，計劃今晚返港，之後再到廣州。 亦不少內地遊客說，來港感受聖誕氣氛。杭州旅客左小姐與朋友以深圳為中轉站，打算花數千元在港澳三日遊，聖誕節在香港遊玩。她說，香港及澳門的聖誕氛圍較內地濃厚，佈置更華麗。同行的王小姐說，在小紅書看到香港的聖誕樹很漂亮，所以選擇來港，形容首次來港感受好，口岸指示清晰，通關時間快，期望過關後，可以品嘗菠蘿包及飲奶茶。 與女朋友來港的廣州旅客梅先生表示，打算用大約兩千元去聖誕氣氛比較濃厚的地方拍照及食飯。
 
@@ -172,7 +200,7 @@
 
 *2026-12-25 16:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882837_1_20261225163224.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882837_1_20261225163224.jpg?w=1200&ssl=1&quality=75"></div>
 
 天文台下午4時20分發出寒冷天氣警告（郭志強攝）
 
@@ -192,7 +220,7 @@
 
 *2026-12-25 15:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882832_1_20261225154611.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882832_1_20261225154611.jpg?w=1200&ssl=1&quality=75"></div>
 
 衞生防護中心表示，男童在潛伏期內並無外遊，他的其中一名家居接觸者近日曾出現上呼吸道病徵。（港台圖片）
 
@@ -204,7 +232,7 @@
 
 *2026-12-25 15:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882830_1_20261225154733.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882830_1_20261225154733.jpg?w=1200&ssl=1&quality=75"></div>
 
 機場禁區內發生交通意外，9人受傷。 事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。
 
@@ -214,7 +242,7 @@
 
 *2026-12-25 14:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882828_1_20261225143933.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882828_1_20261225143933.jpg?w=1200&ssl=1&quality=75"></div>
 
 韓國海關一個旅客網上申報系統，懷疑遭受網絡攻擊，可能導致86萬名旅客的個人資料，包括姓名、出生日期、護照號碼前三位數字等外洩。 韓國關稅廳說，星期二發現系統有異常情況，懷疑黑客利用人工智能技術攻擊網上申報系統，已即時採取緊急安全措施予以阻止，正調查事故原因及實際影響範圍。 另外，日本數字相古川俊治表示，政府面向「個人編號卡」持有人設立的網站系統，遭到未經授權存取，大約30萬人的個人資料，包括個人編號可能外洩。 他說，相關部門本月19日檢測到有關系統遭到非法訪問，當日起切斷與外部的通信，並展開調查。作為預防措施，系統已暫停運作，遷居申報等部分服務目前無法使用。
 
@@ -224,7 +252,7 @@
 
 *2026-12-25 14:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882827_1_20261225142100.jpg&q=75"></div><p align="center"><em>阿根廷新增一宗漢坦病毒感染病例</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882827_1_20261225142100.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿根廷新增一宗漢坦病毒感染病例</em></p>
 
 阿根廷通報新增一宗漢坦病毒感染病例。 內烏肯省衛生部門表示，患者是一名年輕男子，本月19日出現發燒、呼吸困難、嘔吐、腹瀉和肌肉痛等病徵，22日入院，由於患者病情惡化，其後轉到省首府內烏肯市一間醫院繼續接受治療。 衛生部門正在調查患者的密切接觸者，目前有3人正在居家隔離，目前未有證據顯示患者與今年較早時「洪迪厄斯號」郵輪爆發的漢坦病毒疫情存在關連。
 
@@ -234,7 +262,7 @@
 
 *2026-12-25 13:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882826_1_20261225135213.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882826_1_20261225135213.jpg?w=1200&ssl=1&quality=75"></div>
 
 事發在星期五凌晨，一艘化學品運輸船與一艘成品油運輸船，在全羅南道珍島郡海域相撞。（路透社）
 
@@ -246,7 +274,7 @@
 
 *2026-12-25 13:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882825_1_20261225143117.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882825_1_20261225143117.jpg?w=1200&ssl=1&quality=75"></div>
 
 發展局與建造業議會在九龍灣的建造業零碳天地合辦「聖誕精靈村」，即日起至下月3日，市民可到場「打卡」。（發展局社交網站圖片）
 
@@ -266,7 +294,7 @@
 
 *2026-12-25 13:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882822_1_20261225131641.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882822_1_20261225131641.jpg?w=1200&ssl=1&quality=75"></div>
 
 歐振興表示，聯交所建議將GEM併入主板，可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升。（港台圖片）
 
@@ -278,7 +306,7 @@
 
 *2026-12-25 12:54*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882821_1_20261225125409.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882821_1_20261225125409.jpg?w=1200&ssl=1&quality=75"></div>
 
 迪亞斯卡內爾說，美國的軍事威脅持續，因此古巴必須不斷完善國防工作，保持戰備狀態。（路透社資料圖片）
 
@@ -290,7 +318,7 @@
 
 *2026-12-25 12:53*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882820_1_20261225130916.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882820_1_20261225130916.jpg?w=1200&ssl=1&quality=75"></div>
 
 海關檢獲的懷疑受管制屬瀕危物種的活龜。（政府新聞處）
 
@@ -302,7 +330,7 @@
 
 *2026-12-25 12:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882819_1_20261225123303.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882819_1_20261225123303.jpg?w=1200&ssl=1&quality=75"></div>
 
 日本政府通過2027財政年度預算案，其中防衛預算超過13萬億日圓，創新高。 日本政府星期五舉行內閣會議，敲定預算案，其中防衛預算增加超過48%，將主要用作應對運用人工智能或無人機等新型作戰方式。 另外預留4.5萬億日圓用作應對突發事態的預備預算，其中3萬億日圓會劃入新設的「國際形勢等應對預備預算」，以應對中東局勢等。 中方早前回應日本2027年度防衛預算案時，外交部發言人郭嘉昆表示，日本防衛費已經連續14年增長，日本不斷強化進攻性軍事力量，嚴重背離日方承諾的「專守防衛」原則，嚴重違背日方應遵守的國際義務，嚴重挑戰戰後國際秩序、威脅地區和平穩定，呼籲國際社會高度警惕、共同遏止日本「再軍事化」。
 
@@ -312,7 +340,7 @@
 
 *2026-12-25 11:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882817_1_20261225114811.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882817_1_20261225114811.jpg?w=1200&ssl=1&quality=75"></div>
 
 深證成份指數半日報10358點，跌119點，跌幅1.14%。創業板指數報2204點，跌33點，跌幅1.52%。（港台圖片）
 
@@ -324,7 +352,7 @@
 
 *2026-12-25 11:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882816_1_20261225114351.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882816_1_20261225114351.jpg?w=1200&ssl=1&quality=75"></div>
 
 強烈季候風信號生效。天文台說，受冷鋒相關的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台在特別天氣提示中說，由於風勢頗大，空曠地方、特別是高地風寒效應明顯，明日稍後至星期日高地氣溫更有機會接近冰點，市民尤其是計劃進行戶外活動人士應留意天氣變化，做足禦寒準備。 此外，受天文大潮及季候風的共同影響，預料本港今明兩晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。
 
@@ -334,7 +362,7 @@
 
 *2026-12-25 11:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882815_1_20261225122129.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882815_1_20261225122129.jpg?w=1200&ssl=1&quality=75"></div>
 
 東壩破邊洲段由今日起實施第二階段預約制，並引入新措施。（伍思平攝）
 
@@ -346,7 +374,7 @@
 
 *2026-12-25 11:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882814_1_20261225112755.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882814_1_20261225112755.jpg?w=1200&ssl=1&quality=75"></div>
 
 關日華指出，近期副流感及呼吸道合胞病毒等個案都增加，如果市民同時間感染幾種病毒，會加重病情，容易引起併發症。（港台圖片）
 
@@ -358,7 +386,7 @@
 
 *2026-12-25 11:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882806_1_20261225094712.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882806_1_20261225094712.jpg?w=1200&ssl=1&quality=75"></div>
 
 塞爾維亞本月中旬發生炸藥廠爆炸事故，俄羅斯被指涉及背後策劃，俄方否認指控。（路透社資料圖片）
 
@@ -1093,27 +1121,3 @@ SpaceX首次承認，曾經在10月對烏克蘭使用星鏈衛星互聯網服務
 馬會表示，將於12月28日星期一凌晨5時30分至上午7時30分，進行系統提升，期間多項服務暫停。（港台圖片）
 
 香港賽馬會表示，將於12月28日星期一凌晨5時30分至上午7時30分，進行系統提升，期間多項服務暫停。 當中投注、賠率及資訊更新、轉賬、投注戶口管理、網上開戶服務、HKJC TV應用程式、HKJC網上客戶中心、馬場公眾設施及投注站訂座、電話投注及1886電話投注自動服務，賽馬會「優越」計劃均暫停服務。 顧客如有需要可提前進行網上或現金存款及提款，亦可留意馬會網頁最新公布或致電1817或1818查詢。
-
-
----
-### 34歲男子感染猴痘　情況穩定
-
-*2026-12-24 17:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882734_1_20261224172434.jpg&q=75"></div>
-
-中心表示，根據病人提供資料，他在潛伏期內曾於本港與兩名陌生人士有高風險性接觸。（港台圖片）
-
-一名男子感染猴痘，目前情況穩定，正接受隔離治療。 衞生防護中心表示，這名34歲獨居男子，本月16日起發燒及出現皮疹。他之後到瑪嘉烈醫院急症室求診，獲安排留院接受治療。臨床樣本經中心公共衞生化驗服務處化驗後，證實對猴痘病毒呈陽性反應。 中心說，根據病人提供的資料，他在潛伏期內曾於本港與兩名陌生人士有高風險性接觸。中心正繼續就個案進行流行病學調查，亦會將個案通報世界衞生組織。
-
-
----
-### 規管夾公仔機等條例草案刊憲　將在生效日起設18個月適應期
-
-*2026-12-24 16:44*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882732_1_20261224164922.jpg&q=75"></div>
-
-民政及青年事務局發言人表示，夾公仔機等涉及博彩元素的遊戲，有「以小博大」的特性，可能令人成癮，須受到適當規管。（港台圖片）
-
-《2026年賭博及公眾娛樂場所法例（雜項修訂）條例草案》刊憲。 《條例草案》旨在修訂相關法例，理順有獎娛樂遊戲牌照規管制度，使有博彩元素及成癮風險的有獎娛樂博彩遊戲，包括市面現時經營的夾公仔機，受到適當規管，同時保障公眾安全。 民政及青年事務局發言人表示，夾公仔機等涉及博彩元素的遊戲，有「以小博大」的特性，可能令人成癮，須受到適當規管。《條例草案》釐清了規管有獎娛樂博彩遊戲的制度框架，訂明清晰的發牌要求，以建立公平的營商環境讓合規經營者公平競爭，亦有助業界健康發展。 發言人又說，《條例草案》獲通過後，經營有獎娛樂博彩遊戲須申領有獎娛樂遊戲牌照，該牌照規管博彩元素及成癮風險。另外，如在公眾地方營運有獎娛樂博彩遊戲，也需要申領公眾娛樂場所牌照，該牌照處理建築物結構、消防、通風設備、衞生及人流管制等處所安全事宜。 政府計劃於《條例草案》獲通過後，在生效日起設立為期18個月的行政適應期，讓夾公仔機營運者有足夠時間申領牌照。為便利營商，民政事務總署轄下的牌照事務處會設立一站式服務窗口，同時接收有獎娛樂遊戲牌照及公眾娛樂場所牌照的申請，以簡化申請程序。 《條例草案》將於明年1月6日提交立法會首讀。

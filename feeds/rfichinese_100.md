@@ -1,46 +1,48 @@
-### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
+### 要闻解说 - 特朗普：将在未来几周决定是否对古巴军事干预
 
-*2026-12-25 12:03｜古莉*
+*2026-12-25 13:07｜更新：2026-12-25 13:11｜艾米*
 
-在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
-发表时间： 25/12/2026 - 13:03
+发表时间： 25/12/2026 - 14:07
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
+古巴和美国是长期的敌对关系，华盛顿几十年来一直致力于破坏古巴共产主义政府的稳定。今年1月，美国特种部队抓获委内瑞拉总统马杜罗，让对哈瓦那军事行动的威胁再次浮出水面。几个月来，特朗普及其内阁成员不断升级对古巴领导人的威胁，声称哈瓦那政府垮台只是时间问题。美古关系正处于数十年来的最低点。总统特朗普认为古巴对美国安全构成威胁，甚至曾多次提出“吞并”古巴的可能性。但他最近的言论似乎排除了在年底前进行干预的可能性。
 
-2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
 
-乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
+2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。 © Nathan Howard / Reuters
 
-作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
+特朗普上周宣称，未来两年内，甚至可能“更早”，古巴将发生“非常壮观且积极的事情”。周四在平安夜接受NBC新闻电话采访时，就此问题最新的表态是，他将在“未来几周内”决定美国是否对古巴进行军事干预。周四傍晚，在佛罗里达州海湖庄园，当记者就此事提问时，他说美国国务卿鲁比奥“已经与古巴方面进行了多次磋商”。特朗普说：“我们不知道他们是否在制造武器或其他什么东西，但我们会查明这一点。” 特朗普强调，不希望古巴拥有武器。拥有一支对美国构成哪怕是最轻微威胁的军队。但并未就古巴方面的情况做进一步说明。
 
-俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
+鲁比奥的父母是古巴移民，他在特朗普内阁任职期间一直将古巴问题作为关注重点。最近被问及古巴何时才能发生变化时，鲁比奥曾说，问题在于古巴领导层需要多久才能决定做出改变。他说：“我们希望他们现在就行动。我们将尽一切努力加快这一进程。”
 
-乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
+NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计划。据船舶追踪网MarineTraffic显示，一艘大型美国军舰至少从周三起就在古巴海岸20公里范围内航行。美国军方周二也宣布正在古巴附近海域进行 军事演习 。但当被问及是否会有更多部队前往关塔那摩基地时，匿名的五角大楼官员表示，调动美军进行训练是“维持军事战备的常规做法”。这位五角大楼官员拒绝就任何潜在的未来行动发表评论，但表示国防部“随时准备执行”特朗普总统下达的任何任务。
 
-该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
+美国官员称无法透露将在关塔纳摩海军基地部署多少兵力。但他表示，军事演习与美国在拉丁美洲打击贩毒集团的军事行动有关。自2025年9月以来，针对疑似贩毒船只的一系列袭击已造成至少257人死亡，这些人被特朗普政府称为“毒品恐怖分子”。
 
-菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
+这位官员还表示，目前尚未就对古巴采取任何军事行动做出任何决定。他指出，唯一可以肯定的是， 未来几周和几个月内，经济制裁以及关于古巴政府政策必然发生全面改变的言论将会持续升级。
 
-他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
+马杜罗下台后，美国已经对古巴实施了严厉的石油封锁，美国官员声称此举旨在几个月内推翻古巴政府，但这个目标并未达到，但让民众的生活异常艰难。
 
-法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
+自今年1月以来，石油封锁和油价飙升，导致该国900万居民中的绝大多数人精疲力竭、失业，而且经常挨饿。公共交通状况糟糕透顶，许多医院被迫在没有电力供应和药品短缺的情况下运转。
 
-乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
+联合国称美国的燃料封锁是非法的，并多次警告说，随着电力、水和食品供应的减少，人道主义危机正在加剧。
 
-俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
+美国驻哈瓦那大使馆尚未对此事作出回应。特朗普总统的政府，将古巴岛上的局势归咎于古巴政府。
 
-泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
+对于此前特朗普曾多次提出“吞并”古巴的可能性，古巴总统米格尔·迪亚斯-卡内尔誓言，任何潜在的侵略者都将面临“人间地狱”般的待遇。他还敦促白宫不要低估古巴人民的爱国情怀和捍卫国家主权的决心，因为这一“错误”可能“导致血腥而令人痛惜的后果”。古巴总统府周四在X网站上发布了总统卡内尔身着军装的照片。卡内尔本人在另一篇帖子中表示：“我们已经达到了高度战备水平，但我们必须继续加强备战。”
 
-此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
+古巴居民们普遍关注社交媒体上有关干预行动的传言，并表示对此感到不知所措。美联社记者报道称，在哈瓦那的街头，昔日的欢乐、喧闹的音乐和五彩缤纷的熙攘已然消失，取而代之的是忧虑的面孔和无尽的排队买食物的队伍。停电、缺水、缺药、缺气每天都在考验着人们的韧性。当地居民年底的圣诞和新年节日季也没有什么好庆祝的。
 
-但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
+联合国秘书长安东尼奥·古特雷斯周三对针对古巴日益激烈的言辞表示“深切关注”。
 
-克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
+11月，美国首次对中国企业实施新一轮制裁，指控它们向古巴军方提供电子设备和其他安保装备。中国当时谴责这些制裁，认为其非法，并谴责美国企图“破坏”中古合作。
 
-他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
+中国周五敦促美国“立即”停止对古巴的军事干预威胁，并承诺将继续“坚定支持”古巴捍卫国家主权，反对任何侵犯其主权的行为。
 
-標籤：乌克兰战争、俄罗斯、乌克兰、国际
+古巴外交部周五表示，特立尼达和多巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，特立尼达和多巴哥成为最新一个与这个共产岛国断交的国家。
+
+標籤：地缘政治、美洲、要闻解说
 
 
 ---
@@ -104,6 +106,82 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 
 ---
+### 俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆
+
+*2026-12-25 13:05｜更新：2026-12-25 13:06｜古莉*
+
+克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。
+
+发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
+
+这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
+
+俄罗斯当局宣布，克里米亚大桥公路交通已于周五恢复，此前因乌克兰的袭击，该桥自11月起一直处于封闭状态。克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，该桥多次遭乌克兰袭击。
+
+周五，俄罗斯副总理马拉特·胡斯努林在Telegram上表示：“今天上午，克里米亚大桥的公路交通已恢复”。
+
+据俄罗斯交通部的一份声明称，经安全检查后，轻型汽车、摩托车和客运小巴可通行该桥，但卡车、电动汽车和混合动力车被禁止通行。
+
+克里米亚大桥由总统弗拉基米尔·普京于2018年主持通车，自2022年俄罗斯发动军事进攻以来，该桥多次遭到乌克兰袭击，尤其是11月期间。
+
+11月的袭击导致该桥的公路交通中断——主跨坍塌入海——并严重扰乱了这座全长19公里的桥梁上的列车运行。
+
+上周，乌克兰再次袭击了这座大桥，导致列车运行受阻。
+
+乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
+
+標籤：乌克兰战争、俄罗斯、国际
+
+
+---
+### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
+
+*2026-12-25 12:03｜古莉*
+
+在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
+
+发表时间： 25/12/2026 - 13:03
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
+
+2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
+
+乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
+
+作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
+
+俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
+
+乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
+
+该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
+
+菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
+
+他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
+
+法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
+
+乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
+
+俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
+
+泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
+
+此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
+
+但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
+
+克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
+
+他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
+
+標籤：乌克兰战争、俄罗斯、乌克兰、国际
+
+
+---
 ### 世卫组织：中国公布三例MERS病毒检测结果 已召集独立专家小组审查
 
 *2026-12-25 10:27｜更新：2026-12-25 12:17｜艾米*
@@ -112,7 +190,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 11:27 更改时间： 25/12/2026 - 13:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
 
 目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。 © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -226,7 +304,7 @@ Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine �
 
 发表时间： 25/12/2026 - 10:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ab9faee-0042-11f2-ae12-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26357329822226.jpg&q=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ab9faee-0042-11f2-ae12-dda51d11c6f2/w:1024/p:16x9/AP26357329822226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
 
 Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
 
@@ -240,69 +318,23 @@ Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (
 
 
 ---
-### 圣诞玩具：中国依旧主导法国市场
+### 俄国飞弹疑似侵犯芬兰领空　欧盟谴责鲁莽挑衅
 
-*2026-12-25 08:40｜更新：2026-12-25 12:37｜夏榕*
+*2026-12-25 13:02｜RFI - 法国国际广播电台*
 
-法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
+（法新社布鲁塞尔25日电） 在芬兰指控俄罗斯侵犯其领空后，欧盟外交和安全政策高级代表卡拉斯（Kaja Kallas）今天谴责俄方做出「鲁莽的挑衅行为」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F526b59d8-fe2d-11f1-aa72-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-0859-1.jpeg&q=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+将 RFI 添加到 Google 收藏夹中
 
-Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
+以便在搜索结果中优先显示 RFI 的内容。
 
-这篇报道开头写道，拼图、娃娃以及各类拼装和桌面游戏并未受经济危机影响：2025年玩具销量创下纪录，使法国成为欧洲最具活力的市场。「在消费者对授权IP、收藏和拼装类玩具的强烈热情带动下，游戏和玩具市场经历了非同寻常的一年」，Circana咨询公司全球玩具市场专家弗雷德里克·图特（Frédérique Tutt）在一份介绍「2025年法国游戏和玩具市场创纪录增长」的新闻公报中评论道。该公报于今年一月发布。
+法新社报导，芬兰总统史塔布（Alexander Stubb）在记者会上指出：「12月23日星期三侵犯我国领空的物体，极有可能是俄罗斯KH-101巡弋飞弹，且内含炸药。」
 
-此外，「大儿童」（kidultes）市场，即12岁以上的青少年和成年人群体，也大获成功。
+卡拉斯则在社群平台X发文表示：「芬兰迅速且果断的应对，展现芬兰及北大西洋公约组织（NATO）保持警戒，准备好捍卫盟国领土。」
 
-自新冠疫情以来，该行业几乎持续增长。根据Circana应行业制造商和专业零售商要求提供的最新数据，2026年该市场规模预计将突破50亿欧元：11月初的销售额同比增长11%，两年增长22%。这一势头能否在圣诞季得到延续仍有待观察，圣诞季占全年营业额的43%。
-
-报道认为，在这些令人振奋的数字背后，是一个不那么光鲜的现实：一个正受到亚洲制造商竞争冲击的脆弱产业。「法国制造」如今仅剩4700名从业人员。这一数字近年来保持稳定，但远低于80年代去工业化大规模启动之前的6万人。据Circana数据，2025年法国本土制造的玩具仅占国内市场14%的份额。
-
-报道续指，要知道主要进口国来自哪里，需要从欧洲层面看数据。欧洲统计局（Eurostat）在12月23日发布的一篇文章中详细说明：「中国当年是欧盟遥遥领先的第一大玩具供应国，占欧盟玩具进口的79%（价值60亿欧元），其次是越南（6%，即5亿欧元）和英国（3%，即2亿欧元）」。
-
-《解放报》解析，这一压倒性的比重，或许还因为中国电商平台Temu和Shein等线上购物平台大获成功而被低估了：它们以小额包裹的形式，直接以低价将货物送达消费者手中。今年，欧盟加强了关税政策，对不超过150欧元的包裹按每类产品征收3欧元的固定关税。自11月起，还需额外缴纳每类商品2欧元的欧盟处理费。
-
-但行业专业人士在年初发布的另一份公报中谴责道：「不正当竞争的问题依然完全没有解决：一些经营者不按时缴纳关税和增值税，使用非法营销手段，用不符合标准的大量低价产品充斥市场，而且其生态模式与我们所有的环保承诺背道而驰。」
-
-报道最后提及，2026年5月，欧盟对Temu处以2亿欧元罚款，理由是其允许向欧洲消费者销售非法产品，其中包括危险的婴儿玩具和有缺陷的充电器。11月17日，欧盟委员会再度发出警告，认定Temu未履行其义务，即未采取措施打击其平台上销售的非法产品。
-
-標籤：中国、法国
-
-
----
-### 九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主
-
-*2026-12-25 07:51｜更新：2026-12-25 07:54｜台北特约记者 陈筱涵*
-
-全台湾22县市新任首长 在25日同步宣誓就职，这次有14个县市换人接棒、8县市连任，六都中有四都易主。国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
-
-发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0577e850-0038-11f2-813f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26332173521427-1.jpg&q=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
-
-A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
-
-除了庆祝圣诞节与行宪纪念日以外，25 日更是全台湾22县市新任首长同步宣誓就职日。在九合一地方大选后，地方版图重洗，这次有14个县市换人接棒、8县市连任，六都中有四都易主。新北市由侯友宜交棒给李四川，台中市由卢秀燕交给何欣纯，台南市由黄伟哲交给陈亭妃，高雄市则由赖瑞隆接任。
-
-赖清德总统在平安夜表示，感谢所有参与投票、监票的国人，选务工作人员以及维护治安的警察，让台湾再次完成民主选举。地方是国家治理的基础，也是全社会防卫韧性工作的第一线，中央政府会和各县市政府团结合作，一起守护人民安全。
-
-另外，不少县市长都在社群媒体发文分享任内心路历程。卢秀燕表示，谢谢287万台中市民。陈其迈则感谢表示，高雄永远是我们心系的故乡。侯友宜提及，无论从哪种视野，我都会继续关心新北市。
-
-根据中央选举委员会资料，国民党拿下11席县市长、民进党10席、无党籍1席，全台共有8个县市政党轮替，其中6县市由蓝转绿、1县市由绿转蓝、1县市由白转蓝。
-
-民进党部表示，这次选举中10位县市长已准备就绪，将即刻上工，全力以赴，一起打造台湾好生活。
-
-国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
-
-另外，国民党也质疑，在地方公职人员宣誓就职日，却至少有16名当选人仍在看守所，包括13名县市议员、3名乡镇长，案件涉及贿选、诈领助理费及光电弊案。
-
-选举期间备受瞩目的台北市长选战，由蒋万安连任展开第二任期。蒋万安在就职时表示，未来4年必须继续推动延续性的重大政策。且市府应从市民体验出发，将重新检视及优化各项市政服务。除了既有派工及进度追踪机制，也应研议运用AI提升案件分派精准度，减少第一线公务人员确认权责及转介的时间。
-
-22县市也将同时在25日举行议员就职与正副议长选举，双北与高雄等焦点战局已陆续出炉。国民党在六都拿下台北、新北、桃园、台中4席议长，但在彰化县与基隆市则出现分裂或退党跑票挫败。
-
-標籤：台湾、选举、政治、港台
+她提及：「任何对芬兰安全构成的威胁，都与我们所有人息息相关，赫尔辛基可以仰赖我们全力支持。」
 
 
 ---
@@ -388,19 +420,69 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 
 ---
-### 美国施压之际　古巴称千里达及托巴哥断交
+### 圣诞玩具：中国依旧主导法国市场
 
-*2026-12-25 07:02｜RFI - 法国国际广播电台*
+*2026-12-25 08:40｜更新：2026-12-25 12:37｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。
 
-（法新社古巴25日电） 古巴外交部今天表示，千里达及托巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，千里达及托巴哥成为最新一个与这个共产岛国断交的国家。
+发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
 
-将 RFI 添加到 Google 收藏夹中
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
 
-以便在搜索结果中优先显示 RFI 的内容。
+Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
 
-古巴外交部在声明中表示：「古巴断然反对千里达及托巴哥共和国政府这项恶劣且毫无正当理由的断交决定，此举反映出…对美国政策的完全屈从。」
+这篇报道开头写道，拼图、娃娃以及各类拼装和桌面游戏并未受经济危机影响：2025年玩具销量创下纪录，使法国成为欧洲最具活力的市场。「在消费者对授权IP、收藏和拼装类玩具的强烈热情带动下，游戏和玩具市场经历了非同寻常的一年」，Circana咨询公司全球玩具市场专家弗雷德里克·图特（Frédérique Tutt）在一份介绍「2025年法国游戏和玩具市场创纪录增长」的新闻公报中评论道。该公报于今年一月发布。
+
+此外，「大儿童」（kidultes）市场，即12岁以上的青少年和成年人群体，也大获成功。
+
+自新冠疫情以来，该行业几乎持续增长。根据Circana应行业制造商和专业零售商要求提供的最新数据，2026年该市场规模预计将突破50亿欧元：11月初的销售额同比增长11%，两年增长22%。这一势头能否在圣诞季得到延续仍有待观察，圣诞季占全年营业额的43%。
+
+报道认为，在这些令人振奋的数字背后，是一个不那么光鲜的现实：一个正受到亚洲制造商竞争冲击的脆弱产业。「法国制造」如今仅剩4700名从业人员。这一数字近年来保持稳定，但远低于80年代去工业化大规模启动之前的6万人。据Circana数据，2025年法国本土制造的玩具仅占国内市场14%的份额。
+
+报道续指，要知道主要进口国来自哪里，需要从欧洲层面看数据。欧洲统计局（Eurostat）在12月23日发布的一篇文章中详细说明：「中国当年是欧盟遥遥领先的第一大玩具供应国，占欧盟玩具进口的79%（价值60亿欧元），其次是越南（6%，即5亿欧元）和英国（3%，即2亿欧元）」。
+
+《解放报》解析，这一压倒性的比重，或许还因为中国电商平台Temu和Shein等线上购物平台大获成功而被低估了：它们以小额包裹的形式，直接以低价将货物送达消费者手中。今年，欧盟加强了关税政策，对不超过150欧元的包裹按每类产品征收3欧元的固定关税。自11月起，还需额外缴纳每类商品2欧元的欧盟处理费。
+
+但行业专业人士在年初发布的另一份公报中谴责道：「不正当竞争的问题依然完全没有解决：一些经营者不按时缴纳关税和增值税，使用非法营销手段，用不符合标准的大量低价产品充斥市场，而且其生态模式与我们所有的环保承诺背道而驰。」
+
+报道最后提及，2026年5月，欧盟对Temu处以2亿欧元罚款，理由是其允许向欧洲消费者销售非法产品，其中包括危险的婴儿玩具和有缺陷的充电器。11月17日，欧盟委员会再度发出警告，认定Temu未履行其义务，即未采取措施打击其平台上销售的非法产品。
+
+標籤：中国、法国
+
+
+---
+### 九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主
+
+*2026-12-25 07:51｜更新：2026-12-25 07:54｜台北特约记者 陈筱涵*
+
+全台湾22县市新任首长 在25日同步宣誓就职，这次有14个县市换人接棒、8县市连任，六都中有四都易主。国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
+
+发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0577e850-0038-11f2-813f-c96e65c7c051/w:1024/p:16x9/AP26332173521427-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
+
+A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
+
+除了庆祝圣诞节与行宪纪念日以外，25 日更是全台湾22县市新任首长同步宣誓就职日。在九合一地方大选后，地方版图重洗，这次有14个县市换人接棒、8县市连任，六都中有四都易主。新北市由侯友宜交棒给李四川，台中市由卢秀燕交给何欣纯，台南市由黄伟哲交给陈亭妃，高雄市则由赖瑞隆接任。
+
+赖清德总统在平安夜表示，感谢所有参与投票、监票的国人，选务工作人员以及维护治安的警察，让台湾再次完成民主选举。地方是国家治理的基础，也是全社会防卫韧性工作的第一线，中央政府会和各县市政府团结合作，一起守护人民安全。
+
+另外，不少县市长都在社群媒体发文分享任内心路历程。卢秀燕表示，谢谢287万台中市民。陈其迈则感谢表示，高雄永远是我们心系的故乡。侯友宜提及，无论从哪种视野，我都会继续关心新北市。
+
+根据中央选举委员会资料，国民党拿下11席县市长、民进党10席、无党籍1席，全台共有8个县市政党轮替，其中6县市由蓝转绿、1县市由绿转蓝、1县市由白转蓝。
+
+民进党部表示，这次选举中10位县市长已准备就绪，将即刻上工，全力以赴，一起打造台湾好生活。
+
+国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
+
+另外，国民党也质疑，在地方公职人员宣誓就职日，却至少有16名当选人仍在看守所，包括13名县市议员、3名乡镇长，案件涉及贿选、诈领助理费及光电弊案。
+
+选举期间备受瞩目的台北市长选战，由蒋万安连任展开第二任期。蒋万安在就职时表示，未来4年必须继续推动延续性的重大政策。且市府应从市民体验出发，将重新检视及优化各项市政服务。除了既有派工及进度追踪机制，也应研议运用AI提升案件分派精准度，减少第一线公务人员确认权责及转介的时间。
+
+22县市也将同时在25日举行议员就职与正副议长选举，双北与高雄等焦点战局已陆续出炉。国民党在六都拿下台北、新北、桃园、台中4席议长，但在彰化县与基隆市则出现分裂或退党跑票挫败。
+
+標籤：台湾、选举、政治、港台
 
 
 ---
@@ -444,7 +526,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 ---
 ### 美国收紧移民退税资格 H-1B工作签证受影响
 
-*2026-12-24 18:01*
+*2026-12-24 18:01｜华盛顿特约记者 陈米亚*
 
 美国总统特朗普（Donald Trump）政府进一步收紧非公民领取联邦福利的资格。
 
@@ -481,6 +563,8 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 根据新规，措施将于2027年2月22日正式生效，但适用于2026年12月23日或之后结束的课税年度。国税局计划推出新的Schedule 3-A报税附表，要求申领相关抵免的纳税人申报移民身分，并在伪证罪刑罚约束下确认符合资格。
 
 新规依据特朗普政府对1996年福利法例的解释制定。美国司法部于2025年11月发表相关法律意见后，财政部及国税局认为，不符合资格的非公民不应领取联邦公共福利，税务抵免中超出应缴税款的退款亦属于这类福利。不过，纽约大学法学院税法中心去年10月曾质疑，政府的解释与美国长期以来的税务法律制度存在冲突。
+
+標籤：美国、经济、移民、政治
 
 
 ---
@@ -566,7 +650,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 19:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9bf527e0-1204-11ea-80ac-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fterres_rares_rfi_0.jpg&q=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9bf527e0-1204-11ea-80ac-005056a99247/w:1024/p:16x9/terres_rares_rfi_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
 
 存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
 
@@ -602,7 +686,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -634,7 +718,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 24/12/2026 - 22:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03e7bd64-fd8e-11f1-96f1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmiami-01.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/03e7bd64-fd8e-11f1-96f1-216aed18483f/w:1024/p:16x9/miami-01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
 
@@ -664,7 +748,7 @@ Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc T
 
 发表时间： 24/12/2026 - 22:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa1d744c0-ffde-11f1-a15d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fdonald-trump-g20-doral-2026-ca04e7-0-1x.jpeg&q=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a1d744c0-ffde-11f1-a15d-216aed18483f/w:1024/p:16x9/donald-trump-g20-doral-2026-ca04e7-0-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
 
 Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba AFP - OLI SCARFF
 
@@ -692,7 +776,7 @@ Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle inter
 
 发表时间： 24/12/2026 - 22:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8673b5cc-f86a-11f1-8bb3-67d163873a02%2Fw%3A1024%2Fp%3A16x9%2FAP26348665517885.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8673b5cc-f86a-11f1-8bb3-67d163873a02/w:1024/p:16x9/AP26348665517885.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -714,6 +798,102 @@ Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận B
 
 
 ---
+### 第二次播音 19:00 - 20:00（北京时间） - 第二次播音 2026年12月25日 北京时间19点-20点
+
+*2026-12-25 13:33｜更新：2026-12-25 13:34｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
+
+第二次播音 2026年12月25日 北京时间19点-20点
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
+
+Studio phát thanh RFI. © RFI/Sébastien Bonijol
+
+第二次播音 2026年12月24日 北京时间19点-20点
+
+第二次播音 2026年12月23日 北京时间19点-20点
+
+第二次播音 2026年12月22日 北京时间19点-20点
+
+第二次播音 2026年12月20日 北京时间19点-20点
+
+標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
+
+
+---
+### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月25日第一次播音 北京时间6点至7点
+
+*2026-12-24 21:36*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+
+第一次播音 北京时间 06:00-07:00 RFI
+
+標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
+### 要闻分析 - 圣诞节前后悲喜交加的世界
+
+*2026-12-24 19:58｜肖曼*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
+
+发表时间： 24/12/2026 - 20:58
+
+当世界各地的人们迎接基督教圣诞节到来之际，世界各地继续上演悲喜交加的一幕幕。在离地球表面遥远的国际太空站（International Space Station）上，太空人们准备在圣诞平安夜进行太空漫步，以非常特别的方式度过圣诞节。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f66b1ade-ff8e-11f1-bc44-b345180e84f4/w:1024/p:16x9/4706164-HD-1080p50-00-00-04-45-Still001.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节</em></p>
+
+圣诞节 © اسکرین‌شات AP
+
+美国国家航空航天局（NASA）指出，国际太空站上第75远征队（Expedition 75）的太空人准备进行几次太空漫步，以更换一个有故障的外部模组。两名太空人正好是在平安夜的时候在太空进行第一次太空漫步，执行这项维修任务。
+
+NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程中，也会庆祝感恩节、圣诞节、光明节（Hanukkah，犹太教的一个节日）、新年、生日以及各国的国定假日。
+
+此外，NASA在12月24日分享了圣诞树星团（Christmas Tree Cluster）的最新图片。它就像太空中闪闪发光的圣诞树一样，为这个一年一度的佳节增添了欢乐的气氛。
+
+但在波兰等国家,今年的圣诞节并不能掉以轻心,波兰能源部副部长皮奥特‧马斯沃夫斯基（Piotr Masłowski）呼吁民众在圣诞节及新年到来前加满油箱，并在家中准备一些现金，以便应对日益增加的网络攻击威胁。他告诉民众：历史上从未发生过如此大量的攻击，近期针对欧洲各地的网络攻击规模惊人增长，主要集中在金融、电信及能源产业。
+
+据彭博社引用的政府资料，波兰今年12月平均每天记录约900起网络安全事件，类型涵盖假冒讯息诈骗、勒索软体攻击，以及高度复杂的情报搜集行动。
+
+英国、比利时、卢森堡、荷兰及北欧多国近期也都呼吁民众储备至少72小时至一周的饮用水、食品、药品及现金，以应对网络攻击、停电、能源供应中断及其它突发危机。
+
+在韩国, 最大国有企业韩国电力公司（KEPCO，简称韩电）周三（12月23日）承认，11月遭到黑客攻击后，除了152万人个资外泄，还有6份涉及空军设施的非公开军事资料流出。韩电在事发约一个月后才承认涉及国家安全的机密数据泄露，引发韩国社会与舆论对其资安管理及国安意识的质疑。
+
+台湾 民众 1 万元 “AI 红利 ” 普发现金
+
+相对快乐的是台湾民众，他们已经确定可以领取新台币1万元“AI红利”普发现金。台湾财政部规划于2027年1月20日起开放预登记，民众最快可于1月26日领取普发现金。
+
+中华民国总统赖清德23日说，立法院日前通过“AI红利全民共享”预算先行动支，请行政团队做好准备，让民众在过年前都能领取普发1万元；为了不让重要施政停滞，盼朝野各党团能加快审查进度，尽速通过总预算案。
+
+在中国大陆的黑龙江，哈尔滨病猪事件之后，又爆五常大米造假风波。五常大米产自黑龙江省五常市，该地有“米中之王”的沃土之称，大米味道以香甜软糯、夹带稻花香著称，曾是清朝皇家御用贡米。
+
+但日前媒体调查发现，从外地稻米收购、跨省运输到黑龙江的五常市，在米厂掺混品质低下的外地大米进行加工、网红直播带货，已形成一条涉嫌造假的产业链，多家获得五常大米品牌授权的企业也卷入其中。
+
+在五常，调查发现，外地稻米已成为部分当地米厂的原料来源。多名货车司机透露，他们从吉林白城、黑龙江绥化、大庆、依兰等地向五常运送水稻。远至江苏宿迁的企业也参与了“南米北运”的生意。
+
+据报导，外地米每斤成本约为2元，而正宗五常大米成本约为3.1至3.15元，两者之间的成本差距为掺假提供了牟利空间。
+
+新疆现MERS 疫情 多种病毒同时蔓延 多地医院病患爆满
+
+更加危急的事件是新疆出现源头成谜的中东呼吸综合症（MERS）疫情，据报道，近日来全中国多地医院病患爆满。有患者说搞不清楚是什么病毒。引发外界对新一波传染病爆发的担忧。
+
+大陆社交媒体流出中国多地医院涌入大批病患的视频。画面显示，山东青岛、辽宁大连的儿童医院，天津市大型医院人山人海，急诊科密密麻麻都是人，大批神情疲惫、佩戴口罩的病患与家属在焦急等待，很多老人、孩童正在输液。
+
+中国官方报告显示，目前中国大陆有新冠（COVID-19，病毒）、流感、人类偏肺病毒和鼻病毒等多种病毒同时蔓延；其中最严重的是流感病毒，有3种毒株同时流传，包括甲型H1N1、甲型H3N2和乙型维多利亚系（Victoria）。
+
+官方数据显示，2026年12月7日至13日，全国流感活动整体处于中流行水平，门急诊流感样病例的呼吸道样本中，流感病毒检测阳性率为41.6%，5至14岁病例组阳性率高于其它年龄组。
+
+目前流行的甲型H1N1病毒传播力很强，容易引发大规模流行。患者感染后，通常会出现高烧、全身酸痛、疲倦等症状，各个年龄层的人都容易感染。
+
+標籤：中国、台湾、波兰、网络袭击、太空开发、国际、要闻分析
+
+
+---
 ### 古巴担心美国可能进行军事干预
 
 *2026-12-24 21:06*
@@ -722,7 +902,7 @@ Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận B
 
 发表时间： 24/12/2026 - 22:06
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa56f52ca-fe31-11f1-8034-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26086608584505.jpg&q=75"></div><p align="center"><em>Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a56f52ca-fe31-11f1-8034-93f4f5b28d02/w:1024/p:16x9/AP26086608584505.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026.</em></p>
 
 Des civils tirent à blanc lors d'une formation militaire de base dispensée par des soldats qui organisent chaque semaine des cours dans différents quartiers, dans le cadre d'une initiative baptisée « Journée de la défense », à La Havane, à Cuba, le vendredi 27 mars 2026. AP - Ramon Espinosa
 
@@ -782,144 +962,6 @@ Des civils tirent à blanc lors d'une formation militaire de base dispensée par
 
 
 ---
-### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月25日第一次播音 北京时间6点至7点
-
-*2026-12-24 21:36*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
-
-第一次播音 北京时间 06:00-07:00 RFI
-
-標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
-
-
----
-### 要闻分析 - 圣诞节前后悲喜交加的世界
-
-*2026-12-24 19:58｜肖曼*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
-
-发表时间： 24/12/2026 - 20:58
-
-当世界各地的人们迎接基督教圣诞节到来之际，世界各地继续上演悲喜交加的一幕幕。在离地球表面遥远的国际太空站（International Space Station）上，太空人们准备在圣诞平安夜进行太空漫步，以非常特别的方式度过圣诞节。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff66b1ade-ff8e-11f1-bc44-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F4706164-HD-1080p50-00-00-04-45-Still001.jpg&q=75"></div><p align="center"><em>圣诞节</em></p>
-
-圣诞节 © اسکرین‌شات AP
-
-美国国家航空航天局（NASA）指出，国际太空站上第75远征队（Expedition 75）的太空人准备进行几次太空漫步，以更换一个有故障的外部模组。两名太空人正好是在平安夜的时候在太空进行第一次太空漫步，执行这项维修任务。
-
-NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程中，也会庆祝感恩节、圣诞节、光明节（Hanukkah，犹太教的一个节日）、新年、生日以及各国的国定假日。
-
-此外，NASA在12月24日分享了圣诞树星团（Christmas Tree Cluster）的最新图片。它就像太空中闪闪发光的圣诞树一样，为这个一年一度的佳节增添了欢乐的气氛。
-
-但在波兰等国家,今年的圣诞节并不能掉以轻心,波兰能源部副部长皮奥特‧马斯沃夫斯基（Piotr Masłowski）呼吁民众在圣诞节及新年到来前加满油箱，并在家中准备一些现金，以便应对日益增加的网络攻击威胁。他告诉民众：历史上从未发生过如此大量的攻击，近期针对欧洲各地的网络攻击规模惊人增长，主要集中在金融、电信及能源产业。
-
-据彭博社引用的政府资料，波兰今年12月平均每天记录约900起网络安全事件，类型涵盖假冒讯息诈骗、勒索软体攻击，以及高度复杂的情报搜集行动。
-
-英国、比利时、卢森堡、荷兰及北欧多国近期也都呼吁民众储备至少72小时至一周的饮用水、食品、药品及现金，以应对网络攻击、停电、能源供应中断及其它突发危机。
-
-在韩国, 最大国有企业韩国电力公司（KEPCO，简称韩电）周三（12月23日）承认，11月遭到黑客攻击后，除了152万人个资外泄，还有6份涉及空军设施的非公开军事资料流出。韩电在事发约一个月后才承认涉及国家安全的机密数据泄露，引发韩国社会与舆论对其资安管理及国安意识的质疑。
-
-台湾 民众 1 万元 “AI 红利 ” 普发现金
-
-相对快乐的是台湾民众，他们已经确定可以领取新台币1万元“AI红利”普发现金。台湾财政部规划于2027年1月20日起开放预登记，民众最快可于1月26日领取普发现金。
-
-中华民国总统赖清德23日说，立法院日前通过“AI红利全民共享”预算先行动支，请行政团队做好准备，让民众在过年前都能领取普发1万元；为了不让重要施政停滞，盼朝野各党团能加快审查进度，尽速通过总预算案。
-
-在中国大陆的黑龙江，哈尔滨病猪事件之后，又爆五常大米造假风波。五常大米产自黑龙江省五常市，该地有“米中之王”的沃土之称，大米味道以香甜软糯、夹带稻花香著称，曾是清朝皇家御用贡米。
-
-但日前媒体调查发现，从外地稻米收购、跨省运输到黑龙江的五常市，在米厂掺混品质低下的外地大米进行加工、网红直播带货，已形成一条涉嫌造假的产业链，多家获得五常大米品牌授权的企业也卷入其中。
-
-在五常，调查发现，外地稻米已成为部分当地米厂的原料来源。多名货车司机透露，他们从吉林白城、黑龙江绥化、大庆、依兰等地向五常运送水稻。远至江苏宿迁的企业也参与了“南米北运”的生意。
-
-据报导，外地米每斤成本约为2元，而正宗五常大米成本约为3.1至3.15元，两者之间的成本差距为掺假提供了牟利空间。
-
-新疆现MERS 疫情 多种病毒同时蔓延 多地医院病患爆满
-
-更加危急的事件是新疆出现源头成谜的中东呼吸综合症（MERS）疫情，据报道，近日来全中国多地医院病患爆满。有患者说搞不清楚是什么病毒。引发外界对新一波传染病爆发的担忧。
-
-大陆社交媒体流出中国多地医院涌入大批病患的视频。画面显示，山东青岛、辽宁大连的儿童医院，天津市大型医院人山人海，急诊科密密麻麻都是人，大批神情疲惫、佩戴口罩的病患与家属在焦急等待，很多老人、孩童正在输液。
-
-中国官方报告显示，目前中国大陆有新冠（COVID-19，病毒）、流感、人类偏肺病毒和鼻病毒等多种病毒同时蔓延；其中最严重的是流感病毒，有3种毒株同时流传，包括甲型H1N1、甲型H3N2和乙型维多利亚系（Victoria）。
-
-官方数据显示，2026年12月7日至13日，全国流感活动整体处于中流行水平，门急诊流感样病例的呼吸道样本中，流感病毒检测阳性率为41.6%，5至14岁病例组阳性率高于其它年龄组。
-
-目前流行的甲型H1N1病毒传播力很强，容易引发大规模流行。患者感染后，通常会出现高烧、全身酸痛、疲倦等症状，各个年龄层的人都容易感染。
-
-標籤：中国、台湾、波兰、网络袭击、太空开发、国际、要闻分析
-
-
----
-### 第二次播音 19:00 - 20:00（北京时间） - 第二次播音 2026年12月24日 北京时间19点-20点
-
-*2026-12-24 12:41｜更新：2026-12-24 12:41｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
-
-第二次播音 2026年12月24日 北京时间19点-20点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
-
-Studio phát thanh RFI. © RFI/Sébastien Bonijol
-
-第二次播音 2026年12月23日 北京时间19点-20点
-
-第二次播音 2026年12月22日 北京时间19点-20点
-
-第二次播音 2026年12月20日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
-### 要闻解说 - 乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”
-
-*2026-12-24 12:15｜更新：2026-12-24 12:15｜呢喃*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
-
-发表时间： 24/12/2026 - 13:15
-
-12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7abae8ce-ff93-11f1-b609-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg&q=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
-
-乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。 © REUTERS - Alina Smutko摄影
-
-根据此前达成的安排，俄乌双方将在三个节日期间分别实施为期 48 小时的停火，分别是哪些？
-
-首轮停火涉及公历圣诞节、第二轮安排在新年元旦、第三轮涉及之后的东正教圣诞节。首轮停火生效后，乌克兰方面表示，俄罗斯在停火开始前后仍发射了攻击型无人机。乌克兰空军则称，俄罗斯于12月23日18时至23时期间发射了52架攻击型无人机，这一时间段与停火生效时间重合。截至24日巴黎时间13点30，乌军报告已录得俄方超过100次违反停火协议的行为。
-
-美国方面已经建立的相应的停火监督机制是怎样的呢？
-
-根据乌克兰议会执政党“人民公仆”党团主席、乌克兰谈判代表戴维·阿拉哈米亚的介绍，该机制设在美国武装部队欧洲司令部的内部，并已根据谈判期间达成的协议开始运作。
-
-阿拉哈米亚介绍，监督工作将由美方负责开展，相关情况每天将汇总并形成数次报告。监督小组成员包括乌克兰和俄罗斯双方的军事情报部门代表，其中包括乌克兰国防部情报总局和俄罗斯军事情报机构的代表。
-
-美国总统特朗普于12月23日晚间表示，他希望俄罗斯和乌克兰能够履行各自的承诺。此前，特朗普一直格外着重敦促乌克兰总统泽连斯基寻求与俄罗斯实现和平。
-
-对于停火期限，泽连斯基于12月24日表示，乌克兰已经提出将首轮48小时停火延长至整个两周节日期间，即至少从圣诞节持续到按照旧历法于1月庆祝的东正教圣诞节。泽连斯基在社交媒体上表示，停火对许多人具有重要意义，也能够挽救生命。
-
-如果停火结束后，双方不再重新进入战争状态，将是更好的结果。泽连斯基强调，乌克兰已经准备好结束战争，俄罗斯也必须做好相应准备，结束战争的意愿需要在俄罗斯方面体现出来。
-
-鉴于乌方提出的延长停火的建议，法国、英国、德国、意大利、波兰以及欧盟领导人发表了联合声明，支持将停火期限扩大至整个节日期间。声明呼吁从12月24日至次年1月8日，在陆地、空中和海上实现全面、持续的停火。欧洲领导人在声明中表示，这将为推动实现更加持久的和平提供独特的机遇。
-
-俄罗斯方面则对停火期间的战场情况作出了不同表述。俄罗斯国防部12月24日表示，俄军正在严格遵守为纪念西方圣诞节而实施的停火安排，但俄方记录到乌克兰方面346次违反停火协议的行为，包括337架无人机，这其中又包括201次自杀式无人机发动的袭击。俄方声称，所有这些无人机均已被摧毁。俄罗斯国防部还表示，乌克兰方面对俄军阵地投放了80次不同类型的弹药，并记录到9次使用火炮和迫击炮实施的炮击。
-
-事实上，俄乌双方此前曾多次实施临时停火，但执行效果不一，双方也曾相互指责对方违反协议。因此在民众看来，若能够执行停火，那当然更好；若违反了停火，也是意料当中的事情。
-
-对于乌方提出的延长停火，克里姆林宫12月24日晚些时候回应表示，双方此前已就三次停火达成共识，除此之外，并没有做出其他的决定。克里姆林宫发言人德米特里·佩斯科夫还表示，俄罗斯并不知晓由美国发起的任何停火监督机制。
-
-除停火外，据俄罗斯生意人报的报道，俄罗斯与乌克兰于当天开始交换阵亡士兵遗体。这是双方近期一系列此类交换行动中的最新一次。本次，俄罗斯将向乌克兰移交251具遗体，同时接收回22具遗体。
-
-標籤：乌克兰战争、俄罗斯、美国、国际、要闻解说
-
-
----
 ### 土自主研发的国产隐身战机“可汗”（Kaan）首飞成功
 
 *2026-12-24 21:02*
@@ -928,7 +970,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 24/12/2026 - 22:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F604d089c-ffdd-11f1-b300-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FGG3VAxGWgAA-zvz.jpg&q=75"></div><p align="center"><em>Kaan : 1er vol de l'avion de combat turc de 5e génération</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/604d089c-ffdd-11f1-b300-c96e65c7c051/w:1024/p:16x9/GG3VAxGWgAA-zvz.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kaan : 1er vol de l'avion de combat turc de 5e génération</em></p>
 
 Kaan : 1er vol de l'avion de combat turc de 5e génération © Aerospatium
 
@@ -964,7 +1006,7 @@ Kaan : 1er vol de l'avion de combat turc de 5e génération © Aerospatium
 
 发表时间： 24/12/2026 - 21:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe8fb2148-ffdc-11f1-9753-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2Fbhv-marais-b8dda5-1-1x.jpeg&q=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e8fb2148-ffdc-11f1-9753-c96e65c7c051/w:1024/p:16x9/bhv-marais-b8dda5-1-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026</em></p>
 
 BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint de fermer ses portes le 27 décembre 2026 AFP - MARTIN BUREAU
 
@@ -990,7 +1032,7 @@ BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint 
 
 发表时间： 24/12/2026 - 21:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F587f86b8-ffdc-11f1-9c64-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg&q=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/587f86b8-ffdc-11f1-9c64-216aed18483f/w:1024/p:16x9/2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
 
 Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right) © MANDAI WILDLIFE GROUP
 
@@ -1014,7 +1056,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -1035,42 +1077,6 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 适逢圣诞节，佩泽希齐扬还向法国政府和人民，以及世界各地基督徒致以节日祝福，祝愿大家新的一年“成功、和平与幸福”。
 
 標籤：法国、伊朗
-
-
----
-### 中国称再启台湾东部海域执法行动 台湾：无权管辖 周边船舶毋须理会
-
-*2026-12-24 14:23｜更新：2026-12-24 14:25｜娜塔莎*
-
-中国交通运输部宣布启动第二次台湾岛以东海域海上交通专项执法行动，开展海上人命安全救助演练。台湾交通部航港局对此回应表示，中国无权对台湾周边海域行使任何形式的控制权或管辖权，周边海域船舶毋须理会中方所谓交通管制要求，也无需作出回应。
-
-发表时间： 24/12/2026 - 15:23 更改时间： 24/12/2026 - 15:25
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9b21245e-ffa5-11f1-aaa9-b345180e84f4/w:1024/p:16x9/AP23156128057444-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
-
-在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。 © AP - Mass Communication Specialist 1st Class Andre T. Richard
-
-中国官媒央视新闻报道，交通运输部组织福建海事局、上海海事局及东海救助局，于12月23日在台湾岛以东海域开展海上交通专项执法和海上人命安全救助演练，称行动旨在检验海上应急救援能力、履行海上行政执法管辖权，并保障船舶航行安全。
-
-中方并表示，此次行动也是针对日本和菲律宾单方面宣布启动台湾岛以东海域划界谈判所采取的“必要行动”，称有关做法“严重侵犯中国领土主权和海洋权益”。
-
-央视新闻称，这是中国交通运输部启动的第二次台湾岛以东海域专项执法行动。
-
-据自由时报报道，台湾交通部航港局则表示，已第一时间通过海岸电台及海事中心发布航行讯息，通知台湾周边海域船舶相关情况。
-
-航港局强调，根据《联合国海洋法公约》等国际规范，领海范围以外适用公海航行自由原则，中国无权对台湾周边海域的外国或台湾船舶实施交通管制，并谴责中方借海上人命安全救助演练之名，进行“假执法、真扩权、真骚扰”。
-
-航港局表示，台湾作为相关海域的“沿岸国”，有权依法实施海上交通管理措施，并提醒航经台湾周边海域的船舶，如遭遇干扰，可立即通过无线电联系海巡舰艇或海岸电台，或拨打海巡署“118”专线寻求协助，相关单位将即时处理。
-
-此外，台湾海洋委员会海巡署表示，4艘中国海警船周四下午进入金门限制水域，海巡署随即派遣巡防艇实施并航监控，并通过中英文无线电广播要求中方船只离开。
-
-海巡署称，中国海警船以两艘一组方式，分别从料罗南方及大帽山西南方进入金门限制水域，并于下午4时53分全部驶离。台湾海巡人员全程进行监控和搜证。
-
-海巡署表示，中方海警船编队进入金门限制水域，企图单方面改变现状，破坏区域和平稳定。中国方面尚未就此次金门海域行动作出回应。
-
-近月来，中国持续加强在台湾周边海空活动，包括多次派遣海警船进入金门等台湾离岛附近限制水域，并在台湾周边举行海上执法行动和军事演训。台湾则持续派遣海巡及军方力量监控应对，双方在台海周边的海上对峙已趋于常态化。
-
-標籤：中国、台湾、台海
 
 
 ---
@@ -1346,6 +1352,86 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 中国称再启台湾东部海域执法行动 台湾：无权管辖 周边船舶毋须理会
+
+*2026-12-24 14:23｜更新：2026-12-24 14:25｜娜塔莎*
+
+中国交通运输部宣布启动第二次台湾岛以东海域海上交通专项执法行动，开展海上人命安全救助演练。台湾交通部航港局对此回应表示，中国无权对台湾周边海域行使任何形式的控制权或管辖权，周边海域船舶毋须理会中方所谓交通管制要求，也无需作出回应。
+
+发表时间： 24/12/2026 - 15:23 更改时间： 24/12/2026 - 15:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b21245e-ffa5-11f1-aaa9-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP23156128057444-1.jpg&q=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
+
+在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。 © AP - Mass Communication Specialist 1st Class Andre T. Richard
+
+中国官媒央视新闻报道，交通运输部组织福建海事局、上海海事局及东海救助局，于12月23日在台湾岛以东海域开展海上交通专项执法和海上人命安全救助演练，称行动旨在检验海上应急救援能力、履行海上行政执法管辖权，并保障船舶航行安全。
+
+中方并表示，此次行动也是针对日本和菲律宾单方面宣布启动台湾岛以东海域划界谈判所采取的“必要行动”，称有关做法“严重侵犯中国领土主权和海洋权益”。
+
+央视新闻称，这是中国交通运输部启动的第二次台湾岛以东海域专项执法行动。
+
+据自由时报报道，台湾交通部航港局则表示，已第一时间通过海岸电台及海事中心发布航行讯息，通知台湾周边海域船舶相关情况。
+
+航港局强调，根据《联合国海洋法公约》等国际规范，领海范围以外适用公海航行自由原则，中国无权对台湾周边海域的外国或台湾船舶实施交通管制，并谴责中方借海上人命安全救助演练之名，进行“假执法、真扩权、真骚扰”。
+
+航港局表示，台湾作为相关海域的“沿岸国”，有权依法实施海上交通管理措施，并提醒航经台湾周边海域的船舶，如遭遇干扰，可立即通过无线电联系海巡舰艇或海岸电台，或拨打海巡署“118”专线寻求协助，相关单位将即时处理。
+
+此外，台湾海洋委员会海巡署表示，4艘中国海警船周四下午进入金门限制水域，海巡署随即派遣巡防艇实施并航监控，并通过中英文无线电广播要求中方船只离开。
+
+海巡署称，中国海警船以两艘一组方式，分别从料罗南方及大帽山西南方进入金门限制水域，并于下午4时53分全部驶离。台湾海巡人员全程进行监控和搜证。
+
+海巡署表示，中方海警船编队进入金门限制水域，企图单方面改变现状，破坏区域和平稳定。中国方面尚未就此次金门海域行动作出回应。
+
+近月来，中国持续加强在台湾周边海空活动，包括多次派遣海警船进入金门等台湾离岛附近限制水域，并在台湾周边举行海上执法行动和军事演训。台湾则持续派遣海巡及军方力量监控应对，双方在台海周边的海上对峙已趋于常态化。
+
+標籤：中国、台湾、台海
+
+
+---
+### 要闻解说 - 乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”
+
+*2026-12-24 12:15｜更新：2026-12-24 12:15｜呢喃*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+
+发表时间： 24/12/2026 - 13:15
+
+12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7abae8ce-ff93-11f1-b609-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg&q=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
+
+乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。 © REUTERS - Alina Smutko摄影
+
+根据此前达成的安排，俄乌双方将在三个节日期间分别实施为期 48 小时的停火，分别是哪些？
+
+首轮停火涉及公历圣诞节、第二轮安排在新年元旦、第三轮涉及之后的东正教圣诞节。首轮停火生效后，乌克兰方面表示，俄罗斯在停火开始前后仍发射了攻击型无人机。乌克兰空军则称，俄罗斯于12月23日18时至23时期间发射了52架攻击型无人机，这一时间段与停火生效时间重合。截至24日巴黎时间13点30，乌军报告已录得俄方超过100次违反停火协议的行为。
+
+美国方面已经建立的相应的停火监督机制是怎样的呢？
+
+根据乌克兰议会执政党“人民公仆”党团主席、乌克兰谈判代表戴维·阿拉哈米亚的介绍，该机制设在美国武装部队欧洲司令部的内部，并已根据谈判期间达成的协议开始运作。
+
+阿拉哈米亚介绍，监督工作将由美方负责开展，相关情况每天将汇总并形成数次报告。监督小组成员包括乌克兰和俄罗斯双方的军事情报部门代表，其中包括乌克兰国防部情报总局和俄罗斯军事情报机构的代表。
+
+美国总统特朗普于12月23日晚间表示，他希望俄罗斯和乌克兰能够履行各自的承诺。此前，特朗普一直格外着重敦促乌克兰总统泽连斯基寻求与俄罗斯实现和平。
+
+对于停火期限，泽连斯基于12月24日表示，乌克兰已经提出将首轮48小时停火延长至整个两周节日期间，即至少从圣诞节持续到按照旧历法于1月庆祝的东正教圣诞节。泽连斯基在社交媒体上表示，停火对许多人具有重要意义，也能够挽救生命。
+
+如果停火结束后，双方不再重新进入战争状态，将是更好的结果。泽连斯基强调，乌克兰已经准备好结束战争，俄罗斯也必须做好相应准备，结束战争的意愿需要在俄罗斯方面体现出来。
+
+鉴于乌方提出的延长停火的建议，法国、英国、德国、意大利、波兰以及欧盟领导人发表了联合声明，支持将停火期限扩大至整个节日期间。声明呼吁从12月24日至次年1月8日，在陆地、空中和海上实现全面、持续的停火。欧洲领导人在声明中表示，这将为推动实现更加持久的和平提供独特的机遇。
+
+俄罗斯方面则对停火期间的战场情况作出了不同表述。俄罗斯国防部12月24日表示，俄军正在严格遵守为纪念西方圣诞节而实施的停火安排，但俄方记录到乌克兰方面346次违反停火协议的行为，包括337架无人机，这其中又包括201次自杀式无人机发动的袭击。俄方声称，所有这些无人机均已被摧毁。俄罗斯国防部还表示，乌克兰方面对俄军阵地投放了80次不同类型的弹药，并记录到9次使用火炮和迫击炮实施的炮击。
+
+事实上，俄乌双方此前曾多次实施临时停火，但执行效果不一，双方也曾相互指责对方违反协议。因此在民众看来，若能够执行停火，那当然更好；若违反了停火，也是意料当中的事情。
+
+对于乌方提出的延长停火，克里姆林宫12月24日晚些时候回应表示，双方此前已就三次停火达成共识，除此之外，并没有做出其他的决定。克里姆林宫发言人德米特里·佩斯科夫还表示，俄罗斯并不知晓由美国发起的任何停火监督机制。
+
+除停火外，据俄罗斯生意人报的报道，俄罗斯与乌克兰于当天开始交换阵亡士兵遗体。这是双方近期一系列此类交换行动中的最新一次。本次，俄罗斯将向乌克兰移交251具遗体，同时接收回22具遗体。
+
+標籤：乌克兰战争、俄罗斯、美国、国际、要闻解说
+
+
+---
 ### 法国报纸摘要 - 中美关税休战因何延长? 贝森特：在重建关键产业的过程中避免造成不必要的干扰
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
@@ -1356,7 +1442,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 美国影坛巨人克林特·伊斯特伍德以96岁高龄在自家牧场安然离世，周四12月24日出刊的法国主流日报无不推出探讨他留给世界影坛遗产的缅怀专题。与此同时，北京和华盛顿之间的贸易休战协议延长至2027年7月10日，也成为各报经济版面的焦点。除此之外，最新一期的《快报》和《观点》两份周刊不约而同地地关注中国出现神秘的中东呼吸综合征（MERS）病例。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/aca42d40-e824-11f1-8905-95e072ff0a91/w:1024/p:16x9/AP26322455619306.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faca42d40-e824-11f1-8905-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2FAP26322455619306.jpg&q=75"></div><p align="center"><em>中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。</em></p>
 
 中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。 Maxim Shemetov/Pool Reuters via - Maxim Shemetov
 
@@ -1412,7 +1498,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 11:21 更改时间： 24/12/2026 - 15:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb67a0670-ff83-11f1-a0ce-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP12020112508.jpg&q=75"></div><p align="center"><em>在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b67a0670-ff83-11f1-a0ce-c96e65c7c051/w:1024/p:16x9/AP12020112508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。</em></p>
 
 在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。 © AP
 
@@ -1444,7 +1530,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 11:09 更改时间： 24/12/2026 - 13:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F227ff200-ff82-11f1-ad5c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26243181346880.jpg&q=75"></div><p align="center"><em>2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/227ff200-ff82-11f1-ad5c-93f4f5b28d02/w:1024/p:16x9/AP26243181346880.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。</em></p>
 
 2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。 Jeon Heon-kyun/EPA POOL via AP - Jeon Heon-kyun
 
@@ -1480,7 +1566,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 10:41 更改时间： 24/12/2026 - 13:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40de6370-ff7e-11f1-8715-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26348045537954.jpg&q=75"></div><p align="center"><em>2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/40de6370-ff7e-11f1-8715-93f4f5b28d02/w:1024/p:16x9/AP26348045537954.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。</em></p>
 
 2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。 AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1518,7 +1604,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 10:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbf6bffe8-ff7b-11f1-b22e-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26100784640820.jpg&q=75"></div><p align="center"><em>在智利圣地亚哥举行的国际航空航天博览会（FIDAE）上，美国空军少校肖恩·“兰博”·劳克林驾驶一架F-35A“闪电II”战斗机进行飞行表演。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bf6bffe8-ff7b-11f1-b22e-93f4f5b28d02/w:1024/p:16x9/AP26100784640820.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在智利圣地亚哥举行的国际航空航天博览会（FIDAE）上，美国空军少校肖恩·“兰博”·劳克林驾驶一架F-35A“闪电II”战斗机进行飞行表演。</em></p>
 
 在智利圣地亚哥举行的国际航空航天博览会（FIDAE）上，美国空军少校肖恩·“兰博”·劳克林驾驶一架F-35A“闪电II”战斗机进行飞行表演。 AP - Esteban Felix
 
@@ -1540,81 +1626,11 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
-### 侵入中国驻日大使馆原日本自卫官被判监禁刑 中国对判决强烈不满
-
-*2026-12-24 09:27｜更新：2026-12-24 10:31｜东京特约记者 楚良一*
-
-东京地方裁判所12月24日对一名24岁的前陆上自卫队队员村田晃作出有罪判决。该男子因闯入位于东京港区的中国大使馆并威胁使馆工作人员等罪名受到指控。法院认为，其试图迫使中国政府改变外交立场的动机“极为自以为是，不能成为正当理由”，判处其监禁刑1年6个月，缓期4年执行。
-
-发表时间： 24/12/2026 - 10:27 更改时间： 24/12/2026 - 11:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff73f1fc0-90bf-11f1-8474-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2FCapture-3643.jpg&q=75"></div><p align="center"><em>涉案日本陆上自卫官村田晃大与中国驻日大使馆资料图片</em></p>
-
-涉案日本陆上自卫官村田晃大与中国驻日大使馆资料图片 © 网络图片
-
-法院认定，被告当时患有的精神障碍“在一定程度上促成了其犯罪动机的形成”，因此认为有必要对其适用缓刑，并附加保护观察（检方求刑为监禁刑1年6个月）。
-
-中国外交部发言人郭嘉昆24日在例行记者会上答问时表示，中方对这一判决强烈不满，已向日方提出严正交涉。日方判决避重就轻、敷衍了事，是在姑息纵容此类极端思想和暴力行径，国际社会必须高度警惕。
-
-判决书显示，村田被告案发时隶属于陆上自卫队宫崎县虾野驻屯地。3月24日，他携带一把刀刃长约18厘米的菜刀，闯入中国大使馆院内。他翻越了装有铁丝网的防入侵围栏，进入使馆区域，并向使馆工作人员递交了一张纸条，上面写着：“日本的爱国志士将代替诸神诛杀你们。”法院认定，其行为构成恐吓。辩护方以被告没有犯罪故意为由，对恐吓罪是否成立提出异议，但福岛审判长认定该罪名成立。
-
-判决指出，被告翻越设有防入侵设施的围墙闯入使馆，并使用“诛杀”等强烈措辞威胁工作人员，“性质恶劣”。此外，他在闯入时还随身携带刀具，这一点“不可忽视”。对于被告声称试图“改变中国政府对日本的外交立场”这一犯罪动机，法院斥之为“只能说是一种自以为是的想法”。
-
-村田晃大被怀疑于日本时间24日上午9点左右翻墙闯入位于东京港区的中国大使馆院内。大使馆出入口由日本警察严格把守，据认为村田嫌疑人是从邻近建筑物翻越围墙进入大使馆院内的，随后被大使馆工作人员制服。此外，在大使馆院内发现了一把刀具。警视厅认为该男子可能将刀具带入现场，在确认其身份的同时，也从涉嫌非法侵入建筑物等角度展开调查。
-
-面对警视厅的讯问，村田嫌疑人供述称“想与中国大使会面并表达意见”，并已承认相关指控。
-
-关于在大使馆院内发现的一把类似菜刀的刀具，村田嫌疑人表示，“并非为了伤害他人，而是如果意见无法被接受，打算自我了断”。
-
-此前的庭审中，村田被告曾透露，自己梦见神明对他说：“日本正在受到中国的轻视，你去和他们谈判。”此后便实施了上述行为。他还向中国大使馆相关人员等表示了歉意。8月，村田因此案被日本陆上自卫队开除。
-
-根据对被告的讯问，被告在部队训练期间，因一时头脑空白而受到上级训斥后，为了“改善自己容易紧张、心理承受能力较弱的问题”，自行从国外进口了精神方面的药物。
-
-辩护律师询问被告为何没有去医院接受检查并通过医生开具处方时，被告回答说：“在工作单位，如果去医院就诊，就必须报告就诊内容。我不想因为去看精神科而被别人认为问题很严重。”据称，案发前几天，被告也曾服用过这种药物。
-
-而据检方进行的精神鉴定，被告在案发时处于这样一种状态：“因药物影响而患上精神疾病，对政治的关注也变得更加偏激。”不过，鉴定认为，被告没有妄想或幻觉等症状，刑事责任能力并未受到影响。
-
-中国外交部发言人林剑3月24日在例行记者会上表示：中方对这一事件深感震惊，已向日方严正交涉、提出强烈抗议。有关事件严重违反《维也纳外交关系公约》，严重威胁中方外交人员人身安全和外交设施安全，性质影响极为恶劣。
-
-12月24日，外交部发言人郭嘉昆主持例行记者会。对于此次判决，郭嘉昆表示，中方对这一判决强烈不满，已向日方提出严正交涉。此案事实十分清楚，性质极其恶劣，暴露出日本国内右翼势力猖獗、自卫队人员失管失教等诸多深层次问题。日方判决避重就轻，敷衍了事，是在姑息纵容此类极端思想和暴力行径，国际社会必须高度警惕。一段时间以来，威胁中国驻日本使领馆安全的恶性事件仍时有发生。日方应该深刻反思纠错，严惩涉事人员，向中方作出负责任的交代，杜绝此类事件再次发生，同时切实采取措施，保障中国驻日使领馆人员馆舍和在日中国公民的安全。
-
-標籤：中国、日本、中日关系、亚洲
-
-
----
-### 终审法院明年4月审理煽覆是否须涉武力等国安争议
-
-*2026-12-24 09:20｜更新：2026-12-24 10:40｜香港特约记者 麦燕庭*
-
-香港涉及最多民主派人士因触犯《港区国安法》而被判刑的「47人初选案」，当中11名被告因不满裁决而申请上诉至最高级的终审法院，今(24日)早获法庭就四项法律问题批出上诉许可，排期明年4月7日审理，当中最受争议的，是裁定颠覆国家政权罪成的「非法手段」是否只限於「使用武力或威胁使用武力」及刑事行为。
-
-发表时间： 24/12/2026 - 10:20 更改时间： 24/12/2026 - 11:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F316d7ad2-ff7b-11f1-bdd0-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F24-12-%25E6%25B0%2591%25E4%25B8%25BB%25E6%25B4%25BE%25E5%2588%259D%25E9%2580%2589%25E6%25A1%2588%25E4%25B8%25AD11%25E5%2590%258D%25E8%25A2%25AB%25E5%2591%258A%25E8%258E%25B7%25E6%2589%25B9%25E4%25B8%258A%25E8%25AF%2589%25E8%25AE%25B8%25E5%258F%25AF%25E8%2587%25B3%25E7%25BB%2588%25E5%25AE%25A1%25E6%25B3%2595%25E9%2599%25A2-%25E5%25BD%2593%25E4%25B8%25AD%25E4%25B8%2583%25E4%25BA%25BA%25E6%2598%25AF%25E5%2589%258D%25E7%25AB%258B%25E6%25B3%2595%25E4%25BC%259A%25E8%25AE%25AE%25E5%2591%2598%25E6%2588%2596%25E5%258C%25BA%25E8%25AE%25AE%25E5%2591%2598-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>民主派初选案中11名被告获批上诉许可至终审法院，当中七人是前立法会议员或区议员。</em></p>
-
-民主派初选案中11名被告获批上诉许可至终审法院，当中七人是前立法会议员或区议员。 © 麦燕庭提供
-
-民主派47人因争取更多议席而举行初选，期望夺得多数议席後可以统一行动迫使政府接受他们的诉求，被法庭裁定属於《国安法》第22条串谋颠覆国家政权罪中的「其他非法手段」，法官引用中国人大的「说明」和「决定」指出，非法手段不限於使用武力或刑事罪行，任何旨在颠覆国家政权的违法或违反《基本法》宪制秩序的行为，包括滥用权力丶无差别否决预算案以瘫痪政府，都属非法手段。
-
-但辩方认为，根据普通法的「同类原则」(ejusdem generis)及海外案例，「其他非法手段」的叙述是紧随「武力丶威胁使用武力」之後，其性质应与武力相类，即「非法手段」必须涉及暴力或武力，不应涵盖以无差别否决财政预算案等《基本法》赋予的权力或议会手段。
-
-根据终审法院上诉委员会的上诉许可批准，终院明年正式审理时，会一并裁决，上诉庭判决中界定的「谋划」和「连串行为」，是否分别构成罪行的「非法手段」和「被禁行为」；以及被告上述谋划及连串行为若是为了触发《基本法》中的特首辞职机制是否等於怀有特定颠覆意图。
-
-另外，委员会驳回两名被告就刑期的上诉申请，而八名被告以案件涉及实质及严重不公为由而提出上诉，亦被委员会驳回，并表明，不会容许与讼人士仅因寄望法院有不同看法而重开或容许案件重新争辩 。
-
-提出终极上诉的11名被告，在初审时均否认控罪，他们分别是前立法会议员梁国雄(俗称「长毛」)丶黄碧云丶林卓廷及陈志全；前区议员杨雪盈丶何启明及郑达鸿；前医管局员工阵线主席余慧明丶社运人士邹家成丶传媒人何桂蓝，以及政治素人吴政亨。
-
-由於法庭今日只是颁下上诉许可及理据，申请终极上诉的11名被告均没有到庭，不过，不少外国驻港领事馆人员和支持者均有到场旁听。
-
-標籤：香港、政治、国安法、港台
-
-
----
 ### 要闻解说 - 北京纪念毛泽东诞辰130周年：在批评与尊重毛遗产间平衡
 
 *2023-12-26 15:36｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 26/12/2023 - 16:36
 
@@ -2064,7 +2080,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 

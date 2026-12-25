@@ -482,7 +482,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 海格羅夫菜園（Highgrove Kitchen Garden）的高級園藝師薩布麗娜·伍德（Sabrina Wood）說：「能夠在一個對他如此特別、又可以與大家分享的地方錄製文告，實在很好。」
 
@@ -508,7 +508,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 ---
 ### 「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線不安的聖誕節
 
-*2026-12-25 06:07｜保羅·亞當斯（Paul Adams）*
+*2026-12-25 06:07｜更新：2026-12-25 12:39｜保羅·亞當斯（Paul Adams）*
 
 烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。
 
@@ -530,7 +530,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 他告訴我：「現在很安靜。敵軍目前沒有對我們的陣地採取任何行動，我們也沒有觀察到任何重大動向。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
@@ -598,7 +598,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 至少在這短暫的一刻，蘇梅似乎恢復了和平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F521a%2Flive%2F06ea2610-000d-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8230/live/3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 標籤：烏克蘭、蘇梅、俄烏戰爭、俄羅斯、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、軍事、防衛戰
 
@@ -726,7 +726,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
 
@@ -782,7 +782,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 布拉金斯卡婭說：「妻子告訴丈夫，如果胚胎無法存活，他們就要離婚，因為他們已經沒有其他辦法共同生育孩子。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
@@ -964,7 +964,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -1148,9 +1148,9 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
 

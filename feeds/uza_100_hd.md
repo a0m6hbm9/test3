@@ -50,6 +50,14 @@
 
 
 ---
+### 美国的限制可能使印度成为新的全球技术中心
+
+*2026-12-25 18:04｜Sherzod Isayev*
+
+“East Asia Forum”发表的文章称，特朗普政府收紧签证政策可能加速印度技术部门发展，并吸引高技能专家进入该行业。
+
+
+---
 ### 利比亚一座停运十多年的机场重新开放
 
 *2026-12-25 17:14｜Sherzod Isayev*
@@ -90,7 +98,7 @@
 
 全国锦标赛首日，男女多个重量级别的冠军已产生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F21%2F20%2F35%2Fz0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg&q=75"></div><p align="center"><em>世界青年柔道锦标赛隆重开幕式已举行</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/21/20/35/z0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>世界青年柔道锦标赛隆重开幕式已举行</em></p>
 
 
 ---
@@ -131,14 +139,6 @@
 *2026-12-25 11:42｜Sherzod Isayev*
 
 我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
-
-
----
-### France 2电视台播出了关于乌兹别克斯坦旅游潜力的专题报道。
-
-*2026-12-25 10:45｜Sherzod Isayev*
-
-法国最大的国家电视台之一——France 2电视台播出了专门介绍我国丰富历史文化遗产、值得关注的旅游景点和民族传统的专题报道。
 
 
 ---

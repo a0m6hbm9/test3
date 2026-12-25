@@ -166,7 +166,7 @@
 
 该项目是目前广宁市规模最大的保障性住房及租赁住房项目，占地面积29.7公顷，总投资超过4.8万亿越盾。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE2gtdFqVFCRsDSMO1PlktNfJzrZbfmlPYAXEqLPt4iAA/07-ho-dieu-hoa-20261225.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcE2gtdFqVFCRsDSMO1PlktNfJzrZbfmlPYAXEqLPt4iAA/07-ho-dieu-hoa-20261225.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 莲和保障性住房配图
 

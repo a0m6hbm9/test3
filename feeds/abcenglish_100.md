@@ -1,3 +1,23 @@
+### Outback WA town evacuated as bushfire rips through farmland
+
+*2026-12-25 13:12｜Rachel Jennings and Andrew Chounding*
+
+More than one hundred residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
+
+標籤：Bushfires、Disaster and Emergency Response
+
+
+---
+### Russian attack kills two, threatening fragile truce with Ukraine
+
+*2026-12-25 13:06*
+
+Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.
+
+標籤：War
+
+
+---
 ### A day of contrasts: how Australians marked Christmas across the country
 
 *2026-12-25 08:21｜Susan Oong*
@@ -225,23 +245,3 @@ For members of Sydney's Macanese community who grew up in the territory, Christm
 After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.
 
 標籤：World Politics、Unrest, Conflict and War、Territorial Disputes
-
-
----
-### Ukraine and Russia accuse each other of breaching holiday ceasefire
-
-*2026-12-24 18:55*
-
-Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.
-
-標籤：War
-
-
----
-### Delays, cancellations and near-misses highlight pressures on air traffic controllers
-
-*2026-12-24 18:30｜Harry Frost*
-
-A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
-
-標籤：Air Transport Industry、Air Incidents

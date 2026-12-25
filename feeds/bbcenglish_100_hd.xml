@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T12:21:04+00:00</updated>
+  <updated>2026-12-25T13:25:30+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,32 +13,32 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
     <title>Camilla misses traditional service at Sandringham due to flu</title>
-    <updated>2026-12-25T11:27:05+00:00</updated>
+    <updated>2026-12-25T13:25:30+00:00</updated>
     <content type="html"><![CDATA[<p>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
     <summary>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.</summary>
-    <published>2026-12-25T11:27:05+00:00</published>
+    <published>2026-12-25T13:25:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c6wyyded9k8vo</id>
+    <title>Watch: Royals attend Christmas Day church service without Queen Camilla</title>
+    <updated>2026-12-25T12:35:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c6wyyded9k8vo"/>
+    <summary>Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.</summary>
+    <published>2026-12-25T12:35:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6eww2r589vzo</id>
     <title>Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</title>
-    <updated>2026-12-25T12:09:52+00:00</updated>
+    <updated>2026-12-25T13:03:48+00:00</updated>
     <content type="html"><![CDATA[<p>Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"/>
     <summary>Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.</summary>
-    <published>2026-12-25T12:09:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
-    <title>'We're on constant combat alert': Unease near front line as ceasefire begins</title>
-    <updated>2026-12-24T20:56:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd77n2q87qno"/>
-    <summary>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.</summary>
-    <published>2026-12-24T20:56:02+00:00</published>
+    <published>2026-12-25T13:03:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
@@ -51,24 +51,24 @@
     <published>2026-12-25T10:48:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crgjj73p2pvvo</id>
-    <title>Ignore talk of a divided society, Archbishop of Canterbury says</title>
-    <updated>2026-12-25T12:09:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
+    <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
+    <title>China threatens reprisals as Trump says he'll sign chip controls law</title>
+    <updated>2026-12-25T12:50:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crgjj73p2pvvo"/>
-    <summary>Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.</summary>
-    <published>2026-12-25T12:09:34+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"/>
+    <summary>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</summary>
+    <published>2026-12-25T12:50:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o</id>
-    <title>Why the world's seemingly unshakeable powers may be more fragile than they look</title>
-    <updated>2026-12-25T00:02:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+    <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
+    <title>Harry Potter fans and critics give their verdicts on new TV show</title>
+    <updated>2026-12-25T13:00:11+00:00</updated>
+    <content type="html"><![CDATA[<p>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o"/>
-    <summary>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.</summary>
-    <published>2026-12-25T00:02:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6dj1vp210eeo"/>
+    <summary>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.</summary>
+    <published>2026-12-25T13:00:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
@@ -81,36 +81,6 @@
     <published>2026-12-25T01:25:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o</id>
-    <title>What it's like to work the Christmas shift - by those on the NHS front line</title>
-    <updated>2026-12-25T00:06:55+00:00</updated>
-    <content type="html"><![CDATA[<p>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o"/>
-    <summary>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.</summary>
-    <published>2026-12-25T00:06:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o</id>
-    <title>A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica</title>
-    <updated>2026-12-25T02:05:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o"/>
-    <summary>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.</summary>
-    <published>2026-12-25T02:05:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crq88298l0nlo</id>
-    <title>The Nairobi roundabout home to 50 churches</title>
-    <updated>2026-12-25T00:09:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crq88298l0nlo"/>
-    <summary>The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.</summary>
-    <published>2026-12-25T00:09:13+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
     <title>How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas</title>
     <updated>2026-12-25T00:27:01+00:00</updated>
@@ -119,6 +89,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
     <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
     <published>2026-12-25T00:27:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
+    <title>'We're on constant combat alert': Unease near front line despite ceasefire</title>
+    <updated>2026-12-24T20:56:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd77n2q87qno"/>
+    <summary>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.</summary>
+    <published>2026-12-24T20:56:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o</id>
+    <title>What it's like to work the Christmas shift - by those on the NHS front line</title>
+    <updated>2026-12-25T00:06:55+00:00</updated>
+    <content type="html"><![CDATA[<p>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o"/>
+    <summary>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.</summary>
+    <published>2026-12-25T00:06:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
@@ -141,6 +131,16 @@
     <published>2026-12-25T06:03:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o</id>
+    <title>Why the world's seemingly unshakeable powers may be more fragile than they look</title>
+    <updated>2026-12-25T00:02:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o"/>
+    <summary>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.</summary>
+    <published>2026-12-25T00:02:53+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy00nllz017o</id>
     <title>Hundreds brave wintery waters for Christmas Day dips</title>
     <updated>2026-12-25T12:21:04+00:00</updated>
@@ -149,6 +149,26 @@
     <link href="https://www.bbc.co.uk/news/articles/cmy00nllz017o"/>
     <summary>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.</summary>
     <published>2026-12-25T12:21:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crgjj73p2pvvo</id>
+    <title>Ignore talk of a divided society, Archbishop of Canterbury says</title>
+    <updated>2026-12-25T12:09:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crgjj73p2pvvo"/>
+    <summary>Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.</summary>
+    <published>2026-12-25T12:09:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwm22l418qnno</id>
+    <title>Murder arrest after man found stabbed in Birmingham house</title>
+    <updated>2026-12-25T12:23:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwm22l418qnno"/>
+    <summary>The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.</summary>
+    <published>2026-12-25T12:23:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
@@ -161,16 +181,6 @@
     <published>2026-12-25T01:21:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo</id>
-    <title>Man, 18, dies after being hit by police car</title>
-    <updated>2026-12-24T20:20:43+00:00</updated>
-    <content type="html"><![CDATA[<p>The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"/>
-    <summary>The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.</summary>
-    <published>2026-12-24T20:20:43+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
     <title>'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling</title>
     <updated>2026-12-24T22:28:24+00:00</updated>
@@ -179,36 +189,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmkggzp653n9o"/>
     <summary>Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.</summary>
     <published>2026-12-24T22:28:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
-    <title>Where's Santa? Trump answers kids' calls to Norad tracker</title>
-    <updated>2026-12-24T22:55:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
-    <summary>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
-    <published>2026-12-24T22:55:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o</id>
-    <title>Congo river floods kill dozens in Kinshasa</title>
-    <updated>2026-12-24T23:14:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"/>
-    <summary>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.</summary>
-    <published>2026-12-24T23:14:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo</id>
-    <title>Demand for cash jumps in Canada after cyber-attack warning</title>
-    <updated>2026-12-24T19:16:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"/>
-    <summary>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.</summary>
-    <published>2026-12-24T19:16:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

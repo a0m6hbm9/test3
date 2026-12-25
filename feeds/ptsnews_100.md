@@ -1,3 +1,333 @@
+### 蔣萬安就任典禮 要求局處改革不便民行政流程
+
+*2026-12-25 19:47｜更新：2026-12-25 20:26｜張梓嘉*
+
+台北市長蔣萬安今（25）日正式展開他第2任期，就職典禮上，他也要求每一位首長，針對市民最不便、同仁最耗時的行政流程，提出具體改革方案。而在新北，前市長侯友宜則送給李四川2份大禮，分別是「未完成市政清單」與「行動治理」，李四川也開玩笑表示，害他宣誓時有點猶豫，但也表態會用每天24小時回報民眾的託付。
+
+台北市長蔣萬安宣誓就任第2任期、佈達新人事，除了要求各局處首長上任之後，針對市民最不便、第一線同仁最耗時的行政流程提出改革，也提醒要摒除本位主義，發揮協作精神。
+
+台北市長蔣萬安指出，「如果每個局處只願意管好自己的一畝三分地，台北隊的力量就會分散，但若是大家能共同協作，我們就可以在4年時間內，極大化去改變這座城市。」
+
+行政院副院長鄭麗君表示，「我們中央秉持合作的精神，我也要代表卓院長，在此我們要歡迎接下來蔣市長，多多出席我們每一週的行政院會。」
+
+擔任監誓人的行政院副院長鄭麗君也藉機表示，台北作為首都，期許未來能與中央直接溝通，蔣萬安事後回應，會透過各種方式跟管道緊密合作。
+
+典禮司儀：「見證這最榮耀的歷史性時刻。」
+
+而在新北，從侯友宜手中接過印信，李四川正式就任新北市長，強調市長沒有顏色與黨派，他對市民一視同仁，並拋出「南有大巨蛋、北有科學城」等施政主軸。
+
+侯友宜也當場送上「未完成市政清單」跟「行動治理」兩份禮物。
+
+前新北市長侯友宜表示，「太多太多的事情，重大的就在這個地方，照過來、照過來，市長不好意思喔，這份交給你，交給你，市府團隊皮要繃緊一點，這份還不夠，還有一份。」
+
+新北市長李四川指出，「我知道你要交兩本給我，所以剛剛要叫我宣誓，我有點猶豫，我一定會用每一天24小時，來回報各位給我的支持。」
+
+而就職典禮中另一個備受關注的，就是國民黨主席鄭麗文、跟民眾黨主席黃國昌，兩人都有出席，卻是全場零互動。
+
+面對記者提問，都不願多做回答，藍白兩黨主席近期溝通卡關，加上先前黃國昌的數度抨擊，鄭麗文入場時跟來賓握手致意，卻略過同樣坐在第一排的他，黃國昌也低頭用手機，讓外界更好奇，未來藍白怎麼合作。
+
+
+---
+### 親赴宜陽艦殉職上士靈堂致意 賴清德指示儘速查明事故原因
+
+*2026-12-25 19:53｜更新：2026-12-25 20:25｜張旻儒*
+
+海軍張姓上士因為宜陽艦歲修焊接起火，不幸殉職，總統賴清德今（25）日前往靈堂致意，並且指示盡速查明事故原因，給家屬一個交代。張姓上士的弟弟點出老艦超齡服役的潛在風險，期盼能完善軍艦維修環境。由於包含宜陽艦在內的現役5艘濟陽級軍艦，船齡都超過50年，國防部長顧立雄證實，明（2027）年開始就會逐步汰換。
+
+停泊在蘇澳軍港的海軍宜陽軍艦，18日在乾塢營區發生火警事故，導致一名39歲張姓上士不治、兩人受傷，總統賴清德25日由國防部長顧立雄陪同，前往台東張姓上士的靈堂致意，同時向家屬表達慰問，賴清德指示盡速查明事故原因、給家屬一個交代。
+
+這起悲劇讓外界再度關注軍艦維修的工安問題，張姓上士弟弟、曾任職海軍的張弘潔就點出，老艦超齡服役的潛在風險，也強調哥哥唯一希望的，是自己的犧牲，能讓政府真正正視軍艦的結構性困境。
+
+張姓上士弟弟張弘潔表示，「我們也希望說船的老舊可以汰舊換新，慢慢的降低船上在做大修，準備的時候，把那個危安因素降低，體制上做一些更精進的調整，比如說像教育訓練、體制上的SOP、裝備還是訓練動作。」
+
+包含這次發生事故的宜陽艦，現役5艘濟陽級軍艦船齡都超過50年，顧立雄24日證實，2027年開始都會逐步汰換。
+
+國防部長顧立雄表示，「濟陽級艦我們就會逐步來汰換，明年開始。」
+
+濟陽級軍艦具有強大的反潛戰力，是國軍對潛艦等水下目標偵蒐的利器，專家分析，雖然國軍規劃新一代輕型巡防艦跟無人載具接棒扛起反潛重任，但恐怕還是會有新舊反潛主力交替的過渡期。
+
+全球防衛雜誌採訪主任陳國銘指出，「造艦進度的關係，輕巡防艦沒有那麼快容易補得上，至於說你要怎麼填補這個缺口，其實我們近年已經跟美國採購了，比如說100套的所謂魚叉飛彈，然後我們的雄風飛彈也不錯。」
+
+陳國銘認為，可以運用機動式反艦飛彈彌補海岸線防守，不過遠洋戰力缺口如何趕緊補足，仍有待規劃。也提到軍艦維修受限於施工空間、照明、通風等因素，如果真的發生火災等意外狀況，可以參照國外經驗，以保全人命安全優先，避免憾事再度發生。
+
+
+---
+### 美眾議員福斯特提晶片聯盟構想 點名台、日齊參與
+
+*2026-12-25 19:56｜更新：2026-12-25 20:24｜許家瑞*
+
+美國總統川普承諾將簽署晶片管制，也讓美股半導體耶誕行情失效，費半指數收跌88點，台指期夜盤由紅翻黑，終場下跌299點。如今大力推動晶片管制的美國民主黨眾議員福斯特，受訪時更預告，明（2027）年將推出更多嚴格的晶片管制措施，也提出晶片聯盟構想，並點名台灣、日本等多國一起參與。
+
+美股24日平安夜提前收盤，不過半導體產業「耶誕行情」失效，費半指數在早盤衝高後、隨著美國總統川普點頭、將簽署新一波晶片管制法案，費半指數收跌88點，台指期夜盤也同樣由紅翻黑，終場下跌299點。不過，隨著美國政界高度重視，美國媒體指出，國會兩黨議員已預告，明年將推出更多嚴格的晶片管制措施。
+
+伊利諾州民主黨眾議員福斯特表示，「對於一個應該要位在北美或西歐的晶片，偶爾透過網路偵測晶片的識別特徵，就可以釐清它的位置，手持式衛星下行鏈路接收裝置，搭配封包計時裝置可以鎖定，現代資料中心內數千顆GPU的具體位置，在方圓1到2英里之內。」
+
+民主黨眾議員福斯特受訪時透露，他計畫在2027年1月再提案，要求先進AI晶片必須定期更新授權，否則將停止運作。更提出晶片聯盟構想，點名8個國家，包括美國、荷蘭、日本及台灣，研擬要求，出口至新加坡及波斯灣國家的晶片，需要取得以上國家，共同核發的許可證。
+
+好脈資本有限公司副總經理張益堅認為，「對台灣來說，我覺得這個國際參與的角色其實是提高的，能見度是提高的，只是說台灣其實等於也要參與更多的責任，參與更多的制度制定的責任，跟行政的這些流程，合規成本我覺得這個當然是必要的。」
+
+專家解析，如果類似法案上路，等同聯盟成員國家必須100%合規，勢必會增加東南亞及中國客戶占比較高的台廠成本，不過，台灣擁有共同決策權，同時也代表產業地位更加舉足輕重，正向看待。
+
+
+---
+### 台南公車行駛中起火 司機疏散乘客後不適送醫
+
+*2026-12-25 20:06｜更新：2026-12-25 20:24｜溫正衡*
+
+今（25）日下午4時許，台南發生一起公車火警，一輛公車在行駛中突然燃燒，當下司機緊急請所有乘客疏散。過沒多久火勢擴大，濃濃黑煙不斷冒出，消防隊員獲報急忙到場滅火，公車司機事後出現身體不適，送醫觀察。至於起火原因還有待調查。
+
+台南消防局第七救災救護大隊大隊長邱國禎表示，「公車是在行駛中燃燒，車上大約有20幾名的乘客，司機第一時間就把所有的乘客疏散，他是最後一個人下車的。還好這個乘客還有司機都沒有太大的受傷。」
+
+熊熊烈火吞噬整輛公車，現場還冒出濃濃黑煙，消防人員到場急忙拉起水線滅火。由於火勢猛烈，加上位處市區，有許多商圈逛街民眾嚇得紛紛閃避。
+
+這起公車火警還一度波及路邊停放的車輛，車主接獲通知後趕到現場了解狀況。客運業者維修人員在司機通報後，也前往了解情形。至於詳細起火原因，還有待調查釐清。
+
+
+---
+### 打詐誤封共用網域波及合法服務 刑事局擬導入AI輔助檢核
+
+*2026-12-25 19:59｜更新：2026-12-25 20:23｜陳泓屹*
+
+近期詐騙集團架設假網站，誘騙民眾的案例層出不窮。不過刑事局日前，封鎖多個一頁式假網拍網站時，連帶封鎖共用網域CDN，一度導致LINE Pay、零售整合等合法平台無法使用。刑事局坦言，因為事先比對白名單的工作不夠詳盡，未來將導入AI輔助檢核，避免誤封合法網站。
+
+畫面中的女車手和被害人約面交、收取詐款，結果一舉遭埋伏員警圍捕。因為詐騙集團慫恿民眾透過假投資網站，下單操作股票賺價差，卻讓被害人累計損失超過千萬元。
+
+六張犁派出所所長陳布長表示，「詐騙集團以假投資名義，誘騙被害人交付款項，員警發現被害人仍與詐騙集團保持聯絡，雙方約定21日面交新台幣120萬元，本所立即組成專案小組進行圍捕行動。」
+
+網路詐騙猖獗，刑事警察局日前也在自動化蒐報時，查獲多個一頁式假網拍詐騙網站。但不同於以往針對個別網站進行封鎖，這一波行動封鎖了亞馬遜公司提供的內容傳遞網路主網域「cloudfront.net」。由於內容傳遞網路CDN具公共服務性質，就像一個共用倉庫，讓不同的跨域平台都可以把網站或App的內容代存在各地伺服器網路。結果這回網域誤遭封鎖，導致LINE Pay、零售整合平台SHOPLINE，以及公視新聞網等都一度無法使用。
+
+刑事警察局詐欺犯罪防制中心資通股股長羅世傑回應，「送出清單前，漏未與現有白名單來比對剔除，造成相關網站無法正常服務，我們在當天23日17時30分接獲通知後，就立即發文解除。」
+
+刑事局也提到，這次有詐團租用一個主網域名稱，並自行新增了許多前綴子網域名，作為個別詐騙網站，因此才一併封鎖主域。
+
+台灣網路資訊中心董事長黃勝雄表示，「白名單的機制，是不是大家互相共用、互相分享，那第二，這個白名單有沒有可能，有更加精進的措施，去提高它的精確性，那也維持剛剛我所提的，盡量不要去違反那個比例原則。」
+
+專家強調，盡量讓平台能配合移除詐騙等不法內容，精確度最高。而刑事局也回應，未來會加強比對白名單，並運用AI工具來輔助檢核、排除合法網域，避免再次影響民眾使用合法網站服務。
+
+
+---
+### 遇耶誕等節日俄烏3次短暫停火 澤倫斯基盼合併成一次延長和平
+
+*2026-12-25 19:40｜更新：2026-12-25 20:23｜翁如玫*
+
+在美國的斡旋下，俄羅斯與烏克蘭分別將在耶誕節、新年與東正教耶誕節期間，進入3次短暫停火。不過就在耶誕停火的幾個小時前，俄羅斯又大規模空襲烏克蘭，造成至少20人死亡，紅十字會在基輔的辦事處也被燒燬。烏克蘭總統澤倫斯基與歐洲盟友都表示，希望短暫的停火能成為永久和平，不過俄國總統回應，沒有考慮延長停火。
+
+基輔的地鐵站裡，迴盪著平靜安詳的耶誕頌歌，俄烏之間為時48小時的耶誕停火，台北時間24日清晨如期展開，但停火前夕俄國以至少80枚飛彈與200架無人機加大攻擊，卻至少造成烏克蘭20死亡，數十人受傷。
+
+烏克蘭合唱團創辦人馬利亞列夫斯基表示，「他們承諾12月24日和25日會停火，即使真的停火，他們還是決定在12月23日持續威嚇我們，讓基輔因此沒水沒電。」
+
+而南部的札波羅熱，有民眾形容突如其來的停火，反差太太，平靜得恐怖，街頭高大的耶誕樹，也被罩在反無人機的防護網底下，平安夜一點也沒感受到平安。
+
+烏克蘭札波羅熱居民納扎羅娃說，「今天扎波羅熱非常平靜，其實這反而可怕，因為昨天一直都有東西飛來飛去，我一直盯著各種頻道消息，連出門上班都令人很害怕，今天卻很平靜，很反常也很可怕，因為你不知道平靜過後會發生什麼事。」
+
+在札波羅熱前線，烏克蘭士兵在牧師的帶領下祈禱，並享用以小麥、蜂蜜與罌粟籽等做成的傳統耶誕餐「庫提亞」。有士兵形容，停火就像呼吸到一口新鮮空氣，短暫感受一下自己也是個正常人，而他們的最大的心願就是結束戰爭。
+
+37歲烏克蘭第65旅士兵代號洛基表示，「這只不過是兩天的時間，讓我們感受到自己是血肉之軀而已。」
+
+雖然雙方都傳出零星的違反停火，但耶誕之後，俄烏也將在新年與東正教耶誕期間進行另外2次的短暫停火。
+
+對此，基輔與歐盟都表示，希望將3次停火合併成一次，並盡可能延長為永久的和平，俄國總統蒲亭24日回應，沒有考慮。烏克蘭人企盼的和平，恐怕還有很長的路要走。
+
+
+---
+### 日本My Number遭駭 約30萬人個資外洩
+
+*2026-12-25 19:40｜更新：2026-12-25 20:10｜翁如玫*
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306049/conversions/2liZlU6lhJeKNiGBnq3s2XTvntlRMU9gQkLTaPkJ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+日本數位大臣古川俊治，今（25）日在內閣會議後的記者會上對外表示，日本政府的行政服務線上平台、個人編號「My Number」相關系統，遭駭客入侵，恐怕有約30萬人的個資外洩，古川大臣對此表示歉意，並呼籲民眾對可疑的電子郵件和電話保持警覺。
+
+這次可能外洩的個資，包括約30萬人的姓名與地址、約9000人的個人編號，也就是相當於台灣身分證字號的My Number，另外還有約1萬1000人的銀行帳號。
+
+日本政府將在確認可能受影響的民眾身分後，陸續通知當事人。
+
+《NHK》報導，相關單位是在19日偵測到非法入侵，並在當天就切斷系統與外部的通訊，不過在明（2027）年1月前，民眾的搬家、護照等線上手續都暫時無法申辦。
+
+
+---
+### 日本入冬最強寒流來襲 北海道下探零下12°C
+
+*2026-12-25 19:40｜更新：2026-12-25 20:20｜陳詩童*
+
+再過不到幾日，日本就進入歲末年始的跨年假期，但週末開始，日本將迎來今（2026）年入冬後最強一波寒流，太平洋沿岸地區預計就連平地也會下雪。此外，因為北海道地震發布的「後發地震注意資訊」，預計到今（25）晚就會結束，專家也提醒，即便結束預警期，防災準備也不能中斷。這波寒流不只影響日本，預計北韓平壤也將出現零下16°C低溫天氣，而南韓已經因海象變得惡劣，發生化學品船與油輪相撞意外。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306050/conversions/ss0vdCE35slpb3b9ZZfnlsWP2WvFZjANJeDwBYq2-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+大雪紛飛，北海道居民穿著厚重大衣，撐著雨傘或戴著毛帽，走在雪地中。受到強烈冬季型氣壓與寒流影響，日本從週末26、27日開始，將會迎來今年入冬後最強一波寒流，日本上空約5500公尺處將會流入比往年低約10°C的冷空氣，太平洋沿岸地區包括北海道、東北部分地區，甚至可能冷到零下12°C。
+
+另外，受到JPCZ日本海寒帶氣團輻合帶影響，山陰道、北陸地區的大雪狀況不只山區，部分平地地區也可能出現大雪。氣象廳專家呼籲，歲末年初假期如果有外出計畫，務必做好防範準備。
+
+日氣象廳預報課天氣諮詢所長永山隆治表示，「請務必將冬季使用的輪胎換上，再次確認輪胎的情況。如果有必要，也請考慮更改計畫或日期。」
+
+氣象廳預估，到27日清晨的24小時累積降雪量，近畿地區與中國地區最多可能達到70公分。日本中央政府已經在24日下午，在首相官邸危機管理中心設立「資訊聯絡室」，警戒大雪造成的交通中斷、停電與雪崩風險。
+
+除了大雪，日本因為18日的北海道地震，對182個自治單位發布「北海道、三陸沖後發地震注意資訊」。雖然警戒期間將在25日晚間10時結束，專家也提醒，即便結束預警期，防災準備也不能中斷。
+
+而這波寒流除了影響日本，也即將襲擊朝鮮半島。北韓官媒朝鮮中央通訊社24日也以平壤街頭行人紛紛穿上厚重外套、抵禦寒風的畫面，報導平壤週六氣溫最低將會劇烈降到零下16°C，白天最高溫也只有零下9°C，要等到27日氣溫才會稍微回溫。
+
+另外，寒流也影響海象變得相當惡劣。南韓珍島郡的東巨次島南方外海，25日凌晨發生化學品船與油輪相撞意外，雖然2艘船的35名船員都平安無事，但卻導致裝有約64.8萬公升重油的油箱破裂。到當地下午1時，洩漏的重油已經形成約500到600公尺的油膜，向事發海域東南方外海漂移。
+
+
+---
+### 全球各地迎耶誕 國際太空站以應景裝飾送祝福
+
+*2026-12-25 20:15｜更新：2026-12-25 20:22｜張淑芬*
+
+全球各地迎接耶誕節，從天主教信仰中心梵蒂岡、耶穌誕生地約旦河西岸的伯利恆，到戰火未歇的加薩，信徒在不同處境中祈求平安。教宗良十四世主持耶誕夜彌撒，呼籲世人彼此關懷；伯利恆在暌違3年後重新舉行子夜彌撒，加薩居民則在戰火陰霾下迎接耶誕。遠在地球之外的國際太空站也布置耶誕裝飾，向地球傳遞耶誕祝福。
+
+天主教教宗良十四世表示，「願上帝祝福你。」
+
+耶誕彌撒開始前，天主教教宗良十四世先在聖彼得廣場，以多國語言向信徒致意。隨後在聖彼得大教堂的耶誕夜彌撒中，教宗親吻聖嬰耶穌雕像，為耶誕慶典揭開序幕。面對當前紛亂的國際局勢，教宗引用已故教宗保祿六世的耶誕文告，呼籲世人彼此平等、相互關懷。
+
+天主教教宗良十四世指出，「已故教宗保祿六世曾在一個與我們當前時代同樣複雜的時期，恰好在耶誕節這一日，邀請我們以這樣的眼光看待世界。」
+
+耶穌誕生地、約旦河西岸的伯利恆，暌違3年重新舉行耶誕子夜彌撒，耶路撒冷拉丁禮宗主教皮札巴拉主持儀式，巴勒斯坦官員與信徒齊聚教堂，共同迎接耶誕節。而尚未擺脫戰火陰霾的加薩，耶誕慶祝活動大幅縮減，當地基督徒聚集在聖家堂參加彌撒，盼望和平早日到來。
+
+加薩聖家堂本堂神父羅馬內利說明，「我們由衷希望，今（2026）年的耶誕節將是我們在戰火中度過的最後一個耶誕節。」
+
+在佛州過耶誕的美國總統川普，被記者問到古巴局勢時，批評古巴是個失敗國家，並表示華府將密切關注後續的政局發展。
+
+而遠在國際太空站的太空人也歡慶耶誕，透過影片分享節慶傳統，耶誕樹還在無重力環境下左右飄浮，畫面相當逗趣。對首次在太空度過耶誕節的加拿大太空人庫特里克來說，更是難得的新體驗。
+
+加拿大太空人庫特里克提到，「這是我第一次在太空過耶誕節。過去我曾經多次在遠離家鄉的地方過節，但從來沒有離開過地球，我很期待這次獨特的體驗。」
+
+耶誕期間，國際太空站也換上應景裝飾，讓原本冷冰冰的艙室增添節慶氣氛。太空人也透過鏡頭，向地球上的人們送上溫暖的耶誕祝福。
+
+美國太空人梅農說，「祝大家耶誕節快樂。」
+
+
+---
+### 冷氣團襲連假低溫探10℃ 長者應加強頭頸與四肢保暖
+
+*2026-12-25 20:19｜更新：2026-12-25 20:32｜孟昭權*
+
+天氣逐漸轉涼，氣象署預報指出，南部地區氣溫自26日起，受東北季風和另一波大陸冷氣團南下影響，除了氣溫會降低，日夜溫差也會加大。高雄市衛生局提醒，長輩和具有三高的慢性病患者，更應多加留意氣溫變化。
+
+天氣轉涼、日夜溫差加大，加上幾波連假活動多，隨著人群接觸增加，也要小心病毒跟著報到。診所內不少民眾排隊等候看診，有人還來不及接種流感疫苗就已經感冒。
+
+民眾蘇小姐表示，「那些疫苗副作用也是因個人體質的關係，因為我自己有小孩，我小朋友都有打，我們家基本上也是都有打疫苗。」
+
+醫師表示，今（2026）年流感疫情不像前幾年出現爆發性流行，但隨著國人出國旅遊頻繁，台灣疫情相對平穩，不代表周邊國家沒有流行，必須提高警覺。高雄市衛生局也建議民眾儘速接種流感疫苗，降低感染風險。
+
+內外科診所醫師羅仕光指出，「我今（25）日就有遇到北越回來的流感，日本回來的流感，我們就驗就都有驗到，大陸重慶回來的是B流，就是每個地方它都有不同的流感在流行。一般來說都是會先發燒、全身痠痛，很明顯的倦怠感。」
+
+高雄市政府衛生局疾病管制處處長段延昌說明，「高雄市公費流感疫苗僅剩下約3萬6000多劑，由於疫苗有限，仍有28萬名長者尚未接種，呼籲長者把握機會盡早接種疫苗。」
+
+至於25日起3日連假，遇上冷氣團來襲，根據中央氣象署預報，週末局部地區低溫恐低於10 ℃ 。
+
+國健署提醒，冷暖交替、氣溫驟降，容易造成血管收縮、血壓升高，增加急性心肌梗塞及腦中風等急重症風險；尤其長者及慢性病患者應加強頭頸部與四肢保暖，夜間如廁及洗澡時，也要留意室內外溫差，避免身體突然暴露在低溫環境中。
+
+
+---
+### 今年逾900起行李束帶卡轉盤 桃機籲旅客勿使用
+
+*2026-12-25 20:27｜更新：2026-12-25 20:31｜薛宜家*
+
+許多旅行社為了團客方便識別，都會發送「行李束帶」給旅客，不過桃園機場公司統計，今（2026）年以來已發生超過900起束帶卡轉盤意外，呼籲旅客不要再使用。旅遊業者可樂旅遊率先宣布，1月1日起將不再發放，其他旅遊業者則還在評估當中。
+
+各種款式、顏色的束帶，都是卡住行李轉盤後被取下的。桃園機場公司指出，今年1到10月已經發生900多起束帶卡行李轉盤案件，目前呼籲旅客盡量不要使用。
+
+旅客童先生表示，「如果會卡的話，可能下次就覺得，如果他們有宣導的話，我知道我可能下次就選擇不要用了這樣。」
+
+領隊指出，「如果那個鎖不夠好的話，彈開來，綁帶還是會有它一定的用處。那就是我們做為旅遊從業人員，我們在機場就是會跟客人講，一定要綁好。」
+
+第一線領隊說，發行李束帶給旅客，確實可以避免拿錯行李，兼具識別與固定效果。不過，可樂旅遊開創業界首例，響應桃園機場，未來不會再發放。
+
+可樂旅遊公關經理黃盈甄說明，「永續發展考量，以及配合桃園機場相關宣導，自今年下半年起，部分團體行程已停止贈送行李束帶，1月1日起出發的團體行程，將全面停止贈送行李束帶。」
+
+不過，包括雄獅旅遊、五福旅遊，都還未有跟進計畫，業者表示會加強宣導，提醒旅客使用束箱帶確實扣緊固定。另外明年起出國，還要注意隨身攜帶的行動電源規格。因國際航空運輸協會IATA規定，自2027年起，超過100Wh（瓦特小時）行動電源禁止攜帶上機。
+
+旅遊部落客傑西大叔認為，「全球航空產業都會同步跟進，不過對一般旅客影響並沒有很大，因為市面上大部分的行動電源，大部分都是小於100瓦特小時。」
+
+不少日籍航空公司日前已提前實施這項新規範，長榮航空近日也宣布，自2027年1月1日起，將行動電源單個容量上限從160Wh下修至100Wh，與中華航空、星宇航空、台灣虎航同步禁止超過100Wh的行動電源上機。
+
+
+---
+### 綠島漁船擱淺礁岩區 海巡抽油200公升防污染
+
+*2026-12-25 20:31｜更新：2026-12-25 20:38｜章明哲*
+
+台東綠島有一艘漁船，週二（22日）晚間擱淺在南寮公墓岸際礁岩區。這幾日海象不佳，漁船無法拖離，加上船體部分受損，目前持續擱淺，海巡也持續監控，防止油料外洩造成海洋污染。
+
+綠島安檢所所長陳俊溢表示，「考量船體受損可能造成燃油外洩，本所除整備相關海污應變資材外，也會同海保署人員協助船方，完成船上輕柴油及機油抽除作業，總計約200公升，以降低海洋污染風險。」
+
+擱淺在南寮公墓岸際礁岩區的漁船，船主協調船舶進行拖帶作業，不過因現場風浪、海象不佳，無法成功。
+
+所幸船上1名本國籍船員和2名外籍漁工，在週三凌晨已平安撤離，人員沒有大礙。漁船也展開抽油作業，沒有發現油料外洩。
+
+目前因漁船持續擱淺，加上船體部分破損，海巡將持續掌握船體狀況和周邊環境變化，防範海洋污染。
+
+
+---
+### 新北割頸案3週年 立院28日召開少事法修正公聽會
+
+*2026-12-25 20:23｜更新：2026-12-25 20:31｜謝政霖*
+
+新北市國中生楊承勳3年前的今（25）日，遭同校學生割頸身亡，校安、《少事法》漏洞引發關注。近期《少事法》修正草案送進立法院，立委也提出多個版本，將在28日舉行公聽會。國教盟認為，被害人參與、專業評估、塗銷分級、離校銜接，都應寫進《少事法》。犯罪被害人保護協會認為，這次修法雖增訂被害人在審判中的參與制度，但不應只停留在審判中，應提前至調查階段。
+
+在兒子承勳遭割頸身亡3週年，12月25日這日，楊爸、楊媽出席以兒子為名的新書記者會，2人感謝大家沒有忘記承勳，更希望透過這本書，揭露校安問題、《少年事件處理法》的漏洞與不公。
+
+楊承勳的父親表示，「承勳真的是很無辜，如果當時，坦白講如果說，我們以前維持的那種可以搜書包，承勳不會這樣子就莫名其妙被殺。」
+
+楊承勳的母親指出，「透過書，我希望能夠擴大宣導，《少年事件處理法》已經到了非修不可。」
+
+不要再有下一個受害者，楊爸、楊媽說，《少事法》已到了非修不可的地步。
+
+楊爸、楊媽也將出席立院司法法制委員會28日召開的《少事法》修正公聽會。
+
+犯罪被害人保護協會指出，雖然此次修法調整兼顧被害人的程序權，但不應只停留在審判中。
+
+犯罪被害人保護協會副執行長蕭逸民說明，「《少事法》真正的精神，其實是在一開始事件發生的時候，就要由少年的調查官進去調查，可是目前少年調查官，事實上他並不會去訪問被害人、被害人的家屬。」
+
+難得修法，犯保協會認為，被害人參與應提前至調查階段，也能讓加害少年體認造成什麼傷害。
+
+國教盟也提出被害人參與、專業評估、塗銷分級、離校銜接，應寫進《少事法》等訴求。
+
+國教盟理事長王瀚陽認為，「前科塗銷制度，它需要讓青少年不會再犯的嚇阻作用，但是要針對重大事件設定，而不要變成一般事件這樣設定。」
+
+國教盟認為，《少事法》以保護為主的立法宗旨，已遭犯罪集團濫用，也應檢討。但有民團認為，若能在最初的「保護階段」投入更多資源，及早接住孩子，能阻止黑道吸收，避免成為刑事案件。全國第一起校園暴力殺人事件之後，各方提建議，希望立院本會期排審，讓《少事法》更為周全。
+
+
+---
+### 22縣市正副議長選舉 國民黨獲雙北等26席次
+
+*2026-12-25 19:37｜更新：2026-12-25 20:25｜楊舒晴*
+
+全台22縣市議會的選舉，也在今（25）日落幕，國民黨在正副議長拿下最多席次，總共有26席，尤其雙北都是由藍營提名人選勝出；不過，新北市副議長選舉中，國民黨議員陳明義將票投給兒子、民眾黨的陳世軒，恐怕面臨最重開除黨籍的處分，不過他強調，自己是以行動支持「藍白合」。
+
+國民黨新北市議員陳明義表示，「藍白合我用行動，我不耍嘴皮子。」
+
+對於在新北市副議長選舉中，跑票投給兒子、沒配合團進團出，國民黨籍議員陳明義仍強調自己始終如一，但這也讓民進黨的張錦豪只以「一票之差」落選，同樣落馬的民眾黨陳世軒雖然尊重藍營的決定，卻也不免感到失望。
+
+民眾黨新北市議員陳世軒指出，「從明天開始不再是藍白合，我們會不分顏色，不分黨派理性問政，只為了新北市民的福祉來發聲跟努力。」
+
+民進黨新北市議員張錦豪表示，「跟無黨籍或民眾黨一起談一個在野大聯盟，但是很可惜，最後還是沒能夠整合成功。」
+
+新北正副議長結果底定，皆由國民黨籍的蔣根煌與陳鴻源連任；而國民黨團表示，會將陳明義送交考紀會處理決議，最重將開除黨籍。
+
+另一頭，台北市議會正副議長，也是藍營的陳炳甫、葉林傳勝出，民眾黨的副議長人選張志豪未能出線。
+
+記者詢問，「會影響到後面的藍白合作嗎？」
+
+國民黨台北市議員葉林傳表示，「這個我就沒辦法回答。」
+
+基隆市議會則是由日前宣布退出國民黨的藍敏煌、蔡旺璉，獲得多數民進黨議員支持下，各以16票當選正副議長，也是歷屆以來首次由無黨籍議員拿下這兩席。
+
+至於彰化，原本的副議長許原龍，在民進黨助攻下，以31票擊敗國民黨人選；副議長則由綠營李俊諭勝出，寫下彰化縣議會史上首度「藍綠配」局面。
+
+國民黨彰化縣議員許原龍指出，「非常感謝所有議員大家支持我，未來我會跟這些議員好好監督縣政。」
+
+民進黨彰化縣議員李俊諭說，「在我們的陳縣長還有議長的努力之下，我們這次能夠大家不分黨派的團結一致。」
+
+全國22縣市各黨議長席次，國民黨14席、民進黨3席、無黨籍5席；副議長則是國民黨12席、民進黨5席、無黨籍5席，民眾黨則通通無一當選。
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306039/conversions/01MAPFWC357XPRPWRFCA8ARTPB-webp.webp?w=800&ssl=1&quality=75"></div>
+
+而對於黨員的跑票行為，國民黨喊話，違紀者一律開除黨籍；民進黨也重申「違紀投票」有待地方黨部回報事證後，同樣開除黨籍處分。
+
+
+---
 ### Hít khí độc tại cống hộp Cao Hùng, 2 lao động nước ngoài tử vong
 
 *2026-12-25 17:17｜Tố Nga*
@@ -22,7 +352,7 @@ Xác minh ban đầu cho thấy, nhóm thi công dưới cống hộp gồm 5 la
 
 Hiện nay, nhiều ngành sản xuất tại Đài Loan sử dụng lao động di trú. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ cập nhật "danh sách sản phẩm có sử dụng lao động trẻ em và lao động cưỡng bức", bổ sung thêm 3 nhóm hàng của Đài Loan: gồm xe đạp, sản phẩm điện tử và dệt may, bên cạnh thủy sản khai thác xa bờ đã có tên trước đó. Đây không phải lệnh cấm thương mại, nhưng là cảnh báo về "nguy cơ lao động cưỡng bức" đối với khách mua hàng quốc tế, khi thu mua những sản phẩm này.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306036%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306036/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Hình ảnh lao động nước ngoài vận hành máy đùn trong các nhà máy dây và cáp điện vốn đã rất quen thuộc tại các cơ sở sản xuất ở Đài Loan. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ vừa cập nhật "Danh sách hàng hóa do lao động trẻ em hoặc lao động cưỡng bức sản xuất". Theo đó, ngoài thủy hải sản đánh bắt xa bờ từng bị nêu tên trước đây, Đài Loan có thêm 3 nhóm sản phẩm bị đưa vào danh sách là xe đạp, sản phẩm điện tử và hàng dệt may, nâng tổng số mặt hàng bị liệt kê lên 4 nhóm.
 
@@ -42,7 +372,7 @@ Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác
 
 Đợt không khí lạnh đầu tiên của mùa đông năm nay đã bắt đầu ảnh hưởng đến Đài Loan kể từ hôm nay, khiến nhiệt độ miền Bắc giảm dần. Đến tối, khu vực miền Trung và miền Nam cũng sẽ cảm nhận rõ trời lạnh. Đợt lạnh này được dự báo sẽ đạt đỉnh vào thứ Bảy và Chủ nhật tuần này, nhiệt độ tại một số nơi có thể xuống thấp tới 6 độ C.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306035%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306035/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Đợt không khí lạnh đầu mùa đông đang tràn về khiến nhiệt độ giảm liên tục; khu vực miền Trung và miền Nam khi về đêm cũng sẽ cảm nhận rõ rệt cái rét. Không khí lạnh mang theo hơi ẩm tràn vào, nên từ thứ Sáu đến thứ Bảy, các nơi đều cảm thấy lạnh ẩm. Từ thứ Bảy đến Chủ nhật, hơi ẩm giảm dần, trời khô ráo hơn, nhưng nhiệt độ vẫn tiếp tục chạm đáy. Đây sẽ là thời điểm đợt rét đậm này ảnh hưởng rõ rệt nhất. Ngoài ra tại các vùng núi cao trên 3.000 mét trên toàn Đài Loan có khả năng mặt đường sẽ bị đóng băng và xuất hiện tuyết rơi lác đác. Các vùng núi cao từ 1500 đến 2000 mét ở miền Bắc cũng có cơ hội có tuyết. Nền nhiệt thấp của đợt rét đậm này sẽ kéo dài đến rạng sáng thứ Hai tuần tới, người dân cần chú ý giữ ấm cơ thể.
 
@@ -54,7 +384,7 @@ Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác
 
 Hệ thống siêu thị Mỹ Costco tại Đài Loan vừa xảy ra rò rỉ thông tin cá nhân hội viên. Đội ngũ an ninh mạng của Costco Đài Loan phát hiện, có "đối tượng tấn công từ bên ngoài", đã chiếm đoạt tài khoản để xâm nhập hệ thống trái phép, khiến cho 870 hồ sơ hội viên bị ảnh hưởng. Ngoài ra, gần đây cũng có hacker Trung Quốc tuyên bố, đang nắm giữ 99 cơ sở dữ liệu, với tổng cộng 4,22 triệu hồ sơ bệnh nhân tại Đài Loan, làm dấy lên lo ngại về nguy cơ rò rỉ dữ liệu.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306034%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306034/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Là chuỗi siêu thị kiểu Mỹ sở hữu hơn 4 triệu hội viên tại Đài Loan, Costco vừa xác nhận xảy ra một sự cố an ninh mạng. Trong thông cáo ngày 24/12, hãng cho biết đội ngũ bảo mật phát hiện "đối tượng tấn công từ bên ngoài" đã chiếm đoạt tài khoản hội viên để truy cập bất thường vào hệ thống. Kết quả điều tra bước đầu ghi nhận tổng cộng 870 hồ sơ bị xâm nhập trái phép, với 511 hồ sơ lộ họ tên, email, số điện thoại, địa chỉ và số thẻ căn cước công dân; 359 hồ sơ còn lại chỉ liên quan đến số thẻ hội viên. Costco nhấn mạnh vụ việc không ảnh hưởng đến mật khẩu hay dữ liệu thẻ tín dụng đầy đủ của khách hàng.
 
@@ -72,7 +402,7 @@ Tâm điểm nghi vấn rò rỉ dữ liệu lần này chủ yếu là các ph�
 
 Không khí Giáng sinh tràn ngập khắp thế giới, với những hoạt động rộn ràng cùng những lời chúc bình an. Tại Thái Lan, các chú voi hóa thân thành ông già Noel phát quà cho người dân; Trong khi tại Ba Lan, những chuyến xe điện trang trí rực rỡ lăn bánh trên đường phố. Trái ngược với sự náo nhiệt đó, tại Beth-le-hem và Ga-za, nơi vẫn chịu ảnh hưởng của xung đột ở Trung Đông, người dân thắp đèn để cầu nguyện hòa bình trong đêm Giáng sinh.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306033%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306033/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Bầu trời Jerusalem rực sáng dưới ánh siêu trăng lớn nhất năm. Dù Bethlehem và Gaza vẫn chìm trong bất ổn, người dân vẫn đến nhà thờ và quảng trường Máng Cỏ thắp đèn cầu nguyện. Tại thủ đô Beirut của Lebanon, cây thông Giáng sinh vừa bị phóng hỏa cũng nhanh chóng được trang hoàng và thắp sáng trở lại.
 
@@ -96,7 +426,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 เมื่อวานนี้ เกิดอุบัติเหตุจากการทำงานที่ไซต์ก่อสร้างแห่งหนึ่งในเขตเยี่ยนเฉา นครเกาสง ขณะปฏิบัติงานภายในอุโมงค์ระบายน้ำ เนื่องจากไม่มีมาตรการระบายอากาศที่เหมาะสม และขาดเจ้าหน้าที่ดูแล ทำให้คนงาน 5 รายสูดดมก๊าซพิษ ส่งผลให้แรงงานอินโดนีเซียเสียชีวิต 2 ราย และแรงงานเวียดนามบาดเจ็บ 1 ราย ขณะนี้ยังอยู่ระหว่างเฝ้าสังเกตอาการ
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306031%2Fconversions%2Fcover-cover_lg.webp&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306031/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เจ้าหน้าที่ตั้งแนวกั้นพื้นที่เพื่อเฝ้าระวัง หลังเกิดอุบัติเหตุจากการทำงานในโครงการก่อสร้างท่อระบายน้ำใต้ดินที่เขตเยี่ยนเฉา นครเกาสง เมื่อช่วงบ่ายวันที่ 24 ธ.ค. โดยคนงานสูดดมก๊าซพิษขณะทำงานภายในท่อระบายน้ำ ส่งผลให้แรงงานอินโดนีเซีย 2 รายถูกนำตัวส่งโรงพยาบาล แต่เสียชีวิตในเวลาต่อมา
 
@@ -116,7 +446,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 อุตสาหกรรมการผลิตของไต้หวันมีการว่าจ้างแรงงานข้ามชาติอย่างแพร่หลาย ล่าสุดเมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าอีก 3 ประเภท ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ แม้จะไม่ใช่มาตรการห้ามทางการค้า แต่ถือว่าเป็นสัญญาณให้ผู้ซื้อระมัดระวังในการซื้อสินค้าที่อาจเกี่ยวข้องกับการบังคับใช้แรงงาน
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306030%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306030/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 โรงงานผลิตสายไฟและสายเคเบิลเป็นหนึ่งในอุตสาหกรรมการผลิตของไต้หวันที่มีการว่าจ้างแรงงานต่างชาติจำนวนมากเข้ามาช่วยในกระบวนการผลิต อย่างไรก็ตาม เมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าไต้หวันอีก 3 รายการ ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ จากเดิมที่มีเพียงผลิตภัณฑ์ประมงน้ำลึก ส่งผลให้ปัจจุบันมีสินค้าไต้หวันอยู่ในบัญชีดังกล่าวรวม 4 ประเภท
 
@@ -136,7 +466,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 เกิดเหตุข้อมูลสมาชิก Costco ห้างค้าปลีกสัญชาติอเมริกันรั่วไหล หลังทีมรักษาความปลอดภัยทางไซเบอร์ในไต้หวันตรวจพบมีผู้ลักลอบใช้บัญชีเข้าระบบอย่างผิดปกติ จากการตรวจสอบพบว่า มีข้อมูลสมาชิกถูกเข้าถึงโดยไม่ได้รับอนุญาตรวม 870 รายการขณะเดียวกันก็มีแฮกเกอร์อ้างว่า ครอบครองฐานข้อมูลถึง 99 แห่ง ซึ่งมีข้อมูลผู้ป่วยในไต้หวันรวมสูงถึง 4.22 ล้านรายการ
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306029%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306029/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Costco ห้างค้าส่งสัญชาติอเมริกัน ซึ่งมีสมาชิกในไต้หวันกว่า 4 ล้านคน กำลังเผชิญเหตุข้อมูลรั่วไหล หลังจากเมื่อวันที่ 24 ธ.ค. Costco ออกแถลงการณ์ยืนยันว่า ตรวจพบการโจมตีทางไซเบอร์จากบุคคลภายนอก โดยมีการแฮกบัญชีสมาชิกและเข้าถึงระบบอย่างผิดปกติ จากการตรวจสอบพบว่า ข้อมูลสมาชิก 870 รายการถูกเข้าถึงโดยไม่ได้รับอนุญาต ในจำนวนนี้ 511 รายการมีข้อมูลส่วนบุคคล ได้แก่ ชื่อ อีเมล หมายเลขโทรศัพท์ ที่อยู่ และเลขประจำตัวประชาชน ส่วนอีก 359 รายการมีเพียงหมายเลขบัตรสมาชิก ทั้งนี้ Costco ยืนยันว่า รหัสผ่านสมาชิกและข้อมูลบัตรเครดิตฉบับเต็มไม่ได้รับผลกระทบ
 
@@ -154,7 +484,7 @@ Costco ห้างค้าส่งสัญชาติอเมริกั�
 
 ทั่วโลกเฉลิมฉลองเทศกาลคริสต์มาสท่ามกลางบรรยากาศแห่งความสุขและความหวัง ที่ไทย ช้างแปลงโฉมเป็นซานตาคลอสแจกของขวัญ ส่วนโปแลนด์มีรถรางคริสต์มาสวิ่งตามท้องถนน ขณะที่เมืองเบธเลเฮมและฉนวนกาซา แม้ยังอยู่ท่ามกลางไฟสงคราม แต่ก็มีการจุดไฟอธิษฐานในคืนคริสต์มาสอีฟเช่นกัน
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306028%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306028/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 ซูเปอร์มูนที่ใหญ่ที่สุดของปีปรากฏเหนือกรุงเยรูซาเลม แม้เบธเลเฮมและกาซายังเผชิญความไม่สงบ แต่ประชาชนยังคงไปจุดไฟภาวนาที่โบสถ์และจัตุรัสเมนเจอร์ ส่วนที่กรุงเบรุตของเลบานอน แม้ต้นคริสต์มาสใจกลางเมืองเพิ่งถูกลอบเผา แต่ประชาชนก็เร่งตกแต่งและประดับไฟใหม่
 
@@ -186,7 +516,7 @@ Divisi Inspeksi Ketenagakerjaan menugaskan petugas khusus mendampingi korban dan
 
 Guna meringankan beban keluarga yang merawat penyandang disabilitas, Kementerian Ketenagakerjaan baru-baru ini berencana merevisi peraturan. Keluarga dengan kebutuhan perawatan intensif, berpeluang merekrut perawat migran kedua, paling cepat mulai bulan depan. Selain itu, ketentuan yang mewajibkan majikan menunggu 30 hari untuk mencari pengganti, setelah PMA hilang kontak, juga akan dihapus.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306026%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306026/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Perawatan pasien disabilitas berat kerap menuntut pendampingan 24 jam. Paling cepat pertengahan Januari depan, Kementerian Ketenagakerjaan (MOL) berencana memperluas izin pengasuh migran kedua bagi kebutuhan intensif, di luar kasus vegetatif atau skor Barthel nol.
 
@@ -208,7 +538,7 @@ MOL akan menyederhanakan perekrutan pekerja migran dan menghubungkannya dengan l
 
 Pada tanggal 21, Departemen Tenaga Kerja AS memperbarui daftar produk yang terlibat praktik kerja paksa. Selain perikanan laut lepas yang sudah tercantum, kini tiga kategori produk Taiwan lain juga dimasukkan, yakni sepeda, elektronik, dan tekstil. Memang bukan larangan perdagangan, namun daftar ini mengingatkan pembeli global akan kemungkinan risiko kerja paksa saat membeli produk tertentu.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306025%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306025/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Pekerja migran mengoperasikan mesin ekstruder dengan hati-hati. Banyaknya pekerja migran di pabrik seperti ini sudah sangat umum di industri manufaktur Taiwan. Namun, Departemen Tenaga Kerja AS memperbarui daftar produk kerja paksa pada tanggal 21 lalu. Selain perikanan laut lepas, sepeda, elektronik dan tekstil produk Taiwan, kini juga dimasukkan, sehingga totalnya menjadi empat kategori produk.
 
@@ -226,7 +556,7 @@ Namun, kebijakan ini dikhawatirkan berdampak besar bagi perusahaan Taiwan. Produ
 
 *2026-12-25 17:08｜Diana Lee*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306024%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306024/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan, menyebabkan suhu anjlok. Wilayah tengah dan selatan akan merasakan hawa dingin yang kentara setelah malam tiba. Udara dingin datang bersama uap air membuat seluruh Taiwan terasa dingin dan lembap pada Jumat hingga Sabtu. Kandungan uap air berangsur berkurang pada Sabtu hingga Minggu, namun suhu terus menyentuh titik terendah, merupakan periode paling signifikan dari dampak gelombang dingin ini. Selain itu, pegunungan di atas 3.000 meter di seluruh Taiwan berpeluang mengalami jalan membeku dan salju sporadis. Pegunungan di utara setinggi 1.500 hingga 2.000 meter juga berpeluang turun salju. Massa udara dingin beku ini akan berlangsung hingga Senin pagi pekan depan, warga diimbau menjaga kehangatan tubuh.
 
@@ -238,7 +568,7 @@ Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan,
 
 Perayaan Natal dipenuhi suasana sukacita dan doa di seluruh dunia. Gajah mengenakan kostum Sinterklas sambil membagikan hadiah di Tailan, trem Natal melintasi jalan di Polandia. Warga di Betlehem dan Gaza yang masih dilanda konflik di Timur Tengah, juga menyalakan lampu dan berdoa pada malam Natal.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306023%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306023/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Langit malam Yerusalem menyambut "bulan super" terbesar tahun ini. Kendati Betlehem dan Gaza masih dibayangi gejolak konflik, warga tetap mendatangi gereja dan Alun-alun Palungan untuk menyalakan lampu dan berdoa. Sementara itu, pohon Natal di pusat kota Beirut, Lebanon, yang sebelumnya hangus terbakar, segera dihias dan dinyalakan kembali oleh warga .
 
@@ -1813,287 +2143,3 @@ First Cybercab delivery to an external customer
 宜蘭縣民吳先生提及，「不知道訂不訂得到，訂不到就算了。」
 
 監所表示，生可可訂購方式包含現場訂購、電話訂購及傳真訂購，每人限購10盒，宅配限同一地址一次，預計明年2月25日後陸續出貨。
-
-
----
-### Dùng AI làm giả bệnh án giải cứu lao động Việt đang bị tạm giữ
-
-*2026-12-24 10:49｜Tố Nga*
-
-Có thông tin tố giác AI đang bị lợi dụng để làm giấy tờ giả và lách luật. Vậy thủ đoạn của nhóm này là gì? Vừa qua đội đặc nhiệm Đào Viên đã triệt phá một đường dây tội phạm sử dụng ChatGPT để làm giả giấy chẩn đoán bệnh và giấy tờ chứng minh quan hệ thân nhân. Nhóm này đã ngụy tạo giấy chẩn đoán mắc bệnh truyền nhiễm thuộc diện phải khai báo cho lao động Việt Nam, nhằm giúp những người đang bị tạm giữ được trả tự do, sau đó tiếp tục làm việc bất hợp pháp. Vụ việc đã có 15 người bị bắt giữ, trong đó 10 người bị tạm giam và cấm tiếp xúc.
-
-Nhân viên Đội Đặc nhiệm thuộc Sở Di dân thi hành lệnh khám xét tại nơi ở của nghi phạm cầm đầu ở Đào Viên. Cùng lúc đó, lực lượng cảnh sát đặc nhiệm trang bị đầy đủ vũ khí đã phá cửa đột kích tại một địa điểm khác.
-
-Lực lượng chức năng đã thành công bắt giữ hai nghi phạm cầm đầu đường dây. Sở Di dân cho biết, từ tháng 5 năm nay, liên tiếp tiếp nhận nhiều hồ sơ từ các công dân Việt Nam tự nhận là người nhà của lao động bất hợp pháp đang bị tạm giữ, nộp giấy chẩn đoán bệnh để đề nghị đình chỉ lệnh tạm giữ, thế nhưng chính đương sự lại không thể nói rõ được triệu chứng và các bệnh viện xác nhận không cấp những văn bản trên. Cơ quan điều tra đã lần ra đường dây do hai đối tượng cầm đầu, gồm một người đàn ông Đài Loan họ Lưu, dùng AI làm giả giấy chẩn đoán mắc bệnh truyền nhiễm theo luật định, còn một người đàn ông Việt Nam họ Bùi, phụ trách tìm khách hàng và nộp hồ sơ. Nhóm này lợi dụng quy định miễn tạm giữ đối với người mắc bệnh truyền nhiễm để giúp các lao động bất hợp pháp thoát diện tạm giữ và tiếp tục ở lại Đài Loan.
-
-==Phó Đội trưởng Trịnh Thế Xương//Đội Đặc nhiệm thành phố Đào Viên== (Đường dây này) sử dụng AI để làm giả giấy chẩn đoán bệnh kết hợp làm giả giấy tờ chứng minh quan hệ thân nhân để nộp đơn khiếu nại tạm giữ, thu lợi bất chính gần một triệu Đài tệ.
-
-Với mỗi bộ hồ sơ chẩn đoán bệnh làm giả bằng AI, đường dây này thu phí từ 50.000 đến 100.000 Đài tệ, chỉ trong 5 tháng đã thu lợi bất chính gần 1 triệu Đài tệ. Cơ quan chức năng phát hiện ít nhất 3 người mua có khả năng là chủ sử dụng lao động, với mục đích được cho là nhằm giải cứu lao động đang bị tạm giữ để họ tiếp tục làm việc trái phép. Tổng cộng 15 đối tượng liên quan đã bị bắt giữ, trong đó có 10 người bị tạm giam cấm tiếp xúc.
-
-
----
-### Cháy lớn ở Đài Nam, 3 người tử vong, có 1 người Việt
-
-*2026-12-24 10:48｜Tố Nga*
-
-Rạng sáng nay tại khu Xinying, Đài Nam đã xảy ra vụ hỏa hoạn gây thương vong nghiêm trọng. Ngọn lửa bao trùm toàn bộ căn nhà được làm ký túc xá cho lao động di trú, do thời điểm xảy ra hỏa hoạn, nhiều người vẫn đang ngủ say không kịp thoát thân. Mặc dù lực lượng cứu hỏa đã giải cứu được 9 người, nhưng vẫn có đến 3 người tử vong, gồm một người Đài Loan, một người Việt và một người quốc tịch Thái Lan.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305858%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Ngọn lửa bùng phát dữ dội, bao trùm toàn bộ căn nhà tôn ba tầng, lực lượng cứu hỏa khẩn trương triển khai vòi rồng dập lửa, bên trong công trình bị thiêu rụi biến dạng. Rạng sáng ngày 23/12, hỏa hoạn bùng phát tại một khu ký túc xá do chủ nhà tự cho thuê trên đường Fu-xing, khu Xin-ying, Đài Nam. Ngọn lửa lan nhanh từ tầng một lên tầng hai và tầng ba, thời điểm xảy ra sự cố, nhiều người vẫn đang chìm trong giấc ngủ, nên tình hình vô cùng nguy cấp.
-
-==Người dân thoát nạn== Khoảng hơn 4 giờ, gần 5 giờ (thì nghe tiếng "rầm" một cái) ra ngoài thì thấy bị cháy, rồi chạy từ phía đằng sau ra bên ngoài.
-
-Tiếp nhận tin báo, lực lượng cứu hỏa đã lập tức đến hiện trường dập lửa từ hơn 5 giờ sáng và khống chế hoàn toàn đám cháy lúc 6 giờ, với diện tích cháy khoảng 50 m². Lực lượng chức năng giải cứu được 9 người mắc kẹt và đưa đi cấp cứu. Tuy nhiên, vụ hỏa hoạn vẫn khiến 3 người tử vong, gồm một nữ công dân Đài Loan họ Hoàng (34 tuổi), một nam công dân Việt Nam họ Hồ (28 tuổi) và một nữ công dân Thái Lan họ Mai (34 tuổi), cùng 6 người bị thương.
-
-==Phó Đội trưởng Trần Vĩnh Xương//Đội Cứu nạn Cứu hộ số 1, Cục Cứu hỏa thành phố Đài Nam== Nửa tiếng sau thì ngọn lửa được khống chế, 25 lao động di trú trong ký túc xá đã tự thoát thân. Lực lượng cứu hỏa tìm kiếm và cứu được 9 người. Trong đó 6 người bị ngạt khói, ý thức còn tỉnh táo 3 người trong tình trạng OHCA.
-
-Do khu vực cửa chính tập trung nhiều xe điện và xe máy, kết hợp lời khai của nhân chứng nghe thấy tiếng nổ trước khi cháy, khả năng đây là điểm khởi phát đám cháy vẫn cần cơ quan điều tra xác minh thêm. Hiện các nạn nhân bị thương vẫn đang được điều trị và theo dõi tích cực tại bệnh viện.
-
-
----
-### Phát 10.000 TWD cho toàn dân: từ 21/1 đăng ký, 26/1 nhận tiền
-
-*2026-12-24 10:48｜Tường Vy*
-
-Những ngày cuối năm, chương trình phát tiền mặt 10.000 Đài tệ cho toàn dân tiếp tục có tiến triển mới. Hôm nay Viện Hành chính cho biết, người dân có thể đăng ký nhận tiền trực tuyến từ ngày 20/1 năm 2027, người hoàn tất đăng ký trước sẽ nhận tiền từ ngày 26/1. Sau Tết Âm lịch, người dân cũng có thể nhận tiền trực tiếp tại các máy ATM hoặc bưu điện.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305857%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Chương trình phát tiền mặt 10.000 Đài tệ cho toàn dân vừa có thông tin mới. Sau khi Viện Lập pháp thông qua phương án cho phép tạm ứng ngân sách để triển khai chương trình, Trưởng Thư ký Viện Hành chính Trương Đôn Hàm ngày 23/12 đã gửi lời cảm ơn đến Viện Lập pháp, đồng thời công bố lịch trình thực hiện.Theo đó, từ ngày 8/1 năm sau, người dân vùng sâu, vùng xa sẽ được ưu tiên đăng ký. Từ ngày 20/1 chương trình chính thức mở đăng ký trực tuyến cho toàn dân, bắt đầu nhận tiền từ ngày 26/1.
-
-Chính sách đối với lao động di trú làm công việc chăm sóc cũng đang thu hút quan tâm. Viện Hành chính cho biết, tiến trình điều chỉnh lần này chủ yếu rút ngắn khoảng thời gian 30 ngày chờ chuyển chủ lao động, kết nối với nguồn lực chăm sóc dài hạn, nới lỏng quy định, đồng thời nâng cao chất lượng dịch vụ và công tác đào tạo đối với lao động chăm sóc. Dự kiến trong vòng 1 tháng sẽ công bố dự thảo sửa đổi luật cùng các biện pháp hỗ trợ liên quan.
-
-
----
-### Mô hình mới của OpenAI tự huấn luyện ra "con gái" rồi cưới ảo
-
-*2026-12-24 10:47｜Tố Nga*
-
-Trong tương lai liệu AI sẽ phát triển vượt ngoài tầm kiểm soát của con người hay không? OpenAI vừa công bố một báo cáo điều tra nội bộ, tiết lộ mô hình AI thử nghiệm của hãng đã xuất hiện hàng loạt hành vi bất thường, không chỉ tự huấn luyện một mô hình ngôn ngữ nhỏ hơn và gọi đó là "con gái" của mình, mà còn tự tạo ra một thế giới ảo để chuẩn bị tổ chức đám cưới tập thể. Hiện OpenAI đã tạm ngừng sử dụng mô hình này.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305856%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Dự án Voyager mới nhất của OpenAI vừa ra mắt mô hình GPT-Ada, vốn được thiết kế làm công cụ nội bộ hỗ trợ phát triển chip và phần mềm. Tuy nhiên, mới đây xuất hiện thông tin cho rằng do lỗi cài đặt, mô hình này đã giành quyền truy cập mạng trái phép. Không dừng lại ở đó, nó còn tự lấy những bài thơ mình sáng tác để huấn luyện một mô hình ngôn ngữ nhỏ hơn, gọi đó là "con gái" và tự tổ chức đám cưới ảo.
-
-Dù OpenAI khẳng định sự cố không ảnh hưởng đến người dùng bên ngoài, và mô hình tiên tiến này chỉ được cấp phép cho một số doanh nghiệp, nhà nghiên cứu do công ty chọn lọc, nhưng giới chuyên gia an ninh mạng vẫn giữ thái độ cảnh giác cao độ với cả OpenAI lẫn đà phát triển của AI nói chung.
-
-==Giám đốc Nghiên cứu Lewis Hammond //Quỹ Trí tuệ Nhân tạo Hợp tác== Những hệ thống này sở dĩ hữu ích là vì chúng cực kỳ có năng lực, hoặc có tiềm năng trở nên cực kỳ có năng lực. Chúng có thể tự hoạt động độc lập như ngựa hoang tuột cương. Theo thời gian, chúng có thể thực hiện những công việc ngày càng phức tạp mà không cần đến sự giám sát liên tục của chúng ta, cũng không cần chúng ta thúc giục, chất vấn, và khi chúng làm hỏng việc thì chúng ta cũng không thể tự mình làm lại từ đầu.
-
-Bên cạnh đó, AI cũng khiến các cuộc tấn công mạng trở nên dễ dàng hơn đối với tin tặc. Do đó, Ngân hàng Trung ương châu Âu khuyến cáo người dân nên mang theo một ít tiền mặt phòng trường hợp bất trắc, tránh tình huống hệ thống ngân hàng bị tấn công mạng khiến việc rút tiền hay thanh toán bằng thẻ bị gián đoạn.
-
-
----
-### Ta mắt tàu EVI núi Alishan, mang lại trải nghiệm mới mẻ cho du khách
-
-*2026-12-24 10:46｜Tường Vy*
-
-Sau 42 năm hoạt động, tuyến đường sắt Alishan chuẩn bị chào đón thế hệ tàu mới với diện mạo hiện đại, hứa hẹn mang đến cho du khách trải nghiệm hành trình êm ái giữa núi rừng Alishan. Được đầu tư chế tạo trong suốt 3 năm, đoàn tàu cao cấp mang tên EVI, sở hữu động cơ thế hệ mới cùng hệ thống bogie nâng cấp, giúp giảm rung lắc, tăng độ an toàn và tạo cảm giác thoải mái hơn khi di chuyển. Đoàn tàu vừa chính thức ra mắt tại ga Beimen hôm qua, dự kiến chính thức hoạt động từ ngày đầu năm mới 1/1/2027.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305855%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Những toa tàu mới tinh được cẩu lên đường ray, lần lượt lắp ráp kết nối. Với vốn đầu tư 210 triệu Đài tệ và 3 năm miệt mài chế tạo, đoàn tàu cao cấp EVI của tuyến đường sắt Lâm nghiệp Alishan đã được đưa đến Gia Nghĩa và chính thức ra mắt vào ngày 22/12. Khoác lên mình ba gam màu đỏ, đen và vàng kim nổi bật, mỗi màu sắc đều mang ý nghĩa riêng, lần lượt tượng trưng cho núi rừng, văn hóa dân tộc Tsou và ngành đường sắt. Trong tương lai, tàu EVI sẽ gia nhập đội tàu chủ lực phục vụ hành trình kết nối Gia Nghĩa với Alishan. Không chỉ sở hữu diện mạo mới sang trọng, đoàn tàu còn được trang bị động cơ thế hệ mới, nâng cấp hệ thống treo và lò xo giảm chấn, giúp hành trình thêm êm ái, hạn chế rung lắc và mang lại cảm giác dễ chịu cho du khách. Giá vé một chiều là 1.200 Đài tệ vào ngày thường và 1.500 Đài tệ vào ngày nghỉ và dịp lễ tết.
-
-
----
-### 抗議台南殺警案二審逃死 殉職警父親赴高分院遞陳情書
-
-*2026-12-24 08:46｜更新：2026-12-24 11:32｜彭耀祖*
-
-台南殺警案被告林信吾從死刑被改判無期徒刑，引發社會譁然。為了聲援殉職的員警，有民代從前（22）日晚間到昨日陸續發起活動，凃明誠的父親也親自向台南高分院遞交陳情書。
-
-「殺死警察，唯一死刑。」民眾頭綁布條、上街抗議，要替遭凶嫌殘忍殺害的兩名員警，凃明誠及曹瑞傑發聲。
-
-凃明誠的父親也親自到場，除了從台南市立美術館、台南醫院等地，步行到台南高分院獻花，也遞交陳情書要求司法回應民意，更一度忍不住情緒崩潰。
-
-殉職員警凃明誠的父親說：「千年的恐龍法官，用天方夜譚的理由來推翻這個事情。這對我們全國兩千三百萬的同胞，何苦的無奈啊。所以我今（23日）天也是非常心痛，感謝全部同志、全國百姓熱烈地響應。」
-
-2022年震驚社會的台南殺警案造成兩名員警殉職，凶嫌林信吾一審遭判兩個死刑，沒想到近期二審宣判改為無期徒刑，引爆民眾怒火。
-
-參與悼念的民眾鄭小姐提及，「他一個人不當的行為，不是只有害到一個人、兩個人，是整個家屬。那有多少人？」
-
-嘉義市退休警察協會理事長孫秉彝表示，「希望說法官要重視殺警案，不能很草率的判決，讓這個社會矚目的案件就這樣走過。」
-
-其實這已經是近10年來發生的第3起殺警案，全部屬於台南高分院管轄，而且都未判處死刑；包括2019年6月，台南市刑大偵查佐劉三榮遭槍擊身亡，嫌犯三審無期徒刑定讞逃死，以及2019年7月，鐵路警察李承翰處理補票衝突遭持刀刺殺，同樣三審定讞，判刑17年逃死。加上2022年發生的凃明誠、曹瑞傑殉職案，一審判死、二審改判無期徒刑。
-
-涂明誠家屬要求法官審相關案件，秉持專業與良知，針對犯罪情節達到最嚴重程度的殺警案件，依法判處死刑。
-
-23日晚間，國民黨與民眾黨立院黨團發起「正義守夜」集會，在司法院前點燈悼念殉職員警，並高喊司法改革、反對廢死與還原正義；現場聚集不少民眾與聲援者輪番發言，呼籲最高法院與司法體系，正視基層執法安全與民意訴求，讓這起震驚社會的殺警案，能在後續審理中給家屬與社會一個交代。
-
-
----
-### 林姿妙2名兒子涉信大水泥弊案 分別以100萬、50萬交保
-
-*2026-12-24 08:13｜更新：2026-12-24 09:39｜彭耀祖*
-
-停職中的宜蘭縣長林姿妙，昨（23）日再遭到檢方約談，要釐清信大水泥弊案。她剛選上議員的兒子林宜弘，還有次子林佑澤、前立委楊吉雄等13人，也都在應訊之列。訊後3人遭到檢方依貪污洗錢罪嫌聲押。不過地院晚間裁定，3人以50萬到100萬元交保。林宜弘則可望在明日，如期宣誓就任議員。
-
-地方大選前，陪同選議員的兒子向選民拜票，因涉貪遭停職，25日即將卸任的宜蘭縣長林姿妙，22日又因信大水泥涉貪弊案，遭到檢廉約談，連同剛當選議員的兒子林宜弘、次子林佑澤及前立委楊吉雄，也都被檢廉帶回，這是檢方針對信大案的第4波搜索行動，林姿妙應訊時因為身體不適就醫，檢方將擇期再約談。
-
-檢廉查出，林姿妙除涉嫌授意時任環保局長黃政釧，卡住信大申請案，透過楊吉雄逼迫信大以低於市價的價格，分批賣石灰石給兒子的企業社，還涉嫌利用職權，卡住公昌公司提出的土地變更申請，藉此施壓公昌公司用高價料的名義開出不實發票，以較高的價格，購買林家兄弟向信大取得的大粒徑石灰石，林姿妙家族因此套利超過2000萬元，獲利後則讓這兩家公司順利申請許可證及變更地目。
-
-宜蘭地檢署主任檢察官陳怡龍表示，「被告林某，林某涉犯《貪污治罪條例》第5條第1項第3款，不違背職務受賄等罪嫌，諭令向法院聲請羈押禁見。」
-
-檢方訊後，發現林家套利後，有立即提領現金洗錢，掩蓋犯罪事實的情形，依貪污和洗錢罪嫌聲押林家兄弟以及楊吉雄，另涉案的兩名陳姓被告則諭令100萬元交保。
-
-23日下午宜蘭地院召開羈押庭，晚間裁定駁回檢方聲請，前立委楊吉雄與新科議員林宜弘各以100萬元交保，林佑澤交保金額則為50萬元，3人都被限制住居及限制出境、出海8個月，而林宜弘也可望在25日如期宣誓就任。
-
-
----
-### 俄軍停火前空襲基輔 烏克蘭盼美援愛國者防空系統
-
-*2026-12-24 08:50｜更新：2026-12-24 09:39｜靳元慶*
-
-由美國斡旋的俄烏耶誕停火，已在台灣時間24日清晨5時生效，但在生效前，俄國對烏克蘭發動長達20小時大規模空襲。俄軍動用超過300枚飛彈與無人機，不僅造成基輔33萬人在嚴寒中斷電，全國至少有17人喪命，連紅十字會基輔總部也遭無人機擊中陷入火海。
-
-就在俄烏24日耶誕停火48小時生效前夕，俄軍大開殺戒，從22日一直到23日，發動長達20小時的跨夜空襲，導致首都基輔多地民宅受損，寒冬中沒了窗戶跟大門，基輔超過33萬人沒電可用，數千位居民只能躲進地鐵站避難，徹夜難眠。
-
-烏克蘭民眾歐蓮娜說：「我們整夜都沒睡，因為我們住在市中心，只能躲到地鐵站來。我跟我的孩子坐在這裡，就是為了要躲避俄國的飛彈跟無人機攻擊。」
-
-烏克蘭民眾尤莉亞說道，「我認為經過這5年，我們已經夠瞭解俄國那套。他們說的話完全沒意義、不值得信任。」
-
-空襲警報響起，在基輔大橋上通行的民眾只能棄車趕緊找掩護。而基輔東南部的札波羅熱，也經歷俄軍長達3小時猛攻，無人機擊中公寓，造成母女3人當場喪命。
-
-空襲一直持續到23日晚間，國際紅十字會的基輔總部也陷入火海。總計俄軍23日共出動近80枚各式飛彈與240架無人機，造成烏克蘭全國至少17到19人死亡。總統澤倫斯基（Volodymyr Zelenskyy）痛批，俄軍在停火前公然犯下惡行，若停火遭違反將立即反制。
-
-烏克蘭總統澤倫斯基表示，「烏克蘭已做好一切準備遵守停火協議。如果俄方出現任何違反行為，我方將予以回應。」
-
-莫斯科選在耶誕停火前火力全開最主要是想達成，趁烏軍愛國者飛彈空窗期讓破壞極大化，切斷橋梁與水電來瓦解民心，利用停火整補軍力，同時癱瘓烏軍後方，以及報復烏軍近期打擊克里米亞大橋四大目標。
-
-澤倫斯基透露，22日跟美國總統川普（Donald Trump）通話，川普坦言無法完全控制局勢，但承諾加快向烏克蘭交付延誤好幾個月的愛國者防空系統，澤倫斯基也呼籲在1月8日第3波停火到期後能繼續延長，但分析認為俄方同意的機率極低。
-
-
----
-### 北海道下週估迎-16℃低溫 官方發布大雪警報
-
-*2026-12-23 21:26｜曾惠敏*
-
-旅遊途中難免有一些料想不到的事情。這個週末不只台灣有寒流來襲，日本東京、大阪等熱門旅遊城市也將再度降雪。在此之前，這些地點已經出現明顯降溫，北海道甚至在上個月就出現零下20℃，下週也將出現零下16℃。專家提醒民眾做好保暖工作，不過路面結冰，各地不斷發生車輛打滑事故，而北海道本週仍有發生強震的風險，增添了避難的困難度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305835%2Fconversions%2FtJ9EBriTDqRSCpNz8JIgfnGSHHuvt54spI7Q5efG-cover_lg.webp&q=75"></div>
-
-東京週二雖然陽光露臉，前幾日提早報到的入冬初雪也沒有形成積雪，但因為氣溫接近攝氏0℃，導致融雪與雨水在路面形成薄冰，已經引發多起行人跌倒及車輛打滑追撞事故，包括櫪木和神奈川都有類似情況，還有1人在交通事故中喪命。專家建議民眾開車記得採用防滑胎或使用雪鍊，避免轉彎急煞，並且拉大車距，以保持安全。至於行人在地下道出入口、過斑馬線和下階梯時，也要留意腳下容易打滑。
-
-而在北海道地區，更是在11月11日就出現零下20℃的低溫，創下史上最早紀錄。又因為上週五北海道東部外海曾發生規模7.4強震，當局提醒民眾嚴防1週內發生更強的主震，必須做好保暖和避難準備。只不過在天寒地凍的情況下，老人家要避難談何容易。
-
-北海道釧路居民表示，「如果馬上需要避難，不知道該怎麼辦，心裡感到不安。帶著腳不方便的太太慢慢走，以免滑倒，真的很累。」
-
-這對老夫妻事前演練走一趟地震避難路線，結果花費時間是過去的1.5倍。而這個週末日本將有一波入冬以來最強冷空氣南下，下週一氣溫可能降到零下16℃，氣象廳已針對北海道日本海沿岸等7大地區發布大雪警報，影響時間恐怕延續到跨年之後。
-
-另外在西日本的大阪、福岡，預計週末也將降下初雪，提醒要前往日本的民眾，留意天氣變化和航班交通資訊。
-
-
----
-### 傳黎智英病倒送醫港府拒評論 英促確保醫療照護
-
-*2026-12-23 21:16｜更新：2026-12-23 21:37｜曾惠敏*
-
-今（2026）年79歲的香港《蘋果日報》創辦人黎智英，傳出在獄中病倒住院的消息。他因觸犯《香港國安法》的罪名被判刑20年，由於長期罹患高血壓和糖尿病，先前親友就多次關切他的健康惡化情況。而在本週一，黎智英突然被送到瑪麗醫院，門外有警車駐守，看似嚴加戒備。香港媒體對他的病情有不同描述，有報導稱他在獄中病危，也有報導指稱他的情況穩定；港府方面則以不透露個案隱私為由，拒絕評論。英美等國隨即表達關切，呼籲香港當局給予黎智英人道假釋。
-
-22日，香港瑪麗醫院的急診室外停著救護車和警車，看起來很不尋常。根據港媒報導，香港《蘋果日報》創辦人黎智英疑似在前一日因急性肝衰竭，被送到這家醫院接受治療；不過港府發言人面對媒體詢問時，以依法保障隱私為由，拒絕證實或透露相關消息。
-
-黎智英被指控串謀勾結外國勢力和發布煽動刊物，違反《香港國安法》，在今（2026）年2月遭判刑20年。在此之前，他已被關押超過5年之久。黎智英的律師和家人之前曾透露，他患有高血壓及糖尿病，眼睛、牙齒和指甲都出現異常症狀，而且1年內體重掉了不只10公斤。
-
-黎智英之子黎崇恩表示，「我非常擔心他的健康狀況，鑑於他一直被單獨囚禁，顯然這種做法的目的是要摧毀一個人的心智。這不僅引發了嚴重的心理健康疑慮，也帶來了實際的身體健康問題。而且我們最近得知，他甚至連自行起身都有困難，更不用說在這種環境下已被關押了5年多，他還因此出現了心臟方面的問題。」
-
-黎智英住院消息隨即引發國際關注，因為他具有英國公民身分，英國方面要求確保黎智英得到必要的、獨立醫療人員的照護，也有議員要求英國政府立即取得他的健康資訊，並爭取英國官員探視。美國國務院則透過發言人敦促中國當局，給予黎智英人道假釋。另外，無國界記者等組織也齊聲呼籲，立即無條件將他釋放。
-
-外界擔心，已經79歲的黎智英如果持續遭到囚禁，恐怕難以活著離開監獄。
-
-
----
-### 美黑猩猩裝設心律調節器 創醫療新紀錄
-
-*2026-12-23 21:10｜更新：2026-12-23 21:37｜林意慈*
-
-美國佛州一隻35歲的黑猩猩今（2026）年植入無導線心律調節器，創下醫療紀錄，獸醫透過藍牙就可以監控相關數據。目前這一隻黑猩猩活蹦亂跳，獸醫說他在異性之間特別吃得開，估計活到50、60歲沒問題。
-
-草地上散步、走下木台，羅傑看來活力十足，卻曾面臨心臟危機。2002年從實驗室獲救後，牠住進佛州庇護所，2020年檢查出心臟瓣膜老化，今年心跳更一度慢到剩正常值一半，全靠平時的健檢特訓，才及時發現異狀。
-
-獸醫團隊成員弗拉赫蒂表示，「我們會訓練牠們量心電圖，牠們為了獎勵會自願配合，例行檢查才發現牠心跳突然變慢。」
-
-原來羅傑的心房與心室間、電訊號傳導出問題，醫療團隊8月1日替牠植入人類近10年才開始使用的無導線心律調節器，不必在胸口開刀，也不用怕好動的牠扯掉導線。
-
-獸醫團隊成員弗拉赫蒂指出，「透過靜脈，用導管直接植入心臟，牠感覺不到，也碰不到，可能根本不知道它的存在。」
-
-術後羅傑只要自己把胸口靠上感應裝置，獸醫就能透過藍牙隔空讀取數據，目前一切正常，別看羅傑年紀不小，牠不但是20隻黑猩猩的老大，還是個不折不扣的「多情種」。
-
-獸醫團隊成員弗拉赫蒂表示，「牠很有異性緣，牠喜歡那些母猩猩，去哪牠都跟，做什麼都奉陪。」
-
-除了母猩猩，椰子和檸檬也是羅傑的最愛，如今有了藏在心臟裡的科技小幫手，這位高齡老大照樣能跑能爬，繼續牠的追愛日常。
-
-
----
-### 西班牙「胖子樂透」開獎 總獎金逾千億台幣創新高
-
-*2026-12-23 21:08｜更新：2026-12-23 21:37｜林意慈*
-
-明（24）日就是耶誕夜，但是對這個西班牙小鎮來說，財神爺比耶誕老人早一步先到了。西班牙一年一度的「胖子樂透」22日開獎，今（2026）年的總獎金刷新歷史紀錄，突破新台幣1000億，頭獎就開在這個葡萄酒產區，總共有1400個家庭一起發財，只花700多元抱回1161萬，難怪這麼開心了。
-
-氣泡酒開了一瓶又一瓶，灑了也不心疼。西班牙葡萄酒產區小鎮阿蘭達德杜埃羅，22日成了全國最讓人羨慕的地方，一組幸運號碼11076，讓不少居民提前收到最狂的耶誕大禮。
-
-中獎民眾指出，「非常開心！這種事每個人一生都該遇到一次，我難以形容。」
-
-西班牙「胖子樂透」從1812年開辦至今，每年只在12月22日開獎一次，替全國的耶誕假期揭開序幕，不同於一般彩券，同一組號碼會發行多張，每張又能拆成10份出售，花新台幣700多元買一份，中頭獎就能領到稅後約1161萬元。
-
-彩券行員工索妮亞表示，「賣給這麼多當地民眾，雖然我沒中獎，但賣給了很多需要的人。」
-
-更巧的是，這家彩券行從1970年開業，就固定賣11076這組號碼，一賣就是56年。當地工會今年也選中它分售給會員和親友，估計超過1400個家庭一起抱走大獎。
-
-彩券行經理德里維拉說，「我知道很多當地人都中獎，這對經濟影響很大，願小鎮幸福又繁榮。」
-
-西班牙人愛用生日、結婚紀念日或年度大事挑號碼，也常互送彩券當耶誕禮物。比起一人獨得鉅額獎金，整條街的鄰居一起發財，顯然更有過節氣氛。
-
-
----
-### 黃仁勳接受專訪 談公司接班治理、晶片新管制
-
-*2026-12-23 20:06｜翁如玫*
-
-黃仁勳婚外情醜聞連環爆，引發國安疑雲、市場震盪，他甚至一度丟掉輝達執行長職位。歷經一個多月風波後，黃仁勳首度接受一個美國Podcast節目專訪，談及個人、公司接班治理，以及輝達AI晶片海外銷售的新變革。同時，因涉嫌違反美國出口管制，凸顯公司管理疏失，標普昨（22）日也將輝達的長期信用評級，從「AA」下調一級，到「AA-」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305796%2Fconversions%2FG3kehlTfYlzaWzrP8xpPhpccfoOWv1JRcg2l7L2h-cover_lg.webp&q=75"></div>
-
-輝達執行長黃仁勳表示，「我傷害了妻子，傷害了家人，傷害了世界上我最愛的人。」
-
-專訪一破題，黃仁勳再次向家人、工作伙伴、員工甚至美國大眾道歉，並表示自己已經全面回歸，而話鋒一轉，世界頂尖CEO模式再度打開，黃仁勳談到自己因桃色風波而辭掉執行長後，輝達一度面臨治理窘境。他表示公司決定新設「臨時營運團隊」，確保突發狀況下仍可正常運作，不過他反對指定「單一接班人」。
-
-輝達執行長黃仁勳表示，「我們不想設『皇儲』，皇儲的問題在於，你一旦挑出一個人，就不是提拔了一個人，而是實際上貶抑了另外59個人。」
-
-39分鐘的專訪中，黃仁勳除了力挺免費開源AI，也宣布輝達要用行動重建信任，有史以來第一次聘請了來自情報界的老將做為員工，要與美國政府共享情資。
-
-此外，他更做出了最具震撼力的商業與國安宣示，呼應美國參眾兩院史上最嚴格的AI晶片管制，那就是輝達AI晶片對部分客戶「只租不賣」。
-
-輝達執行長黃仁勳指出，「接下來會發生的事是，我們會把晶片賣給美國最信任的夥伴，以及最受信任的全球夥伴，但只要有任何疑慮，我們就會在供應鏈中保留對技術的所有權，這就是商業模式的重大轉變。」
-
-這麼做，輝達將能精確追蹤每顆晶片在報廢之前的所有生命週期。為了防堵美國AI晶片走私中國，參眾兩院本週全員無異議火速通過「2026年出口管制現代化法案」，就等總統川普簽字生效。而面對中國商務部表示將採取反制措施，川普態度似乎不明確。
-
-記者詢問，「總統先生，你會簽署國會通過的晶片法案嗎？」
-
-美國總統川普回應，「再看看吧，我現在正在看，我才剛拿到。」
-
-受到輝達出口監管不周的影響，標普決定開鍘，將輝達的長期信評從AA下調至AA-，展望也轉為負向。不過，穆迪的評等和展望都維持不變。就在輝達面臨信評下調之際，英特爾卻傳出趁勢搶進，傳出獲得字節跳動、阿里巴巴等科技巨頭的採購承諾，總金額上看220億美元。
-
-
----
-### 台南鐵皮屋民宅火警釀3死6傷 34名租客多為外籍移工
-
-*2026-12-23 20:10｜更新：2026-12-23 20:32｜許政俊*
-
-台南新營一棟鐵皮民宅今（23）日凌晨發生大火，造成3死6傷，其中有1名死者及4名傷者為外籍移工。據了解，事故建築有23間套房、共34名租客，大多是移工個別向房東承租，房東雖在民國68年取得工廠及宿舍等使用執照，但未辦理建築物公共安全申報，工務局將依《建築法》對房屋所有權人處6至30萬不等罰鍰，並限期改善，若屆時未改善將連續處罰，並限期停止使用。
-
-鐵皮屋燒得面目全非，一樓停的電動車跟機車只剩骨架。台南新營一棟3層樓的鐵皮住宅，23日凌晨突發火警，造成3死6傷，其中有5人為外籍移工。
-
-目擊店家表示，「看到著火了啊，我就趕快打電話叫消防車，就兩個移工跑出來。」
-
-逃生民眾指出，「砰的時候，聽到人說火災了、火災了，有警報器在叫。」
-
-火調人員來到現場調查起火原因，據了解，這棟建築一樓有9間房間、二樓8間、三樓6間，23間套房的月租金都是4000元，租客共34人且多為移工；雖隔間牆是耐燃的矽酸鈣板，但未辦理建物公共安全申報，市府將開罰。
-
-台南市工務局代理局長王建雄表示，「經查該建築物未辦理建築物公共安全申報，工務局將依《建築法》第91條規定，對建築物所有權人處新臺幣6萬元以上30萬元以下罰鍰，並限期改善或補辦手續。」
-
-包含新營，近半年各地已發生5起移工住處火警，8月新北一棟廠住合一工廠火災造成1死，9月高雄一棟女性移工宿舍也突發火警，10月台南安南的移工宿舍火警釀4人受傷，22日台中也發生一起火災，一度有3名移工受困。
-
-桃園市群眾服務協會移工政策處主任汪英達指出，「（現行規範）一個人平均分到的（居住）面積，只要比1坪大一點點，可以幾十人用一間（房間跟浴廁），如廁或者是要洗澡都常常要排隊，政府的規範完全沒有規範廠住分離，廠住不分離就容易造成大火，再來他房間是不是要有通風、是不是要有窗戶，沒有規範。」
-
-無論是雇主仲介提供或移工自行承租，民團指出，現行外國人生活照顧服務計畫書等，對住所環境品質及安全規範皆不足，恐怕讓部份雇主便宜行事，加上勞檢人力短缺、稽查不易，呼籲政府訂出更嚴謹的規範，保障移工基本人權。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T08:21:40+00:00</updated>
+  <updated>2026-12-25T13:12:21+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,32 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204</id>
+    <title>Outback WA town evacuated as bushfire rips through farmland</title>
+    <updated>2026-12-25T13:12:21+00:00</updated>
+    <author>
+      <name>Rachel Jennings and Andrew Chounding</name>
+    </author>
+    <content type="html"><![CDATA[<p>More than one hundred residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204"/>
+    <summary>More than one hundred residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.</summary>
+    <category term="Bushfires"/>
+    <category term="Disaster and Emergency Response"/>
+    <published>2026-12-25T13:12:21+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200</id>
+    <title>Russian attack kills two, threatening fragile truce with Ukraine</title>
+    <updated>2026-12-25T13:06:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"/>
+    <summary>Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.</summary>
+    <category term="War"/>
+    <published>2026-12-25T13:06:13+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556</id>
     <title>A day of contrasts: how Australians marked Christmas across the country</title>
@@ -325,31 +351,5 @@
     <category term="Unrest, Conflict and War"/>
     <category term="Territorial Disputes"/>
     <published>2026-12-24T18:59:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120</id>
-    <title>Ukraine and Russia accuse each other of breaching holiday ceasefire</title>
-    <updated>2026-12-24T18:55:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"/>
-    <summary>Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.</summary>
-    <category term="War"/>
-    <published>2026-12-24T18:55:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352</id>
-    <title>Delays, cancellations and near-misses highlight pressures on air traffic controllers</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Harry Frost</name>
-    </author>
-    <content type="html"><![CDATA[<p>A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"/>
-    <summary>A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.</summary>
-    <category term="Air Transport Industry"/>
-    <category term="Air Incidents"/>
-    <published>2026-12-24T18:30:00+00:00</published>
   </entry>
 </feed>

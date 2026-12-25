@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://uza.uz/cn</id>
   <title>烏茲別克國家通訊社中文 UzA</title>
-  <updated>2026-12-25T17:14:27+05:00</updated>
+  <updated>2026-12-25T18:04:27+05:00</updated>
   <author>
     <name>烏茲別克國家通訊社中文 UzA</name>
   </author>
@@ -97,9 +97,22 @@
     <published>2026-12-25T12:36:22+05:00</published>
   </entry>
   <entry>
+    <id>https://uza.uz/cn/posts/post_964326</id>
+    <title>美国的限制可能使印度成为新的全球技术中心</title>
+    <updated>2026-12-25T18:04:27+05:00</updated>
+    <author>
+      <name>Sherzod Isayev</name>
+    </author>
+    <content type="html"><![CDATA[<p>“East Asia Forum”发表的文章称，特朗普政府收紧签证政策可能加速印度技术部门发展，并吸引高技能专家进入该行业。
+</p>]]></content>
+    <link href="https://uza.uz/cn/posts/post_964326"/>
+    <summary>“East Asia Forum”发表的文章称，特朗普政府收紧签证政策可能加速印度技术部门发展，并吸引高技能专家进入该行业。</summary>
+    <published>2026-12-25T18:04:27+05:00</published>
+  </entry>
+  <entry>
     <id>https://uza.uz/cn/posts/post_964275</id>
     <title>利比亚一座停运十多年的机场重新开放</title>
-    <updated>2026-12-25T17:14:27+05:00</updated>
+    <updated>2026-12-25T12:14:27+00:00</updated>
     <author>
       <name>Sherzod Isayev</name>
     </author>
@@ -112,7 +125,7 @@
   <entry>
     <id>https://uza.uz/cn/posts/250_964282</id>
     <title>在韩国250名同胞聚集在节日餐桌旁</title>
-    <updated>2026-12-25T17:05:28+05:00</updated>
+    <updated>2026-12-25T12:05:28+00:00</updated>
     <author>
       <name>Sherzod Isayev</name>
     </author>
@@ -129,7 +142,7 @@
   <entry>
     <id>https://uza.uz/cn/posts/11_964273</id>
     <title>在德国达成了吸引1.1亿美元的协议</title>
-    <updated>2026-12-25T16:50:46+05:00</updated>
+    <updated>2026-12-25T11:50:46+00:00</updated>
     <author>
       <name>Sherzod Isayev</name>
     </author>
@@ -155,13 +168,13 @@
   <entry>
     <id>https://uza.uz/cn/posts/post_964061</id>
     <title>铁尔梅兹柔道乌兹别克斯坦锦标赛开幕</title>
-    <updated>2026-12-25T12:38:33.654595+00:00</updated>
+    <updated>2026-12-25T13:29:50.399927+00:00</updated>
     <author>
       <name>Sherzod Isayev</name>
     </author>
     <content type="html"><![CDATA[<p>全国锦标赛首日，男女多个重量级别的冠军已产生。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F21%2F20%2F35%2Fz0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/21/20/35/z0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>世界青年柔道锦标赛隆重开幕式已举行</em>
 </p>]]></content>
@@ -233,19 +246,6 @@
     <link href="https://uza.uz/cn/posts/post_963985"/>
     <summary>我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。</summary>
     <published>2026-12-25T11:42:54+05:00</published>
-  </entry>
-  <entry>
-    <id>https://uza.uz/cn/posts/france-2_963960</id>
-    <title>France 2电视台播出了关于乌兹别克斯坦旅游潜力的专题报道。</title>
-    <updated>2026-12-25T05:45:01+00:00</updated>
-    <author>
-      <name>Sherzod Isayev</name>
-    </author>
-    <content type="html"><![CDATA[<p>法国最大的国家电视台之一——France 2电视台播出了专门介绍我国丰富历史文化遗产、值得关注的旅游景点和民族传统的专题报道。
-</p>]]></content>
-    <link href="https://uza.uz/cn/posts/france-2_963960"/>
-    <summary>法国最大的国家电视台之一——France 2电视台播出了专门介绍我国丰富历史文化遗产、值得关注的旅游景点和民族传统的专题报道。</summary>
-    <published>2026-12-25T10:45:01+05:00</published>
   </entry>
   <entry>
     <id>https://uza.uz/cn/posts/g20_960438</id>

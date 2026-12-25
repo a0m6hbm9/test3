@@ -1396,7 +1396,7 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 相似說法亦於X（前稱Twitter）和YouTube傳播。X用戶「找尋歷史腳步-柏」發佈於9月26日的片段獲得310個讚好、138個回應及逾58.5萬次查看。 [4] YouTube頻道「升旗易日報」發佈的影片獲得逾2.3萬次觀看。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75"></div>
 
@@ -2290,7 +2290,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-----Wanjun-Xie.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-GBC.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/08/X-GBC.png?w=1200&ssl=1&quality=75"></div>
 
 圖4-5：X用戶「谢万军 Wanjun Xie」及「GBC」帖文截圖。
 
@@ -2692,7 +2692,7 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/07/-7-------.png?w=1200&ssl=1&quality=75"></div>
 
 圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。
 
@@ -2804,7 +2804,7 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 
 有用戶於YouTube頻道「夜半路燈」片段留言稱「這是AI片，原版我前陣子有看過 是個中國大叔」，並附上一段YouTube連結。點擊可導向至YouTube頻道「Mirena」發佈於2026年6月16日的影片，該影片畫面更為清晰且顯示更多畫面，桌上容器和周圍環境等細節與網傳片段一致，惟片中主角為另一黑衣男子，下方顯示文字「6月15日 山东」。 [11]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8-1.png&q=75"></div><p align="center"><em>圖8：YouTube頻道「Mirena」片段截圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/07/8-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖8：YouTube頻道「Mirena」片段截圖。</em></p>
 
 使用Google逆向搜尋影片截圖，可發現最早結果為抖音用戶「小四！」發佈於2026年6月15日的片段，惟畫面中並未顯示中文字幕，片段下方註明「虛構演繹，僅供娛樂」。 [12] 瀏覽「小四！」過往內容可見同樣相貌的男子出鏡，內容多為以日常生活和修理汽車為題材的搞笑片段，且該用戶IP屬地為山東省。 [13]
 
@@ -3124,7 +3124,7 @@ Threads用戶「衍生的整奇怪圖日常」於同日發佈相似圖片，惟�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F7.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/06/7.jpeg?w=1200&ssl=1&quality=75"></div>
 
 圖6-7：YouTube頻道「FOX Sports」影片截圖和網傳圖片。
 
@@ -3628,9 +3628,9 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-1-2.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-2-2.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/05/-2-2.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-3-2.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/05/-3-2.png?w=1200&ssl=1&quality=75"></div>
 
 圖1-3：Threads用戶「yuchuan.hong」、Threads用戶「jingyu_dai_1206」以及Facebook用戶「吳榮輝」帖文截圖。
 
@@ -3644,7 +3644,7 @@ Google逆向搜尋中最早結果為Facebook用户「Rattx Phetcharat」發佈�
 
 《CBS News》影片中可見在飛機相撞後出現四個降落傘，緩慢從空中降落（見圖5）。 [10] 在Google搜尋「EA-18G Idaho」可找到《BBC》報導，報導影片中飛機相撞畫面與上述一致，亦提到是次愛達荷州航展的戰機相撞事故中，所有機組人員都已安全逃生。 [11]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-5-1.png&q=75"></div><p align="center"><em>圖5：《CBS News》影片截圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/05/-5-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖5：《CBS News》影片截圖。</em></p>
 
 南非《news24》的標誌為橫向排列，「news」為藍字，「24」為紅字，與網傳圖片中直向排列，紅底白字的標誌不同（見圖6）。
 
@@ -3988,7 +3988,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 在百度識圖搜尋圖片，追溯到的最早發佈者為百度用戶「指尖评论」，其2025年12月12日發佈的帖文附上相似圖片。對比「指尖评论」的帖文附圖與網傳圖片，可發現畫面大致相同，但「指尖评论」的圖片僅顯示右半部分，前方顯示的物品較少（如沒有網傳圖片下方的酒樽、酒杯），而且圖中部分人臉孔並不自然甚至錯亂，存在AI生成痕跡（見圖5及圖6）。 [5] 帖文同樣沒有提及華為或提供圖片來源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-5-1.jpg&q=75"></div><p align="center"><em>圖5：網傳圖片（左）與百度用戶「指尖评论」（右）帖文附圖對比，由Factcheck Lab合併。</em></p>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/05/-5-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖5：網傳圖片（左）與百度用戶「指尖评论」（右）帖文附圖對比，由Factcheck Lab合併。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F-5.jpg&q=75"></div><p align="center"><em>圖6：百度用戶「指尖评论」圖片局部，由Factcheck Lab剪裁。</em></p>
 
@@ -4086,7 +4086,7 @@ Wayback Machine備份網頁在Google搜尋「Neighbors Not Enemies Act」，並�
 
 同日Threads用戶「richard chumsley」發佈與「Richard R Liszt」相同的帖文及圖片，該帖文獲得229個讚好、38個留言、60次分享及逾6千次瀏覽。 [4]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Mark-Tsai-1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/04/Facebook-Mark-Tsai-1.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-Richard-R-Liszt.png&q=75"></div>
 
@@ -4292,7 +4292,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 《衛報》影片簡介提到，片段為金正恩在2019年朝鮮新年致辭上談論全面無核化。根據《衛報》提供的英文字幕，影片第28秒至1分18秒間金正恩發言內容如下，並未提及伊朗：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F4-2.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/04/4-2.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F5.jpg&q=75"></div>
 
@@ -4424,7 +4424,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-TEEPR----.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FFacebook-------.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/04/Facebook-------.png?w=1200&ssl=1&quality=75"></div>
 
 圖1-3：Instagram帳戶「teeprnews」、Facebook專頁「TEEPR 亮新聞」及「有趣的動物們」帖文截圖。
 

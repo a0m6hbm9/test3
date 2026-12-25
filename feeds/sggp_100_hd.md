@@ -146,39 +146,49 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
-### 确保胡志明市能源、水源和粮食安全
+### 党中央总书记、国家主席苏林：创造条件，让人民更加广泛、切实地参与国家事务
 
-*2026-12-25 19:00｜廷余-德忠*
+*2026-12-25 19:58｜越通社*
 
-12月25日上午，胡志明市越南祖国阵线委员会与本市各科学与技术联合会举行“2025—2050年时期及百年愿景胡志明市能源、水源和粮食安全”专题会议。
+党中央总书记、国家主席强调，民运工作要大力转向解决人民的切身问题。一项正确的政策、一件得到妥善解决的民众事务、干部尽心负责的态度，其民运价值胜过千言万语。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/1-8173.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“2025—2050年时期及百年愿景胡志明市能源、水源和粮食安全”专题会议于12月25日上午举行。图：德忠</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/to-lam-3-963jpg-6984.jpg?w=1200&ssl=1&quality=75"></div>
 
-会议共收到来自各专家、科学家、国家管理机关、研究院、大学、企业及相关组织的45篇建言献策论文。
+12月25日，党中央政治局、党中央书记处在河内与中央民运、阵线和团体党委常务处就2026年人民情况和民运工作举行工作会议。
 
-胡志明市越南祖国阵线委员会非专职副主席、 本市各科学与技术联合会 主席阮文福教授、博士在会议上致开幕辞时要求会议集中识别至2050年可能面临的风险和瓶颈；提出2026-2030年阶段的指标、安全阈值、战略基础设施以及优先项目和协调机制，为将科学研究成果纳入本市规划和投资计划奠定基础。
+党中央总书记、国家主席苏林代表党中央政治局、党中央书记处作会议结论致辞时强调，2026年，随着国家经济实现较高增长，人民物质和精神生活继续得到改善；对党、国家和国家发展前景的信心得到提升；爱国精神和奋发向上的渴望得到有力彰显。
 
-胡志明市工商厅能源管理科副科长阮黎新指出，本市能源安全面临三大主要瓶颈。能源管理科建议，本市应发展现代化、自主的能源体系，协调结合清洁液化天然气（LNG）发电、海上可再生能源、储能电池系统（BESS）以及绿色海运燃料供应链（绿色氢能、绿色氨），并结合有效的能源需求管理，推动胡志明市朝着建设国家能源工业中心和区域领先的海洋经济中心的目标迈进。
+然而，各级党委、党组织和国家机关必须经常检视自身的主张、政策及组织落实情况；同时做好政策传播工作，使人民理解、认同并支持政策的实施。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/2-8391.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam2</em></p>
+苏林总书记、国家主席表示，党中央政治局、党中央书记处记取并高度评价整个政治系统2026年在民运工作中作出的努力和取得的成果，其中民运机关、阵线和各团体系统具有重要角色，在健全组织架构、创新活动、凝聚人民、关照民生、帮扶贫困者等方面作出诸多努力，为国家的共同成就作出贡献。
 
-胡志明市越南祖国阵线委员会非专职副主席、本市各科学与技术联合会主席阮文福教授、博士在会议上致开幕辞。图：德忠
+苏林总书记、国家主席指出，随着人民情况发生深刻变化，整个政治系统的民运工作，特别是民运机关、阵线和各团体的民运工作，必须进行相应的革新；需要克服形式主义、行政化、脱离实际、脱离人民的问题。
 
-谈及水源安全问题，农业与环境部气象水文、环境与海洋科学分院副院长阮文鸿副教授、博士警告称，在气温上升、用水需求日益增长的背景下，2026—2027年厄尔尼诺现象有可能发展至强烈程度。
+关于2027年及今后一段时期的工作，党中央政治局、党中央书记处明确指出，必须大力革新民运工作思维。这就是不仅要做好将主张、政策传达给人民的工作，而且要做好将生活实际以及人民的智慧、心声和愿望融入主张、政策制定过程的工作；必须更深入地了解人民、更多地倾听人民、更好地关心人民，并充分发挥人民当家作主的权利。
 
-从2015-2016年和2019-2020年旱季海水入侵的经验教训出发，阮文鸿副教授、博士建议，大力转向以季节气候预测、上游水源监测和工程系统灵活调度为基础的主动风险治理模式，同时适应缺水和水源过剩两种情景。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/to-lam-2-4258jpg-2864.jpg?w=1200&ssl=1&quality=75"></div>
 
-与此同时，谈及能源、水源和粮食跨部门整合以及组织实施工作，胡志明市自动化协会主席黎怀国副教授、博士强调，人工智能（AI）、自动化、机器人和数字数据在需求预测、减少水资源损耗、优化电网运行及粮食配送等方面发挥着基础性作用。在此基础上，逐步建设跨部门数据平台和数字孪生模型，以便配合调度。
+党中央总书记、国家主席发表讲话。图：越通社
 
-胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞时肯定，粮食安全、水源安全和能源安全必须被视为人类安全、都市安全和发展安全的重要支柱。
+与此同时，要提高对人民情况的研究、评估和预测能力；及早发现新出现的问题、政策中的不足和人民生活中的困难，以及时建言献策、加以解决，不能等到问题变得复杂才予以关注。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/3-4386.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam3</em></p>
+苏林总书记、国家主席强调，民运工作要大力转向解决人民的切身问题。特别关心贫困者、弱势群体和易受伤害群体，在国家发展进程中不让任何一个人掉队；对于思想问题和消极社会情绪，必须从根本上加以解决。
 
-胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞。图：廷余
+党中央政治局、党中央书记处建议，切实革新民运机关、阵线和各团体的工作内容和方式；做好代表和维护人民正当合法权益的职能；为人民更多、更切实地参与国家和社群事务创造条件。
 
-范明俊副主席指出，在预测过程中，必须将气候变化、海平面上升、天灾、疾病、市场波动、供应链中断以及全球地缘政治等因素纳入考量；同时推动思维方式从被动应对向主动预防、风险治理和自主自强大力转变。
+特别重视国家机关的民运工作；必须克服将民运工作视为民运机关、阵线和各团体自家事务的现象。要明确民运工作是整个政治系统的责任，是从中央到基层每一名干部、党员的责任。
 
-標籤：能源安全、水源安全、粮食安全、专题会议、能源管理、清洁液化天然气、可再生能源、储能电池系统、绿色氢能、厄尔尼诺现象
+在两级地方政府运行的条件下，必须集中建设真正亲近人民、贴近人民、了解人民、对人民负责的基层政府。一项正确的政策、一件得到妥善解决的民众事务、干部尽心负责的态度，其民运价值胜过千言万语。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/cac-dai-bieu-2512-6214jpg-5749.jpg?w=1200&ssl=1&quality=75"></div>
+
+党中央总书记、国家主席苏林与出席会议的代表。图：越通社
+
+同时，必须革新民运工作成效的评价方式。不能主要以所组织的活动、运动的数量来评价，而必须以人民生活的实质性变化、人民的满意程度、正当权益的维护以及人民当家作主权利和创造力的发挥程度来评价。
+
+关于需要立即开展的工作，党中央政治局、党中央书记处建议中央民运、阵线及各团体党委领导、指导革新掌握、评估及报告人民情况的机制。同时，核查并确定2027年需要集中解决的人民最重大、最迫切的问题；复查阵线及各团体的全部内容、活动方式、竞赛运动和各项动员活动。同步完善从中央到基层统一的民运、阵线工作相关体制和组织架构。
+
+標籤：苏林、党中央政治局、党中央书记处、民运工作、祖国阵线、人民情况、人民生活、正当合法权益、基层政府、人民当家作主
 
 
 ---
@@ -236,6 +246,42 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 确保胡志明市能源、水源和粮食安全
+
+*2026-12-25 19:00｜廷余-德忠*
+
+12月25日上午，胡志明市越南祖国阵线委员会与本市各科学与技术联合会举行“2025—2050年时期及百年愿景胡志明市能源、水源和粮食安全”专题会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/1-8173.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“2025—2050年时期及百年愿景胡志明市能源、水源和粮食安全”专题会议于12月25日上午举行。图：德忠</em></p>
+
+会议共收到来自各专家、科学家、国家管理机关、研究院、大学、企业及相关组织的45篇建言献策论文。
+
+胡志明市越南祖国阵线委员会非专职副主席、 本市各科学与技术联合会 主席阮文福教授、博士在会议上致开幕辞时要求会议集中识别至2050年可能面临的风险和瓶颈；提出2026-2030年阶段的指标、安全阈值、战略基础设施以及优先项目和协调机制，为将科学研究成果纳入本市规划和投资计划奠定基础。
+
+胡志明市工商厅能源管理科副科长阮黎新指出，本市能源安全面临三大主要瓶颈。能源管理科建议，本市应发展现代化、自主的能源体系，协调结合清洁液化天然气（LNG）发电、海上可再生能源、储能电池系统（BESS）以及绿色海运燃料供应链（绿色氢能、绿色氨），并结合有效的能源需求管理，推动胡志明市朝着建设国家能源工业中心和区域领先的海洋经济中心的目标迈进。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/2-8391.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam2</em></p>
+
+胡志明市越南祖国阵线委员会非专职副主席、本市各科学与技术联合会主席阮文福教授、博士在会议上致开幕辞。图：德忠
+
+谈及水源安全问题，农业与环境部气象水文、环境与海洋科学分院副院长阮文鸿副教授、博士警告称，在气温上升、用水需求日益增长的背景下，2026—2027年厄尔尼诺现象有可能发展至强烈程度。
+
+从2015-2016年和2019-2020年旱季海水入侵的经验教训出发，阮文鸿副教授、博士建议，大力转向以季节气候预测、上游水源监测和工程系统灵活调度为基础的主动风险治理模式，同时适应缺水和水源过剩两种情景。
+
+与此同时，谈及能源、水源和粮食跨部门整合以及组织实施工作，胡志明市自动化协会主席黎怀国副教授、博士强调，人工智能（AI）、自动化、机器人和数字数据在需求预测、减少水资源损耗、优化电网运行及粮食配送等方面发挥着基础性作用。在此基础上，逐步建设跨部门数据平台和数字孪生模型，以便配合调度。
+
+胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞时肯定，粮食安全、水源安全和能源安全必须被视为人类安全、都市安全和发展安全的重要支柱。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/3-4386.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam3</em></p>
+
+胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞。图：廷余
+
+范明俊副主席指出，在预测过程中，必须将气候变化、海平面上升、天灾、疾病、市场波动、供应链中断以及全球地缘政治等因素纳入考量；同时推动思维方式从被动应对向主动预防、风险治理和自主自强大力转变。
+
+標籤：能源安全、水源安全、粮食安全、专题会议、能源管理、清洁液化天然气、可再生能源、储能电池系统、绿色氢能、厄尔尼诺现象
+
+
+---
 ### 2027 APEC“越南年”：主动提出倡议，打造民间外交的具体成果
 
 *2026-12-25 17:57*
@@ -264,34 +310,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
-### 加强胡志明市与中国广东省之间的友好合作
-
-*2026-12-25 14:30｜明珠*
-
-12月25日，胡志明市市委宣教处主任裴青仁亲切会见了中国广东省委常委、宣传部部长胡劲军。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/anh-cac-dai-bieu-tham-du-buoi-tiep-5101.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>出席会见活动的双方代表合影。图：明珠</em></p>
-
-在会见中，裴青仁同志简要介绍了胡志明市社经发展的总体情况。他指出，胡志明市正致力于建设成为一座文明、现代、情义、充满活力与创造力，且在区域内具有重要地位的现代化都市。
-
-在国际合作方面，胡志明市一贯高度重视并不断巩固和发展与中国各地方的友好合作关系，其中包括广东省。裴青仁同志表示，自2009年胡志明市与广东省省正式建立友好合作关系以来，两地始终保持着频繁的代表团互访、文化交流以及多领域务实合作。
-
-基于双方已签署的合作备忘录以及良好的传统友谊基础，裴青仁同志希望胡志明市市委宣教处与中国广东省省委宣传部进一步深化交流与合作。
-
-他提出了多项具体合作倡议，包括：加强新闻传媒领域的深度合作；交流党建工作、思想理论工作以及干部培训培养经验；大力推动文化艺术交流与民间往来，特别是青年一代之间的互动交流。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/1-truong-ban-tuyen-giao-thanh-uy-tphcm-bui-thanh-nhan-tang-qua-luu-niem-toi-truong-ban-tuyen-truyen-tinh-uy-quang-dong-ho-kinh-quan-2668.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Trưởng Ban Tuyên giáo Thành ủy TPHCM Bùi Thanh Nhân tặng quà lưu niệm tới Trưởng Ban Tuyên truyền Tỉnh ủy Quảng Đông Hồ Kình Quân.jpg</em></p>
-
-胡志明市市委宣教处主任裴青仁向中国广东省委宣传部部长胡劲军赠送纪念品。
-
-裴青仁同志对广东省和深圳市成功举办2026年亚太经合组织（APEC）系列会议表示热烈祝贺，并介绍称，胡志明市已被选定为2027年APEC年多项重要活动的举办地，其中核心活动为APEC第三次高官会（SOM3）。因此，胡志明市希望向广东省和深圳市交流学习大型国际会议筹备与组织方面的宝贵经验。
-
-中国广东省省委宣传部部长胡劲军对胡志明市市委宣教处主任的合作提议表示高度赞同，并肯定广东省十分愿意且已做好准备与胡志明市开展经验交流与分享。胡劲军同志期望双方能保持各级代表团的常态化互访，并在经贸、文化、新闻传媒及人文交流等领域取得更多务实丰硕的合作成果。
-
-標籤：越南、胡志明市、中国广东省委宣传部部长、中国广东省委宣传部、胡劲军、市委宣教处主任、裴青仁、越中友好合作关系、2026年亚太经合组织（APEC）、APEC第三次高官会（SOM3）
-
-
----
 ### 热烈祝贺释慧功和尚荣获二等劳动勋章志庆
 
 *2026-12-25 16:33*
@@ -301,6 +319,62 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 標籤：龙华寺、释慧功和尚、释慧功、祝贺、护法会、市华人佛教僧长、慈德寺、龙华寺慈德寺住持、荣获、国家主席颁授二等劳动勋章
+
+
+---
+### 全国完成逾10万间社会住房与出租住房
+
+*2026-12-25 20:20｜秋恆*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9698-8206.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>顺化市Eco Garden都市区内已竣工及正在建设的社会住房区。图片：阮里/越通社</em></p>
+
+据建设部公布的数据，截至2026年，全国累计有987个社会住房项目，共计93万8198间，投资总额约866万5200亿元，相当于2021至2030年投资建设至少100万间社会住房方案目标的93.8%。仅2026年一年，全国就有10万7255间社会住房及出租住房竣工并具备出售条件，超出政府下达指标的10%。
+
+在上述93万8198间住房中，已有24万4990间竣工，39万零374间正在施工，30万2834间已获批投资主张。由此可见，社会住房项目正处于不同实施阶段，从投资准备、施工到竣工，各项工作均在推进。
+
+建设部表示，2026年，越南社会住房与出租住房发展取得显著进展。住房政策正逐步从侧重增加供应，转向满足居民实际居住需求及支付能力，并推动住房获取方式多元化。
+
+值得注意的是，2026年的实施成果超出政府下达的指标。根据2026年9月30日发布的第303号《决议》，政府下达的年度社会住房与出租住房发展指标为9万7271间。截至目前，全国共有183个项目、共计10万7255间住房竣工并具备出售条件，达到所分配指标的110%。这一成果不仅反映出项目实施进度有所改善，也为2027年储备了后续房源。
+
+与社会住房同步发展，出租住房正成为住房政策中一个值得关注的方向，有助于丰富居民的安居选择，尤其是为低收入和中等收入群体提供更多选择。2026年，全国完成2万1544间出租住房，达到所分配计划的125%。
+
+这一成果显示，出租住房正逐步获得更多重视，住房政策不再仅侧重于满足居民购房置业需求。对于低收入群体、工人、劳动者及年轻人而言，租房可能是更符合其经济能力的选择，有助于减轻为购房积累大笔资金的压力。
+
+发展出租住房不仅能够满足居民的居住需求，也对劳动力市场具有重要意义。在各城市、工业区及重点经济区提供适宜的住房，将有助于促进劳动力流动，吸引并稳定企业人力资源。
+
+尽管取得积极成果，建设部也指出，社会住房发展仍面临诸多困难，尤其是在土地储备、投资手续、资金来源及建设成本等方面。
+
+面对这一情况，建设部着力同步落实完善体制和政策的各项措施，并与各地方配合，检查各项目进度，排除困难和障碍，同时将地方政府责任与项目实施成果挂钩。
+
+预计同步推动社会住房与出租住房发展，将有助于调整房地产供应结构，使其更加符合实际需求。市场不应只增加高价位细分市场的住房供应，还需要推出更多符合广大居民支付能力的住房产品。
+
+从完善住房及房地产经营法律政策、扩大住房供应，到推动住房获取模式多元化，这些转变有望为动员更多社会资源创造条件，逐步实现供需平衡，并推动房地产市场安全、健康、可持续发展。
+
+建设部强调，发展社会住房与出租住房不仅是民生保障措施，也有助于提升人力资源素质，为经济长期增长奠定基础。最终目标是确保居民有机会获得符合自身经济条件的住房，使生活质量成为衡量发展成果的重要指标之一。
+
+標籤：社会住房、出租住房、建设部、住房建设、住房政策、住房供应、住房需求、投资项目、住房竣工、租赁市场
+
+
+---
+### 废塑料制成建筑砖块
+
+*2026-12-25 19:39｜映云*
+
+韩国首尔国立大学研究人员与Korea Science公司合作，成功研发出利用废塑料批量生产建筑材料的技术。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9692-4902.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>完全由废塑料制成的各类砖块。图片：首尔国立大学/NEWSWIRE</em></p>
+
+以往采用模压方式逐件生产，如今研究团队改用连续挤压技术，将塑料加热后挤入模具成型。
+
+这项技术可实现工业化生产，满足建筑业的大量需求。测试显示，新材料的抗拉强度约为普通混凝土的5倍，抗压能力则与普通混凝土相当。
+
+材料块横截面呈六边形，便于拼接，内部空隙可填入碎石。
+
+研究团队计划先将这种材料用于海岸防侵蚀工程，再逐步拓展至低矮挡土墙、围栏及河岸防护工程。
+
+科学家希望这项技术有助于解决塑料废弃物问题，减少水泥使用，并降低建筑业的温室气体排放。
+
+標籤：首尔大学、韩国、废塑料、建筑材料、塑料回收、连续挤压、工业生产、抗拉强度、混凝土、六边形材料
 
 
 ---
@@ -458,11 +532,11 @@ UBOT是台湾地区最早成立的民营银行之一。截至2025年底，该银
 
 本次试飞重点通过模拟泰国曼谷至隆城的航程，全面检验国际航班服务流程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9693-6048.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9693-6048.jpeg&q=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
 
 为配合该计划，越捷航空（Vietjet Air）调派一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当天8时降落，并于9时30分离开隆城返回新山一。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9694-7395.jpeg"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9694-7395.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 A321客机降落隆城机场。图自越通社
 
@@ -475,26 +549,6 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 该计划的实施结果将作为ACV及各相关单位调整和完善运行流程与保障方案的重要依据。ACV表示，隆城机场定位为智慧、现代、环保友好的航空港，科技与数字化转型将在整个运营链条中发挥基础性作用。
 
 標籤：隆城机场、隆城国际机场、实机试飞、ORAT计划、越南航空港总公司、越捷航空、空客A321、国际航班、新山一机场、曼谷航线
-
-
----
-### 加强渔船管理 防范非法捕捞行为
-
-*2026-12-25 16:16*
-
-据越通社报道，2026年，越南岘港市采取多项有力措施，推动现代渔业建设与打击非法、不报告和不受管制（IUU）捕捞工作相结合。目前，该市共有渔船4045艘；其中，船长15米及以上渔船已100%完成船位监控设备（VMS）安装，全部渔船均按规定完成标识喷涂、编号登记、发放捕捞许可证，并将信息录入越南国家渔业数据库（Vnfishbase）。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/da-nang-gan-ket-voi-ngu-dan-trong-no-luc-go-bo-the-vang-iuu-9243932-6656.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量向渔民提供有关打击IUU不来的信息。</em></p>
-
-岘港市升安社QNa-94628 TS号渔船船东兼船长黄文泰表示，每次出海前，所有渔船都必须到边防检查站办理手续，提交捕捞许可证、船舶技术安全证书和船员名单后方可出海。他认为，遵守相关规定、迈向可持续捕捞并推动解除IUU“黄牌”警告，已成为当地渔民的自觉行动。
-
-岘港市边防部队指挥处指挥长陈进贤大校表示，2026年，边防力量继续同地方政府配合开展海域巡逻管控，并对100%进出港渔船实施严格检查。
-
-岘港市农业与环境厅副厅长、市打击IUU捕捞指导委员会副主任潘文美强调，自2026年初起，岘港市已颁布2026—2030年时期转换对水产资源和生态环境造成影响的捕捞作业项目实施计划。
-
-在海上，越南第二海警区司令部严格落实各级值班制度，加强24小时全天候观察值守，对交界海域作业的100%渔船进行发现、跟踪和监控；结合巡逻执法，提前防范和处置潜在的违反IUU规定行为，重点防止越南渔船非法捕捞，全力推动解除IUU“黄牌”警告。
-
-標籤：渔船、非法捕捞、现代渔业、IUU捕捞、船位监控设备、捕捞许可证、渔业数据库、边防检查站、捕捞作业、船舶技术安全证书
 
 
 ---
@@ -658,11 +712,11 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 12月24日下午，南部气象水文台预测，周末（12月25日至27日）南部地区天气将出现一些变化，12月25日和26日可能出现反季节雷阵雨。12月26日夜间至27日清晨，冷空气向南部地区扩散，可能导致当地气温下降。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg&q=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
 
 在扩散至南部地区之前，冷空气将从12月24日夜间起影响越南北部天气，自12月25日起使北部各省市出现严寒天气。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuwobj/2026_12_24/img-5037-2952-5841.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuwobj%2F2026_12_24%2Fimg-5037-2952-5841.jpeg.webp&q=75"></div><p align="center"><em>12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚</em></p>
 
 ﻿12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚
 
@@ -749,6 +803,26 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 胡志明市市委内政处领导及各位代表在胡志明市分会场出席会议。图：越勇
 
 標籤：中央反腐败反浪费反消极指委会、党中央总书记、国家主席、苏林、胡志明市反腐败反浪费反消极指委会副主任、阮文得、反腐肃贪、财政预算收入目标、重点工程
+
+
+---
+### 加强渔船管理 防范非法捕捞行为
+
+*2026-12-25 16:16*
+
+据越通社报道，2026年，越南岘港市采取多项有力措施，推动现代渔业建设与打击非法、不报告和不受管制（IUU）捕捞工作相结合。目前，该市共有渔船4045艘；其中，船长15米及以上渔船已100%完成船位监控设备（VMS）安装，全部渔船均按规定完成标识喷涂、编号登记、发放捕捞许可证，并将信息录入越南国家渔业数据库（Vnfishbase）。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/da-nang-gan-ket-voi-ngu-dan-trong-no-luc-go-bo-the-vang-iuu-9243932-6656.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量向渔民提供有关打击IUU不来的信息。</em></p>
+
+岘港市升安社QNa-94628 TS号渔船船东兼船长黄文泰表示，每次出海前，所有渔船都必须到边防检查站办理手续，提交捕捞许可证、船舶技术安全证书和船员名单后方可出海。他认为，遵守相关规定、迈向可持续捕捞并推动解除IUU“黄牌”警告，已成为当地渔民的自觉行动。
+
+岘港市边防部队指挥处指挥长陈进贤大校表示，2026年，边防力量继续同地方政府配合开展海域巡逻管控，并对100%进出港渔船实施严格检查。
+
+岘港市农业与环境厅副厅长、市打击IUU捕捞指导委员会副主任潘文美强调，自2026年初起，岘港市已颁布2026—2030年时期转换对水产资源和生态环境造成影响的捕捞作业项目实施计划。
+
+在海上，越南第二海警区司令部严格落实各级值班制度，加强24小时全天候观察值守，对交界海域作业的100%渔船进行发现、跟踪和监控；结合巡逻执法，提前防范和处置潜在的违反IUU规定行为，重点防止越南渔船非法捕捞，全力推动解除IUU“黄牌”警告。
+
+標籤：渔船、非法捕捞、现代渔业、IUU捕捞、船位监控设备、捕捞许可证、渔业数据库、边防检查站、捕捞作业、船舶技术安全证书
 
 
 ---
@@ -944,60 +1018,6 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 
 ---
-### 胡志明市已协助1748个家庭在家办理去世登记手续
-
-*2026-12-25 12:01｜阮新*
-
-通过与1022热线联动的“情义快速响应小组”模式，已协助1748个家庭在家办理去世登记摘录。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/da-ho-tro-nguoi-dan-lam-thu-tuc-khai-tu-tai-nha-2856png-49.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>该模式旨在协助民众在家办理死亡登记手续。图：胡志明市公安</em></p>
-
-12月25日，胡志明市公安通报了与1022热线联动的“情义快速响应小组”模式实施成果。该模式协助民众在家办理死亡登记手续。
-
-截至目前，该模式已协助1748个家庭在家办理死亡登记摘录，有效减轻了民众的行政手续负担和出行成本，同时服务于第06号提案所要求的人口数据清理工作。
-
-当家中有亲人去世，需要协助在家办理死亡登记手续时，民众可联系1022热线（全天候24小时服务），无需拨打区号。此外，民众也可通过“数字公民”应用程式提交信息，或登录1022网站：https://1022.tphcm.gov.vn。
-
-联系时，民众需提供逝者姓名、公民身份证号码、在胡志明市的居住地址，以及亲属联系电话。接到信息后，1022热线将相关信息转交逝者居住地所在坊、乡或特区的“情义快速响应小组”。
-
-地方干部将直接上门慰问、指引并协助家属完成去世登记手续。如家属有需要，该小组还将提供丧葬事宜方面的协助。
-
-该模式于2026年10月28日正式推出，以响应越南数字公民日。
-
-標籤：胡志明市、在家办理死亡登记、死亡登记摘录、1022热线、情义快速响应小组、第06号提案、数字公民、越南数字公民日、胡志明市公安、西贡解放日报
-
-
----
-### 最后期限2026年12月31日：10类账户须绑定VNeID
-
-*2026-12-25 11:37｜T.Đ / 《新闻与民族报》*
-
-根据新规，证券、电子商务、社交网络等平台账户须在2026年12月31日前与国家电子身份识别应用程序VNeID完成绑定。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/vneid-050626-5251.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众在VNeID应用程序上体验多项便民数字化服务。图：越通社供图</em></p>
-
-政府于2026年8月13日颁布的第320号《议定》补充规定，隶属11个领域的数字平台电子交易账户必须与VNeID应用程序上的电子身份识别账户进行绑定和实名认证。
-
-这11个领域具体包括：教育及全民数字扫盲；证券；电信；银行；电子商务；电子发票；交通运输经营；旅游经营；药品经营；医疗诊治病服务以及在越南运营的社交网站。
-
-在电子商务领域，该规定适用于网络卖家、直播带货主播以及联盟营销人员的账户。
-
-关于实施期限，凡在2026年9月28日前注册创建的上述账户，须于2026年12月31日前完成绑定与认证。其中，银行业单独制定实施路线图，完成期限延至2027年6月30日。
-
-对于服务于国防、安全活动及跨境服务的账户，一旦相关平台具备充足条件并与电子身份识别及认证系统完成对接，须在投入使用前完成绑定与认证。
-
-除上述11个领域外，各部部长及部级机关首长将具体规定其他须在使用前强制与电子身份识别账户绑定、认证的在线交易类型。
-
-值得注意的是，根据政府第320号《议定》第8条第1款b项规定，公民的电子身份识别账户在以下两种情况下将被系统自动锁定：电子身份证被锁定，或注册电子身份识别账户的手机号码发生变更、不再属于本人实名登记。
-
-该《议定》同时明确，在办理行政手续、提供公共服务或开展民事交易时，各机关、组织及个人必须直接调取已整合至VNeID应用程序中的相关信息与证件，民众无需再提交或出示应用程序内已收录证件的原件或复印件。
-
-此外，民众通过VNeID在线办理行政手续及公共服务时，还可按规定享受相关规费、手续费减免优惠。
-
-標籤：政府第320号《议定》、VNeID应用程序、电子身份识别账户、实名认证、行政手续、社交网站、直播带货、证券、电信、银行
-
-
----
 ### 破获盗狗团伙 牵出毒品买卖案
 
 *2026-12-24 09:48｜阮新*
@@ -1156,37 +1176,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
-### 俄罗斯禁止146名欧洲人入境，以回应欧盟制裁
-
-*2026-12-25 09:16*
-
-12月24日，俄罗斯宣布禁止146名欧洲人入境，以回应欧盟（EU）对俄实施的第22轮制裁。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/nga-9957jpg-6309.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
-
-据俄罗斯塔斯社报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，禁止入境名单已扩大，涵盖欧盟机构、欧盟成员国以及其他一些支持布鲁塞尔对俄制裁政策的欧洲国家的代表。
-
-扎哈罗娃称，被禁止入境者涉及决定向乌克兰提供军事援助、对俄罗斯实施制裁，或开展莫斯科认为损害俄罗斯领土完整的活动。
-
-俄罗斯外交部发言人批评欧盟继续实施单边制裁，认为这一举动表明布鲁塞尔尚未准备好为乌克兰冲突寻求和平解决方案。她强调，俄罗斯将继续及时采取反制措施。
-
-此前，12月17日，欧盟通过对俄第22轮制裁方案，重点针对金融、能源和国防工业领域，同时将163名个人和组织列入制裁名单。
-
-欧盟还决定将对俄罗斯的经济制裁措施延长3年，至2029年12月底，以加大压力，促使莫斯科参与有关乌克兰问题的和平谈判。
-
-（又讯）据中新网援引俄媒报道，俄罗斯外交部12月24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。 据报道，这16人中有来自大型科技、物流、信息技术和安保企业的高管。 俄外交部表示，俄方禁止以上16人入境，是因为日本以俄在乌克兰实施特别军事行动为由，持续对俄实施制裁。
-
-標籤：俄罗斯、禁止入境、146名欧洲人、欧盟（EU）、第22轮制裁、玛丽亚·扎哈罗娃、塔斯社、日本制裁、俄罗斯外交部、西贡解放日报
-
-
----
 ### 胡志明市统一潮剧团鸣谢启事
 
 *2026-12-24 17:38*
 
 敬启者： 值胡志明市统一潮剧团成立50周年（1976—2026年）之际，经市各少数民族文学艺术协会领导同意，本团于12月16日晚假温莎大酒店举行成立50周年庆典联欢晚宴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_24%2F1798105708198-5222141159660193528-5222141159660193528-56b70a301646a4ad8fd61d7aaa3978e2-7118.jpg&q=75"></div><p align="center"><em>胡志明市统一潮剧团鸣谢启事</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_24/1798105708198-5222141159660193528-5222141159660193528-56b70a301646a4ad8fd61d7aaa3978e2-7118.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市统一潮剧团鸣谢启事</em></p>
 
 当晚，承蒙各级领导、社会团体、各会馆、宗祠、艺术团体、各界人士及广大观众拨冗莅临，共襄盛举，使庆典倍添隆重。各热心团体及人士慷慨支持、鼎力相助，本团全体同仁铭感于心。
 
@@ -1278,7 +1274,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1298,13 +1294,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
 
 老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1320,41 +1316,41 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1370,27 +1366,27 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song2-7798-6928.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song3-930-6748.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song4-511-2188.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song5-3597-3033.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=75"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song6-8674-9893.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=75"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
@@ -1408,7 +1404,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
 
 搜救人员进入倒塌楼房展开搜救。
 
@@ -1416,13 +1412,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
 
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
@@ -1436,7 +1432,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9639-4240-1999.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
 
 这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
 
@@ -1464,7 +1460,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-23 07:26*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/potal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551-3102-3575.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fpotal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551-3102-3575.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
 
 据越通社报道，越南政府副总理胡国勇近日签署第2495号决定，批准《至2035年国家水资源战略和2075年展望》。
 
@@ -1488,7 +1484,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-22 09:24｜伯新*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/le-tien-thinh-9203-3075-9423-4419.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Bkav集团网络安全产品经理黎进盛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fle-tien-thinh-9203-3075-9423-4419.jpg&q=75"></div><p align="center"><em>Bkav集团网络安全产品经理黎进盛</em></p>
 
 近期，“响一声”电话，或接听者刚接通并说出“喂！”后，对方就立即挂断的情况较为普遍，给民众带来困扰。《西贡解放报》记者就这一现象的本质、目的及可能产生的风险，采访了Bkav集团网络安全产品经理黎进盛。
 
@@ -1502,7 +1498,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 从使用垃圾SIM卡转向租用虚拟总机号码，是可以预见的趋势。如今，由于规定要求通过人脸识别验证SIM卡实际使用者身份，购买垃圾SIM卡变得越来越困难。不法分子则利用总机号码多层转租的环节，快速更换、弃用号码，以逃避执法部门追查。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_21/goi-lam-phien-8820-7403.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一个028开头的号码不断向胡志明市一名用户拨打“响一声”电话。图：金青</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_21%2Fgoi-lam-phien-8820-7403.jpg.webp&q=75"></div><p align="center"><em>一个028开头的号码不断向胡志明市一名用户拨打“响一声”电话。图：金青</em></p>
 
 ﻿一个028开头的号码不断向胡志明市一名用户拨打“响一声”电话。图：金青
 
@@ -1528,7 +1524,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 然而，接听或回拨电话所付出的更大代价，并非通话费用，而是你主动确认了自己是该电话号码的“真实使用者”。此外，不法分子还可能利用通话中获取的语音，通过人工智能（AI）技术伪造声音，冒充本人致电其亲友实施诈骗，或诱骗受害者落入后续更为复杂的诈骗圈套。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/dureixrxkw/2026_12_21/nha-may-1649-1186.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>公安部网络安全局建议民众严格遵守电话使用安全原则。图表：玉簪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_21%2Fnha-may-1649-1186.jpg.webp&q=75"></div><p align="center"><em>公安部网络安全局建议民众严格遵守电话使用安全原则。图表：玉簪</em></p>
 
 * 要彻底整治“响一声”骚扰电话，管理部门和电信运营商需要采取哪些根本性措施？民众又该如何保护自己？
 
@@ -1554,7 +1550,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月25日，胡志明市卫生厅表示，目前全市卫生部门正逐步缩小医疗服务接近性的差距，以让海洋海岛地区群众享有日益优质的医疗保健服务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/anh-mot-ca-phau-thuat-cua-cac-bac-si-benh-vien-binh-dan-tai-dac-khu-con-dao-5414.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平民医院医生在昆岛特区开展一台外科手术。（图：陈绒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fanh-mot-ca-phau-thuat-cua-cac-bac-si-benh-vien-binh-dan-tai-dac-khu-con-dao-5414.jpg&q=75"></div><p align="center"><em>平民医院医生在昆岛特区开展一台外科手术。（图：陈绒）</em></p>
 
 胡志明市卫生厅厅长曾志尚副教授、博士、医生表示，在行政区划合并后的新发展空间下，除大力建设高精尖专业医疗中心外，全市还高度重视提升海洋海岛区域的医疗服务供给能力。这不仅是医疗专业发展的必然要求，更有助于保障城市各区域之间医疗保健服务的接近性公平。
 
@@ -1576,7 +1572,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道，从河内熙熙攘攘的街道，到传统手工艺村以及长安山水如画的景致，在欧洲新闻台（Euronews）的镜头下，越南北部展现出迷人的魅力，将自然之美、文化底蕴与现代生活节奏融为一体。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-3511.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>视频截图。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-3511.jpg&q=75"></div><p align="center"><em>视频截图。</em></p>
 
 越通社驻法国记者报道，在12月23日发布题为《Grand Voyager在河内：探索越南北部历史与风光之旅》的专题报道中，欧洲新闻台带领观众跟随主持人莉莉·杜斯（Lilly Douse），一同探索构成这片土地独具吸引力的精彩之处。
 
@@ -1784,13 +1780,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 为喜迎圣诞节及2027年新年，胡志明市中心各大酒店纷纷推出丰富多彩的美食与娱乐活动，将节日氛围体验与俯瞰城市夜景融合。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-saigon-watergo3-1949-3711-edit-7590-9646.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>艺人在西贡水上巴士上进行音乐演奏。图：金纂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-saigon-watergo3-1949-3711-edit-7590-9646.jpg&q=75"></div><p align="center"><em>艺人在西贡水上巴士上进行音乐演奏。图：金纂</em></p>
 
 在西贡帆船酒店（Rex Hotel Saigon），“欢乐圣诞自助晚宴”于12月24日傍晚6时至晚上9时举行，集精致美食、现场音乐与高空俯瞰胡志明市美景体验于一体。12月31日晚，该酒店还将继续举办以“时光色块”为主题的新年晚宴，涵盖高端自助餐、文艺演出以及新年倒数活动。
 
 与此同时，西贡欧陆酒店（ Continental Saigon）在欧陆庭院推出两场主题活动。其中，12月24日晚上7时至10时举办的“2026平安夜晚宴”，供应多达55道亚欧风味自助佳肴、烤火鸡、海鲜及无限畅饮酒水，并穿插音乐演唱、魔术与杂技表演。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/1-cac-tiet-muc-bieu-dien-cuoi-nam-tai-khach-san-continental-saigon-3780.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Các tiết mục biểu diễn cuối năm tại Khách sạn Continental Saigon.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F1-cac-tiet-muc-bieu-dien-cuoi-nam-tai-khach-san-continental-saigon-3780.jpg&q=75"></div><p align="center"><em>1-Các tiết mục biểu diễn cuối năm tại Khách sạn Continental Saigon.jpg</em></p>
 
 ﻿西贡欧陆酒店举办的岁末文艺演出。图：金纂
 
@@ -1798,7 +1794,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 除各大酒店外，节日喜庆氛围也洋溢在全市各大商业中心与游乐场所，各类圣诞礼品、节日装饰品及季节限定商品展销摊位琳琅满目。在西贡河上，多家水上餐厅游船、豪华游艇以及西贡水上巴士也纷纷推出跨年夜（12月31日）水上晚餐、夜游观景及烟花观赏体验服务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/2-khach-quoc-te-tren-saigon-watergo-7092-2664-4647.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F2-khach-quoc-te-tren-saigon-watergo-7092-2664-4647.jpg&q=75"></div>
 
 ﻿游客在西贡水上巴士上欣赏文艺节目。图：金纂
 
@@ -1843,6 +1839,8 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 ### 華文西貢解放日報—31/07/2025
 
 *2025-07-31 07:26｜更新：2026-07-06 16:14*
+
+党中央总书记、国家主席苏林：创造条件，让人民更加广泛、切实地参与国家事务
 
 党中央总书记、国家主席苏林：聚焦解决人民群众切身利益问题
 
@@ -1896,6 +1894,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-30 07:12*
 
+党中央总书记、国家主席苏林：创造条件，让人民更加广泛、切实地参与国家事务
+
 党中央总书记、国家主席苏林：聚焦解决人民群众切身利益问题
 
 胡志明市人委会主席黎国峰期望西贡坊成为模范坊
@@ -1948,6 +1948,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-29 07:53*
 
+党中央总书记、国家主席苏林：创造条件，让人民更加广泛、切实地参与国家事务
+
 党中央总书记、国家主席苏林：聚焦解决人民群众切身利益问题
 
 胡志明市人委会主席黎国峰期望西贡坊成为模范坊
@@ -1993,6 +1995,30 @@ SGGP Đầu tư Tài chính
 quangcaohoavan09@gmail.com;
 
 標籤：華文西貢解放日報—29/07/2025
+
+
+---
+### 俄罗斯禁止146名欧洲人入境，以回应欧盟制裁
+
+*2026-12-25 09:16*
+
+12月24日，俄罗斯宣布禁止146名欧洲人入境，以回应欧盟（EU）对俄实施的第22轮制裁。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/nga-9957jpg-6309.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
+
+据俄罗斯塔斯社报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，禁止入境名单已扩大，涵盖欧盟机构、欧盟成员国以及其他一些支持布鲁塞尔对俄制裁政策的欧洲国家的代表。
+
+扎哈罗娃称，被禁止入境者涉及决定向乌克兰提供军事援助、对俄罗斯实施制裁，或开展莫斯科认为损害俄罗斯领土完整的活动。
+
+俄罗斯外交部发言人批评欧盟继续实施单边制裁，认为这一举动表明布鲁塞尔尚未准备好为乌克兰冲突寻求和平解决方案。她强调，俄罗斯将继续及时采取反制措施。
+
+此前，12月17日，欧盟通过对俄第22轮制裁方案，重点针对金融、能源和国防工业领域，同时将163名个人和组织列入制裁名单。
+
+欧盟还决定将对俄罗斯的经济制裁措施延长3年，至2029年12月底，以加大压力，促使莫斯科参与有关乌克兰问题的和平谈判。
+
+（又讯）据中新网援引俄媒报道，俄罗斯外交部12月24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。 据报道，这16人中有来自大型科技、物流、信息技术和安保企业的高管。 俄外交部表示，俄方禁止以上16人入境，是因为日本以俄在乌克兰实施特别军事行动为由，持续对俄实施制裁。
+
+標籤：俄罗斯、禁止入境、146名欧洲人、欧盟（EU）、第22轮制裁、玛丽亚·扎哈罗娃、塔斯社、日本制裁、俄罗斯外交部、西贡解放日报
 
 
 ---
@@ -2482,35 +2508,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 世卫组织：印度尼帕病毒疫情全球公共卫生风险低
-
-*2026-12-20 14:56*
-
-据新华社报道，世界卫生组织12月 19日发布公报说，经评估，近期印度发生的尼帕病毒疫情对全球公共卫生造成的风险为低。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_08/screenshot-2026-08-27-142833-9605-876-911-3797.png?w=1200&ssl=1&quality=75"></div>
-
-据公报介绍，12月7日至17日期间，印度向世卫组织报告，该国南部特伦甘纳邦出现7例实验室确诊的尼帕病毒感染病例，其中5例死亡。7名感染者均为成年人，主要表现出神经系统症状。目前印度方面已加强监测和防控措施，并调查感染源。
-
-印度媒体报道说，此次疫情可能与11月特伦甘纳邦举行的一场聚会有关，有人当时饮用了疑似受病毒污染的棕榈酒。当地政府随后暂时禁止采集棕榈树汁以及销售、饮用棕榈酒。
-
-世卫组织公报指出，这是特伦甘纳邦首次报告尼帕病毒感染病例。近年来，印度喀拉拉邦、西孟加拉邦曾报告尼帕病毒疫情，但每年报告的病例数整体相对较少。
-
-世卫组织根据现有证据评估认为，尼帕病毒疫情相对罕见、人际传播有限、不存在持续性全球传播，加之应对能力不断提高，本次尼帕病毒疫情对全球公共卫生造成的风险为低。
-
-尼帕病毒是一种人畜共患病毒，可通过蝙蝠等动物或受这些动物唾液、尿液和排泄物污染的食物传染给人类，少数情况下也可人际传播。这种病毒能攻击人的肺部和大脑，因疫区流行病学监测和临床治疗能力差异，病死率在40%至75%不等。目前尚无针对尼帕病毒感染的特效药和疫苗。
-
-標籤：世卫组织、印度、尼帕病毒疫情、特伦甘纳邦、喀拉拉邦、西孟加拉邦、流行病学、全球公共卫生
-
-
----
 ### 俄罗斯南部大型炼油厂发生火灾 疑似遭无人机袭击
 
 *2026-12-19 16:45*
 
 乌克兰媒体12月18日报道，位于俄罗斯南部克拉斯诺达尔边疆区的伊利斯基炼油厂发生火灾，疑似遭到无人机袭击。该事件是在俄罗斯能源基础设施接连被报道为袭击目标的背景下发生的。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/19122026locdau-7470-4936.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F19122026locdau-7470-4936.jpeg&q=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
 
 据乌克兰通讯社Ukrinform报道，乌克兰监测频道Exilenova+发布了据称记录伊利斯基炼油厂发生火灾的视频片段。
 
@@ -2534,7 +2538,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社报道，新加坡樟宜机场集团12月10日表示，该集团发生网络安全事件，大量与航班预订相关的个人资料被外泄，包括约170万名乘客的护照信息。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 樟宜机场集团告知，事件于12月6日被发现，集团一个云端计算环境遭未经授权访问。该环境用于运行辅助系统，机场关键系统未受影响。初步调查显示，此次事件未涉及信用卡或银行账户资料。
 
@@ -2554,7 +2558,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月9日上午，在也门胡塞武装威胁袭击沙特阿拉伯首都利雅得的王国中心大厦后，该大厦区域发生剧烈爆炸。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_09/kingdom-centre-6663-2670-7520-3873.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fkingdom-centre-6663-2670-7520-3873.png&q=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
 
 据一些通讯社报道，一个疑似导弹的飞行物击中了大厦，导致浓烟升起，但工程外部照明系统似乎仍在正常运行。目前，尚无关于人员伤亡和损失程度的确认消息。
 
@@ -2576,13 +2580,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 在11月3日举行的美国中期选举中，民主党在参议院和众议院均赢得多数席位，并在共和党多个传统大本营取得压倒性胜利。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 据美国媒体报道，民主党浪潮的规模和范围仍在继续更新，但该党已在一些曾被认为难以争取的州获胜，其中包括南卡罗来纳州、得克萨斯州和艾奥瓦州等共和党传统据点。
 
 这一结果标志着华盛顿权力格局发生重大变化，民主党终结了共和党在国会的多数地位。这将使民主党在唐纳德·特朗普总统任期最后两年，对白宫议程施加更大监督压力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/2-6356-6313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F2-6356-6313.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）确认民主党赢得参议院。
 
@@ -2590,7 +2594,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 在得克萨斯州，州议员詹姆斯·塔拉里科击败共和党州总检察长肯·帕克斯顿。在俄亥俄州，民主党原参议员谢罗德·布朗击败共和党籍参议员乔恩·赫斯特德，重新夺回此前曾属于副总统JD·万斯的席位——赫斯特德此前被任命完成该任期。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/3-7207-6402.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F3-7207-6402.jpg&q=75"></div>
 
 牧师亚当·汉密尔顿。图：Getty Images
 
@@ -2600,7 +2604,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 在众议院，民主党重新夺回多数，获得207席，共和党为124席，其中包括北卡罗来纳州、肯塔基州、新泽西州、宾夕法尼亚州和科罗拉多州的选区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/4-1376-7667.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F4-1376-7667.jpg&q=75"></div>
 
 亚特兰大原市长基莎·兰斯·博顿斯成为美国历史上首位当选州长的有色人种女性。图：AA
 
@@ -2622,7 +2626,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_28/trump-8819-3006jpg-4817-8325.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_28%2Ftrump-8819-3006jpg-4817-8325.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
 
 美国总统唐纳德·特朗普宣布，如果11月3日举行的中期选举是一场“诚实”的选举，他将尊重选举结果。上述讲话是在安德鲁斯联合基地发表的。
 
@@ -2640,7 +2644,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_21/nga-6951-8563-7773-3896.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_21%2Fnga-6951-8563-7773-3896.jpg&q=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
 
 拉夫罗夫的表态是在美国总统特使史蒂夫·威特科夫和贾里德·库什纳正在乌克兰和俄罗斯之间进行穿梭外交背景下作出的。
 
@@ -2658,7 +2662,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_19/tap-can-binh-trump-3720-437jpeg-3397-8303.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_19%2Ftap-can-binh-trump-3720-437jpeg-3397-8303.jpg&q=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
 
 预计9月23日，美国总统唐纳德·特朗普将前往安德鲁斯空军基地，以迎接中国国家主席习近平乘专机抵达美国。
 
@@ -2680,7 +2684,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_09/trumpputin-2025-9731-3765jpeg-9444-3305.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_09%2Ftrumpputin-2025-9731-3765jpeg-9444-3305.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
 
 据俄罗斯总统官方网站消息，俄罗斯总统助理尤里·乌沙科夫表示，此次通话本着积极、建设性和坦诚的精神进行。
 
@@ -2700,13 +2704,67 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
+### 胡志明市已协助1748个家庭在家办理去世登记手续
+
+*2026-12-25 12:01｜阮新*
+
+通过与1022热线联动的“情义快速响应小组”模式，已协助1748个家庭在家办理去世登记摘录。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/da-ho-tro-nguoi-dan-lam-thu-tuc-khai-tu-tai-nha-2856png-49.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>该模式旨在协助民众在家办理死亡登记手续。图：胡志明市公安</em></p>
+
+12月25日，胡志明市公安通报了与1022热线联动的“情义快速响应小组”模式实施成果。该模式协助民众在家办理死亡登记手续。
+
+截至目前，该模式已协助1748个家庭在家办理死亡登记摘录，有效减轻了民众的行政手续负担和出行成本，同时服务于第06号提案所要求的人口数据清理工作。
+
+当家中有亲人去世，需要协助在家办理死亡登记手续时，民众可联系1022热线（全天候24小时服务），无需拨打区号。此外，民众也可通过“数字公民”应用程式提交信息，或登录1022网站：https://1022.tphcm.gov.vn。
+
+联系时，民众需提供逝者姓名、公民身份证号码、在胡志明市的居住地址，以及亲属联系电话。接到信息后，1022热线将相关信息转交逝者居住地所在坊、乡或特区的“情义快速响应小组”。
+
+地方干部将直接上门慰问、指引并协助家属完成去世登记手续。如家属有需要，该小组还将提供丧葬事宜方面的协助。
+
+该模式于2026年10月28日正式推出，以响应越南数字公民日。
+
+標籤：胡志明市、在家办理死亡登记、死亡登记摘录、1022热线、情义快速响应小组、第06号提案、数字公民、越南数字公民日、胡志明市公安、西贡解放日报
+
+
+---
+### 最后期限2026年12月31日：10类账户须绑定VNeID
+
+*2026-12-25 11:37｜T.Đ / 《新闻与民族报》*
+
+根据新规，证券、电子商务、社交网络等平台账户须在2026年12月31日前与国家电子身份识别应用程序VNeID完成绑定。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/vneid-050626-5251.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众在VNeID应用程序上体验多项便民数字化服务。图：越通社供图</em></p>
+
+政府于2026年8月13日颁布的第320号《议定》补充规定，隶属11个领域的数字平台电子交易账户必须与VNeID应用程序上的电子身份识别账户进行绑定和实名认证。
+
+这11个领域具体包括：教育及全民数字扫盲；证券；电信；银行；电子商务；电子发票；交通运输经营；旅游经营；药品经营；医疗诊治病服务以及在越南运营的社交网站。
+
+在电子商务领域，该规定适用于网络卖家、直播带货主播以及联盟营销人员的账户。
+
+关于实施期限，凡在2026年9月28日前注册创建的上述账户，须于2026年12月31日前完成绑定与认证。其中，银行业单独制定实施路线图，完成期限延至2027年6月30日。
+
+对于服务于国防、安全活动及跨境服务的账户，一旦相关平台具备充足条件并与电子身份识别及认证系统完成对接，须在投入使用前完成绑定与认证。
+
+除上述11个领域外，各部部长及部级机关首长将具体规定其他须在使用前强制与电子身份识别账户绑定、认证的在线交易类型。
+
+值得注意的是，根据政府第320号《议定》第8条第1款b项规定，公民的电子身份识别账户在以下两种情况下将被系统自动锁定：电子身份证被锁定，或注册电子身份识别账户的手机号码发生变更、不再属于本人实名登记。
+
+该《议定》同时明确，在办理行政手续、提供公共服务或开展民事交易时，各机关、组织及个人必须直接调取已整合至VNeID应用程序中的相关信息与证件，民众无需再提交或出示应用程序内已收录证件的原件或复印件。
+
+此外，民众通过VNeID在线办理行政手续及公共服务时，还可按规定享受相关规费、手续费减免优惠。
+
+標籤：政府第320号《议定》、VNeID应用程序、电子身份识别账户、实名认证、行政手续、社交网站、直播带货、证券、电信、银行
+
+
+---
 ### 拟试点按需接送巴士服务
 
 *2026-12-24 21:54｜锦雪*
 
 12月24日下午，胡志明市市委宣教处与胡志明市文体厅配合举行新闻发布会，通报胡志明市经济社会相关情况。发布会由胡志明市市委宣教处副主任曾友锋、胡志明市文体厅副厅长阮玉回共同主持。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg&q=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
 
 胡志明市公安厅社会秩序行政管理警察科副科长胡氏领上校表示，情义快速响应小组通过连接1022热线，协助民众在家办理死亡登记，是行政改革工作与“民运巧手”运动相结合的转折点，推动服务模式从等待民众前来提交卷宗，转向主动上门服务。
 
@@ -2770,7 +2828,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月24日上午，越南航空港总公司与越南航空公司及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-cang-hang-khong-ca-mau-don-nhung-chuyen-bay-dau-tien-sau-nang-cap-mo-rong-9243035-1529.jpg&q=75"></div><p align="center"><em>金瓯机场完成升级改造后迎来首批航班。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/potal-cang-hang-khong-ca-mau-don-nhung-chuyen-bay-dau-tien-sau-nang-cap-mo-rong-9243035-1529.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金瓯机场完成升级改造后迎来首批航班。图自越通社</em></p>
 
 据越通社报道，12月24日上午，越南航空港总公司（ACV）与越南航空公司（Vietnam Airlines）及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
 
@@ -2787,29 +2845,3 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 金瓯省人委会副主席吴武升表示，金瓯机场今日恢复运营并举行首航欢迎仪式是推介当地形象、潜力与优势的良好契机，为全省吸引资金投向可再生能源、工业区基础设施、旅游、海港服务及物流等领域创造了有利条件。
 
 標籤：金瓯机场、升级改造、首批航班、越南航空港总公司（ACV）、越南航空公司（Vietnam Airlines）、金瓯省人委会、陈英羽、越南服务航空公司（VASCO）、越凤凰航空（VietPhoenixAir）、空客A321
-
-
----
-### 中文招聘需求飙升，薪资高出10%至40%
-
-*2026-12-24 16:49｜红昭*
-
-根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fkysu-262-8257jpg-6953.jpg&q=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
-
-需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
-
-在北宁省，根据该省就业服务中心的统计，2026年前三个月，企业须招聘的近6万名劳动者中，约有1万个岗位要求具备外语能力，占17%，且以中文为主。这些岗位大多涉及工厂运营以及与企业负责人直接沟通。然而，由于多家工厂同时有招聘需求，劳动力供给难以满足用工要求。
-
-在生产、技术和商业领域，要求具备中文能力的岗位薪资比不要求外语的同等岗位高出10%至40%。
-
-收入差距在职场新人群体中尤为明显。在相同职务和工作年限下，要求具备中文能力的岗位，在经验不满一年群体中的薪资高出23%，在拥有1至3年经验群体中的薪资则高出20%。
-
-然而，随着工作年限增加，薪资优势有逐渐缩小的趋势。调查结果显示，外语能力需要与专业技能相结合，才能长期保持职业竞争优势。
-
-尽管招聘需求旺盛、薪酬待遇优厚，企业仍面临人力紧缺的难题。在接受调查的制造业、物流及进出口企业中，近45%认为懂中文的人员难招或极难招，而仅8%认为相对容易招聘。
-
-企业面临的挑战在于，找到既具备外语能力又符合专业要求的人员。
-
-標籤：中文招聘、薪资、JobOKO、薪资与招聘市场报告、外商直接投资、FDI、北宁、海防、太原、日语

@@ -3814,7 +3814,7 @@ Further uploads Annie Lab has gone through show the same woman in different, pos
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_4.1.png&q=65"></div><p align="center"><em>Annie Lab found more videos featuring the same woman in various scenarios, implying a fictional narrative rather than depicting real events.</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=45"></div><p align="center"><em>Additional Vietnamese videos were identified during the investigation, purportedly depicting single mothers living in the jungle close to nature with their children.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disbled-women_10.png&q=1"></div><p align="center"><em>Additional Vietnamese videos were identified during the investigation, purportedly depicting single mothers living in the jungle close to nature with their children.</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F01%2F20251222_disabled-women_8.png&q=75"></div><p align="center"><em>Screenshot of the Douyin account in question. Annie Lab was unable to archive the Douyin profile and provide an archived link.</em></p>
 
@@ -4220,7 +4220,7 @@ The claim appeared widely in English on X ( here and here ) and Instagram ( here
 
 Among them, one popular X post mentioned an Oct. 14 article by Duna Press titled, “Germany cancels Christmas markets 2025.” The article listed locations, such as Rheinfeld and Schongau, as having canceled their Christmas markets, and described Stuttgart as a city facing operational and financial pressures.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fai-chatbot-2.png&q=75"></div><p align="center"><em>Baidu’s AI search summary and the reply of Grok.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fai-chatbot-2.png&q=1"></div><p align="center"><em>Baidu’s AI search summary and the reply of Grok.</em></p>
 
 Some AI chatbots also reiterated the cancellation claims.
 
@@ -4780,7 +4780,7 @@ Bitcoin or other cryptocurrencies are not included.
 
 The image features a structure resembling the Arc de Triomphe in Paris, France; the same image was posted two weeks before the London protest took place.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_1.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_London-Protest_1.png&q=1"></div>
 
 An image of a large rally showing protesters waving Union Jack flags (the national flag of the United Kingdom) was widely shared on social media, accompanied by a claim that it depicted an anti-immigration protest in London on Sept. 13.
 
@@ -5040,7 +5040,7 @@ C2PA 旨在建立一套關於元數據的技術標準，稱為「內容憑證」
 
 Annie Lab是SynthID偵測工具的早期測試者之一；偵測工具在涉事影片截圖識別出SynthID水印。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=75"></div><p align="center"><em>SynthId偵測器的結果截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=1"></div><p align="center"><em>SynthId偵測器的結果截圖。</em></p>
 
 儘管AI生成圖像和影片的質量顯著提升，但偶爾仍會留下生成式模型常見的痕跡。以這段天氣預報影片為例，雖然人物動作和語氣驟眼看來頗為逼真，但咪高峰和雨衣上的標誌並非真實傳媒機構。
 
@@ -5096,7 +5096,7 @@ These watermarks are invisible to human eyes but detectable by Google’s detect
 
 Annie Lab is among the early testers for the SynthID Detector tool, which identified invisible, pixel-level watermarks in a screen capture of the video in question.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=75"></div><p align="center"><em>A screenshot of the SynthId Detector result.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico4.png&q=1"></div><p align="center"><em>A screenshot of the SynthId Detector result.</em></p>
 
 Despite the significant improvement in the quality of AI-generated images and videos, generative models occasionally leave traces of their artificial intelligence generation.
 
@@ -5290,7 +5290,7 @@ The clip between 0:25 and 0:31 shows a group of people escorting a man in a whit
 
 The man is the current chairman of the Taiwan People’s Party (TPP), Huang Kuo-chang . The white jacket is official TPP merchandise .
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification11.png&q=75"></div><p align="center"><em>The person in the white jacket (left) is Huang Kuo-chang, chairman of the Taiwan People’s Party. (Source: TPP )</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification11.png&q=1"></div><p align="center"><em>The person in the white jacket (left) is Huang Kuo-chang, chairman of the Taiwan People’s Party. (Source: TPP )</em></p>
 
 The Chinese characters on the flag read “公平正義 (Fair and Justice).” A keyword search for this phrase and Huang’s name returned a YouTube video (archived here ) by Taiwanese media United Daily News, showing the same scene from a different angle (0:06-0:32).
 
@@ -5516,7 +5516,7 @@ A reverse image search revealed that this video has been circulating in various 
 
 A report (archived here ) published by the Spanish newspaper ABC Galicia on April 3, 2023, featured the same video.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket1-e1746780032784.png&q=75"></div><p align="center"><em>The viral video in Chinese is a cropped and flipped version of the footage shown in Spanish local news.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket1-e1746780032784.png&q=1"></div><p align="center"><em>The viral video in Chinese is a cropped and flipped version of the footage shown in Spanish local news.</em></p>
 
 ABC Galicia reported that the explosion happened on March 14, 2023, in Mesoiro, a village in the northwestern Spanish province of A Coruña.
 
@@ -5524,7 +5524,7 @@ Both ABC Galicia and CNN Spanish (archived here ) quoted the local fire departme
 
 Annie Lab verified the laundromat’s location using Google Maps. We can confirm that it is in A Coruña, Spain, not Shandong, China.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket2.png&q=75"></div><p align="center"><em>Pictures of the Auga e Xabon laundromat in Mesoiro, A Coruña, show the same interior as the video spreading on social media.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F05%2F20250506_downjacket2.png&q=1"></div><p align="center"><em>Pictures of the Auga e Xabon laundromat in Mesoiro, A Coruña, show the same interior as the video spreading on social media.</em></p>
 
 Whether washing down jackets in a machine can cause explosions has been a widely discussed topic in China for years . Many Chinese media outlets have conducted tests and interviewed experts to provide guidance on safely cleaning down jackets.
 
@@ -5744,7 +5744,7 @@ Annie Lab identified a U.S. State Department website dedicated to online auction
 
 These auctions are routine administrative procedures and do not indicate that any given consulate or embassy is closing.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_2.png&q=75"></div><p align="center"><em>The screenshot from the official U.S Embassy Online Auction website, showing the lots in auction and hours to closure for the auctions holding in U.S. Embassies in different countries.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F04%2F20250411_SYUS_2.png&q=1"></div><p align="center"><em>The screenshot from the official U.S Embassy Online Auction website, showing the lots in auction and hours to closure for the auctions holding in U.S. Embassies in different countries.</em></p>
 
 The official U.S Embassy Online Auction website ( archived here ) shows ongoing auctions at embassies worldwide, including Ukraine, India and Italy.
 

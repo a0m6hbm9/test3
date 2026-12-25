@@ -1,3 +1,23 @@
+### Iran: Victims without justice one year after protests
+
+*2026-12-25 13:20*
+
+A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
+
+標籤：World
+
+
+---
+### Pope Leo XIV marks Christmas with AI warning, hope for peace
+
+*2026-12-25 12:30*
+
+The pope said he hoped the "peace of Christmas" would spread around the world and warned of the dangers of artificial intelligence.
+
+標籤：News
+
+
+---
 ### Sydney records coldest Christmas in 14 years
 
 *2026-12-25 11:05*
@@ -185,16 +205,6 @@ The temporary appointment came after the world's most powerful nations failed to
 In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
 
 標籤：TOP STORIES
-
-
----
-### El Nino fueled mudslides kill dozens in Peru
-
-*2026-12-23 20:33*
-
-Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.
-
-標籤：News
 
 
 ---
@@ -485,13 +495,3 @@ The European Central Bank has raised its benchmark interest rates for the eurozo
 China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?
 
 標籤：Business
-
-
----
-### MLS Final: Müller's Whitecaps fight for more than a title
-
-*2026-12-17 09:55*
-
-A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.
-
-標籤：Sports

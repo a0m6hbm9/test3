@@ -3622,7 +3622,7 @@ Tara Rodgers (2010). Pink Noises: Women on Electronic Music and Sound. Duke Univ
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212m8Z%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fec5501e5-c8dd-42bb-8ed3-06c58007da40_3150x3937.jpeg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21kMsN%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdbe2037a-22c4-404e-9328-9f8915547225_3150x3937.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!kMsN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbe2037a-22c4-404e-9328-9f8915547225_3150x3937.jpeg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%212xGD%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9995babe-53dc-49ec-b968-c969dc1d375b_3150x3937.jpeg&q=75"></div>
 
@@ -7856,7 +7856,7 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21n6DZ%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F8a9de72b-945f-48ce-af56-7c735931b4cc_1280x1184.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21uss3%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F2b634324-7293-4cda-a87a-84f26c757cc3_1280x1184.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!uss3!,w_720,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b634324-7293-4cda-a87a-84f26c757cc3_1280x1184.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21IMfY%21%2Cw_720%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fdb0539ec-c764-499c-bf37-0cf4c8a4ff8c_1280x1184.png&q=75"></div>
 
@@ -8092,7 +8092,7 @@ June在支持巴勒斯坦运动时直接而高调，并且总是抓住契机强�
 
 在位于37街的1804书店中，除了支持巴勒斯坦和其他地区的反殖民议程的书籍和海报外，还张贴有一些让June觉得怎么看怎么奇怪的东西，譬如为已故的委内瑞拉独裁者查韦斯、甚至北韩当局进行辩护的书籍和海报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21ocMX%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F7f7008ae-e5b5-4779-ae8c-d1f2c239b54b_1200x1600.jpeg&q=75"></div><p align="center"><em>这张明信片来自以韩裔为主的社群Nodutdol，根据其发布的一则声明显示（https://nodutdol.org/koreans-for-palestinian-liberation/），其认为北韩是支持巴勒斯坦的正义力量，并主张在北韩主导下的两韩合并。 / 受访者供图</em></p>
+<div align="center"><img src="https://i0.wp.com/substackcdn.com/image/fetch/$s_!ocMX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f7008ae-e5b5-4779-ae8c-d1f2c239b54b_1200x1600.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这张明信片来自以韩裔为主的社群Nodutdol，根据其发布的一则声明显示（https://nodutdol.org/koreans-for-palestinian-liberation/），其认为北韩是支持巴勒斯坦的正义力量，并主张在北韩主导下的两韩合并。 / 受访者供图</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21L_iG%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F6de250f9-5bfa-45e8-85a6-bf4a527dfd8c_1200x715.jpeg&q=75"></div><p align="center"><em>书架摆放着Our Own Path to Socialism以及Chavez and the irreversibility of the Bolivarian Revolution两本为查维斯背书的著作，摄于1804书店 / 受访者供图</em></p>
 

@@ -1,3 +1,137 @@
+### 唐振辉圣诞节走访消防局 感谢前线人员坚守岗位
+
+*2026-12-25 16:13｜8world*
+
+摘要：律政部长兼内政部第二部长唐振辉在圣诞节走访巴耶利峇消防局，慰问值勤人员。
+
+唐振辉在走访期间亲眼目睹民防人员接获紧急求助通报后迅速出动，对他们展现的高度责任感深表赞赏。
+
+唐振辉感谢前线人员在佳节期间坚守岗位、守护公众安全，并向他们及其家人送上节日祝福。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_161141.png?w=800&ssl=1&quality=75"></div>
+
+律政部长兼内政部第二部长唐振辉走访巴耶利峇消防局，感谢民防人员和其他前线人员在佳节期间坚守岗位，保障国人的安全。（图：Facebook/新加坡民防部队）
+
+律政部长兼内政部第二部长唐振辉走访巴耶利峇消防局，感谢民防人员和其他前线人员在佳节期间坚守岗位，保障国人的安全。
+
+新加坡民防部队今日（25日），唐振辉在走访期间与民防人员交流，并感谢他们坚守岗位，尤其是在佳节期间所作出的付出与牺牲。
+
+部长也带来一些节庆美食，与值勤人员分享，为消防局增添佳节气氛。
+
+唐振辉随后也在Facebook发文，透露自己在走访期间与民防人员交谈时，消防局突然接获紧急求助通报，轮值人员随即展开行动。
+
+他表示，民防人员展现出的高度责任感和为民服务的精神，让他深受感动，并为他们感到骄傲。
+
+唐振辉也祝愿全体国人，尤其是所有在佳节期间坚守岗位、保障公众安全的前线人员及其家人，度过一个平安愉快的圣诞节。
+
+標籤：新加坡民防部队、SCDF、唐振辉、edwin tong
+
+
+---
+### 安华：砂盟法迪拉为唯一合法副首相 另一职悬空
+
+*2026-12-25 20:32｜8world*
+
+摘要：安华说，马国元首认定目前唯一合法副首相是法迪拉，另一副首相职位悬空。
+
+元首谕令所有部长和副部长继续留任，以维持政局稳定和政府运作。
+
+安华将暂缓处理正副部长辞职，并称多名巫统及国阵议员表明继续支持政府。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-a6b8a8bf.jpg?w=800&ssl=1&quality=75"></div>
+
+马来西亚首相安华表示，国家元首苏丹依布拉欣确认，目前唯一合法的副首相是来自砂盟的法迪拉。（图：星洲日报）
+
+马来西亚首相安华说，国家元首苏丹依布拉欣表明，马国目前唯一合法的副首相是来自砂拉越政党联盟的法迪拉，另一副首相职位则悬空。
+
+另外，国家元首也谕令所有部长和副部长继续留任，以确保政局稳定及政府行政运作不受影响。
+
+《星洲日报》报道，安华今天（25日）在浮罗交怡接受媒体访问时指出，国家元首是在考虑国家政治稳定、经济管理和人民福祉后，作出这项决定。
+
+安华表示，他将暂缓对正副部长辞职事宜作出最终决定，给予相关人士空间，让他们正式和公开表明立场。
+
+他说，他尊重包括巫统成员在内的部长所作出的决定，也不认为他们任职期间的表现和合作存在任何问题。
+
+安华透露，目前已有多名来自巫统及国阵的国会议员表明将继续支持政府，当中包括天然资源及环境永续部长亚瑟古律。
+
+安华说，支持政府的国会议员人数已有所增加。他将遵从国家元首的谕令，确保政府保持稳定，并致力打击各种舞弊行为。
+
+他也指出，国家元首并不经常介入政治事务，但有责任维护国家的稳定与和谐。
+
+谈及阿末扎希辞去副首相职务，安华表示，阿末扎希已通过信函表明对他失去信任，加上合作伙伴表明不愿继续共事，他别无选择，只能接受阿末扎希的辞呈。
+
+標籤：马来西亚、副首相、法迪拉、Fadillah
+
+
+---
+### 冰岛成中国游客热门目的地 人数增五倍多
+
+*2026-12-25 20:29｜8world*
+
+摘要：冰岛今年首11个月接待逾13万7000名中国游客，是2022年全年五倍多。
+
+新航线、疫情后旅游需求和社交媒体热度带动热潮；10月中国游客人数仅次于美国。
+
+华语导游预料中国市场继续扩大，但担心竞争加剧、团费不升反降，业界陷入“内卷”。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/istock-2225603787.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>冰岛。（图：iStock）</em></p>
+
+北欧岛国冰岛近年来越来越受到中国游客青睐，今年首11个月接待超过13万7000名中国游客，是2022年全年人数的五倍多。社交媒体的推波助澜、冠病疫情后的报复性旅游，以及新航线的开通，都带动了这股旅游热潮。
+
+美国有线电视新闻网（CNN）报道，根据冰岛旅游局的数据，今年10月有超过2万1500名中国游客到访冰岛，人数仅次于美国。中国目前也是冰岛最大的亚洲客源国。
+
+在冰岛担任导游的35岁中国女子Zheng Yiqun表示，冰岛的旅游旺季一般在秋季接近尾声，但今年中国国庆黄金周期间，大批中国游客涌入，旅游价格回升至接近夏天旺季的水平，酒店客房也变得难订。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.32.58_pm.png?w=800&ssl=1&quality=75"></div><p align="center"><em>冰岛旅客。（图：法新社）</em></p>
+
+中国国际航空今年10月26日开通北京经丹麦哥本哈根飞往冰岛首都雷克雅未克的航线，每周提供三趟航班。
+
+一名来自北京的30岁银行从业员说，新航线让前往冰岛旅游的费用变得较为负担得起。她乘搭的航班上有至少五个旅行团，商务舱和优选经济舱的座位也非常抢手。
+
+对假期有限的中国上班族而言，冰岛的吸引力在于短短几天内就能欣赏极光、冰川、火山等不同自然景观。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.35.24_pm.png?w=800&ssl=1&quality=75"></div>
+
+35岁中国女子Zheng Yiqun在冰岛担任导游五年。（图：美国有线电视新闻网/ Zheng Yiqun）
+
+在冰岛担任华语导游的Dísa Wu观察到，过去到访冰岛的中国游客多为参加旅行团的年长者，如今则有越来越多年轻游客选择自由行或定制行程。
+
+她认为，社交媒体让旅游资讯更加透明，也方便中国游客直接预订当地旅行团。
+
+中国短视频平台小红书上与冰岛旅游有关的话题，累计浏览量已达4亿8000万次，讨论量超过200万。
+
+其中，冰岛斯奈山半岛一座红顶教堂，因外形酷似中国民众验眼时在验光仪内看到的红色小屋，在小红书走红，成为中国游客的热门打卡地点。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.36.36_pm.png?w=800&ssl=1&quality=75"></div>
+
+冰岛。（图：美国有线电视新闻网/ Liu Yu）
+
+冰岛的旅游业在2008年金融危机后逐渐发展。2010年当地火山爆发，虽然导致大批航班停飞，却也让冰岛的自然景观受到国际关注。
+
+随着中国游客人数持续增加，加上新航线开通，当地华语导游预计中国旅游市场将进一步扩大，但同行之间的竞争也将更加激烈。
+
+导游Dísa Wu说：“冰岛的通货膨胀率很高，但面向中国游客的旅游团收费却不升反降。”
+
+她认为，业界竞争日益激烈，逐渐陷入“内卷”情况，同行为了争夺客源而展开恶性竞争，最终可能导致大家的利益都受损。
+
+另一名导游Zheng Yiqun也提出了同样的担忧，她希望业界能够共享冰岛旅游市场带来的商机，而不是为了争夺客源陷入恶性竞争，最终损害整个行业的利益。
+
+標籤：冰岛、中国游客、iceland、Chinese tourists
+
+
+---
 ### 大学生陪伴长者欢度圣诞 善心人多年坚持为安老院送暖
 
 *2026-12-25 19:36｜谢伟健*
@@ -12,13 +146,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082388.jpg%3Fitok%3Doj0C-am0&q=75"></div><p align="center"><em>大学生伴长者庆圣诞。（图：谢伟健）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/1000082388.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>大学生伴长者庆圣诞。（图：谢伟健）</em></p>
 
 圣诞佳节，有人献上陪伴，也有人送上暖心的晚餐。本地有大学生走进乐龄中心，陪年长者唱歌、玩游戏，也有善心人士延续多年的家族传统，为安老院的年长者送上圣诞晚餐，让他们感受到节日的温暖。
 
 位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动，现场有欢快的歌声、圣诞老人，还有令人期待的圣诞礼物。今年也有11名大学生参与庆祝活动，为年长者带来青春活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082375.jpg%3Fitok%3DZfVZSSj7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/1000082375.jpg?w=800&ssl=1&quality=75"></div>
 
 位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动。
 
@@ -32,7 +166,7 @@
 
 居民黎金妹每年都会参与圣诞庆祝活动。对她而言，过节最开心的莫过于和大家聚在一起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas2.jpeg%3Fitok%3D4rcTcjaZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas2.jpeg?w=800&ssl=1&quality=75"></div>
 
 波东巴西的圣约翰安老院让年长者欢聚一堂。
 
@@ -40,7 +174,7 @@
 
 善心人士兰妮和家人一如往年，为安老院的年长者送上丰盛的圣诞晚餐。这份心意，也成了这个家庭多年来坚持的圣诞传统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas1.jpeg%3Fitok%3D9arKzZkd&q=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
 
 圣约翰安老院筹款与企业传讯主任黄丽吟表示，社会各界的关怀和支持，对院内年长者尤其重要。
 
@@ -64,7 +198,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/images.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国总统特朗普表示， 将在未来几周内决定是否对古巴采取军事行动 。继今年初美国抓捕委内瑞拉总统马杜罗后，古巴会否成为美国下一个军事行动目标？
 
@@ -90,7 +224,7 @@
 
 美国智库苏凡中心（The Soufan Center）则指出，特朗普政府结合经济制裁、外交压力和军事手段推动古巴政治变革，使两国直接发生军事冲突的风险增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_7.54.52_pm.png%3Fitok%3Dk_b0pf18&q=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_7.54.52_pm.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
 
 分析员认为，即使美国对古巴采取军事行动，也未必能取得与委内瑞拉相同的结果。
 
@@ -114,7 +248,7 @@
 
 *2026-12-25 19:29｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FiStock-1434923667.jpg%3Fitok%3DTiWUxoIF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/iStock-1434923667.jpg?w=800&ssl=1&quality=75"></div>
 
 一架飞往印度德里的新航客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。（示意图：AFP/Roslan Rahman）
 
@@ -138,7 +272,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_2.png%3Fitok%3D2sKKgt_8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=800&ssl=1&quality=75"></div>
 
 日本神户一家博物馆的圣诞老人换上灰色服装，寓意圣诞老人因物价涨买不起新衣；欧洲圣诞市集的生意也预计下滑。（图：House of Scales、法新社）
 
@@ -154,7 +288,7 @@
 
 日本神户一家博物馆每年都会根据社会时事为圣诞老人雕像更换服装。今年，圣诞老人一改传统的红色装扮，换上灰色服装，寓意物价高涨，连圣诞老人也买不起新衣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-2ea3558d_1.jpg%3Fitok%3DWSBd0OOz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-2ea3558d_1.jpg?w=800&ssl=1&quality=75"></div>
 
 中国一些大型商场在圣诞节前夕拆除圣诞树。（图：社交媒体）
 
@@ -198,7 +332,7 @@
 
 也有人说：“我的圣诞愿望是我想每个人都会开心、健康，能够感受到身边朋友的爱和关怀。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fc5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg%3Fitok%3DDBwTZ2iZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/c5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg?w=800&ssl=1&quality=75"></div>
 
 这种美好的愿望，还延续到了本地最早的土生华人教堂之一、卫理公会甘榜加卜堂。
 
@@ -244,7 +378,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fbus-rampage-1.jpg%3Fitok%3DpNVqoS5h&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/bus-rampage-1.jpg?w=800&ssl=1&quality=75"></div>
 
 12月23日巴士连撞多车事件中的涉事巴士及受损车辆。(图：CNA/Alyssa Tan, 社交媒体)
 
@@ -262,7 +396,7 @@ SK Insurance Agency董事Kin Wong表示，一些保险公司并不为车龄超�
 
 根据新加坡普通保险协会的网站，如果保险公司成功向肇事方的保险公司追回赔偿，车主下次续保时的无索偿折扣将不会减少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_183241.png%3Fitok%3DVtcjxL4w&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_183241.png?w=800&ssl=1&quality=75"></div>
 
 巴士连撞多车事件造成45辆车受损、21人受伤送院。(图：社交媒体)
 
@@ -310,51 +444,13 @@ Mark Cheng律师建议，受影响的车主和伤者应妥善保存行车记录�
 
 德曼花园组屋圣诞节凌晨发生火患，导致三人送院，约120人被紧急疏散。失火单位屋主表示，事发时房客曾听见爆炸声，从睡梦中惊醒逃命。 记者今天中午(25日)走访德曼花园路第44座组屋，并发现现场一片狼藉，组屋外墙已被浓烟熏黑。受访居民心有余悸，并表示事发时火势凶猛。 有居民表示：“当时的情况相当混乱，消防员到各处查看，并通知大家下楼。” 也有居民说：“火很大，它的火上来，我快点走，下那个楼梯我脚都软了。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fteban_fire_3.jpeg%3Fitok%3DqcR5uNOS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/teban_fire_3.jpeg?w=800&ssl=1&quality=75"></div>
 
 屋主坦言，他们才刚搬到这个单位，没想到原本漂亮的房子竟遭大火烧毁。
 
 失火单位屋主表示，事发时他们一家在新山度假，是从房客口中得知情况。屋主坦言，他们才刚搬到这个单位，没想到原本漂亮的房子竟遭大火烧毁。 屋主也指出，接下来不知道该如何是好，只能寻求援助，希望尽快解决问题。 失火单位屋主尤富强说：“我们这样子估计应该会损失十多万，因为那些电器全部都不能用，而且那些家私需要全部装修，完全不能用。” 民防部队受询时说，消防员动用两支水枪将火扑灭。经医护人员检查，两人吸入浓烟，其中一人被烧伤，随后都被送往中央医院医治。另一人则因摔伤，被送往黄廷方综合医院接受治疗。 初步调查显示，火患可能源自失火卧室内的电源。起火原因还在调查中。 西海岸-裕廊西集选区议员吕思憓在社交媒体发文表示，受影响组屋的电力供应一度中断，但后来已恢复。市镇理事会将展开清理工作，同时进行必要的电线修复和粉刷。
 
 標籤：fire、火患
-
-
----
-### 日本政府网站被非法入侵 约30万人个资或外泄
-
-*2026-12-25 17:49｜8world*
-
-摘要：日本Mynaportal相关系统遭非法入侵，约30万人个人资料可能外泄。
-
-外泄资料可能包括姓名、住址、电邮和电话；另涉9000人的My Number及1万1000人的银行账户资料。
-
-数字厅已暂停受影响服务，争取最快明年1月恢复；网上护照申请和搬迁手续等暂须到办事处或邮寄办理。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png.png%3Fitok%3D0SPah2Nl&q=75"></div>
-
-日本数字挺部长古川俊治，及日本个人身份识别号码范例（My Number）。（图：朝日新闻）
-
-日本政府网上行政服务平台Mynaportal的相关系统被非法入侵，约30万人的个人资料可能外泄，当中包括9000人的个人身份识别号码（My Number），以及1万1000人的银行账户资料。
-
-《朝日新闻》报道，日本数字厅今天（25日）公布，可能外泄的个人资料包括姓名、住址、电邮地址和电话号码。
-
-受影响的系统包括可通过Mynaportal使用的电子行政服务系统，以及另一个办理企业注册手续的网上服务系统。
-
-Mynaportal是日本政府设立的一站式网上行政服务平台，让民众查询个人资料，以及在线办理护照申请、搬迁和社会保障等行政手续。
-
-日本数字厅部长古川俊治表示，目前尚未发现事件造成进一步损害。当局将确认个人资料可能外泄的人士，并逐一通知他们。
-
-他也指出，日本个人编号医疗保险卡采用独立系统，并未受到这起事件影响，民众仍可照常使用。
-
-日本数字厅这个月19日发现系统遭非法入侵后，当天就切断系统与外部的通讯，并暂停受影响的服务，导致网上护照申请和搬迁相关行政手续等服务中断。
-
-当局争取最快在明年1月恢复服务。在这之前，民众受促前往地方政府办事处或通过邮寄方式办理相关手续。
-
-標籤：日本、网站入侵、Mynaportal、cyberattack
 
 
 ---
@@ -372,7 +468,7 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Facc.jpg%3Fitok%3D9BQhpGJQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/acc.jpg?w=800&ssl=1&quality=75"></div>
 
 一辆摩托车行驶时径直撞上前方正要换道的车辆，骑士在猛烈冲击之下被甩飞。（视频截图：Facebook/SGRV Admin）
 
@@ -391,88 +487,6 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 民防部队受询时表示，接获通报后将伤者送往邱德拔医院。
 
 標籤：交通意外、车祸、摩托车、accident、TPE、淡滨尼快速公路
-
-
----
-### 七名菲律宾人在马国被判监 菲重申对沙巴部分地区拥有主权
-
-*2026-12-25 17:11｜8world*
-
-摘要：7名菲律宾人因违反马来西亚枪械和移民法令被判监15年后，菲律宾重申对沙巴部分地区的主权声索。
-
-菲律宾外交部称将依据国际法，以和平方式维护声索，并为7人提供领事、法律和人道主义援助。
-
-菲地方官员称7人船只因引擎故障漂入马国水域，呼吁重新审视案件；马来西亚坚持对沙巴拥有主权。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F06%2Fistock-1146172872.jpg%3Fitok%3D0PpzLUBL&q=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
-
-随着七名菲律宾人因违反马来西亚枪械和移民法令，各被判坐牢15年后，菲律宾重申对沙巴部分地区拥有主权的立场，并表示将继续通过和平方式寻求实现主权声索。
-
-据菲律宾《每日询问者报》报道，菲律宾外交部星期三（23日）发表声明重申，菲律宾作为苏禄苏丹国的主权继承者，享有相关历史和法律权利，且从未放弃对北婆罗洲（沙巴）部分地区的主权声索。
-
-菲律宾外交部表示，将继续依据国际法，通过和平方式维护长期以来的主权声索。
-
-被判监的七名菲律宾人包括两名警员和五个平民。他们这个月8日在沙巴外海被捕，并于17日被马国法庭判刑。
-
-菲律宾外交部承诺继续为七人提供领事、法律和人道主义援助，并同当地有关当局协调，保障七人的权益和福祉，确保他们能够通过现有法律途径寻求救济。
-
-菲律宾塔威塔威省省长萨利（Yshmael Sali）早前指七人乘坐的船只因引擎故障而漂入马国水域，呼吁沙巴首席部长哈芝芝诺重新审视案件。
-
-菲律宾其他地方官员和参议员也呼吁释放七人，让他们安全返国，并通过法律和外交程序的方式解决事件。
-
-沙巴主权问题长期以来是马菲两国的争议焦点。菲律宾的主权声索源于苏禄苏丹国对北婆罗洲部分地区的历史领土权利。
-
-马来西亚则坚持对沙巴拥有主权。沙巴于1963年成为马来西亚联邦的一部分。
-
-这项领土争议在2013年再度升温。当时，苏禄苏丹贾马鲁尔·基拉姆三世（Jamalul Kiram III）的追随者前往沙巴拿笃宣示主权，同马国安全部队爆发冲突。
-
-標籤：沙巴、菲律宾、苏禄、Sabah
-
-
----
-### 安华：政府获128名议员支持 目前没有理由解散国会
-
-*2026-12-25 16:58｜8world*
-
-摘要：安华表示团结政府仍获大多数国会议员支持，政局稳定，现阶段没有理由解散国会。
-
-安华称政府目前获128名国会议员支持，比22日公布的126人多2人，但未透露新增支持者身份。
-
-阿末扎希21日辞去副首相职务后，各方要求解散国会；安华称若失去多数支持会下台。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-38caddbb.jpg%3Fitok%3D-AP1GUzw&q=75"></div>
-
-马来西亚首相安华表示，团结政府政局保持稳定，因此现阶段没有理由解散国会。（图：马新社）
-
-马来西亚首相安华表示，团结政府仍获得大多数国会议员的支持，政局保持稳定，因此现阶段没有理由解散国会。
-
-马新社报道，安华今天（25日）在浮罗交怡一座清真寺完成星期五祈祷后，接受媒体访问时指出，政府目前获得128名国会议员的支持，行政运作也保持稳定。
-
-安华说，政府任期还有一年，各项发展项目顺利推进，政府资金充足，经济也没有陷入低迷，因此没有理由解散国会。
-
-他认为，要求解散国会只是因为少数人企图夺权。如果他失去大多数国会议员的支持，就会下台，但目前政府仍获得强有力的支持。
-
-安华这个月22日公布获得126名国会议员的支持，如今多出两人，但他没有透露新增两名支持者的身份。
-
-安华表示，他知道一些人士要求解散国会，是因为不满他在某些课题上采取坚定立场。
-
-他说，一些人习惯打着马来人和回教的旗号谋取个人财富，他不会允许这种情况发生。鉴于过去几个星期的事态发展，他将采取更强硬的立场。
-
-马国巫统主席阿末扎希这个月21日辞去副首相职务后，包括反对党在内的各方纷纷要求解散国会。
-
-阿末扎希当天主持巫统最高理事会会议后宣布，巫统一致议决，不接受任何内阁职位，包括副首相职务。
-
-另外，针对马国国家元首苏丹依布拉欣谕令现任部长和副部长继续留任，安华表示，各方应该以正面态度看待这项谕令。
-
-標籤：马来西亚、团结政府、大选
 
 
 ---
@@ -648,27 +662,85 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 
 ---
-### 圣诞节想要什么礼物？王乙康：降低BMI！
+### 七名菲律宾人在马国被判监 菲重申对沙巴部分地区拥有主权
 
-*2026-12-25 13:16｜8world*
+*2026-12-25 17:11｜8world*
 
-摘要：保健卫生部长王乙康发布趣味圣诞祝福视频，透露自己的圣诞愿望是降低身体质量指数（BMI），达成健康目标。
+摘要：7名菲律宾人因违反马来西亚枪械和移民法令被判监15年后，菲律宾重申对沙巴部分地区的主权声索。
 
-王乙康借圣诞祝福巧妙带出健康课题，鼓励公众欢庆佳节之余，也别忘了减少糖分摄取、多做有氧运动，锻炼心脏。
+菲律宾外交部称将依据国际法，以和平方式维护声索，并为7人提供领事、法律和人道主义援助。
 
-部长还在视频结尾送上温馨祝福，祝愿大家身体健康、幸福快乐，同家人共度美好时光。
+菲地方官员称7人船只因引擎故障漂入马国水域，呼吁重新审视案件；马来西亚坚持对沙巴拥有主权。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_1.22.50_pm.jpeg%3Fitok%3D6n_-tEV6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/06/istock-1146172872.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
 
-保健卫生部长王乙康圣诞节提醒人们佳节期间保持健康。（图：Facebook/王乙康）
+随着七名菲律宾人因违反马来西亚枪械和移民法令，各被判坐牢15年后，菲律宾重申对沙巴部分地区拥有主权的立场，并表示将继续通过和平方式寻求实现主权声索。
 
-今天是圣诞节。你的圣诞愿望清单上有什么？保健卫生部长王乙康的愿望，竟是降低身体质量指数（BMI）、多运动！ 王乙康今天（25日）在社交媒体平台Facebook上载一段趣味十足的圣诞祝福视频。 视频中，部长与工作人员一起以经典圣诞歌曲《All I Want for Christmas Is You》的歌词开场。他逗趣接唱，说自己今年的圣诞愿望是降低身体质量指数，以达成健康目标。 工作人员原本想要部长送上甜蜜又温馨的圣诞祝福，没想到部长总能巧妙把话题绕回健康。他借此机会呼吁人们在欢庆佳节的当儿，也别忘了照顾好健康。 王乙康说，除了降低身体质量指数，还希望减少摄取糖分。至于温馨祝福，部长打趣说那就多做有氧运动，锻炼心脏，让心脏暖起来！ 王乙康在视频结尾也不忘送上圣诞祝福：“无论今年你的圣诞愿望清单上有什么，我祝愿大家身体健康、幸福快乐，同家人共度美好时光。”
+据菲律宾《每日询问者报》报道，菲律宾外交部星期三（23日）发表声明重申，菲律宾作为苏禄苏丹国的主权继承者，享有相关历史和法律权利，且从未放弃对北婆罗洲（沙巴）部分地区的主权声索。
 
-標籤：保健卫生部、王乙康、圣诞节、Christmas、健康
+菲律宾外交部表示，将继续依据国际法，通过和平方式维护长期以来的主权声索。
+
+被判监的七名菲律宾人包括两名警员和五个平民。他们这个月8日在沙巴外海被捕，并于17日被马国法庭判刑。
+
+菲律宾外交部承诺继续为七人提供领事、法律和人道主义援助，并同当地有关当局协调，保障七人的权益和福祉，确保他们能够通过现有法律途径寻求救济。
+
+菲律宾塔威塔威省省长萨利（Yshmael Sali）早前指七人乘坐的船只因引擎故障而漂入马国水域，呼吁沙巴首席部长哈芝芝诺重新审视案件。
+
+菲律宾其他地方官员和参议员也呼吁释放七人，让他们安全返国，并通过法律和外交程序的方式解决事件。
+
+沙巴主权问题长期以来是马菲两国的争议焦点。菲律宾的主权声索源于苏禄苏丹国对北婆罗洲部分地区的历史领土权利。
+
+马来西亚则坚持对沙巴拥有主权。沙巴于1963年成为马来西亚联邦的一部分。
+
+这项领土争议在2013年再度升温。当时，苏禄苏丹贾马鲁尔·基拉姆三世（Jamalul Kiram III）的追随者前往沙巴拿笃宣示主权，同马国安全部队爆发冲突。
+
+標籤：沙巴、菲律宾、苏禄、Sabah
+
+
+---
+### 安华：政府获128名议员支持 目前没有理由解散国会
+
+*2026-12-25 16:58｜8world*
+
+摘要：安华表示团结政府仍获大多数国会议员支持，政局稳定，现阶段没有理由解散国会。
+
+安华称政府目前获128名国会议员支持，比22日公布的126人多2人，但未透露新增支持者身份。
+
+阿末扎希21日辞去副首相职务后，各方要求解散国会；安华称若失去多数支持会下台。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-38caddbb.jpg?w=800&ssl=1&quality=75"></div>
+
+马来西亚首相安华表示，团结政府政局保持稳定，因此现阶段没有理由解散国会。（图：马新社）
+
+马来西亚首相安华表示，团结政府仍获得大多数国会议员的支持，政局保持稳定，因此现阶段没有理由解散国会。
+
+马新社报道，安华今天（25日）在浮罗交怡一座清真寺完成星期五祈祷后，接受媒体访问时指出，政府目前获得128名国会议员的支持，行政运作也保持稳定。
+
+安华说，政府任期还有一年，各项发展项目顺利推进，政府资金充足，经济也没有陷入低迷，因此没有理由解散国会。
+
+他认为，要求解散国会只是因为少数人企图夺权。如果他失去大多数国会议员的支持，就会下台，但目前政府仍获得强有力的支持。
+
+安华这个月22日公布获得126名国会议员的支持，如今多出两人，但他没有透露新增两名支持者的身份。
+
+安华表示，他知道一些人士要求解散国会，是因为不满他在某些课题上采取坚定立场。
+
+他说，一些人习惯打着马来人和回教的旗号谋取个人财富，他不会允许这种情况发生。鉴于过去几个星期的事态发展，他将采取更强硬的立场。
+
+马国巫统主席阿末扎希这个月21日辞去副首相职务后，包括反对党在内的各方纷纷要求解散国会。
+
+阿末扎希当天主持巫统最高理事会会议后宣布，巫统一致议决，不接受任何内阁职位，包括副首相职务。
+
+另外，针对马国国家元首苏丹依布拉欣谕令现任部长和副部长继续留任，安华表示，各方应该以正面态度看待这项谕令。
+
+標籤：马来西亚、团结政府、大选
 
 
 ---
@@ -686,7 +758,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2Fscreenshot_2024-10-01_155432.png%3Fitok%3DXIgWBBSY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/01/screenshot_2024-10-01_155432.png?w=800&ssl=1&quality=75"></div>
 
 2024年10月1日，泰国一辆校车起火燃烧，造成人员伤亡。（图：Facebook/Fire & Rescue Thailand）
 
@@ -724,7 +796,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_160040.png%3Fitok%3D4bpkELiF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_160040.png?w=800&ssl=1&quality=75"></div>
 
 马来西亚伊斯兰党主席哈迪阿旺。（图：CNA/Fadza Ishak）
 
@@ -760,7 +832,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fumno.jpg%3Fitok%3D9AdCUkox&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/umno.jpg?w=800&ssl=1&quality=75"></div>
 
 分析人士认为，巫统不应将党主席阿末扎希的个人利益置于国家及政党利益之上。(图：Umno Online）
 
@@ -984,35 +1056,41 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
-### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
+### 日本政府网站被非法入侵 约30万人个资或外泄
 
-*2026-12-24 23:00｜8world*
+*2026-12-25 17:49｜8world*
 
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+摘要：日本Mynaportal相关系统遭非法入侵，约30万人个人资料可能外泄。
 
-摘要：巫统最高理事洛曼声称，副主席兼部长佐哈利宣布留任，已自动丧失党籍。
+外泄资料可能包括姓名、住址、电邮和电话；另涉9000人的My Number及1万1000人的银行账户资料。
 
-洛曼称，巫统最高理事会已同意撤回对首相安华支持，所有正副部长须辞去内阁职务。
-
-马国元首今早谕令巫统正副部长留任；佐哈利表明将尊重指示，继续任职至政府任期届满。
+数字厅已暂停受影响服务，争取最快明年1月恢复；网上护照申请和搬迁手续等暂须到办事处或邮寄办理。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_230426.png%3Fitok%3D2-rJdczI&q=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png.png?w=800&ssl=1&quality=75"></div>
 
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
+日本数字挺部长古川俊治，及日本个人身份识别号码范例（My Number）。（图：朝日新闻）
 
-洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
+日本政府网上行政服务平台Mynaportal的相关系统被非法入侵，约30万人的个人资料可能外泄，当中包括9000人的个人身份识别号码（My Number），以及1万1000人的银行账户资料。
 
-洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
+《朝日新闻》报道，日本数字厅今天（25日）公布，可能外泄的个人资料包括姓名、住址、电邮地址和电话号码。
 
-马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
+受影响的系统包括可通过Mynaportal使用的电子行政服务系统，以及另一个办理企业注册手续的网上服务系统。
 
-担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+Mynaportal是日本政府设立的一站式网上行政服务平台，让民众查询个人资料，以及在线办理护照申请、搬迁和社会保障等行政手续。
 
-標籤：马国国阵退出团结政府、UMNO、巫统
+日本数字厅部长古川俊治表示，目前尚未发现事件造成进一步损害。当局将确认个人资料可能外泄的人士，并逐一通知他们。
+
+他也指出，日本个人编号医疗保险卡采用独立系统，并未受到这起事件影响，民众仍可照常使用。
+
+日本数字厅这个月19日发现系统遭非法入侵后，当天就切断系统与外部的通讯，并暂停受影响的服务，导致网上护照申请和搬迁相关行政手续等服务中断。
+
+当局争取最快在明年1月恢复服务。在这之前，民众受促前往地方政府办事处或通过邮寄方式办理相关手续。
+
+標籤：日本、网站入侵、Mynaportal、cyberattack
 
 
 ---
@@ -1142,7 +1220,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_151343.png%3Fitok%3D1ql4A4LH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_151343.png?w=800&ssl=1&quality=75"></div>
 
 巨大挡土墙突然坍塌，两人惨遭活埋身亡。（图：太阳报）
 
@@ -1178,7 +1256,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_144253.png%3Fitok%3DCxsFPhVo&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_144253.png?w=800&ssl=1&quality=65"></div>
 
 韩国仁川国际机场内拍摄的韩国民众所购买的商品。（图：韩联社）
 
@@ -1226,7 +1304,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fdreame.jpg%3Fitok%3D9fsFuUHz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/dreame.jpg?w=800&ssl=1&quality=75"></div>
 
 中国扫地机器人巨头追觅科技陷入经营困境，被迫收缩业务，并由京东出手纾困。（图：路透社）
 
@@ -1280,47 +1358,11 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2021%2F11%2F29%2Fistock-1131675603.jpg%3Fitok%3DS-vg7SV8&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/29/istock-1131675603.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 日本未来五年分担的驻日美军经费将增加超过五成，达到创纪录的1万6600亿日元，约102亿5000万美元。《路透社》报道，日本政府表示，这笔经费将用于2027到2031财政年，支付美军基地内日本员工的薪金，以及水电和设施维修等费用。日本是美国在海外驻军人数最多的国家，驻日美军主要负责协助日本防卫，并对中国和朝鲜形成军事威慑。这项决定是在日本和美国经过数个月谈判后达成的。日本媒体早前报道，特朗普政府最初要求日本承担高达3万亿日元的驻军费用。不过，日本国内有反对声音，批评美国在日本维持大规模的军事部署。
 
 標籤：日本、美国、驻日美军、United States、Japan
-
-
----
-### 韩国拟扩大网络删除服务 子女可望删除父母上传的童年照
-
-*2026-12-25 11:46｜8world*
-
-摘要：韩国计划扩大“橡皮擦服务”，官方未来或协助删除父母公开发布的子女照片和视频。
-
-服务也将试行处理原帖删除后仍被转发留存的内容，并研究简化申请、设跨部门窗口。
-
-韩国拟修法明确父母分享子女生活的责任，并制定平台年龄验证指南；具体方案预计明年完善。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F30%2Fistock-2222921106.jpg%3Fitok%3DrhHYo6Ya&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-韩国政府计划扩大儿童及青少年的网络个人资料删除服务，未来连父母发布的子女照片和视频，也有望获得官方协助删除，以加强未成年人的隐私保护。
-
-韩国媒体《首尔经济日报》报道，韩国个人信息保护委员会昨天（24日）表示，当局已制定改善儿童及青少年个人资料保护制度的措施，并将推动修法，保障他们在数码环境中的隐私及个人资料自主权。
-
-当局2023年推出“橡皮擦服务“，协助民众删除或限制搜索自己未满19岁时发布的网络内容，30岁以下人士都可申请。
-
-未来，服务将试行扩大至父母公开发布的子女资料，以及原始发布者删除内容后，仍被他人转发并留在网上的资料。
-
-委员会也将研究简化申请程序，并设立跨部门综合服务窗口。
-
-当局也计划在相关法律中纳入父母在社交媒体分享子女生活的责任，要求家长以孩子的利益和隐私为优先，并根据孩子的年龄及成熟程度，听取和尊重他们的意见。
-
-此外，韩国将制定年龄验证指南，要求平台根据服务风险选择合适的验证方式，并尽量减少收集个人资料。相关指南及扩大删除服务的具体方案，预计明年在征询各方意见后进一步完善。
-
-根据救助儿童会（Save the Children）在2021年进行的一项调查显示，在过去三个月内曾在社交媒体发文的1000名0岁至11岁儿童的父母中，有86.1%表示曾发布过子女的照片或视频。法国则已在2024年修订民法典，明确将保护儿童隐私纳入父母亲权的职责范围。
-
-標籤：个人资料、删除、隐私保护、social media
 
 
 ---

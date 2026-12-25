@@ -1556,7 +1556,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 「人們經常說貪污、收片（收黑錢）啊，他怎樣收？怎樣貪？怎樣令到基層怕？我想這些是要講的。」他刻意不寫得太白，因為恐懼本身往往就帶有隱蔽性。「警察不收片，你害怕；黑社會來搞你，你更無路可退。文學要做的，不是下判語，而是要看畫面，人才可能真正回到那個時空。」他的觀察是，那種由制度帶來的壓迫，從以前到現在都存在，只是形式不同而已。「在那個時代，就是選擇了貪污、收片，這是一個循環。」所以他才會認為，歷史不是一堆已經過去的材料，而是今天仍能照見人的處境與心態的鏡子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E4%25BD%2599%25E9%259C%2587%25E5%25AE%2587_%25E6%259D%258E%25E5%258D%2593%25E8%25A2%25AB%25E5%259C%258D%25E6%258D%2595%25EF%25BC%25881959.jpg&q=15"></div><p align="center"><em>余震宇 李卓被圍捕（1959)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E4%25BD%2599%25E9%259C%2587%25E5%25AE%2587_%25E6%259D%258E%25E5%258D%2593%25E8%25A2%25AB%25E5%259C%258D%25E6%258D%2595%25EF%25BC%25881959.jpg&q=1"></div><p align="center"><em>余震宇 李卓被圍捕（1959)</em></p>
 
 1959年，《工商日報》對悍匪李卓躲在土瓜灣被圍捕的報道。受訪者提供圖片
 
@@ -2248,7 +2248,7 @@ The Surreal Times／PEN SO ARTLAB
 
 看不見的畫面，聽得到的光影世界。視障者「面包」娓娓道來和初戀女友在紅磡舊區的回憶：報紙包鑰匙、老鼠周圍走、看戲滿頭瓜子殼。這些都是他看過紀錄片《十方之地》口述影像版後，勾起的回憶，跟普羅大眾一樣，都可投入電影世界。不過，他說這一切得來不易，香港發展口述影像的步伐相對滯後，不是每一區都有口述影像的放映設施，放映場次也很少，即使想再看多一次的機會都沒有，原來看一齣戲是這麼困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_1_.png&q=40"></div><p align="center"><em>20251221 Film 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_1_.png&q=1"></div><p align="center"><em>20251221 Film 1</em></p>
 
 電影文化中心為三齣電影《不赦之罪》、《毛家》及《十方之地》製作口述影像，並在10月至11月期間舉行三場放映活動。其中紀錄片《十方之地》拍下紅磡舊樓重建下，街上各種小人物的生活面貌，清潔工受收樓「強拍」影響，回收店最終結業，就連拾荒也換不到幾塊錢幣。不似得其他電影，《十方之地》沒有太多對白，就純粹捕捉和記錄街上的人，其生活面貌。加入口述影像，卻彷彿有聲音導航，帶領觀眾走進鏡頭和主角的世界。
 
@@ -2532,7 +2532,7 @@ The Surreal Times／PEN SO ARTLAB
 
 入夜後廣福邨平台愈趨多人，義工和居民在平台互相慰問，場面溫暖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Fbc065c6c-26d6-4585-a714-9204f23f6274.jpg&q=60"></div><p align="center"><em>Bc065c6c 26d6 4585 a714 9204f23f6274</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Fbc065c6c-26d6-4585-a714-9204f23f6274.jpg&q=1"></div><p align="center"><em>Bc065c6c 26d6 4585 a714 9204f23f6274</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Ffbce87cb-066a-4777-add4-dbe4b7802b02.jpg&q=75"></div><p align="center"><em>Fbce87cb 066a 4777 add4 dbe4b7802b02</em></p>
 
@@ -2572,7 +2572,7 @@ The Surreal Times／PEN SO ARTLAB
 
 對他們來說，走出來幫忙，是因為大家都是香港人，在艱難的時刻，香港人要團結互助，就這麼簡單。一身校服的他們，打算天光後就直接上學去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2FWhatsApp-Image-2025-11-27-at-4.27.13-AM.jpg&q=45"></div><p align="center"><em>WhatsApp Image 2025 11 27 at 4.27.13 AM</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2FWhatsApp-Image-2025-11-27-at-4.27.13-AM.jpg&q=1"></div><p align="center"><em>WhatsApp Image 2025 11 27 at 4.27.13 AM</em></p>
 
 採訪過後，打算撤退之時，在一個隧道轉角，看見這幾個大男孩圍成一圈，互相搭著膊頭，原來他們一起禱告。徹夜未眠、搬運衣物、翻垃圾桶、圍著禱告，或許無力撲滅火燄，但都是這幾個中學生，盡己所力及的部分，盼為家屬在悲劇中帶來一點暖。
 
@@ -2698,7 +2698,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001193.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001188.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001188.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001186.jpg&q=75"></div>
 
@@ -2878,7 +2878,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 每年這個時候，村民都會走到村公所，承傳習俗祈求平安之外，也是各人聚首一堂、噓寒問暖的時刻，節日賦予的另類意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDJI_0476.jpg&q=55"></div><p align="center"><em>Dji 0476</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FDJI_0476.jpg&q=1"></div><p align="center"><em>Dji 0476</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FP1000289-2.jpg&q=75"></div><p align="center"><em>P1000289 2</em></p>
 
@@ -2948,7 +2948,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 她說，市民期許香港是一個公平公正社會，公權機構尊重人命、嚴守法律，懇請當局重啟刑事調查，為市民及社會彰顯公義，共建民心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FP1083943.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F09%2FP1083943.jpg&q=1"></div>
 
 死因庭今年再次裁決案件屬「非法被殺」。
 
@@ -3344,7 +3344,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 蝦皮在第二場賽事贏世界排名第2的西班牙選手SNOR3K時，笑得開心燦爛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F16_%25E8%259D%25A6%25E7%259A%25AE%25E6%2596%25BC%25E5%25BE%25A9%25E6%25B4%25BB%25E7%25AF%2580%25E7%259A%2584%25E7%25AC%25AC%25E4%25BA%258C%25E5%25A0%25B4%25E6%25AF%2594%25E8%25B3%25BD%25E4%25B8%25AD%25E8%2590%25BD%25E6%2595%2597%25EF%25BC%258C%25E4%25BB%25A51%25E6%25AF%25942%25E4%25B8%258D%25E6%2595%25B5%25E8%25A5%25BF%25E7%258F%25AD%25E7%2589%2599%25E9%2581%25B8%25E6%2589%258BPaulasha97%25EF%25BC%258C-%25E7%25B8%25B1%25E7%2584%25B6%25E5%2587%25BA%25E5%25B1%2580%25E6%2594%25B6%25E5%25A0%25B4%25E4%25BD%2586%25E8%259D%25A6%25E7%259A%25AE%25E4%25BB%258D%25E7%2584%25B6%25E7%25AC%2591%25E5%25AE%25B9%25E6%25BB%25BF%25E9%259D%25A2%25E7%2582%25BA%25E5%25B0%258D%25E6%2596%25B9%25E6%2584%259F%25E5%2588%25B0%25E9%25AB%2598%25E8%2588%2588%25E3%2580%2582.jpeg&q=75"></div><p align="center"><em>16 蝦皮於復活節的第二場比賽中落敗，以1比2不敵西班牙選手paulasha97， 縱然出局收場但蝦皮仍然笑容滿面為對方感到高興。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F16_%25E8%259D%25A6%25E7%259A%25AE%25E6%2596%25BC%25E5%25BE%25A9%25E6%25B4%25BB%25E7%25AF%2580%25E7%259A%2584%25E7%25AC%25AC%25E4%25BA%258C%25E5%25A0%25B4%25E6%25AF%2594%25E8%25B3%25BD%25E4%25B8%25AD%25E8%2590%25BD%25E6%2595%2597%25EF%25BC%258C%25E4%25BB%25A51%25E6%25AF%25942%25E4%25B8%258D%25E6%2595%25B5%25E8%25A5%25BF%25E7%258F%25AD%25E7%2589%2599%25E9%2581%25B8%25E6%2589%258BPaulasha97%25EF%25BC%258C-%25E7%25B8%25B1%25E7%2584%25B6%25E5%2587%25BA%25E5%25B1%2580%25E6%2594%25B6%25E5%25A0%25B4%25E4%25BD%2586%25E8%259D%25A6%25E7%259A%25AE%25E4%25BB%258D%25E7%2584%25B6%25E7%25AC%2591%25E5%25AE%25B9%25E6%25BB%25BF%25E9%259D%25A2%25E7%2582%25BA%25E5%25B0%258D%25E6%2596%25B9%25E6%2584%259F%25E5%2588%25B0%25E9%25AB%2598%25E8%2588%2588%25E3%2580%2582.jpeg&q=1"></div><p align="center"><em>16 蝦皮於復活節的第二場比賽中落敗，以1比2不敵西班牙選手paulasha97， 縱然出局收場但蝦皮仍然笑容滿面為對方感到高興。</em></p>
 
 蝦皮在復活賽第二場賽事中，以1比2不敵西班牙選手paulasha97。 縱然出局收場，但蝦皮仍笑容滿面為對方感到高興。
 
@@ -3378,7 +3378,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 遊走世界追逐精靈夢，「蝦皮」鄭業楷的故事，集結了一份童夢和很多人的無私付出。先有「肝臟權威」香港大學醫學院榮休教授黎青龍的無償贊助，背後還有一齊打機的姑姐、從小無機會玩Game Boy的腫瘤科隊醫、會計師領隊等無數小人物伴隨。無論蝦皮成敗與否，總有這班人同行面對。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F20250822_Pokemon-Go_3.png&q=50"></div><p align="center"><em>20250822 pokemon go 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F20250822_Pokemon-Go_3.png&q=1"></div><p align="center"><em>20250822 pokemon go 3</em></p>
 
 人稱「大夫」的Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。雖然叫「隊醫」，但就包辦蝦皮比賽以外的所有事情，包括蝦皮的健康、飲食、比賽安排、贊助、宣傳等，盡全力協助蝦皮比賽。
 
@@ -3402,7 +3402,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 隊醫Bryan向蝦皮送上《蝦皮打氣簿》：「其實香港有很多人都想為你打打氣，因為你永遠都是我們的英雄，這張Poster後面齊集很多社群人的簽名、祝福和打氣說話。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F%25E5%25B7%25A6%25E8%25B5%25B7%25E8%259D%25A6%25E7%259A%25AE%25E3%2580%2581Bryan.jpg&q=75"></div><p align="center"><em>(左起)蝦皮、bryan</em></p>
+<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/08/%E5%B7%A6%E8%B5%B7%E8%9D%A6%E7%9A%AE%E3%80%81Bryan.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>(左起)蝦皮、bryan</em></p>
 
 蝦皮連聲說：「Oh my god！」Bryan說：「沒有壓力是假的，但有很多人都關注你和愛錫你。」
 
@@ -3418,7 +3418,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 作為長輩，June不但沒有反對蝦皮玩遊戲機，更是令他「入坑」的重要人物。她覺得：「我很贊成用打機來紓壓，現時小朋友人人機不離手，叫他們不打機是無可能，我覺得不要玩太長時間，適當地玩或娛樂是沒有問題。」她也很贊成大家追夢，「其實每個『細路仔』都有自己的夢想，如果你做到自己喜歡的事，無論是多辛苦也會願意去做，這是開心的，所以我很支持香港的『細路仔』是應該去追求自己的夢想。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2FLing.jpg&q=75"></div><p align="center"><em>Ling</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2FLing.jpg&q=1"></div><p align="center"><em>Ling</em></p>
 
 領隊之一阿Ling鼓勵大家：「Follow Your Dream（追隨自己的夢想）。」
 
@@ -3474,7 +3474,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 那天，女兒見到父親一身西裝，天真地以為他要在假日加班，還打趣地替他整理領呔。不料此別，竟為永隔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F07%2FAEA-EUNICE-VEROCA.jpg&q=75"></div><p align="center"><em>Aea eunice veroca</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F07%2FAEA-EUNICE-VEROCA.jpg&q=1"></div><p align="center"><em>Aea eunice veroca</em></p>
 
 《我生如是繼續》劇照
 
@@ -3622,7 +3622,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016879.jpg&q=75"></div><p align="center"><em>Ts016879</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016933.jpg&q=75"></div><p align="center"><em>Ts016933</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FTS016933.jpg&q=1"></div><p align="center"><em>Ts016933</em></p>
 
 標籤：酷兒、LGBTQ、MC Yip、偽娘、同志、平權、搖滾芭比
 
@@ -3648,7 +3648,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082834.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082985.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082985.jpg&q=1"></div>
 
 標籤：馬戲、大館、幻夜舞會、法國五月
 
@@ -3786,7 +3786,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 「這個頒獎禮是每年一度，凝聚我們互相鼓勵、鞭策，點解它不應該存在？更加應該要存在，令我們走在一齊，有力量向前行，堅守專業，將戲劇更好地發展下去。做得好的時候，就會有好的觀眾、好的劇評、我們就會有更好的製作，是一個良性循環，極有意義。不要忘記，我們的前輩、先行者，幾十年累積而來的頒獎禮，我們怎可能貿貿然令它消失？怎能不重視它？」她一口氣提出連串問題，她說這些都是她內心一直滾動的想法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082202.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082202.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082449.jpg&q=75"></div>
 
@@ -3796,7 +3796,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 那突然的尖叫聲，那手中獎座隨著她每句話而用力的擺動，都是劇場人忠於自己所愛的熱情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082465-2.jpg&q=75"></div><p align="center"><em>P1082465 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082465-2.jpg&q=1"></div><p align="center"><em>P1082465 2</em></p>
 
 標籤：舞台劇、蘇玉華、香港舞台劇獎、香港戲劇協會、劇協
 
@@ -3946,13 +3946,13 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082505.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082465-2.jpg&q=75"></div><p align="center"><em>P1082465 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082465-2.jpg&q=1"></div><p align="center"><em>P1082465 2</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082202.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082202.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082422.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082422.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082393-1.jpg&q=75"></div>
 
@@ -4242,7 +4242,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 他近年在外國的演出。受訪者提供圖片
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2F488504054_680703284318262_7496391842944758737_n.jpg&q=75"></div><p align="center"><em>488504054 680703284318262 7496391842944758737 n</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2F488504054_680703284318262_7496391842944758737_n.jpg&q=1"></div><p align="center"><em>488504054 680703284318262 7496391842944758737 n</em></p>
 
 他近年在外國的演出。受訪者提供圖片
 

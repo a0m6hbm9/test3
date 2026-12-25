@@ -1,3 +1,41 @@
+### 绘制全球越南人才智力地图 发挥海外越南人资源优势
+
+*2026-12-25 20:24｜Nhan Dan Online*
+
+12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向和重点任务。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gG2CrAM8rg2mRfe8-MO32eL70nuW8k7DAuCQ0s4p1EjQ/vnanet-kieu-bao.png.webp"></div>
+
+越南外交部副部长黎氏秋姮在会上高度评价新闻媒体机构的支持与配合，认为各媒体及时、全面地报道越南各项对外活动，为2026年国家外交工作取得成功作出了贡献。
+
+过去一年，海外越南人国家委员会与各部委、地方、政治社会组织及新闻媒体机构合作，成功开展了多项年度活动，包括“家乡之春”活动，组织海外越南人代表团赴长沙群岛和DK1海上高脚屋看望、慰问军民，举行雄王祭祖日活动，举办面向海外越南青少年的夏令营，开展越南语教师培训，以及组织文艺团体赴海外为越南侨胞演出等。
+
+谈及第五届全球海外越南人会议时，黎氏秋姮副部长强调，这不仅是外交部的一项活动，更是国家的一项重要活动，由越共中央总书记、国家主席苏林亲自出席并指导。会议吸引了来自约50个国家和地区的近400名海外越南人代表参加，收到150多条意见建议，内容聚焦具体问题，紧贴实际情况和国家发展要求。
+
+2026年的另一亮点是在海外举办系列活动，进一步传播越南重大节日和重要事件的意义，其中包括首次在海外举办越南文化日，并在多个地区举行全民大团结日活动。
+
+黎氏秋姮副部长表示，应继续完善体制机制，改革行政手续，解决存在的困难和障碍，为海外专家、知识分子和企业家创造条件，使他们无论身处何种岗位，都能为国家作出贡献。
+
+谈及海外越南人工作中的数字化转型时，黎氏秋姮副部长认为，除了建设全球越南人才智力地图外，还需要建立一个信息门户网站，供海外专家、知识分子提出倡议和创意，同时促进他们与国内职能机构、各部委、地方政府及企业之间的互动。
+
+海外越南人国家委员会主任阮忠坚在回答媒体提问时表示，除继续创新各项年度活动外，委员会还将重点做好青少年工作，并结合各地方的发展需求，发挥海外越南人的智力资源优势。
+
+关于2027年吸引和发挥海外越南人才资源的措施，阮忠坚主任表示，政府已责成外交部牵头建设海外越南人数据库系统，其中，专家、知识分子和科学家的数据是重要组成部分。
+
+与此同时，外交部将继续以灵活方式发展专家和知识分子网络，围绕国内需要解决的具体问题开展工作；通过AURORA科学研究奖等活动鼓励青年研究人员；发挥海外专家与国内初创企业对接模式的作用，推动双方从研究阶段到产品商业化全过程的合作。
+
+此前，在向媒体介绍2027年工作方向和重点任务时，阮忠坚主任强调了三大方向。
+
+首先是有效落实关于实施第23-NQ/TW号决议的行动计划，以新姿态加强海外越南人工作，其中海外越南人不仅是政策受益对象，也是携手同行、参与制定机制和政策的重要力量，是推动国家发展的重要资源。
+
+同时，推动科技与创新合作向纵深发展，聚焦核心技术和根本性解决方案，发挥海外越南人相关网络在这一领域的作用。
+
+按照越共中央政治局第80-NQ/TW号决议和第23-NQ/TW号决议的精神发挥文化软实力，也是2027年海外越南人工作的一项重点任务，旨在保护和传播文化价值与民族特色，并将其转化为服务国家发展的力量。（完）
+
+標籤：越南外交部、海外越南人国家委员会、家乡之春、海外越南人、侨胞、'越南外交部、侨胞'
+
+
+---
 ### 欧亚经济联盟着力巩固自身地位
 
 *2026-12-25 19:02｜Nhan Dan Online*
@@ -44,7 +82,7 @@
 
 越共中央委员、中央民运、阵线及中央各团体党委常务副书记阮飞龙在会上作报告。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q/261225bct04.png.avif?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q/261225bct04.png.avif"></div>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
@@ -56,7 +94,7 @@
 
 党、国家领导同志和各位代表出席会议。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q/261225bct07.png.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q/261225bct07.png.avif?w=800&ssl=1&quality=1"></div>
 
 中央民运、阵线及中央各团体党委常委会同志出席会议。
 
@@ -76,7 +114,7 @@
 
 *2026-12-25 19:01｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE_yIwVOHX_zSlaJDCTusQcRERNoqXBWcfIL9aoen7qXDlmhhrD6qafoiYEFFWffmzwojyJekmZQRUEmECYTNxhds2tBL6vg7CfG8_E1NePT3QBoFSdrXKv-wky--wTiXJB1tiCQ1MHFSTLIikQUTl59Nb180TXD3EF8BHwST0486Rzu0-PxADBZ047-qi_E7VCA2NyvybNtmMQ21Qv2blA8qEpXY7SMWsuKVltod04nSj0DNST7TDxY_wKCt7ElxIn-oJDRa8DENpxTrjPgc-6/3-dai-dien-lanh-dao-tinh-ca-mau-vietnam-airlines-va-cac-don-vi-lien-quan-chup-anh-luu-niem-tai-su-kien-danh-dau-viec-khoi-phuc-ket-noi-hang-khong-giua-tp-ho-chi-minh-va-ca-mau-anh-vna.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE_yIwVOHX_zSlaJDCTusQcRERNoqXBWcfIL9aoen7qXDlmhhrD6qafoiYEFFWffmzwojyJekmZQRUEmECYTNxhds2tBL6vg7CfG8_E1NePT3QBoFSdrXKv-wky--wTiXJB1tiCQ1MHFSTLIikQUTl59Nb180TXD3EF8BHwST0486Rzu0-PxADBZ047-qi_E7VCA2NyvybNtmMQ21Qv2blA8qEpXY7SMWsuKVltod04nSj0DNST7TDxY_wKCt7ElxIn-oJDRa8DENpxTrjPgc-6/3-dai-dien-lanh-dao-tinh-ca-mau-vietnam-airlines-va-cac-don-vi-lien-quan-chup-anh-luu-niem-tai-su-kien-danh-dau-viec-khoi-phuc-ket-noi-hang-khong-giua-tp-ho-chi-minh-va-ca-mau-anh-vna.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越南航空总公司（Vietnam Airlines）于12月24日重新开通胡志明市至金瓯航线，并采用载客量更大的空客A321机型执飞，以提升运输能力，更好满足旅客出行需求，加强通往金瓯省的航空联系。
 
@@ -123,30 +161,6 @@
 林同省领导希望茶叶、咖啡、葡萄酒及OCOP特色产品街区和蔬菜花卉集市能成为温馨的相聚之地，汇聚林同大地的物产精华与人文特色，促进文化交流和经贸合作，展现家乡物产的魅力，让每一位到访的居民和游客都能在2026年第十一届大叻花卉节期间收获愉快的体验、美好的印象和难忘的回忆。（完）
 
 標籤：林同省、特色产品街区、物产精华、文化交流、'林同省、文化交流'
-
-
----
-### 芹苴市举办第二届水乡文化节暨2027年迎新系列活动
-
-*2026-12-25 19:01｜Nhan Dan Online*
-
-12月24日下午，在2026年年终新闻发布会上，芹苴市文化体育与旅游局副局长黎明俊表示，芹苴市人民委员会将举办2026年第二届水乡文化节暨2027年迎新系列活动。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gkQ5kGs5fCN2bjHMxWm0VjXKuj793rGz85MS70_HQVrA/2512cantho1.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-活动将于2026年12月30日至2027年1月4日举行，主要举办地点包括宁桥坊、丐溪坊和芹苴市人民委员会办公驻地。
-
-活动的首个亮点是将于12月30日19时在宁桥码头步行桥区域举行的开幕式文艺演出。演出舞台设计独特，搭建在水面上相互连接的驳船之上，节目融合光影投影、水上音乐表演、舞台烟花和无人机灯光秀等多种表演形式，并有众多知名艺人参与。
-
-文化节期间，当地居民和游客将有机会体验独具越南西南部特色的文化空间。
-
-特别是，12月31日晚，后江公园将上演精彩纷呈的2027年跨年倒计时灯光音乐盛会，汇聚众多知名艺人，并于2027年1月1日零时以绚丽的高空烟花表演落下帷幕。
-
-此外，新年伊始，芹苴市人民委员会办公驻地将向公众开放，迎接游客前来观赏景观小品和热气球，并欣赏令人印象深刻的3D光影投影秀。
-
-系列活动不仅营造欢乐喜庆的新年氛围，还有助于弘扬水乡文化特色，宣传芹苴市充满活力、重情重义、可持续发展的城市形象。（完）
-
-標籤：芹苴市、第二届水乡文化节、芹苴市人民委员会、'芹苴市、芹苴市人民委员会'
 
 
 ---
@@ -224,7 +238,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0ExT5s3tpTURB6T0wYAyw4cA/khong-khi-giang-sinh.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>夜幕降临，河内大教堂在市中心格外引人注目，在绚丽的装饰灯光映衬下熠熠生辉。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Et6V9ngG3vwjMFqzkBzTcwg/khong-khi-giang-sinh-2275.jpg.avif"></div><p align="center"><em>这座古老的建筑结构是首都圣诞景观中的一大亮点。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Et6V9ngG3vwjMFqzkBzTcwg/khong-khi-giang-sinh-2275.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>这座古老的建筑结构是首都圣诞景观中的一大亮点。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Exa6BeFwjPu0Fjl3WSDhtwQ/khong-khi-giang-sinh-6907.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>河内大教堂前的教堂街和教会街人头攒动，众多教民、年轻人和外国游客聚集在教堂广场，参加弥撒。</em></p>
 
@@ -244,9 +258,9 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EL1NsvNKJba0jRwjLNDBHeg/khong-khi-giang-sinh-2026-23a.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>一对年轻情侣在还剑湖畔度过浪漫的圣诞之夜。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EpBVE6TGM9YcfP-YTqMx5NQ/khong-khi-giang-sinh-3011.jpg.avif"></div><p align="center"><em>尽管并非周末，还剑湖步行街仍向市民和游客开放，方便大家休闲娱乐、欢度圣诞。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EpBVE6TGM9YcfP-YTqMx5NQ/khong-khi-giang-sinh-3011.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管并非周末，还剑湖步行街仍向市民和游客开放，方便大家休闲娱乐、欢度圣诞。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Eew5JxRpdYVZdZgyh-kaMNg/khong-khi-giang-sinh-4687.jpg.avif"></div><p align="center"><em>“红天鹅”俱乐部延续年度传统，成员身着圣诞老人和圣诞老奶奶服装，在12月24日晚间舞会结束后，聚集在栖旭桥畔合影留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Eew5JxRpdYVZdZgyh-kaMNg/khong-khi-giang-sinh-4687.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>“红天鹅”俱乐部延续年度传统，成员身着圣诞老人和圣诞老奶奶服装，在12月24日晚间舞会结束后，聚集在栖旭桥畔合影留念。</em></p>
 
 標籤：河内、大教堂、平安夜、圣诞节、河内圣诞节、还剑湖空间景观、还剑湖、'河内、还剑湖'
 
@@ -494,57 +508,27 @@
 
 
 ---
-### 渣打银行推动岘港国际金融中心金融生态系统发展合作
+### 芹苴市举办第二届水乡文化节暨2027年迎新系列活动
 
-*2026-12-24 18:21｜更新：2026-12-24 20:19｜Nhan Dan Online*
+*2026-12-25 19:01｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1O8BUh5HhmWmjHbCAxAP4cHsh6cRilQykxqYzL_JjYQ9wE5N0zSe_-OdPeWHMFE34qVFOI0si7y68qEDtKxz-qo-JwP3PeSyo_TMIxvNuafJssqCVIwtc6gG6txpQKExm0zIeooOdu_UbjNbtOISjX%2Fle-ky-ket-dien-ra-trong-khuon-kho-hoi-nghi-cong-bo-quy-hoach-chung-thanh-pho-da-nang-den-nam.jpg.webp&q=75"></div>
+12月24日下午，在2026年年终新闻发布会上，芹苴市文化体育与旅游局副局长黎明俊表示，芹苴市人民委员会将举办2026年第二届水乡文化节暨2027年迎新系列活动。
 
-越南渣打银行（Standard Chartered Vietnam）、SC Ventures及新加坡Libeara公司日前与岘港市国际金融中心管理机构（VIFC-DN）签署了合作备忘录（MoU），旨在推动可持续金融、资本市场发展与创新，助力建设现代金融生态系统，并加强与国际市场的互联互通。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gkQ5kGs5fCN2bjHMxWm0VjXKuj793rGz85MS70_HQVrA/2512cantho1.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-签署仪式在岘港市人民委员会上周举办的“2050年岘港市总体规划及2075年愿景公布暨2026年投资促进会议”框架内举行。
+活动将于2026年12月30日至2027年1月4日举行，主要举办地点包括宁桥坊、丐溪坊和芹苴市人民委员会办公驻地。
 
-根据协议，该合作项目旨在充分发挥各方的优势。其中，岘港国际金融中心管理机构（VIFC-DN）负责发展金融中心生态系统；渣打银行贡献其银行业务能力、国际网络及在越南长期运营的经验；SC Ventures具备企业孵化和商业模式创新方面的优势；而Libeara则提供资产代币化（tokenisation）技术领域的专业知识。
+活动的首个亮点是将于12月30日19时在宁桥码头步行桥区域举行的开幕式文艺演出。演出舞台设计独特，搭建在水面上相互连接的驳船之上，节目融合光影投影、水上音乐表演、舞台烟花和无人机灯光秀等多种表演形式，并有众多知名艺人参与。
 
-值得注意的是，各方将寻求机会为可持续基础设施项目、气候相关项目、碳市场发展、能源转型及其他优先领域调动国内外资金，从而助力实现越南的可持续发展目标及净零排放承诺。
+文化节期间，当地居民和游客将有机会体验独具越南西南部特色的文化空间。
 
-按照建设创新型国际金融中心的发展导向，以金融科技、可持续金融和贸易金融为重点领域，岘港国际金融中心管理机构（VIFC-DN）领导希望在充分发挥银行、可持续金融、资本市场及金融科技等领域国际经验与能力的基础上，进一步加强与渣打银行及各合作伙伴的合作。
+特别是，12月31日晚，后江公园将上演精彩纷呈的2027年跨年倒计时灯光音乐盛会，汇聚众多知名艺人，并于2027年1月1日零时以绚丽的高空烟花表演落下帷幕。
 
-越南渣打银行首席执行官阮翠幸表示，该行希望分享在可持续金融、资金筹集和资本市场等领域的专业知识与经验，为岘港市国际金融中心（VIFC-DN）的发展贡献力量。同时，渣打银行将探索并开发针对创新活动的融资解决方案，为投资者与合适的合作伙伴搭建桥梁，加强知识与经验共享，从而助力在岘港构建一个充满活力、能够与国际市场深度互联的金融生态系统。
+此外，新年伊始，芹苴市人民委员会办公驻地将向公众开放，迎接游客前来观赏景观小品和热气球，并欣赏令人印象深刻的3D光影投影秀。
 
-从创新的角度来看，渣打集团旗下创新与风投部门 SC Ventures 的香港、中国大陆及北亚区（GCNA）负责人亚历山大·德沙特（Alexandre Deschâtres）认为，要建设一个成功的国际金融中心，除了融资渠道之外，金融机构的参与、专业能力以及创新型商业模式也发挥着重要作用。
+系列活动不仅营造欢乐喜庆的新年氛围，还有助于弘扬水乡文化特色，宣传芹苴市充满活力、重情重义、可持续发展的城市形象。（完）
 
-在合作备忘录框架下，各方还将研究数字技术和代币化技术在金融服务领域的应用，旨在提高服务供给效率，便利信息交流，加强市场成员之间的联系，并支持数字金融市场的运行。
-
-此外，该合作项目还致力于通过举办专业研讨会、行业座谈会以及开展与监管机构、投资者、发行机构、金融机构、技术解决方案供应商及相关合作伙伴的对接活动，实现知识共享、能力提升和生态系统发展。各方将共同协作，识别、研究并评估潜在项目及融资机会。（完）
-
-標籤：岘港国际金融中心、越南渣打银行、SC Ventures、Libeara、合作备忘录、可持续金融、资产代币化、碳市场、净零排放、'岘港国际金融中心
-
-
----
-### 隆城国际机场成功进行实机试飞
-
-*2026-12-25 19:00｜Nhan Dan Online*
-
-在机场运营准备、启动和过渡（Operational Readiness and Airport Transfer – ORAT）计划框架内，12月25日，越南航空港总公司（ACV）同相关单位配合，在隆城国际机场（隆城机场）成功进行了ORAT试飞。
-
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudif3rcqAwuCPklXeHmzCstX_o0_tJJKdlsiVHtbwI6mVYEEEHr2OZ3OYoJGPBas56w7athXFShfB0VkzdxMylY0WGRLlYlUKbNuV8S4WVtQL2mT1Tkt5ChmvtVqIErG_Ki/vnanet-potal-to-chuc-thanh-cong-chuyen-bay-orat-bang-tau-bay-thuc-te-tai-san-bay-long-thanh.jpg.webp"></div>
-
-据越通社报道，这是隆城机场ORAT计划首次引入真实飞机参与运行，标志着该机场在综合运营能力验证进程中迈出了重要一步。
-
-本次试飞的重点是通过模拟泰国曼谷至隆城的国际航班场景，全面检验国际航班服务流程。
-
-为实施该计划，越捷航空（Vietjet Air）调派了一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当日8时00分降落，并于9时30分离开隆城返回新山一。
-
-在航空器运行及地面服务方面，A321客机降落后接受了水门礼，随后滑入停机位并严格按照国际航班标准流程接受保障服务。登机桥、客梯车以及地面电源车、气源车等保障设备和车辆按既定顺序依次靠接飞机；保障作业完成后，飞机被推出、牵引至滑行道并起飞。整个过程按照专为ORAT计划制定的安全保障方案及应急预案开展，实现了空中交通管制、机组、飞行区运营力量与地面服务单位之间的紧密协同。
-
-在旅客服务方面，来自各参与机关和单位的200名工作人员被分为两组，按照既定脚本，分别由100人扮演进港航班旅客、100人扮演离港航班旅客。其中，模拟VJ9660次航班的离港旅客组演练了国际出发全流程：从航空公司值机柜台开始，进行VeriPax信息核验，依次通过卫生检疫、出境检查、安全检查、海关查验等环节，最终前往登机口。
-
-ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有运行流程均按模拟脚本执行，此次试飞并非商业航班，也不承担旅客运输任务。通过使用真实飞机、由工作人员扮演旅客开展国际航班保障演练，该计划重点评估机场各系统及旅客服务、行李处理、航空器运行和地面保障等流程的协同能力与同步性。
-
-该计划的实施结果将作为ACV及各相关单位调整和完善运行流程与保障方案的重要依据。ACV表示，隆城机场以建设成为智慧、现代且环境友好的航空港为发展定位，其中科技与数字化转型在整个运营链条中发挥着基础性作用。（完）
-
-標籤：隆城国际机场、ORAT试飞、越南航空港总公司、越捷航空、国际航班、VJ9660航班、智慧环保航空港、'隆城国际机场、智慧环保航空港'
+標籤：芹苴市、第二届水乡文化节、芹苴市人民委员会、'芹苴市、芹苴市人民委员会'
 
 
 ---
@@ -554,7 +538,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 2026年外交成就表明，越南在主动参与、积极贡献和塑造地区及国际议程方面发挥着日益重要的作用。在此基础上，担任2027年亚太经济合作组织（APEC）东道主是越南推动地区共识、加强多边合作和提高国际地位的机会。这是澳大利亚国立大学（ANU）科拉尔·贝尔亚太事务学院国际关系专业研究生潘春勇在接受越通社驻澳大利亚记者采访时的评价。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ/2512apec.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ%2F2512apec.jpg.webp&q=75"></div>
 
 评价越南2026年对外活动时，潘春勇先生强调了三大印记。第一，与大国关系继续朝着平衡方向巩固，取得许多务实成果。第二，伙伴网络不断扩展，伙伴关系不断深化。第三，越南在多边事务中的声音和作用日益受到重视，体现在对地区和国际问题的积极贡献上。
 
@@ -582,7 +566,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 值此越南人口日65周年（1961年12月26日—2026年12月26日）之际，人口工作也面临着新的挑战。生育水平持续低于更替水平，人口老龄化进程不断加快，提高人口素质的要求日益迫切。自2026年7月1日起施行的《人口法》及相关指导性文件，正逐步将应对上述问题的各项政策具体化。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jANsjU0XK4H85tJOe8XbBjJ_qCQ0WvAxDacU64z4HPug/2512danso.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jANsjU0XK4H85tJOe8XbBjJ_qCQ0WvAxDacU64z4HPug%2F2512danso.jpg.webp&q=75"></div>
 
 65年来，人口工作为调控人口规模、改善健康状况和提高生活质量作出了重要贡献。婴儿死亡率从1993年的43.3‰降至2025年的11.2‰；人均预期寿命则从65.5岁提高至74.7岁。
 
@@ -670,7 +654,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 *2026-12-22 11:40｜更新：2026-12-22 13:33｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2RuHTwWGiJZOb1SUjWEsttZ8KnDxZ_wY1zMAqMABs63A/1-8187.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2RuHTwWGiJZOb1SUjWEsttZ8KnDxZ_wY1zMAqMABs63A%2F1-8187.jpg.webp&q=75"></div>
 
 12月22日上午，中共中央政治局常委、中国全国政协主席王沪宁率领中国共产党代表团离开河内，圆满结束2026年12月20日至22日对越南进行的工作访问。王沪宁同志此次访越是应越共中央委员会邀请进行的。
 
@@ -698,7 +682,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 *2026-12-22 17:10｜更新：2026-12-22 21:40｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7/tphcm.jpg.avif"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7%2Ftphcm.jpg.avif&q=75"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
 
 《胡志明市百年愿景总体规划》不仅着眼于塑造这座超级都市的发展空间，还致力于提升居民生活质量。从构建多中心城市格局、发展公共交通、建设绿地空间到完善基本生活配套设施，新的规划理念充分体现了以人为本的发展导向。
 
@@ -708,7 +692,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 胡志明市规划与建筑局总体规划处处长李庆心草表示，制定以人为本、具有百年愿景的总体规划是一项具有紧迫性和历史意义的任务。依托连贯一体的城市空间布局，胡志明市确定了金融、高科技和工业三大主导功能，以及海港、物流、机场和旅游四大战略发展动力。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtat5OQ3XUO_iAyi0JfqTVcYa679KfaTc20LJVFl2LIF8C/khoi0590.jpg.avif"></div><p align="center"><em>各位代表出席“胡志明市百年愿景规划——以人民为本的城市”研讨会。（撰稿人供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtat5OQ3XUO_iAyi0JfqTVcYa679KfaTc20LJVFl2LIF8C%2Fkhoi0590.jpg.avif&q=75"></div><p align="center"><em>各位代表出席“胡志明市百年愿景规划——以人民为本的城市”研讨会。（撰稿人供图）</em></p>
 
 规划旨在将胡志明市建设成为宜居、智慧、现代化、全面发展的全球性城市，跻身世界一流城市行列。
 
@@ -718,7 +702,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 到2050年，胡志明市城市轨道交通网络预计将建成约960公里地铁（MRT），以及450公里轻轨和地面有轨电车线路。公共交通客运分担率力争到2030年达到35%至50%，2045年至2050年提高至65%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarT7WfqrlH7yUFJC50pWJU8Zxri8JoCu0DUk9iWplomtjHe_o26jORjsxpN5KrOzUA/08ac65b4a3d02c8e75c110.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>从高空俯瞰西贡河及市中心区域。（光贵 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarT7WfqrlH7yUFJC50pWJU8Zxri8JoCu0DUk9iWplomtjHe_o26jORjsxpN5KrOzUA%2F08ac65b4a3d02c8e75c110.jpg.avif&q=75"></div><p align="center"><em>从高空俯瞰西贡河及市中心区域。（光贵 摄）</em></p>
 
 李庆心草先生强调，只有真正改善居民生活，城市规划才能取得实效。这种改善体现在缩短出行时间、增加就业机会、改善公园和水域环境，以及提高居民获得适宜住房的便利程度等方面。
 
@@ -726,7 +710,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 因此，城市增长模式要从过度依赖土地、投资资金和廉价劳动力转向以生产率、知识和创新为驱动。经济适用房、就业、公共交通、公共空间、医疗、教育和社会保障等基本需求都应在规划中统筹考虑，确保不同群体都能公平享有城市发展成果。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP/tphcm-6581.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP%2Ftphcm-6581.jpg.avif&q=75"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
 
 另一项重要的要求是改变对待自然的方式，尤其是在水资源管理方面。城市建设应摒弃筑堤挡水、地面硬化和一味追求快速排水的做法，转而树立与水共存、顺应自然的思路。
 
@@ -736,7 +720,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 就近就业、便捷互联互通和生活质量是决定各城市发展中心能否实现自主发展的三大因素。当每个发展中心具备完善的城市功能，并实现高效互联互通，多中心发展模式才能有效缓解市中心的压力，同时打造高品质生活空间，形成新的发展动力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAS85qhe7VUlUOhwrzH8Skt/tphcm.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>按照百年发展规划，胡志明市将建设成为一座现代化、便利宜居的城市。（世英 摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAS85qhe7VUlUOhwrzH8Skt%2Ftphcm.png.avif&q=75"></div><p align="center"><em>按照百年发展规划，胡志明市将建设成为一座现代化、便利宜居的城市。（世英 摄）</em></p>
 
 从国际实践来看，越南Keppel集团住宅房地产开发部执行董事李良成（Lee Leong Seng）认为，城市规划应始终坚持以人为本，将人的需求置于核心位置。近40年来，Keppel在越南实施了多个项目，包括Saigon Centre、Villa Riviera、The Estella、Riviera Point和Celesta Heights等。其共同特点是在规划城市空间之前都要了解居民的实际需求。
 
@@ -813,6 +797,32 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 咖啡馆的装饰别具特色，引人注目。
 
 標籤：圣诞节、河内大教堂、河内市民、游客、观光拍照、'圣诞节、观光拍照'
+
+
+---
+### 隆城国际机场成功进行实机试飞
+
+*2026-12-25 19:00｜Nhan Dan Online*
+
+在机场运营准备、启动和过渡（Operational Readiness and Airport Transfer – ORAT）计划框架内，12月25日，越南航空港总公司（ACV）同相关单位配合，在隆城国际机场（隆城机场）成功进行了ORAT试飞。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudif3rcqAwuCPklXeHmzCstX_o0_tJJKdlsiVHtbwI6mVYEEEHr2OZ3OYoJGPBas56w7athXFShfB0VkzdxMylY0WGRLlYlUKbNuV8S4WVtQL2mT1Tkt5ChmvtVqIErG_Ki/vnanet-potal-to-chuc-thanh-cong-chuyen-bay-orat-bang-tau-bay-thuc-te-tai-san-bay-long-thanh.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+据越通社报道，这是隆城机场ORAT计划首次引入真实飞机参与运行，标志着该机场在综合运营能力验证进程中迈出了重要一步。
+
+本次试飞的重点是通过模拟泰国曼谷至隆城的国际航班场景，全面检验国际航班服务流程。
+
+为实施该计划，越捷航空（Vietjet Air）调派了一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当日8时00分降落，并于9时30分离开隆城返回新山一。
+
+在航空器运行及地面服务方面，A321客机降落后接受了水门礼，随后滑入停机位并严格按照国际航班标准流程接受保障服务。登机桥、客梯车以及地面电源车、气源车等保障设备和车辆按既定顺序依次靠接飞机；保障作业完成后，飞机被推出、牵引至滑行道并起飞。整个过程按照专为ORAT计划制定的安全保障方案及应急预案开展，实现了空中交通管制、机组、飞行区运营力量与地面服务单位之间的紧密协同。
+
+在旅客服务方面，来自各参与机关和单位的200名工作人员被分为两组，按照既定脚本，分别由100人扮演进港航班旅客、100人扮演离港航班旅客。其中，模拟VJ9660次航班的离港旅客组演练了国际出发全流程：从航空公司值机柜台开始，进行VeriPax信息核验，依次通过卫生检疫、出境检查、安全检查、海关查验等环节，最终前往登机口。
+
+ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有运行流程均按模拟脚本执行，此次试飞并非商业航班，也不承担旅客运输任务。通过使用真实飞机、由工作人员扮演旅客开展国际航班保障演练，该计划重点评估机场各系统及旅客服务、行李处理、航空器运行和地面保障等流程的协同能力与同步性。
+
+该计划的实施结果将作为ACV及各相关单位调整和完善运行流程与保障方案的重要依据。ACV表示，隆城机场以建设成为智慧、现代且环境友好的航空港为发展定位，其中科技与数字化转型在整个运营链条中发挥着基础性作用。（完）
+
+標籤：隆城国际机场、ORAT试飞、越南航空港总公司、越捷航空、国际航班、VJ9660航班、智慧环保航空港、'隆城国际机场、智慧环保航空港'
 
 
 ---
@@ -1392,7 +1402,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 在会议总结讲话中，北宁市委常务副书记阮氏香要求，迈入2027年新年，市国会代表团和各位国会代表继续发扬责任精神，主动创新活动方式，有效完成各项任务。其中，注重提高参加国会会议的质量；主动研究资料，充分准备讨论、质询内容，在履行立法、监督和决定国家重大事项职能中发挥专业知识和实践经验。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfAcx9dNqvPDgwL3w3eO209AZ1WuhKMWvljMaoM60kx04Q6_LnnAHg0mV7EkHhkarcwGFT-UgC5uJ59C4fz3sTR_Hv3j8EihXRmGKEOj2RjFwBQ3CKeocsmDB3SRuiRWJhXLMV9zZgmr5gWIWQdKRwGo/1797329691480-6526604944808807653-6526604944808807653-62f801552547d6297ad38d5a23681957.jpg.avif"></div><p align="center"><em>代表在会上交换意见。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfAcx9dNqvPDgwL3w3eO209AZ1WuhKMWvljMaoM60kx04Q6_LnnAHg0mV7EkHhkarcwGFT-UgC5uJ59C4fz3sTR_Hv3j8EihXRmGKEOj2RjFwBQ3CKeocsmDB3SRuiRWJhXLMV9zZgmr5gWIWQdKRwGo/1797329691480-6526604944808807653-6526604944808807653-62f801552547d6297ad38d5a23681957.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>代表在会上交换意见。</em></p>
 
 阮氏香同志要求各位代表从法律草案、决议草案准备阶段就加强参与立法工作；与各机关、单位、专家、科学家和企业界密切配合，及时发现在机制、政策方面源于地方实践的困难、障碍并提出解决建议。
 
@@ -1436,7 +1446,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 *2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
 
@@ -1456,35 +1466,13 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 
 ---
-### 著名舞蹈诗剧《只此青绿》首次亮相越南
-
-*2026-12-24 19:12｜更新：2026-12-24 20:19｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2qEHY8YHmxC1W4XQv_izHFMZc-v8w4SJUMU-QZGGNmig%2F8x0a6069.jpg.webp&q=75"></div>
-
-著名舞蹈诗剧《只此青绿》（The Journey of a Legendary Landscape Painting）将首次亮相越南，于2027年1月12日至15日在河内还剑湖剧院演出5场。
-
-上述信息由还剑湖剧院院长、人民艺术家阮公贝少将在12月24日举行的记者见面会上公布。
-
-此次活动由还剑剧院与中国东方演艺集团及有关单位联合举办，向越南公众介绍中国当代表演艺术，同时促进两国文化艺术交流。
-
-《只此青绿》灵感源自《千里江山图》，是融合传统绘画、舞蹈艺术、音乐和当代舞台美术的舞蹈诗剧作品，通过富有造型感的表演语言再现东方美学之美。全剧以“展卷、问篆、唱丝、寻石、习笔、淬墨、入画”七个篇章为纲目，构筑古今时空联结。
-
-《只此青绿》2021年8月20日在中国北京国家大剧院首演，成为中国当代突出艺术现象，获第十七届文华大奖。该作品曾在新加坡、土耳其、俄罗斯、加拿大和美国等多国巡演。
-
-中国东方演艺集团董事长景小勇表示，2027年1月在越南的演出是一份非常有意义的文化礼物，恰逢中越建交77周年之际。组织单位希望，巡演将成为连接两国人民艺术和心灵共鸣的桥梁。舞剧还为两国艺术家开辟更广泛的艺术交流机会，有助于加深友谊，并推动从音乐、舞蹈、创作、表演到学术研究等全面合作。（完）
-
-標籤：舞蹈诗剧、只此青绿、首次亮相、还剑湖剧院、'舞蹈诗剧、'
-
-
----
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-23 18:01｜更新：2026-12-23 19:10｜Nhan Dan Online*
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1502,7 +1490,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 *2026-12-21 21:06｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag%2Fdua-xe-dap.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag/dua-xe-dap.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
@@ -1515,3 +1503,23 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
 
 標籤：越南、中国、老街、红河、自行车赛、'越南、自行车赛'
+
+
+---
+### 2026年国际体育舞蹈系列赛在宁平省举行
+
+*2026-12-21 06:25｜Nhan Dan Online*
+
+越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_2Fp4Apu7W7cXq067x_eZFg/261220a10.png.webp?w=800&ssl=1&quality=75"></div>
+
+2026年国际体育舞蹈系列赛由世界体育舞蹈联合会（WDSF）世界成人拉丁舞锦标赛，WDSF亚洲青年拉丁舞及标准舞锦标赛以及WDSF亚洲壮年二组拉丁舞锦标赛组成，共吸引来自35个国家和地区的1000多名运动员参赛。
+
+本次赛事是评估越南运动员的培训工作及竞技水平的契机，同时为国内外运动员交流切磋搭建重要平台。
+
+宁平省文化体育旅游厅副厅长、赛事组委会主任阮孟强在致开幕辞时强调，2026年国际体育舞蹈系列赛的承办有利于宣传本省形象、吸引游客，也有助于推动本省乃至越南的经济社会发展。
+
+赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
+
+標籤：体育舞蹈、宁平省、世界体育舞蹈联合会、'体育舞蹈、世界体育舞蹈联合会'

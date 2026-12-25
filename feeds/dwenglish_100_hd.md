@@ -1,3 +1,23 @@
+### Iran: Victims without justice one year after protests
+
+*2026-12-25 13:20*
+
+A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
+
+標籤：World
+
+
+---
+### Pope Leo XIV marks Christmas with AI warning, hope for peace
+
+*2026-12-25 12:30*
+
+The pope said he hoped the "peace of Christmas" would spread around the world and warned of the dangers of artificial intelligence.
+
+標籤：News
+
+
+---
 ### Sydney records coldest Christmas in 14 years
 
 *2026-12-25 11:05*
@@ -185,16 +205,6 @@ The temporary appointment came after the world's most powerful nations failed to
 In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
 
 標籤：TOP STORIES
-
-
----
-### El Nino fueled mudslides kill dozens in Peru
-
-*2026-12-23 20:33*
-
-Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.
-
-標籤：News
 
 
 ---
@@ -735,16 +745,6 @@ As Serbia begins three days of mourning for victims, criminal prosecutors are lo
 Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
 
 標籤：News
-
-
----
-### Friedrich Merz has low expectations for Trump's G20 summit in Miami
-
-*2026-12-13 07:25*
-
-The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.
-
-標籤：Germany
 
 
 ---

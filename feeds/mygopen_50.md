@@ -1440,9 +1440,9 @@ Los Angeles today（影片說明含 AI 製作標示）
 
 比對這張照片與司法院官網的人物照片，以及兩邊的公開經歷，兩份資料指的是不同的人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj0EDLbhQVKKuT7q-ZggaFp0vHR3YR1vtOIi4ecWwy9ZwVVTYh0XQ4HGAQbs_rafaddwX_6g8zOOUuh5QxKfQX7Uu1CuQXI1mgrCSavTs6C_YHhpSWdyk120mJ9jdQfeGmSOgLlqsAwn3_nLWllMTPyA2IoiNIerSZ0p3Ccs35eMt9frIJPDkRUp__2Vw8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-02%2520%25E4%25B8%258A%25E5%258D%258810.12.56.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj0EDLbhQVKKuT7q-ZggaFp0vHR3YR1vtOIi4ecWwy9ZwVVTYh0XQ4HGAQbs_rafaddwX_6g8zOOUuh5QxKfQX7Uu1CuQXI1mgrCSavTs6C_YHhpSWdyk120mJ9jdQfeGmSOgLlqsAwn3_nLWllMTPyA2IoiNIerSZ0p3Ccs35eMt9frIJPDkRUp__2Vw8%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-02%2520%25E4%25B8%258A%25E5%258D%258810.12.56.png&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjSpAGXEpEUvmxAzj3d2uPselUSj1kJBINhFOXWo-7KA8kh874EdImdDj_TtFBmnodXr72yXg25DSaF2o7JZSpswpJXMNiPlJbOPY9ZxhHMvnbIVl0ObIYdi365bhgjAeQ2jcOS6ABJOJs2qZUSkv7MPHpQ3ngEaPrJG4pH3CoBDw6JakTpXT8l4Q3tw8M%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-02%2520%25E4%25B8%258A%25E5%258D%258810.57.33-side.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSpAGXEpEUvmxAzj3d2uPselUSj1kJBINhFOXWo-7KA8kh874EdImdDj_TtFBmnodXr72yXg25DSaF2o7JZSpswpJXMNiPlJbOPY9ZxhHMvnbIVl0ObIYdi365bhgjAeQ2jcOS6ABJOJs2qZUSkv7MPHpQ3ngEaPrJG4pH3CoBDw6JakTpXT8l4Q3tw8M/s1600/%E6%88%AA%E5%9C%96%202026-12-02%20%E4%B8%8A%E5%8D%8810.57.33-side.png?w=800&ssl=1&quality=1"></div>
 
 影片所指中國公司的法定代表人與謝銘洋同名同姓，雙方沒有關聯
 

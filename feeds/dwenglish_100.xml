@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-25T11:05:00+00:00</updated>
+  <updated>2026-12-25T13:20:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iran: Victims without justice one year after protests</title>
+    <updated>2026-12-25T13:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.</summary>
+    <category term="World"/>
+    <published>2026-12-25T13:20:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf</id>
+    <title>Pope Leo XIV marks Christmas with AI warning, hope for peace</title>
+    <updated>2026-12-25T12:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The pope said he hoped the "peace of Christmas" would spread around the world and warned of the dangers of artificial intelligence.
+</p>]]></content>
+    <link href="https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The pope said he hoped the "peace of Christmas" would spread around the world and warned of the dangers of artificial intelligence.</summary>
+    <category term="News"/>
+    <published>2026-12-25T12:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf</id>
     <title>Sydney records coldest Christmas in 14 years</title>
@@ -218,17 +240,6 @@
     <summary>In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.</summary>
     <category term="TOP STORIES"/>
     <published>2026-12-23T23:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf</id>
-    <title>El Nino fueled mudslides kill dozens in Peru</title>
-    <updated>2026-12-23T20:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.
-</p>]]></content>
-    <link href="https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.</summary>
-    <category term="News"/>
-    <published>2026-12-23T20:33:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf</id>
@@ -823,17 +834,6 @@
     <summary>Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.</summary>
     <category term="News"/>
     <published>2026-12-13T08:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf</id>
-    <title>Friedrich Merz has low expectations for Trump's G20 summit in Miami</title>
-    <updated>2026-12-13T07:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.
-</p>]]></content>
-    <link href="https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.</summary>
-    <category term="Germany"/>
-    <published>2026-12-13T07:25:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf</id>
