@@ -1602,7 +1602,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-23 18:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ca-si-truc-nhan-5623-4119.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
 
 据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -1614,7 +1614,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=1200&ssl=1&quality=75"></div>
 
 韩国乐队GUGU。图自组委会
 
@@ -1986,7 +1986,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -2198,7 +2198,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，联合国大会12月23日通过决议，任命主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9604-4998-8451.jpg&q=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9604-4998-8451.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
 
 安理会12月21日通过决议，建议联大任命波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，并决定不考虑任命波拉德为下一任联合国秘书长。联大决议根据安理会推荐作出任命，任期与安理会推荐一致。联大决议强调，遴选和任命下一任秘书长的程序将继续进行。
 
@@ -2296,7 +2296,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，12月22日， 美国总统特朗普22日在佛罗里达州海湖庄园会见以色列新任总理艾森科特。特朗普在会晤后表示，目前没有立即针对伊朗采取新军事行动的计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075019-661-8203.jpg&q=75"></div><p align="center"><em>以色列总理加迪·艾森科特（左）于12月14日在议会会议上。图片：新华社（THX）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075019-661-8203.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列总理加迪·艾森科特（左）于12月14日在议会会议上。图片：新华社（THX）</em></p>
 
 这是艾森科特就任以色列总理后，美以领导人首次面对面会晤。
 
@@ -2330,7 +2330,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社12月21日报道，据法国《回声报》21日报道，法国初创企业Alatyr计划利用机器人在距地面约800公里的太空轨道上组装模块化数据中心，以满足日益增长的人工智能算力需求，并为地面信息系统提供应急保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=1200&ssl=1&quality=75"></div>
 
 该公司在其官网介绍说，公司正在研发一款配备三条机械臂的机器人，其中两条机械臂用于沿着数据中心的整体结构移动，另一条用于组装。按照设想，机器人将在无人干预的情况下，在轨自主组装长度可达240米的太空数据中心。
 
@@ -2354,13 +2354,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=1200&ssl=1&quality=75"></div>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
@@ -2374,7 +2374,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月21日（美国东部时间），美国众议院以331票赞成、0票反对的结果表决通过收紧先进芯片出口管制的法案，以阻止中国获取美国敏感的半导体技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fgw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg&q=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/gw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
 
 据美国媒体报道，该法案已提交美国总统唐纳德·特朗普审议签署颁布。
 
@@ -2408,7 +2408,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月21日，中国和日本多个地区出现入冬以来最低气温。中国气象部门预报，另一股强冷空气即将来袭，部分地区气温可能下降多达16摄氏度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Ftuyet-8163-7251-1217-4636.jpeg&q=75"></div><p align="center"><em>中国安徽省合肥西站工作人员正在清理积雪。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/tuyet-8163-7251-1217-4636.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国安徽省合肥西站工作人员正在清理积雪。图：新华社</em></p>
 
 在中国，11个直辖市和省会城市录得7月初以来的最低气温。西安气温降至零下5.8摄氏度，合肥零下5.5摄氏度，南京零下4.4摄氏度。上海气温仅为0.1摄氏度。杭州、南昌和成都今年下半年首次出现零下气温。
 
@@ -2416,7 +2416,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 中国政府近日拨款36亿6000万人民币（5亿4600万美元），用于在冬春季援助受灾地区的约2152万人，优先援助受灾严重、气候恶劣的地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdivkcwvo%2F2026_12_21%2Ftuyet1-5670-7611.jpeg.webp&q=75"></div><p align="center"><em>日本首都东京，民众冒雪出行。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/divkcwvo/2026_12_21/tuyet1-5670-7611.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本首都东京，民众冒雪出行。图：新华社</em></p>
 
 ﻿日本首都东京，民众冒雪出行。图：新华社
 

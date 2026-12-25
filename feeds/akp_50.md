@@ -16,6 +16,32 @@
 
 
 ---
+### 柬中启动首个史前考古联合研究项目
+
+*2026-12-25｜Agence Kampuchea Presse - AKP*
+
+据柬埔寨皇家艺术大学校长 亨索帕迪阁下(Heng Sophady)介绍，马德望省（Pailin）邦孔 ( Boeung Kngok) 遗址开展的考古研究，标志着柬埔寨首次与中国在史前考古领域开展合作，同时也是该省首次开展考古研究。
+
+他说：“这是我们首次与中国在史前考古领域开展合作。这项研究也为我们提供了新的证据，证明早在数千年前，人类就已经在马德望省定居。”
+
+亨索帕迪阁下(Heng Sophady) 阁下表示，柬埔寨此前在史前考古领域的研究合作伙伴主要来自法国、澳大利亚和日本。 邦孔 ( Boeung Kngok) 考古项目于2026年启动，并在文化艺术部的支持下开展。该项目进一步拓展了柬埔寨的国际研究合作，将中国武汉大学纳入合作伙伴行列。
+
+尽管柬埔寨与中国此前已在多个领域开展合作，包括寺庙及其他文化遗产遗址的修复工作，但此次考古发掘具有特别重要的意义，因为这是马德望省首次开展史前考古研究。
+
+除了在考古发掘技术和实验室分析方面交流专业知识外，此次研究还有助于进一步揭示马德望省的人类聚居历史。该省以宝石资源闻名。
+
+在此次发掘中，考古人员在面积为26平方米的发掘区域内发现了一处墓葬、经过磨制的石器、陶器碎片、动物骨骼以及贝壳饰品。这些考古发现为比较研究古代社群的生活方式、饮食习惯及交流网络提供了进一步的证据。
+
+参与此次考古发掘的柬埔寨皇家艺术大学第32届考古学专业毕业生 唐玛拉迪 (Tang Marady) 女士表示，与中国考古团队开展联合研究项目，无论是在当地环境还是工作方法方面，都为她带来了不同于以往野外考古工作的体验。 她表示，此次考古发掘工作需要格外谨慎、合理安排进度，并保持密切协调，同时也得益于英语翻译人员的协助以及指导教师的专业指导。
+
+唐玛拉迪 (Tang Marady) 女士说：“我希望这一项目能够在未来几年继续开展，因为这是一个重要的史前遗址，有助于我们了解柬埔寨的新石器时代。”
+
+中国通过参与人才培训、经验交流，以及推动研究成果与当地学校和社区建立联系，正在帮助柬埔寨加强考古专业人才队伍建设，并鼓励年轻一代关注和参与国家文化遗产保护工作。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 柬埔寨国家航空正式开通金边—三亚—符拉迪沃斯托克航线
 
 *2026-12-25｜Agence Kampuchea Presse - AKP*
@@ -80,13 +106,7 @@
 ---
 ### 柬埔寨国家银行实施为期两周的紧急数字转账限制措施
 
-*2026-12-24*
-
-<div align="center"><img src="https://i0.wp.com/akp.gov.kh/fronts/img/akp-english.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://cn.akp.gov.kh/post/detail/img/bg-img/25.jpg"></div>
-
-Share to ៖​
+*2026-12-24｜Agence Kampuchea Presse - AKP*
 
 柬新社 金边， 2026 年 12 月 24 日
 
@@ -104,11 +124,7 @@ Share to ៖​
 
 央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/media/2026/December/24/N_24.jpg?w=800&ssl=1&quality=75"></div>
-
-最新消息
-
-* * *
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
 ---
@@ -178,6 +194,26 @@ Share to ៖​
 
 
 ---
+### 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
+
+*2026-12-23｜Agence Kampuchea Presse - AKP*
+
+柬埔寨和中国立法机构领导人重申，无论国际形势如何变化，两国之间的铁杆友谊始终牢固，在任何情况下都不会被破坏。 这一共识是在周二举行的工作会晤中达成的。柬埔寨国会主席、尊贵的昆索达丽亲王阁下（Samdech Moha Rathsapheathika Thipadei Khuon Sudary）会见了中共中央政治局常委、全国政协主席王沪宁阁下。 应柬埔寨参议院主席、尊贵的洪森亲王（Samdech Akka Moha Sena Padei Techo Hun Sen）邀请，王沪宁阁下正在柬埔寨进行为期两天的正式友好访问。
+
+昆索达丽亲王阁下表示，此次访问是加强柬中友谊与战略合作的重要历史性事件。她回顾说，两国友谊由已故柬埔寨国父诺罗敦·西哈努克太皇与中国领导人毛泽东、周恩来共同缔造，并在此后由诺罗敦·西哈莫尼国王、参议院主席洪森亲王、首相洪玛奈亲王以及中国国家主席习近平不断培育和发展。
+
+她指出，此次访问将为落实两国领导人达成的政治共识注入新的动力。该共识是在2025年习近平主席对柬埔寨进行国事访问，以及2026年洪森亲王和洪玛奈亲王访问中国之后达成的。
+
+柬埔寨国会主席还感谢中国长期以来对柬埔寨国家发展的支持，特别是在基础设施建设和经济互联互通方面提供的帮助。她强调，德崇扶南运河项目对柬埔寨经济发展和互联互通具有重要的战略意义。 王沪宁阁下则祝贺柬埔寨在各个领域取得的进展，并重申中国将继续支持柬埔寨的发展。他还感谢柬埔寨坚持一个中国政策，并将涉及香港、台湾、西藏和新疆的问题视为中国内政。
+
+双方领导人就进一步加强两国立法机构和行政机构之间的合作交换了意见，强调无论在双边还是多边层面，都应以两国人民的利益为中心。 两国议会还支持将双方战略对话机制从“2+2”扩大至“3+3”，由两国外长、国防部长以及内政部长或公共安全部门负责人共同参与。
+
+关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
 *2026-02-12｜Agence Kampuchea Presse - AKP*
@@ -234,6 +270,34 @@ Share to ៖​
 
 
 ---
+### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
+
+*2026-03-27｜Agence Kampuchea Presse - AKP*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
+
+驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
 *2026-03-09｜Agence Kampuchea Presse - AKP*
@@ -283,6 +347,32 @@ Share to ៖​
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75"></div>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 洪玛奈首相出席和平委员会会议
+
+*2026-02-20｜Agence Kampuchea Presse - AKP*
+
+柬新社华盛顿，2026年2月20日 --
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75"></div>
+
+2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

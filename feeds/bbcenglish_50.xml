@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T18:38:38+00:00</updated>
+  <updated>2026-12-25T19:26:38+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -92,7 +92,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkgvg97471xo</id>
-    <title>Our story about an act of kindness went global last Christmas - we hope it inspired others</title>
+    <title>Couple who let a stranger in at Christmas hope their story has inspired others</title>
     <updated>2026-12-25T08:31:12+00:00</updated>
     <content type="html"><![CDATA[<p>Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.
 </p>]]></content>
@@ -111,16 +111,6 @@
     <published>2026-12-25T08:35:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas</title>
-    <updated>2026-12-25T00:27:01+00:00</updated>
-    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
-    <published>2026-12-25T00:27:01+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cq077n740p29o</id>
     <title>Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins</title>
     <updated>2026-12-25T06:03:59+00:00</updated>
@@ -129,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cq077n740p29o"/>
     <summary>Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins</summary>
     <published>2026-12-25T06:03:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o</id>
-    <title>What it's like to work the Christmas shift - by those on the NHS front line</title>
-    <updated>2026-12-25T00:06:55+00:00</updated>
-    <content type="html"><![CDATA[<p>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o"/>
-    <summary>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.</summary>
-    <published>2026-12-25T00:06:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o</id>
@@ -152,23 +132,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
-    <title>UK records its mildest Christmas Day morning on record</title>
-    <updated>2026-12-25T10:48:04+00:00</updated>
-    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+    <title>UK sees one of its mildest Christmas Days on record</title>
+    <updated>2026-12-25T19:24:16+00:00</updated>
+    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
-    <summary>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains</summary>
-    <published>2026-12-25T10:48:04+00:00</published>
+    <summary>After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.</summary>
+    <published>2026-12-25T19:24:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3ewwx2r91eko</id>
     <title>South African influencer Sbahle Mpisane, 33, found dead in Johannesburg</title>
-    <updated>2026-12-25T17:00:53+00:00</updated>
+    <updated>2026-12-25T19:26:38+00:00</updated>
     <content type="html"><![CDATA[<p>Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c3ewwx2r91eko"/>
     <summary>Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.</summary>
-    <published>2026-12-25T17:00:53+00:00</published>
+    <published>2026-12-25T19:26:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>

@@ -180,6 +180,40 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 
 ---
+### 大马年底前料迎来17新航司·与各国网络衔接进一步加强
+
+*2026-12-25 12:32｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb9a31a338f55c489c218efb5d8a824b4624e53deb41ed&q=75"></div>
+
+（吉隆坡25日马新社讯）预计今年结束前有多达17家新航空公司在马来西亚投入营运，显示我国与其他国家的航空网络衔接日益紧密。
+
+大马机场（Malaysia Airports）市场营销及航空发展总经理再努丁莫哈末说，今年迄今共有85家航空公司在我国营运。
+
+他周四做客马新社电视制作的《对话空间》节目，谈及“大马航空业发展不局限于吉隆坡国际机场 ”主题时说：“相比之下，2025年我们只有约79家航空公司。就数量而言，飞往大马的航空公司增幅相当令人鼓舞。”
+
+他指出，促使新航空公司进驻大马的因素，包括旅游目的地的吸引力，以及销售机票所能带来的盈利。
+
+“我们有许多可推广的旅游产品。举例来说，大马旅游促进局与砂拉越、槟城等州属的旅游公司合作，有助于我们吸引这些航空公司开通飞往大马的航线。
+
+“在大马机场这方面，我们提供良好的基础设施，让这些航空公司开通飞往大马的航线。”
+
+再努丁说，外国航空公司除了视大马为乘客旅游的最终目的地，也看重大马航空网络衔接东盟邻国的优势，以及连接中国和澳洲的可能性。
+
+他提到，政府决定将2026大马旅游年延长至2027年底，为大马机场控股（MAHB）提供更多机会，进一步提升机场营运及服务素质。
+
+“2026年，我们看到航空公司及大马旅游产品业者都给予相当踊跃的响应。就机场基础设施而言，这也有助于我们提升国内机场的设施。
+
+“以槟城为例，我们正进行机场提升工程，以将每年客运容量从650万人次增至1200万人次。亚庇机场的年客运容量则将从900万人次增至1200万人次。”
+
+他说，大马放眼在2030年成为亚太区乃至全球航空连通性最高的航空枢纽，这是衡量我国航空业发展进度的指标之一，而吉隆坡国际机场则是这一航空网络的核心。
+
+“吉隆坡国际机场将始终是主要枢纽，同时我们也会继续吸引更多航空公司开通飞往槟城、浮罗交怡、古晋及亚庇的航线。这些都是我们一直重点关注的机场。”
+
+標籤：大马年底前料迎来17新航司·与各国网络衔接进一步加强、news malaysia
+
+
+---
 ### 菲再声索沙主权·大马斥毫无根据
 
 *2026-12-25 12:32｜BERNAMA*
@@ -245,6 +279,28 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 圣诞节主题慈悯促销活动于本月15日至24日举行，而从本月4日持续至2027年1月10日的开学慈悯促销活动，则获得39家霸市参与，以协助家长为孩子做好开学准备。
 
 標籤：东铁通车带动丹州乘客潮·内贸部促食肆遵价格规定、news malaysia
+
+
+---
+### 安华提醒家长善用学校假期教育孩子
+
+*2026-12-25 17:32｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62&q=75"></div>
+
+（浮罗交怡25日马新社讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
+
+他说，学校假期不仅是带孩子外出度假的机会，也可借此多了解孩子的成长情况，包括他们的祈祷、学业和与同龄朋友交往的情况。
+
+“因此，在假期期间，要抽出时间与孩子交流，关心他们的祈祷、学业及交友情况，这就是我们教育孩子的方式。要守护国家，就必须从家庭做起。”
+
+他今天在双溪孟胡鲁阿依沙清真寺，与民众一起完成周五聚礼后，对记者这么说。
+
+他说，培养年轻一代和守护国家未来，必须从家庭做起，而家长在教育子女方面起到重要作用。
+
+他希望各家庭能够善用假期，尤其是多关注孩子的教育和宗教信仰。
+
+標籤：安华提醒家长善用学校假期教育孩子、news malaysia
 
 
 ---
@@ -460,17 +516,9 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 ---
 ### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
-*2026-11-25 17:56*
+*2026-11-25 17:56｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-党团文告
-
-25/11/2026 05:56 PM
+携手UNIMAS办青年理财嘉年华 · 保诚：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
@@ -502,57 +550,7 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
 
-KEYWORDS
-
-8h ago
-
-9h ago
-
-10h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2639364#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
 
 ---
@@ -700,15 +698,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 强化中小微企业生态系统·企合部扩大融资市场准入
 
-*2026-12-20 14:00*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-20/12/2026 02:00 PM
+*2026-12-20 14:00｜BERNAMA*
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
 
@@ -754,13 +744,57 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
+標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
+
+
+---
+### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
+
+*2026-12-19 09:08*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+19/12/2026 09:08 AM
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
+
+（北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
+
+通讯部副部长张念群指出，该计划的落实不仅将网络可用率从99.5%提升至99.95%，也将数据传输延迟从40毫秒缩短至15毫秒。
+
+她说，网络性能的提升已达到未来支持AI和自主运行技术驱动的智能港口营运所需的最低要求。
+
+“我希望通过槟城港口的这项试点项目，能够看到一个配备5G网络，并为未来应用AI和自主运行技术做好准备的智能港口。”
+
+她今日视察槟城港口后对记者说，这个专属频谱的私人5G网络覆盖约2.5平方公里的范围，涉及5个基站和9台5G无线电设备。
+
+张念群说，推行上述网络也有助于解决互联网覆盖盲区的问题，并降低数据传输延迟，以满足港口营运需求。
+
+她指出，该网络的所有运作均在港口现场进行，所收集的数据也在槟城港口范围储存和处理，无需传输至港口以外的地方。
+
+她说，下一步是确保5G技术在工业领域获得更广泛的应用，充分发挥潜力，以提高生产力和营运效率。
+
+她希望槟城港口成为马来西亚首个采用私人5G网络的港口，但并非最后一个，从而推动这项技术在工业领域的应用。
+
+此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
+
+“在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
+
 KEYWORDS
 
-8h ago
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium?w=800&ssl=1&quality=75"></div>
+
+7h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20-medium?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5dca8de085e992332ea200947260b7546b28fd21d19c4-medium?w=800&ssl=1&quality=75"></div>
 
 9h ago
-
-10h ago
 
 <div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
 
@@ -796,7 +830,7 @@ Malaysian National News Agency
 
 Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-[[click here]](https://bernama.com/man/news.php?id=2650158#) helpdesk[at]bernama.com
+[[click here]](https://bernama.com/man/news.php?id=2649519#) helpdesk[at]bernama.com
 
 Post
 
@@ -805,40 +839,6 @@ Post
 <div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
 
 <div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
-
-
----
-### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
-
-*2026-12-19 09:08｜BERNAMA*
-
-推槟城港口私人5G试点计划 · 张念群
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
-
-（北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
-
-通讯部副部长张念群指出，该计划的落实不仅将网络可用率从99.5%提升至99.95%，也将数据传输延迟从40毫秒缩短至15毫秒。
-
-她说，网络性能的提升已达到未来支持AI和自主运行技术驱动的智能港口营运所需的最低要求。
-
-“我希望通过槟城港口的这项试点项目，能够看到一个配备5G网络，并为未来应用AI和自主运行技术做好准备的智能港口。”
-
-她今日视察槟城港口后对记者说，这个专属频谱的私人5G网络覆盖约2.5平方公里的范围，涉及5个基站和9台5G无线电设备。
-
-张念群说，推行上述网络也有助于解决互联网覆盖盲区的问题，并降低数据传输延迟，以满足港口营运需求。
-
-她指出，该网络的所有运作均在港口现场进行，所收集的数据也在槟城港口范围储存和处理，无需传输至港口以外的地方。
-
-她说，下一步是确保5G技术在工业领域获得更广泛的应用，充分发挥潜力，以提高生产力和营运效率。
-
-她希望槟城港口成为马来西亚首个采用私人5G网络的港口，但并非最后一个，从而推动这项技术在工业领域的应用。
-
-此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
-
-“在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
-
-標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
 ---
@@ -918,7 +918,17 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23｜BERNAMA*
+*2026-12-14 16:23*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+国际
+
+14/12/2026 04:23 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
@@ -932,13 +942,75 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=800&ssl=1&quality=75"></div>
+
+3h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2647927#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24｜BERNAMA*
+*2026-12-14 16:24*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+国际
+
+14/12/2026 04:24 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
@@ -948,7 +1020,53 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=800&ssl=1&quality=75"></div>
+
+13h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=800&ssl=1&quality=75"></div>
+
+14h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2647857#) helpdesk[at]bernama.com
 
 
 ---
@@ -1050,7 +1168,17 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11 12:47｜BERNAMA*
+*2026-12-11 12:47*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+国际
+
+11/12/2026 12:47 PM
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
@@ -1080,7 +1208,53 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034-medium?w=800&ssl=1&quality=75"></div>
+
+32m ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium?w=800&ssl=1&quality=75"></div>
+
+1h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646732#) helpdesk[at]bernama.com
 
 
 ---
@@ -1192,15 +1366,13 @@ SOURCE: YYForce Inc.
 ---
 ### Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
-*2026-12-18 18:24｜BERNAMA*
+*2026-12-18 18:24*
 
-Parabilis Medicines 启动 Zolucatetide 治疗硬
+_Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物_
 
-Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物
+_PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布_
 
-PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布
-
-Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来 —— 三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物
+_Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来_ _——_ _三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物_
 
 马萨诸塞州剑桥市, Dec 18 (Bernama) -- Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克素来无成药性的靶点，为重疾患者开发卓越药物。该公司今日宣布启动 PEDESTAL 试验，这是其首个全球 3 期注册临床试验，旨在评估 zolucatetide 对硬纤维瘤患者的疗效。Zolucatetide 是该公司的核心在研 Helicon® 药物，也是首个且唯一直接抑制 β-catenin:TCF 相互作用（这一相互作用此前极难靶向）的药物。
 
@@ -1218,7 +1390,11 @@ Zolucatetide 还表现出良好的安全性和耐受性特征，治疗相关不�
 
 Zolucatetide 已获得 FDA 授予的用于治疗硬纤维瘤的快速通道资格和罕用药资格。1/2 期试验目前仍在进行中，研究人员正持续对硬纤维瘤患者进行随访，并评估 zolucatetide 在其他由 Wnt/β-catenin 信号通路异常驱动的疾病中的疗效，这些疾病包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及多种其他类型的肿瘤。
 
+关于硬纤维瘤
+
 硬纤维瘤是起源于结缔组织的局部浸润性软组织肿瘤，具有侵袭性且易复发，常导致慢性疼痛、活动受限、身体畸形和器官功能障碍。据估计，仅在美国就有约 30,000 名硬纤维瘤患者，其中约 11,000 人正在接受积极治疗；放眼全球，巨大的治疗需求亟待满足。硬纤维瘤通常发生于年轻人，以女性为主，许多患者需要长期或间歇性治疗。Wnt/β-catenin 通路激活突变是硬纤维瘤的致病驱动因子，但目前尚无获批疗法能够直接靶向该疾病的潜在生物学机制。
+
+关于 Zolucatetide
 
 Zolucatetide 是一款处于研究阶段的同类首创药物，也是目前唯一能够直接抑制 β-catenin 与 T 细胞因子 (TCF) 家族转录因子之间相互作用的药物。这种相互作用已被基因研究证实是多种癌症及其他严重疾病的驱动因子，但长期以来一直被认为是无成药性的靶点。Zolucatetide 依托 Parabilis 公司的 Helicon® 肽平台开发，旨在通过直接靶向 Wnt/β-catenin 通路中的关键下游节点——β-catenin，阻止致病基因的激活。该方法有望解决 Wnt/β-catenin 信号通路异常问题，而不受导致通路激活的上游 APC 或 β-catenin 突变的影响，从而有可能克服针对该通路更上游环节的治疗方法所存在的一项关键局限。
 
@@ -1228,6 +1404,8 @@ Zolucatetide 的疗效目前正在接受一项 1/2 期临床试验 ( NCT05919264
 
 Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克长期被认为无成药性且具有重要生物学意义的靶点，为重疾患者开发卓越药物。该公司开创了一类新型 α-螺旋肽——Helicons®，能够调节传统药物历来无法触及的细胞内蛋白。该公司的核心在研药物 zolucatetide 是首个且唯一直接抑制 β-catenin:TCF 相互作用的药物。这种相互作用是 Wnt/β-catenin 通路的核心节点，数十年来一直令药物研发人员束手无策。目前对 zolucatetide 疗效开展评估的研究项目包括一项针对硬纤维瘤的 3 期临床试验，以及一项针对多种其他 Wnt/β-catenin 驱动型疾病（包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及其他罕见和常见实体瘤适应症）的 1/2 期临床试验。除 zolucatetide 外，Parabilis 还在推进后续的 β-catenin 降解剂项目，并继续开发基于 Helicon 平台、针对其他难以攻克靶点的项目，包括前列腺癌中的 ERG 和变构 ARON。公司相信，这些药物有望为患者的生活带来重大改变。如需了解更多信息，请浏览 www.parabilismed.com 或在 LinkedIn 上关注我们。
 
+前瞻性陈述
+
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的“前瞻性陈述”。除历史事实外，所有陈述均为前瞻性陈述。这些陈述包括但不限于关于以下内容的明示或暗示陈述：zolucatetide 治疗硬纤维瘤的 PEDESTAL 3 期临床试验的设计、受试者招募、开展情况及时间安排（包括预计于 2029 年公布的主要试验结果）；我们与美国 Food and Drug Administration (FDA) 就注册临床开发的剂量和给药方案、试验设计和主要终点进行的沟通；zolucatetide 正在进行的 1/2 期试验，包括对受试者的持续随访；zolucatetide 的潜在治疗获益、安全性、耐受性和差异化优势，以及其扩大潜在获益患者群体的潜力；快速通道资格和罕用药资格的潜在益处；zolucatetide 在其他适应症（包括 FAP、ACP、HCC 和其他 Wnt 驱动型肿瘤）中的开发；我们的战略、计划和目标。
 
 “预期”、“相信”、“继续”、“可能”、“估计”、“期望”、“打算”、“或许”、“计划”、“潜在”、“预测”、“预计”、“应该”、“目标”、“将”、“会”等词和类似的表达方式旨在识别前瞻性陈述，尽管并非所有前瞻性陈述都包含这些识别词。
@@ -1236,11 +1414,7 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 如需进一步了解这些风险及其他相关风险，请参阅我们截至 2026 年 9 月 30 日的季度报告（10-Q 表格）中的“Risk Factors”章节，以及我们随后向美国证券交易委员会提交的文件。本新闻稿中包含的任何前瞻性陈述仅代表截至本新闻稿发布之日的情况。除非法律要求，无论是由于新信息、未来事件或其他原因，我们均不承担更新或修改任何前瞻性陈述的义务。
 
-投资者联系人 Kristen Kelleher investors@parabilismed.com
-
-SOURCE: Parabilis Medicines, Inc.
-
-標籤：news malaysia
+联系人
 
 
 ---
@@ -1324,19 +1498,43 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 ---
 ### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
 
-*2026-12-17 19:16｜BERNAMA*
-
-AWING 深耕越南十年后战略焕新，推出
+*2026-12-17 19:16*
 
 越南河内, Dec 17 (Bernama) -- 在进入越南市场十年之际，Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 正式发布全新品牌定位：“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），并同步推出由四大商业解决方案与两大技术平台构成的六大解决方案生态体系。这套生态体系旨在增强消费者互动、优化营销活动，同时推动业务增长。
+
+从位置定向广告，到真实世界智能
 
 如今，企业越来越希望根据消费者的实际行为触达他们，因此，把数字化数据与真实世界触点打通，已成为一项关键竞争优势。品牌既要触达合适的受众，也要读懂消费者所处的具体情境，并把每一次互动转化为可衡量的业务成果。
 
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
+六大解决方案，助力品牌实现业务增长
+
 AWING 的生态体系由四大商业解决方案构成：
 
-標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
+* AWING Location-Based Intelligence（位置定向智能）： 通过场景化广告和广泛的场所网络，帮助各品牌根据消费者的位置和真实世界情境触达目标人群。 * AWING Retail Media & Activation（零售媒体与激活）： 借助产品试用、优惠券、促销等零售激活手段，将营销传播与店内购物行为打通。 * AWING Measurement（效果衡量）： 通过到店访问、品牌提升、转化情况及对销售的影响，衡量营销活动效果。 * AWING Insights（洞察）： 提供有关消费者行为、市场趋势和地理位置的深度数据与分析，为品牌制定战略提供支持。
+
+支撑上述解决方案的是两大技术平台： * AWING Network（网络）： 连接并规范线下场所网络、基础设施及现实场景中的广告资源。 * AWING Ads Manager（广告管理平台）： 为大规模位置定向广告活动提供智能规划、管理、监测和优化服务。
+
+六大解决方案共同构成一个综合生态体系，涵盖消费者研究、触点选择、媒体执行、店内激活和效果衡量。两大技术平台则提供基础设施，支撑资源连接、运营标准化和规模化部署。
+
+通过战略合作，构建长期价值
+
+AWING 将合作视为增长战略的关键驱动力。公司旨在整合在线下场所、基础设施、技术和执行方面各具优势的合作伙伴，拓展自身网络，并为多个利益相关方创造价值。
+
+谈及这一方向， AWING 首席执行官 Vu Thanh Cong 先生表示 ：“每个合作伙伴都拥有自己的优势、经验和目标。但只要我们找到共同利益，就能创造出远超任何一方单独行动所能实现的价值和机遇。”
+
+AWING 的全新定位和六大解决方案生态体系，标志着公司在越南发展十年后进入下一阶段。在位置定向广告业务的基础上，AWING 正不断拓展自身在数据、技术和合作伙伴关系方面的能力，致力于连接实体世界与业务增长，让营销活动更加贴合消费者行为，并带来可衡量的业务成果。
+
+关于 AWING
+
+Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 是越南移动位置定向广告领域的先行企业。以“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长）为定位，AWING 整合数据、技术、线下场所网络及合作伙伴资源，帮助企业触达消费者、增强互动并提升业务表现。
+
+官网： https://awing.vcn/en
+
+媒体联系信息 Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 电子邮箱： contact@awing.vn
+
+SOURCE: Viet Nam AWING Technologies and Media Joint Stock Company --BERNAMA
 
 
 ---

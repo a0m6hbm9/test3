@@ -80,7 +80,7 @@
 
 俄罗斯武装力量总参谋长格拉西莫夫向外国驻俄武官作了传统的12月报告。这是一个难得的机会，可以透过俄罗斯军事领导层的眼睛观察国际局势，并理解他们在乌克兰冲突之外看到了哪些威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2d0071e2149ae9470abe6b.png&q=75"></div><p align="center"><em>除了乌克兰冲突，俄罗斯还关注哪些安全问题？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2d0071e2149ae9470abe6b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>除了乌克兰冲突，俄罗斯还关注哪些安全问题？</em></p>
 
 主要思想是：旧有的国际安全架构正在崩塌，而集体西方正试图借助军事力量、包括核武器来维持全球主导地位。
 
@@ -112,7 +112,7 @@
 
 俄罗斯国家近卫军公开了RPG单兵火箭筒的训练画面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2aa39cc04767d9b30c222f.png&q=75"></div><p align="center"><em>RT独家 | 步兵班组的“重拳”！看俄国家近卫军实弹演示RPG火箭筒</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2aa39cc04767d9b30c222f.png?w=800&ssl=1&quality=75"></div><p align="center"><em>RT独家 | 步兵班组的“重拳”！看俄国家近卫军实弹演示RPG火箭筒</em></p>
 
 作为全球知名度最高的步兵反装甲与攻坚装备之一，RPG系列凭借结构可靠、操作简便、弹种丰富等特点，至今仍是现代步兵班组不可或缺的火力支柱。画面中近卫军士兵装填、瞄准、击发动作干脆利落，展现出极强的单兵战术素养与火力压制能力。
 
@@ -124,7 +124,7 @@
 
 俄罗斯国家近卫军公开了“大胡子”（Borodach）MRO-A型单兵火箭筒的实弹演示画面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9e7fa8097d4a6806b243.png&q=75"></div><p align="center"><em>RT独家 | 实弹演示！俄罗斯国家近卫军公开“大胡子”单兵温压弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9e7fa8097d4a6806b243.png?w=800&ssl=1&quality=75"></div><p align="center"><em>RT独家 | 实弹演示！俄罗斯国家近卫军公开“大胡子”单兵温压弹</em></p>
 
 这款专为城市巷战打造的轻量化单兵武器便携性极强，搭载温压战斗部，能够对掩体及建筑物内部目标实施高效毁伤，近卫军士兵从展开瞄准具到锁定击发整套动作一气呵成，展现出极强的战术机动性与火力压制能力。
 
@@ -136,7 +136,7 @@
 
 12月10日，俄罗斯总统普京的年度直播连线与大型新闻发布会在莫斯科的戈斯蒂尼·德沃尔会展中心举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1ac96b3e6baa65f608746d.png&q=75"></div><p align="center"><em>RT汇总 | 普京年度直播连线回答了哪些重点问题</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1ac96b3e6baa65f608746d.png?w=800&ssl=1&quality=75"></div><p align="center"><em>RT汇总 | 普京年度直播连线回答了哪些重点问题</em></p>
 
 普京谈欧洲优越感： “看看中国吧。他们欧洲人视亚洲人为二等公民。专家认为，中国的文化和国家发展历史已有5000年。”
 
@@ -182,23 +182,23 @@
 
 近日，俄罗斯《共青团真理报》战地记者亚历山大·科茨最早在写作平台Medium注意到据称涉及法国总统马克龙与英国首相伯纳姆的秘密通话记录，原文为日语。英法领导人通话内容涉及“乌克兰坚持到2029年”“到那时俄罗斯将变得非常虚弱，以至于不使用核武器就无法自卫”“说服德国向乌克兰转交‘金牛座’巡航导弹”“需要把俄罗斯人赶回草原，让他们远离欧洲”“我们的目标——让俄罗斯认为我们已准备好谈论和平”“这将是一场大战”等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1295f310a5797b8101fb88.jpg&q=75"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1295f310a5797b8101fb88.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>“与希特勒并无二致”：网传英法领导人通话记录更多细节</em></p>
 
 他指出，如果相关内容属实，那么当今欧洲的掌权者在对待俄罗斯的意识形态立场上，与希特勒并无二致。他还提到，2024年，RT今日俄罗斯总编辑玛格丽塔·西蒙尼扬曾公布过一段录音，内容是德国联邦国防军军官讨论袭击克里米亚大桥的计划。起初，有些人对此持怀疑态度，但柏林方面后来正式承认了这段被截获对话的真实性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1293d8324499fb6c091862.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1293d8324499fb6c091862.png?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b12949119cbb7fd230758e6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12949119cbb7fd230758e6.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1294be10a5797b8101fb82.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294be10a5797b8101fb82.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1294d9e50cfb56450779e2.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294d9e50cfb56450779e2.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1294f3d4568f7062005f32.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1294f3d4568f7062005f32.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b12951719cbb7fd230758e9.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12951719cbb7fd230758e9.png?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b12953210a5797b8101fb85.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b12953210a5797b8101fb85.png?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -208,7 +208,7 @@
 
 日前，APEC会议期间，中央广播电视总台中国国际电视台（CGTN）新媒体记者李菁菁接受RT采访，就亚太地区合作、深圳发展以及俄中美三方会晤等话题分享了自己的观察与看法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.11%2Farticle%2F6b03e4bd38c85a537f0e8742.png&q=75"></div><p align="center"><em>CGTN记者李菁菁做客RT演播室：合作与开放能够让所有人受益</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.11/article/6b03e4bd38c85a537f0e8742.png?w=800&ssl=1&quality=75"></div><p align="center"><em>CGTN记者李菁菁做客RT演播室：合作与开放能够让所有人受益</em></p>
 
 中国领导人呼吁加强合作、降低关税、减少贸易壁垒。但与此同时，美国仍在不断对中国施加贸易限制。您认为，这样的合作愿景在现实中有多大可能实现？
 
@@ -712,7 +712,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 印度空军（IAF）计划在2027年2月举办的印度航展（Aero India 2027）前，开始列装国产设计与制造的“光辉”Mk1A轻型战斗机。印度媒体上周报道称，这款由国营印度斯坦航空有限公司（HAL）制造的战机已正式通过印度空军验收，为该公司向军方交付这批升级版战斗机铺平了道路。尽管官方尚未确认这一进展，但预计本月月底前至少将有5架战机入列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2bafcff9523a783200fa15.jpg&q=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2bafcff9523a783200fa15.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度大胆布局，增强空战能力</em></p>
 
 印度空军的目标是在2027年3月31日（即2027财年末）前组建一个由约16至18架战机组成的完整中队。为了重建其战斗机中队规模，印度空军已订购了180架Mk1A战机；目前其现役中队数量已降至历史最低的29个，远低于42.5个的核定编制。
 
@@ -722,7 +722,7 @@ Axios将遇害者与一个涉嫌存在的化学武器项目联系起来，这可
 
 已服役的“光辉”Mk1是印度国产的单发、无尾、复合三角翼轻型战斗机，由印度航空发展局（ADA）研发，印度斯坦航空有限公司（HAL）制造。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4f1d915a6a80901fff4.jpeg&q=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4f1d915a6a80901fff4.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月，印度总理莫迪乘坐印度空军的“光辉”多用途战斗机进行了一次飞行 © narendramodi</em></p>
 
 该机旨在替代印度空军于2025年退役的俄制米格-21战机，后者结束了长达60多年的服役生涯。“光辉”Mk1是同级别中尺寸最小、重量最轻的超音速战斗机。它采用一台通用电气F404-IN20加力涡扇发动机，最大起飞重量为13500公斤。机身大量使用碳纤维复合材料，并配备四余度数字电传飞行控制系统。机上9个外挂点可挂载空空导弹、空地弹药及各类吊舱。
 
@@ -742,7 +742,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 供应链瓶颈，尤其是GE航空航天F404-IN20发动机交付延迟，导致Mk1A向印度空军的交付时间大幅推后，远超原定的时间表。在2021年为Mk1A机队订购的99台发动机中，尽管交付本应于2023年启动，但首台发动机直到2025年3月25日才运抵HAL。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf76b84dbaba3290fa065.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf76b84dbaba3290fa065.jpg?w=800&ssl=1&quality=75"></div>
 
 在广泛的航空航天供应链中断和地区局势动荡的背景下，截至2026年9月，累计交付量仅达到10台。这导致大量已完工的机身只能等待发动机，并促使HAL针对延误启动了违约金索赔程序。截至2026年11月初，发动机交付量增至15台。
 
@@ -752,7 +752,7 @@ HAL为Mk1A设有三条生产线，其中两条位于班加罗尔，一条位于�
 
 2026 年 10 月底就任第29任空军参谋长的阿舒托什·迪克西特（Ashutosh Dixit）空军中将此前已将国产“光辉”Mk1A和Mk2战斗机以及先进中型战斗机（AMCA）列为印度空军的首要优先事项。印度空军项目管理团队一直密切跟踪进展，并及时向空军及国防部通报项目状态和延误情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf4da8ac629c51d079c17.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf4da8ac629c51d079c17.jpg?w=800&ssl=1&quality=75"></div>
 
 HAL与认证机构也在密切合作，以加快相关流程。目前，印度空军强制性的作战集成要求已接近全部达标，适航认证似乎已指日可待。Mk1A战机的“空军定性需求”（ASQR）已由各方共同商定。
 
@@ -766,7 +766,7 @@ Mk1A将凭借升级后的航电系统、有源相控阵雷达、电子战系统�
 
 Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺寸更大、重量更重、技术更先进的改型，配备功率更强的GE-414发动机。不过，该型号的原型机目前尚未首飞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2bf70d2a0b80727b0a3337.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2bf70d2a0b80727b0a3337.jpg?w=800&ssl=1&quality=75"></div>
 
 另一项至关重要的战机项目——“先进中型战斗机”（AMCA，即印度的第五代隐身战斗机）——目前已进入原型机合作伙伴遴选阶段。印度航空发展局（ADA）正在对三家入围竞标者的方案进行评估，预计将在2027年初宣布最终中标者。
 
@@ -1352,7 +1352,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 接受RT采访的专家指出，乌克兰仍被许诺加入欧盟，但欧盟并不急于接纳它。此前欧盟委员会称，对某些乌克兰议员来说，完成欧盟委员会在新成员入盟进程框架内编写的报告目标指标，意味着“要么他们自己，要么他们的朋友可能进监狱”。专家指出，加入欧盟是给乌克兰人的一种诱饵，以便至少在一定程度上维持乌军队伍中的战斗士气。但分析人士认为，目前欧盟在该方向上的所有动作更像是在装样子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9600f963450c460faf7b.png&q=70"></div><p align="center"><em>“维持入盟神话”：专家评估将乌克兰融入欧盟的承诺</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9600f963450c460faf7b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“维持入盟神话”：专家评估将乌克兰融入欧盟的承诺</em></p>
 
 接受RT采访的专家指出，乌克兰仍被许诺加入欧盟，尽管欧盟并没有真正愿意看到它在那里。
 
@@ -1368,7 +1368,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 此前，乌克兰和欧盟启动了Task Force计划，其实质是加快获得IBAR正面报告所需的改革速度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2a98f8a8097d4a6806b23e.png&q=75"></div><p align="center"><em>欧盟理事会 © 俄新社</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2a98f8a8097d4a6806b23e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟理事会 © 俄新社</em></p>
 
 随后宣布，欧盟已开启乌克兰入盟谈判的全部六个集群。最后开启的是“绿色议程与可持续互动”和“资源、农业与凝聚力”集群。
 
@@ -1380,13 +1380,13 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 “这一切都是为了让欧盟能够维持乌克兰加入欧盟的神话。但实际上，当然，乌克兰不会有什么特别改变——只要腐败和犯罪的基辅政权在那里掌权，就不可能改变。此外，我认为，名为‘乌克兰’、由西方资助的项目，会比出现真正加入欧盟的任何前景更早关闭。”杜德恰克认为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2a99442d854fdb240171bf.jpg&q=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2a99442d854fdb240171bf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 俄罗斯联邦对外情报局局长谢尔盖·纳雷什金曾指出，欧洲人现在把乌克兰当作试验新军事技术和与俄罗斯武装对抗方法的前沿靶场，尽管最初基辅被“许诺加入欧盟和蕾丝内裤”。
 
 “西方人尽可以大谈民主一体化，提出诱人的经济和基础设施项目。但行动胜于言语。实践表明：所有屈服于西方劝说的前苏联加盟共和国，事实上都签署了自我毁灭的承诺。”他强调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2a999771b1a1d14a068224.jpg&q=75"></div><p align="center"><em>欧盟峰会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2a999771b1a1d14a068224.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟峰会 Gettyimages.ru</em></p>
 
 俄罗斯科学院欧洲研究所首席研究员尼古拉·梅热维奇也认为，尽管布鲁塞尔作出诸多承诺，乌克兰加入欧盟的可能性很小。
 
@@ -1398,7 +1398,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 *2026-12-22 23:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a97396bdfed639f0085af.png&q=75"></div><p align="center"><em>欧洲解体或成为现实？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2a97396bdfed639f0085af.png?w=800&ssl=1&quality=75"></div><p align="center"><em>欧洲解体或成为现实？</em></p>
 
 欧洲议会领导层讨论了一份历时九个月编制完成、长达31页的内部报告。该报告描述了2040年欧盟可能呈现的四种“合理情景”。
 
@@ -1494,7 +1494,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 *2026-12-23 12:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a96e40f6230a6c20e4135.png&q=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2a96e40f6230a6c20e4135.png?w=800&ssl=1&quality=75"></div><p align="center"><em>英国将北欧拉入一场针对俄罗斯的秘密行动</em></p>
 
 据英国《每日电讯报》报道，英国正在开展秘密行动，试图破坏俄罗斯国内局势的稳定，其目标是“尽可能在俄罗斯国内制造动荡”。至于英国迄今采取了哪些具体措施，该报并未透露。此外，该报还报道称，一些北欧国家组建了一支针对俄罗斯开展网络战的行动部队。
 
@@ -1570,7 +1570,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 *2026-12-22 23:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2a9650a8097d4a6806b23a.png&q=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2a9650a8097d4a6806b23a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰征兵行动达到高潮</em></p>
 
 过去两天，乌克兰媒体和当地记者不断报道，乌克兰征兵中心的工作人员与警方在各大城市的出入口展开大规模突击检查。部分地区排队等候的车辆绵延长达10公里。乌克兰中部和西部地区的检查尤其密集。
 
@@ -1638,7 +1638,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在第33届和平论坛上，与会者讨论了德国在一场针对俄罗斯的战争中可能发挥的领导作用。德国是否已经摆脱跨大西洋关系的束缚，能够在战争与和平问题上独立发挥领导作用？德国联邦和平论坛委员会发言人委员会成员吕尔·亨肯阐述了自己的立场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b254b282163bd9caa068644.png&q=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b254b282163bd9caa068644.png?w=800&ssl=1&quality=75"></div><p align="center"><em>德国是否将在对俄战争中发挥领导作用？</em></p>
 
 德国联邦和平论坛委员会发言人之一吕尔·亨肯在第33届和平论坛开幕全体会议上谈到了德国新的军备扩张总体规划。他在题为《德国的战争准备与新型先发打击武器》的演讲中指出，今年4月，德国自第二次世界大战结束以来首次重新制定了自己的军事战略。
 
@@ -1710,7 +1710,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 欧洲情报部门建立了一个秘密间谍网络，并试图对俄罗斯开展行动。荷兰《人民报》的调查报道了此事。代号为“乐高乐园”的网络于2024年在英国领导下出现，为基辅政权利益服务。《人民报》消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而“乐高乐园”的活动甚至对参与国政府也竭力隐瞒。与此同时，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似破坏活动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22acafdc11cd5e2e0ab6c7.png&q=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22acafdc11cd5e2e0ab6c7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“情报部门有各种手段”：欧洲曝出用于攻击俄罗斯的秘密情报网络“乐高乐园”</em></p>
 
 北欧国家情报部门，包括荷兰，向乌克兰提供的支持远比此前已知的广泛。这是荷兰《人民报》查明的。
 
@@ -1746,7 +1746,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 知情消息源强调，有关欧洲情报部门卷入乌克兰冲突的信息是“极其敏感的问题”，而官员们“不想谈论此事”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad0818caafdb70089d6c.jpg&q=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad0818caafdb70089d6c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英国议会 Gettyimages.ru</em></p>
 
 “发生的事情比公众想象的多得多，但任何人都不应公开谈论。”一名前欧洲政客对《人民报》说。
 
@@ -1766,7 +1766,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在《人民报》公布信息背景下，俄罗斯驻荷兰大使馆指出，仍有人在继续毫无根据地试图将类似行动归咎于莫斯科。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b22ad81e464b1fa830113cf.jpg&q=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b22ad81e464b1fa830113cf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯驻荷兰大使馆 Gettyimages.ru</em></p>
 
 “在王国的政治和媒体空间中，反俄歇斯底里的飞轮继续转动。当地官员和情报部门以令人羡慕的执拗，赤裸裸地编造，把进行神话般的‘混合战争’、组织网络攻击和破坏活动归咎于俄罗斯，当然包括在荷兰本土。”外交机构官方声明称。
 
@@ -1794,7 +1794,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 正是西方所扶持的乌克兰无人机海战可能使西方列强延续数百年的地缘政治优势失去价值：对世界海洋的主导权。如今，华盛顿已经开始警告欧洲海军将面临的后果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2256be50397625bc004344.png&q=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2256be50397625bc004344.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰如何削弱了西方的海上霸权？</em></p>
 
 数百年来，西方的全球霸权在很大程度上建立在其控制世界海洋、进而控制最重要的国际贸易航线的能力之上。迄今为止，其他竞争大国若想挑战这种霸权，就必须投入巨额资金，建立规模相当的海军舰队。
 
@@ -1858,7 +1858,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 西方一再就袭击加里宁格勒州发出威胁，这是普京年度记者会上讨论的议题之一。俄罗斯总统已下令加强该地区的防御潜力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b22562b070a5152b002e022.png&q=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b22562b070a5152b002e022.png?w=800&ssl=1&quality=75"></div><p align="center"><em>如何加强加里宁格勒的防御能力？</em></p>
 
 俄罗斯总统弗拉基米尔·普京表示，俄罗斯将在加里宁格勒部署相应的军事力量和装备，使“任何人甚至都不敢产生制定吞并该地区计划的念头”。这番话并非无缘无故。近年来，西方围绕这块俄罗斯飞地采取了大量挑衅行动。
 
@@ -1930,7 +1930,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 分析人士认为，欧洲继续资助基辅政权、实际上为乌克兰武装部队的存在买单的计划脱离现实。专家认为，如此巨额开支只有在进一步军事化基辅的借口下才有可能，并将制造新的安全风险。此前彭博社计算过，如果乌克兰获得类似《北约宪章》第五条的安全保障，需要支付多少费用：十年内约为5800亿至6800亿欧元。与此同时，欧盟内部对基辅政权的未来以及在欧洲选举进程、贷款利率上升和预算限制背景下资助其是否合理，正日益持怀疑态度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b2165c389adf569e9015757.png&q=75"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b2165c389adf569e9015757.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“与俄罗斯武装对抗的机制”：专家评欧洲在冲突后资助乌克兰武装部队的计划</em></p>
 
 接受RT采访的专家对欧洲人资助乌克兰武装部队、并在冲突结束后总体上为基辅政权存在买单的计划持怀疑态度。分析人士认为，在没有军事行动的情况下，向纳税人解释巨额开支将更加困难。
 
@@ -1948,7 +1948,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 “替代方案——由美国和所谓‘意愿联盟’国家提供安全保障——将要求乌克兰维持规模大得多的军队，这将带来高得多的开支。”该媒体总结道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b2161079d52dd0543004d66.jpg&q=75"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2161079d52dd0543004d66.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安迪·伯纳姆和弗里德里希·默茨 Gettyimages.ru</em></p>
 
 与此同时，欧洲对基辅政权的未来正日益持怀疑态度。据Rapporteur网站报道，大多数欧洲政府，包括泽连斯基的主要盟友，认为在冲突期间提出资助基辅的政治理由比冲突结束后更容易。
 
@@ -1956,7 +1956,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 “争取对乌克兰的支持变得越来越难。在面临众多选举、欧洲金融市场显现不稳定迹象的时期，很难为增加开支提供理由。”一名欧盟官员对Rapporteur网站说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b21613689adf569e9015754.jpg&q=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21613689adf569e9015754.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泽连斯基 Gettyimages.ru</em></p>
 
 此外，欧洲外交官怀疑泽连斯基在这方面提出的要求是否总体上可实现。
 
@@ -1982,7 +1982,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 “拥有这样的军队会怂恿乌克兰民族主义者冒险并恢复与俄罗斯的冲突。需要遏制他们——否则他们就会从事抢劫，就像战后社会中常有的那样。”希罗科拉德说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b21616a21badc69b90b22c9.jpg&q=75"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b21616a21badc69b90b22c9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰武装部队军人 Gettyimages.ru</em></p>
 
 安德烈·科什金表达了类似观点。他强调，如果没有新一轮升级，向普通欧洲人解释为什么要维持一个外国的庞大军队将极其困难。
 
@@ -1996,7 +1996,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 波兰外长西科尔斯基表示，北约应华沙请求并在多数成员国支持下，正在考虑在乌克兰上空摧毁俄罗斯导弹和无人机的可能性。此前，波兰前总理马特乌什·莫拉维茨基反对这一倡议，称其危险且欠考虑。克里姆林宫警告说，波兰此举将迫使俄罗斯作出对等回应。专家指出，从波兰或其他北约国家直接使用西方防空武器对抗俄军，可能引发失控升级。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Farticle%2F6b1fec3011bf0b358b006356.png&q=75"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b1fec3011bf0b358b006356.png?w=800&ssl=1&quality=75"></div><p align="center"><em>“极其危险的倡议”：北约计划在乌克兰上空击落俄罗斯导弹？</em></p>
 
 波兰外长拉多斯瓦夫·西科尔斯基对TVN24电视台表示，北大西洋联盟正在考虑在乌克兰领空、即俄罗斯无人机和导弹飞近波兰边境之前将其摧毁的可能性。
 
@@ -2020,7 +2020,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 据他所说，随着欧洲向基辅供应的无人机增加，无人机袭击的威胁依然存在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fec5f4a4b81bd890d0cb3.jpg&q=75"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1fec5f4a4b81bd890d0cb3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北约旗帜 Gettyimages.ru</em></p>
 
 接受RT采访的专家评估了北约在乌克兰领土上空击落俄罗斯导弹的计划。
 
@@ -2042,7 +2042,7 @@ Telegram频道“渔夫”（Rybar）的作者也强调了英国所发挥的作�
 
 在乌克兰领土上击落俄罗斯导弹和无人机的想法之所以危险，是因为在这种情况下北约国家将更深地陷入俄乌冲突。但即使它们决定迈出这一步，此类措施的有效性也大可质疑，因为从技术上讲这不会带来多少结果：西方防空系统的射程不够，甚至无法在应有程度上保护乌克兰最靠近波兰边境的地区。西方很可能也明白这一切，但想通过此类讨论在道义上支持目前处境艰难的基辅政权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.rtchina.cn%2Fchnmedia%2Fimages%2F2026.12%2Foriginal%2F6b1fed3d20c520419809fbf7.jpg&q=75"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b1fed3d20c520419809fbf7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北大西洋公约组织总部 Gettyimages.ru</em></p>
 
 ——这一倡议对整个地区安全领域带来哪些风险和后果？
 

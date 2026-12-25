@@ -1038,7 +1038,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 在与韩国总统李在明会晤期间，美国总统特朗普表示，他与朝鲜领导人金正恩之间有着“非常好的关系”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F18%2F6b25aea51be4763db0e35c5c%2Foriginal%2F029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/18/6b25aea51be4763db0e35c5c/original/029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg?w=800&ssl=1&quality=75"></div>
 
 美国总统唐纳德·特朗普表示，他很可能于明年某个时候与朝鲜领导人金正恩会面。
 
@@ -1072,7 +1072,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 *2026-12-19 07:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabdffcbf956558db1c2f24%2Foriginal%2F91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabdffcbf956558db1c2f24/original/91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg?w=800&ssl=1&quality=75"></div>
 
 联合国安理会尚未就2026年底前接替安东尼奥·古特雷斯的继任人选达成一致。周一可能会任命一名临时联合国秘书长。
 
@@ -1106,7 +1106,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 乌克兰总统称：“可以是瑞士、任何一个中立国家、沙特阿拉伯、阿拉伯联合酋长国（阿联酋）、卡塔尔等此前曾提出过提议的近东国家，又或者是一直表示希望担任调停者的土耳其，甚至可以是某个亚洲国家。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b227bccfc627b401b30f4f9%2Foriginal%2F6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b227bccfc627b401b30f4f9/original/6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg?w=800&ssl=1&quality=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基没有接受俄罗斯总统弗拉基米尔·普京提出的在俄罗斯首都莫斯科举行和平谈判的邀请。
 
@@ -2556,7 +2556,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 在人工智能领域，人们越来越担心系统的开发速度可能会超过安全与监管机制的跟进。Anthropic首席执行官达里奥·阿莫德伊（Dario Amodei）指出，人工智能若演变为一种能够推动自身发展的技术，可能会带来严重风险，并呼吁各公司采取可控的推进方式。埃隆·马斯克和萨姆·阿尔特曼等业界重要人物对此有何看法？人工智能在安全测试期间发生的未经授权访问事件，以及业界从业人员的警告，已将这一讨论从科技界推向了政治和人权领域的议程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b28fe28fc627b401b311489%2Foriginal%2F6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b28fe28fc627b401b311489/original/6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg?w=800&ssl=1&quality=75"></div>
 
 我们在开发人工智能的过程中是否会面临失去控制的风险？
 

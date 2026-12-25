@@ -7480,7 +7480,7 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 还有网民建议中国游客不妨考虑去马国，旅游花费低，性价比高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7cd7322f110fef48447b8e04d12bf80223ef6ecf21d0ee9c0e0758d382f3f244&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/7cd7322f110fef48447b8e04d12bf80223ef6ecf21d0ee9c0e0758d382f3f244?w=1200&ssl=1&quality=75"></div>
 
 无论如何，调侃归调侃，相信大多数人反感的都是各别旅客的不文明行为，而非国籍本身。
 

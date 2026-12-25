@@ -62,7 +62,7 @@ How much attention did you pay to what happened in the world between January and
 
 
 ---
-### Our story about an act of kindness went global last Christmas - we hope it inspired others
+### Couple who let a stranger in at Christmas hope their story has inspired others
 
 *2026-12-25 08:31*
 
@@ -78,27 +78,11 @@ How exactly do you photograph cars racing at 200mph? Why is getting drenched som
 
 
 ---
-### How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas
-
-*2026-12-25 00:27*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
 ### Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins
 
 *2026-12-25 06:03*
 
 Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins
-
-
----
-### What it's like to work the Christmas shift - by those on the NHS front line
-
-*2026-12-25 00:06*
-
-We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
 
 
 ---
@@ -110,17 +94,17 @@ Could sudden change come more quickly than anyone thinks, asks the BBC's world a
 
 
 ---
-### UK records its mildest Christmas Day morning on record
+### UK sees one of its mildest Christmas Days on record
 
-*2026-12-25 10:48*
+*2026-12-25 19:24*
 
-After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.
 
 
 ---
 ### South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
 
-*2026-12-25 17:00*
+*2026-12-25 19:26*
 
 Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
 
