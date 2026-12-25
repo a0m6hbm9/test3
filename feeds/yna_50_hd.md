@@ -10,7 +10,7 @@
 
 行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122101740001301_P4.jpg&q=75"></div>
 
 12月21日，在首尔钟路区的世宗大陆十字路口，市民穿着厚衣出行。 韩联社
 
@@ -34,7 +34,7 @@
 
 疑似泄露的信息包括姓名、出生日期、护照号码前三位、部分海关申报记录、随行家属人数以及是否为机组或船舶乘务人员等。关税厅正在调查具体泄露规模及事发经过。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112506720001300_P4.jpg&q=75"></div>
 
 12月25日，在仁川机场本部海关作业场，海外直购包裹等货物堆积如山。 韩联社
 
@@ -52,7 +52,7 @@
 
 初步调查显示，事发时两船交叉航行，“N”号因不明原因改变航向，撞上“D”号尾部。海警判断已无进一步漏油风险，正考虑将“D”号转移至木浦新港，并调查事故具体原因。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501280005400_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501280005400_P4.jpg&q=75"></div>
 
 12月25日凌晨4时20分许，一艘4060吨级化学品运输船与一艘7333吨级成品油运输船在东巨次岛以南3.7公里海域相撞。 韩联社/木浦海警供图（图片严禁转载复制）
 
@@ -68,7 +68,7 @@
 
 行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501990001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501990001300_P4.jpg&q=75"></div>
 
 12月25日圣诞节当天，首尔中区明洞小巷里市民和游客络绎不绝。 韩联社
 
@@ -102,7 +102,7 @@
 
 据韩国外交部介绍，两国外长重申就维护坚如磐石的韩美同盟关系的意志。任雄淳将于下月访问美国华盛顿，同鲁比奥举行会谈，并就落实韩美元首共识、推进韩半岛无核化等事宜进行讨论。任雄淳还解释，韩国对美贸易顺差并非源自不公正贸易等贸易惯性。在18日举行的韩美首脑会谈上，特朗普就韩国对美贸易顺差提出质疑，并谈及驻韩美军撤离可能性。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225001000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225001000881_01_i_P4.jpg&q=75"></div>
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
@@ -132,7 +132,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 总统李在明已指示有关部门全力防止海洋污染扩散。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225000300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225000300881_02_i_P4.jpg&q=75"></div>
 
 12月25日，珍岛附近海域两船相撞致重油泄漏。 木浦海警供图（图片严禁转载复制）
 
@@ -148,7 +148,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 据分析，这很可能是因为朝鲜和瑞士的外交摩擦所致。瑞士于1997年在平壤开设并运营人道主义合作办事处，但受新冠疫情影响，该办事处工作人员于2020年撤离。之后，瑞士决定在该办事处基础上重新设立驻平壤外交办事处，并于今年10月底正式开设。瑞士外交部长伊尼亚齐奥·卡西斯访朝出席挂牌成立仪式，并分别与朝鲜外务相崔善姬、劳动党中央书记赵甬元举行会谈。由于瑞士上月参与欧盟对俄制裁，将 朝鲜松涛园国际少年团夏令营 列为制裁对象。朝鲜随后关闭驻平壤外交办事处，并要求办事处代表阿斯捷在48小时内离境。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/31/PYH2026103100330004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F31%2FPYH2026103100330004200_P4.jpg&q=75"></div>
 
 资料图片：2026年10月30日，在平壤议事堂，朝鲜外务相崔善姬和瑞士外长举行会谈。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -224,7 +224,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 韩联社首尔12月24日电 韩国多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”（下称“共同行动”）24日表示，有意与政界就大法院（最高法院）院长曹喜大弹劾案展开对话，并要求政界作出负责任的回应。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324620088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P4.jpg&q=75"></div>
 
 12月23日，韩国32所高校学生发起联合游行，就国会通过大法院（最高法院）院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会（蓝色圆顶）方向行进。 韩联社
 
@@ -288,7 +288,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 
@@ -386,7 +386,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000800881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000800881_01_i_P4.jpg&q=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。 韩联社
 
@@ -394,13 +394,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
 
 
 ---
@@ -416,15 +410,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -440,13 +428,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 
 ---
@@ -468,7 +450,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公布具体时间。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700040001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700040001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -478,15 +460,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 对于外界有关战权移交后将采取“平行式指挥结构”以及韩美联军司令部可能解散的猜测，该官员予以否认。他说，有关联军司令部解散或平行式指挥结构已成定局的说法完全不属实。双方从未以采取平行式指挥结构为前提，讨论过解散司令部的问题。他同时表示，从近期战争史和未来战争形态来看，现在正是需要推动联合指挥结构适应新威胁、实现演进或变革的时期，但这一切的基础和起点都应是联军司令部体制。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700030001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -502,15 +478,9 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。之后，各大高校学生会纷纷召开学生大会，就谴责曹喜大遭弹劾的决议案进行讨论。继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会当天连夜通过决议，谴责国会通过曹喜大弹劾案。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -524,7 +494,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
 
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
@@ -540,7 +510,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 任雄淳表示，今后需要进一步研究有效方案，迅速、全面落实韩美“联合情况说明”（即韩美元首2025年庆州会谈成果文件），与此同时，确保有关工作不受美国对韩贸易逆差问题影响。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115980001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115980001300_P4.jpg&q=75"></div>
 
 12月21日，在首尔外交部大楼，任雄淳接受媒体采访。 韩联社
 
@@ -548,13 +518,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
 
 ---
@@ -570,7 +534,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 对于总统李在明的施政支持率持续刷新低一事，该负责人称，青瓦台将致力于为总统施政提供支撑。被问及是否有提升支持率的方案时，该负责人表示，让国民高枕无忧是最好的办法，行民之所愿则是青瓦台职责所在。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122004060001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122004060001300_P4.jpg&q=75"></div>
 
 资料图片：12月20日，在首尔铜雀区的中央大学，总学生会发出公告称，将于21日下午召开学生大会。 韩联社
 
@@ -582,7 +546,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121701680088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121701680088100_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）同美国战争部（国防部）部长皮特·赫格塞思举行会谈。图为两人在会谈开始之前共同出席欢迎仪式，并握手致意。 韩联社/韩国国防部供图（图片严禁转载复制）
 
@@ -592,13 +556,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
 
 ---
@@ -616,15 +574,9 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 施政好评率调查可信度为95%，抽样误差±2个百分点，应答率3.3%；政党支持率调查可信度95%，抽样误差±3.1个百分点，应答率3.8%。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100860001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -642,15 +594,9 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 此外，李在明还需要寻找扭转支持率下滑趋势的办法。有观点担忧，若支持率持续下滑，李在明政府执政第三年的施政动力恐受到影响。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/20/ACK20261220001300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001300881_02_i_P4.jpg&q=75"></div>
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -673,12 +619,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -705,12 +645,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -742,13 +676,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 
 ---
@@ -772,13 +700,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中心等现有AI基础设施外，机器人、自动驾驶等各种产业也不断出现新的投资机会，公司据此作出上述决定。SK海力士相关人士表示，公司将持续推进投资、落实既有的股东回报政策，推动投资成果转化为中长期企业价值提升。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808720006100_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
 
 ---
@@ -788,12 +710,6 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -801,12 +717,6 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -822,15 +732,9 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312440001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -840,7 +744,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_01_i_P4.jpg&q=75"></div>
 
 三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
 
@@ -856,12 +760,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -869,12 +767,6 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -891,9 +783,3 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>

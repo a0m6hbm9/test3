@@ -1,8 +1,8 @@
 ### 仍获大部分议员支持·安华：没理由解散国会
 
-*2026-12-25 16:29｜BERNAMA*
+*2026-12-25 16:42｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F19322c714bee60d586778f41bcd646236b2e20e4e7788&q=75"></div>
 
 （浮罗交怡25日马新社讯）首相拿督斯里安华强调，鉴于昌明政府仍获得大部分国会议员的力挺，因此没有必要在现阶段解散国会。
 
@@ -22,7 +22,21 @@
 
 此外，安华说，对于国家元首苏丹依布拉欣陛下谕令现任部长和副部长继续留任，各方必须以积极态度看待。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fee5befa2d0fd802ee4e7ade76e723906acb0afb106b9-medium?w=800&ssl=1&quality=75"></div>
+“国家元首的明确谕令应获得积极响应，因为陛下睿智地考量到维持政局稳定、妥善管理经济，以及保障人民福祉和利益的必要性，这才是最重要的。”
+
+安华指出，陛下的谕令旨在维护国家稳定与和谐，而他身为首相，必须向陛下提供劝告。
+
+“当我们的伙伴认为不愿再与我们同行，而前副首相拿督斯里阿末扎希也通过辞职信确认这个立场，表明他已不再信任，那么我别无选择，只能接受他的辞呈，其余事项则随后处理。
+
+“经过审视后，陛下表明，目前有效的副首相只有一人，即来自砂拉越、代表砂拉越政党联盟（GPS）的拿督斯里法迪拉，另一个副首相职则悬空。
+
+“至于部长和副部长，陛下已谕令他们继续留任。这是陛下的明确谕令，我只是负责转达。”
+
+安华说，政府也给予国阵部长和副部长空间，以作出最终决定，并透露天然资源及环境永续部长拿督斯里亚瑟古律已表明将继续与政府同行。
+
+随着国阵30个国会议员撤回对团结政府的支持，昌明政府仍掌握126席，比112席的简单多数执政门槛多出14席。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F091b50f105f2616878b8c275fab843856b2e1777262e0-medium&q=75"></div>
 
 標籤：仍获大部分议员支持·安华：没理由解散国会、news malaysia
 
@@ -34,7 +48,7 @@
 
 内政部元旦推外籍人士数码身份·MyNIIS
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b&q=75"></div>
 
 （布城25日马新社讯）内政部将从明年1月1日起推介外籍人士数码身份（FDID），为国家综合移民系统（MyNIISe）应用程序的非公民用户提供数码身份验证机制。
 
@@ -58,7 +72,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 欲知详情，可浏览移民局官网 www.imi.gov.my 。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fee5befa2d0fd802ee4e7ade76e723906acb0afb106b9-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F091b50f105f2616878b8c275fab843856b2e1777262e0-medium&q=75"></div>
 
 標籤：内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册、news malaysia
 
@@ -68,7 +82,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 14:29｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fee5befa2d0fd802ee4e7ade76e723906acb0afb106b9?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffee5befa2d0fd802ee4e7ade76e723906acb0afb106b9&q=75"></div>
 
 （吉隆坡25日马新社讯）首相拿督斯里安华指出，马来西亚强烈谴责发生在巴基斯坦西北部一场葬礼的自杀式炸弹袭击事件，并敦促将涉案者绳之以法。
 
@@ -94,7 +108,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 10:25｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3e7a7f6f0f602bf469decc5edf13fc816b2dd3ece30cd?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3e7a7f6f0f602bf469decc5edf13fc816b2dd3ece30cd&q=75"></div>
 
 （吉隆坡25日马新社讯）国家元首苏丹依布拉欣及元首后拉惹查丽苏菲雅祝全马基督徒圣诞节快乐。
 
@@ -112,11 +126,37 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 
 ---
+### 安华：大马续支持缅和平进程
+
+*2026-12-25 16:46｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F091b50f105f2616878b8c275fab843856b2e1777262e0&q=75"></div>
+
+（吉隆坡25日马新社讯）首相拿督斯里安华重申，大马将继续通过与缅甸领导层及所有利益相关方对话，支持该国的和平进程。
+
+他说，大马认为，恢复与缅甸的关系及让缅甸重新全面参与东盟事务，理应以明确且实质的进展为基础。
+
+安华今日在面子书贴文指出，这是他与缅甸总统敏昂莱通电话时讨论的课题之一，双方也谈及当前局势及双边关系。
+
+“因此，在东盟框架下，我重申大马的立场，即任何后续举措皆须分阶段落实，并以已取得的进展为依据。”
+
+安华说，与缅甸领导层及所有利益相关方展开建设性对话至关重要，尤其是在处理安全课题方面。
+
+他也感谢缅方简化遣返缅甸公民程序所给予的配合。
+
+“我们也谈及加强两国经贸关系的努力，包括提议贸易代表团于明年初到访。”
+
+他指出，大马始终愿意根据东盟的愿景及框架发挥建设性作用，支持缅甸寻求和平、包容且持久的解决方案。
+
+標籤：安华：大马续支持缅和平进程、news malaysia
+
+
+---
 ### 大马年底前料迎来17新航司·与各国网络衔接进一步加强
 
 *2026-12-25 12:32｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b9a31a338f55c489c218efb5d8a824b4624e53deb41ed?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb9a31a338f55c489c218efb5d8a824b4624e53deb41ed&q=75"></div>
 
 （吉隆坡25日马新社讯）预计今年结束前有多达17家新航空公司在马来西亚投入营运，显示我国与其他国家的航空网络衔接日益紧密。
 
@@ -150,7 +190,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 12:32｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/26b7c351e801802331c3be31eb9cfe3f6899b9eab3039?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F26b7c351e801802331c3be31eb9cfe3f6899b9eab3039&q=75"></div>
 
 （吉隆坡25日马新社讯）马来西亚坚决驳斥菲律宾再度对沙巴提出的主权声索，并指这项主张毫无根据。
 
@@ -170,7 +210,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-24 18:04｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd&q=75"></div>
 
 （吉隆坡24日马新社讯）配合圣诞节的到来，首相拿督斯里安华呼吁国人继续强化团结精神、互相尊重，并珍视多元，因为这正是大马的优势所在。
 
@@ -188,7 +228,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-24 15:19｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7&q=75"></div>
 
 （哥打峇鲁24日马新社讯）随着东海岸铁路（ECRL）投入运作，使吉兰丹的访客人数增加，吉兰丹国内贸易及生活成本部提醒食肆业者，务必遵守价格标签规定，不得在顾客不知情的情况下征收额外费用。
 
@@ -218,7 +258,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 09:49｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0&q=75"></div>
 
 （吉隆坡24日马新社讯）投资、贸易及工业部长拿督斯里佐哈里将遵从国家元首苏丹依布拉欣陛下的谕旨，继续在内阁服务直至本届政府任期届满。
 
@@ -234,25 +274,25 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 
 ---
-### 去年农产品进口额至927亿 · 末沙布：减少进口依赖处正轨
+### 安华提醒家长善用学校假期教育孩子
 
-*2026-12-24 14:43｜BERNAMA*
+*2026-12-25 17:32｜BERNAMA*
 
-去年农产品进口额至927亿 · 末沙布：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5?w=800&ssl=1&quality=75"></div>
+（浮罗交怡25日马新社讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
 
-（吉隆坡24日马新社讯）农业及粮食安全部长拿督斯里莫哈末沙布说，我国去年的农产品进口额与前一年的937亿令吉相比，下降1.1%至927亿令吉。
+他说，学校假期不仅是带孩子外出度假的机会，也可借此多了解孩子的成长情况，包括他们的祈祷、学业和与同龄朋友交往的情况。
 
-他在面子书发文说，这项正面进展证明，我国在增强减少对外部资源依赖的能力方面处于正轨，惟仍需持续加强提高国内产量的举措。
+“因此，在假期期间，要抽出时间与孩子交流，关心他们的祈祷、学业及交友情况，这就是我们教育孩子的方式。要守护国家，就必须从家庭做起。”
 
-他说：“我们能自行生产的粮食越多，国家在面对全球市场不确定性时的韧性就越强。”
+他今天在双溪孟胡鲁阿依沙清真寺，与民众一起完成周五聚礼后，对记者这么说。
 
-末沙布提到，虽然该降幅仍处于初始阶段，但巩固本地农产品领域的势头必须持续保持。
+他说，培养年轻一代和守护国家未来，必须从家庭做起，而家长在教育子女方面起到重要作用。
 
-他说：“我们不可能在一夜之间消除对进口的依赖，但我们可持续加强国家的能力，通过自行生产满足人民更多的食品需求。”
+他希望各家庭能够善用假期，尤其是多关注孩子的教育和宗教信仰。
 
-標籤：去年农产品进口额至927亿 · 末沙布：减少进口依赖处正轨、news malaysia
+標籤：安华提醒家长善用学校假期教育孩子、news malaysia
 
 
 ---
@@ -306,57 +346,13 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 
 ---
-### 外劳体检收费案：涉收贿外交官延扣3天助查
-
-*2026-12-24 15:06｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07deec993b917e48820d0d41d4dacb476b2cc79216594&q=75"></div>
-
-（吉隆坡24日马新社讯）一名在尼泊尔任职的大马外交官被延长扣留3天，以助查其涉嫌向两家公司收取贿金，作为允许有关公司继续向有意来马工作的尼泊尔劳工征收生物医药系统（BMS）体检费用的酬劳。
-
-反贪污委员会今天向布城推事庭申请延扣，推事依兹琳予以批准，所发出的延扣令将在本月26日届满。
-
-消息人士说，该名40余岁男子于昨天下午约4时，在布城反贪会总部录供时被捕。
-
-另一方面，反贪会主席拿督斯里阿都哈林受询时说，反贪会援引2009年反贪会法令第16条文（索贿）调查此案。
-
-標籤：外劳体检收费案：涉收贿外交官延扣3天助查、news malaysia
-
-
----
-### 安华：大马续支持缅和平进程
-
-*2026-12-25 15:13｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/091b50f105f2616878b8c275fab843856b2e1777262e0?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡25日马新社讯）首相拿督斯里安华重申，大马将继续通过与缅甸领导层及所有利益相关方对话，支持该国的和平进程。
-
-他说，大马认为，恢复与缅甸的关系及让缅甸重新全面参与东盟事务，理应以明确且实质的进展为基础。
-
-安华今日在面子书贴文指出，这是他与缅甸总统敏昂莱通电话时讨论的课题之一，双方也谈及当前局势及双边关系。
-
-“因此，在东盟框架下，我重申大马的立场，即任何后续举措皆须分阶段落实，并以已取得的进展为依据。”
-
-安华说，与缅甸领导层及所有利益相关方展开建设性对话至关重要，尤其是在处理安全课题方面。
-
-他也感谢缅方简化遣返缅甸公民程序所给予的配合。
-
-“我们也谈及加强两国经贸关系的努力，包括提议贸易代表团于明年初到访。”
-
-他指出，大马始终愿意根据东盟的愿景及框架发挥建设性作用，支持缅甸寻求和平、包容且持久的解决方案。
-
-標籤：安华：大马续支持缅和平进程、news malaysia
-
-
----
 ### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
 
 *2026-12-21 18:19｜BERNAMA*
 
 安华回顾2026年外交成果 · 大马在国际
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/41dea0de9f0efee85dfd49ac963cd5716ab2504475b13?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
 
 （吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
 
@@ -384,7 +380,7 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 *2026-12-16 18:53｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2000c529cc57fbaa88d7762a474ca0746b226da51743a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
 
 （拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
 
@@ -420,6 +416,54 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 
 ---
+### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
+
+*2026-12-14 19:57｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
+
+（雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
+
+印尼国家警察总长苏尤迪阿里奥将军指出，这两个集团涉嫌与马来西亚的毒品供应商有关联，警方也已确认一名化名“G”的大马公民，怀疑他向东爪哇的集团供应冰毒。
+
+他今日召开记者会说，警方在上述行动中一共逮捕30名嫌犯，当中没有一名是大马人，另外也起获涉嫌用以洗黑钱活动的资产。
+
+他说，这两个集团分别在东爪哇省和东加里曼丹省运作，多年来建立有系统的毒品贩运及财务管理网络，调查也显示，警方人员可能涉及其中。
+
+他说，印尼警方一直与大马警方展开联合行动及交换情报，包括有关往返印尼或大马的嫌犯资料，这反映两国执法机构之间的良好关系。
+
+他说，在持续进行的跨境合作框架下，印尼警方预计将在大马警方代表团近期访问印尼期间，与大马皇家警察部队讨论这两个集团，以及另一起与毒品有关的案件。
+
+警方也在记者会上安排嫌犯露面，包括涉嫌为东加里曼丹毒枭的莫哈末法杜拉曼，以及展示各类起获的资产。
+
+在30名嫌犯中，26人涉及法杜拉曼的贩毒网络，其中包括数名囚犯；另有4人因涉及东爪哇的贩毒集团而被捕。
+
+自警方周六宣布捣破上述集团以来，涉及法杜拉曼网络的嫌犯人数，已从22人增加至26人。
+
+单单是从法杜拉曼网络起获的资产，就包括22辆汽车、7辆摩托车、重型机械、位于旅游胜地峇厘岛的一栋别墅、28亿8000万印尼盾（65万2464令吉）现金、1000美元（4174令吉）及4公斤黄金。
+
+苏尤迪说，相信大部分毒品已被分销，销售所得则转化为资产，这是大型毒品贩运集团的特征。
+
+提到东爪哇的贩毒集团，他说，该集团涉嫌由马都拉岛邦卡兰的一名村长幕后操纵，并利用一家铁材贸易公司作为非法活动的掩护。
+
+他说，在2018至2025年期间，通过该公司银行账户进行的交易额高达1兆5700亿印尼盾（约3亿5568万令吉），这些资金就这样与商业收入混合，使其看起来像是合法收益。
+
+他还说，当局援引洗黑钱相关的法律条文，起获价值4000亿印尼盾（9062万令吉）的资产。
+
+另外，苏尤迪说，相信东加里曼丹的贩毒集团在2022至2026年8月期间分销了1.68吨冰毒，在2020至2026年期间的金融交易额，则高达2兆9500亿印尼盾（6亿6832万令吉）。
+
+他说，法杜拉曼于2016年开始担任停车场看守员，之后涉嫌在该省首府沙马林达设立6个毒品分销中心，该集团每月拨出1亿5000万印尼盾（3万3983令吉）分发给当地居民，相信是为了在当地社区建立影响力。
+
+“有些人把法杜拉曼视为罗宾汉式人物，因为他向居民分发钱财，但这种看法是错误的。他分发的钱来自毒品活动，而这些活动正在摧毁居民本身的健康、未来和家庭。”
+
+调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
+
+苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
+
+標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
+
+
+---
 ### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
 
 *2026-12-24 18:22｜BERNAMA*
@@ -442,15 +486,7 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 ---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
-*2026-12-22 18:00*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-22/12/2026 06:00 PM
+*2026-12-22 18:00｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
@@ -466,103 +502,391 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
-KEYWORDS
-
-5m ago
-
-1h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650799#) helpdesk[at]bernama.com
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
-### 巫统1月9日召开特大 · 就元首谕旨作政策决定
+### 携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力
 
-*2026-12-25 09:48｜BERNAMA*
+*2026-11-25 17:56｜BERNAMA*
 
-巫统1月9日召开特大 · 就元首谕旨作
+携手UNIMAS办青年理财嘉年华 · 保诚：
 
-Left and right controls
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F46657878f37630e42606fa69b76768c06b06b01eec88f&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F565f509c4853dfedd55bbf6837809bf76b06b06864db8&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5635405ab451ca229152e60678f502705eb7bb0925b45?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9e23c3c4499c4b92edb2a273cafd90d16b06b0ad58bb6&q=75"></div>
 
-（吉隆坡24日马新社讯）巫统将在明年1月9日召开特别代表大会，以配合国家元首的谕旨决定党的政策方向。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8d854b7e7a68262a9b49120111b5e9286b06b0de76979&q=75"></div>
 
-巫统总秘书拿督阿斯拉夫今天发文告说，作为党内最高政策决策机构，该特大将探讨后续行动，以确保政治稳定、人民福祉及国家和谐持续获得维护。
+（古晋25日马新社讯）马来西亚保诚保险有限公司（保诚保险）持续致力于提升半岛及东马年轻马来西亚人的理财知识，协助他们为未来打下更稳固的财务基础。
 
-国家元首苏丹依布拉欣陛下今早谕令联邦政府所有部长及副部长留任，以避免政局出现不确定性，从而确保现届政府能完成本届任期。
+青年理财嘉年华（前称砂拉越毕业生理财大会SGFC）已迈入第三年，由保诚与砂拉越马来西亚大学（UNIMAS）联办，汇聚来自砂拉越15所高等教育院校的800名学生，学习管理金钱与做出明智的理财决定。
 
-陛下是在接获首相拿督斯里安华提呈的有意辞去联邦政府职务的部长及副部长名单后，下达上述谕令。
+保诚保险今日发文告说，学生通过“现金流游戏”，学习如何赚取、储蓄、消费和捐献，从小培养良好的理财习惯，因为许多学生毕业时背负学习贷款，同时还要开始管理人生的第一份薪水。
 
-根据国家王宫发布的文告，陛下指领导层的稳定与连贯至关重要，以便政府能全力落实各项政策、推动国家发展议程，以及应对涉及人民利益的课题。
+截至2026年8月31日，仍有116万名国家高等教育基金局（PTPTN）借贷人尚欠107亿令吉的未偿还款项。
 
-国阵兼巫统主席拿督斯里阿末扎希博士在本月21日宣布，国阵和巫统撤回对团结政府的支持与对首相拿督斯里安华的信任，国阵全体正副部长同意与他一起辞官。
+2027年财政预算案也允许月入不超过2500令吉的PTPTN借贷人延后还款，让应届毕业生有时间适应第一份工作。
 
-標籤：巫统1月9日召开特大 · 就元首谕旨作政策决定、news malaysia
+文告说，砂拉越及全马的年轻人是国家的未来，理财信心将帮助他们把握各种机会，及早养成的理财习惯往往能受用一生。
+
+UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的踊跃参加感到高兴，并指学生懂得如何储蓄、明智消费和提前规划，则能为他们打下稳固的基础。
+
+保诚加强理财知识的努力不仅限于大会，今年10月，保诚马来西亚推出理财教育平台Levela，协助年轻马来西亚人培养实用的理财技能，建立财务信心。
+
+文告说，通过 Levela、青年理财嘉年华（YFC）及其他理财教育计划，保诚持续协助年轻马来西亚人建立知识与习惯，终身都能做出更好的理财决定。
+
+“保诚希望鼓励年轻人及早建立理财基础，让他们更有信心地管理当下的财务，同时为自己和所爱的人逐步实现理想的未来。”
+
+本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
+
+標籤：携手UNIMAS办青年理财嘉年华 · 保诚：助年轻人提升理财能力、news malaysia
 
 
 ---
-### 能源部：1月1日起家庭用户优先享低成本电力
+### 反贪会延扣董事经理·助查肥料供应延误案
 
-*2026-12-24 16:24｜BERNAMA*
+*2026-09-13 16:21｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"></div>
 
-（布城24日马新社讯）自2027年1月1日起，马来西亚半岛的家庭电力用户将优先享有低成本发电资源，以减轻全球燃料价格波动对家庭电费的影响，从而缓解人民的生活成本压力。
+（亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
 
-能源及水务转型部今天发文告说，这项措施将通过分组自动燃料调整机制（AFA）落实，以确保发电成本分摊更加公平、透明和永续。
+据反贪会消息人士透露，亚罗士打推事庭推事艾丽雅娜今早批准反贪会的申请，延扣这名30岁左右的嫌犯4天，直至9月16日。
 
-能源部指出，新机制是在现有AFA的基础上加以改善，根据4类用户的发电成本，每月进行燃料成本分摊。
+这名男子于昨日下午约2时30分，到吉打反贪会办公室录供时被捕。
 
-上述4类用户分别为第一组（T1）家庭用户、第二组（T2）低压（LV）非家庭用户、第三组（T3）中压（MV）和高压（HV）非家庭用户，以及第四组（T4）超高压（UHV）非家庭用户。
+本案援引2009年反贪会法令第18条文（提交虚假索赔或虚假申报）展开调查。
 
-“通过新架构，第一组家庭用户将优先享有低成本发电资源，而第二至第四组非家庭用户的AFA幅度，则将反映各自用户类别所分摊的发电成本。”
+随着马来西亚稻农兄弟会（PeSAWAH）于8月26日针对肥料供应延误提出投诉，反贪会已立案展开调查。
 
-能源部说，政府也为家庭用户设定保护上限和额外保障措施，以降低当前全球供应危机所带来的风险，相关详情将在近期公布。
+肥料供应延误被指已影响慕达农业发展机构（MADA）辖下占地10万公顷地区的稻农需求。
 
-该部说，落实上述机制也兼顾国内业界竞争力和投资环境，并确保电力供应安全、电网系统稳定，以及成本制定的透明度，从而支持国家经济增长和发展。
+標籤：反贪会延扣董事经理·助查肥料供应延误案、news malaysia
 
-能源部将联同能源委员会（ST）和国家能源公司（TNB），分阶段展开宣传和说明会，确保用户了解新的调整方式，以及对各自电费账单所带来的影响。
 
-该部指出，政府也将继续密切关注全球燃料价格走势和对电力供应成本的影响，以确保人民、业界和国家经济的利益始终受到保障。
+---
+### 胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】
 
-標籤：能源部：1月1日起家庭用户优先享低成本电力、news malaysia
+*2026-09-14 09:14｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"></div>
+
+（布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
+
+他今天发文告说，反贪会关注首相拿督斯里安华在上周五，提到修宪增加沙巴和砂拉越国会议席建议的言论。
+
+他指出，日后增加国席的话，也将把大马半岛选区纳入考量，并以沙巴和砂拉越代表比例从目前的情况进一步提高为原则。
+
+“在这3个研究单位选区划分的背景之下，选委会将胥视修宪情况进行选区重划的研究。”
+
+南兰也说，当官方决定出炉及有可对外公布的进展后，选委会将作进一步解释。
+
+安华在上周五说，政府同意提高沙巴和砂拉越国会议员的代表比例，以符合1963年马来西亚协议（MA63）的精神，而这项议决需修宪。
+
+標籤：胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】、news malaysia
+
+
+---
+### 飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗
+
+*2026-09-13 15:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"></div>
+
+（哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
+
+这4家机构分别是大马皇家警察、大马皇家空军、大马海事执法机构，以及大马消拯局。
+
+卫生部长拿督斯里祖基菲里阿末博士说，在涉及飞行医生服务直升机事故的调查完成之前，将暂时采用上述服务。
+
+“目前启动的替代方案之一，是寻求消拯局通过空中紧急医疗救援服务（EMARS）提供协助。
+
+“我之前已在文告提到，我们已经启动相关措施，并采取其他可行方案或替代方式。”
+
+他今日在彭加兰仄巴的阿尔卡罗马清真寺，陪同护送“飞行医生”直升机事故罹难者之一艾努医生的遗体后，对记者这么说。
+
+他说，卫生部不能让有关服务中断太久，也会进一步加强安全措施。
+
+“卫生部目前正等待有关当局的调查结果，之后才决定下一步行动，以进一步强化安全措施，并恢复飞行医生服务的营运。
+
+“旗下共有7支飞行医生服务团队，为约1万4000至1万5000名一般交通路线难以到达的内陆地区居民提供服务。”
+
+另一方面，卫生总监拿督马哈达说，卫生部将按照卫生部长的指示，评估并重新检讨飞行医生服务所有相关合约。
+
+不过，他拒绝置评涉事直升机被指机龄已高的说法，并表明应交由负责调查事故的民航管理局（CAAM）处理。
+
+他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说，飞行医生服务医护人员目前每趟任务可获得30令吉津贴，也将纳入本次检讨范围。
+
+卫生部在该直升机事故发生后，随即宣布暂缓飞行医生服务，以便全面评估该服务的安全与营运机制。
+
+有关评估将涵盖飞行医生服务的整体服务框架，包括合约、治理、运作安全、服务覆盖需求，以及现有服务模式的成效。
+
+標籤：飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗、news malaysia
+
+
+---
+### 房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准
+
+*2026-09-13 13:27｜BERNAMA*
+
+房地部拨642万推环境卫生运动 · 艾曼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75"></div>
+
+（甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
+
+房地部副部长拿督艾曼阿蒂拉说，这笔通过地方政府局发放的拨款用于提升公共设备，以及提高社区环境清洁和卫生标准。
+
+“环境卫生不仅与清洁有关，同时与人民的健康、安全和生活质量具直接关系。
+
+“有鉴于此，在打造清洁、健康和安全的环境方面，需要地方政府持续采取行动和整个社区的合作，令清洁成为共同责任。”
+
+她今天在2026年全国世界环境卫生日庆典开幕礼暨地方政府大会闭幕仪式致词时，这么说。
+
+艾曼阿蒂拉说，房地部通过地方政府局和健康大马国家议程（ANMS）拨款，在今年把推行环境卫生运动的拨款增至106万令吉，去年的拨款为86万令吉。
+
+她指出，增加拨款之举反映政府致力于增强地方政府能力，在基层推行具高影响力的计划。
+
+她也说，今年房地部环境卫生运动从原有的6个次计划扩大至8个，新增“苍蝇滋生管控运动”和“清洁夜市运动”。
+
+另外6个运动分别是预防骨痛热症运动、灭鼠运动、清洁食肆运动、清洁巴刹运动、“BMW”地方政府清洁公厕运动，以及流浪动物管理运动。
+
+標籤：房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准、news malaysia
+
+
+---
+### 医保涨或致政府医院病患增·卫生部持续规划和预测应对
+
+*2026-09-13 17:57｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75"></div>
+
+（乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
+
+卫生总监拿督马哈达说，有关规划和预测是公共医疗领域日常和长期规划的一部分，其中也包括评估财政需求，以应对医疗服务需求的变化。
+
+他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说：“在医疗服务方面，尤其是公共医疗领域，无论是日常还是未来规划，我们都会预测可能出现的情况等等。
+
+“这些预测是制定规划，以及政府提供财政支持的依据之一，以确保妥善应付医疗服务需求，政府也会以此为根据，在财政等方面给予相应支持。”
+
+他是回应媒体引述KSI亚太策略研究院主席丹斯里杨元庆指出，医疗保险费用每年上涨高至20%的情况令人担忧，必须受到严正关注，以免进一步加重人民的经济负担。
+
+杨元庆指出，这个涨幅比私人医疗领域逐年调高的收费更为显著，不仅对病患和公众造成压力，也会增加政府在医疗拨款方面的负担。
+
+马哈达说，卫生部也关注到医保费用被指每年涨幅高达两成的问题，因为这可能加重人民负担，并影响公众对公共医疗服务的使用需求。
+
+他说，卫生部目前正与财政部通过跨部门联合委员会合作研究该问题，包括政府通过基本医疗及健康保险与伊斯兰保险计划“Medi-Asas”所采取的措施。
+
+Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保障。
+
+“至于保险等事务，主要涉及其他负责监管保费等方面的机构。因此，正如我刚才一开始所说，这类问题涉及其他机构，而我们也已经与相关机构展开合作，以处理相关事项。”
+
+標籤：医保涨或致政府医院病患增·卫生部持续规划和预测应对、news malaysia
+
+
+---
+### 环境局名义信函文件·非官方渠道发出无效
+
+*2026-09-13 18:52｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75"></div>
+
+（布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
+
+环境局指出，近期社交媒体流传多项相关事件，媒体也报道有人滥用环境局名称、官员姓名和资料进行预订与采购事务，包括据报道发生在吉隆坡的案件，因此阐明此事。
+
+“环境局不允许任何人在未经授权的情况下使用本局官员的姓名、职务或资料，因为这可能误导公众和利益相关方，并有损本局的公信力与廉正。”
+
+环境局今日发文告严正否认该局和官员涉及任何由其他人士冒用该局官员姓名、职务或身份进行的预订、采购、委任供应商或任何采购交易的行为。
+
+文告说，该局严正看待此事，已向警方报案要求展开进一步调查，并将全力配合调查，并确保依法处理此事。
+
+“环境局的一切公务，包括采购和供应商委任事宜，都必须按照规定的方式、程序和官方渠道进行。”
+
+环境局指出，任何人士若对使用环境局名义发出的信函或文件的真实性存有疑问，受促通过官方渠道直接向环境局求证。
+
+標籤：环境局名义信函文件·非官方渠道发出无效、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体今早移交家属
+
+*2026-09-13 11:03｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"></div>
+
+（吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
+
+他今天发文告说，卫生部在警方和大马化学局正式鉴定罹难者身份后，协调把遗体运往各个安葬地点。
+
+他指出，艾努医生遗体将通过大马皇家空军专机从美里运往吉兰丹哥打峇鲁，并安葬在彭加兰芝柏里格德柏穆斯林墓园。
+
+他说，护士黛布拉遗体则将通过飞机从美里运往古晋，于周一（14日）在甘榜瑟玛当下葬；护士洁西巴雅遗体也将于今天从美里医院运回家，葬礼将于周一在蓝卑尔婆罗洲福音墓园。
+
+他也说，助理医疗官亚历克森遗体将于今天从美里医院运回家，并在周二（15日）葬于蓝卑尔圣公会墓园。
+
+“机师再诺遗体将通过马航的航班从美里运往吉隆坡国际机场第一航厦，下葬于森美兰新那旺Forest Height墓园。”
+
+祖基菲里感谢大马武装部队提供大马皇家空军后勤设备，把罹难者遗体运回半岛。
+
+他也向警方、大马化学局、消拯局、砂拉越伊斯兰宗教局（JAIS）、美里医院管理层，以及所有参与搜救行动至处理遗体事务的相关机构致以谢意。
+
+他强调，随着飞行医生服务暂时停止，以展开调查、审查及全面评估，卫生部继续加强与消拯局的战略合作，以支持紧急医疗后送（MEDEVAC）行动顺利进行。
+
+他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
+
+標籤：飞医直升机事故：5罹难者遗体今早移交家属、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体移交家属 【视频】
+
+*2026-09-14 09:15｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
+
+（美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
+
+砂拉越警察总监拿督莫哈末再纳指出，随着移交程序完成，接下来的事宜包括将遗体运返家乡，将由家属通过相关方协助处理。
+
+“……我们已将所有遇难者（遗体）移交给家属，以进行后续安排。”
+
+他今日在美里医院对记者说，将根据各家庭的需求安排航班，部分遗体预计明日运返。
+
+“部分家属可能会选择商业航班，至于其他航班安排，则视实际安排而定。”
+
+他提到，警方也已完成罹难者个人物品的辨认程序，以移交予家属。
+
+莫哈末再纳说，空难调查局（BSKU）目前正持续调查事故真正肈因。
+
+执行飞医服务的直升机周二在弄勒浪坠毁，机上5人全数罹难。
+
+標籤：飞医直升机事故：5罹难者遗体移交家属 【视频】、news malaysia
+
+
+---
+### 公开面试直接登门方式招募·公服委会填补逾千护士空缺
+
+*2026-09-12 18:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75"></div>
+
+（江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
+
+公服委会主席拿督斯里阿末再拉尼指出，这项措施是该委员会应对关键职位人力需求所采取的即时行动之一，尤其是在医疗领域需求甚高的护士职位。
+
+“截至目前，我们需要大约1400多名护士，已填补逾1000个职位，所以还有数百名护士需要尽快填补。”
+
+他今日为公服委会乌鲁芝宁（Ulu Chenein）原住民村昌明领养村项目主持移交仪式主后说，这项工作会持续进行，因为部分护士也需要接受培训，而培训需要一定时间。
+
+阿末再拉尼说，自今年初，公服委会已通过在全国举办的多场职业嘉年华，推行公开面试及“直接登门”方式，以让更多符合资格的青年有机会加入公共服务。
+
+他提到，持有护理文凭的求职者可直接到场参加面试，而尚未在线上提交申请者，也可在面试中心完成公服委会申请手续后，再参加面试。
+
+“这也是我们加快程序而采取的一项突破性措施。如果采用一般程序，有时可能会出现延误问题。除了护士职位，公服委会也着重填补其他需要紧急招募的关键职位，包括公共卫生助理（PKA）。
+
+“护士职位的需求非常高，尤其是随着医疗保健业在我国变得日益重要。我们的目标通常是将护士（招进）公共领域，因为私人领域提供的待遇可能更好，导致相当一部分护士选择加入私人领域，而不是成为公务员。”
+
+此外，兼任司法及法律服务委员会（SPKP）主席的阿末再拉尼说，政府不会阻止公务员在合约期满后寻找更好的就业机会，而公服委会将通过持续招募新人才，确保落实接替人力计划。
+
+“他们在受委任时，确实是有规定的合约（期限），但合约期满后，他们便享有自由。我们不能阻止任何有意谋取更好就业机会的政府官员。
+
+“我们相信接替人力计划非常重要，因此会寻找培训新人的方式。我相信，如果我们走进玲珑芝宁垦殖区等甘榜，就能找到有意加入这项服务的青年。”
+
+標籤：公开面试直接登门方式招募·公服委会填补逾千护士空缺、news malaysia
+
+
+---
+### 安华：国家不应为还债牺牲民祉
+
+*2026-09-13 18:52｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75"></div>
+
+（新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
+
+“许多发展中国家正面对债务困境，或面临严重的债务风险，其中一些国家支付的债务利息甚至高于用于青年教育或照顾病患的开销。
+
+“任何国家都不应被迫在履行还债义务与履行对人民的责任之间作出选择。”
+
+他于今天闭幕的第18届金砖国家（BRICS）领导人峰会上，发表题为“塑造包容性全球增长的未来”的国家声明时这么说。
+
+安华指出，融资机制必须切合实际需求，并强调满足基本需求和提供公共产品的前提是，不应该导致国家陷入不可持续的债务陷阱。
+
+他也强调，在健全和永续的条件下，商业资本能够发挥重要作用，并呼吁推动新开发银行（New Development Bank）、本币结算机制，以及发挥伊斯兰资本市场潜力等倡议取得进展。
+
+安华促请各国采取具体行动，消除不公平贸易做法，并分享发展经验，同时加强技术合作，以及在半导体和人工智能（AI）等新兴领域提供培训。
+
+谈到绿色转型时，他说，各国应根据自身情况和发展阶段，以不同速度和路径推进转型。
+
+“作为我国转型进程的一部分，我们需要投资碳捕集、利用与封存（CCUS）等技术。”
+
+安华也形容金砖国家机制具有“关键的地缘经济优势”，并指出其庞大的综合市场可为贸易多元化创造机会，同时协助成员经济体减少对传统西方市场的过度依赖。
+
+“通过创造协同效应，并加以发掘和充分利用，将成为推动经济增长与共享繁荣的动力。”
+
+至于西亚局势，安华指出，当战争正在推高能源价格，并威胁各国经济所依赖的海上航道之际，就无法真正讨论包容性增长与繁荣。
+
+“马来西亚的立场明确。国家主权必须受到尊重，平民须受到保护，而全球经济的命脉不应沦为战场。
+
+“那些最有能力影响局势发展的国家，尤其肩负防止局势进一步升级的责任。”
+
+安华说，大马希望金砖国家能明确表态“占领、定居殖民主义，甚至更确切地说‘定居者恐怖主义’，都不应成为任何人的宿命；生命的价值不应因身处何地而有所不同。”
+
+他指出，金砖国家机制能为各国提供更多选项，并增强各国塑造周边世界的能力，但他强调，影响力本身并非最终目的。
+
+“对大马而言，战略自主意味着拥有选择自身道路的自由，并在关键时刻有勇气坚持自己的选择。作为金砖国家伙伴国，大马希望本着这个精神做出贡献。”
+
+標籤：安华：国家不应为还债牺牲民祉、news malaysia
+
+
+---
+### 安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖
+
+*2026-09-13 17:06｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"></div>
+
+（新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
+
+载送安华的专机于当地时间下午2时15分（大马时间下午4时45分）从新德里巴拉姆空军基地起飞，前往喀拉拉邦的科泽科德。
+
+在这座沿海城镇，安华将与印度大宗教司谢赫阿布巴会晤，就社区发展、教育提升及宗教间和谐交流看法。
+
+此外，首相也计划会见喀拉拉邦首席部长萨迪山及邦长阿勒卡。
+
+標籤：安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖、news malaysia
+
+
+---
+### “Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及
+
+*2026-09-13 15:56｜BERNAMA*
+
+“Virgo Transport 8”客船失联 · 外交部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F26b7c351e801802331c3be31eb9cfe3f6899b9eab3039&q=75"></div>
+
+（吉隆坡13日马新社讯）大马外交部没接获任何有关大马人涉及“Virgo Transport 8”号客船在爪哇海域失联事件的信息。
+
+外交部发文告说，该部关注关于这艘客船的报道，并与印尼相关当局保持联系，以获取官方乘客名单及有关事件的进一步核实信息。
+
+“在这初步阶段，外交部没接获任何信息显示有大马公民涉及其中。”
+
+外交部提到，大马驻雅加达大使馆与印尼有关当局保持联系，以核实乘客信息及获取最新进展。
+
+该部也劝请身处印尼，或前往印尼的大马公民遵守当地有关当局发布的任何指示，并鼓励大马公民通过 e-Konsular网站 https://ekonsular.kln.gov.my 登记，并确保联络资料保持最新，以便在必要时得以联系及获领事协助。
+
+若欲提供相关信息或寻求领事协助，可致电大马驻雅加达大使馆，电话号码为+62 21 522 4947；若在非办公时间寻求协助，大马公民可拨打大使馆紧急求助热线+62 813 8081 3036。
+
+另外，大马公民也可通过发送电邮至 mwjakarta@kln.gov.my 联络大使馆。
+
+根据媒体报道，印尼有关当局称载有243名乘客的“Virgo Transport 8”号客船于星期天凌晨在爪哇海域失联，其中103人获救，1人死亡，其余人士仍失联。
+
+標籤：“Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及、news malaysia
 
 
 ---
@@ -570,13 +894,13 @@ Left and right controls
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d2499d54f1257731e0c8b375c89c906d6b29211532b24?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -626,7 +950,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -670,7 +994,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -712,7 +1036,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -766,7 +1090,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -800,7 +1124,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -830,7 +1154,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -865,54 +1189,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
-
-
----
-### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
-
-*2026-12-14 19:57｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
-
-（雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
-
-印尼国家警察总长苏尤迪阿里奥将军指出，这两个集团涉嫌与马来西亚的毒品供应商有关联，警方也已确认一名化名“G”的大马公民，怀疑他向东爪哇的集团供应冰毒。
-
-他今日召开记者会说，警方在上述行动中一共逮捕30名嫌犯，当中没有一名是大马人，另外也起获涉嫌用以洗黑钱活动的资产。
-
-他说，这两个集团分别在东爪哇省和东加里曼丹省运作，多年来建立有系统的毒品贩运及财务管理网络，调查也显示，警方人员可能涉及其中。
-
-他说，印尼警方一直与大马警方展开联合行动及交换情报，包括有关往返印尼或大马的嫌犯资料，这反映两国执法机构之间的良好关系。
-
-他说，在持续进行的跨境合作框架下，印尼警方预计将在大马警方代表团近期访问印尼期间，与大马皇家警察部队讨论这两个集团，以及另一起与毒品有关的案件。
-
-警方也在记者会上安排嫌犯露面，包括涉嫌为东加里曼丹毒枭的莫哈末法杜拉曼，以及展示各类起获的资产。
-
-在30名嫌犯中，26人涉及法杜拉曼的贩毒网络，其中包括数名囚犯；另有4人因涉及东爪哇的贩毒集团而被捕。
-
-自警方周六宣布捣破上述集团以来，涉及法杜拉曼网络的嫌犯人数，已从22人增加至26人。
-
-单单是从法杜拉曼网络起获的资产，就包括22辆汽车、7辆摩托车、重型机械、位于旅游胜地峇厘岛的一栋别墅、28亿8000万印尼盾（65万2464令吉）现金、1000美元（4174令吉）及4公斤黄金。
-
-苏尤迪说，相信大部分毒品已被分销，销售所得则转化为资产，这是大型毒品贩运集团的特征。
-
-提到东爪哇的贩毒集团，他说，该集团涉嫌由马都拉岛邦卡兰的一名村长幕后操纵，并利用一家铁材贸易公司作为非法活动的掩护。
-
-他说，在2018至2025年期间，通过该公司银行账户进行的交易额高达1兆5700亿印尼盾（约3亿5568万令吉），这些资金就这样与商业收入混合，使其看起来像是合法收益。
-
-他还说，当局援引洗黑钱相关的法律条文，起获价值4000亿印尼盾（9062万令吉）的资产。
-
-另外，苏尤迪说，相信东加里曼丹的贩毒集团在2022至2026年8月期间分销了1.68吨冰毒，在2020至2026年期间的金融交易额，则高达2兆9500亿印尼盾（6亿6832万令吉）。
-
-他说，法杜拉曼于2016年开始担任停车场看守员，之后涉嫌在该省首府沙马林达设立6个毒品分销中心，该集团每月拨出1亿5000万印尼盾（3万3983令吉）分发给当地居民，相信是为了在当地社区建立影响力。
-
-“有些人把法杜拉曼视为罗宾汉式人物，因为他向居民分发钱财，但这种看法是错误的。他分发的钱来自毒品活动，而这些活动正在摧毁居民本身的健康、未来和家庭。”
-
-调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
-
-苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
-
-標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
 ---
@@ -1045,6 +1321,42 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
+
+
+---
+### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
+
+*2026-12-11 12:47｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+
+（布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
+
+安华今日与拉赫蒙召开联合记者会时说，拉赫蒙提醒他，本身已三度访马，而大马至今尚未回访这个中亚国家。
+
+“所以，作为朋友、作为兄弟，我当然欣然接受邀请，也会尽量安排在明年初访问塔吉克这个伟大的国家。”
+
+安华指出，塔吉克在伊斯兰文明中占有独特地位，历史上对知识、文化及学术发展作出重大贡献，也曾涌现多名杰出的伊斯兰学者。
+
+“如今，我认为这对大马具有战略意义，也将惠及两国。”
+
+较早前，拉赫蒙在首相署出席官方欢迎仪式，为其为期3天的正式访马行程揭开序幕。
+
+这是拉赫蒙第3度访马，他于2003年来马展开工作访问，并于2014年对我国展开国事访问。
+
+2025年，马来西亚与塔吉克斯坦的双边贸易总额增至7200万令吉（1690万美元）。
+
+大马对塔吉克斯坦的出口总额为7190万令吉（1690万美元），进口额则为10万令吉（3万1000美元）。
+
+主要出口项目包括棕油及棕油类农产品、可可制品、木制家具，以及法定纸币印制服务。
+
+塔吉克是大马在全球范围内的第151大贸易伙伴，同时也是大马在中亚地区的第5大贸易伙伴、出口目的地及进口来源地。
+
+另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
+
+出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
+
+標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
 
 ---
@@ -1243,91 +1555,3 @@ Multiverse Computing
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
-
-
----
-### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
-
-*2026-12-18 11:14｜BERNAMA*
-
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
-
-阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
-
-一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
-
-贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
-
-特邀演讲嘉宾、Circle 首席经济学家兼研究主管 Gordon Liao 博士登台，带来广博的学术与金融专业积淀。他拥有 Harvard University 经济学博士学位，曾任 US Federal Reserve 高级经济学家。
-
-Golden Falcon Awards
-
-GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉包括 Global Market Expansion Award、Enduring Partnership Award 和 Innovation Excellence Award。Mohammad Hewad 荣膺 Strategic Partner of the Year，并获颁一辆 Tesla Model 3。
-
-GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
-
-当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
-
-Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
-
-GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
-
-场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
-
-电子邮箱： marketing@gtcfx.com
-
-网站： https://www.gtcfx.com/en-intl
-
-SOURCE: GTC Global Trade Capital Co. Limited
-
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-標籤：表彰年度成就、news malaysia
-
-
----
-### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
-
-*2026-12-17 19:16｜BERNAMA*
-
-AWING 深耕越南十年后战略焕新，推出
-
-越南河内, Dec 17 (Bernama) -- 在进入越南市场十年之际，Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 正式发布全新品牌定位：“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），并同步推出由四大商业解决方案与两大技术平台构成的六大解决方案生态体系。这套生态体系旨在增强消费者互动、优化营销活动，同时推动业务增长。
-
-如今，企业越来越希望根据消费者的实际行为触达他们，因此，把数字化数据与真实世界触点打通，已成为一项关键竞争优势。品牌既要触达合适的受众，也要读懂消费者所处的具体情境，并把每一次互动转化为可衡量的业务成果。
-
-面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
-
-AWING 的生态体系由四大商业解决方案构成：
-
-標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
-
-
----
-### 国际关注度大幅攀升，昭示阿根廷新机遇
-
-*2026-12-17 11:26｜BERNAMA*
-
-伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
-
-该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
-
-Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
-
-更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
-
-根据 UBS Billionaire Ambitions Report 2026 ，全球亿万富豪财富达 19.7 万亿美元，同比增长近 25%，其中逾三分之二由白手起家的亿万富豪持有。与此同时， Cerulli Associates 预计，到 2048 年，美国将有 124 万亿美元财富转移给继承人和慈善机构，预示着私人财富的归属与管理方式将发生深刻的代际变化。
-
-Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante 认为，这一机遇远不止于任何单一投资途径。“阿根廷的机遇不只是吸引投资，而是吸引投资者——以及可能随之而来的企业、人脉和机遇。真正的竞争在于争取投资者更长期的投入，而这有赖于可预期的规则、可信的机构，以及能让企业家创办并发展壮大企业的环境。”他指出。
-
-阿根廷在农业、能源、关键矿产、科技和创业人才方面具备优势。Henley 的 Global Wealth Mobility Framework 从 12 个维度评估目的地吸引力，也说明了税收与监管的可预期性、资本流动性、可信赖的本地合作伙伴以及对落实执行的信心为何与任何单项投资激励同样重要。
-
-国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
-
-Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
-
-布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
-
-SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia

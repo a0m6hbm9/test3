@@ -238,7 +238,7 @@
 
 南投的山頂會當種檨仔，台中的摩天嶺海拔倚欲1000公尺，遮毋但種柿仔，嘛會當種菝仔；菝仔佮柿仔種做伙，兩个閣通合作來共生。氣候咧變化，台灣果子的產地嘛咧改變，農友是愛用頭殼佮勇氣，來佮天公伯仔拚輸贏。
 
-<div align="center"><img src="https://i0.wp.com/storage.googleapis.com/prod_taigitv_org_tw/storage/api-news/December2026/1797930860396_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>公視台語台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstorage.googleapis.com%2Fprod_taigitv_org_tw%2Fstorage%2Fapi-news%2FDecember2026%2F1797930860396_0.jpg&q=75"></div><p align="center"><em>公視台語台</em></p>
 
 食袂了的就提去飼豬，這佇過去是誠四常的代誌。台灣有超過一半的油潘，攏是靠豬仔來消化，猶毋過2025年10月，台中爆發台灣頭一件的非洲豬災案例，所以暫停用潘來飼豬，原底靠豬仔來處理的校園油潘，煞毋知欲載對佗位去。
 

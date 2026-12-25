@@ -1,3 +1,27 @@
+### Chilly Christmas as HK sees third cold spell of year
+
+*2026-12-25 17:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"></div>
+
+Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees. Photo: RTHK
+
+The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than yesterday. People have been advised to brace for stronger winds from the north as the weather turns colder. Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees with severe cold over parts of the New Territories and on high ground. On Sunday, the urban minimum is forecast to fall to about nine degrees. The warning marks the city's third cold-weather alert this winter with the weather agency urging the public to prepare for the chill ahead. "People are advised to put on warm clothes and ensure adequate indoor ventilation," the weather forecaster said. Temperatures are expected to rebound by the middle of next week, with highs forecast to reach 23 degrees.
+
+
+---
+### Mainland markets, Nikkei retreat as chip hit looks set
+
+*2026-12-25 16:30*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_1_20261225162009.jpg&q=75"></div>
+
+The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
+
+Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week – their worst week in two months – as the prospect of tighter US curbs on China's access to advanced AI chips and chipmaking equipment dampened risk appetite. China's blue-chip CSI300 index finished down 0.7 percent, near an 18-month low. The Shanghai Composite Index also ended almost 26 points, or 0.7 percent lower, at 3,557. The Shenzhen Component Index was 168 points, or 1.6 percent, off the mark at 10,310 while the ChiNext was 48 points, or 2.18 percent, down at 2,189. US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world's two biggest economies. The target of the US curbs has extended from chips to chipmaking equipment, which could make the use of computing power more costly in China and hamper growth in the country's chipmaking capacity, Huatai Securities said in a note. "Although the curbs could create long-term opportunities for domestic makers of semiconductor equipments, we're cautious in the short term," the brokerage said, advising investors to closely watch for changes in local chipmaking capital spending and orders. An index tracking China's listed chipmaking material and equipment makers slumped five percent, while China's chip and AI stocks also tumbled. Bucking the trend, stocks in China's rare earth sector gained. Sources have said Beijing is considering broad new rare earth export restrictions in retaliation for sweeping US chip restrictions. China's media, IT and consumer electronics stocks were also among the biggest losers on Friday. In Tokyo, the Nikkei ended the day down 370 points, or 0.6 percent, at 60,245 while the broader Topix fell 14 points, or 0.4 percent, to 3,910.96. AI heavyweights Advantest, Tokyo Electron and SoftBank Group together shaved 265 points off the Nikkei, accounting for the bulk of the index's decline. Of the Nikkei's 225 components, 134 declined, 88 advanced and three were unchanged. For the week, the Nikkei declined 0.4 percent while the Topix added 1.7 percent. (Agencies)
+
+
+---
 ### CE pledges stronger childcare and youth support
 
 *2026-12-25 16:25*
@@ -51,10 +75,6 @@ Three men have been arrested on suspicion of drink driving in a three-day police
 ### Visitors take stricter Po Pin Chau rules in stride
 
 *2026-12-25 15:06*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882829_1_20261225150636.jpg&q=75"></div>
-
-A sign lays out the way ahead for Po Pin Chau bookings. File photo: RTHK
 
 Hikers have flocked to Po Pin Chau in Sai Kung on Christmas Day as phase two of the reservation system kicks off with the introduction of a no-show penalty that bars offenders from making bookings for six months. Under the latest regulations, the window for penalty-free cancellations has also been eased from 48 hours to 24 hours before the reserved time slot. A Guangzhou visitor at the site said the penalty should prove effective in deterring people from making reservations without a firm desire to follow through on the appointment. "I think it's fine, okay enough, because in a way, the longer the penalty, the more visitors will want to follow the rules. If I'm not going, I can cancel in advance too." Chan, a visitor from Wuhan, suggested an allowance for rebookings be made in the event of bad weather. "I think the authorities could also offer a 24-hour advance [option] – for example, due to weather or force majeure – so if someone misses a booking, they'd get a second chance, a chance to rebook." Looking ahead to potential booking fees, one visitor said a rate under HK$100 would be reasonable. "I think maybe charging 50 to 100 dollars… to make sure people really need it before making a reservation," said the visitor, Leung.
 
@@ -1203,27 +1223,3 @@ A catering-sector representative said on Tuesday more people are opting for hot 
 Inbound peak travel is expected on Sunday afternoon and evening. File photo: Reuters
 
 MTR train services will be enhanced over Christmas to cope with an expected surge in cross-boundary travellers, with the interdepartmental working group on festival arrangements announcing extra capacity across land transport links ahead of the holiday. The working group, led by Chief Secretary Eric Chan, said the Transport Department has been steering local and cross-boundary public transport operators to step up services before and after the Christmas holiday. That includes extra East Rail line trips between Admiralty and Lo Wu/Lok Ma Chau stations at different times based on passenger demand, and additional daily short-haul trips on the Guangzhou-Shenzhen-Hong Kong Express Rail Link between West Kowloon and Futian stations. Other cross-boundary links are also being boosted, it said. The frequency of the Hong Kong-Zhuhai-Macao Bridge shuttle bus, known as the Gold Bus, will be increased to an average of about one minute during peak hours. Cross-boundary coach services will be strengthened, and the frequency of local franchised bus B routes connecting land boundary control points will be raised beyond the normal weekend level. Operators will arrange additional vehicles and manpower to meet demand, the government said. Authorities said passenger and vehicle traffic at land control points will rise significantly before and after the holiday, especially with an inbound peak expected on Sunday afternoon and evening, when waiting times for public transport will be longer. Travellers are urged to plan their trips early, allow sufficient travelling time, avoid peak hours as far as possible, and choose suitable control points according to their needs. Motorists were also warned that the temporary link bridge connecting the HZMB Zhuhai port and Qinglu South Road has been closed to all traffic while traffic at the Zhuhai crossing and nearby roads has become very busy during holiday peaks, so they should use public transport where possible. Special traffic arrangements may be implemented at Shenzhen Bay port and Huanggang port subject to actual conditions, and cross-boundary cars may face longer waits, authorities said.
-
-
----
-### Woman dies, four injured in Lantau traffic accident
-
-*2026-12-22 11:03*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882434_3_20261222113109.jpg&q=75"></div>
-
-A photo posted online shows that the apparent collision left the light goods vehicle heavily damaged and lying on its side. after the accident on Tung Chung Road.
-
-A woman died and four others were injured after two vehicles collided near Pak Kung Au on Tung Chung Road on Tuesday morning. The crash happened at around 8am, with photos showing one of the vehicles, a car, had crashed into a hillside while the other, a light goods vehicle, had overturned and was severely damaged. Police said a female passenger in the light goods vehicle died after being taken to North Lantau Hospital. Another passenger and the driver of the light goods vehicle – along with the driver and a passenger in the private car – were also injured.
-
-
----
-### HK stocks open down as US chip controls bite region
-
-*2026-12-22 10:52*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882432_1_20261222103710.jpg&q=75"></div>
-
-The Hang Seng Index started trading for Tuesday down 18 points, a loss of 0.08 percent, at 22,196. File photo: Reuters
-
-Asian shares weakened on Tuesday as worries about the AI trade returned after the US House of Representatives approved broad chip export-control legislation, while thin trading ahead of the holiday kept moves small. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 18 points, or 0.08 percent, at 22,196 before climbing up to be 113 points higher at one stage in early trading. The tech index fell 16 points, or 0.45 percent, to 3,626 while the China enterprises index was 18 points, or 0.25 percent, lower at 7,584. Up north, the Shanghai Composite Index opened down three points, or 0.11 percent, at 3,620. The Shenzhen Component Index was 22 points, or 0.21 percent, lower at 10,810 while the ChiNext Index fell five points, or 0.22 percent, to 2,360. In Tokyo, the Nikkei started 41 points, or percent, lower at 61,397 before finding its way up to be 121 points higher at one stage before noon. In Seoul, the Kospi opened 28 points, or 0.54 percent, down at 5,261, stayed in loss territory and was 79 points lower at one stage before lunch with losses for index-heavyweight chipmakers such as 2.86 percent for Samsung Electronics and 3.29 percent for SK Hynix. The opening losses came as sentiment towards the AI trade turned jittery again, ignoring a hyperscaler-led rally overnight, after the US House of Representatives approved broad export-control legislation to crack down on Chinese access to sensitive American technology. The legislation would also force allies such as the Netherlands and Japan to adopt tougher export controls or face unilateral US restrictions on their equipment. "The chip restrictions are likely weighing on sentiment. I think the even bigger issue right now is the risk of even tighter, growth-sapping AI regulation coming down the pipeline from what will soon be a Democrat-dominated Congress," said Kyle Rodda, senior financial market analyst at Capital.com. Futures also pointed to some weakness on Wall Street. Nasdaq futures declined 0.1 percent while the S&P 500 futures were also a shade weaker. The safe-haven dollar struggled to extend a rally after the US currency logged an eighth week of gains, its longest winning streak since July 2023, while some investors appeared to be taking profits. The US dollar index, which measures the greenback's performance against a basket of six currencies, last traded 106.15 to pull back from a 21-month high. The core personal consumption expenditures index for November, due on Wednesday, is this week's main US economic focus as traders look for signs of easing inflation. The yield on benchmark 10-year US Treasury notes rose to 5.0196 percent. The two-year note, which rises with traders' expectations of higher Federal Reserve funds rates, rose to 4.8582 percent. (Agencies)

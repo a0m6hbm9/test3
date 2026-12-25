@@ -128,7 +128,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 圖像加註文字， 中國的聖誕節慶祝活動近年屢遭打壓。
 
@@ -148,7 +148,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1821/live/c1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
@@ -160,7 +160,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a151/live/40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa151%2Flive%2F40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
 
 圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
 
@@ -174,7 +174,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbfe/live/d29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbfe%2Flive%2Fd29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
 
 圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
 
@@ -200,7 +200,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e45b/live/8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe45b%2Flive%2F8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp&q=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
 
 聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
 
@@ -214,7 +214,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/477b/live/12be7760-002c-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F477b%2Flive%2F12be7760-002c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
 
 圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
 
@@ -238,8 +238,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
-
 中國上海公布新修訂的出租車 規定 ，首次將計程車與網約車納入同一法規規管，重點清退無證網約車，懲治平台違規派單等行為。
 
 新規定於12月20日實施，引發社會間兩極意見。受網約車競爭影響的出租車司機表示近期日收入破千元人民幣，終於迎來「春天」。但有市民反映叫車相當困難，嚴重影響出行，也有人關注被清退的網約車司機生計。
@@ -248,7 +246,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87bc%2Flive%2F67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
 
 圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -260,9 +258,11 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
 
 圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
 
@@ -280,7 +280,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 但這次政府施加的壓力巨大，已直接影響市場供需，邢麟舟質疑大規模清退的必要性，並推測整治行動或許與地方財政壓力下的收入考量有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7fa2%2Flive%2Feb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
 
 圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
 
@@ -296,7 +296,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F994f%2Flive%2F26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
 
 圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
 
@@ -312,7 +312,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98f5%2Flive%2F58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
 
 圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
 
@@ -336,7 +336,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 上海是中國首個將出租車和網約車納入同一法規管理的省市。姚迪預計，類似的措施日後亦會擴展至其他省市。他指出，隨着市場飽和、監管趨嚴，以及自動駕駛技術發展，未來產業容納新進勞工的空間將會越來越小。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba71%2Flive%2Ffc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
 
 圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
 
@@ -360,7 +360,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw1f64.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 「這份寂靜令我們感到恐懼」：停火帶來的平靜，讓烏克蘭前線城市的居民感到不安。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw1f64.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「這份寂靜令我們感到恐懼」：停火帶來的平靜，讓烏克蘭前線城市的居民感到不安。（英語影片）</em></p>
 
 平安夜（12月24日）早上，俄羅斯與烏克蘭為期兩天的停火協議已生效數小時。
 
@@ -390,7 +390,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 法拉特少校說：「我們在這裡始終保持高度戰備狀態，持續進行監視，並通報敵軍任何集結動向。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>25 歲的少校羅曼·法拉特（Roman Farat）留著極短的金髮，手臂上有刺青；他身穿酒紅色上衣，坐在木桌旁，身處於一間四周掛滿迷彩布的房間內。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3b83%2Flive%2F71de7e80-ffe0-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>25 歲的少校羅曼·法拉特（Roman Farat）留著極短的金髮，手臂上有刺青；他身穿酒紅色上衣，坐在木桌旁，身處於一間四周掛滿迷彩布的房間內。</em></p>
 
 圖像加註文字， 少校法拉特（Farat）不認為停火能帶來持久的和平。
 
@@ -412,7 +412,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 當天較早時，俄羅斯與烏克蘭在白俄羅斯邊境一個過境口岸交換陣亡士兵遺體。基輔的戰俘事務機構表示，251具相信屬於烏克蘭士兵的遺體已運返烏克蘭；白俄羅斯官方媒體則報道，俄羅斯接收了22具遺體。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2526/live/cc9aac20-ffdd-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架裝飾著五彩聖誕燈、紅色飾條與聖誕襪的四輪無人車，停放在戶外潮濕的小徑上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2526%2Flive%2Fcc9aac20-ffdd-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一架裝飾著五彩聖誕燈、紅色飾條與聖誕襪的四輪無人車，停放在戶外潮濕的小徑上。</em></p>
 
 圖像加註文字， 在烏克蘭城市蘇梅（Sumy）——一座時刻籠罩在威脅之下的城市——也能瞥見聖誕氣息；這裡有人將四輪無人車變成了節慶餐車。
 
@@ -442,7 +442,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 至少在這短暫的一刻，蘇梅似乎恢復了和平。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/521a/live/06ea2610-000d-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F521a%2Flive%2F06ea2610-000d-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 標籤：烏克蘭、蘇梅、俄烏戰爭、俄羅斯、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、軍事、防衛戰
 
@@ -454,7 +454,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c80e/live/c8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc80e%2Flive%2Fc8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
 
 圖像來源， Press Association
 
@@ -466,7 +466,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 照片顯示，英王面帶微笑，站在熊熊燃燒的壁爐前，旁邊是一棵掛滿燈飾和金銀絲裝飾的聖誕樹。這裏是海格羅夫宅邸（Highgrove House）的大廳，也是今年聖誕文告的發表地點。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbce3%2Flive%2Fafa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
 
 圖像加註文字， 這張英王在海格羅夫莊園的照片攝於本月較早前，當時正在錄製聖誕節文告。
 
@@ -508,7 +508,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw194v.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國太空總署：聖誕夜太空行走太空人遭遇「反覆出現的問題」。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw194v.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國太空總署：聖誕夜太空行走太空人遭遇「反覆出現的問題」。（英語影片）</em></p>
 
 美國太空總署（NASA；美國國家航空暨太空總署／美國宇航局）確認，國際太空站（International Space Station, ISS）原定於平安夜一場更換故障泵浦的「太空漫步」，最後因一個「挑剔」的接頭而受阻。
 
@@ -518,7 +518,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 NASA任務評論員羅布·納維亞斯（Rob Navias）在直播中說，故障的泵浦「目前處於良好的安全配置」，而太空人在剩餘時間進行了「超前」工作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從國際太空站的外太空拍攝的地球照片，照片中一名太空人正拿著工具對軌道實驗室進行維修。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6f8%2Flive%2F525d6c80-ffd4-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從國際太空站的外太空拍攝的地球照片，照片中一名太空人正拿著工具對軌道實驗室進行維修。</em></p>
 
 NASA太空人阿尼爾·梅農（Anil Menon）與加拿大太空總署太空人約書亞·庫特里克（Joshua Kutryk）是在週四開始直播太空漫步，目標是更換太空站兩個外部冷卻迴路之一。
 
@@ -560,7 +560,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 香港理工大學酒店與旅遊業管理學院副教授李恒云向BBC中文表示，相關標語打卡現象由來已久，難以確定何時開始流行。
 
@@ -570,7 +570,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 推廣深度旅遊的「活現香港」共同創辦人陳智遠也表示，打卡本身是一種中性的旅遊宣傳工具，旅客希望拍照留念亦屬自然。他指出，任何旅遊巿場也要照顧不同需求，有較大的群眾偏好休閒或「不追求深度」的方式旅遊，類似的宣傳方式並非中國獨有，世界各地亦曾出現「I Love（城市名稱）」等類似標語。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/341a/live/32bc23c0-ff85-11f1-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F341a%2Flive%2F32bc23c0-ff85-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。</em></p>
 
 圖像加註文字， 李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。
 
@@ -594,7 +594,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在格魯吉亞首都第比利斯，一名身穿灰色上衣的孕婦坐在光線昏暗的房間內，透過敞開的窗戶向外望。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9c7%2Flive%2F089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯，一名身穿灰色上衣的孕婦坐在光線昏暗的房間內，透過敞開的窗戶向外望。</em></p>
 
 圖像加註文字， 在新法律下，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。
 
@@ -616,7 +616,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 丈夫現在希望將胚胎轉移到鄰國亞美尼亞，但妻子擔心胚胎無法在運送途中存活。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a475/live/5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa475%2Flive%2F5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
 
 圖像加註文字， 格魯吉亞東正教會長期以宗教和道德理由，反對代孕和體外受精（IVF）。
 
@@ -636,7 +636,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 該機構兩名董事因挪用超過75萬美元（525萬元人民幣；2400萬元新台幣）而被判處10年監禁，其中一人是在缺席情況下受審。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0j3xq94.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 俄烏戰爭爆發 ，促使格魯吉亞成為代孕產業新寵。（2024年）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0j3xq94.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 俄烏戰爭爆發 ，促使格魯吉亞成為代孕產業新寵。（2024年）</em></p>
 
 格魯吉亞執政黨「格魯吉亞夢想黨」（Georgian Dream）強調了人口販運、剝削女性及侵害兒童權利的風險。
 
@@ -730,7 +730,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8a56/live/f08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國太空總署錢德拉X射線天文台拍攝的聖誕樹星團（NGC 2264）影像，這片星雲形似一棵掛滿閃爍裝飾品的聖誕樹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8a56%2Flive%2Ff08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國太空總署錢德拉X射線天文台拍攝的聖誕樹星團（NGC 2264）影像，這片星雲形似一棵掛滿閃爍裝飾品的聖誕樹</em></p>
 
 圖像加註文字， 這個宇宙結構以「假色彩」呈現，有助科學家繪製肉眼不可見波長的分布圖。
 
@@ -751,6 +751,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 美國太空總署表示，部分恆星的亮度會周期性變化，而閃爍的規律能提供有關其組成的線索。
 
 該機構補充說：「望遠鏡可以探測到這些亮度變化，但變化幅度太小、速度太慢，無法產生理想的節日閃爍燈光效果。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 美國太空總署每天都會發布一張影像，並表示聖誕節當天的影像將是「雪天使」。
 
@@ -783,6 +785,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 他們的口號「肯德基聖誕」源自美國人聖誕晚餐吃雞的概念。在此之前，日本幾乎沒有慶祝聖誕的傳統。
 
 但這桶炸雞卻成功征服了整個日本。據估計，每年有高達 360 萬個家庭提前預訂，並在取餐當天大排長龍，只為一解聖誕吃炸雞的癮。肯德基在平安夜的銷售額，更會飆升至全年平均水平的約 10 倍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 居住在東京南部郊區的37歲高中教師平井愛（Ai Hirai； 譯音）說，這也是她朋友圈中的常見儀式。
 
@@ -888,13 +892,13 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cc2f/live/229a6900-feb0-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>外賣取餐口前幾位外賣員在拿餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcc2f%2Flive%2F229a6900-feb0-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>外賣取餐口前幾位外賣員在拿餐</em></p>
 
 外賣配送是中國平台經濟迅速擴張下形成的重要就業市場。在當下經濟增長放緩、許多年輕人難以找到穩定工作的背景下，這些工作相對容易進入，為不少人提供了收入來源。
 
@@ -926,7 +930,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 姚迪說，官員或許能夠親身感受到送餐倒數計時帶來的壓力，但他們不太可能在短短兩星期內，弄清楚為甚麼一名經驗豐富、評分出色的外賣員，突然收到較少訂單。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a02c/live/3db13980-feb0-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位睡著的外賣員</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa02c%2Flive%2F3db13980-feb0-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一位睡著的外賣員</em></p>
 
 平台並非沒有回應外界對騎手工作條件的關注。
 
@@ -973,6 +977,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 香港特區政府發言人書面回應BBC中文查詢時稱：「凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。」
 
 美國國務院一名發言人星期三（23日）評論說：「黎先生及其家人已經受夠了苦難，美國敦促當局給予黎先生人道假釋。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 台灣星期四（24日）加入呼籲放人。 行政院長卓榮泰在 Facebook 上發文說 ：「新聞自由、言論自由，是民主社會的核心價值，不應成為入罪的理由。僅因為堅持理念、為自由發聲，就必須承受漫長的牢獄之苦，甚至面臨健康與生命的威脅，這不僅令人不捨，更是對普世人權價值的嚴峻挑戰。」
 
@@ -1250,6 +1256,28 @@ PA Media
 
 
 ---
+### 韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會
+
+*2026-12-25 08:59*
+
+約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pw2xbv.jpg&q=75"></div>
+
+「二、三十歲的人並非不關心政治」，參加遊行的大學生說道。
+
+約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。
+
+主辦方指，來自20多間大學的五千人從新村出發，遊行前往國會。
+
+執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
+
+曹喜大否認有任何不當行為，他目前已被停職，案件將由憲法法院審理。
+
+標籤：韓國、抗議、政治、法律、亞洲
+
+
+---
 ### 從農民工到零零後派對：「殺馬特」為何在中國重新流行？
 
 *2026-12-20 04:02｜何沛芸*
@@ -1328,22 +1356,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 
 ---
-### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-*2026-12-08 05:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
-
-美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
-
-數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
-
-部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
-
-標籤：中國、犯罪、法律、美國
-
-
----
 ### 美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」
 
 *2026-12-24 00:19｜凱蒂·西爾弗（Katie Silver）*
@@ -1366,7 +1378,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
@@ -1742,6 +1754,8 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 
 當他們踏上歸途時，太空人科赫（Christina Koch）向地面任務控制中心傳來這段話：
@@ -1841,6 +1855,8 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 世衛在提供有關這次疫情的資料中表示 ：「目前感染源頭仍未確定，亦尚未發現各病例之間有直接的流行病學關聯。」
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
@@ -3050,7 +3066,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ae21/live/561dfac0-f830-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae21%2Flive%2F561dfac0-f830-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶</em></p>
 
 聖誕節邀請親友到家中聚會，開支可能相當高昂，從準備節日小食和飲品，到烹調豐盛的聖誕大餐，都需要花錢。
 
@@ -3072,7 +3088,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一家人圍坐在餐桌旁，享用聖誕晚餐。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7a6%2Flive%2Fcfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg.webp&q=75"></div><p align="center"><em>一家人圍坐在餐桌旁，享用聖誕晚餐。</em></p>
 
 不過，有些人認為，開口要求親友付錢實在太過分。
 
@@ -3084,7 +3100,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 不過，他指出，重要的是大家事先商定各自負責帶甚麼，因為「沒有人希望為了誰做的乳脂鬆糕（trifle）或聖誕樹幹蛋糕（yule log）最好吃而吵起來」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psk41k.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psk41k.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）</em></p>
 
 如果打算要求客人分擔費用，最好在聖誕節前先商定金額，並請大家把款項轉入你的銀行戶口。這樣便可避免由自己先墊付所有開支，然後等待數個月才能收回款項。
 
@@ -3102,17 +3118,17 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 *2026-12-24 15:06*
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/vjassets/branding/v2/full-width/zhongwen.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>News 中文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fvjassets%2Fbranding%2Fv2%2Ffull-width%2Fzhongwen.png%3Fv%3D1&q=75"></div><p align="center"><em>News 中文</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/960x960/p0pplhf6.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子穿着睡袍躺在床上，一邊吸電子煙，一邊滑手機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F960x960%2Fp0pplhf6.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一名女子穿着睡袍躺在床上，一邊吸電子煙，一邊滑手機</em></p>
 
 「我唯一不吸電子煙的時候，就是電子煙沒電的時候。」查莉（Charley）一邊吸着草莓口味的電子煙，一邊解釋說。「即使那樣，我也可能一邊充電一邊吸。」 四年前，查莉開始吸電子煙，希望藉此「徹底戒掉」她在社交場合偶爾吸的幾根香煙。從那時起，她再也沒有碰過香煙。但如今，取而代之的是色彩鮮艷、味道香甜的電子煙。查莉說，與吸香煙不同，「我不能就這樣把它掐熄，它沒完沒了」。 33歲的查莉來自英格蘭肯特郡梅德斯通（Maidstone, Kent）。自從父親去年因肺癌去世後，她一直嘗試戒掉電子煙。但她說自己已經上癮，要戒掉並不容易。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/720xn/p0ptr0xp.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三段影片並排顯示一名女子吸電子煙的畫面。第一段是她在鏡子前梳頭時吸電子煙，第二段是她穿着睡袍看手機時吸電子煙，第三段是她使用手提電腦工作時吸電子煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0ptr0xp.jpg%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>三段影片並排顯示一名女子吸電子煙的畫面。第一段是她在鏡子前梳頭時吸電子煙，第二段是她穿着睡袍看手機時吸電子煙，第三段是她使用手提電腦工作時吸電子煙。</em></p>
 
 查莉開始發現，跑步時胸口感覺更緊，經常出現令人不適的乾咳，最近還察覺到心臟有輕微的撲動感。除此之外，她身體健康，體能良好，也沒有覺得有必要找醫生檢查，但她開始擔心這些症狀可能與吸電子煙有關。 查莉說：「這些影響確實讓我耿耿於懷。」 一名朋友甚至開玩笑說，她胸口發出的聲音比自己還要糟糕，而這名朋友每天吸20根香煙。 吸電子煙的危害比吸香煙小，但越來越多證據顯示，電子煙並非毫無風險。科學家仍在努力釐清其長期影響的完整程度。 從2027年1月起，英國將禁止向2008年之後出生的人出售任何含煙草的產品，但這不會阻止他們購買電子煙。 大多數電子煙的煙油含有尼古丁（nicotine），以及食用溶劑等化學物質。這些物質承載不同口味，並產生煙霧。 那麼，當我們吸入這些物質時，身體會發生甚麼變化？對於電子煙隨着時間推移對心臟、肺部和大腦造成的影響，我們又了解多少？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pqsw7h.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>查莉（Charley）站在自家花園裏，身穿黑色運動服，望向鏡頭，手持一支電子煙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pqsw7h.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>查莉（Charley）站在自家花園裏，身穿黑色運動服，望向鏡頭，手持一支電子煙</em></p>
 
 當你吸一口電子煙時，電子煙會釋放出含有微小化學物質液滴的氣溶膠（aerosol）。
 
@@ -3132,23 +3148,23 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 查莉完全明白這是甚麼感覺。 她解釋說：「我注意到，吸電子煙越多，我就越依賴它。」每當有事情令她煩躁，她幾乎會不假思索地伸手拿電子煙。 她嘆了口氣說：「然後我就平靜下來。事情不應該是這樣，但現在我就是依賴它。」 很多人都有同樣的經歷。電子煙原本是幫助吸煙者戒掉香煙的短期工具，如今卻成為英國數百萬人的日常習慣。 在英國，你可以合法購買的尼古丁含量最高的電子煙，其尼古丁含量與一包20根裝香煙大致相同，即每毫升20毫克（20mg/ml）。 但這只是一個粗略估算，因為實際攝入量還取決於吸食的頻率、每口吸入的時間、電子煙裝置的類型，以及煙油中的尼古丁含量。 最新數據顯示，目前英國吸電子煙的人當中，超過100萬人從未有定期吸香煙的習慣，儘管政府已明確呼籲：如果你從未吸煙，就不要吸電子煙。 2024年，吸電子煙的人數超越吸香煙的人數，使用電子煙的人達540萬，吸香煙的人則有490萬。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvltyw.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>折線圖顯示英國大不列顛地區16歲及以上成年人吸香煙或電子煙的百分比。吸香煙的比率從2000年的約27%下降至2025年的9%，而吸電子煙的比率則從2014年的約4%上升至2025年的10%。2024年，吸電子煙的比率超越吸香煙的比率。圖表亦註明，2000年代及2010年代推出了反吸煙措施。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvltyw.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>折線圖顯示英國大不列顛地區16歲及以上成年人吸香煙或電子煙的百分比。吸香煙的比率從2000年的約27%下降至2025年的9%，而吸電子煙的比率則從2014年的約4%上升至2025年的10%。2024年，吸電子煙的比率超越吸香煙的比率。圖表亦註明，2000年代及2010年代推出了反吸煙措施。</em></p>
 
 那麼，電子煙可能帶來甚麼長期影響？吸電子煙的普及程度或許已超越吸香煙，但由於電子煙只是在過去10至15年間才被廣泛使用，相關研究仍在追趕發展。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv0t.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個肺部圖標，以及「肺部」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv0t.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個肺部圖標，以及「肺部」字樣</em></p>
 
 英國國民保健署洛錫安分部（NHS Lothian）的兒科呼吸系統顧問醫生肯尼斯·麥克勞德（Kenneth Macleod）表示，越來越多研究顯示，反覆接觸電子煙可能隨着時間推移損害肺部。 當電子煙煙油中的化學物質接觸肺部內壁時，可能引起刺激和炎症，儘管相關證據尚未得出確切結論。 他說：「肺部充滿了對抗任何有害入侵者的細胞，這種炎症會損害氣道。」 英國皇家兒科及兒童健康學院（Royal College of Paediatrics and Child Health, RCPCH）最近一項研究 ，探討了吸電子煙對19歲以下人士的影響。研究亦發現一致的證據，顯示吸電子煙與年輕使用者出現咳嗽、喘鳴、支氣管炎及哮喘惡化等症狀有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv3j.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個心臟圖標，以及「心臟」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv3j.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個心臟圖標，以及「心臟」字樣</em></p>
 
 電子煙中的尼古丁會立即令我們的心率加快、血壓上升。不過，最近一項對現有證據的綜述顯示，這種影響似乎比吸香煙造成的影響較小。 這種影響似乎也是暫時性的，但研究的主要綜述作者阿納蘇阿·昆杜（Anasua Kundu）表示，需要更多研究才能了解電子煙對心臟的長期影響。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv4m.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個嘴巴圖標，以及「口腔」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv4m.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個嘴巴圖標，以及「口腔」字樣</em></p>
 
 修復牙科教授理查德·霍利迪（Prof Richard Holliday）解釋說：「口腔是一個脆弱的生態系統。吸電子煙可能改變我們的口腔微生物群。」 與腸道一樣，我們的口腔內也有數百種細菌、真菌及其他微生物，幫助維持口腔健康。 吸電子煙可能破壞這種平衡，一些研究顯示，這可能增加我們患上牙齦疾病的風險。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv7b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個大腦圖標，以及「大腦」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv7b.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個大腦圖標，以及「大腦」字樣</em></p>
 
 我們知道電子煙中的尼古丁會在短期內影響大腦的化學活動，但目前尚不清楚這可能如何長期影響我們的認知功能。 一些證據顯示 ，大腦仍在發育的青少年更容易受到尼古丁影響。他們可能更快上癮、出現情緒變化，也更難集中注意力。
 
@@ -3156,27 +3172,27 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吸電子煙與心理健康之間的關係十分複雜。 與吸香煙一樣，當我們開始依賴電子煙中的尼古丁，如果停止攝取，出現戒斷症狀（withdrawal symptoms）的風險就會增加。我們可能開始感到坐立不安、煩躁和焦慮。 當我們再吸一口電子煙，就會再次刺激多巴胺釋放，不愉快的感覺也會消失。這可能令我們以為電子煙對自己有幫助，但實際上，引發焦慮的是尼古丁戒斷反應。 美國去年一項涉及超過6.8萬名參與者的大型研究顯示 ，與從未吸過電子煙的人相比，吸電子煙的人出現抑鬱症狀、焦慮、壓力和自殺念頭的可能性高得多。 但目前尚不清楚，這究竟是因為尼古丁導致心理健康問題，還是本身已受到心理健康問題困擾的人更有可能吸電子煙。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pt4j4j.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一支點燃的蠟燭放在玻璃燭台內，擺放在一塊玻璃紀念牌前。紀念牌上有一張黑白照片，照片中一名短髮男子面帶笑容。照片旁寫着：「告別不是永別，告別不是終結。它只意味着，在我們重逢之前，我會一直想念你。」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4j4j.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一支點燃的蠟燭放在玻璃燭台內，擺放在一塊玻璃紀念牌前。紀念牌上有一張黑白照片，照片中一名短髮男子面帶笑容。照片旁寫着：「告別不是永別，告別不是終結。它只意味着，在我們重逢之前，我會一直想念你。」</em></p>
 
 查莉希望戒掉電子煙，因為她擔心電子煙對身體的影響，尤其是對心臟和肺部的影響。 她說：「我爸爸確診（患上肺癌），是我的轉捩點。」 「雖然他吸的是煙草，但我仍然在把有毒物質吸進身體，而我們仍不確定這會對我造成甚麼長期影響。」 查莉說，她已成功減少吸電子煙的時間，但發現要完全戒掉仍然困難。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pt4sl2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4sl2.jpg%3Fv%3D5%26mobile-current&q=75"></div>
 
 現在，她會刻意把電子煙放在家中不同的房間，試圖打破自己下意識伸手拿電子煙的習慣。 她不再把電子煙放在床頭櫃上，因此早上醒來不會第一時間吸電子煙，也不再帶電子煙去健身室。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/720xn/p0pt9xfx.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>查莉身穿黑色運動服，在健身室鍛鍊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0pt9xfx.jpg%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>查莉身穿黑色運動服，在健身室鍛鍊</em></p>
 
 她還降低了電子煙中的尼古丁含量。 查莉說：「透過這些小改變，我確實注意到有所不同，而且我不像以前那麼依賴電子煙了。」 「一小步一小步，帶來大進步。」
 
 本文中的動畫使用了 Sketchfab 平台上一個根據 知識共享署名4.0國際授權條款（Creative Commons Attribution 4.0 International） 提供的模型製作，並由BBC修改。模型為projectkaizen創作的「男性骨骼」（Male Skeleton）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/standard/raw/cpsprodpb/d5a8/live/e214ac90-ca31-11f1-9ab2-b325ce61f9d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子手持電子煙，蒸氣在她部分被遮擋的臉部周圍瀰漫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fstandard%2Fraw%2Fcpsprodpb%2Fd5a8%2Flive%2Fe214ac90-ca31-11f1-9ab2-b325ce61f9d2.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一名女子手持電子煙，蒸氣在她部分被遮擋的臉部周圍瀰漫</em></p>
 
 翻看英國統計 為何從未吸煙的人也開始對電子煙上癮？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/raw/cpsprodpb/d8e4/live/520e8480-3aff-11f0-ab2d-a33f931f78dd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一堆彩色電子煙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fd8e4%2Flive%2F520e8480-3aff-11f0-ab2d-a33f931f78dd.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一堆彩色電子煙</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/raw/cpsprodpb/e06c/live/1b73d580-76cf-11f1-9510-1546718f668b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣新北市警察正在查緝使用依托咪酯的駕駛（新北市警察局提供圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fe06c%2Flive%2F1b73d580-76cf-11f1-9510-1546718f668b.png%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>台灣新北市警察正在查緝使用依托咪酯的駕駛（新北市警察局提供圖片）</em></p>
 
 「依托咪酯」毒品危機：為何在東亞青少年間蔓延？
 
@@ -3188,7 +3204,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9c3f/live/c13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 圖像來源， BBC/Getty Images
 
@@ -3206,7 +3222,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4b/live/fa701870-f956-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
 
 圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
 
@@ -3224,7 +3240,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/77ee/live/98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
 
 圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
 
@@ -3244,7 +3260,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d99d/live/cede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
 
 圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
 
@@ -3264,7 +3280,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0469/live/e4649650-f960-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
 
 圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
 
@@ -3286,7 +3302,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e47d/live/0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
 
 圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
 

@@ -1,8 +1,42 @@
+### 活八哥沦为“驱鸟工具” 双脚遭绑悬挂窗外
+
+*2026-12-25 17:04｜何家炜*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d461a34f190eae41d1cff039c30fa2c8d375c90ecfe0eb88324a3ee15c6149%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>协会发布的画面显示，一条红绳系在组屋外墙的晾衣杆插座上，另一端则绑着八哥的双脚。这只通体黝黑、嘴喙呈黄色的八哥头朝下，整个身躯悬在半空中。 （取自新加坡关爱动物研究协会脸书）</em></p>
+
+为了阻止八哥飞入家中，竟有人将一只活生生的八哥绑住双脚，倒挂在组屋窗外，企图以此吓退其他八哥。 关爱动物研究协会 接获通报后将八哥救出，并将事件交由 国家公园局 调查。
+
+关爱动物研究协会（ACRES）星期四（12月24日）在 脸书发布贴文 ，指协会星期一（21日）接获通报，一只爪哇八哥（Javan myna）遭人捆绑双脚，悬挂在组屋单位窗外，目的是阻止其他八哥飞入住家。
+
+协会发布的画面显示，一条红绳系在组屋外墙的晾衣杆插座上，另一端则绑着八哥的双脚。这只通体黝黑、嘴喙呈黄色的八哥头朝下，整个身躯悬在半空中。
+
+救援人员将八哥救出后当场放生。协会也借此机会向屋主讲解捕捉野生动物的相关问题，并将案件交由国家公园局调查。
+
+协会也在贴文透露，单是今年就接获多起涉及八哥遭虐待的通报，其中一只八哥被人以胶带缠绑身体，导致严重创伤及内出血，最终死亡；另一只八哥则因脚部遭塑料束带勒紧，导致血液无法循环而腐烂。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe44deb7f0c60afdac0ed6d497fc249e08f33ef1915f2b060f96275b449071e6&q=75"></div><p align="center"><em>八哥闯民宅“偷吃” 疑遭胶带封嘴绑翅“训话”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F612581582b4df99301cdb5cb11ce6ac01742edcc3d122ead4748396f4d376635&q=75"></div><p align="center"><em>一年1.6万通求助电话 佳节人手紧 关爱动物研究协会吁公众耐心等救援</em></p>
+
+根据协会公布的数据，从2024年至今年12月23日，协会共接获36起城市鸟类遭蓄意捆绑或受到其他不人道对待的通报，其中30起涉及塑料束带、绳子或胶带等物品。
+
+这30起通报涉及的鸟类中，八哥占最多，有17只，其次是八只鸽子、三只乌鸦及两只鸡。
+
+协会对鸟儿频繁飞入住家，造成居民困扰表示理解，但强调不应为了解决问题牺牲动物福利，并建议公众妥善收好食物、厨余及宠物饲料，并在鸟儿经常飞入的地方安装防鸟网或纱窗，但须确保鸟儿不会因此受困或被缠住。
+
+协会也说，若有鸟儿误闯住家，公众应留出通道让它们自行飞走，而非追赶或捕捉。如果问题持续，可寻求专业人士帮助，以人道方式防止鸟儿进入屋内。
+
+协会也呼吁公众举报目睹虐待动物的行为。若发现野生动物受困或受伤，可拨打协会的野生动物救援热线97837782，热线运作时间为每天早上7时至隔天凌晨1时。
+
+標籤：民生民声、野生动物、关爱动物研究协会、国家公园局
+
+
+---
 ### 【红蚂蚁】新柔地铁开价九块钱 生活是照旧还是改变？
 
 *2026-12-25 15:26｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c?w=1200&ssl=1&quality=75"></div><p align="center"><em>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为9新元，从新山出发为9令吉。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为9新元，从新山出发为9令吉。 （档案照片）</em></p>
 
 明年2月通车的 新柔地铁 （RTS）单程车资终于揭晓： 新加坡出发9新元，新山出发9令吉 。
 
@@ -14,13 +48,13 @@
 
 但对越堤族来说，时间固然是金钱，钱包里的现金流说不定还更现实。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁公布标准票价 网民算“早坐巴士晚搭地铁”省逾半</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b&q=75"></div><p align="center"><em>新柔地铁公布标准票价 网民算“早坐巴士晚搭地铁”省逾半</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d&q=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
 
 若只算越过柔佛海峡的费用，目前乘搭 跨境巴士 往返兀兰关卡与新山关卡，一天来回约2.60新元；新柔地铁则从新加坡出发9新元、新山出发9令吉，往返约11.80新元。若以每月工作22天计算，巴士月费约57新元，新柔地铁则约260新元，两者相差逾203新元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a31aec35399b47f0e7af80e0104145650bb09f858dd7f7988460530d8e27081?w=1200&ssl=1&quality=75"></div><p align="center"><em>横跨柔佛海峡的长堤，一直是新马两地人日常通勤与消费的必经之路。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a31aec35399b47f0e7af80e0104145650bb09f858dd7f7988460530d8e27081&q=75"></div><p align="center"><em>横跨柔佛海峡的长堤，一直是新马两地人日常通勤与消费的必经之路。（档案照片）</em></p>
 
 对收入有限的部分越堤族来说，省下的几十分钟，是否值得花这笔钱？尤其工作地点距离地铁站还有一段路的人，节省的时间是否真的能抵消额外开销？
 
@@ -30,7 +64,7 @@
 
 新柔地铁将两地列车行程缩短至约五分钟，即使实际“门到门”的通勤时间可能更长一些，却也让整体的通勤时间变得更可预测。这或许会让越堤族重新考虑：如果每天往返不再那么耗时，是否还有必要承担高昂租金？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8cd9c8953c8eb1ca2fc57da5e7ffa2b2d1e3a3ea5c04e8bda57267ace5a15dc?w=1200&ssl=1&quality=75"></div><p align="center"><em>希望周末回家的人，或许会更倾向于在地铁沿线的地区租房。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8cd9c8953c8eb1ca2fc57da5e7ffa2b2d1e3a3ea5c04e8bda57267ace5a15dc&q=75"></div><p align="center"><em>希望周末回家的人，或许会更倾向于在地铁沿线的地区租房。（陈斌勤摄）</em></p>
 
 即使加上新山的接驳费，若能省下几百元房租，还能天天回家吃饭、陪伴家人，这群人的“退租通勤”动力可能更强。工作地点靠近兀兰或方便搭地铁的人，或许会考虑退租回家；但在裕廊岛等交通较不便地区上班，或是收入较高、更看重时间的人，则未必会做出同样选择。
 
@@ -40,7 +74,7 @@
 
 马国媒体曾报道，中国跨境电商以“超低价”和“一件包邮”进军马国后，当地网购已从日用品延伸到大件商品，让承担高昂营运成本与税务的商家倍感吃力。有顾客甚至拿网购价格要求现场折价，价格竟比商家进货价还低。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38df98d8d219bc3883e854c07fb29f8268e4b1b7747d05362ac0228fa80328ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国电商巨头拼多多近期打出“一件包邮”旗号，向新加坡消费者降低免运门槛。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38df98d8d219bc3883e854c07fb29f8268e4b1b7747d05362ac0228fa80328ad&q=75"></div><p align="center"><em>中国电商巨头拼多多近期打出“一件包邮”旗号，向新加坡消费者降低免运门槛。 （档案照片）</em></p>
 
 新加坡也面对类似情况。 《联合早报》2025年1月曾报道 ，副总理兼能源贸工部长（贸易） 颜金勇 指出，本地零售商同时面对网购业者及柔佛业者的竞争，政府将通过津贴协助商家开拓线上渠道。
 
@@ -58,7 +92,7 @@
 
 *2026-12-25 14:15｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16990406d4acf29bbdaf1d137902856655841587625602aa3429d1b83238ffbd?w=1200&ssl=1&quality=75"></div><p align="center"><em>男子于裕廊西61街第651座组屋底层涉嫌手持菜刀被捕。 （截图自小红书用户“波妞”）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16990406d4acf29bbdaf1d137902856655841587625602aa3429d1b83238ffbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>男子于裕廊西61街第651座组屋底层涉嫌手持菜刀被捕。 （截图自小红书用户“波妞”）</em></p>
 
 一名25岁男子涉嫌在公共场所携带菜刀，星期四（12月24日）傍晚在裕廊西61街第651座组屋底层被捕。警方扣押一把菜刀作为证物。
 
@@ -70,9 +104,9 @@
 
 警方早前指出，在公共场所携带攻击性武器一旦罪成，可面对监禁和鞭刑。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/2d6c12a9cc15f963637102ea007420abbd616390b1303e9b84dba47136b65d32?w=1200&ssl=1&quality=75"></div><p align="center"><em>35岁男榜鹅组屋楼下亮刀 芽笼落网</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F2d6c12a9cc15f963637102ea007420abbd616390b1303e9b84dba47136b65d32&q=75"></div><p align="center"><em>35岁男榜鹅组屋楼下亮刀 芽笼落网</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a0135dc53bc355d0e506dccd7085678d897bf0152297e46ab5139401f73626e?w=1200&ssl=1&quality=75"></div><p align="center"><em>宏茂桥咖啡店持刀伤人案 嫌犯被捕警方起获疑似受管制药物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a0135dc53bc355d0e506dccd7085678d897bf0152297e46ab5139401f73626e&q=75"></div><p align="center"><em>宏茂桥咖啡店持刀伤人案 嫌犯被捕警方起获疑似受管制药物</em></p>
 
 標籤：民生民声、裕廊西、武器、持刀
 
@@ -82,7 +116,7 @@
 
 *2026-12-25 12:44｜黄俊贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dc887d60f96cd969978e3875cf0f0cb49509642723339e9efdf30af5d4a9195?w=1200&ssl=1&quality=75"></div><p align="center"><em>关税局透露，今年首10个月，共有3万4936名旅客在我国海陆空关卡入境时，因未准确或完整申报须缴关税及消费税的物品而被查获，涉及物品包括奢侈品、集换式卡牌和漏水烟酒等。 （新加坡关税局提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dc887d60f96cd969978e3875cf0f0cb49509642723339e9efdf30af5d4a9195%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>关税局透露，今年首10个月，共有3万4936名旅客在我国海陆空关卡入境时，因未准确或完整申报须缴关税及消费税的物品而被查获，涉及物品包括奢侈品、集换式卡牌和漏水烟酒等。 （新加坡关税局提供）</em></p>
 
 每到年底，互联网都会流传一张梗图，那就是圣诞女王玛丽亚·凯里（Mariah Carey）和不老男神 刘德华 要“解封”了！
 
@@ -94,9 +128,9 @@
 
 这些违例案件涉及的物品五花八门，从服饰、珠宝首饰、手机、手表、保健品到玩具和收藏品都有。有人以为海外朋友赠送的礼物不必申报，有人携带名贵手表入境却没有如实申报，甚至有人试图携带商业用途的集换式卡牌蒙混过关。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9e7721797113b3c509da52760c2184328c1fbac47a7505911500cd0dd442894?w=1200&ssl=1&quality=75"></div><p align="center"><em>“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9e7721797113b3c509da52760c2184328c1fbac47a7505911500cd0dd442894&q=75"></div><p align="center"><em>“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d2ca5aade5898d908534cf3f5303070f9308698157bdf3b204e44b0317ee04?w=1200&ssl=1&quality=75"></div><p align="center"><em>收藏卡热度升 关税局促旅客保留收据 携卡入境超过减免额须缴税</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d2ca5aade5898d908534cf3f5303070f9308698157bdf3b204e44b0317ee04&q=75"></div><p align="center"><em>收藏卡热度升 关税局促旅客保留收据 携卡入境超过减免额须缴税</em></p>
 
 另一边厢， 移民局也在两天后通过脸书发文 ，提醒公众双十二网购节将至，切勿购买违禁物品；若购买的是受管制物品，则必须在进口前取得相关批准。
 
@@ -108,7 +142,7 @@
 
 至于在关卡因税务问题被查获的旅客，反映的或许不只是公众对消费税规定认识不足，也可能是部分人抱着侥幸心理，以为只要不主动申报，就有机会蒙混过关。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd590f7314e4433b1245dddd6d77d216e9f768523249f49eab19797d658a1fcf?w=1200&ssl=1&quality=75"></div><p align="center"><em>年底佳节期间，更多人出国旅游，但可要记得，别让在国外买回来的“战利品”回国时变成麻烦。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd590f7314e4433b1245dddd6d77d216e9f768523249f49eab19797d658a1fcf&q=75"></div><p align="center"><em>年底佳节期间，更多人出国旅游，但可要记得，别让在国外买回来的“战利品”回国时变成麻烦。（吴先邦摄）</em></p>
 
 移民与关卡局 数据显示，我国2025年共处理约2亿4486万旅客人次，较前一年增加6.3%，创下历来新高，平均每天约有67万人次经过我国关卡。
 
@@ -132,7 +166,7 @@
 
 *2026-12-25 09:50｜董柏汝*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b109f0de902de5c988220b1c03df3c4788c03d2e1e1e15350c69124f26680c1e?w=1200&ssl=1&quality=75"></div><p align="center"><em>这起火患发生在星期五（12月25日）凌晨约零时45分，地点在德曼花园路第44座组屋。 （取自吕思憓脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb109f0de902de5c988220b1c03df3c4788c03d2e1e1e15350c69124f26680c1e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这起火患发生在星期五（12月25日）凌晨约零时45分，地点在德曼花园路第44座组屋。 （取自吕思憓脸书）</em></p>
 
 圣诞节 凌晨惊传火警，德曼花园一座组屋六楼单位的卧室失火，三人送院，约120人被紧急疏散。受影响居民直到凌晨3时至4时之间，才陆续返回住家。
 
@@ -142,19 +176,19 @@
 
 经医护人员检查，两人吸入浓烟，其中一人也被烧伤，两人随后被送往新加坡中央医院。另一人因摔伤，被送往黄廷方综合医院接受治疗。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fca509cc0983b90797c59b3985ecbf85fd385270468dbed7252dea02ad57240f?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡民防部队受询时说，火患涉及一个六楼单位卧室内的一些物品。（取自吕思憓脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffca509cc0983b90797c59b3985ecbf85fd385270468dbed7252dea02ad57240f&q=75"></div><p align="center"><em>新加坡民防部队受询时说，火患涉及一个六楼单位卧室内的一些物品。（取自吕思憓脸书）</em></p>
 
 初步调查显示，火患可能源自失火卧室内的电源。为安全起见，警方和民防部队从这座组屋疏散约120人。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/eccd1dda146942d7769ffd50d17221fd60aeca51952c1674bfbd6edf3cd5f863?w=1200&ssl=1&quality=75"></div><p align="center"><em>疑无人看管锅着火 阿嫂吸入浓烟送院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Feccd1dda146942d7769ffd50d17221fd60aeca51952c1674bfbd6edf3cd5f863&q=75"></div><p align="center"><em>疑无人看管锅着火 阿嫂吸入浓烟送院</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/c8eb9d3ee00c1810abf1cf307341a200444a0403ed700b4d710d130871b2121c?w=1200&ssl=1&quality=75"></div><p align="center"><em>淡滨尼火患致五人送院 组屋消防立管失灵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc8eb9d3ee00c1810abf1cf307341a200444a0403ed700b4d710d130871b2121c&q=75"></div><p align="center"><em>淡滨尼火患致五人送院 组屋消防立管失灵</em></p>
 
 西海岸—裕廊西集选区议员 吕思憓 在脸书发文指出，被疏散的居民已于凌晨3时至4时之间陆续返回住家。组屋供电虽然一度中断，但除了失火单位和紧邻的两个单位，其他单位的电力已恢复。
 
 她感谢及时通报火患的居民、救援人员和挺身相助的人士，并表示当局与相关机构会协助受影响家庭尽快恢复日常生活。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7c360311fdf8d25ddaa9176d75df9eda33e45a47fb80c544a197185526d656a?w=1200&ssl=1&quality=75"></div><p align="center"><em>为安全起见，警方和民防部队从这座组屋疏散约120人。（取自吕思憓脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7c360311fdf8d25ddaa9176d75df9eda33e45a47fb80c544a197185526d656a&q=75"></div><p align="center"><em>为安全起见，警方和民防部队从这座组屋疏散约120人。（取自吕思憓脸书）</em></p>
 
 民防部队提醒公众，为预防电器火患，应避免电源插座过载、不使用电器时将其关闭，并定期检查电线，及时更换磨损或破裂的电线。
 
@@ -168,7 +202,7 @@
 
 *2026-12-25 05:00｜李静仪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f1f7a41685c1ba2d5059da48e7307354b97edc40d6d08fd7ff559b904151e3d?w=1200&ssl=1&quality=75"></div><p align="center"><em>汤东线工程复杂，且与多项工程如新柔系统和未来樟宜机场第五搭客大厦地铁站等多项工程同步推展。此外，这条地铁线分好几个阶段通车，启用初期的乘客量和车资收入难以估算。因此，当局当初决定在汤东线运营初期，暂时改用类似公共巴士发包合约的营运模式。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f1f7a41685c1ba2d5059da48e7307354b97edc40d6d08fd7ff559b904151e3d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>汤东线工程复杂，且与多项工程如新柔系统和未来樟宜机场第五搭客大厦地铁站等多项工程同步推展。此外，这条地铁线分好几个阶段通车，启用初期的乘客量和车资收入难以估算。因此，当局当初决定在汤东线运营初期，暂时改用类似公共巴士发包合约的营运模式。 （吴先邦摄）</em></p>
 
 汤申—东海岸线 是唯一由政府直接收取车资，用于支付经营者服务费的地铁线。 陆路交通管理局 正在检讨 汤东线 的长期营运安排。受访学者认为，短期内应保留现有的融资模式，直至乘客量和营运成本更可预测，才逐步过渡到由业者承担较大车资风险的模式。
 
@@ -180,9 +214,9 @@
 
 SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，可延长两年。首阶段路线在2020年1月底通车，经营执照将于2029年到期。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beaa437de82dcc65db3a6e80933e78d5cd313e0366dc27b2ed1803ddd9f83330?w=1200&ssl=1&quality=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeaa437de82dcc65db3a6e80933e78d5cd313e0366dc27b2ed1803ddd9f83330&q=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71524f3e86744b139241d65d16beaeaa877d0a65fd46809ee9365cbdd4117010?w=1200&ssl=1&quality=75"></div><p align="center"><em>汤东线衔接至樟宜机场T5延长线 隧道和设施建筑耗资逾4亿元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71524f3e86744b139241d65d16beaeaa877d0a65fd46809ee9365cbdd4117010&q=75"></div><p align="center"><em>汤东线衔接至樟宜机场T5延长线 隧道和设施建筑耗资逾4亿元</em></p>
 
 陆交局当时说，在首个经营合约期满后，会按照新地铁融资框架（New Rail Financing Framework，简称NRFF）为汤东线经营权招标。兴建中的新地铁线如 裕廊区域线 和 跨岛线 ，也都将采用类似汤东线的经营模式。
 
@@ -192,7 +226,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 根据陆交局年报，政府为汤东线提供的补贴，随着更多地铁站陆续启用而逐年增加，2025财年达5亿2500万元，同年车资和非车资收入则仅为7900万元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a88e73ea3aedd00a5fbbe075fb387effa04e0bb66d879a5673ba377e882dbcfe?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa88e73ea3aedd00a5fbbe075fb387effa04e0bb66d879a5673ba377e882dbcfe&q=75"></div>
 
 至于是否会在SMRT经营执照到期后更新或重新招标，陆交局说，目前正在检讨汤东线的长期营运安排，会在准备就绪后公布更多详情。
 
@@ -218,7 +252,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 05:00｜卢慧菁*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2f6d1693c72a4f073f0715ae8420468bc4d3cd1ec46f5fe371ae4e0383962ef?w=1200&ssl=1&quality=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥上月在社交媒体发布视频，预告东部三个新地铁站，即汤东线勿洛南站、滨海市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将在12月26日启用。 （萧振祥脸书视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2f6d1693c72a4f073f0715ae8420468bc4d3cd1ec46f5fe371ae4e0383962ef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥上月在社交媒体发布视频，预告东部三个新地铁站，即汤东线勿洛南站、滨海市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将在12月26日启用。 （萧振祥脸书视频截图）</em></p>
 
 兴建一条地铁线须耗时15年至17年，规划工作因此必须远远走在需求之前。政府当年规划 汤申—东海岸线 时，尽管客流量预测显示，采用三节车厢的列车已足以应付需求，但考虑到未来的发展，最终决定采用四节车厢的列车，即使这意味着须投入更多资源，工程难度也更大。
 
@@ -230,9 +264,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 考虑到汤东线日后将在兀兰北站与 新柔地铁 衔接，并延伸至樟宜机场第五搭客大厦，交通部和陆路交通管理局决定采用四节车厢列车，而非像环线和滨海市区线那样采用三节车厢的列车。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4511f69dedf9383c42d9444c7a8f58a1b6f3a051642ce86e89066fae28543974?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4511f69dedf9383c42d9444c7a8f58a1b6f3a051642ce86e89066fae28543974&q=75"></div><p align="center"><em>陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/459890c605453b90bc8c21eaa265d8d1f67baff652eccf21810b3e7603c0327c?w=1200&ssl=1&quality=75"></div><p align="center"><em>从构思到通车 汤东线建设背后是多方协调与权衡取舍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F459890c605453b90bc8c21eaa265d8d1f67baff652eccf21810b3e7603c0327c&q=75"></div><p align="center"><em>从构思到通车 汤东线建设背后是多方协调与权衡取舍</em></p>
 
 这意味着须建造更长的月台和更大的车厂，占用更多土地，施工难度也随之增加。此外，汤东线每个地铁站也从一开始就确保从站内大厅到月台，会设置两部电梯，确保其中一部电梯维修时，另一部仍可使用。
 
@@ -250,7 +284,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 他说：“看到汤东线从纸上的构想，变成一条真正投入运作的地铁线，对我们两人来说，别有一番感触。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbfd8915084d361c6a698b433add6c12fbe1227b4c0736245f94eb80fc415fb0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbfd8915084d361c6a698b433add6c12fbe1227b4c0736245f94eb80fc415fb0&q=75"></div>
 
 贯通我国南北及东部的汤东线，自2020年1月底起分阶段通车。来临的星期六（12月26日），全长4.3公里的汤东线第五阶段和滨海市区线第三阶段延长线将 正式通车 。汤东线勿洛南站、市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将同步启用，进一步完善东部的地铁网络。
 
@@ -264,7 +298,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-24 23:54｜李嘉敏*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ff0158123a9032706112cefe73d03401adafed0eb24cc86e7707f04504a7bb6?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜的乌节路人头攒动，不少到场参加街头派对的公众都把握机会，在璀璨的圣诞灯饰下拍照留念。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ff0158123a9032706112cefe73d03401adafed0eb24cc86e7707f04504a7bb6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>平安夜的乌节路人头攒动，不少到场参加街头派对的公众都把握机会，在璀璨的圣诞灯饰下拍照留念。 （吴先邦摄）</em></p>
 
 过去每逢 圣诞节 ，张宝卿都会与丈夫带着三个孩子到 乌节路 感受佳节气氛。如今孩子都已长大，在海外发展，夫妻俩今年携爱犬重游乌节路，重温昔日一家大小欢庆圣诞的美好回忆。
 
@@ -276,15 +310,15 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 星期四（12月24日）是平安夜，平日车水马龙的乌节路化身大型街头派对，吸引本地居民和外国游客前来，在璀璨灯饰和歌舞声中迎接圣诞节。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ed928df3daf755e66e8b4820c07eb26bff33ee33e318920b5b4a934215eac51?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜乌节路部分路段人潮非常拥挤 警方吁公众避免涌入</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ed928df3daf755e66e8b4820c07eb26bff33ee33e318920b5b4a934215eac51&q=75"></div><p align="center"><em>平安夜乌节路部分路段人潮非常拥挤 警方吁公众避免涌入</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396?w=1200&ssl=1&quality=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396&q=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
 
 乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。乌节路与巴德申路（Paterson Road）交界处至必德福路（Bideford Road）交界处的路段，从傍晚6时封闭至隔天凌晨2时。
 
 据《联合早报》记者现场所见，活动现场设有围栏，并有不少警员和保安人员维持秩序，也有救护车在场待命。封闭路段于晚上8时正式开放予公众入场，现场人潮汹涌。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87b26009e39b114d488a0b1c16539d0866a8be32e640701a9ac69edcc39230b4?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。图为从义安城高岛屋停车场俯瞰乌节路的景象。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87b26009e39b114d488a0b1c16539d0866a8be32e640701a9ac69edcc39230b4&q=75"></div><p align="center"><em>乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。图为从义安城高岛屋停车场俯瞰乌节路的景象。（吴先邦摄）</em></p>
 
 乌节路商联会发言人答复《联合早报》询问时说，去年的平安夜乌节路街头秀吸引了近30万人次参与，今年的情况预计与去年相近。
 
@@ -314,7 +348,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-24 22:40｜许翔宇*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdac9f006185fc58969e94ca310348e3013f0231eb81d9332930504b5b1d5a74?w=1200&ssl=1&quality=75"></div><p align="center"><em>公共交通业者SMRT星期四上午在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌或索美塞等地铁站。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdac9f006185fc58969e94ca310348e3013f0231eb81d9332930504b5b1d5a74%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公共交通业者SMRT星期四上午在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌或索美塞等地铁站。 （吴先邦摄）</em></p>
 
 平安夜晚上10时许， 乌节路 部分道路与人行道人潮非常拥堵，警方的实时人流监控网站吁请公众避免继续涌入这一带。
 
@@ -326,7 +360,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 警方星期一（21日）在脸书贴文公布，为配合在乌节路举行的平安夜圣诞派对，乌节路部分道路于星期四傍晚6时至星期五（25日）凌晨2时封闭，禁止车辆通行。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396?w=1200&ssl=1&quality=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396&q=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46f314731003b72b7d4ac321ad28f39571fc975f5a47bfbe1b3b22265d4e077e&q=75"></div><p align="center"><em>聚餐与节庆带动客流增约两成 餐饮业者：料将旺至元旦</em></p>
 
@@ -388,45 +422,161 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
-### 涉事巴士司机两年前曾接警方劝诫 平日工作安排将受调查
+### 梁杰财家属将返华 告知梁母儿子死讯
 
-*2026-12-24 18:49｜何家炜*
+*2026-12-25 17:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5075f0f604e3719e2fcdc514d211326bbf5720e7b0932857abba5a814ccbecf1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（左起）刑事侦查局副局长许美弦高级助理警察总监、交通警局局长周利玲高级助理警察总监，以及特别行动指挥处副司令许智明助理警察总监星期四凌晨主持了记者会。 （唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东42岁厨师梁杰财上月下班回家，在地铁上被三名青少年袭击受伤，最终在本月初不治身亡。纽约市民12月20日手持梁杰财的海报出席在皇后区举行的追悼会。 （路透社）</em></p>
 
-40岁涉事私人巴士司机 平日负责驾驶巴士接送工人，在新加坡工作已有约16年，他两年前曾因一起妨害公众秩序事件接获警方劝诫，他平日的工作安排也将纳入警方本次的调查范围。
+中国广东42岁厨师梁杰财11月25日在下班乘地跌回家途中被三名青少年袭击受伤，12月4日不治身亡，并已在12月18日举行葬礼。他的表亲吴继明在声明中说，家属将返回中国将梁杰财的死讯告诉他的母亲。
 
-警方星期四（12月24日）凌晨召开记者会，除了交代巴士危险驾驶事件的经过，也回应媒体就司机个人背景、工作安排，以及年底庆祝活动保安措施等方面的提问。这场记者会由交通警局局长周利玲高级助理警察总监、特别行动指挥处副司令许智明助理警察总监，以及刑事侦查局副局长许美弦高级助理警察总监联合主持。
+据中国新闻社旗下中国侨网微信公号消息，吴继明当地时间星期四（12月24日）在声明中说，家属后续将返回祖籍地中国广东省恩平市，当面告知75岁的梁杰财母亲儿子遇害的噩耗，并依照家族传统，将梁杰财的牌位安放在家族祖先牌位旁。
 
-这名持工作准证的印度籍男子，约2010年起在新加坡工作，事发时驾驶的正是他平日用来接送工人的巴士。
+吴继明称，“杰财的离世并非终点，而是我们致力推动实质改变的开始。” 家属计划设立非营利组织 “我们都是梁杰财基金会”（We Are Jacky Foundation，暂译），致力于推动刑事及少年司法制度改革、强化公共安全治理、消除针对亚裔的仇恨与暴力，基金会具体宗旨后续另行对外公布。
 
-警方至今尚未公布男子的姓名，但透露男子并非首次与警方接触。男子曾在2024年涉及一起妨害公众秩序事件，当时接获警方劝诫。这也是此次巴士危险驾驶事件前，警方唯一一次接触过该名男子。
+截至12月24日，吴继明在众筹平台GoFundMe 发起的家属募捐仍在进行，累计收到约16.6万笔捐款，筹得约1296万美元（1683万新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cac838c7e3718e55de48229eae3bda370acfbab9c91cb91f75dad918e7d5eae&q=75"></div><p align="center"><em>警追狂飙司机 全程追截过程时间线</em></p>
+吴继明对联邦众议员孟昭文和纽约市议员佐兰・马姆达尼12月23日推出的 “平安回家”（Get Home Safe）联邦政策倡议表示欢迎，呼吁美国加大投入，防范青少年暴力与仇恨犯罪、改善公共交通出行安全、增进警民互信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512&q=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8&q=75"></div><p align="center"><em>“这可能发生在任何人身上” 纽约民众排长龙送别梁杰财</em></p>
 
-男子事发当天的工作安排，以及雇主是否知晓他的健康状况，也成为记者会关注的焦点。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
 
-有记者询问，既然男子有精神疾病病史，警方是否会调查雇主为何仍让他上班。警方回应：“我们会将这点纳入调查范围。”
+此案发生后，纽约华人社区多次举行集会游行，悼念梁杰财，呼吁改善城市公共安全环境，减少针对亚裔的暴力伤害事件发生。
 
-警方目前仅知道男子事发当天原本应驾驶巴士上班，但他当天早上是否已有工作安排、是否已经工作了一段时间，或驾驶时间是否超过预期等细节，仍有待调查。
+据中国红星新闻12月中报道，梁杰财的母亲尚不知道儿子已遇害，当地村干部称，为怕老人想不开，村里已安顿好了老人的生活，安排亲戚照料陪护。
 
-目前尚不清楚雇主事前是否知晓男子的病史。
+標籤：美国、中国、广东、纽约
 
-另一方面，巴士危险驾驶事件发生后，网上除了流传大量现场照片和视频，也出现一些声称与涉事司机有关的影像。
 
-记者会上，有媒体指出，部分影像疑似经过篡改，并询问警方是否掌握相关情况。警方回应说，须进一步了解有关影像的背景，但重申根据初步调查，目前没有证据显示这起事件与恐怖主义有关，相信男子是单独行动。
+---
+### 下午察：中国戒不掉的槟榔，终于要凉？
 
-这起事件发生在圣诞节前夕，距离年底跨年倒数活动也仅剩一个星期。不少公众届时将涌往本岛各处参加跨年倒数活动，警方是否会调整保安部署，也引起关注。
+*2026-12-25 17:39｜察客*
 
-对此，警方指出，当局目前评估这是一起孤立事件，现阶段没有必要因此进一步加强相关保安措施。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-不过，警方也提醒，无论是否发生这起事件，每逢年底佳节，公众外出庆祝时，尤其是身处人潮密集的场所，都应提高警惕。
+槟榔是一种具成瘾性的咀嚼品，虽然健康风险广为人知，但在中国的产业规模仍相当大，形成“海南种植、湖南加工”的格局。 （互联网）
 
-警方接下来将检视相关证据、访问证人，以及重组事发经过，进一步厘清事件的来龙去脉。
+“提神神器”“加班来一颗、开车不犯困”“槟榔加烟，法力无边”……作为一种具成瘾性的咀嚼品，槟榔的健康风险早已广为人知，但这并未阻挡它在中国普及和扩张，近年来更催生规模达千亿元的产业。
 
-標籤：民生民声、新加坡警察部队、公路安全、交警、精神病
+不过，这门红火多年的生意，近月来开始感受到监管收紧的寒风。从多地相继出台销售限制，到龙头企业一度暂停收购鲜果，一系列行业震荡波及产业上下游，为槟榔产业的前景蒙上阴影。
+
+中国嚼食槟榔的历史悠久，但槟榔的大规模商业化发展始于上世纪90年代。经过数十年发展，中国槟榔产业逐渐由海南和湖南两个省份撑起，形成“海南种植、湖南加工、全国销售”的产业格局。
+
+標籤：下午察、海南、湖南、农业
+
+
+---
+### 卢秀燕证实获AIT处长谷立言邀请访美
+
+*2026-12-25 17:38｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e9b1465eece1dbb2c37f5c788f41d68332b6bec0c7bb0f413d860518f095180%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+刚卸任台中市长的卢秀燕（图）证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。 （自由时报）
+
+刚卸任台中市长的卢秀燕证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。她说，卸任后的行程仍待规划，是否访美将视情况而定。
+
+综合台湾《联合报》和中时新闻网报道，卢秀燕星期五（12月25日）卸任台中市长。谷立言四天前到访，感谢她任内的付出，卢秀燕也表达继续合作的意愿。这次会面引发外界关注卢秀燕是否会在2028年台湾总统选举前再次访美。
+
+卢秀燕星期五被问及此事时说，谷立言确实提出访美邀约。她卸任前一直忙于市政，接下来的行程还要再安排。她感谢谷立言的邀请，并称有消息会再对外说明。
+
+卢秀燕今年3月曾访问美国东西岸，拜访美国国会、智库及AIT华盛顿总部，就对美军购、美国对台关税、人工智能（AI）和无人机等议题交换意见。她形容那次访问的成果“超乎预期”。
+
+標籤：卢秀燕、台湾、美国
+
+
+---
+### 印度放宽中国等邻国赴印投资申报要求
+
+*2026-12-25 17:38｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+印度放宽中国等邻国赴印投资的信息披露要求，并加快审查重点领域的部分投资申请，以吸引外资、提振本土制造业。
+
+据彭博社报道，印度工商部12月18日的修订指引规定，无须事先获得政府批准的投资，可免于披露最终所有人和管理控制权归属。印度报业托拉斯报道称，相关披露事项由25项减至17项。
+
+印度工商部还为电子零部件、先进电池和稀土加工等关键领域的投资计划设定60天的审查时限。来自与印度接壤国家的投资者若拟取得不超过49%的股权或表决权，且印度公民或实体仍持有多数股权并掌握控制权，相关投资计划可获加快审查。
+
+接受这类投资的印度企业仍须在资金进入印度前，申报股权归属和拟议交易详情。
+
+2020年4月，印度在中印关系恶化之际出台第3号新闻公告（Press Note 3），收紧对来自陆地邻国的投资审查。同年晚些时候，两国在喜马拉雅山区爆发致命冲突；这份未点名中国的公告被普遍视为针对中国资本。
+
+今年早些时候，印度已批准放宽陆地邻国赴印投资的规定，主要着眼于吸引中国资本，凸显中印经济关系有所改善。此外，中东战事和油价上涨给印度经济带来新的压力，新德里也希望通过引入更多外资支撑经济增长。
+
+標籤：中国、印度、中印关系
+
+
+---
+### 贵州纳雍公安介入调查死猪丢弃路旁事件
+
+*2026-12-25 17:08｜联合早报*
+
+中国贵州省纳雍县官方通报，当地有死猪被丢弃路旁事件属实，公安介入调查，对丢弃人员依法处理。
+
+据“珙桐纳雍”微信公众号消息，纳雍县农业农村局星期四（12月24日）通报，有媒体报道该县鬃岭镇一道路下方存在丢弃数头死猪的问题，经初步核查，情况属实。
+
+该局第一时间联合公安、卫生健康、生态环境等部门赶赴现场处置，并已将丢弃的死猪运到相关专业机构进行无害化规范处理，同步进行采样检测、并对丢弃环境进行消杀。
+
+该局同时也组织开展对死猪进行溯源，对全县面上疫情情况进行排查，由公安机关介入，对丢弃人员依法依规进行调查处理，并对相关部门责任履行情况进行核查，将依纪依规进行处理。
+
+据大风新闻此前报道，有网民星期三（12月23日）发布视频称，贵州省纳雍县指鬃岭镇海雍村的路底下，被扔了几头死猪。视频里能看到整条死猪，还有一些内脏器官。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba3da32506028b1ff4ef92985a89ec8ad30382743683a0b5c22f9f69fe94ee25&q=75"></div><p align="center"><em>黑龙江提级调查病猪案 60人被采取强制措施 15人被批捕</em></p>
+
+视频拍摄者称，这是在海雍村到巴雍收费站之间的路下面拍摄的，扔了有好几天了，一直没人处理，“距离大路就几米的距离，站在路上就能看着，散发着浓烈的臭味，都不敢接近”。
+
+標籤：贵州、猪肉
+
+
+---
+### 患者做CT跌落后身亡 广东医附院：涉事技师暂停工作
+
+*2026-12-25 16:46｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+针对有患者在院内作电脑断层扫描（CT）跌落后身亡，中国广东医科大学附属医院称，设专项组配合调查，涉事技师暂停工作。
+
+广东医科大学附属医院星期五（12月25日）在微信公号通报，有一名患者星期一（12月21日）因恶性淋巴瘤入住该院。当天下午在入院CT检查过程中，患者突然出现烦躁，从CT机检查床上跌落，工作人员随即进行心肺复苏并转运至急诊医学中心，同时立即通知重症医学科协同抢救，但经全力抢救无效不幸离世。院方对患者逝世深感痛心与惋惜，并向失去至亲的家属表示诚挚的慰问。
+
+据通报，事发后，属地卫生健康管理部门和公安机关第一时间介入，医院立即成立专项工作组全力配合调查，院方也已暂停当班技师临床工作，并同时按规定流程封存病历和监控视频；安排专人对接家属、保持密切沟通。
+
+广东医附院承诺全力配合卫健部门调查、尊重权威结论，对查实的问题，将认真整改、依规追责，不回避、不护短，依法履行应尽责任。
+
+据荔枝新闻此前报道，来自广东湛江的邹姓女子（化名）反映，她的15岁侄子小骏（化名）因下巴长出淋巴结，星期一下午到广东医科大学附属医院湛江海东院区作CT检查。在外头等候的小骏父亲在CT室的门打开后，看到孩子从CT床上翻滚下来，来不及接应，看着孩子头着地，摔下来的那一刻全脸发黑。
+
+邹女称，家属被告知事发CT室内无监控。警方事后介入调查时，医技人员描述称，检查开始后，CT床升高过程中小骏出现躁动，医技人员从观察室到检查室进行调节，期间小骏躁动起身，医技人员未能及时拉住翻下去的小骏。但小骏父亲称，他赶到孩子身边时，医技人员才从观察室跑出来。
+
+据报道，小骏昏迷倒地后，CT室医技人员跑出去拉来转运床。医院电梯内监控画面显示，医技人员下午4时51分左右跪在转运床边进行心肺复苏，电梯内另有约三名医务工作者，其中一人手里拿着氧气袋。
+
+邹女称，侄子在晚上10时59分许被宣告死亡，死因初步判断为心脏停搏。“CT室内无法陪同，医务人员理应保证孩子的安全，孩子为什么会摔跤，还要等法医鉴定之后才会知道，我们也申请了卫健局介入调查”。
+
+標籤：广东、死亡
+
+
+---
+### 中国外交部批日借悼念战死者之名美化侵略历史
+
+*2026-12-25 16:34｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+中国官媒央视指日本在幕后推动菲律宾兴建多处纪念二战时期“神风特攻队”的设施，日本民间组织也多次赴菲律宾举办“慰灵祭”。中国外交部批评日本企图借悼念战死者之名美化侵略历史，为“再军事化”开道。
+
+中国外交部发言人郭嘉昆星期五（12月25日）在例行记者会上应询时说，日本推动在有关国家设立“日军慰灵碑”，是系统性篡改、美化对外侵略历史的又一佐证，与参拜靖国神社、篡改历史教科书和人工智能大模型历史语料等如出一辙。
+
+郭嘉昆批评，日方企图将侵略扩张、残害受害国民众的行为包装为所谓的为国捐躯，“其根本目的是为战争罪行翻案，为军国主义招魂，为‘再军事化’开道”。
+
+郭嘉昆还称：“日方这一行径公然践踏人类良知，挑战文明底线，同美化纳粹的言行一样，必然会遭到各国共同抵制。”
+
+央视新闻上星期六（12月19日）刊播题为《日本推动在菲律宾建“神风特攻队”纪念设施 以“和平”之名美化侵略》的报道，聚焦菲律宾邦板牙省马巴拉卡特市多处纪念神风特攻队的设施。
+
+神风特攻队是日本在二战末期组建的自杀式攻击部队，主要由飞行员驾驶装载炸药的战机撞击盟军舰艇。
+
+標籤：中日关系、中国外交部、日本、菲律宾
 
 
 ---
@@ -436,7 +586,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>网传有卖家在暗网挂牌出售一批据称来自招商银行的数据，涉及约2.3亿条记录。招商银行星期五（12月25日）发布声明称，经核查，网传信息与招商银行真实客户信息不符，未发生客户信息泄露。图为上海浦东金融区。 （路透社档案照片）</em></p>
 
-网传有卖家在暗网挂牌出售一批据称来自招商银行的数据，涉及约2.3亿条记录。招商银行星期五（12月25日）发布声明称，经核查，网传信息与招商银行真实客户信息不符，未发生客户信息泄露。
+网传有卖家在暗网挂牌出售一批据称来自中国招商银行的数据，涉及约2.3亿条记录。招商银行星期五（12月25日）发布声明称，经核查，网传信息与招商银行真实客户信息不符，未发生客户信息泄露。
 
 据财新网报道，境外暗网监测账号DarkWebInformer披露，一名卖家12月23日在暗网挂牌出售上述数据库，标价780美元（1012新元）。这一账号在贴文中注明，卖家的说法未经核实（claim unverified）。
 
@@ -456,7 +606,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 16:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e2c6a55e78d3f6ba56bb653355731da19269bbe19f4fd2a140675639b76bb00?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普称将在未来两周内决定是否有必要对古巴采取军事行动后，中国外交部呼吁美国立即停止对古巴的武力威胁和任何形式的封锁和制裁。图为古巴关塔那摩一条街道，摄于今年12月23日。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e2c6a55e78d3f6ba56bb653355731da19269bbe19f4fd2a140675639b76bb00%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普称将在未来两周内决定是否有必要对古巴采取军事行动后，中国外交部呼吁美国立即停止对古巴的武力威胁和任何形式的封锁和制裁。图为古巴关塔那摩一条街道，摄于今年12月23日。 （法新社）</em></p>
 
 美国总统特朗普称将在未来两周内决定是否有必要对古巴采取军事行动后，中国外交部呼吁美国立即停止对古巴的武力威胁和任何形式的封锁和制裁。
 
@@ -468,9 +618,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 特朗普星期四（12月24日）说，他将在“未来两周内”决定是否有必要对古巴采取军事行动。此前有媒体报道，特朗普政府考虑在年底前动武。法新社指出，特朗普的最新表态暗示，美国可能不会在年内采取军事行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413&q=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=1200&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
 今年1月以来，美国对古巴追加严厉制裁，并实施石油封锁，重创古巴经济，造成大范围停电和生活必需品短缺。
 
@@ -484,7 +634,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 15:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83ebeb7f42c049ed43c00c579a87ffcd23cc4d257c9609a99e8ebc928f110078?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（图）称，他将签署收紧对华AI晶片法案。中国外交部对此回应时，敦促美方不得推动AI晶片法案落地生效，否则将面对反制。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83ebeb7f42c049ed43c00c579a87ffcd23cc4d257c9609a99e8ebc928f110078%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普（图）称，他将签署收紧对华AI晶片法案。中国外交部对此回应时，敦促美方不得推动AI晶片法案落地生效，否则将面对反制。 （路透社）</em></p>
 
 美国总统特朗普称，他将签署收紧对华AI晶片法案。中国外交部对此回应时，敦促美方不得推动AI晶片法案落地生效，否则将面对反制。
 
@@ -496,7 +646,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 特朗普星期四（12月24日）接受美国全国广播公司（NBC）电话采访时称，尽管上述法案可能会带来很多麻烦，但“我还是会签署它”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0&q=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
 
 中国驻美大使馆随即发出警告，称若美方不停止推进相关立法，中方将采取坚决反制措施。路透社此前也披露，若法案生效，北京正评估扩大稀土出口管制，甚至全面禁止出口的可能性。
 
@@ -504,227 +654,33 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
-### 台民调：2028年大选 赖清德对阵蓝营五人均领先
+### 特朗普将在未来两周评估是否有必要对古巴动武
 
-*2026-12-25 15:36｜联合早报*
+*2026-12-25 17:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾亲绿媒体最新民调显示，在2028年总统选举的五组假设对决中，台湾总统赖清德的支持度均领先国民党人选。图为赖清德今年11月28日在民进党位于台北的中央党部举行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
 
-台湾亲绿媒体最新民调显示，在2028年总统选举的五组假设对决中，台湾总统赖清德的支持度均领先国民党人选，其中台北市长蒋万安与赖清德的差距最小，为6.6个百分点。不过，在20至29岁受访者中，五名蓝营人选有四人在各自的对决中领先，蒋万安和新北市前市长侯友宜的支持度均超过五成。
+美国总统特朗普说，他将在未来两周评估是否有必要对古巴采取军事行动，并强调美国绝不允许古巴拥有可能威胁美国安全的进攻性武器。
 
-《美丽岛电子报》星期四（12月24日）公布的12月民调显示，若赖清德对上蒋万安，两人的支持度分别为46%和39.4%；若对上侯友宜，赖清德同样获46%支持，侯友宜则获37.1%，相差8.9个百分点。蒋万安和侯友宜是这次调查中，与赖清德差距在10个百分点以内仅有的两名蓝营人选。
+法新社报道，特朗普星期四（12月24日）接受美国全国广播公司（NBC）电话访问时说，目前尚不清楚古巴是否正在制造武器，美方将在未来两周内作出判断。他也说，目前无人知道美国对古巴采取军事行动，是否会促使古巴共产党政权更迭。
 
-其余三组对决中，赖清德以47.6%对35.1%领先台中市前市长卢秀燕12.5个百分点，并以49.6%对36.2%领先立法院长韩国瑜13.4个百分点。若对上国民党主席郑丽文，赖清德获55.4%支持，郑丽文获19.7%，相差35.7个百分点，是五组中差距最大的一组。
+这番表态显示，特朗普可能无意在今年底前对古巴动武。此前有美国媒体报道称，特朗普政府正在拟订军事行动方案，并可能在年底前付诸实施。
 
-不过，20至29岁受访者的投票倾向与整体结果不同。蒋万安在这个年龄层以54.1%对29.9%领先赖清德24.2个百分点，优势最大。卢秀燕以49.0%对30.5%领先18.5个百分点，侯友宜以52.6%对36.3%领先16.3个百分点，韩国瑜则以48.2%对43.9%领先4.3个百分点。郑丽文是这一年龄层唯一落后的蓝营人选，支持度为27.6%，赖清德则为59.5%。
+特朗普当天晚些时候在佛罗里达州海湖庄园告诉记者，美国国务卿鲁比奥一直与古巴方面频繁沟通。他强调，美国不会容许古巴拥有任何可能对美国构成威胁的军事力量，但拒绝透露可能采取行动的具体时间。
 
-政党好感度方面，整体受访者对民进党的好感度为44.9%，高于民众党的28.5%和国民党的23.9%。在20至29岁受访者中，民众党以51.4%居首，高于民进党的39.0%和国民党的29.5%。
+古巴总统府星期四在社交媒体平台X发布照片，显示总统迪亚斯-卡内尔身穿军装，在首都哈瓦那听取安全事务简报。迪亚斯-卡内尔说，古巴已达到高度战备状态，但仍须进一步加强防御准备。
 
-这份民调在12月21日至23日进行，共访问1206名年满20岁的民众，其中726人通过市话受访，480人通过手机受访。在95%信心水准下，整体样本的抽样误差为正负2.82个百分点。《联合报》报道称，20至29岁受访者共155人，这个年龄层的抽样误差较大。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413&q=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
 
-標籤：赖清德、台湾政治、蒋万安、卢秀燕、韩国瑜
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
 
+美国今年初推翻委内瑞拉总统马杜罗的政权后，加大对古巴的施压力度，先后切断委内瑞拉对古巴的燃料供应，并扩大对古巴政府的经济制裁，导致古巴陷入严重的能源及民生危机，药品、食品等基本物资供应紧张。
 
----
-### 字节大模型原负责人吴永辉据报将离职返回硅谷
+古巴面临的外交压力也持续加剧，继哥伦比亚之后，特立尼达和多巴哥星期四也宣布与古巴断绝外交关系。
 
-*2026-12-25 15:07｜联合早报*
+美军本周宣布在古巴附近海域展开军事演习，进一步加剧外界对美国可能动武的猜测。联合国秘书长古特雷斯对此深表关切，呼吁各方以和平方式解决分歧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1981edfae0f5e05f7ccb5f713367459e0b7fd19394d4e2d49b4ca6060323ec1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾主导字节跳动大模型研发的前谷歌DeepMind研究副总裁吴永辉，据报即将离职。图为2023年7月4日拍摄的字节跳动上海办公室内的公司标识。 （路透社档案照片）</em></p>
-
-中国科技巨头字节跳动首席执行官梁汝波本月初亲自接掌人工智能（AI）大模型研发部门后，曾主导公司大模型研发的前谷歌DeepMind研究副总裁吴永辉，据报即将离职，返回美国硅谷工作和生活。
-
-综合澎湃新闻和第一财经报道，多名消息人士星期四（12月24日）透露，字节跳动大模型团队Seed基础研究负责人吴永辉即将离职。知情人士透露，吴永辉出于个人和家庭方面的考虑作出这一决定。
-
-吴永辉是字节跳动从海外引进的大模型核心人才之一。他此前在谷歌工作近17年，曾任谷歌DeepMind研究副总裁、谷歌高级研究员（Google Fellow），参与谷歌神经机器翻译、搜索排名系统RankBrain及Gemini大模型等项目的研发。
-
-吴永辉去年2月加入字节跳动，出任Seed基础研究负责人，主要从事长期、前沿的AI研究，直接向梁汝波汇报。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11218a25f76a05223aced8a4093eaa159390f3af7fee5fc239ffad51c51f4a1b&q=75"></div><p align="center"><em>字节跳动大模型业务年化收入突破500亿人民币</em></p>
-
-澎湃新闻报道，随着字节跳动AI实验室整体并入Seed，加上内部汇报关系调整，吴永辉的管理权限逐步扩大。去年10月，原本直接向梁汝波汇报的Seed原负责人朱文佳，改为向吴永辉汇报。吴永辉由此被外界视为字节跳动大模型研发的“一号人物”。
-
-不过，字节跳动本月8日宣布新一轮组织架构调整，由梁汝波兼任Seed Model部门负责人。调整后，吴永辉、项亮、时光和朱文佳等人均直接向梁汝波汇报。
-
-近年来，字节跳动大模型研发团队人才流动频繁。据报道，此前一年间，Seed团队已有近70名技术人员离职，其中近30人转投腾讯。
-
-標籤：字节跳动、财经看点、人工智能、中国
-
-
----
-### 人民日报评美晶片管制：外部打压将成为中国科技突破的阶梯
-
-*2026-12-25 14:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F415ece841ee1dcd5d8fe434dece0ce2292b878c5f10971e782d0f78e3ed20d5d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国会参众两院相继通过旨在进一步限制中国获取先进晶片的出口管制法案后，中共中央机关报《人民日报》发表评论称，外部打压或给中国科技发展带来一时困难，但“更会成为中国科技创新实现突破的阶梯”。 （路透社档案照片）</em></p>
-
-美国国会参众两院相继通过旨在进一步限制中国获取先进晶片的出口管制法案后，中共中央机关报《人民日报》发表评论称，外部打压或给中国科技发展带来一时困难，但“更会成为中国科技创新实现突破的阶梯”。
-
-《人民日报》星期五（12月25日）发表评论文章说，这项被美国议员称为“史上最严出口管制”的法案，在美国盟友中引发强烈反应。荷兰首相耶滕直言此举“没有必要，也不明智”，欧盟委员会主席冯德莱恩表示“遗憾”，日本则担忧法案可能侵犯自身主权。
-
-文章认为，这些表态“本质上是拒绝美国把盟友当附庸、把全球产业链当私器的霸道做法”。文章称，美国“小院高墙”政策的震慑和遏制效果正在减弱，政治和经济代价却在递增，最终只会不断损害本国企业、消费者和盟友的利益，拉低自己的国际信誉。
-
-文章称，美国这项法案再次促使中国半导体行业形成共识：“不要再抱有任何幻想！外部挑战越大，越要坚定信心、团结协同发展！”
-
-文章指出，晶片和设备从研制成功到成熟好用，需要在实际应用中反复验证。“谁能提供丰富的应用场景，谁就拥有加快技术迭代的有利条件。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73417ead2c26bce2c57fdcc7c454d7540ae957b365ac290a62d5fe440f1f1859&q=75"></div><p align="center"><em>特朗普：不会否决美晶片出口管制法案</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8&q=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
-
-文章称，中国拥有超大规模的国内市场、门类齐全的产业体系和蓬勃发展的创新生态，“有这样的家底，有不信邪、不怕压的志气，即便暂时承压，却如潜龙在渊，必将一飞冲天”。
-
-文章最后说，“坚定信心、迎难而上，没有什么能够阻挡中国科技创新的脚步”，中国也愿意与各国加强技术合作，共同拓宽发展空间。
-
-美国国会众议院星期一（12月21日）以331票赞成、零票反对通过这套措施，其中包括《人工智能监管法案》（AI Overwatch Act）、《晶片安全法案》（Chip Security Act）和《MATCH法案》。这套措施将进一步收紧先进人工智能（AI）晶片及相关设备的出口管制，并把美方管制范围扩大至盟友制造的晶片生产设备。
-
-美国总统特朗普星期四（12月24日）称计划签署法案，并坦言法案“可能引发很多麻烦”，但不会动用否决权。
-
-中国商务部此前警告，如果美方实施这套出口管制措施，中方将采取反制措施。中国外长王毅也曾呼吁各国共同构筑AI安全护栏，反对以AI编织“硅幕”。
-
-標籤：中美关系、中美贸易、晶片、中美科技战
-
-
----
-### 谢锋撰文回顾习特四次会晤 盼明年以“钉钉子”精神落实共识
-
-*2026-12-25 14:07｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faa3717017cfa1b6eac77c85ae165ed2fc80288fb04170f5ec2bdcf31a1bb877b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国驻美国大使谢锋在中共中央机关报《人民日报》撰文，回顾今年中美关系的发展和两国元首的四次会晤。 （路透社档案照片）</em></p>
-
-中国驻美国大使谢锋在中共中央机关报《人民日报》撰文，回顾今年中美关系的发展和两国元首的四次会晤。他称，2026年是中美关系史上具有里程碑意义的一年，期待双方明年以“钉钉子”精神落实两国元首重要共识，努力走出一条中美两个大国正确相处之道。
-
-这篇题为《元首外交引领中美建设性战略稳定关系新进程》的文章，星期五（12月25日）在《人民日报》刊登。谢锋在文中说，中国国家主席习近平与美国总统特朗普一年内实现国事互访、举行四次会晤，“为中美两个大国探索新时期正确相处之道提供战略指引，为世界和平繁荣开辟光明前景，书写了新中国外交史、中美交往史、国际关系史的新篇章”。
-
-谢锋说，两国元首在北京确立中美建设性战略稳定关系新定位，在华盛顿赋予“基于尊重、公平、对等”的新内涵，在深圳同意制定建设性战略稳定关系行动计划，在迈阿密重申坚持建设性战略稳定关系定位不动摇。他形容，两国元首始终彼此尊重、坦诚相见，这样的交往已成为宝贵的战略资产，推动“中美关系巨轮穿越迷雾、破浪前行”。
-
-他提到，一年来，两国经贸团队举行多轮磋商，推进300亿美元对等降税安排，延长吉隆坡经贸磋商成果的实施期限，并推动建立贸易理事会、投资理事会和农业工作组等合作机制。双方也启动人工智能对话，同意建立人工智能事件沟通渠道，并在晶片领域开展合作。
-
-谢锋还说，中美在联合禁毒、打击电诈、遣返追逃等执法合作不断取得积极成果，互利合作清单进一步向金融服务、能源等领域拓展。“事实充分证明，中美拥有广泛共同利益，合作是主流更是大势，双方完全可以通过对话协商解决分歧，在互利合作中实现共同发展。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77&q=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b331cac13790b4469c0d767e06f9da6c4d354f5f2c52ec90c96f415285e520c&q=75"></div><p align="center"><em>中国批美国以“对等”为名重构以美为中心的贸易网络</em></p>
-
-在民间交往方面，谢锋说，两国元首多次谈及中美人民在世界反法西斯战争中并肩作战、守望相助的历史情谊。他指出，“5年5万”倡议提前两年半完成目标，习近平随后发出“5年10万”的新邀约，反映两国人民渴望交流、期盼合作的愿望。
-
-谢锋说，作为中国驻美大使，他亲历两国元首四次会晤，深切感受到习近平为中美关系开启构建建设性战略稳定关系的新进程，并称今年中美元首的系列会晤表明，元首外交是“定盘星”，相互尊重是“稳定锚”，实际行动是“推进器”。
-
-他说，构建中美建设性战略稳定关系需要双方相向而行、久久为功，并期待双方在两国元首战略引领下，以“钉钉子”精神落实两国元首重要共识，朝着“合作为主、竞争有度、分歧可控、和平可期”的方向，努力走出一条中美两个大国正确相处之道，为世界和平、稳定与繁荣作出新的贡献。
-
-標籤：中国驻美国大使、中美关系、习近平、特朗普
-
-
----
-### 美国晶片管制阴影笼罩 中国半导体股领跌
-
-*2026-12-25 14:06｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61c05bffc35ba4ce71436a237f017a31f26f14af9f62b54700a05c71342e8300%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名男子11月17日在广东深圳证券交易所大楼外一边抽烟，一边查看手机。 （路透社）</em></p>
-
-美国料将进一步收紧对华先进人工智能（AI）晶片及晶片制造设备出口管制，削弱投资者风险偏好。中国股市星期五（12月25日）走低，半导体设备股领跌，蓝筹股料将创下两个月来最大单周跌幅。
-
-截至星期五下午2时，反映中国蓝筹股走势的沪深300指数下跌0.48%，本周累计下跌约2%；上证综合指数下跌0.5%。香港股市因圣诞节假期休市。
-
-科技股跌势更为显著，创业板指数下跌1.71%，科创综指重挫约2.6%。
-
-半导体设备股领跌，京仪装备跌逾8%，矽电股份、屹唐股份、托伦斯和华海清科等纷纷走低。追踪中国上市半导体材料及设备制造商表现的指数早盘重挫4%。AI、影视院线、信息科技和消费电子等板块也跌幅居前。
-
-据路透社报道，美国总统特朗普星期四（12月24日）表明，将签署进一步限制中国获取美国先进AI晶片的法案。北京此前已警告将采取反制措施，引发市场对中美贸易摩擦再度升级的担忧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0&q=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
-
-中国华泰证券在研报中指出，美国进一步收紧对华先进晶片及晶片制造设备出口管制，可能推高中国的算力使用成本，并制约中国晶片产能扩张。
-
-华泰证券认为，尽管美国收紧出口管制从长远来看可能为中国本土半导体设备制造商带来机遇，但短期内仍持谨慎态度，并建议投资者密切关注中国晶片制造企业的资本开支和设备订单变化。
-
-稀土板块则逆势上涨。路透社此前引述消息人士报道，北京正考虑对稀土出口实施新一轮广泛限制，以反制美国大幅收紧对华晶片出口管制。
-
-除了中美科技摩擦升温，中国金融监管部门未公布新的具体稳市措施，也令投资者情绪承压。
-
-中国人民银行行长潘功胜与中国证监会主席吴清星期四举行会谈，讨论进一步优化中央汇金公司的类“平准基金”功能，以及完善资本市场稳市机制等议题，但会后发布的通稿未披露新的具体措施。
-
-標籤：中国、晶片、半导体、中国股市、中美关系、财经看点
-
-
----
-### 卢秀燕卸任台中市长 称愿继续守护台湾蓝天
-
-*2026-12-25 13:32｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b122ec38fcd0071f4fadc75e15600c8497832a85da34177e61fca6db267e0ac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>卢秀燕星期五（12月25日）卸任台中市长时说，守护蓝天是她不会放下的承诺，未来仍愿为“台湾的蓝天”尽一份心力。 （自由时报）</em></p>
-
-被视为国民党2028年总统大选热门人选的卢秀燕卸任台中市长时强调，守护蓝天是她不变的承诺，卸任后仍愿为“台湾的蓝天”尽一份心力。
-
-综合台湾《联合报》《镜报》和《今日新闻》报道，国民党籍的卢秀燕星期五（12月25日）在台中市长交接典礼上，将印信交给民进党籍的新任市长何欣纯，结束八年市长任期。
-
-卢秀燕在卸任致辞时说，职务可以交接、工作可以交棒，但她对台中的爱永远不会改变。
-
-她回顾八年前竞选市长时许下的“市长换人，空气换新”承诺，指市府团队过去八年致力于减少燃煤，已大幅改善空气质量，但台中的空气仍有改善空间。
-
-卢秀燕强调，守护蓝天是她不会放下的承诺。她说，虽然已经卸任，但只要有需要，“我愿意继续为台中、为台湾的蓝天，尽一份心力。任何能让台中好、台湾好的事，我都愿意全力以赴！”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e&q=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99&q=75"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
-
-蓝色是国民党的代表色。在卢秀燕卸任后的政治动向备受关注之际，这番话也引发外界对她参选总统的联想。
-
-卢秀燕致辞期间，台下有男子高喊：“拜托你啦，快去选中华民国的总统。”不过，现场也不时响起嘘声和哄笑声，甚至有人高喊“快走”。何欣纯上台致辞时，则获得热烈掌声和欢呼声。
-
-卢秀燕团队星期四（24日）宣布，卢秀燕将在星期五下午正式进驻台中新办公室，并说明下一步规划。
-
-另据台湾《自由时报》星期五报道，国民党内人士透露，卢秀燕参选2028年总统大选的决定没有改变，目前仍在积极布局，只待适当时机宣布。
-
-党内人士说，尽管党内不少人希望卢秀燕尽快表态，但她认为，在党内气氛对立之际，不宜有太大动作，倾向合作而非对抗。
-
-同日卸任新北市长的侯友宜，也是国民党内被点名角逐下届总统大选的人选。国民党内人士认为，曾代表国民党出战2024年总统大选的侯友宜，再次参选的可能性不高，但凭借扎实的基层实力，仍将在2028年大选中扮演一定角色。
-
-標籤：卢秀燕、台中、国民党、台湾政治
-
-
----
-### 《环球时报》：前军官闯使馆获轻判让人想起战前日本
-
-*2026-12-25 13:06｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc15ed8ea40e936db0c63fb1f54917b6e47898ae48a10a82cbb0bd823f59d8cb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年3月持刀翻墙闯入中国驻日大使馆的日本前陆上自卫队军官村田晃大，12月24日被判监一年半，缓刑四年。图为事发隔天（3月25日），一名日本警员在位于东京的中国驻日大使馆外站岗。 （路透社）</em></p>
-
-日本前自卫队军官持刀闯入中国驻日大使馆被判缓刑后，中国官媒《环球时报》发表社评，批评日本政治和司法受到右翼思潮影响，并将日本当前的社会氛围与二战前军国主义盛行时期相提并论。
-
-《环球时报》星期五（12月25日）发表题为《闯馆凶犯被轻判，让人想起二战前日本》的社评，指东京地方法院的判决进一步撕下日本所谓“和平国家”的假面。
-
-社评写道：“能否把村田晃大关进监狱，相当程度检验着日本将军国主义这头野兽关进牢笼的意愿。现在，答案非常清晰了。”
-
-东京地方法院星期四（12月24日）裁定，日本陆上自卫队前军官村田晃大非法侵入建筑物、违反《枪刀法》及恐吓等罪名成立，判处他18个月监禁，缓刑四年，缓刑期间接受保护观察。
-
-现年24岁的村田晃大今年3月23日从宫崎县出发前往东京，隔天携带一把刀刃长约18公分的菜刀，翻墙闯入中国驻日大使馆，并威胁杀害使馆人员。案发时仍是现役军官的村田，今年8月被自卫队开除。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97c5ffa1281f7f547e66df634d085aa3e5b9abc42e50558ab7d45dd244b81634&q=75"></div><p align="center"><em>持刀闯中国驻日使馆前军官被判监一年半缓刑四年 中国外交部批判决避重就轻</em></p>
-
-综合日本时事通信社和富士新闻网报道，主审法官福岛直之指出，村田企图通过上述行径迫使中国政府改变对日外交立场，想法“自以为是”，他的行为也威胁到作为外交关系基础的使馆及工作人员的安全。
-
-不过，法院考虑到村田犯案时受到抗抑郁药物影响，目前病情已缓解，且表现出悔意，因此判处缓刑。
-
-《环球时报》社评则批评，日方无视事件的外交属性和危险程度，套用国内普通刑事初犯的“从轻模板”，是对《维也纳外交关系公约》原则的严重破坏，也是对暴力威胁外交人员行为的变相纵容。
-
-社评认为，事件暴露出日本自卫队内部管理和教育存在严重问题，也是日本右翼主导的教育体系与政治氛围长期影响下的结果。
-
-社评称，“右翼思潮已成功污染日本政治与司法生态”，主流社会舆论也缺乏应有的谴责和反思。这种集体性的沉默与纵容，“更不禁让人联想起‘二二六’兵变时，日本社会肃杀的军国主义氛围”。
-
-1936年2月26日，一批受激进民族主义思想影响的日本陆军青年军官率领约1400名士兵在东京发动兵变，刺杀多名政府高官，并占领首相官邸等重要设施，企图以武力改造日本政治体制，史称“二二六事件”。
-
-兵变在三天后被镇压，参与策划和发动兵变的17名现役及退役军官随后被判处死刑。但日本军部此后在政治上的影响力进一步扩大，文官政府制约军方的能力日益削弱。
-
-不过，与此次闯馆案不同，“二二六事件”是大批现役军人参与的有组织军事政变。《环球时报》社评并未进一步比较两个时期日本政治和社会环境的异同。
-
-社评还称，闯馆事件的更大背景是，日本近期修订安保三文件、大幅提高防卫预算及发展远程攻击能力等。日本和平宪法第九条的实质约束正逐步被掏空，日本正在回到战前的危险局面，“甚至主动挑起冲突，恐怕已经不只是一个苗头了”。
-
-中国外交部发言人郭嘉昆星期四在例行记者会上表明，中方对判决强烈不满，已向日方提出严正交涉，并批评日方判决“避重就轻、敷衍了事，是在姑息纵容此类极端思想和暴力行径”。
-
-標籤：日本、中国、中日关系、环球时报
+標籤：美国、古巴
 
 
 ---
@@ -732,7 +688,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 16:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442e3e41b16f20e7f0e21ea06df7ad6724a8e114223af4b56089cfda1cce84a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日，一名装扮成圣诞树的男子走在美国纽约街头。如今充满节庆气氛的圣诞节，直到1870年才正式成为美国联邦假日。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F442e3e41b16f20e7f0e21ea06df7ad6724a8e114223af4b56089cfda1cce84a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，一名装扮成圣诞树的男子走在美国纽约街头。如今充满节庆气氛的圣诞节，直到1870年才正式成为美国联邦假日。 （法新社）</em></p>
 
 圣诞节如今是美国最重要的节日之一，但在美国殖民时期，庆祝圣诞节一度属于违法行为。17世纪，清教徒主导的马萨诸塞湾殖民地以宗教信仰和社会秩序为由，禁止民众庆祝圣诞节长达22年。
 
@@ -744,9 +700,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 除了宗教理念，当时圣诞节的庆祝方式也是清教徒抵制这一节日的重要原因。17世纪的欧洲，圣诞庆典往往伴随酗酒、赌博、暴力和破坏财物等行为，与今天强调家庭团聚的节日氛围截然不同。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c09bb74c1fc12834bc5c07f78f6844e55b706eaec527fcc817d79787beefbcdb?w=1200&ssl=1&quality=75"></div><p align="center"><em>物价上涨催生节俭风 日本圣诞蛋糕也从简</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc09bb74c1fc12834bc5c07f78f6844e55b706eaec527fcc817d79787beefbcdb&q=75"></div><p align="center"><em>物价上涨催生节俭风 日本圣诞蛋糕也从简</em></p>
 
 美国米勒斯维尔大学历史学荣休教授布雷默（Francis Bremer）指出，清教徒反对的主要是圣诞庆典中的世俗放纵行为，而马萨诸塞湾殖民地是当时新英格兰地区唯一正式颁布圣诞禁令的清教徒殖民地。
 
@@ -766,7 +722,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 15:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae6429311f847ca5ee3dbbf667db577de0d8524449f48f56d7de05ea2101f59f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae6429311f847ca5ee3dbbf667db577de0d8524449f48f56d7de05ea2101f59f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本当局正在调查黑客访问了哪些数据，以及有多少人受到影响，计划在查清情况后于明年1月恢复服务。 （路透社）
 
@@ -788,7 +744,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 15:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81cd3582fa8c8d26d9fc6e8fd948390a56fbb889e121a6c08ce10744b808c2b6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81cd3582fa8c8d26d9fc6e8fd948390a56fbb889e121a6c08ce10744b808c2b6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 韩国关税厅披露，旅客在线申报系统疑遭网攻后，可能外泄的信息包括姓名、出生日期、随行家属人数及机组成员身份。图为11月25日，旅客在首尔明洞商圈摊位前驻足。 （法新社档案照片）
 
@@ -810,7 +766,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 美国科技富豪马斯克星期四（12月24日）在X平台转发日本人口帖文，称日本死亡人数约为出生人数的两倍，日本正在走向衰亡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/69b761b91fa51c72d68fedd46686402169f7047bd004f867d760432c7e526548?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69b761b91fa51c72d68fedd46686402169f7047bd004f867d760432c7e526548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 育有14名子女的马斯克星期四再谈人口危机，直言日本正走向衰亡。 （法新社档案照片）
 
@@ -832,7 +788,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 14:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8816ffe95d3dd1561810347c1c06e53ab45c591b3294843ef3b3fdea07ad0e30?w=1200&ssl=1&quality=75"></div><p align="center"><em>最新民调显示，MAGA阵营对AI态度呈拉锯状态，挺用者微弱领先，非MAGA特朗普选民则更排斥。图为10月7日，美国总统特朗普（中）在得克萨斯州圣安东尼奥出席中期选举造势集会。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8816ffe95d3dd1561810347c1c06e53ab45c591b3294843ef3b3fdea07ad0e30%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>最新民调显示，MAGA阵营对AI态度呈拉锯状态，挺用者微弱领先，非MAGA特朗普选民则更排斥。图为10月7日，美国总统特朗普（中）在得克萨斯州圣安东尼奥出席中期选举造势集会。 （路透社档案照片）</em></p>
 
 最新民调显示，2028年美国总统大选前，选民对人工智能（AI）态度审慎，更倾向支持从未用过AI的候选人，为准备在新一年布局的潜在参选人敲响警钟。
 
@@ -844,9 +800,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 曾谈及个人使用AI的潜在人选首当其冲，包括即将卸任的加州州长纽森、副总统万斯、离任在即的佛州州长德桑蒂斯与硅谷选区联邦众议员康纳。唯独万斯在共和党初选中或留有一线余地。在特朗普阵营内部，自认属“ 让美国再次伟大 ”（MAGA）的选民对AI态度拉锯，非MAGA群体则更排斥。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c761138110c931e30f58f521f4c68ca95b04aa942e798c965757a3985069b13?w=1200&ssl=1&quality=75"></div><p align="center"><em>万斯保守派集会遭嘘 2028选情受考验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c761138110c931e30f58f521f4c68ca95b04aa942e798c965757a3985069b13&q=75"></div><p align="center"><em>万斯保守派集会遭嘘 2028选情受考验</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f85ee29a157556b8ccc70fc5d625c71ed92f240b79e95b095112b4b915a889f?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：万斯鲁比奥若联手竞选 将无人能敌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f85ee29a157556b8ccc70fc5d625c71ed92f240b79e95b095112b4b915a889f&q=75"></div><p align="center"><em>特朗普：万斯鲁比奥若联手竞选 将无人能敌</em></p>
 
 即便如此，AI未必构成绝对门槛。调查称，45%受访者表示即便候选人的AI与科技立场与己不符仍会投票，37%视之为底线。
 
@@ -858,7 +814,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 13:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e079791bcf69a0a45a72759ed9e8f5d7e0b25b6a7110900d647e9e9cdbe46f9?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e079791bcf69a0a45a72759ed9e8f5d7e0b25b6a7110900d647e9e9cdbe46f9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月24日，NASA直播画面截图显示，美加宇航员梅农与库特里克在国际空间站外执行太空行走，尝试更换故障冷却泵。 （法新社）
 
@@ -880,7 +836,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 日本政府星期五（12月25日）通过2027财年预算案，防卫费逾13万亿日元，连续15年刷新纪录。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca15bd3a6cd655754723fd71d38e32c0afbe7641fd6268d56971937c92ae1221?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca15bd3a6cd655754723fd71d38e32c0afbe7641fd6268d56971937c92ae1221%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本政府12月25日通过2027财年预算案，防卫费逾13万亿日元，连续15年创新高。图为日本首相高市早苗12月18日在东京首相官邸，就内阁通过新版安保文件修订案向媒体发表讲话。 （法新社）
 
@@ -896,11 +852,11 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 连续四年创新高 日本新财年预算料达逾万亿新元
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fef47f5c1b8cc1f240532dc0ef7d5819c108e241bffe53fcfd15b9e81beeda1d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffef47f5c1b8cc1f240532dc0ef7d5819c108e241bffe53fcfd15b9e81beeda1d&q=75"></div>
 
 日本修订安保三文件 中国军事专家称谋求先发制人打击能力
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div>
 
 防卫费连年攀升引发东京万人集会抗议及各界示警，忧高市早苗政府扩军损民生，重蹈战争覆辙。
 
@@ -912,7 +868,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 11:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/913014280b502d5fb75a88865daeb0a7a65b405e65c45c3c2cc7b7950b167c00?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F913014280b502d5fb75a88865daeb0a7a65b405e65c45c3c2cc7b7950b167c00%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本拟将大学扩招例外范围延伸至半导体等成长产业，并探讨延长限招制度五年。图为12月21日，东京村田制作所办公室内展示的骑行机器人。 （路透社档案照片）
 
@@ -932,7 +888,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 10:20｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4bde4ee195864d30cdedf4da1fef980f76cc48ed9e435a472eac80f5381b27b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4bde4ee195864d30cdedf4da1fef980f76cc48ed9e435a472eac80f5381b27b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本五年期驻日美军分摊费创纪录达1.66万亿日元（约133亿新元），图为冲绳嘉手纳空军基地。 （路透社档案照片）
 
@@ -947,28 +903,6 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 美军在日的长期大规模驻扎可追溯至日本二战战败，相关分摊费用一直招致反基地人士的批评。不过，官方与分析人士指出，这笔款项的很大一部分会回流日本国内经济，主要用于支付驻日美军基地日本雇员的工资、水电费及设施维护等开支。
 
 標籤：日本、美军
-
-
----
-### 罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
-
-*2026-12-25 09:57｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fff05b6d59beae59ed0348a5503c7d3f731b31eef30e78fb3c76f47763373f62?w=1200&ssl=1&quality=75"></div>
-
-12月25日，悉尼勃朗特海滩掀起大浪，一名救生员在旁戒备。 （法新社）
-
-澳大利亚东海岸周五遭遇狂风暴雨袭击，悉尼在风雨交加中迎来20年来最冷的圣诞节之一。
-
-澳洲气象局指出，星期五（12月25日）上午悉尼沿海地区录得高达每小时117公里（约72英里）的阵风，建议公众避免前往悉尼举世闻名的海滩。在南半球盛夏期间，到海滩戏水原本是当地传统的圣诞节消遣。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fbc688d312fec35b33c49db797078889c12b0380e08a1f723ee666aa6e349e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月25日，悉尼勃朗特海滩巨浪拍岸，几名头戴圣诞帽的女孩站在聚会警示牌前。（法新社）</em></p>
-
-气象局同时对新南威尔士州、维多利亚州和昆士兰州发布危险大风与巨浪预警，并预测悉尼海域将出现高达6米的巨浪。
-
-气温方面，悉尼周五最高预计仅21摄氏度（约70华氏度），为2007年以来最冷的圣诞节，部分地区降雨量预计可达100毫米（约3.9英寸）。
-
-標籤：悉尼、海滩、风暴
 
 
 ---
@@ -1002,7 +936,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 09:00｜李可爱*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6c538d818c4c7b7373b175ee6758516f5c6dc36612cb4de0525cb9e7949a2e1?w=1200&ssl=1&quality=75"></div><p align="center"><em>尽管华尔街普遍看好2027年，若要美国股市再创奇迹，追根究底还是需要企业们真金白银的盈利。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6c538d818c4c7b7373b175ee6758516f5c6dc36612cb4de0525cb9e7949a2e1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尽管华尔街普遍看好2027年，若要美国股市再创奇迹，追根究底还是需要企业们真金白银的盈利。 （法新社）</em></p>
 
 从年初 油价 飙升，到4月美国股市收复 美伊战争 爆发以来的失地，反映大盘走势的标准与普尔500指数重返历史高位，再到11月晶片巨头 英伟达 （Nvidia）风波冲击 科技股 、 美国联邦储备局 重启加息，2026年的美国股市犹如坐过山车，行情跌宕起伏，每个季度都让人们心惊胆跳。
 
@@ -1014,9 +948,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 第二，是谁在撑住大盘。按吴添福截至12月11日的统计，标普500成份股的股价涨幅中位数为6.16%，但彭博的美股“七巨头”指数却在同期下跌4.38%。标普500是按市值加权，科技巨头的一举一动对该指数的影响会比其他成份股更大，这一定程度掩盖了其他成份股的涨势。科技巨头如何牵动大盘与指数，英伟达就是今年最鲜明的例子。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9237892c5d81bcd0326b2ddb94dfd21d9895eb18adefd97a6b0404dd2a5ca6b?w=1200&ssl=1&quality=75"></div><p align="center"><em>华尔街预测标普500指数明年还能再涨13%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9237892c5d81bcd0326b2ddb94dfd21d9895eb18adefd97a6b0404dd2a5ca6b&q=75"></div><p align="center"><em>华尔街预测标普500指数明年还能再涨13%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952?w=1200&ssl=1&quality=75"></div><p align="center"><em>更多策略师大幅下调美股明年底目标位 标普500指数最低7000点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952&q=75"></div><p align="center"><em>更多策略师大幅下调美股明年底目标位 标普500指数最低7000点</em></p>
 
 每年年尾华尔街所说的“圣诞老人涨势”（Santa Rally），也就是12月最后五个交易日和开年首两个交易日，投资者有什么可期待的？摩根大通曾统计，1967年至2025年的59个观察期中，标普500有42次上涨，约占七成，平均涨1.15%。按开年实际利率变化划分，开年利率上升的情况下，指数平均起0.28%，利率下降的情况则是平均走高2.01%。
 
@@ -1026,7 +960,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 不过陈希扬认为，部分坏消息已经逐步反映在目前的股价了。但他对过快加仓仍持谨慎态度，比较倾向在回调时逐步增持。至于会不会出现“圣诞老人涨势”，他说：“AI巨额投资和利率上升的忧虑还在困扰市场。此外，‘恐惧与贪婪情绪’也显示市场正处在极度恐惧状态。12月最直接的催化剂可能来自原油价格回落。这有望缓解市场对通胀的担忧，进而减弱进一步加息的势头。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e8d675eb543c9e2ac48cc0bc0613f23b38dd3e9455d059aa5c8804593fb65da?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e8d675eb543c9e2ac48cc0bc0613f23b38dd3e9455d059aa5c8804593fb65da&q=75"></div>
 
 也有分析师在社交平台上举出支持“圣诞老人涨势”的理由，11月急跌已压低部分科技股估值，若美债收益率回落，资金可能回补之前减持的股票，小型股和其他行业也有机会接力。他们也承认逆风很可能来自通胀。物价仍高，就业增长却偏弱，美联储在控制通胀和维持就业间的取舍更难。再加上圣诞假期期间交易通常偏淡，任何涨势也容易被卖盘打断。
 
@@ -1050,13 +984,13 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 板块间表现的差异也可能比指数涨跌更明显。陈希扬认为，高利率若持续，美国金融股得面对融资成本和潜在的信用风险，财富管理和投资银行业务收费也可能承压。对于贵金属，他则审慎乐观，认为它们可对冲通胀和地缘风险。若美联储在下半年转趋温和，这板块有望受惠。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c22307d881051ce77a0faef3b3f128f4d3d234791706263db950a6ca954e433b?w=1200&ssl=1&quality=75"></div><p align="center"><em>从辞职到复职，英伟达首席执行官黄仁勋的去留牵动华尔街，也成了全球茶余饭后的话题。英伟达这场一波三折的风波，为2026年美股添了一个颇具色彩的结尾。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc22307d881051ce77a0faef3b3f128f4d3d234791706263db950a6ca954e433b&q=75"></div><p align="center"><em>从辞职到复职，英伟达首席执行官黄仁勋的去留牵动华尔街，也成了全球茶余饭后的话题。英伟达这场一波三折的风波，为2026年美股添了一个颇具色彩的结尾。（路透社）</em></p>
 
 在与2026年说再见之前，少不了谈到这年最令人“难忘”、闹得热烘烘的 英伟达事件 。吴添福说：“从 黄仁勋 辞职消息公布前的收盘算起，到11月20日，股价下跌将近28%。黄仁勋11月23日复职引发急涨，公司治理问题却继续受到关注。英伟达12月4日延迟提交季度报告，后来又披露财务报告内部控制存在重大缺陷。整个事件还在演变中，绝对牵动人心。”
 
 这场风波也让许多投资者重新审视企业的接班安排。涂骏祥就说，它暴露了AI投资中容易被忽略的关键人物风险。“技术领先或许足以支撑较高的估值，但投资者也该问，这部分的溢价有多少是来自对掌舵人的信任？”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/811f165ac65fbd8c5fa225c6c68df7af91db65df7673df081bed8bc3c3b7ee7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年12月2日，纽约证券交易所大厅内展示着股神巴菲特的照片。这位美国亿万富翁曾将一家濒临倒闭的新英格兰纺织厂发展成为今天的伯克希尔哈撒韦公司，并跻身史上最成功的投资者之列。巴菲特在今年12月1日去世，享年96岁。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F811f165ac65fbd8c5fa225c6c68df7af91db65df7673df081bed8bc3c3b7ee7c&q=75"></div><p align="center"><em>今年12月2日，纽约证券交易所大厅内展示着股神巴菲特的照片。这位美国亿万富翁曾将一家濒临倒闭的新英格兰纺织厂发展成为今天的伯克希尔哈撒韦公司，并跻身史上最成功的投资者之列。巴菲特在今年12月1日去世，享年96岁。（法新社）</em></p>
 
 吴添福同样把接班安排列为明年的观察重点。他举例，英伟达在黄仁勋辞职后由财务总监暂代，才启动物色继任者的程序。相比之下，伯克希尔哈撒韦（Berkshire Hathaway）在掌管人，也就是一代股神 巴菲特 （Warren Buffett）在12月逝世之前的11个月，就已将首席执行官一职交给阿贝尔（Greg Abel）。
 
@@ -1314,7 +1248,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-25 11:53｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9842a175e123b0203057c30ac84e1821e3d31aa42e50f17d7c4a08eaec495e5b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9842a175e123b0203057c30ac84e1821e3d31aa42e50f17d7c4a08eaec495e5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 马国外交部12月25日发文告，驳斥菲律宾重申沙巴主权声索及拟援助涉事公民的声明。 （《星报》档案照片）
 
@@ -1330,11 +1264,11 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 在沙巴垂钓误闯菲水域 15名中国与马国游客被捕
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/812f9f072d435921b17b8296db969cc10f73e970dbd4228b85d0e9a68067138f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F812f9f072d435921b17b8296db969cc10f73e970dbd4228b85d0e9a68067138f&q=75"></div>
 
 菲省长促沙巴协助释放七名涉闯马国海域公民
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/776efab5269198c4d53e4872d862ddef5f6953ea142a4d2b90d8561acd50ccf8?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F776efab5269198c4d53e4872d862ddef5f6953ea142a4d2b90d8561acd50ccf8&q=75"></div>
 
 菲方的主张源于1878年苏禄苏丹与英商的协议，菲方认定是租赁，马方则认为是永久割让。自1963年沙巴加入马来西亚后，马方始终不予承认。
 
@@ -1478,7 +1412,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 17:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42ec135fcc2e7b0270639470539315ae32abd235001e7ec4dd05a55df3afc1b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>郭河（Kok River）流经泰国北部与缅甸东北部边境地区，泰国专家发现河流发生砷污染，河水中的砷含量达泰国安全标准的30倍，威胁下游水源、农田和社区。 （美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42ec135fcc2e7b0270639470539315ae32abd235001e7ec4dd05a55df3afc1b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>郭河（Kok River）流经泰国北部与缅甸东北部边境地区，泰国专家发现河流发生砷污染，河水中的砷含量达泰国安全标准的30倍，威胁下游水源、农田和社区。 （美联社）</em></p>
 
 （曼谷美联电）缅甸和老挝的边境矿场排出的毒水多年来持续污染泰北河流，近年人工智能与先进科技热潮推高稀土需求，更进一步加剧这一问题。泰国政府已向缅甸当局和缅甸稀土材料的主要进口国中国寻求协助，但由于缅甸长期受民族冲突和内战困扰，采矿活动几乎不受任何政府有效管控，要彻底终结跨境污染，前景充满不确定性。
 
@@ -1490,9 +1424,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 泰国政府已禁止向缅甸出口用于采矿的化学品，锁定至少50座造成毒水污染的矿场，并要求缅甸当局展开调查，考虑下令暂停开采至少半年。然而，缅甸境内许多矿场实际上由反军方武装组织控制，令区域协作治理难上加难。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/523550101e78086fd57d1d69ec01021926f37f5dd95d6eb0085efe50cd2d4797?w=1200&ssl=1&quality=75"></div><p align="center"><em>缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F523550101e78086fd57d1d69ec01021926f37f5dd95d6eb0085efe50cd2d4797&q=75"></div><p align="center"><em>缅甸采矿活动疑污染泰北河流 威胁沿岸居民生计</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c954f43d7db43a5a4c5b9227228e268e852e1d59121497b2b430703010a6bdc3?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国智库：东南亚采矿活动或排放有毒物质污染河流</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc954f43d7db43a5a4c5b9227228e268e852e1d59121497b2b430703010a6bdc3&q=75"></div><p align="center"><em>美国智库：东南亚采矿活动或排放有毒物质污染河流</em></p>
 
 美国智库史汀生中心指出，缅甸境内的持续冲突使各方无法跨越国界及不同河流系统，对这一问题形成统一的应对措施。
 
@@ -1598,7 +1532,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 菲律宾中部朗布隆省近一个月发现超过250只海龟死亡，包括玳瑁、绿海龟和丽龟等珍稀物种。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4432bb887894bf0fb1ab8e2a7b64304ee3366da92181e5391d5faecb0426fba?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4432bb887894bf0fb1ab8e2a7b64304ee3366da92181e5391d5faecb0426fba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 菲律宾朗布隆省近期发现大量死海龟。图为12月14日，地方官员在朗布隆省马格迪旺村的海边检查一只死海龟尸体。 （法新社）
 

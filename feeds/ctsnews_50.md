@@ -1,28 +1,78 @@
-### 北美院線票房睽違7年破百億　台灣創疫情後新高 - 娛樂
+### 紐約地鐵再傳暴力攻擊　女子遭潑漂白粉後毆打 - 國際
 
-*2026-12-25 16:10｜華視新聞網*
+*2026-12-25 17:55｜華視新聞網*
 
-北美院線票房睽違7年破百億 台灣創疫情後新高
+紐約地鐵再傳暴力攻擊 女子遭潑漂白粉後毆打
 
-最近兩部重量級續集大片年末正面交鋒，不只帶動北美締造影史最賣座的週末，年度票房更睽違7年，首度突破百億美元大關！台灣今年的院線票房也已來到新台幣81億元，再創疫情後新高。而帶動這波院線復甦的其中一大關鍵，恰恰就是從小習慣數位娛樂的年輕世代。
+美國紐約地鐵站再傳暴力事件。一名女子21日晚間，被另一名24歲的女子潑灑漂白粉，接著發動暴力攻擊。而嫌犯當天上午才剛對另外一名懷孕35週的女子眼睛潑灑漂白粉，接連犯案引發外界關注。面對亞裔社群安全問題，紐約政界也開始推動「平安回家」計畫，從公共交通安全、仇恨犯罪防治到警員培訓等面向加強防範。美國亞裔基金會也宣布成立「亞裔安全基金」，承諾投入第一筆約台幣8億2000萬元，守護亞裔居民安全。
 
-頭上戴著末日面具，美國加州洛杉磯酋長戲院外頭早早就排起了長長人龍，大家迫不及待，因為這可不是普通的週末，一頭是超級英雄跨宇宙集結，另一頭是科幻史詩最終章，沙丘末日兩部年度重量級大片，同日上映正面交鋒，直接帶動北美整體週末票房，飆破4.6億美元衝破影史紀錄。
+抓著深綠衣女子的頭髮及外套，深綠衣女子則是跪地穩住身體，兩人緊抓住對方僵持不下，受害者維拉托羅說：「她走過來開始朝我丟粉末，然後我追著她，問她，妳為什麼要朝我丟這個，她就繼續把整瓶粉末都朝我丟。」
 
-洛杉磯影迷Casey Dalton說：「這將會是個電影盛宴般的週末，我很高興電影又讓大家重返戲院。」這股耶誕檔期的觀影熱潮，也讓北美年度票房在當地時間22日，一舉跨過百億美元大關。
+21日晚間，維拉托羅在美國紐約哈林區一處地鐵站，遭24歲嫌犯鮑德溫鎖定，鮑德溫疑似先朝她潑灑清潔用化學物質，隨即發動暴力攻擊，受害者維拉托羅說：「我朝她揮拳，猛打她反擊，她則拉扯我的頭髮，我當時有向旁人求救。」
 
-而這可是疫情爆發以來，過去整整7年都沒出現過的驚人數字，即便是票房表現最亮眼的2023年，全年票房也還不到90億美元，而今年甚至還沒結束，票房就已經比去年同期成長約兩成，就算考量電影票價上漲，美國兩大連鎖影城，今年前9個月的平均票價，分別上漲約3%和5%，但實際觀影人次卻分別成長近17%和12%。
+檢察官表示，攻擊案中的神祕白色粉末是漂白粉，維拉托羅目前雙眼灼傷，右眼下方有撕裂傷和出血，而其實同一天上午，鮑德溫才剛向一名懷孕35週的女子眼睛，潑灑漂白粉後揚長而去，美國紐約州聯邦眾議員孟昭文說：「我們著手規劃的『平安回家』計畫，包含一系列務實且具實質意義的方案，旨在預防暴力，保護最脆弱的社群，並確保每一位紐約人，都能在城市中自由通行，不用心懷恐懼。」
 
-從暑假檔期的奧德賽、蜘蛛人，到堪稱今年影壇一大驚喜的小成本恐怖片愛你致死不渝，各類型電影接連締造票房佳績，今年全球院線總票房預估上看355億美元，而這股觀影熱潮也反映在台灣，2026全台累積票房已突破新台幣81億元，提前超越去年全年成績再創疫情後新高。
+「平安回家」倡議包含四個面向，包括公共交通安全，防範青少年暴力問題，仇恨犯罪防治，以及加強警員培訓等，紐約市長曼達尼說：「紐約市民已經呼籲政府採取行動，我很榮幸，能與我們的國會女議員並肩站在一起，共同推動公共安全的願景。」
 
-電影產業分析機構執行長Stan Ruszkowski說：「年輕世代今年確實走進了電影院，他們是2026年成功的一大關鍵，而且不只是Z世代，年長世代也持續進場觀影。」
+22日美國亞裔基金會，也宣布成立「亞裔安全基金」，承諾投入首筆2500萬美元，約台幣8.2億元，希望透過加強巡邏與援助受害者等措施，保障紐約亞裔居民安全，未來也會推廣到全美國。
 
-出乎意料的是，這波院線復甦的主力其實是年輕世代，根據美國戲院產業協會的調查，Z世代過去一年平均進戲院6.2次，比2022年增加了35%，也證明即便在串流當道的年代，大銀幕的魅力依舊不減。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115934.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113505.jpg"></div>
+標籤：美國、紐約、攻擊、地鐵
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113816.jpg"></div>
 
-標籤：蜘蛛人、沙丘、電影、美國、好萊塢、票房、奧德賽、愛你致死不渝
+---
+### 桃機今年逾900起束帶卡轉盤　旅行社將停送束帶 - 生活
+
+*2026-12-25 17:50｜華視新聞網*
+
+桃機今年逾900起束帶卡轉盤 旅行社將停送束帶
+
+出國玩愛用行李束帶的民眾要特別注意了！桃園機場統計，今年到十月為止，已經發生九百多起束帶脫落、卡住轉盤的意外。為了避免影響行李輸送，桃機出面呼籲旅客別再使用束帶，現在可樂旅遊就開出第一槍，宣布明年1月1日起出發的團體行程，將全面停止贈送行李束帶，其他旅行社業者也表示將加強宣導，研擬相關配套措施。
+
+機場行李轉盤上，綠色行李箱束帶脫離行李箱，卡進輸送帶裡，另一頭還有束帶孤零零地掛在機器上，不少民眾出國玩都愛用束帶固定行李，也有旅行社會發送行李束帶給旅客，方便辨識團客，但桃園機場統計，截至今年十月為止，已經發生超過900起束帶卡住轉盤的意外事故。
+
+旅客說：「因為這個行李箱比較薄，所以想說這樣比較可以支撐它的重量，比較安全這樣，如果會卡的話，可能下次就覺得，如果他們有宣導的話，那我知道我可能下次就選擇就不要用這樣。」旅客說：「為了讓我的行李能夠安全吧，可能就是會搜尋看看，有沒有替代的方案吧。」
+
+為了行李疏運及分揀系統穩定性，桃機已經開始呼籲旅客別再使用束帶，國內大型旅行社可樂旅遊也開出第一槍，宣布明年1月1日起，團體行程將不再發放行李束帶。
+
+桃園機場副總經理余崇立說：「行李綁帶確實對行李處理系統，是非常大的一個潛在的風險，那如果旅客需要辨識行李，或者是需要穩固行李的話，建議都可以採用其他的方式，非常開心有旅行社願意做出這樣子的改變，希望有更多的旅行社可以響應。」
+
+而雄獅旅遊表示會加強宣導，提醒旅客使用束帶時務必確實扣緊固定，五福旅遊考量到旅客實際使用需求，以及行李束帶具有品牌識別功能，是旅遊業常見的品牌輔銷品，因此在兼顧雙方需求的前提下，會審慎評估研擬相關配套措施，東南旅遊則說，將持續關注桃機相關宣導與後續措施，出國旅遊如何在茫茫行李中，一眼辨認出自己的行李箱，又不會影響機場運輸安全，愛用束帶的旅客，恐怕得想想新的替代辦法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115661.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115934.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115939.jpg&q=75"></div>
+
+標籤：機場、行李箱、卡住、轉盤、束帶、桃機
+
+
+---
+### 口誤！　陳其邁.徐榛蔚卸任　政績被說「罄竹難書」 - 政治
+
+*2026-12-25 17:50｜華視新聞網*
+
+口誤！ 陳其邁.徐榛蔚卸任 政績被說「罄竹難書」
+
+今(25)日是各縣市新舊任縣市長的交接暨就職儀式，為高雄打拚六年、交出漂亮成績單的高雄市前市長陳其邁，交棒給賴瑞隆，內政部長劉世芳擔任印信交接的監交官，致詞時，劉世芳誤用了形容罪狀極多的貶義成語，稱讚陳其邁施政成績「罄竹難書」，台下的陳其邁雖然有些尷尬，還是雙手合十致謝，誤用的還有花蓮縣長的就職典禮，司儀稱前縣長徐榛蔚8年政績罄竹難書，一旁的男司儀也是一陣錯愕。
+
+高雄市長賴瑞隆說：「余誓以至誠，恪遵國家法令。」宣誓就職這一刻起，高雄市長換人做，由賴瑞隆接任，司儀說：「交接印信。」前市長陳其邁把印信交給賴瑞隆，代表著市政正式交棒，內政部長劉世芳特別南下，回到高雄擔任監交人，只是儀式後的致詞，內政部長劉世芳說：「我想大家對於邁邁市長的功績，可以說呢，罄竹難書。」
+
+劉世芳稱讚陳其邁，施政成績「罄竹難書」，而這句成語是形容一個人罪狀極多的貶義詞，當下陳其邁雖然有些尷尬，還是雙手合十向劉部長感謝，只是誤用同一句成語的還有這一場。
+
+花蓮縣前縣長徐榛蔚說：「祝福花蓮縣，恭喜花蓮縣，謝謝。」卸任的花蓮縣長徐榛蔚致詞完，司儀接上，原本也是要大力讚許徐前縣長，沒想到，司儀說：「真的，她的政績可以說是罄竹難書。」
+
+稱徐前縣長八年政績可以說是罄竹難書，此話一出，旁邊的男司儀有些錯愕，還轉頭看了看台上其他人，有點似笑非笑，兩場儀式都誤用了貶義成語，成為被談論的話題，不過大家知道並非是有意的批評，只當是典禮中幽默的橋段。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F62%2Fca%2F18%2Ff4%2F62ca18f408ccde9fc55d16b656717988.webp&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/8e/85/5b/0b/8e855b0bb7d2f57556c953e5d5c43f57.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110075.jpg&q=1"></div>
+
+標籤：陳其邁、市長、交接、罄竹難書、徐榛蔚
 
 
 ---
@@ -40,11 +90,11 @@
 
 首輪投票就順利勝出，許原龍除了表達感謝，對於是否有跟綠營合作，他則否認，這場議長之爭，不僅打破謝家長年主導議會的政治版圖，也讓彰化縣議會首度出現正副議長藍綠配，不過許原龍未遵照國民黨團提名結果，是否會面臨黨紀處分，外界也關注藍營黨中央將如何決議。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115832.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115832.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115819.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115819.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115812.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115812.jpg&q=1"></div>
 
 標籤：選舉、民進黨、國民黨、議長、彰化縣議會、許原龍、藍綠合
 
@@ -66,7 +116,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114704.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610133089303.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610133089303.jpg&q=1"></div>
 
 標籤：選舉、國民黨、台中市議會、議長、顏莉敏、張清照、民眾黨、藍白合
 
@@ -90,9 +140,9 @@
 
 到了夜晚，世界各地也陸續點亮五顏六色的耶誕燈飾，民眾穿梭在熱鬧的耶誕市集，欣賞璀璨燈海，感受濃濃節慶氣氛，迎接一年一度的耶誕佳節。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113239.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113239.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115812.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115812.jpg&q=1"></div>
 
 標籤：耶誕節、芬蘭、耶誕老人
 
@@ -112,7 +162,7 @@
 
 而今天的選舉，65名議員全到，民進黨正副議長，都是獲得39票，等於綠營33個席次，票票都入匭，還都獲得6位無黨籍議員的支持，整場投票過程順利，高雄議會也將開啟新局面。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115767.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115767.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
 
@@ -138,11 +188,11 @@
 
 自從九合一大選後，基隆市的議長選情就成為焦點，國民黨原本擁有13席，民進黨11席，無黨籍5席民眾黨2席與親民黨1席，但隨著國民黨議員藍敏煌與蔡旺璉，先後宣布退黨，讓國民黨從13席減少為和民進黨一樣的11席，而無黨籍議員則從5席增加至7席，成為議長選情的關鍵票數。而如今選舉當下，又爆發意外插曲，究竟基隆市議會未來如何跨黨派合作為民喉舌，也成為外界關注焦點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2F88%2F6a%2Fae%2F25886aaed0f2255d8dab55c06e589219.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2F88%2F6a%2Fae%2F25886aaed0f2255d8dab55c06e589219.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114663.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114663.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114179.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114179.jpg&q=75"></div>
 
 標籤：選舉、基隆市議會、議長、副議長、呂美玲、藍敏煌
 
@@ -166,9 +216,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611263105673.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108015.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612033108015.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610273094481.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610273094481.jpg&q=1"></div>
 
 標籤：餐廳、漲價、吃到飽、ＢＵＦＦＥＴ、漢來海港、豐FOOD
 
@@ -190,11 +240,11 @@
 
 溫泉餐廳員工說：「第一盤是蔬菜，然後第二盤是我們的海鮮，第三盤是我們的豬肉，(我們是以)海鮮肉類來為主題，吃起來很美味這樣子。」充滿日本特色的美味料理，現在在宜蘭太平山也吃得到，遊客來到這裡，不用另外生火，就能享受熱騰騰的蒸煮料理，來到太平山除了泡湯又多了一種不一樣的體驗。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115806.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115806.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115805.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115805.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115800.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115800.jpg&q=1"></div>
 
 標籤：美食、太平山、地熱
 
@@ -228,9 +278,9 @@
 
 技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110477.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115800.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115800.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115799.jpg"></div>
 
@@ -244,7 +294,7 @@
 
 勞力士名錶「金皮蛋」90萬起標！ 彰化分署1/5拍賣、開放現場賞錶
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F04%2Fd0%2F0b%2Fd4%2F04d00bd477837fe263d3ac5f6560dc57.webp&q=1"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
 
 法務部行政執行署彰化分署受台灣彰化地方檢察署囑託，辦理檢察囑託扣押物變價，將於明年1月5日上午 10 時，在彰化縣警察局一樓中庭公開拍賣勞力士(ROLEX)俗稱「金皮蛋」手錶 1 只，起標價為新台幣 90 萬元，歡迎喜愛名錶及有意收藏的民眾把握機會，踴躍到場競標。
 
@@ -254,11 +304,11 @@
 
 彰化分署表示，透過檢察機關與行政執行機關的專業分工，辦理偵查中扣押物變價，除有助於維護扣押物之經濟價值，亦能減少長期保管所衍生的負擔。彰化分署提醒，拍賣標的以現場實物為準，分署不負物之瑕疵擔保責任，民眾應於競標前自行確認手錶及相關配件之現況，詳細應買資格、繳款方式及注意事項，請參閱拍賣公告。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115806.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115806.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115805.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115805.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115800.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115800.jpg&q=1"></div>
 
 標籤：拍賣、彰化、手錶、勞力士
 
@@ -270,11 +320,11 @@
 
 華視綜藝大放異彩！MyVideo年度節目排行《週末最強大》勇奪冠軍
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/dd/2f/15/82/dd2f158225c09de6ab81335a260f02df.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
 
 華視綜藝節目再傳捷報！台灣大哥大 MyVideo 昨（ 22 日）公布 2026 年度影音排行榜，華視綜藝節目表現亮眼，由胡瓜、陳亞蘭、歐漢聲（歐弟）聯手主持的《週末最強大》第二季勇奪年度節目冠軍，大型跨國選秀節目《宇宙啦啦隊》也拿下年度節目榜第四名，華視兩大綜藝節目雙雙挺進年度前五強。今年 MyVideo 全年累積觀看次數突破 2.2 億次，台灣原創綜藝更一舉包辦年度節目榜前五名。從融合台灣本土文化的歌中劇與古裝短劇，到結合台韓娛樂產業資源的偶像養成選秀，華視展現多元節目製作實力，也讓優質原創內容在 OTT 影音平台持續發揮影響力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/fa/55/f8/5d/fa55f85dd4e1c60170404f254a1203ea.webp"></div><p align="center"><em>My Video2026年度節目排行榜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Ffa%2F55%2Ff8%2F5d%2Ffa55f85dd4e1c60170404f254a1203ea.webp&q=1"></div><p align="center"><em>My Video2026年度節目排行榜</em></p>
 
 由華視出品的《週末最強大》第二季拿下台灣大哥大 MyVideo 2026 年度節目冠軍，接受 MyVideo 獨家專訪的胡瓜坦言，當初剛開始製作節目時，其實也沒有把握能否受到觀眾喜愛，一心只想將台灣本土精神發揮出來。如今《週末最強大》獲得觀眾與網友的支持，讓他相當感謝，也很開心自己能夠參與台灣音樂的傳承。
 
@@ -290,45 +340,45 @@
 
 《宇宙啦啦隊》成功拿下MyVideo年度節目榜第四名
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/be/be/12/cd/bebe12cd8f3ba7868da72166ef9f40f2.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2Fbe%2F12%2Fcd%2Fbebe12cd8f3ba7868da72166ef9f40f2.webp&q=1"></div>
 
 除了《週末最強大》勇奪年度冠軍，由華視參與共同出品的大型跨國選秀節目《宇宙啦啦隊》也交出亮眼成績單，成功拿下 MyVideo 年度節目榜第四名。節目邀請韓流天團 SUPER JUNIOR 成員銀赫擔任主持人，結合台韓娛樂產業資源，將韓式偶像培訓制度融入啦啦隊文化與實境選秀，透過赴韓特訓、舞台競演及成團出道，呈現女孩們勇敢追夢的成長歷程，展現台灣原創綜藝的創新與多元面貌。
 
 從《週末最強大》傳承台灣本土綜藝文化，到《宇宙啦啦隊》打造跨國偶像養成舞台，華視兩大綜藝節目雙雙躋身 OTT 影音平台年度前五強，不僅獲得觀眾肯定，也展現華視節目的跨平台影響力與長尾收視效應。華視將持續深耕台灣原創內容，透過多元題材、文化傳承與創新製作，為觀眾帶來更多精彩的優質節目。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/43/18/13/82/431813823cf7bda4faa69fdcee8c25a2.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F43%2F18%2F13%2F82%2F431813823cf7bda4faa69fdcee8c25a2.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/7b/c9/74/cd/7bc974cd1278530319576643326a4e3d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7b%2Fc9%2F74%2Fcd%2F7bc974cd1278530319576643326a4e3d.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610263093898.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610263093898.jpg&q=75"></div>
 
 標籤：胡瓜、陳亞蘭、歐漢聲、週末最強大、宇宙啦啦隊
 
 
 ---
-### 藍白合一半！　藍「陳葉配」奪北市議會正副龍頭寶座 - 政治
+### 場中走人！　DeRozan不爽打替補　將跟金塊分手 - 運動
 
-*2026-12-25 14:55｜華視新聞網*
+*2026-12-25 17:05｜華視新聞網*
 
-藍白合一半！ 藍「陳葉配」奪北市議會正副龍頭寶座
+場中走人！ DeRozan不爽打替補 將跟金塊分手
 
-台北市議會議員宣誓就職典禮今（25）日登場，重頭戲是正副議長選舉投票，由於藍白在議長人選上達成合作，聯手投出36票，讓國民黨籍的陳炳甫在第一輪就無懸念當選。但藍白合一半，副議長部分民眾黨自推人選，藍營葉林傳無法第一輪就過半勝出，但第二輪還是以席次優勢出線。不過中間還有小插曲，第一輪副議長投票，無黨籍徐立信一度投給民進黨洪健益，讓洪健益開玩笑高喊要跟孫女說，「阿公當選未遂」。
+來看NBA的震撼消息，本季轉戰丹佛金塊的37歲球星德羅展(DeMar DeRozan)在上一場比賽時，突然離開球場回到休息室，今(25)日傳出他已經暫停隨隊，準備要跟金塊隊分道揚鑣。其實在「DDR」的18年職業生涯裡，這一個球季是第1次被定位成替補球員，讓他感到不滿。如今跟球隊鬧翻，使得他將錯過生涯第1次的耶誕大戰。
 
-國民黨的「陳葉配」，台北市議員陳炳甫、葉林傳成功當選北市議會正副議長，但相對陳炳甫拿到民眾黨6票，白營在副議長部分自推張志豪，葉林傳第一輪沒拿過半票數，副議長部分無黨籍徐立信，還一度投給民進黨洪健益。
+賽事主播VS.球評說：「這球吹Doncic的犯規，他個人第2次，(看一下DeMar DeRozan)，(史上最會製造犯規並罰球的球員之一)。」從昔日受封龍王、中距離準到被叫現代Jordan，到現在埋伏金塊板凳，37歲的DeMar DeRozan球風依舊狠，但在耶誕大戰前夕，這位沙場老將卻決定再也不忍。
 
-台北市議員(民)洪健益說：「我破圈了，有一票，徐立信。」民進黨台北市議員說：「哈哈哈哈，哇。」台北市議員(無)徐立信VS.台北市議員(民)洪婉臻說：「(謝謝，謝謝你)。」台北市議員(民)洪健益說：「(跟孫女說)阿公當選未遂。」
+怎麼打一打，突然往休息室走？台灣時間24日，金塊作客湖人，DeRozan只替補上場6分鐘，就又被換掉，當下他理智斷線直接離開球場。根據ESPN報導，他不滿角色定位，已經暫停隨隊，跟球隊協商分道揚鑣。
 
-儘管藍白合一半，最終國民黨沒有懸念拿下正副議長，陳炳甫第一輪36票當選台北市議會龍頭，葉林傳第二輪爭取回徐立信的一票30票贏得副議長，不過其實一早還是在君悅飯店開黨團大會叮嚀投票須知。
+丹佛金塊後衛DeMar DeRozan(2026.12.15)說：「對我來說，最重要的是有機會持續上場，在球迷們面前打球，我已經在聯盟這麼久了，看過太多的風風雨雨。」
 
-但戰鬥藍領袖趙少康還在節目上爆料，有參選人用金錢綁定部分市議員，質疑是賄選買票並喊話檢調介入調查，台北市議員(國)游淑慧說：「我也有特別跟趙先生說，你這樣子就是我們會很難，很難做人，跟他開玩笑，他(說)也是就是，只是在節目上這樣子講一句而已，雙方的黨紀都是非常嚴明的，就是團進團出，所以不存在什麼一些利益的行為。」
+DDR的生涯從暴龍開始，後續轉戰馬刺、公牛、國王，一直是隊上球星，征戰第18個球季，場均20.9分，3度獲選最佳陣容，還是6屆的全明星。不過這季改打金塊被降為替補，得分砍半只剩9.8，不想這樣下去，只好做出選擇。
 
-藍營議員大力澄清，如今議員宣誓就職議會開議，由掌握席次多數的國民黨坐上龍頭寶座，新會期新氣象議場動向受到關注。
+丹佛金塊後衛DeMar DeRozan說：「這將是我18年生涯裡，第1場耶誕大戰，終於等到這個機會，那天應該會很酷。」世事難料，金塊跟勇士的耶誕大戰，DeRozan確定缺席，實在可惜。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112877.jpg"></div>
+同樣是過佳節，衛冕軍尼克呈現兩樣情。趕在平安夜，尼克宣布跟冠軍中鋒Karl-Anthony Towns完成4年2.2億美元續約。而「KAT」開季至今28戰，得分、籃板場場雙位數，已經創下歷來第2，還要挑戰連34場的最佳紀錄。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111275.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115923.jpg"></div>
 
-標籤：台北市、議長、葉林傳、陳炳甫、藍白合
+標籤：NBA、金塊、美國職籃、DDR、替補、DeRozan、Doncic
 
 
 ---
@@ -388,7 +438,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
 
@@ -414,11 +464,11 @@ WBC期間，費仔兇猛的打擊表現，不只為Team Taiwan擊敗韓國，也
 
 Team Taiwan的現任主帥高志綱不把話說死。明年3月的台日交流賽，只要費仔有意願、球團點頭放人，就能披上國家隊戰袍。至於12強的部份，還是得正式取得護照，再經過大會審核裁決，才有機會成行。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114926.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114926.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4e/dd/55/c7/4edd55c7a440b44cd39cb0ed0ff773f4.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4e%2Fdd%2F55%2Fc7%2F4edd55c7a440b44cd39cb0ed0ff773f4.webp&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611023096476.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611023096476.jpg&q=75"></div>
 
 標籤：棒球、12強、韓華鷹隊、費仔
 
@@ -444,11 +494,11 @@ Team Taiwan的現任主帥高志綱不把話說死。明年3月的台日交流�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115708.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -458,25 +508,25 @@ Team Taiwan的現任主帥高志綱不把話說死。明年3月的台日交流�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=1"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -550,9 +600,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
 
@@ -604,8 +654,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115870.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115870.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115869.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115869.jpg&q=1"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

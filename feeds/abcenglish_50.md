@@ -1,4 +1,4 @@
-### How Australians are spending Christmas Day
+### A day of contrasts: how Australians marked Christmas across the country
 
 *2026-12-25 08:21｜Susan Oong*
 

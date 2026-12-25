@@ -46,6 +46,16 @@
 
 
 ---
+### 铁尔梅兹柔道乌兹别克斯坦锦标赛开幕
+
+*2026-12-25 13:50｜Sherzod Isayev*
+
+全国锦标赛首日，男女多个重量级别的冠军已产生。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F21%2F20%2F35%2Fz0qQC8RkTME5O8MzvYJkY7WMijI40M08_low.jpg&q=75"></div><p align="center"><em>世界青年柔道锦标赛隆重开幕式已举行</em></p>
+
+
+---
 ### 直播：国家元首向最高会议和乌兹别克斯坦人民发表咨文
 
 *2026-12-25 11:42｜Sherzod Isayev*
@@ -100,7 +110,7 @@
 
 为庆祝青年节，卡拉卡尔帕克斯坦共和国检察长、体育库拉什联合会主席沙·阿米诺夫与从事库拉什运动项目的运动员及其教练举行了会晤。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/25/16/40/ijAE99dpiqhdQOkoyBoQCnNybximOouE_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一群体育和健身活动家获得了奖励</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F25%2F16%2F40%2FijAE99dpiqhdQOkoyBoQCnNybximOouE_low.jpg&q=75"></div><p align="center"><em>一群体育和健身活动家获得了奖励</em></p>
 
 
 ---
@@ -110,7 +120,7 @@
 
 加拿大居民担心数字服务中断，开始更加重视现金储备。加拿大央行证实，节前对纸币的需求异常增长。一些银行网点甚至没有5加元和面值更低的纸币。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/28/11/30/6mpZKdjLe2dEX2egwDRTnDNJSkfTJ095_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大正在寻找美国以外的替代市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F28%2F11%2F30%2F6mpZKdjLe2dEX2egwDRTnDNJSkfTJ095_low.jpg&q=75"></div><p align="center"><em>加拿大正在寻找美国以外的替代市场</em></p>
 
 
 ---
@@ -120,7 +130,7 @@
 
 德国总理弗里德里希·默茨表示，俄罗斯与乌克兰之间建立和平的可能性可能在几个月内出现，并列举了俄军在战场上遭受重大损失、战争需要无谓开支以及存在对莫斯科的强大政治压力作为原因。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/05/28/12/41/LJe9FrglhfPHPUTs6y76sKsUg2SpmXdM_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《图片报》：德国解除对乌克兰武器禁运</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F05%2F28%2F12%2F41%2FLJe9FrglhfPHPUTs6y76sKsUg2SpmXdM_low.jpg&q=75"></div><p align="center"><em>《图片报》：德国解除对乌克兰武器禁运</em></p>
 
 
 ---
@@ -129,14 +139,6 @@
 *2026-12-24 22:00｜Sherzod Isayev*
 
 欧洲将美国总统特使贾里德·库什纳向乌克兰提出的条件称为荒谬。Politico对此进行了报道。
-
-
----
-### 俄罗斯与乌克兰之间已实行圣诞停火
-
-*2026-12-24 21:37｜Sherzod Isayev*
-
-俄罗斯与乌克兰因节日安排实施了三个期限中第一个48小时停火。后续阶段将在新年和东正教圣诞节期间实施。
 
 
 ---
@@ -242,7 +244,7 @@
 
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -252,7 +254,7 @@
 
 自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/12/17/09/51/SdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 
 ---
@@ -268,7 +270,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/b53180aec22b9c3541b8cd29c77273be_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2Fb53180aec22b9c3541b8cd29c77273be_low.jpg&q=75"></div>
 
 
 ---
@@ -278,7 +280,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -288,7 +290,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -300,7 +302,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -318,7 +320,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F03%2F08%2F13%2F20%2FusVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---
@@ -328,7 +330,7 @@
 
 12月24日，乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫与土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫进行了电话交谈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/18/36/fsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F18%2F36%2Ffsaxl29lFcexVLDp2Jfjdi2iklCEsWcR_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦和土库曼斯坦领导人通了电话</em></p>
 
 
 ---
@@ -548,7 +550,7 @@
 
 *2026-09-22 09:44｜Sherzod Isayev*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/07/30/20/24/Xdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F30%2F20%2F24%2FXdz17AMsZNgu3BaF8NSfFiL6sYw7INN1_low.jpg&q=75"></div><p align="center"><em>Oltiariq 葡萄征服世界市场</em></p>
 
 
 ---
@@ -752,7 +754,7 @@
 
 我国与外国伙伴在各个重要领域共同推动的举措范围正在扩大。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/05/02/10/47/Xq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F05%2F02%2F10%2F47%2FXq92T78350hGwugBHXFK9kDbl6N4l53L_low.JPG&q=75"></div><p align="center"><em>乌兹别克斯坦和德国愿迅速发展双边合作</em></p>
 
 
 ---
@@ -762,7 +764,7 @@
 
 今年1月，作为总统访华的一部分，纳曼干州州长沙夫卡特·阿卜杜拉佐科夫率领的代表团与中矿（山西）能源集团有限公司达成了价值2亿美元的重大经济协议。 根据该协议，拟在楚斯特地区实施铜矿开采项目。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/12/16/07/fjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F12%2F16%2F07%2FfjqvsDQDvDpC8Dw5F1wEGuRTfVtQXShV_low.jpg&q=75"></div><p align="center"><em>与中国的伙伴关系进入新阶段</em></p>
 
 
 ---
@@ -804,7 +806,7 @@
 
 由纳曼干州州长沙夫卡特·阿卜杜拉扎科夫率领的工作小组访问了纳曼干第一专业中学，并了解了新图书馆、“人工智能心理学家”平台以及旨在发展教育的多个现代化项目。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/23/14/27/XegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F23%2F14%2F27%2FXegkLQWrIh37M1QDPuBSiGWeG9jC6Sjo_low.jpg&q=75"></div><p align="center"><em>教育外交服务于该地区的发展</em></p>
 
 
 ---

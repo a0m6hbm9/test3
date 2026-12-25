@@ -4,7 +4,7 @@
 
 中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 中國正加強對富裕階層海外資產的稅務監管，最新被點名的，是知名房地產商潘石屹的妻子、SOHO中國聯合創辦人張欣。
 
@@ -22,11 +22,7 @@
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/13ea/live/eaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
 潘石屹與張欣曾是中國房地產業最知名的企業家夫婦之一。兩人於1995年共同創辦SOHO中國，2007年帶領公司在香港上市，旗下物業遍布北京、上海等主要城市。
 
@@ -44,7 +40,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 微博上，有網民支持向富豪追稅，亦有人質疑：「上面高調放出消息，給當事人和相關人施加壓力……追回錢來，也落不到我們手裡。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6201/live/1d270580-0010-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國財政部照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6201%2Flive%2F1d270580-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國財政部照片</em></p>
 
 離岸信託（offshore trust）是一種依照境外法律設立的財產管理安排，通常涉及三方：將資產放入信託的委託人、負責管理資產的受託人，以及享有信託利益的受益人。
 
@@ -64,7 +60,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 「我感到的只有惶恐，錢在中國不安全，在海外也不安全，但在中國肯定不安全。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9db4/live/315557a0-0010-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9db4%2Flive%2F315557a0-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
 
 中國此次加強離岸信託稅務監管，正值國內經濟增長放緩、房地產市場持續調整，以及地方財政承受壓力之際。
 
@@ -88,7 +84,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 冷寧指出，政府對離岸收入徵稅並不罕見，但中國此次新規有兩個值得注意的特點：一是相關規定具有追溯效力，而追徵年限仍存在模糊空間，為執法部門留下相當大的裁量權；二是即使納稅人尚未實際收到現金收益，也可能產生納稅義務，跨年度抵扣資本損失亦受到限制。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c2a2/live/0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港銀行街畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2a2%2Flive%2F0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>香港銀行街畫面</em></p>
 
 她認為，這些規定可能增加民營企業家對財產安全的疑慮。
 
@@ -104,7 +100,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 該人士透露，其父親去年曾遭地方政府追查，被要求支付數億元人民幣，否則可能面臨五年監禁，最終支付5億元人民幣結案。BBC尚未能獨立核實這一說法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1e5a/live/fc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e5a%2Flive%2Ffc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
 
 但中國加強追稅，是否能夠減少資本外流，仍是另一個問題。
 
@@ -132,7 +128,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 圖像加註文字， 中國的聖誕節慶祝活動近年屢遭打壓。
 
@@ -152,11 +148,9 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1821/live/c1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -166,7 +160,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a151/live/40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa151%2Flive%2F40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
 
 圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
 
@@ -180,7 +174,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbfe/live/d29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbfe%2Flive%2Fd29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
 
 圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
 
@@ -206,7 +200,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e45b/live/8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe45b%2Flive%2F8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp&q=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
 
 聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
 
@@ -220,7 +214,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/477b/live/12be7760-002c-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F477b%2Flive%2F12be7760-002c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
 
 圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
 
@@ -244,8 +238,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
-
 中國上海公布新修訂的出租車 規定 ，首次將計程車與網約車納入同一法規規管，重點清退無證網約車，懲治平台違規派單等行為。
 
 新規定於12月20日實施，引發社會間兩極意見。受網約車競爭影響的出租車司機表示近期日收入破千元人民幣，終於迎來「春天」。但有市民反映叫車相當困難，嚴重影響出行，也有人關注被清退的網約車司機生計。
@@ -254,7 +246,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87bc%2Flive%2F67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
 
 圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -266,9 +258,11 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
+
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
 
 圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
 
@@ -286,7 +280,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 但這次政府施加的壓力巨大，已直接影響市場供需，邢麟舟質疑大規模清退的必要性，並推測整治行動或許與地方財政壓力下的收入考量有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7fa2%2Flive%2Feb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
 
 圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
 
@@ -302,7 +296,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F994f%2Flive%2F26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
 
 圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
 
@@ -318,7 +312,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98f5%2Flive%2F58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
 
 圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
 
@@ -342,7 +336,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 上海是中國首個將出租車和網約車納入同一法規管理的省市。姚迪預計，類似的措施日後亦會擴展至其他省市。他指出，隨着市場飽和、監管趨嚴，以及自動駕駛技術發展，未來產業容納新進勞工的空間將會越來越小。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba71%2Flive%2Ffc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
 
 圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
 
@@ -366,7 +360,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw1f64.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 「這份寂靜令我們感到恐懼」：停火帶來的平靜，讓烏克蘭前線城市的居民感到不安。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw1f64.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「這份寂靜令我們感到恐懼」：停火帶來的平靜，讓烏克蘭前線城市的居民感到不安。（英語影片）</em></p>
 
 平安夜（12月24日）早上，俄羅斯與烏克蘭為期兩天的停火協議已生效數小時。
 
@@ -396,7 +390,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 法拉特少校說：「我們在這裡始終保持高度戰備狀態，持續進行監視，並通報敵軍任何集結動向。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>25 歲的少校羅曼·法拉特（Roman Farat）留著極短的金髮，手臂上有刺青；他身穿酒紅色上衣，坐在木桌旁，身處於一間四周掛滿迷彩布的房間內。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3b83%2Flive%2F71de7e80-ffe0-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>25 歲的少校羅曼·法拉特（Roman Farat）留著極短的金髮，手臂上有刺青；他身穿酒紅色上衣，坐在木桌旁，身處於一間四周掛滿迷彩布的房間內。</em></p>
 
 圖像加註文字， 少校法拉特（Farat）不認為停火能帶來持久的和平。
 
@@ -418,7 +412,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 當天較早時，俄羅斯與烏克蘭在白俄羅斯邊境一個過境口岸交換陣亡士兵遺體。基輔的戰俘事務機構表示，251具相信屬於烏克蘭士兵的遺體已運返烏克蘭；白俄羅斯官方媒體則報道，俄羅斯接收了22具遺體。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2526/live/cc9aac20-ffdd-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架裝飾著五彩聖誕燈、紅色飾條與聖誕襪的四輪無人車，停放在戶外潮濕的小徑上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2526%2Flive%2Fcc9aac20-ffdd-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一架裝飾著五彩聖誕燈、紅色飾條與聖誕襪的四輪無人車，停放在戶外潮濕的小徑上。</em></p>
 
 圖像加註文字， 在烏克蘭城市蘇梅（Sumy）——一座時刻籠罩在威脅之下的城市——也能瞥見聖誕氣息；這裡有人將四輪無人車變成了節慶餐車。
 
@@ -448,7 +442,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 至少在這短暫的一刻，蘇梅似乎恢復了和平。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/521a/live/06ea2610-000d-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F521a%2Flive%2F06ea2610-000d-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 標籤：烏克蘭、蘇梅、俄烏戰爭、俄羅斯、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、軍事、防衛戰
 
@@ -460,7 +454,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c80e/live/c8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc80e%2Flive%2Fc8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
 
 圖像來源， Press Association
 
@@ -472,7 +466,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 照片顯示，英王面帶微笑，站在熊熊燃燒的壁爐前，旁邊是一棵掛滿燈飾和金銀絲裝飾的聖誕樹。這裏是海格羅夫宅邸（Highgrove House）的大廳，也是今年聖誕文告的發表地點。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbce3%2Flive%2Fafa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
 
 圖像加註文字， 這張英王在海格羅夫莊園的照片攝於本月較早前，當時正在錄製聖誕節文告。
 
@@ -485,10 +479,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 英王的官方發言人表示：「選擇這個場地反映了這份個人情感聯繫，正如英國各地的家庭在家中團聚慶祝聖誕節一樣。同時，這個場地也為多年來一直是英王工作核心的主題提供了合適的背景。」
 
 海格羅夫花園（Highgrove Gardens）將貫穿整個聖誕廣播。英王一直率先在莊園推行有機及可持續的園藝和農業耕作方式，並形容自己的願景是讓花園「賞心悅目，與大自然和諧共存」。人與自然之間的聯繫將成為今年聖誕文告的部分內容。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 海格羅夫菜園（Highgrove Kitchen Garden）的高級園藝師薩布麗娜·伍德（Sabrina Wood）說：「能夠在一個對他如此特別、又可以與大家分享的地方錄製文告，實在很好。」
 
@@ -518,7 +508,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw194v.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國太空總署：聖誕夜太空行走太空人遭遇「反覆出現的問題」。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw194v.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國太空總署：聖誕夜太空行走太空人遭遇「反覆出現的問題」。（英語影片）</em></p>
 
 美國太空總署（NASA；美國國家航空暨太空總署／美國宇航局）確認，國際太空站（International Space Station, ISS）原定於平安夜一場更換故障泵浦的「太空漫步」，最後因一個「挑剔」的接頭而受阻。
 
@@ -528,7 +518,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 NASA任務評論員羅布·納維亞斯（Rob Navias）在直播中說，故障的泵浦「目前處於良好的安全配置」，而太空人在剩餘時間進行了「超前」工作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從國際太空站的外太空拍攝的地球照片，照片中一名太空人正拿著工具對軌道實驗室進行維修。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6f8%2Flive%2F525d6c80-ffd4-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從國際太空站的外太空拍攝的地球照片，照片中一名太空人正拿著工具對軌道實驗室進行維修。</em></p>
 
 NASA太空人阿尼爾·梅農（Anil Menon）與加拿大太空總署太空人約書亞·庫特里克（Joshua Kutryk）是在週四開始直播太空漫步，目標是更換太空站兩個外部冷卻迴路之一。
 
@@ -570,7 +560,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 香港理工大學酒店與旅遊業管理學院副教授李恒云向BBC中文表示，相關標語打卡現象由來已久，難以確定何時開始流行。
 
@@ -580,7 +570,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 推廣深度旅遊的「活現香港」共同創辦人陳智遠也表示，打卡本身是一種中性的旅遊宣傳工具，旅客希望拍照留念亦屬自然。他指出，任何旅遊巿場也要照顧不同需求，有較大的群眾偏好休閒或「不追求深度」的方式旅遊，類似的宣傳方式並非中國獨有，世界各地亦曾出現「I Love（城市名稱）」等類似標語。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/341a/live/32bc23c0-ff85-11f1-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F341a%2Flive%2F32bc23c0-ff85-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。</em></p>
 
 圖像加註文字， 李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。
 
@@ -604,7 +594,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在格魯吉亞首都第比利斯，一名身穿灰色上衣的孕婦坐在光線昏暗的房間內，透過敞開的窗戶向外望。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9c7%2Flive%2F089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯，一名身穿灰色上衣的孕婦坐在光線昏暗的房間內，透過敞開的窗戶向外望。</em></p>
 
 圖像加註文字， 在新法律下，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。
 
@@ -626,7 +616,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 丈夫現在希望將胚胎轉移到鄰國亞美尼亞，但妻子擔心胚胎無法在運送途中存活。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a475/live/5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa475%2Flive%2F5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
 
 圖像加註文字， 格魯吉亞東正教會長期以宗教和道德理由，反對代孕和體外受精（IVF）。
 
@@ -646,7 +636,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 該機構兩名董事因挪用超過75萬美元（525萬元人民幣；2400萬元新台幣）而被判處10年監禁，其中一人是在缺席情況下受審。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0j3xq94.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 俄烏戰爭爆發 ，促使格魯吉亞成為代孕產業新寵。（2024年）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0j3xq94.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 俄烏戰爭爆發 ，促使格魯吉亞成為代孕產業新寵。（2024年）</em></p>
 
 格魯吉亞執政黨「格魯吉亞夢想黨」（Georgian Dream）強調了人口販運、剝削女性及侵害兒童權利的風險。
 
@@ -692,7 +682,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 新加坡警察表示，事件中有45輛車受損，21人受傷送院治療，沒有生命危險。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從一處天橋拍攝新加坡淡濱尼快速公路（TPE）接近盛港與榜鵝出口路段的夜間照片，路上車輛快速通過，形成模糊影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa281%2Flive%2Fd1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg.webp&q=75"></div><p align="center"><em>從一處天橋拍攝新加坡淡濱尼快速公路（TPE）接近盛港與榜鵝出口路段的夜間照片，路上車輛快速通過，形成模糊影像（資料圖片）</em></p>
 
 圖像加註文字， 新加坡官方媒體稱，司機在快速公路上穿梭兩個多小時，最終被警察截停擊斃。
 
@@ -740,7 +730,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8a56/live/f08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國太空總署錢德拉X射線天文台拍攝的聖誕樹星團（NGC 2264）影像，這片星雲形似一棵掛滿閃爍裝飾品的聖誕樹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8a56%2Flive%2Ff08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國太空總署錢德拉X射線天文台拍攝的聖誕樹星團（NGC 2264）影像，這片星雲形似一棵掛滿閃爍裝飾品的聖誕樹</em></p>
 
 圖像加註文字， 這個宇宙結構以「假色彩」呈現，有助科學家繪製肉眼不可見波長的分布圖。
 
@@ -774,7 +764,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 日本雖僅約1%人口為基督徒，卻以炸雞、草莓蛋糕與聖誕燈光打造節日儀式感：從家庭聚餐到情侶約會，甚至單身者的「一人聖誕」都是日式聖誕節的風景。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c7fa/live/5d16da90-faa6-11f1-85a8-35c443523bff.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年12月23日，人們在東京與聖誕燈飾合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc7fa%2Flive%2F5d16da90-faa6-11f1-85a8-35c443523bff.jpg.webp&q=75"></div><p align="center"><em>2023年12月23日，人們在東京與聖誕燈飾合影。</em></p>
 
 圖像加註文字， 日本也有自己的聖誕節——有彩燈、蛋糕，而且通常還有約會。
 
@@ -798,7 +788,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 「為孩子買禮物、布置聖誕樹，然後在家裡享用一桶肯德基炸雞、披薩和大蛋糕慶祝，是很常見的。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/289f/live/5e5539e0-fa99-11f1-b982-b1a5039789b5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名行人走過日本一家裝飾一新的肯德基餐廳，餐廳入口上方掛著一塊巨大的綠紅相間的招牌，上面寫著“肯德基聖誕餐廳”，餐廳外則擺放著一個圓柱形展示架，上面有桑德斯上校的畫像、節日裝飾以及“肯塔基聖誕節”的字樣。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F289f%2Flive%2F5e5539e0-fa99-11f1-b982-b1a5039789b5.jpg.webp&q=75"></div><p align="center"><em>兩名行人走過日本一家裝飾一新的肯德基餐廳，餐廳入口上方掛著一塊巨大的綠紅相間的招牌，上面寫著“肯德基聖誕餐廳”，餐廳外則擺放著一個圓柱形展示架，上面有桑德斯上校的畫像、節日裝飾以及“肯塔基聖誕節”的字樣。</em></p>
 
 圖像加註文字， 聖誕節吃一桶肯德基炸雞現在已成為日本的傳統
 
@@ -824,7 +814,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 十多年後，不二家創辦人在美國品嘗了草莓蛋糕，並採用輕盈海綿蛋糕底重製。這種搭配新鮮草莓與鮮奶油的蛋糕，在1950年代末戰後日本流行起來。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9294/live/a4d405c0-fa8c-11f1-bcc1-a7cb12f72d56.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一排排草莓蛋糕切片擺放在糕點櫃中，每片蛋糕上都點綴著一顆鮮紅欲滴的草莓。蛋糕由金黃色的海綿蛋糕、厚厚的白色奶油和切片草莓層層疊疊而成。透明塑膠片將蛋糕切片隔開，溫暖的燈光映襯著光澤誘人的草莓和蓬鬆綿密的奶油。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9294%2Flive%2Fa4d405c0-fa8c-11f1-bcc1-a7cb12f72d56.jpg.webp&q=75"></div><p align="center"><em>一排排草莓蛋糕切片擺放在糕點櫃中，每片蛋糕上都點綴著一顆鮮紅欲滴的草莓。蛋糕由金黃色的海綿蛋糕、厚厚的白色奶油和切片草莓層層疊疊而成。透明塑膠片將蛋糕切片隔開，溫暖的燈光映襯著光澤誘人的草莓和蓬鬆綿密的奶油。</em></p>
 
 圖像加註文字， 這些輕盈的海綿蛋糕是聖誕節的熱門選擇。
 
@@ -846,7 +836,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 如今，她自己的慶祝重心都圍繞著丈夫拓哉（Takuya）的生日。他的生日正好落在 12 月 25 日。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f650/live/d757f850-fa8f-11f1-bcc1-a7cb12f72d56.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>夜幕降臨，一座高聳的聖誕樹矗立在城市廣場上，樹上裝飾著數百盞暖白色的彩燈和閃亮的紅色小飾品。碩大的紅色心形裝飾品懸掛在樹枝間，遠處燈火通明的辦公大樓鱗次櫛比。前景中，一位身穿紅色上衣、外罩白色外套的人手持智慧型手機，從聖誕樹旁走過。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff650%2Flive%2Fd757f850-fa8f-11f1-bcc1-a7cb12f72d56.jpg.webp&q=75"></div><p align="center"><em>夜幕降臨，一座高聳的聖誕樹矗立在城市廣場上，樹上裝飾著數百盞暖白色的彩燈和閃亮的紅色小飾品。碩大的紅色心形裝飾品懸掛在樹枝間，遠處燈火通明的辦公大樓鱗次櫛比。前景中，一位身穿紅色上衣、外罩白色外套的人手持智慧型手機，從聖誕樹旁走過。</em></p>
 
 圖像加註文字， 隨著日本單身者增加、結婚率下降，獨自度過假期變得更常見了。
 
@@ -898,13 +888,13 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cc2f/live/229a6900-feb0-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>外賣取餐口前幾位外賣員在拿餐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcc2f%2Flive%2F229a6900-feb0-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>外賣取餐口前幾位外賣員在拿餐</em></p>
 
 外賣配送是中國平台經濟迅速擴張下形成的重要就業市場。在當下經濟增長放緩、許多年輕人難以找到穩定工作的背景下，這些工作相對容易進入，為不少人提供了收入來源。
 
@@ -936,7 +926,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 姚迪說，官員或許能夠親身感受到送餐倒數計時帶來的壓力，但他們不太可能在短短兩星期內，弄清楚為甚麼一名經驗豐富、評分出色的外賣員，突然收到較少訂單。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a02c/live/3db13980-feb0-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位睡著的外賣員</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa02c%2Flive%2F3db13980-feb0-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一位睡著的外賣員</em></p>
 
 平台並非沒有回應外界對騎手工作條件的關注。
 
@@ -964,7 +954,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 *2026-12-23 04:31｜更新：2026-12-24 12:38*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/736b/live/b2f20cc0-fe8c-11f1-821a-4d30da4dc258.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英（中）被獄警押上囚車（12/12/2020）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F736b%2Flive%2Fb2f20cc0-fe8c-11f1-821a-4d30da4dc258.jpg.webp&q=75"></div><p align="center"><em>黎智英（中）被獄警押上囚車（12/12/2020）</em></p>
 
 圖像加註文字， 黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。
 
@@ -984,17 +974,13 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 美國國務院一名發言人星期三（23日）評論說：「黎先生及其家人已經受夠了苦難，美國敦促當局給予黎先生人道假釋。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
 台灣星期四（24日）加入呼籲放人。 行政院長卓榮泰在 Facebook 上發文說 ：「新聞自由、言論自由，是民主社會的核心價值，不應成為入罪的理由。僅因為堅持理念、為自由發聲，就必須承受漫長的牢獄之苦，甚至面臨健康與生命的威脅，這不僅令人不捨，更是對普世人權價值的嚴峻挑戰。」
 
 「呼籲北京與香港當局正視國際社會的關切，以人道為優先，公開透明地保障黎智英的健康與醫療權益，並立即釋放黎智英，讓他不再因言論與理念而失去自由。」
 
 台灣外交部同日稱 ：「黎智英案正凸顯中國在香港推動所謂的『一國兩制』徹底失敗⋯⋯司法淪為政治打壓、清算異己的工具。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b62/live/d9bdd4f0-ff96-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>配戴頭盔與防護裝甲的警員在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b62%2Flive%2Fd9bdd4f0-ff96-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>配戴頭盔與防護裝甲的警員在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
 
 圖像加註文字， 黎智英入院治療消息傳出後，警察在據稱其身處的香港瑪麗醫院外加強佈防。
 
@@ -1024,7 +1010,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 總部設於美國紐約的倡議組織保護記者委員會（Committee to Protect Journalists, CPJ）也在星期三表示：「任何記者或媒體創辦人，都不應因其工作而將餘生在獄中度過。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0mnnd74.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 黎智英如何成為北京眼中的「犯罪主腦」？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0mnnd74.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 黎智英如何成為北京眼中的「犯罪主腦」？</em></p>
 
 黎智英出生於中國南方城市廣州，12歲時來到香港。1989年北京天安門鎮壓事件後，他成為中國政府的激烈批評者。
 
@@ -1046,47 +1032,47 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 上百萬群眾上街遊行，抗議《逃犯條例》修訂案，「反送中」抗議浪潮全面爆發。黎智英當天走在主辦單位民間人權陣線領頭隊列。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/twitter_jimmy_lai.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>@Mike_Pence via X</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Ftwitter_jimmy_lai.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>@Mike_Pence via X</em></p>
 
 黎智英在美國先後獲美國副總統彭斯（Mike Pence）與國務卿蓬佩奧（Mike Pompeo）接見，中國外交部駐港公署指責美方「別有用心」。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1228320127-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位親中國政府示威者在香港西九龍法院大樓外拉起指罵黎智英為「漢奸」的橫幅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1228320127-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>一位親中國政府示威者在香港西九龍法院大樓外拉起指罵黎智英為「漢奸」的橫幅</em></p>
 
 中共《人民日報》旗下小報《環球時報》發表社評，指控黎智英與民主派元老李柱銘等人是「典型的現代漢奸」。8月13日，官方新華社再發文指責各人是「亂港頭目」。
 
 黎智英位於九龍大宅遭投擲汽油彈，黎智英並未受傷。10月13日，黎智英二子黎耀恩持股的三家餐廳遭潑油漆。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1193055883-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>韓國瑜（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1193055883-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>韓國瑜（資料圖片）</em></p>
 
 Getty Images
 
 台灣舉行總統選舉電視辯論，中國國民黨候選人韓國瑜公開指責黎智英把《蘋果日報》與《壹週刊》引進台灣，「把台灣弄得腥風血雨」。韓國瑜挑戰民進黨籍蔡英文連任總統失敗收場。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1203838121.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英獲准保釋後離開香港九龍城警署</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1203838121.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎智英獲准保釋後離開香港九龍城警署</em></p>
 
 AFP via Getty Images
 
 黎智英、民主黨元老楊森與支聯會高層成員李卓人清晨被捕。三人涉及2019年8月31日集會，被起訴未經批准集結罪；黎智英另被起訴在2017年「六四」集會上恐嚇敵對報紙記者，後來被裁定無罪。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1210354042-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港便衣警員將黎智英押離其九龍寓所</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1210354042-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港便衣警員將黎智英押離其九龍寓所</em></p>
 
 NurPhoto via Getty Images
 
 黎智英與李柱銘、李卓人等15名泛民主派人士被捕。警察指控各人涉嫌組織及參與2019年8月18日、10月1日及10月20日的未經批准集結，落案起訴各人。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/Capture.PNG?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港《大公報》頭版</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FCapture.PNG%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港《大公報》頭版</em></p>
 
 Ta Kung Pao
 
 直屬中國中央政府駐港機關的《大公報》指控黎智英在壹傳媒總部內運營其個人名下的秘書公司力高，涉嫌違反與特區政府香港科技園公司訂立的地契。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1214576742-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國香港特首林鄭月娥（前中）率領官員會見記者支持北京起草《香港國安法》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1214576742-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特首林鄭月娥（前中）率領官員會見記者支持北京起草《香港國安法》</em></p>
 
 AFP via Getty Images
 
 中國全國人民代表大會第13屆第三次會議閉幕，通過制定《香港國安法》決議，交全國人大常務委員會立法，再直接加入香港《基本法》附表三頒布實施。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233519046.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英文《蘋果日報》標誌（設計圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1233519046.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>英文《蘋果日報》標誌（設計圖片）</em></p>
 
 LightRocket via Getty Images
 
@@ -1096,7 +1082,7 @@ LightRocket via Getty Images
 
 香港警察商業罪案調查科搜查灣仔一處辦公室，調查力高顧問公司不當使用科技園公司補貼土地指控。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/C17A1B0AF0AE49B6AD739F000004A91F_O-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國香港特首林鄭月娥簽署《香港國安法》文本公布生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FC17A1B0AF0AE49B6AD739F000004A91F_O-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特首林鄭月娥簽署《香港國安法》文本公布生效</em></p>
 
 Hong Kong Information Services Department
 
@@ -1108,7 +1094,7 @@ Hong Kong Information Services Department
 
 黎智英就2020年「六四」未經批准集結案出庭之際，黎智英位於九龍觀塘的一處辦公室遭警察搜查。《蘋果日報》稱該處為力高公司辦事處，香港警察證實搜查由國安處執行，意味著案件已由國安處接辦。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1126567885-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬克·賽門（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1126567885-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>馬克·賽門（資料圖片）</em></p>
 
 South China Morning Post via Getty Images
 
@@ -1116,13 +1102,13 @@ South China Morning Post via Getty Images
 
 黎智英12月2日依令到警署報到後被扣查，翌日被落案起訴欺詐，帶到法院提堂。控罪書證實案件由香港警察國安處偵辦，案件提堂也由國安法指定裁判官聆案。黎智英被拒絕保釋，收押候審。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/66800907-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英被押上囚車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F66800907-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎智英被押上囚車</em></p>
 
 REUTERS/Tyrone Siu
 
 正在還押的黎智英成為被起訴《香港國安法》下「勾結外國或者境外勢力危害國家安全罪」第一人。該罪行可判處最高無期徒刑（終身監禁）。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/66792579.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英在獄警押送下抵達香港終審法院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F66792579.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎智英在獄警押送下抵達香港終審法院</em></p>
 
 EPA/JEROME FAVRE
 
@@ -1132,17 +1118,17 @@ EPA/JEROME FAVRE
 
 2021年2月9日，終院裁定律政司勝訴，黎智英繼續還押候審。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1093103430-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>大衛·佩里在香港高等法院門外</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1093103430-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>大衛·佩里在香港高等法院門外</em></p>
 
 英國御用大律師大衛·佩里（David Perry QC，現David Perry KC）向香港特區律政司辭任黎智英等人2019年8月18日煽惑參與非法集結案的外聘檢察官。律政司司長鄭若驊稱，留意到英國多家媒體針對佩里作出攻擊，對此感到驚訝。
 
 此前，英國外交大臣拉布（Dominic Raab，藍韜文）形容佩里受聘「就像一名僱傭兵」。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/218542973_5600806729989991_6115122197505583019_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F218542973_5600806729989991_6115122197505583019_n.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div>
 
 中國國務院港澳事務辦公室主任夏寶龍出席官方智庫研討會時，點名黎智英、香港大學法律學院前副教授戴耀廷、前香港眾志秘書長黃之鋒三人為「反中亂港分子當中的極端惡劣者」，要求「依法給予嚴懲」。有關演講稿在3月1日由中國中央級國有企業名下雜誌《紫荊》刊登公開。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1232335656-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港民主派人士在西九龍法院大樓中庭叫喊口號</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1232335656-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港民主派人士在西九龍法院大樓中庭叫喊口號</em></p>
 
 NurPhoto via Getty Images
 
@@ -1158,7 +1144,7 @@ NurPhoto via Getty Images
 
 因資金緊絀和編採員工相繼離職，壹傳媒董事會決定即時結束營運。香港《蘋果日報》當晚完成出版6月24日報紙後停刊，已數字化的《壹週刊》於子夜停止運作。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233626719-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港壹傳媒總部大樓夜景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1233626719-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港壹傳媒總部大樓夜景</em></p>
 
 LightRocket via Getty Images
 
@@ -1166,7 +1152,7 @@ LightRocket via Getty Images
 
 世界新聞出版協會（WAN-IFRA）向黎智英與香港《蘋果日報》編採人員頒發自由金筆獎 （Golden Pen of Freedom Award）。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1235092962-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港市民在維多利亞公園點亮蠟燭悼念北京「六四」事件死難者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1235092962-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港市民在維多利亞公園點亮蠟燭悼念北京「六四」事件死難者</em></p>
 
 LightRocket via Getty Images
 
@@ -1176,47 +1162,47 @@ LightRocket via Getty Images
 
 黎智英等人「勾結外國勢力」案件在法院提訊時，檢察官提出加控《刑事罪行條例》下的「串謀發布煽動刊物罪」，涉及《香港國安法》生效前至《蘋果日報》停刊為止所發表的文章。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1237227807.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anadolu Agency via Getty Images</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1237227807.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>Anadolu Agency via Getty Images</em></p>
 
 壹傳媒遭香港特區政府清盤後，台灣資產變賣處置陷入法律爭端。潛在買家，新加坡商人潘杰賢出資另起爐灶，已數字化的台灣《蘋果日報》（蘋果新聞網）「暫停更新」，大部分員工轉場新平台。至此壹傳媒所有媒體業務結束。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/024556.2022-11-25T024512Z_1061553190_RC2PSX9PARY4_RTRMADP_3_HONGKONG-SECURITY-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒂莫西·韋恩·歐文御用大律師（Timothy Wynn Owen KC）到中國香港終審法院旁聽</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F024556.2022-11-25T024512Z_1061553190_RC2PSX9PARY4_RTRMADP_3_HONGKONG-SECURITY-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>蒂莫西·韋恩·歐文御用大律師（Timothy Wynn Owen KC）到中國香港終審法院旁聽</em></p>
 
 REUTERS/Tyrone Siu
 
 香港高等法院批准黎智英以「專案認許」方式僱用英國蒂莫西·歐文御用大律師（Timothy Owen KC），在「勾結外國勢力」案中為其出庭辯護。其申請遭特區律政司與香港大律師公會反對，大律師公會提出上訴。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233512324-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港《蘋果日報》印刷廠內報導報社五名高層被捕的報紙頭版</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1233512324-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港《蘋果日報》印刷廠內報導報社五名高層被捕的報紙頭版</em></p>
 
 Getty Images
 
 壹傳媒前行政總裁張劍虹、前《蘋果日報》副社長陳沛敏、前總編輯羅偉光、前執行總編輯林文宗、前英文版執行總編輯馮偉光（筆名盧峯）與前社論主筆楊清奇（筆名李平）承認「串謀勾結外國勢力」罪。法官裁定全部被告還押，待該案黎智英部分審判結束後再量刑。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1445413825-nc.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國香港特首李家超公布提請全國人大常委會釋法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1445413825-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特首李家超公布提請全國人大常委會釋法</em></p>
 
 China News Service via Getty Images
 
 香港特區終審法院駁回律政司反對黎智英僱用歐文御用大律師（Timothy Owen KC）的上訴許可申請，行政長官李家超宣布向北京提交報告，請求中國全國人大常委會首次就《香港國安法》「釋法」，澄清沒有香港全面執業資格的律師能否參與國安案件。律政司向法院提出延期開審黎智英「勾結」案。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/073113-shutterstock_13636078b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>據信押送黎智英的囚車抵達香港灣仔法院大樓（24/11/2022）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F073113-shutterstock_13636078b.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>據信押送黎智英的囚車抵達香港灣仔法院大樓（24/11/2022）</em></p>
 
 特區區域法院10月份裁定黎智英欺詐罪有罪，12月10日判處黎智英監禁5年9個月，罰款200萬港元（25.69萬美元；179萬元人民幣），取消擔任公司董事資格8年。主審的國安法指定法官陳廣池批評黎智英「沒有一絲一毫悔意」。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/034632-shutterstock_editorial_start_of_the_trial_of_media_tyco_13644205b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>多名警員在香港高等法院大樓外站崗（1/12/2022）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F034632-shutterstock_editorial_start_of_the_trial_of_media_tyco_13644205b.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>多名警員在香港高等法院大樓外站崗（1/12/2022）</em></p>
 
 特區高等法院原訟法庭因應特首李家超提請中國全國人大常委會釋法，將黎智英「勾結外國勢力」案庭審推遲一周。12月9日召開的全國人大委員長會議將常委會會議訂於12月27日召開，但議程並未包括釋法案。高等法院再次開庭時裁定再次押後至2023年9月25日再審，即推遲九個多月。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/hd_reuters_china-npc_session_conclusion_1602_30_12_105_17904937_toprores_00004513.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國全國人大常委會在北京人民大會堂開會（中國中央電視台片段截屏30/12/2022）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fhd_reuters_china-npc_session_conclusion_1602_30_12_105_17904937_toprores_00004513.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國全國人大常委會在北京人民大會堂開會（中國中央電視台片段截屏30/12/2022）</em></p>
 
 中國全國人大常委會通過釋法決定，外國律師能否參與香港國安審判，「應當取得行政長官發出的證明書」。換言之，黎智英能否聘用外國律師，由特首李家超決定。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/foreign_counsel_rules.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國香港特區立法會議事廳（18/5/2023）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fforeign_counsel_rules.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特區立法會議事廳（18/5/2023）</em></p>
 
 China News Service
 
 2022年12月30日，中國全國人大常委會通過首份《香港國安法》「釋法」案，將外國律師能否在國安案件出庭問題交由香港特首處理。香港特區立法會在2023年5月10日通過特區政府法案，修訂《法律執業者條例》，國安案件控辯雙方要聘用外國律師出庭，須先接受特首審批。特首批准與否，任何人，包括香港法院，均無權置喙。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/visa_refusal.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國香港特區高等法院（4/12/2023）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fvisa_refusal.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特區高等法院（4/12/2023）</em></p>
 
 黎智英辯護律師團隊稱，由特首主持、中國駐港聯絡辦（香港中聯辦）主任擔任顧問的香港特區維護國家安全委員會（國安委）「越權建議」特區入境處不向歐文御用大律師發出工作簽證，使其無法出庭代表黎智英。
 
@@ -1226,29 +1212,29 @@ China News Service
 
 黎智英「勾結外國勢力」案因中國人大「釋法」被推遲至9月25日開審，高院在8月18日舉行審前覆核聆訊，提出因其中一位主審法官仍未審結民主派47人初選案，將黎智英案二度推遲至12月18日開審。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/agnes_chow.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>周庭在多倫多接受連線採訪（5/12/2023）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fagnes_chow.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>周庭在多倫多接受連線採訪（5/12/2023）</em></p>
 
 與黎智英同案被捕的青年民主活動人士周庭在27歲生日之際於社交媒體發文，宣佈已抵達加拿大升學，並決定不依期返港向警察報到。她說獲准赴加的條件之一是在香港國安警察監視下到中國大陸參觀「愛國」展覽，又稱她「大概一輩子不會回去（香港）了」。
 
 周庭宣佈棄保前是保釋候查狀態，未被起訴。香港特首李家超指責她「出賣誠信」。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/david_cameron.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎崇恩（左）與卡梅倫勳爵（右）在倫敦會晤（英國外交部發放圖片12/12/2023）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fdavid_cameron.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎崇恩（左）與卡梅倫勳爵（右）在倫敦會晤（英國外交部發放圖片12/12/2023）</em></p>
 
 黎智英持有英籍，其跨國律師團隊曾多次要求與英國首相等內閣官員會晤。剛重返保守黨內閣出任外相不到一個月的卡梅倫勳爵（David Cameron, Lord Cameron）在案件開審在即之際接見黎智英三子黎崇恩「傾聽其擔憂」。
 
 中國外交部指責英國「公然干預」黎智英案，「險惡用心昭然若揭」。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/collusion_charges.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（18/12/2023）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fcollusion_charges.jpeg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（18/12/2023）</em></p>
 
 延誤達一年後，黎智英「勾結外國勢力」案正式開審。因涉及人員眾多，高等法院移師面積最大的西九龍裁判法院開庭。三名國安法指定的高院原訟庭法官組成合議庭，取代陪審團審案。法官預計需時80天審理。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/043848-rex_shutterstock_jimmi_lai_s_closing_arguments_in_15459727o.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（28/8/2025）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F043848-rex_shutterstock_jimmi_lai_s_closing_arguments_in_15459727o.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（28/8/2025）</em></p>
 
 黎智英「勾結」案的審理時間遠超於原訂的80個工作天。2024年11月20日，黎智英本人首次坐上證人席，至2025年3月6日完成盤問，前後作供52天。合議庭與控辯雙方商議結案陳詞日期，從7月底推遲至8月14日開始，結果再因暴雨天氣和醫療問題推遲。整個程序最終於8月28日結束，法庭「適時宣判」。
 
 案件開審兩週年前三天，高院原訟庭宣判。在長達855頁的判詞中，合議庭裁定黎智英全部罪名成立。法庭宣佈於2026年1月12日，連同八名已認罪被告人一併聽取求情，此後再行判刑。
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/jimmy_lai_xi_kreimer.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施紀賢（左）與習近平（右）在北京人民大會堂握手，背景是兩國國旗（29/1/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fjimmy_lai_xi_kreimer.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>施紀賢（左）與習近平（右）在北京人民大會堂握手，背景是兩國國旗（29/1/2026）</em></p>
 
 PA Media
 
@@ -1261,6 +1247,28 @@ PA Media
 本文部分內容原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：黎智英、香港版國安法、香港、中國、亞洲、中英關係、英國
+
+
+---
+### 韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會
+
+*2026-12-25 08:59*
+
+約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0pw2xbv.jpg&q=75"></div>
+
+「二、三十歲的人並非不關心政治」，參加遊行的大學生說道。
+
+約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。
+
+主辦方指，來自20多間大學的五千人從新村出發，遊行前往國會。
+
+執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。
+
+曹喜大否認有任何不當行為，他目前已被停職，案件將由憲法法院審理。
+
+標籤：韓國、抗議、政治、法律、亞洲
 
 
 ---
@@ -1342,22 +1350,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 
 ---
-### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-*2026-12-08 05:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
-
-美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
-
-數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
-
-部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
-
-標籤：中國、犯罪、法律、美國
-
-
----
 ### 美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」
 
 *2026-12-24 00:19｜凱蒂·西爾弗（Katie Silver）*
@@ -1380,9 +1372,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4731%2Flive%2Fb84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp&q=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
@@ -1432,7 +1422,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美國與中國同意延長貿易休戰半年至明年7月，暫避關稅升級。白宮同時權衡國會晶片出口限制法案。中國揚言反制美國國會最新晶片禁令
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年5月14日，中國國家主席習近平（右）和美國總統特朗普在北京天壇參觀。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F85d9%2Flive%2Fed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg.webp&q=75"></div><p align="center"><em>2026年5月14日，中國國家主席習近平（右）和美國總統特朗普在北京天壇參觀。</em></p>
 
 圖像來源， AFP via Getty Images
 
@@ -1450,7 +1440,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他寫道：「我們將繼續與中方合作，推動貿易關係，讓更多生產帶回美國，同時保障國家安全。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c361/live/c42e6440-ff2a-11f1-871c-55ca9bec1c4d.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月20日，美國財政部長史考特·貝森特（左）在紐約與中國國務院副總理何立峰會晤後舉行的新聞發布會上，與美國貿易代表傑米森·格里爾（右）一同發表講話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc361%2Flive%2Fc42e6440-ff2a-11f1-871c-55ca9bec1c4d.jpg.webp&q=75"></div><p align="center"><em>2026年9月20日，美國財政部長史考特·貝森特（左）在紐約與中國國務院副總理何立峰會晤後舉行的新聞發布會上，與美國貿易代表傑米森·格里爾（右）一同發表講話。</em></p>
 
 圖像加註文字， 美國財政部長貝森特和貿易代表格里爾
 
@@ -1459,10 +1449,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 事實上，特朗普週三在佛羅里達一場農業活動中表示，這六個月的延長有助「避免（局勢）進一步惡化」，並讓美國「繼續取得前所未有的進展」。
 
 他還宣稱，休戰延長對農民也大有好處。當時他正簽署一項新法，擴大美國生產者獲得貸款與其他措施的機會。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 北京此前已同意在與白宮的休戰協議中增加購買美國農產品。
 
@@ -1476,7 +1462,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 雙方此前已同意大幅降低全球兩大經濟體之間的關稅，並取消可能損害全球經濟增長的出口管制。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pvqc22.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國國會為何祭出晶片銷售管制？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvqc22.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國國會為何祭出晶片銷售管制？（英文影片）</em></p>
 
 根據協議，北京同意購買美國農產品，並暫停對稀土的出口限制。稀土對大多數科技製造業至關重要，而中國提煉全球稀土供應量的90%。
 
@@ -1502,7 +1488,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a59a/live/8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa59a%2Flive%2F8aa1c3a0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>黃仁勳和Nvidia</em></p>
 
 中美科技競爭持續升溫，美國國會一致通過一項收緊先進晶片出口管制的法案。眾議院當地時間週一（12月21日）以331票贊成、零票反對通過法案，參議院前一天已一致表決通過。
 
@@ -1516,15 +1502,11 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1544,7 +1526,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -1637,10 +1619,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1740,7 +1718,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5243%2Flive%2F4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp&q=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
 
 圖像加註文字， 美國太空總署（NASA）具有歷史意義的「阿提米絲二號」任務，將四名太空人送往月球背面，再安全返回地球。
 
@@ -1750,7 +1728,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 以下是我們對今年七大科學突破的回顧。文章最後還將獨家揭曉一項新發現的命名結果。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f45b/live/d7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff45b%2Flive%2Fd7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
 
 圖像加註文字， 沉船上的部分陶罐仍留有當年盛載物品的殘餘物。
 
@@ -1764,15 +1742,11 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 這較中國的夏朝（約前2070年至約前1600年）更古老，夏朝是中國歷史記載的第一個中原部族世襲制朝代。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/10a3/live/a6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F10a3%2Flive%2Fa6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
 
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 
@@ -1794,7 +1768,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 研究人員透過錄音、拍攝照片和詳細的基因分析，最終確認這種生性害羞的動物是一個獨立物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkgrpx.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pkgrpx.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
 
 科學家探測到來自人類迄今探索過的最小自然尺度的訊號。這個極微小的世界被稱為「仄米尺度宇宙」（zeptoverse）。
 
@@ -1806,7 +1780,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 這是因為根據部分理論，粒子可能在如此微小的尺度上與暗物質產生相互作用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/890a/live/04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F890a%2Flive%2F04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
 
 圖像加註文字， 南極洲的冰層下隱藏着各種不同的地貌。
 
@@ -1826,7 +1800,7 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 布魯姆指出，藝術創作和抽象思維能力其實自人類起源於非洲之時，就已是人類與生俱來的特質。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc3b/live/74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc3b%2Flive%2F74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
 
 圖像加註文字， 為這種海藻舉行的命名比賽，收到「康沃爾海上煙肉」（Cornish Sea Bacon）和「海藻藻臉」（Weedy McWeedface）等別出心裁的提議。
 
@@ -1873,10 +1847,6 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 世衛在提供有關這次疫情的資料中表示 ：「目前感染源頭仍未確定，亦尚未發現各病例之間有直接的流行病學關聯。」
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
@@ -1928,7 +1898,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 *2026-12-21 09:53*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f9d%2Flive%2Fb4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 中國正在向數以百萬計的大學學生和老師開放「國際學術資源訪問通道」，允許其透過校園網絡訪問谷歌（Google）、維基百科（Wikipedia）等長期在中國大陸遭屏蔽的網站。
 
@@ -1940,7 +1910,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/425c/live/8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
 圖像加註文字， 國際學術資源訪問專用通道頁面
 
@@ -1952,17 +1922,13 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
 這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
 
 與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4764/live/fed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
 圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
@@ -1972,7 +1938,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ddb8/live/33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
 香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
@@ -1988,7 +1954,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ddf/live/aa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
 
 山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
 
@@ -2010,7 +1976,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 根據BBC分析，這名行事神秘的朝鮮（北韓）領導人擁有約24處豪宅建築群，其中至少七處在5月至6月期間進行翻新。
 
@@ -2018,7 +1984,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9a7/live/30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -2027,10 +1993,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 今年夏季，金正恩七處住所的屋頂重新翻修。相隔僅數天或數星期拍攝的衛星影像顯示，屋頂顏色出現變化。
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -2078,7 +2040,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/07d6/live/3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -2090,7 +2052,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5769/live/13608300-fd27-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 
@@ -2135,10 +2097,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 在遊戲中，擁有不同武器和穿戴護甲能帶來實質優勢，但獲取這些裝備非常耗時，而且一旦玩家的角色被擊殺，便很容易失去這些裝備。
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -2281,10 +2239,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 8月中旬，他到寧夏夜市拜票，有支持者自製以「洋流」為名的應援海報，這後來被轉化成競選主軸，支持者則以「小水滴」自稱。
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
@@ -2450,10 +2404,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
 作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。
@@ -2545,10 +2495,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2643,10 +2589,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 唐斯表示，這些煉油廠的利潤率微薄，採購策略非常靈活，總是在尋找價格最優惠的石油。
 
 路透社報道，2026年初，伊朗石油的售價一度較作為市場基準的布倫特原油每桶低10至11美元。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 然而，這些貿易活動大多沒有反映在中國官方的海關數據中。根據船舶追蹤數據，伊朗石油經常在馬來西亞附近海域由一艘油輪轉運至另一艘油輪，抵達中國時則申報原產地為馬來西亞或印度尼西亞。
 
@@ -2780,10 +2722,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2e34%2Flive%2Fdbd17e40-e4b1-11f1-a1dc-9f4190df3aa7.jpg.webp&q=75"></div><p align="center"><em>餐廳燈光明亮，磚牆環繞，桌上擺放著烤肉架，食客們圍坐在餐桌旁。幾位大人和小孩坐在一起，有些人手裡拿著小小的朝鮮國旗。身著黑白制服的服務生端著餐盤穿梭在餐桌之間。</em></p>
@@ -2890,7 +2828,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0172/live/6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0172%2Flive%2F6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp&q=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
 
 圖像加註文字， 聖誕節前後容易大餐連場，節後便有些關於身體要考慮的事情。
 
@@ -2912,13 +2850,9 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 不過，關鍵始終在於取得平衡。即使聖誕節期間的活動安排得密密麻麻，肖爾仍建議大家選擇適當的日子享受美食。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ea4d/live/9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
 
 圖像加註文字， 心理治療師埃洛伊絲·斯金納（Eloise Skinner）表示，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
 
@@ -2938,7 +2872,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她說：「最重要的是，不要再給自己施加壓力，要求自己維持完美的生活規律，因為現實是這段時間大概不可能做到完美。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d4d/live/ff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d4d%2Flive%2Fff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp&q=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
 
 圖像加註文字， 創立「Strong Mommas Club」的私人教練勞倫·貝恩斯（Lauren Baines）說只是休息幾天，身體通常不會出現明顯變化。
 
@@ -2964,7 +2898,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她指出，即使已經有幾星期沒有運動，也不代表大家需要在一月到健身室補回失去的時間。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06d0/live/124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06d0%2Flive%2F124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp&q=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
 
 圖像加註文字， 營養師海澤爾·肖爾（Hazel Shore）表示，1月份你不需要進行排毒或淨化療程。
 
@@ -3013,10 +2947,6 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 圖像來源， iStock / Getty Images Plus
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
@@ -3126,7 +3056,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ae21/live/561dfac0-f830-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae21%2Flive%2F561dfac0-f830-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>4位亞洲人聖誕聚餐，桌上擺放蠟燭、彩帶</em></p>
 
 聖誕節邀請親友到家中聚會，開支可能相當高昂，從準備節日小食和飲品，到烹調豐盛的聖誕大餐，都需要花錢。
 
@@ -3144,15 +3074,11 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
 她向BBC表示：「沒有人投訴。我喜歡招待客人。他們都收到了邀請。如果他們願意付錢，那又有甚麼問題？」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一家人圍坐在餐桌旁，享用聖誕晚餐。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa7a6%2Flive%2Fcfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg.webp&q=75"></div><p align="center"><em>一家人圍坐在餐桌旁，享用聖誕晚餐。</em></p>
 
 不過，有些人認為，開口要求親友付錢實在太過分。
 
@@ -3164,7 +3090,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 不過，他指出，重要的是大家事先商定各自負責帶甚麼，因為「沒有人希望為了誰做的乳脂鬆糕（trifle）或聖誕樹幹蛋糕（yule log）最好吃而吵起來」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0psk41k.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0psk41k.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：你會向客人收取聖誕餐費嗎？（英文影片）</em></p>
 
 如果打算要求客人分擔費用，最好在聖誕節前先商定金額，並請大家把款項轉入你的銀行戶口。這樣便可避免由自己先墊付所有開支，然後等待數個月才能收回款項。
 
@@ -3182,17 +3108,17 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 *2026-12-24 15:06*
 
-<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/vjassets/branding/v2/full-width/zhongwen.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>News 中文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fvjassets%2Fbranding%2Fv2%2Ffull-width%2Fzhongwen.png%3Fv%3D1&q=75"></div><p align="center"><em>News 中文</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/960x960/p0pplhf6.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子穿着睡袍躺在床上，一邊吸電子煙，一邊滑手機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F960x960%2Fp0pplhf6.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一名女子穿着睡袍躺在床上，一邊吸電子煙，一邊滑手機</em></p>
 
 「我唯一不吸電子煙的時候，就是電子煙沒電的時候。」查莉（Charley）一邊吸着草莓口味的電子煙，一邊解釋說。「即使那樣，我也可能一邊充電一邊吸。」 四年前，查莉開始吸電子煙，希望藉此「徹底戒掉」她在社交場合偶爾吸的幾根香煙。從那時起，她再也沒有碰過香煙。但如今，取而代之的是色彩鮮艷、味道香甜的電子煙。查莉說，與吸香煙不同，「我不能就這樣把它掐熄，它沒完沒了」。 33歲的查莉來自英格蘭肯特郡梅德斯通（Maidstone, Kent）。自從父親去年因肺癌去世後，她一直嘗試戒掉電子煙。但她說自己已經上癮，要戒掉並不容易。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/720xn/p0ptr0xp.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三段影片並排顯示一名女子吸電子煙的畫面。第一段是她在鏡子前梳頭時吸電子煙，第二段是她穿着睡袍看手機時吸電子煙，第三段是她使用手提電腦工作時吸電子煙。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0ptr0xp.jpg%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>三段影片並排顯示一名女子吸電子煙的畫面。第一段是她在鏡子前梳頭時吸電子煙，第二段是她穿着睡袍看手機時吸電子煙，第三段是她使用手提電腦工作時吸電子煙。</em></p>
 
 查莉開始發現，跑步時胸口感覺更緊，經常出現令人不適的乾咳，最近還察覺到心臟有輕微的撲動感。除此之外，她身體健康，體能良好，也沒有覺得有必要找醫生檢查，但她開始擔心這些症狀可能與吸電子煙有關。 查莉說：「這些影響確實讓我耿耿於懷。」 一名朋友甚至開玩笑說，她胸口發出的聲音比自己還要糟糕，而這名朋友每天吸20根香煙。 吸電子煙的危害比吸香煙小，但越來越多證據顯示，電子煙並非毫無風險。科學家仍在努力釐清其長期影響的完整程度。 從2027年1月起，英國將禁止向2008年之後出生的人出售任何含煙草的產品，但這不會阻止他們購買電子煙。 大多數電子煙的煙油含有尼古丁（nicotine），以及食用溶劑等化學物質。這些物質承載不同口味，並產生煙霧。 那麼，當我們吸入這些物質時，身體會發生甚麼變化？對於電子煙隨着時間推移對心臟、肺部和大腦造成的影響，我們又了解多少？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pqsw7h.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>查莉（Charley）站在自家花園裏，身穿黑色運動服，望向鏡頭，手持一支電子煙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pqsw7h.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>查莉（Charley）站在自家花園裏，身穿黑色運動服，望向鏡頭，手持一支電子煙</em></p>
 
 當你吸一口電子煙時，電子煙會釋放出含有微小化學物質液滴的氣溶膠（aerosol）。
 
@@ -3212,23 +3138,23 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 查莉完全明白這是甚麼感覺。 她解釋說：「我注意到，吸電子煙越多，我就越依賴它。」每當有事情令她煩躁，她幾乎會不假思索地伸手拿電子煙。 她嘆了口氣說：「然後我就平靜下來。事情不應該是這樣，但現在我就是依賴它。」 很多人都有同樣的經歷。電子煙原本是幫助吸煙者戒掉香煙的短期工具，如今卻成為英國數百萬人的日常習慣。 在英國，你可以合法購買的尼古丁含量最高的電子煙，其尼古丁含量與一包20根裝香煙大致相同，即每毫升20毫克（20mg/ml）。 但這只是一個粗略估算，因為實際攝入量還取決於吸食的頻率、每口吸入的時間、電子煙裝置的類型，以及煙油中的尼古丁含量。 最新數據顯示，目前英國吸電子煙的人當中，超過100萬人從未有定期吸香煙的習慣，儘管政府已明確呼籲：如果你從未吸煙，就不要吸電子煙。 2024年，吸電子煙的人數超越吸香煙的人數，使用電子煙的人達540萬，吸香煙的人則有490萬。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvltyw.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>折線圖顯示英國大不列顛地區16歲及以上成年人吸香煙或電子煙的百分比。吸香煙的比率從2000年的約27%下降至2025年的9%，而吸電子煙的比率則從2014年的約4%上升至2025年的10%。2024年，吸電子煙的比率超越吸香煙的比率。圖表亦註明，2000年代及2010年代推出了反吸煙措施。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvltyw.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>折線圖顯示英國大不列顛地區16歲及以上成年人吸香煙或電子煙的百分比。吸香煙的比率從2000年的約27%下降至2025年的9%，而吸電子煙的比率則從2014年的約4%上升至2025年的10%。2024年，吸電子煙的比率超越吸香煙的比率。圖表亦註明，2000年代及2010年代推出了反吸煙措施。</em></p>
 
 那麼，電子煙可能帶來甚麼長期影響？吸電子煙的普及程度或許已超越吸香煙，但由於電子煙只是在過去10至15年間才被廣泛使用，相關研究仍在追趕發展。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv0t.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個肺部圖標，以及「肺部」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv0t.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個肺部圖標，以及「肺部」字樣</em></p>
 
 英國國民保健署洛錫安分部（NHS Lothian）的兒科呼吸系統顧問醫生肯尼斯·麥克勞德（Kenneth Macleod）表示，越來越多研究顯示，反覆接觸電子煙可能隨着時間推移損害肺部。 當電子煙煙油中的化學物質接觸肺部內壁時，可能引起刺激和炎症，儘管相關證據尚未得出確切結論。 他說：「肺部充滿了對抗任何有害入侵者的細胞，這種炎症會損害氣道。」 英國皇家兒科及兒童健康學院（Royal College of Paediatrics and Child Health, RCPCH）最近一項研究 ，探討了吸電子煙對19歲以下人士的影響。研究亦發現一致的證據，顯示吸電子煙與年輕使用者出現咳嗽、喘鳴、支氣管炎及哮喘惡化等症狀有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv3j.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個心臟圖標，以及「心臟」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv3j.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個心臟圖標，以及「心臟」字樣</em></p>
 
 電子煙中的尼古丁會立即令我們的心率加快、血壓上升。不過，最近一項對現有證據的綜述顯示，這種影響似乎比吸香煙造成的影響較小。 這種影響似乎也是暫時性的，但研究的主要綜述作者阿納蘇阿·昆杜（Anasua Kundu）表示，需要更多研究才能了解電子煙對心臟的長期影響。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv4m.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個嘴巴圖標，以及「口腔」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv4m.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個嘴巴圖標，以及「口腔」字樣</em></p>
 
 修復牙科教授理查德·霍利迪（Prof Richard Holliday）解釋說：「口腔是一個脆弱的生態系統。吸電子煙可能改變我們的口腔微生物群。」 與腸道一樣，我們的口腔內也有數百種細菌、真菌及其他微生物，幫助維持口腔健康。 吸電子煙可能破壞這種平衡，一些研究顯示，這可能增加我們患上牙齦疾病的風險。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pvlv7b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個大腦圖標，以及「大腦」字樣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pvlv7b.png%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>一個大腦圖標，以及「大腦」字樣</em></p>
 
 我們知道電子煙中的尼古丁會在短期內影響大腦的化學活動，但目前尚不清楚這可能如何長期影響我們的認知功能。 一些證據顯示 ，大腦仍在發育的青少年更容易受到尼古丁影響。他們可能更快上癮、出現情緒變化，也更難集中注意力。
 
@@ -3236,27 +3162,27 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 吸電子煙與心理健康之間的關係十分複雜。 與吸香煙一樣，當我們開始依賴電子煙中的尼古丁，如果停止攝取，出現戒斷症狀（withdrawal symptoms）的風險就會增加。我們可能開始感到坐立不安、煩躁和焦慮。 當我們再吸一口電子煙，就會再次刺激多巴胺釋放，不愉快的感覺也會消失。這可能令我們以為電子煙對自己有幫助，但實際上，引發焦慮的是尼古丁戒斷反應。 美國去年一項涉及超過6.8萬名參與者的大型研究顯示 ，與從未吸過電子煙的人相比，吸電子煙的人出現抑鬱症狀、焦慮、壓力和自殺念頭的可能性高得多。 但目前尚不清楚，這究竟是因為尼古丁導致心理健康問題，還是本身已受到心理健康問題困擾的人更有可能吸電子煙。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pt4j4j.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一支點燃的蠟燭放在玻璃燭台內，擺放在一塊玻璃紀念牌前。紀念牌上有一張黑白照片，照片中一名短髮男子面帶笑容。照片旁寫着：「告別不是永別，告別不是終結。它只意味着，在我們重逢之前，我會一直想念你。」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4j4j.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一支點燃的蠟燭放在玻璃燭台內，擺放在一塊玻璃紀念牌前。紀念牌上有一張黑白照片，照片中一名短髮男子面帶笑容。照片旁寫着：「告別不是永別，告別不是終結。它只意味着，在我們重逢之前，我會一直想念你。」</em></p>
 
 查莉希望戒掉電子煙，因為她擔心電子煙對身體的影響，尤其是對心臟和肺部的影響。 她說：「我爸爸確診（患上肺癌），是我的轉捩點。」 「雖然他吸的是煙草，但我仍然在把有毒物質吸進身體，而我們仍不確定這會對我造成甚麼長期影響。」 查莉說，她已成功減少吸電子煙的時間，但發現要完全戒掉仍然困難。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/raw/p0pt4sl2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2Fraw%2Fp0pt4sl2.jpg%3Fv%3D5%26mobile-current&q=75"></div>
 
 現在，她會刻意把電子煙放在家中不同的房間，試圖打破自己下意識伸手拿電子煙的習慣。 她不再把電子煙放在床頭櫃上，因此早上醒來不會第一時間吸電子煙，也不再帶電子煙去健身室。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbc.co.uk/images/ic/720xn/p0pt9xfx.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>查莉身穿黑色運動服，在健身室鍛鍊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbc.co.uk%2Fimages%2Fic%2F720xn%2Fp0pt9xfx.jpg%3Fv%3D5%26mobile-current&q=75"></div><p align="center"><em>查莉身穿黑色運動服，在健身室鍛鍊</em></p>
 
 她還降低了電子煙中的尼古丁含量。 查莉說：「透過這些小改變，我確實注意到有所不同，而且我不像以前那麼依賴電子煙了。」 「一小步一小步，帶來大進步。」
 
 本文中的動畫使用了 Sketchfab 平台上一個根據 知識共享署名4.0國際授權條款（Creative Commons Attribution 4.0 International） 提供的模型製作，並由BBC修改。模型為projectkaizen創作的「男性骨骼」（Male Skeleton）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/standard/raw/cpsprodpb/d5a8/live/e214ac90-ca31-11f1-9ab2-b325ce61f9d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名女子手持電子煙，蒸氣在她部分被遮擋的臉部周圍瀰漫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fstandard%2Fraw%2Fcpsprodpb%2Fd5a8%2Flive%2Fe214ac90-ca31-11f1-9ab2-b325ce61f9d2.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一名女子手持電子煙，蒸氣在她部分被遮擋的臉部周圍瀰漫</em></p>
 
 翻看英國統計 為何從未吸煙的人也開始對電子煙上癮？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/raw/cpsprodpb/d8e4/live/520e8480-3aff-11f0-ab2d-a33f931f78dd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一堆彩色電子煙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fd8e4%2Flive%2F520e8480-3aff-11f0-ab2d-a33f931f78dd.jpg%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>一堆彩色電子煙</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/raw/cpsprodpb/e06c/live/1b73d580-76cf-11f1-9510-1546718f668b.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣新北市警察正在查緝使用依托咪酯的駕駛（新北市警察局提供圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2Fraw%2Fcpsprodpb%2Fe06c%2Flive%2F1b73d580-76cf-11f1-9510-1546718f668b.png%3Fv%3D5%26desktop-current&q=75"></div><p align="center"><em>台灣新北市警察正在查緝使用依托咪酯的駕駛（新北市警察局提供圖片）</em></p>
 
 「依托咪酯」毒品危機：為何在東亞青少年間蔓延？
 
@@ -3268,7 +3194,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9c3f/live/c13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9c3f%2Flive%2Fc13380b0-fcee-11f1-8146-b7058b3e0bf9.png.webp&q=75"></div><p align="center"><em>一名身穿藍色T恤的人坐在書桌前，用筆在筆記本上書寫。桌上還放着一部打開的手提電腦和一個咖啡杯。紙頁上方浮現出以鮮藍色調勾勒的紙張圖案，以及充滿未來科技感的藍色圖案。</em></p>
 
 圖像來源， BBC/Getty Images
 
@@ -3286,17 +3212,13 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 據韓國教育部表示，在約50萬名考生中，有111人被發現攜帶違禁智能裝置。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa4b/live/fa701870-f956-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffa4b%2Flive%2Ffa701870-f956-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>約20名學生坐在課室內一排排獨立的課桌前應試。</em></p>
 
 圖像加註文字， 韓國大學修學能力考試（Suneung，又稱CSAT）是一項標準化考試，不僅可能決定學生能入讀哪所大學，還可能影響他們的職業前景，甚至社會地位。
 
 圖像來源， Song Kyung-Seok/AFP via Getty Images
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 
@@ -3308,7 +3230,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 美國阿肯色州立大學（Arkansas State University）會計學碩士課程主任、副教授赫里希凱什·德賽（Hrishikesh Desai）表示，對於攸關重大的實體考試，需要採取「更精密的檢查措施」，並「更有效地管控考試環境」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/77ee/live/98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F77ee%2Flive%2F98140ee0-f94f-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>雙手舉起一副粗黑框智能眼鏡。鏡框中央有一個幾乎難以察覺的小型圓形攝影機，其中一片鏡片上反射出一個鮮綠色的正方形。</em></p>
 
 圖像加註文字， 韓國部分考試已實施檢查措施，以防考生暗中攜帶人工智能智能眼鏡，令一些佩戴眼鏡的考生感到不安。
 
@@ -3328,7 +3250,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 駱教授表示，教師應更加留意自己的評分是否準確反映學生的能力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d99d/live/cede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd99d%2Flive%2Fcede6410-f95a-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>從上方俯瞰，一名教師坐在書桌前，使用尺子和紅筆批改試卷，旁邊放着一部手提電腦和多疊其他試卷。</em></p>
 
 圖像加註文字， 研究顯示，教師難以準確辨別學生的原創作品與人工智能生成的作品。
 
@@ -3348,7 +3270,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 她解釋：「關鍵不僅在於運用資料，還在於問題沒有單一的正確答案。學生必須自行決定要提出甚麼建議，然後為自己的觀點提供理據。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0469/live/e4649650-f960-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0469%2Flive%2Fe4649650-f960-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的女護士舉起一袋液體，準備將其連接至監測儀器。</em></p>
 
 圖像加註文字， 除了筆試，其他評核方式還可以包括觀察實習教師在課室內的表現，或實習護士在醫院的工作情況等。
 
@@ -3370,7 +3292,7 @@ Kpler在10月22日發佈的一份分析報告中警告，考慮到石油交付�
 
 在另一項作業中，學生必須學習如何從人工智能生成的氣候變化政策簡報中，辨別錯誤資訊及「被包裝成事實的觀點」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e47d/live/0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe47d%2Flive%2F0c3eceb0-f962-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一群學生坐在幾張書桌前一起討論，每人面前都有一部手提電腦，其中一人手持一本打開的書。</em></p>
 
 圖像加註文字， 部分教師會布置要求學生使用生成式人工智能完成的作業，再在課堂上討論人工智能生成的內容。
 

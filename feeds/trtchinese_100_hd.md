@@ -1,70 +1,56 @@
-### 教宗良十四世呼吁全球和平，伯利恒欢庆圣诞节
+### 秘鲁山体滑坡死亡人数升至64人 逾1万人仍被困
 
-*2026-12-25 08:19*
+*2026-12-25 08:41*
 
-巴勒斯坦民众齐聚伯利恒之际，天主教教宗良十四世发表和平呼吁。
+灾害导致饮用水、电力和通信服务中断，救援人员仍在持续开展搜救行动。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2daa8c8935f22bc16ec2a9/original/e095b877-4790-4147-997f-fe62a828c663-1798154892137.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2d8d41df6c7f86757fb69f%2Foriginal%2F8f8fe1e1-003b-4e8d-af39-0b6e9ba2f4ec-1798147393989.JPG&q=75"></div>
 
-教宗良十四世祈愿“圣诞的和平”传遍世界。与此同时，伯利恒民众庆祝圣诞佳节，期盼在多年战乱后迎来更美好的未来。
+当地媒体RPP Noticias援引检察机关消息报道，秘鲁南部普诺大区洲际公路一段路面遭大规模山体滑坡冲袭。死亡人数已升至64人。
 
-圣诞节也让乌克兰战事暂时停歇。莫斯科和基辅遵守了节日期间三次短暂停火中的第一次。
+在连续多日强降雨后，这场泥石流于周一发生在卡拉瓦亚省圣加万区查卡内克村附近。
 
-这位全球14亿天主教徒的领袖在圣彼得大教堂举行的平安夜弥撒上说：“愿圣诞的和平今天不断增长，传遍世界。”
+检察官埃米尔·马马尼表示，已有51名遇难者的身份得到确认，其中6人据信为儿童。
 
-在伯利恒，耶路撒冷拉丁礼宗主教、枢机主教皮埃尔巴蒂斯塔·皮扎巴拉主持了弥撒。他最近探访了饱受战火摧残的加沙地带的巴勒斯坦基督徒。
+马马尼说，至少61人受伤，正在接受治疗，搜救工作仍在继续。
 
-他说，加沙的巴勒斯坦人“没有食物，也没有健康”，但依然坚守着自己的尊严。
+秘鲁国家民防局、国家警察、陆军及Inter Sur公司的人员仍在参与救援行动。
 
-他对人群说：“任何武器都无法熄灭他们对生命的渴望。”
+山体滑坡还摧毁了2.4公里长的洲际公路，导致圣加万超过1万名居民与外界失去联系，饮用水、电力和通信服务中断。
 
-来自巴勒斯坦基督徒社区的童子军敲着鼓、吹着风笛，走进马槽广场，经过一棵装饰一新的圣诞树。与此同时，穆斯林的宣礼声响起。
+秘鲁正应对与厄尔尼诺现象有关的强降雨和山体滑坡造成的严重影响。秘鲁总统藤森庆子周三表示，她不会出席美国总统唐纳德·特朗普12月29日在佛罗里达州举行的“美洲之盾”领导人晚宴。
 
-夜幕降临后，在午夜弥撒开始前，一家家民众聚集在节日灯饰下的咖啡馆里。不过，国际游客人数仍低于往年。
-
-圣诞节到来前两周，三个基督教场所遭到亵渎，以色列新政府随后承诺打击被占领的约旦河西岸地区非法定居者的暴力行为。
-
-伯利恒市长汉纳·哈纳尼亚表示，不要期待重大变化，“或许只会有一些小措施，让我们的生活轻松一点”。
-
-在黎巴嫩，贝鲁特烈士广场上一棵圣诞树被纵火焚毁后，当局点亮了一棵新的圣诞树。
-
-在乌克兰，由美国斡旋的停火协议似乎在三个停火时段中的第一个时段得到遵守。这三个时段分别为12月24日至26日、12月31日至1月2日，以及1月6日至8日。
-
-乌克兰总统弗拉基米尔·泽连斯基呼吁不间断停火，并宣称“即使是俄罗斯也无法偷走我们的圣诞节”。不过，克里姆林宫表示，双方尚未就延长停火进行谈判。
-
-在地球上空，宇航员们在国际空间站庆祝圣诞节。此前，他们在平安夜进行了太空行走，更换了一个发生故障的冷却泵。
-
-加拿大宇航员约书亚·库特里克说：“我们在这里祝愿地球上的全人类圣诞节非常、非常快乐。”
+藤森庆子在X平台上写道：“遗憾的是，厄尔尼诺现象（FEN）给我国造成的紧急局势要求我留在秘鲁，直接领导应对和民众救助工作。”
 
 
 ---
-### 土耳其谴责巴基斯坦葬礼期间的恐袭
+### 日本批准创纪录的9360亿美元预算，国防开支将增长近50%
 
-*2026-12-25 06:57*
+*2026-12-25 07:07*
 
-安卡拉对伊斯兰堡表示声援，向遇难者家属致以慰问，并祝愿在开伯尔-普什图省袭击事件中受伤的人员早日康复。
+日本拨款超过820亿美元用于国防，以应对包括人工智能和无人机在内的新型作战方式带来的挑战。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/07/6b1650dfe3c66f9d2584e432/original/d417d3d9-9481-44cd-a29b-217e9667de96-1796624607961.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F07%2F6ac5ed7a2460de73970ebd1f%2Foriginal%2F98b0d5fd-ddc5-4094-be97-8e7c04af4fea-1791356282606.jpg&q=75"></div>
 
-土耳其强烈谴责发生在巴基斯坦西北部开伯尔-普赫图赫瓦省、针对一场葬礼祈祷活动的恐怖袭击，向遇难者表示哀悼，并重申支持巴基斯坦打击恐怖主义。
+据日本共同社报道，日本内阁已批准总额达151.66万亿日元（9360亿美元）的2027财年预算，创历史新高，其中防卫开支增加近50%。
 
-土耳其外交部12月24日星期四发表声明，称这起恐怖袭击“令人发指”，并以最强烈措辞予以谴责。
+涵盖政府主要支出项目的一般会计预算较2026财年初始预算增加近30万亿日元（1850亿美元），创下有记录以来最大年度增幅。
 
-巴基斯坦西北部开伯尔-普赫图赫瓦省一场葬礼上参加悼念的人群中发生爆炸，造成至少27人死亡，另有数人受伤。
+防卫开支将增加近50%，达到13.39万亿日元（827亿美元），反映出日本正努力增强军事能力，并为涉及人工智能和无人机的新型战争形态做好准备。
 
-教宗良十四世呼吁全球和平，伯利恒欢庆圣诞节
+这笔拨款还将用于储备弹药，以提高日本持续开展军事行动的能力。
 
-日本批准创纪录的9360亿美元预算，国防开支将增长近50%
+受人口老龄化及向护理服务机构支付费用增加的推动，社会保障支出将增长6.2%，达到41.47万亿日元（2560亿美元）。
 
-霍尔木兹海峡海雷触爆事件后又有四艘油轮起火
+与此同时，随着借贷成本上升，偿债支出预计将增长10.8%，达到34.67万亿日元（2140亿美元）；对地方政府的拨款将增加23.5%，达到25.79万亿日元（1590亿美元）。
 
-俄罗斯寻求通过对话阻止海湾地区爆发全面战争
+预算还拨出超过13万亿日元（803亿美元），用于一项面向半导体、人工智能和关键矿产等战略领域的新投资计划，旨在促进公共和私人投资。
 
-土耳其外交部向遇难者家属和巴基斯坦人民表示慰问，并祝愿伤者早日康复。
+政府还将另外设立3万亿日元（185亿美元）的储备金，以应对包括中东局势不稳定在内的国际风险。
 
-声明中说：“愿真主怜悯遇难者，我们向他们的家属和巴基斯坦人民表示慰问。”
+政府还批准了14.1万亿日元（870亿美元）的2026财年补充预算，其中包括用于汽油补贴和灾后恢复的资金。
 
-土耳其还重申，在巴基斯坦打击恐怖主义的努力中与其完全团结一致，强调安卡拉对伊斯兰堡的支持。
+两项预算的总支出将达到165.8万亿日元（1.02万亿美元）。
 
 
 ---
@@ -74,7 +60,7 @@
 
 总统雷杰普·塔伊普·埃尔多安批评了欧盟将土耳其生产的汽车排除在针对中国竞争采取的新措施之外的提议，并强调该决定具有政治性质。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b2a7cf8fc627b401b3119d4/original/59ed5a49-f41b-47b6-88ad-c0a47ca17e4d-1797946616840.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b2a7cf8fc627b401b3119d4%2Foriginal%2F59ed5a49-f41b-47b6-88ad-c0a47ca17e4d-1797946616840.png&q=75"></div>
 
 1992年，12个国家签署《马斯特里赫特条约》，成立欧洲联盟。当时，这一计划被视为欧洲大陆团结的光辉典范：它是一个兼具经济和政治功能的平台，以欧元为单一货币，没有边境围墙，成员国内的居民可以自由居住和工作。
 
@@ -156,7 +142,7 @@
 
 *2026-12-24 06:44*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1c621cac88637915645ec1/original/f0695567-3a6a-4ce0-8f8a-9f3eda6aaaf1-1797022236853.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1c621cac88637915645ec1%2Foriginal%2Ff0695567-3a6a-4ce0-8f8a-9f3eda6aaaf1-1797022236853.jpg&q=75"></div>
 
 当土耳其世界于12月15日庆祝“世界突厥语族日”之际，保护共同语言遗产的努力在技术层面迈入了新阶段。
 
@@ -216,29 +202,43 @@
 
 
 ---
-### 泽连斯基与普京均表示停火基本仍在持续
+### 教宗良十四世呼吁全球和平，伯利恒欢庆圣诞节
 
-*2026-12-25 08:18*
+*2026-12-25 08:19*
 
-乌克兰和俄罗斯领导人表示，尽管有一些违规指控，48小时圣诞节停火大体上得到了遵守。基辅及其主要欧洲盟友则呼吁在节日期间延长停火时间。
+巴勒斯坦民众齐聚伯利恒之际，天主教教宗良十四世发表和平呼吁。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/24/6b2d689bc81492dd6585cffc/original/bcffe322-9054-4eed-8220-c6adcea568d1-1798138011780.jpg?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2daa8c8935f22bc16ec2a9%2Foriginal%2Fe095b877-4790-4147-997f-fe62a828c663-1798154892137.JPG&q=75"></div>
 
-乌克兰总统弗拉基米尔·泽连斯基表示，没有发生大规模空袭，前线局势总体平静。不过，他说，规模较小的无人机袭击、炮击和枪击造成了“人员伤亡”。
+教宗良十四世祈愿“圣诞的和平”传遍世界。与此同时，伯利恒民众庆祝圣诞佳节，期盼在多年战乱后迎来更美好的未来。
 
-俄罗斯总统弗拉基米尔·普京则表示，“发生了一些轻微违约事件，但没有造成重大后果”。
+圣诞节也让乌克兰战事暂时停歇。莫斯科和基辅遵守了节日期间三次短暂停火中的第一次。
 
-本月早些时候，在美国斡旋下，各方达成了三次短暂停火安排，分别对应12月25日圣诞节、跨年夜和元旦，以及1月7日东正教圣诞节期间。
+这位全球14亿天主教徒的领袖在圣彼得大教堂举行的平安夜弥撒上说：“愿圣诞的和平今天不断增长，传遍世界。”
 
-普京在接受采访时说：“俄罗斯和乌克兰的纵深地区都没有遭到炮击、导弹袭击或空袭。”他补充说：“接下来会发生什么，我们拭目以待。”
+在伯利恒，耶路撒冷拉丁礼宗主教、枢机主教皮埃尔巴蒂斯塔·皮扎巴拉主持了弥撒。他最近探访了饱受战火摧残的加沙地带的巴勒斯坦基督徒。
 
-目前的停火于周三格林尼治标准时间21时开始。泽连斯基在社交媒体上发文，感谢美国促成了这项“使圣诞和新年假期期间得以保持平静”的停火协议。
+他说，加沙的巴勒斯坦人“没有食物，也没有健康”，但依然坚守着自己的尊严。
 
-英国、法国、德国、意大利、波兰和欧盟委员会呼吁，在两个圣诞节之间“在陆地、空中和海上实现全面、不间断的停火”。
+他对人群说：“任何武器都无法熄灭他们对生命的渴望。”
 
-声明表示，希望几次分别实施的停火能够“终结俄罗斯令人震惊的袭击，这些袭击昨天再次造成平民死亡，并以乌克兰的能源和供水基础设施为目标”。联合声明还强调，这一时刻“为迈向更加持久的和平提供了难得的机会”。
+来自巴勒斯坦基督徒社区的童子军敲着鼓、吹着风笛，走进马槽广场，经过一棵装饰一新的圣诞树。与此同时，穆斯林的宣礼声响起。
 
-克里姆林宫则表示，各方尚未讨论延长目前的停火。
+夜幕降临后，在午夜弥撒开始前，一家家民众聚集在节日灯饰下的咖啡馆里。不过，国际游客人数仍低于往年。
+
+圣诞节到来前两周，三个基督教场所遭到亵渎，以色列新政府随后承诺打击被占领的约旦河西岸地区非法定居者的暴力行为。
+
+伯利恒市长汉纳·哈纳尼亚表示，不要期待重大变化，“或许只会有一些小措施，让我们的生活轻松一点”。
+
+在黎巴嫩，贝鲁特烈士广场上一棵圣诞树被纵火焚毁后，当局点亮了一棵新的圣诞树。
+
+在乌克兰，由美国斡旋的停火协议似乎在三个停火时段中的第一个时段得到遵守。这三个时段分别为12月24日至26日、12月31日至1月2日，以及1月6日至8日。
+
+乌克兰总统弗拉基米尔·泽连斯基呼吁不间断停火，并宣称“即使是俄罗斯也无法偷走我们的圣诞节”。不过，克里姆林宫表示，双方尚未就延长停火进行谈判。
+
+在地球上空，宇航员们在国际空间站庆祝圣诞节。此前，他们在平安夜进行了太空行走，更换了一个发生故障的冷却泵。
+
+加拿大宇航员约书亚·库特里克说：“我们在这里祝愿地球上的全人类圣诞节非常、非常快乐。”
 
 
 ---
@@ -662,13 +662,39 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 
 ---
+### 泽连斯基与普京均表示停火基本仍在持续
+
+*2026-12-25 08:18*
+
+乌克兰和俄罗斯领导人表示，尽管有一些违规指控，48小时圣诞节停火大体上得到了遵守。基辅及其主要欧洲盟友则呼吁在节日期间延长停火时间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F24%2F6b2d689bc81492dd6585cffc%2Foriginal%2Fbcffe322-9054-4eed-8220-c6adcea568d1-1798138011780.jpg%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
+
+乌克兰总统弗拉基米尔·泽连斯基表示，没有发生大规模空袭，前线局势总体平静。不过，他说，规模较小的无人机袭击、炮击和枪击造成了“人员伤亡”。
+
+俄罗斯总统弗拉基米尔·普京则表示，“发生了一些轻微违约事件，但没有造成重大后果”。
+
+本月早些时候，在美国斡旋下，各方达成了三次短暂停火安排，分别对应12月25日圣诞节、跨年夜和元旦，以及1月7日东正教圣诞节期间。
+
+普京在接受采访时说：“俄罗斯和乌克兰的纵深地区都没有遭到炮击、导弹袭击或空袭。”他补充说：“接下来会发生什么，我们拭目以待。”
+
+目前的停火于周三格林尼治标准时间21时开始。泽连斯基在社交媒体上发文，感谢美国促成了这项“使圣诞和新年假期期间得以保持平静”的停火协议。
+
+英国、法国、德国、意大利、波兰和欧盟委员会呼吁，在两个圣诞节之间“在陆地、空中和海上实现全面、不间断的停火”。
+
+声明表示，希望几次分别实施的停火能够“终结俄罗斯令人震惊的袭击，这些袭击昨天再次造成平民死亡，并以乌克兰的能源和供水基础设施为目标”。联合声明还强调，这一时刻“为迈向更加持久的和平提供了难得的机会”。
+
+克里姆林宫则表示，各方尚未讨论延长目前的停火。
+
+
+---
 ### “可汗”的成功在全球媒体中引起轰动
 
 *2026-12-25 07:27*
 
 土耳其的国产隐身战斗机KAAN，凭借P1原型机的首次飞行，跨越了一个重要的里程碑。这一具有历史意义的飞行，也受到了国际媒体的广泛关注，从希腊到法国，从沙特阿拉伯到阿塞拜疆，均有大量报道。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/24/6b2d59e4c9ea087c3bb993ec/original/5592042c-1f6d-4e11-b9c3-10a166b5227f-1798134244963.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F24%2F6b2d59e4c9ea087c3bb993ec%2Foriginal%2F5592042c-1f6d-4e11-b9c3-10a166b5227f-1798134244963.jpg&q=75"></div>
 
 土耳其自主研发的第五代战斗机“可汗”（KAAN）项目又迈过了一个重要阶段。
 
@@ -700,7 +726,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 第五代战斗机可汗（KAAN）正加速迈向实际服役阶段，测试工作计划持续至2028年，并计划于当年年底交付土耳其空军。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/10/6a50ecd0fb16fc13c5c4ca6b/original/985a6af9-2705-41e9-ae68-de1476cdfa64-1783688400104.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F10%2F6a50ecd0fb16fc13c5c4ca6b%2Foriginal%2F985a6af9-2705-41e9-ae68-de1476cdfa64-1783688400104.png&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安宣布，土耳其自主研发的第五代战斗机KAAN首架原型机已完成首飞，该原型机将作为量产的基础。
 
@@ -728,33 +754,33 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 
 ---
-### 日本批准创纪录的9360亿美元预算，国防开支将增长近50%
+### 土耳其谴责巴基斯坦葬礼期间的恐袭
 
-*2026-12-25 07:07*
+*2026-12-25 06:57*
 
-日本拨款超过820亿美元用于国防，以应对包括人工智能和无人机在内的新型作战方式带来的挑战。
+安卡拉对伊斯兰堡表示声援，向遇难者家属致以慰问，并祝愿在开伯尔-普什图省袭击事件中受伤的人员早日康复。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/07/6ac5ed7a2460de73970ebd1f/original/98b0d5fd-ddc5-4094-be97-8e7c04af4fea-1791356282606.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F07%2F6b1650dfe3c66f9d2584e432%2Foriginal%2Fd417d3d9-9481-44cd-a29b-217e9667de96-1796624607961.webp&q=75"></div>
 
-据日本共同社报道，日本内阁已批准总额达151.66万亿日元（9360亿美元）的2027财年预算，创历史新高，其中防卫开支增加近50%。
+土耳其强烈谴责发生在巴基斯坦西北部开伯尔-普赫图赫瓦省、针对一场葬礼祈祷活动的恐怖袭击，向遇难者表示哀悼，并重申支持巴基斯坦打击恐怖主义。
 
-涵盖政府主要支出项目的一般会计预算较2026财年初始预算增加近30万亿日元（1850亿美元），创下有记录以来最大年度增幅。
+土耳其外交部12月24日星期四发表声明，称这起恐怖袭击“令人发指”，并以最强烈措辞予以谴责。
 
-防卫开支将增加近50%，达到13.39万亿日元（827亿美元），反映出日本正努力增强军事能力，并为涉及人工智能和无人机的新型战争形态做好准备。
+巴基斯坦西北部开伯尔-普赫图赫瓦省一场葬礼上参加悼念的人群中发生爆炸，造成至少27人死亡，另有数人受伤。
 
-这笔拨款还将用于储备弹药，以提高日本持续开展军事行动的能力。
+教宗良十四世呼吁全球和平，伯利恒欢庆圣诞节
 
-受人口老龄化及向护理服务机构支付费用增加的推动，社会保障支出将增长6.2%，达到41.47万亿日元（2560亿美元）。
+日本批准创纪录的9360亿美元预算，国防开支将增长近50%
 
-与此同时，随着借贷成本上升，偿债支出预计将增长10.8%，达到34.67万亿日元（2140亿美元）；对地方政府的拨款将增加23.5%，达到25.79万亿日元（1590亿美元）。
+秘鲁山体滑坡死亡人数升至64人 逾1万人仍被困
 
-预算还拨出超过13万亿日元（803亿美元），用于一项面向半导体、人工智能和关键矿产等战略领域的新投资计划，旨在促进公共和私人投资。
+霍尔木兹海峡海雷触爆事件后又有四艘油轮起火
 
-政府还将另外设立3万亿日元（185亿美元）的储备金，以应对包括中东局势不稳定在内的国际风险。
+土耳其外交部向遇难者家属和巴基斯坦人民表示慰问，并祝愿伤者早日康复。
 
-政府还批准了14.1万亿日元（870亿美元）的2026财年补充预算，其中包括用于汽油补贴和灾后恢复的资金。
+声明中说：“愿真主怜悯遇难者，我们向他们的家属和巴基斯坦人民表示慰问。”
 
-两项预算的总支出将达到165.8万亿日元（1.02万亿美元）。
+土耳其还重申，在巴基斯坦打击恐怖主义的努力中与其完全团结一致，强调安卡拉对伊斯兰堡的支持。
 
 
 ---
@@ -764,7 +790,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 达卡将通过政府间协议采购先进的J-10CE战机。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2ce044a24536f02a70b738/original/02c40bbf-31ff-4ff6-bda7-4ec3edb9d9e3-1798103108644.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2ce044a24536f02a70b738%2Foriginal%2F02c40bbf-31ff-4ff6-bda7-4ec3edb9d9e3-1798103108644.JPG&q=75"></div>
 
 孟加拉国周四与中国签署协议，采购先进的歼-10CE多用途战斗机。这是该国数十年来最重要的军事采购项目之一。
 
@@ -790,7 +816,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 土耳其总统埃尔多安表示，“国际和平与繁荣特朗普路线”倡议在迈阿密签署相关协议后重新获得了动力。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2d02f9a24536f02a70b7dd/original/477e2552-e254-422f-98d0-db1a14d6a41a-1798111993040.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2d02f9a24536f02a70b7dd%2Foriginal%2F477e2552-e254-422f-98d0-db1a14d6a41a-1798111993040.jpg&q=75"></div>
 
 据土耳其总统府通讯局发表的声明，总统雷杰普·塔伊普·埃尔多安周四与阿塞拜疆总统伊利哈姆·阿利耶夫通电话，讨论双边关系以及地区和全球局势的发展。
 
@@ -814,7 +840,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 安卡拉将继续开展外交努力,争取纳入欧盟计划,并将于一月公布其电动汽车投资与转型计划。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2cfd005fb7c92fdd7ebac2/original/0083e550-9411-463c-8bb9-25b0012847a3-1798110464129.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2cfd005fb7c92fdd7ebac2%2Foriginal%2F0083e550-9411-463c-8bb9-25b0012847a3-1798110464129.jpg&q=75"></div>
 
 土耳其工业和技术部长周四表示，土耳其汽车产业已准备好应对欧盟拟议的“欧洲制造”规则，并承诺继续开展外交努力，争取将土耳其纳入该计划。
 
@@ -848,7 +874,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 这一以土耳其为中心的全新融资模式，旨在将自然资源引导至交通基础设施投资领域。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2cd4555fb7c92fdd7eba17/original/f9c0da52-1788-4127-a61c-57ab9815c8f3-1798100053563.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2cd4555fb7c92fdd7eba17%2Foriginal%2Ff9c0da52-1788-4127-a61c-57ab9815c8f3-1798100053563.jpg&q=75"></div>
 
 土耳其交通和基础设施部长阿卜杜勒卡迪尔·乌拉洛格卢周四宣布，土耳其和伊拉克已就发展之路项目的融资签署一项“历史性”初步协议。该项目是一条经土耳其连接海湾地区与欧洲的战略运输走廊。
 
@@ -882,7 +908,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 北京方面指出，美国的这一举措削弱了双边关系，扰乱了全球半导体供应链，并阻碍了人工智能领域的国际合作。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2cdc4c1b0363c0a29f0e99/original/bcd9ee21-6215-4cee-a7fb-de2bd4ed4aef-1798102092518.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2cdc4c1b0363c0a29f0e99%2Foriginal%2Fbcd9ee21-6215-4cee-a7fb-de2bd4ed4aef-1798102092518.JPG&q=75"></div>
 
 中国周四敦促美国不要实施一项收紧人工智能关键芯片出口管制的新法案，称该法案“严重损害”两国关系，并再次表示将采取“反制措施”。
 
@@ -908,7 +934,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 伊朗军方表示，过去两天内，在海峡以东、阿曼湾以西的水域有11艘油轮及其他船只触发海雷后起火。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2cb8355fb7c92fdd7eb9b6/original/df2918f6-ddeb-43bf-890d-d252ec076227-1798092853752.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2cb8355fb7c92fdd7eb9b6%2Foriginal%2Fdf2918f6-ddeb-43bf-890d-d252ec076227-1798092853752.JPG&q=75"></div>
 
 伊朗军方周四表示，又有4艘油轮在霍尔木兹海峡东部触碰水雷后起火，使过去两天卷入此类事件的船只总数增至11艘。
 
@@ -922,7 +948,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 日本批准创纪录的9360亿美元预算，国防开支将增长近50%
 
-俄罗斯寻求通过对话阻止海湾地区爆发全面战争
+秘鲁山体滑坡死亡人数升至64人 逾1万人仍被困
 
 2月美国和以色列对伊朗发动战争后，伊朗对通过霍尔木兹海峡的海上交通实施了限制。
 
@@ -938,7 +964,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 美国财政部长斯科特·贝森特与美国贸易代表杰米森·格里尔在联合声明中表示，该协议“避免了对经济造成不必要的冲击”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/24/6adccf3dfd82d84a4e270440/original/a237e2ba-4c88-464b-8999-6268b49f0967-1792855869016.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F24%2F6adccf3dfd82d84a4e270440%2Foriginal%2Fa237e2ba-4c88-464b-8999-6268b49f0967-1792855869016.jpg&q=75"></div>
 
 美国财政部长斯科特·贝森特表示，美国和中国已同意将贸易休战延长六个月，至2027年7月10日。
 
@@ -964,7 +990,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 西班牙公共广播电视公司（RTVE）董事会决定，鉴于以色列参赛，西班牙也将不参加2027年欧洲歌唱大赛。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2c00e05fb7c92fdd7eb784/original/f7a5c0ef-6806-415e-a5c4-7fbcb493c772-1798045920554.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2c00e05fb7c92fdd7eb784%2Foriginal%2Ff7a5c0ef-6806-415e-a5c4-7fbcb493c772-1798045920554.jpg&q=75"></div>
 
 西班牙公共广播电视公司（RTVE）在美国社交媒体平台X的官方账号上就此发表声明。
 
@@ -985,38 +1011,6 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 第71届欧洲歌唱大赛将于2027年5月11日至15日在保加利亚布尔加斯举行。
 
 由于以色列参赛，西班牙、爱尔兰、冰岛、荷兰和斯洛文尼亚也曾抵制在奥地利首都维也纳举行的2026年欧洲歌唱大赛。
-
-
----
-### 俄罗斯寻求通过对话阻止海湾地区爆发全面战争
-
-*2026-12-24 06:44*
-
-俄罗斯外长拉夫罗夫表示，中东和北非的内部问题必须“在没有外部干涉的情况下”得到解决。
-
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2bbee3a24536f02a70b3a4/original/97c613bc-0f74-45e2-b7b3-6f57afc3f3f1-1798029027312.JPG?w=1200&ssl=1&quality=75"></div>
-
-俄罗斯表示愿意推动伊朗与海湾国家之间的对话，但同时警告，该地区存在爆发新一轮全面战争的风险。
-
-俄罗斯外长谢尔盖·拉夫罗夫周三在莫斯科出席俄罗斯-阿拉伯合作论坛第七届部长级会议后举行的新闻发布会上表示，伊朗与海湾国家之间的对话出现了重启的可喜迹象。
-
-拉夫罗夫说：“我们愿意推动这些接触。”他表示，这一趋势“还不太稳定，但毕竟是一种趋势”。
-
-拉夫罗夫表示，论坛与会者一致认为，当务之急是“防止爆发一场将摧毁整个地区的新全面战争”。
-
-拉夫罗夫补充说：“大家都知道，早在6月我们就共同欢迎《伊斯兰堡备忘录》的达成。然而，此后对抗事件时有发生。我们仍然认为，该备忘录在今天依然具有现实意义。”
-
-拉夫罗夫表示，与会者探讨了中东和北非面临的一系列挑战与威胁，并强调各国内部问题必须通过“广泛的全国性对话”解决，且“不受外部干涉”。
-
-他补充说，在被占领的约旦河西岸局势迅速恶化的同时，加沙当前的局势也“谈不上”恢复正常。
-
-谈及俄乌战争时，拉夫罗夫感谢阿拉伯国家理解冲突的“根源”。
-
-他说：“我们同意继续利用各国，尤其是海湾国家提供的斡旋服务，帮助解决人道主义问题，例如战俘遣返、儿童与家人团聚等。”
-
-美国和以色列于2月28日对伊朗发动战争，引发伊朗对海湾国家的报复性袭击，扰乱了全球能源供应和经由霍尔木兹海峡的海上交通。
-
-伊朗坚称，其袭击目标是美国在海湾地区的利益，而非邻国。然而，伊朗的袭击受到海湾国家广泛谴责，这些国家认为造成死亡的袭击侵犯了其主权。
 
 
 ---
@@ -1148,13 +1142,45 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 
 ---
+### 俄罗斯寻求通过对话阻止海湾地区爆发全面战争
+
+*2026-12-24 06:44*
+
+俄罗斯外长拉夫罗夫表示，中东和北非的内部问题必须“在没有外部干涉的情况下”得到解决。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2bbee3a24536f02a70b3a4%2Foriginal%2F97c613bc-0f74-45e2-b7b3-6f57afc3f3f1-1798029027312.JPG&q=75"></div>
+
+俄罗斯表示愿意推动伊朗与海湾国家之间的对话，但同时警告，该地区存在爆发新一轮全面战争的风险。
+
+俄罗斯外长谢尔盖·拉夫罗夫周三在莫斯科出席俄罗斯-阿拉伯合作论坛第七届部长级会议后举行的新闻发布会上表示，伊朗与海湾国家之间的对话出现了重启的可喜迹象。
+
+拉夫罗夫说：“我们愿意推动这些接触。”他表示，这一趋势“还不太稳定，但毕竟是一种趋势”。
+
+拉夫罗夫表示，论坛与会者一致认为，当务之急是“防止爆发一场将摧毁整个地区的新全面战争”。
+
+拉夫罗夫补充说：“大家都知道，早在6月我们就共同欢迎《伊斯兰堡备忘录》的达成。然而，此后对抗事件时有发生。我们仍然认为，该备忘录在今天依然具有现实意义。”
+
+拉夫罗夫表示，与会者探讨了中东和北非面临的一系列挑战与威胁，并强调各国内部问题必须通过“广泛的全国性对话”解决，且“不受外部干涉”。
+
+他补充说，在被占领的约旦河西岸局势迅速恶化的同时，加沙当前的局势也“谈不上”恢复正常。
+
+谈及俄乌战争时，拉夫罗夫感谢阿拉伯国家理解冲突的“根源”。
+
+他说：“我们同意继续利用各国，尤其是海湾国家提供的斡旋服务，帮助解决人道主义问题，例如战俘遣返、儿童与家人团聚等。”
+
+美国和以色列于2月28日对伊朗发动战争，引发伊朗对海湾国家的报复性袭击，扰乱了全球能源供应和经由霍尔木兹海峡的海上交通。
+
+伊朗坚称，其袭击目标是美国在海湾地区的利益，而非邻国。然而，伊朗的袭击受到海湾国家广泛谴责，这些国家认为造成死亡的袭击侵犯了其主权。
+
+
+---
 ### 土耳其剑指2028年洛杉矶奥运会前20名
 
 *2026-12-24 06:44*
 
 土耳其在2024年巴黎奥运会上以8枚奖牌、位列奖牌榜第64名的成绩收官，目标是在2028年洛杉矶奥运会奖牌榜上跻身前20名。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/23/6b2b8437ec578947235a970c/original/cc4a847d-de2c-4a21-a639-80183dae24d3-1798014007886.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2b8437ec578947235a970c%2Foriginal%2Fcc4a847d-de2c-4a21-a639-80183dae24d3-1798014007886.jpg&q=75"></div>
 
 土耳其青年和体育部体育服务总局局长、土耳其国家奥林匹克委员会主席韦利·奥赞·恰克尔表示，希望提高土耳其在奥运会上的成绩，充分展现该国的体育潜力。
 
@@ -1188,7 +1214,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 肯尼亚有9人感染埃博拉病毒，其中2人死亡；与此同时，刚果民主共和国仍在继续抗击这场已造成数千人死亡的疫情。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/08/6ac7ae4ee856e3c5013f9af1/original/f844a5a2-69d8-462f-b03b-0f348797026d-1791471182550.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F08%2F6ac7ae4ee856e3c5013f9af1%2Foriginal%2Ff844a5a2-69d8-462f-b03b-0f348797026d-1791471182550.jpg&q=75"></div>
 
 肯尼亚宣布，在连续42天未出现新病例后，埃博拉疫情已结束。该疾病在刚果民主共和国（刚果（金））仍在蔓延。
 
@@ -1222,7 +1248,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 总统雷杰普·塔伊普·埃尔多安在强调震区重建工作和农业生产的同时表示，预计今年农业和食品出口额将达到330亿美元，创下历史新高。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/23/6b2ba00122d40e26891c5636/original/62cb8718-30cb-43d8-9aee-316ddb118ad3-1798021121033.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2ba00122d40e26891c5636%2Foriginal%2F62cb8718-30cb-43d8-9aee-316ddb118ad3-1798021121033.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示，尽管面临地区冲突和全球性挑战，土耳其经济依然保持韧性，并指出地震灾后重建和农业领域取得了进展。
 
@@ -1248,7 +1274,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 这片干旱的北部海岸遭受了有记录以来最强烈的厄尔尼诺现象冲击，已造成致命洪灾。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2b5b90e59bf2a18a14a29c/original/b792a485-f440-41dc-82f9-a44fad2c4cd4-1798003600308.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2b5b90e59bf2a18a14a29c%2Foriginal%2Fb792a485-f440-41dc-82f9-a44fad2c4cd4-1798003600308.jpg&q=75"></div>
 
 秘鲁政府周二表示，一场泥石流冲走了安第斯山区公路上的多辆汽车，造成至少31人死亡。这是秘鲁五天内发生的第二起此类灾害。
 
@@ -1290,7 +1316,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 该金融机构警告称，与俄罗斯的持续战争将使乌克兰经济在2027年之前持续萎缩。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2be9f5c30be7f7b606b5c/original/06962712-4221-40a3-80b1-deac94ed0cdc-1790099103567.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2be9f5c30be7f7b606b5c%2Foriginal%2F06962712-4221-40a3-80b1-deac94ed0cdc-1790099103567.jpg&q=75"></div>
 
 国际货币基金组织（IMF）在完成对乌克兰四年期贷款计划的第二次和第三次审查后，批准向乌克兰追加约16亿美元融资。
 
@@ -1316,7 +1342,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 克林特·伊斯特伍德执导的部分影片曾荣获最高奖项，包括《不可饶恕》和《百万美元宝贝》。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/23/6b2b2bd72c4728fbfbafb6c6/original/818d0330-d11b-4e78-a69b-23fb5c8bbd42-1797991383552.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F23%2F6b2b2bd72c4728fbfbafb6c6%2Foriginal%2F818d0330-d11b-4e78-a69b-23fb5c8bbd42-1797991383552.jpg&q=75"></div>
 
 美国知名演员、电影制作人克林特·伊斯特伍德在加利福尼亚州去世，享年96岁。他的职业生涯长达六十余年。
 
@@ -1346,7 +1372,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 伊拉克国家安全部长级委员会重申伊拉克坚守国家主权，强调伊拉克不会允许本国领土成为“清算恩怨的战场”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2b605dfc627b401b311cd9/original/ab0a42b4-5df3-482f-9bf4-080ef45f0716-1798004829281.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2b605dfc627b401b311cd9%2Foriginal%2Fab0a42b4-5df3-482f-9bf4-080ef45f0716-1798004829281.JPG&q=75"></div>
 
 伊拉克总理阿里·扎伊迪的军事发言人周三表示，扎伊迪已下令成立两个委员会，调查针对伊拉克油轮的袭击事件，其中一个委员会须在24小时内提交调查结果。
 
@@ -1386,7 +1412,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 位于贝尔格莱德附近一家大型炸药工厂的爆炸事故摧毁了附近一座城镇，导致数千人流离失所，并引发了一场国际调查，相关方对俄罗斯是否介入各执一词。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1d817de59bf2a18a145d46/original/7d82a70b-be22-470a-a511-c68c8fa5df64-1797095805204.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1d817de59bf2a18a145d46%2Foriginal%2F7d82a70b-be22-470a-a511-c68c8fa5df64-1797095805204.jpg&q=75"></div>
 
 塞尔维亚内政部长伊维察·达契奇周二表示，首都贝尔格莱德附近一家炸药厂发生的连环爆炸已造成至少20人死亡。目前针对这场灾难的调查仍在进行，同时有指控称俄罗斯与事件有关。
 
@@ -1432,7 +1458,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 工业部长法蒂赫·卡吉尔：不将土耳其纳入欧盟的工业政策是战略性错误，我们有能力发展自己的替代方案
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/09/6ac933644ea8b4d70ad3672f/original/9417ceeb-9b3d-49ee-8b4f-8d62afe3e1e5-1791570788757.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F09%2F6ac933644ea8b4d70ad3672f%2Foriginal%2F9417ceeb-9b3d-49ee-8b4f-8d62afe3e1e5-1791570788757.jpg&q=75"></div>
 
 土耳其工业部长法提赫·卡吉尔表示，欧盟制定的新产业政策若将土耳其排除在外，将是一个“极其严重”的战略错误。他说，土耳其是有助于欧洲在全球竞争中取得优势的主要因素之一，也能够为自己创造其他选择。
 
@@ -1452,7 +1478,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 美国国会议员指责这家美国芯片制造商对客户规避制裁、向包括军事用途在内的中国机构供应芯片的行为视而不见。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2b288ae59bf2a18a14a1fe/original/13ff5c7c-e2ef-47ed-95d7-7a6abd25ce92-1797990538085.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2b288ae59bf2a18a14a1fe%2Foriginal%2F13ff5c7c-e2ef-47ed-95d7-7a6abd25ce92-1797990538085.jpg&q=75"></div>
 
 据《纽约时报》报道，美国情报部门在调查的伊朗无人机中发现了英伟达生产的芯片。
 
@@ -1482,7 +1508,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 阿尔及利亚外交部称，中国公民已被扣押人质长达一年多。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b2a06b0a24536f02a70ad71/original/731c61cd-fdfd-4680-959e-db4033bbbeac-1797916336499.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b2a06b0a24536f02a70ad71%2Foriginal%2F731c61cd-fdfd-4680-959e-db4033bbbeac-1797916336499.jpg&q=75"></div>
 
 阿尔及利亚宣布，六名被“达伊沙”关联组织在非洲萨赫勒地区扣为人质一年多的中国公民已获释。
 
@@ -1508,7 +1534,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 巴勒斯坦抵抗组织表示,自加迪·艾森科特(Gadi Eisenkot)上任以来,以色列的违规行为有所增加,人道主义援助物资的运送量有所下降,并敦促华盛顿确保加沙停火协议的所有阶段得到落实。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/21/6b01c732ff50fc723e33ed35/original/4eca0d73-12fb-451f-9e0a-34d822c0ee44-1795278642031.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F21%2F6b01c732ff50fc723e33ed35%2Foriginal%2F4eca0d73-12fb-451f-9e0a-34d822c0ee44-1795278642031.JPG&q=75"></div>
 
 哈马斯呼吁美国总统唐纳德·特朗普向以色列总理加迪·艾森科特政府施加“严肃而果断的压力”，制止违反停火协议的行为，确保加沙停火协议得到全面落实。
 
@@ -1542,7 +1568,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 一处位于苏博蒂察附近的宗教场所遭到猪头和威胁性涂鸦的袭击，该国一家主要穆斯林宗教组织对此予以谴责。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b2a0abaa24536f02a70ad73/original/c7b96fc2-4d4b-4ac5-a274-2a35420164e2-1797917370603.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b2a0abaa24536f02a70ad73%2Foriginal%2Fc7b96fc2-4d4b-4ac5-a274-2a35420164e2-1797917370603.JPG&q=75"></div>
 
 塞尔维亚北部一座新开放的穆斯林礼拜堂遭人破坏，现场出现恐吓性涂鸦和猪头。塞尔维亚一个穆斯林社区组织对此表示谴责，并呼吁立即展开调查。
 
@@ -1576,7 +1602,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 巴基斯坦方面声称，已掌握确凿证据，证明印度直接参与了对俾路支省矿区的袭击，且此次袭击是在阿富汗境内策划组织的。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b292799fc627b401b311533/original/cbb1bd85-7476-4c6a-8e28-3010401f8053-1797859225739.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b292799fc627b401b311533%2Foriginal%2Fcbb1bd85-7476-4c6a-8e28-3010401f8053-1797859225739.jpg&q=75"></div>
 
 巴基斯坦军方公共关系局（ISPR）局长、中将艾哈迈德·谢里夫·乔杜里在记者会上公布了对雷科迪克矿区袭击事件的调查结果。
 
@@ -1610,7 +1636,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 朝鲜领导人发表讲话誓言加强朝鲜核武库，但就美国或韩国只字未提，而外交对话仍陷入僵局。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b29cfe6a24536f02a70acca/original/3f740656-f928-46cb-b808-13904c7affc0-1797902310177.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b29cfe6a24536f02a70acca%2Foriginal%2F3f740656-f928-46cb-b808-13904c7affc0-1797902310177.JPG&q=75"></div>
 
 据朝鲜官方媒体报道，朝鲜领导人金正恩在一次重要的执政党会议上表示，将加强朝鲜的核武库。
 
@@ -1640,37 +1666,13 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 
 ---
-### 另一名巴勒斯坦婴儿在加沙因严寒死亡
-
-*2026-12-22 06:58*
-
-一名12日龄婴儿在加沙因体温过低死亡，当时严冬天气导致洪水泛滥，数千个流离失所者的临时庇护所遭到破坏，家庭成员暴露在严寒和雨水之中。
-
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b27e6265fb7c92fdd7ea85e/original/f1d60327-a852-4485-82b6-5c311bcd6549-1797776934473.jpg?w=1200&ssl=1&quality=75"></div>
-
-加沙卫生部表示，周一一名出生仅12天的巴勒斯坦婴儿在加沙因严寒死亡，使入冬以来因受冻而失去生命的儿童人数升至5人。
-
-卫生部在一份声明中说，这名新生儿在加沙医院去世。
-
-就在前一天，另一名婴儿因体温过低被送往兰提西医院后死亡。
-
-自11月7日以来，加沙连续遭遇低压天气系统袭击，加剧了流离失所巴勒斯坦人的苦难，数千顶帐篷和避难所被淹，先前在以色列轰炸中受损的建筑物也发生坍塌。
-
-周四加沙媒体办公室表示，入冬以来已有超过18名巴勒斯坦人因恶劣天气和房屋坍塌死亡，供流离失所者居住的帐篷中有超过16万顶被淹或受损。
-
-尽管停火协议自2025年10月10日起生效，但在以色列限制人道主义援助物资和避难材料进入的情况下，数十万流离失所的巴勒斯坦人仍住在临时避难所内，缺乏足够的取暖设施，也无法充分抵御寒冷和雨水。
-
-自2023年10月以来，以色列在加沙实施的种族灭绝已造成近7.5万名巴勒斯坦人死亡，另有超过17.66万人受伤，死伤者大多为妇女和儿童；加沙地带约90%的基础设施遭到损坏或摧毁。
-
-
----
 ### 特朗普称想要达成协议的是普京而非泽连斯基
 
 *2026-12-16 06:51*
 
 （泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2c32f5c30be7f7b606d45/original/914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2c32f5c30be7f7b606d45%2Foriginal%2F914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
 
@@ -1696,7 +1698,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75"></div>
 
 西班牙实行议会君主制。该国17个自治区之一的马德里，教师罢工已持续至第二个月。
 
@@ -1720,7 +1722,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1748,7 +1750,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75"></div>
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -1774,7 +1776,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75"></div>
 
 马丁·赫雷姆表示，如果欧洲不能迅速重建自身防御能力，北约与莫斯科之间发生战争的可能性或将上升。他说：“到2030年才做好准备，可能就太迟了。”
 
@@ -1798,7 +1800,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 *2026-10-09 08:49*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/01/6abe96bfbcb1c019efe1c2f7/original/a29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75"></div>
 
 由各突厥国家联合组建的突厥世界组织（TDT）正日益壮大，声誉日益提升。
 
@@ -1868,7 +1870,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 近年来，公共卫生专家在用地理位置、人群甚至动物来命名疾病时变得更加谨慎。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/10/24/66def4ae70d76a8772003aa7/image/AP23144753871232.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F10%2F24%2F66def4ae70d76a8772003aa7%2Fimage%2FAP23144753871232.jpg&q=75"></div>
 
 周三，世界卫生组织（WHO）就 M痘（Mpox） 病毒感染的一种致命新变种宣布了全球公共卫生紧急状态。该病毒在刚果民主共和国及其邻近非洲国家被发现并迅速传播，世界卫生组织总干事谭德塞（Tedros Adhanom Ghebreyesus）将其形容为“非常令人担忧”。
 
@@ -1904,7 +1906,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 土耳其电视剧或"迪兹"独特的文化特色与普遍吸引力,重塑了世界对土耳其的认知。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/28/AP/image/The_Leopard_53799.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F28%2FAP%2Fimage%2FThe_Leopard_53799.jpg&q=75"></div>
 
 卢贝拉·高纳（Lubella Gauna）最初并未想到，与一部土耳其电视剧的接触会彻底改变她的人生。
 
@@ -1960,7 +1962,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 *2025-02-28 07:23*
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2025/2/27/AP/image/Iraq_Daily_Life_84259.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2025%2F2%2F27%2FAP%2Fimage%2FIraq_Daily_Life_84259.jpg&q=75"></div>
 
 伊朗伊斯兰世界最伟大学者之一的伊玛目加扎利的陵墓被发现已15年，但仍在等待修复。
 
@@ -2004,7 +2006,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 分裂后，印度电影常常将穆斯林描绘为忠诚和善良的，但是印度教民族主义的崛起却帮助使得对他们的描绘变得不那么友好的刻板印象正常化，一位文化专家解释道。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/11/11/66f27a0de1a08f7645b7a823/image/17884483_0-0-1198-675.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F11%2F11%2F66f27a0de1a08f7645b7a823%2Fimage%2F17884483_0-0-1198-675.png&q=75"></div>
 
 那年是1959年，备受赞誉的导演亚什·乔普拉才刚刚起步。在他的导演处女作中 Dhool La Phool （尘埃之花），一首经典歌曲的歌词引起共鸣：” 你是印度教徒对穆萨尔曼的回报，但你已经死了 “-你不会成长为印度教徒或穆斯林，你将成长为一个人。
 
@@ -2066,7 +2068,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 为实现使旅游业覆盖全部81个省并延伸至全年12个月的目标，目前正在文化、美食、信仰、自然、健康、体育、冬季和邮轮旅游等领域开展相关工作。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/04/6ac1f0a46239026b2242507a/original/2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F04%2F6ac1f0a46239026b2242507a%2Foriginal%2F2d26f6ca-386b-4f2b-9e53-ead4103c69d3-1791094948150.jpg&q=75"></div>
 
 2025年，土耳其接待了6200万人次国际游客，成为全球接待游客数量第四多的国家。
 
@@ -2094,7 +2096,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur》入围第99届奥斯卡金像奖最佳国际影片奖短名单。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/24/6a12593bd57f6b2c1b7e1868/original/89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F24%2F6a12593bd57f6b2c1b7e1868%2Foriginal%2F89bdd3ff-7e9b-4a66-a83f-0394bd228742-1779587387114.jpg&q=75"></div>
 
 由美国电影艺术与科学学院（AMPAS）主办的第99届奥斯卡金像奖公布了入围短名单。
 
@@ -2118,7 +2120,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 土耳其高等教育委员会（YÖK）宣布，在AD Scientific Index 2027发布的“2027年全球女性科学家百强榜单”中，土耳其共有4位女性物理学家跻身全球前100名。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/10/6b1a8abba24536f02a705959/original/0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F10%2F6b1a8abba24536f02a705959%2Foriginal%2F0d428883-ad2a-4715-95a7-8c70ef581b42-1796901563187.jpg&q=75"></div>
 
 据土耳其高等教育委员会（YÖK）发布的声明，这份基于11月12日数据的榜单对来自221个国家的6343643名科学家进行了评估。前100名来自28个国家的76家机构；在国家排名中，土耳其有4名学者上榜，与巴西并列第六。
 
@@ -2156,7 +2158,7 @@ TRT参与制作的《突如其来All of a Sudden》和《弥诺陶洛斯Minotaur
 
 TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球奖中，共获得六项提名。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/19/6a0c6e69de488d07036c4c51/original/c5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F19%2F6a0c6e69de488d07036c4c51%2Foriginal%2Fc5afd8c1-3793-4dff-a2b7-0a41c1cadf7a-1779199593894.jpg&q=75"></div>
 
 据土耳其广播电视公司（TRT）发布的消息，这两部作品还将在第99届奥斯卡金像奖最佳国际影片类别中分别代表日本和法国参选。
 
@@ -2180,7 +2182,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 土耳其总统雷杰普·塔伊普·埃尔多安将于9月22日星期二第16次在联合国大会上发表讲话。自2005年以来，埃尔多安一直倡导以“更加公正的世界”为愿景应对全球问题，并在广泛的议题上发出了全球良知的声音。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/09/18/6aacd3d798f720619c7f49c9/original/c4de4868-8e79-4b98-8396-258d49536b08-1789711319433.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F09%2F18%2F6aacd3d798f720619c7f49c9%2Foriginal%2Fc4de4868-8e79-4b98-8396-258d49536b08-1789711319433.jpg&q=75"></div>
 
 总统埃尔多安在2005年以总理身份首次出席联合国第60届大会时，强调联合国需要变得更加民主、透明，并能反映所有会员国意志的体制。
 
@@ -2252,7 +2254,7 @@ TRT合拍的《All of a Sudden》和《Minotaur》两部电影在第84届金球�
 
 土耳其的军事施压、开展的外交活动以及付出的政治努力，使PKK/YPG恐怖组织的行动空间受到压缩。该组织的瓦解，使安卡拉面临着一项更为艰巨的任务，即如何将军事成果转化为持久的地区稳定。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/05/13/6a0481105e29cf08d79cfff3/original/f497176d-da8c-4c3e-aa83-0399183c209e-1778680080929.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F05%2F13%2F6a0481105e29cf08d79cfff3%2Foriginal%2Ff497176d-da8c-4c3e-aa83-0399183c209e-1778680080929.jpg&q=75"></div>
 
 叙利亚由YPG领导的“叙利亚民主力量”（SDG）恐怖组织解体，标志着土耳其数十年来在境内及边境以外地区为根除恐怖主义而进行的斗争中，可能迎来一个具有转折点意义的重要时刻。
 
@@ -2376,7 +2378,7 @@ HDP在选举中表现出的出人意料的强劲势头，似乎在关键时刻�
 
 土耳其总统雷杰普·塔伊普·埃尔多安在接受总部位于伦敦的《中东报》采访时表示：“我们一直主张，地区问题应由地区国家承担责任并自行解决。这一直是我们的基本立场。地区问题应该由地区自身的参与者来解决，可以说，我们已经迈出了第一步。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/03/31/69cbc7e786b3326d45aaa240/original/53050b15-b7f1-4214-b027-b694ba30b7cc-1774962663188.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F03%2F31%2F69cbc7e786b3326d45aaa240%2Foriginal%2F53050b15-b7f1-4214-b027-b694ba30b7cc-1774962663188.jpg&q=75"></div>
 
 土耳其共和国总统雷杰普·塔伊普·埃尔多安接受总部设在伦敦的中东报总编辑加桑·查贝尔的采访，以英语和阿拉伯语发表。
 
@@ -2566,7 +2568,7 @@ HDP在选举中表现出的出人意料的强劲势头，似乎在关键时刻�
 
 安卡拉和巴格达之间日益密切的关系预示着一个能源将扮演重要角色的新未来。其中一项正在讨论的计划是，为伊拉克不仅出售南部石油，也出售北部石油铺平道路。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/06/6a7449704f01aaf157678a12/original/5ae4a421-f8e9-4d29-a6fe-4ac08620c399-1786005872280.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F06%2F6a7449704f01aaf157678a12%2Foriginal%2F5ae4a421-f8e9-4d29-a6fe-4ac08620c399-1786005872280.jpg&q=75"></div>
 
 最近土耳其有关机构最费心的无疑是有关伊拉克的部门……两国代表团在政治、军事和经济等核心领域制定的路线图，日前随着最高层签字而落到实处。
 
@@ -2610,7 +2612,7 @@ ORSAM伊拉克研究协调员菲祖拉·图纳·艾贡（Feyzullah Tuna Aygün�
 
 在人工智能领域，人们越来越担心系统的开发速度可能会超过安全与监管机制的跟进。Anthropic首席执行官达里奥·阿莫德伊（Dario Amodei）指出，人工智能若演变为一种能够推动自身发展的技术，可能会带来严重风险，并呼吁各公司采取可控的推进方式。埃隆·马斯克和萨姆·阿尔特曼等业界重要人物对此有何看法？人工智能在安全测试期间发生的未经授权访问事件，以及业界从业人员的警告，已将这一讨论从科技界推向了政治和人权领域的议程。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b28fe28fc627b401b311489/original/6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b28fe28fc627b401b311489%2Foriginal%2F6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg&q=75"></div>
 
 我们在开发人工智能的过程中是否会面临失去控制的风险？
 

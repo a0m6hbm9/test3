@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T08:25:35+00:00</updated>
+  <updated>2026-12-25T09:43:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6eww2r589vzo</id>
     <title>Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds</title>
-    <updated>2026-12-25T05:56:40+00:00</updated>
+    <updated>2026-12-25T09:02:53+00:00</updated>
     <content type="html"><![CDATA[<p>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"/>
     <summary>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.</summary>
-    <published>2026-12-25T05:56:40+00:00</published>
+    <published>2026-12-25T09:02:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
     <title>Royal Family to attend traditional service at Sandringham</title>
-    <updated>2026-12-25T07:49:35+00:00</updated>
+    <updated>2026-12-25T08:52:20+00:00</updated>
     <content type="html"><![CDATA[<p>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
     <summary>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.</summary>
-    <published>2026-12-25T07:49:35+00:00</published>
+    <published>2026-12-25T08:52:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
@@ -81,6 +81,16 @@
     <published>2026-12-25T00:06:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
+    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
+    <updated>2026-12-25T01:25:04+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
+    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
+    <published>2026-12-25T01:25:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o</id>
     <title>A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica</title>
     <updated>2026-12-25T02:05:23+00:00</updated>
@@ -109,6 +119,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
     <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
     <published>2026-12-25T00:27:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
+    <title>The 26 best sports photos of 2026 - and the stories behind them</title>
+    <updated>2026-12-25T08:35:33+00:00</updated>
+    <content type="html"><![CDATA[<p>How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo"/>
+    <summary>How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?</summary>
+    <published>2026-12-25T08:35:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqj33m7vg8exo</id>
@@ -221,6 +241,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo</id>
+    <title>Tribe out of tour after Christmas Eve eye surgery</title>
+    <updated>2026-12-25T09:43:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo"/>
+    <summary>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.</summary>
+    <published>2026-12-25T09:43:10+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo</id>
     <title>Who will be football's winners and losers in 2027? BBC Sport predictions</title>
     <updated>2026-12-24T23:02:45+00:00</updated>
@@ -239,16 +269,6 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo"/>
     <summary>Test your knowledge with BBC Sport's big cricket quiz of 2026.</summary>
     <published>2026-12-25T08:25:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo</id>
-    <title>Briton Cameron outpoints Mayer in enthralling title rematch</title>
-    <updated>2026-12-24T22:41:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo"/>
-    <summary>Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.</summary>
-    <published>2026-12-24T22:41:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo</id>
@@ -279,15 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo"/>
     <summary>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.</summary>
     <published>2026-12-24T13:56:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
-    <title>Take on BBC Sport's Christmas crossword</title>
-    <updated>2026-12-24T06:27:38+00:00</updated>
-    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
-    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
-    <published>2026-12-24T06:27:38+00:00</published>
   </entry>
 </feed>

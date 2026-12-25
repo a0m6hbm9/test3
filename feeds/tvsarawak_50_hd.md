@@ -1,8 +1,34 @@
+### 安华：仍获128名国会议员支持 无需解散国会
+
+*2026-12-25 09:06｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
+
+（浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
+
+他说，目前国家行政运作顺畅，也没有出现任何足以构成解散国会理由的问题。
+
+“为什么要解散国会？我们还有一年的任期，有什么理由要解散国会？政府仍获得128名国会议员支持，哪里不稳定了？是发展项目停摆、拨款不足，还是经济衰退？一切都进展顺利，根本没有理由解散国会，除非是为了满足少数人想要掌权的欲望。”
+
+安华今日在浮罗交怡的阿依莎清真寺，完成周五祈祷后，接受媒体访问时，这么表示。
+
+他也重申，一旦失去多数国会议员的支持，他愿意辞去首相职务，不过，目前政府的地位依然稳固。
+
+“如果有充分的依据证明我已失去支持，我就会退位。但目前我仍获得强而有力的支持，各项工作也进展顺利。我知道有些人感到不满，是因为我们态度强硬。他们沿用过去的手段为自己敛财，打着马来人和伊斯兰的旗号。如今，我绝不允许他们这么做。鉴于过去几周发生的事情，我将采取更强硬的立场，有些人在面对打击时会软弱下来，但我不会。”
+
+巫统本周一宣布撤回对团结政府的支持，并表明对安华的领导失去信心。
+
+巫统主席拿督斯里阿末扎希也宣布辞去副首相职务，另有7名来自巫统的部长及5名副部长一并辞职。
+
+随着政局出现变化，包括巫统及反对党在内的多方，纷纷促请解散国会。
+
+
+---
 ### PC IMAGE圣诞大促销 笔电最高折扣1500令吉
 
 *2026-12-25 08:14｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
 
 （古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
 
@@ -30,7 +56,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
 
 （美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
@@ -52,7 +78,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:46｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
 
 （吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
 
@@ -76,7 +102,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T175358.059.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
 
 （吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
 
@@ -85,26 +111,6 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 安华周四通过脸书发文表示，他与夫人拿督斯里旺阿兹莎，向马来西亚全体基督徒致以圣诞节祝福。
 
 他也呼吁全民携手维护社会和谐与团结，确保每一位人民，无论来自何种背景，都能在和平的环境中生活，彼此尊重，并建立相互信任的关系。
-
-
----
-### 婆航获选东运会官方航司 承接11国健儿航班安排
-
-*2026-12-24 18:30｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
-
-（古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，婆航届时将负责为来自11个参赛国家的运动员安排航班。
-
-阿邦佐哈里在2026年圣诞节及2027年新年献词中指出，随着航线网络持续拓展，婆航不仅将为民众出行提供更多便利，也将促进旅游、贸易、投资及区域商业往来，有望为砂经济发展带来更多效益。
-
-他也表示，砂作为本届东运会联合东道主之一，将承办43个竞赛大项中的18项，赛会正式开幕仪式也将在砂体育场举行。
-
-在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
-
-随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
 
 
 ---
@@ -170,7 +176,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-24 10:36｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
 
@@ -254,6 +260,26 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
+### 婆航获选东运会官方航司 承接11国健儿航班安排
+
+*2026-12-24 18:30｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
+
+（古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，婆航届时将负责为来自11个参赛国家的运动员安排航班。
+
+阿邦佐哈里在2026年圣诞节及2027年新年献词中指出，随着航线网络持续拓展，婆航不仅将为民众出行提供更多便利，也将促进旅游、贸易、投资及区域商业往来，有望为砂经济发展带来更多效益。
+
+他也表示，砂作为本届东运会联合东道主之一，将承办43个竞赛大项中的18项，赛会正式开幕仪式也将在砂体育场举行。
+
+在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
+
+随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
+
+
+---
 ### 紫辉阁新春布施送暖 500礼盒惠及弱势群
 
 *2026-12-24 10:50｜Jeeridyne*
@@ -288,13 +314,13 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg&q=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg&q=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg&q=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
 
 
 ---
@@ -361,29 +387,3 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 两项控状皆援引《刑事法典》第323条文。一旦罪名成立，可被判处最高一年监禁，或罚款不超过2000令吉，或两者兼施。
 
 周三，法庭择定明年1月21日再次过堂，同时审理苏海里申请获取相关文件以准备辩护的事宜。
-
-
----
-### 特朗普签署农业法案 粮援新规延后2年实施
-
-*2026-12-24 08:35｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.tvsarawak.my%2Fwp-content%2Fuploads%2F2026%2F08%2FAFP__20260819__C62R99D__v1__HighRes__UsPoliticsTrump-1.jpg&q=75"></div>
-
-（棕榈滩24日讯）美国总统特朗普签署获得两党支持的《2026年农业法案》，将各项农业计划延长5年，同时暂缓落实涉及数百万美国民众的粮食援助新规定。
-
-美国参议院的共和党和民主党议员上星期以压倒性多数通过这项法案，众议院则在更早一个星期表决通过。
-
-“我很自豪地宣布，在美国现代史上，只有两位总统在任内成功推动两项农业法案通过，而大多数总统甚至连一项都没能通过，且距离成功还很遥远。”
-
-“通过这项出色且全面法案，我们废除了不公平的遗产税，即死亡税，让200万户家庭农场免于倒闭。”
-
-特朗普指出，这项法案将为未来5年的农业发展提供保障和支持。
-
-法案分别在众议院以376票赞成、43票反对，以及参议院以88票赞成、9票反对获得通过。
-
-法案其中一项主要内容，是将特朗普2025年税法下的一项新规定，推迟两年落实。
-
-根据这项规定，美国各州政府必须承担部分补充营养援助计划的开销。
-
-此外，法案也允许全年销售乙醇含量达15%的E15汽油，让玉米生产商和生物燃料业者受惠。
