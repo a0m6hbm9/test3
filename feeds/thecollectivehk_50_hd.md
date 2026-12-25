@@ -64,7 +64,7 @@ Kevin 形容，攝影應有其社會影響力，「深水埗其實好多個面�
 ---
 ### 聖誕節｜子夜彌撒　周守仁樞機主禮　「上主正義建基於慈悲，不是復仇」
 
-*2026-12-25 01:25*
+*2026-12-25 01:25｜更新：2026-12-25 01:42｜集誌社記者*
 
 天主教香港教區，在平安夜至聖誕節，凌晨舉行耶穌聖誕節子夜彌撒，由周守仁樞機主禮。周守仁樞機在講道時提及，要節制、公平、公正，對主虔敬，需要以謙虛態度，祈求公平公正。他又提到，如濫用人工智能，最後受害的會是人性的尊嚴。他又指，追求公正公義，包括關係上的修補，他指，上主的正義，是建基於慈悲之上，而不是復仇之上，「係共鳴之後一齊行會更好」，也要不時檢討。
 
@@ -72,161 +72,27 @@ Kevin 形容，攝影應有其社會影響力，「深水埗其實好多個面�
 
 周守仁樞機日前發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」政府發言人回應指，特區有維護國家安全憲制責任，《香港國安法》及《維護國家安全條例》只針對極少數危害國家安全犯罪分子，不影響市民依法享有的各項權利和自由。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09758-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09708-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00198-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00135-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09854-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09960-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09535-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09508-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09338-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09622-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00359-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08833-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09839-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09203-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09101-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09131-1024x683.jpeg"></div>
+標籤：周守仁、天主教香港教區、聖誕節
 
 
 ---
 ### 温暖的平安夜　團體深水埗派飯向基層送暖
 
-*2026-12-24 23:18*
+*2026-12-24 23:18｜更新：2026-12-24 23:20｜集誌社記者*
 
 平安夜氣溫回暖，深水埗舊區入夜後依然人潮擁擠。福榮街一帶，玩具店及排檔燈火通明，掛滿聖誕飾物，吸引不少街坊及市民前來感受節日氣氛；另一邊，有教會義工走上街頭報佳音，亦有關心基層嘅團體於公園一帶派發熱飯與物資。在節日繁華與社區日常交織下，一曲詩歌、一盒飯菜，為這個不冷的冬夜添上幾分人情味。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07233-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07725-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07062-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07382-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07270-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC06891-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07862-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC06735-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC05257-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC05733-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-
----
-### 平安夜｜入夜港九封路　警察食環「聯合行動」掃蕩小販
-
-*2026-12-24 21:13*
-
-平安夜晚上，警方在港九多處實施封路措施。警方昨天已公布，今午二時開始，在蘭桂坊一帶禁止車輛駛入。傍晚六時開始，尖沙嘴也實施封路措施。晚上，尖沙咀的一段彌敦道變成行人專用區，晚上八時許，人流不算太多，彼此都有空間，有市民報佳音，不少人拍照留念，也有 coser 以漫畫人物造型過平安夜迎接聖誕。警察和食環署人員，晚上都在街上執勤。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224xmastst_B-06-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224xmastst_B-09-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224xmastst_B-04-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224xmastst_B-12-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-01.05.42-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-01.05.43-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.13-1-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.11-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.38-1-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.39-2-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.11-3-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-21.04.47-1024x684.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.27-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.38-3-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.29-1-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+標籤：圖輯、平安夜、聖誕節
 
 
 ---
 ### 聖誕節｜機場外遊人士出發　估計節日 1038 萬人次進出香港
 
-*2026-12-24 15:17*
+*2026-12-24 15:17｜更新：2026-12-24 15:18｜集誌社記者*
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
+又到聖誕，今年你會出外旅遊、北上玩樂，還是留港消費？入境事務處預計，今年聖誕節及元旦假期期間，會約有 1038 萬人次的香港居民和訪客，經各海、陸、空管制站進出香港，當中預計約有 883萬人次，會經各陸路邊境管制站進出香港。政府預計陸路出境高峰期在明天，估計會有 76.9 萬人次出境，入境高峰期為周日（27日），估計約 74.4萬人次入境。今日在機場，也有大批市民提早出發，在平安夜先離港外遊「充電」。旅遊業議會計算，約有 1900 個旅行團，在節日出發，約六成為高鐵團。
 
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-24 * 3:17 pm * 集誌社記者
-
-分享：
-
-又到聖誕，今年你會出外旅遊、北上玩樂，還是留港消費？入境事務處預計，今年聖誕節及元旦假期期間，會約有 1038 萬人次的香港居民和訪客，經各海、陸、空管制站進出香港，當中預計約有 883萬人次，會經各陸路邊境管制站進出香港。
-
-政府預計陸路出境高峰期在明天，估計會有 76.9 萬人次出境，入境高峰期為周日（27日），估計約 74.4萬人次入境。今日在機場，也有大批市民提早出發，在平安夜先離港外遊「充電」。旅遊業議會計算，約有 1900 個旅行團，在節日出發，約六成為高鐵團。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-05-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-18-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-20-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-21-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-26-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-27-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-23-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/PODCAST-500x281.png"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/BHC_4292-1-e1798173421170-500x263.jpeg?v=1798173427"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-01.06.41-3-e1798135238981-500x263.jpeg?v=1798135244"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00347-e1798133267908-500x263.jpeg?v=1798133273"></div>
-
-Prev Previous 資料外洩｜IKEA 物流供應商系統被入侵 逾 1.6 萬名顧客受影響
-
-Next 平安夜｜入夜港九封路 警察食環「聯合行動」掃蕩小販 Next
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+標籤：外遊、機場、聖誕節
 
 
 ---

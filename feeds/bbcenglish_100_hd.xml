@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T19:26:38+00:00</updated>
+  <updated>2026-12-25T21:15:05+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -91,6 +91,16 @@
     <published>2026-12-25T01:25:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/c5zjjde47nwno</id>
+    <title>Watch: Rare pygmy hippo born at Virginia zoo days before Christmas</title>
+    <updated>2026-12-25T19:25:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c5zjjde47nwno"/>
+    <summary>Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.</summary>
+    <published>2026-12-25T19:25:43+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
     <title>The 26 best sports photos of 2026 - and the stories behind them</title>
     <updated>2026-12-25T08:35:33+00:00</updated>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo"/>
     <summary>How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?</summary>
     <published>2026-12-25T08:35:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkgvg97471xo</id>
-    <title>Couple who let a stranger in at Christmas hope their story has inspired others</title>
-    <updated>2026-12-25T08:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkgvg97471xo"/>
-    <summary>Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.</summary>
-    <published>2026-12-25T08:31:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cq077n740p29o</id>
@@ -141,6 +141,16 @@
     <published>2026-12-25T19:24:16+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4ggpd407ljo</id>
+    <title>Bruce Willis' wife calls for US dementia registry</title>
+    <updated>2026-12-25T21:01:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"/>
+    <summary>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.</summary>
+    <published>2026-12-25T21:01:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3ewwx2r91eko</id>
     <title>South African influencer Sbahle Mpisane, 33, found dead in Johannesburg</title>
     <updated>2026-12-25T19:26:38+00:00</updated>
@@ -162,13 +172,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
-    <title>US storms leave over 200,000 without power and travel disrupted on Christmas Day</title>
-    <updated>2026-12-25T17:30:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.
+    <title>US storms leave thousands without power and travel disrupted on Christmas Day</title>
+    <updated>2026-12-25T21:15:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
-    <summary>The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.</summary>
-    <published>2026-12-25T17:30:13+00:00</published>
+    <summary>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.</summary>
+    <published>2026-12-25T21:15:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crp331wp7gnlo</id>
@@ -179,16 +189,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crp331wp7gnlo"/>
     <summary>The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.</summary>
     <published>2026-12-25T16:09:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c5zjjde47nwno</id>
-    <title>Watch: Rare pygmy hippo born at Virginia zoo days before Christmas</title>
-    <updated>2026-12-25T19:25:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c5zjjde47nwno"/>
-    <summary>Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.</summary>
-    <published>2026-12-25T19:25:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwm22l418qnno</id>

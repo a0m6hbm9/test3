@@ -1,3 +1,13 @@
+### Sudan: Rival armies clash near Ethiopian border, both claim victory
+
+*2026-12-25 20:54*
+
+Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
+
+標籤：News
+
+
+---
 ### Nigeria: Christmas Day stampede leaves many dead
 
 *2026-12-25 18:50*
@@ -25,16 +35,6 @@ As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to 
 Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?
 
 標籤：World
-
-
----
-### Sudan's rival armies clash near Ethiopian border, both claim victory
-
-*2026-12-25 17:49*
-
-Fighting erupted near the Al-Qallabat border crossing on Friday after Sudan's forces accused RSF paramilitaries of attacking from Ethiopian territory. Artillery fire struck Ethiopian towns, injuring dozens of civilians.
-
-標籤：News
 
 
 ---

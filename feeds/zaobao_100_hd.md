@@ -732,7 +732,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 布莱克指出，亲子双方对关系破裂的原因往往存在认知落差。许多选择断联的成年子女认为，问题所在早已十分明确，父母却对孩子为何离开感到困惑。这种认知差异也凸显双方对同一段家庭关系可能有截然不同的感受。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038?w=1200&ssl=1&quality=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038&q=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
 
 她说，断联并非必然是对亲子关系的最终否定，有时是为了重新建立心理安全感，或暂时脱离紧张的相处环境，给彼此留下反思的空间。家庭疏离也可能呈周期性发展，双方经历多次断联与恢复联系。
 

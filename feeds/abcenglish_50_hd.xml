@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T20:01:50+00:00</updated>
+  <updated>2026-12-25T21:15:25+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,61 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756</id>
+    <title>Canberra's most popular baby names from 2026 revealed</title>
+    <updated>2026-12-25T21:15:25+00:00</updated>
+    <author>
+      <name>Charlie Gore</name>
+    </author>
+    <content type="html"><![CDATA[<p>The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756"/>
+    <summary>The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.</summary>
+    <category term="Babies"/>
+    <category term="Children"/>
+    <category term="Human Interest"/>
+    <published>2026-12-25T21:15:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736</id>
+    <title>What to know about the three-week closure of Brisbane's Story Bridge</title>
+    <updated>2026-12-25T21:05:11+00:00</updated>
+    <author>
+      <name>Claudia Williams</name>
+    </author>
+    <content type="html"><![CDATA[<p>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternate bus routes in place.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736"/>
+    <summary>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternate bus routes in place.</summary>
+    <category term="Urban Development and Planning"/>
+    <published>2026-12-25T21:05:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584</id>
+    <title>Late slip on advertising stickers costs Kings on Christmas Day</title>
+    <updated>2026-12-25T21:00:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584"/>
+    <summary>Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.</summary>
+    <category term="Sport"/>
+    <published>2026-12-25T21:00:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128</id>
+    <title>The year that showed Peter Malinauskas is no longer invincible</title>
+    <updated>2026-12-25T21:00:24+00:00</updated>
+    <content type="html"><![CDATA[<p>The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128"/>
+    <summary>The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.</summary>
+    <category term="Political Leadership"/>
+    <category term="State and Territory Parliament"/>
+    <category term="ALP"/>
+    <category term="Parliament"/>
+    <published>2026-12-25T21:00:24+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378</id>
     <title>Drag queen's circus skills and Australian roots shine on global stage</title>
@@ -54,7 +109,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484</id>
-    <title>Australian technology set to change detection of deadly leftovers from war</title>
+    <title>New Sydney-made device that will save lives globally tested half a world away</title>
     <updated>2026-12-25T19:00:37+00:00</updated>
     <author>
       <name>Sarah Gerathy</name>
@@ -313,58 +368,5 @@
     <category term="World Politics"/>
     <category term="Computer Science"/>
     <published>2026-12-25T02:45:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618</id>
-    <title>Dramatic footage shows ute ramming police vehicles in escape bid near Darwin</title>
-    <updated>2026-12-25T02:30:16+00:00</updated>
-    <author>
-      <name>Tilda Colling</name>
-    </author>
-    <content type="html"><![CDATA[<p>A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618"/>
-    <summary>A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.</summary>
-    <category term="Crime"/>
-    <category term="Police"/>
-    <published>2026-12-25T02:30:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316</id>
-    <title>Who will reign supreme in our Christmas quiz tournament?</title>
-    <updated>2026-12-25T02:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Five quizzes, 50 questions ... and a partridge in a pear tree.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316"/>
-    <summary>Five quizzes, 50 questions ... and a partridge in a pear tree.</summary>
-    <category term="Christmas"/>
-    <published>2026-12-25T02:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606</id>
-    <title>Pope hopes 'peace of Christmas' will spread around the world</title>
-    <updated>2026-12-25T01:53:12+00:00</updated>
-    <content type="html"><![CDATA[<p>While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606"/>
-    <summary>While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Religious Festivals"/>
-    <category term="World Politics"/>
-    <published>2026-12-25T01:53:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568</id>
-    <title>Five dead in Tasmanian boat accident as two more bodies found</title>
-    <updated>2026-12-25T01:04:36+00:00</updated>
-    <author>
-      <name>Susan Oong</name>
-    </author>
-    <content type="html"><![CDATA[<p>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568"/>
-    <summary>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.</summary>
-    <category term="Marine Incidents"/>
-    <published>2026-12-25T01:04:36+00:00</published>
   </entry>
 </feed>

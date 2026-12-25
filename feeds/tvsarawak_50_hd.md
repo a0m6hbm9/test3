@@ -134,6 +134,42 @@ Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu li
 
 
 ---
+### Anwar junjung titah Agong kekalkan menteri, persembahkan nasihat terima peletakan jawatan Ahmad Zahid
+
+*2026-12-25 09:54｜更新：2026-12-25 09:54｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-25T175405.302.jpg&q=75"></div>
+
+LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim mempersembahkan nasihat kepada Yang di-Pertuan Agong Sultan Ibrahim supaya menerima peletakan jawatan Datuk Seri Dr Ahmad Zahid Hamidi sebagai Timbalan Perdana Menteri selepas Ahmad Zahid sendiri mengemukakan surat melepaskan jawatan.
+
+Anwar berkata langkah itu diambil susulan tindakan Ahmad Zahid menyatakan tidak lagi mempunyai keyakinan terhadap kepimpinan Perdana Menteri selain menarik sokongan terhadap Kerajaan Perpaduan.
+
+Pada masa sama, Anwar menjunjung titah Seri Paduka Baginda agar barisan Menteri dan Timbalan Menteri dikekalkan dalam kerajaan serta menyeru semua pihak menyambut baik titah berkenaan.
+
+“Titah tegas Agong perlu disambut secara positif kerana kebijaksanaan Tuanku itu memikirkan keperluan politik stabil, ekonomi yang terurus dan kebajikan dan kemaslahatan rakyat diduga, itu yang penting,” katanya kepada pemberita selepas menunaikan solat Jumaat di Masjid A’ishah dekat sini, hari ini.
+
+Beliau berkata titah Yang di-Pertuan Agong itu adalah demi memelihara kestabilan dan keharmonian negara manakala beliau selaku Perdana Menteri mesti mempersembahkan nasihat kepada Seri Paduka Baginda.
+
+“Bila rakan-rakan kita merasakan tidak mahu bersama dan bila ini disahkan dengan surat (peletakan jawatan) mantan Timbalan Perdana Menteri Datuk Seri (Ahmad) Zahid, dia tidak ada kepercayaan, maka saya tidak ada pilihan tapi untuk menerima peletakan jawatan dia, yang lain-lain itu hanya menyusul kemudian.
+
+“Setelah meneliti, maka Tuanku menyatakan kedudukan Timbalan Perdana Menteri yang sah sekarang hanya satu iaitu Datuk Seri Fadillah Yusof dari Sarawak yang mewakili GPS, yang lain itu dikosongkan.
+
+“Tapi menteri-menteri, timbalan menteri, Tuanku telah titah supaya meneruskan jawatan. Itu sekadar titah tegas Tuanku, saya sekadar menyampaikan,” katanya.
+
+Semalam, Sultan Ibrahim bertitah agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal hingga tamat tempoh ditetapkan.
+
+Titah itu dibuat susulan perkenan Seri Paduka Baginda menerima senarai nama Menteri dan Timbalan Menteri daripada Perdana Menteri, yang menyatakan hasrat mereka untuk meletakkan jawatan dalam pentadbiran Kerajaan Persekutuan.
+
+Selain itu, Anwar berkata ruang masa turut diberikan kepada barisan Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) untuk membuat keputusan muktamad, sambil memaklumkan bahawa Menteri Sumber Asli dan Kelestarian Alam Datuk Seri Arthur Joseph Kurup menyatakan akan bersama kerajaan.
+
+Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kerajaan Perpaduan serta hilang kepercayaan terhadap Perdana Menteri.
+
+Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
+
+Dengan penarikan 30 kerusi daripada BN, Kerajaan MADANI masih mempunyai 126 kerusi, iaitu 14 kerusi melebihi majoriti mudah 112 kerusi. -TVS
+
+
+---
 ### 婆航获选东运会官方航司 承接11国健儿航班安排
 
 *2026-12-24 18:30｜Jeeridyne*

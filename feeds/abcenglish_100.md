@@ -1,3 +1,43 @@
+### Canberra's most popular baby names from 2026 revealed
+
+*2026-12-25 21:15｜Charlie Gore*
+
+The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.
+
+標籤：Babies、Children、Human Interest
+
+
+---
+### What to know about the three-week closure of Brisbane's Story Bridge
+
+*2026-12-25 21:05｜Claudia Williams*
+
+In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternate bus routes in place.
+
+標籤：Urban Development and Planning
+
+
+---
+### Late slip on advertising stickers costs Kings on Christmas Day
+
+*2026-12-25 21:00*
+
+Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.
+
+標籤：Sport
+
+
+---
+### The year that showed Peter Malinauskas is no longer invincible
+
+*2026-12-25 21:00*
+
+The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
+
+標籤：Political Leadership、State and Territory Parliament、ALP、Parliament
+
+
+---
 ### Drag queen's circus skills and Australian roots shine on global stage
 
 *2026-12-25 20:01｜Sandra Moon and Sarah Krieg*
@@ -28,7 +68,7 @@ Bargain hunters are expected to cash in on the annual post-Christmas sales after
 
 
 ---
-### Australian technology set to change detection of deadly leftovers from war
+### New Sydney-made device that will save lives globally tested half a world away
 
 *2026-12-25 19:00｜Sarah Gerathy*
 
@@ -205,43 +245,3 @@ A man has tragically drowned while swimming at a beach at Phillip Island, on Vic
 US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
 
 標籤：World Politics、Computer Science
-
-
----
-### Dramatic footage shows ute ramming police vehicles in escape bid near Darwin
-
-*2026-12-25 02:30｜Tilda Colling*
-
-A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.
-
-標籤：Crime、Police
-
-
----
-### Who will reign supreme in our Christmas quiz tournament?
-
-*2026-12-25 02:00*
-
-Five quizzes, 50 questions ... and a partridge in a pear tree.
-
-標籤：Christmas
-
-
----
-### Pope hopes 'peace of Christmas' will spread around the world
-
-*2026-12-25 01:53*
-
-While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.
-
-標籤：Unrest, Conflict and War、Religious Festivals、World Politics
-
-
----
-### Five dead in Tasmanian boat accident as two more bodies found
-
-*2026-12-25 01:04｜Susan Oong*
-
-The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.
-
-標籤：Marine Incidents

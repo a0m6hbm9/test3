@@ -62,19 +62,19 @@ How much attention did you pay to what happened in the world between January and
 
 
 ---
+### Watch: Rare pygmy hippo born at Virginia zoo days before Christmas
+
+*2026-12-25 19:25*
+
+Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
+
+
+---
 ### The 26 best sports photos of 2026 - and the stories behind them
 
 *2026-12-25 08:35*
 
 How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
-
-
----
-### Couple who let a stranger in at Christmas hope their story has inspired others
-
-*2026-12-25 08:31*
-
-Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.
 
 
 ---
@@ -102,6 +102,14 @@ After the mildest Christmas morning on record, Christmas Day came fractionally c
 
 
 ---
+### Bruce Willis' wife calls for US dementia registry
+
+*2026-12-25 21:01*
+
+Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+
+
+---
 ### South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
 
 *2026-12-25 19:26*
@@ -118,11 +126,11 @@ Buckingham Palace says Queen Camilla has been advised by doctors to prioritise r
 
 
 ---
-### US storms leave over 200,000 without power and travel disrupted on Christmas Day
+### US storms leave thousands without power and travel disrupted on Christmas Day
 
-*2026-12-25 17:30*
+*2026-12-25 21:15*
 
-The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.
+The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
 
 
 ---
@@ -131,14 +139,6 @@ The northeast has been hardest hit, and more than 1,800 flights are delayed and 
 *2026-12-25 16:09*
 
 The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
-
-
----
-### Watch: Rare pygmy hippo born at Virginia zoo days before Christmas
-
-*2026-12-25 19:25*
-
-Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
 
 
 ---

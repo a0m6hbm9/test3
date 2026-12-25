@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-25T18:50:00+00:00</updated>
+  <updated>2026-12-25T20:54:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sudan: Rival armies clash near Ethiopian border, both claim victory</title>
+    <updated>2026-12-25T20:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.</summary>
+    <category term="News"/>
+    <published>2026-12-25T20:54:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf</id>
     <title>Nigeria: Christmas Day stampede leaves many dead</title>
@@ -42,17 +53,6 @@
     <summary>Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?</summary>
     <category term="World"/>
     <published>2026-12-25T18:28:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sudan's rival armies clash near Ethiopian border, both claim victory</title>
-    <updated>2026-12-25T17:49:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Fighting erupted near the Al-Qallabat border crossing on Friday after Sudan's forces accused RSF paramilitaries of attacking from Ethiopian territory. Artillery fire struck Ethiopian towns, injuring dozens of civilians.
-</p>]]></content>
-    <link href="https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Fighting erupted near the Al-Qallabat border crossing on Friday after Sudan's forces accused RSF paramilitaries of attacking from Ethiopian territory. Artillery fire struck Ethiopian towns, injuring dozens of civilians.</summary>
-    <category term="News"/>
-    <published>2026-12-25T17:49:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf</id>
