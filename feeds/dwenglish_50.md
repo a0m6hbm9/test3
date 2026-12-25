@@ -1,3 +1,13 @@
+### Trump doesn't rule out US military action against Cuba
+
+*2026-12-25 04:29*
+
+Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.
+
+標籤：News
+
+
+---
 ### Libya reopens Tripoli airport after 12-year closure due to conflict
 
 *2026-12-25 00:37*
@@ -108,21 +118,21 @@ Kabul said it carried out overnight strikes on a Pakistani intelligence site fol
 
 
 ---
-### India news: Dense fog descends over New Delhi
+### India news: Indian sailors missing after attack off Oman
 
 *2026-12-24 08:36*
 
-Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.
+A search was still underway for two Indian sailors missing after their oil tanker came under attack near Oman. DW has the latest.
 
 標籤：News
 
 
 ---
-### Germany news: Women shoulder more work over Christmas holiday
+### Germany news: Christmas celebrated across country
 
 *2026-12-24 08:19*
 
-Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.
+From Christmas trees to swimming in iced water, many Germans are enjoying their holiday break. Large Christmas Eve dinners for the homeless were held in many cities. Follow DW for more.
 
 標籤：News
 
@@ -183,16 +193,6 @@ In the German state of Saxony-Anhalt, the new far-right AfD government plans to 
 *2026-12-23 17:27*
 
 Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.
-
-標籤：News
-
-
----
-### Myanmar military announces Christmas ceasefire
-
-*2026-12-23 15:46*
-
-The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.
 
 標籤：News
 

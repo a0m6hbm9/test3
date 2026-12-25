@@ -1,8 +1,22 @@
+### 亚美尼亚外长将对格鲁吉亚进行正式访问
+
+*2026-12-25 08:58*
+
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/UyH8XmgUCBGOpplLFdT8CxWBhJdRXQNbGy8RhDer.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚外长将对格鲁吉亚进行正式访问</em></p>
+
+亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬将于12月25日对格鲁吉亚进行正式访问。
+
+亚美尼亚外交与国际贸易部在脸书帖子中宣布了这一消息。
+
+帖子称：“计划举行两国外交部之间的会晤，之后阿拉拉特.米尔佐扬和玛卡.博乔里什维利将举行联合记者会。访问期间还计划与格鲁吉亚高级官员举行其他会晤。”
+
+
+---
 ### 已达成协议，将在阿塞拜疆和亚美尼亚举行接下来的两次“3+3”会议：外交与国际贸易部发言人
 
 *2026-12-24 18:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FQ2TtwwQ2xx4fuKvKel9qe2oES86z03jnQf9PuVRy.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/Q2TtwwQ2xx4fuKvKel9qe2oES86z03jnQf9PuVRy.webp?w=1200&ssl=1&quality=75"></div>
 
 亚美尼亚外交与国际贸易部向亚美尼亚通讯社证实，已达成协议，将在阿塞拜疆和亚美尼亚举行“3+3”模式的接下来两次部长级会议。
 
@@ -18,7 +32,7 @@
 
 *2026-12-24 15:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FM9HBuUYVgLgt678wkxP8fzjxxQksppz4RbdSamvh.webp&q=75"></div><p align="center"><em>亚美尼亚登记就业岗位数量创历史新高</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/M9HBuUYVgLgt678wkxP8fzjxxQksppz4RbdSamvh.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚登记就业岗位数量创历史新高</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在12月24日内阁会议上宣布，2026年11月亚美尼亚登记就业岗位数量创历史新高。
 
@@ -32,7 +46,7 @@
 
 *2026-12-24 15:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FPHQWUEGzRfOQ59XOQnLLNi6y3iVwZvNuoTYLZHO6.webp&q=75"></div><p align="center"><em>帕什尼扬提议公布与卢卡申科的闭门谈话记录</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/PHQWUEGzRfOQ59XOQnLLNi6y3iVwZvNuoTYLZHO6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>帕什尼扬提议公布与卢卡申科的闭门谈话记录</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬向白俄罗斯方面提议，公布最高欧亚经济理事会闭门会议期间他与白俄罗斯总统亚历山大.卢卡申科之间对话的记录。
 
@@ -56,7 +70,7 @@
 
 *2026-12-24 15:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FsefpyuwtZIOirSJYnWB2ThQUWvQWRPRZoXfJxJ4M.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/sefpyuwtZIOirSJYnWB2ThQUWvQWRPRZoXfJxJ4M.webp?w=1200&ssl=1&quality=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬于12月24日表示，亚美尼亚政府正在讨论任命其在根据“特朗普国际和平与繁荣之路”（TRIPP）项目成立的TRIPP开发公司董事会中的代表。在内阁会议后对记者发表讲话时，亚美尼亚通讯社询问帕什尼扬亚美尼亚代表是否已经选定以及由谁提名。
 
@@ -72,7 +86,7 @@
 
 亚美尼亚总理尼科尔·帕什尼扬于12月24日表示，亚美尼亚正在考虑液化石油气供应的替代方案，并补充说该问题是他在俄罗斯圣彼得堡举行的最高欧亚经济理事会会议上讨论的问题之一。亚美尼亚通讯社在内阁会议后与记者的简报会上询问帕什尼扬总理，在他访问俄罗斯期间是否与俄罗斯伙伴讨论了俄罗斯液化石油气出口限制问题，亚美尼亚有哪些替代供应来源，以及将采取什么措施防止燃料价格进一步上涨和潜在短
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2Fg1BscEMM2LWDW3EwVSGyYMFkgivF0fMuFqRUlNs1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/g1BscEMM2LWDW3EwVSGyYMFkgivF0fMuFqRUlNs1.webp?w=1200&ssl=1&quality=75"></div>
 
 亚美尼亚总理尼科尔·帕什尼扬于12月24日表示，亚美尼亚正在考虑液化石油气供应的替代方案，并补充说该问题是他在俄罗斯圣彼得堡举行的最高欧亚经济理事会会议上讨论的问题之一。
 
@@ -88,13 +102,13 @@
 
 *2026-12-24 15:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FAR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp?w=1200&ssl=1&quality=75"></div>
 
 亚美尼亚国家安全局侦破一起非法越过亚美尼亚-土耳其国家边境的案件，有三名公民被拘留。
 
 “在国家安全局官员与俄罗斯联邦安全局边防局军人开展的联合行动中，亚美尼亚公民D.H.、K.K.和S.M.在阿拉克斯河畔、亚美尼亚-土耳其国家边境马尔加拉边境口岸的边境区域被发现并拘留。同时，现场发现了一根绳子和一艘充气船。还查明，五个用黑色聚乙烯袋包裹的箱子已被运送到阿拉克斯河的土耳其一侧。这些箱子装有Terea型电子烟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FKZ1VJMIpGwekyppTW1KYI60uyWTEBP2HfV8R1YiV.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/KZ1VJMIpGwekyppTW1KYI60uyWTEBP2HfV8R1YiV.webp?w=1200&ssl=1&quality=75"></div>
 
 已查明，被拘留人员在没有相关证件和适当授权的情况下驾车进入边境区域。为了通过非法越过亚美尼亚-土耳其国家边境将电子烟从亚美尼亚运送到土耳其，他们使用充气船和绳子将成箱的香烟运送到阿拉克斯河的土耳其一侧，然后以同样方式返回亚美尼亚。
 
@@ -106,7 +120,7 @@
 
 *2026-12-24 15:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FdDOptwKvGdCFI9mh66K5S1XJTxViFS9fqhoAw3wG.webp&q=75"></div><p align="center"><em>我根本没有进行幕后约定的习惯——帕什尼扬谈访问圣彼得堡</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/dDOptwKvGdCFI9mh66K5S1XJTxViFS9fqhoAw3wG.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>我根本没有进行幕后约定的习惯——帕什尼扬谈访问圣彼得堡</em></p>
 
 总理尼科尔.帕什尼扬将他对圣彼得堡的访问描述为成功，表示他各次会晤中达成的所有协议都反映在公开文件中。
 
@@ -615,28 +629,6 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 “格鲁吉亚实际上没有这样的议程，”她重申。
 
 与此同时，据博乔里什维利称，格鲁吉亚通过双边形式与独联体成员国保持着“良好合作”。
-
-
----
-### 亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性
-
-*2026-12-17 13:23*
-
-总理尼科尔·帕什尼扬表示，亚美尼亚已与哈萨克斯坦就TRIPP亚美尼亚段的投资进行了初步讨论，但尚未作出最终决定。亚美尼亚国家通讯社在新闻简报会上询问帕什尼扬总理有关投资规模和时限以及待建基础设施的所有权问题。“我们谈论的是投资TRIPP的意愿。我们已与哈萨克斯坦进行了初步讨论，但尚未就此问题作出最终决定。正如我已经说过的，愿意投资的国家和公司数量相当多，我们需要
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FYV0x30WcX3m9Dk0fyWZtCT084TNJ6fVjApI8oAah.webp&q=75"></div><p align="center"><em>亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性</em></p>
-
-总理尼科尔·帕什尼扬表示，亚美尼亚已与哈萨克斯坦就TRIPP亚美尼亚段的投资进行了初步讨论，但尚未作出最终决定。
-
-亚美尼亚国家通讯社在新闻简报会上询问帕什尼扬总理有关投资规模和时限以及待建基础设施的所有权问题。
-
-“我们谈论的是投资TRIPP的意愿。我们已与哈萨克斯坦进行了初步讨论，但尚未就此问题作出最终决定。正如我已经说过的，愿意投资的国家和公司数量相当多，我们需要讨论我们设想的方案以及我们将如何推进，”帕什尼扬回答说。
-
-据总理称，讨论还将涉及谁将管理待建的基础设施。他指出，亚美尼亚段的建设成本将在设计工作完成后明确。在此之前，必须就如何在狭窄路段容纳公路、铁路和输电线路的技术方案作出决定。
-
-当被问及外国投资建设的基础设施归谁所有时，帕什尼扬表示，所有权将取决于合同。
-
-“我的意思是，这取决于投资方案、合同和协议。某些投资者可能拥有某些资产。但例如，铁路的战略路段显然必须归亚美尼亚共和国所有，”总理强调。
 
 
 ---

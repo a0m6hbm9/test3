@@ -5588,6 +5588,8 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 《莽莽》希望以此篇报道推动年轻世代行动者对不同世代的活动人士的关注，也在此提出某种愿景：不同世代、不同议题下的抗争者彼此能有更多对话，彼此相互关注对方的议题。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_140%2Ch_140%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75"></div><p align="center"><em>一个延长的709: “律师的律师”李昱函的执着与不屈</em></p>
+
 
 ---
 ### 特別面孔｜一个延长的709: “律师的律师”李昱函的执着与不屈
@@ -7978,6 +7980,8 @@ Thanks for reading 莽莽 MANG MANG! Subscribe for free to receive new posts and
 
 李翘楚的文章写到过，爱是一种坚持到底的冒险，引领着人们进入更伟大的冒险。“爱，是对于真正的平等自由的信念：爱上我们这个即将要完蛋的社会，一直挺下去、熬出头、带着勇气去忍受，在不可能中说话和行动，站在强权的对立面，直到让我们自己都感叹为止。只有爱的贯穿，勇气才能如此彻底。”◼︎
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21PJP8%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Fd0c8d9f4-8efa-4c67-9c6f-53a0ea8bce82_783x1375.jpeg&q=75"></div><p align="center"><em>翘楚在2019年夏天所作的油画</em></p>
+
 
 ---
 ### 化浪潮为涓流——记纽约的白纸两周年
@@ -9367,6 +9371,8 @@ Hello大家好，我的英文名字是Sophie（張詠瑛），目前在纽泽西
 然后我那个时候其实无法process（处理）这个事情的，也没有任何人可以听我讲，就是当我接收到这样的建议的时候，我应该做什么样的反应。应为我怎么可能去参加一个for chinese students的workshop，然后在里面跟大家讲说想去声援香港的朋友。然后我觉得这个东西会卡在心里卡很久，然后没有方向性的，我不知道该对谁难过或生气。
 
 我铺陈这么久是为了讲说，这个感觉呢，就是我觉得在白纸运动发生的时候，在INS上一直刷讯息，然后就是从彭立发在四通桥挂布条的那一天开始，我就follow，然后观察我自己的情绪，发现蛮开心的。我开心的原因是我觉得长久以来的那个感觉疏通了一点点。我没办法解释为什么，以及谁帮我疏通，但我知道那个感受。我后来一直follow各种INS的账号。有一些台湾朋友可能跟我有很类似的感受，人也在美国，他们也会互相分享，说有像热风这样的团体或别的团体，有办线下见面的活动，有机会的时候大家就会想来参加，然后认识中国朋友，彼此聊天看看。▶
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21pMXU%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F9cd10463-0feb-4459-8f75-164c3b7beaa7_2890x2890.jpeg&q=75"></div><p align="center"><em>主讲人分享结束后在社交媒体上发布的感想 / 热风供图</em></p>
 
 
 ---

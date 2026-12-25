@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.voachinese.com/</id>
   <title>美國之音中文網 VOA Chinese</title>
-  <updated>2026-12-25T01:39:34+00:00</updated>
+  <updated>2026-12-25T05:00:00+00:00</updated>
   <author>
     <name>美國之音中文網 VOA Chinese</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voachinese.com.ico</icon>
   <subtitle>美國之音中文網 VOA Chinese 自動轉載 ─ 授權：Public domain（僅限 VOA 原創內容）及公眾</subtitle>
+  <entry>
+    <id>https://www.voachinese.com/a/norad-santa-tracking-20261224/8239961.html</id>
+    <title>北美防空司令部开启圣诞老人全球追踪行动</title>
+    <updated>2026-12-25T05:00:00+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2ebd56ac-d56e-4b1c-0d65-08df5c402d69_tv_b1_w250_r1.jpg&q=75"/>
+</p>
+<p align="center"><em>北美防空司令部开启圣诞老人全球追踪行动</em>
+</p>
+<p>年平安夜，负责监控美国和加拿大空域的北美防空司令部，都会执行一项特殊任务：追踪圣诞老人的全球送礼之旅。今年，这项节日传统迎来了第71个年头。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/norad-santa-tracking-20261224/8239961.html"/>
+    <summary>年平安夜，负责监控美国和加拿大空域的北美防空司令部，都会执行一项特殊任务：追踪圣诞老人的全球送礼之旅。今年，这项节日传统迎来了第71个年头。</summary>
+    <category term="每日视频新闻"/>
+    <published>2026-12-25T05:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.voachinese.com/a/ukraine-russia-say-no-reports-of-major-aerial-strikes-in-their-territories-as-they-observe-1st-day-of-us-mediated-holiday-ceasefire-20261224/8239776.html</id>
     <title>美国斡旋的节日停火进入首日，乌克兰和俄罗斯均称境内未发生大规模空袭</title>
@@ -130,6 +148,10 @@
 <p>潘嘉伟说：“张凯律师还有王夏红律师只是执行律师的工作、使命，为当事人辩护，为他们发声，却被当局视为异见人士，自己也变成被打压的对象。律师是非常重要的群体。若他们都被打压的话，普通老百姓的情况绝对会变得更糟糕。”
 </p>
 <p>中国司法部在新版律师法正式施行前夕表示，新法将“保障律师执业权利、规范律师执业行为的相关制度机制在法律中作出规定”。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png&q=75"/>
+</p>
+<p align="center"><em>16x9 Image</em>
 </p>]]></content>
     <link href="https://www.voachinese.com/a/china-tightens-control-over-rights-lawyers-20261224/8239255.html"/>
     <summary>2026年，长期为中国弱势群体发声的维权律师，在持续的政治高压下处境愈发艰难。随着新版《律师法》在９月正式实施，维权律师的执业门槛和风险剧增，迫使部分律师流亡海外。美国国会及行政当局中国委员会(CECC)最近发表的年度中国人权报道，谴责中国当局任意拘押维权律师。法律界人士担心，随着新的一年到来，对维权律师的打压恐将进一步升级。</summary>
@@ -633,7 +655,8 @@
     </author>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5d19760f-cf0b-4ee3-85af-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"/>
 </p>
-
+<p align="center"><em>超级智能的安全持续引发关切</em>
+</p>
 <p>OpenAI因为一个AI智能体自行设立目标并且进行创作之后，暂停了一款实验性的超级智能。一个独立评估机构发布一份报告说， 人工智能公司Anthropic的AI智能体曾出现撒谎、作弊以及向开发者隐瞒证据的行为，其严重程度超出了该公司最初的认知。Anthropic联合创始人萨姆·麦坎德利什萨姆·承认Anthropic现有的安全控制措施并非专为全面抵御那些蓄意规避监管的AI智能体而设计，但公司正在“建立更强有力的防护机制”。
 </p>]]></content>
     <link href="https://www.voachinese.com/a/anthropic-report-20261223/8239566.html"/>
@@ -1073,23 +1096,6 @@
     <published>2026-12-23T14:46:15+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/peace-corps-20261222/8239165.html</id>
-    <title>65件展品讲述美国和平队65年历史</title>
-    <updated>2026-12-23T14:00:00+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w250_r1.jpg&q=75"/>
-</p>
-
-<p>华盛顿一场新展览通过65件展品，庆祝美国和平队成立65周年。这些展品讲述了志愿服务、文化交流以及历久弥新的人际交流。美国之音记者塔博带我们走进这场展览。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/peace-corps-20261222/8239165.html"/>
-    <summary>华盛顿一场新展览通过65件展品，庆祝美国和平队成立65周年。这些展品讲述了志愿服务、文化交流以及历久弥新的人际交流。美国之音记者塔博带我们走进这场展览。</summary>
-    <category term="每日视频新闻"/>
-    <published>2026-12-23T14:00:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.voachinese.com/a/taiwan-pushback-after-ex-beijing-official-urges-ban-on-pro-independence-parties-in-taiwan-after-unification-20261224/8239639.html</id>
     <title>国台办前官员称统一后取缔台独政党，台陆委会：台湾不会成为另一个香港或澳门</title>
     <updated>2026-12-24T16:17:59+00:00</updated>
@@ -1155,29 +1161,6 @@
     <published>2026-12-24T11:47:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.voachinese.com/a/shiban-1223/8239280.html</id>
-    <title>同一种金属两样情：中国重罚信越化学，对美开绿灯</title>
-    <updated>2026-12-23T16:52:26+00:00</updated>
-    <author>
-      <name>美国之音</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F75e7ec5b-e9ec-4e94-d33b-08df5c41a0c8_w250_r1.png&q=75"/>
-</p>
-
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff699ad2d-9fca-41aa-0d46-08df5c402d69_w100_r6.jpg&q=75"/>
-</p>
-<p>半导体等产业需要用到的关键金属“镓”，全世界约有99%产量来自中国，北京自2023年8月起就开始管制出口，后来甚至直接禁止出口美国，但在今年11月中国重新批准镓出口至美国，但作为对比，中国商务局却在12月宣布对日本两家公司处以共5.19亿人民币的罚款，中国政府宣布的理由，正是违规出口关键金属“镓”，同样一件事情，在美日上却处以完全不同的措施，有专家分析北京除了想借此分化美日关系，同时也想制造日本企业与首相高市早苗的矛盾，达到“以经促政”的目的。
-</p>
-<p>半导体等产业需要用到的关键金属“镓”，全世界约有99%产量来自中国，北京自2023年8月起就开始管制出口，后来甚至直接禁止出口美国，但在今年11月中国重新批准镓出口至美国，但作为对比，中国商务局却在12月宣布对日本两家公司处以共5.19亿人民币的罚款。
-</p>
-<p>中国政府宣布的理由，正是违规出口关键金属“镓”，同样一件事情，在美日上却处以完全不同的措施，有专家分析北京除了想借此分化美日关系，同时也想制造日本企业与首相高市早苗的矛盾，达到“以经促政”的目的。
-</p>]]></content>
-    <link href="https://www.voachinese.com/a/shiban-1223/8239280.html"/>
-    <summary>半导体等产业需要用到的关键金属“镓”，全世界约有99%产量来自中国，北京自2023年8月起就开始管制出口，后来甚至直接禁止出口美国，但在今年11月中国重新批准镓出口至美国，但作为对比，中国商务局却在12月宣布对日本两家公司处以共5.19亿人民币的罚款，中国政府宣布的理由，正是违规出口关键金属“镓”，同样一件事情，在美日上却处以完全不同的措施，有专家分析北京除了想借此分化美日关系，同时也想制造日本企业与首相高市早苗的矛盾，达到“以经促政”的目的。</summary>
-    <category term="矢板明夫印太时事三分钟"/>
-    <published>2026-12-23T16:52:26+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.voachinese.com/a/8239778.html</id>
     <title>VOA今日焦点 (2026年12月24日) 特朗普表态将签署芯片出口管制法案</title>
     <updated>2026-12-25T01:39:34+00:00</updated>
@@ -1186,7 +1169,8 @@
     </author>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F244268ff-ce2b-4f09-85c9-08df5c4514b2_w250_r1.jpg&q=75"/>
 </p>
-
+<p align="center"><em>VOA今日焦点 (2026年12月24日) 特朗普表态将签署芯片出口管制法案</em>
+</p>
 <p>2026年12月24日《VOA今日焦点》重点新闻内容包括： 特朗普表示将签署芯片出口管制法案，美中贸易休战拟再延长六个月 ；新加坡将对Megaspeed提出刑事指控 ; 美俄斡旋的圣诞停火首日，乌俄均称境内未发生大规模空袭 ； 美国将中国籍大型电诈集团首脑从日本引渡回美受审； 美众院中国委员会主席穆勒纳尔圣诞节致敬中国基督徒；美司法部：中国籍研究生因接收儿童色情材料被判10年以上监禁 ；北美防空司令部开启圣诞老人全球追踪行动 ；65件展品讲述美国和平队65年历史。
 </p>]]></content>
     <link href="https://www.voachinese.com/a/8239778.html"/>
@@ -1504,7 +1488,8 @@
     </author>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"/>
 </p>
-
+<p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em>
+</p>
 <p>菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 </p>]]></content>
     <link href="https://www.voachinese.com/a/philippine-politics-20261217/8237470.html"/>
@@ -2127,6 +2112,10 @@
 <p>斯奈德强调，金正恩目前对美国的期望值已经提高了，他已不再仅仅局限于解除制裁或获得某种默许的外交承认，而是更倾向于寻求一种全面的认可，即让美国默认朝鲜作为一个核国家的存在。
 </p>
 <p>对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"/>
+</p>
+<p align="center"><em>16x9 Image</em>
 </p>]]></content>
     <link href="https://www.voachinese.com/a/what-message-are-china-and-north-korea-sending-to-us-20261203/8230880.html"/>
     <summary>朝鲜领导人金正恩星期四(12月3日)结束对中国的首次国事访问。中国外交部表示金正恩的访华之行“圆满成功”。金正恩此行究竟从中国得到了什么？中朝两国是否借此向美国传达了什么信息？</summary>
@@ -2191,6 +2180,10 @@
 <p>杨海英说：“也有人说，这不是反日教育，是中国的巨婴、巨大的婴儿不成熟所造成的。巨婴指的是中国的独生子女娇惯了，被父母和其他家庭成员捧为重心。这样他非常任性，不知道社会上的法律、规矩、礼貌、道德。这也是中国社会才有的。”
 </p>
 <p>台湾学者宋国诚表示，中国没有任何途径干涉日本的司法管辖，只能采取宣传造势、抹黑造谣等手段，不排除此举会触发日方采取反制措施，包括限制中国留学生留日，也会加强对这些学生的生活管理或者实施政治审查。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png&q=75"/>
+</p>
+<p align="center"><em>16x9 Image</em>
 </p>]]></content>
     <link href="https://www.voachinese.com/a/japan-subway-murder-may-further-damange-japan-china-relations-20261203/8230859.html"/>
     <summary>中国留学生在日本东京车站涉嫌把乘客推下路轨致死事件持续发酵。在大批日本民众到中国驻日大使馆外抗议后，中国官媒星期四(12月3日)称日本国内“有人借故生事”。观察人士指出，受到事件冲击，日中关系已踏上无法改善的“不归路”。</summary>
@@ -2198,5 +2191,43 @@
     <category term="中国"/>
     <category term="每日要闻"/>
     <published>2026-12-03T19:11:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.voachinese.com/a/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrol-20261203/8230758.html</id>
+    <title>日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机</title>
+    <updated>2026-12-03T18:01:39+00:00</updated>
+    <author>
+      <name>美国之音</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5ba09b17-d186-4ed4-a9d3-140ddf9f553d_cx0_cy9_cw0_w250_r1_s.jpg&q=75"/>
+</p>
+<p align="center"><em>资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)</em>
+</p>
+<p>日本防卫省星期四(12月3日)驳斥中国军方有关日方在东中国海“侵权挑衅”的指控，称日本自卫队依据国内法和国际法开展活动。日本方面表示，自卫队前一天下午在东中国海上空发现三架中国军机，随即紧急出动战斗机升空应对。
+</p>
+<p>日本防卫省说，日方发现的中国军机包括一架轰-6轰炸机和两架运-9情报搜集机。防卫省发布的一张示意图显示，中国军方轰炸机飞行路线距离日本领土约150公里。
+</p>
+<p>“中方的说法不可接受，”日本防卫省在社交平台X上发文说。防卫省表示，日本将继续保持警戒，维护国家安全。
+</p>
+<p>中国人民解放军东部战区发言人徐承华陆军大校星期三说，东部战区近日派军机在东中国海相关空域开展“战备巡航”，称这是对日方近期“侵权挑衅”活动的必要回应。徐承华没有说明日方有哪些具体行动，也没有公布巡航的规模和飞行路线。
+</p>
+<p>日本内阁官房长官木原稔星期四在东京说：“近年来，中国在日本周边海空域的军事活动不断扩大并日益频繁。”他说，日本将继续保持警戒，并表示日本自卫队的行动合法且专业。
+</p>
+<p>中国外交部发言人毛宁星期四在北京举行的例行记者会上被问及日方有哪些具体行动。她说：“针对近期日方在海空领域的侵权挑衅行为，中方提出了交涉，日方对此是清楚的。”她还说：“日方应当深刻反思纠错，立即停止一切侵权挑衅举动。”毛宁没有说明中方所指的具体行动。
+</p>
+<p>中国与日本长期在东中国海存在领土争议。日本实际管辖尖阁诸岛(中国称钓鱼岛)，中国也声称拥有这些岛屿的主权。
+</p>
+<p>去年11月，日本首相高市早苗在国会答辩时说，如果北京对台湾动武，可能构成日本的“存立危机事态”。北京指责这番话干涉中国内政，多次要求高市收回有关言论。日本政府拒绝了这一要求。
+</p>
+<p>两国近期也围绕南中国海问题交锋。日本防卫省防卫研究所11月13日发布《中国安全保障报告2027》。报告认为，北京试图扩大对南中国海的控制，以便在台海发生冲突时阻止美军介入，并加强中国军方在太平洋投送力量的能力。
+</p>
+<p>这份报告注明，相关分析反映研究人员的个人观点。中国国防部11月26日批评这份报告为日本介入南中国海事务造势，并敦促日方停止在南中国海问题上“拱火滋事”。
+</p>]]></content>
+    <link href="https://www.voachinese.com/a/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrol-20261203/8230758.html"/>
+    <summary>日本防卫省星期四(12月3日)驳斥中国军方有关日方在东中国海“侵权挑衅”的指控，称日本自卫队依据国内法和国际法开展活动。日本方面表示，自卫队前一天下午在东中国海上空发现三架中国军机，随即紧急出动战斗机升空应对。</summary>
+    <category term="印太"/>
+    <category term="军事"/>
+    <category term="每日要闻"/>
+    <published>2026-12-03T18:01:39+00:00</published>
   </entry>
 </feed>

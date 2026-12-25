@@ -1,12 +1,12 @@
 ### Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
 
-*2026-12-25 03:16*
+*2026-12-25 05:56*
 
 The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 
 
 ---
-### 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins
+### 'We're on constant combat alert': Unease near front line as ceasefire begins
 
 *2026-12-24 20:56*
 
@@ -14,7 +14,7 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 
 
 ---
-### Royal Family to attend traditional Christmas service at Sandringham
+### Royal Family to attend traditional service at Sandringham
 
 *2026-12-25 01:59*
 
@@ -54,46 +54,6 @@ We spoke to health professionals up and down the country about why they really v
 
 
 ---
-### Exceptionally mild Christmas puts century-old record at risk
-
-*2026-12-24 13:22*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-
-
----
-### Emotional tributes to Glen Hansard at Dublin Christmas Eve busk
-
-*2026-12-24 21:31*
-
-The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
-
-
----
-### Man arrested over teenager's stab death in Eltham
-
-*2026-12-24 16:28*
-
-Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
-
-
----
-### Where's Santa? Trump answers kids' calls to Norad tracker
-
-*2026-12-24 22:55*
-
-The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-
-
----
-### Warning for festive swims as large waves and high tides forecast
-
-*2026-12-24 18:10*
-
-The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
-
-
----
 ### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
 
 *2026-12-25 01:25*
@@ -126,11 +86,27 @@ Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarc
 
 
 ---
-### Why are tensions high between the US and Cuba right now?
+### Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins
 
-*2026-12-24 21:56*
+*2026-12-25 06:03*
 
-A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins
+
+
+---
+### Exceptionally mild weather puts century-old record at risk
+
+*2026-12-24 13:22*
+
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+
+
+---
+### Where's Santa? Trump answers kids' calls to Norad tracker
+
+*2026-12-24 22:55*
+
+The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 
 
 ---
@@ -142,43 +118,19 @@ Some of the victims drowned this week, while others were electrocuted or killed 
 
 
 ---
-### Spacewalk disrupted by 'finicky' connector on International Space Station
+### Man, 18, dies after being hit by police car
 
-*2026-12-24 20:54*
+*2026-12-24 20:20*
 
-Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
-
-
----
-### 'Absolutely dumping': Australians revel in rare Christmas snowfall
-
-*2026-12-24 17:33*
-
-Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.
 
 
 ---
-### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
+### Emotional tributes to Glen Hansard at Dublin Christmas Eve busk
 
-*2026-12-24 02:24*
+*2026-12-24 21:31*
 
-December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
-
-
----
-### Flu cases in hospital ease but numbers remain high
-
-*2026-12-24 12:08*
-
-Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
-
-
----
-### Sharon Osbourne donation feeds hundreds at Christmas meal
-
-*2026-12-24 17:40*
-
-More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
+The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
 
 
 ---
@@ -187,6 +139,14 @@ More than 300 people have been served a free Christmas eve meal at Birmingham's 
 *2026-12-24 19:16*
 
 Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
+
+
+---
+### Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station
+
+*2026-12-24 20:54*
+
+Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
 
 
 ---

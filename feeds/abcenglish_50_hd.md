@@ -1,3 +1,33 @@
+### Electrolux e-commerce sites latest to be hacked by card-skimmers
+
+*2026-12-25 06:14｜Matthew Ward Agius and Ange Lavoipierre*
+
+Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.
+
+標籤：Cyber Crime、Company News、Internet
+
+
+---
+### Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day
+
+*2026-12-25 05:47｜Yousuf Shameel and Yiying Li*
+
+Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.
+
+標籤：Weather、Extreme Weather Events、Regional Communities
+
+
+---
+### Man drowns at Phillip Island in Christmas Day tragedy
+
+*2026-12-25 05:03*
+
+A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.
+
+標籤：Drownings
+
+
+---
 ### The US is tightening its grip on AI chips. Here's what it means
 
 *2026-12-25 02:45*
@@ -215,33 +245,3 @@ Ian Creak has made many friendships through sailing; those connections continue 
 As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
 
 標籤：Disaster Preparedness、Mobile and Internet Access、Internet、Bushfires、Regional Communities
-
-
----
-### My friendships in the water spilled into everyday life
-
-*2026-12-24 18:30*
-
-Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
-
-標籤：Wellbeing、Friendship
-
-
----
-### What keeps It’s a Wonderful Life sparkling, 80 years on?
-
-*2026-12-24 18:30｜Stephen A Russell*
-
-Even though it debuted on December 20, 1946, it remains one of the most-watched films of the season, and that's not just at home over a glass of sherry and mince pies.
-
-標籤：Movies、Arts, Culture and Entertainment、Directors、Actors
-
-
----
-### Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit
-
-*2026-12-24 18:30*
-
-Think you know what happened this week in the news? Test yourself and find out.
-
-標籤：Arts, Culture and Entertainment

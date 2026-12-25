@@ -610,9 +610,9 @@
 
 *2026-12-25｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261225110244_27.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261225120334_71.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261225131003_25.jpg?w=1200&ssl=1&quality=75"></div>
 
 【記者馮紹夫報導】連江縣議會今（25）日上午舉行第9屆縣議員宣誓就職暨正、副議長選舉，9位議員當選人完成宣誓後，隨即進行正、副議長投票選舉，林明揚獲得全體議員支持，以9票當選議長，副議長由陳貽斌當選，正式組成新一屆議會領導團隊。
 
@@ -819,6 +819,8 @@
 ### 連江縣交通旅遊局-12/20臨時加班機即時資訊
 
 *2026-12-19*
+
+連江縣交通旅遊局-12/20臨時加班機即時資訊 ---------------------------
 
 14:20松山飛往南竿 15:55南竿飛回松山
 

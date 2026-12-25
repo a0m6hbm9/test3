@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T02:45:23+00:00</updated>
+  <updated>2026-12-25T06:14:39+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,49 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006</id>
+    <title>Electrolux e-commerce sites latest to be hacked by card-skimmers</title>
+    <updated>2026-12-25T06:14:39+00:00</updated>
+    <author>
+      <name>Matthew Ward Agius and Ange Lavoipierre</name>
+    </author>
+    <content type="html"><![CDATA[<p>Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"/>
+    <summary>Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.</summary>
+    <category term="Cyber Crime"/>
+    <category term="Company News"/>
+    <category term="Internet"/>
+    <published>2026-12-25T06:14:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642</id>
+    <title>Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day</title>
+    <updated>2026-12-25T05:47:37+00:00</updated>
+    <author>
+      <name>Yousuf Shameel and Yiying Li</name>
+    </author>
+    <content type="html"><![CDATA[<p>Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642"/>
+    <summary>Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.</summary>
+    <category term="Weather"/>
+    <category term="Extreme Weather Events"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-25T05:47:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948</id>
+    <title>Man drowns at Phillip Island in Christmas Day tragedy</title>
+    <updated>2026-12-25T05:03:54+00:00</updated>
+    <content type="html"><![CDATA[<p>A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948"/>
+    <summary>A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.</summary>
+    <category term="Drownings"/>
+    <published>2026-12-25T05:03:54+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620</id>
     <title>The US is tightening its grip on AI chips. Here's what it means</title>
@@ -312,46 +355,6 @@
     <category term="Internet"/>
     <category term="Bushfires"/>
     <category term="Regional Communities"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652</id>
-    <title>My friendships in the water spilled into everyday life</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652"/>
-    <summary>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.</summary>
-    <category term="Wellbeing"/>
-    <category term="Friendship"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418</id>
-    <title>What keeps It’s a Wonderful Life sparkling, 80 years on?</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Stephen A Russell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Even though it debuted on December 20, 1946, it remains one of the most-watched films of the season, and that's not just at home over a glass of sherry and mince pies.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418"/>
-    <summary>Even though it debuted on December 20, 1946, it remains one of the most-watched films of the season, and that's not just at home over a glass of sherry and mince pies.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Directors"/>
-    <category term="Actors"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428</id>
-    <title>Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Think you know what happened this week in the news? Test yourself and find out.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428"/>
-    <summary>Think you know what happened this week in the news? Test yourself and find out.</summary>
-    <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,39 @@
+### Trump to decide on Cuba action in a 'couple of weeks'
+
+*2026-12-25 12:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882800_1_20261225093023.jpg&q=75"></div>
+
+Donald Trump has touted Marco Rubio as the man 'who has been speaking to Cuba a lot'. File photo: Reuters
+
+US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations against Cuba was necessary, while insisting the island cannot have any offensive weapons that threaten the United States. "We don't know, but over the next couple of weeks we'll figure it out," he told NBC News in a Christmas Eve phone call on Thursday. "We don't know if they are making weapons or anything, but we'll figure it out." Trump said "nobody knows" whether US military action in Cuba would precipitate a change in the country's leadership, which his administration has sought through a nearly year-long pressure campaign. The remarks suggested Trump did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration may be considering. "We'll see what happens. Cuba is a little bit early on the schedule," he added. Later, speaking at his Mar-a-Lago estate in Florida, Trump said "we'll see what happens with Cuba." US Secretary of State Marco Rubio "has been speaking to Cuba a lot," he said. Rubio, who is Cuban American, "speaks the language in two ways: both language and attitude," Trump said. "We don't want them to have weapons. We don't want them to have military, where there's any threat, even a small threat to the United States," Trump added. Last Friday, when asked about the possibility of military intervention, Trump predicted that "something very dramatic and positive" will happen in Cuba, but gave a broad timeframe of the next two years, when his term in office ends. "It could happen sooner," he added in Florida. In response, Cuban President Miguel Diaz-Canel warned there would be "hell on Earth" if any military were to attack. The Cuban presidency on Thursday posted photos on X of Diaz-Canel wearing military fatigues and receiving a security briefing in Havana. "We have achieved high levels of combat readiness, but we must continue to step up our preparedness," Diaz-Canel said in a post. The United States stepped up pressure on Cuba in early 2026 after ousting Venezuelan president Nicolas Maduro, a key ally of Havana's government. In January, Washington cut off Venezuelan fuel shipments to Cuba, claiming that the island posed an "extraordinary threat" to US national security. A few months later, Washington slapped sanctions on most dealings with the Cuban state, starving it of almost all revenue. Rolling blackouts and shortages of medicine, food and other basic goods have made normal life on the island impossible. (AFP)
+
+
+---
+### Choppy seas foil race to contain South Korea oil spill
+
+*2026-12-25 12:19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882818_1_20261225120442.jpg&q=75"></div>
+
+South Korean President Lee Jae-myung has ordered an all-out response. File photo: Reuters
+
+Strong winds and high waves hampered South Korea's efforts to contain an oil spill on Friday after two tankers collided off its southwest coast, leaving authorities unable to determine how much oil had leaked. The collision, which happened at 4.20am, tore a 3.5-metre by 2.5-metre hole in a 7,333-tonne oil products tanker, which will be difficult to plug immediately, the coast guard said. The ruptured tank held an estimated 648,000 litres of bunker C, a heavy fuel oil. A thin slick has formed near the collision site off Jindo county in the southwest of the Korean peninsula, Yonhap news agency said. More than 20 vessels and two aircraft were responding as winds reached 16 metres per second and waves rose as high as three metres, Yonhap said. South Korean President Lee Jae-myung ordered officials to mobilise all available resources, protect response crews and alert fishermen. No casualties were reported among the 35 crew aboard the products tanker and the other vessel, a chemical tanker. (Reuters)
+
+
+---
+### About 2,000 tour groups heading out for Christmas
+
+*2026-12-25 12:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882811_1_20261225102559.jpg&q=75"></div>
+
+Large crowds pack West Kowloon High-Speed Rail Station as people head north for Christmas. Photo: RTHK
+
+The number of outbound tour groups has dropped this festive season, travel industry representatives said on Friday, citing the shorter Christmas break, a rise in independent travellers, and a sluggish economic environment. One of the representatives, Outbound Tour Operators Association chairman Chan Chi-wah, said the groups numbered about 2,000 this year for the Christmas and New Year period, a drop of around 30 percent from last year. “The main reasons are that there aren’t enough days off for the holidays and the economic environment isn’t doing so well, so they have an impact on the number of travellers,” he said. “This year, most tour groups are for three days, whereas in previous years there were more four- or five-day tours.” Chan said most of these were study tours or short-haul trips within the Greater Bay Area that relied on high-speed rail services, with popular destinations including Jiangmen, Zhongshan and Shunde. Discounts of around 10 percent were offered on some short-haul tours to attract travellers, he added. Another representative, Hong Kong Tourism Association executive director Timothy Chui, said around 1,000 tour groups would be headed the other way over the Christmas and New Year holiday period. He added that 380,000 visitors arrived on Christmas Eve alone. Many families among the independent travellers journeying to the mainland brought their children along. One child said his parents were taking him skiing in Guangzhou while another kid is visiting his grandfather in Zhongshan "My Christmas wish is not needing to do homework," he said. Another child said their family plans to visit the Shenzhen Science and Technology Museum, adding that he also wants to take Christmas photos with Santa Claus.
+
+
+---
 ### Mainland, Tokyo slip amid break for other markets
 
 *2026-12-25 12:11*
@@ -149,6 +185,8 @@ A truce between Ukraine and Russia appeared to be holding on most parts of the f
 ### Evening News on TV32 - Dec 24
 
 *2026-12-24 20:46*
+
+Evening News on TV32 - Dec 24
 
 - China and the United States agree to extend their trade truce. - Tourists are flocking to Hong Kong to ring in Christmas. - Ikea says a data breach has occurred at a third-party logistics service provider, potentially affecting over 16,000 customers.
 
@@ -538,6 +576,8 @@ Human remains discovered in sludge by a worker this week are believed to belong 
 
 *2026-12-23 20:45*
 
+Evening News on TV32 - Dec 23
+
 - Hong Kong's first astronaut Lai Ka-ying calls on young people to dream big and work hard. - Officials propose bringing prize games with gambling elements, such as claw machines, under a licensing regime. - Hollywood icon Clint Eastwood dies at the age of 96.
 
 
@@ -578,42 +618,6 @@ Parts of Central and Kowloon West will be closed for traffic in phases on Christ
 
 Hong Kong’s first astronaut Lai Ka-ying on Wednesday said she had met the expectations of the people by completing...
 
+Lai Ka-ying to share space experience with HK youth
+
 Hong Kong’s first astronaut Lai Ka-ying on Wednesday said she had met the expectations of the people by completing the Shenzhou-23 mission, and hoped to share the experience she had in space with more young people. Speaking at a press conference for the first time since returning to Earth on November 30, she used three words: gratitude, worthiness and responsibility, to sum up her 189-day stay at the Tiangong space station. Lai noted that she felt the heavy burden of expectations placed upon her. “I can now say to my fellow countrymen, in particular people in Hong Kong, that I have fulfilled the mission entrusted upon me by the motherland and the people,” she said. “I have achieved the dream on behalf of people in Hong Kong. I have not failed your trust.” Even though Lai said she was still in the recovery phase after returning to the planet 24 days ago, she said that she was feeling very well. When asked about the most memorable experience she had in space, the payload specialist said hosting the live educational lecture across Hong Kong and Macao back in September was one of the highlights. “I hope with my own journey and experience, I can inspire more young people to pursue their space dreams,” Lai said, adding that she already has plans for the future. “After returning to Hong Kong, I hope to go into more schools and the community to share my training experience and what I experienced in space with more young people,” she said. “I will also collect their creative ideas and share it with the scientific research team.” When she was going through students’ letters the night before the session, Lai said she teared up when she found out that some of them had started to trust themselves due to Lai’s experience. “At that moment, I realised that a lesson from hundreds of kilometres above Earth can actually plant the seed of a space dream and give children the strength to keep working hard, and this kind of lesson gave my flight special meaning and made my hard work worthwhile.” She also said that she missed her parents and family, including her three children, and Hong Kong while she was away from Earth, adding that receiving her youngest daughter’s letter on her birthday touched her the most. While she and her daughter, who share the same birthday, were unable to celebrate together this time like in past years, Lai said her daughter wrote in the letter that she was not sad at all as she knew that her mum was working for the sake of the country. Lai said she had mixed feelings when reading it. “Although I regretted not being by her side, I felt a deeper sense of gratification. Young as she is, she may not fully understand the deep meaning of family and country, but she knows that travelling so far, her mother is not only pursuing her dream, but also fulfilling the mission entrusted by our motherland,” she said. Lai went on to say that family support and understanding has allowed aerospace workers and astronauts like her to work relentlessly and make dedicated contributions. Speaking at the same press conference, Pakistani astronaut Muhammad Zeeshan Ali - who took part in the Shenzhou-24 mission - hailed the first joint China-Pakistan spaceflight as a sign of deepening ties. Ali, who returned to Earth along with two Shenzhou-23 crew members including Lai, noted that mastering technical Chinese terminology was a challenge, but that hard work and collaboration made the mission a success. "We practised it every day throughout our training until that 100 technical Chinese words and their actions became our natural instinct, and I’m glad to announce that by the time we were ending our training and getting ready for the actual mission those 100 technical Chinese terms grew up to 1,000 words," he said. "We mastered them all and we were so fluent that it became our natural instinct. Likewise, my Chinese crewmates also polished their English skills as well and we carried this on throughout the mission." Ali described China as his second home, adding that it was an honour to live, work and learn from one another during the experience. Return mission commander Zhang Zhiyuan offered high praise to Lai and Ali, saying that Lai was meticulous and performed every key operation with great precision, while Ali had strong execution capabilities. Chief Executive John Lee has hailed Lai as the "daughter of Hong Kong", saying her achievements showcased the persevering and hardworking spirit of Hong Kong people. Writing in a Facebook post, Lee said he was just as proud and inspired as the public to see Lai sharing her stories with foreign and Chinese journalists on participating in the Shenzhou-23 mission. He said Lai's achievements prove that the impossible can become reality through the courage to accept challenges and tireless work.
-
-
----
-### HSI ends higher despite fears over chip restrictions
-
-*2026-12-23 17:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882615_1_20261223172921.jpg&q=75"></div>
-
-While many Asian markets fell on Wednesday, the Hang Seng Index bucked that trend to finish 1.6 percent higher. File photo: RTHK
-
-Hong Kong stocks their extended gains amid thin holiday trade on Wednesday as internet companies rallied, while mainland shares dipped on concerns about US chip curbs. The Hang Seng Index finished up 1.6 percent by the close of trade, rising for the fourth straight day to 22,593. On the mainland, stocks closed lower, with the benchmark Shanghai Composite Index down 0.68 percent while the Shenzhen Component Index closed 1.73 percent lower. The combined turnover of the Shanghai and Shenzhen stock markets totalled about 1.3 trillion yuan, lower than the 1.4 trillion yuan the previous trading day. Banking and insurance stocks led the gains, while those related to education, electronic components and co-packaged optics were among the biggest losers. In Japan, the benchmark Nikkei 225 fell 1.34 percent to close at 60,196.63. The broader Topix slipped 0.56 percent. Traders in Asia were mulling the prospect of the US imposing sweeping new restrictions on high-end chip exports and how that might affect the crucial AI trade. "US legislation to curb chip exports to China... has raised concerns about a tit-for-tat dynamic in the tech trade and tighter curbs in future," said Kyle Rodda, senior financial market analyst at Capital.com. The Commerce Ministry in Beijing warned it would defend the country's sovereignty and security and take countermeasures if Washington pressed ahead with the chip restrictions. (Agencies)
-
-
----
-### Cathay to cut fuel surcharges by up to 18pc
-
-*2026-12-23 17:00*
-
-Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across muc...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882602_1_20261223170020.jpg&q=75"></div>
-
-Cathay Pacific says fuel surcharges will be cut by up to 18 percent starting from next Friday. File photo: RTHK
-
-Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across much of its network by up to 18 percent, starting from next Friday. Under the revised rates announced on Wednesday, fuel surcharges on long-haul fights from Hong Kong to destinations in the South West Pacific, North America, Europe, the Middle East and Africa will fall by 18.1 percent, from HK$1,191 to HK$975. For flights from Hong Kong to South Asia and Kazakhstan, fuel surcharges were cut by HK$80 to HK$361 from HK$441, also effective from January 1. Rates for other flights will be cut to HK$210 from HK$257, while those for flights between Hong Kong and the mainland will remain unchanged. Fuel surcharges on cargo departing Hong Kong with Cathay Pacific will also be adjusted, with charges for short-haul, medium-haul and long-haul freight falling by around 15 percent.
-
-
----
-### Philippines Congress confirms Sotto as new VP
-
-*2026-12-23 15:59*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882595_1_20261223155921.jpg&q=75"></div>
-
-Senator Vicente "Tito" Sotto gestures after his confirmation to become Vice President of Philippines, replacing Sara Duterte following her conviction. Photo: Reuters
-
-The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice presidential nominee to replace Sara Duterte after an impeachment court expelled her on a charge of amassing unexplained wealth. The two chambers of Congress, which is dominated by Marcos’ allies, swiftly confirmed the nomination of senator Vicente Sotto III. Several legislators cited the new vice president’s extensive political experience and image as a consensus-builder. The choice of a political ally by Marcos, who has less than two years left in office, allows him to consolidate power after his stormy ties with Duterte, who was removed from office on December 17 and permanently banned from holding a government position. Philippine Senate President Sherwin Gatchalian hailed the 78-year-old Sotto as “one of our most experienced, one of our most hard-working and a unifier here in the Senate.” Sotto, who thanked his congressional colleagues ahead of taking the oath of office Thursday, is the longest-serving senator in Philippine history and once served as president of the 24-member Senate. Sotto was a former TV comedy host and actor before entering politics. He was elected vice mayor of suburban Quezon City in the capital region in 1988. He was later elected to a seat in the 24-member Senate, where he served five terms. In 2022, he ran for vice president but lost to Duterte. Sotto was one of 15 senators who, sitting as an impeachment court, found Duterte guilty of amassing unexplained wealth and falsely declaring her assets and net worth in recent years. She became the highest-ranking official in the Philippines to lose her post through impeachment. The House of Representatives impeached Duterte in May on charges of unexplained wealth, misuse of confidential state funds, bribery and a public threat to have Marcos, his wife and a former House speaker assassinated if she herself were killed. She has denied any wrongdoing. Duterte said on Friday she would comply with the ruling and asked her followers not to protest to avoid violence. Duterte, however, said the vice presidency was stolen from her as part of what she regarded as political attacks, but she would wait for her lawyers’ recommendations on what to do next. The 48-year-old lawyer and daughter of former president Rodrigo Duterte said she would focus on fighting corrupt politicians. The verdict against Sara Duterte dealt a crushing blow to her plan to run for president in 2028, when Marcos’ six-year term ends. She had been regarded as a front-runner to replace Marcos, her running mate in the 2022 election before their alliance fell apart and gave way to a bitter rivalry between two of the country’s most influential political clans. Duterte and her father still command considerable public support despite his arrest last year and handover to the International Criminal Court, which has put him on trial in The Hague for alleged crimes against humanity over his bloody anti-drug crackdown while in office. (AP)

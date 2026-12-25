@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T03:16:22+00:00</updated>
+  <updated>2026-12-25T06:03:59+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,16 +13,16 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6eww2r589vzo</id>
     <title>Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds</title>
-    <updated>2026-12-25T03:16:22+00:00</updated>
+    <updated>2026-12-25T05:56:40+00:00</updated>
     <content type="html"><![CDATA[<p>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"/>
     <summary>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.</summary>
-    <published>2026-12-25T03:16:22+00:00</published>
+    <published>2026-12-25T05:56:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
-    <title>'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins</title>
+    <title>'We're on constant combat alert': Unease near front line as ceasefire begins</title>
     <updated>2026-12-24T20:56:02+00:00</updated>
     <content type="html"><![CDATA[<p>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
 </p>]]></content>
@@ -32,7 +32,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
-    <title>Royal Family to attend traditional Christmas service at Sandringham</title>
+    <title>Royal Family to attend traditional service at Sandringham</title>
     <updated>2026-12-25T01:59:32+00:00</updated>
     <content type="html"><![CDATA[<p>The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
 </p>]]></content>
@@ -81,58 +81,6 @@
     <published>2026-12-25T00:06:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
-    <title>Exceptionally mild Christmas puts century-old record at risk</title>
-    <updated>2026-12-24T13:22:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-24T13:22:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
-    <title>Emotional tributes to Glen Hansard at Dublin Christmas Eve busk</title>
-    <updated>2026-12-24T21:31:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo"/>
-    <summary>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.</summary>
-    <published>2026-12-24T21:31:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd66vw04228o</id>
-    <title>Man arrested over teenager's stab death in Eltham</title>
-    <updated>2026-12-24T16:28:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd66vw04228o"/>
-    <summary>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.</summary>
-    <published>2026-12-24T16:28:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
-    <title>Where's Santa? Trump answers kids' calls to Norad tracker</title>
-    <updated>2026-12-24T22:55:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
-    <summary>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
-    <published>2026-12-24T22:55:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c6eqqngr533po</id>
-    <title>Warning for festive swims as large waves and high tides forecast</title>
-    <updated>2026-12-24T18:10:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c6eqqngr533po"/>
-    <summary>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.</summary>
-    <published>2026-12-24T18:10:35+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
     <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
     <updated>2026-12-25T01:25:04+00:00</updated>
@@ -173,14 +121,34 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-25T02:05:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6vggln8l99do</id>
-    <title>Why are tensions high between the US and Cuba right now?</title>
-    <updated>2026-12-24T21:56:13+00:00</updated>
-    <content type="html"><![CDATA[<p>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+    <id>https://www.bbc.co.uk/news/videos/cq077n740p29o</id>
+    <title>Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins</title>
+    <updated>2026-12-25T06:03:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6vggln8l99do"/>
-    <summary>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.</summary>
-    <published>2026-12-24T21:56:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cq077n740p29o"/>
+    <summary>Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins</summary>
+    <published>2026-12-25T06:03:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
+    <title>Exceptionally mild weather puts century-old record at risk</title>
+    <updated>2026-12-24T13:22:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-24T13:22:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
+    <title>Where's Santa? Trump answers kids' calls to Norad tracker</title>
+    <updated>2026-12-24T22:55:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
+    <summary>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
+    <published>2026-12-24T22:55:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o</id>
@@ -193,54 +161,24 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T23:14:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
-    <title>Spacewalk disrupted by 'finicky' connector on International Space Station</title>
-    <updated>2026-12-24T20:54:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
+    <id>https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo</id>
+    <title>Man, 18, dies after being hit by police car</title>
+    <updated>2026-12-24T20:20:43+00:00</updated>
+    <content type="html"><![CDATA[<p>The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"/>
-    <summary>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.</summary>
-    <published>2026-12-24T20:54:43+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"/>
+    <summary>The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.</summary>
+    <published>2026-12-24T20:20:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cm799zrlxxx2o</id>
-    <title>'Absolutely dumping': Australians revel in rare Christmas snowfall</title>
-    <updated>2026-12-24T17:33:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+    <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
+    <title>Emotional tributes to Glen Hansard at Dublin Christmas Eve busk</title>
+    <updated>2026-12-24T21:31:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cm799zrlxxx2o"/>
-    <summary>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.</summary>
-    <published>2026-12-24T17:33:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
-    <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
-    <updated>2026-12-24T02:24:17+00:00</updated>
-    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
-    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
-    <published>2026-12-24T02:24:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
-    <title>Flu cases in hospital ease but numbers remain high</title>
-    <updated>2026-12-24T12:08:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o"/>
-    <summary>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.</summary>
-    <published>2026-12-24T12:08:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
-    <title>Sharon Osbourne donation feeds hundreds at Christmas meal</title>
-    <updated>2026-12-24T17:40:07+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq5yy013x02jo"/>
-    <summary>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.</summary>
-    <published>2026-12-24T17:40:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo"/>
+    <summary>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.</summary>
+    <published>2026-12-24T21:31:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo</id>
@@ -251,6 +189,16 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"/>
     <summary>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.</summary>
     <published>2026-12-24T19:16:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
+    <title>Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station</title>
+    <updated>2026-12-24T20:54:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"/>
+    <summary>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.</summary>
+    <published>2026-12-24T20:54:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

@@ -1,3 +1,21 @@
+### 柬埔寨与中国科技企业加强数字化环境监测领域合作
+
+*2026-12-25｜Agence Kampuchea Presse - AKP*
+
+柬埔寨环境部与中国科技企业广西邦盛时空科技有限公司签署了一份项目提案，旨在通过数字技术加强环境监测工作，推动绿色发展。
+
+周四下午，柬埔寨环境部长 英索帕莱博士阁下 (Eang Sophalleth)在环境部总部主持了签署仪式。此前，他与该公司代表团举行工作会议，共同审议并制定该项目的实施计划。
+
+环境部长表示，双方是长期以来保持良好关系的老朋友，此次进一步加强和扩大合作，将有利于保护柬埔寨环境及全球生态环境，特别是在推动绿色经济发展和协助减缓气候变化方面发挥积极作用。
+
+该项目旨在通过应用先进的数字技术系统，提高柬埔寨环境质量监测、检查及管理工作的效率。
+
+预计这些系统将有助于推动绿色发展，并支持环境部环境战略的实施，最终实现建设更加清洁、绿色和可持续发展的柬埔寨这一目标。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 柬中启动首个史前考古联合研究项目
 
 *2026-12-25｜Agence Kampuchea Presse - AKP*
@@ -19,6 +37,8 @@
 唐玛拉迪 (Tang Marady) 女士说：“我希望这一项目能够在未来几年继续开展，因为这是一个重要的史前遗址，有助于我们了解柬埔寨的新石器时代。”
 
 中国通过参与人才培训、经验交流，以及推动研究成果与当地学校和社区建立联系，正在帮助柬埔寨加强考古专业人才队伍建设，并鼓励年轻一代关注和参与国家文化遗产保护工作。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -62,6 +82,8 @@
 
 该步行街沿西索瓦码头延伸，从柬埔寨邮政总局一直延伸至王宫。平时每逢星期六和星期日开放，时间为下午6时至晚上11时。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
@@ -89,6 +111,8 @@
 他还呼吁司法部门加快案件审理进度，并妥善做好被查封资产的临时管理工作，以配合法院审理程序，同时维护相关资产的经济价值。
 
 此外，高乐副首相指示各级法院和检察官采取更加积极主动的工作方式，确保打击利用科技手段实施诈骗活动的专项行动取得实效。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -118,6 +142,8 @@
 
 央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
@@ -143,6 +169,8 @@
 刘海星表示，该中心将在党的建设、国家治理以及国内外事务等领域发挥重要作用，持续形成重要研究成果，为巩固柬中铁杆友谊、推动构建柬中命运共同体作出贡献。他指出，双方将以研究中心为平台，加强两国智库之间的思想交流与经验互鉴，为两国政党和国家领导层提供决策参考，进一步推动中柬关系与合作发展。
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -172,6 +200,8 @@
 
 关于柬埔寨与泰国边境局势，洪玛奈亲王重申，柬埔寨致力于通过和平方式解决相关问题，并以国际法为基础，遵循两国现有协议。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
@@ -195,6 +225,8 @@
 双方还就地区和国际形势发展进行了讨论，并分享了对当前国际局势变化的看法。 发言人指出，中国高级领导人此次访问柬埔寨，充分体现了中国对中柬关系的高度重视，也表明中国将柬埔寨视为值得信赖、可靠的朋友。
 
 此次访问预计将为两国立法机构和政治协商机构之间的合作注入新的动力，进一步深化两国全面战略合作伙伴关系和议会交往，同时有助于推动柬埔寨议会外交，并为促进地区及世界的和平、稳定与可持续发展作出贡献。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -220,31 +252,7 @@
 
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
-*2026-12-21｜Agence Kampuchea Presse - AKP*
-
-柬新社 金边， 2026 年 12 月 21 日
-
-柬埔寨再次重申，将依据国际法、历史条约与协议，以及两国共同认可的文件，坚定维护柬埔寨与泰国之间的国际边界。
-
-柬埔寨国防部发言人于周一上午发表上述立场。此前，柬埔寨联络组（CLG）安排东盟驻柬埔寨观察团（AOT-KH）前往拜林省63号边界界碑进行实地考察。
-
-她指出，此次考察于上午8时55分开始，地点位于拜林省萨拉克劳县（Sala Krau District）斯登卡奇乡（Stung Kach Commune）普萨普隆村（Phsar Prum Village）。
-
-该发言人强调，柬埔寨的立场以边界不可侵犯原则（uti possidetis juris），以及由历史上负责划定印度支那与暹罗边界的委员会所确定并继承的边界为依据。
-
-她特别提及《法暹公约与条约》、边界划定议定书、历史边界划定委员会编制的地图、委员会会议纪要及边界勘界记录，以及2000年《谅解备忘录》和2003年《职权范围》。
-
-她补充说，柬埔寨政府将继续主张通过对话和双边机制，以和平方式解决边界争端，并遵循国际法及联合边界委员会（JBC）的职权范围。
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -271,6 +279,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/0flEDRe7FMNDsMQQfKm3Hn97Hnx4LpfcoXsOxsAt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 

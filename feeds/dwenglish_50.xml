@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-25T00:37:00+00:00</updated>
+  <updated>2026-12-25T04:29:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf</id>
+    <title>Trump doesn't rule out US military action against Cuba</title>
+    <updated>2026-12-25T04:29:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.
+</p>]]></content>
+    <link href="https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.</summary>
+    <category term="News"/>
+    <published>2026-12-25T04:29:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf</id>
     <title>Libya reopens Tripoli airport after 12-year closure due to conflict</title>
@@ -132,24 +143,24 @@
     <published>2026-12-24T10:38:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Dense fog descends over New Delhi</title>
+    <id>https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Indian sailors missing after attack off Oman</title>
     <updated>2026-12-24T08:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.
+    <content type="html"><![CDATA[<p>A search was still underway for two Indian sailors missing after their oil tanker came under attack near Oman. DW has the latest.
 </p>]]></content>
-    <link href="https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.</summary>
+    <link href="https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A search was still underway for two Indian sailors missing after their oil tanker came under attack near Oman. DW has the latest.</summary>
     <category term="News"/>
     <published>2026-12-24T08:36:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Women shoulder more work over Christmas holiday</title>
+    <id>https://www.dw.com/en/germany-news-christmas-celebrated-across-country/live-80290454?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Christmas celebrated across country</title>
     <updated>2026-12-24T08:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.
+    <content type="html"><![CDATA[<p>From Christmas trees to swimming in iced water, many Germans are enjoying their holiday break. Large Christmas Eve dinners for the homeless were held in many cities. Follow DW for more.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.</summary>
+    <link href="https://www.dw.com/en/germany-news-christmas-celebrated-across-country/live-80290454?maca=en-rss-en-all-1573-rdf"/>
+    <summary>From Christmas trees to swimming in iced water, many Germans are enjoying their holiday break. Large Christmas Eve dinners for the homeless were held in many cities. Follow DW for more.</summary>
     <category term="News"/>
     <published>2026-12-24T08:19:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.</summary>
     <category term="News"/>
     <published>2026-12-23T17:27:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf</id>
-    <title>Myanmar military announces Christmas ceasefire</title>
-    <updated>2026-12-23T15:46:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.
-</p>]]></content>
-    <link href="https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.</summary>
-    <category term="News"/>
-    <published>2026-12-23T15:46:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf</id>
