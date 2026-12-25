@@ -22,11 +22,11 @@ Alex Millington-Cotes describes the "very emotional" moment he sees the explorer
 
 
 ---
-### Storms bring flight chaos and flood warnings to US
+### Why the world's seemingly unshakeable powers may be more fragile than they look
 
-*2026-12-24 23:14*
+*2026-12-25 00:02*
 
-Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
 
 
 ---
@@ -38,27 +38,27 @@ Two astronauts floated outside for the urgent mission but could not disconnect o
 
 
 ---
-### Who died in 2026? Notable deaths of the year
+### Storms bring flight chaos and flood warnings to US
 
-*2026-12-24 00:09*
+*2026-12-24 23:14*
 
-A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
-
-
----
-### Exceptionally mild Christmas puts century-old record at risk
-
-*2026-12-24 13:22*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 
 
 ---
-### 'Absolutely dumping': Australians revel in rare Christmas snowfall
+### What it's like to work the Christmas shift - by those on the NHS front line
 
-*2026-12-24 17:33*
+*2026-12-25 00:06*
 
-Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
+
+
+---
+### Warning for festive swims as large waves and high tides forecast
+
+*2026-12-24 18:10*
+
+The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
 
 
 ---
@@ -70,11 +70,11 @@ The Irish singer and actor, who died in a crash in July, organised a charity fun
 
 
 ---
-### Flu cases in hospital ease but numbers remain high
+### 'Absolutely dumping': Australians revel in rare Christmas snowfall
 
-*2026-12-24 12:08*
+*2026-12-24 17:33*
 
-Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
+Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
 
 
 ---
@@ -91,6 +91,14 @@ Local media reports suggest the death toll from the explosion in the Khyber Pakh
 *2026-12-24 22:55*
 
 The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+
+
+---
+### How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas
+
+*2026-12-25 00:27*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 
 ---
@@ -118,11 +126,11 @@ All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas cross
 
 
 ---
-### Grotto believed to be birthplace of Jesus gets first makeover for 600 years
+### Who died in 2026? Notable deaths of the year
 
-*2026-12-24 06:01*
+*2026-12-24 00:09*
 
-Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
+A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
 
 
 ---
@@ -134,19 +142,27 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 
 
 ---
+### Flu cases in hospital ease but numbers remain high
+
+*2026-12-24 12:08*
+
+Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
+
+
+---
+### Exceptionally mild Christmas puts century-old record at risk
+
+*2026-12-24 13:22*
+
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+
+
+---
 ### Sharon Osbourne donation feeds hundreds at Christmas meal
 
 *2026-12-24 17:40*
 
 More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
-
-
----
-### Drone restrictions introduced at over 150 UK defence sites
-
-*2026-12-24 09:11*
-
-The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 
 
 ---
@@ -163,14 +179,6 @@ Some Canadians have reported problems withdrawing cash after Ottawa advised resi
 *2026-12-24 12:32*
 
 Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
-
-
----
-### Tube strike on New Year's Eve called off
-
-*2026-12-24 17:53*
-
-The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
 
 
 ---
@@ -214,6 +222,14 @@ Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second 
 
 
 ---
+### Paul knocked out before farcical KSI confrontation
+
+*2026-12-24 23:52*
+
+Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.
+
+
+---
 ### Draper won't make injury comeback in Australia
 
 *2026-12-24 18:41*
@@ -235,11 +251,3 @@ Anthony Barry will remain as England assistant manager after talks for him to be
 *2026-12-24 18:59*
 
 Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.
-
-
----
-### How England might reshuffle with Tribe 'in isolation' after illness
-
-*2026-12-24 13:26*
-
-Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.

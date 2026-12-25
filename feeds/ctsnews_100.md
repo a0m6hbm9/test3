@@ -1,3 +1,25 @@
+### 黃偉哲任內最後耶誕演唱會　馬丁7度來台南獻唱 - 生活
+
+*2026-12-25 08:25｜華視新聞網*
+
+黃偉哲任內最後耶誕演唱會 馬丁7度來台南獻唱
+
+台南市長黃偉哲任期最後一夜，市長當選人陳亭妃今晚與他同台出席「2027台南好YOUNG搖滾耶誕演唱會」，象徵台南市政即將交棒。兩人除邀請民眾共度耶誕夜，也共同預告12月31日跨年晚會，將由陳亭妃接棒主持倒數，迎接新的一年。演唱會除了邀請韓國明星玉澤演，日本搖滾樂團THE BEAT GARDEN，還有來自荷蘭的美聲歌手Martin引吭高歌，
+
+鮮黃外套黑皮褲一身勁裝，韓流男神玉澤演熱情開場，引爆全場粉絲激動歡呼，台南耶誕演唱會，除了邀請玉澤演來台灣和大家歡度耶誕夜，還有日本搖滾樂團THE BEAT GARDEN熱力演出，還有來自荷蘭的美聲歌手Martin引吭高歌，中英文齊發誠意滿滿。荷蘭美聲歌手Martin說：「Time to say goodgye，你去想一想，你去看一看，月亮代表我的心。」
+
+台灣的歌手也接力登場，用歌聲相伴溫韾的平安夜，彭佳慧，周湯豪，台南市長黃偉哲25日就要卸任，這個平安夜也是市長身分的最後一夜，他也上台獻唱畢業歌曲。台南市長黃偉哲說：「我不能答應你‧我是否會再回來，不回頭，不回頭的走下去，希望還能再見各位，各位都在我心裡面。」台南市長黃偉哲說，未來換個身分繼續愛台南，是珍重再見也期待再相見。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115703.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"></div>
+
+標籤：黃偉哲、台南、馬丁、耶誕演唱會
+
+
+---
 ### 台北101點燈致敬警察　賈永婕：願每次出勤平安回家 - 綜合
 
 *2026-12-24 22:00｜華視新聞網*
@@ -144,7 +166,7 @@
 
 *2026-12-24 20:05｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=1"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
 
 已故藝人大S徐熙媛，在生前2016年，購入位在信義計劃區的豪宅台北信義，以3億4168萬元轉售了，與購入價格相比，賠售2千多萬元。對此專家也分析，有些屋主繼承取得房產，為了避免家產、遺產等爭議，可能會急於拋售，這樣的物件，通常價格上也會比較有議價空間。
 
@@ -154,11 +176,11 @@
 
 房產專家賴志昶說：「在繼承取得這樣子的物件之後呢，有可能會有一些家產啊，或者說遺產的爭議，那在這種情況之下呢，他如果急於脫手，他就可能會在價格上面，會有相當大的議價空間。」明星動向外界關注，生前持有的豪宅如今賠價轉售，背後原因也引發粉絲好奇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086706.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086706.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115656.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115656.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115657.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115657.jpg&q=1"></div>
 
 標籤：豪宅、大s、賠售
 
@@ -230,11 +252,11 @@
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115703.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115708.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -262,7 +284,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -338,7 +360,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
 

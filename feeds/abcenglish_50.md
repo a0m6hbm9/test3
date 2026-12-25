@@ -1,3 +1,13 @@
+### Doumbe hands Jake Paul another devastating knockout loss
+
+*2026-12-25 00:35*
+
+Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.
+
+標籤：Boxing
+
+
+---
 ### Cummins and Hazlewood return for Boxing Day Test
 
 *2026-12-24 23:13*
@@ -32,7 +42,7 @@ Santa has failed to bring summery weather to much of Australia this Christmas Da
 
 *2026-12-24 21:18｜Shari Hams*
 
-Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and pilates to run clubs and line dancing.
+Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and Pilates to run clubs and line dancing.
 
 標籤：Young People、Alcohol
 
@@ -70,7 +80,7 @@ As flooding rain falls in Congo, authorities say at least 5,600 households have 
 ---
 ### The Coalition wanted to pass six bills before Christmas. It managed three
 
-*2026-12-24 20:21*
+*2026-12-24 20:21｜Kate Ashton*
 
 The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.
 
@@ -235,13 +245,3 @@ A Dutch court has passed one of the world's most far-reaching restrictions yet o
 A 35-year-old man has died after being caught in difficult weather while kayaking with his daughter on Christmas Eve.
 
 標籤：Marine Incidents、Accidents and Emergency Incidents、Storms
-
-
----
-### Suicide bomber kills at least 27, injures dozens at Pakistan funeral
-
-*2026-12-24 10:19*
-
-At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.
-
-標籤：Terrorist Attacks、Unrest, Conflict and War、Terrorist Bombings

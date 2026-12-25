@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-24T23:46:46.117000+00:00</updated>
+  <updated>2026-12-25T00:16:25.542000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,60 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/azqOqqIBEY7yIwhpWRDK</id>
+    <title>1 廢除死刑</title>
+    <updated>2026-12-25T00:16:25.542000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>資助廢死倡議
+</p>
+<p>及司法訴訟
+</p>
+<p>OPEN SOCIETY
+</p>
+<p>FOUNDATIONS
+</p>
+<p>索羅斯的
+</p>
+<p>六大政策
+</p>
+<p>2 毒品除罪化
+</p>
+<p>減少個人持有及
+</p>
+<p>使用毒品的刑事處罰
+</p>
+<p>3 大麻合法化
+</p>
+<p>支持大麻合法化
+</p>
+<p>及相關政策改革
+</p>
+<p>4 刑事司法改革
+</p>
+<p>減少監禁、降低
+</p>
+<p>部分犯罪的刑罰
+</p>
+<p>6 地方檢察官選舉
+</p>
+<p>⑤ 保釋制度改革
+</p>
+<p>反對部分輕罪的
+</p>
+<p>資助支持刑事司法
+</p>
+<p>現金保釋制度
+</p>
+<p>改革的候選人
+</p>]]></content>
+    <link href="https://cofacts.tw/article/azqOqqIBEY7yIwhpWRDK"/>
+    <summary>1 廢除死刑</summary>
+    <published>2026-12-25T00:16:25.542000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/KDpzqqIBEY7yIwhpMhDs</id>
     <title>07:45</title>
@@ -1935,23 +1989,5 @@
     <link href="https://cofacts.tw/article/3vdwf5fvaklqa"/>
     <summary>嗨！Apple 提醒您，您的 Apple ID 帳戶有一筆尚未完成的購買紀錄。</summary>
     <published>2026-12-23T15:20:55.681000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3m3l14p3quf09</id>
-    <title>【低溫提醒】</title>
-    <updated>2026-12-24T03:59:24.456478+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>明(19)日晚間起強烈大陸冷氣團南下，氣溫明顯下降，20日濕冷，21日起水氣逐漸減少。
-</p>
-<p>19日白天市區高溫約23℃，晚間氣溫明顯下降，20日至22日清晨天氣寒冷，市區低溫約13℃。平地空曠地區及文山、南港等近山之郊區可能出現11至12℃左右低溫，心血管疾病患者及敏感族群需準備保暖用具，外出前應注意添衣保暖。
-</p>
-<p>臺大天氣團隊
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3m3l14p3quf09"/>
-    <summary>【低溫提醒】</summary>
-    <published>2026-12-23T14:47:30.125000+00:00</published>
   </entry>
 </feed>

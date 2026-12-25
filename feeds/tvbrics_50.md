@@ -226,7 +226,7 @@ TV BRICS合作伙伴总经理詹娜·托尔斯蒂科娃对俄罗斯人民友谊�
 
 巴西总统卢拉签署新规，自2026年12月16日起每周工时从44小时减至42小时，2027年进一步减至40小时，员工享两天带薪休息日，且不减薪。新规将惠及约3180万正式就业劳动者和1480万每周工作六天的人员。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261124161210im_/https:/tvbrics.com/upload/resize_cache/iblock/5d1/300_300_1/ii0phitm0ts4189hp0zmlasjgt30msp4.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/tvbrics.com/upload/dev2fun.imagecompress/webp/resize_cache/iblock/5d1/300_300_1/ii0phitm0ts4189hp0zmlasjgt30msp4.webp?w=800&ssl=1&quality=75"></div>
 
 自2026年12月16日起，每周工时将缩短
 

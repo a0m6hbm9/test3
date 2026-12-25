@@ -1,3 +1,13 @@
+### Libya reopens Tripoli airport after 12-year closure due to conflict
+
+*2026-12-25 00:37*
+
+The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.
+
+標籤：News
+
+
+---
 ### Storms spark US holiday travel chaos
 
 *2026-12-24 21:31*
@@ -185,16 +195,6 @@ Spain's public broadcaster announced it would not participate in the Eurovision 
 The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.
 
 標籤：News
-
-
----
-### Pakistan's mineral ambitions hampered by division, violence
-
-*2026-12-23 14:15*
-
-A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
-
-標籤：World
 
 
 ---

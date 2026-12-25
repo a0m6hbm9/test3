@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T21:31:00+00:00</updated>
+  <updated>2026-12-25T00:37:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf</id>
+    <title>Libya reopens Tripoli airport after 12-year closure due to conflict</title>
+    <updated>2026-12-25T00:37:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.
+</p>]]></content>
+    <link href="https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.</summary>
+    <category term="News"/>
+    <published>2026-12-25T00:37:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf</id>
     <title>Storms spark US holiday travel chaos</title>
@@ -218,17 +229,6 @@
     <summary>The military-backed leader of the Buddhist-majority country said the truce would not include actions of "self-defense." Factions fighting the military have yet to declare their position on the ceasefire.</summary>
     <category term="News"/>
     <published>2026-12-23T15:46:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf</id>
-    <title>Pakistan's mineral ambitions hampered by division, violence</title>
-    <updated>2026-12-23T14:15:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
-</p>]]></content>
-    <link href="https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.</summary>
-    <category term="World"/>
-    <published>2026-12-23T14:15:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf</id>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T23:13:50+00:00</updated>
+  <updated>2026-12-25T00:35:09+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616</id>
+    <title>Doumbe hands Jake Paul another devastating knockout loss</title>
+    <updated>2026-12-25T00:35:09+00:00</updated>
+    <content type="html"><![CDATA[<p>Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616"/>
+    <summary>Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.</summary>
+    <category term="Boxing"/>
+    <published>2026-12-25T00:35:09+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772</id>
     <title>Cummins and Hazlewood return for Boxing Day Test</title>
@@ -52,10 +63,10 @@
     <author>
       <name>Shari Hams</name>
     </author>
-    <content type="html"><![CDATA[<p>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and pilates to run clubs and line dancing.
+    <content type="html"><![CDATA[<p>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and Pilates to run clubs and line dancing.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030"/>
-    <summary>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and pilates to run clubs and line dancing.</summary>
+    <summary>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and Pilates to run clubs and line dancing.</summary>
     <category term="Young People"/>
     <category term="Alcohol"/>
     <published>2026-12-24T21:18:02+00:00</published>
@@ -106,6 +117,9 @@
     <id>https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466</id>
     <title>The Coalition wanted to pass six bills before Christmas. It managed three</title>
     <updated>2026-12-24T20:21:39+00:00</updated>
+    <author>
+      <name>Kate Ashton</name>
+    </author>
     <content type="html"><![CDATA[<p>The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466"/>
@@ -341,18 +355,5 @@
     <category term="Accidents and Emergency Incidents"/>
     <category term="Storms"/>
     <published>2026-12-24T12:48:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022</id>
-    <title>Suicide bomber kills at least 27, injures dozens at Pakistan funeral</title>
-    <updated>2026-12-24T10:19:38+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022"/>
-    <summary>At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.</summary>
-    <category term="Terrorist Attacks"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Terrorist Bombings"/>
-    <published>2026-12-24T10:19:38+00:00</published>
   </entry>
 </feed>

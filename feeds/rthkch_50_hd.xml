@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-25T07:18:00+08:00</updated>
+  <updated>2026-12-25T08:24:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,61 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882793-20261225.htm</id>
+    <title>日本神奈川縣早上發生4.3級地震　震源深度約100公里</title>
+    <updated>2026-12-25T08:24:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882793_1_20261225082433.jpg&q=75"/>
+</p>
+<p>日本神奈川縣東部地區早上發生4.3級地震，據報首都東京有震感。 新華社引述日本氣象廳報道，地震發生在當地時間早上8時、即本港時間早上7時左右，震源深度約100公里。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882793-20261225.htm"/>
+    <summary>日本神奈川縣東部地區早上發生4.3級地震，據報首都東京有震感。 新華社引述日本氣象廳報道，地震發生在當地時間早上8時、即本港時間早上7時左右，震源深度約100公里。 編輯：盧曉珊</summary>
+    <published>2026-12-25T08:24:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882792-20261225.htm</id>
+    <title>日股初段偏軟　韓股休市</title>
+    <updated>2026-12-25T08:23:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882792_1_20261225082154.jpg&q=75"/>
+</p>
+<p>日經平均指數較早時報60467點，跌147點，跌幅0.24%。（法新社資料圖片）
+</p>
+<p>日本股市在開市初段偏軟，日經平均指數較早時報60467點，跌147點，跌幅0.24%。 韓國股市假期休市。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882792-20261225.htm"/>
+    <summary>日本股市在開市初段偏軟，日經平均指數較早時報60467點，跌147點，跌幅0.24%。 韓國股市假期休市。 編輯：張詩民</summary>
+    <published>2026-12-25T08:23:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882791-20261225.htm</id>
+    <title>天文台：冷鋒已橫過廣東沿岸　本港北風增強天氣轉冷</title>
+    <updated>2026-12-25T08:13:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882791_1_20261225081317.jpg&q=75"/>
+</p>
+<p>天文台表示，一道冷鋒已經橫過廣東沿岸，受到隨後的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。天文台提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，由於風勢頗大，空曠地方特別是高地的風寒效應明顯，星期六稍後至星期日高地氣溫更有機會接近冰點，提醒市民尤其是計劃進行戶外活動的人士要留意天氣變化，做足禦寒準備。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882791-20261225.htm"/>
+    <summary>天文台表示，一道冷鋒已經橫過廣東沿岸，受到隨後的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。天文台提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，...</summary>
+    <published>2026-12-25T08:13:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882790-20261225.htm</id>
+    <title>《環看天下》：以色列新總理訪美冀修補關係 惟仍有不確定</title>
+    <updated>2026-12-25T07:53:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882790_1_20261225075357.jpg&q=75"/>
+</p>
+<p>特朗普在海湖莊園會見到訪的艾森科特。（路透社資料圖片）
+</p>
+<p>以色列新任總理艾森科特就職後，以美國作為首次外訪的目的地。分析指他此行主要目的，是希望修復以色列前總理內塔尼亞胡執政期間受損的以美關係，期望兩國關係迎來新起點。 分析又指，艾森科特在伊朗及加沙等問題上，立場更謹慎及務實，亦更注重與美國保持戰略協調。不過，艾森科特不單止要處理好與特朗普政府的關係，亦要著手修復與美國民主黨的關係，尤其是立場傾向同情巴勒斯坦的民主黨「進步派」。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882790-20261225.htm"/>
+    <summary>以色列新任總理艾森科特就職後，以美國作為首次外訪的目的地。分析指他此行主要目的，是希望修復以色列前總理內塔尼亞胡執政期間受損的以美關係，期望兩國關係迎來新起點。 分析又指，艾森科特在伊朗及加沙等問題上，立場更謹慎及務實，亦更注重與美國保持戰...</summary>
+    <published>2026-12-25T07:53:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882789-20261225.htm</id>
     <title>列查利臣將由熱刺轉投土超球會特拉布宗</title>
-    <updated>2026-12-25T07:18:00+08:00</updated>
+    <updated>2026-12-24T23:18:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882789_1_20261225064227.jpg&q=75"/>
 </p>
 <p>列查利臣說，在熱刺的四年時光充滿挑戰、成就，以及起跌，形容好像人生一樣。（路透社資料圖片）
@@ -641,61 +693,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882734-20261224.htm"/>
     <summary>一名男子感染猴痘，目前情況穩定，正接受隔離治療。 衞生防護中心表示，這名34歲獨居男子，本月16日起發燒及出現皮疹。他之後到瑪嘉烈醫院急症室求診，獲安排留院接受治療。臨床樣本經中心公共衞生化驗服務處化驗後，證實對猴痘病毒呈陽性反應。 中心說...</summary>
     <published>2026-12-24T17:09:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882732-20261224.htm</id>
-    <title>規管夾公仔機等條例草案刊憲　將在生效日起設18個月適應期</title>
-    <updated>2026-12-24T08:44:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882732_1_20261224164922.jpg&q=75"/>
-</p>
-<p>民政及青年事務局發言人表示，夾公仔機等涉及博彩元素的遊戲，有「以小博大」的特性，可能令人成癮，須受到適當規管。（港台圖片）
-</p>
-<p>《2026年賭博及公眾娛樂場所法例（雜項修訂）條例草案》刊憲。 《條例草案》旨在修訂相關法例，理順有獎娛樂遊戲牌照規管制度，使有博彩元素及成癮風險的有獎娛樂博彩遊戲，包括市面現時經營的夾公仔機，受到適當規管，同時保障公眾安全。 民政及青年事務局發言人表示，夾公仔機等涉及博彩元素的遊戲，有「以小博大」的特性，可能令人成癮，須受到適當規管。《條例草案》釐清了規管有獎娛樂博彩遊戲的制度框架，訂明清晰的發牌要求，以建立公平的營商環境讓合規經營者公平競爭，亦有助業界健康發展。 發言人又說，《條例草案》獲通過後，經營有獎娛樂博彩遊戲須申領有獎娛樂遊戲牌照，該牌照規管博彩元素及成癮風險。另外，如在公眾地方營運有獎娛樂博彩遊戲，也需要申領公眾娛樂場所牌照，該牌照處理建築物結構、消防、通風設備、衞生及人流管制等處所安全事宜。 政府計劃於《條例草案》獲通過後，在生效日起設立為期18個月的行政適應期，讓夾公仔機營運者有足夠時間申領牌照。為便利營商，民政事務總署轄下的牌照事務處會設立一站式服務窗口，同時接收有獎娛樂遊戲牌照及公眾娛樂場所牌照的申請，以簡化申請程序。 《條例草案》將於明年1月6日提交立法會首讀。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882732-20261224.htm"/>
-    <summary>《2026年賭博及公眾娛樂場所法例（雜項修訂）條例草案》刊憲。 《條例草案》旨在修訂相關法例，理順有獎娛樂遊戲牌照規管制度，使有博彩元素及成癮風險的有獎娛樂博彩遊戲，包括市面現時經營的夾公仔機，受到適當規管，同時保障公眾安全。 民政及青年事...</summary>
-    <published>2026-12-24T16:44:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882729-20261224.htm</id>
-    <title>天文台料星期日市區最低氣溫約9度　新界及高地嚴寒</title>
-    <updated>2026-12-24T08:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882729_1_20261224164306.jpg&q=75"/>
-</p>
-<p>天文台表示，由於風勢頗大，空曠地方、特別是高地風寒效應明顯，星期六稍後至星期日高地氣溫更有機會接近冰點。（港台圖片）
-</p>
-<p>天文台發出特別天氣提示，預料一道冷鋒會在明早橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。市民應注意保暖，並關顧長者及慢性病患者。 天文台表示，由於風勢頗大，空曠地方、特別是高地風寒效應明顯，星期六稍後至星期日高地氣溫更有機會接近冰點。市民尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882729-20261224.htm"/>
-    <summary>天文台發出特別天氣提示，預料一道冷鋒會在明早橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。市民應注意保暖，並關顧長者及慢性病患者。 天...</summary>
-    <published>2026-12-24T16:32:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882728-20261224.htm</id>
-    <title>信和集團預計旗下商場聖誕人流及營業額分別增約15%及10%</title>
-    <updated>2026-12-24T08:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882728_1_20261224164218.jpg&q=75"/>
-</p>
-<p>集團透過大型節慶佈置、聖誕燈飾等，吸引市民及旅客留港消費。（信和集團提供）
-</p>
-<p>信和集團表示，預計旗下商場在聖誕檔期，人流及營業額分別按年增長約15%及10%。 集團首席商務總裁蔡碧林表示，今年聖誕氣氛熾熱，集團在旗下商場合共投放2300萬元，透過不同節慶佈置、聖誕燈飾、特色市集及多元化活動，吸引本地市民及旅客消費，當中包括奧海城高達20米的戶外傳統聖誕樹，以及位中港城的主題市集等。 她又說，近日天氣轉冷，令聖誕更有氣氛，帶動市民及旅客更願意消費。對於不少市民外遊，蔡碧林說每逢假期都有不少港人外遊，但同時亦有很多旅客來港感受節日氣氛。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882728-20261224.htm"/>
-    <summary>信和集團表示，預計旗下商場在聖誕檔期，人流及營業額分別按年增長約15%及10%。 集團首席商務總裁蔡碧林表示，今年聖誕氣氛熾熱，集團在旗下商場合共投放2300萬元，透過不同節慶佈置、聖誕燈飾、特色市集及多元化活動，吸引本地市民及旅客消費，當...</summary>
-    <published>2026-12-24T16:28:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882726-20261224.htm</id>
-    <title>外交部︰希望美方與中方相向而行　維護中美經貿關係穩定發展態勢</title>
-    <updated>2026-12-24T08:19:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882726_1_20261224160941.jpg&q=75"/>
-</p>
-<p>郭嘉昆說，希望美方與中方相向而行，共同落實兩國元首達成的重要共識。（外交部網頁圖片）
-</p>
-<p>中美雙方確認，延長貿易休戰期六個月至明年7月10日。 在北京，外交部發言人郭嘉昆回應有關提問時表示，希望美方與中方相向而行，共同落實兩國元首達成的重要共識，停止推進嚴重損害中方利益和雙方合作的錯誤舉措，維護中美經貿關係穩定發展態勢。 編輯︰張萬燕
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882726-20261224.htm"/>
-    <summary>中美雙方確認，延長貿易休戰期六個月至明年7月10日。 在北京，外交部發言人郭嘉昆回應有關提問時表示，希望美方與中方相向而行，共同落實兩國元首達成的重要共識，停止推進嚴重損害中方利益和雙方合作的錯誤舉措，維護中美經貿關係穩定發展態勢。 編輯︰...</summary>
-    <published>2026-12-24T16:19:00+08:00</published>
   </entry>
 </feed>

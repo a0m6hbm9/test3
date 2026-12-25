@@ -234,31 +234,25 @@ Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut.
 
 
 ---
-### Kesilapan mudah punca The Cats kecundang
+### AirBorneo kendali penerbangan 11 negara ke Sukan SEA 2027
 
-*2026-12-24 00:30｜Amirah Shawel*
+*2026-12-24 05:33｜更新：2026-12-24 22:34｜Izzah Kamilah Yunus*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UTmapITg_ts/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
-KUCHING, 24 Dis: Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak meluahkan kekecewaan selepas pasukannya mensia-siakan kelebihan dua gol sebelum tewas 3-2 kepada Terengganu FC (TFC) dalam aksi Liga Super, malam tadi.
+KUCHING, 24 Dis: Syarikat penerbangan milik Kerajaan Sarawak, AirBorneo dipilih sebagai syarikat penerbangan rasmi bagi Sukan SEA ke-34 yang bakal berlangsung pada 2027.
 
-Beliau menyifatkan tiga jaringan yang dilepaskan kepada pasukan lawan sebagai kesilapan yang sepatutnya boleh dielakkan.
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelantikan itu menyaksikan AirBorneo akan menguruskan penerbangan atlet dari 11 negara yang mengambil bahagian dalam temasya sukan serantau berkenaan.
 
-Menurutnya, dua gol yang dibolosi berpunca daripada kegagalan pemain mengawal bola muntah penjaga gol, manakala satu lagi jaringan hadir menerusi sepakan penalti.
+“Saya amat berbangga kerana syarikat penerbangan AirBorneo milik Kerajaan Sarawak telah dipilih sebagai “Official Airline” bagi Sukan SEA ke-34 yang bermakna AirBorneo akan menguruskan pernerbangan ahli-ahli sukan daripada 11 negara yang bertanding kelak.
 
-“Dua jaringan mudah dan satu sepakan penalti tidak sepatutnya berlaku kerana apabila saya melihat semula rakaman video, bola sudah keluar.
+“Peluasan rangkaian ini membuka ruang kepada peningkatan mobiliti rakyat, pelancongan, perdagangan, pelaburan dan hubungan perniagaan serantau yang dijangka akan membawa impak tambahan kepada ekonomi Sarawak pada masa hadapan,” kata beliau menerusi perutusan sempena Hari Krismas 2026 dan Tahun Baharu 2027 hari ini.
 
-“Jika dilihat pada dua gol yang kita bolosi, ia berpunca daripada bola muntah penjaga gol,” katanya.
+Sarawak diberi kepercayaan sebagai tuan rumah bersama Sukan SEA ke-34 dan bakal menganjurkan 18 daripada 43 jenis sukan yang dipertandingkan, termasuk upacara pembukaan rasmi di Stadium Sarawak.
 
-Beliau berkata demikian pada sidang media selepas aksi Liga Super antara TFC dan Kuching City FC di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
+Untuk rekod, AirBorneo memulakan penerbangan komersial antara Kuching dan Kuala Lumpur pada 20 Julai, disusuli penerbangan sulung ke Singapura pada 22 Julai 2026, bersempena sambutan Hari Sarawak 2026.
 
-Aidil turut membangkitkan kemungkinan faktor keletihan dan kehilangan konsentrasi dalam kalangan pemain susulan jadual perlawanan yang padat serta aksi berturut-turut.
-
-Bagaimanapun, beliau menegaskan keputusan 3-2 itu tidak mencerminkan prestasi sebenar pasukannya dan berpendapat Kuching City sepatutnya mampu memperoleh keputusan lebih baik.
-
-“Saya tidak tahu jika mereka penat atau hilang tumpuan, saya kasihan melihat mereka. Keputusan itu tidak mencerminkan prestasi dan saya rasa perlawanan ini tidak sepatutnya berakhir begitu,” katanya.
-
-Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC bangkit meledak tiga gol untuk memastikan kemenangan 3-2 di hadapan penyokong sendiri. – TVS
+Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta dan dijangka seterusnya ke Bangkok. – TVS
 
 
 ---
@@ -465,33 +459,3 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 安华同时表示，昌明政府已获得126名国会议员的支持承诺。
 
 星期三（23日），来自国阵的7名部长和5名副部长，分别向安华递交辞职信。
-
-
----
-### The Cats sasar tambah empat pemain baharu
-
-*2026-12-23 23:37｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-IMMANUEL-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
-
-KUCHING, 24 Dis: Kuching City FC menyasarkan untuk membawa masuk tiga hingga empat pemain baharu bagi memperkukuh skuad pasukan itu dalam mengharungi baki saingan musim ini.
-
-Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak berkata, jadual perlawanan yang padat menyebabkan beberapa pemain terpaksa beraksi secara berterusan, sekali gus menyukarkan usaha melakukan penggiliran pemain.
-
-Menurutnya, pihak pengurusan bersama barisan kejurulatihan sedang meneliti beberapa calon pemain baharu dengan mengambil kira kemampuan bajet yang tersedia.
-
-“Kami akan cuba membawa masuk tiga atau empat pemain, dengan bajet yang kami ada. Sudah tentu, seorang pemain pertahanan, seorang pemain tengah, serta pemain untuk posisi kiri dan kanan,” katanya.
-
-Beliau berkata demikian pada satu sidang media yang diadakan selepas aksi Liga Super antara Terengganu FC (TFC) dan Kuching City FC di di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
-
-Menurutnya, The Cats ketika ini tidak mempunyai pilihan pemain yang mencukupi untuk melakukan penggiliran secara berkesan, memandangkan beberapa perlawanan memerlukan khidmat pemain utama.
-
-Keadaan itu turut menyaksikan pemain yang mengalami kecederaan masih perlu diturunkan bagi memenuhi keperluan pasukan.
-
-“Kami tidak mempunyai pemain-pemain terbaik untuk dirotasi kerana dalam sesetengah perlawanan, kami memerlukan pemain-pemain terbaik untuk beraksi.
-
-“Contohnya Shitembi, tetapi dia juga bermain dalam keadaan mengalami kecederaan,” katanya.
-
-Dalam aksi malam tadi, Kuching City tewas 3-2 di tangan Terengganu meskipun memimpin perlawanan 2-0 pada babak kedua.
-
-Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan bergaya terutama ketika beraksi di hadapan lautan penyokong sendiri. – TVS

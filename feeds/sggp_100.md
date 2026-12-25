@@ -62,6 +62,34 @@
 
 
 ---
+### ART协定：促进贸易稳定和加强国际合作
+
+*2026-12-25 07:30*
+
+据越通社报道，在越南共产党中央总书记、国家主席苏林与美国总统唐纳德·特朗普于12月15日签署关于结束越南与美国互惠、公平与平衡贸易协定（ART）谈判的联合声明后，国际专家和企业认为，这一结果开启了双边贸易关系更加稳定的前景，增添了合作机会，同时推动越南企业提高竞争力并更深度融入全球价值链。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/kinh-te-viet-nam-1586.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市吉莱港。图自越通社</em></p>
+
+新加坡尤索夫伊萨东南亚研究院（ISEAS）专家阮克江认为，ART可帮助越南维持对投资者，特别是美国及西方经济体高科技企业的吸引力，从而为参与价值链更高附加值环节创造条件。
+
+此外，更紧密的供应链合作将为越南企业带来长期利益。尽管在吸引外资方面取得许多成功，越南仍需有效将这一资金转化为国内工业能力。重点是发展私营经济部门，支持国内企业成为跨国集团供应商，同时提高法律环境的透明度和可预测性。
+
+越南欧洲商会（EuroCham Vietnam）前执行董事乔鲍·邦迪克认为，两国宣布结束ART谈判是积极进展，尽管协定具体内容仍待公布。
+
+他表示，重要前景是双边贸易关系将更稳定、更易预测，特别是在全球贸易多变的背景下。更清晰、稳定的关税政策将帮助越南出口企业降低风险、主动规划经营并巩固投资者信心。
+
+他还认为，ART与《越南—欧盟自由贸易协定》（EVFTA）有不同特点和范围，但仍带来自身利益，有助于加强越南国际贸易关系的稳定性。越南2027年主办亚太经合组织（APEC）峰会也是提高国际地位并扩大与伙伴经济合作的机会。
+
+乌拉圭Primero El Sur公司董事兼联合创始人卡里娜·冈萨雷斯·皮特齐克认为，ART谈判结果反映越南在世界经济中日益重要的地位，以及美国对越南在经济和战略层面的关注。
+
+她表示，扩大美国商品进入越南市场将增加竞争，要求国内企业推进创新创意、应用技术、现代化生产和多样化出口市场。这也是提高能力并更好利用国际一体化进程带来利益的机会。
+
+Primero El Sur联合创始人伊格纳西奥·克拉克认为，越美协议表明国际社会对越南日益增长的兴趣。高层代表团交流活动以及南方共同市场（MERCOSUR）与越南贸易谈判进展表明双方关系日益紧密，在多个领域开辟合作空间。
+
+標籤：ART协定、越美贸易协定、苏林、唐纳德·特朗普、全球价值链、越南欧洲商会、EVFTA、APEC 2027、西贡解放日报
+
+
+---
 ### 澜湄合作：将人民福祉置于置于头等优先地位
 
 *2026-12-25 06:46*
@@ -191,42 +219,6 @@ ADB驻越南首席经济学家裴明甲表示，越南需制定与风险情景�
 会上，中央书记处办公厅向2026年表现突出的集体和个人颁发三等劳动勋章、政府总理奖状、政府竞赛旗、中央书记处办公厅竞赛旗及办公厅主任奖状等荣誉，并启动2027年竞赛活动。
 
 標籤：越南、苏林、党中央总书记、国家主席、中央书记处办公厅、三等劳动勋章、政府总理奖状、政府竞赛旗.、中央书记处办公厅竞赛旗、党“十四大”《决议》
-
-
----
-### 国会主席陈青敏会见越南驻外大使和代表机构负责人
-
-*2026-12-24 19:55*
-
-据越通社报道，12月24日下午，国会主席陈青敏在国会大厦会见了越南驻外大使和代表机构负责人。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1097.jpg?w=800&ssl=1&quality=75"></div>
-
-陈青敏主席强调，越南的国际地位和威望达到前所未有的高度。过去一年，越南高层外交活动频繁，多国国家元首和领导人相继访越，越南党和国家领导人也积极开展对外交往。越南与各国伙伴的关系不断拓展、深化，合作质量持续提升。
-
-陈青敏主席表示，2026年，越南在促进经济增长、保持宏观经济稳定、控制通货膨胀、保障民生以及维护国防安全等方面取得重要成果，对外工作和国际一体化也取得突出成就。
-
-仅在2026年，国会就通过了62项法律和64项《决议》，及时破解体制机制障碍。针对外交领域，国会修订补充了《国际条约法》、《越南驻外代表机构法》和《国际协议法》，并颁布了2025年第十五届国会关于提高国际融入工作效率的特殊机制与政策决议的第250号《决议》。
-
-陈青敏主席强调，2027年是实施2026—2030年五年社经发展规划、实现两位数增长目标的第二年，也是越南承办亚太经合组织（APEC）领导人会议之年。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1-8148.jpg?w=800&ssl=1&quality=75"></div>
-
-国会主席陈青敏会见越南驻外大使和代表机构负责人。图自越通社
-
-陈青敏主席希望越南驻外大使和各代表机构负责人在今后一段时间重点落实好以下四项任务：
-
-一是坚持外交服务国家发展大局，切实服务社经发展，助力维护国防安全，巩固和增进越南与各国之间的政治互信。
-
-二是做好侨务工作，关心海外越南人的精神文化生活，重视越南语教学，保护和弘扬海外越南人社群的民族文化特色。
-
-三是继续加强议会外交，提升议会外交工作水平，推动越南国会与各国议会的合作关系发展，并积极研究在适当地点增设驻外代表机构。
-
-四是不断提升越南的国际威望，加强与驻在国政府的关系，巩固合作基础，使各驻外代表机构真正发挥桥梁作用，为越南高层领导人互访和工作访问做好组织协调与服务保障。
-
-此前，外交部常务副部长阮明羽在向陈青敏主席汇报工作时指出，议会外交是越南外交工作的重要支柱，能够充分发挥国会在政策制定以及推动落实国际承诺和协议方面的独特作用。第十六届国会越南友好议员小组的组建和完善，为各驻外代表机构拓展对外交往、加强与驻在国立法机构的合作创造了有利条件。
-
-標籤：越南、陈青敏、外交部、常务副部长、阮明羽、第十六届国会越南友好议员小组、2027年亚太经合组织（APEC）领导人会议、国会主席、越南驻外大使和代表机构负责人
 
 
 ---
@@ -406,13 +398,49 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 
 ---
+### 国会主席陈青敏会见越南驻外大使和代表机构负责人
+
+*2026-12-24 19:55*
+
+据越通社报道，12月24日下午，国会主席陈青敏在国会大厦会见了越南驻外大使和代表机构负责人。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1097.jpg?w=800&ssl=1&quality=75"></div>
+
+陈青敏主席强调，越南的国际地位和威望达到前所未有的高度。过去一年，越南高层外交活动频繁，多国国家元首和领导人相继访越，越南党和国家领导人也积极开展对外交往。越南与各国伙伴的关系不断拓展、深化，合作质量持续提升。
+
+陈青敏主席表示，2026年，越南在促进经济增长、保持宏观经济稳定、控制通货膨胀、保障民生以及维护国防安全等方面取得重要成果，对外工作和国际一体化也取得突出成就。
+
+仅在2026年，国会就通过了62项法律和64项《决议》，及时破解体制机制障碍。针对外交领域，国会修订补充了《国际条约法》、《越南驻外代表机构法》和《国际协议法》，并颁布了2025年第十五届国会关于提高国际融入工作效率的特殊机制与政策决议的第250号《决议》。
+
+陈青敏主席强调，2027年是实施2026—2030年五年社经发展规划、实现两位数增长目标的第二年，也是越南承办亚太经合组织（APEC）领导人会议之年。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1-8148.jpg?w=800&ssl=1&quality=75"></div>
+
+国会主席陈青敏会见越南驻外大使和代表机构负责人。图自越通社
+
+陈青敏主席希望越南驻外大使和各代表机构负责人在今后一段时间重点落实好以下四项任务：
+
+一是坚持外交服务国家发展大局，切实服务社经发展，助力维护国防安全，巩固和增进越南与各国之间的政治互信。
+
+二是做好侨务工作，关心海外越南人的精神文化生活，重视越南语教学，保护和弘扬海外越南人社群的民族文化特色。
+
+三是继续加强议会外交，提升议会外交工作水平，推动越南国会与各国议会的合作关系发展，并积极研究在适当地点增设驻外代表机构。
+
+四是不断提升越南的国际威望，加强与驻在国政府的关系，巩固合作基础，使各驻外代表机构真正发挥桥梁作用，为越南高层领导人互访和工作访问做好组织协调与服务保障。
+
+此前，外交部常务副部长阮明羽在向陈青敏主席汇报工作时指出，议会外交是越南外交工作的重要支柱，能够充分发挥国会在政策制定以及推动落实国际承诺和协议方面的独特作用。第十六届国会越南友好议员小组的组建和完善，为各驻外代表机构拓展对外交往、加强与驻在国立法机构的合作创造了有利条件。
+
+標籤：越南、陈青敏、外交部、常务副部长、阮明羽、第十六届国会越南友好议员小组、2027年亚太经合组织（APEC）领导人会议、国会主席、越南驻外大使和代表机构负责人
+
+
+---
 ### 巴基斯坦西北部一村庄发生爆炸 至少10人死亡
 
 *2026-12-24 19:40*
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -528,11 +556,11 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 开幕式上，市工商厅副厅长阮原方表示，City Sale活动于2026年12月18日至2027年2月5日在全市范围内举行，旨在刺激消费、协助企业销售商品，同时让市民和游客有机会以优惠价格选购优质产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9625-8669-9406.jpg&q=75"></div><p align="center"><em>12月24日上午，市人委会副主席张明辉武视察促销展位。图片：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9625-8669-9406.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月24日上午，市人委会副主席张明辉武视察促销展位。图片：黄雄</em></p>
 
 今年，城市名牌大促销活动在3个地点举行，分别为THISO Mall Sala购物中心（2026年12月18日至2027年1月3日）、SC VivoCity购物中心（2026年12月22日至2027年1月3日）及滨城地铁站（2026年12月24日至2027年1月5日）。重点促销商品包括时装、香水、化妆品、配饰及品牌高档产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9626-2050-1467.jpg&q=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9626-2050-1467.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
 
 12月24日中午，消费者选购各类促销商品。图片：黄雄
 
@@ -584,11 +612,11 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 陪同出席会议的有：党中央政治局委员、胡志明市市委书记陈留光，以及各位党中央委员：第七军区党委副书记、司令黎春世中将；林同省省委书记依·清河·尼埃·克（Y Thanh Hà Niê Kđăm）；西宁省省委书记阮文决；同奈市市委常务副书记、市人民议会主席孙玉幸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-trung-tuong-tran-vinh-ngoc-phat-bieu-ket-luan-hoi-nghi-7570-873.jpg&q=75"></div><p align="center"><em>陈荣玉中将在会上作总结发言。图：孟胜</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-trung-tuong-tran-vinh-ngoc-phat-bieu-ket-luan-hoi-nghi-7570-873.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陈荣玉中将在会上作总结发言。图：孟胜</em></p>
 
 第七军区党委书记、政委陈荣玉中将主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-img-0382-2584-8818-5613-8627.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-img-0382-2584-8818-5613-8627.jpg?w=800&ssl=1&quality=75"></div>
 
 阮仲义大将在会上发表指导讲话。图：孟胜
 
@@ -596,7 +624,7 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 与此同时，要建设廉洁、全面坚强、率先垂范的各级党委和党组织；加强检查监督，严格维护党的纪律。积极推进国际融入与国防对外工作；在科学研究、技术应用、革新创新及数字化转型中大力弘扬自力更生、自强不息精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-bi-thu-thanh-uy-tphcm-tran-luu-quang-va-lanh-dao-cac-tinh-du-hoi-nghi-6963-4562.jpg&q=75"></div><p align="center"><em>2-Bí thư Thành ủy TPHCM Trần Lưu Quang và lãnh đạo các tỉnh dự hội nghị.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-bi-thu-thanh-uy-tphcm-tran-luu-quang-va-lanh-dao-cac-tinh-du-hoi-nghi-6963-4562.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Bí thư Thành ủy TPHCM Trần Lưu Quang và lãnh đạo các tỉnh dự hội nghị.jpg</em></p>
 
 胡志明市市委书记陈留光及各省领导出席会议。图：孟胜
 
@@ -614,7 +642,7 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 胡志明市市委书记陈留光在会上发言时建议，第七军区党委领导和指导乡级军事党委进一步加强与地方党委、政府的协调配合，积极参与落实地方各项工作任务，为构建高效能、强效力、高效率的两级地方政府作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F3-dvd-4443-3277-1554-8481-9317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/3-dvd-4443-3277-1554-8481-9317.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市市委书记陈留光在会上发言。图：文明
 
@@ -636,11 +664,11 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 昨日买卖价格各下调100万元之后，1至5钱规格的SJC 99.99%金戒指价格也维持在每两1亿3030万至1亿3430万元。开盘前，DOJI金戒指挂牌价为每两1亿2980万至1亿3380万元，宝信明珠公司为1亿3000万至1亿3400万元，富贵集团为1亿3000万至1亿3350万元。昨日PNJ降幅最大，金戒指买卖价格各下调150万元，降至每两1亿2450万至1亿2900万元，卖出价比SJC金戒指低530万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/vang200926-7603-1112.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月23日上午，西贡金银宝石公司（SJC）将金条买入价和卖出价分别挂牌为每两1亿3050万和1亿3450万元。资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fvang200926-7603-1112.jpeg&q=75"></div><p align="center"><em>12月23日上午，西贡金银宝石公司（SJC）将金条买入价和卖出价分别挂牌为每两1亿3050万和1亿3450万元。资料图片</em></p>
 
 对于金条，开盘前，DOJI、PNJ和宝信孟海的挂牌价均为每两1亿3050万至1亿3450万元，宝信明珠和富贵的买入价则低50万元，为每两1亿3000万元。在胡志明市，媚红金店昨日收盘价为每两1亿3270万至1亿3420万元，买卖价格各下调100万元；该店买入价仍比SJC高220万元，卖出价低30万元，买卖价差仅为每两150万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/2312giavangsjc-2832-865.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2F2312giavangsjc-2832-865.jpeg&q=75"></div>
 
 西贡金银宝石公司（SJC）公布的黄金价格牌。截图
 
@@ -658,7 +686,7 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 此前，在第十二届越南新闻工作者协会执委会第一次会议上，已选举由15名同志组成的常务处、主席、3名副主席以及由9名同志组成的检查委员会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2F51uyvien-1417-8598-6112-9289.jpg&q=75"></div><p align="center"><em>在正式会议上，2026—2031年任期越南新闻工作者协会执委会51名委员亮相大会。图：杜忠</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/51uyvien-1417-8598-6112-9289.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在正式会议上，2026—2031年任期越南新闻工作者协会执委会51名委员亮相大会。图：杜忠</em></p>
 
 党中央委员、中央宣教部副部长、《人民报》总编辑、第十一届越南新闻工作者协会主席黎国明蝉联第十二届越南新闻工作者协会主席。
 
@@ -797,32 +825,6 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 在重组原属胡志明市越南祖国阵线委员会机关的退伍军人工作处基础上成立胡志明市退伍军人协会机关。胡志明市退伍军人协会主席担任机构首长，各位副主席担任副首长。
 
 標籤：胡志明市、市越南祖国阵线委员会常务处、市越南祖国阵线委员会、工作机构、胡志明市劳动联团机关、胡志明市农民协会机关、共青团胡志明市市委机关、胡志明市妇联会机关、胡志明市退伍军人协会机关、阮文得
-
-
----
-### 中文招聘需求飙升，薪资高出10%至40%
-
-*2026-12-24 16:49｜红昭*
-
-根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/kysu-262-8257jpg-6953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
-
-需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
-
-在北宁省，根据该省就业服务中心的统计，2026年前三个月，企业须招聘的近6万名劳动者中，约有1万个岗位要求具备外语能力，占17%，且以中文为主。这些岗位大多涉及工厂运营以及与企业负责人直接沟通。然而，由于多家工厂同时有招聘需求，劳动力供给难以满足用工要求。
-
-在生产、技术和商业领域，要求具备中文能力的岗位薪资比不要求外语的同等岗位高出10%至40%。
-
-收入差距在职场新人群体中尤为明显。在相同职务和工作年限下，要求具备中文能力的岗位，在经验不满一年群体中的薪资高出23%，在拥有1至3年经验群体中的薪资则高出20%。
-
-然而，随着工作年限增加，薪资优势有逐渐缩小的趋势。调查结果显示，外语能力需要与专业技能相结合，才能长期保持职业竞争优势。
-
-尽管招聘需求旺盛、薪酬待遇优厚，企业仍面临人力紧缺的难题。在接受调查的制造业、物流及进出口企业中，近45%认为懂中文的人员难招或极难招，而仅8%认为相对容易招聘。
-
-企业面临的挑战在于，找到既具备外语能力又符合专业要求的人员。
-
-標籤：中文招聘、薪资、JobOKO、薪资与招聘市场报告、外商直接投资、FDI、北宁、海防、太原、日语
 
 
 ---
@@ -1800,7 +1802,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1902,13 +1904,13 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
 <div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
@@ -1936,7 +1938,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报导，新绛县应急管理局24日通报称，当地时间12月23日22时10分左右，中国山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡，5名工人失联、1名工人轻伤。现场救援、医疗救治正在进行，事故原因正在进一步调查中。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：山西新绛、化工厂爆炸
 
@@ -2012,7 +2014,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
@@ -2024,7 +2026,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
@@ -2088,7 +2090,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
 
@@ -2166,7 +2168,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：塞尔维亚、军工厂爆炸、遇难人数、贝尔格莱德、巴里奇地区、“第一火花”军工厂、西贡解放日报
 
@@ -2338,7 +2340,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 土耳其灾害和紧急情况管理局12月20日说，土耳其东部凡省当地时间12月20日零时36分发生5.7级地震。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：土耳其、东部、地震、凡省穆拉迪耶县
 
@@ -2374,7 +2376,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：朝鲜、朝鲜劳动党、第九届中央委员会、第三次扩大全会、平壤、金正恩、朝鲜劳动党总书记、国务委员长、全会召开、会议议程
 
@@ -2572,13 +2574,39 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
+### 中文招聘需求飙升，薪资高出10%至40%
+
+*2026-12-24 16:49｜红昭*
+
+根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/kysu-262-8257jpg-6953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
+
+需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
+
+在北宁省，根据该省就业服务中心的统计，2026年前三个月，企业须招聘的近6万名劳动者中，约有1万个岗位要求具备外语能力，占17%，且以中文为主。这些岗位大多涉及工厂运营以及与企业负责人直接沟通。然而，由于多家工厂同时有招聘需求，劳动力供给难以满足用工要求。
+
+在生产、技术和商业领域，要求具备中文能力的岗位薪资比不要求外语的同等岗位高出10%至40%。
+
+收入差距在职场新人群体中尤为明显。在相同职务和工作年限下，要求具备中文能力的岗位，在经验不满一年群体中的薪资高出23%，在拥有1至3年经验群体中的薪资则高出20%。
+
+然而，随着工作年限增加，薪资优势有逐渐缩小的趋势。调查结果显示，外语能力需要与专业技能相结合，才能长期保持职业竞争优势。
+
+尽管招聘需求旺盛、薪酬待遇优厚，企业仍面临人力紧缺的难题。在接受调查的制造业、物流及进出口企业中，近45%认为懂中文的人员难招或极难招，而仅8%认为相对容易招聘。
+
+企业面临的挑战在于，找到既具备外语能力又符合专业要求的人员。
+
+標籤：中文招聘、薪资、JobOKO、薪资与招聘市场报告、外商直接投资、FDI、北宁、海防、太原、日语
+
+
+---
 ### 地铁1号线列车上一充电宝突发起火
 
 *2026-12-24 15:26｜国雄*
 
 12月24日下午，胡志明市1号都市铁路一成员有限责任公司（HURC）副经理文氏友心表示，同日上午，当地铁1号线列车正从滨城站驶向市立大剧院站途中，一名乘客随身携带的充电宝突然起火。见状，列车随车安保人员与车站工作人员迅速协同处置，险情得到及时控制，未对线路正常运营造成影响。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/24-pin-9489-edit-2227-3052-9615.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>起火燃烧的充电宝。图：HURC提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F24-pin-9489-edit-2227-3052-9615.jpg&q=75"></div><p align="center"><em>起火燃烧的充电宝。图：HURC提供</em></p>
 
 据胡志明市1号都市铁路一成员有限责任公司（HURC）通报，事故发生后，随车安保力量与车站工作人员立即启动应急处置措施，第一时间控制住火情，所幸未影响列车正常行车。全体乘客、列车设备及车站基础设施均安全无恙。
 
@@ -2819,27 +2847,3 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 居住在富利坊的阮明珠表示：“今年教堂的主题造景和圣诞树装饰得非常绚丽夺目。天气凉爽，现场又热闹，让我们一家人度过了一个温馨的夜晚，一起逛街、拍照留念。”
 
 標籤：胡志明市、圣诞节、圣诞灯饰、圣诞树、圣母大教堂、莫司儒教堂、禄兴教堂、巴地主教座堂、巴地坊、守油一坊
-
-
----
-### 六部法律将于2027年1月1日起生效：简化程序、提升管理效能
-
-*2026-12-23 23:00*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/potal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图自越通社</em></p>
-
-据越通社报道，自2027年1月1日起，越南六部重要法律正式生效实施，旨在推进分权授权、简化行政审批程序并提升国家管理效能，包括：《公证法若干条款修改补充法》、《法律援助法若干条款修改补充法》、《宗教信仰法》、《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》、《企业所得税法、非农业用地使用税法、个人所得税法若干条款修改补充法》以及《国家预算法》，旨在推进分权授权、简化行政审批程序并提升国家管理效能。
-
-《公证法若干条款修改补充法》推进公证国家管理领域的分权授权，以契合两级地方政府组织模式。关于公证手续与档案的规定朝着简化方向修订，加强在受理材料和处理公证申请过程中的数据开发与利用。
-
-《法律援助法若干条款修改补充法》扩大了受助人群范围，加强分级管理，调动社会资源并推进数字化转型，有助于保障人权和公民权利。根据该法，享受法律援助的对象还包括依据越南缔结或参加的国际条约有资格获得法律援助的外国人。
-
-《宗教信仰法》旨在保障每个人的信仰和宗教自由权，适应两级地方政府模式，满足数字化转型与国际融入的要求。该法规定，组织和个人在网络空间开展信仰和宗教活动时，须向国家主管机关履行通报、登记或申请手续并遵守法律规定。
-
-《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》削减40项行政审批程序、简化12项行政审批程序、取消40项经营条件；同时将原属农业与环境部权限的24项行政审批程序下放给省级人委会主席执行。值得注意的是，该法将植物保护药剂登记证的有效期从5年延长至10年。
-
-《企业所得税法、非农业用地使用税法和个人所得税法若干条款修改补充法》规定，中小企业自首次取得企业登记证之日起，免缴企业所得税3年。自2027纳税年度起，企业自主选择计税方式的年营业收入门槛由30亿越盾提高至100亿越盾。自2027年7月1日起，撂荒土地按0.2%的税率征税，且不设税额上限；获批分期投资项目的用地适用0.03%的税率。
-
-《国家预算法》将取代现行的《国家预算法》和《公共投资法》。该法的根本创新在于整合国家预算与公共投资相关法律规定，确保公共财政资源管理、分配与使用的统一性；同时继续推进分级授权，增强地方在预算管理与调控中的主动性。
-
-標籤：越南法律、2027年1月1日起生效法律、分权授权、简化行政审批程序、国家管理、公证法、法律援助法、宗教信仰法、企业所得税法、非农业用地使用税法

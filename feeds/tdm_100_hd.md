@@ -1,16 +1,14 @@
-### 聖誕節料微雨北風增強夜間降溫
+### 今晚起降溫 週末至下週初天氣寒冷乾燥
 
-*2026-12-24 18:33｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-25 08:02｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46c21f5476038964058f0596bf8b8e58.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf61a9f466105472e35be9b7dc275d50.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e0d4a925da47ef5388e8fc6b29a8a75.jpg&q=75"></div>
+(澳門電台消息) 氣象局表示，今日 (25日)聖誕節有幾陣微雨，晚間氣溫下降，最低溫約 13℃，明日天色好轉，天氣寒冷。
 
-(澳門電台消息) 氣象局預料一股冬季季風將於聖誕節 (25日)初時抵達廣東沿岸，屆時本澳有幾陣微雨，隨後北風將會增強，最高氣溫約為 19℃，當晚氣溫開始下降至最低約 13℃，晚上 8時至午夜零時，內港一帶會因天文潮而出現輕微水浸。當局預料週六至下週一 (26至 28日)天氣寒冷及極為乾燥，最低溫降至 8℃，體感溫度會較實際溫度更低，呼籲市民留意天氣變化，注意保暖。
+氣象局預料，明日至下週一天氣寒冷及極為乾燥，後日 (27日)最低溫降至 8℃，體感溫度會較實際溫度更低，呼籲市民留意天氣變化，注意保暖。展望下週中期雲量增多和有幾陣微雨，氣溫回升。(曾雪菲 鄭家賜)
 
-展望下週中期冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。 (郭錦冰 雷翠雲)
-
-音頻: 氣象局氣象技術員梁婉琪講述天氣預測
+音頻：氣象局氣象技術員潘知行講述天氣
 
 
 ---
@@ -25,6 +23,58 @@
 (澳門電台消息) 有《澳門講場》聽眾反映開通無耐嘅東北大馬路空中走廊，環境唔錯，但疑似有狗主帶狗狗在空中走廊隨處便溺!? 特派員在現場有發現......
 
 請點擊連結收看： https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all
+
+
+---
+### 日本神奈川4.3級地震 東京震感明顯
+
+*2026-12-25 08:29｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0add28bf44c5a16d8761cc5bfd0845a8.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 日本神奈川縣東部早上發生 4.3級地震，至今沒有傷亡或損毀報告，東京震感明顯。 地震發生於當地早上約 8時，日本氣象廳稱，震源深度約 100公里。(鄭家賜 曾雪菲)
+
+
+---
+### 民主剛果暴雨成災釀115人死亡
+
+*2026-12-25 07:58｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ef4de81d5536d5ba8031d1e09e48e13.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e520f443ac6d7286a3e2b1d68de4961.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 剛果民主共和國首都金沙薩因暴雨引發洪災，已造成 115人死亡，另有 12人失蹤。
+
+金沙薩省自當地週一 (21日)起連續降暴雨至週三晚，多個街區道路受浸，有車輛被洪水沖走。政府表示，災情仍持續，因建築物倒塌和洪水氾濫造成的死亡人數字可能上升。
+
+剛果民主共和國氣象部門稱，受厄爾尼諾氣候現象影響，金沙薩及南部地區的降雨量高於正常水平，情況可能持續至明年 (2027年) 3月。(曾雪菲 鄭家賜)
+
+
+---
+### 俄烏指控對方違反節日停火規定
+
+*2026-12-25 07:52｜澳廣視 TDM（澳門廣播電視）*
+
+俄羅斯和烏克蘭節日分階段停火的首日，雙方都指控對方在前線違反停火規定，但未有大規模空襲。俄羅斯總統普京指，停火協議基本得到遵守；烏克蘭總統澤連斯基就表示，美國為了監察停火，設立了通訊渠道。
+
+在烏克蘭南部扎波羅熱，一批前線烏軍士兵當地周四享用平安夜晚餐，有士兵形容停火可以令他們暫時鬆一口氣。
+
+烏克蘭士兵洛基：“對前線的士兵來說，停火像一口新鮮空氣，這是一個能躺下來、在正常溫暖的條件下睡覺的機會，不必在空襲警報響起、制導炸彈飛來時起床，（空襲來臨時）他們會到避難所，有些人甚至在地窖或掩體裡過夜。這是一個能像正常人一樣的機會，就像在和平時期一樣。”
+
+在俄羅斯首都莫斯科，街頭佈滿聖誕裝飾，有居民希望短暫的停火標誌著戰事結束的開始。
+
+莫斯科居民：“無論如何，我認為無論是什麼樣的停戰，短暫的還是長久的，停戰終究是好事。我希望，也願意相信，這標誌著衝突結束的開始。”
+
+俄烏早前同意在西方聖誕節、元旦以及東正教聖誕節實施三輪停火，每輪四十八小時。
+
+烏克蘭總統澤連斯基指，首日停火生效後，俄羅斯沒有發動大規模空襲，但俄軍在前線用無人機和火炮攻擊，造成死傷，違反停火規定。他又透露美國為了監察停火，設立了通訊渠道。
+
+俄羅斯國防部通報，俄軍自停火首日零時1分起按規定駐守在戰線及陣地，但烏軍繼續炮擊俄軍陣地並實施無人機攻擊，俄方共記錄了346宗烏軍違反停火規定的行為。
+
+俄羅斯總統普京亦指，停火協議基本得到遵守，即使存在一些輕微違規行為，亦無造成重大後果。對於澤連斯基早前提議一直停火到東正教聖誕節，普京表示，沒有收到任何有關不間斷停火的提議。
+
+而歐洲領導人支持澤連斯基的建議，歐盟委員會主席馮德萊恩、法國、德國及英國等領導人形容，這是邁向更持久和平的獨特機遇。
 
 
 ---
@@ -140,9 +190,9 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 23:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66f248202d72bebeced91c2fb4688fee.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/66f248202d72bebeced91c2fb4688fee.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38df8f7512ea4da1e1c1a0d5bcdafa41.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38df8f7512ea4da1e1c1a0d5bcdafa41.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警在新口岸區揭發非法旅館，經旅遊局調查證實非法提供住宿，已即時查封。警方在涉事單位內截獲 5名內地男女，5人均稱透過不知名人士介紹入住，日租約 120至 350港元不等。
 
@@ -180,15 +230,15 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 22:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/da7cbb7330fa5de5dff4559e5fe7850c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fda7cbb7330fa5de5dff4559e5fe7850c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4f3bd5c7a6765d329526ed575fc681f9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f3bd5c7a6765d329526ed575fc681f9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bedeb35902f945f6c65a1e415162b167.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbedeb35902f945f6c65a1e415162b167.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4bee49aea42a4f029610290caf3ca76f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4bee49aea42a4f029610290caf3ca76f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dc7efb80eea5a51244db431e779d668a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdc7efb80eea5a51244db431e779d668a.jpg&q=75"></div>
 
 (澳門電台消息) 天主教澳門教區在平安夜舉行多場子夜彌撒，其中在主教座堂，粵語彌撒儀式由教區主教李斌生主持，現場座無虛席。
 
@@ -200,7 +250,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 22:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fdc9de3d3f22e550d077e179b472f995.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffdc9de3d3f22e550d077e179b472f995.jpg&q=75"></div>
 
 (澳門電台消息) 俄烏首階段節日停火生效不久，雙方互相指摘對方違規。
 
@@ -214,7 +264,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 21:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/00934a76971310d0b427dcd74080ec3c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00934a76971310d0b427dcd74080ec3c.jpg&q=75"></div>
 
 (澳門電台消息) 今日 (24日)是平安夜，治安警公布，截至晚上 9時，有 12.1萬人次旅客入境，主要經關閘口岸、橫琴口岸和港珠澳大橋口岸通關，出境旅客則約 10.3萬人次。
 
@@ -226,13 +276,13 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 20:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff98ea3e788ad5ba673ba530086d9491e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f98ea3e788ad5ba673ba530086d9491e.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdcda063fc9ae52c9e3274328ae16a1e4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dcda063fc9ae52c9e3274328ae16a1e4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e3c874e7d20d0ec5490eaaafea17e25.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e3c874e7d20d0ec5490eaaafea17e25.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ab4d61870fdea6e9f18832fe193543.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d9ab4d61870fdea6e9f18832fe193543.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) “2026歡樂佳音平安夜” 晚會在大三巴舉行，由晚上 8時起一連 4小時演出包括詩歌獻唱、舞蹈和音樂劇等，吸引大批市民和旅客坐滿牌坊梯級觀賞。
 
@@ -545,6 +595,22 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 (澳門電台消息) 巴基斯坦西北部開伯爾普什圖省發生自殺式爆炸襲擊，至今造成 18人死亡、 50多人受傷。
 
 事發於當地週四 (24日)，警方稱，爆炸發生在開伯爾地區巴拉鎮的 1個葬禮現場，1名自殺式襲擊者引爆身上的炸彈背心，數十人紛紛爭相逃命，救援人員將傷者送往附近的醫院接受治療，當地的醫療機構亦進入緊急狀態。巴基斯坦總統扎爾達里和總理夏巴茲分別發表聲明，強烈譴責今次襲擊事件，夏巴茲要求有關部門全力救治傷者，並對事件展開全面調查。目前尚無組織承認責任。(蔡宛凌 林智文)
+
+
+---
+### 聖誕節料微雨北風增強夜間降溫
+
+*2026-12-24 18:33｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/46c21f5476038964058f0596bf8b8e58.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e0d4a925da47ef5388e8fc6b29a8a75.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 氣象局預料一股冬季季風將於聖誕節 (25日)初時抵達廣東沿岸，屆時本澳有幾陣微雨，隨後北風將會增強，最高氣溫約為 19℃，當晚氣溫開始下降至最低約 13℃，晚上 8時至午夜零時，內港一帶會因天文潮而出現輕微水浸。當局預料週六至下週一 (26至 28日)天氣寒冷及極為乾燥，最低溫降至 8℃，體感溫度會較實際溫度更低，呼籲市民留意天氣變化，注意保暖。
+
+展望下週中期冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。 (郭錦冰 雷翠雲)
+
+音頻: 氣象局氣象技術員梁婉琪講述天氣預測
 
 
 ---
@@ -1473,51 +1539,3 @@ SpaceX創辦人馬斯克在社交平台表示，回收的飛船與助推器均�
 美國太空總署也發文祝賀，指能夠快速重複使用的發射系統，有潛力改變太空探索的規模、頻率及成本，期待持續與SpaceX合作，開發載人登月系統。
 
 “星艦”是美國太空總署阿耳忒彌斯登月計劃的重要載具，接下來還要完成在軌燃料轉移、太空船對接及無人登月示範等任務，為最快2028年實現載人重返月球的目標鋪路。
-
-
----
-### 公建局常態化實施暴雨應急渠務工作
-
-*2026-12-23 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-公共建設局表示，已常態化實施全年暴雨應急渠務工作，確保在突發強降雨下能迅速派員應對，疏導積水。
-
-公共建設局表示，本月曾罕見發出紅色暴雨警告信號。面對極端天氣常態化的挑戰，局方已常態化實施全年暴雨應急渠務工作，時刻保持戒備，確保在突發強降雨下能迅速派員應對，疏導積水，亦已持續開展渠道巡查及清疏工作，並先後完成多個主要旅遊景點及人流密集等區域的清疏工作，涵蓋大三巴、媽閣廟等。
-
-當局亦將密切留意節慶期間及天氣變化下的渠網運作情況，動態調整巡查及應急安排，並與相關部門保持緊密協調。公建局呼籲大眾共同愛護公共渠網，切勿將垃圾、油脂或雜物倒入雨水井及公共渠道。
-
-
----
-### 債券通“南向通”正式輻射澳門債券市場
-
-*2026-12-23 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-債券通“南向通”正式輻射澳門債券市場，成為香港以外的首個境外市場。金融管理局表示，相關安排可進一步拓寬澳門債券市場投資者基礎等。
-
-債券通“南向通”即日起正式輻射澳門債券市場。金融管理局表示，澳門成為香港以外首個被債券通“南向通”基礎設施模式覆蓋的境外市場。相關安排讓內地合資格機構投資者可透過現有債券通“南向通”渠道及港澳兩地中央證券託管系統聯網機制，直接參與澳門債券市場，進一步拓寬澳門債券市場投資者基礎，提升二級市場活躍度的同時，為內地資金境外資產配置提供新選擇。
-
-金融管理局表示，下一階段，澳門將以債券通“南向通”輻射澳門為新起點，進一步發揮中國與葡語國家“精準聯繫人”的橋樑作用，從豐富債券產品供給、完善金融基礎設施等方面，鞏固“中葡金融服務平台”功能，為國家高水平對外開放及人民幣國際化貢獻澳門所長。
-
-
----
-### 本澳居民疑墮網上投資騙局失逾45萬
-
-*2026-12-23 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-一名本澳女居民懷疑墮入網上投資騙局，損失超過45萬港元。
-
-司警發言人何家榮：“在某社交平台認識一名人士，其後兩人發展成為情侶，但一直只在網上聊天，沒有見過面。期間對方表示自己有做黃金買賣，亦有意要事主學習投資，要事主下載一個名為上海黃金交易所的應用程式，以及報知密碼給事主。事主在下載手機程式後，有5至6次按對方指示，到香港不同的櫃員機，將合共45萬3千港元存入指定戶口。”
-
-另外，司警接獲多宗詐騙案舉報，包括滲漏水維修和“猜猜我是誰”案等，其中假冒抖音客服詐騙，5人合共損失近30萬元。
-
-
----
-### 北美冰球：小鴨 3-1 黃金騎士
-
-*2026-12-23 19:00｜澳廣視 TDM（澳門廣播電視）*
-
-北美職業冰球聯賽，安納海姆小鴨主場3比1，擊敗維加斯黃金騎士，低對手兩位，排在太平洋分區第四。
-
-綠衫的小鴨前兩場作客皆落敗，聖誕假期前最後一場比賽，回到主場迎戰黃金騎士重拾氣勢，哥迪亞找到“私家路”，為主隊打開紀錄，22歲的哥迪亞，上月射入20球，創下隊史單月紀錄，這位射手之後接應隊友助攻，再有進帳，攻入今季第31個入球，暫時排在射手榜第二，黃金騎士近六場輸了四場，這支上屆總決賽亞軍，憑著人數上優勢，由靴特爾混戰中撞入，完首節前追回1比2，黃金騎士門將夏特，今場已經盡了力，作出27次撲救，第二節力保不失，不過尾段放手一搏，放棄門將位置全軍壓上，卻被小鴨有機可乘，卡爾臣射入空門，帶領球隊贏3比1，低黃金騎士兩位，排在太平洋分區第四。
-
-至於白衫的國王以一場大勝提前慶祝聖誕，這支太平洋分區第六的球隊，作客中央分區榜首的荒野反而有驚喜，今場三次多打少的機會全部把握到，其中甘柏今季第二次完成帽子戲法，帶領國王大勝9比3，創下球隊超過十年以來，單場最高入球紀錄。
