@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T14:18:05+00:00</updated>
+  <updated>2026-12-25T15:33:54+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9m2201g30l7o</id>
+    <title>Technology must never eclipse light of humanity, King says in Christmas broadcast</title>
+    <updated>2026-12-25T15:33:54+00:00</updated>
+    <content type="html"><![CDATA[<p>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9m2201g30l7o"/>
+    <summary>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.</summary>
+    <published>2026-12-25T15:33:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cmjrr240nz4wo</id>
+    <title>Watch: The King's Christmas message in full</title>
+    <updated>2026-12-25T15:10:04+00:00</updated>
+    <content type="html"><![CDATA[<p>King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cmjrr240nz4wo"/>
+    <summary>King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.</summary>
+    <published>2026-12-25T15:10:04+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
     <title>Camilla misses traditional service at Sandringham due to flu</title>
@@ -19,16 +39,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
     <summary>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.</summary>
     <published>2026-12-25T14:18:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c6wyyded9k8vo</id>
-    <title>Watch: Royals attend Christmas Day church service without Queen Camilla</title>
-    <updated>2026-12-25T12:35:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c6wyyded9k8vo"/>
-    <summary>Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.</summary>
-    <published>2026-12-25T12:35:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6eww2r589vzo</id>
@@ -49,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"/>
     <summary>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</summary>
     <published>2026-12-25T14:01:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
-    <title>UK records its mildest Christmas Day morning on record</title>
-    <updated>2026-12-25T10:48:04+00:00</updated>
-    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
-    <summary>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains</summary>
-    <published>2026-12-25T10:48:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
@@ -141,6 +141,16 @@
     <published>2026-12-25T00:02:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
+    <title>UK records its mildest Christmas Day morning on record</title>
+    <updated>2026-12-25T10:48:04+00:00</updated>
+    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
+    <summary>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains</summary>
+    <published>2026-12-25T10:48:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/crgjj73p2pvvo</id>
     <title>Ignore talk of a divided society, Archbishop of Canterbury says</title>
     <updated>2026-12-25T12:09:34+00:00</updated>
@@ -161,24 +171,14 @@
     <published>2026-12-25T12:23:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy00nllz017o</id>
-    <title>Hundreds brave wintery waters for Christmas Day dips</title>
-    <updated>2026-12-25T12:21:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
+    <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
+    <title>US storms leave over 200,000 without power and travel disrupted on Christmas Day</title>
+    <updated>2026-12-25T13:26:26+00:00</updated>
+    <content type="html"><![CDATA[<p>About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy00nllz017o"/>
-    <summary>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.</summary>
-    <published>2026-12-25T12:21:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
-    <title>Storms bring flight chaos and flood warnings to US</title>
-    <updated>2026-12-25T01:21:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o"/>
-    <summary>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</summary>
-    <published>2026-12-25T01:21:15+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
+    <summary>About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.</summary>
+    <published>2026-12-25T13:26:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>

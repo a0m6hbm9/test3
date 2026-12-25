@@ -288,34 +288,6 @@ Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu li
 
 
 ---
-### Kesetiaan kepada raja dan negara perlu atasi kepentingan politik - Penganalisis
-
-*2026-12-24 14:46｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F01%2FPIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg&q=75"></div>
-
-KUALA LUMPUR, 24 Dis: Prinsip Kesetiaan kepada Raja dan Negara perlu terus menjadi pegangan setiap pemimpin serta parti politik khususnya ketika Malaysia berdepan perkembangan yang memerlukan kebijaksanaan selain kematangan kepimpinan demi menjamin kestabilan.
-
-Penganalisis Politik dan Perunding Media Datuk Anbumani Balan berkata titah Yang di-Pertuan Agong Sultan Ibrahim mengenai kepentingan kestabilan Malaysia serta kesinambungan pentadbiran perlu difahami dalam konteks tanggungjawab bersama untuk memelihara kedaulatan institusi negara.
-
-Beliau berkata kesetiaan kepada Raja dan Negara bukan sekadar ungkapan dalam Rukun Negara sebaliknya ialah prinsip asas yang perlu diterjemahkan melalui tindakan, sikap serta tanggungjawab setiap individu khususnya ketika berdepan krisis politik.
-
-“Kesetiaan kepada Raja dan Negara tidak seharusnya bersifat selektif atau dipengaruhi kepentingan politik… Yang di-Pertuan Agong ialah institusi berperlembagaan yang perlu dihormati oleh semua pihak.
-
-“Apabila Seri Paduka Baginda menyampaikan titah berkaitan kestabilan negara, semua pemimpin perlu mengambil perhatian dan menilai tanggungjawab masing-masing terhadap kepentingan rakyat serta negara… ini bukan kali pertama negara berhadapan dengan situasi seperti ini,” menurutnya dalam kenyataan hari ini.
-
-Anbumani mengulas titah Seri Paduka Baginda hari ini agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal sehingga tamat tempoh ditetapkan.
-
-Beliau berkata dalam sistem demokrasi berparlimen, perbezaan pandangan dan persaingan politik ialah perkara biasa namun ia tidak seharusnya menyebabkan prinsip kesetiaan kepada institusi Raja-Raja Melayu serta kepentingan negara diketepikan.
-
-Menyentuh mengenai perkembangan politik semasa susulan keputusan Barisan Nasional menarik sokongan terhadap Kerajaan Perpaduan, Anbumani berkata semua pihak perlu membezakan antara pendirian politik parti dengan tanggungjawab yang lebih besar terhadap negara.
-
-Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ruang muhasabah kepada semua pemimpin untuk mengamalkan politik yang lebih matang, berhemah dan bertanggungjawab.
-
-“Raja dan negara adalah asas penyatuan rakyat Malaysia… kita mungkin berbeza dari segi kaum, agama, ideologi dan fahaman politik tetapi kesetiaan kepada Raja dan Negara perlu menyatukan kita,” katanya. -TVS
-
-
----
 ### 砂元首：公仆须坚守廉正 提升行政效率
 
 *2026-12-24 10:36｜Wee Sing Chia*

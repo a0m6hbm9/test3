@@ -1,16 +1,24 @@
+### Technology must never eclipse light of humanity, King says in Christmas broadcast
+
+*2026-12-25 15:33*
+
+This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+
+
+---
+### Watch: The King's Christmas message in full
+
+*2026-12-25 15:10*
+
+King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
+
+
+---
 ### Camilla misses traditional service at Sandringham due to flu
 
 *2026-12-25 14:18*
 
 Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
-
-
----
-### Watch: Royals attend Christmas Day church service without Queen Camilla
-
-*2026-12-25 12:35*
-
-Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.
 
 
 ---
@@ -27,14 +35,6 @@ Both sides accused each other of violations but neither reported major strikes o
 *2026-12-25 14:01*
 
 Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
-
-
----
-### UK records its mildest Christmas Day morning on record
-
-*2026-12-25 10:48*
-
-After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
 
 
 ---
@@ -102,6 +102,14 @@ Could sudden change come more quickly than anyone thinks, asks the BBC's world a
 
 
 ---
+### UK records its mildest Christmas Day morning on record
+
+*2026-12-25 10:48*
+
+After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+
+
+---
 ### Ignore talk of a divided society, Archbishop of Canterbury says
 
 *2026-12-25 12:09*
@@ -118,19 +126,11 @@ The victim was declared dead at the property in the Springfield area on Christma
 
 
 ---
-### Hundreds brave wintery waters for Christmas Day dips
+### US storms leave over 200,000 without power and travel disrupted on Christmas Day
 
-*2026-12-25 12:21*
+*2026-12-25 13:26*
 
-Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
-
-
----
-### Storms bring flight chaos and flood warnings to US
-
-*2026-12-25 01:21*
-
-Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.
 
 
 ---

@@ -1,3 +1,59 @@
+### 特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制”
+
+*2026-12-25 15:34｜古莉*
+
+针对美国国会几乎全票通过管制芯片出口中国的重要法案，特朗普总统周四表示，尽管他对该法案有保留，且面临北京的反制威胁，但他不会对这个标志性法案动用总统否决权。
+
+发表时间： 25/12/2026 - 16:34
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园向媒体记者发表讲话。路透社/内森·霍华德</em></p>
+
+2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园向媒体记者发表讲话。路透社/内森·霍华德 © Nathan Howard / Reuters
+
+唐纳德-特朗普周四在接受美国全国广播公司新闻网（NBC News）电话采访时表示：“我认为这是一项可能会引发很多问题的法案，但我会将其签署成法”。他补充道，“我不会动用否决权”。
+
+特朗普在佛罗里达州海湖庄园接受记者采访时表示，他将于周四晚阅读法案文本，并随后立即签署。
+
+该法案大幅收紧了中国获取美国芯片以及来自其他国家的某些关键技术的限制，已于周一在美国众议院获得两党议员几乎全票通过，此前一天也在参议院以绝对多数获得通过。
+
+中国强烈反对这项由美国国会推动的立法，认为该法案违背了唐纳德·特朗普与中国国家主席习近平达成的共识。
+
+中国周五承诺将对唐纳德·特朗普即将颁布的美国新芯片出口管制措施采取反制措施，并警告称，这些措施的实施将导致全球供应链陷入“混乱”。
+
+中国商务部在一份声明中警告称，届时美国将须为此承担“全部责任”，并谴责该立法“严重损害”了其他国家的主权。
+
+法新社说，中国企业原本就已基本被剥夺了直接获取美国尖端技术的渠道，如今可能还将被切断与海外数据中心的连接。此外，它们可能还不得不放弃荷兰巨头ASML等公司生产的战略性设备——这些设备对于制造高性能芯片至关重要。
+
+这些限制措施可能会重新激化美中之间的紧张关系，尽管双方刚刚达成协议，将关税“停火”期再延长六个月，至2027年7月10日。
+
+中国外交部发言人郭嘉昆周五在例行记者会上表示，有关芯片出口的立法“严重损害了双边关系”。他强调，“如果美国这项立法付诸实施，势必将给国际生产和供应链带来严重动荡和混乱。美国必须对此承担全部责任”。
+
+当晚，中国商务部在声明中进一步强调：“中国必将采取坚决的反制措施，坚定捍卫国家主权、安全和发展利益。”
+
+唐纳德·特朗普长期以来对限制芯片出口持保留态度。
+
+周四早些时候，他在致《华尔街日报》的一封信中再次表示，该法案“可能会引发一场大规模的贸易战，甚至更糟”。
+
+不过，这位共和党总统坚持表示，他仍打算继续向国外出售技术水平较低的半导体。
+
+自唐纳德·特朗普开启第二个任期以来，北京与华盛顿之间的关系便波折不断。
+
+2025年4月，两国爆发了贸易战，双方相互加征的关税最终超过了100%。
+
+北京和华盛顿于去年10月达成停火协议，暂停征收部分附加关税。
+
+除了中国之外，美国关于芯片出口的新立法也令欧洲感到担忧，因为该法案中的一项条款要求美国的盟友实施类似的限制，并可能引发报复性措施。
+
+在美籍芯片巨头英伟达（Nvidia）丑闻的冲击下，美国国会对收紧限制措施的支持力度进一步增强。
+
+该公司首席执行官黄仁勋曾与新加坡Megaspeed公司前高管黄爱丽丝保持恋爱关系，而美国官员怀疑黄爱丽丝与中国情报机构有联系。
+
+该事件凸显了美国出口管制机制的漏洞，尽管此前已有相关限制措施，但中国企业仍能获得英伟达的尖端芯片。
+
+標籤：美国、中国、芯片、国际
+
+
+---
 ### 教皇良十四在祝福“城市与世界”前夜祈祷“圣诞和平”
 
 *2026-12-25 14:42｜更新：2026-12-25 14:43｜古莉*
@@ -26,7 +82,7 @@
 
 *2026-12-25 13:07｜更新：2026-12-25 13:11｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 14:07
 
@@ -74,7 +130,7 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 11:07｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 12:07
 
@@ -214,7 +270,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 11:27 更改时间： 25/12/2026 - 13:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
 
 目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。 © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -245,38 +301,6 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 2012年至2026年底，世界卫生组织共收到全球2649例MERS病例和967例死亡报告。
 
 標籤：中国、医疗卫生、国际
-
-
----
-### 圣诞玩具：中国依旧主导法国市场
-
-*2026-12-25 08:40｜更新：2026-12-25 12:37｜夏榕*
-
-法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。
-
-发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
-
-Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
-
-这篇报道开头写道，拼图、娃娃以及各类拼装和桌面游戏并未受经济危机影响：2025年玩具销量创下纪录，使法国成为欧洲最具活力的市场。「在消费者对授权IP、收藏和拼装类玩具的强烈热情带动下，游戏和玩具市场经历了非同寻常的一年」，Circana咨询公司全球玩具市场专家弗雷德里克·图特（Frédérique Tutt）在一份介绍「2025年法国游戏和玩具市场创纪录增长」的新闻公报中评论道。该公报于今年一月发布。
-
-此外，「大儿童」（kidultes）市场，即12岁以上的青少年和成年人群体，也大获成功。
-
-自新冠疫情以来，该行业几乎持续增长。根据Circana应行业制造商和专业零售商要求提供的最新数据，2026年该市场规模预计将突破50亿欧元：11月初的销售额同比增长11%，两年增长22%。这一势头能否在圣诞季得到延续仍有待观察，圣诞季占全年营业额的43%。
-
-报道认为，在这些令人振奋的数字背后，是一个不那么光鲜的现实：一个正受到亚洲制造商竞争冲击的脆弱产业。「法国制造」如今仅剩4700名从业人员。这一数字近年来保持稳定，但远低于80年代去工业化大规模启动之前的6万人。据Circana数据，2025年法国本土制造的玩具仅占国内市场14%的份额。
-
-报道续指，要知道主要进口国来自哪里，需要从欧洲层面看数据。欧洲统计局（Eurostat）在12月23日发布的一篇文章中详细说明：「中国当年是欧盟遥遥领先的第一大玩具供应国，占欧盟玩具进口的79%（价值60亿欧元），其次是越南（6%，即5亿欧元）和英国（3%，即2亿欧元）」。
-
-《解放报》解析，这一压倒性的比重，或许还因为中国电商平台Temu和Shein等线上购物平台大获成功而被低估了：它们以小额包裹的形式，直接以低价将货物送达消费者手中。今年，欧盟加强了关税政策，对不超过150欧元的包裹按每类产品征收3欧元的固定关税。自11月起，还需额外缴纳每类商品2欧元的欧盟处理费。
-
-但行业专业人士在年初发布的另一份公报中谴责道：「不正当竞争的问题依然完全没有解决：一些经营者不按时缴纳关税和增值税，使用非法营销手段，用不符合标准的大量低价产品充斥市场，而且其生态模式与我们所有的环保承诺背道而驰。」
-
-报道最后提及，2026年5月，欧盟对Temu处以2亿欧元罚款，理由是其允许向欧洲消费者销售非法产品，其中包括危险的婴儿玩具和有缺陷的充电器。11月17日，欧盟委员会再度发出警告，认定Temu未履行其义务，即未采取措施打击其平台上销售的非法产品。
-
-標籤：中国、法国
 
 
 ---
@@ -382,6 +406,38 @@ Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 dé
 
 
 ---
+### 圣诞玩具：中国依旧主导法国市场
+
+*2026-12-25 08:40｜更新：2026-12-25 12:37｜夏榕*
+
+法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。
+
+发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+
+Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
+
+这篇报道开头写道，拼图、娃娃以及各类拼装和桌面游戏并未受经济危机影响：2025年玩具销量创下纪录，使法国成为欧洲最具活力的市场。「在消费者对授权IP、收藏和拼装类玩具的强烈热情带动下，游戏和玩具市场经历了非同寻常的一年」，Circana咨询公司全球玩具市场专家弗雷德里克·图特（Frédérique Tutt）在一份介绍「2025年法国游戏和玩具市场创纪录增长」的新闻公报中评论道。该公报于今年一月发布。
+
+此外，「大儿童」（kidultes）市场，即12岁以上的青少年和成年人群体，也大获成功。
+
+自新冠疫情以来，该行业几乎持续增长。根据Circana应行业制造商和专业零售商要求提供的最新数据，2026年该市场规模预计将突破50亿欧元：11月初的销售额同比增长11%，两年增长22%。这一势头能否在圣诞季得到延续仍有待观察，圣诞季占全年营业额的43%。
+
+报道认为，在这些令人振奋的数字背后，是一个不那么光鲜的现实：一个正受到亚洲制造商竞争冲击的脆弱产业。「法国制造」如今仅剩4700名从业人员。这一数字近年来保持稳定，但远低于80年代去工业化大规模启动之前的6万人。据Circana数据，2025年法国本土制造的玩具仅占国内市场14%的份额。
+
+报道续指，要知道主要进口国来自哪里，需要从欧洲层面看数据。欧洲统计局（Eurostat）在12月23日发布的一篇文章中详细说明：「中国当年是欧盟遥遥领先的第一大玩具供应国，占欧盟玩具进口的79%（价值60亿欧元），其次是越南（6%，即5亿欧元）和英国（3%，即2亿欧元）」。
+
+《解放报》解析，这一压倒性的比重，或许还因为中国电商平台Temu和Shein等线上购物平台大获成功而被低估了：它们以小额包裹的形式，直接以低价将货物送达消费者手中。今年，欧盟加强了关税政策，对不超过150欧元的包裹按每类产品征收3欧元的固定关税。自11月起，还需额外缴纳每类商品2欧元的欧盟处理费。
+
+但行业专业人士在年初发布的另一份公报中谴责道：「不正当竞争的问题依然完全没有解决：一些经营者不按时缴纳关税和增值税，使用非法营销手段，用不符合标准的大量低价产品充斥市场，而且其生态模式与我们所有的环保承诺背道而驰。」
+
+报道最后提及，2026年5月，欧盟对Temu处以2亿欧元罚款，理由是其允许向欧洲消费者销售非法产品，其中包括危险的婴儿玩具和有缺陷的充电器。11月17日，欧盟委员会再度发出警告，认定Temu未履行其义务，即未采取措施打击其平台上销售的非法产品。
+
+標籤：中国、法国
+
+
+---
 ### 美国专栏 - 美中关税战暂缓难解科技对抗
 
 *2026-12-25 10:55｜RFI - 法国国际广播电台*
@@ -484,7 +540,7 @@ Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (
 
 发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0577e850-0038-11f2-813f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26332173521427-1.jpg&q=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0577e850-0038-11f2-813f-c96e65c7c051/w:1024/p:16x9/AP26332173521427-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
 
 A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
 
@@ -518,7 +574,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 25/12/2026 - 08:41
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ef581d6-0036-11f2-b1eb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F25-12-%25E4%25B8%25AD%25E7%25BE%258E%25E5%25BB%25B6%25E9%2595%25BF%25E8%25B4%25B8%25E6%2598%2593%25E4%25BC%2591%25E6%2588%2598%25E5%258D%258F%25E8%25AE%25AE%25E5%258D%258A%25E5%25B9%25B4-%25E4%25B8%25AD%25E6%25B8%25AF%25E5%2590%258C%25E6%2597%25B6%25E5%258F%2597%25E6%2583%25A0-%25E4%25BD%2586%25E8%25BF%25A2%25E5%25B9%25B6%25E9%259D%259E%25E6%259C%2580%25E7%25BB%2588%25E5%258D%258F%25E8%25AE%25AE-%25E4%25BA%25A6%25E6%259C%25AA%25E8%2583%25BD%25E5%2587%258F%25E6%2585%25A2%25E6%2599%25B6%25E7%2589%2587%25E6%2588%2598%25E7%259A%2584%25E6%25AD%25A5%25E4%25BC%2590-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6ef581d6-0036-11f2-b1eb-c96e65c7c051/w:1024/p:16x9/25-12-%E4%B8%AD%E7%BE%8E%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%8D%8A%E5%B9%B4-%E4%B8%AD%E6%B8%AF%E5%90%8C%E6%97%B6%E5%8F%97%E6%83%A0-%E4%BD%86%E8%BF%A2%E5%B9%B6%E9%9D%9E%E6%9C%80%E7%BB%88%E5%8D%8F%E8%AE%AE-%E4%BA%A6%E6%9C%AA%E8%83%BD%E5%87%8F%E6%85%A2%E6%99%B6%E7%89%87%E6%88%98%E7%9A%84%E6%AD%A5%E4%BC%90-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
 
 中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。 © 麦燕庭提供
 
@@ -550,13 +606,13 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 ---
 ### 美国收紧移民退税资格 H-1B工作签证受影响
 
-*2026-12-24 18:01｜华盛顿特约记者 陈米亚*
+*2026-12-24 18:01*
 
 美国总统特朗普（Donald Trump）政府进一步收紧非公民领取联邦福利的资格。
 
 发表时间： 24/12/2026 - 19:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026 © Brian Snyder / Reuters
 
@@ -588,8 +644,6 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 新规依据特朗普政府对1996年福利法例的解释制定。美国司法部于2025年11月发表相关法律意见后，财政部及国税局认为，不符合资格的非公民不应领取联邦公共福利，税务抵免中超出应缴税款的退款亦属于这类福利。不过，纽约大学法学院税法中心去年10月曾质疑，政府的解释与美国长期以来的税务法律制度存在冲突。
 
-標籤：美国、经济、移民、政治
-
 
 ---
 ### 伯利恒庆祝圣诞节 期盼战后更美好的未来
@@ -600,7 +654,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 16:03 更改时间： 24/12/2026 - 16:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57d27498-ff94-11f1-887f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26357596835947.jpg&q=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
 
 2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。 AP Photo/Majdi Mohammed - Majdi Mohammed
 
@@ -626,13 +680,13 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 *2026-12-24 16:14｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 24/12/2026 - 17:14
 
 12月24号（周四）出版发行，标注日期为25，26号的法国晚报世界报的头版头条聚焦经济疲惫不堪的古巴，生活在美国军事干预的威胁之下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3fc850-feb3-11f1-b3d6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg&q=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3fc850-feb3-11f1-b3d6-93f4f5b28d02/w:1024/p:16x9/2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
 
 2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。 REUTERS - Norlys Perez
 
@@ -710,7 +764,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -742,7 +796,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 24/12/2026 - 22:20
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/03e7bd64-fd8e-11f1-96f1-216aed18483f/w:1024/p:16x9/miami-01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03e7bd64-fd8e-11f1-96f1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmiami-01.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
 
@@ -761,34 +815,6 @@ Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc T
 中国商务部发言人在一份声明中表示：“此次延期符合两国人民的期望，将为中美经贸合作以及全球经济带来更大的确定性和稳定性。”
 
 標籤：芯片、美洲
-
-
----
-### 特朗普：古巴将会发生“非常壮观的事情”
-
-*2026-12-24 21:11*
-
-美洲 – 周四，特朗普表示，他将在“未来几周内”决定美国是否可能对古巴进行军事干预。与此同时，华盛顿正加大对古巴的压力。“我们不知道，但未来几周内我们会做出决定，”这位美国总统在平安夜接受NBC新闻电话采访时说道。
-
-发表时间： 24/12/2026 - 22:11
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a1d744c0-ffde-11f1-a15d-216aed18483f/w:1024/p:16x9/donald-trump-g20-doral-2026-ca04e7-0-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
-
-Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba AFP - OLI SCARFF
-
-“我们不知道他们是否在制造武器或其他什么，但我们会查明这一点，”他补充道。特朗普的这番言论似乎排除了在年底前对古巴进行军事干预的可能性。周五，当被问及是否有可能推翻哈瓦那的领导人时，他曾表示，未来两年内，甚至可能“更早”，古巴将会发生“非常壮观和积极的事情”。
-
-对此，古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）誓言，任何潜在的侵略者都将面临“人间地狱”。迪亚斯-卡内尔先生强调：“美国对古巴发动军事攻击没有任何军事、安全或其他方面的理由。”他补充说，这样的行动将构成“反人类罪”。
-
-美国军方周二还宣布，正在古巴关塔那摩湾海军基地附近进行军事演习。
-
-自2026年初委内瑞拉总统尼古拉斯·马杜罗被捕以来，华盛顿不断加大对哈瓦那（加拉加斯的盟友）的压力。
-
-特朗普曾多次提及“占领”这个共产主义岛国的可能性，他的政府认为古巴对美国安全构成威胁。华盛顿还对古巴实施了事实上的石油封锁，并加强了对古巴领导人和一些官方机构的制裁。
-
-联合国秘书长安东尼奥·古特雷斯周三对围绕古巴日益激烈的暴力言论表示“深切关注”。
-
-標籤：古巴、美洲
 
 
 ---
@@ -885,6 +911,34 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 目前流行的甲型H1N1病毒传播力很强，容易引发大规模流行。患者感染后，通常会出现高烧、全身酸痛、疲倦等症状，各个年龄层的人都容易感染。
 
 標籤：中国、台湾、波兰、网络袭击、太空开发、国际、要闻分析
+
+
+---
+### 特朗普：古巴将会发生“非常壮观的事情”
+
+*2026-12-24 21:11*
+
+美洲 – 周四，特朗普表示，他将在“未来几周内”决定美国是否可能对古巴进行军事干预。与此同时，华盛顿正加大对古巴的压力。“我们不知道，但未来几周内我们会做出决定，”这位美国总统在平安夜接受NBC新闻电话采访时说道。
+
+发表时间： 24/12/2026 - 22:11
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a1d744c0-ffde-11f1-a15d-216aed18483f/w:1024/p:16x9/donald-trump-g20-doral-2026-ca04e7-0-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
+
+Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba AFP - OLI SCARFF
+
+“我们不知道他们是否在制造武器或其他什么，但我们会查明这一点，”他补充道。特朗普的这番言论似乎排除了在年底前对古巴进行军事干预的可能性。周五，当被问及是否有可能推翻哈瓦那的领导人时，他曾表示，未来两年内，甚至可能“更早”，古巴将会发生“非常壮观和积极的事情”。
+
+对此，古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）誓言，任何潜在的侵略者都将面临“人间地狱”。迪亚斯-卡内尔先生强调：“美国对古巴发动军事攻击没有任何军事、安全或其他方面的理由。”他补充说，这样的行动将构成“反人类罪”。
+
+美国军方周二还宣布，正在古巴关塔那摩湾海军基地附近进行军事演习。
+
+自2026年初委内瑞拉总统尼古拉斯·马杜罗被捕以来，华盛顿不断加大对哈瓦那（加拉加斯的盟友）的压力。
+
+特朗普曾多次提及“占领”这个共产主义岛国的可能性，他的政府认为古巴对美国安全构成威胁。华盛顿还对古巴实施了事实上的石油封锁，并加强了对古巴领导人和一些官方机构的制裁。
+
+联合国秘书长安东尼奥·古特雷斯周三对围绕古巴日益激烈的暴力言论表示“深切关注”。
+
+標籤：古巴、美洲
 
 
 ---
@@ -1045,30 +1099,6 @@ BHV : en redressement judiciaire, le célèbre grand magasin parisien contraint 
 然而，该计划遭遇了资金困乏，管理层将此归咎于与大楼所有者Brookfield的纠纷。但这家加拿大基金否认欠BHV任何款项，并指责这家零售商未能使其店铺符合建筑规范。
 
 標籤：贸易、法国
-
-
----
-### 两只“出生”于长春市的小企鹅刚满月
-
-*2026-12-24 20:55*
-
-中国 – 今年11月底，吉林省今年一对儿巴布亚企鹅宝宝在长春中泰海洋世界顺利破壳降生。现在已满月企鹅获悉心照料 “长海儿”和“春生儿”是在吉林长春降生的一对企鹅宝宝。刚满一个月的两只小企鹅，现阶段正接受人工辅助喂养。
-
-发表时间： 24/12/2026 - 21:55
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/587f86b8-ffdc-11f1-9c64-216aed18483f/w:1024/p:16x9/2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
-
-Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right) © MANDAI WILDLIFE GROUP
-
-“长海儿”和“春生儿”是吉林长春中泰海洋世界孵化的一对巴布亚企鹅宝宝，也是今年吉林省破壳降生的第一窝巴布亚企鹅。
-
-两枚受精蛋分别于 2026 年 11 月 16 日和 11 月 20 日破壳（孵化率 100%），12 月 8 日在全网征名票选后正式公布大名。
-
-老大“长海儿”取自“长春中泰海洋世界”，老二“春生儿”取自“长春”，寓意四时常春、生生不息。
-
-截至 12 月下旬刚满月不久，正处于人工辅助喂养阶段（此前报道体重分别约 1100 克和 800～880 克），预计约 90 天长到亚成体/成年体型；幼崽暂难分辨雌雄。
-
-標籤：动物保护、中国
 
 
 ---
@@ -1344,6 +1374,30 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 两只“出生”于长春市的小企鹅刚满月
+
+*2026-12-24 20:55*
+
+中国 – 今年11月底，吉林省今年一对儿巴布亚企鹅宝宝在长春中泰海洋世界顺利破壳降生。现在已满月企鹅获悉心照料 “长海儿”和“春生儿”是在吉林长春降生的一对企鹅宝宝。刚满一个月的两只小企鹅，现阶段正接受人工辅助喂养。
+
+发表时间： 24/12/2026 - 21:55
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F587f86b8-ffdc-11f1-9c64-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg&q=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
+
+Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right) © MANDAI WILDLIFE GROUP
+
+“长海儿”和“春生儿”是吉林长春中泰海洋世界孵化的一对巴布亚企鹅宝宝，也是今年吉林省破壳降生的第一窝巴布亚企鹅。
+
+两枚受精蛋分别于 2026 年 11 月 16 日和 11 月 20 日破壳（孵化率 100%），12 月 8 日在全网征名票选后正式公布大名。
+
+老大“长海儿”取自“长春中泰海洋世界”，老二“春生儿”取自“长春”，寓意四时常春、生生不息。
+
+截至 12 月下旬刚满月不久，正处于人工辅助喂养阶段（此前报道体重分别约 1100 克和 800～880 克），预计约 90 天长到亚成体/成年体型；幼崽暂难分辨雌雄。
+
+標籤：动物保护、中国
+
+
+---
 ### 马克龙敦促伊朗停止对法敌对行动
 
 *2026-12-24 14:40｜更新：2026-12-24 14:40｜娜塔莎*
@@ -1352,7 +1406,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -1416,7 +1470,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-24 12:15｜更新：2026-12-24 12:15｜呢喃*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 13:15
 
@@ -1460,13 +1514,13 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 11:51
 
 美国影坛巨人克林特·伊斯特伍德以96岁高龄在自家牧场安然离世，周四12月24日出刊的法国主流日报无不推出探讨他留给世界影坛遗产的缅怀专题。与此同时，北京和华盛顿之间的贸易休战协议延长至2027年7月10日，也成为各报经济版面的焦点。除此之外，最新一期的《快报》和《观点》两份周刊不约而同地地关注中国出现神秘的中东呼吸综合征（MERS）病例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Faca42d40-e824-11f1-8905-95e072ff0a91%2Fw%3A1024%2Fp%3A16x9%2FAP26322455619306.jpg&q=75"></div><p align="center"><em>中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/aca42d40-e824-11f1-8905-95e072ff0a91/w:1024/p:16x9/AP26322455619306.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。</em></p>
 
 中国国家主席习近平（右）在深圳会见美国总统唐纳德·特朗普。照片摄于2026年11月18日。 Maxim Shemetov/Pool Reuters via - Maxim Shemetov
 
@@ -1522,7 +1576,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 11:21 更改时间： 24/12/2026 - 15:14
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b67a0670-ff83-11f1-a0ce-c96e65c7c051/w:1024/p:16x9/AP12020112508.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb67a0670-ff83-11f1-a0ce-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP12020112508.jpg&q=75"></div><p align="center"><em>在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。</em></p>
 
 在这张摄于2012年1月31日（星期二）的照片中，中国空军的J-10战斗机在中国西藏首府拉萨进行训练时起飞。 © AP
 
@@ -1554,7 +1608,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 11:09 更改时间： 24/12/2026 - 13:15
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/227ff200-ff82-11f1-ad5c-93f4f5b28d02/w:1024/p:16x9/AP26243181346880.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F227ff200-ff82-11f1-ad5c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26243181346880.jpg&q=75"></div><p align="center"><em>2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。</em></p>
 
 2026年8月31日星期一，统一教领袖韩鹤子出席韩国首尔中央地方法院针对其受贿和政治献金指控的量刑听证会。 Jeon Heon-kyun/EPA POOL via AP - Jeon Heon-kyun
 
@@ -1582,49 +1636,11 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
-### 董军会见沙特防长 中沙关系聚焦安全与能源
-
-*2026-12-24 09:41｜更新：2026-12-24 12:26｜娜塔莎*
-
-中国国防部长董军周四在北京与到访的沙特阿拉伯国防大臣哈立德举行会谈，双方同意进一步提升两国军事关系的质量和成效。
-
-发表时间： 24/12/2026 - 10:41 更改时间： 24/12/2026 - 13:26
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/40de6370-ff7e-11f1-8715-93f4f5b28d02/w:1024/p:16x9/AP26348045537954.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。</em></p>
-
-2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。 AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
-
-据路透社报道，沙特国防大臣哈立德·本·萨勒曼此次访华，旨在讨论双边关系以及两国合作领域。沙特国防部表示，双方也将就共同关心的问题交换意见，但未透露更多细节。
-
-据中国官媒新华社报道，董军在会谈中表示，中国将“继续为恢复中东地区和平安宁发挥建设性作用”。中国国家副主席韩正当天也会见哈立德，并表示中方愿同沙方“持续增进战略互信，深化务实合作”。
-
-哈立德此行正值沙特安全局势持续紧张之际。沙特领导的联军周四表示，成功拦截一枚射向东部产油地区的弹道导弹；也门胡塞武装则宣称袭击沙特多个能源设施。近年来，胡塞武装多次对沙特境内目标发动袭击，其中包括针对能源基础设施的行动。
-
-与此同时，据《华尔街日报》日前引述英国冲突军备研究组织的调查报道，胡塞武装正尝试利用中国供应商提供的零部件，自行制造先进中程弹道导弹，部分零件据称来自一家中国精密金属制造商。
-
-不过，报道指出，目前没有证据显示中国政府直接参与或批准有关供应。中国方面则表示，一直严格执行联合国武器禁运以及相关出口管制规定。
-
-分析人士认为，围绕胡塞武装武器来源的争议，正成为中沙关系中的一个敏感议题。 据美国媒体Al-Monitor分析，沙特正试图在维护与中国的战略关系和应对安全压力之间寻求平衡。利雅得对有关中国来源零部件可能流入胡塞武装的报道表达关切，但并未公开将责任归咎于北京。
-
-分析指出，中国是沙特最大的贸易伙伴之一，也是其重要石油客户。
-
-《福布斯中东》报道，中国11月自沙特进口原油约1204万吨，相当于每日约293万桶，较去年同期增长约60%，单月进口量超过俄罗斯。中国海关数据显示，虽然俄罗斯仍是中国今年前11个月最大的原油供应国，但沙特在11月重新成为中国最大的单月原油来源国。
-
-同时，中国投资和技术合作对于沙特“2030愿景”中的制造业、基础设施、可再生能源以及电动车产业发展具有重要意义。因此，沙特不太可能因武器供应链争议而与北京发生公开对抗。
-
-另一方面，沙特也希望中国能够利用其与伊朗的关系，在地区安全问题上发挥更大影响力。中国曾在2023年促成沙特与伊朗恢复外交关系，展现了北京在中东外交中的调解角色。但胡塞武装持续袭击沙特，也引发外界对中国能否进一步推动地区稳定的关注。
-
-分析人士认为，沙特更可能采取低调外交施压方式，包括要求加强出口管制、改善情报共享，以及敦促中国加强对相关商业供应链的监管，而不是采取可能影响双边经济和战略合作的强硬措施。
-
-標籤：中国、沙特阿拉伯
-
-
----
 ### 要闻解说 - 北京纪念毛泽东诞辰130周年：在批评与尊重毛遗产间平衡
 
 *2023-12-26 15:36｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 26/12/2023 - 16:36
 
@@ -1671,6 +1687,44 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 据该消息，有网友表示，毛新宇的儿子毛东东，身高已经超过一米九，目前还在国防科技大学读书，一身军装、一头短发亮相，有军人本色。毛新宇的女儿毛甜懿一头短发，表情严肃，戴着眼镜。
 
 標籤：中国
+
+
+---
+### 董军会见沙特防长 中沙关系聚焦安全与能源
+
+*2026-12-24 09:41｜更新：2026-12-24 12:26｜娜塔莎*
+
+中国国防部长董军周四在北京与到访的沙特阿拉伯国防大臣哈立德举行会谈，双方同意进一步提升两国军事关系的质量和成效。
+
+发表时间： 24/12/2026 - 10:41 更改时间： 24/12/2026 - 13:26
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/40de6370-ff7e-11f1-8715-93f4f5b28d02/w:1024/p:16x9/AP26348045537954.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。</em></p>
+
+2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。 AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
+
+据路透社报道，沙特国防大臣哈立德·本·萨勒曼此次访华，旨在讨论双边关系以及两国合作领域。沙特国防部表示，双方也将就共同关心的问题交换意见，但未透露更多细节。
+
+据中国官媒新华社报道，董军在会谈中表示，中国将“继续为恢复中东地区和平安宁发挥建设性作用”。中国国家副主席韩正当天也会见哈立德，并表示中方愿同沙方“持续增进战略互信，深化务实合作”。
+
+哈立德此行正值沙特安全局势持续紧张之际。沙特领导的联军周四表示，成功拦截一枚射向东部产油地区的弹道导弹；也门胡塞武装则宣称袭击沙特多个能源设施。近年来，胡塞武装多次对沙特境内目标发动袭击，其中包括针对能源基础设施的行动。
+
+与此同时，据《华尔街日报》日前引述英国冲突军备研究组织的调查报道，胡塞武装正尝试利用中国供应商提供的零部件，自行制造先进中程弹道导弹，部分零件据称来自一家中国精密金属制造商。
+
+不过，报道指出，目前没有证据显示中国政府直接参与或批准有关供应。中国方面则表示，一直严格执行联合国武器禁运以及相关出口管制规定。
+
+分析人士认为，围绕胡塞武装武器来源的争议，正成为中沙关系中的一个敏感议题。 据美国媒体Al-Monitor分析，沙特正试图在维护与中国的战略关系和应对安全压力之间寻求平衡。利雅得对有关中国来源零部件可能流入胡塞武装的报道表达关切，但并未公开将责任归咎于北京。
+
+分析指出，中国是沙特最大的贸易伙伴之一，也是其重要石油客户。
+
+《福布斯中东》报道，中国11月自沙特进口原油约1204万吨，相当于每日约293万桶，较去年同期增长约60%，单月进口量超过俄罗斯。中国海关数据显示，虽然俄罗斯仍是中国今年前11个月最大的原油供应国，但沙特在11月重新成为中国最大的单月原油来源国。
+
+同时，中国投资和技术合作对于沙特“2030愿景”中的制造业、基础设施、可再生能源以及电动车产业发展具有重要意义。因此，沙特不太可能因武器供应链争议而与北京发生公开对抗。
+
+另一方面，沙特也希望中国能够利用其与伊朗的关系，在地区安全问题上发挥更大影响力。中国曾在2023年促成沙特与伊朗恢复外交关系，展现了北京在中东外交中的调解角色。但胡塞武装持续袭击沙特，也引发外界对中国能否进一步推动地区稳定的关注。
+
+分析人士认为，沙特更可能采取低调外交施压方式，包括要求加强出口管制、改善情报共享，以及敦促中国加强对相关商业供应链的监管，而不是采取可能影响双边经济和战略合作的强硬措施。
+
+標籤：中国、沙特阿拉伯
 
 
 ---
@@ -1744,13 +1798,13 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 *2026-12-23 16:53｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 23/12/2026 - 17:53
 
 本期的法国世界报有多篇和中国相关的报道。首先是香港民主派人士黎智英住院的消息。这名79岁的富商于2月因串谋勾结外国势力及刊印煽动性刊物两项罪名被判处20年监禁，目前被关押在一间既没有供暖设备、也没有空调的牢房当中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F70b192dc-e2a7-11f1-8261-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg&q=75"></div><p align="center"><em>习近平近照。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/70b192dc-e2a7-11f1-8261-7908c4e1a3c7/w:1024/p:16x9/2026-11-17T042408Z-755301268-RC2FPOAGND9E-RTRMADP-3-APEC-SUMMIT-CHINA-VIETNAM.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平近照。</em></p>
 
 习近平近照。 © 路透社照片
 
@@ -1785,29 +1839,3 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 世界报还把此时与姆巴佩毛泽东的风波联系起来，指出，中国至今仍未恢复相关比赛的转播。这些制裁成为警示案例，旨在让人们对这个世界第二大经济体产生一种对可能犯错的恐惧，从而形成一种需要提前进行的自我审查。西方品牌得以深知，为了保住进入中国市场的机会，它们需要积极主动地与自己的问题代言人划清界限。世界报认为，如今，中国的容忍门槛已经明显降低，即使是一处审美层面的提及，或者一句幕后场合的玩笑，都可能迅速引发制裁。诸如此类的案例，进一步助长了一种极端谨慎的反应。
 
 標籤：中国、法国世界报
-
-
----
-### 重庆前市长胡衡华落马 遭开除党籍公职
-
-*2026-12-23 13:47｜更新：2026-12-23 13:47｜娜塔莎*
-
-中共中央纪委国家监委星期三通报，重庆市委原副书记、市长胡衡华因严重违纪违法，被开除党籍和公职，并移送检察机关依法审查起诉。
-
-发表时间： 23/12/2026 - 14:47 更改时间： 23/12/2026 - 14:47
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/54550e38-fed7-11f1-bb21-93f4f5b28d02/w:1024/p:16x9/AP26327805329934.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片——2026年3月3日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕前新闻发布会上，士兵们在天安门广场的国家旗前站岗。</em></p>
-
-资料图片——2026年3月3日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕前新闻发布会上，士兵们在天安门广场的国家旗前站岗。 © Andy Wong, AP
-
-新华社及路透社报道，63岁的胡衡华是中共二十届中央委员，今年较早前落马接受调查，如今正式遭“双开”。
-
-中纪委通报指，胡衡华“丧失理想信念，背弃初心使命”，政绩观扭曲，盲目引进项目，并“私自阅看有严重政治问题的书籍”。他还被指接受宴请、违规为亲属谋利、搞“家族式腐败”，利用职权在企业经营、工程承揽等方面谋取利益，非法收受巨额财物，并滥用职权，造成国家和公共财产特别重大损失。
-
-官方表示，胡衡华涉嫌受贿及滥用职权犯罪，且在中共十八大后仍“不收敛、不收手”，性质严重，因此决定开除党籍、公职，并终止其中共二十大代表资格。
-
-路透社指出，“阅看有严重政治问题的书籍”近年已成为中纪委处分官员时反复出现的指控之一，但官方从未说明具体涉及哪些书籍，仅称相关内容包括诋毁中共、抹黑领导人、歪曲党史等。
-
-重庆是中国四个直辖市之一，政治地位特殊，历任领导层曾多次卷入重大政治风波。胡衡华是习近平反腐行动中最新落马的高级官员之一。
-
-標籤：中国

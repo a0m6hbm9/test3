@@ -1,3 +1,13 @@
+### King warns of 'great harm' of new technology
+
+*2026-12-25 15:00｜Jade Macmillan*
+
+King Charles say the "light of humanity" must not be eclipsed by new technology in his annual Christmas message.
+
+標籤：Christmas、Royalty
+
+
+---
 ### Outback WA town evacuated as bushfire rips through farmland
 
 *2026-12-25 13:12｜Rachel Jennings and Andrew Chounding*
@@ -235,13 +245,3 @@ Political and economic tensions have shaped this year's Christmas theme for Chri
 For members of Sydney's Macanese community who grew up in the territory, Christmas is a chance to share the Chinese and Portuguese blend of traditions.
 
 標籤：Christmas、Cultural Identity
-
-
----
-### Months after Trump's threat to 'take' Cuba, US starts military exercise
-
-*2026-12-24 18:59｜Luke Cooper*
-
-After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.
-
-標籤：World Politics、Unrest, Conflict and War、Territorial Disputes

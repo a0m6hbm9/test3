@@ -18,6 +18,26 @@
 
 
 ---
+### 格鲁吉亚准备继续支持亚美尼亚-阿塞拜疆和平进程
+
+*2026-12-25 18:38*
+
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/25/dNlzDtGoexvKJ3c9EHsE4vYOvKG0kQIUzZjhRN5w.webp?w=1200&ssl=1&quality=75"></div>
+
+据亚美尼亚通讯社报道，格鲁吉亚副总理兼外交部长玛卡.博乔里什维利在第比利斯与亚美尼亚外交与国际贸易部长阿拉拉特.米尔佐扬共同向新闻界发表声明时表示，格鲁吉亚欢迎亚美尼亚与阿塞拜疆达成的协议，并准备继续支持和平进程。
+
+“格鲁吉亚欢迎亚美尼亚与阿塞拜疆之间达成的协议，这是在该地区建立持久和平的又一步，”博乔里什维利说。
+
+据格鲁吉亚外长称，该进程的成功将为该地区创造重要机遇。
+
+“格鲁吉亚一直并将继续准备为和平进程作出贡献，促进该地区对话，建立信任和发展互利合作。南高加索成为和平、稳定和经济发展的地区符合我们的利益，”她强调。
+
+米尔佐扬外长则表示，他已向格鲁吉亚同行通报了亚美尼亚-土耳其和亚美尼亚-阿塞拜疆关系的最新事态发展。
+
+“我再次有机会表达亚美尼亚对格鲁吉亚持续支持亚美尼亚-阿塞拜疆和平进程和亚美尼亚-土耳其关系正常化进程，以及对其促进区域对话所作贡献的满意和感谢，”米尔佐扬说。
+
+
+---
 ### 亚美尼亚与格鲁吉亚讨论简化海关程序及改善过境条件
 
 *2026-12-25 15:23*
@@ -126,7 +146,7 @@
 
 *2026-12-24 18:14*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/Q2TtwwQ2xx4fuKvKel9qe2oES86z03jnQf9PuVRy.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FQ2TtwwQ2xx4fuKvKel9qe2oES86z03jnQf9PuVRy.webp&q=75"></div>
 
 亚美尼亚外交与国际贸易部向亚美尼亚通讯社证实，已达成协议，将在阿塞拜疆和亚美尼亚举行“3+3”模式的接下来两次部长级会议。
 
@@ -142,7 +162,7 @@
 
 *2026-12-24 15:40*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/M9HBuUYVgLgt678wkxP8fzjxxQksppz4RbdSamvh.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚登记就业岗位数量创历史新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FM9HBuUYVgLgt678wkxP8fzjxxQksppz4RbdSamvh.webp&q=75"></div><p align="center"><em>亚美尼亚登记就业岗位数量创历史新高</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在12月24日内阁会议上宣布，2026年11月亚美尼亚登记就业岗位数量创历史新高。
 
@@ -156,7 +176,7 @@
 
 *2026-12-24 15:40*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/PHQWUEGzRfOQ59XOQnLLNi6y3iVwZvNuoTYLZHO6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>帕什尼扬提议公布与卢卡申科的闭门谈话记录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FPHQWUEGzRfOQ59XOQnLLNi6y3iVwZvNuoTYLZHO6.webp&q=75"></div><p align="center"><em>帕什尼扬提议公布与卢卡申科的闭门谈话记录</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬向白俄罗斯方面提议，公布最高欧亚经济理事会闭门会议期间他与白俄罗斯总统亚历山大.卢卡申科之间对话的记录。
 
@@ -180,7 +200,7 @@
 
 *2026-12-24 15:40*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/sefpyuwtZIOirSJYnWB2ThQUWvQWRPRZoXfJxJ4M.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FsefpyuwtZIOirSJYnWB2ThQUWvQWRPRZoXfJxJ4M.webp&q=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬于12月24日表示，亚美尼亚政府正在讨论任命其在根据“特朗普国际和平与繁荣之路”（TRIPP）项目成立的TRIPP开发公司董事会中的代表。在内阁会议后对记者发表讲话时，亚美尼亚通讯社询问帕什尼扬亚美尼亚代表是否已经选定以及由谁提名。
 
@@ -196,7 +216,7 @@
 
 亚美尼亚总理尼科尔·帕什尼扬于12月24日表示，亚美尼亚正在考虑液化石油气供应的替代方案，并补充说该问题是他在俄罗斯圣彼得堡举行的最高欧亚经济理事会会议上讨论的问题之一。亚美尼亚通讯社在内阁会议后与记者的简报会上询问帕什尼扬总理，在他访问俄罗斯期间是否与俄罗斯伙伴讨论了俄罗斯液化石油气出口限制问题，亚美尼亚有哪些替代供应来源，以及将采取什么措施防止燃料价格进一步上涨和潜在短
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/g1BscEMM2LWDW3EwVSGyYMFkgivF0fMuFqRUlNs1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2Fg1BscEMM2LWDW3EwVSGyYMFkgivF0fMuFqRUlNs1.webp&q=75"></div>
 
 亚美尼亚总理尼科尔·帕什尼扬于12月24日表示，亚美尼亚正在考虑液化石油气供应的替代方案，并补充说该问题是他在俄罗斯圣彼得堡举行的最高欧亚经济理事会会议上讨论的问题之一。
 
@@ -212,13 +232,13 @@
 
 *2026-12-24 15:39*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/AR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FAR4zSCSOpG3qBNoaFFj2EukNb0mnV3LNlUs0svOe.webp&q=75"></div>
 
 亚美尼亚国家安全局侦破一起非法越过亚美尼亚-土耳其国家边境的案件，有三名公民被拘留。
 
 “在国家安全局官员与俄罗斯联邦安全局边防局军人开展的联合行动中，亚美尼亚公民D.H.、K.K.和S.M.在阿拉克斯河畔、亚美尼亚-土耳其国家边境马尔加拉边境口岸的边境区域被发现并拘留。同时，现场发现了一根绳子和一艘充气船。还查明，五个用黑色聚乙烯袋包裹的箱子已被运送到阿拉克斯河的土耳其一侧。这些箱子装有Terea型电子烟。
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/KZ1VJMIpGwekyppTW1KYI60uyWTEBP2HfV8R1YiV.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FKZ1VJMIpGwekyppTW1KYI60uyWTEBP2HfV8R1YiV.webp&q=75"></div>
 
 已查明，被拘留人员在没有相关证件和适当授权的情况下驾车进入边境区域。为了通过非法越过亚美尼亚-土耳其国家边境将电子烟从亚美尼亚运送到土耳其，他们使用充气船和绳子将成箱的香烟运送到阿拉克斯河的土耳其一侧，然后以同样方式返回亚美尼亚。
 
@@ -230,7 +250,7 @@
 
 *2026-12-24 15:39*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/dDOptwKvGdCFI9mh66K5S1XJTxViFS9fqhoAw3wG.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>我根本没有进行幕后约定的习惯——帕什尼扬谈访问圣彼得堡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FdDOptwKvGdCFI9mh66K5S1XJTxViFS9fqhoAw3wG.webp&q=75"></div><p align="center"><em>我根本没有进行幕后约定的习惯——帕什尼扬谈访问圣彼得堡</em></p>
 
 总理尼科尔.帕什尼扬将他对圣彼得堡的访问描述为成功，表示他各次会晤中达成的所有协议都反映在公开文件中。
 
@@ -250,7 +270,7 @@
 
 *2026-12-24 10:43*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/TwsKcMUn0Bt0KgMyJ05h5HrpHprNXk2byqpjjq3N.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚与突尼斯讨论深化双边贸易合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FTwsKcMUn0Bt0KgMyJ05h5HrpHprNXk2byqpjjq3N.webp&q=75"></div><p align="center"><em>亚美尼亚与突尼斯讨论深化双边贸易合作</em></p>
 
 亚美尼亚外交与国际贸易部副部长阿尼.阿韦蒂斯相在访问突尼斯期间，于12月23日会见了突尼斯贸易和出口发展部长萨米尔.阿比德。
 
@@ -264,7 +284,7 @@
 
 *2026-12-23 10:58*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/QJ1q6rz20KLCsyVJriT5kExSsGSzRads8Pf7Nz4J.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FQJ1q6rz20KLCsyVJriT5kExSsGSzRads8Pf7Nz4J.webp&q=75"></div>
 
 俄罗斯副总理阿列克谢.奥韦尔丘克在新闻简报会上告诉记者，亚美尼亚与俄罗斯之间的贸易今年有所下降。
 
@@ -280,7 +300,7 @@
 
 *2026-12-23 10:58*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/k1Vsd95wRo68VvqcEIp9nUIh0hpx3Dahe7RCx0UH.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>迈阿密宣言的实施将为加强欧亚经济联盟和独联体内的贸易和经济联系创造新机遇：帕什尼扬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2Fk1Vsd95wRo68VvqcEIp9nUIh0hpx3Dahe7RCx0UH.webp&q=75"></div><p align="center"><em>迈阿密宣言的实施将为加强欧亚经济联盟和独联体内的贸易和经济联系创造新机遇：帕什尼扬</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在最高欧亚经济理事会扩大会议上的讲话中，谈到了12月15日在迈阿密G20峰会期间签署的宣言。
 
@@ -298,7 +318,7 @@
 
 *2026-12-22 20:26*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/rLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FrLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp&q=75"></div>
 
 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦总统在圣彼得堡欧亚经济联盟峰会成果后通过的联合声明中表示，希望亚美尼亚在2027年12月1日前就继续留在欧亚经济联盟举行全民公投。据亚美尼亚通讯社报道，这一内容在克里姆林宫官方网站上的文件中发布的。
 
@@ -314,7 +334,7 @@
 
 *2026-12-22 20:25*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2F4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp&q=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
 
 白俄罗斯总统亚历山大.卢卡申科在最高欧亚经济理事会扩大会议上发表讲话时向亚美尼亚人道歉。
 
@@ -334,7 +354,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。据亚美尼亚通讯社报道，会议由俄罗斯联邦总统弗拉基米尔.普京主持。闭门形式会议结束后，欧亚经济最高理事会扩大形式会议开始。此前，俄罗斯总统新闻秘书德米特里.佩斯科夫在接受《消息报》采访时指出，亚美尼亚未来继续参与欧亚经济联盟的问题将在12月22日于圣彼得堡举行的欧亚经济最高理事会会议上讨论。
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/eTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FeTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp&q=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。
 
@@ -378,7 +398,7 @@
 
 亚美尼亚共和国与摩洛哥王国外交部之间的首次政治磋商在拉巴特举行。亚美尼亚外交与国际贸易部表示，磋商由亚美尼亚外交与国际贸易部副部长阿尼.阿韦蒂斯扬和摩洛哥外交、非洲合作及海外摩洛哥人事务部国际政治事务总司长福阿德.亚祖尔主持。双方将首次政治磋商以及两国外长阿拉拉特.米尔佐扬和纳赛尔.布里塔在联合国大会第81届会议期间举行的会晤描述为重要步骤，这些步骤为深化双边关系注入了新动力。双方讨论了
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/RIyUfBZMl4Zo6VKb7XBk7UFOMOD7dZQATwjBbZMR.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FRIyUfBZMl4Zo6VKb7XBk7UFOMOD7dZQATwjBbZMR.webp&q=75"></div>
 
 亚美尼亚共和国与摩洛哥王国外交部之间的首次政治磋商在拉巴特举行。
 
@@ -400,7 +420,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬已抵达俄罗斯圣彼得堡进行为期两天的工作访问。据亚美尼亚总理办公室发布的声明，圣彼得堡市长亚历山大.贝格洛夫在普尔科沃国际机场迎接了帕什尼扬。12月21日，尼科尔.帕什尼扬将参加独立国家联合体领导人非正式峰会。欧亚经济最高理事会会议将于12月22日在圣彼得堡举行。
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/8MiG4dfQBKWDVCIiJjObNsLyqluZv2dRIA441d1e.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼科尔.帕什尼扬抵达圣彼得堡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F8MiG4dfQBKWDVCIiJjObNsLyqluZv2dRIA441d1e.webp&q=75"></div><p align="center"><em>尼科尔.帕什尼扬抵达圣彼得堡</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬已抵达俄罗斯圣彼得堡进行为期两天的工作访问。
 
@@ -416,7 +436,7 @@
 
 *2026-12-21 22:08*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/bHZ9LJIWtYcAZSFUQyss3PuWZVuD50DeCrOUDRA0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京在圣彼得堡迎接帕什尼扬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FbHZ9LJIWtYcAZSFUQyss3PuWZVuD50DeCrOUDRA0.webp&q=75"></div><p align="center"><em>普京在圣彼得堡迎接帕什尼扬</em></p>
 
 俄罗斯总统弗拉基米尔.普京在圣彼得堡独联体国家领导人非正式峰会前迎接了亚美尼亚总理尼科尔.帕什尼扬。两位领导人握手互致问候并合影。
 
@@ -430,7 +450,7 @@
 
 *2026-12-21 22:08*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/nGluceM0sLyFlKSoyEb6YCysPb000qHqOlXP69qX.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>总理参加了独联体非正式峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FnGluceM0sLyFlKSoyEb6YCysPb000qHqOlXP69qX.webp&q=75"></div><p align="center"><em>总理参加了独联体非正式峰会</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在圣彼得堡参加了独联体成员国领导人非正式峰会。活动在鲍里斯.叶利钦总统图书馆举行。
 
@@ -444,7 +464,7 @@
 
 土耳其总统雷杰普.塔伊普.埃尔多安将签署关于“特朗普国际和平与繁荣之路”（TRIPP）项目的宣言描述为历史性步骤。据亚美尼亚通讯社报道，埃尔多安于12月21日在内阁会议后发表讲话、回顾其访美成果时作出了上述表态。“我与特朗普先生共同参加的另一项活动是国际和平与繁荣之路项目的签署仪式。我们朝着实现这一战略项目又迈出了历史性一步，该项目将途经亚美尼亚领土阿
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/GwKkUAFImPETZYW0Kdf3WVYG1S9xivqcHiP3QCg0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FGwKkUAFImPETZYW0Kdf3WVYG1S9xivqcHiP3QCg0.webp&q=75"></div>
 
 土耳其总统雷杰普.塔伊普.埃尔多安将签署关于“特朗普国际和平与繁荣之路”（TRIPP）项目的宣言描述为历史性步骤。
 
@@ -460,7 +480,7 @@
 
 *2026-12-21 22:08*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/3Ney8cjOvLh58L58JyafPVb3wfXjdPp8OBqyROED.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F3Ney8cjOvLh58L58JyafPVb3wfXjdPp8OBqyROED.webp&q=75"></div>
 
 俄罗斯塔斯社社长安德烈.孔德拉绍夫在亚美尼亚通讯社成立108周年之际，向亚美尼亚通讯社社长纳里内.纳扎里扬及该社员工发去贺信。
 
@@ -498,7 +518,7 @@
 
 调查委员会主席亚瑟.波戈相会见了伊朗驻亚美尼亚大使哈利勒.希尔戈拉米。据调查委员会新闻稿，波戈相感谢伊朗方面在其2026年11月16日至21日正式访问德黑兰期间给予的热情接待和高水平的组织工作。调查委员会主席特别强调了访问期间与伊朗执法和司法系统高级代表举行的会晤，这些会晤为就共同关心的问题进行全面和实质性讨论提供了机会。希尔戈拉米大使则谈及这些会晤，强调会晤期间达成的协议表明双边合作的
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/8S2mYx0DBm4AEss3PmTAeoaHQhg21VhVPFZFx5BQ.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚调查委员会主席会见了伊朗大使</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F8S2mYx0DBm4AEss3PmTAeoaHQhg21VhVPFZFx5BQ.webp&q=75"></div><p align="center"><em>亚美尼亚调查委员会主席会见了伊朗大使</em></p>
 
 调查委员会主席亚瑟.波戈相会见了伊朗驻亚美尼亚大使哈利勒.希尔戈拉米。
 
@@ -514,13 +534,13 @@
 
 *2026-12-21 15:36*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/WfAfHBWXXZYqKAb2LkBLGSukuHIWN6LTSeIIMv7w.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FWfAfHBWXXZYqKAb2LkBLGSukuHIWN6LTSeIIMv7w.webp&q=75"></div>
 
 即将结束在希腊外交使命的亚美尼亚驻希腊大使蒂格兰.姆克尔强会见了希腊国防部长尼科斯.登迪亚斯。
 
 据亚美尼亚大使馆发布的声明，大使向希腊国防部长对已成为亚美尼亚与希腊关系基石的防务合作进行质的推进，以及在军事教育、武装部队训练和军事技术合作领域的合作表示感谢。
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/17UXN4C1nhlmZFKGiDKqfrEMmNlr9yfraRFE1ioa.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F17UXN4C1nhlmZFKGiDKqfrEMmNlr9yfraRFE1ioa.webp&q=75"></div>
 
 大使强调，在所有领域发展双边关系将有助于在不久的将来把两国关系提升到更具雄心的水平。
 
@@ -536,7 +556,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬已启程对俄罗斯联邦进行为期两天的工作访问。据总理办公室称，帕什尼扬总理将于12月21日在圣彼得堡出席独联体领导人非正式峰会，随后于12月22日出席欧亚经济最高理事会会议。
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/AlWLAFxlmgkjWNy1JDJIHtugxnf0XfDaNSsfh2zC.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FAlWLAFxlmgkjWNy1JDJIHtugxnf0XfDaNSsfh2zC.webp&q=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬已启程对俄罗斯联邦进行为期两天的工作访问。
 
@@ -550,7 +570,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬会见了格鲁吉亚总检察长乔治.格瓦拉基泽。据总理办公室发布的声明，帕什尼扬欢迎格鲁吉亚总检察长访问亚美尼亚，并强调了两国战略合作的重要性。总理指出，亚美尼亚和格鲁吉亚在各领域保持着强有力的合作，并表示相信司法领域的联系，包括打击跨境犯罪，将继续扩大和加强。在此背景下，总理强调了互访和密切对话的必要性。格鲁吉亚总检察长乔治.格瓦拉基泽指出，两国之间的友好关系也有助
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/AUCo1p3JreHi07AVN8kTUp4zB184kWV46eAlezAa.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚总理会见格鲁吉亚总检察长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FAUCo1p3JreHi07AVN8kTUp4zB184kWV46eAlezAa.webp&q=75"></div><p align="center"><em>亚美尼亚总理会见格鲁吉亚总检察长</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬会见了格鲁吉亚总检察长乔治.格瓦拉基泽。
 
@@ -566,7 +586,7 @@
 
 *2026-12-18 17:08*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/pHZbPPmgQZlRH04FWZD3Cyg2zvjzSszFysm3ZgzZ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FpHZbPPmgQZlRH04FWZD3Cyg2zvjzSszFysm3ZgzZ.webp&q=75"></div>
 
 Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚通讯社成立108周年之际，向亚美尼亚国家通讯社社长安妮.纳扎里扬发去贺信。
 
@@ -586,7 +606,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-18 16:06*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/O1kpgXSQX0QezUYyNvaa4ghOVZ6I3KLqeTP8mwqu.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>国民议会议长与联合国儿童基金会代表讨论了一些问题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FO1kpgXSQX0QezUYyNvaa4ghOVZ6I3KLqeTP8mwqu.webp&q=75"></div><p align="center"><em>国民议会议长与联合国儿童基金会代表讨论了一些问题</em></p>
 
 议会议长鲁本.鲁比尼扬今天会见了联合国儿童基金会驻亚美尼亚代表加桑.哈利勒。议会其他代表和联合国儿童基金会驻亚美尼亚国家办事处代表也出席了会晤。
 
@@ -604,7 +624,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-18 16:06*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/RwckPLl5Fm6y4223cYbKmKIekYxhHwHfDZnNJ8hV.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新宪法最重要的信息之一是亚美尼亚国家的持久延续理念：帕什尼扬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FRwckPLl5Fm6y4223cYbKmKIekYxhHwHfDZnNJ8hV.webp&q=75"></div><p align="center"><em>新宪法最重要的信息之一是亚美尼亚国家的持久延续理念：帕什尼扬</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬表示，新宪法草案的最重要的信息之一是亚美尼亚国家延续性的理念。
 
@@ -619,20 +639,6 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 “这也是通过新宪法之所以重要的原因。通过对新宪法投赞成票，每位公民都确认自己支持拥有持久国家的愿景和理念，”总理说。
 
 据他所说，即使在日常问题的条件下，也必须铭记子孙后代、亚美尼亚人民、国家地位和自由的持久延续。
-
-
----
-### 安全委员会秘书会见了欧盟特别代表玛格达莱娜.格罗诺
-
-*2026-12-18 16:05*
-
-亚美尼亚安全委员会秘书阿伦·西蒙尼扬于12月18日会见了欧盟南高加索及格鲁吉亚危机问题特别代表玛格达莱娜.格罗诺。亚美尼亚安全委员会办公室在声明中表示，会晤重点关注亚美尼亚-欧盟关系的当前议程。官员们还讨论了地区事态发展。
-
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/co2aUxCZCLpe06rd1sHXHXfMw6TLJjt1EWOyTgdB.webp?w=1200&ssl=1&quality=75"></div>
-
-亚美尼亚安全委员会秘书阿伦·西蒙尼扬于12月18日会见了欧盟南高加索及格鲁吉亚危机问题特别代表玛格达莱娜.格罗诺。
-
-亚美尼亚安全委员会办公室在声明中表示，会晤重点关注亚美尼亚-欧盟关系的当前议程。
 
 
 ---

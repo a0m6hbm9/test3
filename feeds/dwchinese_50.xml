@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/zh-hant/</id>
   <title>德國之聲中文網 Deutsche Welle 中文</title>
-  <updated>2026-12-25T13:07:32.432000+00:00</updated>
+  <updated>2026-12-25T15:07:24.638000+00:00</updated>
   <author>
     <name>德國之聲中文網 Deutsche Welle 中文</name>
   </author>
@@ -166,6 +166,37 @@
     <link href="https://www.dw.com/zh-hant/荷蘭大臣赴美作最後游說-力阻阿斯麥對華禁令/a-80182121"/>
     <summary>荷蘭外貿大臣舍爾茨瑪周三趕赴華盛頓，作最後努力游說美國國會放棄《硬體技術管制多邊協調法案》。法案要求盟友在對華晶片設備管制上與美國看齊，將衝擊阿斯麥的對華業務，最快本周付諸表決。中方表示堅決反對。</summary>
     <published>2026-12-09T14:45:07.549000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/zh-hant/伊朗無人機裡驚現nvidia晶片/a-80296213</id>
+    <title>伊朗無人機內發現英偉達Jetson Thor晶片 美媒稱經東南亞中間商流入</title>
+    <updated>2026-12-25T15:07:24.638000+00:00</updated>
+    <author>
+      <name>德正</name>
+    </author>
+    <content type="html"><![CDATA[<p>據《紐約時報》報導，美國情報機構近期在檢查一批伊朗無人機時，發現內部裝載有NVIDIA的Jetson Thor等晶片。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78173904_605.jpg&q=75"/>
+</p>
+<p align="center"><em>無人機和城門</em>
+</p>
+<p>伊朗無人機 圖片來源： Vahid Salemi/AP Photo/dpa/picture alliance
+</p>
+<p>(德國之聲中文網)《紐約時報》報導援引美國國防官員稱，過去六個月裡，伊朗製造的無人機被用於在中東襲擊美軍；在襲擊中，一些無人機被摧毀，另一些沒有爆炸並被部分完整地獲取。在一次檢查中，發現飛行裝置內部裝載有NVIDIA的Jetson Thor等晶片。
+</p>
+<p>Jetson Thor晶片採用了 英偉達 最尖端的Blackwell架構。在盟友的協助下，美國當局認定伊朗是通過東南亞和中國的中間商獲取了這些晶片。紐時援引消息人士稱， 這些晶片通過多條渠道 流入伊朗，其中大部分是經馬來西亞等國獲得的，另一些則經由鄰近的東南亞國家。
+</p>
+<p>此前，已有其他媒體報導指出，俄羅斯和中國軍方也曾設法繞開美國禁運措施獲取AMD或NVIDIA生產的先進晶片。今年，烏克蘭軍方繳獲的俄制無人機中也發現了英偉達晶片。
+</p>
+<p>在被問及伊朗無人機中發現NVIDIA晶片一事時，公司發言人表示，NVIDIA「反對任何敵對軍事力量使用我們的產品，並支持打擊違規轉運和濫用產品的行動。」
+</p>
+<p>AMD也在聲明中表示，公司「致力於保護美國國家安全，並強烈譴責任何未經授權使用本公司技術的行為」。
+</p>
+<p>就在本周，美國國會兩黨一致通過一部 法案 ，大幅收緊晶片技術出口管制，並要求NVIDIA等尖端晶片廠商立刻報告任何涉嫌非法 轉運 的情形。這一系列新規很大程度上是對NVIDIA一系列醜聞的回應，而醜聞的核心問題就是：美國廠商的尖端晶片技術究竟是如何 流入中國 的？
+</p>]]></content>
+    <link href="https://www.dw.com/zh-hant/伊朗無人機裡驚現nvidia晶片/a-80296213"/>
+    <summary>據《紐約時報》報導，美國情報機構近期在檢查一批伊朗無人機時，發現內部裝載有NVIDIA的Jetson Thor等晶片。</summary>
+    <published>2026-12-25T15:07:24.638000+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/zh-hant/德國一教區取消向選擇黨州政府送新年祝福活動/a-80295726</id>
@@ -2633,29 +2664,5 @@
     <link href="https://www.dw.com/zh-hant/逆風而上德企加大投資中國/a-80157440"/>
     <summary>對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。</summary>
     <published>2026-12-07T10:50:29.657000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/zh-hant/swatch廣告瞇瞇眼惹議下架-中網友怒轟/a-73698105</id>
-    <title>Swatch廣告「瞇瞇眼」惹議下架 中網友怒轟</title>
-    <updated>2026-12-25T14:37:54.978678+00:00</updated>
-    <content type="html"><![CDATA[<p>Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"/>
-</p>
-<p align="center"><em>Swatch商店</em>
-</p>
-<p>中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
-</p>
-<p>（德國之聲中文網）瑞士手錶製造商 Swatch（斯沃琪）近日在 Instagram 以及新浪微博發文，表示已注意到「外界對廣告中模特兒兒形象的疑慮」，並強調這則廣告已在全球全面下架。Swatch 同時致歉，稱「對於可能造成的困擾或誤解，我們深感抱歉」。
-</p>
-<p>不過，許多中國網友對此回應並不買單，呼籲持續抵制 Swatch 及其集團旗下其他品牌，包括 Blancpain（寶珀）、Longines（浪琴）和 Tissot（天梭）。有網友批評 Swatch 的品牌形象已經崩壞，「他們以為只要道歉就能挽回嗎？事情沒這麼簡單。」
-</p>
-<p>爭議源自於不久前的一則廣告，一名亞裔模特兒兒在配戴手錶時，做出類似「瞇瞇眼」的拉眼角動作。該手勢在西方語境中被認為涉及對亞裔的種族歧視。2021年，法國品牌 Dior（迪奧）也曾因類似廣告而引發輿論反彈。
-</p>
-<p>值得注意的是，中國是 Swatch 集團的主要市場之一。不過隨著中國經濟趨緩、消費者愈來愈傾向選擇更平價的產品，許多西方奢侈品牌的成長面臨挑戰。今年 7 月，Swatch 集團公佈上半年淨銷售額下滑 11.2%，並表示主要原因來自中國市場需求疲弱。
-</p>]]></content>
-    <link href="https://www.dw.com/zh-hant/swatch廣告瞇瞇眼惹議下架-中網友怒轟/a-73698105"/>
-    <summary>Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。</summary>
-    <published>2025-08-20T13:21:59.514000+00:00</published>
   </entry>
 </feed>

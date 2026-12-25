@@ -366,7 +366,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 据越通社报道，从主要依赖加工制造的产业起步，越南纺织服装业正逐步改变增长模式，提高本地化率，并更深入地参与高附加值环节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9697-8512.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9697-8512.jpeg"></div><p align="center"><em>附图。图自越通社</em></p>
 
 经过40年革新开放，纺织服装业已成为越南主要出口支柱产业之一。越南纺织品服装出口额从1986年的仅数亿美元增长至2026年的约480亿美元，稳居世界三大纺织品服装出口国之列。
 
@@ -612,7 +612,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 本次试飞重点通过模拟泰国曼谷至隆城的航程，全面检验国际航班服务流程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9693-6048.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9693-6048.jpeg"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
 
 为配合该计划，越捷航空（Vietjet Air）调派一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当天8时降落，并于9时30分离开隆城返回新山一。
 

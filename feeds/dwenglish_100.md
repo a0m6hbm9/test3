@@ -62,7 +62,7 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 
 *2026-12-25 10:03*
 
-A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.
+A Christmas ceasefire was still holding as of Friday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.
 
 標籤：News
 
@@ -95,6 +95,16 @@ The airport, once Libya's main aviation hub, had been closed since 2014 after it
 Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.
 
 標籤：News
+
+
+---
+### Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'
+
+*2026-12-24 18:17*
+
+Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
+
+標籤：Germany
 
 
 ---
@@ -188,16 +198,6 @@ A search was still underway for two Indian sailors missing after their oil tanke
 
 
 ---
-### Germany news: Christmas marked around the country
-
-*2026-12-24 08:19*
-
-From decorating Christmas trees to swimming in icy water, many Germans are enjoying their holiday break. Some cities organized dinners for the country's homeless too.
-
-標籤：News
-
-
----
 ### Steinmeier: German democracy 'stronger than some believe'
 
 *2026-12-23 23:04*
@@ -265,16 +265,6 @@ Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in 
 Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.
 
 標籤：Sports
-
-
----
-### Many times, many ways: How Berlin says 'Merry Christmas'
-
-*2026-12-22 09:17*
-
-Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.
-
-標籤：Germany
 
 
 ---
@@ -745,6 +735,16 @@ As Serbia begins three days of mourning for victims, criminal prosecutors are lo
 Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
 
 標籤：News
+
+
+---
+### Friedrich Merz has low expectations for Trump's G20 summit in Miami
+
+*2026-12-13 07:25*
+
+The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.
+
+標籤：Germany
 
 
 ---

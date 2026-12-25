@@ -100,7 +100,7 @@
 
 Radio Canada International.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fhiver-vent-pere-noel-decorations-vents-tempete-meteo.JPG&q=75"></div><p align="center"><em>一處住宅前，一個充氣圣誕老人被強風吹倒在地。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 
 ---
@@ -643,6 +643,8 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 加拿大首都渥太華的議會山莊。 照片：FB/Rechie Valdez
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 
 ---
@@ -2744,6 +2746,8 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+
 
 ---
 ### 以哈戰事
@@ -3129,6 +3133,8 @@ Le navire Concience (Photo d'archives)
 照片：Reuters / Ann Wang
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 
 ---
@@ -3767,6 +3773,10 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 2025年，近半數（45.9%）加拿大猶太人稱遭受過歧視或不公平對待，其中35.6%是出于宗教原因。其他宗教群體如錫克教徒（31.1%）、印度教徒（28.0%）、佛教徒（27.5%）和穆斯林（25.9%）也有錄得遭歧視的情況，較一般人口被歧視的比率為高（18.9%）。
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+
+卡尼沒有提及一年來加拿大應對的國際局面，只強調加拿大人在有需要時會互助的韌性。
 
 
 ---
@@ -5344,6 +5354,8 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+
 
 ---
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
@@ -5514,6 +5526,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
+
 
 ---
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
@@ -5601,6 +5615,8 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 夏明教授認為，希望華裔在社交媒體上留意一下，是否有人刻意帶風向，動用水軍把一個國家安全，全球AI競爭的嚴肅問題，變成一個私人道德，甚至歸咎于種族的討論。
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mark-carney-noel-canada-voeux.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼。</em></p>
 
 
 ---

@@ -366,7 +366,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 据越通社报道，从主要依赖加工制造的产业起步，越南纺织服装业正逐步改变增长模式，提高本地化率，并更深入地参与高附加值环节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9697-8512.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9697-8512.jpeg"></div><p align="center"><em>附图。图自越通社</em></p>
 
 经过40年革新开放，纺织服装业已成为越南主要出口支柱产业之一。越南纺织品服装出口额从1986年的仅数亿美元增长至2026年的约480亿美元，稳居世界三大纺织品服装出口国之列。
 
@@ -612,7 +612,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 本次试飞重点通过模拟泰国曼谷至隆城的航程，全面检验国际航班服务流程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9693-6048.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9693-6048.jpeg"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
 
 为配合该计划，越捷航空（Vietjet Air）调派一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当天8时降落，并于9时30分离开隆城返回新山一。
 
@@ -1634,7 +1634,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道，从河内熙熙攘攘的街道，到传统手工艺村以及长安山水如画的景致，在欧洲新闻台（Euronews）的镜头下，越南北部展现出迷人的魅力，将自然之美、文化底蕴与现代生活节奏融为一体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-3511.jpg&q=75"></div><p align="center"><em>视频截图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-3511.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>视频截图。</em></p>
 
 越通社驻法国记者报道，在12月23日发布题为《Grand Voyager在河内：探索越南北部历史与风光之旅》的专题报道中，欧洲新闻台带领观众跟随主持人莉莉·杜斯（Lilly Douse），一同探索构成这片土地独具吸引力的精彩之处。
 
@@ -1842,13 +1842,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 为喜迎圣诞节及2027年新年，胡志明市中心各大酒店纷纷推出丰富多彩的美食与娱乐活动，将节日氛围体验与俯瞰城市夜景融合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-saigon-watergo3-1949-3711-edit-7590-9646.jpg&q=75"></div><p align="center"><em>艺人在西贡水上巴士上进行音乐演奏。图：金纂</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-saigon-watergo3-1949-3711-edit-7590-9646.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>艺人在西贡水上巴士上进行音乐演奏。图：金纂</em></p>
 
 在西贡帆船酒店（Rex Hotel Saigon），“欢乐圣诞自助晚宴”于12月24日傍晚6时至晚上9时举行，集精致美食、现场音乐与高空俯瞰胡志明市美景体验于一体。12月31日晚，该酒店还将继续举办以“时光色块”为主题的新年晚宴，涵盖高端自助餐、文艺演出以及新年倒数活动。
 
 与此同时，西贡欧陆酒店（ Continental Saigon）在欧陆庭院推出两场主题活动。其中，12月24日晚上7时至10时举办的“2026平安夜晚宴”，供应多达55道亚欧风味自助佳肴、烤火鸡、海鲜及无限畅饮酒水，并穿插音乐演唱、魔术与杂技表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F1-cac-tiet-muc-bieu-dien-cuoi-nam-tai-khach-san-continental-saigon-3780.jpg&q=75"></div><p align="center"><em>1-Các tiết mục biểu diễn cuối năm tại Khách sạn Continental Saigon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/1-cac-tiet-muc-bieu-dien-cuoi-nam-tai-khach-san-continental-saigon-3780.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các tiết mục biểu diễn cuối năm tại Khách sạn Continental Saigon.jpg</em></p>
 
 ﻿西贡欧陆酒店举办的岁末文艺演出。图：金纂
 
@@ -1856,7 +1856,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 除各大酒店外，节日喜庆氛围也洋溢在全市各大商业中心与游乐场所，各类圣诞礼品、节日装饰品及季节限定商品展销摊位琳琅满目。在西贡河上，多家水上餐厅游船、豪华游艇以及西贡水上巴士也纷纷推出跨年夜（12月31日）水上晚餐、夜游观景及烟花观赏体验服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F2-khach-quoc-te-tren-saigon-watergo-7092-2664-4647.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/2-khach-quoc-te-tren-saigon-watergo-7092-2664-4647.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿游客在西贡水上巴士上欣赏文艺节目。图：金纂
 

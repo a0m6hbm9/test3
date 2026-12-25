@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T13:12:21+00:00</updated>
+  <updated>2026-12-25T15:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784</id>
+    <title>King warns of 'great harm' of new technology</title>
+    <updated>2026-12-25T15:00:00+00:00</updated>
+    <author>
+      <name>Jade Macmillan</name>
+    </author>
+    <content type="html"><![CDATA[<p>King Charles say the "light of humanity" must not be eclipsed by new technology in his annual Christmas message.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"/>
+    <summary>King Charles say the "light of humanity" must not be eclipsed by new technology in his annual Christmas message.</summary>
+    <category term="Christmas"/>
+    <category term="Royalty"/>
+    <published>2026-12-25T15:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204</id>
     <title>Outback WA town evacuated as bushfire rips through farmland</title>
@@ -335,21 +350,5 @@
     <category term="Christmas"/>
     <category term="Cultural Identity"/>
     <published>2026-12-24T19:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338</id>
-    <title>Months after Trump's threat to 'take' Cuba, US starts military exercise</title>
-    <updated>2026-12-24T18:59:20+00:00</updated>
-    <author>
-      <name>Luke Cooper</name>
-    </author>
-    <content type="html"><![CDATA[<p>After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"/>
-    <summary>After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.</summary>
-    <category term="World Politics"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Territorial Disputes"/>
-    <published>2026-12-24T18:59:20+00:00</published>
   </entry>
 </feed>
