@@ -2,7 +2,7 @@
 
 *2026-12-25 15:12*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/25/hGLg864RP9VRmSi3kslztxjF3LuM5tL839hlebSQ.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/25/WhBlxsWdpL7ylHP5Z5TD9oynyQTEwX6vfEaNuDrj.webp?w=1200&ssl=1&quality=75"></div>
 
 在亚美尼亚和格鲁吉亚实施的互联互通项目可以相互补充，并提升整个南高加索的过境和投资吸引力。
 

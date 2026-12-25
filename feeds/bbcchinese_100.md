@@ -4,8 +4,6 @@
 
 中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
 圖像加註文字， 中國遊客在俄羅斯旅遊。圖中並非被罰款遊客。
 
 一名中國遊客在俄羅斯遠東城市符拉迪沃斯托克（中國舊稱「海參崴」）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，處以1萬盧布罰款，約合人民幣810元。
@@ -24,7 +22,7 @@
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
@@ -105,6 +103,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -192,8 +194,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 中國正加強對富裕階層海外資產的稅務監管，最新被點名的，是知名房地產商潘石屹的妻子、SOHO中國聯合創辦人張欣。
 
 12月23日，北京市稅務部門公開發布五份《稅務事項通知書》，要求潘張欣（張欣）等五人申報離岸信託個人所得稅。當局表示，由於多次嘗試仍無法聯絡相關人士，因此採取公告送達方式，公告期為30日。若經通知後仍拒絕申報，可能面臨稅務調查及處罰。
@@ -209,6 +209,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 中國為何在此時加強追查富豪的海外財富？這場監管收緊能否增加稅收、減少資本外流，還是反而促使更多資金、企業及人才離開中國？
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -338,8 +340,6 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
@@ -466,8 +466,6 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 海格羅夫花園（Highgrove Gardens）將貫穿整個聖誕廣播。英王一直率先在莊園推行有機及可持續的園藝和農業耕作方式，並形容自己的願景是讓花園「賞心悅目，與大自然和諧共存」。人與自然之間的聯繫將成為今年聖誕文告的部分內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 海格羅夫菜園（Highgrove Kitchen Garden）的高級園藝師薩布麗娜·伍德（Sabrina Wood）說：「能夠在一個對他如此特別、又可以與大家分享的地方錄製文告，實在很好。」
 
 「這座花園是他親手打造的，他把自己融入了花園之中，這正是它真正特別的地方。」
@@ -513,6 +511,8 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 但目前，他駐守的這段白雪覆蓋的前線一片平靜。
 
 他告訴我：「現在很安靜。敵軍目前沒有對我們的陣地採取任何行動，我們也沒有觀察到任何重大動向。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 在美國斡旋下，俄烏雙方達成三次短暫停火安排，持續至1月7日東正教聖誕節。首輪停火於烏克蘭當地時間週三（23日）23:00（格林尼治標準時間21:00）生效。
 
@@ -578,7 +578,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 至少在這短暫的一刻，蘇梅似乎恢復了和平。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8230/live/3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8230%2Flive%2F3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 標籤：烏克蘭、蘇梅、俄烏戰爭、俄羅斯、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、軍事、防衛戰
 
@@ -664,8 +664,6 @@ NASA太空人阿尼爾·梅農（Anil Menon）與加拿大太空總署太空人�
 
 梅農與庫特里克從氣閘漂出，進行多場計畫中的太空漫步之一，拆除故障泵浦並安裝已在太空站上的780磅（353公斤）替換件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 NASA在官方部落格文章中說，太空人成功拆除故障泵浦模組四條快速斷開流體管線中的兩條。這些管線攜帶用於幫助冷卻太空站系統的氨。泵浦在週一（21日）首次出現問題。
 
 該機構表示，太空人在這次長達6小時20分鐘的太空漫步中，「遇到卡死的線軸定位裝置困難」——這是一個夾具，必須在拆除快速斷開前先取下。
@@ -698,7 +696,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 香港理工大學酒店與旅遊業管理學院副教授李恒云向BBC中文表示，相關標語打卡現象由來已久，難以確定何時開始流行。
 
@@ -751,6 +749,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 她代理的一對中國夫婦只剩下兩個胚胎。他們已安排一名代孕母親飛抵格魯吉亞，但未能在禁令生效前簽署合約。
 
 布拉金斯卡婭說：「妻子告訴丈夫，如果胚胎無法存活，他們就要離婚，因為他們已經沒有其他辦法共同生育孩子。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 丈夫現在希望將胚胎轉移到鄰國亞美尼亞，但妻子擔心胚胎無法在運送途中存活。
 
@@ -902,6 +902,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
+
 在中國城市街頭，穿梭車流、爭分奪秒送餐的外賣騎手隨處可見。這支龐大的送餐隊伍中，近月出現了一批身份特殊的人：政府官員。
 
 在山東、河南、浙江、江蘇等多個省份，政府部門安排地區街道幹部、市場監管人員，換上外賣平台制服，以普通騎手的身份親自接單、取餐和送餐。有人力資源和社會保障部門的副局長甚至身先士卒做示範。
@@ -917,8 +919,6 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -1086,6 +1086,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
 世界各國紛紛譴責美國進一步限制向海外銷售最強大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的計劃。
 
 在新加坡和馬來西亞，專家警告，限制中國取得這些芯片的努力將徒勞無功。這兩個國家被指是涉嫌向中國走私 Nvidia（輝達／英偉達）芯片行動的核心地點。
@@ -1101,8 +1103,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 對當地半導體產業而言，這場風暴帶來了巨大衝擊。馬來西亞和新加坡與泰國、印尼及巴西一起被列入禁售名單，目前無法購買 Nvidia 的先進芯片。
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 

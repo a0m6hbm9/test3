@@ -1152,11 +1152,11 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【客庄中心／苗栗報導】 苗栗縣 西湖 鄉金獅村的天福宮，保存蘇派交趾陶名匠朱朝鳳及朱文淵父子的泥塑、廣東大埔刻花匠師楊玉書神龕，及神龕牌樓木雕、大木匠師葉金萬拜殿藻井等具高度藝術價值的代表作品，苗栗縣府於18日召開古蹟歷建審議會議後，將天福宮登錄為 歷史建築 ，再為地方添一認識重要工藝技術及信仰記憶之 文化資產 。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797929739.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>巨型甜甜圈、絞碎紙堆迷宮！桃園兒美館「巴魯巴的謎題」開展 18歲以下免費逛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797929739.webp&q=65"></div><p align="center"><em>巨型甜甜圈、絞碎紙堆迷宮！桃園兒美館「巴魯巴的謎題」開展 18歲以下免費逛</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-21-1-2.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-21-1-2.webp&q=75"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-22.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-22.webp&q=55"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
 
 苗栗縣政府於12月18日召開今年度第2次苗栗縣古蹟歷史建築紀念建築聚落建築群審議會，經討論後決議，登錄歷史建築「西湖天福宮」等1件文化資產。
 
@@ -1242,7 +1242,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 高齡長照處指出，敬老卡及愛心卡每月補助點數已於今年10月從500點提高至1000點，並納入「長照交通車」點數折抵服務。此次再擴大使用範圍，新增的三項補助服務各有不同的點數折抵上限，其中，簽約農會每月最高可折抵200點、合作藥局每月最高折抵200點、合作醫療院所則可於就醫時折抵掛號費，每次扣抵50點，1點等同新台幣1元。卡片仍可持續搭乘既有客運、台鐵、計程車、幸福巴士及使用國民運動中心。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-2-1.webp?w=800&ssl=1&quality=60"></div><p align="center"><em>新竹縣合作藥局12月1日起可使用敬老卡愛心卡點數。竹縣府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-2-1.webp&q=60"></div><p align="center"><em>新竹縣合作藥局12月1日起可使用敬老卡愛心卡點數。竹縣府提供</em></p>
 
 高齡長照處提醒，民眾若有申辦卡片需求，可備妥國民身分證正本、最近半年內2吋半身照片一張及印章，55歲至64歲原住民請另附戶口名簿或戶籍謄本影本，身心障礙者請附身心障礙證明正本，就近至戶籍所在地鄉鎮市公所臨櫃辦理，製卡約需7個工作天；若直接前往縣府W棟1樓聯合服務中心申辦，則可享隨辦隨取服務。
 
@@ -1446,23 +1446,23 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-21 11:49｜更新：2026-12-21 11:49｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-dsc09982.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-dsc09982.webp&q=75"></div>
 
 【生活中心／綜合報導】行憲紀念日（聖誕節）連假與元旦連假皆放三天，旅運需求大增，台鐵今天（21）宣布，兩連假全線再加開EMU 3000型新自強號10列次，從明天凌晨0時起開放旅客訂票。
 
 台鐵表示，因應旅運需求增加，東線及西線再加開EMU 3000型新自強號10列次疏運旅客，其中12月24日至28日加開6列次，12月31日起至2027年1月4日加開4列次。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713362.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713362.webp&q=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713360.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713360.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713361.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713361.webp&q=75"></div>
 
 今年行憲紀念日與元旦假期皆為3天連假，根據台鐵規劃12月24日起至28日共5天，全線已加開各級列車計111列次（西線39列次、東線72列次）；12月31日起至2027年1月4日共5天，全線加開各級列車共計139列次（西線65列次、東線74列次）。
 
 台鐵表示，再加開班次訂於2026年12月22日凌晨0時起同步開放網路、訂票APP「台鐵e訂通」、超商及電話語音訂票。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-15-20260915-091925.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-15-20260915-091925.webp&q=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
 
 同樣面臨旅運需求高峰的高鐵表示，因應接續的兩連假，再加上週末南北各地常有大型活動，從12月19日至2027年1月30日的週六，將加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
 
@@ -1476,17 +1476,17 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-04 20:02｜更新：2026-12-05 20:02｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796385697.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75"></div>
 
 【簡琬真／新北報導】「從小和阿公、阿嬤、爸爸、媽媽都是講客語長大的，客家文化已經刻入身體裡。」月初才剛上任的 客家委員會 政務副主任委員徐佩鈴，今（4）天出席活動「2026後生行世界客家實習計畫」成果分享會，除了肯定青年赴海外交流，也分享個人在客委會的期待與展望。她表示，以前待在文化局、觀光局、教育局所有的經歷，好像都是為今天做準備，希望帶著這些經驗，在客委會深耕文化及觀光事務。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-42026.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>月初才剛上任的客家委員會副主任委員徐佩鈴，今（4）天現身第一場公開活動「2026後生行世界客家實習計畫」成果分享會。簡琬真攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-42026.webp&q=75"></div><p align="center"><em>月初才剛上任的客家委員會副主任委員徐佩鈴，今（4）天現身第一場公開活動「2026後生行世界客家實習計畫」成果分享會。簡琬真攝</em></p>
 
 徐佩鈴是來自台中東勢的客家人，說著道地大埔腔投入公眾事務，畢業於東吳大學中國文學系，一路從台中市東勢區公所區長做起，到台中市政府文化局港區藝術中心主任、交通部觀光局專門委員、嘉義縣文化觀光局局長，至今服務於客家委員會，擔任政務副主委一職。
 
 徐佩鈴說，很高興加入客委會大家庭，一起推動客家文化，在總統賴清德的「客家六箭」政策裡，與今天活動相關的就是客家青年，在記者會上，看到許多台灣後生一起了解客家文化，期待未來除了青年，也可以讓不同族群更加認識客家。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796382851.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>客家委員會副主任委員徐佩鈴肯定客家後生行世界的實習成果。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796382851.webp&q=75"></div><p align="center"><em>客家委員會副主任委員徐佩鈴肯定客家後生行世界的實習成果。客委會提供</em></p>
 
 徐佩鈴感慨地指出，下一代越來越少人會講客語，要致力保存客家文化，無論是用講的、文字或文化紀錄，都要存留下來，讓後生朋友記得自己是客家人，了解自己的文化與根源是從何而來。
 
@@ -1500,7 +1500,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-11 18:47｜莊勝鴻*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
 
 【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
 
@@ -1520,7 +1520,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 蕭新煌指出，語言消失了，但客家認同增加了，正是外在的客家政策促成，他將這種語言減少、認同卻持續成長的現象，稱為「新族群性」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00587-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00587-1.webp&q=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
 
 談到當代客家，蕭新煌在專題演講後受訪時補充說明，現在談「係客家人」、「𠊎係客家人」，不能只限於會不會講客家話、是不是住在客家庄。他指出，許多不講客語、不把客語當作主要家庭用語，或是不住在客家庄的都會人，客家認同依然持續提升，這是歷年來客委會努力的成果，應該被重視與肯定。
 
@@ -1542,19 +1542,19 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-07 14:07｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75"></div>
 
 【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp&q=75"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
 
 根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
 
 雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-1-3.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
 
 雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
 
@@ -1618,7 +1618,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E8%97%8D%E7%B6%A0%E7%99%BD%E5%9B%8A%E6%8B%AC34%E5%B8%AD%E6%AC%A1-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
 
 【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
 

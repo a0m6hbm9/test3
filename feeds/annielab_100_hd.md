@@ -3474,7 +3474,7 @@ The photo, possibly a promotional material showing the bridge, is identical to t
 
 The original photo seemed to have been removed from the construction company’s official WeChat account after the accident, meanwhile.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2026/02/20260212_BRIDGE_5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Caption: A comparison of the file photo originally released by the construction company (left) and the opening frame of the viral video (right).</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F02%2F20260212_BRIDGE_5.png&q=75"></div><p align="center"><em>Caption: A comparison of the file photo originally released by the construction company (left) and the opening frame of the viral video (right).</em></p>
 
 Lighting discrepancies also suggest AI-generated manipulation.
 
@@ -3940,7 +3940,7 @@ The report also outlined ways to tell genuine sea cucumbers from synthetic ones.
 
 經查，Annie Lab確認片中的聊天機械人跟特首發言以至政府計劃無關，而是由抖音母公司「字節跳動」開發的一款人工智能產品「豆包」。
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/11/HKGAI-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-1.png&q=75"></div>
 
 Annie Lab確認影片開首出現特首李家超 發言 片段真確無誤，出自2025年9月17日在立法會發表施政報告期間提及政府拓展人工智能應用的計劃。
 
@@ -4470,7 +4470,7 @@ The image matches the one in the viral post, except that the phrase in question,
 
 Neither the official document nor the article refers to organs as state property.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/11/20251104_stated-organ_5.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>The process of creating NetEase News “share cards.” The graphic Annie Lab created from the same article does not display the phrase “器官属于国有” next to the department’s logo.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2F20251104_stated-organ_5.png&q=75"></div><p align="center"><em>The process of creating NetEase News “share cards.” The graphic Annie Lab created from the same article does not display the phrase “器官属于国有” next to the department’s logo.</em></p>
 
 Annie Lab recreated the same NetEase News “share card” using the app’s sharing function.
 
@@ -4508,7 +4508,7 @@ Annie Lab looked into the footage and can confirm that the chatbot featured in t
 
 This part of the video shows a demo featuring a commercial AI chatbot developed by ByteDance.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/11/HKGAI-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshots from the video (Source: Hongkongv)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F11%2FHKGAI-1.png&q=75"></div><p align="center"><em>Screenshots from the video (Source: Hongkongv)</em></p>
 
 The first clip does accurately show the Chief Executive’s speech announcing the policy address discussing the government’s future plans for AI deployment.
 
@@ -4586,7 +4586,7 @@ With a comment found in an online forum and also on Facebook suggesting that the
 
 Using street views on Baidu Map and Gaode Map , we can confirm that visual clues spotted in the viral video match public facilities outside of Gate One of INTIME Music Park , including a public restroom, a canvas showing “Gate 1” (1号门), a bus stop, and a parking lot sign reading “Han Qi Parking Lot” (汉汽停车场).
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/10/1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>pointing out the keyframes in the viral video</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F1.png&q=75"></div><p align="center"><em>pointing out the keyframes in the viral video</em></p>
 
 Keyframes extracted from the video in question
 
@@ -4824,7 +4824,7 @@ The original instruction does not mention payment. To release the flotation ring
 
 In mid-September, an image of instructional signage in Simplified Chinese for unlocking a lifebuoy went viral with a claim that a 100-yuan deposit is required before using the emergency flotation ring.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/09/20250918_Lifebuoy_1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F09%2F20250918_Lifebuoy_1.png&q=75"></div>
 
 The instruction in the image directs users to pay by scanning a QR code before pressing the button to release the lifebuoy secured to the device.
 
@@ -5066,7 +5066,7 @@ Annie Lab can confirm that the video was created using Veo, Google’s video gen
 
 Here are some indicators that helped us identify the Veo clip. First, a Veo watermark is visible in the bottom right corner of the video.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/06/20250616_mexico1-2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>A screenshot of the video and Veo’s watermark</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico1-2.png&q=75"></div><p align="center"><em>A screenshot of the video and Veo’s watermark</em></p>
 
 This watermark does not categorically confirm that it is a Veo-generated video (such a logo can be added to authentic videos in post-production).
 
@@ -5170,7 +5170,7 @@ Threads user @fridge_sung, who posted the video, told us the exact location wher
 
 In the original video, we noticed a yellow logo with the text “SFC,” which belongs to Sangfah Construction Co., Ltd , a real estate and construction company based in Bangkok.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/06/20250530_Bangkok-building-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Threads video shows a logo with the letters “SFC”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-1.png&q=75"></div><p align="center"><em>Threads video shows a logo with the letters “SFC”</em></p>
 
 Sangfah’s website details an ongoing hotel construction project along Sukhumvit Soi 55 in Bangkok, titled Hotel Indigo Thonglor (archived here ).
 
@@ -5194,7 +5194,7 @@ Visual comparisons between the floor plan and construction photos further confir
 
 “On the 20th floor, the overlapping circle in the floor plan corresponds to the red arrow, while the single circle corresponds to the green arrow,” Law said.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/06/20250530_Bangkok-building-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>An official on-site photo from Sangfah Construction Co., Ltd., annotated by Law</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250530_Bangkok-building-4.jpg&q=75"></div><p align="center"><em>An official on-site photo from Sangfah Construction Co., Ltd., annotated by Law</em></p>
 
 Annie Lab also checked the Traffy Fondue, a local complaint platform managed by authorities and used to collect earthquake damage reports .
 
@@ -5940,7 +5940,7 @@ The YTN logo and news title in the first video screenshot (top) matched with the
 
 We traced another screenshot to a December 2022 news report by South Korean broadcaster SBS (archived here ). It reported on a drunken U.S. soldier who assaulted a taxi driver and fled.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2025/03/20250217_USsoldier_4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Comparison between the second screenshot used in the Weibo post and a creenshot from an old news report showing that the two are identical.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F03%2F20250217_USsoldier_4.png&q=75"></div><p align="center"><em>Comparison between the second screenshot used in the Weibo post and a creenshot from an old news report showing that the two are identical.</em></p>
 
 The news logo, the title and the sign language interpreter in the second video screenshot (top) matched with the SBS news report video (bottom) in December 2022.
 

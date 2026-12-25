@@ -258,7 +258,7 @@
 
 外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4394-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
 
 教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
 

@@ -2300,7 +2300,7 @@ The Surreal Times／PEN SO ARTLAB
 
 宏福苑大火至今造成159人死亡，但仍有人失蹤。政府早前透過「一戶一社工」接觸住戶，勞工及福利局局長孫玉菡指，暫時有13戶未能聯絡上，不排除他們全戶罹難。警方正聯絡失聯者和憑相片初步辨認遺體的家屬，安排他們由周一起，分批進行DNA口腔採樣，以作科學鑑定，辨別遺體身分。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/12/11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F11.jpg&q=75"></div><p align="center"><em>11</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F12.jpg&q=75"></div><p align="center"><em>12</em></p>
 
@@ -2308,7 +2308,7 @@ The Surreal Times／PEN SO ARTLAB
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F15.jpg&q=75"></div><p align="center"><em>15</em></p>
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/12/16.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>16</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F16.jpg&q=75"></div><p align="center"><em>16</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F17.jpg&q=75"></div><p align="center"><em>17</em></p>
 
@@ -2532,7 +2532,7 @@ The Surreal Times／PEN SO ARTLAB
 
 入夜後廣福邨平台愈趨多人，義工和居民在平台互相慰問，場面溫暖。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/11/bc065c6c-26d6-4585-a714-9204f23f6274.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Bc065c6c 26d6 4585 a714 9204f23f6274</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Fbc065c6c-26d6-4585-a714-9204f23f6274.jpg&q=75"></div><p align="center"><em>Bc065c6c 26d6 4585 a714 9204f23f6274</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F11%2Ffbce87cb-066a-4777-add4-dbe4b7802b02.jpg&q=75"></div><p align="center"><em>Fbce87cb 066a 4777 add4 dbe4b7802b02</em></p>
 
@@ -2710,7 +2710,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001178.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/10/P1001175.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001175.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2FP1001173.jpg&q=75"></div>
 
@@ -2856,7 +2856,7 @@ Vivien是彩虹邨的居民，也是今次話劇的表演者，劇中有一段�
 
 值得一提的是，香港演員柯煒林憑台灣電影《大濛》入圍最佳男主角。電影以民國白色恐怖時期為背景，講述小人物在時代洪流下為生存而奮鬥的勇氣和情感。大會指，柯煒林飾演由中國大陸來到台灣的男子，原本小奸小惡在這個時代下生存，但後來帶來變化，其散發迷人力量，表現非常精彩。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/10/557551784_1237019051803786_525200862131704544_n.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>557551784 1237019051803786 525200862131704544 n</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F557551784_1237019051803786_525200862131704544_n.jpg&q=75"></div><p align="center"><em>557551784 1237019051803786 525200862131704544 n</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F10%2F558974097_1237012455137779_3967249800372237262_n.jpg&q=75"></div><p align="center"><em>558974097 1237012455137779 3967249800372237262 n</em></p>
 
@@ -3252,7 +3252,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 被問到電影沒有選擇來港取景，他就說這屬於製作方的決定，但他遊走香港時，發現不少地方都很吸引，值得讓遊客看看。他認為新舊之間可以是一種好的交融，有些地方仍有舊香港的部分，會令人產生懷舊之情。「如果人們有機會看到更多這樣的景象、如果香港能保留這種懷舊部分的香港，我覺得會更具吸引力，可能下次就會再有日本電影來港取景。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/08/2508251843_HF100047.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2508251843 hf100047</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F2508251843_HF100047.jpg&q=75"></div><p align="center"><em>2508251843 hf100047</em></p>
 
 標籤：夏日國際電影節、日本、有澤亮哉、池田千尋、三浦潤、九龍城寨、九龍大眾浪漫
 
@@ -3296,7 +3296,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 這次將會是鄭傳軍告別舞台之作，年屆六十的他已決定退休。「講開結婚，因為我已經六十歲，之後（指死後）例如我剩低的東西畀邊個呢？這些都要通過正式的法律手續才可做到，所以去到英國，是因為logistic（手續）問題，我們都諗住簽返張紙啦。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/08/1022.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F1022.jpg&q=75"></div><p align="center"><em>1022</em></p>
 
 鄭傳軍認為，當年王爾德可以離開英國避過囚禁，但王爾德鼎鼎大名，若選擇流亡太窩囊。他希望觀眾反思，愛一個人究竟可以有多大的堅持。
 
@@ -3322,7 +3322,7 @@ OK，既然乘客案件結束，我明確告知值日官：「我要求報案，
 
 走出夢幻旅途，蝦皮下月即將踏入大學生涯，憑著一邊讀書一邊捉精靈，成功讓他考入香港中文大學。他希望將來拍片講解自己玩「Pokémon Go」的心得和技巧，讓其他玩家都有機會可以出國參加比賽。「以前聽過大人說，不少人因為現實而放棄自己兒時的興趣和夢想，我希望可以保持這份初心，堅持對Pokémon的熱愛。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/08/20250822_Pokemon-Go_1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>20250822 pokemon go 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F08%2F20250822_Pokemon-Go_1.png&q=75"></div><p align="center"><em>20250822 pokemon go 1</em></p>
 
 蝦皮自言是「I」人，為人比較內向，現實不易結識朋友，但「Pokémon Go」卻帶他走進另一個世界，可以認識到世界各地不同的面孔，不少更是人氣YouTuber，這是中學校園無法帶給他的人生體驗。為了鑽研這個遊戲，本身不擅長英文的他，不得不觀看和拆解YouTube上的攻略影片，大部分都是說英文，無意中讓他不再害怕英文，甚至增加聽說英文的自信。
 
@@ -3640,7 +3640,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 正當有香港人早前憑馬戲舞技時，馬戲表演其實離大家的身邊並不遠。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/05/P1082963.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082963.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F05%2FP1082868.jpg&q=75"></div>
 
@@ -3780,7 +3780,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 其實這幾年她都有走入校園，擔當浸會大學電影學院表演系的講師，每當談起新一代，她立即又很有信心、很肯定地說：「我們有很多很出色的戲劇工作者，我們絕對有能力將香港的戲劇發展得更加好。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082405.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75"></div>
 
 這令她想起，這晚看見的每一張面孔。「無論是剛剛畢業的、年青的、像我做了三十多年的、甚至如祿叔大半世人奉獻給戲劇的、還是我的老師前輩們，他們都是用了畢生的精力，對於戲劇的專業和堅持，令香港戲劇一直發展至今，我們不要辜負他們的付出，我們要好好保護、守護這塊土壤。」
 
@@ -3842,7 +3842,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 另外，梁仲恆憑《餐廳》奪悲正劇最佳男配角，他說：「我覺得在這個圈子裏，很多人會將愛掛在口邊，但這個團你們是真的會做出來。他多謝家人對他無聲支持，爸爸一個單身寡佬湊大我，不容易，令我驕傲的父親。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082323.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082323.jpg&q=75"></div>
 
 悲正劇最佳男主角：鄧偉傑（右一）
 
@@ -3950,7 +3950,7 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082202.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082405.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082422.jpg&q=75"></div>
 

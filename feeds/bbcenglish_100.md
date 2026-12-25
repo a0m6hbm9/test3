@@ -1,6 +1,6 @@
 ### Camilla misses traditional service at Sandringham due to flu
 
-*2026-12-25 13:25*
+*2026-12-25 14:18*
 
 Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
 
@@ -22,19 +22,19 @@ Both sides accused each other of violations but neither reported major strikes o
 
 
 ---
+### China warns of global economic chaos over US chip law
+
+*2026-12-25 14:01*
+
+Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
+
+
+---
 ### UK records its mildest Christmas Day morning on record
 
 *2026-12-25 10:48*
 
 After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
-
-
----
-### China threatens reprisals as Trump says he'll sign chip controls law
-
-*2026-12-25 12:50*
-
-Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 
 
 ---
@@ -102,14 +102,6 @@ Could sudden change come more quickly than anyone thinks, asks the BBC's world a
 
 
 ---
-### Hundreds brave wintery waters for Christmas Day dips
-
-*2026-12-25 12:21*
-
-Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
-
-
----
 ### Ignore talk of a divided society, Archbishop of Canterbury says
 
 *2026-12-25 12:09*
@@ -123,6 +115,14 @@ Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a 
 *2026-12-25 12:23*
 
 The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
+
+
+---
+### Hundreds brave wintery waters for Christmas Day dips
+
+*2026-12-25 12:21*
+
+Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
 
 
 ---
@@ -158,19 +158,27 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Tribe out of tour after Christmas Eve eye surgery
-
-*2026-12-25 09:43*
-
-Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
-
-
----
 ### 66 goals in 10 games - the most remarkable day in English football history?
 
 *2026-12-25 12:02*
 
 If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
+
+
+---
+### Take on BBC Sport's Christmas crossword
+
+*2026-12-24 06:27*
+
+All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+
+
+---
+### Tribe out of tour after Christmas Eve eye surgery
+
+*2026-12-25 09:43*
+
+Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
 
 
 ---
@@ -195,11 +203,3 @@ Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe befor
 *2026-12-25 08:13*
 
 The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.
-
-
----
-### Sutton's predictions v Everything Everything drummer Michael Spearman
-
-*2026-12-24 13:56*
-
-BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.

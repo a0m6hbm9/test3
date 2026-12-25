@@ -288,7 +288,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 

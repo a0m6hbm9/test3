@@ -4,8 +4,6 @@
 
 中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
 圖像加註文字， 中國遊客在俄羅斯旅遊。圖中並非被罰款遊客。
 
 一名中國遊客在俄羅斯遠東城市符拉迪沃斯托克（中國舊稱「海參崴」）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，處以1萬盧布罰款，約合人民幣810元。
@@ -24,13 +22,13 @@
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
 值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b766/live/2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>海參崴風光</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb766%2Flive%2F2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>海參崴風光</em></p>
 
 符拉迪沃斯托克位於俄羅斯遠東地區，是俄羅斯太平洋沿岸的重要港口，也是太平洋艦隊司令部所在地。
 
@@ -48,7 +46,7 @@
 
 他表示，中俄邊界問題的處理，始終受到兩國外交關係影響。雙方關係友好時，往往傾向尋求共識，對於難以解決的分歧則可能暫時擱置。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1da7/live/3361d660-0045-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1da7%2Flive%2F3361d660-0045-11f2-857b-116d6e26972c.jpg.webp&q=65"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
 
 圖像加註文字， 中國小學生身著紅軍服參加海參崴紀念二戰勝利81周年的國際兒童遊行。
 
@@ -84,8 +82,6 @@
 
 學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
 圖像加註文字， 中國的聖誕節慶祝活動近年屢遭打壓。
 
 圖像來源， AFP via Getty Images
@@ -108,7 +104,7 @@
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -212,9 +208,9 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/13ea/live/eaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
 潘石屹與張欣曾是中國房地產業最知名的企業家夫婦之一。兩人於1995年共同創辦SOHO中國，2007年帶領公司在香港上市，旗下物業遍布北京、上海等主要城市。
 
@@ -232,7 +228,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 微博上，有網民支持向富豪追稅，亦有人質疑：「上面高調放出消息，給當事人和相關人施加壓力……追回錢來，也落不到我們手裡。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6201/live/1d270580-0010-11f2-8437-978ecbd89184.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國財政部照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6201%2Flive%2F1d270580-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國財政部照片</em></p>
 
 離岸信託（offshore trust）是一種依照境外法律設立的財產管理安排，通常涉及三方：將資產放入信託的委託人、負責管理資產的受託人，以及享有信託利益的受益人。
 
@@ -252,7 +248,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 「我感到的只有惶恐，錢在中國不安全，在海外也不安全，但在中國肯定不安全。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9db4/live/315557a0-0010-11f2-8437-978ecbd89184.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9db4%2Flive%2F315557a0-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
 
 中國此次加強離岸信託稅務監管，正值國內經濟增長放緩、房地產市場持續調整，以及地方財政承受壓力之際。
 
@@ -276,7 +272,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 冷寧指出，政府對離岸收入徵稅並不罕見，但中國此次新規有兩個值得注意的特點：一是相關規定具有追溯效力，而追徵年限仍存在模糊空間，為執法部門留下相當大的裁量權；二是即使納稅人尚未實際收到現金收益，也可能產生納稅義務，跨年度抵扣資本損失亦受到限制。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c2a2/live/0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>香港銀行街畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2a2%2Flive%2F0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>香港銀行街畫面</em></p>
 
 她認為，這些規定可能增加民營企業家對財產安全的疑慮。
 
@@ -292,7 +288,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 該人士透露，其父親去年曾遭地方政府追查，被要求支付數億元人民幣，否則可能面臨五年監禁，最終支付5億元人民幣結案。BBC尚未能獨立核實這一說法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1e5a/live/fc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e5a%2Flive%2Ffc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
 
 但中國加強追稅，是否能夠減少資本外流，仍是另一個問題。
 
@@ -330,7 +326,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87bc%2Flive%2F67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
 
 圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -344,7 +340,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
 
 圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
 
@@ -362,7 +358,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 但這次政府施加的壓力巨大，已直接影響市場供需，邢麟舟質疑大規模清退的必要性，並推測整治行動或許與地方財政壓力下的收入考量有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7fa2%2Flive%2Feb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
 
 圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
 
@@ -378,7 +374,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F994f%2Flive%2F26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
 
 圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
 
@@ -394,7 +390,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98f5%2Flive%2F58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
 
 圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
 
@@ -418,7 +414,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海是中國首個將出租車和網約車納入同一法規管理的省市。姚迪預計，類似的措施日後亦會擴展至其他省市。他指出，隨着市場飽和、監管趨嚴，以及自動駕駛技術發展，未來產業容納新進勞工的空間將會越來越小。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba71%2Flive%2Ffc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
 
 圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
 
@@ -468,8 +464,6 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 海格羅夫花園（Highgrove Gardens）將貫穿整個聖誕廣播。英王一直率先在莊園推行有機及可持續的園藝和農業耕作方式，並形容自己的願景是讓花園「賞心悅目，與大自然和諧共存」。人與自然之間的聯繫將成為今年聖誕文告的部分內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 海格羅夫菜園（Highgrove Kitchen Garden）的高級園藝師薩布麗娜·伍德（Sabrina Wood）說：「能夠在一個對他如此特別、又可以與大家分享的地方錄製文告，實在很好。」
 
 「這座花園是他親手打造的，他把自己融入了花園之中，這正是它真正特別的地方。」
@@ -515,8 +509,6 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 但目前，他駐守的這段白雪覆蓋的前線一片平靜。
 
 他告訴我：「現在很安靜。敵軍目前沒有對我們的陣地採取任何行動，我們也沒有觀察到任何重大動向。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 在美國斡旋下，俄烏雙方達成三次短暫停火安排，持續至1月7日東正教聖誕節。首輪停火於烏克蘭當地時間週三（23日）23:00（格林尼治標準時間21:00）生效。
 
@@ -582,7 +574,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 至少在這短暫的一刻，蘇梅似乎恢復了和平。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8230/live/3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8230%2Flive%2F3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 標籤：烏克蘭、蘇梅、俄烏戰爭、俄羅斯、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、軍事、防衛戰
 
@@ -594,7 +586,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 Meta公司表示將提起上訴，稱該決定是基於對其產品和隱私保護措施的「錯誤評估」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 法院裁定，Meta 必須立即停止在荷蘭（Netherlands）銷售其智慧眼鏡。
 
@@ -668,8 +660,6 @@ NASA太空人阿尼爾·梅農（Anil Menon）與加拿大太空總署太空人�
 
 梅農與庫特里克從氣閘漂出，進行多場計畫中的太空漫步之一，拆除故障泵浦並安裝已在太空站上的780磅（353公斤）替換件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 NASA在官方部落格文章中說，太空人成功拆除故障泵浦模組四條快速斷開流體管線中的兩條。這些管線攜帶用於幫助冷卻太空站系統的氨。泵浦在週一（21日）首次出現問題。
 
 該機構表示，太空人在這次長達6小時20分鐘的太空漫步中，「遇到卡死的線軸定位裝置困難」——這是一個夾具，必須在拆除快速斷開前先取下。
@@ -702,9 +692,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 香港理工大學酒店與旅遊業管理學院副教授李恒云向BBC中文表示，相關標語打卡現象由來已久，難以確定何時開始流行。
 
@@ -738,7 +726,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在格魯吉亞首都第比利斯，一名身穿灰色上衣的孕婦坐在光線昏暗的房間內，透過敞開的窗戶向外望。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9c7%2Flive%2F089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯，一名身穿灰色上衣的孕婦坐在光線昏暗的房間內，透過敞開的窗戶向外望。</em></p>
 
 圖像加註文字， 在新法律下，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。
 
@@ -758,11 +746,9 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 布拉金斯卡婭說：「妻子告訴丈夫，如果胚胎無法存活，他們就要離婚，因為他們已經沒有其他辦法共同生育孩子。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
 丈夫現在希望將胚胎轉移到鄰國亞美尼亞，但妻子擔心胚胎無法在運送途中存活。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a475/live/5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa475%2Flive%2F5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
 
 圖像加註文字， 格魯吉亞東正教會長期以宗教和道德理由，反對代孕和體外受精（IVF）。
 
@@ -782,7 +768,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 該機構兩名董事因挪用超過75萬美元（525萬元人民幣；2400萬元新台幣）而被判處10年監禁，其中一人是在缺席情況下受審。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0j3xq94.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 俄烏戰爭爆發 ，促使格魯吉亞成為代孕產業新寵。（2024年）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0j3xq94.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 俄烏戰爭爆發 ，促使格魯吉亞成為代孕產業新寵。（2024年）</em></p>
 
 格魯吉亞執政黨「格魯吉亞夢想黨」（Georgian Dream）強調了人口販運、剝削女性及侵害兒童權利的風險。
 
@@ -876,7 +862,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8a56/live/f08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國太空總署錢德拉X射線天文台拍攝的聖誕樹星團（NGC 2264）影像，這片星雲形似一棵掛滿閃爍裝飾品的聖誕樹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8a56%2Flive%2Ff08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國太空總署錢德拉X射線天文台拍攝的聖誕樹星團（NGC 2264）影像，這片星雲形似一棵掛滿閃爍裝飾品的聖誕樹</em></p>
 
 圖像加註文字， 這個宇宙結構以「假色彩」呈現，有助科學家繪製肉眼不可見波長的分布圖。
 
@@ -927,8 +913,6 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -1096,6 +1080,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
 世界各國紛紛譴責美國進一步限制向海外銷售最強大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的計劃。
 
 在新加坡和馬來西亞，專家警告，限制中國取得這些芯片的努力將徒勞無功。這兩個國家被指是涉嫌向中國走私 Nvidia（輝達／英偉達）芯片行動的核心地點。
@@ -1111,8 +1097,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 對當地半導體產業而言，這場風暴帶來了巨大衝擊。馬來西亞和新加坡與泰國、印尼及巴西一起被列入禁售名單，目前無法購買 Nvidia 的先進芯片。
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc87c%2Flive%2F0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
@@ -1602,7 +1586,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 在中國出現這次中東呼吸綜合徵病例之前，大多數感染病例都在中東地區通報，亞洲、歐洲、北美洲及非洲的其他國家亦曾發現病例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b00/live/bed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b00%2Flive%2Fbed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp&q=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
 
 圖像加註文字， 駱駝是目前唯一已知的 MERS 病毒宿主。
 

@@ -114,32 +114,6 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
-### Masyarakat di Batu Danau harus pelihara perpaduan, keharmonian
-
-*2026-12-24 13:47｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T201829.325.jpg?w=800&ssl=1&quality=75"></div>
-
-LIMBANG, 24 Dis: Masyarakat di kawasan Dewan Undangan Negeri (DUN) Batu Danau disarankan terus memelihara keharmonian, perpaduan dan semangat saling menghormati bagi memastikan kestabilan serta keamanan terus berkekalan.
-
-Ahli Dewan Undangan Negeri (ADUN) Batu Danau, Datu Jack Liam berkata, kepelbagaian kaum dan agama merupakan kekuatan masyarakat yang perlu dipelihara dalam membina komuniti yang harmoni.
-
-“Semangat toleransi, persaudaraan dan kerjasama antara masyarakat menjadi asas penting dalam menyokong pembangunan kawasan itu,” katanya menerusi perutusan sempena sambutan Hari Krismas 2026 dan Tahun Baharu 2027 hari ini.
-
-Dalam perutusan sama, Jack merakamkan penghargaan kepada rakyat Batu Danau atas kepercayaan dan mandat yang diberikan kepadanya untuk terus mewakili kawasan berkenaan.
-
-Beliau turut menghargai mandat rakyat Sarawak kepada Gabungan Parti Sarawak (GPS) pada pilihan raya untuk meneruskan tanggungjawab mentadbir dan membangunkan negeri ini.
-
-“Kepercayaan itu merupakan amanah besar yang akan dilaksanakan dengan penuh komitmen, keikhlasan dan integriti bagi memastikan suara serta kepentingan masyarakat setempat sentiasa diberi perhatian,” ujarnya.
-
-Mengulas aspirasi pembangunan 2027, beliau berkata kerjasama erat antara rakyat, pemimpin masyarakat, agensi kerajaan dan sektor swasta penting bagi membuka lebih banyak peluang pembangunan serta meningkatkan taraf hidup penduduk.
-
-Beliau turut menegaskan komitmen untuk bersama-sama merealisasikan aspirasi Kerajaan Sarawak menjadi negeri maju menjelang 2030.
-
-Sehubungan itu, Jack mengajak seluruh masyarakat tanpa mengira kaum dan agama supaya terus berganding bahu menjayakan agenda pembangunan demi masa depan Batu Danau dan Sarawak.-TVS
-
-
----
 ### 婆航获选东运会官方航司 承接11国健儿航班安排
 
 *2026-12-24 18:30｜Jeeridyne*
@@ -164,7 +138,7 @@ Sehubungan itu, Jack mengajak seluruh masyarakat tanpa mengira kaum dan agama su
 
 *2026-12-24 14:22｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T183928.573.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T183928.573.jpg&q=75"></div>
 
 BAU, 24 Dis: Sebanyak 15 saman dikeluarkan atas pelbagai kesalahan lalu lintas dalam Operasi Kenderaan Perdagangan sempena musim perayaan Krismas yang dijalankan Bahagian Siasatan dan Penguatkuasaan Trafik (BSPT) Ibu Pejabat Polis Daerah (IPD) Bau.
 
@@ -188,7 +162,7 @@ Polis mengingatkan orang ramai bahawa keselamatan jalan raya merupakan tanggungj
 
 *2026-12-24 14:46｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/01/PIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F01%2FPIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg&q=75"></div>
 
 KUALA LUMPUR, 24 Dis: Prinsip Kesetiaan kepada Raja dan Negara perlu terus menjadi pegangan setiap pemimpin serta parti politik khususnya ketika Malaysia berdepan perkembangan yang memerlukan kebijaksanaan selain kematangan kepimpinan demi menjamin kestabilan.
 
@@ -212,21 +186,45 @@ Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ru
 
 
 ---
-### 79 warga Indonesia dihantar pulang melalui ICQS Tebedu
+### Maritim patahkan cubaan seludup 155 ayam sabung di Lahad Datu
 
-*2026-12-24 13:32｜TVS*
+*2026-12-24 14:30｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-18.37.40.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T212742.702.jpg&q=75"></div>
 
-SERIAN, 24 Dis: Seramai 79 warga negara Indonesia dari Depot Imigresen Semuja dihantar pulang ke negara asal melalui Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS) Tebedu, semalam.
+LAHAD DATU, 24 Dis: Agensi Penguatkuasaan Maritim Malaysia (Maritim Malaysia) merampas 155 ekor ayam sabung baka Filipina yang dipercayai cuba diseludup masuk ke negara ini dalam satu operasi di perairan Kampung Sabahat, Felda Sahabat, malam tadi.
 
-Menurut kenyataan JIM Sarawak, operasi pemindahan yang bermula pada jam 8 pagi itu dilaksanakan Jabatan Imigresen Malaysia (JIM) Sarawak menerusi jalan darat dengan kawalan serta pengiringan anggota imigresen.
+Pengarah Maritim Zon Lahad Datu, Komander Maritim Dzulfikhar Ali berkata, dalam kejadian kira-kira jam 8.25 malam itu, pasukan Maritim Zon Lahad Datu yang sedang melaksanakan rondaan menerusi Op Sejahtera 1/2022 dan Op Tiris 4.0 mengesan sebuah bot dalam keadaan mencurigakan.
 
-“Komandan Depot Imigresen Semuja, Muhammad Salman Jafri turut menyertai operasi berkenaan bersama anggota pengiring bagi memastikan proses pemindahan berjalan lancar, teratur dan terkawal.
+“Bertindak atas maklumat risikan, pasukan berkenaan segera memintas bot terbabit, namun suspek memecut ke arah daratan berhampiran Kampung Sabahat sebelum melarikan diri.
 
-“Kesemua mereka diserahkan secara rasmi kepada wakil Konsulat Jeneral Republik Indonesia (KJRI), Dimas, dalam keadaan baik dan terkawal untuk urusan kepulangan ke negara asal,” kata kenyataan itu.
+“Hasil pemeriksaan menemukan 155 ekor ayam sabung baka Filipina di dalam bot berkenaan.Nilai keseluruhan rampasan membabitkan ayam sabung, bot dan enjin sangkut dianggarkan RM170,000,” katanya dalam kenyataan hari ini.
 
-Pelaksanaan pemindahan itu mencerminkan komitmen berterusan JIM Sarawak dalam memastikan pengurusan tahanan serta proses penghantaran pulang warga asing dilaksanakan dengan selamat dan mengikut prosedur serta peraturan imigresen yang berkuat kuasa.-TVS
+Katanya, Maritim Malaysia akan terus mempergiatkan rondaan dan pemantauan di perairan negara bagi membanteras aktiviti penyeludupan serta memastikan keselamatan dan kedaulatan perairan negara sentiasa terpelihara.
+
+“Kesemua rampasan dibawa ke Jeti Pangkalan Maritim Felda Sahabat sebelum diserahkan kepada pegawai penyiasat untuk tindakan lanjut.
+
+“Pengimportan haiwan termasuk unggas ke Sabah tertakluk kepada keperluan lesen import dan pemeriksaan veterinar bagi mencegah kemasukan serta penularan penyakit haiwan,” ujarnya.
+
+Kes disiasat mengikut Akta Kastam 1967, Enakmen Haiwan 2015 (Sabah) dan Akta Binatang 1953. – TVS
+
+
+---
+### Aliran trafik dijangka meningkat menjelang tengah malam ini
+
+*2026-12-24 14:30｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-70.jpg&q=75"></div>
+
+KUALA LUMPUR, 24 Dis: Aliran trafik di lebuh raya utama negara dijangka terus meningkat menjelang tengah malam ini berikutan pergerakan orang ramai pulang ke kampung bersempena dengan sambutan Hari Krismas esok serta cuti hujung minggu, di samping tempoh diskaun tol yang berakhir tengah malam ini.
+
+Jurucakap Lembaga Lebuhraya Malaysia (LLM) berkata setakat 8 malam tadi, laluan menghala ke utara sesak di kawasan Sungai Buloh, selain di Pulau Pinang membabitkan laluan selepas Plaza Tol Juru menghala ke Perai.
+
+Bagi arah selatan, beliau berkata trafik sesak dari Plaza Tol Sungai Besi menghala ke Bangi, manakala di Johor melibatkan laluan dari Kulai ke Senai susulan kerja-kerja pelebaran lebuh raya di kawasan Simpang Renggam menghala ke selatan.
+
+Bagaimanapun, aliran trafik menghala ke Pantai Timur dilaporkan lancar dan tiada sebarang insiden atau kemalangan dilaporkan berlaku.
+
+LLM turut menasihati pengguna lebuh raya supaya memandu dengan berhati-hati dan tidak tergesa-gesa semata-mata untuk mengejar tempoh diskaun tol bagi mengelakkan risiko kemalangan. -TVS
 
 
 ---
@@ -262,7 +260,7 @@ Pelaksanaan pemindahan itu mencerminkan komitmen berterusan JIM Sarawak dalam me
 
 民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
 
 
 ---
@@ -294,7 +292,7 @@ Pelaksanaan pemindahan itu mencerminkan komitmen berterusan JIM Sarawak dalam me
 
 *2026-12-24 10:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
 
 （古晋24日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着越来越多跨国企业进驻砂各领域，不仅进一步提升了砂投资吸引力，也为经济发展注入新动力。
 
@@ -354,13 +352,33 @@ Pelaksanaan pemindahan itu mencerminkan komitmen berterusan JIM Sarawak dalam me
 
 此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg&q=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg&q=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg&q=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+
+
+---
+### Op Cegah Jenayah: Lima lelaki ditahan di Kota Samarahan
+
+*2026-12-25 01:30｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-SAMARAHAN-IPD-OPCEGAHJENAYAH.jpg&q=75"></div>
+
+KOTA SAMARAHAN, 25 Dis: Lima lelaki ditahan dalam Op Bersepadu Cegah Jenayah yang dilaksanakan Ibu Pejabat Polis Daerah (IPD) Kota Samarahan di sekitar daerah ini semalam.
+
+Ketua Polis Daerah Kota Samarahan, Superintendan Mohd Irwan Hafiz Md Radzi berkata, daripada jumlah itu, tiga lelaki ditahan kerana disyaki terbabit dalam kesalahan berkaitan dadah, manakala dua lagi ditahan bagi membantu siasatan kes pecah rumah.
+
+“Dalam operasi berkenaan, polis turut merampas bahan disyaki syabu dengan anggaran berat kasar 1.50 gram serta beberapa barangan yang dipercayai mempunyai kaitan dengan kes pecah rumah.
+
+“Operasi yang melibatkan seramai 11 pegawai dan anggota polis itu turut menyaksikan pemeriksaan terhadap 64 kenderaan dan 74 individu,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu lintas hasil pemeriksaan yang dijalankan.
+
+“Operasi berkenaan bertujuan mencegah jenayah pecah rumah dan curi, selain membanteras penyalahgunaan dadah serta meningkatkan tahap keselamatan masyarakat setempat,” tegasnya. – TVS
 
 
 ---
@@ -416,7 +434,7 @@ Pelaksanaan pemindahan itu mencerminkan komitmen berterusan JIM Sarawak dalam me
 
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
 
 
 ---
@@ -468,7 +486,7 @@ Pelaksanaan pemindahan itu mencerminkan komitmen berterusan JIM Sarawak dalam me
 
 *2026-12-24 09:04｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KPN-KENYATAAN.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KPN-KENYATAAN.jpg&q=75"></div>
 
 （吉隆坡24日讯）针对马来西亚边境管制与保护机构（AKPS）前总监拿督斯里莫哈末苏海里所发出的停职令，并不属于惩罚，也不代表已裁定他涉及任何罪行。全国总警长丹斯里莫哈末卡立解释，这项行动属于公务纪律管理程序中的行政措施。
 

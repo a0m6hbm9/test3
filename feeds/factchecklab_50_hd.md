@@ -1396,7 +1396,7 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 相似說法亦於X（前稱Twitter）和YouTube傳播。X用戶「找尋歷史腳步-柏」發佈於9月26日的片段獲得310個讚好、138個回應及逾58.5萬次查看。 [4] YouTube頻道「升旗易日報」發佈的影片獲得逾2.3萬次觀看。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75"></div>
 
@@ -2290,7 +2290,7 @@ Facebook用戶「大马观察站 Malaysia Observer」和「林家輝」亦發佈
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-----Wanjun-Xie.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/08/X-GBC.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FX-GBC.png&q=75"></div>
 
 圖4-5：X用戶「谢万军 Wanjun Xie」及「GBC」帖文截圖。
 
@@ -2692,7 +2692,7 @@ Instagram上也有流傳相同宣稱及類似影片。Instagram用戶「stan77a�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-6-------.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/07/-7-------.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-7-------.png&q=75"></div>
 
 圖6-7：抖音用戶「福派麻椒鸡，」影片及微博用戶「周大静同学」帖文截圖。
 
@@ -2804,7 +2804,7 @@ Threads用戶「Henry」於2026年6月30日發佈相同片段，並配上一句�
 
 有用戶於YouTube頻道「夜半路燈」片段留言稱「這是AI片，原版我前陣子有看過 是個中國大叔」，並附上一段YouTube連結。點擊可導向至YouTube頻道「Mirena」發佈於2026年6月16日的影片，該影片畫面更為清晰且顯示更多畫面，桌上容器和周圍環境等細節與網傳片段一致，惟片中主角為另一黑衣男子，下方顯示文字「6月15日 山东」。 [11]
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/07/8-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖8：YouTube頻道「Mirena」片段截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F8-1.png&q=75"></div><p align="center"><em>圖8：YouTube頻道「Mirena」片段截圖。</em></p>
 
 使用Google逆向搜尋影片截圖，可發現最早結果為抖音用戶「小四！」發佈於2026年6月15日的片段，惟畫面中並未顯示中文字幕，片段下方註明「虛構演繹，僅供娛樂」。 [12] 瀏覽「小四！」過往內容可見同樣相貌的男子出鏡，內容多為以日常生活和修理汽車為題材的搞笑片段，且該用戶IP屬地為山東省。 [13]
 

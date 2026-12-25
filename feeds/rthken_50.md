@@ -1,8 +1,20 @@
+### China to expand fiscal spending in 2027: Lan Fo'an
+
+*2026-12-25 22:03｜Aaron Tam*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882863_1_20261225220331.jpg&q=75"></div>
+
+The Ministry of Finance says that fiscal work in 2027 will place greater emphasis on investing in people. File photo: AFP
+
+The nation will implement a more proactive and effective fiscal policy in 2027 and expand fiscal spending to strongly support economic growth, Finance Minister Lan Fo'an said. Speaking at the national fiscal work conference held on Thursday and Friday, Lan stressed the need to sustain policy support, make full use of available policy space and place greater emphasis on policy effectiveness. Lan said China will rationally allocate the quota for new local government debt, use bond proceeds more precisely, and strengthen coordination between fiscal and financial policies to amplify the multiplier effect of government spending. The country will optimise the structure of fiscal spending, increase transfer payments to local governments, and strengthen their own fiscal capacity and ability to coordinate the use of funds, he said. Lan noted that fiscal work in 2027 will place greater emphasis on investing in people, with a focus on ensuring and improving people's livelihoods. He said efforts will be made to promote employment among key groups, implement childcare subsidy policies, support efforts to accelerate the establishment of a long-term care insurance system, and appropriately raise basic old-age benefits for urban and rural residents and basic pensions for retirees. Lan added that China will continue to deepen fiscal and tax reform, further advance zero-based budgeting reform, and study ways to improve tax policies for new industries and new business formats. (Xinhua)
+
+
+---
 ### Pope prays for peace in Christmas blessing
 
 *2026-12-25 20:48*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882860_1_20261225204859.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882860_1_20261225204859.jpg&q=75"></div>
 
 Pope Leo delivers the traditional Christmas Day speech from St Peter's Basilica. Photo: Reuters
 
@@ -26,7 +38,7 @@ Evening News on TV32 - Dec 25
 
 South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration sy...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882848_1_20261225185556.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882848_1_20261225185556.jpg&q=75"></div>
 
 Experts have warned that AI agents capable of carrying out multi-stage cyberattacks with minimal human intervention are allowing hackers to strike faster and on a larger scale. Photo illustration: AFP
 
@@ -38,7 +50,7 @@ South Korea's customs agency said on Friday that a suspected AI-powered hack had
 
 *2026-12-25 18:32｜Aaron Tam*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882847_1_20261225183228.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882847_1_20261225183228.jpg&q=75"></div>
 
 The Jiaolong is the nation's first manned submersible capable of operating at depths exceeding 7,000 metres. File photo: Xinhua
 
@@ -50,7 +62,7 @@ A Chinese research vessel carrying an international team of scientists set sail 
 
 *2026-12-25 18:01*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882841_2_20261225180134.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882841_2_20261225180134.jpg&q=75"></div>
 
 The Mynaportal service has been offline for nearly a week. Photo illustration: AFP
 
@@ -62,7 +74,7 @@ Japan said on Friday that the personal data of around 300,000 people may have be
 
 *2026-12-25 17:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882843_1_20261225171224.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"></div>
 
 Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees. Photo: RTHK
 
@@ -74,7 +86,7 @@ The observatory issued a cold-weather warning at 4.20pm on Friday as a strong wi
 
 *2026-12-25 16:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882835_1_20261225162009.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_1_20261225162009.jpg&q=75"></div>
 
 The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
 
@@ -86,7 +98,7 @@ Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week –
 
 *2026-12-25 16:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882834_1_20261225161539.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"></div>
 
 John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
 
@@ -98,7 +110,7 @@ To mark Christmas, Chief Executive John Lee said on Friday that the government w
 
 *2026-12-25 16:15｜Robert Yeap*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882833_2_20261225161538.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882833_2_20261225161538.jpg&q=75"></div>
 
 Guo Jiakun says the United States should cease all forms of blockades and sanctions against Cuba. File photo: AFP
 
@@ -112,7 +124,7 @@ Beijing said on Friday that Washington should cease all threats of force against
 
 City University of Hong Kong’s move to close down its School of Continuing and Professional Education Continuing e...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882823_1_20261225152153.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882823_1_20261225152153.jpg&q=75"></div>
 
 City University will coordinate courses so that present Scope students can finish their studies. Photo: RTHK
 
@@ -124,7 +136,7 @@ City University of Hong Kong’s move to close down its School of Continuing and
 
 *2026-12-25 15:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882831_1_20261225151229.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882831_1_20261225151229.jpg&q=75"></div>
 
 During the operation, police officers carried out breathalyser tests for more than 1,400 drivers. Photo courtesy of Hong Kong Police Force
 
@@ -386,7 +398,7 @@ Mainland and Hong Kong stocks ended higher on Thursday as an extension of the tr
 
 *2026-12-24 15:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882702_5_20261224152824.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882702_5_20261224152824.jpg&q=75"></div>
 
 The Jockey Club is taking over ownership of Doodle (pictured) and providing temporary stabling for Elmo. Screenshot courtesy of International Riding Centre's website
 
@@ -398,11 +410,11 @@ The Hong Kong Jockey Club said on Thursday it would step in to safeguard the wel
 
 *2026-12-24 14:54*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882709_1_20261224133122.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_1_20261224133122.jpg&q=75"></div>
 
 Emergency responders attend to commuters hit by the coach during its rampage through Singapore's expressway. Photo: Xinhua
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882709_2_20261224133122.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_2_20261224133122.jpg&q=75"></div>
 
 Traffic is brought to a halt on one of the expressways in the wake of the rampage by the bus driver. Photo: Xinhua
 
@@ -414,7 +426,7 @@ Singapore police fatally shot a driver who ploughed his employer's empty bus int
 
 *2026-12-24 12:57｜Aaron Tam*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882707_1_20261224125730.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882707_1_20261224125730.jpg&q=75"></div>
 
 The truce between China and the US was due to expire on January 10. File photo: AFP
 
@@ -434,7 +446,7 @@ Customs officers arrested seven people and seized around 1,124 suspected control
 
 *2026-12-24 12:35｜Robert Yeap*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882698_1_20261224120340.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882698_1_20261224120340.jpg&q=75"></div>
 
 The number of newborns has remained at eight million despite a decline in births in recent years. File photo courtesy of Xinhua
 
@@ -446,7 +458,7 @@ China has granted childcare subsidies to more than 29 million people across the 
 
 *2026-12-24 12:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882700_1_20261224123100.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882700_1_20261224123100.jpg&q=75"></div>
 
 Long queues were seen at the West Kowloon High-Speed Rail Station as people headed out of Hong Kong for the Christmas break. Photo: RTHK
 
@@ -458,7 +470,7 @@ Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up 
 
 *2026-12-24 12:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882704_1_20261224122422.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882704_1_20261224122422.jpg&q=75"></div>
 
 Following a review of the incident, Ocean Park has said it has decided to adopt more prudent criteria for suspending rides. File photo: RTHK
 
@@ -472,7 +484,7 @@ Ocean Park Tower will resume operations on Thursday after a technical investigat
 
 South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882694_1_20261224113233.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882694_1_20261224113233.jpg&q=75"></div>
 
 Chey Tae-won has said, through his lawyer, that he will pay his ex-wife US$706 million ordered by the courts. File photo: Reuters
 
@@ -486,7 +498,7 @@ South Korea's supreme court on Thursday upheld an appeals court ruling ordering 
 
 Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly r...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882691_1_20261224111201.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882691_1_20261224111201.jpg&q=75"></div>
 
 Umno leaders announce their decision to leave the ruling coalition at a press conference in Kuala Lumpur. File photo: Reuters
 
@@ -498,7 +510,7 @@ Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers an
 
 *2026-12-24 11:02*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882689_1_20261224110238.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882689_1_20261224110238.jpg&q=75"></div>
 
 Lawmaker Bill Tang says the licensing regime is expected to encourage the industry to be more cautious. File photo: AFP
 
@@ -510,7 +522,7 @@ Bringing claw machine and pachinko-style shops under a licensing regime is a key
 
 *2026-12-24 10:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882687_1_20261224102821.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882687_1_20261224102821.jpg&q=75"></div>
 
 The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
 
@@ -595,17 +607,3 @@ Min Aung Hlaing said the truce would allow Christian communities to "celebrate j
 Jamie Clarke reports
 
 Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the country's military will stop all offensive operations in its civil war with a range of rebel groups for two days starting on December 24. The halt in offensives will last from December 24 to 26 to allow Christian ethnic groups to celebrate Christmas, he said, adding that the truce would not include actions of "self-defence". "May all concerned be able to celebrate the Christmas festival in peace and happiness during this period," Min Aung Hlaing said in a televised speech on state media. Christmas is not a widely observed holiday in Myanmar, a predominantly Buddhist country, though several of the major groups that the military is battling have Christian members. Myanmar's civil war intensified after the military overthrew the elected government in February 2021 by arresting Nobel laureate Aung San Suu Kyi. The military is battling groups including long-established ethnic armies and anti-junta outfits formed since the coup. The military-backed government has announced that it plans to hold a peace conference from February 5 to 9 in the capital, Naypyidaw. The conflict has killed over 100,000 people and displaced 3.8 million, prompting Asean and neighbouring countries to call for an immediate ceasefire. Previous attempts to broker peace have had limited success. (Reuters)
-
-
----
-### Ukraine truce starts after day of Russian attacks
-
-*2026-12-24 07:27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882665_1_20261224072745.jpg&q=75"></div>
-
-Russia had launched missiles and drones against Ukraine targets hours before the Christmas ceasefire began. Photo: Reuters
-
-Jamie Clarke reports
-
-A rare and fragile Christmas truce between Russia and Ukraine took hold late on Wednesday, following almost 24 hours of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The first of three 48-hour ceasefires over the next two weeks, the pause came into effect at 23.01 Kyiv time and will run until the end of Friday, December 25. Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement. On the streets of both capitals, expectations were low as to whether the two days would pass without incident. Ukrainian President Volodymyr Zelensky had earlier called Russia "evil" with a "desire to destroy lives" after a barrage of more than 80 missiles and 200 drones. Six people were killed in Kyiv, four in the southern city of Zaporizhzhia – including a mother and her two daughters, aged 11 and 13, in their apartment – and two people in Dnipro. The Russian strikes set the Kyiv headquarters of the International Committee of the Red Cross (ICRC) ablaze, damaged a building housing Canadian diplomats and cut power to hundreds of thousands of families as temperatures hovered around freezing. "I don't believe in anything anymore... only in God," Ukrainian pensioner Sergiy Alchynsky told AFP, laughing when asked if he believed the truce would hold. In Moscow, Kremlin spokesman Dmitry Peskov threatened a "massive" and "immediate" response should Kyiv violate the agreement. Zelensky pledged Ukraine would "respond in kind if there are any violations by Russia." Previous deals to halt fighting have had mixed success. Short ceasefires around Orthodox Easter have seen a pause in long-range attacks but allegations by both sides of hundreds of violations at the front line. Ukrainian officials have this time urged families with children to take the opportunity of a pause to leave frontline towns. Despite the agreements for three festive truces, there has been no progress in US-led negotiations on bringing about a permanent end to Europe's worst conflict since World War II. Hundreds of thousands have been killed since Russia launched a full-scale assault in February 2022. Millions more have been forced from their homes in eastern and southern Ukraine, which has been decimated by the fighting. Putin has lately doubled down on his demands for sweeping territorial and political concessions from Ukraine. Asked during an end-of-year TV conference earlier in December when the war would end, he did not say. Kyiv has called for the truces to be rolled over into a lasting ceasefire. It pointed to Russia's attack on Wednesday as evidence that Moscow does not want an end to the fighting. The European Union's top diplomat said the "world will be watching how Russia respects" the agreement. "The Kremlin's brutality is on full display, even on the eve of Christmas," Kaja Kallas said on X. "There must be no impunity for Russia's crimes." On the streets of Moscow, some Russians who spoke to AFP did not want their army to let up attacking Ukraine. Alexei, 68, hoped "the war will end in 2027 as Ukraine's human and financial reserves will run out". But Viktor was more subdued. "The conditions that our country is putting forward are, I fear, unacceptable to Ukraine. This means that agreements are unlikely," said the 67-year-old. (AFP)

@@ -1,3 +1,23 @@
+### Finland downed suspected Russian cruise missile, Stubb says
+
+*2026-12-25 13:45*
+
+The Finnish president said the incident didn't seem to be deliberate. NATO's chief said the alliance would continue strengthening its defenses on its eastern flank.
+
+標籤：News
+
+
+---
+### Bangladesh braces for possible return of ex-PM Sheikh Hasina
+
+*2026-12-25 13:34*
+
+The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.
+
+標籤：World
+
+
+---
 ### Iran: Victims without justice one year after protests
 
 *2026-12-25 13:20*
@@ -173,26 +193,6 @@ A search was still underway for two Indian sailors missing after their oil tanke
 *2026-12-24 08:19*
 
 From decorating Christmas trees to swimming in icy water, many Germans are enjoying their holiday break. Some cities organized dinners for the country's homeless too.
-
-標籤：News
-
-
----
-### US, China extend trade truce by six months amid AI chip tensions
-
-*2026-12-24 03:37*
-
-Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.
-
-標籤：News
-
-
----
-### Catherine Pollard sworn in as UN's first female interim leader
-
-*2026-12-24 00:11*
-
-The temporary appointment came after the world's most powerful nations failed to agree on a UN chief ⁠despite months ⁠of diplomatic negotiations.
 
 標籤：News
 

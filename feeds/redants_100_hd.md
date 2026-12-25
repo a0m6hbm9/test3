@@ -7476,7 +7476,7 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 “新加坡人赚到了，现在我们去日本可以享受难得清静了哈哈！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe8931ba6331cdc12c545cdc1359ebc21d7aefcb4b0b34d7df5f819757dfccf6e&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/e8931ba6331cdc12c545cdc1359ebc21d7aefcb4b0b34d7df5f819757dfccf6e?w=1200&ssl=1&quality=75"></div>
 
 还有网民建议中国游客不妨考虑去马国，旅游花费低，性价比高。
 

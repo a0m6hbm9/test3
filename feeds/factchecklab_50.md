@@ -1974,7 +1974,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 同日，Facebook專頁「雪行者2」亦發佈帖文，宣稱福奇曾發短訊「話COVID疫苗可能會殺死第一孕期嘅未出世嬰兒」，又宣稱「一個2021年4月嘅研究入面，有82%孕婦流產」。帖文獲得57個讚好、4個留言及14次分享。 [4]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40"></div>
 

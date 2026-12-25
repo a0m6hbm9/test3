@@ -138,7 +138,7 @@
 
 新政府上台，舊傳統被打破。隨著極右翼德國選擇黨（AfD）執掌德國東部薩安州，當地天主教會表示不再安排傳統的「三王頌歌」隊伍到訪州政府，以避免這一活動被政治利用。按照傳統，每年1月初，兒童和青少年會走街串巷，送上新年祝福，並為世界各地有需要的兒童募集善款。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75347279_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每年1月6日三王節前後，德國各地數以萬計的兒童和青少年會裝扮成《聖經》中前往朝拜耶穌的「東方三博士」唱歌、送上祝福，並為兒童募集善款。這一傳統也被稱為「三王頌歌」（Sternsingen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75347279_605.jpg&q=75"></div><p align="center"><em>每年1月6日三王節前後，德國各地數以萬計的兒童和青少年會裝扮成《聖經》中前往朝拜耶穌的「東方三博士」唱歌、送上祝福，並為兒童募集善款。這一傳統也被稱為「三王頌歌」（Sternsingen）。</em></p>
 
 每年1月6日三王節（又稱主顯節）前後，德國各地數以萬計的兒童和青少年會裝扮成《聖經》中前往朝拜耶穌的「東方三博士」唱歌、送上祝福，並為兒童募集善款。這一傳統也被稱為「三王頌歌」（Sternsingen）。 圖片來源： Philipp von Ditfurth/dpa/picture alliance
 
@@ -162,7 +162,7 @@
 
 咨詢公司安永（EY）周五（12月24日）發表的分析報告顯示，去一年，德國大型企業的營收顯著增長，但利潤卻略有下滑，汽車行業的危機拖累了整體表現。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71520887_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾汽車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71520887_605.jpg&q=75"></div><p align="center"><em>大眾汽車</em></p>
 
 安永指出，唯一出現明顯營業額下滑的行業是汽車業——大眾、梅賽德斯-賓士和寶馬三大汽車製造商的營業額都有所下降。 圖片來源： Hendrik Schmidt/dpa/picture alliance
 
@@ -192,7 +192,7 @@
 
 德國復興信貸銀行(KfW)首席經濟師舒馬赫(Dirk Schumacher)在接受報業聯盟《德國編輯部網路》採訪時表示，歐洲應當動用懲罰性關稅等更強硬手段來抵禦中國的低價商品湧入。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71531609_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>復興銀行大門</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71531609_605.jpg&q=75"></div><p align="center"><em>復興銀行大門</em></p>
 
 德國國資的復興銀行 圖片來源： Ralph Peters/IMAGO
 
@@ -272,7 +272,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 美國總統川普表示，將在未來幾周內決定是否有必要對古巴動武，並強調古巴不能擁有任何可能威脅美國的武器。古巴國家主席迪亞斯-卡內爾說，軍隊戰備已達到很高水準。中國外交部要求美方立即停止武力威脅和封鎖制裁，聯合國秘書長呼籲和平解決分歧。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76815500_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年4月16日，古巴國家主席迪亞斯-卡內爾（Miguel Diaz-Canel，圖中）在哈瓦那出席古巴革命社會主義性質宣佈65周年紀念活動。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76815500_605.jpg&q=75"></div><p align="center"><em>2026年4月16日，古巴國家主席迪亞斯-卡內爾（Miguel Diaz-Canel，圖中）在哈瓦那出席古巴革命社會主義性質宣佈65周年紀念活動。</em></p>
 
 上周五（12月18日），川普曾預測古巴將發生「非常戲劇性、非常積極的事情」。古巴國家主席迪亞斯-卡內爾（Miguel Diaz-Canel）隨後警告，任何軍隊若進攻古巴，都將面對「人間地獄」。圖為2026年4月16日，迪亞斯-卡內爾（圖中）在哈瓦那出席古巴革命社會主義性質宣佈65周年紀念活動。 圖片來源： Ramon Espinosa/AP Photo/dpa/picture alliance
 
@@ -308,7 +308,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 德國前總理施羅德在平安夜發表影片講話，呼籲通過外交途徑結束俄烏戰爭。然而，在談及這場持續多年的戰爭時，他既沒有提及俄羅斯，也沒有提及俄羅斯總統普丁。這番講話引發德國政界爭議，也讓施羅德與普丁長期以來的密切關係再次成為輿論焦點。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79583352_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>資料圖片：施羅德在零售商Hyperglobus旗下的一家超市發表講話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79583352_605.jpg&q=75"></div><p align="center"><em>資料圖片：施羅德在零售商Hyperglobus旗下的一家超市發表講話</em></p>
 
 資料圖片：施羅德和夫人金素妍拜訪零售商Hyperglobus旗下的一家超市 圖片來源： RBC/Handout/REUTERS
 
@@ -342,7 +342,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 台灣近日有網紅前往中國旅遊、穿藏服擺拍，引發「文化挪用」等爭議。DW 採訪多名海外藏人以及台灣學者，試圖理解怎樣才算「文化挪用」？藏人怎麼看待自己的文化困境？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113583_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113583_605.jpg&q=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
 
 中國西藏自治區及周邊「藏區」興起「藏服旅拍」行程，數小時包辦服裝、道具、妝髮，卻引發「文化挪用」爭議。圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -360,7 +360,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/56082508_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F56082508_605.jpg&q=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
 
 台灣網紅12月發佈藏服體驗照，卻被質疑將藏族傳統文化元素當成擺拍打卡素材，涉及「文化挪用」（cultural appropriation）。然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？ 圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。 圖片來源： Zhan Yan/Xinhua News Agency/picture alliance
 
@@ -378,7 +378,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 台灣國立陽明交通大學人文社會學系教授潘美玲則向DW表示，核心爭議在於前往西藏旅遊、穿著藏服的遊客，是否意識到藏人在中國所處的不對等權力關係。「如果我們沒有意識，很可能就會做出被視為文化挪用的行為。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113736_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113736_605.jpg&q=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
 
 學者認為，藏服體驗是否涉及文化挪用，需檢視產業是否存在剝削情況，爭議也關乎遊客是否意識到藏人在中國所處的不對等權力關係。圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -468,7 +468,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 即將卸任的德國總統施泰因邁爾在任內最後一次聖誕致辭中警告，仇恨和憤怒正在毒化社會氣氛。不過，他對德國民主依然充滿信心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287758_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287758_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
 
 國家元首施泰因邁爾：「多樣性並非負擔，而是我們的力量。」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -492,7 +492,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 「真正心懷感恩的人，也會感到自己有責任做些什麼。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287733_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287733_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
 
 聯邦總統施泰因邁爾身處裝飾一新的官邸中：「難得的休憩」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -1036,7 +1036,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199086_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -1048,7 +1048,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199219_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -1056,7 +1056,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 
@@ -1334,7 +1334,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 23日，美國宣佈跟中國的貿易休戰再一次延長，中國商務部24日也證實此事。此前，美中貿易協議也曾延長2個月；如今再增加半年時間，兩國之間的貿易戰休兵至少會延續到明年7月。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80235321_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80235321_605.jpg&q=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
 
 川普和習近平今年總共會晤四次，兩次在美國，兩次在中國。 圖片來源： Anna Moneymaker/Getty Images/AFP
 
@@ -1694,7 +1694,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 韓國國會請願網站上的一項呼籲終止對中國人免簽政策的倡議，已徵集到超過5萬人聯署。請願者提出這一要求的理由是保障韓國社會的安全。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65288237_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首爾仁川機場大廳</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65288237_605.jpg&q=75"></div><p align="center"><em>首爾仁川機場大廳</em></p>
 
 請願者認為，韓國外國人數量增加導致民眾對治安的擔憂升高 圖片來源： Kim Jae-Hwan/ZUMA Wire/imago images
 
@@ -1716,7 +1716,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 相關請願認為，韓國有必要重新評估中國團體遊客免簽政策，並加強外國人在入境前的身份及犯罪風險審查，並進一步加強國際犯罪訊息共享合作。對於有犯罪記錄的外國人，應進一步收緊入境管理措施。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74223300_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74223300_605.jpg&q=75"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
 
 在濟州隨處可見專為中國遊客開設的商鋪 圖片來源： Don Huh/DW
 
@@ -1738,7 +1738,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知名藝術家艾未未在中國曾被秘密拘押81天。但在德國電視一台一檔時政脫口秀節目中，他表示，自己希望回到中國生活。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/66843606_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾未未</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F66843606_605.jpg&q=75"></div><p align="center"><em>艾未未</em></p>
 
 （資料圖片）艾未未：「是的，我想念中國，即使我在那裡受到如此糟糕的對待。」 圖片來源： :Justin Ng/Avalon/Photoshot/picture alliance / Photoshot
 
@@ -1760,7 +1760,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 以為在拍電影，沒想到是親身上戰場！煙火連天、紅旗漫卷，法新社記者在貴州婁山關體驗一次「沉浸式」長征戰役，到底有多震撼？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78255431_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78255431_605.jpg&q=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
 
 中國西南部貴州省的婁山關「紅色旅遊景點」再現昔日戰場 圖片來源： Jade Gao/AFP
 
@@ -2188,7 +2188,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2202,7 +2202,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2230,7 +2230,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70936866_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2258,7 +2258,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2278,7 +2278,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -2306,7 +2306,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 網上仍可購買12月31日在全國正式上映之後場次的電影票。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68416113_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
 
 2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
 
@@ -2322,7 +2322,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73999535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
 
 2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
 
@@ -2562,7 +2562,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 德國漢堡中央火車站剛迎來啟用120周年，卻遭遇一場意想不到的鴿糞危機。數十年來堆積的鴿糞竟讓車站天花板面臨坍塌風險。如何在兼顧動物保護的同時有效控制鴿群數量，也是德國許多城市面臨的難題。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196580_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196580_605.jpg&q=75"></div><p align="center"><em>漢堡火車站一處夾層天花板因大量鴿糞重壓受損</em></p>
 
 漢堡火車站一處夾層天花板因大量鴿子糞便而面臨坍塌風險 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -2576,7 +2576,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 德鐵表示，此次修繕是改善車站清潔及旅客使用環境的措施之一，未來將加強清潔，並採取符合動物保護原則的驅鳥措施，盡可能避免類似情況再次發生。相關工程預計於2027年春季完工。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80196594_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80196594_605.jpg&q=75"></div><p align="center"><em>漢堡火車站內的鴿子</em></p>
 
 漢堡火車站曾採取架設防鳥網、鋼絲及防鳥刺等措施，但未能有效阻止鴿子筑巢 圖片來源： Christian Charisius/dpa/picture alliance
 
@@ -2592,7 +2592,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 從銷售到薩克森-安哈爾特州州長——烏爾裡希‧西格蒙德現已成為「德國選擇黨」（AfD）中首位掌握實權的政治人物。他是如何精心包裝自己的公眾形象？又將如何著手改變該州的發展方向？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80160932_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏爾裡希‧西格蒙德（Ulrich Siegmund）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80160932_605.jpg&q=75"></div><p align="center"><em>烏爾裡希‧西格蒙德（Ulrich Siegmund）</em></p>
 
 當選州長的烏爾裡希‧西格蒙德（Ulrich Siegmund）計畫推行涵蓋移民、公共廣播、教育、文化及安全等方面的選擇黨右翼綱領 圖片來源： Revierfoto/dpa/picture alliance
 
@@ -2614,7 +2614,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 二十歲出頭時，西格蒙德看上去將走上一條從商之路。他接受過批發商培訓，在一家眼科診所擔任了三年客戶經理，並在創辦自己的公司之前獲得了「商業心理學和管理」學士學位。求學期間，他曾自費前往中國參加管理培訓。今年9月，他在接受鳳凰衛視記者的採訪時表示，他對中國文化和經濟發展印象深刻；"若當選州長，願在相互尊重平等前提下，推進對華經貿合作"。他還批評德國現政府對華政策，稱不應向外輸出自身政治理念。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80177168_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>薩安州州長西格蒙德和他任命的內政部長</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80177168_605.jpg&q=75"></div><p align="center"><em>薩安州州長西格蒙德和他任命的內政部長</em></p>
 
 西格蒙德領導的州政府內閣已於12月8日宣誓就職 圖片來源： Hendrik Schmidt/dpa/picture alliance
 
@@ -2648,7 +2648,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 一年一度的台北—上海雙城論壇是台灣與中國大陸之間僅存的高級別官方對話。台灣政府已批准上海市副市長盧山下周訪問台北，參加12月16日舉行的雙城論壇。但上海台辦主任、副主任首次都不被允許來台。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71068703_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北市長蔣萬安和上海副市長華源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71068703_605.jpg&q=75"></div><p align="center"><em>台北市長蔣萬安和上海副市長華源</em></p>
 
 2024年12月16日，台北市長蔣萬安和上海副市長華源在台北雙城論壇上 圖片來源： Chiang Ying-ying/AP/picture alliance
 
@@ -2668,7 +2668,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 「雙城論壇」自2010年開始由上海市與台北市輪流舉辦。按慣例，上海台辦正副主任會隨團赴台參加雙城論壇。但2024年，上海台辦僅一名副主任獲准赴台參加雙城論壇籌備事宜，上海台辦主任及另一名副主任未獲許可。當時率團前往台北的為上海市副市長華源。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71068685_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海市副市長華源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71068685_605.jpg&q=75"></div><p align="center"><em>上海市副市長華源</em></p>
 
 上海副市長華源2024年12月16日在台北雙城論壇上講話 圖片來源： Chiang Ying-ying/AP/picture alliance
 
@@ -2686,7 +2686,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣「廢除非核家園」公投28日通過，同意票逾743萬票，跨越法定門檻。公投結果為重返核電增添民意支持，但能源政策如何落實仍待釐清；在AI與半導體用電需求攀升之際，核電重啟也面臨法律修正、核安及核廢料處置等挑戰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80083910_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年11月28日台北一處投票所。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80083910_605.jpg&q=75"></div><p align="center"><em>圖為2026年11月28日台北一處投票所。</em></p>
 
 台灣週六（11月28日）以超過743萬的同意票，通過「廢除非核家園」公民投票案。 圖片來源： Ann Wang/REUTERS
 
@@ -2698,7 +2698,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 依照《公民投票法》，重大政策經公投通過後，總統或權責單位應採取「必要處置」實現公投內容。然而，《環境基本法》第23條及《氣候變遷因應法》第5條皆已明定政府應逐步達成「非核家園」目標，因此如果要廢除「非核家園」這項目標，仍須先修正法律。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/60154357_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為位於蘭嶼的放射性核廢料貯存場。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F60154357_605.jpeg&q=75"></div><p align="center"><em>圖為位於蘭嶼的放射性核廢料貯存場。（資料照）</em></p>
 
 針對核能，台灣行政院強調，會在「核安無虞」、「核廢有解」及「社會共識」3個原則下審慎執行相關作業。 圖片來源： Joyce Lee/DW
 
@@ -2738,7 +2738,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣「九合一」選舉結果大致出爐。國民黨守住台北、新北，但民進黨爆冷奪下台中，並成功跨越「濁水溪」。DW採訪多名專家，分析沈伯洋為何無法擊敗蔣萬安？地方政治版圖變化將如何影響2028總統大選佈局？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80085166_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為11月28日，沈伯洋發表敗選感言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80085166_605.jpg&q=75"></div><p align="center"><em>圖為11月28日，沈伯洋發表敗選感言。</em></p>
 
 沈伯洋雖然敗選，但他取得45.69％的得票率，幾乎逼近民進黨在台北市長選戰的最高得票率紀錄，僅次於陳水扁1998年的45.91%。 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2756,7 +2756,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 「蘇巧慧本來看起來應該會贏，我覺得可能是在最後的時候，因為民進黨把太多資源跟注意力都放在沈伯洋身上，所以你看到最後選戰的後期幾乎都沒有蘇巧慧的版面。再加上其實新北跟台北都是一樣的選民結構，還是『藍大於綠』，藍營的危機被挑起來之後，蘇巧慧其實就又輸了。」鄭夙芬說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80085460_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為11月28日，造勢現場支持者得知蔣萬安篤定勝選後，情緒激昂。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80085460_605.jpg&q=75"></div><p align="center"><em>圖為11月28日，造勢現場支持者得知蔣萬安篤定勝選後，情緒激昂。</em></p>
 
 有學者指出，蔣萬安雖然得票率相較上屆台北市長選舉有所持長，但選戰過程打得辛苦，對他未來政治發展「不是那麼有利」。 圖片來源： Cheng Yu-chen/AFP
 
@@ -2788,7 +2788,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣周六將舉行地方選舉，選戰進入最後沖刺階段之際，台灣國防部周五通報，偵測到30架次解放軍軍機在台灣周邊活動，其中26架次越過台灣海峽中線及其延伸線。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/67273805_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>解放軍軍機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67273805_605.jpg&q=75"></div><p align="center"><em>解放軍軍機</em></p>
 
 台灣國防部周五通報，偵測到30架次解放軍軍機在台灣周邊活動 （資料圖片） 圖片來源： Hua Junxiao/Xinhua/picture alliance
 
@@ -2804,7 +2804,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 此次地方 選舉 中，台北市長選戰尤其受到關注。長期研究中國訊息戰的民進黨籍立法委員 沈伯洋 ，正挑戰尋求連任的國民黨籍現任市長 蔣萬安 ，雙方競爭激烈。中國政府此前以涉嫌「分裂國家」為由通緝沈伯洋。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80073578_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北市長候選人沈伯洋被支持者簇擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80073578_605.jpg&q=75"></div><p align="center"><em>台北市長候選人沈伯洋被支持者簇擁</em></p>
 
 台北市長候選人沈伯洋在周五的集會上 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2814,7 +2814,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣地方選舉將於周六上午8時至下午4時舉行投票，預計當天傍晚陸續公佈結果。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80073523_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨籍現任台北市長蔣萬安在遊行車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80073523_605.jpg&q=75"></div><p align="center"><em>國民黨籍現任台北市長蔣萬安在遊行車上</em></p>
 
 國民黨籍現任台北市長蔣萬安正爭取連任 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2830,89 +2830,13 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 
 ---
-### 一名被中國警方通緝的台灣立法委員，正在競選台北市長。台灣這場地方選舉出人意料的激烈，而台北正是主張與北京加強關係的國民黨的傳統票倉。
-
-*2026-11-16 12:19｜德正*
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79647129_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沈伯洋和蔣萬安</em></p>
-
-被中國警方通緝的台灣立委vs.蔣家後代 圖片來源： I-Hwa Cheng/Cheng Yu-chen/AFP
-
-（德國之聲中文網）為迎接11月28日的 選舉 ，各項競選活動正如火如荼地進行，候選人們走訪夜市、造訪寺廟以及車隊掃街。這場選舉將決定台灣這個民主島嶼各地市長、縣市長以及其他職位的歸屬。
-
-國民黨在2022年取得壓倒性勝利，贏得台灣22個縣市中的14個，包括台北。而總統賴清德所屬的民進黨則拿下5個縣市。
-
-44歲的民進黨台北市長候選人 沈伯洋 ，正試圖翻轉這個長期被視為國民黨穩固地盤的職位，力爭成為近30年來首位民進黨籍台北市長。
-
-沈伯洋於2024年成為 立法委員 。外界原本認為，他幾乎沒有機會擊敗47歲的國民黨現任市長蔣萬安。蔣萬安被視為國民黨冉冉升起的新星，也是未來總統候選人的熱門人選。
-
-但近期民調顯示，沈伯洋正在逼近蔣萬安，甚至略微領先。
-
-「我一直相信我能贏，」沈伯洋接受法新社採訪時說。他一直直言批評中國影響力和 虛假訊息 問題。
-
-沈伯洋因涉嫌「分裂國家犯罪活動」正受到中國警方的通緝，並被禁止入境中國。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954058_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「洋流」</em></p>
-
-沈伯洋表示，他在選民中的人氣上升——其競選團隊將這股聲勢稱為「洋流」，取自他名字最後一個字的諧音意象——在一定程度上歸功於他樂於回答選民提出的各種問題。 圖片來源： Ann Wang/REUTERS
-
-沈伯洋表示，他在選民中的人氣上升——其競選團隊將這股聲勢稱為 「洋流」 ，取自他名字最後一個字的諧音意象——在一定程度上歸功於他樂於回答選民提出的各種問題。
-
-「我認為這正是民主的精髓所在，」沈伯洋說。他經常通過街頭演講和社群網站，與當地民眾進行直接互動。
-
-蔣萬安 的競選團隊拒絕了法新社提出的採訪請求。
-
-前國民黨顧問曾柏文表示，兩位候選人的個性和政治風格非常不同。
-
-他說，蔣萬安是一位「正派的政治人物」，但在表達觀點方面「非常保守」；相比之下，沈伯洋更加「直言不諱」，也更適合社群網站時代。
-
-更多閱讀： 北京制裁台灣黑熊學院 指其「暴力台獨」
-
-民調還顯示，在台灣人口最多的新北市——另一個國民黨大本營——市長選戰也可能出現重大冷門。
-
-如果同時失去台北和新北，將對國民黨造成打擊。國民黨正試圖在2028年總統大選中阻止民進黨取得第四個任期。
-
-賴清德政府中的一些人士認為，國民黨在這兩個關鍵城市失利，可能會讓與該黨關係密切、且正密切關注此次選舉的中國大陸領導層感到尷尬。
-
-中國國家主席習近平今年4月會見了國民黨主席鄭麗文。這是十年來首位訪問中國的國民黨現任主席。此舉被視為習近平對她擔任國民黨主席的認可。
-
-台灣大學政治學教授南樂（Lev Nachman）表示，民進黨若在台北和新北獲勝，可能會讓北京幹到「非常擔憂」，因為這將顯示民進黨能夠拿下過去被視為國民黨「穩贏」的席位。
-
-國民黨若表現不佳，也可能加大對鄭麗文的壓力，要求她下台。她鮮明的親北京立場已引起黨內許多人的不滿。
-
-曾柏文預計，大多數國民黨候選人在競選期間都與鄭麗文保持距離，選後黨內將出現一場「非常難看的內鬥」。
-
-「有很多人認為，如果鄭麗文繼續掌權，國民黨在2028年將毫無勝算。」
-
-分析人士提醒，不應把地方選舉視為民眾在總統大選中投票意向的預測指標。歷史多次顯示，地方選舉結果甚至可能與總統大選走向相反。
-
-台灣國立政治大學選舉研究中心主任蕭怡靖對法新社表示：「選民在地方選舉中考量的因素，與他們在全國性選舉中考量的因素不同。」
-
-「地方選舉相對較少受到兩岸緊張局勢、地緣政治或國際政治因素的影響。」
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954086_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蔣萬安</em></p>
-
-沈伯洋和蔣萬安在競選中都避免談論中國議題，而是聚焦城市更新、交通、托育和人工智慧等地方事務。 圖片來源： Ann Wang/REUTERS
-
-沈伯洋和蔣萬安在競選中都避免談論中國議題，而是聚焦城市更新、交通、托育和人工智慧等地方事務。
-
-67歲的退休人士、蔣萬安支持者羅慧芬（音譯）表示，她認為蔣市長「非常優秀」，在第一任期內取得了很多成績。
-
-「對我來說，他就像隔壁家的兒子，」羅慧芬在蔣萬安舉行競選活動的一個夜市上說，「他非常平易近人，而且是個實干派。」
-
-35歲的沈伯洋支持者Jamie Cheng表示，民進黨候選人讓她感到自己被傾聽。
-
-「我能夠與他進行正式的交流，」這位數位設計師在沈伯洋競選辦公室開幕造勢活動上告訴法新社，「這讓我感覺自己的聲音被聽見了。」
-
-
----
 ### 「可愛但有毒」？誰在製造台灣選舉前的AI政治迷因
 
 *2026-11-16 09:19｜周昱君*
 
 台灣「九合一」地方選舉前，AI政治迷因充斥社群平台。DW蒐集、分析資料並採訪專家，發現這些看似可愛搞笑的AI影片背後，存在「協同造假行為」跡象。究竟AI政治迷因會不會影響選情？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954208_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年9月8日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954208_605.jpg&q=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年9月8日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 Threads平台近期常出現以「紅熊」沈伯洋、「辣妹」蔡英文和「牛來」賴清德等人為主題的AI生成影片。此截圖影片是由「雜質正妹」（@jungshiyang）帳號轉發自「Szu Jo Hu」（@szujohu）。 圖片來源： Threads/jungshiyang
 
@@ -2932,7 +2856,7 @@ AI政治迷因影片影射的對象，除了民進黨政治人物，也包含國
 
 9月初發佈的一支有190萬觀看、4.3萬按讚數、1800多則留言的AI影片，則呈現蔡英文氣勢洶洶闖入辦公室，說要找「民進黨的敗類之首」，最後揪出了賴清德。影片文案寫道：「做不好就換掉，支持小英總統。」底下有網友留言「黨內互打」，但也有留言懷疑，這樣的AI影片可能是為了分化民進黨支持者。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954238_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為「綠藻幫」（@noxparable）在2026年9月7日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954238_605.jpg&q=75"></div><p align="center"><em>圖為「綠藻幫」（@noxparable）在2026年9月7日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 此截圖的影片由「綠藻幫」發佈，內容呈現蔡英文要揪出「民進黨敗類」。根據台灣民主實驗室的調查，「綠藻幫」疑似是從境外經營的帳號，它跟一個在香港管理的臉書粉專「good bad」有關聯，兩者曾同時發佈相同的影片。 圖片來源： Threads/noxparable
 
@@ -2956,7 +2880,7 @@ DW進一步蒐集整理Threads平台曾出現「紅熊沈伯洋」形象的AI政
 
 對此，政治傳播學者張賀鈞稱之為「可愛卻有毒性的東西」（kawaii toxicity）。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954182_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為「Pa Yu Ting」（@tingpayu）在2026年9月2日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954182_605.jpg&q=75"></div><p align="center"><em>圖為「Pa Yu Ting」（@tingpayu）在2026年9月2日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 隨著台北市長選戰成為話題焦點，Threads平台上的AI政治迷因也緊跟時事。此截圖的影片顯然是影射蔡英文在9月1日陪同沈伯洋登記參選、致贈船舵一事，隔天（9月2日）「Pa Yu Ting」（@tingpayu）便在Threads發佈此AI影片。 圖片來源： Threads/tingpayu
 
@@ -2978,7 +2902,7 @@ DW發現，「雜質正妹」、「Pa Yu Ting」兩個帳號關係密切，至�
 
 「Pa Yu Ting」的Instagram帳號所在地曾經出現在台灣，也曾出現在中國；它和「雜質正妹」的Threads貼文都曾有簡體字，但這些尚不足以確定經營者的身份及所在地。11月13日清晨，這三個帳號突然都在Threads平台消失，原因不明。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954195_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年7月14日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954195_605.jpg&q=75"></div><p align="center"><em>圖為「雜質正妹」（@jungshiyang）在2026年7月14日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 DW發現，「雜質正妹」（@jungshiyang）、「Pa Yu Ting」（@tingpayu）、「Szu Jo Hu」（@szujohu）等三個帳號存在協同造假行為的跡象，多次接力轉發同一支影片。 圖片來源： Threads/jungshiyang
 
@@ -3354,7 +3278,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 中國外長王毅與歐盟外交與安全政策高級代表卡拉斯通話，雙方討論中歐關係、黑海局勢及烏克蘭危機。通話背景下，中歐在貿易、烏克蘭戰爭、人權制裁及等議題上的分歧仍在加劇。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/61306037_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中歐關係</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61306037_605.jpg&q=75"></div><p align="center"><em>中歐關係</em></p>
 
 此次通話發生之際，中歐關係正面臨多重壓力。 圖片來源： Rainer Unkel/IMAGO
 
@@ -3440,7 +3364,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 宏福苑大火奪走168條人命，整整一年後，沒有官員現身，沒有官方儀式——只有普通市民，默默手執白花，自發聚集在最近的公園悼念。然而悼念活動兩度遭民安隊清走鮮花，引發在場市民激烈抗議。入夜後人群仍未散去，悼念漏夜持續。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068092_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖上可見香港宏福苑火災一周年悼念現場的大量鮮花和零食等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068092_605.jpg&q=75"></div><p align="center"><em>圖上可見香港宏福苑火災一周年悼念現場的大量鮮花和零食等</em></p>
 
 168枝鮮花，悼念168名遇難者。祭品中，有不少零食，因為宏福苑中離世的有小孩，也有老人家。 圖片來源： Wesley Yip/DW
 
@@ -3448,7 +3372,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 在廣福休憩公園－最接近宏福苑的地方－下午1時起已圍了一圈普通香港市民以及數十名傳媒工作者。在不顯眼的、宏福苑入口處的帳篷內，警察身影不斷閃現，偶爾也會有穿著制服的「民安隊」（香港民防組織，英文名稱Civil Aid Service，官方定義為 「輔助紀律部隊」）巡邏廣福休憩處，但是警力和保安明顯較約一個月前寬鬆。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068116_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖片上可見三位身穿制服的香港民安隊成員</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068116_605.jpg&q=75"></div><p align="center"><em>圖片上可見三位身穿制服的香港民安隊成員</em></p>
 
 下午時份，只有「民安隊」在悼念現場的公園巡邏，不見有大批警力現身。 圖片來源： Wesley Yip/DW
 
@@ -3466,7 +3390,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 另一位受火災影響的何女士則攜了168枝鮮花到場，悼念遇難者，雖然她說沒有刻意在下午2:30到場，但她悼念的時候，正正就是一年前起火的時間，她說：「168個死者的公義到現在都沒有。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068239_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>畫面上為一對男女相擁而泣，背景是一座燒毀住宅樓的一角</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068239_605.jpg&q=75"></div><p align="center"><em>畫面上為一對男女相擁而泣，背景是一座燒毀住宅樓的一角</em></p>
 
 歐太在獻花離開的一刻忍不住與先生相擁而哭 圖片來源： Wesley Yip/DW
 
@@ -3496,7 +3420,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 前香港眾志秘書長黃之鋒被控涉嫌違反《國安法》的「串謀勾結外國勢力罪」，週四（11月5日）被判處10年監禁。這意味著，剛滿30歲的黃之鋒須服刑至2036年，出獄時或已40歲。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79859881_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年8月30日，香港民主派社運人士黃之鋒與周庭因涉嫌組織非法示威遭到逮捕後，搭乘警方押送車輛抵達香港東區裁判法院。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79859881_605.jpg&q=75"></div><p align="center"><em>2019年8月30日，香港民主派社運人士黃之鋒與周庭因涉嫌組織非法示威遭到逮捕後，搭乘警方押送車輛抵達香港東區裁判法院。</em></p>
 
 黃之鋒上月在獄中度過30歲生日。自2020年11月起，他已因不同案件在獄中還押超過2100天。 圖片來源： Tyrone Siu/REUTERS
 
@@ -3528,7 +3452,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 中國國台辦隨即回應賴清德的雙十國慶演說。台灣立法院長韓國瑜的脫稿致詞亦引發關注。此外，在野國民黨今年首度將國慶升旗活動移師高雄。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79625978_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月10日，賴清德發表雙十國慶演說。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79625978_605.jpg&q=75"></div><p align="center"><em>2026年10月10日，賴清德發表雙十國慶演說。</em></p>
 
 賴清德發表題為「台灣，山巔之城，地上的鹽，世上的光」的演講。 圖片來源： Ann Wang/REUTERS
 
@@ -3552,7 +3476,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 在賴清德發表講話之前，國慶籌備委員會主任委員、立法院長韓國瑜的脫稿致詞亦引發討論。韓國瑜許下「國家安全、人民有錢、民主萬歲」三個願望。他呼籲台灣人民全力捍衛、保護中華民國；保護民主自由；維護好美台關係以及維護兩岸和平。他表示：「不管我們喜歡不喜歡，我們兩邊同文同種，我們有千個萬個理由維護好兩岸和平，我們沒有理由去破壞和平。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79625929_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韓國瑜、賴清德、台灣第一夫人吳玫如向人群揮手致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79625929_605.jpg&q=75"></div><p align="center"><em>韓國瑜、賴清德、台灣第一夫人吳玫如向人群揮手致意。</em></p>
 
 在賴清德發表講話之前，台灣立法院長韓國瑜（左）的脫稿致詞亦引發討論。 圖片來源： Chiang Ying-ying/AP Photo/picture alliance
 
@@ -3576,7 +3500,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 香港宏福苑大火過去8個月，DW訪問2位災民，他們各有自己的故事，但都對聽證會與業主大會之後能夠為災民討回多少公道沒有信心，很大原因是災後感到被逼賣業權，以及目前為止仍沒有任何港官被問責受罰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78139140_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宏福苑災民何女士（左）與 Brian（右），回到他們曾經的家園，接受DW採訪，談大火以來他們的心路歷程。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78139140_605.jpg&q=75"></div><p align="center"><em>宏福苑災民何女士（左）與 Brian（右），回到他們曾經的家園，接受DW採訪，談大火以來他們的心路歷程。</em></p>
 
 61歲的何女士（左）表示會堅持不出售業權，直到港府立法收回；36歲的 Brian（右）由出生起就住在宏福苑。去年底透過 DNA 檢測，確認了他的媽媽在11月大火中去世。 圖片來源： Wesley Yip/DW
 
@@ -3592,11 +3516,11 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 Brian 的母親是法律上的業主，如今業權得靠遺囑執行人—— Brian 的哥哥——來處理。繁複的法律程序下，他們遇到的第一個關卡就是大維修的餘額退款。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141027_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Brian 手機的桌面也還是與媽媽的合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141027_605.jpg&q=75"></div><p align="center"><em>Brian 手機的桌面也還是與媽媽的合照。</em></p>
 
 36歲的 Brian 由出生起就和媽媽住在宏福苑的宏泰閣中層。 圖片來源： Wesley Yip/DW
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141074_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為 Brian 提供的屋內照片，可見房屋基本上都被燒燬。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141074_605.jpg&q=75"></div><p align="center"><em>圖為 Brian 提供的屋內照片，可見房屋基本上都被燒燬。</em></p>
 
 Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成焦碳。 圖片來源： Privat
 
@@ -3624,7 +3548,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 「我們都已經知道會有干預，但沒想過干預程度這麼嚴重……但是整間屋（房子）是我的，不知為甚麼他可以不準。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141105_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為從戶外看向何女士的房屋，可看見窗邊掛著「我愛宏福」布條。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141105_605.jpg&q=75"></div><p align="center"><em>圖為從戶外看向何女士的房屋，可看見窗邊掛著「我愛宏福」布條。</em></p>
 
 何女士說，第二輪上樓收拾單位時，她帶了字條「我愛宏福」上樓，並掛在廁所窗口位置，但另幅字條「原址重建」卻不準掛出。 圖片來源： Wesley Yip/DW
 
@@ -3640,7 +3564,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 「除了（維修）退款安排那些普通議程，最重要的議程（原址重建方案）又被他們刪減了。最重要的議程是我們居民未來的住宿去向等等，（議程） 完全 Cut 掉、漠視我們的意願。真的是為了做場『大龍鳳』（做秀），叫做有做過給你看。」Brian 說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141058_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「合安管理」安排業主大會在4個不同場地，以視訊形式同步舉行，圖為其中一個會議場地－大埔社區中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141058_605.jpg&q=75"></div><p align="center"><em>「合安管理」安排業主大會在4個不同場地，以視訊形式同步舉行，圖為其中一個會議場地－大埔社區中心。</em></p>
 
 這場業主大會不只剔除了多項災民特別關注的議程，還安排大會在4個散落的不同場地舉行，再以視訊方式同步開會。 圖片來源： Wesley Yip/DW
 
@@ -3662,7 +3586,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 黃偉綸又明言，不排除明年立法收回餘下業權。何女士則堅持不會出售業權，直至被法律強制收回：「我辛辛苦苦自己供完了樓（還完房貸），我怎能在完全沒有解釋時，強硬要收，還要說到：你不賣我，最後就立法去收樓……而且收樓價格怎可能買到我們宏福苑 400 多呎（40多平米）實用面積？現在你是強行地去搶，我叫做『搶』啦！我覺得完全是不合理的，我不覺得要甘心給你。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78140998_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為何女士在業主大會後接受傳媒圍訪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78140998_605.jpg&q=75"></div><p align="center"><em>圖為何女士在業主大會後接受傳媒圍訪。</em></p>
 
 大火調查報告預計9月發表。但在6月30日前，業主已被要求籤署初授業權的「意向書」，並要在8月31日前交回「接受收購建議信」，正式決定是否出售業權。 圖片來源： Wesley Yip/DW
 
@@ -3682,7 +3606,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 林榮基的告別式週五在台北舉行，門口的連儂牆上，許多港人寫下給「Uncle Lam」最後的道別。DW與林榮基的幾名舊識好友聊了聊他們記憶裡的林榮基與銅鑼灣書店——有人在他的書店「找回在香港的感覺」，有人崇敬他對閱讀的熱愛以及反抗精神。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189114_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式現場擺放的遺照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189114_605.jpg&q=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式現場擺放的遺照。</em></p>
 
 林榮基的告別式7月31日在濟南教會舉辦，許多香港人和台灣朋友到場致哀。 圖片來源： DW
 
@@ -3694,11 +3618,11 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 「他曾告訴我，如果他不做書店老闆，就要去拍電影，還寫了劇本。」這位不願具名的港人說，林榮基曾想以他自己的故事為基礎，拍愛情和政治題材的電影。「但如果真的拍，我想他大概會NG很多次吧。」這位港人笑著回憶他所認識的「Uncle Lam」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189038_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為濟南教會門口的連儂牆上，港人留下的小卡片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189038_605.jpg&q=75"></div><p align="center"><em>圖為濟南教會門口的連儂牆上，港人留下的小卡片。</em></p>
 
 一位不願具名的在台港人在林榮基告別式現場，留下一張他自製的小卡片。 圖片來源： DW
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189061_605.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189061_605.jpg&q=75"></div>
 
 一位不願具名的在台港人在自製的小卡片背後，寫下了要給林榮基的話。 圖片來源： DW
 
@@ -3720,7 +3644,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 一直到兩人逐漸熟識，湯偉雄才摸清林榮基的為人，「我很尊敬他，他的性格跟我有點像，嘴巴很不饒人，脾氣也很臭」。至於兩人初次見面為何不歡而散，林榮基後來解答了湯偉雄的疑惑：「因為你不看書啊！每一個進來不看書的，我就把他罵走，你不看書為什麼來書店？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189331_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式在台灣基督長老教會濟南教會舉行。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189331_605.jpg&q=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式在台灣基督長老教會濟南教會舉行。</em></p>
 
 林榮基的告別式由台灣基督長老教會濟南教會的牧師黃春生主辦。 圖片來源： DW
 
@@ -3742,7 +3666,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 「他本人就是活生生的例子，給我們台灣做了一個很好的示範。」張慧如說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189087_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為林榮基告別式上的手冊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189087_605.jpg&q=75"></div><p align="center"><em>圖為林榮基告別式上的手冊。</em></p>
 
 牧師黃春生在林榮基告別式上講道，提到林榮基曾說：「我不恐懼死亡，我恐懼的是失去自由的恐懼。」 圖片來源： DW
 
@@ -3764,7 +3688,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 銅鑼灣書店的未來尚不明朗，是否由他人接手或以其他形式經營，林榮基的友人仍在商討當中。台灣的書店同業張慧如則表示，雖然林榮基已不在世上，但「他留下來的東西會不斷被討論、強調跟記得，所以我覺得他就好好休息吧，他終於可以好好休息了」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189540_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為台北金門街的銅鑼灣書店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189540_605.jpg&q=75"></div><p align="center"><em>圖為台北金門街的銅鑼灣書店。</em></p>
 
 林榮基過世後，銅鑼灣書店門口擺著花束、台啤和香菸。 圖片來源： DW
 
@@ -3776,7 +3700,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 像Josephine跟Liam這樣的跨性別伴侶，在香港始終是法律上最親密的陌生人。依照法院裁決，港府最遲須在今年10月底前為同性伴侶關係確立替代框架。眼看大限將至，他們不抱希望，但正試圖重塑「婚姻」想像。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477662_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Josephine跟Liam在香港一家傢俱店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477662_605.jpg&q=75"></div><p align="center"><em>Josephine跟Liam在香港一家傢俱店。</em></p>
 
 「我告訴她，我是跨性別者。她只是回答『喔』，沒有驚訝，也沒有誇讚，就這樣。」Liam笑著說。 圖片來源： May James/DW
 
@@ -3788,7 +3712,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 Josephine知道父母難以接受Liam的身份，對父母隱瞞了婚訊；Liam的母親曾對他的性別轉換有所疑慮，儘管後來逐漸接受、甚至願意給予支持，但母子之間仍有隔閡。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477712_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>交往數年後Josephine與Liam決定結婚。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477712_605.jpg&q=75"></div><p align="center"><em>交往數年後Josephine與Liam決定結婚。</em></p>
 
 交往數年後Josephine與Liam決定結婚，但並不是出於對傳統婚姻的信仰，而是想用自己的方式重新定義「承諾」。 圖片來源： May James/DW
 
@@ -3804,7 +3728,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 對Liam來說，「不需要假裝——只要做自己。無論好或壞、醜或漂亮，都是我。這樣的相處比較不累，也更有助於心理健康。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74465203_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Josephine跟Liam在一家傢飾店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74465203_605.jpg&q=75"></div><p align="center"><em>Josephine跟Liam在一家傢飾店。</em></p>
 
 「有時她像我的姊姊，有時我們就像孩子。」Liam說。 圖片來源： May James/DW
 
@@ -3818,7 +3742,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 2023年， 香港終審法院裁定 ，政府須在2025年10月底前建立一個替代框架，以承認同性伴侶的關係。儘管這被認為還不是完整的婚姻平權，但至少是一個起點。隨著期限逼近，香港政府曾提出草案，允許海外結婚的同性伴侶在港登記，並享有有限權益——例如醫院探視權、醫療決策權，以及遺體處理權——但 該法案在今年9月被立法會否決 。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74465185_605.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74465185_605.jpg&q=75"></div>
 
 不同於英國、德國、台灣等地，多元性別婚姻或伴侶制度早已獲得法律承認——香港至今沒有任何相應的法律框架。 圖片來源： May James/DW
 
@@ -3834,7 +3758,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 在被這個社會承認之前，他們的愛本身成了一種安靜的抵抗。Josephine與Liam仍打算以自己的方式繼續「婚姻」生活——有愛無名，依然真實。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477686_605.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477686_605.jpg&q=75"></div>
 
 像Josephine與Liam這樣的跨性別伴侶，仍被困在法律的灰色地帶——既非同性伴侶，也未被正式承認。 圖片來源： May James/DW
 
@@ -3846,7 +3770,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 越南國會通過刑法修正案，廢除販毒、強姦未滿16歲者等六項罪名的死刑，屆時僅保留叛國、謀殺、恐怖主義和非法製毒四項死罪。專家認為，越南是在改革而非廢除死刑。歐盟對此表示歡迎，但人權組織指出，和中國一樣，越南的死刑執行數據仍屬國家機密。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68793763_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68793763_605.jpg&q=75"></div><p align="center"><em>2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。</em></p>
 
 2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。當日，她因貪污等罪一審被判處死刑，同年12月二審維持原判。越南2025年修訂刑法廢除貪污罪死刑後，她的死刑依法不再執行，轉為無期徒刑。 圖片來源： AFP
 
@@ -3876,7 +3800,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 被羈押266天後，中國錫安教會創辦人金明日突然被送上飛往洛杉磯的航班。他接受德國之聲專訪，講述獲釋經過、看守所生活，以及仍遭羈押的8名教會成員。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77836009_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為金明日接受訪問資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77836009_605.jpg&q=75"></div><p align="center"><em>圖為金明日接受訪問資料照</em></p>
 
 北京錫安教會創辦人金明日今年7月在中國獲釋返美（資料照） 圖片來源： Ng Han Guan/AP Photo/dpa/picture alliance
 
@@ -3996,7 +3920,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 短裙、過膝襪、白襯衫：校服一直是色情影片中十分泛濫的裝扮元素。如今，幾名英國女學生決定打破這一現狀——她們發起了一項聯名請願。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79497813_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲墨尔本，2004年 | 草坪上身穿校服的學生</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79497813_605.jpg&q=75"></div><p align="center"><em>澳洲墨尔本，2004年 | 草坪上身穿校服的學生</em></p>
 
 60 校服在世界各地的幾十個國家都很普遍。 圖片來源： Sven Simon/IMAGO
 
@@ -4008,7 +3932,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 「一件本該代表純真、象徵集體歸屬感的衣服，如今卻在社會輿論中變了味，」梅說，「正是這些令人作嘔的媒體內容，扭曲了公眾對校服本義的認知。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79497839_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本奈良，2026年 | 身穿校服的學生們正在上學途中</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79497839_605.jpg&q=75"></div><p align="center"><em>日本奈良，2026年 | 身穿校服的學生們正在上學途中</em></p>
 
 日本也穿校服。 圖片來源： Michael Bihlmayer/CHROMORANGE/picture alliance
 
@@ -4026,7 +3950,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 人權組織周三發布報告稱，中國近年來持續存在針對良心犯的酷刑和虐待現象，包括毆打、刑訊逼供以及剝奪獲得適當醫療的權利，而涉嫌施害的執法和監管人員幾乎未被追究責任。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/64874383_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國北京人民大會堂前飄揚著國旗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F64874383_605.jpg&q=75"></div><p align="center"><em>中國北京人民大會堂前飄揚著國旗</em></p>
 
 中國人權捍衛者網路發布報告稱，中國警方和監獄管理人員持續廣泛使用酷刑和虐待手段 圖片來源： VCG/IMAGO
 
@@ -4062,7 +3986,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 報告寫道：「酷刑之所以持續存在，是因為中國當局通常拒絕調查和起訴良心犯提出的相關指控。在某些情況下，提出申訴反而會招致進一步懲罰。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/56056240_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國人權律師丁家喜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F56056240_605.jpg&q=75"></div><p align="center"><em>中國人權律師丁家喜</em></p>
 
 報告指出，在209起案例中僅發現兩起案件曾被法院調查是否存在酷刑，分別是人權律師丁家喜和獨立記者黃雪琴案，但法院最終均聲稱未發現任何酷刑證據 圖片來源： Sophie Luo
 
@@ -4082,7 +4006,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 香港書展首日，兩家獨立書店「留下書舍」、「田園書屋」遭到搜查，共5人涉嫌煽動罪被捕。一名書店店員被鎖上手銬，她身穿寫著「我是書店店員」黑色T恤，從容步出的畫面在社群網路受到熱議。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77976806_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月15日，香港獨立書店「留下書舍」的員工被港警帶走。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77976806_605.jpg&q=75"></div><p align="center"><em>圖為7月15日，香港獨立書店「留下書舍」的員工被港警帶走。</em></p>
 
 今年以來，多家香港獨立書店接連遭受港府打壓。 圖片來源： Tommy Wang/AFP
 
@@ -4090,7 +4014,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 「留下書舍」一名被捕女店員，被鎖上手銬、身穿寫著「我是書店店員」黑色T恤，從容步出的書店的畫面，在社群網路受到熱議。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77976784_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月15日，香港獨立書店「留下書舍」的門外。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77976784_605.jpg&q=75"></div><p align="center"><em>圖為7月15日，香港獨立書店「留下書舍」的門外。</em></p>
 
 香港兩家獨立書店共5名員工7月15日被港警逮捕。 圖片來源： Kanis Leung/AP Photo/picture alliance
 
@@ -4114,7 +4038,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 中國《民族團結促進法》上路，引發國際社會對中國「跨境鎮壓」風險升高的憂慮。在台灣，流亡港人社群多年來承受被跟蹤、偷拍的威脅，還有多人遭到潑漆，這些案例也被懷疑為「跨境鎮壓」。身受其害的在台港人「赴湯」甚至形容，「全台灣的港人都受到恐怖籠罩」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061173_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月15日，外號「赴湯」的湯偉雄接受DW訪談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061173_605.jpg&q=75"></div><p align="center"><em>圖為7月15日，外號「赴湯」的湯偉雄接受DW訪談。</em></p>
 
 外號「赴湯」的湯偉雄在2021年和太太一同移居台灣。此前他曾遭以暴動罪起訴，後獲判無罪。 圖片來源： Eva Yu-Chun Chou/DW
 
@@ -4130,7 +4054,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 在湯偉雄看來，無論是潑漆或打人，都顯示中國政府或港府欲透過小型犯罪，讓外界以為這只是「私人恩怨」。他認為這些打手「不是真的要找你打架」，反而是要以最低的成本，達成騷擾的目的，「讓你害怕、讓你覺得羞辱」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061225_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為湯偉雄的泰拳工作室遭潑紅漆現場。（圖片由湯偉雄提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061225_605.jpg&q=75"></div><p align="center"><em>圖為湯偉雄的泰拳工作室遭潑紅漆現場。（圖片由湯偉雄提供）</em></p>
 
 外號「赴湯」的湯偉雄，在台北的泰拳工作室曾兩度被潑漆。今年4月，台灣警方通緝了嫌犯，但這些人能否被抓到，赴湯並不抱太高期望。 圖片來源： Tong Wai Hung
 
@@ -4158,7 +4082,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 曾是反送中「勇武派」的蔡智豪稱自己是站在抗爭前線的「衝組」，如今在台灣擔任倡議團體「華人民主書院」的專案經理，迎向另一種「戰場」。面對「跨境鎮壓」風險，他不擔心自己個人安危：「我的PTSD從來不是我所受的傷害，我對自己的物理傷害一點都不害怕，最讓我困擾的是別人（指香港手足）受的傷害……如果我不做（公開發聲批評中國）的話，我怎麼對得住那些犧牲的人？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061303_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為蔡智豪7月14日接受DW訪談。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061303_605.jpg&q=75"></div><p align="center"><em>圖為蔡智豪7月14日接受DW訪談。</em></p>
 
 蔡智豪是「反送中」後第一批移台港人。他形容自己是「開路者」，移居台灣前就已做好心理準備，「有一天我們要親自再面對中共威脅，我們願意去為之而戰，所以我們才會留在台灣」。 圖片來源： Eva Yu-Chun Chou/DW
 
@@ -4194,7 +4118,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 無國界記者組織公佈2026年「世界新聞自由指數」，全球新聞自由度降至25年新低；中國連續第二年倒數第三，香港維持第140名，台灣則退步至第28名。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989690_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年世界新聞自由指數</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76989690_605.jpg&q=75"></div><p align="center"><em>圖為2026年世界新聞自由指數</em></p>
 
 無國界記者組織指出，2026年，全球首度有超過半數國家被列為「狀況艱難」或「狀況惡劣」。 圖片來源： Reporter ohne Grenzen
 
@@ -4216,7 +4140,7 @@ RSF指出，排名倒數第三的中國，近年持續擴大壓制工具，廣�
 
 RSF指出，儘管紐西蘭仍被視為亞太區域的新聞自由典範，但排名已下滑六位至第22名。台灣（第28名）、東帝汶（第30名）和澳洲（第33名）等其他民主國家仍提供相對完善保障，但在確保資訊自由方面亦面臨實際挑戰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989670_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年世界新聞自由指數亞洲地區</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76989670_605.jpg&q=75"></div><p align="center"><em>圖為2026年世界新聞自由指數亞洲地區</em></p>
 
 中國為全球關押記者人數最多的國家，近年大幅擴充言論審查工具。 圖片來源： Reporter ohne Grenzen
 
@@ -4236,7 +4160,7 @@ RSF提及，自美國於2001年9月11日遭到恐怖攻擊，越來越多國家�
 
 戰爭陰雲籠罩下，伊朗的訊息管控持續升級。記者、媒體機構和非政府組織紛紛指出，當局正在進一步收緊報導與網路環境，令本已有限的獨立新聞空間愈發逼仄。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73211802_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在讀報的伊朗人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73211802_605.jpg&q=75"></div><p align="center"><em>正在讀報的伊朗人</em></p>
 
 公民、記者以及外界越來越難瞭解伊朗真實發生的一切。 圖片來源： AO/Middle East Images/IMAGO
 
@@ -4273,3 +4197,77 @@ RSF提及，自美國於2001年9月11日遭到恐怖攻擊，越來越多國家�
 多年來，伊朗司法和安全機構持續追查記者、媒體機構及普通公民，打壓新聞報導與公開評論。許多記者如今所描述的，並非一套全然陌生的制度，而是舊有體系的更殘酷版本，由此造就了一片訊息真空。
 
 隨著獨立報導舉步維艱、網路管控持續收緊，經過核實的新聞空間不斷壓縮。這給了當局更大的餘地來推行自身的敘事版本，同時也讓公民、記者以及外界愈發難以瞭解伊朗真實發生的一切。
+
+
+---
+### 黎智英獲DW言論自由獎 香港記者談《蘋果》末日後的新聞業
+
+*2026-04-30 08:02｜周昱君*
+
+《蘋果日報》創辦人黎智英獲頒2026年DW言論自由獎。談到黎智英，香港記協主席鄭嘉如說她還是會多想一下：「我需要這樣考慮的事實，已經很清楚說明了，香港能自由發表言論跟個人意見的空間，跟以前（相比）大大收縮了。」前《蘋果》記者李家聰則表示，此獎代表國際社會認同黎智英，但對現在的香港卻是莫大諷刺。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76129758_605.jpg&q=75"></div><p align="center"><em>圖為2014年9月，黎智英在香港雨傘運動現場。（資料照）</em></p>
+
+黎智英身為媒體老闆積極參與香港民主運動，最終因而入獄。 圖片來源： Alex Ogle/AFP
+
+（德國之聲中文網） 香港 媒體大亨、《蘋果日報》創辦人 黎智英 獲頒2026年「德國之聲言論自由獎」（DW Freedom of Speech Award）。他的兒子黎崇恩（Sebastien Lai）接受DW專訪時表示，中國與香港政府將黎智英單獨監禁5年，想讓他以為自己終將孤獨死去，無人聞問；然而，各方的支持，還有這個獎項，都證明事實並非如此。
+
+「為自由而戰的人、為他人自由而戰的人，從不孤單。」黎崇恩說，這在許多香港媒體自我審查的時代，別具意義。
+
+香港記者協會主席鄭嘉如表示，黎智英獲頒此獎，令香港人直接感受到，世界上仍有很多機構肯定他們曾經的努力，儘管這些努力如今在香港被認定「違反國安」。前記協主席陳朗昇亦為黎智英獲肯定感到高興，卻也憂心北京政府的態度，「在他們眼中，黎智英就是『政治陰謀的大魔頭』，大魔頭現在得到獎項，他們一定會有反應的」。前《蘋果》記者李家聰則坦言，在國安紅線下公開談論黎智英「不可能不怕」。
+
+「我覺得悲哀的就是，現在香港只有一個聲音而已，」李家聰說。
+
+黎智英出身中國，但在香港發跡致富，1995年創辦《蘋果日報》。他以敢言著稱，積極投入香港民主運動，2020年因涉嫌違反香港《國安法》被捕，在獄中度過了1900多個日子。78歲的他，今年2月 遭判處20年刑期 ，判決結果遭國際人權組織 廣泛批評 。
+
+德國之聲台長馬辛（Barbara Massing）表示：「黎智英的堅持提醒我們，新聞自由絕非理所當然，而必須不斷捍衛。」
+
+自2015年以來，德國之聲每年都會向記者與人權倡議者頒發言論自由獎，以喚起人們關注世界各地 新聞自由 及人權處境。
+
+2020年6月，香港實施爭議的《國安法》，黎智英和多位《蘋果日報》高層陸續被捕；接下來的5年多，香港新聞自由空間迅速收窄。 黎智英的媒體帝國 率先崩塌，《立場新聞》、《眾新聞》等獨立媒體紛紛關門；《立場新聞》高層鍾沛權、林紹桐被判「串謀發佈煽動刊物」有罪，成為香港主權移交後記者因從事媒體工作而被判刑的首例。
+
+現在的香港，已經沒有過去百花齊放的媒體環境。依據無國界記者組織（RSF）全球新聞自由指數，2002年的香港位居全球第18名，到了2026年是第140名，跟中國同樣被歸類在「狀況惡劣」的最差級別。
+
+今年2月黎智英遭判刑時，香港記協並未直接評論案件，當時鄭嘉如受訪曾透露「無法自由發表對《蘋果》案件判刑的看法」。如今談到黎智英，她說自己還是會多想一下，考慮發言的時機以及政治敏感度。
+
+「我需要這樣考慮的事實，已經很清楚說明了，香港能自由發表言論跟個人意見的空間，跟以前（相比）大大收縮了。」
+
+曾在《蘋果日報》工作12年的資深媒體人李家聰表示，國際社會認同黎智英對新聞自由的貢獻，但香港政府卻視之為「煽動勾結外國勢力」，這樣的對比，對新聞自由曾經名列前茅的香港是大大的諷刺。
+
+李家聰認為，自由社會本就應該容許各種聲音，「為什麼以前可以，現在不可以……我對一個社會的案件、對一個人有跟政府不同的看法，如果這樣就扣上國安（罪名）的話，你就要問香港政府，這個轉變是什麼？」
+
+黎智英被定罪判刑後，香港特首李家超稱他「罪行滔天，惡貫滿盈」。中國外交部駐港公署致函駐港國際媒體，聲稱黎智英並非因他旗下媒體報導新聞或者表達觀點而被起訴，而是「勾結外國勢力危害國家安全」。
+
+德國之聲公佈黎智英獲獎消息同日，無國界記者組織亦發表其一年一度的 新聞自由指數報告 。隔天（5月1日），港府發新聞公報，譴責「反華組織及外國媒體」為黎智英「洗白」、對香港特區政府「做出汙衊抹黑和攻擊」，並主張黎智英案是經過「公平審訊後才被裁定有罪」，跟新聞自由「完全無關」。
+
+此前在去年8月，無國界記者組織對黎智英的聲援，也曾遭港府以及中國政府關聯媒體指責為「反華」。當時，無國界記者倡議援助部主任伯納德（Antoine Bernard）曾回應：「這與『支持』或『反對』中國無關，而是支持或反對自由、多元和獨立媒體的問題……不論面對任何壓力或威脅、在過去還是未來，無國界記者永遠站在黎智英和所有獨立香港記者這一邊。」
+
+2021年6月24日是許多港人無法忘記的日子——香港《蘋果日報》最後一期出刊，頭版標題寫著大字：港人雨中痛別，我哋（們）撐蘋果。
+
+壹傳媒帝國崩塌之際， 國安紅線 也一步步收緊；即使不是壹傳媒旗下記者的新聞從業人員，亦感受到香港媒體業已然走入寒冬。
+
+陳朗昇說，壹傳媒倒下，確立了媒體此後必須在政治上小心翼翼的處境，在報導和評論時避免把政府批評得太狠，發言時總要自己設下很多但書和前提。他形容這是「戴頭盔」保護自己，「這跟我所瞭解的新聞界做事情的方法，真的很不一樣」。
+
+繼續留在香港的記者，只能在夾縫中找尋出路。現任記協主席鄭嘉如指出，很多記者即使自己的編輯、長官被抓，仍願意在基層努力，「這顯現香港記者逆風前行的態度，需要很大的勇氣跟韌性」。
+
+鄭嘉如是自由記者，主要為國際媒體供稿。面對可能涉及國安的「敏感題材」，她說自己不會刻意迴避：「敏感的題材是有的，但是敏感在什麼方面，或者是有什麼方法可以在處理一個敏感題材的時候，也保持我個人的安全，確保不會出狀況，也是有很多方法可以考慮的。」
+
+李家聰選擇在2022年移居台灣。去年秋天，李家聰參與的「追新聞」與另一位前《蘋果》記者梁嘉麗創辦的「光傳媒」合併，成為新的新聞平台「追光者」，在海外報導香港。
+
+在《蘋果》時期，李家聰曾讓「動新聞」大獲成功，老闆黎智英就是他的伯樂。他說，如果沒有黎智英給予機會，「可能我現在還是一個很渺小的人」。他跟黎智英共事的經驗，對「追光者」的誕生也有重要啟發。
+
+「黎智英最厲害的地方叫Trial and error……我跟他學到最重要的就是，永遠不要說『我想做這個』，你想沒有用啊，你要實踐，要去實驗，才知道你的想法有沒有能夠成功。」
+
+如今在台灣經營香港離散媒體，雖然無法「在場」，但李家聰自認有責任填補香港本地媒體做不到、不敢做的事，尤其是可能涉及國安問題的政治切角。
+
+然而即便在海外，還是免不了自我審查的掙扎，也仍然存在報導的紅線，例如港獨議題。李家聰說，這是為了保護自己和同事，「不想讓我們的平台給扣上任何的東西」。
+
+無論喜不喜歡《蘋果日報》，無庸置疑的是，黎智英寫下了香港媒體歷史重要的一頁。
+
+陳朗昇回想2003年的香港七一遊行，那是他第一次見到黎智英；最初他對黎智英的印象是「有幹勁、狠勁的商人」，但在政治上，他發現黎智英「對 六四 很有見識，對民主的看法也跟大部分香港人一樣」。後來，《蘋果日報》成為民主派媒體的代表，支持民主的港人「都希望從《蘋果日報》得到力量」。
+
+鄭嘉如說，《蘋果》教給她一門課，那就是「不要害怕踩到別人尾巴，如果是觀眾讀者想要看、他們想要知道的事情，就勇敢去報導」。
+
+李家聰評價道：「總的來講，黎智英當然是我人生中一個很重要的人物；對新聞界來講，他有很大的爭議性……你可以說這是爭議：做一個媒體老闆不應該多參與政治。但不應該因為這樣子而判罪。」
+
+至於會不會在新聞這條路繼續走下去？李家聰說：「有多少人可以把你的興趣當做工作，然後你的工作變成你的事業，事業又變成志業……我覺得我比較幸運。一天是新聞人，一生一世都是。」

@@ -258,7 +258,7 @@
 
 外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4394-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
 
 教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
 
@@ -2550,7 +2550,7 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 網路流傳屏東里港投票所，有男性工作人員向民眾建議「不知道怎麼投，公投可以投同意」，並稱已向屏東選委會通報。屏東選委會指出，今日確實也接獲民眾通報，但發生地點不在里港，而是屏東市，且情境也跟網傳內容不太一致。
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4417-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4417-1.jpg&q=75"></div><p align="center"><em>新北市福和國中大門關閉是因校方誤會開放投票時間點，經告知後如期開放民眾入內，未耽誤投票流程，也有公開讓民眾看票匭</em></p>
 
 今日是九合一選舉投票日，Threads一早流傳，新北市福和國中7時55分仍大門緊閉，不讓民眾入內投票。經查證，校方總務主任誤會開放時間，投票所與區公所即時協調，7點55分後開放民眾入內。
 
@@ -2600,11 +2600,11 @@ Pagella Politica 與 Facta 副執行長托馬索・卡內塔（Tommaso Canetta�
 
 「翡翠水庫能否設置光電」成了近期台北選戰焦點，也帶動飲用水安全的討論。查核中心先回顧水庫光電此一政策，還原當時背景，包括如何挑選水庫場址等關鍵議題，再探討翡翠水庫事件核心，檢視法規限制，釐清中央與台北市府的爭執。
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/202611204.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F202611204.jpg&q=75"></div><p align="center"><em>用Meta AI查證反被誤導？Threads AI屢次答錯，連選舉謠言也當真</em></p>
 
 社群平台Threads內建Meta AI後，不少網友標記AI協助查證，但Meta AI多次錯把AI生成影像判定為真，混淆農藥名稱與標準，甚至把選舉老謠言當成正解。
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4395%EF%BC%BF5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4395%EF%BC%BF5.jpg&q=75"></div><p align="center"><em>網路流傳中國宣傳影片，誇大宣稱平潭海峽大橋將直通台灣</em></p>
 
 網傳影片聲稱，中國建造的「平潭海峽大橋」即將通往台灣，透過高鐵只要30分鐘就可抵達。經查證，中國片面宣稱有連接台灣規劃，但未有實質進展，陸委會也否認稱兩岸未就此議題討論，檢視近期平潭島靠台灣一側的衛星圖也未見到橋體結構或工程。
 
@@ -3896,7 +3896,7 @@ AI生成內容的另一個應用，是近期社群出現多支「台東十大地
 
 台灣事實查核中心教育部門誠徵影音編輯工讀生，歡迎全台大專院校傳播相關科系，或未來想從事相關產業工作的人！ 【徵才】教育部門 - 影音編輯工讀生
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/08/154165.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F08%2F154165.png&q=75"></div>
 
 熟練使用影音與音訊剪輯軟體（如 Adobe Premiere、Audition 等），具備基礎剪輯能力（敬請隨附作品）。
 

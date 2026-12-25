@@ -1,3 +1,177 @@
+### 富蛋白质食品捐赠量增25% 慈善机构助弱势群体吃得更健康
+
+*2026-12-25 22:21｜8world*
+
+摘要：新加坡食物银行今年收到约900公吨食品，当中三成是富含蛋白质的食品。这类食品的捐赠量比去年增加25%。
+
+平价基金会今年合作的慈善机构中，有八成订购了富含蛋白质的食品和蔬果，高于过去三年的三成。
+
+平价基金会明年将扩大总值100万元的“蛋白质行动”，把牛奶正式纳入分发范围。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_nutritious_food_donation.jpeg%3Fitok%3DvMI4-7Qz&q=75"></div>
+
+食物银行今年收到约900公吨食品，当中三成是富含蛋白质的牛奶和扁豆罐头等。
+
+佳节送暖，不只要让有需要的人吃得饱，也要吃得好和有营养。除了常见的罐头和加工食品，本地一些慈善机构加大力度募集肉类、乳制品和蔬果，为受惠者提供更有营养食物。
+
+这家活跃乐龄中心收到一批特别物资——冷冻鸡肉饼。食物银行每周多达四次将鸡肉饼送到多个慈善机构，让大约10万名受惠者能吃到更多蛋白质。
+
+他们今年收到约900公吨食品，当中三成是富含蛋白质的牛奶和扁豆罐头等。
+
+新加坡食物银行执行董事陈应星说：“我们有一名员工专门负责同食品进口商和分销商联系，确保我们更明确地提出所需的食品，希望蛋白质食品捐赠量每年提高五个百分点。”
+
+资助超过20个慈善机构的平价基金会，也扩大可供订购的食品种类，让机构按需求订购更多蛋白质食品， 让受惠者吃得更好。
+
+平价基金会总经理孔丽仪表示：“今年八成同我们合作的慈善机构，订购了富含蛋白质的食品、水果和蔬菜，过去三年只有三成机构订购这类食品。”
+
+平价基金会明年也扩大总值100万元的蛋白质食品援助计划，把牛奶纳入其中。
+
+標籤：食物银行、food bank、FairPrice Foundation、平价基金会、蛋白食品
+
+
+---
+### 乌节路捡到“金光闪闪物品” 经网民提醒男子惊觉是违禁品
+
+*2026-12-25 22:05｜8world*
+
+摘要：一名男子在乌节路捡到一个金光闪闪的物品，原以为捡到宝，却被网民提醒可能是本地违禁的加热烟草装置。
+
+男子随后联系卫生科学局询问处理方式，并按照工作人员的指示，将物品交到加冷邻里警局。
+
+网民称赞男子是“良好市民”，男子也希望通过自己的经历，让更多人了解如何妥善处理类似物品。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Feciggie_on_orcahrd.jpg%3Fitok%3DJX3Pkfms&q=75"></div>
+
+一名男子在乌节路吃冰淇淋却意外捡到违禁品。（图：Facebook/GK Haw)
+
+一名男子在乌节路吃冰淇淋时，看到地上有个金光闪闪的物品，便顺手捡了起来。他原以为捡到宝，经网民提醒后才惊觉竟是违禁品，赶紧联系卫生科学局，最终将物品交给警方。
+
+有网民星期四（24日）在Facebook发文，分享自己在乌节路“捡到宝”的经历，并上传照片询问网民这究竟是什么东西。
+
+“第一眼还以为捡到什么宝贝了！难道是圣诞老人不小心掉下来的礼物？”
+
+有网民认为男子捡到的是电子烟，也有网民指出，那其实是用来加热烟草的装置，但这类产品在新加坡同样属于违禁品。
+
+还有网民提醒男子，即使物品不是他的，持有违禁品也可能触法。有人劝他赶紧丢掉，也有人建议他将物品交给警方。
+
+面对网民的连番提醒，男子赶紧联系卫生科学局，询问该如何妥善处理有关物品。
+
+“本来想捡个圣诞礼物，差点变成给政府送圣诞礼物！”
+
+他说，自己原本询问卫生科学局是否可以直接将物品丢进垃圾桶，却得到否定的答复。
+
+工作人员随后询问他捡到物品的时间和地点，以及是否看到是谁遗落的，并记录了他的姓名。
+
+据男子转述，工作人员在请示上司后，告诉他可以将物品交到附近的警察局或邻里警局。
+
+男子随后前往加冷邻里警局，通过自助拾物箱完成登记和投放物品，并取得收据，事情总算告一段落。
+
+他感谢热心网民的提醒，也希望通过自己的亲身经历，让更多人知道遇到类似情况时，可以先联系有关当局，按照指示妥善处理。
+
+得知男子已将物品交给警方后，有网民称赞他是“良好市民”，也有网民打趣说，遗失物品的人恐怕也不敢前来认领。
+
+標籤：违禁品、e-cigarette、Health Science Authority、卫生科学局
+
+
+---
+### 抱恙蹲路边获热心安娣照料近一小时 女子康复后发文寻人道谢
+
+*2026-12-25 22:03｜8world*
+
+摘要：一名女子乘搭34号巴士回家途中突然身体不适，被迫在淡滨尼34街第370座组屋附近的巴士站提前下车。
+
+一名热心安娣主动伸出援手，陪伴照顾女子近一小时，并劝她联系家人，直到其父亲抵达才离开。
+
+热心安娣婉拒留下姓名及联系方式，女子康复后在社交媒体发文寻人，希望向恩人道谢。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_10.02.29_pm.jpeg%3Fitok%3DZIleXYe2&q=75"></div>
+
+一名女子日前乘巴士回家途中因身体不适而提前下车，幸获热心安娣伸出援手，如今康复后发文希望找到这名热心路人并向她道谢。（图：Instagram/yiksim）
+
+一名女子在乘巴士回家途中突感身体不适，因为担心在车上呕吐而赶紧下车，蹲在路边不知所措，结果一名路过的安娣发现后，主动留下照料她近一小时，还不时递上纸巾、药油。女子康复后通过社媒寻人，希望能找到这名热心路人并亲自向她道谢。
+
+Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。她说，自己18日晚上从星耀樟宜乘搭34号巴士回家途中，突然感到腹部剧痛，并出现头晕、恶心及不断冒冷汗等症状。
+
+由于担心自己会在巴士上呕吐，她于是决定提前在淡滨尼34街第370座组屋附近的巴士站下车。
+
+由于身体极度不适，她无力继续行走，只能俯身蹲在路旁的草地上，随身物品也散落在人行道上。
+
+几分钟后，一名安娣发现女子身体不适，主动上前关心，并提供纸巾、塑料袋和药油，希望缓解她的不适。
+
+女子因担心耽误对方的时间，多次劝安娣先行离开，但安娣表示自己不赶时间，也担心女子的随身物品被人拿走。
+
+安娣不仅留下陪伴女子，还不时询问她的身体状况，并在她试图呕吐时帮忙轻揉背部。
+
+女子情况稍微好转后，安娣也劝她联系父母，并帮忙指出附近的地标，以便家人找到她。
+
+女子的父亲赶到现场时，这名安娣已陪伴她近一小时。临走前，安娣还贴心地递上湿纸巾，让女子若再次出现呕吐的情况，可用来清理。
+
+女子和父亲先后尝试索取安娣的姓名及联系方式，希望日后向她道谢，但均遭婉拒。
+
+女子表示，目前已完全康复，希望通过社交媒体找到这名热心安娣，感谢她当晚伸出援手，并确保自己和随身物品的安全。
+
+据女子描述，这名安娣相信非华族，年龄估计介于40多岁至60岁出头，事发时身穿红色系双色外套，外套一侧印有小标志，可能是工作制服。
+
+標籤：暖心驿站、好人好事
+
+
+---
+### 芬兰击落不明飞行物 疑为俄罗斯导弹
+
+*2026-12-25 21:22｜8world*
+
+摘要：芬兰空军23日在中部击落闯入领空的不明飞行物，初判极可能是载有炸药的俄罗斯KH-101巡航导弹。
+
+芬兰总统斯图布称事件严重罕见，但目前没有理由相信俄罗斯蓄意针对芬兰；领空遭侵犯约35分钟。
+
+北约和欧盟谴责俄罗斯；克里姆林宫称正式调查完成前不置评。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F2026-12-25t111245z_1724712914_rc2yepa52zqk_rtrmadp_3_ukraine-crisis-finland-russia.jpg%3Fitok%3Da9NcQLjo&q=75"></div>
+
+芬兰总统斯图布（Alexander Stubb）。（图：路透社）
+
+芬兰空军击落一个闯入领空的不明飞行物，芬兰总统斯图布（Alexander Stubb）表示，飞行物极有可能是载有炸药的俄罗斯巡航导弹，但目前没有理由相信俄罗斯蓄意针对芬兰；事件引起北约和欧盟强烈谴责。
+
+法新社报道，斯图布今天（25日）在记者会上表示，芬兰空军星期三（23日）出动战斗机，在芬兰中部击落一个无人飞行物。当局初步判断，飞行物极有可能是俄罗斯的KH-101巡航导弹。
+
+斯图布形容，这是一起非常严重且罕见的事件，但目前没有理由相信这是蓄意针对芬兰的行动。
+
+负责调查事件的芬兰边防局表示，芬兰领空遭侵犯的时间持续约35分钟。
+
+斯图布说，他已就事件同盟友及北约秘书长吕特（Mark Rutte）取得联系，芬兰边境管理部门也已同俄罗斯有关当局接洽。
+
+俄罗斯克里姆林宫发言人佩斯科夫昨天表示，在完成正式调查之前，不会就事件置评。
+
+北约秘书长吕特形容，这是俄罗斯对乌克兰发动战争所引发的又一起危险事件。
+
+欧盟外交与安全政策高级代表卡拉斯谴责莫斯科再次作出鲁莽的挑衅行为，并赞扬芬兰迅速、果断地作出回应。
+
+芬兰总理奥尔波指出，俄罗斯对乌克兰发动的战争已波及芬兰周边地区，导致类似的危险情况发生。
+
+芬兰同俄罗斯接壤，两国边界长达1340公里。芬兰在俄罗斯入侵乌克兰后，于2023年加入北约。
+
+芬兰今年已多次发生无人机闯入境内的事件。上个月，乌克兰无人机也在芬兰湾袭击俄罗斯军舰及一艘据信载有军事装备的俄罗斯货船。
+
+標籤：芬兰、俄罗斯、北约
+
+
+---
 ### 唐振辉圣诞节走访消防局 感谢前线人员坚守岗位
 
 *2026-12-25 16:13｜8world*
@@ -12,7 +186,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_161141.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_161141.png%3Fitok%3Dh8Rz_gIa&q=75"></div>
 
 律政部长兼内政部第二部长唐振辉走访巴耶利峇消防局，感谢民防人员和其他前线人员在佳节期间坚守岗位，保障国人的安全。（图：Facebook/新加坡民防部队）
 
@@ -46,7 +220,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-a6b8a8bf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-a6b8a8bf.jpg%3Fitok%3Dco9bjbGG&q=75"></div>
 
 马来西亚首相安华表示，国家元首苏丹依布拉欣确认，目前唯一合法的副首相是来自砂盟的法迪拉。（图：星洲日报）
 
@@ -86,7 +260,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/istock-2225603787.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>冰岛。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fistock-2225603787.jpg%3Fitok%3DRl40VMVy&q=75"></div><p align="center"><em>冰岛。（图：iStock）</em></p>
 
 北欧岛国冰岛近年来越来越受到中国游客青睐，今年首11个月接待超过13万7000名中国游客，是2022年全年人数的五倍多。社交媒体的推波助澜、冠病疫情后的报复性旅游，以及新航线的开通，都带动了这股旅游热潮。
 
@@ -94,7 +268,7 @@
 
 在冰岛担任导游的35岁中国女子Zheng Yiqun表示，冰岛的旅游旺季一般在秋季接近尾声，但今年中国国庆黄金周期间，大批中国游客涌入，旅游价格回升至接近夏天旺季的水平，酒店客房也变得难订。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.32.58_pm.png?w=800&ssl=1&quality=75"></div><p align="center"><em>冰岛旅客。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_8.32.58_pm.png%3Fitok%3DZCA2ULbH&q=75"></div><p align="center"><em>冰岛旅客。（图：法新社）</em></p>
 
 中国国际航空今年10月26日开通北京经丹麦哥本哈根飞往冰岛首都雷克雅未克的航线，每周提供三趟航班。
 
@@ -102,7 +276,7 @@
 
 对假期有限的中国上班族而言，冰岛的吸引力在于短短几天内就能欣赏极光、冰川、火山等不同自然景观。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.35.24_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_8.35.24_pm.png%3Fitok%3DXpgLa9Og&q=75"></div>
 
 35岁中国女子Zheng Yiqun在冰岛担任导游五年。（图：美国有线电视新闻网/ Zheng Yiqun）
 
@@ -114,7 +288,7 @@
 
 其中，冰岛斯奈山半岛一座红顶教堂，因外形酷似中国民众验眼时在验光仪内看到的红色小屋，在小红书走红，成为中国游客的热门打卡地点。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.36.36_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_8.36.36_pm.png%3Fitok%3DIYGtHEqy&q=75"></div>
 
 冰岛。（图：美国有线电视新闻网/ Liu Yu）
 
@@ -146,13 +320,13 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/1000082388.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>大学生伴长者庆圣诞。（图：谢伟健）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082388.jpg%3Fitok%3Doj0C-am0&q=75"></div><p align="center"><em>大学生伴长者庆圣诞。（图：谢伟健）</em></p>
 
 圣诞佳节，有人献上陪伴，也有人送上暖心的晚餐。本地有大学生走进乐龄中心，陪年长者唱歌、玩游戏，也有善心人士延续多年的家族传统，为安老院的年长者送上圣诞晚餐，让他们感受到节日的温暖。
 
 位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动，现场有欢快的歌声、圣诞老人，还有令人期待的圣诞礼物。今年也有11名大学生参与庆祝活动，为年长者带来青春活力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/1000082375.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082375.jpg%3Fitok%3DZfVZSSj7&q=75"></div>
 
 位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动。
 
@@ -166,7 +340,7 @@
 
 居民黎金妹每年都会参与圣诞庆祝活动。对她而言，过节最开心的莫过于和大家聚在一起。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas2.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas2.jpeg%3Fitok%3D4rcTcjaZ&q=75"></div>
 
 波东巴西的圣约翰安老院让年长者欢聚一堂。
 
@@ -174,7 +348,7 @@
 
 善心人士兰妮和家人一如往年，为安老院的年长者送上丰盛的圣诞晚餐。这份心意，也成了这个家庭多年来坚持的圣诞传统。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas1.jpeg%3Fitok%3D9arKzZkd&q=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
 
 圣约翰安老院筹款与企业传讯主任黄丽吟表示，社会各界的关怀和支持，对院内年长者尤其重要。
 
@@ -198,7 +372,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/images.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 美国总统特朗普表示， 将在未来几周内决定是否对古巴采取军事行动 。继今年初美国抓捕委内瑞拉总统马杜罗后，古巴会否成为美国下一个军事行动目标？
 
@@ -224,7 +398,7 @@
 
 美国智库苏凡中心（The Soufan Center）则指出，特朗普政府结合经济制裁、外交压力和军事手段推动古巴政治变革，使两国直接发生军事冲突的风险增加。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_7.54.52_pm.png?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_7.54.52_pm.png%3Fitok%3Dk_b0pf18&q=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
 
 分析员认为，即使美国对古巴采取军事行动，也未必能取得与委内瑞拉相同的结果。
 
@@ -248,7 +422,7 @@
 
 *2026-12-25 19:29｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/iStock-1434923667.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FiStock-1434923667.jpg%3Fitok%3DTiWUxoIF&q=75"></div>
 
 一架飞往印度德里的新航客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。（示意图：AFP/Roslan Rahman）
 
@@ -272,7 +446,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_2.png%3Fitok%3D2sKKgt_8&q=75"></div>
 
 日本神户一家博物馆的圣诞老人换上灰色服装，寓意圣诞老人因物价涨买不起新衣；欧洲圣诞市集的生意也预计下滑。（图：House of Scales、法新社）
 
@@ -288,7 +462,7 @@
 
 日本神户一家博物馆每年都会根据社会时事为圣诞老人雕像更换服装。今年，圣诞老人一改传统的红色装扮，换上灰色服装，寓意物价高涨，连圣诞老人也买不起新衣。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-2ea3558d_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-2ea3558d_1.jpg%3Fitok%3DWSBd0OOz&q=75"></div>
 
 中国一些大型商场在圣诞节前夕拆除圣诞树。（图：社交媒体）
 
@@ -332,7 +506,7 @@
 
 也有人说：“我的圣诞愿望是我想每个人都会开心、健康，能够感受到身边朋友的爱和关怀。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/c5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fc5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg%3Fitok%3DDBwTZ2iZ&q=75"></div>
 
 这种美好的愿望，还延续到了本地最早的土生华人教堂之一、卫理公会甘榜加卜堂。
 
@@ -378,7 +552,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/bus-rampage-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fbus-rampage-1.jpg%3Fitok%3DpNVqoS5h&q=75"></div>
 
 12月23日巴士连撞多车事件中的涉事巴士及受损车辆。(图：CNA/Alyssa Tan, 社交媒体)
 
@@ -396,7 +570,7 @@ SK Insurance Agency董事Kin Wong表示，一些保险公司并不为车龄超�
 
 根据新加坡普通保险协会的网站，如果保险公司成功向肇事方的保险公司追回赔偿，车主下次续保时的无索偿折扣将不会减少。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_183241.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_183241.png%3Fitok%3DVtcjxL4w&q=75"></div>
 
 巴士连撞多车事件造成45辆车受损、21人受伤送院。(图：社交媒体)
 
@@ -444,7 +618,7 @@ Mark Cheng律师建议，受影响的车主和伤者应妥善保存行车记录�
 
 德曼花园组屋圣诞节凌晨发生火患，导致三人送院，约120人被紧急疏散。失火单位屋主表示，事发时房客曾听见爆炸声，从睡梦中惊醒逃命。 记者今天中午(25日)走访德曼花园路第44座组屋，并发现现场一片狼藉，组屋外墙已被浓烟熏黑。受访居民心有余悸，并表示事发时火势凶猛。 有居民表示：“当时的情况相当混乱，消防员到各处查看，并通知大家下楼。” 也有居民说：“火很大，它的火上来，我快点走，下那个楼梯我脚都软了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/teban_fire_3.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fteban_fire_3.jpeg%3Fitok%3DqcR5uNOS&q=75"></div>
 
 屋主坦言，他们才刚搬到这个单位，没想到原本漂亮的房子竟遭大火烧毁。
 
@@ -468,7 +642,7 @@ Mark Cheng律师建议，受影响的车主和伤者应妥善保存行车记录�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/acc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Facc.jpg%3Fitok%3D9BQhpGJQ&q=75"></div>
 
 一辆摩托车行驶时径直撞上前方正要换道的车辆，骑士在猛烈冲击之下被甩飞。（视频截图：Facebook/SGRV Admin）
 
@@ -514,154 +688,6 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 
 ---
-### 连撞多车巴士司机中枪身亡 警方已联系死者家属
-
-*2026-12-25 15:27｜8world*
-
-摘要：一名男子星期三（23日）晚间驾驶巴士，在快速公路连撞多辆车子后，被警方开枪击中身亡。警方受询时表示，已经联系死者家属，将为他们提供进一步协助，但未透露更多详情。
-
-警方也进一步说明，在事故中受伤送院的21人中，包括司机和乘客。目前所有涉事车辆都已从道路上移走，其中一些车辆由警方拖走保管。警方表示，接下来会与相关车主联系，安排车辆归还事宜。
-
-警方还透露，涉案巴士司机在2024年曾因一起公共滋扰事件，收到警方发出的劝告信，但当时并没有被提控。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-一名男子星期三（23日）晚间驾驶巴士，在快速公路上连撞多辆车子后，被警方开枪击中身亡。警方受询时表示，已经联系死者家属，将为他们提供进一步协助，但未透露更多详情。
-
-《8视界新闻网》，司机是一名40岁印度籍男子，初步调查显示，他有精神疾病病史，而且事发前出现精神状态异常的迹象。
-
-至少45辆车子在这次的事件中受损，还有21人受伤送院治疗，所有伤者的伤势都没有危及生命。
-
-警方答复亚洲新闻台CNA询问时，进一步说明21名伤者中包括司机和乘客，年龄介于24岁至69岁。
-
-目前所有涉事车辆都已经从道路上移走，其中一些车辆由警方拖走保管。
-
-警方表示，接下来会与相关车主联系，安排车辆归还事宜。
-
-警方也透露，涉案巴士司机在2024年曾因一起公共滋扰事件，收到警方发出的劝告信（letter of advisory），但当时并没有被提控。
-
-標籤：CTE巴士撞多车、中央快速公路、新加坡警察部队、枪击事件、police shooting、死者家属
-
-
----
-### 年底露营烧烤热度不减 多处营地和烧烤台订满
-
-*2026-12-25 16:06｜李怡桦*
-
-尽管年底天气阴晴不定，本地佳节期间的露营和烧烤活动依然受欢迎。圣诞长周末和跨年期间的露营准证数量与去年同期相近，烧烤准证则分别同比增加超过一成和近三成。
-
-有露营业者12月的预订量比平时高出三倍，也有烧烤业者的营业额同比增加三到四成，私人厨师服务尤其抢手。
-
-国家公园局答复《8视界新闻网》询问时透露，截至12月21日，当局为圣诞节期间（12月24日至27日）发出约740张露营准证，同比减少约4%；跨年期间（12月31日至明年1月1日）则发出约460张，同去年同期持平。
-
-东海岸公园、白沙公园和西海岸公园的露营区在圣诞长周末几乎订满，跨年期间则已全部订满。乌敏岛在这两个时段仍有空位。
-
-烧烤需求也有所增加，当局为圣诞节期间发出约590张烧烤准证，同比增加约13%；跨年期间则发出近280张，同比增加约27%。
-
-除了裕廊湖花园，当局所管理的其他设有烧烤台的公园，圣诞节期间的烧烤台都已订满。东海岸公园、拉柏多自然保护区和三巴旺公园的烧烤台在跨年期间也已订满。
-
-国家公园局园林处高级署长谢承然表示，露营旺季一般落在6月、9月和12月的学校假期，今年露营和烧烤准证的整体预订情况同往年相近。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_4255_refined_16x9.jpg%3Fitok%3D_AttfgZK&q=75"></div>
-
-一名女子在东海岸公园的烧烤区为家庭聚餐准备美食。（图：李怡桦）
-
-趁着圣诞节，荣小姐带儿子到东海岸公园露营。她说，儿子特别喜欢东海岸，户外活动也有益孩子的身心健康。
-
-“孩子接触大自然，会对他的健康成长比较有益了，总比待在家里好。”
-
-同家人一起露营的路易斯则喜欢这里热闹的佳节氛围。
-
-“这里的气氛很热闹，大家都很开心……待在这里也让人感到很愉快。”
-
-国家公园局提醒，公众可提前两个月通过AXS申请烧烤和露营准证。预订一旦确认，即使下雨也不能取消或更改。
-
-当局吁请公众出发前查看天气预报，遇上恶劣天气时，应到最近的遮蔽处避雨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_3.png%3Fitok%3D0wByIUdV&q=75"></div>
-
-烧烤材料供应商Wanderhow BBQ董事黄伟光观察到，消费者更愿意花钱聘请私人厨师，省去采购食材和烧烤的麻烦。（图：Wanderhow BBQ）
-
-烧烤材料供应商Wanderhow BBQ董事黄伟光受访时透露，公司12月营业额同比增加约30%至40%，除了亲友聚会，企业团体活动、生日派对和年终聚会也带动了需求。
-
-他观察到，消费者越来越注重聚餐体验，也更愿意花钱聘请私人厨师，省去采购食材和烧烤的麻烦。
-
-公司连同自由业者共有约10到15名私人厨师，接下来一个周末的服务已全部订满。
-
-消费者对食材品质和菜单的多样性也有更高的要求，部分顾客会选择龙虾和生蚝等较高档的食材，业者也提供游艇烧烤服务。
-
-顾客的平均餐饮预算为每人30元到40元。购买食材配套的顾客若要额外聘请私人厨师，四小时的收费约为320元。
-
-黄伟光表示，尽管食材、租金和人力成本上涨，公司今年并未调高食物售价，而是通过调整食材采购和菜单设计，以及提高营运效率，缓解成本压力。
-
-面对年底多变的天气，业者也会事先同顾客沟通，商讨备用方案，必要时更换聚餐地点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-24_at_6.15.59_pm.jpeg%3Fitok%3DHvo993vy&q=75"></div>
-
-My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订，比平时高出三倍。（图：My Little Island Camp）
-
-今年1月成立的露营服务业者My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订，比平时高出三倍，其中圣诞节和跨年期间各有约四笔，顾客包括有孩子的家庭、情侣和宠物主人。
-
-公司这个月接获约90到100个询问。不过，梁惠芬指出：“因为现在的那个天气有点不稳定，所以顾客在确认预订会比较谨慎。”
-
-受韩国露营文化启发，业者推出集休闲区和睡眠区于一体的宽敞帐篷，并提供移动式冷气、露营设备和户外电影等体验，让顾客更轻松地享受露营乐趣。
-
-六到七小时的露营野餐配套收费从228元起。
-
-业者会在活动前一天留意天气情况并通知顾客，若天气不适合进行户外活动，顾客可更改预订日期。业者在佳节旺季也没有调高收费。
-
-標籤：露营、烧烤、圣诞节、跨年、国家公园局、NParks、东海岸公园、East Coast Park
-
-
----
-### 各政府机构发布创意视频 送圣诞祝福也传递职责讯息
-
-*2026-12-25 13:04｜8world*
-
-摘要：适逢圣诞节，多个政府部门和机构纷纷在社交媒体发布创意视频，向公众送上佳节祝福的同时，也传递和自身职责有关的讯息。
-
-移民与关卡局改编经典圣诞歌曲，将原本预告圣诞老人即将到来的歌词，改成了提醒公众在通关时的各种注意事项。内政团队也制作温馨节日短片，承诺守护公众安全。
-
-人力部则在社交媒体发布创意视频，通过互动扭蛋机向网民送祝福。公众只需按下暂停键，就能“抽”出属于自己的节日祝福。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_christmas_greetings.png%3Fitok%3DU8QVVBLb&q=75"></div>
-
-多个政府部门和机构纷纷在社交媒体发布创意视频，向公众送上佳节祝福的同时，也传递和自身职责有关的讯息。（图：Facebook/移民与关卡局、内政团队、人力部）
-
-改编圣诞歌曲、拍摄节日短片、还有借助互动扭蛋机送上节日祝福。适逢圣诞节，多个政府部门和机构纷纷在社交媒体发布创意视频，向公众送上佳节祝福的同时，也传递和自身职责有关的讯息。
-
-移民与关卡局改编经典圣诞歌曲《Santa Claus Is Coming to Town》，将原本预告圣诞老人即将到来的歌词，改成了提醒公众在通关时的各种注意事项。
-
-长约一分钟的视频中的开头，就是一名女子拿着箱子，鬼鬼祟祟地从机场的告示牌后探出头来，还四处张望。然后一名移民局人员神情严肃地朝她走来，要求她开箱检查。
-
-有趣的情节配上改编后的歌词，“你不要尝试，我告诉你原因，因为移民与关卡局正在看着你”，诙谐幽默中传达出当局的态度。
-
-“不要带电子烟或香烟”、“记得超过限额的物品要申报关税，否则将面对罚款”、以及“出入境旅客携带总值超过2万新元（或等值外币） 的现金及不记名票据时必须提交电子申报表”等重要信息，也在歌词中一一被提及，希望公众能记住。
-
-当局还提醒旅客，过关时记得不要带植物、肉类，以及毒品等违禁品。公众出国前必须带上正确的护照，并确保护照仍在有效期内，以便顺利通关。
-
-内政团队也制作了一个温馨的节日短片。来自新加坡警察部队、民防部队、移民与关卡局、中央肃毒局和新加坡监狱署的五名工作人员，分别手捧包装精美的圣诞礼物，在各自的工作场所亮相。
-
-五人轮流传递各部门对公众的承诺：警察部队守护公众安全，民防部队随时准备展开救援，移民与关卡局守护国门，中央肃毒局致力于让社会远离毒品，监狱署则努力协助囚犯重返正途。
-
-短片最后，五个机构的代表还齐聚圣诞树前，将手中的礼物放在树下，向公众送上佳节祝福。
-
-人力部也在社交媒体发布创意视频，通过互动扭蛋机向网民送上圣诞祝福。
-
-视频中的这台扭蛋机，装满了各式各样的祝福，包括上班平安、回家幸福，在职场上人人都受到重视，在工作和生活之间取得平衡，获得学习新事物的启发，以及迎来新的成长和发展机会等。
-
-随后各种祝福语和卡通人物快速交替出现，公众只需按下暂停键，就能“抽”出属于自己的节日祝福。
-
-標籤：圣诞节、Christmas、移民与关卡局、内政团队、人力部
-
-
----
 ### 七名菲律宾人在马国被判监 菲重申对沙巴部分地区拥有主权
 
 *2026-12-25 17:11｜8world*
@@ -676,7 +702,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/06/istock-1146172872.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F06%2Fistock-1146172872.jpg%3Fitok%3D0PpzLUBL&q=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
 
 随着七名菲律宾人因违反马来西亚枪械和移民法令，各被判坐牢15年后，菲律宾重申对沙巴部分地区拥有主权的立场，并表示将继续通过和平方式寻求实现主权声索。
 
@@ -716,7 +742,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-38caddbb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-38caddbb.jpg%3Fitok%3D-AP1GUzw&q=75"></div>
 
 马来西亚首相安华表示，团结政府政局保持稳定，因此现阶段没有理由解散国会。（图：马新社）
 
@@ -758,7 +784,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/01/screenshot_2024-10-01_155432.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F01%2Fscreenshot_2024-10-01_155432.png%3Fitok%3DXIgWBBSY&q=75"></div>
 
 2024年10月1日，泰国一辆校车起火燃烧，造成人员伤亡。（图：Facebook/Fire & Rescue Thailand）
 
@@ -796,7 +822,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_160040.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_160040.png%3Fitok%3D4bpkELiF&q=75"></div>
 
 马来西亚伊斯兰党主席哈迪阿旺。（图：CNA/Fadza Ishak）
 
@@ -832,7 +858,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/umno.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fumno.jpg%3Fitok%3D9AdCUkox&q=75"></div>
 
 分析人士认为，巫统不应将党主席阿末扎希的个人利益置于国家及政党利益之上。(图：Umno Online）
 
@@ -1070,7 +1096,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png.png%3Fitok%3D0SPah2Nl&q=75"></div>
 
 日本数字挺部长古川俊治，及日本个人身份识别号码范例（My Number）。（图：朝日新闻）
 
@@ -1220,7 +1246,7 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_151343.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_151343.png%3Fitok%3D1ql4A4LH&q=75"></div>
 
 巨大挡土墙突然坍塌，两人惨遭活埋身亡。（图：太阳报）
 
@@ -1256,7 +1282,7 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_144253.png?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_144253.png%3Fitok%3DCxsFPhVo&q=50"></div>
 
 韩国仁川国际机场内拍摄的韩国民众所购买的商品。（图：韩联社）
 
@@ -1304,7 +1330,7 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/dreame.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fdreame.jpg%3Fitok%3D9fsFuUHz&q=75"></div>
 
 中国扫地机器人巨头追觅科技陷入经营困境，被迫收缩业务，并由京东出手纾困。（图：路透社）
 
@@ -1341,28 +1367,6 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 目前，京东的注资能否缓解追觅科技的资金压力、解决供应商欠款问题，并协助公司重回稳定发展轨道，仍有待观察。
 
 標籤：一文看懂、中国科技公司、debt、欠款、裁员
-
-
----
-### 日本未来五年驻日美军经费增逾五成 达1.66万亿日元
-
-*2026-12-25 11:44｜8world*
-
-摘要：日本未来五年分担的驻日美军经费将增逾五成，达创纪录1万6600亿日元。
-
-经费适用于2027至2031财政年，用于基地日本员工薪金、水电和设施维修等。
-
-决定经数月谈判达成；日本媒体称特朗普政府最初要求日方承担3万亿日元。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2021/11/29/istock-1131675603.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-日本未来五年分担的驻日美军经费将增加超过五成，达到创纪录的1万6600亿日元，约102亿5000万美元。《路透社》报道，日本政府表示，这笔经费将用于2027到2031财政年，支付美军基地内日本员工的薪金，以及水电和设施维修等费用。日本是美国在海外驻军人数最多的国家，驻日美军主要负责协助日本防卫，并对中国和朝鲜形成军事威慑。这项决定是在日本和美国经过数个月谈判后达成的。日本媒体早前报道，特朗普政府最初要求日本承担高达3万亿日元的驻军费用。不过，日本国内有反对声音，批评美国在日本维持大规模的军事部署。
-
-標籤：日本、美国、驻日美军、United States、Japan
 
 
 ---
@@ -2309,8 +2313,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_sbahle_mpisane_01.jpg%3Fitok%3Dv_qSFBMM&q=75"></div>
 
 （综合讯）33岁南非实境秀女星、知名时尚网红Sbahle Mpisane昨天（24日）惊传遇害，遗体在约翰尼斯堡一处非正式聚落附近被发现，警方初步确认她是遭利器刺杀身亡。由于案情疑点重重，警方已约谈一名关键关系人，并交由豪登省政治谋杀专案小组（PKTT）接手，实际犯案动机及经过仍待厘清。
 

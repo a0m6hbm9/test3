@@ -1,3 +1,53 @@
+### 法男疑不滿前伴侶與他人生育 自四樓拋雙胞胎女嬰釀一死一傷
+
+*2026-12-25 20:51｜游沛駿*
+
+日本發生一起照護機構虐待老人的事件，《NHK》取得監視器影像發現，1名職員對著無法反抗的住戶又踢又打。目前官方已經介入調查，限制機構半年內再招收新住戶。在法國更有一名男子，將前伴侶的3個月大雙胞胎嬰兒，從4樓摔到地上，讓附近居民表示難以置信。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306072%2Fconversions%2FI4DI39ss6lJdoQ7RnBuYT4AGPNuhMsJhvuXSJKD9-cover_lg.webp&q=75"></div>
+
+在日本山梨縣甲斐市的一處高齡照護機構，在今（2026）年爆出職員虐待多名住戶。《NHK》取得監視器影像，發現職員要把一名住戶叫起床時，卻用腳踹住戶的肚子，還用力拍打住戶頭部，動作相當粗暴。
+
+《NHK》主播利根川真也報導，「據了解，一些住戶遭到攻擊超過10次，也證實存在一些可能構成心理虐待的行為，例如侮辱。」
+
+目前官方已經介入調查，並且在25日做出行政處分，限制安養機構明（2027）年上半年不得招收新住戶6個月。機構則表示，已經辭退該名員工，對於已經發生的不當行為感到抱歉。
+
+鏡頭轉到法國，在巴黎郊外的彭坦，則是有一名48歲的男子，在23日下午疑似因為不滿前伴侶和他人生育子女，竟然將不是和自己所生的3個月大雙胞胎女嬰，從4樓窗戶拋下，一名嬰兒當場宣告不治，另一名則仍在加護病房與死神搏鬥。
+
+明明是平安夜的前一天，卻發生這起悲劇，附近民眾紛紛表示難以置信。
+
+巴黎民眾安東尼表示，「我們是來這裡表達聲援受害者，並且防止未來悲劇再發生，盡可能防止悲劇，因為現在發生的事真是野蠻，只能稱之為野蠻了。」
+
+犯案男子當時在現場遭到目擊者痛打一頓，一度受傷送醫。警方則朝著蓄意殺害未成年人的方向偵辦，已經逮捕該名男子。
+
+
+---
+### 吃紅色炸雞桶、草莓奶油蛋糕 成日本耶誕慶祝儀式
+
+*2026-12-25 20:56｜更新：2026-12-25 20:57｜游沛駿*
+
+在耶誕節這個特殊的日子，您會怎麼慶祝呢？在日本，耶誕節吃的是炸雞和草莓奶油蛋糕，而這其實是在1970年代才慢慢出現的傳統。另外在德國巴伐利亞地區，來送禮物的不是耶誕老人，而是有著一對翅膀的聖嬰天使；民眾會聚在一起鳴槍奏樂，為聖嬰天使指引方向，成了當地有趣的習俗。
+
+日本街頭掛起耶誕裝飾，民眾則是人人手提一份紅色紙桶。雖然日本的耶誕節並不是國定假日，但對於許多民眾來說，到店裡帶一份炸雞回家，已經是每年的固定行程。
+
+日本民眾表示，「我很少吃炸雞，但聖誕節的時候，我總是確保帶一份回家。」
+
+另外一名日本民眾則說到，「我一個月故意不吃炸雞，就是為了現在可以好好享受。」
+
+這項傳統其實是業者發現，有外國人在日本找不到節日必吃的烤雞大餐，只好找炸雞代替；加上品牌吉祥物的形象也神似耶誕老人，於是業者在1970年代推出「炸雞桶配紅酒」的促銷套餐。到現在，紅色炸雞桶已經征服全日本，每年都有大約360萬家庭預訂。
+
+除此以外，紅白配色的草莓鮮奶油蛋糕，也讓人直覺就能聯想到耶誕節，成為日本民眾必吃的節慶美食。
+
+在德國的巴伐利亞，迎接耶誕節的則是聲聲槍響。
+
+歷史愛好者社團會長門辛格說明，「用意是要告訴聖嬰天使該往哪裡走，也就是用槍響和音樂，讓聖嬰天使找得到我們。」
+
+在德國部分地區，為小朋友帶來禮物的不是聖誕老人，而是金髮碧眼、代表耶穌的「聖嬰天使」。有著一雙翅膀的聖嬰天使，會在平安夜從窗戶飛進客廳，悄悄把禮物放在耶誕樹下。慕尼黑郊區民眾舉行的鳴槍、奏樂活動，就是要讓天使知道該往哪裡走。
+
+雖然慶祝耶誕節的方式各自不同，但在一年中這個特別的日子，想和家人團聚、共享喜悅的心情，無論到哪裡都是一樣的。
+
+
+---
 ### 蔣萬安就任典禮 要求局處改革不便民行政流程
 
 *2026-12-25 19:47｜更新：2026-12-25 20:26｜張梓嘉*
@@ -134,7 +184,7 @@
 
 *2026-12-25 19:40｜更新：2026-12-25 20:10｜翁如玫*
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306049/conversions/2liZlU6lhJeKNiGBnq3s2XTvntlRMU9gQkLTaPkJ-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306049%2Fconversions%2F2liZlU6lhJeKNiGBnq3s2XTvntlRMU9gQkLTaPkJ-cover_lg.webp&q=75"></div>
 
 日本數位大臣古川俊治，今（25）日在內閣會議後的記者會上對外表示，日本政府的行政服務線上平台、個人編號「My Number」相關系統，遭駭客入侵，恐怕有約30萬人的個資外洩，古川大臣對此表示歉意，並呼籲民眾對可疑的電子郵件和電話保持警覺。
 
@@ -152,7 +202,7 @@
 
 再過不到幾日，日本就進入歲末年始的跨年假期，但週末開始，日本將迎來今（2026）年入冬後最強一波寒流，太平洋沿岸地區預計就連平地也會下雪。此外，因為北海道地震發布的「後發地震注意資訊」，預計到今（25）晚就會結束，專家也提醒，即便結束預警期，防災準備也不能中斷。這波寒流不只影響日本，預計北韓平壤也將出現零下16°C低溫天氣，而南韓已經因海象變得惡劣，發生化學品船與油輪相撞意外。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306050/conversions/ss0vdCE35slpb3b9ZZfnlsWP2WvFZjANJeDwBYq2-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306050%2Fconversions%2Fss0vdCE35slpb3b9ZZfnlsWP2WvFZjANJeDwBYq2-cover_lg.webp&q=75"></div>
 
 大雪紛飛，北海道居民穿著厚重大衣，撐著雨傘或戴著毛帽，走在雪地中。受到強烈冬季型氣壓與寒流影響，日本從週末26、27日開始，將會迎來今年入冬後最強一波寒流，日本上空約5500公尺處將會流入比往年低約10°C的冷空氣，太平洋沿岸地區包括北海道、東北部分地區，甚至可能冷到零下12°C。
 
@@ -217,6 +267,34 @@
 至於25日起3日連假，遇上冷氣團來襲，根據中央氣象署預報，週末局部地區低溫恐低於10 ℃ 。
 
 國健署提醒，冷暖交替、氣溫驟降，容易造成血管收縮、血壓升高，增加急性心肌梗塞及腦中風等急重症風險；尤其長者及慢性病患者應加強頭頸部與四肢保暖，夜間如廁及洗澡時，也要留意室內外溫差，避免身體突然暴露在低溫環境中。
+
+
+---
+### 輕航機墜雲林虎尾農田 肇因及飛航合法性待民航局調查
+
+*2026-12-25 20:37｜更新：2026-12-25 20:39｜王威雄*
+
+今（25）日上午，雲林縣消防局接獲報案，一架輕航機因不明原因墜落雲林虎尾一處農田，機身傾斜卡在田裡，駕駛卻不見蹤影，讓附近民眾相當好奇，紛紛前往圍觀。經了解，駕駛疑似已自行脫困，由友人接走。事故原因及飛航是否合法，還有待民航局進一步調查；運安會也表示，已經派員前往現場了解狀況。
+
+救護車在田間小路鳴笛疾駛，趕往事故現場。原來一架白色輕航機，因為不明原因墜落農田，機身卡在田裡，部分破損，還沾染土壤及稻草。令人意外的是，駕駛卻不見蹤影。
+
+附近民眾聽聞消息，紛紛前往圍觀，還有人專程騎車前來拍照。事發地點位於雲林縣虎尾鎮穎川里一處農地，25日上午，消防局接獲通報一架輕航機墜毀農地。
+
+據附近民眾表示，駕駛疑似已自行脫困並由友人載離現場。警消到場後，在現場拉起封鎖線，後續將由警方製作筆錄，再移交民航局處理。
+
+虎尾消防分隊長李偉順說明，「民眾報案的時候表示有輕航機掉落，他是在遠處看到的，也不確定有沒有人員受傷，就是看到民航機上面是沒有火煙冒出。」
+
+回顧今（2026）年3月7日，屏東高樹就曾發生一起超輕型載具墜落農田事故，造成51歲駕駛頭部受傷、左腿疑似骨折。運安會調查發現，該載具不僅未完成民航局註冊及檢驗程序，起飛場地也不符合合法場地規定。
+
+不只屏東，4月15日雲林虎尾也發生類似事故，超輕型載具墜落農田，造成駕駛受傷。調查發現，起飛場地同樣屬於非法場地，駕駛更沒有取得合法操作證。
+
+運安會表示，針對此次事故，已經派員前往了解狀況。
+
+社團法人中華航空協會副理事長黃仁谷認為，「應該是機械的原因，產生熄火，造成一個迫降的狀況。因為我們落地的場地不是很正規的場地，所以會產生一些嗑嗑碰碰。」
+
+雲林縣府交通工務局長汪令堯指出，「如果他靠近虎尾，應該已經脫離他應有可以使用的起飛的、起飛的航道，那從哪裡起飛可能要去查明。」
+
+雲林縣府交通工務局表示，後續將把案件移交民航局，釐清輕航機是否依法登記，以及起飛前是否取得相關飛航許可。若駕駛違反《民航法》規定，可處6萬元到30萬元罰鍰。
 
 
 ---
@@ -290,6 +368,34 @@
 
 
 ---
+### 飼主遭逮留近200隻天竺鼠 雲林防疫所認定非棄養
+
+*2026-12-25 20:40｜更新：2026-12-25 20:48｜王威雄*
+
+有民眾在社群媒體上披露，雲林斗南有外籍移工因涉嫌竊盜案遭逮捕，卻留下近200隻天竺鼠沒水、沒食物，母鼠幾乎都懷孕。但雲林縣動物防疫所認定這不是棄養，台灣動物保護行動監督聯盟與愛鼠協會質疑，動物受虐事實明顯，地方處置不當，更把救援責任轉嫁民間。
+
+現場人員說明，「天竺鼠其實本來就是很膽小的動物，一定要給牠們躲避屋。」
+
+標語提醒訪客勿開門，籠內也可見天竺鼠蜷縮在躲避屋。位於台北市的愛兔協會緊急收容約30隻，牠們是上週在雲林斗南被發現、自生自滅的天竺鼠；母鼠幾乎都懷孕，且有明顯外傷，預計26、27日辦理緊急認養手續。
+
+台灣愛兔協會主任林樵表示，「一開始是沒有食物的。比較明顯嚴重的其實是外傷的部分，因為牠們大量的養在一起，空間又不足的狀況下，其實天竺鼠還是會打架的。」
+
+愛兔協會指出，18日有民眾在社群媒體披露此事，後來證實是一名外籍移工因涉嫌竊盜案遭逮捕，但隔日雲林縣動物防疫所卻認定，並非棄養。
+
+雲林縣動物防疫所秘書陳建棠表示，「是因為被警察帶走，不構成棄養的話，目前這個沒有罰責的問題。」
+
+這番言論引發動物保護行動監督聯盟與愛鼠協會質疑，動物身處惡劣環境，受傷事實明顯，明確違法，防疫所不只無視，整個過程還缺席。
+
+台灣動物保護行動監督聯盟理事長張勝鬘指出，「有非常多的動物，已經死於很糟糕的環境裡面，而且它還有宰殺的一些用具在旁邊，全部都是動保團體自己想辦法處理的，動保處相對來講比較缺席。」
+
+農業部表示，雲林縣是全國唯一沒設公立收容所的縣市，採指定收容。至於是否有虐待事實，會行文地方釐清。
+
+農業部動保司副司長陳中興說明，「如果認養沒有辦法的話，他還是必須要去做指定收容。我們下週，我們會行文，請那個雲林縣政府做妥善的處理。」
+
+移工是否如動團指控，傷害甚至烹煮天竺鼠來吃，仍需進一步調查。近200隻天竺鼠在民間救援下已完成安置，動督盟疾呼，此次凸顯動物保護與緊急安置機制不足，強調就算民間願意投入，也不應成為政府卸責理由。
+
+
+---
 ### 22縣市正副議長選舉 國民黨獲雙北等26席次
 
 *2026-12-25 19:37｜更新：2026-12-25 20:25｜楊舒晴*
@@ -322,7 +428,7 @@
 
 全國22縣市各黨議長席次，國民黨14席、民進黨3席、無黨籍5席；副議長則是國民黨12席、民進黨5席、無黨籍5席，民眾黨則通通無一當選。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306039/conversions/01MAPFWC357XPRPWRFCA8ARTPB-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306039%2Fconversions%2F01MAPFWC357XPRPWRFCA8ARTPB-webp.webp&q=75"></div>
 
 而對於黨員的跑票行為，國民黨喊話，違紀者一律開除黨籍；民進黨也重申「違紀投票」有待地方黨部回報事證後，同樣開除黨籍處分。
 
@@ -352,7 +458,7 @@ Xác minh ban đầu cho thấy, nhóm thi công dưới cống hộp gồm 5 la
 
 Hiện nay, nhiều ngành sản xuất tại Đài Loan sử dụng lao động di trú. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ cập nhật "danh sách sản phẩm có sử dụng lao động trẻ em và lao động cưỡng bức", bổ sung thêm 3 nhóm hàng của Đài Loan: gồm xe đạp, sản phẩm điện tử và dệt may, bên cạnh thủy sản khai thác xa bờ đã có tên trước đó. Đây không phải lệnh cấm thương mại, nhưng là cảnh báo về "nguy cơ lao động cưỡng bức" đối với khách mua hàng quốc tế, khi thu mua những sản phẩm này.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306036/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306036%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Hình ảnh lao động nước ngoài vận hành máy đùn trong các nhà máy dây và cáp điện vốn đã rất quen thuộc tại các cơ sở sản xuất ở Đài Loan. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ vừa cập nhật "Danh sách hàng hóa do lao động trẻ em hoặc lao động cưỡng bức sản xuất". Theo đó, ngoài thủy hải sản đánh bắt xa bờ từng bị nêu tên trước đây, Đài Loan có thêm 3 nhóm sản phẩm bị đưa vào danh sách là xe đạp, sản phẩm điện tử và hàng dệt may, nâng tổng số mặt hàng bị liệt kê lên 4 nhóm.
 
@@ -372,7 +478,7 @@ Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác
 
 Đợt không khí lạnh đầu tiên của mùa đông năm nay đã bắt đầu ảnh hưởng đến Đài Loan kể từ hôm nay, khiến nhiệt độ miền Bắc giảm dần. Đến tối, khu vực miền Trung và miền Nam cũng sẽ cảm nhận rõ trời lạnh. Đợt lạnh này được dự báo sẽ đạt đỉnh vào thứ Bảy và Chủ nhật tuần này, nhiệt độ tại một số nơi có thể xuống thấp tới 6 độ C.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306035/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306035%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Đợt không khí lạnh đầu mùa đông đang tràn về khiến nhiệt độ giảm liên tục; khu vực miền Trung và miền Nam khi về đêm cũng sẽ cảm nhận rõ rệt cái rét. Không khí lạnh mang theo hơi ẩm tràn vào, nên từ thứ Sáu đến thứ Bảy, các nơi đều cảm thấy lạnh ẩm. Từ thứ Bảy đến Chủ nhật, hơi ẩm giảm dần, trời khô ráo hơn, nhưng nhiệt độ vẫn tiếp tục chạm đáy. Đây sẽ là thời điểm đợt rét đậm này ảnh hưởng rõ rệt nhất. Ngoài ra tại các vùng núi cao trên 3.000 mét trên toàn Đài Loan có khả năng mặt đường sẽ bị đóng băng và xuất hiện tuyết rơi lác đác. Các vùng núi cao từ 1500 đến 2000 mét ở miền Bắc cũng có cơ hội có tuyết. Nền nhiệt thấp của đợt rét đậm này sẽ kéo dài đến rạng sáng thứ Hai tuần tới, người dân cần chú ý giữ ấm cơ thể.
 
@@ -384,7 +490,7 @@ Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác
 
 Hệ thống siêu thị Mỹ Costco tại Đài Loan vừa xảy ra rò rỉ thông tin cá nhân hội viên. Đội ngũ an ninh mạng của Costco Đài Loan phát hiện, có "đối tượng tấn công từ bên ngoài", đã chiếm đoạt tài khoản để xâm nhập hệ thống trái phép, khiến cho 870 hồ sơ hội viên bị ảnh hưởng. Ngoài ra, gần đây cũng có hacker Trung Quốc tuyên bố, đang nắm giữ 99 cơ sở dữ liệu, với tổng cộng 4,22 triệu hồ sơ bệnh nhân tại Đài Loan, làm dấy lên lo ngại về nguy cơ rò rỉ dữ liệu.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306034/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306034%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Là chuỗi siêu thị kiểu Mỹ sở hữu hơn 4 triệu hội viên tại Đài Loan, Costco vừa xác nhận xảy ra một sự cố an ninh mạng. Trong thông cáo ngày 24/12, hãng cho biết đội ngũ bảo mật phát hiện "đối tượng tấn công từ bên ngoài" đã chiếm đoạt tài khoản hội viên để truy cập bất thường vào hệ thống. Kết quả điều tra bước đầu ghi nhận tổng cộng 870 hồ sơ bị xâm nhập trái phép, với 511 hồ sơ lộ họ tên, email, số điện thoại, địa chỉ và số thẻ căn cước công dân; 359 hồ sơ còn lại chỉ liên quan đến số thẻ hội viên. Costco nhấn mạnh vụ việc không ảnh hưởng đến mật khẩu hay dữ liệu thẻ tín dụng đầy đủ của khách hàng.
 
@@ -402,7 +508,7 @@ Tâm điểm nghi vấn rò rỉ dữ liệu lần này chủ yếu là các ph�
 
 Không khí Giáng sinh tràn ngập khắp thế giới, với những hoạt động rộn ràng cùng những lời chúc bình an. Tại Thái Lan, các chú voi hóa thân thành ông già Noel phát quà cho người dân; Trong khi tại Ba Lan, những chuyến xe điện trang trí rực rỡ lăn bánh trên đường phố. Trái ngược với sự náo nhiệt đó, tại Beth-le-hem và Ga-za, nơi vẫn chịu ảnh hưởng của xung đột ở Trung Đông, người dân thắp đèn để cầu nguyện hòa bình trong đêm Giáng sinh.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306033/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306033%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Bầu trời Jerusalem rực sáng dưới ánh siêu trăng lớn nhất năm. Dù Bethlehem và Gaza vẫn chìm trong bất ổn, người dân vẫn đến nhà thờ và quảng trường Máng Cỏ thắp đèn cầu nguyện. Tại thủ đô Beirut của Lebanon, cây thông Giáng sinh vừa bị phóng hỏa cũng nhanh chóng được trang hoàng và thắp sáng trở lại.
 
@@ -426,7 +532,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 เมื่อวานนี้ เกิดอุบัติเหตุจากการทำงานที่ไซต์ก่อสร้างแห่งหนึ่งในเขตเยี่ยนเฉา นครเกาสง ขณะปฏิบัติงานภายในอุโมงค์ระบายน้ำ เนื่องจากไม่มีมาตรการระบายอากาศที่เหมาะสม และขาดเจ้าหน้าที่ดูแล ทำให้คนงาน 5 รายสูดดมก๊าซพิษ ส่งผลให้แรงงานอินโดนีเซียเสียชีวิต 2 ราย และแรงงานเวียดนามบาดเจ็บ 1 ราย ขณะนี้ยังอยู่ระหว่างเฝ้าสังเกตอาการ
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306031/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306031%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เจ้าหน้าที่ตั้งแนวกั้นพื้นที่เพื่อเฝ้าระวัง หลังเกิดอุบัติเหตุจากการทำงานในโครงการก่อสร้างท่อระบายน้ำใต้ดินที่เขตเยี่ยนเฉา นครเกาสง เมื่อช่วงบ่ายวันที่ 24 ธ.ค. โดยคนงานสูดดมก๊าซพิษขณะทำงานภายในท่อระบายน้ำ ส่งผลให้แรงงานอินโดนีเซีย 2 รายถูกนำตัวส่งโรงพยาบาล แต่เสียชีวิตในเวลาต่อมา
 
@@ -446,7 +552,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 อุตสาหกรรมการผลิตของไต้หวันมีการว่าจ้างแรงงานข้ามชาติอย่างแพร่หลาย ล่าสุดเมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าอีก 3 ประเภท ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ แม้จะไม่ใช่มาตรการห้ามทางการค้า แต่ถือว่าเป็นสัญญาณให้ผู้ซื้อระมัดระวังในการซื้อสินค้าที่อาจเกี่ยวข้องกับการบังคับใช้แรงงาน
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306030/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306030%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 โรงงานผลิตสายไฟและสายเคเบิลเป็นหนึ่งในอุตสาหกรรมการผลิตของไต้หวันที่มีการว่าจ้างแรงงานต่างชาติจำนวนมากเข้ามาช่วยในกระบวนการผลิต อย่างไรก็ตาม เมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าไต้หวันอีก 3 รายการ ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ จากเดิมที่มีเพียงผลิตภัณฑ์ประมงน้ำลึก ส่งผลให้ปัจจุบันมีสินค้าไต้หวันอยู่ในบัญชีดังกล่าวรวม 4 ประเภท
 
@@ -466,7 +572,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 เกิดเหตุข้อมูลสมาชิก Costco ห้างค้าปลีกสัญชาติอเมริกันรั่วไหล หลังทีมรักษาความปลอดภัยทางไซเบอร์ในไต้หวันตรวจพบมีผู้ลักลอบใช้บัญชีเข้าระบบอย่างผิดปกติ จากการตรวจสอบพบว่า มีข้อมูลสมาชิกถูกเข้าถึงโดยไม่ได้รับอนุญาตรวม 870 รายการขณะเดียวกันก็มีแฮกเกอร์อ้างว่า ครอบครองฐานข้อมูลถึง 99 แห่ง ซึ่งมีข้อมูลผู้ป่วยในไต้หวันรวมสูงถึง 4.22 ล้านรายการ
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306029/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306029%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Costco ห้างค้าส่งสัญชาติอเมริกัน ซึ่งมีสมาชิกในไต้หวันกว่า 4 ล้านคน กำลังเผชิญเหตุข้อมูลรั่วไหล หลังจากเมื่อวันที่ 24 ธ.ค. Costco ออกแถลงการณ์ยืนยันว่า ตรวจพบการโจมตีทางไซเบอร์จากบุคคลภายนอก โดยมีการแฮกบัญชีสมาชิกและเข้าถึงระบบอย่างผิดปกติ จากการตรวจสอบพบว่า ข้อมูลสมาชิก 870 รายการถูกเข้าถึงโดยไม่ได้รับอนุญาต ในจำนวนนี้ 511 รายการมีข้อมูลส่วนบุคคล ได้แก่ ชื่อ อีเมล หมายเลขโทรศัพท์ ที่อยู่ และเลขประจำตัวประชาชน ส่วนอีก 359 รายการมีเพียงหมายเลขบัตรสมาชิก ทั้งนี้ Costco ยืนยันว่า รหัสผ่านสมาชิกและข้อมูลบัตรเครดิตฉบับเต็มไม่ได้รับผลกระทบ
 
@@ -484,7 +590,7 @@ Costco ห้างค้าส่งสัญชาติอเมริกั�
 
 ทั่วโลกเฉลิมฉลองเทศกาลคริสต์มาสท่ามกลางบรรยากาศแห่งความสุขและความหวัง ที่ไทย ช้างแปลงโฉมเป็นซานตาคลอสแจกของขวัญ ส่วนโปแลนด์มีรถรางคริสต์มาสวิ่งตามท้องถนน ขณะที่เมืองเบธเลเฮมและฉนวนกาซา แม้ยังอยู่ท่ามกลางไฟสงคราม แต่ก็มีการจุดไฟอธิษฐานในคืนคริสต์มาสอีฟเช่นกัน
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306028/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306028%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ซูเปอร์มูนที่ใหญ่ที่สุดของปีปรากฏเหนือกรุงเยรูซาเลม แม้เบธเลเฮมและกาซายังเผชิญความไม่สงบ แต่ประชาชนยังคงไปจุดไฟภาวนาที่โบสถ์และจัตุรัสเมนเจอร์ ส่วนที่กรุงเบรุตของเลบานอน แม้ต้นคริสต์มาสใจกลางเมืองเพิ่งถูกลอบเผา แต่ประชาชนก็เร่งตกแต่งและประดับไฟใหม่
 
@@ -516,7 +622,7 @@ Divisi Inspeksi Ketenagakerjaan menugaskan petugas khusus mendampingi korban dan
 
 Guna meringankan beban keluarga yang merawat penyandang disabilitas, Kementerian Ketenagakerjaan baru-baru ini berencana merevisi peraturan. Keluarga dengan kebutuhan perawatan intensif, berpeluang merekrut perawat migran kedua, paling cepat mulai bulan depan. Selain itu, ketentuan yang mewajibkan majikan menunggu 30 hari untuk mencari pengganti, setelah PMA hilang kontak, juga akan dihapus.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306026/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306026%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Perawatan pasien disabilitas berat kerap menuntut pendampingan 24 jam. Paling cepat pertengahan Januari depan, Kementerian Ketenagakerjaan (MOL) berencana memperluas izin pengasuh migran kedua bagi kebutuhan intensif, di luar kasus vegetatif atau skor Barthel nol.
 
@@ -538,7 +644,7 @@ MOL akan menyederhanakan perekrutan pekerja migran dan menghubungkannya dengan l
 
 Pada tanggal 21, Departemen Tenaga Kerja AS memperbarui daftar produk yang terlibat praktik kerja paksa. Selain perikanan laut lepas yang sudah tercantum, kini tiga kategori produk Taiwan lain juga dimasukkan, yakni sepeda, elektronik, dan tekstil. Memang bukan larangan perdagangan, namun daftar ini mengingatkan pembeli global akan kemungkinan risiko kerja paksa saat membeli produk tertentu.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306025/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306025%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Pekerja migran mengoperasikan mesin ekstruder dengan hati-hati. Banyaknya pekerja migran di pabrik seperti ini sudah sangat umum di industri manufaktur Taiwan. Namun, Departemen Tenaga Kerja AS memperbarui daftar produk kerja paksa pada tanggal 21 lalu. Selain perikanan laut lepas, sepeda, elektronik dan tekstil produk Taiwan, kini juga dimasukkan, sehingga totalnya menjadi empat kategori produk.
 
@@ -556,7 +662,7 @@ Namun, kebijakan ini dikhawatirkan berdampak besar bagi perusahaan Taiwan. Produ
 
 *2026-12-25 17:08｜Diana Lee*
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306024/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306024%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan, menyebabkan suhu anjlok. Wilayah tengah dan selatan akan merasakan hawa dingin yang kentara setelah malam tiba. Udara dingin datang bersama uap air membuat seluruh Taiwan terasa dingin dan lembap pada Jumat hingga Sabtu. Kandungan uap air berangsur berkurang pada Sabtu hingga Minggu, namun suhu terus menyentuh titik terendah, merupakan periode paling signifikan dari dampak gelombang dingin ini. Selain itu, pegunungan di atas 3.000 meter di seluruh Taiwan berpeluang mengalami jalan membeku dan salju sporadis. Pegunungan di utara setinggi 1.500 hingga 2.000 meter juga berpeluang turun salju. Massa udara dingin beku ini akan berlangsung hingga Senin pagi pekan depan, warga diimbau menjaga kehangatan tubuh.
 
@@ -568,7 +674,7 @@ Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan,
 
 Perayaan Natal dipenuhi suasana sukacita dan doa di seluruh dunia. Gajah mengenakan kostum Sinterklas sambil membagikan hadiah di Tailan, trem Natal melintasi jalan di Polandia. Warga di Betlehem dan Gaza yang masih dilanda konflik di Timur Tengah, juga menyalakan lampu dan berdoa pada malam Natal.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306023/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306023%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Langit malam Yerusalem menyambut "bulan super" terbesar tahun ini. Kendati Betlehem dan Gaza masih dibayangi gejolak konflik, warga tetap mendatangi gereja dan Alun-alun Palungan untuk menyalakan lampu dan berdoa. Sementara itu, pohon Natal di pusat kota Beirut, Lebanon, yang sebelumnya hangus terbakar, segera dihias dan dinyalakan kembali oleh warga .
 
@@ -949,97 +1055,3 @@ Gajah di Ayutthaya, Tailan, mengenakan kostum Natal berparade di jalan dan menar
 與那國漁協會長小島茂記表示，「自衛隊在此守衛國家，如果我們可以保持如此，確保沒有重大危機，那就是萬幸了。」
 
 為了爭取民眾支持，日本政府也在與那國島祭出稅收回饋，並且協助興建了許多基礎設施。然而，平靜家園將變成軍事基地，甚至可能被捲入戰爭，仍然是居民的一大隱憂。
-
-
----
-### 歐洲最大地下耶誕市集 荷蘭石灰岩洞穴別有天地
-
-*2026-12-24 21:04｜更新：2026-12-24 21:08｜林意慈*
-
-迎接耶誕佳節，歐洲過節方式一個比一個有創意。荷蘭有個小鎮，民眾會鑽進古老的「石灰岩洞穴」逛耶誕市集，就算外面颳風下雨，這個歐洲最大地下市集照樣熱鬧非凡；另外在英國倫敦街頭，則出現一張掛著耶誕燈串、能趴趴走的電動沙發，專找陌生人坐下來聊聊跟耶誕有關的故事。
-
-彩色燈串點亮岩壁，香噴噴的煎餅也出爐了。逛著逛著抬頭一看，頭頂不是天空，而是石灰岩。荷蘭南部小鎮瓦肯柏把市集搬進全年恆溫13度的洞穴，打造出號稱歐洲最大的地下耶誕市集。
-
-遊客表示，「氣溫舒適，人也多，很棒。有很多東西可以逛，還有燈飾。這就是耶誕的魔力。」
-
-這座人工開鑿的石灰岩礦場，1944年二戰期間曾庇護約3000名居民，岩壁上留有圖畫與雕刻；洞穴裡還有一群不能吵醒的「住客」。為了不打擾蝙蝠冬眠，市集只開放入口附近約2.4公里的坑道。
-
-當地導遊指出，「40年前人們開始辦市集，今（2026）年是第40屆。當初小小一個，現在規模很大，5週就有20萬名遊客。」
-
-荷蘭人鑽進地底過耶誕，英國則有年輕人把客廳搬上大街。電動代步車裝上雙人沙發，再纏上耶誕燈串，倫敦街頭就多了一間行動訪談室。
-
-沙發車創作者海斯特說明，「好的訪談者都有沙發，對吧？所以想做一張移動的，邀民眾坐我旁邊聊20分鐘，很有趣。」
-
-這位大學念歷史的23歲沙發騎士，對不同世代的青春故事特別好奇，碰上耶誕節，就邀請路人聊聊23歲那年是怎麼過節的。訪問對象全憑緣分，遇上不想入鏡的人，關掉攝影機照樣聊。
-
-沙發車創作者海斯特補充，「都說倫敦不友善，其實不然。至少我遇到的超親切。」
-
-沒有華麗布景，也沒有大牌來賓，一張沙發就能拉近陌生人的距離。就算沒空坐下來聊聊，路過會心一笑，也算是收到一份不用拆包裝的耶誕禮物。
-
-
----
-### AI玩偶成中國最受歡迎耶誕玩具 與兒童對話涉成人話題惹議
-
-*2026-12-24 20:09｜更新：2026-12-24 21:10｜游沛駿*
-
-今（2026）年在中國，外型可愛的機器人搭配AI程式，不但外表討喜，還可以互動學習，成為最受小朋友歡迎的耶誕玩具之一。不過，部分家長卻發現，AI可能在對話中出現「兒童不宜」的話題，讓家長感到震驚。
-
-毛茸茸的外表，睜著無辜大眼，還能手舞足蹈。佳節將近，許多小朋友最期待的，就是收到新玩具作為聖誕禮物。而今年玩具市場上的寵兒，就是這些外表可愛，又融入AI科技的機器人。
-
-像是這一款「芙崽」，外表就像一團毛球，內建的AI程式卻可以展現出豐富的表情和個性，還可以回答小朋友的問題，互動性十足，讓孩子們愛不釋手，短短1年半之內就在中國熱銷30萬顆。
-
-店員王浩表示，「孩子更感興趣一些，因為像他這些毛茸茸的外觀，都比較吸引小朋友的喜歡。」
-
-也有家長表示，自己工作繁忙、回到家沒有力氣時，就可以先讓機器人和孩子聊聊天，減輕陪伴負擔。不過，也有民眾發現，這些AI機器人可能對孩子提到成人話題，甚至提到家中刀具可能的擺放位置，讓許多家長感到驚嚇。
-
-顧客茱莉‧朱指出，「就是對AI最主要的還是，首先要有自己的判斷，他是一個工具，所以說，就是不能去依靠這個東西。」
-
-出於保護兒童的考量，美國的加州、紐約州都禁止製造、銷售包含聊天機器人的玩具。樂高、美泰兒等玩具大廠牌，目前也暫停開發相關產品，以免觸法。不過，法新社也觀察，已經有部分AI玩具懂得篩選危險話題，並且在回答時加註警語。
-
-有分析公司指出，AI玩具今年上半年在中國的銷售，和去（2025）年相比成長了184%，已經是超過1400億台幣的市場規模。AI玩具進入中國小朋友的童年，恐怕是難以阻擋的趨勢。
-
-
----
-### 三軍聯合火力實彈測考 M1A2T首度參與聯勇操演
-
-*2026-12-24 19:45｜更新：2026-12-24 20:29｜林志堅*
-
-國軍提升實戰化訓練，陸軍584旅今（24）日在屏東聯訓基地，首度進行三軍聯合火力實彈測考，當中最受矚目的就是M1A2T戰車首度參與，總統賴清德高度重視，親自視導操演，三軍投入M1A2T、雲豹甲車、F-16V、超級眼鏡蛇直升機等裝備，透過實彈操演，驗證全旅管制、火力協調、整體作戰能力。
-
-行徑間輪番開砲射擊，「地表最強」M1A2T戰車一次排開，首度亮相聯勇操演，120公厘滑膛砲發射，震撼全場，陸軍584旅在屏東的聯訓基地，展開三軍聯合火力實彈測考，納入實戰想定，模擬敵軍登陸。
-
-584旅的重要戰力，多輛M1A2T投入戰場，大秀高機動性，快速抵達戰術位置，攜手雲豹甲車對目標區域，進行火力壓制，砲聲迴盪山頭。
-
-作為國軍新世代戰車，M1A2T大秀頂尖火力，跟過去戰車最大差異，是具備「獵殲模式」，透過車長找目標、車手打目標，讓偵察、打擊可以同步進行，大幅縮短接敵的空窗期。
-
-交火過程中，模擬M1A2T遭遇戰損，故障受困，野戰型救護車跟救濟車趕赴陣地，執行戰場救濟、戰傷救護。
-
-地面作戰仰賴戰甲車、自走砲、迫砲壓制敵軍，空中有來自IDF經國號、F-16V的火力支援；另外，陸軍航特部的超級眼鏡蛇直升機也飛抵戰場，發射火箭彈、20機炮，近海則有沱江級飛彈巡邏艦實施警戒。
-
-聯勇操演驗證全旅管制、火力協調、整體作戰能力，加上這回M1A2T首度參與，身為三軍統帥的總統賴清德高度重視，親自視導操演，也肯定部隊訓練成果。
-
-總統賴清德表示，「特別是M1A2T戰車，首度參與三軍聯合火力實彈測考，讓我們進一步檢驗新式裝備與各部隊協同作戰的成效，每一分努力，通通都是強化國防力量保家衛國的重要基礎。」
-
-公視記者黃子杰指出，「國軍向美採購的108輛M1A2T戰車，已經全數抵台，陸續完成接裝訓練跟成軍的一個部分，有望在明（2027）年第2季達成全戰力的目標，守護北部地區。」
-
-
----
-### 美通過新晶片出口管制措施 經濟部：初估對台影響有限
-
-*2026-12-24 19:41｜更新：2026-12-24 20:30｜許家瑞*
-
-美國總統川普日前談及先進AI晶片時，稱台灣晶片是中國製造、引發爭議，不過23日川普改口澄清，表示「晶片都來自台灣」。而美國國會最新通過的晶片出口管制措施是否影響台廠？經濟部今（24）日表示，台灣廠商主要客戶來自美國，被管制的東南亞客戶佔比很低，初步評估對我國AI相關產品以及明年經濟成長的影響應該有限。
-
-美國總統川普日前談及先進AI晶片時，稱台灣晶片是中國製造引發爭議，我外交部也直接點名是「錯誤論述」，如今川普改口澄清。
-
-美國總統川普表示，「兩週前我才跟魏哲家董事長一起剪綵，他是台積電的負責人，老實說，他是位非常出色的人，他幾乎拿下了近100%的市場，而且魏哲家來自台灣，這些（晶片）全都是來自台灣。」
-
-而對於美國國會近期通過號稱「史上最嚴格」的晶片出口管制法案，川普仍未決定是否簽署，不過，因為伺服器與代工「合規門檻」大增，可能涉及產品位置確認、庫存監控與終端客戶身分查核，就連半導體設備出口也受規範，外界也關注對台廠影響。
-
-經濟部貿易署副署長胡啟娟表示，「那依據我們到目前為止業者的回饋，台灣廠商主要的客戶都是美國客戶，那被管制的東南亞客戶的占比很低，所以初步評估對我國的AI相關的產品出口，以及明年經濟成長的影響，應該是屬有限。」
-
-經濟部表示，初步評估影響有限。而學者認為，美方逐漸將晶片流入灰色地帶的責任延伸至「客戶的客戶的客戶」，AI伺服器組裝代工廠及終端使用者將承擔更大的合規責任，產業可能出現「良幣驅逐劣幣」狀況，二線廠商更相對弱勢。
-
-台經院產經資料庫總監劉佩真指出，「AI伺服器以及在組裝代工的這一塊，其實壓力就會比較是在未來要面對比較嚴格的客戶審查，比較一線大廠的這個部分，比較能夠有辦法來支撐，這個部分比較行政繁雜的一些程序，還有成本的一個上升。」
-
-另外，對於美國財政部長貝森特宣布，美中貿易休戰協議將再延長6個月，學者分析不會改變美國晶片政策趨勢，相關廠商還是得做好預備。

@@ -1974,7 +1974,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 同日，Facebook專頁「雪行者2」亦發佈帖文，宣稱福奇曾發短訊「話COVID疫苗可能會殺死第一孕期嘅未出世嬰兒」，又宣稱「一個2021年4月嘅研究入面，有82%孕婦流產」。帖文獲得57個讚好、4個留言及14次分享。 [4]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FFacebook---.png&q=35"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2FInstagram-writerhk.png&q=40"></div>
 
@@ -2932,7 +2932,7 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 對比網傳影片與該用戶發佈影片中激光形狀、運動軌跡、建築物等細節，可發現片段分別截取自以下影片：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-8.png&q=1"></div><p align="center"><em>圖8：3月19日發佈TikTok影片（左）與片段1（右）水平反轉後截圖對比，由Factcheck lab合併。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-8.png&q=75"></div><p align="center"><em>圖8：3月19日發佈TikTok影片（左）與片段1（右）水平反轉後截圖對比，由Factcheck lab合併。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-9.png&q=75"></div><p align="center"><em>圖9：2月12日發佈TikTok影片（左）與片段2（右）水平反轉後截圖對比，由Factcheck lab合併。</em></p>
 
@@ -2940,7 +2940,7 @@ Threads用戶「I’m Carolyn✨」影片分為三段，分別為首9秒、10至
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-11.png&q=75"></div><p align="center"><em>圖11：4月21日發佈TikTok影片（左）與片段4（右）截圖對比，由Factcheck lab合併。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-12.png&q=1"></div><p align="center"><em>圖12：5月7日發佈TikTok影片（左）與片段5（右）截圖對比，由Factcheck lab合併。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F07%2F-12.png&q=75"></div><p align="center"><em>圖12：5月7日發佈TikTok影片（左）與片段5（右）截圖對比，由Factcheck lab合併。</em></p>
 
 這些影片均沒有註明出處或拍攝地點，Factcheck Lab無法確認影片是否真實，但影片的發佈時間均早於2026年6月，故可判斷並非委內瑞拉地震畫面。
 
@@ -3170,7 +3170,7 @@ Facebook用戶「蔣終政」於5月26日亦發佈類似說法，宣稱蓋茨基
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-szetaolai-2026-05-25.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FFacebook----.png&q=20"></div>
 
 圖1-3：Threads用戶「Dor Dor」及Facebook用戶「蔣終政」帖文截圖。
 
@@ -3238,7 +3238,7 @@ Facebook專頁「全民起義 改朝換代」於6月6日發佈相同片段，同
 
 Facebook專頁「全民起義 改朝換代」圖片下方顯示《ReNews》標誌，查看《ReNews》的Facebook專頁過往帖文，可發現該專頁於2026年6月6日曾發佈相似的拼接圖片，但上半部分顯示另一場景。《ReNews》於文末指較早前曾選用一張網上流傳片段截圖，該圖顯示2019年韓國抗議總統文在寅貪腐的大規模示威，並非本次韓國事件，為免引起誤會目前已更換。 [8]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F5-1.png&q=65"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F6-1.png&q=40"></div>
 
@@ -3346,7 +3346,7 @@ Threads用戶「a6820092」及Facebook用戶「廖太郎」也有發佈相同圖
 
 圖1-2：Threads用戶「jr.lliou」帖文及Meta AI留言截圖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-3---chenzifan56.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-3---chenzifan56.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2F-4-----.png&q=70"></div>
 
@@ -3398,7 +3398,7 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 
 翌日Threads用戶轉發同一影片，帖文加上主題「韓國」，同樣提到「步槍對著人民」及「還全副武裝」，並表示「這就是韓國民主遇到共產的侵略威脅」。兩則帖文合共獲得逾7萬次讚好、2,019個留言、11,707次分享及接近180萬次瀏覽。 [4]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-a6820092.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-a6820092.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FThreads-ohhhpanpan.png&q=75"></div>
 
@@ -3410,7 +3410,7 @@ Facebook用戶「王師」指圖片來源為X（前稱Twitter）。在Google逆�
 
 逆向搜尋影片截圖，可找到2024年12月《BBC》及《衛報》（The Guardian）報導，均附上相同影片。根據兩篇報導，片中女子為時任韓國共同民主黨發言人、前新聞主播安貴朎，事發為時任總統尹錫悅於同月3日宣佈戒嚴期間，她當時阻擋嘗試進入國會的軍隊並在直播中被拍下。 [8,9] 在Google搜尋「安貴朎」的影片，亦可見《BBC》發佈在YouTube的中文版報導影片。 [10] 安貴朎的英文名字為「Ahn Gwi-ryeong」，與上述韓語帖文中提及內容一致。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FYouTube-BBC.png&q=1"></div><p align="center"><em>圖4：《BBC中文》YouTube影片截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F06%2FYouTube-BBC.png&q=75"></div><p align="center"><em>圖4：《BBC中文》YouTube影片截圖。</em></p>
 
 綜合以上資料，影片顯示的事件發生於2024年12月時任韓國總統尹錫悅宣佈戒嚴期間，而非2026年韓國選舉後的事件。
 
@@ -3704,7 +3704,7 @@ Facebook專頁「Me-Anywhere」於同一日發佈相似圖片，圖片左右經�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F5.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6-1.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F05%2F6-1.png&q=75"></div>
 
 圖5-6：網傳圖片與《BBC》直播影片對比（紅框為Factcheck Lab所加）。
 
@@ -4242,7 +4242,7 @@ Facebook專頁「台灣人不當中國人」於4月19日發佈帖文作類似宣
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2F006ZQMZNly4gd0jgswcvgj30km0bxq3o.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FSputnik.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FSputnik.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F04%2FSputnik-old.png&q=75"></div>
 
@@ -4670,7 +4670,7 @@ Google搜尋結果中亦見美國事實查核機構LeadStories在2025年6月發�
 
 《CNN》及《國家報》均提到說法來自卡斯提洛接受電視台《Antena 3》訪問的節目，在YouTube可找到《Antena 3》的頻道在3月28日發佈該節目的影片。 [21]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FYouTube-Noelia-Castillo-Ramos-Las-Entrevistas-de-Sonsoles.png&q=1"></div><p align="center"><em>圖7：《Antena 3》YouTube頻道影片截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FYouTube-Noelia-Castillo-Ramos-Las-Entrevistas-de-Sonsoles.png&q=75"></div><p align="center"><em>圖7：《Antena 3》YouTube頻道影片截圖。</em></p>
 
 Factcheck Lab檢視了卡斯提洛的發言片段，透過YouTube自動翻譯的英語字幕（譯自自動產生的西班牙語字幕）理解，涉及性侵的說法與上述報導吻合。從有關內容判斷，第二及第三次性侵相隔數個月，而第三次發生於2022年10月卡斯提洛企圖自殺前數日， 故可推論兩次均發生於2022年 。 [22,23] 卡斯提洛在2026年3月時為25歲，故她於2022年時應為21至22歲，由此可見「蔡淵州」及其引述的「Yael _Formosa 鹿島之風🧋⛩️」之帖文宣稱她當時在兒童之家並不合理。
 
@@ -4962,7 +4962,7 @@ X（前稱Twitter）用戶「界立建」於2026年3月3日發佈相同影片及
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-DLLM-seed--Kenneth-Li.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook---------------James-Ashley-.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook---------------James-Ashley-.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FFacebook-----Channel.png&q=75"></div>
 
@@ -4986,7 +4986,7 @@ Factcheck Lab在《CNN》網站搜尋「Trump Epstein Island」 [15] ，並檢�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FCNN-search-1.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FCNN-search-2.png&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F03%2FCNN-search-2.png&q=75"></div>
 
 圖10-11：《CNN》網站搜尋結果截圖。
 

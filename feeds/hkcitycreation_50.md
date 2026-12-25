@@ -1556,7 +1556,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 「人們經常說貪污、收片（收黑錢）啊，他怎樣收？怎樣貪？怎樣令到基層怕？我想這些是要講的。」他刻意不寫得太白，因為恐懼本身往往就帶有隱蔽性。「警察不收片，你害怕；黑社會來搞你，你更無路可退。文學要做的，不是下判語，而是要看畫面，人才可能真正回到那個時空。」他的觀察是，那種由制度帶來的壓迫，從以前到現在都存在，只是形式不同而已。「在那個時代，就是選擇了貪污、收片，這是一個循環。」所以他才會認為，歷史不是一堆已經過去的材料，而是今天仍能照見人的處境與心態的鏡子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E4%25BD%2599%25E9%259C%2587%25E5%25AE%2587_%25E6%259D%258E%25E5%258D%2593%25E8%25A2%25AB%25E5%259C%258D%25E6%258D%2595%25EF%25BC%25881959.jpg&q=1"></div><p align="center"><em>余震宇 李卓被圍捕（1959)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2F%25E4%25BD%2599%25E9%259C%2587%25E5%25AE%2587_%25E6%259D%258E%25E5%258D%2593%25E8%25A2%25AB%25E5%259C%258D%25E6%258D%2595%25EF%25BC%25881959.jpg&q=15"></div><p align="center"><em>余震宇 李卓被圍捕（1959)</em></p>
 
 1959年，《工商日報》對悍匪李卓躲在土瓜灣被圍捕的報道。受訪者提供圖片
 
@@ -2248,7 +2248,7 @@ The Surreal Times／PEN SO ARTLAB
 
 看不見的畫面，聽得到的光影世界。視障者「面包」娓娓道來和初戀女友在紅磡舊區的回憶：報紙包鑰匙、老鼠周圍走、看戲滿頭瓜子殼。這些都是他看過紀錄片《十方之地》口述影像版後，勾起的回憶，跟普羅大眾一樣，都可投入電影世界。不過，他說這一切得來不易，香港發展口述影像的步伐相對滯後，不是每一區都有口述影像的放映設施，放映場次也很少，即使想再看多一次的機會都沒有，原來看一齣戲是這麼困難。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_1_.png&q=1"></div><p align="center"><em>20251221 Film 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F12%2F20251221_Film_1_.png&q=40"></div><p align="center"><em>20251221 Film 1</em></p>
 
 電影文化中心為三齣電影《不赦之罪》、《毛家》及《十方之地》製作口述影像，並在10月至11月期間舉行三場放映活動。其中紀錄片《十方之地》拍下紅磡舊樓重建下，街上各種小人物的生活面貌，清潔工受收樓「強拍」影響，回收店最終結業，就連拾荒也換不到幾塊錢幣。不似得其他電影，《十方之地》沒有太多對白，就純粹捕捉和記錄街上的人，其生活面貌。加入口述影像，卻彷彿有聲音導航，帶領觀眾走進鏡頭和主角的世界。
 

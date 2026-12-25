@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T13:25:30+00:00</updated>
+  <updated>2026-12-25T14:18:05+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
     <title>Camilla misses traditional service at Sandringham due to flu</title>
-    <updated>2026-12-25T13:25:30+00:00</updated>
+    <updated>2026-12-25T14:18:05+00:00</updated>
     <content type="html"><![CDATA[<p>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
     <summary>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.</summary>
-    <published>2026-12-25T13:25:30+00:00</published>
+    <published>2026-12-25T14:18:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c6wyyded9k8vo</id>
@@ -41,6 +41,16 @@
     <published>2026-12-25T13:03:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
+    <title>China warns of global economic chaos over US chip law</title>
+    <updated>2026-12-25T14:01:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"/>
+    <summary>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</summary>
+    <published>2026-12-25T14:01:20+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
     <title>UK records its mildest Christmas Day morning on record</title>
     <updated>2026-12-25T10:48:04+00:00</updated>
@@ -49,16 +59,6 @@
     <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
     <summary>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains</summary>
     <published>2026-12-25T10:48:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
-    <title>China threatens reprisals as Trump says he'll sign chip controls law</title>
-    <updated>2026-12-25T12:50:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"/>
-    <summary>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</summary>
-    <published>2026-12-25T12:50:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
@@ -141,16 +141,6 @@
     <published>2026-12-25T00:02:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy00nllz017o</id>
-    <title>Hundreds brave wintery waters for Christmas Day dips</title>
-    <updated>2026-12-25T12:21:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy00nllz017o"/>
-    <summary>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.</summary>
-    <published>2026-12-25T12:21:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/crgjj73p2pvvo</id>
     <title>Ignore talk of a divided society, Archbishop of Canterbury says</title>
     <updated>2026-12-25T12:09:34+00:00</updated>
@@ -169,6 +159,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cwm22l418qnno"/>
     <summary>The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.</summary>
     <published>2026-12-25T12:23:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmy00nllz017o</id>
+    <title>Hundreds brave wintery waters for Christmas Day dips</title>
+    <updated>2026-12-25T12:21:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmy00nllz017o"/>
+    <summary>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.</summary>
+    <published>2026-12-25T12:21:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
@@ -211,16 +211,6 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo</id>
-    <title>Tribe out of tour after Christmas Eve eye surgery</title>
-    <updated>2026-12-25T09:43:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo"/>
-    <summary>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.</summary>
-    <published>2026-12-25T09:43:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo</id>
     <title>66 goals in 10 games - the most remarkable day in English football history?</title>
     <updated>2026-12-25T12:02:24+00:00</updated>
@@ -229,6 +219,26 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo"/>
     <summary>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.</summary>
     <published>2026-12-25T12:02:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
+    <title>Take on BBC Sport's Christmas crossword</title>
+    <updated>2026-12-24T06:27:38+00:00</updated>
+    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
+    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
+    <published>2026-12-24T06:27:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo</id>
+    <title>Tribe out of tour after Christmas Eve eye surgery</title>
+    <updated>2026-12-25T09:43:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo"/>
+    <summary>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.</summary>
+    <published>2026-12-25T09:43:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o</id>
@@ -259,15 +269,5 @@
     <link href="https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo"/>
     <summary>The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.</summary>
     <published>2026-12-25T08:13:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo</id>
-    <title>Sutton's predictions v Everything Everything drummer Michael Spearman</title>
-    <updated>2026-12-24T13:56:24+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo"/>
-    <summary>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.</summary>
-    <published>2026-12-24T13:56:24+00:00</published>
   </entry>
 </feed>
