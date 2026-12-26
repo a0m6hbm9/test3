@@ -30,19 +30,27 @@ His warning comes after one person was killed and 13 others injured in a strike 
 
 
 ---
-### Watch: Are Boxing Day sales as popular as they used to be?
-
-*2026-12-26 16:45*
-
-BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
-
-
----
 ### Rare 'wave clouds' captured along Antrim coast on Christmas Day
 
 *2026-12-26 13:18*
 
 The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+
+
+---
+### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
+
+*2026-12-26 19:03*
+
+The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+
+
+---
+### Watch: Are Boxing Day sales as popular as they used to be?
+
+*2026-12-26 16:45*
+
+BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
 
 
 ---
@@ -59,30 +67,6 @@ How much attention did you pay to what happened in the world between April and J
 *2026-12-26 00:00*
 
 The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
-
-
----
-### Squeezable and stretchable - the year of the squishy
-
-*2026-12-26 00:00*
-
-Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.
-
-
----
-### How to make money from unwanted Christmas presents
-
-*2026-12-26 09:50*
-
-From keeping labels intact to avoiding online scammers, experts share their tips.
-
-
----
-### The ice swimmer who lost her tolerance to cold and then found it again
-
-*2026-12-26 00:00*
-
-Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.
 
 
 ---
@@ -211,3 +195,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-21 22:01*
 
 50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
+
+
+---
+### Rooney says Moyes criticism is unfair, but can he survive latest slump?
+
+*2026-12-26 19:22*
+
+Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?

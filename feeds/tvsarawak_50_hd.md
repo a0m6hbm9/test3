@@ -44,7 +44,7 @@
 
 张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.48.57.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-17.48.57.jpeg&q=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
 
 
 ---
@@ -52,7 +52,7 @@
 
 *2026-12-26 09:39｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-78.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-78.jpg&q=75"></div>
 
 （古晋26日讯）砂元首敦旺朱乃迪与砂元首后杜潘弗兹雅，今日出席在古晋圣多玛教堂举办的圣诞节开放门户活动。元首伉俪抵达时，受到砂总理阿邦佐哈里与其千金达央诺姬韩的迎接。
 
@@ -68,7 +68,7 @@
 
 *2026-12-26 09:35｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot_2026_1226_104353.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot_2026_1226_104353.png&q=75"></div>
 
 （古晋26日讯）砂工商联合总会会长拿督蔡文铎衷心祈愿联邦政局能够早日恢复稳定，并呼吁各政党领袖摒弃政治歧见，以国家利益和人民福祉为重，超越党派利益。
 
@@ -98,7 +98,7 @@
 
 砂拉越政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-79.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-79.jpg&q=75"></div>
 
 （古晋26日讯）砂政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
 
@@ -124,7 +124,7 @@
 
 *2026-12-26 08:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/943750153_2238918390310511_5749616253552050222_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F943750153_2238918390310511_5749616253552050222_n.jpg&q=75"></div>
 
 （古晋26日讯）大马气象局在今天下午2点发布持续降雨警报，预测西马东海岸、柔佛部分地区，以及砂拉越多个省份，未来几天将迎来持续降雨。
 
@@ -142,7 +142,7 @@
 
 *2026-12-25 23:52｜Lukman Mohd Amin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KL-TH-SIMPANAN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KL-TH-SIMPANAN.jpg&q=75"></div>
 
 KUALA LUMPUR, 26 Dis: Tindakan pantas dan proaktif 18 kakitangan Lembaga Tabung Haji (TH) daripada lapan cawangan di seluruh negara berjaya menyelamatkan wang simpanan pendeposit berjumlah RM2.59 juta daripada menjadi sasaran penipuan.
 
@@ -164,7 +164,7 @@ Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendepos
 
 *2026-12-26 02:18｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg&q=75"></div>
 
 LUNDU, 26 Dis: Empat individu cedera dalam kemalangan jalan raya membabitkan empat kenderaan di Jalan Lundu-Sematan, Kampung Titi Akar, malam tadi.
 
@@ -190,7 +190,7 @@ Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 
 
 *2026-12-26 07:33｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2FPIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg&q=75"></div>
 
 KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
 
@@ -206,7 +206,7 @@ Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media
 
 *2026-12-26 04:17｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KCH-IPD-ERAMIN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KCH-IPD-ERAMIN.jpg&q=75"></div>
 
 KUCHING, 26 Dis: Seorang lelaki berusia 33 tahun ditahan polis selepas disyaki memiliki dadah jenis Erimin 5 seberat 31.40 gram dalam operasi di Jalan Song di sini, kelmarin.
 
@@ -228,7 +228,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-26 08:38｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-15.25.02.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-15.25.02.jpeg&q=75"></div>
 
 （中国镇江26日讯）古晋南市市政局与中国江苏省镇江市进一步深化长期友好关系，双方正式签署《青年交流计划协议》，为两市双边合作开启新篇章。
 
@@ -274,7 +274,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-26 07:26｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KUCHING-ZAIMZHARFAN-ABANGJOHARI-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KUCHING-ZAIMZHARFAN-ABANGJOHARI-01.jpg&q=75"></div>
 
 （古晋26日讯）砂政党联盟（GPS）将继续支持由首相拿督斯里安华领导的团结政府，直至国会解散。
 
@@ -300,7 +300,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-26 04:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2023/04/PIXX-20230419-ENVATO-COVID-SWABTEST.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
 
 （希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
 
@@ -320,7 +320,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-26 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
 
@@ -344,7 +344,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-26 03:22｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
 
@@ -374,7 +374,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-25 09:06｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
 
@@ -400,7 +400,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-25 08:14｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
 
 （古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
 

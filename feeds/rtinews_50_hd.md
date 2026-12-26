@@ -4,7 +4,7 @@
 
 [Rti央廣新聞] 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg&q=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
 
 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今天（26日）上街聲援她，部分人士投擲汽油彈。
 
@@ -30,7 +30,7 @@
 
 2026-12-26 21:32(12-26 21:33更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/38d9ff04-fb06-4652-93df-7b7a4e99d69b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F38d9ff04-fb06-4652-93df-7b7a4e99d69b.jpg&q=75"></div>
 
 國安會秘書長吳釗燮26日發文肯定台灣海巡署不畏艱險、勇敢出航，捍衛台灣合法權益、海上安全與航行自由。資料照。
 
@@ -52,7 +52,7 @@
 
 [Rti央廣新聞] 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg&q=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
 
 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美國大使館附近居民撤離，並威脅獲美國支持的總理柴迪（Ali al-Zaidi）的商業夥伴。
 
@@ -78,7 +78,7 @@
 
 [Rti央廣新聞] 國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，南檢10月聲押翁語含及鄭姓助...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8618dad2-2e28-4672-8293-bb8669fb9172.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，台南地院26日裁定羈押3月及禁止接見通信，可抗告。(圖：維基百科)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8618dad2-2e28-4672-8293-bb8669fb9172.jpg&q=75"></div><p align="center"><em>國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，台南地院26日裁定羈押3月及禁止接見通信，可抗告。(圖：維基百科)</em></p>
 
 國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，南檢10月聲押翁語含及鄭姓助理獲准，今天(26日)起訴移審，台南地院裁定羈押3月及禁止接見通信，可抗告。 台南地檢署10月27日指揮調查局台南市調查處、移民署台南市專勤隊等搜索12處，傳喚翁語含等3名被告及11名證人到案，訊後認定翁語含及鄭姓助理涉犯公職人員選舉罷免法第99條第1項之投票行賄及反滲透法等罪嫌，犯嫌重大，隔天向台南地方法院聲押禁見獲准。 南檢認定台南市議員第11選區(仁德區、歸仁區、關廟區、龍崎區)翁語含及鄭姓助理，今年7、8月間涉嫌招攬選民低價前往中國旅遊，藉此行賄。今天起訴移審。 台南地院認定，翁語含及鄭姓助理所供前後不一，和事證不符，相關對話紀錄也遭刪除，已有勾串、滅證之實，且有進一步勾串、滅證的動機及可能；此外，被告2人自承多次前往中國，境外有一定人脈，因此，地院裁定今天起羈押3個月，並禁止接見、通信。
 
@@ -92,7 +92,7 @@
 
 [Rti央廣新聞] 中國國家發改委等7部門近日發布有關維護民營經濟的通知，針對違規異地執法和趨利性執法推進專項監督，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ea57ffa7-9bc0-412e-8d98-bb024726292a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家發改委等7部門近日發布有關維護民營經濟的通知，並啟用大數據監測是否有反覆跨省辦案的異常現象。(圖：維基百科)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fea57ffa7-9bc0-412e-8d98-bb024726292a.jpg&q=75"></div><p align="center"><em>中國國家發改委等7部門近日發布有關維護民營經濟的通知，並啟用大數據監測是否有反覆跨省辦案的異常現象。(圖：維基百科)</em></p>
 
 中國國家發改委等7部門近日發布有關維護民營經濟的通知，針對違規異地執法和趨利性執法推進專項監督，以及使用大數據模型識別是否存在某些地方集中跨省查辦民營企業的異常現象。
 
@@ -184,7 +184,7 @@
 
 [Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg&q=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
 
 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發關切。美媒報導，在黎智英健康狀況亮起紅燈下，各界呼籲香港當局和中國領導人習近平發揮政治智慧，讓黎智英保外就醫乃至提前獲釋。
 
@@ -230,7 +230,7 @@
 
 [Rti央廣新聞] 2026年12月，美中兩國在人工智慧（AI）領域的競爭進一步延伸至法制與產業體系。美國國會於12月20日由參...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f5fed7f-c086-4e34-8992-da3733ece5e7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>面對美中AI競爭逐漸由技術管制延伸至產業體系與制度治理，台灣除了維持半導體及AI硬體供應鏈優勢，更應思考如何將AI技術轉化為國內產業的生產力與競爭力。(示意圖/AI生成)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f5fed7f-c086-4e34-8992-da3733ece5e7.jpg&q=75"></div><p align="center"><em>面對美中AI競爭逐漸由技術管制延伸至產業體系與制度治理，台灣除了維持半導體及AI硬體供應鏈優勢，更應思考如何將AI技術轉化為國內產業的生產力與競爭力。(示意圖/AI生成)</em></p>
 
 2026年12月，美中兩國在人工智慧（AI）領域的競爭進一步延伸至法制與產業體系。美國國會於12月20日由參議院通過《2026年出口管制現代化法案》（Export Controls Modernization Act of 2026），眾議院也於21日以331票贊成0票反對的壓倒性票數通過，法案目前正送交白宮，待川普總統簽署。
 
@@ -264,7 +264,7 @@
 
 [Rti央廣新聞] 中國當前正從供需兩端同時顛覆全球鑽石產業，一方面製造商大舉量產低廉的人工培育鑽石，另一方面中國消...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/767b0912-c80e-42d0-8a8f-ea02812067a8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國龐大的製造產能壓低價格，衝擊全球各地產業，如今同樣的力量正在重塑全球鑽石貿易，動搖鑽石業長期建立在稀缺性、象徵稀有與尊榮的奢華商業模式。(示意圖/Unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F767b0912-c80e-42d0-8a8f-ea02812067a8.jpg&q=75"></div><p align="center"><em>中國龐大的製造產能壓低價格，衝擊全球各地產業，如今同樣的力量正在重塑全球鑽石貿易，動搖鑽石業長期建立在稀缺性、象徵稀有與尊榮的奢華商業模式。(示意圖/Unsplash)</em></p>
 
 中國當前正從供需兩端同時顛覆全球鑽石產業，一方面製造商大舉量產低廉的人工培育鑽石，另一方面中國消費者也不再對天然鑽石趨之若鶩，讓戴比爾斯等業界百年巨頭難以招架。
 
@@ -304,7 +304,7 @@
 
 2026-12-26 14:43(12-26 14:46更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6f438810-9227-4e70-bb90-6e387b7bcc33.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6f438810-9227-4e70-bb90-6e387b7bcc33.jpg&q=75"></div>
 
 中國今年前11個月實際使用外資人民幣6616.3億元，年減4.6%。(路透社/達志影像)
 
@@ -328,7 +328,7 @@
 
 [Rti央廣新聞] 中國國家文物局今天（26日）表示，流失美國80年的子彈庫帛書第一卷「四時令」已經返還中國，子彈庫帛書...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/68edac31-ec52-4ef0-9673-dbd55836d961.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>流失美國80年的子彈庫帛書第一卷「四時令」已返還中國。(翻攝微博@Dear-岸邊遊)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F68edac31-ec52-4ef0-9673-dbd55836d961.jpg&q=75"></div><p align="center"><em>流失美國80年的子彈庫帛書第一卷「四時令」已返還中國。(翻攝微博@Dear-岸邊遊)</em></p>
 
 中國國家文物局今天（26日）表示，流失美國80年的子彈庫帛書第一卷「四時令」已經返還中國，子彈庫帛書三卷全數回歸。
 
@@ -352,7 +352,7 @@
 
 [Rti央廣新聞] 英國廣播公司(BBC)中文網引述俄羅斯媒體報導，一名中國遊客在符拉迪沃斯托克（Vladivostok；中國舊稱「...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/70c6997b-8bbb-4a34-aeda-01d69c6e6b37.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中俄關係近來雖然持續升溫，但碰觸到歷史領土敏感議題，儘管是遊客言論，俄羅斯仍出手干預。(合成圖/Pixabay)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F70c6997b-8bbb-4a34-aeda-01d69c6e6b37.jpg&q=75"></div><p align="center"><em>中俄關係近來雖然持續升溫，但碰觸到歷史領土敏感議題，儘管是遊客言論，俄羅斯仍出手干預。(合成圖/Pixabay)</em></p>
 
 英國廣播公司(BBC)中文網引述俄羅斯媒體報導，一名中國遊客在符拉迪沃斯托克 （Vladivostok；中國舊稱「海參崴」） 旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布(約合新台幣4006元)。
 
@@ -392,7 +392,7 @@
 
 [Rti央廣新聞] 據新華社報導，中共中央政治局一年一度的民主生活會於24日至25日召開。習近平對中央政治局成員的對照檢...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e008ea4e-0d26-49a1-bdb0-3232917f01ae.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局舉辦年度民主生活會，習近平對中央政治局成員的對照檢查發言不但一一點評，還逐一提出要求，形同表忠大會。示意圖。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe008ea4e-0d26-49a1-bdb0-3232917f01ae.jpg&q=75"></div><p align="center"><em>中共中央政治局舉辦年度民主生活會，習近平對中央政治局成員的對照檢查發言不但一一點評，還逐一提出要求，形同表忠大會。示意圖。(AFP)</em></p>
 
 據新華社報導，中共中央政治局一年一度的民主生活會於24日至25日召開。習近平對中央政治局成員的對照檢查發言一一點評、逐一提出要求，並進行了總結。他指出，「這次民主生活會開得很有成效，增強了中央政治局的凝聚力、戰鬥力、向心力。」
 
@@ -436,7 +436,7 @@
 
 2026-12-25 16:25(12-25 16:33更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/680efc27-30f3-4fd5-84f3-37fafb6e101d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F680efc27-30f3-4fd5-84f3-37fafb6e101d.jpg&q=75"></div>
 
 中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。(圖:@MFA_China)
 
@@ -466,7 +466,7 @@
 
 [Rti央廣新聞] 中國山西運城的新絳縣化工廠一聲巨響，再次撕開了安全生產監管體系那層脆弱的遮羞布。12月23日晚10時1...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/78160e8d-ecc4-468a-ad25-7056381cf3da.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國山西省運城市的新絳德鑫化工廠23日晚間發生劇烈爆炸。（圖:翻拍微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F78160e8d-ecc4-468a-ad25-7056381cf3da.jpg&q=75"></div><p align="center"><em>中國山西省運城市的新絳德鑫化工廠23日晚間發生劇烈爆炸。（圖:翻拍微博）</em></p>
 
 中國山西運城的新絳縣化工廠一聲巨響，再次撕開了安全生產監管體系那層脆弱的遮羞布。12月23日晚10時10分左右，中國山西省運城市新絳經濟技術開發區的新絳德鑫化工有限公司發生劇烈爆炸，現場隨即引發大火並冒出大量濃煙。事發時廠內共有15名工人當班。據當地官方通報，事故已救出10人，造成至少2人死亡、5名工人失聯、1人輕傷。另有周邊村民及過路司機因衝擊波受傷。由於現場化工原料複雜，隨時有發生二次爆炸的風險，增加了搜救難度。
 
@@ -492,7 +492,7 @@
 
 [Rti央廣新聞] 法國媒體將近日中國取消電影「沙丘：第三部」首映與此前的皇家馬德里法籍球星姆巴佩(Kylian Mbappe)風...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/291962e3-1904-4f12-9a38-74adf11fff90.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>科幻史詩電影「沙丘：第三部」劇組日前在海外採訪中透露，男主角「甜茶」片中服裝造型靈感來自達賴喇嘛。 (圖:華納兄弟提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F291962e3-1904-4f12-9a38-74adf11fff90.jpg&q=75"></div><p align="center"><em>科幻史詩電影「沙丘：第三部」劇組日前在海外採訪中透露，男主角「甜茶」片中服裝造型靈感來自達賴喇嘛。 (圖:華納兄弟提供)</em></p>
 
 法國媒體將近日中國取消電影「沙丘：第三部」首映與此前的皇家馬德里法籍球星姆巴佩(Kylian Mbappe)風波連起來，評論指出，兩起事件顯示，中國政府藉此讓「中國式審查」走向世界。 法國「世界報」(Le Monde)認為，中國的容忍門檻明顯降低，即使是一處審美層面的提及，或者一句幕後場合的玩笑，都可能迅速引發制裁。諸如此類的案例，進一步助長一種極端謹慎的反應。 法國國際廣播電台(RFI)中文網引述世界報評論，只要涉及政治話題，中國表現出的敏感和易怒，已經成為全球各大品牌、頂級運動員、國際明星以及好萊塢電影製片廠的噩夢。中國政府藉助這種所謂的敏感性，得以將審查制度的影響擴展到國境之外。 世界報指出，中國至今未恢復相關球賽轉播。這些制裁成為警示案例，旨在讓人們對這個世界第二大經濟體產生一種對可能犯錯的恐懼，「從而形成一種需要提前進行的自我審查」。西方品牌得以深知，為了保住進入中國市場的機會，需要積極主動地與自己的問題代言人劃清界限。 「沙丘：第三部」因電影中服飾靈感來自達賴喇嘛的意象，觸碰到中國的敏感點，多場首映活動已取消。就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，也遭撤換。 姆巴佩在一次節目訪談中被問及最喜歡的網路迷因時，表示最讓他發笑的是一張將自己的臉合成在「中國獨裁者」身上的惡搞圖片，當時畫面中的人物是中共前領導人毛澤東。相關言論引發中國輿論強烈反彈，多家中國品牌終止與姆巴佩的代言合作，央視也暫停西班牙甲級足球聯賽(La Liga)的轉播。
 
@@ -506,7 +506,7 @@
 
 [Rti央廣新聞] 人群聚集向來是中國政府最忌憚的事。24日晚上是平安夜，北京許多教會24、25日兩天都有耶誕節聚會活動，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261224000214.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>位於觀光客聚集區域的北京王府井天主堂（東堂），為維持秩序，在12月24日平安夜，四周以圍欄架出走道，要拿到票券才能排隊進入。教堂周邊有十餘輛警車和數十名警力看守。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261224000214.jpg&q=75"></div><p align="center"><em>位於觀光客聚集區域的北京王府井天主堂（東堂），為維持秩序，在12月24日平安夜，四周以圍欄架出走道，要拿到票券才能排隊進入。教堂周邊有十餘輛警車和數十名警力看守。</em></p>
 
 人群聚集向來是中國政府最忌憚的事。24日晚上是平安夜，北京許多教會24、25日兩天都有耶誕節聚會活動，同時周邊有許多警力看守。至於不被官方認可的基督教家庭教會2026年依舊遭打壓，十分艱難。 位於觀光客聚集區域的王府井天主堂(東堂)下午就排起了長隊，24日從傍晚到夜間共有3場彌撒。教堂前方以圍欄架出走道，要拿到票券才能排隊進入。 教堂周邊有10餘輛警車，為防安全事故，還有一輛消防車在現場備援。 王府井天主堂本身是重點文物保護單位，許多遊客在圍欄外拍照，警察在旁不時喊：「走動起來、不要聚集」、「不要逗留」等。 在基督教會崇文門堂(亞斯立堂)外，晚間同樣有排隊隊伍，數十名保安人員、警察等守在教堂外維持秩序。安檢人員看了打開的背包後，不忘說一聲：「耶穌愛你！」
 
@@ -522,7 +522,7 @@
 
 [Rti央廣新聞] 中國交通運輸部宣稱啟動所謂「第2次台灣島以東海域海上交通專項執法」案。陸委會副主委兼發言人梁文...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f682a846-0e6e-482c-8f37-1c35dd9157e5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對中國又宣稱對台灣東部海域執法，陸委會發言人梁文傑表示，台北市長蔣萬安才在雙城論壇呼籲雙方機艦不要對峙，結果現在馬上又來了，「我們對此表示遺憾」。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff682a846-0e6e-482c-8f37-1c35dd9157e5.jpg&q=75"></div><p align="center"><em>針對中國又宣稱對台灣東部海域執法，陸委會發言人梁文傑表示，台北市長蔣萬安才在雙城論壇呼籲雙方機艦不要對峙，結果現在馬上又來了，「我們對此表示遺憾」。(黃凡甄 攝)</em></p>
 
 中國交通運輸部宣稱啟動所謂「第2次台灣島以東海域海上交通專項執法」案。陸委會副主委兼發言人梁文傑今天(24日)說，台北市長蔣萬安上週在台北－上海雙城論壇還呼籲不要雙方機艦對峙，結果現在馬上又來了，「我們對此表示遺憾」。
 
@@ -552,7 +552,7 @@
 
 [Rti央廣新聞] 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪時指出，中國國家主席習近平自201...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b63dc2e0-0dbd-4bc0-88db-adf9041cff52.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陸委會主委邱垂正認為，隨著中共明年將召開二十一大，預期習近平將持續透過整肅排除異己，但在權力高度集中、缺乏監督制衡情況下，政治誤判風險也將升高。資料照片（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb63dc2e0-0dbd-4bc0-88db-adf9041cff52.jpg&q=75"></div><p align="center"><em>陸委會主委邱垂正認為，隨著中共明年將召開二十一大，預期習近平將持續透過整肅排除異己，但在權力高度集中、缺乏監督制衡情況下，政治誤判風險也將升高。資料照片（黃凡甄 攝）</em></p>
 
 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪時指出，中國國家主席習近平自2013年以來持續進行大規模整肅，遭處分的中共黨政軍人員高達800萬人次。隨著中共明年將召開二十一大，邱垂正預期，習近平將持續透過整肅排除異己，而在權力高度集中、缺乏監督制衡的情況下，政治誤判的風險也將升高，台灣須密切關注習近平是否會出現對外冒進的作為。 習近平自從上任以來，為了集中權力，持續進行大規模整肅。陸委會主委邱垂正在接受央廣節目訪問時指出，根據中國紀檢和監察部門公布的數字，從2013年以來，被處分的中共黨政軍人員高達800萬人次，而根據陸委會統計，中央管理幹部，也有高達963人被處分。 邱垂正指出，這樣大規模的整肅，過去只有在毛澤東時期才曾出現，對中國未來政治、經濟發展都會有不小的衝擊。而也正因為習近平在集權的過程中整肅太多人，導致在正常任期結束後，並不敢交班，而是尋求延任。 因此隨著中共明年將召開21大、攸關習近平是否展開第四任期，邱垂正預期，習近平在21大之前還會持續進行整肅，為延任持續排除異己。然而這樣高度集權、又缺乏制衡的機制的情況，也讓習近平政治誤判的風險上升。 邱垂正說：『(原音)習近平集大權於一身，內部又欠缺監督制衡的機制，都容易形成政治誤判的風險會上升，加上民族主義高漲，知識分子又沒有糾錯機制。確實他對外會不會進行冒進，這我們也要很關注。』 至於對台灣的影響，邱垂正表示，習近平為了彰顯延任的正當性，發動狂熱的民族主義，提出延任是為了實現中華民族偉大復興，而解決台灣問題、完成中國統一，又是中華民族偉大復興的必要條件，所以每當習近平要尋求延任，就會更加積極推動對台統一進程。 除此之外，邱垂正指出， 2027年也適逢中共建軍百年，中共可能藉機展示新型武器，對外進行軍事威嚇，而台灣仍將是主要威嚇對象，因此他預期明年台灣面臨的軍事威脅，也較今年嚴峻。
 
@@ -566,7 +566,7 @@
 
 [Rti央廣新聞] 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg&q=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
 
 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉是否可能涉及對台統戰？陸委會副主委梁文傑今天（ 24 日）表示，政府暫時把相關活動定義為「粉絲經濟」的一環，至於張凌赫本人能否來台灣，仍要根據他的言行來決定。
 
@@ -590,7 +590,7 @@
 
 [Rti央廣新聞] 國民黨籍立委翁曉玲日前在臉書回覆網友留言時表示「投共不是投降」，引發爭議。陸委會副主委梁文傑今天...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c16416b2-71b8-4dd4-aeab-d17a4b269764.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>針對國民黨籍立委翁曉玲表示「投共不是投降」，陸委會副主委兼發言人梁文傑24日表示，玩文字遊戲對修法沒有任何幫助。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc16416b2-71b8-4dd4-aeab-d17a4b269764.jpg&q=75"></div><p align="center"><em>針對國民黨籍立委翁曉玲表示「投共不是投降」，陸委會副主委兼發言人梁文傑24日表示，玩文字遊戲對修法沒有任何幫助。（黃凡甄 攝）</em></p>
 
 國民黨籍立委翁曉玲日前在臉書回覆網友留言時表示「投共不是投降」，引發爭議。陸委會副主委梁文傑今天（ 24 日）回應指出，照這樣的說法「外遇也不等於出軌」，玩文字遊戲對修法沒有任何幫助。
 
@@ -612,7 +612,7 @@
 
 [Rti央廣新聞] 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪，回顧今年兩岸關係發展。針對日前...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2d498a1d-10da-41da-84f2-cab9f97cdcec.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陸委會主委邱垂正接受央廣節目專訪。資料照。( 江麗華攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2d498a1d-10da-41da-84f2-cab9f97cdcec.jpg&q=75"></div><p align="center"><em>陸委會主委邱垂正接受央廣節目專訪。資料照。( 江麗華攝)</em></p>
 
 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪，回顧今年兩岸關係發展。針對日前落幕的台北、上海雙城論壇，邱垂正指出，中共一方面持續以軍機艦擾台，另一方面又藉由地方交流對台進行統戰宣傳，因此政府這次不同意上海市台辦主任及副主任來台，就是希望盡可能降低雙城論壇的統戰色彩。
 
@@ -632,7 +632,7 @@
 
 [Rti央廣新聞] 針對美國國會通過嚴格的先進晶片出口管制法案，是否可能對台灣半導體產業帶來影響？陸委會副主委梁文傑...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a1827e6a-c4ee-46f2-8246-f7b544eb1169.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陸委會副主委梁文傑24日表示，在美國晶片法案塵埃落定前，政府會保持關注，但不會預作評論。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa1827e6a-c4ee-46f2-8246-f7b544eb1169.jpg&q=75"></div><p align="center"><em>陸委會副主委梁文傑24日表示，在美國晶片法案塵埃落定前，政府會保持關注，但不會預作評論。（黃凡甄 攝）</em></p>
 
 針對美國國會通過嚴格的先進晶片出口管制法案，是否可能對台灣半導體產業帶來影響？陸委會副主委梁文傑今天（ 24 日）表示，在事情塵埃落定前，政府將保持關注；他也強調，儘管美國總統川普對晶片來源的說法反覆不定，但晶片確實幾乎 100% 來自台灣。
 
@@ -656,7 +656,7 @@
 
 [Rti央廣新聞] 社會是由信仰與宗教、倫理道德、人文風俗及生產方式共同構成的。在漫長的中國傳統社會中，儒佛道形成了...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/44b7f35d-0857-4c6c-a6b5-de22ab6ffea7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>從革命化社會到黨化社會 —當代中國社會形態的3次轉型(AI示意圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F44b7f35d-0857-4c6c-a6b5-de22ab6ffea7.jpg&q=75"></div><p align="center"><em>從革命化社會到黨化社會 —當代中國社會形態的3次轉型(AI示意圖∕程寬厚)</em></p>
 
 社會是由信仰與宗教、倫理道德、人文風俗及生產方式共同構成的。在漫長的中國傳統社會中，儒佛道形成了社會的精神信仰，儒家禮教構成主流倫理道德，鄉土、家族與民間組織則維繫著基層社會的秩序。
 
@@ -700,7 +700,7 @@
 
 經過40餘年的改革開放，中國已經初步具備由平民社會或市民社會向公民社會轉型的條件。市場經濟、私有財產、契約精神、專業分工與民間組織的發展，為現代公民社會的建立創造了社會基礎。習近平卻在這一重要的歷史轉型窗口期，強化黨治，壓縮社會自治的空間，阻斷市民社會向公民社會發展的進程，使社會重新依附於黨國權力。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/368c1ba2-6c2e-43e5-b6e6-42bd609dd0fc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F368c1ba2-6c2e-43e5-b6e6-42bd609dd0fc.jpg&q=75"></div>
 
 毛時代使人民革命化，鄧、江、胡時代使人民平民化，並開啟了平民社會向市民社會的轉型；習近平則重新強化黨管人民、黨化社會，使中國錯失了由市民社會向公民社會轉型的歷史機遇。
 
@@ -708,7 +708,7 @@
 
 由平民或市民轉型為公民，是中國尚未完成的現代文明轉型。人民政治身分的轉型，對國家政治文明與社會文明的發展具有決定性的影響。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/a1e86530-c789-4727-87b0-0848f24484eb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2Fa1e86530-c789-4727-87b0-0848f24484eb.jpg&q=75"></div>
 
 專欄作家，獨立學者，八九年六四最後一批撤離廣場，原中國藝術研究院雜誌社社長，因零八憲章第一批簽名被免職，現居美國。
 
@@ -722,7 +722,7 @@
 
 [Rti央廣新聞] 中國近20年最令人嘆為觀止的成就，莫過於城市建設的速度。高樓拔地而起，真可謂「安得廣廈千萬間」，但...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2fe64ed9-36fe-44d9-88ca-2b7710725dc3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國地方政府承擔大量基建、公共服務責任，卻缺乏足夠穩定的財政收入。於是，土地買賣和城投公司(向民間和銀行借錢的地方政府白手套)便成為推動城市建設的資金來源，而賣出的土地則變成一棟棟房屋來作為建設成果。圖為2023年12月北京市一處在建住宅。示意圖（圖：中新社提供/中央社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2fe64ed9-36fe-44d9-88ca-2b7710725dc3.jpg&q=75"></div><p align="center"><em>中國地方政府承擔大量基建、公共服務責任，卻缺乏足夠穩定的財政收入。於是，土地買賣和城投公司(向民間和銀行借錢的地方政府白手套)便成為推動城市建設的資金來源，而賣出的土地則變成一棟棟房屋來作為建設成果。圖為2023年12月北京市一處在建住宅。示意圖（圖：中新社提供/中央社）</em></p>
 
 中國近 20 年最令人嘆為觀止的成就，莫過於城市建設的速度。高樓拔地而起，真可謂「安得廣廈千萬間」，但如果從太空往回看，雖然見不到萬里長城，卻能發現萬里鬼城。商場蓋好，廣廈蓋好，但裡面沒有天下寒士，只是一串串冰冷數字。
 
@@ -752,7 +752,7 @@
 
 [Rti央廣新聞] 香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院，案件預定於明年4...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e3e4da66-4347-40bc-bfeb-b0dc07c9a3ad.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe3e4da66-4347-40bc-bfeb-b0dc07c9a3ad.jpg&q=75"></div><p align="center"><em>香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院。</em></p>
 
 香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院，案件預定於明年4月審理。 綜合本地媒體的報導，終院今早(24日)宣布，就4項法律問題批出上訴許可，排期明年4月7日審理；這次上訴所涉及的法律問題包括顛覆國家政權罪條文是否只限於「使用武力或威脅使用武力」及刑事行為，以及被告是否懷有特定顛覆意圖等。 11名上訴人為黃碧雲、鄒家成、林卓廷、何桂藍、余慧明、何啟明、陳志全、鄭達鴻、梁國雄、吳政亨及楊雪盈，各人就定罪上訴，也有人同時就刑期上訴。 此案是2020年6月港區國安法實施後，香港最大一起涉及國安法的案件，坊間俗稱「35+」或「47人」案。 案件源於47名泛民人士於2020年7月參加泛民主派初選，爭取在之後的立法會選舉取得過半數（35席）議席，以便無差別否決財政預算案。 2021年初香港警方國安處拘捕參與泛民主派初選案人士，其後當中47人被起訴串謀顛覆國家政權罪。 案件自2021年3月起進入審訊程序，依國安法由指定法官審理，期間有31人認罪，16人否認控罪。2024年5月，16名否認控罪的被告中，14人被判處罪成，2人被判無罪。 2024年11月19日，高院宣布各被告（45人）刑期，被視為主謀的戴耀廷被判10年，為各人之中最重，其他被告的刑期介於4年多至7年多之間。 去年初，部分被告就定罪及刑罰提出上訴，卻遭高院駁回，於是上訴至終院，但迄今已有個別被告在扣減被收押的時間後出獄。
 
@@ -766,7 +766,7 @@
 
 [Rti央廣新聞] 香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院。據無國界記者（Reporters Without Borders, R...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f5440e83-2fdf-4abd-9dd7-ce1dbd21ff76.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院，多輛警車連日駐守瑪麗醫院門口。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff5440e83-2fdf-4abd-9dd7-ce1dbd21ff76.jpg&q=75"></div><p align="center"><em>香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院，多輛警車連日駐守瑪麗醫院門口。</em></p>
 
 香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院。據無國界記者（Reporters Without Borders, RSF）組織向 自由亞洲電台 提供的照片顯示，醫院外有警員駐守。
 
@@ -794,7 +794,7 @@
 
 [Rti央廣新聞] 1989年4月26日，官方喉舌《人民日報》社論將學生和市民的和平抗議活動預先定性為「動亂」，為當局隨後...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6870953a-c403-4c4e-9f82-8afdd802ac4e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黨天下與官僚所有制：1949年後誰製造了人禍？(AI示意圖∕程寬厚 )</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6870953a-c403-4c4e-9f82-8afdd802ac4e.jpg&q=75"></div><p align="center"><em>黨天下與官僚所有制：1949年後誰製造了人禍？(AI示意圖∕程寬厚 )</em></p>
 
 1989年4月26日，官方喉舌《人民日報》社論將學生和市民的和平抗議活動預先定性為「動亂」，為當局隨後鎮壓提供政治理由。5月20日，當局宣布在北京市部分地區實行戒嚴。6月3日晚，戒嚴部隊強行進入北京市區，向抗議者和市民開槍，實施軍事鎮壓。6月4日凌晨1時30分，北京市政府和戒嚴部隊指揮部聯合發布《緊急通告》，將當晚事件定性為「嚴重的反革命暴亂」，宣布「現在必須堅決反擊反革命暴亂」，並警告不服從戒嚴命令者「一切後果全由自己負責」。當局先以「動亂」、繼以「反革命暴亂」的政治定性，將民眾爭取權利和民主的非暴力抗爭運動描述為對黨國政權的威脅，為戒嚴及軍事鎮壓提供理由。從本文對黨天下官僚所有制的分析來看，這種通過軍權維持最高掌權者的個人獨裁、中共政治壟斷及其對國家和社會資源支配的做法，在文革時期已有先例。
 
@@ -824,7 +824,7 @@
 
 [Rti央廣新聞] 1985年及1988至1989年出現的物價上漲，尤其是1988年的嚴重通貨膨脹，削弱了工薪勞動者的實際購買力。 ...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/23444faa-b06c-4a0c-bd34-de8df48ee0b3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黨天下與官僚所有制：1989年反官倒與共和國歸屬(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F23444faa-b06c-4a0c-bd34-de8df48ee0b3.jpg&q=75"></div><p align="center"><em>黨天下與官僚所有制：1989年反官倒與共和國歸屬(AI圖∕程寬厚)</em></p>
 
 1985年及1988至1989年出現的物價上漲，尤其是1988年的嚴重通貨膨脹，削弱了工薪勞動者的實際購買力。 中共還通過單位攤派等方式要求工薪勞動者購買國庫券，使其承擔經濟虧損和國家財政籌資的負擔。 這些問題加劇了社會對官倒、幹部特權和裙帶關係的不滿。
 
@@ -856,7 +856,7 @@
 
 [Rti央廣新聞] 8歲的孩子坐在電腦室裡，兩隻食指懸在鍵盤上方，找一個字母，找了好久。老師說，今天學打中文。他的第...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e713433f-bb3f-4db3-be97-5f7f094da7d9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港小學推動漢語拼音，引發社會討論。示意圖。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe713433f-bb3f-4db3-be97-5f7f094da7d9.jpg&q=75"></div><p align="center"><em>香港小學推動漢語拼音，引發社會討論。示意圖。資料照片。</em></p>
 
 8 歲的孩子坐在電腦室裡，兩隻食指懸在鍵盤上方，找一個字母，找了好久。老師說，今天學打中文。他的第一下，會按在哪一個鍵上？
 
@@ -894,7 +894,7 @@
 
 [Rti央廣新聞] 1979年民主牆運動被鎮壓後，獨立傳播和有關黨天下與官僚所有制討論並未完全停止。部分民間人士繼續通過...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dbee564d-f916-4cbc-8d5e-d8bac4a6d598.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黨天下與官僚所有制：獨立傳播與改革時期的官僚所有權(AI示意圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdbee564d-f916-4cbc-8d5e-d8bac4a6d598.jpg&q=75"></div><p align="center"><em>黨天下與官僚所有制：獨立傳播與改革時期的官僚所有權(AI示意圖∕程寬厚)</em></p>
 
 1979年民主牆運動被鎮壓後，獨立傳播和有關黨天下與官僚所有制討論並未完全停止。部分民間人士繼續通過大字報、手抄本和油印刊物傳播獨立意見，也藉助境外出版物的民間流通，以及掛靠現有出版機構發行期刊和叢書，展開不同於官方出版渠道的討論和傳播。
 
@@ -924,7 +924,7 @@
 
 [Rti央廣新聞] 據港媒報導，79歲的黎智英近日因病住院，港府以保障在囚人士隱私為由，不透露病況。黎智英在香港國安法...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/098c1cb3-e7d2-49ad-ac13-deef3e3b71a6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>壹傳媒創辦人黎智英(圖)遭關押六年，病痛纏身，還傳出獄方預演他死於獄中的處置程序，各界正呼籲中方放人。資料照片(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F098c1cb3-e7d2-49ad-ac13-deef3e3b71a6.jpg&q=75"></div><p align="center"><em>壹傳媒創辦人黎智英(圖)遭關押六年，病痛纏身，還傳出獄方預演他死於獄中的處置程序，各界正呼籲中方放人。資料照片(AFP)</em></p>
 
 據港媒報導， 79 歲的黎智英近日因病住院，港府以保障在囚人士隱私為由，不透露病況。黎智英在香港國安法實施後不久被捕，迄今失去自由已超過六年，病痛纏身，還傳出獄方預演他死於獄 中的處置程序。美國總統川普也公開說，中國對黎智英懷有極深的仇恨。中國視黎智英為眼中釘，始終不肯放人，但長年牢獄之後，黎智英已風燭殘年，香港民主運動也遭中國瓦解，繼續關押黎智英已無政治必要，該讓他出獄了。
 
@@ -954,7 +954,7 @@
 
 [Rti央廣新聞] 每逢歲末12月，中國輿論場總會響起「抵制洋節」的聲音。過去數年，部分機構的謹慎態度曾讓人以為耶誕節...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/04f7ee1f-7325-434c-badc-52268978c23b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>爭議聲中 2026耶誕在中國依然流行(AI示意圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F04f7ee1f-7325-434c-badc-52268978c23b.jpg&q=75"></div><p align="center"><em>爭議聲中 2026耶誕在中國依然流行(AI示意圖∕程寬厚)</em></p>
 
 每逢歲末12月，中國輿論場總會響起「抵制洋節」的聲音。過去數年，部分機構的謹慎態度曾讓人以為耶誕節會逐步降溫。然而，在2026年12月的中國一線城市核心商圈，耶誕氛圍非但沒有收斂，反而比過去更濃烈。耶誕節日熱潮正以最直觀的商業語言回應時代命題。
 
@@ -976,7 +976,7 @@
 
 商業從來是最誠實的晴雨表。商圈燈火越亮、人流越旺，消費信心越大。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/2df2760a-c1b8-467c-a40c-50d28f6ba902.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F2df2760a-c1b8-467c-a40c-50d28f6ba902.jpg&q=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -988,7 +988,7 @@
 
 [Rti央廣新聞] 天主教香港教區主教周守仁樞機23日發表2026年聖誕文告，指國家安全無疑是一項嚴肅的要求，但在香港這類...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/abeb6163-b1e7-43d2-b2c2-0aafc04908c1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天主教香港教區主教周守仁23日發表2026年聖誕文告。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fabeb6163-b1e7-43d2-b2c2-0aafc04908c1.jpg&q=75"></div><p align="center"><em>天主教香港教區主教周守仁23日發表2026年聖誕文告。(檔案照)</em></p>
 
 天主教香港教區主教周守仁樞機23日發表2026年聖誕文告，指國家安全無疑是一項嚴肅的要求，但在香港這類人口稠密的城市，過度強調國家安全已經對人們的心理狀態帶來負面影響，造成了焦慮、不滿、挫敗以及「習得性無助」(learned helplessness)。 周守仁又表示，當未能妥善處理「安全」與「和平」之間最穩妥的平衡點，人會失去內心的平安。 教區管理的網站「公教頻道」刊登周守仁的聖誕文告。周守仁表示，促進社會和諧的關鍵，與其說是外在的安全，不如說是人內心的平和，以及在人們重視的各種關係中得見和平。 周守仁在聖誕文告中談到家庭及年輕人。他表示，父母與家庭費煞思量為下一代打造美好的未來，但未來充滿不確定性又難以預測，父母往往最先感到焦慮，而小朋友深受父母的焦慮情緒所影響。當父母面對這不確定和不可預測的未來時，自己也成為了受害者，這為下一代造成了連鎖效應，包括對生兒育女感到遲疑，甚至不願意結婚。 周守仁表示，聖誕節不但關乎過去，更與現在與未來息息相關。年輕人不但是我們的未來，更是我們的當下。「除非我們為他們提供一個明確而又有希望的未來—而不單單是統計數字又或是空泛的承諾—否則年輕人怎會相信我們」。 周守仁表示，年輕人擔心讀書沒有社會價值，也無法為他們取得理想的前途。在某些地區和國家，青少年犯罪率及自殺率都上升，人第一個反應是要加重對他們的刑罰。但人們也要問：為什麼年輕人訴諸暴力與犯法增加？抑鬱與無助是背後的成因之一。 周守仁又談到人工智慧(AI)。他說，AI並非中立，它的興起凸顯了「結果論」的價值觀，即單憑結果便足以凌駕任何手段。AI缺乏意識，沒有軀體，無法擁有經驗，只能依據「來自別人經驗的數據」進行演算法推算。教育必須保存人的特質，「我們絕不能讓人工智能(慧)掌管人類和我們的未來」。 周守仁最後表示，在競爭日益激烈的世界裡，人的脆弱被視為不受歡迎的弱點。他呼籲正視並接納人的脆弱，指若社會無法接納軟弱，只會活在虛假之中，甚至以欺凌應付軟弱。
 
@@ -1002,7 +1002,7 @@
 
 [Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
 
 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
 
@@ -1024,7 +1024,7 @@
 
 [Rti央廣新聞] 中油公司今天(26日)宣布，自下週一(28日)凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格凍漲，92無...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/45942b2c-b4e9-4c68-bcb8-5af44c303d21.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中油公司26日宣布，自28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格凍漲。(圖：台灣中油臉書)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F45942b2c-b4e9-4c68-bcb8-5af44c303d21.jpg&q=75"></div><p align="center"><em>中油公司26日宣布，自28日凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格凍漲。(圖：台灣中油臉書)</em></p>
 
 中油公司今天(26日)宣布，自下週一(28日)凌晨零時起至2027年1月3日晚上12時止，汽、柴油價格凍漲，92無鉛汽油每公升維持新台幣31.2元、95無鉛汽油每公升32.7元、98無鉛汽油每公升34.7元、超級柴油每公升29.9元。
 
@@ -1154,7 +1154,7 @@
 
 [Rti央廣新聞] 美國總統川普(Donald Trump)表態願意簽署美國國會通過的晶片管制法案，但也暗示可能放寬執行力道。分析...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cdfebe2c-2065-4394-9a55-b782c74c1946.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析師指出，友盟國家及企業的配合意願，以及美國能投入多少資源落實管制，都將影響美國晶片管制法案的實際成效。(示意圖/AI生成)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcdfebe2c-2065-4394-9a55-b782c74c1946.jpg&q=75"></div><p align="center"><em>分析師指出，友盟國家及企業的配合意願，以及美國能投入多少資源落實管制，都將影響美國晶片管制法案的實際成效。(示意圖/AI生成)</em></p>
 
 美國總統川普(Donald Trump)表態願意簽署美國國會通過的晶片管制法案，但也暗示可能放寬執行力道。分析師今天(26日)指出，法案中的晶片追蹤機制、要求友盟配合管制措施，雖是有效阻止先進晶片、AI技術流入中國的手段，但也可能促使非友盟國家轉向與中國擴大合作，且友盟國家及企業的配合意願，以及美國能投入多少資源落實管制，都將影響這項法案的實際成效。
 
@@ -1176,7 +1176,7 @@
 
 [Rti央廣新聞] 因應全球地緣政治變動、國際供應鏈重組，台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/957f23c8-fc12-4685-9f69-a809d271d6e5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全。 圖為台北101，示意圖。(圖:freepik)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F957f23c8-fc12-4685-9f69-a809d271d6e5.jpg&q=75"></div><p align="center"><em>台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全。 圖為台北101，示意圖。(圖:freepik)</em></p>
 
 因應全球地緣政治變動、國際供應鏈重組，台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全，為下一世代累積產業發展所需的資源與機會。
 
@@ -1214,7 +1214,7 @@
 
 [Rti央廣新聞] 英國「金融時報」訪查華爾街分析圈後研判，在經歷13年來最大年度跌幅後，黃金價格料將於2027年反彈，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/cfa0b1d9-aaf6-4211-8fd7-f3335b4bf96a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>華爾街預估，金價今年重挫後，明年可望回升。示意圖(Jingming Pan/Unsplash圖庫)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fcfa0b1d9-aaf6-4211-8fd7-f3335b4bf96a.jpg&q=75"></div><p align="center"><em>華爾街預估，金價今年重挫後，明年可望回升。示意圖(Jingming Pan/Unsplash圖庫)</em></p>
 
 英國「金融時報」訪查華爾街分析圈後研判，在經歷13年來最大年度跌幅後，黃金價格料將於2027年反彈，2027年底金價預測中位數約每盎司4500美元，較2026年底反彈逾兩成。
 
@@ -1252,7 +1252,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg&q=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
 
 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行動銀行APP導入FIDO生物辨識機制外，也將陸續導入手機搖動、圖形辨識等作法，確保交易為本人實體手持裝置操作。
 

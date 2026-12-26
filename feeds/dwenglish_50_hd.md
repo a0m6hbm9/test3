@@ -1,3 +1,23 @@
+### Nigeria: At least 20 women killed in second Christmas stampede
+
+*2026-12-26 19:00*
+
+At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.
+
+標籤：News
+
+
+---
+### Mada Masr case puts press freedom on trial in Egypt
+
+*2026-12-26 18:59*
+
+A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+
+標籤：World
+
+
+---
 ### Two women killed in Riyadh as Yemen fighting escalates
 
 *2026-12-26 17:20*
@@ -15,16 +35,6 @@ In Saudi Arabia, two women were killed by falling shrapnel from an intercepted H
 The Ukrainian president warned that "massive" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.
 
 標籤：News
-
-
----
-### Mada Masr case in Egypt puts independent journalism on trial
-
-*2026-12-26 16:36*
-
-A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
-
-標籤：World
 
 
 ---
@@ -485,13 +495,3 @@ Former German Transport Minister Andreas Scheuer has been found guilty of making
 The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.
 
 標籤：Business
-
-
----
-### Can Peruvians force a German energy giant to pay for climate risks?
-
-*2026-12-17 15:14*
-
-A group of Andean villagers has filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
-
-標籤：Climate

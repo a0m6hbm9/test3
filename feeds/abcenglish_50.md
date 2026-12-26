@@ -1,3 +1,23 @@
+### Soft plastics recycling 'crisis' as processors face raw material shortage
+
+*2026-12-26 18:57｜Emma Siossian and Lauren Bohane*
+
+With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.
+
+標籤：Recycling and Waste Management、Sustainability、Manufacturing
+
+
+---
+### 'What about your partner?': Travellers say going solo still brings scrutiny
+
+*2026-12-26 18:52｜Angelica Silva and Libby Hogan*
+
+Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.
+
+標籤：Human Interest、Women、Travel and Tourism
+
+
+---
 ### Windsors weather a wild year of scandal, return and recovery
 
 *2026-12-26 18:49｜Syan Vallance*
@@ -225,23 +245,3 @@ Tasmanians have come together to pay tribute to the five lives lost in a boating
 Sign language and pet first aid are just some of the skills required by people looking after dogs with special needs.
 
 標籤：Dogs、Carers
-
-
----
-### Firefighters praised for saving town on Christmas Day
-
-*2026-12-26 02:23｜Jarrod Lucas, Rachel Jennings, Andrew Chounding, and Kirsty Lichtenstein*
-
-Authorities hail the efforts of fire crews in Western Australia's Great Southern region, who saved a small town from a devastating bushfire on Christmas Day.
-
-標籤：Bushfires
-
-
----
-### Desire, connection, safety — what audio porn is offering women
-
-*2026-12-26 02:00｜Kellie Scott, Sarah Mashman, Elsa Silberstein, and Emma Morris*
-
-Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.
-
-標籤：Sexual Activity、Pornography、Women's Health

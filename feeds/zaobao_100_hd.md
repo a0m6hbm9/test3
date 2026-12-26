@@ -2332,7 +2332,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 今年5月13日，空军部队、国大医院与国大在这个操场联合展开医疗撤离演习，出动一架CH-47“契努克”（Chinook）直升机。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/135ecc9f0781aa521d7f237c0a7e15b6cc0c40bd974eeb1e5bb465e00127ed14?w=1200&ssl=1&quality=75"></div><p align="center"><em>国大多用途操场已确认适合用于紧急医疗病患交接。今年5月13日，空军部队、国大医院与国大联合展开了医疗撤离演习，一架用于模拟交接行动的CH-47“契努克”直升机降落在这个多用途操场上。（取自新加坡空军部队脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F135ecc9f0781aa521d7f237c0a7e15b6cc0c40bd974eeb1e5bb465e00127ed14&q=75"></div><p align="center"><em>国大多用途操场已确认适合用于紧急医疗病患交接。今年5月13日，空军部队、国大医院与国大联合展开了医疗撤离演习，一架用于模拟交接行动的CH-47“契努克”直升机降落在这个多用途操场上。（取自新加坡空军部队脸书）</em></p>
 
 国大医院发言人说，院方与空军部队同国大等相关机构密切合作，共同支援国家紧急响应工作。
 
@@ -2844,7 +2844,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 15:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6262b867643a8a4c9f238344ee5a10336b2195c6b4799adfa3d5abeb3655c019?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6262b867643a8a4c9f238344ee5a10336b2195c6b4799adfa3d5abeb3655c019%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 中国工信部星期五（12月25日）至星期六（26日）在北京召开年度工作会议，部署明年的工作。 （取自“工信微报”微信公众号）
 
@@ -2946,7 +2946,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 14:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国计划加快出台政策，支持将依法获取的数据用于人工智能（AI）训练和推理。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国计划加快出台政策，支持将依法获取的数据用于人工智能（AI）训练和推理。 （路透社档案照片）</em></p>
 
 中国计划加快出台政策，支持将依法获取的数据用于人工智能（AI）训练和推理。
 
@@ -2980,9 +2980,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 谈到明年的香港特首选举，谭耀宗认为，有意竞选特首人选预计不会太早表态，因要先做好包括计算选举经费等方面的准备。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/507136a5c9264fc4066ab4e4ab4ed4651e4f347ca89d6e77fd12d3915cba07f6?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507136a5c9264fc4066ab4e4ab4ed4651e4f347ca89d6e77fd12d3915cba07f6&q=75"></div><p align="center"><em>中共中央党校副校长赴港宣讲五中全会精神 分析：对港府换届有启示作用</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/677dec1b369d4bc4bcaa6895976349aab72795e6be466b06eb35253f75271f4c?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平肯定李家超工作 要求保持香港大局稳定增强新动能</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F677dec1b369d4bc4bcaa6895976349aab72795e6be466b06eb35253f75271f4c&q=75"></div><p align="center"><em>习近平肯定李家超工作 要求保持香港大局稳定增强新动能</em></p>
 
 他并称，若现任特首不寻求连任，熟悉政府运作架构、又有经验者较容易获得信任。
 
@@ -3000,7 +3000,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 14:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ccea0e518d85e929289316de07cbe381b53892f12acde17507fbd3c83fe75771?w=1200&ssl=1&quality=75"></div><p align="center"><em>业界预计，困扰中国光伏制造商的产能过剩问题将延续至2027年。图为中国宁夏银川第四光伏电站的太阳能板，摄于今年12月24日。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccea0e518d85e929289316de07cbe381b53892f12acde17507fbd3c83fe75771%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>业界预计，困扰中国光伏制造商的产能过剩问题将延续至2027年。图为中国宁夏银川第四光伏电站的太阳能板，摄于今年12月24日。 （法新社）</em></p>
 
 中国光伏新增装机量大幅下滑，制造商仍未明显收缩供应。业界预计，困扰中国光伏制造商的产能过剩问题将延续至2027年。
 
@@ -3012,9 +3012,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 多名企业高管在四川宜宾举行的中国光伏行业协会年会上说，行业供应仍未见收缩迹象。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d3bc26d1ce04b33ee95eb1c2881c78b56e16119eda81cffde29a2c18f0da5a4b?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国今年能源投资料达9400亿美元 居全球之首</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3bc26d1ce04b33ee95eb1c2881c78b56e16119eda81cffde29a2c18f0da5a4b&q=75"></div><p align="center"><em>中国今年能源投资料达9400亿美元 居全球之首</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f339965f3821acfe8de6222dda15a7b966666e8c8bd3d602924e81a0d316133?w=1200&ssl=1&quality=75"></div><p align="center"><em>报告：中国到2030年有望以清洁能源满足全部新增用电需求</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f339965f3821acfe8de6222dda15a7b966666e8c8bd3d602924e81a0d316133&q=75"></div><p align="center"><em>报告：中国到2030年有望以清洁能源满足全部新增用电需求</em></p>
 
 阿特斯高级副总裁熊海波在会上说：“去年开同样的年会时，大家都说明年，也就是2026年，情况应该会好很多。今年也有人说，这一轮低迷可能在2027年结束，但谁也不知道。只要供过于求，行业的阵痛就不会结束。”
 
@@ -3312,7 +3312,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 16:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8cfb0f117330d5cf80c9076d47b01afc7b670fbece79402375e42c1737e9ea3?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8cfb0f117330d5cf80c9076d47b01afc7b670fbece79402375e42c1737e9ea3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 图为12月21日，东京民众在雪中行走。 （法新社）
 
@@ -3328,11 +3328,11 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 日本全日空疑遭网络攻击 暂停网上会员服务
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e5409db77bea1f761210b4bc7ef0181ac3d8e4cdc51cb0c1e775354fe9c8c4f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e5409db77bea1f761210b4bc7ef0181ac3d8e4cdc51cb0c1e775354fe9c8c4f&q=75"></div>
 
 日本航空系统故障逾百航班取消 香港登机服务也受影响
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c982f046d329c3ebe8761b1c822be254a687de369bd6f70f29e6c548392e392?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c982f046d329c3ebe8761b1c822be254a687de369bd6f70f29e6c548392e392&q=75"></div>
 
 气象预报也警告，日本星期六至星期天（27日）预计还将迎来更多大雪。
 
@@ -3354,9 +3354,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 尽管 尼日利亚 多年来持续开展军事行动，试图遏制东北部的叛乱活动，但包括博科圣地和“伊斯兰国西非省”（ISWAP）在内的伊斯兰激进组织，近几个月来在尼日利亚的袭击有所加剧。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ea1d1ad3eb71e3284908518e6781dd8e25012dbdd74c69a8bab74d1fa2a2300?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼日利亚南部发生沉船事故至少24人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ea1d1ad3eb71e3284908518e6781dd8e25012dbdd74c69a8bab74d1fa2a2300&q=75"></div><p align="center"><em>尼日利亚南部发生沉船事故至少24人死亡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b634a0638aa725498121f50453a916788f5ceb9e75391d23c6967b706b8e73e?w=1200&ssl=1&quality=75"></div><p align="center"><em>仅次于乌克兰 尼日利亚成冲突致死人数第二多国家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b634a0638aa725498121f50453a916788f5ceb9e75391d23c6967b706b8e73e&q=75"></div><p align="center"><em>仅次于乌克兰 尼日利亚成冲突致死人数第二多国家</em></p>
 
 法国总统 马克龙 在社交平台X上谴责这起最新袭击，并表示作为前殖民宗主国，法国与遇难者家属及乍得人民站在一起。
 
@@ -3370,7 +3370,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 14:25｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d2c0bbda619633aaec4cd2620f3644e0587dc8a3026d47dfc716332cf0b755e?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国总统李在明说，韩美双方目前正在就从美国引进潜艇燃料用浓缩铀的相关程序展开磋商。图为李在明（左）12月18日在佛罗里达州海湖庄园与美国总统特朗普会晤。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d2c0bbda619633aaec4cd2620f3644e0587dc8a3026d47dfc716332cf0b755e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国总统李在明说，韩美双方目前正在就从美国引进潜艇燃料用浓缩铀的相关程序展开磋商。图为李在明（左）12月18日在佛罗里达州海湖庄园与美国总统特朗普会晤。 （路透社）</em></p>
 
 韩国总统 李在明 说， 韩国 已经启动核潜艇建造工作，正在落实相关资金，并着手进行详细设计。
 
@@ -3384,9 +3384,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 韩国是美国在亚太地区的关键盟友之一，并设有美军基地。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519?w=1200&ssl=1&quality=75"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519&q=75"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e&q=75"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
 
 不过，李在明强调：“在国防上依赖别国，无异于将国家存亡托付于人。因此，实现自主国防是一个国家生存的最低要求。”
 
@@ -3400,7 +3400,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 13:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b364075614ba677035fdc2f5b5da07c3bdbe8255761d01a94d7f46a018d173ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>航拍照片显示，巴拉圭河亚松森河段水位上涨，渔民用渔船帮助居民转移。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb364075614ba677035fdc2f5b5da07c3bdbe8255761d01a94d7f46a018d173ed%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>航拍照片显示，巴拉圭河亚松森河段水位上涨，渔民用渔船帮助居民转移。 （路透社）</em></p>
 
 受 厄尔尼诺 带来的持续 强降雨 影响，南美洲国家 巴拉圭 已有至少28人在暴雨和洪水中死亡。
 
@@ -3412,9 +3412,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 亚松森部分沿河低洼地区已遭洪水侵袭，部分居民不得不转移财物并借助小船出行。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee?w=1200&ssl=1&quality=75"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee&q=75"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/999815aa093286a19d344e941053d856f858ecb81d47d6627eb39ccaf51befca?w=1200&ssl=1&quality=75"></div><p align="center"><em>厄尔尼诺旱情恶化 多国向太平洋岛国伸出援手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F999815aa093286a19d344e941053d856f858ecb81d47d6627eb39ccaf51befca&q=75"></div><p align="center"><em>厄尔尼诺旱情恶化 多国向太平洋岛国伸出援手</em></p>
 
 巴拉圭河水位在其他地区同样持续上涨。其中，阿尔韦迪河段水位达到9.97米，较前一日（23日）上涨22厘米。皮拉尔（Pilar）河段达到9.12米，上涨15厘米。
 

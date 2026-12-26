@@ -226,33 +226,13 @@
 
 
 ---
-### 会议讨论了苏尔汉河地区全面发展的优先事项
+### 金融时报: 欧元可能创下十年来的最大跌幅
 
-*2026-02-27 15:10｜Sherzod Isayev*
+*2026-12-23 12:58｜Sherzod Isayev*
 
-沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
+伊朗战争和法国债券抛售引发的通胀恐慌，使欧元区经济前景受到质疑。就这样，欧元兑美元正经历十多年来最大的年度跌幅。
 
-
----
-### 乌兹别克斯坦共和国人口统计指标（数据）
-
-*2026-01-28 11:15｜Sherzod Isayev*
-
-根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75"></div>
-
-乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
-
-
----
-### 乌兹别克斯坦国家银行推出人民币兑换服务
-
-*2025-06-02 14:28｜Sherzod Isayev*
-
-自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F12%2F17%2F09%2F51%2FSdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg&q=75"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -266,11 +246,31 @@
 
 
 ---
-### 住房供应将大幅增加
+### 会议讨论了苏尔汉河地区全面发展的优先事项
 
-*2025-01-23 21:35｜Sherzod Isayev*
+*2026-02-27 15:10｜Sherzod Isayev*
 
-1月23日，总统沙夫卡特·米尔济约耶夫主持会议，讨论2024年抵押贷款计划框架内工作成果以及2025年的计划。
+沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
+
+
+---
+### 克里斯蒂亚诺·罗纳尔多又向历史里程碑迈进一步
+
+*2026-12-24 10:01｜Sherzod Isayev*
+
+沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+
+
+---
+### 泰国被囚禁数周的240人获救
+
+*2026-12-21 21:50｜Sherzod Isayev*
+
+泰国官员12月21日宣布解救了240人，并开始揭露一个涉嫌从事人口贩卖的网络。起因是两名孟加拉国公民游到甲米府一个村庄，报告称被囚禁了数周。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F11%2F29%2F17%2F13%2FelGqxVf7JZHL6h4JRA9wZywyX841Gfdw_low.jpg&q=75"></div><p align="center"><em>泰国洪灾受灾人数达145人</em></p>
 
 
 ---

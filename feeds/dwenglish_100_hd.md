@@ -1,3 +1,23 @@
+### Nigeria: At least 20 women killed in second Christmas stampede
+
+*2026-12-26 19:00*
+
+At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.
+
+標籤：News
+
+
+---
+### Mada Masr case puts press freedom on trial in Egypt
+
+*2026-12-26 18:59*
+
+A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+
+標籤：World
+
+
+---
 ### Two women killed in Riyadh as Yemen fighting escalates
 
 *2026-12-26 17:20*
@@ -15,16 +35,6 @@ In Saudi Arabia, two women were killed by falling shrapnel from an intercepted H
 The Ukrainian president warned that "massive" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.
 
 標籤：News
-
-
----
-### Mada Masr case in Egypt puts independent journalism on trial
-
-*2026-12-26 16:36*
-
-A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
-
-標籤：World
 
 
 ---
@@ -755,16 +765,6 @@ Why does Germany prohibit organ donation after circulatory death? Countries like
 As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
 
 標籤：News
-
-
----
-### Eastern Europe can teach Germany to adapt in times of crisis
-
-*2026-12-13 07:24*
-
-Germany's once-powerful economy has lost some of its edge. It should look to Poland, Bulgaria and Romania for inspiration, says economist Stefan Kolev.
-
-標籤：Germany
 
 
 ---

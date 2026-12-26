@@ -3000,7 +3000,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 14:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccea0e518d85e929289316de07cbe381b53892f12acde17507fbd3c83fe75771%3Fo%3Dzbimg%26oloc%3Dse&q=1"></div><p align="center"><em>业界预计，困扰中国光伏制造商的产能过剩问题将延续至2027年。图为中国宁夏银川第四光伏电站的太阳能板，摄于今年12月24日。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccea0e518d85e929289316de07cbe381b53892f12acde17507fbd3c83fe75771%3Fo%3Dzbimg%26oloc%3Dse&q=20"></div><p align="center"><em>业界预计，困扰中国光伏制造商的产能过剩问题将延续至2027年。图为中国宁夏银川第四光伏电站的太阳能板，摄于今年12月24日。 （法新社）</em></p>
 
 中国光伏新增装机量大幅下滑，制造商仍未明显收缩供应。业界预计，困扰中国光伏制造商的产能过剩问题将延续至2027年。
 
@@ -3312,7 +3312,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 16:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8cfb0f117330d5cf80c9076d47b01afc7b670fbece79402375e42c1737e9ea3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8cfb0f117330d5cf80c9076d47b01afc7b670fbece79402375e42c1737e9ea3%3Fo%3Dzbimg%26oloc%3Dse&q=70"></div>
 
 图为12月21日，东京民众在雪中行走。 （法新社）
 
@@ -3328,7 +3328,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 日本全日空疑遭网络攻击 暂停网上会员服务
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2e5409db77bea1f761210b4bc7ef0181ac3d8e4cdc51cb0c1e775354fe9c8c4f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2e5409db77bea1f761210b4bc7ef0181ac3d8e4cdc51cb0c1e775354fe9c8c4f&q=75"></div>
 
 日本航空系统故障逾百航班取消 香港登机服务也受影响
 
@@ -3354,9 +3354,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 尽管 尼日利亚 多年来持续开展军事行动，试图遏制东北部的叛乱活动，但包括博科圣地和“伊斯兰国西非省”（ISWAP）在内的伊斯兰激进组织，近几个月来在尼日利亚的袭击有所加剧。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ea1d1ad3eb71e3284908518e6781dd8e25012dbdd74c69a8bab74d1fa2a2300?w=800&ssl=1&quality=75"></div><p align="center"><em>尼日利亚南部发生沉船事故至少24人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ea1d1ad3eb71e3284908518e6781dd8e25012dbdd74c69a8bab74d1fa2a2300&q=75"></div><p align="center"><em>尼日利亚南部发生沉船事故至少24人死亡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b634a0638aa725498121f50453a916788f5ceb9e75391d23c6967b706b8e73e?w=800&ssl=1&quality=75"></div><p align="center"><em>仅次于乌克兰 尼日利亚成冲突致死人数第二多国家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b634a0638aa725498121f50453a916788f5ceb9e75391d23c6967b706b8e73e&q=75"></div><p align="center"><em>仅次于乌克兰 尼日利亚成冲突致死人数第二多国家</em></p>
 
 法国总统 马克龙 在社交平台X上谴责这起最新袭击，并表示作为前殖民宗主国，法国与遇难者家属及乍得人民站在一起。
 
@@ -3400,7 +3400,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 13:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b364075614ba677035fdc2f5b5da07c3bdbe8255761d01a94d7f46a018d173ed?w=800&ssl=1&quality=75"></div><p align="center"><em>航拍照片显示，巴拉圭河亚松森河段水位上涨，渔民用渔船帮助居民转移。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb364075614ba677035fdc2f5b5da07c3bdbe8255761d01a94d7f46a018d173ed%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>航拍照片显示，巴拉圭河亚松森河段水位上涨，渔民用渔船帮助居民转移。 （路透社）</em></p>
 
 受 厄尔尼诺 带来的持续 强降雨 影响，南美洲国家 巴拉圭 已有至少28人在暴雨和洪水中死亡。
 
@@ -3412,9 +3412,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 亚松森部分沿河低洼地区已遭洪水侵袭，部分居民不得不转移财物并借助小船出行。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee?w=800&ssl=1&quality=70"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee&q=60"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/999815aa093286a19d344e941053d856f858ecb81d47d6627eb39ccaf51befca?w=800&ssl=1&quality=75"></div><p align="center"><em>厄尔尼诺旱情恶化 多国向太平洋岛国伸出援手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F999815aa093286a19d344e941053d856f858ecb81d47d6627eb39ccaf51befca&q=75"></div><p align="center"><em>厄尔尼诺旱情恶化 多国向太平洋岛国伸出援手</em></p>
 
 巴拉圭河水位在其他地区同样持续上涨。其中，阿尔韦迪河段水位达到9.97米，较前一日（23日）上涨22厘米。皮拉尔（Pilar）河段达到9.12米，上涨15厘米。
 

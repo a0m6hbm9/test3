@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T18:27:47+00:00</updated>
+  <updated>2026-12-26T19:22:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,16 +51,6 @@
     <published>2026-12-26T13:05:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo</id>
-    <title>Watch: Are Boxing Day sales as popular as they used to be?</title>
-    <updated>2026-12-26T16:45:35+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo"/>
-    <summary>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.</summary>
-    <published>2026-12-26T16:45:35+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o</id>
     <title>Rare 'wave clouds' captured along Antrim coast on Christmas Day</title>
     <updated>2026-12-26T13:18:48+00:00</updated>
@@ -69,6 +59,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o"/>
     <summary>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.</summary>
     <published>2026-12-26T13:18:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo</id>
+    <title>Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells</title>
+    <updated>2026-12-26T19:03:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"/>
+    <summary>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.</summary>
+    <published>2026-12-26T19:03:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo</id>
+    <title>Watch: Are Boxing Day sales as popular as they used to be?</title>
+    <updated>2026-12-26T16:45:35+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo"/>
+    <summary>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.</summary>
+    <published>2026-12-26T16:45:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
@@ -89,36 +99,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o"/>
     <summary>The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?</summary>
     <published>2026-12-26T00:00:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq4ggljrrd01o</id>
-    <title>Squeezable and stretchable - the year of the squishy</title>
-    <updated>2026-12-26T00:00:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq4ggljrrd01o"/>
-    <summary>Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.</summary>
-    <published>2026-12-26T00:00:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
-    <title>How to make money from unwanted Christmas presents</title>
-    <updated>2026-12-26T09:50:53+00:00</updated>
-    <content type="html"><![CDATA[<p>From keeping labels intact to avoiding online scammers, experts share their tips.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c35y19vlx8vpo"/>
-    <summary>From keeping labels intact to avoiding online scammers, experts share their tips.</summary>
-    <published>2026-12-26T09:50:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo</id>
-    <title>The ice swimmer who lost her tolerance to cold and then found it again</title>
-    <updated>2026-12-26T00:00:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo"/>
-    <summary>Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.</summary>
-    <published>2026-12-26T00:00:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo</id>
@@ -279,5 +259,15 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
     <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
     <published>2026-12-21T22:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo</id>
+    <title>Rooney says Moyes criticism is unfair, but can he survive latest slump?</title>
+    <updated>2026-12-26T19:22:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo"/>
+    <summary>Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?</summary>
+    <published>2026-12-26T19:22:15+00:00</published>
   </entry>
 </feed>
