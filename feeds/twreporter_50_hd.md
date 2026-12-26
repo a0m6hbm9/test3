@@ -2440,7 +2440,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單，除了 《雙囍》 與《功夫》分獲3項獎，並未有獲獎數量特別突出的作品。不過頒獎台上，得獎者的感言發表，融匯華語、粵語、英語、韓語，突顯金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011119-2f119e5ac4b70460bec1af3ec07c4896-mobile.jpg&q=75"></div><p align="center"><em>舒華穿著一席金色禮服現身，成為紅毯焦點。（攝影／鄭宇辰）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261123011119-2f119e5ac4b70460bec1af3ec07c4896-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>舒華穿著一席金色禮服現身，成為紅毯焦點。（攝影／鄭宇辰）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011133-c0c8e8765fd186295d7e59bc98370488-mobile.jpg&q=75"></div><p align="center"><em>曾兩度獲得金馬獎最佳男配角的劉冠廷，今年以《雙囍》登上影帝寶座。圖為他在星光大道上調整拍照站位。（攝影／鄭宇辰）</em></p>
 
@@ -2666,7 +2666,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 *2026-07-21 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722190022-5b031fd6c0fa6bbaa3882cdcc6b1cff8-mobile.jpg&q=75"></div><p align="center"><em>花蓮萬里溪堰塞湖。（照片提供／農業部林業保育署花蓮分署）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260722190022-5b031fd6c0fa6bbaa3882cdcc6b1cff8-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>花蓮萬里溪堰塞湖。（照片提供／農業部林業保育署花蓮分署）</em></p>
 
 今年（2026）6月21日，農業部林業保育署（簡稱林保署）在監控馬太鞍溪堰塞湖時發現萬里溪堰塞湖形成，隨後受到兩個颱風影響，經歷長達一個月三度發布紅色警戒又解除，水位達壩頂卻又土石崩落墊高，讓溢流時間一延再延。終於，7月22日凌晨2點多，在天氣晴朗的情況下，萬里溪堰塞湖穩定自然溢流，目前無人員傷亡、安然度過這次堰塞湖溢流危機。
 
@@ -2702,7 +2702,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 在6月23日初步評估，萬里溪堰塞湖滿水位高度為海拔1,080公尺，最大蓄水量預估為420萬立方公尺，當時水位為海拔1,049公尺、蓄水量約78萬立方公尺，估算每日自然流入約20萬噸，預估19天後（即7月13日）會蓄滿溢流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260722202425-3ed5cdef009fd7b840e9a6d26282c268-mobile.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260722202425-3ed5cdef009fd7b840e9a6d26282c268-mobile.png?w=1200&ssl=1&quality=75"></div>
 
 當時訂定的警戒條件為，若堰塞湖可能在48小時內蓄滿溢流將發布黃色警戒，展開預警性撤離；若可能在24小時內蓄滿溢流，則要發布紅色警戒，展開下游保全戶的強制撤離。
 

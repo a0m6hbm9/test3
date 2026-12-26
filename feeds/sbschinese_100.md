@@ -8,7 +8,7 @@
 
 Published 26 December 2026 1:54 pm
 
-Updated 26 min ago, 5:31 pm
+Updated 53 min ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -58,7 +58,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 26 December 2026 12:54 pm
 
-Updated 17 min ago, 5:40 pm
+Updated 44 min ago, 5:40 pm
 
 在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
 
@@ -100,7 +100,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 37 min ago, 5:20 pm
+Updated 1 hr ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
@@ -612,30 +612,6 @@ Published 26 December 2026 8:18 am
 
 
 ---
-### 【SBS学英语】夏日特别系列之节庆时光
-
-*2026-12-25 18:00｜Kate Onomichi*
-
-《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣的内容，帮助您在这个假期享受用英语交流的乐趣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fab%2F6f%2F7c3c71d143499153d455e4c7fcab%2Fgettyimages-2288564987.jpg&q=75"></div><p align="center"><em>A group of people celebrating Christmas</em></p>
-
-There is a group of friends celebrating Christmas on an outdoor area of a suburban home, The table is decorated, there is food and drink on the table. Source: Getty / Marnie Griffiths/Getty Images
-
-Published 25 December 2026 6:00 pm
-
-《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，轻松有趣且易于跟学，让您在感受夏日氛围的同时，掌握日常英语。
-
-您是否觉得选购礼物很是让人头疼？在本系列第一集，我们将了解一些在挑选礼物时常用的表达，以及如何向店员寻求帮助。
-
-体验其他文化的最佳方式莫过于通过美食。在这一集，我们将探讨如何分享和描述我们自己文化中的美食。
-
-作为本系列的收官之作，这一集我们将探讨如何谈论最近的假期。别让节后的失落影响了您的心情；不妨借此机会，尝试一下使用这些英语表达吧。
-
-想了解更多内容吗？别忘了收听我们的《夏日特别系列之日常时刻》（Festive moments）。
-
-
----
 ### 一文睇清聖誕新年假期商舖營業時間
 
 *2026-12-22 13:18*
@@ -731,6 +707,30 @@ Skip to article content
 為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
 
 廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
+
+
+---
+### 【SBS学英语】夏日特别系列之节庆时光
+
+*2026-12-25 18:00｜Kate Onomichi*
+
+《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣的内容，帮助您在这个假期享受用英语交流的乐趣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fab%2F6f%2F7c3c71d143499153d455e4c7fcab%2Fgettyimages-2288564987.jpg&q=75"></div><p align="center"><em>A group of people celebrating Christmas</em></p>
+
+There is a group of friends celebrating Christmas on an outdoor area of a suburban home, The table is decorated, there is food and drink on the table. Source: Getty / Marnie Griffiths/Getty Images
+
+Published 25 December 2026 6:00 pm
+
+《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，轻松有趣且易于跟学，让您在感受夏日氛围的同时，掌握日常英语。
+
+您是否觉得选购礼物很是让人头疼？在本系列第一集，我们将了解一些在挑选礼物时常用的表达，以及如何向店员寻求帮助。
+
+体验其他文化的最佳方式莫过于通过美食。在这一集，我们将探讨如何分享和描述我们自己文化中的美食。
+
+作为本系列的收官之作，这一集我们将探讨如何谈论最近的假期。别让节后的失落影响了您的心情；不妨借此机会，尝试一下使用这些英语表达吧。
+
+想了解更多内容吗？别忘了收听我们的《夏日特别系列之日常时刻》（Festive moments）。
 
 
 ---

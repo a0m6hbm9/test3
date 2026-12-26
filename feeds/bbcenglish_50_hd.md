@@ -102,19 +102,19 @@ Many of the papers on Boxing Day lead with the King's Christmas message and his 
 
 
 ---
+### Al Jazeera network banned from operating in Pakistan
+
+*2026-12-26 07:05*
+
+The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
+
+
+---
 ### US storms leave thousands without power and travel disrupted on Christmas Day
 
 *2026-12-25 21:15*
 
 The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
-
-
----
-### China warns of global economic chaos over US chip law
-
-*2026-12-25 14:01*
-
-Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 
 
 ---

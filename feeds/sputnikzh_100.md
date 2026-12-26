@@ -26,7 +26,7 @@
 
 消息说：“在基辅市击中了第四热电厂，该设施向乌克兰军工企业供电。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/1c/1069508461_0:63:768:370_1920x0_80_0_0_c614b69a32661f7a3d6655e35f5ff123.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：尽管乌军违反停火， 俄方将继续遵守停火条 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/01/1c/1069508461_0:63:768:370_1920x0_80_0_0_8f8dd2574580210272e7a8103be0b8f1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：尽管乌军违反停火， 俄方将继续遵守停火条 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 克宫：尽管乌军违反停火， 俄方将继续遵守停火条件
 
@@ -122,7 +122,7 @@ GIUK缺口（即格陵兰岛—冰岛—英国线）位于北大西洋，连接�
 
 此前，子弹库帛书第二卷《五行令》、第三卷《攻守占》已于2025年5月回归中国。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/05/1074496936_0:31:1080:463_1920x0_80_0_0_f544b50977b89756213de46687b43681.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中国3件被盗文物从法国成功追回 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/05/1074496936_0:31:1080:463_1920x0_80_0_0_0465a9cc011a2999084fdad9dece4eb2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国3件被盗文物从法国成功追回 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
 
 標籤：中国、文物、美国
 
@@ -706,43 +706,39 @@ GIUK缺口（即格陵兰岛—冰岛—英国线）位于北大西洋，连接�
 ---
 ### “北溪”管道遭恐怖袭击
 
-*2025-09-26 23:31｜更新：2026-11-11 22:17｜俄罗斯卫星通讯社*
+*2025-09-26 23:31｜更新：2025-09-27 00:28｜俄罗斯卫星通讯社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F11%2F1048767085_0%3A0%3A3640%3A2047_600x0_80_0_0_e38c75aa42dc51ef4f55182424e361ef.jpg.webp&q=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=800&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75"></div><p align="center"><em>“北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=800&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=800&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620803_395%3A0%3A901%3A900_600x0_80_0_0_831c6fe613a15e9b51255688636b9280.jpg.webp&q=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620824_75%3A0%3A1275%3A900_600x0_80_0_0_08324ddd7d8d8cac62bf56b768934725.jpg.webp&q=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620865_75%3A0%3A1275%3A900_600x0_80_0_0_227bb1627c55cf903d405d7c4bdf3539.jpg.webp&q=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=800&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103159%2F94%2F1031599456_0%3A0%3A1000%3A541_600x0_80_0_0_f494dca0b53f4145b96317dde05c0244.jpg.webp&q=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=800&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053654801_0%3A0%3A0%3A0_600x0_80_0_0_f5834f2d079fc1d2ba9052cf2860d5b0.png.webp&q=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=800&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053655236_0%3A0%3A0%3A0_600x0_80_0_0_07bf10e6a36f6610cb0b8f9f2b3e81d0.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=800&quality=75"></div>
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1b%2F1044305868_227%3A0%3A921%3A694_600x0_80_0_0_f6acd2a27bb205fb96c64fb97756c496.jpg.webp&q=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=800&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F10%2F1047983529_204%3A0%3A757%3A553_600x0_80_0_0_ab619d76c59ad2bdc239b628052aa67e.png.webp&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067622736_140%3A0%3A699%3A559_600x0_80_0_0_d50ac104579fbe887a2de861386df95a.jpg.webp&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
@@ -1154,6 +1150,20 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 俄专家：日本对华稀土依赖持续加深，东京寻求多渠道破局
+
+*2026-12-26 15:19｜俄罗斯卫星通讯社*
+
+俄罗斯东方学家弗拉基米尔·扎哈罗夫告诉俄罗斯卫星通讯社，日本对中国稀土的依赖将逐年加深，东京正通过开发本国海底资源与拓展海外供应来降低依赖。
+
+扎哈罗夫表示，日本对中国稀土的依赖确实存在，且将逐年加深。因此，东京当局将寻求降低依赖的途径，要么开发本国资源，要么拓展海外供应渠道。日本清楚地认识到，在冲突威胁持续笼罩的背景下，北京对日本伙伴保持着有效的政治、经济和技术杠杆，而日本从长远来看将不可避免地绑在美国的支持上。
+
+12月25日，宣布将在五年内投入约23亿美元，用于南鸟岛周边海底稀土开采，计划持续至2032年3月。该项目将于2030年前完成测试，2031年启动工业化开采，首次试采淤泥定于2027年2月。今年5月，中国已收紧对日稀土供应。
+
+標籤：中国、日本、稀土金属
+
+
+---
 ### 中泰缅三国联合逮捕478名涉嫌诈骗人员
 
 *2026-12-26 00:54｜俄罗斯卫星通讯社*
@@ -1168,7 +1178,7 @@ LiveInternet counter /LiveInternet
 
 中国, 泰国, 缅甸, 逮捕, 诈骗, 嫌疑人
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F05%2F07%2F1033635785_0%3A325%3A2975%3A1998_1920x0_80_0_0_4dc50bed6ea167e96cd72aae28115101.jpg.webp&q=75"></div><p align="center"><em>中泰缅三国联合逮捕478名涉嫌诈骗人员 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F05%2F07%2F1033635785_0%3A325%3A2975%3A1998_1920x0_80_0_0_997aa101b9f92e6a5e1f7ea19ad4719f.jpg&q=75"></div><p align="center"><em>中泰缅三国联合逮捕478名涉嫌诈骗人员 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 新华社报道，中国、泰国、缅甸三国执法部门联合逮捕了478名涉嫌诈骗人员。
 
@@ -1330,7 +1340,7 @@ NBC电视台25日报道，美国总统特朗普表示，尽管对法案可能带
 
 2月28日，美国和以色列开始对伊朗境内目标发动打击，伊朗方面随后进行了反击。尽管战事暂时平息，但各方仍未能就冲突达成最终解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F03%2F1066247381_0%3A273%3A3640%3A1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:273:3640:1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：国际、中东、中国、沙特
 
@@ -1414,23 +1424,23 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 莫斯科的企业监察专员提议与中国组建律师团队为小型企业提供支持
+### 俄外交官：美以打击伊朗核设施，IAEA铀库存追踪能力已丧失
 
-*2026-12-24 23:20｜俄罗斯卫星通讯社*
+*2026-12-26 15:25｜俄罗斯卫星通讯社*
 
-俄罗斯卫星通讯社莫斯科12月24日电 莫斯科企业家权益保护专员塔季扬娜·西佐娃提议与中国共同组建专家库，为小企业代表提供免费的首次法律咨询。
+俄罗斯常驻维也纳国际组织代表米哈伊尔·乌里扬诺夫在接受卫星通讯社采访时表示，在美国和以色列打击核设施后，没有关于伊朗浓缩铀库存命运的完整信息。
 
-西佐娃表示：“我向所有律师、所有商业协会以及俄罗斯企业权益保护机构发出倡议。如果你们有从事对华业务的同行，希望我们能够共同组建一个专家库，汇集那些愿意并有能力提供首次免费咨询的专家。这样，两国的小企业就能够在正式达成交易之前，在法律框架内进入对方市场。之后，我们还将把这一模式推广到整个金砖国家。”
+乌里扬诺夫说：“恐怕连伊朗方面也没有完整的这一信息。因为一些设施及其入口被埋。浓缩铀留在地下深处某处。很难测量其数量。”
 
-西佐娃强调：“如果我们希望俄罗斯企业家能够获得免费的咨询服务，那么我们也必须做好准备，为来到俄罗斯的中国企业家提供同样免费的咨询。”
+据他称，由于所发生的情况，关于铀库存的连续性知识已经丧失，这意味着国际原子能机构（IAEA）失去了持续、全面追踪核材料数量和状况变化（包括其移动和使用）的能力。乌里扬诺夫说，该机构秘书处已多次指出这一点。
 
-西佐娃表示，俄罗斯律师协会能够整合执业律师和一流法学院的力量，共同参与这项工作。此外，她还提议吸纳年轻专业人士参与，其中包括来自中国的青年法律人才。
+这位外交官说，当前局面是由美国和以色列造成的，它们对实施了打击。正是这些行动的结果，导致关于高浓缩铀位置和数量的知识以及对它的控制丧失。
 
-西佐娃最后表示：“目前，我们已经向各方发出了征集请求。到3月，我们将收集到中方提交的申请表，并在中国近期举办的金砖国家法律活动上，展示我们的试点项目。”
+他总结道：“这是他们造成的，不是伊朗，是他们干的。现在我们听到有人哀叹信息太少。这不是真正的政治，这是无耻。”
 
-2027年，轮值主席国将由中华人民共和国担任。
+美国和以色列于2月28日开始对伊朗境内目标发动打击，伊朗方面则以自己的打击回应。尽管敌对行动有所平息，双方仍未达成最终解决方案。
 
-標籤：金砖国家、金砖、俄罗斯、中国、俄中贸易、俄中关系
+標籤：俄罗斯、美国、核设施、伊朗
 
 
 ---
@@ -1462,7 +1472,7 @@ LiveInternet counter /LiveInternet
 
 帕什姆奇进一步表示，为实现这一功能，用户需要在智能手机上安装支持NFC功能的银行应用程序，将银行卡信息添加到应用程序中，之后便可在俄罗斯商店进行支付。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441039_0%3A56%3A2000%3A1181_1920x0_80_0_0_338e75a8d43c3e96ea925189c911b653.jpg.webp&q=75"></div><p align="center"><em>伊朗央行：俄罗斯和伊朗已完成两国支付系统整合的最后阶段 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441039_0%3A56%3A2000%3A1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg&q=75"></div><p align="center"><em>伊朗央行：俄罗斯和伊朗已完成两国支付系统整合的最后阶段 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 伊朗央行副行长马苏德·帕什姆奇表示，俄罗斯支付系统“MIR”与伊朗支付系统Shetab整合工作的最后阶段已经完成，现在，伊朗公民可使用伊朗银行卡在俄罗斯商店消费。
 
@@ -1624,7 +1634,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ilya Timin
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F1c%2F1072519784_0%3A91%3A3319%3A1958_1920x0_80_0_0_4bd6a8298028edccb4e34ba8ff4f1c16.jpg.webp&q=75"></div><p align="center"><em>克宫：北极应成为合作地区 俄方愿与美国及其他国家开展合作 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072519784_0:91:3319:1958_1920x0_80_0_0_f5e8412530a4b69684f8c3baea2aedab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：北极应成为合作地区 俄方愿与美国及其他国家开展合作 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯总统新闻秘书佩斯科夫表示，北极应成为合作而非对抗的地区，莫斯科对与美国及其他国家开展合作持开放态度。
 
@@ -1676,22 +1686,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 俄军12月19-23日对乌军工企业实施2次密集打击和12次集群打击
-
-*2026-12-25 17:51｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月25日电 据俄罗斯国防部消息，俄军在12月19日至23日停火协议生效前对乌克兰军工企业、能源设施和交通设施实施2次密集打击和12次集群打击。
-
-俄国防部战报显示：“停火生效前，12月19日至23日，俄罗斯武装力量实施2次密集打击和12次集群打击，击中乌克兰军工企业、巡航导弹及无人机生产地和存放地、服务于乌军的能源基础设施和交通基础设施、弹药库，以及乌军部队和外国雇佣军的临时部署点。”
-
-俄罗斯国防部此前宣布，新年和圣诞节期间，在特别军事行动区整个战斗接触线以及全境实施停火。自莫斯科时间12月24日零时1分至12月26日零时1分天主教圣诞节期间、12月31日零时1分至2027年1月2日零时1分新年期间、2027年1月6日零时1分至1月8日零时1分东正教圣诞节期间实施停火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102908%2F06%2F1029080623_0%3A605%3A7360%3A3549_1920x0_80_0_0_f0695c255edb38a80b6c4af7f0210a2b.jpg&q=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
-
-標籤：俄罗斯、乌克兰、乌克兰冲突、国际
-
-
----
 ### 俄气集团将于一个月后启动对华“远东”供气路线
 
 *2026-12-25 06:01｜更新：2026-12-25 12:38｜俄罗斯卫星通讯社*
@@ -1703,6 +1697,26 @@ LiveInternet counter /LiveInternet
 远东路线计划从俄罗斯境内的萨哈林—哈巴罗夫斯克—符拉迪沃斯托克天然气管道铺设一条通往中国的支线。双方于2022年2月签署了该路线的长期天然气购销合同。2025年，俄罗斯与中国商定，将这条天然气管道的年输气能力从100亿立方米提高至120亿立方米。
 
 標籤：俄中关系、俄中贸易、财经、天然气
+
+
+---
+### 莫斯科的企业监察专员提议与中国组建律师团队为小型企业提供支持
+
+*2026-12-24 23:20｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月24日电 莫斯科企业家权益保护专员塔季扬娜·西佐娃提议与中国共同组建专家库，为小企业代表提供免费的首次法律咨询。
+
+西佐娃表示：“我向所有律师、所有商业协会以及俄罗斯企业权益保护机构发出倡议。如果你们有从事对华业务的同行，希望我们能够共同组建一个专家库，汇集那些愿意并有能力提供首次免费咨询的专家。这样，两国的小企业就能够在正式达成交易之前，在法律框架内进入对方市场。之后，我们还将把这一模式推广到整个金砖国家。”
+
+西佐娃强调：“如果我们希望俄罗斯企业家能够获得免费的咨询服务，那么我们也必须做好准备，为来到俄罗斯的中国企业家提供同样免费的咨询。”
+
+西佐娃表示，俄罗斯律师协会能够整合执业律师和一流法学院的力量，共同参与这项工作。此外，她还提议吸纳年轻专业人士参与，其中包括来自中国的青年法律人才。
+
+西佐娃最后表示：“目前，我们已经向各方发出了征集请求。到3月，我们将收集到中方提交的申请表，并在中国近期举办的金砖国家法律活动上，展示我们的试点项目。”
+
+2027年，轮值主席国将由中华人民共和国担任。
+
+標籤：金砖国家、金砖、俄罗斯、中国、俄中贸易、俄中关系
 
 
 ---
@@ -1770,7 +1784,7 @@ LiveInternet counter /LiveInternet
 
 《雷雨》是曹禺的代表作，也是中国现代话剧走向成熟的里程碑作品，问世九十余年来长演不衰，深深扎根在中国戏剧舞台。这部经典作品很早就进入俄罗斯公众视野，1958年，《雷雨》首次在苏联舞台公演，反响热烈；1960年收录《雷雨》的俄文版《曹禺戏剧集》正式出版，此后该剧多次在俄罗斯展演，持续获得当地观众认可，成为中俄戏剧交流的重要符号。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/0a/1068812366_0:410:3072:1639_1920x0_80_0_0_b1d588c2cf93a493b02edec2a37e5005.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求 - 俄罗斯卫星通讯社, 1920, 19.02.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068812366_0%3A410%3A3072%3A1639_1920x0_80_0_0_b1d588c2cf93a493b02edec2a37e5005.jpg&q=75"></div><p align="center"><em>中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求 - 俄罗斯卫星通讯社, 1920, 19.02.2026</em></p>
 
 中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求
 
@@ -1890,7 +1904,7 @@ LiveInternet counter /LiveInternet
 
 中国考察队成员感谢俄罗斯考察人员及时给予帮助。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/09/1072697172_0:185:2275:1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F09%2F1072697172_0%3A185%3A2275%3A1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg&q=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
 
 標籤：俄罗斯、中国、俄中关系、国际关系、南极
 
@@ -1964,7 +1978,7 @@ LiveInternet counter /LiveInternet
 
 与上月相比，进口量也呈现积极增长势头，增长了15%。 11月，俄罗斯跻身中国土豆进口国前五名。泰国是最大的进口国，进口额达1070万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/03/1038641865_0:160:3073:1888_1920x0_80_0_0_aa6fe77a7bdef1dc15fbaa80c7b0ca6f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯从中国进口的土豆增长四分之一 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F03%2F1038641865_0%3A160%3A3073%3A1888_1920x0_80_0_0_aa6fe77a7bdef1dc15fbaa80c7b0ca6f.jpg&q=75"></div><p align="center"><em>11月俄罗斯从中国进口的土豆增长四分之一 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月俄罗斯从中国进口的土豆同比增长四分之一，达到120万美元。
 
@@ -1990,7 +2004,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Ng Han Guan
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074476581_0:0:2501:1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074476581_0%3A0%3A2501%3A1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg&q=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月份俄罗斯继续减少中国啤酒进口，进口额较10月份下降25%，至403万美元。
 
@@ -1998,7 +2012,7 @@ LiveInternet counter /LiveInternet
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：俄罗斯、俄中关系、俄中贸易
 
@@ -2042,7 +2056,7 @@ The World Bank Group headquarters building in Washington, D.C
 
 乌总理：乌克兰已收到世界银行提供的超14亿美元
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102978/45/1029784573_0:313:2529:1736_1920x0_80_0_0_2e54b87ccddb1ccf254372c126d26616.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌总理：乌克兰已收到世界银行提供的超14亿美元 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102978%2F45%2F1029784573_0%3A313%3A2529%3A1736_1920x0_80_0_0_2e54b87ccddb1ccf254372c126d26616.jpg&q=75"></div><p align="center"><em>乌总理：乌克兰已收到世界银行提供的超14亿美元 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 乌克兰总理谢尔盖·科列茨基12月25日表示，乌克兰已收到世界银行提供的超过14亿美元资金。
 
@@ -2066,7 +2080,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Kamran Jebreili
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/09/1070688186_0:0:2706:1523_1920x0_80_0_0_59a5ea3d5e237843c46b3ce629471716.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英国海上贸易行动办公室表示一艘油轮在沙特阿拉伯东北海岸被不明炮弹袭击 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F09%2F1070688186_0%3A0%3A2706%3A1523_1920x0_80_0_0_59a5ea3d5e237843c46b3ce629471716.jpg&q=75"></div><p align="center"><em>英国海上贸易行动办公室表示一艘油轮在沙特阿拉伯东北海岸被不明炮弹袭击 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 英国海上贸易行动办公室表示，一艘油轮在沙特阿拉伯东北海岸附近被不明炮弹袭击。
 
@@ -2122,7 +2136,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Mikhail Voskresenskiy
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/01/0c/1056300504_0:39:1178:701_1920x0_80_0_0_881669f081526d6febe132600fab6a38.png?w=800&ssl=1&quality=75"></div><p align="center"><em>也门媒体：太阳能电站遭到沙特袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F01%2F0c%2F1056300504_0%3A39%3A1178%3A701_1920x0_80_0_0_881669f081526d6febe132600fab6a38.png&q=75"></div><p align="center"><em>也门媒体：太阳能电站遭到沙特袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社多哈12月25日电 也门Al Masirah电视台记者报道，也门西部荷台达省最大的太阳能电站遭到沙特空军的袭击。
 
@@ -2130,7 +2144,7 @@ LiveInternet counter /LiveInternet
 
 此外，据初步消息，空袭了有外国船只进出的荷台达省拉斯伊萨港，造成2人死亡、另有10人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F03%2F1066247381_0%3A273%3A3640%3A1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:273:3640:1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：也门、沙特、国际、太阳能电站
 

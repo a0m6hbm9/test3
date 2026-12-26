@@ -1,3 +1,13 @@
+### Boxing Day rain saves Australia from another probing batting exam
+
+*2026-12-26 07:06｜Dean Bilton*
+
+Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.
+
+標籤：Cricket
+
+
+---
 ### Quick hits: The no-ball that never was and an MCG slip 'n' slide
 
 *2026-12-26 06:36｜Henry Hanson*
@@ -35,6 +45,16 @@ Appliance company Electrolux Group says malicious code designed to steal custome
 Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.
 
 標籤：Sailing
+
+
+---
+### SA Police investigate death in custody in Adelaide's west
+
+*2026-12-26 04:58*
+
+South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.
+
+標籤：Police
 
 
 ---
@@ -225,13 +245,3 @@ The names Lucy, Noah and Theodore have topped the charts as the most popular bab
 In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.
 
 標籤：Urban Development and Planning
-
-
----
-### Late slip on advertising stickers costs Kings on Christmas Day
-
-*2026-12-25 21:00*
-
-Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.
-
-標籤：Sport

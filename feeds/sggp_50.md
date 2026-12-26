@@ -338,15 +338,53 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
-### 热烈祝贺释慧功和尚荣获二等劳动勋章志庆
+### 堤岸坊携手方济各教堂关爱贫困户
 
-*2026-12-26 09:23*
+*2026-12-26 14:10｜心雨*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
+值新年即将来临之际，为弘扬同舟共济、互助友爱的精神，12月26日，堤岸坊与华人方济各（圣心）教堂联合举行关爱贫困户活动，向当地弱势群体送上新年的关怀与祝福。
 
-胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075167-6169.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
 
-標籤：莲华寺释惟镇、莲华寺、释惟镇、释惟镇和尚、祝贺
+此次活动主要关怀当地孤寡老人、残疾人士及贫困家庭，共派发160份爱心礼物，每份包括日常必需品及各类食品，总价值达9000万元。同时，活动还安排中午爱心餐，让受惠者感受到社会的温暖与新年的喜庆气氛。
+
+堤岸坊越南祖国阵线委员会主席武明哲表示，感谢华人方济各（圣心）教堂积极配合坊开展关爱贫困户活动，充分体现华人团体热心公益、关怀社区的精神。此次活动不仅为弱势群体送上物质上的帮助，也让他们感受到社会各界的关爱与温暖。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075168-3496.jpg?w=800&ssl=1&quality=75"></div>
+
+堤岸坊携手华人方济各教堂关爱贫困户。图心雨
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075170-8252.jpg?w=800&ssl=1&quality=75"></div>
+
+堤岸坊携手华人方济各教堂关爱贫困户。图：心雨
+
+现场气氛温馨热闹，个个笑逐颜开，充分感受到社会各界的关爱与新年的喜庆气氛。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075169-3241.jpg?w=800&ssl=1&quality=75"></div>
+
+老人们中午爱心餐。
+
+標籤：堤岸坊、堤岸坊越南祖国阵线委员会、主席武明哲、华人方济各教堂、华人公益、爱心礼物、中午爱心餐、同舟共济、社会关爱、贫困家庭
+
+
+---
+### 一男子遭工地吊车砸中致小腿断离
+
+*2026-12-26 14:21｜竹江*
+
+12月26日上午，位于胡志明市新福坊富美3工业园区内的陈成综合港工地一台吊车突然倒塌并砸向马路，不幸击中一名骑摩托车的男子，致其右小腿完全断离。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/mo-so-5jpg-7144.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>倒塌的吊车砸中摩托车。</em></p>
+
+据初步消息，12月26日上午8时30分左右，陈成综合港施工工地的一台吊车因钢丝绳断裂突然倒塌，横砸在乂靖苏维埃街（从51号国道通往丐密区域方向路段）上。恰在此时，29岁男子N.H.M.（居住于胡志明市隆田乡）驾驶摩托车途经该路段，不幸被倒下的吊车直接砸中。
+
+事故致使N.H.M.右小腿完全断离，摩托车严重损毁。事发后，周围群众迅速协助将断肢进行低温冰敷保存，并第一时间将伤者紧急送医抢救。
+
+接诊伤者后，巴地全科医院领导表示，由于伤者伤势极其严重，医疗团队已对其实施一侧肢体截肢手术，并全力开展另一侧肢体的断肢再植手术。
+
+在接受记者采访时，新福坊人委会主席黄忠山表示，当地政府正积极配合公安力量及相关职能单位处置事故现场、开展善后抢修工作，同时全力调查核实事故具体原因。
+
+標籤：胡志明市、巴地全科医院、新福坊人委会、黄忠山、陈成综合港、施工工地、吊车、乂靖苏维埃街、51号国道、丐密区域
 
 
 ---
@@ -380,7 +418,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
 
@@ -483,42 +521,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 上述成果为教育部门继续推进革新、提高培训质量并满足新阶段国家发展要求奠定基础。
 
 標籤：越南、教育与培训部、九年一贯制寄宿学校、5G芯片、光子芯片、国家数字平台、半导体微电路培养项目、教师法、教育法、高等教育法
-
-
----
-### 2026 HOZO国际音乐节：彰显富有胡志明市特色的音乐品牌
-
-*2026-12-26 09:01｜小新、黄潮*
-
-12月25日晚，2026年第六届胡志明市国际音乐节—— Hò Dô（HOZO）在胡志明市西贡坊黎利街和阮惠步行街隆重开幕。本次活动于12月25和26日连续两晚免费向公众开放，预计将吸引超过20万人次观众到场。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-khai-mac-ho-do-2026-3542.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
-
-以“世界音乐之城”（City of world music）为主题，2026年Hò Dô国际音乐节成为汇聚越南及国际多代音乐人的艺术盛会。
-
-本届音乐节的一大亮点是采用两大艺术空间并行运作的模式：设于黎利街的“Hozo Super Fest”国际主舞台，以及位于阮惠步行街的“Hozo International Inspired Talent”舞台（致力于打造社区文化空间及新生代音乐人的孵化平台）。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
-
-﻿各位代表出席2026年Hò Dô国际音乐节开幕式。图：黄潮
-
-胡志明市人委会副主席阮孟强在开幕式致辞中评价指出，Hò Dô国际音乐节是将艺术与旅游、商业、服务业及科技有机融合的成功实践模式。
-
-阮孟强副主席强调：“胡志明市已将发展文化产业确立为重要战略方向之一，旨在打造具有高附加值、广泛传播力以及国际市场发展与竞争力的文化产品。本市承诺将继续与国内外各机构、企业及广大文艺工作者携手同行，共同推动构建专业化、现代化、富有浓郁地方特色的音乐产业创作、合作与发展生态。”
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
-
-﻿歌手高柏兴献上融合当代音乐与本土文化素材的精彩节目。
-
-在总导演兼音乐人辉俊的统筹执导下，2026年Hò Dô国际音乐节呈现出多元包容的音乐版图，涵盖流行音乐（Pop）、独立摇滚（Indie Rock）、另类摇滚（Alternative Rock）、迷幻摇滚（Psychedelic）、放克（Funk）、爵士（Jazz）、蓝调（Blues）以及电子音乐等多种曲风。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
-
-﻿韩国GUGU乐队带来令人印象深刻的现场演出。图：黄潮
-
-在以“爱之城”（City of Love）为主题的开幕夜演出中，节目通过当代音乐与本土文化元素的交融碰撞，充分弘扬大爱精神，引发广泛的情感共鸣与社区联结。
-
-標籤：“爱之城”（City of Love）、2026年Hò Dô国际音乐节、阮孟强、文艺工作者、胡志明市、市人委会副主席、阮惠步行街、黎利街、“Hozo Super Fest”国际主舞台、“Hozo International Inspired Talent”舞台
 
 
 ---
@@ -772,13 +774,61 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
+### 热烈祝贺释慧功和尚荣获二等劳动勋章志庆
+
+*2026-12-26 09:23*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=800&ssl=1&quality=75"></div>
+
+胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
+
+標籤：莲华寺释惟镇、莲华寺、释惟镇、释惟镇和尚、祝贺
+
+
+---
+### 2026 HOZO国际音乐节：彰显富有胡志明市特色的音乐品牌
+
+*2026-12-26 09:01｜小新、黄潮*
+
+12月25日晚，2026年第六届胡志明市国际音乐节—— Hò Dô（HOZO）在胡志明市西贡坊黎利街和阮惠步行街隆重开幕。本次活动于12月25和26日连续两晚免费向公众开放，预计将吸引超过20万人次观众到场。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-khai-mac-ho-do-2026-3542.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
+
+以“世界音乐之城”（City of world music）为主题，2026年Hò Dô国际音乐节成为汇聚越南及国际多代音乐人的艺术盛会。
+
+本届音乐节的一大亮点是采用两大艺术空间并行运作的模式：设于黎利街的“Hozo Super Fest”国际主舞台，以及位于阮惠步行街的“Hozo International Inspired Talent”舞台（致力于打造社区文化空间及新生代音乐人的孵化平台）。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
+
+﻿各位代表出席2026年Hò Dô国际音乐节开幕式。图：黄潮
+
+胡志明市人委会副主席阮孟强在开幕式致辞中评价指出，Hò Dô国际音乐节是将艺术与旅游、商业、服务业及科技有机融合的成功实践模式。
+
+阮孟强副主席强调：“胡志明市已将发展文化产业确立为重要战略方向之一，旨在打造具有高附加值、广泛传播力以及国际市场发展与竞争力的文化产品。本市承诺将继续与国内外各机构、企业及广大文艺工作者携手同行，共同推动构建专业化、现代化、富有浓郁地方特色的音乐产业创作、合作与发展生态。”
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
+
+﻿歌手高柏兴献上融合当代音乐与本土文化素材的精彩节目。
+
+在总导演兼音乐人辉俊的统筹执导下，2026年Hò Dô国际音乐节呈现出多元包容的音乐版图，涵盖流行音乐（Pop）、独立摇滚（Indie Rock）、另类摇滚（Alternative Rock）、迷幻摇滚（Psychedelic）、放克（Funk）、爵士（Jazz）、蓝调（Blues）以及电子音乐等多种曲风。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
+
+﻿韩国GUGU乐队带来令人印象深刻的现场演出。图：黄潮
+
+在以“爱之城”（City of Love）为主题的开幕夜演出中，节目通过当代音乐与本土文化元素的交融碰撞，充分弘扬大爱精神，引发广泛的情感共鸣与社区联结。
+
+標籤：“爱之城”（City of Love）、2026年Hò Dô国际音乐节、阮孟强、文艺工作者、胡志明市、市人委会副主席、阮惠步行街、黎利街、“Hozo Super Fest”国际主舞台、“Hozo International Inspired Talent”舞台
+
+
+---
 ### 巴西南部一养老院发生火灾致13人死亡
 
 *2026-12-26 09:08｜杨家和、陈昊佺*
 
 据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
 
@@ -812,7 +862,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 2027年起实施的新人口政策，重点鼓励生育两个孩子，支持婚前健康检查、产前筛查及老年人照护。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fmuc-sinh-thap-8948jpg-2717.jpg&q=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/muc-sinh-thap-8948jpg-2717.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
 
 据越南卫生部人口局称，2026年越南总和生育率预计为每名妇女生育1.90个孩子，低于2.1个孩子的更替水平生育率。在生育率下降的背景下，多个地方已出台支持女性生育的政策。
 
@@ -822,7 +872,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 根据新规定，若村、乡当年生育的女性中，至少60%生育两个孩子以上，并连续3年保持这一比例，即可获得鼓励和支持。若连续保持5年，补助标准将更高。负责符合上述标准地区的人口工作协作者也属于支持对象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvowklcvo%2F2026_12_24%2Fimg-8012-2-4335.jpg.webp&q=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vowklcvo/2026_12_24/img-8012-2-4335.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
 
 另一项新内容是将婚前健康咨询和检查指标纳入鼓励政策。根据规定，若一个乡连续3年达到婚前接受健康咨询和检查的男女比例不低于90%，即可获得补助。
 
@@ -844,21 +894,21 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 旅游业继续成为顺化市经济社会发展中的一大亮点。2026年前11个月，该市预计接待游客728万人次，同比增长24.6%；其中国际游客约225万人次，增长28.3%。旅游收入达18.47万亿元，增长57.3%，表明旅游资源开发效能不断提升，旅游业的经济效益也呈现积极增长态势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhue-mien-tinh-lang-cua-du-lich-viet-8735137-1-9358.jpg&q=75"></div><p align="center"><em>2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/hue-mien-tinh-lang-cua-du-lich-viet-8735137-1-9358.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发</em></p>
 
 这一成果得益于遗产保护、修复和价值弘扬方面的持续投入，基础设施的改善，旅游产品的多样化以及各类文化节庆活动的举办。四季顺化艺术节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。
 
 顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。历史价值、社区文化与自然景观的交融塑造了独特魅力，为开发有深度的旅游产品提供了优势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F201-7477.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/201-7477.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F202-9640.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/202-9640.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F60-9998.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/60-9998.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F27-9123.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/27-9123.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F46-579.jpg&q=75"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/46-579.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
 
 除资源优势外，创新开发模式正为目的地增添新吸引力。节庆、艺术演出、互动体验与数字技术的应用，让游客不仅停留在观光层面，更能亲身探索并与遗产互动；传统艺术与当代创意的结合，也拓宽了外界接触顺化文化的渠道。
 
@@ -866,7 +916,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 为保持增长势头并提升竞争力，顺化需高效开发资源、丰富产品供给、拓展客源市场并提升服务质量。越南国家旅游局局长阮重庆强调，要加强与国内主要中心城市及国际市场的航空联通；发挥遗产旅游和会奖旅游（MICE）优势，开发专题产品，打造相互衔接的旅游体验线路，旨在吸引更多游客并延长游客停留时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046-2273.jpg&q=75"></div><p align="center"><em>越南国家旅游局局长阮重庆。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/hoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046-2273.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国家旅游局局长阮重庆。图自越通社</em></p>
 
 加大对基础设施和高端住宿设施的投入、提升服务质量，也是满足高消费客群需求的重要举措。
 
@@ -874,29 +924,29 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 这一方向要求深入研究各市场尤其是国际客源的需求与特点，打造契合细分市场的产品，提升旅游人力资源质量，同时为企业和社区共同参与创造条件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F21088adddf1349ee8b2d6d4ca4ad180e-4506.jpg&q=1"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/21088adddf1349ee8b2d6d4ca4ad180e-4506.jpg?w=800&ssl=1&quality=40"></div>
 
 宣传推广需突出重点，紧扣产品和目标市场，运用数据评估宣传推广成效，推进数字化转型与遗产数字化，以拓宽公众接触和体验顺化文化的渠道。
 
 据越南文化、体育与旅游部部长林氏芳清表示：“顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Favar-thanh-6485.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/avar-thanh-6485.png?w=800&ssl=1&quality=75"></div>
 
 立足遗产基础，顺化正着力挖掘会奖旅游、文化产业、美食及生态旅游等潜力领域。古都遗迹群与会议、活动设施的结合，为促进会奖旅游发展并实现客源多元化创造了空间。美术、手工艺、美食、时尚与设计有望成为重要基石，赋予文化产业及创意经济产品独特吸引力。目前，部分相关模式已在古都遗迹群内实施，有助于将创意元素融入遗产空间。
 
 美食是得到顺化政府重视的特色优势。顺化正准备申报2027年联合国教科文组织创意城市网络，申报领域为美食。此外，活态美食博物馆、顺化集市与厨房探索之旅、顺化府邸饮食、素食及禅文化等创意构想，有望打造出独具特色的体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fdu-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632-7776.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/du-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632-7776.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485-1253.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485-1253.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756-1044.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756-1044.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757-5434.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757-5434.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924-9878.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924-9878.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Ffestival-hue-2024-le-hoi-am-thuc-chay-7421761-3484.jpg&q=75"></div><p align="center"><em>美食是顺化市重点发展的旅游优势。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/festival-hue-2024-le-hoi-am-thuc-chay-7421761-3484.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美食是顺化市重点发展的旅游优势。图自越通社</em></p>
 
 开展遗产经济价值评估研究也开辟了新路径。若获政府批准，遗产总经济价值（TEV）评估方案将率先在顺化古都实施，成为越南8项世界遗产系列评估项目中的首个试点，助力精准识别遗产对经济社会发展的价值与贡献。
 
@@ -906,21 +956,21 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 越南国家旅游局重点支持顺化推进跨区域旅游联动、打造专题产品、遴选重点市场并加强地方协作，其中重点是协同推进陵姑—景阳国家旅游区开发，力争按照《2021—2030年时期及2045年愿景越南旅游系统规划》获得认定，同时协助制作多媒体宣传内容及联动推广项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-dai-noi-hue-net-co-kinh-ben-dong-song-huong-7972756-2671.jpg&q=75"></div><p align="center"><em>顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnanet-dai-noi-hue-net-co-kinh-ben-dong-song-huong-7972756-2671.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F16-6576.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/16-6576.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F30-5220.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/30-5220.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F41-2645.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/41-2645.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F40-9931.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/40-9931.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-201-2822.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnanet-201-2822.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnenet-714.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnenet-714.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801-3583.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801-3583.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/29-8812.jpg?w=800&ssl=1&quality=65"></div>
 
@@ -932,7 +982,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 2026年的增长数据是一个积极信号，但顺化的长远目标不仅在于吸引更多游客，更在于打造有深度、难忘的旅行体验，鼓励游客延长停留时间、深入探索。当保护与创新同行、遗产融入生活、民众成为发展主体，顺化有望进一步确立其作为越南特色遗产城市的地位，让历史价值持续为未来赋能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F721-4960.jpg&q=75"></div><p align="center"><em>游客参观世界文化遗产——顺化古都遗迹群内的顺化京城旗台。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/721-4960.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>游客参观世界文化遗产——顺化古都遗迹群内的顺化京城旗台。图自越通社</em></p>
 
 標籤：顺化旅游、遗产之城、四季顺化艺术节、第80号《决议》、第26号《决议》、阮重庆、林氏芳清、创意城市网络、遗产总经济价值（TEV）、陵姑—景阳国家旅游区
 
@@ -1044,38 +1094,6 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
-### 西贡河隧道通车15年后进行检测
-
-*2026-12-25 21:11｜坚强*
-
-胡志明市城市交通管理运营中心（所属市建设厅）对西贡河隧道（守添隧道）进行检测，以评估隧道结构现状、承载能力及安全状况。该隧道投入运营已有15年。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9716-7080.jpg&q=75"></div><p align="center"><em>胡志明市对西贡河隧道通车15年后进行检测。茶江</em></p>
-
-12月25日晚，胡志明市城市交通管理运营中心主任段文晋接受《西贡解放报》记者采访时表示，检测工作从当晚开始，如进展顺利，预计2至3个晚上即可完成。
-
-据胡志明市城市交通管理运营中心介绍，此次检测是工程管理、运营及维护工作的一项专业任务，旨在评估结构现状和承载能力，检查是否存在损坏及老化迹象，以便及时提出维护方案，延长工程使用寿命，确保运营安全。
-
-检测内容包括勘察、测量各结构部件现状，检查混凝土、钢筋及钢结构构件的材料质量，进行荷载试验并测量结构位移，以评估承载能力；同时依据国际平整度指数（IRI）测量和评估路面平整度。
-
-检测结果将作为评估工程状况的依据，并补充管理数据，为制定维修养护方案及今后的运营方式提供参考。
-
-此次检测体现了有关单位主动加强交通基础设施管理和维护，旨在确保人员及车辆通行隧道时的安全。
-
-为配合检测工作，12月25日至28日期间，每晚11时至翌日凌晨4时，所有车辆禁止通行西贡河隧道。
-
-从西贡坊前往安庆坊：武文杰—武文杰双行街—武文杰—孙德胜街—巴山桥—R12街—素友—梅志寿街。
-
-从安庆坊前往西贡坊：梅志寿—素友街—R12街—巴山桥—黎笋—南圻起义—武文杰街。
-
-胡志明市城市交通管理运营中心将与相关单位配合疏导交通，设置指示牌引导车辆通行，尽量减少对民众出行的影响。
-
-西贡河隧道（守添隧道）于2011年投入运营，是东西大道（武文杰路—梅志寿路）最重要的工程项目。隧道全长近1.5公里，宽33米，高9米，设有6条车道。
-
-標籤：西贡河隧道、守添隧道、胡志明市、城市交通、隧道检测、结构检测、承载能力、工程维护、交通基础设施、夜间封闭
-
-
----
 ### 建议追诉原平阳省多名原领导
 
 *2026-12-25 17:17｜阮享*
@@ -1134,17 +1152,17 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=70"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1152,7 +1170,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1168,7 +1186,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1176,13 +1194,13 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -1198,17 +1216,17 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094643-4826-6276.png?w=800&ssl=1&quality=70"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094643-4826-6276.png&q=75"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094654-5369-9361.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094654-5369-9361.png&q=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
 
 Noël Set Menu 圣诞套餐 以圣诞鸡尾酒及两款餐前小点开启，包括 Hyogo 牡蛎配 Oscietra 鱼子酱、香槟冰沙和手指青柠，以及黑松露布拉塔奶酪佛卡夏。前菜为北海道扇贝，搭配柚子、青苹果和橄榄油；随后是加拿大龙虾卡布奇诺浓汤。主菜包括香煎巴塔哥尼亚鳕鱼配苏玳甜酒冻，以及干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配鹅肝和红酒酱汁。最后以白巧克力慕斯及肉桂覆盆子果酱椰子开心果圣诞树造型甜点收尾。
 
 The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无花果酱意大利醋鹅肝马卡龙开场。前菜包括北海道扇贝及香煎西班牙红虾，搭配蒜香黄油酱和藏红花酱，随后呈上慢煮鸭肉馅意式饺子汤。主菜为西葫芦卷大西洋比目鱼，搭配柠檬白黄油刺山柑酱；随后香槟雪葩，下一道为干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配香煎鹅肝和红酒酱汁。最后的甜点为黑巧克力球形蛋糕，内含慕斯、覆盆子果酱及榛果糖。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-01-165422-7689-2733.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/document2-page-0001-1964-1601.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75"></div>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
@@ -1220,31 +1238,11 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-25 16:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
 標籤：龙华寺、释慧功和尚、释慧功、祝贺、护法会、市华人佛教僧长、慈德寺、龙华寺慈德寺住持、荣获、国家主席颁授二等劳动勋章
-
-
----
-### 胡志明市统一潮剧团鸣谢启事
-
-*2026-12-24 17:38*
-
-敬启者： 值胡志明市统一潮剧团成立50周年（1976—2026年）之际，经市各少数民族文学艺术协会领导同意，本团于12月16日晚假温莎大酒店举行成立50周年庆典联欢晚宴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_24%2F1798105708198-5222141159660193528-5222141159660193528-56b70a301646a4ad8fd61d7aaa3978e2-7118.jpg&q=15"></div><p align="center"><em>胡志明市统一潮剧团鸣谢启事</em></p>
-
-当晚，承蒙各级领导、社会团体、各会馆、宗祠、艺术团体、各界人士及广大观众拨冗莅临，共襄盛举，使庆典倍添隆重。各热心团体及人士慷慨支持、鼎力相助，本团全体同仁铭感于心。
-
-惟因当晚人多事繁，招待若有不周之处，尚祈各界人士谅宥，谨借报端致以诚挚谢忱。
-
-（排名不分先后，恕乏称呼，如有错漏，敬希指正，容后补志。）
-
-*赠送鲜花单位：市民族与宗教厅、市各少数民族文学艺术协会、市舞台协会、堤岸坊越南祖国阵线委员会、市文体与旅游南方分院、丐冷协天宫理事会。
-
-標籤：潮州义安会馆、陈振炎、张敬明、庄事勇、谢平国、胡志明市统一潮剧团、鸣谢启事、市统一潮剧团、50周年庆典、社会团体
 
 
 ---

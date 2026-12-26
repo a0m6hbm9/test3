@@ -362,7 +362,7 @@
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -546,7 +546,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
@@ -622,7 +622,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -824,7 +824,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
 
 中國上海公布新修訂的出租車 規定 ，首次將計程車與網約車納入同一法規規管，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -834,7 +834,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87bc%2Flive%2F67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
 
 圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -848,7 +848,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
 
 圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
 
@@ -866,7 +866,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 但這次政府施加的壓力巨大，已直接影響市場供需，邢麟舟質疑大規模清退的必要性，並推測整治行動或許與地方財政壓力下的收入考量有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7fa2%2Flive%2Feb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
 
 圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
 
@@ -882,7 +882,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F994f%2Flive%2F26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
 
 圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
 
@@ -898,7 +898,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98f5%2Flive%2F58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
 
 圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
 
@@ -922,7 +922,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海是中國首個將出租車和網約車納入同一法規管理的省市。姚迪預計，類似的措施日後亦會擴展至其他省市。他指出，隨着市場飽和、監管趨嚴，以及自動駕駛技術發展，未來產業容納新進勞工的空間將會越來越小。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba71%2Flive%2Ffc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
 
 圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
 
@@ -1016,7 +1016,7 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
 

@@ -1,3 +1,13 @@
+### Sheikh Hasina to return to Bangladesh on December 28
+
+*2026-12-26 07:09*
+
+Sheikh Hasina's Awami League party announced late Friday that the ousted leader was going to attempt to return to Bangladesh on Monday. There has been several similar announcements in recent days too.
+
+標籤：News
+
+
+---
 ### India News: 8 killed in explosion at illegal Meghalaya coal mine
 
 *2026-12-26 04:56*
@@ -183,16 +193,6 @@ A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to vio
 *2026-12-24 12:56*
 
 A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.
-
-標籤：World
-
-
----
-### Why Japan's LGBTQ+ campaigners see resistance as progress
-
-*2026-12-24 12:55*
-
-Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.
 
 標籤：World
 

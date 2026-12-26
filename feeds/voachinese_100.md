@@ -2,7 +2,7 @@
 
 *2026-12-26 05:29｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/9a9ffb06-27a2-498a-2275-08df5c3da72b_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9a9ffb06-27a2-498a-2275-08df5c3da72b_w250_r1.jpg&q=75"></div>
 
 12月15日，洛克希德·马丁在加州穆古角用海马斯发射了PrSM增量4，首次在真实飞行中完成固体助推器到冲压发动机的接力。这款导弹的目标射程在1000公里以上，约为现役PrSM的两倍，还要能打击海上移动舰艇。 今天我就从这次试射说起，对比PrSM和前代ATACMS在载弹量、射程上的差距，梳理增量1到增量4的升级路线，并介绍洛马、RTX、安杜里尔等5家公司争夺增量4合同的竞争格局与时间表。
 
@@ -18,7 +18,7 @@
 
 *2026-12-26 03:59｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/9ed30b1f-4b1a-42ee-0d7d-08df5c402d69_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9ed30b1f-4b1a-42ee-0d7d-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div>
 
 面对区域安全局势变化，日本正同步增加国防相关支出、强化海上巡防，并提高分摊驻日美军的费用。日本宣布，接下来的五年间，驻日美军的经费分摊，将增加超过五成，创下新高。此外，日本也计划扩大海上保安厅预算。
 
@@ -30,7 +30,7 @@
 
 *2026-12-26 03:35｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8890ae66-6b13-432e-0d7c-08df5c402d69_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌互相指责对方违反圣诞停火协议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8890ae66-6b13-432e-0d7c-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>俄乌互相指责对方违反圣诞停火协议</em></p>
 
 俄乌双方此前同意在节日期间停火，但这项停火安排刚刚开始，双方已经互相指责对方违反协议。与此同时，芬兰表示，该国军方本周击落了一枚进入其领空的俄罗斯巡航导弹。
 
@@ -42,7 +42,7 @@
 
 *2026-12-26 03:00｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4f866369-6133-4400-85dc-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香港贫困及无家可归者冬日生活艰难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4f866369-6133-4400-85dc-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>香港贫困及无家可归者冬日生活艰难</em></p>
 
 慈善机构乐施会2024年发布的报告显示，香港有超过139万人生活在贫困之中，约占全港人口的20%。对于香港许多无家可归和缺乏食物的人来说，冬季尤其难熬。
 

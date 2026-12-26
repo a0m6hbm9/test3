@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T06:36:07+00:00</updated>
+  <updated>2026-12-26T07:06:29+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834</id>
+    <title>Boxing Day rain saves Australia from another probing batting exam</title>
+    <updated>2026-12-26T07:06:29+00:00</updated>
+    <author>
+      <name>Dean Bilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834"/>
+    <summary>Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.</summary>
+    <category term="Cricket"/>
+    <published>2026-12-26T07:06:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770</id>
     <title>Quick hits: The no-ball that never was and an MCG slip 'n' slide</title>
@@ -68,6 +82,17 @@
     <summary>Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.</summary>
     <category term="Sailing"/>
     <published>2026-12-26T05:32:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854</id>
+    <title>SA Police investigate death in custody in Adelaide's west</title>
+    <updated>2026-12-26T04:58:58+00:00</updated>
+    <content type="html"><![CDATA[<p>South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854"/>
+    <summary>South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.</summary>
+    <category term="Police"/>
+    <published>2026-12-26T04:58:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146</id>
@@ -345,16 +370,5 @@
     <summary>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.</summary>
     <category term="Urban Development and Planning"/>
     <published>2026-12-25T21:05:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584</id>
-    <title>Late slip on advertising stickers costs Kings on Christmas Day</title>
-    <updated>2026-12-25T21:00:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584"/>
-    <summary>Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.</summary>
-    <category term="Sport"/>
-    <published>2026-12-25T21:00:55+00:00</published>
   </entry>
 </feed>

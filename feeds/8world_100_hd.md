@@ -1,3 +1,41 @@
+### 【一文看懂】什么是中东呼吸综合征？ 公众如何防范？
+
+*2026-12-26 14:15｜8world*
+
+摘要：中国新疆乌鲁木齐出现三起中东呼吸综合征病例，一名79岁老妇死亡，引发关注。
+
+中东呼吸综合征由中东呼吸综合征冠状病毒引起，常见症状包括发烧、咳嗽和呼吸急促，严重可致肺炎、急性呼吸窘迫甚至死亡。病毒主要与受感染骆驼或受污染骆驼产品有关；人传人罕见，尚无持续社区传播证据。
+
+前往受影响地区者应注意个人卫生，避免接触骆驼、食用生或未煮熟动物产品及非必要到访医疗机构。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+中国新疆维吾尔自治区首府乌鲁木齐出现中东呼吸综合征（MERS）病例，再度引发人们对这种疾病的关注。
+
+中东呼吸综合征如何传播？患者会出现哪些症状？公众又该如何防范？
+
+根据传染病管理局今天（26日）发布的Facebook帖文，中东呼吸综合征是一种由中东呼吸综合征冠状病毒（MERS-CoV）引起的呼吸道疾病。
+
+患者可能没有任何症状，也可能出现轻微或严重的呼吸道症状，甚至死亡。
+
+《8视界新闻网》 早前报道，新疆维吾尔自治区自上个月30日起，陆续发现三名肺炎患者，经检测后于这个月17日确认他们感染中东呼吸综合征，其中一名79岁老妇不幸去世。
+
+中东呼吸综合征冠状病毒可存在于某些种类的骆驼体内，并通过接触受感染的骆驼，或食用及接触受病毒污染的骆驼产品传染给人类。
+
+这些产品包括生骆驼肉、未经巴氏杀菌处理的骆驼奶及骆驼尿液。
+
+当局指出，病毒在人与人之间传播的情况较为罕见，曾在家庭和医疗环境中的密切接触者之间传播，目前没有证据表明存在持续的社区传播。
+
+病情严重的患者可能进一步恶化，发展为肺炎和急性呼吸窘迫综合征（Acute Respiratory Distress Syndrome，简称ARDS），需要接受重症监护。
+
+標籤：一文看懂、中东呼吸综合征、MERS、传染病管理局、CDA
+
+
+---
 ### 马国自动通关系统瘫痪约两小时 已恢复正常运作
 
 *2026-12-26 14:42｜8world*
@@ -84,7 +122,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_7.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_7.png%3Fitok%3DuPCUqgOH&q=75"></div>
 
 马国移民通关系统严重故障，全国关卡大排长龙。（图：Facebook@Yisiang Lee，Facebook@Toh Yew Lye）
 
@@ -126,7 +164,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4211.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4211.jpg%3Fitok%3DCJ4oDP-K&q=75"></div>
 
 交通部长萧振祥出席三个新地铁站的启用仪式。（图：亚洲新闻台/Lim Li Ting）
 
@@ -160,7 +198,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=1200&ssl=1&quality=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -196,7 +234,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.46.59_pm.jpeg%3Fitok%3Dtryxg4qU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.46.59_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 年底物品收集站内堆满了各式各样的物品。（图：公众提供）
 
@@ -206,7 +244,7 @@
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -220,9 +258,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -254,7 +292,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_6.png%3Fitok%3DYIgOoSI3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_6.png?w=1200&ssl=1&quality=75"></div>
 
 日本这个周末预计迎来入冬以来最强的冷空气。（图：日本放送协会NHK）
 
@@ -286,7 +324,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_5.png%3Fitok%3D__Q7oyVe&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_5.png?w=1200&ssl=1&quality=75"></div>
 
 中国一名45岁女子冒用女儿证件出境。（图：羊城晚报）
 
@@ -320,7 +358,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_hero_image_0.jpg%3Fitok%3D7TraO-lx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_hero_image_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 骆建佑在社媒上透露自己即将再次当爸。（图：Instagram/lohkeanyew）
 
@@ -332,7 +370,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 这则贴文附上骆建佑与家人在马来西亚槟城欢度圣诞的照片和视频。在其中一段视频中，他与太太和孩子，站在圣诞树前的暗色轮廓，而太太的孕肚已相当明显。骆建佑在贴文中并未透露，二宝的预产期是何时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_wife.jpg?w=1200&ssl=1&quality=75"></div>
 
 骆建佑太太的孕肚已相当明显。（图：Instagram/lohkeanyew）
 
@@ -360,7 +398,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Ftpe%2520accident%2520edited.jpg%3Fitok%3DiLImmeml&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/tpe%20accident%20edited.jpg?w=1200&ssl=1&quality=75"></div>
 
 涉事德士的车头严重损毁，有拖车到场处理。（图：TikTok/Desiree Oh）
 
@@ -390,7 +428,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_10.36.24_am.jpeg%3Fitok%3Db6lwfXpJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_10.36.24_am.jpeg?w=1200&ssl=1&quality=75"></div>
 
 我国东海岸综合车厂创下吉尼斯世界纪录，成为全球最大的叠层式地铁车厂建筑。（视频截图：Facebook/陆路交通管理局）
 
@@ -405,44 +443,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 早前报道，东海岸综合车厂是全球首座综合车厂，把三座地铁车厂和一座巴士车厂集合在同一地点，可节省44公顷的土地，相当于大约60个足球场的面积。
 
 標籤：东海岸综合车厂、East Coast Integrated Depot、吉尼斯世界纪录、Guinness World Record、陆路交通管理局、Land Transport Authority
-
-
----
-### 美国百万粉丝网红在香港餐厅要求插队 经理拒给特殊待遇
-
-*2026-12-26 10:24｜8world*
-
-摘要：美国网红阿里斯在香港卅二公馆要求凭网红身份优先入座，被餐厅经理拒绝。
-
-经理坚持所有顾客须排队，并要求影响他人的阿里斯离开；他入座后又因拍摄要求邻桌尽快用餐，引发争执。
-
-视频引发网民热议并称赞餐厅坚持原则；餐厅尚未回应，视频是否刻意编排未获证实。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fus.jpg%3Fitok%3Di1q2qzEC&q=75"></div>
-
-美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
-
-一名拥有逾百万名粉丝的美国网红到香港一家知名中餐厅用餐时，试图凭借网红身份要求优先入座，却遭餐厅经理拒绝。相关视频在网上流传后，引发网民热议。但有关视频是否经过刻意编排，尚未获得证实。
-
-香港文汇网报道，美国网红阿里斯（ Aris Yeager ）近日与女友到香港中环知名中餐厅卅二公馆（ Mott 32 ）用餐，发现店外有不少顾客排队等候，便向餐厅经理提出优先入座的要求。
-
-根据网上流传的视频，餐厅经理要求阿里斯按顺序排队，他却指着人龙反问：“你要我排这么长的队？”
-
-餐厅经理表明，所有顾客都必须遵守排队规则，并强调插队的情况不会在香港发生。
-
-阿里斯随后要求见餐厅老板，但经理仍坚持立场，并指他的行为已影响其他顾客，要求他离开。
-
-要求邻桌顾客尽快用餐 再度引发争执阿里斯之后按正常程序进入餐厅用餐，却又因拍摄需要，要求邻桌顾客尽快吃完，以腾出空间，再度引发争执。
-
-据了解，阿里斯在社交媒体平台上拥有超过 147 万名粉丝，以扮演“傲慢欧洲富家公子“的短视频走红网络。
-
-视频曝光后，不少网民赞赏餐厅经理坚持原则，没有因对方的网红身份而给予特殊待遇。
-
-標籤：美国、Hong Kong、餐馆、网红、优先座位
 
 
 ---
@@ -668,44 +668,6 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 
 ---
-### 伦多台有地住宅单位失火 民防部队破门救一人送院
-
-*2026-12-25 23:36｜8world*
-
-摘要：伦多台一间住宅今天傍晚发生火患，消防员破门进入单位展开救援。
-
-住宅二楼公共区域的物品起火，一人获救后送往兀兰医院，起火原因仍在调查中。
-
-民防部队提醒公众注意烹煮及用电安全，切勿让燃烧中的物品无人看管。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FScreenshot%25202026-12-25%2520235718.png%3Fitok%3DrKswPEhO&q=75"></div>
-
-一间住宅在圣诞节傍晚发生火患，民防部队到场后破门冲入屋内，救出了一人并将他送往医院。（图：谷歌地图）
-
-一间住宅在圣诞节傍晚发生火患，民防部队到场后破门冲入屋内，救出了一人并将他送往医院。
-
-新加坡民防部队答复《8视界新闻网》询问时表示，今天（25日）傍晚约6点50分接获火患通报，指伦多台（Lentor Terrace）一个住宅单位失火。
-
-消防员抵达现场后破门进入失火单位，发现住宅二楼客厅的物品起火，随后使用一支水枪将火扑灭。
-
-“消防员从单位内救出一人，并将伤者送往兀兰医院。”
-
-民防部队指出，住宅火患的三大起因分别是无人看管的烹煮活动、电气火患，以及无人看管的点燃物品。
-
-当局提醒公众，烹煮食物时切勿离开而无人看管，并应定期清理炉灶、抽油烟机和烤箱上的油垢。
-
-公众也应避免电源插座负荷过重，或在无人看管的情况下让电子设备充电过夜。
-
-此外，点燃的香枝和香烟等物品不应无人看管，并且必须在彻底熄灭后才丢弃。
-
-標籤：火患、fire、新加坡民防部队、SCDF
-
-
----
 ### 印尼林贾尼火山明年元旦起暂停登山活动三个月
 
 *2026-12-26 10:35｜8world*
@@ -720,7 +682,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_3.png?w=1200&ssl=1&quality=75"></div>
 
 印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
 
@@ -1042,7 +1004,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_4.png%3Fitok%3Dv5Ipn_v2&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
 
 罗马天主教教宗良十四世呼吁唤醒世人的良知，并对乌克兰、卡萨和苏丹儿童在战火中所承受的苦难表示痛心。
 
@@ -1072,7 +1034,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_2.png%3Fitok%3Dg8008Zbz&q=75"></div>
 
 美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
 
@@ -1208,7 +1170,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F22%2F7.jpg%3Fitok%3DgtRFpoZ7&q=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/22/7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
 
 俄罗斯总统普京签署总统令，明年将征召28万6000名公民义务参军，比今年增加2万5000人，增幅达一成。
 
@@ -1238,7 +1200,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012.png%3Fitok%3DC2eUiz47&q=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
 
 伊朗将澳大利亚海军列为“恐怖组织”，以报复澳洲将伊朗革命卫队列为“恐怖主义国家赞助者”。
 
@@ -1266,7 +1228,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3Df2RauIS7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012_0.png?w=1200&ssl=1&quality=75"></div>
 
 俄罗斯和乌克兰首轮停火结束，基辅随即传出爆炸声。（图：法新社）
 
@@ -1379,6 +1341,44 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 乌克兰总统泽连斯基也说，美国已启动机制，监督停火协议的执行情况，乌方将向美方提交俄军违反协议的证据，并要求美方同俄罗斯沟通，确保停火协议得到全面落实。
 
 標籤：乌克兰危机、俄罗斯、乌克兰、停火协议
+
+
+---
+### 美国百万粉丝网红在香港餐厅要求插队 经理拒给特殊待遇
+
+*2026-12-26 10:24｜8world*
+
+摘要：美国网红阿里斯在香港卅二公馆要求凭网红身份优先入座，被餐厅经理拒绝。
+
+经理坚持所有顾客须排队，并要求影响他人的阿里斯离开；他入座后又因拍摄要求邻桌尽快用餐，引发争执。
+
+视频引发网民热议并称赞餐厅坚持原则；餐厅尚未回应，视频是否刻意编排未获证实。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/us.jpg?w=1200&ssl=1&quality=75"></div>
+
+美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
+
+一名拥有逾百万名粉丝的美国网红到香港一家知名中餐厅用餐时，试图凭借网红身份要求优先入座，却遭餐厅经理拒绝。相关视频在网上流传后，引发网民热议。但有关视频是否经过刻意编排，尚未获得证实。
+
+香港文汇网报道，美国网红阿里斯（ Aris Yeager ）近日与女友到香港中环知名中餐厅卅二公馆（ Mott 32 ）用餐，发现店外有不少顾客排队等候，便向餐厅经理提出优先入座的要求。
+
+根据网上流传的视频，餐厅经理要求阿里斯按顺序排队，他却指着人龙反问：“你要我排这么长的队？”
+
+餐厅经理表明，所有顾客都必须遵守排队规则，并强调插队的情况不会在香港发生。
+
+阿里斯随后要求见餐厅老板，但经理仍坚持立场，并指他的行为已影响其他顾客，要求他离开。
+
+要求邻桌顾客尽快用餐 再度引发争执阿里斯之后按正常程序进入餐厅用餐，却又因拍摄需要，要求邻桌顾客尽快吃完，以腾出空间，再度引发争执。
+
+据了解，阿里斯在社交媒体平台上拥有超过 147 万名粉丝，以扮演“傲慢欧洲富家公子“的短视频走红网络。
+
+视频曝光后，不少网民赞赏餐厅经理坚持原则，没有因对方的网红身份而给予特殊待遇。
+
+標籤：美国、Hong Kong、餐馆、网红、优先座位
 
 
 ---
@@ -2302,8 +2302,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Suvarnabhumi Airport FB）
@@ -2341,8 +2339,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 （综合讯） 台湾女星徐若瑄2023年宣布与新加坡海运富商李云峰结束9年婚姻，两人育有一子Dalton。离婚后的她一边忙于演艺事业，一边陪伴儿子成长。
 
@@ -2440,8 +2436,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：陈祎婷）</em></p>
@@ -2510,8 +2504,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_lingzhen.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）81岁马来西亚 资深华语歌手凌震确诊第4期肺癌，体重骤减11kg。尽管饱受病痛折磨，他仍保持乐观心态，积极寻求治疗。
@@ -2552,8 +2544,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_langlang.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯） 国际钢琴大师郎朗24日晚在台北国家音乐厅举行独奏会，原是一场备受乐迷期待的音乐盛事，岂料演出期间观众席杂音不断，不仅有人交谈、打呼、擤鼻涕，甚至有人剔牙、喝饮料，现场还传出手机铃声及闹钟声，让不少乐迷大感不满，更有观众在中场休息时提前离场。
@@ -2578,6 +2568,56 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 
 ---
+### “评分最高中国微短剧”排行榜出炉，AI剧10强占7席
+
+*2026-12-26 14:53｜vibes by 8world*
+
+摘要：豆瓣首设2026年“评分最高大陆微短剧”榜，AI微短剧拿下10强中的7席，并包办前5名，成为榜单最大焦点。
+
+《归墟》与《nova：新星》同获8.3分，分列第1、第2；《持械入宋：第一季》《备用联系人》《砚边青梅》紧随其后。
+
+仅3部真人微短剧入榜，《爱我万岁》以7.7分排第6，为真人作品最高；《一家三口在同班》《女相师》也进入前10。
+
+入榜AI作品中，《归墟》和《砚边青梅》由创作者独立完成，反映AI正为个人微短剧制作带来更多可能。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div>
+
+AI短剧《持械入宋》、《被裁掉的女孩》（图：互联网）
+
+（综合讯） AI短剧来势汹汹！中国知名影视评分网站“豆瓣”近日公布2026年度电影及电视剧榜单，今年更首度增设“评分最高大陆微短剧”排行榜。值得关注的是，打入10强的作品中，竟有多达7部是AI微短剧，更强势包办前5名，仅有3部真人微短剧入榜，引发网民热议。
+
+根据豆瓣公布的榜单，由创作者“泫九”独立打造的末日科幻短剧《归墟》以8.3分夺冠；由展境文化出品，融合重生复仇、女团选秀及原创音乐等元素的《nova：新星》，同样以8.3分位居第2。
+
+由全素人团队打造的穿越题材作品《持械入宋：第一季》及15人制作团队“月下书屋”打造的爱情短剧《备用联系人》，分别以8.2分拿下第3及第4名。
+
+网络小说作家晚晚独自将自己的小说改编成穿越历史爱情剧《砚边青梅》，则以8.1分位居第5。
+
+此外，排名第7的《被裁掉的女孩》及第10的《日薪一万，我在博物馆值夜班》同样是AI微短剧。
+
+值得一提的是，7部入榜的AI微短剧中，《归墟》及《砚边青梅》均由创作者独立完成，也就是中国网民俗称的“手搓”作品，展现AI技术为个人影视创作带来的新可能。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama_2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>短剧女王韩雨彤主演的《爱我万岁》。</em></p>
+
+面对AI微短剧强势崛起，今年仅有3部真人微短剧跻身10强。
+
+由韩雨彤主演的《爱我万岁》以7.7分排名第6，成为今年豆瓣评分最高的真人微短剧；王小亿、王译磊及张翅主演的《一家三口在同班》排名第8，孟娜主演的《女相师》则位居第9。
+
+曾推出多部热门短剧的制作公司“听花岛”也通过官方微博发文，开心表示：“又给真人短剧争气了！”
+
+制作公司指出，3部入榜的真人微短剧中，旗下作品《爱我万岁》及《女相师》便占据两席，并预告《女相师2》将于2027年1月上线，《家里家外3》也已于今年12月开拍，向剧迷喊话：“2027我们新故事见！”
+
+標籤：微短剧、microdrama、AI microdrama、AI短剧
+
+
+---
 ### 林梅娇迎来63岁生日，黄暄婷安排酒店度假暖心庆生
 
 *2026-12-26 14:12｜陈祎婷*
@@ -2595,8 +2635,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -2644,8 +2682,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯） 62岁香港艺人张达明2011年确诊第3期鼻咽癌，虽然成功抗癌，却因化疗副作用导致体内重金属铂含量一度超标63倍，留下四肢麻痹、肌肉萎缩等后遗症。
@@ -2678,40 +2714,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 
 ---
-### 33岁女星平安夜惊传遇害，凶手犯案动机成谜！
-
-*2026-12-25 18:45｜vibes by 8world*
-
-摘要：33岁南非实境秀女星、时尚网红Sbahle Mpisane于12月24日惊传遇害，遗体在约翰尼斯堡Brixton一处非正式聚落附近被发现。
-
-法医初步确认Sbahle Mpisane死于利器刺伤，并非枪击；警方暂未确定案发地点，仍在厘清是否涉及移尸弃置。
-
-警方已约谈一名关键关系人，但尚未逮捕任何人；案件现由豪登省政治谋杀专案小组主导调查，犯案动机未明。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_sbahle_mpisane_01.jpg%3Fitok%3Dv_qSFBMM&q=75"></div>
-
-（综合讯）33岁南非实境秀女星、知名时尚网红Sbahle Mpisane昨天（24日）惊传遇害，遗体在约翰尼斯堡一处非正式聚落附近被发现，警方初步确认她是遭利器刺杀身亡。由于案情疑点重重，警方已约谈一名关键关系人，并交由豪登省政治谋杀专案小组（PKTT）接手，实际犯案动机及经过仍待厘清。
-
-根据南非媒体“eNCA”报道，Sbahle Mpisane的遗体于当地时间12月24日清晨，在约翰尼斯堡布里克斯顿（Brixton）斯洛沃非正式聚落附近被发现，当时一名准备上班的路人发现异状后通报警方。
-
-警方副局长Fred Kekana证实，法医初步检查发现她并非遭枪击，而是被利器刺伤，目前也无法确认Sbahle Mpisane是在现场遇害，还是遭人移置弃尸。
-
-警方已针对一名与案件有关的关键关系人进行讯问，但截至今天尚未宣布逮捕任何人，犯案动机也仍不明。由于案件可能涉及更复杂的因素，调查已交由豪登省政治谋杀专案小组主导，并由鉴定人员及犯罪情报单位协助追查。
-
-標籤：Sbahle Mpisane
-
-
----
 ### 澳门猪扒包变新加坡味！Cloudfields携手Champion Bolo Bun， 咖啡排骨夹菠萝包2027年1月11日开卖
 
 *2026-12-22 09:41｜吴淑慧*
@@ -2731,8 +2733,6 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2779,8 +2779,6 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2833,8 +2831,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2908,8 +2904,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -2941,8 +2935,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=1200&ssl=1&quality=75"></div>
 
@@ -3004,8 +2996,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
@@ -3058,8 +3048,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
@@ -3102,11 +3090,9 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -3116,7 +3102,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=1200&ssl=1&quality=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -3144,9 +3130,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -3178,9 +3162,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3210,11 +3192,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
 海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
 
@@ -3222,7 +3202,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png?w=1200&ssl=1&quality=75"></div>
 
 这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
 
@@ -3234,11 +3214,11 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
 
 海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
 
 海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
 
@@ -3268,11 +3248,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：People People Brewing Co.）
 
@@ -3282,7 +3260,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：People People Brewing Co.）
 
@@ -3317,8 +3295,6 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -3377,8 +3353,6 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3460,8 +3434,6 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
@@ -3504,25 +3476,23 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming1a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=75"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
 
 香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
 
@@ -3572,19 +3542,17 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=75"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
 
 这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
 
@@ -3594,31 +3562,31 @@ HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用�
 
 来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=75"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=75"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills08.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills07.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills09.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills12.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
 
 今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
 
@@ -3658,11 +3626,9 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_rts-link-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
 
@@ -3694,11 +3660,9 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
 
 在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
 
@@ -3710,7 +3674,7 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 “这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
 
@@ -3726,7 +3690,7 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_ivylee_03.jpg?w=1200&ssl=1&quality=75"></div>
 
 艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
 

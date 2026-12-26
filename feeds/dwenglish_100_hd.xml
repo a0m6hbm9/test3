@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T04:56:00+00:00</updated>
+  <updated>2026-12-26T07:09:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/sheikh-hasina-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sheikh Hasina to return to Bangladesh on December 28</title>
+    <updated>2026-12-26T07:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Sheikh Hasina's Awami League party announced late Friday that the ousted leader was going to attempt to return to Bangladesh on Monday. There has been several similar announcements in recent days too.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sheikh-hasina-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Sheikh Hasina's Awami League party announced late Friday that the ousted leader was going to attempt to return to Bangladesh on Monday. There has been several similar announcements in recent days too.</summary>
+    <category term="News"/>
+    <published>2026-12-26T07:09:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf</id>
     <title>India News: 8 killed in explosion at illegal Meghalaya coal mine</title>
@@ -218,17 +229,6 @@
     <summary>A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.</summary>
     <category term="World"/>
     <published>2026-12-24T12:56:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf</id>
-    <title>Why Japan's LGBTQ+ campaigners see resistance as progress</title>
-    <updated>2026-12-24T12:55:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.
-</p>]]></content>
-    <link href="https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.</summary>
-    <category term="World"/>
-    <published>2026-12-24T12:55:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf</id>

@@ -180,9 +180,9 @@ Japan said on Friday that the personal data of around 300,000 people may have be
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882843_1_20261225171224.jpg&q=75"></div>
 
-Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees. Photo: RTHK
+Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees. Photo: RTHK
 
-The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than yesterday. People have been advised to brace for stronger winds from the north as the weather turns colder. Minimum temperatures over urban areas in the morning and at night tomorrow will be around 11 degrees with severe cold over parts of the New Territories and on high ground. On Sunday, the urban minimum is forecast to fall to about nine degrees. The warning marks the city's third cold-weather alert this winter with the weather agency urging the public to prepare for the chill ahead. "People are advised to put on warm clothes and ensure adequate indoor ventilation," the weather forecaster said. Temperatures are expected to rebound by the middle of next week, with highs forecast to reach 23 degrees.
+The observatory issued a cold-weather warning at 4.20pm on Friday as a strong winter monsoon held sway over the coast of Guangdong and temperatures dropped by eight to 10 degrees Celsius lower than the day before. People have been advised to brace for stronger winds from the north as the weather turns colder. Minimum temperatures over urban areas in the morning and at night on Saturday will be around 11 degrees with severe cold over parts of the New Territories and on high ground. On Sunday, the urban minimum is forecast to fall to about nine degrees. The warning marks the city's third cold-weather alert this winter with the weather agency urging the public to prepare for the chill ahead. "People are advised to put on warm clothes and ensure adequate indoor ventilation," the weather forecaster said. Temperatures are expected to rebound by the middle of next week, with highs forecast to reach 23 degrees.
 
 
 ---
@@ -190,7 +190,7 @@ The observatory issued a cold-weather warning at 4.20pm on Friday as a strong wi
 
 *2026-12-25 16:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882835_1_20261225162009.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882835_2_20261226151638.jpg?w=800&ssl=1&quality=75"></div>
 
 The Shenzhen Component Index ended 168 points, or 1.6 percent, down at 10,310 on Friday. File photo: RTHK
 
@@ -204,9 +204,9 @@ Chinese mainland blue chips fell on Friday and lost 2.2 percent for the week –
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882834_1_20261225161539.jpg&q=75"></div>
 
-John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook.
+John Lee hosts a Christmas party for families from a childcare centre at Government House. Photo courtesy of the Chief Executive’s Facebook
 
-To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network. In a Facebook post, Lee mentioned that he had earlier invited families from a childcare centre, alongside Strive and Rise Alumni Club mentees and mentors, to celebrate the holiday at Government House. As they made decorations together, parents told Lee that the government-funded daycare centre helps to look after their children during work hours, giving them peace of mind. Lee said that as Chief Executive, a father and grandfather, he understands the challenges of balancing work and parenting. He pledged stronger childcare and youth support, citing Policy Address plans to expand childcare places, regularise after-school care, and to launch a global youth talent exchange base. Lee encouraged people to take a break from their busy schedules to enjoy the holiday with family. “It’s Christmas – everyone wants to have a warm and happy holiday, and it’s wonderful seeing the children,” he said. “Children are our future, and I’m glad to see they are all so energetic.”
+To mark Christmas, Chief Executive John Lee said on Friday that the government will continue to work with all sectors of society to build a better childcare and youth support network. In a Facebook post, Lee mentioned that he had earlier invited families from a childcare centre, alongside Strive and Rise Alumni Club mentees and mentors, to celebrate the holiday at Government House. As they made decorations together, parents told Lee that the government-funded daycare centre helps to look after their children during work hours, giving them peace of mind. Lee said that as chief executive, a father and grandfather, he understands the challenges of balancing work and parenting. He pledged stronger childcare and youth support, citing Policy Address plans to expand childcare places, regularise after-school care, and to launch a global youth talent exchange base. Lee encouraged people to take a break from their busy schedules to enjoy the holiday with family. “It’s Christmas – everyone wants to have a warm and happy holiday, and it’s wonderful seeing the children,” he said. “Children are our future, and I’m glad to see they are all so energetic.”
 
 
 ---

@@ -1,3 +1,41 @@
+### 【一文看懂】什么是中东呼吸综合征？ 公众如何防范？
+
+*2026-12-26 14:15｜8world*
+
+摘要：中国新疆乌鲁木齐出现三起中东呼吸综合征病例，一名79岁老妇死亡，引发关注。
+
+中东呼吸综合征由中东呼吸综合征冠状病毒引起，常见症状包括发烧、咳嗽和呼吸急促，严重可致肺炎、急性呼吸窘迫甚至死亡。病毒主要与受感染骆驼或受污染骆驼产品有关；人传人罕见，尚无持续社区传播证据。
+
+前往受影响地区者应注意个人卫生，避免接触骆驼、食用生或未煮熟动物产品及非必要到访医疗机构。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+中国新疆维吾尔自治区首府乌鲁木齐出现中东呼吸综合征（MERS）病例，再度引发人们对这种疾病的关注。
+
+中东呼吸综合征如何传播？患者会出现哪些症状？公众又该如何防范？
+
+根据传染病管理局今天（26日）发布的Facebook帖文，中东呼吸综合征是一种由中东呼吸综合征冠状病毒（MERS-CoV）引起的呼吸道疾病。
+
+患者可能没有任何症状，也可能出现轻微或严重的呼吸道症状，甚至死亡。
+
+《8视界新闻网》 早前报道，新疆维吾尔自治区自上个月30日起，陆续发现三名肺炎患者，经检测后于这个月17日确认他们感染中东呼吸综合征，其中一名79岁老妇不幸去世。
+
+中东呼吸综合征冠状病毒可存在于某些种类的骆驼体内，并通过接触受感染的骆驼，或食用及接触受病毒污染的骆驼产品传染给人类。
+
+这些产品包括生骆驼肉、未经巴氏杀菌处理的骆驼奶及骆驼尿液。
+
+当局指出，病毒在人与人之间传播的情况较为罕见，曾在家庭和医疗环境中的密切接触者之间传播，目前没有证据表明存在持续的社区传播。
+
+病情严重的患者可能进一步恶化，发展为肺炎和急性呼吸窘迫综合征（Acute Respiratory Distress Syndrome，简称ARDS），需要接受重症监护。
+
+標籤：一文看懂、中东呼吸综合征、MERS、传染病管理局、CDA
+
+
+---
 ### 马国自动通关系统瘫痪约两小时 已恢复正常运作
 
 *2026-12-26 14:42｜8world*
@@ -84,7 +122,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_7.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_7.png%3Fitok%3DuPCUqgOH&q=75"></div>
 
 马国移民通关系统严重故障，全国关卡大排长龙。（图：Facebook@Yisiang Lee，Facebook@Toh Yew Lye）
 
@@ -126,7 +164,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4211.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4211.jpg%3Fitok%3DCJ4oDP-K&q=75"></div>
 
 交通部长萧振祥出席三个新地铁站的启用仪式。（图：亚洲新闻台/Lim Li Ting）
 
@@ -160,7 +198,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=1200&ssl=1&quality=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -196,7 +234,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.46.59_pm.jpeg%3Fitok%3Dtryxg4qU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.46.59_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 年底物品收集站内堆满了各式各样的物品。（图：公众提供）
 
@@ -206,7 +244,7 @@
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -220,9 +258,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -254,7 +292,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_6.png%3Fitok%3DYIgOoSI3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_6.png?w=1200&ssl=1&quality=75"></div>
 
 日本这个周末预计迎来入冬以来最强的冷空气。（图：日本放送协会NHK）
 
@@ -286,7 +324,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_5.png%3Fitok%3D__Q7oyVe&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_5.png?w=1200&ssl=1&quality=75"></div>
 
 中国一名45岁女子冒用女儿证件出境。（图：羊城晚报）
 
@@ -320,7 +358,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_hero_image_0.jpg%3Fitok%3D7TraO-lx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_hero_image_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 骆建佑在社媒上透露自己即将再次当爸。（图：Instagram/lohkeanyew）
 
@@ -332,7 +370,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 这则贴文附上骆建佑与家人在马来西亚槟城欢度圣诞的照片和视频。在其中一段视频中，他与太太和孩子，站在圣诞树前的暗色轮廓，而太太的孕肚已相当明显。骆建佑在贴文中并未透露，二宝的预产期是何时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_wife.jpg?w=1200&ssl=1&quality=75"></div>
 
 骆建佑太太的孕肚已相当明显。（图：Instagram/lohkeanyew）
 
@@ -360,7 +398,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Ftpe%2520accident%2520edited.jpg%3Fitok%3DiLImmeml&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/tpe%20accident%20edited.jpg?w=1200&ssl=1&quality=75"></div>
 
 涉事德士的车头严重损毁，有拖车到场处理。（图：TikTok/Desiree Oh）
 
@@ -390,7 +428,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_10.36.24_am.jpeg%3Fitok%3Db6lwfXpJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_10.36.24_am.jpeg?w=1200&ssl=1&quality=75"></div>
 
 我国东海岸综合车厂创下吉尼斯世界纪录，成为全球最大的叠层式地铁车厂建筑。（视频截图：Facebook/陆路交通管理局）
 
@@ -405,44 +443,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 早前报道，东海岸综合车厂是全球首座综合车厂，把三座地铁车厂和一座巴士车厂集合在同一地点，可节省44公顷的土地，相当于大约60个足球场的面积。
 
 標籤：东海岸综合车厂、East Coast Integrated Depot、吉尼斯世界纪录、Guinness World Record、陆路交通管理局、Land Transport Authority
-
-
----
-### 美国百万粉丝网红在香港餐厅要求插队 经理拒给特殊待遇
-
-*2026-12-26 10:24｜8world*
-
-摘要：美国网红阿里斯在香港卅二公馆要求凭网红身份优先入座，被餐厅经理拒绝。
-
-经理坚持所有顾客须排队，并要求影响他人的阿里斯离开；他入座后又因拍摄要求邻桌尽快用餐，引发争执。
-
-视频引发网民热议并称赞餐厅坚持原则；餐厅尚未回应，视频是否刻意编排未获证实。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fus.jpg%3Fitok%3Di1q2qzEC&q=75"></div>
-
-美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
-
-一名拥有逾百万名粉丝的美国网红到香港一家知名中餐厅用餐时，试图凭借网红身份要求优先入座，却遭餐厅经理拒绝。相关视频在网上流传后，引发网民热议。但有关视频是否经过刻意编排，尚未获得证实。
-
-香港文汇网报道，美国网红阿里斯（ Aris Yeager ）近日与女友到香港中环知名中餐厅卅二公馆（ Mott 32 ）用餐，发现店外有不少顾客排队等候，便向餐厅经理提出优先入座的要求。
-
-根据网上流传的视频，餐厅经理要求阿里斯按顺序排队，他却指着人龙反问：“你要我排这么长的队？”
-
-餐厅经理表明，所有顾客都必须遵守排队规则，并强调插队的情况不会在香港发生。
-
-阿里斯随后要求见餐厅老板，但经理仍坚持立场，并指他的行为已影响其他顾客，要求他离开。
-
-要求邻桌顾客尽快用餐 再度引发争执阿里斯之后按正常程序进入餐厅用餐，却又因拍摄需要，要求邻桌顾客尽快吃完，以腾出空间，再度引发争执。
-
-据了解，阿里斯在社交媒体平台上拥有超过 147 万名粉丝，以扮演“傲慢欧洲富家公子“的短视频走红网络。
-
-视频曝光后，不少网民赞赏餐厅经理坚持原则，没有因对方的网红身份而给予特殊待遇。
-
-標籤：美国、Hong Kong、餐馆、网红、优先座位
 
 
 ---
@@ -668,44 +668,6 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 
 ---
-### 伦多台有地住宅单位失火 民防部队破门救一人送院
-
-*2026-12-25 23:36｜8world*
-
-摘要：伦多台一间住宅今天傍晚发生火患，消防员破门进入单位展开救援。
-
-住宅二楼公共区域的物品起火，一人获救后送往兀兰医院，起火原因仍在调查中。
-
-民防部队提醒公众注意烹煮及用电安全，切勿让燃烧中的物品无人看管。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FScreenshot%25202026-12-25%2520235718.png%3Fitok%3DrKswPEhO&q=75"></div>
-
-一间住宅在圣诞节傍晚发生火患，民防部队到场后破门冲入屋内，救出了一人并将他送往医院。（图：谷歌地图）
-
-一间住宅在圣诞节傍晚发生火患，民防部队到场后破门冲入屋内，救出了一人并将他送往医院。
-
-新加坡民防部队答复《8视界新闻网》询问时表示，今天（25日）傍晚约6点50分接获火患通报，指伦多台（Lentor Terrace）一个住宅单位失火。
-
-消防员抵达现场后破门进入失火单位，发现住宅二楼客厅的物品起火，随后使用一支水枪将火扑灭。
-
-“消防员从单位内救出一人，并将伤者送往兀兰医院。”
-
-民防部队指出，住宅火患的三大起因分别是无人看管的烹煮活动、电气火患，以及无人看管的点燃物品。
-
-当局提醒公众，烹煮食物时切勿离开而无人看管，并应定期清理炉灶、抽油烟机和烤箱上的油垢。
-
-公众也应避免电源插座负荷过重，或在无人看管的情况下让电子设备充电过夜。
-
-此外，点燃的香枝和香烟等物品不应无人看管，并且必须在彻底熄灭后才丢弃。
-
-標籤：火患、fire、新加坡民防部队、SCDF
-
-
----
 ### 印尼林贾尼火山明年元旦起暂停登山活动三个月
 
 *2026-12-26 10:35｜8world*
@@ -720,7 +682,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_3.png?w=1200&ssl=1&quality=75"></div>
 
 印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
 
@@ -1042,7 +1004,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_4.png%3Fitok%3Dv5Ipn_v2&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_4.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
 
 罗马天主教教宗良十四世呼吁唤醒世人的良知，并对乌克兰、卡萨和苏丹儿童在战火中所承受的苦难表示痛心。
 
@@ -1072,7 +1034,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_2.png%3Fitok%3Dg8008Zbz&q=75"></div>
 
 美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
 
@@ -1208,7 +1170,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F22%2F7.jpg%3Fitok%3DgtRFpoZ7&q=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/22/7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
 
 俄罗斯总统普京签署总统令，明年将征召28万6000名公民义务参军，比今年增加2万5000人，增幅达一成。
 
@@ -1238,7 +1200,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012.png%3Fitok%3DC2eUiz47&q=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
 
 伊朗将澳大利亚海军列为“恐怖组织”，以报复澳洲将伊朗革命卫队列为“恐怖主义国家赞助者”。
 
@@ -1266,7 +1228,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3Df2RauIS7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012_0.png?w=1200&ssl=1&quality=75"></div>
 
 俄罗斯和乌克兰首轮停火结束，基辅随即传出爆炸声。（图：法新社）
 
@@ -1379,6 +1341,44 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 乌克兰总统泽连斯基也说，美国已启动机制，监督停火协议的执行情况，乌方将向美方提交俄军违反协议的证据，并要求美方同俄罗斯沟通，确保停火协议得到全面落实。
 
 標籤：乌克兰危机、俄罗斯、乌克兰、停火协议
+
+
+---
+### 美国百万粉丝网红在香港餐厅要求插队 经理拒给特殊待遇
+
+*2026-12-26 10:24｜8world*
+
+摘要：美国网红阿里斯在香港卅二公馆要求凭网红身份优先入座，被餐厅经理拒绝。
+
+经理坚持所有顾客须排队，并要求影响他人的阿里斯离开；他入座后又因拍摄要求邻桌尽快用餐，引发争执。
+
+视频引发网民热议并称赞餐厅坚持原则；餐厅尚未回应，视频是否刻意编排未获证实。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/us.jpg?w=1200&ssl=1&quality=75"></div>
+
+美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
+
+一名拥有逾百万名粉丝的美国网红到香港一家知名中餐厅用餐时，试图凭借网红身份要求优先入座，却遭餐厅经理拒绝。相关视频在网上流传后，引发网民热议。但有关视频是否经过刻意编排，尚未获得证实。
+
+香港文汇网报道，美国网红阿里斯（ Aris Yeager ）近日与女友到香港中环知名中餐厅卅二公馆（ Mott 32 ）用餐，发现店外有不少顾客排队等候，便向餐厅经理提出优先入座的要求。
+
+根据网上流传的视频，餐厅经理要求阿里斯按顺序排队，他却指着人龙反问：“你要我排这么长的队？”
+
+餐厅经理表明，所有顾客都必须遵守排队规则，并强调插队的情况不会在香港发生。
+
+阿里斯随后要求见餐厅老板，但经理仍坚持立场，并指他的行为已影响其他顾客，要求他离开。
+
+要求邻桌顾客尽快用餐 再度引发争执阿里斯之后按正常程序进入餐厅用餐，却又因拍摄需要，要求邻桌顾客尽快吃完，以腾出空间，再度引发争执。
+
+据了解，阿里斯在社交媒体平台上拥有超过 147 万名粉丝，以扮演“傲慢欧洲富家公子“的短视频走红网络。
+
+视频曝光后，不少网民赞赏餐厅经理坚持原则，没有因对方的网红身份而给予特殊待遇。
+
+標籤：美国、Hong Kong、餐馆、网红、优先座位
 
 
 ---

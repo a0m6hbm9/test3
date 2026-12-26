@@ -1,8 +1,72 @@
+### 塞爾維亞總統大熱門稱爆炸原因不明 歸咎俄為時過早
+
+*2026-12-26 15:16｜沈鎮江*
+
+[Rti央廣新聞] 路透社報導，外界普遍看好將當選塞爾維亞總統的化學教授賽契奇（Radomir Saicic）25日表示，炸藥工廠爆...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/71e8d614-a8ad-49d3-9b76-999917d22c08.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>外界普遍看好將當選塞爾維亞總統的化學教授賽契奇(Radomir Saicic)表示，炸藥工廠爆炸事件原因不明，現在歸咎俄羅斯為時過早。</em></p>
+
+路透社報導，外界普遍看好將當選塞爾維亞總統的化學教授賽契奇（Radomir Saicic）25日表示，炸藥工廠爆炸事件原因不明，現在歸咎俄羅斯為時過早。
+
+報導說，塞爾維亞首都貝爾格勒（Belgrade）郊外一座炸藥工廠12日發生連環爆炸，震撼全國。這起事件造成20人喪生，摧毀當地城鎮大片區域。這座工廠是歐洲僅存的三硝基甲苯（TNT，俗稱黃色炸藥）工廠之一，塞爾維亞有關當局尚未公開說明爆炸原因。
+
+「紐約時報」19日報導，美國情報界評估認為幕後主使是俄羅斯軍事情報局（GRU）。俄國則否認涉案。
+
+賽契奇在紐時報導後首次公開評論爆炸原因。他在貝爾格勒接受路透社訪問時說：「鑑於這場災難的規模，在原因都還不明的情況下就揣測誰是罪魁禍首，既不負責任也流於膚淺，我甚至會說不道德。」
+
+賽契奇任教於貝爾格勒大學（Belgrade University），是「學生名單」（Students List）推出的總統候選人。這個由學者與社運人士組成、成員背景多元的團體在10月國會選舉中取得壓倒性勝利。
+
+外界普遍預測賽契奇將於本月27日總統大選勝出，接替武契奇（Aleksandar Vucic）執政。武契奇先前辭去總統職務，尋求再任總理，但所屬政黨在10月選舉落敗，結束他以總統與總理身分掌權逾10年的局面。
+
+塞爾維亞是歐洲聯盟（EU）候選會員國，歷來與俄羅斯關係密切，長久以來審慎拿捏與雙方的關係。
+
+賽契奇表示，若證實有外國勢力涉入，將嚴重損害塞爾維亞與該國的關係，但任何這類結論都必須等待調查結果。
+
+他說：「在調查程序完成、釐清來龍去脈以及責任歸屬之前，我真的不想多說。」
+
+賽契奇也表示期望塞爾維亞將在他5年任期內朝加入歐盟取得重大進展，否則他會認為自己未能達成任內目標。
+
+塞爾維亞加入歐盟的進程停滯不前，原因包括法治不彰、與前自治省科索沃（Kosovo）的問題懸而未決，以及拒絕對俄羅斯實施制裁。
+
+賽契奇表示，塞爾維亞將支持烏克蘭領土完整，但「學生名單」已表明將避免採取制裁措施。
+
+賽契奇將在總統大選對上即將卸任的內政部長達契奇（Ivica Dacic）以及商人卡里契（Bogoljub Karic），外界認為達契奇和卡里契勝算都不大。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 宜蘭太平山飄冰霰 吸引逾4200人欣賞銀白世界
+
+*2026-12-26 15:04｜張緒華*
+
+[Rti央廣新聞] 受寒流來襲影響，海拔1900多公尺的太平山國家森林遊樂區，今天(26日)清晨起降下冰霰，吸引逾4200人入山...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000033.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>受寒流來襲影響，太平山國家森林遊樂區26日降下冰霰，不少遊客入山並搭乘園區蹦蹦車，欣賞難得的銀白美景。</em></p>
+
+受寒流來襲影響，海拔1900多公尺的太平山國家森林遊樂區，今天(26日)清晨起降下冰霰，吸引逾4200人入山欣賞難得的銀白美景。
+
+寒流發威，全台各地氣溫偏低，位在宜蘭縣的太平山國家森林遊樂區，清晨溫度降到攝氏零度，並在清晨6時到上午10時降下冰霰，園區地表如灑下糖霜，一片雪白。
+
+農業部林業及自然保育署宜蘭分署表示，園區在清晨6時開園之前，就有許多遊客開車在售票口排隊等待。截至中午已有4200多名遊客入園。
+
+宜蘭分署指出，依交通部中央氣象署預報，太平山國家森林遊樂區明天(27日)仍將持續低溫。考量今天午後至入夜前氣溫可能進一步下降，且山區易起霧、視線不佳，為維護遊客及行車安全，循往例在午後實施交通管制。
+
+宜蘭分署表示，自今天下午2時起，一日遊的遊客僅開放至遊樂區山下的鳩之澤；往更高海拔的太平山莊及翠峰湖方向，僅限住宿遊客通行。
+
+另外，宜蘭分署呼籲，今晚太平山莊的住房早已客滿，基於安全考量，請一日遊的遊客在天黑前盡早下山，切勿車宿過夜。明天開園前，園方將進行道路安全巡檢，視實際路況機動調整開園時間，並公布道路通行管制措施。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 聖嬰現象豪雨洪災 厄瓜多土石流至少17人罹難
 
 *2026-12-26 14:55｜李昱葳*
 
 [Rti央廣新聞] 厄瓜多基礎建設部長盧克（Roberto Luque）25日表示，該國北部因豪雨引發土石流，至少造成17人死亡；...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bc557bc8-eb3d-4431-9054-ebacc5a8d5b0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>厄瓜多北部因豪雨引發土石流，至少造成17人死亡。(翻攝X@RobertoLuqueN)</em></p>
 
 厄瓜多基礎建設部長盧克（Roberto Luque）25日表示，該國北部因豪雨引發土石流，至少造成17人死亡；厄瓜多目前正設法因應聖嬰現象帶來的影響。
 
@@ -24,7 +88,7 @@
 
 [Rti央廣新聞] 因應全球地緣政治變動、國際供應鏈重組，台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0f292275-5330-4d0d-8733-5f9e7ed58e90.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全。圖為台灣主權基金示意圖(AI生成)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/957f23c8-fc12-4685-9f69-a809d271d6e5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全。 圖為台北101，示意圖。(圖:freepik)</em></p>
 
 因應全球地緣政治變動、國際供應鏈重組，台灣智庫日前發布「台灣主權財富基金政策白皮書」，倡議以新台幣300億元國家自有資本起步，透過海外投資取得關鍵資源、技術與通路，強化經濟安全，為下一世代累積產業發展所需的資源與機會。
 
@@ -82,41 +146,13 @@
 
 
 ---
-### 廚餘製循環原料飼料 農業部估日供9萬頭豬食用
-
-*2026-12-26 14:39｜張緒華*
-
-[Rti央廣新聞] 明年起台灣告別廚餘養豬，但可使用以事業廚餘及動物性料源製成的循環原料飼料。農業部表示，明年第2季...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c4be6e1a-f456-40f2-87cc-68d7d719110a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>明年起台灣告別廚餘養豬，但可使用以事業廚餘及動物性料源製成的循環原料飼料。(示意圖/Unsplash)</em></p>
-
-明年起台灣告別廚餘養豬，但可使用以事業廚餘及動物性料源製成的循環原料飼料。農業部表示，明年第2季每日可生產的循環原料飼料將達1393.5公噸，估計可供9萬頭豬食用。
-
-農業部統計，有8家業者(包括原規劃廚餘共同蒸煮廠、飼料廠、生技公司等)將設置循環原料飼料工廠，皆在中部及北部，預計今年底前有2家開始營運，每日產能約410公噸；明年第1季至第2季陸續營運後，預估每日總產能約1393.5公噸，多半是含水量較高的濕飼料。
-
-農業部畜牧司副司長周志勳表示，以每頭豬每日最多約食用15公斤廚餘計算，每天1393.5公噸的循環原料飼料，估計可供應約9萬頭豬食用；但實際使用量，仍會依各養豬場的飼養方式及管理情形而異，例如有些豬場會在飼料中加入豆渣、果菜殘渣等植物性料源。
-
-農業部今年5月底統計，全台養豬場共有5416場，在養豬隻總計約507萬頭。
-
-農業部說，去年10月爆發非洲豬瘟，政府提供補助，推動養豬業轉型。原有435場具檢核資格的廚餘養豬場中，已有192場停用廚餘；扣除3場僅用植物性料源者後，目前有240場符合第2階段轉型補助資格的廚餘養豬場，其中7場已離牧或停養，205場有意願轉型，28場未定案，將持續溝通，協助所有廚餘養豬業者順利轉型。
-
-對原本使用廚餘的養豬業者來說，取得廚餘的成本低，主要是清運費與蒸煮費，明年起只能選擇一般市售營養調配的配合飼料，或新推出的循環原料飼料，養豬成本提高。
-
-根據畜產試驗所針對業者做的循環原料飼料效益評估，商用白豬在生長育肥期，若在配合飼料中添加30%乾式循環原料飼料，豬隻日增重0.875公斤、換肉率3.04(增加1公斤體重需3.04公斤飼料)，略遜於只吃配合飼料的豬隻，後者日增重0.905公斤、換肉率2.87；但因循環原料飼料單價較低，兩者每公斤增重成本相當，均約新台幣34.4元，具替代30%配合飼料的經濟可行性與產業推廣價值。
-
-若以含70%的濕式循環原料飼料的飼糧，餵養育肥商用白豬，豬隻日增重0.58公斤，低於完全使用配合飼料組的0.7公斤，飼養期增加30天，但增重成本每公斤約17元，與配合飼料組50元相比，相當具競爭力，但實際降幅仍須視未來市場供需而定。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
 ### 甘肅地震局：會寧地震規模5.8 破壞力大有3原因
 
 *2026-12-14 22:51｜陳怡君*
 
 [Rti央廣新聞] 中國甘肅會寧今天(14日)清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國甘肅會寧今天(14日)清晨發生規模5.8地震，救援人員正在疏散一名受困者。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg&q=75"></div><p align="center"><em>中國甘肅會寧今天(14日)清晨發生規模5.8地震，救援人員正在疏散一名受困者。(AFP)</em></p>
 
 中國甘肅會寧今天(14日)清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，與地震淺層、震源機制為逆衝型、發生時民眾多在熟睡共3個特徵有關。 綜合央視新聞報導，中國地震台網測定，甘肅省白銀市會寧縣 於14日清晨5時13分發生規模5.8地震，震源深度10公里。
 
@@ -132,7 +168,7 @@
 
 [Rti央廣新聞] 台北上海雙城論壇16日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000153.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000153.jpg&q=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
 
 台北上海雙城論壇 16 日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話的共好就會愈多。陸委會副主委梁文傑今天（ 17 日）表示，蔣市長使用「對峙」一詞意味著雙方都有責任，這對保家衛國的台灣軍中弟兄來說很不公平，希望他未來能更直接表明台灣人民的訴求。
 
@@ -156,7 +192,7 @@
 
 [Rti央廣新聞] 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261216000063.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261216000063.jpg&q=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
 
 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌華今天(16日)則重提陸方立場，聲稱承認「體現一個中國原則的九二共識」，兩岸兩會才能重啟對話。
 
@@ -182,7 +218,7 @@
 
 [Rti央廣新聞] 每當兩岸關係緊張，總有人把「多交流」當成解方，包括青年團多辦幾梯、城市論壇照常舉行，彷彿見面的次...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bb1100ba-0d02-4fab-be2b-94ca13746ca1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>學者認為，要改善兩岸關係，雙方得有說出分歧的空間，也得有在意見不同時繼續往來的安全感，而不是以表面的政治前提模糊彼此的差異。示意圖。(AI生成圖)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbb1100ba-0d02-4fab-be2b-94ca13746ca1.jpg&q=75"></div><p align="center"><em>學者認為，要改善兩岸關係，雙方得有說出分歧的空間，也得有在意見不同時繼續往來的安全感，而不是以表面的政治前提模糊彼此的差異。示意圖。(AI生成圖)</em></p>
 
 每當兩岸關係緊張，總有人把「多交流」當成解方，包括青年團多辦幾梯、城市論壇照常舉行，彷彿見面的次數多了，政治互信就會跟著增加；然而，北京一邊邀請台灣青年赴中參訪，一邊保留對台使用武力的選項，還以「懲獨22條」擴大法律威嚇。問題是，倘若台灣人可以受邀赴中談創業，卻得掂量公開談論台灣主權的風險，這樣的往來再熱絡，離關係正常化還有多遠？
 
@@ -212,7 +248,7 @@
 
 [Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg&q=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
 
 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發關切。美媒報導，在黎智英健康狀況亮起紅燈下，各界呼籲香港當局和中國領導人習近平發揮政治智慧，讓黎智英保外就醫乃至提前獲釋。
 
@@ -308,7 +344,7 @@
 
 [Rti央廣新聞] 據新華社報導，中共中央政治局一年一度的民主生活會於24日至25日召開。習近平對中央政治局成員的對照檢...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e008ea4e-0d26-49a1-bdb0-3232917f01ae.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局舉辦年度民主生活會，習近平對中央政治局成員的對照檢查發言不但一一點評，還逐一提出要求，形同表忠大會。示意圖。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe008ea4e-0d26-49a1-bdb0-3232917f01ae.jpg&q=75"></div><p align="center"><em>中共中央政治局舉辦年度民主生活會，習近平對中央政治局成員的對照檢查發言不但一一點評，還逐一提出要求，形同表忠大會。示意圖。(AFP)</em></p>
 
 據新華社報導，中共中央政治局一年一度的民主生活會於24日至25日召開。習近平對中央政治局成員的對照檢查發言一一點評、逐一提出要求，並進行了總結。他指出，「這次民主生活會開得很有成效，增強了中央政治局的凝聚力、戰鬥力、向心力。」
 
@@ -336,7 +372,7 @@
 
 [Rti央廣新聞] 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。中國外交部今天（...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5932a23f-920b-411b-bfce-9a05c5884d33.jpg&q=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5932a23f-920b-411b-bfce-9a05c5884d33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
 
 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。 中國外交部今天（25日）回應，敦促停止經貿和科技問題政治化、武器化，「否則中方必將堅決反制」。 中國外交部發言人郭嘉昆今天下午在例行記者會上回應時5度以「嚴重」形容。 郭嘉昆表示，有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施，將嚴重破壞國際經貿秩序、嚴重衝擊全球半導體產供鏈穩定、嚴重影響國際人工智慧（AI）合作向上向善發展。 郭嘉昆強調，「中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地生效、落地實施，否則中方必將堅決反制」。 美國參、眾兩院先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等三大配套。 川普於當地時間24日對媒體表態，將簽署法案以加強限制中國取得美國的先進人工智慧晶片，川普同時向媒體表示，「我們跟中國的關係非常好，我想他們了解現在的局勢」。
 
@@ -352,7 +388,7 @@
 
 2026-12-25 16:25(12-25 16:33更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/680efc27-30f3-4fd5-84f3-37fafb6e101d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F680efc27-30f3-4fd5-84f3-37fafb6e101d.jpg&q=75"></div>
 
 中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。(圖:@MFA_China)
 
@@ -382,7 +418,7 @@
 
 [Rti央廣新聞] 中國山西運城的新絳縣化工廠一聲巨響，再次撕開了安全生產監管體系那層脆弱的遮羞布。12月23日晚10時1...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/78160e8d-ecc4-468a-ad25-7056381cf3da.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國山西省運城市的新絳德鑫化工廠23日晚間發生劇烈爆炸。（圖:翻拍微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F78160e8d-ecc4-468a-ad25-7056381cf3da.jpg&q=75"></div><p align="center"><em>中國山西省運城市的新絳德鑫化工廠23日晚間發生劇烈爆炸。（圖:翻拍微博）</em></p>
 
 中國山西運城的新絳縣化工廠一聲巨響，再次撕開了安全生產監管體系那層脆弱的遮羞布。12月23日晚10時10分左右，中國山西省運城市新絳經濟技術開發區的新絳德鑫化工有限公司發生劇烈爆炸，現場隨即引發大火並冒出大量濃煙。事發時廠內共有15名工人當班。據當地官方通報，事故已救出10人，造成至少2人死亡、5名工人失聯、1人輕傷。另有周邊村民及過路司機因衝擊波受傷。由於現場化工原料複雜，隨時有發生二次爆炸的風險，增加了搜救難度。
 
@@ -408,7 +444,7 @@
 
 [Rti央廣新聞] 法國媒體將近日中國取消電影「沙丘：第三部」首映與此前的皇家馬德里法籍球星姆巴佩(Kylian Mbappe)風...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/291962e3-1904-4f12-9a38-74adf11fff90.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>科幻史詩電影「沙丘：第三部」劇組日前在海外採訪中透露，男主角「甜茶」片中服裝造型靈感來自達賴喇嘛。 (圖:華納兄弟提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F291962e3-1904-4f12-9a38-74adf11fff90.jpg&q=75"></div><p align="center"><em>科幻史詩電影「沙丘：第三部」劇組日前在海外採訪中透露，男主角「甜茶」片中服裝造型靈感來自達賴喇嘛。 (圖:華納兄弟提供)</em></p>
 
 法國媒體將近日中國取消電影「沙丘：第三部」首映與此前的皇家馬德里法籍球星姆巴佩(Kylian Mbappe)風波連起來，評論指出，兩起事件顯示，中國政府藉此讓「中國式審查」走向世界。 法國「世界報」(Le Monde)認為，中國的容忍門檻明顯降低，即使是一處審美層面的提及，或者一句幕後場合的玩笑，都可能迅速引發制裁。諸如此類的案例，進一步助長一種極端謹慎的反應。 法國國際廣播電台(RFI)中文網引述世界報評論，只要涉及政治話題，中國表現出的敏感和易怒，已經成為全球各大品牌、頂級運動員、國際明星以及好萊塢電影製片廠的噩夢。中國政府藉助這種所謂的敏感性，得以將審查制度的影響擴展到國境之外。 世界報指出，中國至今未恢復相關球賽轉播。這些制裁成為警示案例，旨在讓人們對這個世界第二大經濟體產生一種對可能犯錯的恐懼，「從而形成一種需要提前進行的自我審查」。西方品牌得以深知，為了保住進入中國市場的機會，需要積極主動地與自己的問題代言人劃清界限。 「沙丘：第三部」因電影中服飾靈感來自達賴喇嘛的意象，觸碰到中國的敏感點，多場首映活動已取消。就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，也遭撤換。 姆巴佩在一次節目訪談中被問及最喜歡的網路迷因時，表示最讓他發笑的是一張將自己的臉合成在「中國獨裁者」身上的惡搞圖片，當時畫面中的人物是中共前領導人毛澤東。相關言論引發中國輿論強烈反彈，多家中國品牌終止與姆巴佩的代言合作，央視也暫停西班牙甲級足球聯賽(La Liga)的轉播。
 
@@ -422,7 +458,7 @@
 
 [Rti央廣新聞] 人群聚集向來是中國政府最忌憚的事。24日晚上是平安夜，北京許多教會24、25日兩天都有耶誕節聚會活動，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261224000214.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>位於觀光客聚集區域的北京王府井天主堂（東堂），為維持秩序，在12月24日平安夜，四周以圍欄架出走道，要拿到票券才能排隊進入。教堂周邊有十餘輛警車和數十名警力看守。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261224000214.jpg&q=75"></div><p align="center"><em>位於觀光客聚集區域的北京王府井天主堂（東堂），為維持秩序，在12月24日平安夜，四周以圍欄架出走道，要拿到票券才能排隊進入。教堂周邊有十餘輛警車和數十名警力看守。</em></p>
 
 人群聚集向來是中國政府最忌憚的事。24日晚上是平安夜，北京許多教會24、25日兩天都有耶誕節聚會活動，同時周邊有許多警力看守。至於不被官方認可的基督教家庭教會2026年依舊遭打壓，十分艱難。 位於觀光客聚集區域的王府井天主堂(東堂)下午就排起了長隊，24日從傍晚到夜間共有3場彌撒。教堂前方以圍欄架出走道，要拿到票券才能排隊進入。 教堂周邊有10餘輛警車，為防安全事故，還有一輛消防車在現場備援。 王府井天主堂本身是重點文物保護單位，許多遊客在圍欄外拍照，警察在旁不時喊：「走動起來、不要聚集」、「不要逗留」等。 在基督教會崇文門堂(亞斯立堂)外，晚間同樣有排隊隊伍，數十名保安人員、警察等守在教堂外維持秩序。安檢人員看了打開的背包後，不忘說一聲：「耶穌愛你！」
 
@@ -438,7 +474,7 @@
 
 [Rti央廣新聞] 中國交通運輸部宣稱啟動所謂「第2次台灣島以東海域海上交通專項執法」案。陸委會副主委兼發言人梁文...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f682a846-0e6e-482c-8f37-1c35dd9157e5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>針對中國又宣稱對台灣東部海域執法，陸委會發言人梁文傑表示，台北市長蔣萬安才在雙城論壇呼籲雙方機艦不要對峙，結果現在馬上又來了，「我們對此表示遺憾」。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff682a846-0e6e-482c-8f37-1c35dd9157e5.jpg&q=75"></div><p align="center"><em>針對中國又宣稱對台灣東部海域執法，陸委會發言人梁文傑表示，台北市長蔣萬安才在雙城論壇呼籲雙方機艦不要對峙，結果現在馬上又來了，「我們對此表示遺憾」。(黃凡甄 攝)</em></p>
 
 中國交通運輸部宣稱啟動所謂「第2次台灣島以東海域海上交通專項執法」案。陸委會副主委兼發言人梁文傑今天(24日)說，台北市長蔣萬安上週在台北－上海雙城論壇還呼籲不要雙方機艦對峙，結果現在馬上又來了，「我們對此表示遺憾」。
 
@@ -468,7 +504,7 @@
 
 [Rti央廣新聞] 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪時指出，中國國家主席習近平自201...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b63dc2e0-0dbd-4bc0-88db-adf9041cff52.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會主委邱垂正認為，隨著中共明年將召開二十一大，預期習近平將持續透過整肅排除異己，但在權力高度集中、缺乏監督制衡情況下，政治誤判風險也將升高。資料照片（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb63dc2e0-0dbd-4bc0-88db-adf9041cff52.jpg&q=75"></div><p align="center"><em>陸委會主委邱垂正認為，隨著中共明年將召開二十一大，預期習近平將持續透過整肅排除異己，但在權力高度集中、缺乏監督制衡情況下，政治誤判風險也將升高。資料照片（黃凡甄 攝）</em></p>
 
 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪時指出，中國國家主席習近平自2013年以來持續進行大規模整肅，遭處分的中共黨政軍人員高達800萬人次。隨著中共明年將召開二十一大，邱垂正預期，習近平將持續透過整肅排除異己，而在權力高度集中、缺乏監督制衡的情況下，政治誤判的風險也將升高，台灣須密切關注習近平是否會出現對外冒進的作為。 習近平自從上任以來，為了集中權力，持續進行大規模整肅。陸委會主委邱垂正在接受央廣節目訪問時指出，根據中國紀檢和監察部門公布的數字，從2013年以來，被處分的中共黨政軍人員高達800萬人次，而根據陸委會統計，中央管理幹部，也有高達963人被處分。 邱垂正指出，這樣大規模的整肅，過去只有在毛澤東時期才曾出現，對中國未來政治、經濟發展都會有不小的衝擊。而也正因為習近平在集權的過程中整肅太多人，導致在正常任期結束後，並不敢交班，而是尋求延任。 因此隨著中共明年將召開21大、攸關習近平是否展開第四任期，邱垂正預期，習近平在21大之前還會持續進行整肅，為延任持續排除異己。然而這樣高度集權、又缺乏制衡的機制的情況，也讓習近平政治誤判的風險上升。 邱垂正說：『(原音)習近平集大權於一身，內部又欠缺監督制衡的機制，都容易形成政治誤判的風險會上升，加上民族主義高漲，知識分子又沒有糾錯機制。確實他對外會不會進行冒進，這我們也要很關注。』 至於對台灣的影響，邱垂正表示，習近平為了彰顯延任的正當性，發動狂熱的民族主義，提出延任是為了實現中華民族偉大復興，而解決台灣問題、完成中國統一，又是中華民族偉大復興的必要條件，所以每當習近平要尋求延任，就會更加積極推動對台統一進程。 除此之外，邱垂正指出， 2027年也適逢中共建軍百年，中共可能藉機展示新型武器，對外進行軍事威嚇，而台灣仍將是主要威嚇對象，因此他預期明年台灣面臨的軍事威脅，也較今年嚴峻。
 
@@ -482,7 +518,7 @@
 
 [Rti央廣新聞] 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ec3f951-2872-4a3e-82dd-5dd8282e393e.jpg&q=75"></div><p align="center"><em>針對外界質疑台灣粉絲跨海為中國男星張凌赫舉辦慶生活動，是否涉及統戰，陸委會副主委梁文傑24日表示，政府暫時將相關活動定義為「粉絲經濟」的一環。（黃凡甄 攝）</em></p>
 
 中國男星張凌赫近期即將迎來生日，不少台灣粉絲計畫發起生日應援，在街頭設置打卡牆。有媒體質疑，此舉是否可能涉及對台統戰？陸委會副主委梁文傑今天（ 24 日）表示，政府暫時把相關活動定義為「粉絲經濟」的一環，至於張凌赫本人能否來台灣，仍要根據他的言行來決定。
 
@@ -506,7 +542,7 @@
 
 [Rti央廣新聞] 國民黨籍立委翁曉玲日前在臉書回覆網友留言時表示「投共不是投降」，引發爭議。陸委會副主委梁文傑今天...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c16416b2-71b8-4dd4-aeab-d17a4b269764.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>針對國民黨籍立委翁曉玲表示「投共不是投降」，陸委會副主委兼發言人梁文傑24日表示，玩文字遊戲對修法沒有任何幫助。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc16416b2-71b8-4dd4-aeab-d17a4b269764.jpg&q=75"></div><p align="center"><em>針對國民黨籍立委翁曉玲表示「投共不是投降」，陸委會副主委兼發言人梁文傑24日表示，玩文字遊戲對修法沒有任何幫助。（黃凡甄 攝）</em></p>
 
 國民黨籍立委翁曉玲日前在臉書回覆網友留言時表示「投共不是投降」，引發爭議。陸委會副主委梁文傑今天（ 24 日）回應指出，照這樣的說法「外遇也不等於出軌」，玩文字遊戲對修法沒有任何幫助。
 
@@ -528,7 +564,7 @@
 
 [Rti央廣新聞] 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪，回顧今年兩岸關係發展。針對日前...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2d498a1d-10da-41da-84f2-cab9f97cdcec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會主委邱垂正接受央廣節目專訪。資料照。( 江麗華攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2d498a1d-10da-41da-84f2-cab9f97cdcec.jpg&q=75"></div><p align="center"><em>陸委會主委邱垂正接受央廣節目專訪。資料照。( 江麗華攝)</em></p>
 
 陸委會主委邱垂正今天(24日)接受央廣「這樣看中國－林子立時間」專訪，回顧今年兩岸關係發展。針對日前落幕的台北、上海雙城論壇，邱垂正指出，中共一方面持續以軍機艦擾台，另一方面又藉由地方交流對台進行統戰宣傳，因此政府這次不同意上海市台辦主任及副主任來台，就是希望盡可能降低雙城論壇的統戰色彩。
 
@@ -548,7 +584,7 @@
 
 [Rti央廣新聞] 針對美國國會通過嚴格的先進晶片出口管制法案，是否可能對台灣半導體產業帶來影響？陸委會副主委梁文傑...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a1827e6a-c4ee-46f2-8246-f7b544eb1169.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會副主委梁文傑24日表示，在美國晶片法案塵埃落定前，政府會保持關注，但不會預作評論。（黃凡甄 攝）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa1827e6a-c4ee-46f2-8246-f7b544eb1169.jpg&q=75"></div><p align="center"><em>陸委會副主委梁文傑24日表示，在美國晶片法案塵埃落定前，政府會保持關注，但不會預作評論。（黃凡甄 攝）</em></p>
 
 針對美國國會通過嚴格的先進晶片出口管制法案，是否可能對台灣半導體產業帶來影響？陸委會副主委梁文傑今天（ 24 日）表示，在事情塵埃落定前，政府將保持關注；他也強調，儘管美國總統川普對晶片來源的說法反覆不定，但晶片確實幾乎 100% 來自台灣。
 
@@ -572,7 +608,7 @@
 
 [Rti央廣新聞] 社會是由信仰與宗教、倫理道德、人文風俗及生產方式共同構成的。在漫長的中國傳統社會中，儒佛道形成了...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/44b7f35d-0857-4c6c-a6b5-de22ab6ffea7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>從革命化社會到黨化社會 —當代中國社會形態的3次轉型(AI示意圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F44b7f35d-0857-4c6c-a6b5-de22ab6ffea7.jpg&q=75"></div><p align="center"><em>從革命化社會到黨化社會 —當代中國社會形態的3次轉型(AI示意圖∕程寬厚)</em></p>
 
 社會是由信仰與宗教、倫理道德、人文風俗及生產方式共同構成的。在漫長的中國傳統社會中，儒佛道形成了社會的精神信仰，儒家禮教構成主流倫理道德，鄉土、家族與民間組織則維繫著基層社會的秩序。
 
@@ -616,7 +652,7 @@
 
 經過40餘年的改革開放，中國已經初步具備由平民社會或市民社會向公民社會轉型的條件。市場經濟、私有財產、契約精神、專業分工與民間組織的發展，為現代公民社會的建立創造了社會基礎。習近平卻在這一重要的歷史轉型窗口期，強化黨治，壓縮社會自治的空間，阻斷市民社會向公民社會發展的進程，使社會重新依附於黨國權力。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/368c1ba2-6c2e-43e5-b6e6-42bd609dd0fc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F368c1ba2-6c2e-43e5-b6e6-42bd609dd0fc.jpg&q=75"></div>
 
 毛時代使人民革命化，鄧、江、胡時代使人民平民化，並開啟了平民社會向市民社會的轉型；習近平則重新強化黨管人民、黨化社會，使中國錯失了由市民社會向公民社會轉型的歷史機遇。
 
@@ -624,7 +660,7 @@
 
 由平民或市民轉型為公民，是中國尚未完成的現代文明轉型。人民政治身分的轉型，對國家政治文明與社會文明的發展具有決定性的影響。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/a1e86530-c789-4727-87b0-0848f24484eb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2Fa1e86530-c789-4727-87b0-0848f24484eb.jpg&q=75"></div>
 
 專欄作家，獨立學者，八九年六四最後一批撤離廣場，原中國藝術研究院雜誌社社長，因零八憲章第一批簽名被免職，現居美國。
 
@@ -638,7 +674,7 @@
 
 [Rti央廣新聞] 中國近20年最令人嘆為觀止的成就，莫過於城市建設的速度。高樓拔地而起，真可謂「安得廣廈千萬間」，但...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2fe64ed9-36fe-44d9-88ca-2b7710725dc3.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>中國地方政府承擔大量基建、公共服務責任，卻缺乏足夠穩定的財政收入。於是，土地買賣和城投公司(向民間和銀行借錢的地方政府白手套)便成為推動城市建設的資金來源，而賣出的土地則變成一棟棟房屋來作為建設成果。圖為2023年12月北京市一處在建住宅。示意圖（圖：中新社提供/中央社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2fe64ed9-36fe-44d9-88ca-2b7710725dc3.jpg&q=55"></div><p align="center"><em>中國地方政府承擔大量基建、公共服務責任，卻缺乏足夠穩定的財政收入。於是，土地買賣和城投公司(向民間和銀行借錢的地方政府白手套)便成為推動城市建設的資金來源，而賣出的土地則變成一棟棟房屋來作為建設成果。圖為2023年12月北京市一處在建住宅。示意圖（圖：中新社提供/中央社）</em></p>
 
 中國近 20 年最令人嘆為觀止的成就，莫過於城市建設的速度。高樓拔地而起，真可謂「安得廣廈千萬間」，但如果從太空往回看，雖然見不到萬里長城，卻能發現萬里鬼城。商場蓋好，廣廈蓋好，但裡面沒有天下寒士，只是一串串冰冷數字。
 
@@ -668,7 +704,7 @@
 
 [Rti央廣新聞] 香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院，案件預定於明年4...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e3e4da66-4347-40bc-bfeb-b0dc07c9a3ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe3e4da66-4347-40bc-bfeb-b0dc07c9a3ad.jpg&q=75"></div><p align="center"><em>香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院。</em></p>
 
 香港泛民主派45人被判觸犯國安法罪成的案件有新進展，其中11人獲准上訴至終審法院，案件預定於明年4月審理。 綜合本地媒體的報導，終院今早(24日)宣布，就4項法律問題批出上訴許可，排期明年4月7日審理；這次上訴所涉及的法律問題包括顛覆國家政權罪條文是否只限於「使用武力或威脅使用武力」及刑事行為，以及被告是否懷有特定顛覆意圖等。 11名上訴人為黃碧雲、鄒家成、林卓廷、何桂藍、余慧明、何啟明、陳志全、鄭達鴻、梁國雄、吳政亨及楊雪盈，各人就定罪上訴，也有人同時就刑期上訴。 此案是2020年6月港區國安法實施後，香港最大一起涉及國安法的案件，坊間俗稱「35+」或「47人」案。 案件源於47名泛民人士於2020年7月參加泛民主派初選，爭取在之後的立法會選舉取得過半數（35席）議席，以便無差別否決財政預算案。 2021年初香港警方國安處拘捕參與泛民主派初選案人士，其後當中47人被起訴串謀顛覆國家政權罪。 案件自2021年3月起進入審訊程序，依國安法由指定法官審理，期間有31人認罪，16人否認控罪。2024年5月，16名否認控罪的被告中，14人被判處罪成，2人被判無罪。 2024年11月19日，高院宣布各被告（45人）刑期，被視為主謀的戴耀廷被判10年，為各人之中最重，其他被告的刑期介於4年多至7年多之間。 去年初，部分被告就定罪及刑罰提出上訴，卻遭高院駁回，於是上訴至終院，但迄今已有個別被告在扣減被收押的時間後出獄。
 
@@ -682,7 +718,7 @@
 
 [Rti央廣新聞] 香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院。據無國界記者（Reporters Without Borders, R...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f5440e83-2fdf-4abd-9dd7-ce1dbd21ff76.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院，多輛警車連日駐守瑪麗醫院門口。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff5440e83-2fdf-4abd-9dd7-ce1dbd21ff76.jpg&q=75"></div><p align="center"><em>香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院，多輛警車連日駐守瑪麗醫院門口。</em></p>
 
 香港壹傳媒創辦人黎智英在服刑期間被送往香港瑪麗醫院。據無國界記者（Reporters Without Borders, RSF）組織向 自由亞洲電台 提供的照片顯示，醫院外有警員駐守。
 
@@ -710,7 +746,7 @@
 
 [Rti央廣新聞] 1989年4月26日，官方喉舌《人民日報》社論將學生和市民的和平抗議活動預先定性為「動亂」，為當局隨後...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6870953a-c403-4c4e-9f82-8afdd802ac4e.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>黨天下與官僚所有制：1949年後誰製造了人禍？(AI示意圖∕程寬厚 )</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6870953a-c403-4c4e-9f82-8afdd802ac4e.jpg&q=75"></div><p align="center"><em>黨天下與官僚所有制：1949年後誰製造了人禍？(AI示意圖∕程寬厚 )</em></p>
 
 1989年4月26日，官方喉舌《人民日報》社論將學生和市民的和平抗議活動預先定性為「動亂」，為當局隨後鎮壓提供政治理由。5月20日，當局宣布在北京市部分地區實行戒嚴。6月3日晚，戒嚴部隊強行進入北京市區，向抗議者和市民開槍，實施軍事鎮壓。6月4日凌晨1時30分，北京市政府和戒嚴部隊指揮部聯合發布《緊急通告》，將當晚事件定性為「嚴重的反革命暴亂」，宣布「現在必須堅決反擊反革命暴亂」，並警告不服從戒嚴命令者「一切後果全由自己負責」。當局先以「動亂」、繼以「反革命暴亂」的政治定性，將民眾爭取權利和民主的非暴力抗爭運動描述為對黨國政權的威脅，為戒嚴及軍事鎮壓提供理由。從本文對黨天下官僚所有制的分析來看，這種通過軍權維持最高掌權者的個人獨裁、中共政治壟斷及其對國家和社會資源支配的做法，在文革時期已有先例。
 
@@ -740,7 +776,7 @@
 
 [Rti央廣新聞] 1985年及1988至1989年出現的物價上漲，尤其是1988年的嚴重通貨膨脹，削弱了工薪勞動者的實際購買力。 ...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/23444faa-b06c-4a0c-bd34-de8df48ee0b3.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>黨天下與官僚所有制：1989年反官倒與共和國歸屬(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F23444faa-b06c-4a0c-bd34-de8df48ee0b3.jpg&q=75"></div><p align="center"><em>黨天下與官僚所有制：1989年反官倒與共和國歸屬(AI圖∕程寬厚)</em></p>
 
 1985年及1988至1989年出現的物價上漲，尤其是1988年的嚴重通貨膨脹，削弱了工薪勞動者的實際購買力。 中共還通過單位攤派等方式要求工薪勞動者購買國庫券，使其承擔經濟虧損和國家財政籌資的負擔。 這些問題加劇了社會對官倒、幹部特權和裙帶關係的不滿。
 
@@ -772,7 +808,7 @@
 
 [Rti央廣新聞] 8歲的孩子坐在電腦室裡，兩隻食指懸在鍵盤上方，找一個字母，找了好久。老師說，今天學打中文。他的第...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e713433f-bb3f-4db3-be97-5f7f094da7d9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>香港小學推動漢語拼音，引發社會討論。示意圖。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe713433f-bb3f-4db3-be97-5f7f094da7d9.jpg&q=75"></div><p align="center"><em>香港小學推動漢語拼音，引發社會討論。示意圖。資料照片。</em></p>
 
 8 歲的孩子坐在電腦室裡，兩隻食指懸在鍵盤上方，找一個字母，找了好久。老師說，今天學打中文。他的第一下，會按在哪一個鍵上？
 
@@ -810,7 +846,7 @@
 
 [Rti央廣新聞] 1979年民主牆運動被鎮壓後，獨立傳播和有關黨天下與官僚所有制討論並未完全停止。部分民間人士繼續通過...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dbee564d-f916-4cbc-8d5e-d8bac4a6d598.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黨天下與官僚所有制：獨立傳播與改革時期的官僚所有權(AI示意圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdbee564d-f916-4cbc-8d5e-d8bac4a6d598.jpg&q=75"></div><p align="center"><em>黨天下與官僚所有制：獨立傳播與改革時期的官僚所有權(AI示意圖∕程寬厚)</em></p>
 
 1979年民主牆運動被鎮壓後，獨立傳播和有關黨天下與官僚所有制討論並未完全停止。部分民間人士繼續通過大字報、手抄本和油印刊物傳播獨立意見，也藉助境外出版物的民間流通，以及掛靠現有出版機構發行期刊和叢書，展開不同於官方出版渠道的討論和傳播。
 
@@ -840,7 +876,7 @@
 
 [Rti央廣新聞] 據港媒報導，79歲的黎智英近日因病住院，港府以保障在囚人士隱私為由，不透露病況。黎智英在香港國安法...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/098c1cb3-e7d2-49ad-ac13-deef3e3b71a6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>壹傳媒創辦人黎智英(圖)遭關押六年，病痛纏身，還傳出獄方預演他死於獄中的處置程序，各界正呼籲中方放人。資料照片(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F098c1cb3-e7d2-49ad-ac13-deef3e3b71a6.jpg&q=75"></div><p align="center"><em>壹傳媒創辦人黎智英(圖)遭關押六年，病痛纏身，還傳出獄方預演他死於獄中的處置程序，各界正呼籲中方放人。資料照片(AFP)</em></p>
 
 據港媒報導， 79 歲的黎智英近日因病住院，港府以保障在囚人士隱私為由，不透露病況。黎智英在香港國安法實施後不久被捕，迄今失去自由已超過六年，病痛纏身，還傳出獄方預演他死於獄 中的處置程序。美國總統川普也公開說，中國對黎智英懷有極深的仇恨。中國視黎智英為眼中釘，始終不肯放人，但長年牢獄之後，黎智英已風燭殘年，香港民主運動也遭中國瓦解，繼續關押黎智英已無政治必要，該讓他出獄了。
 
@@ -870,7 +906,7 @@
 
 [Rti央廣新聞] 每逢歲末12月，中國輿論場總會響起「抵制洋節」的聲音。過去數年，部分機構的謹慎態度曾讓人以為耶誕節...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/04f7ee1f-7325-434c-badc-52268978c23b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>爭議聲中 2026耶誕在中國依然流行(AI示意圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F04f7ee1f-7325-434c-badc-52268978c23b.jpg&q=75"></div><p align="center"><em>爭議聲中 2026耶誕在中國依然流行(AI示意圖∕程寬厚)</em></p>
 
 每逢歲末12月，中國輿論場總會響起「抵制洋節」的聲音。過去數年，部分機構的謹慎態度曾讓人以為耶誕節會逐步降溫。然而，在2026年12月的中國一線城市核心商圈，耶誕氛圍非但沒有收斂，反而比過去更濃烈。耶誕節日熱潮正以最直觀的商業語言回應時代命題。
 
@@ -892,7 +928,7 @@
 
 商業從來是最誠實的晴雨表。商圈燈火越亮、人流越旺，消費信心越大。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/2df2760a-c1b8-467c-a40c-50d28f6ba902.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F2df2760a-c1b8-467c-a40c-50d28f6ba902.jpg&q=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -904,7 +940,7 @@
 
 [Rti央廣新聞] 天主教香港教區主教周守仁樞機23日發表2026年聖誕文告，指國家安全無疑是一項嚴肅的要求，但在香港這類...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/abeb6163-b1e7-43d2-b2c2-0aafc04908c1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>天主教香港教區主教周守仁23日發表2026年聖誕文告。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fabeb6163-b1e7-43d2-b2c2-0aafc04908c1.jpg&q=75"></div><p align="center"><em>天主教香港教區主教周守仁23日發表2026年聖誕文告。(檔案照)</em></p>
 
 天主教香港教區主教周守仁樞機23日發表2026年聖誕文告，指國家安全無疑是一項嚴肅的要求，但在香港這類人口稠密的城市，過度強調國家安全已經對人們的心理狀態帶來負面影響，造成了焦慮、不滿、挫敗以及「習得性無助」(learned helplessness)。 周守仁又表示，當未能妥善處理「安全」與「和平」之間最穩妥的平衡點，人會失去內心的平安。 教區管理的網站「公教頻道」刊登周守仁的聖誕文告。周守仁表示，促進社會和諧的關鍵，與其說是外在的安全，不如說是人內心的平和，以及在人們重視的各種關係中得見和平。 周守仁在聖誕文告中談到家庭及年輕人。他表示，父母與家庭費煞思量為下一代打造美好的未來，但未來充滿不確定性又難以預測，父母往往最先感到焦慮，而小朋友深受父母的焦慮情緒所影響。當父母面對這不確定和不可預測的未來時，自己也成為了受害者，這為下一代造成了連鎖效應，包括對生兒育女感到遲疑，甚至不願意結婚。 周守仁表示，聖誕節不但關乎過去，更與現在與未來息息相關。年輕人不但是我們的未來，更是我們的當下。「除非我們為他們提供一個明確而又有希望的未來—而不單單是統計數字又或是空泛的承諾—否則年輕人怎會相信我們」。 周守仁表示，年輕人擔心讀書沒有社會價值，也無法為他們取得理想的前途。在某些地區和國家，青少年犯罪率及自殺率都上升，人第一個反應是要加重對他們的刑罰。但人們也要問：為什麼年輕人訴諸暴力與犯法增加？抑鬱與無助是背後的成因之一。 周守仁又談到人工智慧(AI)。他說，AI並非中立，它的興起凸顯了「結果論」的價值觀，即單憑結果便足以凌駕任何手段。AI缺乏意識，沒有軀體，無法擁有經驗，只能依據「來自別人經驗的數據」進行演算法推算。教育必須保存人的特質，「我們絕不能讓人工智能(慧)掌管人類和我們的未來」。 周守仁最後表示，在競爭日益激烈的世界裡，人的脆弱被視為不受歡迎的弱點。他呼籲正視並接納人的脆弱，指若社會無法接納軟弱，只會活在虛假之中，甚至以欺凌應付軟弱。
 
@@ -918,7 +954,7 @@
 
 [Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
 
 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
 
@@ -940,7 +976,7 @@
 
 [Rti央廣新聞] 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/49073336-82e4-4e80-944f-aadaf2581c91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F49073336-82e4-4e80-944f-aadaf2581c91.jpg&q=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
 
 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。 香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。 最後和平宣言中沒有出現關於二戰歷史相關表述。 中國大陸國台辦發言人張晗今天聲稱，「中華人民共和國中央人民政府，自1949年10月1日成立起，已取代中華民國政府成為代表全中國的唯一合法政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。 對此，陸委會今天下午以書面回應，中華人民共和國在二次大戰結束後4年才成立，二戰的勝利與其無關，且國際文件或條約也從未提及將台灣歸還中華人民共和國。 陸委會強調，中華民國成立迄今屹立不搖，與中華人民共和國互不隸屬，不存在取代或繼承的關係，歷史事實就是歷史事實，不會因為北京當局扭曲的片面敘事而改變。
 
@@ -954,7 +990,7 @@
 
 [Rti央廣新聞] 路透社報導，中國已將西南大城重慶市前市長胡衡華開除黨籍並撤銷公職。當局指控他涉及多項違法違紀行為...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/91c0e63c-7266-4466-af37-ab878b5d4d18.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國將重慶市前市長胡衡華開除黨籍並撤銷公職。資料照。 (圖 : 重慶政府)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F91c0e63c-7266-4466-af37-ab878b5d4d18.jpg&q=75"></div><p align="center"><em>中國將重慶市前市長胡衡華開除黨籍並撤銷公職。資料照。 (圖 : 重慶政府)</em></p>
 
 路透社報導，中國已將西南大城重慶市前市長胡衡華開除黨籍並撤銷公職。當局指控他涉及多項違法違紀行為，包括貪汙、濫用職權，以及「閱看有嚴重政治問題的書籍」。
 
@@ -996,7 +1032,7 @@
 
 2026-12-23 19:52(12-23 19:55更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2153dcc3-663e-48b3-8a53-a66d79f3751c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2153dcc3-663e-48b3-8a53-a66d79f3751c.jpg&q=75"></div>
 
 針對網路流傳持退伍軍人證去中國景區旅遊可以享有優待，陸委會23表示，為中共常用統戰手法，且已有數名退役軍人遭留置盤查。(黃凡甄 攝)
 
@@ -1020,7 +1056,7 @@
 
 [Rti央廣新聞] 北京近期優化調整平潭綜合實驗區貨物進出口稅收政策，陸委會今天(23日)對此表示，該措施脫離不了「同等...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e0ff67be-4c21-4373-ad5b-000edfbeb3ec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北京近期優化調整平潭綜合實驗區貨物進出口稅收政策，陸委會今天(23日)對此表示，該措施脫離不了「同等待遇、經濟利益」的手法，拉攏誘吸台灣資金、技術及人才赴陸。 (圖:中央社檔案照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe0ff67be-4c21-4373-ad5b-000edfbeb3ec.jpg&q=75"></div><p align="center"><em>北京近期優化調整平潭綜合實驗區貨物進出口稅收政策，陸委會今天(23日)對此表示，該措施脫離不了「同等待遇、經濟利益」的手法，拉攏誘吸台灣資金、技術及人才赴陸。 (圖:中央社檔案照片)</em></p>
 
 北京近期優化調整平潭綜合實驗區貨物進出口稅收政策，陸委會今天(23日)對此表示，該措施脫離不了「同等待遇、經濟利益」的手法，拉攏誘吸台灣資金、技術及人才赴陸。陸委會並再次提醒台商赴陸投資風險。
 
@@ -1044,7 +1080,7 @@
 
 [Rti央廣新聞] 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg&q=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
 
 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
 
@@ -1072,7 +1108,7 @@
 
 2026-12-21 13:45(12-21 13:47更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000015.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000015.jpg&q=75"></div>
 
 台股21日終場上漲1083點，收在39520點，連續第4個交易日收紅。資料照片。
 
@@ -1088,7 +1124,7 @@
 
 [Rti央廣新聞] 人工智慧(AI)逐漸取代部分人力，企業能否因此解僱員工？勞動部今天(15日)發布職場AI指引，強調雇主不能...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3f8f7fcb-78c2-4cfb-9c23-15e985c51a15.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>勞動部次長李健鴻強調，即使AI改變了部分工作流程或工作內容，只要企業的業務性質沒有實質改變，就不能單憑引進AI裁員。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3f8f7fcb-78c2-4cfb-9c23-15e985c51a15.jpg&q=75"></div><p align="center"><em>勞動部次長李健鴻強調，即使AI改變了部分工作流程或工作內容，只要企業的業務性質沒有實質改變，就不能單憑引進AI裁員。資料照。</em></p>
 
 人工智慧 (AI) 逐漸取代部分人力，企業能否因此解僱員工？勞動部今天 (15 日 ) 發布職場 AI 指引，強調雇主不能單純以導入 AI 為由解僱勞工。勞動部次長李健鴻也透露，國內上個月就有 2 起相關訴訟，法院都認定雇主未善盡安置義務，判決勞工勝訴。
 
@@ -1116,7 +1152,7 @@
 
 [Rti央廣新聞] 中央銀行今天(17日)決議升息半碼(0.125個百分點)，重貼現率升至2.125%；房市管制則有4大鬆綁，包含刪除...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000151.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中央銀行17日舉行第4季理監事會議，決議升息半碼並推出4項房市信用管制鬆綁措施。資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000151.jpg&q=75"></div><p align="center"><em>中央銀行17日舉行第4季理監事會議，決議升息半碼並推出4項房市信用管制鬆綁措施。資料照</em></p>
 
 中央銀行今天(17日)決議升息半碼(0.125個百分點)，重貼現率升至2.125%；房市管制則有4大鬆綁，包含刪除自然人第2戶購屋貸款的貸款成數上限規定，調整高價住宅認定標準等。 房仲認為，這次放寬措施對市場的正面助益，預期將大於升息半碼所帶來的短期成本，房市交易有望逐步回溫。 央行今天舉行第4季理監事會議，決議升息半碼(0.125個百分點)，終止利率連10凍，重貼現率升至2.125%，為金融海嘯以來最高水準。同時，房市管制有4大鬆綁，自18日起實施。其中，刪除自然人第2戶購屋貸款的貸款成數上限規定；調整公司法人購置住宅貸款、自然人購置高價住宅貸款及第3戶以上購屋貸款、餘屋貸款的貸款成數上限，均由3成調升為4成。 此外，調整高價住宅認定標準，台北市由新台幣7千萬元以上調整為8千萬元以上，新北市由6千萬元以上調整為7千萬元以上，其他地區由4千萬元以上調整為5千萬元以上。另刪除工業區閒置土地抵押貸款規定。 台北市不動產仲介公會理事長蘇金城表示，升息半碼，調升幅度不算大，但仍會增加購屋者的利息負擔，尤其目前房價基期仍高，民眾購屋負擔沉重，銀行未來是否進一步調整房貸利率，值得持續觀察。不過，相較於過去信用管制造成部分購屋族貸款成數不足、資金調度困難，這次放寬措施對市場的正面助益，預期將大於半碼升息所帶來的短期成本。 台灣房屋集團趨勢中心執行長張旭嵐表示，升息半碼後，千萬房貸族每月還款負擔約增加600至700元，壓力略升，但對民眾購屋決策干擾不至於太大，搭配信用管制1年內第3度鬆綁的緩衝，房地產可望維持溫和回穩的步調，後續房市發展仍趨向審慎樂觀。 張旭嵐指出，豪宅限貸的總價帶上修，可讓青睞中坪數的換屋買家，不必擔心觸及限貸門檻導致成數大降，對換屋族是一大利多。 永慶房屋研展中心副理陳金萍表示，這次央行政策呈現「利率緊、信用鬆」，儘管升息將增加購屋及持有成本，但信用管制進一步鬆綁，有助降低購屋族自備款壓力。尤其過去兩年受限於貸款成數、延後購屋計畫的換屋族及中高總價住宅買方，可望獲得較明顯的正面助益。 信義房屋不動產企研室專案經理曾敬德表示，今年算是管制大幅放寬的一年，觀察對於換屋族最為有利，包括第2套房貸從5成慢慢放寬，到這季已經取消管制，有助於換屋族資金籌措，而高價住宅認定也拉高千萬元，可幫助換屋族群購置條件好一些的住宅。 展望後市，中信房屋研展室副理莊思敏認為，這次信用管制鬆綁有望逐步釋放過去受到抑制的購買需求，帶動市場買氣回流，房市交易也有機會逐步回溫。
 
@@ -1130,7 +1166,7 @@
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1194,7 +1230,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg&q=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
 
 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行動銀行APP導入FIDO生物辨識機制外，也將陸續導入手機搖動、圖形辨識等作法，確保交易為本人實體手持裝置操作。
 
@@ -1297,41 +1333,5 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 至於短期資本市場是否會出現波動，龔明鑫說，他比較擔心的是企業現金流能否滿足資本支出需求。他說：『 ( 原音 ) 我是比較不擔心，我比較擔心的就是說，現在的現金流是不是可以滿足他們資本支出投入這個部分，那但是長期來講，我覺得終究還是會解決的，資本市場有它的彈性，但是短期可能會有一些上上下下的。』
 
 但龔明鑫也強調，即使企業募得的資金不如原先預期，可能也只是讓發展速度稍微慢下來，實質面的長期發展趨勢應該是不可逆的。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 蔡明芳專欄》「出口管制現代化法案」對半導體廠商的影響大
-
-*2026-12-25 16:21｜程寬厚*
-
-[Rti央廣新聞] 在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff28829fa-e4d1-47bf-ae19-ee28c58ee3c6.jpg&q=75"></div><p align="center"><em>《出口管制現代化法案》對半導體廠商的影響大(AI圖∕程寬厚)</em></p>
-
-在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦點。然而，今年以來，包含美國的美超微（Supermicro）公司涉及的晶片偷運中國問題，以及美國輝達（Nvidia）公司與新加坡商 Megaspeed 交易可能涉及轉運先進晶片至中國的事件被揭露後，美國國會對於美國行政部門的晶片管制落實程度已高度重視。為此，美國參議院與眾議院已陸續通過《出口管制現代化法案》（Export Controls Modernization Act），強化對中國的科技出口管制政策。
-
-《出口管制現代化法案》包含許多新增作法，將加強對先進 AI 晶片的管制，同時要求美國盟邦配合美方對晶片製造設備的出口管制。法案也要求美國商務部制定更嚴格規定，防止晶片轉運至對手國家，並提高違反美國出口管制規定的罰則。
-
-【《出口管制現代化法案》通過前 美國商務部已大幅加強科技出口管制】
-
-在美國參眾兩院通過《出口管制現代化法案》之前，美國商務部工業暨安全局（BIS）已於 11 月 16 日公布「Addressing Remote Access to Advanced Semiconductors」臨時最終規則（Interim Final Rule, IFR）（RIN 0694-AK50），重新調整先進運算晶片出口管制架構，並強化對境外資料中心及遠端算力使用之管制，以防範中國企業透過在東南亞或非中國國家租借 AI 資料中心，規避美國管制並使用他國遠端算力的情況。換言之，美國政府從 AI 晶片、伺服器輸往中國與中國企業在海外資料中心的管制，擴大對於「提供雲端算力服務」給中國客戶的第三國資料中心。
-
-同時，美國商務部也將印尼、馬來西亞、新加坡、泰國、巴西等5國列為需取得出口許可才可以銷售晶片的國家。此外，BIS 在 12 月 18 日公布新一波出口管制措施，以國家安全及防止先進運算產品非法轉供等疑慮為由，將分布於全球 12 個國家及地區的 47 個實體列入出口管制實體清單（Entity List）。由此顯示，美國政府與國會對於晶片管制的嚴格程度已大幅提高。
-
-《出口管制現代化法案》除了禁止企業向中國出售最先進晶片外，對於部分核准出口的成熟製程晶片也進一步管制銷售總量，新法案規定未來准許銷售至中國與澳門等地的晶片不能超過供應美國市場數量的 50%，且必須滿足美國市場的需求後才可以對中國市場供貨。換句話說，未來晶片製造或使用晶片的品牌廠商必須確保滿足美國市場的需求後，才可以向中國市場出貨。因此，在美國新法實施後，對中國而言，除了無法取得先進晶片影響外，若中國企業與美國市場均有使用的成熟製程晶片也會受到管制。因此，中國 AI 產業的發展將會受到進一步的限制。若進一步考慮美國對半導體設備維修的管制，則中國既有的半導體生產也可能會受到影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F637868a9-e58d-4690-94a9-f3e65bb5ad35.jpg&q=75"></div>
-
-【《出口管制現代化法案》對我國半導體產業的可能影響範圍】
-
-對我國廠商而言，未來廠商在晶片產能的生產上可能會受到影響。雖然近年我國產業因美國 AI 產業的發展而獲得大量好處，2026 年前 11 個月，臺灣對美國出口的占比達 32.2%，對中國與香港出口占比 23.6%，但是，我國對中國的出口總值仍持續增加，且電子零組件占比將近 7 成，金額為 1,397.4 億美元較 2017 年 607.1 億美元增加超過一倍。在《出口管制現代化法案》實施後，若半導體晶片廠商同時供應美國與中國市場，則在同款晶片無法滿足美國市場下，台灣廠商就不能賣給中國廠商，此時，廠商追求利潤極大化的選擇就不能視願付價格高者優先供貨，而必須將先滿足美國市場視為前提條件，故許多半導體廠商的收入應會降低。
-
-【違反美國法令 除了罰款還有面對經濟制裁的代價】
-
-最後，在中國市場同款晶片銷售不能大於美國市場銷售量的一半的規定下，中國市場的銷售將面對更嚴格的限制。中國晶片銷售市場占比大的台灣廠商受《出口管制現代化法案》的影響會愈大。儘管新法案對中國市場占比銷售愈大的廠商影響愈多，美國政府更須要嚴格打擊晶片藉由其他國家轉運的行為，否則，當法律規範愈嚴格時，晶片轉運的套利空間愈大，轉運動機就不會消失。對政府而言，除了取締外，讓廠商了解違反美國法律被處罰的金額與列入實體清單所需支付的代價，將遠高於協助轉運的獲利，才可以有效杜絕違規轉運的行為。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F8296f97f-148e-48f7-8f62-1257b32c4b2b.jpg&q=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
