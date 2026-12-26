@@ -36,8 +36,6 @@
 
 随着国阵30个国会议员撤回对团结政府的支持，昌明政府仍掌握126席，比112席的简单多数执政门槛多出14席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b-medium&q=75"></div>
-
 標籤：仍获大部分议员支持·安华：没理由解散国会【视频】、news malaysia
 
 
@@ -148,7 +146,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 安华指出，国家安全取决于能否专注经济发展、维护人民尤其是低收入群体的福祉，以及遏制资源流失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F19322c714bee60d586778f41bcd646236b2e20e4e7788-medium&q=75"></div>
 
 標籤：安华：严打舞弊与滥权·遏制公帑流失绝不妥协、news malaysia
 
@@ -236,17 +234,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 ---
 ### 安华吁国人互相尊重珍视多元
 
-*2026-12-24 18:04*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-普通新闻
-
-24/12/2026 06:04 PM
+*2026-12-24 18:04｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd&q=75"></div>
 
@@ -258,59 +246,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 安华也呼吁人民共同维护社会和谐与安宁，确保不同背景的人民都能在和平、互相尊重及彼此信任的环境中生活。
 
-KEYWORDS
-
-15h ago
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/icon_video.png?w=800&ssl=1&quality=75"></div>
-
-53m ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2651650#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：安华吁国人互相尊重珍视多元、news malaysia
 
 
 ---
@@ -344,11 +280,33 @@ Post
 
 
 ---
+### 高教部长去留至今未定案·阿当阿里：部门如常运作
+
+*2026-12-26 10:57｜BERNAMA*
+
+（爱极乐26日马新社讯）高教部副部长阿当阿里说，尽管高教部长的去留尚未有定案，但部门各项事务如常推进。
+
+他说，该部管理高层数天前已召开简短汇报会，确保各项事务及正在处理的事项继续依循现有政策推进。
+
+阿当阿里今日出席2027年汉都亚再也国会选区（P.137）“一起上学去”活动后，对记者说：“若真主应允，不会受到影响……最高管理层也已了解情况。数天前，我们与管理层召开简短汇报会，以确保部门正在处理的各项事务得以继续进行。”
+
+他说，高教部目前专注于确保各项政策，以及正在推行的高等教育革新与改革工作保持连贯。
+
+针对马六甲技术大学（UTeM）6名职员遭解雇一事，阿当阿里说，高教部已指示校方管理层与相关各方会面，以进一步厘清此事的来龙去脉。
+
+他说，此事须依照既定的程序及规程处理，以维护公平原则。
+
+“我们要确保校方管理层及讲师都有机会作出解释，因为此事不仅涉及记者会上提出的问题，还有其他需要深究的前因后果。”
+
+標籤：高教部长去留至今未定案·阿当阿里：部门如常运作、news malaysia
+
+
+---
 ### 安华提醒家长善用学校假期教育孩子
 
 *2026-12-25 17:32｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡25日马新社讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
 
@@ -372,7 +330,7 @@ Post
 
 KTMB农历新年增12趟服务 · 额外班次车
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡24日马新社讯）配合来临的农历新年，马来亚铁道公司（KTMB）将于明年2月2日至14日为双轨电动火车（ETS）及EMUPlus列车服务增设12趟班次，包括推出新山中环—怡保—新山中环新路线。
 
@@ -395,86 +353,6 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 在上述乘客总数当中，有39%来自新山中环区路线，从而反映ETS服务扩展至南马受到乘客欢迎。
 
 標籤：KTMB农历新年增12趟服务 · 额外班次车票29日中午开售、news malaysia
-
-
----
-### 马银行加强网安预防措施·网页版暂停至周六早8时
-
-*2026-12-24 18:00*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-普通新闻
-
-24/12/2026 06:00 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16ac1822366b38eb0eac56e7f98d8be9635b98d5e12e1&q=75"></div>
-
-（吉隆坡24日马新社讯）鉴于网络安全事件的演变，马银行采取预防措施，将网页版Maybank2u暂停服务期限延长至12月26日早上8时。
-
-马银行通过社交媒体发布通告指出，客户仍可通过MAE应用程式，以及该银行的自助服务终端机进行银行交易，各分行也照常营运。
-
-“如需协助，请拨打马银行集团客户服务热线1-300-88-6688，或发送电邮至mgcc@maybank.com.my。”
-
-马银行较早前原宣布，Maybank2u网站每日晚上10时至翌日早上8时进行定期维护，直至2027年1月4日，并劝请客户提前规划银行交易，在维护时段开始前完成相关交易。
-
-KEYWORDS
-
-15h ago
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/icon_video.png?w=800&ssl=1&quality=75"></div>
-
-53m ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2651647#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---
@@ -598,15 +476,7 @@ Post
 ---
 ### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
 
-*2026-12-24 18:22*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-24/12/2026 06:22 PM
+*2026-12-24 18:22｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
 
@@ -620,51 +490,7 @@ Post
 
 “税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
 
-欲知详情，可浏览 www.hasil.gov.my 。
-
-KEYWORDS
-
-14h ago
-
-15h ago
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2651662#) helpdesk[at]bernama.com
+標籤：税局调整预先裁决缴费方式·今起须用虚拟账号付申请费、news malaysia
 
 
 ---
@@ -730,6 +556,350 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 
 ---
+### 反贪会延扣董事经理·助查肥料供应延误案
+
+*2026-09-13 16:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5e7bf29149c9c2784f4582548e6cdcb15e9e6f5b769aa&q=75"></div>
+
+（亚罗士打13日马新社讯）吉打反贪污委员会延扣一名肥料供应公司的董事经理，以协助调查稻米额外复合肥料（Baja 3）供应延误案。
+
+据反贪会消息人士透露，亚罗士打推事庭推事艾丽雅娜今早批准反贪会的申请，延扣这名30岁左右的嫌犯4天，直至9月16日。
+
+这名男子于昨日下午约2时30分，到吉打反贪会办公室录供时被捕。
+
+本案援引2009年反贪会法令第18条文（提交虚假索赔或虚假申报）展开调查。
+
+随着马来西亚稻农兄弟会（PeSAWAH）于8月26日针对肥料供应延误提出投诉，反贪会已立案展开调查。
+
+肥料供应延误被指已影响慕达农业发展机构（MADA）辖下占地10万公顷地区的稻农需求。
+
+標籤：反贪会延扣董事经理·助查肥料供应延误案、news malaysia
+
+
+---
+### 胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】
+
+*2026-09-14 09:14｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F42f83dd5464eb6a9a3901c0cad57d0415f1fb0f929b46&q=75"></div>
+
+（布城13日马新社讯）选举委员会主席拿督斯里南兰哈伦说，选委会将胥视修宪情况，研究选区重划事宜。
+
+他今天发文告说，反贪会关注首相拿督斯里安华在上周五，提到修宪增加沙巴和砂拉越国会议席建议的言论。
+
+他指出，日后增加国席的话，也将把大马半岛选区纳入考量，并以沙巴和砂拉越代表比例从目前的情况进一步提高为原则。
+
+“在这3个研究单位选区划分的背景之下，选委会将胥视修宪情况进行选区重划的研究。”
+
+南兰也说，当官方决定出炉及有可对外公布的进展后，选委会将作进一步解释。
+
+安华在上周五说，政府同意提高沙巴和砂拉越国会议员的代表比例，以符合1963年马来西亚协议（MA63）的精神，而这项议决需修宪。
+
+標籤：胥视修宪情况研究选区重划 · 南兰：半岛选区也纳入考量【视频】、news malaysia
+
+
+---
+### 飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗
+
+*2026-09-13 15:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff32c74b09156c1db9d6d5ba0b3d2b6506aa64b68249d7&q=75"></div>
+
+（哥打峇鲁13日马新社讯）随着砂拉越内陆地区“飞行医生服务”（FDS）暂停以进行直升机事故调查，卫生部启动替代方案，通过4家执法机构协助展开空中医疗任务，为有医疗需求的居民提供援助。
+
+这4家机构分别是大马皇家警察、大马皇家空军、大马海事执法机构，以及大马消拯局。
+
+卫生部长拿督斯里祖基菲里阿末博士说，在涉及飞行医生服务直升机事故的调查完成之前，将暂时采用上述服务。
+
+“目前启动的替代方案之一，是寻求消拯局通过空中紧急医疗救援服务（EMARS）提供协助。
+
+“我之前已在文告提到，我们已经启动相关措施，并采取其他可行方案或替代方式。”
+
+他今日在彭加兰仄巴的阿尔卡罗马清真寺，陪同护送“飞行医生”直升机事故罹难者之一艾努医生的遗体后，对记者这么说。
+
+他说，卫生部不能让有关服务中断太久，也会进一步加强安全措施。
+
+“卫生部目前正等待有关当局的调查结果，之后才决定下一步行动，以进一步强化安全措施，并恢复飞行医生服务的营运。
+
+“旗下共有7支飞行医生服务团队，为约1万4000至1万5000名一般交通路线难以到达的内陆地区居民提供服务。”
+
+另一方面，卫生总监拿督马哈达说，卫生部将按照卫生部长的指示，评估并重新检讨飞行医生服务所有相关合约。
+
+不过，他拒绝置评涉事直升机被指机龄已高的说法，并表明应交由负责调查事故的民航管理局（CAAM）处理。
+
+他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说，飞行医生服务医护人员目前每趟任务可获得30令吉津贴，也将纳入本次检讨范围。
+
+卫生部在该直升机事故发生后，随即宣布暂缓飞行医生服务，以便全面评估该服务的安全与营运机制。
+
+有关评估将涵盖飞行医生服务的整体服务框架，包括合约、治理、运作安全、服务覆盖需求，以及现有服务模式的成效。
+
+標籤：飞行医生服务暂停启动替代方案·4机构助卫生部提供内陆空中医疗、news malaysia
+
+
+---
+### 房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准
+
+*2026-09-13 13:27｜BERNAMA*
+
+房地部拨642万推环境卫生运动 · 艾曼
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0a5457c14ddc0ac8671582fab2255af35e706307a1848&q=75"></div>
+
+（甲抛峇底13日马新社讯）自2021年至今年期间，房屋及地方政府部发放642万7000令吉，在635个地方政府管辖地区推行环境卫生运动。
+
+房地部副部长拿督艾曼阿蒂拉说，这笔通过地方政府局发放的拨款用于提升公共设备，以及提高社区环境清洁和卫生标准。
+
+“环境卫生不仅与清洁有关，同时与人民的健康、安全和生活质量具直接关系。
+
+“有鉴于此，在打造清洁、健康和安全的环境方面，需要地方政府持续采取行动和整个社区的合作，令清洁成为共同责任。”
+
+她今天在2026年全国世界环境卫生日庆典开幕礼暨地方政府大会闭幕仪式致词时，这么说。
+
+艾曼阿蒂拉说，房地部通过地方政府局和健康大马国家议程（ANMS）拨款，在今年把推行环境卫生运动的拨款增至106万令吉，去年的拨款为86万令吉。
+
+她指出，增加拨款之举反映政府致力于增强地方政府能力，在基层推行具高影响力的计划。
+
+她也说，今年房地部环境卫生运动从原有的6个次计划扩大至8个，新增“苍蝇滋生管控运动”和“清洁夜市运动”。
+
+另外6个运动分别是预防骨痛热症运动、灭鼠运动、清洁食肆运动、清洁巴刹运动、“BMW”地方政府清洁公厕运动，以及流浪动物管理运动。
+
+標籤：房地部拨642万推环境卫生运动 · 艾曼阿蒂拉：提升环境卫生标准、news malaysia
+
+
+---
+### 医保涨或致政府医院病患增·卫生部持续规划和预测应对
+
+*2026-09-13 17:57｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F23c6b1d4c0ebe714966fd0f64a3ef10963450e10568af&q=75"></div>
+
+（乔治市13日马新社讯）随着医疗保险费用上涨，卫生部持续针对医疗服务需求进行规划和预测，以应对政府医院病患人数可能增加的情况。
+
+卫生总监拿督马哈达说，有关规划和预测是公共医疗领域日常和长期规划的一部分，其中也包括评估财政需求，以应对医疗服务需求的变化。
+
+他今日为2026年马来西亚创伤大会（MTC）主持开幕式后对记者说：“在医疗服务方面，尤其是公共医疗领域，无论是日常还是未来规划，我们都会预测可能出现的情况等等。
+
+“这些预测是制定规划，以及政府提供财政支持的依据之一，以确保妥善应付医疗服务需求，政府也会以此为根据，在财政等方面给予相应支持。”
+
+他是回应媒体引述KSI亚太策略研究院主席丹斯里杨元庆指出，医疗保险费用每年上涨高至20%的情况令人担忧，必须受到严正关注，以免进一步加重人民的经济负担。
+
+杨元庆指出，这个涨幅比私人医疗领域逐年调高的收费更为显著，不仅对病患和公众造成压力，也会增加政府在医疗拨款方面的负担。
+
+马哈达说，卫生部也关注到医保费用被指每年涨幅高达两成的问题，因为这可能加重人民负担，并影响公众对公共医疗服务的使用需求。
+
+他说，卫生部目前正与财政部通过跨部门联合委员会合作研究该问题，包括政府通过基本医疗及健康保险与伊斯兰保险计划“Medi-Asas”所采取的措施。
+
+Medi-Asas旨在让大马人民能获得更可负担且具永续性的医疗保障。
+
+“至于保险等事务，主要涉及其他负责监管保费等方面的机构。因此，正如我刚才一开始所说，这类问题涉及其他机构，而我们也已经与相关机构展开合作，以处理相关事项。”
+
+標籤：医保涨或致政府医院病患增·卫生部持续规划和预测应对、news malaysia
+
+
+---
+### 环境局名义信函文件·非官方渠道发出无效
+
+*2026-09-13 18:52｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6a7dcc96f8c2456a0518f54a6c6668266aa6279259121&q=75"></div>
+
+（布城13日马新社讯）环境局强调，任何使用该局官员姓名、职务或资料处理公务，但并非通过规定的官方渠道和程序发出的信函或文件均属无效，也不会被承认为该局的正式文件。
+
+环境局指出，近期社交媒体流传多项相关事件，媒体也报道有人滥用环境局名称、官员姓名和资料进行预订与采购事务，包括据报道发生在吉隆坡的案件，因此阐明此事。
+
+“环境局不允许任何人在未经授权的情况下使用本局官员的姓名、职务或资料，因为这可能误导公众和利益相关方，并有损本局的公信力与廉正。”
+
+环境局今日发文告严正否认该局和官员涉及任何由其他人士冒用该局官员姓名、职务或身份进行的预订、采购、委任供应商或任何采购交易的行为。
+
+文告说，该局严正看待此事，已向警方报案要求展开进一步调查，并将全力配合调查，并确保依法处理此事。
+
+“环境局的一切公务，包括采购和供应商委任事宜，都必须按照规定的方式、程序和官方渠道进行。”
+
+环境局指出，任何人士若对使用环境局名义发出的信函或文件的真实性存有疑问，受促通过官方渠道直接向环境局求证。
+
+標籤：环境局名义信函文件·非官方渠道发出无效、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体今早移交家属
+
+*2026-09-13 11:03｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0ea8ab8646771d9ffe066d19d885a4016aa61270b03b7&q=75"></div>
+
+（吉隆坡13日马新社讯）卫生部长拿督斯里祖基菲里阿末博士说，弄勒浪飞行医生服务（FDS）直升机事故5名罹难者的遗体通过脱氧核糖核酸（DNA）分析鉴定身份之后，已于今早在美里医院法医部移交予家属。
+
+他今天发文告说，卫生部在警方和大马化学局正式鉴定罹难者身份后，协调把遗体运往各个安葬地点。
+
+他指出，艾努医生遗体将通过大马皇家空军专机从美里运往吉兰丹哥打峇鲁，并安葬在彭加兰芝柏里格德柏穆斯林墓园。
+
+他说，护士黛布拉遗体则将通过飞机从美里运往古晋，于周一（14日）在甘榜瑟玛当下葬；护士洁西巴雅遗体也将于今天从美里医院运回家，葬礼将于周一在蓝卑尔婆罗洲福音墓园。
+
+他也说，助理医疗官亚历克森遗体将于今天从美里医院运回家，并在周二（15日）葬于蓝卑尔圣公会墓园。
+
+“机师再诺遗体将通过马航的航班从美里运往吉隆坡国际机场第一航厦，下葬于森美兰新那旺Forest Height墓园。”
+
+祖基菲里感谢大马武装部队提供大马皇家空军后勤设备，把罹难者遗体运回半岛。
+
+他也向警方、大马化学局、消拯局、砂拉越伊斯兰宗教局（JAIS）、美里医院管理层，以及所有参与搜救行动至处理遗体事务的相关机构致以谢意。
+
+他强调，随着飞行医生服务暂时停止，以展开调查、审查及全面评估，卫生部继续加强与消拯局的战略合作，以支持紧急医疗后送（MEDEVAC）行动顺利进行。
+
+他也感谢人民在这起不幸事件，对医护人员及罹难者家属给予关怀、祈祷与支持。
+
+標籤：飞医直升机事故：5罹难者遗体今早移交家属、news malaysia
+
+
+---
+### 飞医直升机事故：5罹难者遗体移交家属 【视频】
+
+*2026-09-14 09:15｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F863d22264acf35e9761e85605dd3c2c46aa52886b1c01&q=75"></div>
+
+（美里12日马新社讯）弄勒浪飞行医生服务（FDS）直升机事故的5名罹难者遗体，已于今日分别移交予家属。
+
+砂拉越警察总监拿督莫哈末再纳指出，随着移交程序完成，接下来的事宜包括将遗体运返家乡，将由家属通过相关方协助处理。
+
+“……我们已将所有遇难者（遗体）移交给家属，以进行后续安排。”
+
+他今日在美里医院对记者说，将根据各家庭的需求安排航班，部分遗体预计明日运返。
+
+“部分家属可能会选择商业航班，至于其他航班安排，则视实际安排而定。”
+
+他提到，警方也已完成罹难者个人物品的辨认程序，以移交予家属。
+
+莫哈末再纳说，空难调查局（BSKU）目前正持续调查事故真正肈因。
+
+执行飞医服务的直升机周二在弄勒浪坠毁，机上5人全数罹难。
+
+標籤：飞医直升机事故：5罹难者遗体移交家属 【视频】、news malaysia
+
+
+---
+### 公开面试直接登门方式招募·公服委会填补逾千护士空缺
+
+*2026-09-12 18:21｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F00bb1c560b67ab39431c78f381bbac046aa52276c97e6&q=75"></div>
+
+（江沙12日马新社讯）公共服务委员会至今已填补公共领域逾1000个护士职位空缺，并通过公开面试招募，以加快填补空缺。
+
+公服委会主席拿督斯里阿末再拉尼指出，这项措施是该委员会应对关键职位人力需求所采取的即时行动之一，尤其是在医疗领域需求甚高的护士职位。
+
+“截至目前，我们需要大约1400多名护士，已填补逾1000个职位，所以还有数百名护士需要尽快填补。”
+
+他今日为公服委会乌鲁芝宁（Ulu Chenein）原住民村昌明领养村项目主持移交仪式主后说，这项工作会持续进行，因为部分护士也需要接受培训，而培训需要一定时间。
+
+阿末再拉尼说，自今年初，公服委会已通过在全国举办的多场职业嘉年华，推行公开面试及“直接登门”方式，以让更多符合资格的青年有机会加入公共服务。
+
+他提到，持有护理文凭的求职者可直接到场参加面试，而尚未在线上提交申请者，也可在面试中心完成公服委会申请手续后，再参加面试。
+
+“这也是我们加快程序而采取的一项突破性措施。如果采用一般程序，有时可能会出现延误问题。除了护士职位，公服委会也着重填补其他需要紧急招募的关键职位，包括公共卫生助理（PKA）。
+
+“护士职位的需求非常高，尤其是随着医疗保健业在我国变得日益重要。我们的目标通常是将护士（招进）公共领域，因为私人领域提供的待遇可能更好，导致相当一部分护士选择加入私人领域，而不是成为公务员。”
+
+此外，兼任司法及法律服务委员会（SPKP）主席的阿末再拉尼说，政府不会阻止公务员在合约期满后寻找更好的就业机会，而公服委会将通过持续招募新人才，确保落实接替人力计划。
+
+“他们在受委任时，确实是有规定的合约（期限），但合约期满后，他们便享有自由。我们不能阻止任何有意谋取更好就业机会的政府官员。
+
+“我们相信接替人力计划非常重要，因此会寻找培训新人的方式。我相信，如果我们走进玲珑芝宁垦殖区等甘榜，就能找到有意加入这项服务的青年。”
+
+標籤：公开面试直接登门方式招募·公服委会填补逾千护士空缺、news malaysia
+
+
+---
+### 安华：国家不应为还债牺牲民祉
+
+*2026-09-13 18:52｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F984eff53a2271d3dc65357540c0619e86aa6805acf0bd&q=75"></div>
+
+（新德里13日马新社讯）首相兼财长拿督斯里安华呼吁建立更公平的全球融资体系，并强调任何国家都不应被迫在偿还债务与履行对人民的责任之间作出取舍。
+
+“许多发展中国家正面对债务困境，或面临严重的债务风险，其中一些国家支付的债务利息甚至高于用于青年教育或照顾病患的开销。
+
+“任何国家都不应被迫在履行还债义务与履行对人民的责任之间作出选择。”
+
+他于今天闭幕的第18届金砖国家（BRICS）领导人峰会上，发表题为“塑造包容性全球增长的未来”的国家声明时这么说。
+
+安华指出，融资机制必须切合实际需求，并强调满足基本需求和提供公共产品的前提是，不应该导致国家陷入不可持续的债务陷阱。
+
+他也强调，在健全和永续的条件下，商业资本能够发挥重要作用，并呼吁推动新开发银行（New Development Bank）、本币结算机制，以及发挥伊斯兰资本市场潜力等倡议取得进展。
+
+安华促请各国采取具体行动，消除不公平贸易做法，并分享发展经验，同时加强技术合作，以及在半导体和人工智能（AI）等新兴领域提供培训。
+
+谈到绿色转型时，他说，各国应根据自身情况和发展阶段，以不同速度和路径推进转型。
+
+“作为我国转型进程的一部分，我们需要投资碳捕集、利用与封存（CCUS）等技术。”
+
+安华也形容金砖国家机制具有“关键的地缘经济优势”，并指出其庞大的综合市场可为贸易多元化创造机会，同时协助成员经济体减少对传统西方市场的过度依赖。
+
+“通过创造协同效应，并加以发掘和充分利用，将成为推动经济增长与共享繁荣的动力。”
+
+至于西亚局势，安华指出，当战争正在推高能源价格，并威胁各国经济所依赖的海上航道之际，就无法真正讨论包容性增长与繁荣。
+
+“马来西亚的立场明确。国家主权必须受到尊重，平民须受到保护，而全球经济的命脉不应沦为战场。
+
+“那些最有能力影响局势发展的国家，尤其肩负防止局势进一步升级的责任。”
+
+安华说，大马希望金砖国家能明确表态“占领、定居殖民主义，甚至更确切地说‘定居者恐怖主义’，都不应成为任何人的宿命；生命的价值不应因身处何地而有所不同。”
+
+他指出，金砖国家机制能为各国提供更多选项，并增强各国塑造周边世界的能力，但他强调，影响力本身并非最终目的。
+
+“对大马而言，战略自主意味着拥有选择自身道路的自由，并在关键时刻有勇气坚持自己的选择。作为金砖国家伙伴国，大马希望本着这个精神做出贡献。”
+
+標籤：安华：国家不应为还债牺牲民祉、news malaysia
+
+
+---
+### 安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖
+
+*2026-09-13 17:06｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F714e8bc9ba76b5867bc099fc4637055d6aa6676fcce1e&q=75"></div>
+
+（新德里13日马新社讯）首相兼财长拿督斯里安华在第18届金砖国家领导人峰会结束后，启程前往印度南部的喀拉拉邦，展开其印度工作访问的第二站。
+
+载送安华的专机于当地时间下午2时15分（大马时间下午4时45分）从新德里巴拉姆空军基地起飞，前往喀拉拉邦的科泽科德。
+
+在这座沿海城镇，安华将与印度大宗教司谢赫阿布巴会晤，就社区发展、教育提升及宗教间和谐交流看法。
+
+此外，首相也计划会见喀拉拉邦首席部长萨迪山及邦长阿勒卡。
+
+標籤：安华赴南印度喀拉拉邦访问·会晤大宗教司及邦政府领袖、news malaysia
+
+
+---
+### “Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及
+
+*2026-09-13 15:56｜BERNAMA*
+
+“Virgo Transport 8”客船失联 · 外交部
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F26b7c351e801802331c3be31eb9cfe3f6899b9eab3039&q=75"></div>
+
+（吉隆坡13日马新社讯）大马外交部没接获任何有关大马人涉及“Virgo Transport 8”号客船在爪哇海域失联事件的信息。
+
+外交部发文告说，该部关注关于这艘客船的报道，并与印尼相关当局保持联系，以获取官方乘客名单及有关事件的进一步核实信息。
+
+“在这初步阶段，外交部没接获任何信息显示有大马公民涉及其中。”
+
+外交部提到，大马驻雅加达大使馆与印尼有关当局保持联系，以核实乘客信息及获取最新进展。
+
+该部也劝请身处印尼，或前往印尼的大马公民遵守当地有关当局发布的任何指示，并鼓励大马公民通过 e-Konsular网站 https://ekonsular.kln.gov.my 登记，并确保联络资料保持最新，以便在必要时得以联系及获领事协助。
+
+若欲提供相关信息或寻求领事协助，可致电大马驻雅加达大使馆，电话号码为+62 21 522 4947；若在非办公时间寻求协助，大马公民可拨打大使馆紧急求助热线+62 813 8081 3036。
+
+另外，大马公民也可通过发送电邮至 mwjakarta@kln.gov.my 联络大使馆。
+
+根据媒体报道，印尼有关当局称载有243名乘客的“Virgo Transport 8”号客船于星期天凌晨在爪哇海域失联，其中103人获救，1人死亡，其余人士仍失联。
+
+標籤：“Virgo Transport 8”客船失联 · 外交部：没信息显示大马人涉及、news malaysia
+
+
+---
 ### 特百惠委任唯一经销商续留大马市场
 
 *2026-12-21 20:52｜BERNAMA*
@@ -786,15 +956,9 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
-*2026-12-21 20:38*
+*2026-12-21 20:38｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-21/12/2026 08:38 PM
+逾213亿令吉多缴税款已退还 · 允商家
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
 
@@ -830,57 +994,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-KEYWORDS
-
-14h ago
-
-15h ago
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650582#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
 ---

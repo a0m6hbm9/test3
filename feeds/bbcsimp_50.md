@@ -4,6 +4,8 @@
 
 中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+
 圖像加註文字， 中國遊客在俄羅斯旅遊。圖中並非被罰款遊客。
 
 一名中國遊客在俄羅斯遠東城市符拉迪沃斯托克（Vladivostok；中國舊稱「海參崴」）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布（122美元；803元人民幣；4,006元新台幣）。
@@ -22,7 +24,7 @@
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
@@ -98,7 +100,7 @@
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -230,6 +232,8 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
 西方歷史學界通常將長津湖戰役的時間定為1950年11月27日至12月13日，但近年來，中國官媒逐漸將12月24日塑造為替代「平安夜」的敘事符號。
@@ -337,6 +341,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 事實上，上海市自2016年起已明確規定，提供網約車服務的車輛及司機均須領取「車牌」和「人牌」。當時，上海要求車輛及司機亦須為「滬人滬車」——這一規定曾是中國各省市針對網約車中最嚴格的規定。
 
 不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
@@ -636,6 +642,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 海格羅夫花園（Highgrove Gardens）將貫穿整個聖誕廣播。英王一直率先在莊園推行有機及可持續的園藝和農業耕作方式，並形容自己的願景是讓花園「賞心悅目，與大自然和諧共存」。人與自然之間的聯繫將成為今年聖誕文告的部分內容。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+
 海格羅夫菜園（Highgrove Kitchen Garden）的高級園藝師薩布麗娜·伍德（Sabrina Wood）說：「能夠在一個對他如此特別、又可以與大家分享的地方錄製文告，實在很好。」
 
 「這座花園是他親手打造的，他把自己融入了花園之中，這正是它真正特別的地方。」
@@ -681,6 +689,8 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 《一般數據保護條例》（GDPR）是規範歐盟企業如何使用個人數據的隱私法。
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
 
@@ -824,6 +834,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 布拉金斯卡婭說：「妻子告訴丈夫，如果胚胎無法存活，他們就要離婚，因為他們已經沒有其他辦法共同生育孩子。」
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+
 丈夫現在希望將胚胎轉移到鄰國亞美尼亞，但妻子擔心胚胎無法在運送途中存活。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa475%2Flive%2F5b6d27f0-fb03-11f1-a65e-c357c97eeb8b.jpg.webp&q=75"></div><p align="center"><em>在格魯吉亞首都第比利斯一間診所的實驗室內，一名醫生正為一枚卵子進行人工授精，受精卵其後將被植入一名格魯吉亞代孕母親的子宮內（資料圖片）</em></p>
@@ -909,6 +921,8 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 當地媒體報導，司機的僱主星期三傍晚致電當局，表達對該男子精神狀態的擔憂，並告訴警察，該男子曾表示想開車去「看外星人」。
 
 警察派出警員追截司機。儘管警員多次警告他停車，他仍繼續駕駛，其後與其他車輛相撞。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 警員向該男子開槍後，巴士終於停下。當時距離警察表示接獲最初求助電話，已過了約兩小時。
 
@@ -1090,7 +1104,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 

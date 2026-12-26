@@ -1,6 +1,6 @@
 ### Russia launches missile attack on Kyiv after Christmas ceasefire expires
 
-*2026-12-26 01:15*
+*2026-12-26 02:03*
 
 Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
 
@@ -14,11 +14,19 @@ This year's traditional Christmas message had a personal feel to it having been 
 
 
 ---
-### Watch: The King's Christmas message in full
+### Harry Potter fans and critics give their verdicts on new TV show
 
-*2026-12-25 15:10*
+*2026-12-25 17:42*
 
-King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
+After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+
+
+---
+### Bruce Willis' wife calls for US dementia registry
+
+*2026-12-25 21:01*
+
+Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
 
 
 ---
@@ -27,14 +35,6 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 *2026-12-25 18:38*
 
 The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
-
-
----
-### Harry Potter fans and critics give their verdicts on new TV show
-
-*2026-12-25 17:42*
-
-After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 
 
 ---
@@ -126,11 +126,11 @@ After the mildest Christmas morning on record, Christmas Day came fractionally c
 
 
 ---
-### Bruce Willis' wife calls for US dementia registry
+### Watch: The King's Christmas message in full
 
-*2026-12-25 21:01*
+*2026-12-25 15:10*
 
-Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
 
 
 ---

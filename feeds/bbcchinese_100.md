@@ -456,6 +456,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 國王的文告圍繞科技迅速發展與人際互動之間的張力，也觸及許多家庭在聖誕節當天可能正在面對的難題。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+
 國王說：「有時候，隨着變革步伐加快，我們周遭的社區不斷演變，我們很容易感到不安，甚至恐懼，並忽略了那些將我們團結起來的事物。」他補充說，新科技的潛力「幾乎無限，既可以帶來巨大的益處，也可以造成嚴重的傷害」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3689%2Flive%2Fdf7ac6a0-ffcd-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（19/12/2026）</em></p>
@@ -1225,6 +1227,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -2609,6 +2613,8 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 圖像來源， iStock / Getty Images Plus
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T01:55:02+00:00</updated>
+  <updated>2026-12-26T02:23:38+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690</id>
+    <title>Firefighters praised for saving town on Christmas Day</title>
+    <updated>2026-12-26T02:23:38+00:00</updated>
+    <author>
+      <name>Jarrod Lucas, Rachel Jennings, Andrew Chounding, and Kirsty Lichtenstein</name>
+    </author>
+    <content type="html"><![CDATA[<p>Authorities hail the efforts of fire crews in Western Australia's Great Southern region who saved a small town from a devastating bushfire on Christmas Day.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690"/>
+    <summary>Authorities hail the efforts of fire crews in Western Australia's Great Southern region who saved a small town from a devastating bushfire on Christmas Day.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-26T02:23:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/what-audio-porn-is-offering-women/107404916</id>
+    <title>Desire, connection, safety — what audio porn is offering women</title>
+    <updated>2026-12-26T02:00:00+00:00</updated>
+    <author>
+      <name>Kellie Scott, Sarah Mashman, Elsa Silberstein, and Emma Morris</name>
+    </author>
+    <content type="html"><![CDATA[<p>Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/what-audio-porn-is-offering-women/107404916"/>
+    <summary>Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.</summary>
+    <category term="Sexual Activity"/>
+    <category term="Pornography"/>
+    <published>2026-12-26T02:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802</id>
     <title>LeBron James faces son on Christmas Day in NBA first</title>
@@ -36,7 +65,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270</id>
-    <title>Live: Sydney Hobart fleet make final preparations for iconic race</title>
+    <title>Live: Sydney Hobart begins as supermaxis battle out of the harbour</title>
     <updated>2026-12-26T00:58:12+00:00</updated>
     <author>
       <name>Andrew McGarry</name>
@@ -64,7 +93,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564</id>
-    <title>Trail runners under fire over impact on Perth bushland</title>
+    <title>Runners hit back at proposed trail plan that would 'decimate' their community</title>
     <updated>2026-12-26T00:08:49+00:00</updated>
     <author>
       <name>Nicolas Perpitch</name>
@@ -140,15 +169,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Live: Play resumes after delay as NZ's double strike puts Aussies under pressure</title>
+    <title>Live: Australia in trouble after lunch as Head falls short of half-century</title>
     <updated>2026-12-25T22:51:52+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.
+    <content type="html"><![CDATA[<p>Kyle Jamieson removes Travis Head as New Zealand tightens its grip in the second session on day one of the Boxing Day Test in Melbourne. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
-    <summary>Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.</summary>
+    <summary>Kyle Jamieson removes Travis Head as New Zealand tightens its grip in the second session on day one of the Boxing Day Test in Melbourne. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-25T22:51:52+00:00</published>
@@ -233,9 +262,9 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378"/>
     <summary>Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.</summary>
+    <category term="Performing Arts"/>
     <category term="Arts, Culture and Entertainment"/>
     <category term="Human Interest"/>
-    <category term="Performing Arts"/>
     <published>2026-12-25T20:01:50+00:00</published>
   </entry>
   <entry>
@@ -252,7 +281,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548</id>
-    <title>Late morning surge to Boxing Day sales as retailers look for boost</title>
+    <title>Retailers look to Boxing Day sales for $1.64 billion boost after tough year</title>
     <updated>2026-12-25T19:44:17+00:00</updated>
     <author>
       <name>Melissa Brown</name>
@@ -340,34 +369,5 @@
     <category term="Migration Policy"/>
     <category term="Cost of Living"/>
     <published>2026-12-25T18:50:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742</id>
-    <title>Rare rainforest restored thanks to half a century of pulling weeds</title>
-    <updated>2026-12-25T18:45:04+00:00</updated>
-    <author>
-      <name>Sarah Moss</name>
-    </author>
-    <content type="html"><![CDATA[<p>Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742"/>
-    <summary>Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.</summary>
-    <category term="Forest Regeneration"/>
-    <published>2026-12-25T18:45:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280</id>
-    <title>I watched dozens of new movies in 2026. Here are the best and the worst</title>
-    <updated>2026-12-25T18:30:00+00:00</updated>
-    <author>
-      <name>Velvet Winter</name>
-    </author>
-    <content type="html"><![CDATA[<p>From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280"/>
-    <summary>From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-25T18:30:00+00:00</published>
   </entry>
 </feed>

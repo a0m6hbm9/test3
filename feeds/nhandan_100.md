@@ -1342,20 +1342,6 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 
 ---
-### 12月25日越南证券市场数据一览 【图表新闻】
-
-*2026-12-25 20:30｜更新：2026-12-26 06:05｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgqcObyRn3RQq1ZR_5EWDtTbkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
-
-2026年12月25日星期五 20:30
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
-
-標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
-
-
----
 ### 在升龙皇城遗产空间展现老街之美
 
 *2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
@@ -2207,12 +2193,6 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 *2026-12-25 10:08｜Nhan Dan Online*
 
 在2026年越南国家创新创业节（TECHFEST Vietnam 2026）框架内，日前，越南科技部创业与科技企业局同国家创新研究院联合举办《2026年越南创新创业生态系统报告》发布会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbECD7c-UtQh1vlJ3IsyWKpCk1RNfCdzf9gd5gFU7d6Q%2F2512dn.jpg.webp&q=75"></div>
-
-2026年12月25日星期五 23:03
-
-向海外开展线上销售要求企业深入理解市场、制定契合的营销策略并实现高效运营。不同的市场需要采取差异化的切入方式与销售组织模式。
 
 標籤：创新创业企业、创新创业节、创业与科技企业局、科学技术部、'创新创业企业、科学技术部'
 

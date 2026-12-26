@@ -150,31 +150,29 @@ Dengan penarikan 30 kerusi daripada BN, Kerajaan MADANI masih mempunyai 126 keru
 
 
 ---
-### Lelaki maut dalam kemalangan kendiri di Jalan Miri-Bintulu
+### Anwar beri amaran tindakan lebih tegas terhadap penyelewengan, ketirisan
 
-*2026-12-25 05:51｜TVS*
+*2026-12-25 09:58｜更新：2026-12-25 10:00｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-JBPM-KEMALANGANKENDIRI-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
 
-MIRI, 25 Dis: Seorang lelaki berusia 48 tahun maut selepas pikap yang dipandunya terlibat dalam kemalangan kendiri di Jalan Miri-Bintulu, Kampung Bakam, pagi tadi.
+LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim memberi amaran akan bertindak lebih tegas terhadap kegiatan penyelewengan, kebocoran dana awam dan penyalahgunaan kuasa oleh mana-mana pihak.
 
-Mangsa, Kee Mohd Herwin Mohd Hairum, disahkan meninggal dunia oleh pihak Kementerian Kesihatan Malaysia (KKM) di lokasi kejadian.
+Anwar yang juga Menteri Dalam Negeri berkata tindakan membanteras ketirisan tidak boleh dikompromi walaupun mungkin tidak disenangi pihak tertentu, khususnya mereka yang terkesan dengan tindakan penguatkuasaan undang-undang.
 
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.15 pagi sebelum sepasukan anggota dari Balai Bomba dan Penyelamat (BBP) Miri Sentral tiba di lokasi pada jam 7.35 pagi.
+Beliau berkata usaha menyelamatkan negara daripada ketirisan perlu menjadi keutamaan kerana amalan menggunakan kedudukan dalam kerajaan, jabatan dan agensi untuk mengumpul kekayaan peribadi tidak boleh terus dibiarkan.
 
-“Setibanya pasukan bomba, mangsa didapati sudah dikeluarkan daripada kenderaan oleh orang awam sebelum ketibaan pasukan penyelamat.
+Katanya amalan itu termasuk pemberian kontrak, projek dan biasiswa kepada ahli keluarga atau individu yang tidak layak kerana mempunyai hubungan dengan pihak tertentu.
 
-“Pihak KKM yang berada di lokasi mengesahkan mangsa meninggal dunia di lokasi kejadian,” kata kenyataan itu.
+“Yang tak layak, oleh kerana dia anak pinak kita, kita serahkan. Baik kontrak, baik projek, baik biasiswa. Ini mesti dan wajib dihentikan. Kita nak anak-anak kita semua bersaing dan beri ruang kepada mereka, berikan keadilan kepada mereka,” katanya selepas menunaikan solat Jumaat di Masjid A’ishah di sini, hari ini.
 
-Pasukan bomba kemudian menjalankan tindakan keselamatan dengan memotong wayar terminal bateri kenderaan bagi mengelakkan sebarang risiko lain.
+Perdana Menteri berkata peluang sewajarnya diberikan kepada semua pihak berdasarkan kelayakan dan prinsip keadilan, bukannya hubungan kekeluargaan atau kepentingan peribadi.
 
-Mangsa seterusnya diserahkan kepada pihak Polis Diraja Malaysia (PDRM) untuk tindakan lanjut.
+Dalam pada itu, beliau berkata tindakan agresif Polis Diraja Malaysia (PRDM), Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) dan agensi penguat kuasa lain telah berjaya membongkar lebih banyak kegiatan jenayah serta penyelewengan.
 
-Operasi yang diketuai PBK I Mohammad Fairus Apit itu melibatkan enam anggota dengan bantuan sebuah jentera FRT dan sebuah EMRS.
+“Sebab itu orang menyatakan nampak sekarang (pembongkaran kes) banyak. Ya kerana pihak PDRM, SPRM, agensi-agensi penguatkuasaan lebih tegas dan keras sekarang,” katanya.
 
-Turut berada di lokasi ialah KKM, PDRM dan Angkatan Pertahanan Awam Malaysia (APM)
-
-Operasi ditamatkan sepenuhnya pada jam 8.01 pagi. – TVS
+Anwar berkata keselamatan negara bergantung pada tumpuan terhadap pembangunan ekonomi, pembelaan nasib rakyat khususnya golongan berpendapatan rendah serta usaha membendung ketirisan. -TVS
 
 
 ---
@@ -332,35 +330,11 @@ Operasi ditamatkan sepenuhnya pada jam 8.01 pagi. – TVS
 
 
 ---
-### Mayat mangsa bot karam di Wallace Bay ditemukan
-
-*2026-12-25 10:57｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T171903.983.jpg?w=800&ssl=1&quality=75"></div>
-
-TAWAU, 25 Dis: Mayat lelaki yang dilaporkan hilang selepas bot nelayan karam di perairan Wallace Bay, Pulau Sebatik, semalam ditemukan di kawasan bakau pesisir Sungai Gagasan, petang tadi.
-
-Mangsa, Syed Mohd Idrus Syed Umar Ali, 37, ditemukan pasukan penyelamat pada pukul 1.48 petang ketika air surut.
-
-Maritime Rescue Sub Centre (MRSC) Kota Kinabalu dalam kenyataan hari ini memaklumkan mayat mangsa dibawa ke Jeti Gunasama APMM-PPM sebelum diserahkan kepada polis untuk tindakan lanjut.
-
-“Ahli keluarga mangsa turut berada di lokasi bagi proses pengecaman dan mengesahkan identiti mangsa yang dicari,” menurut kenyataan itu.
-
-Dalam kejadian kira-kira pukul 4.10 pagi semalam, bot nelayan berkenaan dilaporkan karam dipukul ombak ketika dalam perjalanan pulang selepas menangkap ikan.
-
-Operasi mencari dan menyelamat (CARILAMAT) yang memasuki hari kedua hari ini meliputi kawasan seluas 47 batu nautika persegi menerusi pencarian di laut dan pemantauan udara.
-
-Sebanyak enam aset laut dan sebuah helikopter Pasukan Gerakan Udara (PGU) polis digerakkan dalam operasi bersepadu membabitkan Maritim Malaysia, Pasukan Polis Marin (PPM), Jabatan Bomba dan Penyelamat Malaysia (JBPM) serta Angkatan Pertahanan Awam (APM) dengan bantuan komuniti maritim setempat.
-
-Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat mangsa. – TVS
-
-
----
 ### 砂元首：公仆须坚守廉正 提升行政效率
 
 *2026-12-24 10:36｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
 
@@ -416,7 +390,7 @@ Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat 
 
 *2026-12-24 10:31｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg&q=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪促请砂人民积极提升科技能力，掌握专业技能，并拥有自主知识产权，确保科技发展所创造的经济价值，不再由他人掌控。
 
@@ -438,7 +412,7 @@ Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat 
 
 *2026-12-24 09:17｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg&q=75"></div>
 
 （古晋24日讯）古晋南市市政局捐赠5台链锯予砂消拯局，以加强消拯人员处理市区树木倒塌事故及清除危险树枝的能力，进一步保障民众安全。
 
@@ -460,7 +434,7 @@ Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat 
 
 *2026-12-24 09:04｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KPN-KENYATAAN.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KPN-KENYATAAN.jpg&q=75"></div>
 
 （吉隆坡24日讯）针对马来西亚边境管制与保护机构（AKPS）前总监拿督斯里莫哈末苏海里所发出的停职令，并不属于惩罚，也不代表已裁定他涉及任何罪行。全国总警长丹斯里莫哈末卡立解释，这项行动属于公务纪律管理程序中的行政措施。
 

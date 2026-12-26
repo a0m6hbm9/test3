@@ -592,16 +592,6 @@
 
 
 ---
-### 軍機申請人數登記
-
-*2026-12-26*
-
-【本報訊】為疏運滯留旅客，今(26)上午進行軍機人數登記，有需要旅客10:00前馬祖航空站登記，若人數達啓動標準即進行後續申請作業。
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
 ### 王忠銘第二任期就職　以「世代接力、幸福永續」擘劃馬祖未來
 
 *2026-12-25*
@@ -734,7 +724,7 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223123442_21.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223123442_21.jpg&q=75"></div>
 
 【本報訊】馬祖酒廠與泰山企業三年經銷合作即將告一段落，為感謝泰山企業過去三年來協助推廣馬祖酒品、拓展台灣市場的努力，縣長王忠銘利用赴台機會特別前往泰山企業拜會董事長劉偉龍，雙方回顧合作歷程，王忠銘致贈以「偉業龍騰．忠誼永銘」為題的奔馬琉璃，象徵對這段合作情誼的珍惜與感謝。
 
@@ -762,7 +752,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222133511_11.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222133511_11.png&q=75"></div>
 
 【本報訊】國家發展委員會主委葉俊顯今（22）日率國土區域離島發展處處長黃文彥等人前往馬祖酒廠南竿二廠新建工程現場視察，了解工程規劃及未來營運方向，並就智慧化生產、製程自動化及觀光工廠等面向提出建議，期盼結合科技應用與產業轉型，提升馬祖高粱酒產業競爭力。
 
@@ -782,7 +772,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221132015_71.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221132015_71.jpg&q=75"></div>
 
 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。
 
@@ -818,9 +808,9 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_86.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_86.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_58.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_58.jpg&q=75"></div>
 
 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！
 
@@ -858,7 +848,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219104527_89.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219104527_89.JPG&q=75"></div>
 
 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。
 
@@ -874,7 +864,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219102745_80.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219102745_80.JPG&q=75"></div>
 
 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。
 
@@ -888,9 +878,9 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170559_12.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170559_12.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170618_27.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170618_27.jpg&q=75"></div>
 
 【本報訊】連江縣政府教育處今(19)日在中正國中小舉辦「115學年度科技教育創意實作—生活科技組競賽」，共有來自介壽、中正、東引及中山4校共6隊、18名國中學生參加競賽，以「災後安全巡檢與緊急救援挑戰」為主題，打造遙控運輸裝置，考驗設計、實作與團隊合作能力。比賽結果第一名由東引國中林芷琦、鄭琇芸、林靖雅奪得。
 
@@ -914,9 +904,9 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218113526_25.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218113526_25.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218113545_67.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218113545_67.jpg&q=75"></div>
 
 【本報訊】介壽村謝鶯金女士歡慶95歲壽辰，代理秘書長陳明傑今（18）日上午偕同南竿鄉長林志東前往縣立醫院護理之家祝壽，親自為壽星戴上金戒指，致贈祝壽禮金與禮物，獻上生日祝福；祝福謝鶯金健康喜樂、福壽綿長。在家屬及照護人員陪伴下，謝女士度過溫馨的生日，也感受到各界的關懷。
 
@@ -937,5 +927,33 @@
 *2026-12-17*
 
 【本報訊】「經過郵局前被拍照了嗎？」近期有民眾反映，行經南竿福澳郵局前，發現新設測速照相設備閃光，擔心遭到取締開罰。縣警局表示，南、北竿近期新設及更新的4處測速照相設備，目前仍在測試及驗收階段，尚未正式執法，後續須報請警政署核定並依法公告，預計116年4月1日啟動取締。
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
+### 介壽附幼48童參訪縣府　認識公共建設與兒少安全觀念
+
+*2026-12-17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141109_15.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141131_94.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141148_92.jpg&q=75"></div>
+
+【本報訊】介壽國中小附設幼兒園大班藍天班、白雲班共48位小朋友，今(17)日上午在師長帶領下參訪連江縣政府，透過工程介紹、社福闖關及文書作業體驗，認識地方政府與公共事務，了解各處室工作，培養感恩及關懷家鄉的情懷。
+
+副縣長陳冠人到場歡迎小朋友，親切詢問大家參訪是否開心、爸爸媽媽是否在縣府上班，孩子們踴躍舉手回答。他也邀請小朋友以掌聲感謝老師帶隊，讓參訪在熱鬧互動中展開。
+
+工務處公共工程科長吳曉虎以「巧虎哥哥」自我介紹，將土木工程比喻為「大型積木組合」，介紹碼頭、建築、橋樑及道路四大工程，並以四鄉五島港口照片，引導孩子辨認熟悉的地方，說明浮動碼頭可隨潮水升降，讓旅客上下船更安全，防波堤則能保護港內船隻。
+
+吳曉虎也介紹候船室、橋樑與人行步道，說明公共建設如何改善交通、提供舒適候船空間，並透過護欄維護行人安全，讓孩子從搭船、走路等生活經驗，理解工務處的工作與日常生活息息相關。
+
+民社處副處長劉剛也到場致贈禮物，與師生合影，並提醒孩子體貼父母工作的辛勞。社福科則以「小精靈」帶領互動，結合故事、律動及禮物卡片歸位遊戲，運用橘色、綠色、粉色禮物箱，傳達陪伴長輩、友善共融及兒少安全觀念，鼓勵孩子關心爺爺奶奶，尊重並關懷行動不便者。
+
+社福科也向小朋友進行家暴防治宣導，提醒遇到家庭暴力或需要保護時，可撥打113保護專線求助；若有立即危險，應撥打110報警。同時強調「我的身體我做主」，遇到不喜歡、不舒服的碰觸，要勇敢說不、離開現場，向老師、家長或警察求助，也提醒不隨意接受陌生人物品，建立自我保護觀念。
+
+小朋友最後參觀文書處理科，認識公文處理與用印作業，觀察腳踩式蓋章設備，並排隊體驗蓋章。透過實地走訪與操作，讓抽象的行政工作變得具體，也為這趟縣府參訪留下深刻的記憶。
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞

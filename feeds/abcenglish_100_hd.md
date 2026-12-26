@@ -1,3 +1,23 @@
+### Firefighters praised for saving town on Christmas Day
+
+*2026-12-26 02:23｜Jarrod Lucas, Rachel Jennings, Andrew Chounding, and Kirsty Lichtenstein*
+
+Authorities hail the efforts of fire crews in Western Australia's Great Southern region who saved a small town from a devastating bushfire on Christmas Day.
+
+標籤：Bushfires
+
+
+---
+### Desire, connection, safety — what audio porn is offering women
+
+*2026-12-26 02:00｜Kellie Scott, Sarah Mashman, Elsa Silberstein, and Emma Morris*
+
+Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.
+
+標籤：Sexual Activity、Pornography
+
+
+---
 ### LeBron James faces son on Christmas Day in NBA first
 
 *2026-12-26 01:55*
@@ -18,7 +38,7 @@ A 39-year-old man who allegedly struck a police officer with his car in Alice Sp
 
 
 ---
-### Live: Sydney Hobart fleet make final preparations for iconic race
+### Live: Sydney Hobart begins as supermaxis battle out of the harbour
 
 *2026-12-26 00:58｜Andrew McGarry*
 
@@ -38,7 +58,7 @@ The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine
 
 
 ---
-### Trail runners under fire over impact on Perth bushland
+### Runners hit back at proposed trail plan that would 'decimate' their community
 
 *2026-12-26 00:08｜Nicolas Perpitch*
 
@@ -88,11 +108,11 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Play resumes after delay as NZ's double strike puts Aussies under pressure
+### Live: Australia in trouble after lunch as Head falls short of half-century
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
-Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.
+Kyle Jamieson removes Travis Head as New Zealand tightens its grip in the second session on day one of the Boxing Day Test in Melbourne. Follow live.
 
 標籤：Cricket、Sport
 
@@ -154,7 +174,7 @@ The Labor premier won a parliamentary majority in 2026 that could take more than
 
 Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.
 
-標籤：Arts, Culture and Entertainment、Human Interest、Performing Arts
+標籤：Performing Arts、Arts, Culture and Entertainment、Human Interest
 
 
 ---
@@ -168,7 +188,7 @@ Clarence Munyai, South Africa's national 200-metre record holder, has died at th
 
 
 ---
-### Late morning surge to Boxing Day sales as retailers look for boost
+### Retailers look to Boxing Day sales for $1.64 billion boost after tough year
 
 *2026-12-25 19:44｜Melissa Brown*
 
@@ -225,23 +245,3 @@ The actor and filmmaker talks community theatre, Oscar bait and why The Debut wo
 Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.
 
 標籤：Rental Housing、Home、Housing Policy、Migration Policy、Cost of Living
-
-
----
-### Rare rainforest restored thanks to half a century of pulling weeds
-
-*2026-12-25 18:45｜Sarah Moss*
-
-Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.
-
-標籤：Forest Regeneration
-
-
----
-### I watched dozens of new movies in 2026. Here are the best and the worst
-
-*2026-12-25 18:30｜Velvet Winter*
-
-From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.
-
-標籤：Movies、Arts, Culture and Entertainment
