@@ -1,3 +1,83 @@
+### 普京签署总统令 明年将征兵28.6万人
+
+*2026-12-26 08:18｜8world*
+
+摘要：普京签署总统令，俄罗斯明年将征召28万6000名公民义务参军，年比增2万5000人。
+
+这将是俄罗斯近十年来第二高征兵规模，仅低于去年的29万5000人。
+
+俄罗斯称扩大征兵是应对更广泛安全压力；防长称今年逾40万人签约入伍。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+俄罗斯总统普京签署总统令，明年将征召28万6000名公民义务参军，比今年增加2万5000人，增幅达一成。
+
+美国福克斯新闻引述《莫斯科时报》的报道说，普京下令俄罗斯各级政府和征兵委员会，根据今年开始实施的全年征兵制度，完成征兵目标。
+
+明年的征兵人数将是俄罗斯近十年来第二高，仅次于去年的29万5000人。俄罗斯在2022年2月入侵乌克兰之前，每年征召大约26万人入伍。
+
+俄罗斯官员曾表示，扩大征兵规模是为了应对更广泛的安全压力，包括在靠近芬兰的地区增设军事单位。
+
+另一方面，俄罗斯国防部长别洛乌索夫（Andrei Belousov）本月中透露，今年有超过40万人签约入伍。不过，俄罗斯独立媒体估计，今年首十个月签约入伍的人数同比减少约11%。
+
+標籤：普京 Putin、乌克兰危机、乌克兰、俄罗斯、Ukraine、Russia
+
+
+---
+### 印尼苏拉威西地区发生5.5级地震
+
+*2026-12-26 08:11｜8world*
+
+印度尼西亚苏拉威西地区发生5.5级地震。欧洲-地中海地震中心（EMSC）表示，地震在当地时间清晨5点52分发生，震源位于米纳哈萨县（Minahasa），距离苏拉威西首府帕卢（Palu）大约200公里，深度为35公里。
+
+摘要：印度尼西亚苏拉威西地区发生5.5级地震。
+
+地震于当地时间清晨5点52分发生，震源位于米纳哈萨县，深度35公里。
+
+震中距离苏拉威西首府帕卢约200公里。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fistock-2249443361.jpg%3Fitok%3D6kKMcK6j&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+印度尼西亚苏拉威西地区发生5.5级地震。
+
+欧洲-地中海地震中心（EMSC）表示，地震在当地时间清晨5点52分发生，震源位于米纳哈萨县（Minahasa），距离苏拉威西首府帕卢（Palu）大约200公里，深度为35公里。
+
+標籤：indonesia earthquake、印度尼西亚、苏拉威西、地震
+
+
+---
+### 伊朗将澳洲海军列为“恐怖组织”
+
+*2026-12-26 08:07｜8world*
+
+摘要：伊朗将澳大利亚海军列为“恐怖组织”，报复澳洲把伊朗革命卫队列为“恐怖主义国家赞助者”。
+
+澳洲去年11月列名伊朗革命卫队，因情报评估指其曾策划袭击澳洲犹太社区。
+
+澳洲去年8月指伊朗指使悉尼和墨尔本两起反犹太纵火案，并驱逐伊朗驻澳大使。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012.png%3Fitok%3DC2eUiz47&q=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
+
+伊朗将澳大利亚海军列为“恐怖组织”，以报复澳洲将伊朗革命卫队列为“恐怖主义国家赞助者”。
+
+路透社报道，澳洲是在去年11月将伊朗革命卫队列入名单。在这之前，有情报评估显示，伊朗革命卫队曾策划针对澳洲犹太社区的袭击。
+
+同年8月，澳大利亚指责伊朗指使在悉尼和墨尔本发生的两起反犹太主义纵火袭击事件，并驱逐了伊朗驻澳大使，这是自第二次世界大战以来澳洲首次采取这类驱逐措施。
+
+標籤：Iran、Australia、terrorist organisation、恐怖组织、恐怖主义、伊朗革命卫队
+
+
+---
 ### 俄乌首轮圣诞节停火结束 基辅随即传出爆炸声
 
 *2026-12-26 07:43｜8world*
@@ -14,7 +94,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012_0.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3Df2RauIS7&q=75"></div>
 
 俄罗斯和乌克兰首轮停火结束，基辅随即传出爆炸声。（图：法新社）
 
@@ -52,7 +132,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162150.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴西遭热浪侵袭。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162150.png%3Fitok%3D4jqBd2R4&q=75"></div><p align="center"><em>巴西遭热浪侵袭。（图：路透社）</em></p>
 
 以色列和巴西在圣诞节期间遭遇异常高温天气。
 
@@ -86,7 +166,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/15/istock-945430836.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本东京。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F15%2Fistock-945430836.jpg%3Fitok%3DnVLPOReo&q=75"></div><p align="center"><em>日本东京。（图：iStock）</em></p>
 
 日本政府网上服务平台遭到网络攻击，大约30万人的个人资料可能外泄。
 
@@ -118,7 +198,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012.png%3Fitok%3DBvJEpUD3&q=75"></div>
 
 意大利支付服务集团Nexi。（图：路透社）
 
@@ -344,116 +424,6 @@ TikTok用户Captain DongDong – SG这个月中发布了一段视频，以一首
 
 
 ---
-### 港11岁男童四度对胞姐犯乱伦罪 不服判刑上诉被驳回
-
-*2026-12-25 22:30｜8world*
-
-摘要：香港一名男童四项乱伦罪和一项普通袭击罪成立，被判入教导所；他不服定罪和判刑，上诉遭驳回。
-
-案件发生于2020年5月至2021年12月，男童当时约11至12岁，胞姐约16至17岁。
-
-上诉庭指男童对性已有相当认识，罪行严重且未见悔意，入教导所有助更生和防止重犯。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fistock-138085780.jpg%3Fitok%3DTV8cIHep&q=75"></div><p align="center"><em>示意图。（iStock）</em></p>
-
-香港一名11岁男童四度对胞姐犯下乱伦罪，还曾袭击胞姐，被判入教导所。男童不服定罪和判刑提出上诉，被法庭驳回。
-
-据港媒《香港01》报道，男童于2023年在少年法庭被裁定四项乱伦罪和一项普通袭击罪成立。案件发生在2020年5月至2021年12月之间，男童当时约11岁至12岁，姐姐则约16岁至17岁。
-
-法庭判辞显示，男童曾四度在住所同姐姐发生性关系，也曾出手袭击姐姐。
-
-姐姐曾将遭袭击一事告知父母，但母亲认为女儿是在开玩笑，或是女儿先动手，儿子才还击。
-
-姐姐也曾在手机上草拟信息，要求弟弟道歉和尊重她，并表示自己已经忍受多次，感到非常辛苦。不过，她最终没有发出信息。
-
-姐姐于2021年9月向社工透露有关情况。
-
-男童在原审时否认同姐姐发生性关系，两人的母亲也出庭担任辩方证人，指女儿经常说谎。
-
-原审裁判官接纳姐姐的证供，但裁定四项强奸罪和一项非礼罪不成立，四项乱伦罪和一项普通袭击罪则成立，男童因此被判入教导所。
-
-男童随后针对定罪和判刑提出上诉。辩方指出，男童案发时年纪尚小，对性方面的知识有限，证据不足以证明他知道自己的行为属于严重错误。
-
-不过，上诉庭法官在判辞中指出，考虑到男童曾接受的性教育课程内容及相关证供，男童对性方面已有相当程度的认识。
-
-辩方也指，男童目前已接近升读大学的年龄，被判入教导所将严重影响学业，希望法庭考虑改判感化令或保护令。
-
-上诉庭则强调，乱伦属于严重罪行，男童的行为破坏了整个家庭，姐姐也因此离家。
-
-相关报告显示，男童仍坚称自己无辜，没有表现出悔意，父母也相信儿子没有性侵姐姐。
-
-上诉庭认为，为了让男童更生及防止他重犯，判处他入教导所是合适的刑罚，因此驳回所有上诉。
-
-標籤：香港、乱伦、未成年
-
-
----
-### 俄称乌违反停火逾3500次 克里姆林宫称停火仍有效
-
-*2026-12-25 22:52｜8world*
-
-摘要：俄乌相互指责对方在48小时停火期间发动袭击，违反停火协议。
-
-俄罗斯称乌军违反协议逾3500次；克里姆林宫仍强调停火有效，希望后续两轮停火顺利落实。
-
-乌方称扎波罗热过去一天遭500多次袭击、4人受伤；泽连斯基说美国已启动机制监督停火执行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-俄罗斯和乌克兰指责对方在48小时停火期间发动袭击，违反了停火协议。俄罗斯国防部指乌军停火期间违反协议超过3500次。不过克里姆林宫强调，停火协议仍有效，希望接下来的两轮停火顺利落实。
-
-乌克兰南部扎波罗热当局通报，当地过去一天内遭到500多次袭击，造成四人受伤，也有民宅受损。
-
-而在赫尔松，一栋高层住宅楼被无人机击中，导致两个住宅单位起火。
-
-针对乌克兰要求从圣诞节起持续停火至少两个星期的提议，克里姆林宫表示，双方还没就此展开讨论。
-
-乌克兰总统泽连斯基也说，美国已启动机制，监督停火协议的执行情况，乌方将向美方提交俄军违反协议的证据，并要求美方同俄罗斯沟通，确保停火协议得到全面落实。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、停火协议
-
-
----
-### 误信圣诞节派米消息 尼日利亚酿踩踏事故至少19死
-
-*2026-12-25 22:53｜8world*
-
-摘要：尼日利亚南部卡拉巴尔发生踩踏事故，至少19人死亡、12人受伤。
-
-大批民众因误信圣诞节有人派发白米而聚集；警方证实当天没有派米活动。
-
-一名过去曾办圣诞派米活动的参议员正接受警方问话，事故原因仍未查明。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fhero_image.png%3Fitok%3DiDySEjCP&q=75"></div>
-
-尼日利亚南部城市卡拉巴尔（Calabar）发生踩踏事故，大批民众因误信有人在圣诞节派发白米的消息而聚集。（图：尼日利亚媒体Punch）
-
-尼日利亚南部城市卡拉巴尔（Calabar）发生踩踏事故，大批民众因误信有人在圣诞节派发白米的消息而聚集，造成至少19人死亡、12人受伤。
-
-路透社报道，尼日利亚克罗斯河州警方发言人阿卡塔（Sunday Akata）表示，警员已到医院核实死亡人数，死者包括15名女性和四名男性，其中一人是未成年人。
-
-警方说，当地居民指，有人派发白米的消息广为流传，促使大批民众聚集，等候领取粮食。
-
-不过，阿卡塔证实，当天并没有派发白米的活动，警方也尚未查明引发踩踏事故的原因。
-
-一名过去几年曾在圣诞节举办类似派米活动的参议员正接受警方问话。
-
-警方尚未确定这名参议员今年是否计划举办有关活动，还是居民自行认定活动今年也有类似活动。
-
-標籤：尼日利亚、Nigeria、stampede、踩踏事故
-
-
----
 ### 富蛋白质食品捐赠量增25% 慈善机构助弱势群体吃得更健康
 
 *2026-12-25 22:21｜8world*
@@ -594,7 +564,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_161141.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_161141.png%3Fitok%3Dh8Rz_gIa&q=75"></div>
 
 律政部长兼内政部第二部长唐振辉走访巴耶利峇消防局，感谢民防人员和其他前线人员在佳节期间坚守岗位，保障国人的安全。（图：Facebook/新加坡民防部队）
 
@@ -768,7 +738,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-a6b8a8bf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-a6b8a8bf.jpg%3Fitok%3Dco9bjbGG&q=75"></div>
 
 马来西亚首相安华表示，国家元首苏丹依布拉欣确认，目前唯一合法的副首相是来自砂盟的法迪拉。（图：星洲日报）
 
@@ -1140,27 +1110,65 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
-### 马国明年起为MyNIISe非公民用户 推出数码身份识别机制
+### 俄称乌违反停火逾3500次 克里姆林宫称停火仍有效
 
-*2026-12-25 13:37｜8world*
+*2026-12-25 22:52｜8world*
 
-摘要：马来西亚明年1月1日起为MyNIISe非公民用户推出数码身份识别机制，加强身份验证和边境安全。
+摘要：俄乌相互指责对方在48小时停火期间发动袭击，违反停火协议。
 
-机制将根据外籍人士生物识别资料生成专属识别码；已注册用户无需重新注册，未注册者须先登记生物识别资料。
+俄罗斯称乌军违反协议逾3500次；克里姆林宫仍强调停火有效，希望后续两轮停火顺利落实。
 
-内政部强调，旅客不使用应用程序仍可凭实体护照通关；识别码不能取代护照、签证或其他有效旅行证件。
+乌方称扎波罗热过去一天遭500多次袭击、4人受伤；泽连斯基说美国已启动机制监督停火执行。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F15%2Fscreenshot_2025-10-15_093020.png%3Fitok%3DZek-_UtI&q=75"></div>
+俄罗斯和乌克兰指责对方在48小时停火期间发动袭击，违反了停火协议。俄罗斯国防部指乌军停火期间违反协议超过3500次。不过克里姆林宫强调，停火协议仍有效，希望接下来的两轮停火顺利落实。
 
-马来西亚国家移民整合系统“MyNIISe”。（图：星报）
+乌克兰南部扎波罗热当局通报，当地过去一天内遭到500多次袭击，造成四人受伤，也有民宅受损。
 
-明年1月1日起，马来西亚将为移民系统应用程序MyNIISe的非公民用户，推出数码身份识别机制，加强身份验证和边境安全。 《东方日报》报道，马国内政部发文告说，新机制将根据外籍人士的生物识别资料，为每个人生成专属的数码身份识别码。 这项措施旨在提高身份核实的准确性，加强个人资料安全，并降低身份伪造和冒用的风险。 对于已经注册MyNIISe的非马国公民用户，系统将自动生成识别码，无需重新注册。当局会通过用户登记的电邮地址发出通知。 至于还未注册、但有意使用应用程序的外籍人士，则必须先登记生物识别资料，才能取得专属识别码。 不过，内政部强调，新机制不代表所有旅客都必须使用这个应用程序。 没有使用这款应用程序的旅客，仍可凭实体护照，在符合资格的情况下通过自动通关闸门，或到柜台办理通关手续。 当局也提醒旅客，数码身份识别码不能取代护照、签证或其他有效旅行证件。 马国内政部也呼吁公众通过官方应用商店下载应用程序，并避免向他人透露身份验证资料。
+而在赫尔松，一栋高层住宅楼被无人机击中，导致两个住宅单位起火。
 
-標籤：马来西亚、Malaysia、MyNIISe
+针对乌克兰要求从圣诞节起持续停火至少两个星期的提议，克里姆林宫表示，双方还没就此展开讨论。
+
+乌克兰总统泽连斯基也说，美国已启动机制，监督停火协议的执行情况，乌方将向美方提交俄军违反协议的证据，并要求美方同俄罗斯沟通，确保停火协议得到全面落实。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、停火协议
+
+
+---
+### 误信圣诞节派米消息 尼日利亚酿踩踏事故至少19死
+
+*2026-12-25 22:53｜8world*
+
+摘要：尼日利亚南部卡拉巴尔发生踩踏事故，至少19人死亡、12人受伤。
+
+大批民众因误信圣诞节有人派发白米而聚集；警方证实当天没有派米活动。
+
+一名过去曾办圣诞派米活动的参议员正接受警方问话，事故原因仍未查明。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fhero_image.png%3Fitok%3DiDySEjCP&q=75"></div>
+
+尼日利亚南部城市卡拉巴尔（Calabar）发生踩踏事故，大批民众因误信有人在圣诞节派发白米的消息而聚集。（图：尼日利亚媒体Punch）
+
+尼日利亚南部城市卡拉巴尔（Calabar）发生踩踏事故，大批民众因误信有人在圣诞节派发白米的消息而聚集，造成至少19人死亡、12人受伤。
+
+路透社报道，尼日利亚克罗斯河州警方发言人阿卡塔（Sunday Akata）表示，警员已到医院核实死亡人数，死者包括15名女性和四名男性，其中一人是未成年人。
+
+警方说，当地居民指，有人派发白米的消息广为流传，促使大批民众聚集，等候领取粮食。
+
+不过，阿卡塔证实，当天并没有派发白米的活动，警方也尚未查明引发踩踏事故的原因。
+
+一名过去几年曾在圣诞节举办类似派米活动的参议员正接受警方问话。
+
+警方尚未确定这名参议员今年是否计划举办有关活动，还是居民自行认定活动今年也有类似活动。
+
+標籤：尼日利亚、Nigeria、stampede、踩踏事故
 
 
 ---
@@ -1382,97 +1390,51 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
-### 能源食品价格飙涨 全球多地过“缩水圣诞”
+### 港11岁男童四度对胞姐犯乱伦罪 不服判刑上诉被驳回
 
-*2026-12-25 18:52｜8world*
+*2026-12-25 22:30｜8world*
 
-摘要：全球能源和食品价格飙涨，削弱多国年终消费能力，圣诞庆祝活动普遍缩水。
+摘要：香港一名男童四项乱伦罪和一项普通袭击罪成立，被判入教导所；他不服定罪和判刑，上诉遭驳回。
 
-日本商家推出无装饰平价圣诞蛋糕；菲律宾民众简化圣诞大餐，部分企业年终聚餐也趋小型化。
+案件发生于2020年5月至2021年12月，男童当时约11至12岁，胞姐约16至17岁。
 
-欧洲圣诞市集销售额预计下滑，德国商贩协会估计比去年减少15%至20%；能源开支也迫使部分地区缩减活动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_2.png%3Fitok%3D2sKKgt_8&q=75"></div>
-
-日本神户一家博物馆的圣诞老人换上灰色服装，寓意圣诞老人因物价涨买不起新衣；欧洲圣诞市集的生意也预计下滑。（图：House of Scales、法新社）
-
-全球能源和食品价格飙涨，冲击多国民众的消费能力，圣诞节庆祝活动也随之缩水。日本商家推出没有装饰的平价圣诞蛋糕，菲律宾民众简化圣诞大餐，欧洲圣诞市集的销售额预计也将下滑。
-
-受战争推高能源价格，加上超级厄尔尼诺现象导致食品价格上涨等因素影响，全球多地的年终消费受到冲击。
-
-日本共同社报道，日本多家大型便利店和零售商纷纷推出没有草莓和圣诞老人装饰的平价圣诞蛋糕。
-
-便利店连锁业者罗森（Lawson）推出的无装饰蛋糕，比原有产品便宜约1000日元（约8新元）。大型零售商永旺（AEON）也推出售价仅842日元（约6.70新元）、只涂上奶油的蛋糕。
-
-日本企业传统的年终聚餐活动也趋向小型化，举办次数有所减少。
-
-日本神户一家博物馆每年都会根据社会时事为圣诞老人雕像更换服装。今年，圣诞老人一改传统的红色装扮，换上灰色服装，寓意物价高涨，连圣诞老人也买不起新衣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-2ea3558d_1.jpg%3Fitok%3DWSBd0OOz&q=75"></div>
-
-中国一些大型商场在圣诞节前夕拆除圣诞树。（图：社交媒体）
-
-社交媒体流传视频，指中国上海和重庆等地的一些大型商场在圣诞节前夕拆除圣诞树，部分商场也取消原定的年终庆祝活动。
-
-英国《经济学人》报道，中国国内经济低迷，加上对西方文化的限制，使圣诞购物季的气氛降温。
-
-西班牙《国家报》报道，德国街头商贩协会预计，今年圣诞市集的销售额将比去年减少15%至20%。除了物价上涨，防范恐怖袭击的安保开支也加重商家的负担。
-
-在有“希腊西伯利亚”之称的北部山区城镇卡托内夫罗科皮，由于暖气和公共照明费用大幅上涨，当地也缩减圣诞庆祝活动的规模，一些居民甚至放弃在家中布置圣诞树。
-
-路透社报道，当地每户家庭今年冬季的暖气开支可能高达6000欧元（约8300新元）。欧洲天然气价格今年平均上涨72%。
-
-欧洲投资银行的一项调查显示，六成欧盟居民表示，能源价格上涨已显著削弱他们的消费能力。
-
-分析人士指出，物价高涨也加剧年终消费两极分化的现象。
-
-美国《福布斯》杂志报道，45%的美国消费者计划减少购买圣诞礼物。不过，美国全国零售商联合会预计，今年11月和12月的零售销售额将达到1万零130亿美元（约1万3200亿新元），比去年增加。
-
-美国弗吉尼亚大学商学院教授指出，尽管整体销售数据看似亮眼，但普通家庭今年恐怕难以轻松度过年终佳节。
-
-標籤：圣诞节、物价高涨、inflation
-
-
----
-### 日本政府网站被非法入侵 约30万人个资或外泄
-
-*2026-12-25 17:49｜8world*
-
-摘要：日本Mynaportal相关系统遭非法入侵，约30万人个人资料可能外泄。
-
-外泄资料可能包括姓名、住址、电邮和电话；另涉9000人的My Number及1万1000人的银行账户资料。
-
-数字厅已暂停受影响服务，争取最快明年1月恢复；网上护照申请和搬迁手续等暂须到办事处或邮寄办理。
+上诉庭指男童对性已有相当认识，罪行严重且未见悔意，入教导所有助更生和防止重犯。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png.png%3Fitok%3D0SPah2Nl&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fistock-138085780.jpg%3Fitok%3DTV8cIHep&q=75"></div><p align="center"><em>示意图。（iStock）</em></p>
 
-日本数字挺部长古川俊治，及日本个人身份识别号码范例（My Number）。（图：朝日新闻）
+香港一名11岁男童四度对胞姐犯下乱伦罪，还曾袭击胞姐，被判入教导所。男童不服定罪和判刑提出上诉，被法庭驳回。
 
-日本政府网上行政服务平台Mynaportal的相关系统被非法入侵，约30万人的个人资料可能外泄，当中包括9000人的个人身份识别号码（My Number），以及1万1000人的银行账户资料。
+据港媒《香港01》报道，男童于2023年在少年法庭被裁定四项乱伦罪和一项普通袭击罪成立。案件发生在2020年5月至2021年12月之间，男童当时约11岁至12岁，姐姐则约16岁至17岁。
 
-《朝日新闻》报道，日本数字厅今天（25日）公布，可能外泄的个人资料包括姓名、住址、电邮地址和电话号码。
+法庭判辞显示，男童曾四度在住所同姐姐发生性关系，也曾出手袭击姐姐。
 
-受影响的系统包括可通过Mynaportal使用的电子行政服务系统，以及另一个办理企业注册手续的网上服务系统。
+姐姐曾将遭袭击一事告知父母，但母亲认为女儿是在开玩笑，或是女儿先动手，儿子才还击。
 
-Mynaportal是日本政府设立的一站式网上行政服务平台，让民众查询个人资料，以及在线办理护照申请、搬迁和社会保障等行政手续。
+姐姐也曾在手机上草拟信息，要求弟弟道歉和尊重她，并表示自己已经忍受多次，感到非常辛苦。不过，她最终没有发出信息。
 
-日本数字厅部长古川俊治表示，目前尚未发现事件造成进一步损害。当局将确认个人资料可能外泄的人士，并逐一通知他们。
+姐姐于2021年9月向社工透露有关情况。
 
-他也指出，日本个人编号医疗保险卡采用独立系统，并未受到这起事件影响，民众仍可照常使用。
+男童在原审时否认同姐姐发生性关系，两人的母亲也出庭担任辩方证人，指女儿经常说谎。
 
-日本数字厅这个月19日发现系统遭非法入侵后，当天就切断系统与外部的通讯，并暂停受影响的服务，导致网上护照申请和搬迁相关行政手续等服务中断。
+原审裁判官接纳姐姐的证供，但裁定四项强奸罪和一项非礼罪不成立，四项乱伦罪和一项普通袭击罪则成立，男童因此被判入教导所。
 
-当局争取最快在明年1月恢复服务。在这之前，民众受促前往地方政府办事处或通过邮寄方式办理相关手续。
+男童随后针对定罪和判刑提出上诉。辩方指出，男童案发时年纪尚小，对性方面的知识有限，证据不足以证明他知道自己的行为属于严重错误。
 
-標籤：日本、网站入侵、Mynaportal、cyberattack
+不过，上诉庭法官在判辞中指出，考虑到男童曾接受的性教育课程内容及相关证供，男童对性方面已有相当程度的认识。
+
+辩方也指，男童目前已接近升读大学的年龄，被判入教导所将严重影响学业，希望法庭考虑改判感化令或保护令。
+
+上诉庭则强调，乱伦属于严重罪行，男童的行为破坏了整个家庭，姐姐也因此离家。
+
+相关报告显示，男童仍坚称自己无辜，没有表现出悔意，父母也相信儿子没有性侵姐姐。
+
+上诉庭认为，为了让男童更生及防止他重犯，判处他入教导所是合适的刑罚，因此驳回所有上诉。
+
+標籤：香港、乱伦、未成年
 
 
 ---
@@ -2658,7 +2620,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 饮品方面有泰式奶茶拿铁、开心果拿铁、紫山药拿铁、美式咖啡等选择，可搭配不同风味的美食享用。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_7.jpg%3Fitok%3DbIDcw9NK&q=75"></div>
 
 店面装潢以暖桃色为主调，搭配圆润的线条设计及暖色灯光，营造温馨的烘焙空间。店内设有开放式烘焙工作区及靠窗座位，消费者除了外带，也可坐下来享用面包、甜点和饮品。
 
@@ -2682,7 +2644,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_01.jpg.jpg%3Fitok%3DgNgOpI63&q=75"></div>
 
 Joey Wong shares Christmas maple-viewing snaps, fans say she's still as radiant as ever
 
@@ -2698,7 +2660,7 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 王祖贤晒出圣诞自拍，视频开头就写道“Merry Christmas、Happy New Year”字样，祝大家圣诞快乐、新年快乐。她所在之处疑似现身美国加州太浩湖畔，只见她披着一头乌黑长发，身穿咖啡色宽松针织毛衣，坐在街边的石墩上，手中把玩着一片红色枫叶。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_02.jpg.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_02.jpg.jpg%3Fitok%3DA8p0t0vz&q=75"></div>
 
 王祖贤将枫叶举到眼前端详，歪头甩甩长发，又把枫叶吹到空中，举手投足颇有昔日银幕上的风采。她还穿梭在山林间，被橘红色的枫叶和绿色针叶林包围，每一格画面都像电影剧照。
 
@@ -2720,23 +2682,23 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_01.jpg%3Fitok%3DAxQfC0wf&q=75"></div>
 
 （综合讯）中国女星金晨昨天（24日）晚间直播吃火锅，看着手中一盘午餐肉脱口说出“怎么这么像假的，白白的”，不料因“午餐肉”恰好是女星王楚然在综艺《现在就出发4》中的暱称，瞬间引发热议。话题延烧後甚至惊动知名火锅品牌海底捞，大批网友湧入官方账号留言，业者面对媒体询问时强调食材真实可靠。
 
 从流出的直播画面可见，身穿灰色连帽上衣、额前夹着发夹的金晨，一开场便开心喊着“终于开饭了”，随后端起一盘午餐肉端详，皱眉直呼“这午餐肉怎么这么像假的呢，这个，白白的”，接着见留言区气氛沉寂，还笑问观众“你们好安静啊”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_02.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_02.jpg.jpeg%3Fitok%3D1bk_clw9&q=75"></div>
 
 由于同一场直播中，金晨才刚反驳网传她“不请自来”录制《现在就出发4》收官，无奈表示团队劝她别再提节目，更反问“我是从石头缝里蹦出来的吗？”敏感时机让评价午餐肉的言论迅速发酵。
 
 据了解，接替成为《现在就出发4》常驻嘉宾的王楚然，因姓名缩写“WCR”与“午餐肉”拼音首字母相同，先前曾在收官长文中主动认领“午餐肉小姐”称号。针对金晨的发言，网友意见分为两派，有人认为只是对食材外观的日常感受，不该过度解读；另一派则质疑艺人不可能不知道这个热梗，在争议节点点名显得意有所指。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_03.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_03.jpg.jpeg%3Fitok%3DdnymXXML&q=75"></div>
 
 风波一路烧向餐饮业，大批网友湧入海底捞社媒账号留言“有明星质疑你家午餐肉”，甚至有人反串笑亏“对不起品牌方，我家姐姐假假的，所以看啥都假假的”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_04.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_04.jpg.jpeg%3Fitok%3DAyzPCUZn&q=75"></div>
 
 中国媒体《蓝鲸新闻》联系海底捞分店及官方客服专线后，业者强调已注意到网络上的不实评论，门市在售的是大颗粒午餐肉，均有严格的供应商审核、各方送检与进货查验，符合食品安全要求、真实可靠。
 
@@ -2760,13 +2722,13 @@ Lisa此前曾与Frédéric Arnault、Blue传出绯闻，前者被猜测已分开
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_01.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_01.jpeg%3Fitok%3DV-wbyysN&q=75"></div>
 
 （综合讯）韩国天团BLACKPINK泰籍成员Lisa近年积极拓展个人演艺版图，从歌手、演员到时尚领域皆交出亮眼成绩，一举一动都受到外界关注，近日，她登上节目罕见谈起婚姻观，认了“想早点结婚”，让她的感情状况再次受到关注。
 
 Lisa感情世界始终受到大家好奇，先前曾跟法国精品集团LVMH三公子Frédéric Arnault传绯闻，常常被拍到同框画面，虽然两人都没认爱，但今年上半年就爆出互动减少，彼此社媒也互相取消关注，让 外界猜测已经分手 ，后续Lisa又跟泰国男星、有“泰版车银优”之称的Blue（Pongtiwat Tangwancharoen）传交往，绯闻延烧近一年， 男方才在上个月否认 ，强调自己单身。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_04.jpg%3Fitok%3DQDNv1U8V&q=75"></div>
 
 而她近来登上综艺节目《什么都帮你做－秘书阵》，透露自己虽然认为结婚没有一个特定的时机点，但她希望能够早点结婚，不避讳表示有想像过婚礼场面，也盼望未来结婚的时候，父亲能够牵着她的手走红地毯，一番言论再度引发粉丝讨论。
 
@@ -2828,19 +2790,19 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_01.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_01.jpeg%3Fitok%3DQTdPbAAx&q=75"></div>
 
 （综合讯）刘德华前晚（23日）在香港红馆举行第5场“About Life”演唱会，惊喜邀来谢霆锋担任嘉宾。随着《独自去偷欢》的音乐响起，向来甚少在舞台上跳舞的谢霆锋，竟也开心扭动身体，展现难得一见的活泼一面。两人随后时隔27年再度同台合唱《孤星泪》，掀起一波回忆杀！
 
 谢霆锋也在台上感性忆述，刚出道不久的他于1999年便获刘德华邀请担任演唱会嘉宾，这次特地选唱《孤星泪》，正是为了重温当年的美好回忆。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_03.jpg.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_03.jpg.jpg%3Fitok%3De6Fx0Kmx&q=75"></div>
 
 见到昔日的后辈，刘德华笑言一时竟不知该说些什么，更翻出一段有趣的陈年往事。原来，当年他与谢贤合作拍摄电视剧《真命天子》时，还曾抱过年仅5岁的谢霆锋！
 
 刘德华感慨，当年谢霆锋担任自己台北演唱会的嘉宾时，还是个战战兢兢的乐坛新人，转眼20多年过去，如今的他已能从容驾驭舞台。一路见证谢霆锋的成长，刘德华也不忘为后辈打气，号召全场观众送上热烈掌声，期盼新一代歌手继续为香港乐坛发光发热。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_02.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_02.jpeg%3Fitok%3DpZKa1wVR&q=75"></div>
 
 这次邀来谢霆锋见证自己出道45周年，刘德华也当场向对方提出一个约定，希望将来谢霆锋迎来乐坛生涯45周年时，也能邀请自己担任演唱会嘉宾。
 
@@ -2870,13 +2832,13 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 澳门猪扒包吃得多，但用Champion Bolo Bun的菠萝包来夹新加坡煮炒的咖啡排骨，你试过没？位于Tan Boon Liat Building的餐厅Cloudfields，配合农历新年与本地烘焙品牌Champion Bolo Bun联手，推出限定新品 “Coffee Meets Bolo” ，从2027年1月11日至2月28日独家开卖，售价 $28 。
 
 这道联名菜灵感来自新加坡煮炒摊常见的咖啡排骨：栗子猪里脊拍薄、腌制后裹上薄脆面衣油炸，再淋上Cloudfields招牌咖啡酱汁。酱汁用红糖、黑酱油、伍斯特酱（Worcestershire sauce）和米醋熬成，甜中带微酸。猪扒夹进Champion Bolo Bun的菠萝包里，配上焦糖洋葱和芥末蛋黄酱；旁边还有混合生菜、胡萝卜丝和黄瓜丝拌成的achar沙律，撒上花生碎，一口咬下有两种脆感。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-1.jpg%3Fitok%3DLk_Kw6u9&q=75"></div>
 
 Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向。配合开幕1周年，餐厅也推出10道新菜，全部纳入全天候菜单。早餐桌灵感的有 Kaya French Toast（$24） ，班兰咖椰抹在brioche上，配温泉蛋、cheddar和枫糖培根，再撒椰子碎和黑胡椒；泰式烤肉串启发的 Mooping Benny（$28） ，用mooping猪肉饼代替火腿做班尼迪克蛋，配青芒果slaw、水波蛋和荷兰酱。
 
@@ -2912,25 +2874,25 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 农历新年快到，TWG Tea也端出应景新品！配合火羊年，品牌推出限量版“Red Mountain Tea”（红山茶），包装以抢眼的深红与金色为主，印上优雅的山羊图案，茶罐本身就像一件收藏品。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-1.jpg%3Fitok%3DuBdjF6qO&q=75"></div>
 
 这款来自Grand Mode Tea Collection的高海拔红茶，茶汤呈明亮琥珀红色，入口有熟莓果和柔和焦糖香，再带一点佛手柑与香草豆的细致气息，尾韵丝滑悠长。
 
 Red Mountain Tea每罐100g售价$50，2026年12月28日起在全岛TWG Tea沙龙与精品店及官网发售。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-2.jpg%3Fitok%3DLNrksfft&q=75"></div>
 
 配合新茶，TWG Tea也推出限定版8个装的Red Mountain Tea红包封套，同样以深红配金色，寓意丰盛、活力与好运。2026年12月28日起，凡购买Red Mountain Tea，即可获赠一套8个红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。品牌同时推荐搭配传统宜兴紫砂茶壶，1.2ℓ售价$188，让茶香与茶具相得益彰。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-3.jpg%3Fitok%3Dz_sg8VN1&q=75"></div>
 
 Traditional King’s Cale Infused with Almond Tea（图：商家提供）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-4.jpg%3Fitok%3DVRWLPv2y&q=75"></div>
 
 Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
@@ -2960,7 +2922,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-7.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -2968,7 +2930,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 这次不只经典鸡肉及牛肉福气汉堡，还多了一款全新的“Bountiful Prosperity”系列，汉堡里加入鲜嫩蘑菇，让黑胡椒香气更有层次。配合新菜单，还有百香果气泡饮（Passionfruit McFizz）、伯爵薰衣草甜点，以及 McDonaldland 盲盒和“福”字装饰，年味直接拉满。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-1.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-1.png%3Fitok%3D_kQbYU5y&q=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -3026,7 +2988,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
 
@@ -3110,9 +3072,9 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
 
 （图：Sony Pictures ）
 
@@ -3124,11 +3086,11 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_01.jpeg%3Fitok%3DLG0z8km3&q=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_02.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_02.jpeg%3Fitok%3DP3PYpRYa&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_03.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_03.png%3Fitok%3DPnOWXSOS&q=75"></div>
 
 其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
 
@@ -3158,7 +3120,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -3168,7 +3130,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -3248,7 +3210,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
 海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
 
@@ -3256,7 +3218,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
 
 这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
 
@@ -3268,11 +3230,11 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
 
 海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
 
 海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
 

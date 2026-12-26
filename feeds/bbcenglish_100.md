@@ -30,14 +30,6 @@ The judges and audience voted for six couples, featuring celebrities who had all
 
 
 ---
-### China warns of global economic chaos over US chip law
-
-*2026-12-25 14:01*
-
-Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
-
-
----
 ### Harry Potter fans and critics give their verdicts on new TV show
 
 *2026-12-25 17:42*
@@ -54,11 +46,35 @@ The festive classic tops the chart on the 10th anniversary of singer George Mich
 
 
 ---
-### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
+### UK player wins EuroMillions £44.8m Christmas Day jackpot
 
-*2026-12-25 01:25*
+*2026-12-26 00:07*
 
-How much attention did you pay to what happened in the world between January and March 2026?
+The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
+
+
+---
+### Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?
+
+*2026-12-26 00:00*
+
+How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
+
+
+---
+### Squeezable, stretchable… and hard to get hold of - the year of the squishy
+
+*2026-12-26 00:00*
+
+Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.
+
+
+---
+### The ice swimmer who lost her tolerance to cold... and then found it again
+
+*2026-12-26 00:00*
+
+Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.
 
 
 ---
@@ -78,19 +94,11 @@ How exactly do you photograph cars racing at 200mph? Why is getting drenched som
 
 
 ---
-### Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins
+### China warns of global economic chaos over US chip law
 
-*2026-12-25 06:03*
+*2026-12-25 14:01*
 
-Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins
-
-
----
-### Why the world's seemingly unshakeable powers may be more fragile than they look
-
-*2026-12-25 00:02*
-
-Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
+Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 
 
 ---
@@ -123,14 +131,6 @@ Emma Heming Willis says it would increase research into the condition that has t
 *2026-12-25 19:26*
 
 Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
-
-
----
-### Camilla misses traditional service at Sandringham due to flu
-
-*2026-12-25 14:18*
-
-Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
 
 
 ---

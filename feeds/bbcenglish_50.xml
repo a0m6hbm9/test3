@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T23:50:51+00:00</updated>
+  <updated>2026-12-26T00:07:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,16 +51,6 @@
     <published>2026-12-25T18:38:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
-    <title>China warns of global economic chaos over US chip law</title>
-    <updated>2026-12-25T14:01:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"/>
-    <summary>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</summary>
-    <published>2026-12-25T14:01:20+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
     <title>Harry Potter fans and critics give their verdicts on new TV show</title>
     <updated>2026-12-25T17:42:42+00:00</updated>
@@ -81,14 +71,44 @@
     <published>2026-12-25T15:19:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
-    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
-    <updated>2026-12-25T01:25:04+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
+    <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>
+    <title>UK player wins EuroMillions £44.8m Christmas Day jackpot</title>
+    <updated>2026-12-26T00:07:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
-    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
-    <published>2026-12-25T01:25:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggmdy33ryo"/>
+    <summary>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.</summary>
+    <published>2026-12-26T00:07:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
+    <title>Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?</title>
+    <updated>2026-12-26T00:00:29+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmgll2pn877eo"/>
+    <summary>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.</summary>
+    <published>2026-12-26T00:00:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq4ggljrrd01o</id>
+    <title>Squeezable, stretchable… and hard to get hold of - the year of the squishy</title>
+    <updated>2026-12-26T00:00:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq4ggljrrd01o"/>
+    <summary>Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.</summary>
+    <published>2026-12-26T00:00:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo</id>
+    <title>The ice swimmer who lost her tolerance to cold... and then found it again</title>
+    <updated>2026-12-26T00:00:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo"/>
+    <summary>Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.</summary>
+    <published>2026-12-26T00:00:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c5zjjde47nwno</id>
@@ -111,24 +131,14 @@
     <published>2026-12-25T08:35:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cq077n740p29o</id>
-    <title>Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins</title>
-    <updated>2026-12-25T06:03:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins
+    <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
+    <title>China warns of global economic chaos over US chip law</title>
+    <updated>2026-12-25T14:01:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cq077n740p29o"/>
-    <summary>Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins</summary>
-    <published>2026-12-25T06:03:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o</id>
-    <title>Why the world's seemingly unshakeable powers may be more fragile than they look</title>
-    <updated>2026-12-25T00:02:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o"/>
-    <summary>Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.</summary>
-    <published>2026-12-25T00:02:53+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"/>
+    <summary>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</summary>
+    <published>2026-12-25T14:01:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe88n01xpn5o</id>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c3ewwx2r91eko"/>
     <summary>Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.</summary>
     <published>2026-12-25T19:26:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
-    <title>Camilla misses traditional service at Sandringham due to flu</title>
-    <updated>2026-12-25T14:18:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
-    <summary>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.</summary>
-    <published>2026-12-25T14:18:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>

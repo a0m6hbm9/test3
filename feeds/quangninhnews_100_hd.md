@@ -1840,7 +1840,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强向开工仪式献花表示祝贺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_A5ho8sxmFsi6pff4Vo81VT9tPE7fiaclFviYFgPV4RQ%2F2811-bam-nut-20261129.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_A5ho8sxmFsi6pff4Vo81VT9tPE7fiaclFviYFgPV4RQ/2811-bam-nut-20261129.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 出席代表共同按下开工启动键。
 

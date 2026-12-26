@@ -64,20 +64,6 @@ Saturday, 26 December 2026
 
 节日的典型元素还有装饰房屋的习俗。在装饰好的枞树旁布置圣诞马槽：玛利亚和圣约瑟的塑像，旁边马槽中躺着婴儿耶稣，周围放置动物塑像。
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
 
 ---
 ### 明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
@@ -192,24 +178,6 @@ Friday, 25 December 2026
 
 稍后翻唱乐队将用现代新年流行金曲让观众高兴，还为来宾安排了互动：跟随现代热门制作人的曲目进行快闪活动。
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
-
 
 ---
 ### 萨巴仑卡晋级仁川表演赛半决赛
@@ -275,22 +243,6 @@ Friday, 25 December 2026
 在“启迪”场馆（白通社注：Inspire）的首场比赛中，世界排名第三的白俄罗斯选手对阵世界排名第17的日本选手大坂直美，直落两盘获胜，比分为6比3、6比1。比赛持续1小时9分钟。半决赛中，阿丽娜·萨巴仑卡的对手将是世界排名第一的哈萨克斯坦选手叶莲娜·雷巴金娜。今天第二场比赛中，波兰选手伊加·斯维亚特克（WTA排名第9）以6比4、6比5击败意大利选手贾斯明·保利尼（第35位）。半决赛中斯维亚特克将对阵俄罗斯选手米拉·安德烈耶娃（第2位）。
 
 半决赛将于12月26日举行，决赛于12月27日进行。赛事总奖金为110万美元。
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
 
 
 ---
@@ -360,22 +312,6 @@ Friday, 25 December 2026
 
 瓦季姆·叶尔菲莫夫强调，外国伙伴的兴趣和尊重源于亚历山大·卢卡申科的立场和对话能力。这位政治学家最后说：“即使你向普京提出请求，他多半也只会用笼统的评论应付过去，不具体说明。而我们总统敢于具体表态，这赢得了听众的信任。我们总统从不说谎。他可能对某些事避而不谈，但说谎——从来没有人抓住过，也永远抓不住。因此当他有分寸地说些什么时，总是引起极大兴趣。”
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
 
 ---
 ### “出现了一线希望”：政治学家谈乌克兰冲突结束前景
@@ -441,20 +377,6 @@ Friday, 25 December 2026
 据他所说，西方的意图也很清楚：他们没有结束乌克兰冲突的意愿。这位政治学家指出：“但近五年军事冲突历史上首次出现了一线希望。首次签署了停火协议，即圣诞停火、新年停火，还有另一个圣诞停火。五年来首次交换了如此大量的战俘。”双方在进行遗体交换。
 
 尤里·沃斯克列先斯基强调：“请注意，这一切都是在白俄罗斯帮助下实现的。我们不张扬：始终乐意为兄弟般的俄罗斯和乌克兰人民提供帮助。”
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -528,18 +450,6 @@ Friday, 25 December 2026
 
 她认为今年戏剧艺术最大事件之一是恢复演出《布列斯特要塞》。这位部门代表最后说：“这部演出在白俄罗斯文化生活中有着漫长而巨大的历史和意义。正是在伟大卫国战争开始的悲惨日期恢复它、将其回归剧目并现在向观众展示。我认为这就是重新审视。保存我们拥有的创作遗产，但将其呈现给当代观众思考和领会，这是白俄罗斯戏剧艺术中一直以来的最好做法。”
 
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
-
 
 ---
 ### 花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
@@ -605,20 +515,6 @@ Friday, 25 December 2026
 女子单人滑短节目后瓦尔瓦拉·斯塔霍维奇领先，她领先雅罗斯拉娃·克尼亚泽娃不到半分。白俄罗斯冠军将于12月26日确定。明天还将开始冰舞和同步滑冰比赛，这些项目的冠军将于周日产生。
 
 花样滑冰奥林匹克后备专门儿童青少年体育学校看台免费入场，赛事直播可在白俄罗斯滑冰联盟YouTube频道观看。
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -695,20 +591,6 @@ Friday, 25 December 2026
 此外，她还列举了剪纸的用途。据这位教师说，这种艺术在城市环境中看起来很美。这位受访者介绍：“在捷尔任斯克已经有带剪纸图像的壁画。还有有趣的舞台解决方案，例如，剪纸被用于位于博布鲁伊斯克的莫吉廖夫州杜宁-马尔钦凯维奇话剧喜剧院的《涅斯捷尔卡》演出。可见已经有这种艺术形式的联系和实际应用。”
 
 谈到在各种元素中，从购物袋到装饰，看到剪纸时的感受，这位大师坦言，她为这种艺术形式变得如此知名而高兴。叶利扎维塔·切尔翁采娃强调：“大约20年前，剪纸几乎无人知晓。许多人惊讶这是什么、用什么做的。而现在我们举办大师班时，人们走过来，非常令人高兴的是，正是小孩子、我们年轻一代立即说：‘哦，剪纸！我们在课上、活动中做过。’这当然令人高兴，这种艺术形式变得如此知名。”
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -830,16 +712,6 @@ Friday, 25 December 2026
 
 过去青年受严格教育，男女不能像今天这样自由结识交流。因此这类游戏承担重要社会任务，帮助年轻人放松，在轻松环境中相互观察。这种玩笑圣诞婚礼后，后来常举行真正的婚礼并诞生新家庭。我确信，此类民间游戏以及如今复兴的舞会文化，应积极回归现代生活，让年轻人在现实生活而非互联网上有更多交流机会。
 
-noindex /noindex /noindex
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
-
 
 ---
 ### 青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
@@ -907,20 +779,6 @@ Saturday, 26 December 2026
 专家非常重要的是知道发现的具体地点。“别列斯季耶”博物馆解释说：“当人们把物品拿来并告知发现地点时，我们通报考古学家。他们咨询我们，并可根据地点‘关联’，前往研究、进行考古发掘。”
 
 展览可参观至12月30日。展览仅展示2026年入藏物品的一部分。馆藏还接收了维尔巴文化胸针、罗马钱币残片、中世纪陶瓷等。其中一些是在博物馆古代别列斯季耶发掘探方卫生清理时直接发现的。
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -994,20 +852,6 @@ Saturday, 26 December 2026
 
 他特别谈到剧目。亚历山大·舍斯塔科夫最后说：“今天重要的是当代人的新视角，这在库帕拉剧院存在。我们把它传达给观众，因为需要在舞台上普及白俄罗斯剧作家。”
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
 
 ---
 ### 都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
@@ -1073,20 +917,6 @@ Friday, 25 December 2026
 维尼阿明都主教回顾说，基督来到世界，永远改变人类的命运，恢复人与一切生命之源即上帝失去的联系。
 
 都主教说：“愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应，以光明的喜乐、慈悲和精神力量充满它，守护我们家庭和社会中的蒙福和平，并赐予那些今天为此祈祷的人。”
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -1169,20 +999,6 @@ Saturday, 26 December 2026
 第二，做“和解与团结的建设者”。他确信：“如果心中有委屈或误解，迈出和解的第一步。支持身边的人：孤独的邻居、病人、疲惫的人。一句好话和真诚的微笑比任何炉火都更能温暖你。”
 
 第三，保持希望并行善。即使周围似乎有许多焦虑和不确定，重要的是记住：黑暗中一支小小的伯利恒蜡烛比最黑的夜更强大。大主教强调：“每件善事都是我们祖国伯利恒之星的光芒。”
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -1302,20 +1118,6 @@ Friday, 25 December 2026
 
 我们期待利用该地区旅游潜力获得更大回报。计划推出新旅游线路“布列斯特地区金环”，将联合布列斯特州、格罗德诺州和明斯克州对白俄罗斯和外国游客的关键吸引力点。在我们地区，线路地理将包括11个区（巴拉诺维奇、科布林、平斯克、卢尼涅茨、斯托林、德罗吉钦、伊万诺沃、伊瓦采维奇、普鲁扎内、卡梅涅茨、布列斯特区）和布列斯特、巴拉诺维奇、平斯克市。
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
 
 ---
 ### 维捷布斯克天主教徒庆祝圣诞节
@@ -1375,54 +1177,6 @@ Friday, 25 December 2026
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798201565_50562_big.jpg&q=75"></div>
 
 白通社维捷布斯克12月25日电 白通社记者报道，维捷布斯克罗马天主教耶稣慈悲主教座堂举行了圣诞礼拜，天主教徒在此迎接最重要的基督教节日之一，即基督诞辰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4568_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4576_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4593_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4750_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4839_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4844_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4845_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4846_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4854_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4860_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4868_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4870_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4871_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4872_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4876_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4893_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT4933_result.jpg&q=75"></div>
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -1518,40 +1272,6 @@ Friday, 25 December 2026
 
 亚历山大·梅特拉指出，军事圣诞老人官邸独一无二，是结合历史文化综合体特点创建的。这里每月举行历史重演。他最后说：“我们普及在武装力量中报效祖国，这是我们的特色。以爱国精神教育孩子的父母乐意带他们来这里。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6253_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6388_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6524_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6630_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6655_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6712_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6830_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6854_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6960_result.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNRF_6972_result.jpg&q=75"></div>
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
 
 ---
 ### 新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
@@ -1630,20 +1350,6 @@ Friday, 25 December 2026
 
 “希望彩虹”康复疗养营自1993年起由白俄罗斯儿童基金会与“祖布廖诺克”国家儿童中心、共和国儿童肿瘤、血液和免疫学科学实践中心共同实施，得到教育部和卫生部支持。项目存在期间，已有近2600名儿童参加康复。
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
 
 ---
 ### 从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
@@ -1714,20 +1420,6 @@ Friday, 25 December 2026
 
 该地区将自然保护与文化保存相结合的主要项目是新的规模宏大的“野牛节”，旨在发展旅游潜力和宣传别洛韦日丛林。斯韦特兰娜·罗马纽克总结说：“今年我们首次举办了为期三天的节日活动，包括生态科学会议、民间手工艺人参与的手工艺城以及有白俄罗斯流行明星参加的丰富音乐会节目。实践表明该项目需求很高。我们相信‘野牛节’将继续发展，成为该州真正的文化品牌。”
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
 
 ---
 ### 布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
@@ -1795,20 +1487,6 @@ Saturday, 26 December 2026
 此外，还可以与象棋机器人对弈，并参加与特级大师“严寒老人”的车轮战。轮次间隙还为参赛者安排了大师班。
 
 象棋节来宾将看到互动拍照区、象棋圣诞树装饰品比赛、配雪姑娘礼物的象棋诗歌朗诵、巨型桌游、绘画展和象棋狂欢节。参赛者将尝试四人象棋和五人象棋。现场还将设有象棋邮局，可以通过它给任何一位白俄罗斯特级大师寄信。据组织者介绍，信件一定会送达收件人。
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -1880,18 +1558,6 @@ Friday, 25 December 2026
 
 决议自正式公布之日起30个日历日后生效。
 
-收入增长与新市场：明斯克州经济2026年运行情况
-
-noindex /noindex /noindex
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
-
-国家银行：“克罗克”二维码支付服务将在贸易和服务领域分阶段推行
-
 
 ---
 ### 欧亚经济联盟国家准备过渡到对外电子商务新规则
@@ -1962,20 +1628,6 @@ Friday, 25 December 2026
 
 目前，白俄罗斯、亚美尼亚、哈萨克斯坦和吉尔吉斯斯坦已通知欧亚经济委员会完成批准程序。新规则的最终生效预计需待欧亚经济委员会收到俄罗斯最后一份批准书。
 
-图尔钦：高科技园区工作呈现积极态势，入驻企业数量增长
-
-收入增长与新市场：明斯克州经济2026年运行情况
-
-noindex /noindex /noindex
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
-
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
-
-国家银行：“克罗克”二维码支付服务将在贸易和服务领域分阶段推行
-
 
 ---
 ### 医学博士谈白俄罗斯医疗旅游发展的原因
@@ -2040,27 +1692,13 @@ Friday, 25 December 2026
 
 这位副主任强调：“重要的是善良的人性态度。来白俄罗斯的患者非常清楚，在白俄罗斯他们不会被欺骗，这里工作的是专业且非常富有同情心的人。”
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
-
 
 ---
 ### 谢尔盖延科谈维捷布斯克州发展：许多方向有进展
 
 *2026-12-25 11:01*
 
-Friday, 25 December 2026
+Saturday, 26 December 2026
 
 明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
 
@@ -2142,19 +1780,121 @@ Friday, 25 December 2026
 
 众议院议长补充说，维捷布斯克州地方预算也由私人企业补充。他最后说：“小私人企业正在发展，多克希齐、布拉斯拉夫、格卢博科耶有这样的成功例子。这些是该地区的预算形成对象。许多区高达50%的预算收入来自私人企业。”
 
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
 
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
+---
+### 从历史低点到高点：白俄罗斯经济领域年度十大主要事件
 
-noindex /noindex /noindex
+*2026-12-25 10:46｜更新：2026-12-25 18:41*
 
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
+Friday, 25 December 2026
 
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
 
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
 
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+跆拳道运动员图拉维诺夫获国家奥委会奖 “年度突破”
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798184852_50552_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+过去一年白俄罗斯经济呈现积极态势和一系列重要成就。专家将成果与白俄罗斯社会导向经济模式的有效性和国家金融主权的持续巩固联系起来。详情见白通社材料。
+
+11月，经济部副部长玛丽亚·马任斯卡娅通报，国内生产总值总量达到1080亿美元，投资210亿美元，平均工资超过1000美元，贫困水平降至创纪录的3.2%。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2026-05-26_09-30-37-3_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+经济专家瓦列里·拜涅夫确信，这是白俄罗斯社会导向经济模式的必然结果：“经济发展着眼于我国这个自然资源不丰富国家大多数居民的利益，而不是像世界绝大多数国家那样着眼于狭隘社会群体（寡头）。”
+
+消费价格年度涨幅从2025年7月的7.4%降至2026年4月的5.4%。9月当前通胀为4.5%。这低于预测指标，使得形成更低的贷款利率成为可能。
+
+瓦列里·拜涅夫认为，白俄罗斯国家银行和政府不仅能把通胀控制在可接受范围内，还能降低它。尽管通胀原因在白俄罗斯之外，即全球价格上涨，主要由于欧洲军费过度增长、西方制裁和其他限制。
+
+总理亚历山大·图尔钦在第七届全白俄罗斯人民大会第三次会议上介绍，实体经济中实施1000多个商业投资项目，包括五年计划确定的35个最大项目。大多数项目是高技术型的，面向出口和进口替代。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_0205_result-1-2.jpg?w=1200&ssl=1&quality=75"></div>
+
+瓦列里·拜涅夫强调：“大型投资项目本身已经是任何现代经济发展的主要驱动力。而它们在我国还是有效地区政策的工具，这一事实赋予它们特殊现实意义和重要性。”
+
+尽管面临外部压力，经济保持增长。据国家统计委员会数据，1至9月GDP按可比价格比去年同期增长2%。
+
+这位分析师确信：“按当今世界标准相当不错的经济增长，即使面临客观困难和西方国家巨大的人为限制，也无可争辩地证实白俄罗斯人在决定命运的1994年选择的经济方针是正确的。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/5_result-1-2-3-4-5.jpg?w=1200&ssl=1&quality=75"></div>
+
+得益于向远方国家（非洲、亚洲）出口多元化，预计2026年食品出口将达到创纪录的110亿美元，同时特别关注乳制品原料深加工产品。
+
+这位经济专家认为，对出口导向型经济来说，食品出口创纪录收入是非常重要的成就。他强调：“但我要指出其人道主义成分：由于白俄罗斯，在这个30%居民吃不饱、每年约1000万人（每3秒1人）死于饥饿的星球上，这一问题的尖锐性有所降低。”
+
+2月，国家银行宣布批准国家货币新符号，即带平行线的风格化西里尔字母“Б”，象征韧性和稳定。此举旨在提高白俄罗斯卢布的辨识度和信任度。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/000021_1770020268_762237_big_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+瓦列里·拜涅夫指出：“符号的作用远比乍看之下大得多。除主要政治象征即国旗、国徽和国歌外，我国今年还获得了白俄罗斯卢布符号。它们现在共同象征白俄罗斯的政治和经济主权。”
+
+国家银行因引入“克罗克”服务，即自然人对法人非现金二维码支付国家服务，批准了即时支付系统规则新版。
+
+这位专家指出，这一事件再次强调我国把握经济和社会领域数字化创新脉搏：“同时我们不仅借用和进口，还自己开发相应软件产品。从保持技术和经济主权角度看，这极其重要。”
+
+2026年上半年投资融资额增长超过计划，达26.6%，年度计划为13%。银行提供投资融资36亿卢布。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/4_result-1-2-3-4.jpg?w=1200&ssl=1&quality=75"></div>
+
+瓦列里·拜涅夫指出：“普通公民主要关心白俄罗斯消费贷款条件的改善。但应明白，重要的是不仅刺激市场需求，还要刺激供给，投资贷款正是为此。这一切证明我国货币信贷政策有效而和谐。”
+
+卢布在货币量中的占比从2025年12月的65.1%升至2026年4月的66.7%。定期不可撤销存款占卢布货币量32%以上，比12月增长近30%。
+
+这位经济分析师强调，卢布在货币量中占比增长的干巴巴数字背后，是国家银行和政府为系统性巩固国家金融主权所做的紧张工作，而白俄罗斯人卢布储蓄增长证明这项工作有效。
+
+据统计，2026年前10个月达到91亿美元，增长31.1%。这是新的历史最高。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/S_SH5023_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+瓦列里·拜涅夫确信：“这是非常积极和令人鼓舞的趋势。其原因在于中国和白俄罗斯不仅是贸易伙伴。两国实施了很大程度上相似的政治经济模式。因此它们之间建立了中国外交最高形式的互动，即全天候全面战略伙伴关系。这很珍贵。”
+
+欧亚经济联盟 1 月起调整电子商务商品海关监管。这将如何影响买家？
 
 
 ---
@@ -2221,20 +1961,6 @@ Friday, 25 December 2026
 法律还规定，对未成年时犯罪的男性缩短刑期3年。对孕妇和有三名及以上18岁以下子女的女性缩短2年。对过失犯罪、有18岁以下子女、达到法定退休年龄、一二级残疾、患肿瘤疾病、受切尔诺贝利核电站事故影响的女性，刑期减少1年。规定对犯有不大社会危害性罪行、被判非隔离性刑罚者免于处罚。
 
 赦免不适用于在未撤销或未清除前科期间故意犯罪者、针对未成年人犯罪者、逃避抚养子女者、服刑期间恶意违反秩序者。
-
-机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
-
-克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
 
 ---
@@ -2318,14 +2044,1014 @@ Friday, 25 December 2026
 
 高科技园愿与沙特阿拉伯合作，既推广软件产品，也采用其他形式，包括交流能力、研发本地化和白俄罗斯公司参与沙特数字项目。
 
-收入增长与新市场：明斯克州经济2026年运行情况
 
-noindex /noindex /noindex
+---
+### 白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+*2026-12-25 09:31｜更新：2026-12-25 09:31*
+
+Friday, 25 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798180301_50549_big.png?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克12月25日电 白通社从总检察院媒体互动局获悉，与中国中共中央政法委员会代表的磋商表明，中方愿全面发展并加强与白俄罗斯的合作，包括安全领域。
+
+在安全会议国务秘书亚历山大·沃尔福维奇率领的代表团中，副总检察长谢尔盖·乌多维科夫也参加了磋商。会晤中，谢尔盖·乌多维科夫谈到检察机关在刑事案件司法协助和引渡犯罪人员方面的协作问题，并就进一步发展反腐败合作和加强军队法制提出了建议。
+
+他保证说：“我们两国在最高层和高级别进行着全面对话。经济、政治、法律、贸易、文化和教育由数千条纽带相连。我们愿加强这些联系，保障法制和诚信。”副总检察长还指出，主管机关致力于查明战略经济领域和国家管理中的犯罪模式。
+
+双方强调，白俄罗斯和中国有法律基础来加强努力并落实上述方向的联合措施。会晤中还签署了关于建立中白安全磋商机制合作谅解备忘录。
+
+
+---
+### 卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+*2026-12-25 09:00｜更新：2026-12-25 09:32*
+
+Friday, 25 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798177786_50548_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克12月25日电 白通社从白俄罗斯领导人新闻处获悉，白俄罗斯总统亚历山大·卢卡申科祝贺12月25日庆祝基督诞辰的基督徒。
+
+贺词中说：“这个节日让人回归基督教理想和价值观的本源，带来对美好事物的希望，让人思考我们每个人为让世界更善良、更完美作了什么贡献。”
+
+国家元首强调，圣诞节让我们能够以关怀和特别温暖包围亲人，向需要者提供支持和帮助，让心灵敞开去同情和慈悲。
+
+亚历山大·卢卡申科祝愿所有人身体健康、智慧、安康：“愿圣诞之星的明亮光芒激发富有成效的事业，为家庭带来相互理解、和谐与爱。”
+
+致12月25日庆祝基督诞辰的白俄罗斯基督徒
+
+这个节日让人回归基督教理想和价值观的本源，带来对美好事物的希望，让人思考我们每个人为让世界更善良、更完美作了什么贡献。
+
+圣诞节让我们能够以关怀和特别温暖包围亲人，向需要者提供支持和帮助，让心灵敞开去同情和慈悲。
+
+愿圣诞之星的明亮光芒激发富有成效的事业，为家庭带来相互理解、和谐与爱。
+
+
+---
+### 专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+*2026-12-24 22:00*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798135147_50547_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+伊戈尔・希什金认为：“要看清一点：欧洲的处境相当不妙。它跟我们对着干，不是因为马克龙或默茨这些人不中用。原因在别处。对欧洲而言，与俄罗斯和白俄罗斯这个联盟国家对抗，关乎自身存亡。这是它作为世界地缘政治中心之一留在牌桌上的最后机会，也是唯一机会。”
+
+这位专家强调，欧盟以今天的政治、经济和技术实力，正是苏联垮台的直接产物。这些资源如今已经用尽，而后苏联空间启动了一体化进程。他说：“联盟国家建起来了，欧亚经济联盟也建起来了。后者当初提议欧盟在平等基础上开展协作。”
+
+这个提议被欧洲拒绝了。伊戈尔・希什金认为，拒绝的缘由在于，欧盟一直把欧亚空间当成可以随意狩猎、随意掠夺的地带。他反问道：“人家习惯了从那儿不停地抽取资源，哪里谈得上互利。”
+
+他最后说：“俄罗斯和白俄罗斯垮掉，对欧洲就是唯一的机会。到那时，整个后苏联空间，俄罗斯、白俄罗斯、中亚各共和国，又会变回欧洲的奶牛。也只有到那时，它才有机会。”
+
+
+---
+### 蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+*2026-12-24 21:51*
+
+Saturday, 26 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798134741_50546_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克 12 月 24 日电 白通社报道。蹦床运动员维奥列塔・博尔季洛夫斯卡娅在国家奥林匹克委员会奖评选中获评白俄罗斯最佳女运动员。
+
+过去一年，博尔季洛夫斯卡娅在世锦赛个人跳跃项目上夺得银牌，又和队友一道登上欧锦赛团体赛的最高领奖台。这位蹦床运动员两年前就曾获评全国最佳女运动员，当时她与网球运动员阿丽娜・萨巴伦卡共享这一荣誉。
+
+维奥列塔・博尔季洛夫斯卡娅说：“衷心感谢国家奥委会、体育部和白俄罗斯体操协会，没有你们的支持就不会有这些。非常感谢我们的教练奥尔加・弗拉索娃，没人比她更懂得怎么鼓劲、怎么把人调好状态去比赛。”
+
+入围这一奖项的还有在美国夺得两项 WTA 著名赛事冠军的阿丽娜・萨巴伦卡，以及花样游泳欧锦赛冠军瓦西里娜・洪多什科。国家奥委会的年度奖颁给在体育成绩、运动员培养和推动奥林匹克运动方面有突出功绩的人。
+
+
+---
+### 机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
+
+*2026-12-24 17:23｜更新：2026-12-25 15:15*
+
+卢卡申科表示，可以自豪地说，白俄罗斯为青年提供平等机会，首先是求学机会。“今天，你们面前正打开一切可能。你们越爱我们的国家，未来为你们打开的机会就越多。”
+
+Saturday, 26 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798200907_50560_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克12月24日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在独立宫向青年新年舞会参与者发表讲话时表示，白俄罗斯是机会平等的国家。
+
+国家元首说：“我可以自豪地说：机会平等。首先是学习机会。今天一切机会都向你们敞开。你们越热爱我们的国家，今后为你们出现的机会就越多。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_1152-kopija_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_5685_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/hockey/GOR_8006_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/ST3_0096_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+亚历山大·卢卡申科就此指出，以前在他青年时代，考入高校并不容易。现在，对于那些非常想获得某种职业但在准备上略有不足的人，有机会通过高校定向培养入学。总统说：“我们都不同……遗憾的是，学校目前水平略有差异，农村可能得不到明斯克那样的知识。但如果你非常渴望获得某种职业，你一定能考入高校。这是一件伟大的事，使那些在学校有点‘淘气’的人有机会获得高等教育并在我们社会中占据应有位置。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_4511-kopija_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_1929_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/hockey/GOR_8016_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_2216_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/2204-3_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_7879_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_5724_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_1381_1-kopija_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/MGUK0529_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/1118_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_9196-kopija-1_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_5498_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_7892_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/4441_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_5577_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/ST3_0233_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5594_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/ST3_2786_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/MGUK0272_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/hockey/PIV_7679_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/hockey/PIV_2845_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/2719_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+亚历山大·卢卡申科建议一生中一切都要及时做：“这不仅是我个人的经验，也是你们父母的经验。在大学里荒废了，以后就再也找不回本应获得的知识。对我们的青年来说非常重要，他们必须明白：一切都要及时做。及时获取知识、找到体面工作、及时恋爱、及时生育、养育子女。因为走过这条路后，你就回不去了。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/GOR_1837_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_1564_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_5626_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/0501_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2276_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/MGUK1786_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_2996_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/MGUK0861_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/4343_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_2940_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/hockey/PIV_1925_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_2182_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/MGUK3909_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_0456-kopija_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_7102_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_7990_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_7007_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_5634_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_5254_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2412_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2859_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/hockey/PIV_8048_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/MGUK3376_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+总统强调，独立宫舞会上没有偶然的人：“所有人都是某种获奖者。有的获大奖，有的获文凭，有的获称号。”但亚历山大·卢卡申科指出，他们还有一个共同点，即惊人的美丽。关于外在美，他呼吁不要骄傲，因为这很大程度上是年轻人的父母的功劳。总统说：“而接下来，就是你们对保持现在在我和来宾面前的美所作的贡献。贡献可能是正面的，也可能是负面的。生活就是这样。虽然是节日，但必须说实话。因此我首先祝你们永远美丽。我祝愿你们为自己的美所作的贡献是当之无愧的、属于你们自己的贡献。”
+
+
+---
+### 在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
+
+*2026-12-24 17:05｜更新：2026-12-24 20:43*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798122065_50540_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+亚历山大・卢卡申科回顾说，几年前有人建议在独立宫办维也纳舞会，庄重仪式厅的规模正合适。他说：“这个建议是通过外交渠道递到我这儿来的。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2952-kopija_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/MGUK0010_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_5724_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+后来决定自己来办这件事。总统的指示办了，结果就有了如今在独立宫为青年办新年舞会的传统。“大家都承认它是最好的。不是因为有这么多领导在这儿，因为有我在这舞会上。而是因为你们这么漂亮。因为你们为这个都像为人生大事一样作了准备。因为你们到这儿来不光跳舞，还照相，跟人拥抱、亲吻…… 如此等等。所以说，这确实是世界上最平民、最漂亮的舞会。”亚历山大・卢卡申科号召大家尽情欢乐、跳舞、拍照，让这一天成为舞会参加者生活里鲜亮的一页。他还祝大家新年节日快乐。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_5248-kopija_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+亚历山大・卢卡申科建议人生中的事都要及时去做：“这不只是我的经验，也是你们父母的经验。在大学里混过去了，那些该学到的东西你以后也补不回来。这对我们的年轻人非常重要，他们得明白：什么事都要及时做。及时学本事，及时找个像样的工作，及时去爱，及时生孩子、养孩子。因为走过了这段路，你就回不去了。”
+
+舞会构思的基础是 “活过来的画” 这一主题。整个设计建立在展示五幅造型艺术作品上，它们由 “舞会” 这一共同主题串起来。其中不只有古典画作，还有一位白俄罗斯当代画家的作品。
+
+新年舞会的古典部分包括波洛涅兹、华尔兹、小步舞、加洛普、兰西尔、波尔卡、对舞、科蒂永、午夜卡德里尔等舞曲。
+
+即将过去的 2026 年，参加盛会的是 308 名有天赋、有才华的年轻人，包括大学生、军校学员、中学生、总统奖学金获得者、国际和全国创作比赛的优胜者和获奖者、国际科学实践会议的获奖者。
+
+贵宾中有国家高级官员，以及共和国和地方权力机关负责人。
+
+今晚，独立宫的庄重仪式厅变成了舞厅。按传统，古典部分以初次登场者的波洛涅兹开场。男女青年在阿纳托利・利亚多夫的庄严乐曲中起舞，曲子由总统国家乐团精彩演奏。伴舞曲目作者的名单位很长。约翰・塞巴斯蒂安・巴赫、路德维希・范・贝多芬、约翰・施特劳斯、德米特里・肖斯塔科维奇，只是在庄重仪式厅穹顶下响过的作曲家中的一部分。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_1929_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2038_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_1456_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_1420_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_0200_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_1978_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_1925_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_2518_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_2940_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_2182_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+跳舞的人只在波洛涅兹的头几瞬能看出一丝紧张，随即就换成了自信和跟舞伴的完全合拍。这么要紧的场合需要长期排练，这段时间里男女青年之间处得相当默契。军事学院的学员达里娅・舍列格和阿尔捷米・希尔科就是这样形容自己这一对的。何况两人都有舞蹈经验，达里娅几年前还参加过在克里姆林宫举行的军校学员舞会。至于独立宫的这场晚会，他们是头一回。
+
+阿尔捷米・希尔科说：“我们大约两个月前开始排练。当然，为这么大的活动作准备是很用心的。每排一次就好一些。我想我们的准备水平是很拿得出手的。”
+
+达里娅・舍列格接过舞伴的话说：“我们确实跳得很合拍，找到了共同语言，把舞会的节目‘磨’得很熟。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_0556_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/GOR_9750_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0015_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0025_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0066_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0079_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0135_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/dekabr/MGUK0208_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0174_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0236_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0255_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0293_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0321_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1014_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/MGUK0331_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1059_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1154_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1324_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_1367_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3620_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3797_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3915_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_3956_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4009_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4563_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/PIV_4033_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_4714_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_4874_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_4862_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_4841_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
+
+*2026-12-24 17:29｜更新：2026-12-25 15:36*
+
+Friday, 25 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798180423_50542_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克 12 月 24 日电 白通社报道。白俄罗斯总统亚历山大・卢卡申科在向新年舞会参加者讲话时表示，独立宫的青年新年舞会是世界上最平民、最漂亮的舞会。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/hockey/GOR_2952-kopija_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+亚历山大・卢卡申科回顾说，几年前有人建议在独立宫办维也纳舞会，庄重仪式厅的规模正合适。他说：“这个建议是通过外交渠道递到我这儿来的。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2959-kopija_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2216_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2004_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2276_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2412_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_2859_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/GOR_1929_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+后来决定自己来办这件事。总统的指示办了，结果就有了如今在独立宫为青年办新年舞会的传统。“大家都承认它是最好的。不是因为有这么多领导在这儿，因为有我在这舞会上。而是因为你们这么漂亮。因为你们为这个都像为人生大事一样作了准备。因为你们到这儿来不光跳舞，还照相，跟人拥抱、亲吻…… 如此等等。所以说，这确实是世界上最平民、最漂亮的舞会。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_6034_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_6753_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_6779_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/PIV_6387_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/PIV_6915_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+亚历山大・卢卡申科号召大家尽情欢乐、跳舞、拍照，让这一天成为舞会参加者生活里鲜亮的一页。他还祝大家新年节日快乐。
+
+
+---
+### 政府批准2027年农业生产者补贴标准
+
+*2026-12-23 13:16｜更新：2026-12-23 14:54*
+
+Saturday, 26 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798019935_50507_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克12月23日电 白通社从政府新闻处获悉。白俄罗斯总理亚历山大·图尔钦签署了部长会议"关于对已销售和（或）送交加工（处理）的农产品单位给予补贴形式的支付"的决议。
+
+2026年，补贴支付给以下产品种类：牛奶（所有等级）、肉用牛和肉奶用幼牛、绵羊及其羊毛、黍、大麦、荞麦以及长纤维亚麻原茎。
+
+决议规定，2027年将对被评为“超级”“优等”“特级”和“优秀”等级的奶用和肉用幼牛实行差别化补贴，以鼓励高效肉牛养殖；同时取消对一级品牛奶的补贴支付，以鼓励高质量产品的生产。其余产品种类的支付清单和标准保持不变。
+
+为补偿在农业生产不利地区从事农产品生产的法人的较高成本，规定可按提高1%至10%的标准支付补贴，相关地区清单由2025年1月14日第19号部长会议决议批准。
+
+欧亚经济联盟 1 月起调整电子商务商品海关监管。这将如何影响买家？
+
+
+---
+### 共和国院专家委员会审议反腐败法案
+
+*2026-12-23 12:43｜更新：2026-12-23 14:54*
+
+Saturday, 26 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798019178_50506_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社明斯克12月23日电 白通社报道。共和国院专家委员会审议了“关于修改反腐败问题相关法律的法律”草案。
+
+该法案旨在确保对公职人员财产状况的有效监督，打击其非法致富。拟对“反腐败法”和“关于白俄罗斯国民会议众议院议员、共和国院议员地位的法律”进行修改。
+
+共和国院主席娜塔莉亚·科恰诺娃在专家委员会会议上表示：“今天我们必须审议一个非常重要的问题。白俄罗斯总统亚历山大·卢卡申科责成再次详细研究这一问题，进行审议并汇报。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/NPET3713_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/NPET3120_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+专家委员会将根据审议结果拟定有关修改和补充反腐败立法的建议。
+
+正如总检察长德米特里·戈拉10月7日在众议院和共和国院联席会议上所指出的，目前正在众议院倡议下修改收入和财产申报规则。正在研究取消年度申报的问题。取而代之的是，授权国家机关将对国家公职人员的财产状况进行监测。
+
+
+---
+### 国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
+
+*2026-12-24 20:34｜更新：2026-12-24 20:35*
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798133751_50544_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+国家奥委会主席指出，委员会成立 35 周年这一年并不轻松，但新项目、大事和成绩不少。维克托・卢卡申科说：“我们一道体面地走过了这一段，对我们的行业有益。我们不是为写报告干活，是为运动员和球迷干活。白俄罗斯人始终忠于自己的原则，对我们来说，体育过去是、现在仍然是公平竞争、相互尊重和公开对话的领域，容不下人为的壁垒。凭着认真踏实和相互支持，再难的局面也能干出成绩。”
+
+国家奥委会主席把白俄罗斯人在多数项目上拿回国旗和国歌列为过去一年主要成绩之一。他说：“我们不是第一年处在这样的条件下：我们的运动员在世界赛场上比对手难得多。尽管如此，我们还是推动了这块大石头，取得了不小进展。52 个项目中，白俄罗斯人在 50 个项目的国际比赛上出场，在 31 个项目上能用国旗国歌。这是阶段性结果。恢复的进程还在继续，要做的还不少。”
+
+据维克托・卢卡申科说，蹦床、花样游泳、摔跤、赛艇、跆拳道、雪上技巧、现代五项、游泳、空手道、艺术体操、桑搏等项目上世锦赛和欧锦赛的成堆奖牌，就是重返世界主要赛场的明证。“我想再一次感谢我们的运动员，感谢他们的勇气、精神和忍耐。不管外部什么情况，你们都不认输，往前走，变得更强、更耐。” 他说。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/KD1_0098_1_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/KD1_0214_1_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+国家奥委会奖提名了过去一年里取得最主要成绩的最佳运动员、教练和队伍。出席活动的来宾中有奥运会和世锦赛的冠军与奖牌得主、体育官员和体育界功勋人士。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-09_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-12_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/vns/KD1_0132_1_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-14_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-18_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-21_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-23_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-26_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-34_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-35_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Premija-NOK-38_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
+
+*2026-12-24 12:46｜更新：2026-12-24 12:48*
+
+Saturday, 26 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+俄罗斯与乌克兰在“新古塔”再次交换阵亡军人遗体
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798105676_50536_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社戈梅利区12月24日电 白通社报道。在白俄罗斯与乌克兰边境的“新古塔”口岸，俄罗斯与乌克兰进行了又一次阵亡军人遗体交换。
+
+俄罗斯向乌方移交了251具阵亡军人遗体，乌克兰移交了22具。
+
+上一次阵亡军人遗体交换于11月26日在“新古塔”举行，当时按250对22的方案进行，俄方向乌方移交的数量较多。
+
+白俄罗斯一贯秉持爱好和平立场，展现维和政策，为冲突双方对话创造条件，组织人道主义路线，协助交换战俘、阵亡军人遗体和家庭团聚。白俄罗斯已进行约80次交换行动。最大规模之一于12月15日至16日举行，当时俄罗斯和乌克兰按1002对1002方案交换战俘。白方承担了所有必要的组织工作。
+
+12月22日，在圣彼得堡欧亚经济联盟峰会期间，白俄罗斯总统亚历山大·卢卡申科确认白俄罗斯准备继续协助俄罗斯与乌克兰之间的战俘交换。
+
+
+---
+### 克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
+
+*2026-12-23 15:31｜更新：2026-12-23 15:45*
+
+Friday, 25 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
 
 克鲁托伊寄语：“成年人的责任，是给孩子送去对奇迹的信念”
 
-白俄罗斯在独联体首次应用脉冲电场消融治疗心律失常
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798027091_50512_big.jpg?w=1200&ssl=1&quality=75"></div>
 
-来自委内瑞拉的可可与秘密炼乳：根据卢卡申科指示研发的儿童巧克力如何制作
+白通社别雷尼奇12月23日电 白通社记者报道，在共和国新年慈善行动“我们的孩子”框架内，白俄罗斯总统办公厅主任德米特里·克鲁托伊带着礼物来到别雷尼奇特殊寄宿学校参加新年早会。
 
-国家银行：“克罗克”二维码支付服务将在贸易和服务领域分阶段推行
+莫吉廖夫州执行委员会主席阿纳托利·伊萨琴科、总统助理兼莫吉廖夫州监察员娜杰日达·科特科韦茨也成为节日嘉宾。
+
+寄宿学校学生与教师一起准备了现代版童话《狼和七只小山羊》、舞蹈、圆圈舞，并与严寒老人和雪姑娘见面。他们与嘉宾一起唱歌、跳圆圈舞、点燃枞树彩灯。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/5443_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/OFOI5460_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+德米特里·克鲁托伊祝贺孩子们时说，来他们这里做客总是很大的快乐。他说：“演出一年比一年精彩。这是你们和老师们的功劳。新年对任何孩子来说都是最奇妙的节日。成年人的任务就是一定要让它成为这样的节日。我想祝你们明年有有趣的发现。也许有些事情你们不会一次就做成，但你们要记住，导师就在你们身边。”
+
+总统办公厅主任还感谢教育机构团队的工作。
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/5931_result-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+早会童话的主角是孩子们，八年级学生亚历山大·基谢列夫扮演狼。这位少年说：“今天一切都很棒，所有人都得到了好心情！我喜欢新年，总是期待它。因为这是梦想成真的节日。我梦想所有亲人和所有人永远健康。我还梦想进入学院学习焊工。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/OFOI5312_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+童话中的小山羊角色由更小的孩子扮演，其中包括马克西姆·克雷先科夫。这个男孩喜欢跳圆圈舞和跳舞，还会唱歌。这名学生分享感受说：“我们来了这么多客人！我们欢迎所有人。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/OFOI5492_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+十年级学生基拉·佩夫兹纳计划报考莫吉廖夫国立经济工业技术学院。目前她享受节日和不仅作为观众而且作为早会积极参与者的机会。她分享说：“每年都有客人来参加我们的早会，带来自己的演出。我们总是欢迎客人，他们也总是喜欢我们这里。新年前夕我总是充满情绪，因为似乎魔法真的存在，所有愿望一定会实现。我梦想所有人永远健康，世界和平。”
+
+<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/5839_result.jpg?w=1200&ssl=1&quality=75"></div>
+
+寄宿学校目前有113名4至17岁的儿童，今天没有一个人被忽视。孩子们收到了甜点礼物，寄宿学校获得了改善物质技术基础的证书和带投影仪的互动地板，将用于教学和儿童康复。
+
+
+---
+### 白俄罗斯将再次举行俄乌阵亡军人遗体交换
+
+*2026-12-24 10:11｜更新：2026-12-24 12:25*
+
+Saturday, 26 December 2026
+
+明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
+
+叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
+
+“出现了一线希望”：政治学家谈乌克兰冲突结束前景
+
+重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
+
+花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
+
+人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
+
+词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
+
+青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
+
+白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
+
+都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
+
+斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
+
+布列斯特州确定2027年三大着力点：智慧制造、河运复兴与基础设施升级
+
+新年奇迹与恢复精力：祖布廖诺克迎来癌症康复儿童疗养营
+
+从奥波利方言到“野牛节”：布列斯特州如何让青年亲近地方传统
+
+布列斯特“黑兵”国际象棋节吸引千余名爱好者参加
+
+白俄罗斯获得部分种类木材向欧亚经济联盟关税区外出口的配额
+
+欧亚经济联盟国家准备过渡到对外电子商务新规则
+
+谢尔盖延科谈维捷布斯克州发展：许多方向有进展
+
+从历史低点到高点：白俄罗斯经济领域年度十大主要事件
+
+白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
+
+白俄罗斯总检察院：白俄罗斯与中国准备深化安全领域协作
+
+卢卡申科：圣诞节带来对美好未来的希望，让心灵向同情与仁慈敞开
+
+专家：对欧洲而言，与联盟国家对抗关乎存亡
+
+蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798096509_50530_big.jpg?w=1200&ssl=1&quality=75"></div>
+
+白通社戈梅利区12月24日电 白通社报道。今天俄罗斯与乌克兰将在戈梅利州再次交换阵亡军人遗体。
+
+上一次阵亡军人遗体交换于11月26日在“新古塔”举行。当时按250对22的方案进行。俄方向乌方移交的数量较多。
+
+白俄罗斯始终秉持爱好和平立场，奉行维和政策，为冲突双方对话创造条件，组织人道主义路线，协助交换战俘和阵亡军人遗体、家庭团聚。白俄罗斯已进行了约80次交换行动。其中规模最大的一次于12月15日至16日进行，俄罗斯与乌克兰按1002对1002的方案交换战俘。白方承担了所有必要问题的组织工作。
+
+12月22日，在圣彼得堡欧亚经济联盟峰会期间，白俄罗斯总统亚历山大·卢卡申科确认白俄罗斯准备继续协助俄罗斯与乌克兰之间的战俘交换。

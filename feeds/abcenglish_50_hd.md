@@ -1,3 +1,33 @@
+### Trail runners under fire over impact on Perth bushland
+
+*2026-12-26 00:08｜Nicolas Perpitch*
+
+A Perth trail running group fears it could be "decimated" over concerns its activity is having an impact on threatened bushland in the city's southern suburbs.
+
+標籤：Running、Environmental Impacts、Conservation、Plants
+
+
+---
+### Relatives urge rethink of famous WA shipwreck after 150 years
+
+*2026-12-26 00:03｜Georgia Loney*
+
+Descendants of Samuel Isaacs, who entered the surf alongside 16-year-old Grace Bussell to save survivors of the SS Georgette, say the story needs to be re-examined.
+
+標籤：19th Century、Marine Incidents、Human Interest
+
+
+---
+### NFL player says family receiving death threats after 'dirty' Christmas act
+
+*2026-12-26 00:00*
+
+Green Bay Packers linebacker Zaire Franklin says his family is receiving death threats following a play the Chicago Bears viewed as dirty.
+
+標籤：American Football、Sport
+
+
+---
 ### 'They've got one target': Dogs sniffing out toxic toads in tropical north
 
 *2026-12-25 23:35｜Matt Garrick*
@@ -18,11 +48,11 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Weatherald falls cheaply on Test return as NZ strikes after winning toss
+### Live: Australia rocked by double-strike as NZ seamer narrowly avoids no ball
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
-Jake Weatherald is caught early on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
+Jake Weatherald and Jack Clayton both fall cheaply on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
 
 標籤：Cricket、Sport
 
@@ -215,33 +245,3 @@ King Charles say the "light of humanity" must not be eclipsed by new technology 
 The small town of Ongerup in WA's Great Southern region remains unsafe for residents to return as crews battle a dangerous bushfire near the town.
 
 標籤：Bushfires、Disaster and Emergency Response
-
-
----
-### Russian attack kills two, threatening fragile truce with Ukraine
-
-*2026-12-25 13:06*
-
-Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.
-
-標籤：War
-
-
----
-### A day of contrasts: How Australians marked Christmas across the country
-
-*2026-12-25 08:21*
-
-From the beach to the church, here's how Australians celebrated Christmas and braved wild weather across the country.
-
-標籤：Christmas、Holidays、Religious Festivals
-
-
----
-### Power outages, flood rescues in wild Chistmas Day weather for NSW
-
-*2026-12-25 07:24*
-
-Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.
-
-標籤：Weather Warnings、Weather

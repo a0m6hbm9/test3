@@ -1988,7 +1988,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bcd6e209-b9b7-413b-b515-fadb11973273_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一名反馬杜羅政權的示威者在首都卡拉卡斯在一隊防暴警察前下跪。（資料圖片：2020年3月10日）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbcd6e209-b9b7-413b-b515-fadb11973273_w250_r1.jpg&q=75"></div><p align="center"><em>一名反馬杜羅政權的示威者在首都卡拉卡斯在一隊防暴警察前下跪。（資料圖片：2020年3月10日）</em></p>
 
 正當北美地區一些網民本月期待幸運之神眷顧著他們能成功在香港政府舉辦的全球大抽獎中獲得免費來回機票，到香港一嚐美食，吃喝玩樂之際，一位目前在美國流亡來自委內瑞拉的年輕人權活動家，卻以自己家鄉的經驗為例訴說，不要做極權政府的幫兇，為他們唱讚歌，給予他們統治的合法性。這位二十來歲的小伙子說，你去了旅遊就是幫助他們說“復常”。
 
@@ -2036,7 +2036,7 @@ SpaceX 沒有立即宣布新的發射日期，但下一次發射機會最早在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-9ad8-08dbf7383e2c_w50_r5.png&q=75"></div><p align="center"><em>海外港人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0a00-0242-50b3-08db644707b0_w250_r1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>可有想過維港九龍一方有美麗的沙灘可以暢泳？(圖片來源：Surreal HK)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0a00-0242-50b3-08db644707b0_w250_r1.png&q=75"></div><p align="center"><em>可有想過維港九龍一方有美麗的沙灘可以暢泳？(圖片來源：Surreal HK)</em></p>
 
 林寶堅尼車身的士、維港對岸九龍佈滿長長的沙灘以及擁有飛機機翼的雙層巴士，這些景象確實光怪陸離，超出一般香港人的想像。但對於在網絡上火紅的改圖藝術家Tommy Fung來說，荒誕就是他創作生活的一部份，越是荒誕，越能引起受眾衝出固有思想枷鎖，讓思考看事物的角度更廣闊，有無窮無盡的空間。
 

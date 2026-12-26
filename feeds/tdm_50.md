@@ -26,6 +26,18 @@
 
 
 ---
+### 尼日利亞聖誕派物資釀人踩人19死多傷
+
+*2026-12-26 08:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d643836a9dcdf953a677c7d29cbcc3a.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 尼日利亞南部克羅斯河州大批民眾湧入物資派發場地，導致人踩人，至今 19人死亡，另有 12人受傷。
+
+事發於首府卡拉巴爾市，有參議員趁週五 (25日) 聖誕節發起慈善活動，派送大米等民生物資。警方稱，人群過早到場，凌晨 3時已在門外聚集，至黎明時分撞破大門衝入建築物，引發亂象，當局其後部署警力控制局勢。總統蒂努布就事故致哀。 (何嘉敏 曾雪菲)
+
+
+---
 ### 真主旅承認報復性襲擊美軍駐科威特基地
 
 *2026-12-26 07:50｜澳廣視 TDM（澳門廣播電視）*
@@ -84,7 +96,7 @@
 
 *2026-12-26 07:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42db067d0e251bfb03f36db711933af5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42db067d0e251bfb03f36db711933af5.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 蘇丹武裝部隊與準軍事組織快速支援部隊持續交火，雙方互相宣稱獲勝。
 
@@ -100,7 +112,7 @@
 
 *2026-12-26 06:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F26e13a22f8fe51a421ba69d1d7afc4a1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/26e13a22f8fe51a421ba69d1d7afc4a1.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京下令明年 (2027年) 徵召 28.6萬公民參軍服役，規模較今年的 26.1萬人增加近 1成。
 
@@ -114,7 +126,7 @@
 
 *2026-12-26 00:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57ac799438e30622e2d45093251fbb4b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57ac799438e30622e2d45093251fbb4b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，聖誕節 (25日)全日有 13.9萬人次旅客入境，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸通關；出境旅客則有 13.2萬人次。
 
@@ -126,7 +138,7 @@
 
 *2026-12-25 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F992af43c6c281a4e4c8b8acf34b20c9b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/992af43c6c281a4e4c8b8acf34b20c9b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 法國巴黎近郊發生槍擊事件，造成 1人死亡，1人傷勢嚴重，已送院救治。警方稱，槍擊發生在 1個毒品交易點附近，正追查槍手去向。
 
@@ -180,7 +192,7 @@
 
 *2026-12-25 23:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F050d7eb0d52913c035b36afc482c26cf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/050d7eb0d52913c035b36afc482c26cf.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 馬來西亞落實收緊未成年人使用社交平台的限制，宣布由明年元旦日 (2027年1月1日)起，禁止未滿 16歲人士在 4個社交及視頻平台註冊新帳戶。
 
@@ -212,9 +224,9 @@
 
 *2026-12-25 22:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f48aaaebcee731d2ed0d2f596418882.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f48aaaebcee731d2ed0d2f596418882.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3561effaf77e36a7ef46170a02e56a9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3561effaf77e36a7ef46170a02e56a9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中緬泰聯合清剿緬甸妙瓦底地區電詐園區行動中，再拘捕 478名犯罪嫌疑人，江西和廣西公安機關近日將他們押解回國。
 
@@ -536,7 +548,7 @@
 
 *2026-12-25 18:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff2ee3b27d66d694802ae291f565162ed.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f2ee3b27d66d694802ae291f565162ed.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普稱，將在未來幾週內決定是否對古巴採取軍事行動。在北京，外交部發言人郭嘉昆表示，美方應正視國際社會的呼聲，立即停止對古巴的武力威脅和任何形式的封鎖制裁。中方將繼續堅定支持古巴維護國家主權，反對外來干涉。
 
@@ -548,11 +560,11 @@
 
 *2026-12-25 18:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F962db10cb2f302bbdeb6e326fe08e480.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/962db10cb2f302bbdeb6e326fe08e480.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1da81c9144d40e4bd4a5d5bd7912f12b.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1da81c9144d40e4bd4a5d5bd7912f12b.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F49996dc5274d610e3eab37c1f412ca30.jpg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/49996dc5274d610e3eab37c1f412ca30.jpg?w=800&ssl=1&quality=65"></div>
 
 (澳門電台消息) “樂韻悠揚大三巴”音樂會在聖誕夜(25日)上演。由澳門樂團與本澳 2所學校組成合唱團隊，演出多首佳節樂曲。
 
@@ -564,9 +576,9 @@
 
 *2026-12-25 17:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72c87e377a11d1aa507d1b497e8a78c7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/72c87e377a11d1aa507d1b497e8a78c7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed46be155e7a31c217a50fefea8b4d52.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed46be155e7a31c217a50fefea8b4d52.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氣象局進一步下調氣溫預測，預料週日(27日)最低溫將跌至 7℃。
 
@@ -604,7 +616,7 @@
 
 *2026-12-25 17:37｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aaba1ec6b2b925842422c25fc157e630.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faaba1ec6b2b925842422c25fc157e630.jpg&q=75"></div>
 
 (澳門電台消息) 今日(25日)聖誕節，治安警公布，截至下午 5時，各口岸共錄得逾 42.4萬人次出入境，旅客佔 17.1萬多人次，當中入境旅客 11萬人次，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸來澳，出境旅客則有 6.1萬人次。 (梁舒婷 雷翠雲)
 
@@ -614,19 +626,19 @@
 
 *2026-12-25 17:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b0246da2b15c4a3758615559b921f2af.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb0246da2b15c4a3758615559b921f2af.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dced3d2767a7045d433eba8285daa21c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdced3d2767a7045d433eba8285daa21c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8ccfb1364332d0151b3a111910c0ba7e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8ccfb1364332d0151b3a111910c0ba7e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e406a9d2c6dfb7a4d5927ea914578572.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe406a9d2c6dfb7a4d5927ea914578572.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/128948b38810b46f58d139eda0303e26.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F128948b38810b46f58d139eda0303e26.jpg&q=50"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/699d7eed2bfaf8b121568271399d184c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F699d7eed2bfaf8b121568271399d184c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8075b650af04bbba24e349753aa61854.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8075b650af04bbba24e349753aa61854.jpg&q=75"></div>
 
 (澳門電台消息) 荔枝碗冬日飄雪美食巡禮一連 3天(25日至 27日)舉行，活動結合百年船廠背景與冬日飄雪元素，有 10多個本地餐飲及文創單位參與，吸引不少市民及遊客參與。
 
@@ -642,15 +654,15 @@
 
 *2026-12-25 17:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4b7e0ec2c7bf77ad5d1b6e7d37e4652c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4b7e0ec2c7bf77ad5d1b6e7d37e4652c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ec8021e77d0e8f64f7776face4e5f29.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ec8021e77d0e8f64f7776face4e5f29.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/54a0f2ea893999e85f4df02e0c88ec1b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F54a0f2ea893999e85f4df02e0c88ec1b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e950c62d1fa8938f81cc646bcbb17bf7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe950c62d1fa8938f81cc646bcbb17bf7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/de2c99650ad68c2fa757dfc69b403b7c.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fde2c99650ad68c2fa757dfc69b403b7c.jpg&q=75"></div>
 
 (澳門電台消息) 雀仔園街市完成“微更新、輕改造”，街市內設置用餐區，並引入 3個輕食類攤位，現場亦增設節日佈置和昔日澳門市販舊照，增加歷史文化元素。
 
@@ -666,17 +678,17 @@
 
 *2026-12-25 17:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/264246559257bd9d001916e2757c2a0a.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F264246559257bd9d001916e2757c2a0a.jpg&q=55"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c2ab68248d510735109732144c9b8085.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc2ab68248d510735109732144c9b8085.jpg&q=45"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1eeba9f0b38c40f615f02a9a919dcad9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1eeba9f0b38c40f615f02a9a919dcad9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e8a3e9bd7ef705b5c529f3ff4c7744b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e8a3e9bd7ef705b5c529f3ff4c7744b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6655c6e407851e4b25ec561beb73b279.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6655c6e407851e4b25ec561beb73b279.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5beaee41d53b682ad55912b9aaa04ae7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5beaee41d53b682ad55912b9aaa04ae7.jpg&q=75"></div>
 
 (澳門電台消息) 街總片區發展中心在 4個片區舉辦導賞活動及手作坊，期望讓參加者走進歷史街區，體驗舊城區獨特魅力。其中，在媽閣塘片區的導賞活動，由導賞員帶領參觀媽閣廟和海事工房等，以及講解相關歷史，同場設有手作坊教導製作手工香牌，吸引市民一家大細參與。
 
@@ -690,7 +702,7 @@
 
 *2026-12-25 16:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12ff9cbacdbb85fd031e9c0618e13855.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12ff9cbacdbb85fd031e9c0618e13855.jpg&q=75"></div>
 
 (澳門電台消息) 韓國海關旅客攜帶物品網上申報系統懷疑遭到網絡攻擊，或導致 86萬名旅客的個人資料外洩，涉及姓名、出生日期、護照號碼首 3位數字，以及部分海關申報記錄等。
 
@@ -785,15 +797,3 @@
 金沙薩自周一起連日暴雨，多處出現洪水氾濫和山泥傾瀉，有建築物倒塌，也有車輛被沖走。
 
 當地衛生部門表示，部分災區出現腹瀉病例，呼籲緊急展開水源淨化等工作，防止霍亂疫症爆發。氣象部門表示，受厄爾尼諾現象影響，金沙薩及南部地區降雨量都高於正常水平，情況可能持續至明年三月。
-
-
----
-### 男長者疑過斑馬線被的士撞倒受傷送院
-
-*2026-12-25 13:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faf3415c925002d1aeef9daaaa21cd4c7.jpg&q=75"></div>
-
-(澳門電台消息) 筷子基近聯薪廣場有男長者懷疑過斑馬線時被的士撞倒受傷送院。
-
-消防稱，於中午近 12時接報，傷者是 60多歲本澳居民，臀部挫傷，送院時清醒穩定，自稱橫過斑馬線期間被的士撞倒。警方進一步調查事故。 (鄭家賜 梁舒婷)

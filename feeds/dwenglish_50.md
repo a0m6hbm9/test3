@@ -102,7 +102,7 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 
 *2026-12-25 10:03*
 
-The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period. DW has more.
+The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.
 
 標籤：News
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T23:35:43+00:00</updated>
+  <updated>2026-12-26T00:08:49+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564</id>
+    <title>Trail runners under fire over impact on Perth bushland</title>
+    <updated>2026-12-26T00:08:49+00:00</updated>
+    <author>
+      <name>Nicolas Perpitch</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Perth trail running group fears it could be "decimated" over concerns its activity is having an impact on threatened bushland in the city's southern suburbs.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564"/>
+    <summary>A Perth trail running group fears it could be "decimated" over concerns its activity is having an impact on threatened bushland in the city's southern suburbs.</summary>
+    <category term="Running"/>
+    <category term="Environmental Impacts"/>
+    <category term="Conservation"/>
+    <category term="Plants"/>
+    <published>2026-12-26T00:08:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/sam-isaacs-ss-georgette-wreck-margaret-river-wa/107491538</id>
+    <title>Relatives urge rethink of famous WA shipwreck after 150 years</title>
+    <updated>2026-12-26T00:03:02+00:00</updated>
+    <author>
+      <name>Georgia Loney</name>
+    </author>
+    <content type="html"><![CDATA[<p>Descendants of Samuel Isaacs, who entered the surf alongside 16-year-old Grace Bussell to save survivors of the SS Georgette, say the story needs to be re-examined.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/sam-isaacs-ss-georgette-wreck-margaret-river-wa/107491538"/>
+    <summary>Descendants of Samuel Isaacs, who entered the surf alongside 16-year-old Grace Bussell to save survivors of the SS Georgette, say the story needs to be re-examined.</summary>
+    <category term="19th Century"/>
+    <category term="Marine Incidents"/>
+    <category term="Human Interest"/>
+    <published>2026-12-26T00:03:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694</id>
+    <title>NFL player says family receiving death threats after 'dirty' Christmas act</title>
+    <updated>2026-12-26T00:00:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Green Bay Packers linebacker Zaire Franklin says his family is receiving death threats following a play the Chicago Bears viewed as dirty.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694"/>
+    <summary>Green Bay Packers linebacker Zaire Franklin says his family is receiving death threats following a play the Chicago Bears viewed as dirty.</summary>
+    <category term="American Football"/>
+    <category term="Sport"/>
+    <published>2026-12-26T00:00:36+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172</id>
     <title>'They've got one target': Dogs sniffing out toxic toads in tropical north</title>
@@ -43,15 +88,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Live: Weatherald falls cheaply on Test return as NZ strikes after winning toss</title>
+    <title>Live: Australia rocked by double-strike as NZ seamer narrowly avoids no ball</title>
     <updated>2026-12-25T22:51:52+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Jake Weatherald is caught early on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
+    <content type="html"><![CDATA[<p>Jake Weatherald and Jack Clayton both fall cheaply on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
-    <summary>Jake Weatherald is caught early on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.</summary>
+    <summary>Jake Weatherald and Jack Clayton both fall cheaply on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-25T22:51:52+00:00</published>
@@ -334,41 +379,5 @@
     <category term="Bushfires"/>
     <category term="Disaster and Emergency Response"/>
     <published>2026-12-25T13:12:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200</id>
-    <title>Russian attack kills two, threatening fragile truce with Ukraine</title>
-    <updated>2026-12-25T13:06:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"/>
-    <summary>Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.</summary>
-    <category term="War"/>
-    <published>2026-12-25T13:06:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556</id>
-    <title>A day of contrasts: How Australians marked Christmas across the country</title>
-    <updated>2026-12-25T08:21:40+00:00</updated>
-    <content type="html"><![CDATA[<p>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather across the country.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556"/>
-    <summary>From the beach to the church, here's how Australians celebrated Christmas and braved wild weather across the country.</summary>
-    <category term="Christmas"/>
-    <category term="Holidays"/>
-    <category term="Religious Festivals"/>
-    <published>2026-12-25T08:21:40+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796</id>
-    <title>Power outages, flood rescues in wild Chistmas Day weather for NSW</title>
-    <updated>2026-12-25T07:24:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796"/>
-    <summary>Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.</summary>
-    <category term="Weather Warnings"/>
-    <category term="Weather"/>
-    <published>2026-12-25T07:24:30+00:00</published>
   </entry>
 </feed>
