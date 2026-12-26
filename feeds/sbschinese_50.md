@@ -152,7 +152,7 @@ Updated 5 hrs ago, 5:20 pm
 
 Published 25 December 2026 4:03 pm
 
-Updated 23 hrs ago, 11:07 pm
+Updated 1 day ago, 11:07 pm
 
 2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 
@@ -180,7 +180,7 @@ Updated 23 hrs ago, 11:07 pm
 
 Published 25 December 2026 3:16 pm
 
-Updated 23 hrs ago, 11:01 pm
+Updated 1 day ago, 11:01 pm
 
 Presented by Aaron Wan
 
@@ -2040,7 +2040,7 @@ Published 1 September 2026 12:36 pm
 
 2026年，澳大利亚政坛经历多重挑战与变化。从邦迪恐怖袭击的政治余波、联邦自由党党魁更迭，到一国党支持率持续攀升，生活成本、住房危机和移民政策成为全年政治辩论的焦点。与此同时，联邦政府推动天然气供应、网络安全及残障保障等多项改革。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F6c%2F8b77220d449b9d9bdbf0d99c585e%2Fmajor-moments-2026-lead-img.png&q=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6b/6c/8b77220d449b9d9bdbf0d99c585e/major-moments-2026-lead-img.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
 
 SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 Source: Getty, AAP
 

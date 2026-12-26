@@ -40,7 +40,7 @@
 ---
 ### 【橙色低溫提示生效】周日最低7°C或以下
 
-*2026-12-26 13:31｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-26 19:31｜澳廣視 TDM（澳門廣播電視）*
 
 氣象局發出橙色低溫提示，預料本澳未來數日天氣持續寒冷，周日最低氣溫約攝氏7度或以下，展望下周初氣溫逐步回升，元旦將再降溫。
 
@@ -167,6 +167,24 @@ OpenAI發表調查報告，指一個搭載多個AI代理的實驗性內部模型
 (澳門電台消息) 有《澳門講場》聽眾反映開通無耐嘅東北大馬路空中走廊，環境唔錯，但疑似有狗主帶狗狗在空中走廊隨處便溺!? 特派員在現場有發現......
 
 請點擊連結收看： https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all
+
+
+---
+### 竹木雕詩書畫聯展冀傳承匠心精神
+
+*2026-12-26 19:20｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/077e81fb4aa6c468e8f0026d4768824d.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7ba17c96c9fd977319fea4257feb40ef.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0e8d56704deffef6d0f8d271cc975780.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 有本地藝術團體合辦以“匠心傳承”為主題的聯展，在萬豪軒畫廊展出 80多幅竹木雕及詩書畫作品，慶祝中華人民共和國成立 77 周年及澳門回歸祖國 27 周年。展期至本月 (12月) 31日。
+
+竹木雕書畫藝術協會會長陳忠華致辭表示，期望加深兩地會員友誼及交流學習，未來將繼續堅持“愛國愛澳”，團結粵港澳大灣區文化界，拓展大眾對竹木雕書畫藝術的認識。
+
+新會的詩詞學會副會長麥彩琼表示，學會 40多年來力促詩、書、畫融合。 她提到，參展作品以新會風物及大灣區新貌為題材，希望以藝術為橋樑，加強兩地交流，攜手守護中華文脈。 (陳嘉信 林智文)
 
 
 ---
@@ -576,9 +594,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca48c1aa98cf80ec7fff33ad67520c01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca48c1aa98cf80ec7fff33ad67520c01.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e06cd6552a890d3955fcb24decbfb94.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e06cd6552a890d3955fcb24decbfb94.jpg&q=75"></div>
 
 (澳門電台消息) 英王查理斯三世發表年度聖誕文告，提醒在科技急速發展之際，切勿忽視人與人之間的關懷與連結。
 
@@ -592,17 +610,17 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5553ce3c70300570c37853c3592d51f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5553ce3c70300570c37853c3592d51f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F17a22d71292449761f013d6d80de8933.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/17a22d71292449761f013d6d80de8933.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F756799fce4cdf96a23ac1c458a712bf1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/756799fce4cdf96a23ac1c458a712bf1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c03d8a351afd1f1cbf86a46b462241d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c03d8a351afd1f1cbf86a46b462241d.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcff4e57e418ba62a8c15163f82397226.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cff4e57e418ba62a8c15163f82397226.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F69a2deeee9f139577b1e8b44db5846f9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69a2deeee9f139577b1e8b44db5846f9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) “北區悠遊夜市”為北區首個封路夜市，將於明年(2027年) 1月 9日至 2月28日的逢週六日在祐漢舉行，設有約 40個攤位，涵蓋美食、零售和遊戲等。
 
@@ -640,13 +658,13 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff4dd6adc9bc166e12e8a65963aa02985.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f4dd6adc9bc166e12e8a65963aa02985.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77b91db90c7482e0e4608dbd3b780052.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/77b91db90c7482e0e4608dbd3b780052.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb7b568cc6e5df8a649d4407a101a2afe.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7b568cc6e5df8a649d4407a101a2afe.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F67e78a57c072fd38777b043d596941b3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/67e78a57c072fd38777b043d596941b3.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩到三池淵市出席北胞胎山滑雪度假村竣工儀式，夫人李雪主及女兒金主愛隨行。
 
@@ -692,9 +710,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 08:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e13124e4599b6c8f59dbbacf78f4be6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e13124e4599b6c8f59dbbacf78f4be6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb22806b9a3603bcf9377060a3dbd369.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb22806b9a3603bcf9377060a3dbd369.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國多個州份受冬季風暴侵襲，超過 15萬戶當地週五 (25日) 聖誕節停電，主要集中在東海岸，大批航班受影響。
 
@@ -708,7 +726,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 08:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d643836a9dcdf953a677c7d29cbcc3a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d643836a9dcdf953a677c7d29cbcc3a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 尼日利亞南部克羅斯河州大批民眾湧入物資派發場地，導致人踩人，至今 19人死亡，另有 12人受傷。
 
@@ -720,7 +738,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0573ce007d03a5ef50f485ede43d6d1f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0573ce007d03a5ef50f485ede43d6d1f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 伊拉克什葉派武裝組織“真主旅”承認向美軍駐科威特基地發動無人機襲擊，報復美軍近日從有關基地空襲伊拉克南部。
 
@@ -765,19 +783,3 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 氣象局已發出黃色低溫提示，預料今日至下週一天氣寒冷及極為乾燥，周日最低氣溫約攝氏7度或以下。
 
 氣象局預測今日最高氣溫約為攝氏15度，晚間氣溫將下降至最低約攝氏9度，周日最低氣溫約為攝氏7度或以下，溫度體感會較實際溫度更低，下周初部分地區氣溫可降至嚴寒水平。展望下周中期，冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。
-
-
----
-### 蘇丹東部爆發衝突 交戰雙方互稱獲勝
-
-*2026-12-26 07:04｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42db067d0e251bfb03f36db711933af5.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 蘇丹武裝部隊與準軍事組織快速支援部隊持續交火，雙方互相宣稱獲勝。
-
-蘇丹武裝部隊表示，東部加達里夫州軍事據點當地週五 (25日) 凌晨遭快速支援部隊大規模地面襲擊，造成 4人死亡，另有約 50名平民受傷。武裝部隊在交火期間擊斃對方數十人，並摧毀大量作戰車輛和 2套防空系統，來襲部隊已撤回鄰國埃塞俄比亞境內。
-
-快速支援部隊則反駁有關說法，強調正持續向蘇丹東部敵軍殘餘陣地推進，戰局出現轉折，武裝部隊已遭遇失敗。
-
-蘇丹外交部發聲明批評埃塞俄比亞向快速支援部隊提供軍事和後勤支持，行為侵犯蘇丹主權和領土完整；埃塞總理阿比早前強調，埃方在衝突保持中立，已告知快速支援部隊遠離邊境，不得利用埃塞領土施襲。 (曾雪菲 何嘉敏)

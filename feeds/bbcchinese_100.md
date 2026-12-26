@@ -30,8 +30,6 @@
 
 不過，要確認蒂格里諾確實屬於一個科學界此前未知的物種，諾加萊斯－阿斯庫蘭茲必須將牠的 DNA 與其他現存的「虎貓」，以及博物館收藏的骨骼標本進行比較。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
-
 她說：「這些證據足以證明，牠們是不同的物種，擁有另一條獨立的演化分支。」
 
 2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
@@ -266,8 +264,6 @@
 
 特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
-
 圖像加註文字， 12月24日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園發表講話。
 
 中國警告，美國新的晶片出口管制措施一旦成為法律，將引發「國際產供鏈的巨大震盪和混亂」。
@@ -365,8 +361,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
@@ -473,8 +467,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 國王說：「他當時說，自己是『從我的家中，發自內心地向你們所有人說話』。」
 
 國王的文告圍繞科技迅速發展與人際互動之間的張力，也觸及許多家庭在聖誕節當天可能正在面對的難題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 國王說：「有時候，隨着變革步伐加快，我們周遭的社區不斷演變，我們很容易感到不安，甚至恐懼，並忽略了那些將我們團結起來的事物。」他補充說，新科技的潛力「幾乎無限，既可以帶來巨大的益處，也可以造成嚴重的傷害」。
 
@@ -630,8 +622,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
@@ -757,8 +747,6 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 但目前，他駐守的這段白雪覆蓋的前線一片平靜。
 
 他告訴我：「現在很安靜。敵軍目前沒有對我們的陣地採取任何行動，我們也沒有觀察到任何重大動向。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 在美國斡旋下，俄烏雙方達成三次短暫停火安排，持續至1月7日東正教聖誕節。首輪停火於烏克蘭當地時間週三（23日）23:00（格林尼治標準時間21:00）生效。
 
@@ -1028,8 +1016,6 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
@@ -1087,8 +1073,6 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 她代理的一對中國夫婦只剩下兩個胚胎。他們已安排一名代孕母親飛抵格魯吉亞，但未能在禁令生效前簽署合約。
 
 布拉金斯卡婭說：「妻子告訴丈夫，如果胚胎無法存活，他們就要離婚，因為他們已經沒有其他辦法共同生育孩子。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 丈夫現在希望將胚胎轉移到鄰國亞美尼亞，但妻子擔心胚胎無法在運送途中存活。
 
@@ -1179,8 +1163,6 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 美國太空總署表示，部分恆星的亮度會周期性變化，而閃爍的規律能提供有關其組成的線索。
 
 該機構補充說：「望遠鏡可以探測到這些亮度變化，但變化幅度太小、速度太慢，無法產生理想的節日閃爍燈光效果。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 美國太空總署每天都會發布一張影像，並表示聖誕節當天的影像將是「雪天使」。
 
@@ -1685,8 +1667,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 

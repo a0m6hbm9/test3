@@ -1,3 +1,33 @@
+### 圣诞停火刚结束 俄罗斯导弹轰炸了基辅和文尼察等地 已知11人受伤
+
+*2026-12-26 11:38｜古莉*
+
+俄罗斯无视延长圣诞节停火的呼吁，在周五至周六夜间，用弹道导弹袭击了乌克兰首都基辅和文尼察及扎波罗热等地。此前美国斡旋的节日停火第一阶段曾使敌对行动明显减少，尽管双方互指对方违反了停火。
+
+发表时间： 26/12/2026 - 12:38
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/248d5166-011f-11f2-9a09-93f4f5b28d02/w:1024/p:16x9/%D1%83%D0%B4%D0%B0%D1%80%D0%B8-%D0%BF%D0%BE-%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%96.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰救援人员正在处理俄罗斯对文尼察发动袭击后的善后工作。2026年12月26日</em></p>
+
+乌克兰救援人员正在处理俄罗斯对文尼察发动袭击后的善后工作。2026年12月26日 © ДСНС України / Telegram
+
+据法新社驻乌克兰首都的记者说，午夜时分，就在这一停火期结束仅一小时后，听到了至少两次爆炸声。
+
+基辅市长克里琴科在电报群Telegram上表示，“首都正遭受弹道导弹袭击”，两小时后，新一轮空袭警报随即响起。
+
+基辅市长随后指出，一处基础设施遭到打击，导致全市大部分地区停水，而在过去几天里，该市已有数千户家庭无法得到供暖。
+
+据乌克兰军事行政当局报告，初步统计有11人受伤。
+
+俄罗斯证实对乌克兰首都发动了袭击，俄罗斯国防部称其袭击的目标是一座据称向军事生产基地供电的热电厂。
+
+此外，乌克兰中部城市文尼察当局也谴责俄罗斯在夜间发动的袭击。
+
+在唐纳德·特朗普的斡旋下达成的圣诞节短期停火协议，是为年末节日期间商定的三段停火协议中的第一段。接下来的两次停火将分别定于12月31日至1月2日以及1月6日至8日东正教圣诞节期间实施。
+
+標籤：乌克兰战争、俄罗斯、乌克兰、国际
+
+
+---
 ### 欲摆脱对中国依赖  日本投资3700多亿日元开发海底稀土
 
 *2026-12-26 09:25｜东京特约记者 楚良一*
@@ -198,55 +228,23 @@ King's Christmas broadcast via REUTERS - Aaron Chown
 
 
 ---
-### 暴雪强风洪水持续侵袭美国 圣诞假期出行严重受阻
+### 纽西兰野火烧毁19栋民宅　耶诞节数百人撤离
 
-*2026-12-25 21:50｜安娜*
+*2026-12-26 11:32｜RFI - 法国国际广播电台*
 
-美国东部遭遇强降雨，西北部和中西部出现强降雪，连日来导致数千架次航班取消或延误。受恶劣天气影响，美国民众25日的圣诞假期出行仍严重受阻。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 25/12/2026 - 22:50
+（法新社基督城26日电） 纽西兰紧急救援单位今天表示，纽西兰南岛（South Island）发生野火，至少焚毁19栋民宅，数百人被迫在耶诞节当天撤离。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3a507bb2-00ad-11f2-8ca7-b345180e84f4/w:1024/p:16x9/2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
+将 RFI 添加到 Google 收藏夹中
 
-A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey REUTERS - Eduardo Munoz
+以便在搜索结果中优先显示 RFI 的内容。
 
-恶劣天气打乱了数百万人的出行计划。美国交通部长达菲表示，12月21日至27日期间，美国计划执行超过30.5万架次航班，原本预计迎来20年来最繁忙的航空运输假日高峰。
+法新社报导，纽西兰消防和紧急救援局（Fire and Emergency New Zealand）指出，纽西兰第二大城基督城（Christchurch）以西约12公里处的西梅尔顿（West Melton）附近，已有逾2900公顷土地遭野火焚烧。
 
-截至25日中午，美国已有超过1860架次航班延误，360架次航班取消。
+野火在强风及大片干燥土地助长下持续延烧，现场冒出大量浓烟，基督城市长毛格（Phil Mauger）今天上午宣布当地进入紧急状态。
 
-据航班追踪网站FlightAware统计，24日美国全国有超过8000架次航班延误，788架次航班取消；23日则有1.1万架次航班延误，近500架次航班取消。
-
-大范围停电也影响了数十万户家庭的节日庆祝活动。据停电监测网站PowerOutage.us统计，仅在美国东北部的缅因州，圣诞节当天上午就有约11.7万用户断电。
-
-美国国家铁路客运公司（美铁）近日也取消了大量列车班次。
-
-美国国家气象局25日在一份公报中表示：“2026年圣诞节期间，美国东西两岸均遭遇恶劣天气。”
-
-美国东北部最强降雨正在趋于结束，尤其是纽约市周边地区，但洪水预警仍未解除。
-
-与此同时，一股“强冷锋”导致美国东海岸沿线气温下降。
-
-强降雪在覆盖美国中西部部分地区后，预计还将袭击五大湖附近的纽约州西部地区，部分地区积雪厚度可能达到50厘米左右。
-
-降雪导致美国中西部部分机场和道路出现交通延误，并引发多起事故。
-
-在美国北部明尼苏达州的明尼阿波利斯－圣保罗机场，达美航空公司一架客机在滑向起飞跑道途中发生打滑。该公司向法新社证实，事故未造成人员受伤。
-
-明尼苏达州警方通报了一起致命交通事故，以及数百起车辆驶离道路的事故。
-
-24日上午，受强阵风影响，纽约拉瓜迪亚机场和约翰·肯尼迪国际机场的航班一度暂停数小时。
-
-纽约市和长岛发布洪水预警，康涅狄格州部分地区组织居民疏散，新泽西州则宣布进入紧急状态。
-
-美国东南部同样未能幸免，受同一低压天气系统影响，多地出现阵雨和雷暴天气。
-
-佐治亚州州长在当地发生洪灾后宣布进入紧急状态。得克萨斯州东南部22日遭遇龙卷风袭击，造成一人死亡。
-
-此外，异常高涨的潮水导致加利福尼亚州旧金山湾地区发生洪涝，道路和交叉路口被淹，宛如河道。
-
-气象专家预计，美国太平洋沿岸地区的恶劣天气将持续至下周。
-
-標籤：美国、气候变化、自然灾害、美洲
+耶诞节当天，逾600人被迫撤离，放弃原定的假期计画，近百名消防人员及数支直升机机组则投入控制火势工作。
 
 
 ---
@@ -356,41 +354,55 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 
 ---
-### 芬兰击落疑似俄飞弹　盟邦谴责俄国
+### 暴雪强风洪水持续侵袭美国 圣诞假期出行严重受阻
 
-*2026-12-26 05:02｜RFI - 法国国际广播电台*
+*2026-12-25 21:50｜安娜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+美国东部遭遇强降雨，西北部和中西部出现强降雪，连日来导致数千架次航班取消或延误。受恶劣天气影响，美国民众25日的圣诞假期出行仍严重受阻。
 
-（法新社赫尔辛基25日电） 芬兰宣布本周在领空内击落的不明飞行物体极可能是俄罗斯Kh-101巡弋飞弹，不久后表示今天疑似又有俄罗斯军机侵犯领空。芬兰盟邦纷纷谴责俄罗斯。
+发表时间： 25/12/2026 - 22:50
 
-发表时间： 26/12/2026 - 06:02
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3a507bb2-00ad-11f2-8ca7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg&q=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
 
-欧洲联盟领袖赞许芬兰有关当局迅速且果断应对。英国、法国与德国也表达相同看法。
+A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey REUTERS - Eduardo Munoz
 
-英国外交大臣米勒班（Ed Miliband）在社群媒体X上表示：「俄罗斯必须停止鲁莽行径。我们对芬兰、乌克兰及所有北大西洋公约组织（NATO）盟国的支持不会动摇。」
+恶劣天气打乱了数百万人的出行计划。美国交通部长达菲表示，12月21日至27日期间，美国计划执行超过30.5万架次航班，原本预计迎来20年来最繁忙的航空运输假日高峰。
 
-法国外交部发言人谴责俄罗斯「不负责任的行为」，并表示法国「决意加强施压以削弱俄罗斯战争活动并制止敌对行动」。
+截至25日中午，美国已有超过1860架次航班延误，360架次航班取消。
 
-德国外交部长瓦德福（Johann Wadephul）在社群媒体表示，芬兰与北约「保持警戒，随时准备应对」。
+据航班追踪网站FlightAware统计，24日美国全国有超过8000架次航班延误，788架次航班取消；23日则有1.1万架次航班延误，近500架次航班取消。
 
-乌克兰外交部长西比哈（Andriy Sybiha）表示，乌克兰准备好分享「独特的战场经验」，协助芬兰强化防空能力。
+大范围停电也影响了数十万户家庭的节日庆祝活动。据停电监测网站PowerOutage.us统计，仅在美国东北部的缅因州，圣诞节当天上午就有约11.7万用户断电。
 
-芬兰本月早已宣布将采购新的反无人机系统，政府本周宣布，芬兰防空系统将于明年初整合至北约共同作战系统，强化联盟追踪外部威胁能力。
+美国国家铁路客运公司（美铁）近日也取消了大量列车班次。
 
-芬兰国防部表示今天疑似有一架俄罗斯军机侵犯领空，这架军机在南部城市波弗（Porvoo）附近的芬兰湾（Gulf of Finland）上空受到监控。
+美国国家气象局25日在一份公报中表示：“2026年圣诞节期间，美国东西两岸均遭遇恶劣天气。”
 
-芬兰国防部长哈卡宁（Antti Hakkanen）在声明中说：「我们严肃看待这起疑似侵犯领空事件，并已立即展开调查。」
+美国东北部最强降雨正在趋于结束，尤其是纽约市周边地区，但洪水预警仍未解除。
 
-芬兰总统史塔布（Alexander Stubb）稍早表示，23日击落的飞行物内含炸药，疑似是由飞机发射的俄罗斯Kh-101巡弋飞弹。史塔布说，目前没有理由臆断这起飞弹事件是「蓄意针对芬兰的行动」，但击落飞弹的部分原因是飞行路径接近弹药储存设施。
+与此同时，一股“强冷锋”导致美国东海岸沿线气温下降。
 
-根据芬兰边境管理局（Finnish Border Guard）说法，这起领空遭侵犯事件持续约35分钟。F/A-18大黄蜂（Hornet）战斗机紧急升空追踪这个飞行物，并在皮海耶尔维（Pyhajarvi）乡间上空击落，距离设有国防军弹药库的哈帕耶尔维（Haapajarvi）约40公里。
+强降雪在覆盖美国中西部部分地区后，预计还将袭击五大湖附近的纽约州西部地区，部分地区积雪厚度可能达到50厘米左右。
 
-根据警方说法，这枚疑似飞弹遭击落时并未引爆，因此国防军今天晚间以控制爆破方式引爆处理。
+降雪导致美国中西部部分机场和道路出现交通延误，并引发多起事故。
 
-芬兰外交部长瓦尔托宁（Elina Valtonen）表示已召见俄罗斯大使，要求俄方就23日这起严重且不寻常的侵犯芬兰领空事件提出说明。
+在美国北部明尼苏达州的明尼阿波利斯－圣保罗机场，达美航空公司一架客机在滑向起飞跑道途中发生打滑。该公司向法新社证实，事故未造成人员受伤。
 
-俄国克里姆林宫发言人培斯科夫（Dmitry Peskov）昨天被问到飞弹事件时表示在适当调查完成前不会评论。
+明尼苏达州警方通报了一起致命交通事故，以及数百起车辆驶离道路的事故。
+
+24日上午，受强阵风影响，纽约拉瓜迪亚机场和约翰·肯尼迪国际机场的航班一度暂停数小时。
+
+纽约市和长岛发布洪水预警，康涅狄格州部分地区组织居民疏散，新泽西州则宣布进入紧急状态。
+
+美国东南部同样未能幸免，受同一低压天气系统影响，多地出现阵雨和雷暴天气。
+
+佐治亚州州长在当地发生洪灾后宣布进入紧急状态。得克萨斯州东南部22日遭遇龙卷风袭击，造成一人死亡。
+
+此外，异常高涨的潮水导致加利福尼亚州旧金山湾地区发生洪涝，道路和交叉路口被淹，宛如河道。
+
+气象专家预计，美国太平洋沿岸地区的恶劣天气将持续至下周。
+
+標籤：美国、气候变化、自然灾害、美洲
 
 
 ---
@@ -402,7 +414,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 22:16 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84d1551a-fa29-11f1-bfd4-216aed18483f/w:1024/p:16x9/AP26134643064464.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克总理阿里·扎伊迪（Ali al-Zaidi）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84d1551a-fa29-11f1-bfd4-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26134643064464.jpg&q=75"></div><p align="center"><em>伊拉克总理阿里·扎伊迪（Ali al-Zaidi）</em></p>
 
 伊拉克总理阿里·扎伊迪（Ali al-Zaidi） Iraqi Presidency Office via AP
 
@@ -434,7 +446,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 22:20 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6e16388c-0f43-11ea-8070-005056bfe576/w:1024/p:16x9/66c666bedab0165c912230ef111bb89d70cb9248.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6e16388c-0f43-11ea-8070-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2F66c666bedab0165c912230ef111bb89d70cb9248.jpg&q=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
 
 德国国有开发银行复兴银行(KfW) AFP/Archivos
 
@@ -458,7 +470,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 *2026-12-25 21:11｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 25/12/2026 - 22:11
 
@@ -498,7 +510,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 20:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f4d4e8b0-fee6-11f1-917a-216aed18483f/w:1024/p:16x9/AP26357548312890.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff4d4e8b0-fee6-11f1-917a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26357548312890.jpg&q=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
 
 芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。 © llmavoimat via AP摄影
 
@@ -530,7 +542,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 19:08 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8fc41ca4-f327-11f1-a0ef-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg&q=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
 
 美国国防部长赫格塞斯（Pete Hegseth） REUTERS - Evelyn Hockstein
 
@@ -580,7 +592,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 18:19
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44420f76-eaf2-11f1-bd4c-81bc2b1dcd65%2Fw%3A1024%2Fp%3A16x9%2FAP26331416736252.jpg&q=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
 
 塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
 
@@ -632,7 +644,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 17:08
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1db865b2-007d-11f2-9fd0-93f4f5b28d02/w:1024/p:16x9/AP26358424679117.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1db865b2-007d-11f2-9fd0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26358424679117.jpg&q=70"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
 
 2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊） AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi
 
@@ -678,7 +690,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 16:34 更改时间： 25/12/2026 - 17:13
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg&q=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
 
 图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。 © Saul Loeb / AFP
 
@@ -734,7 +746,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 15:42 更改时间： 25/12/2026 - 15:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/37bc9598-0071-11f2-8ec7-b345180e84f4/w:1024/p:16x9/2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F37bc9598-0071-11f2-8ec7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg&q=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
 
 2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪 REUTERS - Yara Nardi
 
@@ -754,13 +766,13 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 *2026-12-25 13:07｜更新：2026-12-25 13:11｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 14:07
 
 古巴和美国是长期的敌对关系，华盛顿几十年来一直致力于破坏古巴共产主义政府的稳定。今年1月，美国特种部队抓获委内瑞拉总统马杜罗，让对哈瓦那军事行动的威胁再次浮出水面。几个月来，特朗普及其内阁成员不断升级对古巴领导人的威胁，声称哈瓦那政府垮台只是时间问题。美古关系正处于数十年来的最低点。总统特朗普认为古巴对美国安全构成威胁，甚至曾多次提出“吞并”古巴的可能性。但他最近的言论似乎排除了在年底前进行干预的可能性。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9ee670ba-0051-11f2-91b0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
 
 2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。 © Nathan Howard / Reuters
 
@@ -795,66 +807,6 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 古巴外交部周五表示，特立尼达和多巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，特立尼达和多巴哥成为最新一个与这个共产岛国断交的国家。
 
 標籤：地缘政治、美洲、要闻解说
-
-
----
-### 法国报纸摘要 - 韶山不再欢迎新「红卫兵」们了，毛泽东诞辰纪念日处于高度戒备之下
-
-*2026-12-25 11:07｜夏榕*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
-
-发表时间： 25/12/2026 - 12:07
-
-12月25日圣诞节，我们为您介绍《费加罗报》亚洲通讯员的报道，这篇以《「打倒资本主义」：在韶山，毛泽东诞辰纪念日处于高度戒备之下》为题的报道称，小「红卫兵」们在韶山不再受到欢迎。12月26日是中国共产主义奠基人毛泽东的诞辰纪念日，他的故乡现被置于高度监控之下。在「伟大舵手」逝世五十年之际，当局颁布了前所未有的限制措施，以防止在这个位于中国中部、「红色旅游」圣地发生毛派示威活动。
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1d8aa40-ac5c-11f1-982e-005056bf30b7/w:1024/p:16x9/000-C7NZ6T4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
-
-Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort. © Hector Retamal / AFP
-
-湘潭市政府自12月4日起禁止在纪念园区举行「集会、游行或示威」，并禁止散发可能「歪曲历史」的「未经批准的宣传品」，此举引发了毛派小团体的强烈抨击。这些新规定旨在防止任何「亵渎革命历史」的企图，尤其将目光瞄准了联网的年轻一代。《费加罗报》的报道注意到，新规特别禁止「直播」和「短视频」，而此时正值经济增长放缓、毛泽东收获新拥趸、令政权处于守势之时。
-
-报道表示，据香港《明报》报道，今年9月9日，在「伟大舵手」逝世五十周年纪念日当天，数千人的喧闹人群在韶山那尊伟人的宏大雕像前高举「毛语录」，高喊「打倒资本主义！」。当天，许多有时身穿文化大革命「红卫兵」制服的大学生加入了怀念往昔的老一辈行列，这一点从一些稀有的照片和视频中可见一斑，而它们在中国互联网上受到严格审查。
-
-「我感到非常惊讶。真的有很多年轻人。他们容光焕发、激动不已。」
-
-——赵（化名），2025年12月26日抗议活动见证者
-
-按照其他见证者的说法，这种热情一年前就已显现。「我感到非常惊讶。真的有很多年轻人。他们容光焕发、激动不已。」2025年12月26日身在当地的约三十岁的赵（化名）如是说。当时，参与者在伟人雕像前高呼：「人民万岁！无产阶级万岁！毛主席万岁！革命万岁！」，气氛沸腾。
-
-报道引述新加坡《联合早报》认为，这些新限制措施旨在「防止此类情况重演」，因为纪念活动正吸引越来越多的「年轻」追随者。
-
-毛派小团体随即谴责这些新规定，认为自己被刻意针对。「对革命的爱如今需要经过审批」，左派网站《乌有之乡》12月15日谴责道，并誓言要无视这些被视为「空洞」的规则。「专政挡不住人民！」这个受到监控的网站宣称。
-
-报道表示，长期以来，当局对最狂热的活动人士实施严密监控，在这些敏感日期禁止他们进入革命圣地。「三步一岗，五步一哨，还有便衣」，山东济宁的毛派网站《毛泽东旗帜网》控诉说，去年12月26日，他们在毛泽东雕像前巡绕行，却被禁唱「红歌」。
-
-不但「集会、游行或示威」被禁止，同时被禁止的还有散发可能「歪曲历史」的「未经批准的宣传品」。
-
-报道指出，在伟人离世半个世纪后，毛泽东沉重的身影依然笼罩着这个世界第二大经济体。他的画像高悬于天安门广场，其经防腐处理的遗体作为圣物安放于北京的心脏地带。对于这个马列主义政权而言，这位曾经的图书馆管理员、富有远见的游击队领袖、后来的党的「主席」，永远是「新中国」之父。
-
-他也是一位不可触碰的人物，法国球星基利安·姆巴佩10月就因拿「中国独裁者」开玩笑而深有体会。这位法国队明星因一个将他恶搞成那位已故领导人模样的讽刺「梗图」而被逐出利润丰厚的中国市场。
-
-但毛泽东维持到1976年生命最后一息的个人权力、「大跃进」造成的数千万人死亡、以及随后「文化大革命」的极权狂热，在大多数中国人心中留下了仍在渗血的伤疤。邓小平曾含蓄地总结为「七分功、三分过」，以便在70年代末推行向资本主义「开放」时翻过这一页，但并未推倒这尊统帅雕像，因为它是中国共产党执政合法性的象征。
-
-主张「共同富裕」的习近平主席的「新时代」，让这一极左思潮在疫情以来面临失业和前途收窄的Z世代中重新泛起微弱的生机。 「这些新毛派通常是面临就业市场困境的大学生，他们抓着对国家主义的怀旧情结不放」，一位在这一圈子里有许多朋友的博主解释道，并要求匿名。
-
-报道提到蒙特利尔Cercius咨询公司创始人Alex Payette的分析称，在距离党代会召开一年之际，这一极左派别在党内内部讨论中仍然只是「边缘性」的存在。
-
-然而对于一个信奉马克思列宁主义、却拥抱了不受约束的资本主义以确立其全球经济核心地位、同时又自称奉行「社会主义」的政权来说，他们仍然构成了特殊的挑战。最低限度的社会保障、受管制的工会、较低的财富再分配，仍然是中国全球竞争力的支柱。
-
-这是一种获得习近平首肯的「供给侧」战略，尽管他本人对苏联式国家主义怀有乡愁并扶持国企。「当成群的人群戴着红袖章唱起《国际歌》时，要反驳这些诉诸党自身也难以否定的符号的左翼诉求，就困难得多了」，要求匿名的博主如是解说。
-
-这一极左派别在党内内部讨论中仍然只是「边缘性」的存在。
-
-——Alex Payette，蒙特利尔Cercius咨询公司创始人
-
-在90年代末大规模私有化浪潮之际，反资本主义运动就曾一度重焕生机，其标志是深圳佳士工厂工人受到严厉镇压的反抗。韶山公布的新措施预示着新一轮的管控收紧。
-
-《费加罗报》这篇报道最后援引，「对党来说，你纪念谁并不重要。如果只有三个人，你们甚至可以纪念蒋介石！但如果是三千人或者三万人，那就不能容忍了，因为你们的人数构成了风险，脱离了控制」，前述这位博主补充道。
-
-韶山的集会活动将显示这一微小的少数派、这股无法被抹去的力量究竟有多大分量。
-
-標籤：中国、政治、法国报纸摘要
 
 
 ---
@@ -961,6 +913,66 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 第二次播音 2026年12月20日 北京时间19点-20点
 
 標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
+
+
+---
+### 法国报纸摘要 - 韶山不再欢迎新「红卫兵」们了，毛泽东诞辰纪念日处于高度戒备之下
+
+*2026-12-25 11:07｜夏榕*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+
+发表时间： 25/12/2026 - 12:07
+
+12月25日圣诞节，我们为您介绍《费加罗报》亚洲通讯员的报道，这篇以《「打倒资本主义」：在韶山，毛泽东诞辰纪念日处于高度戒备之下》为题的报道称，小「红卫兵」们在韶山不再受到欢迎。12月26日是中国共产主义奠基人毛泽东的诞辰纪念日，他的故乡现被置于高度监控之下。在「伟大舵手」逝世五十年之际，当局颁布了前所未有的限制措施，以防止在这个位于中国中部、「红色旅游」圣地发生毛派示威活动。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1d8aa40-ac5c-11f1-982e-005056bf30b7/w:1024/p:16x9/000-C7NZ6T4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
+
+Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort. © Hector Retamal / AFP
+
+湘潭市政府自12月4日起禁止在纪念园区举行「集会、游行或示威」，并禁止散发可能「歪曲历史」的「未经批准的宣传品」，此举引发了毛派小团体的强烈抨击。这些新规定旨在防止任何「亵渎革命历史」的企图，尤其将目光瞄准了联网的年轻一代。《费加罗报》的报道注意到，新规特别禁止「直播」和「短视频」，而此时正值经济增长放缓、毛泽东收获新拥趸、令政权处于守势之时。
+
+报道表示，据香港《明报》报道，今年9月9日，在「伟大舵手」逝世五十周年纪念日当天，数千人的喧闹人群在韶山那尊伟人的宏大雕像前高举「毛语录」，高喊「打倒资本主义！」。当天，许多有时身穿文化大革命「红卫兵」制服的大学生加入了怀念往昔的老一辈行列，这一点从一些稀有的照片和视频中可见一斑，而它们在中国互联网上受到严格审查。
+
+「我感到非常惊讶。真的有很多年轻人。他们容光焕发、激动不已。」
+
+——赵（化名），2025年12月26日抗议活动见证者
+
+按照其他见证者的说法，这种热情一年前就已显现。「我感到非常惊讶。真的有很多年轻人。他们容光焕发、激动不已。」2025年12月26日身在当地的约三十岁的赵（化名）如是说。当时，参与者在伟人雕像前高呼：「人民万岁！无产阶级万岁！毛主席万岁！革命万岁！」，气氛沸腾。
+
+报道引述新加坡《联合早报》认为，这些新限制措施旨在「防止此类情况重演」，因为纪念活动正吸引越来越多的「年轻」追随者。
+
+毛派小团体随即谴责这些新规定，认为自己被刻意针对。「对革命的爱如今需要经过审批」，左派网站《乌有之乡》12月15日谴责道，并誓言要无视这些被视为「空洞」的规则。「专政挡不住人民！」这个受到监控的网站宣称。
+
+报道表示，长期以来，当局对最狂热的活动人士实施严密监控，在这些敏感日期禁止他们进入革命圣地。「三步一岗，五步一哨，还有便衣」，山东济宁的毛派网站《毛泽东旗帜网》控诉说，去年12月26日，他们在毛泽东雕像前巡绕行，却被禁唱「红歌」。
+
+不但「集会、游行或示威」被禁止，同时被禁止的还有散发可能「歪曲历史」的「未经批准的宣传品」。
+
+报道指出，在伟人离世半个世纪后，毛泽东沉重的身影依然笼罩着这个世界第二大经济体。他的画像高悬于天安门广场，其经防腐处理的遗体作为圣物安放于北京的心脏地带。对于这个马列主义政权而言，这位曾经的图书馆管理员、富有远见的游击队领袖、后来的党的「主席」，永远是「新中国」之父。
+
+他也是一位不可触碰的人物，法国球星基利安·姆巴佩10月就因拿「中国独裁者」开玩笑而深有体会。这位法国队明星因一个将他恶搞成那位已故领导人模样的讽刺「梗图」而被逐出利润丰厚的中国市场。
+
+但毛泽东维持到1976年生命最后一息的个人权力、「大跃进」造成的数千万人死亡、以及随后「文化大革命」的极权狂热，在大多数中国人心中留下了仍在渗血的伤疤。邓小平曾含蓄地总结为「七分功、三分过」，以便在70年代末推行向资本主义「开放」时翻过这一页，但并未推倒这尊统帅雕像，因为它是中国共产党执政合法性的象征。
+
+主张「共同富裕」的习近平主席的「新时代」，让这一极左思潮在疫情以来面临失业和前途收窄的Z世代中重新泛起微弱的生机。 「这些新毛派通常是面临就业市场困境的大学生，他们抓着对国家主义的怀旧情结不放」，一位在这一圈子里有许多朋友的博主解释道，并要求匿名。
+
+报道提到蒙特利尔Cercius咨询公司创始人Alex Payette的分析称，在距离党代会召开一年之际，这一极左派别在党内内部讨论中仍然只是「边缘性」的存在。
+
+然而对于一个信奉马克思列宁主义、却拥抱了不受约束的资本主义以确立其全球经济核心地位、同时又自称奉行「社会主义」的政权来说，他们仍然构成了特殊的挑战。最低限度的社会保障、受管制的工会、较低的财富再分配，仍然是中国全球竞争力的支柱。
+
+这是一种获得习近平首肯的「供给侧」战略，尽管他本人对苏联式国家主义怀有乡愁并扶持国企。「当成群的人群戴着红袖章唱起《国际歌》时，要反驳这些诉诸党自身也难以否定的符号的左翼诉求，就困难得多了」，要求匿名的博主如是解说。
+
+这一极左派别在党内内部讨论中仍然只是「边缘性」的存在。
+
+——Alex Payette，蒙特利尔Cercius咨询公司创始人
+
+在90年代末大规模私有化浪潮之际，反资本主义运动就曾一度重焕生机，其标志是深圳佳士工厂工人受到严厉镇压的反抗。韶山公布的新措施预示着新一轮的管控收紧。
+
+《费加罗报》这篇报道最后援引，「对党来说，你纪念谁并不重要。如果只有三个人，你们甚至可以纪念蒋介石！但如果是三千人或者三万人，那就不能容忍了，因为你们的人数构成了风险，脱离了控制」，前述这位博主补充道。
+
+韶山的集会活动将显示这一微小的少数派、这股无法被抹去的力量究竟有多大分量。
+
+標籤：中国、政治、法国报纸摘要
 
 
 ---
@@ -1183,28 +1195,6 @@ Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine �
 这次协议延长，为全球经济争取到多6个月的相对稳定期，但并未解决美中在科技、安全及全球影响力方面的根本分歧。真正的考验在于，特朗普与习近平能否利用这段时间建立更长期的经贸规则，避免芯片与稀土之争演变成另一场全面经济对抗。
 
 標籤：中美贸易战、中国、美国专栏
-
-
----
-### 日本2027年度防卫费猛增 达历史最高水平
-
-*2026-12-25 09:07｜东京特约记者 楚良一*
-
-日本政府在25日经内阁会议决定的2027年度预算案中，防卫费达到创历史新高的13兆3891亿日元（包括驻日美军重组经费等）。与2026年度初始预算的9兆353亿日元相比，几乎增加至1.5倍。作为新一轮防卫力量整备计划的第一年，日本将引进海外开发的人工智能（AI），以支持自卫队迅速作出决策。为加强反击能力，政府列入433亿日元预算，用于建造配备垂直导弹发射装置（VLS）的潜艇所需的基础设施建设及相关调查。
-
-发表时间： 25/12/2026 - 10:07
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ab9faee-0042-11f2-ae12-dda51d11c6f2/w:1024/p:16x9/AP26357329822226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
-
-Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
-
-日本政府于2026年12月18日的内阁会议上，决定修改由《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》组成的“安保相关三份文件”。此次修订中，尤其引人关注的是引进核动力潜艇的问题。《国家防卫战略》明确提出，在获得从搭载垂直导弹发射系统（VLS）的潜艇发射防区外导弹的能力的基础上，“关于引进以核能为动力的潜艇（核动力潜艇），将在进行研究后，以2027财年内得出结论为目标”。
-
-日本政府已开始协调，计划在2031年度之前启动首艘配备长射程导弹垂直发射装置（VLS）的大型潜艇的建造工作，原潜将配备VLS潜艇的建造计划同步，启动调查研究，以决定是否引进核动力潜艇。如果未来决定引进核动力潜艇，届时也可以将这一潜艇船体用作核动力潜艇。由于搭载VLS需要扩大潜艇的船体规模，预计其尺寸将远远超过海上自卫队最新型的“大鲸”级潜艇（宽9.1米、长84.0米）。
-
-在俄乌战争中日益凸显的“新型作战方式”中，日本政府将利用AI进行指挥与控制作为核心环节，并为相关系统建设安排了290亿日元经费。为确保决策优势，政府将投入85亿日元，试制“战术AI卫星”，通过分析在太空收集的大量信息，识别目标并预测其行进路线。此外，政府还将开始采购从潜艇内部发射的12式地对舰导弹，并投入351亿日元，在国内自主研发一种价格低廉的导弹，以补充高性能弹药的不足。
-
-標籤：日本、军费、亚洲
 
 
 ---
@@ -1480,6 +1470,28 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 日本2027年度防卫费猛增 达历史最高水平
+
+*2026-12-25 09:07｜东京特约记者 楚良一*
+
+日本政府在25日经内阁会议决定的2027年度预算案中，防卫费达到创历史新高的13兆3891亿日元（包括驻日美军重组经费等）。与2026年度初始预算的9兆353亿日元相比，几乎增加至1.5倍。作为新一轮防卫力量整备计划的第一年，日本将引进海外开发的人工智能（AI），以支持自卫队迅速作出决策。为加强反击能力，政府列入433亿日元预算，用于建造配备垂直导弹发射装置（VLS）的潜艇所需的基础设施建设及相关调查。
+
+发表时间： 25/12/2026 - 10:07
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ab9faee-0042-11f2-ae12-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26357329822226.jpg&q=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
+
+Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
+
+日本政府于2026年12月18日的内阁会议上，决定修改由《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》组成的“安保相关三份文件”。此次修订中，尤其引人关注的是引进核动力潜艇的问题。《国家防卫战略》明确提出，在获得从搭载垂直导弹发射系统（VLS）的潜艇发射防区外导弹的能力的基础上，“关于引进以核能为动力的潜艇（核动力潜艇），将在进行研究后，以2027财年内得出结论为目标”。
+
+日本政府已开始协调，计划在2031年度之前启动首艘配备长射程导弹垂直发射装置（VLS）的大型潜艇的建造工作，原潜将配备VLS潜艇的建造计划同步，启动调查研究，以决定是否引进核动力潜艇。如果未来决定引进核动力潜艇，届时也可以将这一潜艇船体用作核动力潜艇。由于搭载VLS需要扩大潜艇的船体规模，预计其尺寸将远远超过海上自卫队最新型的“大鲸”级潜艇（宽9.1米、长84.0米）。
+
+在俄乌战争中日益凸显的“新型作战方式”中，日本政府将利用AI进行指挥与控制作为核心环节，并为相关系统建设安排了290亿日元经费。为确保决策优势，政府将投入85亿日元，试制“战术AI卫星”，通过分析在太空收集的大量信息，识别目标并预测其行进路线。此外，政府还将开始采购从潜艇内部发射的12式地对舰导弹，并投入351亿日元，在国内自主研发一种价格低廉的导弹，以补充高性能弹药的不足。
+
+標籤：日本、军费、亚洲
+
+
+---
 ### 九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主
 
 *2026-12-25 07:51｜更新：2026-12-25 07:54｜台北特约记者 陈筱涵*
@@ -1488,7 +1500,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0577e850-0038-11f2-813f-c96e65c7c051/w:1024/p:16x9/AP26332173521427-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0577e850-0038-11f2-813f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26332173521427-1.jpg&q=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
 
 A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
 
@@ -1522,7 +1534,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 25/12/2026 - 08:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6ef581d6-0036-11f2-b1eb-c96e65c7c051/w:1024/p:16x9/25-12-%E4%B8%AD%E7%BE%8E%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%8D%8A%E5%B9%B4-%E4%B8%AD%E6%B8%AF%E5%90%8C%E6%97%B6%E5%8F%97%E6%83%A0-%E4%BD%86%E8%BF%A2%E5%B9%B6%E9%9D%9E%E6%9C%80%E7%BB%88%E5%8D%8F%E8%AE%AE-%E4%BA%A6%E6%9C%AA%E8%83%BD%E5%87%8F%E6%85%A2%E6%99%B6%E7%89%87%E6%88%98%E7%9A%84%E6%AD%A5%E4%BC%90-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ef581d6-0036-11f2-b1eb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F25-12-%25E4%25B8%25AD%25E7%25BE%258E%25E5%25BB%25B6%25E9%2595%25BF%25E8%25B4%25B8%25E6%2598%2593%25E4%25BC%2591%25E6%2588%2598%25E5%258D%258F%25E8%25AE%25AE%25E5%258D%258A%25E5%25B9%25B4-%25E4%25B8%25AD%25E6%25B8%25AF%25E5%2590%258C%25E6%2597%25B6%25E5%258F%2597%25E6%2583%25A0-%25E4%25BD%2586%25E8%25BF%25A2%25E5%25B9%25B6%25E9%259D%259E%25E6%259C%2580%25E7%25BB%2588%25E5%258D%258F%25E8%25AE%25AE-%25E4%25BA%25A6%25E6%259C%25AA%25E8%2583%25BD%25E5%2587%258F%25E6%2585%25A2%25E6%2599%25B6%25E7%2589%2587%25E6%2588%2598%25E7%259A%2584%25E6%25AD%25A5%25E4%25BC%2590-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
 
 中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。 © 麦燕庭提供
 
@@ -1554,7 +1566,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 ---
 ### 美国收紧移民退税资格 H-1B工作签证受影响
 
-*2026-12-24 18:01*
+*2026-12-24 18:01｜华盛顿特约记者 陈米亚*
 
 美国总统特朗普（Donald Trump）政府进一步收紧非公民领取联邦福利的资格。
 
@@ -1592,6 +1604,8 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 新规依据特朗普政府对1996年福利法例的解释制定。美国司法部于2025年11月发表相关法律意见后，财政部及国税局认为，不符合资格的非公民不应领取联邦公共福利，税务抵免中超出应缴税款的退款亦属于这类福利。不过，纽约大学法学院税法中心去年10月曾质疑，政府的解释与美国长期以来的税务法律制度存在冲突。
 
+標籤：美国、经济、移民、政治
+
 
 ---
 ### 伯利恒庆祝圣诞节 期盼战后更美好的未来
@@ -1628,13 +1642,13 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 *2026-12-24 16:14｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 24/12/2026 - 17:14
 
 12月24号（周四）出版发行，标注日期为25，26号的法国晚报世界报的头版头条聚焦经济疲惫不堪的古巴，生活在美国军事干预的威胁之下。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3fc850-feb3-11f1-b3d6-93f4f5b28d02/w:1024/p:16x9/2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3fc850-feb3-11f1-b3d6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg&q=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
 
 2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。 REUTERS - Norlys Perez
 
@@ -1676,7 +1690,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 19:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9bf527e0-1204-11ea-80ac-005056a99247/w:1024/p:16x9/terres_rares_rfi_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9bf527e0-1204-11ea-80ac-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fterres_rares_rfi_0.jpg&q=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
 
 存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
 
@@ -1712,7 +1726,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -1733,36 +1747,6 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 况且不屈服法兰西党已印好大批标注原日期的宣传册，只能作废，这笔费用谁来出？梅朗雄在社交媒体上直言，改期“无法接受”。他还质疑称：“那些已经预定、如今要取消的集会场地，违约金又该由谁来赔付？”梅郎雄还要在明年出成立一个独立的选举机构，希望把被动的局面扭转过来。
 
 標籤：2027法国总统选举、法国
-
-
----
-### 芯片管制新法案：“不会动用总统否决权”
-
-*2026-12-24 21:20*
-
-美洲 – 特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会动用总统否决权。该法案可能会引发北京方面的反应。这位美国总统在接受美国全国广播公司（NBC）电话采访时表示:“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。
-
-发表时间： 24/12/2026 - 22:20
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/03e7bd64-fd8e-11f1-96f1-216aed18483f/w:1024/p:16x9/miami-01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
-
-Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
-
-特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会对国会通过的旨在限制美国芯片出口的里程碑式法案行使总统否决权。特朗普在接受NBC新闻电话采访时表示：“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。
-
-“我不会否决它，”他补充道。这位共和党总统此前曾对此问题态度暧昧，周二在回答记者提问时只是简单地回答“我们拭目以待”。长期以来，特朗普一直对限制芯片出口持保留意见。
-
-周四早些时候，他在给《华尔街日报》的一封信中重申了他对这项法案的反对。“芯片市场正在崩溃，”他写道，并补充说，这项法案“很可能会导致一场严重的贸易战，甚至更糟”。该法案周一几乎全票获得美国国会议员（包括共和党人和民主党人）通过，此前一天，参议院也以压倒性多数通过了该法案。
-
-法案通过后，中国威胁华盛顿将采取“反制措施”。
-
-中国外交部发言人郭嘉昆周四表示，美国必须“放弃执行”该法案，“否则中国将予以坚决反制”。他还补充说，该法案“将严重扰乱国际经贸秩序”。
-
-在中美贸易冲突脆弱休战之际，美国国会通过的这些限制措施可能会再次引发世界两大经济体之间的紧张关系。华盛顿和北京已同意将贸易关税休战期延长六个月，至2027年7月10日。
-
-中国商务部发言人在一份声明中表示：“此次延期符合两国人民的期望，将为中美经贸合作以及全球经济带来更大的确定性和稳定性。”
-
-標籤：芯片、美洲
 
 
 ---
@@ -2052,7 +2036,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 *2026-12-23 16:53｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 23/12/2026 - 17:53
 
@@ -2466,7 +2450,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 *2026-12-21 21:00｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 21/12/2026 - 22:00
 

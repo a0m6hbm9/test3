@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T10:56:53+00:00</updated>
+  <updated>2026-12-26T11:22:44+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278</id>
+    <title>Sixers fielder left bloodied in 'nasty' BBL match collision</title>
+    <updated>2026-12-26T11:22:44+00:00</updated>
+    <author>
+      <name>Tom Wildie</name>
+    </author>
+    <content type="html"><![CDATA[<p>Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278"/>
+    <summary>Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.</summary>
+    <category term="Cricket"/>
+    <published>2026-12-26T11:22:44+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256</id>
     <title>Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire</title>
@@ -347,20 +361,5 @@
     <category term="Pests"/>
     <category term="Environmental Impacts"/>
     <published>2026-12-25T23:35:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642</id>
-    <title>Melbourne to Hobart yacht race cancelled due to dangerous weather</title>
-    <updated>2026-12-25T22:52:10+00:00</updated>
-    <author>
-      <name>Michael Doyle</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642"/>
-    <summary>The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.</summary>
-    <category term="Sailing"/>
-    <category term="Sport"/>
-    <published>2026-12-25T22:52:10+00:00</published>
   </entry>
 </feed>

@@ -186,7 +186,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 *2026-12-26 16:41*
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
 
 据越通社报道，12月26日，国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式上发表讲话，建议马山等大型民营企业集团继续发挥带动国内企业共同发展的先锋作用，加大科技创新和数字化转型力度，为建设独立自主、深度融入国际经济的越南经济作出贡献。
 
@@ -303,6 +303,30 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 老人们中午爱心餐。
 
 標籤：堤岸坊、堤岸坊越南祖国阵线委员会、主席武明哲、华人方济各教堂、华人公益、爱心礼物、中午爱心餐、同舟共济、社会关爱、贫困家庭
+
+
+---
+### 多名外国人因涉毒被捕
+
+*2026-12-26 18:34｜阮新*
+
+12月26日，胡志明市公安表示，在2027年丁未年春节期间开展的打击和镇压犯罪高峰行动中，胡志明市公安已逮捕并传唤455名嫌疑人，其中包括多名外国人；查获的毒品估计价值逾100亿元。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-5821jpg-5735.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市公安逮捕并传唤数百名涉毒人员。图：胡志明市公安</em></p>
+
+在被逮捕、传唤的嫌疑人中，有3名为国内通缉犯，12名为境外通缉犯。查获的物证包括约37公斤大麻、3.5公斤合成毒品、3300个含有依托咪酯（Etomidate）及疑似含有大麻精油的烟弹、16片摇头丸。此外，还查获8升含有“Pod Chill”精油的液体、1支带有击针的枪支、6辆摩托车及其他相关物证。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/squycgmv/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-0-4998.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>公安查获的涉毒物证及两名嫌疑人。图：胡志明市公安</em></p>
+
+据胡志明市公安称，毒品犯罪分子使用的作案方式和手段日益隐蔽、复杂。许多人利用网络空间发布毒品销售信息、进行毒品交易；使用境外通讯应用程式隐藏身份，躲避职能机关的侦查。部分嫌疑人持有枪支等武器，一旦被发现或逮捕，便会拒捕。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/squycgmv/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-33-2235.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名涉毒外国人被捕。图：胡志明市公安</em></p>
+
+面对上述情况，毒品犯罪调查警察科网络侦查与实地侦查相结合，并与各单位、地方公安部门协作，打击和捣毁有组织、跨省活动及涉及外国因素的毒品非法买卖、运输网络。
+
+目前，公安正继续扩大案件调查范围，追查相关人员，进一步完善材料和证据，并依法处理。
+
+標籤：外国人、涉毒、胡志明市公安、2027年丁未年春节、打击和镇压犯罪高峰行动、嫌疑人、依托咪酯（Etomidate）、Pod Chill、毒品犯罪调查警察科、西贡解放日报
 
 
 ---
@@ -486,29 +510,9 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
-### 一男子遭工地吊车砸中致小腿断离
-
-*2026-12-26 14:21｜竹江*
-
-12月26日上午，位于胡志明市新福坊富美3工业园区内的陈成综合港工地一台吊车突然倒塌并砸向马路，不幸击中一名骑摩托车的男子，致其右小腿完全断离。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/mo-so-5jpg-7144.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>倒塌的吊车砸中摩托车。</em></p>
-
-据初步消息，12月26日上午8时30分左右，陈成综合港施工工地的一台吊车因钢丝绳断裂突然倒塌，横砸在乂靖苏维埃街（从51号国道通往丐密区域方向路段）上。恰在此时，29岁男子N.H.M.（居住于胡志明市隆田乡）驾驶摩托车途经该路段，不幸被倒下的吊车直接砸中。
-
-事故致使N.H.M.右小腿完全断离，摩托车严重损毁。事发后，周围群众迅速协助将断肢进行低温冰敷保存，并第一时间将伤者紧急送医抢救。
-
-接诊伤者后，巴地全科医院领导表示，由于伤者伤势极其严重，医疗团队已对其实施一侧肢体截肢手术，并全力开展另一侧肢体的断肢再植手术。
-
-在接受记者采访时，新福坊人委会主席黄忠山表示，当地政府正积极配合公安力量及相关职能单位处置事故现场、开展善后抢修工作，同时全力调查核实事故具体原因。
-
-標籤：胡志明市、巴地全科医院、新福坊人委会、黄忠山、陈成综合港、施工工地、吊车、乂靖苏维埃街、51号国道、丐密区域
-
-
----
 ### 胡志明市近1900间住房产权证办理取得进展
 
-*2026-12-25 20:40｜清闲*
+*2026-12-25 20:40｜更新：2026-12-26 11:57｜清闲*
 
 12月25日，由胡志明市农业与环境厅厅长阮全胜担任组长的1645工作组与投资商举行会议，协助解决两项商业住宅项目办理产权证的困难。
 
@@ -686,6 +690,26 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
+### 一男子遭工地吊车砸中致小腿断离
+
+*2026-12-26 14:21｜竹江*
+
+12月26日上午，位于胡志明市新福坊富美3工业园区内的陈成综合港工地一台吊车突然倒塌并砸向马路，不幸击中一名骑摩托车的男子，致其右小腿完全断离。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/mo-so-5jpg-7144.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>倒塌的吊车砸中摩托车。</em></p>
+
+据初步消息，12月26日上午8时30分左右，陈成综合港施工工地的一台吊车因钢丝绳断裂突然倒塌，横砸在乂靖苏维埃街（从51号国道通往丐密区域方向路段）上。恰在此时，29岁男子N.H.M.（居住于胡志明市隆田乡）驾驶摩托车途经该路段，不幸被倒下的吊车直接砸中。
+
+事故致使N.H.M.右小腿完全断离，摩托车严重损毁。事发后，周围群众迅速协助将断肢进行低温冰敷保存，并第一时间将伤者紧急送医抢救。
+
+接诊伤者后，巴地全科医院领导表示，由于伤者伤势极其严重，医疗团队已对其实施一侧肢体截肢手术，并全力开展另一侧肢体的断肢再植手术。
+
+在接受记者采访时，新福坊人委会主席黄忠山表示，当地政府正积极配合公安力量及相关职能单位处置事故现场、开展善后抢修工作，同时全力调查核实事故具体原因。
+
+標籤：胡志明市、巴地全科医院、新福坊人委会、黄忠山、陈成综合港、施工工地、吊车、乂靖苏维埃街、51号国道、丐密区域
+
+
+---
 ### 航班延后30分钟起飞，为患儿运送移植心脏
 
 *2026-12-26 11:58｜玉蓉*
@@ -716,7 +740,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
 
@@ -728,7 +752,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 财政部刚通报关于政府12月25日签发颁行的第51号《决议》，其中明确规定对若干欠税场合暂停适用限制出境措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftam-hoan-xc-1946-8651jpg-1-711.jpg&q=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tam-hoan-xc-1946-8651jpg-1-711.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
 
 该《决议》针对纳税申报卷宗、发票通知与报告、行政违法处罚、终止已存续满10年以上的税号效力以及限制出境措施等制定了多项特殊政策规定。
 
@@ -758,7 +782,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据新华社报道，12月25日从公安部获悉，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方近日密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fbat-giu-9408jpg-3740.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_26/bat-giu-9408jpg-3740.jpg?w=1200&ssl=1&quality=75"></div>
 
 2025年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。
 
@@ -776,7 +800,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据越通社報道，为发挥国际贸易门户优势，西宁省力争到2030年实现边境货物进出口总额达60亿至62亿美元，到2035年达95亿至100亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftay-ninh-huong-toi-kim-ngach-xuat-nhap-khau-qua-bien-gioi-dat-10-ty-usd-vao-nam-2035-2554.jpg&q=75"></div><p align="center"><em>新南口岸。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tay-ninh-huong-toi-kim-ngach-xuat-nhap-khau-qua-bien-gioi-dat-10-ty-usd-vao-nam-2035-2554.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新南口岸。图自越通社</em></p>
 
 西宁省人委会副主席张清廉表示，该省明确按照“口岸经济—工业—贸易—旅游”模式促进边境经济发展，以泛亚经济走廊上的木牌口岸为核心，以物流为基础，以工业、贸易和旅游为带动动力。西宁省力争2026—2030年边境货物进出口额年均增长10.5%至11%，2031—2035年年均增长10%至10.5%。
 
@@ -800,7 +824,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -819,42 +843,6 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 上述成果为教育部门继续推进革新、提高培训质量并满足新阶段国家发展要求奠定基础。
 
 標籤：越南、教育与培训部、九年一贯制寄宿学校、5G芯片、光子芯片、国家数字平台、半导体微电路培养项目、教师法、教育法、高等教育法
-
-
----
-### 热烈祝贺释慧功和尚荣获二等劳动勋章志庆
-
-*2026-12-26 09:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
-
-胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
-
-標籤：莲华寺释惟镇、莲华寺、释惟镇、释惟镇和尚、祝贺
-
-
----
-### 建议追诉原平阳省多名原领导
-
-*2026-12-25 17:17｜阮享*
-
-公安部调查警察机关已发布调查结论，建议追诉在原平阳省以及富鸿盛房地产股份公司（以下简称“富鸿盛公司”）和相关单位、地方所发生的案件中的14名嫌犯。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/anh-man-hinh-2026-12-25-luc-111301-671png-3671.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>原平阳省省委原书记陈文南。图：T.V.</em></p>
-
-据此，调查警察机关建议追诉原平阳省多名名领导，包括：陈文南（省委原书记）、陈青廉（又称“六廉”，省人委会原主席）、梅雄勇（省人委会原常务副主席）、陈青廉（又称“二廉”，省人委会原副主席）、阮成才（市建设厅原厅长）、阮氏清好（市建设厅原副厅长）以及范名（市资源与环境厅原厅长）。上述人员均涉嫌“违反国家资产管理、使用规定，造成流失和浪费”罪名。
-
-其中，嫌犯范氏香（富鸿盛公司原董事会主席）以三项罪名被建议追诉，包括：“违反国家资产管理、使用规定，造成流失和浪费”、“违反会计规定造成严重后果”以及“滥用信任侵占财产”。
-
-据调查结论，尽管知道属于范氏香公司集团的项目不在原平阳省2016—2020阶段住房发展计划名录中且尚不具备实施条件，但原平阳省各位原领导仍作出多项违反规定的指导和决定，对国家财产造成特别重大损失。
-
-具体是，嫌犯陈文南明知各个项目不具备回收土地并将土地交付富鸿盛公司的条件，但仍指导嫌犯陈青廉（六廉）与各厅、部门配合，为项目开展创造条件。同时，陈文南还指导原资源与环境厅副厅长范春玉审议富鸿盛VI项目中的交地、缴纳土地使用费违反2014年《住房法》规定的事宜。陈文南的行为给国家资产造成超过2960亿元的损失；其个人非法获利41万8000美元及23亿3000万元。
-
-作为省人委会原主席，嫌犯陈青廉（六廉）明知各项目尚未取得合法土地使用权，但仍签署文本，批准4个项目的投资商，并批准5个项目的投资主张；批准富鸿盛X项目在未经过土地拍卖的情况下回收土地。此外，该嫌犯还决定允许5个项目从商业住房区转为分块出售地皮，但未重新制定项目方案、未调整投资主张，也未重新确定土地使用权价值。上述违规行为违反2014年《住房法》、2014年《投资法》及相关议定规定，给国家资产造成超过362亿元的损失；个人非法获利21亿元。
-
-嫌犯陈青廉（二廉）被认定签发文本，批准7个项目的投资商和5个项目的投资主张，并允许分块出售地皮，但未重新制定项目方案、未调整投资主张，也未重新确定5个项目的土地使用权价值。该行为造成国有资产损失近2540亿元，个人非法获利47亿元。
-
-標籤：调查警察机关、调查结论、追诉、嫌犯、富鸿盛公司、国家资产管理、财产损失、土地使用权
 
 
 ---
@@ -898,7 +886,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -906,13 +894,13 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -943,6 +931,18 @@ The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
 標籤：特选菜单跨年盛宴尽享节庆风味、特选菜单、节庆风味、跨年盛宴、特选节庆风味、跨年、Union Square、The Grand Festive Menu、圣诞、朋友欢聚
+
+
+---
+### 热烈祝贺释慧功和尚荣获二等劳动勋章志庆
+
+*2026-12-26 09:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
+
+胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
+
+標籤：莲华寺释惟镇、莲华寺、释惟镇、释惟镇和尚、祝贺
 
 
 ---
@@ -1830,7 +1830,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
 
@@ -1884,7 +1884,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
 
@@ -2002,7 +2002,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -2126,7 +2126,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
@@ -2138,7 +2138,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
@@ -2202,7 +2202,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
 
@@ -2280,7 +2280,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：塞尔维亚、军工厂爆炸、遇难人数、贝尔格莱德、巴里奇地区、“第一火花”军工厂、西贡解放日报
 

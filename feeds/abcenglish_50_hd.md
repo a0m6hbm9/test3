@@ -1,3 +1,13 @@
+### Sixers fielder left bloodied in 'nasty' BBL match collision
+
+*2026-12-26 11:22｜Tom Wildie*
+
+Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.
+
+標籤：Cricket
+
+
+---
 ### Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire
 
 *2026-12-26 10:56*
@@ -235,13 +245,3 @@ Green Bay Packers linebacker Zaire Franklin says his family is receiving death t
 They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.
 
 標籤：Biosecurity、Pests、Environmental Impacts
-
-
----
-### Melbourne to Hobart yacht race cancelled due to dangerous weather
-
-*2026-12-25 22:52｜Michael Doyle*
-
-The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.
-
-標籤：Sailing、Sport

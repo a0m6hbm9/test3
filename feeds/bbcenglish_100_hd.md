@@ -62,7 +62,7 @@ After years of waiting, the first two episodes of the new Harry Potter TV show a
 
 
 ---
-### Squeezable, stretchable… and hard to get hold of - the year of the squishy
+### Squeezable and stretchable - the year of the squishy
 
 *2026-12-26 00:00*
 
@@ -70,7 +70,7 @@ Squishies have become one of the biggest toy crazes of the year - driven by chil
 
 
 ---
-### Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
+### How to make money from unwanted Christmas presents
 
 *2026-12-26 09:50*
 
@@ -78,7 +78,7 @@ From keeping labels intact to avoiding online scammers, experts share their tips
 
 
 ---
-### The ice swimmer who lost her tolerance to cold... and then found it again
+### The ice swimmer who lost her tolerance to cold and then found it again
 
 *2026-12-26 00:00*
 
@@ -86,7 +86,7 @@ Alice Goodridge's career is built around swimming in cold water but things chang
 
 
 ---
-### From backstabbing to books - Rachel Duffy a year on from Traitors win
+### From backstabbing to books: Rachel Duffy a year on from Traitors win
 
 *2026-12-26 07:43*
 
@@ -110,6 +110,14 @@ Police and fire investigations are under way at a house on King Street in Gainsb
 
 
 ---
+### Technology must never eclipse light of humanity, King says in Christmas broadcast
+
+*2026-12-25 15:33*
+
+This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+
+
+---
 ### Japan's defence minister admits failures over soldier's death
 
 *2026-12-26 05:10*
@@ -123,14 +131,6 @@ The case of a young soldier allegedly beaten to death during a training session 
 *2026-12-26 07:05*
 
 The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
-
-
----
-### Technology must never eclipse light of humanity, King says in Christmas broadcast
-
-*2026-12-25 15:33*
-
-This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
 
 
 ---
@@ -251,11 +251,3 @@ Liverpool are running less than their Premier League rivals but sprinting more -
 *2026-12-26 07:54*
 
 After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.
-
-
----
-### 66 goals in 10 games - the most remarkable day in English football history?
-
-*2026-12-25 12:02*
-
-If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.

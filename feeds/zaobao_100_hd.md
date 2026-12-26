@@ -426,6 +426,42 @@
 
 
 ---
+### 中纪委：严查以拜年名义搞串联 深挖党员干部赌博酒驾
+
+*2026-12-26 19:28｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
+
+中国将迎来元旦和春节假期，中共中央纪律检查委员会发布通知，要求严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
+
+中央纪委国家监委网站星期六（12月26日）公布《关于做好2027年元旦春节期间正风肃纪工作的通知》。
+
+通知首先提到“弘扬务实之风，坚决纠治政绩观偏差”，要求各级纪检监察机关，要坚决整治抓工作敷衍应付、搞总结弄虚作假、新官不理旧账、搞“政绩工程”等问题，坚决防范年底以总结和谋划工作为名随意向基层派任务、要材料，严肃纠治督查检查考核和调研过多过频等现象。
+
+通知也说，要聚焦安全生产责任和措施落实，督促各级领导干部强化底线思维，及时纠治执行制度不严格、安全检查搞形式、问题整改走过场等问题，坚决防范重特大事故发生。
+
+在“弘扬清廉之风，有力遏制享乐奢靡”方面，通知要求各级纪检监察机关紧盯年节关口作风顽疾，抓典型抓现行抓通报，持续加固中共中央八项规定堤坝。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b?w=1200&ssl=1&quality=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+
+具体而言，通知称，要从严查处违规违纪问题，对违规吃喝、违规收送礼品礼金、违规发放津贴补贴、违规操办宴席借机敛财、公车私用等问题零容忍，着力纠治由商人老板、管理对象和下属安排所谓“家宴”、“家庭式”出游等行为，严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
+
+通知也提到从严落实厉行节约规定，推动各级党政机关坚持过紧日子，进一步规范公务接待、会议培训等活动，严防年底突击花钱；从严压实监管责任，督促行业主管部门加强行风动态分析和有效监管，特别是抓好师德师风、医德医风、艺德艺风建设。
+
+通知还在“弘扬亲民之风，深入解决群众急难愁盼”方面作出要求，称各级纪检监察机关要把群众利益放在第一位，强力整治群众身边不正之风和腐败问题。
+
+通知举例，要落实好惠民政策，监督推动养老金、低保金、失业保险金等按时足额发放，加强对特殊困难老年人、残疾人、困境儿童等弱势群体救助帮扶，严查贪污侵占、截留挪用、虚报冒领、吃拿卡要等问题；解决好民众诉求，持续抓好民生领域信访问题化解，督促深化治理农民工欠薪问题，坚决纠治就业、养老、社保、住房、教育、医疗、“三农”等领域漠视侵害群众利益问题，让群众有更多获得感。
+
+在“弘扬时代新风，纠树并举破除陈规陋习”方面，通知称，各级纪检监察机关要将弘扬新风正气同传承节日文化结合起来，做实警示教育、谈心谈话、廉洁家访，纠正“吃喝无碍”、“过节例外”等错误观念，推动党员干部破除特权思想和特权行为，严格家教家风，带头力戒“无事酒”、“天价彩礼”、铺张浪费。
+
+通知最后也说，纪检监察干部要带头树新风、扬正气、讲规矩，主动接受最严格的约束和监督，坚决防治“灯下黑”。
+
+標籤：中纪委、中国、中国政治
+
+
+---
 ### 中国多地圣诞元旦活动缩减或取消 有商场提前撤下圣诞树
 
 *2026-12-26 19:02｜联合早报*
@@ -442,7 +478,7 @@
 
 有商场则保留圣诞树，但未亮灯。有网民感叹节日氛围大减，也有人认为会此举不免影响商场的节日消费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
 
@@ -663,24 +699,6 @@
 根据民调，蒋万安在20岁至29岁受访者中优势最大，支持度为54.1%，领先赖清德的29.9%达24.2个百分点。
 
 標籤：蒋万安、台湾总统选举、台海局势
-
-
----
-### 官方统计：全台15名议员当选人未宣誓就职
-
-*2026-12-26 15:50｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5ffa20c2ee7af3a2f956de01ac66f00f0e6e255f60ed1692bd00512eed693d7?w=1200&ssl=1&quality=75"></div><p align="center"><em>官方统计显示，全台有15名议员当选人未宣誓就职，其中14人涉案被羁押，包括彰化县国民党籍议员谢典霖（图）。 （台湾自由时报）</em></p>
-
-官方统计显示，全台有15名议员当选人未宣誓就职，其中14人涉案被羁押。
-
-综合台湾《自由时报》和ETtoday新闻云报道，2026年台湾“九合一”地方选举当选人星期五（12月25日）宣誓就职，内政部指出，经统计未宣誓就职的议员当选人总计15人，其中一人因病住院未出席，其他14人涉案被羁押。
-
-内政部说明，14人中，包括曾任彰化县议长的国民党籍议员谢典霖在内有11人涉贿选案被羁押，其他10人是南投县无党籍议员石庆龙、云林县无党籍议员蔡嘉峻、嘉义县无党籍议员陈庆桐、屏东县无党籍议员林国顺、澎湖县无党籍议员陈海山、金门县国民党籍议员董家玮和王国代，以及金门县无党籍议员庄胜骐、宜兰县国民党籍议员黄士骏、苗栗县无党籍议员杨恭林。
-
-据介绍，苗栗县平地原住民议员风志雄因胆囊发炎住院治疗，未能出席宣誓就职典礼。台北市国民党籍议员汪志冰和彰化县国民党籍议员白玉如涉嫌诈领公费助理费被羁押，台南市国民党籍议员翁语含则涉嫌违反《选罢法》及《反渗透法》被羁押。
-
-標籤：台湾政治、议员
 
 
 ---
@@ -2510,6 +2528,24 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
+### 官方统计：全台15名议员当选人未宣誓就职
+
+*2026-12-26 15:50｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5ffa20c2ee7af3a2f956de01ac66f00f0e6e255f60ed1692bd00512eed693d7?w=1200&ssl=1&quality=75"></div><p align="center"><em>官方统计显示，全台有15名议员当选人未宣誓就职，其中14人涉案被羁押，包括彰化县国民党籍议员谢典霖（图）。 （台湾自由时报）</em></p>
+
+官方统计显示，全台有15名议员当选人未宣誓就职，其中14人涉案被羁押。
+
+综合台湾《自由时报》和ETtoday新闻云报道，2026年台湾“九合一”地方选举当选人星期五（12月25日）宣誓就职，内政部指出，经统计未宣誓就职的议员当选人总计15人，其中一人因病住院未出席，其他14人涉案被羁押。
+
+内政部说明，14人中，包括曾任彰化县议长的国民党籍议员谢典霖在内有11人涉贿选案被羁押，其他10人是南投县无党籍议员石庆龙、云林县无党籍议员蔡嘉峻、嘉义县无党籍议员陈庆桐、屏东县无党籍议员林国顺、澎湖县无党籍议员陈海山、金门县国民党籍议员董家玮和王国代，以及金门县无党籍议员庄胜骐、宜兰县国民党籍议员黄士骏、苗栗县无党籍议员杨恭林。
+
+据介绍，苗栗县平地原住民议员风志雄因胆囊发炎住院治疗，未能出席宣誓就职典礼。台北市国民党籍议员汪志冰和彰化县国民党籍议员白玉如涉嫌诈领公费助理费被羁押，台南市国民党籍议员翁语含则涉嫌违反《选罢法》及《反渗透法》被羁押。
+
+標籤：台湾政治、议员
+
+
+---
 ### 中国拟明年调控光伏和锂电池产能
 
 *2026-12-26 15:34｜联合早报*
@@ -2856,31 +2892,29 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
-### 冯巩因年龄原因不再担任民革中央副主席
+### 涉非法使用唐吉诃德积分 九中国公民在日被捕
 
-*2026-12-26 11:31｜联合早报*
+*2026-12-26 19:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/26f3a09950a54280089f44a7cf74e68e1c5216b93974b97fe30353a58fe57742?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官方通报，演员冯巩因年龄原因提出不再担任民革中央副主席。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6369e6a9dbfb9dce889fbeaf9ddfcfc0c0751194111f33dbb536768f0c8e83ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为唐吉诃德在新加坡的首家分店2017年在乌节路开业时的场景。 （《海峡时报》档案照片）</em></p>
 
-中国官方通报，演员冯巩因年龄原因提出不再担任民革中央副主席。
+九名中国公民因涉嫌利用非法获取的积分，在日本连锁折扣店唐吉诃德（Don Quijote）购买高价酒类及其他商品，星期六（12月26日）被日本警方逮捕。
 
-据“团结报团结网”微信公号消息，中国国民党革命委员会第十四届中央委员会第五次全体会议星期五（12月25日）在北京闭幕。
+共同社引述东京警视厅报道，嫌犯10月通过未经授权的访问，入侵运营商泛太平洋国际控股的系统，获取价值约4500万日元（约36万1000新元）的积分。
 
-全国人大常委会副委员长、民革中央主席郑建邦出席闭幕会，全国政协副主席、民革中央常务副主席何报翔作闭幕讲话，民革中央副主席刘家强、李惠东、王红、冯巩、吴晶、谷振春、陈星莺出席闭幕会。
+这九人涉嫌与他人合谋，在10月17日和18日利用非法获取的积分，在东京多家唐吉诃德门店购买高档威士忌和游戏机。价值约1800万日元的积分已被使用。
 
-会议审议通过有关人事事项，接受冯巩因年龄原因提出不再担任民革中央副主席、常务委员和委员职务的请求，补选戴琼海为民革中央副主席。
+警方说，泛太平洋的系统在这两天遭到未经授权的访问，有人发出指令，向超过20个账户充值大量积分。这些账户属于唐吉诃德门店接受的电子货币服务“majica”。
 
-公开资料显示，冯巩1957年12月生，天津人，2000年11月加入民革，2005年11月加入中国共产党，1977年9月参加工作，华中师范大学文艺学专业毕业，研究生学历，文学硕士学位，一级演员。
+报道指，这九名嫌犯年龄介于20多岁至30多岁，居住在东京及邻近的埼玉县。调查人员相信，包括嫌犯在内，共有超过20人使用这些账户在东京和千叶县的逾30家门店购物。
 
-冯巩现任中国广播艺术团艺术总监，中国文联副主席，中国曲艺家协会主席。他还是民革中央文化文史和学习委员会主任。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a64425bf8dd5db827c9f510e1df8759de5c7df54bca54d01310c33cefa616a2?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本拟五年砸约30亿新元开发深海稀土 力拼2031年商业化生产</em></p>
 
-2017年12月，冯巩当选民革第十三届中央副主席，后于2022年12月当选为民革第十四届中央副主席。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
 
-戴琼海1964年12月生，上海人，民革党员，研究生学历，工学博士学位，教授。
+泛太平洋在接到旗下门店报告后，于10月18日报警。警方通过闭路电视画面及其他途径锁定了嫌犯身份。
 
-戴琼海是现任清华大学信息科学技术学院院长，北京信息科学与技术国家研究中心主任，中国工程院院士，民革中央副主席，民革北京市委员会副主任委员，国务院参事。
-
-標籤：洪都拉斯、台湾、中国大陆
+標籤：日本、超市、中国人
 
 
 ---
@@ -2984,7 +3018,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-25 23:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家指出，无论饮用温水、常温水还是冷水，摄取充足水分都有助于促进消化、维持肾脏及关节健康。 （Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>专家指出，无论饮用温水、常温水还是冷水，摄取充足水分都有助于促进消化、维持肾脏及关节健康。 （Pixabay）</em></p>
 
 喝热水养生的观念近年来在美国社交媒体走红，不少网红宣称，喝热水有助于改善消化、缓解便秘、提升睡眠质量，甚至美容养颜。不过，医学专家指出，目前缺乏充分科学证据证明喝热水比喝冷水更有益健康，饮用过烫的水反而可能增加患食道癌的风险。
 
@@ -2996,9 +3030,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 然而，美国耶鲁大学医学院医学助理教授伍德（Nate Wood）指出，目前有关饮水温度与健康的研究寥寥无几，现有研究的样本规模普遍偏小，也未能充分比较冷水、热水和常温水对人体的影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e?w=1200&ssl=1&quality=75"></div><p align="center"><em>“清理门户”别太过头 排毒养生不如规律生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e&q=75"></div><p align="center"><em>“清理门户”别太过头 排毒养生不如规律生活</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851?w=1200&ssl=1&quality=75"></div><p align="center"><em>465人伸手做实验 蚊子最“偏爱”谁？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851&q=75"></div><p align="center"><em>465人伸手做实验 蚊子最“偏爱”谁？</em></p>
 
 温热饮品确实能带来舒适感，暂时缓解喉咙疼痛，也有患者反映喝温水有助于缓解便秘，但后者尚缺乏科学研究佐证。
 
@@ -3018,7 +3052,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-25 22:44｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8?w=1200&ssl=1&quality=75"></div><p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em></p>
 
 成年子女主动切断与父母的联系，近年来在社交媒体引发广泛讨论。有人批评年轻一代不懂感恩，也有人认为这是维护个人边界的必要选择。然而，心理学专家指出，家庭成员断联的原因往往错综复杂，暂时的疏离未必意味着亲情走到尽头，也可能成为修复关系的契机。
 
@@ -3030,7 +3064,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 布莱克指出，亲子双方对关系破裂的原因往往存在认知落差。许多选择断联的成年子女认为，问题所在早已十分明确，父母却对孩子为何离开感到困惑。这种认知差异也凸显双方对同一段家庭关系可能有截然不同的感受。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038?w=1200&ssl=1&quality=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038&q=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
 
 她说，断联并非必然是对亲子关系的最终否定，有时是为了重新建立心理安全感，或暂时脱离紧张的相处环境，给彼此留下反思的空间。家庭疏离也可能呈周期性发展，双方经历多次断联与恢复联系。
 
@@ -3052,7 +3086,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-25 21:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11?w=1200&ssl=1&quality=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
 
 生活费持续攀升，令澳大利亚民众今年过圣诞节须更加精打细算。与2019年冠病疫情暴发前相比，澳洲整体物价上涨28%，其中旅游、邮寄及交通费用涨幅显著，传统圣诞大餐和部分节日礼品的价格涨幅则相对温和。
 
@@ -3064,9 +3098,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 不过，部分食品和饮料的价格涨幅显著。鸡蛋价格上涨45%，牛奶上涨37%，汽水及热巧克力饮品分别上涨39%和37%。酒类饮品中，葡萄酒价格仅上涨10%，低于啤酒的27%和烈酒的30%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d&q=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367?w=1200&ssl=1&quality=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367&q=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
 
 购买圣诞礼物的开销则相对稳定，袜子和内衣裤的价格不升反降，比疫情前便宜1%，其他服装及鞋类价格受低价进口商品影响，涨幅也较小。玩具价格上涨12%，影音及电脑设备价格仅上涨3%。然而，邮寄礼物的费用却大幅上涨46%。
 
@@ -3102,7 +3136,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-25 20:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a?w=1200&ssl=1&quality=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
 
 在基督徒仅占人口约1%的日本，圣诞节并非法定假日，却是备受欢迎的节日之一。从肯德基炸鸡、草莓奶油蛋糕到情侣在灯饰下浪漫约会，日本在融合西方节庆元素与本土消费文化的过程中，发展出独具特色的圣诞传统。
 
@@ -3116,7 +3150,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4?w=1200&ssl=1&quality=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4&q=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
 
 鲜红草莓与白色奶油的搭配，也恰好契合日本传统文化中象征喜庆的红白配色。
 
@@ -3138,7 +3172,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-25 19:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 芬兰总统斯图布说，目前没有迹象表明闯入芬兰领空的疑似俄罗斯巡航导弹是蓄意针对芬兰的。图为斯图布12月14日出席在美国佛罗里达州举行的二十国集团峰会。 （法新社）
 
@@ -3158,7 +3192,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-25 18:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
 
 俄罗斯与乌克兰达成的首轮冬季节日停火协议进入最后一天，乌克兰南部扎波罗热地区仍遭多次袭击，造成多人受伤。俄乌双方均称停火协议总体得到遵守，但互指对方违反协议。
 
@@ -3170,9 +3204,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 乌克兰总统泽连斯基星期四说，大部分战线保持平静，但仍有一些平民在俄军对前线地区发动的袭击中丧生。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3&q=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716&q=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
 
 俄罗斯总统普京同日则说，俄乌双方总体上遵守了停火协议，但仍发生了一些轻微违规事件。
 
@@ -3186,7 +3220,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-25 18:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
 
 作为全球最繁忙的大都市之一，英国首都伦敦每逢圣诞节便仿佛按下暂停键，地铁、巴士和铁路全面停运，大部分商店关门歇业。这个独特传统既源于英国的宗教文化，也反映了民众对休息时间和家庭生活的重视。
 
@@ -3200,7 +3234,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9&q=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
 
 伦敦圣诞节停摆的传统并非自古就有。当地地铁和铁路运营商从上世纪六七十年代起逐步取消圣诞节服务，并利用假期开展大型维修工程。英国2004年通过立法，禁止大型商店在圣诞节营业。
 
@@ -3213,33 +3247,3 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 55岁的儿科护士盖根（Niamh Geoghegan）说，她很喜欢伦敦在圣诞节突然安静下来的氛围，因为这意味着人们终于可以放下工作，与家人共度时光。
 
 標籤：英国、伦敦、圣诞节、生活
-
-
----
-### 特朗普将在未来两周评估是否有必要对古巴动武
-
-*2026-12-25 17:09｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
-
-美国总统特朗普说，他将在未来两周评估是否有必要对古巴采取军事行动，并强调美国绝不允许古巴拥有可能威胁美国安全的进攻性武器。
-
-法新社报道，特朗普星期四（12月24日）接受美国全国广播公司（NBC）电话访问时说，目前尚不清楚古巴是否正在制造武器，美方将在未来两周内作出判断。他也说，目前无人知道美国对古巴采取军事行动，是否会促使古巴共产党政权更迭。
-
-这番表态显示，特朗普可能无意在今年底前对古巴动武。此前有美国媒体报道称，特朗普政府正在拟订军事行动方案，并可能在年底前付诸实施。
-
-特朗普当天晚些时候在佛罗里达州海湖庄园告诉记者，美国国务卿鲁比奥一直与古巴方面频繁沟通。他强调，美国不会容许古巴拥有任何可能对美国构成威胁的军事力量，但拒绝透露可能采取行动的具体时间。
-
-古巴总统府星期四在社交媒体平台X发布照片，显示总统迪亚斯-卡内尔身穿军装，在首都哈瓦那听取安全事务简报。迪亚斯-卡内尔说，古巴已达到高度战备状态，但仍须进一步加强防御准备。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
-
-美国今年初推翻委内瑞拉总统马杜罗的政权后，加大对古巴的施压力度，先后切断委内瑞拉对古巴的燃料供应，并扩大对古巴政府的经济制裁，导致古巴陷入严重的能源及民生危机，药品、食品等基本物资供应紧张。
-
-古巴面临的外交压力也持续加剧，继哥伦比亚之后，特立尼达和多巴哥星期四也宣布与古巴断绝外交关系。
-
-美军本周宣布在古巴附近海域展开军事演习，进一步加剧外界对美国可能动武的猜测。联合国秘书长古特雷斯对此深表关切，呼吁各方以和平方式解决分歧。
-
-標籤：美国、古巴

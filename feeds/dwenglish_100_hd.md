@@ -24,7 +24,7 @@ Medical experts are concerned about a lack of surveillance and access to care in
 
 Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic ouput. DW has the latest.
 
-標籤：Germany
+標籤：News
 
 
 ---
@@ -52,7 +52,7 @@ Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Frida
 
 *2026-12-26 08:00*
 
-At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.
+At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.
 
 標籤：News
 
