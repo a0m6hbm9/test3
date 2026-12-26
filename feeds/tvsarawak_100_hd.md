@@ -114,31 +114,11 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
-### Op Cegah Jenayah: Lima lelaki ditahan di Kota Samarahan
-
-*2026-12-25 01:30｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-SAMARAHAN-IPD-OPCEGAHJENAYAH.jpg&q=75"></div>
-
-KOTA SAMARAHAN, 25 Dis: Lima lelaki ditahan dalam Op Bersepadu Cegah Jenayah yang dilaksanakan Ibu Pejabat Polis Daerah (IPD) Kota Samarahan di sekitar daerah ini semalam.
-
-Ketua Polis Daerah Kota Samarahan, Superintendan Mohd Irwan Hafiz Md Radzi berkata, daripada jumlah itu, tiga lelaki ditahan kerana disyaki terbabit dalam kesalahan berkaitan dadah, manakala dua lagi ditahan bagi membantu siasatan kes pecah rumah.
-
-“Dalam operasi berkenaan, polis turut merampas bahan disyaki syabu dengan anggaran berat kasar 1.50 gram serta beberapa barangan yang dipercayai mempunyai kaitan dengan kes pecah rumah.
-
-“Operasi yang melibatkan seramai 11 pegawai dan anggota polis itu turut menyaksikan pemeriksaan terhadap 64 kenderaan dan 74 individu,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu lintas hasil pemeriksaan yang dijalankan.
-
-“Operasi berkenaan bertujuan mencegah jenayah pecah rumah dan curi, selain membanteras penyalahgunaan dadah serta meningkatkan tahap keselamatan masyarakat setempat,” tegasnya. – TVS
-
-
----
 ### Anwar junjung titah Agong kekalkan menteri, persembahkan nasihat terima peletakan jawatan Ahmad Zahid
 
 *2026-12-25 09:54｜更新：2026-12-25 09:54｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-25T175405.302.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T175405.302.jpg?w=1200&ssl=1&quality=75"></div>
 
 LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim mempersembahkan nasihat kepada Yang di-Pertuan Agong Sultan Ibrahim supaya menerima peletakan jawatan Datuk Seri Dr Ahmad Zahid Hamidi sebagai Timbalan Perdana Menteri selepas Ahmad Zahid sendiri mengemukakan surat melepaskan jawatan.
 
@@ -167,6 +147,26 @@ Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kera
 Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
 
 Dengan penarikan 30 kerusi daripada BN, Kerajaan MADANI masih mempunyai 126 kerusi, iaitu 14 kerusi melebihi majoriti mudah 112 kerusi. -TVS
+
+
+---
+### Op Cegah Jenayah: Lima lelaki ditahan di Kota Samarahan
+
+*2026-12-25 01:30｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-SAMARAHAN-IPD-OPCEGAHJENAYAH.jpg&q=75"></div>
+
+KOTA SAMARAHAN, 25 Dis: Lima lelaki ditahan dalam Op Bersepadu Cegah Jenayah yang dilaksanakan Ibu Pejabat Polis Daerah (IPD) Kota Samarahan di sekitar daerah ini semalam.
+
+Ketua Polis Daerah Kota Samarahan, Superintendan Mohd Irwan Hafiz Md Radzi berkata, daripada jumlah itu, tiga lelaki ditahan kerana disyaki terbabit dalam kesalahan berkaitan dadah, manakala dua lagi ditahan bagi membantu siasatan kes pecah rumah.
+
+“Dalam operasi berkenaan, polis turut merampas bahan disyaki syabu dengan anggaran berat kasar 1.50 gram serta beberapa barangan yang dipercayai mempunyai kaitan dengan kes pecah rumah.
+
+“Operasi yang melibatkan seramai 11 pegawai dan anggota polis itu turut menyaksikan pemeriksaan terhadap 64 kenderaan dan 74 individu,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, sebanyak empat saman dikeluarkan atas pelbagai kesalahan lalu lintas hasil pemeriksaan yang dijalankan.
+
+“Operasi berkenaan bertujuan mencegah jenayah pecah rumah dan curi, selain membanteras penyalahgunaan dadah serta meningkatkan tahap keselamatan masyarakat setempat,” tegasnya. – TVS
 
 
 ---

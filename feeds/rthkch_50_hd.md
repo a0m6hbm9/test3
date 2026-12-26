@@ -1,8 +1,20 @@
+### 英王查理斯三世聖誕文告　籲世界保留真誠善良寬恕價值觀
+
+*2026-12-26 08:59*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882884_1_20261226090047.jpg?w=1200&ssl=1&quality=75"></div>
+
+查理斯三世說，在現今世界，真誠、善良與寬恕等價值觀可能顯得匱乏，期望世界將這些價值觀視為邁向新一年的指引。（路透社）
+
+英王查理斯三世發表聖誕文告，說科技發展徹底改變世界，所帶來的好處與壞處都幾乎是無限大的，祝願世界在新的一年，能夠保留真誠、善良與寬恕的價值觀。 查理斯三世在聖誕文告當中，先回顧他的曾祖父喬治五世，在接近一個世紀前發表的聖誕文告，說自此之後，世界發生了顯著變化，但就算跨越世代，很多事物依然沒有改變，例如將人與人之間連結起來的精神。 查理斯三世說，新科技正以驚人速度發展，有潛力徹底改變世界，影響力遠超以往所見。他提到，新科技潛力無窮，既能造福人類，但也可能帶來危害。但他說，自己走訪英國以至世界各地時，見到人類擁有的一些特質是機器無法取代，例如對於創造更美好未來的渴望。 他說，在現今複雜而且充滿紛擾的世界裡，真誠、善良與寬恕等價值觀可能顯得匱乏，期望世界將這些價值觀，視為邁向新一年的指引。
+
+
+---
 ### 《環看天下》：韓國政府為解決發展不均　擬把央行遷出首爾惹反對
 
 *2026-12-26 07:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882879_1_20261226071627.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882879_1_20261226071627.jpg?w=1200&ssl=1&quality=75"></div>
 
 韓國政府打算將央行在內的174個公共機構遷出首爾，旨在解決區域發展不均問題。（路透社資料圖片）
 
@@ -14,7 +26,7 @@
 
 *2026-12-26 06:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882878_1_20261226070053.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882878_1_20261226070053.jpg?w=1200&ssl=1&quality=75"></div>
 
 本港今早各區氣溫，普遍下降至12度或以下。（天文台網頁圖片）
 
@@ -26,7 +38,7 @@
 
 *2026-12-26 06:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882877_1_20261226062038.jpg&q=75"></div><p align="center"><em>普京於當地星期五簽署總統令。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882877_1_20261226062038.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京於當地星期五簽署總統令。（路透社）</em></p>
 
 俄羅斯總統普京於當地星期五簽署總統令，徵召28萬6千名公民參軍服役，同時安排服役期滿的一些軍人退役。 根據俄羅斯法律信息網公布，聯邦政府、聯邦各主體的執行機關及徵兵委員會，須於明年全年確保完成徵召28萬6千名年齡18歲至30歲、未列入預備役的俄羅斯公民，參軍服役，並為服役期滿的士兵、中士和軍士長，辦理退役。 總統令自簽署之日起生效。
 
@@ -36,7 +48,7 @@
 
 *2026-12-26 06:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882876_1_20261226060209.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882876_1_20261226060209.jpg?w=1200&ssl=1&quality=75"></div>
 
 商務部公布，內地今年首11個月實際使用外資（FDI）金額6616.3億元人民幣，按年減少4.6%。（港台圖片）
 
@@ -48,7 +60,7 @@
 
 *2026-12-26 06:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882875_1_20261226055026.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882875_1_20261226055026.jpg?w=1200&ssl=1&quality=75"></div>
 
 人民銀行表示，下階段要繼續實施適度寬鬆的貨幣政策，要根據國內外經濟金融形勢和金融市場運行情況，把握好政策實施的力度、節奏和時機。（港台圖片）
 
@@ -60,7 +72,7 @@
 
 *2026-12-26 06:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882874_1_20261226053914.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882874_1_20261226053914.jpg?w=1200&ssl=1&quality=75"></div>
 
 中證監表示，主席吳清近日帶隊赴人民銀行、國務院國資委、金融監管總局，就進一步完善資本市場穩市機制，持續深化資本市場投融資綜合改革等進行深入交流。（港台圖片）
 
@@ -72,7 +84,7 @@
 
 *2026-12-26 04:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882873_1_20261226061905.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882873_1_20261226061905.jpg?w=1200&ssl=1&quality=75"></div>
 
 天文台預料本港吹偏北強風，陣風間中達烈風程度。（港台圖片）
 
@@ -549,13 +561,3 @@
 深證成份指數半日報10358點，跌119點，跌幅1.14%。創業板指數報2204點，跌33點，跌幅1.52%。（港台圖片）
 
 滬深股市半日反覆低收，AI短片、短劇遊戲、房地產及半導體相關股份下跌；保險、電池、稀土永磁、證券、港口航運、軟件開發等股份上升。 上證綜合指數報3568點，跌15點，跌幅0.42%。 深證成份指數報10358點，跌119點，跌幅1.14%。 創業板指數報2204點，跌33點，跌幅1.52%。
-
-
----
-### 天文台稱北風增強天氣轉冷　今明兩晚沿岸水位較正常稍高
-
-*2026-12-25 11:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882816_1_20261225114351.jpg&q=75"></div>
-
-強烈季候風信號生效。天文台說，受冷鋒相關的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台在特別天氣提示中說，由於風勢頗大，空曠地方、特別是高地風寒效應明顯，明日稍後至星期日高地氣溫更有機會接近冰點，市民尤其是計劃進行戶外活動人士應留意天氣變化，做足禦寒準備。 此外，受天文大潮及季候風的共同影響，預料本港今明兩晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。

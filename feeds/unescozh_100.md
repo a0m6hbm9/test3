@@ -1200,7 +1200,7 @@ Search
 
 <div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-1/
+1/2
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -1230,7 +1230,7 @@ After school, Azizah tends to chilis she grows near her home. This additional so
 
 Night has fallen. Soon, it will be time to make dinner for her daughters.
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_11_WEB.jpg.webp?itok=W3F-R5ot"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_11_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 Azizah washes rice to prepare dinner.
 
@@ -2346,7 +2346,7 @@ All UNESCO websites
 
 Search
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/banner_mobile/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?itok=N2P4Etll"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/banner_mobile/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 © Fotohane DARKROOM
 
@@ -2386,7 +2386,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 <div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-07-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-08-WEB.jpg.webp?itok=Kor8Jxdk"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-08-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 Saïd, 11 years old and llknur, 7 years old.
 
@@ -2394,7 +2394,7 @@ Saïd, 11 years old and llknur, 7 years old.
 
 <div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-09-WEB.jpg.webp?itok=09G2xqUz"></div>
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-10-WEB.jpg.webp?itok=LGVY2pov"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-01/COU-1-26-ZOOM-10-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 The world in images
 

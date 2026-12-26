@@ -1200,7 +1200,7 @@ Search
 
 <div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
-1/
+1/2
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -1230,7 +1230,7 @@ After school, Azizah tends to chilis she grows near her home. This additional so
 
 Night has fallen. Soon, it will be time to make dinner for her daughters.
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_11_WEB.jpg.webp?itok=W3F-R5ot"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_11_WEB.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 Azizah washes rice to prepare dinner.
 

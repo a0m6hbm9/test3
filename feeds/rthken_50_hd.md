@@ -1,10 +1,22 @@
+### King Charles warns on new technology's dangers
+
+*2026-12-26 08:33*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882883_1_20261226083324.jpg?w=1200&ssl=1&quality=75"></div>
+
+King Charles speaks with Reverend Canon Paul Rhys Williams, as his family walk behind, after attending a Christmas Day morning service. Photo: Reuters
+
+New technology should not be allowed to "eclipse" the "light of humanity within us", King Charles III said in his annual Christmas Day message broadcast on Friday, amid growing concerns about the rapid development of artificial intelligence. Without explicitly referencing AI, the king said new technologies had the power to revolutionise the world as never before. They were developing faster than ever but could never replicate the "fundamental force of compassion and selflessness" taught by all the great religions, said the monarch, who is also head of the Church of England. "As the white heat of technology burns ever brighter, we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us," he said in the pre-recorded message. The monarch in September hosted a conference bringing together tech leaders including senior representatives from Nvidia, Google DeepMind, OpenAI and Anthropic. He had warned tech giants of the "existential dangers" posed by AI falling into the wrong hands at the summit. New technologies had an almost "limitless" potential "both for tremendous good and also for great harm", Charles said in the Christmas message. But they could never be a substitute for the virtues of the people he met who worked tirelessly in their communities "to shape a better future", the king added. "It continues to give me great hope because the one quality they all share is something that cannot be written in computer code or embedded in a microchip," he said. "It is their selfless humanity, the desire to reach out to help others in need. It is the very essence, I believe, of what it means to be human," he added. The speech was broadcast hours after the royal family attended their annual Christmas service at a church in the king's Sandringham estate in eastern England. Buckingham Palace said his wife, Queen Camilla, missed the traditional service as she was recovering from a bout of flu. (AFP)
+
+
+---
 ### Jake Paul re-thinks retirement after clash with rival
 
 *2026-12-26 08:23*
 
 It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumb...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882882_1_20261226082353.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882882_1_20261226082353.jpg?w=1200&ssl=1&quality=75"></div>
 
 Cedric Doumbe looks on after knocking down Jake Paul. Photo: Reuters
 
@@ -16,7 +28,7 @@ It didn't take long for Jake Paul to walk back the promise he made to retire fro
 
 *2026-12-26 08:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882881_1_20261226081611.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882881_1_20261226081611.jpg?w=1200&ssl=1&quality=75"></div>
 
 England's Asa Tribe scored 56 and 36 on his debut in England's 218-run win in the first Test in Johannesburg. File photo: Reuters
 
@@ -28,7 +40,7 @@ England batsman Asa Tribe will miss the rest of the Test series against South Af
 
 *2026-12-26 08:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882880_1_20261226080907.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882880_1_20261226080907.jpg?w=1200&ssl=1&quality=75"></div>
 
 Picture from the scene taken near the interception place where the Finnish Air Force intercepted a suspected "unmanned aircraft" in the Havukkamaki area. Photo: Reuters
 
@@ -585,21 +597,3 @@ Five workers were reported missing and one was slightly injured after an explosi
 *2026-12-24 07:59*
 
 Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader on Wednesday after the Security Council was unable to select a new secretary-general for the regular five-year term. The world body's General Assembly ratified Pollard, a senior UN insider, to fill in as secretary-general from January 1 to February 28. "I am mindful of the distinctive nature of my appointment. While this is a period of transition for the leadership of our organisation, it cannot be a period of interruption in our work," she said following her swearing-in. The council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31. But appears to be at an impasse for lack of agreement among the major powers with vetoes – China, France, Russia, the United Kingdom and the United States. An 11th vote last week again failed to produce a winner. Among the leading candidates are former Costa Rican vice president Rebeca Grynspan; the head of the International Atomic Energy Agency (IAEA), Argentina's Rafael Grossi; and Emirati diplomat Lana Nusseibeh. Grynspan, who temporarily left the United Nations Conference on Trade and Development to campaign, has topped the majority of the ballots but has been unable to avoid potential vetoes. Nusseibeh, who entered the race later and was initially presented as a potential consensus candidate, would reportedly face a British veto because of Abu Dhabi's alleged role in the conflict in Sudan. The date of the next vote is not known. Born in Guyana in 1960, Pollard will not be eligible to seek the permanent secretary-general post under the terms of the deal inked by the Security Council. Under the convention of geographical rotation customarily observed for the UN's top job, it would be the turn of a Latin American candidate to lead the world body. Several council members have also expressed a wish for a woman to be elevated for the first time. The United Nations is currently facing financial difficulties and a crisis of legitimacy, and has come under criticism from the Trump administration. (AFP)
-
-
----
-### Hezbollah supporters ramp up protests in Beirut
-
-*2026-12-24 07:47*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_3_20261224075150.jpg&q=75"></div>
-
-Hezbollah supporters block the roads near the Beirut-Rafic Hariri International Airport, while travellers attempt to walk with their luggage. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_1_20261224022457.jpg&q=75"></div>
-
-Militant group Hezbollah has denied any involvement in the torching of a Christmas tree in downtown Beirut. Photo: Reuters
-
-Jamie Clarke reports
-
-Hezbollah supporters blocked roads across Beirut for hours on Wednesday, ramping up their protests against the government's bid to disarm the Iran-backed militant movement. The roadblocks were the most extensive since the protests began three weeks ago, with passengers forced to walk the final stretch to Beirut airport as roads to the facility were closed. Journalists saw protesters dispersing and streets being cleared after midday, more than six hours after demonstrators began barricading major arteries with roadblocks including burning tyres that sent smoke billowing across the capital and paralysed traffic. Prime Minister Nawaf Salam later held an emergency meeting with several ministers and met judicial officials, emphasising the need for "greater firmness in dealing with rioters," his office said. The protests began on December 1 after a government decision to refer the seizure of a half-tonne of Hezbollah explosives to Lebanon's top exceptional criminal court handling national security crimes. Witnesses had seen heavy traffic after protesters blocked the main airport road with cement blocks and trucks dumped mounds of sand – as an inaugural flight took off from a revamped second international facility in the country's north. "We had to walk for half an hour with the bags and the kids," said one woman, declining to be identified, from the village of Baakline southeast of Beirut who was travelling to Qatar. "The kids are afraid – they aren't used to this situation," she said, as her daughters struggled to drag their suitcases. Online footage showed a woman fainting in the road after leaving the airport, before she was taken away in an ambulance. One protester, who said he was wounded in Israel's 2024 attack targeting Hezbollah paging devices, vowed to stay on the streets, saying that "blocking the roads puts pressure on the Zionist authorities" and calling the demonstrations "an act of loyalty to the blood of the martyrs." The state-run National News Agency (NNA) had reported extensive road closures in and around Beirut, including in Christian-majority areas north of the capital for only the second time since the protests began. The NNA said that "unidentified individuals set fire to the Christmas tree" in downtown Beirut's Martyrs' Square, while footage circulated elsewhere showing a palm tree on fire. Local media also published footage showing protesters setting fire to a garden containing olive trees near the prime minister's headquarters. Salam said on X that "closing Beirut's roads, setting fire to olive and palm trees and the Christmas tree in downtown will not recover an inch of occupied land nor rebuild a destroyed school or home. Instead it sows the seeds of strife we have long warned against." A statement from the protest organising committee denied any involvement in the Christmas tree incident, which it said occurred "before the protests began," while Hezbollah lawmaker Amin Sherri called the tree's torching "a crime." Footage circulating also showed Hezbollah supporters removing an art installation of a large chair bearing a map of Lebanon that had been unveiled weeks earlier on the seaside promenade. (AFP)

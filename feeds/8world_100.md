@@ -1,3 +1,121 @@
+### 车费高应用程序难操作 残障人士出行挑战多
+
+*2026-12-26 07:51｜8world*
+
+摘要：车费不断上涨、应用程序无障碍功能不足，加上部分司机缺乏体谅，让依赖点对点载客服务的残障人士在日常出行时面临更多挑战。
+
+社会及家庭发展部发布的《2026年残障领域趋势报告》显示，残障人士对点对点载客服务的满意度，从2023年的60.3%下降至2025年的56.4%，距离政府设定的2030年达到70%的目标越来越远。
+
+召车平台正着手改善无障碍服务，其中Grab正在试行人工智能辅助订车工具，Zig也计划探索类似服务、加强司机培训及改善乘客与司机的配对。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/6158960657424912938.jpg?w=800&ssl=1&quality=75"></div>
+
+视障人士Amanda Yip告诉亚洲新闻台CNA，在“点对点”交通出行体验方面，仍有改善空间。（图：亚洲新闻台CNA/Wallace Woon）
+
+车费不断上涨、应用程序无障碍功能不足，加上部分司机缺乏体谅，让依赖点对点载客服务的残障人士在日常出行时面临更多挑战。
+
+视障人士Amanda Yip就曾多次因找不到预约的私召车而被征收等候费，尽管她已事先向司机说明自己的情况。
+
+社会及家庭发展部早前发布的《2026年残障领域趋势报告》显示，残障人士对点对点载客服务的满意度，从2023年的60.3%下降至2025年的56.4%，距离政府设定的2030年达到70%的目标越来越远。
+
+报告也显示，表示“不满意”或“非常不满意”的比例从3.3%上升至4.8%。
+
+社会及家庭发展部表示，这可能与多种因素有关，包括对服务可用性及定价的顾虑、是否有适合轮椅使用者的上下车点，以及司机能否为轮椅使用者提供协助等。
+
+35岁的Max Soh接受新传媒亚洲新闻台CNA访问时表示，曾有司机在得知他是视障人士后，直接取消预约。
+
+“我告诉他们我看不见，我对这个地方不熟悉，你能不能等等？不要挂电话。但是他们就挂断电话，还取消预约。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/6158960657424912939.jpg?w=800&ssl=1&quality=75"></div>
+
+Shalom Lim。（图：亚洲新闻台CNA/Wallace Woon）
+
+患有肌肉萎缩症、使用电动轮椅和呼吸机的Shalom Lim也指出，即便是无障碍专用车辆的司机，有时也会表现得不耐烦。
+
+“他们会问一些类似的问题，比如‘你的轮椅怎么这么长？你的呼吸机怎么这么大？’”
+
+不过，也有受访者遇过热心、愿意提供额外协助的司机。
+
+使用电动轮椅并依赖专用交通服务的Warren Sheldon Humphries表示，有些司机会在他下车后陪他一段路。
+
+“他们会推着我走，直到确认前方道路畅通，然后还会对我说：‘好了，从这里开始，你应该就能轻松地驾驶电动轮椅前行了。’”
+
+对于视障人士而言，出行挑战其实从预约车辆时就已开始。他们必须依赖智能手机的无障碍功能，读取召车应用程序屏幕上显示的内容。
+
+然而，他们在操作应用程序时的无障碍体验并不稳定，一些受访者甚至表示，近年来的使用体验反而变差了。
+
+29岁的Josh Tseng表示，他在多个平台都遇过类似问题。原本可以通过屏幕阅读器识别的按钮，可能在应用程序更新后就无法识别。
+
+他有一次甚至得截图上传到人工智能聊天机器人ChatGPT，才能获悉车辆的预计抵达时间。
+
+“我只能采取这种变通做法。虽然问题并非无法解决，但换个角度来看，作为用户，我本来不应该经历这些。”
+
+Amanda Yip则指出，随着一些应用程序增添更多功能，操作也变得越来越复杂。
+
+由于难以在不同平台之间切换和比较车费，即便其他平台的收费可能更低，她有时也只能接受当前平台的报价。
+
+受访者也指出，私召车及无障碍专用车辆的费用均有所上涨，加重了残障人士的经济负担，尤其是那些难以找到全职工作的人。
+
+Josh Tseng回忆，以前在餐馆工作时，他曾为了节省车费，在凌晨1点半从地铁站步行回家。
+
+“我当时的工资是每小时10元，而打车一次就要30到40新元，这相当于我整整四个小时的收入了。”
+
+在一家社会企业兼职的Warren Sheldon Humphries估计，专用车辆在非高峰时段的费用中位数，已从几年前的约50元涨至65元到70元之间。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/6158960657424912966.jpg?w=800&ssl=1&quality=75"></div>
+
+私召车。（图：亚洲新闻台CNA/Ooi Boon Keong）
+
+召车平台Grab、TADA、Ryde和康福德高旗下的Zig答复CNA询问时，均强调了确保服务具有包容性的重要性。
+
+TADA和Grab目前都为使用特定辅助出行工具和轮椅的乘客提供乘车选项。
+
+TADA表示，公司鼓励司机对需要额外帮助的乘客“保持耐心并给予体谅”，而“零佣金”模式也有助于让车费维持在乘客负担得起的水平。
+
+“我们意识到能做的还有很多，包括提升应用程序，让残障人士更容易使用。”
+
+Grab正在试行面向视障乘客的人工智能语音助手，以及人工智能辅助电话订车服务，并根据用户反馈进行改进。
+
+Zig则计划明年探索多项改进措施，包括引入人工智能辅助电话预订服务、让司机更清楚了解乘客的无障碍需求、加强司机培训，以及为乘客配对更合适的司机。
+
+標籤：残障人士、persons with disabilities
+
+
+---
+### 圣诞假期云顶缆车站挤满游客 排队三小时仍搭不上
+
+*2026-12-26 08:43｜8world*
+
+摘要：圣诞假期游客涌往马来西亚云顶高原，云天缆车站人潮拥挤。
+
+有游客申诉排队三小时仍无法搭上缆车，最终因疲累放弃。
+
+部分游客不满现场人潮管制，称出现插队；旅客受促预留等候时间并规划交通。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
+
+适逢圣诞假期，不少游客前往马来西亚云顶高原度假，导致缆车站人潮拥挤。有游客申诉，排队等候长达三小时仍无法搭上缆车，最终因双脚疲累而放弃。
+
+马国《光明日报》报道，多名游客昨天在社交媒体Threads分享云顶云天车站（Awana SkyWay）人潮拥挤的画面，只见候车区挤满游客，排队人龙延伸至站内多个区域。
+
+一名女游客透露，她从上午11点等到下午2点，仍未能搭上缆车，最终决定放弃，以免继续排队导致双脚疼痛。
+
+另一名游客也对现场的人潮管理表达不满，声称自己排队等候三小时，现场却缺乏妥善的人潮管制，甚至出现插队的情况。
+
+正值年底旅游旺季，计划前往云顶高原度假的旅客，宜预留充足的等候时间，并提前规划交通行程。
+
+標籤：圣诞、马来西亚、云顶、人潮拥挤、genting highland
+
+
+---
 ### 普京签署总统令 明年将征兵28.6万人
 
 *2026-12-26 08:18｜8world*
@@ -11,6 +129,8 @@
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/22/7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
 
 俄罗斯总统普京签署总统令，明年将征召28万6000名公民义务参军，比今年增加2万5000人，增幅达一成。
 
@@ -42,7 +162,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fistock-2249443361.jpg%3Fitok%3D6kKMcK6j&q=60"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/istock-2249443361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 印度尼西亚苏拉威西地区发生5.5级地震。
 
@@ -66,7 +186,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012.png%3Fitok%3DC2eUiz47&q=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012.png?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
 
 伊朗将澳大利亚海军列为“恐怖组织”，以报复澳洲将伊朗革命卫队列为“恐怖主义国家赞助者”。
 
@@ -94,7 +214,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3Df2RauIS7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012_0.png?w=800&ssl=1&quality=75"></div>
 
 俄罗斯和乌克兰首轮停火结束，基辅随即传出爆炸声。（图：法新社）
 
@@ -166,7 +286,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F15%2Fistock-945430836.jpg%3Fitok%3DnVLPOReo&q=75"></div><p align="center"><em>日本东京。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/15/istock-945430836.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本东京。（图：iStock）</em></p>
 
 日本政府网上服务平台遭到网络攻击，大约30万人的个人资料可能外泄。
 
@@ -198,7 +318,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012.png%3Fitok%3DBvJEpUD3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012.png?w=800&ssl=1&quality=75"></div>
 
 意大利支付服务集团Nexi。（图：路透社）
 
@@ -230,7 +350,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FWhatsApp%2520Image%25202026-12-26%2520at%252000.28.30.jpeg%3Fitok%3DPuH6FkEe&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/WhatsApp%20Image%202026-12-26%20at%2000.28.30.jpeg?w=800&ssl=1&quality=75"></div>
 
 马国女网民发帖“应征”副首相。（图：Threads截图）
 
@@ -270,7 +390,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FScreenshot%25202026-12-25%2520235718.png%3Fitok%3DrKswPEhO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/Screenshot%202026-12-25%20235718.png?w=800&ssl=1&quality=75"></div>
 
 一间住宅在圣诞节傍晚发生火患，民防部队到场后破门冲入屋内，救出了一人并将他送往医院。（图：谷歌地图）
 
@@ -310,7 +430,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Funtitled_design.jpg%3Fitok%3Dfes7hm-4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/untitled_design.jpg?w=800&ssl=1&quality=75"></div>
 
 人力部代部长兼数码发展及新闻部高级政务部长刘洁敏晒了一张企鹅全家福。(图：Instagram/刘洁敏）
 
@@ -362,7 +482,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fmissing_old_man.jpg%3Fitok%3DDZStzRFB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/missing_old_man.jpg?w=800&ssl=1&quality=75"></div>
 
 74岁的Mohamed Noor Bin Mohamed Kassim下落不明，警方发布寻人启事，呼吁公众提供线索。
 
@@ -390,7 +510,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_221540.png%3Fitok%3DNnnLYoL5&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_221540.png?w=800&ssl=1&quality=75"></div>
 
 一名大姐因为搭错车，热心巴士女车长主动带路到地铁站，却意外收获了一份友谊。（视频截图：TikTok/Captain DongDong – SG）
 
@@ -470,7 +590,7 @@ TikTok用户Captain DongDong – SG这个月中发布了一段视频，以一首
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Feciggie_on_orcahrd.jpg%3Fitok%3DJX3Pkfms&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/eciggie_on_orcahrd.jpg?w=800&ssl=1&quality=75"></div>
 
 一名男子在乌节路吃冰淇淋却意外捡到违禁品。（图：Facebook/GK Haw)
 
@@ -518,7 +638,7 @@ TikTok用户Captain DongDong – SG这个月中发布了一段视频，以一首
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_10.02.29_pm.jpeg%3Fitok%3DZIleXYe2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_10.02.29_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 一名女子日前乘巴士回家途中因身体不适而提前下车，幸获热心安娣伸出援手，如今康复后发文希望找到这名热心路人并向她道谢。（图：Instagram/yiksim）
 
@@ -564,7 +684,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_161141.png%3Fitok%3Dh8Rz_gIa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_161141.png?w=800&ssl=1&quality=75"></div>
 
 律政部长兼内政部第二部长唐振辉走访巴耶利峇消防局，感谢民防人员和其他前线人员在佳节期间坚守岗位，保障国人的安全。（图：Facebook/新加坡民防部队）
 
@@ -602,7 +722,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动，现场有欢快的歌声、圣诞老人，还有令人期待的圣诞礼物。今年也有11名大学生参与庆祝活动，为年长者带来青春活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082375.jpg%3Fitok%3DZfVZSSj7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/1000082375.jpg?w=800&ssl=1&quality=75"></div>
 
 位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动。
 
@@ -616,7 +736,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 居民黎金妹每年都会参与圣诞庆祝活动。对她而言，过节最开心的莫过于和大家聚在一起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas2.jpeg%3Fitok%3D4rcTcjaZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas2.jpeg?w=800&ssl=1&quality=75"></div>
 
 波东巴西的圣约翰安老院让年长者欢聚一堂。
 
@@ -624,7 +744,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 善心人士兰妮和家人一如往年，为安老院的年长者送上丰盛的圣诞晚餐。这份心意，也成了这个家庭多年来坚持的圣诞传统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas1.jpeg%3Fitok%3D9arKzZkd&q=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
 
 圣约翰安老院筹款与企业传讯主任黄丽吟表示，社会各界的关怀和支持，对院内年长者尤其重要。
 
@@ -648,7 +768,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FiStock-1434923667.jpg%3Fitok%3DTiWUxoIF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/iStock-1434923667.jpg?w=800&ssl=1&quality=75"></div>
 
 一架飞往印度德里的新航客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。（示意图：AFP/Roslan Rahman）
 
@@ -701,26 +821,6 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 教会早前也举办社区活动，同附近居民一起欢庆圣诞，分享佳节的喜悦。
 
 標籤：圣诞节、Christmas、庆祝活动、教堂
-
-
----
-### 年底大片掀观影热潮 本地影院增设场次应付需求
-
-*2026-12-25 18:43｜8world*
-
-摘要：多部热门电影在年底佳节期间上映，提振观影需求。一些电影院增设早上7点的放映场次。还有一些影院的影迷特别放映场次门票，不到24小时就被抢购一空。
-
-邵氏院线趁观影热潮推出电影主题餐饮促销及独家周边商品，嘉华院线则推出影迷专场和电影马拉松活动，尽管票价接近普通场次的两倍，门票仍迅速售罄。
-
-本地影院业者也正探索其他方式，例如计划通过演唱会直播、虚拟实境演唱会及影迷专属活动，吸引更多观众走进电影院。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-多部热门电影在年底佳节期间上映，受到本地影迷青睐。一些电影院增设早上7点的放映场次，以应付观影需求。还有一些影院的影迷特别放映场次门票，不到24小时就被抢购一空。 随着《复仇者联盟：末日之战》和《沙丘3》等多部电影大片的上映，本地业者正在探索新点子，吸引更多观众走进电影院。 不过对于一些影迷来说，最大的挑战或许是需要早起，以避开拥挤的人潮，抢到观看心仪电影的门票。 圣诞节一早到电影院看片的Andrew Yu说：“我原本打算上个星期六观看这部电影，结果只能订购早上7点的场次，因为除了特别早的放映场次，其他时间的票都卖光了。” 本地电影院线邵氏院线（Shaw Theatres）趁着年底热门电影的这股观影热潮，推出相关主题的餐饮促销活动，以及杯子和徽章等独家周边商品，受到影迷欢迎。 作为漫威迷的Jinhee Yu说：“从复仇者联盟这部电影宣布即将推出起，我就一直非常期待，也想购买商品来收藏，为这次观影体验留下纪念。” 本地另一大电影院线嘉华院线（Golden Village，简称 GV），则特别为《复仇者联盟》系列电影的影迷，安排了专场或电影马拉松活动。 尽管票价是普通场次的近两倍，门票还是很快售罄。 业者还计划接下来通过放映演唱会直播、虚拟实境演唱会，以及各种影迷专属活动，吸引更多人走进本地电影院。
-
-標籤：电影院、电影、需求、年底佳节
 
 
 ---
@@ -1061,52 +1161,6 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 马来西亚巫统副主席佐哈利反驳巫统最高理事洛曼指他已自动失去党籍的说法，强调自己只是遵从国家元首谕令，并会继续履行部长职责。 洛曼昨天（24日）声称，佐哈利决定遵从国家元首苏丹依布拉欣的谕令，继续留在内阁， 因此巫统党籍自动失效 。 马国媒体报道，佐哈利今天（25日）受访时，指洛曼不了解实际情况，而且党主席阿末扎希至今还没有针对此事表态。 佐哈利说，巫统最高理事会星期一（21日）召开会议，决定所有巫统正副部长必须辞职。他随后拟好辞职信，并在隔天提交辞呈。 不过，他仔细阅读王室发出的声明后，决定遵从元首谕令，继续担任投资、贸易及工业部长。 佐哈利强调，自己只是以部长身份回应元首的指示，并非违背巫统的立场。 至于巫统接下来的动向，佐哈利表示，党领导层将在明年1月9日召开特别大会，商讨并决定下一步行动。
 
 標籤：马国国阵退出团结政府、马来西亚、Malaysia、巫统、佐哈利
-
-
----
-### 五员工与公司共患难 马国老板掷逾15万新元赠五辆车
-
-*2026-12-25 13:54｜8world*
-
-摘要：柔佛科技企业Broadway成立10周年，老板斥逾50万令吉赠5名老员工本田City轿车。
-
-5名员工从学徒做起、服务10年，创业初期公司靠银行贷款维持时仍留下，如今升任主管。
-
-公司将承担保养、路税和保险费用，且不设留任条件；老板称是回馈员工支持并提供较安全通勤选择。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fjohor.jpg%3Fitok%3DEQNMRa3b&q=75"></div>
-
-马国柔佛一家科技企业老板赠送五辆轿车，答谢与公司共渡难关的五名员工。（图：中国报）
-
-马来西亚柔佛州一家科技企业创业初期陷入困境，五名员工不离不弃，陪伴公司渡过难关。适逢公司成立十周年，老板豪掷逾50万令吉（约15万8000新元），赠送五辆轿车答谢员工多年来的付出。
-
-马国媒体《中国报》报道，柔佛科技企业Broadway Precision Technology创办人兼董事经理陈威锦，星期三（23日）在公司总部举行十周年庆典暨长期服务颁奖典礼，并移交五辆本田City轿车的钥匙给员工。
-
-除了赠送轿车，公司也将承担汽车保养、路税及保险费用，且不设任何附加留任条件。
-
-获赠轿车的五名员工分别是苏伟胜、岑运程、莫哈末法鲁、艾迪依曼及威尼。他们均从学徒做起，在公司服务长达十年，如今已升任各部门主管。
-
-陈威锦受访时忆述，公司创业初期经营艰难，首两三年无法为员工加薪或发放花红，只能依靠银行贷款维持营运，但仍有员工愿意留下，与公司共渡难关。
-
-他说，员工当年给予的信任与支持，他始终铭记在心，因此希望借公司成立十周年之际回馈他们。
-
-陈威锦留意到员工平时骑摩托车上下班，希望通过赠送轿车，让他们多一个较安全的通勤选择，同时减轻养车负担。他也强调，公司的成就有赖全体员工共同努力。
-
-Broadway员工人数已从创业初期的不到十人增至30多人，主要业务涵盖半导体先进封装及自动化设备，市场包括中国大陆、台湾及新加坡。
-
-现年28岁的苏伟胜曾在新加坡工作，2014年返回马国发展。
-
-他说，公司给予他学习及晋升机会，加上看好公司的发展前景，因此十年来从未萌生离职的念头。
-
-他说，得知老板要赠送轿车时，感到难以置信，也感谢老板珍惜老员工的付出。
-
-另一名42岁的员工岑运程说，尽管公司创业初期面对不少困难，但他看好公司的发展潜力，选择留下继续打拼。
-
-標籤：马来西亚、johor、老板、赠送、轿车
 
 
 ---

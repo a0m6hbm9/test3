@@ -1,10 +1,22 @@
+### King Charles warns on new technology's dangers
+
+*2026-12-26 08:33*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882883_1_20261226083324.jpg?w=800&ssl=1&quality=75"></div>
+
+King Charles speaks with Reverend Canon Paul Rhys Williams, as his family walk behind, after attending a Christmas Day morning service. Photo: Reuters
+
+New technology should not be allowed to "eclipse" the "light of humanity within us", King Charles III said in his annual Christmas Day message broadcast on Friday, amid growing concerns about the rapid development of artificial intelligence. Without explicitly referencing AI, the king said new technologies had the power to revolutionise the world as never before. They were developing faster than ever but could never replicate the "fundamental force of compassion and selflessness" taught by all the great religions, said the monarch, who is also head of the Church of England. "As the white heat of technology burns ever brighter, we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us," he said in the pre-recorded message. The monarch in September hosted a conference bringing together tech leaders including senior representatives from Nvidia, Google DeepMind, OpenAI and Anthropic. He had warned tech giants of the "existential dangers" posed by AI falling into the wrong hands at the summit. New technologies had an almost "limitless" potential "both for tremendous good and also for great harm", Charles said in the Christmas message. But they could never be a substitute for the virtues of the people he met who worked tirelessly in their communities "to shape a better future", the king added. "It continues to give me great hope because the one quality they all share is something that cannot be written in computer code or embedded in a microchip," he said. "It is their selfless humanity, the desire to reach out to help others in need. It is the very essence, I believe, of what it means to be human," he added. The speech was broadcast hours after the royal family attended their annual Christmas service at a church in the king's Sandringham estate in eastern England. Buckingham Palace said his wife, Queen Camilla, missed the traditional service as she was recovering from a bout of flu. (AFP)
+
+
+---
 ### Jake Paul re-thinks retirement after clash with rival
 
 *2026-12-26 08:23*
 
 It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumb...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882882_1_20261226082353.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882882_1_20261226082353.jpg?w=800&ssl=1&quality=75"></div>
 
 Cedric Doumbe looks on after knocking down Jake Paul. Photo: Reuters
 
@@ -16,7 +28,7 @@ It didn't take long for Jake Paul to walk back the promise he made to retire fro
 
 *2026-12-26 08:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882881_1_20261226081611.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882881_1_20261226081611.jpg?w=800&ssl=1&quality=75"></div>
 
 England's Asa Tribe scored 56 and 36 on his debut in England's 218-run win in the first Test in Johannesburg. File photo: Reuters
 
@@ -28,7 +40,7 @@ England batsman Asa Tribe will miss the rest of the Test series against South Af
 
 *2026-12-26 08:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882880_1_20261226080907.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882880_1_20261226080907.jpg?w=800&ssl=1&quality=75"></div>
 
 Picture from the scene taken near the interception place where the Finnish Air Force intercepted a suspected "unmanned aircraft" in the Havukkamaki area. Photo: Reuters
 
@@ -1207,15 +1219,3 @@ The Centre for Health Protection has reported a critical case involving severe p
 ASML says it is concerned the act may affect companies and industries across the United States, Europe and other economies. File photo: Reuters
 
 Dutch chip giant ASML warned on Tuesday that US legislation to tighten export controls on chips crucial to AI could exacerbate global semiconductor shortages. US lawmakers on Monday passed a major bill, which could still be vetoed by US President Donald Trump, saying it was crucial for Washington to maintain its lead in the tech race. But the measures have alarmed US allies. ASML, the EU's biggest company by market value, is a vital cog in chip production worldwide and the Netherlands had been on the front line of the fight over the bill, called the Match Act. The legislation aims to pressure US allies, particularly in Europe, to strengthen export checks on their semiconductor manufacturing equipment or face US restrictions. On Tuesday ASML said it was "reviewing the legislation and assessing its potential implications for our customers". It said it was "concerned that the act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies". "The implementation process of this act is complex on many fronts and includes governmental negotiations," it said. "The Congressional vote does not in itself introduce immediate changes to ASML's operations" and the company was still planning to increase its capacity in 2027, it said. China on Tuesday accused the US of undermining international rules with the act and vowed "countermeasures". (AFP)
-
-
----
-### Looming US tech curbs weigh on HK, regional markets
-
-*2026-12-22 17:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882467_1_20261222160137.jpg&q=75"></div>
-
-The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
-
-Chinese mainland stocks fell on Tuesday after the US House advanced legislation to tighten restrictions on Chinese tech companies' access to AI chips. In Hong Kong, the benchmark Hang Seng Index ended trading for the day by edging up 15 points, or 0.1 percent, to 22,230 turnover of HK$169.87 billion. The tech index dropped 97 points, or 2.7 percent, to 3,545 while the China Enterprises Index fell 22 points, or 0.3 percent, to 7,581. On the mainland, the Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on turnover of 644.18 billion yuan. The Shenzhen Component Index lost 211 points, or 1.95 percent, to end at 10,621 on turnover of 789.82 billion yuan while the ChiNext Index fell 80 points, or 3.4 percent, to 2,284 on turnover of 363.55 billion yuan. Shanghai's tech-focused Star50 index dropped around 3.5 percent. Leading the losses were 5G communication companies, with a sub-index tracking the sector tumbling 6.1 percent. AI and semiconductor shares also posted sizeable losses, with their respective sub-indexes plunging about four percent each. Meanwhile, China's securities regulator vowed to increase efforts to mitigate risks posed by AI to fairness and system security in capital markets, the China Securities Journal reported on Tuesday. Intel has won major purchase commitments for its new AI chips in China, sources told Reuters, seizing an opening in the world's second-largest economy created by rival Nvidia's deepening troubles. In Tokyo, the Nikkei ended 425 points, or 0.69 percent, lower at 61,013, reversing early gains amid more than three percent losses for chip-testing equipment makers Advantest and Tokyo Electron as well as a negative turn for SoftBank Group as OpenAI's potential IPO valuation fuel concerns. The broader Topix rose 11 points, or 0.3 percent, to 3,921. In Seoul, the Kospi fell 116 points, or 2.21 percent, to 5,173 as US chip-export curbs were telling in falls of 3.61 percent for Samsung Electronics and 5.21 percent for SK hynix. (Agencies)

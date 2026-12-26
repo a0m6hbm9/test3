@@ -1,8 +1,20 @@
+### 英王查理斯三世聖誕文告　籲世界保留真誠善良寬恕價值觀
+
+*2026-12-26 08:59*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882884_1_20261226090047.jpg?w=800&ssl=1&quality=75"></div>
+
+查理斯三世說，在現今世界，真誠、善良與寬恕等價值觀可能顯得匱乏，期望世界將這些價值觀視為邁向新一年的指引。（路透社）
+
+英王查理斯三世發表聖誕文告，說科技發展徹底改變世界，所帶來的好處與壞處都幾乎是無限大的，祝願世界在新的一年，能夠保留真誠、善良與寬恕的價值觀。 查理斯三世在聖誕文告當中，先回顧他的曾祖父喬治五世，在接近一個世紀前發表的聖誕文告，說自此之後，世界發生了顯著變化，但就算跨越世代，很多事物依然沒有改變，例如將人與人之間連結起來的精神。 查理斯三世說，新科技正以驚人速度發展，有潛力徹底改變世界，影響力遠超以往所見。他提到，新科技潛力無窮，既能造福人類，但也可能帶來危害。但他說，自己走訪英國以至世界各地時，見到人類擁有的一些特質是機器無法取代，例如對於創造更美好未來的渴望。 他說，在現今複雜而且充滿紛擾的世界裡，真誠、善良與寬恕等價值觀可能顯得匱乏，期望世界將這些價值觀，視為邁向新一年的指引。
+
+
+---
 ### 《環看天下》：韓國政府為解決發展不均　擬把央行遷出首爾惹反對
 
 *2026-12-26 07:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882879_1_20261226071627.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882879_1_20261226071627.jpg?w=800&ssl=1&quality=75"></div>
 
 韓國政府打算將央行在內的174個公共機構遷出首爾，旨在解決區域發展不均問題。（路透社資料圖片）
 
@@ -14,7 +26,7 @@
 
 *2026-12-26 06:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882878_1_20261226070053.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882878_1_20261226070053.jpg?w=800&ssl=1&quality=75"></div>
 
 本港今早各區氣溫，普遍下降至12度或以下。（天文台網頁圖片）
 
@@ -26,7 +38,7 @@
 
 *2026-12-26 06:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882877_1_20261226062038.jpg&q=75"></div><p align="center"><em>普京於當地星期五簽署總統令。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882877_1_20261226062038.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京於當地星期五簽署總統令。（路透社）</em></p>
 
 俄羅斯總統普京於當地星期五簽署總統令，徵召28萬6千名公民參軍服役，同時安排服役期滿的一些軍人退役。 根據俄羅斯法律信息網公布，聯邦政府、聯邦各主體的執行機關及徵兵委員會，須於明年全年確保完成徵召28萬6千名年齡18歲至30歲、未列入預備役的俄羅斯公民，參軍服役，並為服役期滿的士兵、中士和軍士長，辦理退役。 總統令自簽署之日起生效。
 
@@ -36,7 +48,7 @@
 
 *2026-12-26 06:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882876_1_20261226060209.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882876_1_20261226060209.jpg?w=800&ssl=1&quality=60"></div>
 
 商務部公布，內地今年首11個月實際使用外資（FDI）金額6616.3億元人民幣，按年減少4.6%。（港台圖片）
 
@@ -48,7 +60,7 @@
 
 *2026-12-26 06:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882875_1_20261226055026.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882875_1_20261226055026.jpg?w=800&ssl=1&quality=75"></div>
 
 人民銀行表示，下階段要繼續實施適度寬鬆的貨幣政策，要根據國內外經濟金融形勢和金融市場運行情況，把握好政策實施的力度、節奏和時機。（港台圖片）
 
@@ -60,7 +72,7 @@
 
 *2026-12-26 06:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882874_1_20261226053914.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882874_1_20261226053914.jpg?w=800&ssl=1&quality=75"></div>
 
 中證監表示，主席吳清近日帶隊赴人民銀行、國務院國資委、金融監管總局，就進一步完善資本市場穩市機制，持續深化資本市場投融資綜合改革等進行深入交流。（港台圖片）
 
@@ -72,7 +84,7 @@
 
 *2026-12-26 04:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882873_1_20261226061905.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882873_1_20261226061905.jpg?w=800&ssl=1&quality=75"></div>
 
 天文台預料本港吹偏北強風，陣風間中達烈風程度。（港台圖片）
 
@@ -1115,15 +1127,3 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 現場有光影表演，吸引不少本地及外國遊客。（鍾家銘攝）
 
 不少市民旅客趁平安夜外出歡度聖誕。在尖沙咀一帶人頭湧湧，有長者讚揚有酒店外牆的燈飾，拍了不少照片，同時向親友送上聖誕祝福。有來自廣西旅客在頭上掛上鹿角頭飾，形容香港聖誕氣氛濃厚。有意大利旅客首次來港過聖誕，說以往與家人過節，體驗與家鄉過節大有不同，香港有不同慶祝活動。 文化中心、藝術館等設光影表演，並播放聖誕音樂。有市民說，能吸引本地及外國遊客，可帶動本地聖誕氣氛。 有宗教團體組織教友唱聖詩，預計整晚90人參與。有牧師表示城市人或許不時遇到不開心事，希望宣揚和平及信仰。 有餐飲業界推出節慶套餐。有市民說會與家人共聚天倫，以往同期較常外遊，今年就留港消費，預計花費數千元。亦有市民說，會享用聖誕大餐，形容是留港消費，刺激經濟。
-
-
----
-### 西九文化區實施單向人流管制　可循九龍站E4出口經博物館道進入
-
-*2026-12-24 19:56*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882751_1_20261224200835.jpg&q=75"></div>
-
-西九文化區正實施單向人流管制，市民如要前往西九文化區，應循九龍站E4出口，經博物館道進入。（施華駿攝）
-
-西九文化區正實施單向人流管制，市民如要前往西九文化區，應循九龍站E4出口，經博物館道進入。往來中環及西九的西九渡輪服務維持正常。 公眾離開西九文化區時，可沿藝術廣場天橋或博物館道前往港鐵九龍站或柯士甸站，或乘坐西九渡輪前往港島。

@@ -416,11 +416,35 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
+### 习近平：中共领导干部要模范贯彻执行民主集中制
+
+*2026-12-26 08:48｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39455e133c75c7a7de4d821fad4b31098cec640ae142720584b10db800bcddbd?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局星期四至星期五（12月24日至25日）召开民主生活会，中共总书记习近平主持会议并发表讲话。 （新华社）</em></p>
+
+中共总书记习近平在民主生活会上说，中共领导干部要模范贯彻执行民主集中制，特别是高级干部要在坚持原则基础上善于把不同意见统一起来，为科学决策提供依据，加强对各级党组织贯彻执行民主集中制情况的监督。
+
+据新华社报道，中共政治局星期四至星期五（12月24日至25日）召开民主生活会，围绕巩固拓展树立和践行正确政绩观学习教育成果，持之以恒推进全面从严治党，坚持锤炼坚强党性，结合思想和工作实际进行自我检视、党性分析，开展批评和自我批评。习近平主持会议并发表讲话。
+
+习近平在会上强调，中央政治局官员要在贯彻落实中共二十届五中全会部署、巩固拓展树立和践行正确政绩观学习教育成果上，继续发挥示范带头作用。
+
+他指出，领导干部要修好“心学”强党性，加强自我省察，慎初慎微慎独，廉以修身、廉以持家，时时处处抵住“围猎”和侵蚀。要善于登高望远、审时度势，提高准确判断战略时机、作出战略决断的能力。
+
+他提到，领导干部特别是高级干部要善于营造畅所欲言、团结和谐的民主氛围，通过广开言路、广纳善言凝聚智慧和力量，对违反民主集中制的错误行为严肃批评、坚决纠正。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/533d6ec2b360b67dcfc58456aaa9d9c2e232fb48e94a87129fe7f10d6232fe65?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局召开民主生活会 马兴瑞继续缺席</em></p>
+
+习近平并强调，领导干部要取信于民，就得察实情、出实招、求实效，身先士卒、靠前指挥，干出实实在在的业绩，力戒形式主义和官僚主义。
+
+標籤：习近平、中共中央政治局
+
+
+---
 ### 伊朗称战时采取特别措施 保障中国船只安全通过霍尔木兹海峡
 
 *2026-12-26 08:37｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/02da8bbb19ad4ceb17f5e35fedab815612109f2c78aa716b794dd131c46b07f3?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗议会议长兼首席谈判代表卡利巴夫说，伊朗在与美国交战期间采取特别措施，确保中国船只安全通过霍尔木兹海峡。图为正在霍尔木兹海峡上航行的船只。 （路透社档案照片）</em></p>
 
 伊朗议会议长兼首席谈判代表卡利巴夫说，伊朗在与美国交战期间采取特别措施，确保中国船只安全通过霍尔木兹海峡。
 
@@ -466,7 +490,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-26 07:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
 
 美国总统特朗普称将签署收紧对华AI晶片出口的法案。中国商务部再警告称必将坚决反制，并指相关立法如若实施，将引发国际产供链的混乱，美国对此应承担全部责任。
 
@@ -496,7 +520,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 连续六届当选市议员的蓝敏煌宣布退党时，公开炮轰国民党主席郑丽文未就九合一选举失利引咎辞职。他星期四（12月24日）进一步质疑国民党内正副议长提名人选早已内定，并宣布以无党籍身份参选议长。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c?w=800&ssl=1&quality=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c&q=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
 
 国民党基隆市党部主委、立委林沛祥反驳，党内协调时只有连恩典举手表态参选议长，蓝敏煌当时并未举手。国民党提名连恩典和吕美玲竞逐正副议长。
 
@@ -516,7 +540,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 21:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e1b795568a9c594cd29aeedab3bcf0a2d0e4c9cb51c7415c3ebf85f4f82ec03c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰11月27日在中菲存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1b795568a9c594cd29aeedab3bcf0a2d0e4c9cb51c7415c3ebf85f4f82ec03c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海警永暑舰11月27日在中菲存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
 
 中国在海南省举办纪念收复南中国海诸岛80周年展览，重申对南中国海诸岛及相关海域的主权和管辖权主张。中国官媒新华社也刊发长篇报道，追溯中国历代开发和管辖南中国海诸岛的历史。
 
@@ -528,9 +552,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 主办方说，将以此次展览为契机，引导全社会进一步凝聚维护国家领土主权和海洋权益、建设海洋强国的共识。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da&q=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173?w=800&ssl=1&quality=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173&q=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
 
 新华社星期五（12月25日）也刊发题为《风帆永继 南海千年——一个记者的南海八问》的长篇报道，阐述中国对南中国海诸岛提出主权主张的历史依据。
 
@@ -554,7 +578,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 20:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/64b1435af5738f862198d119ef56675a0f672cc076b107409e3775442c628c5f?w=800&ssl=1&quality=75"></div><p align="center"><em>一名男子11月17日走过中国广东省深圳证券交易所大楼外的公牛雕塑。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64b1435af5738f862198d119ef56675a0f672cc076b107409e3775442c628c5f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名男子11月17日走过中国广东省深圳证券交易所大楼外的公牛雕塑。 （路透社）</em></p>
 
 中国官方近期强调完善资本市场稳市机制之际，中共浙江省委宣传部发文指出，搞好股市本质上也是捂好千家万户的钱袋子，但完善稳市机制并非要消除市场波动或为投资者收益兜底。
 
@@ -566,9 +590,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 “从这个意义上说，搞好股市，本质上也是捂好千家万户的钱袋子。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba?w=800&ssl=1&quality=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba&q=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b?w=800&ssl=1&quality=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
 中国本月召开的中央经济工作会议明确提出完善资本市场稳市机制，促进资本市场平稳健康发展。这也是“稳市机制”首次写入中央经济工作会议年度部署。
 
@@ -602,7 +626,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 通告指出，跨年夜期间，钟楼区域不组织任何官方跨年活动，吁请市民不轻信网络传言，不盲目前往钟楼区域，不在周边聚集、停留。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
 陕西西安市公安局、市城市管理和综合执法局等部门也在星期二（12月22日）发布的通告中称，12月31日当天，城墙区域内不举办跨年庆祝活动。
 
@@ -663,24 +687,6 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 据中国红星新闻12月中报道，梁杰财的母亲尚不知道儿子已遇害，当地村干部称，为怕老人想不开，村里已安顿好了老人的生活，安排亲戚照料陪护。
 
 標籤：美国、中国、广东、纽约
-
-
----
-### 下午察：中国戒不掉的槟榔，终于要凉？
-
-*2026-12-25 17:39｜察客*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-槟榔是一种具成瘾性的咀嚼品，虽然健康风险广为人知，但在中国的产业规模仍相当大，形成“海南种植、湖南加工”的格局。 （互联网）
-
-“提神神器”“加班来一颗、开车不犯困”“槟榔加烟，法力无边”……作为一种具成瘾性的咀嚼品，槟榔的健康风险早已广为人知，但这并未阻挡它在中国普及和扩张，近年来更催生规模达千亿元的产业。
-
-不过，这门红火多年的生意，近月来开始感受到监管收紧的寒风。从多地相继出台销售限制，到龙头企业一度暂停收购鲜果，一系列行业震荡波及产业上下游，为槟榔产业的前景蒙上阴影。
-
-中国嚼食槟榔的历史悠久，但槟榔的大规模商业化发展始于上世纪90年代。经过数十年发展，中国槟榔产业逐渐由海南和湖南两个省份撑起，形成“海南种植、湖南加工、全国销售”的产业格局。
-
-標籤：下午察、海南、湖南、农业
 
 
 ---

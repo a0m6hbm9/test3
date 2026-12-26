@@ -1,3 +1,23 @@
+### Live: Sydney Hobart fleet make final preparations for iconic race
+
+*2026-12-26 00:58｜Andrew McGarry*
+
+Ninety-two yachts, including four Supermaxis chasing line honours, are in Sydney Harbour ready for the start of the 628-nautical-mile Sydney Hobart race. Follow live.
+
+標籤：Sailing、Sport
+
+
+---
+### Missile strikes reported in Kyiv moments after Christmas ceasefire
+
+*2026-12-26 00:49*
+
+The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.
+
+標籤：War、World Politics、Religious Rituals
+
+
+---
 ### Trail runners under fire over impact on Perth bushland
 
 *2026-12-26 00:08｜Nicolas Perpitch*
@@ -48,7 +68,7 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Australia under pressure as New Zealand strikes early in Boxing Day Test
+### Live: Rain stops play after NZ's double strike puts Aussies under pressure
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
@@ -225,23 +245,3 @@ Find out who wants to read the year's most talked-about book, who leans into sel
 Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
 
 標籤：Games
-
-
----
-### King warns of 'great harm' of new technology
-
-*2026-12-25 15:00｜Jade Macmillan*
-
-King Charles say the "light of humanity" must not be eclipsed by new technology in his annual Christmas message.
-
-標籤：Christmas、Royalty
-
-
----
-### Outback WA town evacuated as bushfire rips through farmland
-
-*2026-12-25 13:12｜Rachel Jennings and Andrew Chounding*
-
-The small town of Ongerup in WA's Great Southern region remains unsafe for residents to return as crews battle a dangerous bushfire near the town.
-
-標籤：Bushfires、Disaster and Emergency Response
