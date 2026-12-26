@@ -1,3 +1,27 @@
+### Chad says Boko Haram killed 56 of its soldiers
+
+*2026-12-26 22:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882943_1_20261226222716.jpg&q=75"></div>
+
+Mahamat Idriss Deby says operations to find the militants were ongoing. File photo: Reuters
+
+The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger. The attack, one of the deadliest recent cross-border attacks by the Nigeria-based jihadist group, occurred on Thursday in the Lake Chad region near the border with Niger. Deby commended his defence forces in a statement released on Saturday, adding that operations to find the militants were ongoing. "We know that they came from Niger and have fled back toward Niger," Deby said in the statement. "We are pursuing them – the blood of our martyrs and our wounded shall not have been shed in vain." The Chadian army said that the fighting began on Thursday and lasted for five hours, killing some soldiers and wounding General Baradine Souleymane Ahmat, the commander in the area. A separate statement, read on state television on Friday by an army spokesperson, said 200 insurgents were killed in the fighting and 79 wounded. "On our side, we mourn the loss of 56 martyrs who fell on the field of honour, and 145 wounded, three of whom are in serious condition," said the spokesperson, General Chanane Issakha Acheikh. "The General Staff of the Armed Forces pays tribute to the memory of these martyrs and wishes a speedy recovery to the wounded." Niger announced in March 2025 that it was quitting the Multinational Joint Task Force, which was created in 2015 to fight Boko Haram and other armed groups in the Lake Chad region and also includes soldiers from Nigeria, Chad and Cameroon. Attacks by Islamist groups, including Boko Haram and Islamic State West Africa Province, have intensified in recent months in Nigeria despite years of military operations aimed at containing the insurgency in the northeast of the country. Chad's military-led government said it was seeking to shore up security around oil assets at home. French President Emmanuel Macron condemned the latest attack on X and said the former colonial power stood in solidarity with bereaved families and the Chadian people. Chad abruptly ended its military partnership with France in 2024, but N'Djamena and Paris have recently revived military cooperation, and French forces participated in military exercises in Chad earlier this month. (Reuters)
+
+
+---
+### Nigeria hit by second deadly stampede in as many days
+
+*2026-12-26 22:19*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882942_1_20261226221945.jpg&q=75"></div>
+
+Authorities say the crowd surged and broke through the main gate, triggering the crush. Photo: Reuters
+
+A crowd crush killed at least 20 people and injured several others in Nigeria's northern Bauchi state on Saturday as people gathered for an annual Christmas event where gifts were to be distributed, the state governor said. It was the second deadly crush in two days after a similar incident killed 19 people and injured 12 in the southern city of Calabar on Friday as crowds gathered following erroneous information about a Christmas rice distribution. Bauchi state Governor Bala Mohammed told reporters that mostly Christian women had gathered at the Government House for the annual Christmas celebration when the crowd surged and broke through the main gate, triggering the crush. "The stampede was too much. The gate was broken, and so we are now handling the emergency," Mohammed said, adding that the event had been suspended. Bauchi police spokesperson Nafiu Habib said thousands had gathered for the event and police were investigating the circumstances surrounding the incident. Bauchi, in Nigeria's northeast, is a predominantly Muslim state with a sizeable Christian minority. Since 2019, the state government has distributed food and other gifts to Christians at Christmas as part of an annual initiative aimed at promoting religious harmony and peaceful coexistence. (Reuters)
+
+
+---
 ### Evening News on TV32 - Dec 26
 
 *2026-12-26 20:26*
@@ -68,7 +92,7 @@ The observatory has issued a frost warning amid a cold snap that grips Hong Kong
 
 The Transport Department has advised the public to plan their journeys as early as possible. File photo: RTHK
 
-Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close. In line with the call by the Transport Department, the MTR will strengthen services on the East Rail line between Admiralty and Lo Wu and Lok Ma Chau stations, while the High Speed Rail will add short-haul trips. The Hong Kong-Zhuhai-Macao Bridge shuttle bus, commonly known as the Golden Bus, as well as cross-boundary buses will also run more frequently. Drivers using the mega bridge to travel to and from Zhuhai are reminded that traffic around the Zhuhai port will be very busy. Those driving to and from Shenzhen should note that special traffic arrangements may be implemented at Shenzhen Bay and Huanggang ports depending on circumstances to allow public transport vehicles to enter smoothly. Waiting times for cross-boundary vehicles may therefore be longer. The department also advised people to plan their journeys as early as possible, allow ample travel time, avoid travelling during peak hours where possible, choose suitable boundary control points as needed and pay attention to the latest traffic information.
+Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close. In line with the call by the Transport Department, the MTR will strengthen services on the East Rail line between Admiralty and Lo Wu and Lok Ma Chau stations, while the High Speed Rail will add short-haul trips. The Hong Kong-Zhuhai-Macao Bridge shuttle bus, commonly known as the Golden Bus, as well as cross-boundary buses will also run more frequently. Drivers using the mega bridge to travel to and from Zhuhai are reminded that traffic around the Zhuhai port will be very busy. Those driving to and from Shenzhen should note that special traffic arrangements may be implemented at Shenzhen Bay and Huanggang ports depending on circumstances to allow public transport vehicles to enter smoothly. Waiting times for cross-boundary vehicles may therefore be longer. The department also advised people to plan their journeys as early as possible, allow ample travel time, avoid travelling during peak hours where possible, choose suitable boundary control points as needed and pay attention to the latest traffic information. Meanwhile, there had been 700,000 arrivals and departures by 4pm on the second day of the long weekend, according to government figures.
 
 
 ---
@@ -581,27 +605,3 @@ China on Thursday urged the United States not to implement new legislation to ti
 Ikea says it has been proactive in notifying customers of their risks in wake of the data breach. Screenshot courtesy of Ikea Hong Kong's website
 
 Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000 customers. Its confirmation came after scammers bilked a Hong Kong YouTuber, Chan 22, out of HK$1.5 million after he purchased a piece of furniture online from the Swedish giant, by accurately citing his personal and order details to get him to lower his guard. Ikea said there was no evidence, following an investigation, of unauthorised access to, or data leakage from, its own system but confirmed the unauthorised access to the logistics provider's delivery and fleet management system on December 15, potentially involving customer names, phone numbers, order numbers and delivery addresses. More than 16,000 customers who placed delivery orders between November 30 and December 15 were affected. Ikea said it has immediately suspended the service upon identifying security issues at the third-party provider and been proactively notifying customers who may have been affected. "Since taking these measures, we have received no further reports of suspected scams involving new orders," it said. Ikea said it would continue to monitor the situation closely, apologised for the inconvenience caused and promised to strengthen protection of customer's personal information.
-
-
----
-### Cheer for HK, mainland markets after truce extension
-
-*2026-12-24 16:57*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882731_1_20261224163429.jpg&q=75"></div>
-
-The Hang Seng Index ended trading for the day up 103 points, or 0.46 percent, at 22,697 in Hong Kong on Thursday. File photo: Reuters
-
-Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased some tensions between the world's two largest economies. In Hong Kong, the benchmark Hang Seng Index ended a half-day session up 103 points, or 0.46 percent, at 22,697 on turnover of HK$93.4 billion. The tech index rose 29 points, or 0.81 percent, to 3,621 while the China Enterprises Index closed 42 points, or 0.55 percent, higher at 7,748. On the mainland, the Shanghai Composite Index inched up five points, or 0.14 percent, to end at 3,583 on turnover of 540.37 billion yuan. The Shenzhen Component Index rose 40 points, or 0.39 percent, to 10,478 on turnover of 657.9 billion yuan while the ChiNext Index edged up 10 points, or 0.48 percent, to 2,238 on turnover of 297.55 billion yuan. China and the United States had agreed to a six-month extension of their trade truce. In Tokyo, the Nikkei snapped a two-day losing streak to end up 418 points, or 0.7 percent, at 60,615 amid substantial gains for Nissan Motor and Mitsubishi Motors on tie-up talks with Toyota and Honda as well as for AI-focused startup investor SoftBank Group. The broader Topix added 25 points, or 0.7 percent, to 3,925. In Seoul, the Kospi climbed almost 23 points, or 0.44 percent, up to 5,246, putting its gains for the week at 1.86 percent, as index heavyweight chipmaker Samsung Electronics rose 1.6 percent, and tracking a rally in US tech shares. (Agencies)
-
-
----
-### HKJC rescues horses stranded in riding school closure
-
-*2026-12-24 15:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882702_5_20261224152824.jpg&q=75"></div>
-
-The Jockey Club is taking over ownership of Doodle (pictured) and providing temporary stabling for Elmo. Screenshot courtesy of International Riding Centre's website
-
-The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo) and Doodle, two horses still left stranded as a result of the International Riding Centre going out of business, despite neither being former racehorses. The club said it has been closely monitoring the situation since being notified of the closure of the privately operated riding school, taken in several of its horses and ponies, providing veterinary assistance and actively working with "relevant parties" to secure suitable arrangements for the horses. Owners and the centre operator should be responsible for making appropriate arrangements for the horses, it stressed, while pointing out that options that it had proposed for the future care of the remaining horses had been declined by the school's operator. Given the urgency of the situation, the club has decided to take ownership of Doodle and provide temporary accommodation and appropriate care for Elmo, while his new owner secures long-term stabling arrangements.

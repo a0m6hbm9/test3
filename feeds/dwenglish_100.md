@@ -32,7 +32,7 @@ Medical experts are concerned about a lack of surveillance and access to care in
 
 *2026-12-26 10:47*
 
-Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic ouput. DW has the latest.
+Several ski resorts in Germany have issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic output. DW has the latest.
 
 標籤：News
 

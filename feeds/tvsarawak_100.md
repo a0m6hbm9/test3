@@ -234,48 +234,6 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 
 ---
-### Kanak-kanak Gaza berdepan musim sejuk membunuh ketika krisis kemanusiaan meruncing
-
-*2026-12-25 22:47｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-GAZA-AFP-PALESTIN-KANAKKANAK-01.jpg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 26 Dis: Lima kanak-kanak Palestin di Gaza dilaporkan meninggal dunia akibat kesejukan apabila hujan lebat dan banjir memburukkan lagi keadaan kemanusiaan hampir dua juta penduduk Palestin yang hilang tempat tinggal, kata seorang wartawan Palestin.
-
-Wartawan Agensi Berita dan Penerangan Palestin (WAFA) Sami Abu Salem berkata majoriti penduduk Palestin yang terpaksa berpindah kini berlindung di dalam khemah yang hanya menawarkan perlindungan minimum terhadap keadaan cuaca yang ekstrem.
-
-“Lima kanak-kanak telah meninggal dunia akibat kesejukan, manakala kira-kira 20 orang dilaporkan terkorban akibat insiden berkaitan musim sejuk termasuk banjir dan bangunan runtuh.
-
-“Kanak-kanak adalah antara golongan paling terdedah dan berdepan pelbagai ancaman termasuk pendedahan kepada cuaca sejuk, banjir, kebuluran serta penyakit akibat air tercemar dan sanitasi yang buruk.
-
-Bayangkan kami bukan tinggal di Eropah. Kawasan kami tidaklah terlalu sejuk seperti di Eropah; namun di sebalik itu, anak-anak kami mati akibat kesejukan,” katanya baru-baru ini menerusi program The Nation terbitan Bernama TV bertajuk “Palestine Beyond the Headlines: Gaza’s Ceasefire: A Correspondent’s View”.
-
-Mengulas lanjut, Sami berkata khemah yang menjadi terlalu panas pada musim panas dan terlampau sejuk pada musim sejuk itu tidak mampu menahan hujan lebat serta banjir, sekali gus menyebabkan banyak keluarga terus kehilangan tempat berteduh.
-
-Beliau berkata situasi itu amat berisiko kerana menurut sumber perubatan, sekurang-kurangnya 80 penduduk Palestin telah terkorban akibat rumah runtuh atau banjir di Gaza pada musim sejuk kali ini sahaja.
-
-“Kini di Gaza terdapat kira-kira 2,000 pusat perlindungan, 2,000 pusat penempatan pelarian dan mungkin 230,000 khemah. Khemah-khemah ini tidak mampu menahan air, hujan dan aliran deras.
-
-Ia tidak mampu menahan banjir di Gaza. Itulah sebabnya ramai yang kehilangan nyawa,” katanya.
-
-Beliau turut memaklumkan keadaan menjadi bertambah buruk akibat kekurangan bekalan elektrik dan bahan api yang menafikan kemudahan pemanas bagi keluarga pelarian sepanjang musim sejuk.
-
-Sami turut menekankan bahawa penduduk Palestin di Gaza termasuk kanak-kanak kini berdepan risiko penyakit seperti meningitis akibat pencemaran dan air yang tercemar.
-
-“Air tercemar sama ada berpunca daripada kumbahan, sanitasi yang teruk atau sebarang punca lain. Jadi, kita berdepan dengan meningitis dan ia sangat berisiko kepada kanak-kanak, dan mungkin ada kanak-kanak yang akan meninggal dunia akibat penyakit itu,” katanya.
-
-Beliau juga menyentuh kesan banjir terhadap sekolah sementara, kemudahan penjagaan kesihatan dan perniagaan kecil yang beroperasi di dalam pusat penempatan pelarian, yang seterusnya menjejaskan kehidupan komuniti yang sedia terkesan.
-
-Menurut beliau, bantuan makanan kemanusiaan semata-mata tidak mencukupi untuk menangani krisis itu kerana ramai penduduk Palestin turut memerlukan peluang pekerjaan bagi mendapatkan semula kebebasan dan maruah mereka.
-
-“Kami memerlukan peluang pekerjaan untuk bekerja dan hidup sebagai manusia, bukan sebagai pengemis. Masalah utama di sini adalah kanak-kanak. Anak-anak kami mati akibat kesejukan, mati akibat bencana, mati akibat banjir dan mati akibat penyakit,” katanya.
-
-Beliau menggesa agar serangan Israel serta kepungan ke atas Gaza dihentikan segera, sambil menyatakan organisasi kemanusiaan memerlukan akses yang lebih luas untuk menyalurkan bekalan asas, memulihkan infrastruktur dan menyokong pembinaan semula rumah yang rosak.
-
-Sami menegaskan bahawa tempat perlindungan sementara bukanlah penyelesaian yang mampan, sebaliknya penduduk Palestin yang terjejas memerlukan penempatan kekal serta akses kepada keperluan asas untuk meneruskan kehidupan seperti biasa. – TVS
-
-
----
 ### 古晋南市深化对华交流 青年计划开启合作新篇章
 
 *2026-12-26 08:38｜Wee Sing Chia*
@@ -352,7 +310,7 @@ Sami menegaskan bahawa tempat perlindungan sementara bukanlah penyelesaian yang 
 
 *2026-12-26 04:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2023/04/PIXX-20230419-ENVATO-COVID-SWABTEST.jpg?w=800&ssl=1&quality=75"></div>
 
 （希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
 
@@ -372,7 +330,7 @@ Sami menegaskan bahawa tempat perlindungan sementara bukanlah penyelesaian yang 
 
 *2026-12-26 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
 
@@ -396,7 +354,7 @@ Sami menegaskan bahawa tempat perlindungan sementara bukanlah penyelesaian yang 
 
 *2026-12-26 03:22｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
 
@@ -419,6 +377,22 @@ Sami menegaskan bahawa tempat perlindungan sementara bukanlah penyelesaian yang 
 对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
 
 此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
+
+
+---
+### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
+
+*2026-12-26 07:33｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
+
+MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
+
+Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
+
+Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
 
 
 ---

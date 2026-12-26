@@ -2020,8 +2020,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
@@ -2163,8 +2161,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -2591,8 +2587,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 根據聯合國世界糧食計劃署的數據，超過40%的人口——近1100萬人——仍處於營養不良狀態。
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 

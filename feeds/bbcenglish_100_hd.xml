@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T14:02:08+00:00</updated>
+  <updated>2026-12-26T14:29:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -24,10 +24,10 @@
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
     <title>Russia resumes strikes across Ukraine after ceasefire ends</title>
     <updated>2026-12-26T13:05:14+00:00</updated>
-    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
+    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.</summary>
+    <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</summary>
     <published>2026-12-26T13:05:14+00:00</published>
   </entry>
   <entry>
@@ -43,12 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
     <title>Heavy rain and strong winds to disrupt Boxing Day plans</title>
-    <updated>2026-12-26T10:09:42+00:00</updated>
+    <updated>2026-12-26T14:29:33+00:00</updated>
     <content type="html"><![CDATA[<p>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"/>
     <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains</summary>
-    <published>2026-12-26T10:09:42+00:00</published>
+    <published>2026-12-26T14:29:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy00939y8ydo</id>
@@ -163,12 +163,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>
     <title>Two men die in Christmas Day house fire</title>
-    <updated>2026-12-26T11:48:10+00:00</updated>
+    <updated>2026-12-26T14:16:51+00:00</updated>
     <content type="html"><![CDATA[<p>Police and fire investigations are under way at a house on King Street in Gainsborough.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"/>
     <summary>Police and fire investigations are under way at a house on King Street in Gainsborough.</summary>
-    <published>2026-12-26T11:48:10+00:00</published>
+    <published>2026-12-26T14:16:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo</id>
@@ -269,35 +269,5 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
     <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
     <published>2026-12-21T22:01:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo</id>
-    <title>Why Donnarumma is struggling - and what Man City should do</title>
-    <updated>2026-12-26T08:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo"/>
-    <summary>Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.</summary>
-    <published>2026-12-26T08:28:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o</id>
-    <title>'It felt like the backyard' - LeBron and Bronny make father-son history</title>
-    <updated>2026-12-26T08:53:15+00:00</updated>
-    <content type="html"><![CDATA[<p>LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o"/>
-    <summary>LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.</summary>
-    <published>2026-12-26T08:53:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo</id>
-    <title>Bears seal play-off spot as Bills close in on AFC top seed</title>
-    <updated>2026-12-26T10:13:49+00:00</updated>
-    <content type="html"><![CDATA[<p>The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo"/>
-    <summary>The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.</summary>
-    <published>2026-12-26T10:13:49+00:00</published>
   </entry>
 </feed>

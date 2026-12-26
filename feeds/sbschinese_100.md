@@ -8,7 +8,7 @@
 
 Published 26 December 2026 1:54 pm
 
-Updated 7 hrs ago, 5:31 pm
+Updated 8 hrs ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -58,7 +58,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 26 December 2026 12:54 pm
 
-Updated 7 hrs ago, 5:40 pm
+Updated 8 hrs ago, 5:40 pm
 
 在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
 

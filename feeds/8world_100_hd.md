@@ -1,3 +1,35 @@
+### 参加幼儿园玩雪活动失踪 日本三岁童倒卧水沟送院不治
+
+*2026-12-26 22:28｜8world*
+
+摘要：日本一名三岁男童在新潟县汤泽町参加幼儿园玩雪活动时失踪，随后被发现倒卧在排水沟内，送院不治。
+
+幼儿园职员在清点人数时发现男童失踪，搜寻约一小时无果后报警。
+
+消防人员随后在玩雪地点附近一条有水流过的排水沟内发现男童。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fistock-486573959.jpg%3Fitok%3D-xCzHg0m&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+日本一名三岁男童参加幼儿园组织的玩雪活动时失踪，随后被发现倒卧在一条水沟内，送院后宣告不治。
+
+日本共同社报道，这起事件今天（26日）发生新潟县滑雪胜地汤泽町。
+
+来自横滨市的男童参加了为期两天的玩雪活动，随行的还包括约130名幼儿园孩童，以及40名人员。
+
+当天早上，孩童们在住宿地点附近的空地玩雪。幼儿园职员于早上11点左右清点人数时，发现男童不见踪影，在搜寻约一个小时无果后报警。
+
+据报道，消防人员于下午2点20分左右，在附近住宅区的一条排水沟内发现男童。他当时身穿滑雪服，仰面倒卧在水沟内，随后被送往医院，但最终宣告不治。
+
+警方表示，发现男童的排水沟就在孩童们玩雪的空地附近，沟内有水流过。
+
+標籤：滑雪、日本、男童
+
+
+---
 ### 曾借抵制潮开设58家分店 马国本土炸鸡连锁宣布停业
 
 *2026-12-26 21:51｜8world*
@@ -1110,10 +1142,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_171715.png%3Fitok%3DZf_qF6y6&q=75"></div>
-
-2026年12月26日，印孟口岸加强安保，据报孟加拉前总理哈西娜拟下周返孟。（图：路透社/Adnan Abidi）
-
 流亡印度的孟加拉前总理哈西娜（Sheikh Hasina）计划在下星期一（28日）回国，数千名她的支持者走上街头示威，部分示威者投掷汽油弹。
 
 孟加拉高级警官加富尔向《法新社》表示，示威者在法里德布尔县（Faridpur）引爆汽油弹、焚烧轮胎，并破坏收费站及其他设施。
@@ -1291,36 +1319,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 气象部门提醒民众提防大雪导致交通受阻、停电和雪崩，并促请预计出现大雪的地区的居民尽量避免外出。
 
 標籤：japan snow、冷空气、heavy snow
-
-
----
-### 天主教教宗对各国儿童在战火中所承受的苦难表示痛心
-
-*2026-12-26 10:44｜8world*
-
-摘要：教宗良十四世圣诞献词呼吁唤醒世人良知，以仁爱重新认识人性的意义。
-
-他痛心乌克兰、卡萨和苏丹儿童及平民受战火影响，特别指出卡萨援助不足、苏丹民众缺粮缺药。
-
-教宗谴责冲突中违反国际法行为，并警惕经济利益凌驾生命、资本主义逐利及AI挑战。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_4.png%3Fitok%3Dv5Ipn_v2&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
-
-罗马天主教教宗良十四世呼吁唤醒世人的良知，并对乌克兰、卡萨和苏丹儿童在战火中所承受的苦难表示痛心。
-
-良十四世在梵蒂冈圣彼得广场（Piazza San Pietro）向大约2万5000名信众发表圣诞献词，呼吁人们重新认识人性的意义，并以仁爱之心待人。
-
-教宗对乌克兰平民在战火中伤亡表示痛心。他也指出，人道援助不足，加上近日的降雨，使卡萨巴勒斯坦人的处境进一步恶化，而苏丹旷日持久的战事也导致数以百万计民众缺乏粮食和药物。
-
-教宗也谴责全球多场冲突中违反国际法的行为，并关注遭遗弃的儿童、孤儿和无家可归者的处境。他也批评资本主义使社会过于追求利润和成功，而忽略共同建设未来的重要性。
-
-另外，教宗在主持圣诞节弥撒时，也提醒人们不要把经济利益置于人类生命之上，并指出人工智能带来的挑战日益复杂和迫切。
-
-標籤：罗马天主教教宗、教宗良十四世、乌克兰、卡萨、苏丹、战火
 
 
 ---
@@ -1882,7 +1880,7 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/12/istock-1451753827.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
 美国华尔街股市在非必需消费品类股领涨的带动下，连续第三个交易日上扬，但美光科技（Micron）股价下跌，抑制了半导体类股的涨幅。
 
@@ -2280,12 +2278,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu.jpg%3Fitok%3DiWXiurVH&q=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 （综合讯） 台湾女星徐若瑄2023年宣布与新加坡海运富商李云峰结束9年婚姻，两人育有一子Dalton。离婚后的她一边忙于演艺事业，一边陪伴儿子成长。
 
 近日，徐若瑄接受网络节目专访，谈及感情观、亲子关系及人生体悟，强调女性经济独立的重要性，更直言最讨厌“付钱的那个人说话很大声”。
@@ -2334,8 +2326,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu.jpg%3Fitok%3DiWXiurVH&q=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
 AI短剧《持械入宋》、《被裁掉的女孩》（图：互联网）
 
 （综合讯） AI短剧来势汹汹！中国知名影视评分网站“豆瓣”近日公布2026年度电影及电视剧榜单，今年更首度增设“评分最高大陆微短剧”排行榜。值得关注的是，打入10强的作品中，竟有多达7部是AI微短剧，更强势包办前5名，仅有3部真人微短剧入榜，引发网民热议。
@@ -2382,17 +2372,9 @@ AI短剧《持械入宋》、《被裁掉的女孩》（图：互联网）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
 “评分最高中国微短剧”排行榜出炉，AI剧10强占7席
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div>
-
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_jennifertse_deborahlee.jpg%3Fitok%3Dihzp3vqC&q=75"></div>
 
 资深艺人谢贤今年7月离世，家人一度陷入丧亲之痛。随着时间推移，女儿谢婷婷与母亲狄波拉逐渐走出阴霾。谢婷婷近日在社交媒体分享一家人来新加坡欢度圣诞节的照片，温馨画面引起网民关注。
 
@@ -2426,13 +2408,7 @@ AI短剧《持械入宋》、《被裁掉的女孩》（图：互联网）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_8.jpg%3Fitok%3DRmWnjfK7&q=75"></div><p align="center"><em>（摄影：陈祎婷）</em></p>
 
@@ -2498,15 +2474,9 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu.jpg%3Fitok%3DiWXiurVH&q=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
 “评分最高中国微短剧”排行榜出炉，AI剧10强占7席
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div>
-
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -2542,13 +2512,7 @@ Paul Ooi分享，自己2003年48岁遭裁员后与妻子创业，在顾客多年
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_food_penang_place.jpg%3Fitok%3DkhQhWz1i&q=75"></div><p align="center"><em>（图：商家社交媒体）</em></p>
 
@@ -2596,12 +2560,6 @@ Jeff近年广播事业发展稳定，已连续4年拿下《红星大奖》“10�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_jeffgoh.jpg%3Fitok%3DKdNCePmK&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 新传媒电台YES 933 DJ Jeff提前送自己一份圣诞大礼！
@@ -2641,12 +2599,6 @@ Jeff连续4年拿下《红星大奖》“10大最受欢迎男艺人”人气奖�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_01.jpg%3Fitok%3D8lpSPZW2&q=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
 
@@ -2702,10 +2654,6 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_career-bts_01.png%3Fitok%3D2vdqUubN&q=75"></div>
 
 （图：taemellhv@IG、翻拍The Kallang视频）
@@ -2748,12 +2696,6 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_hipster-ai_01.jpeg%3Fitok%3DKD60FY_E&q=75"></div><p align="center"><em>（图：OpenAI）</em></p>
 
 17个AI竟搞出71组配对，还制定了亲吻排班表，这是什么AI版“Single's Inferno”？OpenAI本想培养理工科学霸，没想到养出一群文艺青年，不但吟诗作画，还办婚礼养女儿，连首席科学家都上线喝喜酒。一场科技实验就这样演成了集职场喜剧、恋爱综艺、古装仙侠与科幻惊悚于一体的年度大戏。
@@ -2794,12 +2736,6 @@ OpenAI一名员工日前安排17个AI智能体改善晶片软件，意外唤醒�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_godzilla-mask.png%3Fitok%3DlfHXOZ4p&q=75"></div>
 
 别人敷面膜是为了变美，这款面膜却要你先变丑再变美。日本电影公司东宝（Toho）推出哥斯拉造型面膜，让怪兽之王也加入护肤大军。
@@ -2831,12 +2767,6 @@ OpenAI一名员工日前安排17个AI智能体改善晶片软件，意外唤醒�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_kimminjae_leesunkyun.jpg%3Fitok%3DdG_zGage&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2898,13 +2828,7 @@ OpenAI一名员工日前安排17个AI智能体改善晶片软件，意外唤醒�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_linmeijiao_chantalleng_2.jpg%3Fitok%3DiI0y2dGO&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2948,12 +2872,6 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
@@ -2995,12 +2913,6 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3049,12 +2961,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3124,12 +3030,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -3157,12 +3057,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 *2026-12-24 13:56｜vibes by 8world*
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
@@ -3220,12 +3114,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
@@ -3274,12 +3162,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
@@ -3318,12 +3200,6 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
@@ -3360,12 +3236,6 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
@@ -3394,12 +3264,6 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -3425,12 +3289,6 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3484,12 +3342,6 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
@@ -3533,12 +3385,6 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -3591,12 +3437,6 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
@@ -3659,12 +3499,6 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_china_ai_microdrama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“评分最高中国微短剧”排行榜出炉，AI剧10强占7席</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 

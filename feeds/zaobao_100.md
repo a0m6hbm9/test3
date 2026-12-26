@@ -4,47 +4,41 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c00628c9ff05176aea24c2132893fae0cea590df04901f8659e6854ab0da73b?w=800&ssl=1&quality=75"></div><p align="center"><em>家属受访时说，纳兰基利所赚取的收入维持着印度老家约10人的生计，包括从事务农工作的父母。 （家属提供）</em></p>
 
-40岁印度籍巴士司机纳兰基利（Nalangkilli Nagarajan）在快速公路上危险驾驶，造成45辆车受损、21人送院治疗。他事发前曾与母亲通话，原定明年1月回乡过泰米尔丰收节。家属称，此前并不知道他有精神疾病病史，也未察觉他的言行有异；一名亲属代表家属就事件请求公众原谅。
+40岁印度籍巴士司机纳兰基利（Nalangkilli Nagarajan）在快速公路上危险驾驶，造成45辆车受损、21人送院治疗。他事发前曾与母亲通话，原定明年1月回乡过泰米尔丰收节。家属称，此前并不知道他有精神疾病病史，也未察觉言行有异；一名亲属代表家属就事件请求公众原谅。
 
 纳兰基利在星期三（12月23日）的事件中遭警方开枪制止， 送院后伤重不治 。
 
 纳兰基利在印度的家属星期六（26日）接受《海峡时报》和《淡米尔之声》访问时透露，他在新加坡工作约16年，收入维持印度老家约10人的生计，包括务农的父母。
 
-他与妻子几年前已分居，两人育有一儿一女，分别为7岁和5岁，由纳兰基利的父母协助照顾。
+他与妻子几年前已分居，育有7岁儿子和5岁女儿，由父母协助照顾。由于儿子患有自闭症，纳兰基利格外关注他的成长发育，一直承担语言治疗费用，每天打两三次电话回家。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185?w=800&ssl=1&quality=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512&q=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
 
-由于儿子患有自闭症，纳兰基利格外关注他的成长发育，并一直承担儿子接受语言治疗的费用。他每天都会打两三次电话回家，与孩子聊天。
-
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93f5e11ffd315cb6cd35b03cef7a58e036f9af1903292f2bf26e901e00bb5a91?w=800&ssl=1&quality=75"></div><p align="center"><em>纳兰基利最担心的就是儿子不会说话，而父子俩进行视频通话时，是孩子少有的愿意开口说话的时候。（家属提供）</em></p>
 
-纳兰基利的妹妹阿妮塔（Anita Nagarajan，35岁）说，哥哥最担心的就是儿子不会说话，而父子俩视频通话时，是孩子少有的愿意开口的时候。“如果我们叫他喊‘爸爸’，他就会喊。”
+妹妹阿妮塔（Anita Nagarajan，35岁）说，哥哥最担心的就是儿子不会说话，父子视频时，是孩子少有的愿意开口的时候。“如果我们叫他喊‘爸爸’，他就会喊。”
 
-据报道，事发当天纳兰基利两度与母亲通话。早上视频时，他嘱咐母亲到兴都庙祈祷，并提到买首饰；58岁的母亲卡莱塞尔维（Kalaiselvi Nagarajan）哽咽忆述，她告诉儿子什么首饰都不要，只要他回来。傍晚再通话时，他说准备买机票，明年1月回乡过泰米尔丰收节（Pongal）。
+事发当天纳兰基利两度与母亲通话。早上视频时，他嘱咐母亲到兴都庙祈祷，并提到买首饰；58岁的母亲卡莱塞尔维（Kalaiselvi Nagarajan）哽咽忆述，她告诉儿子什么首饰都不要，只要他回来。傍晚再通话时，他说准备买机票，明年1月回乡过泰米尔丰收节（Pongal）。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47ec6f2126f0776d83c8e40f18403cb5556f97ed4fc66701cc2855d7913ca128?w=800&ssl=1&quality=75"></div><p align="center"><em>事发当天纳兰基利还告诉母亲，他准备购买机票，明年1月回乡与家人共庆泰米尔传统丰收节。（家属提供）</em></p>
 
 家属于星期四（24日）接到一名在新加坡工作的亲戚来电，才得知纳兰基利涉及 巴士危险驾驶事 件并已身亡。
 
-新加坡警方早前透露，纳兰基利有精神疾病病史，事发时出现神志异常的迹象。不过，家属称，他们对此并不知情。
+警方早前透露，纳兰基利有精神疾病病史，事发时出现神志异常的迹象，家属称并不知情。
 
-阿妮塔说，近期与哥哥交谈时，并未察觉他有任何异样，哥哥也从未向家人透露他面对精神健康方面的困扰。
-
-“如果真有这样的情况，我们一定会直接打电话给公司，叫他们不要让他驾驶车辆。”
+妹妹阿妮塔说，近期与哥哥交谈未察觉异样，他也从未透露精神困扰。“如果真有这样的情况，我们一定会直接打电话给公司，叫他们不要让他驾驶车辆。”
 
 纳兰基利在家中排行第二，是父母唯一的儿子，姐姐和妹妹均已结婚。
 
-亲友受访时形容，他平日与人相处融洽，每次回乡都会与村里的年轻人说笑，也曾捐钱给村子附近的兴都庙。他们坦言，难以将印象中的纳兰基利与发生在新加坡的事件联系起来。
+亲友形容，纳兰基利平日与人相处融洽，每次回乡都会与村里年轻人说笑，也曾捐钱给附近兴都庙；他们难以将他与新加坡发生的事件联系起来。
 
-表亲维纳拉桑（Kandasamy Vinnarasan）说，家属希望进一步了解他的精神健康状况，也对这起事件造成的伤害表示歉意。
+表亲维纳拉桑（Kandasamy Vinnarasan）说，家属希望进一步了解他的精神健康状况，并对事件造成的伤害表示歉意。
 
 “一般司机不会做出这样的事。对于所发生的一切，我代表家属请求大家原谅。”
 
-纳兰基利的家属目前正寻求协助将遗体运回印度，并由一名在新加坡的亲戚协助办理相关事宜。
-
-新加坡警察部队 早前指出 ，目前没有证据显示这起事件与恐怖主义有关，相信男子是单独行动。当局仍在调查男子的病史及事发前的种种情况，警员开枪的具体情况及男子的死亡经过也将接受全面调查。
+家属目前正寻求协助将遗体运回印度。警方早前指出，目前没有证据显示事件与恐怖主义有关，相信男子是单独行动；调查仍在进行。
 
 標籤：民生民声、印度、公路安全、巴士、武吉知马快速公路、危险驾驶
 
@@ -430,6 +424,60 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 西安今年两任新书记均履新即赴秦岭 提习近平批示和违建风波
+
+*2026-12-26 22:26｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6748365b71dc0e528ab115be1f802f118256a8307a1753cc8c1862e180960c1f?w=800&ssl=1&quality=75"></div><p align="center"><em>中共陕西省委常委、西安市委书记李九红星期六（12月26日）调研秦岭生态环境保护工作。 （西安电视台视频截图）</em></p>
+
+中国西部重镇西安“一把手”今年两度换人，继蒿慧杰1月履新中共西安市委书记次日即到秦岭调研后，刚接任蒿慧杰的新书记李九红首次调研也到秦岭，称要牢记中共总书记习近平谆谆告诫，汲取秦岭违建事件教训。
+
+据西安官方微信公众号“西安发布”消息，中共陕西省委常委、西安市委书记李九红星期六（12月26日）调研秦岭生态环境保护工作。此前，官方星期三（12月23日）公布，中共中央日前批准，李九红任西安市委书记，免去蒿慧杰的西安市委书记职务。
+
+李九红来到“大教训”警示教育基地，驻足观看图文史料、专题视频等，重温习近平关于秦岭生态环境保护的指示批示，深入了解秦岭北麓违建整治、生态治理修复等工作开展情况。“大教训”警示教育基地坐落于秦岭脚下，利用违建项目原址保留设施改造而成。
+
+中国房地产市场发展得红红火火时，全国多地一度有大量违建别墅项目。最轰动的是陕西秦岭北麓西安段的别墅群，违建别墅1194栋，数目之惊人，引发舆论哗然。
+
+秦岭被视为中国重要生态安全屏障，早有条例规定，禁止在秦岭北麓区域内从事房地产开发，但开发商据报长期利用“生态”“文化”的虚假外衣，裹挟政府职能部门打擦边球。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c37f13fe0a239e05a37509730f4fb7cf363423f3b37bfecbfdf78471695c19c9?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平：决不允许违法建设豪华别墅</em></p>
+
+中国官媒曾揭露，习近平从2014年5月到2018年7月，先后六次就“秦岭违建”作出批示指示，但直到2018年7月，陕西省才彻查此案。违建案最终导致中共陕西省委原书记赵正永、西安市委原书记魏民洲等大批高官落马。这起案件被官方树为地方官员违反政治纪律的典型，也是对地方违法违规建设豪华别墅的警示。
+
+李九红称：“要牢记习近平总书记谆谆告诫，以案为鉴、警钟长鸣，不断提高政治判断力、政治领悟力、政治执行力，把秦岭保护抓住不放、一抓到底、抓出成效，以实际行动坚定拥护‘两个确立’、坚决做到‘两个维护’。”
+
+李九红还称，要充分发挥基地综合教育作用，常态化组织全市党员干部接受沉浸式警示教育，不断强化各级干部保护秦岭的政治自觉、思想自觉、行动自觉。
+
+李九红在调研中也提到，西安全市各级各部门要深刻汲取秦岭违建事件教训，以更严要求更实举措守护秦岭宁静、和谐、美丽；要加强宣传教育，引导市民持续增强对秦岭的热爱之心、敬畏之心，营造全社会关心秦岭、爱护秦岭的浓厚氛围。
+
+李九红的前任蒿慧杰，在今年1月履新西安市委书记后的第二天，同样也调研秦岭生态环境保护工作。他当时也到“大教训”警示教育基地，重温习近平关于秦岭生态环境保护的指示批示，要求深刻汲取秦岭违建事件教训，把讲政治严格落实到具体的人、事和行动上。
+
+標籤：西安、中国、习近平、中国政治、陕西
+
+
+---
+### 仓颉输入法发明人朱邦复去世 享年89岁
+
+*2026-12-26 22:10｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+有“中文电脑之父”美誉的仓颉输入法发明人朱邦复去世，享年89岁。
+
+综合台湾《联合报》和香港“Now新闻”报道，朱邦复工作室星期五（12月25日）清晨5时55分，在官网留言板以“告网友”为题发布简短公告称，朱邦复已于同日凌晨3时55分安详离世。工作室没有对外说明死因及后续治丧安排。留言板此前的信息显示，朱邦复已因病卧床多年。
+
+朱邦复1937年10月12日出生于中国大陆湖北省，1950年跟随父母去往台湾，毕业于台湾省立农学院农艺系（中兴大学前身），退伍后曾短暂从事教职，之后赴巴西学习音乐并专攻理论作曲。
+
+朱邦复1973年返回台湾后开始钻研中文字检索，1976年底发表中文“形意检字法”，并获时任三军大学校长的蒋纬国命名为“仓颉输入法”，意为上古时代仓颉造字精神。这一输入法把汉字拆解为字根并对应标准键盘26个英文字母，摆脱专用打字机或大型字盘限制。
+
+在软硬件整合上，朱邦复也参与中文终端机、汉卡及1980年“天龙中文电脑”等研发，并在1982年放弃仓颉输入法的专利权，全面公开供各界免费使用。此举令作业系统得以广泛内建，学校也能普及教学，仓颉至今仍是港澳与台湾不少用户的常用选择。
+
+朱邦复在1999年出任香港文化传信副主席并迁居澳门，晚年专注研究中文电子书及汉字基因等研究。
+
+標籤：台湾、香港、华文
+
+
+---
 ### 美加码对华AI晶片管制 学者：第三方恐陷两难
 
 *2026-12-26 21:41｜沈泽玮*
@@ -446,7 +494,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 中国外交部与商务部12月25日发出严厉警告，称法案将破坏国际经贸秩序、冲击全球产供链，并强调“必将坚决反制”。商务部说，相关立法如若实施，“必将引发国际产供链的巨大震荡和混乱”，美国要承担全责。《人民日报》同日评论称， 美国“小院高墙”代价递增 ；外部打压或会给中国科技进步带来一时困难，却更会成为实现科技突破的阶梯。 中国半导体行业协会 22日发文呼吁精准制裁与重审美国晶片关税，但据路透社报道，声明随后撤下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f&q=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f?w=800&ssl=1&quality=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
 
 路透社12月23日报道， 北京正评估扩大稀土出口限制 ，并考虑将管制延伸至含中国稀土的境外半导体设备，可能波及美国、荷兰和日本设备商。中国此前警告欧洲设备商，若配合美国限制将面临后果；4月出台的规定也授权中国，对配合执行它认为不合法的外国限制措施的境外企业，采取资产冻结、贸易禁令及罚款等措施。
 
@@ -504,7 +552,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ea75eb025105387fcf08b8a53e818ef55b6bc8fb9540bf5f7cafcf2eb1dd661?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方披露北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ea75eb025105387fcf08b8a53e818ef55b6bc8fb9540bf5f7cafcf2eb1dd661%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方披露北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。 （互联网）</em></p>
 
 中国官方披露北京一名金融官员受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。
 
@@ -530,7 +578,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 19:28｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142?w=800&ssl=1&quality=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
 
 中国将迎来元旦和春节假期，中共中央纪律检查委员会发布通知，要求严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
 
@@ -542,9 +590,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 在“弘扬清廉之风，有力遏制享乐奢靡”方面，通知要求各级纪检监察机关紧盯年节关口作风顽疾，抓典型抓现行抓通报，持续加固中共中央八项规定堤坝。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b?w=800&ssl=1&quality=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b&q=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
 
 具体而言，通知称，要从严查处违规违纪问题，对违规吃喝、违规收送礼品礼金、违规发放津贴补贴、违规操办宴席借机敛财、公车私用等问题零容忍，着力纠治由商人老板、管理对象和下属安排所谓“家宴”、“家庭式”出游等行为，严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
 
@@ -566,7 +614,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 19:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc?w=800&ssl=1&quality=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
 
 （上海/香港综合讯）圣诞和元旦双节期间，中国多个城市的节庆活动缩减或取消，不少商场在圣诞节前临时拆除圣诞树，多地也表示不组织跨年庆祝活动。
 
@@ -580,7 +628,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c&q=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
 
 不过，并非所有场所都撤下圣诞装饰，例如上海外滩的“德式冬日市集”仍保留装饰。平安夜当晚，不少民众冒雨逛圣诞市集，市集内的大型圣诞树仍灯火璀璨。
 
@@ -600,7 +648,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 18:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb?w=800&ssl=1&quality=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
 
 星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。
 
@@ -612,7 +660,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 “毛主席纪念堂”坐落在天安门广场旁，占地面积5.72公顷，总建筑面积3.38万平方米。1976年10月，中国官方决定建立毛主席纪念堂，并在当年11月正式开工建设，1977年5月主体建筑完工，9月举行落成典礼并对外开放。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ed55c4b6bd619c592f7b10051e61e7e1c550593cbca08acb035457fb7d64e1f?w=800&ssl=1&quality=75"></div><p align="center"><em>毛泽东诞辰133周年纪念日 韶山限预约入场人潮汹涌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ed55c4b6bd619c592f7b10051e61e7e1c550593cbca08acb035457fb7d64e1f&q=75"></div><p align="center"><em>毛泽东诞辰133周年纪念日 韶山限预约入场人潮汹涌</em></p>
 
 另一方面，在毛泽东故乡湖南韶山，虽然当地早前颁例星期五（12月25日）起进入毛泽东广场须实名预约，但民众热情未减，广场当晚人潮汹涌。
 
@@ -652,7 +700,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 17:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10c3509f0fe7c5b7efba483bddfb2ef46a8eaf8228de043b2f056fa609c4a1bb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10c3509f0fe7c5b7efba483bddfb2ef46a8eaf8228de043b2f056fa609c4a1bb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 中共中央纪委国家监委称，在整治群众身边不正之风和腐败问题过程中，直接指导县级办案，首次建立全国性的相关问题线索台账，直接办理和督办1.8万个典型线索案件。 （路透社档案照片）
 
@@ -670,57 +718,29 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
-### 涉弊案助儿套利 前台宜兰县长被羁押
+### 禁令引批评 马尔代夫度假村照常庆祝圣诞新年
 
-*2026-12-26 17:23｜联合早报*
+*2026-12-26 22:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dd8012041ec6a78dfd56ee11245addb935a5928fc5b5fe51dddd629cfeaa8c2?w=800&ssl=1&quality=75"></div><p align="center"><em>12月16日，多架水上飞机停靠在马尔代夫胡鲁莱岛（Hulhule）的水上飞机航站楼。 （法新社档案照片）</em></p>
 
-台湾宜兰县前县长林姿妙涉信大水泥弊案，协助儿子套利逾2000万元新台币（78万新元），被宜兰地方法院裁定羁押禁见。
+在一份限制节庆活动的政府通知招致美国批评后， 马尔代夫 当局星期六（12月26日）表示，游客仍可照常进行圣诞节和新年庆祝活动。
 
-综合台湾《自由时报》和三立新闻网等报道，宜兰地检署调查发现，信大水泥公司在2019年7月9日向宜兰县环保局提出固定污染源操作许可证申请，许可证虽无须经林姿妙签核，但林姿妙却指示环保局长黄政钏暂缓许可证，同案前立委杨吉雄居中协调，要求信大水泥以低价出售石灰石等原料换取许可证放行。
+路透社报道，马尔代夫伊斯兰事务与宗教基金部12月21日发布通知称，禁止公开展示非伊斯兰宗教标志和举行相关庆祝活动，包括圣诞树、圣诞老人服装及特定聚会。
 
-检方指出，林姿妙长子林宜弘、次子林佑泽被指透过人头或掌控的企业社低价取得原料后转售，疑获利逾2000万元新台币，信大水泥则因低价供货损失约500多万元新台币。
+对此，美国负责公共外交事务的副国务卿罗杰斯（Sarah Rogers）在社交平台X发文表示关切。她指出：“出国旅游的美国人有权知道他们将面临什么情况。我们的领事机构随时准备向任何有需要的公民提供协助。”
 
-检调星期二（12月22日）发动第四波搜索，约谈林姿妙及两名儿子林宜弘、林佑泽等10多人。检方复讯后，认为被告涉嫌重大，声押刚当选宜兰县议员的林宜弘，以及林佑泽和前立委杨吉雄，林姿妙因侦讯期间身体不适送医。
+旅游业是马尔代夫的重要收入来源，当地的豪华岛屿度假村吸引着众多国际游客，包括在圣诞节和新年假期期间前往旅游的欧美游客。
 
-宜兰地院星期三（23日）召开羁押庭后，裁定林宜弘、杨吉雄各以100万元新台币交保，林佑泽以50万元新台币交保。检方星期四（24日）表明，不排除提出抗告。同日，检方传唤林姿妙侦讯，之后向法院声请羁押禁见，法院星期五（25日）凌晨裁定准许羁押。
+在招致批评后，马尔代夫旅游与民航部星期六澄清说：“旅游度假村将继续照常举办圣诞节和新年庆祝活动。度假村无须更改现有的节庆项目或安排。”
 
-法院指出，林姿妙在警调搜索时，不接电话却同时拨电话给他人，有妨碍搜索之实。加上她与同案被告、证人说词歧异且与事证不符，足认有勾串之虞，非予羁押难行追诉审判。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49c2ae4b9e0ba26a918b58eb14272d39b663cc20059d3566d78339fb9f93de9a?w=800&ssl=1&quality=75"></div><p align="center"><em>卡尼气旋逼近马尔代夫 当局停课并暂停水上活动</em></p>
 
-此前，林姿妙还因另一起涉贪案，一审被判监禁12年半，褫夺公权六年。此案二审排定明年3月宣判。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d5fff885624ae632736f28b468a2f6067fdf8dda22de28ca27a25ad1beb6159?w=800&ssl=1&quality=75"></div><p align="center"><em>罕见气旋过境马尔代夫 预警及时无伤亡报告</em></p>
 
-標籤：台湾政治、贪污
+伊斯兰事务与宗教基金部星期六也表示，此前通告是在未获得必要批准的情况下发布的，部门已启动内部审查，以查明发布通告的相关情况。
 
-
----
-### 中国游客在微信称俄远东城市原属中国 遭俄法院罚款
-
-*2026-12-26 17:17｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-一名中国游客赴俄罗斯远东城市符拉迪沃斯托克（中国旧称为“海参崴”）旅游期间，因在微信发布涉及俄远东领土归属的视频，被当地法院以煽动仇恨为由罚款1万卢布（158新元）。
-
-综合俄罗斯《生意人报》和远东地方媒体PrimaMedia报道，这名男子来自中国黑龙江省，俄媒所载姓名可音译为范金宇。他在视频中称俄罗斯远东地区是“历史上的中国领土”，并将当地俄罗斯居民描述为“中国土地的占领者”。
-
-俄罗斯在网络监测中发现这则贴文。俄罗斯联邦安全局滨海边疆区边防管理局调查后，将材料移交检察机关。调查发现，这段视频可供公众观看。
-
-根据公开裁决书，一名来自符拉迪沃斯托克国立大学普通心理学与法律心理学系的副教授受邀鉴定视频。专家认为，视频试图借远东地区现属俄罗斯一事，激发中国人的“民族羞耻感”，并渲染当地俄罗斯居民的负面形象，有煽动对俄罗斯公民的仇恨和敌意的迹象。
-
-鉴定报告指出，视频将此事描述为迫切的国际问题，可能加剧中俄边境地区居民之间的族群排斥。
-
-范金宇在庭审中承认指控并表示悔意。他说，自己尊重俄罗斯法律，在微信上“只是引用了历史资料”。符拉迪沃斯托克列宁区法院将他的悔意列为从轻处罚情节。
-
-公开裁决书未交代视频的确切发布地点、涉事微信账号或俄方取得视频的具体方式，也未详述法院行使管辖权的依据。中国官方尚未就此案公开表态。
-
-香港时事评论员刘锐绍接受英国广播公司（BBC）访问时说，北京可能倾向通过外交渠道低调处理，以免影响中俄关系，但这也可能引起中国民间不满。他认为，中国媒体鲜少报道此案，可能与官方尚未对此事明确定调有关。
-
-符拉迪沃斯托克是俄罗斯太平洋沿岸的重要港口，也是俄太平洋舰队司令部所在地。清政府在1858年和1860年先后同沙俄签订《瑷珲条约》和《中俄北京条约》，失去大片东北领土，海参崴在1860年划归俄国。
-
-冷战期间，中苏关系一度恶化，两国边界争议长期未决。苏联解体后，中俄逐步解决边界争议，并于2008年完成剩余边界的勘界工作。目前，中俄两国官方均承认符拉迪沃斯托克属于俄罗斯。
-
-標籤：中国、俄罗斯、中俄关系
+標籤：马尔代夫、圣诞节、新年、美国
 
 
 ---
@@ -764,7 +784,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 她说：“全球AI竞争是世界最重要的科技竞赛，而出口管制为我们赢得这场竞赛争取了时间。这些措施将有助于扩大美国在AI模型开发上的领先优势，但我们谈的是几个月，而不是几年，每一天都很关键。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8?w=800&ssl=1&quality=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
 
@@ -863,6 +883,8 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 英法德外交部也纷纷谴责俄罗斯的鲁莽行动，表达对芬兰的支持。北约秘书长吕特也说，北约坚定支持成员国芬兰，并将继续加强联盟东翼的防御。
 
 芬兰东部与俄罗斯边境接壤长达1340公里。在俄军2023年全面入侵乌克兰后，芬兰于同年加入北约，结束延续数十年、历经冷战都未曾动摇的中立立场。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fe8724012249b03ae0ebfbea59974ff486f31d12359ddd039278d914235c2b2?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌在圣诞节的停火一结束，乌克兰东南部的扎波罗热市一栋民宅被俄罗斯导弹击中，消防人员展开灭火和搜救工作。除了扎波罗热，首都基辅也有基础设施被导弹击中。（路透社）</em></p>
 
 俄罗斯与乌克兰为期48小时的圣诞停火于当地时间星期五晚上（新加坡时间星期六凌晨）结束。基辅市长克利奇科（Vitali Klitschko）过后在社媒警告， 俄军已发动弹道导弹袭击 ，当地一处基础设施被击中，敦促民众避难。
 
@@ -1026,9 +1048,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 美国总统特朗普周四接受美国全国广播公司电话访问时说，他将在未来几周决定是否对古巴动武，并强调古巴绝不能拥有任何威胁美国的进攻性武器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f&q=75"></div><p align="center"><em>特朗普将在未来两周评估是否有必要对古巴动武</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普将在未来两周评估是否有必要对古巴动武</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
 
 对于军事行动会否促使古巴共产主义政权更迭，他坦言目前仍是未知数。他说：“我们看着办吧。现在谈古巴的事，还早了点”。他还提到，美国国务卿鲁比奥一直在与古巴保持频繁沟通。
 
@@ -1045,48 +1067,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 古巴的镍和钴储量均位居全球第五。格林认为，特朗普政府一直在大力扶持人工智能与科技业，并总把中美人工智能竞赛挂在嘴上，因此不能排除美国意图夺取古巴镍、钴储量及其开采能力的可能性。
 
 標籤：美国、古巴、特朗普、美军
-
-
----
-### 美国公布新网络战略 从重防御转向主进攻
-
-*2026-12-26 19:51｜蔡添成*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfb753ea5848cdda2f2e421c36738a7d5d796c54c3cecfcaac06ed91deac0828?w=800&ssl=1&quality=75"></div><p align="center"><em>美国战争部长赫格塞斯强调，战争部拥有全球最具杀伤力的网络作战力量，必须以精准、迅速且大规模的方式运用这些力量。 （法新社）</em></p>
-
-（华盛顿综合电）美国五角大楼周四（12月24日）发布新版网络战略，一改过去侧重防御的方针，转而强调进攻性网络行动，显示美国网络战略出现重大转变。
-
-新战略要进一步扩大私人军事承包商在网络攻击行动中的参与程度，以更积极地将数码武器用于战争、外交和遏制网络犯罪。
-
-战争部称，将与私营企业建立合作机制，展开即时信息共享、威胁搜寻、主动防御及扰乱对手的行动。
-
-通过名为“网络作战效能服务”的计划，当局将让网络安全公司发挥更大作用，未来的业务将不再局限于传统向军方提供软件、工具和技术支持。
-
-随着 人工智能 （AI） 技术进步，网络领域的竞争日益激烈，五角大楼目前也在全面改革美军网络司令部，要提升这个部门招募、训练和留住专业人员的能力。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5?w=800&ssl=1&quality=75"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b331cac13790b4469c0d767e06f9da6c4d354f5f2c52ec90c96f415285e520c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国批美国以“对等”为名重构以美为中心的贸易网络</em></p>
-
-战争部长 赫格塞斯 在向全军发表的一封信函中强调，美国战争部拥有全球最具杀伤力的网络作战力量，必须以精准、迅速且大规模的方式运用这些力量。
-
-他指出，战争部将不再在网络空间采取被动防御姿态，只是向敌方的行动作出反应而已，“网络空间是一个作战领域，我们将在这一领域采取果敢、协同且具杀伤力的行动，以保卫国家、威慑侵略，并在有必要发生冲突时取得胜利”。
-
-五角大楼官员以今年美国在委内瑞拉和伊朗开展的军事行动为例子，说明网络作战能力正日益融入军事行动的规划与执行过程之中。
-
-这一战略也与美国情报机构的做法相呼应。为了在与中国及其他竞争对手的较量中取得优势，美国情报机构推动与领先人工智能公司分享更多数据和分析结论。消息人士透露，美国中央情报局正在提供的信息，包括有关中国政府人工智能项目的机密经济情报。
-
-周四公布的战略文件指出，五角大楼网络力量的主要任务是保卫美国本土并威慑中国。新战略没有提及俄罗斯、伊朗或朝鲜，这些国家都拥有先进的网络作战能力。前一任拜登政府是把中国、俄罗斯、伊朗和朝鲜，共同列为危及美国人民安全与繁荣的网络安全威胁。
-
-另一方面，美国负责网络政策的助理战争部长萨顿周三在记者会上指出，美方将主动出击。
-
-萨顿说：“今天，我们正式摆脱了以防御为主的态势。我们会更加主动，动用国家力量的一切可用手段来应对对手。我们将展现出取得成功所必需的果敢、决断与整合能力”。
-
-《纽约时报》周四报道，萨顿指出，新方针将使各军种能更灵活运用网络武器，并减少过去阻碍网络武器部署的官僚程序。
-
-她形容，这一转变如同近几十年来航天领域所发生的演变，美国政府的角色从自行制造火箭，转变为向私企购买航天发射服务。“我们必须在网络空间领域，也实现同样的变革”。
-
-標籤：美国、五角大楼、网络、赫格塞斯
 
 
 ---
@@ -1668,29 +1648,45 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 
 ---
-### 移民系统大瘫痪 马国全境114关卡现长龙
+### 马国移民局系统大瘫痪114关卡受影响 新山关卡现长龙
 
-*2026-12-26 13:34｜联合早报*
+*2026-12-26 13:34｜范晓琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0cd61e68c3d9ad43bab94f355d5678a9f35c6fd5a378e6d9dc4c3eecbbaf701%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）上午，马国新山苏丹依斯干达大厦移民关卡各个闸口排起长龙。 （星报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0cd61e68c3d9ad43bab94f355d5678a9f35c6fd5a378e6d9dc4c3eecbbaf701%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）上午，马来西亚柔佛州新山苏丹依斯干达大厦移民关卡各个入境柜台前排起长龙。 （星报）</em></p>
 
-马来西亚 移民系统星期六（12月26日）上午发生重大技术故障并全面瘫痪，导致全马几乎所有114个海陆空关卡大排长龙，数以万计的马国居民与外国旅客在圣诞假期出行高峰期受困，官员不得不改以人工查验方式协助旅客通关。
+马来西亚 移民局系统星期六上午发生重大技术故障，导致全马各地100多个出入境关卡全面瘫痪，包括新山关卡和新马第二通道关卡，以及吉隆坡国际机场。系统当天中午恢复正常，当局强调故障源于主要数据库出现技术问题，并非遭黑客入侵或网络攻击所致。
 
-据《星报》报道，这起故障自上午9时30分开始，影响全马所有电脑化通关系统及手机应用，包括MyBorderPass二维码通关系统、国家综合移民系统（NIISe）及马来西亚移民系统（myIMMs）在内。
+综合马国媒体报道，移民局系统星期六（12月26日）上午约9时30分发生故障，各类通关应用包括MyBorderPass、国家综合移民系统（NIISe）和马国移民局出入境系统（MyIMMs），以及自动通关闸门都无法操作。
 
-马国内政部一名官员受访时说，全马114个受影响关卡包括56个海路、30个陆路及28个航空关卡在内。砂拉越的关卡数量最多，共有34个，其次是柔佛16个和沙巴14个。他补充说，这次故障不仅波及外国旅客，马国公民也同样受影响。
+星期六适逢圣诞节长周末旅游高峰，数以万计的马国与外国旅客受影响，其中，新山关卡因自动通关系统无法使用，旅客被迫转往人工柜台，排队人龙一度延伸至关卡外数十米处，旅客耗时约两小时才通关。
 
-他透露，故障可能源自布城的移民局主数据中心发生系统崩溃。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442fbc2a4a66883f8d76a56fc65cc23ec51f088afc72cad36324a55bef66665f?w=800&ssl=1&quality=40"></div><p align="center"><em>新山关卡星期六（12月26日）上午因通关系统故障，旅客须排队到人工柜台办理通关手续，人龙一度延伸至关卡外数十米的马路上。 （取自脸书）</em></p>
 
-这名官员形容事件属“重大中断”，当局正全力抢修系统。“两个通往新加坡的陆路关卡都出现长龙，就连吉隆坡国际机场第一和第二航站楼也受影响。”
+《星报》引述马国内政部一名官员说，此次系统瘫痪不仅影响外籍旅客，马国公民也无法幸免。他形容这是一次重大故障，波及马国各地约114个出入境关卡，包括56个海路、30个陆路及28个航空口岸；其中，砂拉越受影响的口岸最多，共有34个，其次是柔佛16个和沙巴14个。
+
+马国移民局总监查卡里亚告诉第三电视（TV3），当局上午9时40分左右发现系统故障，自动通关闸门无法读取主数据库资料，影响移民局的通关检查程序。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b&q=75"></div><p align="center"><em>【红蚂蚁】新柔地铁开价九块钱 生活是照旧还是改变？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04d0aa74a0ef27647b084db5ab6edcae20625f65153bfbaf7ff3cd1b3ea99da5&q=75"></div><p align="center"><em>两小时连破获四起走私案 移民局逮三男一女 查获640条漏税烟</em></p>
 
-为应对庞大人潮，移民局已调派官员及志愿警卫团（RELA）成员，前往新山苏丹依斯干达大厦（BSI）、振林山苏丹阿布峇卡大厦（KSAB）及其他主要关卡维持秩序。这名官员坦言，故障发生在圣诞假期客流高峰期，时机再糟不过。“我们希望旅客在出发前妥善规划行程，并先查看我们的社交媒体渠道。”
+移民局技术团队与系统供应商展开故障排查及维修后，系统于上午11时30分左右恢复运作，但由于当时积压了大批等候通关的人群，旅客仍须等候约一小时才能通关。
 
-驻守苏丹依斯干达大厦的另一名安全官员说，移民局人员须逐一人工查验所有类别旅客的护照，排队长龙已蔓延至大厦外围，现场官员应付起来相当吃力。
+查卡里亚强调，经查明，事故原因是MyIMMs主要数据库出现技术故障，而非网络攻击。
+
+另据《星洲日报》报道，有网民在社交媒体上说，当天下午3时许，新山关卡不再人满为患，通关恢复顺畅。
+
+新加坡 移民与关卡局 星期六上午11时30分在脸书发文说，由于马国方向车流回堵， 兀兰关卡 出境交通非常繁忙，并促请公众出发前检查路况。
+
+新加坡公民关备羽（33岁，数码内容创作者）趁周末越堤到新山休闲，没想到困在人龙中。他上午10时30分左右抵达新山关卡，花了约两个小时通关。
+
+他通过短信答复《联合早报》时说，他一下巴士就一路排队到新山关卡入境大厅。由于系统故障，无法使用自动通关闸门，大家只能在人工柜台前排队。“所有柜台都开放，但人太多了，不胜负荷。大家只能等待，加上天气闷热，我当时有点后悔不提早出门，或许就可避开故障。”
+
+关卡电单车通道也受到系统故障影响。在新加坡工作的叶姓马国公民平日骑电单车往返新马，她周六早上约10时零9分抵达新山关卡时就面临大阻塞，直到上午11时35分才通关，导致她上班迟到一个小时。
+
+她说，她的表弟当天一早从新加坡前往新山时，已发现入境大厅挤满人。“持马来西亚护照的人都可‘顺顺过’，但外国人就卡住了。”
+
+这是柔佛两个陆路关卡过去三年来发生的第六次重大系统故障事件。 去年7月，新山关卡约200个自动通关闸门发生故障，超过24小时才恢复正常。
 
 標籤：马来西亚、移民局、关卡、故障
 
@@ -1900,7 +1896,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea&q=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b5ed513d6773101800373e794a5cd58aff2e744ef45c319eff40fb95c914e2e?w=800&ssl=1&quality=75"></div><p align="center"><em>凯尔特人NBA十连胜 湖人不敌金块又折损东契奇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b5ed513d6773101800373e794a5cd58aff2e744ef45c319eff40fb95c914e2e&q=75"></div><p align="center"><em>凯尔特人NBA十连胜 湖人不敌金块又折损东契奇</em></p>
 
 文班亚马说：“我很高兴自己整场比赛都充满信心地出手，这正是我最后能投进关键球的原因。我这场投篮手感不算好，全队整体命中率也不理想，所以比分才会咬得这么紧。”
 
@@ -2616,7 +2612,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 一名网民在脸书页面“柔新关卡Both Checkpoint分享站”发文说，新山关卡的通关系统疑似出现故障，闸机无法扫描新加坡护照。截至上午11时30分，只有马来西亚公民能使用自动通关闸门，持其他国家护照的旅客须排队到柜台办理通关手续，人龙一度延伸至巴士下客处。
 
-移民系统大瘫痪 马国全境114关卡现长龙
+马国移民局系统大瘫痪114关卡受影响 新山关卡现长龙
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/285159d0b1c32475dad6481b7584489a1b0e5b26a0ce460bb2e1d498dea47683?w=800&ssl=1&quality=75"></div>
 
@@ -2702,6 +2698,60 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
+### 涉弊案助儿套利 前台宜兰县长被羁押
+
+*2026-12-26 17:23｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+台湾宜兰县前县长林姿妙涉信大水泥弊案，协助儿子套利逾2000万元新台币（78万新元），被宜兰地方法院裁定羁押禁见。
+
+综合台湾《自由时报》和三立新闻网等报道，宜兰地检署调查发现，信大水泥公司在2019年7月9日向宜兰县环保局提出固定污染源操作许可证申请，许可证虽无须经林姿妙签核，但林姿妙却指示环保局长黄政钏暂缓许可证，同案前立委杨吉雄居中协调，要求信大水泥以低价出售石灰石等原料换取许可证放行。
+
+检方指出，林姿妙长子林宜弘、次子林佑泽被指透过人头或掌控的企业社低价取得原料后转售，疑获利逾2000万元新台币，信大水泥则因低价供货损失约500多万元新台币。
+
+检调星期二（12月22日）发动第四波搜索，约谈林姿妙及两名儿子林宜弘、林佑泽等10多人。检方复讯后，认为被告涉嫌重大，声押刚当选宜兰县议员的林宜弘，以及林佑泽和前立委杨吉雄，林姿妙因侦讯期间身体不适送医。
+
+宜兰地院星期三（23日）召开羁押庭后，裁定林宜弘、杨吉雄各以100万元新台币交保，林佑泽以50万元新台币交保。检方星期四（24日）表明，不排除提出抗告。同日，检方传唤林姿妙侦讯，之后向法院声请羁押禁见，法院星期五（25日）凌晨裁定准许羁押。
+
+法院指出，林姿妙在警调搜索时，不接电话却同时拨电话给他人，有妨碍搜索之实。加上她与同案被告、证人说词歧异且与事证不符，足认有勾串之虞，非予羁押难行追诉审判。
+
+此前，林姿妙还因另一起涉贪案，一审被判监禁12年半，褫夺公权六年。此案二审排定明年3月宣判。
+
+標籤：台湾政治、贪污
+
+
+---
+### 中国游客在微信称俄远东城市原属中国 遭俄法院罚款
+
+*2026-12-26 17:17｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+一名中国游客赴俄罗斯远东城市符拉迪沃斯托克（中国旧称为“海参崴”）旅游期间，因在微信发布涉及俄远东领土归属的视频，被当地法院以煽动仇恨为由罚款1万卢布（158新元）。
+
+综合俄罗斯《生意人报》和远东地方媒体PrimaMedia报道，这名男子来自中国黑龙江省，俄媒所载姓名可音译为范金宇。他在视频中称俄罗斯远东地区是“历史上的中国领土”，并将当地俄罗斯居民描述为“中国土地的占领者”。
+
+俄罗斯在网络监测中发现这则贴文。俄罗斯联邦安全局滨海边疆区边防管理局调查后，将材料移交检察机关。调查发现，这段视频可供公众观看。
+
+根据公开裁决书，一名来自符拉迪沃斯托克国立大学普通心理学与法律心理学系的副教授受邀鉴定视频。专家认为，视频试图借远东地区现属俄罗斯一事，激发中国人的“民族羞耻感”，并渲染当地俄罗斯居民的负面形象，有煽动对俄罗斯公民的仇恨和敌意的迹象。
+
+鉴定报告指出，视频将此事描述为迫切的国际问题，可能加剧中俄边境地区居民之间的族群排斥。
+
+范金宇在庭审中承认指控并表示悔意。他说，自己尊重俄罗斯法律，在微信上“只是引用了历史资料”。符拉迪沃斯托克列宁区法院将他的悔意列为从轻处罚情节。
+
+公开裁决书未交代视频的确切发布地点、涉事微信账号或俄方取得视频的具体方式，也未详述法院行使管辖权的依据。中国官方尚未就此案公开表态。
+
+香港时事评论员刘锐绍接受英国广播公司（BBC）访问时说，北京可能倾向通过外交渠道低调处理，以免影响中俄关系，但这也可能引起中国民间不满。他认为，中国媒体鲜少报道此案，可能与官方尚未对此事明确定调有关。
+
+符拉迪沃斯托克是俄罗斯太平洋沿岸的重要港口，也是俄太平洋舰队司令部所在地。清政府在1858年和1860年先后同沙俄签订《瑷珲条约》和《中俄北京条约》，失去大片东北领土，海参崴在1860年划归俄国。
+
+冷战期间，中苏关系一度恶化，两国边界争议长期未决。苏联解体后，中俄逐步解决边界争议，并于2008年完成剩余边界的勘界工作。目前，中俄两国官方均承认符拉迪沃斯托克属于俄罗斯。
+
+標籤：中国、俄罗斯、中俄关系
+
+
+---
 ### 中国大陆结束在台湾以东海域执法演练
 
 *2026-12-26 16:34｜联合早报*
@@ -2716,7 +2766,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 这也是针对日本和菲律宾单方面宣布启动台湾岛以东海域划界谈判、“严重侵犯中国领土主权和海洋权益采取的必要行动”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F533232e1c774af7f7ef7bdcb38a6c33b7acbaabb516a57e15eb01009231c4060&q=75"></div><p align="center"><em>北京在台以东海域执法演练 台湾吁船舶勿遵从管制指令</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/533232e1c774af7f7ef7bdcb38a6c33b7acbaabb516a57e15eb01009231c4060?w=800&ssl=1&quality=75"></div><p align="center"><em>北京在台以东海域执法演练 台湾吁船舶勿遵从管制指令</em></p>
 
 中国大陆百米级大型海事巡逻船“海巡06”轮、“海巡01”轮，专业救助船“东海救113”轮共同执行这次执法行动。
 
@@ -2736,7 +2786,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 16:25｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff52f47cdd9d30e9cd16d2088b4ac509c17e94536fdb7bc4ca1d90baf78f6f632%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>北京、河北首条跨省域地铁北京地铁22号线，星期六（12月26日）通车运营。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f52f47cdd9d30e9cd16d2088b4ac509c17e94536fdb7bc4ca1d90baf78f6f632?w=800&ssl=1&quality=75"></div><p align="center"><em>北京、河北首条跨省域地铁北京地铁22号线，星期六（12月26日）通车运营。 （中新社）</em></p>
 
 中国北京、河北首条跨省域地铁北京地铁22号线，星期六（12月26日）通车运营。
 
@@ -2772,7 +2822,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0636c8fce2c973e2a09503066b49310c1fb012e034327cd4e9563b8add5016f?w=800&ssl=1&quality=75"></div><p align="center"><em>台民调：2028年大选 赖清德对阵蓝营五人均领先</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99&q=75"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
 
 根据民调，蒋万安在20岁至29岁受访者中优势最大，支持度为54.1%，领先赖清德的29.9%达24.2个百分点。
 
@@ -2784,7 +2834,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 15:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5ffa20c2ee7af3a2f956de01ac66f00f0e6e255f60ed1692bd00512eed693d7?w=800&ssl=1&quality=75"></div><p align="center"><em>官方统计显示，全台有15名议员当选人未宣誓就职，其中14人涉案被羁押，包括彰化县国民党籍议员谢典霖（图）。 （台湾自由时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5ffa20c2ee7af3a2f956de01ac66f00f0e6e255f60ed1692bd00512eed693d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>官方统计显示，全台有15名议员当选人未宣誓就职，其中14人涉案被羁押，包括彰化县国民党籍议员谢典霖（图）。 （台湾自由时报）</em></p>
 
 官方统计显示，全台有15名议员当选人未宣誓就职，其中14人涉案被羁押。
 
@@ -2878,7 +2928,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 15:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c842778312d91ac5fb05a85ce0f4b29c48541d9c13f80e6dd28b1d28a7e1563?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯天然气工业集团总裁米勒透露，将在一个月后启用远东输气线路。图为在中国国家管网集团天津液化天然气（LNG）接收站的码头区。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c842778312d91ac5fb05a85ce0f4b29c48541d9c13f80e6dd28b1d28a7e1563%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯天然气工业集团总裁米勒透露，将在一个月后启用远东输气线路。图为在中国国家管网集团天津液化天然气（LNG）接收站的码头区。 （新华社）</em></p>
 
 俄罗斯媒体报道，俄罗斯天然气工业集团总裁米勒透露，将在一个月后启用远东输气线路。这将是继中俄东线之后，俄罗斯第二条对华天然气输送线路。
 
@@ -2890,7 +2940,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 目前已投入运营的中俄东线天然气管道（俄称“西伯利亚力量”）在2019年开通，全长逾8000公里。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c56333e508ef6729de58c1c2959bcca6cc659cfe0391de951c2612a20d8cd70f?w=800&ssl=1&quality=75"></div><p align="center"><em>丁薛祥与普京会面：中俄加强远东开发合作前景广阔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc56333e508ef6729de58c1c2959bcca6cc659cfe0391de951c2612a20d8cd70f&q=1"></div><p align="center"><em>丁薛祥与普京会面：中俄加强远东开发合作前景广阔</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed52d0e8eda369c468cc885b445ba985111044ff83c053bec9440a1a65066748?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：俄中天然气管道项目有进展但未达成协议</em></p>
 
@@ -3016,51 +3066,45 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
-### 中组部：走访慰问生活困难老党员老干部要力戒形式主义
+### 美国公布新网络战略 从重防御转向主进攻
 
-*2026-12-26 13:05｜联合早报*
+*2026-12-26 19:51｜蔡添成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfb753ea5848cdda2f2e421c36738a7d5d796c54c3cecfcaac06ed91deac0828?w=800&ssl=1&quality=75"></div><p align="center"><em>美国战争部长赫格塞斯强调，战争部拥有全球最具杀伤力的网络作战力量，必须以精准、迅速且大规模的方式运用这些力量。 （法新社）</em></p>
 
-中共中央组织部下发通知，要求各级党组织在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动。中组部要求，走访慰问活动要力戒形式主义、官僚主义，并加强对走访慰问资金的监督管理，确保专款专用。
+（华盛顿综合电）美国五角大楼周四（12月24日）发布新版网络战略，一改过去侧重防御的方针，转而强调进攻性网络行动，显示美国网络战略出现重大转变。
 
-据中国央视新闻消息，中组部通知指出，要全面准确掌握生活困难党员、老党员、老干部基本情况，广泛深入开展走访慰问。
+新战略要进一步扩大私人军事承包商在网络攻击行动中的参与程度，以更积极地将数码武器用于战争、外交和遏制网络犯罪。
 
-通知提到，可适当扩大走访慰问范围，做好正常离任村（社区）党组织书记、村（居）民委员会主任以及因病致贫的特困群众等的关爱帮扶工作，走访慰问新就业群体中生活困难党员，对确有困难的基层党务工作者也可走访慰问。
+战争部称，将与私营企业建立合作机制，展开即时信息共享、威胁搜寻、主动防御及扰乱对手的行动。
 
-中组部称，将从代中央管理的党费中划拨慰问资金，各地区各部门（系统）要尽快落实配套资金，确保在春节前发放到慰问对象手中。
+通过名为“网络作战效能服务”的计划，当局将让网络安全公司发挥更大作用，未来的业务将不再局限于传统向军方提供软件、工具和技术支持。
 
-通知还要求，要推动落实好离退休干部待遇和老党员生活补贴，认真执行有关政策规定，精心做好中共建政前入党的农村老党员和未享受离退休待遇的城镇老党员生活补贴发放工作。
+随着 人工智能 （AI） 技术进步，网络领域的竞争日益激烈，五角大楼目前也在全面改革美军网络司令部，要提升这个部门招募、训练和留住专业人员的能力。
 
-通知强调，各级领导干部要深入艰苦地区、受灾地区和基层一线，切实将关心温暖送到党员、干部和群众心坎上，力戒形式主义、官僚主义。要加强对走访慰问资金的监督管理，确保专款专用。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd34e9c0161e00afde5b4f183cc2a885b83b5789ebda92846b81142d0a3ba6a5?w=800&ssl=1&quality=75"></div><p align="center"><em>AI技术加微软漏洞 美国至少80政府机构遭遇网攻</em></p>
 
-同时，要充分发挥走访慰问的政治功能，引导党员、干部深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，更加紧密团结在以习近平为核心的中共中央周围，以实际行动迎接中共二十一大胜利召开。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b331cac13790b4469c0d767e06f9da6c4d354f5f2c52ec90c96f415285e520c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国批美国以“对等”为名重构以美为中心的贸易网络</em></p>
 
-標籤：中国共产党
+战争部长 赫格塞斯 在向全军发表的一封信函中强调，美国战争部拥有全球最具杀伤力的网络作战力量，必须以精准、迅速且大规模的方式运用这些力量。
 
+他指出，战争部将不再在网络空间采取被动防御姿态，只是向敌方的行动作出反应而已，“网络空间是一个作战领域，我们将在这一领域采取果敢、协同且具杀伤力的行动，以保卫国家、威慑侵略，并在有必要发生冲突时取得胜利”。
 
----
-### 中国培育钻石供应激增 全球钻石业承压
+五角大楼官员以今年美国在委内瑞拉和伊朗开展的军事行动为例子，说明网络作战能力正日益融入军事行动的规划与执行过程之中。
 
-*2026-12-26 12:39｜联合早报*
+这一战略也与美国情报机构的做法相呼应。为了在与中国及其他竞争对手的较量中取得优势，美国情报机构推动与领先人工智能公司分享更多数据和分析结论。消息人士透露，美国中央情报局正在提供的信息，包括有关中国政府人工智能项目的机密经济情报。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7279e70d0be6c65c40118279bba656b566416b02d1bf13a0491ae50eb2322e8f?w=800&ssl=1&quality=75"></div><p align="center"><em>一名顾客今年9月14日在中国河南省郑州市的佳睿福钻石展厅试戴培育钻石首饰。 （路透社）</em></p>
+周四公布的战略文件指出，五角大楼网络力量的主要任务是保卫美国本土并威慑中国。新战略没有提及俄罗斯、伊朗或朝鲜，这些国家都拥有先进的网络作战能力。前一任拜登政府是把中国、俄罗斯、伊朗和朝鲜，共同列为危及美国人民安全与繁荣的网络安全威胁。
 
-中国大量生产低价培育钻石，国内消费者对天然钻石的兴趣也在减退。供需两端的变化让全球钻石生产商承压，也冲击长期靠稀缺性维持高价的天然钻石市场。
+另一方面，美国负责网络政策的助理战争部长萨顿周三在记者会上指出，美方将主动出击。
 
-据路透社报道，河南中原珠宝创新产业研究院数据显示，中国制造商在2020年至2022年行业快速增长期间大幅扩产，目前约占全球培育钻石原石产能的63%。
+萨顿说：“今天，我们正式摆脱了以防御为主的态势。我们会更加主动，动用国家力量的一切可用手段来应对对手。我们将展现出取得成功所必需的果敢、决断与整合能力”。
 
-钻石行业分析师齐姆尼斯基（Paul Zimnisky）说，目前培育钻石的售价比天然钻石低90%至95%，而10年前仅低约10%。他预计，随着中国制造商继续扩产和改进技术，培育钻石价格还会下跌，眼下也看不到产能不足或供应短缺的迹象。
+《纽约时报》周四报道，萨顿指出，新方针将使各军种能更灵活运用网络武器，并减少过去阻碍网络武器部署的官僚程序。
 
-中国奢侈品消费放缓，消费者偏好也在转变。中国珠宝玉石首饰行业协会说，目前中国的钻石需求比2021年低约五成。钻石生产商戴比尔斯首席执行官库克（Al Cook）也指出，中国结婚率下降，买订婚戒指的人减少，进而拖累全球钻石需求。
+她形容，这一转变如同近几十年来航天领域所发生的演变，美国政府的角色从自行制造火箭，转变为向私企购买航天发射服务。“我们必须在网络空间领域，也实现同样的变革”。
 
-与此同时，中国消费者越来越青睐被视为能保值的黄金首饰，对转售价格较难估算的珠宝兴趣减弱。周大福业绩显示，截至9月30日的六个月里，集团在中国大陆按克计价的黄金首饰同店销售额增长17.1%。
-
-矿业巨头英美资源集团2024年把旗下钻石生产商戴比尔斯挂牌出售，作为集团重组的一部分，目前仍在寻求出售。这家拥有138年历史的企业曾通过营销，让钻石成为恒久爱情与奢华的象征。
-
-受需求疲弱和价格下跌影响，英美资源集团在2025年业绩中对钻石业务计提了23亿美元（29亿新元）减值。集团数据显示，戴比尔斯今年第三季的钻石原石产量下滑11%，至680万克拉，首九个月的实际平均售价同比下跌37%。
-
-標籤：中国、钻石
+標籤：美国、五角大楼、网络、赫格塞斯
 
 
 ---
@@ -3070,7 +3114,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 受超级厄尔尼诺事件影响，阿根廷东北部地区多条河流近期水位暴涨，导致超万人在圣诞佳节期间被迫撤离家园。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff0dccab90271431fde62096a52737d51f32196732809589576439904f74e7b2d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f0dccab90271431fde62096a52737d51f32196732809589576439904f74e7b2d?w=800&ssl=1&quality=75"></div>
 
 12月25日圣诞节当天，在阿根廷查科省巴兰克拉斯（Barranqueras），暴风雨和强降雨引发水患，一名男子涉水走在路上。 （路透社）
 
@@ -3092,7 +3136,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 19:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6369e6a9dbfb9dce889fbeaf9ddfcfc0c0751194111f33dbb536768f0c8e83ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为唐吉诃德在新加坡的首家分店2017年在乌节路开业时的场景。 （《海峡时报》档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6369e6a9dbfb9dce889fbeaf9ddfcfc0c0751194111f33dbb536768f0c8e83ba?w=800&ssl=1&quality=75"></div><p align="center"><em>图为唐吉诃德在新加坡的首家分店2017年在乌节路开业时的场景。 （《海峡时报》档案照片）</em></p>
 
 九名中国公民因涉嫌利用非法获取的积分，在日本连锁折扣店唐吉诃德（Don Quijote）购买高价酒类及其他商品，星期六（12月26日）被日本警方逮捕。
 
@@ -3104,9 +3148,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 报道指，这九名嫌犯年龄介于20多岁至30多岁，居住在东京及邻近的埼玉县。调查人员相信，包括嫌犯在内，共有超过20人使用这些账户在东京和千叶县的逾30家门店购物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a64425bf8dd5db827c9f510e1df8759de5c7df54bca54d01310c33cefa616a2&q=75"></div><p align="center"><em>日本拟五年砸约30亿新元开发深海稀土 力拼2031年商业化生产</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a64425bf8dd5db827c9f510e1df8759de5c7df54bca54d01310c33cefa616a2?w=800&ssl=1&quality=75"></div><p align="center"><em>日本拟五年砸约30亿新元开发深海稀土 力拼2031年商业化生产</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=800&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
 
 泛太平洋在接到旗下门店报告后，于10月18日报警。警方通过闭路电视画面及其他途径锁定了嫌犯身份。
 
@@ -3118,7 +3162,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 18:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8770ab910a6f2c15c784aa2f7d8f53bde032b705aeb5f84b8b1485f476ad583%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>9月17日，在波兰波罗的海海域，由波兰国有能源企业ORLEN和加拿大电力公司Northland Power合资建设的海上风电场在如火如荼施工中。今年伊朗战争和俄乌战事推高各国能源支出，也促使各国加紧推进能源多元化，降低对化石燃料的依赖。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8770ab910a6f2c15c784aa2f7d8f53bde032b705aeb5f84b8b1485f476ad583?w=800&ssl=1&quality=75"></div><p align="center"><em>9月17日，在波兰波罗的海海域，由波兰国有能源企业ORLEN和加拿大电力公司Northland Power合资建设的海上风电场在如火如荼施工中。今年伊朗战争和俄乌战事推高各国能源支出，也促使各国加紧推进能源多元化，降低对化石燃料的依赖。 （路透社）</em></p>
 
 （伦敦讯）最新分析显示， 伊朗战争与乌克兰袭击俄罗斯炼油厂推高国际能源价格 ，今年全球原油、天然气和精炼燃料进口国的能源支出，比预期多出6800亿美元（约8830亿新元）。
 
@@ -3130,9 +3174,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 国际能源署（IEA）警告，今年油气与燃料供应遭受的冲击，程度远超1970年代的历次石油危机。在供应最吃紧时，全球石油日产量减少逾1600万桶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65244f5e5f3a0c07b4332134bd78741b1040d756c61c4d0081f1e88f81c8076d&q=75"></div><p align="center"><em>特朗普称格陵兰岛即将展开大规模油气及矿产勘探</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65244f5e5f3a0c07b4332134bd78741b1040d756c61c4d0081f1e88f81c8076d?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称格陵兰岛即将展开大规模油气及矿产勘探</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd283268fb7aa152742f2e34e293e2072b03aa962d8b242c1548be17cceae58a&q=75"></div><p align="center"><em>美国向中东部署更多爱国者系统保护油气设施</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd283268fb7aa152742f2e34e293e2072b03aa962d8b242c1548be17cceae58a?w=800&ssl=1&quality=75"></div><p align="center"><em>美国向中东部署更多爱国者系统保护油气设施</em></p>
 
 美伊战争 爆发之初，尽管伊朗封锁霍尔木兹海峡，但当时石油市场库存充足，加上国际能源署成员国同意释出4亿桶战略石油储备，一定程度上减轻了供应冲击。然而，到了9月和10月，能源进口国承受的压力最为显著。
 
@@ -3158,7 +3202,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 18:14｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34aaad9ab7eeb15ef285401c150c28a7ba1c5f6e31a45e8a0f030a6342706108%3Fo%3Dzbimg%26oloc%3Dse&q=55"></div><p align="center"><em>12月25日，查谟和克什米尔夏季首府斯利那加（Srinagar）的民众在雪中通勤。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/34aaad9ab7eeb15ef285401c150c28a7ba1c5f6e31a45e8a0f030a6342706108?w=800&ssl=1&quality=70"></div><p align="center"><em>12月25日，查谟和克什米尔夏季首府斯利那加（Srinagar）的民众在雪中通勤。 （法新社）</em></p>
 
 印度 控制的克什米尔地区发生雪崩，造成至少七人死亡。恶劣天气也导致喜马拉雅山区这个颇受欢迎的旅游胜地交通中断。
 
@@ -3170,9 +3214,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 阿卜杜拉下令官员优先清理被积雪封堵的道路，恢复水电供应，并确保受灾地区民众能够获得医疗服务和食物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff64e9019a475cf8f5e49a39f7f4c026ee7b48d7ef26bf3c91ea682e191123828&q=75"></div><p align="center"><em>印度尼泊尔暴雨洪灾造成70死 10人遭雪崩掩埋失踪</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f64e9019a475cf8f5e49a39f7f4c026ee7b48d7ef26bf3c91ea682e191123828?w=800&ssl=1&quality=75"></div><p align="center"><em>印度尼泊尔暴雨洪灾造成70死 10人遭雪崩掩埋失踪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4612718f21549f55c912c384d7a56eece2a4478398fdeacb9c1651625898239&q=75"></div><p align="center"><em>智利安第斯山脉雪崩 造成三死四伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4612718f21549f55c912c384d7a56eece2a4478398fdeacb9c1651625898239?w=800&ssl=1&quality=75"></div><p align="center"><em>智利安第斯山脉雪崩 造成三死四伤</em></p>
 
 12月和1月通常是克什米尔最寒冷的月份，喜马拉雅山高海拔地区此时往往被大雪覆盖。与此同时，冬季也是当地吸引游客的重要季节，来自印度各地的数十万名旅客会前往当地，欣赏银装素裹的雪景、体验冬季运动。
 
@@ -3186,7 +3230,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 自今年5月起肆虐刚果（金）的伊波拉疫情，至今已夺走超过7000人的性命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F286140f9c8364ec064264476977284f0715b8c61f9d6692cc71501552bee3429%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/286140f9c8364ec064264476977284f0715b8c61f9d6692cc71501552bee3429?w=800&ssl=1&quality=75"></div>
 
 12月24日，在刚果（金）北基伍省贝尼（Beni）的一处伊波拉治疗中心，一名身穿个人防护装备的刚果医护人员抱着一名戴着圣诞帽的孩童。 （路透社）
 
@@ -3208,7 +3252,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 17:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d1c55c7e9407971dcc847c2c9455bba9bb51b4f33d04ea66f994f443d298f68%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本研究团队今年2月曾利用探测船“地球号”，成功从水深约5600公尺的海底抽取约50公吨泥浆。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d1c55c7e9407971dcc847c2c9455bba9bb51b4f33d04ea66f994f443d298f68?w=800&ssl=1&quality=75"></div><p align="center"><em>日本研究团队今年2月曾利用探测船“地球号”，成功从水深约5600公尺的海底抽取约50公吨泥浆。 （路透社）</em></p>
 
 （东京综合讯） 日本 政府计划从2027年起的五年内，投入约3700亿日元（近30亿新元）开发南鸟岛近海的深海稀土资源，目标是在2031年启动商业化生产，以降低对中国稀土供应的依赖。
 
@@ -3220,9 +3264,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 今年2月，研究团队曾利用地球号， 成功从水深约5600公尺的海底抽取约50公吨泥浆。 分析证实这些泥浆含有高科技产品所需的稀土，但当局目前尚未公布稀土浓度和含量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf04309f5b4d3fb38eebf5b15367d21f1dc770fe370276752fde1b96d7b802ec&q=75"></div><p align="center"><em>日本据报稀土钇库存仅数月 中国称出口管制旨在制止再军事化</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af04309f5b4d3fb38eebf5b15367d21f1dc770fe370276752fde1b96d7b802ec?w=800&ssl=1&quality=75"></div><p align="center"><em>日本据报稀土钇库存仅数月 中国称出口管制旨在制止再军事化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561&q=75"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561?w=800&ssl=1&quality=75"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
 
 明年2月，研究团队将展开为期50天的海上试采作业，挑战每天从5600公尺深的海底抽取稀土泥浆，并测试后续脱水与精炼工序，为量产做准备。
 
@@ -3375,33 +3419,3 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 总理米舒斯京也在会见中发言。他表明，俄经济结构今年发生转变，与科研、数字技术和人工智能（AI）应用相关的高技术产业，在国家经济中所占比重已超过26%。
 
 標籤：俄罗斯、经济、普京、俄乌战争
-
-
----
-### 芬兰发现疑似俄罗斯军机侵闯领空
-
-*2026-12-26 09:16｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1fc17b22daf49790bc7e43b6a8b20a2fc8814f24ac96dd0082bf0e45ec7f3719?w=800&ssl=1&quality=75"></div><p align="center"><em>芬兰战斗机飞行员拍到的现场画面显示，当地时间12月23日，在芬兰中部皮赫蒂普达斯（Pihtipudas）东北约20公里处的哈武卡马基（Havukkamaki）地区，芬兰空军拦截一架疑似“无人飞行器”。 （路透社档案照片）</em></p>
-
-芬兰 当局说，发现一架疑似俄罗斯军机侵闯芬兰领空。
-
-法新社报道，芬兰国防部星期五（12月25日）报告，当天在芬兰湾南部城市波尔沃（Porvoo）附近检测到这架疑似俄罗斯军机。
-
-芬兰防长哈卡宁（Antti Hakkanen）在一份声明中说：“我们非常重视这一疑似侵犯领土的行为，并已立即展开调查。”
-
-芬兰战机本周早些时候击落一个不明飞行物，当局后来声称它很可能是一枚携带爆炸物的俄罗斯导弹，并就此事召见俄罗斯驻芬兰大使，要求莫斯科作出解释。
-
-芬兰总统斯图布星期五（25日）说，早前被击落的物体“极有可能是俄罗斯的Kh-101巡航导弹，且内部装有爆炸物”。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3101d899ce3ef75d65191dc035298803f404b0df25a27b57a2c06ea7b381b566?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌48小时节日停火结束 乌首都即遭空袭</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ede804d69804757faf3deddd12e7a2cea46b9e6ff1a50c6637f7fa34e0a750e0?w=800&ssl=1&quality=75"></div><p align="center"><em>普京视讯参与G20峰会为侵乌辩解 欧洲领导人要他结束战争</em></p>
-
-他形容此次事件“非常严重且罕见”，但“我们没有理由认为这是一起针对芬兰的蓄意行动”。
-
-北约秘书长吕特说，这是由俄对乌战争引发的“又一起危险事件”。欧盟外交与安全政策高级代表卡拉斯则谴责莫斯科的“鲁莽挑衅”行为。
-
-芬兰是乌克兰的坚定支持者，与俄罗斯拥有1340公里的边界线。赫尔辛基曾多次就俄罗斯无人机侵犯领空提出抗议，但此前都不涉及导弹。
-
-標籤：俄乌战争、芬兰、俄罗斯、军机

@@ -10,7 +10,7 @@ Levy, who killed two women and raped a third while on bail for other offences, w
 
 *2026-12-26 13:05*
 
-One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
+One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 
 
 ---
@@ -24,7 +24,7 @@ Finland's defence minister said it took the "suspected territorial violation" se
 ---
 ### Heavy rain and strong winds to disrupt Boxing Day plans
 
-*2026-12-26 10:09*
+*2026-12-26 14:29*
 
 After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
 
@@ -120,7 +120,7 @@ The attack, in the Lake Chad region, comes amid a resurgence of jihadist violenc
 ---
 ### Two men die in Christmas Day house fire
 
-*2026-12-26 11:48*
+*2026-12-26 14:16*
 
 Police and fire investigations are under way at a house on King Street in Gainsborough.
 
@@ -203,27 +203,3 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-21 22:01*
 
 50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
-
-
----
-### Why Donnarumma is struggling - and what Man City should do
-
-*2026-12-26 08:28*
-
-Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.
-
-
----
-### 'It felt like the backyard' - LeBron and Bronny make father-son history
-
-*2026-12-26 08:53*
-
-LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.
-
-
----
-### Bears seal play-off spot as Bills close in on AFC top seed
-
-*2026-12-26 10:13*
-
-The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.
