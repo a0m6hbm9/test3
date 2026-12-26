@@ -160,11 +160,27 @@ Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendepos
 
 
 ---
+### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
+
+*2026-12-26 07:33｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
+
+MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
+
+Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
+
+Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
+
+
+---
 ### Dua mangsa tersepit dalam kemalangan empat kenderaan di Lundu
 
 *2026-12-26 02:18｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg?w=1200&ssl=1&quality=75"></div>
 
 LUNDU, 26 Dis: Empat individu cedera dalam kemalangan jalan raya membabitkan empat kenderaan di Jalan Lundu-Sematan, Kampung Titi Akar, malam tadi.
 
@@ -183,22 +199,6 @@ Operasi menyelamat melibatkan lima anggota BBP Lundu dengan bantuan sebuah jente
 Pasukan bomba turut menjalankan kerja-kerja pembersihan sisa kemalangan di atas jalan raya bagi memastikan keadaan lokasi selamat.
 
 Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 malam.- TVS
-
-
----
-### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
-
-*2026-12-26 07:33｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2FPIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg&q=75"></div>
-
-KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
-
-MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
-
-Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
-
-Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
 
 
 ---

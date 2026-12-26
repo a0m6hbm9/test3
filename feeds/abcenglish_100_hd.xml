@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T22:08:50+00:00</updated>
+  <updated>2026-12-26T22:13:59+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020</id>
+    <title>A poetry workshop changed a lifetime of self-perception for Daniel J Townsend</title>
+    <updated>2026-12-26T22:13:59+00:00</updated>
+    <author>
+      <name>Clancy Balen</name>
+    </author>
+    <content type="html"><![CDATA[<p>Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020"/>
+    <summary>Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.</summary>
+    <category term="People With Disability"/>
+    <category term="Music"/>
+    <category term="Human Interest"/>
+    <category term="Disability Access"/>
+    <category term="Disabilities"/>
+    <published>2026-12-26T22:13:59+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716</id>
     <title>Sports power couple Mary Fowler and Nathan Cleary announce engagement</title>
@@ -369,16 +387,5 @@
     <summary>Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.</summary>
     <category term="Cricket"/>
     <published>2026-12-26T11:22:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256</id>
-    <title>Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire</title>
-    <updated>2026-12-26T10:56:53+00:00</updated>
-    <content type="html"><![CDATA[<p>One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"/>
-    <summary>One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-26T10:56:53+00:00</published>
   </entry>
 </feed>

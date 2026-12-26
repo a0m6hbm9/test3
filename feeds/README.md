@@ -151,7 +151,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬香港電台（RTHK）所有及公眾
 - 轉載條件 Reuse terms：香港電台為香港特區政府全資資助的公共廣播機構；本轉載註明出處 RTHK 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：香港電台（RTHK）由香港納稅人公帑全資資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 05:10 UTC
+- 最新文章時間 Latest article：2026-12-27 06:20 UTC
 - 訂閱 Subscribe：[XML 50篇](rthkch_50.xml)｜[MD 50篇](rthkch_50.md)｜[XML 50篇高清 HD](rthkch_50_hd.xml)｜[MD 50篇高清 HD](rthkch_50_hd.md)｜[XML 100篇](rthkch_100.xml)｜[MD 100篇](rthkch_100.md)｜[XML 100篇高清 HD](rthkch_100_hd.xml)｜[MD 100篇高清 HD](rthkch_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico" width="20" height="20"> RTHK English News (Hong Kong public broadcaster)
@@ -196,7 +196,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央通訊社（中央社 CNA）及公眾
 - 轉載條件 Reuse terms：中央社為台灣政府捐助成立的財團法人通訊社；須註明出處中央社並附原文連結。
 - 公帑資助聲明 Public-funding statement：中央社由台灣政府（公帑）捐助營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 05:44 UTC
+- 最新文章時間 Latest article：2026-12-27 06:14 UTC
 - 訂閱 Subscribe：[XML 50篇](cna_50.xml)｜[MD 50篇](cna_50.md)｜[XML 50篇高清 HD](cna_50_hd.xml)｜[MD 50篇高清 HD](cna_50_hd.md)｜[XML 100篇](cna_100.xml)｜[MD 100篇](cna_100.md)｜[XML 100篇高清 HD](cna_100_hd.xml)｜[MD 100篇高清 HD](cna_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico" width="20" height="20"> SBS 中文（澳洲特別廣播服務）
@@ -205,7 +205,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲特別廣播服務公司（SBS）及公眾
 - 轉載條件 Reuse terms：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS 中文並附原文連結。
 - 公帑資助聲明 Public-funding statement：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-26 13:54 UTC
+- 最新文章時間 Latest article：2026-12-27 09:20 UTC
 - 訂閱 Subscribe：[XML 50篇](sbschinese_50.xml)｜[MD 50篇](sbschinese_50.md)｜[XML 50篇高清 HD](sbschinese_50_hd.xml)｜[MD 50篇高清 HD](sbschinese_50_hd.md)｜[XML 100篇](sbschinese_100.xml)｜[MD 100篇](sbschinese_100.md)｜[XML 100篇高清 HD](sbschinese_100_hd.xml)｜[MD 100篇高清 HD](sbschinese_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico" width="20" height="20"> 德國之聲中文網 Deutsche Welle 中文
@@ -277,7 +277,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲特別廣播服務公司（SBS）及公眾
 - 轉載條件 Reuse terms：SBS 依澳洲《Special Broadcasting Service Act》由聯邦政府資助；須註明出處 SBS Cantonese 並附原文連結。
 - 公帑資助聲明 Public-funding statement：SBS 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-26 19:58 UTC
+- 最新文章時間 Latest article：2026-12-27 09:15 UTC
 - 訂閱 Subscribe：[XML 50篇](sbscantonese_50.xml)｜[MD 50篇](sbscantonese_50.md)｜[XML 50篇高清 HD](sbscantonese_50_hd.xml)｜[MD 50篇高清 HD](sbscantonese_50_hd.md)｜[XML 100篇](sbscantonese_100.xml)｜[MD 100篇](sbscantonese_100.md)｜[XML 100篇高清 HD](sbscantonese_100_hd.xml)｜[MD 100篇高清 HD](sbscantonese_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww3.nhk.or.jp.ico" width="20" height="20"> NHK World Radio Japan News（English）
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-26 22:08 UTC
+- 最新文章時間 Latest article：2026-12-26 22:13 UTC
 - 訂閱 Subscribe：[XML 50篇](abcenglish_50.xml)｜[MD 50篇](abcenglish_50.md)｜[XML 50篇高清 HD](abcenglish_50_hd.xml)｜[MD 50篇高清 HD](abcenglish_50_hd.md)｜[XML 100篇](abcenglish_100.xml)｜[MD 100篇](abcenglish_100.md)｜[XML 100篇高清 HD](abcenglish_100_hd.xml)｜[MD 100篇高清 HD](abcenglish_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -475,7 +475,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬白俄羅斯國家通訊社（BelTA）所有
 - 轉載條件 Reuse terms：BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-26 21:26 UTC
+- 最新文章時間 Latest article：2026-12-26 22:00 UTC
 - 訂閱 Subscribe：[XML 50篇](belta_50.xml)｜[MD 50篇](belta_50.md)｜[XML 50篇高清 HD](belta_50_hd.xml)｜[MD 50篇高清 HD](belta_50_hd.md)｜[XML 100篇](belta_100.xml)｜[MD 100篇](belta_100.md)｜[XML 100篇高清 HD](belta_100_hd.xml)｜[MD 100篇高清 HD](belta_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.trtzhongwen.com.ico" width="20" height="20"> TRT 中文（土耳其國家公共廣播電視公司）
@@ -574,7 +574,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬中央廣播電臺及公眾
 - 轉載條件 Reuse terms：Rti 由台灣政府捐助成立，屬國家對外廣播電臺；須註明出處 中央廣播電臺並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：中央廣播電臺由台灣政府公帑捐助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 05:58 UTC
+- 最新文章時間 Latest article：2026-12-27 06:38 UTC
 - 訂閱 Subscribe：[XML 50篇](rtinews_50.xml)｜[MD 50篇](rtinews_50.md)｜[XML 50篇高清 HD](rtinews_50_hd.xml)｜[MD 50篇高清 HD](rtinews_50_hd.md)｜[XML 100篇](rtinews_100.xml)｜[MD 100篇](rtinews_100.md)｜[XML 100篇高清 HD](rtinews_100_hd.xml)｜[MD 100篇高清 HD](rtinews_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.fhbs594.com.tw.ico" width="20" height="20"> 復興廣播電臺 FHBS（國防部政戰局）

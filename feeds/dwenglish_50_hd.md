@@ -1,4 +1,4 @@
-### Syrian mother and toddler daughter deported from Germany
+### Germany deports Syrian mother, child stuck at Munich Airport for weeks
 
 *2026-12-26 20:30*
 

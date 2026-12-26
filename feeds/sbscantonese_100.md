@@ -1,3 +1,11 @@
+### 【創業搵食GUIDE】2026職場大事回顧 哪些變化最影響打工仔？
+
+*2026-12-27 09:15*
+
+2026 年澳洲職場出現不少新變化。由勞工政策到招聘市場，哪些發展最值得關注？今集【創業搵食GUIDE】與你回顧。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 陳列 28 年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐
 
 *2026-12-26 19:58*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 17:19*
 
 雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？
-
-*2026-12-14 16:18*
-
-香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。 #sbsaudiopodcast #sbscantonese #cantonese

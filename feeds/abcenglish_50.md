@@ -1,3 +1,13 @@
+### A poetry workshop changed a lifetime of self-perception for Daniel J Townsend
+
+*2026-12-26 22:13｜Clancy Balen*
+
+Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.
+
+標籤：People With Disability、Music、Human Interest、Disability Access、Disabilities
+
+
+---
 ### Sports power couple Mary Fowler and Nathan Cleary announce engagement
 
 *2026-12-26 22:08｜Shannon Corvo*
@@ -235,13 +245,3 @@ The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more tha
 Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.
 
 標籤：Cricket
-
-
----
-### Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire
-
-*2026-12-26 10:56*
-
-One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
-
-標籤：Unrest, Conflict and War

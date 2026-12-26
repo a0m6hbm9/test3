@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-26T19:58:00+11:00</updated>
+  <updated>2026-12-27T09:15:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261227-career-kickstart-guide-dec-ep48/d87mv6e4j</id>
+    <title>【創業搵食GUIDE】2026職場大事回顧 哪些變化最影響打工仔？</title>
+    <updated>2026-12-27T09:15:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年澳洲職場出現不少新變化。由勞工政策到招聘市場，哪些發展最值得關注？今集【創業搵食GUIDE】與你回顧。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261227-career-kickstart-guide-dec-ep48/d87mv6e4j"/>
+    <summary><![CDATA[2026 年澳洲職場出現不少新變化。由勞工政策到招聘市場，哪些發展最值得關注？今集【創業搵食GUIDE】與你回顧。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-27T09:15:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/on-display-for-28-years-gallstones-become-a-christmas-tree-doctors-festive-reminder-dont-skip-breakfast/utjfiq8n4</id>
     <title>陳列 28 年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/one-year-after-hong-kong-witness-escaping-bondi-beach-terror-attack/ca6y4nl3h"/>
     <summary><![CDATA[雪梨邦迪海灘恐襲一周年，有案發時曾身在現場的港人，分享這一年來的感受。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-14T17:19:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb</id>
-    <title>【光影會客室】藝人劉佩玥及鄭家聲訪澳 如有三日假期如何安排？</title>
-    <updated>2026-12-14T16:18:00+11:00</updated>
-    <content type="html"><![CDATA[<p>香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/now-showing-moon-nelson/vcqjtlenb"/>
-    <summary><![CDATA[香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-14T16:18:00+11:00</published>
   </entry>
 </feed>

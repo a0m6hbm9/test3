@@ -74,6 +74,32 @@
 
 
 ---
+### 廈門中醫任衛生局長惹議　陳玉珍：別用政治眼光 - 政治
+
+*2026-12-25 18:55｜華視新聞網*
+
+廈門中醫任衛生局長惹議 陳玉珍：別用政治眼光
+
+金門縣長陳玉珍今(25)日就任，不過她任命的衛生局長張陽揚，中醫背景卻引發質疑！原來，張陽揚被揭露，他的學歷與執照全來自中國，依法台灣根本不予採認，如今卻要管理全金門的醫療體系！不過陳玉珍也批評，不該用政治眼光看待優秀金門子弟。但張陽揚還曾受訪高喊中國是祖國，加上中國學經歷，能否讓金門醫師們服氣，成為他的任內課題。
+
+金門縣長陳玉珍說：「恪遵國家法令。」金門縣長陳玉珍台上風光就任，底下小內閣各局處首長也就位，但其中陳玉珍任命的衛生局長張陽揚，背景卻受到質疑，金門縣衛生局長 張陽揚(2024/12/5)說：「然後當時就來到廈門大學念書嘛，中醫是源自於大陸，祖國大陸嘛。」
+
+高喊中國是「祖國」，張陽揚兩年前就以中醫師身分，接受中國官媒專訪，事實上他從高中之後就赴中國，先後取得中國廈門大學，中醫學士中醫內科學碩士，博士班讀的則是廣州中醫藥大學針灸推拿，曾在廈門長庚醫院擔任中醫師，也曾到內蒙古偏鄉義診。
+
+但台灣青年民主協會理事張育萌就質疑，單憑中國的中醫學歷，張陽揚沒有報考台灣中醫師國考的資格，更不用說看診，也就是說一個只有中國的中醫師執照，沒有台灣執業登記不能在台灣看診的人，在陳玉珍的同意之下，準備要管金門大大小小的診所，和金門的醫生、中醫師和牙醫師。
+
+翻開《兩岸人民關係條例》第22條，就明定醫療法所稱醫事人員相關的大陸地區高等學校學歷不予採認，事實上張陽揚自己受訪就曾這樣說，金門縣衛生局長 張陽揚說：「大家也知道就是法律跟會計，大陸我們這邊的學歷也是不承認，那於是我就想說，那不然既然都不承認嘛，那我就選一個，可以一邊跟人家交流，又可以發揮，就是可以治病救人的這種方式。」
+
+金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=1"></div>
+
+標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
+
+
+---
 ### 寒流冷到下週一探6度！　19縣市低溫　明晨-上午最凍 - 氣象
 
 *2026-12-26 12:20｜華視新聞網*
@@ -100,11 +126,11 @@
 
 雲林縣農業處副處長蔡耿宇說：「獼猴入侵，不要去餵食，不要去接觸，盡速通報在地公所及縣府農業處。」，猴群頻頻下山侵擾，甚至出現攻擊行為，如今更直接衝上大馬路逛大街，雲林縣農業處也提醒，民眾遇到猴群不要餵食，以免讓猴群養成依賴習慣，危及用路人安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109080.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109080.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116171.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116171.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116169.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116169.jpg"></div>
 
 標籤：猴子、雲林、馬路、闖
 
@@ -126,11 +152,11 @@
 
 技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110477.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116064.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116064.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/23/53/56/58/235356586a11cd2a8ba0c189de3db335.webp"></div>
 
 標籤：尾牙、獎金、紅包、技嘉、葉培城、華莎
 
@@ -150,11 +176,11 @@
 
 不只用創意貼文，拉近與民眾的距離，國防戰力持續升級，國防部長顧立雄昨(25)日親自前往空軍台東志航基地，視察對美採購的全新F-16V，戰機交機與換訓進度，砲聲隆隆氣勢磅礡，隨著即將跨年，國防部濃縮陸海空三軍，整年度的演訓影片，從趣味的注音密碼，到精實的建軍備戰，用實際行動向國人展現，「把台灣顧好」的決心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116194.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116194.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116193.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116193.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116191.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116191.jpg"></div>
 
 標籤：國軍、密碼、影片、注音
 
@@ -242,7 +268,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

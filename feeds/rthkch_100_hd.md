@@ -1,8 +1,20 @@
+### 截至上午5時30分天文台錄得最低9.4度　入冬以來最低紀錄
+
+*2026-12-27 06:20*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882958_1_20261227062330.jpg?w=1200&ssl=1&quality=75"></div>
+
+天文台說，強烈冬季季候風正影響廣東沿岸。（港台圖片）
+
+天文台表示，截至上午5時30分，錄得最低氣溫9.4度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。天文台預料，星期一早上輻射冷卻較明顯，天氣仍然寒冷。
+
+
+---
 ### 天文台料今早市區最低氣溫於9度左右　高地氣溫接近冰點
 
 *2026-12-27 05:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882957_1_20261227054946.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882957_1_20261227054946.jpg?w=1200&ssl=1&quality=75"></div>
 
 天文台提醒市民關顧長者及慢性病患者。（港台圖片）
 
@@ -14,6 +26,8 @@
 
 *2026-12-27 04:44*
 
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882956_1_20261227062239.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾根射入為侯城扳平的一球。（路透社）</em></p>
+
 英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
 
 
@@ -22,7 +36,7 @@
 
 *2026-12-27 04:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882955_1_20261227054822.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882955_1_20261227054822.jpg?w=1200&ssl=1&quality=75"></div>
 
 以色列指今次打擊的哈馬斯人員，策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。（路透社資料圖片）
 
@@ -34,7 +48,7 @@
 
 *2026-12-27 04:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882954_1_20261227054113.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882954_1_20261227054113.jpg?w=1200&ssl=1&quality=75"></div>
 
 美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。
 
@@ -44,7 +58,7 @@
 
 *2026-12-27 03:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882953_1_20261227053929.jpg&q=75"></div><p align="center"><em>天文台取消強烈季候風信號。（港台圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882953_1_20261227053929.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天文台取消強烈季候風信號。（港台圖片）</em></p>
 
 天文台在凌晨3時45分，取消強烈季候風信號。
 
@@ -54,7 +68,7 @@
 
 *2026-12-27 03:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882952_1_20261227032854.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882952_1_20261227032854.jpg?w=1200&ssl=1&quality=75"></div>
 
 聯邦航空局據報要求飛往邁阿密地區及周邊4座機場的國際航班，沿指定航線飛行。（法新社資料圖片）
 
@@ -66,7 +80,7 @@
 
 *2026-12-27 02:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882951_1_20261227023228.jpg&q=75"></div><p align="center"><em>新特蘭球員慶祝入球。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882951_1_20261227023228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新特蘭球員慶祝入球。（路透社）</em></p>
 
 英超比賽，新特蘭作客兩球淨勝愛華頓。 安古路在41分鐘協助客軍領先一球完上半場，隊友沙迪基在70分鐘射成2:0，比分維持至完場。 白禮頓亦作客取勝，4:0大破富咸。 軒素活在開波後6分鐘就為客軍先拔頭籌，他在50分鐘個人再下一城。隊友高斯杜拉斯在7分鐘之後，將分差擴大到三球。艾耶利在90分鐘埋齋。 熱刺主場一球小勝般尼茅夫，占士麥迪臣在上半場12分鐘，一箭定江山。葉士域治主場與賓福特互交白卷。阿士東維拉主場2:0擊敗列斯聯。
 
@@ -78,7 +92,7 @@
 
 昨晚在廣州舉行的中國乒乓球俱樂部超級聯賽總決賽男團四強賽，山東魏橋·向尚運動隊擊敗對手，晉級決賽後會在今日與上海地產集團隊爭奪本賽季乒超男團冠軍。 幫助山東魏橋晉級的王楚欽表示，希望明年展現一個充滿動力及嶄新的自己。 王楚欽說...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882950_1_20261227022938.jpg&q=75"></div><p align="center"><em>王楚欽在比賽中慶祝得分。（新華社）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882950_1_20261227022938.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>王楚欽在比賽中慶祝得分。（新華社）</em></p>
 
 昨晚在廣州舉行的中國乒乓球俱樂部超級聯賽總決賽男團四強賽，山東魏橋·向尚運動隊擊敗對手，晉級決賽後會在今日與上海地產集團隊爭奪本賽季乒超男團冠軍。 幫助山東魏橋晉級的王楚欽表示，希望明年展現一個充滿動力及嶄新的自己。 王楚欽說今年5月隨國乒男隊在倫敦世乒賽團體賽奪得男團冠軍後，自己一度有些鬆懈，覺得已經很累了，但作為一名中國乒乓球隊運動員，任何時候都應該有迎難而上、不斷向上的態度。
 
@@ -88,7 +102,7 @@
 
 *2026-12-27 01:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882949_1_20261227022754.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882949_1_20261227022754.jpg?w=1200&ssl=1&quality=75"></div>
 
 當地執法人員在場協助一名感到不適的女子。（路透社）
 
@@ -100,7 +114,7 @@
 
 *2026-12-27 00:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882948_1_20261227032457.jpg&q=75"></div><p align="center"><em>天文台提醒市民注意保暖。（港台圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882948_1_20261227032457.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天文台提醒市民注意保暖。（港台圖片）</em></p>
 
 天文台在發出特別天氣提示，指出受強烈冬季季候風影響，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。由於初時風勢頗大，空曠地方，特別是高地的風寒效應明顯，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。
 
@@ -1077,15 +1091,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882827_1_20261225142100.jpg&q=75"></div><p align="center"><em>阿根廷新增一宗漢坦病毒感染病例</em></p>
 
 阿根廷通報新增一宗漢坦病毒感染病例。 內烏肯省衛生部門表示，患者是一名年輕男子，本月19日出現發燒、呼吸困難、嘔吐、腹瀉和肌肉痛等病徵，22日入院，由於患者病情惡化，其後轉到省首府內烏肯市一間醫院繼續接受治療。 衛生部門正在調查患者的密切接觸者，目前有3人正在居家隔離，目前未有證據顯示患者與今年較早時「洪迪厄斯號」郵輪爆發的漢坦病毒疫情存在關連。
-
-
----
-### 韓國凌晨有兩艘船相撞導致重油洩漏　李在明指示全力防止污染擴散
-
-*2026-12-25 13:52*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882826_1_20261225135213.jpg&q=75"></div>
-
-事發在星期五凌晨，一艘化學品運輸船與一艘成品油運輸船，在全羅南道珍島郡海域相撞。（路透社）
-
-韓國西南部海域凌晨有兩艘船相撞，導致重油洩漏，事故中無人傷亡，總統李在明指示有關部門全力防止污染擴散。 韓國傳媒報道，事發在星期五凌晨，一艘化學品運輸船與一艘成品油運輸船，在全羅南道珍島郡海域相撞，導致成品油運輸船的油艙破損，艙內的重油洩漏，具體洩漏量仍在核實。 當地海警出動巡邏艦和清污船處理事件，但由於現場一帶風浪較大，清理油污工作面臨困難。

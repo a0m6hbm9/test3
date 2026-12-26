@@ -1,3 +1,11 @@
+### 【創業搵食GUIDE】2026職場大事回顧 哪些變化最影響打工仔？
+
+*2026-12-27 09:15*
+
+2026 年澳洲職場出現不少新變化。由勞工政策到招聘市場，哪些發展最值得關注？今集【創業搵食GUIDE】與你回顧。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 陳列 28 年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐
 
 *2026-12-26 19:58*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-20 07:00*
 
 海鮮鮮甜與番茄微酸互相融合，味道層次豐富，無論配搭意粉、麵包或白飯都十分適合。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【聖誕歌聲送祝福】華人歌手揭澳洲街頭表演規矩多
-
-*2026-12-19 13:17*
-
-聖誕將近，兩位活躍於雪梨的街頭表演者馬富平 (Jacky)、何可 (Kaye)，分享為何堅持透過歌聲，於佳節將歡樂與祝蝠傳遞大眾的 Busking 經驗，並揭露街頭表演時不守規矩，隨時可以被驅趕。 #sbsaudiopodcast #sbscantonese #cantonese

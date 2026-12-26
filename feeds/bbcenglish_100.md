@@ -14,14 +14,6 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 
 ---
-### Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
-
-*2026-12-26 13:05*
-
-His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
-
-
----
 ### Hezbollah's top military commander targeted in air strike, Israel says
 
 *2026-12-26 21:38*
@@ -38,11 +30,27 @@ The King's Christmas message remained a focal point of the day and was watched b
 
 
 ---
+### Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
+
+*2026-12-26 13:05*
+
+His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+
+
+---
 ### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
 
 *2026-12-26 21:21*
 
 UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+
+
+---
+### Rare 'wave clouds' captured along Antrim coast on Christmas Day
+
+*2026-12-26 13:18*
+
+The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
 
 
 ---
@@ -107,14 +115,6 @@ After the exceptionally mild Christmas Day, heavy rain and strong winds took hol
 *2026-12-26 00:00*
 
 The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
-
-
----
-### Rare 'wave clouds' captured along Antrim coast on Christmas Day
-
-*2026-12-26 13:18*
-
-The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
 
 
 ---
