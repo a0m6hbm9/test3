@@ -102,6 +102,14 @@ Emma Heming Willis says it would increase research into the condition that has t
 
 
 ---
+### Two men die in Christmas Day house fire
+
+*2026-12-26 10:52*
+
+Police and fire investigations are under way at a house on King Street in Gainsborough.
+
+
+---
 ### Japan's defence minister admits failures over soldier's death
 
 *2026-12-26 05:10*
@@ -131,14 +139,6 @@ This year's traditional Christmas message had a personal feel to it having been 
 *2026-12-26 03:50*
 
 At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
-
-
----
-### The Papers: 'The King and AI' and 'Cancer waiting time target missed'
-
-*2026-12-26 04:52*
-
-Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
 
 
 ---

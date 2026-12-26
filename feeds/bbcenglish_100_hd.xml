@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T10:13:49+00:00</updated>
+  <updated>2026-12-26T10:52:21+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -141,6 +141,16 @@
     <published>2026-12-25T21:01:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>
+    <title>Two men die in Christmas Day house fire</title>
+    <updated>2026-12-26T10:52:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Police and fire investigations are under way at a house on King Street in Gainsborough.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"/>
+    <summary>Police and fire investigations are under way at a house on King Street in Gainsborough.</summary>
+    <published>2026-12-26T10:52:21+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo</id>
     <title>Japan's defence minister admits failures over soldier's death</title>
     <updated>2026-12-26T05:10:00+00:00</updated>
@@ -179,16 +189,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
     <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
     <published>2026-12-26T03:50:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqe88n01xpn5o</id>
-    <title>The Papers: 'The King and AI' and 'Cancer waiting time target missed'</title>
-    <updated>2026-12-26T04:52:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqe88n01xpn5o"/>
-    <summary>Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.</summary>
-    <published>2026-12-26T04:52:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>

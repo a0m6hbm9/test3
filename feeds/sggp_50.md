@@ -186,7 +186,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 *2026-12-26 16:41*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
 
 据越通社报道，12月26日，国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式上发表讲话，建议马山等大型民营企业集团继续发挥带动国内企业共同发展的先锋作用，加大科技创新和数字化转型力度，为建设独立自主、深度融入国际经济的越南经济作出贡献。
 
@@ -444,7 +444,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 12月23日晚，圣诞星灯巡游系列庆祝活动开幕式在沙功那空府塔雷社区举行。傍晚，华灯初上，一辆辆装饰着各式星灯的花车沿社区主要街道缓缓行进。色彩斑斓的星灯与街道两旁的灯饰交相辉映，古朴的街区洋溢着浓郁的节日气息。笔者在现场看到，花车上的人们不时向沿街民众挥手致意，抛撒糖果和节日小礼物，沿途欢呼声此起彼伏。沿街的传统民居和历史建筑在各式星灯的映衬下流光溢彩。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/32491ceb-0efc-4696-be0e-bed8b7e3e8c1-zsite-480.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/32491ceb-0efc-4696-be0e-bed8b7e3e8c1-zsite-480.jpg?w=800&ssl=1&quality=75"></div>
 
 步行街上，特色美食、传统靛蓝染织品及各式手工艺品琳琅满目。游客还可亲手用竹条扎制星灯，体验当地传统手工技艺。
 
@@ -508,7 +508,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 ---
 ### 胡志明市近1900间住房产权证办理取得进展
 
-*2026-12-25 20:40｜更新：2026-12-26 11:57｜清闲*
+*2026-12-25 20:40｜清闲*
 
 12月25日，由胡志明市农业与环境厅厅长阮全胜担任组长的1645工作组与投资商举行会议，协助解决两项商业住宅项目办理产权证的困难。
 
@@ -826,7 +826,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 *2026-12-26 09:23*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 

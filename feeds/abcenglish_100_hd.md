@@ -1,3 +1,13 @@
+### Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire
+
+*2026-12-26 10:56*
+
+One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
+
+標籤：Unrest, Conflict and War
+
+
+---
 ### Telstra services being restored after mobile user issue
 
 *2026-12-26 08:37*
@@ -235,13 +245,3 @@ They aren't sniffing out drugs or weapons, but the target of these detection dog
 The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.
 
 標籤：Sailing、Sport
-
-
----
-### Rain plays spoilsport as Australia loses top-order wickets on Boxing Day
-
-*2026-12-25 22:51｜Chris De Silva and Henry Hanson*
-
-Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.
-
-標籤：Cricket、Sport

@@ -1,3 +1,33 @@
+### Far right in power: How Europe's parties compare to AfD
+
+*2026-12-26 10:58*
+
+The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?
+
+標籤：World
+
+
+---
+### Congo: Ebola outbreak death toll tops 7,000
+
+*2026-12-26 10:48*
+
+Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.
+
+標籤：News
+
+
+---
+### Germany news: Avalanche warnings in place in Bavarian Alps
+
+*2026-12-26 10:47*
+
+Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic ouput. DW has the latest.
+
+標籤：Germany
+
+
+---
 ### Sudan: Rival armies clash near Ethiopian border, both claim victory
 
 *2026-12-26 10:10*
@@ -163,36 +193,6 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 *2026-12-25 10:03*
 
 The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.
-
-標籤：News
-
-
----
-### Trump doesn't rule out US military action against Cuba
-
-*2026-12-25 04:29*
-
-Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.
-
-標籤：News
-
-
----
-### Libya reopens Tripoli airport after 12-year closure due to conflict
-
-*2026-12-25 00:37*
-
-The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.
-
-標籤：News
-
-
----
-### Storms spark US holiday travel chaos
-
-*2026-12-24 21:31*
-
-Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.
 
 標籤：News
 

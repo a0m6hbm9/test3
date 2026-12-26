@@ -1,3 +1,81 @@
+### 伊拉克代表团据报赴德黑兰 谈油轮遇袭与武装管控
+
+*2026-12-26 19:03｜8world*
+
+摘要：伊拉克高级代表团抵达德黑兰，磋商近期油轮遇袭及亲伊朗武装武器纳入国家管控等问题。
+
+伊拉克称，近日逾10艘油轮在南部外海遭袭；总理扎伊迪本周已下令成立委员会调查。
+
+扎伊迪面对美国要求解除亲伊朗武装、遏制伊朗影响力的压力，巴格达与德黑兰关系趋紧。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_190302.png?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克海军。（图：法新社）</em></p>
+
+伊拉克一个高级代表团抵达伊朗首都德黑兰，就近期一连串油轮遇袭事件，以及伊拉克政府推动亲伊朗武装组织的武器纳入国家管控等问题举行磋商。
+
+伊拉克安全部门消息人士今天向《法新社》透露这个消息。
+
+报道指出，伊拉克总理扎伊迪（Ali al-Zaidi）正面对美国施压，要求解除这些武装组织的武装，并遏制伊朗在伊拉克的影响力，导致巴格达与德黑兰的关系趋于紧张。
+
+伊拉克政府表示，近日已有超过十艘油轮在伊拉克南部外海遭到袭击。
+
+尽管伊朗并未宣称对这些袭击负责，但自今年2月中东战争爆发以来，伊朗已在霍尔木兹海峡及周边海域攻击多艘船只。
+
+扎伊迪这个星期下令成立委员会，跟进调查油轮遇袭事件。
+
+標籤：伊拉克、伊朗、Iraq、Iran
+
+
+---
+### 网安专业人才难求 有业者服务需求激增六倍
+
+*2026-12-26 18:50｜8world*
+
+摘要：网络安全事件近期频传，本地网安公司的工作量大增，有业者的服务需求过去三个月激增六倍，员工总工时也增加了35%。
+
+我国网安专业人才从2020年的约6200人增至去年超过1万人，但资深人才仍供不应求。去年估计有670个要求具备三年以上工作经验的网安职位空缺。
+
+随着人工智能驱动的网络攻击日趋复杂，业者面对招聘专业人才的挑战，并预计明年网安服务需求将进一步增加。各行各业的员工也应掌握基本网安知识。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/261221-top10-l10-cybersecurity.png?w=800&ssl=1&quality=75"></div><p align="center"><em>261221-top10-l10-cybersecurity</em></p>
+
+网安事件频传，有公司服务需求激增六倍，但专业人才难求。
+
+网安事件频传，有公司服务需求激增六倍，但专业人才难求。
+
+网络安全事件近期频传，本地网安公司的工作量大增，有公司的服务需求过去三个月激增六倍，员工总工时也增加了35%。
+
+随着利用人工智能发动的网络攻击日趋复杂，要找到具备相关技能的专业人才仍是一大挑战。
+
+网安公司CyberSafe过去平均每月处理一两起网安事件，但过去一个星期，每天接获的个案就多达七到九起。
+
+公司总裁古尔巴尼（Dave Gurbani）说：“我们一直在招聘人才，但也必须同步建设基础设施，利用攻击者同样能够使用的人工智能工具，来抵御这些威胁。”
+
+政府本月22日发布的《新加坡公共部门绩效检讨报告》显示，我国网安专业人才人数平均每年增加10%，从2020年的约6200人，增至去年超过1万人。
+
+我国每年也通过高等学府和职业转换计划，为网安领域输送770到1030名新进人员。
+
+尽管如此，经验丰富的网安专业人才仍供不应求。去年估计有670个网安职位空缺，要求应聘者具备三年以上的工作经验。
+
+有业者表示，要聘请具备相关技能和经验的人才并不容易，培养能够应对新型网络攻击的专业人才也需要时间。
+
+恩士迅（NCS）首席执行长刘连万说，数码取证、事件应对和威胁搜寻等领域的专业技能至关重要，而具备这些技能的人才往往需要在短时间内提供协助。
+
+他说：“我担心的是，如果发生大量网安事件，我们是否有足够具备这些技能的人才。”
+
+业者预计，明年对网安服务的需求将进一步增加。除了各机构须加强自身的网络防御能力，各行各业的员工也应掌握基本网安知识，善用线上资源和人工智能工具提升技能。
+
+標籤：网络安全、网络服务、人才、cybersecurity、Artificial Intelligence、data breach、资料外泄
+
+
+---
 ### 开学在即理发店预约增多 印刷业者加紧印制教材
 
 *2026-12-26 17:43｜曾琬瑜*
@@ -12,13 +90,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimage_-_2026-12-26t174927.784.jpeg%3Fitok%3D-Km92PNV&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/image_-_2026-12-26t174927.784.jpeg?w=800&ssl=1&quality=75"></div>
 
 位于乌节路的Be Salon发廊也观察到，近期前来理发的学生有所增加，不过由于不少顾客习惯提前规划，理发需求相对分散。（图：曾琬瑜）
 
 新学年即将开始，不少家长陆续带孩子理发。受访理发业者指出，过去两个星期，理发的学生人数有所增加，预计开学前一个星期将迎来高峰期。 印刷业者也赶着印制教材，为新学年做准备。有印刷业者指出，接到更多来自补习中心的订单，这个月同上个月相比，增加约一成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_173829.png%3Fitok%3DqoRp3Eed&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_173829.png?w=800&ssl=1&quality=75"></div>
 
 位于武吉知马购物中心excelprint solutions印刷店，12月份的整体印刷订单比11月份增加约一成，补习中心主要印制新学年的课程表、练习簿、测验卷和参考答案等，部分教材的印刷量可达数千份。（图：曾琬瑜）
 
@@ -46,7 +124,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimg_6394.jpg%3Fitok%3D2yn81R6u&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/img_6394.jpg?w=800&ssl=1&quality=75"></div>
 
 邻里商店陈列各式各样的新春饰品。五金店Y.Y.House指“金蒜”颇受欢迎，寓意“年年有钱算”。（图：黄秋怡）
 
@@ -54,7 +132,7 @@
 
 记者今早（26日）走访位于芽笼的沈氏坊巴刹与熟食中心，远远就能看到高挂的大红灯笼，走近还能闻到阵阵牛油香。圣诞节才刚过，这里已洋溢着浓浓的年味。 循着香气来到老字号汉发糕饼屋（Hung Huat Cakes and Pastries），只见黄梨挞、青豆饼和榴梿球等各式年饼已摆上货架。业者已推出约30种年饼，并陆续接到顾客的订单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimg_6382.jpg%3Fitok%3DJFe7mp-l&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/img_6382.jpg?w=800&ssl=1&quality=75"></div>
 
 沈伟杰手握2027新春系列的新产品——榴梿球。（图：黄秋怡）
 
@@ -62,7 +140,7 @@
 
 同样赶在圣诞节前开卖年货的，还有位于饼店对面的童年装饰店（Childhood Toys & Festival Decoration Shop）。圣诞帽还没收起，红包封、灯笼和各式新春饰品已陆续登场，两个佳节的装饰品同场争艳。 老板黄敦平说，店家从12月中旬就开始售卖新年装饰品，这种提早迎接农历新年的做法已持续多年。 他一般会提前半年订货，如果两个佳节相隔较近，就会同时售卖圣诞商品和新年饰品。 “这样的安排也方便顾客一次过买齐两个佳节的装饰品，等家里大扫除后，就能直接换上新春装饰。” 黄敦平观察到，今年12月的买气比去年同期略逊，不过，购买新年饰品的顾客当中，约七成使用邻里购物券付款。 他说：“印象深刻的是一名30多岁的女顾客，一次购买价值两三百元的商品，单是红包就花了100多元。她一开始问我可不可以用邻里购物券，我说可以，她就把所有邻里购物券都用光。” 黄敦平认为，随着购物券使用期限临近，加上使用购物券无需自掏现金，一些顾客也更舍得消费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fchildhood_toys.png%3Fitok%3DOBkDG3YK&q=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/childhood_toys.png?w=800&ssl=1&quality=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
 
 在大巴窑一带，不少邻里商家也已摆出年货，吸引民众上门挑选。 五金店Y.Y. Household早在12月初就开始售卖新年饰品。店员洪键颂说，不少顾客希望有更多款式可供选择，因此店家每年都会提早备货。目前约六至七成顾客是来购买年货的。 达人面包店（Baker Talent）则从12月22日开始售卖年饼，比往年更早。 店员吴声娇坦言，提早开卖是为了争取更多生意。 “行情不好，要早一点。” 虽然一些顾客认为现在办年货还太早，但也有人趁着促销，一次买下七八罐年饼。 除了邻里小店，超市也从圣诞前夕开始陆续将各式年饼摆上货架。 有受访民众表示，趁年货刚上市，款式齐全，看到心仪的新年饰品就会考虑买下，以免日后商品售罄，想买也买不到。 也有民众乐见圣诞与新春的热闹氛围交织，认为商家提早摆出年货，更添逛街的乐趣。 “现在有佳节气氛，大家都喜欢出来逛逛，是最好的时节。”
 
@@ -84,7 +162,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_3.png%3Fitok%3DZ3PAfoVm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_3.png?w=800&ssl=1&quality=75"></div>
 
 马来西亚新山关卡今早（26日）因自动通关系统故障，人龙一度延伸至马路。（图：KK、danny7jebatt）
 
@@ -100,7 +178,7 @@
 
 梁先生表示，队伍一度完全没有移动，恢复移动后，情况也相当混乱。大概近一小时后，他才通过自动通关系统过了关卡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_2.png%3Fitok%3D582qTLrL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_2.png?w=800&ssl=1&quality=75"></div>
 
 马来西亚新山关卡今早（26日）自动通关系统故障，出现人龙。（图：受访者提供）
 
@@ -118,7 +196,7 @@
 
 她说，早上11点过后，关卡大楼内外都挤满了人。所幸她排到的人工柜台处理速度较快，在早上11点半过后顺利通关。当时，自动通关闸门也已恢复运作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_at_5.35.06_pm.png%3Fitok%3DaLGd5_P1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_at_5.35.06_pm.png?w=800&ssl=1&quality=75"></div>
 
 新加坡旅客李先生早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客，决定调头返回。（图：李先生）
 
@@ -158,7 +236,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_171715.png%3Fitok%3DZf_qF6y6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_171715.png?w=800&ssl=1&quality=75"></div>
 
 2026年12月26日，印孟口岸加强安保，据报孟加拉前总理哈西娜拟下周返孟。（图：路透社/Adnan Abidi）
 
@@ -188,7 +266,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--Vsek9DJB--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F11%2F29%2Fw_0.jpg%3Fitok%3Dn_cK8pO1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--Vsek9DJB--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/11/29/w_0.jpg?w=800&ssl=1&quality=75"></div>
 
 SpaceX疑似已在我国设立办公室。（图：路透社）
 
@@ -196,17 +274,17 @@ SpaceX疑似已在我国设立办公室。（图：路透社）
 
 《8视界新闻网》查询发现，截至今天（26日），SpaceX在公司官网和职业社交平台LinkedIn上各刊登了20则工作地点设在我国的招聘启事，涉及人工智能工程、销售、客户服务和市场营销等领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_163210_0.png%3Fitok%3D4HCyMC3Q&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_163210_0.png?w=800&ssl=1&quality=75"></div>
 
 SpaceX官网发布了20个工作地点设在我国的招聘信息。（图：SpaceX官网）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_165907.png%3Fitok%3DWsCASbm4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_165907.png?w=800&ssl=1&quality=75"></div>
 
 SpaceX在招聘信息中要求应聘者必须在SpaceX的新加坡办公室到岗办公。（图：SpaceX官网）
 
 LinkedIn页面显示，多则招聘启事是在过去两个星期内发布或重新发布的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_163229.png%3Fitok%3DLdHzuED_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_163229.png?w=800&ssl=1&quality=75"></div>
 
 SpaceX在LinkedIn发布招聘信息。（图：LinkedIn/SpaceX）
 
@@ -214,23 +292,23 @@ SpaceX在LinkedIn发布招聘信息。（图：LinkedIn/SpaceX）
 
 其中一人本月8日发文表示，他在新办公室正式开幕的前一天到访，并同公司部分员工见面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_163145.png%3Fitok%3DNdmZtzeb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_163145.png?w=800&ssl=1&quality=75"></div>
 
 一人表示在新办公室正式开幕的前一天到访。（图：X/@leapinghong)
 
 另一名人士也分享了到访办公室的照片。SpaceX旗下人工智能业务亚太及日本区现场工程主管Robin Yoong本月10日在有关帖文下留言：“很高兴能在办公室与你们见面，感谢你们到访！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_163110_0.png%3Fitok%3Dz8QtW6Z-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_163110_0.png?w=800&ssl=1&quality=75"></div>
 
 另一名人士也在X上分享自己到访SpaceX新加坡新办公室的经历。(图：X/@jackminong）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_163122.png%3Fitok%3DL2goAU_v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_163122.png?w=800&ssl=1&quality=75"></div>
 
 SpaceX旗下人工智能业务亚太及日本区现场工程主管Robin Yoong在帖文下的留言。（图：X/@jackminong）
 
 Robin Yoong在X的个人简介中，也将所在地列为新加坡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_163132.png%3Fitok%3DNBtfW-_6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_163132.png?w=800&ssl=1&quality=75"></div>
 
 Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
@@ -252,7 +330,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Findia.jpg%3Fitok%3DdZ1vAOnU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/india.jpg?w=800&ssl=1&quality=75"></div>
 
 在新加坡因危险驾驶巴士而遭警方击毙的男子，证实来自印度坦贾武尔。（图：ETV Bharat）
 
@@ -286,7 +364,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_165051.png%3Fitok%3DG_9DZAqy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_165051.png?w=800&ssl=1&quality=75"></div>
 
 俄军在胜利日阅兵典礼上展示俄制的S-400防空导弹系统。（图：路透社）
 
@@ -320,7 +398,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-26%2520161713.png%3Fitok%3DXsV2ZdpR&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-26%20161713.png?w=800&ssl=1&quality=70"></div>
 
 克什米尔地区遭遇强降雪和雪崩等恶劣天气，导致至少七死多伤。（图：法新社/Habib NAQASH）
 
@@ -352,7 +430,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fcongo.jpg%3Fitok%3Dk2nixoJW&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/congo.jpg?w=800&ssl=1&quality=75"></div>
 
 刚果民主共和国首都金沙萨暴雨成灾，洪水冲毁道路及房屋。（图：法新社）
 
@@ -386,7 +464,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国新疆维吾尔自治区首府乌鲁木齐出现中东呼吸综合征（MERS）病例，再度引发人们对这种疾病的关注。
 
@@ -410,44 +488,6 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 
 ---
-### 马国自动通关系统瘫痪约两小时 已恢复正常运作
-
-*2026-12-26 14:42｜8world*
-
-摘要：马来西亚移民局自动通关系统26日上午故障约2小时后恢复运作。
-
-故障波及全国移民关卡，柔佛受影响关卡自动通关闸门一度无法使用。
-
-当局开放人工柜台疏导人潮，预计约1小时清散滞留旅客；故障原因和受影响人数待确认。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fborder.jpg%3Fitok%3DZpZblsRI&q=75"></div>
-
-马国自动通关系统一度瘫痪，大批旅客在关卡排队等候通关。（图：新海峡时报）
-
-马来西亚移民局自动通关系统在发生故障约两个小时后 ，已恢复正常运作，预计当局需要约一个小时疏散滞留的旅客。
-
-马国媒体《新海峡时报》（NST）报道，今天（26日）上午发生的关卡技术故障，波及马国全国各地的移民关卡。
-
-柔佛州公共工程、交通、基础设施及通讯委员会主席莫哈末法兹里（Mohamad Fazli Mohamad Salleh）证实，目前包括MyBorderPass二维码通关系统在内的自动通关系统已恢复运作。
-
-这起于上午9点40分通报的系统故障，导致柔佛州受影响关卡的所有自动通关闸门无法使用。
-
-马国边境管制与保护机构较早前已开放人工柜台，疏导旅客人潮。
-
-此次事故再次引发外界对马国移民通关系统稳定性的担忧，尤其是每天承载大量通勤人潮的新马两个陆路关卡。
-
-过去两年，马国多个主要入境关卡曾多次发生类似技术故障。
-
-系统故障的原因及受影响的旅客人数仍有待确认。
-
-標籤：border、马来西亚、关卡、技术故障、恢复运作
-
-
----
 ### 兀兰关卡出境交通拥堵 前往新山需至少两个小时
 
 *2026-12-26 12:31｜8world*
@@ -464,7 +504,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwoodlands_causeway.jpg%3Fitok%3D5rwQK-Fs&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/woodlands_causeway.jpg?w=800&ssl=1&quality=75"></div>
 
 新柔长堤12月26日中午交通情况。(图：陆路交通管理One Motoring网站)
 
@@ -496,7 +536,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4211.jpg%3Fitok%3DCJ4oDP-K&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4211.jpg?w=800&ssl=1&quality=75"></div>
 
 交通部长萧振祥出席三个新地铁站的启用仪式。（图：亚洲新闻台/Lim Li Ting）
 
@@ -510,13 +550,13 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4269.jpg%3Fitok%3D9RQHCfyr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4269.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4266.jpg%3Fitok%3DXMsnRewT&q=75"></div><p align="center"><em>双溪勿洛站。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4266.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>双溪勿洛站。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3919.jpg%3Fitok%3DAFwh_ZgK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_3919.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3893.jpg%3Fitok%3DXSn3J6ay&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_3893.jpg?w=800&ssl=1&quality=75"></div>
 
 靠近双溪勿洛地铁站的勿洛熟食中心，在地铁站启用第一天，迎来大批食客。有摊主表示，这个周末的生意特别好。 一名摊主说：“生意多70%了，那时候还没通车我的生意很差，差50%到60%吧。今天很好、很热闹、很开心。” 也有摊主指出：“现在很热闹，毕竟是第一天通车，生意到底会如何，日久见真章，现在还可以。”
 
@@ -598,7 +638,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_hero_image_0.jpg%3Fitok%3D7TraO-lx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_hero_image_0.jpg?w=800&ssl=1&quality=75"></div>
 
 骆建佑在社媒上透露自己即将再次当爸。（图：Instagram/lohkeanyew）
 
@@ -610,7 +650,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 这则贴文附上骆建佑与家人在马来西亚槟城欢度圣诞的照片和视频。在其中一段视频中，他与太太和孩子，站在圣诞树前的暗色轮廓，而太太的孕肚已相当明显。骆建佑在贴文中并未透露，二宝的预产期是何时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=1"></div>
 
 骆建佑太太的孕肚已相当明显。（图：Instagram/lohkeanyew）
 
@@ -638,7 +678,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Ftpe%2520accident%2520edited.jpg%3Fitok%3DiLImmeml&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/tpe%20accident%20edited.jpg?w=800&ssl=1&quality=75"></div>
 
 涉事德士的车头严重损毁，有拖车到场处理。（图：TikTok/Desiree Oh）
 
@@ -700,7 +740,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F929969418_1608659714640679_8281940498410875647_n.png%3Fitok%3DauKgnXQm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/929969418_1608659714640679_8281940498410875647_n.png?w=800&ssl=1&quality=75"></div>
 
 安微尼亚山医院。（图：Facebook/安微尼亚山医院）
 
@@ -716,41 +756,41 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 
 ---
-### 空军佳节坚守岗位 出动直升机救援海上病患
+### 马国自动通关系统瘫痪约两小时 已恢复正常运作
 
-*2026-12-26 09:23｜8world*
+*2026-12-26 14:42｜8world*
 
-摘要：我国空军部队今早（26日）出动直升机，救援海上病患。
+摘要：马来西亚移民局自动通关系统26日上午故障约2小时后恢复运作。
 
-“救援10号”H225M中型直升机前往海上一艘船只，将急需医疗救治的病患安全送往新加坡中央医院。
+故障波及全国移民关卡，柔佛受影响关卡自动通关闸门一度无法使用。
 
-空军部队祝愿病患早日康复，并向参与救援的空军人员和医疗团队致敬。
+当局开放人工柜台疏导人潮，预计约1小时清散滞留旅客；故障原因和受影响人数待确认。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F984036592_1466139278965652_3965568971852820272_n.jpeg%3Fitok%3DylTkqzBr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/border.jpg?w=800&ssl=1&quality=75"></div>
 
-新加坡空军部队今早（26日）出动直升机，将一名病患紧急送院。（图：Facebook/新加坡空军部队）
+马国自动通关系统一度瘫痪，大批旅客在关卡排队等候通关。（图：新海峡时报）
 
-佳节期间坚守岗位，我国空军部队今早（26日）出动直升机，将一名在海上船只上急需医疗救治的病患紧急送院。
+马来西亚移民局自动通关系统在发生故障约两个小时后 ，已恢复正常运作，预计当局需要约一个小时疏散滞留的旅客。
 
-新加坡空军部队通过Facebook发贴文说，对于那些坚守岗位的人来说，圣诞节有些不一样。
+马国媒体《新海峡时报》（NST）报道，今天（26日）上午发生的关卡技术故障，波及马国全国各地的移民关卡。
 
-“当我们许多人正同亲朋好友共度清晨时光时，我们的‘救援10号’机组人员却在空中执行任务。”
+柔佛州公共工程、交通、基础设施及通讯委员会主席莫哈末法兹里（Mohamad Fazli Mohamad Salleh）证实，目前包括MyBorderPass二维码通关系统在内的自动通关系统已恢复运作。
 
-部队今早出动了“救援10号”（Rescue 10）H225M中型直升机，前往海上的一艘船只展开救援行动。
+这起于上午9点40分通报的系统故障，导致柔佛州受影响关卡的所有自动通关闸门无法使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F935476562_2237157973500077_7960518922561069059_n.jpeg%3Fitok%3Djkqxh5iK&q=75"></div>
+马国边境管制与保护机构较早前已开放人工柜台，疏导旅客人潮。
 
-机组人员随后安全地将这名病患送往新加坡中央医院接受进一步治疗。
+此次事故再次引发外界对马国移民通关系统稳定性的担忧，尤其是每天承载大量通勤人潮的新马两个陆路关卡。
 
-空军部队祝愿病患早日康复，并向参与救援行动的空军人员和医疗团队致敬。
+过去两年，马国多个主要入境关卡曾多次发生类似技术故障。
 
-空军部队也表示，无论昼夜，无论风雨，部队始终严阵以待，随时准备在关键时刻采取行动。
+系统故障的原因及受影响的旅客人数仍有待确认。
 
-標籤：新加坡空军部队、Republic of Singapore Air Force、RSAF、Rescue 10、救援10号
+標籤：border、马来西亚、关卡、技术故障、恢复运作
 
 
 ---
@@ -768,7 +808,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_7.png%3Fitok%3DuPCUqgOH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_7.png?w=800&ssl=1&quality=75"></div>
 
 马国移民通关系统严重故障，全国关卡大排长龙。（图：Facebook@Yisiang Lee，Facebook@Toh Yew Lye）
 
@@ -876,7 +916,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012_0.png%3Fitok%3DWBDJN1tg&q=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
 
 适逢圣诞假期，不少游客前往马来西亚云顶高原度假，导致缆车站人潮拥挤。有游客申诉，排队等候长达三小时仍无法搭上缆车，最终因双脚疲累而放弃。
 
@@ -908,7 +948,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fistock-2249443361.jpg%3Fitok%3D6kKMcK6j&q=60"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/istock-2249443361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 印度尼西亚苏拉威西地区发生5.5级地震。
 
@@ -1196,7 +1236,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_2.png%3Fitok%3Dg8008Zbz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_2.png?w=800&ssl=1&quality=75"></div>
 
 美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
 
@@ -1315,36 +1355,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 美国今年原本预计迎来20年来最繁忙的航空旅游旺季，本月21日到27日期间安排了超过30万5000趟航班。受风暴影响，美国多家航空公司已豁免更改航班的手续费。
 
 標籤：winter storm、冬季风暴、强风暴雨、大雪、航班延误
-
-
----
-### 普京签署总统令 明年将征兵28.6万人
-
-*2026-12-26 08:18｜8world*
-
-摘要：普京签署总统令，俄罗斯明年将征召28万6000名公民义务参军，年比增2万5000人。
-
-这将是俄罗斯近十年来第二高征兵规模，仅低于去年的29万5000人。
-
-俄罗斯称扩大征兵是应对更广泛安全压力；防长称今年逾40万人签约入伍。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F22%2F7.jpg%3Fitok%3DgtRFpoZ7&q=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
-
-俄罗斯总统普京签署总统令，明年将征召28万6000名公民义务参军，比今年增加2万5000人，增幅达一成。
-
-美国福克斯新闻引述《莫斯科时报》的报道说，普京下令俄罗斯各级政府和征兵委员会，根据今年开始实施的全年征兵制度，完成征兵目标。
-
-明年的征兵人数将是俄罗斯近十年来第二高，仅次于去年的29万5000人。俄罗斯在2022年2月入侵乌克兰之前，每年征召大约26万人入伍。
-
-俄罗斯官员曾表示，扩大征兵规模是为了应对更广泛的安全压力，包括在靠近芬兰的地区增设军事单位。
-
-另一方面，俄罗斯国防部长别洛乌索夫（Andrei Belousov）本月中透露，今年有超过40万人签约入伍。不过，俄罗斯独立媒体估计，今年首十个月签约入伍的人数同比减少约11%。
-
-標籤：普京 Putin、乌克兰危机、乌克兰、俄罗斯、Ukraine、Russia
 
 
 ---
@@ -2348,7 +2358,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 事实上，徐若瑄14岁便因家庭因素开始赚钱养家，从小养成分配金钱的习惯。她也将自己比喻为一棵圣诞树，外表看似坚强、不轻易倒下，但仍需要家人及工作团队的陪伴与支持，让人生更加丰富，不再孤单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu_2.jpg%3Fitok%3DSun5IpO3&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu_2.jpg%3Fitok%3DSun5IpO3&q=1"></div>
 
 除了分享感情观，徐若瑄也谈及与儿子的相处点滴。她坦言，过去曾因儿子总是将脾气、不耐烦及不开心的一面留给自己而感到挫折，直到后来读到一篇文章，才逐渐转换心态。
 
@@ -2928,7 +2938,7 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png?w=800&ssl=1&quality=70"></div><p align="center"><em>（图：商家提供）</em></p>
 
 澳门猪扒包吃得多，但用Champion Bolo Bun的菠萝包来夹新加坡煮炒的咖啡排骨，你试过没？位于Tan Boon Liat Building的餐厅Cloudfields，配合农历新年与本地烘焙品牌Champion Bolo Bun联手，推出限定新品 “Coffee Meets Bolo” ，从2027年1月11日至2月28日独家开卖，售价 $28 。
 
@@ -3216,7 +3226,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -3254,7 +3264,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
@@ -3290,7 +3300,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=800&ssl=1&quality=70"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -3344,7 +3354,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 

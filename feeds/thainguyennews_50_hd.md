@@ -268,6 +268,38 @@
 
 
 ---
+### 在加速施工进度的工程上
+
+*2026-11-07 16:19｜Đăng Thái*
+
+2026年年末几个月，太原的交通及基础设施工程正在加速施工，利用天气的有利条件完成工作量。与此同时，各地方和投资业主都集中解决困难阻碍，加快公共投资资金的拨付，为促进经济增长做出贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F28f90f77-bde2-42af-a56b-3aca91601cfc_ba-be-na-hang-2.jpg&q=75"></div>
+
+北件——三海湖与宣光省那杭联接线路正在紧张完成剩余的项目。
+
+在北件 —— 三海湖与宣光省那杭联接的线路上，各承包商正在紧张完成剩余的项目。该项目的总投资金额为 3 万 717 0 多 亿越盾；从 37 号公里 到此路段的终点目前的施工量已达合同价值的 80% 以上。投资业主奋斗将按计划完成该工程。 北边交通和农业工程投资建设项目管理处副处长 - 阮孟长先生，表示： 在下段时间，将经常鼓励承包商并举办会议，以让各单位做好准备工作，对于在恶劣天气条件下施工的项目，将优先进行施工。
+
+在对从 37 号 国道通往甜瑞乡 武震 村文化馆的线路的升级改造项目中，目前施工量已达合同的 65% 。在土地平面阻碍解决之后，承包商正在调动最大的人力和机械设备，力争在今年完工，提前 5 个月完成计划。
+
+“我们的人力约有 40-50 人、设备齐全。到目前为止，我们基本上已完成了沟渠的施工部分。现在是完成地面的阶段。” - 施工单位代表 - 阮文兴先生，分享。
+
+今年， 甜瑞乡 收到公共投资资金的分摊为 249 0 亿越盾。截至目前，资金拨付率达 80% 以上 。 该 地方正在继续督促各投资业主、承包商，力整在年内完成资金拨付的计划。 太原省、甜瑞乡人委会副乡长 - 阮曰台先生，强调： 当各单位收到资金时就按每周、每月进行检查及评估进度，特别关注征地拆迁工作，为当地各项目服务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-11-03%2F4107bbda-443a-4b3c-99b5-f237867b11f4_ba-be-na-hang.jpg&q=75"></div>
+
+各省级机关单位及92个乡坊已有了资金拨付的保证书。
+
+据太原省财政厅的信息，截至目前，各省级机关单位及 92 个乡坊已有了资金拨付的保证书。各乡坊的平均资金拨付率达 60% 以上 。然而，因征地拆迁、投资手续、材料价格及施工条件等方面的困难阻碍，一些项目的进度仍然受到影响。
+
+“对于那些资金拨付率低、没有资金使用需求或无法完全使用资金分摊计划的项目，需要及时提出调整，将资金转向能快速拨付资金、并有着资金补充需求的项目的建议。” - 太原省财政厅副厅长 - 阮芳花女士，表示。
+
+年末剩余的时间不多，提出的要求就是要坚决解决每一个瓶颈阻碍、加快施工进度、验收并对已完成的工程量进行结算。这是太原奋斗完成公共投资资金 的 拨付计划的 100% ，发挥各工程项目的效益，推动经济增长创造动力的一个重要的措施。
+
+標籤：公共投资资金、投资业主、经济增长、投资手续
+
+
+---
 ### 太原省的招商引资工作的亮点
 
 *2026-10-24 13:54｜Đăng Thái*
@@ -626,7 +658,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，太原省委常委会委员、省人委会副省长阮氏鸾已与由日-越经济交流中心经理上田义明教授为团长的工作团，就茶叶及其产品的生产、加工和发展领域的合作机会主持了工作会谈。出席此会谈的有本省一些有关部门单位的领导人、茶叶企业及合作社的代表，等。
 
-<div align="center"><img src="https://i0.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/1_20260617120441_copy_20260617124914_20260619142922.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2F1_20260617120441_copy_20260617124914_20260619142922.webp&q=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2Fthai-nguyen_20260328172521_20260610172644.webp&q=75"></div><p align="center"><em>与企业联结，太原推动增长</em></p>
 
@@ -844,7 +876,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fimages%2F2026-09-04%2Fc590e776-3991-42d4-889c-d49d7ecabdfe_701d4ec0-ede3-40d8-bfb3-6f1a019997ec-anh-chinh-sua-1787836323872.jpg&q=75"></div><p align="center"><em>发展太原茶业的战略性技术产品</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/1_20260617120441_copy_20260617124914_20260619142922.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2F1_20260617120441_copy_20260617124914_20260619142922.webp&q=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2Ffbdab6f5-e428-4273-a7b6-97c8bc7f5307_che-thai1.jpg&q=75"></div><p align="center"><em>激活茶叶行业的数字化转型任务。</em></p>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T10:10:00+00:00</updated>
+  <updated>2026-12-26T10:58:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,39 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf</id>
+    <title>Far right in power: How Europe's parties compare to AfD</title>
+    <updated>2026-12-26T10:58:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?
+</p>]]></content>
+    <link href="https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?</summary>
+    <category term="World"/>
+    <published>2026-12-26T10:58:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf</id>
+    <title>Congo: Ebola outbreak death toll tops 7,000</title>
+    <updated>2026-12-26T10:48:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.
+</p>]]></content>
+    <link href="https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.</summary>
+    <category term="News"/>
+    <published>2026-12-26T10:48:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Avalanche warnings in place in Bavarian Alps</title>
+    <updated>2026-12-26T10:47:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic ouput. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic ouput. DW has the latest.</summary>
+    <category term="Germany"/>
+    <published>2026-12-26T10:47:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf</id>
     <title>Sudan: Rival armies clash near Ethiopian border, both claim victory</title>
@@ -196,39 +229,6 @@
     <summary>The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.</summary>
     <category term="News"/>
     <published>2026-12-25T10:03:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf</id>
-    <title>Trump doesn't rule out US military action against Cuba</title>
-    <updated>2026-12-25T04:29:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.
-</p>]]></content>
-    <link href="https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.</summary>
-    <category term="News"/>
-    <published>2026-12-25T04:29:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf</id>
-    <title>Libya reopens Tripoli airport after 12-year closure due to conflict</title>
-    <updated>2026-12-25T00:37:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.
-</p>]]></content>
-    <link href="https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.</summary>
-    <category term="News"/>
-    <published>2026-12-25T00:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf</id>
-    <title>Storms spark US holiday travel chaos</title>
-    <updated>2026-12-24T21:31:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.
-</p>]]></content>
-    <link href="https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.</summary>
-    <category term="News"/>
-    <published>2026-12-24T21:31:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf</id>

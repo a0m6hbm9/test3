@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T08:37:57+00:00</updated>
+  <updated>2026-12-26T10:56:53+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256</id>
+    <title>Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire</title>
+    <updated>2026-12-26T10:56:53+00:00</updated>
+    <content type="html"><![CDATA[<p>One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"/>
+    <summary>One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-26T10:56:53+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190</id>
     <title>Telstra services being restored after mobile user issue</title>
@@ -351,20 +362,5 @@
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-25T22:52:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Rain plays spoilsport as Australia loses top-order wickets on Boxing Day</title>
-    <updated>2026-12-25T22:51:52+00:00</updated>
-    <author>
-      <name>Chris De Silva and Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
-    <summary>Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-25T22:51:52+00:00</published>
   </entry>
 </feed>

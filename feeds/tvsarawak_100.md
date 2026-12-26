@@ -138,30 +138,6 @@
 
 
 ---
-### Mayat mangsa bot karam di Wallace Bay ditemukan
-
-*2026-12-25 10:57｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T171903.983.jpg?w=800&ssl=1&quality=75"></div>
-
-TAWAU, 25 Dis: Mayat lelaki yang dilaporkan hilang selepas bot nelayan karam di perairan Wallace Bay, Pulau Sebatik, semalam ditemukan di kawasan bakau pesisir Sungai Gagasan, petang tadi.
-
-Mangsa, Syed Mohd Idrus Syed Umar Ali, 37, ditemukan pasukan penyelamat pada pukul 1.48 petang ketika air surut.
-
-Maritime Rescue Sub Centre (MRSC) Kota Kinabalu dalam kenyataan hari ini memaklumkan mayat mangsa dibawa ke Jeti Gunasama APMM-PPM sebelum diserahkan kepada polis untuk tindakan lanjut.
-
-“Ahli keluarga mangsa turut berada di lokasi bagi proses pengecaman dan mengesahkan identiti mangsa yang dicari,” menurut kenyataan itu.
-
-Dalam kejadian kira-kira pukul 4.10 pagi semalam, bot nelayan berkenaan dilaporkan karam dipukul ombak ketika dalam perjalanan pulang selepas menangkap ikan.
-
-Operasi mencari dan menyelamat (CARILAMAT) yang memasuki hari kedua hari ini meliputi kawasan seluas 47 batu nautika persegi menerusi pencarian di laut dan pemantauan udara.
-
-Sebanyak enam aset laut dan sebuah helikopter Pasukan Gerakan Udara (PGU) polis digerakkan dalam operasi bersepadu membabitkan Maritim Malaysia, Pasukan Polis Marin (PPM), Jabatan Bomba dan Penyelamat Malaysia (JBPM) serta Angkatan Pertahanan Awam (APM) dengan bantuan komuniti maritim setempat.
-
-Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat mangsa. – TVS
-
-
----
 ### 2027 akan jadi tahun paling berjaya buat AS - Trump
 
 *2026-12-25 11:51｜Bernama*
@@ -259,6 +235,28 @@ Beliau berkata operasi SAR yang masih giat dijalankan bagi mengesan mangsa mengg
 Yusof berkata kes itu disiasat oleh Pegawai Penyiasat yang juga Ketua Polis Balai Kuala Sedili SM Mohamad Aizat Ahmad.
 
 Orang ramai yang mempunyai maklumat berkaitan diminta menghubungi Pusat Kawalan Daerah IPD Kota Tinggi di talian 07-8837222 atau pegawai penyiasat kes di talian 018-2464667. -TVS
+
+
+---
+### Kakitangan TH selamatkan RM2.59 juta simpanan pendeposit daripada penipuan
+
+*2026-12-25 23:52｜Lukman Mohd Amin*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KL-TH-SIMPANAN.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Tindakan pantas dan proaktif 18 kakitangan Lembaga Tabung Haji (TH) daripada lapan cawangan di seluruh negara berjaya menyelamatkan wang simpanan pendeposit berjumlah RM2.59 juta daripada menjadi sasaran penipuan.
+
+Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama), Dr Zulkifli Hasan berkata, kejayaan itu mendapat pengiktirafan Polis Diraja Malaysia (PDRM) menerusi pemberian sijil penghargaan kepada kakitangan terbabit.
+
+“18 kakitangan TH ini diberikan sijil penghargaan daripada Pengarah Jabatan Siasatan Jenayah Komersial (JSJK) PDRM sebagai pengiktirafan terhadap usaha dan kepekaan mereka melindungi wang simpanan pendeposit.
+
+“Setinggi tahniah dan syabas kepada semua kakitangan TH yang terlibat,” katanya menerusi hantaran di media sosial hari ini.
+
+Menurut laporan, antara kes penipuan yang berjaya digagalkan ialan melibatkan seorang wanita warga emas di Kuala Terengganu yang hampir kehilangan keseluruhan wang simpanannya berjumlah RM1.19 juta selepas diperdaya individu yang menyamar sebagai pegawai polis.
+
+Dalam satu lagi kes di Sungai Petani, kakitangan TH berjaya menyelamatkan wang simpanan seorang wanita warga emas berjumlah RM300,000 selepas mengesan transaksi mencurigakan serta mengambil inisiatif menghubungi ahli keluarga mangsa.
+
+Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendeposit berjumlah RM790,000 di Bukit Mertajam serta masing-masing RM90,000 di Alor Setar dan Sandakan. – TVS
 
 
 ---
@@ -408,6 +406,30 @@ Orang ramai yang mempunyai maklumat berkaitan diminta menghubungi Pusat Kawalan 
 
 
 ---
+### Mayat mangsa bot karam di Wallace Bay ditemukan
+
+*2026-12-25 10:57｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T171903.983.jpg?w=800&ssl=1&quality=75"></div>
+
+TAWAU, 25 Dis: Mayat lelaki yang dilaporkan hilang selepas bot nelayan karam di perairan Wallace Bay, Pulau Sebatik, semalam ditemukan di kawasan bakau pesisir Sungai Gagasan, petang tadi.
+
+Mangsa, Syed Mohd Idrus Syed Umar Ali, 37, ditemukan pasukan penyelamat pada pukul 1.48 petang ketika air surut.
+
+Maritime Rescue Sub Centre (MRSC) Kota Kinabalu dalam kenyataan hari ini memaklumkan mayat mangsa dibawa ke Jeti Gunasama APMM-PPM sebelum diserahkan kepada polis untuk tindakan lanjut.
+
+“Ahli keluarga mangsa turut berada di lokasi bagi proses pengecaman dan mengesahkan identiti mangsa yang dicari,” menurut kenyataan itu.
+
+Dalam kejadian kira-kira pukul 4.10 pagi semalam, bot nelayan berkenaan dilaporkan karam dipukul ombak ketika dalam perjalanan pulang selepas menangkap ikan.
+
+Operasi mencari dan menyelamat (CARILAMAT) yang memasuki hari kedua hari ini meliputi kawasan seluas 47 batu nautika persegi menerusi pencarian di laut dan pemantauan udara.
+
+Sebanyak enam aset laut dan sebuah helikopter Pasukan Gerakan Udara (PGU) polis digerakkan dalam operasi bersepadu membabitkan Maritim Malaysia, Pasukan Polis Marin (PPM), Jabatan Bomba dan Penyelamat Malaysia (JBPM) serta Angkatan Pertahanan Awam (APM) dengan bantuan komuniti maritim setempat.
+
+Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat mangsa. – TVS
+
+
+---
 ### 安华：仍获128名国会议员支持 无需解散国会
 
 *2026-12-25 09:06｜Mui Chin Tay*
@@ -466,7 +488,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
 
 （美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
@@ -488,7 +510,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:46｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
 
 （吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
 
@@ -512,7 +534,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T175358.059.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
 
 （吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
 
