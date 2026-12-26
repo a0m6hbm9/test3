@@ -1896,15 +1896,15 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1950,15 +1950,15 @@ quangcaohoavan09@gmail.com;
 
 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -2738,35 +2738,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 胡志明市全面提升海洋海岛医疗服务能力
-
-*2026-12-25 10:17｜更新：2026-12-25 10:17｜成安*
-
-12月25日，胡志明市卫生厅表示，目前全市卫生部门正逐步缩小医疗服务接近性的差距，以让海洋海岛地区群众享有日益优质的医疗保健服务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2Fanh-mot-ca-phau-thuat-cua-cac-bac-si-benh-vien-binh-dan-tai-dac-khu-con-dao-5414.jpg&q=75"></div><p align="center"><em>平民医院医生在昆岛特区开展一台外科手术。（图：陈绒）</em></p>
-
-胡志明市卫生厅厅长曾志尚副教授、博士、医生表示，在行政区划合并后的新发展空间下，除大力建设高精尖专业医疗中心外，全市还高度重视提升海洋海岛区域的医疗服务供给能力。这不仅是医疗专业发展的必然要求，更有助于保障城市各区域之间医疗保健服务的接近性公平。
-
-由于地理位置远离陆地，昆岛特区在组织开展诊疗工作方面面临诸多挑战，尤其是在应对急危重症、需要深度专科干预的病例时困难尤为突出。自2027年1月1日起，昆岛军民医医疗中心将正式成为115人民医院第二分院。这是全面提升昆岛医疗水平的关键一步，为当地居民及广大游客在特区内即可就近享受到更高品质的医疗服务开辟了崭新渠道。
-
-此前，自2026年10月起，胡志明市卫生厅已指派黎文盛医院对盛安乡卫生站实施全面辅助工作。此举具体落实了“医院联动基层医师站”的方针政策，充分发挥大型医院的专业技术优势，切实巩固并提高基层医疗机构运行质量，特别是针对地理位置偏远、条件艰苦地区的医疗保障能力。
-
-辅助工作不仅局限于选派医生轮流驻点坐诊，还全面涵盖当地医护人员培训、医疗技术转移、院前急救能力提升、慢性病规范管理、远程医疗会诊以及必要时的转诊联动协调等多方面内容。
-
-在黎文盛医院专业技术辅助下，盛安乡医疗站已获投资重建并达到国家标准，为在海岛乡当地拓展和提升医疗保健服务品质创造了有利条件。与此同时，全市卫生部门正积极筹备投入使用专用海上急救船，着力破解海岛乡病患转运至陆地过程中的交通瓶颈，切实保障亟需及时抢救的急危重症患者生命安全。
-
-標籤：胡志明市、市卫生厅、曾志尚副教授、博士、医生、派黎文盛医院、海洋海岛地区、医疗服务、昆岛军民医医疗中心、115人民医院第二分院
-
-
----
 ### 加强渔船管理 防范非法捕捞行为
 
 *2026-12-25 16:16*
 
 据越通社报道，2026年，越南岘港市采取多项有力措施，推动现代渔业建设与打击非法、不报告和不受管制（IUU）捕捞工作相结合。目前，该市共有渔船4045艘；其中，船长15米及以上渔船已100%完成船位监控设备（VMS）安装，全部渔船均按规定完成标识喷涂、编号登记、发放捕捞许可证，并将信息录入越南国家渔业数据库（Vnfishbase）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2Fda-nang-gan-ket-voi-ngu-dan-trong-no-luc-go-bo-the-vang-iuu-9243932-6656.jpeg&q=75"></div><p align="center"><em>职能力量向渔民提供有关打击IUU不来的信息。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/da-nang-gan-ket-voi-ngu-dan-trong-no-luc-go-bo-the-vang-iuu-9243932-6656.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>职能力量向渔民提供有关打击IUU不来的信息。</em></p>
 
 岘港市升安社QNa-94628 TS号渔船船东兼船长黄文泰表示，每次出海前，所有渔船都必须到边防检查站办理手续，提交捕捞许可证、船舶技术安全证书和船员名单后方可出海。他认为，遵守相关规定、迈向可持续捕捞并推动解除IUU“黄牌”警告，已成为当地渔民的自觉行动。
 
@@ -2786,7 +2764,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 通过与1022热线联动的“情义快速响应小组”模式，已协助1748个家庭在家办理去世登记摘录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fda-ho-tro-nguoi-dan-lam-thu-tuc-khai-tu-tai-nha-2856png-49.jpg&q=75"></div><p align="center"><em>该模式旨在协助民众在家办理死亡登记手续。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/da-ho-tro-nguoi-dan-lam-thu-tuc-khai-tu-tai-nha-2856png-49.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>该模式旨在协助民众在家办理死亡登记手续。图：胡志明市公安</em></p>
 
 12月25日，胡志明市公安通报了与1022热线联动的“情义快速响应小组”模式实施成果。该模式协助民众在家办理死亡登记手续。
 
@@ -2840,7 +2818,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月24日下午，胡志明市市委宣教处与胡志明市文体厅配合举行新闻发布会，通报胡志明市经济社会相关情况。发布会由胡志明市市委宣教处副主任曾友锋、胡志明市文体厅副厅长阮玉回共同主持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg&q=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
 
 胡志明市公安厅社会秩序行政管理警察科副科长胡氏领上校表示，情义快速响应小组通过连接1022热线，协助民众在家办理死亡登记，是行政改革工作与“民运巧手”运动相结合的转折点，推动服务模式从等待民众前来提交卷宗，转向主动上门服务。
 
@@ -2866,7 +2844,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据越通社报道，近日，嘉莱省民众兴致勃勃地前往观赏位于归仁西坊“NNC回收园”内的一棵由3500多个各类方便面包装袋编织、拼接而成的圣诞树。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-gia-lai-y-nghia-cay-thong-noel-duoc-tet-noi-bang-hon-3500-vo-my-tom-cac-loai-9241798-5225.jpg&q=75"></div><p align="center"><em>这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-gia-lai-y-nghia-cay-thong-noel-duoc-tet-noi-bang-hon-3500-vo-my-tom-cac-loai-9241798-5225.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。图自越通社</em></p>
 
 阮娥残疾人辅助分会会长阮氏清娥表示，这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。在此期间，大家齐心协力将废弃方便面包装袋收集到园内，进行分类并用104根塑料绳将包装袋编织、连接起来。最终成品是一棵从地面到树顶高逾6米、底座直径超过2米的圣诞树。
 
@@ -2884,7 +2862,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月24日，广义省芒登乡人委会表示，职能部门近日成功救出一名在游览玉礼山时于森林中迷路的外国女游客。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fdu-khach-sggp-647jpg-5006.jpg&q=75"></div><p align="center"><em>职能力量找到女游客。图：芒登乡人委会</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/du-khach-sggp-647jpg-5006.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>职能力量找到女游客。图：芒登乡人委会</em></p>
 
 据悉，这名女游客（1977年出生）于12月23日上午开始行程，骑摩托车前往芒登乡昆图朗村，随后将摩托车停放在吊桥附近，继续徒步上山。途中，她误入德克乡辖区的森林区域。由于地形险峻，无法辨认出口方向，女游客将自己的定位发送给朋友，请求协助。
 
@@ -2895,3 +2873,29 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 12月23日约17时45分，搜寻人员在德克乡462林区发现并接近这名女游客。当日约18时30分，女游客被安全带出森林，并被送往医院检查身体，之后返回住宿地点。
 
 標籤：芒登森林、外国女游客、迷路获救、广义省、芒登乡人委会、玉礼山、昆图朗村、德克乡、广义省林检分局、西贡解放日报
+
+
+---
+### 金瓯机场完成升级改造后迎来首批航班
+
+*2026-12-24 17:34*
+
+12月24日上午，越南航空港总公司与越南航空公司及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-cang-hang-khong-ca-mau-don-nhung-chuyen-bay-dau-tien-sau-nang-cap-mo-rong-9243035-1529.jpg&q=75"></div><p align="center"><em>金瓯机场完成升级改造后迎来首批航班。图自越通社</em></p>
+
+据越通社报道，12月24日上午，越南航空港总公司（ACV）与越南航空公司（Vietnam Airlines）及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
+
+历经一年多施工后，总投资超过2.39万亿元的金瓯机场扩建升级项目自2026年12月24日起正式竣工并恢复运营，标志着当地航空交通基础设施取得重要突破，有助于金瓯省破除互联互通障碍，满足人民出行需求，为经济社会发展注入新动力。
+
+越南航空港总公司副总经理陈英羽在首航欢迎仪式上表示，金瓯机场在全省乃至九龙江平原的交通体系中占据重要地位，有助于将越南最南端地区与全国各经济、文化和旅游中心紧密相连。
+
+当天上午，金瓯机场连续迎来了三家航空公司的首航航班，包括越南航空公司从胡志明市飞往金瓯的首航航班、越南服务航空公司（VASCO）从胡志明市飞往金瓯的首航航班，以及越凤凰航空（VietPhoenixAir）从首都河内飞往金瓯的首航航班。
+
+在2026年12月24日至31日期间，金瓯—胡志明市往返航线执行每周4班，其中3班由空客A321执飞，1班由ATR72执飞。自2027年1月1日起，将增至每日2班，1班使用空客A321机型执飞和1班使用ATR72机型执飞。开航初期单程票价为85万元起（含税费）。
+
+将载客量更大的机型投入商业运营将大幅缩短出行时间，同时拓展“地角”地区与全国各大经济中心之间的客货运输能力。
+
+金瓯省人委会副主席吴武升表示，金瓯机场今日恢复运营并举行首航欢迎仪式是推介当地形象、潜力与优势的良好契机，为全省吸引资金投向可再生能源、工业区基础设施、旅游、海港服务及物流等领域创造了有利条件。
+
+標籤：金瓯机场、升级改造、首批航班、越南航空港总公司（ACV）、越南航空公司（Vietnam Airlines）、金瓯省人委会、陈英羽、越南服务航空公司（VASCO）、越凤凰航空（VietPhoenixAir）、空客A321

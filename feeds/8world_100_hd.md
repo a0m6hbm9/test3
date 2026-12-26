@@ -1,3 +1,75 @@
+### 俄乌首轮圣诞节停火结束 基辅随即传出爆炸声
+
+*2026-12-26 07:43｜8world*
+
+俄罗斯和乌克兰首轮为期48小时的圣诞节停火结束，乌克兰首都基辅随即传出爆炸声。法新社记者报道，基辅在停火结束后约一个小时，响起俄罗斯导弹来袭的警报，随后传出至少两声爆炸声。停火期间，双方发动的大规模袭击明显减少，但仍互相指责对方违反停火协议。乌克兰表示，俄军在停火期间发动的袭击，造成顿涅茨克地区两人死亡。俄方则指乌方违反协议3000多次。俄罗斯总统普京则表示，停火协议总体上得以维持，虽然期间出现了一些违反行为，但并不严重。根据美国斡旋达成的协议，俄乌双方将在元旦和明年1月的东正教圣诞节期间，再分别停火48小时。美国总统特朗普的女婿兼特使库什纳在X社交平台发文，感谢各方为维持节日停火所作出的努力，并希望这几天的和平能成为更长久和平的开端。
+
+摘要：俄乌首轮48小时圣诞节停火结束后，基辅约一小时内响起导弹警报，并传出至少两声爆炸。
+
+停火期间大规模袭击明显减少，但双方互指违约；乌方称顿涅茨克两人死亡，俄方称乌方违约逾3000次。
+
+普京称停火总体维持；按美国斡旋协议，双方将在元旦和明年1月东正教圣诞节再各停火48小时。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012_0.png?w=1200&ssl=1&quality=75"></div>
+
+俄罗斯和乌克兰首轮停火结束，基辅随即传出爆炸声。（图：法新社）
+
+俄罗斯和乌克兰首轮为期48小时的圣诞节停火结束，乌克兰首都基辅随即传出爆炸声。
+
+法新社记者报道，基辅在停火结束后约一个小时，响起俄罗斯导弹来袭的警报，随后传出至少两声爆炸声。
+
+停火期间，双方发动的大规模袭击明显减少，但仍互相指责对方违反停火协议。
+
+乌克兰表示，俄军在停火期间发动的袭击，造成顿涅茨克地区两人死亡。俄方则指乌方违反协议3000多次。
+
+俄罗斯总统普京则表示，停火协议总体上得以维持，虽然期间出现了一些违反行为，但并不严重。
+
+根据美国斡旋达成的协议，俄乌双方将在元旦和明年1月的东正教圣诞节期间，再分别停火48小时。
+
+美国总统特朗普的女婿兼特使库什纳在X社交平台发文，感谢各方为维持节日停火所作出的努力，并希望这几天的和平能成为更长久和平的开端。
+
+標籤：乌克兰危机、乌克兰、俄罗斯、Ukraine、Russia、圣诞节、停火
+
+
+---
+### 以色列和巴西在圣诞节期间遭遇异常高温天气
+
+*2026-12-26 07:04｜8world*
+
+以色列和巴西在圣诞节期间遭遇异常高温天气。法新社报道，以色列特拉维夫（Tel Aviv）过去几天的气温一度达到摄氏30度，创下至少100年来同期最高纪录。耶路撒冷昨天（25日）的气温也达到24.7度，破20年来的同期纪录。以色列气象部门表示，全国各地的气温比往年同期平均水平高出8到11度，异常高温是气候变化和厄尔尼诺现象所致。在巴西，里约热内卢昨天（25日）中午的气温高达36.7度，当地连续三天处于最高级别的高温警戒状态，有超过4000人因为可能同高温有关的健康问题接受治疗。当局已设立数十个避暑站，为民众提供遮阳场所和饮用水。巴西人口最多的城市圣保罗，前天（24日）的气温也达到36.2度，创下三年来的新高。当局预计，高温天气将在明天（27日）开始缓解，但在这之前，气温仍可能创新高。世界气象组织本月初指出，这一轮厄尔尼诺现象是1950年有现代观测纪录以来最强的一次。
+
+摘要：以色列和巴西圣诞期间遭遇异常高温，多地气温刷新同期或近年纪录。
+
+特拉维夫气温一度达30度，创至少百年来同期最高；以色列气象部门指全国气温高出往年同期8到11度。
+
+里约热内卢25日达36.7度，逾4000人因疑似高温相关健康问题求医；当局设避暑站供遮阳和饮水。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162150.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴西遭热浪侵袭。（图：路透社）</em></p>
+
+以色列和巴西在圣诞节期间遭遇异常高温天气。
+
+法新社报道，以色列特拉维夫（Tel Aviv）过去几天的气温一度达到摄氏30度，创下至少100年来同期最高纪录。耶路撒冷昨天（25日）的气温也达到24.7度，破20年来的同期纪录。
+
+以色列气象部门表示，全国各地的气温比往年同期平均水平高出8到11度，异常高温是气候变化和厄尔尼诺现象所致。
+
+在巴西，里约热内卢昨天（25日）中午的气温高达36.7度，当地连续三天处于最高级别的高温警戒状态，有超过4000人因为可能同高温有关的健康问题接受治疗。当局已设立数十个避暑站，为民众提供遮阳场所和饮用水。
+
+巴西人口最多的城市圣保罗，前天（24日）的气温也达到36.2度，创下三年来的新高。当局预计，高温天气将在明天（27日）开始缓解，但在这之前，气温仍可能创新高。
+
+世界气象组织本月初指出，这一轮厄尔尼诺现象是1950年有现代观测纪录以来最强的一次。
+
+標籤：以色列、巴西、圣诞节、高温天气、Israel、heatwave
+
+
+---
 ### 日本政府系统遭到网络攻击 约30万人信息或外泄
 
 *2026-12-26 06:59｜8world*
@@ -14,7 +86,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F15%2Fistock-945430836.jpg%3Fitok%3DnVLPOReo&q=75"></div><p align="center"><em>日本东京。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/15/istock-945430836.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本东京。（图：iStock）</em></p>
 
 日本政府网上服务平台遭到网络攻击，大约30万人的个人资料可能外泄。
 
@@ -46,7 +118,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012.png%3Fitok%3DBvJEpUD3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012.png?w=1200&ssl=1&quality=75"></div>
 
 意大利支付服务集团Nexi。（图：路透社）
 
@@ -382,60 +454,6 @@ TikTok用户Captain DongDong – SG这个月中发布了一段视频，以一首
 
 
 ---
-### 反对兴建大型数据中心 东京居民入禀法院叫停工程
-
-*2026-12-25 22:16｜8world*
-
-摘要：日本东京昭岛市8名居民起诉普洛斯日本公司，要求叫停大型数据中心和物流设施工程。
-
-居民指项目将兴建3个物流中心和8个数据中心，带来火患、噪音、热量、货车安全和高耗电排放风险。
-
-居民也担心水源和生态受影响；日本扩大数据中心建设之际，住宅区附近项目引发反弹。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_10.16.16_pm.png%3Fitok%3DuIqm71vz&q=75"></div>
-
-日本东京昭岛市八名居民起诉物流地产开发商普洛斯（GLP），要求叫停当地一项大型数据中心和物流设施工程。（图：路透社）
-
-日本东京昭岛市八名居民起诉物流地产开发商普洛斯（GLP），要求叫停当地一项大型数据中心和物流设施工程，指有关项目将威胁居民的生活环境。居民的代表律师说，这是日本首个直接针对数据中心开发商提出的诉讼。
-
-路透社报道，八名居民今天（25日）向东京地方法院提起诉讼，起诉目前由美国资产管理公司Ares Management持有的普洛斯日本公司，以及为有关项目成立的四家公司。
-
-居民要求法院颁布禁令，阻止开发商在一块占地58.8公顷、原为高尔夫球场的土地上，兴建三个物流中心和八个数据中心。
-
-居民的代表律师表示，物流设施的建设工程已经展开，但开发商尚未取得数据中心的建筑许可证。
-
-昭岛市居民团体共同负责人在记者会上说，居民们不能坐视不理。
-
-他指出，由东京都政府主持的调解程序已于今年8月结束，双方未能达成协议。
-
-居民的代表律师指出，数据中心使用的电池和重油可能带来火患风险，设施全天候运作也会产生噪音和热量。此外，往来货车数量大幅增加，也可能危及居民的安全。
-
-律师也引述普洛斯的预测数据指出，这些数据中心每年预计消耗363亿千瓦时的电力，相当于昭岛市总用电量的约六倍；每年二氧化碳排放量则预计达178万公吨，约为全市排放量的四倍。
-
-据路透社2024年的报道，昭岛市早在两年多前就有超过220名居民联署反对有关项目，担心数据中心的建设和运作会威胁野生动物的生存环境、造成污染，以及大幅增加当地的用电量。
-
-昭岛市的供水完全依赖地下水，居民也担心项目会影响当地的水源供应。
-
-居民估计，项目用地上4800棵树木中，约3000棵可能须被砍伐，影响当地苍鹰和獾等野生动物的栖息环境。
-
-居民经过多年争取，认为开发商仍未改变建设计划，因此在今年10月宣布筹组诉讼团体，寻求通过法律途径阻止工程。
-
-报道指出，普洛斯日本公司发言人拒绝就诉讼置评。
-
-随着人工智能和云端服务需求增加，日本积极推动数据中心建设，但部分项目因靠近住宅区，引起当地居民不满。
-
-日本政府已公布首份数据中心选址行动计划 ，希望加快相关基础设施建设，同时缓解因设施紧邻住宅区而引发的反对声浪。
-
-日本政府希望借助人工智能相关投资推动经济增长，目标是在2035财政年度前，新增超过20吉瓦的数据中心容量。
-
-標籤：Japan、data centre、日本、数据中心
-
-
----
 ### 富蛋白质食品捐赠量增25% 慈善机构助弱势群体吃得更健康
 
 *2026-12-25 22:21｜8world*
@@ -576,7 +594,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_161141.png%3Fitok%3Dh8Rz_gIa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_161141.png?w=1200&ssl=1&quality=75"></div>
 
 律政部长兼内政部第二部长唐振辉走访巴耶利峇消防局，感谢民防人员和其他前线人员在佳节期间坚守岗位，保障国人的安全。（图：Facebook/新加坡民防部队）
 
@@ -750,7 +768,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-a6b8a8bf.jpg%3Fitok%3Dco9bjbGG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-a6b8a8bf.jpg?w=1200&ssl=1&quality=75"></div>
 
 马来西亚首相安华表示，国家元首苏丹依布拉欣确认，目前唯一合法的副首相是来自砂盟的法迪拉。（图：星洲日报）
 
@@ -1146,27 +1164,57 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
-### 以色列和巴西在圣诞节期间遭遇异常高温天气
+### 反对兴建大型数据中心 东京居民入禀法院叫停工程
 
-*2026-12-26 07:04｜8world*
+*2026-12-25 22:16｜8world*
 
-以色列和巴西在圣诞节期间遭遇异常高温天气。法新社报道，以色列特拉维夫（Tel Aviv）过去几天的气温一度达到摄氏30度，创下至少100年来同期最高纪录。耶路撒冷昨天（25日）的气温也达到24.7度，破20年来的同期纪录。以色列气象部门表示，全国各地的气温比往年同期平均水平高出8到11度，异常高温是气候变化和厄尔尼诺现象所致。在巴西，里约热内卢昨天（25日）中午的气温高达36.7度，当地连续三天处于最高级别的高温警戒状态，有超过4000人因为可能同高温有关的健康问题接受治疗。当局已设立数十个避暑站，为民众提供遮阳场所和饮用水。巴西人口最多的城市圣保罗，前天（24日）的气温也达到36.2度，创下三年来的新高。当局预计，高温天气将在明天（27日）开始缓解，但在这之前，气温仍可能创新高。世界气象组织本月初指出，这一轮厄尔尼诺现象是1950年有现代观测纪录以来最强的一次。
+摘要：日本东京昭岛市8名居民起诉普洛斯日本公司，要求叫停大型数据中心和物流设施工程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162150.png%3Fitok%3D4jqBd2R4&q=75"></div><p align="center"><em>巴西遭热浪侵袭。（图：路透社）</em></p>
+居民指项目将兴建3个物流中心和8个数据中心，带来火患、噪音、热量、货车安全和高耗电排放风险。
 
-以色列和巴西在圣诞节期间遭遇异常高温天气。
+居民也担心水源和生态受影响；日本扩大数据中心建设之际，住宅区附近项目引发反弹。
 
-法新社报道，以色列特拉维夫（Tel Aviv）过去几天的气温一度达到摄氏30度，创下至少100年来同期最高纪录。耶路撒冷昨天（25日）的气温也达到24.7度，破20年来的同期纪录。
+本摘要由AI辅助生成，仅供参考
 
-以色列气象部门表示，全国各地的气温比往年同期平均水平高出8到11度，异常高温是气候变化和厄尔尼诺现象所致。
+---
 
-在巴西，里约热内卢昨天（25日）中午的气温高达36.7度，当地连续三天处于最高级别的高温警戒状态，有超过4000人因为可能同高温有关的健康问题接受治疗。当局已设立数十个避暑站，为民众提供遮阳场所和饮用水。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_10.16.16_pm.png%3Fitok%3DuIqm71vz&q=75"></div>
 
-巴西人口最多的城市圣保罗，前天（24日）的气温也达到36.2度，创下三年来的新高。当局预计，高温天气将在明天（27日）开始缓解，但在这之前，气温仍可能创新高。
+日本东京昭岛市八名居民起诉物流地产开发商普洛斯（GLP），要求叫停当地一项大型数据中心和物流设施工程。（图：路透社）
 
-世界气象组织本月初指出，这一轮厄尔尼诺现象是1950年有现代观测纪录以来最强的一次。
+日本东京昭岛市八名居民起诉物流地产开发商普洛斯（GLP），要求叫停当地一项大型数据中心和物流设施工程，指有关项目将威胁居民的生活环境。居民的代表律师说，这是日本首个直接针对数据中心开发商提出的诉讼。
 
-標籤：以色列、巴西、圣诞节、高温天气、Israel、heatwave
+路透社报道，八名居民今天（25日）向东京地方法院提起诉讼，起诉目前由美国资产管理公司Ares Management持有的普洛斯日本公司，以及为有关项目成立的四家公司。
+
+居民要求法院颁布禁令，阻止开发商在一块占地58.8公顷、原为高尔夫球场的土地上，兴建三个物流中心和八个数据中心。
+
+居民的代表律师表示，物流设施的建设工程已经展开，但开发商尚未取得数据中心的建筑许可证。
+
+昭岛市居民团体共同负责人在记者会上说，居民们不能坐视不理。
+
+他指出，由东京都政府主持的调解程序已于今年8月结束，双方未能达成协议。
+
+居民的代表律师指出，数据中心使用的电池和重油可能带来火患风险，设施全天候运作也会产生噪音和热量。此外，往来货车数量大幅增加，也可能危及居民的安全。
+
+律师也引述普洛斯的预测数据指出，这些数据中心每年预计消耗363亿千瓦时的电力，相当于昭岛市总用电量的约六倍；每年二氧化碳排放量则预计达178万公吨，约为全市排放量的四倍。
+
+据路透社2024年的报道，昭岛市早在两年多前就有超过220名居民联署反对有关项目，担心数据中心的建设和运作会威胁野生动物的生存环境、造成污染，以及大幅增加当地的用电量。
+
+昭岛市的供水完全依赖地下水，居民也担心项目会影响当地的水源供应。
+
+居民估计，项目用地上4800棵树木中，约3000棵可能须被砍伐，影响当地苍鹰和獾等野生动物的栖息环境。
+
+居民经过多年争取，认为开发商仍未改变建设计划，因此在今年10月宣布筹组诉讼团体，寻求通过法律途径阻止工程。
+
+报道指出，普洛斯日本公司发言人拒绝就诉讼置评。
+
+随着人工智能和云端服务需求增加，日本积极推动数据中心建设，但部分项目因靠近住宅区，引起当地居民不满。
+
+日本政府已公布首份数据中心选址行动计划 ，希望加快相关基础设施建设，同时缓解因设施紧邻住宅区而引发的反对声浪。
+
+日本政府希望借助人工智能相关投资推动经济增长，目标是在2035财政年度前，新增超过20吉瓦的数据中心容量。
+
+標籤：Japan、data centre、日本、数据中心
 
 
 ---
@@ -1425,40 +1473,6 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 当局争取最快在明年1月恢复服务。在这之前，民众受促前往地方政府办事处或通过邮寄方式办理相关手续。
 
 標籤：日本、网站入侵、Mynaportal、cyberattack
-
-
----
-### 北美电影票房破100亿美元 十年来最佳
-
-*2026-12-25 16:39｜8world*
-
-摘要：北美今年电影票房自2020年以来首次突破100亿美元，创十年来最佳表现。
-
-截至本月22日，北美票房年比增长约19%，但仍低于疫情前每年逾110亿美元水平。
-
-业界认为，优质影片、影院体验改善和年轻观众回流推动复苏；低成本恐怖片也意外卖座。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_163525.png%3Fitok%3D7myHxLwa&q=75"></div>
-
-全球电影业迎来复苏，美国德克萨斯电影院翻修后也即将重新开业。
-
-经历冠病疫情、好莱坞编剧和演员罢工，以及串流媒体兴起带来的冲击后，全球电影业迎来复苏。北美今年的电影票房，自2020年以来，首次突破100亿美元，也是十年来表现最好的一年。
-
-《法新社》报道，根据票房统计机构Rentrak的数据，截至这个月22日，北美电影票房已超过100亿美元，同去年全年的84亿美元相比，增长约19%。
-
-尽管票房尚未完全恢复到疫情前每年超过110亿美元的水平，但电影业界认为，最新数据已显示令人鼓舞的复苏迹象。
-
-业界人士指出，优质电影持续上映、电影院改善观影体验，以及年轻观众重返电影院，都是推动票房复苏的重要因素。
-
-除了大型商业制作，由新晋导演执导的恐怖片《Obsession》和《Backrooms》也成为出乎意料的卖座电影，吸引大批年轻观众走进电影院。
-
-其中新晋导演柯里·巴克（Curry Barker）执导的恐怖片《Obsession》，据报道制作成本只有75万美元，但全球票房超过5亿美元。
-
-標籤：美国、电影票房、United States、Movies
 
 
 ---
@@ -2592,6 +2606,72 @@ Simon D透露，犯人将手机切换成自拍模式，再用胶水固定在住�
 
 
 ---
+### 上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味
+
+*2026-12-24 10:10｜陈祎婷*
+
+摘要：来自上海的烘焙连锁品牌HOT CRUSH进驻新加坡，在怡丰城开设首家旗舰店，继吉隆坡后继续扩展东南亚版图。
+
+新店延续上海门店风味，主打现制现烤，供应30多款法式酥皮点心、创意面包和饮品，涵盖甜咸选择。
+
+品牌强调采用法国面粉、法国牛油及新西兰鲜奶油等食材，现阶段尽量保留原味，未来或按本地口味微调甜咸度。
+
+为庆祝开业，HOT CRUSH即日起至2027年1月15日推出20%至60%优惠；开业当天首520名充值$66会员，可获终身八折优惠卡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：陈祎婷）</em></p>
+
+来自中国上海的烘焙连锁品牌 HOT CRUSH （趁热集合）正式进军新加坡，于怡丰城（ VivoCity ）开设本地首家旗舰店，带来 30 多款法式酥皮点心、创意面包及特调饮品。
+
+HOT CRUSH 创立于 2022 年，以新鲜现制、现烤出炉为主打，品牌中文名称 “ 趁热集合 ” 便寓意趁着美食热乎出炉享用。
+
+品牌目前在上海多个商场设有门店，并于 2025 年 12 月在马来西亚吉隆坡开设首家海外门店，如今登陆新加坡，进一步拓展东南亚市场。
+
+据新加坡门店的吕姓老板透露，本地门店延续上海门店的菜单，目前提供 30 多款烘焙产品，以法式酥皮烘焙结合创意口味为特色，涵盖甜咸不同风味。
+
+人气招牌包括 黑松露牛排惠灵顿（ $15.10 ）、趁热心动蛋挞（ $4.30 ）、趁热奶酪核桃马卡龙（ $6.40 ）、芙洛芙拉巧克力薄脆碱水结（ $6.10 ） ，以及 比利时黑巧刨花甘纳许蛋糕（ $11.90 ） 等。其他面包及甜点款式包括千层吐司、贝果、泡芙和坚果棒等。
+
+吕老板透露，品牌上海原店的烘焙师傅曾赴日本学艺，品牌坚持每天新鲜制作、现烤出炉，并从世界各地搜罗食材，包括法国面粉、法国牛油、黑巧克力，以及新西兰鲜奶油和奶油奶酪等，保证甜点的品质。
+
+谈及品牌来到新加坡后是否会因地制宜，调整产品口味，吕老板表示，希望尽可能还原上海原店的风味，但也不排除日后根据本地消费者的喜好作出微调。
+
+他认为，新加坡华人居多，其实饮食口味与中国消费者相似，加上如今消费者越来越注重健康，口味调适或许在于甜度和咸度。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_3.jpg?w=1200&ssl=1&quality=75"></div>
+
+趁热开心果奶酪核桃马卡龙（摄影：陈祎婷）
+
+vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃马卡龙和比利时黑巧刨花甘纳许蛋糕。两款产品在口感上有别于本地较常见的同类烘焙点心，颇具新鲜感。
+
+趁热奶酪核桃马卡龙打破传统法式马卡龙小巧圆润的造型，以长条形呈现，选用核桃搭配新西兰奶油奶酪。带有颗粒感的核桃外壳与细腻香滑的奶酪内馅形成口感对比，坚果香气与奶酪的香甜相互交织，吃起来别有一番风味。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+比利时黑巧刨花甘纳许蛋糕（摄影：陈祎婷）
+
+比利时黑巧刨花甘纳许蛋糕由巧克力海绵蛋糕、甘纳许（ Ganache ）及奶油层层叠起，表面铺上黑巧克力刨花，再撒上可可粉。浓郁的巧克力风味与柔软细腻的蛋糕、香滑奶油相互衬托，呈现丰富的层次感。
+
+饮品方面有泰式奶茶拿铁、开心果拿铁、紫山药拿铁、美式咖啡等选择，可搭配不同风味的美食享用。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_7.jpg?w=1200&ssl=1&quality=75"></div>
+
+店面装潢以暖桃色为主调，搭配圆润的线条设计及暖色灯光，营造温馨的烘焙空间。店内设有开放式烘焙工作区及靠窗座位，消费者除了外带，也可坐下来享用面包、甜点和饮品。
+
+为庆祝新加坡首家旗舰店开业， HOT CRUSH 即日起至 2027 年 1 月 15 日，推出一系列开业优惠，折扣介于 20% 至 60% 。
+
+此外，开业当天首 520 名充值 $66 的会员，将获赠一张终身八折优惠卡（ Lifetime 20% Off Card ），在开业促销活动结束后仍可继续享有折扣优惠。
+
+地点：怡丰城（ VivoCity ）， 1 HarbourFront Walk, Singapore 098585 时间： 12pm – 10pm
+
+標籤：趁热集合、hot crush
+
+
+---
 ### 王祖贤晒圣诞赏枫美拍，网赞风采不减！
 
 *2026-12-25 18:20｜vibes by 8world*
@@ -2602,7 +2682,7 @@ Simon D透露，犯人将手机切换成自拍模式，再用胶水固定在住�
 
 连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_01.jpg.jpg%3Fitok%3DgNgOpI63&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 Joey Wong shares Christmas maple-viewing snaps, fans say she's still as radiant as ever
 
@@ -2618,7 +2698,7 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 王祖贤晒出圣诞自拍，视频开头就写道“Merry Christmas、Happy New Year”字样，祝大家圣诞快乐、新年快乐。她所在之处疑似现身美国加州太浩湖畔，只见她披着一头乌黑长发，身穿咖啡色宽松针织毛衣，坐在街边的石墩上，手中把玩着一片红色枫叶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_02.jpg.jpg%3Fitok%3DA8p0t0vz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_02.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 王祖贤将枫叶举到眼前端详，歪头甩甩长发，又把枫叶吹到空中，举手投足颇有昔日银幕上的风采。她还穿梭在山林间，被橘红色的枫叶和绿色针叶林包围，每一格画面都像电影剧照。
 
@@ -2640,23 +2720,23 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_01.jpg%3Fitok%3DAxQfC0wf&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）中国女星金晨昨天（24日）晚间直播吃火锅，看着手中一盘午餐肉脱口说出“怎么这么像假的，白白的”，不料因“午餐肉”恰好是女星王楚然在综艺《现在就出发4》中的暱称，瞬间引发热议。话题延烧後甚至惊动知名火锅品牌海底捞，大批网友湧入官方账号留言，业者面对媒体询问时强调食材真实可靠。
 
 从流出的直播画面可见，身穿灰色连帽上衣、额前夹着发夹的金晨，一开场便开心喊着“终于开饭了”，随后端起一盘午餐肉端详，皱眉直呼“这午餐肉怎么这么像假的呢，这个，白白的”，接着见留言区气氛沉寂，还笑问观众“你们好安静啊”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_02.jpg.jpeg%3Fitok%3D1bk_clw9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_02.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
 
 由于同一场直播中，金晨才刚反驳网传她“不请自来”录制《现在就出发4》收官，无奈表示团队劝她别再提节目，更反问“我是从石头缝里蹦出来的吗？”敏感时机让评价午餐肉的言论迅速发酵。
 
 据了解，接替成为《现在就出发4》常驻嘉宾的王楚然，因姓名缩写“WCR”与“午餐肉”拼音首字母相同，先前曾在收官长文中主动认领“午餐肉小姐”称号。针对金晨的发言，网友意见分为两派，有人认为只是对食材外观的日常感受，不该过度解读；另一派则质疑艺人不可能不知道这个热梗，在争议节点点名显得意有所指。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_03.jpg.jpeg%3Fitok%3DdnymXXML&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_03.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
 
 风波一路烧向餐饮业，大批网友湧入海底捞社媒账号留言“有明星质疑你家午餐肉”，甚至有人反串笑亏“对不起品牌方，我家姐姐假假的，所以看啥都假假的”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_04.jpg.jpeg%3Fitok%3DAyzPCUZn&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_04.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
 
 中国媒体《蓝鲸新闻》联系海底捞分店及官方客服专线后，业者强调已注意到网络上的不实评论，门市在售的是大颗粒午餐肉，均有严格的供应商审核、各方送检与进货查验，符合食品安全要求、真实可靠。
 
@@ -2680,13 +2760,13 @@ Lisa此前曾与Frédéric Arnault、Blue传出绯闻，前者被猜测已分开
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_01.jpeg%3Fitok%3DV-wbyysN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_01.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）韩国天团BLACKPINK泰籍成员Lisa近年积极拓展个人演艺版图，从歌手、演员到时尚领域皆交出亮眼成绩，一举一动都受到外界关注，近日，她登上节目罕见谈起婚姻观，认了“想早点结婚”，让她的感情状况再次受到关注。
 
 Lisa感情世界始终受到大家好奇，先前曾跟法国精品集团LVMH三公子Frédéric Arnault传绯闻，常常被拍到同框画面，虽然两人都没认爱，但今年上半年就爆出互动减少，彼此社媒也互相取消关注，让 外界猜测已经分手 ，后续Lisa又跟泰国男星、有“泰版车银优”之称的Blue（Pongtiwat Tangwancharoen）传交往，绯闻延烧近一年， 男方才在上个月否认 ，强调自己单身。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_04.jpg%3Fitok%3DQDNv1U8V&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_04.jpg?w=1200&ssl=1&quality=75"></div>
 
 而她近来登上综艺节目《什么都帮你做－秘书阵》，透露自己虽然认为结婚没有一个特定的时机点，但她希望能够早点结婚，不避讳表示有想像过婚礼场面，也盼望未来结婚的时候，父亲能够牵着她的手走红地毯，一番言论再度引发粉丝讨论。
 
@@ -2748,19 +2828,19 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_01.jpeg%3Fitok%3DQTdPbAAx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_01.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）刘德华前晚（23日）在香港红馆举行第5场“About Life”演唱会，惊喜邀来谢霆锋担任嘉宾。随着《独自去偷欢》的音乐响起，向来甚少在舞台上跳舞的谢霆锋，竟也开心扭动身体，展现难得一见的活泼一面。两人随后时隔27年再度同台合唱《孤星泪》，掀起一波回忆杀！
 
 谢霆锋也在台上感性忆述，刚出道不久的他于1999年便获刘德华邀请担任演唱会嘉宾，这次特地选唱《孤星泪》，正是为了重温当年的美好回忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_03.jpg.jpg%3Fitok%3De6Fx0Kmx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_03.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 见到昔日的后辈，刘德华笑言一时竟不知该说些什么，更翻出一段有趣的陈年往事。原来，当年他与谢贤合作拍摄电视剧《真命天子》时，还曾抱过年仅5岁的谢霆锋！
 
 刘德华感慨，当年谢霆锋担任自己台北演唱会的嘉宾时，还是个战战兢兢的乐坛新人，转眼20多年过去，如今的他已能从容驾驭舞台。一路见证谢霆锋的成长，刘德华也不忘为后辈打气，号召全场观众送上热烈掌声，期盼新一代歌手继续为香港乐坛发光发热。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_02.jpeg%3Fitok%3DpZKa1wVR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_02.jpeg?w=1200&ssl=1&quality=75"></div>
 
 这次邀来谢霆锋见证自己出道45周年，刘德华也当场向对方提出一个约定，希望将来谢霆锋迎来乐坛生涯45周年时，也能邀请自己担任演唱会嘉宾。
 
@@ -2790,13 +2870,13 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 澳门猪扒包吃得多，但用Champion Bolo Bun的菠萝包来夹新加坡煮炒的咖啡排骨，你试过没？位于Tan Boon Liat Building的餐厅Cloudfields，配合农历新年与本地烘焙品牌Champion Bolo Bun联手，推出限定新品 “Coffee Meets Bolo” ，从2027年1月11日至2月28日独家开卖，售价 $28 。
 
 这道联名菜灵感来自新加坡煮炒摊常见的咖啡排骨：栗子猪里脊拍薄、腌制后裹上薄脆面衣油炸，再淋上Cloudfields招牌咖啡酱汁。酱汁用红糖、黑酱油、伍斯特酱（Worcestershire sauce）和米醋熬成，甜中带微酸。猪扒夹进Champion Bolo Bun的菠萝包里，配上焦糖洋葱和芥末蛋黄酱；旁边还有混合生菜、胡萝卜丝和黄瓜丝拌成的achar沙律，撒上花生碎，一口咬下有两种脆感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-1.jpg%3Fitok%3DLk_Kw6u9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向。配合开幕1周年，餐厅也推出10道新菜，全部纳入全天候菜单。早餐桌灵感的有 Kaya French Toast（$24） ，班兰咖椰抹在brioche上，配温泉蛋、cheddar和枫糖培根，再撒椰子碎和黑胡椒；泰式烤肉串启发的 Mooping Benny（$28） ，用mooping猪肉饼代替火腿做班尼迪克蛋，配青芒果slaw、水波蛋和荷兰酱。
 
@@ -2832,25 +2912,25 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 农历新年快到，TWG Tea也端出应景新品！配合火羊年，品牌推出限量版“Red Mountain Tea”（红山茶），包装以抢眼的深红与金色为主，印上优雅的山羊图案，茶罐本身就像一件收藏品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-1.jpg%3Fitok%3DuBdjF6qO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 这款来自Grand Mode Tea Collection的高海拔红茶，茶汤呈明亮琥珀红色，入口有熟莓果和柔和焦糖香，再带一点佛手柑与香草豆的细致气息，尾韵丝滑悠长。
 
 Red Mountain Tea每罐100g售价$50，2026年12月28日起在全岛TWG Tea沙龙与精品店及官网发售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-2.jpg%3Fitok%3DLNrksfft&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 配合新茶，TWG Tea也推出限定版8个装的Red Mountain Tea红包封套，同样以深红配金色，寓意丰盛、活力与好运。2026年12月28日起，凡购买Red Mountain Tea，即可获赠一套8个红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。品牌同时推荐搭配传统宜兴紫砂茶壶，1.2ℓ售价$188，让茶香与茶具相得益彰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-3.jpg%3Fitok%3Dz_sg8VN1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 Traditional King’s Cale Infused with Almond Tea（图：商家提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-4.jpg%3Fitok%3DVRWLPv2y&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-4.jpg?w=1200&ssl=1&quality=75"></div>
 
 Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
@@ -2880,7 +2960,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-7.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -2888,13 +2968,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 这次不只经典鸡肉及牛肉福气汉堡，还多了一款全新的“Bountiful Prosperity”系列，汉堡里加入鲜嫩蘑菇，让黑胡椒香气更有层次。配合新菜单，还有百香果气泡饮（Passionfruit McFizz）、伯爵薰衣草甜点，以及 McDonaldland 盲盒和“福”字装饰，年味直接拉满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-1.png%3Fitok%3D_kQbYU5y&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-1.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 先说大家最关心的汉堡。经典福气鸡肉堡（Prosperity Chicken Burger）和福气牛肉堡（Prosperity Beef Burger）从2026年12月28日起开卖，鸡肉嫩滑、牛肉多汁，淋上招牌黑胡椒酱再夹洋葱，夹在松软芝麻面包里，无论是单层还是双层，一口下去就是熟悉的年味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-2.jpg%3Fitok%3D-AoXyM3O&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -2902,23 +2982,23 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 配餐方面，升级扭扭薯条（Prosperity Twister Fries）只要$1，金黄酥脆、内里松软，很适合新年分享。升级百香果气泡饮（Passionfruit McFizz）只要$0.70，酸甜清爽，解腻一流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-3.jpg%3Fitok%3Dwq3gfh30&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 2027年1月7日起，颇受欢迎的Sweet 'N Sour酱和辣味鸡块（Spicy Chicken McNuggets）也回来了，另外还有一款神秘新酱料会在之后揭晓，麦当劳卖关子说“先不剧透”。甜点则是全新的伯爵薰衣草系列，从$1.50起，有甜筒、圣代和McFlurry，伯爵茶香配淡淡薰衣草，吃完汉堡来一份刚刚好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-4.png%3Fitok%3D1qdtRg7u&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-4.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 想在家办聚餐的话，2027年1月21日起有Prosperity Huat Bundle，从$38.80起，里面有6块McCrispy炸鸡、大份扭扭薯条、两盒coleslaw、6块鸡块和4个McWings，一大盘足够一家人“围炉”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-5.png%3Fitok%3D9erpC-SF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-5.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-6.png%3Fitok%3DfV7Q-jfA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-6.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -2946,7 +3026,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
 
@@ -2974,7 +3054,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=1200&ssl=1&quality=75"></div>
 
 港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。
 
@@ -2984,7 +3064,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_01.jpg%3Fitok%3DVsJFZzLA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 双金影后贾静雯与陈靖可领衔主演的都市爱情剧《紫色大丽花》，讲述中年美丽富婆辛丽花（贾静雯饰）的人生看似什么都有，实际上正站在低谷：婚姻破裂，身边还藏着家庭阴谋。她不再是等别人拯救的女主角，而是一个看得懂局、也敢下场的人。
 
@@ -2992,13 +3072,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 剧中两人各怀心思、彼此试探，辛丽花明知对方另有目的，却仍选择走进这场局。谈及这段复杂的情感关系，贾静雯以“始于欺骗，最终救赎”形容两人之间的情感转折。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_02.jpg%3Fitok%3DGS-_U06I&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 心理惊悚剧“The Twin”由Jamie Dornan、Mackenzie Davis、Gary Lewis、Iain De Caestecker及 Issy MacDonald主演。
 
 Jamie Dornan一人分饰疏远多年的同卵双胞胎Adam与Lee，Mackenzie Davis饰演Adam的妻子Nicola。当Lee突然回到两人生活，一段纠缠的旧情、一场突发事故与为保护孩子而维持的谎言，把3人推向一周的秘密风暴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_04.jpg%3Fitok%3DowQaZPXF&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 年度最具话题性的恐怖电影“Obsession”，凭借“愿望成真却逐渐失控”的独特设定，在全球掀起热烈讨论。这部作品以低制作成本，缔造了票房佳绩，并一举拿下西班牙锡切斯奇幻影展3项大奖，成为今年最令人惊艳的恐怖片黑马。
 
@@ -3030,9 +3110,9 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
 
 （图：Sony Pictures ）
 
@@ -3044,11 +3124,11 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_01.jpeg%3Fitok%3DLG0z8km3&q=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_02.jpeg%3Fitok%3DP3PYpRYa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_02.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_03.png%3Fitok%3DPnOWXSOS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_03.png?w=1200&ssl=1&quality=75"></div>
 
 其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
 
@@ -3078,7 +3158,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -3088,7 +3168,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=1200&ssl=1&quality=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -3112,7 +3192,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -3140,7 +3220,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3168,7 +3248,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
 海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
 
@@ -3176,7 +3256,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png?w=1200&ssl=1&quality=75"></div>
 
 这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
 
@@ -3188,61 +3268,17 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
 
 海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
 
 海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
 
 新 加坡海南鸡饭之所以让人牵肠挂肚，既是因为它承载了我们的成长记忆，也归功于一代代摊贩对鸡、饭、酱的极致打磨。对许多新加坡人而言，它早已不只是一顿温饱，更是刻在舌尖上的城市印记。
 
 標籤：鸡饭、海南鸡饭、本地美食、新加坡美食、小贩美食、平民美食、文昌鸡
-
-
----
-### 琼荣记海鲜把镬气酿进啤酒，2027年1月登场！
-
-*2026-12-23 16:46｜陈诗雨*
-
-煮炒的灵魂镬气，竟然也能喝下肚！本地知名煮炒餐厅琼荣记海鲜（KEK Seafood）跨界携手本地精酿啤酒厂兼餐酒馆People People Brewing Co.，打造号称全球首款镬气啤酒Wok Hei Lager，将新加坡人熟悉的煮炒风味融入啤酒中。镬气啤酒有什么特别之处？酿酒原料加入琼荣记海鲜以炒锅炒制的米饭，创意十足，将本地煮炒独有的镬气带入精酿啤酒的世界。People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
-
-摘要：琼荣记海鲜与People People Brewing Co.跨界合作，推出号称全球首款镬气啤酒Wok Hei Lager，把新加坡熟悉的煮炒风味融入精酿啤酒。
-
-啤酒原料加入以炒锅炒制的米饭，首批本地酿制500L；Dave Pynt与刘健文、刘健伟已于12月3日启动酿制，预计2027年1月24日面市。
-
-配合新品上市，双方将于2027年1月24日5pm起在People People Brewing Co.举办一夜限定煮炒派对，菜单$48，啤酒试饮份量$3、半品脱$5、一品脱$10。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
-
-（图：People People Brewing Co.）
-
-本地知名煮炒餐厅 琼荣记海鲜 （KEK Seafood）跨界携手本地精酿啤酒厂兼餐酒馆 People People Brewing Co. ，打造号称全球首款镬气啤酒Wok Hei Lager，将新加坡人熟悉的煮炒风味融入啤酒中。
-
-镬气啤酒有什么特别之处？酿酒原料加入琼荣记海鲜以炒锅炒制的米饭，创意十足，将本地煮炒独有的镬气带入精酿啤酒的世界。
-
-People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
-
-（图：People People Brewing Co.）
-
-为庆祝镬气啤酒面世，琼荣记海鲜将于2027年1月24日傍晚5pm起，进驻位于圣淘沙名胜世界WEAVE商场的People People Brewing Co.，举办仅此一晚的煮炒派对。
-
-届时，食客除了能品尝KEK Seafood特别策划的煮炒菜单，还能喝到直接从酿酒罐供应的新鲜啤酒，现场也有音乐表演助兴。具体菜色将在稍后公布。
-
-限定菜单售价$48，啤酒须另外付费。镬气啤酒试饮份量$3、半品脱$5、一品脱$10。
-
-Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5pm起 地点： People People Brewing Co.，WEAVE, Resorts World Sentosa, 26 Sentosa Gateway, #B1-209至#B1-217 网站： www.peoplepeople.co
-
-標籤：People People Brewing Co.、KEK Seafood、琼荣记海鲜
 
 
 ---

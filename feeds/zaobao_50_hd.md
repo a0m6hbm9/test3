@@ -416,11 +416,33 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
+### 中国国家邮政局行政约谈中通快递
+
+*2026-12-26 07:51｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f08919568b8edaa26977fb08b8cb74e4f39ebe9190cd61fc4a375effef6aa68c?w=1200&ssl=1&quality=75"></div>
+
+中国国家邮政局就存在虚构寄递流程信息等问题约谈中通快递。 （中通快递官网）
+
+中国国家邮政局就存在虚构寄递流程信息等问题约谈物流企业中通快递，中通方面回应，将严格落实监管要求，认真整改存在问题，提升合规经营能力。
+
+据中国国家邮政局官网，国家邮政局星期五（12月25日）就相关中通快递经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者合法权益。
+
+中国央视新闻上星期天（12月20日）曝光虚假“海外直邮”乱想，有网店宣称商品从日本与韩国直邮，实际上发给消费者的“中通国际”包裹，却是从山东省青岛市发出。
+
+调查发现，消费者下单之后，商品从来没有离开青岛的仓库，但物流系统却走完了“韩国揽收、货机飞抵、口岸清关”的全套流程。
+
+中通快递随后成立专项组自查自纠，配合相关部门调查；并停止与涉事商家的全部合作，暂停涉事网点国际业务等。
+
+標籤：快递、中国
+
+
+---
 ### 美拟签新法收紧对华晶片出口 中国商务部：必将反制
 
 *2026-12-26 07:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
 
 美国总统特朗普称将签署收紧对华AI晶片出口的法案。中国商务部再警告称必将坚决反制，并指相关立法如若实施，将引发国际产供链的混乱，美国对此应承担全部责任。
 
@@ -450,7 +472,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 连续六届当选市议员的蓝敏煌宣布退党时，公开炮轰国民党主席郑丽文未就九合一选举失利引咎辞职。他星期四（12月24日）进一步质疑国民党内正副议长提名人选早已内定，并宣布以无党籍身份参选议长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c&q=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ca0f9f2361e71386abf5278d4677672126a30fb3ca42e0be1cc7a73b281763c?w=1200&ssl=1&quality=75"></div><p align="center"><em>台九合一选举后 基隆市蓝营两议员宣布退党</em></p>
 
 国民党基隆市党部主委、立委林沛祥反驳，党内协调时只有连恩典举手表态参选议长，蓝敏煌当时并未举手。国民党提名连恩典和吕美玲竞逐正副议长。
 
@@ -470,7 +492,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 21:06｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1b795568a9c594cd29aeedab3bcf0a2d0e4c9cb51c7415c3ebf85f4f82ec03c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国海警永暑舰11月27日在中菲存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e1b795568a9c594cd29aeedab3bcf0a2d0e4c9cb51c7415c3ebf85f4f82ec03c?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰11月27日在中菲存在争议的南中国海仙宾礁附近海域开展执法巡查。 （新华社）</em></p>
 
 中国在海南省举办纪念收复南中国海诸岛80周年展览，重申对南中国海诸岛及相关海域的主权和管辖权主张。中国官媒新华社也刊发长篇报道，追溯中国历代开发和管辖南中国海诸岛的历史。
 
@@ -482,9 +504,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 主办方说，将以此次展览为契机，引导全社会进一步凝聚维护国家领土主权和海洋权益、建设海洋强国的共识。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da&q=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ff097a53a8b45fa33592036df5626e6e0a64e7edecef285402f5294097f24da?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警强调仙宾礁常态化巡查 凸显在争议海域存在</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173&q=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173?w=1200&ssl=1&quality=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
 
 新华社星期五（12月25日）也刊发题为《风帆永继 南海千年——一个记者的南海八问》的长篇报道，阐述中国对南中国海诸岛提出主权主张的历史依据。
 
@@ -508,7 +530,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 20:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F64b1435af5738f862198d119ef56675a0f672cc076b107409e3775442c628c5f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名男子11月17日走过中国广东省深圳证券交易所大楼外的公牛雕塑。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/64b1435af5738f862198d119ef56675a0f672cc076b107409e3775442c628c5f?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子11月17日走过中国广东省深圳证券交易所大楼外的公牛雕塑。 （路透社）</em></p>
 
 中国官方近期强调完善资本市场稳市机制之际，中共浙江省委宣传部发文指出，搞好股市本质上也是捂好千家万户的钱袋子，但完善稳市机制并非要消除市场波动或为投资者收益兜底。
 
@@ -520,7 +542,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 “从这个意义上说，搞好股市，本质上也是捂好千家万户的钱袋子。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba&q=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
@@ -556,7 +578,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 通告指出，跨年夜期间，钟楼区域不组织任何官方跨年活动，吁请市民不轻信网络传言，不盲目前往钟楼区域，不在周边聚集、停留。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
 陕西西安市公安局、市城市管理和综合执法局等部门也在星期二（12月22日）发布的通告中称，12月31日当天，城墙区域内不举办跨年庆祝活动。
 
@@ -572,7 +594,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 18:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
 韩国三养食品首座海外工厂在浙江嘉兴建成，将于下月正式投产。
 
@@ -596,7 +618,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 17:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东42岁厨师梁杰财上月下班回家，在地铁上被三名青少年袭击受伤，最终在本月初不治身亡。纽约市民12月20日手持梁杰财的海报出席在皇后区举行的追悼会。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国广东42岁厨师梁杰财上月下班回家，在地铁上被三名青少年袭击受伤，最终在本月初不治身亡。纽约市民12月20日手持梁杰财的海报出席在皇后区举行的追悼会。 （路透社）</em></p>
 
 中国广东42岁厨师梁杰财11月25日在下班乘地跌回家途中被三名青少年袭击受伤，12月4日不治身亡，并已在12月18日举行葬礼。他的表亲吴继明在声明中说，家属将返回中国将梁杰财的死讯告诉他的母亲。
 
@@ -608,9 +630,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 吴继明对联邦众议员孟昭文和纽约市议员佐兰·马姆达尼12月23日推出的 “平安回家”（Get Home Safe）联邦政策倡议表示欢迎，呼吁美国加大投入，防范青少年暴力与仇恨犯罪、改善公共交通出行安全、增进警民互信。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8&q=75"></div><p align="center"><em>“这可能发生在任何人身上” 纽约民众排长龙送别梁杰财</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8?w=1200&ssl=1&quality=75"></div><p align="center"><em>“这可能发生在任何人身上” 纽约民众排长龙送别梁杰财</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78?w=1200&ssl=1&quality=75"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
 
 此案发生后，纽约华人社区多次举行集会游行，悼念梁杰财，呼吁改善城市公共安全环境，减少针对亚裔的暴力伤害事件发生。
 
@@ -624,7 +646,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 17:39｜察客*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5?w=1200&ssl=1&quality=75"></div>
 
 槟榔是一种具成瘾性的咀嚼品，虽然健康风险广为人知，但在中国的产业规模仍相当大，形成“海南种植、湖南加工”的格局。 （互联网）
 
@@ -642,7 +664,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 17:38｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e9b1465eece1dbb2c37f5c788f41d68332b6bec0c7bb0f413d860518f095180%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e9b1465eece1dbb2c37f5c788f41d68332b6bec0c7bb0f413d860518f095180?w=1200&ssl=1&quality=75"></div>
 
 刚卸任台中市长的卢秀燕（图）证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。 （自由时报）
 
@@ -655,28 +677,6 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 卢秀燕今年3月曾访问美国东西岸，拜访美国国会、智库及AIT华盛顿总部，就对美军购、美国对台关税、人工智能（AI）和无人机等议题交换意见。她形容那次访问的成果“超乎预期”。
 
 標籤：卢秀燕、台湾、美国
-
-
----
-### 印度放宽中国等邻国赴印投资申报要求
-
-*2026-12-25 17:38｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-印度放宽中国等邻国赴印投资的信息披露要求，并加快审查重点领域的部分投资申请，以吸引外资、提振本土制造业。
-
-据彭博社报道，印度工商部12月18日的修订指引规定，无须事先获得政府批准的投资，可免于披露最终所有人和管理控制权归属。印度报业托拉斯报道称，相关披露事项由25项减至17项。
-
-印度工商部还为电子零部件、先进电池和稀土加工等关键领域的投资计划设定60天的审查时限。来自与印度接壤国家的投资者若拟取得不超过49%的股权或表决权，且印度公民或实体仍持有多数股权并掌握控制权，相关投资计划可获加快审查。
-
-接受这类投资的印度企业仍须在资金进入印度前，申报股权归属和拟议交易详情。
-
-2020年4月，印度在中印关系恶化之际出台第3号新闻公告（Press Note 3），收紧对来自陆地邻国的投资审查。同年晚些时候，两国在喜马拉雅山区爆发致命冲突；这份未点名中国的公告被普遍视为针对中国资本。
-
-今年早些时候，印度已批准放宽陆地邻国赴印投资的规定，主要着眼于吸引中国资本，凸显中印经济关系有所改善。此外，中东战事和油价上涨给印度经济带来新的压力，新德里也希望通过引入更多外资支撑经济增长。
-
-標籤：中国、印度、中印关系
 
 
 ---
@@ -844,7 +844,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 21:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
 伊朗宣布将澳大利亚海军列为“恐怖组织”，以回应澳洲政府此前将伊朗伊斯兰革命卫队列为支持恐怖主义的组织。
 

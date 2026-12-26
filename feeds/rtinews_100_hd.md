@@ -1,10 +1,32 @@
+### 寒流來襲 宜蘭太平山飄冰霰成銀白世界
+
+*2026-12-26 08:06｜王育偉*
+
+[Rti央廣新聞] 農業部林業及自然保育署宜蘭分署表示，受寒流來襲影響，海拔1900多公尺的太平山國家森林遊樂區於今天...
+
+2026-12-26 08:06(12-26 08:06更新)
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000001.jpg?w=1200&ssl=1&quality=75"></div>
+
+寒流來襲，海拔1900多公尺的太平山國家森林遊樂區，26日清晨6時起降下冰霰，地面雪白一片，遊客開 心迎接銀白世界。（林保署宜蘭分署提供）
+
+農業部林業及自然保育署宜蘭分署表示，受寒流來襲影響，海拔1900多公尺的太平山國家森林遊樂區於今天(26日
+
+宜蘭分署表示，太平山國家森林遊樂區清晨5時的溫度降到攝氏零度，山區雖未降雪，但遊樂區內的太平山莊開始降下冰霰，地面雪白一片，遊客開心迎接銀白世界。
+
+宜蘭分署提醒，遊樂區從清晨6時已開園，要上山的遊客請備妥保暖裝備，注意行車與自身安全。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 芬蘭擊落疑似俄羅斯飛彈後 又傳俄軍機侵犯領空
 
 *2026-12-26 07:26｜鄭景懋*
 
 [Rti央廣新聞] 芬蘭25日宣布其戰機本週稍早擊落的一個飛行物體可能是一枚攜帶炸藥的俄羅斯飛彈，幾個小時後，芬蘭表示...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff44563bb-cd6c-4ec9-ae68-3b6e8eb7b0df.jpg&q=75"></div><p align="center"><em>芬蘭25日才宣布日前曾擊落的一個飛行物體可能是一枚攜帶炸藥的俄羅斯飛彈，幾個小時後又宣布偵測到了一架俄羅斯軍機疑似侵犯了他們的領空。(示意圖 : pixabay)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f44563bb-cd6c-4ec9-ae68-3b6e8eb7b0df.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬蘭25日才宣布日前曾擊落的一個飛行物體可能是一枚攜帶炸藥的俄羅斯飛彈，幾個小時後又宣布偵測到了一架俄羅斯軍機疑似侵犯了他們的領空。(示意圖 : pixabay)</em></p>
 
 芬蘭25日宣布其戰機本週稍早擊落的一個飛行物體可能是一枚攜帶炸藥的俄羅斯飛彈，幾個小時後，芬蘭表示偵測到了一架俄羅斯軍機疑似侵犯了他們的領空。
 
@@ -44,7 +66,7 @@
 
 [Rti央廣新聞] 入冬首波寒流25日報到，中央氣象署指出，今天(26日)持續受寒流影響，各地天氣寒冷，清晨平地最低溫出現...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8caff45d-585b-49c3-b7b2-09184a54c65a.jpg&q=75"></div><p align="center"><em>中央氣象署26日清晨再度發布低溫特報。26日、27日寒流影響，中部以北、東北部、東部天氣非常寒冷，其中臺中以北及宜蘭地區有持續10度左右或以下氣溫(橙色燈號)發生的機率。(中央氣象署提供)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8caff45d-585b-49c3-b7b2-09184a54c65a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央氣象署26日清晨再度發布低溫特報。26日、27日寒流影響，中部以北、東北部、東部天氣非常寒冷，其中臺中以北及宜蘭地區有持續10度左右或以下氣溫(橙色燈號)發生的機率。(中央氣象署提供)</em></p>
 
 入冬首波寒流25日報到，中央氣象署指出，今天(26日)持續受寒流影響，各地天氣寒冷，清晨平地最低溫出現在桃園楊梅，僅攝氏8度。今天北部及宜蘭氣溫僅有攝氏9至12度，中部整天約12至14度；南部及花東清晨低溫約13至15度，白天高溫約15至17度。特別是清晨及夜間，台南以北及宜花地區有10度以下低溫發生的機會，請多添加衣物注意保暖，使用瓦斯及電暖器具時，請注意通風及用電安全。
 
@@ -66,7 +88,7 @@
 
 [Rti央廣新聞] 俄羅斯與烏克蘭為期48小時的耶誕節停火協議，於格林威治標準時間25日21時1分（台灣時間26日5時1分）結...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb3af15c0-d179-4812-97fb-88f093ae6307.jpg&q=75"></div><p align="center"><em>俄羅斯與烏克蘭為期48小時的耶誕節停火協議已經結束，但在停火期間，雙方仍互控對方違反協議。示意圖 (AI生成)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b3af15c0-d179-4812-97fb-88f093ae6307.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄羅斯與烏克蘭為期48小時的耶誕節停火協議已經結束，但在停火期間，雙方仍互控對方違反協議。示意圖 (AI生成)</em></p>
 
 俄羅斯與烏克蘭為期48小時的耶誕節停火協議，於格林威治標準時間25日21時1分（台灣時間26日5時1分）結束。未來兩週內，莫斯科與基輔還同意另外實施兩段停火。
 
@@ -89,34 +111,6 @@
 俄烏第2次及第3次停火，預定分別在跨年夜及明年1月東正教耶誕節期間實施。
 
 儘管俄烏已同意在耶誕節期間實施3次停火，但由美國主導、旨在永久結束戰爭的談判，迄今進展有限。這場戰爭是第二次世界大戰以來歐洲最嚴重的衝突。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 科威特指控無人機攻擊來自伊拉克境內 警告危險升級
-
-*2026-12-26 06:15｜鄭景懋*
-
-[Rti央廣新聞] 科威特25日指控，24日針對科威特發動的無人機攻擊是從伊拉克境內發起，警告此舉將危及區域安全穩定，要...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1dfcb0ef-8d0e-40dc-ac50-6f80f3c0045e.jpg&q=75"></div><p align="center"><em>科威特再度遭到無人機攻擊後，25日指控，前一天針對科威特發動的無人機攻擊是從伊拉克境內發起。圖為科威特國旗。(Pixabay)</em></p>
-
-科威特25日指控，24日針對科威特發動的無人機攻擊是從伊拉克境內發起，警告此舉將危及區域安全穩定，要求伊拉克採取必要措施，阻止其領土成為敵對行動的基地。這是科威特本週第二度遭遇類似攻擊。
-
-科威特外交部發布聲明指出，對於「來自伊拉克境內的派系、民兵及武裝團體對科威特發動的卑劣攻擊」，予以最強烈譴責。
-
-聲明指出，「這些攻擊讓危險升級，破壞區域安全與穩定。」
-
-科威特22日遭到飛彈及無人機攻擊，伊朗革命衛隊宣稱，他們發動攻擊的目標是科威特一處基地內的美國愛國者飛彈防禦系統。
-
-伊拉克總理柴迪（Ali al-Zaidi）面臨美國施壓，要求遏制伊朗對伊拉克的影響力，現正採取措施試圖將支持伊朗的武裝團體納入國家管控之下。
-
-科威特對伊拉克政府的努力表示肯定，同時敦促伊拉克「採取必要措施制止這些攻擊…確保其領土不被用作敵對行動的基地」。
-
-美國與以色列2月28日對伊朗發動攻擊、引發中東戰爭以來，德黑蘭已多次對波斯灣國家發動攻擊。許多攻擊目標是美軍設施，但也包括民用區域及能源設施。
-
-科威特境內設有數座美國軍事基地。11月底，科威特遭遇數個月來首次致命襲擊，一架無人機發動攻擊，造成兩名義大利籍人士喪生。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -232,37 +226,33 @@
 
 
 ---
-### 南早：美中俄峰會爭辯二戰表述 美建議稱中華民國
+### 黎智英傳因病住院 各界籲港府、習近平允保外就醫或提前釋放
 
-*2026-12-18 22:49｜余思瑩*
+*2026-12-23 11:33｜柳向華*
 
-[Rti央廣新聞] 港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即...
+[Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9cd049a7-a400-4b7c-9a17-af354bfabec0.jpg&q=75"></div><p align="center"><em>美俄中元首11月在深圳舉行歷史性三方會談。美俄中示意圖。(AI生成)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
 
-港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。
+被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發關切。美媒報導，在黎智英健康狀況亮起紅燈下，各界呼籲香港當局和中國領導人習近平發揮政治智慧，讓黎智英保外就醫乃至提前獲釋。
 
-美中俄元首11月19日在深圳舉行歷史性三方會談，會後發表「和平宣言」，對推動聯合國改革、能源穩定與防止核擴散等方面達成共識。
+美國之音(VOA)中文網今天(23日)報導，現年79歲的黎智英被送醫的消息傳出後，大批媒體便聚集在香港瑪麗醫院等候，而急診室外則停放著香港懲教署的囚車及數輛警車，甚至還有搭載港警機動部隊的「戰術巴士」大客車，部分員警還配戴防彈頭盔、身穿防彈衣，並阻止媒體拍攝，另有便衣探員查驗記者證件，如臨大敵。
 
-香港南華早報17日引述3名知情人士報導，在會談前的協商過程，三方激烈爭論。
+港府針對此事，僅由發言人昨天(22日)向媒體表示，凡是有關個別在囚人士隱私的資料，懲教署「均依法保障，不予透露」。香港所有懲教院所都設有醫院或診療室，由衛生署派駐的醫師和擁有護理資格的懲教人員提供24小時醫療服務；如醫師認為有醫療需要，會轉介到公立醫院作進一步檢查。
 
-知情人士指出，中國官員提議在領袖聲明中加入3國在第二次世界大戰期間聯手對抗日本的內容。美國官員則反對這項提議，並表示若納入這段文字，聲明也須另列條款，要求伊朗放棄核武。
+根據報導，在黎智英被傳出入院治療前，英國上、下議院20名跨黨派議員致函香港特首李家超，要求探望黎智英。信中提到，黎智英身患糖尿病及白內障，如今已無法在沒有輔助的情況下獨自站立。
 
-據知情人士表示，華府還提議，在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。
+消息傳出後，美國佛羅里達州共和黨籍聯邦參議員史考特(Rick Scott)22日即在社群媒體X發文聲援黎智英說，「習近平及他的爪牙究竟在害怕什麼？」並指出，「釋放黎智英是出於人道與體面；若任由他在監禁中離世，這將成為香港和中共政權永遠無法洗刷的污點，全世界都在注視」。他並說，絕不會停止為黎智英發聲，黎智英是無辜的，中國當局必須立即釋放他。
 
-中國國家主席習近平9月訪問華府時，中美發布的聯合聲明中提到，中美「是二戰盟友，並肩作戰贏得戰爭勝利」。陸委會當時多次強調，二戰期間真正與美國並肩作戰的是中華民國，中華民國才是美國盟友。
+美國聯邦眾議院「美國與中國共產黨戰略競爭特別委員會」主席穆勒納爾(John Moolenaar)同日發表聲明，推崇黎智英是「香港自由與民主事業的英雄」，呼籲中共立即釋放黎智英，並允許他的親友在醫院自由探視。他並指出，中共在黎智英遭錯誤監禁期間的對待，導致他的健康狀況惡化。
 
-最後和平宣言中沒有出現關於二戰歷史相關表述。
+台灣香港協會理事長桑普表示，黎智英這次入院據傳是因急性肝衰竭，據他所知黎智英生命沒有危險，但情況非常不樂觀，且住院期間沒有機會運動，肌肉流失會越來越嚴重，加上黎智英一直患有非常多疾病，監獄裡又酷暑酷寒，不可能是有益健康的環境。
 
-但習近平在總結講話時提到，「3國都記得二戰期間並肩作戰的歷史」。俄羅斯總統普丁(Vladimir Putin)也提到，3國因「二戰戰勝國身分」而團結在一起。
+華人民主書院協會常務理事曾建元表示，黎智英是政治犯，而中國本來就有保外就醫制度，且常被政治性運用，沒有理由在香港就不能實施這樣的制度，不見得一定要有明文規定才能實施。
 
-川普(Donald Trump)則未提及二戰，他強調3國共同應對其他國家擴散核武的威脅至關重要，並表示，「這正是我們在伊朗採取的行動…我們絕不能讓伊朗擁有核武」。
+曾建元說，香港對生命的尊重應該遠超過中國，讓黎智英在香港以外地區尋求更有效挽救健康的方法，應當是香港政府可以考慮的措施。但他也質疑，以李家超為首的港府官員，是否具備打破常規所需的決斷力。
 
-知情人士指出，北京則不願在會中討論核武管制，但較願意討論關於降低核風險、防止誤判的機制。
-
-知情人士還透露，日本官員曾就中美聲明提及二戰一事向華府表達關切，並敦促美方避免類似情況再次發生。但即使日本沒有介入，美國國務院也會反對納入相關內容。
-
-知情人士說：「(美國國務院)了解北京試圖在東京方面採取的伎倆，以及北京與(日本首相)高市之間的爭端」。
+報導提到，桑普對黎智英能否保外就醫乃至提前獲釋不表樂觀，因為港府持續推動黎智英超過1.2億港元(約新台幣5億元)資產充公的司法程序，顯示當局對他採取「嚴懲到底的強硬基調」並未鬆動。要想特赦黎智英，最大的可能是等他面臨病危的程度，類似2017年中國民主人士劉曉波的情況。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2044,13 +2034,41 @@ AI、高效運算等應用需求暢旺，半導體產業投資動能續強，帶
 
 
 ---
+### 科威特指控無人機攻擊來自伊拉克境內 警告危險升級
+
+*2026-12-26 06:15｜鄭景懋*
+
+[Rti央廣新聞] 科威特25日指控，24日針對科威特發動的無人機攻擊是從伊拉克境內發起，警告此舉將危及區域安全穩定，要...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1dfcb0ef-8d0e-40dc-ac50-6f80f3c0045e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>科威特再度遭到無人機攻擊後，25日指控，前一天針對科威特發動的無人機攻擊是從伊拉克境內發起。圖為科威特國旗。(Pixabay)</em></p>
+
+科威特25日指控，24日針對科威特發動的無人機攻擊是從伊拉克境內發起，警告此舉將危及區域安全穩定，要求伊拉克採取必要措施，阻止其領土成為敵對行動的基地。這是科威特本週第二度遭遇類似攻擊。
+
+科威特外交部發布聲明指出，對於「來自伊拉克境內的派系、民兵及武裝團體對科威特發動的卑劣攻擊」，予以最強烈譴責。
+
+聲明指出，「這些攻擊讓危險升級，破壞區域安全與穩定。」
+
+科威特22日遭到飛彈及無人機攻擊，伊朗革命衛隊宣稱，他們發動攻擊的目標是科威特一處基地內的美國愛國者飛彈防禦系統。
+
+伊拉克總理柴迪（Ali al-Zaidi）面臨美國施壓，要求遏制伊朗對伊拉克的影響力，現正採取措施試圖將支持伊朗的武裝團體納入國家管控之下。
+
+科威特對伊拉克政府的努力表示肯定，同時敦促伊拉克「採取必要措施制止這些攻擊…確保其領土不被用作敵對行動的基地」。
+
+美國與以色列2月28日對伊朗發動攻擊、引發中東戰爭以來，德黑蘭已多次對波斯灣國家發動攻擊。許多攻擊目標是美軍設施，但也包括民用區域及能源設施。
+
+科威特境內設有數座美國軍事基地。11月底，科威特遭遇數個月來首次致命襲擊，一架無人機發動攻擊，造成兩名義大利籍人士喪生。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 伊朗：美伊戰爭期間 曾助中國船隻安全通過荷莫茲海峽
 
 *2026-12-26 06:10｜鄭景懋*
 
 [Rti央廣新聞] 伊朗官方媒體25日引述伊朗首席談判代表談話報導，在美伊交戰期間，伊朗曾採取特別措施，確保中國船隻安...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc6cf70a9-454c-4a91-be07-b29400b57d3c.jpg&q=75"></div><p align="center"><em>伊朗官方透露，在美伊交戰期間，伊朗曾幫助中國船隻安全通過荷莫茲海峽。示意圖 (AI生成圖)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c6cf70a9-454c-4a91-be07-b29400b57d3c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗官方透露，在美伊交戰期間，伊朗曾幫助中國船隻安全通過荷莫茲海峽。示意圖 (AI生成圖)</em></p>
 
 伊朗官方媒體25日引述伊朗首席談判代表談話報導，在美伊交戰期間，伊朗曾採取特別措施，確保中國船隻安全通過具有戰略重要性的荷莫茲海峽（Strait of Hormuz）。
 
@@ -2078,7 +2096,7 @@ AI、高效運算等應用需求暢旺，半導體產業投資動能續強，帶
 
 2026-12-26 06:03(12-26 06:04更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdbdb9133-df1c-4d15-8c41-ccedc4b3c67c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dbdb9133-df1c-4d15-8c41-ccedc4b3c67c.jpg?w=1200&ssl=1&quality=75"></div>
 
 英國國王查爾斯三世(King Charles III)2026年在海格羅夫莊園錄製聖誕致詞。(AFP)
 
@@ -2100,7 +2118,7 @@ AI、高效運算等應用需求暢旺，半導體產業投資動能續強，帶
 
 [Rti央廣新聞] 美國國防部在耶誕夜公布新版網路戰略，主張對外國敵手採取更主動應對。其中重點包括讓民間企業直接參與...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F56f6f77f-0055-464e-9916-8607ae8bef26.jpg&q=75"></div><p align="center"><em>美國國防部在耶誕夜公布新版網路戰略，要讓軍方和業界網路專家更緊密合作，外界預料可能改變美國數位戰作戰方式。圖為美國國防部所在的五角大廈。 (圖:美國防部)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/56f6f77f-0055-464e-9916-8607ae8bef26.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國國防部在耶誕夜公布新版網路戰略，要讓軍方和業界網路專家更緊密合作，外界預料可能改變美國數位戰作戰方式。圖為美國國防部所在的五角大廈。 (圖:美國防部)</em></p>
 
 美國國防部在耶誕夜公布新版網路戰略，主張對外國敵手採取更主動應對。其中重點包括讓民間企業直接參與網路軍事任務、擴大運用人工智慧（AI）及將中國列為首要疑慮來源。
 
@@ -2140,7 +2158,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 俄媒報導，俄羅斯天然氣集團公司表示，將繼續擴大對中國的天然氣出口，預計下月啟動對中國的「遠東」天...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F92fd2eae-d1e1-47e2-8efe-2bbee510192c.jpg&q=75"></div><p align="center"><em>俄羅斯預計下月啟動對中國的「遠東」天然氣輸送路線，將可擴大對中輸送天然氣。圖為俄羅斯西伯利亞力量號(Power of Siberia)天然氣管線。(路透社/達志影像)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/92fd2eae-d1e1-47e2-8efe-2bbee510192c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄羅斯預計下月啟動對中國的「遠東」天然氣輸送路線，將可擴大對中輸送天然氣。圖為俄羅斯西伯利亞力量號(Power of Siberia)天然氣管線。(路透社/達志影像)</em></p>
 
 俄媒報導，俄羅斯天然氣集團公司表示，將繼續擴大對中國的天然氣出口，預計下月啟動對中國的「遠東」天然氣輸送路線。
 
@@ -2170,7 +2188,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 日本一名陸上自衛隊員參加「私人訓練」後死亡，防衛省25日公布初期報告，指出多項顯示事件異常及可能涉...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8b3f74a0-53bf-46b1-8b88-a8c93f9e385b.jpg&q=75"></div><p align="center"><em>在日本一名自衛隊員遭虐死案發現通報失靈後，日本防衛大臣小泉進次郎(圖)要求未來除病故外，一律直接上報。(AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8b3f74a0-53bf-46b1-8b88-a8c93f9e385b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在日本一名自衛隊員遭虐死案發現通報失靈後，日本防衛大臣小泉進次郎(圖)要求未來除病故外，一律直接上報。(AFP)</em></p>
 
 日本一名陸上自衛隊員參加「私人訓練」後死亡，防衛省25日公布初期報告，指出多項顯示事件異常及可能涉及犯罪的重要資訊，未能呈報防衛大臣小泉進次郎。小泉坦承自身也有該反省之處，下令今後除了病故外，所有自衛隊員死亡案件均須由各幕僚長直接向防衛大臣報告。
 
@@ -2204,7 +2222,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 2026-12-26 05:44(12-26 05:52更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F92ff202b-0aa7-452d-a46b-0f88b0ebda62.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/92ff202b-0aa7-452d-a46b-0f88b0ebda62.jpg?w=1200&ssl=1&quality=75"></div>
 
 歐盟譴責俄羅斯飛彈疑似侵犯芬蘭領空是魯莽的挑釁行為。示意圖。(AI生成)
 
@@ -2226,7 +2244,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 孟加拉前總理哈希納(Sheikh Hasina)所屬政黨「人民聯盟黨」(Awami League)表示，這位在2024年一場起義...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdde86401-0557-4d49-ae09-ce30332b4915.jpg&q=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)將於28日結束流亡歲月，從印度返國。 檔案照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dde86401-0557-4d49-ae09-ce30332b4915.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)將於28日結束流亡歲月，從印度返國。 檔案照。</em></p>
 
 孟加拉前總理哈希納(Sheikh Hasina)所屬政黨「人民聯盟黨」(Awami League)表示，這位在2024年一場起義中遭推翻下台的前總理，將於28日自印度結束流亡返國，號召支持者大規模集結。
 
@@ -2258,7 +2276,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。根據預測，明天下午至入夜不久，...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9a8ad994-c271-4e08-ad94-865f75d215c4.jpg&q=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9a8ad994-c271-4e08-ad94-865f75d215c4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
 
 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。 根據預測，明天下午至入夜不久，關東南部部分平地可能下雪或降霰。日本海沿岸則將迎來大雪，部分地區48小時降雪量恐達100公分，為年末返鄉及出遊交通增添變數。 日本氣象資訊網站tenki.jp報導，明天至後天(27日)，日本將受到強烈的冬季型氣壓配置影響，北日本及西日本的日本海沿岸地區，上空約1500公尺處將有攝氏零下12度以下的冷空氣流入，是今年入冬以來最強的一波寒流。 關東及東海地區明後2天主要在山區降雪，不過，明天下午關東南部的平地也可能下雪或降霰，東京都心也有機會見到雪花。 這波平地降雪預計從午後持續至入夜不久，時間不長、雪量也不多，但內陸部分地區到了晚間可能覆上一層薄雪，開車出門的民眾須留意路況變化及路面結冰。 相較下，日本海沿岸的雪勢將更為猛烈。北陸、近畿北部及山陰地區受到「日本海寒帶氣團輻合帶」(JPCZ)影響，雪勢可能在短時間內迅速增強，積雪厚度也會快速增加，預計截至27日下午6時的48小時降雪量，部分地區可能達到100公分左右，恐發生車輛受困、交通中斷等情況。 所謂「日本海寒帶氣團輻合帶」，是指來自西伯利亞的冷空氣受到朝鮮半島北部長白山脈阻擋，分成兩股氣流後，在日本海上空重新匯合，使雪雲更容易發展。當這些雪雲接連移入陸地，往往會在短時間內帶來驚人的降雪量。 此外，平時較少下雪的近畿南部、山陽及四國地區，這次也可能出現積雪。北海道及東北地區從今天起不僅雪勢增強，風勢也將逐漸加大，恐因暴風雪導致能見度下降，對交通的影響可能持續至27日。 由於這波寒流正好碰上日本年末返鄉及出遊高峰，專家提醒，民眾出門前除了掌握最新天氣預報，也別忘了確認道路及交通資訊，必要時可考慮調整出發時間或變更路線，避免行程受到大雪影響。
 
@@ -2272,7 +2290,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd5910868-ed65-4f70-bf43-49d990f201fb.jpg&q=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d5910868-ed65-4f70-bf43-49d990f201fb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
 
 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的漁場，盛產如紅帝王蟹(red king crab)和雪蟹(snow crab)等高經濟價值的物種。然而，該地區正浮現一項新危機，威脅到這些珍貴物種的繁殖、骨骼與外殼建構、以及生長發育的能力。
 
@@ -2306,7 +2324,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 蘇丹政府的國防軍（SAF）今天（25日）表示，正與自衣索比亞越境的準軍事組織「快速支援部隊」（Rapid ...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5200e7f9-ce08-4199-a2c6-8491d67febda.jpg&q=75"></div><p align="center"><em>蘇丹內戰已持續3年，造成數百萬人流離失所。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5200e7f9-ce08-4199-a2c6-8491d67febda.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>蘇丹內戰已持續3年，造成數百萬人流離失所。資料照片。</em></p>
 
 蘇丹政府的國防軍（SAF）今天（25日）表示，正與自衣索比亞越境的準軍事組織「快速支援部隊」（Rapid Support Forces, RSF）武裝人員交火。
 
@@ -2344,7 +2362,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 芬蘭總統史塔布(Alexander Stubb)今天(25日)表示，芬蘭空軍擊落的一個無人飛行物體，極有可能是俄羅斯...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F966b7bf4-34a6-411d-b3c8-8a89cda52df6.jpg&q=75"></div><p align="center"><em>芬蘭總統史塔布(Alexander Stubb)表示，芬蘭軍方擊落的一個無人飛行物體，極有可能是俄羅斯飛彈。資料照片。(圖：X平台/@alexstubb)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/966b7bf4-34a6-411d-b3c8-8a89cda52df6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統史塔布(Alexander Stubb)表示，芬蘭軍方擊落的一個無人飛行物體，極有可能是俄羅斯飛彈。資料照片。(圖：X平台/@alexstubb)</em></p>
 
 芬蘭總統史塔布(Alexander Stubb)今天(25日)表示，芬蘭空軍擊落的一個無人飛行物體，極有可能是俄羅斯的飛彈，並補充說，這似乎並非針對芬蘭的蓄意行動。
 
@@ -2374,7 +2392,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 伊朗國營媒體25日引述伊朗首席談判代表說法指出，在與美國交戰期間，伊朗採取相關措施，以確保中國船隻...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6dd7ced8-4117-499c-9ebe-ccc0c9115fb9.jpg&q=75"></div><p align="center"><em>伊朗國會議長卡利巴夫(⁠Mohammad Baqer ​Qalibaf)表示，伊朗協中國船隻通過荷莫茲海峽。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6dd7ced8-4117-499c-9ebe-ccc0c9115fb9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗國會議長卡利巴夫(⁠Mohammad Baqer ​Qalibaf)表示，伊朗協中國船隻通過荷莫茲海峽。資料照。</em></p>
 
 伊朗國營媒體25日引述伊朗首席談判代表說法指出，在與美國交戰期間，伊朗採取相關措施，以確保中國船隻安全通過具戰略地位的荷莫茲海峽（Strait of Hormuz）。
 
@@ -2406,7 +2424,7 @@ AI是五角大廈這份網路新戰略的另個主要支柱。美軍盼以機器
 
 [Rti央廣新聞] 日本81歲知名主持人塔摩利今天(25日)在朝日電視台長壽音樂節目MUSIC STATION年末特別節目中，突然宣...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F37e11f80-8c98-4c32-954e-462ec2052ce1.jpg&q=75"></div><p align="center"><em>日本長壽音樂節目MUSIC STATION主持人塔摩利宣布卸任。 (X@Mst_com)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/37e11f80-8c98-4c32-954e-462ec2052ce1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本長壽音樂節目MUSIC STATION主持人塔摩利宣布卸任。 (X@Mst_com)</em></p>
 
 日本81歲知名主持人塔摩利今天(25日)在朝日電視台長壽音樂節目MUSIC STATION年末特別節目中，突然宣布將卸下主持棒，告別這個陪伴觀眾近40年的舞台。
 
@@ -2428,7 +2446,7 @@ MUSIC STATION於1986年開播，塔摩利自1987年4月3日起擔任主持人，
 
 [Rti央廣新聞] 英國白金漢宮發布聲明表示，王后卡蜜拉（Queen Camilla）罹患季節性流感，目前正康復中，將缺席今天(...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F65761ced-8d83-44b9-9809-4aef0fc64739.jpg&q=75"></div><p align="center"><em>英國王后卡蜜拉(Queen Camilla)罹患流感 ，缺席王室耶誕節禮拜。圖為卡蜜拉(前排左)2026年12日10日出席倫敦一場耶誕節慈善茶會。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/65761ced-8d83-44b9-9809-4aef0fc64739.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英國王后卡蜜拉(Queen Camilla)罹患流感 ，缺席王室耶誕節禮拜。圖為卡蜜拉(前排左)2026年12日10日出席倫敦一場耶誕節慈善茶會。資料照片。</em></p>
 
 英國白金漢宮發布聲明表示，王后卡蜜拉（Queen Camilla）罹患季節性流感，目前正康復中，將缺席今天(25日)舉行的王室傳統耶誕節禮拜活動。
 
@@ -2494,7 +2512,7 @@ MUSIC STATION於1986年開播，塔摩利自1987年4月3日起擔任主持人，
 
 [Rti央廣新聞] 以伊斯蘭教為國教的馬爾地夫，政府已下令全國停止慶祝耶誕節，範圍包括觀光度假村及民宿，並指示執法單...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbd342cd7-b0ed-42d0-9da4-543972d38419.jpg&q=75"></div><p align="center"><em>以伊斯蘭教為國教的馬爾地夫，政府已下令全國停止慶祝耶誕節。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bd342cd7-b0ed-42d0-9da4-543972d38419.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>以伊斯蘭教為國教的馬爾地夫，政府已下令全國停止慶祝耶誕節。資料照片。</em></p>
 
 以伊斯蘭教為國教的馬爾地夫，政府已下令全國停止慶祝耶誕節，範圍包括觀光度假村及民宿，並指示執法單位制止相關活動，對主辦者採取法律行動；同時，澳洲更新對馬爾地夫的旅遊警示。 「新印度快報」（The New Indian Express）報導，馬爾地夫伊斯蘭事務與宗教基金部（Ministry of Islamic Affairs and Endowments）於12月21日發布命令，禁止慶祝或宣傳耶誕節活動，包括設置耶誕樹、穿著耶誕老人服裝，以及舉辦音樂表演和派對等聚會。限制範圍涵蓋商業場所，還有外國遊客經常造訪的有人居住島嶼。 12月正是國際旅客前往馬爾地夫度過耶誕節與新年假期的旅遊旺季，對該國觀光產業至關重要。 馬爾地夫憲法第10條將伊斯蘭教定為國教。伊斯蘭事務與宗教基金部援引憲法及「馬爾地夫人民宗教團結保護法」（Law on the Protection of the Religious Unity of the Maldivian People）指出，公開展現或慶祝伊斯蘭教以外的宗教活動或節日，均屬禁止行為。 同時，澳洲更新了對馬爾地夫的旅遊警示，提醒旅客，在當地公開實踐伊斯蘭教以外的宗教屬於違法行為，並呼籲旅客尊重當地宗教與文化習俗。 澳洲政府網站Smartraveller的最新海外旅行指南也警告，販毒、謀殺等重大犯罪在當地可能被判處死刑。 警示指出，馬爾地夫12月23日通過實施死刑的相關法律。 此外，澳洲仍建議前往馬爾地夫的旅客保持高度警覺，因為當地存在發生社會動亂與恐怖攻擊的風險。
 
@@ -2510,7 +2528,7 @@ MUSIC STATION於1986年開播，塔摩利自1987年4月3日起擔任主持人，
 
 2026-12-25 19:21(12-25 19:30更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1f224b13-842e-47ad-b074-600148e3d27c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1f224b13-842e-47ad-b074-600148e3d27c.jpg?w=1200&ssl=1&quality=75"></div>
 
 剛果民主共和國首都金夏沙歷經4天暴雨，造成財物損失和上百人喪生。(示意圖/unsplash)
 
@@ -2540,7 +2558,7 @@ MUSIC STATION於1986年開播，塔摩利自1987年4月3日起擔任主持人，
 
 2026-12-25 19:00(12-25 19:05更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77812fde-5a11-4f3f-988d-e1a9f5a8cf3d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77812fde-5a11-4f3f-988d-e1a9f5a8cf3d.jpg?w=1200&ssl=1&quality=75"></div>
 
 烏克蘭札波羅熱（Zaporizhzhia）市中心豎立高約20公尺的耶誕樹，並罩上巨大的反無人機防護網，讓居民在戰火中能感受節慶氣氛。
 
@@ -2558,7 +2576,7 @@ MUSIC STATION於1986年開播，塔摩利自1987年4月3日起擔任主持人，
 
 [Rti央廣新聞] 泰國國際航空公司(Thai Airways International，簡稱泰航)董事會今天(25日)召開會議，審議新任執行長...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2dde6d1e-c05b-4dab-bff1-176f66099f20.jpg&q=75"></div><p align="center"><em>瓦蘭卡娜(Varangkana Luerojvong)出任泰航新任執行長。(泰航官網)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2dde6d1e-c05b-4dab-bff1-176f66099f20.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瓦蘭卡娜(Varangkana Luerojvong)出任泰航新任執行長。(泰航官網)</em></p>
 
 泰國國際航空公司(Thai Airways International，簡稱泰航)董事會今天(25日)召開會議，審議新任執行長(CEO)遴選結果，並通過提名委員會提出的人事任命案，同意由瓦蘭卡娜(Varangkana Luerojvong)出任新任執行長，預計於2027年1月1日正式履新。她將成為泰航首位正式獲任命的女性執行長，公司預計於25日晚間向泰國證券交易所(SET)正式通報相關人事異動。
 
@@ -2573,29 +2591,5 @@ MUSIC STATION於1986年開播，塔摩利自1987年4月3日起擔任主持人，
 從第一線地勤服務人員到航空餐飲事業管理階層，再至航空支援業務高階主管，瓦蘭卡娜在泰航累積近30年工作經驗，其職涯涵蓋航空服務及企業營運管理等不同領域。
 
 截至25日下午，泰航董事會已通過相關人事任命案，預計於當日晚間向泰國證券交易所提交正式公告。新任執行長預計於2027年1月1日開始履行職務，至於新一年度的經營策略、業務發展方向及具體營運計畫，目前尚未公布。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 教宗聖誕講道示警AI風險 籲「以人性為發展準則」
-
-*2026-12-25 18:31｜李昱葳*
-
-[Rti央廣新聞] 教宗良十四世（Pope Leo XIV）25日在聖誕講道中，警告人工智慧（AI）帶來的風險，並抨擊他所指控的「企...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F12ab3909-d785-4686-910b-117ca315d2e4.jpg&q=75"></div><p align="center"><em>教宗良十四世在梵蒂岡聖伯多祿大殿主持聖誕彌撒。</em></p>
-
-教宗良十四世（Pope Leo XIV）25日在聖誕講道中，警告人工智慧（AI）帶來的風險，並抨擊他所指控的「企圖利用經濟利益掌控人類」的現象。教宗在聖誕節發出這番懇切呼籲，聖誕節是基督教曆法中最重要的日子之一。
-
-良十四世是首位美國籍教宗，他將對AI的關切列為任內的重點。在19個月前，也就是他上任第三天，便首度公開談及此議題。
-
-聖誕節是全球基督徒慶祝耶穌誕辰的日子，而教宗在25日的演說中表示，聖嬰誕生於馬廄的故事顯示，上帝看重的不是成功或市場效率，而是人性本身。
-
-教宗在聖伯多祿大殿（St. Peter's Basilica）對眾多信徒表示：「隨著人工智慧帶來的挑戰……變得日益複雜且迫切，神道成肉身的宣示就更顯得有分量且真切。」
-
-他說：「全能的造物主以脆弱受造物的姿態來到我們身邊，完全仰賴他人、需要照料，但也正因如此，擺脫了權力與功利主義的一切邏輯。」
-
-他對於「將人類生命置於經濟利益與權力追逐之下的傾向」感到悲痛。他也表示，唯有將人性「作為發展的準則」，科技進步才是正面的。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

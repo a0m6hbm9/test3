@@ -1,8 +1,44 @@
+### 龙邦新村获17万提升基设 居民受促勿丢厨余入沟渠
+
+*2026-12-26 00:00｜蔡琦淮*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/eadffbd230d54ec7bf9c6e85636b96ce.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>龙邦新村获17万提升基设 居民受促勿丢厨余入沟渠</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bf37c29921bb49cf100cc0bb04b7b86a.jpg?w=1200&ssl=1&quality=75"></div>
+
+（龙邦26日讯）龙邦新村今年获拨17万令吉新村拨款，以提升沟渠、篮球场与局部路段，惟近日甫获维修的沟渠，却被人随意倾倒垃圾与厨余！
+
+村委会对此敦促村民共同爱护与维护各项基设，确保延长各基设寿命并造福村民。
+
+龙邦新村村长邓月嫦指出，该村今年获得房地部拨款17万令吉，以提升新村大路的沟渠，该工程耗时约1个月完成，并约于两周前竣工。
+
+然而，她说，经巡视后发现，已获提升的沟渠被村民肆意乱丢垃圾和厨余，不仅散发臭味造成卫生问题，若未及时制止，恐会造成沟渠阻塞，继而引发水灾风险。
+
+她日前率领《雪兰莪媒体》巡视已完成提升工程时强调，沟渠是用于排水的基本设施，而非供居民倾倒厨余的”垃圾处“，因此，她提醒并劝勉村民爱护所有基础设施，正确倾倒垃圾，避免沟渠因受到阻塞并影响水流。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fd3159aa18c7c7c0dfefeebfec4a53b5.jpg?w=1200&ssl=1&quality=75"></div>
+
+出席者包括龙邦新村委员会财政陈国安、村委邓月好和陈思婷。
+
+邓月嫦表示，该路段乃新村的主要道路，当地沟渠至少20年没更新与提升，因此早已陈旧不堪，部分结构甚至坍塌，如迟迟不维修，恐会影响排水顺畅度。
+
+”虽然龙邦新村不曾发生水灾，但沟渠设施早已破旧不堪，故我们向房地部申请拨款以提升沟渠，并已获批和竣工，包括重建并加宽沟渠提高负荷量。“
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bb2028e1ebd6743ce865040f9853749d.jpg?w=1200&ssl=1&quality=75"></div>
+
+邓月嫦说，早前其他路段已获提升，而相关工程乃分阶段进行，因此村委会明年将再呈拨款申请，以期展开重铺道路工程，希望透过优化新村基础设施，造福村民。
+
+此外，她提及，除了上述工程外，今年度的拨款也用于提升村内的篮球场，包括安装围栏，维修和重铺地面并增设洋灰观众席，以便当地年轻村民享有更舒适的运动设施。
+
+標籤：龙邦、新村拨款、提升沟渠
+
+
+---
 ### 安华：严打舞弊与滥权 遏制公帑流失绝不妥协
 
 *2026-12-25 12:17｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F996bbd7adbd02d8c8c8f485a849746f0.jpg&q=75"></div><p align="center"><em>安华：严打舞弊与滥权 遏制公帑流失绝不妥协</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/996bbd7adbd02d8c8c8f485a849746f0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：严打舞弊与滥权 遏制公帑流失绝不妥协</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华警告将采取更严厉的行动，以打击任何一方涉及舞弊、造成公帑流失及滥用职权的行为。
 
@@ -30,9 +66,9 @@
 
 *2026-12-25 11:59｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F56854dea4e27f824dd3c4b8a327c91c2.png&q=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/56854dea4e27f824dd3c4b8a327c91c2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb1694998089fb34b81eba5241a2ad110.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1694998089fb34b81eba5241a2ad110.jpg?w=1200&ssl=1&quality=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华说，对于国家元首苏丹依布拉欣陛下 谕令现任部长和副部长 继续留任，各方必须以积极态度看待。
 
@@ -68,7 +104,7 @@
 
 *2026-12-25 11:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd310822813ec25185c94be592e417b10.jpg&q=75"></div><p align="center"><em>电商诈骗案首11个月捕4652人 受害者增三成至1.9万</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d310822813ec25185c94be592e417b10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>电商诈骗案首11个月捕4652人 受害者增三成至1.9万</em></p>
 
 （莎阿南25日讯）电子商务诈骗活动猖獗，今年1月至11月共有4652人因涉及电商罪案被捕，受害人数更比去年增加30.6%。
 
@@ -96,7 +132,7 @@
 
 *2026-12-25 11:19｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fa018e8cccc519593dbf645bbba9e7d5e.jpg&q=75"></div><p align="center"><em>安华提醒家长善用学校假期 陪伴孩子增进亲子关系</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/a018e8cccc519593dbf645bbba9e7d5e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华提醒家长善用学校假期 陪伴孩子增进亲子关系</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
 
@@ -118,9 +154,9 @@
 
 *2026-12-25 10:58｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6e4cdef12af5ca6673a290337b88b577.jpg&q=75"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/6e4cdef12af5ca6673a290337b88b577.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F08c4cc70408c42d2b0af4e7990bca543.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/08c4cc70408c42d2b0af4e7990bca543.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）冷巴再也区州议员赛阿末指出，在其选区分阶段实施的防洪工程已凑效，自2021年底以来，当地未再发生严重的水灾事故。
 
@@ -170,9 +206,9 @@
 
 *2026-12-25 10:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd13ff00b4022d3f1fee69895be64b739.jpg&q=75"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F62990ba93f4dc732af6112019ac11e18.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/62990ba93f4dc732af6112019ac11e18.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）瓜拉冷岳县夜市小贩因违反多项卫生及食品安全条例，遭地方政府开出43张违例通知。
 
@@ -196,7 +232,7 @@
 
 *2026-12-25 10:01｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5bbcfefa5fd4cdb4548f6c496eec5285.jpg&q=75"></div><p align="center"><em>电缆被偷酿ECRL服务受影响 幸已恢复运作</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5bbcfefa5fd4cdb4548f6c496eec5285.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>电缆被偷酿ECRL服务受影响 幸已恢复运作</em></p>
 
 （吉隆坡25日讯）东海岸铁路（ECRL）文冬至马兰路段，今日因发生电缆盗窃事件导致列车服务一度受阻，所幸目前已恢复运作。
 
@@ -222,7 +258,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者32岁儿子日前被捕后，即日起被延扣7天，以协助调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
 
 （莎阿南25日讯）51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者日前被捕后，即日起被延扣7天，以协助调查。
 
@@ -252,7 +288,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 南北大道（PLUS）第265.7公里处，即美诺拉隧道通往怡保方向的路段，今早发生一起涉及两辆拖格罗里的交通事故，导致南下方向出现长达20公里的车龙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F74e3af9d9fb63bc7929065a64a72c29d.jpg&q=75"></div><p align="center"><em>南北大道今晨发生罗里相撞 南下方向现20公里车龙</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/74e3af9d9fb63bc7929065a64a72c29d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南北大道今晨发生罗里相撞 南下方向现20公里车龙</em></p>
 
 （怡保25日讯）南北大道（PLUS）第265.7公里处，即美诺拉隧道（Terowong Menora）通往怡保方向的路段，今早发生一起涉及两辆拖格罗里的交通事故，导致南下方向出现长达20公里的车龙。
 
@@ -276,7 +312,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 09:12｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75"></div><p align="center"><em>圣诞节遇持续降雨 雪隆与9州属料有雨至7pm</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞节遇持续降雨 雪隆与9州属料有雨至7pm</em></p>
 
 （莎阿南25日讯）圣诞节遇持续降雨！全国10个州属，包括雪兰莪、吉隆坡和布城皆预计将出现雷雨天气，直至今日晚上7时。
 
@@ -296,7 +332,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 08:58｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F089a0985cad3d8e8fd7ec5938da4c83f.jpg&q=75"></div><p align="center"><em>仍获大部分议员支持 安华：没理由解散国会</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/089a0985cad3d8e8fd7ec5938da4c83f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>仍获大部分议员支持 安华：没理由解散国会</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，鉴于昌明政府仍获得 大部分国会议员 的力挺，因此没有必要在现阶段解散国会。
 
@@ -332,9 +368,9 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ede05171f7f43f889c7365e0c11b1d2c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/227750572714dc1f47b73def52767ab3.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）巴生中路甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam）一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
@@ -354,7 +390,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 08:43｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fselangorjournal.my%2Fwp-content%2Fuploads%2F2023%2F04%2FFW1289833_PTJ35_27022023_KLIA.jpg&q=75"></div><p align="center"><em>内政部元旦推外籍人士数码身份 MyNIISe原用户无需重新注册</em></p>
+<div align="center"><img src="https://i0.wp.com/selangorjournal.my/wp-content/uploads/2023/04/FW1289833_PTJ35_27022023_KLIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>内政部元旦推外籍人士数码身份 MyNIISe原用户无需重新注册</em></p>
 
 （布城25日讯）内政部将从明年1月1日起推介外籍人士数码身份（FDID），为国家综合移民系统（MyNIISe）应用程序的非公民用户提供数码身份验证机制。
 
@@ -384,7 +420,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 08:13｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0285e1cf2d5b0728ff5e19e0bf9f283e.png&q=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
 
 （莎阿南12日讯）马来西亚气象局预测，雪兰莪州6个县属将出现雷暴、豪雨及强风天气，预料持续至下午5时。
 
@@ -402,9 +438,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 雪邦市议会计划在赛城开发数码孪生城市系统，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9751c74ea6ccb5e24e381e29f60fb69.jpg&q=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda2d774f58f69c5977b0e48fa3c48c30.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/da2d774f58f69c5977b0e48fa3c48c30.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）雪邦市议会计划在赛城（Cyberjaya）开发数码孪生城市系统 （Sistem bandar kembar digital） ，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
@@ -434,7 +470,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 07:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F07%2F52123c09fb5f0f1d311349233cda2938.jpg&q=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/07/52123c09fb5f0f1d311349233cda2938.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
 
 （莎阿南25日讯）针对社交媒体流传，有关士拉央医院一名14岁少年病患治疗质量受损的事件，雪兰莪州卫生局今日发文告澄清，院方一直为病患提供全面治疗与严密监护，敦促外界勿做任何未经证实的揣测。
 
@@ -466,9 +502,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 07:37｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F913abee61b1df9896eaad70a68031b2c.jpg&q=75"></div><p align="center"><em>雪移民局突袭龙溪2员工宿舍 揭多项违规捕3外籍男</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/913abee61b1df9896eaad70a68031b2c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪移民局突袭龙溪2员工宿舍 揭多项违规捕3外籍男</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff7ee8e3e448b8f8c73a6ff4466189291.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f7ee8e3e448b8f8c73a6ff4466189291.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）雪兰莪州移民局（JIM）日前在龙溪的甘榜武吉达玛（Kampung Bukit Damar）两处员工宿舍，展开联合执法行动时揭发多项违规行为，共逮捕3名孟加拉籍男子。
 
@@ -504,7 +540,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 07:21｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F44f707f05e77eb3807a089e721fa1dc8.png&q=75"></div><p align="center"><em>轿车与罗里平安夜相撞 2女子与罗里司机受重伤</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/44f707f05e77eb3807a089e721fa1dc8.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>轿车与罗里平安夜相撞 2女子与罗里司机受重伤</em></p>
 
 （鹅唛25日讯）加叻大道于平安夜发生严重车祸，一辆轿车与罗里相撞，导致2名女子和受困的罗里司机身受重伤，另一名女子则蒙受轻伤。
 
@@ -528,7 +564,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:57｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1c8170162ffea1d3945d1c7f2c5d9ae1.jpg&q=75"></div><p align="center"><em>巴基斯坦葬礼遇袭至少27死 安华敦促将涉案者绳之以法</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1c8170162ffea1d3945d1c7f2c5d9ae1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴基斯坦葬礼遇袭至少27死 安华敦促将涉案者绳之以法</em></p>
 
 （吉隆坡25日讯）首相拿督斯里安华指出，马来西亚强烈谴责发生在巴基斯坦西北部一场葬礼的自杀式炸弹袭击事件，并敦促将涉案者绳之以法。
 
@@ -554,7 +590,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:42｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>安邦发生“拖车纠纷” 男子被5拖车员殴打</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>安邦发生“拖车纠纷” 男子被5拖车员殴打</em></p>
 
 （安邦再也25日讯）第二中环公路的安邦莲花超市附近，日前发生“拖车纠纷”，一名男子疑因拖欠车贷而与5名拖车员发生肢体冲突，期间更被围殴至受伤。
 
@@ -564,7 +600,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 “经调查，相信这起事件与事主拖欠车贷长达3个月有关，据悉事主此前曾通过所谓的‘续供’安排，将车辆交由另一人接手偿还贷款，惟有关安排疑引发后续纠纷。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F808f5c34b635cb69091168d939fb2133.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/808f5c34b635cb69091168d939fb2133.png?w=1200&ssl=1&quality=75"></div>
 
 凯鲁表示，警方发现，事发过程被拍下并于12月24日晚上9时05分，在Threads上广为流传而引发关注，目前警方已援引刑事法典第147条文（骚乱）、第427条文（蓄意破坏）及第379A条文（偷窃机动车辆），展开调查。
 
@@ -582,7 +618,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:24｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F81a510ddd2eb654b58dd13d47c8d576a.jpg&q=75"></div><p align="center"><em>主妇误信兼职骗局 痛失逾8万令吉</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/81a510ddd2eb654b58dd13d47c8d576a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>主妇误信兼职骗局 痛失逾8万令吉</em></p>
 
 （瓜拉登嘉楼25日讯）又是招聘骗局！一名家庭主妇误坠线上兼职招聘诈骗圈套，白白损失逾8万令吉。
 
@@ -628,7 +664,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 05:25｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Febe23f02c20c9656858e4b1260eab731.webp&q=75"></div><p align="center"><em>骑车期间失控撞路牌电线杆 14岁男学生魂断公路</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ebe23f02c20c9656858e4b1260eab731.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>骑车期间失控撞路牌电线杆 14岁男学生魂断公路</em></p>
 
 （登嘉楼25日讯）士兆班达柏迈苏里（Bandar Permaisuri）昨日（24日）发生一起夺命车祸，一名14岁男中学生骑摩托车时，疑失控翻覆并撞上路牌和电线杆，不幸伤重毙命。
 
@@ -654,7 +690,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 04:41｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F08%2Ff4a4d7af75c0d447ed499bc275875086.jpg&q=75"></div><p align="center"><em>大马年底前料迎来17新航司 与各国网络衔接进一步加强</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/08/f4a4d7af75c0d447ed499bc275875086.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大马年底前料迎来17新航司 与各国网络衔接进一步加强</em></p>
 
 （吉隆坡25日讯）马来西亚机场控股公司（Malaysia Airports） 透露，预计今年结束前，共有多达17家新航空公司在我国投入营运，显示大马与其他国家的航空网络衔接，日益紧密。
 
@@ -688,7 +724,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 04:21｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd346911e41690e7ccc3096340f78bde0.png&q=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d346911e41690e7ccc3096340f78bde0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
 
 （莎阿南25日讯）一名曾在政府关联公司（GLC）就职的退休人士，被冒充警员的诈骗集团以涉嫌洗黑钱为由诈骗，最终损失49万3996令吉。
 
@@ -712,7 +748,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 05:42｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a0066700d1f6c2da16d2cd4428b4767.jpg&q=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a0066700d1f6c2da16d2cd4428b4767.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
 
 （莎阿南25日讯）雪兰莪苏丹沙拉夫丁殿下与苏丹后东姑诺拉希金配合圣诞节，呼吁全体人民继续加强团结，巩固多元种族和宗教社会的和谐关系。
 
@@ -732,9 +768,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 05:04｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0d5138c82585e3af24c1d810876cf8d3.jpg&q=75"></div><p align="center"><em>黄瑞林促各部门摒弃”耍太极”文化 共解LRT周边设施问题</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0d5138c82585e3af24c1d810876cf8d3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄瑞林促各部门摒弃”耍太极”文化 共解LRT周边设施问题</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9bc8f82205981b74f7ca7c507cc38056.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9bc8f82205981b74f7ca7c507cc38056.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）雪兰莪地方政府、旅游及新村行政议员拿督黄瑞林强调，各政府部门必须摒弃互相推卸责任的“耍太极”文化，以便共同解决轻快铁（LRT）车站沿线周边的公共设施问题。
 
@@ -776,9 +812,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 03:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fb78e4b977cb1a8eaa1a0c7054636e0d6.jpg&q=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/b78e4b977cb1a8eaa1a0c7054636e0d6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa81be2196171c1cc8038e4d302144c2d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a81be2196171c1cc8038e4d302144c2d.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）雪兰莪州政府目前正规划建设长达30公里的人行道设施，并将每隔2、3个月召开会议，密切监督及维护相关设施，确保为公众创造更多出行便利。
 
@@ -792,7 +828,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 据悉，截至目前，雪州已拥有总长87公里的人行道，另有30公里的人行道正在规划中，以方便居民出行，预计到2027年中，将有更多新的人行道竣工，惟部分路段仍需更多时间才能完成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fbca77fca513c2f31725c7cacebda0410.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/bca77fca513c2f31725c7cacebda0410.jpg?w=1200&ssl=1&quality=75"></div>
 
 然而，工程的竣工速度并非唯一考量，施工质量仍是首要重点，以确保工程不会草率进行或敷衍了事。
 
@@ -812,11 +848,11 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 02:45｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a7f38eeaadadbde9dc1bd4b9329ad91.jpg&q=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a7f38eeaadadbde9dc1bd4b9329ad91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0bbfaa5510de93a7fefcabb3b64a3048.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bbfaa5510de93a7fefcabb3b64a3048.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754d36221850673f047f69c18bf675cd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754d36221850673f047f69c18bf675cd.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）巴生武吉拉惹路口靠近永旺购物中心（AEON Bukit Raja）的路旁沟渠遭人乱丢垃圾，可能影响排水系统运作，增加发生闪电水灾的风险。
 
@@ -838,9 +874,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 02:23｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fabf7aa353634287bdb27d6739dc820b6.jpg&q=75"></div><p align="center"><em>雪州卫生局突检瓜冷建筑工地 起获疑未注册药物</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/abf7aa353634287bdb27d6739dc820b6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州卫生局突检瓜冷建筑工地 起获疑未注册药物</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff8591fd80e29b3fc22ee14a6b245376f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f8591fd80e29b3fc22ee14a6b245376f.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）雪兰莪州卫生局（JKNS）于12月18日联合执法行动中，在瓜拉冷岳一处建筑工地起获疑未向卫生部注册的药物产品。
 
@@ -864,7 +900,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 02:04｜Nadiah Zamlus*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fd0e37ee599a221e0fb16d0e4c7868e13.jpg&q=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d0e37ee599a221e0fb16d0e4c7868e13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
 
 （莎阿南25日讯）为有效降低沿海地区的水灾发生问题，截至目前，雪兰莪州共展开26项、总长81.48公里的海岸防洪堤提升工程，涉及拨款超过2亿3200万令吉。
 
@@ -892,7 +928,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 01:29｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F599b832fb37a152113f846caabb79422.jpg&q=75"></div><p align="center"><em>MPAJ提升AU2美食中心 打造更整洁舒适用餐环境</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/599b832fb37a152113f846caabb79422.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MPAJ提升AU2美食中心 打造更整洁舒适用餐环境</em></p>
 
 （莎阿南24日讯）安邦再也市议会（MPAJ）已于9月25日完成乌鲁冷岳AU2（联邦土地发展局）美食中心的基础设施提升工程，耗资48万5680令吉。
 
@@ -916,11 +952,11 @@ MPAJ表示，工程旨在提升排水系统效率、改善基础设施，并建�
 
 REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房产更具吸引力，并带动商业活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div><p align="center"><em>LRT3带动沿线产业价值 莎阿南巴生房产更具吸引力</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bd8e9be0596c63c51f34624d939b536b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>LRT3带动沿线产业价值 莎阿南巴生房产更具吸引力</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F4370b638865d8175b5a0c94d717209e6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/4370b638865d8175b5a0c94d717209e6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fe680370f5d12bc7126b2e1e18a405397.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e680370f5d12bc7126b2e1e18a405397.jpg?w=1200&ssl=1&quality=75"></div>
 
 （八打灵再也25日讯）马来西亚房地产发展商公会（REHDA）指出，莎阿南 轻快铁第三路线 （LRT3）投入运作后，预计将提升沿线地区的产业价值，并通过改善公共交通便利性，带动当地商业活动。
 
@@ -938,7 +974,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 他是在回应LRT3对产业增值及生活成本的潜在影响时，发表上述看法。有关课题也涉及民众对房屋负担能力，以及现有居民可能被迫迁离的担忧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fd6dea63cda248d12d9aa948c48495661.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/d6dea63cda248d12d9aa948c48495661.jpg?w=1200&ssl=1&quality=75"></div>
 
 莎阿南线于 6月29日投入运作 ，连接巴生佐汉斯迪亚（Johan Setia）与八打灵再也万达镇（Bandar Utama）。
 
@@ -962,7 +998,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 12:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F4c9098f15ae08b8a1ffff1edfca18c35.jpg&q=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/4c9098f15ae08b8a1ffff1edfca18c35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
 
 （莎阿南24日讯）截至今日傍晚6时30分，雪兰莪州有一个河流监测站的水位超过危险水平，另有5个监测站达到警戒水平。
 
@@ -990,9 +1026,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:00｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd224e966ce13086389ead263a4236bae.jpg&q=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d224e966ce13086389ead263a4236bae.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fcf0524fd8f7361244e9a36421a83402d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/cf0524fd8f7361244e9a36421a83402d.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）雪兰莪州政府拨款600万令吉，推行2027年“佳节购物券”（Baucar Jom Shopping），协助减轻人民在主要节庆期间的生活负担。
 
@@ -1022,7 +1058,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 10:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F78d14807eaacdaaaef367fc94986ae96.png&q=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/78d14807eaacdaaaef367fc94986ae96.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
 
 （莎阿南24日讯）一名11岁男童今早在实达阿南（Setia Alam）莎阿南社区森林（Hutan Komuniti Shah Alam）登山时不慎滑倒，导致右脚踝受伤，随后由雪兰莪消拯局队伍救下山。
 
@@ -1042,11 +1078,11 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 09:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9346af75ec5b505007a09d3f37543cbf.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff861cf299be9c3e53881b78354760a5f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f861cf299be9c3e53881b78354760a5f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fbc0814592da455f1a0ffdff66f747d0e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/bc0814592da455f1a0ffdff66f747d0e.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）尽管金銮自2024年以来已落实多项防洪工程，拨款累计达1454万令吉，但当地水灾问题仍将持续受到关注，尤其是居民依然受水患影响的地区。
 
@@ -1056,7 +1092,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 “尽管我们已经付出许多努力，但我不希望以拨款数字和工程清单作为掩饰。只要仍有居民受到影响，防洪工作就必须继续。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F7fe6271261f17662ba70717d6ec25269.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/7fe6271261f17662ba70717d6ec25269.jpg?w=1200&ssl=1&quality=75"></div>
 
 他说，金銮多年来持续加强排水系统及防洪设施，目前已投入运作的防洪系统包括白蒲大道（LDP）、IOI蒲种购物广场、蒲种英达1区及蒲种英达2/6区。
 
@@ -1080,7 +1116,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F30b0b35940869db1ab9ec21d5f7f4ef2.jpg&q=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
 
 （莎阿南24日讯）吉隆坡甲洞卫星市一间工厂今日下午约2时发生火患，现场冒出大量黑色浓烟，远至吉隆坡市中心也能清楚看见。
 
@@ -1095,30 +1131,6 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 此前，社交媒体流传多段火灾视频及照片，引起网民关注，并纷纷询问事故详情。
 
 標籤：火灾、甲洞、消拯局
-
-
----
-### MBSJ与沙登警方突击 违规业者被充公商品及执照
-
-*2026-12-24 08:17｜雪兰莪媒体团队*
-
-梳邦再也市政厅与沙登警区总部突击检查史里肯邦安一间商业单位，因外籍员工销售酒类违反执照规定，开罚并充公商品及执照。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc4953116034d232500657086adf0d0c3.jpg&q=75"></div><p align="center"><em>MBSJ与沙登警方突击 违规业者被充公商品及执照</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6d25afeadd5d4325c9fba6f431ac16c2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F170213e83f87648326f2122c70e60b54.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1d49ee174fc320f98a2cd42cd3c6513c.jpg&q=75"></div>
-
-（莎阿南24日讯）梳邦再也市政厅（MBSJ）联手沙登警区总部，于2026年12月23日突击检查史里肯邦安一间商业单位，并因业者违反营业执照规定，开出罚款通知书，充公相关商品及吊销营业执照。
-
-当局在这项联合执法行动中发现，该场所由外籍员工负责柜台运作及销售酒类饮品，违反营业执照规定，因此采取执法措施。
-
-市政厅强调，持有有效营业执照并不意味着业者可免于执法；一旦违反执照规定，当局仍将依法采取行动。
-
-標籤：梳邦再也市政厅、执照、罚单
 
 
 ---

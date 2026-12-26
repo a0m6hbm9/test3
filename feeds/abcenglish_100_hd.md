@@ -1,3 +1,13 @@
+### 'They've got one target': Dogs sniffing out toxic toads in tropical north
+
+*2026-12-25 23:35｜Matt Garrick*
+
+They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.
+
+標籤：Biosecurity、Pests、Environmental Impacts
+
+
+---
 ### Melbourne to Hobart yacht race cancelled due to dangerous weather
 
 *2026-12-25 22:52｜Michael Doyle*
@@ -8,11 +18,11 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Australia looks to respond against New Zealand as Boxing Day Test begins
+### Live: Weatherald falls cheaply on Test return as NZ strikes after winning toss
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
-It is the biggest day on the Australian cricket calendar, as Australia looks to bounce back against New Zealand on Boxing Day at the MCG. Follow live.
+Jake Weatherald is caught early on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
 
 標籤：Cricket、Sport
 
@@ -202,7 +212,7 @@ King Charles say the "light of humanity" must not be eclipsed by new technology 
 
 *2026-12-25 13:12｜Rachel Jennings and Andrew Chounding*
 
-More than 100 residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
+The small town of Ongerup in WA's Great Southern region remains unsafe for residents to return as crews battle a dangerous bushfire near the town.
 
 標籤：Bushfires、Disaster and Emergency Response
 
@@ -235,13 +245,3 @@ From the beach to the church, here's how Australians celebrated Christmas and br
 Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.
 
 標籤：Weather Warnings、Weather
-
-
----
-### Malicious code found on five Australian appliance shopping websites
-
-*2026-12-25 06:14｜Matthew Ward Agius and Ange Lavoipierre*
-
-Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.
-
-標籤：Cyber Crime、Company News、Internet

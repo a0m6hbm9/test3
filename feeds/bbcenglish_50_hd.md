@@ -94,6 +94,14 @@ Could sudden change come more quickly than anyone thinks, asks the BBC's world a
 
 
 ---
+### The Papers: 'The King and AI' and 'Cancer waiting time target missed'
+
+*2026-12-25 23:50*
+
+Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
+
+
+---
 ### UK sees one of its mildest Christmas Days on record
 
 *2026-12-25 19:24*
@@ -131,14 +139,6 @@ Buckingham Palace says Queen Camilla has been advised by doctors to prioritise r
 *2026-12-25 21:15*
 
 The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
-
-
----
-### Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
-
-*2026-12-25 16:09*
-
-The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
 
 
 ---

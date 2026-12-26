@@ -538,7 +538,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 誠摯地邀請你，在 2025 年的六月二十八日，一起來參加「臺灣原住民語言的數位推動」分享活動──我們希望能邀請在地的族語數位工作者一起來進行交流，共同分享復振工作中數位工具運用的實地經驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fzht.globalvoices.org%2Fwp-content%2Fuploads%2F2025%2F05%2Ftw.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/zht.globalvoices.org/wp-content/uploads/2025/05/tw.png?w=800&ssl=1&quality=75"></div>
 
 插圖：由 Khin-bun Ong（ Wong Cin Wun ）為發聲計畫繪製
 

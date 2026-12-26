@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T22:52:10+00:00</updated>
+  <updated>2026-12-25T23:35:43+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172</id>
+    <title>'They've got one target': Dogs sniffing out toxic toads in tropical north</title>
+    <updated>2026-12-25T23:35:43+00:00</updated>
+    <author>
+      <name>Matt Garrick</name>
+    </author>
+    <content type="html"><![CDATA[<p>They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172"/>
+    <summary>They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.</summary>
+    <category term="Biosecurity"/>
+    <category term="Pests"/>
+    <category term="Environmental Impacts"/>
+    <published>2026-12-25T23:35:43+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642</id>
     <title>Melbourne to Hobart yacht race cancelled due to dangerous weather</title>
@@ -27,15 +43,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Live: Australia looks to respond against New Zealand as Boxing Day Test begins</title>
+    <title>Live: Weatherald falls cheaply on Test return as NZ strikes after winning toss</title>
     <updated>2026-12-25T22:51:52+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>It is the biggest day on the Australian cricket calendar, as Australia looks to bounce back against New Zealand on Boxing Day at the MCG. Follow live.
+    <content type="html"><![CDATA[<p>Jake Weatherald is caught early on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
-    <summary>It is the biggest day on the Australian cricket calendar, as Australia looks to bounce back against New Zealand on Boxing Day at the MCG. Follow live.</summary>
+    <summary>Jake Weatherald is caught early on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-25T22:51:52+00:00</published>
@@ -311,10 +327,10 @@
     <author>
       <name>Rachel Jennings and Andrew Chounding</name>
     </author>
-    <content type="html"><![CDATA[<p>More than 100 residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.
+    <content type="html"><![CDATA[<p>The small town of Ongerup in WA's Great Southern region remains unsafe for residents to return as crews battle a dangerous bushfire near the town.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204"/>
-    <summary>More than 100 residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.</summary>
+    <summary>The small town of Ongerup in WA's Great Southern region remains unsafe for residents to return as crews battle a dangerous bushfire near the town.</summary>
     <category term="Bushfires"/>
     <category term="Disaster and Emergency Response"/>
     <published>2026-12-25T13:12:21+00:00</published>
@@ -354,21 +370,5 @@
     <category term="Weather Warnings"/>
     <category term="Weather"/>
     <published>2026-12-25T07:24:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006</id>
-    <title>Malicious code found on five Australian appliance shopping websites</title>
-    <updated>2026-12-25T06:14:39+00:00</updated>
-    <author>
-      <name>Matthew Ward Agius and Ange Lavoipierre</name>
-    </author>
-    <content type="html"><![CDATA[<p>Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"/>
-    <summary>Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Company News"/>
-    <category term="Internet"/>
-    <published>2026-12-25T06:14:39+00:00</published>
   </entry>
 </feed>
