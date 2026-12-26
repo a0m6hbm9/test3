@@ -496,6 +496,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -513,6 +515,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -582,6 +586,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 韩执政党最高委员崔民熙被中止党员权利两年
@@ -619,6 +625,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -658,6 +666,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -678,6 +688,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 李在明结束出访回国 内政外交任重道远
@@ -697,6 +709,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001300881_02_i_P4.jpg&q=75"></div>
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -719,6 +733,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -745,6 +761,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -778,6 +796,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市收盘:KOSDAQ▼3.30
@@ -786,6 +806,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -793,6 +815,8 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -818,6 +842,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲69.88
@@ -826,6 +852,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -833,6 +861,8 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -851,6 +881,8 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -876,6 +908,8 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -883,6 +917,8 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -900,6 +936,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -907,6 +945,8 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -944,6 +984,8 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▼116.93
@@ -951,6 +993,8 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 *2026-12-22 15:31｜中文新闻组*
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -973,6 +1017,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 12月24日，大法院就尹锡悦涉嫌接受民调服务案进行终审宣判。 韩联社/大法院官方优兔截图（图片严禁转载复制）
 
 在此之前，金建希同样因涉嫌违法接受民调服务被另案起诉。大法院全员合议庭于上月19日就此案作出终审判决，判处相关指控不成立。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1002,6 +1048,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112204630001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 2026年12月24日韩国主要报纸头条新闻
@@ -1030,6 +1078,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2026年12月18日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 2026年12月24日韩国主要报纸头条新闻
 
 
@@ -1057,6 +1107,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122321480001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日晚，在首尔西大门区的延世路，“捍卫民主宪政秩序全国大学总学生会联合行动”举行游行前的预备集会活动。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1220,6 +1272,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 详讯：韩32高校联合发声 5000余人游行反对弹劾最高院院长
@@ -1243,6 +1297,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122322180088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1382,6 +1438,8 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 韩国K-POP专辑年销量时隔3年再破亿张
@@ -1430,6 +1488,8 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### Stray Kids发布新数字专辑
@@ -1457,3 +1517,5 @@ Stray Kids正在全球31个地区举行世界巡演“RUN IT”，共53场。他
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122100450004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>

@@ -1,3 +1,13 @@
+### My music habits were getting stale. So I listened to 500 albums this year
+
+*2026-12-26 18:00｜Matt Neal*
+
+For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.
+
+標籤：Music、Music Playlist、Pop Music、Indie Music、Indigenous Music、Guitar Music、Country Music、Arts, Culture and Entertainment
+
+
+---
 ### Eight of the best podcasts to listen to this summer
 
 *2026-12-26 17:30｜Nicola Heath, Hannah Reich, Ruby Ritchie, Katherine Smyrk, and Hannah Story*
@@ -235,13 +245,3 @@ Supermaxi Tribeca Loyal reclaims the top spot at the end of day one of the Sydne
 The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.
 
 標籤：War、World Politics、Religious Rituals
-
-
----
-### Runners hit back at proposed trail plan that would 'decimate' their community
-
-*2026-12-26 00:08｜Nicolas Perpitch*
-
-A Perth trail running group fears it could be "decimated" over concerns its activity is having an impact on threatened bushland in the city's southern suburbs.
-
-標籤：Running、Environmental Impacts、Conservation、Plants

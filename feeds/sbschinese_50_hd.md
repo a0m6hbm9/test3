@@ -8,7 +8,7 @@
 
 Published 26 December 2026 1:54 pm
 
-Updated 11 hrs ago, 5:31 pm
+Updated 12 hrs ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -100,7 +100,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 11 hrs ago, 5:20 pm
+Updated 12 hrs ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 

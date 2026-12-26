@@ -184,6 +184,10 @@
 
 *2026-12-26 22:11｜Nhan Dan Online*
 
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrIBDXmU6vDb6nJDeje6Vo8AXsvD5JV32uXAPcka0c0KA/dsc-2446.jpg.webp"></div>
+
+2026年12月26日星期六 22:11
+
 12月26日下午，越南政府总理黎明兴在河内出席外交部门2026年工作总结和2027年重点任务部署会议。
 
 標籤：''

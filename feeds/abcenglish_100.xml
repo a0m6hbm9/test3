@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T17:30:00+00:00</updated>
+  <updated>2026-12-26T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,27 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/albums-2026-music-listen-500-playlist-song-band/107510424</id>
+    <title>My music habits were getting stale. So I listened to 500 albums this year</title>
+    <updated>2026-12-26T18:00:00+00:00</updated>
+    <author>
+      <name>Matt Neal</name>
+    </author>
+    <content type="html"><![CDATA[<p>For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/albums-2026-music-listen-500-playlist-song-band/107510424"/>
+    <summary>For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.</summary>
+    <category term="Music"/>
+    <category term="Music Playlist"/>
+    <category term="Pop Music"/>
+    <category term="Indie Music"/>
+    <category term="Indigenous Music"/>
+    <category term="Guitar Music"/>
+    <category term="Country Music"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <published>2026-12-26T18:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/best-podcasts-2026-blood-memory-book-club-dead-cant-sue/107504170</id>
     <title>Eight of the best podcasts to listen to this summer</title>
@@ -348,22 +369,5 @@
     <category term="World Politics"/>
     <category term="Religious Rituals"/>
     <published>2026-12-26T00:49:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564</id>
-    <title>Runners hit back at proposed trail plan that would 'decimate' their community</title>
-    <updated>2026-12-26T00:08:49+00:00</updated>
-    <author>
-      <name>Nicolas Perpitch</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Perth trail running group fears it could be "decimated" over concerns its activity is having an impact on threatened bushland in the city's southern suburbs.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564"/>
-    <summary>A Perth trail running group fears it could be "decimated" over concerns its activity is having an impact on threatened bushland in the city's southern suburbs.</summary>
-    <category term="Running"/>
-    <category term="Environmental Impacts"/>
-    <category term="Conservation"/>
-    <category term="Plants"/>
-    <published>2026-12-26T00:08:49+00:00</published>
   </entry>
 </feed>

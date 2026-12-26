@@ -1058,7 +1058,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 錄像旁的牆上，貼著母親親手寫下的文字，回憶Elsa從一隻她不想要的小狗，變成她的朋友。母親不只是被拍攝的對象，同時也在說話。策展人沒有只用一般的展牆呈現，而是讓同樣的母親與狗，在錄像、照片牆與書之間反覆出現。重複再次發生，但每一次都帶著差異，每種形式中的母親與狗，給人的質感也完全不同。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216133729-e2f0607b60b1f76f5f41e6d7eff0e0f8-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Sohrab Hura，〈生活在別處〉（Life is Elsewhere），2005至2011年。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216133729-e2f0607b60b1f76f5f41e6d7eff0e0f8-mobile.jpg&q=75"></div><p align="center"><em>Sohrab Hura，〈生活在別處〉（Life is Elsewhere），2005至2011年。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216133744-121bdc5163ae84e9a90623a33f20dbef-mobile.jpg&q=75"></div><p align="center"><em>Sohrab Hura，〈苦甜參半〉（Bittersweet），2019年。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 
@@ -1094,7 +1094,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 值得一提的是，在這些震撼的作品後面，又調皮地放了一隻佐佐木健畫的貓（一隻生病剛好的貓），讓人從宏大神話，馬上縮回日常生病的身體。繞過螢幕之後，莫蒂（Melvin Moti）的小青蛙共同呼吸的大螢幕作品〈晴朗的一天〉（On a Clear Day），又把宇宙感的玄祕震撼，拉回具體的呼吸同頻上。作品關於藝術家如何陪伴生病的伴侶、如何與她共頻呼吸，並以一種俏皮冥想的方式，呈現疾病的苦。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261215215129-e10b2d930796c2e28d702a7d66ce93c7-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第16屆光州雙年展「宇宙」展區，展出Rafik Greiss的〈最長的睡眠〉、Sohrab Hura的〈海岸〉與Saodat Ismailova的〈融入太陽〉。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215215129-e10b2d930796c2e28d702a7d66ce93c7-mobile.jpg&q=75"></div><p align="center"><em>第16屆光州雙年展「宇宙」展區，展出Rafik Greiss的〈最長的睡眠〉、Sohrab Hura的〈海岸〉與Saodat Ismailova的〈融入太陽〉。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215215141-35abcab817b9da6e82adcb04f9c6d57e-mobile.jpg&q=75"></div><p align="center"><em>Sohrab Hura，〈海岸〉，攝影作品創作於2013至2019年，錄像作品完成於2019年。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 

@@ -98,7 +98,7 @@ The mother-of-three wants to encourage other women and says that if you have amb
 
 *2026-12-26 16:57*
 
-The Scottish Fire and Rescue Service said it was called to BAE Systems' Scotstoun site just after 09:30 on Saturday.
+The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.
 
 
 ---
