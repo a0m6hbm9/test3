@@ -150,6 +150,8 @@
 
 劇集主創團隊曾承諾，新劇將探索全新的故事線，這一點讓佩羅十分喜歡。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+
 她說：「在小說裏，妙麗告訴我們，當『麻瓜出身』的巫師（父母都不會魔法的巫師）收到霍格華茲的入學通知書時，總會有一位老師親自上門解釋。」
 
 「而在電視劇裏，我們真的看到了這一幕。我覺得非常棒。」
@@ -282,7 +284,7 @@
 
 特朗普週三接受《華爾街日報》訪問時承認，新法可能對全球經濟造成嚴重影響，稱其「很可能引發大規模貿易戰，甚至更糟」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 中方聲明的強硬措辭，令全球兩大經濟體本週較早時候宣佈的 延長貿易戰休戰協議 蒙上陰影。
 
@@ -362,7 +364,7 @@
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -606,6 +608,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+
 中國正加強對富裕階層海外資產的稅務監管，最新被點名的，是知名房地產商潘石屹的妻子、SOHO中國聯合創辦人張欣。
 
 12月23日，北京市稅務部門公開發布五份《稅務事項通知書》，要求潘張欣（張欣）等五人申報離岸信託個人所得稅。當局表示，由於多次嘗試仍無法聯絡相關人士，因此採取公告送達方式，公告期為30日。若經通知後仍拒絕申報，可能面臨稅務調查及處罰。
@@ -621,8 +625,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 中國為何在此時加強追查富豪的海外財富？這場監管收緊能否增加稅收、減少資本外流，還是反而促使更多資金、企業及人才離開中國？
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -1016,7 +1018,7 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
 

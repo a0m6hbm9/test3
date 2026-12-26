@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T11:48:10+00:00</updated>
+  <updated>2026-12-26T13:27:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,34 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cj4ggx43ek5po</id>
+    <title>Police investigating double murderer Simon Levy over new sexual assault reports</title>
+    <updated>2026-12-26T13:27:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
+    <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
+    <published>2026-12-26T13:27:33+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
     <title>Russia resumes strikes across Ukraine after ceasefire ends</title>
-    <updated>2026-12-26T09:35:19+00:00</updated>
+    <updated>2026-12-26T13:05:14+00:00</updated>
     <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
     <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.</summary>
-    <published>2026-12-26T09:35:19+00:00</published>
+    <published>2026-12-26T13:05:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo</id>
+    <title>Finland accuses Russia of new airspace violation, days after shooting down suspected missile</title>
+    <updated>2026-12-26T13:21:31+00:00</updated>
+    <content type="html"><![CDATA[<p>Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"/>
+    <summary>Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.</summary>
+    <published>2026-12-26T13:21:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
@@ -31,16 +51,6 @@
     <published>2026-12-26T10:09:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
-    <title>Unlicensed betting sponsors to be banned from Premier League</title>
-    <updated>2026-12-26T06:07:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo"/>
-    <summary>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.</summary>
-    <published>2026-12-26T06:07:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c35yydj582kvo</id>
     <title>Man arrested on suspicion of Christmas Day murder</title>
     <updated>2026-12-26T08:08:05+00:00</updated>
@@ -49,16 +59,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c35yydj582kvo"/>
     <summary>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.</summary>
     <published>2026-12-26T08:08:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>
-    <title>Boko Haram kills 56 Chad soldiers near Niger border, army says</title>
-    <updated>2026-12-26T08:34:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"/>
-    <summary>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.</summary>
-    <published>2026-12-26T08:34:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
@@ -131,6 +131,26 @@
     <published>2026-12-26T07:43:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
+    <title>Unlicensed betting sponsors to be banned from Premier League</title>
+    <updated>2026-12-26T06:07:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo"/>
+    <summary>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.</summary>
+    <published>2026-12-26T06:07:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>
+    <title>Boko Haram kills 56 Chad soldiers near Niger border, army says</title>
+    <updated>2026-12-26T08:34:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"/>
+    <summary>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.</summary>
+    <published>2026-12-26T08:34:20+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2kkx4k04gko</id>
     <title>Dad and son rescued from beach mud on Christmas Day</title>
     <updated>2026-12-26T09:29:57+00:00</updated>
@@ -169,26 +189,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
     <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
     <published>2026-12-26T03:50:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4ggpd407ljo</id>
-    <title>Bruce Willis' wife calls for US dementia registry</title>
-    <updated>2026-12-25T21:01:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"/>
-    <summary>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.</summary>
-    <published>2026-12-25T21:01:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>
-    <title>UK player wins EuroMillions £44.8m Christmas Day jackpot</title>
-    <updated>2026-12-26T00:07:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggmdy33ryo"/>
-    <summary>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.</summary>
-    <published>2026-12-26T00:07:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>

@@ -146,6 +146,34 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 中国学者：越南在深化湄澜合作中发挥重要作用
+
+*2026-12-26 20:35*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-giao-su-trung-quoc-viet-nam-co-vai-tro-quan-trong-trong-thuc-day-hop-tac-mekong-lan-thuong-9247082-3329.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国福建省华侨大学国际关系学院教授黄日涵接受记者采访 图自越通社</em></p>
+
+据越通社报道，中国福建省华侨大学国际关系学院教授黄日涵表示，湄公河－澜沧江合作机制（简称“湄澜合作机制”）成立10年来，合作持续深化，已从政策协调、经贸合作拓展至水资源管理、气候变化应对、非传统安全和人文交流等多个领域。越南凭借在九龙江平原经济发展方面积累的经验，以及积极参与区域合作的态度，在推动湄澜合作中发挥着重要作用。
+
+黄日涵教授在接受越通社记者采访时指出，评价湄澜合作的成果，不能只看召开了多少次会议，更重要的是看各领域合作取得了哪些实际进展。经过10年发展，湄澜合作的影响力不断扩大，六国民众对这一机制的认识也日益加深。六国贸易额已超过5000亿美元，各国领导人的高度重视以及多层次对话交流，为深化政策协调和经贸合作提供了有力支撑。
+
+如今，湄澜合作已从经贸领域延伸至水资源和水文数据共享、气候变化应对、自然灾害防治及非传统安全等领域。其中，打击电信网络诈骗和网络犯罪日益成为合作重点。与此同时，纪录片拍摄、学生交流等活动也进一步拉近了各国民众的距离，让更多人认识到湄公河不仅是一条河流，更是连接六国的共同纽带。
+
+谈及下一阶段合作方向，黄日涵教授认为，应始终把民众福祉放在首位，让合作成果真正惠及湄公河沿岸居民，切实解决他们生产生活中的实际困难。各国应加强水资源、水文数据和气象信息共享，提高灾害预测和预警能力；深化人工智能等新兴技术合作，提升区域管理水平和公共服务能力。同时，应加强道路、桥梁、供水和水路运输等基础设施建设，尤其要重视投资规模适中、贴近民生、见效快的合作项目，让当地民众切实感受到湄澜合作带来的实惠。
+
+他还指出，文化、旅游和非传统安全领域的合作潜力值得进一步挖掘。近年来，越来越多中国游客选择赴越南旅游，河内、胡志明市和芽庄等地受到青睐。这为两国扩大文化旅游交流、增进民间相互了解提供了良好契机。
+
+谈及越南在湄澜合作中的作用，黄日涵教授表示，越南地处湄公河下游，九龙江平原对越南经济发展和保障粮食安全具有重要意义。越南在农业发展、三角洲经济开发以及咖啡、水果、榴莲等农产品生产方面积累了丰富经验，特别是在农业经济发展和水资源可持续利用方面，值得与其他成员国分享。
+
+黄日涵教授认为，越南积极参与湄澜合作机制各项活动，特别是水资源等专业领域的合作，体现了越南对区域合作的重视。越南积累的经验和提出的主张应得到进一步总结和分享，为深化六国合作提供借鉴。
+
+展望未来，黄日涵教授认为，越南和中国共同担任湄澜合作机制主席国，为双方加强协调、推动区域合作创造了有利条件。两国应进一步扩大青年交流，鼓励青年深入了解湄公河流域，积极参与合作项目和创业活动。同时，可加强两国青年在人工智能、新能源和新能源汽车等领域的交流合作，挖掘新的合作潜力。
+
+黄日涵教授表示，希望越南和中国充分发挥共同主席国作用，携手其他成员国，推动青年交流、科技合作和绿色经济发展等领域的务实合作，不断深化湄澜合作，让各国民众更多分享合作成果，共同促进区域可持续发展。
+
+標籤：湄澜合作、湄公河－澜沧江合作机制、黄日涵、华侨大学、九龙江平原、水资源管理、人工智能、青年交流、绿色经济、共同主席国
+
+
+---
 ### 湄澜合作：同饮一江水，携手共发展
 
 *2026-12-26 18:50*
@@ -269,24 +297,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 为确保自2027年1月1日起统一、规范实施相关政策，财政部已发文要求税务局、海关局做好通知、宣传和组织落实工作。
 
 標籤：增值税、10%税率、《增值税法》、2025年第204号《决议》、财政部、税务局、海关局、西贡解放日报
-
-
----
-### 主动为国际金融中心和监管沙盒机制提供法律参谋建议
-
-*2026-12-26 14:48｜锦娘、双梅*
-
-12月26日上午，胡志明市司法厅举行2026年司法工作总结暨2027年工作计划部署会议。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/img-2562-5249jpeg-3111.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰与市人民议会主席武文明向先进集体和个人颁发三等劳动勋章。图：越勇</em></p>
-
-胡志明市人委会主席黎国峰在会上发表指导性讲话时，充分肯定了全市司法部门在2026年作出的积极贡献。他高度评价市司法厅主动、高效地为城市发展建设建言献策、完善体制机制与政策法规；特别是在短短1个多月的筹备时间内，司法部门紧密配合、深入参与，为党中央政治局制定关于新纪元建设和发展胡志明市的第09号《决议》提供了高质量参谋意见，为后续出台《都市发展法》奠定了坚实的政治基础。
-
-进入2027年——这一获确定为必须高速奔跑以完成中央下达经济增长指标的关键之年，胡志明市人委会主席要求司法部门紧扣城市发展方向的四大核心要素，包括：提升行政机构和政治体系的管理与调控效能；充分发挥体制机制优势；推动经济可持续增长；加速推进科技革新创新与数字化转型。
-
-面对中央各机关为顺应发展需求而加快推进立法工作的态势，胡志明市人委会主席提示本市司法厅继续保持主动作为，及时就具体化落实各项特殊机制、法律规定及本市执法工作提出参谋建议。特别是，市司法厅须重点关注本市涌现的新型发展模式，如国际金融中心的运营管理、涉及国际法及国际组织的相关事务、获准试点实施的“监管沙盒”（sandbox）创新机制，以及为各机关、单位开展国际融入活动提供全方位法律保障的支撑机制。
-
-標籤：胡志明市、市司法厅、市人委会、黎国峰、都市发展法、司法部门、数字化转型、国际金融中心
 
 
 ---
@@ -786,6 +796,24 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
+### 主动为国际金融中心和监管沙盒机制提供法律参谋建议
+
+*2026-12-26 14:48｜锦娘、双梅*
+
+12月26日上午，胡志明市司法厅举行2026年司法工作总结暨2027年工作计划部署会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/img-2562-5249jpeg-3111.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰与市人民议会主席武文明向先进集体和个人颁发三等劳动勋章。图：越勇</em></p>
+
+胡志明市人委会主席黎国峰在会上发表指导性讲话时，充分肯定了全市司法部门在2026年作出的积极贡献。他高度评价市司法厅主动、高效地为城市发展建设建言献策、完善体制机制与政策法规；特别是在短短1个多月的筹备时间内，司法部门紧密配合、深入参与，为党中央政治局制定关于新纪元建设和发展胡志明市的第09号《决议》提供了高质量参谋意见，为后续出台《都市发展法》奠定了坚实的政治基础。
+
+进入2027年——这一获确定为必须高速奔跑以完成中央下达经济增长指标的关键之年，胡志明市人委会主席要求司法部门紧扣城市发展方向的四大核心要素，包括：提升行政机构和政治体系的管理与调控效能；充分发挥体制机制优势；推动经济可持续增长；加速推进科技革新创新与数字化转型。
+
+面对中央各机关为顺应发展需求而加快推进立法工作的态势，胡志明市人委会主席提示本市司法厅继续保持主动作为，及时就具体化落实各项特殊机制、法律规定及本市执法工作提出参谋建议。特别是，市司法厅须重点关注本市涌现的新型发展模式，如国际金融中心的运营管理、涉及国际法及国际组织的相关事务、获准试点实施的“监管沙盒”（sandbox）创新机制，以及为各机关、单位开展国际融入活动提供全方位法律保障的支撑机制。
+
+標籤：胡志明市、市司法厅、市人委会、黎国峰、都市发展法、司法部门、数字化转型、国际金融中心
+
+
+---
 ### 航班延后30分钟起飞，为患儿运送移植心脏
 
 *2026-12-26 11:58｜玉蓉*
@@ -816,7 +844,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
 
@@ -828,7 +856,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 财政部刚通报关于政府12月25日签发颁行的第51号《决议》，其中明确规定对若干欠税场合暂停适用限制出境措施。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tam-hoan-xc-1946-8651jpg-1-711.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftam-hoan-xc-1946-8651jpg-1-711.jpg&q=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
 
 该《决议》针对纳税申报卷宗、发票通知与报告、行政违法处罚、终止已存续满10年以上的税号效力以及限制出境措施等制定了多项特殊政策规定。
 
@@ -849,24 +877,6 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 根据第4条规定，截至2028年6月30日连续存续满10年的历史遗留税号，经每月核查并公示30天后予以终止效力。本《决议》自签发之日起生效，相关政策适用至2028年6月30日止。
 
 標籤：政府第51号《决议》、财政部、欠税场合、限制出境、纳税申报卷宗、发票通知与报告、行政违法处罚、个人、个体经营户、越南公民
-
-
----
-### 中缅泰警方合作在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人
-
-*2026-12-26 11:11｜李明辉*
-
-据新华社报道，12月25日从公安部获悉，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方近日密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_26/bat-giu-9408jpg-3740.jpg?w=1200&ssl=1&quality=75"></div>
-
-2025年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。
-
-中国公安部对此高度重视，立即派出工作组赴缅泰开展执法合作。在此基础上，中缅泰三国执法部门进一步深化联合打击清剿工作，抓获一批犯罪嫌疑人，解救多名失联人员。12月8日至9日，中国公安部组织江西、广西公安机关将相关犯罪嫌疑人押解回国。
-
-中国公安部有关负责人表示，国际打击电信网络诈骗联盟正在加速推进实体化运行，各方将围绕重点区域、重点案件稳步推进常态化执法合作。中方愿与各国一道，强化情报共享、深化务实合作，清剿诈骗窝点、缉捕涉诈嫌犯、追缴被骗钱款，携手应对跨国电信网络诈骗这一全球公共安全挑战。
-
-標籤：公安部、中缅泰警方、国际打击电信网络诈骗联盟、中国、缅甸、泰国、妙瓦底地区、电诈园区、打击清剿工作、跨国电信网络诈骗
 
 
 ---
@@ -962,7 +972,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-26 09:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
@@ -974,7 +984,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-25 16:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
@@ -1802,7 +1812,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1876,13 +1886,31 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 中缅泰警方合作在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人
+
+*2026-12-26 11:11｜李明辉*
+
+据新华社报道，12月25日从公安部获悉，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方近日密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fbat-giu-9408jpg-3740.jpg&q=75"></div>
+
+2025年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。
+
+中国公安部对此高度重视，立即派出工作组赴缅泰开展执法合作。在此基础上，中缅泰三国执法部门进一步深化联合打击清剿工作，抓获一批犯罪嫌疑人，解救多名失联人员。12月8日至9日，中国公安部组织江西、广西公安机关将相关犯罪嫌疑人押解回国。
+
+中国公安部有关负责人表示，国际打击电信网络诈骗联盟正在加速推进实体化运行，各方将围绕重点区域、重点案件稳步推进常态化执法合作。中方愿与各国一道，强化情报共享、深化务实合作，清剿诈骗窝点、缉捕涉诈嫌犯、追缴被骗钱款，携手应对跨国电信网络诈骗这一全球公共安全挑战。
+
+標籤：公安部、中缅泰警方、国际打击电信网络诈骗联盟、中国、缅甸、泰国、妙瓦底地区、电诈园区、打击清剿工作、跨国电信网络诈骗
+
+
+---
 ### 巴西南部一养老院发生火灾致13人死亡
 
 *2026-12-26 09:08｜杨家和、陈昊佺*
 
 据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
 
@@ -1914,7 +1942,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-25 13:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fanh-an-ninh-mang-564.jpg&q=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/anh-an-ninh-mang-564.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
 
 据越通社报道，12月24日，在马来西亚将国家网络安全警戒级别从“中等”上调至“警戒”的背景下，马来西亚个人数据保护委员会呼吁各机构和民众加强个人数据保护措施。
 
@@ -1936,7 +1964,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
 
@@ -1948,7 +1976,7 @@ quangcaohoavan09@gmail.com;
 
 12月24日，俄罗斯宣布禁止146名欧洲人入境，以回应欧盟（EU）对俄实施的第22轮制裁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fnga-9957jpg-6309.jpg&q=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/nga-9957jpg-6309.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
 
 据俄罗斯塔斯社报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，禁止入境名单已扩大，涵盖欧盟机构、欧盟成员国以及其他一些支持布鲁塞尔对俄制裁政策的欧洲国家的代表。
 
@@ -1972,7 +2000,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日在接受美国全国广播公司电话采访时表示，美国将评估是否对古巴采取军事行动，并将在未来几周内作出决定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fsggp-donald-trump-fglqjpg-8065.jpg&q=75"></div><p align="center"><em>美国总统特朗普</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/sggp-donald-trump-fglqjpg-8065.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普</em></p>
 
 据报道，当被问及美国军事介入古巴的可能性时，特朗普总统说，“我们目前还不清楚，但在接下来的几周内我们会弄清楚的”。
 
@@ -1996,7 +2024,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-25 08:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fqt1-7098.jpg&q=75"></div><p align="center"><em>2026年3月29日，以色列袭击黎巴嫩首都贝鲁特南部哈雷特赫赖克地区后，建筑物冒出浓烟。图：新华社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/qt1-7098.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年3月29日，以色列袭击黎巴嫩首都贝鲁特南部哈雷特赫赖克地区后，建筑物冒出浓烟。图：新华社/越通社</em></p>
 
 据越通社报道，岁序更替，2026年即将落下帷幕，2027年的新篇章即将开启。值此辞旧迎新之际，越通社盘点并推出2026年十大国际新闻。
 
@@ -2004,33 +2032,33 @@ quangcaohoavan09@gmail.com;
 
 自2月28日起，美国和以色列对伊朗发动军事袭击，导致伊朗最高精神领袖阿里·哈梅内伊及多名伊朗高级领导人身亡，加之地区国家之间相互开展军事报复行动；美国对委内瑞拉进行军事干预并于1月3日抓捕总统尼古拉斯·马杜罗。这些事件加剧了中东和拉美地区的地缘政治紧张局势。上述事态进一步加剧全球动荡，扰乱石油运输，特别是经由霍尔木兹海峡的石油运输，推高能源价格，威胁全球能源安全，同时造成供应链中断，给世界贸易和经济增长带来巨大压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN3fVlGQIsW_Iz732DqGNEND%2Fvnanet_qt2.jpg.avif&q=75"></div><p align="center"><em>2026年11月10日，俄罗斯、乌克兰和美国在阿联酋首都阿布扎比举行三方谈判。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN3fVlGQIsW_Iz732DqGNEND/vnanet_qt2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，俄罗斯、乌克兰和美国在阿联酋首都阿布扎比举行三方谈判。图：新华社/越通社发</em></p>
 
 在俄乌双方继续加大实地军事行动力度的背景下，各方加强外交努力，寻求解决俄乌冲突的办法。在美俄乌三方于瑞士日内瓦以及阿联酋阿布扎比举行的各场会谈，以及美中俄三方在于中国深圳举行的2026年APEC领导人会议周期间召开的领导人会晤之后，俄罗斯和乌克兰在大规模交换战俘以及围绕圣诞节和2027年新年分三个阶段实施停火等方面取得了一些进展。然而，双方在核心问题上的分歧仍未缩小，和平前景依然面临诸多障碍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1O4H1SIoMMiho9_8l9LYz3%2Fvnanet_qt3.jpg.avif&q=75"></div><p align="center"><em>韩国位于首都首尔以南60公里处的平泽货运港全景。图：韩联社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1O4H1SIoMMiho9_8l9LYz3/vnanet_qt3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国位于首都首尔以南60公里处的平泽货运港全景。图：韩联社/越通社</em></p>
 
 得益于人工智能（AI）投资浪潮为增长创造新动力，国际货币基金组织（IMF）认为全球经济增长3.1%，而经济合作与发展组织（OECD）预测增长3.2%。尽管如此，全球经济增长仍较2025年的3.5%放缓，原因是中东地缘政治动荡引发能源“冲击”，美国新税收政策扰乱贸易活动。黄金价格升至每盎司5595美元（1月29日）；通胀预计为4.7%，迫使各国央行长期维持高利率水平。增长分化明显，优势属于能源出口国和AI供应链领先国家，而燃料进口国承受更大压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1hSQzFlEH8SyVcHMiu1dez%2Fvnanet_qt4.jpg.avif&q=75"></div><p align="center"><em>2026年11月3日，美国伊利诺伊州芝加哥中期选举中的选民正在投票。图：美国联合通讯社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1hSQzFlEH8SyVcHMiu1dez/vnanet_qt4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月3日，美国伊利诺伊州芝加哥中期选举中的选民正在投票。图：美国联合通讯社/越通社发</em></p>
 
 11月3日的中期选举使美国政坛出现转折，民主党夺得众议院和参议院控制权，终结共和党的多数地位，改变国会权力格局，影响法案、预算的通过以及现任政府的立法优先事项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN21N2XTn7rUu-3AG6hHENWh%2Fvnanet_qt5.jpg.avif&q=75"></div><p align="center"><em>澳大利亚遭遇大规模网络攻击浪潮。图中：伍尔沃斯集团正应对网络攻击造成的后果，该攻击导致1400万客户记录泄露。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN21N2XTn7rUu-3AG6hHENWh/vnanet_qt5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳大利亚遭遇大规模网络攻击浪潮。图中：伍尔沃斯集团正应对网络攻击造成的后果，该攻击导致1400万客户记录泄露。图：越通社</em></p>
 
 人工智能（AI）的爆发推动各国战略竞争，同时加剧对安全、网络安全的担忧以及AI失控的风险。针对美国机场、欧洲和澳大利亚超市系统以及科技集团等关键基础设施的一系列事件和网络攻击，提出治理挑战。在11月巴黎和平论坛上，法国提出AI安全国际合作倡议，旨在建立共同治理原则和机制，确保AI安全、负责任发展。在美国举行的G20峰会也警告AI带来的经济风险，并呼吁制定国际规则以有效管控AI。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1FDNAOvUht7zPySKnRoQLP%2Fvnanet_qt6.jpg.avif&q=75"></div><p align="center"><em>2026年11月11日，西班牙巴塞罗那民众参加游行，要求改善生活条件和住房可及性。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1FDNAOvUht7zPySKnRoQLP/vnanet_qt6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月11日，西班牙巴塞罗那民众参加游行，要求改善生活条件和住房可及性。图：新华社/越通社发</em></p>
 
 欧洲经历了充满挑战的一年，经济增长停滞不前，生活成本和能源价格居高不下，加剧了社会动荡，并在多个国家引发抗议和罢工浪潮；俄乌冲突带来的成本增加了安全和国防压力，与此同时，极右翼势力不断扩大影响力，影响政治格局，并进一步加剧了地区分裂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0NMWsfkeyXOGvevKhmLKjR%2Fvnanet_anh-bia.jpg.avif&q=75"></div><p align="center"><em>2026年1月3日，阿根廷圣克鲁斯省冰川国家公园内的佩里托莫雷诺冰川全景。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0NMWsfkeyXOGvevKhmLKjR/vnanet_anh-bia.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年1月3日，阿根廷圣克鲁斯省冰川国家公园内的佩里托莫雷诺冰川全景。图：新华社/越通社发</em></p>
 
 气候变化形势日趋复杂，全球气温较工业化前水平首次超过升高2摄氏度的门槛。厄尔尼诺现象增强，加剧了热浪、干旱、森林火灾、山洪暴发、山体滑坡等极端天气事件，造成严重损失。其中，委内瑞拉6月发生的地震造成6500多人死亡、近1.7万人受伤；尼泊尔8月发生的冰雪崩塌并引发山洪，造成4568人死亡（截至12月24日）。《联合国气候变化框架公约》第三十一次缔约方大会（COP31）期间，各方在气候资金、化石燃料和减排路线图等问题上存在分歧，表明全球应对气候变化合作仍面临诸多障碍。
 
 八、 “阿耳忒弥斯二号”任务标志着人类探索月球取得新进展
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN25CtZtAreuB8kibARm7cVH%2Fvnanet_qt8.jpg.avif&q=75"></div><p align="center"><em>阿尔忒弥斯二号乘组于2026年4月6日从猎户座飞船上拍摄的“地落”照片。图：共同社/越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN25CtZtAreuB8kibARm7cVH/vnanet_qt8.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿尔忒弥斯二号乘组于2026年4月6日从猎户座飞船上拍摄的“地落”照片。图：共同社/越通社</em></p>
 
 美国国家航空航天局（NASA）的“阿耳忒弥斯二号”任务于4月将4名宇航员送往月球轨道飞行，标志着半个多世纪以来，人类首次执行飞往月球方向、飞越地球低轨道范围的载人飞行任务。这是对“猎户座”飞船及发射系统的一次重要测试，同时也为人类重返月球、实现长期驻留以及拓展深空探索活动奠定了基础。
 
@@ -2040,7 +2068,7 @@ quangcaohoavan09@gmail.com;
 
 十、2026年世界杯以空前规模创下历史性里程碑
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV%2Fvnanet_qt10.jpg.avif&q=75"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV/vnanet_qt10.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
 
 2026年世界杯决赛阶段比赛于6月11日至7月19日在美国、加拿大和墨西哥的16座城市举行，标志着世界足球史上的一个重大转折点：参赛球队首次从32支增加至48支，比赛场次也从64场增至104场。西班牙队第二次夺得冠军。传奇球星莱昂内尔·梅西于8月底宣布退出国家队，时年39岁，因此这可能是他的最后一届世界杯。
 
@@ -2054,7 +2082,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -2066,7 +2094,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，新加坡警方12月24日凌晨发布消息称，一名40岁的印度籍巴士司机23日晚在多条高速公路上危险驾驶，并连续撞击其他车辆。警方在多次警告无效后开枪制止，该司机随后因伤势过重死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fscreenshot-2026-08-27-142833-9605-876-4166.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_24/screenshot-2026-08-27-142833-9605-876-4166.png?w=1200&ssl=1&quality=75"></div>
 
 新加坡警方在一份声明中表示，警方于23日18时50分左右接到求助电话，随后展开追踪，并疏导周边交通。初步调查显示，该男子有精神疾病史，事发时有精神状态异常的迹象。
 
@@ -2088,7 +2116,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-24 14:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9630-2004-3537.jpg&q=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9630-2004-3537.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
 
 据新华社报道，中国商务部12月24日对外发布，在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。双方将根据各自国内程序，适时公布落实延期的相关公告。
 
@@ -2114,7 +2142,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报导，俄罗斯国防部24日凌晨通报说，莫斯科时间24日至26日，俄军在特别军事行动的整条交火线上实施临时停火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2F617980285071163-2742-7498-8851-6533.jpg&q=75"></div><p align="center"><em>俄军临时停火。图源：rbc.ru</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_24/617980285071163-2742-7498-8851-6533.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军临时停火。图源：rbc.ru</em></p>
 
 通报说，根据俄武装力量最高统帅决定，俄方将在乌克兰特别军事行动区域实施停火，停火时间为莫斯科时间2026年12月24日零时1分至12月26日零时1分。特别军事行动区域内的俄联合部队集群指挥部已下达命令，要求在上述时间段内确保整个接触线全面停火，并停止对乌克兰领土纵深的打击。停火期间，俄武装力量将在乌克兰全境停止一切炮击、导弹袭击、空袭，停止使用各类远程高精度武器和无人机。
 
@@ -2134,7 +2162,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，联合国大会12月23日通过决议，任命主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9604-4998-8451.jpg&q=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9604-4998-8451.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
 
 安理会12月21日通过决议，建议联大任命波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，并决定不考虑任命波拉德为下一任联合国秘书长。联大决议根据安理会推荐作出任命，任期与安理会推荐一致。联大决议强调，遴选和任命下一任秘书长的程序将继续进行。
 
@@ -2158,7 +2186,7 @@ quangcaohoavan09@gmail.com;
 
 12月23日，美国总统特朗普发出警报称，一项旨在阻止包括中国在内的美国竞争对手获取美方最先进芯片的法案，一旦获批成为正式法律，可能会引发一场大规模贸易战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Ftq-9473-8796-8152-8360.jpeg&q=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/tq-9473-8796-8152-8360.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
 
 美国总统在发送给《华尔街日报》的一则信息中直言，当前芯片市场正处于急剧下滑态势，同时警报该项相关法案恐将引爆大规模贸易冲突，甚至给美国国内农民带来严重负面冲击，阻碍中方扩大进口美国农产品。
 
@@ -2178,7 +2206,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
@@ -2190,7 +2218,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
@@ -2202,7 +2230,7 @@ quangcaohoavan09@gmail.com;
 
 据俄罗斯RT电视台报道，瑞典知名汽车制造商沃尔沃汽车（Volvo Cars）近日宣布，计划出售其位于比利时根特市（Ghent）工厂的大部分股权，同时将其位于中国成都的工厂转让给吉利集团旗下子公司。这两项交易均属于沃尔沃更广泛的重组战略，旨在降低生产成本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075001-3035-6854.jpg&q=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075001-3035-6854.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
 
 根据沃尔沃汽车于12月22日发布的公告，根特工厂将通过沃尔沃汽车、吉利汽车和吉利控股共同成立的合资企业，转型为多品牌生产中心。
 
@@ -2232,7 +2260,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，12月22日， 美国总统特朗普22日在佛罗里达州海湖庄园会见以色列新任总理艾森科特。特朗普在会晤后表示，目前没有立即针对伊朗采取新军事行动的计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075019-661-8203.jpg&q=75"></div><p align="center"><em>以色列总理加迪·艾森科特（左）于12月14日在议会会议上。图片：新华社（THX）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075019-661-8203.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列总理加迪·艾森科特（左）于12月14日在议会会议上。图片：新华社（THX）</em></p>
 
 这是艾森科特就任以色列总理后，美以领导人首次面对面会晤。
 
@@ -2254,7 +2282,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
 
@@ -2266,7 +2294,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社12月21日报道，据法国《回声报》21日报道，法国初创企业Alatyr计划利用机器人在距地面约800公里的太空轨道上组装模块化数据中心，以满足日益增长的人工智能算力需求，并为地面信息系统提供应急保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=1200&ssl=1&quality=75"></div>
 
 该公司在其官网介绍说，公司正在研发一款配备三条机械臂的机器人，其中两条机械臂用于沿着数据中心的整体结构移动，另一条用于组装。按照设想，机器人将在无人干预的情况下，在轨自主组装长度可达240米的太空数据中心。
 
@@ -2290,13 +2318,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=1200&ssl=1&quality=75"></div>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
@@ -2310,7 +2338,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月21日（美国东部时间），美国众议院以331票赞成、0票反对的结果表决通过收紧先进芯片出口管制的法案，以阻止中国获取美国敏感的半导体技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fgw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg&q=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/gw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
 
 据美国媒体报道，该法案已提交美国总统唐纳德·特朗普审议签署颁布。
 
@@ -2332,7 +2360,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 乌克兰媒体12月18日报道，位于俄罗斯南部克拉斯诺达尔边疆区的伊利斯基炼油厂发生火灾，疑似遭到无人机袭击。该事件是在俄罗斯能源基础设施接连被报道为袭击目标的背景下发生的。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/19122026locdau-7470-4936.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F19122026locdau-7470-4936.jpeg&q=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
 
 据乌克兰通讯社Ukrinform报道，乌克兰监测频道Exilenova+发布了据称记录伊利斯基炼油厂发生火灾的视频片段。
 
@@ -2376,7 +2404,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月9日上午，在也门胡塞武装威胁袭击沙特阿拉伯首都利雅得的王国中心大厦后，该大厦区域发生剧烈爆炸。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_09/kingdom-centre-6663-2670-7520-3873.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fkingdom-centre-6663-2670-7520-3873.png&q=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
 
 据一些通讯社报道，一个疑似导弹的飞行物击中了大厦，导致浓烟升起，但工程外部照明系统似乎仍在正常运行。目前，尚无关于人员伤亡和损失程度的确认消息。
 
@@ -2398,13 +2426,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 在11月3日举行的美国中期选举中，民主党在参议院和众议院均赢得多数席位，并在共和党多个传统大本营取得压倒性胜利。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 据美国媒体报道，民主党浪潮的规模和范围仍在继续更新，但该党已在一些曾被认为难以争取的州获胜，其中包括南卡罗来纳州、得克萨斯州和艾奥瓦州等共和党传统据点。
 
 这一结果标志着华盛顿权力格局发生重大变化，民主党终结了共和党在国会的多数地位。这将使民主党在唐纳德·特朗普总统任期最后两年，对白宫议程施加更大监督压力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/2-6356-6313.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F2-6356-6313.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）确认民主党赢得参议院。
 
@@ -2412,7 +2440,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 在得克萨斯州，州议员詹姆斯·塔拉里科击败共和党州总检察长肯·帕克斯顿。在俄亥俄州，民主党原参议员谢罗德·布朗击败共和党籍参议员乔恩·赫斯特德，重新夺回此前曾属于副总统JD·万斯的席位——赫斯特德此前被任命完成该任期。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/3-7207-6402.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F3-7207-6402.jpg&q=75"></div>
 
 牧师亚当·汉密尔顿。图：Getty Images
 
@@ -2422,7 +2450,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 在众议院，民主党重新夺回多数，获得207席，共和党为124席，其中包括北卡罗来纳州、肯塔基州、新泽西州、宾夕法尼亚州和科罗拉多州的选区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/4-1376-7667.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F4-1376-7667.jpg&q=75"></div>
 
 亚特兰大原市长基莎·兰斯·博顿斯成为美国历史上首位当选州长的有色人种女性。图：AA
 
@@ -2444,7 +2472,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_28/trump-8819-3006jpg-4817-8325.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_28%2Ftrump-8819-3006jpg-4817-8325.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
 
 美国总统唐纳德·特朗普宣布，如果11月3日举行的中期选举是一场“诚实”的选举，他将尊重选举结果。上述讲话是在安德鲁斯联合基地发表的。
 
@@ -2480,7 +2508,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_19/tap-can-binh-trump-3720-437jpeg-3397-8303.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_19%2Ftap-can-binh-trump-3720-437jpeg-3397-8303.jpg&q=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
 
 预计9月23日，美国总统唐纳德·特朗普将前往安德鲁斯空军基地，以迎接中国国家主席习近平乘专机抵达美国。
 
@@ -2502,7 +2530,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_09/trumpputin-2025-9731-3765jpeg-9444-3305.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_09%2Ftrumpputin-2025-9731-3765jpeg-9444-3305.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
 
 据俄罗斯总统官方网站消息，俄罗斯总统助理尤里·乌沙科夫表示，此次通话本着积极、建设性和坦诚的精神进行。
 
@@ -2590,7 +2618,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 胡志明市城市交通管理运营中心（所属市建设厅）对西贡河隧道（守添隧道）进行检测，以评估隧道结构现状、承载能力及安全状况。该隧道投入运营已有15年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9716-7080.jpg&q=75"></div><p align="center"><em>胡志明市对西贡河隧道通车15年后进行检测。茶江</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9716-7080.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市对西贡河隧道通车15年后进行检测。茶江</em></p>
 
 12月25日晚，胡志明市城市交通管理运营中心主任段文晋接受《西贡解放报》记者采访时表示，检测工作从当晚开始，如进展顺利，预计2至3个晚上即可完成。
 
@@ -2790,7 +2818,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月24日下午，胡志明市市委宣教处与胡志明市文体厅配合举行新闻发布会，通报胡志明市经济社会相关情况。发布会由胡志明市市委宣教处副主任曾友锋、胡志明市文体厅副厅长阮玉回共同主持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg&q=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
 
 胡志明市公安厅社会秩序行政管理警察科副科长胡氏领上校表示，情义快速响应小组通过连接1022热线，协助民众在家办理死亡登记，是行政改革工作与“民运巧手”运动相结合的转折点，推动服务模式从等待民众前来提交卷宗，转向主动上门服务。
 
@@ -2807,27 +2835,3 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 预计2027年初，该模式将在胡志明市国立大学区域试点，以评估实施效果并完善巴士网络系统。如果正式推行，这项服务将成为现有公交线路的补充，让学生和民众在前往地铁站及返家时有更多选择。
 
 標籤：按需接送巴士、按需客运服务（DRT）、胡志明市、第110号《决定》、胡志明市国立大学、情义快速响应小组、1022热线、地铁2号线、曾友锋、西贡解放日报
-
-
----
-### 南部12月27日清晨或迎微凉天气 胡志明市气温降至23摄氏度
-
-*2026-12-24 19:20｜更新：2026-12-24 20:11｜福厚*
-
-气象部门预测，圣诞节过后，随着冷空气向南扩散，南部居民可能在12月27日清晨感受到微凉天气。
-
-12月24日下午，南部气象水文台预测，周末（12月25日至27日）南部地区天气将出现一些变化，12月25日和26日可能出现反季节雷阵雨。12月26日夜间至27日清晨，冷空气向南部地区扩散，可能导致当地气温下降。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg&q=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
-
-在扩散至南部地区之前，冷空气将从12月24日夜间起影响越南北部天气，自12月25日起使北部各省市出现严寒天气。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuwobj%2F2026_12_24%2Fimg-5037-2952-5841.jpeg.webp&q=75"></div><p align="center"><em>12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚</em></p>
-
-﻿12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚
-
-此次冷空气影响期间，东南部地区各省市最低气温在20至23摄氏度之间。其中，同奈市北面部分地区气温可能降至20摄氏度以下。西南部地区最低气温普遍为22至24摄氏度。胡志明市气温在23至25摄氏度之间，市区北面部分地方气温可能低于23摄氏度。
-
-在迎来微凉天气之前，12月25日和26日南部地区整体天气仍较为闷热。白天晴朗，最高气温普遍为32至35摄氏度，部分地区超过35摄氏度。民众需留意12月25日和26日局地可能出现反季节雷阵雨，部分地方或有中雨、大雨，并伴有雷电。
-
-標籤：南部天气、胡志明市、南部气象水文台、冷空气、微凉天气、反季节雷阵雨、同奈省、河内、严寒天气、西贡解放日报

@@ -1,3 +1,69 @@
+### 三巴旺圣诞夜发生车祸 涉摩托车和行人三人送院
+
+*2026-12-26 20:58｜8world*
+
+摘要：三巴旺圣诞夜发生一起涉及摩托车和行人的交通事故。警方星期五（25日）晚上7点55分左右接获通报，指坎贝拉连路往义顺2道方向发生车祸。
+
+32岁的摩托车男骑士、34岁的后座女乘客和18岁的女行人被送往邱德拔医院，三人送院时都意识清醒。
+
+网上流传的照片显示，现场路面湿漉漉，数名身穿雨衣的人员蹲在路上施援，路旁可见一辆摩托车。警方仍在调查事故。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/accident_at_sembawang.jpeg?w=800&ssl=1&quality=75"></div>
+
+三巴旺圣诞夜发生交通事故。（图：tiktok/@the.irta）
+
+三巴旺圣诞夜发生一起涉及摩托车和行人的交通事故，三人送院。警方答复《8视界新闻网》询问时表示，星期五（25日）晚上7点55分左右接获通报，指坎贝拉连路（Canberra Link）往义顺2道方向发生车祸。32岁的摩托车男骑士、34岁的后座女乘客和18岁的女行人，送院时都意识清醒。民防部队受询时证实，三人被送往邱德拔医院。网上流传的照片显示，现场路面湿漉漉，数名身穿雨衣的人员蹲在路上施援，路旁也可见一辆摩托车。警方仍在调查这起事故。
+
+標籤：车祸、Traffic Accident、三巴旺、Sembawang
+
+
+---
+### 马国通关系统全面恢复运作 当局持续监测确保稳定
+
+*2026-12-26 20:45｜8world*
+
+马来西亚移民局证实，马来西亚移民系统（MyIMMs）于今天早上（26日）9点41分发生技术故障，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于同一天早上11点38分全面恢复运作。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_204442.png?w=800&ssl=1&quality=75"></div>
+
+新山苏丹依斯干达大厦综合大楼外大排长龙。（图： Facebook/I Love JB）
+
+马来西亚移民局证实，马来西亚移民系统（MyIMMs）于，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
+
+標籤：新山关卡、border、技术故障、关卡
+
+
+---
+### 巴士连撞多车事件 死者家属盼遗体运返印度 公署提供援助
+
+*2026-12-26 20:38｜8world*
+
+摘要：印度驻新加坡最高专员公署正为巴士连撞多车事件中身亡的印度籍司机家属提供必要的援助。
+
+公署一直同新加坡当局及死者家属保持联系。
+
+死者家属已向印度当局寻求协助，希望将遗体运返家乡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_204336.png?w=800&ssl=1&quality=75"></div>
+
+星期三（23日）发生的巴士连撞多车事件。（视频截图：Telegram/SGRoad Blocks/Traffic News）
+
+巴士连撞多车事件中身亡的印度籍司机，家属希望将他的遗体运返印度。印度驻新加坡最高专员公署表示，正为死者家属提供必要的援助。印度驻新加坡最高专员公署答复新传媒亚洲新闻台CNA的询问时说，公署一直同我国当局和死者家属保持联系，并正为家属提供必要的援助。
+
+，40岁的死者纳兰基利（Nalangilli Nagarajan）来自印度泰米尔纳德邦，家属已向印度当局寻求协助，希望将他的遗体运返家乡。星期三（23日）发生的巴士连撞多车事件造成45辆车受损、21人受伤送院，涉事司机被警方开枪击中后不治。
+
+標籤：巴士意外、Central Expressway、CTE、CTE巴士撞多车
+
+
+---
 ### 印度非法煤矿爆炸 至少八死 数人失踪
 
 *2026-12-26 18:39｜8world*
@@ -70,7 +136,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_193548.png%3Fitok%3Duu-4pFW1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_193548.png?w=800&ssl=1&quality=75"></div>
 
 台北市长蒋万安（前左）上午出席台北市三合一选举感恩茶会，国民党主席郑丽文（前右）等人到场同台。（图：联合新闻网）
 
@@ -140,7 +206,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg%3Fitok%3DUoRO_te9&q=55"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 由于担心边境地区经济受到冲击，泰国政府重新审视将450泰铢（约17新元）的入境旅游费，扩大至由陆路和海路入境的外国游客的决定。
 
@@ -182,7 +248,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_190302.png%3Fitok%3DIqQn96fS&q=75"></div><p align="center"><em>伊拉克海军。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_190302.png?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克海军。（图：法新社）</em></p>
 
 伊拉克一个高级代表团抵达伊朗首都德黑兰，就近期一连串油轮遇袭事件，以及伊拉克政府推动亲伊朗武装组织的武器纳入国家管控等问题举行磋商。
 
@@ -254,13 +320,13 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimage_-_2026-12-26t174927.784.jpeg%3Fitok%3D-Km92PNV&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/image_-_2026-12-26t174927.784.jpeg?w=800&ssl=1&quality=75"></div>
 
 位于乌节路的Be Salon发廊也观察到，近期前来理发的学生有所增加，不过由于不少顾客习惯提前规划，理发需求相对分散。（图：曾琬瑜）
 
 新学年即将开始，不少家长陆续带孩子理发。受访理发业者指出，过去两个星期，理发的学生人数有所增加，预计开学前一个星期将迎来高峰期。 印刷业者也赶着印制教材，为新学年做准备。有印刷业者指出，接到更多来自补习中心的订单，这个月同上个月相比，增加约一成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_173829.png%3Fitok%3DqoRp3Eed&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_173829.png?w=800&ssl=1&quality=75"></div>
 
 位于武吉知马购物中心excelprint solutions印刷店，12月份的整体印刷订单比11月份增加约一成，补习中心主要印制新学年的课程表、练习簿、测验卷和参考答案等，部分教材的印刷量可达数千份。（图：曾琬瑜）
 
@@ -288,7 +354,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimg_6394.jpg%3Fitok%3D2yn81R6u&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/img_6394.jpg?w=800&ssl=1&quality=75"></div>
 
 邻里商店陈列各式各样的新春饰品。五金店Y.Y.House指“金蒜”颇受欢迎，寓意“年年有钱算”。（图：黄秋怡）
 
@@ -296,7 +362,7 @@
 
 记者今早（26日）走访位于芽笼的沈氏坊巴刹与熟食中心，远远就能看到高挂的大红灯笼，走近还能闻到阵阵牛油香。圣诞节才刚过，这里已洋溢着浓浓的年味。 循着香气来到老字号汉发糕饼屋（Hung Huat Cakes and Pastries），只见黄梨挞、青豆饼和榴梿球等各式年饼已摆上货架。业者已推出约30种年饼，并陆续接到顾客的订单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimg_6382.jpg%3Fitok%3DJFe7mp-l&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/img_6382.jpg?w=800&ssl=1&quality=75"></div>
 
 沈伟杰手握2027新春系列的新产品——榴梿球。（图：黄秋怡）
 
@@ -304,115 +370,11 @@
 
 同样赶在圣诞节前开卖年货的，还有位于饼店对面的童年装饰店（Childhood Toys & Festival Decoration Shop）。圣诞帽还没收起，红包封、灯笼和各式新春饰品已陆续登场，两个佳节的装饰品同场争艳。 老板黄敦平说，店家从12月中旬就开始售卖新年装饰品，这种提早迎接农历新年的做法已持续多年。 他一般会提前半年订货，如果两个佳节相隔较近，就会同时售卖圣诞商品和新年饰品。 “这样的安排也方便顾客一次过买齐两个佳节的装饰品，等家里大扫除后，就能直接换上新春装饰。” 黄敦平观察到，今年12月的买气比去年同期略逊，不过，购买新年饰品的顾客当中，约七成使用邻里购物券付款。 他说：“印象深刻的是一名30多岁的女顾客，一次购买价值两三百元的商品，单是红包就花了100多元。她一开始问我可不可以用邻里购物券，我说可以，她就把所有邻里购物券都用光。” 黄敦平认为，随着购物券使用期限临近，加上使用购物券无需自掏现金，一些顾客也更舍得消费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fchildhood_toys.png%3Fitok%3DOBkDG3YK&q=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/childhood_toys.png?w=800&ssl=1&quality=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
 
 在大巴窑一带，不少邻里商家也已摆出年货，吸引民众上门挑选。 五金店Y.Y. Household早在12月初就开始售卖新年饰品。店员洪键颂说，不少顾客希望有更多款式可供选择，因此店家每年都会提早备货。目前约六至七成顾客是来购买年货的。 达人面包店（Baker Talent）则从12月22日开始售卖年饼，比往年更早。 店员吴声娇坦言，提早开卖是为了争取更多生意。 “行情不好，要早一点。” 虽然一些顾客认为现在办年货还太早，但也有人趁着促销，一次买下七八罐年饼。 除了邻里小店，超市也从圣诞前夕开始陆续将各式年饼摆上货架。 有受访民众表示，趁年货刚上市，款式齐全，看到心仪的新年饰品就会考虑买下，以免日后商品售罄，想买也买不到。 也有民众乐见圣诞与新春的热闹氛围交织，认为商家提早摆出年货，更添逛街的乐趣。 “现在有佳节气氛，大家都喜欢出来逛逛，是最好的时节。”
 
 標籤：农历新年、新春、年饼、年货、圣诞节、邻里购物券、邻里商家、小贩
-
-
----
-### 新山关卡系统故障 旅客申诉缺乏指示有人调头返新
-
-*2026-12-26 17:37｜林佳颖*
-
-摘要：新山关卡26日早上自动通关系统故障，人龙一度延伸至马路，旅客通关需近1小时。
-
-故障自上午9点半起影响全马114个海陆空关卡，多套电脑通关系统和应用无法使用，旅客改由人工通关。
-
-部分旅客因现场混乱或无法填数码入境卡折返新加坡；新山系统下午1点多恢复，下午2点后通关趋顺。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_3.png%3Fitok%3DZ3PAfoVm&q=75"></div>
-
-马来西亚新山关卡今早（26日）因自动通关系统故障，人龙一度延伸至马路。（图：KK、danny7jebatt）
-
-马来西亚新山关卡今早（26日）因 自动通关系统故障 ，人龙一度延伸至马路。有新加坡旅客苦等近一小时才顺利通关，也有人眼见现场挤满人潮，毅然调头返回新加坡。
-
-《8视界新闻网》报道，新山关卡今天早上9点半起自动通关系统故障，导致大批人潮滞留，所有电脑通关系统及相关应用程序据信均无法使用，移民局人员被迫以人工方式为本国及外国旅客办理通关手续。
-
-一名新加坡旅客梁先生接受《8视界新闻网》访问时说，他今天早上10点54分左右抵达新山关卡，准备前往新山一日游。由于新加坡关卡通关过程相当顺畅，人潮也不多，因此他没有预料到马国关卡会“大排长龙”。
-
-他说，一下巴士就看到队伍延伸至马路，并且迟迟没有移动，便怀疑系统可能出现故障。
-
-“我甚至不知道自己应该排哪一条队伍，就随便加入一条队伍，尽量靠左，希望能使用自动通关闸门。”
-
-梁先生表示，队伍一度完全没有移动，恢复移动后，情况也相当混乱。大概近一小时后，他才通过自动通关系统过了关卡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_2.png%3Fitok%3D582qTLrL&q=75"></div>
-
-马来西亚新山关卡今早（26日）自动通关系统故障，出现人龙。（图：受访者提供）
-
-另一名不愿透露姓名的新加坡旅客表示，早上11点05分抵达新山关卡时，人潮已延伸至巴士停靠处。
-
-他抵步时，见到通往自动通关闸门和人工柜台的电动扶梯及楼梯入口被封，大约15分钟后才重新开放。
-
-这名旅客说，现场似乎没有人告知新加坡旅客无法使用自动通关闸门，导致不少人须重新排队，转往人工柜台通关。
-
-另一名新加坡旅客林小姐则说，她在前往兀兰关卡前，就已得知马国自动通关系统发生故障。不过，由于已预订了新山的部分旅游行程，因此还是决定出发。
-
-她在早上10点50分左右抵达新山关卡，当时关卡人员正限制旅客进入电动扶梯入口，队伍还算有秩序。
-
-不过，入口重新开放后，旅客纷纷争相往楼上挤。
-
-她说，早上11点过后，关卡大楼内外都挤满了人。所幸她排到的人工柜台处理速度较快，在早上11点半过后顺利通关。当时，自动通关闸门也已恢复运作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_at_5.35.06_pm.png%3Fitok%3DaLGd5_P1&q=75"></div>
-
-新加坡旅客李先生早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客，决定调头返回。（图：李先生）
-
-不过，也有旅客看到人潮后就调头返回新加坡。新加坡旅客李先生受访时透露，自己早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客。
-
-他发现自动通关闸门无人使用，也无法填写数码入境卡，因此决定放弃入境，调头返回新加坡。
-
-除了搭巴士入境的旅客，摩托车骑士也受到影响。网上流传的视频显示，新山关卡外出现长长的车龙，大批摩托车动弹不得。
-
-网民danny7jebatt受访时表示，自己早上9点58分左右骑着摩托车抵达关卡，等候超过一个小时才顺利通关。
-
-这是过去三年来，新马两个陆路关卡的自动通关闸门第六次发生严重故障。
-
-去年7月也曾发生类似事故，涉及200个自动通关闸门，系统耗时超过24小时才恢复运作。
-
-事实上，今早系统瘫痪的不止新山关卡。据《星报》报道，这起故障自上午9时30分开始，影响全马所有电脑化通关系统及手机应用，当中包括MyBorderPass二维码通关系统、国家综合移民系统（NIISe）及马来西亚移民系统（myIMMs）。
-
-一名官员受访时说，全国56个海路、30个陆路及28个机场关卡都受影响，包括吉隆坡国际机场第一及第二搭客大厦。他补充说，这次故障不仅波及外国旅客，马国公民也同样受影响。
-
-根据社交媒体群组网民分享， 新山关卡自动通关系统在下午1点多恢复 ，通关变得迅速。不少网民在下午2点之后也分享，目前进入新山关卡无需排队，巴士服务也没有出现人龙。
-
-標籤：马来西亚、新山关卡、自动通关系统、Malaysia、jb customs、e-gate
-
-
----
-### 孟加拉前总理哈西娜拟回国 数千名支持者上街示威
-
-*2026-12-26 17:06｜8world*
-
-摘要：孟加拉前总理哈西娜计划28日从印度回国，数千名支持者上街示威。
-
-警方称，法里德布尔县示威者投掷汽油弹、焚烧轮胎，并破坏收费站等设施。
-
-哈西娜2024年被推翻后流亡印度，并在缺席审讯中因反人类罪被判死刑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_171715.png%3Fitok%3DZf_qF6y6&q=75"></div>
-
-2026年12月26日，印孟口岸加强安保，据报孟加拉前总理哈西娜拟下周返孟。（图：路透社/Adnan Abidi）
-
-流亡印度的孟加拉前总理哈西娜（Sheikh Hasina）计划在下星期一（28日）回国，数千名她的支持者走上街头示威，部分示威者投掷汽油弹。
-
-孟加拉高级警官加富尔向《法新社》表示，示威者在法里德布尔县（Faridpur）引爆汽油弹、焚烧轮胎，并破坏收费站及其他设施。
-
-法里德布尔县是哈西娜所属政党人民联盟（Awami League）的传统政治据点之一。
-
-现年79岁的哈西娜在2024年因血腥镇压学生领导的示威运动而被推翻，之后逃往印度。她因涉及反人类罪，在缺席审讯的情况下，被判处死刑。
-
-標籤：Sheikh Hasina、流亡海外、死刑、回国、孟加拉
 
 
 ---
@@ -576,13 +538,13 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4269.jpg%3Fitok%3D9RQHCfyr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4269.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4266.jpg%3Fitok%3DXMsnRewT&q=75"></div><p align="center"><em>双溪勿洛站。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4266.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>双溪勿洛站。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3919.jpg%3Fitok%3DAFwh_ZgK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_3919.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3893.jpg%3Fitok%3DXSn3J6ay&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_3893.jpg?w=800&ssl=1&quality=75"></div>
 
 靠近双溪勿洛地铁站的勿洛熟食中心，在地铁站启用第一天，迎来大批食客。有摊主表示，这个周末的生意特别好。 一名摊主说：“生意多70%了，那时候还没通车我的生意很差，差50%到60%吧。今天很好、很热闹、很开心。” 也有摊主指出：“现在很热闹，毕竟是第一天通车，生意到底会如何，日久见真章，现在还可以。”
 
@@ -614,7 +576,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=800&ssl=1&quality=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -628,9 +590,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -716,61 +678,77 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 
 ---
-### 东海岸综合车厂创世界纪录 成全球最大叠层式地铁车厂
+### 新山关卡系统故障 旅客申诉缺乏指示有人调头返新
 
-*2026-12-26 10:32｜8world*
+*2026-12-26 17:37｜林佳颖*
 
-摘要：东海岸综合车厂获健力士世界纪录（Guinness World Records），成为全球最大叠层式地铁车厂建筑。
+摘要：新山关卡26日早上自动通关系统故障，人龙一度延伸至马路，旅客通关需近1小时。
 
-车厂面积达64万9738.91平方米，相当于51个国际标准足球场。
+故障自上午9点半起影响全马114个海陆空关卡，多套电脑通关系统和应用无法使用，旅客改由人工通关。
 
-车厂服务东西线、汤申－东海岸线和滨海市区线；设计能加快列车进出车厂的速度，从而提高地铁服务的可靠性，让乘客的行程更加顺畅。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_10.36.24_am.jpeg%3Fitok%3Db6lwfXpJ&q=75"></div>
-
-我国东海岸综合车厂创下吉尼斯世界纪录，成为全球最大的叠层式地铁车厂建筑。（视频截图：Facebook/陆路交通管理局）
-
-我国东海岸综合车厂创下健力士世界纪录（Guinness World Records），成为全球最大的叠层式地铁车厂建筑。
-
-陆路交通管理局今早（26日）在Facebook发文分享这项消息时指出，东海岸综合车厂的面积达64万9738.91平方米，相当于51个国际标准足球场的大小。
-
-车厂采用叠建式设计，分别为地铁东西线、汤申－东海岸线和滨海市区线提供服务。
-
-陆交局表示，这种设计能加快列车进出车厂的速度，从而提高地铁服务的可靠性，让乘客的行程更加顺畅。
-
-早前报道，东海岸综合车厂是全球首座综合车厂，把三座地铁车厂和一座巴士车厂集合在同一地点，可节省44公顷的土地，相当于大约60个足球场的面积。
-
-標籤：东海岸综合车厂、East Coast Integrated Depot、吉尼斯世界纪录、Guinness World Record、陆路交通管理局、Land Transport Authority
-
-
----
-### 安微尼亚山医院正处理一起网络安全事件
-
-*2026-12-26 10:35｜8world*
-
-摘要：安微尼亚山医院（Mount Alvernia Hospital）正处理一起网络安全事件。
-
-院方正针对事件展开调查，并已采取相应应对措施。
-
-院方将在获得更多消息后，提供更多信息。
+部分旅客因现场混乱或无法填数码入境卡折返新加坡；新山系统下午1点多恢复，下午2点后通关趋顺。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-安微尼亚山医院（Mount Alvernia Hospital）正处理一起网络安全事件。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_3.png?w=800&ssl=1&quality=75"></div>
 
-安微尼亚山医院今早（26日）通过社交媒体Facebook发贴文，宣布这项消息。
+马来西亚新山关卡今早（26日）因自动通关系统故障，人龙一度延伸至马路。（图：KK、danny7jebatt）
 
-院方表示，正针对事件展开调查，并采取适当措施应对。
+马来西亚新山关卡今早（26日）因 自动通关系统故障 ，人龙一度延伸至马路。有新加坡旅客苦等近一小时才顺利通关，也有人眼见现场挤满人潮，毅然调头返回新加坡。
 
-新加坡网络安全局答复《8视界新闻网》询问时说，已知悉这起事件，并向安微尼亚山医院提供补救措施方面的建议。
+《8视界新闻网》报道，新山关卡今天早上9点半起自动通关系统故障，导致大批人潮滞留，所有电脑通关系统及相关应用程序据信均无法使用，移民局人员被迫以人工方式为本国及外国旅客办理通关手续。
 
-標籤：安微尼亚山医院、IT Security Incident
+一名新加坡旅客梁先生接受《8视界新闻网》访问时说，他今天早上10点54分左右抵达新山关卡，准备前往新山一日游。由于新加坡关卡通关过程相当顺畅，人潮也不多，因此他没有预料到马国关卡会“大排长龙”。
+
+他说，一下巴士就看到队伍延伸至马路，并且迟迟没有移动，便怀疑系统可能出现故障。
+
+“我甚至不知道自己应该排哪一条队伍，就随便加入一条队伍，尽量靠左，希望能使用自动通关闸门。”
+
+梁先生表示，队伍一度完全没有移动，恢复移动后，情况也相当混乱。大概近一小时后，他才通过自动通关系统过了关卡。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_2.png?w=800&ssl=1&quality=75"></div>
+
+马来西亚新山关卡今早（26日）自动通关系统故障，出现人龙。（图：受访者提供）
+
+另一名不愿透露姓名的新加坡旅客表示，早上11点05分抵达新山关卡时，人潮已延伸至巴士停靠处。
+
+他抵步时，见到通往自动通关闸门和人工柜台的电动扶梯及楼梯入口被封，大约15分钟后才重新开放。
+
+这名旅客说，现场似乎没有人告知新加坡旅客无法使用自动通关闸门，导致不少人须重新排队，转往人工柜台通关。
+
+另一名新加坡旅客林小姐则说，她在前往兀兰关卡前，就已得知马国自动通关系统发生故障。不过，由于已预订了新山的部分旅游行程，因此还是决定出发。
+
+她在早上10点50分左右抵达新山关卡，当时关卡人员正限制旅客进入电动扶梯入口，队伍还算有秩序。
+
+不过，入口重新开放后，旅客纷纷争相往楼上挤。
+
+她说，早上11点过后，关卡大楼内外都挤满了人。所幸她排到的人工柜台处理速度较快，在早上11点半过后顺利通关。当时，自动通关闸门也已恢复运作。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_at_5.35.06_pm.png?w=800&ssl=1&quality=75"></div>
+
+新加坡旅客李先生早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客，决定调头返回。（图：李先生）
+
+不过，也有旅客看到人潮后就调头返回新加坡。新加坡旅客李先生受访时透露，自己早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客。
+
+他发现自动通关闸门无人使用，也无法填写数码入境卡，因此决定放弃入境，调头返回新加坡。
+
+除了搭巴士入境的旅客，摩托车骑士也受到影响。网上流传的视频显示，新山关卡外出现长长的车龙，大批摩托车动弹不得。
+
+网民danny7jebatt受访时表示，自己早上9点58分左右骑着摩托车抵达关卡，等候超过一个小时才顺利通关。
+
+这是过去三年来，新马两个陆路关卡的自动通关闸门第六次发生严重故障。
+
+去年7月也曾发生类似事故，涉及200个自动通关闸门，系统耗时超过24小时才恢复运作。
+
+事实上，今早系统瘫痪的不止新山关卡。据《星报》报道，这起故障自上午9时30分开始，影响全马所有电脑化通关系统及手机应用，当中包括MyBorderPass二维码通关系统、国家综合移民系统（NIISe）及马来西亚移民系统（myIMMs）。
+
+一名官员受访时说，全国56个海路、30个陆路及28个机场关卡都受影响，包括吉隆坡国际机场第一及第二搭客大厦。他补充说，这次故障不仅波及外国旅客，马国公民也同样受影响。
+
+根据社交媒体群组网民分享， 新山关卡自动通关系统在下午1点多恢复 ，通关变得迅速。不少网民在下午2点之后也分享，目前进入新山关卡无需排队，巴士服务也没有出现人龙。
+
+標籤：马来西亚、新山关卡、自动通关系统、Malaysia、jb customs、e-gate
 
 
 ---
@@ -1092,45 +1070,33 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 
 ---
-### 安华：政府获128名议员支持 目前没有理由解散国会
+### 孟加拉前总理哈西娜拟回国 数千名支持者上街示威
 
-*2026-12-25 16:58｜8world*
+*2026-12-26 17:06｜8world*
 
-摘要：安华表示团结政府仍获大多数国会议员支持，政局稳定，现阶段没有理由解散国会。
+摘要：孟加拉前总理哈西娜计划28日从印度回国，数千名支持者上街示威。
 
-安华称政府目前获128名国会议员支持，比22日公布的126人多2人，但未透露新增支持者身份。
+警方称，法里德布尔县示威者投掷汽油弹、焚烧轮胎，并破坏收费站等设施。
 
-阿末扎希21日辞去副首相职务后，各方要求解散国会；安华称若失去多数支持会下台。
+哈西娜2024年被推翻后流亡印度，并在缺席审讯中因反人类罪被判死刑。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-38caddbb.jpg%3Fitok%3D-AP1GUzw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_171715.png?w=800&ssl=1&quality=75"></div>
 
-马来西亚首相安华表示，团结政府政局保持稳定，因此现阶段没有理由解散国会。（图：马新社）
+2026年12月26日，印孟口岸加强安保，据报孟加拉前总理哈西娜拟下周返孟。（图：路透社/Adnan Abidi）
 
-马来西亚首相安华表示，团结政府仍获得大多数国会议员的支持，政局保持稳定，因此现阶段没有理由解散国会。
+流亡印度的孟加拉前总理哈西娜（Sheikh Hasina）计划在下星期一（28日）回国，数千名她的支持者走上街头示威，部分示威者投掷汽油弹。
 
-马新社报道，安华今天（25日）在浮罗交怡一座清真寺完成星期五祈祷后，接受媒体访问时指出，政府目前获得128名国会议员的支持，行政运作也保持稳定。
+孟加拉高级警官加富尔向《法新社》表示，示威者在法里德布尔县（Faridpur）引爆汽油弹、焚烧轮胎，并破坏收费站及其他设施。
 
-安华说，政府任期还有一年，各项发展项目顺利推进，政府资金充足，经济也没有陷入低迷，因此没有理由解散国会。
+法里德布尔县是哈西娜所属政党人民联盟（Awami League）的传统政治据点之一。
 
-他认为，要求解散国会只是因为少数人企图夺权。如果他失去大多数国会议员的支持，就会下台，但目前政府仍获得强有力的支持。
+现年79岁的哈西娜在2024年因血腥镇压学生领导的示威运动而被推翻，之后逃往印度。她因涉及反人类罪，在缺席审讯的情况下，被判处死刑。
 
-安华这个月22日公布获得126名国会议员的支持，如今多出两人，但他没有透露新增两名支持者的身份。
-
-安华表示，他知道一些人士要求解散国会，是因为不满他在某些课题上采取坚定立场。
-
-他说，一些人习惯打着马来人和回教的旗号谋取个人财富，他不会允许这种情况发生。鉴于过去几个星期的事态发展，他将采取更强硬的立场。
-
-马国巫统主席阿末扎希这个月21日辞去副首相职务后，包括反对党在内的各方纷纷要求解散国会。
-
-阿末扎希当天主持巫统最高理事会会议后宣布，巫统一致议决，不接受任何内阁职位，包括副首相职务。
-
-另外，针对马国国家元首苏丹依布拉欣谕令现任部长和副部长继续留任，安华表示，各方应该以正面态度看待这项谕令。
-
-標籤：马来西亚、团结政府、大选
+標籤：Sheikh Hasina、流亡海外、死刑、回国、孟加拉
 
 
 ---
@@ -2321,6 +2287,10 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu.jpg%3Fitok%3Dx2k4BIUK&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯） 台湾女星徐若瑄2023年宣布与新加坡海运富商李云峰结束9年婚姻，两人育有一子Dalton。离婚后的她一边忙于演艺事业，一边陪伴儿子成长。
 

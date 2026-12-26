@@ -1,30 +1,86 @@
-### 捷克百年吹製玻璃耶誕飾品 工藝繁複經7雙手才完成
+### 孟加拉前總理哈希納返國前 上萬支持者大舉集結聲援
 
-*2026-12-26 20:49｜沈鎮江*
+*2026-12-26 21:32｜沈鎮江*
 
-[Rti央廣新聞] 色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，...
+[Rti央廣新聞] 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000078.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成。這項傳統技藝更於2020年獲聯合國教科文組織（UNESCO）列入非物質文化遺產名錄。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
 
-色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成；這項傳統技藝在2020年獲聯合國教科文組織（UNESCO）列入人類非物質文化遺產名錄。
+在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今天（26日）上街聲援她，部分人士投擲汽油彈。
 
-中央社記者實地走訪位於德捷邊界的克爾科諾謝（Krkonoše）山腳下、波尼克拉（Poniklá）村的捷克吹製玻璃耶誕裝飾公司Rautis。這是目前全球唯一一家生產空心玻璃珠耶誕飾品的公司，延續150多年來的傳統工藝。
+法新社報導，孟加拉學生2024年帶頭起義，於當年8月推翻哈希納的政府，她自此流亡印度。哈希納因在當年起義期間血腥鎮壓示威者，法院在她缺席的情況下，以違反人道罪判處她死刑。聯合國估計，這場鎮壓造成約1400人喪生。
 
-每逢12月耶誕月，Rautis便進入忙碌時節，不僅展售各式耶誕裝飾，也開放大人與小孩參加吹製玻璃珠工作坊，親身體驗傳統工藝的魅力。
+哈希納今天指出，自己將返國，與人民站在一起。她在發言人提供給法新社的聲明中表示：「我將回去與你們並肩奮鬥，終結我們人民所承受的苦難。」
 
-Rautis導覽員介紹，捷克吹製玻璃耶誕裝飾的歷史可追溯至15至16世紀。當時，德國玻璃工匠來到波伊杰日（Pojizerí）地區，在森林設立小型玻璃工作坊。而到19世紀末，克爾科諾謝開始出現專門吹製小玻璃珠的工作坊，「珠子製造」也成為許多家庭賴以維生的產業。20世紀初，第一批玻璃珠製造公司相繼成立，耶誕裝飾也逐漸風行。
+她所屬的「人民聯盟黨」（Awami League）表示，她將試圖於28日經由與印度接壤的貝納波爾（Benapole）邊境口岸入境孟加拉，促請支持者大舉集結聲援。
 
-Rautis表示，早期吹製玻璃珠，主要是為了製作人造珠寶。工匠將玻璃管放在噴燈上加熱，再以嘴吹氣，使玻璃膨脹形成小珠子，並以相同方式反覆製作。一名熟練的吹製工匠，一天最多可以吹製200至300打玻璃珠。
+當地警方表示，約1萬5000名「人民聯盟黨」支持者聚集在哈希納的重要勢力據點之一、孟加拉法瑞普縣（Faridpur District），部分人士手持砍刀，並投擲汽油彈。
 
-然而，到1876年，這項工藝迎來重要突破。附有模具的吹製機被發明後，最初每個模具可一次吹製2至8顆玻璃珠。隨著噴燈技術改良，模具逐漸加長，最多可一次吹製36顆玻璃珠；吹氣方式也從人工用嘴吹氣，改為利用風箱操作。此外，透過模具製作的玻璃珠大小一致，也讓後續加工更加容易。
+高階警官賈夫爾（Mohammed Raihan Gafur）告訴法新社：「他們引爆汽油彈、焚燒輪胎、破壞收費站及其他設施，並縱火焚燒這些地方。」
 
-Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的製作過程。首先，將玻璃管置於火焰上加熱，使玻璃軟化，再將熱玻璃放入長形模具中，接著向模具吹氣，使玻璃膨脹成形，製成直徑約4至8毫米的玻璃珠串。
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
-接下來，工匠在透明玻璃珠內注入銀溶液，透過化學反應，讓銀附著在玻璃內壁，使玻璃珠內部呈現銀色光澤。鍍銀後，玻璃珠可浸入彩色漆料，或使用丙酮顏料進行裝飾，也能撒上特殊裝飾粉，增添不同的色彩。完成裝飾後，工匠再將玻璃珠逐一分開，以便後續穿繞鐵絲，組合成各式各樣的耶誕飾品。
 
-一件精美的作品得經過多道工序完成，每個環節都需人工細心處理。Rautis表示，手工製作正是這些玻璃飾品珍貴之處。「人們不喜歡塑膠製品，因為塑膠飾品是機器製造的，但我們的產品是手工製作。每件飾品至少需要經過7雙手才能完成，這不僅很有趣，也讓每件作品格外珍貴。這是捷克的寶藏，因為在其他地方很難找到。」
+---
+### 中國海警騷擾商船 吳釗燮讚海巡勇敢捍衛航行自由
 
-除了耶誕裝飾，吹製玻璃珠工藝也與摩拉維亞及斯洛伐克的傳統民俗服飾有密切關聯。這些精緻的玻璃珠製品不僅深受當地民眾喜愛，也遠銷德國、英國與巴爾幹半島等地，讓捷克傳統工藝持續在國際間傳承與發光。
+*2026-12-26 21:32｜張緒華*
+
+[Rti央廣新聞] 中國海警船25日在台灣東部海域對航經商貨輪廣播呼叫，海巡署立即廣播反制。國安會秘書長吳釗燮今天(26...
+
+2026-12-26 21:32(12-26 21:33更新)
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/38d9ff04-fb06-4652-93df-7b7a4e99d69b.jpg?w=800&ssl=1&quality=75"></div>
+
+國安會秘書長吳釗燮26日發文肯定台灣海巡署不畏艱險、勇敢出航，捍衛台灣合法權益、海上安全與航行自由。資料照。
+
+中國海警船25日在台灣東部海域對航經商貨輪廣播呼叫，海巡署立即廣播反制。國安會秘書長吳釗燮今天(26日)透過社群平台X發文，肯定台灣海巡署不畏艱險、勇敢出航，捍衛台灣合法權益、海上安全與航行自由。
+
+吳釗燮表示，在波濤洶湧的海面上，台灣海巡署努力阻止中國海警船非法騷擾過往商船。他也在文末再次向台灣海巡署豎起大拇指，表達肯定。
+
+海巡署今天指出，中國「海巡06」25日在台灣專屬經濟海域內，先後對2艘航經商貨輪廣播呼叫，海巡署「新北艦」均第一時間以中、英文廣播反制，警告中國公務船沒有管轄權，不得騷擾航行船隻，並提醒商貨輪保持正常航行，不必理會。
+
+海巡署強調，中國公務船企圖透過「假執法、真擴權」營造管轄假象、片面改變現狀，只會加劇緊張局勢，破壞區域和平穩定與國際海洋秩序。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 伊拉克真主黨旅警告 巴格達美大使館附近居民撤離
+
+*2026-12-26 21:20｜李昱葳*
+
+[Rti央廣新聞] 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
+
+伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美國大使館附近居民撤離，並威脅獲美國支持的總理柴迪（Ali al-Zaidi）的商業夥伴。
+
+柴迪一直試圖將強大的武裝派系及其軍火收歸中央管轄。
+
+真主黨旅指控柴迪逮捕其成員，並要求一家銀行的存款人在3天內提領資金，該組織聲稱這家銀行屬於柴迪，同時要求那些被真主黨旅指控與柴迪有關聯的企業員工在3天內辭職。
+
+真主黨旅25日宣稱，24日針對科威特美軍基地的攻擊是其所為 ，以回應其所稱美方近期對伊拉克的侵略行徑。
+
+本月稍早，柴迪曾訂定期限，命真主黨旅武裝人員撤出位於朱爾夫薩哈爾（Jurf al-Sakhar）的據點，並解除武裝與解散。該城鎮位於巴格達西南方約60公里，。
+
+期限屆滿後，該組織態度依舊強硬，目前尚不清楚是否已遵從柴迪的命令撤出據地。
+
+自美國與以色列2月下旬對伊朗發動攻擊以來，伊朗支持的伊拉克民兵為了聲援伊朗，已宣稱對區域內多處美軍基地發動攻擊，周圍波斯灣國家紛紛呼籲伊拉克阻止自該國境內發動的攻擊。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 台南市議員當選人翁語含涉賄起訴移審 地院裁定羈押
+
+*2026-12-26 21:11｜張緒華*
+
+[Rti央廣新聞] 國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，南檢10月聲押翁語含及鄭姓助...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8618dad2-2e28-4672-8293-bb8669fb9172.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，台南地院26日裁定羈押3月及禁止接見通信，可抗告。(圖：維基百科)</em></p>
+
+國民黨台南市議員當選人翁語含涉及招攬選民赴中國旅遊接受招待，藉此行賄，南檢10月聲押翁語含及鄭姓助理獲准，今天(26日)起訴移審，台南地院裁定羈押3月及禁止接見通信，可抗告。 台南地檢署10月27日指揮調查局台南市調查處、移民署台南市專勤隊等搜索12處，傳喚翁語含等3名被告及11名證人到案，訊後認定翁語含及鄭姓助理涉犯公職人員選舉罷免法第99條第1項之投票行賄及反滲透法等罪嫌，犯嫌重大，隔天向台南地方法院聲押禁見獲准。 南檢認定台南市議員第11選區(仁德區、歸仁區、關廟區、龍崎區)翁語含及鄭姓助理，今年7、8月間涉嫌招攬選民低價前往中國旅遊，藉此行賄。今天起訴移審。 台南地院認定，翁語含及鄭姓助理所供前後不一，和事證不符，相關對話紀錄也遭刪除，已有勾串、滅證之實，且有進一步勾串、滅證的動機及可能；此外，被告2人自承多次前往中國，境外有一定人脈，因此，地院裁定今天起羈押3個月，並禁止接見、通信。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -56,77 +112,13 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 
 ---
-### 台灣好行遊覽車交通事故 司機送醫不治8乘客輕傷
-
-*2026-12-26 20:08｜張緒華*
-
-[Rti央廣新聞] 往返高屏間的台88快速道路，今天(26日)接連發生2件車禍，其中為台灣好行遊覽車因撞擊前方砂石車，導...
-
-2026-12-26 20:08(12-26 20:09更新)
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261224000109.jpg?w=800&ssl=1&quality=75"></div>
-
-往返高屏間台88快速道路的台灣好行遊覽車26日因撞擊前方砂石車，導致52歲盧姓司機受困車內，救出送醫搶救仍宣告不治，另有8名乘客輕傷。資料照非當事車。
-
-往返高屏間的台88快速道路，今天(26日)接連發生2件車禍，其中為台灣好行遊覽車因撞擊前方砂石車，導致52歲盧姓司機受困車內，救出送醫搶救仍宣告不治，另有8名乘客輕傷。
-
-屏東縣警局屏東分局表示，台88線屏東萬丹段今天接連發生2起交通事故，中午12時許，往高雄方向大貨車擦撞意外，受困駕駛送醫，所幸意識清醒，無生命危險；下午約1時許，為往潮州方向則發生連環追撞，大客車駕駛受困，救出後送醫急救，車上另有8名遊客輕傷。
-
-下午1時許發生事故的大客車則為台灣好行遊覽車。根據交通部觀光署文字說明，屏東客運公司所屬台灣好行「墾丁快線」班車，今天中午12時30分自高鐵左營站發車，由盧姓駕駛員執勤行經台88線南下接近萬丹交流道附近時，不幸發生交通事故。
-
-警方表示，盧姓司機受困車內受重傷，經搶救脫困後送醫急救，不過因傷勢過重仍宣告不治。車禍原因仍待調查。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 伊拉克高層代表團赴伊朗 商討油輪遇襲、武裝團體納管
-
-*2026-12-26 20:05｜李昱葳*
-
-[Rti央廣新聞] 一名伊拉克安全消息人士向法新社表示，伊拉克高層代表團今天（26日）抵達德黑蘭，商討近期一系列油輪遇...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5fe118ba-1b10-4411-9910-df9e07ffe799.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克總理總理柴迪本週下令成立委員會，追蹤船隻襲擊案並赴伊朗查明背後「動機」，此舉形同指影射伊朗涉案。</em></p>
-
-一名伊拉克安全消息人士向法新社表示，伊拉克高層代表團今天（26日）抵達德黑蘭，商討近期一系列油輪遇襲事件，以及伊拉克當局試圖將親伊朗武裝團體納入國家控制的作法。
-
-伊拉克總理柴迪（Ali al-Zaidi）正面臨美國施壓，要求解除這些團體武裝並遏制伊朗影響力，導致伊朗與德黑蘭關係緊繃。
-
-與此同時，伊拉克近日宣布該國南部外海有逾10艘油輪遇襲；自2月中東戰事爆發以來，伊朗雖未承認涉案，但已在波斯灣與荷莫茲海峽周邊鎖定並攻擊多艘船隻。
-
-柴迪本週下令成立委員會，追蹤船隻襲擊案並赴伊朗查明背後「動機」，此舉形同指影射伊朗涉案。
-
-伊拉克駐伊朗大使哈賈吉（Yasser Abdulzahra al-Hajjaj）26日在社群平台X上發文指出，這個「高層政治與安全代表團已抵達德黑蘭……就政治與安全議題，以及當前雙方共同關切的事務，與伊朗伊斯蘭共和國官員會談與磋商」。
-
-一名伊拉克安全消息人士告訴法新社，此行將處理油輪遇襲案，以及「將（親伊朗）派系武器納入國家管制」的問題。
-
-該消息人士補充說：「代表團此行是為了針對這兩項議題，在伊拉克與伊朗之間建立共識，並作出戰略決定。」
-
-代表團由阿梅里阿米里（Hadi al-Ameri）率領；他是伊拉克民兵組織「人民動員」（Hashed al-Shaabi）旗下武裝團體的領袖，該組織為已納入政府軍體系的準軍事組織聯盟。
-
-他被視為伊拉克政壇與伊朗關係最密切的人物之一，近期也扮演兩國間的調解角色。
-
-代表團成員還包括人民動員組織負責人、主管能源事務的副總理、國家安全顧問，以及總理軍事辦公室主任。
-
-歷屆伊拉克政府都試圖在美伊關係間維持微妙平衡；自美伊爆發戰事以來，維持平衡比過去任何時候都更加困難。
-
-伊拉克政界消息人士向法新社表示，隨著柴迪向美國靠攏，他與伊朗的關係已趨緊張，同時指出只要戰事尚未結束，伊朗便不會接受任何盟友派系解除武裝。
-
-其中勢力龐大的「真主黨旅」（Kataeb Hezbollah），正拒絕配合柴迪將所有武器收歸國有的行動。
-
-真主黨旅25日宣稱，24日針對科威特的無人機攻擊是其所為，稱此舉是為了報復本週造成該組織一名指揮官與3名伊朗人喪命的攻擊行動，美國媒體引述美國官員的說法表示該次襲擊為美國所為。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
 ### 甘肅地震局：會寧地震規模5.8 破壞力大有3原因
 
 *2026-12-14 22:51｜陳怡君*
 
 [Rti央廣新聞] 中國甘肅會寧今天(14日)清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國甘肅會寧今天(14日)清晨發生規模5.8地震，救援人員正在疏散一名受困者。(AFP)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1d81ee9c-7f50-4fa3-86fa-b423c33be5b8.jpg&q=75"></div><p align="center"><em>中國甘肅會寧今天(14日)清晨發生規模5.8地震，救援人員正在疏散一名受困者。(AFP)</em></p>
 
 中國甘肅會寧今天(14日)清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，與地震淺層、震源機制為逆衝型、發生時民眾多在熟睡共3個特徵有關。 綜合央視新聞報導，中國地震台網測定，甘肅省白銀市會寧縣 於14日清晨5時13分發生規模5.8地震，震源深度10公里。
 
@@ -142,7 +134,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 台北上海雙城論壇16日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000153.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000153.jpg&q=75"></div><p align="center"><em>陸委會發言人梁文傑17日在例行記者會上回應媒體提問。</em></p>
 
 台北上海雙城論壇 16 日在台北舉行，台北市長蔣萬安致詞時表示，兩岸飛機、船艦呼嘯與對峙愈少，和平對話的共好就會愈多。陸委會副主委梁文傑今天（ 17 日）表示，蔣市長使用「對峙」一詞意味著雙方都有責任，這對保家衛國的台灣軍中弟兄來說很不公平，希望他未來能更直接表明台灣人民的訴求。
 
@@ -166,7 +158,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261216000063.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261216000063.jpg&q=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
 
 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌華今天(16日)則重提陸方立場，聲稱承認「體現一個中國原則的九二共識」，兩岸兩會才能重啟對話。
 
@@ -224,7 +216,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9cd049a7-a400-4b7c-9a17-af354bfabec0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美俄中元首11月在深圳舉行歷史性三方會談。美俄中示意圖。(AI生成)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9cd049a7-a400-4b7c-9a17-af354bfabec0.jpg&q=75"></div><p align="center"><em>美俄中元首11月在深圳舉行歷史性三方會談。美俄中示意圖。(AI生成)</em></p>
 
 港媒揭露，11月在深圳舉行的美中俄三方會談，對二戰歷史表述出現爭論，美國建議使用各國當時的國名，即「中華民國」與「蘇聯」。3國在核武管制方面態度也不一致。顯示美中俄在全球重要議題上仍存在巨大分歧。
 
@@ -450,7 +442,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。中國外交部今天（...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5932a23f-920b-411b-bfce-9a05c5884d33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5932a23f-920b-411b-bfce-9a05c5884d33.jpg&q=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
 
 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。 中國外交部今天（25日）回應，敦促停止經貿和科技問題政治化、武器化，「否則中方必將堅決反制」。 中國外交部發言人郭嘉昆今天下午在例行記者會上回應時5度以「嚴重」形容。 郭嘉昆表示，有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施，將嚴重破壞國際經貿秩序、嚴重衝擊全球半導體產供鏈穩定、嚴重影響國際人工智慧（AI）合作向上向善發展。 郭嘉昆強調，「中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地生效、落地實施，否則中方必將堅決反制」。 美國參、眾兩院先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等三大配套。 川普於當地時間24日對媒體表態，將簽署法案以加強限制中國取得美國的先進人工智慧晶片，川普同時向媒體表示，「我們跟中國的關係非常好，我想他們了解現在的局勢」。
 
@@ -1296,7 +1288,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6882b09c-5cb3-4c9d-8c6d-9b38d0088414.jpg&q=75"></div><p align="center"><em>傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫著手準備配套，包括FIDO生物辨識機制，甚至手機搖動、圖形辨識等作法都在研議中。示意圖(Unsplash)</em></p>
 
 為強化金融資安，傳統簡訊一次性密碼(OTP)驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行動銀行APP導入FIDO生物辨識機制外，也將陸續導入手機搖動、圖形辨識等作法，確保交易為本人實體手持裝置操作。
 
@@ -1332,7 +1324,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 人工智慧(AI)商機持續擴大，帶動半導體產業加速擴產，外界憂心水電供應恐成為台灣半導體產業發展的瓶頸...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3aff1f6f-1d2d-49fc-8c6c-fe3379ccf581.jpg&q=75"></div><p align="center"><em>經濟部長龔明鑫接受網路節目訪問，談到半導體產業發展等議題。資料照片。(楊文君攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3aff1f6f-1d2d-49fc-8c6c-fe3379ccf581.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部長龔明鑫接受網路節目訪問，談到半導體產業發展等議題。資料照片。(楊文君攝)</em></p>
 
 人工智慧 (AI) 商機持續擴大，帶動半導體產業加速擴產，外界憂心水電供應恐成為台灣半導體產業發展的瓶頸。經濟部長龔明鑫今天 (25 日 ) 接受網路節目《 Emmy 追劇時間》專訪時表示，已有半導體業者提出 2030 年後的用地需求，台灣不能因為水電問題就自我設限，而是應該做好準備，滿足產業發展所需的資源。
 
@@ -1354,7 +1346,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 美國持續強化對中國的晶片出口管制，經濟部長龔明鑫今天(25日)接受網路節目專訪時表示，台美政府之間已...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd3ccd3bc-1db1-49f1-ab83-7398a227afa0.jpg&q=75"></div><p align="center"><em>台灣擬強化高階晶片出口管制。示意圖。(圖 : unsplash)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d3ccd3bc-1db1-49f1-ab83-7398a227afa0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣擬強化高階晶片出口管制。示意圖。(圖 : unsplash)</em></p>
 
 美國持續強化對中國的晶片出口管制，經濟部長龔明鑫今天 (25 日 ) 接受網路節目專訪時表示，台美政府之間已有一定默契，雙方定期召開會議、交換資訊，隨著台美簽署對等貿易協定 (ART) ，相關出口管制措施也將進一步法制化，主要會從貿易法著手。龔明鑫也認為，未來美中科技競爭將是一場技術及資本密集度的戰爭，美國有龐大的資本市場支撐，長期而言應該仍具有優勢。
 
@@ -1384,7 +1376,7 @@ WGC指出，以黃金為擔保的指數股票型基金(ETF)需求持續增加，
 
 [Rti央廣新聞] 外界憂心人工智慧(AI)泡沫化，經濟部長龔明鑫今天(25日)接受網路節目專訪時表示，AI就像是再一次的工業...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3be3d268-9b66-438b-8053-8727e8d6b9d2.jpg&q=75"></div><p align="center"><em>經濟部長龔明鑫表示，AI是再一次的工業革命，實體產業發展趨勢不可逆。資料照片。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3be3d268-9b66-438b-8053-8727e8d6b9d2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部長龔明鑫表示，AI是再一次的工業革命，實體產業發展趨勢不可逆。資料照片。(謝佳興 攝)</em></p>
 
 外界憂心人工智慧 (AI) 泡沫化，經濟部長龔明鑫今天 (25 日 ) 接受網路節目專訪時表示， AI 就像是再一次的工業革命，實體產業發展趨勢不可逆，目前部分高科技產業的訂單已看到 2029 年，甚至有半導體業者已提出 2030 年後的用地需求。他比較擔心的是，企業現金流能否支應龐大的資本支出，短期資本市場可能會有波動。
 
@@ -1410,7 +1402,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff28829fa-e4d1-47bf-ae19-ee28c58ee3c6.jpg&q=75"></div><p align="center"><em>《出口管制現代化法案》對半導體廠商的影響大(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f28829fa-e4d1-47bf-ae19-ee28c58ee3c6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《出口管制現代化法案》對半導體廠商的影響大(AI圖∕程寬厚)</em></p>
 
 在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦點。然而，今年以來，包含美國的美超微（Supermicro）公司涉及的晶片偷運中國問題，以及美國輝達（Nvidia）公司與新加坡商 Megaspeed 交易可能涉及轉運先進晶片至中國的事件被揭露後，美國國會對於美國行政部門的晶片管制落實程度已高度重視。為此，美國參議院與眾議院已陸續通過《出口管制現代化法案》（Export Controls Modernization Act），強化對中國的科技出口管制政策。
 
@@ -1424,7 +1416,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 《出口管制現代化法案》除了禁止企業向中國出售最先進晶片外，對於部分核准出口的成熟製程晶片也進一步管制銷售總量，新法案規定未來准許銷售至中國與澳門等地的晶片不能超過供應美國市場數量的 50%，且必須滿足美國市場的需求後才可以對中國市場供貨。換句話說，未來晶片製造或使用晶片的品牌廠商必須確保滿足美國市場的需求後，才可以向中國市場出貨。因此，在美國新法實施後，對中國而言，除了無法取得先進晶片影響外，若中國企業與美國市場均有使用的成熟製程晶片也會受到管制。因此，中國 AI 產業的發展將會受到進一步的限制。若進一步考慮美國對半導體設備維修的管制，則中國既有的半導體生產也可能會受到影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F637868a9-e58d-4690-94a9-f3e65bb5ad35.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/637868a9-e58d-4690-94a9-f3e65bb5ad35.jpg?w=800&ssl=1&quality=75"></div>
 
 【《出口管制現代化法案》對我國半導體產業的可能影響範圍】
 
@@ -1434,7 +1426,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 最後，在中國市場同款晶片銷售不能大於美國市場銷售量的一半的規定下，中國市場的銷售將面對更嚴格的限制。中國晶片銷售市場占比大的台灣廠商受《出口管制現代化法案》的影響會愈大。儘管新法案對中國市場占比銷售愈大的廠商影響愈多，美國政府更須要嚴格打擊晶片藉由其他國家轉運的行為，否則，當法律規範愈嚴格時，晶片轉運的套利空間愈大，轉運動機就不會消失。對政府而言，除了取締外，讓廠商了解違反美國法律被處罰的金額與列入實體清單所需支付的代價，將遠高於協助轉運的獲利，才可以有效杜絕違規轉運的行為。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F8296f97f-148e-48f7-8f62-1257b32c4b2b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/8296f97f-148e-48f7-8f62-1257b32c4b2b.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1446,7 +1438,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f19ffba-460d-4b54-a030-3fc85712f17e.jpg&q=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f19ffba-460d-4b54-a030-3fc85712f17e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
 
 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利率。 外媒報導，美國這項針對人工智慧(AI)晶片與晶片製造設備的新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。中國政府正在考慮，若這項法案成為法律，將對稀土出口實施廣泛的新限制，包括可能全面禁止出口。
 
@@ -1466,7 +1458,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國勞動部日前更新「童工及強迫勞動製品清單」，台灣除了原先被列名的遠洋漁業外，自行車、電子產品及...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb61bb2cb-e884-41e5-8672-9a2514656c76.jpg&q=75"></div><p align="center"><em>美國勞動部日前更新「童工及強迫勞動製品清單」，台灣除了原先被列名的遠洋漁業外，自行車、電子產品及紡織品也首度被納入。台灣勞工陣線今天(24日)指出，這凸顯台灣勞動保障與國際供應鏈標準仍有相當大的落差，政府不應心存僥倖，應儘速推動制度改革。(圖 : 台灣勞工陣線臉書)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b61bb2cb-e884-41e5-8672-9a2514656c76.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>美國勞動部日前更新「童工及強迫勞動製品清單」，台灣除了原先被列名的遠洋漁業外，自行車、電子產品及紡織品也首度被納入。台灣勞工陣線今天(24日)指出，這凸顯台灣勞動保障與國際供應鏈標準仍有相當大的落差，政府不應心存僥倖，應儘速推動制度改革。(圖 : 台灣勞工陣線臉書)</em></p>
 
 美國勞動部日前更新「童工及強迫勞動製品清單」，台灣除了原先被列名的遠洋漁業外，自行車、電子產品及紡織品也首度被納入。台灣勞工陣線今天(24日)指出，這凸顯台灣勞動保障與國際供應鏈標準仍有相當大的落差，政府不應心存僥倖，應儘速推動制度改革。經濟部則強調，政府將持續透過跨部會合作，協助產業與國際標準接軌。
 
@@ -1494,7 +1486,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國期中選舉結果引發AI資料中心建置疑慮，加上美方加嚴晶片管制，掀起AI、半導體榮景不再的討論。不過...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8b96f183-7dc7-4a86-b6c8-0da8500bd997.jpg&q=75"></div><p align="center"><em>經濟部次長何晉滄(左)參訪上銀科技，右為上銀科技董事長卓文恒。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8b96f183-7dc7-4a86-b6c8-0da8500bd997.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部次長何晉滄(左)參訪上銀科技，右為上銀科技董事長卓文恒。(謝佳興 攝)</em></p>
 
 美國期中選舉結果引發AI資料中心建置疑慮，加上美方加嚴晶片管制，掀起AI、半導體榮景不再的討論。不過，上銀科技、台中精機等切入高科技供應鏈的機械業者今天(24日)皆強調，AI、半導體需求持續強勁，長期趨勢不變。上銀指出，來自半導體產業的機械設備訂單已排到明年第三、第四季，並未看到需求放緩；台中精機則說，隨著台美關稅底定，最壞的時間已經過去，且AI、半導體相關需求現在佔營收比重約10%，看好明後年將持續成長。
 
@@ -1504,7 +1496,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 經濟部次長何晉滄(右)參訪台中精機，左為台中精機董事長黃明和。(謝佳興 攝)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F8f018e4b-2eb0-40c4-8a15-51a85b9ff2fc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/8f018e4b-2eb0-40c4-8a15-51a85b9ff2fc.jpg?w=800&ssl=1&quality=75"></div>
 
 然而，已切入相關供應鏈的上銀科技、台中精機等機械業者仍有信心，認為這些雜音都只是短期影響，AI科技帶來的長期發展趨勢不會改變。上銀科技董事長卓文恒表示，目前滾珠螺桿、線性滑軌等主要產品交期都逾7個月，且部分半導體需求訂單已排至明年第3、4季，另外，日本工具機業者部分交期也排到2028年，沒有感受到需求放緩，且各國政府、企業也因機敏考量而有自建在地資料中心需求，因此他認為AI發展不會停滯。
 
@@ -1526,7 +1518,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 2026-12-24 19:19(12-24 19:22更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb99b6d49-1e20-4ff0-b9d7-739aa7251248.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b99b6d49-1e20-4ff0-b9d7-739aa7251248.jpg?w=800&ssl=1&quality=75"></div>
 
 瑞興銀行。(維基百科/CC BY-SA 3.0)
 
@@ -1550,7 +1542,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 生成式AI近年逐步改變人類生活樣貌，為釐清生成式AI在著作權法上的疑義，經濟部智慧財產局今天(24日)公...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fea77d2ea-f6af-49a1-aa83-7b4dd810e0fa.jpg&q=75"></div><p align="center"><em>經濟部智慧財產局今天(24日)公告「生成式人工智慧著作權指引1.0版」，針對生成式AI業者與使用者提供著作權注意事項與實務建議。(AI生成)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ea77d2ea-f6af-49a1-aa83-7b4dd810e0fa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部智慧財產局今天(24日)公告「生成式人工智慧著作權指引1.0版」，針對生成式AI業者與使用者提供著作權注意事項與實務建議。(AI生成)</em></p>
 
 生成式AI近年逐步改變人類生活樣貌，為釐清生成式AI在著作權法上的疑義，經濟部智慧財產局今天(24日)公告「生成式人工智慧著作權指引1.0版」，針對生成式AI業者與使用者提供著作權注意事項與實務建議，例如建議業者在訓練階段，就優先取得授權、提供合法訓練資料來源，並在生成階段建議訂定適當使用者條款、建立過濾機制等技術措施，降低著作權侵權風險。
 
@@ -1578,7 +1570,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國總統川普暗示可能否決國會近日通過的加強管制高階晶片和半導體設備出口法案，加上美國同意延長美中...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000016.jpg&q=75"></div><p align="center"><em>台北股市24日終場上漲768點、以38,040點作收。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000016.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台北股市24日終場上漲768點、以38,040點作收。資料照。</em></p>
 
 美國總統川普暗示可能否決國會近日通過的加強管制高階晶片和半導體設備出口法案，加上美國同意延長美中貿易休戰協議，台北股市今天(24日)暫掃陰霾，終場上漲768點、以38,040點作收。由於明天開始進入連假休市，台股今收週線，下跌397點，本週指數仍未站回4萬點大關。
 
@@ -1602,7 +1594,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 技嘉24日舉辦旺年會，董事長葉培城表示，儘管年底營運遭遇逆風，但歐美客戶占比已相當高，即使暫不考量...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1773a758-3733-4fb3-83ef-4722643e8e75.jpg&q=75"></div><p align="center"><em>技嘉24日在南港展覽館舉辦旺年會，並邀請華莎、林宥嘉、告五人等歌手助陣。董事長葉培城表示，儘管年底營運遭遇逆風，但有信心明年維持高度成長。(蔡芃敏 攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1773a758-3733-4fb3-83ef-4722643e8e75.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>技嘉24日在南港展覽館舉辦旺年會，並邀請華莎、林宥嘉、告五人等歌手助陣。董事長葉培城表示，儘管年底營運遭遇逆風，但有信心明年維持高度成長。(蔡芃敏 攝)</em></p>
 
 技嘉24日舉辦旺年會，董事長葉培城表示，儘管年底營運遭遇逆風，但歐美客戶占比已相當高，即使暫不考量東南亞市場因素，仍有信心明年維持高度成長。至於出口管制議題，葉培城強調，技嘉目前不缺訂單，涉及非法或灰色地帶的訂單一律不接。
 
@@ -1630,7 +1622,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國國會日前通過「2026年出口管制現代化法案」，擬擴大限縮中國取得先進AI晶片及算力，傳出中方正研擬...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3c0b9497-56e9-4579-b09b-e7fcb9813d3d.jpg&q=75"></div><p align="center"><em>經濟部次長何晉滄(右)24日赴台中拜訪上銀、台中精機等機械業者。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3c0b9497-56e9-4579-b09b-e7fcb9813d3d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>經濟部次長何晉滄(右)24日赴台中拜訪上銀、台中精機等機械業者。(謝佳興 攝)</em></p>
 
 美國國會日前通過「2026年出口管制現代化法案」，擬擴大限縮中國取得先進AI晶片及算力，傳出中方正研擬稀土出口反制措施。經濟部次長何晉滄今天(24日)在台中受訪表示，全球高科技、軍工以及基礎工業都需要使用稀土，並不樂見稀土管制影響全球產業發展，而有關美國最新的晶片管制，則仍待美國總統川普(Donald Trump)做最後確認。
 
@@ -1652,7 +1644,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 為落實保護金融消費者政策、全面提升全民金融素養，金管會近期針對民眾日常最切身的金融議題，全新製作...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg&q=75"></div><p align="center"><em>金管會推出7部最新宣導影片，希望透過輕鬆追劇的方式強化金融風險意識。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f1d2b37d-9e8f-4025-900d-8e0c158f93f8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金管會推出7部最新宣導影片，希望透過輕鬆追劇的方式強化金融風險意識。</em></p>
 
 為落實保護金融消費者政策、全面提升全民金融素養，金管會近期針對民眾日常最切身的金融議題，全新製作7部宣導影片，包含2部微電影與5部短影音。內容涵蓋銀行行員攔阻詐騙、無障礙友善服務、拒絕貸款代辦，以及微型商家導入TWQR數位收款等五大核心主題，希望讓民眾透過輕鬆追劇的方式強化金融風險意識。
 
@@ -1674,7 +1666,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國國會近日通過「2026年出口管制現代化法案」，進一步限縮中國取得先進AI晶片及算力的管道，目前尚待...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8ede7ea1-05e1-4930-a168-74963575cc65.jpg&q=75"></div><p align="center"><em>美國國會近日通過「2026年出口管制現代化法案」，限縮中國取得先進AI晶片及算力的管道，各界關注是否衝擊台灣供應鏈。經濟部24日回應，初估對台影響有限。(鄭佑漢 攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8ede7ea1-05e1-4930-a168-74963575cc65.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會近日通過「2026年出口管制現代化法案」，限縮中國取得先進AI晶片及算力的管道，各界關注是否衝擊台灣供應鏈。經濟部24日回應，初估對台影響有限。(鄭佑漢 攝)</em></p>
 
 美國國會近日通過「 2026 年出口管制現代化法案」，進一步限縮中國取得先進 AI 晶片及算力的管道，目前尚待美國總統川普 (Donald Trump) 簽署。各界關注新制是否衝擊台灣 AI 供應鏈。經濟部 24 日回應，台廠主要客戶以美國為主，初估對台影響有限。
 
@@ -1700,7 +1692,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 致伸與鴻準24日透過新聞稿宣布合作，由致伸旗下迪芬尼集團提供AI多感融合、智慧感知、邊緣AI及機器人系...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6ef2f7ee-befa-44d2-a51b-3dcbc1fce03a.jpg&q=75"></div><p align="center"><em>致伸與鴻準宣布合作，將共同推出結合台灣設計、AI晶片及製造的服務型機器人，預計2027年量產進軍日本市場。示意圖。(Pixabay圖庫)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6ef2f7ee-befa-44d2-a51b-3dcbc1fce03a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>致伸與鴻準宣布合作，將共同推出結合台灣設計、AI晶片及製造的服務型機器人，預計2027年量產進軍日本市場。示意圖。(Pixabay圖庫)</em></p>
 
 致伸與鴻準24日透過新聞稿宣布合作，由致伸旗下迪芬尼集團提供AI多感融合、智慧感知、邊緣AI及機器人系統整合技術，鴻準則負責量產製造。雙方將共同推出結合台灣設計、AI晶片及製造的服務型機器人，預計2027年量產，並進軍日本餐旅市場。
 
@@ -1722,7 +1714,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 新年將至，財政部今天(24日)表示，明年(2027年)起將實施9項利民、便民措施，包括調高基本生活費、綜...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0a8380e0-ea05-4760-93ae-0e27e3ceca43.jpg&q=75"></div><p align="center"><em>2027年5月民眾申報115年度綜合所得稅時，將可享多項利民措施。示意圖。(Pixabay圖庫)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0a8380e0-ea05-4760-93ae-0e27e3ceca43.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2027年5月民眾申報115年度綜合所得稅時，將可享多項利民措施。示意圖。(Pixabay圖庫)</em></p>
 
 新年將至，財政部今天(24日)表示，明年(2027年)起將實施9項利民、便民措施，包括調高基本生活費、綜合所得稅免稅額及相關扣除額、遺產稅及贈與稅免稅額，以及延長並放寬停徵債券等證交稅、大型柴油車汰舊換新減徵貨物稅等，減輕民眾負擔。 首先，明年5月民眾申報115年度綜合所得稅時，將可享多項利民措施。財政部說明，將調高115年度每人基本生活所需費用至新台幣22萬元。 第2，調高115年度綜合所得稅免稅額及相關扣除額，也可於明年5月報稅適用，包括免稅額由9.7萬元調高至10.1萬元；70歲以上的納稅義務人、配偶或受扶養直系尊親屬由14.55萬元調高至15.15萬元；受扶養未成年子女免稅額由10.1萬元調高至15.15萬元。 標準扣除額方面，單身者由13.1萬元調高至13.6萬元，有配偶者由26.2萬元調高至27.2萬元。薪資所得及身心障礙特別扣除額方面，分別由21.8萬元調高至22.7萬元。 財政部補充，課稅級距及計算退職所得定額免稅的金額也分別按消費者物價指數上漲幅度調整。另外，勞工保險、農民健康保險、國民年金保險及軍、公、教保險的保險費比照全民健康保險得核實列舉扣除，不受保險費列舉扣除額度2.4萬元限制。 第3，調高遺產稅及贈與稅的免稅額，財政部表示，明年發生繼承案件適用遺產稅免稅額由1333萬元調高至1492萬元，贈與案件適用贈與稅免稅額由244萬元調高至273萬元。 第4，明年起將延長停徵公司債、金融債券及被動式債券ETF受益憑證證券交易稅施行期間10年至2036年12月31日；以及將主動式債券ETF受益憑證納入停徵範圍，停徵期間自明年1月1日至2036年12月31日。 第5，財政部說明，延長並放寬大型柴油車汰舊換新減徵貨物稅措施部分，昨天(23日)已經立法院財政委員會初審，待三讀通過、總統公布後生效，重點包括延長1期至3期大型柴油車汰舊換新減徵貨物稅實施期間4年至2030年12月31日，以及自明年1月1日至2030年12月31日，擴大適用範圍納入報廢車齡10年以上大型柴油車。 第6，對於消除跨境所得重複課稅，財政部表示，台灣與新加坡所得稅協定新約自明年1月1日起開始適用，較台灣與新加坡1981年12月30日簽署的所得稅協定提供更合宜減免稅待遇；另台灣與吐瓦魯國所得稅協定自明年1月1日起開始適用，提供締約雙方居住者合宜減免稅措施。 第7，針對電動車輛產製廠商及進口人，財政部表示，相關產製廠商或進口人在電動車輛出廠或進口前，得申請具結免徵貨物稅出廠或進口放行，待完成申領牌照登記再辦理銷案，以減輕業者資金積壓及依從成本，並降低國稅局及海關稽徵成本。 第8，財政部表示，明年1月28日起將於「關港貿單一窗口」網站新增「離島免稅購物商店菸酒購買紀錄查詢」作業，以利民眾自行以自然人憑證登入系統查詢，節省時間成本。 第9，財政部表示，明年1月5日起將新增10項保稅申辦作業納入「科技產業園區e路通平台核准案件查詢系統」，介接「保稅智慧服務平台」，廠商僅須向經濟部產業園區管理局填報1份申辦資料，相關資料將直接與財政部關務署系統介接，兼顧民眾便利性與作業效率。 財政部表示，盼藉由9項利民、便民措施，減輕民眾負擔，並提供更便利稅務服務，打造友善賦稅環境。
 
@@ -1736,7 +1728,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國總統川普以簡訊告訴華爾街日報，暗示可能否決國會近日通過的加強管制高階晶片和半導體設備出口法案...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261221000067.jpg&q=75"></div><p align="center"><em>台股大盤指數25日強力反彈，一度上漲近千點，重新站回38000點大關，不過，成交量能續縮，估計只有新台幣5千多億。資料照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261221000067.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台股大盤指數25日強力反彈，一度上漲近千點，重新站回38000點大關，不過，成交量能續縮，估計只有新台幣5千多億。資料照片。</em></p>
 
 美國總統川普以簡訊告訴華爾街日報，暗示可能否決國會近日通過的加強管制高階晶片和半導體設備出口法案。台積電美國存託憑證(ADR)上漲，帶動台積電今天(24日)在台北股市領軍大型權值股展開強勁反彈，大盤指數一度上漲近千點，重新站回38,000點大關；不過，成交量能續縮，預估本日只有新台幣5千多億。
 
@@ -1760,7 +1752,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美中關稅休戰有望延長，但美國國會近期卻加強對中國的晶片出口管制。台經院景氣預測中心主任孫明德今天...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F67834581-8587-49d2-85f5-193b9f9ab8c2.jpg&q=75"></div><p align="center"><em>美國財政部長貝森特透露，美中貿易休戰有望延長至明年7月，但美國國會近期卻推動更嚴格的晶片出口管制法案，美中科技戰未見緩和跡象。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/67834581-8587-49d2-85f5-193b9f9ab8c2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國財政部長貝森特透露，美中貿易休戰有望延長至明年7月，但美國國會近期卻推動更嚴格的晶片出口管制法案，美中科技戰未見緩和跡象。示意圖。</em></p>
 
 美中關稅休戰有望延長，但美國國會近期卻加強對中國的晶片出口管制。台經院景氣預測中心主任孫明德今天 (24 日 ) 指出，美中貿易休戰僅限於關稅，科技封鎖仍是長期趨勢。台經院產經資料庫總監劉佩真也指出，隨著美國晶片管制範圍逐步擴大，台灣 AI 供應鏈將面臨客戶審查趨嚴、合規成本上升及中國訂單不確定性等三大挑戰，其中，二線 AI 伺服器廠商面臨的壓力恐更大。
 
@@ -1784,7 +1776,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 台灣經濟研究院今天(24日)公布11月三大產業營業氣候測驗點，製造業微幅回升，服務業及營建業則分別連續...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4308ee57-32b0-4e25-8a32-a4d75f21e7cf.jpg&q=75"></div><p align="center"><em>台經院24日公布11月製造業營業氣候測驗點為99.66點，較上月增加0.59點。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4308ee57-32b0-4e25-8a32-a4d75f21e7cf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台經院24日公布11月製造業營業氣候測驗點為99.66點，較上月增加0.59點。資料照。</em></p>
 
 台灣經濟研究院今天 (24 日 ) 公布 11 月三大產業營業氣候測驗點，製造業微幅回升，服務業及營建業則分別連續 5 個月及 2 個月下滑。展望 2027 年，台經院景氣預測中心主任孫明德指出，明年將迎來油價、人工智慧 (AI) 及利率三大轉折，尤其 AI 企業獲利不足以支應龐大的投資需求，加上全球資金緊縮，雖然明年上半年 AI 投資熱度仍在，但下半年恐出現新的變數。
 
@@ -1810,7 +1802,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 因應AI加速網路攻擊，數發部推動產品資安事件應變小組(PSIRT)機制，鼓勵企業建立完整的漏洞通報、修...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F30da3fa2-be84-4f60-b222-cc6a2ba754ab.jpg&q=75"></div><p align="center"><em>數發部24日舉辦「買軟體、用設備也要安全保固！我國產品資安應變機制全面啟動」記者會。(蔡芃敏 攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/30da3fa2-be84-4f60-b222-cc6a2ba754ab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>數發部24日舉辦「買軟體、用設備也要安全保固！我國產品資安應變機制全面啟動」記者會。(蔡芃敏 攝)</em></p>
 
 因應AI加速網路攻擊，數發部推動產品資安事件應變小組(PSIRT)機制，鼓勵企業建立完整的漏洞通報、修補及通知流程。資安署24日表示，明年將優先鼓勵政府供應商導入PSIRT機制，並揭露相關資訊，作為政府機關採購資通訊產品的參考。未來將視產業推動情形，逐步朝強制導入，但目前尚未訂定具體時程。
 
@@ -1832,7 +1824,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國勞動部21日更新《童工及強迫勞動製品清單》，並將台灣遠洋漁獲以外的自行車、電子產品及紡織品納入...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fae990e26-5333-4e06-91fb-eef160cae92c.jpg&q=75"></div><p align="center"><em>針對電子等3產品遭美列強迫勞動清單，經濟部表示，行政警示非貿易禁令。(Rti資料照)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ae990e26-5333-4e06-91fb-eef160cae92c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>針對電子等3產品遭美列強迫勞動清單，經濟部表示，行政警示非貿易禁令。(Rti資料照)</em></p>
 
 美國勞動部21日更新《童工及強迫勞動製品清單》，並將台灣遠洋漁獲以外的自行車、電子產品及紡織品納入。經濟部今天(24日)強調，這項清單為行政警示，並非貿易禁令，而我國政府高度重視勞動人權，會持續以具體行動強化供應鏈管理。
 
@@ -1856,7 +1848,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 2026-12-24 09:33(12-24 09:37更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000048.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000048.jpg?w=800&ssl=1&quality=75"></div>
 
 台股24日早盤漲逾700點， 逼近38000點。資料照片。
 
@@ -1878,7 +1870,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 國安基金今天(23日)表示，截至目前已完成9次安定股市任務，前3次執行任務操作標的在處分後淨利益為新台...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2b0bb011-a72d-4fcd-a2dd-2fc2922ed353.jpg&q=75"></div><p align="center"><em>國安基金今天(23日)表示，截至目前已完成9次安定股市任務，前3次執行任務操作標的在處分後淨利益為新台幣186.22億元，無虧損。 (示意圖/中央社)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2b0bb011-a72d-4fcd-a2dd-2fc2922ed353.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國安基金今天(23日)表示，截至目前已完成9次安定股市任務，前3次執行任務操作標的在處分後淨利益為新台幣186.22億元，無虧損。 (示意圖/中央社)</em></p>
 
 國安基金今天(23日)表示，截至目前已完成9次安定股市任務，前3次執行任務操作標的在處分後淨利益為新台幣186.22億元，並無虧損；合計9次執行任務累計處分利益達760億元，扣除利息費用等支出後，繳庫數達664.03億元。 立法院財政委員會今天審查國家金融安定基金設置及管理條例擴大可運用資金規模提案，立委關切網路傳聞國安基金早期執行任務有大幅虧損的真實性。 國安基金今天晚間發布新聞稿說明，國安基金於2000年成立，前3次執行穩定股市任務是採自行操作，第1次因總統大選政黨輪替，於2000年3月16日至20日(5日)進場、第2次因核四停建、立法院醞釀罷免總統及倒閣致朝野對峙升高，於2000年10月3日至11月15日(44日)進場。 國安基金指出，第3次因中共國台辦對台發表嚴厲措辭，於2004年5月20日至6月1日(13日)進場，第2次及第3次執行任務於前(各)次操作標的尚未完成處分即再度進場，因此後續處分作業是就第1次至第3次操作標的合併處理，期間自2001年至2007年始全部處分完竣，處分利益合計為186.22億元。 國安基金說明，截至目前已完成9次安定股市任務，積極發揮維持投資信心及安定市場功能，並在退場時本於維護股市量能穩定，適時適量出售持股，順利完成退場。9次執行任務累計處分利益達760億元，扣除利息費用等支出後，繳庫數達664.03億元。 國安基金表示，自2026年11月9日起執行第10次安定市場任務，因美國加強AI監理措施、聯準會緊縮貨幣政策等國際政經不確定因素仍影響股市穩定，國安基金全力執行安定市場任務，以穩定投資信心及維護資本市場安定。
 
@@ -1892,7 +1884,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 11月台股歷經美國期中選舉變天、輝達(NVIDIA)執行長黃仁勳婚外情引發的晶片外流風暴，全月下跌4,092...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffed45a26-3e74-4fec-8f35-0cf7c8a807cf.jpg&q=75"></div><p align="center"><em>115年11月批發、零售及餐飲業營業額統計。(圖 : 經濟部統計處)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fed45a26-3e74-4fec-8f35-0cf7c8a807cf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>115年11月批發、零售及餐飲業營業額統計。(圖 : 經濟部統計處)</em></p>
 
 11月台股歷經美國期中選舉變天、輝達(NVIDIA)執行長黃仁勳婚外情引發的晶片外流風暴，全月下跌4,092點。經濟部今天(23日)表示，股災雖壓抑部分消費力道，但是零售業11月營收達新台幣4,482億，仍創歷史新高，年增率微幅成長0.4%，連10個月正成長；餐飲業11月營收879億，為歷年同月次高，不過因基期較高、假日天數較少，結束連續9個月的正成長，年減1%。
 
@@ -1918,7 +1910,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 金融科技產業聯盟在今年4月宣布推動台灣金融大語言模型專案後，由銀行先打頭陣，今天(23日)保險接棒...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F144fb663-c16c-4eee-a50f-cbe41e48dbda.jpg&q=75"></div><p align="center"><em>金融科技產業聯盟23日正式宣布啟動「台灣金融大語言模型—保險」（InsurLLM），由國泰金控旗下國泰人壽擔任召集單位，逾30家保險業共同響應。(國泰金控提供)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/144fb663-c16c-4eee-a50f-cbe41e48dbda.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金融科技產業聯盟23日正式宣布啟動「台灣金融大語言模型—保險」（InsurLLM），由國泰金控旗下國泰人壽擔任召集單位，逾30家保險業共同響應。(國泰金控提供)</em></p>
 
 金融科技產業聯盟在今年4月宣布推動台灣金融大語言模型專案後，由銀行先打頭陣，今天(23日)保險接棒啟動，由國泰人壽擔任召集單位，逾30家保險同業共同響應，透過整合保險專業知識與台灣在地語料，為台灣保險業建立可跨業者共享的AI基礎設施，加速保險產業AI創新應用，目標在2027年底前完成落地應用。
 
@@ -1940,7 +1932,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 輝達(Nvidia)執行長黃仁勳的女兒黃敏珊(Madison Huang)月初在華府舉行的GTC大會上率領一行人巡視展場，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黃仁勳的女兒黃敏珊6年前加入輝達，如今已是公司內部舉足輕重的人物，影響力遠超過其活動策劃和行銷的正式職務。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4978156e-0b12-4c62-ab2d-489c9c5449f3.jpg&q=75"></div><p align="center"><em>黃仁勳的女兒黃敏珊6年前加入輝達，如今已是公司內部舉足輕重的人物，影響力遠超過其活動策劃和行銷的正式職務。資料照。</em></p>
 
 輝達(Nvidia)執行長黃仁勳的女兒黃敏珊(Madison Huang)月初在華府舉行的GTC大會上率領一行人巡視展場，並與合作夥伴及與會者合影互動，傳達黃家重新回到檯面的訊息。
 
@@ -1976,7 +1968,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 日經亞洲（Nikkei Asia）報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁。隨著國際社會對...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Faaed1abb-dfc0-415f-b971-276902927704.jpg&q=75"></div><p align="center"><em>日經亞洲報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁，隨著各國對中國疑慮升高，美國以外的國家也開始公開表達立場，共同因應安全挑戰。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/aaed1abb-dfc0-415f-b971-276902927704.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日經亞洲報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁，隨著各國對中國疑慮升高，美國以外的國家也開始公開表達立場，共同因應安全挑戰。</em></p>
 
 日經亞洲（Nikkei Asia）報導，台灣雖然國際處境受限，但與他國外交互動仍日益頻繁。隨著國際社會對中國疑慮升高，美國以外的國家也開始公開表達立場，並與台灣合作因應共同的安全挑戰。
 
@@ -2034,7 +2026,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 就在美國商務部長盧特尼克將赴美國國會說明晶片管制前夕，美國《CBS》報導，美國國務院駐台官員早在今...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/fedd152a-f8a6-4d6e-8da5-819ece551ce4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒報導，早在半年前，美國在台協會(AIT)曾發出內部電報，示警台灣已是輝達先進AI晶片走私中國的重要據點，甚至已經形成產業級規模，不過當時商務部並未做任何防範動作。(示意圖/AI生成)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ffedd152a-f8a6-4d6e-8da5-819ece551ce4.jpg&q=75"></div><p align="center"><em>美媒報導，早在半年前，美國在台協會(AIT)曾發出內部電報，示警台灣已是輝達先進AI晶片走私中國的重要據點，甚至已經形成產業級規模，不過當時商務部並未做任何防範動作。(示意圖/AI生成)</em></p>
 
 就在美國商務部長盧特尼克將赴美國國會說明晶片管制前夕，美國 《 CBS 》 報導，美國國務院駐台官員早在今年 6 月就已發出內部電報，警告台灣已成為 AI 晶片「工業規模」走私至中國的中心，過去 18 個月至少有價值 12 億美元的晶片及硬體流入中國。電報直指商務部執法不力，盧特尼克則駁斥相關指控並強調在他任內出口管制執法史上最嚴。
 
@@ -2089,6 +2081,92 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 透過這項立法，美國總統川普（Donald Trump）試圖大幅提高國防部的預算支出，去年核准的金額接近9000億美元。 而此時美國與伊朗戰事仍持續延燒。美國與以色列於2月下旬聯手對伊朗發動攻擊。
 
 民主黨人對伊朗戰爭所付出的成本與冗長戰期尤為不滿，因為川普當時在未經國會授權下，便下令對伊朗發動攻擊。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 史瓦帝尼勇士節風雨中行軍 台灣團隊全程參與見證邦誼
+
+*2026-12-26 21:07｜張緒華*
+
+[Rti央廣新聞] 史瓦帝尼王國年度重要傳統慶典「勇士節」(Incwala)24日舉辦盛大行軍活動。台灣團隊第7度受邀參加，不畏...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000086.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣第7度受邀參加史瓦帝尼勇士節，由台灣駐史國大使館、技術團及醫療團共18位男性同仁組成「台灣勇士團」，不畏低溫風雨完成行程，以實際行動展現對史國社會文化的高度尊重與認同。圖為史瓦帝尼王國國王恩史瓦帝三世（前排左6）和駐史瓦帝尼大使崔靜麟（前排左7）及台灣勇士團合影。</em></p>
+
+史瓦帝尼王國年度重要傳統慶典「勇士節」(Incwala)24日舉辦盛大行軍活動。台灣團隊第7度受邀參加，不畏低溫風雨完成行程，以實際行動展現對史國社會文化的高度尊重與認同，見證台史深厚邦誼。 這支「台灣勇士團」由台灣駐史國大使館、技術團及醫療團共18位男性同仁組成，身著史國傳統服飾，頸部配戴台史國旗圖樣飾品，自當天下午1時許開始，先與來自全國各地的勇士一起進行戰歌、戰舞及祈福儀式，接著行軍9公里至目的地，活動至傍晚6時左右結束。 駐史國大使館指出，勇士節象徵國家團結、文化傳承及對王室的尊崇，每年活動都吸引數萬名勇士參與，由史王帶領行軍，沿途民眾聚集歡呼，表達對國王及國家的支持與熱愛，對史國人民具有深遠的歷史與文化意義。台灣勇士團多次親身參與行軍，以實際行動展現對駐在國的高度尊重與認同。 然而當天天候不佳，低溫約攝氏10至14度，史王首次提供上半身獸皮供勇士們披穿保暖。行軍途中更一度下雨，參與者頭髮濕透。但面對寒冷風雨，台灣勇士團仍維持昂揚精神，以高度紀律、團隊默契與熱情跟隨隊伍完成行程，展現台灣團隊積極融入當地社會、尊重傳統文化的真誠態度，也為這場年度盛典增添獨特的台灣元素。 這是台灣第7度受邀參加勇士節行軍。當天除了台灣勇士團，還有聯合國駐史瓦帝尼協調員瓦奇拉(George Wachira)也加入行軍行列。 台灣與史國維持近60年邦誼，長期在醫療、農業、教育及婦女賦權等領域合作，累積深厚互信情誼。台灣團隊參與勇士節，不僅是文化交流，也透過實際行動拉近與當地人民的距離。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 捷克百年吹製玻璃耶誕飾品 工藝繁複經7雙手才完成
+
+*2026-12-26 20:49｜沈鎮江*
+
+[Rti央廣新聞] 色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成。這項傳統技藝更於2020年獲聯合國教科文組織（UNESCO）列入非物質文化遺產名錄。</em></p>
+
+色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成；這項傳統技藝在2020年獲聯合國教科文組織（UNESCO）列入人類非物質文化遺產名錄。
+
+中央社記者實地走訪位於德捷邊界的克爾科諾謝（Krkonoše）山腳下、波尼克拉（Poniklá）村的捷克吹製玻璃耶誕裝飾公司Rautis。這是目前全球唯一一家生產空心玻璃珠耶誕飾品的公司，延續150多年來的傳統工藝。
+
+每逢12月耶誕月，Rautis便進入忙碌時節，不僅展售各式耶誕裝飾，也開放大人與小孩參加吹製玻璃珠工作坊，親身體驗傳統工藝的魅力。
+
+Rautis導覽員介紹，捷克吹製玻璃耶誕裝飾的歷史可追溯至15至16世紀。當時，德國玻璃工匠來到波伊杰日（Pojizerí）地區，在森林設立小型玻璃工作坊。而到19世紀末，克爾科諾謝開始出現專門吹製小玻璃珠的工作坊，「珠子製造」也成為許多家庭賴以維生的產業。20世紀初，第一批玻璃珠製造公司相繼成立，耶誕裝飾也逐漸風行。
+
+Rautis表示，早期吹製玻璃珠，主要是為了製作人造珠寶。工匠將玻璃管放在噴燈上加熱，再以嘴吹氣，使玻璃膨脹形成小珠子，並以相同方式反覆製作。一名熟練的吹製工匠，一天最多可以吹製200至300打玻璃珠。
+
+然而，到1876年，這項工藝迎來重要突破。附有模具的吹製機被發明後，最初每個模具可一次吹製2至8顆玻璃珠。隨著噴燈技術改良，模具逐漸加長，最多可一次吹製36顆玻璃珠；吹氣方式也從人工用嘴吹氣，改為利用風箱操作。此外，透過模具製作的玻璃珠大小一致，也讓後續加工更加容易。
+
+Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的製作過程。首先，將玻璃管置於火焰上加熱，使玻璃軟化，再將熱玻璃放入長形模具中，接著向模具吹氣，使玻璃膨脹成形，製成直徑約4至8毫米的玻璃珠串。
+
+接下來，工匠在透明玻璃珠內注入銀溶液，透過化學反應，讓銀附著在玻璃內壁，使玻璃珠內部呈現銀色光澤。鍍銀後，玻璃珠可浸入彩色漆料，或使用丙酮顏料進行裝飾，也能撒上特殊裝飾粉，增添不同的色彩。完成裝飾後，工匠再將玻璃珠逐一分開，以便後續穿繞鐵絲，組合成各式各樣的耶誕飾品。
+
+一件精美的作品得經過多道工序完成，每個環節都需人工細心處理。Rautis表示，手工製作正是這些玻璃飾品珍貴之處。「人們不喜歡塑膠製品，因為塑膠飾品是機器製造的，但我們的產品是手工製作。每件飾品至少需要經過7雙手才能完成，這不僅很有趣，也讓每件作品格外珍貴。這是捷克的寶藏，因為在其他地方很難找到。」
+
+除了耶誕裝飾，吹製玻璃珠工藝也與摩拉維亞及斯洛伐克的傳統民俗服飾有密切關聯。這些精緻的玻璃珠製品不僅深受當地民眾喜愛，也遠銷德國、英國與巴爾幹半島等地，讓捷克傳統工藝持續在國際間傳承與發光。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 伊拉克高層代表團赴伊朗 商討油輪遇襲、武裝團體納管
+
+*2026-12-26 20:05｜李昱葳*
+
+[Rti央廣新聞] 一名伊拉克安全消息人士向法新社表示，伊拉克高層代表團今天（26日）抵達德黑蘭，商討近期一系列油輪遇...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5fe118ba-1b10-4411-9910-df9e07ffe799.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克總理總理柴迪本週下令成立委員會，追蹤船隻襲擊案並赴伊朗查明背後「動機」，此舉形同指影射伊朗涉案。</em></p>
+
+一名伊拉克安全消息人士向法新社表示，伊拉克高層代表團今天（26日）抵達德黑蘭，商討近期一系列油輪遇襲事件，以及伊拉克當局試圖將親伊朗武裝團體納入國家控制的作法。
+
+伊拉克總理柴迪（Ali al-Zaidi）正面臨美國施壓，要求解除這些團體武裝並遏制伊朗影響力，導致伊朗與德黑蘭關係緊繃。
+
+與此同時，伊拉克近日宣布該國南部外海有逾10艘油輪遇襲；自2月中東戰事爆發以來，伊朗雖未承認涉案，但已在波斯灣與荷莫茲海峽周邊鎖定並攻擊多艘船隻。
+
+柴迪本週下令成立委員會，追蹤船隻襲擊案並赴伊朗查明背後「動機」，此舉形同指影射伊朗涉案。
+
+伊拉克駐伊朗大使哈賈吉（Yasser Abdulzahra al-Hajjaj）26日在社群平台X上發文指出，這個「高層政治與安全代表團已抵達德黑蘭……就政治與安全議題，以及當前雙方共同關切的事務，與伊朗伊斯蘭共和國官員會談與磋商」。
+
+一名伊拉克安全消息人士告訴法新社，此行將處理油輪遇襲案，以及「將（親伊朗）派系武器納入國家管制」的問題。
+
+該消息人士補充說：「代表團此行是為了針對這兩項議題，在伊拉克與伊朗之間建立共識，並作出戰略決定。」
+
+代表團由阿梅里阿米里（Hadi al-Ameri）率領；他是伊拉克民兵組織「人民動員」（Hashed al-Shaabi）旗下武裝團體的領袖，該組織為已納入政府軍體系的準軍事組織聯盟。
+
+他被視為伊拉克政壇與伊朗關係最密切的人物之一，近期也扮演兩國間的調解角色。
+
+代表團成員還包括人民動員組織負責人、主管能源事務的副總理、國家安全顧問，以及總理軍事辦公室主任。
+
+歷屆伊拉克政府都試圖在美伊關係間維持微妙平衡；自美伊爆發戰事以來，維持平衡比過去任何時候都更加困難。
+
+伊拉克政界消息人士向法新社表示，隨著柴迪向美國靠攏，他與伊朗的關係已趨緊張，同時指出只要戰事尚未結束，伊朗便不會接受任何盟友派系解除武裝。
+
+其中勢力龐大的「真主黨旅」（Kataeb Hezbollah），正拒絕配合柴迪將所有武器收歸國有的行動。
+
+真主黨旅25日宣稱，24日針對科威特的無人機攻擊是其所為，稱此舉是為了報復本週造成該組織一名指揮官與3名伊朗人喪命的攻擊行動，美國媒體引述美國官員的說法表示該次襲擊為美國所為。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2579,123 +2657,5 @@ TBS報導，這起事故發生於東京都墨田區，一列從押上站開往�
 根據南韓情報機構說法，近來頻繁隨父親金正恩出席多場重要公開場合的金主愛，據信正被培養為金正恩的接班人。
 
 金正恩自2011年掌權以來，投入大量資源與心力推動大型建設工程，並將渡假村、水上樂園及公寓大樓建案列為推動經濟發展的一環，讓他在執政初期即獲得「建設大師」的稱號。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 南韓著手打造核動力潛艦 持續與美協商燃料供應
-
-*2026-12-26 14:06｜李昱葳*
-
-[Rti央廣新聞] 南韓總統李在明今天（26日）表示，南韓已啟動核動力潛艦建造作業，目前正持續與美國協商，以取得潛艦所...
-
-2026-12-26 14:06(12-26 14:08更新)
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6f36c1d1-616a-441c-95a4-9a57ade90997.jpg?w=800&ssl=1&quality=75"></div>
-
-南韓總統李在明表示，南韓已啟動核動力潛艦建造作業。(AFP)
-
-南韓總統李在明今天（26日）表示，南韓已啟動核動力潛艦建造作業，目前正持續與美國協商，以取得潛艦所需的核燃料。
-
-路透社報導，李在明在社群平台X發文表示，「我們已啟動建造程序，目前正籌措預算，並展開細部設計作業。」
-
-南韓與美國領袖本月稍早會晤後，雙方已同意恢復核動力潛艦計畫的工作層級會談。李在明指出，根據雙邊核能協議，南韓必須從美國取得潛艦所需的濃縮鈾。
-
-李在明說，「我們有能力運用自有技術打造核動力潛艦。」
-
-身為全球造船強國的南韓決定啟動這項潛艦計畫，以強化海軍防衛能力，因應北韓威脅。北韓目前正研發自有核動力潛艦，以及可由潛艦發射的彈道飛彈。
-
-李在明與美國總統川普去年10月同意，南韓可依據一項全面性貿易與安全協議推動核動力潛艦計畫。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 孟加拉前總理哈希納計劃返國 面臨死刑執行及動亂風險
-
-*2026-12-26 13:53｜陳文蔚*
-
-[Rti央廣新聞] 流亡印度的孟加拉前總理哈希納(Sheikh Hasina)所屬政黨25日表示，她計劃28日經由與印度接壤的陸路口岸...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)準備返國，孟加拉政局恐再掀動盪。(路透社/達志影像)</em></p>
-
-流亡印度的孟加拉前總理哈希納(Sheikh Hasina)所屬政黨25日表示，她計劃28日經由與印度接壤的陸路口岸返國。她因民眾抗爭推翻政府而流亡印度逾2年，返國後恐遭執行死刑。
-
-路透社報導，孟加拉政府要求印度「以定罪者身分」將哈希納引渡回國，而非讓她自願返國。上週，哈希納的支持者與安全部隊爆發衝突，造成至少10人死亡、近100人受傷，外界憂心她返國可能再度引發動亂。
-
-2024年8月，學生發起的示威推翻哈希納政府，她在政府血腥鎮壓示威民眾後逃往印度。孟加拉法院去年11月判處哈希納死刑，罪名是下令鎮壓示威活動。聯合國估計，這場鎮壓行動造成多達1400人喪生。
-
-哈希納所屬的人民聯盟黨(Awami League)25日在社群平台X發文表示，哈希納「將於28日上午，經由印度與孟加拉邊境的貝納波爾(Benapole)陸路口岸返回孟加拉」，並呼籲支持者當天上午前往西南部傑索爾(Jashore)邊境地區，確保現年79歲的哈希納安全返國。
-
-印度當局先前表示，哈希納自願返國的計畫與達卡(Dhaka)當局提出的引渡要求是兩回事，目前仍在審查引渡請求。孟加拉駐新德里高級專員公署官員拉赫曼(Saidur Rahman)告訴路透社，若哈希納非法入境，當局將依法採取行動，因哈希納已被判處死刑，政府將「採取一切措施，執行判決」。
-
-哈希納是孟加拉獨立運動領袖拉曼(Sheikh Mujibur Rahman)的女兒。拉曼1975年在政變中遇害，當時哈希納人在國外。她過去在孟加拉也曾多次躲過暗殺。
-
-哈希納7月告訴路透社，儘管可能面臨死刑，她仍計劃返國後向法院投案。
-
-上週哈希納的政治勢力根據地戈巴爾根杰(Gopalganj)一帶爆發致命衝突後，孟加拉已在她計劃返國前加強維安。當局在11個地區增派邊防部隊，並在與印度接壤邊境的戰略要地設置沙包掩體、路障及鐵絲網圍籬。
-
-孟加拉當局25日也加強達卡機場維安，因為多名人民聯盟黨領袖表示，計劃在哈希納返國前從海外搭機入境。安全官員指出，機場已部署4輛囚車，可一次運送250至300名被拘留者。
-
-哈希納政府垮台後，人民聯盟黨遭禁止參加今年2月的大選。選舉由現任總理拉曼(Tarique Rahman)領導的孟加拉民族主義黨(Bangladesh Nationalist Party)勝出。兩個家族數十年來一直存在激烈政治競爭。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 日本關西經濟團訪北京 代表幹事：中方對日政策非常嚴厲
-
-*2026-12-26 13:29｜鄭景懋*
-
-[Rti央廣新聞] 日本關西經濟團近日訪問北京，日媒報導，關西經濟同友會代表幹事長谷川一明表示，「再次認識到中方的對...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fe3429c-c766-4b5c-af5f-0ca3d67072b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本關西經濟同友會代表幹事長谷川一明表示，「再次認識到中方的對日政策非常嚴厲」。</em></p>
-
-日本關西經濟團近日訪問北京，日媒報導，關西經濟同友會代表幹事長谷川一明表示，「再次認識到中方的對日政策非常嚴厲」；中方向訪問團表達了對日本三份安保相關文件的否定態度。
-
-共同社中文網報導，日本關西經濟同友會代表幹事長谷川一明（JR西日本董事長）24日在大阪市舉行記者會，回顧關西經濟界20至22日的中國行時做了上述表示。
-
-不過，長谷川一明也提到，「會談氣氛平和。溝通的大門稍微打開了一點，雙方得以了解彼此關切的問題」。
-
-中國國務院副總理何立峰21日在北京人民大會堂會見由80人組成的日本關西經濟界訪問團。這是日本首相高市早苗去年11月發表「台灣有事」相關國會答詢而導致日中關係惡化以來，中國領導層第2次接待日本經濟團體。9月下旬，何立峰曾在北京會見由前日本外相岩屋毅擔任會長的日本國際貿易促進協會代表團。
-
-相關人士表示，訪問團希望以這次對話為契機，促成經貿關係正常化。何立峰則在閉門會談中指出，經濟與政治並非毫無關聯，並對高市早苗涉台發言與日本修訂安保三文件表達否定看法。
-
-高市早苗內閣18日在內閣會議通過最新修訂版的日本「安保三文件」（安保三文書），包括「國家安全保障戰略」、「國家防衛戰略」與「防衛力整備計畫」。對此，中國外交部批評日方擴軍備武、炒作「中國威脅」論，表示強烈不滿和堅決反對，並已向日方提出交涉。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 武裝攻擊事件報導引發爭議 巴基斯坦關閉半島電視台分社
-
-*2026-12-26 12:24｜鄭景懋*
-
-[Rti央廣新聞] 巴基斯坦25日表示，總部位於卡達的「半島電視台」(Al Jazeera)若未符合相關監管規定，將不得繼續在巴基...
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264db313-fb3b-4f18-944c-c5a2a7c1f436.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴基斯坦以不符監管規定為由，宣布關閉半島電視台分社。圖為半島電視台(Al Jazeera)。(美聯社/達志影像資料照)</em></p>
-
-巴基斯坦25日表示，總部位於卡達的「半島電視台」(Al Jazeera)若未符合相關監管規定，將不得繼續在巴基斯坦經營其辦事處。在此之前，半島電視台對一起導致8名人質喪命的武裝攻擊事件進行的報導引發了爭議。
-
-半島電視台譴責巴基斯坦關閉其伊斯蘭馬巴德(Islamabad)分社的決定，稱此舉是「事態嚴重惡化，不僅破壞新聞自由，也損害了新聞獨立性」，並要求立即撤銷這個決定。
-
-半島電視台指出，在關閉分社前，該台對巴基斯坦的英語電視轉播及網站存取權限，從12月5日起便已受到干擾。一處採礦計畫的營地12月5日遭到武裝分子攻擊，造成8名人質及1名巴基斯坦士兵喪生，7名攻擊者也全數身亡。
-
-巴基斯坦新聞部長塔拉爾(Attaullah Tarar)表示，儘管當局已多次提醒，但半島電視台仍未遵守相關規定，因此當局對其採取法律行動。塔拉爾在X上發文表示：「如果半島電視台無法履行既定的法律與監管要求，將無法繼續在巴基斯坦經營辦事處。」
-
-塔拉爾表示，巴基斯坦投資委員會(Board of Investment)在24日致函半島電視台指出，該媒體2016及2017年獲准在伊斯蘭馬巴德設立聯絡辦事處的許可已經過期，而且該媒體未能取得繼續營運的許可。
-
-塔拉爾指出，這個監管問題與政府對半島電視台報導「12月5日雷科迪克(Reko Diq)銅金礦開採計畫營地遇襲事件」所持的反對立場，是各自獨立的兩件事。
-
-巴基斯坦官員表示，武裝分子在營地挾持人質，導致1名澳洲人、2名南非人及5名巴基斯坦人喪命。在後續的救援行動中，1名巴基斯坦士兵喪生，7名攻擊者也遭擊斃。
-
-巴基斯坦官員21日表示，調查發現了「確鑿證據」，顯示印度直接介入了這起攻擊事件。官員指出這項攻擊行動是由鄰國阿富汗策劃的。
-
-軍方發言人喬德里中將(Ahmad Sharif Chaudhry)在記者會上呼籲記者，不要再將這些組織的成員稱為「戰士」、「武裝分子」或「分離主義者」。他說：「他們是恐怖分子。」
-
-已遭查禁的「俾路支解放陣線」(Balochistan Liberation Front)宣稱犯下這起攻擊事件，但巴基斯坦也指控另一個同樣遭查禁的組織「俾路支解放軍」(Baloch Liberation Army)犯案，並稱這兩個組織其實是同一個團體。
-
-塔拉爾表示：「半島電視台在報導雷科迪克恐怖攻擊事件時，將恐怖分子描述為『戰士』與『分離主義者』，此舉應當強烈譴責，完全無法接受。」塔拉爾指出，這起攻擊事件受到國際社會的廣泛譴責，而且已有數個國家將肇事者認定為恐怖分子。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

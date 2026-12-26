@@ -1,3 +1,53 @@
+### 中国游客在海参崴发视频称当地历史上是中国领土被俄法庭判罚款
+
+*2026-12-26 13:17｜更新：2026-12-26 13:18｜古莉*
+
+一名中国男子在俄罗斯远东符拉迪沃斯托克（中国史称海参崴）观光时，因在微信发布视频表示当地史上属于中国领土，而被俄法庭判罚款。
+
+发表时间： 26/12/2026 - 14:17 更改时间： 26/12/2026 - 14:18
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/876be98c-012e-11f2-8630-b345180e84f4/w:1024/p:16x9/AP25097602511866-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
+
+2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片） AP
+
+据俄罗斯生意人报（kommersant）23日报道：符拉迪沃斯托克“列宁区”法院裁定，以游客身份来到滨海边疆区，音译名叫范金宇的中国公民，依照俄联邦行政法典第20.3.1条，犯有煽动仇恨罪，因此被处以罚款1万卢布。（约合人民币803 元）。
+
+根据案卷记录，范金宇在微信上发布的一段视频信息中，宣扬了居住在远东地区的俄罗斯人的负面形象。这位中国公民将该地区称为“中国原有领土”，并称当地居民是侵略者。
+
+俄罗斯生意人报说，这名中国公民在庭审中认罪，并表示悔恨，称自己“只是引用了历史资料”。
+
+標籤：中国、俄罗斯、国际
+
+
+---
+### 路透：一艘美国海军船舰出现在古巴海岸附近
+
+*2026-12-26 12:59｜古莉*
+
+路透社25日布宜诺斯艾利斯消息，游轮沃伦丹号上的乘客12月24日在古巴海岸附近发现了美国海军远征支援舰赫歇尔·伍迪·威廉姆斯号。与此同时，哈瓦那居民正因美国可能对该岛发动军事干预而保持高度警惕。
+
+发表时间： 26/12/2026 - 13:59
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/91f54ae0-012b-11f2-a07f-dda51d11c6f2/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。</em></p>
+
+2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。 Scott Sanfilippo via REUTERS - Scott Sanfilippo
+
+路透社核实的一段乘客拍摄的视频显示，在12月24日拍摄的视频中，美国海军赫歇尔·‘伍迪’·威廉姆斯号军舰（USS Hershel “Woody” Williams）正位于科瓦鲁比亚斯海滩（Playa Covarrubias）以西12公里处，该海滩距哈瓦那约10小时程。目击者还报告说，他们看到直升机出现在船的甲板上。
+
+船舶追踪数据显示，这艘美国军舰曾从客轮沃伦丹号（MS Volendam）旁边驶过，该视频正是从该客轮上拍摄的。
+
+尽管美国官员尚未证实任何相关计划，但多家媒体近日报道称，华盛顿可能会通过军事干预或秘密行动推翻古巴共产政权的统治。
+
+12月25日，美国总统特朗普表示，他将在未来几周内决定是否对古巴采取军事行动。
+
+美军近期在加勒比海地区，特别是靠近古巴关塔那摩湾海军基地附近，进行了一系列海上和两栖演习。
+
+古巴政府表示已更新了防卫计划，并加强了军事准备，以应对可能的袭击。
+
+標籤：美国、古巴、国际
+
+
+---
 ### 毛泽东诞辰韶山人潮涌入中国青年高喊“革命无罪、造反有理”
 
 *2026-12-26 12:40｜古莉*
@@ -88,7 +138,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 *2026-12-26 12:12｜更新：2026-12-26 12:12｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 26/12/2026 - 13:12
 
@@ -193,56 +243,6 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 迄今为止，世界上还没有通过深海采矿实现商业化生产的先例，海底开采成本十分高昂。中国之所以掌控着这一市场九成的份额，并不只是中国拥有稀土资源，中国还具备从开采出来的泥浆和矿石中分离、提纯各种单独稀土元素与实现商业化生产的完整的生产链。
 
 標籤：日本、稀土、国际
-
-
----
-### 金正恩携妻女出席滑雪度假村开幕 赞度假村证明了朝鲜“革命建设”的成功
-
-*2026-12-26 09:15｜更新：2026-12-26 09:27｜林兰*
-
-路透社发自首尔报道，朝鲜领导人金正恩周六（12月26日）携家人出席了一座滑雪度假村的盛大揭幕典礼。朝鲜官媒报道说，这座设施彰显了金正恩希望为人民提供的“文明生活水平”。
-
-发表时间： 26/12/2026 - 10:15 更改时间： 26/12/2026 - 10:27
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日，</em></p>
-
-在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日， via REUTERS - KCNA
-
-路透社援引朝中社（KCNA）报道，金正恩称赞这座位于中朝边境附近、风景优美的三池渊山（Samjiyon）度假村是具备“高水准”的一大成就，证明了执政的朝鲜劳动党革命建设政策的成功。
-
-朝中社称：“金正恩希望该地区能成为一座著名并且极具吸引力的滑雪胜地，有助于促进朝鲜人民的体育锻炼和文明生活” 。
-
-朝鲜官媒发布的照片显示，金正恩在妻子、十几岁的女儿金主爱以及党政军高级官员的陪同下出席仪式，当朱主爱身穿长皮大衣从雪坡上滑下、在父母和欢呼的官员面前停了下来时，金正恩露出灿烂笑容。
-
-韩国情报机构称，近期频繁陪同父亲金正恩出席多场重要的公开活动的金主爱，据信正被培养为他的接班人。
-
-金正恩自2011年上台执政以来，一直投入大量资源和个人精力推动大型建设工程，在执政初期便因大力推进度假村、水上乐园和公寓综合体项目，作为其经济发展计划的一部分，而获得了“建筑大师”的政治称谓。
-
-標籤：朝鲜、金正恩、国际
-
-
----
-### 芬兰国防部称俄罗斯军机涉嫌在圣诞节当晚侵犯芬兰领空
-
-*2026-12-25 21:31｜安娜*
-
-芬兰国防部25日发表声明称，一架俄罗斯军用飞机当天晚间涉嫌在波罗的海波尔沃附近海域上空侵犯芬兰领空。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88198f2e-0061-11f2-a87c-b345180e84f4/w:1024/p:16x9/2026-12-25T111144Z-1735525218-RC2ZEPAEOM94-RTRMADP-3-UKRAINE-CRISIS-FINLAND-RUSSIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Finland's president says object shot down in Finland was a Russian cruise missile</em></p>
-
-Finland's president says object shot down in Finland was a Russian cruise missile via REUTERS - Heikki Saukkomaa
-
-法新社快讯：芬兰国防部长安蒂·海凯宁表示：“我们高度重视这起涉嫌侵犯我国领土的事件，并已立即展开调查。”
-
-就在这起新事件发生数小时前，芬兰总统表示，23日在该国中部被击落的一个飞行物“极有可能”是一枚携带炸药的俄罗斯巡航导弹。
-
-不过，他强调，目前没有任何迹象表明这是一起蓄意针对芬兰的行动。
-
-標籤：芬兰、俄罗斯、欧洲、军事
 
 
 ---
@@ -369,6 +369,56 @@ Finland's president says object shot down in Finland was a Russian cruise missil
 金正恩本周稍早表示，平壤已采取「额外措施」强化核武力量，重申北韩保留核武库的决心。这项宣布是在一场关键的执政党会议上所发表，而该会议是金正恩每年底订定政策优先顺序的年度集会。
 
 分析师指出，这座度假村的开幕典礼「是全体会议结束后，首度在神圣的白头山附近召集党中央高层官员的公开活动」还说，这场活动似乎具有宣誓效忠并强化内部团结的意味。
+
+
+---
+### 金正恩携妻女出席滑雪度假村开幕 赞度假村证明了朝鲜“革命建设”的成功
+
+*2026-12-26 09:15｜更新：2026-12-26 09:27｜林兰*
+
+路透社发自首尔报道，朝鲜领导人金正恩周六（12月26日）携家人出席了一座滑雪度假村的盛大揭幕典礼。朝鲜官媒报道说，这座设施彰显了金正恩希望为人民提供的“文明生活水平”。
+
+发表时间： 26/12/2026 - 10:15 更改时间： 26/12/2026 - 10:27
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日，</em></p>
+
+在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日， via REUTERS - KCNA
+
+路透社援引朝中社（KCNA）报道，金正恩称赞这座位于中朝边境附近、风景优美的三池渊山（Samjiyon）度假村是具备“高水准”的一大成就，证明了执政的朝鲜劳动党革命建设政策的成功。
+
+朝中社称：“金正恩希望该地区能成为一座著名并且极具吸引力的滑雪胜地，有助于促进朝鲜人民的体育锻炼和文明生活” 。
+
+朝鲜官媒发布的照片显示，金正恩在妻子、十几岁的女儿金主爱以及党政军高级官员的陪同下出席仪式，当朱主爱身穿长皮大衣从雪坡上滑下、在父母和欢呼的官员面前停了下来时，金正恩露出灿烂笑容。
+
+韩国情报机构称，近期频繁陪同父亲金正恩出席多场重要的公开活动的金主爱，据信正被培养为他的接班人。
+
+金正恩自2011年上台执政以来，一直投入大量资源和个人精力推动大型建设工程，在执政初期便因大力推进度假村、水上乐园和公寓综合体项目，作为其经济发展计划的一部分，而获得了“建筑大师”的政治称谓。
+
+標籤：朝鲜、金正恩、国际
+
+
+---
+### 芬兰国防部称俄罗斯军机涉嫌在圣诞节当晚侵犯芬兰领空
+
+*2026-12-25 21:31｜安娜*
+
+芬兰国防部25日发表声明称，一架俄罗斯军用飞机当天晚间涉嫌在波罗的海波尔沃附近海域上空侵犯芬兰领空。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88198f2e-0061-11f2-a87c-b345180e84f4/w:1024/p:16x9/2026-12-25T111144Z-1735525218-RC2ZEPAEOM94-RTRMADP-3-UKRAINE-CRISIS-FINLAND-RUSSIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Finland's president says object shot down in Finland was a Russian cruise missile</em></p>
+
+Finland's president says object shot down in Finland was a Russian cruise missile via REUTERS - Heikki Saukkomaa
+
+法新社快讯：芬兰国防部长安蒂·海凯宁表示：“我们高度重视这起涉嫌侵犯我国领土的事件，并已立即展开调查。”
+
+就在这起新事件发生数小时前，芬兰总统表示，23日在该国中部被击落的一个飞行物“极有可能”是一枚携带炸药的俄罗斯巡航导弹。
+
+不过，他强调，目前没有任何迹象表明这是一起蓄意针对芬兰的行动。
+
+標籤：芬兰、俄罗斯、欧洲、军事
 
 
 ---
@@ -600,7 +650,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bfc63ba2-00a7-11f2-a3c9-93f4f5b28d02/w:1024/p:16x9/AP04070909886.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>两只兔狲特写。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfc63ba2-00a7-11f2-a3c9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP04070909886.jpg&q=75"></div><p align="center"><em>两只兔狲特写。</em></p>
 
 两只兔狲特写。 © ASSOCIATED PRESS - TOM UHLMAN摄影
 
@@ -634,7 +684,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 20:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f4d4e8b0-fee6-11f1-917a-216aed18483f/w:1024/p:16x9/AP26357548312890.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff4d4e8b0-fee6-11f1-917a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26357548312890.jpg&q=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
 
 芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。 © llmavoimat via AP摄影
 
@@ -666,7 +716,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 19:08 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8fc41ca4-f327-11f1-a0ef-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg&q=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
 
 美国国防部长赫格塞斯（Pete Hegseth） REUTERS - Evelyn Hockstein
 
@@ -705,104 +755,6 @@ A board displays delayed and cancelled flights during holiday travel season at N
 随着新一届国会明年1月展开工作，赫格塞斯将面对民主党针对战争决策、军事损失及财政开支的密集质询，而国防预算能否通过，以及两党如何处理伊朗战争，也将成为特朗普政府的重要政治考验。
 
 標籤：美国、政治
-
-
----
-### 塞尔维亚总统大选前瞻：选民要将权力都交给学生名单
-
-*2026-12-25 17:19｜古莉*
-
-塞尔维亚本周日举行总统选举，热门候选人是“学生名单”推举的一名前化学教授。这次总统选举的背景是12月12日一家军火厂发生原因尚未查明的大爆炸，造成至少20人死亡，数百人受伤，震惊了全国。
-
-发表时间： 25/12/2026 - 18:19
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
-
-塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
-
-据法新社报道，学生名单支持的化学教授拉多米尔·赛契奇（Radomir Saičić）被视为总统热门人选，65岁的他曾投身学术界，后转入政坛。他承诺若当选将“打击犯罪和黑手党”。
-
-塞尔维亚选民之所以要在周日再次投票，是因为该国政坛的核心人物，前总统亚历山大·武契奇（Aleksandar Vucic）缩短了自己的任期，并试图竞选总理一职，但最终未能如愿。
-
-而且，武契奇领导的塞尔维亚进步党（SNS）既未推出任何候选人与学生名单推举的赛契奇竞争，也未发布任何投票指导意见。
-
-现任内政部长伊维察·达契奇和商人博戈柳布·卡里奇虽已加入竞选，但鉴于当前社会普遍呼吁变革的氛围，他们获胜的希望被指微乎其微。
-
-自2024年火车站雨篷坍塌造成16人死亡引发近两年的反腐败示威以来，塞尔维亚人打算将议会和总统的全部权力都移交给学生名单。
-
-尽管所有候选人都因本月12日贝尔格莱德附近巴里克镇炸药厂的致命大爆炸而暂停了竞选活动，但分析人士拉萨·内德尔耶科夫（Rasa Nedeljekov）不认为这场灾难会对投票率产生影响。
-
-这位独立选举监督机构CRTA的专家告诉法新社，“这场灾难盖过了一切，因为必须紧急救助受灾的人”。“大多数人仍然处于震惊之中，并且非常担忧”。
-
-法新社报道说，在这个拥有650万人口的巴尔干国家街头，几乎看不到印有候选人肖像的横幅和海报。
-
-25岁的选民奥利维拉·尼科利奇在首都表示：“任何铺张的竞选活动都会显得不合时宜”。
-
-炸药厂的爆炸事件使该国外交政策问题重新成为焦点，尤其是塞尔维亚力图在与俄罗斯的关系和加入欧盟的雄心之间维持的微妙平衡。
-
-尽管在塞尔维亚的政治体系中，外交政策由政府主导，但国家元首同时也是军队总司令，并拥有外交特权。
-
-贝尔格莱德正处于莫斯科与西方之间紧张局势的中心。《纽约时报》周二报道称，初步证据表明俄罗斯军事情报部门涉嫌参与了针对该工厂的无人机袭击。
-
-巴里克（Baric）炸药厂作为欧洲首批TNT生产商之一，在塞尔维亚国防工业的供应链中占据核心地位；自2025年以来，俄罗斯情报部门一直指控塞尔维亚向乌克兰提供武器。
-
-莫斯科否认与此有任何牵连，塞尔维亚当局尚未查明爆炸原因，向西方寻求援助。
-
-此次危机发生之际，塞尔维亚正经历政治动荡期，这削弱了其在国际舞台上的地位。
-
-除了周日的总统选举外，学生名单”推举的经济学家德扬·索斯基奇周三被任命组建政府一事，也让人得以一窥该国未来的发展方向。
-
-59岁的德扬·索斯基奇支持通过改革使本国更接近欧洲标准，但反对对俄罗斯实施制裁。
-
-人们正期待他即将公布的内阁名单，应有助于稳定国家局势，并结束长达数月的政治动荡。
-
-標籤：塞尔维亚、选举、国际
-
-
----
-### 刚果（金）首都金沙萨致命洪灾 百余人遇难
-
-*2026-12-25 16:08｜古莉*
-
-圣诞节前夕，刚果（金）首都遭遇暴雨袭击，已知至少115人死亡。车辆和房屋被泥浆吞没，建筑物倒塌：周五，金沙萨的搜救行动仍在继续。
-
-发表时间： 25/12/2026 - 17:08
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1db865b2-007d-11f2-9fd0-93f4f5b28d02/w:1024/p:16x9/AP26358424679117.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
-
-2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊） AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi
-
-据法新社周五报道，位于恩加利马市玛玛·耶莫社区，洪水已漫至建筑物屋顶，吞没了汽车、学校和卫生中心，并导致多栋建筑的墙壁坍塌。
-
-翻倒的汽车和小巴以及垃圾散落在泥泞的街道上。
-
-附近一家卫生中心的医生表示，由于泥浆完全堵塞了门窗，被困在里面的患者不得不从屋顶被救出。
-
-据金沙萨省的省长丹尼尔·邦巴（Daniel Bumba）周四至周五凌晨发布的一段视频声明中表示，周一至周二夜间，该市遭暴雨袭击，造成34人死亡；随后在周三至周四夜间，又有一场暴雨导致81人死亡。
-
-他补充说，这些降雨“主要影响了该市“地势起伏”的西部地区，并导致“河流泛滥”和建筑物“坍塌”。
-
-刚果政府发言人穆亚亚（Patrick Muyaya）在X平台上通报称，死亡人数为115人，另有12人失踪，并宣布将采取措施安置受灾群众，同时“启动紧急基础设施修复工作”。
-
-他逐一列举道：“发生了山体滑坡、水土流失，还有道路被毁”，并宣布将采取措施安置受灾居民，同时“启动紧急基础设施修复工作”。
-
-这场灾难在刚果（金）引发了全国性的关注，过去几小时内，许多公众人物在社交媒体上向受害者表达了慰问。
-
-由于缺乏适当维护，或因河道附近存在无序建筑，金沙萨的河流和排水通道经常被垃圾堵塞。
-
-据法新社说，刚果（金）首都金沙萨是一座拥有约1700万人口的超级大都市，目前面临着失控的人口激增，而现有的基础设施在很大程度上无法适应这种增长。
-
-在该国西部通常从10月持续到5月的雨季期间，降雨经常引发致命的洪水和山体滑坡。
-
-自6月以来，刚果总统府在首都街头部署了一支由数百名具有准军事性质的帮派前成员组成的特别行动队，他们被称为“建设者”，原本旨在清理城市环境，特别是疏通河道。
-
-尽管近几个月来市内多条河流已得到清理，但在暴雨来袭时，洪水灾害依然频发。位于城市外围、贫困且人口稠密的社区中，简陋的住所和未铺设柏油路的街道尤其容易受到恶劣天气的影响。
-
-金沙萨省长在视频声明中否认曾对该总统特别工作组进行任何“阻挠”。
-
-据多家当地媒体报道，该特别工作组的资金问题在省政府内部引发了紧张情绪，其成员多次遭到辱骂和投掷石块，特别是在试图清理非法集市时。
-
-標籤：刚果（金）、自然灾害、非洲
 
 
 ---
@@ -936,6 +888,104 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 
 ---
+### 塞尔维亚总统大选前瞻：选民要将权力都交给学生名单
+
+*2026-12-25 17:19｜古莉*
+
+塞尔维亚本周日举行总统选举，热门候选人是“学生名单”推举的一名前化学教授。这次总统选举的背景是12月12日一家军火厂发生原因尚未查明的大爆炸，造成至少20人死亡，数百人受伤，震惊了全国。
+
+发表时间： 25/12/2026 - 18:19
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44420f76-eaf2-11f1-bd4c-81bc2b1dcd65%2Fw%3A1024%2Fp%3A16x9%2FAP26331416736252.jpg&q=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
+
+塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
+
+据法新社报道，学生名单支持的化学教授拉多米尔·赛契奇（Radomir Saičić）被视为总统热门人选，65岁的他曾投身学术界，后转入政坛。他承诺若当选将“打击犯罪和黑手党”。
+
+塞尔维亚选民之所以要在周日再次投票，是因为该国政坛的核心人物，前总统亚历山大·武契奇（Aleksandar Vucic）缩短了自己的任期，并试图竞选总理一职，但最终未能如愿。
+
+而且，武契奇领导的塞尔维亚进步党（SNS）既未推出任何候选人与学生名单推举的赛契奇竞争，也未发布任何投票指导意见。
+
+现任内政部长伊维察·达契奇和商人博戈柳布·卡里奇虽已加入竞选，但鉴于当前社会普遍呼吁变革的氛围，他们获胜的希望被指微乎其微。
+
+自2024年火车站雨篷坍塌造成16人死亡引发近两年的反腐败示威以来，塞尔维亚人打算将议会和总统的全部权力都移交给学生名单。
+
+尽管所有候选人都因本月12日贝尔格莱德附近巴里克镇炸药厂的致命大爆炸而暂停了竞选活动，但分析人士拉萨·内德尔耶科夫（Rasa Nedeljekov）不认为这场灾难会对投票率产生影响。
+
+这位独立选举监督机构CRTA的专家告诉法新社，“这场灾难盖过了一切，因为必须紧急救助受灾的人”。“大多数人仍然处于震惊之中，并且非常担忧”。
+
+法新社报道说，在这个拥有650万人口的巴尔干国家街头，几乎看不到印有候选人肖像的横幅和海报。
+
+25岁的选民奥利维拉·尼科利奇在首都表示：“任何铺张的竞选活动都会显得不合时宜”。
+
+炸药厂的爆炸事件使该国外交政策问题重新成为焦点，尤其是塞尔维亚力图在与俄罗斯的关系和加入欧盟的雄心之间维持的微妙平衡。
+
+尽管在塞尔维亚的政治体系中，外交政策由政府主导，但国家元首同时也是军队总司令，并拥有外交特权。
+
+贝尔格莱德正处于莫斯科与西方之间紧张局势的中心。《纽约时报》周二报道称，初步证据表明俄罗斯军事情报部门涉嫌参与了针对该工厂的无人机袭击。
+
+巴里克（Baric）炸药厂作为欧洲首批TNT生产商之一，在塞尔维亚国防工业的供应链中占据核心地位；自2025年以来，俄罗斯情报部门一直指控塞尔维亚向乌克兰提供武器。
+
+莫斯科否认与此有任何牵连，塞尔维亚当局尚未查明爆炸原因，向西方寻求援助。
+
+此次危机发生之际，塞尔维亚正经历政治动荡期，这削弱了其在国际舞台上的地位。
+
+除了周日的总统选举外，学生名单”推举的经济学家德扬·索斯基奇周三被任命组建政府一事，也让人得以一窥该国未来的发展方向。
+
+59岁的德扬·索斯基奇支持通过改革使本国更接近欧洲标准，但反对对俄罗斯实施制裁。
+
+人们正期待他即将公布的内阁名单，应有助于稳定国家局势，并结束长达数月的政治动荡。
+
+標籤：塞尔维亚、选举、国际
+
+
+---
+### 刚果（金）首都金沙萨致命洪灾 百余人遇难
+
+*2026-12-25 16:08｜古莉*
+
+圣诞节前夕，刚果（金）首都遭遇暴雨袭击，已知至少115人死亡。车辆和房屋被泥浆吞没，建筑物倒塌：周五，金沙萨的搜救行动仍在继续。
+
+发表时间： 25/12/2026 - 17:08
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1db865b2-007d-11f2-9fd0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26358424679117.jpg&q=70"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
+
+2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊） AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi
+
+据法新社周五报道，位于恩加利马市玛玛·耶莫社区，洪水已漫至建筑物屋顶，吞没了汽车、学校和卫生中心，并导致多栋建筑的墙壁坍塌。
+
+翻倒的汽车和小巴以及垃圾散落在泥泞的街道上。
+
+附近一家卫生中心的医生表示，由于泥浆完全堵塞了门窗，被困在里面的患者不得不从屋顶被救出。
+
+据金沙萨省的省长丹尼尔·邦巴（Daniel Bumba）周四至周五凌晨发布的一段视频声明中表示，周一至周二夜间，该市遭暴雨袭击，造成34人死亡；随后在周三至周四夜间，又有一场暴雨导致81人死亡。
+
+他补充说，这些降雨“主要影响了该市“地势起伏”的西部地区，并导致“河流泛滥”和建筑物“坍塌”。
+
+刚果政府发言人穆亚亚（Patrick Muyaya）在X平台上通报称，死亡人数为115人，另有12人失踪，并宣布将采取措施安置受灾群众，同时“启动紧急基础设施修复工作”。
+
+他逐一列举道：“发生了山体滑坡、水土流失，还有道路被毁”，并宣布将采取措施安置受灾居民，同时“启动紧急基础设施修复工作”。
+
+这场灾难在刚果（金）引发了全国性的关注，过去几小时内，许多公众人物在社交媒体上向受害者表达了慰问。
+
+由于缺乏适当维护，或因河道附近存在无序建筑，金沙萨的河流和排水通道经常被垃圾堵塞。
+
+据法新社说，刚果（金）首都金沙萨是一座拥有约1700万人口的超级大都市，目前面临着失控的人口激增，而现有的基础设施在很大程度上无法适应这种增长。
+
+在该国西部通常从10月持续到5月的雨季期间，降雨经常引发致命的洪水和山体滑坡。
+
+自6月以来，刚果总统府在首都街头部署了一支由数百名具有准军事性质的帮派前成员组成的特别行动队，他们被称为“建设者”，原本旨在清理城市环境，特别是疏通河道。
+
+尽管近几个月来市内多条河流已得到清理，但在暴雨来袭时，洪水灾害依然频发。位于城市外围、贫困且人口稠密的社区中，简陋的住所和未铺设柏油路的街道尤其容易受到恶劣天气的影响。
+
+金沙萨省长在视频声明中否认曾对该总统特别工作组进行任何“阻挠”。
+
+据多家当地媒体报道，该特别工作组的资金问题在省政府内部引发了紧张情绪，其成员多次遭到辱骂和投掷石块，特别是在试图清理非法集市时。
+
+標籤：刚果（金）、自然灾害、非洲
+
+
+---
 ### 特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制”
 
 *2026-12-25 15:34｜更新：2026-12-25 16:13｜古莉*
@@ -944,7 +994,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 25/12/2026 - 16:34 更改时间： 25/12/2026 - 17:13
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg&q=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
 
 图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。 © Saul Loeb / AFP
 
@@ -1000,7 +1050,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 25/12/2026 - 15:42 更改时间： 25/12/2026 - 15:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/37bc9598-0071-11f2-8ec7-b345180e84f4/w:1024/p:16x9/2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F37bc9598-0071-11f2-8ec7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg&q=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
 
 2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪 REUTERS - Yara Nardi
 
@@ -1020,13 +1070,13 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-25 13:07｜更新：2026-12-25 13:11｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 14:07
 
 古巴和美国是长期的敌对关系，华盛顿几十年来一直致力于破坏古巴共产主义政府的稳定。今年1月，美国特种部队抓获委内瑞拉总统马杜罗，让对哈瓦那军事行动的威胁再次浮出水面。几个月来，特朗普及其内阁成员不断升级对古巴领导人的威胁，声称哈瓦那政府垮台只是时间问题。美古关系正处于数十年来的最低点。总统特朗普认为古巴对美国安全构成威胁，甚至曾多次提出“吞并”古巴的可能性。但他最近的言论似乎排除了在年底前进行干预的可能性。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9ee670ba-0051-11f2-91b0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
 
 2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。 © Nathan Howard / Reuters
 
@@ -1068,13 +1118,13 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 11:07｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 12:07
 
 12月25日圣诞节，我们为您介绍《费加罗报》亚洲通讯员的报道，这篇以《「打倒资本主义」：在韶山，毛泽东诞辰纪念日处于高度戒备之下》为题的报道称，小「红卫兵」们在韶山不再受到欢迎。12月26日是中国共产主义奠基人毛泽东的诞辰纪念日，他的故乡现被置于高度监控之下。在「伟大舵手」逝世五十年之际，当局颁布了前所未有的限制措施，以防止在这个位于中国中部、「红色旅游」圣地发生毛派示威活动。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1d8aa40-ac5c-11f1-982e-005056bf30b7/w:1024/p:16x9/000-C7NZ6T4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1d8aa40-ac5c-11f1-982e-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F000-C7NZ6T4.jpg&q=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
 
 Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort. © Hector Retamal / AFP
 
@@ -1121,82 +1171,6 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 韶山的集会活动将显示这一微小的少数派、这股无法被抹去的力量究竟有多大分量。
 
 標籤：中国、政治、法国报纸摘要
-
-
----
-### 俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆
-
-*2026-12-25 13:05｜更新：2026-12-25 13:06｜古莉*
-
-克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。
-
-发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
-
-这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
-
-俄罗斯当局宣布，克里米亚大桥公路交通已于周五恢复，此前因乌克兰的袭击，该桥自11月起一直处于封闭状态。克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，该桥多次遭乌克兰袭击。
-
-周五，俄罗斯副总理马拉特·胡斯努林在Telegram上表示：“今天上午，克里米亚大桥的公路交通已恢复”。
-
-据俄罗斯交通部的一份声明称，经安全检查后，轻型汽车、摩托车和客运小巴可通行该桥，但卡车、电动汽车和混合动力车被禁止通行。
-
-克里米亚大桥由总统弗拉基米尔·普京于2018年主持通车，自2022年俄罗斯发动军事进攻以来，该桥多次遭到乌克兰袭击，尤其是11月期间。
-
-11月的袭击导致该桥的公路交通中断——主跨坍塌入海——并严重扰乱了这座全长19公里的桥梁上的列车运行。
-
-上周，乌克兰再次袭击了这座大桥，导致列车运行受阻。
-
-乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
-
-標籤：乌克兰战争、俄罗斯、国际
-
-
----
-### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
-
-*2026-12-25 12:03｜古莉*
-
-在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
-
-发表时间： 25/12/2026 - 13:03
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
-
-2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
-
-乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
-
-作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
-
-俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
-
-乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
-
-该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
-
-菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
-
-他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
-
-法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
-
-乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
-
-俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
-
-泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
-
-此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
-
-但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
-
-克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
-
-他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
-
-標籤：乌克兰战争、俄罗斯、乌克兰、国际
 
 
 ---
@@ -1456,6 +1430,82 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆
+
+*2026-12-25 13:05｜更新：2026-12-25 13:06｜古莉*
+
+克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。
+
+发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
+
+这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
+
+俄罗斯当局宣布，克里米亚大桥公路交通已于周五恢复，此前因乌克兰的袭击，该桥自11月起一直处于封闭状态。克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，该桥多次遭乌克兰袭击。
+
+周五，俄罗斯副总理马拉特·胡斯努林在Telegram上表示：“今天上午，克里米亚大桥的公路交通已恢复”。
+
+据俄罗斯交通部的一份声明称，经安全检查后，轻型汽车、摩托车和客运小巴可通行该桥，但卡车、电动汽车和混合动力车被禁止通行。
+
+克里米亚大桥由总统弗拉基米尔·普京于2018年主持通车，自2022年俄罗斯发动军事进攻以来，该桥多次遭到乌克兰袭击，尤其是11月期间。
+
+11月的袭击导致该桥的公路交通中断——主跨坍塌入海——并严重扰乱了这座全长19公里的桥梁上的列车运行。
+
+上周，乌克兰再次袭击了这座大桥，导致列车运行受阻。
+
+乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
+
+標籤：乌克兰战争、俄罗斯、国际
+
+
+---
+### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
+
+*2026-12-25 12:03｜古莉*
+
+在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
+
+发表时间： 25/12/2026 - 13:03
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
+
+2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
+
+乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
+
+作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
+
+俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
+
+乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
+
+该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
+
+菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
+
+他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
+
+法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
+
+乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
+
+俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
+
+泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
+
+此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
+
+但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
+
+克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
+
+他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
+
+標籤：乌克兰战争、俄罗斯、乌克兰、国际
+
+
+---
 ### 世卫组织：中国公布三例MERS病毒检测结果 已召集独立专家小组审查
 
 *2026-12-25 10:27｜更新：2026-12-25 12:17｜艾米*
@@ -1464,7 +1514,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 11:27 更改时间： 25/12/2026 - 13:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
 
 目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。 © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -1506,7 +1556,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F526b59d8-fe2d-11f1-aa72-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-0859-1.jpeg&q=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
 
 Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
 
@@ -1538,7 +1588,7 @@ Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 dé
 
 发表时间： 25/12/2026 - 10:07
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ab9faee-0042-11f2-ae12-dda51d11c6f2/w:1024/p:16x9/AP26357329822226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ab9faee-0042-11f2-ae12-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26357329822226.jpg&q=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
 
 Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
 
@@ -1560,7 +1610,7 @@ Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (
 
 发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0577e850-0038-11f2-813f-c96e65c7c051/w:1024/p:16x9/AP26332173521427-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0577e850-0038-11f2-813f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26332173521427-1.jpg&q=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
 
 A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
 
@@ -1594,7 +1644,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 25/12/2026 - 08:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6ef581d6-0036-11f2-b1eb-c96e65c7c051/w:1024/p:16x9/25-12-%E4%B8%AD%E7%BE%8E%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%8D%8A%E5%B9%B4-%E4%B8%AD%E6%B8%AF%E5%90%8C%E6%97%B6%E5%8F%97%E6%83%A0-%E4%BD%86%E8%BF%A2%E5%B9%B6%E9%9D%9E%E6%9C%80%E7%BB%88%E5%8D%8F%E8%AE%AE-%E4%BA%A6%E6%9C%AA%E8%83%BD%E5%87%8F%E6%85%A2%E6%99%B6%E7%89%87%E6%88%98%E7%9A%84%E6%AD%A5%E4%BC%90-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ef581d6-0036-11f2-b1eb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F25-12-%25E4%25B8%25AD%25E7%25BE%258E%25E5%25BB%25B6%25E9%2595%25BF%25E8%25B4%25B8%25E6%2598%2593%25E4%25BC%2591%25E6%2588%2598%25E5%258D%258F%25E8%25AE%25AE%25E5%258D%258A%25E5%25B9%25B4-%25E4%25B8%25AD%25E6%25B8%25AF%25E5%2590%258C%25E6%2597%25B6%25E5%258F%2597%25E6%2583%25A0-%25E4%25BD%2586%25E8%25BF%25A2%25E5%25B9%25B6%25E9%259D%259E%25E6%259C%2580%25E7%25BB%2588%25E5%258D%258F%25E8%25AE%25AE-%25E4%25BA%25A6%25E6%259C%25AA%25E8%2583%25BD%25E5%2587%258F%25E6%2585%25A2%25E6%2599%25B6%25E7%2589%2587%25E6%2588%2598%25E7%259A%2584%25E6%25AD%25A5%25E4%25BC%2590-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
 
 中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。 © 麦燕庭提供
 
@@ -1624,78 +1674,6 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 
 ---
-### 美国收紧移民退税资格 H-1B工作签证受影响
-
-*2026-12-24 18:01*
-
-美国总统特朗普（Donald Trump）政府进一步收紧非公民领取联邦福利的资格。
-
-发表时间： 24/12/2026 - 19:01
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
-
-Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026 © Brian Snyder / Reuters
-
-美国财政部及国税局（IRS）公布新规，限制部分非美国公民申领4项联邦所得税抵免的可退还部分，涉及儿童税务抵免、劳动所得税抵免、大学教育税务抵免及收养税务抵免。措施不但影响非法移民，也可能波及部分持合法签证在美国工作的人士，包括H-1B工作签证持有人。官方估计，新规每年可能令纳税人失去约7亿至26亿美元退税。
-
-根据财政部及国税局公布的最终规定，纳税人要领取上述4项税务抵免中超出应缴联邦所得税的退款部分，必须是美国公民、美国国民、合法永久居民（即绿卡持有人）、获准庇护者、难民，或符合1996年《个人责任与工作机会调和法》列明的其他特定身分。
-
-已婚夫妇若采用联合报税方式，只要其中一名配偶符合移民身分要求，便可符合新规，但仍须满足各项税务抵免原有的其他申领条件。
-
-财政部长贝森特（Scott Bessent）在声明中表示：“美国纳税人不应被迫为法律禁止领取相关福利的人士埋单。”他又说：“今天公布的最终规定去为了终止滥用、维护税务制度的完整性，并将美国人民的利益放在首位。”
-
-特朗普政府早于今年8月提出收紧有关资格，贝森特当时表示，措施是为了阻止无证移民领取由纳税人资助的福利。新规是政府持续收紧非公民联邦福利资格的一部分。
-
-不过，新规并非全面取消这些税务抵免，而是针对可退还部分，即抵免额超出纳税人应缴所得税后，可以现金形式退还的金额。纳税人原本可用来抵销应缴税款的部分不受影响，工资中被多扣的税款亦仍可按照原有规定申请退还。
-
-例如，纳税人应缴500美元联邦所得税，原本符合1,500美元劳动所得税抵免资格，其中500美元可用来抵销税款，余下1,000美元则可退还。若纳税人不符合新规的移民身分要求，便可能失去这1,000美元退款。
-
-新规也可能影响部分合法在美国工作的外国人。以H-1B工作签证持有人为例，即使部分人士按照联邦税务规定被视为美国税务居民，也不代表符合申领上述退款的移民身分要求。新规指出，H-1B签证本身并不符合1996年福利法例对“合资格外国人”的定义，因此部分持有人可能失去相关退
-
-税资格。绿卡持有人、难民及获准庇护者则仍可在符合其他条件下申领。
-
-财政部及国税局估计，2026课税年度可能有20万至70万名纳税人失去相关退款资格。两个部门以每名纳税人平均可获3,656美元退款计算，估计每年可能有约7亿至26亿美元税务抵免不再发放。不过，当局没有受影响人士移民身分的直接统计资料，因此有关金额属估算，并非已确认的违规付款总额。
-
-研究机构的估算则显示，受影响家庭人数可能更多。美国智库税务与经济政策研究所（ITEP）去年9月估计，约60.2万人可能失去劳动所得税抵免资格，包括27.9万名儿童；另有约103万人所属家庭可能失去可退还儿童税务抵免，包括52.3万名儿童。预算与政策优先研究中心（CBPP）研究人员也估计，约100万人生活在可能失去儿童税务抵免或劳动所得税抵免退款的家庭中，当中包括美国公民。
-
-特朗普政府近月也收紧其他联邦福利的移民资格，包括医疗、幼儿教育及家庭服务。美国卫生及公共服务部本月较早时提出新规，要求儿童申请联邦启蒙计划（Head Start）时核实移民身分。该计划为低收入家庭儿童提供早期教育、健康及营养服务。
-
-根据新规，措施将于2027年2月22日正式生效，但适用于2026年12月23日或之后结束的课税年度。国税局计划推出新的Schedule 3-A报税附表，要求申领相关抵免的纳税人申报移民身分，并在伪证罪刑罚约束下确认符合资格。
-
-新规依据特朗普政府对1996年福利法例的解释制定。美国司法部于2025年11月发表相关法律意见后，财政部及国税局认为，不符合资格的非公民不应领取联邦公共福利，税务抵免中超出应缴税款的退款亦属于这类福利。不过，纽约大学法学院税法中心去年10月曾质疑，政府的解释与美国长期以来的税务法律制度存在冲突。
-
-
----
-### 伯利恒庆祝圣诞节 期盼战后更美好的未来
-
-*2026-12-24 15:03｜更新：2026-12-24 15:38｜艾米*
-
-据传是耶稣基督诞生地的伯利恒周四（12月24号）拉开了圣诞庆祝活动的序幕。多年来，中东战乱导致游客锐减，这座城市期盼更加美好的未来。
-
-发表时间： 24/12/2026 - 16:03 更改时间： 24/12/2026 - 16:38
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
-
-2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。 AP Photo/Majdi Mohammed - Majdi Mohammed
-
-据法新社报道，在鼓声、风笛声和圣诞颂歌的伴奏下，来自巴勒斯坦基督教社区的童子军们当天列队前往马槽广场。广场位于被以色列占领的约旦河西岸城市，广场上装饰着一棵红金相间的圣诞树，在经历了2023年10月7日之后的两年中断之后，传统的圣诞树连续第二年被点亮 。 庆祝活动的高潮是午夜在圣诞教堂举行的弥撒。这座教堂建于两千多年前耶稣诞生的地点。
-
-报道称，周四清晨，数百人进入广场，他们大多是来自约旦河西岸或以色列的巴勒斯坦人，外国游客比往年少了很多。据警方称，约有600名警察和其他巴勒斯坦安全部队成员已部署在该市。
-
-来自邻近城市贝特萨胡尔的玛丽安娜·伊沙克告诉法新社记者，在经历了约旦河西岸暴力事件再度抬头、以色列持续空袭加沙以及美国和以色列对伊朗的战争之后，她希望能够安全地庆祝圣诞节。希望和平能够到来，让人们真正感受到快乐。
-
-据本台法语部报道，尽管有圣诞节庆祝活动，但当地店主们却无心经营。过去三年里，加沙战争以及随后爆发的以伊战争，让朝圣者和游客纷纷离去，而以色列定居者在西岸对巴勒斯坦人日益加剧的暴力行为，更令情况雪上加霜。对于这座西岸城市而言，这无疑是一场悲剧，因为当地近80%的经济都依赖旅游业。
-
-此次庆祝活动正值以色列新任总理加迪·艾森科特政府在就职两周后举行，该政府承诺严厉打击极端定居者在约旦河西岸对巴勒斯坦人实施的暴力行为。
-
-伯利恒市长汉娜·哈纳尼亚告诉法新社：“不会有任何战略上的改变，或许只会采取一些小措施，让我们的工作更轻松一些。”
-
-这位市长补充道：“今天，穆斯林和基督徒与来自世界各地的游客一起庆祝圣诞节，向世界传递和平的信息，这信息诞生于伯利恒，伴随着耶稣基督的降生。”
-
-標籤：中东、以色列、巴勒斯坦
-
-
----
 ### 法国世界报 - 毛泽东故居韶山等“红色之旅” ：颂扬共产主义革命成就的软实力工具
 
 *2026-09-13 14:28｜艾米*
@@ -1706,7 +1684,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 标注日期为9月13和14号的法国 « 世界报 »周末版头版关注内容非常丰富，包括中东战争最新局势，在也门胡塞武装周四控制了曼德海峡给沙特阿拉伯造成的困局；法国总统大选最新动态以及关于“人工智能引起的人类末日”的争论愈演愈烈等话题。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1d8aa40-ac5c-11f1-982e-005056bf30b7/w:1024/p:16x9/000-C7NZ6T4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月8日，在毛泽东逝世50周年纪念日前一天，在中国中部湖南省韶山市铜像广场上的人群</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1d8aa40-ac5c-11f1-982e-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F000-C7NZ6T4.jpg&q=75"></div><p align="center"><em>2026年9月8日，在毛泽东逝世50周年纪念日前一天，在中国中部湖南省韶山市铜像广场上的人群</em></p>
 
 2026年9月8日，在毛泽东逝世50周年纪念日前一天，在中国中部湖南省韶山市铜像广场上的人群 © Hector Retamal / AFP
 
@@ -1844,7 +1822,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 11:51
 

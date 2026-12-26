@@ -1,8 +1,24 @@
+### Police investigating double murderer Simon Levy over new sexual assault reports
+
+*2026-12-26 13:27*
+
+Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+
+
+---
 ### Russia resumes strikes across Ukraine after ceasefire ends
 
-*2026-12-26 09:35*
+*2026-12-26 13:05*
 
 One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
+
+
+---
+### Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+
+*2026-12-26 13:21*
+
+Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 
 
 ---
@@ -14,27 +30,11 @@ After the exceptionally mild Christmas Day, heavy rain and strong winds could im
 
 
 ---
-### Unlicensed betting sponsors to be banned from Premier League
-
-*2026-12-26 06:07*
-
-Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
-
-
----
 ### Man arrested on suspicion of Christmas Day murder
 
 *2026-12-26 08:08*
 
 The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
-
-
----
-### Boko Haram kills 56 Chad soldiers near Niger border, army says
-
-*2026-12-26 08:34*
-
-The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
 
 
 ---
@@ -94,6 +94,22 @@ The mother-of-three wants to encourage other women and says that if you have amb
 
 
 ---
+### Unlicensed betting sponsors to be banned from Premier League
+
+*2026-12-26 06:07*
+
+Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
+
+
+---
+### Boko Haram kills 56 Chad soldiers near Niger border, army says
+
+*2026-12-26 08:34*
+
+The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+
+
+---
 ### Dad and son rescued from beach mud on Christmas Day
 
 *2026-12-26 09:29*
@@ -123,22 +139,6 @@ The case of a young soldier allegedly beaten to death during a training session 
 *2026-12-26 03:50*
 
 At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
-
-
----
-### Bruce Willis' wife calls for US dementia registry
-
-*2026-12-25 21:01*
-
-Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-
-
----
-### UK player wins EuroMillions £44.8m Christmas Day jackpot
-
-*2026-12-26 00:07*
-
-The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
 
 
 ---

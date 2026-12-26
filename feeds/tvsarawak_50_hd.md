@@ -186,30 +186,6 @@ Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendepos
 
 
 ---
-### Kes anggota tentera jatuh ke Sungai Sedili diklasifikasi orang hilang - Polis
-
-*2026-12-25 13:08｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/08/logo_polis_1633594109-e1684308094497-2-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-JOHOR BAHRU, 25 Dis: Kes seorang anggota tentera yang terjatuh ke Sungai Sedili ketika menjalankan tugas rondaan pos kawalan di Jeti Agensi Penguatkuasaan Maritim Malaysia (APMM), Tanjung Sedili di Kota Tinggi, awal pagi tadi, diklasifikasikan sebagai orang hilang.
-
-Ketua Polis Daerah Kota Tinggi Supt Yusof Othman berkata Pusat Kawalan Daerah Kota Tinggi menerima maklumat berhubung kejadian itu kira-kira 2.58 pagi.
-
-Beliau berkata bertindak atas maklumat itu, sepasukan anggota dari Balai Polis Kuala Sedili digerakkan ke lokasi bagi menyelaraskan usaha mencari dan menyelamat (SAR) di sekitar kawasan kejadian.
-
-“Susulan itu, Pos Kawalan Tempat Kejadian (PKTK) dibuka bagi mengaktifkan tugas SAR serta-merta melibatkan pegawai dan anggota pelbagai agensi penyelamat,” katanya dalam kenyataan hari ini.
-
-Yusof berkata agensi terlibat terdiri daripada Ibu Pejabat Polis Daerah (IPD) Kota Tinggi, Balai Bomba dan Penyelamat (BBP) Kota Tinggi dan APMM Zon Maritim Tanjung Sedili.
-
-Beliau berkata operasi SAR yang masih giat dijalankan bagi mengesan mangsa menggunakan kaedah pencarian di permukaan air serta selaman.
-
-Yusof berkata kes itu disiasat oleh Pegawai Penyiasat yang juga Ketua Polis Balai Kuala Sedili SM Mohamad Aizat Ahmad.
-
-Orang ramai yang mempunyai maklumat berkaitan diminta menghubungi Pusat Kawalan Daerah IPD Kota Tinggi di talian 07-8837222 atau pegawai penyiasat kes di talian 018-2464667. -TVS
-
-
----
 ### Dua mangsa tersepit dalam kemalangan empat kenderaan di Lundu
 
 *2026-12-26 02:18｜TVS*
@@ -249,6 +225,28 @@ Agensi Berita Republik Islam (IRNA) melaporkan bahawa Tentera Laut IRGC berkata 
 Menurut kenyataan itu, seluruh kawasan Selat Hormuz kekal berada di bawah pengawasan perisikan dan kawalan tentera laut berkenaan.
 
 Ia turut memberi amaran kepada pemilik kapal serta syarikat perkapalan bahawa tindakan terhadap sebarang pelanggaran maritim tidak hanya terhad di Selat Hormuz, sambil menegaskan bahawa meninggalkan laluan perairan itu tidak akan melepaskan tanggungjawab pihak yang terlibat. -TVS
+
+
+---
+### Polis rampas 31.40 gram Erimin 5 di Jalan Song
+
+*2026-12-26 04:17｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KCH-IPD-ERAMIN.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 26 Dis: Seorang lelaki berusia 33 tahun ditahan polis selepas disyaki memiliki dadah jenis Erimin 5 seberat 31.40 gram dalam operasi di Jalan Song di sini, kelmarin.
+
+Suspek ditahan sepasukan pegawai dan anggota Jabatan Siasatan Jenayah Narkotik (JSJN) Ibu Pejabat Polis Kontinjen (IPK) Sarawak kira-kira jam 3.20 petang ketika berada di hadapan sebuah kedai di kawasan berkenaan.
+
+Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, hasil pemeriksaan terhadap suspek menemukan dadah disyaki jenis Pil Erimin 5 dengan berat keseluruhan 31.40 gram, yang dianggarkan bernilai RM2,260.
+
+“Ujian saringan awal air kencing terhadap suspek turut didapati positif dadah jenis Benzo, manakala semakan mendapati lelaki berkenaan mempunyai satu rekod jenayah lampau.
+
+“Kes disiasat mengikut Seksyen 39A(2) Akta Dadah Berbahaya 1952,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember ini mengikut Seksyen 117 Kanun Prosedur Jenayah bagi membantu siasatan.
+
+“Kejayaan tangkapan itu hasil risikan berterusan serta kerjasama orang awam dalam usaha membanteras kegiatan pengedaran dan penyalahgunaan dadah,” tegasnya. – TVS
 
 
 ---

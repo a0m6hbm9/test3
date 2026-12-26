@@ -36,7 +36,7 @@ Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Chr
 
 
 ---
-### Over 100 flights axed in Japan amid severe blizzard
+### Over 200 flights axed in Japan amid severe blizzard
 
 *2026-12-26 17:10*
 
@@ -44,7 +44,7 @@ Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Chr
 
 New Chitose on Hokkaido is one of the airports inundated with snow. Photo: AFP
 
-Heavy snow forced airlines to cancel more than 100 flights in Japan on Saturday as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely visible and people shovelling snow to dig their cars out of parking spaces. People in Hokkaido should be alert for heavy snow, severe blizzards, and transport disruptions caused by snowdrifts, strong winds and high waves through Saturday, the local meteorological office said. Japan Airlines said it scrapped more than 80 flights flying to and from the northern Hokkaido and western Tottori prefectures, while All Nippon Airways cancelled around 30 flights. Airports were crowded with travellers in the holiday period, according to local media reports. In western Japan, the Tottori meteorological office issued a heavy snowfall alert on Saturday after 40 centimetres of precipitation was recorded over a period of six hours in the town of Daisen. Forecasters warned of further heavy snow in Japan through Saturday and Sunday. (AFP)
+Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely visible and people shovelling snow to dig their cars out of parking spaces. People in Hokkaido should be alert for heavy snow, severe blizzards and transport disruptions caused by snowdrifts, strong winds and high waves through Saturday, the local meteorological office said. Japan Airlines said it scrapped 109 flights to and from Hokkaido as well as western Tottori prefecture, while All Nippon Airways cancelled 95 flights. Airports were crowded with travellers in the holiday period, according to local media reports. In western Japan, the Tottori meteorological office issued a heavy snowfall alert on Saturday after 40 centimetres of precipitation was recorded over a period of six hours in the town of Daisen. In the 24 hours leading up to 8pm (1100 GMT), the town saw the highest snowfall nationwide, 77 centimetres, followed by 56 centimetres in Takano, Hiroshima Prefecture, and 52 centimetres in Taiki, Hokkaido. Forecasters warned of further heavy snow in Japan into Sunday. (AFP)
 
 
 ---
