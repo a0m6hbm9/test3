@@ -1,3 +1,33 @@
+### 丁瑀稱「共匪」　秦慧珠直播中離場怒嗆：狂妄無知 - 政治
+
+*2026-12-26 08:40｜華視新聞網*
+
+丁瑀稱「共匪」 秦慧珠直播中離場怒嗆：狂妄無知
+
+前國民黨北市議員秦慧珠又跟人槓上了！這回槓上的是國民黨前青年部副主任丁瑀，兩人上直播節目，針對兩岸問題各抒己見，沒想到丁瑀直接指控秦慧珠是共匪，這讓秦慧珠大為光火，氣得節目都不錄了，直接走人。
+
+前國民黨青年部副主任丁瑀VS.前北市議員(國)秦慧珠說：「這就是共匪，就是假國民黨，我覺得你在侮辱我，請你收回，不然我告你，你說我是共匪，你這個年輕人怎麼那麼狂妄無知。」
+
+就因為共匪兩個字，前國民黨青年部副主任丁瑀與前國民黨北市議員秦慧珠，兩人吵了起來秦慧珠氣到直接走人。主持人VS.前北市議員(國)秦慧珠說：「他如果再繼續這樣講，我拒絕錄這集，我拔掉麥克風，我要離開了，(秦姊，不要激動，不要激動)，我拒絕再跟這個說我是共匪的人同錄節目，(我不認為這樣的說法)，(已經達到共匪的地步了喔)，絕對不要再找丁瑀跟我同台，我絕對不再跟這個人同台，這個人基本上就是胡說八道。」
+
+主持人表情尷尬打圓場，同場來賓徐小花回去後社群也發文表示，我在海景第一排國民黨內鬥吵起來了，雙方不留情面針鋒相對全是因為，主持人VS.前國民黨青年部副主任丁瑀說：「想要問兩位，是否認同，中華民國台灣跟中華人民共和國互不隸屬，我們由丁瑀先。」前國民黨青年部副主任丁瑀說：「沒有中華人民共和國這個國家，對，那中華民國它現在的確，它的主權是在台灣沒錯，那國民黨生病了，生了什麼病，舔共賣台病。」
+
+丁瑀洋洋灑灑論述大約一分鐘，秦慧珠表示反對。主持人VS.前國民黨北市議員秦慧珠說：「坦白說，丁瑀的所有的論點，我99%都不同意，從歷史脈絡來講，其實它不是一個簡單的問題，不是一刀切的問題。」
+
+前國民黨青年部副主任丁瑀VS.前國民黨北市議員秦慧珠說：「秦姊你們把簡單的問題複雜化，就這麼簡單，好，請你不要插嘴，你講話我都不插嘴，有風度一點，我非常有風度，但我聽不去下去了。」
+
+雙方唇槍舌戰丁瑀事後接受訪問，也透露雙方錄影前互動細節。前國民黨青年部副主任丁瑀說：「她一開始應該可能就好像，不是這麼的有善意，節目組要錄影前她也說嘛，哎我們不要吵架啊，我心裡想我也沒有要跟你吵架。」對此，致電秦慧珠本人暫無回應，面對兩岸問題藍營老將青年相互攻防。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100870.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611133100676.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100650.jpg"></div>
+
+標籤：秦慧珠、節目、直播、丁瑀
+
+
+---
 ### 馬克宏籲伊停止對法網攻　伊朗總統：指控無根據 - 國際
 
 *2026-12-25 21:30｜華視新聞網*
@@ -50,9 +80,9 @@
 
 再把鏡頭轉到台北，同樣是新科議員報到的，有他們！台北市議員(民)陳聖文說：「要祝福大家平安。」即將舉辦婚禮的北市議員陳聖文，帶著老婆現場發喜糖讓大家提前沾沾喜氣，至於回鍋議員身分的高嘉瑜此刻心情，台北市議員(民)高嘉瑜說：「現在的心情喔，就是回家嗎，回家，回家，.............。」歌詞忘了不過這回音準倒是在，新科首長民代走馬上任，某些人的個人特色也成了就職亮點！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115858.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115858.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F14%2F6a%2F6f%2F14%2F146a6f1430e000a52acd47413dbaf2c5.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/14/6a/6f/14/146a6f1430e000a52acd47413dbaf2c5.webp"></div>
 
 標籤：市長、議員、就職、就職典禮、小綿羊、王美惠、王妃天崩開局穿越整頓霸凌者佀廣洋
 
@@ -78,11 +108,11 @@
 
 共同社報導，美日雙方也開始討論未來將駐日美軍司令部，從東京橫田基地遷至，神奈川縣的厚木基地，協議還編列相當於約458億台幣的經費，用於興建新的，駐日美軍司令部大樓，日本強化自身國防也深化與美軍合作，顯然沒有在軍事上，對中國退縮的跡象，香港星島日報專文分析，儘管中國仍希望，透過日本經濟界，試圖施壓高市政府，但日中關係不存在所謂的「政經分離」，因此到2027年雙方恐怕仍難以好轉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115987.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115987.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115986.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115986.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115985.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115985.jpg"></div>
 
 標籤：中國、執法、海域、航港局、打開世界之門
 
@@ -92,7 +122,7 @@
 
 *2026-12-24 20:05｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=75"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
 
 已故藝人大S徐熙媛，在生前2016年，購入位在信義計劃區的豪宅台北信義，以3億4168萬元轉售了，與購入價格相比，賠售2千多萬元。對此專家也分析，有些屋主繼承取得房產，為了避免家產、遺產等爭議，可能會急於拋售，這樣的物件，通常價格上也會比較有議價空間。
 
@@ -102,11 +132,11 @@
 
 房產專家賴志昶說：「在繼承取得這樣子的物件之後呢，有可能會有一些家產啊，或者說遺產的爭議，那在這種情況之下呢，他如果急於脫手，他就可能會在價格上面，會有相當大的議價空間。」明星動向外界關注，生前持有的豪宅如今賠價轉售，背後原因也引發粉絲好奇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086706.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086706.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116012.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253116012.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116013.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253116013.jpg"></div>
 
 標籤：豪宅、大s、賠售
 
@@ -128,9 +158,9 @@
 
 根據了解，這名開輕航機的駕駛，疑似在救護車抵達之前就已經被朋友載走，後續鑑識小組已經到場進行採證，這架輕航機是意外迫降，還是其他因素停在這裡，後續將由警方持續駕駛身分，以及掉落原因。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115956.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115956.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611273105787.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611273105787.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115955.jpg&q=1"></div>
 
@@ -154,11 +184,11 @@
 
 民眾說：「今天就是去安平的海邊，所以特別想吃海鮮，蚵仔，他用料都超實在的，就是皮很脆，重點是，東西也很多元，吃得到蚵仔的新鮮。」從早期漁村到如今觀光老街，一盤看似簡單的蚵仔煎，從阿嬤的古早味變成安平老街的招牌味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115993.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115993.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115987.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115987.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115988.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115988.jpg"></div>
 
 標籤：老街、台南、漁村、蚵仔
 
@@ -182,11 +212,11 @@
 
 而雄獅旅遊表示會加強宣導，提醒旅客使用束帶時務必確實扣緊固定，五福旅遊考量到旅客實際使用需求，以及行李束帶具有品牌識別功能，是旅遊業常見的品牌輔銷品，因此在兼顧雙方需求的前提下，會審慎評估研擬相關配套措施，東南旅遊則說，將持續關注桃機相關宣導與後續措施，出國旅遊如何在茫茫行李中，一眼辨認出自己的行李箱，又不會影響機場運輸安全，愛用束帶的旅客，恐怕得想想新的替代辦法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115661.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115661.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115934.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115934.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115939.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115939.jpg&q=75"></div>
 
 標籤：機場、行李箱、卡住、轉盤、束帶、桃機
 
@@ -208,11 +238,11 @@
 
 技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110477.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115800.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115800.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115799.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115799.jpg"></div>
 
 標籤：尾牙、獎金、紅包、技嘉、葉培城、華莎
 
@@ -236,11 +266,11 @@
 
 非本案律師包盛顥說：「服刑超過三分之一，也不代表就能夠出獄，必須綜合審酌在監表現，悔悟實據，以及未來有無再犯的可能。」而司法院和行政院，也已經將修法草案送立法院審議，打算延長「少事法」，有期徒刑得執行二分之一才能假釋，不過對家屬來說失去愛子之痛無法平復，更不能接受嫌犯被輕輕放下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611033096871.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611033096871.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2F5d%2Fff%2Fab%2F185dffab7b386d47139f7a9c2d455649.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/18/5d/ff/ab/185dffab7b386d47139f7a9c2d455649.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115965.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115965.jpg"></div>
 
 標籤：假釋、矯正署、乾哥、乾妹、割頸案
 
@@ -266,11 +296,11 @@
 
 不過短短不到一年，雲林虎尾接連發生兩起輕航機事故，加上當地過去有多次違規飛航舉報，也讓這一帶飛航管理問題引發關注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115951.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115951.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115955.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115955.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115954.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115954.jpg"></div>
 
 標籤：雲林、迫降、輕航機、墜機、虎尾
 
@@ -336,9 +366,9 @@
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115984.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115984.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -442,9 +472,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253116018.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116018.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253116017.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116017.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -496,6 +526,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115870.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115869.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115869.jpg&q=1"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

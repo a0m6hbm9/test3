@@ -70,27 +70,19 @@ Squishies have become one of the biggest toy crazes of the year - driven by chil
 
 
 ---
+### Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds
+
+*2026-12-26 00:00*
+
+The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
+
+
+---
 ### The ice swimmer who lost her tolerance to cold... and then found it again
 
 *2026-12-26 00:00*
 
 Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.
-
-
----
-### Watch: Rare pygmy hippo born at Virginia zoo days before Christmas
-
-*2026-12-25 19:25*
-
-Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
-
-
----
-### The 26 best sports photos of 2026 - and the stories behind them
-
-*2026-12-25 08:35*
-
-How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
 
 
 ---
@@ -107,6 +99,14 @@ Trump has acknowledged that the legislation would "likely cause a large-scale tr
 *2026-12-25 23:50*
 
 Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
+
+
+---
+### Watch: Rare pygmy hippo born at Virginia zoo days before Christmas
+
+*2026-12-25 19:25*
+
+Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
 
 
 ---
@@ -131,14 +131,6 @@ Emma Heming Willis says it would increase research into the condition that has t
 *2026-12-25 19:26*
 
 Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
-
-
----
-### US storms leave thousands without power and travel disrupted on Christmas Day
-
-*2026-12-25 21:15*
-
-The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
 
 
 ---
@@ -179,6 +171,14 @@ If you're on social media at this time of year, it's almost impossible to avoid 
 *2026-12-24 06:27*
 
 All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+
+
+---
+### The 26 best sports photos of 2026 - and the stories behind them
+
+*2026-12-25 08:35*
+
+How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
 
 
 ---

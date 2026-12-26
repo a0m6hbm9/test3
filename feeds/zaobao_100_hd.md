@@ -416,6 +416,30 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
+### 伊朗称战时采取特别措施 保障中国船只安全通过霍尔木兹海峡
+
+*2026-12-26 08:37｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+伊朗议会议长兼首席谈判代表卡利巴夫说，伊朗在与美国交战期间采取特别措施，确保中国船只安全通过霍尔木兹海峡。
+
+据法新社报道，伊朗国家电视台星期五（12月25日）播出卡利巴夫接受中国媒体的采访。卡利巴夫说：“美国实施封锁期间，不少与中国有关的船只在波斯湾通行遇到困难。这些船只有的由中方拥有，有的配有中国船员，有的运载中国货物，也有船只同时符合这三种情况。”
+
+他续说：“我们采取了特别措施，为这些船只通行提供便利，确保它们安全通过霍尔木兹海峡。”
+
+美国和以色列今年2月袭击伊朗，引发中东战事。伊朗随后在中东多地发动反击，并封锁霍尔木兹海峡，冲击全球市场。美国则对伊朗港口实施反封锁，进一步向已受制裁冲击的伊朗经济施压。
+
+在此期间，伊朗伊斯兰革命卫队在霍尔木兹海峡多次向与伊方认定的亲美国家有关联的船只发出警告，同时放行伊方视为友好的船只。全球约五分之一的石油和液化天然气出口通常经由霍尔木兹海峡运输。
+
+卡利巴夫也说，伊中两国正在推进涵盖多个领域的战略合作。“以两国关系的深度，我们讨论的议题远超一两个单独的问题。我们正统筹推进全面的战略合作，以实现多方面的目标。”
+
+他说：“我们与中国有共同的利益、共同的朋友，也有共同的敌人。”
+
+標籤：中国、伊朗、美国、中东局势
+
+
+---
 ### 中国国家邮政局行政约谈中通快递
 
 *2026-12-26 07:51｜联合早报*
@@ -442,7 +466,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-26 07:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
 
 美国总统特朗普称将签署收紧对华AI晶片出口的法案。中国商务部再警告称必将坚决反制，并指相关立法如若实施，将引发国际产供链的混乱，美国对此应承担全部责任。
 
@@ -544,7 +568,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
 中国本月召开的中央经济工作会议明确提出完善资本市场稳市机制，促进资本市场平稳健康发展。这也是“稳市机制”首次写入中央经济工作会议年度部署。
 
@@ -594,7 +618,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 18:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 韩国三养食品首座海外工厂在浙江嘉兴建成，将于下月正式投产。
 
@@ -618,7 +642,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 17:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国广东42岁厨师梁杰财上月下班回家，在地铁上被三名青少年袭击受伤，最终在本月初不治身亡。纽约市民12月20日手持梁杰财的海报出席在皇后区举行的追悼会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东42岁厨师梁杰财上月下班回家，在地铁上被三名青少年袭击受伤，最终在本月初不治身亡。纽约市民12月20日手持梁杰财的海报出席在皇后区举行的追悼会。 （路透社）</em></p>
 
 中国广东42岁厨师梁杰财11月25日在下班乘地跌回家途中被三名青少年袭击受伤，12月4日不治身亡，并已在12月18日举行葬礼。他的表亲吴继明在声明中说，家属将返回中国将梁杰财的死讯告诉他的母亲。
 
@@ -630,9 +654,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 吴继明对联邦众议员孟昭文和纽约市议员佐兰·马姆达尼12月23日推出的 “平安回家”（Get Home Safe）联邦政策倡议表示欢迎，呼吁美国加大投入，防范青少年暴力与仇恨犯罪、改善公共交通出行安全、增进警民互信。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8?w=1200&ssl=1&quality=75"></div><p align="center"><em>“这可能发生在任何人身上” 纽约民众排长龙送别梁杰财</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8&q=75"></div><p align="center"><em>“这可能发生在任何人身上” 纽约民众排长龙送别梁杰财</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78?w=1200&ssl=1&quality=75"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
 
 此案发生后，纽约华人社区多次举行集会游行，悼念梁杰财，呼吁改善城市公共安全环境，减少针对亚裔的暴力伤害事件发生。
 
@@ -646,7 +670,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 17:39｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 槟榔是一种具成瘾性的咀嚼品，虽然健康风险广为人知，但在中国的产业规模仍相当大，形成“海南种植、湖南加工”的格局。 （互联网）
 
@@ -660,23 +684,35 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
-### 卢秀燕证实获AIT处长谷立言邀请访美
+### 伊拉克亲伊朗民兵组织袭击科威特美军基地
 
-*2026-12-25 17:38｜联合早报*
+*2026-12-26 08:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e9b1465eece1dbb2c37f5c788f41d68332b6bec0c7bb0f413d860518f095180?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fdc95e40154f38d822488481443ad96d53d0111a203981b9f1489412642188a?w=1200&ssl=1&quality=75"></div><p align="center"><em>真主旅是伊朗在伊拉克最大的民兵盟友。当地时间12月21日，真主旅支持者在伊拉克首都巴格达集会示威，抗议总理扎伊迪的政府。 （路透社）</em></p>
 
-刚卸任台中市长的卢秀燕（图）证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。 （自由时报）
+伊朗支持的伊拉克民兵组织袭击位于科威特的一处美军基地。
 
-刚卸任台中市长的卢秀燕证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。她说，卸任后的行程仍待规划，是否访美将视情况而定。
+路透社报道，伊拉克真主旅（Kataib Hezbollah）星期五（12月25日）在即时通讯应用Telegram发文说，对科威特一处美军基地发动袭击，旨在回应“近期美国针对伊拉克的侵略行径”。
 
-综合台湾《联合报》和中时新闻网报道，卢秀燕星期五（12月25日）卸任台中市长。谷立言四天前到访，感谢她任内的付出，卢秀燕也表达继续合作的意愿。这次会面引发外界关注卢秀燕是否会在2028年台湾总统选举前再次访美。
+美国新闻网站Axios引述美国官员报道称，美国星期一（21日）在伊拉克南部发动一次打击，造成四名伊朗人死亡。
 
-卢秀燕星期五被问及此事时说，谷立言确实提出访美邀约。她卸任前一直忙于市政，接下来的行程还要再安排。她感谢谷立言的邀请，并称有消息会再对外说明。
+真主旅是伊朗在伊拉克最大的民兵盟友。自2003年美国领导的入侵行​​动推翻伊拉克时任总统萨达姆以来，伊拉克一直是华盛顿与德黑兰争夺影响力的角力场。
 
-卢秀燕今年3月曾访问美国东西岸，拜访美国国会、智库及AIT华盛顿总部，就对美军购、美国对台关税、人工智能（AI）和无人机等议题交换意见。她形容那次访问的成果“超乎预期”。
+伊拉克现任总理扎伊迪获美国支持，他致力于将国内各武装派别及其军事资产纳入国家管控之下。
 
-標籤：卢秀燕、台湾、美国
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/62ac4744a6557518d2e6bc1195bffe79134292fadab35b2b9d43de78f5320dee?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军结束在伊拉克23年军事存在 巴格达安全政策翻新篇</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
+
+扎伊迪本月初设定最后期限，要求真主旅武装人员从位于首都巴格达西南约60公里的据点撤出，并解除武装、解散组织。
+
+期限已过，真主旅表现出抗拒态度，目前尚不清楚它是否遵守了扎伊迪的撤离命令。
+
+美国和以色列今年2月28日对伊朗开战后，科威特曾指责武装团体从伊拉克境内对它发动袭击。
+
+受德黑兰支持的伊拉克民兵组织则声称对波斯湾地区多个美军基地的袭击负责，以此声援伊朗。
+
+標籤：美伊冲突、伊拉克、科威特、美军、中东局势
 
 
 ---
@@ -776,7 +812,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 23:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家指出，无论饮用温水、常温水还是冷水，摄取充足水分都有助于促进消化、维持肾脏及关节健康。 （Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>专家指出，无论饮用温水、常温水还是冷水，摄取充足水分都有助于促进消化、维持肾脏及关节健康。 （Pixabay）</em></p>
 
 喝热水养生的观念近年来在美国社交媒体走红，不少网红宣称，喝热水有助于改善消化、缓解便秘、提升睡眠质量，甚至美容养颜。不过，医学专家指出，目前缺乏充分科学证据证明喝热水比喝冷水更有益健康，饮用过烫的水反而可能增加患食道癌的风险。
 
@@ -788,9 +824,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 然而，美国耶鲁大学医学院医学助理教授伍德（Nate Wood）指出，目前有关饮水温度与健康的研究寥寥无几，现有研究的样本规模普遍偏小，也未能充分比较冷水、热水和常温水对人体的影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e?w=1200&ssl=1&quality=75"></div><p align="center"><em>“清理门户”别太过头 排毒养生不如规律生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e&q=75"></div><p align="center"><em>“清理门户”别太过头 排毒养生不如规律生活</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851?w=1200&ssl=1&quality=75"></div><p align="center"><em>465人伸手做实验 蚊子最“偏爱”谁？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851&q=75"></div><p align="center"><em>465人伸手做实验 蚊子最“偏爱”谁？</em></p>
 
 温热饮品确实能带来舒适感，暂时缓解喉咙疼痛，也有患者反映喝温水有助于缓解便秘，但后者尚缺乏科学研究佐证。
 
@@ -810,7 +846,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 22:44｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8?w=1200&ssl=1&quality=75"></div><p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em></p>
 
 成年子女主动切断与父母的联系，近年来在社交媒体引发广泛讨论。有人批评年轻一代不懂感恩，也有人认为这是维护个人边界的必要选择。然而，心理学专家指出，家庭成员断联的原因往往错综复杂，暂时的疏离未必意味着亲情走到尽头，也可能成为修复关系的契机。
 
@@ -822,7 +858,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 布莱克指出，亲子双方对关系破裂的原因往往存在认知落差。许多选择断联的成年子女认为，问题所在早已十分明确，父母却对孩子为何离开感到困惑。这种认知差异也凸显双方对同一段家庭关系可能有截然不同的感受。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038?w=1200&ssl=1&quality=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038&q=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
 
 她说，断联并非必然是对亲子关系的最终否定，有时是为了重新建立心理安全感，或暂时脱离紧张的相处环境，给彼此留下反思的空间。家庭疏离也可能呈周期性发展，双方经历多次断联与恢复联系。
 
@@ -844,7 +880,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 21:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11?w=1200&ssl=1&quality=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
 
 生活费持续攀升，令澳大利亚民众今年过圣诞节须更加精打细算。与2019年冠病疫情暴发前相比，澳洲整体物价上涨28%，其中旅游、邮寄及交通费用涨幅显著，传统圣诞大餐和部分节日礼品的价格涨幅则相对温和。
 
@@ -856,9 +892,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 不过，部分食品和饮料的价格涨幅显著。鸡蛋价格上涨45%，牛奶上涨37%，汽水及热巧克力饮品分别上涨39%和37%。酒类饮品中，葡萄酒价格仅上涨10%，低于啤酒的27%和烈酒的30%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d&q=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367?w=1200&ssl=1&quality=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367&q=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
 
 购买圣诞礼物的开销则相对稳定，袜子和内衣裤的价格不升反降，比疫情前便宜1%，其他服装及鞋类价格受低价进口商品影响，涨幅也较小。玩具价格上涨12%，影音及电脑设备价格仅上涨3%。然而，邮寄礼物的费用却大幅上涨46%。
 
@@ -894,7 +930,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 20:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a?w=1200&ssl=1&quality=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
 
 在基督徒仅占人口约1%的日本，圣诞节并非法定假日，却是备受欢迎的节日之一。从肯德基炸鸡、草莓奶油蛋糕到情侣在灯饰下浪漫约会，日本在融合西方节庆元素与本土消费文化的过程中，发展出独具特色的圣诞传统。
 
@@ -908,7 +944,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4?w=1200&ssl=1&quality=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4&q=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
 
 鲜红草莓与白色奶油的搭配，也恰好契合日本传统文化中象征喜庆的红白配色。
 
@@ -930,7 +966,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 19:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 芬兰总统斯图布说，目前没有迹象表明闯入芬兰领空的疑似俄罗斯巡航导弹是蓄意针对芬兰的。图为斯图布12月14日出席在美国佛罗里达州举行的二十国集团峰会。 （法新社）
 
@@ -946,31 +982,39 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
-### 俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤
+### 丰益国际拟1346万元 收购摩洛哥合资企业Wilmaco剩余45%股权
 
-*2026-12-25 18:50｜联合早报*
+*2026-12-26 08:36｜胡渊文*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/394bd1467fd164bb79e436116fc4913bd6b5d9cc1d7af1215cb37aeab809620f?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰益国际指出，Wilmaco成为集团的全资子公司后，将能充分利用集团的全球业务网络、行业专长和财务实力，加快业务增长。 （取自丰益国际公司网站）</em></p>
 
-俄罗斯与乌克兰达成的首轮冬季节日停火协议进入最后一天，乌克兰南部扎波罗热地区仍遭多次袭击，造成多人受伤。俄乌双方均称停火协议总体得到遵守，但互指对方违反协议。
+丰益国际 （Wilmar International）拟斥资1亿零693万摩洛哥迪拉姆（约1346万新元），收购摩洛哥合资企业Wilmaco的其余45%股权，进一步拓展集团在摩洛哥的业务。
 
-路透社报道，扎波罗热州州长费多罗夫星期五（12月25日）说，过去24小时，扎波罗热市及周边地区47个居民点共遭516次袭击，造成四人受伤，多处住宅及车辆受损。
+丰益国际星期五（12月25日）发文告说，集团通过全资子公司Wilmar Africa Resources，于星期四（24日）与合作伙伴Cosumar签署协议，以现金收购后者持有的Wilmaco股权。
 
-另一方面，俄方任命的扎波罗热州负责人巴利茨基说，俄方控制地区一名15岁少年在无人机袭击中受伤，另一起针对天然气管道的袭击则被挫败。
+Wilmaco的主要业务包括采购、生产和加工植物油精炼所需的原材料，以及生产、分销和销售特种油脂。文告说，自2025年投产以来，公司业务显著增长，反映摩洛哥工业客户对公司的产品、质量标准和技术能力日益信赖。
 
-俄乌双方星期四启动三轮冬季节日停火安排中的首轮停火，当天未有大规模进攻或袭击的报告。不过，双方仍相互指责对方违反停火协议，莫斯科也拒绝了基辅提出的延长停火要求。
+这项收购是丰益国际与Cosumar集团落实2023年业务分拆协议的最后一步。丰益国际此前已于2023年11月脱售所持的Cosumar股权，并于同年12月收购Cosumar持有的Durrah Advanced Development Company股权。
 
-乌克兰总统泽连斯基星期四说，大部分战线保持平静，但仍有一些平民在俄军对前线地区发动的袭击中丧生。
+Cosumar是摩洛哥主要制糖企业，主要从事甜菜和甘蔗制糖、进口原糖精炼，以及糖产品的包装、分销和出口。公司在卡萨布兰卡证券交易所上市。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa5c75a5824b4d28ea282fc78dd82492893df2a5e8c03d2621a659fbd12e54da?w=1200&ssl=1&quality=75"></div><p align="center"><em>郭孔丰儿子郭孟原 出任丰益国际副营运总监</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉违反烟霾污染法被调查 益资源已向环境局提交文件</em></p>
 
-俄罗斯总统普京同日则说，俄乌双方总体上遵守了停火协议，但仍发生了一些轻微违规事件。
+丰益国际指出，Wilmaco成为集团的全资子公司后，将能充分利用集团的全球业务网络、行业专长和财务实力，加快业务增长。
 
-路透社暂时无法独立核实俄乌双方有关袭击及伤亡情况的说法。
+集团说，这项收购是落实集团在摩洛哥长期工业发展战略的重要一步，也体现集团对当地经济潜力的信心。集团将继续推动Wilmaco的发展，支持摩洛哥食品业和当地工业生产的发展。
 
-標籤：俄乌战争、俄罗斯、乌克兰
+Wilmaco截至今年11月底的非流动资产价值5720万美元（7428万新元）。
+
+丰益国际将以内​​部资源为这项收购融资，预计交易不会对集团截至今年底财年的综合有形资产净值和每股盈利产生重大影响。
+
+交易仍须获得摩洛哥竞争委员会和乌克兰反垄断委员会的批准，并满足其他惯常先决条件。交易完成后，丰益国际将间接持有Wilmaco的全部股权和投票权。
+
+丰益国际股价星期四涨0.71%至2.83元。
+
+標籤：丰益国际、收购、股市
 
 
 ---
@@ -978,7 +1022,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 14:18｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde74fae323080027bd581c3c8549256e351ae70c19b30c161a746fa9aec9f228%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国全国财政工作会议星期四（12月24日）至星期五（25日）在北京召开，财政部长蓝佛安（台上左四）在会上作工作报告。 （中国财政部官网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/de74fae323080027bd581c3c8549256e351ae70c19b30c161a746fa9aec9f228?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国全国财政工作会议星期四（12月24日）至星期五（25日）在北京召开，财政部长蓝佛安（台上左四）在会上作工作报告。 （中国财政部官网）</em></p>
 
 响应中央经济工作会议的精神，中国财政部提出，明年要扩大支出规模，对经济增长形成有力支撑。
 
@@ -990,9 +1034,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 会议要求，2027年重点抓好十方面工作，其中包括大力提振居民消费和民间投资，优化实施财政金融协同促内需政策；抓实化解地方政府隐性债务；兜牢兜实三保”（保基本民生、保工资、保运转）底线，推动基层财政平稳运行；促进高质量充分就业，持续优化教育支出结构，适当提高城乡居民基础养老金和退休人员基本养老金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e423fb45d2d12a68a04e478eb741cace2ef7142751e9057b6252614ac0c7483&q=75"></div><p align="center"><em>中央经济工作会议：明年把扩大内需和就业优先摆在突出位置</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e423fb45d2d12a68a04e478eb741cace2ef7142751e9057b6252614ac0c7483?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央经济工作会议：明年把扩大内需和就业优先摆在突出位置</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc069f9bffcdad2f3ea6f2df222ae13b52c58aa83d447f23d6eb9e3c40582bfdb&q=75"></div><p align="center"><em>中央经济工作会议提稳就业、扩内需、促转型 学者：为二十一大前经济工作定调</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c069f9bffcdad2f3ea6f2df222ae13b52c58aa83d447f23d6eb9e3c40582bfdb?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央经济工作会议提稳就业、扩内需、促转型 学者：为二十一大前经济工作定调</em></p>
 
 会议也提到，要落实党政机关习惯过紧日子要求，将宝贵的财政资金用在刀刃上；持续深化财税体制改革，深化预算制度改革，优化资源配置；进一步提升财会监督质效，全面加强国有资产管理；积极参与全球经济治理，推进高水平对外开放。
 
@@ -1004,7 +1048,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 09:00｜李可爱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6c538d818c4c7b7373b175ee6758516f5c6dc36612cb4de0525cb9e7949a2e1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尽管华尔街普遍看好2027年，若要美国股市再创奇迹，追根究底还是需要企业们真金白银的盈利。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6c538d818c4c7b7373b175ee6758516f5c6dc36612cb4de0525cb9e7949a2e1?w=1200&ssl=1&quality=75"></div><p align="center"><em>尽管华尔街普遍看好2027年，若要美国股市再创奇迹，追根究底还是需要企业们真金白银的盈利。 （法新社）</em></p>
 
 从年初 油价 飙升，到4月美国股市收复 美伊战争 爆发以来的失地，反映大盘走势的标准与普尔500指数重返历史高位，再到11月晶片巨头 英伟达 （Nvidia）风波冲击 科技股 、 美国联邦储备局 重启加息，2026年的美国股市犹如坐过山车，行情跌宕起伏，每个季度都让人们心惊胆跳。
 
@@ -1016,9 +1060,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 第二，是谁在撑住大盘。按吴添福截至12月11日的统计，标普500成份股的股价涨幅中位数为6.16%，但彭博的美股“七巨头”指数却在同期下跌4.38%。标普500是按市值加权，科技巨头的一举一动对该指数的影响会比其他成份股更大，这一定程度掩盖了其他成份股的涨势。科技巨头如何牵动大盘与指数，英伟达就是今年最鲜明的例子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9237892c5d81bcd0326b2ddb94dfd21d9895eb18adefd97a6b0404dd2a5ca6b&q=75"></div><p align="center"><em>华尔街预测标普500指数明年还能再涨13%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9237892c5d81bcd0326b2ddb94dfd21d9895eb18adefd97a6b0404dd2a5ca6b?w=1200&ssl=1&quality=75"></div><p align="center"><em>华尔街预测标普500指数明年还能再涨13%</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952&q=75"></div><p align="center"><em>更多策略师大幅下调美股明年底目标位 标普500指数最低7000点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952?w=1200&ssl=1&quality=75"></div><p align="center"><em>更多策略师大幅下调美股明年底目标位 标普500指数最低7000点</em></p>
 
 每年年尾华尔街所说的“圣诞老人涨势”（Santa Rally），也就是12月最后五个交易日和开年首两个交易日，投资者有什么可期待的？摩根大通曾统计，1967年至2025年的59个观察期中，标普500有42次上涨，约占七成，平均涨1.15%。按开年实际利率变化划分，开年利率上升的情况下，指数平均起0.28%，利率下降的情况则是平均走高2.01%。
 
@@ -1028,11 +1072,11 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 不过陈希扬认为，部分坏消息已经逐步反映在目前的股价了。但他对过快加仓仍持谨慎态度，比较倾向在回调时逐步增持。至于会不会出现“圣诞老人涨势”，他说：“AI巨额投资和利率上升的忧虑还在困扰市场。此外，‘恐惧与贪婪情绪’也显示市场正处在极度恐惧状态。12月最直接的催化剂可能来自原油价格回落。这有望缓解市场对通胀的担忧，进而减弱进一步加息的势头。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e8d675eb543c9e2ac48cc0bc0613f23b38dd3e9455d059aa5c8804593fb65da&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e8d675eb543c9e2ac48cc0bc0613f23b38dd3e9455d059aa5c8804593fb65da?w=1200&ssl=1&quality=75"></div>
 
 也有分析师在社交平台上举出支持“圣诞老人涨势”的理由，11月急跌已压低部分科技股估值，若美债收益率回落，资金可能回补之前减持的股票，小型股和其他行业也有机会接力。他们也承认逆风很可能来自通胀。物价仍高，就业增长却偏弱，美联储在控制通胀和维持就业间的取舍更难。再加上圣诞假期期间交易通常偏淡，任何涨势也容易被卖盘打断。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc7a30232952944d332d68ef895395825f84f1e7dbb9ab115c100b3231e5fbc1&q=75"></div><p align="center"><em>展望2027年，华尔街主要金融机构对美市的看法仍指向上涨。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc7a30232952944d332d68ef895395825f84f1e7dbb9ab115c100b3231e5fbc1?w=1200&ssl=1&quality=75"></div><p align="center"><em>展望2027年，华尔街主要金融机构对美市的看法仍指向上涨。（法新社）</em></p>
 
 展望2027年，华尔街主要金融机构对美市的看法仍指向上涨。美国银行预计，标普500指数在明年底将达到7800点，富国银行看好8200点。高盛和摩根士丹利则看8700点。不过，摩根大通和杰富瑞分别在本月中旬，下调了原本的预测。摩根大通把2027年底的目标从原本的8200点下调至7700点；杰富瑞则从9000点下调至8200点。理由包括货币政策和地缘局势的不确定性。
 
@@ -1052,13 +1096,13 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 板块间表现的差异也可能比指数涨跌更明显。陈希扬认为，高利率若持续，美国金融股得面对融资成本和潜在的信用风险，财富管理和投资银行业务收费也可能承压。对于贵金属，他则审慎乐观，认为它们可对冲通胀和地缘风险。若美联储在下半年转趋温和，这板块有望受惠。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc22307d881051ce77a0faef3b3f128f4d3d234791706263db950a6ca954e433b&q=75"></div><p align="center"><em>从辞职到复职，英伟达首席执行官黄仁勋的去留牵动华尔街，也成了全球茶余饭后的话题。英伟达这场一波三折的风波，为2026年美股添了一个颇具色彩的结尾。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c22307d881051ce77a0faef3b3f128f4d3d234791706263db950a6ca954e433b?w=1200&ssl=1&quality=75"></div><p align="center"><em>从辞职到复职，英伟达首席执行官黄仁勋的去留牵动华尔街，也成了全球茶余饭后的话题。英伟达这场一波三折的风波，为2026年美股添了一个颇具色彩的结尾。（路透社）</em></p>
 
 在与2026年说再见之前，少不了谈到这年最令人“难忘”、闹得热烘烘的 英伟达事件 。吴添福说：“从 黄仁勋 辞职消息公布前的收盘算起，到11月20日，股价下跌将近28%。黄仁勋11月23日复职引发急涨，公司治理问题却继续受到关注。英伟达12月4日延迟提交季度报告，后来又披露财务报告内部控制存在重大缺陷。整个事件还在演变中，绝对牵动人心。”
 
 这场风波也让许多投资者重新审视企业的接班安排。涂骏祥就说，它暴露了AI投资中容易被忽略的关键人物风险。“技术领先或许足以支撑较高的估值，但投资者也该问，这部分的溢价有多少是来自对掌舵人的信任？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F811f165ac65fbd8c5fa225c6c68df7af91db65df7673df081bed8bc3c3b7ee7c&q=75"></div><p align="center"><em>今年12月2日，纽约证券交易所大厅内展示着股神巴菲特的照片。这位美国亿万富翁曾将一家濒临倒闭的新英格兰纺织厂发展成为今天的伯克希尔哈撒韦公司，并跻身史上最成功的投资者之列。巴菲特在今年12月1日去世，享年96岁。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/811f165ac65fbd8c5fa225c6c68df7af91db65df7673df081bed8bc3c3b7ee7c?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年12月2日，纽约证券交易所大厅内展示着股神巴菲特的照片。这位美国亿万富翁曾将一家濒临倒闭的新英格兰纺织厂发展成为今天的伯克希尔哈撒韦公司，并跻身史上最成功的投资者之列。巴菲特在今年12月1日去世，享年96岁。（法新社）</em></p>
 
 吴添福同样把接班安排列为明年的观察重点。他举例，英伟达在黄仁勋辞职后由财务总监暂代，才启动物色继任者的程序。相比之下，伯克希尔哈撒韦（Berkshire Hathaway）在掌管人，也就是一代股神 巴菲特 （Warren Buffett）在12月逝世之前的11个月，就已将首席执行官一职交给阿贝尔（Greg Abel）。
 
@@ -1074,7 +1118,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-25 07:00｜王阳发*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F850562dfa567f86f7143846b6ac376681ce70f9b7515186e344bc096684b35b7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>卢特拉指出，新加坡凭借优越的地理位置、成熟完善的金融市场、广泛的协定网络、稳定的监管框架，以及作为进入东南亚市场门户的优势，长期以来一直吸引着印度企业。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/850562dfa567f86f7143846b6ac376681ce70f9b7515186e344bc096684b35b7?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢特拉指出，新加坡凭借优越的地理位置、成熟完善的金融市场、广泛的协定网络、稳定的监管框架，以及作为进入东南亚市场门户的优势，长期以来一直吸引着印度企业。 （档案照片）</em></p>
 
 2025至2026财年， 印度 企业的海外投资承诺额创下历史新高， 新加坡 则继续是印度企业的首选 投资 目的地。
 
@@ -1086,9 +1130,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 卢特拉指出，新加坡凭借优越的地理位置、成熟完善的金融市场、广泛的协定网络、稳定的监管框架，以及作为进入东南亚市场门户的优势，长期以来一直吸引着印度企业。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bb8e994a5de9270cbd5f0e2179a94090dd47c27f520738bd095695ac6a62940&q=75"></div><p align="center"><em>消息：获GIC支持的印度班丹金融服务探讨2027年上市</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bb8e994a5de9270cbd5f0e2179a94090dd47c27f520738bd095695ac6a62940?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：获GIC支持的印度班丹金融服务探讨2027年上市</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6156b2618b77185b662cd6d3e02c3a5b2e393ff792026c2694cb04ee1f110f6c&q=75"></div><p align="center"><em>丰树产业浦那甲级办公楼落成 进一步扩大在印度足迹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6156b2618b77185b662cd6d3e02c3a5b2e393ff792026c2694cb04ee1f110f6c?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰树产业浦那甲级办公楼落成 进一步扩大在印度足迹</em></p>
 
 尽管新加坡持续吸引着印度资本，但印度古吉拉特国际金融科技城（GIFT City）也正逐渐成为另一个选择，为那些希望在印度境内管理国际金融活动的印度企业提供了新的路径。
 
@@ -1112,7 +1156,7 @@ GIFT City的发展，并不一定意味着印度企业会放弃新加坡等成�
 
 *2026-12-25 07:00｜萧维旸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06e54da9319d502e9167b5033b0c371bfccdbd27cfea583d7a6ae677e9a8bbcb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>分析师预计明年私宅价格将稳定增长，全年增幅介于2%至4%。在收入稳步增长的背景下，更多组屋屋主有能力升级至私宅，这趋势将支撑房价。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06e54da9319d502e9167b5033b0c371bfccdbd27cfea583d7a6ae677e9a8bbcb?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析师预计明年私宅价格将稳定增长，全年增幅介于2%至4%。在收入稳步增长的背景下，更多组屋屋主有能力升级至私宅，这趋势将支撑房价。 （档案照片）</em></p>
 
 考虑到明年 私宅 价格预计会继续稳步上涨，华侨集团研究认为，本地房地产板块的估值和收入可望获得支撑，因此给予四家公司“买入”评级。
 
@@ -1124,9 +1168,9 @@ GIFT City的发展，并不一定意味着印度企业会放弃新加坡等成�
 
 对于凯德投资和城市发展，分析师则分别给予公允价3.47元和10.35元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7&q=75"></div><p align="center"><em>忧通胀利率与经济放缓 房地产业者看淡下来半年市场</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7?w=1200&ssl=1&quality=75"></div><p align="center"><em>忧通胀利率与经济放缓 房地产业者看淡下来半年市场</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb77acf63a4db6ea544bd23126476a1776104e3e816d3a54ba4773eb6d5522b0&q=75"></div><p align="center"><em>住宅销售强劲推升房地产股 有发展商股价今年涨逾80%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb77acf63a4db6ea544bd23126476a1776104e3e816d3a54ba4773eb6d5522b0?w=1200&ssl=1&quality=75"></div><p align="center"><em>住宅销售强劲推升房地产股 有发展商股价今年涨逾80%</em></p>
 
 同时，分析师也提到，在通胀高企和利率走高的夹击下，今年 房地产股 的表现比整体市场逊色。今年至12月22日，富时房地产控股与发展指数（FTSE ST All-Share Real Estate Investment and Services Index）的总回报率仅微升0.1%；相比之下，新加坡海峡时报指数的总回报率达到7.2%。
 
@@ -1144,7 +1188,7 @@ GIFT City的发展，并不一定意味着印度企业会放弃新加坡等成�
 
 *2026-12-25 05:00｜罗美琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在新加坡交易所挂牌的交易所挂牌基金（ETF）数量在12月达67只。今年前11个月的交易额达111亿5000万元，已经超过2025年73亿元交易额53％。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>在新加坡交易所挂牌的交易所挂牌基金（ETF）数量在12月达67只。今年前11个月的交易额达111亿5000万元，已经超过2025年73亿元交易额53％。 （档案照片）</em></p>
 
 在 新加坡交易所 挂牌的交易所 挂牌基金 （ETF）的数量12月达67只，今年前11个月的交易额达111亿5000万元，已远超过2025年73亿元交易额。
 
@@ -1156,9 +1200,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 此外，截至12月21日，新交所上市的ETF所管理的资产规模增加4.4％，从180亿增加至187亿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F353f026186572519d6f3b915b84e975fb0bc68a2a7305e3d8a4c3c286b067ffa&q=75"></div><p align="center"><em>奕丰集团新交所推两只中国科技ETF 聚焦半导体与机器人</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/353f026186572519d6f3b915b84e975fb0bc68a2a7305e3d8a4c3c286b067ffa?w=1200&ssl=1&quality=75"></div><p align="center"><em>奕丰集团新交所推两只中国科技ETF 聚焦半导体与机器人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d7cd6cd40612bed79266430980aac6de540b7cb6c30a94eb117308cb6a0feb9&q=75"></div><p align="center"><em>新交所探讨扩大ETF产品阵容 或推出单一股票ETF</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d7cd6cd40612bed79266430980aac6de540b7cb6c30a94eb117308cb6a0feb9?w=1200&ssl=1&quality=75"></div><p align="center"><em>新交所探讨扩大ETF产品阵容 或推出单一股票ETF</em></p>
 
 报告指，本地股市三只银行股的信贷需求、净利息收益率、资产质量和资本分配，将影响盈利与股东回报。对于更广泛的市场而言，人工智能相关投资的持续增长、企业盈利能力的增强，以及财富和资本持续流入新加坡，仍然对前景具有重要意义。
 
@@ -1178,7 +1222,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 22:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a385cf891cf21abf44ecd2c2f11c25c879d95e85fbf58a9f7f323a303171ee4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>路透社报道，在截至12月23日的一周内，新加坡这个亚洲主要燃料贸易枢纽的岸上石油产品库存总量为4316万桶，而前一周为4364万桶。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a385cf891cf21abf44ecd2c2f11c25c879d95e85fbf58a9f7f323a303171ee4?w=1200&ssl=1&quality=75"></div><p align="center"><em>路透社报道，在截至12月23日的一周内，新加坡这个亚洲主要燃料贸易枢纽的岸上石油产品库存总量为4316万桶，而前一周为4364万桶。 （档案照片）</em></p>
 
 新加坡企业发展局 （Enterprise Singapore）星期四（12月24日）发布的数据显示，新加坡 石油 产品库存本周环比基本持平。
 
@@ -1190,9 +1234,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 尽管柴油（diesel）和航空燃油（jet fuel）的净出口量有所增加，但中馏分油库存进一步增长，达到956万桶，创下两个多月以来的新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F670fd09d1978a2ba871a986140b4907a8390af8bfaae65b74c062a8db89fc773&q=75"></div><p align="center"><em>中东供应回升 分析料2027年油市明显过剩</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/670fd09d1978a2ba871a986140b4907a8390af8bfaae65b74c062a8db89fc773?w=1200&ssl=1&quality=75"></div><p align="center"><em>中东供应回升 分析料2027年油市明显过剩</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F252115e5f475d221ce3f32b815a8e9552e46c4b48076e360a53cf2e836e1e88f&q=75"></div><p align="center"><em>悉看大势：炼油石化业暖流回涌 启航向远方还须减碳</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/252115e5f475d221ce3f32b815a8e9552e46c4b48076e360a53cf2e836e1e88f?w=1200&ssl=1&quality=75"></div><p align="center"><em>悉看大势：炼油石化业暖流回涌 启航向远方还须减碳</em></p>
 
 柴油和轻柴油（gasoil）的净出口量环比增长近64%，与此同时，进口总量也环比增长了67%。出口量环比增长65%，其中流向印度尼西亚和马来西亚的货量最大。进口主要来自文莱、中国、韩国和俄罗斯。受出口供应增加影响，来自东北亚的进口量有所上升。
 
@@ -1216,7 +1260,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 在凯利板挂牌、自去年4月1日起停牌的中云集团（SinoCloud，前称信天集团），会在12月30日早上9时正式除牌。同时，由于财务状况恶化，且未获股东或第三方支持，集团无法向股东提供现金退出要约（cash exit offer）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75"></div>
 
 除牌后，中云集团将成为在百慕大注册的非上市公司，不再受凯利板条例约束，股份流动性极为有限。 （档案照片）
 
@@ -1236,7 +1280,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 19:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6f0cd684805b2ceb715281e73e03a1aa7dba2d21041cfa912cd7f0026928c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>银行也提醒客户在选购年终礼品时务必保持警惕。黑客或许正试图利用假期这一时机发动攻击，而人工智能技术的介入则进一步增强了这些攻击的破坏力。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef6f0cd684805b2ceb715281e73e03a1aa7dba2d21041cfa912cd7f0026928c9?w=1200&ssl=1&quality=75"></div><p align="center"><em>银行也提醒客户在选购年终礼品时务必保持警惕。黑客或许正试图利用假期这一时机发动攻击，而人工智能技术的介入则进一步增强了这些攻击的破坏力。 （路透社档案照片）</em></p>
 
 对于亚太地区许多 银行 的 网络安全 团队而言，这个节日假期恐怕难以轻松度过。
 
@@ -1248,9 +1292,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 香港监管机构已指示各银行在假期期间保持高度警惕，并确保有充足的人员在岗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7&q=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7?w=1200&ssl=1&quality=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4db9f0b54be5fc0b0711920bc7fa153d79ced41d75605cadbe0c6de892655135&q=75"></div><p align="center"><em>凯德星系统遭入侵 部分用户积分被盗用换礼券</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4db9f0b54be5fc0b0711920bc7fa153d79ced41d75605cadbe0c6de892655135?w=1200&ssl=1&quality=75"></div><p align="center"><em>凯德星系统遭入侵 部分用户积分被盗用换礼券</em></p>
 
 据知情人士星期四透露，鉴于业务中断和数据泄露的风险上升，印度金融机构正寻求扩大网络保险的覆盖范围，以应对潜在损失。
 
@@ -1268,7 +1312,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 自2020年12月7日起停牌的中华食品工业（Sino Grandness Food Industry Group），因未能满足多项合规和复牌要求，面临在今年底除牌的风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c91d772b09d93772f7ad06295d9808c9bf41a61b6b455acf53d291210c48bcd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c91d772b09d93772f7ad06295d9808c9bf41a61b6b455acf53d291210c48bcd?w=1200&ssl=1&quality=75"></div>
 
 据新加坡交易所此前的规定，若中华食品工业无法在今年底前，补齐2024至2026财政年的财务报告、解决未偿还债务，以及提交可信的复牌方案，新交所有权将公司除牌。 （档案照片）
 
@@ -1283,32 +1327,6 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 此外，公司也说，债权人Soleado控股已重申，愿意将剩余债务转换为中华食品工业股份，但希望后者先恢复交易。
 
 標籤：新加坡交易所、除牌、停牌
-
-
----
-### 中国前11个月全行业对外直接投资1.04万亿人民币
-
-*2026-12-24 18:41｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa787687de52fee2e12b974eef01c7bd43757692d3f8262445babfcc5124b45f2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年以来，中国企业的海外投资步伐明显放缓，前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%。图为在印度尼西亚南苏门答腊省巨港市拍摄的巨港垃圾焚烧发电项目，这是由中国企业投资建设的印尼首个垃圾焚烧发电项目，在12月7日正式投入运营。 （新华社）</em></p>
-
-（北京综合讯）今年前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%，以美元计为1528亿4000万美元（1986亿2700万新元），下降3.4%。
-
-据人民财讯报道，中国国家商务部及外汇局公布的统计数据也显示，今年1月至11月，中国境内投资者共对全球149个国家和地区的1万零314家境外企业进行非金融类直接投资，累计投资8342亿6000万元人民币，同比下降11.7%，以美元计为1221亿5000万美元，下降7.5%。
-
-今年以来，中国企业的海外投资步伐明显放缓。2025年，中国对外直接投资达2135亿8000万美元，较2024年的1922亿美元同比增长11.1%，写下历史新高，也让中国重返全球第二大对外投资国行列。
-
-安永中国海外投资业务部全球主管、“一带一路”主管周昭媚在报告中说，今年第三季，受利率升高及地缘政治持续不稳定等因素影响，中国非金融类对外直接投资及海外并购动能均减弱，海外投资节奏放缓。
-
-报告称，今年前三季中企宣布的海外并购总额为251亿美元，同比下降14%，第三季并购金额环比大幅下降36%。中企宣布的交易数量为262宗，同比下降15%，交易活跃度进一步降低。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4c48bb861b8e4f9293d65c0e1a3d8fe2f0be34ff4870f119b87d352e6b41ec&q=75"></div><p align="center"><em>余虹：中国“一带一路”倡议日益走向公私营多元合作</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7407952731fe345db2a4fd6a5cbcd045e0edf36f01dd9fb8cc61de1b73768e66&q=75"></div><p align="center"><em>中国社科院报告：中企投资拉美中东等地区风险较高</em></p>
-
-按并购金额计，采矿与金属业是前三季中企海外投资的最热门行业，并购金额同比大涨94%，主要涉及煤炭、有机硅、铝、铜锂、黄金等多类矿产，显示中企持续加强矿产资源布局。
-
-標籤：投资、中国企业、财经看点
 
 
 ---
@@ -2518,11 +2536,31 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
+### 卢秀燕证实获AIT处长谷立言邀请访美
+
+*2026-12-25 17:38｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e9b1465eece1dbb2c37f5c788f41d68332b6bec0c7bb0f413d860518f095180%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+刚卸任台中市长的卢秀燕（图）证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。 （自由时报）
+
+刚卸任台中市长的卢秀燕证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。她说，卸任后的行程仍待规划，是否访美将视情况而定。
+
+综合台湾《联合报》和中时新闻网报道，卢秀燕星期五（12月25日）卸任台中市长。谷立言四天前到访，感谢她任内的付出，卢秀燕也表达继续合作的意愿。这次会面引发外界关注卢秀燕是否会在2028年台湾总统选举前再次访美。
+
+卢秀燕星期五被问及此事时说，谷立言确实提出访美邀约。她卸任前一直忙于市政，接下来的行程还要再安排。她感谢谷立言的邀请，并称有消息会再对外说明。
+
+卢秀燕今年3月曾访问美国东西岸，拜访美国国会、智库及AIT华盛顿总部，就对美军购、美国对台关税、人工智能（AI）和无人机等议题交换意见。她形容那次访问的成果“超乎预期”。
+
+標籤：卢秀燕、台湾、美国
+
+
+---
 ### 印度放宽中国等邻国赴印投资申报要求
 
 *2026-12-25 17:38｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 印度放宽中国等邻国赴印投资的信息披露要求，并加快审查重点领域的部分投资申请，以吸引外资、提振本土制造业。
 
@@ -2554,7 +2592,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 据大风新闻此前报道，有网民星期三（12月23日）发布视频称，贵州省纳雍县指鬃岭镇海雍村的路底下，被扔了几头死猪。视频里能看到整条死猪，还有一些内脏器官。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba3da32506028b1ff4ef92985a89ec8ad30382743683a0b5c22f9f69fe94ee25&q=75"></div><p align="center"><em>黑龙江提级调查病猪案 60人被采取强制措施 15人被批捕</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ba3da32506028b1ff4ef92985a89ec8ad30382743683a0b5c22f9f69fe94ee25?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑龙江提级调查病猪案 60人被采取强制措施 15人被批捕</em></p>
 
 视频拍摄者称，这是在海雍村到巴雍收费站之间的路下面拍摄的，扔了有好几天了，一直没人处理，“距离大路就几米的距离，站在路上就能看着，散发着浓烈的臭味，都不敢接近”。
 
@@ -2566,7 +2604,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 16:46｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 针对有患者在院内作电脑断层扫描（CT）跌落后身亡，中国广东医科大学附属医院称，设专项组配合调查，涉事技师暂停工作。
 
@@ -2592,7 +2630,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 16:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 中国官媒央视指日本在幕后推动菲律宾兴建多处纪念二战时期“神风特攻队”的设施，日本民间组织也多次赴菲律宾举办“慰灵祭”。中国外交部批评日本企图借悼念战死者之名美化侵略历史，为“再军事化”开道。
 
@@ -2648,7 +2686,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 特朗普星期四（12月24日）说，他将在“未来两周内”决定是否有必要对古巴采取军事行动。此前有媒体报道，特朗普政府考虑在年底前动武。法新社指出，特朗普的最新表态暗示，美国可能不会在年内采取军事行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413&q=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=1200&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
@@ -2676,7 +2714,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 特朗普星期四（12月24日）接受美国全国广播公司（NBC）电话采访时称，尽管上述法案可能会带来很多麻烦，但“我还是会签署它”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0&q=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
 
 中国驻美大使馆随即发出警告，称若美方不停止推进相关立法，中方将采取坚决反制措施。路透社此前也披露，若法案生效，北京正评估扩大稀土出口管制，甚至全面禁止出口的可能性。
 
@@ -2688,7 +2726,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 15:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b?w=1200&ssl=1&quality=75"></div><p align="center"><em>台湾亲绿媒体最新民调显示，在2028年总统选举的五组假设对决中，台湾总统赖清德的支持度均领先国民党人选。图为赖清德今年11月28日在民进党位于台北的中央党部举行的记者会上发言。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed86013e4a0714baa04120d9422d560f4b59e1edb7562441e7c2285428a4dc4b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾亲绿媒体最新民调显示，在2028年总统选举的五组假设对决中，台湾总统赖清德的支持度均领先国民党人选。图为赖清德今年11月28日在民进党位于台北的中央党部举行的记者会上发言。 （路透社）</em></p>
 
 台湾亲绿媒体最新民调显示，在2028年总统选举的五组假设对决中，台湾总统赖清德的支持度均领先国民党人选，其中台北市长蒋万安与赖清德的差距最小，为6.6个百分点。不过，在20至29岁受访者中，五名蓝营人选有四人在各自的对决中领先，蒋万安和新北市前市长侯友宜的支持度均超过五成。
 
@@ -2812,9 +2850,9 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 据路透社报道，美国总统特朗普星期四（12月24日）表明，将签署进一步限制中国获取美国先进AI晶片的法案。北京此前已警告将采取反制措施，引发市场对中美贸易摩擦再度升级的担忧。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe8422a9889f88e3d38d67aa3feeef41c199af87fa3bcbf0ed291565be49e14d0&q=75"></div><p align="center"><em>特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</em></p>
 
 中国华泰证券在研报中指出，美国进一步收紧对华先进晶片及晶片制造设备出口管制，可能推高中国的算力使用成本，并制约中国晶片产能扩张。
 
@@ -2846,7 +2884,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 卢秀燕强调，守护蓝天是她不会放下的承诺。她说，虽然已经卸任，但只要有需要，“我愿意继续为台中、为台湾的蓝天，尽一份心力。任何能让台中好、台湾好的事，我都愿意全力以赴！”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e&q=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e?w=1200&ssl=1&quality=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2502559c5fc7a6216488dba252475fe63ff0351d067114f2dc5e905c4b026b99&q=75"></div><p align="center"><em>下午察：“燕子”挂帅2028年挑战赖清德？</em></p>
 
@@ -2866,45 +2904,31 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
-### 《环球时报》：前军官闯使馆获轻判让人想起战前日本
+### 俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤
 
-*2026-12-25 13:06｜联合早报*
+*2026-12-25 18:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc15ed8ea40e936db0c63fb1f54917b6e47898ae48a10a82cbb0bd823f59d8cb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年3月持刀翻墙闯入中国驻日大使馆的日本前陆上自卫队军官村田晃大，12月24日被判监一年半，缓刑四年。图为事发隔天（3月25日），一名日本警员在位于东京的中国驻日大使馆外站岗。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
 
-日本前自卫队军官持刀闯入中国驻日大使馆被判缓刑后，中国官媒《环球时报》发表社评，批评日本政治和司法受到右翼思潮影响，并将日本当前的社会氛围与二战前军国主义盛行时期相提并论。
+俄罗斯与乌克兰达成的首轮冬季节日停火协议进入最后一天，乌克兰南部扎波罗热地区仍遭多次袭击，造成多人受伤。俄乌双方均称停火协议总体得到遵守，但互指对方违反协议。
 
-《环球时报》星期五（12月25日）发表题为《闯馆凶犯被轻判，让人想起二战前日本》的社评，指东京地方法院的判决进一步撕下日本所谓“和平国家”的假面。
+路透社报道，扎波罗热州州长费多罗夫星期五（12月25日）说，过去24小时，扎波罗热市及周边地区47个居民点共遭516次袭击，造成四人受伤，多处住宅及车辆受损。
 
-社评写道：“能否把村田晃大关进监狱，相当程度检验着日本将军国主义这头野兽关进牢笼的意愿。现在，答案非常清晰了。”
+另一方面，俄方任命的扎波罗热州负责人巴利茨基说，俄方控制地区一名15岁少年在无人机袭击中受伤，另一起针对天然气管道的袭击则被挫败。
 
-东京地方法院星期四（12月24日）裁定，日本陆上自卫队前军官村田晃大非法侵入建筑物、违反《枪刀法》及恐吓等罪名成立，判处他18个月监禁，缓刑四年，缓刑期间接受保护观察。
+俄乌双方星期四启动三轮冬季节日停火安排中的首轮停火，当天未有大规模进攻或袭击的报告。不过，双方仍相互指责对方违反停火协议，莫斯科也拒绝了基辅提出的延长停火要求。
 
-现年24岁的村田晃大今年3月23日从宫崎县出发前往东京，隔天携带一把刀刃长约18公分的菜刀，翻墙闯入中国驻日大使馆，并威胁杀害使馆人员。案发时仍是现役军官的村田，今年8月被自卫队开除。
+乌克兰总统泽连斯基星期四说，大部分战线保持平静，但仍有一些平民在俄军对前线地区发动的袭击中丧生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97c5ffa1281f7f547e66df634d085aa3e5b9abc42e50558ab7d45dd244b81634&q=75"></div><p align="center"><em>持刀闯中国驻日使馆前军官被判监一年半缓刑四年 中国外交部批判决避重就轻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3&q=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
 
-综合日本时事通信社和富士新闻网报道，主审法官福岛直之指出，村田企图通过上述行径迫使中国政府改变对日外交立场，想法“自以为是”，他的行为也威胁到作为外交关系基础的使馆及工作人员的安全。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716&q=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
 
-不过，法院考虑到村田犯案时受到抗抑郁药物影响，目前病情已缓解，且表现出悔意，因此判处缓刑。
+俄罗斯总统普京同日则说，俄乌双方总体上遵守了停火协议，但仍发生了一些轻微违规事件。
 
-《环球时报》社评则批评，日方无视事件的外交属性和危险程度，套用国内普通刑事初犯的“从轻模板”，是对《维也纳外交关系公约》原则的严重破坏，也是对暴力威胁外交人员行为的变相纵容。
+路透社暂时无法独立核实俄乌双方有关袭击及伤亡情况的说法。
 
-社评认为，事件暴露出日本自卫队内部管理和教育存在严重问题，也是日本右翼主导的教育体系与政治氛围长期影响下的结果。
-
-社评称，“右翼思潮已成功污染日本政治与司法生态”，主流社会舆论也缺乏应有的谴责和反思。这种集体性的沉默与纵容，“更不禁让人联想起‘二二六’兵变时，日本社会肃杀的军国主义氛围”。
-
-1936年2月26日，一批受激进民族主义思想影响的日本陆军青年军官率领约1400名士兵在东京发动兵变，刺杀多名政府高官，并占领首相官邸等重要设施，企图以武力改造日本政治体制，史称“二二六事件”。
-
-兵变在三天后被镇压，参与策划和发动兵变的17名现役及退役军官随后被判处死刑。但日本军部此后在政治上的影响力进一步扩大，文官政府制约军方的能力日益削弱。
-
-不过，与此次闯馆案不同，“二二六事件”是大批现役军人参与的有组织军事政变。《环球时报》社评并未进一步比较两个时期日本政治和社会环境的异同。
-
-社评还称，闯馆事件的更大背景是，日本近期修订安保三文件、大幅提高防卫预算及发展远程攻击能力等。日本和平宪法第九条的实质约束正逐步被掏空，日本正在回到战前的危险局面，“甚至主动挑起冲突，恐怕已经不只是一个苗头了”。
-
-中国外交部发言人郭嘉昆星期四在例行记者会上表明，中方对判决强烈不满，已向日方提出严正交涉，并批评日方判决“避重就轻、敷衍了事，是在姑息纵容此类极端思想和暴力行径”。
-
-標籤：日本、中国、中日关系、环球时报
+標籤：俄乌战争、俄罗斯、乌克兰
 
 
 ---
@@ -2912,7 +2936,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 18:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06?w=1200&ssl=1&quality=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
 
 作为全球最繁忙的大都市之一，英国首都伦敦每逢圣诞节便仿佛按下暂停键，地铁、巴士和铁路全面停运，大部分商店关门歇业。这个独特传统既源于英国的宗教文化，也反映了民众对休息时间和家庭生活的重视。
 
@@ -2926,7 +2950,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9&q=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
 
 伦敦圣诞节停摆的传统并非自古就有。当地地铁和铁路运营商从上世纪六七十年代起逐步取消圣诞节服务，并利用假期开展大型维修工程。英国2004年通过立法，禁止大型商店在圣诞节营业。
 
@@ -2946,7 +2970,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 17:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
 
 美国总统特朗普说，他将在未来两周评估是否有必要对古巴采取军事行动，并强调美国绝不允许古巴拥有可能威胁美国安全的进攻性武器。
 
@@ -2958,9 +2982,9 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 古巴总统府星期四在社交媒体平台X发布照片，显示总统迪亚斯-卡内尔身穿军装，在首都哈瓦那听取安全事务简报。迪亚斯-卡内尔说，古巴已达到高度战备状态，但仍须进一步加强防御准备。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413?w=1200&ssl=1&quality=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdf53a0bd513449db621f8524e810371f6149079a0a9d085ed048813dbec4413&q=75"></div><p align="center"><em>美军在古巴附近举行军演 美古紧张局势升温</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
 
 美国今年初推翻委内瑞拉总统马杜罗的政权后，加大对古巴的施压力度，先后切断委内瑞拉对古巴的燃料供应，并扩大对古巴政府的经济制裁，导致古巴陷入严重的能源及民生危机，药品、食品等基本物资供应紧张。
 
@@ -2976,7 +3000,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 16:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442e3e41b16f20e7f0e21ea06df7ad6724a8e114223af4b56089cfda1cce84a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日，一名装扮成圣诞树的男子走在美国纽约街头。如今充满节庆气氛的圣诞节，直到1870年才正式成为美国联邦假日。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F442e3e41b16f20e7f0e21ea06df7ad6724a8e114223af4b56089cfda1cce84a1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，一名装扮成圣诞树的男子走在美国纽约街头。如今充满节庆气氛的圣诞节，直到1870年才正式成为美国联邦假日。 （法新社）</em></p>
 
 圣诞节如今是美国最重要的节日之一，但在美国殖民时期，庆祝圣诞节一度属于违法行为。17世纪，清教徒主导的马萨诸塞湾殖民地以宗教信仰和社会秩序为由，禁止民众庆祝圣诞节长达22年。
 
@@ -2990,7 +3014,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c09bb74c1fc12834bc5c07f78f6844e55b706eaec527fcc817d79787beefbcdb?w=1200&ssl=1&quality=75"></div><p align="center"><em>物价上涨催生节俭风 日本圣诞蛋糕也从简</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc09bb74c1fc12834bc5c07f78f6844e55b706eaec527fcc817d79787beefbcdb&q=75"></div><p align="center"><em>物价上涨催生节俭风 日本圣诞蛋糕也从简</em></p>
 
 美国米勒斯维尔大学历史学荣休教授布雷默（Francis Bremer）指出，清教徒反对的主要是圣诞庆典中的世俗放纵行为，而马萨诸塞湾殖民地是当时新英格兰地区唯一正式颁布圣诞禁令的清教徒殖民地。
 
@@ -3010,7 +3034,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 15:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae6429311f847ca5ee3dbbf667db577de0d8524449f48f56d7de05ea2101f59f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae6429311f847ca5ee3dbbf667db577de0d8524449f48f56d7de05ea2101f59f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本当局正在调查黑客访问了哪些数据，以及有多少人受到影响，计划在查清情况后于明年1月恢复服务。 （路透社）
 
@@ -3032,7 +3056,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 15:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/81cd3582fa8c8d26d9fc6e8fd948390a56fbb889e121a6c08ce10744b808c2b6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F81cd3582fa8c8d26d9fc6e8fd948390a56fbb889e121a6c08ce10744b808c2b6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 韩国关税厅披露，旅客在线申报系统疑遭网攻后，可能外泄的信息包括姓名、出生日期、随行家属人数及机组成员身份。图为11月25日，旅客在首尔明洞商圈摊位前驻足。 （法新社档案照片）
 
@@ -3054,7 +3078,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 美国科技富豪马斯克星期四（12月24日）在X平台转发日本人口帖文，称日本死亡人数约为出生人数的两倍，日本正在走向衰亡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/69b761b91fa51c72d68fedd46686402169f7047bd004f867d760432c7e526548?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F69b761b91fa51c72d68fedd46686402169f7047bd004f867d760432c7e526548%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 育有14名子女的马斯克星期四再谈人口危机，直言日本正走向衰亡。 （法新社档案照片）
 
@@ -3076,7 +3100,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 14:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8816ffe95d3dd1561810347c1c06e53ab45c591b3294843ef3b3fdea07ad0e30?w=1200&ssl=1&quality=75"></div><p align="center"><em>最新民调显示，MAGA阵营对AI态度呈拉锯状态，挺用者微弱领先，非MAGA特朗普选民则更排斥。图为10月7日，美国总统特朗普（中）在得克萨斯州圣安东尼奥出席中期选举造势集会。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8816ffe95d3dd1561810347c1c06e53ab45c591b3294843ef3b3fdea07ad0e30%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>最新民调显示，MAGA阵营对AI态度呈拉锯状态，挺用者微弱领先，非MAGA特朗普选民则更排斥。图为10月7日，美国总统特朗普（中）在得克萨斯州圣安东尼奥出席中期选举造势集会。 （路透社档案照片）</em></p>
 
 最新民调显示，2028年美国总统大选前，选民对人工智能（AI）态度审慎，更倾向支持从未用过AI的候选人，为准备在新一年布局的潜在参选人敲响警钟。
 
@@ -3088,9 +3112,9 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 曾谈及个人使用AI的潜在人选首当其冲，包括即将卸任的加州州长纽森、副总统万斯、离任在即的佛州州长德桑蒂斯与硅谷选区联邦众议员康纳。唯独万斯在共和党初选中或留有一线余地。在特朗普阵营内部，自认属“ 让美国再次伟大 ”（MAGA）的选民对AI态度拉锯，非MAGA群体则更排斥。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c761138110c931e30f58f521f4c68ca95b04aa942e798c965757a3985069b13?w=1200&ssl=1&quality=75"></div><p align="center"><em>万斯保守派集会遭嘘 2028选情受考验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c761138110c931e30f58f521f4c68ca95b04aa942e798c965757a3985069b13&q=75"></div><p align="center"><em>万斯保守派集会遭嘘 2028选情受考验</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5f85ee29a157556b8ccc70fc5d625c71ed92f240b79e95b095112b4b915a889f?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：万斯鲁比奥若联手竞选 将无人能敌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f85ee29a157556b8ccc70fc5d625c71ed92f240b79e95b095112b4b915a889f&q=75"></div><p align="center"><em>特朗普：万斯鲁比奥若联手竞选 将无人能敌</em></p>
 
 即便如此，AI未必构成绝对门槛。调查称，45%受访者表示即便候选人的AI与科技立场与己不符仍会投票，37%视之为底线。
 
@@ -3102,7 +3126,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 13:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e079791bcf69a0a45a72759ed9e8f5d7e0b25b6a7110900d647e9e9cdbe46f9?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7e079791bcf69a0a45a72759ed9e8f5d7e0b25b6a7110900d647e9e9cdbe46f9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月24日，NASA直播画面截图显示，美加宇航员梅农与库特里克在国际空间站外执行太空行走，尝试更换故障冷却泵。 （法新社）
 
@@ -3124,7 +3148,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 日本政府星期五（12月25日）通过2027财年预算案，防卫费逾13万亿日元，连续15年刷新纪录。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca15bd3a6cd655754723fd71d38e32c0afbe7641fd6268d56971937c92ae1221?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca15bd3a6cd655754723fd71d38e32c0afbe7641fd6268d56971937c92ae1221%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本政府12月25日通过2027财年预算案，防卫费逾13万亿日元，连续15年创新高。图为日本首相高市早苗12月18日在东京首相官邸，就内阁通过新版安保文件修订案向媒体发表讲话。 （法新社）
 
@@ -3140,11 +3164,11 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 连续四年创新高 日本新财年预算料达逾万亿新元
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fef47f5c1b8cc1f240532dc0ef7d5819c108e241bffe53fcfd15b9e81beeda1d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffef47f5c1b8cc1f240532dc0ef7d5819c108e241bffe53fcfd15b9e81beeda1d&q=75"></div>
 
 日本修订安保三文件 中国军事专家称谋求先发制人打击能力
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div>
 
 防卫费连年攀升引发东京万人集会抗议及各界示警，忧高市早苗政府扩军损民生，重蹈战争覆辙。
 
@@ -3156,7 +3180,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 11:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/913014280b502d5fb75a88865daeb0a7a65b405e65c45c3c2cc7b7950b167c00?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F913014280b502d5fb75a88865daeb0a7a65b405e65c45c3c2cc7b7950b167c00%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本拟将大学扩招例外范围延伸至半导体等成长产业，并探讨延长限招制度五年。图为12月21日，东京村田制作所办公室内展示的骑行机器人。 （路透社档案照片）
 
@@ -3176,7 +3200,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-25 10:20｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4bde4ee195864d30cdedf4da1fef980f76cc48ed9e435a472eac80f5381b27b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4bde4ee195864d30cdedf4da1fef980f76cc48ed9e435a472eac80f5381b27b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 日本五年期驻日美军分摊费创纪录达1.66万亿日元（约133亿新元），图为冲绳嘉手纳空军基地。 （路透社档案照片）
 
@@ -3191,25 +3215,3 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 美军在日的长期大规模驻扎可追溯至日本二战战败，相关分摊费用一直招致反基地人士的批评。不过，官方与分析人士指出，这笔款项的很大一部分会回流日本国内经济，主要用于支付驻日美军基地日本雇员的工资、水电费及设施维护等开支。
 
 標籤：日本、美军
-
-
----
-### 罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞
-
-*2026-12-25 09:57｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fff05b6d59beae59ed0348a5503c7d3f731b31eef30e78fb3c76f47763373f62?w=1200&ssl=1&quality=75"></div>
-
-12月25日，悉尼勃朗特海滩掀起大浪，一名救生员在旁戒备。 （法新社）
-
-澳大利亚东海岸周五遭遇狂风暴雨袭击，悉尼在风雨交加中迎来20年来最冷的圣诞节之一。
-
-澳洲气象局指出，星期五（12月25日）上午悉尼沿海地区录得高达每小时117公里（约72英里）的阵风，建议公众避免前往悉尼举世闻名的海滩。在南半球盛夏期间，到海滩戏水原本是当地传统的圣诞节消遣。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6fbc688d312fec35b33c49db797078889c12b0380e08a1f723ee666aa6e349e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月25日，悉尼勃朗特海滩巨浪拍岸，几名头戴圣诞帽的女孩站在聚会警示牌前。（法新社）</em></p>
-
-气象局同时对新南威尔士州、维多利亚州和昆士兰州发布危险大风与巨浪预警，并预测悉尼海域将出现高达6米的巨浪。
-
-气温方面，悉尼周五最高预计仅21摄氏度（约70华氏度），为2007年以来最冷的圣诞节，部分地区降雨量预计可达100毫米（约3.9英寸）。
-
-標籤：悉尼、海滩、风暴

@@ -1,8 +1,20 @@
+### 2027年“家乡之春”：确保海外侨胞安心回国探亲、欢度春节
+
+*2026-12-25 15:52｜更新：2026-12-25 16:34*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn24XZB0adBNq9b_RPEkpamqcDGFz8G4BndbYtUvzcZh8oj_1RFY0Pj14P6EgsmXdvCLaa1kspMArfJGx-bvdGxut92oNOB_5uzwtzPlAhB4tGhu08q1WZksgEAfP79U5YSfXBPUc5G3T5R-GZy427qp/vnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581394.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+越通社河内——12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向与重点任务，并介绍2027年“家乡之春”活动相关情况。 2027年“家乡之春”活动主题：“同根共源，共创未来” 越南外交部副部长黎氏秋姮在介绍2027年“家乡之春”活动时表示，这是广大海外侨胞热切期盼的年度盛事。仅在发布通知约一周后，已有超过600名侨胞通过线上方式报名参加。 关于2027年“家乡之春”活动主题“同根共源，共创未来”，黎氏秋姮指出，在落实越共中央政治局关于新形势下海外越南人工作的第23-NQ/TW号决议的过程中，这一主题具有特殊意义。组委会希望借此强调每位越南人与民族根源之间的神圣纽带，同时激发大家携手建设和发展国家的共同愿望。依托对民族根源的深厚情感，每一位越南人都可以成为民族未来建设事业中的积极参与者。 2027年“家乡之春”活动将由越南外交部同河内市人民委员会在首都河内联合举行。这是河内向海外侨胞展示首都发展新貌、规划与重点项目的契机，同时也为侨胞了解情况、加强对接并为首都及国家发展作出贡献创造平台。 除了由越共中央总书记、国家主席主持的文艺活动和拜年活动外，今年按民族传统习俗举行的敬香、放鲤鱼等传统习俗活动还将邀请首都各界民众以及部分民族代表共同参与。 2027年“家乡之春”活动的一大新亮点是预计首次在活动框架内组织优秀海外侨胞代表团前往乂安省瞻仰胡志明主席故乡。乂安省是克服诸多困难与挑战、跃升为经济增长较快地区之一的地方，同时在海外拥有众多同乡会。 确保海外侨胞安心回国探亲，欢度春节 在回答关于如何解决海外越南人因税务问题被暂缓出境的相关障碍时，黎氏秋姮重申，越南党和国家的一贯方针政策是始终关心和保障人民权益，在制定和落实各项方针政策过程中始终将包括海外越南人社群在内的人民置于中心位置。 一段时间以来，党、国家和政府领导人认真倾听广大侨胞的心声与愿望，坚决指示破解有关难点堵点，其中责成财政部牵头开展研究、建言献策并提出解决方案。 黎氏秋姮表示，政府将尽快颁布决议，着力化解相关难题并进一步明确有关规定，确保海外侨胞能够安心回国探亲、欢度春节、安心回国探亲、过一个圆满的春节。 政府将指示财政部提供具体信息和指导。外交部也将通过越南驻外代表机构及海外越南人社团网络，及时向广大侨胞通报信息并提供指导。（完）
+
+標籤：“家乡之春”、海外侨胞、回国探亲、春节、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
 ### 绘制全球越南人才智力地图 发挥海外越南人资源优势
 
 *2026-12-25 14:50｜更新：2026-12-25 15:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHgXa8BmD3NV4Zy2P8YRVMECQhVWyLERpCp5g5ra_S3Rw%2Fvnanet-kieu-bao.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYHgXa8BmD3NV4Zy2P8YRVMECQhVWyLERpCp5g5ra_S3Rw/vnanet-kieu-bao.png.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向和重点任务。 亮点纷呈，成效突出 越南外交部副部长黎氏秋姮在会上高度评价新闻媒体机构的支持与配合，认为各媒体及时、全面地报道越南各项对外活动，为2026年国家外交工作取得成功作出了贡献。 过去一年，海外越南人国家委员会与各部委、地方、政治社会组织及新闻媒体机构合作，成功开展了多项年度活动，包括“家乡之春”活动，组织海外越南人代表团赴长沙岛和DK1海上高脚屋看望、慰问军民，举行雄王祭祖日活动，举办面向海外越南青少年的夏令营，开展越南语教师培训，以及组织文艺团体赴海外为越南侨胞演出等。 谈及第五届全球海外越南人会议时，黎氏秋姮强调，这不仅是外交部的一项活动，更是国家的一项重要活动，由越共中央总书记、国家主席苏林亲自出席并指导。会议吸引了来自约50个国家和地区的近400名海外越南人代表参加，收到150多条意见建议，内容聚焦具体问题，紧贴实际情况和国家发展要求。 2026年的另一亮点是在海外举办系列活动，进一步传播越南重大节日和重要事件的意义，其中包括首次在海外举办越南文化日，并在多个地区举行全民大团结日活动。 黎氏秋姮表示，应继续完善体制机制，改革行政手续，解决存在的困难和障碍，为海外专家、知识分子和企业家创造条件，使他们无论身处何种岗位，都能为国家作出贡献。 谈及海外越南人工作中的数字化转型时，黎氏秋姮认为，除了建设全球越南人才智力地图外，还需要建立一个信息门户网站，供海外专家、知识分子贡献倡议和创意，同时促进他们与国内职能机构、各部委、地方政府及企业之间的互动。 革新海外越南人工作方式 海外越南人国家委员会主任阮忠坚在回答媒体提问时表示，除继续创新各项年度活动外，委员会还将重点做好青少年工作，并结合各地方的发展需求，发挥海外越南人的智力资源优势。 关于2027年吸引和发挥海外越南人才资源的措施，阮忠坚表示，政府已责成外交部牵头建设海外越南人数据库系统，其中，专家、知识分子和科学家的数据是重要组成部分。 与此同时，外交部将继续以灵活方式发展专家和知识分子网络，围绕国内需要解决的具体问题开展工作；通过AURORA科学研究奖等活动鼓励青年研究人员；发挥海外专家与国内初创企业对接模式的作用，推动双方从研究阶段到产品商业化全过程的合作。
 
@@ -20,7 +32,7 @@
 
 越通社河内——12月25日上午，越共中央政治局、书记处同祖国阵线和中央各群众团体党委常委会在河内举行工作会议，总结2026年民情及群众工作情况。越共中央总书记、国家主席苏林主持会议。 越共中央总书记、国家主席苏林代表中央政治局、书记处在会议总结讲话中强调，2026年，随着国家经济保持高增长，人民的物质和精神生活持续改善；人民对党、国家以及国家发展前景的信心不断增强；爱国精神与奋发向上的渴望得到充分彰显。 然而，各级党委、党组织和国家机关必须经常反躬自省，检视自身各项方针政策及组织实施情况；同时，切实做好政策宣传与解读工作，使人民群众充分理解、认同并支持政策的落地执行。 关于群众工作，苏林总书记、国家主席表示，中央政治局、书记处高度评价2026年整个政治体系在群众工作中付出的努力和取得的成效，其中包括民运、祖国阵线及各群众团体系统发挥的重要作用。上述机关在健全组织机构、创新工作方式、凝聚人民群众、关爱民生、帮扶困难群体等方面作出了不懈努力，为国家整体成就作出了积极贡献。 苏林总书记、国家主席指出，面对民情发生的深刻变化，整个政治体系尤其是民运、祖国阵线及各群众团体机关的群众工作必须作出与之相适应的革新；必须切实克服形式主义、行政化、脱离实际、脱离群众等弊端；绝不能让工作内容和方式滞后于社会的快速变革。 关于2027年及今后工作任务，中央政治局、书记处明确指出，必须大力革新群众工作思维。不仅要切实做好将方针政策送到人民群众身边的工作，还要切实将生活实践、人民群众的智慧、心声和愿望融入方针政策的制定过程；要更加深入地了解群众、更多地倾听群众、更好地关爱群众，并充分发挥人民当家作主的权利。 要不断提升民情研究、评估和预测能力；必须及早发现新出现的问题、政策中的不足以及人民生活中的困难，及时提出参谋意见并予以解决，切忌等到问题变得复杂化才予以重视。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8izlKp_Ldx6o40U_nQTfxYu2CDxT2I4fUb6YwN_L7NP3GCBNw7cofA9pHVRzw_W7S4HCJMzzZThL-F7II5DIswXWi3lxHXmo8xIx_Qw9As29J_PZ2aDHmBCXRBVVZBco_Jx8j3eH-Mslo09mXME6Or-Y5X_ZmmeZ8wlO6nXei3vA%2Fvnanet_potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8izlKp_Ldx6o40U_nQTfxYu2CDxT2I4fUb6YwN_L7NP3GCBNw7cofA9pHVRzw_W7S4HCJMzzZThL-F7II5DIswXWi3lxHXmo8xIx_Qw9As29J_PZ2aDHmBCXRBVVZBco_Jx8j3eH-Mslo09mXME6Or-Y5X_ZmmeZ8wlO6nXei3vA/vnanet_potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席讲话。图自越通社
 
@@ -30,19 +42,63 @@
 
 
 ---
-### 进出口额突破1万亿美元，迈向可持续增长
+### 2026年学生就读人数最多的12个专业类别
 
-*2026-12-25 10:40｜更新：2026-12-25 10:43*
+*2026-12-26 07:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_d8qX5dKSheeTzEVQbaJmx-K0h7pNlzYxT4kn7Q84DPqIjvl0amkOcyKoGEHVAXuBpVoxjgfkEiYZwhu1ZDUYm_OuhLCVBXV4eMu3xJtkIJ_hIyasmIrmF6Jkzk2Q8JDXGEZBTPlCijvYWWTP-gqxU-86FRMgYJmWtCyj2vUVTpwbLpYMT58S66hNbDP_48-A%2Fvnanet-potal-cong-ty-co-phan-cang-hai-phong-phan-dau-dat-tren-57-trieu-tan-hang-hoa-thong-qua-cang-nam-2025-8505741.jpg.webp&q=75"></div>
+据越南教育与培训部统计，第一批次共有681881名学生办理大学入学手续，涉及24个主要学科门类。其中，选择人数最多的12个学科门类共有594217名新生，占总人数的87.1%。
 
-越通社河内——在全球贸易持续快速波动、复杂难测的背景下，2026年越南进出口活动依然创下历史性里程碑，于10月底首次突破1万亿美元大关，全年预计达到1.255万亿美元。 这一成果充分反映了越南经济顽强的韧性与灵活的适应能力，以及政府、各部委、行业和地方坚决有力的指挥调控成效和企业界的不懈努力。 然而，在亮眼数据的背后是一幅多维度的图景：规模越大，关于自主性、本地化率以及贸易救济风险的压力就越发凸显。这要求调控工作不仅要保持贸易额的增长势头，更要大力转向主动治理、提升质量和实现可持续发展。 规模越大，挑战越发凸显 纵观2026年出口图景，纺织服装行业成为攻坚克难、巩固内力的突出亮点。尽管国际市场动荡不安、单价下滑、竞争压力激烈且劳动力短缺问题依然存在，全行业出口额仍达到约480亿美元，较2025年增长3.9%，贸易顺差超过210亿美元。越南纺织服装协会（VITAS）常务副主席兼秘书长张文锦分享道，值得关注的是本土企业的自主魄力——其对出口金额的贡献率达到38%至40%，远高于全国约18%的平均水平。
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=1200&ssl=1&quality=75"></div>
 
-据越南工贸部进出口局数据，2026年全年出口额预计达6250亿美元，较2025年同期增长逾31%，超出政府下达的15%至16%的目标。经济一体化进程留下浓墨重彩的一笔：越南首次担任《全面与进步跨太平洋伙伴关系协定》（CPTPP）委员会轮值主席国，推动了13份文件的通过，并就启动阿联酋、印度尼西亚和菲律宾的加入谈判达成共识。
+《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
-越南工贸部进出口局局长阮英山评估称，所取得的成果再次印证了国际贸易依然是越南经济最重要的首要驱动力。进出口规模的不断扩大以及加工制造业产品的增长势头，充分展现了越南的生产能力和参与国际市场的能力。然而，贸易规模越大，结构性挑战与瓶颈就越发凸显。2026年进口增幅高于出口，导致全年贸易差额拉大，实现约70亿美元的贸易逆差。与此同时，进出口活动仍高度集中于少数主要市场，在贸易保护主义抬头和复杂关税措施的背景下，潜在风险不容忽视。 这一现实在美国市场的纺织服装行业体现得尤为明显：除了20%的对等关税外，纺织服装产品还面临最惠国（MFN）关税、涉及强迫劳动的“301条款”关税，以及与产能过剩相关的35%关税风险。阮英山强调：“今后摆在进出口活动面前的课题，不仅在于维持贸易额的增长速度，还在于提升增长质量、改善参与供应链的能力，以及更好地发挥本土企业的作用。” 将增长与本土生产能力紧密结合 2027年，越南将主办亚太经合组织（APEC）领导人会议，并迎来加入世界贸易组织（WTO）20周年。在此背景下，越南经济面临着继续实现突破的要求，国内生产总值（GDP）增长目标设定为10%以上。政府常务副总理范家足坦率地指出，在2026年高基数的基础上，2027年实现进出口增长15%（面向约1.45万亿美元的进出口规模）的目标带来了巨大压力，但必须下定决心去实现。这要求各部委、行业、地方、协会和企业之间进一步加强协同配合，以确保圆满完成2027—2030年阶段的两位数增长目标。 越南政府已颁布关于2026—2030年阶段贸易顺差治理与国际贸易活动风险防范总体规划的第403/NQ-CP号决议，要求从单纯监测贸易额大力转向基于数据和风险评估的主动治理；将出口增长与生产能力、国内附加值以及服务于长期发展的技术进口紧密挂钩。与此同时，关于货物原产地的法律框架也得到了同步巩固。 为完成2027年进出口增长目标，阮英山表示，进出口局已确定需要同步推进的重点任务组。在完善体制方面，该局预计将于2027年制定约20份法律规范性文件，其中值得关注的是研究并提议将《物流管理法》草案纳入国会立法规划。与此同时，进出口预测与调控工作将朝着主动风险治理的方向进行革新，通过密切跟踪主要市场波动、定期更新实践评估，为指导调控工作提供有力支撑。 关于促进出口，在有效利用已签署的18项自由贸易协定的同时，进出口局将注重推动市场多元化，扩大对伊拉克、俄罗斯、白俄罗斯及哈萨克斯坦等仍具广阔潜力的市场准入，以提振传统商品出口并拓展增长空间。 凭借突破性思维、坚决有力的行动，以及国家、驻外商务处系统与企业界的紧密协同，越南进出口活动拥有坚实基础去克服挑战、实现自主与可持续发展，为实现2027—2030年阶段两位数增长愿景，迈向建党100周年（1930—2030年）和建国100周年（1945—2045年）两大历史性里程碑贡献力量。（完）
+展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
 
-標籤：进出口破万亿、纺织服装出口、CPTPP轮值主席、贸易救济风险、403号决议、市场多元化、CPTPP、NQ 59、HNNG 33_2、NQ10
+標籤：教育、高考
+
+
+---
+### 青春护航高考路——庆和省青年志愿者暖心助考
+
+*2026-06-12 10:18*
+
+连日来，在全国各地举行2026年高中毕业考试之际，庆和省青年志愿者也积极开展各项助考活动，为考生及家长提供支持。全省共成立97支“助力高考”志愿服务队，3500多名志愿者参与其中。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tS3r-uJArTs/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+在各考点，青年学生志愿者的热情服务给家长留下了良好印象，也帮助考生缓解紧张情绪，以更加轻松的心态迎接考试。
+
+庆和省南芽庄坊居民阮文军：“志愿者们非常热情，为孩子们准备了充足的饮用水等物资。看到他们这样关心考生，我们家长也很高兴，希望孩子能够顺利完成这次重要考试。”
+
+阮善述高中学校考生阮氏怀蒼：“今天一大早，志愿者们就给我们送水，还鼓励我们下午考试继续加油。”
+
+在各考点，青年志愿者按照分工有序开展工作，相互配合，在重点路口协助交通疏导。同时，他们还准备了学习用品和饮用水，以便及时为考生提供帮助；并主动掌握相关信息，制定应急预案，应对考试期间可能出现的恶劣天气、意外事故或健康问题。
+
+庆和省芽庄大学志愿者黎日辉：“今天天气非常炎热，但我觉得考场里的学生们会更辛苦。我们希望通过志愿服务传递积极能量，让大家保持良好心态，自信应考。我自己也曾是一名考生，非常理解他们的心情。所以我希望把这份热情和力量传递下去，将来他们也能够像我们一样继续帮助他人。”
+
+“助力高考”行动也特别关注偏远地区，为家庭困难考生和残障考生提供免费接送服务。
+
+庆和省团省委副书记黄氏如意：“对青年和大学生而言，暑期志愿服务最大的意义不仅在于为社会带来实际帮助，更是一次宝贵的成长和锻炼机会。特别是‘绿色夏季行动’持续时间较长，志愿者们深入基层，与群众同吃同住，在帮助群众的过程中更深刻地理解志愿服务精神，培养责任感。通过这些活动，年轻人能够更加真切地体会志愿服务的价值与意义。”
+
+通过每一项暑期志愿活动，庆和省青年不仅积极参与社会公益事业，也不断弘扬责任担当和先锋精神，勇于迎接新任务、新挑战，主动奔赴最需要的地方，为社区发展贡献力量，展现庆和青年富有责任感、爱心和奉献精神的良好形象。（完）
+
+標籤：志愿者、高考
+
+
+---
+### 2026年高考进入最后一天 考生参加选考科目考试
+
+*2026-06-12 08:38｜更新：2026-06-12 09:12*
+
+越通社河内——6月12日上午，参加2026年高中毕业考试的考生进入最后一场考试，进行两门选考科目的考试。在第一天考试中完成语文和数学两门必考科目后，考生们以更加轻松、压力较小的心态进入第二天的考试。 选考科目包括从以下科目中选择的两门：物理、化学、生物、历史、地理、经济与法律教育、信息技术、工业技术、农业技术、外语（英语、俄语、法语、汉语、德语、日语和韩语）。今天的所有考试均采用选择题考试形式。 每个选考科目的考场可以同时组织多门不同科目的考试。第一门考试于7:35开始，8:25结束；第二门考试从8:40开始，9:30结束。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/thxHeyXF0d0SHGLmA0ewc8HRuDQyUIvWYqYEvjznYlnw5ke1v6aY8Mtfd1QF2A_4afnDPcS0LBQuweaW_h3SeDn8sBj4fT_1INoyem3H5VQTXsH3gQBrdfqDbF8n9CbcL-UX5NdQdspNjtrPspONT7_u8iWFmGL4SxZJh4ipPJ0/vnanet-potal-ky-thi-tot-nghiep-thpt-nam-2026-thi-sinh-bac-ninh-lam-bai-thi-mon-cuoi-cung-8821644.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+2026年高考进入最后一天 考生参加选考科目考试。图片来源：越通社
+
+在第一天考试中，全国仍有部分考生违反考试规定，将手机带入考场。因此，国家考试指导委员会再次提醒考生要牢固掌握并严格执行考试规章制度；绝对不能将禁止携带的物品带入考场，尤其是手机、智能手表及信息收发设备，即使已关机。违反规定不仅会导致考试被取消、成绩作废，还会在学籍档案中留下“记录”，严重情况下可能受到刑事处理。 高中毕业考试试题属于国家绝密文件，任何在考生答题时间结束前泄露或丢失试题的行为，都可能被追究故意或过失泄露国家机密的刑事责任。 考生、家长及社会公众还应警惕虚假信息和“试题泄露”，不要轻信、购买或传播社交网络上有关“试题泄露”的信息，以免被骗财产或引起考生心理恐慌。 考生和公众绝对不得发布有关试题泄露的不实信息以吸引注意力。这种行为不仅会对考试的安全和秩序产生不良影响，影响考生和家长的心理，还属于违反互联网及社交网络信息发布传播相关法律的行为。 教育部将于6月12日下午召开新闻发布会，通报2026年高中毕业考试的组织工作。（完）
+
+標籤：2026年高中毕业考试、高中毕业考试考生、考试、选考科目的考试
 
 
 ---
@@ -52,7 +108,7 @@
 
 越通社河内——12月25日下午，越共中央总书记、国家主席苏林主持召开中央对外关系与国际融入指导委员会会议，总结2026年工作，部署2027年工作任务。 会上，越共中央政治局委员、外交部长黎怀忠作2026年工作报告。他指出，指导委员会成立后迅速审议通过一系列基础性文件，逐步完善组织架构和工作制度，充分发挥对外事务战略指导和协调作用，在战略参谋、协调解决跨部门问题、打通工作堵点等方面取得积极进展。然而，部分工作成效仍不尽如人意，尤其是在跨部门、跨领域协调以及各部门、各领域和地方在研究、形势研判、参谋建议和组织实施等方面的协作上仍有待进一步加强。 黎怀忠还介绍了指导委员会2027年工作计划、《第59号决议》实施两年情况总结、对外关系战略文件起草工作以及2027年越南APEC年筹备情况。 政府总理黎明兴建议深入分析2026年特殊的政治经济背景，进一步完善指导委员会的整体指导和战略协调机制，充分发挥各跨部门工作组及参谋辅助机构的作用，加强形势研判和参谋建议方面的协同配合。指导委员会各成员应进一步加强对分管领域工作的指导，主动协调解决跨部门问题，严明工作纪律，确保各项任务落到实处。 关于《第59号决议》实施两年情况总结，黎明兴要求紧扣重大战略任务和紧迫问题，全面梳理各项工作，明确具体任务和重点，为制定切实可行的工作计划奠定基础。 国会主席陈青敏指出，对外工作为促进经济增长、推动经济社会发展、维护国防安全和建设政治体系作出了积极贡献。2025—2026年，国会颁布了多项涉及对外关系和国际融入工作的重要法律和决议。 陈青敏建议，对外工作要紧密服务国家经济增长目标，继续完善体制机制，推动各项承诺落地见效；同时，加强面向海外越南人的宣传工作，帮助侨胞深入了解党和国家的路线、方针和政策，并制定具体计划，保护、传承越南语和民族文化。 苏林总书记、国家主席在会上强调，2027年，指导委员会要主动营造和平、稳定、有利于国家发展的国际环境，推动对外关系和国际融入更好地服务国家发展。他指出，对外关系每向前拓展一步、国际融入每深化一步，都必须转化为增强国家实力、促进国家繁荣的实际成果，让人民享有更加美好的生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-8iY8BKtwQFyHaOIPUamhREYbDNOcj5NAVwZKlInuvpX0Le7NgS6QkGrN9uY-SLo5N152ugMWAebzWAjjnm8utQDoXqXjQ7RX1JgBFIilEozVIPPlvmqz0CeH9WGPvZzcVGcfX342V2BDX7xCS78ceSGnp8hHXUU9SQRnFTC8yK%2Fvnanet_potal-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-trien-khai-nhiem-vu-nam-2027-9246423.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp-8iY8BKtwQFyHaOIPUamhREYbDNOcj5NAVwZKlInuvpX0Le7NgS6QkGrN9uY-SLo5N152ugMWAebzWAjjnm8utQDoXqXjQ7RX1JgBFIilEozVIPPlvmqz0CeH9WGPvZzcVGcfX342V2BDX7xCS78ceSGnp8hHXUU9SQRnFTC8yK/vnanet_potal-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-trien-khai-nhiem-vu-nam-2027-9246423.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林主持召开中央对外关系与国际融入指导委员会会议，总结2026年工作，部署2027年工作任务。 图自越通社
 
@@ -62,29 +118,13 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林：建设模范中央书记处办公厅 提升战略参谋能力
-
-*2026-12-24 19:12｜更新：2026-12-24 20:17*
-
-越通社河内——12月24日下午，越共中央总书记、国家主席苏林出席中央书记处办公厅2026年工作总结暨2027年任务部署会议并发表讲话，要求进一步提高战略参谋质量，创新工作方式，加快数字化转型和行政改革，将中央书记处办公厅建设成为管理规范、服务高效的模范机关，更好适应新阶段工作要求。 苏林总书记、国家主席强调，中央书记处办公厅要紧扣越共十四大决议、越共中央委员会任期工作计划以及政治局、书记处和书记处常务委员会的工作安排，主动开展研究、研判和政策建言，提前做好提交中央审议的各项方案准备，确保工作质量和进度。同时，加快完成党内文件全面梳理工作，提出调整和补充建议。 他指出，做好参谋工作，必须抓住问题实质，深入分析原因、研判发展趋势、比较不同方案，提出有理有据的政策建议。对于涉及多个行业和领域的新情况、复杂问题，要主动协调研究，按规定征求专家和研究机构意见，不能等到任务紧迫时才着手准备。与此同时，要加强对提交中央委员会、政治局和书记处审议的方案、文件的审核把关。 苏林总书记、国家主席要求，改革督促、协调和监督工作机制，将工作重点由跟踪进度转向评估中央决策的落实质量和实际成效。中央书记处办公厅要充分发挥统筹协调作用，加强与国家主席办公厅、政府办公厅和国会办公厅的工作衔接，明确牵头单位、责任分工、完成时限和协调机制；有效运行实时数字化监督平台，整合跨部门数据，建立任务延误预警机制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp7ze8UiWw9dhMjni-riV-PLVapFLfrLwF4ffoFH91UPH5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_vnanet2-anh-2.jpg.avif&q=75"></div>
-
-苏林总书记、国家主席与与会代表合影 图自越通社
-
-在战略信息工作方面，苏林强调，要切实发挥中央书记处办公厅作为党内综合信息中心和数据中心的作用，为领导和指导工作提供可靠信息。信息必须及时、准确、客观，经过筛选和核实，重点关注重大问题和实际工作中的新动向，特别是可能影响中央方针和决策落实的情况，不断提升综合研判和数据治理能力。 关于数字化转型和行政改革，苏林指出，2026年重点是建设和部署数字系统、平台，2027年则要更加注重实际应用成效，扩大应用范围，切实提高使用效率。中央书记处办公厅要发挥牵头参谋作用，推动党内数字化转型、数字数据治理和行政改革，力争将100%符合条件的行政手续转移至电子环境，提升通用系统效能，扩大面向干部和党员的数字服务。 他强调，要把数据作为治理基础，把人工智能作为创新动力，有重点、有步骤地推进人工智能应用。同时，必须把网络安全、密码工作以及党和国家秘密安全保护放在首位，确保数据从设计、部署、连接、开发利用到日常运行全过程安全保密。 苏林要求，将中央书记处办公厅建设成为管理规范、服务高效的模范机关，着力打造政治立场坚定、道德品质良好、专业素养过硬、具有战略思维和综合研判能力的干部队伍。要注重人才培养和选拔使用，根据干部能力、专长和岗位要求合理配置人才，营造鼓励深入研究、坦诚交流、提出有理有据的建议的工作氛围，坚决克服消极懈怠、回避责任和因循守旧等现象。领导干部要发挥表率作用，维护团结，明确职责分工，严格把关工作质量，并对所负责的工作承担责任。 苏林要求认真查找工作中仍需改进的薄弱环节，深入分析原因，明确责任，制定整改措施。他相信，中央书记处办公厅将继续深化改革，提高参谋工作质量，圆满完成2027年各项任务，不辜负中央的信任，切实履行作为战略参谋、重要和机密机构的职责。 会上，中央书记处办公厅向2026年表现突出的集体和个人颁发三等劳动勋章、政府总理奖状、政府竞赛旗、中央书记处办公厅竞赛旗及办公厅主任奖状等荣誉，并启动2027年竞赛活动。（完）
-
-標籤：苏林、越共中央办公厅、战略参谋、数字化转型、行政改革、Chỉ thị 07
-
-
----
 ### 隆城国际机场成功进行实机试飞
 
 *2026-12-25 15:00｜更新：2026-12-25 15:06*
 
 越通社同奈——在机场运营准备、启动和过渡（Operational Readiness and Airport Transfer – ORAT）计划框架内，12月25日，越南航空港总公司（ACV）同相关单位配合，在隆城国际机场（隆城机场）成功进行了ORAT试飞。 这是隆城机场ORAT计划首次引入真实飞机参与运行，标志着该机场在综合运营能力验证进程中迈出了重要一步。 本次试飞的重点是通过泰国曼谷至隆城之间的模拟航程场景，全面检验国际航班服务流程。 为服务该计划，越捷航空（Vietjet Air）调派了一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当日8时00分降落，并于9时30分离开隆城返回新山一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs9O-Mm6WU7U7mka8W-yen9lpbLD96ZSRRie4VEtqUSeFM9a0U4n0GwnbO7oPns7hQRGC8Baa4JW_eWa6g2qfVCuAXRwOIhk9M4yN2cu9GO71FoFoi5eR8FbHldypbA-ZXWhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-to-chuc-thanh-cong-chuyen-bay-orat-bang-tau-bay-thuc-te-tai-san-bay-long-thanh-9245927-2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs9O-Mm6WU7U7mka8W-yen9lpbLD96ZSRRie4VEtqUSeFM9a0U4n0GwnbO7oPns7hQRGC8Baa4JW_eWa6g2qfVCuAXRwOIhk9M4yN2cu9GO71FoFoi5eR8FbHldypbA-ZXWhcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-to-chuc-thanh-cong-chuyen-bay-orat-bang-tau-bay-thuc-te-tai-san-bay-long-thanh-9245927-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 A321客机降落隆城机场。图自越通社
 
@@ -94,25 +134,13 @@ A321客机降落隆城机场。图自越通社
 
 
 ---
-### 2027年“家乡之春”：确保海外侨胞安心回国探亲、欢度春节
-
-*2026-12-25 15:52｜更新：2026-12-25 16:34*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn24XZB0adBNq9b_RPEkpamqcDGFz8G4BndbYtUvzcZh8oj_1RFY0Pj14P6EgsmXdvCLaa1kspMArfJGx-bvdGxut92oNOB_5uzwtzPlAhB4tGhu08q1WZksgEAfP79U5YSfXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581394.jpg.webp&q=75"></div>
-
-越通社河内——12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向与重点任务，并介绍2027年“家乡之春”活动相关情况。 2027年“家乡之春”活动主题：“同根共源，共创未来” 越南外交部副部长黎氏秋姮在介绍2027年“家乡之春”活动时表示，这是广大海外侨胞热切期盼的年度盛事。仅在发布通知约一周后，已有超过600名侨胞通过线上方式报名参加。 关于2027年“家乡之春”活动主题“同根共源，共创未来”，黎氏秋姮指出，在落实越共中央政治局关于新形势下海外越南人工作的第23-NQ/TW号决议的过程中，这一主题具有特殊意义。组委会希望借此强调每位越南人与民族根源之间的神圣纽带，同时激发大家携手建设和发展国家的共同愿望。依托对民族根源的深厚情感，每一位越南人都可以成为民族未来建设事业中的积极参与者。 2027年“家乡之春”活动将由越南外交部同河内市人民委员会在首都河内联合举行。这是河内向海外侨胞展示首都发展新貌、规划与重点项目的契机，同时也为侨胞了解情况、加强对接并为首都及国家发展作出贡献创造平台。 除了由越共中央总书记、国家主席主持的文艺活动和拜年活动外，今年按民族传统习俗举行的敬香、放鲤鱼等传统习俗活动还将邀请首都各界民众以及部分民族代表共同参与。 2027年“家乡之春”活动的一大新亮点是预计首次在活动框架内组织优秀海外侨胞代表团前往乂安省瞻仰胡志明主席故乡。乂安省是克服诸多困难与挑战、跃升为经济增长较快地区之一的地方，同时在海外拥有众多同乡会。 确保海外侨胞安心回国探亲，欢度春节 在回答关于如何解决海外越南人因税务问题被暂缓出境的相关障碍时，黎氏秋姮重申，越南党和国家的一贯方针政策是始终关心和保障人民权益，在制定和落实各项方针政策过程中始终将包括海外越南人社群在内的人民置于中心位置。 一段时间以来，党、国家和政府领导人认真倾听广大侨胞的心声与愿望，坚决指示破解有关难点堵点，其中责成财政部牵头开展研究、建言献策并提出解决方案。 黎氏秋姮表示，政府将尽快颁布决议，着力化解相关难题并进一步明确有关规定，确保海外侨胞能够安心回国探亲、欢度春节、安心回国探亲、过一个圆满的春节。 政府将指示财政部提供具体信息和指导。外交部也将通过越南驻外代表机构及海外越南人社团网络，及时向广大侨胞通报信息并提供指导。（完）
-
-標籤：“家乡之春”、海外侨胞、回国探亲、春节、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
-
-
----
 ### 苏林总书记、国家主席主持召开中央对外关系与国际融入指导委员会会议
 
 *2026-12-25 23:13*
 
 12月25日下午，越共中央总书记、国家主席苏林主持召开中央对外关系与国际融入指导委员会会议，总结2026年工作，部署2027年工作任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5s7RQ9hrkXo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/5s7RQ9hrkXo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 中央对外关系与国际融入指导委员会成立后迅速审议通过一系列基础性文件，逐步完善组织架构和工作制度，充分发挥对外事务战略指导和协调作用，在战略参谋、协调解决跨部门问题、打通工作堵点等方面取得积极进展。
 
@@ -134,7 +162,7 @@ A321客机降落隆城机场。图自越通社
 
 *2026-12-25 16:29｜更新：2026-12-25 21:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D_GSN6AvJVf9I7PDkHj-NqLRvBbCzU8kK3gmj6Dj-36XsKKKfOxwj2ir9-IEoLeoeoUGTBjZol-hbhCC53ZED03aV13WrBuTowPDvS9Vjn4DZ9cE9RzkbdPlH4ZnLjbuqk%2Fvnanet_potal-ha-noi-gap-mat-kieu-bao-tieu-bieu-du-xuan-que-huong-2026-8578112.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D_GSN6AvJVf9I7PDkHj-NqLRvBbCzU8kK3gmj6Dj-36XsKKKfOxwj2ir9-IEoLeoeoUGTBjZol-hbhCC53ZED03aV13WrBuTowPDvS9Vjn4DZ9cE9RzkbdPlH4ZnLjbuqk/vnanet_potal-ha-noi-gap-mat-kieu-bao-tieu-bieu-du-xuan-que-huong-2026-8578112.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——12月25日上午，在由越南外交部海外越南人国家委员会举行的记者会上，外交部副部长黎氏秋姮在回答记者提问时表示，凭借日益提升的地位、经验以及不断拓展的联系网络，海外越南人社群能够为2027 APEC“越南年”作出积极贡献。 黎氏秋姮副部长表示，海外越南人社群在居住国和地区的作用、地位、话语权及联系网络日益增强。社群中有人员参与当地政治体系，在研究机构工作，或活跃于科学、经济、管理和治理等领域。 基于此，海外越南人社群可以从两个主要方面为2027 APEC“越南年”作出贡献。 第一，凭借各自领域的经验和专业知识，海外越南人可以为越南提供咨询，提出建议和倡议，助力越南按照自强、创新和共同繁荣的精神开展2027 APEC“越南年”相关工作。 第二，凭借自身的地位和联系网络，海外越南人可以助力传播2027 APEC“越南年”的信息和意义，推动国际社会，特别是APEC成员经济体积极参与。 目前，海外越南人社群共有650多万人，分布在130多个国家和地区。越共中央政治局2026年8月2日颁布的关于海外越南人工作的第23-NQ/TW号决议明确指出，海外越南人是重要的战略资源之一，有助于增强国家综合实力，也是连接越南与世界的桥梁。 在2026年12月8日至10日举行的第五届全球海外越南人会议上，越共中央总书记、国家主席苏林建议拓展机会，让海外越南人参与国家发展，特别是在联系知识分子、专家和企业家队伍，推动技术转让、创新和市场拓展等方面发挥作用；同时发挥海外越南人在促进友好关系、国际合作和提升国家地位方面的作用。
 
@@ -150,7 +178,7 @@ A321客机降落隆城机场。图自越通社
 
 欧盟驻越南大使朱利安·盖里耶（Julien Guerrier）表示，建立全面战略伙伴关系是2026年越欧关系的重要里程碑。展望2027年，朱利安·盖里耶大使呼吁双方继续巩固关系，拓展合作领域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FT4NjM7scGhg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/T4NjM7scGhg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 在接受越南通讯社采访时，欧盟驻越南大使朱利安·盖里耶评价称，2026年对越南而言是特殊的一年，越南GDP增长表现亮眼，增幅接近10%，各大城市基础设施建设也在快速发展。
 
@@ -172,7 +200,7 @@ A321客机降落隆城机场。图自越通社
 
 *2026-12-25 16:46｜更新：2026-12-25 17:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn24XZB0adBNq9b_RPEkpamqESy_H2nGasVGBcpcPyjzbUDyZSKb5bbkRfInnZFMC1aIksgV05iuwr3REi8QICUMIF0zgARztXJ-E2OBRG3Jm2PQ8yF_UHDJ365iKt3ZgQ8%2Fvnanet_potal-ket-noi-giao-thuong-ung-dung-so-trong-thuong-mai-dien-tu-9057981.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn24XZB0adBNq9b_RPEkpamqESy_H2nGasVGBcpcPyjzbUDyZSKb5bbkRfInnZFMC1aIksgV05iuwr3REi8QICUMIF0zgARztXJ-E2OBRG3Jm2PQ8yF_UHDJ365iKt3ZgQ8/vnanet_potal-ket-noi-giao-thuong-ung-dung-so-trong-thuong-mai-dien-tu-9057981.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越通社河内——向海外开展线上销售要求企业深入理解市场、制定契合的营销策略并实现高效运营。不同的市场需要采取差异化的切入方式与销售组织模式。 学习贴近本土消费者的触达方式 Mr. Phin品牌诞生于2021年，依托拥有超过30年咖啡生产经验的芳薇咖啡。该品牌于2025年9月开设美国TikTok Shop店铺。自2026年5月起，企业在“Beyond Vietnam - 越南商品启航”倡议下加大业务拓展力度，并于2026年5月22日收获首笔订单。 由于罗布斯塔咖啡浓郁的口感与部分美国消费者习惯的清淡阿拉比卡咖啡不同，企业必须主动推介越南滴漏咖啡的风味与冲泡方式。据企业数据显示，经过约5个月的运营，Mr. Phin共开展了276场直播，斩获近1000笔订单，总交易额约1.5万美元。 OnPoint高级销售总监香段认为，企业需要打造有说服力的品牌故事，并采用恰当的传播方式。 因地制宜，一市一策
 
@@ -188,7 +216,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 越通社新闻下午茶为您梳理今日主要资讯，每天一分钟，知晓天下事！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8izlKp_Ldx6o40U_nQTfxYu2CDxT2I4fUb6YwN_L7NP3GCBNw7cofA9pHVRzw_W7S4HCJMzzZThL-F7II5DIswXWi3lxHXmo8xIx_Qw9As29J_PZ2aDHmBCXRBVVZBco_Jx8j3eH-Mslo09mXME6Or9esa9WiDy-mWqEOuV61LEg%2Fvnanet_potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8izlKp_Ldx6o40U_nQTfxYu2CDxT2I4fUb6YwN_L7NP3GCBNw7cofA9pHVRzw_W7S4HCJMzzZThL-F7II5DIswXWi3lxHXmo8xIx_Qw9As29J_PZ2aDHmBCXRBVVZBco_Jx8j3eH-Mslo09mXME6Or9esa9WiDy-mWqEOuV61LEg/vnanet_potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 12月25日，越共中央政治局、书记处同祖国阵线和中央各群众团体党委常委会在河内举行工作会议。越共中央总书记、国家主席苏林主持会议。图自越通社
 
@@ -198,13 +226,13 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 ·12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向与重点任务，并介绍2027年“家乡之春”活动相关情况。 全文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2y3H3cckZIA1xAHCRJpIrabFx2x5lXDwkdhPrZ2w63zNMrYVKp7kozLdUDK-WWHLfKo-KYb_TimjGoE4ykba1n-2MpC_sgfuS9R1PdtXW83Ef0lxghFiMAcx7HcMVm2V8A8eHVYlTgzDgIGc5KDlMVA%2Fvnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581394.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2y3H3cckZIA1xAHCRJpIrabFx2x5lXDwkdhPrZ2w63zNMrYVKp7kozLdUDK-WWHLfKo-KYb_TimjGoE4ykba1n-2MpC_sgfuS9R1PdtXW83Ef0lxghFiMAcx7HcMVm2V8A8eHVYlTgzDgIGc5KDlMVA/vnanet_potal-chu-tich-nuoc-du-chuong-trinh-nghe-thuat-dac-biet-xuan-que-huong-2026-8581394.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年“家乡之春”活动的文艺表演。图自越通社
 
 ·12月24日下午，越南外交部党委在河内召开2026年民间外交工作总结会议，并部署落实越共中央书记处2026年11月2日发布的关于加强和提升民间外交工作的第16-CT/TW号指示。会上，与会代表围绕民间组织和企业为越南主办2027APEC“越南年”作出贡献的机遇及相关举措进行了讨论。 ·在机场运营准备、启动和过渡（Operational Readiness and Airport Transfer – ORAT）计划框架内，12月25日，越南航空港总公司（ACV）同相关单位配合，在隆城国际机场（隆城机场）成功进行了ORAT试飞。 全文 ·作为湄公河下游流域的重要沿岸国家，越南不仅深度参与了澜沧江-湄公河合作机制（LMC）的形成与发展进程，更在推动实质性合作、协调利益分配及加强次区域合作框架互联互通方面作出了积极贡献。越南的积极与负责任参与，为巩固该机制的包容性、平衡性及多边化发挥了重要作用。 全文
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FWlGrAYtORNcs2DAkRRnsTyZdIWq_f9GVdLxim3Pv1-g7Y8m7ZS1w7czS13tqhveYTVEujLQHgRVXqZAcCkhUUTi537Z-AxuPN-uffELR7zebJ0v95aw1R3xwwpQCt76jeRBpInmAfDSVqx5OMZN9kYaVx-OtY_Hq6QuOMArLBV58ltTexT3WNfIrh_EXIERa%2Fvna-potal-giao-su-trung-quoc-viet-nam-dong-vai-tro-quan-trong-thuc-day-hop-tac-mekong-lan-thuong-9244970.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/WlGrAYtORNcs2DAkRRnsTyZdIWq_f9GVdLxim3Pv1-g7Y8m7ZS1w7czS13tqhveYTVEujLQHgRVXqZAcCkhUUTi537Z-AxuPN-uffELR7zebJ0v95aw1R3xwwpQCt76jeRBpInmAfDSVqx5OMZN9kYaVx-OtY_Hq6QuOMArLBV58ltTexT3WNfIrh_EXIERa/vna-potal-giao-su-trung-quoc-viet-nam-dong-vai-tro-quan-trong-thuc-day-hop-tac-mekong-lan-thuong-9244970.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 北京外国语大学东南亚研究中心主任米良教授。图自 越通社
 
@@ -250,7 +278,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指导委员会、指导委员会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43%2Fvnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43/vnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话。图自越通社
 
@@ -277,22 +305,6 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 在网络空间里，真正值得传播的不是耸人听闻、煽动对立或弄虚作假的内容，而是真相、仁爱与责任担当。切莫让谎言淹没真相，令美好价值在夹缝中艰难求存。（完）
 
 標籤：网络空间、散布恐惧、谎言、虚假信息、非传统安全、社交媒体、新闻、网络安全、ANPTT
-
-
----
-### 越南全国共有4000家创新创业企业
-
-*2026-12-25 07:30*
-
-在2026年越南国家创新创业节——TECHFEST Vietnam 2026框架内，12月13日下午，创业与科技企业局同科学技术部国家创新研究院联合举办2026年越南创新创业生态系统报告发布会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
-
-《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
-
-展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
-
-標籤：创新创业企业、创新创业节、创业与科技企业局、科学技术部
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-26T08:08:00+08:00</updated>
+  <updated>2026-12-26T08:37:45+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -577,6 +577,37 @@
     <published>2026-12-24T23:54:34+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261226-10205962</id>
+    <title>伊朗称战时采取特别措施 保障中国船只安全通过霍尔木兹海峡</title>
+    <updated>2026-12-26T08:37:45+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"/>
+</p>
+<p>伊朗议会议长兼首席谈判代表卡利巴夫说，伊朗在与美国交战期间采取特别措施，确保中国船只安全通过霍尔木兹海峡。
+</p>
+<p>据法新社报道，伊朗国家电视台星期五（12月25日）播出卡利巴夫接受中国媒体的采访。卡利巴夫说：“美国实施封锁期间，不少与中国有关的船只在波斯湾通行遇到困难。这些船只有的由中方拥有，有的配有中国船员，有的运载中国货物，也有船只同时符合这三种情况。”
+</p>
+<p>他续说：“我们采取了特别措施，为这些船只通行提供便利，确保它们安全通过霍尔木兹海峡。”
+</p>
+<p>美国和以色列今年2月袭击伊朗，引发中东战事。伊朗随后在中东多地发动反击，并封锁霍尔木兹海峡，冲击全球市场。美国则对伊朗港口实施反封锁，进一步向已受制裁冲击的伊朗经济施压。
+</p>
+<p>在此期间，伊朗伊斯兰革命卫队在霍尔木兹海峡多次向与伊方认定的亲美国家有关联的船只发出警告，同时放行伊方视为友好的船只。全球约五分之一的石油和液化天然气出口通常经由霍尔木兹海峡运输。
+</p>
+<p>卡利巴夫也说，伊中两国正在推进涵盖多个领域的战略合作。“以两国关系的深度，我们讨论的议题远超一两个单独的问题。我们正统筹推进全面的战略合作，以实现多方面的目标。”
+</p>
+<p>他说：“我们与中国有共同的利益、共同的朋友，也有共同的敌人。”
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261226-10205962"/>
+    <summary>伊朗议会议长兼首席谈判代表卡利巴夫说，伊朗在与美国交战期间采取特别措施，确保中国船只安全通过霍尔木兹海峡。</summary>
+    <category term="中国"/>
+    <category term="伊朗"/>
+    <category term="美国"/>
+    <category term="中东局势"/>
+    <published>2026-12-26T08:37:45+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261226-10205855</id>
     <title>中国国家邮政局行政约谈中通快递</title>
     <updated>2026-12-25T23:51:00+00:00</updated>
@@ -606,11 +637,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261226-10205835</id>
     <title>美拟签新法收紧对华晶片出口 中国商务部：必将反制</title>
-    <updated>2026-12-26T00:03:10.923092+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em>
 </p>
@@ -721,7 +752,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261225-10204737</id>
     <title>浙江宣传：完善稳市机制并非为投资者收益兜底</title>
-    <updated>2026-12-26T00:03:10.923092+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -743,7 +774,7 @@
 </p>
 <p align="center"><em>中国股市大跌 华尔街看涨预期落空</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em>
 </p>
@@ -809,11 +840,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261225-10204760</id>
     <title>韩国三养食品首座海外工厂在浙江嘉兴建成</title>
-    <updated>2026-12-26T00:03:10.923092+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"/>
 </p>
 <p>韩国三养食品首座海外工厂在浙江嘉兴建成，将于下月正式投产。
 </p>
@@ -838,11 +869,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261225-10205277</id>
     <title>梁杰财家属将返华 告知梁母儿子死讯</title>
-    <updated>2026-12-26T00:03:10.923092+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>中国广东42岁厨师梁杰财上月下班回家，在地铁上被三名青少年袭击受伤，最终在本月初不治身亡。纽约市民12月20日手持梁杰财的海报出席在皇后区举行的追悼会。 （路透社）</em>
 </p>
@@ -856,11 +887,11 @@
 </p>
 <p>吴继明对联邦众议员孟昭文和纽约市议员佐兰·马姆达尼12月23日推出的 “平安回家”（Get Home Safe）联邦政策倡议表示欢迎，呼吁美国加大投入，防范青少年暴力与仇恨犯罪、改善公共交通出行安全、增进警民互信。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8&q=75"/>
 </p>
 <p align="center"><em>“这可能发生在任何人身上” 纽约民众排长龙送别梁杰财</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75"/>
 </p>
 <p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em>
 </p>
@@ -879,11 +910,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261225-10205175</id>
     <title>下午察：中国戒不掉的槟榔，终于要凉？</title>
-    <updated>2026-12-26T00:03:10.923092+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>察客</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fb69d126b4e1783c0d98ba3c6164dcfda6d1d865af694b724e66e4690201fc5%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p>槟榔是一种具成瘾性的咀嚼品，虽然健康风险广为人知，但在中国的产业规模仍相当大，形成“海南种植、湖南加工”的格局。 （互联网）
 </p>
@@ -902,35 +933,55 @@
     <published>2026-12-25T17:39:30+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261225-10205267</id>
-    <title>卢秀燕证实获AIT处长谷立言邀请访美</title>
-    <updated>2026-12-26T00:03:10.923092+00:00</updated>
+    <id>https://www.zaobao.com.sg/news/world/story20261226-10205925</id>
+    <title>伊拉克亲伊朗民兵组织袭击科威特美军基地</title>
+    <updated>2026-12-26T08:32:38+08:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e9b1465eece1dbb2c37f5c788f41d68332b6bec0c7bb0f413d860518f095180?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fdc95e40154f38d822488481443ad96d53d0111a203981b9f1489412642188a?w=1200&ssl=1&quality=75"/>
 </p>
-<p>刚卸任台中市长的卢秀燕（图）证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。 （自由时报）
+<p align="center"><em>真主旅是伊朗在伊拉克最大的民兵盟友。当地时间12月21日，真主旅支持者在伊拉克首都巴格达集会示威，抗议总理扎伊迪的政府。 （路透社）</em>
 </p>
-<p>刚卸任台中市长的卢秀燕证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。她说，卸任后的行程仍待规划，是否访美将视情况而定。
+<p>伊朗支持的伊拉克民兵组织袭击位于科威特的一处美军基地。
 </p>
-<p>综合台湾《联合报》和中时新闻网报道，卢秀燕星期五（12月25日）卸任台中市长。谷立言四天前到访，感谢她任内的付出，卢秀燕也表达继续合作的意愿。这次会面引发外界关注卢秀燕是否会在2028年台湾总统选举前再次访美。
+<p>路透社报道，伊拉克真主旅（Kataib Hezbollah）星期五（12月25日）在即时通讯应用Telegram发文说，对科威特一处美军基地发动袭击，旨在回应“近期美国针对伊拉克的侵略行径”。
 </p>
-<p>卢秀燕星期五被问及此事时说，谷立言确实提出访美邀约。她卸任前一直忙于市政，接下来的行程还要再安排。她感谢谷立言的邀请，并称有消息会再对外说明。
+<p>美国新闻网站Axios引述美国官员报道称，美国星期一（21日）在伊拉克南部发动一次打击，造成四名伊朗人死亡。
 </p>
-<p>卢秀燕今年3月曾访问美国东西岸，拜访美国国会、智库及AIT华盛顿总部，就对美军购、美国对台关税、人工智能（AI）和无人机等议题交换意见。她形容那次访问的成果“超乎预期”。
+<p>真主旅是伊朗在伊拉克最大的民兵盟友。自2003年美国领导的入侵行​​动推翻伊拉克时任总统萨达姆以来，伊拉克一直是华盛顿与德黑兰争夺影响力的角力场。
+</p>
+<p>伊拉克现任总理扎伊迪获美国支持，他致力于将国内各武装派别及其军事资产纳入国家管控之下。
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/62ac4744a6557518d2e6bc1195bffe79134292fadab35b2b9d43de78f5320dee?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>美军结束在伊拉克23年军事存在 巴格达安全政策翻新篇</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em>
+</p>
+<p>扎伊迪本月初设定最后期限，要求真主旅武装人员从位于首都巴格达西南约60公里的据点撤出，并解除武装、解散组织。
+</p>
+<p>期限已过，真主旅表现出抗拒态度，目前尚不清楚它是否遵守了扎伊迪的撤离命令。
+</p>
+<p>美国和以色列今年2月28日对伊朗开战后，科威特曾指责武装团体从伊拉克境内对它发动袭击。
+</p>
+<p>受德黑兰支持的伊拉克民兵组织则声称对波斯湾地区多个美军基地的袭击负责，以此声援伊朗。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261225-10205267"/>
-    <summary>刚卸任台中市长的卢秀燕证实，美国在台协会（AIT）处长谷立言此前拜访她时，邀请她近期再度访美。她说，卸任后的行程仍待规划，是否访美将视情况而定。</summary>
-    <category term="卢秀燕"/>
-    <category term="台湾"/>
-    <category term="美国"/>
-    <published>2026-12-25T17:38:00+08:00</published>
+    <link href="https://www.zaobao.com.sg/news/world/story20261226-10205925"/>
+    <summary>伊朗支持的伊拉克民兵组织袭击位于科威特的一处美军基地。</summary>
+    <category term="美伊冲突"/>
+    <category term="伊拉克"/>
+    <category term="科威特"/>
+    <category term="美军"/>
+    <category term="中东局势"/>
+    <published>2026-12-26T08:32:38+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261226-10205860</id>
     <title>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</title>
-    <updated>2026-12-26T08:08:00+08:00</updated>
+    <updated>2026-12-26T00:08:00+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1046,11 +1097,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261225-10205063</id>
     <title>喝热水养生观在美国走红 专家：补足水分比水温重要</title>
-    <updated>2026-12-26T00:28:57.491267+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>专家指出，无论饮用温水、常温水还是冷水，摄取充足水分都有助于促进消化、维持肾脏及关节健康。 （Pixabay）</em>
 </p>
@@ -1064,11 +1115,11 @@
 </p>
 <p>然而，美国耶鲁大学医学院医学助理教授伍德（Nate Wood）指出，目前有关饮水温度与健康的研究寥寥无几，现有研究的样本规模普遍偏小，也未能充分比较冷水、热水和常温水对人体的影响。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e&q=75"/>
 </p>
 <p align="center"><em>“清理门户”别太过头 排毒养生不如规律生活</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851&q=75"/>
 </p>
 <p align="center"><em>465人伸手做实验 蚊子最“偏爱”谁？</em>
 </p>
@@ -1093,11 +1144,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261225-10205085</id>
     <title>成年子女为何与父母断联？疏离或是修复关系的契机</title>
-    <updated>2026-12-26T00:28:57.491267+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em>
 </p>
@@ -1111,7 +1162,7 @@
 </p>
 <p>布莱克指出，亲子双方对关系破裂的原因往往存在认知落差。许多选择断联的成年子女认为，问题所在早已十分明确，父母却对孩子为何离开感到困惑。这种认知差异也凸显双方对同一段家庭关系可能有截然不同的感受。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038&q=75"/>
 </p>
 <p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em>
 </p>
@@ -1137,11 +1188,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261225-10205146</id>
     <title>澳洲物价七年上涨28% 今年过圣诞贵了多少？</title>
-    <updated>2026-12-26T00:28:57.491267+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em>
 </p>
@@ -1155,11 +1206,11 @@
 </p>
 <p>不过，部分食品和饮料的价格涨幅显著。鸡蛋价格上涨45%，牛奶上涨37%，汽水及热巧克力饮品分别上涨39%和37%。酒类饮品中，葡萄酒价格仅上涨10%，低于啤酒的27%和烈酒的30%。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d&q=75"/>
 </p>
 <p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367&q=75"/>
 </p>
 <p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em>
 </p>
@@ -1182,7 +1233,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261225-10205439</id>
     <title>伊朗将澳洲海军列为恐怖组织</title>
-    <updated>2026-12-26T00:03:10.923092+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -1206,11 +1257,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261225-10205127</id>
     <title>炸鸡配草莓蛋糕 日本人如何度过浪漫圣诞？</title>
-    <updated>2026-12-26T00:28:57.491267+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em>
 </p>
@@ -1228,7 +1279,7 @@
 </p>
 <p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4&q=75"/>
 </p>
 <p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em>
 </p>
@@ -1254,11 +1305,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261225-10205375</id>
     <title>芬兰总统称遭击落飞行物疑为俄导弹</title>
-    <updated>2026-12-26T00:28:57.491267+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p>芬兰总统斯图布说，目前没有迹象表明闯入芬兰领空的疑似俄罗斯巡航导弹是蓄意针对芬兰的。图为斯图布12月14日出席在美国佛罗里达州举行的二十国集团峰会。 （法新社）
 </p>
@@ -1279,53 +1330,61 @@
     <published>2026-12-25T19:06:28+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/world/story20261225-10205249</id>
-    <title>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</title>
-    <updated>2026-12-26T00:28:57.491267+00:00</updated>
+    <id>https://www.zaobao.com.sg/finance/singapore/story20261226-10205934</id>
+    <title>丰益国际拟1346万元 收购摩洛哥合资企业Wilmaco剩余45%股权</title>
+    <updated>2026-12-26T08:36:23+08:00</updated>
     <author>
-      <name>联合早报</name>
+      <name>胡渊文</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/394bd1467fd164bb79e436116fc4913bd6b5d9cc1d7af1215cb37aeab809620f?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em>
+<p align="center"><em>丰益国际指出，Wilmaco成为集团的全资子公司后，将能充分利用集团的全球业务网络、行业专长和财务实力，加快业务增长。 （取自丰益国际公司网站）</em>
 </p>
-<p>俄罗斯与乌克兰达成的首轮冬季节日停火协议进入最后一天，乌克兰南部扎波罗热地区仍遭多次袭击，造成多人受伤。俄乌双方均称停火协议总体得到遵守，但互指对方违反协议。
+<p>丰益国际 （Wilmar International）拟斥资1亿零693万摩洛哥迪拉姆（约1346万新元），收购摩洛哥合资企业Wilmaco的其余45%股权，进一步拓展集团在摩洛哥的业务。
 </p>
-<p>路透社报道，扎波罗热州州长费多罗夫星期五（12月25日）说，过去24小时，扎波罗热市及周边地区47个居民点共遭516次袭击，造成四人受伤，多处住宅及车辆受损。
+<p>丰益国际星期五（12月25日）发文告说，集团通过全资子公司Wilmar Africa Resources，于星期四（24日）与合作伙伴Cosumar签署协议，以现金收购后者持有的Wilmaco股权。
 </p>
-<p>另一方面，俄方任命的扎波罗热州负责人巴利茨基说，俄方控制地区一名15岁少年在无人机袭击中受伤，另一起针对天然气管道的袭击则被挫败。
+<p>Wilmaco的主要业务包括采购、生产和加工植物油精炼所需的原材料，以及生产、分销和销售特种油脂。文告说，自2025年投产以来，公司业务显著增长，反映摩洛哥工业客户对公司的产品、质量标准和技术能力日益信赖。
 </p>
-<p>俄乌双方星期四启动三轮冬季节日停火安排中的首轮停火，当天未有大规模进攻或袭击的报告。不过，双方仍相互指责对方违反停火协议，莫斯科也拒绝了基辅提出的延长停火要求。
+<p>这项收购是丰益国际与Cosumar集团落实2023年业务分拆协议的最后一步。丰益国际此前已于2023年11月脱售所持的Cosumar股权，并于同年12月收购Cosumar持有的Durrah Advanced Development Company股权。
 </p>
-<p>乌克兰总统泽连斯基星期四说，大部分战线保持平静，但仍有一些平民在俄军对前线地区发动的袭击中丧生。
+<p>Cosumar是摩洛哥主要制糖企业，主要从事甜菜和甘蔗制糖、进口原糖精炼，以及糖产品的包装、分销和出口。公司在卡萨布兰卡证券交易所上市。
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa5c75a5824b4d28ea282fc78dd82492893df2a5e8c03d2621a659fbd12e54da?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em>
+<p align="center"><em>郭孔丰儿子郭孟原 出任丰益国际副营运总监</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em>
+<p align="center"><em>涉违反烟霾污染法被调查 益资源已向环境局提交文件</em>
 </p>
-<p>俄罗斯总统普京同日则说，俄乌双方总体上遵守了停火协议，但仍发生了一些轻微违规事件。
+<p>丰益国际指出，Wilmaco成为集团的全资子公司后，将能充分利用集团的全球业务网络、行业专长和财务实力，加快业务增长。
 </p>
-<p>路透社暂时无法独立核实俄乌双方有关袭击及伤亡情况的说法。
+<p>集团说，这项收购是落实集团在摩洛哥长期工业发展战略的重要一步，也体现集团对当地经济潜力的信心。集团将继续推动Wilmaco的发展，支持摩洛哥食品业和当地工业生产的发展。
+</p>
+<p>Wilmaco截至今年11月底的非流动资产价值5720万美元（7428万新元）。
+</p>
+<p>丰益国际将以内​​部资源为这项收购融资，预计交易不会对集团截至今年底财年的综合有形资产净值和每股盈利产生重大影响。
+</p>
+<p>交易仍须获得摩洛哥竞争委员会和乌克兰反垄断委员会的批准，并满足其他惯常先决条件。交易完成后，丰益国际将间接持有Wilmaco的全部股权和投票权。
+</p>
+<p>丰益国际股价星期四涨0.71%至2.83元。
 </p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/world/story20261225-10205249"/>
-    <summary>俄罗斯与乌克兰达成的首轮冬季节日停火协议进入最后一天，乌克兰南部扎波罗热地区仍遭多次袭击，造成多人受伤。俄乌双方均称停火协议总体得到遵守，但互指对方违反协议。</summary>
-    <category term="俄乌战争"/>
-    <category term="俄罗斯"/>
-    <category term="乌克兰"/>
-    <published>2026-12-25T18:50:52+08:00</published>
+    <link href="https://www.zaobao.com.sg/finance/singapore/story20261226-10205934"/>
+    <summary>丰益国际（Wilmar International）拟斥资1亿零693万摩洛哥迪拉姆（约1346万新元），收购摩洛哥合资企业Wilmaco的其余45%股权，进一步拓展集团在摩洛哥的业务。</summary>
+    <category term="丰益国际"/>
+    <category term="收购"/>
+    <category term="股市"/>
+    <published>2026-12-26T08:36:23+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/finance/china/story20261225-10204911</id>
     <title>中国财政部：扩大支出规模对经济增长形成有力支撑</title>
-    <updated>2026-12-25T06:18:00+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fde74fae323080027bd581c3c8549256e351ae70c19b30c161a746fa9aec9f228%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/de74fae323080027bd581c3c8549256e351ae70c19b30c161a746fa9aec9f228?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中国全国财政工作会议星期四（12月24日）至星期五（25日）在北京召开，财政部长蓝佛安（台上左四）在会上作工作报告。 （中国财政部官网）</em>
 </p>
@@ -1339,11 +1398,11 @@
 </p>
 <p>会议要求，2027年重点抓好十方面工作，其中包括大力提振居民消费和民间投资，优化实施财政金融协同促内需政策；抓实化解地方政府隐性债务；兜牢兜实三保”（保基本民生、保工资、保运转）底线，推动基层财政平稳运行；促进高质量充分就业，持续优化教育支出结构，适当提高城乡居民基础养老金和退休人员基本养老金。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e423fb45d2d12a68a04e478eb741cace2ef7142751e9057b6252614ac0c7483&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e423fb45d2d12a68a04e478eb741cace2ef7142751e9057b6252614ac0c7483?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中央经济工作会议：明年把扩大内需和就业优先摆在突出位置</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc069f9bffcdad2f3ea6f2df222ae13b52c58aa83d447f23d6eb9e3c40582bfdb&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c069f9bffcdad2f3ea6f2df222ae13b52c58aa83d447f23d6eb9e3c40582bfdb?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中央经济工作会议提稳就业、扩内需、促转型 学者：为二十一大前经济工作定调</em>
 </p>
@@ -1359,11 +1418,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/world/story20261225-10170246</id>
     <title>美股2026年震荡收官 2027年AI盈利能否接棒？</title>
-    <updated>2026-12-25T07:14:11.697132+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>李可爱</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6c538d818c4c7b7373b175ee6758516f5c6dc36612cb4de0525cb9e7949a2e1%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6c538d818c4c7b7373b175ee6758516f5c6dc36612cb4de0525cb9e7949a2e1?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>尽管华尔街普遍看好2027年，若要美国股市再创奇迹，追根究底还是需要企业们真金白银的盈利。 （法新社）</em>
 </p>
@@ -1377,11 +1436,11 @@
 </p>
 <p>第二，是谁在撑住大盘。按吴添福截至12月11日的统计，标普500成份股的股价涨幅中位数为6.16%，但彭博的美股“七巨头”指数却在同期下跌4.38%。标普500是按市值加权，科技巨头的一举一动对该指数的影响会比其他成份股更大，这一定程度掩盖了其他成份股的涨势。科技巨头如何牵动大盘与指数，英伟达就是今年最鲜明的例子。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9237892c5d81bcd0326b2ddb94dfd21d9895eb18adefd97a6b0404dd2a5ca6b&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9237892c5d81bcd0326b2ddb94dfd21d9895eb18adefd97a6b0404dd2a5ca6b?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>华尔街预测标普500指数明年还能再涨13%</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b617b4bbfa24c75819c2b3a326117e3a8b474fb21fb3e11d37e20c84a726e952?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>更多策略师大幅下调美股明年底目标位 标普500指数最低7000点</em>
 </p>
@@ -1393,11 +1452,11 @@
 </p>
 <p>不过陈希扬认为，部分坏消息已经逐步反映在目前的股价了。但他对过快加仓仍持谨慎态度，比较倾向在回调时逐步增持。至于会不会出现“圣诞老人涨势”，他说：“AI巨额投资和利率上升的忧虑还在困扰市场。此外，‘恐惧与贪婪情绪’也显示市场正处在极度恐惧状态。12月最直接的催化剂可能来自原油价格回落。这有望缓解市场对通胀的担忧，进而减弱进一步加息的势头。”
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e8d675eb543c9e2ac48cc0bc0613f23b38dd3e9455d059aa5c8804593fb65da&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e8d675eb543c9e2ac48cc0bc0613f23b38dd3e9455d059aa5c8804593fb65da?w=1200&ssl=1&quality=75"/>
 </p>
 <p>也有分析师在社交平台上举出支持“圣诞老人涨势”的理由，11月急跌已压低部分科技股估值，若美债收益率回落，资金可能回补之前减持的股票，小型股和其他行业也有机会接力。他们也承认逆风很可能来自通胀。物价仍高，就业增长却偏弱，美联储在控制通胀和维持就业间的取舍更难。再加上圣诞假期期间交易通常偏淡，任何涨势也容易被卖盘打断。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc7a30232952944d332d68ef895395825f84f1e7dbb9ab115c100b3231e5fbc1&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc7a30232952944d332d68ef895395825f84f1e7dbb9ab115c100b3231e5fbc1?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>展望2027年，华尔街主要金融机构对美市的看法仍指向上涨。（法新社）</em>
 </p>
@@ -1419,7 +1478,7 @@
 </p>
 <p>板块间表现的差异也可能比指数涨跌更明显。陈希扬认为，高利率若持续，美国金融股得面对融资成本和潜在的信用风险，财富管理和投资银行业务收费也可能承压。对于贵金属，他则审慎乐观，认为它们可对冲通胀和地缘风险。若美联储在下半年转趋温和，这板块有望受惠。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc22307d881051ce77a0faef3b3f128f4d3d234791706263db950a6ca954e433b&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c22307d881051ce77a0faef3b3f128f4d3d234791706263db950a6ca954e433b?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>从辞职到复职，英伟达首席执行官黄仁勋的去留牵动华尔街，也成了全球茶余饭后的话题。英伟达这场一波三折的风波，为2026年美股添了一个颇具色彩的结尾。（路透社）</em>
 </p>
@@ -1427,7 +1486,7 @@
 </p>
 <p>这场风波也让许多投资者重新审视企业的接班安排。涂骏祥就说，它暴露了AI投资中容易被忽略的关键人物风险。“技术领先或许足以支撑较高的估值，但投资者也该问，这部分的溢价有多少是来自对掌舵人的信任？”
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F811f165ac65fbd8c5fa225c6c68df7af91db65df7673df081bed8bc3c3b7ee7c&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/811f165ac65fbd8c5fa225c6c68df7af91db65df7673df081bed8bc3c3b7ee7c?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>今年12月2日，纽约证券交易所大厅内展示着股神巴菲特的照片。这位美国亿万富翁曾将一家濒临倒闭的新英格兰纺织厂发展成为今天的伯克希尔哈撒韦公司，并跻身史上最成功的投资者之列。巴菲特在今年12月1日去世，享年96岁。（法新社）</em>
 </p>
@@ -1450,11 +1509,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261225-10203525</id>
     <title>安永：新加坡稳居印度企业海外投资首选地</title>
-    <updated>2026-12-25T07:14:11.697132+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>王阳发</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F850562dfa567f86f7143846b6ac376681ce70f9b7515186e344bc096684b35b7%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/850562dfa567f86f7143846b6ac376681ce70f9b7515186e344bc096684b35b7?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>卢特拉指出，新加坡凭借优越的地理位置、成熟完善的金融市场、广泛的协定网络、稳定的监管框架，以及作为进入东南亚市场门户的优势，长期以来一直吸引着印度企业。 （档案照片）</em>
 </p>
@@ -1468,11 +1527,11 @@
 </p>
 <p>卢特拉指出，新加坡凭借优越的地理位置、成熟完善的金融市场、广泛的协定网络、稳定的监管框架，以及作为进入东南亚市场门户的优势，长期以来一直吸引着印度企业。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bb8e994a5de9270cbd5f0e2179a94090dd47c27f520738bd095695ac6a62940&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bb8e994a5de9270cbd5f0e2179a94090dd47c27f520738bd095695ac6a62940?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>消息：获GIC支持的印度班丹金融服务探讨2027年上市</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6156b2618b77185b662cd6d3e02c3a5b2e393ff792026c2694cb04ee1f110f6c&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6156b2618b77185b662cd6d3e02c3a5b2e393ff792026c2694cb04ee1f110f6c?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>丰树产业浦那甲级办公楼落成 进一步扩大在印度足迹</em>
 </p>
@@ -1502,11 +1561,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261225-10202507</id>
     <title>明年私宅价格料增长最多4% 分析师看好四股首选华业和吉宝</title>
-    <updated>2026-12-25T07:14:11.697132+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>萧维旸</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06e54da9319d502e9167b5033b0c371bfccdbd27cfea583d7a6ae677e9a8bbcb%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06e54da9319d502e9167b5033b0c371bfccdbd27cfea583d7a6ae677e9a8bbcb?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>分析师预计明年私宅价格将稳定增长，全年增幅介于2%至4%。在收入稳步增长的背景下，更多组屋屋主有能力升级至私宅，这趋势将支撑房价。 （档案照片）</em>
 </p>
@@ -1520,11 +1579,11 @@
 </p>
 <p>对于凯德投资和城市发展，分析师则分别给予公允价3.47元和10.35元。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>忧通胀利率与经济放缓 房地产业者看淡下来半年市场</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb77acf63a4db6ea544bd23126476a1776104e3e816d3a54ba4773eb6d5522b0&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb77acf63a4db6ea544bd23126476a1776104e3e816d3a54ba4773eb6d5522b0?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>住宅销售强劲推升房地产股 有发展商股价今年涨逾80%</em>
 </p>
@@ -1549,11 +1608,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261225-10202618</id>
     <title>新交所ETF数量增三成 11个月交易额逾110亿元</title>
-    <updated>2026-12-25T07:14:11.697132+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>罗美琪</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>在新加坡交易所挂牌的交易所挂牌基金（ETF）数量在12月达67只。今年前11个月的交易额达111亿5000万元，已经超过2025年73亿元交易额53％。 （档案照片）</em>
 </p>
@@ -1567,11 +1626,11 @@
 </p>
 <p>此外，截至12月21日，新交所上市的ETF所管理的资产规模增加4.4％，从180亿增加至187亿。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F353f026186572519d6f3b915b84e975fb0bc68a2a7305e3d8a4c3c286b067ffa&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/353f026186572519d6f3b915b84e975fb0bc68a2a7305e3d8a4c3c286b067ffa?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>奕丰集团新交所推两只中国科技ETF 聚焦半导体与机器人</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d7cd6cd40612bed79266430980aac6de540b7cb6c30a94eb117308cb6a0feb9&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d7cd6cd40612bed79266430980aac6de540b7cb6c30a94eb117308cb6a0feb9?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新交所探讨扩大ETF产品阵容 或推出单一股票ETF</em>
 </p>
@@ -1595,11 +1654,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261224-10204028</id>
     <title>新加坡石油产品库存持稳在4300万桶</title>
-    <updated>2026-12-25T01:12:21.769825+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a385cf891cf21abf44ecd2c2f11c25c879d95e85fbf58a9f7f323a303171ee4%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a385cf891cf21abf44ecd2c2f11c25c879d95e85fbf58a9f7f323a303171ee4?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>路透社报道，在截至12月23日的一周内，新加坡这个亚洲主要燃料贸易枢纽的岸上石油产品库存总量为4316万桶，而前一周为4364万桶。 （档案照片）</em>
 </p>
@@ -1613,11 +1672,11 @@
 </p>
 <p>尽管柴油（diesel）和航空燃油（jet fuel）的净出口量有所增加，但中馏分油库存进一步增长，达到956万桶，创下两个多月以来的新高。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F670fd09d1978a2ba871a986140b4907a8390af8bfaae65b74c062a8db89fc773&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/670fd09d1978a2ba871a986140b4907a8390af8bfaae65b74c062a8db89fc773?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>中东供应回升 分析料2027年油市明显过剩</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F252115e5f475d221ce3f32b815a8e9552e46c4b48076e360a53cf2e836e1e88f&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/252115e5f475d221ce3f32b815a8e9552e46c4b48076e360a53cf2e836e1e88f?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>悉看大势：炼油石化业暖流回涌 启航向远方还须减碳</em>
 </p>
@@ -1642,13 +1701,13 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261224-10203893</id>
     <title>中云集团30日除牌 资金枯竭无法向股东提供现金退出要约</title>
-    <updated>2026-12-25T04:27:27.269137+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>萧维旸</name>
     </author>
     <content type="html"><![CDATA[<p>在凯利板挂牌、自去年4月1日起停牌的中云集团（SinoCloud，前称信天集团），会在12月30日早上9时正式除牌。同时，由于财务状况恶化，且未获股东或第三方支持，集团无法向股东提供现金退出要约（cash exit offer）。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75"/>
 </p>
 <p>除牌后，中云集团将成为在百慕大注册的非上市公司，不再受凯利板条例约束，股份流动性极为有限。 （档案照片）
 </p>
@@ -1672,11 +1731,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261224-10203864</id>
     <title>亚洲银行假期期间 高度警惕网络攻击</title>
-    <updated>2026-12-25T01:12:21.769825+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6f0cd684805b2ceb715281e73e03a1aa7dba2d21041cfa912cd7f0026928c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef6f0cd684805b2ceb715281e73e03a1aa7dba2d21041cfa912cd7f0026928c9?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>银行也提醒客户在选购年终礼品时务必保持警惕。黑客或许正试图利用假期这一时机发动攻击，而人工智能技术的介入则进一步增强了这些攻击的破坏力。 （路透社档案照片）</em>
 </p>
@@ -1690,11 +1749,11 @@
 </p>
 <p>香港监管机构已指示各银行在假期期间保持高度警惕，并确保有充足的人员在岗。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4db9f0b54be5fc0b0711920bc7fa153d79ced41d75605cadbe0c6de892655135&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4db9f0b54be5fc0b0711920bc7fa153d79ced41d75605cadbe0c6de892655135?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>凯德星系统遭入侵 部分用户积分被盗用换礼券</em>
 </p>
@@ -1716,13 +1775,13 @@
   <entry>
     <id>https://www.zaobao.com.sg/finance/singapore/story20261224-10203614</id>
     <title>面临年底除牌风险 中华食品工业申请宽限至明年6月</title>
-    <updated>2026-12-25T14:38:58.163551+00:00</updated>
+    <updated>2026-12-26T00:45:54.326207+00:00</updated>
     <author>
       <name>萧维旸</name>
     </author>
     <content type="html"><![CDATA[<p>自2020年12月7日起停牌的中华食品工业（Sino Grandness Food Industry Group），因未能满足多项合规和复牌要求，面临在今年底除牌的风险。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c91d772b09d93772f7ad06295d9808c9bf41a61b6b455acf53d291210c48bcd%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c91d772b09d93772f7ad06295d9808c9bf41a61b6b455acf53d291210c48bcd?w=1200&ssl=1&quality=75"/>
 </p>
 <p>据新加坡交易所此前的规定，若中华食品工业无法在今年底前，补齐2024至2026财政年的财务报告、解决未偿还债务，以及提交可信的复牌方案，新交所有权将公司除牌。 （档案照片）
 </p>
@@ -1742,44 +1801,6 @@
     <category term="除牌"/>
     <category term="停牌"/>
     <published>2026-12-24T18:43:12+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/finance/china/story20261224-10203015</id>
-    <title>中国前11个月全行业对外直接投资1.04万亿人民币</title>
-    <updated>2026-12-25T14:38:58.163551+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa787687de52fee2e12b974eef01c7bd43757692d3f8262445babfcc5124b45f2%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>今年以来，中国企业的海外投资步伐明显放缓，前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%。图为在印度尼西亚南苏门答腊省巨港市拍摄的巨港垃圾焚烧发电项目，这是由中国企业投资建设的印尼首个垃圾焚烧发电项目，在12月7日正式投入运营。 （新华社）</em>
-</p>
-<p>（北京综合讯）今年前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%，以美元计为1528亿4000万美元（1986亿2700万新元），下降3.4%。
-</p>
-<p>据人民财讯报道，中国国家商务部及外汇局公布的统计数据也显示，今年1月至11月，中国境内投资者共对全球149个国家和地区的1万零314家境外企业进行非金融类直接投资，累计投资8342亿6000万元人民币，同比下降11.7%，以美元计为1221亿5000万美元，下降7.5%。
-</p>
-<p>今年以来，中国企业的海外投资步伐明显放缓。2025年，中国对外直接投资达2135亿8000万美元，较2024年的1922亿美元同比增长11.1%，写下历史新高，也让中国重返全球第二大对外投资国行列。
-</p>
-<p>安永中国海外投资业务部全球主管、“一带一路”主管周昭媚在报告中说，今年第三季，受利率升高及地缘政治持续不稳定等因素影响，中国非金融类对外直接投资及海外并购动能均减弱，海外投资节奏放缓。
-</p>
-<p>报告称，今年前三季中企宣布的海外并购总额为251亿美元，同比下降14%，第三季并购金额环比大幅下降36%。中企宣布的交易数量为262宗，同比下降15%，交易活跃度进一步降低。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4c48bb861b8e4f9293d65c0e1a3d8fe2f0be34ff4870f119b87d352e6b41ec&q=75"/>
-</p>
-<p align="center"><em>余虹：中国“一带一路”倡议日益走向公私营多元合作</em>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7407952731fe345db2a4fd6a5cbcd045e0edf36f01dd9fb8cc61de1b73768e66&q=75"/>
-</p>
-<p align="center"><em>中国社科院报告：中企投资拉美中东等地区风险较高</em>
-</p>
-<p>按并购金额计，采矿与金属业是前三季中企海外投资的最热门行业，并购金额同比大涨94%，主要涉及煤炭、有机硅、铝、铜锂、黄金等多类矿产，显示中企持续加强矿产资源布局。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/finance/china/story20261224-10203015"/>
-    <summary>（北京综合讯）今年前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%，以美元计为1528亿4000万美元（1986亿2700万新元），下降3.4%。</summary>
-    <category term="投资"/>
-    <category term="中国企业"/>
-    <category term="财经看点"/>
-    <published>2026-12-24T18:41:45+08:00</published>
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261225-10205434</id>

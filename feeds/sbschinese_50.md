@@ -62,7 +62,7 @@ Published 26 December 2026 11:23 am
 
 Published 25 December 2026 4:03 pm
 
-Updated 12 hrs ago, 11:07 pm
+Updated 13 hrs ago, 11:07 pm
 
 2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 
@@ -90,7 +90,7 @@ Updated 12 hrs ago, 11:07 pm
 
 Published 25 December 2026 3:16 pm
 
-Updated 12 hrs ago, 11:01 pm
+Updated 13 hrs ago, 11:01 pm
 
 Presented by Aaron Wan
 

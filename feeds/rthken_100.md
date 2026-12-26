@@ -1,3 +1,29 @@
+### Jake Paul re-thinks retirement after clash with rival
+
+*2026-12-26 08:23*
+
+It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumb...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882882_1_20261226082353.jpg&q=75"></div>
+
+Cedric Doumbe looks on after knocking down Jake Paul. Photo: Reuters
+
+It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumbe in their Christmas Eve fight. The day after Doumbe knocked him out with a left hook in the sixth round of their bout in Dubai, Paul shared an update on his Instagram on Friday. "Alright guys, got knocked out. Not gonna lie, it's sad. It hurts physically and mentally," Paul said. "It's embarrassing, but that's a part of this sport. I've been the guy standing over others in the most dangerous sport, knocking people out. You have to be willing to be on both sides of the coin. No excuses. Cedric did what he did. Congratulations to him." Paul (12-3, 7 KOs) shared that he had a CT scan that came back with a good result after the knockout. He added that he is in concussion protocol and "taking it a little bit slower right now." While not getting into future specifics, Paul made it clear that he doesn't intend for that fight — the second in a row in which he was knocked out after Anthony Joshua broke his jaw last December — to be his last. "We're gonna heal up, go back to the drawing board," Paul said. "... I didn't come this far to let one night define me. I appreciate all the love, all the support, all the people messaging me. We will take this on the chin, literally. I'm 29. This is one chapter, not the book. "... Six years ago, people said I wouldn't do anything in this sport. I've given everything to this sport, inside and outside of the ring. I'd do it all again in a heartbeat. There's a Teddy Roosevelt quote: ‘It's not the critic who counts. It's the man who is actually in the arena, who tries, face covered in dust, who comes up short, comes back and risks it all and dares to be great.' The man in the arena, that was me last night. But at least if you fall, you're falling while daring to do something great." Paul originally said he was a "man of his word" regarding his retirement pledge in his post-fight interview on Thursday, but fellow YouTuber and longtime rival KSI interrupted the interview and challenged him to a fight. "I'm sorry, bro," said KSI, who is 2-1 as a professional boxer after earning a TKO victory over Jordan Weeks on December 17 in his first fight since 2023. "I think your little fun is over. You've done your little AJ (fight). You've fought Doumbe and got slept. Now it's time for a real man to knock you out." "I'm ready, KSI," Paul replied. The two exchanged insults before a brief scuffle broke out among KSI, Paul and others who had entered the ring. No date or venue has been announced for a potential Paul-KSI fight. (Reuters)
+
+
+---
+### Tribe out of English Test side for eye surgery
+
+*2026-12-26 08:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882881_1_20261226081611.jpg&q=75"></div>
+
+England's Asa Tribe scored 56 and 36 on his debut in England's 218-run win in the first Test in Johannesburg. File photo: Reuters
+
+England batsman Asa Tribe will miss the rest of the Test series against South Africa after undergoing eye surgery in Johannesburg, an England team spokesperson announced on Friday. Tribe scored 56 and 36 on debut in England's 218-run win in the first Test in Johannesburg. He was propelled into the Test team a day after joining the squad when wicketkeeper-batsman Jamie Smith was ruled out by illness on the morning of the match. But he missed training for the second Test starting in Centurion on Saturday when it was reported he was ill. "Asa Tribe has been ruled out of the remainder of the Test series against South Africa after undergoing successful eye surgery in Johannesburg yesterday," the spokesperson said. "Asa is recovering in hospital and remains in excellent care from surgeons, theatre and ward staff," they added. No further details were announced but it was understood the surgery was related to his illness. (AFP)
+
+
+---
 ### Finland condemns suspected violations of its airspace
 
 *2026-12-26 08:09*
@@ -1193,31 +1219,3 @@ Dutch chip giant ASML warned on Tuesday that US legislation to tighten export co
 The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
 
 Chinese mainland stocks fell on Tuesday after the US House advanced legislation to tighten restrictions on Chinese tech companies' access to AI chips. In Hong Kong, the benchmark Hang Seng Index ended trading for the day by edging up 15 points, or 0.1 percent, to 22,230 turnover of HK$169.87 billion. The tech index dropped 97 points, or 2.7 percent, to 3,545 while the China Enterprises Index fell 22 points, or 0.3 percent, to 7,581. On the mainland, the Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on turnover of 644.18 billion yuan. The Shenzhen Component Index lost 211 points, or 1.95 percent, to end at 10,621 on turnover of 789.82 billion yuan while the ChiNext Index fell 80 points, or 3.4 percent, to 2,284 on turnover of 363.55 billion yuan. Shanghai's tech-focused Star50 index dropped around 3.5 percent. Leading the losses were 5G communication companies, with a sub-index tracking the sector tumbling 6.1 percent. AI and semiconductor shares also posted sizeable losses, with their respective sub-indexes plunging about four percent each. Meanwhile, China's securities regulator vowed to increase efforts to mitigate risks posed by AI to fairness and system security in capital markets, the China Securities Journal reported on Tuesday. Intel has won major purchase commitments for its new AI chips in China, sources told Reuters, seizing an opening in the world's second-largest economy created by rival Nvidia's deepening troubles. In Tokyo, the Nikkei ended 425 points, or 0.69 percent, lower at 61,013, reversing early gains amid more than three percent losses for chip-testing equipment makers Advantest and Tokyo Electron as well as a negative turn for SoftBank Group as OpenAI's potential IPO valuation fuel concerns. The broader Topix rose 11 points, or 0.3 percent, to 3,921. In Seoul, the Kospi fell 116 points, or 2.21 percent, to 5,173 as US chip-export curbs were telling in falls of 3.61 percent for Samsung Electronics and 5.21 percent for SK hynix. (Agencies)
-
-
----
-### New snub for Anwar as deputy PM move fails to pay off
-
-*2026-12-22 15:51*
-
-Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a f...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882454_1_20261222135650.jpg&q=75"></div>
-
-Anwar Ibrahim leaves the National Palace in Kuala Lumpur after the swearing-in. Photo: Reuters
-
-Malaysian Prime Minister Anwar Ibrahim's choice for a deputy skipped a swearing-in ceremony on Tuesday, dealing a fresh blow to the embattled leader a day after a key political coalition withdrew its support for his government. Mohamed Khaled Nordin did not attend the ceremony televised live from the Istana national palace, after his party, the United Malays National Organisation (UMNO), decided to reject any government appointments following its withdrawal of support. UMNO and the broader Barisan Nasional coalition it leads said on Monday they had lost confidence in Anwar, 79, accusing him of violating an agreement that led to the formation of the unity government that brought him to power in 2022 following a hung parliament. They said all members holding cabinet posts – including Khaled as defence minister – were deemed to have resigned and urged Anwar to dissolve parliament and call for early elections. Anwar, however, said he still commanded a "comfortable majority" in parliament. He announced a cabinet reshuffle, including naming Khaled as deputy premier to replace Ahmad Zahid Hamidi, the UMNO president and Barisan Nasional chairman who led the withdrawal. But after a meeting late into Monday night, UMNO decided to reject any offer for cabinet posts. Khaled is an UMNO vice president, and the party said Anwar's move to pick him as his deputy "was merely a ploy to divide the party's top leadership and undermine... internal unity". "The reality is that the term 'Unity Government' is no longer relevant," UMNO said in a statement late Monday. Khaled's skipping the swearing-in ceremony suggests that Anwar may have underestimated Zahid's influence over UMNO, said Asrul Sani, associate vice-president at strategic advisory firm The Asia Group. "Anwar's attempt to retain UMNO's representation in government while moving beyond Zahid has not worked as intended," Asrul said. "At this point, the king may be the only figure capable of bringing UMNO back to the negotiating table with Anwar." Anwar's government now controls a diminished majority of around 126 seats – down from 156 – in the 222-seat parliament. Beyond finishing its term, "the bigger question is whether Anwar's coalition can remain electorally competitive" ahead of the next general elections which must be called by February 2028, Asrul said. Anwar's coalition failed to secure enough seats to form a government in Malaysia's 2022 general elections, prompting him to form an alliance with former political rivals Barisan Nasional with the king's blessing. (AFP)
-
-
----
-### Chinese express deliveries pass 200b a year in a first
-
-*2026-12-22 15:47｜Robert Yeap*
-
-The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the St...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882452_1_20261222132708.jpg&q=75"></div>
-
-The expansion of delivery services reflects the dawn of a growth driver for the economy. File photo: Reuters
-
-The nation's annual express delivery volume has surpassed 200 billion packages for the first time, data from the State Post Bureau showed on Tuesday. The country's 200 billionth parcel of the year, a shipment of computing servers handled by SF Express, was dispatched on Monday from Hangzhou, Zhejiang, to Ulanqab in the northern Inner Mongolia Autonomous Region. This milestone comes just five years after China's annual express delivery volume first surpassed 100 billion parcels. The continued expansion and steady improvements in the quality of China's postal and express delivery services reflect sustained economic growth, emerging growth drivers and an increasingly optimised economic structure, analysts said. The shipment highlights the growing role of the nation's courier industry in supporting the real economy. In recent years, Chinese courier companies have become increasingly embedded in advanced manufacturing supply chains, expanding beyond parcel delivery to provide integrated logistics and supply chain services. In Fujian, courier companies have developed tailored logistics solutions for battery giant CATL, integrating warehousing and distribution services into its production bases by sharing transport capacity and maximising vehicle loads on both outbound and return trips. In neighbouring Anhui province, logistics services for automaker Chery cover the entire process, from inbound logistics and finished vehicle distribution to after-sales services. Behind the increasingly efficient movement of parcels across regions is a denser and more geographically balanced delivery network. In the first 11 months of 2026, central and western China accounted for 20.9 percent and 10.5 percent of the country's total express delivery volume, respectively, up 1.1 percentage points and one percentage point from 2025, according to the bureau. (Xinhua)
