@@ -1,3 +1,69 @@
+### 曾借抵制潮开设58家分店 马国本土炸鸡连锁宣布停业
+
+*2026-12-26 21:51｜8world*
+
+摘要：马来西亚本土炸鸡连锁Ahmad’s Fried Chicken宣布停业，仅剩四家分店营业至明年1月25日。
+
+管理层承认多次重振业务未果，停业主因是管理不善，并向员工、伙伴和顾客致歉。
+
+品牌曾借抵制西方快餐浪潮快速扩张，鼎盛有58家分店；后因品控争议、热潮消退和客源流失走向关闭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F653835616_1529227795876245_8919867814439267942_n.jpg%3Fitok%3DF-fwUdwR&q=75"></div>
+
+马来西亚本土炸鸡连锁品牌Ahmad’s Fried Chicken。（图：Facebook/Ahmad’s Fried Chicken）
+
+曾在马来西亚抵制西方快餐浪潮中迅速崛起的本土炸鸡连锁品牌Ahmad’s Fried Chicken宣布结束营业，仅剩的四家分店将营业至明年1月25日。
+
+《星洲日报》报道，据悉，剩余四家分店分别位于雪兰莪州赛城、吉隆坡斯迪亚旺沙、布城及吉兰丹州敦绒。
+
+Ahmad’s炸鸡创办人今天（26日）通过Facebook发表声明，宣布即日起停止全国所有门店的运营。
+
+管理层坦言，尽管曾尝试多种方法重振业务，但经营受挫归根结底是因管理不善，最终不得不作出停业的决定。
+
+“做出这个决定并不容易，我们怀揣着宏大的梦想创立了Ahmad’s炸鸡，希望它能成为本地人的骄傲。”
+
+管理层也向员工、供应商、商业合作伙伴及顾客表达谢意，并就经营过程中出现的失误及不足致歉。他们也坦言，停业不仅影响公司，还波及员工及其家庭的生计。
+
+Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇当时发现，民众对本土炸鸡的兴趣日益浓厚，于是从烘焙业转行，并以丈夫童年小名“Ahmad”为品牌命名。
+
+随着马国掀起抵制西方快餐品牌的浪潮，主打由当地回教徒全资拥有的Ahmad’s炸鸡迅速崛起，并于2024年12月开设首家实体餐厅。短短七个月内，该品牌便扩展至30家分店，鼎盛时期更拥有58家分店。
+
+不过，在快速扩张期间，该品牌也频频遭网民诟病品控失衡。随着抵制热潮消退，加上客源流失，品牌虽曾尝试重组业务，最终仍难逃全面停业的命运。
+
+標籤：炸鸡店、马来西亚、Ahmad’s Fried Chicken
+
+
+---
+### 俄占区官员获普京提拔 出任俄北极地区代理州长
+
+*2026-12-26 21:31｜8world*
+
+摘要：普京任命36岁的马什考灿为俄罗斯摩尔曼斯克州代理州长。
+
+马什考灿曾在乌克兰的俄罗斯占领区任职，是普京提拔参与俄乌战事人员的最新例子。
+
+他接替上月因涉嫌重大贪腐被捕的原州长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F14%2F2026-05-12t144935z_1219486404_rc2p7laphxuz_rtrmadp_3_russia-missiles-test.jpg%3Fitok%3DcISvH4lT&q=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
+
+俄罗斯总统普京任命一名在乌克兰的俄罗斯占领区任职的官员，出任俄罗斯北极地区摩尔曼斯克州代理州长，接替上个月因涉嫌重大贪腐被捕的原州长。
+
+这是普京提拔积极参与俄乌战事人员的最新例子。普京早前曾承诺，为参与这场持续近五年战争的俄罗斯人提供晋升的机会。
+
+克里姆林宫宣布，普京任命36岁的马什考灿（Semyon Mashkautsan）为摩尔曼斯克州代理州长。
+
+標籤：俄罗斯、普京、乌克兰、北极、摩尔曼斯克州、Arctic Murmansk
+
+
+---
 ### 三巴旺圣诞夜发生车祸 涉摩托车和行人三人送院
 
 *2026-12-26 20:58｜8world*
@@ -12,7 +78,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/accident_at_sembawang.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Faccident_at_sembawang.jpeg%3Fitok%3D0e1tuGoE&q=75"></div>
 
 三巴旺圣诞夜发生交通事故。（图：tiktok/@the.irta）
 
@@ -28,7 +94,7 @@
 
 马来西亚移民局证实，马来西亚移民系统（MyIMMs）于今天早上（26日）9点41分发生技术故障，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于同一天早上11点38分全面恢复运作。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_204442.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_204442.png%3Fitok%3Dh5Op13N2&q=75"></div>
 
 新山苏丹依斯干达大厦综合大楼外大排长龙。（图： Facebook/I Love JB）
 
@@ -52,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_204336.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_204336.png%3Fitok%3DeOw9i6PY&q=75"></div>
 
 星期三（23日）发生的巴士连撞多车事件。（视频截图：Telegram/SGRoad Blocks/Traffic News）
 
@@ -136,7 +202,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_193548.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_193548.png%3Fitok%3Duu-4pFW1&q=75"></div>
 
 台北市长蒋万安（前左）上午出席台北市三合一选举感恩茶会，国民党主席郑丽文（前右）等人到场同台。（图：联合新闻网）
 
@@ -160,23 +226,23 @@
 
 
 ---
-### 日本多地降大雪 逾百航班取消
+### 日本多地降大雪 逾200趟航班取消
 
 *2026-12-26 19:12｜8world*
 
-摘要：日本本周末预计迎来入冬以来最强冷空气，多地大雪，航空公司取消逾100趟航班。
+摘要：日本本周末迎来入冬以来最强冷空气，多地大雪，航空公司取消逾200趟航班。
 
-日本航空取消逾80趟航班，全日空取消约30趟；26日至27日北部和西部日本海沿岸预计大雪。
+日本北部和西部日本海沿岸26日至27日料有大雪，近畿24小时降雪量可达80公分。
 
-气象部门提醒防范交通受阻、停电和雪崩，促请大雪地区居民尽量避免外出。
+气象部门提醒防范交通受阻、停电和雪崩，呼吁大雪地区居民尽量避免外出。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-日本这个周末预计迎来入冬以来最强的冷空气，多个地区出现大雪，导致航空公司取消超过100趟航班。
+日本这个周末预计迎来入冬以来最强的冷空气，多个地区出现大雪，航空公司取消的航班增加到超过200趟。
 
-《法新社》报道，日本两大航空公司日本航空和全日空分别取消了超过80趟和大约30趟航班。
+《法新社》报道，日本两大航空公司日本航空和全日空分别取消了超过100趟和95趟航班。
 
 《日本放送协会NHK》早前引述日本气象厅的消息报道，。
 
@@ -206,7 +272,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg%3Fitok%3DUoRO_te9&q=55"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 由于担心边境地区经济受到冲击，泰国政府重新审视将450泰铢（约17新元）的入境旅游费，扩大至由陆路和海路入境的外国游客的决定。
 
@@ -248,7 +314,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_190302.png?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克海军。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_190302.png%3Fitok%3DIqQn96fS&q=75"></div><p align="center"><em>伊拉克海军。（图：法新社）</em></p>
 
 伊拉克一个高级代表团抵达伊朗首都德黑兰，就近期一连串油轮遇袭事件，以及伊拉克政府推动亲伊朗武装组织的武器纳入国家管控等问题举行磋商。
 
@@ -320,13 +386,13 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/image_-_2026-12-26t174927.784.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimage_-_2026-12-26t174927.784.jpeg%3Fitok%3D-Km92PNV&q=75"></div>
 
 位于乌节路的Be Salon发廊也观察到，近期前来理发的学生有所增加，不过由于不少顾客习惯提前规划，理发需求相对分散。（图：曾琬瑜）
 
 新学年即将开始，不少家长陆续带孩子理发。受访理发业者指出，过去两个星期，理发的学生人数有所增加，预计开学前一个星期将迎来高峰期。 印刷业者也赶着印制教材，为新学年做准备。有印刷业者指出，接到更多来自补习中心的订单，这个月同上个月相比，增加约一成。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_173829.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_173829.png%3Fitok%3DqoRp3Eed&q=75"></div>
 
 位于武吉知马购物中心excelprint solutions印刷店，12月份的整体印刷订单比11月份增加约一成，补习中心主要印制新学年的课程表、练习簿、测验卷和参考答案等，部分教材的印刷量可达数千份。（图：曾琬瑜）
 
@@ -354,7 +420,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/img_6394.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimg_6394.jpg%3Fitok%3D2yn81R6u&q=75"></div>
 
 邻里商店陈列各式各样的新春饰品。五金店Y.Y.House指“金蒜”颇受欢迎，寓意“年年有钱算”。（图：黄秋怡）
 
@@ -362,7 +428,7 @@
 
 记者今早（26日）走访位于芽笼的沈氏坊巴刹与熟食中心，远远就能看到高挂的大红灯笼，走近还能闻到阵阵牛油香。圣诞节才刚过，这里已洋溢着浓浓的年味。 循着香气来到老字号汉发糕饼屋（Hung Huat Cakes and Pastries），只见黄梨挞、青豆饼和榴梿球等各式年饼已摆上货架。业者已推出约30种年饼，并陆续接到顾客的订单。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/img_6382.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimg_6382.jpg%3Fitok%3DJFe7mp-l&q=75"></div>
 
 沈伟杰手握2027新春系列的新产品——榴梿球。（图：黄秋怡）
 
@@ -370,7 +436,7 @@
 
 同样赶在圣诞节前开卖年货的，还有位于饼店对面的童年装饰店（Childhood Toys & Festival Decoration Shop）。圣诞帽还没收起，红包封、灯笼和各式新春饰品已陆续登场，两个佳节的装饰品同场争艳。 老板黄敦平说，店家从12月中旬就开始售卖新年装饰品，这种提早迎接农历新年的做法已持续多年。 他一般会提前半年订货，如果两个佳节相隔较近，就会同时售卖圣诞商品和新年饰品。 “这样的安排也方便顾客一次过买齐两个佳节的装饰品，等家里大扫除后，就能直接换上新春装饰。” 黄敦平观察到，今年12月的买气比去年同期略逊，不过，购买新年饰品的顾客当中，约七成使用邻里购物券付款。 他说：“印象深刻的是一名30多岁的女顾客，一次购买价值两三百元的商品，单是红包就花了100多元。她一开始问我可不可以用邻里购物券，我说可以，她就把所有邻里购物券都用光。” 黄敦平认为，随着购物券使用期限临近，加上使用购物券无需自掏现金，一些顾客也更舍得消费。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/childhood_toys.png?w=800&ssl=1&quality=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fchildhood_toys.png%3Fitok%3DOBkDG3YK&q=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
 
 在大巴窑一带，不少邻里商家也已摆出年货，吸引民众上门挑选。 五金店Y.Y. Household早在12月初就开始售卖新年饰品。店员洪键颂说，不少顾客希望有更多款式可供选择，因此店家每年都会提早备货。目前约六至七成顾客是来购买年货的。 达人面包店（Baker Talent）则从12月22日开始售卖年饼，比往年更早。 店员吴声娇坦言，提早开卖是为了争取更多生意。 “行情不好，要早一点。” 虽然一些顾客认为现在办年货还太早，但也有人趁着促销，一次买下七八罐年饼。 除了邻里小店，超市也从圣诞前夕开始陆续将各式年饼摆上货架。 有受访民众表示，趁年货刚上市，款式齐全，看到心仪的新年饰品就会考虑买下，以免日后商品售罄，想买也买不到。 也有民众乐见圣诞与新春的热闹氛围交织，认为商家提早摆出年货，更添逛街的乐趣。 “现在有佳节气氛，大家都喜欢出来逛逛，是最好的时节。”
 
@@ -538,13 +604,13 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4269.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4269.jpg%3Fitok%3D9RQHCfyr&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4266.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>双溪勿洛站。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4266.jpg%3Fitok%3DXMsnRewT&q=75"></div><p align="center"><em>双溪勿洛站。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_3919.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3919.jpg%3Fitok%3DAFwh_ZgK&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_3893.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3893.jpg%3Fitok%3DXSn3J6ay&q=75"></div>
 
 靠近双溪勿洛地铁站的勿洛熟食中心，在地铁站启用第一天，迎来大批食客。有摊主表示，这个周末的生意特别好。 一名摊主说：“生意多70%了，那时候还没通车我的生意很差，差50%到60%吧。今天很好、很热闹、很开心。” 也有摊主指出：“现在很热闹，毕竟是第一天通车，生意到底会如何，日久见真章，现在还可以。”
 
@@ -576,7 +642,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -590,9 +656,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -692,7 +758,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_3.png%3Fitok%3DZ3PAfoVm&q=75"></div>
 
 马来西亚新山关卡今早（26日）因自动通关系统故障，人龙一度延伸至马路。（图：KK、danny7jebatt）
 
@@ -708,7 +774,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 梁先生表示，队伍一度完全没有移动，恢复移动后，情况也相当混乱。大概近一小时后，他才通过自动通关系统过了关卡。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_2.png%3Fitok%3D582qTLrL&q=75"></div>
 
 马来西亚新山关卡今早（26日）自动通关系统故障，出现人龙。（图：受访者提供）
 
@@ -726,7 +792,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 她说，早上11点过后，关卡大楼内外都挤满了人。所幸她排到的人工柜台处理速度较快，在早上11点半过后顺利通关。当时，自动通关闸门也已恢复运作。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_at_5.35.06_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_at_5.35.06_pm.png%3Fitok%3DaLGd5_P1&q=75"></div>
 
 新加坡旅客李先生早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客，决定调头返回。（图：李先生）
 
@@ -1030,46 +1096,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 
 ---
-### 七名菲律宾人在马国被判监 菲重申对沙巴部分地区拥有主权
-
-*2026-12-25 17:11｜8world*
-
-摘要：7名菲律宾人因违反马来西亚枪械和移民法令被判监15年后，菲律宾重申对沙巴部分地区的主权声索。
-
-菲律宾外交部称将依据国际法，以和平方式维护声索，并为7人提供领事、法律和人道主义援助。
-
-菲地方官员称7人船只因引擎故障漂入马国水域，呼吁重新审视案件；马来西亚坚持对沙巴拥有主权。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F06%2Fistock-1146172872.jpg%3Fitok%3D0PpzLUBL&q=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
-
-随着七名菲律宾人因违反马来西亚枪械和移民法令，各被判坐牢15年后，菲律宾重申对沙巴部分地区拥有主权的立场，并表示将继续通过和平方式寻求实现主权声索。
-
-据菲律宾《每日询问者报》报道，菲律宾外交部星期三（23日）发表声明重申，菲律宾作为苏禄苏丹国的主权继承者，享有相关历史和法律权利，且从未放弃对北婆罗洲（沙巴）部分地区的主权声索。
-
-菲律宾外交部表示，将继续依据国际法，通过和平方式维护长期以来的主权声索。
-
-被判监的七名菲律宾人包括两名警员和五个平民。他们这个月8日在沙巴外海被捕，并于17日被马国法庭判刑。
-
-菲律宾外交部承诺继续为七人提供领事、法律和人道主义援助，并同当地有关当局协调，保障七人的权益和福祉，确保他们能够通过现有法律途径寻求救济。
-
-菲律宾塔威塔威省省长萨利（Yshmael Sali）早前指七人乘坐的船只因引擎故障而漂入马国水域，呼吁沙巴首席部长哈芝芝诺重新审视案件。
-
-菲律宾其他地方官员和参议员也呼吁释放七人，让他们安全返国，并通过法律和外交程序的方式解决事件。
-
-沙巴主权问题长期以来是马菲两国的争议焦点。菲律宾的主权声索源于苏禄苏丹国对北婆罗洲部分地区的历史领土权利。
-
-马来西亚则坚持对沙巴拥有主权。沙巴于1963年成为马来西亚联邦的一部分。
-
-这项领土争议在2013年再度升温。当时，苏禄苏丹贾马鲁尔·基拉姆三世（Jamalul Kiram III）的追随者前往沙巴拿笃宣示主权，同马国安全部队爆发冲突。
-
-標籤：沙巴、菲律宾、苏禄、Sabah
-
-
----
 ### 孟加拉前总理哈西娜拟回国 数千名支持者上街示威
 
 *2026-12-26 17:06｜8world*
@@ -1084,7 +1110,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_171715.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_171715.png%3Fitok%3DZf_qF6y6&q=75"></div>
 
 2026年12月26日，印孟口岸加强安保，据报孟加拉前总理哈西娜拟下周返孟。（图：路透社/Adnan Abidi）
 
@@ -1295,40 +1321,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 另外，教宗在主持圣诞节弥撒时，也提醒人们不要把经济利益置于人类生命之上，并指出人工智能带来的挑战日益复杂和迫切。
 
 標籤：罗马天主教教宗、教宗良十四世、乌克兰、卡萨、苏丹、战火
-
-
----
-### 美国军舰在圣诞节期间出现在古巴附近海域
-
-*2026-12-26 10:25｜8world*
-
-摘要：美国一艘军舰平安夜出现在距古巴海岸约12公里海域，加剧美古紧张下古巴民众对军事袭击的忧虑。
-
-美军近日在加勒比海及关塔那摩湾基地附近军演；古巴已调整国防计划、加强戒备。
-
-美国切断古巴燃料供应后双边关系恶化；特朗普政府多次暗示可能入侵，古巴誓言抵抗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_2.png%3Fitok%3Dg8008Zbz&q=75"></div>
-
-美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
-
-美国一艘军舰在圣诞节期间出现在古巴附近海域。随着美古关系日趋紧张，古巴民众对美国可能发动军事袭击的忧虑加剧。
-
-路透社核实的一段社交媒体视频显示，一艘游轮的乘客在平安夜发现美国军舰出现在距离古巴海岸约12公里的海域。乘客也看到军舰上有直升机。
-
-美军近日在加勒比海展开一系列海上和两栖军事演习，包括在美国位于古巴关塔那摩湾的海军基地附近举行军演。古巴政府也已调整国防计划，加强军事戒备，以应对美国可能发动的袭击。
-
-美军南方司令部和古巴驻美国大使馆都没有立即回应路透社的询问。
-
-美国几个月前切断古巴的燃料供应后，两国关系持续恶化，古巴的经济危机进一步加剧，旅游业也受到重创。
-
-美国总统特朗普领导的政府多次暗示可能入侵古巴。古巴政府则誓言抵抗任何企图推翻古巴社会主义制度的行动。
-
-標籤：美国军舰、圣诞节、古巴 Cuba
 
 
 ---
@@ -2088,7 +2080,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg?w=800&ssl=1&quality=75"></div>
 
 切尔西以0比2，输给十人作战的埃斯顿维拉。（图：路透社）
 
@@ -2287,8 +2279,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu.jpg%3Fitok%3Dx2k4BIUK&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 

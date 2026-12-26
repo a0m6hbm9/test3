@@ -28,7 +28,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 *2026-12-26 14:51｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlgWiLoIJM27_VyCpizF8bVWQyF7WnEKJQQYQ78rOxZBJwihhy9yTk_r-y54mM5vhzPS4-ZFw9ZWhYjd6SfKSqMA/vnanet-potal-an-giang-thu-hoach-dat-gan-595000-tan-thuy-san.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlgWiLoIJM27_VyCpizF8bVWQyF7WnEKJQQYQ78rOxZBJwihhy9yTk_r-y54mM5vhzPS4-ZFw9ZWhYjd6SfKSqMA/vnanet-potal-an-giang-thu-hoach-dat-gan-595000-tan-thuy-san.jpg.webp"></div>
 
 为落实越共第十四届中央委员会关于将越南建设成为海洋强国的第20号决议（20-NQ/TW），安江省提出到2030年发展成为全国重要的海洋经济中心，推动海洋经济产业朝着现代化、绿色化和智能化方向发展，以数字化转型为动力、以环境保护为基础，并以提高沿海和海岛地区居民生活水平为目标。
 
@@ -60,7 +60,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
 
@@ -492,7 +492,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 据胡志明市各出口加工区和工业园区管理委员会统计，2026年该市各出口加工区、工业园区及自由贸易区吸引投资总额预计超过166.5亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhknXg8_MCzokRn8gyMm70Rg/2026-12-25a13.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhknXg8_MCzokRn8gyMm70Rg/2026-12-25a13.png.webp"></div>
 
 据越通社报道，各自由贸易区吸引注册投资总额超过255.478万亿越盾（约合98亿多美元）。各出口加工区和工业园区吸引投资预计达68亿美元，完成2026年年度计划（42.5亿美元）的158.93%。在各出口加工区和工业园区的外商直接投资（FDI）预计超过50亿美元，其中包括120个新批项目（注册总额超37亿美元）和164个增资项目（增资总额超13亿美元）。
 
@@ -586,7 +586,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp"></div>
 
 就两国形势与合作方向交换意见时，郑文决同志高度评价越中关系取得的积极发展；强调需继续巩固社会基础，增进两国人民特别是青年一代的相互了解与友好情谊。在数字媒体和社交媒体影响力日益深远的背景下，思想与宣传工作机构需创新传播内容与方式，主动弘扬两国关系的美好价值，为减少虚假信息的影响作出贡献。
 
@@ -1350,13 +1350,15 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 类别
 
+2026年12月26日周六 08:08 Nhan Dan Online
+
 * 视频
 
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
 
-2026年12月25日星期五 20:30
+2026年12月25日星期五 07:30
 
-; "Facebook"); "Twitter"); "Gửi mail"); "Print")
+; "Facebook"); "Twitter"); "Print")
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/eQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w/chung-khoan-20-7.png.avif?w=800&ssl=1&quality=75"></div>
 
@@ -1366,17 +1368,17 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 滚动新闻
 
-2026年12月10日星期四 19:22 2026年12月10日越南证券市场数据一览 【图表新闻】
+10/12/2026 06:22 2026年12月10日越南证券市场数据一览 【图表新闻】
 
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
 
-2026年12月09日星期三 15:37 12月9日越南证券市场数据一览 【图表新闻】
+09/12/2026 02:37 12月9日越南证券市场数据一览 【图表新闻】
 
-2026年12月09日星期三 09:02 越南外汇和黄金市场的相关信息【图表新闻】
+08/12/2026 20:02 越南外汇和黄金市场的相关信息【图表新闻】
 
-2026年12月08日星期二 23:17 12月8日越南证券市场数据一览 【图表新闻】
+08/12/2026 10:17 12月8日越南证券市场数据一览 【图表新闻】
 
-2026年12月08日星期二 13:52 ESG标准化——提升上市企业竞争力
+08/12/2026 00:52 ESG标准化——提升上市企业竞争力
 
 
 ---
@@ -1410,7 +1412,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 

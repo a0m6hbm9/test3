@@ -212,22 +212,6 @@ Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 
 
 
 ---
-### Dua kapal tangki minyak terbakar di Selat Hormuz, utara Pulau Ghanam: IRGC
-
-*2026-12-25 13:45｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/AFP__20260217__97WK48C__v1__HighRes__IranUsConflictIrgcDrills.jpg?w=1200&ssl=1&quality=75"></div>
-
-TEHRAN, 25 Dis: Tentera Laut Kor Pengawal Revolusi Islam (IRGC) memaklumkan pada Jumaat bahawa dua kapal tangki minyak terbakar susulan dua letupan berasingan di perairan timur Selat Hormuz dan utara Pulau Ghanam.
-
-Agensi Berita Republik Islam (IRNA) melaporkan bahawa Tentera Laut IRGC berkata insiden berkenaan berlaku selepas kedua-dua kapal terbabit melanggar periuk api, selain mendedahkan kapal tangki itu terlibat dalam aktiviti penyeludupan minyak menerusi pemindahan dari kapal ke kapal (STS).
-
-Menurut kenyataan itu, seluruh kawasan Selat Hormuz kekal berada di bawah pengawasan perisikan dan kawalan tentera laut berkenaan.
-
-Ia turut memberi amaran kepada pemilik kapal serta syarikat perkapalan bahawa tindakan terhadap sebarang pelanggaran maritim tidak hanya terhad di Selat Hormuz, sambil menegaskan bahawa meninggalkan laluan perairan itu tidak akan melepaskan tanggungjawab pihak yang terlibat. -TVS
-
-
----
 ### Polis rampas 31.40 gram Erimin 5 di Jalan Song
 
 *2026-12-26 04:17｜TVS*
@@ -247,6 +231,48 @@ Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, hasil pemeriksaan te
 Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember ini mengikut Seksyen 117 Kanun Prosedur Jenayah bagi membantu siasatan.
 
 “Kejayaan tangkapan itu hasil risikan berterusan serta kerjasama orang awam dalam usaha membanteras kegiatan pengedaran dan penyalahgunaan dadah,” tegasnya. – TVS
+
+
+---
+### Kanak-kanak Gaza berdepan musim sejuk membunuh ketika krisis kemanusiaan meruncing
+
+*2026-12-25 22:47｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-GAZA-AFP-PALESTIN-KANAKKANAK-01.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Lima kanak-kanak Palestin di Gaza dilaporkan meninggal dunia akibat kesejukan apabila hujan lebat dan banjir memburukkan lagi keadaan kemanusiaan hampir dua juta penduduk Palestin yang hilang tempat tinggal, kata seorang wartawan Palestin.
+
+Wartawan Agensi Berita dan Penerangan Palestin (WAFA) Sami Abu Salem berkata majoriti penduduk Palestin yang terpaksa berpindah kini berlindung di dalam khemah yang hanya menawarkan perlindungan minimum terhadap keadaan cuaca yang ekstrem.
+
+“Lima kanak-kanak telah meninggal dunia akibat kesejukan, manakala kira-kira 20 orang dilaporkan terkorban akibat insiden berkaitan musim sejuk termasuk banjir dan bangunan runtuh.
+
+“Kanak-kanak adalah antara golongan paling terdedah dan berdepan pelbagai ancaman termasuk pendedahan kepada cuaca sejuk, banjir, kebuluran serta penyakit akibat air tercemar dan sanitasi yang buruk.
+
+Bayangkan kami bukan tinggal di Eropah. Kawasan kami tidaklah terlalu sejuk seperti di Eropah; namun di sebalik itu, anak-anak kami mati akibat kesejukan,” katanya baru-baru ini menerusi program The Nation terbitan Bernama TV bertajuk “Palestine Beyond the Headlines: Gaza’s Ceasefire: A Correspondent’s View”.
+
+Mengulas lanjut, Sami berkata khemah yang menjadi terlalu panas pada musim panas dan terlampau sejuk pada musim sejuk itu tidak mampu menahan hujan lebat serta banjir, sekali gus menyebabkan banyak keluarga terus kehilangan tempat berteduh.
+
+Beliau berkata situasi itu amat berisiko kerana menurut sumber perubatan, sekurang-kurangnya 80 penduduk Palestin telah terkorban akibat rumah runtuh atau banjir di Gaza pada musim sejuk kali ini sahaja.
+
+“Kini di Gaza terdapat kira-kira 2,000 pusat perlindungan, 2,000 pusat penempatan pelarian dan mungkin 230,000 khemah. Khemah-khemah ini tidak mampu menahan air, hujan dan aliran deras.
+
+Ia tidak mampu menahan banjir di Gaza. Itulah sebabnya ramai yang kehilangan nyawa,” katanya.
+
+Beliau turut memaklumkan keadaan menjadi bertambah buruk akibat kekurangan bekalan elektrik dan bahan api yang menafikan kemudahan pemanas bagi keluarga pelarian sepanjang musim sejuk.
+
+Sami turut menekankan bahawa penduduk Palestin di Gaza termasuk kanak-kanak kini berdepan risiko penyakit seperti meningitis akibat pencemaran dan air yang tercemar.
+
+“Air tercemar sama ada berpunca daripada kumbahan, sanitasi yang teruk atau sebarang punca lain. Jadi, kita berdepan dengan meningitis dan ia sangat berisiko kepada kanak-kanak, dan mungkin ada kanak-kanak yang akan meninggal dunia akibat penyakit itu,” katanya.
+
+Beliau juga menyentuh kesan banjir terhadap sekolah sementara, kemudahan penjagaan kesihatan dan perniagaan kecil yang beroperasi di dalam pusat penempatan pelarian, yang seterusnya menjejaskan kehidupan komuniti yang sedia terkesan.
+
+Menurut beliau, bantuan makanan kemanusiaan semata-mata tidak mencukupi untuk menangani krisis itu kerana ramai penduduk Palestin turut memerlukan peluang pekerjaan bagi mendapatkan semula kebebasan dan maruah mereka.
+
+“Kami memerlukan peluang pekerjaan untuk bekerja dan hidup sebagai manusia, bukan sebagai pengemis. Masalah utama di sini adalah kanak-kanak. Anak-anak kami mati akibat kesejukan, mati akibat bencana, mati akibat banjir dan mati akibat penyakit,” katanya.
+
+Beliau menggesa agar serangan Israel serta kepungan ke atas Gaza dihentikan segera, sambil menyatakan organisasi kemanusiaan memerlukan akses yang lebih luas untuk menyalurkan bekalan asas, memulihkan infrastruktur dan menyokong pembinaan semula rumah yang rosak.
+
+Sami menegaskan bahawa tempat perlindungan sementara bukanlah penyelesaian yang mampan, sebaliknya penduduk Palestin yang terjejas memerlukan penempatan kekal serta akses kepada keperluan asas untuk meneruskan kehidupan seperti biasa. – TVS
 
 
 ---

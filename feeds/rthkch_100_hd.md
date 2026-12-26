@@ -1,8 +1,42 @@
+### Livi Bank流動應用程式有異常活動　轉數快功能暫停服務
+
+*2026-12-26 21:55*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
+
+Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
+
+數字銀行Livi Bank表示，昨日發現流動程式出現有限度的異常活動，目前無證據顯示有任何未經授權交易，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能，以實施額外保護措施保障客戶利益，其他銀行服務不受影響。 發言人說，客戶如有查詢或需要協助，可致電客戶服務熱線2929 2998，公司就事件帶來的不便致歉。
+
+
+---
+### 城巴座位疑藏針　男乘客報稱被刺傷臀部送院治理
+
+*2026-12-26 21:40*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
+
+一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
+
+一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。 警方晚上7時許接獲一名城巴司機報案，該輛巴士在黃竹坑道行駛期間，有乘客報稱被刺傷，並在座位發現一枝針。警方正調查事件。
+
+
+---
+### 伊拉克真主旅證實有成員被捕　要求民眾遠離美國駐巴格達大使館
+
+*2026-12-26 21:37*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
+
+伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
+
+
+---
 ### 寒冷天氣警告生效　明日市區最低氣溫9度左右
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -12,7 +46,7 @@
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -24,7 +58,7 @@
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -36,7 +70,7 @@
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -1061,37 +1095,3 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882809_1_20261225100316.jpg&q=75"></div><p align="center"><em>強烈季候風信號生效</em></p>
 
 天文台在早上10時，發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過40公里，陣風間中達烈風程度。
-
-
----
-### 本港今早各區氣溫普遍較昨日低4至5度　料周日市區最低約9度
-
-*2026-12-25 09:51*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882808_1_20261225095109.jpg&q=75"></div>
-
-天文台表示，與冷鋒相關的強烈冬季季候風正影響廣東沿岸，本港今早各區氣溫普遍較昨日低四至五度。 受到冷鋒相關的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫在9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷。天文台提醒市民注意保暖，並關顧長者及慢性病患者。 天文台又說，空曠地方特別是高地，風寒效應明顯，星期六稍後至星期日高地氣溫有機會接近冰點，提醒市民做足禦寒準備。
-
-
----
-### 大批市民乘高鐵往內地旅遊　業界稱短線團較受歡迎
-
-*2026-12-25 09:48*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882807_1_20261225104750.jpg&q=75"></div>
-
-早上有大批市民到西九站乘坐高鐵往內地旅遊。（郭志強攝）
-
-聖誕假期開始，入境處預計今日是陸路出境高峰期。早上有大批市民到西九站乘坐高鐵往內地旅遊。 香港外遊旅遊商協會主席陳志華表示，今個假期約有2000個旅行團出發，主要受假期日數或經濟因素等影響，市民較多選擇自由行。 他又說，高鐵團以短途的潮汕、貴州、桂林及廈門較熱門，而大灣區的短線團，例如中山、江門或順德亦受歡迎，有部分是遊學團。團費方面與去年相若，旅行社亦有提供優惠，以吸引更多客人。 旅遊促進會總幹事崔定邦表示，聖誕連元旦假期有約8至10日， 約有1000個入境旅行團，數目不少。昨日訪港旅客，包括內地及海外旅客，達到38萬人次，是相當大的數字。他又說，這數天不是內地假期，主要是自由行旅客，來港感受聖誕氣氛。
-
-
----
-### 內地股市初段靠穩
-
-*2026-12-25 09:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882805_1_20261225094104.jpg&q=75"></div>
-
-上證綜合指數較早時報3596點，升13點，升幅0.37%。（港台圖片）
-
-滬深股市在開市初段靠穩。 上證綜合指數較早時報3596點，升13點，升幅0.37%。 深證成份指數報10495點，升16點，升幅0.16%。 創業板指數報2242點，升4點，升幅0.22%。

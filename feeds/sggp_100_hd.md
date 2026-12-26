@@ -536,13 +536,13 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 ---
 ### 一男子遭工地吊车砸中致小腿断离
 
-*2026-12-26 14:21｜更新：2026-12-26 18:57｜竹江*
+*2026-12-26 14:21｜竹江*
 
 12月26日上午，位于胡志明市新福坊富美3工业园区内的陈成综合港工地一台吊车突然倒塌并砸向马路，不幸击中一名骑摩托车的男子，致其右小腿完全断离。
 
-据初步消息，12月26日上午8时30分左右，陈成综合港施工工地的一台吊车因钢丝绳断裂突然倒塌，横砸在乂靖苏维埃街（从51号国道通往丐密区域方向路段）上。恰在此时，29岁男子N.H.M.（居住于胡志明市隆田乡）驾驶摩托车途经该路段，不幸被倒下的吊车直接砸中。
-
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/mo-so-5jpg-7144.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>倒塌的吊车砸中摩托车。</em></p>
+
+据初步消息，12月26日上午8时30分左右，陈成综合港施工工地的一台吊车因钢丝绳断裂突然倒塌，横砸在乂靖苏维埃街（从51号国道通往丐密区域方向路段）上。恰在此时，29岁男子N.H.M.（居住于胡志明市隆田乡）驾驶摩托车途经该路段，不幸被倒下的吊车直接砸中。
 
 事故致使N.H.M.右小腿完全断离，摩托车严重损毁。事发后，周围群众迅速协助将断肢进行低温冰敷保存，并第一时间将伤者紧急送医抢救。
 
@@ -972,7 +972,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-26 09:23*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
@@ -984,7 +984,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-25 16:33*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
@@ -1812,7 +1812,7 @@ SGGP Đầu tư Tài chính
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 

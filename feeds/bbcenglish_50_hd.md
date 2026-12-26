@@ -1,6 +1,6 @@
 ### Police investigating double murderer Simon Levy over new sexual assault reports
 
-*2026-12-26 13:27*
+*2026-12-26 13:35*
 
 Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
 
@@ -16,7 +16,7 @@ One person was killed and 13 others injured in a strike in Kyiv, with attacks al
 ---
 ### Finland accuses Russia of new airspace violation, days after shooting down suspected missile
 
-*2026-12-26 13:21*
+*2026-12-26 13:50*
 
 Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 
@@ -30,19 +30,11 @@ After the exceptionally mild Christmas Day, heavy rain and strong winds could im
 
 
 ---
-### Man arrested on suspicion of Christmas Day murder
+### Boxing Day sales off to steady start, early data suggests
 
-*2026-12-26 08:08*
+*2026-12-26 13:45*
 
-The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
-
-
----
-### Watch: Thousands gather on beaches for Christmas Day swims
-
-*2026-12-26 08:09*
-
-More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.
+Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.
 
 
 ---
@@ -94,6 +86,14 @@ The mother-of-three wants to encourage other women and says that if you have amb
 
 
 ---
+### Watch: Thousands gather on beaches for festive swims
+
+*2026-12-26 14:02*
+
+More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
+
+
+---
 ### Unlicensed betting sponsors to be banned from Premier League
 
 *2026-12-26 06:07*
@@ -102,19 +102,19 @@ Gambling firms not licensed in the UK will be banned from sponsoring sports team
 
 
 ---
+### Man arrested on suspicion of Christmas Day murder
+
+*2026-12-26 08:08*
+
+The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
+
+
+---
 ### Boko Haram kills 56 Chad soldiers near Niger border, army says
 
 *2026-12-26 08:34*
 
 The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-
-
----
-### Dad and son rescued from beach mud on Christmas Day
-
-*2026-12-26 09:29*
-
-The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
 
 
 ---
@@ -134,11 +134,11 @@ The case of a young soldier allegedly beaten to death during a training session 
 
 
 ---
-### Rescuers search for survivors after deadly Ecuador landslides
+### Dad and son rescued from beach mud on Christmas Day
 
-*2026-12-26 03:50*
+*2026-12-26 09:29*
 
-At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
+The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
 
 
 ---
@@ -227,11 +227,3 @@ LeBron and Bronny James make history as the first father-son duo to play against
 *2026-12-26 10:13*
 
 The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.
-
-
----
-### The reasons behind Liverpool's curious running stats
-
-*2026-12-26 06:25*
-
-Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?

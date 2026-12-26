@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T10:58:00+00:00</updated>
+  <updated>2026-12-26T13:47:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf</id>
+    <title>North Korea's Kim opens ski resort in tourism drive</title>
+    <updated>2026-12-26T13:47:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.
+</p>]]></content>
+    <link href="https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.</summary>
+    <category term="News"/>
+    <published>2026-12-26T13:47:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf</id>
     <title>Far right in power: How Europe's parties compare to AfD</title>
@@ -102,10 +113,10 @@
     <id>https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf</id>
     <title>Sheikh Hasina plans to return to Bangladesh on December 28</title>
     <updated>2026-12-26T07:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
+    <content type="html"><![CDATA[<p>Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
 </p>]]></content>
     <link href="https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.</summary>
+    <summary>Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.</summary>
     <category term="News"/>
     <published>2026-12-26T07:09:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.</summary>
     <category term="World"/>
     <published>2026-12-25T10:51:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine: 48-hour Christmas ceasefire with Russia comes to an end</title>
-    <updated>2026-12-25T10:03:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.</summary>
-    <category term="News"/>
-    <published>2026-12-25T10:03:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf</id>

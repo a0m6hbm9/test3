@@ -1,3 +1,13 @@
+### North Korea's Kim opens ski resort in tourism drive
+
+*2026-12-26 13:47*
+
+Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.
+
+標籤：News
+
+
+---
 ### Far right in power: How Europe's parties compare to AfD
 
 *2026-12-26 10:58*
@@ -82,7 +92,7 @@ Russia has launched renewed missile attacks on Kyiv after ignoring calls to exte
 
 *2026-12-26 07:09*
 
-Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
+Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
 
 標籤：News
 
@@ -185,16 +195,6 @@ Syndey sees one of the coldest Christmas Day in years after heavy rainfall in th
 Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.
 
 標籤：World
-
-
----
-### Ukraine: 48-hour Christmas ceasefire with Russia comes to an end
-
-*2026-12-25 10:03*
-
-The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.
-
-標籤：News
 
 
 ---

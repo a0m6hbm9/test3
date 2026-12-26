@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T13:27:33+00:00</updated>
+  <updated>2026-12-26T14:02:08+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cj4ggx43ek5po</id>
     <title>Police investigating double murderer Simon Levy over new sexual assault reports</title>
-    <updated>2026-12-26T13:27:33+00:00</updated>
+    <updated>2026-12-26T13:35:20+00:00</updated>
     <content type="html"><![CDATA[<p>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
     <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
-    <published>2026-12-26T13:27:33+00:00</published>
+    <published>2026-12-26T13:35:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo</id>
     <title>Finland accuses Russia of new airspace violation, days after shooting down suspected missile</title>
-    <updated>2026-12-26T13:21:31+00:00</updated>
+    <updated>2026-12-26T13:50:26+00:00</updated>
     <content type="html"><![CDATA[<p>Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"/>
     <summary>Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.</summary>
-    <published>2026-12-26T13:21:31+00:00</published>
+    <published>2026-12-26T13:50:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
@@ -51,24 +51,14 @@
     <published>2026-12-26T10:09:42+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c35yydj582kvo</id>
-    <title>Man arrested on suspicion of Christmas Day murder</title>
-    <updated>2026-12-26T08:08:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
+    <id>https://www.bbc.co.uk/news/articles/cvy00939y8ydo</id>
+    <title>Boxing Day sales off to steady start, early data suggests</title>
+    <updated>2026-12-26T13:45:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c35yydj582kvo"/>
-    <summary>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.</summary>
-    <published>2026-12-26T08:08:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
-    <title>Watch: Thousands gather on beaches for Christmas Day swims</title>
-    <updated>2026-12-26T08:09:46+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmz77qnp82rdo"/>
-    <summary>More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.</summary>
-    <published>2026-12-26T08:09:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cvy00939y8ydo"/>
+    <summary>Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.</summary>
+    <published>2026-12-26T13:45:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
@@ -131,6 +121,16 @@
     <published>2026-12-26T07:43:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
+    <title>Watch: Thousands gather on beaches for festive swims</title>
+    <updated>2026-12-26T14:02:08+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cmz77qnp82rdo"/>
+    <summary>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.</summary>
+    <published>2026-12-26T14:02:08+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
     <title>Unlicensed betting sponsors to be banned from Premier League</title>
     <updated>2026-12-26T06:07:10+00:00</updated>
@@ -141,6 +141,16 @@
     <published>2026-12-26T06:07:10+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c35yydj582kvo</id>
+    <title>Man arrested on suspicion of Christmas Day murder</title>
+    <updated>2026-12-26T08:08:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c35yydj582kvo"/>
+    <summary>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.</summary>
+    <published>2026-12-26T08:08:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>
     <title>Boko Haram kills 56 Chad soldiers near Niger border, army says</title>
     <updated>2026-12-26T08:34:20+00:00</updated>
@@ -149,16 +159,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"/>
     <summary>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.</summary>
     <published>2026-12-26T08:34:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2kkx4k04gko</id>
-    <title>Dad and son rescued from beach mud on Christmas Day</title>
-    <updated>2026-12-26T09:29:57+00:00</updated>
-    <content type="html"><![CDATA[<p>The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2kkx4k04gko"/>
-    <summary>The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.</summary>
-    <published>2026-12-26T09:29:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>
@@ -181,14 +181,14 @@
     <published>2026-12-26T05:10:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cklyyvr00yvpo</id>
-    <title>Rescuers search for survivors after deadly Ecuador landslides</title>
-    <updated>2026-12-26T03:50:18+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
+    <id>https://www.bbc.co.uk/news/articles/cm2kkx4k04gko</id>
+    <title>Dad and son rescued from beach mud on Christmas Day</title>
+    <updated>2026-12-26T09:29:57+00:00</updated>
+    <content type="html"><![CDATA[<p>The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
-    <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
-    <published>2026-12-26T03:50:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm2kkx4k04gko"/>
+    <summary>The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.</summary>
+    <published>2026-12-26T09:29:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
@@ -299,15 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo"/>
     <summary>The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.</summary>
     <published>2026-12-26T10:13:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no</id>
-    <title>The reasons behind Liverpool's curious running stats</title>
-    <updated>2026-12-26T06:25:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no"/>
-    <summary>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?</summary>
-    <published>2026-12-26T06:25:23+00:00</published>
   </entry>
 </feed>
