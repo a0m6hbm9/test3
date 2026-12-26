@@ -1,3 +1,77 @@
+### 疑来自俄罗斯无人机闯波兰领空 坠毁东南部无人员伤亡
+
+*2026-12-27 07:26｜8world*
+
+摘要：一架相信来自俄罗斯的无人机26日傍晚闯入波兰领空，随后坠毁在东南部村庄，地点远离建筑物。
+
+波兰国防部长和军方说，迹象显示无人机受乌克兰军方电子战干扰，偏离原定路线。
+
+北约持续关注事件；近期多个北约成员国接连发生领空遭侵犯事件，引发俄乌战争外溢担忧。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_072630.png?w=1200&ssl=1&quality=75"></div>
+
+警方驻守在无人机坠毁的地点。（图：路透社）
+
+一架相信来自俄罗斯的无人机昨天（26日）傍晚闯入波兰领空，随后坠毁在东南部地区。
+
+波兰国防部长卡梅什（Kamysz）在社交媒体平台X发文说，当局已在波兰东南部一个村庄发现无人机残骸，坠毁地点远离建筑物。
+
+他说，种种迹象显示，这架无人机的飞行受到乌克兰军方干扰。
+
+波兰军方发言人也表示，乌克兰军方似乎利用电子战手段，导致无人机偏离原定飞行路线。
+
+一名北约官员表示，北约一直同波兰当局保持密切联系，并持续关注事态发展。
+
+近期，从芬兰到罗马尼亚，多个北约成员国接连发生领空遭侵犯的事件，引发外界担忧，俄乌战争可能蔓延到北约成员国。
+
+芬兰前天（25日）表示，当局两天前在境内击落的一个不明物体，极有可能是俄罗斯巡航导弹。
+
+今年11月，也曾有三枚俄罗斯巡航导弹闯入波兰领空后坠毁。
+
+標籤：无人机、坠毁、drone
+
+
+---
+### 以军空袭贝鲁特以南地区 目标锁定位真主党参谋长阿布·伊萨
+
+*2026-12-27 07:11｜8world*
+
+摘要：以色列国防军空袭贝鲁特以南地区，目标是真主党参谋长阿布·伊萨。
+
+这是以色列新政府上任后首次在黎巴嫩发动大规模袭击，也是6月停火以来最接近贝鲁特的空袭。
+
+以军称行动为消除迫在眉睫威胁；空袭前已知会美国并同美军协调。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_071059.png?w=1200&ssl=1&quality=75"></div>
+
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
+
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭，目标是真主党参谋长阿布·伊萨（Bilal Abu Issa）。
+
+这是以色列总理艾森科特领导的新政府宣誓就职以来，以军首次在黎巴嫩发动大规模袭击，也是今年6月在美国斡旋下达成的停火协议生效以来，以军最接近贝鲁特的一次空袭。
+
+一名以军官员告诉美国有线电视新闻网，这次空袭是为了消除迫在眉睫的威胁。
+
+这名官员说，以色列发现真主党多次试图重建军事力量，而阿布·伊萨是其中的核心人物之一。虽然目前还不清楚空袭的结果，但初步迹象令人乐观，以军将继续跟进。
+
+社交媒体上流传的视频似乎显示，贝鲁特以南多哈特霍斯地区一个住宅区内的公寓楼受损。
+
+以军发动空袭之际，真主党支持者继续在贝鲁特举行示威，部分示威者封锁了所有通往机场的道路。
+
+以色列官员透露，以方在发动空袭前已知会美国，并同美军就这次行动进行了充分协调。
+
+標籤：空袭、贝鲁特、艾森科特、Hezbollah、真主党
+
+
+---
 ### 内坦亚胡支持者再示威 警民冲突至少13名警员受伤
 
 *2026-12-27 06:54｜8world*
@@ -12,7 +86,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_065326.png%3Fitok%3DHiXOL0q-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_065326.png?w=1200&ssl=1&quality=75"></div>
 
 以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：美联社）
 
@@ -46,7 +120,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064952.png?w=1200&ssl=1&quality=75"></div>
 
 俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
 
@@ -80,7 +154,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064259.png%3Fitok%3D5qoN8LSQ&q=75"></div><p align="center"><em>曼彻斯特市队和纽卡斯尔。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064259.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼彻斯特市队和纽卡斯尔。（图：路透社）</em></p>
 
 客场作战的曼彻斯特市队在节礼日的第17轮比赛中，以2比1战胜纽卡斯尔。
 
@@ -106,7 +180,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Funtitled_design.jpg%3Fitok%3DkXfY6Fst&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/untitled_design.jpg?w=1200&ssl=1&quality=75"></div>
 
 圣诞佳节，一名女子在怡丰城的星巴克咖啡店内疑似突发疾病。（图：小红书/常晓雷）
 
@@ -162,7 +236,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_11.50.36_pm.jpeg%3Fitok%3DvMwZkIat&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_11.50.36_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 一辆小型巴士在切换车道时，同后方驶来的德士相撞，德士随即翻覆，小巴过后又撞上另一辆车。（图：Facebook/SGRV Admin）
 
@@ -198,7 +272,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F20200820_ls_maldives_img_20.jpg%3Fitok%3D1pew44Pb&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/20200820_ls_maldives_img_20.jpg?w=1200&ssl=1&quality=75"></div>
 
 马尔代夫度假村。（图：pbemedia）
 
@@ -230,7 +304,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_232123.png%3Fitok%3DBd1Ebhy9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_232123.png?w=1200&ssl=1&quality=75"></div>
 
 一家位于日本东京的连锁折扣店唐吉诃德（Don Quijote）。（图：共同社）
 
@@ -266,7 +340,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_224406.png%3Fitok%3DQIDIHXDj&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_224406.png?w=1200&ssl=1&quality=75"></div>
 
 有“中文电脑之父“美誉的仓颉输入法发明人朱邦复于25日辞世，享年89岁。（图：联合新闻网)
 
@@ -298,7 +372,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F261226-top10-l10-cte-bus.png%3Fitok%3D6OgbwhJJ&q=75"></div><p align="center"><em>261226-top10-l10-cte-bus</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/261226-top10-l10-cte-bus.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>261226-top10-l10-cte-bus</em></p>
 
 为什么开枪不射巴士轮胎？警方解释截停重型车辆风险。
 
@@ -348,7 +422,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fistock-486573959.jpg%3Fitok%3D-xCzHg0m&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/istock-486573959.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 日本一名三岁男童参加幼儿园组织的玩雪活动时失踪，随后被发现倒卧在一条水沟内，送院后宣告不治。
 
@@ -363,72 +437,6 @@
 警方表示，发现男童的排水沟就在孩童们玩雪的空地附近，沟内有水流过。
 
 標籤：滑雪、日本、男童
-
-
----
-### 曾借抵制潮开设58家分店 马国本土炸鸡连锁宣布停业
-
-*2026-12-26 21:51｜8world*
-
-摘要：马来西亚本土炸鸡连锁Ahmad’s Fried Chicken宣布停业，仅剩四家分店营业至明年1月25日。
-
-管理层承认多次重振业务未果，停业主因是管理不善，并向员工、伙伴和顾客致歉。
-
-品牌曾借抵制西方快餐浪潮快速扩张，鼎盛有58家分店；后因品控争议、热潮消退和客源流失走向关闭。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F653835616_1529227795876245_8919867814439267942_n.jpg%3Fitok%3DF-fwUdwR&q=75"></div>
-
-马来西亚本土炸鸡连锁品牌Ahmad’s Fried Chicken。（图：Facebook/Ahmad’s Fried Chicken）
-
-曾在马来西亚抵制西方快餐浪潮中迅速崛起的本土炸鸡连锁品牌Ahmad’s Fried Chicken宣布结束营业，仅剩的四家分店将营业至明年1月25日。
-
-《星洲日报》报道，据悉，剩余四家分店分别位于雪兰莪州赛城、吉隆坡斯迪亚旺沙、布城及吉兰丹州敦绒。
-
-Ahmad’s炸鸡创办人今天（26日）通过Facebook发表声明，宣布即日起停止全国所有门店的运营。
-
-管理层坦言，尽管曾尝试多种方法重振业务，但经营受挫归根结底是因管理不善，最终不得不作出停业的决定。
-
-“做出这个决定并不容易，我们怀揣着宏大的梦想创立了Ahmad’s炸鸡，希望它能成为本地人的骄傲。”
-
-管理层也向员工、供应商、商业合作伙伴及顾客表达谢意，并就经营过程中出现的失误及不足致歉。他们也坦言，停业不仅影响公司，还波及员工及其家庭的生计。
-
-Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇当时发现，民众对本土炸鸡的兴趣日益浓厚，于是从烘焙业转行，并以丈夫童年小名“Ahmad”为品牌命名。
-
-随着马国掀起抵制西方快餐品牌的浪潮，主打由当地回教徒全资拥有的Ahmad’s炸鸡迅速崛起，并于2024年12月开设首家实体餐厅。短短七个月内，该品牌便扩展至30家分店，鼎盛时期更拥有58家分店。
-
-不过，在快速扩张期间，该品牌也频频遭网民诟病品控失衡。随着抵制热潮消退，加上客源流失，品牌虽曾尝试重组业务，最终仍难逃全面停业的命运。
-
-標籤：炸鸡店、马来西亚、Ahmad’s Fried Chicken
-
-
----
-### 俄占区官员获普京提拔 出任俄北极地区代理州长
-
-*2026-12-26 21:31｜8world*
-
-摘要：普京任命36岁的马什考灿为俄罗斯摩尔曼斯克州代理州长。
-
-马什考灿曾在乌克兰的俄罗斯占领区任职，是普京提拔参与俄乌战事人员的最新例子。
-
-他接替上月因涉嫌重大贪腐被捕的原州长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F14%2F2026-05-12t144935z_1219486404_rc2p7laphxuz_rtrmadp_3_russia-missiles-test.jpg%3Fitok%3DcISvH4lT&q=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
-
-俄罗斯总统普京任命一名在乌克兰的俄罗斯占领区任职的官员，出任俄罗斯北极地区摩尔曼斯克州代理州长，接替上个月因涉嫌重大贪腐被捕的原州长。
-
-这是普京提拔积极参与俄乌战事人员的最新例子。普京早前曾承诺，为参与这场持续近五年战争的俄罗斯人提供晋升的机会。
-
-克里姆林宫宣布，普京任命36岁的马什考灿（Semyon Mashkautsan）为摩尔曼斯克州代理州长。
-
-標籤：俄罗斯、普京、乌克兰、北极、摩尔曼斯克州、Arctic Murmansk
 
 
 ---
@@ -766,6 +774,46 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 
 ---
+### 曾借抵制潮开设58家分店 马国本土炸鸡连锁宣布停业
+
+*2026-12-26 21:51｜8world*
+
+摘要：马来西亚本土炸鸡连锁Ahmad’s Fried Chicken宣布停业，仅剩四家分店营业至明年1月25日。
+
+管理层承认多次重振业务未果，停业主因是管理不善，并向员工、伙伴和顾客致歉。
+
+品牌曾借抵制西方快餐浪潮快速扩张，鼎盛有58家分店；后因品控争议、热潮消退和客源流失走向关闭。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F653835616_1529227795876245_8919867814439267942_n.jpg%3Fitok%3DF-fwUdwR&q=75"></div>
+
+马来西亚本土炸鸡连锁品牌Ahmad’s Fried Chicken。（图：Facebook/Ahmad’s Fried Chicken）
+
+曾在马来西亚抵制西方快餐浪潮中迅速崛起的本土炸鸡连锁品牌Ahmad’s Fried Chicken宣布结束营业，仅剩的四家分店将营业至明年1月25日。
+
+《星洲日报》报道，据悉，剩余四家分店分别位于雪兰莪州赛城、吉隆坡斯迪亚旺沙、布城及吉兰丹州敦绒。
+
+Ahmad’s炸鸡创办人今天（26日）通过Facebook发表声明，宣布即日起停止全国所有门店的运营。
+
+管理层坦言，尽管曾尝试多种方法重振业务，但经营受挫归根结底是因管理不善，最终不得不作出停业的决定。
+
+“做出这个决定并不容易，我们怀揣着宏大的梦想创立了Ahmad’s炸鸡，希望它能成为本地人的骄傲。”
+
+管理层也向员工、供应商、商业合作伙伴及顾客表达谢意，并就经营过程中出现的失误及不足致歉。他们也坦言，停业不仅影响公司，还波及员工及其家庭的生计。
+
+Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇当时发现，民众对本土炸鸡的兴趣日益浓厚，于是从烘焙业转行，并以丈夫童年小名“Ahmad”为品牌命名。
+
+随着马国掀起抵制西方快餐品牌的浪潮，主打由当地回教徒全资拥有的Ahmad’s炸鸡迅速崛起，并于2024年12月开设首家实体餐厅。短短七个月内，该品牌便扩展至30家分店，鼎盛时期更拥有58家分店。
+
+不过，在快速扩张期间，该品牌也频频遭网民诟病品控失衡。随着抵制热潮消退，加上客源流失，品牌虽曾尝试重组业务，最终仍难逃全面停业的命运。
+
+標籤：炸鸡店、马来西亚、Ahmad’s Fried Chicken
+
+
+---
 ### 马国通关系统全面恢复运作 当局持续监测确保稳定
 
 *2026-12-26 20:45｜8world*
@@ -796,7 +844,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg%3Fitok%3DUoRO_te9&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 由于担心边境地区经济受到冲击，泰国政府重新审视将450泰铢（约17新元）的入境旅游费，扩大至由陆路和海路入境的外国游客的决定。
 
@@ -838,7 +886,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_3.png%3Fitok%3DZ3PAfoVm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_3.png?w=1200&ssl=1&quality=75"></div>
 
 马来西亚新山关卡今早（26日）因自动通关系统故障，人龙一度延伸至马路。（图：KK、danny7jebatt）
 
@@ -854,7 +902,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 梁先生表示，队伍一度完全没有移动，恢复移动后，情况也相当混乱。大概近一小时后，他才通过自动通关系统过了关卡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_2.png%3Fitok%3D582qTLrL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_2.png?w=1200&ssl=1&quality=75"></div>
 
 马来西亚新山关卡今早（26日）自动通关系统故障，出现人龙。（图：受访者提供）
 
@@ -872,7 +920,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 她说，早上11点过后，关卡大楼内外都挤满了人。所幸她排到的人工柜台处理速度较快，在早上11点半过后顺利通关。当时，自动通关闸门也已恢复运作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_at_5.35.06_pm.png%3Fitok%3DaLGd5_P1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_at_5.35.06_pm.png?w=1200&ssl=1&quality=75"></div>
 
 新加坡旅客李先生早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客，决定调头返回。（图：李先生）
 
@@ -990,7 +1038,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=1200&ssl=1&quality=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -1176,6 +1224,32 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 
 ---
+### 俄占区官员获普京提拔 出任俄北极地区代理州长
+
+*2026-12-26 21:31｜8world*
+
+摘要：普京任命36岁的马什考灿为俄罗斯摩尔曼斯克州代理州长。
+
+马什考灿曾在乌克兰的俄罗斯占领区任职，是普京提拔参与俄乌战事人员的最新例子。
+
+他接替上月因涉嫌重大贪腐被捕的原州长。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F14%2F2026-05-12t144935z_1219486404_rc2p7laphxuz_rtrmadp_3_russia-missiles-test.jpg%3Fitok%3DcISvH4lT&q=75"></div><p align="center"><em>俄罗斯总统普京。（图：路透社）</em></p>
+
+俄罗斯总统普京任命一名在乌克兰的俄罗斯占领区任职的官员，出任俄罗斯北极地区摩尔曼斯克州代理州长，接替上个月因涉嫌重大贪腐被捕的原州长。
+
+这是普京提拔积极参与俄乌战事人员的最新例子。普京早前曾承诺，为参与这场持续近五年战争的俄罗斯人提供晋升的机会。
+
+克里姆林宫宣布，普京任命36岁的马什考灿（Semyon Mashkautsan）为摩尔曼斯克州代理州长。
+
+標籤：俄罗斯、普京、乌克兰、北极、摩尔曼斯克州、Arctic Murmansk
+
+
+---
 ### 印度非法煤矿爆炸 至少八死 数人失踪
 
 *2026-12-26 18:39｜8world*
@@ -1295,66 +1369,6 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 扎伊迪这个星期下令成立委员会，跟进调查油轮遇袭事件。
 
 標籤：伊拉克、伊朗、Iraq、Iran
-
-
----
-### 孟加拉前总理哈西娜拟回国 数千名支持者上街示威
-
-*2026-12-26 17:06｜8world*
-
-摘要：孟加拉前总理哈西娜计划28日从印度回国，数千名支持者上街示威。
-
-警方称，法里德布尔县示威者投掷汽油弹、焚烧轮胎，并破坏收费站等设施。
-
-哈西娜2024年被推翻后流亡印度，并在缺席审讯中因反人类罪被判死刑。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-流亡印度的孟加拉前总理哈西娜（Sheikh Hasina）计划在下星期一（28日）回国，数千名她的支持者走上街头示威，部分示威者投掷汽油弹。
-
-孟加拉高级警官加富尔向《法新社》表示，示威者在法里德布尔县（Faridpur）引爆汽油弹、焚烧轮胎，并破坏收费站及其他设施。
-
-法里德布尔县是哈西娜所属政党人民联盟（Awami League）的传统政治据点之一。
-
-现年79岁的哈西娜在2024年因血腥镇压学生领导的示威运动而被推翻，之后逃往印度。她因涉及反人类罪，在缺席审讯的情况下，被判处死刑。
-
-標籤：Sheikh Hasina、流亡海外、死刑、回国、孟加拉
-
-
----
-### 印度籍司机身份曝光 家属盼遗体运返家乡
-
-*2026-12-26 16:17｜8world*
-
-摘要：在新加坡快速公路连撞多车后遭警方击毙的40岁印度籍巴士司机，证实来自印度泰米尔纳德邦。
-
-23日事故造成45辆车受损、21人送院；司机纳兰基利多年来在新加坡私人运输公司任职。
-
-家属要求印度政府协助运返遗体；泰米尔纳德邦当局称接获求助后将协调处理。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Findia.jpg%3Fitok%3DdZ1vAOnU&q=75"></div>
-
-在新加坡因危险驾驶巴士而遭警方击毙的男子，证实来自印度坦贾武尔。（图：ETV Bharat）
-
-在快速公路连撞多辆车、遭警方击毙的40岁印度籍巴士司机 ，证实来自印度 泰米尔纳德邦 （Tamil Nadu）。死者家属呼吁印度政府提供协助，希望将遗体运返家乡。
-
-印度新闻网站ETV Bharat报道，死者纳兰基利（Nalangilli Nagarajan）来自 泰米尔纳德邦 坦贾武尔县（Thanjavur）奥拉塔纳杜（Orathanadu）附近的东蓬纳普尔村（Ponnapur East）。
-
-他多年来在新加坡一家私人交通运输公司担任司机。
-
-据之前的报道，纳兰基利于星期三（23日）晚上驾驶公司的巴士，在快速公路连撞多车，造成45辆车受损、21人受伤送院。司机最终遭我国警方击毙。
-
-据报道，纳兰基利遗下妻子梅加拉（Megala）及一对子女，家属接获噩耗后，深感震惊，并呼吁印度当局协助将遗体运返家乡。
-
-死者父亲纳加拉詹（Nagarajan）表示，儿子从未想过伤害任何人，对于儿子的遭遇感到悲痛。
-
-標籤：印度、India、巴士司机、家属、遗体、CTE巴士撞多车
 
 
 ---

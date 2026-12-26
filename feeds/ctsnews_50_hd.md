@@ -190,7 +190,7 @@
 
 *2026-12-24 14:07｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c4/19/f8/7e/c419f87ea52fb6adeaa2a1c76622f5d5.webp"></div>
 
 磊山保經2026年在企業治理、財務管理、數位創新、人才培育、品牌傳播及社會責任等領域，共獲16項獎項及認證肯定，自2010年創立以來累計達160項。來自不同領域的肯定，不僅展現磊山各部門的專業實力，也反映企業多元且均衡發展的經營成果，其中，記錄《你 我 我們音樂會》的微電影《讓愛，成為彼此的光》，於12月22日獲頒「2026第十屆台北金鵰微電影展」網路最佳人氣獎，也是本屆唯一獲獎的保經公司。
 
@@ -206,15 +206,15 @@
 
 磊山持續將企業的專業與資源轉化為社會影響力，讓企業成長與社會共好相互成就。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F48%2F32%2F02%2F12%2F483202128bfa0f74ab3447eb1332f238.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/48/32/02/12/483202128bfa0f74ab3447eb1332f238.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F61%2Fe9%2F18%2F5a61e91855291b9e7f00e378bc16f5bc.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/5a/61/e9/18/5a61e91855291b9e7f00e378bc16f5bc.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110527.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110285.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109458.jpg"></div>
 
 標籤：公益
 
@@ -268,7 +268,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

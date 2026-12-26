@@ -272,7 +272,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 *2026-12-26 14:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社东京26日电） 日本受入冬以来最强冷空气南下影响，今天从北海道至中国地方的日本海侧降下大雪，全日本国内线有204架次航班取消。
 
@@ -290,7 +290,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 *2026-12-26 14:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社朱巴26日电） 南苏丹相关当局官员告诉法新社，昨天有一架军用直升机在国内北部地区坠毁，导致15人死亡。
 
@@ -310,7 +310,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 *2026-12-26 14:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社印度斯利那加26日电） 印度官员今天表示，印度控制的克什米尔地区发生雪崩和落石灾情，造成至少7人死亡，多人受伤。恶劣天候也严重影响这个喜马拉雅山区热门旅游胜地的交通。
 
@@ -332,7 +332,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 *2026-12-26 13:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社利马25日电） 秘鲁东南部近日发生与圣婴现象（El Nino）相关的土石流灾害，当地一位官员今天表示，死亡总数已经增加到73人，而且还有数十人下落不明。
 
@@ -356,7 +356,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 *2026-12-26 11:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 （法新社基督城26日电） 纽西兰紧急救援单位今天表示，纽西兰南岛（South Island）发生野火，至少焚毁19栋民宅，数百人被迫在耶诞节当天撤离。
 
@@ -646,7 +646,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 *2026-12-26 12:12｜更新：2026-12-26 12:12｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 26/12/2026 - 13:12
 
@@ -758,7 +758,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 *2026-12-26 12:18｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbf0f7618-0ec6-11ea-80cc-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音（一小时） 北京时间 19:00-20:00</em></p>
 
@@ -782,7 +782,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 *2026-12-25 23:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
@@ -932,7 +932,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88198f2e-0061-11f2-a87c-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T111144Z-1735525218-RC2ZEPAEOM94-RTRMADP-3-UKRAINE-CRISIS-FINLAND-RUSSIA.jpg&q=75"></div><p align="center"><em>Finland's president says object shot down in Finland was a Russian cruise missile</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88198f2e-0061-11f2-a87c-b345180e84f4/w:1024/p:16x9/2026-12-25T111144Z-1735525218-RC2ZEPAEOM94-RTRMADP-3-UKRAINE-CRISIS-FINLAND-RUSSIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Finland's president says object shot down in Finland was a Russian cruise missile</em></p>
 
 Finland's president says object shot down in Finland was a Russian cruise missile via REUTERS - Heikki Saukkomaa
 
@@ -954,7 +954,7 @@ Finland's president says object shot down in Finland was a Russian cruise missil
 
 发表时间： 25/12/2026 - 22:35 更改时间： 25/12/2026 - 22:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1cc85b52-00ab-11f2-815d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-05T202410Z-462545380-RC2W1PAXPSMC-RTRMADP-3-USA-DEFENSE.jpg&q=75"></div><p align="center"><em>Reagan National Defense Forum at Air Force One Pavilion in Simi Valley</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1cc85b52-00ab-11f2-815d-c96e65c7c051/w:1024/p:16x9/2026-12-05T202410Z-462545380-RC2W1PAXPSMC-RTRMADP-3-USA-DEFENSE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Reagan National Defense Forum at Air Force One Pavilion in Simi Valley</em></p>
 
 Reagan National Defense Forum at Air Force One Pavilion in Simi Valley REUTERS - David Swanson
 
@@ -996,7 +996,7 @@ Reagan National Defense Forum at Air Force One Pavilion in Simi Valley REUTERS -
 
 发表时间： 25/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9a98b89c-00ab-11f2-8ad6-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg&q=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9a98b89c-00ab-11f2-8ad6-b345180e84f4/w:1024/p:16x9/2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
 
 Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Razieh Poudat/ISNA
 
@@ -1028,7 +1028,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 发表时间： 25/12/2026 - 22:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a521526-00ac-11f2-b64a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T222748Z-1960190362-RC2YDPAQB3J8-RTRMADP-3-BRITAIN-ROYALS-KING.jpg&q=75"></div><p align="center"><em>King's Christmas broadcast</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a521526-00ac-11f2-b64a-216aed18483f/w:1024/p:16x9/2026-12-23T222748Z-1960190362-RC2YDPAQB3J8-RTRMADP-3-BRITAIN-ROYALS-KING.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>King's Christmas broadcast</em></p>
 
 King's Christmas broadcast via REUTERS - Aaron Chown
 
@@ -1060,7 +1060,7 @@ King's Christmas broadcast via REUTERS - Aaron Chown
 
 发表时间： 25/12/2026 - 22:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3a507bb2-00ad-11f2-8ca7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg&q=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3a507bb2-00ad-11f2-8ca7-b345180e84f4/w:1024/p:16x9/2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
 
 A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey REUTERS - Eduardo Munoz
 
@@ -1660,7 +1660,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-25 11:07｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 25/12/2026 - 12:07
 
@@ -1772,7 +1772,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F526b59d8-fe2d-11f1-aa72-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-0859-1.jpeg&q=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
 
 Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
 
@@ -1896,7 +1896,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 24/12/2026 - 11:51
 
@@ -2132,7 +2132,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 *2026-12-23 10:53｜更新：2026-12-23 11:10｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 23/12/2026 - 11:53
 
@@ -2262,7 +2262,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 22/12/2026 - 11:16
 
@@ -2630,7 +2630,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 24/12/2026 - 15:40 更改时间： 24/12/2026 - 15:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Febfac8e2-ffa7-11f1-a400-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26287372665644.jpg&q=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ebfac8e2-ffa7-11f1-a400-216aed18483f/w:1024/p:16x9/AP26287372665644.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。</em></p>
 
 2026年10月14日星期三，在法国蒙特勒伊多家超市遭遇网络攻击两天后，一名工作人员正在超市冷藏区补货。 © AP Photo/Teresa Suarez
 
@@ -2662,7 +2662,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 23/12/2026 - 21:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FD74CQWLLKZHI7B5IWZMS7LXIKI.jpg&q=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2/w:1024/p:16x9/D74CQWLLKZHI7B5IWZMS7LXIKI.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em></p>
 
 Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030 © LP/ Philippe Lavieille
 
@@ -2686,7 +2686,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 16:14 更改时间： 23/12/2026 - 16:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fca44d736-f3f1-11f1-b633-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F000-9W926E-Vue-Palais-Elysee.jpg&q=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ca44d736-f3f1-11f1-b633-efe0e62d6892/w:1024/p:16x9/000-9W926E-Vue-Palais-Elysee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴黎爱丽舍宫总统官邸的景观，面向花园一侧。</em></p>
 
 巴黎爱丽舍宫总统官邸的景观，面向花园一侧。 © Eric Feferberg / AFP
 
@@ -2708,7 +2708,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 23/12/2026 - 13:17 更改时间： 23/12/2026 - 16:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92a07c48-feca-11f1-a126-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg&q=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92a07c48-feca-11f1-a126-c96e65c7c051/w:1024/p:16x9/2026-12-15T075627Z-1075363688-RC2A2DA9Q3MK-RTRMADP-3-STELLANTIS-DRIVERS-COMPENSATION.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。</em></p>
 
 2025年2月26日，法国巴黎郊区，斯泰兰蒂斯公司大楼上悬挂着其标志。 REUTERS - Stephanie Lecocq
 
@@ -2732,7 +2732,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -2756,7 +2756,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 
@@ -2782,7 +2782,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -2808,7 +2808,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -2832,7 +2832,7 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -2874,7 +2874,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2918,7 +2918,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2954,7 +2954,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2982,13 +2982,13 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 *2026-12-18 14:28｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcbf8333e-e753-11f1-a540-1bac47ab2f5d%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25BB%258A%25E6%2597%25A5%25E7%25BB%258F%25E6%25B5%258E-economie.jpg&q=75"></div><p align="center"><em>今日经济</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cbf8333e-e753-11f1-a540-1bac47ab2f5d/w:480/p:1x1/carre-3000-%E4%BB%8A%E6%97%A5%E7%BB%8F%E6%B5%8E-economie.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>今日经济</em></p>
 
 发表时间： 18/12/2026 - 15:28
 
 在2027年总统选举年到来之际，年底不断出炉的一系列数据暗示法国经济前景不容乐观，各种因素或导致未来几个月经济复苏乏力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7103c136-151f-11ea-98a3-005056a99247%2Fw%3A1024%2Fp%3A16x9%2F000_Par8177795_0.jpg&q=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7103c136-151f-11ea-98a3-005056a99247/w:1024/p:16x9/000_Par8177795_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国国家统计与经济研究所（INSEE）</em></p>
 
 法国国家统计与经济研究所（INSEE） THOMAS SAMSON/AFP
 
@@ -3030,7 +3030,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -3062,7 +3062,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -3108,7 +3108,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -3138,7 +3138,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -3162,7 +3162,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -3180,13 +3180,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -3454,7 +3454,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 *2020-11-23 07:50｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 23/11/2020 - 08:50
 

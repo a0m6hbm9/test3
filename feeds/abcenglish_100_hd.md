@@ -1,3 +1,23 @@
+### The niche publications taking back control of video game journalism
+
+*2026-12-26 23:35｜Mitchell Abram*
+
+A physical magazine launched in 2026 and a reader-backed website are just two examples of a new wave of independent outlets covering the video game industry.
+
+標籤：Video Games、Journalism、Technology
+
+
+---
+### Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games
+
+*2026-12-26 23:19*
+
+Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.
+
+標籤：Soccer、Sport、English Premier League
+
+
+---
 ### Officer dies after suffering medical episode during chase
 
 *2026-12-26 23:04*
@@ -28,11 +48,11 @@ ACT police say two schools in Canberra's south have been broken into and extensi
 
 
 ---
-### Live: Smith off to fast start as Australia looks to rebuild on day two
+### Live: Australia rocked by double-strike as Smith falls to freakish catch
 
 *2026-12-26 22:42｜Chris De Silva and Henry Hanson*
 
-Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.
+Steve Smith and Cameron Green are both dismissed in quick succession as New Zealand gets on top of Australia early on day two. Follow live.
 
 標籤：Cricket、Sport
 
@@ -225,23 +245,3 @@ When parliament resumes, there will be little more than a year until the next fe
 As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.
 
 標籤：Scams and Fraud、Travel and Tourism、Business, Economics and Finance
-
-
----
-### It's Hard Quiz tournament time
-
-*2026-12-26 18:30*
-
-Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I don't mean it.
-
-標籤：Comedy、TV Comedy
-
-
----
-### My music habits were getting stale. So I listened to 500 albums this year
-
-*2026-12-26 18:00｜Matt Neal*
-
-For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.
-
-標籤：Music、Music Playlist、Pop Music、Indie Music、Indigenous Music、Guitar Music、Country Music、Arts, Culture and Entertainment

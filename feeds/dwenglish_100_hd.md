@@ -1,3 +1,13 @@
+### Hezbollah blocks roads to Beirut airport, flights canceled
+
+*2026-12-26 23:28*
+
+The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.
+
+標籤：News
+
+
+---
 ### Germany deports Syrian mother, child stuck at Munich Airport for weeks
 
 *2026-12-26 20:30*
@@ -183,16 +193,6 @@ An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal c
 *2026-12-26 03:09*
 
 Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.
-
-標籤：News
-
-
----
-### Nigeria: Christmas Day stampede leaves many dead
-
-*2026-12-25 18:50*
-
-Police are investigating whether the deadly gathering in Nigeria's Cross River State, an alleged food drive, was planned or the product of misinformation.
 
 標籤：News
 

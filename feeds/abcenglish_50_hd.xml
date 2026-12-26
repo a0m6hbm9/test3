@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T23:04:37+00:00</updated>
+  <updated>2026-12-26T23:35:09+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936</id>
+    <title>The niche publications taking back control of video game journalism</title>
+    <updated>2026-12-26T23:35:09+00:00</updated>
+    <author>
+      <name>Mitchell Abram</name>
+    </author>
+    <content type="html"><![CDATA[<p>A physical magazine launched in 2026 and a reader-backed website are just two examples of a new wave of independent outlets covering the video game industry.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936"/>
+    <summary>A physical magazine launched in 2026 and a reader-backed website are just two examples of a new wave of independent outlets covering the video game industry.</summary>
+    <category term="Video Games"/>
+    <category term="Journalism"/>
+    <category term="Technology"/>
+    <published>2026-12-26T23:35:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652</id>
+    <title>Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games</title>
+    <updated>2026-12-26T23:19:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"/>
+    <summary>Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.</summary>
+    <category term="Soccer"/>
+    <category term="Sport"/>
+    <category term="English Premier League"/>
+    <published>2026-12-26T23:19:30+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814</id>
     <title>Officer dies after suffering medical episode during chase</title>
@@ -48,15 +77,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702</id>
-    <title>Live: Smith off to fast start as Australia looks to rebuild on day two</title>
+    <title>Live: Australia rocked by double-strike as Smith falls to freakish catch</title>
     <updated>2026-12-26T22:42:23+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.
+    <content type="html"><![CDATA[<p>Steve Smith and Cameron Green are both dismissed in quick succession as New Zealand gets on top of Australia early on day two. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"/>
-    <summary>Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.</summary>
+    <summary>Steve Smith and Cameron Green are both dismissed in quick succession as New Zealand gets on top of Australia early on day two. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-26T22:42:23+00:00</published>
@@ -343,38 +372,5 @@
     <category term="Travel and Tourism"/>
     <category term="Business, Economics and Finance"/>
     <published>2026-12-26T18:42:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/hard-quiz-tournament-weekly-trivia-tom-gleeson/107477412</id>
-    <title>It's Hard Quiz tournament time</title>
-    <updated>2026-12-26T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I don't mean it.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/hard-quiz-tournament-weekly-trivia-tom-gleeson/107477412"/>
-    <summary>Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I don't mean it.</summary>
-    <category term="Comedy"/>
-    <category term="TV Comedy"/>
-    <published>2026-12-26T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/albums-2026-music-listen-500-playlist-song-band/107510424</id>
-    <title>My music habits were getting stale. So I listened to 500 albums this year</title>
-    <updated>2026-12-26T18:00:00+00:00</updated>
-    <author>
-      <name>Matt Neal</name>
-    </author>
-    <content type="html"><![CDATA[<p>For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/albums-2026-music-listen-500-playlist-song-band/107510424"/>
-    <summary>For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.</summary>
-    <category term="Music"/>
-    <category term="Music Playlist"/>
-    <category term="Pop Music"/>
-    <category term="Indie Music"/>
-    <category term="Indigenous Music"/>
-    <category term="Guitar Music"/>
-    <category term="Country Music"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-26T18:00:00+00:00</published>
   </entry>
 </feed>
