@@ -1,8 +1,20 @@
+### 美當局據報要求往邁阿密及周邊機場國際航班沿指定航線飛行
+
+*2026-12-27 00:25*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882948_1_20261227003347.jpg?w=800&ssl=1&quality=75"></div>
+
+聯邦航空局據報要求飛往邁阿密地區的國際航班沿指定航線飛行。（法新社資料圖片）
+
+美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有具體說明所涉及的行動，亦未明確表示暫停商業航空活動。 報道指雖然有人猜測是與軍事活動有關，但亦有消息說只是與美國總統特朗普逗留佛羅里達州海湖莊園相關的飛行限制例行建議。 美國傳媒近日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。在當地過去的星期四，有目擊者拍攝到一艘美軍軍艦出現在古巴近海海域。 有俄羅斯傳媒就在星期六引述公開的飛行數據報道，指當日大約20架美國空軍飛機，從美國多座基地抵達佛羅里達州。佛羅里達州與古巴的最近距離約150公里。
+
+
+---
 ### 伊拉克與伊朗外長通話　阿拉格齊稱關注巴格達局勢及事態發展
 
 *2026-12-26 22:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=800&ssl=1&quality=75"></div>
 
 阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 
@@ -14,7 +26,7 @@
 
 *2026-12-26 22:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=800&ssl=1&quality=75"></div>
 
 圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 
@@ -26,7 +38,7 @@
 
 *2026-12-26 22:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=800&ssl=1&quality=75"></div>
 
 截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 
@@ -38,7 +50,7 @@
 
 *2026-12-26 22:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=800&ssl=1&quality=75"></div>
 
 日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 
@@ -50,7 +62,7 @@
 
 *2026-12-26 21:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=800&ssl=1&quality=75"></div>
 
 Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 
@@ -62,7 +74,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=800&ssl=1&quality=75"></div>
 
 一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 
@@ -74,7 +86,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=800&ssl=1&quality=75"></div>
 
 伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 
@@ -84,7 +96,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=800&ssl=1&quality=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -94,7 +106,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=800&ssl=1&quality=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -106,7 +118,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=800&ssl=1&quality=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -118,7 +130,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=800&ssl=1&quality=70"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -1081,15 +1093,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 東壩破邊洲段由今日起實施第二階段預約制，並引入新措施。（伍思平攝）
 
 今日是聖誕節，不少市民及旅客前往西貢欣賞風景，東壩破邊洲段由今日起實施第二階段預約制，並引入新措施，包括引入爽約處理機制，6個月內不接受曾爽約的人士再次預約；訪客可於預約時段開始前24小時取消預約。有市民及旅客認為可減少「甩底」情況。 有市民說預約過程順利，期望看到不同的山景，認為推行新機制可防止浪費名額。如未來設立收費預約是好事，確保有需要才預約。 亦有市民和家人到來，期待看到美麗的自然風光，又認為預約過程順暢，認同加入收費預約制，以減少「甩底」情況。 對於爽約者半年不能再預約，有武漢旅客認為是好事，但半年時間太長，縮短至三個月較合適。
-
-
----
-### 關日華：近期三宗兒童嚴重流感都有腦炎病情急轉差　情況不尋常
-
-*2026-12-25 11:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882814_1_20261225112755.jpg&q=75"></div>
-
-關日華指出，近期副流感及呼吸道合胞病毒等個案都增加，如果市民同時間感染幾種病毒，會加重病情，容易引起併發症。（港台圖片）
-
-亞洲兒童傳染病學會前會長及執行委員會委員關日華在本台節目《千禧年代》表示，流感個案曾在上月底至本月初稍為減少，但近日再度增加，形容公立醫院病床「迫爆」。 他表示，近期三宗兒童嚴重流感個案都有腦炎，情況不尋常。他們的病情轉差得很快，在一至兩天內，神志急轉直下。關日華提醒家長應盡快安排子女接種疫苗，可以大大減低流感病情的嚴重性。 關日華又說，多間學校及院舍錄得流感爆發，也有不少長者及長期病患者因流感死亡。聖誕新年假期會有很多聚會及活動，呼籲市民去人多的地方要做好保護，包括戴口罩及勤洗手，減低流感傳播。 另外，他指出，近期副流感及呼吸道合胞病毒等個案都增加，如果市民同時間感染幾種病毒，會加重病情，容易引起併發症，重申要做好防護措施，保持室內空氣流通。

@@ -88,7 +88,7 @@
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 
@@ -456,7 +456,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlcHK6ut_J1wV4MTYBVyYquF485L1SHf4X1M-AJxcd7NZEra9MRCmyMqaLB2ySZD3OII6y464FXnf9YSbLt0rsAO1tNmvKesyM3854IZQEOZUCQg584deLF1_xoQz5kTaV/vnanet-potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlcHK6ut_J1wV4MTYBVyYquF485L1SHf4X1M-AJxcd7NZEra9MRCmyMqaLB2ySZD3OII6y464FXnf9YSbLt0rsAO1tNmvKesyM3854IZQEOZUCQg584deLF1_xoQz5kTaV/vnanet-potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越南人口老龄化速度居世界前列，但多数老年人养老储备不足，养老服务体系也不健全。面对这一局面，发展银发经济正成为越南开辟新增长空间的重要方向：既回应老年群体日益增长的需求，也让他们继续发挥经验和专长，为社会出力。
 
@@ -1111,42 +1111,6 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 越南国家标准、计量和质量委员会代表表示，联合国工业发展组的这一肯定表明，越南近年来在质量基础设施建设方面的努力已取得积极成效，也体现了统筹投入资源，全面提升标准化、计量、认可和合格评定能力的重要意义。（完）
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
-
-
----
-### 12月25日越南证券市场数据一览 【图表新闻】
-
-*2026-12-25 20:30*
-
-类别
-
-* 视频
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
-
-2026年12月25日星期五 20:30
-
-; "Facebook"); "Twitter"); "Gửi mail"); "Print")
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/eQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w/chung-khoan-20-7.png.avif?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdBycA6J4VEl4vKU_23-lzU6Iv9TjSRloUnOg_jhFW0hdAR/2010.png.avif?w=800&ssl=1&quality=30"></div>
-
-最多点击
-
-滚动新闻
-
-2026年12月10日星期四 19:22 2026年12月10日越南证券市场数据一览 【图表新闻】
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
-
-2026年12月09日星期三 15:37 12月9日越南证券市场数据一览 【图表新闻】
-
-2026年12月09日星期三 09:02 越南外汇和黄金市场的相关信息【图表新闻】
-
-2026年12月08日星期二 23:17 12月8日越南证券市场数据一览 【图表新闻】
-
-2026年12月08日星期二 13:52 ESG标准化——提升上市企业竞争力
 
 
 ---
@@ -2758,7 +2722,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月24日下午，在2026年年终新闻发布会上，芹苴市文化体育与旅游局副局长黎明俊表示，芹苴市人民委员会将举办2026年第二届水乡文化节暨2027年迎新系列活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gkQ5kGs5fCN2bjHMxWm0VjXKuj793rGz85MS70_HQVrA/2512cantho1.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gkQ5kGs5fCN2bjHMxWm0VjXKuj793rGz85MS70_HQVrA/2512cantho1.jpg.webp?w=800&ssl=1&quality=1"></div>
 
 活动将于2026年12月30日至2027年1月4日举行，主要举办地点包括宁桥坊、丐溪坊和芹苴市人民委员会办公驻地。
 
@@ -2780,7 +2744,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp"></div>
 
 12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
 

@@ -8,7 +8,7 @@ Levy, who killed two women and raped a third while on bail for other offences, w
 ---
 ### Finland accuses Russia of new airspace violation, days after shooting down suspected missile
 
-*2026-12-26 13:50*
+*2026-12-26 16:48*
 
 Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 
@@ -16,9 +16,17 @@ Finland's defence minister said it took the "suspected territorial violation" se
 ---
 ### Heavy rain and strong winds to disrupt Boxing Day plans
 
-*2026-12-26 14:29*
+*2026-12-26 16:14*
 
 After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
+
+
+---
+### Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels
+
+*2026-12-26 16:34*
+
+The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
 
 
 ---
@@ -27,14 +35,6 @@ After the exceptionally mild Christmas Day, heavy rain and strong winds could im
 *2026-12-26 13:05*
 
 One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
-
-
----
-### Boxing Day sales off to steady start, early data suggests
-
-*2026-12-26 13:45*
-
-Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.
 
 
 ---
@@ -54,11 +54,11 @@ How much attention did you pay to what happened in the world between April and J
 
 
 ---
-### Harry Potter fans and critics give their verdicts on new TV show
+### Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds
 
-*2026-12-25 17:42*
+*2026-12-26 00:00*
 
-After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
 
 
 ---
@@ -94,6 +94,30 @@ The mother-of-three wants to encourage other women and says that if you have amb
 
 
 ---
+### Boxing Day sales off to steady start, early data suggests
+
+*2026-12-26 16:51*
+
+Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.
+
+
+---
+### Temba Bavuma battles before England dismiss South Africa for 247
+
+*2026-12-26 16:04*
+
+England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
+
+
+---
+### Two men die in Christmas Day house fire
+
+*2026-12-26 14:16*
+
+Police and fire investigations are under way at a house on King Street in Gainsborough.
+
+
+---
 ### Unlicensed betting sponsors to be banned from Premier League
 
 *2026-12-26 06:07*
@@ -110,35 +134,11 @@ More than 1,000 people are estimated to have taken the plunge along the Suffolk 
 
 
 ---
-### Temba Bavuma battles before England dismiss SA for 247
+### Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
 
-*2026-12-26 16:04*
+*2026-12-26 16:14*
 
-England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
-
-
----
-### Boko Haram kills 56 Chad soldiers near Niger border, army says
-
-*2026-12-26 15:19*
-
-The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-
-
----
-### Two men die in Christmas Day house fire
-
-*2026-12-26 14:16*
-
-Police and fire investigations are under way at a house on King Street in Gainsborough.
-
-
----
-### Japan's defence minister admits failures over soldier's death
-
-*2026-12-26 05:10*
-
-The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
 
 
 ---
@@ -211,3 +211,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-21 22:01*
 
 50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
+
+
+---
+### 'Absolute calamity' - where does Gruev rank in list of shocking own goals?
+
+*2026-12-26 16:28*
+
+Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?

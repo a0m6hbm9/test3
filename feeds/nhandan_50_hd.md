@@ -88,7 +88,7 @@
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 
@@ -456,7 +456,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlcHK6ut_J1wV4MTYBVyYquF485L1SHf4X1M-AJxcd7NZEra9MRCmyMqaLB2ySZD3OII6y464FXnf9YSbLt0rsAO1tNmvKesyM3854IZQEOZUCQg584deLF1_xoQz5kTaV/vnanet-potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlcHK6ut_J1wV4MTYBVyYquF485L1SHf4X1M-AJxcd7NZEra9MRCmyMqaLB2ySZD3OII6y464FXnf9YSbLt0rsAO1tNmvKesyM3854IZQEOZUCQg584deLF1_xoQz5kTaV/vnanet-potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南人口老龄化速度居世界前列，但多数老年人养老储备不足，养老服务体系也不健全。面对这一局面，发展银发经济正成为越南开辟新增长空间的重要方向：既回应老年群体日益增长的需求，也让他们继续发挥经验和专长，为社会出力。
 
@@ -1114,42 +1114,6 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 
 ---
-### 12月25日越南证券市场数据一览 【图表新闻】
-
-*2026-12-25 20:30*
-
-类别
-
-* 视频
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
-
-2026年12月25日星期五 20:30
-
-; "Facebook"); "Twitter"); "Gửi mail"); "Print")
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/eQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w/chung-khoan-20-7.png.avif?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdBycA6J4VEl4vKU_23-lzU6Iv9TjSRloUnOg_jhFW0hdAR/2010.png.avif?w=1200&ssl=1&quality=75"></div>
-
-最多点击
-
-滚动新闻
-
-2026年12月10日星期四 19:22 2026年12月10日越南证券市场数据一览 【图表新闻】
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
-
-2026年12月09日星期三 15:37 12月9日越南证券市场数据一览 【图表新闻】
-
-2026年12月09日星期三 09:02 越南外汇和黄金市场的相关信息【图表新闻】
-
-2026年12月08日星期二 23:17 12月8日越南证券市场数据一览 【图表新闻】
-
-2026年12月08日星期二 13:52 ESG标准化——提升上市企业竞争力
-
-
----
 ### 推动越南商品走向世界需要的不仅是订单
 
 *2026-12-25 23:03｜更新：2026-12-26 06:03｜Nhan Dan Online*
@@ -1407,3 +1371,53 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 从当年的全国抗战号召到威震四方的寻于大捷，西南部地区军民所形成的感召力和豪迈气势表明：党心与民心相融合时，人民战争的力量能够战胜一切历史风暴，走向全面胜利。（完）
 
 標籤：寻于、西南部、全国抗战、法国殖民者、'寻于、法国殖民者'
+
+
+---
+### 1946年底身处两极格局漩涡中的越南
+
+*2026-12-18 23:59｜Nhan Dan Online*
+
+从1946年底世界地缘政治的视角重新审视越南共产党和胡志明主席发动全国抗战的决定，更能深刻认识到，面对第二次世界大战后国际秩序的剧烈变动，越南革命展现出了坚定的独立自主精神和敏锐的战略思维。
+
+1946年底，世界大战结束后，国际政治格局发生深刻变化。苏联、美国和英国三大国在雅尔塔会议（1945年2月）和波茨坦会议（1945年7月）上达成的协议，勾勒出以划分势力范围为基础的世界新秩序。然而，到了1946年下半年，反法西斯同盟迅速瓦解，取而代之的是苏联和美国两大超级大国之间的对抗加剧。
+
+在欧洲，1946年3月5日，英国前首相温斯顿·丘吉尔在美国富尔顿发表“铁幕演说”，此后东西方分裂的态势日益明显。在当时的全球地缘政治棋局中，各大国的首要任务是战后经济重建和巩固在欧洲的势力范围。东南亚地区，特别是印度支那，当时尚未成为大国地缘政治博弈的焦点，由此形成了某种“权力真空”，为旧殖民主义势力谋求卷土重来提供了可乘之机。
+
+大国的地缘政治考量及其对法国殖民主义势力的妥协
+
+1946年底，西方大国态度的转变，使越南民主共和国捍卫国家独立的斗争面临极为不利的局面。
+
+摆脱德国法西斯的占领后，法国经济遭受重创，政局持续动荡，仅1946年就更换了四任总理。对于巴黎当局而言，重新夺回原有的殖民地体系，尤其是资源丰富的印度支那，被视为恢复经济和重振国际大国地位的关键。在法国国内，殖民主义主战派日益占据上风，直接破坏了枫丹白露会议（1946年7月至9月）后的和平谈判努力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl/1812kahngchien2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+1946年7月6日，在法国举行的枫丹白露会议开幕式全景。（图片来源：越南国家档案中心）
+
+美国尽管曾在《大西洋宪章》中宣称支持各民族的自决权，但到1946年底，面对欧洲和亚洲共产主义运动的不断壮大，美国总统哈里·杜鲁门领导的政府开始调整战略。华盛顿需要一个稳定的法国，以此制衡苏联、遏制苏联在西欧影响力的扩大，因此，美国逐步向法国作出让步，并通过欧洲重建贷款等方式，为法国重新侵占印度支那提供所需的资金和武器支持。
+
+与此同时，英国和中华民国政府的妥协使越南进一步陷入不利境地。此前，进入北纬16度线以南地区解除日军武装的2万名英军，为法国军队于1945年9月23日发动武装进攻、重新侵占越南南方打开了道路。在越南北部，根据1946年2月28日在重庆签署的《中法协定》，蒋介石政府同意将约20万军队撤回国内，以集中兵力投入与中国共产党的内战，并正式将接替其在越南北部解除日军武装的权力移交给法国远征军。
+
+在这一风云变幻的国际背景下，新生的越南民主共和国在外交上陷入孤立境地。截至1946年底，世界上尚无任何国家同越南正式建立外交关系。
+
+作为世界社会主义阵营的重要力量，苏联正集中力量克服卫国战争造成的严重后果。同时在欧洲承受来自西方的巨大压力，因此尚无法将其影响力直接延伸至印度支那。在亚洲，尽管印度、印度尼西亚和缅甸等国的民族解放运动日益高涨，但这些国家仍在为争取自身独立而艰苦奋斗，尚无足够的资源相互支持。
+
+法国殖民主义者充分利用越南在外交上被孤立的处境，并依据1946年3月6日签署的《初步协定》，向越南北部派遣1.5万名正规军，随后不断增兵至数万人，并逐步控制各战略要地。尽管越南通过1946年9月14日签署的《临时协定》充分表达了维护和平的诚意，法国殖民主义者却公然背信弃约：于1946年11月攻占海防和谅山，12月17日在河内行奔街—安宁街制造血腥惨案，并于12月18日发出最后通牒，要求解散自卫武装力量，企图夺取首都控制权。
+
+在深刻研判世界局势和敌人阴谋的基础上，1946年12月12日，党中央常委会发布《全民抗战》指示，深刻揭示法国殖民主义者的反动本质，确立全民抗战、全面抗战、持久抗战和自力更生的抗战方针。该文件还明确指出，在遭受围困的形势下，应坚持的对外方针是紧密团结全国人民，同柬埔寨、老挝团结一致，同世界各爱好和平的民族友好相处，并联合法国人民共同反对法国殖民主义反动势力。
+
+自力更生、自强不息的精神及其在国际舞台上的反响
+
+从1946年底极为严峻的国际形势来看，越共中央和胡志明主席发动全国抗战的决定，体现了超越时代的战略眼光和坚定的政治定力。当法国殖民主义者彻底关闭了通往和平的大门，越南已无法寄希望于外部干预之时，越南选择了依靠全民族大团结的力量、自主决定自身命运的道路。1946年12月19日晚，胡志明主席发表《全国抗战号召书》，道出了不朽的真理：“我们希望和平，就必须作出让步。但是，我们越是让步，法国殖民主义者就越是得寸进尺，因为他们决心再次侵占我们的国家！不！我们宁可牺牲一切，也决不肯亡国，决不肯做奴隶。”
+
+1946年12月19日20时03分，河内打响了抗战的第一枪。此后，越南军民为保卫首都进行了长达60个昼夜的顽强战斗，初步粉碎了法国殖民主义者“速战速决”的战略，同时在当时的国际媒体和舆论界引起了强烈反响。早在1946年底，法国《人道报》（L'Humanité）等进步报刊以及美联社（AP）、《纽约时报》等西方媒体，就不得不接连报道越南军民面对一支装备先进武器的职业远征军所展现出的超乎想象的激烈抵抗。正是这一顽强战斗的实践，迫使世界认识到，越南是一个不可征服的独立实体，从而逐步打破被围困和孤立的局面，进而于1950年初获得中国、苏联及各人民民主国家的正式外交承认。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE/1812khangchien3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+法国及其他西方国家报刊对1946年底越南军民战斗情况的报道。（资料图片）
+
+八十年后的今天，回望历史，1946年底国际形势所带来的历史启示至今仍具有深刻的现实意义。当今世界正经历大国间激烈的战略竞争和难以预料的地缘政治变动，越南坚定奉行独立、自主、和平、友好、合作与发展的对外路线，推动国际关系多边化、多样化。
+
+1946年冬天的历史证明了一个永恒不变的真理：唯有强大的内生力量和坚定的独立自主精神，才能使国家在时代的各种风浪中屹立不倒，将国际形势带来的挑战转化为奋发向上的动力，从早从远牢牢捍卫祖国。（完）
+
+標籤：越南、世界地缘政治、第二次世界大战、'越南、第二次世界大战'

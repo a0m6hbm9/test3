@@ -1,8 +1,20 @@
+### 美當局據報要求往邁阿密及周邊機場國際航班沿指定航線飛行
+
+*2026-12-27 00:25*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882948_1_20261227003347.jpg?w=1200&ssl=1&quality=75"></div>
+
+聯邦航空局據報要求飛往邁阿密地區的國際航班沿指定航線飛行。（法新社資料圖片）
+
+美國聯邦航空局據報要求飛往美國南部佛羅里達州邁阿密地區，以及周邊4座機場的國際航班，沿指定航線飛行。 美國新聞周刊在當地星期六報道，有關限制措施的生效時間為美國東岸時間聖誕日晚上9時至翌日晚上9時。聯邦航空局解釋是因為要執行特殊行動，但未有具體說明所涉及的行動，亦未明確表示暫停商業航空活動。 報道指雖然有人猜測是與軍事活動有關，但亦有消息說只是與美國總統特朗普逗留佛羅里達州海湖莊園相關的飛行限制例行建議。 美國傳媒近日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。在當地過去的星期四，有目擊者拍攝到一艘美軍軍艦出現在古巴近海海域。 有俄羅斯傳媒就在星期六引述公開的飛行數據報道，指當日大約20架美國空軍飛機，從美國多座基地抵達佛羅里達州。佛羅里達州與古巴的最近距離約150公里。
+
+
+---
 ### 伊拉克與伊朗外長通話　阿拉格齊稱關注巴格達局勢及事態發展
 
 *2026-12-26 22:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=1200&ssl=1&quality=75"></div>
 
 阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 
@@ -14,7 +26,7 @@
 
 *2026-12-26 22:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=1200&ssl=1&quality=75"></div>
 
 圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 
@@ -26,7 +38,7 @@
 
 *2026-12-26 22:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=1200&ssl=1&quality=75"></div>
 
 截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 
@@ -38,7 +50,7 @@
 
 *2026-12-26 22:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=1200&ssl=1&quality=75"></div>
 
 日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 
@@ -50,7 +62,7 @@
 
 *2026-12-26 21:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=1200&ssl=1&quality=75"></div>
 
 Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 
@@ -62,7 +74,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=1200&ssl=1&quality=75"></div>
 
 一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 
@@ -74,7 +86,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=1200&ssl=1&quality=75"></div>
 
 伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 
@@ -84,7 +96,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=1200&ssl=1&quality=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -94,7 +106,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=1200&ssl=1&quality=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -106,7 +118,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -118,7 +130,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=1200&ssl=1&quality=75"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -521,15 +533,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 查理斯三世說，在現今世界，真誠、善良與寬恕等價值觀可能顯得匱乏，期望世界將這些價值觀視為邁向新一年的指引。（路透社）
 
 英王查理斯三世發表聖誕文告，說科技發展徹底改變世界，所帶來的好處與壞處都幾乎是無限大的，祝願世界在新的一年，能夠保留真誠、善良與寬恕的價值觀。 查理斯三世在聖誕文告當中，先回顧他的曾祖父喬治五世，在接近一個世紀前發表的聖誕文告，說自此之後，世界發生了顯著變化，但就算跨越世代，很多事物依然沒有改變，例如將人與人之間連結起來的精神。 查理斯三世說，新科技正以驚人速度發展，有潛力徹底改變世界，影響力遠超以往所見。他提到，新科技潛力無窮，既能造福人類，但也可能帶來危害。但他說，自己走訪英國以至世界各地時，見到人類擁有的一些特質是機器無法取代，例如對於創造更美好未來的渴望。 他說，在現今複雜而且充滿紛擾的世界裡，真誠、善良與寬恕等價值觀可能顯得匱乏，期望世界將這些價值觀，視為邁向新一年的指引。
-
-
----
-### 《環看天下》：韓國政府為解決發展不均　擬把央行遷出首爾惹反對
-
-*2026-12-26 07:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882879_1_20261226071627.jpg&q=75"></div>
-
-韓國政府打算將央行在內的174個公共機構遷出首爾，旨在解決區域發展不均問題。（路透社資料圖片）
-
-韓國政府近日公布，打算將中央銀行在內的174個公共機構遷出首爾，希望解決區域發展不均的問題。 不過，計劃引發央行員工強烈反彈，央行總裁表明，遷移計劃會削弱國際社會對韓國央行體系的信心，並對國家的信譽造成負面影響。 總統李在明認為，公共機構選址應該從國家發展的角度出發，強調公共機構的業務獨立性，會通過法律、制度和決策結構得到保障，與所在地區無關。

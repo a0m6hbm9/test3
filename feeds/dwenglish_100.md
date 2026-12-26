@@ -1,3 +1,13 @@
+### Mada Masr case in Egypt puts independent journalism on trial
+
+*2026-12-26 16:36*
+
+A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+
+標籤：World
+
+
+---
 ### Russians snap up new homes built on Ukraine 'graveyard'
 
 *2026-12-26 16:03*
@@ -185,16 +195,6 @@ Russia's birthrate is the lowest it's been in two centuries. The state is invest
 Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a "serious and exceptional" breach of airspace.
 
 標籤：News
-
-
----
-### Bangladesh braces for possible return of ex-PM Sheikh Hasina
-
-*2026-12-25 13:34*
-
-The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.
-
-標籤：World
 
 
 ---

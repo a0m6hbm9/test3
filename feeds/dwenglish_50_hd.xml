@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T16:03:00+00:00</updated>
+  <updated>2026-12-26T16:36:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf</id>
+    <title>Mada Masr case in Egypt puts independent journalism on trial</title>
+    <updated>2026-12-26T16:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+</p>]]></content>
+    <link href="https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.</summary>
+    <category term="World"/>
+    <published>2026-12-26T16:36:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf</id>
     <title>Russians snap up new homes built on Ukraine 'graveyard'</title>
@@ -218,17 +229,6 @@
     <summary>Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a "serious and exceptional" breach of airspace.</summary>
     <category term="News"/>
     <published>2026-12-25T13:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf</id>
-    <title>Bangladesh braces for possible return of ex-PM Sheikh Hasina</title>
-    <updated>2026-12-25T13:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.
-</p>]]></content>
-    <link href="https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.</summary>
-    <category term="World"/>
-    <published>2026-12-25T13:34:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf</id>

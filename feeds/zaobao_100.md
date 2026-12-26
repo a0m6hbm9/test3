@@ -18,7 +18,7 @@
 
 希嫤说，所幸新千岁机场的工作人员很友好，基本上有问必答。他们还在机场内遇到至少三个新加坡家庭。“虽然机场人很多，但秩序比较好，很多人都在看手机。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66c2daff1a47afd7944e364ffb2e5ea685392a8cb3bd35631c35c7bd873ddc0f?w=800&ssl=1&quality=70"></div><p align="center"><em>日本北海道大雪 逾百趟航班取消</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66c2daff1a47afd7944e364ffb2e5ea685392a8cb3bd35631c35c7bd873ddc0f?w=800&ssl=1&quality=75"></div><p align="center"><em>日本北海道大雪 逾百趟航班取消</em></p>
 
 在拥有超过1万7000名追随者的“新加坡人在北海道”（Singaporeans in Hokkaido）脸书群组里，也有不少在当地旅游的新加坡人分享北海道大雪的贴文，并附上照片。有网友在星期六中午12时40分左右（新加坡时间）留言说，开往新千岁机场的巴士和JR列车，以及高速公路都受大雪影响，全部暂停运营。
 

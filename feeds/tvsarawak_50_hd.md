@@ -186,6 +186,22 @@ Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 
 
 
 ---
+### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
+
+*2026-12-26 07:33｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
+
+MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
+
+Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
+
+Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
+
+
+---
 ### Polis rampas 31.40 gram Erimin 5 di Jalan Song
 
 *2026-12-26 04:17｜TVS*
@@ -205,22 +221,6 @@ Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, hasil pemeriksaan te
 Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember ini mengikut Seksyen 117 Kanun Prosedur Jenayah bagi membantu siasatan.
 
 “Kejayaan tangkapan itu hasil risikan berterusan serta kerjasama orang awam dalam usaha membanteras kegiatan pengedaran dan penyalahgunaan dadah,” tegasnya. – TVS
-
-
----
-### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
-
-*2026-12-26 07:33｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
-
-MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
-
-Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
-
-Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
 
 
 ---
