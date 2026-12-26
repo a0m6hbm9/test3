@@ -1050,7 +1050,17 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
 
-*2026-12-12 09:14｜BERNAMA*
+*2026-12-12 09:14*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+国际
+
+12/12/2026 09:14 AM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
@@ -1070,13 +1080,53 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
+KEYWORDS
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c44c0574d8aa71a06789c2767486e7556add90c2ee845-medium?w=1200&ssl=1&quality=75"></div>
+
+6h ago
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07deec993b917e48820d0d41d4dacb476b2cc79216594-medium?w=1200&ssl=1&quality=75"></div>
 
+9h ago
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium?w=1200&ssl=1&quality=75"></div>
 
-標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646734#) helpdesk[at]bernama.com
 
 
 ---

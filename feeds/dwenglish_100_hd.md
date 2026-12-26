@@ -1,10 +1,30 @@
-### Iran-US conflict: Will tensions escalate again in 2027?
+### Russians snap up new homes built on Ukraine 'graveyard'
 
-*2026-12-26 15:06*
+*2026-12-26 16:03*
 
-Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal? Or trigger another round of military escalation?
+Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?
 
 標籤：World
+
+
+---
+### Fact check: Did you fall for these viral fakes in 2026?
+
+*2026-12-26 15:50*
+
+From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.
+
+標籤：World
+
+
+---
+### Iraq vows 'iron fist' response as militia threatens US embassy
+
+*2026-12-26 15:45*
+
+Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.
+
+標籤：News
 
 
 ---
@@ -175,26 +195,6 @@ Finland summoned Russia’s ambassador after shooting down what President Stubb 
 The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.
 
 標籤：World
-
-
----
-### Pope Leo XIV marks Christmas with AI warning, hope for peace
-
-*2026-12-25 12:30*
-
-The pope said he hoped the "peace of Christmas" would spread around the world and warned of the dangers of artificial intelligence.
-
-標籤：News
-
-
----
-### Sydney records coldest Christmas in 14 years
-
-*2026-12-25 11:05*
-
-Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.
-
-標籤：News
 
 
 ---

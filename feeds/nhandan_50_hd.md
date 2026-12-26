@@ -10,7 +10,7 @@
 
 大会选举产生了第一届执行委员会，共有32名委员。林勇进先生再次当选胡志明市越南—新加坡友好协会主席，任期为2026—2031年。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtakaxCN4wE2vTFIaRFvMGvYdcq6Pv3esbPzkxLvT8dBWs/251.jpg.avif"></div><p align="center"><em>胡志明市越南友好组织联合会主席何清在会上发表讲话。（王黎 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtakaxCN4wE2vTFIaRFvMGvYdcq6Pv3esbPzkxLvT8dBWs/251.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市越南友好组织联合会主席何清在会上发表讲话。（王黎 摄）</em></p>
 
 胡志明市越南友好组织联合会主席何清在大会上致辞，对VSFA执行委员会及历届干部、会员为推动协会发展所作出的努力和贡献给予高度评价，并指出VSFA已成为连接胡志明市人民与新加坡人民的重要桥梁。
 
@@ -124,7 +124,7 @@
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFf1EufqW3_J05X__nM-tVPico8TvfzZUE-Vh7go75uag/hoichosua.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFf1EufqW3_J05X__nM-tVPico8TvfzZUE-Vh7go75uag/hoichosua.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，河内市人民委员会日前批准了在2027年节假日期间共23天为民众和游客免收公交车及城市铁路票价的建议。具体包括：元旦假期（1月1日至3日）、春节假期（2月4日至10日）、雄王祭祖日（4月16日至18日）、4·30南方解放日及5·1国际劳动节（4月30日至5月3日）、荣军烈士节（7月27日）、国庆节（9月2日至5日）以及越南文化日（11月24日）。免费政策覆盖河内市所有享受财政补贴的公交线路以及两条城市轨道交通线路——2A号线吉灵—河东段和3.1号线呠—河内火车站高架段，所有乘客均可免费乘坐。
 
@@ -796,7 +796,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 美国国土安全部（DHS）部长马克韦恩·马林明确表示，尽管民主党在11月3日举行的中期选举后掌控了国会，但唐纳德·特朗普总统领导的政府仍将继续严格执行联邦移民法律，不会放松对非法移民的遣返力度。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpQQli-2g7A33ptD7J1C03pCk1RNfCdzf9gd5gFU7d6Q/2612mi.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpQQli-2g7A33ptD7J1C03pCk1RNfCdzf9gd5gFU7d6Q/2612mi.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在回答媒体有关减少移民执法行动呼声的提问时，马林部长强调，特朗普政府不会改变现行政策。他表示，防止发生危害美国民众生命安全的事件，是有关部门继续履行职责的重要动力。
 
@@ -1346,7 +1346,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 泰国正在推进防止和打击人口贩运、加强外国劳工管理的措施。该国刚在南部甲米府发现250多名非法移民，同时收紧对外国人工作许可证的规定，其中包括针对从事产品推广的网络红人的规定。
 
-<div align="center"><img src="https://i0.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
 据越通社报道，泰国总理阿努廷·查恩维拉军12月24日表示，政府不容忍非法用工、人口贩运、使用童工和各种形式的剥削。有关部门正在协调配合，在确保遵循人道主义原则的前提下，将在甲米府发现的一批人员送回本国或转往愿意接收的第三国。
 

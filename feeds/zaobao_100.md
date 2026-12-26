@@ -1,3 +1,33 @@
+### 日本北海道大雪 新加坡游客受困新千岁机场苦等近八小时
+
+*2026-12-27 00:01｜张俊*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0605d73c2075cb82ba5158bfdee37d301d8bb45573658e1c2aa634ae242ebe3e?w=800&ssl=1&quality=75"></div><p align="center"><em>希嫤（左二）和丈夫带三个孩子12月22日去北海道度假。他们原定计划是乘坐12月26日下午全日空航班从北海道飞去东京继续行程，却被大雪困在新千岁机场将近八个小时。 （受访者提供）</em></p>
+
+日本北海道地区星期六（12月26日）下大雪 ，迫使当地多家航空公司取消超过100趟航班，一些在当地度假的新加坡游客也受影响，在新千岁机场苦等将近八个小时。
+
+《联合早报》联系上目前在北海道旅游的一家新加坡人，了解到他们原定计划是在星期六下午乘坐全日空航班从北海道飞往东京继续行程，却因大雪而导致航班取消。
+
+受困的是希嫤（Shikin，公务员，43岁）与丈夫和三名孩子。他们一家五口是12月14日抵达日本大阪，22日飞往北海道。希嫤26日晚上在电话上告诉记者，她们一家已被困在新千岁机场（New Chitose Airport）将近八个小时。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e4aef8d08fe3d6fbb5b5fbfb6be4e3a34af36db5ce74fd5e0ddc2b78897ff4f?w=800&ssl=1&quality=75"></div><p align="center"><em>12月25日晚， 希嫤全家在北海道驾车时看到路上的大雪交通警示。（受访者提供）</em></p>
+
+“我们下午还不到四点就来到机场了，一直等到现在，好在刚刚终于得到通知说11时24分（日本当地时间，新加坡10时24分）应该可以登机了。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3056ab1fcb3c138a3d4052df5cd46d0beb402767a658b0cac212175d0929a114?w=800&ssl=1&quality=65"></div><p align="center"><em>12月26日晚在大雪中作业的新千岁机场工程车辆。（受访者提供）</em></p>
+
+希嫤说，所幸新千岁机场的工作人员很友好，基本上有问必答。他们还在机场内遇到至少三个新加坡家庭。“虽然机场人很多，但秩序比较好，很多人都在看手机。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66c2daff1a47afd7944e364ffb2e5ea685392a8cb3bd35631c35c7bd873ddc0f?w=800&ssl=1&quality=70"></div><p align="center"><em>日本北海道大雪 逾百趟航班取消</em></p>
+
+在拥有超过1万7000名追随者的“新加坡人在北海道”（Singaporeans in Hokkaido）脸书群组里，也有不少在当地旅游的新加坡人分享北海道大雪的贴文，并附上照片。有网友在星期六中午12时40分左右（新加坡时间）留言说，开往新千岁机场的巴士和JR列车，以及高速公路都受大雪影响，全部暂停运营。
+
+欧美假期董事经理黄耀雄星期六接受《联合早报》访问时透露，他们至少有一个20人的旅行团计划在星期天（27日）乘坐新航航班从新千岁机场飞回新加坡，目前还没有收到航班改期的消息。公司正在密切关注天气预报和受大雪影响的航班情况，并与游客保持沟通。
+
+標籤：日本、北海道、旅行社、东京、大阪
+
+
+---
 ### 印度籍司机生前最挂心自闭症儿子 家属就事件请求公众原谅
 
 *2026-12-26 21:56｜何家炜*
@@ -14,7 +44,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185?w=800&ssl=1&quality=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512&q=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512?w=800&ssl=1&quality=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93f5e11ffd315cb6cd35b03cef7a58e036f9af1903292f2bf26e901e00bb5a91?w=800&ssl=1&quality=75"></div><p align="center"><em>纳兰基利最担心的就是儿子不会说话，而父子俩进行视频通话时，是孩子少有的愿意开口说话的时候。（家属提供）</em></p>
 
@@ -383,44 +413,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 团队目前正在制作恐怖动画《饿鬼宴席》，接下来也将探索《沧》在剧场等形式的可能。希望影片的获奖经历能为新加坡动画从业者带来信心，也让更多人看见本地创作者讲述新加坡故事的潜力，让新加坡文化与故事继续走向更广阔的观众。
 
 標籤：动画短片、电影、金马奖、南洋理工学院
-
-
----
-### 圣诞夜女子倒地 白衣青年率先施援 众人接力心肺复苏
-
-*2026-12-26 17:25｜何家炜*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ecb1972c7dcad0518c3d1b4efdfe77af47974a1e52a5b6a5f6c18e79666254e?w=800&ssl=1&quality=75"></div><p align="center"><em>女子倒地后，星巴克员工先是上前帮忙，随后一名青年迅速拿来自动体外除颤器为她做心肺复苏术。 （受访者提供）</em></p>
-
-圣诞夜的怡丰城人潮熙攘，一名女子突然倒地不省人事。一名疑似她母亲的老妇不断轻拍、呼唤，女子却没有回应，周围人一时不知所措。这时，一名白衣青年率先上前蹲下，拨电求助并打开手机扬声器，随后跑去取来自动体外除颤器（AED）。多名公众接着接力为女子进行心肺复苏；咖啡馆员工移开桌椅，保安则架起围挡、疏散围观人群。
-
-这起事件发生在星期五（12月25日）晚上7时30分左右，地点是怡丰城（VivoCity）的星巴克咖啡店。
-
-目击者常晓雷（44岁，消费品公司经理）事后在小红书上传现场照片，分享这暖心一幕，称赞年轻男子有担当，现场工作人员的应变能力也令人钦佩。
-
-常晓雷接受《联合早报》访问时说，当晚他和家人在怡丰城吃过晚餐，正准备离开。他在星巴克对面等候上厕所的家人时，突然听见一名男子的喊声；回头一看，发现一名女子已倒在地上。
-
-一名星巴克员工上前查看，原本似乎想将女子扶起，但察觉情况不对后，便一直用手垫着她的头部。一名疑似女子母亲的老妇不断轻拍、呼唤她，但女子始终没有回应。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b88a2e7d3b68919bdff9e8d276e4be4664a94a81ac5a09c7170155f5f4f791c?w=800&ssl=1&quality=75"></div><p align="center"><em>律师刚完成急救课 机场救助抽搐男子</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af72521db19e8130226f576a3c12652630c5124d9a97ed45cc058f4334e319c1?w=800&ssl=1&quality=75"></div><p align="center"><em>18岁女学生陪迷路老翁回家 忆家人团聚感动落泪</em></p>
-
-正当周围的人不知所措时，一名身穿白衣的年轻男子主动上前，蹲在女子身旁了解情况，拨打电话求助，并打开手机扬声器，与相信是紧急求救热线的人员通话。年轻男子随后跑去取来AED，其他热心公众也陆续上前，为女子进行心肺复苏。
-
-“小伙子是第一个站出来蹲下来的，后来慢慢地又有好几个人过去帮忙。”
-
-与此同时，星巴克员工迅速移开周围桌椅，商场保安也赶来协助，用黑色塑料袋和挡板遮挡现场，并疏散围观人群，让施救者能专心救人，也保护女子的隐私。
-
-常晓雷说，民防人员赶到后，继续为女子进行心肺复苏。女子过后被抬上担架，在接受供氧等救治的情况下送走，当时似乎仍未恢复意识。由于担心女子安危，他和家人迟迟没有离开，在附近商店门口守候；他估计，整个救援过程持续约半小时。
-
-新加坡民防部队答复《联合早报》询问时证实，当晚约7时40分接获通报，过后将一人送往新加坡中央医院。
-
-常晓雷说，他没有接受过急救训练，当时虽有心帮忙，却不知道该如何下手，只能和大女儿通过人工智能查询急救方法，又担心贸然上前反而帮倒忙。相比之下，年轻男子的沉着冷静，以及公众和工作人员之间的默契配合，都让他留下深刻印象。
-
-“突发疾病的情况在哪里都可能发生，但我觉得整个社会对这件事的反应，非常专业，也非常有效率。”
-
-標籤：民生民声、圣诞节、星巴克、怡丰城、新加坡民防部队、好人好事
 
 
 ---
@@ -2154,11 +2146,49 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
+### 圣诞夜女子倒地 白衣青年率先施援 众人接力心肺复苏
+
+*2026-12-26 17:25｜何家炜*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ecb1972c7dcad0518c3d1b4efdfe77af47974a1e52a5b6a5f6c18e79666254e?w=800&ssl=1&quality=75"></div><p align="center"><em>女子倒地后，星巴克员工先是上前帮忙，随后一名青年迅速拿来自动体外除颤器为她做心肺复苏术。 （受访者提供）</em></p>
+
+圣诞夜的怡丰城人潮熙攘，一名女子突然倒地不省人事。一名疑似她母亲的老妇不断轻拍、呼唤，女子却没有回应，周围人一时不知所措。这时，一名白衣青年率先上前蹲下，拨电求助并打开手机扬声器，随后跑去取来自动体外除颤器（AED）。多名公众接着接力为女子进行心肺复苏；咖啡馆员工移开桌椅，保安则架起围挡、疏散围观人群。
+
+这起事件发生在星期五（12月25日）晚上7时30分左右，地点是怡丰城（VivoCity）的星巴克咖啡店。
+
+目击者常晓雷（44岁，消费品公司经理）事后在小红书上传现场照片，分享这暖心一幕，称赞年轻男子有担当，现场工作人员的应变能力也令人钦佩。
+
+常晓雷接受《联合早报》访问时说，当晚他和家人在怡丰城吃过晚餐，正准备离开。他在星巴克对面等候上厕所的家人时，突然听见一名男子的喊声；回头一看，发现一名女子已倒在地上。
+
+一名星巴克员工上前查看，原本似乎想将女子扶起，但察觉情况不对后，便一直用手垫着她的头部。一名疑似女子母亲的老妇不断轻拍、呼唤她，但女子始终没有回应。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b88a2e7d3b68919bdff9e8d276e4be4664a94a81ac5a09c7170155f5f4f791c?w=800&ssl=1&quality=75"></div><p align="center"><em>律师刚完成急救课 机场救助抽搐男子</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af72521db19e8130226f576a3c12652630c5124d9a97ed45cc058f4334e319c1?w=800&ssl=1&quality=75"></div><p align="center"><em>18岁女学生陪迷路老翁回家 忆家人团聚感动落泪</em></p>
+
+正当周围的人不知所措时，一名身穿白衣的年轻男子主动上前，蹲在女子身旁了解情况，拨打电话求助，并打开手机扬声器，与相信是紧急求救热线的人员通话。年轻男子随后跑去取来AED，其他热心公众也陆续上前，为女子进行心肺复苏。
+
+“小伙子是第一个站出来蹲下来的，后来慢慢地又有好几个人过去帮忙。”
+
+与此同时，星巴克员工迅速移开周围桌椅，商场保安也赶来协助，用黑色塑料袋和挡板遮挡现场，并疏散围观人群，让施救者能专心救人，也保护女子的隐私。
+
+常晓雷说，民防人员赶到后，继续为女子进行心肺复苏。女子过后被抬上担架，在接受供氧等救治的情况下送走，当时似乎仍未恢复意识。由于担心女子安危，他和家人迟迟没有离开，在附近商店门口守候；他估计，整个救援过程持续约半小时。
+
+新加坡民防部队答复《联合早报》询问时证实，当晚约7时40分接获通报，过后将一人送往新加坡中央医院。
+
+常晓雷说，他没有接受过急救训练，当时虽有心帮忙，却不知道该如何下手，只能和大女儿通过人工智能查询急救方法，又担心贸然上前反而帮倒忙。相比之下，年轻男子的沉着冷静，以及公众和工作人员之间的默契配合，都让他留下深刻印象。
+
+“突发疾病的情况在哪里都可能发生，但我觉得整个社会对这件事的反应，非常专业，也非常有效率。”
+
+標籤：民生民声、圣诞节、星巴克、怡丰城、新加坡民防部队、好人好事
+
+
+---
 ### AI助缆车技术人员模拟受训 每年料省200小时加班时间
 
 *2026-12-26 17:17｜郑智浩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fefb3b11027e274fbd73cf450ccce7dde3e14e92259e598f3763ea7a5d323d095%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>花柏山休闲集团的技术人员戴上头戴式装置，在模拟环境中练习缆车故障排查。这套培训系统让员工在正常上班时段受训，无须等到晚上缆车结束载客服务后才进行实操练习。 （叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/efb3b11027e274fbd73cf450ccce7dde3e14e92259e598f3763ea7a5d323d095?w=800&ssl=1&quality=75"></div><p align="center"><em>花柏山休闲集团的技术人员戴上头戴式装置，在模拟环境中练习缆车故障排查。这套培训系统让员工在正常上班时段受训，无须等到晚上缆车结束载客服务后才进行实操练习。 （叶振忠摄）</em></p>
 
 往返花柏山与圣淘沙岛的新加坡缆车每天载客超过13个小时，新聘技术人员以往得等到晚上缆车结束载客服务后，才能接受实操培训。如今，技术人员在正常上班时段就能借助人工智能进行模拟培训，估计每年可省下多达200小时的加班时间。
 
@@ -2166,15 +2196,15 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 戴上头戴式装置，伸出双手，技术人员就能凭空操控虚拟环境中的缆车系统，在不影响缆车正常运作的情况下受训。试行以来，技术人员的培训时间平均缩短超过六成，培训频率则从每年约一次增至四次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80596d50b347aa0adfcde4dd5953da25bbe2bc5e77dc9a9395d8c4989d2e0658&q=75"></div><p align="center"><em>花柏山休闲集团职员查看沉浸式培训助手的系统画面。这套系统结合人工智能与混合实境技术，模拟缆车实际运作中可能出现的故障，让技术人员练习排查故障和掌握处理方法。（叶振忠摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80596d50b347aa0adfcde4dd5953da25bbe2bc5e77dc9a9395d8c4989d2e0658?w=800&ssl=1&quality=75"></div><p align="center"><em>花柏山休闲集团职员查看沉浸式培训助手的系统画面。这套系统结合人工智能与混合实境技术，模拟缆车实际运作中可能出现的故障，让技术人员练习排查故障和掌握处理方法。（叶振忠摄）</em></p>
 
 花柏山休闲集团运营与资产发展处长彭甄玲接受《联合早报》访问时说，模拟培训情境由资深技术人员参与设计，反映实际工作情况。系统也记录了他们的专业知识，有助于保存和传承这些宝贵经验。
 
 她说，集团将根据员工反馈和营运需求，不断优化这项培训方式，并在维持必要人工监督的前提下，探索如何善用科技，进一步提高营运效率、优化人力规划和改善顾客体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F013da9436af41c0f00d9c959789f5c5b86834506a4b3ba207b88d60600c483aa&q=75"></div><p align="center"><em>圣淘沙名胜世界拨500万元拓展AI应用 与微软开发“AI大脑”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/013da9436af41c0f00d9c959789f5c5b86834506a4b3ba207b88d60600c483aa?w=800&ssl=1&quality=75"></div><p align="center"><em>圣淘沙名胜世界拨500万元拓展AI应用 与微软开发“AI大脑”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9404069b8741c72ba767184d8bc0e5faa0cac252432b673fda23d5ac0af979d6&q=75"></div><p align="center"><em>F1赛事带动 10月到访新加坡旅客同比增1%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9404069b8741c72ba767184d8bc0e5faa0cac252432b673fda23d5ac0af979d6?w=800&ssl=1&quality=75"></div><p align="center"><em>F1赛事带动 10月到访新加坡旅客同比增1%</em></p>
 
 上述沉浸式培训助手是在新加坡旅游局的旅游科技转型创意平台（Tourism Technology Transformation Cube，简称Tcube）支持下开发的。这个平台今年5月升级为 Tcube卓越中心 ，为旅游业者提供一站式服务，包括实用工具、数码资源和行业知识，协助业者推动数码转型。
 
@@ -2190,7 +2220,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 陈建春说，如果这项技术方案获得更广泛的应用，可帮助会议、奖励旅游、大会及展览（MICE）业者优化场地布局、改善人流管理，以及促进参展商与访客之间的互动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8a95a5aacfcbd4f07c5a18659819f0f3072498023401e587cc192f92f004b59&q=75"></div><p align="center"><em>面对不断变化的旅客需求和日益激烈的市场竞争，本地旅游业者可借助科技提高营运效率、改善人流管理，并提升游客体验。图为11月到鱼尾狮公园拍照留念的游客。（李冠卫摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8a95a5aacfcbd4f07c5a18659819f0f3072498023401e587cc192f92f004b59?w=800&ssl=1&quality=75"></div><p align="center"><em>面对不断变化的旅客需求和日益激烈的市场竞争，本地旅游业者可借助科技提高营运效率、改善人流管理，并提升游客体验。图为11月到鱼尾狮公园拍照留念的游客。（李冠卫摄）</em></p>
 
 不过，他也坦言，一些旅游业者仍面对资源有限、投资回报不明、难以找到合适科技方案，以及员工须掌握新技能等挑战。
 
@@ -2210,7 +2240,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 17:02｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0d4d3330706e7a327260cce8d7ee0b993e9d33a8aeb843a75d95e0d721bf894e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日晚上，一名巴士司机开着巴士在快速公路上横冲直撞，接连追撞45辆车子，造成20多人受伤。司机被警方开枪制止后，送院不治。 （海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d4d3330706e7a327260cce8d7ee0b993e9d33a8aeb843a75d95e0d721bf894e?w=800&ssl=1&quality=75"></div><p align="center"><em>12月23日晚上，一名巴士司机开着巴士在快速公路上横冲直撞，接连追撞45辆车子，造成20多人受伤。司机被警方开枪制止后，送院不治。 （海峡时报）</em></p>
 
 在我国多条快速公路上危险驾驶， 造成45辆车受损 、21人受伤送院的印度籍巴士司机身份曝光。死者是来自印度泰米尔纳德邦的40岁男子，身后留下遗孀及年仅7岁和5岁的一对子女。家属已向当地政府求助，希望将他的遗体运回家乡。
 
@@ -2222,7 +2252,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 印度媒体ABP Nadu报道，纳兰基利多年来在新加坡工作，家人的生活仰赖他在海外工作的收入。他的儿子今年7岁，女儿则只有5岁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fa9eac6f925a7ad94fd273514f42a9061fd685406b2f4975ea3446b4815e2ce5b&q=75"></div><p align="center"><em>巴士连撞45车 警带一家四口沿公路走1公里撤离</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/a9eac6f925a7ad94fd273514f42a9061fd685406b2f4975ea3446b4815e2ce5b?w=800&ssl=1&quality=75"></div><p align="center"><em>巴士连撞45车 警带一家四口沿公路走1公里撤离</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cac838c7e3718e55de48229eae3bda370acfbab9c91cb91f75dad918e7d5eae&q=75"></div><p align="center"><em>警追狂飙司机 全程追截过程时间线</em></p>
 
@@ -2508,7 +2538,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fd1741ed29d4ac1cfcc529ada0b6d8b6cecbc83df99cca9802b96cacace0c1f?w=800&ssl=1&quality=75"></div><p align="center"><em>赏“雪”返家途中遇狂飙巴士 一家三口两秒之差逃过一劫</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512&q=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512?w=800&ssl=1&quality=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
 
 “接下来几秒钟，巴士就撞上我后方的三辆车。其中一辆车的车尾严重损毁，另外两辆则被撞得打转，最后冲向护栏。”
 
@@ -2616,7 +2646,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 12:02｜黄俊贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe027cf3cf867b486a421c69e15f730123afd89b2371a3837d65a8587db650ce4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>从新加坡送货到英国，便可获得5000元酬劳？肃毒局展示近期出现在网上的“招聘贴文”，提醒公众勿沦为犯罪同伙。 （中央肃毒局提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e027cf3cf867b486a421c69e15f730123afd89b2371a3837d65a8587db650ce4?w=800&ssl=1&quality=75"></div><p align="center"><em>从新加坡送货到英国，便可获得5000元酬劳？肃毒局展示近期出现在网上的“招聘贴文”，提醒公众勿沦为犯罪同伙。 （中央肃毒局提供）</em></p>
 
 免费机票、免费住宿，出国一趟还有钱赚。这样的工作机会，听起来是不是很吸引人？
 
@@ -2628,9 +2658,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 不过，对一名正找不到工作，或急需一笔钱应付生活开销的人来说，接到这样的工作邀约时，就未必能冷静作出判断了。 出国替人领取货物和帮忙转交行李等理由，听起来不过是举手之劳，也似乎没有违法，难免让一些人放下戒备。尤其是当对方连机票和住宿都安排妥当，受聘者就可能更容易把注意力放在行程和报酬上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F88033032a262f7dac39b2077fb6212cc55083ab46df97a28be23ee98b5dfc7ab&q=75"></div><p align="center"><em>免费机票住宿为饵 16新加坡人疑被骗运毒在马国和柬埔寨被捕</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88033032a262f7dac39b2077fb6212cc55083ab46df97a28be23ee98b5dfc7ab?w=800&ssl=1&quality=75"></div><p align="center"><em>免费机票住宿为饵 16新加坡人疑被骗运毒在马国和柬埔寨被捕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2725a0fd815d912c7497ba51634db6fbc6744425a88aadf246844621d1bd9734&q=75"></div><p align="center"><em>聊天语气、表情包与平常无异 “弟弟”竟是骗子</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2725a0fd815d912c7497ba51634db6fbc6744425a88aadf246844621d1bd9734?w=800&ssl=1&quality=75"></div><p align="center"><em>聊天语气、表情包与平常无异 “弟弟”竟是骗子</em></p>
 
 这样一来，就难免忽略：为什么这趟差事非得由自己来做？
 
@@ -2646,7 +2676,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 犯罪团伙未必需要一个愿意长期替他们办事的人，只要有人愿意提供银行户头、替他们跑一趟腿，或带一次行李，就可能达到目的。受聘者以为自己只是赚一笔外快，却可能已经成为犯罪活动的一环。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26ef1da02cbce82ef9b0993f96d8482f127c82aa6579d0eee57c2731be663114&q=75"></div><p align="center"><em>犯罪团伙不时利用线上平台或聊天应用如Telegram“招聘”，图为团伙在Telegram内的招聘广告，要找人协助长期租下单位充当电子烟仓库、找钱骡帮忙转移赃款、找人手负责包装和派送。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/26ef1da02cbce82ef9b0993f96d8482f127c82aa6579d0eee57c2731be663114?w=800&ssl=1&quality=75"></div><p align="center"><em>犯罪团伙不时利用线上平台或聊天应用如Telegram“招聘”，图为团伙在Telegram内的招聘广告，要找人协助长期租下单位充当电子烟仓库、找钱骡帮忙转移赃款、找人手负责包装和派送。（档案照片）</em></p>
 
 另一方面，如果说想赚快钱让人对这类工作心动，那么心存侥幸，就可能让人在察觉不妥之后，仍然决定接下这份工作。
 
@@ -2657,28 +2687,6 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 说到底，提供免费机票和住宿，再加上一笔报酬，要你“跑一趟”，乍看之下是赚到了。但天下没有白吃的午餐，有些代价，远远不是赚到的钱能够弥补的。
 
 標籤：民生民声、红蚂蚁、毒品、贩毒、中央肃毒局
-
-
----
-### 安微尼亚山医院系统出现网安问题 院方正调查
-
-*2026-12-26 11:24｜胡洁梅*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/58761c85d36ce3ed7993e2c5f562c7974d54dcc5342c3825c860e6bc6e83e261?w=800&ssl=1&quality=75"></div>
-
-安微尼亚山医院（Mount Alvernia Hospital）星期六（12月26日）上午在脸书贴文说，院方正在处理一起网络安全事件，并采取适当的应对措施。 （档案照片）
-
-私立医院安微尼亚山医院的系统出现网安问题，院方正在调查事件。
-
-安微尼亚山医院（Mount Alvernia Hospital）星期六（12月26日）上午在脸书贴文说，院方正在处理一起网络安全事件，并采取适当的应对措施。院方将在获取更多信息后，进一步提供最新消息。
-
-《联合早报》已联系安微尼亚山医院，了解更多详情。
-
-近期陆续有企业和机构遭遇网安袭击，包括医疗机构。 国立健保集团和保健卫生部属下的全国医疗科技机构新联科技（Synapxe）星期四（24日）发联合文告透露，国立健保集团客户关系管理系统遭入侵，。
-
-遭未经授权访问的个资用于日常运作和行政管理，包括姓名、联系方式、身份证号码、年龄和慢性病的行政编码。尚无证据显示，数据被窜改、损坏、下载或窃取外传。国立健保集团和新联科技强调，病患的病历、信用卡资料和银行资料存放在不同的系统，因此未受影响。
-
-標籤：医院、安微尼亚山医院、网络安全、个人资料、资料外泄、网络袭击、网络攻击
 
 
 ---

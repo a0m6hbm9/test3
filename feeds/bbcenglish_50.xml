@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T15:19:58+00:00</updated>
+  <updated>2026-12-26T16:04:16+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -59,6 +59,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cvy00939y8ydo"/>
     <summary>Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.</summary>
     <published>2026-12-26T13:45:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o</id>
+    <title>Rare 'wave clouds' captured along Antrim coast on Christmas Day</title>
+    <updated>2026-12-26T13:18:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o"/>
+    <summary>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.</summary>
+    <published>2026-12-26T13:18:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
@@ -121,16 +131,6 @@
     <published>2026-12-26T07:43:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
-    <title>Watch: Thousands gather on beaches for festive swims</title>
-    <updated>2026-12-26T14:02:08+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmz77qnp82rdo"/>
-    <summary>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.</summary>
-    <published>2026-12-26T14:02:08+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
     <title>Unlicensed betting sponsors to be banned from Premier League</title>
     <updated>2026-12-26T06:07:10+00:00</updated>
@@ -141,14 +141,24 @@
     <published>2026-12-26T06:07:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o</id>
-    <title>Rare 'wave clouds' captured along Antrim coast on Christmas Day</title>
-    <updated>2026-12-26T13:18:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+    <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
+    <title>Watch: Thousands gather on beaches for festive swims</title>
+    <updated>2026-12-26T14:02:08+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o"/>
-    <summary>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.</summary>
-    <published>2026-12-26T13:18:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cmz77qnp82rdo"/>
+    <summary>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.</summary>
+    <published>2026-12-26T14:02:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o</id>
+    <title>Temba Bavuma battles before England dismiss SA for 247</title>
+    <updated>2026-12-26T16:04:16+00:00</updated>
+    <content type="html"><![CDATA[<p>England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o"/>
+    <summary>England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.</summary>
+    <published>2026-12-26T16:04:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>

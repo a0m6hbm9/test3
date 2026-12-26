@@ -200,30 +200,6 @@
 
 
 ---
-### 伊朗無人機內發現英偉達Jetson Thor晶片 美媒稱經東南亞中間商流入
-
-*2026-12-25 15:07｜德正*
-
-據《紐約時報》報導，美國情報機構近期在檢查一批伊朗無人機時，發現內部裝載有NVIDIA的Jetson Thor等晶片。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78173904_605.jpg&q=75"></div><p align="center"><em>無人機和城門</em></p>
-
-伊朗無人機 圖片來源： Vahid Salemi/AP Photo/dpa/picture alliance
-
-(德國之聲中文網)《紐約時報》報導援引美國國防官員稱，過去六個月裡，伊朗製造的無人機被用於在中東襲擊美軍；在襲擊中，一些無人機被摧毀，另一些沒有爆炸並被部分完整地獲取。在一次檢查中，發現飛行裝置內部裝載有NVIDIA的Jetson Thor等晶片。
-
-Jetson Thor晶片採用了 英偉達 最尖端的Blackwell架構。在盟友的協助下，美國當局認定伊朗是通過東南亞和中國的中間商獲取了這些晶片。紐時援引消息人士稱， 這些晶片通過多條渠道 流入伊朗，其中大部分是經馬來西亞等國獲得的，另一些則經由鄰近的東南亞國家。
-
-此前，已有其他媒體報導指出，俄羅斯和中國軍方也曾設法繞開美國禁運措施獲取AMD或NVIDIA生產的先進晶片。今年，烏克蘭軍方繳獲的俄制無人機中也發現了英偉達晶片。
-
-在被問及伊朗無人機中發現NVIDIA晶片一事時，公司發言人表示，NVIDIA「反對任何敵對軍事力量使用我們的產品，並支持打擊違規轉運和濫用產品的行動。」
-
-AMD也在聲明中表示，公司「致力於保護美國國家安全，並強烈譴責任何未經授權使用本公司技術的行為」。
-
-就在本周，美國國會兩黨一致通過一部 法案 ，大幅收緊晶片技術出口管制，並要求NVIDIA等尖端晶片廠商立刻報告任何涉嫌非法 轉運 的情形。這一系列新規很大程度上是對NVIDIA一系列醜聞的回應，而醜聞的核心問題就是：美國廠商的尖端晶片技術究竟是如何 流入中國 的？
-
-
----
 ### 美艦距古巴僅12公里，小學生練習防空：華盛頓是施壓還是備戰？
 
 *2026-12-26 15:06｜德正*
@@ -1282,6 +1258,30 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 
 ---
+### 伊朗無人機內發現英偉達Jetson Thor晶片 美媒稱經東南亞中間商流入
+
+*2026-12-25 15:07｜德正*
+
+據《紐約時報》報導，美國情報機構近期在檢查一批伊朗無人機時，發現內部裝載有NVIDIA的Jetson Thor等晶片。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78173904_605.jpg&q=75"></div><p align="center"><em>無人機和城門</em></p>
+
+伊朗無人機 圖片來源： Vahid Salemi/AP Photo/dpa/picture alliance
+
+(德國之聲中文網)《紐約時報》報導援引美國國防官員稱，過去六個月裡，伊朗製造的無人機被用於在中東襲擊美軍；在襲擊中，一些無人機被摧毀，另一些沒有爆炸並被部分完整地獲取。在一次檢查中，發現飛行裝置內部裝載有NVIDIA的Jetson Thor等晶片。
+
+Jetson Thor晶片採用了 英偉達 最尖端的Blackwell架構。在盟友的協助下，美國當局認定伊朗是通過東南亞和中國的中間商獲取了這些晶片。紐時援引消息人士稱， 這些晶片通過多條渠道 流入伊朗，其中大部分是經馬來西亞等國獲得的，另一些則經由鄰近的東南亞國家。
+
+此前，已有其他媒體報導指出，俄羅斯和中國軍方也曾設法繞開美國禁運措施獲取AMD或NVIDIA生產的先進晶片。今年，烏克蘭軍方繳獲的俄制無人機中也發現了英偉達晶片。
+
+在被問及伊朗無人機中發現NVIDIA晶片一事時，公司發言人表示，NVIDIA「反對任何敵對軍事力量使用我們的產品，並支持打擊違規轉運和濫用產品的行動。」
+
+AMD也在聲明中表示，公司「致力於保護美國國家安全，並強烈譴責任何未經授權使用本公司技術的行為」。
+
+就在本周，美國國會兩黨一致通過一部 法案 ，大幅收緊晶片技術出口管制，並要求NVIDIA等尖端晶片廠商立刻報告任何涉嫌非法 轉運 的情形。這一系列新規很大程度上是對NVIDIA一系列醜聞的回應，而醜聞的核心問題就是：美國廠商的尖端晶片技術究竟是如何 流入中國 的？
+
+
+---
 ### 選擇黨上台後，德國一州政府為何迎不來新年祝福？
 
 *2026-12-25 13:07｜德正*
@@ -1303,38 +1303,6 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 近年來，德國選擇黨薩安州多名政治人物曾多次發表攻擊教會的言論。在該黨的執政綱領中，基督教會被一貫稱為「教會稅教會」，這一帶有貶義色彩的稱呼，指的是通過德國教會稅制度獲得收入的教會。
 
 「三王頌歌」活動被認為是全球規模最大的由 兒童 參與、旨在幫助其他兒童的公益活動，由德國天主教兒童慈善組織「三王頌歌者」和德國天主教青年聯合會共同發起。
-
-
----
-### 沙烏地國防大臣訪華 未提胡塞武裝「手搓導彈」問題
-
-*2026-12-24 15:39｜德正*
-
-中國防長董軍提出應推動兩軍關係提質增效，哈立德親王則表示沙方願同中方加強兩軍戰略溝通。但是，雙方並沒有公開提及葉門胡塞武裝是否使用中國精密零件「手搓導彈」之問題。這已經成為了中國與沙烏地雙邊關係中最為敏感的議題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80214564_605.jpg&q=75"></div><p align="center"><em>一名男子</em></p>
-
-沙烏地國防大臣哈立德親王 圖片來源： Mandel Ngan/AFP
-
-（德國之聲中文網）據中國官媒新華社報導，中國國防部長董軍12月24日與到訪背景的沙烏地國防大臣哈立德親王(Khalid bin Salman)舉行會談。
-
-在會晤中，董軍提出應推動兩軍關係提質增效，哈立德親王則表示沙方願同中方加強兩軍戰略溝通，深化友好交流與務實合作。
-
-此次訪問之際，正值沙烏地阿拉伯面臨葉門 胡塞武裝襲擊 之際，該國能源生產等經濟活動受到了很大的干擾。官方新聞通稿並未提及葉門胡塞武裝問題，只是籠統地提到董軍「中方將 繼續 為恢復 中東地區 和平安寧發揮建設性作用」之表態，以及哈立德親王回應「中國是沙烏地非常重要、值得信賴的夥伴，沙方感謝中方為維護地區和平穩定發揮重要作用」。
-
-此前一天，哈立德親王還和中國國家副主席韓正會晤。後者表示，「中方願繼續與沙烏地加強戰略互信，並深化雙方的務實合作。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79969795_605.jpg&q=75"></div><p align="center"><em>一些人在審視無人機殘骸</em></p>
-
-胡塞武裝人員在察看據稱擊落的沙烏地無人機（2026年9月） 圖片來源： Ansarullah Media Centre/AFP
-
-中國是沙烏地的最重要貿易夥伴之一，同時也是重要的石油買家。今年11月，沙烏地向中國出口了約1204萬噸原油，重新超越俄羅斯成為中國的最大石油供應國。
-
-沙烏地多年來率領聯軍和葉門胡塞武裝作戰，而後者的軍火來源正成為中國和沙烏地關係中的一個敏感問題。就在幾天前，《華爾街日報》援引英國智庫「衝突軍備研究組織」稱，葉門胡塞武裝正試圖利用中國廠商供應的精密零件自行組裝中程導彈，但目前沒有證據顯示中國政府直接參與或者批准了這些供貨。
-
-中國官方多次否認胡塞武裝使用中國零件「手搓」導彈的說法，指責這是「毫無事實根據、不負責任的抹黑造謠」，並強調中方「軍品出口方面一向採取謹慎、負責態度，嚴格管控軍民兩用物項的出口」。
-
-沙烏地阿拉伯從未在公開層面上將責任歸咎於北京，但是已經多次對精密零件可能已經流入胡塞武裝之手表示擔憂。分析人士認為，鑑於雙邊經貿關係密切，沙烏地很可能低調地通過外交途徑督促北京加強對供應鏈的監管。
 
 
 ---
@@ -1852,7 +1820,7 @@ KfW是德國國有的投資銀行。根據舒馬赫的主張，只要貿易關�
 
 上海報業旗下的澎湃新聞12月11日發布題為《追蹤瀕死病豬宰銷產業鏈》的調查報導和影片，揭露哈爾濱豬販收購的病豬在官方認定的屠宰企業拿到「合格證」後被做成加工肉類流向市場。哈爾濱市稱連夜開展調查，但上述報導和影片在平台上下架。江蘇《新華日報》15日就監管問題提出"四問"的文章發表後，也在網上被刪除。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F16596502_605.jpg&q=75"></div><p align="center"><em>豬肉和砍刀</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/16596502_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉和砍刀</em></p>
 
 中國的食安問題屢屢靠媒體曝光 圖片來源： picture-alliance/dpa
 
@@ -1860,7 +1828,7 @@ KfW是德國國有的投資銀行。根據舒馬赫的主張，只要貿易關�
 
 12月12日，哈爾濱市聯合調查組發布情況通報稱，已針對相關報導成立聯合調查組，連夜開展調查並控制了相關責任人，查封了有關現場，案件正在深入調查中。截至12月17日，哈爾濱官方尚未公佈最終流向名單。哈爾濱福潤食品今年3月被當地列為農業產業化重點龍頭企業。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50444267_605.jpg&q=75"></div><p align="center"><em>豬肉攤</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/50444267_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉攤</em></p>
 
 消費者能否吃上「放心肉」 圖片來源： picture-alliance/AP Photo/F. Ting
 
@@ -2012,7 +1980,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 中國投入巨資發展人工智慧，但回報不足，同時需要防範可能來自美國的衝擊。北京方面推行的「低成本」人工智慧戰略，能否經受住這兩重考驗？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568114_605.jpg&q=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568114_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
 
 儘管股市遭遇重挫，中國仍持續大量注資人工智慧領域 圖片來源： Long Wei/Utuku/Feature China/Avalon/Photoshot/picture alliance
 
@@ -2032,7 +2000,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 9月，中國工業和訊息化部設定了目標，計畫到2030年將AI算力提升至現有水準的四倍以上。與此同時，騰訊和阿里巴巴等中國科技巨頭也在繼續投入數十億美元，用於建設新的數據中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77473765_605.jpg&q=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77473765_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
 
 據 SemiAnalysis 統計，中國擁有超過一千座數據中心 圖片來源： CFOTO/picture alliance
 
@@ -2058,7 +2026,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 與美國同行一樣，中國的AI企業也面臨著盈利難題。它們中的大多數以「開放權重」（open weights）的形式發布模型，允許任何人免費下載並運行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79709489_605.jpg&q=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79709489_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
 
 根據中國網路络訊息中心的數據，中國約有7億人——相當於美國人口的兩倍——使用人工智慧 圖片來源： CFOTO/picture alliance
 
@@ -2224,7 +2192,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2290,7 +2258,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -2318,7 +2286,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 網上仍可購買12月31日在全國正式上映之後場次的電影票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68416113_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
 
 2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
 
@@ -2334,7 +2302,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73999535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
 
 2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
 
@@ -2422,7 +2390,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 2025年以來，美國持續收緊高技能移民政策，H-1B簽證規則接連調整。移民法專家對德國之聲表示，最新調整可能使應屆畢業生和職場新人處於更加不利的地位。面對就業機會減少和留美門檻提高，有受訪者表示，部分留學生已選擇前往加拿大或返回中國尋找機會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74110028_605.jpg&q=75"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74110028_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
 
 面對就業機會減少和留美門檻提高，華人留學生和科技人才將如何規劃自己的職業發展和身份路徑？ 圖片來源： Dado Ruvic/Reuters
 
@@ -2442,7 +2410,7 @@ García Hernández 認為， 川普政府 修改H-1B簽證的獲取與使用規�
 
 「持有H-1B簽證的人群通常受過良好教育、足智多謀且具備很強的就業競爭力。他們中的大多數人之所以來到美國，是因為這裡提供了促進其職業發展和改善生活的良好機遇。如果這一前提不再成立，許多人很可能會另尋他處，去往那些既能接納他們作為個體，又高度重視他們作為勞動者價值的地方。」 García Hernández 說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78537990_605.jpg&q=75"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78537990_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
 
 移民法專家指出，川普政府修改H-1B簽證的規則、向高薪人才傾斜，使得希望赴美從事薪資較低工作的人，無論其技能、學歷或能力如何，都處於不利地位。 圖片來源： Jim Watson/AFP
 
@@ -2502,7 +2470,7 @@ Stephen表示，跨國公司或許能夠安排員工在海外工作，但規模�
 
 從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80198324_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
 
 2025年，周子傑遭紀錄片同行舉報曾拍攝「白紙」等敏感政治議題。大約一年的時間，他的行蹤處於國保監控，國保叫他一起吃飯，也不能不去。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -3824,13 +3792,45 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 
 ---
+### 沙烏地國防大臣訪華 未提胡塞武裝「手搓導彈」問題
+
+*2026-12-24 15:39｜德正*
+
+中國防長董軍提出應推動兩軍關係提質增效，哈立德親王則表示沙方願同中方加強兩軍戰略溝通。但是，雙方並沒有公開提及葉門胡塞武裝是否使用中國精密零件「手搓導彈」之問題。這已經成為了中國與沙烏地雙邊關係中最為敏感的議題。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80214564_605.jpg&q=75"></div><p align="center"><em>一名男子</em></p>
+
+沙烏地國防大臣哈立德親王 圖片來源： Mandel Ngan/AFP
+
+（德國之聲中文網）據中國官媒新華社報導，中國國防部長董軍12月24日與到訪背景的沙烏地國防大臣哈立德親王(Khalid bin Salman)舉行會談。
+
+在會晤中，董軍提出應推動兩軍關係提質增效，哈立德親王則表示沙方願同中方加強兩軍戰略溝通，深化友好交流與務實合作。
+
+此次訪問之際，正值沙烏地阿拉伯面臨葉門 胡塞武裝襲擊 之際，該國能源生產等經濟活動受到了很大的干擾。官方新聞通稿並未提及葉門胡塞武裝問題，只是籠統地提到董軍「中方將 繼續 為恢復 中東地區 和平安寧發揮建設性作用」之表態，以及哈立德親王回應「中國是沙烏地非常重要、值得信賴的夥伴，沙方感謝中方為維護地區和平穩定發揮重要作用」。
+
+此前一天，哈立德親王還和中國國家副主席韓正會晤。後者表示，「中方願繼續與沙烏地加強戰略互信，並深化雙方的務實合作。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79969795_605.jpg&q=75"></div><p align="center"><em>一些人在審視無人機殘骸</em></p>
+
+胡塞武裝人員在察看據稱擊落的沙烏地無人機（2026年9月） 圖片來源： Ansarullah Media Centre/AFP
+
+中國是沙烏地的最重要貿易夥伴之一，同時也是重要的石油買家。今年11月，沙烏地向中國出口了約1204萬噸原油，重新超越俄羅斯成為中國的最大石油供應國。
+
+沙烏地多年來率領聯軍和葉門胡塞武裝作戰，而後者的軍火來源正成為中國和沙烏地關係中的一個敏感問題。就在幾天前，《華爾街日報》援引英國智庫「衝突軍備研究組織」稱，葉門胡塞武裝正試圖利用中國廠商供應的精密零件自行組裝中程導彈，但目前沒有證據顯示中國政府直接參與或者批准了這些供貨。
+
+中國官方多次否認胡塞武裝使用中國零件「手搓」導彈的說法，指責這是「毫無事實根據、不負責任的抹黑造謠」，並強調中方「軍品出口方面一向採取謹慎、負責態度，嚴格管控軍民兩用物項的出口」。
+
+沙烏地阿拉伯從未在公開層面上將責任歸咎於北京，但是已經多次對精密零件可能已經流入胡塞武裝之手表示擔憂。分析人士認為，鑑於雙邊經貿關係密切，沙烏地很可能低調地通過外交途徑督促北京加強對供應鏈的監管。
+
+
+---
 ### 越南死刑罪名從44項減至4項，專家：這是改革死刑，而非廢除死刑
 
 *2026-11-28 13:04｜David Hutt*
 
 越南國會通過刑法修正案，廢除販毒、強姦未滿16歲者等六項罪名的死刑，屆時僅保留叛國、謀殺、恐怖主義和非法製毒四項死罪。專家認為，越南是在改革而非廢除死刑。歐盟對此表示歡迎，但人權組織指出，和中國一樣，越南的死刑執行數據仍屬國家機密。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68793763_605.jpg&q=75"></div><p align="center"><em>2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68793763_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。</em></p>
 
 2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。當日，她因貪污等罪一審被判處死刑，同年12月二審維持原判。越南2025年修訂刑法廢除貪污罪死刑後，她的死刑依法不再執行，轉為無期徒刑。 圖片來源： AFP
 
@@ -3860,7 +3860,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 被羈押266天後，中國錫安教會創辦人金明日突然被送上飛往洛杉磯的航班。他接受德國之聲專訪，講述獲釋經過、看守所生活，以及仍遭羈押的8名教會成員。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77836009_605.jpg&q=75"></div><p align="center"><em>圖為金明日接受訪問資料照</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77836009_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為金明日接受訪問資料照</em></p>
 
 北京錫安教會創辦人金明日今年7月在中國獲釋返美（資料照） 圖片來源： Ng Han Guan/AP Photo/dpa/picture alliance
 
@@ -3980,7 +3980,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 短裙、過膝襪、白襯衫：校服一直是色情影片中十分泛濫的裝扮元素。如今，幾名英國女學生決定打破這一現狀——她們發起了一項聯名請願。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79497813_605.jpg&q=75"></div><p align="center"><em>澳洲墨尔本，2004年 | 草坪上身穿校服的學生</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79497813_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲墨尔本，2004年 | 草坪上身穿校服的學生</em></p>
 
 60 校服在世界各地的幾十個國家都很普遍。 圖片來源： Sven Simon/IMAGO
 
@@ -3992,7 +3992,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 「一件本該代表純真、象徵集體歸屬感的衣服，如今卻在社會輿論中變了味，」梅說，「正是這些令人作嘔的媒體內容，扭曲了公眾對校服本義的認知。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79497839_605.jpg&q=75"></div><p align="center"><em>日本奈良，2026年 | 身穿校服的學生們正在上學途中</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79497839_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本奈良，2026年 | 身穿校服的學生們正在上學途中</em></p>
 
 日本也穿校服。 圖片來源： Michael Bihlmayer/CHROMORANGE/picture alliance
 
@@ -4074,7 +4074,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 「留下書舍」一名被捕女店員，被鎖上手銬、身穿寫著「我是書店店員」黑色T恤，從容步出的書店的畫面，在社群網路受到熱議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77976784_605.jpg&q=75"></div><p align="center"><em>圖為7月15日，香港獨立書店「留下書舍」的門外。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77976784_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月15日，香港獨立書店「留下書舍」的門外。</em></p>
 
 香港兩家獨立書店共5名員工7月15日被港警逮捕。 圖片來源： Kanis Leung/AP Photo/picture alliance
 
@@ -4098,7 +4098,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 中國《民族團結促進法》上路，引發國際社會對中國「跨境鎮壓」風險升高的憂慮。在台灣，流亡港人社群多年來承受被跟蹤、偷拍的威脅，還有多人遭到潑漆，這些案例也被懷疑為「跨境鎮壓」。身受其害的在台港人「赴湯」甚至形容，「全台灣的港人都受到恐怖籠罩」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061173_605.jpg&q=75"></div><p align="center"><em>圖為7月15日，外號「赴湯」的湯偉雄接受DW訪談。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061173_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月15日，外號「赴湯」的湯偉雄接受DW訪談。</em></p>
 
 外號「赴湯」的湯偉雄在2021年和太太一同移居台灣。此前他曾遭以暴動罪起訴，後獲判無罪。 圖片來源： Eva Yu-Chun Chou/DW
 
@@ -4114,7 +4114,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 在湯偉雄看來，無論是潑漆或打人，都顯示中國政府或港府欲透過小型犯罪，讓外界以為這只是「私人恩怨」。他認為這些打手「不是真的要找你打架」，反而是要以最低的成本，達成騷擾的目的，「讓你害怕、讓你覺得羞辱」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061225_605.jpg&q=75"></div><p align="center"><em>圖為湯偉雄的泰拳工作室遭潑紅漆現場。（圖片由湯偉雄提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061225_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為湯偉雄的泰拳工作室遭潑紅漆現場。（圖片由湯偉雄提供）</em></p>
 
 外號「赴湯」的湯偉雄，在台北的泰拳工作室曾兩度被潑漆。今年4月，台灣警方通緝了嫌犯，但這些人能否被抓到，赴湯並不抱太高期望。 圖片來源： Tong Wai Hung
 
@@ -4142,7 +4142,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 曾是反送中「勇武派」的蔡智豪稱自己是站在抗爭前線的「衝組」，如今在台灣擔任倡議團體「華人民主書院」的專案經理，迎向另一種「戰場」。面對「跨境鎮壓」風險，他不擔心自己個人安危：「我的PTSD從來不是我所受的傷害，我對自己的物理傷害一點都不害怕，最讓我困擾的是別人（指香港手足）受的傷害……如果我不做（公開發聲批評中國）的話，我怎麼對得住那些犧牲的人？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78061303_605.jpg&q=75"></div><p align="center"><em>圖為蔡智豪7月14日接受DW訪談。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78061303_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為蔡智豪7月14日接受DW訪談。</em></p>
 
 蔡智豪是「反送中」後第一批移台港人。他形容自己是「開路者」，移居台灣前就已做好心理準備，「有一天我們要親自再面對中共威脅，我們願意去為之而戰，所以我們才會留在台灣」。 圖片來源： Eva Yu-Chun Chou/DW
 
@@ -4178,7 +4178,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 無國界記者組織公佈2026年「世界新聞自由指數」，全球新聞自由度降至25年新低；中國連續第二年倒數第三，香港維持第140名，台灣則退步至第28名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76989690_605.jpg&q=75"></div><p align="center"><em>圖為2026年世界新聞自由指數</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989690_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年世界新聞自由指數</em></p>
 
 無國界記者組織指出，2026年，全球首度有超過半數國家被列為「狀況艱難」或「狀況惡劣」。 圖片來源： Reporter ohne Grenzen
 
@@ -4200,7 +4200,7 @@ RSF指出，排名倒數第三的中國，近年持續擴大壓制工具，廣�
 
 RSF指出，儘管紐西蘭仍被視為亞太區域的新聞自由典範，但排名已下滑六位至第22名。台灣（第28名）、東帝汶（第30名）和澳洲（第33名）等其他民主國家仍提供相對完善保障，但在確保資訊自由方面亦面臨實際挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76989670_605.jpg&q=75"></div><p align="center"><em>圖為2026年世界新聞自由指數亞洲地區</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989670_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年世界新聞自由指數亞洲地區</em></p>
 
 中國為全球關押記者人數最多的國家，近年大幅擴充言論審查工具。 圖片來源： Reporter ohne Grenzen
 
@@ -4220,7 +4220,7 @@ RSF提及，自美國於2001年9月11日遭到恐怖攻擊，越來越多國家�
 
 戰爭陰雲籠罩下，伊朗的訊息管控持續升級。記者、媒體機構和非政府組織紛紛指出，當局正在進一步收緊報導與網路環境，令本已有限的獨立新聞空間愈發逼仄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73211802_605.jpg&q=75"></div><p align="center"><em>正在讀報的伊朗人</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73211802_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在讀報的伊朗人</em></p>
 
 公民、記者以及外界越來越難瞭解伊朗真實發生的一切。 圖片來源： AO/Middle East Images/IMAGO
 
@@ -4475,3 +4475,33 @@ DW Access 無法通過 Google Play 獲取，而是通過指定合作夥伴或直
 具體操作方法是：在德國之聲新聞 APP( DW APP) 中，點擊左上角的主菜單，然後啟動 「 代理服務 」 。 需要指出的是，這項功能同時運用多種翻牆技術， DW 內容的加載速度因此會受到多種因素的影響。而且，使用代理服務還有可能觸犯當地法律。
 
 DW APP 可以通過蘋果商店以及谷歌商店下載安裝。如果您所在地區無法訪問這些應用商店，可以用前文所述方式通過郵件獲取德國之聲定製版賽風。
+
+
+---
+### 黎智英案下周一將判刑 最高可判處終身監禁
+
+*2026-02-06 06:17｜周子馨*
+
+現已停刊《蘋果日報》創辦人黎智英涉《國安法》案備受關注，他與其餘8名被告將於2月9日在西九龍法院判刑。黎智英此前被裁定「串謀發佈煽動刊物罪」及「勾結外國勢力」罪成，最高可判處終身監禁。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75529501_605.jpg&q=75"></div><p align="center"><em>圖為黎智英</em></p>
+
+黎智英案將於下週一（2月9日）判刑 圖片來源： Li Huiren
+
+（德國之聲中文網）根據 香港 司法機構週五（2月6日）刊登於網站的資訊，黎智英將於下週一（9日）上午10點於西九龍法院判刑，預計過程將持續一小時。
+
+同日判刑的也包括與同起案件的其他8名被告，其中包括6名前《蘋果日報》高層，張劍虹、陳沛敏、羅偉光、林文宗、楊清奇及馮偉光，另外兩人則為以及港人倡議組織「重光團隊」成員李宇軒、陳梓華。
+
+去年12月，78歲的黎智英被 香港法院 裁定兩項「串謀勾結外國勢力或境外勢力危害國家安全罪」及一項「串謀發佈煽動刊物罪」 罪名成立 ，其中「串謀發佈煽動刊物罪」首次定罪可判罰款5000元及監禁2年，再犯則可處監禁3年；「勾結外國勢力」最高則可判 終身監禁 。
+
+負責審理案件的三名國安法指定法官杜麗冰、李運騰和李素蘭在早前的判決中指，黎智英對中國「長期對中國深懷怨恨」，以幫助香港人為藉口，向美國求助，企圖讓中國政府倒台，「動搖中共管治的意圖從來沒有改變，即使國安法生效，也以隱晦方式進行」。
+
+黎智英在2020年8月首次被捕，同年12月起被還押，至今已被關押逾5年。這場審判於2023年12月開始，持續了156天。
+
+今年1月，黎智英的律師在「求情」程序時表示，黎智英如今年邁且身體狀況不佳，患有高血壓、糖尿病等，盼法庭判刑時能考量到他的年齡和健康。
+
+黎智英案 也在國際上引發高度關注，包括 美國 、英國及多個人權組織在內，都多次指這場審判帶有政治動機，並要求立即釋放黎智英。英國 首相斯塔默 （Keir Starmer）近日訪華後也透露，他曾就黎智英一事與中國國家主席習近平進行了「相互尊重的討論」，但拒絕透露具體細節。
+
+對於外界呼籲釋放黎智英的聲音，《國安法》指定法官、香港最高法院首席法官張舉能今年一月公開稱，這類要求將削弱香港的法治。
+
+張舉能稱，若因有權有勢的人士發聲，法庭就將某被告釋放，或是讓案件不了了之，「你可以想像幾咁唔公道（你能想像這有多不公平）」。他強調，要求釋放黎智英「不但規避賴以依法問責的既定法律程序，而且直接衝擊法治的核心。」

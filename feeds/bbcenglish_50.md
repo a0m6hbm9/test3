@@ -38,6 +38,14 @@ Figures from MRI Software show footfall across all UK retail destinations was 0.
 
 
 ---
+### Rare 'wave clouds' captured along Antrim coast on Christmas Day
+
+*2026-12-26 13:18*
+
+The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+
+
+---
 ### Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?
 
 *2026-12-26 00:00*
@@ -86,14 +94,6 @@ The mother-of-three wants to encourage other women and says that if you have amb
 
 
 ---
-### Watch: Thousands gather on beaches for festive swims
-
-*2026-12-26 14:02*
-
-More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
-
-
----
 ### Unlicensed betting sponsors to be banned from Premier League
 
 *2026-12-26 06:07*
@@ -102,11 +102,19 @@ Gambling firms not licensed in the UK will be banned from sponsoring sports team
 
 
 ---
-### Rare 'wave clouds' captured along Antrim coast on Christmas Day
+### Watch: Thousands gather on beaches for festive swims
 
-*2026-12-26 13:18*
+*2026-12-26 14:02*
 
-The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
+
+
+---
+### Temba Bavuma battles before England dismiss SA for 247
+
+*2026-12-26 16:04*
+
+England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
 
 
 ---

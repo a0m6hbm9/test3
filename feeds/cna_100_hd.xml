@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-26T22:54:00+08:00</updated>
+  <updated>2026-12-26T23:17:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -58,9 +58,49 @@
     <published>2026-12-26T22:00:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/ahel/202612260178.aspx</id>
+    <title>台鐵新自強號柳營站出軌　估27日晨5時30分前恢復雙線通車</title>
+    <updated>2026-12-26T23:17:00+08:00</updated>
+    <author>
+      <name>黃巧雯</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社記者 黃巧雯 台北26日電）台鐵EMU3000型新自強號今天在柳營站出軌，暫以單線雙向行車。台鐵說，正搶修中，第9節車廂因轉向架變形，擬夜間路線封鎖時拖移至林鳳營站，估明晨5時30分前恢復雙線通車。
+</p>
+<p>今天下午台鐵132次EMU3000型新自強號於台南市柳營站內西線第9車轉向架出軌，台鐵公司在下午3時30分成立一級應變小組，南區成立應變分組。
+</p>
+<p>針對受損狀況，台鐵發布新聞稿說明，132次第9車（45EM3275）4軸全軸出軌及柳營至林鳳營間部分軌道和號誌設備受損。
+</p>
+<p>台鐵指出，國家運輸安全調查委員會於晚間6時8分同意放行1至8節車廂，公司隨即展開列車解聯及聯掛作業，於晚間8時28分將1至8節車廂拖移至隆田站。
+</p>
+<p>運安會隨後在晚間8時30分同意放行10至12節車廂，台鐵於晚間10時21分完成解聯及聯掛作業，將10至12節車廂拖移至新營站。
+</p>
+<p>台鐵表示，第9節車廂因轉向架變形，預計於夜間路線封鎖時，安裝駝運車拖移至林鳳營站。
+</p>
+<p>台鐵指出，公司工務、電務及機務同仁持續全力進行搶修，已動員搶修人員60人、怪手2輛及搶修車輛4輛，預估明天清晨5時30分前恢復雙線通車。
+</p>
+<p>台鐵表示，新營至林鳳營間暫以東線辦理單線雙向行車，而受事故影響截短及停駛列車計18列次；另為配合事故搶修作業，明天新營至潮州間3117次、屏東至嘉義間3122次及高雄至嘉義間3118次停駛。
+</p>
+<p>有關退、換票及改乘相關訊息，台鐵指出，旅客預定乘車班次因受事故影響，致列車停駛、未及搭乘，或旅客無法搭乘，得自乘車日起一年內，持未經使用車票至各車站售票窗口比照颱風警報退費規定辦理，免收退票手續費；至車站售票窗口以外通路退票者，依通路商規定扣手續費後退票款。
+</p>
+<p>若是使用信用卡購票旅客，台鐵表示，可於乘車日起一年內，持原信用卡及車票正本，至各車站辦理退費至信用卡帳戶。
+</p>
+<p>台鐵指出，因受事故影響而中止乘車旅客，得憑票自發生日起一年內請求退還票價，並免收退票手續費。
+</p>
+<p>台鐵提及，乘客出門前，若要詢問列車最新運行資訊請洽台鐵官網、24小時旅客服務電話（02）2191-0096、0800-765-888（免付費電話，行動電話無法撥打）或各就近車站。（編輯：陳彥鈞）1151226
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ahel/202612260178.aspx"/>
+    <summary>台鐵EMU3000型新自強號今天在柳營站出軌，暫以單線雙向行車。台鐵說，正搶修中，第9節車廂因轉向架變形，擬夜間路線封鎖時拖移至林鳳營站，估明晨5時30分前恢復雙線通車。</summary>
+    <category term="颱風警報"/>
+    <category term="新自強號"/>
+    <category term="台鐵公司"/>
+    <category term="國家運輸安全調查委員會"/>
+    <published>2026-12-26T23:17:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/acn/202612260177.aspx</id>
     <title>中國工信部部署2027年工作　整治太陽能鋰電池產能</title>
-    <updated>2026-12-26T22:54:00+08:00</updated>
+    <updated>2026-12-26T14:54:00+00:00</updated>
     <author>
       <name>廖文綺</name>
     </author>
@@ -91,7 +131,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612260176.aspx</id>
     <title>中國證監會央行聯手穩市 研究：成效取決於資金規模及基本面</title>
-    <updated>2026-12-26T22:45:00+08:00</updated>
+    <updated>2026-12-26T14:45:00+00:00</updated>
     <author>
       <name>陳鎧妤</name>
     </author>
@@ -236,39 +276,6 @@
     <category term="高雄市政府"/>
     <category term="高雄市政府觀光局"/>
     <published>2026-12-26T21:41:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aspt/202612260170.aspx</id>
-    <title>大專棒球聯賽高均騰優質先發　北市大搶預賽第9勝晉8強</title>
-    <updated>2026-12-26T13:41:00+00:00</updated>
-    <author>
-      <name>謝靜雯</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1351x900_wmkn_0_C20261226000094.jpg&q=75"/>
-</p>
-<p align="center"><em>115學年度大專棒球聯賽（公開一級）預賽尾聲，台北市大投手高均騰（圖）26日先發7局無責失分，助隊以3比1擊敗中華科大拿勝、確定晉級8強。（大專體總提供）中央社記者謝靜雯傳真 115年12月26日</em>
-</p>
-<p>（中央社記者 謝靜雯 台北26日電）大專棒球聯賽（公開一級）預賽尾聲，台北市大先發投捕今天都有表現，高均騰7局無責失分優質先發、捕手林鑫宏敲2安，助隊以3比1擊敗中華科大，拿下預賽第9勝、確定晉級8強。
-</p>
-<p>上屆冠軍台北市大今天與中華科大交手，1局上1人出局後靠連3個四壞保送攻占滿壘，林鑫宏敲出高飛犧牲打先馳得點，再利用守備失誤跑回第2分，8局上吳翊睿右外野安打，靠對方右外野手失誤，讓壘上跑者直奔本壘，多添保險分。
-</p>
-<p>順利搭上8強列車，但北市大總教練王宜民賽後卻未見喜悅，因今天團隊敲7安，但得點圈打擊率掛蛋、留下13個殘壘，9局上無人出局就敲出三壘安打，卻沒能多添分數，王宜民道出隱憂：「這幾場打線怎樣都串不起來，就算輪到比較好的打者，攻勢也都會斷掉。」
-</p>
-<p>高均騰今天用85球投7局，被敲5支安打，投出3次三振、1次觸身球保送，奪下勝投。高均騰表示，第一階段預賽投到4、5局就撞牆，因為身體疲勞導致投球動作跑掉，經過教練協助調整，現在已經能負擔更長的局數，近期球隊打擊陷入低潮，身為投手多少也會感受到壓力，提醒自己要盡可能降低失分。
-</p>
-<p>高均騰今年也有參加亞洲冬季棒球聯盟，從國小到高中都是投打二刀，剛升上北市大時也有練野手，後來主動提出想專職投手，「因為投手只要投球，當打者還要想策略，沒有像投手那麼簡單。」
-</p>
-<p>今天和高均騰搭配的捕手林鑫宏同樣是自己爭取轉換守備位置，原本以三壘手身分加入北市大，觀察隊內陣容後決定重拾捕手本業，「因為野手滿多人的，覺得去當捕手比較有機會。」
-</p>
-<p>林鑫宏從國小到高中都有蹲捕經驗，國三和高三因球隊需求轉戰三壘，近期頂替有傷在身的學長先發蹲捕，今天攻守有表現，4打數敲2安、1打點，自認接球和擋球是強項。
-</p>
-<p>115學年度大專棒球聯賽（公開一級）預賽剩下2天賽程，目前國立體大、南華大學、輔仁大學和台北市大已確定晉級8強複賽，剩下的4張門票將由台灣體大、台東大學、台鋼科大、文化大學、開南大學和崑山科大上演6搶4的戲碼。（編輯：龍柏安）1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aspt/202612260170.aspx"/>
-    <summary>大專棒球聯賽（公開一級）預賽尾聲，台北市大先發投捕今天都有表現，高均騰7局無責失分優質先發、捕手林鑫宏敲2安，助隊以3比1擊敗中華科大，拿下預賽第9勝、確定晉級8強。</summary>
-    <category term="大專棒球聯賽"/>
-    <category term="台北市大"/>
-    <published>2026-12-26T21:22:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612260169.aspx</id>
@@ -2160,30 +2167,6 @@
     <published>2026-12-26T18:40:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/ahel/202612260131.aspx</id>
-    <title>長榮飛仙台航班台籍旅客疑偷拍空服員　降落後遭航警帶離</title>
-    <updated>2026-12-26T10:33:00+00:00</updated>
-    <author>
-      <name>黃巧雯</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社記者台北26日電）長榮航空今天飛往仙台航班，傳出有台灣籍旅客在機上偷拍空服員。長榮航空表示，因1名旅客在機上出現失序行為屢勸不聽，在航機抵達後，機組員立刻依標準作業程序通報航警帶離。
-</p>
-<p>有民眾今天社群平台發文指出，搭乘長榮航空飛往日本仙台的班機時，遇到1名台灣籍旅客疑似偷拍空服員。
-</p>
-<p>長榮航空透過文字說明，今天BR118桃園至仙台航班，因1名旅客於機上出現失序行為屢勸不聽，在航機抵達後，機組員立刻依標準作業程序通報航警，協助將該名旅客帶離。
-</p>
-<p>長榮航空呼籲，旅客遵守搭乘秩序，並強調對於任何影響與危害旅客及機組人員安全的行為，絕不容忍。（編輯：龍柏安）1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202612260131.aspx"/>
-    <summary>長榮航空今天飛往仙台航班，傳出有台灣籍旅客在機上偷拍空服員。長榮航空表示，因1名旅客在機上出現失序行為屢勸不聽，在航機抵達後，機組員立刻依標準作業程序通報航警帶離。</summary>
-    <category term="桃園"/>
-    <category term="長榮航空"/>
-    <category term="偷拍"/>
-    <category term="仙台"/>
-    <published>2026-12-26T18:33:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260099.aspx</id>
     <title>台88萬丹段接連2起車禍　大貨車、大客車駕駛受困送醫</title>
     <updated>2026-12-26T14:48:43.581213+00:00</updated>
@@ -2314,7 +2297,7 @@
     <author>
       <name>張榮祥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1027x1200_wmky_0_C20261226000052.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1027x1200_wmky_0_C20261226000052.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台鐵132次新自強號26日下午在台南市柳營站內西線發生第9車廂出軌情形，車上一名65歲女性左下肋骨疼痛送醫。（翻攝相片）中央社記者張榮祥台南傳真 115年12月26日</em>
 </p>
@@ -2333,11 +2316,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260092.aspx</id>
     <title>天冷煮食油鍋起火件數多　初期滅火3步驟切勿潑水</title>
-    <updated>2026-12-26T14:06:46.898450+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>劉建邦</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000043.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000043.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台北市消防局統計從2025年10月至2026年11月底，全市曾發生226件爐火烹調火災，以油鍋起火35件最多，共造成10人受傷。消防局也提醒初期滅火3步驟，包含蓋鍋蓋、關爐火、勿潑水。（台北市消防局提供）中央社記者劉建邦傳真 115年12月26日</em>
 </p>
@@ -2368,13 +2351,13 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260091.aspx</id>
     <title>花蓮壽豐水鹿闖車道碰撞自小客車　驚嚇逃離</title>
-    <updated>2026-12-26T14:06:46.898450+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>盧太城</name>
     </author>
     <content type="html"><![CDATA[<p>（中央社記者 盧太城 花蓮縣26日電）花蓮縣壽豐鄉台11丙線今天中午發生車禍，根據民眾提供的影片，一隻水鹿過馬路時和自小客車碰撞，導致右前肢受傷，驚嚇跌落路邊後不見蹤跡，自小客車女駕駛則未受傷。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F742x1200_wmkn_0_C20261226000042.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/742x1200_wmkn_0_C20261226000042.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>花蓮縣壽豐鄉台11丙線，26日發生一隻水鹿過馬路時和自小客車碰撞事故，水鹿疑因撞擊導致前腳受傷，受到驚嚇後逃入草叢，不見蹤跡。（警方提供）中央社記者盧太城傳真 115年12月26日</em>
 </p>
@@ -2390,7 +2373,7 @@
 </p>
 <p>農業部林業及自然保育署花蓮分署表示，台灣水鹿是第3級保育動物，經了解附近養殖場的圈養鹿都沒有佚失。光復鄉大農大富平森園區附近的台9線，3、4年前也曾拍到水鹿，顯示台灣水鹿已跨過鐵路、省道，分布到花東縱谷區域等地。（編輯：吳素柔）1151226
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000041.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000041.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>花蓮縣壽豐鄉台11丙線26日中午發生水鹿和自小客車碰撞車禍，水鹿受傷逃離，車輛左側車頭受損、女駕駛未受傷。（警方提供）中央社記者盧太城傳真 115年12月26日</em>
 </p>]]></content>
@@ -2406,7 +2389,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260046.aspx</id>
     <title>大學生欲出國深造　耶誕深夜遭父母趕下車被尋獲</title>
-    <updated>2026-12-26T15:29:58.185695+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
@@ -2433,7 +2416,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260160.aspx</id>
     <title>旅外洪文聰返鄉回饋　再捐澎湖海事百萬元育才</title>
-    <updated>2026-12-26T14:48:43.581213+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1288x900_wmkn_0_C20261226000083.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>澎湖縣湖西鄉隘門村26日晚間在社區舉辦歲末聯誼餐會，澎湖旅外鄉親洪文聰（中）到場參與，捐贈新台幣100萬元給母校國立澎湖高級海事水產職業學校，由校長顏嘉禾（左）代表接受。（澎湖海事水產職校提供）中央社 115年12月26日</em>
@@ -2448,7 +2431,7 @@
 </p>
 <p>澎湖海事水產職校表示，澎湖旅外鄉親洪文聰與洪淑景夫婦2人在企業經營有成，回饋故鄉，捐贈母校共計200萬元作為校務發展基金外，近3年捐贈3輛復康巴士給桃園市政府等，以實際行動支持教育環境與人才培育，展現企業家回饋社會、關懷教育的長期承諾。（編輯：李亨山）1151226
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1236x900_wmkn_0_C20261226000084.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1236x900_wmkn_0_C20261226000084.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>澎湖旅外鄉親洪文聰（左2）26日在隘門家鄉的歲末餐會中，捐贈新台幣100萬元獎助學金給國立澎湖高級海事水產職業學校，校長顏嘉禾（左）代表接受，並回贈教育部頒發的「銀質獎牌」。（澎湖海事水產職校提供）中央社 115年12月26日</em>
 </p>]]></content>
@@ -2462,11 +2445,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260150.aspx</id>
     <title>賴瑞隆視察捷運黃線Y8站　要求兼顧工安與公共安全</title>
-    <updated>2026-12-26T14:48:43.581213+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>林巧璉</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1351x900_wmkn_0_C20261226000085.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1351x900_wmkn_0_C20261226000085.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>高雄市長賴瑞隆（前）26日視察捷運黃線Y8站工程進度並表示，團隊應加強與居民溝通，針對可能造成交通及生活影響妥善處理。（高雄市捷運局提供）中央社記者林巧璉傳真 115年12月26日</em>
 </p>
@@ -2493,11 +2476,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260148.aspx</id>
     <title>竹縣司馬庫斯道路坍方初步搶通　鄭朝方擬赴部落視察</title>
-    <updated>2026-12-26T14:48:43.581213+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>魯鋼駿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000070.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000070.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新竹縣尖石鄉司馬庫斯產業道路26日發生坍方，約300名遊客及200名居民一度無法進出，縣府協調尖石鄉公所調派機具搶修，已於上午11時15分初步搶通。（新竹縣政府提供）中央社記者魯鋼駿傳真 115年12月26日</em>
 </p>
@@ -2519,11 +2502,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260146.aspx</id>
     <title>李四川出席慈濟歲末祝福　肯定弱勢關懷與救災</title>
-    <updated>2026-12-26T14:48:43.581213+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>黃旭昇</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1429x900_wmkn_0_C20261226000090.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1429x900_wmkn_0_C20261226000090.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>佛教慈濟慈善事業基金會連續3天在板橋慈濟園區舉辦2026歲末祝福活動，新北市長李四川（前中）26日前往會場，體驗行動廚房在使用期間的行動力。（新北市府新聞局提供）中央社記者黃旭昇傳真 115年12月26日</em>
 </p>
@@ -2539,11 +2522,11 @@
 </p>
 <p>民政局表示，活動至27日止，除祈福感恩會及領受福慧紅包外，園區也規劃平安粥、愛心市集、創意手作、蔬食推廣及音樂活動。（編輯：龍柏安）1151226
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1349x900_wmkn_0_C20261226000089.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1349x900_wmkn_0_C20261226000089.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市長李四川（前右2）26日出席板橋慈濟園區歲末祝福活動，向現場志工致意，並肯定他們在公益與環保、救災的無私奉獻付出。（新北市府新聞局提供）中央社記者黃旭昇傳真 115年12月26日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1349x900_wmkn_0_C20261226000091.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1349x900_wmkn_0_C20261226000091.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>佛教慈濟慈善事業基金會板橋靜思堂舉辦2026歲末祝福活動，新北市長李四川（前左2）26日下午率市府民政局、社會局團隊出席，與民眾一同祈福。（新北市府新聞局提供）中央社記者黃旭昇傳真 115年12月26日</em>
 </p>]]></content>
@@ -2557,7 +2540,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260143.aspx</id>
     <title>屏東國際移民節登場　13國35組攤商展異國風情</title>
-    <updated>2026-12-26T14:48:43.581213+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>李卉婷</name>
     </author>
@@ -2668,7 +2651,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612260159.aspx</id>
     <title>女性攝影記者闖出一片天　劉芳婷、于維芬分享珍貴新聞現場</title>
-    <updated>2026-12-26T14:48:43.581213+00:00</updated>
+    <updated>2026-12-26T16:10:06.389211+00:00</updated>
     <author>
       <name>邱祖胤</name>
     </author>
@@ -2964,6 +2947,39 @@
     <category term="國家圖書館"/>
     <category term="人工智慧"/>
     <published>2026-12-24T18:50:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aspt/202612260170.aspx</id>
+    <title>大專棒球聯賽高均騰優質先發　北市大搶預賽第9勝晉8強</title>
+    <updated>2026-12-26T13:41:00+00:00</updated>
+    <author>
+      <name>謝靜雯</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1351x900_wmkn_0_C20261226000094.jpg&q=75"/>
+</p>
+<p align="center"><em>115學年度大專棒球聯賽（公開一級）預賽尾聲，台北市大投手高均騰（圖）26日先發7局無責失分，助隊以3比1擊敗中華科大拿勝、確定晉級8強。（大專體總提供）中央社記者謝靜雯傳真 115年12月26日</em>
+</p>
+<p>（中央社記者 謝靜雯 台北26日電）大專棒球聯賽（公開一級）預賽尾聲，台北市大先發投捕今天都有表現，高均騰7局無責失分優質先發、捕手林鑫宏敲2安，助隊以3比1擊敗中華科大，拿下預賽第9勝、確定晉級8強。
+</p>
+<p>上屆冠軍台北市大今天與中華科大交手，1局上1人出局後靠連3個四壞保送攻占滿壘，林鑫宏敲出高飛犧牲打先馳得點，再利用守備失誤跑回第2分，8局上吳翊睿右外野安打，靠對方右外野手失誤，讓壘上跑者直奔本壘，多添保險分。
+</p>
+<p>順利搭上8強列車，但北市大總教練王宜民賽後卻未見喜悅，因今天團隊敲7安，但得點圈打擊率掛蛋、留下13個殘壘，9局上無人出局就敲出三壘安打，卻沒能多添分數，王宜民道出隱憂：「這幾場打線怎樣都串不起來，就算輪到比較好的打者，攻勢也都會斷掉。」
+</p>
+<p>高均騰今天用85球投7局，被敲5支安打，投出3次三振、1次觸身球保送，奪下勝投。高均騰表示，第一階段預賽投到4、5局就撞牆，因為身體疲勞導致投球動作跑掉，經過教練協助調整，現在已經能負擔更長的局數，近期球隊打擊陷入低潮，身為投手多少也會感受到壓力，提醒自己要盡可能降低失分。
+</p>
+<p>高均騰今年也有參加亞洲冬季棒球聯盟，從國小到高中都是投打二刀，剛升上北市大時也有練野手，後來主動提出想專職投手，「因為投手只要投球，當打者還要想策略，沒有像投手那麼簡單。」
+</p>
+<p>今天和高均騰搭配的捕手林鑫宏同樣是自己爭取轉換守備位置，原本以三壘手身分加入北市大，觀察隊內陣容後決定重拾捕手本業，「因為野手滿多人的，覺得去當捕手比較有機會。」
+</p>
+<p>林鑫宏從國小到高中都有蹲捕經驗，國三和高三因球隊需求轉戰三壘，近期頂替有傷在身的學長先發蹲捕，今天攻守有表現，4打數敲2安、1打點，自認接球和擋球是強項。
+</p>
+<p>115學年度大專棒球聯賽（公開一級）預賽剩下2天賽程，目前國立體大、南華大學、輔仁大學和台北市大已確定晉級8強複賽，剩下的4張門票將由台灣體大、台東大學、台鋼科大、文化大學、開南大學和崑山科大上演6搶4的戲碼。（編輯：龍柏安）1151226
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aspt/202612260170.aspx"/>
+    <summary>大專棒球聯賽（公開一級）預賽尾聲，台北市大先發投捕今天都有表現，高均騰7局無責失分優質先發、捕手林鑫宏敲2安，助隊以3比1擊敗中華科大，拿下預賽第9勝、確定晉級8強。</summary>
+    <category term="大專棒球聯賽"/>
+    <category term="台北市大"/>
+    <published>2026-12-26T21:22:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612260168.aspx</id>
