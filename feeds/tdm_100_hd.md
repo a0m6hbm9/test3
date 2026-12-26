@@ -180,6 +180,46 @@ OpenAI發表調查報告，指一個搭載多個AI代理的實驗性內部模型
 
 
 ---
+### 印控克什米爾雨雪成災7死4傷
+
+*2026-12-26 23:18｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3d799a744053328c8b22f30ff2e1d38b.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 印度控制克什米爾地區持續強降雨及降雪，引發雪崩和山體落石，至今 7人死亡、4人受傷，另有 1名女童失蹤。
+
+印度傳媒報道，雪崩發生在北部 1條村莊，多棟房屋受損，救援人員尋獲 3具遇難者遺體，並正搜救失蹤的 7歲女童；亦有的士在行經蘭本地區公路時被滾落的巨石擊中，造成 4人死亡及 4人受傷。
+
+報道又稱，受持續降雪影響，斯利那加機場今日 (26日)所有航班停飛；氣象部門預計，雨雪天氣仍會持續數日。 (李惠珊 林智文)
+
+
+---
+### 本澳流感病毒活躍度上升 當局籲盡快接種疫苗
+
+*2026-12-26 23:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f5c5e7731db34ad73ec55ae020b81b2c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5642abf56051426f9f24fc2d8c980893.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12ff2f99b8ec813af01bd77195119110.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a3b6b4c86d418c1f20c300c5e76b5ee.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3fe43f9c1f0a956d71a6478108839ec8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4de4e430b063e9348059523d2add006.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2ce6eacfb875c7f1b83e08298e578db8.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 衛生局表示，根據監測資料，上月 (11月)中旬至今，本澳流感病毒活躍程度上升，由上月的 24.3%增至上週的 42.6%。本月 (12月)流感樣疾病群集性感染較上月上升，主要為學校及托兒所，部分檢出甲型流感病毒，多數病情輕微，早前亦接獲流感危重症報告。
+
+衛生局表示，兒童及長者群體是感染流感和較易出現併發症的風險人群，居民應提高警覺。長假期將結束，復工復課令傳染病風險上升，呼籲居民做好衛生防護，未接種本年度流感疫苗人士盡快接種。
+
+當局又稱，冬季亦是諾如病毒等急性腸胃炎高發期，呼籲返澳居民如不適應立即就醫，切勿帶病上班上學。(陳嘉信 林智文)
+
+
+---
 ### 工信部:明年全力保持工業經濟平穩增長
 
 *2026-12-26 22:45｜澳廣視 TDM（澳門廣播電視）*
@@ -730,15 +770,15 @@ NBA聖誕大戰，勒邦占士離開湖人後，首度重返洛杉磯，協助�
 
 *2026-12-26 12:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0abfb64f187c25efe4822f88acd41014.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0abfb64f187c25efe4822f88acd41014.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa8b8e3af3980b6b3beeea713af2768.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa8b8e3af3980b6b3beeea713af2768.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/984eb8d8c39581565c456f6109f1dcd3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F984eb8d8c39581565c456f6109f1dcd3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e757ee2d11b45ce9381b18c8c1df586.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e757ee2d11b45ce9381b18c8c1df586.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5115c01e17d42298ae349e6fb2945be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5115c01e17d42298ae349e6fb2945be.jpg&q=75"></div>
 
 (澳門電台消息) 本澳天氣寒冷，今早(26日)氣溫降至最低約 10℃，街上不少市民穿著羽絨服和頸巾等衣物禦寒。
 
@@ -772,7 +812,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a15b182d10a52942f18c3818dfb95959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa15b182d10a52942f18c3818dfb95959.jpg&q=75"></div>
 
 (澳門電台消息) 芬蘭總統斯圖布稱，芬蘭空軍週三(23日)擊落的飛行物很可能是 1枚攜帶爆炸物的俄羅斯巡航導彈，但目前尚無證據顯示事件是針對芬蘭的蓄意行動。
 
@@ -786,7 +826,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4dcbf4b382e7df6fbc7cee9938fe261.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4dcbf4b382e7df6fbc7cee9938fe261.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，今日 (26日) 截至早上 11時，各口岸共錄得 18.4萬人次出入境，當中入境 12.3萬人次，出境 6.1萬人次。
 
@@ -798,7 +838,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a2c190526246965a30e04aa7ac6dba0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a2c190526246965a30e04aa7ac6dba0.jpg&q=75"></div>
 
 (澳門電台消息) 巴西南部聖卡塔琳娜州有養老院發生火災，至今造成 13人死亡，另有 8人受傷送院。
 
@@ -968,7 +1008,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 07:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F915fa8e753bd8a338db700818326dff7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/915fa8e753bd8a338db700818326dff7.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 黃色低溫提示仍然生效，截至今日 (26日) 早上 7時半，大潭山氣象站錄得最低溫 10.2℃。氣象局預測未來數日天氣持續寒冷，天晴及極為乾燥，下週初部分地區氣溫可降至嚴寒水平。
 
@@ -1006,7 +1046,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 07:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42db067d0e251bfb03f36db711933af5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42db067d0e251bfb03f36db711933af5.jpg&q=75"></div>
 
 (澳門電台消息) 蘇丹武裝部隊與準軍事組織快速支援部隊持續交火，雙方互相宣稱獲勝。
 
@@ -1022,7 +1062,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 06:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/26e13a22f8fe51a421ba69d1d7afc4a1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F26e13a22f8fe51a421ba69d1d7afc4a1.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京下令明年 (2027年) 徵召 28.6萬公民參軍服役，規模較今年的 26.1萬人增加近 1成。
 
@@ -1479,33 +1519,3 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 (澳門電台消息) “樂韻悠揚大三巴”音樂會在聖誕夜(25日)上演。由澳門樂團與本澳 2所學校組成合唱團隊，演出多首佳節樂曲。
 
 一連 2場音樂會分別在傍晚 5時半及 6時半舉行，吸引不少人觀賞。珠海旅客黎小姐稱，在社交平台得悉活動，特意提早半小時到場“霸位”；上海旅客鄭先生認為，音樂會在世遺建築下上演，配合演奏多首聖誕佳節曲目，很有氛圍；在澳升學的內地學生唐同學稱，首次觀賞露天音樂會，印象深刻，會多留意相關活動。 (何霆軒 梁舒婷)
-
-
----
-### 氣象局下調氣溫預測 週日料低至7℃
-
-*2026-12-25 17:49｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/72c87e377a11d1aa507d1b497e8a78c7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed46be155e7a31c217a50fefea8b4d52.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 氣象局進一步下調氣溫預測，預料週日(27日)最低溫將跌至 7℃。
-
-氣象局已發出黃色低溫提示，受強烈冬季季風影響，本澳風力達 6級及有陣風，預料明日至下週一(26至 28日)天氣寒冷及極為乾燥，部分地區氣溫可降至嚴寒水平，週日(27日)最低溫約為 7℃或以下，體感溫度會較實際溫度更低，日夜溫差較大。當局呼籲市民留意天氣變化，注意保暖。
-
-氣象局展望下週中期冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。(陳依琳 梁舒婷)
-
-
----
-### 冬季風暴襲美 數千航班延誤或取消
-
-*2026-12-25 17:48｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9790bfff6283d0ffb47466c56b23b1a3.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a433dd6348465a82ad21ee89f661c67c.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 美國多地受冬季風暴吹襲，嚴重影響公共交通及民眾出行，航班追蹤網站顯示，截至當地週四 (24日)，超過 7,000個航班延誤、700個航班取消，另有逾 20萬戶停電。
-
-美國聯邦航空管理局稱，週四紐約的拉瓜迪亞機場，以及新澤西州紐瓦克自由機場因強風導致飛機一度停飛；中西部艾奧瓦州和明尼蘇達州南部近日迎來暴風雪，部分地區錄得逾 30厘米積雪，大雪導致車輛被困，並引發數百宗交通事故；美國東北部和南部多地暴雨，造成街道水浸和停電。 (李惠珊 林智文)

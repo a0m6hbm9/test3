@@ -138,32 +138,6 @@
 
 
 ---
-### Kedaulatan Sabah dalam Malaysia muktamad - Mustapha
-
-*2026-12-25 14:30｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T220542.980.jpg?w=1200&ssl=1&quality=75"></div>
-
-KOTA KINABALU, 25 Dis: Kedaulatan Sabah sebagai sebahagian daripada Malaysia adalah muktamad dan tidak boleh dikompromi sejak pembentukan Persekutuan Malaysia pada 16 Sept 1963, kata Menteri di Jabatan Perdana Menteri (Sabah dan Sarawak) Datuk Mustapha Sakmud.
-
-Beliau berkata pendirian itu jelas dan konsisten apabila Kementerian Luar menolak sama sekali tuntutan Filipina terhadap mana-mana bahagian di Sabah.
-
-Mustapha berkata sebarang urusan bantuan konsular kepada warganegara asing tidak seharusnya dikaitkan dengan tuntutan wilayah.
-
-“Penguatkuasaan undang-undang di Sabah termasuk aspek keselamatan dan imigresen terletak sepenuhnya dalam bidang kuasa Malaysia sebagai negara yang berdaulat,” katanya dalam kenyataan di sini malam ini.
-
-Beliau berkata Kerajaan MADANI kekal komited memperkukuh infrastruktur keselamatan, kesiapsiagaan anggota serta kawalan sempadan darat dan maritim Sabah bagi memastikan keselamatan rakyat dan keutuhan wilayah negara sentiasa terpelihara.
-
-Katanya hubungan diplomatik yang baik dengan Filipina sebagai negara jiran dan rakan ASEAN perlu terus dikekalkan berlandaskan prinsip saling menghormati kedaulatan wilayah masing-masing.
-
-“Malaysia tidak akan berkompromi dalam soal kedaulatan negara,” katanya.
-
-Terdahulu hari ini, Wisma Putra menerusi kenyataan menolak sama sekali tuntutan tidak berasas Filipina ke atas mana-mana bahagian Sabah susulan kenyataan Jabatan Hal Ehwal Luar Negeri Filipina bertarikh 23 Dis yang mengulangi tuntutan berkenaan.
-
-Pada 17 Dis lepas, Mahkamah Sesyen Lahad Datu mensabitkan tujuh warganegara Filipina selepas mereka mengaku bersalah atas kesalahan berkaitan senjata api dan imigresen. -TVS
-
-
----
 ### Kakitangan TH selamatkan RM2.59 juta simpanan pendeposit daripada penipuan
 
 *2026-12-25 23:52｜Lukman Mohd Amin*
@@ -231,6 +205,22 @@ Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, hasil pemeriksaan te
 Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember ini mengikut Seksyen 117 Kanun Prosedur Jenayah bagi membantu siasatan.
 
 “Kejayaan tangkapan itu hasil risikan berterusan serta kerjasama orang awam dalam usaha membanteras kegiatan pengedaran dan penyalahgunaan dadah,” tegasnya. – TVS
+
+
+---
+### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
+
+*2026-12-26 07:33｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
+
+MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
+
+Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
+
+Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
 
 
 ---
@@ -380,27 +370,11 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 
 ---
-### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
-
-*2026-12-26 07:33｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
-
-MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
-
-Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
-
-Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
-
-
----
 ### 安华：仍获128名国会议员支持 无需解散国会
 
 *2026-12-25 09:06｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=1200&ssl=1&quality=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
 
@@ -426,7 +400,7 @@ Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media
 
 *2026-12-25 08:14｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
 
@@ -454,7 +428,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
 
 （美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
@@ -476,7 +450,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:46｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
 
 （吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
 
@@ -500,7 +474,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T175358.059.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
 
 （吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
 

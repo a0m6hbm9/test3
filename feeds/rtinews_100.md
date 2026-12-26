@@ -2070,7 +2070,7 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成。這項傳統技藝更於2020年獲聯合國教科文組織（UNESCO）列入非物質文化遺產名錄。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000078.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成。這項傳統技藝更於2020年獲聯合國教科文組織（UNESCO）列入非物質文化遺產名錄。</em></p>
 
 色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成；這項傳統技藝在2020年獲聯合國教科文組織（UNESCO）列入人類非物質文化遺產名錄。
 

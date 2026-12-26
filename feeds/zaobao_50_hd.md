@@ -86,7 +86,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82e0ecc1f2c50757904b3e4f4ba0aa587cea094b677b5a4c22b52975e8ce4c7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>全长4.3公里的汤申—东海岸线第五阶段和滨海市区线第三阶段延长线星期六中午正式通车，三个新地铁站勿洛南、双溪勿洛及锡林站迎来首批乘客，东部地铁网络进一步完善。图为乘客在勿洛南站月台候车，许多人也与家人拍照留念。 （谢智扬摄）</em></p>
 
-全长4.3公里的 汤申—东海岸线 第五阶段和 滨海市区线 第三阶段延长线 星期六（12月26日）中午正式通车 ，吸引大批公众抢先体验。尽管公共交通车资同日调高，部分受惠于新地铁站启用的乘客不仅能缩短出行时间，车资也仍维持不变。
+全长4.3公里的 汤申—东海岸线 第五阶段和 滨海市区线 第三阶段延长线 星期六（12月26日）中午正式通车 ，吸引大批公众抢先体验。
 
 汤东线第五阶段从碧湾站延伸至勿洛南站和双溪勿洛站，全长约2.1公里；市区线第三阶段延长线则从博览站延伸至锡林站和双溪勿洛站，全长约2.2公里。双溪勿洛站也是继史蒂芬站之后，第二个衔接这两条地铁线的转换站。
 
@@ -122,7 +122,7 @@
 
 软件工程师江立伟（41岁）告诉记者，勿洛南站尚未启用前，他每天须先搭巴士到汤东线的碧湾站，再转搭地铁前往珊顿道一带的办公室上班。如今，他可从住家步行至勿洛南站，乘搭汤东线直达公司，省去转车麻烦。
 
-公交车资星期六起调高7%，不过，江立伟的车资保持一样。陆交局车资计算器显示，他的车资和以往先搭巴士再转地铁的费用一样，江立伟说，单程通勤可减少至少10分钟时间。
+公共交通车资星期六起调高7%，江立伟的车资为2.15元，比以往先搭巴士再转地铁所支付的2.02元，高了1角3分，不过他说，单程通勤可减少至少10分钟时间。
 
 育有一名5岁女儿的勿洛南居民陈壹扬（35岁）说，以往她须乘搭巴士到东西线丹那美拉站，再转两趟地铁才能到办公室附近的东北线花拉公园站。
 
@@ -142,13 +142,13 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe3a43ab68078141ce4ebd0d4ffc60657787028e0d47060eed6ad4ed4957cddd?w=1200&ssl=1&quality=75"></div><p align="center"><em>一碗鱼丸面，也可以是回馈社区的方式。小贩林世锋（中）希望通过免费提供鱼丸面，让有需要的年长者在佳节期间填饱肚子，感受社会关怀。 （曾坤顺摄）</em></p>
 
-佳节期间大家普遍会与亲友团聚享用丰盛美食，但对一些独居或经济条件较差的年长者而言，岁末之际依旧得独自解决三餐温饱。小贩林世锋今年决定通过一碗热腾腾的免费鱼丸面，让年长者也能在佳节期间感受到社会的关怀，获得社区的支持。
+佳节期间大家普遍会与亲友团聚享用丰盛美食，但对一些独居或经济条件较差的年长者而言，岁末之际依旧得独自解决三餐温饱。小贩林世锋决定通过一碗热腾腾的免费鱼丸面，让年长者也能在佳节期间感受到社会的关怀，获得社区的支持。
 
 明发鱼圆面老板林世锋（40岁）受访时说：“12月1日至23日之间，我们五家分店已提供约1000碗免费鱼丸面给有需要的老人家，尤其是牛车水一带老人家比较多，希望通过这种方式回馈社会。”
 
 年长者只需出示蓝色或橙色CHAS卡，就可以在明发鱼圆面牛车水、珍珠坊、宏茂桥、碧山和汤申路上段的分店，免费领取到一碗平时售价4元5角的鱼丸面。
 
-明发鱼圆面是参与众筹平台Give.Asia社区餐食（Community Meals）计划的小贩之一。全岛今年共有约270个小贩与商家参与计划。
+明发鱼圆面是参与众筹平台Give.Asia社区餐食（Community Meals）计划的小贩之一，加入计划至今已有两年，全岛约有270个小贩和商家参与计划。。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/392326c74c7c0be50974b465f711e2d4ab559d9f8a4235faa683d5b4d2676f21?w=1200&ssl=1&quality=75"></div><p align="center"><em>众筹平台Give.Asia推出的社区餐食计划，目前已与全岛约270个小贩与商家合作，让有需要的人能在住家附近领取一份热食。（Give.Asia官网）</em></p>
 
@@ -718,6 +718,28 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 也门政府指胡塞无人机袭学校 致七死60伤
+
+*2026-12-26 23:11｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4c3289efc31d311a600b69cfa83103539d5038be7129a26e1c3c8e548d4a343?w=1200&ssl=1&quality=75"></div>
+
+12月26日，在胡塞武装与也门政府军持续交战之际，塔伊兹周边的山区冒起滚滚浓烟。 （法新社）
+
+也门政府军方发言人说，胡塞武装星期六（12月26日）对也门中部城市塔伊兹（Taiz）一所收容流离失所者的学校发动无人机袭击，造成七名平民死亡、60人受伤。
+
+路透社报道，也门军方发言人说，胡塞武装继续“在塔伊兹犯下针对平民的罪行”，并指胡塞武装炮击塔伊兹东西两侧的居民区，还突袭了平民住宅。
+
+胡塞武装未立即就事件置评。这次袭击发生之际，亲伊朗的也门胡塞武装与政府军之间的战斗正不断升级。
+
+此前，塔伊兹郊区的马塔尔（Al-Matar）和萨巴特（Thabat）街区战火加剧，迫使当地民众逃往这所学校避难。
+
+另一方面，沙特阿拉伯民防局星期六说，一枚由胡塞武装发射的巡航导弹遭拦截后，弹片坠落在利雅得地区，造成两名女子死亡、24人受伤。
+
+標籤：胡塞武装、也门、沙特阿拉伯、袭击
+
+
+---
 ### 禁令引批评 马尔代夫度假村照常庆祝圣诞新年
 
 *2026-12-26 22:36｜联合早报*
@@ -784,7 +806,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 她说：“全球AI竞争是世界最重要的科技竞赛，而出口管制为我们赢得这场竞赛争取了时间。这些措施将有助于扩大美国在AI模型开发上的领先优势，但我们谈的是几个月，而不是几年，每一天都很关键。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
 
@@ -864,7 +886,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16eff12c299664fd818a6792a8a29d6389de4e1ffbbcb67dfda807b3dd959943?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16eff12c299664fd818a6792a8a29d6389de4e1ffbbcb67dfda807b3dd959943&q=75"></div><p align="center"><em>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</em></p>
 
 斯图布说：“芬兰并未面对直接的军事威胁。但无论如何，这起事件非常严重且异常。”
 
@@ -974,7 +996,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/679c1064e4f8102b3190497fa1fa6433a33293914966cb5c2a8a17620d2183da?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为12月21日，一名记者在伊斯兰堡通过电视观看巴基斯坦军方发言人有关雷科迪克矿场袭击的简报会。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F679c1064e4f8102b3190497fa1fa6433a33293914966cb5c2a8a17620d2183da%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为12月21日，一名记者在伊斯兰堡通过电视观看巴基斯坦军方发言人有关雷科迪克矿场袭击的简报会。 （法新社档案照片）</em></p>
 
 由于中东半岛电视台（Al Jazeera）对12月4日雷科迪克（Reko Diq）铜金矿项目遇袭事件的报道， 巴基斯坦 当局已关闭这家卡塔尔媒体在当地的业务。
 
@@ -986,9 +1008,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 半岛电视台针对巴基斯坦当局的制裁发表声明，谴责这个决定是“破坏新闻自由和新闻独立性的严重升级”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c&q=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff7a8056237ec4e680cc86ca5d78c204fbb3d9cd9143a677b7e8c7816d15e24d?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿富汗报复空袭巴基斯坦情报设施 称24人死伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7a8056237ec4e680cc86ca5d78c204fbb3d9cd9143a677b7e8c7816d15e24d&q=75"></div><p align="center"><em>阿富汗报复空袭巴基斯坦情报设施 称24人死伤</em></p>
 
 电视台也表示，自12月5日以来，旗下英语电视广播以及在巴基斯坦访问网站的服务就已受到干扰。
 
@@ -1004,11 +1026,11 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc17fabb4632b36d72cd5610c9b1df134752852965d86e4fdc28d080747d370b?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴西里约热内卢一个社区温度计显示圣诞节当天气温为41摄氏度。里约热内卢周五中午气温飙升至36.7摄氏度，连续第三天处于最高级别高温警戒。巴西各大城市在圣诞节期间遭遇热浪侵袭，当局已发布健康警告。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1bdf4bf00a626713339f5d88e2b47d60b80cadf03c1ffe3fdcd270bb8e57c0d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本北海道星期六遭遇暴风雪，札幌中央区一名行人正沿着积雪的道路行走。日本多家航空公司被迫取消了200多趟航班，当局已发布严重暴风雪警报。 （法新社）</em></p>
 
 （东京/纽约/耶路撒冷/里约热内卢综合电）全球多地在圣诞节和节礼日假期遭遇极端反常天气：日本与美国东部遭 暴风雪 侵袭，导致大量航班取消与停电；以色列和巴西则陷入异常 高温 及 干旱 。
 
-据法新社报道，日本北海道星期六（12月26日）降下大雪，当局发布严重暴风雪警报。日本航空取消逾80趟往返北海道与本州西部鸟取县的航班，全日空也取消约30趟，正值假期的各机场挤满旅客。
+据法新社报道，日本北海道星期六（12月26日）降下大雪，当局发布严重暴风雪警报。日本航空已取消109趟往返北海道及本州西部鸟取县的航班，全日空则取消95趟航班，正值假期的各机场挤满旅客。
 
 鸟取县大山町六小时内录得40公分降雪量，当地气象台已发布大雪警报。预报警告，日本星期六至星期天（27日）料将迎来更多大雪，民众须警惕交通中断。
 
@@ -1016,9 +1038,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 另一边厢，以色列第二大城市特拉维夫本周气温高达30摄氏度，创下100年来12月下旬的最高纪录。首都耶路撒冷星期五（25日）也录得24.7摄氏度，打破20年纪录。一名市民说：“看看窗外，12月底的耶路撒冷，人们竟然穿着T恤，这很不正常。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b229b0a9c7e3f8fc51c9d1b0e689f80a0d64e9ac0073ec97d97538024edc9ebb?w=1200&ssl=1&quality=75"></div><p align="center"><em>极端天气料笼罩巴西 大豆期货价格连涨四个交易日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb229b0a9c7e3f8fc51c9d1b0e689f80a0d64e9ac0073ec97d97538024edc9ebb&q=75"></div><p align="center"><em>极端天气料笼罩巴西 大豆期货价格连涨四个交易日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4007731d82414416d6c5597ac8cfca45571ecbb4181aa382bf8035b26366dd63?w=1200&ssl=1&quality=75"></div><p align="center"><em>研究：极端天气或令欧洲今年损失1570亿新元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4007731d82414416d6c5597ac8cfca45571ecbb4181aa382bf8035b26366dd63&q=75"></div><p align="center"><em>研究：极端天气或令欧洲今年损失1570亿新元</em></p>
 
 高温天气波及全国大部分地区，各地气温比往年同期平均水平高出8至11摄氏度。气象局说，这种反常情况是气候变化和厄尔尼诺现象所致。
 
@@ -1029,44 +1051,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 一项针对亚马逊中部572个湖泊的研究指出，受干旱影响，超过五分之一的湖泊面积缩减了至少50%。
 
 標籤：圣诞节、天气、暴风雪、高温、日本、美国、以色列、巴西
-
-
----
-### 美国古巴局势加剧 古巴附近海域出现美军舰
-
-*2026-12-26 20:03｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f00b7ecadaec9dfd2fb307a7014aa249749133706bc4db036923a6c3ea51e15?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体的视频显示，美军军舰周四（12月24日）平安夜出现在距离古巴海岸约12公里的海域。路透社经过核实后，确认这艘军舰是美国海军的赫舍尔·伍迪·威廉姆斯号。 （路透社）</em></p>
-
-（华盛顿综合电）美国一艘军舰圣诞节期间出现在古巴附近海域，令古巴民众更加担心美国可能在近期发动军事袭击。
-
-路透社核实的一段社交媒体视频显示，一艘游轮的乘客在星期四（12月24日）平安夜看到美国军舰赫舍尔·伍迪·威廉姆斯号（USS Hershel “Woody” Williams），出现在距离古巴海岸约12公里的海域，舰上还有直升机。路透社将舰艉和甲板特征同存档图像比对后，确认这艘舰船的身份。
-
-美古紧张局势近期不断升级。连日来，美军在加勒比海展开一系列海上及两栖演习，包括在古巴关塔那摩湾美国海军基地附近演练。古巴政府已加强针对美国可能攻击的军事准备。
-
-美军南方司令部和古巴驻美国大使馆都没有对此报道置评。
-
-美国总统特朗普周四接受美国全国广播公司电话访问时说，他将在未来几周决定是否对古巴动武，并强调古巴绝不能拥有任何威胁美国的进攻性武器。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普将在未来两周评估是否有必要对古巴动武</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
-
-对于军事行动会否促使古巴共产主义政权更迭，他坦言目前仍是未知数。他说：“我们看着办吧。现在谈古巴的事，还早了点”。他还提到，美国国务卿鲁比奥一直在与古巴保持频繁沟通。
-
-据美国《国会山报》周四引述两名消息人士报道，美国参谋长联席会议正与负责监管中南美洲防务的美军南方司令部合作，针对古巴制定多种军事方案。
-
-面对美国施压，古巴总统迪亚斯-卡内尔警告，如果古巴遭到攻击，后果将非常严重。古巴总统府周四在社媒平台X发布照片，显示迪亚斯-卡内尔身穿军装，在首都哈瓦那听取安全事务简报。
-
-中国外交部发言人郭嘉昆周五在例行记者会上回答媒体询问时说，美国应该正视国际社会呼声，立即停止对古巴的武力威胁和任何形式的封锁制裁。他重申，中方将继续坚定支持古巴维护国家主权，反对外来干涉。
-
-另一方面，美国佐治亚州前共和党众议员格林在社媒提出另一番解读，指特朗普有意攻击古巴，可能与中美人工智能军备竞赛有关。
-
-格林说，古巴有丰富的镍和钴资源，这些资源对电动汽车电池、可再生能源储能锂电池，以及人工智能和数据中心都至关重要。
-
-古巴的镍和钴储量均位居全球第五。格林认为，特朗普政府一直在大力扶持人工智能与科技业，并总把中美人工智能竞赛挂在嘴上，因此不能排除美国意图夺取古巴镍、钴储量及其开采能力的可能性。
-
-標籤：美国、古巴、特朗普、美军
 
 
 ---

@@ -154,7 +154,7 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 *2026-12-26 10:27｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a07e197af06e9300fbb590f0f6938e05.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>警吁家长关注孩子上网活动 儿童网络性剥削施害者或是熟人</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a07e197af06e9300fbb590f0f6938e05.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>警吁家长关注孩子上网活动 儿童网络性剥削施害者或是熟人</em></p>
 
 （莎阿南26日讯）儿童网络性剥削案件的施害者，可能是孩子认识甚至信任的人士，家长受促提高警惕，密切关注孩子的网络活动，避免孩子成为不法分子的目标。
 
@@ -1098,7 +1098,7 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 *2026-12-25 10:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/62990ba93f4dc732af6112019ac11e18.jpg?w=800&ssl=1&quality=60"></div>
 

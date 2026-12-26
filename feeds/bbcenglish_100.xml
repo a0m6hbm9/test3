@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T14:29:33+00:00</updated>
+  <updated>2026-12-26T15:19:58+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -19,16 +19,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
     <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
     <published>2026-12-26T13:35:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
-    <title>Russia resumes strikes across Ukraine after ceasefire ends</title>
-    <updated>2026-12-26T13:05:14+00:00</updated>
-    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</summary>
-    <published>2026-12-26T13:05:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo</id>
@@ -49,6 +39,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"/>
     <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains</summary>
     <published>2026-12-26T14:29:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
+    <title>Russia resumes strikes across Ukraine after ceasefire ends</title>
+    <updated>2026-12-26T13:05:14+00:00</updated>
+    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
+    <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</summary>
+    <published>2026-12-26T13:05:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvy00939y8ydo</id>
@@ -141,24 +141,24 @@
     <published>2026-12-26T06:07:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c35yydj582kvo</id>
-    <title>Man arrested on suspicion of Christmas Day murder</title>
-    <updated>2026-12-26T08:08:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
+    <id>https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o</id>
+    <title>Rare 'wave clouds' captured along Antrim coast on Christmas Day</title>
+    <updated>2026-12-26T13:18:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c35yydj582kvo"/>
-    <summary>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.</summary>
-    <published>2026-12-26T08:08:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o"/>
+    <summary>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.</summary>
+    <published>2026-12-26T13:18:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>
     <title>Boko Haram kills 56 Chad soldiers near Niger border, army says</title>
-    <updated>2026-12-26T08:34:20+00:00</updated>
+    <updated>2026-12-26T15:19:58+00:00</updated>
     <content type="html"><![CDATA[<p>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"/>
     <summary>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.</summary>
-    <published>2026-12-26T08:34:20+00:00</published>
+    <published>2026-12-26T15:19:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>

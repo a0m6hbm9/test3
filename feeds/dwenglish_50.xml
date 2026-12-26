@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T13:47:00+00:00</updated>
+  <updated>2026-12-26T15:06:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iran-US conflict: Will tensions escalate again in 2027?</title>
+    <updated>2026-12-26T15:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal? Or trigger another round of military escalation?
+</p>]]></content>
+    <link href="https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal? Or trigger another round of military escalation?</summary>
+    <category term="World"/>
+    <published>2026-12-26T15:06:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf</id>
     <title>North Korea's Kim opens ski resort in tourism drive</title>
@@ -548,16 +559,5 @@
     <summary>A group of Andean villagers has filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.</summary>
     <category term="Climate"/>
     <published>2026-12-17T15:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf</id>
-    <title>ECB raises interest rates again amid Iran war energy inflation</title>
-    <updated>2026-12-17T14:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.</summary>
-    <category term="News"/>
-    <published>2026-12-17T14:54:00+00:00</published>
   </entry>
 </feed>

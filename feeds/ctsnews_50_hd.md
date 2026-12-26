@@ -1,18 +1,18 @@
-### 垃圾車廚餘灑路面！　2機車打滑　9歲童臉「地面摩擦」 - 綜合
+### 交棒首日　王惠美.陳素月.謝衣鳯同框零交流 - 政治
 
-*2026-12-26 18:15｜華視新聞網*
+*2026-12-26 20:00｜華視新聞網*
 
-垃圾車廚餘灑路面！ 2機車打滑 9歲童臉「地面摩擦」
+交棒首日 王惠美.陳素月.謝衣鳯同框零交流
 
-高雄1輛垃圾車昨(25)日晚上經過前鎮區和平二聖路口清運時，垃圾廚餘噴濺到地面，造成2部機車摔車、4人受傷，其中1部車上還有9歲男童，臉部一度在地上磨擦，對此，家長低調不願多談，但所幸4人傷勢都沒有大礙，而環保局也坦承疏失，強調未來將加強離站前路面巡查及環境復原。
+彰化縣長交棒後第一天，前縣長王惠美、新任縣長陳素月，還有曾有意角逐縣長寶座的國民黨立委謝衣鳯，今(26)日上午都來到鹿港的祈福法會，三人難得同框，卻幾乎零交流，引人關注。面對上任第一天，陳素月說，對於早出晚歸的作息習以為常，新團隊在昨(25)日就職後馬上上工，已經有開會討論施政方向，而王惠美則透露，一早在家打掃，至於未來是否投入立委選舉，她表示，要先休息一下。
 
-垃圾車執行清運工作，離開後沒多久，一輛機車三貼，車上還載著小朋友，行徑這個路段，打滑慘摔，車上這名9歲男童，臉頰一度在地上磨擦，家長趕緊幫他抱起來，三人多處擦傷，害他們打滑的是地上廚餘，而且不只一家三口摔傷，還有一名機車女騎士也因為廚餘摔車。
+祈福法會現場，彰化縣前縣長王惠美，擔任監禮官坐在第一排，而她的後方就坐著新任縣長陳素月，和立委謝衣鳯，兩人還坐在隔壁但目光都看向前方，三人同框幾乎零交流，鹿港這場祈福法會，是陳素月上任後第一個公開行程，而這場法會在王惠美任內，已經連續舉辦6年，王惠美也特地在卸任後來參加，新舊任縣長，加上曾表態角逐縣長的謝衣鳯，三人一舉一動備受關注。
 
-交通警察大隊前鎮分隊小隊長曾光立說：「本起事故造成王男及兩名乘客多處擦傷，劉女腳部受傷表示將自行就醫。」，昨日晚上九點多，高雄前鎮二聖一路和和平二路口，垃圾車收運時，因壓縮導致垃圾內廚餘噴濺地面，造成兩部機車接連打滑，4人受傷，其中包含1名9歲男童，對此家長不願說明，而環保局則坦承疏失。
+彰化縣長陳素月說：「早出晚歸啦，也都習以為常，在就任之後當然也是一個責任的加重。」，上任第一天，陳素月一早6點半就出門，她也提到新縣府團隊25號就職後，馬不停蹄投入縣政工作，彰化縣長陳素月說：「針對未來要推動的一個縣政，已經做了初步的一個討論，那也希望在就職一百天的時候，能夠向鄉親報告初步的一些成績單。」
 
-環境保護局環境管理處副處長萬國榮說：「人員未確實清理即離開作業確有疏失，環保局已派員完成路面清潔並主動聯繫傷者，表達關懷與慰問。」，民眾說：「這樣真的滿沒有公德心滿不道德的啦，倒垃圾量大嗎，還好欸，還好，對啊，就一般社區住戶啊。」
+卸下8年縣長職務的王惠美，難得放下繁忙的縣政，她透露一早就起來打掃家裡，被問到下一步動向，是否有意投入區域立委選舉，王惠美沒有把話說死，記者VS.前彰化縣長王惠美說：「(那有什麼計畫沒有)沒有，目前沒有，(會不會再選區域立委啊)休息一下再說。」
 
-好在這次4名受傷騎士和乘客傷勢沒有大礙環保局也強調當時接獲通報後立刻派員到場刷洗清除，針對疏失已要求清潔隊加強落實運點離站前的路面巡查與環境復原。
+陳素月也表示，感謝王惠美過去的付出，未來縣政推動也會聽取她的意見，不過新舊任縣長交棒後首度同框，幾乎零互動，成了法會之外的焦點。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -22,31 +22,33 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109821.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611223103957.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116169.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610123088922.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116170.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115766.jpg"></div>
 
-標籤：垃圾車、廚餘、打滑
+標籤：彰化、陳素月、王惠美、謝衣鳯
 
 
 ---
-### 寒流來襲！北投湧現觀光客　陽明山若降雪將交管 - 綜合
+### 中覬覦台先進晶片　紐時揭「3手法」盜獵技術 - 國際
 
-*2026-12-26 18:10｜華視新聞網*
+*2026-12-26 19:55｜華視新聞網*
 
-寒流來襲！北投湧現觀光客 陽明山若降雪將交管
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116203.jpg"></div><p align="center"><em>中覬覦台先進晶片 紐時揭「3手法」盜獵技術</em></p>
 
-寒流來襲，要上山追雪的民眾注意了！一旦陽明山下雪的話，警方將會啟動三階段交管，提醒駕駛務必攜帶通行證與加掛雪鏈；天氣冷颼颼又碰上連假，溫泉勝地北投街上出現泡湯人潮，當地的地熱谷也湧現滿滿觀光客。
+輝達執行長黃仁勳爆發婚外情風波，又扯上晶片走私，如今美國總統川普即將簽署，國會通過的晶片出口管制法案。而先進晶片的主要生產來源台灣，也無法在這場科技大戰當中置身事外，紐約時報25日報導，揭露中國除了透過走私，還藉由吸收間諜、人頭公司等手法，試圖獲得台灣的先進半導體技術。
 
-白煙繚繞霧氣蒸騰，還飄出淡淡硫磺味，水面透出微綠光澤，和濃霧相互襯托，北投地熱谷的招牌美景，到此一遊彷彿走進冬日仙境，韓國遊客說：「很讚，非常棒，哈哈哈，對我來說是很棒的體驗，所以，對，我愛台北。」，越南遊客說：「在台灣溫泉很有名啊，所以我們就想來這裡看看，越南好像不太有這種谷，這種冷冷的天氣也很棒。」
+美國總統川普(2026.12.24)說：「(晶片管制法案)，我還沒看，它剛被交到我手上，我晚上就會看。」，坐在耶誕樹前，美國總統川普一派輕鬆，說的卻是敏感的晶片話題。川普在24日表態，將簽署晶片出口管制法案，加強管制中國取得敏感晶片技術，這些晶片的主要生產來源台灣，如今也是美中科技戰主要戰場。
 
-台灣遊客說：「這邊滿溫暖的啊，熱氣夠，比較溫暖然後很多氣的感覺這樣。」，如詩如畫的自然奇觀，成了避寒好去處，寒流發威想暖暖身子，觀光客一窩蜂湧入，溫泉勝地北投，街上滿是泡湯人潮，足足比前兩週多了兩成。
+紐約時報報導，近年中國的情報活動，從軍事政治擴大到晶片產業。報導列出3大手法，包括吸收間諜、設立人頭公司、以及走私晶片和伺服器，一切都是為了取得台灣的先進半導體技術。報導以已故香港商人丁小琥共諜案為例，指出他吸收台灣軍官，並拉攏時任台積電陳姓副理。
 
-SB溫泉會館董事長周水美說：「從聖誕夜 12/24 12/25到今天1226。我們這個溫泉區，30幾個溫泉會所，泡溫泉的排隊都要排一個多鐘頭，所以這幾天寒流來，對我們溫泉區，業績大概成長了30%。」，寒冬裡的限定版體驗，不少人衝去泡湯，也有人打算上山追雪。
+記者VS.陳姓台積電前副理(2026.7.22)說：「(為什麼洩密當叛徒，收金主多少錢)。」，我國檢方指出，丁小琥計劃在中國設立公司，招募台灣工程師，出售半導體材料技術。報導也點名科技重鎮新竹，成為中國設置人頭公司，試圖竊取商業機密的活動地點，過去7年下來，新竹地檢署處理超過60起相關案件，其中一起案件當中，甚至有台灣公司研發主管，幫助人頭公司取得2千4百多份機密電路圖後就辭職。
 
-記者甘媄心說：「沿著這條仰德大道，一路往上開，就能抵達陽明山，週六下午，一如往常還有不少車輛，為了因應車潮，預防事故，警方宣布，一旦下雪的話，就會啟動三階段交通管制。」，警方再三提醒一旦降雪，車輛務必憑「通行證」，同時加掛雪鏈才能通過管制點，距離上次陽明山下雪，將近三年旅客滿心期待，不過無論追雪或是冰霰，一樣老話一句安全第一。
+輝達執行長黃仁勳(2026.1.6)說：「我們推出全新GeForce RTX 50系列，採用Blackwell架構。」，而在晶片走私方面，台灣海關曾成功攔截一批，搭載輝達先進GPU的AI伺服器，疑似準備運往日本人頭公司，再走私到中國。輝達執行長黃仁勳VS.美超微創辦人梁見後(2024.6.5)說：「有夠美啦，你有看到那麼漂亮的東西嗎，跟天使一樣漂亮。」
+
+紐約時報日前另一則報導，還點名輝達長期夥伴美超微，成為走私一大後門。官員和相關專家分析，未來中國的手段，可能還會更有「創意」。如今各界緊盯，經常把「和中國關係好」掛在嘴邊的川普，管制晶片出口是否要「玩真的」。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -56,59 +58,31 @@ SB溫泉會館董事長周水美說：「從聖誕夜 12/24 12/25到今天1226�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610233093083.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611163101699.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610223093004.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2b/8c/5a/4b/2b8c5a4b89c2e54c3ff2a6859a3e7ee9.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/a8/f3/ad/f4/a8f3adf467c274156b2c1d57e329e877.webp"></div>
-
-標籤：陽明山、北投、寒流、交管
+標籤：中國、晶片、盜獵
 
 
 ---
-### 台88線3車追撞事故　觀光巴士8乘客送醫.駕駛亡 - 綜合
+### 經濟學人2圖揭中國「蟒蛇戰略」　專家：提高警覺 - 國際
 
-*2026-12-26 18:10｜華視新聞網*
+*2026-12-26 19:55｜華視新聞網*
 
-台88線3車追撞事故 觀光巴士8乘客送醫.駕駛亡
+經濟學人2圖揭中國「蟒蛇戰略」 專家：提高警覺
 
-屏東台88快速道路屏東萬丹路段，今(26)日下午發生嚴重車禍！一輛砂石車先是追撞前方小客車，後方的台灣好行觀光巴士，再撞上砂石車，造成3車追撞。砂石車後車斗貫穿觀光巴士駕駛座，駕駛傷重不治，另外車上還有8名乘客送醫，當中包含3名外籍旅客。屏東客運表示，已派車支援接駁剩餘旅客，也將全力協助傷者後續事宜。
+中國對台海空侵擾不斷，英國經濟學人更點出北京採取的蟒蛇戰略，報導中揭露，中國海警船從今年6月起，航行軌跡一路延伸到台灣東部海域，形成海上包圍圈，分析更指出，北京意圖透過灰色地帶戰術，一步步勒緊台灣，也讓美方難以找到軍事介入的正當性，但專家提到，台灣已經提高警覺，以應對可能的威脅。
 
-行經駕駛說：「撞到人餒，哇。」，駕駛忍不住驚呼，因為整輛遊覽車車頭，直接插進砂石車後車斗，另一個角度，遊覽車駕駛座，直接空了一個大洞，仔細看車身是台灣好行巴士，載著散客從高雄前往屏東，卻在路上發生嚴重車禍，含司機共9人送醫，員警獲報到場協助疏導交通。
+中國央視新聞旁白說：「近日東部戰區海軍某部，開展多機型下半夜飛行訓練。」，深夜時段、能見度極低，直升機在跑道上全速推進、直衝雲霄，中共解放軍、頻繁進行夜間演訓，除了提升、突擊能力之外，英國媒體「經濟學人」點出，北京還有其他盤算。
 
-事發就在今日下午1點多，台88線屏東萬丹路段，當時一輛砂石車先追撞前方小客車，後方的台灣好行觀光巴士，再撞上砂石車3車追撞，造成車上8名乘客送醫，其中還有3人是外籍旅客，至於巴士司機則是傷重不治，屏東分局萬丹所副所長曾伊文說：「12時31分許西向13.4公里處，發生大貨車擦撞自小客車事故，另13時15分許，東向13.6公里處，發生連環追撞事故。」
+大篇幅報導，中共祭出「蟒蛇戰略」、圖謀統一台灣，從中國海警船、在台海周邊的航行軌跡，清晰可見從去年12月開始，到今年的5月底主要集中在中國沿海，但從今年的6月起有驚人的變化，從台灣海峽往南到巴士海峽一路延伸，甚至再連結到東部海域，形成密集的海上包圍圈，將灰色地帶「執法巡邏」常態化。
 
-短短1小時台88線雙向車道，就發生兩起車禍，兩者距離僅200公尺，一度造成交通嚴重堵塞約2小時，台灣好行是近期觀光署，主推的國旅項目，也是外籍旅客來台，優先選擇的交通方式，如今發生交通意外，屏東客運也發聲明，已經派車支援接駁剩餘旅客，也將全力協助傷者後續事宜。
+報導點出、北京使用「民用船隻」，刻意規避直接的軍事行動，將使華府難以向國內外證明，以軍事介入的正當性，國防安全研究院戰略所長蘇紫雲說：「近期它又在台灣東部進行所謂的常態性海上交通執法，就是要彰顯它的這個海上管轄權，也就是所謂的法律戰的層級。」
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+尤其、長期監測中國海上活動的，前美國空軍軍官分析北京深信，最好的策略、就是持續對台施壓，我方國安官員也指出中共透過「蟒蛇戰略」，意圖在不開戰的情況下一步步勒緊，並迫使台灣屈服，國防安全研究院戰略所長蘇紫雲說：「第一個它要競爭海權，那第二個可以控制海洋就可以控制第一島鏈，台灣就會提高警覺，應對中共各種可能的威脅。」
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rVAveVxJ0lQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099924.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611093098918.jpg"></div>
-
-標籤：追撞、台88線、死傷
-
-
----
-### 台鐵新自強號台南柳營站出軌　陳亭妃：全力協助 - 政治
-
-*2026-12-26 18:05｜華視新聞網*
-
-台鐵新自強號台南柳營站出軌 陳亭妃：全力協助
-
-台鐵132次3000型自強號列車，今(26)日下午在台南市柳營站發生出軌事故，導致車廂連接處偏移、月台上散落許多磁磚，不只嚇壞不少旅客，還讓1名女性民眾腰部挫傷、送醫治療。火車暫時改以東正線單線雙向行車，現場以時速5公里慢速行駛，台鐵也隨即成立一級應變小組進行搶修，但詳細的事故原因還有待調查釐清。對此，台南市長陳亭妃則表示，市府會持續掌握後續狀況，盡全力協助處理。
-
-旅客驚魂未定，紛紛拿起手機，拍向火車底部，台鐵今日下午發生出軌事故，132次3000型新自強號，第9車轉向架出軌，車上旅客也被引導轉乘其他車次，旅客拍下的畫面顯示，車廂的連接處出現變形、明顯偏移，月台上也有不少磁磚散落，還有顯示器直接被震落，台鐵隨即成立一級應變小組，已通知機工電單位跟路警，到現場處理並進行搶修。
-
-聲源：台鐵副總經理劉雙火說：「保養紀錄一定是沒問題的，現在我們要整個去了解一下它的，到底是什麼原因造成的，會有蒐集所有的資料去研判。」，台南市長陳亭妃則發文表示，消防局同仁已會同台鐵人員進行處理，人員接駁由台鐵公司調動區間車，有一名65歲以上的女性民眾腰部受傷，已協助送往柳營奇美就醫，市府會持續掌握後續狀況，與台鐵及相關單位保持聯繫，盡全力協助處理。
-
-旅客說：「被延誤了大概有四十到五十分鐘喔，從天橋那邊看下去是看到他們有，那個火車那邊有出軌的狀況。」，正值連假期間，民眾都想快樂出門、平安回家，火車究竟為何發生出軌意外，詳細的事故原因，還有待台鐵進一步調查釐清。
+面對中共小動作頻頻，我方嚴密監控海空動態，全面提高警覺嚴陣以待。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -118,101 +92,9 @@ SB溫泉會館董事長周水美說：「從聖誕夜 12/24 12/25到今天1226�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116098.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116200.jpg"></div>
 
-標籤：台南、台鐵、出軌、陳亭妃、新自強號
-
-
----
-### 北海道暴雪狂襲　台旅客無奈：登機時間延誤 - 國際
-
-*2026-12-26 18:00｜華視新聞網*
-
-北海道暴雪狂襲 台旅客無奈：登機時間延誤
-
-很多台灣遊客都喜歡到日本北海道玩，但提醒您，這幾天到北海道恐怕要多加留意航班及鐵路資訊。受到日本海低氣壓快速發展影響，今(26)日日本多處降下白雪，其中在北海道札幌市，更是颳起狂風暴雪，還有台灣旅客分享暴雪不停歇，還一度讓航空及鐵路交通受到延誤，讓不少台灣旅客的旅遊行程受到影響。
-
-大風呼嘯而過抬頭一看，暴雪迎面襲來還在地面，積上一層白白的雪，旅客說：「推，推。」，伸出雙手用盡全身力氣，試圖把停在戶外的汽車，往前推但無奈積雪太厚，車輪緊卡進雪裡動彈不得，還有民眾拍下在暴雪中，開車行駛但往前看，視線一片白茫茫，就連道路都看不清楚，就怕發生危險汽車駕駛，只好減速慢行，受到日本海低氣壓，快速發展影響，日本北海道札幌市降下大雪，部分地區積雪深度約有40公分，還一度影響航空交通，讓旅客苦不堪言。
-
-旅客李先生說：「挺危險的，而且你原本的車距都要大概抓兩倍吧，不然其實你剎(車)的時候，真的剎不太住。」，旅客親友VS.旅客李先生說：「(現在還在下暴雪)，風很大。所以我們的飛機好像還在盤旋，還沒下來，不然原本是預計。12月26日下午1點55分就要起飛了。但到現在機門登機口都還沒開。」
-
-除了氣候變化難以預測，還有旅客分享今日想搭乘日本特別急行列車，卻遇到列車停駛讓旅遊規劃泡湯，旅客許先生說：「今天(12/26)早上到札幌車站的時候。其實很多班次是有停駛的狀況。只是今天的特急(列車)一樣有延誤的狀況，所以今天本來要去旭山動物園就先先不去了，因為下午三點就已經關閉。」
-
-同樣是白雪紛飛，在日本大阪市也有不少旅客，捕捉到難得一見的飄雪景象，天空飄起銀白色雪花，極端天氣讓旅客又驚又喜，紛紛拿出手機錄影，一場大雪讓日本多處，披上銀白外衣，提醒旅客冬季赴日，除了欣賞美麗雪景，也得隨時留意交通資訊，才能玩得盡興又安心。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rVAveVxJ0lQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：北海道、登機、延誤、暴雪
-
-
----
-### 猴子大軍闖林內市區結伴過馬路　汽機車被迫停 - 綜合
-
-*2026-12-26 18:00｜華視新聞網*
-
-猴子大軍闖林內市區結伴過馬路 汽機車被迫停
-
-雲林林內鄉有民眾目擊，一整群獼猴闖進市區，不僅攀爬民宅鐵皮屋頂，還成群結隊橫越馬路，汽機車全部被迫停下來禮讓，附近住戶更無奈控訴，這些猴子不只踩破屋頂、搶買菜民眾的食物，甚至會咬人，三年前還疑似拉扯電線釀成火警。
-
-透天民宅屋頂，一群猴子沿著鐵皮屋頂和冷氣室外機，攀爬移動完全不怕生，沒多久，猴子更直接跳下地面橫越馬路，白色轎車經過，駕駛見狀趕緊放慢速度還按喇叭提醒，但猴子接二連三，一整群陸續穿越馬路，導致汽機車駕駛沒轍，全部被迫停下來，乖乖讓路給猴群先過，猴子大軍出現的地方就在雲林林內鄉，當地緊鄰山區，過去猴群大多在山邊活動，但近期開始猴子為了覓食，開始成群結隊闖進住宅區。
-
-附近住戶說：「沒有食物的時候都會下來找食物，在屋頂上這樣一直一直跑，屋頂都把它踩破掉。」，附近住戶無奈說，這些猴子在屋頂上亂竄踩破屋頂，還會搶奪用路人手上的食物，甚至3年前家中發生火警，懷疑就是猴群拉扯電線導致短路釀成火災，附近住戶說：「在散步，(猴群)突然衝出來就咬人，阿婆去買菜回來，就跟人搶。」
-
-雲林縣農業處副處長蔡耿宇說：「獼猴入侵，不要去餵食，不要去接觸，盡速通報在地公所及縣府農業處。」，猴群頻頻下山侵擾，甚至出現攻擊行為，如今更直接衝上大馬路逛大街，雲林縣農業處也提醒，民眾遇到猴群不要餵食，以免讓猴群養成依賴習慣，危及用路人安全。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rVAveVxJ0lQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109080.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116171.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116169.jpg"></div>
-
-標籤：猴子、雲林、馬路、闖
-
-
----
-### 高雄夜掉11度！9小時50人送醫　市集攤販包緊緊 - 綜合
-
-*2026-12-26 18:00｜華視新聞網*
-
-高雄夜掉11度！9小時50人送醫 市集攤販包緊緊
-
-寒流發威，儘管天氣很冷，不過適逢耶誕連假，這幾天在高雄中央公園的市集，湧入不少人潮，人潮帶來錢潮，攤商賺錢的同時也做好禦寒措施，毛帽、羽絨外套包緊緊，來逛市集的民眾也不畏低溫又下雨，穿得很暖和出門；另外，高雄一夜變天，驟降11度，從凌晨開始，9個小時內就有50件急病送醫案件，至於是否與寒冷有關，還無法確認。
-
-高流旁廣場擠滿大批人潮，通通是來參加聖誕趴聆聽演唱會，再來到中央公園，耶誕樹聲光飄雪秀，替佳節增添夢幻氛圍感，有人潮就帶來錢潮，周邊市集，入夜之後更是擠爆了，不過高雄一夜變天氣溫急凍，攤商也祭出各種保暖招數市集攤商說：「我們就穿比較厚的外套這樣子，然後戴帽子，就希望是風不要那麼大啦。」，戴著毛帽穿著羽絨外套，全身包緊緊上工。
-
-市集攤商說：「穿厚一點的襪子，然後穿發熱衣這樣子。」，記者VS.市集攤商說：「(準備要戰到晚上)，沒錯，沒錯。」，市集攤商說：「真的冷很多，就是穿多一點而已，我們在火爐(旁)會比較熱，比較溫暖。」，除了穿得暖，還有人手裡拿著暖暖包，不停搓揉取暖，下雨天加上氣溫低，來逛市集的民眾，也是能穿多暖，就穿多暖。
-
-遊客說：「今天早上就開始下雨之後就變更冷，衣服帶的有點不夠。」，記者VS.遊客說：「(還是出來這邊市集走走)，對，機會難得。」，天氣冷颼颼，攤商端出各種熱食，像是熱紅酒熱呼呼的狀元糕，看準低溫帶來的禦寒商機，儘管寒風冷雨來攪局，但民眾穿暖暖逛市集，搭上連假，也讓這寒冷天氣，意外帶動一波商機。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rVAveVxJ0lQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/fc/8d/bb/04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
-
-標籤：高雄、寒流、降溫、送醫
+標籤：中國、經濟學人、蟒蛇戰略
 
 
 ---
@@ -297,6 +179,38 @@ SB溫泉會館董事長周水美說：「從聖誕夜 12/24 12/25到今天1226�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=1"></div>
 
 標籤：尾牙、獎金、紅包、技嘉、葉培城、華莎
+
+
+---
+### 猴子大軍闖林內市區結伴過馬路　汽機車被迫停 - 綜合
+
+*2026-12-26 18:00｜華視新聞網*
+
+猴子大軍闖林內市區結伴過馬路 汽機車被迫停
+
+雲林林內鄉有民眾目擊，一整群獼猴闖進市區，不僅攀爬民宅鐵皮屋頂，還成群結隊橫越馬路，汽機車全部被迫停下來禮讓，附近住戶更無奈控訴，這些猴子不只踩破屋頂、搶買菜民眾的食物，甚至會咬人，三年前還疑似拉扯電線釀成火警。
+
+透天民宅屋頂，一群猴子沿著鐵皮屋頂和冷氣室外機，攀爬移動完全不怕生，沒多久，猴子更直接跳下地面橫越馬路，白色轎車經過，駕駛見狀趕緊放慢速度還按喇叭提醒，但猴子接二連三，一整群陸續穿越馬路，導致汽機車駕駛沒轍，全部被迫停下來，乖乖讓路給猴群先過，猴子大軍出現的地方就在雲林林內鄉，當地緊鄰山區，過去猴群大多在山邊活動，但近期開始猴子為了覓食，開始成群結隊闖進住宅區。
+
+附近住戶說：「沒有食物的時候都會下來找食物，在屋頂上這樣一直一直跑，屋頂都把它踩破掉。」，附近住戶無奈說，這些猴子在屋頂上亂竄踩破屋頂，還會搶奪用路人手上的食物，甚至3年前家中發生火警，懷疑就是猴群拉扯電線導致短路釀成火災，附近住戶說：「在散步，(猴群)突然衝出來就咬人，阿婆去買菜回來，就跟人搶。」
+
+雲林縣農業處副處長蔡耿宇說：「獼猴入侵，不要去餵食，不要去接觸，盡速通報在地公所及縣府農業處。」，猴群頻頻下山侵擾，甚至出現攻擊行為，如今更直接衝上大馬路逛大街，雲林縣農業處也提醒，民眾遇到猴群不要餵食，以免讓猴群養成依賴習慣，危及用路人安全。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rVAveVxJ0lQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109080.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116171.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116169.jpg"></div>
+
+標籤：猴子、雲林、馬路、闖
 
 
 ---
@@ -398,7 +312,7 @@ SB溫泉會館董事長周水美說：「從聖誕夜 12/24 12/25到今天1226�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116150.jpg"></div>
 
@@ -412,19 +326,19 @@ SB溫泉會館董事長周水美說：「從聖誕夜 12/24 12/25到今天1226�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -434,9 +348,9 @@ SB溫泉會館董事長周水美說：「從聖誕夜 12/24 12/25到今天1226�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116150.jpg"></div>
 
@@ -520,13 +434,41 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116018.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116017.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253116017.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 台鐵新自強號台南柳營站出軌　陳亭妃：全力協助 - 政治
+
+*2026-12-26 18:05｜華視新聞網*
+
+台鐵新自強號台南柳營站出軌 陳亭妃：全力協助
+
+台鐵132次3000型自強號列車，今(26)日下午在台南市柳營站發生出軌事故，導致車廂連接處偏移、月台上散落許多磁磚，不只嚇壞不少旅客，還讓1名女性民眾腰部挫傷、送醫治療。火車暫時改以東正線單線雙向行車，現場以時速5公里慢速行駛，台鐵也隨即成立一級應變小組進行搶修，但詳細的事故原因還有待調查釐清。對此，台南市長陳亭妃則表示，市府會持續掌握後續狀況，盡全力協助處理。
+
+旅客驚魂未定，紛紛拿起手機，拍向火車底部，台鐵今日下午發生出軌事故，132次3000型新自強號，第9車轉向架出軌，車上旅客也被引導轉乘其他車次，旅客拍下的畫面顯示，車廂的連接處出現變形、明顯偏移，月台上也有不少磁磚散落，還有顯示器直接被震落，台鐵隨即成立一級應變小組，已通知機工電單位跟路警，到現場處理並進行搶修。
+
+聲源：台鐵副總經理劉雙火說：「保養紀錄一定是沒問題的，現在我們要整個去了解一下它的，到底是什麼原因造成的，會有蒐集所有的資料去研判。」，台南市長陳亭妃則發文表示，消防局同仁已會同台鐵人員進行處理，人員接駁由台鐵公司調動區間車，有一名65歲以上的女性民眾腰部受傷，已協助送往柳營奇美就醫，市府會持續掌握後續狀況，與台鐵及相關單位保持聯繫，盡全力協助處理。
+
+旅客說：「被延誤了大概有四十到五十分鐘喔，從天橋那邊看下去是看到他們有，那個火車那邊有出軌的狀況。」，正值連假期間，民眾都想快樂出門、平安回家，火車究竟為何發生出軌意外，詳細的事故原因，還有待台鐵進一步調查釐清。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/blosXBr9XH4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rVAveVxJ0lQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116098.jpg"></div>
+
+標籤：台南、台鐵、出軌、陳亭妃、新自強號
 
 
 ---

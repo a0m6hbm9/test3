@@ -6,14 +6,6 @@ Levy, who killed two women and raped a third while on bail for other offences, w
 
 
 ---
-### Russia resumes strikes across Ukraine after ceasefire ends
-
-*2026-12-26 13:05*
-
-One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
-
-
----
 ### Finland accuses Russia of new airspace violation, days after shooting down suspected missile
 
 *2026-12-26 13:50*
@@ -27,6 +19,14 @@ Finland's defence minister said it took the "suspected territorial violation" se
 *2026-12-26 14:29*
 
 After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
+
+
+---
+### Russia resumes strikes across Ukraine after ceasefire ends
+
+*2026-12-26 13:05*
+
+One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 
 
 ---
@@ -102,17 +102,17 @@ Gambling firms not licensed in the UK will be banned from sponsoring sports team
 
 
 ---
-### Man arrested on suspicion of Christmas Day murder
+### Rare 'wave clouds' captured along Antrim coast on Christmas Day
 
-*2026-12-26 08:08*
+*2026-12-26 13:18*
 
-The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
+The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
 
 
 ---
 ### Boko Haram kills 56 Chad soldiers near Niger border, army says
 
-*2026-12-26 08:34*
+*2026-12-26 15:19*
 
 The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
 

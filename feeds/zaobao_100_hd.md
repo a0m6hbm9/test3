@@ -86,7 +86,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82e0ecc1f2c50757904b3e4f4ba0aa587cea094b677b5a4c22b52975e8ce4c7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>全长4.3公里的汤申—东海岸线第五阶段和滨海市区线第三阶段延长线星期六中午正式通车，三个新地铁站勿洛南、双溪勿洛及锡林站迎来首批乘客，东部地铁网络进一步完善。图为乘客在勿洛南站月台候车，许多人也与家人拍照留念。 （谢智扬摄）</em></p>
 
-全长4.3公里的 汤申—东海岸线 第五阶段和 滨海市区线 第三阶段延长线 星期六（12月26日）中午正式通车 ，吸引大批公众抢先体验。尽管公共交通车资同日调高，部分受惠于新地铁站启用的乘客不仅能缩短出行时间，车资也仍维持不变。
+全长4.3公里的 汤申—东海岸线 第五阶段和 滨海市区线 第三阶段延长线 星期六（12月26日）中午正式通车 ，吸引大批公众抢先体验。
 
 汤东线第五阶段从碧湾站延伸至勿洛南站和双溪勿洛站，全长约2.1公里；市区线第三阶段延长线则从博览站延伸至锡林站和双溪勿洛站，全长约2.2公里。双溪勿洛站也是继史蒂芬站之后，第二个衔接这两条地铁线的转换站。
 
@@ -122,7 +122,7 @@
 
 软件工程师江立伟（41岁）告诉记者，勿洛南站尚未启用前，他每天须先搭巴士到汤东线的碧湾站，再转搭地铁前往珊顿道一带的办公室上班。如今，他可从住家步行至勿洛南站，乘搭汤东线直达公司，省去转车麻烦。
 
-公交车资星期六起调高7%，不过，江立伟的车资保持一样。陆交局车资计算器显示，他的车资和以往先搭巴士再转地铁的费用一样，江立伟说，单程通勤可减少至少10分钟时间。
+公共交通车资星期六起调高7%，江立伟的车资为2.15元，比以往先搭巴士再转地铁所支付的2.02元，高了1角3分，不过他说，单程通勤可减少至少10分钟时间。
 
 育有一名5岁女儿的勿洛南居民陈壹扬（35岁）说，以往她须乘搭巴士到东西线丹那美拉站，再转两趟地铁才能到办公室附近的东北线花拉公园站。
 
@@ -142,13 +142,13 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe3a43ab68078141ce4ebd0d4ffc60657787028e0d47060eed6ad4ed4957cddd?w=1200&ssl=1&quality=75"></div><p align="center"><em>一碗鱼丸面，也可以是回馈社区的方式。小贩林世锋（中）希望通过免费提供鱼丸面，让有需要的年长者在佳节期间填饱肚子，感受社会关怀。 （曾坤顺摄）</em></p>
 
-佳节期间大家普遍会与亲友团聚享用丰盛美食，但对一些独居或经济条件较差的年长者而言，岁末之际依旧得独自解决三餐温饱。小贩林世锋今年决定通过一碗热腾腾的免费鱼丸面，让年长者也能在佳节期间感受到社会的关怀，获得社区的支持。
+佳节期间大家普遍会与亲友团聚享用丰盛美食，但对一些独居或经济条件较差的年长者而言，岁末之际依旧得独自解决三餐温饱。小贩林世锋决定通过一碗热腾腾的免费鱼丸面，让年长者也能在佳节期间感受到社会的关怀，获得社区的支持。
 
 明发鱼圆面老板林世锋（40岁）受访时说：“12月1日至23日之间，我们五家分店已提供约1000碗免费鱼丸面给有需要的老人家，尤其是牛车水一带老人家比较多，希望通过这种方式回馈社会。”
 
 年长者只需出示蓝色或橙色CHAS卡，就可以在明发鱼圆面牛车水、珍珠坊、宏茂桥、碧山和汤申路上段的分店，免费领取到一碗平时售价4元5角的鱼丸面。
 
-明发鱼圆面是参与众筹平台Give.Asia社区餐食（Community Meals）计划的小贩之一。全岛今年共有约270个小贩与商家参与计划。
+明发鱼圆面是参与众筹平台Give.Asia社区餐食（Community Meals）计划的小贩之一，加入计划至今已有两年，全岛约有270个小贩和商家参与计划。。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/392326c74c7c0be50974b465f711e2d4ab559d9f8a4235faa683d5b4d2676f21?w=1200&ssl=1&quality=75"></div><p align="center"><em>众筹平台Give.Asia推出的社区餐食计划，目前已与全岛约270个小贩与商家合作，让有需要的人能在住家附近领取一份热食。（Give.Asia官网）</em></p>
 
@@ -718,6 +718,28 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 也门政府指胡塞无人机袭学校 致七死60伤
+
+*2026-12-26 23:11｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4c3289efc31d311a600b69cfa83103539d5038be7129a26e1c3c8e548d4a343?w=1200&ssl=1&quality=75"></div>
+
+12月26日，在胡塞武装与也门政府军持续交战之际，塔伊兹周边的山区冒起滚滚浓烟。 （法新社）
+
+也门政府军方发言人说，胡塞武装星期六（12月26日）对也门中部城市塔伊兹（Taiz）一所收容流离失所者的学校发动无人机袭击，造成七名平民死亡、60人受伤。
+
+路透社报道，也门军方发言人说，胡塞武装继续“在塔伊兹犯下针对平民的罪行”，并指胡塞武装炮击塔伊兹东西两侧的居民区，还突袭了平民住宅。
+
+胡塞武装未立即就事件置评。这次袭击发生之际，亲伊朗的也门胡塞武装与政府军之间的战斗正不断升级。
+
+此前，塔伊兹郊区的马塔尔（Al-Matar）和萨巴特（Thabat）街区战火加剧，迫使当地民众逃往这所学校避难。
+
+另一方面，沙特阿拉伯民防局星期六说，一枚由胡塞武装发射的巡航导弹遭拦截后，弹片坠落在利雅得地区，造成两名女子死亡、24人受伤。
+
+標籤：胡塞武装、也门、沙特阿拉伯、袭击
+
+
+---
 ### 禁令引批评 马尔代夫度假村照常庆祝圣诞新年
 
 *2026-12-26 22:36｜联合早报*
@@ -784,7 +806,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 她说：“全球AI竞争是世界最重要的科技竞赛，而出口管制为我们赢得这场竞赛争取了时间。这些措施将有助于扩大美国在AI模型开发上的领先优势，但我们谈的是几个月，而不是几年，每一天都很关键。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
 
@@ -864,7 +886,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16eff12c299664fd818a6792a8a29d6389de4e1ffbbcb67dfda807b3dd959943?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16eff12c299664fd818a6792a8a29d6389de4e1ffbbcb67dfda807b3dd959943&q=75"></div><p align="center"><em>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</em></p>
 
 斯图布说：“芬兰并未面对直接的军事威胁。但无论如何，这起事件非常严重且异常。”
 
@@ -974,7 +996,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/679c1064e4f8102b3190497fa1fa6433a33293914966cb5c2a8a17620d2183da?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为12月21日，一名记者在伊斯兰堡通过电视观看巴基斯坦军方发言人有关雷科迪克矿场袭击的简报会。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F679c1064e4f8102b3190497fa1fa6433a33293914966cb5c2a8a17620d2183da%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为12月21日，一名记者在伊斯兰堡通过电视观看巴基斯坦军方发言人有关雷科迪克矿场袭击的简报会。 （法新社档案照片）</em></p>
 
 由于中东半岛电视台（Al Jazeera）对12月4日雷科迪克（Reko Diq）铜金矿项目遇袭事件的报道， 巴基斯坦 当局已关闭这家卡塔尔媒体在当地的业务。
 
@@ -986,9 +1008,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 半岛电视台针对巴基斯坦当局的制裁发表声明，谴责这个决定是“破坏新闻自由和新闻独立性的严重升级”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c&q=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff7a8056237ec4e680cc86ca5d78c204fbb3d9cd9143a677b7e8c7816d15e24d?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿富汗报复空袭巴基斯坦情报设施 称24人死伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7a8056237ec4e680cc86ca5d78c204fbb3d9cd9143a677b7e8c7816d15e24d&q=75"></div><p align="center"><em>阿富汗报复空袭巴基斯坦情报设施 称24人死伤</em></p>
 
 电视台也表示，自12月5日以来，旗下英语电视广播以及在巴基斯坦访问网站的服务就已受到干扰。
 
@@ -1004,11 +1026,11 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc17fabb4632b36d72cd5610c9b1df134752852965d86e4fdc28d080747d370b?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴西里约热内卢一个社区温度计显示圣诞节当天气温为41摄氏度。里约热内卢周五中午气温飙升至36.7摄氏度，连续第三天处于最高级别高温警戒。巴西各大城市在圣诞节期间遭遇热浪侵袭，当局已发布健康警告。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1bdf4bf00a626713339f5d88e2b47d60b80cadf03c1ffe3fdcd270bb8e57c0d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本北海道星期六遭遇暴风雪，札幌中央区一名行人正沿着积雪的道路行走。日本多家航空公司被迫取消了200多趟航班，当局已发布严重暴风雪警报。 （法新社）</em></p>
 
 （东京/纽约/耶路撒冷/里约热内卢综合电）全球多地在圣诞节和节礼日假期遭遇极端反常天气：日本与美国东部遭 暴风雪 侵袭，导致大量航班取消与停电；以色列和巴西则陷入异常 高温 及 干旱 。
 
-据法新社报道，日本北海道星期六（12月26日）降下大雪，当局发布严重暴风雪警报。日本航空取消逾80趟往返北海道与本州西部鸟取县的航班，全日空也取消约30趟，正值假期的各机场挤满旅客。
+据法新社报道，日本北海道星期六（12月26日）降下大雪，当局发布严重暴风雪警报。日本航空已取消109趟往返北海道及本州西部鸟取县的航班，全日空则取消95趟航班，正值假期的各机场挤满旅客。
 
 鸟取县大山町六小时内录得40公分降雪量，当地气象台已发布大雪警报。预报警告，日本星期六至星期天（27日）料将迎来更多大雪，民众须警惕交通中断。
 
@@ -1016,9 +1038,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 另一边厢，以色列第二大城市特拉维夫本周气温高达30摄氏度，创下100年来12月下旬的最高纪录。首都耶路撒冷星期五（25日）也录得24.7摄氏度，打破20年纪录。一名市民说：“看看窗外，12月底的耶路撒冷，人们竟然穿着T恤，这很不正常。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b229b0a9c7e3f8fc51c9d1b0e689f80a0d64e9ac0073ec97d97538024edc9ebb?w=1200&ssl=1&quality=75"></div><p align="center"><em>极端天气料笼罩巴西 大豆期货价格连涨四个交易日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb229b0a9c7e3f8fc51c9d1b0e689f80a0d64e9ac0073ec97d97538024edc9ebb&q=75"></div><p align="center"><em>极端天气料笼罩巴西 大豆期货价格连涨四个交易日</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4007731d82414416d6c5597ac8cfca45571ecbb4181aa382bf8035b26366dd63?w=1200&ssl=1&quality=75"></div><p align="center"><em>研究：极端天气或令欧洲今年损失1570亿新元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4007731d82414416d6c5597ac8cfca45571ecbb4181aa382bf8035b26366dd63&q=75"></div><p align="center"><em>研究：极端天气或令欧洲今年损失1570亿新元</em></p>
 
 高温天气波及全国大部分地区，各地气温比往年同期平均水平高出8至11摄氏度。气象局说，这种反常情况是气候变化和厄尔尼诺现象所致。
 
@@ -1029,44 +1051,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 一项针对亚马逊中部572个湖泊的研究指出，受干旱影响，超过五分之一的湖泊面积缩减了至少50%。
 
 標籤：圣诞节、天气、暴风雪、高温、日本、美国、以色列、巴西
-
-
----
-### 美国古巴局势加剧 古巴附近海域出现美军舰
-
-*2026-12-26 20:03｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f00b7ecadaec9dfd2fb307a7014aa249749133706bc4db036923a6c3ea51e15?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体的视频显示，美军军舰周四（12月24日）平安夜出现在距离古巴海岸约12公里的海域。路透社经过核实后，确认这艘军舰是美国海军的赫舍尔·伍迪·威廉姆斯号。 （路透社）</em></p>
-
-（华盛顿综合电）美国一艘军舰圣诞节期间出现在古巴附近海域，令古巴民众更加担心美国可能在近期发动军事袭击。
-
-路透社核实的一段社交媒体视频显示，一艘游轮的乘客在星期四（12月24日）平安夜看到美国军舰赫舍尔·伍迪·威廉姆斯号（USS Hershel “Woody” Williams），出现在距离古巴海岸约12公里的海域，舰上还有直升机。路透社将舰艉和甲板特征同存档图像比对后，确认这艘舰船的身份。
-
-美古紧张局势近期不断升级。连日来，美军在加勒比海展开一系列海上及两栖演习，包括在古巴关塔那摩湾美国海军基地附近演练。古巴政府已加强针对美国可能攻击的军事准备。
-
-美军南方司令部和古巴驻美国大使馆都没有对此报道置评。
-
-美国总统特朗普周四接受美国全国广播公司电话访问时说，他将在未来几周决定是否对古巴动武，并强调古巴绝不能拥有任何威胁美国的进攻性武器。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普将在未来两周评估是否有必要对古巴动武</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
-
-对于军事行动会否促使古巴共产主义政权更迭，他坦言目前仍是未知数。他说：“我们看着办吧。现在谈古巴的事，还早了点”。他还提到，美国国务卿鲁比奥一直在与古巴保持频繁沟通。
-
-据美国《国会山报》周四引述两名消息人士报道，美国参谋长联席会议正与负责监管中南美洲防务的美军南方司令部合作，针对古巴制定多种军事方案。
-
-面对美国施压，古巴总统迪亚斯-卡内尔警告，如果古巴遭到攻击，后果将非常严重。古巴总统府周四在社媒平台X发布照片，显示迪亚斯-卡内尔身穿军装，在首都哈瓦那听取安全事务简报。
-
-中国外交部发言人郭嘉昆周五在例行记者会上回答媒体询问时说，美国应该正视国际社会呼声，立即停止对古巴的武力威胁和任何形式的封锁制裁。他重申，中方将继续坚定支持古巴维护国家主权，反对外来干涉。
-
-另一方面，美国佐治亚州前共和党众议员格林在社媒提出另一番解读，指特朗普有意攻击古巴，可能与中美人工智能军备竞赛有关。
-
-格林说，古巴有丰富的镍和钴资源，这些资源对电动汽车电池、可再生能源储能锂电池，以及人工智能和数据中心都至关重要。
-
-古巴的镍和钴储量均位居全球第五。格林认为，特朗普政府一直在大力扶持人工智能与科技业，并总把中美人工智能竞赛挂在嘴上，因此不能排除美国意图夺取古巴镍、钴储量及其开采能力的可能性。
-
-標籤：美国、古巴、特朗普、美军
 
 
 ---
@@ -1788,11 +1772,45 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 
 ---
+### 收乌龙大礼维拉赶超利兹 升至英超第五放眼欧战席位
+
+*2026-12-26 22:55｜卓舒畅*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/792b39ca0f80eb75f95bc3f6c29a516b628fb1cdfda2cc3daf04072eeb686c99?w=1200&ssl=1&quality=75"></div><p align="center"><em>格鲁耶夫（不在图中）犯下低级失误，他的回传令利兹门将特拉福德（图）措手不及，只能目睹自家球门告破。 （路透社）</em></p>
+
+凭借名列 英超 射脚榜次席的尼克拉斯·杰克逊（Nicolas Jackson）破门，加上对手送上的乌龙大礼，阿斯顿维拉（Aston Villa）星期六（12月26日）在主场以2比0击退利兹（Leeds），反超对手升上积分榜第五位，暂握下赛季欧洲联赛资格。
+
+已超过三个月未尝英超败绩的维拉，在节礼日（Boxing Day）却有一项尴尬纪录——过去四场在12月26日进行的比赛全数落败，连败场次在英格兰前四个级别联赛的所有球队中居首。
+
+不过，目前领跑英超助攻榜的曼赞比（Manzambi）没有让这一尴尬纪录延续。他在第16分钟过掉防守球员后顺势直塞，助杰克逊推射破门，同时送出个人本赛季联赛第八记助攻。
+
+先拔头筹的维拉很快再获厚礼。12分钟后，利兹的伊利亚·格鲁耶夫（Ilia Gruev）犯下令人难以置信的低级失误。
+
+当时利兹防线在后场倒脚，本赛季首次首发的格鲁耶夫在自家禁区外转身，看也不看便往球门中路回传；不料门将詹姆斯·特拉福德（James Trafford）正站在门柱旁，根本来不及回防，只能目送皮球入网。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f77b0b34213d93bebefca5e9141a59ddfe30986d5355b0057da5eab4dcecbfed?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼联门将拉门斯：下轮英超主场对森林是“一生最重要比赛”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/381c4f50f8615afdc5d797f505a4db771bda1de6e23888023d5dea901ca7918e?w=1200&ssl=1&quality=75"></div><p align="center"><em>节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a16288fbcb464b493ef91b1e2a7f4fd3ca171ab7c6f6d3c22cce0e95d1d26823?w=1200&ssl=1&quality=75"></div><p align="center"><em>格鲁耶夫（中黄衣）不慎自摆乌龙后一脸难以置信，这个失球也让比赛彻底失去悬念。（路透社）</em></p>
+
+利兹之后虽有反扑良机，但始终未能扳回劣势。
+
+最后全取三分的维拉不仅自2020年以来首次在节礼日奏凯，赛后也以三连胜的姿态积攒28分、以一分优势力压跌至第六的利兹，跻身第五。
+
+已连续13轮英超保持不败的维拉，目前距离排名第四的 利物浦 （Liverpool）也仅有一分之差。他们也会在下一轮坐镇主场迎来后者的挑战，展开欧冠资格的直接较量。
+
+Aston Villa remain unbeaten in 13 Premier League matches to climb to fifth 💪 pic.twitter.com/mnYmd8mCfn
+
+標籤：英超、英超联赛、足球
+
+
+---
 ### 节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜
 
 *2026-12-26 18:41｜何欣颜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07a8c116e4c1b66a878ac562b30372c4df3f965a6ff8d5ff8af71606992f0862%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尽管曼市门将唐纳鲁马上仗犯下严重失误，但相信他本仗还是会为球队首发上阵，就不知他能否将功补过？ （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07a8c116e4c1b66a878ac562b30372c4df3f965a6ff8d5ff8af71606992f0862?w=1200&ssl=1&quality=75"></div><p align="center"><em>尽管曼市门将唐纳鲁马上仗犯下严重失误，但相信他本仗还是会为球队首发上阵，就不知他能否将功补过？ （路透社）</em></p>
 
 与欧洲其他主要联赛不同，英超非但不在圣诞期间暂停比赛，反而进入“疯狂”模式，节礼日更是他们的年度重头戏。
 
@@ -1804,11 +1822,11 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 在本月初的欧冠客场败给西甲豪门巴塞罗那（Barcelona）后，曼市虽在近三场比赛中保持不败，但上一次在联赛取得连胜已是两个多月前的事了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa03ebcf17c5b8768fbcca31b91d89cadb4e5055b21b23dccbc596ca6f53cd8ef&q=75"></div><p align="center"><em>曼市财务违规案上诉听证会落幕 裁决料明年1月出炉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a03ebcf17c5b8768fbcca31b91d89cadb4e5055b21b23dccbc596ca6f53cd8ef?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼市财务违规案上诉听证会落幕 裁决料明年1月出炉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff4e0fddb340197f77b79c7758348ab737d130f2e444be54dac386603bfecbea3&q=75"></div><p align="center"><em>哈兰德双响再创英超里程碑 唐纳鲁马失误无阻曼市胜赫尔</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f4e0fddb340197f77b79c7758348ab737d130f2e444be54dac386603bfecbea3?w=1200&ssl=1&quality=75"></div><p align="center"><em>哈兰德双响再创英超里程碑 唐纳鲁马失误无阻曼市胜赫尔</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae01467f2864a0e43ad74d46126a46dceb9eda6110862d83e9c5706584e77bf1&q=75"></div><p align="center"><em>哈兰德上仗攻进两球，为曼市早早奠定胜利的基础。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae01467f2864a0e43ad74d46126a46dceb9eda6110862d83e9c5706584e77bf1?w=1200&ssl=1&quality=75"></div><p align="center"><em>哈兰德上仗攻进两球，为曼市早早奠定胜利的基础。（法新社）</em></p>
 
 上周六，在神锋哈兰德（Haaland）的出色发挥下，曼市主场以2比1击败赫尔市，终结了此前连续两场联赛分别战平布伦特福德（Brentford）和切尔西（Chelsea）的不胜颓势。
 
@@ -1822,7 +1840,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 此外， 喜鹊在双方最近一次于圣詹姆斯公园球场进行的英超交锋中以2比1击败曼市，这也肯定为他们增添了更多信心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1520be7708779eed95d1d4a398ee4d4be5cad582eacdb977213350794c2cd2a7&q=75"></div><p align="center"><em>在亚基罗维奇的带领下，赫尔市本季重返英超后的表现令人惊艳，是排名最高的升班马，也是防守最佳的球队之一。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1520be7708779eed95d1d4a398ee4d4be5cad582eacdb977213350794c2cd2a7?w=1200&ssl=1&quality=75"></div><p align="center"><em>在亚基罗维奇的带领下，赫尔市本季重返英超后的表现令人惊艳，是排名最高的升班马，也是防守最佳的球队之一。（路透社）</em></p>
 
 同样在今夏换帅的利物浦，本仗的目标肯定也是争取联赛两连胜。
 
@@ -1840,7 +1858,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 值得一提的是，赫尔市的“虎穴”也是个难以攻克的堡垒，自3月初以来，他们已跨赛季连续14场主场比赛保持不败。不仅如此，他们近六场比赛也只输过一场，并且每场破门。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabc822f44e51be0649d1c4c61b37a0b3b027fcd7d59613c9e7e77b3d2f466772&q=75"></div><p align="center"><em>红军后防大将范戴克预计将连续五场比赛因伤缺勤。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abc822f44e51be0649d1c4c61b37a0b3b027fcd7d59613c9e7e77b3d2f466772?w=1200&ssl=1&quality=75"></div><p align="center"><em>红军后防大将范戴克预计将连续五场比赛因伤缺勤。（路透社）</em></p>
 
 红军后防中流砥柱范戴克（Van Dijk）此役依旧伤缺，另一名中卫阿劳霍（Araujo）也因累积黄卡被禁赛，球队恐怕难以保持城池完璧，而他们是否有足够的火力来炸开虎穴，就让我们拭目以待。
 
@@ -1852,7 +1870,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 *2026-12-26 16:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc7b3f91a6e7a073984a6ed4046b8e5816aa23dfd44447d50f06e9cde5a19157a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>迈阿密热浪啦啦队员卡玛莉亚（中）在场上表演期间突然感到晕头转向。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7b3f91a6e7a073984a6ed4046b8e5816aa23dfd44447d50f06e9cde5a19157a?w=1200&ssl=1&quality=75"></div><p align="center"><em>迈阿密热浪啦啦队员卡玛莉亚（中）在场上表演期间突然感到晕头转向。 （互联网）</em></p>
 
 （迈阿密路透电）在 美国职业篮球赛 （ NBA ）中场表演期间突然晕倒的迈阿密热浪（Miami Heat）啦啦队员，星期五（12月25日）发文向外界报平安，表示她“情况良好，无比感恩”。
 
@@ -1864,7 +1882,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 站在她身旁的队友察觉异样，在她倒地前连忙伸手扶住她。保安人员随即上前协助，医护人员接着进场施救，最终用担架把她抬离球场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f4f8610c89b94cb0eedf3ab5a1ea7f4a3017a1d6932e36747ad1e1352144c0d&q=75"></div><p align="center"><em>圣诞大战重演总决赛马刺险胜尼克斯 詹姆斯回洛城写父子对决历史</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f4f8610c89b94cb0eedf3ab5a1ea7f4a3017a1d6932e36747ad1e1352144c0d?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞大战重演总决赛马刺险胜尼克斯 詹姆斯回洛城写父子对决历史</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b5ed513d6773101800373e794a5cd58aff2e744ef45c319eff40fb95c914e2e&q=75"></div><p align="center"><em>凯尔特人NBA十连胜 湖人不敌金块又折损东契奇</em></p>
 
@@ -1882,7 +1900,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 15:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32e3af825b15a986acf152f4709599b878ee757e4e47ea5a7f298390de731b30%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>面对尼克斯的强势反扑，文班亚马稳住阵脚，没有让球队重蹈上赛季总决赛的覆辙。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32e3af825b15a986acf152f4709599b878ee757e4e47ea5a7f298390de731b30?w=1200&ssl=1&quality=75"></div><p align="center"><em>面对尼克斯的强势反扑，文班亚马稳住阵脚，没有让球队重蹈上赛季总决赛的覆辙。 （法新社）</em></p>
 
 （洛杉矶法新电）法国球星 文班亚马 （Wembanyama）在星期六（12月26日）的 美国职业篮球赛 （NBA）圣诞大战中交出精彩表现，独得41分，率领圣安东尼奥马刺（San Antonio Spurs）在上赛季的总决赛重演中，客场以93比91险胜卫冕冠军纽约尼克斯（New York Knicks）。
 
@@ -1894,7 +1912,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 全场还贡献13个篮板、两次抢断和两次盖帽，且罚球22罚19中的文班亚马赛后说：“我不认为这叫讨回公道，也不算复仇。这只是一场常规赛。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea&q=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea?w=1200&ssl=1&quality=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b5ed513d6773101800373e794a5cd58aff2e744ef45c319eff40fb95c914e2e&q=75"></div><p align="center"><em>凯尔特人NBA十连胜 湖人不敌金块又折损东契奇</em></p>
 
@@ -1902,7 +1920,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 此役过后，马刺将联赛最佳战绩改写为27胜6负；尼克斯则吞下四连败，战绩跌至15胜16负。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F833cb99d5b214d6068990a3fb9f7c9cdd84db5c7017a7f65c364217b41db377d&q=75"></div><p align="center"><em>詹姆斯（左）和儿子布朗尼（右）在圣诞大战赛场重逢，上演NBA史上首次父子同场对决。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/833cb99d5b214d6068990a3fb9f7c9cdd84db5c7017a7f65c364217b41db377d?w=1200&ssl=1&quality=75"></div><p align="center"><em>詹姆斯（左）和儿子布朗尼（右）在圣诞大战赛场重逢，上演NBA史上首次父子同场对决。（路透社）</em></p>
 
 同日，巨星勒布朗·詹姆斯（LeBron James）重返洛杉矶，率领费城76人（Philadelphia 76ers）以126比104大胜洛杉矶湖人（LA Lakers）。
 
@@ -1966,7 +1984,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 14:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F505a242f5af1cb5482647d988a8f3c54b0db5c0ccc5d647be91058dd5a7cac9b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/505a242f5af1cb5482647d988a8f3c54b0db5c0ccc5d647be91058dd5a7cac9b?w=1200&ssl=1&quality=75"></div>
 
 年仅28岁的南非全国200米纪录保持者穆尼亚伊逝世，家人公布这项消息时并未透露他的死因。 （法新社档案照）
 
@@ -1980,11 +1998,11 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 与男友成婚仅数周 爱尔兰跑步名将席亚拉癌逝得年34岁
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7b718ca660e1eb08526d40fa9b9184dfd387fe76de047269e41d06fae26591d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7b718ca660e1eb08526d40fa9b9184dfd387fe76de047269e41d06fae26591d?w=1200&ssl=1&quality=75"></div>
 
 日本奥运体操五金得主冢原光男去世 享年78岁
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9069385d7f0b1cbc3997d9735df13a88c262eece86297633b373bbe655def8a7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9069385d7f0b1cbc3997d9735df13a88c262eece86297633b373bbe655def8a7?w=1200&ssl=1&quality=75"></div>
 
 穆尼亚伊今年退出了传统田径运动，转而参加允许运动员在医疗监督下、使用提高成绩物质如兴奋剂的增强运动会（Enhanced Games）。
 
@@ -1996,7 +2014,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 14:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc96a7b4a99d026d5f7681491f153b6fb3923ba4b66a07bf6d8401d6c83b9d89b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巴洛贡本赛季在各项赛事中代表摩纳哥出场15次，贡献了九个进球和两次助攻。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c96a7b4a99d026d5f7681491f153b6fb3923ba4b66a07bf6d8401d6c83b9d89b?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴洛贡本赛季在各项赛事中代表摩纳哥出场15次，贡献了九个进球和两次助攻。 （法新社）</em></p>
 
 （伦敦综合电） 曼联 （Manchester United）主帅波切蒂诺（Pochettino）据报道有意在冬季引援窗口签下美国前锋巴洛贡（Balogun），以舒缓球队当前的困境。
 
@@ -2008,9 +2026,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 本赛季，巴洛贡在各项赛事中代表摩纳哥出场15次，贡献了九个进球和两次助攻。其中有五次参与进球是在他最近的三场比赛中完成的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff77b0b34213d93bebefca5e9141a59ddfe30986d5355b0057da5eab4dcecbfed&q=75"></div><p align="center"><em>曼联门将拉门斯：下轮英超主场对森林是“一生最重要比赛”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f77b0b34213d93bebefca5e9141a59ddfe30986d5355b0057da5eab4dcecbfed?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼联门将拉门斯：下轮英超主场对森林是“一生最重要比赛”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6653f7043ded3fda28aede86a7b636a516fd310a71bbe4659665708395d6d0b8&q=75"></div><p align="center"><em>不满FIFA未就巴洛贡事件修订条款 比利时足总或采取法律行动</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6653f7043ded3fda28aede86a7b636a516fd310a71bbe4659665708395d6d0b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>不满FIFA未就巴洛贡事件修订条款 比利时足总或采取法律行动</em></p>
 
 今年9月，巴洛贡在体检期间出现问题后，放弃了一笔拟议中价值5400万美元（约7015万新元）转会至埃弗顿（Everton）的交易。他在这笔交易最终告吹后继续留在了摩纳哥。
 
@@ -2022,7 +2040,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-24 15:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca4e81dc72655a461e31a20e192e8b5d7ea6abb42a4518acab3a7b4f4424efbc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>塔图姆（0号）在加时赛攻入一记漂亮的三分球，帮助球队拉开六分领先优势后，引起全场沸腾。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca4e81dc72655a461e31a20e192e8b5d7ea6abb42a4518acab3a7b4f4424efbc?w=1200&ssl=1&quality=75"></div><p align="center"><em>塔图姆（0号）在加时赛攻入一记漂亮的三分球，帮助球队拉开六分领先优势后，引起全场沸腾。 （法新社）</em></p>
 
 （洛杉矶法新电）塔图姆（Tatum）克服开局慢热拿下26分，帮助波士顿凯尔特人（Boston Celtics）在新加坡时间星期四（12月24日）的 美国职业篮球赛 （NBA）中，于主场以107比104加时击败波特兰拓荒者（Portland Trail Blazers），将常规赛连胜纪录延长至10场。
 
@@ -2034,9 +2052,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 尽管塔图姆上半场表现不尽如人意，凯尔特人主帅马祖拉（Mazzulla）仍称赞了他在第四节和加时赛关键时刻的沉着表现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea&q=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea?w=1200&ssl=1&quality=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F447d841e0ac1b2a4304001b1f5d26e665b56cd8e16cccbc452eaa2b42c6859b6&q=75"></div><p align="center"><em>飙18记三分球创赛季新高 小牛击败勇士取NBA二连胜</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/447d841e0ac1b2a4304001b1f5d26e665b56cd8e16cccbc452eaa2b42c6859b6?w=1200&ssl=1&quality=75"></div><p align="center"><em>飙18记三分球创赛季新高 小牛击败勇士取NBA二连胜</em></p>
 
 马祖拉说：“以他的标准来看，他上半场打得不好，但他没有放弃，我觉得他在最后阶段执行得非常好。”
 
@@ -2066,7 +2084,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-24 13:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5d87dc42cbc4b1a69036b3205f4cb2a7e2f66023dcd3787510b54844615bf5c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>虽然才刚击败国米赢得意大利超级杯，但拉齐奥主帅加图索不会让球员在意甲争冠的路上松懈下来。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5d87dc42cbc4b1a69036b3205f4cb2a7e2f66023dcd3787510b54844615bf5c?w=1200&ssl=1&quality=75"></div><p align="center"><em>虽然才刚击败国米赢得意大利超级杯，但拉齐奥主帅加图索不会让球员在意甲争冠的路上松懈下来。 （路透社）</em></p>
 
 （米兰路透电）球员时代，加图索（Gattuso）曾以表现证明自己，打破外界对他的质疑；如今转任教练，他再次让质疑者刮目相看。他星期三（12月23日）率领拉齐奥（Lazio）击败国际米兰（Inter Milan）夺得意大利超级杯冠军，这场胜利或许将成为他执教生涯的转折点。
 
@@ -2078,9 +2096,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 他说：“我球员时代背负的标签，对我造成很大的影响。成为教练后，我依然摆脱不了这个标签，但没关系，时间还很充裕。如果有人认为加图索只靠热血和拼劲，那我也无能为力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c92d083ec15f49eac68e0a6fe9e7307d5e852ab139acaadac7b3bf43fc71fe8&q=75"></div><p align="center"><em>伊萨克森梅开二度 拉齐奥力克国米夺意超杯</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c92d083ec15f49eac68e0a6fe9e7307d5e852ab139acaadac7b3bf43fc71fe8?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊萨克森梅开二度 拉齐奥力克国米夺意超杯</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0939946c351d88ff55b08d561d178522c7616680a4892f6896eaf7068556bf87&q=75"></div><p align="center"><em>那波利遭亚特兰大逼平 球会主席社媒批球员致电直播力挺主帅</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0939946c351d88ff55b08d561d178522c7616680a4892f6896eaf7068556bf87?w=1200&ssl=1&quality=75"></div><p align="center"><em>那波利遭亚特兰大逼平 球会主席社媒批球员致电直播力挺主帅</em></p>
 
 加图索的俱乐部执教生涯横跨瑞士、意大利、希腊、西班牙、法国和克罗地亚，但他最低潮的时刻，却发生在执掌意大利国家队期间。
 
@@ -2110,7 +2128,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-24 11:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd1f10f825c10e8de5310853fb775b12c81db41745c18fb0b1bada4b5d7893b2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>暴风雨警报的情况下，在户外踢球有遭雷击的风险。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd1f10f825c10e8de5310853fb775b12c81db41745c18fb0b1bada4b5d7893b2?w=1200&ssl=1&quality=75"></div><p align="center"><em>暴风雨警报的情况下，在户外踢球有遭雷击的风险。 （档案照片）</em></p>
 
 （约翰内斯堡法新电） 南非 地方官员星期三（12月23日）透露，有六人在北部一座村庄踢足球时遭雷击身亡，另有11人受伤。
 
@@ -2120,9 +2138,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 南非目前正值夏季，天气状况不稳定，部分地区天气炎热，其他地区则遭遇大雨和雷暴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84efccf6c1d78031481c9ba2322b536a618a59584328ce6675c50349b83178f0&q=75"></div><p align="center"><em>泰南足球场发生雷击 一球员被击毙12人受伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84efccf6c1d78031481c9ba2322b536a618a59584328ce6675c50349b83178f0?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰南足球场发生雷击 一球员被击毙12人受伤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12705037397d04e97bcf0290114e74a934652b6adf550b2e051e884bb0a3f927&q=75"></div><p align="center"><em>马六甲足球赛三人遇雷击 一死一伤一无碍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12705037397d04e97bcf0290114e74a934652b6adf550b2e051e884bb0a3f927?w=1200&ssl=1&quality=75"></div><p align="center"><em>马六甲足球赛三人遇雷击 一死一伤一无碍</em></p>
 
 南非气象局星期三针对林波波省发布严重雷暴警报，提醒当地可能出现大雨、强风、冰雹及频繁雷击。
 
@@ -2133,40 +2151,6 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 三年前，南非顶级联赛球员、当时21岁的恩尚加塞（Luyanda Ntshangase）也在夸祖鲁-纳塔尔省（KwaZulu-Natal）一场友谊赛期间遭雷击，最终身亡。
 
 標籤：足球、南非、意外
-
-
----
-### 脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”
-
-*2026-12-24 11:46｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F775fee6454a8c26c4028b42b7bc1607596f345b8fbe9e6566c18fdd65abc7871%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>NBA巨星詹姆斯将出售未来篮球联赛股份，以保住与耐吉的丰厚合作关系。 （法新社）</em></p>
-
-（路透讯） 美国职业篮球联赛 （ NBA ）超级球星勒布朗· 詹姆斯 （LeBron James）说，他将出售他在“未来篮球联赛”（Futures Basketball League）中的股份，以保住与 耐吉 （Nike）的丰厚合作关系。
-
-尽管此前有报道称耐吉曾因这项投资考虑与他断绝关系，但他坚称与这家运动用品巨擘之间“什么都没有改变”。
-
-彭博社星期二（12月22日）报道称，如果詹姆斯保留他在未来篮球联赛的投资，耐吉曾讨论过放弃他作为其终身代言人，因为这个联赛与耐吉旗下的青少年篮球赛事形成竞争关系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdeef410710fe405707f8cebb0b3ac6a619e3ea75b5c764cfd38608790d2d287f&q=75"></div><p align="center"><em>詹姆斯多年来穿上的不同鞋款，为耐吉带来丰厚利润。（法新社）</em></p>
-
-这一报道传出几天前，耐吉刚刚结束与另一名NBA球星杜兰特（Durant）近20年的合作关系，后者也投资了这个青少年篮球联赛。
-
-詹姆斯星期四（24日）在社交媒体上发贴文说：“只是为了避免产生混淆，我和耐吉之间什么都没有改变。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bb216bae5537a79cc1601cf8349a83902a0451e93efa426d2b53868f3882d82&q=75"></div><p align="center"><em>维尼修斯：敬佩詹姆斯和哈密尔顿 坚持对抗体坛种族歧视</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f8b2ee22d5e7de568e604d7dde78a296c8dd1ed427ba3e024b54af46c83cc2e&q=75"></div><p align="center"><em>遭耐吉终止终身合约 杜兰特直言“心碎”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4e31df15d51b5680d3d42b0428e6e35b6f977ba0f7ac93c7a7b4fda06729eb7&q=75"></div><p align="center"><em>詹姆斯在Instagram限时动态发文说，自己和耐吉之间的关系没有改变。（Instagram截图）</em></p>
-
-“我和合伙人一起投资了一个新联赛。当我在耐吉的合作伙伴对这个联赛表示关注时，我告诉我的团队我需要出售我的股权。
-
-“耐吉从第一天起就和我在一起，我们将继续推出令人惊叹的产品，讲述令人惊叹的故事，并激励下一代的孩子。”
-
-效力于费城76人（Philadelphia 76ers）的詹姆斯于2003年首次与耐吉签约，2010年续约，并在2015年与耐吉签下终身合同。
-
-標籤：詹姆斯、NBA、耐吉
 
 
 ---
@@ -3066,6 +3050,44 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
+### 美国古巴局势加剧 古巴附近海域出现美军舰
+
+*2026-12-26 20:03｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f00b7ecadaec9dfd2fb307a7014aa249749133706bc4db036923a6c3ea51e15?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体的视频显示，美军军舰周四（12月24日）平安夜出现在距离古巴海岸约12公里的海域。路透社经过核实后，确认这艘军舰是美国海军的赫舍尔·伍迪·威廉姆斯号。 （路透社）</em></p>
+
+（华盛顿综合电）美国一艘军舰圣诞节期间出现在古巴附近海域，令古巴民众更加担心美国可能在近期发动军事袭击。
+
+路透社核实的一段社交媒体视频显示，一艘游轮的乘客在星期四（12月24日）平安夜看到美国军舰赫舍尔·伍迪·威廉姆斯号（USS Hershel “Woody” Williams），出现在距离古巴海岸约12公里的海域，舰上还有直升机。路透社将舰艉和甲板特征同存档图像比对后，确认这艘舰船的身份。
+
+美古紧张局势近期不断升级。连日来，美军在加勒比海展开一系列海上及两栖演习，包括在古巴关塔那摩湾美国海军基地附近演练。古巴政府已加强针对美国可能攻击的军事准备。
+
+美军南方司令部和古巴驻美国大使馆都没有对此报道置评。
+
+美国总统特朗普周四接受美国全国广播公司电话访问时说，他将在未来几周决定是否对古巴动武，并强调古巴绝不能拥有任何威胁美国的进攻性武器。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普将在未来两周评估是否有必要对古巴动武</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd3cd8fa7cbcde77efca76b109045bdaae867ca811c76bb7d35e5372a237416&q=75"></div><p align="center"><em>中国外交部吁美国停止对古巴武力威胁</em></p>
+
+对于军事行动会否促使古巴共产主义政权更迭，他坦言目前仍是未知数。他说：“我们看着办吧。现在谈古巴的事，还早了点”。他还提到，美国国务卿鲁比奥一直在与古巴保持频繁沟通。
+
+据美国《国会山报》周四引述两名消息人士报道，美国参谋长联席会议正与负责监管中南美洲防务的美军南方司令部合作，针对古巴制定多种军事方案。
+
+面对美国施压，古巴总统迪亚斯-卡内尔警告，如果古巴遭到攻击，后果将非常严重。古巴总统府周四在社媒平台X发布照片，显示迪亚斯-卡内尔身穿军装，在首都哈瓦那听取安全事务简报。
+
+中国外交部发言人郭嘉昆周五在例行记者会上回答媒体询问时说，美国应该正视国际社会呼声，立即停止对古巴的武力威胁和任何形式的封锁制裁。他重申，中方将继续坚定支持古巴维护国家主权，反对外来干涉。
+
+另一方面，美国佐治亚州前共和党众议员格林在社媒提出另一番解读，指特朗普有意攻击古巴，可能与中美人工智能军备竞赛有关。
+
+格林说，古巴有丰富的镍和钴资源，这些资源对电动汽车电池、可再生能源储能锂电池，以及人工智能和数据中心都至关重要。
+
+古巴的镍和钴储量均位居全球第五。格林认为，特朗普政府一直在大力扶持人工智能与科技业，并总把中美人工智能竞赛挂在嘴上，因此不能排除美国意图夺取古巴镍、钴储量及其开采能力的可能性。
+
+標籤：美国、古巴、特朗普、美军
+
+
+---
 ### 美国公布新网络战略 从重防御转向主进攻
 
 *2026-12-26 19:51｜蔡添成*
@@ -3150,7 +3172,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a64425bf8dd5db827c9f510e1df8759de5c7df54bca54d01310c33cefa616a2?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本拟五年砸约30亿新元开发深海稀土 力拼2031年商业化生产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F188d7e9c8634ab2863af284cbb9fa1607b243048a2aa7def950bd00c289783fc&q=75"></div><p align="center"><em>日本修订安保三文件 中国军事专家称谋求先发制人打击能力</em></p>
 
 泛太平洋在接到旗下门店报告后，于10月18日报警。警方通过闭路电视画面及其他途径锁定了嫌犯身份。
 
@@ -3393,29 +3415,3 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 政府前一天已宣布，全国进入为期120天的气候灾害状态，以加强应对持续强降雨和巴拉圭河、巴拉那河（Paraná River）水位异常上涨。
 
 標籤：巴拉圭、暴雨、厄尔尼诺现象、洪灾
-
-
----
-### 普京：俄政府经受住考验 最主要成绩是确保经济稳定
-
-*2026-12-26 11:52｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/acdfc124d7c2809fab6b0f8192ece9e546855c611079674b2287212d6b719a00?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统告诉政府各部门负责人，未来国家经济增长的根基是发展国内市场、扩大国内需求。图为普京星期五（12月25日）与国家安全委员会举行视频会议。 （法新社）</em></p>
-
-俄罗斯总统 普京 说，俄政府今年经受住诸多考验，最主要的成绩就是确保了经济稳定。
-
-新华社报道，俄罗斯总统网站星期五（12月25日）发布消息说，普京当天会见俄联邦政府各部门负责人时，发表上述言论。他指出，未来俄罗斯经济增长的根基是发展国内市场、扩大国内需求。
-
-普京在会见中说，2026年俄货币信贷政策和财政状况保持稳定。截至年底，联邦预算赤字预计为俄国内生产总值（GDP）的2.7%，低于此前预定的目标。
-
-他也表明，在各级预算支出中，社会性支出，也就是对人力资本、教育和卫生保健等领域的投入，居于首位。政府还积极推进基础设施建设，建筑业实现高水平发展。
-
-普京就明年及更长期发展规划指出，俄经济增长的根基仍是发展国内市场、扩大国内需求，此外也将继续调整经济结构，增加非资源型产品出口，依托本国科研成果推广新技术，并提高劳动生产率。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da63c9d4a19f1730d8ec29e1cdb803fac4a4800e22b7ddfab8a6ff28e4af39f3?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京签总统令 征召逾28万俄青年公民入伍</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=1200&ssl=1&quality=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
-
-总理米舒斯京也在会见中发言。他表明，俄经济结构今年发生转变，与科研、数字技术和人工智能（AI）应用相关的高技术产业，在国家经济中所占比重已超过26%。
-
-標籤：俄罗斯、经济、普京、俄乌战争

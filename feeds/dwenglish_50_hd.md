@@ -1,3 +1,13 @@
+### Iran-US conflict: Will tensions escalate again in 2027?
+
+*2026-12-26 15:06*
+
+Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal? Or trigger another round of military escalation?
+
+標籤：World
+
+
+---
 ### North Korea's Kim opens ski resort in tourism drive
 
 *2026-12-26 13:47*
@@ -485,13 +495,3 @@ The expansion of the Trump Route for International Peace and Prosperity could bo
 A group of Andean villagers has filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.
 
 標籤：Climate
-
-
----
-### ECB raises interest rates again amid Iran war energy inflation
-
-*2026-12-17 14:54*
-
-The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.
-
-標籤：News

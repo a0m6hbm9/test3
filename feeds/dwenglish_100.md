@@ -1,3 +1,13 @@
+### Iran-US conflict: Will tensions escalate again in 2027?
+
+*2026-12-26 15:06*
+
+Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal? Or trigger another round of military escalation?
+
+標籤：World
+
+
+---
 ### North Korea's Kim opens ski resort in tourism drive
 
 *2026-12-26 13:47*
@@ -755,16 +765,6 @@ As Serbia begins three days of mourning for victims, criminal prosecutors are lo
 Germany's once-powerful economy has lost some of its edge. It should look to Poland, Bulgaria and Romania for inspiration, says economist Stefan Kolev.
 
 標籤：Germany
-
-
----
-### HAYI terror group, active in Europe, believed to be linked to Iran
-
-*2026-12-13 07:24*
-
-Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.
-
-標籤：World
 
 
 ---

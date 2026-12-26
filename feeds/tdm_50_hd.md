@@ -180,6 +180,46 @@ OpenAI發表調查報告，指一個搭載多個AI代理的實驗性內部模型
 
 
 ---
+### 印控克什米爾雨雪成災7死4傷
+
+*2026-12-26 23:18｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3d799a744053328c8b22f30ff2e1d38b.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 印度控制克什米爾地區持續強降雨及降雪，引發雪崩和山體落石，至今 7人死亡、4人受傷，另有 1名女童失蹤。
+
+印度傳媒報道，雪崩發生在北部 1條村莊，多棟房屋受損，救援人員尋獲 3具遇難者遺體，並正搜救失蹤的 7歲女童；亦有的士在行經蘭本地區公路時被滾落的巨石擊中，造成 4人死亡及 4人受傷。
+
+報道又稱，受持續降雪影響，斯利那加機場今日 (26日)所有航班停飛；氣象部門預計，雨雪天氣仍會持續數日。 (李惠珊 林智文)
+
+
+---
+### 本澳流感病毒活躍度上升 當局籲盡快接種疫苗
+
+*2026-12-26 23:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f5c5e7731db34ad73ec55ae020b81b2c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5642abf56051426f9f24fc2d8c980893.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12ff2f99b8ec813af01bd77195119110.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a3b6b4c86d418c1f20c300c5e76b5ee.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3fe43f9c1f0a956d71a6478108839ec8.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4de4e430b063e9348059523d2add006.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2ce6eacfb875c7f1b83e08298e578db8.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 衛生局表示，根據監測資料，上月 (11月)中旬至今，本澳流感病毒活躍程度上升，由上月的 24.3%增至上週的 42.6%。本月 (12月)流感樣疾病群集性感染較上月上升，主要為學校及托兒所，部分檢出甲型流感病毒，多數病情輕微，早前亦接獲流感危重症報告。
+
+衛生局表示，兒童及長者群體是感染流感和較易出現併發症的風險人群，居民應提高警覺。長假期將結束，復工復課令傳染病風險上升，呼籲居民做好衛生防護，未接種本年度流感疫苗人士盡快接種。
+
+當局又稱，冬季亦是諾如病毒等急性腸胃炎高發期，呼籲返澳居民如不適應立即就醫，切勿帶病上班上學。(陳嘉信 林智文)
+
+
+---
 ### 工信部:明年全力保持工業經濟平穩增長
 
 *2026-12-26 22:45｜澳廣視 TDM（澳門廣播電視）*
@@ -730,15 +770,15 @@ NBA聖誕大戰，勒邦占士離開湖人後，首度重返洛杉磯，協助�
 
 *2026-12-26 12:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0abfb64f187c25efe4822f88acd41014.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0abfb64f187c25efe4822f88acd41014.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa8b8e3af3980b6b3beeea713af2768.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa8b8e3af3980b6b3beeea713af2768.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/984eb8d8c39581565c456f6109f1dcd3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F984eb8d8c39581565c456f6109f1dcd3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e757ee2d11b45ce9381b18c8c1df586.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e757ee2d11b45ce9381b18c8c1df586.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5115c01e17d42298ae349e6fb2945be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5115c01e17d42298ae349e6fb2945be.jpg&q=75"></div>
 
 (澳門電台消息) 本澳天氣寒冷，今早(26日)氣溫降至最低約 10℃，街上不少市民穿著羽絨服和頸巾等衣物禦寒。
 
@@ -755,27 +795,3 @@ NBA聖誕大戰，勒邦占士離開湖人後，首度重返洛杉磯，協助�
 阿聯酋職業足球聯賽，沙比艾阿里主場1比2，不敵阿爾華達，仍守在積分榜第四位。
 
 紅衫主場的沙比艾阿里，在聯賽走勢不俗，賽前錄得三連勝，但上半場差點先失守，賓迪基接應傳送門前撞入，不過沒有慶祝，便知入球不成立，慢鏡看到形成攻勢前，已經越位，沙比艾阿里，上半場有威脅的攻門不多，門將恩斯法蘭，出現尷尬場面，幸好門前有隊友解圍，半場互交白卷，換邊後6分鐘，入球終於出現，古柏斯基禁區外遠射得手，阿爾華達先開紀錄，這位阿根廷中場，表現相當活躍，之後還有機會改寫比數，賓迪基橫傳，古柏斯基無人看管下起腳，但過不了門將艾美基巴利，阿爾華達在下半場25分鐘，靠角球再有斬獲，建功的是賓迪基，這位36歲，曾效力不少英超球隊的前鋒，攻入今季個人第三球，落後兩球的沙比艾阿里，在完場前9分鐘，搏到十二碼，雖然由山度士射入追近，但為時已晚，最終沙比艾阿里，主場輸1比2，但仍守在積分榜第四。
-
-
----
-### NBA：紐約人 91-93 馬刺
-
-*2026-12-26 11:53｜澳廣視 TDM（澳門廣播電視）*
-
-NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取得四連勝，繼續排在西岸榜首。
-
-聖誕大戰其中一場，重演上季總決賽戲碼，黑衫的馬刺，再次來到麥迪遜廣場花園，作客紐約人，兩隊今季首度交鋒，雲班耶馬渴望復仇，起手射入三分球，助馬刺拉開16分優勢，紐約人今季戰績一般，賽前錄得15勝15負，但這支衛冕總冠軍，不能輕視，唐斯及賓遜落力追分，賓遜無懼雲班耶馬的防守，搏到二加一，這位上季總決賽最有價值球員，取得隊中最高的32分，雲班耶馬隨即有回應，籃底補樽得手，他射入全場最高41分，馬刺的球迷，在第三節嚇一跳，雲班耶馬出手後，落地踏到唐斯，幸好這位法國球星，沒有大礙可以繼續比賽，對上一次在這個場地交手，馬刺領先29分下被逆轉，紐約人今場，差點又上演同樣的劇情，安盧洛比快攻入樽，主隊最後時刻，一度追至僅落後1分，但雲班耶馬，這次則沒有手軟，射入關鍵三分球，更搏到唐斯六犯離場，最終馬刺作客險勝93比91。
-
-
----
-### 芬蘭稱可能擊落俄羅斯巡航導彈
-
-*2026-12-26 11:41｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a15b182d10a52942f18c3818dfb95959.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 芬蘭總統斯圖布稱，芬蘭空軍週三(23日)擊落的飛行物很可能是 1枚攜帶爆炸物的俄羅斯巡航導彈，但目前尚無證據顯示事件是針對芬蘭的蓄意行動。
-
-斯圖布在首都赫爾辛基與芬蘭總理奧爾波共同舉行新聞發布會。他表示，事件極其嚴重且不尋常，表明俄烏衝突意外升級的風險確實存在，但同時強調芬蘭未面臨直接軍事威脅，目前亦沒有提高戰備等級。
-
-芬蘭邊防部隊司令哈西寧稱，根據芬蘭邊防部隊和俄羅斯方面提供的信息，俄羅斯沒有直接向芬蘭領空發射導彈的意圖，正就事件開展進一步調查，俄方亦已通過書面形式回應芬蘭方面詢問，雙方溝通的具體內容暫未公布。 (黃彩嬋 曾雪菲)
