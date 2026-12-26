@@ -4,7 +4,7 @@
 
 俄罗斯总统弗拉基米尔·普京星期五(12月25日)圣诞节当天发布命令，将在2027年再次进行大规模征兵，以填补俄军在乌克兰战场的严重人员损失。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/10b99fe4-d33e-4bd4-bd99-decdc0675003_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由俄罗斯国家通讯社“卫星通讯社”(Sputnik)发布的现场照片中，俄罗斯总统弗拉基米尔·普京于2026年12月26日在莫斯科会见了由俄方扶持的乌克兰赫尔松州俄占地区的负责人。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F10b99fe4-d33e-4bd4-bd99-decdc0675003_w250_r1_s.jpg&q=75"></div><p align="center"><em>在这张由俄罗斯国家通讯社“卫星通讯社”(Sputnik)发布的现场照片中，俄罗斯总统弗拉基米尔·普京于2026年12月26日在莫斯科会见了由俄方扶持的乌克兰赫尔松州俄占地区的负责人。</em></p>
 
 俄罗斯总统弗拉基米尔·普京(Vladimir Putin)星期五(12月25日)圣诞节当天发布命令，将在2027年再次进行大规模征兵，以填补俄军在乌克兰战场的严重人员损失。
 
@@ -50,7 +50,7 @@
 
 *2026-12-26 18:07｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/aba8d79a-acf5-464e-94ce-09106bf86fe1_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国海军“赫舍尔·‘伍迪’·威廉姆斯”号(USS Hershel "Woody" Williams)在古巴海岸附近海域航行。此图截取自一段视频。图片来源：Scott Sanfilippo/ScottsCruises.com/路透社(REUTERS)。(2026年12月24日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Faba8d79a-acf5-464e-94ce-09106bf86fe1_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国海军“赫舍尔·‘伍迪’·威廉姆斯”号(USS Hershel "Woody" Williams)在古巴海岸附近海域航行。此图截取自一段视频。图片来源：Scott Sanfilippo/ScottsCruises.com/路透社(REUTERS)。(2026年12月24日)</em></p>
 
 一名五角大楼官员向美国之音(VOA)表示，美国军舰出现在古巴海岸附近属于“例行”行动。但他同时强调，一旦接到命令，美军已做好执行相关行动的准备。
 
@@ -84,7 +84,7 @@
 
 唐纳德·特朗普总统12月24日表示，他将签署一项旨在进一步限制中国获取美国先进超级智能(通常称人工智能或AI)芯片的法案。随着2026年即将结束，华盛顿为维护美国对中国的技术领先优势所采取的措施，已逐步从半导体产品出口管制拓展至超级智能技术的其他领域。
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/87d94739-3b80-457c-8570-08df5c4514b2_cx0_cy2_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：2026年12月21日，蓝天白云下的美国国会大厦。众议院在当天通过了《2026年出口管制现代化法案》，该法案一天前在参议院过关。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F87d94739-3b80-457c-8570-08df5c4514b2_cx0_cy2_cw0_w250_r1_s.jpeg&q=75"></div><p align="center"><em>资料照片：2026年12月21日，蓝天白云下的美国国会大厦。众议院在当天通过了《2026年出口管制现代化法案》，该法案一天前在参议院过关。</em></p>
 
 唐纳德·特朗普(Donald Trump)总统12月24日表示，他将签署一项旨在进一步限制中国获取美国先进超级智能(通常称人工智能或AI)芯片的法案。随着2026年即将结束，华盛顿为维护美国对中国的技术领先优势所采取的措施，已逐步从半导体产品出口管制拓展至超级智能技术的其他领域。
 
@@ -214,7 +214,7 @@ Anthropic称，这些企业利用大约2.4万个欺诈性的账户与Claude进�
 
 *2026-12-26 17:22｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/aba8d79a-acf5-464e-94ce-09106bf86fe1_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国海军“赫舍尔·‘伍迪’·威廉姆斯”号(USS Hershel "Woody" Williams)在古巴海岸附近海域航行。此图截取自一段视频。图片来源：Scott Sanfilippo/ScottsCruises.com/路透社(REUTERS)。(2026年12月24日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Faba8d79a-acf5-464e-94ce-09106bf86fe1_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国海军“赫舍尔·‘伍迪’·威廉姆斯”号(USS Hershel "Woody" Williams)在古巴海岸附近海域航行。此图截取自一段视频。图片来源：Scott Sanfilippo/ScottsCruises.com/路透社(REUTERS)。(2026年12月24日)</em></p>
 
 就在有关美国可能对共产党掌控的岛国古巴发动军事打击的传言甚嚣尘上之时，有搭乘游轮的乘客于星期四(12月24日)平安夜在古巴海岸外发现并拍摄到美国海军“赫舍尔·‘伍迪’·威廉姆斯”号(Hershel "Woody" Williams)军舰。
 
@@ -274,7 +274,7 @@ Anthropic称，这些企业利用大约2.4万个欺诈性的账户与Claude进�
 
 *2026-12-26 16:43｜杨安*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a6d2769c-f65a-4b2b-9b0a-c713ff099ef8_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：中国科考船“远望5号”抵达斯里兰卡汉班托塔港。(2022年8月16日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa6d2769c-f65a-4b2b-9b0a-c713ff099ef8_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：中国科考船“远望5号”抵达斯里兰卡汉班托塔港。(2022年8月16日)</em></p>
 
 海事数据平台情报显示，中国科学考察船今年在吕宋海峡铺设海底电缆的海上行驶时间达303小时，行驶总时数约为两年前的六倍之多。观察人士认为，中国此举一来摸索海缆确切位置，以便爆发台海冲突后切断台湾对外通讯，二来也是战场经营，寻找适合潜舰隐蔽地点及出入要道。
 
@@ -340,7 +340,7 @@ WINDWARD运用86万条船只自动识别系统(AIS)位置数据，分析中国�
 
 *2026-12-26 15:36｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/667a3673-1f8e-46cf-bda7-c87012e964a6_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞停火刚一结束，乌克兰扎波罗热便遭到俄军空袭，一名消防员在俄军空袭现场开展工作。(2026年12月26日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F667a3673-1f8e-46cf-bda7-c87012e964a6_w250_r1_s.jpg&q=75"></div><p align="center"><em>俄乌圣诞停火刚一结束，乌克兰扎波罗热便遭到俄军空袭，一名消防员在俄军空袭现场开展工作。(2026年12月26日)</em></p>
 
 乌克兰当局表示，在俄乌历时48小时的圣诞停火结束后不久，俄军便对乌克兰首都基辅发动导弹和无人机袭击，导致1人死亡、13人受伤，首都部分地区还因俄军袭击而供电中断。
 
@@ -400,7 +400,7 @@ WINDWARD运用86万条船只自动识别系统(AIS)位置数据，分析中国�
 
 *2026-12-26 14:34｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/37489e47-8f64-4021-b999-7906bf3c83e2_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：韩国总统李在明在佛罗里达州棕榈滩的海湖庄园，与美国总统唐纳德·特朗普举行会晤。(2026年12月18日)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F37489e47-8f64-4021-b999-7906bf3c83e2_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：韩国总统李在明在佛罗里达州棕榈滩的海湖庄园，与美国总统唐纳德·特朗普举行会晤。(2026年12月18日)</em></p>
 
 韩国总统李在明星期六(12月26日)表示，韩国已着手准备建造其首艘核动力潜艇，但他同时承认，从美国获取核燃料这一关键问题尚未得到解决。 李在明在社交平台X上发文称，“我们已经启动了建造进程。目前，我们正在落实预算，并着手进行详细设计工作。” 然而，李在明指出，根据双边核能协议，韩国必须从美国获取用于该潜艇的浓缩铀。目前，韩国仍需设法解决如何从美国获取浓缩铀，以作为潜艇反应堆燃料的问题。 李在明写道：“由于潜艇燃料所用的浓缩铀必须从美国进口，我们目前正在就核燃料的采购程序进行谈判。” 他表示，韩国若能拥有核潜艇，对于加强自身防御能力、减少在安全上对美国的依赖至关重要；但他并未直接提及韩国所面临的来自拥有核武器的对手--朝鲜--的威胁。 李在明说：“在国防上依赖他国，等同于将国家的生存寄托于他国；因此，实现自主国防是一个国家能够持续生存的最低要求。” 本月初，在与美国总统唐纳德·特朗普(Donald Trump)于海湖庄园(Mar-a-Lago)会晤时，李在明呼吁加快推进韩国的潜艇项目。李在明办公室表示，在经历了数月的谈判停滞后，韩国政府希望在明年初重启与美方的工作层级磋商。 去年在韩国举行的一次区域峰会上，特朗普曾宣布，美国同意分享其核心技术，以协助韩国建造核动力潜艇。 今年5月，韩国国防部正式宣布了建造核动力潜艇的计划。这些潜艇将采用常规武器装备，并使用从美国进口的低浓缩铀作为燃料。预计首艘潜艇将于2030年代中期下水，并在2030年代末投入服役。 与常规潜艇不同，核动力潜艇能够在水下长时间潜航，这不仅使其更难被发现，还能够支持更远距离的监视与军事行动。韩国军方表示，这类装备对于应对来自朝鲜的威胁至关重要；朝鲜目前已建立起庞大的核武器与导弹库，且这些武器既可从陆地发射，也能从海上发射。 韩国采取这一举措之际，朝鲜也声称在建造核动力潜艇方面取得了进展，并表示该潜艇未来将搭载核武器。朝鲜领导人金正恩将这一项目形容为其海军实现核武装的关键一步。
 
@@ -412,7 +412,7 @@ WINDWARD运用86万条船只自动识别系统(AIS)位置数据，分析中国�
 
 *2026-12-26 05:29｜美国之音*
 
-<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/9a9ffb06-27a2-498a-2275-08df5c3da72b_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9a9ffb06-27a2-498a-2275-08df5c3da72b_w250_r1.jpg&q=75"></div>
 
 12月15日，洛克希德·马丁在加州穆古角用海马斯发射了PrSM增量4，首次在真实飞行中完成固体助推器到冲压发动机的接力。这款导弹的目标射程在1000公里以上，约为现役PrSM的两倍，还要能打击海上移动舰艇。 今天我就从这次试射说起，对比PrSM和前代ATACMS在载弹量、射程上的差距，梳理增量1到增量4的升级路线，并介绍洛马、RTX、安杜里尔等5家公司争夺增量4合同的竞争格局与时间表。
 

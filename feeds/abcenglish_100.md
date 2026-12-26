@@ -1,3 +1,63 @@
+### Locals, visitors urged to leave Wimmera before catastrophic fire day
+
+*2026-12-26 21:25｜Melissa Brown*
+
+Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.
+
+標籤：Bushfires
+
+
+---
+### Liam Neeson's recent film raises question of cost versus profit for Australia
+
+*2026-12-26 21:10｜Niki Burnside*
+
+The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.
+
+標籤：Film Industry
+
+
+---
+### Fire experts warn of dangers lurking in popular Christmas gifts
+
+*2026-12-26 21:09｜Jordan Bissell*
+
+Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.
+
+標籤：Transport Industry、Fires
+
+
+---
+### Bunnings facial recognition rollout on track despite data breaches
+
+*2026-12-26 21:02｜Malcolm Sutton*
+
+Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.
+
+標籤：Data Privacy、AI、Cyber Crime、Cyber Security
+
+
+---
+### El Niño is an unreliable weather predictor when it comes to SA weather
+
+*2026-12-26 20:59｜Lincoln Rothall*
+
+While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.
+
+標籤：Weather Phenomena、Grain Growing、Climate Change
+
+
+---
+### England suffer injury scare as Root goes off on opening day against South Africa
+
+*2026-12-26 20:57*
+
+An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.
+
+標籤：Cricket、Sport
+
+
+---
 ### Defending line honours champ leads Sydney Hobart fleet
 
 *2026-12-26 20:34｜Adam Langenberg*
@@ -185,63 +245,3 @@ As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be rest
 Northern Territory Police has recovered a man's body in Darwin Harbour after a car was driven off a popular wharf near the city centre.
 
 標籤：Police
-
-
----
-### Pope Leo urges world to 'wake up' in Christmas message
-
-*2026-12-26 07:43｜Rex Siu*
-
-Pope Leo laments the "darkness" of the world's wars, urges people to "wake up" to human suffering and sounds the alarm about AI in his Christmas Day addresses.
-
-標籤：Religion、Unrest, Conflict and War、Community and Society
-
-
----
-### Boxing Day rain saves Australia from another probing batting exam
-
-*2026-12-26 07:06｜Dean Bilton*
-
-Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.
-
-標籤：Cricket
-
-
----
-### Quick hits: The no ball that never was and an MCG slip 'n' slide
-
-*2026-12-26 06:36｜Henry Hanson*
-
-Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.
-
-標籤：Cricket、Sport
-
-
----
-### Shehbaz Singh identified as Gunnamatta Beach drowning victim
-
-*2026-12-26 06:31*
-
-An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.
-
-標籤：Drownings
-
-
----
-### Electrolux says credit card-skimming code affected websites since September
-
-*2026-12-26 05:45｜Dan Harrison*
-
-Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.
-
-標籤：Cyber Crime、Consumer Protection、Retail Industry
-
-
----
-### Melbourne to Hobart yacht race course re-routed
-
-*2026-12-26 05:32｜Costa Haritos*
-
-Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.
-
-標籤：Sailing

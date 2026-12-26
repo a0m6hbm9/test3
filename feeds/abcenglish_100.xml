@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T20:34:58+00:00</updated>
+  <updated>2026-12-26T21:25:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,94 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640</id>
+    <title>Locals, visitors urged to leave Wimmera before catastrophic fire day</title>
+    <updated>2026-12-26T21:25:37+00:00</updated>
+    <author>
+      <name>Melissa Brown</name>
+    </author>
+    <content type="html"><![CDATA[<p>Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640"/>
+    <summary>Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-26T21:25:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206</id>
+    <title>Liam Neeson's recent film raises question of cost versus profit for Australia</title>
+    <updated>2026-12-26T21:10:42+00:00</updated>
+    <author>
+      <name>Niki Burnside</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206"/>
+    <summary>The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.</summary>
+    <category term="Film Industry"/>
+    <published>2026-12-26T21:10:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094</id>
+    <title>Fire experts warn of dangers lurking in popular Christmas gifts</title>
+    <updated>2026-12-26T21:09:19+00:00</updated>
+    <author>
+      <name>Jordan Bissell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094"/>
+    <summary>Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.</summary>
+    <category term="Transport Industry"/>
+    <category term="Fires"/>
+    <published>2026-12-26T21:09:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558</id>
+    <title>Bunnings facial recognition rollout on track despite data breaches</title>
+    <updated>2026-12-26T21:02:18+00:00</updated>
+    <author>
+      <name>Malcolm Sutton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"/>
+    <summary>Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.</summary>
+    <category term="Data Privacy"/>
+    <category term="AI"/>
+    <category term="Cyber Crime"/>
+    <category term="Cyber Security"/>
+    <published>2026-12-26T21:02:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252</id>
+    <title>El Niño is an unreliable weather predictor when it comes to SA weather</title>
+    <updated>2026-12-26T20:59:01+00:00</updated>
+    <author>
+      <name>Lincoln Rothall</name>
+    </author>
+    <content type="html"><![CDATA[<p>While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252"/>
+    <summary>While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.</summary>
+    <category term="Weather Phenomena"/>
+    <category term="Grain Growing"/>
+    <category term="Climate Change"/>
+    <published>2026-12-26T20:59:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678</id>
+    <title>England suffer injury scare as Root goes off on opening day against South Africa</title>
+    <updated>2026-12-26T20:57:12+00:00</updated>
+    <content type="html"><![CDATA[<p>An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678"/>
+    <summary>An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-26T20:57:12+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624</id>
     <title>Defending line honours champ leads Sydney Hobart fleet</title>
@@ -292,91 +380,5 @@
     <summary>Northern Territory Police has recovered a man's body in Darwin Harbour after a car was driven off a popular wharf near the city centre.</summary>
     <category term="Police"/>
     <published>2026-12-26T08:21:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106</id>
-    <title>Pope Leo urges world to 'wake up' in Christmas message</title>
-    <updated>2026-12-26T07:43:34+00:00</updated>
-    <author>
-      <name>Rex Siu</name>
-    </author>
-    <content type="html"><![CDATA[<p>Pope Leo laments the "darkness" of the world's wars, urges people to "wake up" to human suffering and sounds the alarm about AI in his Christmas Day addresses.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106"/>
-    <summary>Pope Leo laments the "darkness" of the world's wars, urges people to "wake up" to human suffering and sounds the alarm about AI in his Christmas Day addresses.</summary>
-    <category term="Religion"/>
-    <category term="Unrest, Conflict and War"/>
-    <category term="Community and Society"/>
-    <published>2026-12-26T07:43:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834</id>
-    <title>Boxing Day rain saves Australia from another probing batting exam</title>
-    <updated>2026-12-26T07:06:29+00:00</updated>
-    <author>
-      <name>Dean Bilton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834"/>
-    <summary>Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.</summary>
-    <category term="Cricket"/>
-    <published>2026-12-26T07:06:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770</id>
-    <title>Quick hits: The no ball that never was and an MCG slip 'n' slide</title>
-    <updated>2026-12-26T06:36:07+00:00</updated>
-    <author>
-      <name>Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770"/>
-    <summary>Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-26T06:36:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990</id>
-    <title>Shehbaz Singh identified as Gunnamatta Beach drowning victim</title>
-    <updated>2026-12-26T06:31:02+00:00</updated>
-    <content type="html"><![CDATA[<p>An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990"/>
-    <summary>An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.</summary>
-    <category term="Drownings"/>
-    <published>2026-12-26T06:31:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944</id>
-    <title>Electrolux says credit card-skimming code affected websites since September</title>
-    <updated>2026-12-26T05:45:50+00:00</updated>
-    <author>
-      <name>Dan Harrison</name>
-    </author>
-    <content type="html"><![CDATA[<p>Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944"/>
-    <summary>Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Consumer Protection"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-26T05:45:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050</id>
-    <title>Melbourne to Hobart yacht race course re-routed</title>
-    <updated>2026-12-26T05:32:01+00:00</updated>
-    <author>
-      <name>Costa Haritos</name>
-    </author>
-    <content type="html"><![CDATA[<p>Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050"/>
-    <summary>Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.</summary>
-    <category term="Sailing"/>
-    <published>2026-12-26T05:32:01+00:00</published>
   </entry>
 </feed>

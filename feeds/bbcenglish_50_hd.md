@@ -14,14 +14,6 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 
 ---
-### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
-
-*2026-12-26 16:34*
-
-The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
-
-
----
 ### Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
 
 *2026-12-26 13:05*
@@ -30,11 +22,19 @@ His warning comes after one person was killed and 13 others injured in a strike 
 
 
 ---
-### Rare 'wave clouds' captured along Antrim coast on Christmas Day
+### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
 
-*2026-12-26 13:18*
+*2026-12-26 16:34*
 
-The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
+
+
+---
+### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+
+*2026-12-26 21:21*
+
+UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
 
 
 ---
@@ -62,11 +62,11 @@ How much attention did you pay to what happened in the world between April and J
 
 
 ---
-### Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds
+### Watch: Landslide captured on CCTV in Indonesia
 
-*2026-12-26 00:00*
+*2026-12-26 20:33*
 
-The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
+The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
 
 
 ---
@@ -86,14 +86,6 @@ The Scottish Fire and Rescue Service responded to an alert at the BAE Systems ya
 
 
 ---
-### Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
-
-*2026-12-26 20:45*
-
-The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.
-
-
----
 ### Heavy rain and strong winds sweep in on Boxing Day
 
 *2026-12-26 20:38*
@@ -102,27 +94,35 @@ After the exceptionally mild Christmas Day, heavy rain and strong winds took hol
 
 
 ---
+### Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds
+
+*2026-12-26 00:00*
+
+The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
+
+
+---
+### Rare 'wave clouds' captured along Antrim coast on Christmas Day
+
+*2026-12-26 13:18*
+
+The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+
+
+---
+### Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
+
+*2026-12-26 20:45*
+
+The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.
+
+
+---
 ### Hezbollah protests hit airport again after Christmas pause in Beirut
 
 *2026-12-26 18:27*
 
 Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.
-
-
----
-### Temba Bavuma battles before England dismiss South Africa for 247
-
-*2026-12-26 16:04*
-
-England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
-
-
----
-### Dad and son rescued from beach mud on Christmas Day
-
-*2026-12-26 09:29*
-
-The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
 
 
 ---
@@ -198,8 +198,24 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
+
+*2026-12-26 21:16*
+
+Andoni Iraola says referee Darren England made "a lot of mistakes in a row" leading up to Hull's equaliser against Liverpool.
+
+
+---
 ### Ngumoha shines but Isak poor - player ratings for Hull v Liverpool
 
 *2026-12-26 19:34*
 
 How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.
+
+
+---
+### Bavuma battles before England dismiss South Africa for 247
+
+*2026-12-26 16:04*
+
+England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
