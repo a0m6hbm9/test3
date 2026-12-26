@@ -496,7 +496,7 @@
 
 *2026-12-21 16:32*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F24%2FMxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp&q=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫表示，俄罗斯的出发点是亚美尼亚没有退出任何联合一体化机构。
 

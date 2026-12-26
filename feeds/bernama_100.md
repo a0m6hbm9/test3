@@ -80,8 +80,6 @@
 
 他说，兰斗班让由于毗邻哥乐河，至今仍是水灾频发的地区之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
-
 標籤：军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患、news malaysia
 
 
@@ -114,8 +112,6 @@
 
 国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
-
 標籤：国行：银行体系稳健存款安全·民众可通过多种渠道办理交易、news malaysia
 
 
@@ -145,8 +141,6 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 “民众受促提早规划行程，听从车站工作人员的指示，并在出发前，确保一触即通卡内余额充足。
 
 “此外，乘客也可选择购买Rapid Kota一日通行证，全天无限次乘搭吉隆坡快捷通公共交通网络，让出行更加方便。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
 
 標籤：Rapid Kl跨年夜延长公交时间·部分巴士服务延至凌晨2时30分、news malaysia
 
@@ -210,8 +204,6 @@ Mycc与政府部门联手打击围标集团·阿
 
 其他签署谅解备忘录的单位还包括数码部、科技创新部、外交部、青年及体育部、联邦直辖区局、法律事务组，以及沙巴及砂拉越事务组。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
-
 標籤：Mycc与政府部门联手打击围标集团·阿米占：采购官员已成第一道防线、news malaysia
 
 
@@ -245,8 +237,6 @@ Mycc与政府部门联手打击围标集团·阿
 至于抵触其他相关条文的罪行，违例者可被判罚款不少于路税费差额的5倍，或监禁最长5年，或两者兼施。
 
 他说，过去缺乏明确的法律条文而难以对付上述行为；但随着法律的修订，陆交局如今能够对这些违反相关规定的车主采取行动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
 
 標籤：陆交局过去两年扣押4792豪车·三成车主利用地区差价缴路税、news malaysia
 
@@ -442,8 +432,6 @@ Mycc与政府部门联手打击围标集团·阿
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
-
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
 
@@ -491,8 +479,6 @@ Mycc与政府部门联手打击围标集团·阿
 调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a-medium&q=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -1190,17 +1176,79 @@ FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能�
 ---
 ### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-*2026-12-18 18:03｜BERNAMA*
+*2026-12-18 18:03*
 
-致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+|
 
-马德里, Dec 18 (Bernama) --
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
 
-Multiverse Computing
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+商讯
+
+18/12/2026 06:03 PM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div>
+
+马德里, Dec 18 (Bernama) -- 致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 Xoople ，与欧洲领先的人工智能科技公司 Multiverse Computing 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
-標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=800&ssl=1&quality=75"></div>
+
+12h ago
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=800&ssl=1&quality=75"></div>
+
+13h ago
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2649617#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---

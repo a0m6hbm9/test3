@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-27T04:28:00+08:00</updated>
+  <updated>2026-12-27T04:44:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,31 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882956-20261227.htm</id>
+    <title>英超侯城主場1:1逼和利物浦</title>
+    <updated>2026-12-27T04:44:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882956-20261227.htm"/>
+    <summary>英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。 編輯：羅宇光</summary>
+    <published>2026-12-27T04:44:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm</id>
+    <title>哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲</title>
+    <updated>2026-12-27T04:37:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊，強調針對組織領導人的打擊，不會削弱巴勒斯坦人的意志。 較早時，以色列國防軍與國家安全總局發表聯合聲明，指以軍在加沙打擊一名哈馬斯高級成員。報道引述以軍一名消息人士說，今次打擊目標是哈馬斯所謂約旦河西岸總部的負責人，該機構負責招募武裝人員，並策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm"/>
+    <summary>巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊...</summary>
+    <published>2026-12-27T04:37:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882954-20261227.htm</id>
     <title>佛羅里達州有住宅發生懷疑兇殺案　4人死亡</title>
-    <updated>2026-12-27T04:28:00+08:00</updated>
+    <updated>2026-12-26T20:28:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。
 </p>]]></content>
@@ -24,7 +46,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm</id>
     <title>強烈季候風信號取消</title>
-    <updated>2026-12-27T03:57:00+08:00</updated>
+    <updated>2026-12-26T19:57:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>天文台在凌晨3時45分，取消強烈季候風信號。
 </p>]]></content>
@@ -107,8 +129,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm</id>
     <title>伊拉克與伊朗外長通話　阿拉格齊稱關注巴格達局勢及事態發展</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 </p>
@@ -121,8 +143,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm</id>
     <title>沙特稱攔截也門胡塞武裝導彈　碎片墜落利雅得導致兩死逾廿傷</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 </p>
@@ -135,8 +157,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm</id>
     <title>截至晚上9時　本港逾110萬人次出入境</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 </p>
@@ -149,8 +171,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm</id>
     <title>俄媒稱約20架美國軍機向佛羅里達州集結</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 </p>
@@ -163,8 +185,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm</id>
     <title>Livi Bank流動應用程式有異常活動　轉數快功能暫停服務</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 </p>
@@ -177,8 +199,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882940-20261226.htm</id>
     <title>城巴座位疑藏大頭針　男乘客報稱被刺傷臀部送院治理</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 </p>
@@ -191,8 +213,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882939-20261226.htm</id>
     <title>伊拉克真主旅證實有成員被捕　要求民眾遠離美國駐巴格達大使館</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 </p>]]></content>
@@ -203,8 +225,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882938-20261226.htm</id>
     <title>寒冷天氣警告生效　明日市區最低氣溫9度左右</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 </p>]]></content>
@@ -215,8 +237,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882937-20261226.htm</id>
     <title>日韓遭受寒流影響　首爾體感溫度低於零下20度</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 </p>
@@ -229,8 +251,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882935-20261226.htm</id>
     <title>9名中國人涉以非法積分於日本唐吉訶德購物被捕</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 </p>
@@ -243,8 +265,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882933-20261226.htm</id>
     <title>漁護署：全日約2150人預約到訪破邊洲段　當中約740人爽約</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 </p>
@@ -836,8 +858,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882872-20261226.htm</id>
     <title>尼日利亞派米慈善活動人踩人最少19死</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882872_1_20261226031431.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882872_1_20261226031431.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>尼日利亞派米慈善活動人踩人最少19死</em>
 </p>
@@ -850,8 +872,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882871-20261226.htm</id>
     <title>冬季風暴續肆虐美國影響節慶活動及出行　約廿萬戶停電集中東岸</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882871_1_20261226032009.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882871_1_20261226032009.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>惡劣天氣打亂美國民眾的出行計劃。（路透社）
 </p>
@@ -864,8 +886,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882870-20261226.htm</id>
     <title>NBA老將迪羅辛據報與金塊商分手方案　勇士及拓荒者或有意羅致</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882870_1_20261226031652.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882870_1_20261226031652.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>迪羅辛今季為金塊上陣26場，均以後備身份出戰。（路透社資料圖片）
 </p>
@@ -878,8 +900,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882869-20261226.htm</id>
     <title>山東魯能與上海中心於乒超總決賽晉級女團決賽</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882869_1_20261226030638.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882869_1_20261226030638.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>山東魯能隊球員蒯曼在單打比賽中回球，最終她以3:0擊敗黃石東楚隊球員的韓菲兒。（新華社）
 </p>
@@ -892,8 +914,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882868-20261226.htm</id>
     <title>法國內政部信息系統遭網攻　司法部門展開調查</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882868_1_20261226025621.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882868_1_20261226025621.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>有關信息系統遭受網絡攻擊，要暫停運作。（法新社資料圖片）
 </p>
@@ -917,8 +939,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882866-20261226.htm</id>
     <title>芬蘭總統指日前被擊落飛行物很可能是攜帶爆炸品俄羅斯巡航導彈</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882866_1_20261226024939.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882866_1_20261226024939.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>斯圖布指事件極其嚴重，而且不尋常。（路透社）
 </p>
@@ -931,8 +953,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882865-20261226.htm</id>
     <title>天文台料明日市區最低氣溫9度左右　新界及高地嚴寒</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882865_1_20261226031150.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882865_1_20261226031150.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 </p>
@@ -1323,30 +1345,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882825-20261225.htm"/>
     <summary>今日是聖誕節，發展局在社交網頁表示，局方與建造業議會在九龍灣的建造業零碳天地合辦「聖誕精靈村」，即日起至下月3日，市民可到場「打卡」，了解建造業工藝與創新科技。 發展局常任秘書長劉俊傑日前聯同建造業議會主席何安誠，以及過百名業界代表及市民參...</summary>
     <published>2026-12-25T13:33:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882824-20261225.htm</id>
-    <title>黃偉綸探訪啟德簡約公屋居民　有住戶分享女兒有更多空間學習</title>
-    <updated>2026-12-25T12:30:34.396358+00:00</updated>
-    <content type="html"><![CDATA[
-<p>財政司副司長兼署理房屋局局長黃偉綸日前探訪啟德世運道簡約公屋的居民，送上聖誕節日祝福。 房局屋在社交網頁表示，黃偉綸先探訪一個三口之家，住戶分享說，以往住劏房只有約100呎，租金4000多元，天花不斷「甩灰」，吃飯被「加料」，下雨還會滲水，出現霉菌，影響7歲女兒的健康。搬入簡約公屋後，租金較便宜，生活環境即時改善，女兒有更多空間成長和學習。 黃偉綸之後探訪一名獨居長者，對方說住在劏房要與其他租客共用廚房和洗手間，現時住在獨立單位，生活環境改善很多，參與社區中心活動亦認識不少街坊，擴闊社交圈子。 另外，黃偉綸視察簡約公屋的設施，包括自助洗衣店、理髮店、閱讀室及超市等。有居民在活動室參與聖誕遊戲，黃偉綸與擔任攤位義工的居民交流，了解他們的日常生活。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882824-20261225.htm"/>
-    <summary>財政司副司長兼署理房屋局局長黃偉綸日前探訪啟德世運道簡約公屋的居民，送上聖誕節日祝福。 房局屋在社交網頁表示，黃偉綸先探訪一個三口之家，住戶分享說，以往住劏房只有約100呎，租金4000多元，天花不斷「甩灰」，吃飯被「加料」，下雨還會滲水，...</summary>
-    <published>2026-12-25T13:31:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882822-20261225.htm</id>
-    <title>聯交所建議將GEM併入主板　分析料流動性不會短期急升</title>
-    <updated>2026-12-25T14:36:51.418967+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882822_1_20261225131641.jpg&q=75"/>
-</p>
-<p>歐振興表示，聯交所建議將GEM併入主板，可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升。（港台圖片）
-</p>
-<p>聯交所建議將GEM併入主板，並在《主板上市規則》新增《第18D章》，繼續為中小企業提供適當監管的專屬上市渠道。現行一般轉板及簡化轉板機制仍然保留。 德勤中國華南區主管合夥人歐振興表示，按18D章上市的股份未符合納入恒生綜合指數及港股通資格，具有增長潛力的中小企若要吸引南向資金、指數基金或機構投資者，「轉章」依然重要。 歐振興指出，今年首11個月GEM逾300間上市公司，總日均成交額1億多元，佔整體港股交投不足0.05%，併入主板可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升，又指出成長型企業可以透過主板第18A及18C章上市，亦可從內地資本市場及私募基金等融資，認為GEM改革是正確一步，但非終點。 他建議以試點形式為合資格18D章股份引入市場莊家，改善買賣差價及市場深度，目標將18D章打造成具有國際特色的成長型企業融資平台，助力企業走向規模化及國際化。 聯交所亦建議為部分符合特定條件的停牌證券，引入有限度交易機制（RTM）。歐振興認為，建議提出專業投資者可買可賣，散戶只能沽出持有的停牌股份，擔心買盤不足或令股價較停牌前大幅折讓，散戶未必願意出售，認為對機制實際成效要有合理期望。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882822-20261225.htm"/>
-    <summary>聯交所建議將GEM併入主板，並在《主板上市規則》新增《第18D章》，繼續為中小企業提供適當監管的專屬上市渠道。現行一般轉板及簡化轉板機制仍然保留。 德勤中國華南區主管合夥人歐振興表示，按18D章上市的股份未符合納入恒生綜合指數及港股通資格，...</summary>
-    <published>2026-12-25T13:16:00+08:00</published>
   </entry>
 </feed>

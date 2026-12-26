@@ -1,3 +1,19 @@
+### 英超侯城主場1:1逼和利物浦
+
+*2026-12-27 04:44*
+
+英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
+
+
+---
+### 哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲
+
+*2026-12-27 04:37*
+
+巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊，強調針對組織領導人的打擊，不會削弱巴勒斯坦人的意志。 較早時，以色列國防軍與國家安全總局發表聯合聲明，指以軍在加沙打擊一名哈馬斯高級成員。報道引述以軍一名消息人士說，今次打擊目標是哈馬斯所謂約旦河西岸總部的負責人，該機構負責招募武裝人員，並策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。
+
+
+---
 ### 佛羅里達州有住宅發生懷疑兇殺案　4人死亡
 
 *2026-12-27 04:28*
@@ -74,7 +90,7 @@
 
 *2026-12-26 22:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=800&ssl=1&quality=75"></div>
 
 阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 
@@ -86,7 +102,7 @@
 
 *2026-12-26 22:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=800&ssl=1&quality=75"></div>
 
 圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 
@@ -98,7 +114,7 @@
 
 *2026-12-26 22:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=800&ssl=1&quality=75"></div>
 
 截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 
@@ -110,7 +126,7 @@
 
 *2026-12-26 22:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=800&ssl=1&quality=75"></div>
 
 日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 
@@ -122,7 +138,7 @@
 
 *2026-12-26 21:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=800&ssl=1&quality=75"></div>
 
 Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 
@@ -134,7 +150,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=800&ssl=1&quality=75"></div>
 
 一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 
@@ -146,7 +162,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=800&ssl=1&quality=75"></div>
 
 伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 
@@ -156,7 +172,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=800&ssl=1&quality=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -166,7 +182,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=800&ssl=1&quality=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -178,7 +194,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=800&ssl=1&quality=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -190,7 +206,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=800&ssl=1&quality=70"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -507,27 +523,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 *2026-12-26 11:31*
 
 朝鮮三池淵市北胞胎山地區的滑雪度假村，日前舉行完工典禮，領袖金正恩與家人出席。 朝中社發布照片，見到金正恩在多名官員陪同下主持剪綵儀式，也見到金正恩的女兒金主愛穿著黑色大衣滑雪。 報道指，這處現代化度假村設有滑雪場、酒店、及商業與公共餐飲設施。 金正恩視察後表示十分滿意，說度假村項目是朝鮮勞動黨建設政策的縮影，也是象徵社會主義文明進步的驕傲之作。 朝中社上月亦曾經公布金正恩視察三池淵市一處旅遊區建設工地的消息，當時亦有公開金主愛滑雪的照片。
-
-
----
-### 有在日港人指小樽積雪厚　有旅行社稱北海道行程未有受風雪影響
-
-*2026-12-26 10:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882893_1_20261226104355.jpg&q=75"></div>
-
-北海道多處大雪，旅行團車輛要慢速行駛。（縱橫遊提供）
-
-日本氣象廳表示，今個冬季最強的一波寒流將會南下，為日本海沿岸的北部及西部地區帶來暴雪。 有在小樽的港人表示，一覺醒來積雪達到60厘米，今早自駕前往滑雪場期間減慢車速至每小時20公里，但仍一度「跣軚」剷上積雪，沿途見到不少交通事故，最終花多一倍時間才由酒店駛至滑雪場。她又說，受大雪影響，滑雪場能見度低，部分上山纜車服務要暫停。 旅行社縱橫遊常務董事袁振寧表示，目前約有20團共數百人在北海道不同地區，整體行程安排沒有受大雪影響，毋須取消景點遊覽，只是旅遊巴要安全駕駛，行車較慢。 東瀛遊集團主席及執行董事禤國全說，有15團在北海道，行程未有受風雪影響。
-
-
----
-### 日本多地周末料將有暴雪　當局強烈建議受影響地區民眾避免外出
-
-*2026-12-26 10:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882892_1_20261226103349.jpg&q=75"></div>
-
-日本傳媒引述氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區。（日本氣象廳網頁截圖）
-
-日本氣象廳表示，今個冬季最強的一波寒流預計將於周末南下，為日本海沿岸的北部及西部地區帶來暴雪，提醒民眾注意。 日本放送協會的畫面見到，北海道札幌清晨下雪，馬路路面被積雪覆蓋，車輛慢速行駛。 報道引述氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區，預計截至星期日上午的24小時內，關西地區降雪量最高達到80厘米、新潟縣60厘米、東北地區50厘米、北海道的降雪量預計亦達到40厘米。 當局提醒民眾留意，惡劣天氣可能導致交通受阻；又說如果樹枝或電線上有積雪，可能導致停電，亦需要防範雪崩風險，強烈建議住在受影響地區的民眾盡量避免外出。

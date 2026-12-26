@@ -116,7 +116,7 @@
 
 *2026-12-23 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222153755-d01043884dee4b24fabebdadd487f731-mobile.png&q=75"></div>
 
@@ -1022,7 +1022,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 韓國1980年的光州民主化運動，讓光州雙年展長期以來與歷史與社會議題產生連結，但2026年的策展並未從政治控訴或創傷出發，而是將「改變」的宏大敘事，拉回微觀分子、肉身感受與「呼吸」一般的日常。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215213449-0dc72b924affdc45afb4029d0318c925-mobile.jpg&q=75"></div><p align="center"><em>Goldin+Senneby，〈松脂池〉（Resin Pond），2026年。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 
@@ -2240,7 +2240,7 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 *2026-12-12 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261207010617-bc1bfa88e3f692ac3d1fa70ab1ea6236-mobile.jpg&q=75"></div><p align="center"><em>單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）</em></p>
 
@@ -2284,7 +2284,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 在尚未建立族語書寫系統、也沒有電子設備協助記錄的年代，賽夏族人仰賴口耳相傳與百年來的身體實踐，將paSta'ay的文化意涵傳承至今。在世代交替之際，青壯輩也努力在長輩的叮囑與指導下，摸索一條自己能穩穩踏上的路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210105734-f8d8d18d9b61d4333ae7503a3cdd5119-mobile.jpg&q=75"></div><p align="center"><em>芒草在賽夏族paSta'ay（矮靈祭）中具重要的象徵意涵，據部落耆老描述，此為賽夏族人與矮靈之間的信物。（攝影／謝佩穎）</em></p>
 
@@ -2358,7 +2358,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 拆開相機，破壞感光元件，把底片放進食物裡燉煮與發酵，讓葉片承接人的面容，也讓河流與微生物在影像中留下痕跡。這些不僅是為了證明影像能多奇異，更是提醒觀者：影像不只是被取得的結果，也可以是一段仍在發生的過程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111111937-2a92eda24aa1b1e5c44b636ceac47ad4-mobile.jpg&q=75"></div><p align="center"><em>阿根廷藝術家Kümei Kirschmann的《Family Glitch》系列作品局部。透過在掃描家庭老照片時刻意移動影像，產生錯位、扭曲與色彩分離的效果，探索家庭記憶在保存與重新觀看過程中的變化。（攝影／鄭宇辰）</em></p>
 
@@ -2516,7 +2516,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 「每一案都有故事，『無人來拜』還是會『毋甘』。我是佛教徒，平常就順便幫往生者唸經；如果剛好有法會，我會去寫個牌位，多給往生者一道祝福。既然要做，就要做好一點，視為家中長輩過世，幫他入土為安。畢竟有緣碰到了嘛。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
 
 5年來，「有名無主」案從2020年74件攀升至2025年730件。這些往生者可能經過3天、1個月才被發現，人生最後一哩路，即便有親屬，但卻無人認領遺體。
 

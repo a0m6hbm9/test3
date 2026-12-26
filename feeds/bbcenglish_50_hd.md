@@ -88,15 +88,15 @@ The Scottish Fire and Rescue Service responded to an alert at the BAE Systems ya
 ---
 ### Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
 
-*2026-12-26 18:18*
+*2026-12-26 20:45*
 
-The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.
+The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.
 
 
 ---
 ### Heavy rain and strong winds sweep in on Boxing Day
 
-*2026-12-26 17:46*
+*2026-12-26 20:38*
 
 After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.
 

@@ -1,3 +1,19 @@
+### 英超侯城主場1:1逼和利物浦
+
+*2026-12-27 04:44*
+
+英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
+
+
+---
+### 哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲
+
+*2026-12-27 04:37*
+
+巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊，強調針對組織領導人的打擊，不會削弱巴勒斯坦人的意志。 較早時，以色列國防軍與國家安全總局發表聯合聲明，指以軍在加沙打擊一名哈馬斯高級成員。報道引述以軍一名消息人士說，今次打擊目標是哈馬斯所謂約旦河西岸總部的負責人，該機構負責招募武裝人員，並策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。
+
+
+---
 ### 佛羅里達州有住宅發生懷疑兇殺案　4人死亡
 
 *2026-12-27 04:28*
@@ -74,7 +90,7 @@
 
 *2026-12-26 22:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=1200&ssl=1&quality=75"></div>
 
 阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 
@@ -86,7 +102,7 @@
 
 *2026-12-26 22:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=1200&ssl=1&quality=75"></div>
 
 圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 
@@ -98,7 +114,7 @@
 
 *2026-12-26 22:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=1200&ssl=1&quality=75"></div>
 
 截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 
@@ -110,7 +126,7 @@
 
 *2026-12-26 22:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=1200&ssl=1&quality=75"></div>
 
 日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 
@@ -122,7 +138,7 @@
 
 *2026-12-26 21:55*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=1200&ssl=1&quality=75"></div>
 
 Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 
@@ -134,7 +150,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=1200&ssl=1&quality=75"></div>
 
 一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 
@@ -146,7 +162,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=1200&ssl=1&quality=75"></div>
 
 伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 
@@ -156,7 +172,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=1200&ssl=1&quality=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -166,7 +182,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=1200&ssl=1&quality=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -178,7 +194,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -190,7 +206,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=1200&ssl=1&quality=75"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -670,7 +686,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 03:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882872_1_20261226031431.jpg&q=75"></div><p align="center"><em>尼日利亞派米慈善活動人踩人最少19死</em></p>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882872_1_20261226031431.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼日利亞派米慈善活動人踩人最少19死</em></p>
 
 尼日利亞發生人踩人事故，最少19人死亡，12人受傷。 克羅斯河州警方發言人在當地星期五表示，該州首府卡拉巴爾市當日舉行一場聖誕慈善活動，向民眾發放大米等物資，由於參與人數超過預期，民眾領取物資時互相踐踏，警方已派人到事發地區控制局勢。
 
@@ -680,7 +696,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 02:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882871_1_20261226032009.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882871_1_20261226032009.jpg?w=1200&ssl=1&quality=75"></div>
 
 惡劣天氣打亂美國民眾的出行計劃。（路透社）
 
@@ -692,7 +708,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 01:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882870_1_20261226031652.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882870_1_20261226031652.jpg?w=1200&ssl=1&quality=75"></div>
 
 迪羅辛今季為金塊上陣26場，均以後備身份出戰。（路透社資料圖片）
 
@@ -704,7 +720,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 01:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882869_1_20261226030638.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882869_1_20261226030638.jpg?w=1200&ssl=1&quality=75"></div>
 
 山東魯能隊球員蒯曼在單打比賽中回球，最終她以3:0擊敗黃石東楚隊球員的韓菲兒。（新華社）
 
@@ -716,7 +732,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882868_1_20261226025621.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882868_1_20261226025621.jpg?w=1200&ssl=1&quality=75"></div>
 
 有關信息系統遭受網絡攻擊，要暫停運作。（法新社資料圖片）
 
@@ -736,7 +752,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882866_1_20261226024939.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882866_1_20261226024939.jpg?w=1200&ssl=1&quality=75"></div>
 
 斯圖布指事件極其嚴重，而且不尋常。（路透社）
 
@@ -748,7 +764,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:16*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882865_1_20261226031150.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882865_1_20261226031150.jpg?w=1200&ssl=1&quality=75"></div>
 
 天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 
@@ -1065,23 +1081,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 發展局與建造業議會在九龍灣的建造業零碳天地合辦「聖誕精靈村」，即日起至下月3日，市民可到場「打卡」。（發展局社交網站圖片）
 
 今日是聖誕節，發展局在社交網頁表示，局方與建造業議會在九龍灣的建造業零碳天地合辦「聖誕精靈村」，即日起至下月3日，市民可到場「打卡」，了解建造業工藝與創新科技。 發展局常任秘書長劉俊傑日前聯同建造業議會主席何安誠，以及過百名業界代表及市民參觀「聖誕精靈村」。劉俊傑表示，香港建造業團隊有如為城市創造奇蹟的「精靈」，為市民搭建日常住房及各項大型基建工程。舉辦「聖誕精靈村」是希望將建造業的專業與工藝，在下一代的心中播下建造業的種子。
-
-
----
-### 黃偉綸探訪啟德簡約公屋居民　有住戶分享女兒有更多空間學習
-
-*2026-12-25 13:31*
-
-財政司副司長兼署理房屋局局長黃偉綸日前探訪啟德世運道簡約公屋的居民，送上聖誕節日祝福。 房局屋在社交網頁表示，黃偉綸先探訪一個三口之家，住戶分享說，以往住劏房只有約100呎，租金4000多元，天花不斷「甩灰」，吃飯被「加料」，下雨還會滲水，出現霉菌，影響7歲女兒的健康。搬入簡約公屋後，租金較便宜，生活環境即時改善，女兒有更多空間成長和學習。 黃偉綸之後探訪一名獨居長者，對方說住在劏房要與其他租客共用廚房和洗手間，現時住在獨立單位，生活環境改善很多，參與社區中心活動亦認識不少街坊，擴闊社交圈子。 另外，黃偉綸視察簡約公屋的設施，包括自助洗衣店、理髮店、閱讀室及超市等。有居民在活動室參與聖誕遊戲，黃偉綸與擔任攤位義工的居民交流，了解他們的日常生活。
-
-
----
-### 聯交所建議將GEM併入主板　分析料流動性不會短期急升
-
-*2026-12-25 13:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882822_1_20261225131641.jpg&q=75"></div>
-
-歐振興表示，聯交所建議將GEM併入主板，可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升。（港台圖片）
-
-聯交所建議將GEM併入主板，並在《主板上市規則》新增《第18D章》，繼續為中小企業提供適當監管的專屬上市渠道。現行一般轉板及簡化轉板機制仍然保留。 德勤中國華南區主管合夥人歐振興表示，按18D章上市的股份未符合納入恒生綜合指數及港股通資格，具有增長潛力的中小企若要吸引南向資金、指數基金或機構投資者，「轉章」依然重要。 歐振興指出，今年首11個月GEM逾300間上市公司，總日均成交額1億多元，佔整體港股交投不足0.05%，併入主板可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升，又指出成長型企業可以透過主板第18A及18C章上市，亦可從內地資本市場及私募基金等融資，認為GEM改革是正確一步，但非終點。 他建議以試點形式為合資格18D章股份引入市場莊家，改善買賣差價及市場深度，目標將18D章打造成具有國際特色的成長型企業融資平台，助力企業走向規模化及國際化。 聯交所亦建議為部分符合特定條件的停牌證券，引入有限度交易機制（RTM）。歐振興認為，建議提出專業投資者可買可賣，散戶只能沽出持有的停牌股份，擔心買盤不足或令股價較停牌前大幅折讓，散戶未必願意出售，認為對機制實際成效要有合理期望。

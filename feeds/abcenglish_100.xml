@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T20:13:06+00:00</updated>
+  <updated>2026-12-26T20:34:58+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624</id>
+    <title>Defending line honours champ leads Sydney Hobart fleet</title>
+    <updated>2026-12-26T20:34:58+00:00</updated>
+    <author>
+      <name>Adam Langenberg</name>
+    </author>
+    <content type="html"><![CDATA[<p>Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624"/>
+    <summary>Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.</summary>
+    <category term="Sailing"/>
+    <published>2026-12-26T20:34:58+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308</id>
     <title>Upcycling to slow down at tree changer's South Gippsland farm</title>
@@ -55,15 +69,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628</id>
-    <title>El Niño may increase shark attack risk in NSW, marine ecologist says</title>
+    <title>Shark drone surveillance technology 'refined' as swimmers urged to stay safe</title>
     <updated>2026-12-26T19:48:05+00:00</updated>
     <author>
       <name>Danuta Kozaki</name>
     </author>
-    <content type="html"><![CDATA[<p>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, the professor says, as authorities urge beachgoers to take safety precautions.
+    <content type="html"><![CDATA[<p>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628"/>
-    <summary>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, the professor says, as authorities urge beachgoers to take safety precautions.</summary>
+    <summary>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.</summary>
     <category term="Shark Attacks"/>
     <category term="El Niño"/>
     <category term="Climate Change"/>
@@ -364,16 +378,5 @@
     <summary>Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.</summary>
     <category term="Sailing"/>
     <published>2026-12-26T05:32:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854</id>
-    <title>SA Police investigate death in custody in Adelaide's west</title>
-    <updated>2026-12-26T04:58:58+00:00</updated>
-    <content type="html"><![CDATA[<p>South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854"/>
-    <summary>South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.</summary>
-    <category term="Police"/>
-    <published>2026-12-26T04:58:58+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,13 @@
+### Defending line honours champ leads Sydney Hobart fleet
+
+*2026-12-26 20:34｜Adam Langenberg*
+
+Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.
+
+標籤：Sailing
+
+
+---
 ### Upcycling to slow down at tree changer's South Gippsland farm
 
 *2026-12-26 20:13｜Rachael Lucas*
@@ -28,11 +38,11 @@ The contract for Hobart’s new $1.25 billion stadium has been published online,
 
 
 ---
-### El Niño may increase shark attack risk in NSW, marine ecologist says
+### Shark drone surveillance technology 'refined' as swimmers urged to stay safe
 
 *2026-12-26 19:48｜Danuta Kozaki*
 
-There is no evidence of an increase in overall shark numbers, but their behaviour has changed, the professor says, as authorities urge beachgoers to take safety precautions.
+There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.
 
 標籤：Shark Attacks、El Niño、Climate Change
 
@@ -235,13 +245,3 @@ Appliance company Electrolux Group says malicious code designed to steal custome
 Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.
 
 標籤：Sailing
-
-
----
-### SA Police investigate death in custody in Adelaide's west
-
-*2026-12-26 04:58*
-
-South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.
-
-標籤：Police

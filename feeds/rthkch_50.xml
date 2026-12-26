@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-27T04:28:00+08:00</updated>
+  <updated>2026-12-27T04:44:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,31 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882956-20261227.htm</id>
+    <title>英超侯城主場1:1逼和利物浦</title>
+    <updated>2026-12-27T04:44:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882956-20261227.htm"/>
+    <summary>英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥亞里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。 編輯：羅宇光</summary>
+    <published>2026-12-27T04:44:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm</id>
+    <title>哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲</title>
+    <updated>2026-12-27T04:37:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊，強調針對組織領導人的打擊，不會削弱巴勒斯坦人的意志。 較早時，以色列國防軍與國家安全總局發表聯合聲明，指以軍在加沙打擊一名哈馬斯高級成員。報道引述以軍一名消息人士說，今次打擊目標是哈馬斯所謂約旦河西岸總部的負責人，該機構負責招募武裝人員，並策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm"/>
+    <summary>巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊...</summary>
+    <published>2026-12-27T04:37:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882954-20261227.htm</id>
     <title>佛羅里達州有住宅發生懷疑兇殺案　4人死亡</title>
-    <updated>2026-12-27T04:28:00+08:00</updated>
+    <updated>2026-12-26T20:28:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。
 </p>]]></content>
@@ -24,7 +46,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm</id>
     <title>強烈季候風信號取消</title>
-    <updated>2026-12-27T03:57:00+08:00</updated>
+    <updated>2026-12-26T19:57:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>天文台在凌晨3時45分，取消強烈季候風信號。
 </p>]]></content>
@@ -107,8 +129,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882947-20261226.htm</id>
     <title>伊拉克與伊朗外長通話　阿拉格齊稱關注巴格達局勢及事態發展</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 </p>
@@ -121,8 +143,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882946-20261226.htm</id>
     <title>沙特稱攔截也門胡塞武裝導彈　碎片墜落利雅得導致兩死逾廿傷</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 </p>
@@ -135,8 +157,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882945-20261226.htm</id>
     <title>截至晚上9時　本港逾110萬人次出入境</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 </p>
@@ -149,8 +171,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882944-20261226.htm</id>
     <title>俄媒稱約20架美國軍機向佛羅里達州集結</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 </p>
@@ -163,8 +185,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm</id>
     <title>Livi Bank流動應用程式有異常活動　轉數快功能暫停服務</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 </p>
@@ -177,8 +199,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882940-20261226.htm</id>
     <title>城巴座位疑藏大頭針　男乘客報稱被刺傷臀部送院治理</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 </p>
@@ -191,8 +213,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882939-20261226.htm</id>
     <title>伊拉克真主旅證實有成員被捕　要求民眾遠離美國駐巴格達大使館</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 </p>]]></content>
@@ -203,8 +225,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882938-20261226.htm</id>
     <title>寒冷天氣警告生效　明日市區最低氣溫9度左右</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 </p>]]></content>
@@ -215,8 +237,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882937-20261226.htm</id>
     <title>日韓遭受寒流影響　首爾體感溫度低於零下20度</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 </p>
@@ -229,8 +251,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882935-20261226.htm</id>
     <title>9名中國人涉以非法積分於日本唐吉訶德購物被捕</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 </p>
@@ -243,8 +265,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882933-20261226.htm</id>
     <title>漁護署：全日約2150人預約到訪破邊洲段　當中約740人爽約</title>
-    <updated>2026-12-26T20:36:04.746454+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"/>
+    <updated>2026-12-26T20:53:39.964553+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=800&ssl=1&quality=70"/>
 </p>
 <p>漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 </p>
@@ -644,33 +666,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882894-20261226.htm"/>
     <summary>朝鮮三池淵市北胞胎山地區的滑雪度假村，日前舉行完工典禮，領袖金正恩與家人出席。 朝中社發布照片，見到金正恩在多名官員陪同下主持剪綵儀式，也見到金正恩的女兒金主愛穿著黑色大衣滑雪。 報道指，這處現代化度假村設有滑雪場、酒店、及商業與公共餐飲設...</summary>
     <published>2026-12-26T11:31:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882893-20261226.htm</id>
-    <title>有在日港人指小樽積雪厚　有旅行社稱北海道行程未有受風雪影響</title>
-    <updated>2026-12-26T07:23:48.141134+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882893_1_20261226104355.jpg&q=75"/>
-</p>
-<p>北海道多處大雪，旅行團車輛要慢速行駛。（縱橫遊提供）
-</p>
-<p>日本氣象廳表示，今個冬季最強的一波寒流將會南下，為日本海沿岸的北部及西部地區帶來暴雪。 有在小樽的港人表示，一覺醒來積雪達到60厘米，今早自駕前往滑雪場期間減慢車速至每小時20公里，但仍一度「跣軚」剷上積雪，沿途見到不少交通事故，最終花多一倍時間才由酒店駛至滑雪場。她又說，受大雪影響，滑雪場能見度低，部分上山纜車服務要暫停。 旅行社縱橫遊常務董事袁振寧表示，目前約有20團共數百人在北海道不同地區，整體行程安排沒有受大雪影響，毋須取消景點遊覽，只是旅遊巴要安全駕駛，行車較慢。 東瀛遊集團主席及執行董事禤國全說，有15團在北海道，行程未有受風雪影響。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882893-20261226.htm"/>
-    <summary>日本氣象廳表示，今個冬季最強的一波寒流將會南下，為日本海沿岸的北部及西部地區帶來暴雪。 有在小樽的港人表示，一覺醒來積雪達到60厘米，今早自駕前往滑雪場期間減慢車速至每小時20公里，但仍一度「跣軚」剷上積雪，沿途見到不少交通事故，最終花多一...</summary>
-    <published>2026-12-26T10:43:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882892-20261226.htm</id>
-    <title>日本多地周末料將有暴雪　當局強烈建議受影響地區民眾避免外出</title>
-    <updated>2026-12-26T02:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882892_1_20261226103349.jpg&q=75"/>
-</p>
-<p>日本傳媒引述氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區。（日本氣象廳網頁截圖）
-</p>
-<p>日本氣象廳表示，今個冬季最強的一波寒流預計將於周末南下，為日本海沿岸的北部及西部地區帶來暴雪，提醒民眾注意。 日本放送協會的畫面見到，北海道札幌清晨下雪，馬路路面被積雪覆蓋，車輛慢速行駛。 報道引述氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區，預計截至星期日上午的24小時內，關西地區降雪量最高達到80厘米、新潟縣60厘米、東北地區50厘米、北海道的降雪量預計亦達到40厘米。 當局提醒民眾留意，惡劣天氣可能導致交通受阻；又說如果樹枝或電線上有積雪，可能導致停電，亦需要防範雪崩風險，強烈建議住在受影響地區的民眾盡量避免外出。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882892-20261226.htm"/>
-    <summary>日本氣象廳表示，今個冬季最強的一波寒流預計將於周末南下，為日本海沿岸的北部及西部地區帶來暴雪，提醒民眾注意。 日本放送協會的畫面見到，北海道札幌清晨下雪，馬路路面被積雪覆蓋，車輛慢速行駛。 報道引述氣象廳表示，這一輪暴雪的影響範圍，集中在日...</summary>
-    <published>2026-12-26T10:33:00+08:00</published>
   </entry>
 </feed>
