@@ -1,3 +1,13 @@
+### Syrian mother and toddler daughter deported from Germany
+
+*2026-12-26 20:30*
+
+A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.
+
+標籤：News
+
+
+---
 ### Nigeria: At least 20 women killed in second Christmas stampede
 
 *2026-12-26 19:00*
@@ -185,16 +195,6 @@ Torrential rains have triggered floods and landslides in the Latin American coun
 Police are investigating whether the deadly gathering in Nigeria's Cross River State, an alleged food drive, was planned or the product of misinformation.
 
 標籤：News
-
-
----
-### Saudi pop music is thriving — but for the right reasons?
-
-*2026-12-25 18:30*
-
-As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?
-
-標籤：World
 
 
 ---

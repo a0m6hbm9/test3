@@ -1082,15 +1082,39 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 ---
 ### 12月25日越南证券市场数据一览 【图表新闻】
 
-*2026-12-25 20:30｜更新：2026-12-26 06:05｜Nhan Dan Online*
+*2026-12-25 20:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgqcObyRn3RQq1ZR_5EWDtTbkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
+类别
 
-2026年12月25日星期五 20:30
+2026年12月26日周六 15:38 Nhan Dan Online
+
+* 视频
 
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
 
-標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
+2026年12月25日星期五 08:30
+
+; "Facebook"); "Twitter"); "Print")
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/eQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w/chung-khoan-20-7.png.avif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdBycA6J4VEl4vKU_23-lzU6Iv9TjSRloUnOg_jhFW0hdAR/2010.png.avif?w=1200&ssl=1&quality=75"></div>
+
+最多点击
+
+滚动新闻
+
+10/12/2026 07:22 2026年12月10日越南证券市场数据一览 【图表新闻】
+
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
+
+09/12/2026 03:37 12月9日越南证券市场数据一览 【图表新闻】
+
+08/12/2026 21:02 越南外汇和黄金市场的相关信息【图表新闻】
+
+08/12/2026 11:17 12月8日越南证券市场数据一览 【图表新闻】
+
+08/12/2026 01:52 ESG标准化——提升上市企业竞争力
 
 
 ---

@@ -1,3 +1,19 @@
+### 佛羅里達州有住宅發生懷疑兇殺案　4人死亡
+
+*2026-12-27 04:28*
+
+美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。
+
+
+---
+### 強烈季候風信號取消
+
+*2026-12-27 03:57*
+
+天文台在凌晨3時45分，取消強烈季候風信號。
+
+
+---
 ### 美當局據報要求往邁阿密地區及周邊機場國際航班沿指定航線飛行
 
 *2026-12-27 03:28*
@@ -16,7 +32,7 @@
 
 <div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882951_1_20261227023228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新特蘭球員慶祝入球。（路透社）</em></p>
 
-英超比賽，新特蘭作客兩球淨勝愛華頓。 安古路在41分鐘協助客軍領先一球完上半場，隊友沙迪基在70分鐘射成2:0，。比分維持至完場。 白禮頓亦作客取勝，4:0大破富咸。 軒素活在開波後6分鐘就為客軍先拔頭籌，他在50分鐘個人再下一城。隊友高斯杜拉斯在7分鐘之後，將分差擴大到三球。艾耶利在90分鐘埋齋。 熱刺主場一球小勝般尼茅夫，占士麥迪臣在上半場12分鐘，一箭定江山。葉士域治主場與賓福特互交白卷。阿士東維拉主場2:0擊敗列斯聯。
+英超比賽，新特蘭作客兩球淨勝愛華頓。 安古路在41分鐘協助客軍領先一球完上半場，隊友沙迪基在70分鐘射成2:0，比分維持至完場。 白禮頓亦作客取勝，4:0大破富咸。 軒素活在開波後6分鐘就為客軍先拔頭籌，他在50分鐘個人再下一城。隊友高斯杜拉斯在7分鐘之後，將分差擴大到三球。艾耶利在90分鐘埋齋。 熱刺主場一球小勝般尼茅夫，占士麥迪臣在上半場12分鐘，一箭定江山。葉士域治主場與賓福特互交白卷。阿士東維拉主場2:0擊敗列斯聯。
 
 
 ---
@@ -58,7 +74,7 @@
 
 *2026-12-26 22:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"></div>
 
 阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 
@@ -70,7 +86,7 @@
 
 *2026-12-26 22:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"></div>
 
 圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 
@@ -82,7 +98,7 @@
 
 *2026-12-26 22:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"></div>
 
 截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 
@@ -94,7 +110,7 @@
 
 *2026-12-26 22:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"></div>
 
 日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 
@@ -106,7 +122,7 @@
 
 *2026-12-26 21:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
 
 Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 
@@ -118,7 +134,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:40*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
 
 一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 
@@ -130,7 +146,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
 
 伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 
@@ -140,7 +156,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -150,7 +166,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -162,7 +178,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -174,7 +190,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -654,7 +670,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 03:14*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882872_1_20261226031431.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼日利亞派米慈善活動人踩人最少19死</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882872_1_20261226031431.jpg&q=75"></div><p align="center"><em>尼日利亞派米慈善活動人踩人最少19死</em></p>
 
 尼日利亞發生人踩人事故，最少19人死亡，12人受傷。 克羅斯河州警方發言人在當地星期五表示，該州首府卡拉巴爾市當日舉行一場聖誕慈善活動，向民眾發放大米等物資，由於參與人數超過預期，民眾領取物資時互相踐踏，警方已派人到事發地區控制局勢。
 
@@ -664,7 +680,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 02:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882871_1_20261226032009.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882871_1_20261226032009.jpg&q=75"></div>
 
 惡劣天氣打亂美國民眾的出行計劃。（路透社）
 
@@ -676,7 +692,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 01:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882870_1_20261226031652.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882870_1_20261226031652.jpg&q=75"></div>
 
 迪羅辛今季為金塊上陣26場，均以後備身份出戰。（路透社資料圖片）
 
@@ -688,7 +704,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 01:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882869_1_20261226030638.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882869_1_20261226030638.jpg&q=75"></div>
 
 山東魯能隊球員蒯曼在單打比賽中回球，最終她以3:0擊敗黃石東楚隊球員的韓菲兒。（新華社）
 
@@ -700,7 +716,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:45*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882868_1_20261226025621.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882868_1_20261226025621.jpg&q=75"></div>
 
 有關信息系統遭受網絡攻擊，要暫停運作。（法新社資料圖片）
 
@@ -720,7 +736,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882866_1_20261226024939.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882866_1_20261226024939.jpg&q=75"></div>
 
 斯圖布指事件極其嚴重，而且不尋常。（路透社）
 
@@ -732,7 +748,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882865_1_20261226031150.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882865_1_20261226031150.jpg&q=75"></div>
 
 天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 
@@ -1069,27 +1085,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 歐振興表示，聯交所建議將GEM併入主板，可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升。（港台圖片）
 
 聯交所建議將GEM併入主板，並在《主板上市規則》新增《第18D章》，繼續為中小企業提供適當監管的專屬上市渠道。現行一般轉板及簡化轉板機制仍然保留。 德勤中國華南區主管合夥人歐振興表示，按18D章上市的股份未符合納入恒生綜合指數及港股通資格，具有增長潛力的中小企若要吸引南向資金、指數基金或機構投資者，「轉章」依然重要。 歐振興指出，今年首11個月GEM逾300間上市公司，總日均成交額1億多元，佔整體港股交投不足0.05%，併入主板可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升，又指出成長型企業可以透過主板第18A及18C章上市，亦可從內地資本市場及私募基金等融資，認為GEM改革是正確一步，但非終點。 他建議以試點形式為合資格18D章股份引入市場莊家，改善買賣差價及市場深度，目標將18D章打造成具有國際特色的成長型企業融資平台，助力企業走向規模化及國際化。 聯交所亦建議為部分符合特定條件的停牌證券，引入有限度交易機制（RTM）。歐振興認為，建議提出專業投資者可買可賣，散戶只能沽出持有的停牌股份，擔心買盤不足或令股價較停牌前大幅折讓，散戶未必願意出售，認為對機制實際成效要有合理期望。
-
-
----
-### 古巴國家主席：美國軍事威脅持續　古巴必須保持戰備狀態
-
-*2026-12-25 12:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882821_1_20261225125409.jpg&q=75"></div>
-
-迪亞斯卡內爾說，美國的軍事威脅持續，因此古巴必須不斷完善國防工作，保持戰備狀態。（路透社資料圖片）
-
-美國總統特朗普說，將於未來幾星期決定是否對古巴採取軍事行動。 特朗普接受訪問時，被問到美國軍事介入古巴的可能性，他說目前無法評估，美方亦不清楚古巴是否正在製造武器，但未來幾星期內就會知道，強調不允許古巴擁有任何可能對美國構成威脅的軍事力量。 至於如果美國對古巴採取軍事行動，會否促使古巴領導層更迭，特朗普說，這個議題無人能夠預知。 古巴國家主席迪亞斯卡內爾，視察首都哈瓦那一處國防區時就說，美國的軍事威脅持續，因此古巴必須不斷完善國防工作，保持戰備狀態。
-
-
----
-### 海關於美國進口報稱兒童玩具包裹檢獲6隻懷疑瀕危活龜
-
-*2026-12-25 12:53*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882820_1_20261225130916.jpg&q=75"></div>
-
-海關檢獲的懷疑受管制屬瀕危物種的活龜。（政府新聞處）
-
-海關昨日在機場檢獲6隻懷疑受管制屬瀕危物種的活龜，估計市值共約3000元。 海關人員透過風險評估，檢查一個由美國進口至香港，報稱載有兒童玩具的包裹。經檢查後，於包裹中發現該批懷疑受管制屬瀕危物種的活龜。 案件已轉交漁護署跟進。

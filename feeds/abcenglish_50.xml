@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T19:48:31+00:00</updated>
+  <updated>2026-12-26T20:13:06+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308</id>
+    <title>Upcycling to slow down at tree changer's South Gippsland farm</title>
+    <updated>2026-12-26T20:13:06+00:00</updated>
+    <author>
+      <name>Rachael Lucas</name>
+    </author>
+    <content type="html"><![CDATA[<p>Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308"/>
+    <summary>Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.</summary>
+    <category term="Nursery and Flower Production"/>
+    <category term="Sustainable and Alternative Farming"/>
+    <category term="Sustainable Living"/>
+    <published>2026-12-26T20:13:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656</id>
+    <title>English import takes screamer to help Stars in Boxing Day BBL upset</title>
+    <updated>2026-12-26T20:09:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656"/>
+    <summary>Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-26T20:09:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838</id>
     <title>Hobart stadium contract posted online, but 1,000 pages blacked out</title>
@@ -347,35 +375,5 @@
     <summary>South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.</summary>
     <category term="Police"/>
     <published>2026-12-26T04:58:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146</id>
-    <title>Hitting the road or grabbing a flight this summer break? Here's what to expect</title>
-    <updated>2026-12-26T04:39:00+00:00</updated>
-    <author>
-      <name>Georgie Hewson and Fergus Gregg</name>
-    </author>
-    <content type="html"><![CDATA[<p>Where to fill up and what to know about flights if you're heading on holiday this week.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146"/>
-    <summary>Where to fill up and what to know about flights if you're heading on holiday this week.</summary>
-    <category term="Travel and Tourism"/>
-    <category term="Air Transport Industry"/>
-    <category term="Petrol Prices"/>
-    <published>2026-12-26T04:39:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940</id>
-    <title>Object shot down likely a Russian cruise missile, Finland says</title>
-    <updated>2026-12-26T04:35:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940"/>
-    <summary>Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.</summary>
-    <category term="World Politics"/>
-    <category term="Defence and National Security"/>
-    <category term="Defence Forces"/>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-26T04:35:16+00:00</published>
   </entry>
 </feed>

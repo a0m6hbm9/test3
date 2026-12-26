@@ -1,3 +1,23 @@
+### Upcycling to slow down at tree changer's South Gippsland farm
+
+*2026-12-26 20:13｜Rachael Lucas*
+
+Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.
+
+標籤：Nursery and Flower Production、Sustainable and Alternative Farming、Sustainable Living
+
+
+---
+### English import takes screamer to help Stars in Boxing Day BBL upset
+
+*2026-12-26 20:09*
+
+Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.
+
+標籤：Cricket、Sport
+
+
+---
 ### Hobart stadium contract posted online, but 1,000 pages blacked out
 
 *2026-12-26 19:48｜Jano Gibson*
@@ -225,23 +245,3 @@ Organisers cancelled the race earlier today, but have since decided to run it al
 South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.
 
 標籤：Police
-
-
----
-### Hitting the road or grabbing a flight this summer break? Here's what to expect
-
-*2026-12-26 04:39｜Georgie Hewson and Fergus Gregg*
-
-Where to fill up and what to know about flights if you're heading on holiday this week.
-
-標籤：Travel and Tourism、Air Transport Industry、Petrol Prices
-
-
----
-### Object shot down likely a Russian cruise missile, Finland says
-
-*2026-12-26 04:35*
-
-Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
-
-標籤：World Politics、Defence and National Security、Defence Forces、Unrest, Conflict and War
