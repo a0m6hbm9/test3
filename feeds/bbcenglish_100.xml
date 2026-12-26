@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T07:54:39+00:00</updated>
+  <updated>2026-12-26T08:53:15+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,6 +41,16 @@
     <published>2026-12-25T21:01:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c35yydj582kvo</id>
+    <title>Man arrested on suspicion of Christmas Day murder</title>
+    <updated>2026-12-26T08:08:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c35yydj582kvo"/>
+    <summary>The woman was pronounced dead at the scene and a 59-year-old man is being questioned.</summary>
+    <published>2026-12-26T08:08:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo</id>
     <title>Japan's defence minister admits communication failures in soldier's death</title>
     <updated>2026-12-26T05:10:00+00:00</updated>
@@ -51,24 +61,14 @@
     <published>2026-12-26T05:10:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cklyyvr00yvpo</id>
-    <title>Rescuers search for survivors after deadly Ecuador landslides</title>
-    <updated>2026-12-26T03:50:18+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
+    <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
+    <title>Watch: Thousands gather on beaches for Christmas Day swims</title>
+    <updated>2026-12-26T08:09:46+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
-    <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
-    <published>2026-12-26T03:50:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
-    <title>Harry Potter fans and critics give their verdicts on new TV show</title>
-    <updated>2026-12-25T17:42:42+00:00</updated>
-    <content type="html"><![CDATA[<p>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6dj1vp210eeo"/>
-    <summary>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.</summary>
-    <published>2026-12-25T17:42:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cmz77qnp82rdo"/>
+    <summary>More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.</summary>
+    <published>2026-12-26T08:09:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
@@ -79,6 +79,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmgll2pn877eo"/>
     <summary>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.</summary>
     <published>2026-12-26T00:00:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
+    <title>Harry Potter fans and critics give their verdicts on new TV show</title>
+    <updated>2026-12-25T17:42:42+00:00</updated>
+    <content type="html"><![CDATA[<p>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6dj1vp210eeo"/>
+    <summary>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.</summary>
+    <published>2026-12-25T17:42:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq4ggljrrd01o</id>
@@ -111,6 +121,16 @@
     <published>2026-12-26T00:00:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo</id>
+    <title>From backstabbing to books - Rachel Duffy a year on from Traitors win</title>
+    <updated>2026-12-26T07:43:55+00:00</updated>
+    <content type="html"><![CDATA[<p>The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo"/>
+    <summary>The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".</summary>
+    <published>2026-12-26T07:43:55+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqz00rxr929lo</id>
     <title>Al Jazeera network banned from operating in Pakistan</title>
     <updated>2026-12-26T07:05:51+00:00</updated>
@@ -131,14 +151,24 @@
     <published>2026-12-25T15:33:54+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmy5530nvexxo</id>
-    <title>At least 14 elderly killed in retirement home fire in southern Brazil</title>
-    <updated>2026-12-26T05:23:39+00:00</updated>
-    <content type="html"><![CDATA[<p>A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.
+    <id>https://www.bbc.co.uk/news/videos/cklyyvr00yvpo</id>
+    <title>Rescuers search for survivors after deadly Ecuador landslides</title>
+    <updated>2026-12-26T03:50:18+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmy5530nvexxo"/>
-    <summary>A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.</summary>
-    <published>2026-12-26T05:23:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
+    <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
+    <published>2026-12-26T03:50:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>
+    <title>Boko Haram kills 56 Chad soldiers near Niger border, army says</title>
+    <updated>2026-12-26T08:34:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"/>
+    <summary>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.</summary>
+    <published>2026-12-26T08:34:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe88n01xpn5o</id>
@@ -161,16 +191,6 @@
     <published>2026-12-26T00:07:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
-    <title>US storms leave thousands without power and travel disrupted on Christmas Day</title>
-    <updated>2026-12-25T21:15:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
-    <summary>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.</summary>
-    <published>2026-12-25T21:15:05+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3rrr5gdreveo</id>
     <title>German voice actors fear being dubbed out of existence by AI</title>
     <updated>2026-12-26T00:15:05+00:00</updated>
@@ -179,6 +199,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c3rrr5gdreveo"/>
     <summary>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.</summary>
     <published>2026-12-26T00:15:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
+    <title>Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026</title>
+    <updated>2026-12-24T00:09:06+00:00</updated>
+    <content type="html"><![CDATA[<p>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1j6e1w00pko"/>
+    <summary>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.</summary>
+    <published>2026-12-24T00:09:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
+    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
+    <updated>2026-12-25T01:25:04+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
+    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
+    <published>2026-12-25T01:25:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0740mk59ydo</id>
@@ -241,6 +281,26 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo</id>
+    <title>Why Donnarumma is struggling - and what Man City should do</title>
+    <updated>2026-12-26T08:28:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo"/>
+    <summary>Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.</summary>
+    <published>2026-12-26T08:28:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o</id>
+    <title>'It felt like the backyard' - LeBron and Bronny make father-son history</title>
+    <updated>2026-12-26T08:53:15+00:00</updated>
+    <content type="html"><![CDATA[<p>LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o"/>
+    <summary>LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.</summary>
+    <published>2026-12-26T08:53:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no</id>
     <title>The reasons behind Liverpool's curious running stats</title>
     <updated>2026-12-26T06:25:23+00:00</updated>
@@ -249,16 +309,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no"/>
     <summary>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?</summary>
     <published>2026-12-26T06:25:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo</id>
-    <title>66 goals in 10 games - the most remarkable day in English football history?</title>
-    <updated>2026-12-25T12:02:24+00:00</updated>
-    <content type="html"><![CDATA[<p>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo"/>
-    <summary>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.</summary>
-    <published>2026-12-25T12:02:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo</id>
@@ -271,6 +321,16 @@
     <published>2026-12-26T07:54:39+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo</id>
+    <title>66 goals in 10 games - the most remarkable day in English football history?</title>
+    <updated>2026-12-25T12:02:24+00:00</updated>
+    <content type="html"><![CDATA[<p>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo"/>
+    <summary>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.</summary>
+    <published>2026-12-25T12:02:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
     <title>The 26 best sports photos of 2026 - and the stories behind them</title>
     <updated>2026-12-25T08:35:33+00:00</updated>
@@ -279,15 +339,5 @@
     <link href="https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo"/>
     <summary>How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?</summary>
     <published>2026-12-25T08:35:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm7448219y40o</id>
-    <title>Who am I? Plus today's other quizzes</title>
-    <updated>2026-12-26T06:27:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm7448219y40o"/>
-    <summary>Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.</summary>
-    <published>2026-12-26T06:27:25+00:00</published>
   </entry>
 </feed>

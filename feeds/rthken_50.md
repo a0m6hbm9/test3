@@ -1,3 +1,39 @@
+### Public transport to get up to speed for Sunday influx
+
+*2026-12-26 16:45*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882908_1_20261226155000.jpg&q=75"></div>
+
+The Transport Department has advised the public to plan their journeys as early as possible. File photo: RTHK
+
+Public transport operators have been instructed to scale up their services and clear the queues more quickly ahead of Sunday’s expected peak in people returning to Hong Kong with the Christmas break drawing to a close. In line with the call by the Transport Department, the MTR will strengthen services on the East Rail line between Admiralty and Lo Wu and Lok Ma Chau stations, while the High Speed Rail will add short-haul trips. The Hong Kong-Zhuhai-Macao Bridge shuttle bus, commonly known as the Golden Bus, as well as cross-boundary buses will also run more frequently. Drivers using the mega bridge to travel to and from Zhuhai are reminded that traffic around the Zhuhai port will be very busy. Those driving to and from Shenzhen should note that special traffic arrangements may be implemented at Shenzhen Bay and Huanggang ports depending on circumstances to allow public transport vehicles to enter smoothly. Waiting times for cross-boundary vehicles may therefore be longer. The department also advised people to plan their journeys as early as possible, allow ample travel time, avoid travelling during peak hours where possible, choose suitable boundary control points as needed and pay attention to the latest traffic information.
+
+
+---
+### China, Myanmar, Thailand join hands in fraud crackdown
+
+*2026-12-26 16:38｜Edmond Fong*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882914_1_20261226163804.jpg&q=75"></div>
+
+The suspects were linked to telecom fraud in Myanmar's Myawaddy region. Screengrab from China News Service
+
+Police from China, Myanmar and Thailand have arrested 478 suspects linked to telecom fraud in Myanmar's Myawaddy region through recent joint law enforcement operations, the Ministry of Public Security in Beijing said on Friday. The operations were conducted under the framework of the International Alliance Combating Telecom and Cyber Fraud, as the three countries stepped up efforts to crack down on scam compounds in the region, the ministry said. Since the beginning of 2025, police from the three countries have carried out multiple rounds of coordinated operations in Myawaddy, apprehending numerous suspects and demolishing hundreds of buildings in major fraud compounds. However, driven by illicit profits, telecom fraud activities in the region have shown signs of resurgence in recent months, according to the ministry. Law enforcement authorities from the three countries have responded with intensified joint crackdowns, apprehending more suspects and rescuing people who had gone missing. Earlier this month, the ministry organised public security authorities from Jiangxi and Guangxi to escort relevant suspects back to China. China is willing to work with other countries to strengthen intelligence sharing and practical cooperation, dismantle fraud dens, apprehend suspects involved in fraud and recover money lost to fraud, to jointly address cross-border telecom and cyber fraud as a global public security challenge, a ministry official said. Initiated by China, the International Alliance Combating Telecom and Cyber Fraud was established in September with 46 founding members, as an intergovernmental organisation designed to promote cooperation among law enforcement agencies in tackling transnational telecom and cyber fraud and related crimes. (Xinhua)
+
+
+---
+### Lawmakers set out stances on data-breach defence fix
+
+*2026-12-26 16:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882903_1_20261226140330.jpg&q=75"></div>
+
+Lawmakers Duncan Chiu (second left), Peter Shiu (centre) and Lee Kwong-yu (second right) lay out their views on the Personal Data (Privacy) Ordinance amendments. Photo: RTHK
+
+Amid a spate of cyber attacks and data breaches, lawmakers said tougher penalties could push companies to strengthen defences and deter attacks. The government has proposed amendments to the Personal Data (Privacy) Ordinance, which include requirements for firms to report breaches within 48 hours or face fines of up to HK$8 million or 10 percent of local annual turnover for organisations whose revenue was more than HK$80 million. Speaking on an RTHK programme on Saturday, Duncan Chiu, who represents the technology and innovation functional constituency in the Legislative Council, called the 48-hour requirement "a middle ground" that warrants further discussion in the legislature. "Ideally, reporting should be immediate, while balancing operational pressures," Chiu said. "The 48-hour suggestion is a middle ground though we need to give weight to proportionality and fairness when a company has already done its due diligence." Chiu also urged government-backed training and certification, so IT and cyber security staff can keep pace with evolving attacks. "I suggest that in addition to the current IT scanning and AI scanning, the government provides some free courses or subsidise courses for cybersecurity staff or IT professionals to upskill," he said. "Because even people who have been doing this work may be using the previous generation of defences against today's generation of attack capabilities, so even they can fall behind." Also speaking on the programme, fellow lawmaker Lee Kwong-yu, who represents the labour sector, noted that currently security spending still lags in parts of the market. "Many e-commerce firms spend far less than a tenth of [the proposed 10-percent turnover penalty they could incur for notification failures over privacy breaches] on security, so a steep headline penalty acts as a warning," Li said. As AI attacks increase, companies that haven't invested much in security need to rethink their approach, he stressed. Also joining in the discussion, wholesale and retail representative Peter Shiu cautioned against over-penalising firms that have been targeted. "I support amending the Privacy Ordinance to make breach reporting mandatory with penalties, though we should carefully consider whether a flat 10 percent of revenue penalty makes sense for every organisation, and 48 hours to notify both the commissioner and all customers can be challenging when investigating third-party vendors," he said. Chiu also pointed out gaps around companies using third-party vendors and the need for clearer rulings. "Under the Personal Data (Privacy) Ordinance, accountability and penalties for third-party processors for such matters as billing, invoicing, payments and e-learning vendors aren't clear enough yet, future rules should set standards and verification for them," he said.
+
+
+---
 ### Firms urged to innovate amid wary consumer spending
 
 *2026-12-26 13:08*
@@ -567,43 +603,3 @@ China has granted childcare subsidies to more than 29 million people across the 
 Long queues were seen at the West Kowloon High-Speed Rail Station as people headed out of Hong Kong for the Christmas break. Photo: RTHK
 
 Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up the festive atmosphere. At West Kowloon High-Speed Rail Station, one visitor, Sun, from Shenzhen said that, with Christmas not being a public holiday across the border, he had planned a day trip to the SAR. “Hong Kong has great Christmas vibes, better than on the mainland. I’m planning a city walk through Mong Kok, Tsim Sha Tsui and Central,” he said. “I’m not planning to go shopping. I might grab a bite at some local eateries and visit sightseeing spots to take in the harbour view. I expect to spend around HK$500 for the day.” Another visitor, a woman surnamed Li, is travelling with two friends from Guangzhou and plans to spend about HK$3,000 on cosmetics. “We travel to Hong Kong very often because it feels so familiar. It’s mainly Cantonese-speaking, so we feel right at home here,” she said. “I feel warmly welcomed, and the festive atmosphere feels different from other places. There are lots of Christmas trees, such as at China Hong Kong City and on Hong Kong Island – they look great, and I plan to take photos there.” Meanwhile, a couple from Shanghai said they expected to spend around 40,000 to 50,000 yuan during their three-day stay, with plans to buy new phones, toys and souvenirs. Further afield, a couple from Singapore turned to artificial intelligence to help plan their itinerary in Hong Kong. “We used AI to do a search and put together a guide,” the husband said. “It recommended WinterFest at the Peak, walking around Tsim Sha Tsui to see the parks and Christmas lights.” Long queues were also seen at the station on Thursday morning as people headed out of Hong Kong for the Christmas break. A traveller, who gave her name as Wong, is heading to Jiangxi for its wintry climate and arrived early to beat the crowds. “The tour leader said we need an hour and a half to get through immigration and clearance,” she said. “I hope to see snow, and mostly just take in the beautiful natural scenery.” Wong said she and her friends chose to spend Christmas on the mainland because taking the high-speed rail was more convenient than a long-haul flight, and she had never visited Jiangxi before. The Travel Industry Council said around 1,900 tour groups are expected to depart Hong Kong between December 20 and 29, similar to last year's figure. The council's executive director, Fanny Yeung, said short-haul tours account for the bulk of the bookings. "Because this year's Christmas holiday, counting weekends, only has three days, short-haul tour groups account for more. The most popular destinations are in the Greater Bay Area, within Guangdong. Some themed tours are the most popular, such as those including concert tickets or celebrity galas," she said. Yeung added that more than 65 percent of tour groups are taking the high-speed rail instead of flights due to high fuel surcharges.
-
-
----
-### 'No mechanical faults found in Ocean Park Tower'
-
-*2026-12-24 12:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882704_1_20261224122422.jpg&q=75"></div>
-
-Following a review of the incident, Ocean Park has said it has decided to adopt more prudent criteria for suspending rides. File photo: RTHK
-
-Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operational suspension in November involved no mechanical faults or operational issues, the park said. Dozens of visitors had been stranded mid-air on November 9 with park staff escorting 40 passengers down an emergency stairwell while firemen assisted another passenger with reduced mobility. No injuries were reported. The park said it has completed the probe and submitted a detailed report to the authorities. Following thorough checks and repeated testing, it said the attraction has been verified to meet all safety requirements. The investigation revealed that a sharp gust of wind that afternoon triggered the tower's automatic safety system, bringing the cabin to a controlled halt as designed – meaning the suspension showed the safety system had activated as intended during high winds. "Under the ride's default manufacturer safety design, once the safety mechanism is activated the cabin must remain stationary until all passengers have disembarked before lowering to ground level," the park said in a statement. Following a review of the incident, the park said it has decided to adopt more prudent criteria for suspending rides, with a view to minimising uncertainties caused by sudden gusts to ride operations in the park. It said the wind-speed suspension alert for park tower has been lowered from 64 km/h to 41 km/h, referencing the lower threshold of the Strong Wind Signal No 3. In addition, suspension arrangements for five wind-sensitive rides – the Ocean Park Tower, Ferris Wheel, Flying Swing, Whirly Bird and Hair Raiser – will now be linked with its cable car system. Alongside individual limits based on local wind readings, it said, a precautionary closure of all five rides will follow any wind-related suspension of the cable car across its wider footprint, even if local gusts have not reached their respective thresholds. The park said that once winds subside and safety checks are complete, service will resume promptly.
-
-
----
-### SK boss loses top court appeal against divorce payment
-
-*2026-12-24 11:52*
-
-South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882694_1_20261224113233.jpg&q=75"></div>
-
-Chey Tae-won has said, through his lawyer, that he will pay his ex-wife US$706 million ordered by the courts. File photo: Reuters
-
-South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won, or US$706 million, to his former wife, Roh Soh-yeong, bringing a years-long legal battle to a close. The ruling, which is final, dismissed Chey's appeal against a July decision by the Seoul high court, which ordered him to pay the sum in cash and allowed him to keep his shares in SK Inc, the holding company of South Korea's second-largest conglomerate. The divorce proceedings began in 2017 and have engrossed the South Korean public due to the stature of both parties. Roh, the daughter of a former South Korean president, married Chey in 1988. In 2015, Chey publicly disclosed an extramarital affair and said he had fathered a child outside his marriage. The case had also drawn investor attention because of Chey's 17.9 percent stake in SK Inc, the main source of his wealth. SK Inc holds a stake of about 32 percent in the top shareholder of chipmaker SK Hynix, which is a key supplier of high-bandwidth memory chips for AI processors for Nvidia and whose shares have soared due to the AI boom. Analysts have said Chey may need to sell shares or use them as collateral to fund a payout, but that this is unlikely to affect management control of the group. "Chairman Chey Tae-won respects the supreme court's judgment and will faithfully fulfill his obligation to divide the assets as determined by the final ruling," Chey's legal counsel said in front of the court building. Roh's legal counsel said they respect the Supreme Court's decision. (Reuters)
-
-
----
-### Malaysian king orders Anwar turncoat ministers to stay
-
-*2026-12-24 11:26*
-
-Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly r...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882691_1_20261224111201.jpg&q=75"></div>
-
-Umno leaders announce their decision to leave the ruling coalition at a press conference in Kuala Lumpur. File photo: Reuters
-
-Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly resigned recently from cabinet to remain in their posts, citing the need to maintain government stability. The order came after the Barisan Nasional coalition, which includes the once-dominant United Malays National Organisation (UMNO), said this week that it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers would step down. Anwar said on Tuesday he had secured enough parliamentary support to continue governing without Barisan Nasional, but would defer appointing new cabinet members until he had received resignation letters from the bloc's ministers. The national palace said on Thursday that King Sultan Ibrahim had received from Anwar a list of ministers and deputy ministers who had expressed their intention to resign. The monarch, however, asked for them to remain in their posts to allow the government to serve out its full term, it said in a statement. "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the well-being of the nation,” Sultan Ibrahim said, according to the palace. (Reuters)

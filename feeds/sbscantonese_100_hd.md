@@ -1,3 +1,11 @@
+### 陳列 28 年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐
+
+*2026-12-26 19:58*
+
+聖誕樹大家見得多，但利用人體取出來的膽結石砌成的聖誕樹，相信大家未必見過。 #sbsaudiopodc#sbsaudiopodcast #sbscantonese #cantonese ast
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 26 日）
 
 *2026-12-26 10:21*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 16:18*
 
 香港藝人劉佩玥 (Moon) 及鄭家聲 (Nelson) 早前來到雪梨出席活動，與本地華人見面，並接受 SBS 廣東話訪問。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【宏福苑大火一周年】在澳遺屬創傷未平：賠償換不回至親
-
-*2026-12-14 15:27*
-
-香港大埔宏福苑發生五級大火事隔一年，有身在澳洲的死難者家屬，憶述失去親人的創傷與及對事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese

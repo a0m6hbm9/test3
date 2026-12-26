@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T07:43:34+00:00</updated>
+  <updated>2026-12-26T08:37:57+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190</id>
+    <title>Breaking: Telstra investigating mobile user issue</title>
+    <updated>2026-12-26T08:37:57+00:00</updated>
+    <content type="html"><![CDATA[<p>As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"/>
+    <summary>As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.</summary>
+    <category term="Telecommunications Services Industry"/>
+    <category term="Mobile Phones"/>
+    <category term="Information and Communication"/>
+    <published>2026-12-26T08:37:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216</id>
+    <title>Breaking: Search and rescue operation underway as car goes off Darwin wharf</title>
+    <updated>2026-12-26T08:21:33+00:00</updated>
+    <author>
+      <name>Tilda Colling</name>
+    </author>
+    <content type="html"><![CDATA[<p>Northern Territory police are conducting a search and rescue operation at a popular Darwin wharf after a car has "gone off" the edge.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216"/>
+    <summary>Northern Territory police are conducting a search and rescue operation at a popular Darwin wharf after a car has "gone off" the edge.</summary>
+    <category term="Police"/>
+    <published>2026-12-26T08:21:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106</id>
     <title>Pope Leo urges world to 'wake up' in Christmas message</title>
@@ -68,7 +95,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944</id>
-    <title>Electrolux says credit card-skimming code affected its websites since September</title>
+    <title>Electrolux says credit card-skimming code affected websites since September</title>
     <updated>2026-12-26T05:45:50+00:00</updated>
     <author>
       <name>Dan Harrison</name>
@@ -223,15 +250,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270</id>
-    <title>Live: Palm Beach XI takes the lead late on day one</title>
+    <title>Palm Beach XI takes the lead late on day one</title>
     <updated>2026-12-26T00:58:12+00:00</updated>
     <author>
       <name>Andrew McGarry</name>
     </author>
-    <content type="html"><![CDATA[<p>Supermaxi Tribeca Loyal leads down the NSW coast but Palm Beach XI makes a charge late on day one of the Sydney to Hobart race. Follow live.
+    <content type="html"><![CDATA[<p>Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270"/>
-    <summary>Supermaxi Tribeca Loyal leads down the NSW coast but Palm Beach XI makes a charge late on day one of the Sydney to Hobart race. Follow live.</summary>
+    <summary>Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.</summary>
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-26T00:58:12+00:00</published>
@@ -339,35 +366,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-25T22:51:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548</id>
-    <title>NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up</title>
-    <updated>2026-12-25T21:24:17+00:00</updated>
-    <author>
-      <name>Piper Duffy and Miriah Davis</name>
-    </author>
-    <content type="html"><![CDATA[<p>More than 1,000 emergency service volunteers have been out in the community since Christmas Eve when wild weather wreaked havoc across NSW.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548"/>
-    <summary>More than 1,000 emergency service volunteers have been out in the community since Christmas Eve when wild weather wreaked havoc across NSW.</summary>
-    <category term="Weather Warnings"/>
-    <published>2026-12-25T21:24:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756</id>
-    <title>ACT's most popular girl's name appeared for the first time this year</title>
-    <updated>2026-12-25T21:15:25+00:00</updated>
-    <author>
-      <name>Charlie Gore</name>
-    </author>
-    <content type="html"><![CDATA[<p>The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756"/>
-    <summary>The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.</summary>
-    <category term="Babies"/>
-    <category term="Children"/>
-    <category term="Human Interest"/>
-    <published>2026-12-25T21:15:25+00:00</published>
   </entry>
 </feed>

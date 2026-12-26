@@ -2948,6 +2948,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利

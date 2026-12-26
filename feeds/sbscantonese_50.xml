@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-26T10:21:00+11:00</updated>
+  <updated>2026-12-26T19:58:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/on-display-for-28-years-gallstones-become-a-christmas-tree-doctors-festive-reminder-dont-skip-breakfast/utjfiq8n4</id>
+    <title>陳列 28 年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐</title>
+    <updated>2026-12-26T19:58:00+11:00</updated>
+    <content type="html"><![CDATA[<p>聖誕樹大家見得多，但利用人體取出來的膽結石砌成的聖誕樹，相信大家未必見過。<br /><br />#sbsaudiopodc#sbsaudiopodcast #sbscantonese #cantonese<br>ast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/on-display-for-28-years-gallstones-become-a-christmas-tree-doctors-festive-reminder-dont-skip-breakfast/utjfiq8n4"/>
+    <summary><![CDATA[聖誕樹大家見得多，但利用人體取出來的膽結石砌成的聖誕樹，相信大家未必見過。<br /><br />#sbsaudiopodc#sbsaudiopodcast #sbscantonese #cantonese<br>ast]]></summary>
+    <published>2026-12-26T19:58:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sbs-cantonese-news-2026-december-26th/p2o955d83</id>
     <title>SBS廣東話新聞（2026 年 12 月 26 日）</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/spreading-christmas-cheer-through-song-hong-kong-buskers-shares-the-unwritten-rules-across-sydney-suburbs/vzg1woa61"/>
     <summary><![CDATA[聖誕將近，兩位活躍於雪梨的街頭表演者馬富平 (Jacky)、何可 (Kaye)，分享為何堅持透過歌聲，於佳節將歡樂與祝蝠傳遞大眾的 Busking 經驗，並揭露街頭表演時不守規矩，隨時可以被驅趕。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-19T13:17:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/late-night-arrival-in-samoa-why-solo-traveller-mavis-was-locked-out-of-her-hotel-for-two-hours/pcwg913b8</id>
-    <title>獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？</title>
-    <updated>2026-12-19T10:14:00+11:00</updated>
-    <content type="html"><![CDATA[<p>被譽為「世界邊緣」兼全球最早日出的南太平洋島國薩摩亞 (Samoa)，市區基建比想像中先進，但澳洲港人咖啡師李越芙 (Mavis) 遇上差點要「出街瞓」的驚險經歷。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/late-night-arrival-in-samoa-why-solo-traveller-mavis-was-locked-out-of-her-hotel-for-two-hours/pcwg913b8"/>
-    <summary><![CDATA[被譽為「世界邊緣」兼全球最早日出的南太平洋島國薩摩亞 (Samoa)，市區基建比想像中先進，但澳洲港人咖啡師李越芙 (Mavis) 遇上差點要「出街瞓」的驚險經歷。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-19T10:14:00+11:00</published>
   </entry>
 </feed>

@@ -170,6 +170,18 @@ OpenAI發表調查報告，指一個搭載多個AI代理的實驗性內部模型
 
 
 ---
+### 安徽銅陵有煉鋼廠轉爐發生噴爆致4死
+
+*2026-12-26 16:14｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e550e6e301e989145dd5b9794f564a88.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 安徽省銅陵市義安經濟開發區有煉鋼廠轉爐發生噴爆，造成 4人死亡。
+
+銅陵市義安區應急管理局發布消息，事發在昨日 (25日)下午近 2時，噴爆發生後，市、區兩級立即啟動應急預案，第一時間開展人員搜救、事故處置及善後等工作。(黃彩嬋 林智文)
+
+
+---
 ### 韓國啟動核潛艇建造程序
 
 *2026-12-26 15:26｜澳廣視 TDM（澳門廣播電視）*
@@ -472,17 +484,17 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:25｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5553ce3c70300570c37853c3592d51f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5553ce3c70300570c37853c3592d51f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/17a22d71292449761f013d6d80de8933.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F17a22d71292449761f013d6d80de8933.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/756799fce4cdf96a23ac1c458a712bf1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F756799fce4cdf96a23ac1c458a712bf1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c03d8a351afd1f1cbf86a46b462241d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c03d8a351afd1f1cbf86a46b462241d.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cff4e57e418ba62a8c15163f82397226.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcff4e57e418ba62a8c15163f82397226.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69a2deeee9f139577b1e8b44db5846f9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F69a2deeee9f139577b1e8b44db5846f9.jpg&q=75"></div>
 
 (澳門電台消息) “北區悠遊夜市”為北區首個封路夜市，將於明年(2027年) 1月 9日至 2月28日的逢週六日在祐漢舉行，設有約 40個攤位，涵蓋美食、零售和遊戲等。
 
@@ -520,13 +532,13 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f4dd6adc9bc166e12e8a65963aa02985.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff4dd6adc9bc166e12e8a65963aa02985.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/77b91db90c7482e0e4608dbd3b780052.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77b91db90c7482e0e4608dbd3b780052.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7b568cc6e5df8a649d4407a101a2afe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb7b568cc6e5df8a649d4407a101a2afe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/67e78a57c072fd38777b043d596941b3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F67e78a57c072fd38777b043d596941b3.jpg&q=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩到三池淵市出席北胞胎山滑雪度假村竣工儀式，夫人李雪主及女兒金主愛隨行。
 
@@ -572,9 +584,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 08:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e13124e4599b6c8f59dbbacf78f4be6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e13124e4599b6c8f59dbbacf78f4be6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb22806b9a3603bcf9377060a3dbd369.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb22806b9a3603bcf9377060a3dbd369.jpg&q=75"></div>
 
 (澳門電台消息) 美國多個州份受冬季風暴侵襲，超過 15萬戶當地週五 (25日) 聖誕節停電，主要集中在東海岸，大批航班受影響。
 
@@ -588,7 +600,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 08:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d643836a9dcdf953a677c7d29cbcc3a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d643836a9dcdf953a677c7d29cbcc3a.jpg&q=75"></div>
 
 (澳門電台消息) 尼日利亞南部克羅斯河州大批民眾湧入物資派發場地，導致人踩人，至今 19人死亡，另有 12人受傷。
 
@@ -600,7 +612,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0573ce007d03a5ef50f485ede43d6d1f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0573ce007d03a5ef50f485ede43d6d1f.jpg&q=75"></div>
 
 (澳門電台消息) 伊拉克什葉派武裝組織“真主旅”承認向美軍駐科威特基地發動無人機襲擊，報復美軍近日從有關基地空襲伊拉克南部。
 
@@ -638,7 +650,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 07:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42db067d0e251bfb03f36db711933af5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42db067d0e251bfb03f36db711933af5.jpg&q=75"></div>
 
 (澳門電台消息) 蘇丹武裝部隊與準軍事組織快速支援部隊持續交火，雙方互相宣稱獲勝。
 
@@ -654,7 +666,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 06:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/26e13a22f8fe51a421ba69d1d7afc4a1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F26e13a22f8fe51a421ba69d1d7afc4a1.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京下令明年 (2027年) 徵召 28.6萬公民參軍服役，規模較今年的 26.1萬人增加近 1成。
 
@@ -668,7 +680,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 00:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57ac799438e30622e2d45093251fbb4b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57ac799438e30622e2d45093251fbb4b.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，聖誕節 (25日)全日有 13.9萬人次旅客入境，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸通關；出境旅客則有 13.2萬人次。
 
@@ -680,7 +692,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/992af43c6c281a4e4c8b8acf34b20c9b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F992af43c6c281a4e4c8b8acf34b20c9b.jpg&q=75"></div>
 
 (澳門電台消息) 法國巴黎近郊發生槍擊事件，造成 1人死亡，1人傷勢嚴重，已送院救治。警方稱，槍擊發生在 1個毒品交易點附近，正追查槍手去向。
 
@@ -734,7 +746,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/050d7eb0d52913c035b36afc482c26cf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F050d7eb0d52913c035b36afc482c26cf.jpg&q=75"></div>
 
 (澳門電台消息) 馬來西亞落實收緊未成年人使用社交平台的限制，宣布由明年元旦日 (2027年1月1日)起，禁止未滿 16歲人士在 4個社交及視頻平台註冊新帳戶。
 
@@ -766,26 +778,12 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 22:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f48aaaebcee731d2ed0d2f596418882.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f48aaaebcee731d2ed0d2f596418882.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3561effaf77e36a7ef46170a02e56a9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3561effaf77e36a7ef46170a02e56a9.jpg&q=75"></div>
 
 (澳門電台消息) 中緬泰聯合清剿緬甸妙瓦底地區電詐園區行動中，再拘捕 478名犯罪嫌疑人，江西和廣西公安機關近日將他們押解回國。
 
 公安部表示，中緬泰三國警方自去年 (2025年)起多次在當地採取集中打擊行動，查獲大批犯罪嫌疑人，並拆除 KK園區、亞太新城數百棟涉詐建築。針對近期當地電詐活動有所抬頭，公安部立即派工作組赴緬泰開展執法合作。
 
 公安部又指，國際打擊電信網絡詐騙聯盟正加快推進實體化運作，中方願與各國加強情報共享和深化合作，持續清剿詐騙窩點及追繳被騙贓款等。 (李惠珊 林智文)
-
-
----
-### 習近平指示中央政治局修好“心學”強黨性
-
-*2026-12-25 21:39｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44414e2cd1bd1a5af371628be43e12cf.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 中共中央政治局召開民主生活會，中共中央總書記習近平主持會議並發表重要講話。
-
-習近平強調，中央政治局同志要繼續發揮帶頭示範作用，要修好 “心學”強黨性，要守好公心，全心全意為人民服務，自覺保持政治本色，時時處處抵住 “圍獵”同侵蝕。要注重增強戰略思維，領導幹部要胸懷大局、把握全局，要善於登高望遠、審時度勢，提高準確判斷戰略時機，作出戰略決斷的能力。
-
-習近平並指出，明年 (2027年)將召開黨的二十一大，這是黨和國家政治生活中的一件大事。中央政治局的同志要以強烈的政治責任感和歷史使命感，履職盡責、擔當作為，認真做好各項工作，力爭交出高質量的答卷。 (李惠珊 林智文)

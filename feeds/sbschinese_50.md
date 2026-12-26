@@ -8,7 +8,7 @@
 
 Published 26 December 2026 1:54 pm
 
-Updated 2 hrs ago, 5:31 pm
+Updated 3 hrs ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -58,7 +58,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 26 December 2026 12:54 pm
 
-Updated 1 hr ago, 5:40 pm
+Updated 3 hrs ago, 5:40 pm
 
 在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
 
@@ -100,7 +100,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 2 hrs ago, 5:20 pm
+Updated 3 hrs ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
@@ -152,7 +152,7 @@ Updated 2 hrs ago, 5:20 pm
 
 Published 25 December 2026 4:03 pm
 
-Updated 20 hrs ago, 11:07 pm
+Updated 21 hrs ago, 11:07 pm
 
 2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 
@@ -180,7 +180,7 @@ Updated 20 hrs ago, 11:07 pm
 
 Published 25 December 2026 3:16 pm
 
-Updated 20 hrs ago, 11:01 pm
+Updated 21 hrs ago, 11:01 pm
 
 Presented by Aaron Wan
 
@@ -220,7 +220,7 @@ Presented by Aaron Wan
 
 Published 25 December 2026 2:31 pm
 
-Updated 20 hrs ago, 11:15 pm
+Updated 21 hrs ago, 11:15 pm
 
 Presented by Aaron Wan
 
@@ -291,42 +291,6 @@ Published 24 December 2026 2:16 pm
 世衞暫時沒有因今次感染個案而建議實施國際旅遊限制。而新加坡傳染病管理局日前宣布加強邊境衛生防疫措施。新加坡目前尚未接獲任何 MERS 確診通報，評估病毒輸入當地風險仍屬偏低。
 
 澳洲方面，疾控中心表示，至今未曾在澳洲人口或駱駝群中，發現中東呼吸綜合症病毒。當局建議前往有傳播地區人士，避免接觸駱駝、飲用未經巴士德消毒的駱駝奶或進食未煮熟的駱駝肉。若從受影響地區返澳後兩星期內出現呼吸道症狀，應盡快求醫，並告知醫護人員近期的外遊紀錄。
-
-
----
-### 【上訴失敗】涉培訓中國軍機師 澳籍前美軍機師已引渡美國受審
-
-*2026-12-21 16:59*
-
-涉嫌非法培訓中國軍方機師的澳洲籍前美軍飛行教官杜根 (Daniel Duggan)，經歷長達四年引渡法律攻防後，由澳洲正式引渡赴美，就軍備管制及洗錢等多項聯邦刑事控罪受審。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F59%2Ff6ed5ab140a9bd60832cfea3430b%2F20240524182662914100-original.jpg&q=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
-
-杜根 (Daniel Duggan) 妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲。 Source: AAP / Bianca De Marchi
-
-Published 21 December 2026 4:59 pm
-
-58 歲杜根 (Daniel Duggan)，曾是美國海軍陸戰隊戰鬥機機師，2002 年以少校軍階退役，2016 年放棄美國國籍，成為澳洲公民。
-
-美國司法部證實，杜根上星期四 (12 月 17 日) 被引渡美國，原定上星期五或今日星期一，於華盛頓首次出庭，目前未有進一步消息確認聆訊結果。
-
-杜根早於 2017 年被美國當局起訴，涉嫌 2009 至 2012 年期間，為南非一間飛行學校工作時，未經美國政府批准，訓練中國軍方機師於航空母艦上降落。
-
-被控違反美國《武器出口管制法》及《國際武器貿易條例》，以及串謀洗黑錢。如果所有罪名成立，最高可被判監 65 年。
-
-杜根曾在中國工作 10 年，2022 年由中國返回澳洲後，於新州被捕，此後一直被關押，並透過法律程序阻止引渡。
-
-美國調查人員最初透過杜根與中國籍人士蘇斌 (Su Bin，又名 Stephen Su) 電郵往來，開始留意他的活動。蘇斌 2016 年在美國因串謀或共謀入侵美國國防承包商電腦系統而被定罪。
-
-美國聯邦調查局指控，中國政府涉嫌透過招攬現役及退役美軍人員，利用專業知識提升中國軍事能力。
-
-杜根妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲，與妻子及六名子女團聚。
-
-杜根目前只是被起訴，所有指控仍有待法庭審理。
-
-另外，美國當局今年亦拘捕另外兩名前軍方機師，包括曾經在美國空軍服役 24 年的布朗 (Gerald Brown)，以及擁有美國與厄瓜多爾雙重國籍，前厄瓜多爾空軍機師雷耶斯昆卡 (Augusto Borys Reyes Cuenca)。
-
-兩人分別涉嫌未經授權向中國軍方機師提供軍事訓練，其中雷耶斯昆卡亦面對洗黑錢相關控罪，目前未有資料顯示案件已審結。
 
 
 ---
@@ -689,6 +653,42 @@ Westfield 分店於聖誕節全部休息。 Source: AAP
 Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
 
 Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
+
+
+---
+### 【上訴失敗】涉培訓中國軍機師 澳籍前美軍機師已引渡美國受審
+
+*2026-12-21 16:59*
+
+涉嫌非法培訓中國軍方機師的澳洲籍前美軍飛行教官杜根 (Daniel Duggan)，經歷長達四年引渡法律攻防後，由澳洲正式引渡赴美，就軍備管制及洗錢等多項聯邦刑事控罪受審。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F59%2Ff6ed5ab140a9bd60832cfea3430b%2F20240524182662914100-original.jpg&q=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
+
+杜根 (Daniel Duggan) 妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲。 Source: AAP / Bianca De Marchi
+
+Published 21 December 2026 4:59 pm
+
+58 歲杜根 (Daniel Duggan)，曾是美國海軍陸戰隊戰鬥機機師，2002 年以少校軍階退役，2016 年放棄美國國籍，成為澳洲公民。
+
+美國司法部證實，杜根上星期四 (12 月 17 日) 被引渡美國，原定上星期五或今日星期一，於華盛頓首次出庭，目前未有進一步消息確認聆訊結果。
+
+杜根早於 2017 年被美國當局起訴，涉嫌 2009 至 2012 年期間，為南非一間飛行學校工作時，未經美國政府批准，訓練中國軍方機師於航空母艦上降落。
+
+被控違反美國《武器出口管制法》及《國際武器貿易條例》，以及串謀洗黑錢。如果所有罪名成立，最高可被判監 65 年。
+
+杜根曾在中國工作 10 年，2022 年由中國返回澳洲後，於新州被捕，此後一直被關押，並透過法律程序阻止引渡。
+
+美國調查人員最初透過杜根與中國籍人士蘇斌 (Su Bin，又名 Stephen Su) 電郵往來，開始留意他的活動。蘇斌 2016 年在美國因串謀或共謀入侵美國國防承包商電腦系統而被定罪。
+
+美國聯邦調查局指控，中國政府涉嫌透過招攬現役及退役美軍人員，利用專業知識提升中國軍事能力。
+
+杜根妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲，與妻子及六名子女團聚。
+
+杜根目前只是被起訴，所有指控仍有待法庭審理。
+
+另外，美國當局今年亦拘捕另外兩名前軍方機師，包括曾經在美國空軍服役 24 年的布朗 (Gerald Brown)，以及擁有美國與厄瓜多爾雙重國籍，前厄瓜多爾空軍機師雷耶斯昆卡 (Augusto Borys Reyes Cuenca)。
+
+兩人分別涉嫌未經授權向中國軍方機師提供軍事訓練，其中雷耶斯昆卡亦面對洗黑錢相關控罪，目前未有資料顯示案件已審結。
 
 
 ---

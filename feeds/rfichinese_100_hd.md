@@ -1,3 +1,73 @@
+### 欲摆脱对中国依赖  日本投资3700多亿日元开发海底稀土
+
+*2026-12-26 09:25｜东京特约记者 楚良一*
+
+为摆脱对中国的依赖，日本政府将加快开发南鸟岛（东京都）近海深海海底的稀土资源。政府计划从2027年度起，在5年内投入3702亿日元，着手建立一套完整的生产体系，涵盖从海底抽取泥浆、运输到精炼等各个环节。稀土是先进产业不可或缺的资源，日本政府将以2031年度开始商业化利用为目标，推动这一项目具体落实。
+
+发表时间： 26/12/2026 - 10:25
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/334e7e34-010e-11f2-90e8-93f4f5b28d02/w:1024/p:16x9/Aerial-View-Minamitori-Island-1987.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>属东京都小笠原村管辖的日本南鸟岛</em></p>
+
+属东京都小笠原村管辖的日本南鸟岛 © Wikipédia
+
+根据中国海关总署12月20日公布的贸易数据，11月中国对日本出口的稀土磁体为140吨，环比减少约34%，时隔两个月再次跌破200吨，降至较低水平。与去年同期相比，减少约54%。
+
+日本海洋研究开发机构的地球深部探测船“地球”号于2026年2月成功从水深约5600米的深海中打捞出约50吨泥浆。明年2月，该机构将挑战每天采集约350吨泥浆的大规模作业。这些泥浆中含有高科技产品不可或缺的稀土，但其浓度和含量尚未公布。
+
+根据计划，日本政府将对购入的二手船等进行改造，将其整备为承担从海底打捞泥浆、在海上进行脱水处理、运输等各个环节的专用船只，此外，政府还将推进稀土精炼和冶炼工厂的建设。2027年度初始预算案中，政府为专用船调查费用以及扩大泥浆打捞量等相关措施列入了205亿日元预算。
+
+有关稀土，日本首相高市早苗于12月16日在自己的X（原推特）账号上发表了以下内容：
+
+“关于南鸟岛周边海域的稀土泥浆，无论是在我担任国会议员、自民党政务调查会长，还是担任大臣期间，我多年来一直参与这一项目的相关工作。这项开发事业对于日本经济安全保障和产业竞争力的强化具有直接而重大的意义。
+
+6月29日，在“综合海洋政策本部”会议上，我指示有关方面“尽快推进产业规模的开发验证”。
+
+在此基础上，项目计划得以提前，目标是从2031年起实现能够用于商业化的生产。
+
+今后，我们将利用“强大而富裕的日本”投资框架，构建稀土泥浆开发所必需的生产系统，同时大幅降低实现项目商业化所需的成本。
+
+这意味着，日本将迈出重要一步，充分利用蕴藏在本国海域的资源，确保重要矿产资源的稳定供应。
+
+此外，为了实现政府设定的目标，我们今天召开了第一次“专家会议”，请各位专家就应重点推进哪些实证试验和技术开发展开讨论。
+
+与此同时，我们也将继续研究与志同道合国家开展合作的方式。
+
+日本政府将由相关部门通力协作，与研究机构和民营企业携手，全力推动这一项目。
+
+我们将最大限度地发挥海洋国家日本的潜力，将资源保障转化为经济增长的动力。”
+
+迄今为止，世界上还没有通过深海采矿实现商业化生产的先例，海底开采成本十分高昂。中国之所以掌控着这一市场九成的份额，并不只是中国拥有稀土资源，中国还具备从开采出来的泥浆和矿石中分离、提纯各种单独稀土元素与实现商业化生产的完整的生产链。
+
+標籤：日本、稀土、国际
+
+
+---
+### 金正恩携妻女出席滑雪度假村开幕 赞度假村证明了朝鲜“革命建设”的成功
+
+*2026-12-26 09:15｜更新：2026-12-26 09:27｜林兰*
+
+路透社发自首尔报道，朝鲜领导人金正恩周六（12月26日）携家人出席了一座滑雪度假村的盛大揭幕典礼。朝鲜官媒报道说，这座设施彰显了金正恩希望为人民提供的“文明生活水平”。
+
+发表时间： 26/12/2026 - 10:15 更改时间： 26/12/2026 - 10:27
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日，</em></p>
+
+在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日， via REUTERS - KCNA
+
+路透社援引朝中社（KCNA）报道，金正恩称赞这座位于中朝边境附近、风景优美的三池渊山（Samjiyon）度假村是具备“高水准”的一大成就，证明了执政的朝鲜劳动党革命建设政策的成功。
+
+朝中社称：“金正恩希望该地区能成为一座著名并且极具吸引力的滑雪胜地，有助于促进朝鲜人民的体育锻炼和文明生活” 。
+
+朝鲜官媒发布的照片显示，金正恩在妻子、十几岁的女儿金主爱以及党政军高级官员的陪同下出席仪式，当朱主爱身穿长皮大衣从雪坡上滑下、在父母和欢呼的官员面前停了下来时，金正恩露出灿烂笑容。
+
+韩国情报机构称，近期频繁陪同父亲金正恩出席多场重要的公开活动的金主爱，据信正被培养为他的接班人。
+
+金正恩自2011年上台执政以来，一直投入大量资源和个人精力推动大型建设工程，在执政初期便因大力推进度假村、水上乐园和公寓综合体项目，作为其经济发展计划的一部分，而获得了“建筑大师”的政治称谓。
+
+標籤：朝鲜、金正恩、国际
+
+
+---
 ### 芬兰国防部称俄罗斯军机涉嫌在圣诞节当晚侵犯芬兰领空
 
 *2026-12-25 21:31｜安娜*
@@ -8,7 +78,7 @@
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88198f2e-0061-11f2-a87c-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T111144Z-1735525218-RC2ZEPAEOM94-RTRMADP-3-UKRAINE-CRISIS-FINLAND-RUSSIA.jpg&q=75"></div><p align="center"><em>Finland's president says object shot down in Finland was a Russian cruise missile</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88198f2e-0061-11f2-a87c-b345180e84f4/w:1024/p:16x9/2026-12-25T111144Z-1735525218-RC2ZEPAEOM94-RTRMADP-3-UKRAINE-CRISIS-FINLAND-RUSSIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Finland's president says object shot down in Finland was a Russian cruise missile</em></p>
 
 Finland's president says object shot down in Finland was a Russian cruise missile via REUTERS - Heikki Saukkomaa
 
@@ -30,7 +100,7 @@ Finland's president says object shot down in Finland was a Russian cruise missil
 
 发表时间： 25/12/2026 - 22:35 更改时间： 25/12/2026 - 22:36
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1cc85b52-00ab-11f2-815d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-05T202410Z-462545380-RC2W1PAXPSMC-RTRMADP-3-USA-DEFENSE.jpg&q=75"></div><p align="center"><em>Reagan National Defense Forum at Air Force One Pavilion in Simi Valley</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1cc85b52-00ab-11f2-815d-c96e65c7c051/w:1024/p:16x9/2026-12-05T202410Z-462545380-RC2W1PAXPSMC-RTRMADP-3-USA-DEFENSE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Reagan National Defense Forum at Air Force One Pavilion in Simi Valley</em></p>
 
 Reagan National Defense Forum at Air Force One Pavilion in Simi Valley REUTERS - David Swanson
 
@@ -72,7 +142,7 @@ Reagan National Defense Forum at Air Force One Pavilion in Simi Valley REUTERS -
 
 发表时间： 25/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9a98b89c-00ab-11f2-8ad6-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg&q=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9a98b89c-00ab-11f2-8ad6-b345180e84f4/w:1024/p:16x9/2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
 
 Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Razieh Poudat/ISNA
 
@@ -104,7 +174,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 发表时间： 25/12/2026 - 22:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a521526-00ac-11f2-b64a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T222748Z-1960190362-RC2YDPAQB3J8-RTRMADP-3-BRITAIN-ROYALS-KING.jpg&q=75"></div><p align="center"><em>King's Christmas broadcast</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a521526-00ac-11f2-b64a-216aed18483f/w:1024/p:16x9/2026-12-23T222748Z-1960190362-RC2YDPAQB3J8-RTRMADP-3-BRITAIN-ROYALS-KING.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>King's Christmas broadcast</em></p>
 
 King's Christmas broadcast via REUTERS - Aaron Chown
 
@@ -136,7 +206,7 @@ King's Christmas broadcast via REUTERS - Aaron Chown
 
 发表时间： 25/12/2026 - 22:50
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3a507bb2-00ad-11f2-8ca7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg&q=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3a507bb2-00ad-11f2-8ca7-b345180e84f4/w:1024/p:16x9/2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
 
 A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey REUTERS - Eduardo Munoz
 
@@ -180,63 +250,109 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 
 ---
-### 真主党旅宣布袭击了科威特境内美军基地， 以回应美国针对伊拉克的侵略行径
+### 巴西安养院耶诞夜大火 至少14死8伤
 
-*2026-12-25 21:16｜更新：2026-12-25 22:39｜安东尼*
+*2026-12-26 07:32｜RFI - 法国国际广播电台*
 
-科威特 – 一支由伊朗支持、势力强大的伊拉克民兵武装“真主党旅”于周五宣称对前一天针对科威特境内美军基地的袭击负责，并称此举是为了回应“近期美国针对伊拉克的侵略行径”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 25/12/2026 - 22:16 更改时间： 25/12/2026 - 23:39
+（法新社巴西利亚25日电） 巴西地方政府官员表示，南部一间安养院今天发生火灾，造成至少14人丧生、8人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84d1551a-fa29-11f1-bfd4-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26134643064464.jpg&q=75"></div><p align="center"><em>伊拉克总理阿里·扎伊迪（Ali al-Zaidi）</em></p>
+发表时间： 26/12/2026 - 08:32
 
-伊拉克总理阿里·扎伊迪（Ali al-Zaidi） Iraqi Presidency Office via AP
+圣卡塔里纳州（Santa Catarina）军事消防局表示，在当地时间今天晚间7时24分接获报案，前往波多贝洛市（Porto Belo）处理这起耶诞节发生的大火，目前火势「已获得控制」。
 
-路透社报道，周二，伊朗誓言要进行“痛苦的报复”，此前其三名伊朗人在伊拉克境内的一次袭击中丧生。据地区消息人士透露，这三人均为伊朗伊斯兰革命卫队成员，当时正在伊拉克协助其盟友“真主党旅”。
+目前尚不清楚罹难者是否都是年长者，但消防局发言人告诉法新社，「可能性很高」。
 
-科威特外交部已敦促伊拉克政府采取措施，制止这类从伊拉克领土上发起的袭击。
+这座人口接近3万2000人的沿海城镇将哀悼7天，悼念这起「悲剧」。
 
-科威特外交部在一份声明中表示，对“来自伊拉克境内的各派别、民兵组织及武装团体针对科威特所实施的卑劣袭击，予以最强烈的谴责”。
+波多贝洛市政府今天透过声明表示，由于「部分区域仍有风险且处于不安全状态」，消防人员正谨慎进入建筑物内。
 
-声明补充道：“这些袭击构成了危险的升级，破坏了该地区的安全与稳定。”
+声明补充指出，救灾人员将致力于「检查建筑物所有区域，以协助厘清事故经过」。
 
-法新社说， 伊拉克总理阿里·扎伊迪（Ali al-Zaidi）正采取措施，试图将亲伊朗的武装团体纳入国家管控之下；与此同时，他正面临来自美国的压力，要求其遏制德黑兰方面的影响力。
+波多贝洛市所在的圣卡塔里纳州政府表示，正「迅速采取行动，给家属一个交代」。
 
-科威特对这些努力表示赞赏，同时敦促伊拉克“采取必要措施制止此类袭击……并确保其领土不被用作敌对行动的基地”。
-
-科威特境内设有多个美军基地；11月下旬，科威特发生了一起无人机袭击事件，造成两名意大利公民死亡。
-
-中东战事始于2月28日美国和以色列对伊朗发动的打击， 战事期间，德黑兰方面已多次向海湾国家发动袭击。这些袭击的目标不仅包括美国军事设施，还涉及民用区域和能源设施。
-
-標籤：美国、中东
+州政府并将展开「鉴识调查，以厘清起火原因及可能的责任归属」。
 
 
 ---
-### 经济学家呼吁欧盟对中国采取更强硬立场
+### 印度非法煤矿爆炸酿8死　两周内第2起矿灾
 
-*2026-12-25 21:20｜更新：2026-12-25 22:39｜柏林特约记者 丹兰*
+*2026-12-26 07:32｜RFI - 法国国际广播电台*
 
-德国 – 据德国《时代周报》报道：德国国有开发银行复兴银行(KfW)的首席经济学家迪尔克·舒马赫（Dirk Schumacher）表示，中国正在用大量产品冲击全球市场。他呼吁欧盟采取更强硬的对华贸易政策，除了征收关税外，还应对中国商品实施进口配额。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 25/12/2026 - 22:20 更改时间： 25/12/2026 - 23:39
+（法新社新德里26日电） 印度媒体今天报导，印度东北部一座非法煤矿发生爆炸，造成至少8名矿工死亡，这是印度两周来第2起重大矿灾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6e16388c-0f43-11ea-8070-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2F66c666bedab0165c912230ef111bb89d70cb9248.jpg&q=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
+发表时间： 26/12/2026 - 08:32
 
-德国国有开发银行复兴银行(KfW) AFP/Archivos
+这起煤矿爆炸发生于24日，地点位于梅加拉雅邦（Meghalaya）东贾恩提亚县（East Jaintia）一座俗称「鼠洞」的煤矿。这种采矿方式要求矿工钻进狭窄的地下坑道开采煤炭。
 
-舒马赫表示：“欧洲必须与中国保持一定距离。”中国的产能过剩问题不应被欧洲所接受。汽车、化工产品等商品正以倾销价格被大量投放到全球市场。
+此前，西孟加拉邦（West Bengal）一座国营煤矿13日发生爆炸，造成42名工人丧生。
 
-舒马赫认为，只要贸易关系仍然如此不平衡，而且存在大规模政府补贴，就必须征收关税。此外，他还建议实施进口配额，即规定欧洲只能从中国进口一定数量的产品。舒马赫表示：“只要贸易如此不平衡，并且存在大量补贴、产能过剩和倾销行为，关税就必须成为经济政策工具箱中的一项重要工具。”
+「印度人报」（The Hindu）今天引述警方消息报导，「爆炸造成8人死亡，全都是来自（邻近的）阿萨姆省（Assam）。」
 
-他还说：“我们也可以引入配额制度，明确告诉中国：我们只接受你们一定数量的产品。”不过，舒马赫也指出，如果欧洲实施进口配额，中国可能会采取反制措施，例如限制向欧洲供应稀土。
+据当地媒体报导，地方官员表示，将全面搜索事故现场，以确认是否还有矿工受困地底。
 
-他表示，围绕这些对高科技产业至关重要的金属所爆发的冲突，将给欧洲带来切实的痛苦，并迫使欧洲经历一场调整过程。然而，这也可能成为德国和欧洲所需要的“有益冲击”，促使其认真对待自身对中国的依赖问题，并推动创新。在这一过程中，制定有针对性的原材料政策将是重要的一环。
+「鼠洞」采矿因具有危险性，已遭当局禁止，但在印度东北部部分地区仍屡禁不止。当地贫困村民冒着生命危险，在狭窄的人工挖掘坑道中开采煤炭。
 
-欧盟目前已经采取措施，应对中国的政府补贴、低价倾销以及供应链依赖问题。例如，自2024年10月起，欧盟开始对中国电动汽车征收惩罚性关税。近期，欧盟还与中国政府就混合动力汽车达成了进口配额协议，该协议自12月起生效。此外，欧盟对钢铁进口也设定了上限，超过规定数量的进口钢铁将被征收高额关税。
+矿工通常必须爬行通过坑道，用十字镐从煤层挖取煤炭，作业时往往缺乏安全设备或现代化机具。
 
-欧盟委员会还可以将获得国家补贴的企业排除在公共采购招标之外。与此同时，欧盟正在制定新的规定，计划要求欧洲企业从多个不同供应商采购重要原材料，以降低对单一供应来源的依赖。
+今年2月，梅加拉雅邦同一县也曾发生煤矿爆炸，造成33名矿工死亡。
 
-標籤：德国、中国
+印度今年煤矿矿灾死亡人数可能超过100人，高于2025年的90人及2024年的49人。
+
+
+---
+### 查德军：博科圣地攻击巡逻部队　56名官兵丧生
+
+*2026-12-26 07:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社查德恩加米那26日电） 查德军方昨夜表示，博科圣地（Boko Haram）武装分子24日在查德湖（Lake Chad）地区攻击查德军方巡逻部队，造成56名官兵丧生、145人受伤。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+军方发言人在国家电视台表示：「我方有56名烈士在战场上阵亡，我们为此哀悼，另有145人受伤，其中3人伤势严重。」
+
+他还说，200名博科圣地武装分子在战斗中身亡。
+
+
+---
+### 北韩滑雪场启用　金正恩出席、女儿下场滑雪
+
+*2026-12-26 07:02｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社首尔26日电） 北韩官媒今天报导，最高领导人金正恩出席位于中朝边境附近一座新滑雪度假村的开幕仪式，他正值青少年的女儿也被拍到在其中一条雪道上滑雪。
+
+发表时间： 26/12/2026 - 08:02
+
+北韩近年积极开发旅游景点，试图为饱受制裁重创的经济开辟新的收入来源。
+
+北韩官方《朝中社》（KCNA）报导，这座度假村「具备滑雪文化所需的所有绝佳条件，包括高耸入云、刺激的滑雪道，以及饭店、住宿设施、滑雪服务中心与独具魅力的商业及公共餐饮设施」。
+
+报导指出，金正恩24日出席开幕典礼，并亲自剪下「启用彩带」。
+
+这座度假村位于邻近中国边境的三池渊郡（Samjiyon），也靠近被北韩人视为金正恩父亲金正日出生地的长白山（Mount Paektu,北韩称白头山）。
+
+金正恩与被外界普遍视为接班人的女儿金主爱今年稍早也曾视察该处，当时这名少女滑雪时似乎身穿瑞士品牌的顶级滑雪服。
+
+官媒盛赞这座度假村是金正恩卓越领导力的见证，展现他改善北韩人民生活水准及扩展休闲机会的努力。
+
+《朝中社》公布的照片显示，金主爱身穿看似长版的黑色皮大衣、戴着黑色手套，未戴任何头部护具，在其中一条雪道上滑行。另一张照片则显示，金正恩在官员与金主爱的簇拥下于度假村剪断红彩带，背景则是北韩国旗。
+
+金正恩决定派遣部队与提供武器协助俄罗斯对乌克兰作战，也为他赢得俄罗斯总统普丁的关键支持，帮助北韩减轻因核武与飞弹计画而遭到联合国制裁的冲击。
+
+南韩中央银行今年稍早估计，北韩经济在2025年连续第3年成长超过3%，主要动力正是平壤「扩大与俄罗斯的经济合作」。
+
+金正恩本周稍早表示，平壤已采取「额外措施」强化核武力量，重申北韩保留核武库的决心。这项宣布是在一场关键的执政党会议上所发表，而该会议是金正恩每年底订定政策优先顺序的年度集会。
+
+分析师指出，这座度假村的开幕典礼「是全体会议结束后，首度在神圣的白头山附近召集党中央高层官员的公开活动」还说，这场活动似乎具有宣誓效忠并强化内部团结的意味。
 
 
 ---
@@ -278,109 +394,63 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 
 ---
-### 芬兰击落疑似俄飞弹　再传俄军机疑侵犯领空
+### 真主党旅宣布袭击了科威特境内美军基地， 以回应美国针对伊拉克的侵略行径
 
-*2026-12-26 04:32｜RFI - 法国国际广播电台*
+*2026-12-25 21:16｜更新：2026-12-25 22:39｜安东尼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+科威特 – 一支由伊朗支持、势力强大的伊拉克民兵武装“真主党旅”于周五宣称对前一天针对科威特境内美军基地的袭击负责，并称此举是为了回应“近期美国针对伊拉克的侵略行径”。
 
-（法新社赫尔辛基25日电） 芬兰宣布本周在领空内击落的不明飞行物体极可能是俄罗斯Kh-101巡弋飞弹，内含炸药，不久后表示今天疑似又有俄罗斯军机侵犯领空。
+发表时间： 25/12/2026 - 22:16 更改时间： 25/12/2026 - 23:39
 
-发表时间： 26/12/2026 - 05:32
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84d1551a-fa29-11f1-bfd4-216aed18483f/w:1024/p:16x9/AP26134643064464.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊拉克总理阿里·扎伊迪（Ali al-Zaidi）</em></p>
 
-芬兰国防部表示，这架军机是在南部城市波弗（Porvoo）附近的芬兰湾（Gulf of Finland）上空受到监控。
+伊拉克总理阿里·扎伊迪（Ali al-Zaidi） Iraqi Presidency Office via AP
 
-芬兰国防部长哈卡宁（Antti Hakkanen）在声明中说：「我们严肃看待这起疑似侵犯领空事件，并已立即展开调查。」
+路透社报道，周二，伊朗誓言要进行“痛苦的报复”，此前其三名伊朗人在伊拉克境内的一次袭击中丧生。据地区消息人士透露，这三人均为伊朗伊斯兰革命卫队成员，当时正在伊拉克协助其盟友“真主党旅”。
 
-芬兰总统史塔布（Alexander Stubb）稍早表示，23日击落的飞行物内含炸药，疑似是由飞机发射的俄罗斯Kh-101巡弋飞弹。史塔布说，目前没有理由臆断这起飞弹事件是「蓄意针对芬兰的行动」，但击落飞弹的部分原因是飞行路径接近弹药储存设施。
+科威特外交部已敦促伊拉克政府采取措施，制止这类从伊拉克领土上发起的袭击。
 
-根据芬兰边境管理局（Finnish Border Guard）说法，这起领空遭侵犯事件持续约35分钟。F/A-18大黄蜂（Hornet）战斗机紧急升空追踪这个飞行物，并在皮海耶尔维（Pyhajarvi）乡间上空击落，距离设有国防军弹药库的哈帕耶尔维（Haapajarvi）约40公里。
+科威特外交部在一份声明中表示，对“来自伊拉克境内的各派别、民兵组织及武装团体针对科威特所实施的卑劣袭击，予以最强烈的谴责”。
 
-根据警方说法，这枚疑似飞弹遭击落时并未引爆，因此国防军今天晚间以控制爆破方式引爆处理。
+声明补充道：“这些袭击构成了危险的升级，破坏了该地区的安全与稳定。”
 
-芬兰外交部长瓦尔托宁（Elina Valtonen）表示已召见俄罗斯大使，要求俄方就23日这起严重且不寻常的侵犯芬兰领空事件提出说明。
+法新社说， 伊拉克总理阿里·扎伊迪（Ali al-Zaidi）正采取措施，试图将亲伊朗的武装团体纳入国家管控之下；与此同时，他正面临来自美国的压力，要求其遏制德黑兰方面的影响力。
 
-俄国克里姆林宫发言人培斯科夫（Dmitry Peskov）昨天被问到飞弹事件时表示在适当调查完成前不会评论。
+科威特对这些努力表示赞赏，同时敦促伊拉克“采取必要措施制止此类袭击……并确保其领土不被用作敌对行动的基地”。
 
+科威特境内设有多个美军基地；11月下旬，科威特发生了一起无人机袭击事件，造成两名意大利公民死亡。
 
----
-### 俄乌48小时耶诞节停火落幕　和平谈判仍陷僵局
+中东战事始于2月28日美国和以色列对伊朗发动的打击， 战事期间，德黑兰方面已多次向海湾国家发动袭击。这些袭击的目标不仅包括美国军事设施，还涉及民用区域和能源设施。
 
-*2026-12-25 23:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社基辅25日电） 俄罗斯与乌克兰为期48小时的耶诞节停火协议，于格林威治标准时间今天21时1分（台湾时间今晨5时1分）结束。未来两周内，莫斯科与基辅还同意另外实施两段停火。
-
-发表时间： 26/12/2026 - 00:02
-
-这项耶诞节停火协议自23日夜晚开始实施，期间双方大规模攻击行动明显减少，但仍指控对方违反停火规定。
-
-乌克兰总统泽伦斯基（Volodymyr Zelenskyy）及多个欧洲国家领袖呼吁，耶诞节过后应继续维持停火。
-
-英国、法国、德国、义大利、波兰领袖及欧盟在联合声明中表示：「这代表一个难得的机会，可以朝更持久的和平迈进。」
-
-但俄罗斯总统普丁（Vladimir Putin）似乎没有理会这项呼吁。克里姆林宫今天表示，总统普丁并未收到「任何延长停火的具体提议」。
-
-乌克兰表示，在48小时停火期间，俄军空袭造成前线顿内茨克（Donetsk）地区两人死亡；俄罗斯则指控乌克兰违反停火规定超过3000次。
-
-俄罗斯国防部表示，有记录到「乌克兰3556次违反停火行为」，其中大多数是无人机攻击。
-
-尽管俄乌互控违规，但两国领导人24日表示局势大致平静；今天也没有发生重大攻击事件。
-
-这项由美国斡旋的停火协议，是交战双方在节日期间达成的3次为期两天停火安排的第一次。
-
-俄乌第2次及第3次停火，预定分别在跨年夜及明年1月东正教耶诞节期间实施。
-
-尽管俄乌已同意在耶诞节期间实施3次停火，但由美国主导、旨在永久结束战争的谈判，迄今进展有限。这场战争是第二次世界大战以来欧洲最严重的冲突。（编译：徐睿承）
+標籤：美国、中东
 
 
 ---
-### 民主刚果首都金夏沙暴雨成灾　至少115人死亡、12人失踪
+### 经济学家呼吁欧盟对中国采取更强硬立场
 
-*2026-12-25 21:02｜RFI - 法国国际广播电台*
+*2026-12-25 21:20｜更新：2026-12-25 22:39｜柏林特约记者 丹兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+德国 – 据德国《时代周报》报道：德国国有开发银行复兴银行(KfW)的首席经济学家迪尔克·舒马赫（Dirk Schumacher）表示，中国正在用大量产品冲击全球市场。他呼吁欧盟采取更强硬的对华贸易政策，除了征收关税外，还应对中国商品实施进口配额。
 
-（法新社金夏沙25日电） 刚果民主共和国（简称民主刚果）官员今天指出，首都金夏沙（Kinshasa）连日遭遇豪雨，洪水冲毁道路、房屋遭泥流掩埋，并引发山崩，至少造成115人死亡、12人失踪，搜救工作仍在持续进行。
+发表时间： 25/12/2026 - 22:20 更改时间： 25/12/2026 - 23:39
 
-将 RFI 添加到 Google 收藏夹中
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6e16388c-0f43-11ea-8070-005056bfe576/w:1024/p:16x9/66c666bedab0165c912230ef111bb89d70cb9248.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
 
-以便在搜索结果中优先显示 RFI 的内容。
+德国国有开发银行复兴银行(KfW) AFP/Archivos
 
-这场持续至24日的暴雨，在这座人口约1700万的大城市引发山崩及大规模灾情。当地排水系统与基础设施不完善，加剧了灾情。
+舒马赫表示：“欧洲必须与中国保持一定距离。”中国的产能过剩问题不应被欧洲所接受。汽车、化工产品等商品正以倾销价格被大量投放到全球市场。
 
-金夏沙省省长布姆巴（Daniel Bumba）指出，河川因河道堵塞而外溢，部分建筑物因此倒塌。洪灾已造成115人死亡，主要集中在金夏沙西部的丘陵地区。
+舒马赫认为，只要贸易关系仍然如此不平衡，而且存在大规模政府补贴，就必须征收关税。此外，他还建议实施进口配额，即规定欧洲只能从中国进口一定数量的产品。舒马赫表示：“只要贸易如此不平衡，并且存在大量补贴、产能过剩和倾销行为，关税就必须成为经济政策工具箱中的一项重要工具。”
 
-政府发言人穆亚亚（Patrick Muyaya）证实死亡人数，并表示另有12人失踪。
+他还说：“我们也可以引入配额制度，明确告诉中国：我们只接受你们一定数量的产品。”不过，舒马赫也指出，如果欧洲实施进口配额，中国可能会采取反制措施，例如限制向欧洲供应稀土。
 
-今天街道上满是翻覆的汽车、小巴及各种残骸，交通受阻。搜救人员仍持续搜寻受灾民众。（编译：徐睿承）
+他表示，围绕这些对高科技产业至关重要的金属所爆发的冲突，将给欧洲带来切实的痛苦，并迫使欧洲经历一场调整过程。然而，这也可能成为德国和欧洲所需要的“有益冲击”，促使其认真对待自身对中国的依赖问题，并推动创新。在这一过程中，制定有针对性的原材料政策将是重要的一环。
 
+欧盟目前已经采取措施，应对中国的政府补贴、低价倾销以及供应链依赖问题。例如，自2024年10月起，欧盟开始对中国电动汽车征收惩罚性关税。近期，欧盟还与中国政府就混合动力汽车达成了进口配额协议，该协议自12月起生效。此外，欧盟对钢铁进口也设定了上限，超过规定数量的进口钢铁将被征收高额关税。
 
----
-### 科威特指控无人机攻击来自伊拉克境内　警告危险升级
+欧盟委员会还可以将获得国家补贴的企业排除在公共采购招标之外。与此同时，欧盟正在制定新的规定，计划要求欧洲企业从多个不同供应商采购重要原材料，以降低对单一供应来源的依赖。
 
-*2026-12-25 20:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社科威特市25日电） 科威特今天指控，24日针对科威特发动的无人机攻击是从伊拉克境内发起，警告此举将危及区域安全稳定，要求伊拉克采取必要措施，阻止其领土成为敌对行动的基地。这是科威特本周第二度遭遇类似攻击。
-
-发表时间： 25/12/2026 - 21:02
-
-科威特外交部发布声明指出，对于「来自伊拉克境内的派系、民兵及武装团体对科威特发动的卑劣攻击」，予以最强烈谴责。
-
-声明指出，「这些攻击让危险升级，破坏区域安全与稳定。」
-
-科威特22日遭到飞弹及无人机攻击，伊朗革命卫队宣称，他们发动攻击的目标是科威特一处基地内的美国爱国者飞弹防御系统。
-
-伊拉克总理柴迪（Ali al-Zaidi）面临美国施压，要求遏制伊朗对伊拉克的影响力，现正采取措施试图将支持伊朗的武装团体纳入国家管控之下。
-
-科威特对伊拉克政府的努力表示肯定，同时敦促伊拉克「采取必要措施制止这些攻击…确保其领土不被用作敌对行动的基地」。
-
-美国与以色列2月28日对伊朗发动攻击、引发中东战争以来，德黑兰已多次对波斯湾国家发动攻击。许多攻击目标是美军设施，但也包括民用区域及能源设施。
-
-科威特境内设有数座美国军事基地。11月底，科威特遭遇数个月来首次致命袭击，一架无人机发动攻击，造成两名义大利籍人士丧生。（编译：徐睿承）
+標籤：德国、中国
 
 
 ---
@@ -394,7 +464,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfc63ba2-00a7-11f2-a3c9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP04070909886.jpg&q=75"></div><p align="center"><em>两只兔狲特写。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bfc63ba2-00a7-11f2-a3c9-93f4f5b28d02/w:1024/p:16x9/AP04070909886.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>两只兔狲特写。</em></p>
 
 两只兔狲特写。 © ASSOCIATED PRESS - TOM UHLMAN摄影
 
@@ -428,7 +498,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 20:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff4d4e8b0-fee6-11f1-917a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26357548312890.jpg&q=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f4d4e8b0-fee6-11f1-917a-216aed18483f/w:1024/p:16x9/AP26357548312890.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
 
 芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。 © llmavoimat via AP摄影
 
@@ -460,7 +530,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 19:08 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8fc41ca4-f327-11f1-a0ef-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg&q=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
 
 美国国防部长赫格塞斯（Pete Hegseth） REUTERS - Evelyn Hockstein
 
@@ -510,7 +580,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 18:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44420f76-eaf2-11f1-bd4c-81bc2b1dcd65%2Fw%3A1024%2Fp%3A16x9%2FAP26331416736252.jpg&q=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
 
 塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
 
@@ -562,7 +632,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 17:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1db865b2-007d-11f2-9fd0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26358424679117.jpg&q=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1db865b2-007d-11f2-9fd0-93f4f5b28d02/w:1024/p:16x9/AP26358424679117.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
 
 2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊） AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi
 
@@ -608,7 +678,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 16:34 更改时间： 25/12/2026 - 17:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg&q=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
 
 图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。 © Saul Loeb / AFP
 
@@ -664,7 +734,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 15:42 更改时间： 25/12/2026 - 15:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F37bc9598-0071-11f2-8ec7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg&q=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/37bc9598-0071-11f2-8ec7-b345180e84f4/w:1024/p:16x9/2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
 
 2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪 REUTERS - Yara Nardi
 
@@ -684,13 +754,13 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 *2026-12-25 13:07｜更新：2026-12-25 13:11｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 25/12/2026 - 14:07
 
 古巴和美国是长期的敌对关系，华盛顿几十年来一直致力于破坏古巴共产主义政府的稳定。今年1月，美国特种部队抓获委内瑞拉总统马杜罗，让对哈瓦那军事行动的威胁再次浮出水面。几个月来，特朗普及其内阁成员不断升级对古巴领导人的威胁，声称哈瓦那政府垮台只是时间问题。美古关系正处于数十年来的最低点。总统特朗普认为古巴对美国安全构成威胁，甚至曾多次提出“吞并”古巴的可能性。但他最近的言论似乎排除了在年底前进行干预的可能性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9ee670ba-0051-11f2-91b0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
 
 2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。 © Nathan Howard / Reuters
 
@@ -732,13 +802,13 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 11:07｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 25/12/2026 - 12:07
 
 12月25日圣诞节，我们为您介绍《费加罗报》亚洲通讯员的报道，这篇以《「打倒资本主义」：在韶山，毛泽东诞辰纪念日处于高度戒备之下》为题的报道称，小「红卫兵」们在韶山不再受到欢迎。12月26日是中国共产主义奠基人毛泽东的诞辰纪念日，他的故乡现被置于高度监控之下。在「伟大舵手」逝世五十年之际，当局颁布了前所未有的限制措施，以防止在这个位于中国中部、「红色旅游」圣地发生毛派示威活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1d8aa40-ac5c-11f1-982e-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F000-C7NZ6T4.jpg&q=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1d8aa40-ac5c-11f1-982e-005056bf30b7/w:1024/p:16x9/000-C7NZ6T4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
 
 Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort. © Hector Retamal / AFP
 
@@ -785,82 +855,6 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 韶山的集会活动将显示这一微小的少数派、这股无法被抹去的力量究竟有多大分量。
 
 標籤：中国、政治、法国报纸摘要
-
-
----
-### 俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆
-
-*2026-12-25 13:05｜更新：2026-12-25 13:06｜古莉*
-
-克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。
-
-发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88c51df0-fc86-11f1-9d99-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg&q=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
-
-这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
-
-俄罗斯当局宣布，克里米亚大桥公路交通已于周五恢复，此前因乌克兰的袭击，该桥自11月起一直处于封闭状态。克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，该桥多次遭乌克兰袭击。
-
-周五，俄罗斯副总理马拉特·胡斯努林在Telegram上表示：“今天上午，克里米亚大桥的公路交通已恢复”。
-
-据俄罗斯交通部的一份声明称，经安全检查后，轻型汽车、摩托车和客运小巴可通行该桥，但卡车、电动汽车和混合动力车被禁止通行。
-
-克里米亚大桥由总统弗拉基米尔·普京于2018年主持通车，自2022年俄罗斯发动军事进攻以来，该桥多次遭到乌克兰袭击，尤其是11月期间。
-
-11月的袭击导致该桥的公路交通中断——主跨坍塌入海——并严重扰乱了这座全长19公里的桥梁上的列车运行。
-
-上周，乌克兰再次袭击了这座大桥，导致列车运行受阻。
-
-乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
-
-標籤：乌克兰战争、俄罗斯、国际
-
-
----
-### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
-
-*2026-12-25 12:03｜古莉*
-
-在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
-
-发表时间： 25/12/2026 - 13:03
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9c9f415c-0028-11f2-afa1-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg&q=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
-
-2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
-
-乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
-
-作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
-
-俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
-
-乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
-
-该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
-
-菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
-
-他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
-
-法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
-
-乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
-
-俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
-
-泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
-
-此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
-
-但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
-
-克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
-
-他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
-
-標籤：乌克兰战争、俄罗斯、乌克兰、国际
 
 
 ---
@@ -970,6 +964,82 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 
 ---
+### 俄当局宣布克里米亚大桥公路恢复通车只限轻型车辆
+
+*2026-12-25 13:05｜更新：2026-12-25 13:06｜古莉*
+
+克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，多次遭乌克兰袭击，自11月起一直处于封闭状态。
+
+发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
+
+这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
+
+俄罗斯当局宣布，克里米亚大桥公路交通已于周五恢复，此前因乌克兰的袭击，该桥自11月起一直处于封闭状态。克里米亚大桥是俄罗斯吞并克里米亚的象征之一，由普京于2018年主持通车，自2022年俄罗斯侵略乌克兰以来，该桥多次遭乌克兰袭击。
+
+周五，俄罗斯副总理马拉特·胡斯努林在Telegram上表示：“今天上午，克里米亚大桥的公路交通已恢复”。
+
+据俄罗斯交通部的一份声明称，经安全检查后，轻型汽车、摩托车和客运小巴可通行该桥，但卡车、电动汽车和混合动力车被禁止通行。
+
+克里米亚大桥由总统弗拉基米尔·普京于2018年主持通车，自2022年俄罗斯发动军事进攻以来，该桥多次遭到乌克兰袭击，尤其是11月期间。
+
+11月的袭击导致该桥的公路交通中断——主跨坍塌入海——并严重扰乱了这座全长19公里的桥梁上的列车运行。
+
+上周，乌克兰再次袭击了这座大桥，导致列车运行受阻。
+
+乌克兰的目标是摧毁这座欧洲最长的桥梁——它耗时不到四年建成，是俄罗斯吞并克里米亚的象征之一。
+
+標籤：乌克兰战争、俄罗斯、国际
+
+
+---
+### 俄乌节日停火第一阶段接近尾声 双方互指对方违反停火协议
+
+*2026-12-25 12:03｜古莉*
+
+在俄罗斯入侵乌克兰近五年之际，莫斯科并不打算延长此次（第一阶段）停火，以衔接在美国斡旋下达成的另外两次停火——即12月31日至1月2日的新年停火，及1月6日至8日的东正教圣诞节停火。
+
+发表时间： 25/12/2026 - 13:03
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
+
+2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
+
+乌克兰与俄罗斯之间的48小时圣诞停火将于周五结束，此前双方均报告了停火协议遭违反的情况，且莫斯科方面拒绝响应延长停火的呼吁。
+
+作为这场已进入第五个冬天的战争，围绕年末节日计划实施的三次48小时停火中的首次，此次停火于周三格林尼治标准时间21时01分开始，并将于周五同一时间结束。
+
+俄罗斯国防部周五指责乌克兰在此次临时停火期间共违反停火协议3556次。
+
+乌克兰方面，作为交战关键区域之一的东部顿涅茨克地区当局报告称，俄罗斯的袭击造成两人死亡、多人受伤。
+
+该州州长瓦迪姆·菲拉什金在电报Telegram上报告称：“过去24小时内，俄军13次轰炸了顿涅茨克州的多个城镇，”
+
+菲拉什金表示，多个城镇遭到爆炸性无人机袭击，尤其是距离前线约15公里的驻军城市斯洛维扬斯克，那里“四架FPV无人机发动的袭击造成1人死亡、1人受伤”。
+
+他接着说，在邻近的马洛塔拉尼夫卡村，又有1人遇难。在针对该地区多个城镇的袭击中，另有6人受伤。
+
+法新社发自基辅的消息，早在前一天，双方就已报告了违规行为，但这并未动摇停火带来的相对平静。
+
+乌克兰总统沃洛迪米尔·泽连斯基周四谴责了“俄方违反停火协议的行为”，同时指出“前线大部分地区局势平静”，且天空中已基本不见攻击型无人机。
+
+俄罗斯总统弗拉基米尔·普京在俄国家电视台上也作出了类似的评估，称存在“一些轻微的违反停火行为”，但“没有造成重大后果”。
+
+泽连斯基周四提议，这一停火期“至少应持续到圣诞节，即按照旧历（1月7日）庆祝的圣诞节”（东正教），并补充说，“最好在这些停火期结束后不要恢复敌对行动”。
+
+此举旨在维持在美国斡旋下已达成的另外两次停火期间的“枪声静默”：12月31日至1月2日的新年停火，以及1月6日至8日的东正教圣诞节停火。
+
+但尽管基辅及其欧洲伙伴呼吁维持停火，莫斯科周五再次拒绝延长停火期。
+
+克里姆林宫发言人德米特里·佩斯科夫表示：“因此，我们与特朗普总统商定了三次停火：西历圣诞节、新年和东正教圣诞节。目前，这三个时间段是已商定的”。
+
+他补充道：“昨天，（普京）总统表示他尚未收到任何延长目前这个停火期限的具体提议”。
+
+標籤：乌克兰战争、俄罗斯、乌克兰、国际
+
+
+---
 ### 世卫组织：中国公布三例MERS病毒检测结果 已召集独立专家小组审查
 
 *2026-12-25 10:27｜更新：2026-12-25 12:17｜艾米*
@@ -978,7 +1048,7 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 发表时间： 25/12/2026 - 11:27 更改时间： 25/12/2026 - 13:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。</em></p>
 
 目前尚无针对中东呼吸综合征（MERS）的特效疗法或获批疫苗。 © Kateryna KON/KKO/Science Photo Library/AFP
 
@@ -1048,13 +1118,13 @@ Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 dé
 
 *2026-12-25 10:55｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 25/12/2026 - 11:55
 
 美国与中国同意将双边贸易休战延长6个月，至2027年7月10日，暂时避免全球两大经济体重新陷入大规模关税战。不过，协议延长之际，美国国会刚通过进一步限制中国取得先进人工智能芯片及半导体制造设备的法案，中国也警告可能采取反制措施，甚至考虑收紧稀土出口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fefcb1a28-91e6-11f1-ae85-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FMEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg&q=75"></div><p align="center"><em>Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/efcb1a28-91e6-11f1-ae85-005056a97e36/w:1024/p:16x9/MEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine</em></p>
 
 Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine © 01net
 
@@ -1124,7 +1194,7 @@ Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine �
 
 发表时间： 25/12/2026 - 10:07
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ab9faee-0042-11f2-ae12-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26357329822226.jpg&q=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ab9faee-0042-11f2-ae12-dda51d11c6f2/w:1024/p:16x9/AP26357329822226.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
 
 Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
 
@@ -1135,78 +1205,6 @@ Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (
 在俄乌战争中日益凸显的“新型作战方式”中，日本政府将利用AI进行指挥与控制作为核心环节，并为相关系统建设安排了290亿日元经费。为确保决策优势，政府将投入85亿日元，试制“战术AI卫星”，通过分析在太空收集的大量信息，识别目标并预测其行进路线。此外，政府还将开始采购从潜艇内部发射的12式地对舰导弹，并投入351亿日元，在国内自主研发一种价格低廉的导弹，以补充高性能弹药的不足。
 
 標籤：日本、军费、亚洲
-
-
----
-### 九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主
-
-*2026-12-25 07:51｜更新：2026-12-25 07:54｜台北特约记者 陈筱涵*
-
-全台湾22县市新任首长 在25日同步宣誓就职，这次有14个县市换人接棒、8县市连任，六都中有四都易主。国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
-
-发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0577e850-0038-11f2-813f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26332173521427-1.jpg&q=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
-
-A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
-
-除了庆祝圣诞节与行宪纪念日以外，25 日更是全台湾22县市新任首长同步宣誓就职日。在九合一地方大选后，地方版图重洗，这次有14个县市换人接棒、8县市连任，六都中有四都易主。新北市由侯友宜交棒给李四川，台中市由卢秀燕交给何欣纯，台南市由黄伟哲交给陈亭妃，高雄市则由赖瑞隆接任。
-
-赖清德总统在平安夜表示，感谢所有参与投票、监票的国人，选务工作人员以及维护治安的警察，让台湾再次完成民主选举。地方是国家治理的基础，也是全社会防卫韧性工作的第一线，中央政府会和各县市政府团结合作，一起守护人民安全。
-
-另外，不少县市长都在社群媒体发文分享任内心路历程。卢秀燕表示，谢谢287万台中市民。陈其迈则感谢表示，高雄永远是我们心系的故乡。侯友宜提及，无论从哪种视野，我都会继续关心新北市。
-
-根据中央选举委员会资料，国民党拿下11席县市长、民进党10席、无党籍1席，全台共有8个县市政党轮替，其中6县市由蓝转绿、1县市由绿转蓝、1县市由白转蓝。
-
-民进党部表示，这次选举中10位县市长已准备就绪，将即刻上工，全力以赴，一起打造台湾好生活。
-
-国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
-
-另外，国民党也质疑，在地方公职人员宣誓就职日，却至少有16名当选人仍在看守所，包括13名县市议员、3名乡镇长，案件涉及贿选、诈领助理费及光电弊案。
-
-选举期间备受瞩目的台北市长选战，由蒋万安连任展开第二任期。蒋万安在就职时表示，未来4年必须继续推动延续性的重大政策。且市府应从市民体验出发，将重新检视及优化各项市政服务。除了既有派工及进度追踪机制，也应研议运用AI提升案件分派精准度，减少第一线公务人员确认权责及转介的时间。
-
-22县市也将同时在25日举行议员就职与正副议长选举，双北与高雄等焦点战局已陆续出炉。国民党在六都拿下台北、新北、桃园、台中4席议长，但在彰化县与基隆市则出现分裂或退党跑票挫败。
-
-標籤：台湾、选举、政治、港台
-
-
----
-### 评论：中美休战延长半年有利香港出口 亦有利中国召开「21大」前稳经济
-
-*2026-12-25 07:41｜香港特约记者 麦燕庭*
-
-中美贸易休战延长半年至明年7月10日，对颇为倚赖中美贸易的香港而言，出口业自然受惠，但有银行分析师认为，由於中美博奕仍然存在众多变数，相信进出口商会将继续把握这缓冲期推动供应炼多元化，以降低对单一中美贸易周期的倚赖。中国方面，亦可稳住经济基本面，为中共在明年下半年举行第21次代表大会(「二十一大」)前提供更多时间稳定经济，而人民币亦会继续温和升值。
-
-发表时间： 25/12/2026 - 08:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ef581d6-0036-11f2-b1eb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F25-12-%25E4%25B8%25AD%25E7%25BE%258E%25E5%25BB%25B6%25E9%2595%25BF%25E8%25B4%25B8%25E6%2598%2593%25E4%25BC%2591%25E6%2588%2598%25E5%258D%258F%25E8%25AE%25AE%25E5%258D%258A%25E5%25B9%25B4-%25E4%25B8%25AD%25E6%25B8%25AF%25E5%2590%258C%25E6%2597%25B6%25E5%258F%2597%25E6%2583%25A0-%25E4%25BD%2586%25E8%25BF%25A2%25E5%25B9%25B6%25E9%259D%259E%25E6%259C%2580%25E7%25BB%2588%25E5%258D%258F%25E8%25AE%25AE-%25E4%25BA%25A6%25E6%259C%25AA%25E8%2583%25BD%25E5%2587%258F%25E6%2585%25A2%25E6%2599%25B6%25E7%2589%2587%25E6%2588%2598%25E7%259A%2584%25E6%25AD%25A5%25E4%25BC%2590-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
-
-中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。 © 麦燕庭提供
-
-港府数据显示，香港对美国出口占总出口大约 6%，即使在美国7月加徵12.5%的《301条款》关税後，头十个月香港对美国的出口货值仍按年上升 75.6%，若单以10月计算，对美出口更是按年大升 105.2%，大大高於同期整体出口货值增幅。
-
-香港贸易发展局研究总监庞溟早前已表明，中美双方同意延长贸易休战协议会为市场带来一段稳定期，为进出口商提供了更加清晰的营运窗口，亦有利营商信心及气氛。但他同时提醒，大宗商品价格波动及地缘政治局势仍存在不确定性，可能影响香港出口的实际增长情况。
-
-渣打银行香港财富方案投资策略主管陈正荦接受香港电台访问时指出，中美延长贸易休战协议半年，对香港进出口会有明显的短期缓冲作用，因为香港和澳门的商品在未来半年可获豁免对等关税，避免关税急升的移击，令贸易企业丶物流及贷运有喘息空间，去处理订单及其他排程安排。
-
-但他补充，休战协议延长并非最终协议，而中美协议亦有众多变数，相信进出口业会把握这个缓冲期去推动供应炼多元化，例如开拓东盟和中东等新兴市场，以降低对单一中美贸易同期的倚赖。
-
-一般分析亦指出，关税急升风险降温有助支撑亚太股市丶离岸人民币表现与转口贸易信心，香港作为连接中国内地与国际资金的枢纽，政策可预期性有助留住参与者。不过，商会忧虑，在既有的基础关税丶301 关税与个别行业措施叠加，不少港企对美国出口的实际税率仍处於高位，单靠休战延期难以完全扭转利润受压的状况。
-
-贸易休战非晶片战停步 美国防堵延向下游供应链
-
-中国方面，商务部研究院研究员周密向传媒表示，延期半年有利於企业合理安排库存丶组织生产丶稳定上下游供应链，对双边贸易稳定丶企业经营和就业都具有积极意义，有望产生较好的经济效应。
-
-陈正荦更指出，中国今年的经济增长有赖出口强劲，延长协议意味可以稳住出口和经济基本面；另外亦可令出口企业免受关税突然大幅上调带来的冲击，为中国经济调整丶甚至是举行「二十一大」前继续稳定经济面提供更多时间。
-
-延长协议的消息公布後，带动了人民币汇价， 陈正荦相信，人民币汇价在明年上半年会继续温和上升，他解释，中国今年的强劲出口表现主要倚靠人工智能等高科投制造业，休战可令这升势延长；美国亦会因协议而令通胀得以放缓，联邦储备局的即时加息压力亦可消融，令美元向上的动力减弱，在一加一减的情况下，会造就人民币温和升值条件。
-
-他又说，除人民币受惠外，延长协议对风险资产和股市情绪亦有势助，这从整个亚太股市反应正面便可看见，他相信，受此影响，与中国经济丶商品贸易高度连结的货币亦会上升，澳元丶新西兰元和韩元会受惠。
-
-不过，台湾经济研究院景气预测中心主任孙明德向中央社指出，中美休战仅限於贸易战层面，晶片战仍在持续，尤其美国对中国的晶片科技封锁是长期趋势，难以扭转。另外，该院产经资料库总监刘佩真表示，美国防堵晶片违规流向的监管触角正逐步向供应链下游延伸，由於国际半导体设备大厂在大陆的营收占比普遍达两至四成，中国订单不确定性将对台商带来风险。
-
-標籤：中美贸易战、香港、经济、港台
 
 
 ---
@@ -1482,6 +1480,78 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主
+
+*2026-12-25 07:51｜更新：2026-12-25 07:54｜台北特约记者 陈筱涵*
+
+全台湾22县市新任首长 在25日同步宣誓就职，这次有14个县市换人接棒、8县市连任，六都中有四都易主。国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
+
+发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0577e850-0038-11f2-813f-c96e65c7c051/w:1024/p:16x9/AP26332173521427-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
+
+A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
+
+除了庆祝圣诞节与行宪纪念日以外，25 日更是全台湾22县市新任首长同步宣誓就职日。在九合一地方大选后，地方版图重洗，这次有14个县市换人接棒、8县市连任，六都中有四都易主。新北市由侯友宜交棒给李四川，台中市由卢秀燕交给何欣纯，台南市由黄伟哲交给陈亭妃，高雄市则由赖瑞隆接任。
+
+赖清德总统在平安夜表示，感谢所有参与投票、监票的国人，选务工作人员以及维护治安的警察，让台湾再次完成民主选举。地方是国家治理的基础，也是全社会防卫韧性工作的第一线，中央政府会和各县市政府团结合作，一起守护人民安全。
+
+另外，不少县市长都在社群媒体发文分享任内心路历程。卢秀燕表示，谢谢287万台中市民。陈其迈则感谢表示，高雄永远是我们心系的故乡。侯友宜提及，无论从哪种视野，我都会继续关心新北市。
+
+根据中央选举委员会资料，国民党拿下11席县市长、民进党10席、无党籍1席，全台共有8个县市政党轮替，其中6县市由蓝转绿、1县市由绿转蓝、1县市由白转蓝。
+
+民进党部表示，这次选举中10位县市长已准备就绪，将即刻上工，全力以赴，一起打造台湾好生活。
+
+国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。
+
+另外，国民党也质疑，在地方公职人员宣誓就职日，却至少有16名当选人仍在看守所，包括13名县市议员、3名乡镇长，案件涉及贿选、诈领助理费及光电弊案。
+
+选举期间备受瞩目的台北市长选战，由蒋万安连任展开第二任期。蒋万安在就职时表示，未来4年必须继续推动延续性的重大政策。且市府应从市民体验出发，将重新检视及优化各项市政服务。除了既有派工及进度追踪机制，也应研议运用AI提升案件分派精准度，减少第一线公务人员确认权责及转介的时间。
+
+22县市也将同时在25日举行议员就职与正副议长选举，双北与高雄等焦点战局已陆续出炉。国民党在六都拿下台北、新北、桃园、台中4席议长，但在彰化县与基隆市则出现分裂或退党跑票挫败。
+
+標籤：台湾、选举、政治、港台
+
+
+---
+### 评论：中美休战延长半年有利香港出口 亦有利中国召开「21大」前稳经济
+
+*2026-12-25 07:41｜香港特约记者 麦燕庭*
+
+中美贸易休战延长半年至明年7月10日，对颇为倚赖中美贸易的香港而言，出口业自然受惠，但有银行分析师认为，由於中美博奕仍然存在众多变数，相信进出口商会将继续把握这缓冲期推动供应炼多元化，以降低对单一中美贸易周期的倚赖。中国方面，亦可稳住经济基本面，为中共在明年下半年举行第21次代表大会(「二十一大」)前提供更多时间稳定经济，而人民币亦会继续温和升值。
+
+发表时间： 25/12/2026 - 08:41
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6ef581d6-0036-11f2-b1eb-c96e65c7c051/w:1024/p:16x9/25-12-%E4%B8%AD%E7%BE%8E%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%8D%8A%E5%B9%B4-%E4%B8%AD%E6%B8%AF%E5%90%8C%E6%97%B6%E5%8F%97%E6%83%A0-%E4%BD%86%E8%BF%A2%E5%B9%B6%E9%9D%9E%E6%9C%80%E7%BB%88%E5%8D%8F%E8%AE%AE-%E4%BA%A6%E6%9C%AA%E8%83%BD%E5%87%8F%E6%85%A2%E6%99%B6%E7%89%87%E6%88%98%E7%9A%84%E6%AD%A5%E4%BC%90-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
+
+中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。 © 麦燕庭提供
+
+港府数据显示，香港对美国出口占总出口大约 6%，即使在美国7月加徵12.5%的《301条款》关税後，头十个月香港对美国的出口货值仍按年上升 75.6%，若单以10月计算，对美出口更是按年大升 105.2%，大大高於同期整体出口货值增幅。
+
+香港贸易发展局研究总监庞溟早前已表明，中美双方同意延长贸易休战协议会为市场带来一段稳定期，为进出口商提供了更加清晰的营运窗口，亦有利营商信心及气氛。但他同时提醒，大宗商品价格波动及地缘政治局势仍存在不确定性，可能影响香港出口的实际增长情况。
+
+渣打银行香港财富方案投资策略主管陈正荦接受香港电台访问时指出，中美延长贸易休战协议半年，对香港进出口会有明显的短期缓冲作用，因为香港和澳门的商品在未来半年可获豁免对等关税，避免关税急升的移击，令贸易企业丶物流及贷运有喘息空间，去处理订单及其他排程安排。
+
+但他补充，休战协议延长并非最终协议，而中美协议亦有众多变数，相信进出口业会把握这个缓冲期去推动供应炼多元化，例如开拓东盟和中东等新兴市场，以降低对单一中美贸易同期的倚赖。
+
+一般分析亦指出，关税急升风险降温有助支撑亚太股市丶离岸人民币表现与转口贸易信心，香港作为连接中国内地与国际资金的枢纽，政策可预期性有助留住参与者。不过，商会忧虑，在既有的基础关税丶301 关税与个别行业措施叠加，不少港企对美国出口的实际税率仍处於高位，单靠休战延期难以完全扭转利润受压的状况。
+
+贸易休战非晶片战停步 美国防堵延向下游供应链
+
+中国方面，商务部研究院研究员周密向传媒表示，延期半年有利於企业合理安排库存丶组织生产丶稳定上下游供应链，对双边贸易稳定丶企业经营和就业都具有积极意义，有望产生较好的经济效应。
+
+陈正荦更指出，中国今年的经济增长有赖出口强劲，延长协议意味可以稳住出口和经济基本面；另外亦可令出口企业免受关税突然大幅上调带来的冲击，为中国经济调整丶甚至是举行「二十一大」前继续稳定经济面提供更多时间。
+
+延长协议的消息公布後，带动了人民币汇价， 陈正荦相信，人民币汇价在明年上半年会继续温和上升，他解释，中国今年的强劲出口表现主要倚靠人工智能等高科投制造业，休战可令这升势延长；美国亦会因协议而令通胀得以放缓，联邦储备局的即时加息压力亦可消融，令美元向上的动力减弱，在一加一减的情况下，会造就人民币温和升值条件。
+
+他又说，除人民币受惠外，延长协议对风险资产和股市情绪亦有势助，这从整个亚太股市反应正面便可看见，他相信，受此影响，与中国经济丶商品贸易高度连结的货币亦会上升，澳元丶新西兰元和韩元会受惠。
+
+不过，台湾经济研究院景气预测中心主任孙明德向中央社指出，中美休战仅限於贸易战层面，晶片战仍在持续，尤其美国对中国的晶片科技封锁是长期趋势，难以扭转。另外，该院产经资料库总监刘佩真表示，美国防堵晶片违规流向的监管触角正逐步向供应链下游延伸，由於国际半导体设备大厂在大陆的营收占比普遍达两至四成，中国订单不确定性将对台商带来风险。
+
+標籤：中美贸易战、香港、经济、港台
+
+
+---
 ### 美国收紧移民退税资格 H-1B工作签证受影响
 
 *2026-12-24 18:01*
@@ -1490,7 +1560,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 19:01
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026 © Brian Snyder / Reuters
 
@@ -1532,7 +1602,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 16:03 更改时间： 24/12/2026 - 16:38
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57d27498-ff94-11f1-887f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26357596835947.jpg&q=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
 
 2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。 AP Photo/Majdi Mohammed - Majdi Mohammed
 
@@ -1564,7 +1634,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 12月24号（周四）出版发行，标注日期为25，26号的法国晚报世界报的头版头条聚焦经济疲惫不堪的古巴，生活在美国军事干预的威胁之下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3fc850-feb3-11f1-b3d6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg&q=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3fc850-feb3-11f1-b3d6-93f4f5b28d02/w:1024/p:16x9/2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
 
 2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。 REUTERS - Norlys Perez
 
@@ -1606,7 +1676,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 19:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9bf527e0-1204-11ea-80ac-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fterres_rares_rfi_0.jpg&q=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9bf527e0-1204-11ea-80ac-005056a99247/w:1024/p:16x9/terres_rares_rfi_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
 
 存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
 
@@ -1642,7 +1712,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -1674,7 +1744,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 24/12/2026 - 22:20
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03e7bd64-fd8e-11f1-96f1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmiami-01.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/03e7bd64-fd8e-11f1-96f1-216aed18483f/w:1024/p:16x9/miami-01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
 
@@ -1693,64 +1763,6 @@ Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc T
 中国商务部发言人在一份声明中表示：“此次延期符合两国人民的期望，将为中美经贸合作以及全球经济带来更大的确定性和稳定性。”
 
 標籤：芯片、美洲
-
-
----
-### 特朗普：古巴将会发生“非常壮观的事情”
-
-*2026-12-24 21:11*
-
-美洲 – 周四，特朗普表示，他将在“未来几周内”决定美国是否可能对古巴进行军事干预。与此同时，华盛顿正加大对古巴的压力。“我们不知道，但未来几周内我们会做出决定，”这位美国总统在平安夜接受NBC新闻电话采访时说道。
-
-发表时间： 24/12/2026 - 22:11
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa1d744c0-ffde-11f1-a15d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fdonald-trump-g20-doral-2026-ca04e7-0-1x.jpeg&q=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
-
-Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba AFP - OLI SCARFF
-
-“我们不知道他们是否在制造武器或其他什么，但我们会查明这一点，”他补充道。特朗普的这番言论似乎排除了在年底前对古巴进行军事干预的可能性。周五，当被问及是否有可能推翻哈瓦那的领导人时，他曾表示，未来两年内，甚至可能“更早”，古巴将会发生“非常壮观和积极的事情”。
-
-对此，古巴总统米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）誓言，任何潜在的侵略者都将面临“人间地狱”。迪亚斯-卡内尔先生强调：“美国对古巴发动军事攻击没有任何军事、安全或其他方面的理由。”他补充说，这样的行动将构成“反人类罪”。
-
-美国军方周二还宣布，正在古巴关塔那摩湾海军基地附近进行军事演习。
-
-自2026年初委内瑞拉总统尼古拉斯·马杜罗被捕以来，华盛顿不断加大对哈瓦那（加拉加斯的盟友）的压力。
-
-特朗普曾多次提及“占领”这个共产主义岛国的可能性，他的政府认为古巴对美国安全构成威胁。华盛顿还对古巴实施了事实上的石油封锁，并加强了对古巴领导人和一些官方机构的制裁。
-
-联合国秘书长安东尼奥·古特雷斯周三对围绕古巴日益激烈的暴力言论表示“深切关注”。
-
-標籤：古巴、美洲
-
-
----
-### 中国证实中美贸易休战延至明年7月
-
-*2026-12-24 21:09*
-
-中美 – 美国财政部长贝森特于12月23日在X网站上宣布，美中两国将把互惠关税休战期延长至2027年7月10日。中国商务部证实，中美同意将贸易休战期再延长半年至明年7月10日，称此举将为世界经济注入更多确定性和稳定性。
-
-发表时间： 24/12/2026 - 22:09
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8673b5cc-f86a-11f1-8bb3-67d163873a02%2Fw%3A1024%2Fp%3A16x9%2FAP26348665517885.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
-
-Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
-
-贝森特在声明中表示：“延长休战期的目的是为了避免在我们重建关键产业的过程中，经济遭受不必要的冲击。”他还补充道：“我们的首要任务仍然是维护美国的安全、保障供应链的稳定以及促进公民的经济繁荣。我们将继续与中国伙伴合作，构建一种能够吸引更多制造业回流美国的贸易关系。”
-
-中国商务部发言人周四表示：“此次延期符合两国人民的期望，将为中美经贸合作以及全球经济带来更大的确定性和稳定性。” 他在一份声明中强调：“中方愿在经贸磋商机制框架内继续与美国开展建设性对话。”
-
-美国总统特朗普对延期表示欢迎，并将其归功于他与中国国家主席习近平之间“非常牢固的关系”。他在佛罗里达州海湖庄园举行的一次活动上补充道：“这将使我们能够继续取得前所未有的进展，将关键产业带回美国，并在避免破坏美国经济稳定的同时，重新平衡我们的贸易关系。”
-
-此前的延期是在9月23日，原定于2027年1月10日到期。尽管如此，中美之间的紧张关系依然持续，美国政府不断呼吁北京“全面、立即”履行其承诺。北京方面则批评华盛顿加征新关税，最近一次是在11月底，并正在考虑采取报复措施，这有可能再次引发贸易战。
-
-近几个月来，特朗普和习近平主席多次会晤，继北京、华盛顿、深圳会晤之后，2026年中美元首第四次面对面会晤，创造了中美元首交往的历史。
-
-上周，美国众议院通过了一项禁止进口中国汽车的法案，以及一项旨在阻止向中国出口半导体及其制造设备的法案——北京方面认为这些法案违反了国际贸易规则。特朗普刚刚就此表态说：尽管自己对此持保留态度，但他不会动用总统否决权。
-
-中国商务部发言人周二发表声明称，中方“强烈敦促”美国“立即停止错误做法”。北京方面还通过外交部发言人威胁称，如果华盛顿“一意孤行”，中方将采取“反制措施”。这表明太平洋两岸的紧张局势依然严峻。
-
-標籤：中国、美洲
 
 
 ---
@@ -1878,7 +1890,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 24/12/2026 - 11:51
 
@@ -2114,7 +2126,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 *2026-12-23 10:53｜更新：2026-12-23 11:10｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 23/12/2026 - 11:53
 
@@ -2244,7 +2256,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 22/12/2026 - 11:16
 
@@ -2370,7 +2382,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 发表时间： 21/12/2026 - 22:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9f3d711a-fd83-11f1-b023-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fafp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg&q=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9f3d711a-fd83-11f1-b023-216aed18483f/w:1024/p:16x9/afp-20180607-f0217380-v1-highres-merscoronavirusillustration-taille1200-6b2931212b68c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS.</em></p>
 
 Il n’existe actuellement ni traitement spécifique ni vaccin homologué contre le MERS. © Kateryna KON/KKO/Science Photo Library/AFP
 

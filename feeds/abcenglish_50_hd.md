@@ -1,3 +1,23 @@
+### Breaking: Telstra investigating mobile user issue
+
+*2026-12-26 08:37*
+
+As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.
+
+標籤：Telecommunications Services Industry、Mobile Phones、Information and Communication
+
+
+---
+### Breaking: Search and rescue operation underway as car goes off Darwin wharf
+
+*2026-12-26 08:21｜Tilda Colling*
+
+Northern Territory police are conducting a search and rescue operation at a popular Darwin wharf after a car has "gone off" the edge.
+
+標籤：Police
+
+
+---
 ### Pope Leo urges world to 'wake up' in Christmas message
 
 *2026-12-26 07:43｜Rex Siu*
@@ -38,7 +58,7 @@ An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified
 
 
 ---
-### Electrolux says credit card-skimming code affected its websites since September
+### Electrolux says credit card-skimming code affected websites since September
 
 *2026-12-26 05:45｜Dan Harrison*
 
@@ -148,11 +168,11 @@ A 39-year-old man who allegedly struck a police officer with his car in Alice Sp
 
 
 ---
-### Live: Palm Beach XI takes the lead late on day one
+### Palm Beach XI takes the lead late on day one
 
 *2026-12-26 00:58｜Andrew McGarry*
 
-Supermaxi Tribeca Loyal leads down the NSW coast but Palm Beach XI makes a charge late on day one of the Sydney to Hobart race. Follow live.
+Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.
 
 標籤：Sailing、Sport
 
@@ -225,23 +245,3 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.
 
 標籤：Cricket、Sport
-
-
----
-### NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up
-
-*2026-12-25 21:24｜Piper Duffy and Miriah Davis*
-
-More than 1,000 emergency service volunteers have been out in the community since Christmas Eve when wild weather wreaked havoc across NSW.
-
-標籤：Weather Warnings
-
-
----
-### ACT's most popular girl's name appeared for the first time this year
-
-*2026-12-25 21:15｜Charlie Gore*
-
-The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.
-
-標籤：Babies、Children、Human Interest

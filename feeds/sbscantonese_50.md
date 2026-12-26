@@ -1,3 +1,11 @@
+### 陳列 28 年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐
+
+*2026-12-26 19:58*
+
+聖誕樹大家見得多，但利用人體取出來的膽結石砌成的聖誕樹，相信大家未必見過。 #sbsaudiopodc#sbsaudiopodcast #sbscantonese #cantonese ast
+
+
+---
 ### SBS廣東話新聞（2026 年 12 月 26 日）
 
 *2026-12-26 10:21*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-19 13:17*
 
 聖誕將近，兩位活躍於雪梨的街頭表演者馬富平 (Jacky)、何可 (Kaye)，分享為何堅持透過歌聲，於佳節將歡樂與祝蝠傳遞大眾的 Busking 經驗，並揭露街頭表演時不守規矩，隨時可以被驅趕。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 獨遊薩摩亞 為何Mavis在酒店門外苦等兩小時？
-
-*2026-12-19 10:14*
-
-被譽為「世界邊緣」兼全球最早日出的南太平洋島國薩摩亞 (Samoa)，市區基建比想像中先進，但澳洲港人咖啡師李越芙 (Mavis) 遇上差點要「出街瞓」的驚險經歷。 #sbsaudiopodcast #sbscantonese #cantonese

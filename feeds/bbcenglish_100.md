@@ -22,6 +22,14 @@ Emma Heming Willis says it would increase research into the condition that has t
 
 
 ---
+### Man arrested on suspicion of Christmas Day murder
+
+*2026-12-26 08:08*
+
+The woman was pronounced dead at the scene and a 59-year-old man is being questioned.
+
+
+---
 ### Japan's defence minister admits communication failures in soldier's death
 
 *2026-12-26 05:10*
@@ -30,19 +38,11 @@ The case of a young soldier allegedly beaten to death during a training session 
 
 
 ---
-### Rescuers search for survivors after deadly Ecuador landslides
+### Watch: Thousands gather on beaches for Christmas Day swims
 
-*2026-12-26 03:50*
+*2026-12-26 08:09*
 
-At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
-
-
----
-### Harry Potter fans and critics give their verdicts on new TV show
-
-*2026-12-25 17:42*
-
-After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.
 
 
 ---
@@ -51,6 +51,14 @@ After years of waiting, the first two episodes of the new Harry Potter TV show a
 *2026-12-26 00:00*
 
 How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
+
+
+---
+### Harry Potter fans and critics give their verdicts on new TV show
+
+*2026-12-25 17:42*
+
+After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 
 
 ---
@@ -78,6 +86,14 @@ Alice Goodridge's career is built around swimming in cold water but things chang
 
 
 ---
+### From backstabbing to books - Rachel Duffy a year on from Traitors win
+
+*2026-12-26 07:43*
+
+The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".
+
+
+---
 ### Al Jazeera network banned from operating in Pakistan
 
 *2026-12-26 07:05*
@@ -94,11 +110,19 @@ This year's traditional Christmas message had a personal feel to it having been 
 
 
 ---
-### At least 14 elderly killed in retirement home fire in southern Brazil
+### Rescuers search for survivors after deadly Ecuador landslides
 
-*2026-12-26 05:23*
+*2026-12-26 03:50*
 
-A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.
+At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
+
+
+---
+### Boko Haram kills 56 Chad soldiers near Niger border, army says
+
+*2026-12-26 08:34*
+
+The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
 
 
 ---
@@ -118,19 +142,27 @@ The lucky player becomes the fourth British winner of the EuroMillions jackpot t
 
 
 ---
-### US storms leave thousands without power and travel disrupted on Christmas Day
-
-*2026-12-25 21:15*
-
-The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
-
-
----
 ### German voice actors fear being dubbed out of existence by AI
 
 *2026-12-26 00:15*
 
 Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
+
+
+---
+### Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026
+
+*2026-12-24 00:09*
+
+A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
+
+
+---
+### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
+
+*2026-12-25 01:25*
+
+How much attention did you pay to what happened in the world between January and March 2026?
 
 
 ---
@@ -182,19 +214,27 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Why Donnarumma is struggling - and what Man City should do
+
+*2026-12-26 08:28*
+
+Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.
+
+
+---
+### 'It felt like the backyard' - LeBron and Bronny make father-son history
+
+*2026-12-26 08:53*
+
+LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.
+
+
+---
 ### The reasons behind Liverpool's curious running stats
 
 *2026-12-26 06:25*
 
 Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
-
-
----
-### 66 goals in 10 games - the most remarkable day in English football history?
-
-*2026-12-25 12:02*
-
-If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
 
 
 ---
@@ -206,16 +246,16 @@ After winning the F1 Academy title, Alisha Palmowski is preparing to compete at 
 
 
 ---
+### 66 goals in 10 games - the most remarkable day in English football history?
+
+*2026-12-25 12:02*
+
+If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
+
+
+---
 ### The 26 best sports photos of 2026 - and the stories behind them
 
 *2026-12-25 08:35*
 
 How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
-
-
----
-### Who am I? Plus today's other quizzes
-
-*2026-12-26 06:27*
-
-Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.

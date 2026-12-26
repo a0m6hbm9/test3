@@ -1,3 +1,95 @@
+### 捍卫多元宗教和谐 砂拨6.85亿挺UNIFOR
+
+*2026-12-26 08:44｜Bong Yi Sien*
+
+砂拉越政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-79.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋26日讯）砂政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，这笔庞大的拨款体现了砂政府致力照顾各宗教社群需求的承诺。
+
+当中，5亿6500万令吉用于协助各宗教膜拜场所，另外1亿2000万令吉则用于支援教会及宗教使命活动。
+
+“砂政府的政策是确保所有群体都能参与其中，共同把砂拉越建设得更美好。”
+
+阿邦佐哈里是今日出席圣公会古晋教区2026年圣诞节门户开放活动后，受访时，如是表示。
+
+他也希望各宗教团体能够继续在人力资本发展、教育及社会福祉方面发挥作用，不分背景地协助有需要的人。
+
+阿邦佐哈里强调，这项努力也符合2030年后疫情发展策略的三大核心支柱，即经济繁荣、社会包容以及环境永续。
+
+他补充，随着全球经济格局不断演变，科技扮演的角色越来越重要，因此必须确保砂人民具备的足够的知识与技能，掌握并善用科技，才能与世界接轨。
+
+他有信心，只要砂拉越继续维持和平与和谐，就能稳步向前，取得比国内其他州属更亮眼的发展成就。
+
+
+---
+### 【气象局警报】砂多地料迎2天持续降雨
+
+*2026-12-26 08:40｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/943750153_2238918390310511_5749616253552050222_n.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋26日讯）大马气象局在今天下午2点发布持续降雨警报，预测西马东海岸、柔佛部分地区，以及砂拉越多个省份，未来几天将迎来持续降雨。
+
+根据气象局文告，当局预测砂拉越南部多个地区将从下周一起迎来连续降雨。受影响的地区包括古晋、三马拉汉、西连，以及木中省的浮刹和甲望，还有斯里阿曼省的龙芽和板督。
+
+气象局指出，这波持续降雨预计将从下星期一（12月28日）持续至星期二（12月29日）。
+
+西马方面，受影响的地区包括登嘉楼全境、彭亨的关丹、北根和云冰，以及柔佛的丰盛港和哥打丁宜。当地预料将持续降雨至星期天（12月27日）。
+
+当局促请受影响地区的民众提高警惕，时刻留意最新天气变化，并提前做好防范准备。
+
+
+---
+### 古晋南市深化对华交流 青年计划开启合作新篇章
+
+*2026-12-26 08:38｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-15.25.02.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（中国镇江26日讯）古晋南市市政局与中国江苏省镇江市进一步深化长期友好关系，双方正式签署《青年交流计划协议》，为两市双边合作开启新篇章。
+
+此次协议签署，标志着古晋南市与镇江长达14年的友好关系迈入新的阶段。两市于2012年12月3日签署《建立友好城市关系谅解备忘录》，正式缔结友好城市关系。
+
+古晋南市市长拿督黄鸿圣在签署仪式上表示，这项协议体现双方致力于将长期建立的友谊转化为具体且具实际意义的合作，尤其是加强年轻一代之间的交流。
+
+他说，友好城市关系的真正价值，不在于签署了多少协议，而在于这些协议能为两地人民带来多少实际机会与利益。
+
+“建立友好城市关系是一项承诺；加强交流与合作是一份责任；将这份友谊传承给下一代，则是我们共同的使命。”
+
+黄鸿圣强调，青年交流计划将为两地年轻人提供机会，拓展国际视野、提升跨文化沟通能力、增进彼此了解，并学习欣赏不同文化与生活方式。
+
+通过这项计划，古晋青年将有机会亲身了解中国的发展成就、科技进步及丰富的文化遗产；而镇江青年则能够体验砂拉越独特的多元文化社会、种族与宗教和谐，以及丰富的自然资源。
+
+“我们的目标不仅是培育优秀学生，更希望培养具备国际视野、尊重多元文化、勇于创新，并愿意为社会作出贡献的未来领袖。”
+
+除了青年及文化交流，黄鸿圣也期望，古晋南市与镇江长期建立的友好关系，能够进一步推动贸易与投资、科技创新、绿色能源、旅游、现代农业、数字经济、人才培育及可持续城市发展等领域的合作。
+
+他指出，镇江在工业发展、先进制造业及科技创新方面的优势，与砂当前的经济转型方向相辅相成，尤其是在氢能源、再生能源、数字经济、半导体及其他高附加值产业领域。
+
+通过友好城市合作平台，双方可进一步促进两地商界交流，鼓励互访、探索投资机会，并推动科技交流与资源共享。
+
+“友好城市关系不应仅成为文化交流的桥梁，也应成为推动经济增长、创造就业机会及提升人民生活素质的重要平台。”
+
+黄鸿圣也强调，双方在环境保护及可持续城市发展方面具有进一步合作的潜力，并指出砂推动绿色发展的各项举措，与中国致力于绿色及低碳发展的方向高度契合。
+
+作为致力于环境可持续发展及落实联合国可持续发展目标（SDGs）的地方政府，古晋南市市政局期待与镇江加强绿色城市规划、智慧城市管理、废弃物管理、环境教育、节能、减少碳排放及绿色科技应用等方面的交流与合作。
+
+他有信心，青年交流计划协议的签署将成为推动更广泛合作的催化剂，让双方合作从政府层面进一步延伸至民间交流，为两地创造长远利益。
+
+“2012年，我们播下了友谊的种子；今天，我们共同培育这份友谊。展望未来，希望这份情谊继续茁壮成长、开花结果，让两地人民及世世代代都能从中受惠。”
+
+他希望，年轻一代能够延续这份友谊，让经贸合作推动共同发展，并将绿色发展打造为两座城市共同承担的责任。
+
+此次协议签署，再次彰显古晋南市与镇江致力于深化友好关系、促进相互了解，并通过具实质意义及可持续性的合作，为下一代创造更多发展机会的共同承诺。
+
+出席签署仪式者包括古晋南市市政局儿童友好城市倡议（CFCI）主席郑神彬市议员、高级助理秘书刘立莲、镇江市委常委Yin Min、镇江市教育局党委书记Shi Jie，以及镇江市外事办公室主任Zhao Mi。
+
+
+---
 ### 砂盟挺团结政府至国会解散
 
 *2026-12-26 07:26｜Wee Sing Chia*
@@ -28,7 +120,7 @@
 
 *2026-12-26 04:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2023/04/PIXX-20230419-ENVATO-COVID-SWABTEST.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
 
 （希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
 
@@ -41,86 +133,6 @@
 与此同时，24名流感患者被送入加护病房，另有4名冠病患者需要插管治疗。
 
 希腊国家公共卫生组织指出，受监测地区的污水样本中，甲型流感病毒和新冠病毒的含量，依然处于极高水平。
-
-
----
-### 安华：严打公款流失 杜绝滥权裙带关系
-
-*2026-12-26 03:35｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
-
-（浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
-
-他说，政府在打击资金流失问题上绝不妥协，即使相关行动可能引起相关各方的不满，也不会因此退让。
-
-他说，拯救国家免受资金流失的影响，必须成为政府的首要任务，因为利用政府、部门及机构的职权谋取个人财富的行为，绝不能继续被纵容。
-
-安华指出，这类行为包括将政府合同、工程项目及奖学金，授予不符合资格的家庭成员或因私人关系而获得优待的人士。
-
-“为了拯救国家免受资金流失的侵害，我们绝不能妥协，无论是政治领袖、专业人士还是行政人员，凡是受托承担公共责任的人士，若利用部门或机构职权，为自己谋取不应得的财富，因为他们是自己的子女或亲属，就将政府合约、工程项目及奖学金授予他们，这种行为必须彻底制止。”
-
-安华表示，所有人都应根据各自的资格与公平原则获得应有的机会，而不是凭借亲属关系或个人利益获得优待。
-
-另一方面，他指出，大马皇家警察、大马反贪污委员会及其他执法机构采取积极行动，已成功揭发更多犯罪活动及舞弊案件。
-
-他说，国家安全取决于政府能否专注于经济发展、保障人民福祉，尤其是低收入群体的利益，以及持续遏制资金流失问题。
-
-
----
-### 国家元首谕令巫统部长留任 安华：维护政治经济稳定
-
-*2026-12-26 03:22｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
-
-（浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
-
-他表示，该谕令体现了陛下的英明，充分考虑到政治稳定、经济管理以及人民福祉的重要性。
-
-他指出，国家元首所作出的明确谕令应获得正面回应，并强调，政治稳定是确保国家持续发展，以及维护经济稳定的重要基础。
-
-“对于国家元首苏丹依布拉欣陛下所作出的明确谕令，我们应当给予正面回应。陛下展现了英明的领导，充分考量国家对政治稳定、良好经济管理，以及社会福利与福祉的需求。”
-
-他说，有时候，政治领袖在权力争夺过程中，往往忽略了人民所面对的问题，而与许多政局动荡、经济局势不明朗的国家相比，马来西亚能够保持稳定，是非常重要的。
-
-另一方面，针对早前提交辞职信的部长及副部长去留问题，安华表示，相关决定将暂缓处理，以给予有关人士时间，在近期内最终确定各自的立场。
-
-安华指出，他尊重所有内阁成员的立场，包括来自巫统的部长，并强调，对于他们在政府任职期间的工作表现及合作关系，他并无任何不满。
-
-“陛下审阅后指出，除了目前合法受委的副首相职位，即由来自砂拉越、代表砂盟（GPS）的拿督斯里法迪拉担任之外，其余相关职位则悬空。”
-
-“我当然会遵从陛下的谕令。我希望政府能够保持稳固与团结，也希望所有人能够如常继续参与政府运作。”
-
-对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
-
-此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
-
-
----
-### 安华：仍获128名国会议员支持 无需解散国会
-
-*2026-12-25 09:06｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
-
-（浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
-
-他说，目前国家行政运作顺畅，也没有出现任何足以构成解散国会理由的问题。
-
-“为什么要解散国会？我们还有一年的任期，有什么理由要解散国会？政府仍获得128名国会议员支持，哪里不稳定了？是发展项目停摆、拨款不足，还是经济衰退？一切都进展顺利，根本没有理由解散国会，除非是为了满足少数人想要掌权的欲望。”
-
-安华今日在浮罗交怡的阿依莎清真寺，完成周五祈祷后，接受媒体访问时，这么表示。
-
-他也重申，一旦失去多数国会议员的支持，他愿意辞去首相职务，不过，目前政府的地位依然稳固。
-
-“如果有充分的依据证明我已失去支持，我就会退位。但目前我仍获得强而有力的支持，各项工作也进展顺利。我知道有些人感到不满，是因为我们态度强硬。他们沿用过去的手段为自己敛财，打着马来人和伊斯兰的旗号。如今，我绝不允许他们这么做。鉴于过去几周发生的事情，我将采取更强硬的立场，有些人在面对打击时会软弱下来，但我不会。”
-
-巫统本周一宣布撤回对团结政府的支持，并表明对安华的领导失去信心。
-
-巫统主席拿督斯里阿末扎希也宣布辞去副首相职务，另有7名来自巫统的部长及5名副部长一并辞职。
-
-随着政局出现变化，包括巫统及反对党在内的多方，纷纷促请解散国会。
 
 
 ---
@@ -160,11 +172,37 @@ Dengan penarikan 30 kerusi daripada BN, Kerajaan MADANI masih mempunyai 126 keru
 
 
 ---
+### 安华：仍获128名国会议员支持 无需解散国会
+
+*2026-12-25 09:06｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=1200&ssl=1&quality=75"></div>
+
+（浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
+
+他说，目前国家行政运作顺畅，也没有出现任何足以构成解散国会理由的问题。
+
+“为什么要解散国会？我们还有一年的任期，有什么理由要解散国会？政府仍获得128名国会议员支持，哪里不稳定了？是发展项目停摆、拨款不足，还是经济衰退？一切都进展顺利，根本没有理由解散国会，除非是为了满足少数人想要掌权的欲望。”
+
+安华今日在浮罗交怡的阿依莎清真寺，完成周五祈祷后，接受媒体访问时，这么表示。
+
+他也重申，一旦失去多数国会议员的支持，他愿意辞去首相职务，不过，目前政府的地位依然稳固。
+
+“如果有充分的依据证明我已失去支持，我就会退位。但目前我仍获得强而有力的支持，各项工作也进展顺利。我知道有些人感到不满，是因为我们态度强硬。他们沿用过去的手段为自己敛财，打着马来人和伊斯兰的旗号。如今，我绝不允许他们这么做。鉴于过去几周发生的事情，我将采取更强硬的立场，有些人在面对打击时会软弱下来，但我不会。”
+
+巫统本周一宣布撤回对团结政府的支持，并表明对安华的领导失去信心。
+
+巫统主席拿督斯里阿末扎希也宣布辞去副首相职务，另有7名来自巫统的部长及5名副部长一并辞职。
+
+随着政局出现变化，包括巫统及反对党在内的多方，纷纷促请解散国会。
+
+
+---
 ### Anwar beri amaran tindakan lebih tegas terhadap penyelewengan, ketirisan
 
 *2026-12-25 09:58｜更新：2026-12-25 10:00｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
 
 LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim memberi amaran akan bertindak lebih tegas terhadap kegiatan penyelewengan, kebocoran dana awam dan penyalahgunaan kuasa oleh mana-mana pihak.
 
@@ -190,7 +228,7 @@ Anwar berkata keselamatan negara bergantung pada tumpuan terhadap pembangunan ek
 
 *2026-12-25 09:48｜更新：2026-12-25 10:20｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
 
 LANGKAWI, 25 Dis: Datuk Seri Anwar Ibrahim menyambut positif titah Yang di-Pertuan Agong, Sultan Ibrahim supaya semua Menteri dan Timbalan Menteri daripada UMNO kekal dalam pentadbiran Kerajaan Persekutuan.
 
@@ -219,6 +257,84 @@ Semalam, Sultan Ibrahim menitahkan semua menteri dan timbalan menteri supaya kek
 Sebelum ini, semua Menteri dan Timbalan Menteri daripada UMNO dilaporkan menyerahkan surat peletakan jawatan masing-masing kepada Perdana Menteri pada Rabu.
 
 Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susulan ketetapan Majlis Kerja Tertinggi (MKT) UMNO pada Isnin untuk menarik balik sokongan terhadap kerajaan pimpinan Anwar. – TVS
+
+
+---
+### Mayat mangsa bot karam di Wallace Bay ditemukan
+
+*2026-12-25 10:57｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T171903.983.jpg?w=1200&ssl=1&quality=75"></div>
+
+TAWAU, 25 Dis: Mayat lelaki yang dilaporkan hilang selepas bot nelayan karam di perairan Wallace Bay, Pulau Sebatik, semalam ditemukan di kawasan bakau pesisir Sungai Gagasan, petang tadi.
+
+Mangsa, Syed Mohd Idrus Syed Umar Ali, 37, ditemukan pasukan penyelamat pada pukul 1.48 petang ketika air surut.
+
+Maritime Rescue Sub Centre (MRSC) Kota Kinabalu dalam kenyataan hari ini memaklumkan mayat mangsa dibawa ke Jeti Gunasama APMM-PPM sebelum diserahkan kepada polis untuk tindakan lanjut.
+
+“Ahli keluarga mangsa turut berada di lokasi bagi proses pengecaman dan mengesahkan identiti mangsa yang dicari,” menurut kenyataan itu.
+
+Dalam kejadian kira-kira pukul 4.10 pagi semalam, bot nelayan berkenaan dilaporkan karam dipukul ombak ketika dalam perjalanan pulang selepas menangkap ikan.
+
+Operasi mencari dan menyelamat (CARILAMAT) yang memasuki hari kedua hari ini meliputi kawasan seluas 47 batu nautika persegi menerusi pencarian di laut dan pemantauan udara.
+
+Sebanyak enam aset laut dan sebuah helikopter Pasukan Gerakan Udara (PGU) polis digerakkan dalam operasi bersepadu membabitkan Maritim Malaysia, Pasukan Polis Marin (PPM), Jabatan Bomba dan Penyelamat Malaysia (JBPM) serta Angkatan Pertahanan Awam (APM) dengan bantuan komuniti maritim setempat.
+
+Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat mangsa. – TVS
+
+
+---
+### 安华：严打公款流失 杜绝滥权裙带关系
+
+*2026-12-26 03:35｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+
+（浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
+
+他说，政府在打击资金流失问题上绝不妥协，即使相关行动可能引起相关各方的不满，也不会因此退让。
+
+他说，拯救国家免受资金流失的影响，必须成为政府的首要任务，因为利用政府、部门及机构的职权谋取个人财富的行为，绝不能继续被纵容。
+
+安华指出，这类行为包括将政府合同、工程项目及奖学金，授予不符合资格的家庭成员或因私人关系而获得优待的人士。
+
+“为了拯救国家免受资金流失的侵害，我们绝不能妥协，无论是政治领袖、专业人士还是行政人员，凡是受托承担公共责任的人士，若利用部门或机构职权，为自己谋取不应得的财富，因为他们是自己的子女或亲属，就将政府合约、工程项目及奖学金授予他们，这种行为必须彻底制止。”
+
+安华表示，所有人都应根据各自的资格与公平原则获得应有的机会，而不是凭借亲属关系或个人利益获得优待。
+
+另一方面，他指出，大马皇家警察、大马反贪污委员会及其他执法机构采取积极行动，已成功揭发更多犯罪活动及舞弊案件。
+
+他说，国家安全取决于政府能否专注于经济发展、保障人民福祉，尤其是低收入群体的利益，以及持续遏制资金流失问题。
+
+
+---
+### 国家元首谕令巫统部长留任 安华：维护政治经济稳定
+
+*2026-12-26 03:22｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+
+（浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
+
+他表示，该谕令体现了陛下的英明，充分考虑到政治稳定、经济管理以及人民福祉的重要性。
+
+他指出，国家元首所作出的明确谕令应获得正面回应，并强调，政治稳定是确保国家持续发展，以及维护经济稳定的重要基础。
+
+“对于国家元首苏丹依布拉欣陛下所作出的明确谕令，我们应当给予正面回应。陛下展现了英明的领导，充分考量国家对政治稳定、良好经济管理，以及社会福利与福祉的需求。”
+
+他说，有时候，政治领袖在权力争夺过程中，往往忽略了人民所面对的问题，而与许多政局动荡、经济局势不明朗的国家相比，马来西亚能够保持稳定，是非常重要的。
+
+另一方面，针对早前提交辞职信的部长及副部长去留问题，安华表示，相关决定将暂缓处理，以给予有关人士时间，在近期内最终确定各自的立场。
+
+安华指出，他尊重所有内阁成员的立场，包括来自巫统的部长，并强调，对于他们在政府任职期间的工作表现及合作关系，他并无任何不满。
+
+“陛下审阅后指出，除了目前合法受委的副首相职位，即由来自砂拉越、代表砂盟（GPS）的拿督斯里法迪拉担任之外，其余相关职位则悬空。”
+
+“我当然会遵从陛下的谕令。我希望政府能够保持稳固与团结，也希望所有人能够如常继续参与政府运作。”
+
+对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
+
+此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
 
 
 ---
@@ -272,11 +388,37 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
+### 2027 akan jadi tahun paling berjaya buat AS - Trump
+
+*2026-12-25 11:51｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/AFP__20261123__D8EF7G3__v1__MidRes__PresidentDonaldTrumpSpeaksAtTheDepartmentOfJusti.jpg?w=1200&ssl=1&quality=75"></div>
+
+WASHINGTON, 25 Dis: Presiden Amerika Syarikat (AS) Donald Trump menyuarakan keyakinan bahawa tahun 2027 akan menjadi tahun paling berjaya buat negara itu.
+
+“Tahun hadapan akan menjadi tahun paling berjaya bagi kita,” kata Trump dalam satu majlis di Florida, lapor Sputnik/RIA Novosti.
+
+Terdahulu, Trump menyifatkan tahun yang bakal melabuhkan tirai ini sebagai “menakjubkan”.
+
+Sempena sambutan Krismas, beliau berharap AS akan terus dikurniakan keamanan dan kemakmuran yang disifatkannya bakal dinikmati secara meluas tidak lama lagi.
+
+“Keamanan dan kemakmuran untuk negara kita, itulah yang sedang kita kecapi. Kita sedang menikmati banyak kemakmuran. Dan tidak lama lagi kita akan mengecapi banyak keamanan,” katanya.
+
+Beliau turut berpandangan bahawa semua pihak kini menghormati AS.
+
+Mengulas tradisi sambutan Krismas keluarganya, Trump berkata mengunjungi gereja merupakan amalan tradisi mereka.
+
+“Kami gemar ke gereja. Kami melakukannya sekerap yang mungkin,” katanya ketika menjawab soalan mengenai tradisi Krismas keluarganya.
+
+Beliau memaklumkan akan meraikan Krismas, yang disambut oleh penganut Kristian Barat pada 25 Disember, di Florida, dengan ramai tetamu dijangka menghadiri majlis sambutan berkenaan bersamanya. -TVS
+
+
+---
 ### 菲律宾再声索沙巴 大马：毫无根据
 
 *2026-12-25 03:46｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
 
 （吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
 
@@ -300,7 +442,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T175358.059.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
 
 （吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
 
@@ -316,7 +458,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-24 18:30｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
 
 （古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
 
@@ -364,7 +506,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
 
 
 ---
@@ -389,99 +531,3 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 阿邦佐哈里强调，砂盟政府始终致力于照顾各族群利益，确保教育机会惠及不同族群的砂子弟。
 
 他说，每一名砂子弟都是砂宝贵资产，应享有平等发展机会，通过教育改变人生，为自己创造更美好未来。
-
-
----
-### 跨国企业进驻砂 开创经济发展新局
-
-*2026-12-24 10:55｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
-
-（古晋24日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着越来越多跨国企业进驻砂各领域，不仅进一步提升了砂投资吸引力，也为经济发展注入新动力。
-
-他说，当前全球经济格局正经历快速变化，包括地缘政治不确定性、供应链中断、人工智能技术迅速发展、能源转型，以及国际贸易格局转变。
-
-不过，砂稳定政治与社会环境，加上具前瞻性的发展政策，为投资者提供了信心，促使更多国际企业选择与砂展开合作。
-
-他举例，威腾电子（Western Digital）自今年7月起，在沙玛再也兴建耗资18亿令吉的玻璃基板制造厂，以支持新一代数据储存技术发展。
-
-“OCI德山半导体材料公司也在沙玛拉如兴建耗资20亿令吉半导体级多晶硅生产厂，进一步巩固砂在全球半导体供应链中的地位。”
-
-阿邦佐哈里指出，他也于今年10月8日见证软银集团（SoftBank）、Grab及砂石油公司签署框架协议，共同探索在砂发展人工智能及数码基础设施的潜力，并计划投资10亿美元，在沙玛再也兴建相关设施。
-
-阿邦佐哈里今日为2026年圣诞节与2027年新年发表献词时，如是表示。
-
-在零售领域方面，他表示，宜家（IKEA）在东马首家实体商场已于今年11月27日，在石角Pines Square正式开业，为古晋零售市场再添国际知名品牌。
-
-“这不仅意味着一个国际知名的瑞典品牌正式进驻砂，更重要的是，其首批员工当中，超过90%为砂子民。”
-
-他指出，这些投资有望加快砂迈向东盟高科技经济体步伐，同时为本地商业及服务业创造更多发展机遇。
-
-阿邦佐哈里也期望，未来能有更多国际品牌看好砂发展潜力，选择在砂投资，并以此为据点拓展区域业务。
-
-
----
-### 紫辉阁新春布施送暖 500礼盒惠及弱势群
-
-*2026-12-24 10:50｜Jeeridyne*
-
-（古晋24日讯）晋汉省德教会紫辉阁将于本月27日（星期日）正式展开2027丁未年新春布施活动，率先前往吻龙及雅沙再也，为当地各族清寒及弱势家庭派发布施礼盒和红包，让受惠者感受到新春佳节的温暖与关怀。
-
-这是紫辉阁提前在晋汉省六个乡镇举办新春布施活动的首两站。
-
-首站活动将于当天上午8时30分，在吻龙福德天圣宫亲善大礼堂举行，届时将向当地30名来自各族清寒及弱势家庭的受惠者派发布施礼盒及红包。
-
-紫辉阁也将邀请该宫理事会主席汪木传、总理李伟城、甲必丹杨立现、文书杨六亿及财政汪国康，共同主持布施物资移交仪式。
-
-第二站活动则于当天上午10时，在雅沙再也中华公学多元体育馆举行，预计将有超过30名受惠者领取布施礼盒及红包。
-
-届时，紫辉阁将邀请当地社区领袖，包括天猛公刘石星、本曼查杨慈德、本固鲁张传平、甲必丹陈伟勤、甲必丹蔡锦强、甲必丹杨仲庆、甲必丹钟传笑、甲必丹黄幼琴、甲必丹陈秋霞、甲必丹刘炳坤、甲必丹陈晓晴，以及雅沙再也中华公学校董会主席黄金祥等人，共同主持物资及红包派发仪式。
-
-紫辉阁呼吁已通过当地社区领袖或社团领导协助完成登记的受惠者，携带身份证正本，准时抵达指定会场办理报到手续，以便领取布施礼盒及红包。
-
-除了本月27日举行的首两站布施活动，紫辉阁也将于2027年1月1日，陆续前往十哩巴达旺、七哩哥打圣淘沙及马当区，展开第三、第四及第五站布施活动。
-
-最后一站布施活动将于2027年1月3日（星期日）上午8时30分，在古晋中华小学第三校友礼堂举行。
-
-紫辉阁2027年预计将派发500份布施礼盒，惠及符合资格的申请者。过去一年，该阁已累计派发超过500份布施礼盒及红包，为有需要家庭提供援助。
-
-该阁始终秉持平等关怀、广施善缘的宗旨，不分种族、宗教信仰、肤色及教育背景，一视同仁地为有需要人士提供物资援助，让各族弱势家庭也能感受到农历新年的喜悦与温暖。
-
-紫辉阁衷心感谢六个乡镇的社团领袖、社区领袖、商家善长及社会热心人士慷慨解囊，捐赠各类生活物资、食品及干粮，包括饼干、面食、罐头食品、厨房用品及白米，以及捐助布施善款。
-
-该阁也特别感谢高登纸品商多年来热心赞助及印制布施礼盒，为慈善活动贡献力量。
-
-在阁长蔡岷谷带领下，紫辉阁2027年新春布施大会筹委会积极走访各地社区领袖、社团领导、善心人士及商家，筹募善款与物资，并获得社会各界热烈响应与慷慨支持。
-
-此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
-
-
----
-### 砂元首：公仆须坚守廉正 提升行政效率
-
-*2026-12-24 10:36｜Wee Sing Chia*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
-
-他强调，公务员必须秉持敬业、专业和廉正精神，认真履行职责，全心全意为人民服务。
-
-“公共服务是确保政府有效施政及落实发展政策的重要支柱，因此，公务员必须时刻做好准备，不断提升知识水平、掌握科技、革新工作方式，并进一步提高公共服务素质，在履行每一项职责时，必须始终以人民利益与福祉为优先考量。”
-
-此外，旺朱乃迪也呼吁私人界、商业团体、企业家及业界人士，继续发挥政府战略合作伙伴的角色，共同推动砂拉越经济发展。
-
-他说，私人界应加大对研究、创新、科技发展及技能培训的投资，同时为本地人才提供更多发展空间。
-
-与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
-
-他强调，科技进步必须与思想成熟同步发展。

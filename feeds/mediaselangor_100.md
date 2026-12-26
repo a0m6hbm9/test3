@@ -1,3 +1,95 @@
+### 六旬老翁失踪两天后毙命湖中
+
+*2026-12-26 09:26｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/12/676d93fe383c3b3887b637c4fc929e3f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>六旬老翁失踪两天后毙命湖中</em></p>
+
+（莎阿南26日讯）一名60余岁老翁失踪两天后，昨日被发现毙命于巴生武吉拉惹镇（Bandar Bukit Raja）一座湖泊，遗体漂浮在湖面上。
+
+巴生北区警区副主任莫哈末拉希米警监指出，警方初步调查发现，死者是一名自本周三（23日）起失踪的老翁。
+
+他说，警方于昨日上午7时50分接获公众投报，指在一座湖泊发现一具漂浮的遗体。
+
+“初步调查显示，死者与早前的一宗失踪人口案件有关，他最后一次被目击是在周三晚上11时。”
+
+他今日发文告指出，警方目前将此案列为猝死案处理。
+
+他呼吁任何掌握案件相关线索的民众，前往邻近警局提供情报，或致电查案官莫哈末法里兹警曹，电话号码为016-225 9357，或巴生北区警区总部03-3291 3344。
+
+標籤：巴生北区警区、遗体
+
+
+---
+### 后巷沦商贩储物区 梳邦再也市厅充公营业器材
+
+*2026-12-26 09:06｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/213e72433b5bfc754dc60b6248845cce.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>后巷沦商贩储物区 梳邦再也市厅充公营业器材</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/601eb01f98e95f144fb017b2b4a8d900.jpg?w=800&ssl=1&quality=75"></div>
+
+（蒲种26日讯）商贩将营业器材遗留在后巷，导致公共空间沦为储物区，梳邦再也市政厅（MBSJ）接获投诉后展开调查，并充公有关物品。
+
+梳邦再也市政厅今日在官方脸书发文告指出，执法组于昨日（25日）接获投诉后，前往蒲种柏丽玛花园5/6路后巷展开调查，发现有商贩将营业器材遗留在该处，导致后巷被当作存放营业用品的场所。
+
+执法人员随后采取行动，充公遗留在现场的营业器材。
+
+市政厅指出，商贩在公共场所随意堆放营业器材，不仅影响环境卫生及市容，也可能成为老鼠、蟑螂等害虫的滋生温床，甚至成为毒虫藏匿的场所。
+
+文告指出，这类行为容易造成环境污染及卫生问题，同时对公众的健康与安全构成潜在威胁。
+
+市政厅提醒所有商贩，营业结束后必须将所有营业用品及器材移离公共场所，切勿随意遗留或堆放。
+
+市政厅也促请商贩时刻保持营业地点整洁，确保营业结束后清空及清理场地，共同维护公共环境的卫生、安全与舒适。
+
+標籤：MBSJ、商贩、公共场所
+
+
+---
+### 梳邦再也须完善公交接驳服务 黄美诗：助减少依赖私家车
+
+*2026-12-26 08:48｜Suhaila Shahrul Annuar*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4d2d9093c0802a5e77ceae9016e040f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>梳邦再也须完善公交接驳服务 黄美诗：助减少依赖私家车</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/68b1b96c6d03b3fd094f19f5e6f53852.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F527ad556500ac8da035234f5a5f6f808.jpg&q=75"></div>
+
+（莎阿南26日讯）梳邦再也区州议员黄美诗指出，梳邦再也有必要进一步完善综合交通系统，提升 公共交通便利性 ，以减少居民对私家车的依赖。
+
+她说，随着城市发展日益密集，交通拥堵及空间有限的问题愈发明显，因此鼓励民众使用公共交通，是解决交通问题的重要方向。
+
+她指出，目前应着重改善公共交通“首尾一里路”接驳服务，同时提供更多元的出行选择，让居民不必过度依赖私家车。
+
+“我们仍有空间改善首尾一里路的交通衔接，以鼓励居民使用公共交通。我们必须接受一个现实，即城市空间有限，道路及停车位的空间同样受到限制。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4ec8b4b3a2a28c050bd9b1ba6425980.jpg?w=800&ssl=1&quality=75"></div>
+
+黄美诗接受《雪兰莪媒体》访问时说，若要改变民众的出行习惯，就必须改善首尾一里路的接驳服务，让居民从住家前往巴士站、轻快铁（LRT）、捷运（MRT）或电召客货车（DRT）站点时更加方便。
+
+她指出，梳邦再也约有50万人口，包括学生及上班族，因此需要一套全面且完善的交通系统，以应付居民日常出行需求。
+
+她说，梳邦再也拥有约10所大学，涉及约10万名学生及教职人员的日常流动，进一步凸显便捷及高效率交通设施的重要性。
+
+“以电召客货车服务为例，根据吉隆坡快捷通（Rapid KL）的数据，梳邦再也的使用率最高，因为我们的交通生态与其他城市不同，拥有众多大学是其中一项独特之处。”
+
+黄美诗指出，受限于城市空间，持续增建道路及停车位，已不再是解决交通拥堵问题的长远方案。
+
+相反，她建议居民逐步转向公共交通，以及占用较少道路空间、却能运载更多乘客的交通工具，以提高道路使用效率。
+
+她相信，完善的交通系统不仅有助于缓解交通拥堵及停车位不足的问题，也能提升居民的生活素质，并鼓励更健康的生活方式。
+
+“随着交通生态系统改善，居民对私家车的依赖有望减少，因为私家车正是造成交通拥堵及停车问题的原因之一。”
+
+另一方面，雪兰莪投资、贸易及公共交通行政议员黄思汉今年5月曾指出，电召客货车与Rapid KL正展开合作，扩大服务覆盖范围，以加强雪州公共交通首尾一里路的衔接。
+
+截至今年5月，Rapid KL旗下的电召窗货车服务已在雪州覆盖87个服务区，共投入237辆客货车运作，相较于最初推出时仅有4个服务区，覆盖范围已大幅扩大。
+
+標籤：黄美诗、私家车、公共交通
+
+
+---
 ### 登州海岸再发现3包疑似大麻花 总警长：总重37公斤
 
 *2026-12-26 08:23｜雪兰莪媒体团队*
@@ -252,7 +344,7 @@
 
 *2026-12-26 05:41｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>涉恐吓持刀刺亲姐 25岁清洁工延扣4天</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉恐吓持刀刺亲姐 25岁清洁工延扣4天</em></p>
 
 （加央26日讯）玻璃市一名25岁私人公司清洁工，涉嫌在住家恐吓要刺伤亲姐姐，今日起遭警方延扣4天，以协助调查。
 
@@ -544,42 +636,6 @@
 
 
 ---
-### 分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景
-
-*2026-12-26 03:00｜Sheeda Fathil*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/11/08ada5f6d79bbf7bc6af26b7200788c2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/79eb13e2f4a7b7ae261b44397d8bbf73.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南26日讯）政治分析员拿督西瓦慕鲁甘认为，雪兰莪州务大臣的更迭过程，将成为考验人民公正党内部团结的重要关卡。
-
-他提醒，若大臣职的权力交接过程，缺乏妥善安排，恐为党内的势力角逐开放空间，并引发外界对“党内出现分裂”的观感。
-
-他表示，公正党拥有稳固的政治基础，足以捍卫雪州大臣职，惟希望联盟也必须考虑各成员党之间的政治共识。
-
-他是针对雪州领导层权力交接的最新进展，发表评论时说：“（公正党）必须考虑各成员党之间的共识。更重要的是，有关人选必须能获得雪州立法议会多数议员的支持，并确保州政府行政稳定。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f730480ae31373925aaeac67ece65044.jpg?w=800&ssl=1&quality=75"></div>
-
-此外，西瓦慕鲁甘说，这次的权力交接，也将考验希盟与巫统在雪州的合作关系，包括双方是否继续维持合作，或在选举来临前重新评估彼此的政治共识。
-
-他认为，尽管希盟在雪州议会仍占有多数议席的优势，但巫统作为州政府的政治合作伙伴，依然具有战略价值。
-
-他说，这项政治发展也将促使巫统，重新评估来届州选举前的政治策略及合作选项，包括加强基层组织力量，并重新赢回马来选民的信心。
-
-国阵主席拿督斯里阿末扎希于12月21日宣布， 国阵决定撤回 对团结政府的支持，并透露所有国阵部长及副部长将辞去内阁职务。
-
-他同时指出，国阵所有正副部长与巫统兼国阵主席达成共识，决定辞去内阁职务。
-
-随后，安华宣布昌明政府内阁改组，并委任 雪州大臣兼鹅唛区国会议员拿督斯里阿米鲁丁 出任首相署部长 。
-
-这是因为国家元首谕令政府 等待正式呈交辞职信 ，原因是部分原本表明有意辞职的部长及副部长，已同意继续留在政府服务。
-
-標籤：政治分析员、雪州大臣、公正党、国阵总辞、首相署部长
-
-
----
 ### Rapid KL配合元旦倒数活动 隆部分铁路巴士延长服务
 
 *2026-12-26 02:52｜雪兰莪媒体团队*
@@ -696,7 +752,7 @@
 
 *2026-12-26 01:43｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>失踪4天卧尸车后座 23岁男子疑自行进入轿车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>失踪4天卧尸车后座 23岁男子疑自行进入轿车</em></p>
 
 （莎阿南26日讯）一名失踪4天的23岁男子，昨日在吉打州居林鲁乃迪南花园（Taman Tiram）一辆停放在住家前的轿车，发现卧尸后座，警方初步调查未发现任何刑事成分。
 
@@ -716,41 +772,45 @@
 
 死者遗体已被送往亚罗士打苏丹娜峇希雅医院法医部进行解剖，以确定真正死因。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>少年医院治疗期间身亡 母疑医护疏忽给药报警</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Ffd4518161acf7fd38690d2ee09ebb995.jpg&q=75"></div><p align="center"><em>少年医院治疗期间身亡 母疑医护疏忽给药报警</em></p>
 
 標籤：居林警区、癫痫、轿车、死亡
 
 
 ---
-### 陆交局豪车取缔行动　全国扣押4792辆豪车
+### 分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景
 
-*2026-12-26 01:31｜雪兰莪媒体团队*
+*2026-12-26 03:00｜Sheeda Fathil*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed3f734e6543246280727f4ae0b05e21.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陆交局豪车取缔行动 全国扣押4792辆豪车</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/11/08ada5f6d79bbf7bc6af26b7200788c2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景</em></p>
 
-（哥打峇鲁26日讯）陆路交通局（JPJ）自2025年展开“豪车行动”（Ops Luxury）以来，截至昨晚在全国扣押4792辆豪华轿车。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/79eb13e2f4a7b7ae261b44397d8bbf73.jpg?w=800&ssl=1&quality=75"></div>
 
-陆路交通局执法组高级主任拿督莫哈末基夫里指出，其中785辆于2025年被扣押，另有4007辆是在今年被扣押。
+（莎阿南26日讯）政治分析员拿督西瓦慕鲁甘认为，雪兰莪州务大臣的更迭过程，将成为考验人民公正党内部团结的重要关卡。
 
-他说，当局发现部分豪华轿车及超级跑车车主，利用纳闽、浮罗交怡、沙巴及砂拉越等地区的较低路税税率缴纳汽车路税，尽管有关车辆实际上是在马来西亚半岛使用。
+他提醒，若大臣职的权力交接过程，缺乏妥善安排，恐为党内的势力角逐开放空间，并引发外界对“党内出现分裂”的观感。
 
-“当局共发现1655辆豪华轿车及超级跑车涉及这种情况，其中1038辆在纳闽缴纳路税、522辆在浮罗交怡、37辆在沙巴，以及58辆在砂拉越。”
+他表示，公正党拥有稳固的政治基础，足以捍卫雪州大臣职，惟希望联盟也必须考虑各成员党之间的政治共识。
 
-他昨晚在哥打峇鲁召开有关“豪车行动”的记者会时，如是指出。
+他是针对雪州领导层权力交接的最新进展，发表评论时说：“（公正党）必须考虑各成员党之间的共识。更重要的是，有关人选必须能获得雪州立法议会多数议员的支持，并确保州政府行政稳定。”
 
-莫哈末基夫里表示，半岛与上述地区的汽车路税税率存在显着差异，是部分豪车车主选择在其他地区缴纳较低路税的主要原因之一。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f730480ae31373925aaeac67ece65044.jpg?w=800&ssl=1&quality=75"></div>
 
-他举例，一辆以公司名义注册、引擎排量达8000cc的宾利（Bentley）豪华轿车，若在半岛缴纳路税，费用约为5万2000令吉，但若在纳闽缴纳，费用则不到5000令吉。
+此外，西瓦慕鲁甘说，这次的权力交接，也将考验希盟与巫统在雪州的合作关系，包括双方是否继续维持合作，或在选举来临前重新评估彼此的政治共识。
 
-他说，有鉴于此，陆路交通局将从明年1月1日起，对已鉴定的1655名车主展开执法行动，并促请有关车主尽快根据车辆实际使用地点，更新及缴纳正确的路税。
+他认为，尽管希盟在雪州议会仍占有多数议席的优势，但巫统作为州政府的政治合作伙伴，依然具有战略价值。
 
-莫哈末基夫里指出，相关违法行为可在1987年陆路交通法令下受到对付，包括罚款1000至2000令吉，或监禁最高6个月，或两者兼施。
+他说，这项政治发展也将促使巫统，重新评估来届州选举前的政治策略及合作选项，包括加强基层组织力量，并重新赢回马来选民的信心。
 
-至于触犯其他相关条文者，则可能面对不少于路税差额5倍的罚款，或监禁最高5年，或两者兼施。
+国阵主席拿督斯里阿末扎希于12月21日宣布， 国阵决定撤回 对团结政府的支持，并透露所有国阵部长及副部长将辞去内阁职务。
 
-他说，过去由于缺乏明确的法律条文，当局难以针对这类行为采取执法行动，但随着相关法律修订，陆路交通局如今已可对违反规定的车主采取行动。
+他同时指出，国阵所有正副部长与巫统兼国阵主席达成共识，决定辞去内阁职务。
 
-標籤：陆路交通局、JPJ、豪车行动
+随后，安华宣布昌明政府内阁改组，并委任 雪州大臣兼鹅唛区国会议员拿督斯里阿米鲁丁 出任首相署部长 。
+
+这是因为国家元首谕令政府 等待正式呈交辞职信 ，原因是部分原本表明有意辞职的部长及副部长，已同意继续留在政府服务。
+
+標籤：政治分析员、雪州大臣、公正党、国阵总辞、首相署部长
 
 
 ---
@@ -826,9 +886,9 @@
 
 *2026-12-26 00:00｜蔡琦淮*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Feadffbd230d54ec7bf9c6e85636b96ce.jpg&q=75"></div><p align="center"><em>龙邦新村获17万提升基设 居民受促勿丢厨余入沟渠</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/eadffbd230d54ec7bf9c6e85636b96ce.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>龙邦新村获17万提升基设 居民受促勿丢厨余入沟渠</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbf37c29921bb49cf100cc0bb04b7b86a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bf37c29921bb49cf100cc0bb04b7b86a.jpg?w=800&ssl=1&quality=75"></div>
 
 （龙邦26日讯）龙邦新村今年获拨17万令吉新村拨款，以提升沟渠、篮球场与局部路段，惟近日甫获维修的沟渠，却被人随意倾倒垃圾与厨余！
 
@@ -840,7 +900,7 @@
 
 她日前率领《雪兰莪媒体》巡视已完成提升工程时强调，沟渠是用于排水的基本设施，而非供居民倾倒厨余的”垃圾处“，因此，她提醒并劝勉村民爱护所有基础设施，正确倾倒垃圾，避免沟渠因受到阻塞并影响水流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ffd3159aa18c7c7c0dfefeebfec4a53b5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fd3159aa18c7c7c0dfefeebfec4a53b5.jpg?w=800&ssl=1&quality=75"></div>
 
 出席者包括龙邦新村委员会财政陈国安、村委邓月好和陈思婷。
 
@@ -848,7 +908,7 @@
 
 ”虽然龙邦新村不曾发生水灾，但沟渠设施早已破旧不堪，故我们向房地部申请拨款以提升沟渠，并已获批和竣工，包括重建并加宽沟渠提高负荷量。“
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbb2028e1ebd6743ce865040f9853749d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bb2028e1ebd6743ce865040f9853749d.jpg?w=800&ssl=1&quality=75"></div>
 
 邓月嫦说，早前其他路段已获提升，而相关工程乃分阶段进行，因此村委会明年将再呈拨款申请，以期展开重铺道路工程，希望透过优化新村基础设施，造福村民。
 
@@ -862,9 +922,9 @@
 
 *2026-12-25 10:58｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6e4cdef12af5ca6673a290337b88b577.jpg&q=25"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/6e4cdef12af5ca6673a290337b88b577.jpg?w=800&ssl=1&quality=45"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F08c4cc70408c42d2b0af4e7990bca543.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/08c4cc70408c42d2b0af4e7990bca543.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）冷巴再也区州议员赛阿末指出，在其选区分阶段实施的防洪工程已凑效，自2021年底以来，当地未再发生严重的水灾事故。
 
@@ -892,7 +952,7 @@
 
 *2026-12-25 10:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/62990ba93f4dc732af6112019ac11e18.jpg?w=800&ssl=1&quality=60"></div>
 
@@ -920,7 +980,7 @@
 
 巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=70"></div>
 
@@ -1024,7 +1084,7 @@
 
 *2026-12-25 05:42｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a0066700d1f6c2da16d2cd4428b4767.jpg&q=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a0066700d1f6c2da16d2cd4428b4767.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
 
 （莎阿南25日讯）雪兰莪苏丹沙拉夫丁殿下与苏丹后东姑诺拉希金配合圣诞节，呼吁全体人民继续加强团结，巩固多元种族和宗教社会的和谐关系。
 
@@ -1044,9 +1104,9 @@
 
 *2026-12-25 05:04｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0d5138c82585e3af24c1d810876cf8d3.jpg&q=75"></div><p align="center"><em>黄瑞林促各部门摒弃”耍太极”文化 共解LRT周边设施问题</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0d5138c82585e3af24c1d810876cf8d3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黄瑞林促各部门摒弃”耍太极”文化 共解LRT周边设施问题</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F9bc8f82205981b74f7ca7c507cc38056.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/9bc8f82205981b74f7ca7c507cc38056.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）雪兰莪地方政府、旅游及新村行政议员拿督黄瑞林强调，各政府部门必须摒弃互相推卸责任的“耍太极”文化，以便共同解决轻快铁（LRT）车站沿线周边的公共设施问题。
 
@@ -1088,9 +1148,9 @@
 
 *2026-12-25 03:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fb78e4b977cb1a8eaa1a0c7054636e0d6.jpg&q=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/b78e4b977cb1a8eaa1a0c7054636e0d6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa81be2196171c1cc8038e4d302144c2d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a81be2196171c1cc8038e4d302144c2d.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）雪兰莪州政府目前正规划建设长达30公里的人行道设施，并将每隔2、3个月召开会议，密切监督及维护相关设施，确保为公众创造更多出行便利。
 
@@ -1104,7 +1164,7 @@
 
 据悉，截至目前，雪州已拥有总长87公里的人行道，另有30公里的人行道正在规划中，以方便居民出行，预计到2027年中，将有更多新的人行道竣工，惟部分路段仍需更多时间才能完成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fbca77fca513c2f31725c7cacebda0410.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/bca77fca513c2f31725c7cacebda0410.jpg?w=800&ssl=1&quality=75"></div>
 
 然而，工程的竣工速度并非唯一考量，施工质量仍是首要重点，以确保工程不会草率进行或敷衍了事。
 
@@ -1124,11 +1184,11 @@
 
 *2026-12-25 02:45｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a7f38eeaadadbde9dc1bd4b9329ad91.jpg&q=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a7f38eeaadadbde9dc1bd4b9329ad91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0bbfaa5510de93a7fefcabb3b64a3048.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bbfaa5510de93a7fefcabb3b64a3048.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754d36221850673f047f69c18bf675cd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754d36221850673f047f69c18bf675cd.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南24日讯）巴生武吉拉惹路口靠近永旺购物中心（AEON Bukit Raja）的路旁沟渠遭人乱丢垃圾，可能影响排水系统运作，增加发生闪电水灾的风险。
 
@@ -1143,60 +1203,6 @@
 “道路是大家共同的责任。确保道路时刻保持清洁、安全及舒适，不仅是有关当局的责任，也需要所有道路使用者共同配合及提高意识。”
 
 標籤：武吉拉惹、工程局、垃圾、沟渠
-
-
----
-### 雪州卫生局突检瓜冷建筑工地 起获疑未注册药物
-
-*2026-12-25 02:23｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fabf7aa353634287bdb27d6739dc820b6.jpg&q=75"></div><p align="center"><em>雪州卫生局突检瓜冷建筑工地 起获疑未注册药物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff8591fd80e29b3fc22ee14a6b245376f.jpg&q=75"></div>
-
-（莎阿南24日讯）雪兰莪州卫生局（JKNS）于12月18日联合执法行动中，在瓜拉冷岳一处建筑工地起获疑未向卫生部注册的药物产品。
-
-这项行动由雪州卫生局与瓜拉冷岳市议会（MPKL）联合展开，期间共发出4张违规通知。
-
-瓜拉冷岳市议会指出，其中一张通知是根据1976年地方政府法令第109条文发出，涉及未能确保员工宿舍区域清洁，包括食堂及杂货店周围出现垃圾和食物残渣遭随意丢弃的情况。
-
-市议会在文告中说，另外3张违规通知则是发给在没有市议会营业执照情况下经营的商家。
-
-“当局也指示承包商进行清理工作，确保有关区域持续保持清洁，并禁止进行露天焚烧活动。”
-
-此次检查由瓜拉冷岳市议会固体废料管理及环境卫生局、执法局，以及雪州卫生局药剂执法组共同参与。
-
-市议会表示，将继续加强执法行动，确保各方持续关注环境卫生、环境健康及遵守法律规定。
-
-標籤：瓜冷、未注册药品
-
-
----
-### 拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾
-
-*2026-12-25 02:04｜Nadiah Zamlus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fd0e37ee599a221e0fb16d0e4c7868e13.jpg&q=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
-
-（莎阿南25日讯）为有效降低沿海地区的水灾发生问题，截至目前，雪兰莪州共展开26项、总长81.48公里的海岸防洪堤提升工程，涉及拨款超过2亿3200万令吉。
-
-雪州水利灌溉局（JPS）指出，其中15项工程为通过联邦政府及州政府，在第一雪州计划（RS-1）及第13大马计划（RMKe-13）下拨款落实，涉及总额为1亿98万令吉。
-
-当局表示，上述工程涉及总长40.33公里的海岸防洪堤提升项目，其中13项工程已竣工，其余两项仍在施工中。
-
-此外，雪州政府也批准拨款1亿3150万令吉，在第二雪州计划（RS-2）下落实11项工程，涉及总长41.15公里的海岸防洪堤。
-
-当局接受《雪兰莪媒体》访问时说，落实上述工程乃雪州政府持续加强沿海地区的防护能力，以及降低州内沿海地区水灾风险的努力之一。
-
-除了采取长期的防灾措施外，JPS也积极展开保养及维修工程，确保高风险区的海岸防护设施，始终保持良好运作。
-
-该局提及，雪州沿海地区的防洪堤及堤坝整体情况，仍处于可控范围，各县分局官员也会定期展开巡视及检查工作。
-
-“一旦发现任何损坏情况将进行汇报及评估，以决定采取维修或结构加固措施，并优先处理高风险地区。”
-
-此前，巴生县灾难管理委员会指出，巴生港口监测站的海水水位，预计于12月25日达5.1米的最高水位，而26日及27日的水位则预计将维持在4.9至5.0米的高位。
-
-標籤：海岸线、防洪堤、提升工程、雪州政府
 
 
 ---
