@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-27T01:55:00+08:00</updated>
+  <updated>2026-12-27T02:25:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -58,9 +58,34 @@
     <published>2026-12-26T22:00:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612270004.aspx</id>
+    <title>基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊</title>
+    <updated>2026-12-27T02:25:00+08:00</updated>
+    <author>
+      <name>洪培英</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社基輔26日綜合外電報導）烏克蘭總統澤倫斯基今天指出，耶誕節停火結束後，俄羅斯「幾乎立刻」以飛彈與無人機猛轟烏克蘭，導致基輔數以千計民眾在低溫中無暖氣可用；他並警告俄方可能在跨年前發動「大規模」攻擊。
+</p>
+<p>法新社報導，澤倫斯基（Volodymyr Zelenskyy）表示，俄羅斯發射了11枚彈道飛彈及數十架無人機，導致基輔至少3000棟公寓大樓斷暖；根據烏克蘭當局，全國至少3人喪生。
+</p>
+<p>澤倫斯基說，烏克蘭情報單位已「取得明確情報」，顯示「跨年前幾天可能會有大規模空襲」，呼籲烏克蘭民眾保持警戒。
+</p>
+<p>俄羅斯方面則證實恢復攻勢。俄國國防部在社群媒體表示：「隨著停火到期，俄羅斯武裝部隊正繼續執行特別軍事行動。」（編譯： 洪培英 ）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612270004.aspx"/>
+    <summary>烏克蘭總統澤倫斯基今天指出，耶誕節停火結束後，俄羅斯「幾乎立刻」以飛彈與無人機猛轟烏克蘭，導致基輔數以千計民眾在低溫中無暖氣可用；他並警告俄方可能在跨年前發動「大規模」攻擊。</summary>
+    <category term="澤倫斯基"/>
+    <category term="基輔"/>
+    <category term="烏克蘭"/>
+    <category term="俄羅斯"/>
+    <category term="俄國國防部"/>
+    <published>2026-12-27T02:25:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612270003.aspx</id>
     <title>川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅里達州</title>
-    <updated>2026-12-27T01:55:00+08:00</updated>
+    <updated>2026-12-26T17:55:00+00:00</updated>
     <author>
       <name>洪培英</name>
     </author>
@@ -259,29 +284,6 @@
     <category term="內壢"/>
     <category term="中壢"/>
     <published>2026-12-26T22:04:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ahel/202612260174.aspx</id>
-    <title>今彩539第115312期　頭獎槓龜</title>
-    <updated>2026-12-26T14:03:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>（中央社台北26日電）今彩539第115312期開獎，中獎號碼25、07、34、30、27；派彩結果，頭獎槓龜。
-</p>
-<p>貳獎167注中獎，每注獎金新台幣2萬元。
-</p>
-<p>3星彩中獎號碼856，壹獎133注中獎，每注獎金5000元。
-</p>
-<p>4星彩中獎號碼0302，壹獎59注中獎，每注獎金5萬元。
-</p>
-<p>實際中獎獎號及派彩內容，以台彩公司公布為準。1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202612260174.aspx"/>
-    <summary>今彩539第115312期開獎，中獎號碼25、07、34、30、27；派彩結果，頭獎槓龜。</summary>
-    <category term="台彩公司"/>
-    <category term="今彩539"/>
-    <category term="4星彩"/>
-    <category term="3星彩"/>
-    <published>2026-12-26T22:03:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612260169.aspx</id>
@@ -751,41 +753,6 @@
     <category term="雪崩"/>
     <category term="克什米爾"/>
     <category term="印度"/>
-    <published>2026-12-26T20:13:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612260156.aspx</id>
-    <title>捷克學者：半導體為台捷關係支柱 看好技術人才合作</title>
-    <updated>2026-12-26T14:06:46.898450+00:00</updated>
-    <author>
-      <name>劉郁葶</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmky_0_C20261226000077.jpg&q=75"/>
-</p>
-<p align="center"><em>中歐亞洲研究中心（CEIAS）布拉格辦公室主任傅賢毅（Filip Šebok）指出接受中央社專訪時表示，半導體合作是台捷關係的重要支柱，雙方在技術、人才與產業合作有很多發展空間。中央社記者劉郁葶布拉格攝 115年12月26日</em>
-</p>
-<p>（中央社記者 劉郁葶 布拉格26日專電）台灣在全球半導體產業具有領導地位，成為歐洲各國尋求科技合作的重要對象。中歐亞洲研究中心學者傅賢毅受訪指出，半導體合作是台捷關係的重要支柱，儘管捷克現任政府對台政策採較保守立場，但雙方在技術、人才與產業合作仍有很多發展空間。
-</p>
-<p>中歐亞洲研究中心（CEIAS）布拉格辦公室主任傅賢毅（Filip Šebok）接受中央社專訪表示，在COVID-19（2019冠狀病毒疾病）疫情期間，歐洲各國意識到半導體等關鍵產品高度依賴進口的風險，因此希望強化供應鏈韌性，與台灣建立更緊密的合作關係，捷克也將半導體視為台捷合作的重要方向。
-</p>
-<p>他指出，過去捷克與台灣已推動多項半導體合作，包括支持捷克設立相關研究中心、學術交流，以及提供獎學金讓捷克學生赴台學習半導體專業。捷克希望藉此取得台灣的產業經驗與技術，提升本土企業的專業能力。
-</p>
-<p>至於外界曾期待台積電赴捷克設廠，傅賢毅認為，這項構想從一開始就不太現實。半導體晶圓廠需要充足土地、專業勞動力及政府補貼，捷克在這些條件上不如德國，因此台積電選擇在德國德勒斯登設廠較具可行性。他認為，捷克未來應將合作重心放在人才培育、技術交流及專業技能提升，而非大型晶圓廠投資。
-</p>
-<p>不過，捷克政局變化也為台捷關係帶來變數。傅賢毅指出，過去許多合作是在前任政府任內推動，現任政府則希望改善與中國的關係，因此在台灣議題上相對謹慎，希望避免引發北京反應，但仍希望延續務實的經貿及科技合作。
-</p>
-<p>傅賢毅分析，台灣也逐漸將更多資源轉向其他歐洲國家，波蘭便是其中的重要對象。波蘭人口約為捷克4倍，經濟規模及市場潛力也更大，對台灣企業而言具有較多投資機會，因此逐漸成為台灣在中歐地區的重要合作夥伴。
-</p>
-<p>但他強調，捷克仍有自身優勢。當地民眾對台灣普遍友善，許多大學、民間組織及機構已與台灣建立長期合作關係，累積相當程度的社會基礎。此外，台積電在德國德勒斯登設廠，也為鄰近的捷克帶來半導體產業鏈合作機會。
-</p>
-<p>談及中東歐民眾對中國的觀感，傅賢毅表示，CEIAS曾針對相關議題進行民意調查，各國民眾的態度受到歷史、政治及意識形態等因素影響，情況相當複雜，不能單純以親中或反中概括。整體而言，台灣若要深化中歐合作，除半導體經貿交流外，也須持續經營人才培育、學術合作及民間關係。（編輯：陳慧萍）1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612260156.aspx"/>
-    <summary>台灣在全球半導體產業具有領導地位，成為歐洲各國尋求科技合作的重要對象。中歐亞洲研究中心學者傅賢毅受訪指出，半導體合作是台捷關係的重要支柱，儘管捷克現任政府對台政策採較保守立場，但雙方在技術、人才與產業合作仍有很多發展空間。</summary>
-    <category term="波蘭"/>
-    <category term="台積電"/>
-    <category term="半導體"/>
-    <category term="捷克"/>
     <published>2026-12-26T20:13:00+08:00</published>
   </entry>
   <entry>
@@ -1977,8 +1944,8 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612265003.aspx</id>
     <title>當選戰跌破眼鏡　《自由的窄廊》作者剖析自由民主為何失去人心【書摘】</title>
-    <updated>2026-12-26T17:17:44.926573+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261102/2000x1500_wmky_674319002108_202211090013000000.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261102%2F2000x1500_wmky_674319002108_202211090013000000.jpg&q=75"/>
 </p>
 <p align="center"><em>圖為位於加州的一處投票所。（中央社檔案照片）</em>
 </p>
@@ -2014,13 +1981,36 @@
 </p>
 <p>比起1970 年代，如今美國人會認為「大多數人值得信任」的可能性已經低得多。他們對政治機構、媒體與專家的信任度也大大降低。 許多人表示，自己對政府政策或自身生活幾乎沒有掌控能力，還會主動說：「立法者不會為我們或像我們這樣的人發聲。」 人民普遍的感受是，自我治理的基本支柱已遭犧牲，取而代之的是一個不會回應民眾訴求的技術官僚體制。（書摘由天下文化授權；編輯：余亭萱）1151226
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/BookItem/2026/3000x3600_33655930768.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FBookItem%2F2026%2F3000x3600_33655930768.jpg&q=75"/>
 </p>
 <p align="center"><em>自由民主為何失去人心？從人人受惠淪為少數人的繁榮</em>
 </p>]]></content>
     <link href="https://www.cna.com.tw/news/ahel/202612265003.aspx"/>
     <summary>「我認識的人裡面，沒有一個支持他，民調怎麼可能不相上下？」每逢大選，這句話總在同溫層裡不斷迴盪。諾貝爾經濟學獎得主、《自由的窄廊》作者戴倫．艾塞默魯新書探討曾被視為普世價值的自由民主，為什麼漸漸失去人心？為什麼菁英與勞工階級彷彿活在兩個平行世界，愈來愈難相互理解？對自由民主體制的信心，還有可能重建嗎？</summary>
     <published>2026-12-26T21:17:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ahel/202612260174.aspx</id>
+    <title>今彩539第115312期　頭獎槓龜</title>
+    <updated>2026-12-26T14:03:00+00:00</updated>
+    <content type="html"><![CDATA[
+<p>（中央社台北26日電）今彩539第115312期開獎，中獎號碼25、07、34、30、27；派彩結果，頭獎槓龜。
+</p>
+<p>貳獎167注中獎，每注獎金新台幣2萬元。
+</p>
+<p>3星彩中獎號碼856，壹獎133注中獎，每注獎金5000元。
+</p>
+<p>4星彩中獎號碼0302，壹獎59注中獎，每注獎金5萬元。
+</p>
+<p>實際中獎獎號及派彩內容，以台彩公司公布為準。1151226
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ahel/202612260174.aspx"/>
+    <summary>今彩539第115312期開獎，中獎號碼25、07、34、30、27；派彩結果，頭獎槓龜。</summary>
+    <category term="台彩公司"/>
+    <category term="今彩539"/>
+    <category term="4星彩"/>
+    <category term="3星彩"/>
+    <published>2026-12-26T22:03:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612260165.aspx</id>
@@ -2163,7 +2153,7 @@
     <author>
       <name>李卉婷</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000051.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000051.jpg&q=75"/>
 </p>
 <p align="center"><em>台88線屏東萬丹段26日中午接連發生2起交通事故，警消獲報出動救援，將傷者送醫救治，現場一度造成嚴重車流回堵。（屏東警分局提供）中央社記者李卉婷傳真 115年12月26日</em>
 </p>
@@ -2306,11 +2296,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260092.aspx</id>
     <title>天冷煮食油鍋起火件數多　初期滅火3步驟切勿潑水</title>
-    <updated>2026-12-26T16:10:06.389211+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>劉建邦</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000043.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000043.jpg&q=75"/>
 </p>
 <p align="center"><em>台北市消防局統計從2025年10月至2026年11月底，全市曾發生226件爐火烹調火災，以油鍋起火35件最多，共造成10人受傷。消防局也提醒初期滅火3步驟，包含蓋鍋蓋、關爐火、勿潑水。（台北市消防局提供）中央社記者劉建邦傳真 115年12月26日</em>
 </p>
@@ -2341,13 +2331,13 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260091.aspx</id>
     <title>花蓮壽豐水鹿闖車道碰撞自小客車　驚嚇逃離</title>
-    <updated>2026-12-26T16:10:06.389211+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>盧太城</name>
     </author>
     <content type="html"><![CDATA[<p>（中央社記者 盧太城 花蓮縣26日電）花蓮縣壽豐鄉台11丙線今天中午發生車禍，根據民眾提供的影片，一隻水鹿過馬路時和自小客車碰撞，導致右前肢受傷，驚嚇跌落路邊後不見蹤跡，自小客車女駕駛則未受傷。
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/742x1200_wmkn_0_C20261226000042.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F742x1200_wmkn_0_C20261226000042.jpg&q=75"/>
 </p>
 <p align="center"><em>花蓮縣壽豐鄉台11丙線，26日發生一隻水鹿過馬路時和自小客車碰撞事故，水鹿疑因撞擊導致前腳受傷，受到驚嚇後逃入草叢，不見蹤跡。（警方提供）中央社記者盧太城傳真 115年12月26日</em>
 </p>
@@ -2363,7 +2353,7 @@
 </p>
 <p>農業部林業及自然保育署花蓮分署表示，台灣水鹿是第3級保育動物，經了解附近養殖場的圈養鹿都沒有佚失。光復鄉大農大富平森園區附近的台9線，3、4年前也曾拍到水鹿，顯示台灣水鹿已跨過鐵路、省道，分布到花東縱谷區域等地。（編輯：吳素柔）1151226
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000041.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000041.jpg&q=75"/>
 </p>
 <p align="center"><em>花蓮縣壽豐鄉台11丙線26日中午發生水鹿和自小客車碰撞車禍，水鹿受傷逃離，車輛左側車頭受損、女駕駛未受傷。（警方提供）中央社記者盧太城傳真 115年12月26日</em>
 </p>]]></content>
@@ -2379,11 +2369,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260046.aspx</id>
     <title>大學生欲出國深造　耶誕深夜遭父母趕下車被尋獲</title>
-    <updated>2026-12-26T17:17:44.926573+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/963x1200_wmkn_0_C20261226000012.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F963x1200_wmkn_0_C20261226000012.jpg&q=75"/>
 </p>
 <p align="center"><em>1名大學生搭高鐵返家過耶誕連假，為想出國深造和駕車接送父母口角，在台南市南區偏僻路段被趕下車，幸經附近住戶發現有異報警，警方獲報趕往安撫，再送大學生返家。（台南市政府警察局提供）中央社記者張榮祥傳真 115年12月26日</em>
 </p>
@@ -2438,8 +2428,8 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260160.aspx</id>
     <title>旅外洪文聰返鄉回饋　再捐澎湖海事百萬元育才</title>
-    <updated>2026-12-26T18:15:28.891480+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1288x900_wmkn_0_C20261226000083.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1288x900_wmkn_0_C20261226000083.jpg&q=75"/>
 </p>
 <p align="center"><em>澎湖縣湖西鄉隘門村26日晚間在社區舉辦歲末聯誼餐會，澎湖旅外鄉親洪文聰（中）到場參與，捐贈新台幣100萬元給母校國立澎湖高級海事水產職業學校，由校長顏嘉禾（左）代表接受。（澎湖海事水產職校提供）中央社 115年12月26日</em>
 </p>
@@ -2453,7 +2443,7 @@
 </p>
 <p>澎湖海事水產職校表示，澎湖旅外鄉親洪文聰與洪淑景夫婦2人在企業經營有成，回饋故鄉，捐贈母校共計200萬元作為校務發展基金外，近3年捐贈3輛復康巴士給桃園市政府等，以實際行動支持教育環境與人才培育，展現企業家回饋社會、關懷教育的長期承諾。（編輯：李亨山）1151226
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1236x900_wmkn_0_C20261226000084.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1236x900_wmkn_0_C20261226000084.jpg&q=75"/>
 </p>
 <p align="center"><em>澎湖旅外鄉親洪文聰（左2）26日在隘門家鄉的歲末餐會中，捐贈新台幣100萬元獎助學金給國立澎湖高級海事水產職業學校，校長顏嘉禾（左）代表接受，並回贈教育部頒發的「銀質獎牌」。（澎湖海事水產職校提供）中央社 115年12月26日</em>
 </p>]]></content>
@@ -2467,11 +2457,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260150.aspx</id>
     <title>賴瑞隆視察捷運黃線Y8站　要求兼顧工安與公共安全</title>
-    <updated>2026-12-26T16:10:06.389211+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>林巧璉</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1351x900_wmkn_0_C20261226000085.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1351x900_wmkn_0_C20261226000085.jpg&q=75"/>
 </p>
 <p align="center"><em>高雄市長賴瑞隆（前）26日視察捷運黃線Y8站工程進度並表示，團隊應加強與居民溝通，針對可能造成交通及生活影響妥善處理。（高雄市捷運局提供）中央社記者林巧璉傳真 115年12月26日</em>
 </p>
@@ -2498,11 +2488,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260148.aspx</id>
     <title>竹縣司馬庫斯道路坍方初步搶通　鄭朝方擬赴部落視察</title>
-    <updated>2026-12-26T18:15:28.891480+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>魯鋼駿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000070.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000070.jpg&q=75"/>
 </p>
 <p align="center"><em>新竹縣尖石鄉司馬庫斯產業道路26日發生坍方，約300名遊客及200名居民一度無法進出，縣府協調尖石鄉公所調派機具搶修，已於上午11時15分初步搶通。（新竹縣政府提供）中央社記者魯鋼駿傳真 115年12月26日</em>
 </p>
@@ -2524,11 +2514,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260146.aspx</id>
     <title>李四川出席慈濟歲末祝福　肯定弱勢關懷與救災</title>
-    <updated>2026-12-26T16:10:06.389211+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>黃旭昇</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1429x900_wmkn_0_C20261226000090.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1429x900_wmkn_0_C20261226000090.jpg&q=75"/>
 </p>
 <p align="center"><em>佛教慈濟慈善事業基金會連續3天在板橋慈濟園區舉辦2026歲末祝福活動，新北市長李四川（前中）26日前往會場，體驗行動廚房在使用期間的行動力。（新北市府新聞局提供）中央社記者黃旭昇傳真 115年12月26日</em>
 </p>
@@ -2544,11 +2534,11 @@
 </p>
 <p>民政局表示，活動至27日止，除祈福感恩會及領受福慧紅包外，園區也規劃平安粥、愛心市集、創意手作、蔬食推廣及音樂活動。（編輯：龍柏安）1151226
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1349x900_wmkn_0_C20261226000089.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1349x900_wmkn_0_C20261226000089.jpg&q=75"/>
 </p>
 <p align="center"><em>新北市長李四川（前右2）26日出席板橋慈濟園區歲末祝福活動，向現場志工致意，並肯定他們在公益與環保、救災的無私奉獻付出。（新北市府新聞局提供）中央社記者黃旭昇傳真 115年12月26日</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1349x900_wmkn_0_C20261226000091.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1349x900_wmkn_0_C20261226000091.jpg&q=75"/>
 </p>
 <p align="center"><em>佛教慈濟慈善事業基金會板橋靜思堂舉辦2026歲末祝福活動，新北市長李四川（前左2）26日下午率市府民政局、社會局團隊出席，與民眾一同祈福。（新北市府新聞局提供）中央社記者黃旭昇傳真 115年12月26日</em>
 </p>]]></content>
@@ -2562,11 +2552,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260143.aspx</id>
     <title>屏東國際移民節登場　13國35組攤商展異國風情</title>
-    <updated>2026-12-26T16:10:06.389211+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>李卉婷</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1350x900_wmkn_0_C20261226000092.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1350x900_wmkn_0_C20261226000092.jpg&q=75"/>
 </p>
 <p align="center"><em>屏東縣政府26日於勝利星村舉辦屏東國際移民節活動，今年以「世界同樂會．PINGTUNG REMIX」為主題，有35組異國特色攤商，縣長周春米（中）也到場與民眾同樂。（屏東縣政府提供）中央社記者李卉婷傳真 115年12月26日</em>
 </p>
@@ -2673,11 +2663,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612260159.aspx</id>
     <title>女性攝影記者闖出一片天　劉芳婷、于維芬分享珍貴新聞現場</title>
-    <updated>2026-12-26T16:10:06.389211+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>邱祖胤</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1350x900_wmky_0_C20261226000087.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1350x900_wmky_0_C20261226000087.jpg&q=75"/>
 </p>
 <p align="center"><em>「鏡頭後的她們：台灣女攝影記者探尋」作者吳垠慧（左）與哲攝出版合作策畫「女攝影記者講座」，26日在台北舉行，邀請資深攝影記者劉芳婷（右）、于維芬（中）兩位資深攝影記者分享寶貴經驗。中央社記者徐肇昌攝 115年12月26日</em>
 </p>
@@ -3010,7 +3000,7 @@
     <author>
       <name>陳容琛</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1304x900_wmky_0_C20261226000071.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1304x900_wmky_0_C20261226000071.jpg&q=75"/>
 </p>
 <p align="center"><em>台灣職業籃球大聯盟（TPBL）新北國王隊26日作客交手台北台新戰神隊，國王球員林書緯（中）在敵隊防守下出手投籃；個人全場繳出6分、6助攻，國王終場以97比83獲勝。中央社記者鄭清元攝 115年12月26日</em>
 </p>
@@ -3024,11 +3014,11 @@
 </p>
 <p>前役因確診流感而缺陣的林書緯則提到，目前身體狀況尚未完全恢復，感覺還是有點疲憊，不過因為上一場輸球，讓他希望儘早回歸幫助球隊，並點出球隊防守做得不錯，只是需要克服領先被追回來的毛病，「這是我們必須繼續學習的地方。」（編輯：龍柏安）1151226
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/910x1200_wmky_0_C20261226000075.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F910x1200_wmky_0_C20261226000075.jpg&q=75"/>
 </p>
 <p align="center"><em>台灣職業籃球大聯盟（TPBL）新北國王隊26日以97比83在客場擊敗台北台新戰神隊，其中洋將努利（白衣）攻下全場最高的28分，另有6助攻、4籃板。中央社記者鄭清元攝 115年12月26日</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1249x900_wmky_0_C20261226000076.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1249x900_wmky_0_C20261226000076.jpg&q=75"/>
 </p>
 <p align="center"><em>台灣職業籃球大聯盟（TPBL）新北國王隊26日作客和平籃球館，終場以97比83擊敗台北台新戰神隊。國王洋將湯瑪士（左）繳出21分、13籃板「雙十」好表現。中央社記者鄭清元攝 115年12月26日</em>
 </p>]]></content>
@@ -3052,7 +3042,7 @@
     <author>
       <name>謝靜雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1349x900_wmkn_0_C20261226000093.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1349x900_wmkn_0_C20261226000093.jpg&q=75"/>
 </p>
 <p align="center"><em>台灣棒球捕手推廣協會26日舉辦「2026 C2推廣捕手訓練營」，捕手出身的台鋼雄鷹總教練洪一中（中）驚喜現身，見證台灣捕手人才培育重要里程碑。（台灣棒球捕手推廣協會提供）中央社記者謝靜雯傳真 115年12月26日</em>
 </p>
@@ -3090,7 +3080,7 @@
     <author>
       <name>謝靜雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmky_0_C20261226000059.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmky_0_C20261226000059.jpg&q=75"/>
 </p>
 <p align="center"><em>2026台日高中棒球賽神奈川縣聯隊26日以0比1不敵穀保家商青棒隊，神奈川隊球員阿部慎之助（圖）則因撞名前讀賣巨人總教練成話題。中央社記者謝靜雯攝 115年12月26日</em>
 </p>
@@ -3118,11 +3108,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612260130.aspx</id>
     <title>台日高中棒球賽穀保秀投手深度　神奈川縣教頭直呼日本少見</title>
-    <updated>2026-12-26T13:34:50.853788+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>謝靜雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1350x900_wmkn_0_C20261226000058.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1350x900_wmkn_0_C20261226000058.jpg&q=75"/>
 </p>
 <p align="center"><em>2026台日高中棒球交流賽26日由穀保家商以1比0搶勝，神奈川縣隊總教練村田浩明點出，穀保投手群多人可投超過140公里，在日本青棒隊少見。圖為穀保先發投手林亞倫。（中華民國棒球協會提供）中央社記者謝靜雯傳真 115年12月26日</em>
 </p>
@@ -3185,11 +3175,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612260124.aspx</id>
     <title>台日高中棒球賽小林鐵三郎對穀保完投　挨轟失1分吞敗</title>
-    <updated>2026-12-26T14:06:46.898450+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>謝靜雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmky_0_C20261226000055.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmky_0_C20261226000055.jpg&q=75"/>
 </p>
 <p align="center"><em>台日高中棒球交流賽，神奈川縣聯隊左投小林鐵三郎（圖）完投9局飆出7次三振，挨轟失1分，終場球隊以0比1吞敗。小林鐵三郎受訪表示，最後被敲出陽春砲有點不甘心，應該要投更刁鑽的球路。中央社記者謝靜雯攝 115年12月26日</em>
 </p>
@@ -3211,11 +3201,11 @@
 </p>
 <p>橫濱高中培育出許多職棒名將，包括松坂大輔、近藤健介，還有近期確定加盟日職讀賣巨人隊的火球男織田翔希。小林鐵三郎表示，所屬學校是棒球名校，有很多出色的學長，讓他也想要變得更強，未來目標是挑戰職棒。（編輯：吳素柔）1151226
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1351x900_wmkn_0_C20261226000054.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1351x900_wmkn_0_C20261226000054.jpg&q=75"/>
 </p>
 <p align="center"><em>2026台日高中棒球交流賽26日在新莊棒球場登場，神奈川縣聯隊中，來自橫濱高中的王牌左投小林鐵三郎（圖）完投挨轟吞敗，終場球隊以0比1不敵穀保家商。（中華民國棒球協會提供）中央社記者謝靜雯傳真 115年12月26日</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1350x900_wmkn_0_C20261226000057.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1350x900_wmkn_0_C20261226000057.jpg&q=75"/>
 </p>
 <p align="center"><em>2026台日高中棒球交流賽26日在新莊棒球場登場，今年邀請甫獲「明治神宮棒球大會」優勝的橫濱高中領軍組成的神奈川縣聯隊（圖）來台，與穀保家商棒球隊交手。（中華民國棒球協會提供）中央社記者謝靜雯傳真 115年12月26日</em>
 </p>]]></content>
@@ -3231,11 +3221,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612260123.aspx</id>
     <title>TPBL海神貝西里轟本季新高40分　主場輕取攻城獅</title>
-    <updated>2026-12-26T14:06:46.898450+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>陳容琛</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1315x900_wmkn_0_C20261226003007.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1315x900_wmkn_0_C20261226003007.jpg&q=75"/>
 </p>
 <p align="center"><em>台灣職業籃球大聯盟（TPBL）高雄全家海神隊26日在主場迎戰新竹御嵿攻城獅隊，靠著洋將貝西里（Grant Basile）（持球者）攻下本季新高40分，終場就以128比100奪勝。（TPBL提供）中央社記者陳容琛傳真 115年12月26日</em>
 </p>
@@ -3261,11 +3251,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612260086.aspx</id>
     <title>爆米花台壽霸龍擊敗新北凱撒　將與台電爭冠軍戰門票</title>
-    <updated>2026-12-26T14:06:46.898450+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>謝靜雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_442850619176_202612260050000000.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_442850619176_202612260050000000.jpg&q=75"/>
 </p>
 <p align="center"><em>2026年爆米花棒球聯盟決賽台中台壽霸龍隊陳敏賜（前右）26日上壘率百分百，單場2支長打貢獻3分打點，率隊以12比3擊敗新北凱撒。（球隊提供）中央社記者謝靜雯傳真 115年12月26日</em>
 </p>
@@ -3283,7 +3273,7 @@
 </p>
 <p>台壽霸龍搶勝，明天將與預賽戰績排名第2名的台灣電力公司棒球隊交手，爭取冠軍戰門票，冠軍戰對手為預賽戰績第1名的合作金庫棒球隊。（編輯：龍柏安）1151226
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/1200x900_wmkn_0_C20261226000050.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000050.jpg&q=75"/>
 </p>]]></content>
     <link href="https://www.cna.com.tw/news/aspt/202612260086.aspx"/>
     <summary>爆米花棒球聯盟決賽台中台壽霸龍隊陳敏賜今天上壘率百分百，單場2支長打貢獻3打點，率隊以12比3擊敗新北凱撒，明天將與台灣電力公司交手，爭取冠軍戰門票。</summary>
@@ -3299,11 +3289,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/amov/202612260117.aspx</id>
     <title>胡瓜拜訪廟宇彩繪職人阿男師　大讚用心傳承技藝</title>
-    <updated>2026-12-26T13:34:50.853788+00:00</updated>
+    <updated>2026-12-26T18:52:10.689490+00:00</updated>
     <author>
       <name>洪素津</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/900x1200_wmkn_0_C20261226000053.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F900x1200_wmkn_0_C20261226000053.jpg&q=75"/>
 </p>
 <p align="center"><em>藝人胡瓜（圖）在新網路頻道「新下面一位」，探訪廟宇彩繪職人阿男師，也開箱其古物收藏園區。（新下面一位提供）中央社記者洪素津傳真 115年12月26日</em>
 </p>

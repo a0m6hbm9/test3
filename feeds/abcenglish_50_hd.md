@@ -1,3 +1,43 @@
+### Windsors weather a wild year of scandal, return and recovery
+
+*2026-12-26 18:49｜Syan Vallance*
+
+Members of the royal family were never far from the headlines in 2026, even as King Charles tried his best to keep calm and carry on.
+
+標籤：Royalty
+
+
+---
+### What Labor's summer of discontent means for Albanese
+
+*2026-12-26 18:44｜Clare Armstrong*
+
+When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges Australia now faces.
+
+標籤：Government and Politics、Parliament
+
+
+---
+### 'My heart sank': Family loses $7k in Booking.com scam
+
+*2026-12-26 18:42｜Kristy Sexton-McGrath*
+
+As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.
+
+標籤：Scams and Fraud、Travel and Tourism、Business, Economics and Finance
+
+
+---
+### It's Hard Quiz tournament time
+
+*2026-12-26 18:30*
+
+Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I don't mean it.
+
+標籤：Comedy、TV Comedy
+
+
+---
 ### My music habits were getting stale. So I listened to 500 albums this year
 
 *2026-12-26 18:00｜Matt Neal*
@@ -205,43 +245,3 @@ Authorities hail the efforts of fire crews in Western Australia's Great Southern
 Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.
 
 標籤：Sexual Activity、Pornography、Women's Health
-
-
----
-### LeBron James faces son on Christmas Day in NBA first
-
-*2026-12-26 01:55*
-
-LeBron James is welcomed back to LA by Lakers fans, before facing his son Bronny for the first time in an NBA game.
-
-標籤：Basketball、Sport
-
-
----
-### 39yo allegedly struck police officer with car in Alice Springs
-
-*2026-12-26 01:08*
-
-A 39-year-old man who allegedly struck a police officer with his car in Alice Springs on Christmas Eve has been charged with nine offences, including recklessly endangering life and drink-driving.
-
-標籤：Police、Crime
-
-
----
-### Tribeca Loyal reclaims the lead late on day one
-
-*2026-12-26 00:58｜Andrew McGarry*
-
-Supermaxi Tribeca Loyal reclaims the top spot at the end of day one of the Sydney to Hobart race.
-
-標籤：Sailing、Sport
-
-
----
-### Missile strikes reported in Kyiv moments after Christmas ceasefire
-
-*2026-12-26 00:49*
-
-The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.
-
-標籤：War、World Politics、Religious Rituals

@@ -184,7 +184,7 @@
 
 *2026-12-26 22:11｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrIBDXmU6vDb6nJDeje6Vo8AXsvD5JV32uXAPcka0c0KA/dsc-2446.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrIBDXmU6vDb6nJDeje6Vo8AXsvD5JV32uXAPcka0c0KA/dsc-2446.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月26日星期六 22:11
 

@@ -2592,7 +2592,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 一年一度的台北—上海雙城論壇是台灣與中國大陸之間僅存的高級別官方對話。台灣政府已批准上海市副市長盧山下周訪問台北，參加12月16日舉行的雙城論壇。但上海台辦主任、副主任首次都不被允許來台。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71068703_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台北市長蔣萬安和上海副市長華源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71068703_605.jpg&q=75"></div><p align="center"><em>台北市長蔣萬安和上海副市長華源</em></p>
 
 2024年12月16日，台北市長蔣萬安和上海副市長華源在台北雙城論壇上 圖片來源： Chiang Ying-ying/AP/picture alliance
 
@@ -2612,7 +2612,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 「雙城論壇」自2010年開始由上海市與台北市輪流舉辦。按慣例，上海台辦正副主任會隨團赴台參加雙城論壇。但2024年，上海台辦僅一名副主任獲准赴台參加雙城論壇籌備事宜，上海台辦主任及另一名副主任未獲許可。當時率團前往台北的為上海市副市長華源。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71068685_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>上海市副市長華源</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71068685_605.jpg&q=75"></div><p align="center"><em>上海市副市長華源</em></p>
 
 上海副市長華源2024年12月16日在台北雙城論壇上講話 圖片來源： Chiang Ying-ying/AP/picture alliance
 
@@ -2630,7 +2630,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣「廢除非核家園」公投28日通過，同意票逾743萬票，跨越法定門檻。公投結果為重返核電增添民意支持，但能源政策如何落實仍待釐清；在AI與半導體用電需求攀升之際，核電重啟也面臨法律修正、核安及核廢料處置等挑戰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80083910_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年11月28日台北一處投票所。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80083910_605.jpg&q=75"></div><p align="center"><em>圖為2026年11月28日台北一處投票所。</em></p>
 
 台灣週六（11月28日）以超過743萬的同意票，通過「廢除非核家園」公民投票案。 圖片來源： Ann Wang/REUTERS
 
@@ -2642,7 +2642,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 依照《公民投票法》，重大政策經公投通過後，總統或權責單位應採取「必要處置」實現公投內容。然而，《環境基本法》第23條及《氣候變遷因應法》第5條皆已明定政府應逐步達成「非核家園」目標，因此如果要廢除「非核家園」這項目標，仍須先修正法律。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/60154357_605.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為位於蘭嶼的放射性核廢料貯存場。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F60154357_605.jpeg&q=75"></div><p align="center"><em>圖為位於蘭嶼的放射性核廢料貯存場。（資料照）</em></p>
 
 針對核能，台灣行政院強調，會在「核安無虞」、「核廢有解」及「社會共識」3個原則下審慎執行相關作業。 圖片來源： Joyce Lee/DW
 
@@ -2682,7 +2682,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣「九合一」選舉結果大致出爐。國民黨守住台北、新北，但民進黨爆冷奪下台中，並成功跨越「濁水溪」。DW採訪多名專家，分析沈伯洋為何無法擊敗蔣萬安？地方政治版圖變化將如何影響2028總統大選佈局？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80085166_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為11月28日，沈伯洋發表敗選感言。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80085166_605.jpg&q=75"></div><p align="center"><em>圖為11月28日，沈伯洋發表敗選感言。</em></p>
 
 沈伯洋雖然敗選，但他取得45.69％的得票率，幾乎逼近民進黨在台北市長選戰的最高得票率紀錄，僅次於陳水扁1998年的45.91%。 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2700,7 +2700,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 「蘇巧慧本來看起來應該會贏，我覺得可能是在最後的時候，因為民進黨把太多資源跟注意力都放在沈伯洋身上，所以你看到最後選戰的後期幾乎都沒有蘇巧慧的版面。再加上其實新北跟台北都是一樣的選民結構，還是『藍大於綠』，藍營的危機被挑起來之後，蘇巧慧其實就又輸了。」鄭夙芬說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80085460_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為11月28日，造勢現場支持者得知蔣萬安篤定勝選後，情緒激昂。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80085460_605.jpg&q=75"></div><p align="center"><em>圖為11月28日，造勢現場支持者得知蔣萬安篤定勝選後，情緒激昂。</em></p>
 
 有學者指出，蔣萬安雖然得票率相較上屆台北市長選舉有所持長，但選戰過程打得辛苦，對他未來政治發展「不是那麼有利」。 圖片來源： Cheng Yu-chen/AFP
 
@@ -2732,7 +2732,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣周六將舉行地方選舉，選戰進入最後沖刺階段之際，台灣國防部周五通報，偵測到30架次解放軍軍機在台灣周邊活動，其中26架次越過台灣海峽中線及其延伸線。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/67273805_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>解放軍軍機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F67273805_605.jpg&q=75"></div><p align="center"><em>解放軍軍機</em></p>
 
 台灣國防部周五通報，偵測到30架次解放軍軍機在台灣周邊活動 （資料圖片） 圖片來源： Hua Junxiao/Xinhua/picture alliance
 
@@ -2748,7 +2748,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 此次地方 選舉 中，台北市長選戰尤其受到關注。長期研究中國訊息戰的民進黨籍立法委員 沈伯洋 ，正挑戰尋求連任的國民黨籍現任市長 蔣萬安 ，雙方競爭激烈。中國政府此前以涉嫌「分裂國家」為由通緝沈伯洋。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80073578_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台北市長候選人沈伯洋被支持者簇擁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80073578_605.jpg&q=75"></div><p align="center"><em>台北市長候選人沈伯洋被支持者簇擁</em></p>
 
 台北市長候選人沈伯洋在周五的集會上 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2758,7 +2758,7 @@ Jackey告訴DW，參與白紙的記憶「又開始清楚一些了」。「當時
 
 台灣地方選舉將於周六上午8時至下午4時舉行投票，預計當天傍晚陸續公佈結果。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80073523_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國民黨籍現任台北市長蔣萬安在遊行車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80073523_605.jpg&q=75"></div><p align="center"><em>國民黨籍現任台北市長蔣萬安在遊行車上</em></p>
 
 國民黨籍現任台北市長蔣萬安正爭取連任 圖片來源： Ryohei Moriya/The Yomiuri Shimbun/AP Photo/picture alliance
 
@@ -2920,7 +2920,7 @@ Meta監督委員會成員、台灣政治大學傳播學者陳憶寧則表示，A
 
 林嫵恬來自德國。為了幫助罹患腦性麻痺的女兒安安，她毅然放棄安穩的工作，投身馬術治療，成為推動台灣馬術治療發展的重要推手。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743323_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖片上是林嫵恬女士（Uta Rindfleisch）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743323_605.jpg&q=75"></div><p align="center"><em>圖片上是林嫵恬女士（Uta Rindfleisch）</em></p>
 
 自2004年起，林嫵恬（圖）擔任「台灣馬術治療中心」課程主任。該中心如今改名為「希望馬場」，提供馬術治療服務 圖片來源： Alain Chang
 
@@ -2938,7 +2938,7 @@ Meta監督委員會成員、台灣政治大學傳播學者陳憶寧則表示，A
 
 1997年，位於台北市北投區的振興醫院首次開設馬術治療工作坊，林嫵恬立刻報名參加，認真投入學習，並主動蒐集大量相關資料。從此，她更加積極研讀，並與醫院的物理治療師交流，精進相關的醫療理論與應用方式。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743297_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為安安在騎馬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743297_605.jpg&q=75"></div><p align="center"><em>圖為安安在騎馬</em></p>
 
 馬術治療透過馬匹步伐的韻律與肌肉起伏，幫助騎乘者學習正常步行模式，改善坐姿與平衡感。對腦性麻痺患者而言，尤其適合。圖為林嫵恬的女兒安安在騎馬 圖片來源： Alain Chang
 
@@ -2964,7 +2964,7 @@ Meta監督委員會成員、台灣政治大學傳播學者陳憶寧則表示，A
 
 物理治療師汪子瑄接受DW採訪時指出，台灣目前的馬術治療主要應用於自閉症、注意力不足過動症（ADHD）、腦性麻痺、肢體障礙、發展遲緩及其他感覺統合失調個案。由於每位個案狀況不同，訓練方式與步驟沒有固定模式，需依實際反應靈活調整。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743275_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖片為林嫵恬與台灣隊在2014年法國卡昂的世界馬術運動會上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743275_605.jpg&q=75"></div><p align="center"><em>圖片為林嫵恬與台灣隊在2014年法國卡昂的世界馬術運動會上。</em></p>
 
 圖片為林嫵恬與台灣隊在2014年法國卡昂的世界馬術運動會上。年僅25歲、患有先天性腦性麻痺與肢體障礙的孫育仁在這次世界馬術運動會的殘障馬術項目取得了第13名的佳績。 圖片來源： Alain Chang
 
@@ -2986,7 +2986,7 @@ HETI曾兩度來台舉辦教練認證考試，林嫵恬是主要推手之一。�
 
 對這些孩子而言，坐在輪椅上時，他們習慣仰望他人；而當他們騎在馬背上，視野變得開闊，甚至能俯瞰四周。那一刻，不只是高度的改變，更像徵著重新「站起來」的力量。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74743354_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74743354_605.jpg&q=75"></div>
 
 林嫵恬（圖）的成長背景恰巧成為她進入馬術治療領域的重要助力。自幼在德國，她對馬術早已熟悉。再加上德國是馬術治療最早發展、發展最完整的國家之一，使她能迅速理解並投入相關知識的學習 圖片來源： Alain Chang
 
@@ -3008,7 +3008,7 @@ HETI曾兩度來台舉辦教練認證考試，林嫵恬是主要推手之一。�
 
 57歲的德國人Johannes Goeth，23年前將德國桌遊引進台灣，如今德國桌遊在台灣蔚為風潮；不僅擁有大量愛好者，還有不少的桌遊店，以及上百位本土桌遊設計師，他們的作品版權甚至已經銷往許多國家。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338634_605.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>Johannes Goeth（台灣玩家暱稱他為 YOYO）站在一大堆桌游遊戲之間</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338634_605.jpg&q=70"></div><p align="center"><em>Johannes Goeth（台灣玩家暱稱他為 YOYO）站在一大堆桌游遊戲之間</em></p>
 
 Johannes Goeth（台灣玩家暱稱他為 YOYO）於 1990 年開始在德國烏茲堡大學學習中文，並於 1998 年選擇定居台灣 圖片來源： Bihui Chiu
 
@@ -3016,7 +3016,7 @@ Johannes Goeth（台灣玩家暱稱他為 YOYO）於 1990 年開始在德國烏�
 
 在台灣，喜愛桌遊的人越來越多，不僅在桌遊店，還普及到學校、社團、各種活動現場，甚至醫療機構、老人院與聯誼社等場所。連電視娛樂節目如《娛樂百分百》也不落人後，早已開始介紹並玩起桌遊，而且一玩就是好幾年。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338825_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣2025年的「新天鵝堡桌游聚會」現場</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338825_605.jpg&q=75"></div><p align="center"><em>台灣2025年的「新天鵝堡桌游聚會」現場</em></p>
 
 德國桌游越來越受到台灣民眾的歡迎 圖片來源： Bihui Chiu
 
@@ -3042,7 +3042,7 @@ YOYO向DW透露，該公司出版的《小吃大胃王》是最暢銷的產品�
 
 龔義詔是亞灣文具股份有限公司的設計總編輯，他也是讓德國桌遊在台灣普及的重要關鍵人物。他告訴DW，1997年當他還在讀高中時，就接觸到卡牌遊戲《魔法風雲會》（Magic: The Gathering），立刻被深深吸引，從此一頭栽入桌遊世界。當時，他甚至不知道這種遊戲叫做「桌遊」，因為那個年代「歐式桌遊」在台灣尚未普及。雖然熱愛《魔法風雲會》，但對當年仍是學生的他來說，持續購買補充包和牌卡是一筆不小的花費，讓他覺得有些吃力，也因此萌生自己設計桌遊的念頭。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338665_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>龔義詔在一家桌游店裡，手舉名為「實話實説」的一款桌游。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338665_605.jpg&q=75"></div><p align="center"><em>龔義詔在一家桌游店裡，手舉名為「實話實説」的一款桌游。</em></p>
 
 龔義詔是亞灣文具股份有限公司的設計總編輯，也是讓德國桌遊在台灣普及的重要關鍵人物 圖片來源： Bihui Chiu
 
@@ -3058,13 +3058,13 @@ YOYO向DW透露，該公司出版的《小吃大胃王》是最暢銷的產品�
 
 對6歲的李禹銳來說，桌遊的吸引力無可抗拒。李禹銳的媽媽告訴DW，過去他每天早上上幼兒園總是拖拖拉拉，不肯離家。自從知道最早到校的小朋友可以優先挑選桌遊後，他便迫不及待地起床，恨不得立刻衝去幼兒園，只為搶先玩到自己喜愛的遊戲。他最喜歡的便是由新天鵝堡公司出版的《奇雞連連》、《寶石陣》，以及《德國心臟病》，一年多來玩不膩，百試不厭。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338874_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>6歲的李禹銳在家裡舉起名為「起司天堂」的桌游</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338874_605.jpg&q=75"></div><p align="center"><em>6歲的李禹銳在家裡舉起名為「起司天堂」的桌游</em></p>
 
 對6歲的李禹銳來說，桌遊的吸引力無可抗拒 圖片來源： Bihui Chiu
 
 而對35歲的專利工程師蔡博存而言，桌遊則是一種「有趣的思考訓練」。他從2011年大學時期接觸桌遊，2015年在同事的推薦下認識所謂的「歐策」桌遊（歐式策略桌遊），從此和這種有趣的遊戲結下不解之緣。這類遊戲以策略規劃、效率管理為核心，講求邏輯與思考，不依賴運氣決勝負，特別適合喜歡動腦的玩家。蔡博存強調：「玩這種遊戲的時候，有些平常不太會動用到的腦部區塊，會被激發運轉起來。更棒的是，這類桌遊常常會結合特殊的主題情境，每次都像在體驗一個全新的小世界。」對他來說，桌遊是一種可以直接感受到「人的多層面互動」的遊戲形式，既能啟動思考，也能與人建立連結。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338896_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>35歲的專利工程師蔡博存在玩一款桌游</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338896_605.jpg&q=75"></div><p align="center"><em>35歲的專利工程師蔡博存在玩一款桌游</em></p>
 
 對35歲的專利工程師蔡博存而言，桌遊則是一種「有趣的思考訓練」 圖片來源： Bihui Chiu
 
@@ -3080,7 +3080,7 @@ YOYO表示，目前台灣有上百位年輕設計師活躍於桌遊創作領域�
 
 專利工程師蔡博存指出，電玩與電競屬於「即時遊戲」，比的是操作反應、速度與技巧，刺激度的確較高，但玩家的注意力多半集中在螢幕與設備上，與他人互動有限。而桌遊則完全不同。蔡博存說，「它要求觀察力與專注力不只放在遊戲規則上，更要關注對手的表情、語氣與肢體反應，是一種深層的社交互動。」儘管面對強勢的數位娛樂壓力，他仍然選擇桌遊，因為它提供的是無法被虛擬取代的「真實連結」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73338777_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>幾位低齡桌遊玩家坐在一位成年玩家對面研究桌游説明書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73338777_605.jpg&q=75"></div><p align="center"><em>幾位低齡桌遊玩家坐在一位成年玩家對面研究桌游説明書</em></p>
 
 桌游要求觀察力與專注力不只放在遊戲規則上，更要關注對手的表情、語氣與肢體反應，是一種深層的社交互動 圖片來源： Bihui Chiu
 
@@ -3098,7 +3098,7 @@ YOYO表示，目前台灣有上百位年輕設計師活躍於桌遊創作領域�
 
 在台灣饒舌圈新一波「性別論戰」中，歌手楊舒雅發表新歌「參戰」，把討論推升到新高點。透過專訪，DW與楊舒雅聊她的創作初衷。作為女性音樂創作者，她在饒舌圈中遇到哪些侷限，又是怎麼找到自己的「聲音」？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726219_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>楊舒雅2月18日在台北華山文創園區接受DW專訪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726219_605.jpg&q=75"></div><p align="center"><em>楊舒雅2月18日在台北華山文創園區接受DW專訪。</em></p>
 
 台灣饒舌歌手楊舒雅今年2月發表歌曲〈Rule男Freestyle〉。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3132,7 +3132,7 @@ DW：什麼契機讓你決定要發佈這首新歌？當下有哪些考量？
 
 為什麼音樂場域，音樂人就只能用音樂來說話？怎麼樣？你沒有嘴巴是不是？有嘴巴的人都可以講話！但是我就覺得：「好，既然有這樣子的資格論的聲音出現，那我直接來做一首歌，讓你閉嘴。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726267_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>楊舒雅今年2月18日在台北華山文創園區接受DW專訪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726267_605.jpg&q=75"></div><p align="center"><em>楊舒雅今年2月18日在台北華山文創園區接受DW專訪。</em></p>
 
 〈Rule男Freestyle〉一曲在幾天內創作出來並發表，它是楊舒雅用來回應這波性別論戰中「資格論」的作品。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3156,7 +3156,7 @@ DW：嘻哈歌詞有些女性辱罵有關的內容，你怎麼看待這件事？
 
 可是我要強調的是，並不是所有有在唱「性」的歌手，都是我們不想聽到的，比如說FRαNKIE阿法，他其實也唱非常多跟性有關的內容，但我會覺得他唱的性就非常迷人，並不是說性不能寫，而是說不要把你的創作建築在侮辱特定的性別上。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726195_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726195_605.jpg&q=75"></div>
 
 楊舒雅就讀台灣大學時加入了台大嘻研社，走上創作之路。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3186,7 +3186,7 @@ DW：在嘻哈文化之下，是否有性別對話的可能？
 
 再怎麼溝通得很完美，都會有人覺得你不夠完美、你不夠好，那我們到底要完美到什麼地步，才可以讓你願意接受這些言論？所以我覺得，這些保持尊嚴什麼的，都只是他們不想接受你的說法的理由，真正的問題是：他到底有沒有打從心裡願意聆聽你現在面臨的困境是什麼？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726171_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726171_605.jpg&q=75"></div>
 
 台灣饒舌圈這一波性別論戰，也帶來了對立各方對話的可能。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3202,7 +3202,7 @@ DW：因為這次事件有人標註你是「嘻哈女權主義」，你怎麼樣
 
 可是我現在反而覺得，它其實是一個賦權的方式——當我願意承認，對，我就是一個女生，所以我做饒舌、我就是「女饒」時，我是在重新定義「女饒」這個詞。它是我們可以轉化意義、也是嘻哈音樂或許可以破圈的其中一個關鍵詞。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71726123_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71726123_605.jpg&q=75"></div>
 
 楊舒雅對於「女性主義嘻哈」或「女饒」的想法，逐漸有所轉變。 圖片來源： Chia-Chun Yeh/DW
 
@@ -3246,7 +3246,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 中國外長王毅與歐盟外交與安全政策高級代表卡拉斯通話，雙方討論中歐關係、黑海局勢及烏克蘭危機。通話背景下，中歐在貿易、烏克蘭戰爭、人權制裁及等議題上的分歧仍在加劇。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/61306037_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中歐關係</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61306037_605.jpg&q=75"></div><p align="center"><em>中歐關係</em></p>
 
 此次通話發生之際，中歐關係正面臨多重壓力。 圖片來源： Rainer Unkel/IMAGO
 
@@ -3332,7 +3332,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 宏福苑大火奪走168條人命，整整一年後，沒有官員現身，沒有官方儀式——只有普通市民，默默手執白花，自發聚集在最近的公園悼念。然而悼念活動兩度遭民安隊清走鮮花，引發在場市民激烈抗議。入夜後人群仍未散去，悼念漏夜持續。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068092_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖上可見香港宏福苑火災一周年悼念現場的大量鮮花和零食等</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068092_605.jpg&q=75"></div><p align="center"><em>圖上可見香港宏福苑火災一周年悼念現場的大量鮮花和零食等</em></p>
 
 168枝鮮花，悼念168名遇難者。祭品中，有不少零食，因為宏福苑中離世的有小孩，也有老人家。 圖片來源： Wesley Yip/DW
 
@@ -3340,7 +3340,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 在廣福休憩公園－最接近宏福苑的地方－下午1時起已圍了一圈普通香港市民以及數十名傳媒工作者。在不顯眼的、宏福苑入口處的帳篷內，警察身影不斷閃現，偶爾也會有穿著制服的「民安隊」（香港民防組織，英文名稱Civil Aid Service，官方定義為 「輔助紀律部隊」）巡邏廣福休憩處，但是警力和保安明顯較約一個月前寬鬆。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068116_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖片上可見三位身穿制服的香港民安隊成員</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068116_605.jpg&q=75"></div><p align="center"><em>圖片上可見三位身穿制服的香港民安隊成員</em></p>
 
 下午時份，只有「民安隊」在悼念現場的公園巡邏，不見有大批警力現身。 圖片來源： Wesley Yip/DW
 
@@ -3358,7 +3358,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 另一位受火災影響的何女士則攜了168枝鮮花到場，悼念遇難者，雖然她說沒有刻意在下午2:30到場，但她悼念的時候，正正就是一年前起火的時間，她說：「168個死者的公義到現在都沒有。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068239_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>畫面上為一對男女相擁而泣，背景是一座燒毀住宅樓的一角</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068239_605.jpg&q=75"></div><p align="center"><em>畫面上為一對男女相擁而泣，背景是一座燒毀住宅樓的一角</em></p>
 
 歐太在獻花離開的一刻忍不住與先生相擁而哭 圖片來源： Wesley Yip/DW
 
@@ -3388,7 +3388,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 前香港眾志秘書長黃之鋒被控涉嫌違反《國安法》的「串謀勾結外國勢力罪」，週四（11月5日）被判處10年監禁。這意味著，剛滿30歲的黃之鋒須服刑至2036年，出獄時或已40歲。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79859881_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年8月30日，香港民主派社運人士黃之鋒與周庭因涉嫌組織非法示威遭到逮捕後，搭乘警方押送車輛抵達香港東區裁判法院。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79859881_605.jpg&q=75"></div><p align="center"><em>2019年8月30日，香港民主派社運人士黃之鋒與周庭因涉嫌組織非法示威遭到逮捕後，搭乘警方押送車輛抵達香港東區裁判法院。</em></p>
 
 黃之鋒上月在獄中度過30歲生日。自2020年11月起，他已因不同案件在獄中還押超過2100天。 圖片來源： Tyrone Siu/REUTERS
 
@@ -3420,7 +3420,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 中國國台辦隨即回應賴清德的雙十國慶演說。台灣立法院長韓國瑜的脫稿致詞亦引發關注。此外，在野國民黨今年首度將國慶升旗活動移師高雄。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79625978_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月10日，賴清德發表雙十國慶演說。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79625978_605.jpg&q=75"></div><p align="center"><em>2026年10月10日，賴清德發表雙十國慶演說。</em></p>
 
 賴清德發表題為「台灣，山巔之城，地上的鹽，世上的光」的演講。 圖片來源： Ann Wang/REUTERS
 
@@ -3444,7 +3444,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 在賴清德發表講話之前，國慶籌備委員會主任委員、立法院長韓國瑜的脫稿致詞亦引發討論。韓國瑜許下「國家安全、人民有錢、民主萬歲」三個願望。他呼籲台灣人民全力捍衛、保護中華民國；保護民主自由；維護好美台關係以及維護兩岸和平。他表示：「不管我們喜歡不喜歡，我們兩邊同文同種，我們有千個萬個理由維護好兩岸和平，我們沒有理由去破壞和平。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79625929_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韓國瑜、賴清德、台灣第一夫人吳玫如向人群揮手致意。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79625929_605.jpg&q=75"></div><p align="center"><em>韓國瑜、賴清德、台灣第一夫人吳玫如向人群揮手致意。</em></p>
 
 在賴清德發表講話之前，台灣立法院長韓國瑜（左）的脫稿致詞亦引發討論。 圖片來源： Chiang Ying-ying/AP Photo/picture alliance
 
@@ -3468,7 +3468,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 香港宏福苑大火過去8個月，DW訪問2位災民，他們各有自己的故事，但都對聽證會與業主大會之後能夠為災民討回多少公道沒有信心，很大原因是災後感到被逼賣業權，以及目前為止仍沒有任何港官被問責受罰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78139140_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>宏福苑災民何女士（左）與 Brian（右），回到他們曾經的家園，接受DW採訪，談大火以來他們的心路歷程。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78139140_605.jpg&q=75"></div><p align="center"><em>宏福苑災民何女士（左）與 Brian（右），回到他們曾經的家園，接受DW採訪，談大火以來他們的心路歷程。</em></p>
 
 61歲的何女士（左）表示會堅持不出售業權，直到港府立法收回；36歲的 Brian（右）由出生起就住在宏福苑。去年底透過 DNA 檢測，確認了他的媽媽在11月大火中去世。 圖片來源： Wesley Yip/DW
 
@@ -3484,11 +3484,11 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 Brian 的母親是法律上的業主，如今業權得靠遺囑執行人—— Brian 的哥哥——來處理。繁複的法律程序下，他們遇到的第一個關卡就是大維修的餘額退款。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141027_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Brian 手機的桌面也還是與媽媽的合照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141027_605.jpg&q=75"></div><p align="center"><em>Brian 手機的桌面也還是與媽媽的合照。</em></p>
 
 36歲的 Brian 由出生起就和媽媽住在宏福苑的宏泰閣中層。 圖片來源： Wesley Yip/DW
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141074_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為 Brian 提供的屋內照片，可見房屋基本上都被燒燬。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141074_605.jpg&q=75"></div><p align="center"><em>圖為 Brian 提供的屋內照片，可見房屋基本上都被燒燬。</em></p>
 
 Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成焦碳。 圖片來源： Privat
 
@@ -3516,7 +3516,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 「我們都已經知道會有干預，但沒想過干預程度這麼嚴重……但是整間屋（房子）是我的，不知為甚麼他可以不準。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141105_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為從戶外看向何女士的房屋，可看見窗邊掛著「我愛宏福」布條。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141105_605.jpg&q=75"></div><p align="center"><em>圖為從戶外看向何女士的房屋，可看見窗邊掛著「我愛宏福」布條。</em></p>
 
 何女士說，第二輪上樓收拾單位時，她帶了字條「我愛宏福」上樓，並掛在廁所窗口位置，但另幅字條「原址重建」卻不準掛出。 圖片來源： Wesley Yip/DW
 
@@ -3532,7 +3532,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 「除了（維修）退款安排那些普通議程，最重要的議程（原址重建方案）又被他們刪減了。最重要的議程是我們居民未來的住宿去向等等，（議程） 完全 Cut 掉、漠視我們的意願。真的是為了做場『大龍鳳』（做秀），叫做有做過給你看。」Brian 說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141058_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「合安管理」安排業主大會在4個不同場地，以視訊形式同步舉行，圖為其中一個會議場地－大埔社區中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141058_605.jpg&q=75"></div><p align="center"><em>「合安管理」安排業主大會在4個不同場地，以視訊形式同步舉行，圖為其中一個會議場地－大埔社區中心。</em></p>
 
 這場業主大會不只剔除了多項災民特別關注的議程，還安排大會在4個散落的不同場地舉行，再以視訊方式同步開會。 圖片來源： Wesley Yip/DW
 
@@ -3554,7 +3554,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 黃偉綸又明言，不排除明年立法收回餘下業權。何女士則堅持不會出售業權，直至被法律強制收回：「我辛辛苦苦自己供完了樓（還完房貸），我怎能在完全沒有解釋時，強硬要收，還要說到：你不賣我，最後就立法去收樓……而且收樓價格怎可能買到我們宏福苑 400 多呎（40多平米）實用面積？現在你是強行地去搶，我叫做『搶』啦！我覺得完全是不合理的，我不覺得要甘心給你。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78140998_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為何女士在業主大會後接受傳媒圍訪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78140998_605.jpg&q=75"></div><p align="center"><em>圖為何女士在業主大會後接受傳媒圍訪。</em></p>
 
 大火調查報告預計9月發表。但在6月30日前，業主已被要求籤署初授業權的「意向書」，並要在8月31日前交回「接受收購建議信」，正式決定是否出售業權。 圖片來源： Wesley Yip/DW
 
@@ -3574,7 +3574,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 林榮基的告別式週五在台北舉行，門口的連儂牆上，許多港人寫下給「Uncle Lam」最後的道別。DW與林榮基的幾名舊識好友聊了聊他們記憶裡的林榮基與銅鑼灣書店——有人在他的書店「找回在香港的感覺」，有人崇敬他對閱讀的熱愛以及反抗精神。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189114_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式現場擺放的遺照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189114_605.jpg&q=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式現場擺放的遺照。</em></p>
 
 林榮基的告別式7月31日在濟南教會舉辦，許多香港人和台灣朋友到場致哀。 圖片來源： DW
 
@@ -3586,11 +3586,11 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 「他曾告訴我，如果他不做書店老闆，就要去拍電影，還寫了劇本。」這位不願具名的港人說，林榮基曾想以他自己的故事為基礎，拍愛情和政治題材的電影。「但如果真的拍，我想他大概會NG很多次吧。」這位港人笑著回憶他所認識的「Uncle Lam」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189038_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為濟南教會門口的連儂牆上，港人留下的小卡片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189038_605.jpg&q=75"></div><p align="center"><em>圖為濟南教會門口的連儂牆上，港人留下的小卡片。</em></p>
 
 一位不願具名的在台港人在林榮基告別式現場，留下一張他自製的小卡片。 圖片來源： DW
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189061_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189061_605.jpg&q=75"></div>
 
 一位不願具名的在台港人在自製的小卡片背後，寫下了要給林榮基的話。 圖片來源： DW
 
@@ -3612,7 +3612,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 一直到兩人逐漸熟識，湯偉雄才摸清林榮基的為人，「我很尊敬他，他的性格跟我有點像，嘴巴很不饒人，脾氣也很臭」。至於兩人初次見面為何不歡而散，林榮基後來解答了湯偉雄的疑惑：「因為你不看書啊！每一個進來不看書的，我就把他罵走，你不看書為什麼來書店？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189331_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式在台灣基督長老教會濟南教會舉行。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189331_605.jpg&q=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式在台灣基督長老教會濟南教會舉行。</em></p>
 
 林榮基的告別式由台灣基督長老教會濟南教會的牧師黃春生主辦。 圖片來源： DW
 
@@ -3634,7 +3634,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 「他本人就是活生生的例子，給我們台灣做了一個很好的示範。」張慧如說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189087_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為林榮基告別式上的手冊。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189087_605.jpg&q=75"></div><p align="center"><em>圖為林榮基告別式上的手冊。</em></p>
 
 牧師黃春生在林榮基告別式上講道，提到林榮基曾說：「我不恐懼死亡，我恐懼的是失去自由的恐懼。」 圖片來源： DW
 
@@ -3656,7 +3656,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 銅鑼灣書店的未來尚不明朗，是否由他人接手或以其他形式經營，林榮基的友人仍在商討當中。台灣的書店同業張慧如則表示，雖然林榮基已不在世上，但「他留下來的東西會不斷被討論、強調跟記得，所以我覺得他就好好休息吧，他終於可以好好休息了」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189540_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為台北金門街的銅鑼灣書店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189540_605.jpg&q=75"></div><p align="center"><em>圖為台北金門街的銅鑼灣書店。</em></p>
 
 林榮基過世後，銅鑼灣書店門口擺著花束、台啤和香菸。 圖片來源： DW
 
@@ -3668,7 +3668,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 像Josephine跟Liam這樣的跨性別伴侶，在香港始終是法律上最親密的陌生人。依照法院裁決，港府最遲須在今年10月底前為同性伴侶關係確立替代框架。眼看大限將至，他們不抱希望，但正試圖重塑「婚姻」想像。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477662_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Josephine跟Liam在香港一家傢俱店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477662_605.jpg&q=75"></div><p align="center"><em>Josephine跟Liam在香港一家傢俱店。</em></p>
 
 「我告訴她，我是跨性別者。她只是回答『喔』，沒有驚訝，也沒有誇讚，就這樣。」Liam笑著說。 圖片來源： May James/DW
 
@@ -3680,7 +3680,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 Josephine知道父母難以接受Liam的身份，對父母隱瞞了婚訊；Liam的母親曾對他的性別轉換有所疑慮，儘管後來逐漸接受、甚至願意給予支持，但母子之間仍有隔閡。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477712_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>交往數年後Josephine與Liam決定結婚。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477712_605.jpg&q=75"></div><p align="center"><em>交往數年後Josephine與Liam決定結婚。</em></p>
 
 交往數年後Josephine與Liam決定結婚，但並不是出於對傳統婚姻的信仰，而是想用自己的方式重新定義「承諾」。 圖片來源： May James/DW
 
@@ -3696,7 +3696,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 對Liam來說，「不需要假裝——只要做自己。無論好或壞、醜或漂亮，都是我。這樣的相處比較不累，也更有助於心理健康。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74465203_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Josephine跟Liam在一家傢飾店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74465203_605.jpg&q=75"></div><p align="center"><em>Josephine跟Liam在一家傢飾店。</em></p>
 
 「有時她像我的姊姊，有時我們就像孩子。」Liam說。 圖片來源： May James/DW
 
@@ -3710,7 +3710,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 2023年， 香港終審法院裁定 ，政府須在2025年10月底前建立一個替代框架，以承認同性伴侶的關係。儘管這被認為還不是完整的婚姻平權，但至少是一個起點。隨著期限逼近，香港政府曾提出草案，允許海外結婚的同性伴侶在港登記，並享有有限權益——例如醫院探視權、醫療決策權，以及遺體處理權——但 該法案在今年9月被立法會否決 。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74465185_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74465185_605.jpg&q=75"></div>
 
 不同於英國、德國、台灣等地，多元性別婚姻或伴侶制度早已獲得法律承認——香港至今沒有任何相應的法律框架。 圖片來源： May James/DW
 
@@ -3726,7 +3726,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 在被這個社會承認之前，他們的愛本身成了一種安靜的抵抗。Josephine與Liam仍打算以自己的方式繼續「婚姻」生活——有愛無名，依然真實。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477686_605.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477686_605.jpg&q=75"></div>
 
 像Josephine與Liam這樣的跨性別伴侶，仍被困在法律的灰色地帶——既非同性伴侶，也未被正式承認。 圖片來源： May James/DW
 
@@ -4392,7 +4392,7 @@ DW APP 可以通過蘋果商店以及谷歌商店下載安裝。如果您所在�
 
 現已停刊《蘋果日報》創辦人黎智英涉《國安法》案備受關注，他與其餘8名被告將於2月9日在西九龍法院判刑。黎智英此前被裁定「串謀發佈煽動刊物罪」及「勾結外國勢力」罪成，最高可判處終身監禁。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75529501_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為黎智英</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75529501_605.jpg&q=75"></div><p align="center"><em>圖為黎智英</em></p>
 
 黎智英案將於下週一（2月9日）判刑 圖片來源： Li Huiren
 
@@ -4422,7 +4422,7 @@ DW APP 可以通過蘋果商店以及谷歌商店下載安裝。如果您所在�
 
 如何在不暴露身份的情況下在中國、俄羅斯或伊朗使用網路？除了VPN和代理伺服器之外，現在還有另一種選擇。這種方法很有創意，但技術上也比較複雜。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/59724014_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>VPN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F59724014_605.jpg&q=75"></div><p align="center"><em>VPN</em></p>
 
 統治者的目的就是讓匿名參與成為不可能，而來自國外的參與則更加困難。 圖片來源： Rafael Henrique/ZUMAPRESS/picture alliance
 
@@ -4472,7 +4472,7 @@ DW APP 可以通過蘋果商店以及谷歌商店下載安裝。如果您所在�
 
 俄羅斯媒體報導稱，德國之聲在俄羅斯被列為「不受歡迎組織」。這是繼2022年3月德國之聲在俄羅斯被列為「外國代理人」之後，對德國之聲制裁措施的進一步升級。德國之聲台長馬辛表示：「俄羅斯最近一輪壓制自由媒體的嘗試，表明該政權對新聞自由的漠視以及對獨立訊息的恐懼。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74861859_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國之聲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74861859_605.jpg&q=75"></div><p align="center"><em>德國之聲</em></p>
 
 2025年每周訪問DW俄語頻道的用戶人數約為一千萬，點閱的主要內容為影片報導，這使其躋身DW十大最受歡迎頻道之列。 圖片來源： Björn Kietzmann/DW
 
@@ -4495,73 +4495,3 @@ DW APP 可以通過蘋果商店以及谷歌商店下載安裝。如果您所在�
 2025年每周訪問DW俄語頻道的用戶人數約為一千萬，點閱的主要內容為影片報導，這使其躋身DW十大最受歡迎頻道之列。DW每天製作30分鐘的俄語影片新聞節目《DW新聞》。在裡加製作的諷刺節目《保護區》也頗受歡迎。
 
 自2024年3月起，德國之聲的俄語節目也加入了無國界記者組織的「自由電視台」（TV-Svoboda）頻道組合。該組合包含約20家獨立的俄語電視台和廣播電台，通過歐洲通信衛星公司（Eutelsat）的Hotbird衛星進行廣播。
-
-
----
-### 白宮推出新網站羞辱記者 專家警告危及新聞自由
-
-*2025-12-06 13:19｜Carla Bleiker*
-
-白宮推出一個新網站，羅列川普政府認定為「撒謊者」的記者和媒體。專家警告，這一舉動危及新聞自由，並侵蝕美國民主。
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73964711_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白宮記者會現場</em></p>
-
-白宮推出「媒體違規者」網站，其中包括羞辱記者和媒體的「恥辱大廳」。圖為白宮記者會現場。 圖片來源： Alex Brandon/AP Photo/picture alliance
-
-（德國之聲中文網）眾所周知，美國現任政府對新聞行業很不友好。總統川普近日稱一名詢問他與愛潑斯坦醜聞關係的女記者是「小豬」（piggy）。
-
-在周一（12月1日）的白宮記者會上，白宮新聞秘書卡羅琳‧萊維特（Karoline Leavitt）聲稱， 她的工作大量時間都花在處理白宮記者們發表的所謂「失實描述」上。
-
-她說：「每天從這棟樓裡源源不斷流出的假新聞讓人應接不暇。」
-
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74533258_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>川普在空軍一號專機上接受記者採訪。</em></p>
-
-「我們從未見過哪位總統以川普这種方式攻擊媒體。」波因特新聞研究所（Poynter Institute）資深撰稿人湯姆‧瓊斯（Tom Jones）對德國之聲說。圖為川普在空軍一號專機上接受記者採訪。 圖片來源： Mark Schiefelbein/AP/picture alliance
-
-為回應萊維特所稱記者散佈的「假新聞和攻擊」，白宮新建了一個網站。該網站列出政府認定發表虛假、有偏見或誤導性報導的媒體和記者。
-
-這個新建的「媒體違規者」網站設有「每周違規者」專欄，還有「恥辱大廳」，目前包含四頁內容，列出被白宮劃入「偏見、謊言、虛假指控、瀆職、刪減背景、誤報、循環報導、報導缺失、左翼瘋狂」等不同類別的新聞報導。
-
-白宮12月1日發布聲明稱，建立該網站意味著政府「向假新聞媒體投擲了火焰噴射器」。
-
-非營利組織「保護記者委員會」負責美國、加拿大和加勒比地區項目的協調員凱瑟琳‧雅各布森（Katherine Jacobsen）有完全不同的看法。
-
-「當網站使用的語言看起來像一場抹黑運動、聞起來也像一場抹黑運動，那它很可能就是一場抹黑運動。」 雅各布森對德國之聲說，「怎樣強調這有多令人擔憂都不為過。」
-
-雅各布森說，美國政府建立這樣一個網站，「不僅為口頭討伐，甚至為實地攻擊媒體創造了條件」。
-
-除了批評媒體本身，該網站還公開列出撰寫或製作相關報導的記者姓名。
-
-「這些記者努力公開事實，創造更透明的環境。」她說，「我們知道這種言辭會加劇緊張氣氛，使記者在工作時更不安全。」
-
-布魯金斯學會（Brookings Institution）治理研究專家喬納森‧卡茨（Jonathan Katz）也表示，川普政府設立的網站實際上是在威脅媒體。
-
-「 它可能對言論自由和獨立媒體造成寒蟬效應。 」卡茨對德國之聲說，「我們正密切觀察這會如何影響美國的新聞自由。」
-
-任何對完全自由媒體環境的限制，都與美國的立國精神相違背。美國憲法第一修正案明確寫道：「國會不得制定任何限制言論自由或新聞自由的法律。」
-
-早在1776年，弗吉尼亞殖民地議會通過的《弗吉尼亞權利法案》中就寫道：「新聞自由是自由的重要支柱之一，只有專制政府才會加以限制。」
-
-「你永遠不會聽到一個記者說他與政府的關係很好。」曾長期擔任《華盛頓郵報》執行主編的本‧布拉德利（Ben Bradlee）談及新聞自由時說過，「如果他說關係很好，那他可能在撒謊，而政府對他也過分好了。政府不必對我們特別好，只要別擋住我們的路就行。」
-
-美國聯邦政府和媒體的關係從來不可能完全和諧。在民主制度中，記者必須監督政府行為。這意味著有時記者會報導政府不喜歡的內容，而政府官員有時也會對記者態度不佳。
-
-但「媒體違規者」網站，加上五角大樓的報導限制，以及川普对數家發布不利於其報導的媒體提起訴訟，顯示出當下政府對媒體的敵意前所未有。
-
-「歷任總統都曾對媒體報導不滿。但我們從未見過哪位總統以川普这種方式攻擊媒體。」波因特新聞研究所（Poynter Institute）資深撰稿人湯姆‧瓊斯（Tom Jones）對德國之聲說。該機構也提供新聞倫理培訓。「 川普无疑是對媒體最具對抗性的總統 。」
-
-白宮發言人萊維特表示，問題出在記者，而不在總統。
-
-「這個國家的新聞標準已經跌到歷史低點。」她在12月1日的記者會上說。
-
-大量共和黨選民顯然認同她的說法，至少在涉及2024年總統選舉報導方面。
-
-皮尤研究中心2024年9月的一項調查（當年大選時間為11月5日）顯示，60%的共和黨和傾向共和黨的選民認為媒體對競選的報導「不太好」或「非常不好」。相比之下，77%的民主黨和傾向民主黨的選民認為媒體的報導「還可以」或「非常好」。
-
-波因特新聞研究所資深撰稿人瓊斯說，美國政治記者肩負著讓公眾知情的重要使命，即便部分公眾甚至政府不喜歡他們的報導。
-
-「媒體的工作就是監督權力。」瓊斯說，「雖然並不完美，但報導都建立在深入調查和事實基礎之上。」
-
-今年早些時候，卡茨參與撰寫了布魯金斯學會的《2025民主行動手冊》，其中總結了支撐美國民主的七大支柱。
-
-「其中一個完全不可或缺的支柱，就是 自由和獨立的媒體 。」卡茨說，「透明和問責都有賴於此。而現在，這個支柱正在遭受侵蝕。」

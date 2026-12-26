@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T17:46:02+00:00</updated>
+  <updated>2026-12-26T18:27:47+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -141,14 +141,14 @@
     <published>2026-12-26T16:57:16+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o</id>
-    <title>Temba Bavuma battles before England dismiss South Africa for 247</title>
-    <updated>2026-12-26T16:04:16+00:00</updated>
-    <content type="html"><![CDATA[<p>England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
+    <id>https://www.bbc.co.uk/news/articles/cwp883p2qeg5o</id>
+    <title>Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria</title>
+    <updated>2026-12-26T18:18:43+00:00</updated>
+    <content type="html"><![CDATA[<p>The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o"/>
-    <summary>England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.</summary>
-    <published>2026-12-26T16:04:16+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"/>
+    <summary>The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.</summary>
+    <published>2026-12-26T18:18:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
@@ -161,34 +161,24 @@
     <published>2026-12-26T17:46:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
-    <title>Unlicensed betting sponsors to be banned from Premier League</title>
-    <updated>2026-12-26T06:07:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
+    <id>https://www.bbc.co.uk/news/articles/c6y44ped40gzo</id>
+    <title>Hezbollah protests hit airport again after Christmas pause in Beirut</title>
+    <updated>2026-12-26T18:27:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo"/>
-    <summary>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.</summary>
-    <published>2026-12-26T06:07:10+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6y44ped40gzo"/>
+    <summary>Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.</summary>
+    <published>2026-12-26T18:27:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>
-    <title>Two men die in Christmas Day house fire</title>
-    <updated>2026-12-26T14:16:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Police and fire investigations are under way at a house on King Street in Gainsborough.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o</id>
+    <title>Temba Bavuma battles before England dismiss South Africa for 247</title>
+    <updated>2026-12-26T16:04:16+00:00</updated>
+    <content type="html"><![CDATA[<p>England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"/>
-    <summary>Police and fire investigations are under way at a house on King Street in Gainsborough.</summary>
-    <published>2026-12-26T14:16:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkk011ggjno</id>
-    <title>Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return</title>
-    <updated>2026-12-26T16:14:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkk011ggjno"/>
-    <summary>Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.</summary>
-    <published>2026-12-26T16:14:23+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o"/>
+    <summary>England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.</summary>
+    <published>2026-12-26T16:04:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2kkx4k04gko</id>
@@ -199,6 +189,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm2kkx4k04gko"/>
     <summary>The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.</summary>
     <published>2026-12-26T09:29:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrkk011ggjno</id>
+    <title>Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return</title>
+    <updated>2026-12-26T16:14:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkk011ggjno"/>
+    <summary>Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.</summary>
+    <published>2026-12-26T16:14:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>

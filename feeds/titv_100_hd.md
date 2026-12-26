@@ -2142,7 +2142,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 在都市裡也能看見排灣族傳統婚禮！桃園市原民局12/19在市立圖書館總館戶外草坪，舉辦排灣族婚禮文化體驗活動，從傳統婚禮儀式、服飾到婚宴飲食，讓民眾化身婚禮賓客，近距離認識排灣族的婚俗文化。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ytnRECqCgN0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FytnRECqCgN0%2Fhqdefault.jpg&q=75"></div>
 
 穿上華麗的排灣族傳統服飾，在親友見證和祝福下進行婚禮儀式，一道道講究的傳統禮俗，也吸引不少民眾。但這裡不是部落，而是在桃園市立圖書館外的草坪。
 
@@ -2222,7 +2222,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 隨著AI逐漸被企業運用，勞工開始擔心自己的勞動權益會不會受到AI影響。對此，勞動部發布勞權保障指引，除了要避免就業歧視及侵害勞工隱私，也強調企業不能單純以導入AI為由解僱員工。不過，由於這次指引並未增加新的法定義務，勞工代表也呼籲政府應訂定更具體的規範，保障勞工的就業權益。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wLnMd-apfHY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwLnMd-apfHY%2Fhqdefault.jpg&q=75"></div>
 
 過去企業招募員工，要花不少時間做履歷篩選，現在透過AI就能快速完成。不過，當AI運用在員工考核或人力調整上，勞工的權益怎麼保障？勞動部12/15發布《雇主運用人工智慧之勞動權益保障指引》，除了要避免AI造成就業歧視、侵害勞工隱私及影響職場安全，也強調不論是錄取、升遷還是解僱員工，AI都只能提供建議，最後還是要由人來做決定。
 
@@ -2244,7 +2244,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 國人平均年薪衝破80萬元，創歷史新高，而原住民族的失業率也幾乎追平全國，但數據看似亮眼，回到現實生活，族人朋友有感嗎，再加上今年企業開始導入AI，族人的就業環境會不會有什麼變化，透過數據，帶您來一起看看。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/02lzViVuOBQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F02lzViVuOBQ%2Fhqdefault.jpg&q=75"></div>
 
 在這大缺工時代，各位族人朋友都有找到自己理想的工作嗎，根據最新勞動部資料，原住民族的失業率，也幾乎追上全國，只差0.09個百分點，看起來差不多，但是我們把原民會最新的就業調查，跟主計總處的全國數據放在一起，其實是兩回事，首先來看最直接的月薪，原住民族平均月薪大概是3萬6千多，而全體國人卻有5萬元左右，中間就差了1萬3，如果單看原住民女性，平均月薪更只有3萬3，而且這還只是帳面，主計總處算的總薪資，還包含科技業、金融業的年終還有分紅，平均年薪更是衝破了80萬，這樣一來一回算下來，族人跟全體國人的年收入，其實差距有25到30萬以上。
 
@@ -2326,7 +2326,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 台東鳳梨釋迦進入盛產季，外銷版圖大躍進，不僅拿下加拿大144公噸的大單，歐盟市場也傳來開放喜訊，國內行銷則由台北市政府率先預購2000箱禮盒暖身，希望多管齊下，推升冬季買氣。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/swKsXcpHfnM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FswKsXcpHfnM%2Fhqdefault.jpg&q=75"></div>
 
 將鮮奶和鳳梨釋迦一起打成奶昔，還有用鮮果做成的甜點，以及首次亮相的鳳梨釋迦小米酒，台東鳳梨釋迦進入盛產期，縣府19日舉辦推廣記者會，除了展示新的加工產品，更宣布已有在地業者接獲加拿大15個貨櫃、約144公噸的鮮果海運訂單，相較近5年來，每年僅約10到20公噸的銷量，今年大幅躍進，負責外銷的合作社強調，是多年嘗試調整的成果。
 
@@ -2396,7 +2396,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 透過歌聲分享生命故事，也在舞臺上尋找自我。弘光科技大學原資中心舉辦歌唱比賽，讓學生透過音樂展現個人特色，並結合跨校文化交流及學生展演，讓原住民族青年在音樂與文化互動中，展現多元的文化樣貌。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Va_EkQAyQws/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVa_EkQAyQws%2Fhqdefault.jpg&q=75"></div>
 
 隨著旋律唱出歌曲中的情感，參賽學生輪番登臺，以抒情歌曲展現歌唱實力，從聲音表現到情緒詮釋，透過歌聲傳達歌曲所蘊含的情感 。弘光科大原資源中心舉辦《原森帶－獵尋最強音》歌唱比賽，讓學生有機會站上舞臺，展現自我 。
 
@@ -2422,7 +2422,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 今年南投仁愛鄉賽德克年祭，12/19在春陽部落櫻花步道廣場盛大展開，一早族人依循傳統進行各項祭祖儀式後，隨即也展開各村校傳統樂舞及歌謠展演，年祭不僅是族人相聚的重要時刻，更承載著對祖先智慧的敬重與傳統文化的認同，同時更是展現賽德克族，獨特的民族特色與部落生命力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dv0Iy-HXaRA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fdv0Iy-HXaRA%2Fhqdefault.jpg&q=75"></div>
 
 祭司帶領全體與會的賽德克族人，進行祭天祭祖靈的祈福儀式，隨後再帶領孩童進入傳統屋內分送食物，來象徵豐收與分享的傳統美德，一年一度的賽德克族年祭，12/19在南投仁愛鄉春陽部落盛大展開。
 
@@ -2448,7 +2448,7 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 每年12月底到隔年1月，是台東卑南族各部落的歲時祭儀期間。其中台東市南王普悠瑪（puyuma）部落的「少年祭」也率先在12/18晚上開始，青少年們不畏低溫打赤膊、臉抹炭灰，挨家挨戶驅邪除穢，隔天更透過「刺草猴」儀式，展現服從紀律，也為接下來的「大獵祭」揭開序。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nikYWi_uJeo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnikYWi_uJeo%2Fhqdefault.jpg&q=75"></div>
 
 頂著低溫打著赤膊，少年們臉上抹滿炭灰，手持芭蕉葉衝進家中，台東南王puyuma部落12/18晚上舉行（semimusimu）少年祭年終除穢儀式，希望以傳統方式將過去的霉運與晦氣通通掃出門外。
 
@@ -2494,7 +2494,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 聖誕節即將到來，花蓮縣豐濱鄉公所12/18舉辦115年「點亮豐濱！族語詩歌高聲唱耶誕嘉年華暨文化健康站成果展」，結合族語詩歌展演、教會耶誕布置競賽、文化健康站年度成果展，以及音樂演出、園遊市集和歲末摸彩等多元活動。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/G9U0ACwGPH4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FG9U0ACwGPH4%2Fhqdefault.jpg&q=75"></div>
 
 豐濱鄉耶誕嘉年華晚會熱鬧登場，活動特別邀請基督教港口教會、豐富天主堂及噶瑪蘭教會帶來溫馨的詩歌展演，以不同族群語言唱出對耶誕節的祝福。同時還有豐濱國中K-POP組曲演出，以及多位歌手接力獻唱，現場充滿歡樂與節慶氣氛。
 
@@ -2522,7 +2522,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 花蓮瑞穗國中12/18舉行兩年一度的運動會，許多家長也暫時放下手邊的工作參與活動，給孩子們大大的支持。由於該校目前也是原民重點學校之一，學校也將許多原民元素加入在流程當中，展現校內多元族群的文化樣貌。
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E7%91%9E%E7%A9%97%E5%9C%8B%E4%B8%AD%E9%81%8B%E5%8B%95%E6%9C%83-%E8%9E%8D%E5%85%A5%E5%8E%9F%E6%B0%91%E5%85%83%E7%B4%A0%E5%B1%95%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E7%91%9E%E7%A9%97%E5%9C%8B%E4%B8%AD%E9%81%8B%E5%8B%95%E6%9C%83-%E8%9E%8D%E5%85%A5%E5%8E%9F%E6%B0%91%E5%85%83%E7%B4%A0%E5%B1%95%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96.jpg&q=75"></div>
 
 起點裁判鳴槍，選手們齊力向前衝刺，爭取100公尺冠軍的榮譽，瑞穗國中舉行兩年一度的村校運動會，現場齊聚校內師生之外，許多家長也特別撥空參加，為孩子們加油鼓勵。
 
@@ -2548,7 +2548,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 冷氣團南下，今天晚間開始會明顯降溫，尤其明天到下周二最低溫可能會降到十度以下，因此晚歸的族人朋友們，記得多帶件外套，做好保暖！天氣變化快速，有時白天暖、早晚卻偏涼，有時氣溫說降就降。面對多變的冬季氣候，不同氣溫該怎麼穿衣保暖，家中長者與心血管患者又該注意哪些細節。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_lBJcFHH-wQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_lBJcFHH-wQ%2Fhqdefault.jpg&q=75"></div>
 
 明明已經12月了，但天氣還是忽冷忽熱，讓人出門真的很難穿衣服，其實只要針對不同氣溫變化，調整穿衣與保暖方式就能輕鬆應對。
 
@@ -2568,7 +2568,7 @@ puyuma部落長青會副會長 林光雄：「一定要經過的（傳統教育�
 
 HBL高中籃球乙級聯賽宜蘭縣預賽，南澳高中今天（17）下午對上宜蘭高商，靠著高壓防守，多次製造對手失誤，並透過快速攻守轉換拉開比分，終場以71比23拿下勝利，迎來預賽三連勝。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/pip13kZ5T_4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fpip13kZ5T_4%2Fhqdefault.jpg&q=75"></div>
 
 看準時機抄掉對手傳球，隨即發動快攻，一路殺進禁區，一個精準的背後傳球，助攻隊友得分，南澳高中展現快節奏的球風 。
 

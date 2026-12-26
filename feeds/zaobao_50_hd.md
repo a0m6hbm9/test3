@@ -2,7 +2,7 @@
 
 *2026-12-27 00:01｜张俊*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0605d73c2075cb82ba5158bfdee37d301d8bb45573658e1c2aa634ae242ebe3e?w=1200&ssl=1&quality=75"></div><p align="center"><em>希嫤（左二）和丈夫带三个孩子12月22日去北海道度假。他们原定计划是乘坐12月26日下午全日空航班从北海道飞去东京继续行程，却被大雪困在新千岁机场将近八个小时。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0605d73c2075cb82ba5158bfdee37d301d8bb45573658e1c2aa634ae242ebe3e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>希嫤（左二）和丈夫带三个孩子12月22日去北海道度假。他们原定计划是乘坐12月26日下午全日空航班从北海道飞去东京继续行程，却被大雪困在新千岁机场将近八个小时。 （受访者提供）</em></p>
 
 日本北海道地区星期六（12月26日）下大雪 ，迫使当地多家航空公司取消超过100趟航班，一些在当地度假的新加坡游客也受影响，在新千岁机场苦等将近八个小时。
 
@@ -10,15 +10,15 @@
 
 受困的是希嫤（Shikin，公务员，43岁）与丈夫和三名孩子。他们一家五口是12月14日抵达日本大阪，22日飞往北海道。希嫤26日晚上在电话上告诉记者，她们一家已被困在新千岁机场（New Chitose Airport）将近八个小时。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e4aef8d08fe3d6fbb5b5fbfb6be4e3a34af36db5ce74fd5e0ddc2b78897ff4f?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月25日晚， 希嫤全家在北海道驾车时看到路上的大雪交通警示。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e4aef8d08fe3d6fbb5b5fbfb6be4e3a34af36db5ce74fd5e0ddc2b78897ff4f&q=75"></div><p align="center"><em>12月25日晚， 希嫤全家在北海道驾车时看到路上的大雪交通警示。（受访者提供）</em></p>
 
 “我们下午还不到四点就来到机场了，一直等到现在，好在刚刚终于得到通知说11时24分（日本当地时间，新加坡10时24分）应该可以登机了。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3056ab1fcb3c138a3d4052df5cd46d0beb402767a658b0cac212175d0929a114?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日晚在大雪中作业的新千岁机场工程车辆。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3056ab1fcb3c138a3d4052df5cd46d0beb402767a658b0cac212175d0929a114&q=75"></div><p align="center"><em>12月26日晚在大雪中作业的新千岁机场工程车辆。（受访者提供）</em></p>
 
 希嫤说，所幸新千岁机场的工作人员很友好，基本上有问必答。他们还在机场内遇到至少三个新加坡家庭。“虽然机场人很多，但秩序比较好，很多人都在看手机。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66c2daff1a47afd7944e364ffb2e5ea685392a8cb3bd35631c35c7bd873ddc0f?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本北海道大雪 逾百趟航班取消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66c2daff1a47afd7944e364ffb2e5ea685392a8cb3bd35631c35c7bd873ddc0f&q=75"></div><p align="center"><em>日本北海道大雪 逾百趟航班取消</em></p>
 
 在拥有超过1万7000名追随者的“新加坡人在北海道”（Singaporeans in Hokkaido）脸书群组里，也有不少在当地旅游的新加坡人分享北海道大雪的贴文，并附上照片。有网友在星期六中午12时40分左右（新加坡时间）留言说，开往新千岁机场的巴士和JR列车，以及高速公路都受大雪影响，全部暂停运营。
 
@@ -32,7 +32,7 @@
 
 *2026-12-26 21:56｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c00628c9ff05176aea24c2132893fae0cea590df04901f8659e6854ab0da73b?w=1200&ssl=1&quality=75"></div><p align="center"><em>家属受访时说，纳兰基利所赚取的收入维持着印度老家约10人的生计，包括从事务农工作的父母。 （家属提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c00628c9ff05176aea24c2132893fae0cea590df04901f8659e6854ab0da73b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>家属受访时说，纳兰基利所赚取的收入维持着印度老家约10人的生计，包括从事务农工作的父母。 （家属提供）</em></p>
 
 40岁印度籍巴士司机纳兰基利（Nalangkilli Nagarajan）在快速公路上危险驾驶，造成45辆车受损、21人送院治疗。他事发前曾与母亲通话，原定明年1月回乡过泰米尔丰收节。家属称，此前并不知道他有精神疾病病史，也未察觉言行有异；一名亲属代表家属就事件请求公众原谅。
 
@@ -42,17 +42,17 @@
 
 他与妻子几年前已分居，育有7岁儿子和5岁女儿，由父母协助照顾。由于儿子患有自闭症，纳兰基利格外关注他的成长发育，一直承担语言治疗费用，每天打两三次电话回家。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185?w=1200&ssl=1&quality=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185&q=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512?w=1200&ssl=1&quality=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512&q=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93f5e11ffd315cb6cd35b03cef7a58e036f9af1903292f2bf26e901e00bb5a91?w=1200&ssl=1&quality=75"></div><p align="center"><em>纳兰基利最担心的就是儿子不会说话，而父子俩进行视频通话时，是孩子少有的愿意开口说话的时候。（家属提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93f5e11ffd315cb6cd35b03cef7a58e036f9af1903292f2bf26e901e00bb5a91&q=75"></div><p align="center"><em>纳兰基利最担心的就是儿子不会说话，而父子俩进行视频通话时，是孩子少有的愿意开口说话的时候。（家属提供）</em></p>
 
 妹妹阿妮塔（Anita Nagarajan，35岁）说，哥哥最担心的就是儿子不会说话，父子视频时，是孩子少有的愿意开口的时候。“如果我们叫他喊‘爸爸’，他就会喊。”
 
 事发当天纳兰基利两度与母亲通话。早上视频时，他嘱咐母亲到兴都庙祈祷，并提到买首饰；58岁的母亲卡莱塞尔维（Kalaiselvi Nagarajan）哽咽忆述，她告诉儿子什么首饰都不要，只要他回来。傍晚再通话时，他说准备买机票，明年1月回乡过泰米尔丰收节（Pongal）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47ec6f2126f0776d83c8e40f18403cb5556f97ed4fc66701cc2855d7913ca128?w=1200&ssl=1&quality=75"></div><p align="center"><em>事发当天纳兰基利还告诉母亲，他准备购买机票，明年1月回乡与家人共庆泰米尔传统丰收节。（家属提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F47ec6f2126f0776d83c8e40f18403cb5556f97ed4fc66701cc2855d7913ca128&q=75"></div><p align="center"><em>事发当天纳兰基利还告诉母亲，他准备购买机票，明年1月回乡与家人共庆泰米尔传统丰收节。（家属提供）</em></p>
 
 家属于星期四（24日）接到一名在新加坡工作的亲戚来电，才得知纳兰基利涉及 巴士危险驾驶事 件并已身亡。
 
@@ -78,7 +78,7 @@
 
 *2026-12-26 21:47｜张俊*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/858045713564b4385d6456c6c08a1dac0abe17fa57f4b0c728691650aa54e9d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>传染病管理局星期六（12月26日）在脸书发文提醒国人出国时谨慎防范，避免感染由中东呼吸综合征冠状病毒（MERS-CoV) 引发的呼吸道疾病。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F858045713564b4385d6456c6c08a1dac0abe17fa57f4b0c728691650aa54e9d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>传染病管理局星期六（12月26日）在脸书发文提醒国人出国时谨慎防范，避免感染由中东呼吸综合征冠状病毒（MERS-CoV) 引发的呼吸道疾病。 （邬福梁摄）</em></p>
 
 岁末最后一周是新加坡人出国度假的高峰期， 传染病管理局 星期六发布 中东呼吸综合征 （MERS）预防措施，提醒国人在前往受疫情影响地区时须保持警惕，除非有必要，否则应避免前往当地医疗机构。
 
@@ -90,9 +90,9 @@
 
 贴文提醒国人应避免接触受感染的骆驼，同时避免食用或接触受感染的骆驼生肉、骆驼奶或骆驼尿等。在受疫情影响或有传播风险的地区旅行时，除非有必要，否则应避免前往当地医疗机构。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c0c0d44097ad261a5aee585d0849d3b5cdb230ccb1751c534c3c010f4f2f1985?w=1200&ssl=1&quality=75"></div><p align="center"><em>密切关注中东呼吸综合征 传染病管理局加强边境防范措施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc0c0d44097ad261a5aee585d0849d3b5cdb230ccb1751c534c3c010f4f2f1985&q=75"></div><p align="center"><em>密切关注中东呼吸综合征 传染病管理局加强边境防范措施</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b66d4186448f7cd7b1fb7fc6b6217aaa7d39ac028b1bee9f6399c35639d0b57?w=1200&ssl=1&quality=75"></div><p align="center"><em>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b66d4186448f7cd7b1fb7fc6b6217aaa7d39ac028b1bee9f6399c35639d0b57&q=75"></div><p align="center"><em>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</em></p>
 
 贴文还说，应避免与当地身体不适的人接触，也不要与他人共用餐具或分享食物和饮料。另外，应避免接触骆驼和其他动物，也不要前往骆驼养殖场或市场。若已经接触骆驼或其他动物，应立即用肥皂和清水彻底洗手，或使用酒精含量至少60%的免洗洗手液来清洗。
 
@@ -114,27 +114,27 @@
 
 *2026-12-26 20:44｜卢慧菁*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82e0ecc1f2c50757904b3e4f4ba0aa587cea094b677b5a4c22b52975e8ce4c7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>全长4.3公里的汤申—东海岸线第五阶段和滨海市区线第三阶段延长线星期六中午正式通车，三个新地铁站勿洛南、双溪勿洛及锡林站迎来首批乘客，东部地铁网络进一步完善。图为乘客在勿洛南站月台候车，许多人也与家人拍照留念。 （谢智扬摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82e0ecc1f2c50757904b3e4f4ba0aa587cea094b677b5a4c22b52975e8ce4c7a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>全长4.3公里的汤申—东海岸线第五阶段和滨海市区线第三阶段延长线星期六中午正式通车，三个新地铁站勿洛南、双溪勿洛及锡林站迎来首批乘客，东部地铁网络进一步完善。图为乘客在勿洛南站月台候车，许多人也与家人拍照留念。 （谢智扬摄）</em></p>
 
 全长4.3公里的 汤申—东海岸线 第五阶段和 滨海市区线 第三阶段延长线 星期六（12月26日）中午正式通车 ，吸引大批公众抢先体验。
 
 汤东线第五阶段从碧湾站延伸至勿洛南站和双溪勿洛站，全长约2.1公里；市区线第三阶段延长线则从博览站延伸至锡林站和双溪勿洛站，全长约2.2公里。双溪勿洛站也是继史蒂芬站之后，第二个衔接这两条地铁线的转换站。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6329e5b13ca6d737950512a06883666237c9526e4eb9318b7ccf7242818351d?w=1200&ssl=1&quality=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（右四）和一众嘉宾为东部三地铁站主持启用仪式；左一起为陆交局局长黄南、SMRT集团总裁鄞云斌、主席佘文民、东南区市长迪内希、陆交局主席彭建强、新捷运主席陈明海及集团总裁沈维明。（谢智扬摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff6329e5b13ca6d737950512a06883666237c9526e4eb9318b7ccf7242818351d&q=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥（右四）和一众嘉宾为东部三地铁站主持启用仪式；左一起为陆交局局长黄南、SMRT集团总裁鄞云斌、主席佘文民、东南区市长迪内希、陆交局主席彭建强、新捷运主席陈明海及集团总裁沈维明。（谢智扬摄）</em></p>
 
 交通部长兼财政部第二部长 萧振祥 星期六上午，为三个新地铁站主持启用仪式，居住在沿线的基层领袖也受邀出席活动。配合汤东线第五阶段通车， 陆路交通管理局 出版纪念册，回顾这条地铁线从构思、规划到建成分阶段通车的历程。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/536a2d9c87d9bc7f19d1f3aa0d0eabc0668f230295208cf121fe4136ae21017e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F536a2d9c87d9bc7f19d1f3aa0d0eabc0668f230295208cf121fe4136ae21017e&q=75"></div>
 
 汤东线 是我国第六条地铁线，贯通南北及东部，自2020年1月底起分阶段通车。随着第五阶段启用，汤东线完成原定的五阶段通车计划，投入运作的地铁路段全长42.8公里，共有29个站。随着汤东线日后延伸至樟宜机场第五搭客大厦，长远预计每天可服务约100万人次。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32f14c0f7b51cfc447ef969837213b751c96889c2083e518e306682b4d6f5481?w=1200&ssl=1&quality=75"></div><p align="center"><em>相比其他地铁线，汤东线的地铁站规模更大，设有更多出入口，并融入环保及无障碍设计，为乘客提供更舒适的出行体验。右二为交通部长兼财政部第二部长萧振祥；右一是文化、社区及青年部兼人力部政务部长、东南区市长迪内希。（谢智扬摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32f14c0f7b51cfc447ef969837213b751c96889c2083e518e306682b4d6f5481&q=75"></div><p align="center"><em>相比其他地铁线，汤东线的地铁站规模更大，设有更多出入口，并融入环保及无障碍设计，为乘客提供更舒适的出行体验。右二为交通部长兼财政部第二部长萧振祥；右一是文化、社区及青年部兼人力部政务部长、东南区市长迪内希。（谢智扬摄）</em></p>
 
 2013年开始运作的市区线，随着第三阶段延长线通车，全长增至44.6公里，投入运作的地铁站增至37个。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c6c09effcf945e87011b1d15524ae6ede2a50a259e2a592d038ff09fca6da9e?w=1200&ssl=1&quality=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c6c09effcf945e87011b1d15524ae6ede2a50a259e2a592d038ff09fca6da9e&q=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4511f69dedf9383c42d9444c7a8f58a1b6f3a051642ce86e89066fae28543974?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4511f69dedf9383c42d9444c7a8f58a1b6f3a051642ce86e89066fae28543974&q=75"></div><p align="center"><em>陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式</em></p>
 
 预计2035年完工的市区线第二阶段延长线，将衔接市区线和南北线，为西北部居民提供更多出行便利。
 
@@ -170,7 +170,7 @@
 
 *2026-12-26 20:30｜黄银川*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe3a43ab68078141ce4ebd0d4ffc60657787028e0d47060eed6ad4ed4957cddd?w=1200&ssl=1&quality=75"></div><p align="center"><em>一碗鱼丸面，也可以是回馈社区的方式。小贩林世锋（中）希望通过免费提供鱼丸面，让有需要的年长者在佳节期间填饱肚子，感受社会关怀。 （曾坤顺摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe3a43ab68078141ce4ebd0d4ffc60657787028e0d47060eed6ad4ed4957cddd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一碗鱼丸面，也可以是回馈社区的方式。小贩林世锋（中）希望通过免费提供鱼丸面，让有需要的年长者在佳节期间填饱肚子，感受社会关怀。 （曾坤顺摄）</em></p>
 
 佳节期间大家普遍会与亲友团聚享用丰盛美食，但对一些独居或经济条件较差的年长者而言，岁末之际依旧得独自解决三餐温饱。小贩林世锋决定通过一碗热腾腾的免费鱼丸面，让年长者也能在佳节期间感受到社会的关怀，获得社区的支持。
 
@@ -180,13 +180,13 @@
 
 明发鱼圆面是参与众筹平台Give.Asia社区餐食（Community Meals）计划的小贩之一，加入计划至今已有两年，全岛约有270个小贩和商家参与计划。。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/392326c74c7c0be50974b465f711e2d4ab559d9f8a4235faa683d5b4d2676f21?w=1200&ssl=1&quality=75"></div><p align="center"><em>众筹平台Give.Asia推出的社区餐食计划，目前已与全岛约270个小贩与商家合作，让有需要的人能在住家附近领取一份热食。（Give.Asia官网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F392326c74c7c0be50974b465f711e2d4ab559d9f8a4235faa683d5b4d2676f21&q=75"></div><p align="center"><em>众筹平台Give.Asia推出的社区餐食计划，目前已与全岛约270个小贩与商家合作，让有需要的人能在住家附近领取一份热食。（Give.Asia官网）</em></p>
 
 Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在让年长者、低收入家庭和弱势群体，能够在住家附近享用一份热食减轻日常开销，以在欢庆佳节时，也让有需要的人感受到社会的温暖与关怀。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef873682ca31fcaaa18a3d533bc8bde7d37167628f6ce768e8b62b71b2b7b5a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>跨宗教献爱心 中途之家助65岁全职看护者翻新租赁屋</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef873682ca31fcaaa18a3d533bc8bde7d37167628f6ce768e8b62b71b2b7b5a4&q=75"></div><p align="center"><em>跨宗教献爱心 中途之家助65岁全职看护者翻新租赁屋</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fa1f08aac8f12c43750539314006a9c25cf40a13932218ac120fd52fc12afb1?w=1200&ssl=1&quality=75"></div><p align="center"><em>众弘福利协会为遇祸孝女陈美珍家属送暖 哥哥规划未来撑起11口之家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8fa1f08aac8f12c43750539314006a9c25cf40a13932218ac120fd52fc12afb1&q=75"></div><p align="center"><em>众弘福利协会为遇祸孝女陈美珍家属送暖 哥哥规划未来撑起11口之家</em></p>
 
 这个计划尤其关注年长者和提升版社区联系计划（ComLink+）的受惠家庭。受惠者可通过四种方式领取免费餐食，包括出示蓝色或橙色CHAS卡、实体餐券、使用指定社区餐食卡，或通过Redeem.sg领取电子餐券。
 
@@ -212,7 +212,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:21｜郭培贤*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8c2335505cc93d326b978676eee165450edeb0fc27bdcc86e9e3c67528195721?w=1200&ssl=1&quality=75"></div><p align="center"><em>大型及豪华车组拥车证成价跌破10万元，加上明年首轮投标延后至新加坡车展后举行，促使不少潜在买家星期六到车行看车。受访车商指出，展厅客流量明显回升，买气转趋乐观。 （邝启聪摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8c2335505cc93d326b978676eee165450edeb0fc27bdcc86e9e3c67528195721%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>大型及豪华车组拥车证成价跌破10万元，加上明年首轮投标延后至新加坡车展后举行，促使不少潜在买家星期六到车行看车。受访车商指出，展厅客流量明显回升，买气转趋乐观。 （邝启聪摄）</em></p>
 
 大型及豪华车组（B组） 拥车证 成价跌破10万元，加上明年首轮投标延后至新加坡车展后举行，带动圣诞节后的周末看车人潮，部分车行客流量激增。
 
@@ -224,9 +224,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 比亚迪总代理商Vantage Automotive常务董事陈丽群受访时说，车行在圣诞节的客流量比上周末平均高出三倍，市场买气明显更为乐观。她说，最新一轮投标结果刚出炉，加上正值佳节，预计下来几天市场活动会进一步增加。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc61520662b0d990285e93ed7a2d09e4afbb4ff103c05cf3be208074ab6f93b2?w=1200&ssl=1&quality=75"></div><p align="center"><em>明年首季拥车证投标期均延后一周 为上半年拥车证调整做准备</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc61520662b0d990285e93ed7a2d09e4afbb4ff103c05cf3be208074ab6f93b2&q=75"></div><p align="center"><em>明年首季拥车证投标期均延后一周 为上半年拥车证调整做准备</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/065934263f2ca48b656ef6d1bb5df6d47a42d5e17df5fe24e1542104fa553d94?w=1200&ssl=1&quality=75"></div><p align="center"><em>B组拥车证成价大跌三成回落至9万元 再次低于A组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F065934263f2ca48b656ef6d1bb5df6d47a42d5e17df5fe24e1542104fa553d94&q=75"></div><p align="center"><em>B组拥车证成价大跌三成回落至9万元 再次低于A组</em></p>
 
 沃尔沃汽车代理商Wearnes Automotive董事总经理蔡素芳说，虽然刚过圣诞佳节，但上门看车和预约的访客已略增加。她认为，这不仅因为拥车证成价回落，也与首轮投标延后至车展后有关。
 
@@ -252,7 +252,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 18:00｜胡洁梅*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7833d8893d187d57d203908a34b67ef40b058edfe40987ca0fa218f31c7f41cb?w=1200&ssl=1&quality=75"></div><p align="center"><em>退休户头配对填补计划今年扩大至符合条件的残障新加坡人，不论年龄，意味着55岁以下者也可获益。残障者为公积金退休户头或特别户头填补现金时，政府会根据一元对一元的比例提供配对填补，每年上限为2000元，终身顶限为2万元。 （郑一鸣摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7833d8893d187d57d203908a34b67ef40b058edfe40987ca0fa218f31c7f41cb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>退休户头配对填补计划今年扩大至符合条件的残障新加坡人，不论年龄，意味着55岁以下者也可获益。残障者为公积金退休户头或特别户头填补现金时，政府会根据一元对一元的比例提供配对填补，每年上限为2000元，终身顶限为2万元。 （郑一鸣摄）</em></p>
 
 公积金 退休户头配对填补计划 今年1月起扩大至55岁以下的残障者 后，已有至少2400人获益，可获得政府的配对填补。
 
@@ -264,9 +264,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 发言人说，这些会员的总填补额为600万元，基于每年2000元的配对额上限，其中420万元可以获得政府的配对填补。有意为公积金户头填补现金的会员最迟可在12月31日这么做，以便在今年享有政府的配对填补。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b3bb07077e20de4fb0d5e69a55e52cd4359e87f6272486d0b595a95364947d0d?w=1200&ssl=1&quality=75"></div><p align="center"><em>明年首季公积金利率维持不变 基本保健存款调高至8万3000元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb3bb07077e20de4fb0d5e69a55e52cd4359e87f6272486d0b595a95364947d0d&q=75"></div><p align="center"><em>明年首季公积金利率维持不变 基本保健存款调高至8万3000元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5a0bb78648cc934fb0a134899d27ea2e65c91dca93629b51f95a0f11a1dca01?w=1200&ssl=1&quality=75"></div><p align="center"><em>逾78万2000国人公积金退休储蓄较少 12月8日前将获最高1500元填补</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5a0bb78648cc934fb0a134899d27ea2e65c91dca93629b51f95a0f11a1dca01&q=75"></div><p align="center"><em>逾78万2000国人公积金退休储蓄较少 12月8日前将获最高1500元填补</em></p>
 
 公众可通过公积金局网站和应用，或财路（GIRO）支付方式填补户头。
 
@@ -290,7 +290,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 17:48｜林美玲*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8f87fc50d631e2f3fb39da37f80070610d03f05ae8bbe6373c49c741e5fa951?w=1200&ssl=1&quality=75"></div><p align="center"><em>学习辅导师韩雪婷指导孩童辨识钱币及学习管理金钱。参与活动的包括幼二班（K2）学生陈慧婷（中）及同学艾莉雅贝尔（Nur’Airyabelle Binte Muhammad Heiry，6岁）。 （邝启聪摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8f87fc50d631e2f3fb39da37f80070610d03f05ae8bbe6373c49c741e5fa951%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>学习辅导师韩雪婷指导孩童辨识钱币及学习管理金钱。参与活动的包括幼二班（K2）学生陈慧婷（中）及同学艾莉雅贝尔（Nur’Airyabelle Binte Muhammad Heiry，6岁）。 （邝启聪摄）</em></p>
 
 距离升上小一的日子越来越近，6岁的陈慧婷已经迫不及待想踏入小学。她在幼儿园学习了数钱、整理书包和看时间等基本生活技能，对即将展开的小学生活充满期待。
 
@@ -302,9 +302,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 职总优儿学府儿童发展与援助总监苏秀云（51岁）受访时说，部分孩童因家庭学习支援不足、出席率不稳定，或面对社会情绪及行为方面的问题，而逐渐跟不上学习进度，因此有必要在学前阶段提供额外指导，避免他们升上小一后进一步落后。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42b97ff7797177bd82aee2cb12d43ba7780534b673ecb227fd405be39ce8a541?w=1200&ssl=1&quality=75"></div><p align="center"><em>“达人青少年学院”启动 资助50名儿童培养艺术才华</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42b97ff7797177bd82aee2cb12d43ba7780534b673ecb227fd405be39ce8a541&q=75"></div><p align="center"><em>“达人青少年学院”启动 资助50名儿童培养艺术才华</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4809581ba564d63ddafd8bd8ad53d4d215cd6e2402ecf16d88f3e95304aef94?w=1200&ssl=1&quality=75"></div><p align="center"><em>职总优儿学府幼乐园新计划 改善学前儿童缺课率</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4809581ba564d63ddafd8bd8ad53d4d215cd6e2402ecf16d88f3e95304aef94&q=75"></div><p align="center"><em>职总优儿学府幼乐园新计划 改善学前儿童缺课率</em></p>
 
 她指出，一些来自低收入家庭的孩童在家中获得的学习支援较少。“虽然学前教育能帮助孩童培养读写和算术能力，但如果在家中得不到足够的支援，或缺乏适宜的学习环境，他们可能难以跟上课堂进度。”
 
@@ -332,7 +332,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 17:39｜董柏汝*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b8e34ad025fe3d888591ac6edb041a63370362fa5ea8572e841a6cb0f08fa25?w=1200&ssl=1&quality=75"></div><p align="center"><em>33岁的陈晓静年幼时常陪外婆逛巴刹，这些平凡的日常成为她珍贵的回忆。她决定将这份回忆化为现实，于今年9月中旬在宏茂桥开设迷你超市“发发超市”。 （关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b8e34ad025fe3d888591ac6edb041a63370362fa5ea8572e841a6cb0f08fa25%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>33岁的陈晓静年幼时常陪外婆逛巴刹，这些平凡的日常成为她珍贵的回忆。她决定将这份回忆化为现实，于今年9月中旬在宏茂桥开设迷你超市“发发超市”。 （关俊威摄）</em></p>
 
 “时代在不断前行，而我越发怀旧，想找回以前的人情味。”
 
@@ -342,13 +342,13 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 虽然家人认为，经营迷你超市并不容易，起初对她的决定感到诧异，但经她解释后，家人最终给予支持。“我的父母、家婆和弟弟妹妹都来帮忙排货和标价。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/503e7c09907a5ff0990a0219d6419c7ac8916c4152a2ec5e80e1c372660bcd00?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈晓静说，她在一个大家庭里长大，与兄弟姐妹感情深厚。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F503e7c09907a5ff0990a0219d6419c7ac8916c4152a2ec5e80e1c372660bcd00&q=75"></div><p align="center"><em>陈晓静说，她在一个大家庭里长大，与兄弟姐妹感情深厚。（受访者提供）</em></p>
 
 陈晓静曾在旅行社工作八年，负责顾客体验，因此时常陪同顾客出国考察。她从中观察到，许多家庭在旅途中把生活压力抛之脑后，与家人创造回忆。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/868736c89a4338dd9a1a6da4b68dbe1176f18288d41139685e774f2e2234b6e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>走过黑发到银丝岁月 组屋发廊守住街坊“老样子”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F868736c89a4338dd9a1a6da4b68dbe1176f18288d41139685e774f2e2234b6e9&q=75"></div><p align="center"><em>走过黑发到银丝岁月 组屋发廊守住街坊“老样子”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/77d170af23dfef471b69ad792ef50cc429468bd6ceff0c1d6845cd6e1a6a6a61?w=1200&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】甘榜精神也有代价 你可愿意付出？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F77d170af23dfef471b69ad792ef50cc429468bd6ceff0c1d6845cd6e1a6a6a61&q=75"></div><p align="center"><em>【红蚂蚁】甘榜精神也有代价 你可愿意付出？</em></p>
 
 她之后也涉足餐饮业，见证不少家庭聚餐。这两份工作让陈晓静意识到，她最享受为他人营造温馨的氛围，并留下珍贵的回忆。“我开设迷你超市的初衷也相同，想保留邻里间的 甘榜精神 和人情味。”
 
@@ -358,7 +358,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 起初，由于不熟悉街坊的购物习惯，采购商品时只能靠自己的判断进货，结果有些物品并非顾客惯用的品牌；也有顾客反映商品价格偏高，促使她重新检视供应商的选择。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bca7a7b081d69ea4de8a9fc987d2ca8630d1d718b4b8780f5e96c2de142a769?w=1200&ssl=1&quality=75"></div><p align="center"><em>“发发超市”刚开业，新手老板仍在摸索经营之道。她认为，经营邻里迷你超市最重要就是聆听顾客的意见，了解他们的购物需求。（关俊威摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bca7a7b081d69ea4de8a9fc987d2ca8630d1d718b4b8780f5e96c2de142a769&q=75"></div><p align="center"><em>“发发超市”刚开业，新手老板仍在摸索经营之道。她认为，经营邻里迷你超市最重要就是聆听顾客的意见，了解他们的购物需求。（关俊威摄）</em></p>
 
 她也根据街坊的反馈，扩大商品种类。“店里原本只卖水果，但有些居民建议增加葱姜蒜等食材，方便他们在煮饭时临时购买。”
 
@@ -368,7 +368,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 对陈晓静来说，今年93岁的外婆，既是童年里很重要的长辈，也是她开店的一股推动力。由于外婆近期身体状况欠佳，不便出外，开业时未能到店捧场，陈晓静便将开业当天录下的视频给外婆看。“她很替我开心，也想亲自到店里看看。我和她约定好，等她好些了就带她来。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20c5befddfdd504d728dc3df1171dd2475b67757dccffe98b8cf1ca30bdfad3a?w=1200&ssl=1&quality=75"></div><p align="center"><em>外婆常以“加油”两字鼓励陈晓静，令她十分动容。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20c5befddfdd504d728dc3df1171dd2475b67757dccffe98b8cf1ca30bdfad3a&q=75"></div><p align="center"><em>外婆常以“加油”两字鼓励陈晓静，令她十分动容。（受访者提供）</em></p>
 
 陈晓静谈到与外婆相处的点点滴滴时红了眼眶。她透露，她每次与外婆见面，对方都会以简单的“加油”两字，为她打气。“我从未向外婆倾诉工作的辛苦和忙碌，但每次听到她的鼓励，都有一种被理解的感觉。”
 
@@ -382,7 +382,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 17:28｜安诗一*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf5b1e9f94abeee362ef57ffff8a27c7493d8da9a3f6c672bf4b1e867bf97f05?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡动画电影《沧海琴声》在国际舞台屡屡斩获佳绩，从制作团队的联合创办人卓玮铭（中），到角色设计师王美樱（左）和参与研究工作的实习生傅孙仪（右），有18名成员都毕业自南洋理工学院。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf5b1e9f94abeee362ef57ffff8a27c7493d8da9a3f6c672bf4b1e867bf97f05%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡动画电影《沧海琴声》在国际舞台屡屡斩获佳绩，从制作团队的联合创办人卓玮铭（中），到角色设计师王美樱（左）和参与研究工作的实习生傅孙仪（右），有18名成员都毕业自南洋理工学院。 （邬福梁摄）</em></p>
 
 从公司联合创办人，到角色设计师，再到实习生，在国际舞台屡屡斩获奖项的新加坡动画电影《沧海琴声》，在约30人的本地制作团队中，有多达18名成员是南洋理工学院的毕业生。
 
@@ -394,9 +394,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 他说，不只是技术层面，还要鼓励年轻一代保持好奇心和求知欲，并在解决问题的过程中成长。“我从他们17岁左右就开始看着他们的成长。当时教他们设计基础，现在看到他们在《沧》里独当一面，我感到非常骄傲。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/856bc5b2ab84b33442c18758b0258af570c456bbed1b318e773cb54ddd11568f?w=1200&ssl=1&quality=75"></div><p align="center"><em>【金马63】《沧海琴声》 一举夺得最佳改编剧本和最佳动画片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F856bc5b2ab84b33442c18758b0258af570c456bbed1b318e773cb54ddd11568f&q=75"></div><p align="center"><em>【金马63】《沧海琴声》 一举夺得最佳改编剧本和最佳动画片</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96c03d72d1f29c65fe25f788ae0e4b9c441ea9e92d6158b2b20e3497af14aa96?w=1200&ssl=1&quality=75"></div><p align="center"><em>《沧海琴声》再添两亚洲学院创意奖 许凯“全球有影响力”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96c03d72d1f29c65fe25f788ae0e4b9c441ea9e92d6158b2b20e3497af14aa96&q=75"></div><p align="center"><em>《沧海琴声》再添两亚洲学院创意奖 许凯“全球有影响力”</em></p>
 
 团队中也有不少本地新生代力量，2022年毕业自动画制作专业的王美樱（24岁）在影片中担任角色设计师，负责制定角色的蓝图，确保不同画师笔下的人物保持一致性。
 
@@ -406,7 +406,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 她说，从器物样式到军服细节，研究的目的不只是找一张“看起来像”的参考图，而是确认它是否符合故事发生的时代与情境，这些细节能让观众更沉浸于故事中的世界。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce22329b26023ae7fa48fa042d00319bd902f5c6df4cbf0f4dd59979f11ba258?w=1200&ssl=1&quality=75"></div><p align="center"><em>卓玮铭希望影片的获奖经历能为新加坡动画从业者带来信心，也让更多人看见本地创作者讲述新加坡故事的潜力，让新加坡文化与故事继续走向更广阔的观众。（邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fce22329b26023ae7fa48fa042d00319bd902f5c6df4cbf0f4dd59979f11ba258&q=75"></div><p align="center"><em>卓玮铭希望影片的获奖经历能为新加坡动画从业者带来信心，也让更多人看见本地创作者讲述新加坡故事的潜力，让新加坡文化与故事继续走向更广阔的观众。（邬福梁摄）</em></p>
 
 卓玮铭说，除了王美樱和傅孙仪，还有一些南洋理工学院的校友在团队中担任美术指导、动画师、统筹500多人的协作等工作，《沧》的制作汇聚了设计、动画、制作管理等不同专业的力量。
 
@@ -420,7 +420,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 22:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6748365b71dc0e528ab115be1f802f118256a8307a1753cc8c1862e180960c1f?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共陕西省委常委、西安市委书记李九红星期六（12月26日）调研秦岭生态环境保护工作。 （西安电视台视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6748365b71dc0e528ab115be1f802f118256a8307a1753cc8c1862e180960c1f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共陕西省委常委、西安市委书记李九红星期六（12月26日）调研秦岭生态环境保护工作。 （西安电视台视频截图）</em></p>
 
 中国西部重镇西安“一把手”今年两度换人，继蒿慧杰1月履新中共西安市委书记次日即到秦岭调研后，刚接任蒿慧杰的新书记李九红首次调研也到秦岭，称要牢记中共总书记习近平谆谆告诫，汲取秦岭违建事件教训。
 
@@ -432,7 +432,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 秦岭被视为中国重要生态安全屏障，早有条例规定，禁止在秦岭北麓区域内从事房地产开发，但开发商据报长期利用“生态”“文化”的虚假外衣，裹挟政府职能部门打擦边球。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c37f13fe0a239e05a37509730f4fb7cf363423f3b37bfecbfdf78471695c19c9?w=1200&ssl=1&quality=75"></div><p align="center"><em>习近平：决不允许违法建设豪华别墅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc37f13fe0a239e05a37509730f4fb7cf363423f3b37bfecbfdf78471695c19c9&q=75"></div><p align="center"><em>习近平：决不允许违法建设豪华别墅</em></p>
 
 中国官媒曾揭露，习近平从2014年5月到2018年7月，先后六次就“秦岭违建”作出批示指示，但直到2018年7月，陕西省才彻查此案。违建案最终导致中共陕西省委原书记赵正永、西安市委原书记魏民洲等大批高官落马。这起案件被官方树为地方官员违反政治纪律的典型，也是对地方违法违规建设豪华别墅的警示。
 
@@ -474,7 +474,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:41｜沈泽玮*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d7ab32e124d14bfe4253c3a0ca719bff4fdc6de9ceacef5d846bee5900a044?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国参议院12月20日无异议通过《2026年出口管制现代化法案》，众议院21日也以331票赞成、零票反对通过。图为美国商务部长卢特尼克12月17日在参议院银行委员会关于美国出口管制监督的听证会上宣誓作证。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d7ab32e124d14bfe4253c3a0ca719bff4fdc6de9ceacef5d846bee5900a044%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国参议院12月20日无异议通过《2026年出口管制现代化法案》，众议院21日也以331票赞成、零票反对通过。图为美国商务部长卢特尼克12月17日在参议院银行委员会关于美国出口管制监督的听证会上宣誓作证。 （法新社）</em></p>
 
 今年进入尾声，中美围绕人工智能（AI）晶片与半导体产业链的博弈骤然升级。面对美国总统特朗普表态将签署国会通过的《2026年出口管制现代化法案》，中国官方与官媒接连发出反制警告。
 
@@ -486,7 +486,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 中国外交部与商务部12月25日发出严厉警告，称法案将破坏国际经贸秩序、冲击全球产供链，并强调“必将坚决反制”。商务部说，相关立法如若实施，“必将引发国际产供链的巨大震荡和混乱”，美国要承担全责。《人民日报》同日评论称， 美国“小院高墙”代价递增 ；外部打压或会给中国科技进步带来一时困难，却更会成为实现科技突破的阶梯。 中国半导体行业协会 22日发文呼吁精准制裁与重审美国晶片关税，但据路透社报道，声明随后撤下。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f?w=1200&ssl=1&quality=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f&q=75"></div><p align="center"><em>美拟签新法收紧对华晶片出口 中国商务部：必将反制</em></p>
 
 路透社12月23日报道， 北京正评估扩大稀土出口限制 ，并考虑将管制延伸至含中国稀土的境外半导体设备，可能波及美国、荷兰和日本设备商。中国此前警告欧洲设备商，若配合美国限制将面临后果；4月出台的规定也授权中国，对配合执行它认为不合法的外国限制措施的境外企业，采取资产冻结、贸易禁令及罚款等措施。
 
@@ -510,7 +510,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aec19bc8ed35088dec20bde1613a06844b348033cae46fcda1e8a4c7d8ab3c12?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国首都北京和临近的河北省之间开通首条跨省地铁。从被称为“北京睡城”的燕郊等五个河北站点乘车进京实行“人票合一”核验，需录入人脸绑定身份信息。 （取自微信公众号“三河发布”）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faec19bc8ed35088dec20bde1613a06844b348033cae46fcda1e8a4c7d8ab3c12%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国首都北京和临近的河北省之间开通首条跨省地铁。从被称为“北京睡城”的燕郊等五个河北站点乘车进京实行“人票合一”核验，需录入人脸绑定身份信息。 （取自微信公众号“三河发布”）</em></p>
 
 中国首都北京和临近的河北省之间开通首条跨省地铁。从被称为“北京睡城”的燕郊等五个河北站点乘车进京实行“人票合一”核验，需录入人脸绑定身份信息。官方称，这条地铁将有效分流进京检查站人流。
 
@@ -522,9 +522,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 据介绍，乘客进行“人票合一”核验，可采取线上提前绑定或车站现场办理，录入人脸验证通过后即可乘车。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20a6ef7a1814b4fd63fcb770a029504e404f7fc3d9d4378f131f9166b36e7c9e?w=1200&ssl=1&quality=75"></div><p align="center"><em>京冀首条跨省域地铁通车 燕郊37分钟可达北京CBD</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20a6ef7a1814b4fd63fcb770a029504e404f7fc3d9d4378f131f9166b36e7c9e&q=75"></div><p align="center"><em>京冀首条跨省域地铁通车 燕郊37分钟可达北京CBD</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a4b915236094e4cea7d380d735e44bbafecfe6936c14797dbbb316085fa1533?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国特稿：全国经济地位不升反降 疫情封控冲击京津冀一体化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a4b915236094e4cea7d380d735e44bbafecfe6936c14797dbbb316085fa1533&q=75"></div><p align="center"><em>中国特稿：全国经济地位不升反降 疫情封控冲击京津冀一体化</em></p>
 
 《北京日报》以在车站自动售票机购买单程票为例，实地体验了22号线河北段“人票合一”核验流程。据报道，在购票时，乘客需要在屏幕上录入姓名、身份证号，并完成拍照。刷卡进站时，面向闸机进行人脸核验。
 
@@ -714,7 +714,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 23:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4c3289efc31d311a600b69cfa83103539d5038be7129a26e1c3c8e548d4a343?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4c3289efc31d311a600b69cfa83103539d5038be7129a26e1c3c8e548d4a343%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月26日，在胡塞武装与也门政府军持续交战之际，塔伊兹周边的山区冒起滚滚浓烟。 （法新社）
 
@@ -736,7 +736,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 22:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dd8012041ec6a78dfd56ee11245addb935a5928fc5b5fe51dddd629cfeaa8c2?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月16日，多架水上飞机停靠在马尔代夫胡鲁莱岛（Hulhule）的水上飞机航站楼。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dd8012041ec6a78dfd56ee11245addb935a5928fc5b5fe51dddd629cfeaa8c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月16日，多架水上飞机停靠在马尔代夫胡鲁莱岛（Hulhule）的水上飞机航站楼。 （法新社档案照片）</em></p>
 
 在一份限制节庆活动的政府通知招致美国批评后， 马尔代夫 当局星期六（12月26日）表示，游客仍可照常进行圣诞节和新年庆祝活动。
 
@@ -748,9 +748,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 在招致批评后，马尔代夫旅游与民航部星期六澄清说：“旅游度假村将继续照常举办圣诞节和新年庆祝活动。度假村无须更改现有的节庆项目或安排。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49c2ae4b9e0ba26a918b58eb14272d39b663cc20059d3566d78339fb9f93de9a?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡尼气旋逼近马尔代夫 当局停课并暂停水上活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49c2ae4b9e0ba26a918b58eb14272d39b663cc20059d3566d78339fb9f93de9a&q=75"></div><p align="center"><em>卡尼气旋逼近马尔代夫 当局停课并暂停水上活动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d5fff885624ae632736f28b468a2f6067fdf8dda22de28ca27a25ad1beb6159?w=1200&ssl=1&quality=75"></div><p align="center"><em>罕见气旋过境马尔代夫 预警及时无伤亡报告</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d5fff885624ae632736f28b468a2f6067fdf8dda22de28ca27a25ad1beb6159&q=75"></div><p align="center"><em>罕见气旋过境马尔代夫 预警及时无伤亡报告</em></p>
 
 伊斯兰事务与宗教基金部星期六也表示，此前通告是在未获得必要批准的情况下发布的，部门已启动内部审查，以查明发布通告的相关情况。
 
@@ -764,7 +764,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 巴西南部圣卡塔琳娜州沿海城市波托贝洛（Porto Belo）一家养老院圣诞节当天发生火灾，造成至少14人死亡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1880300ada0191e38830c6dc76b5fb9c3352d08848a870e9a674ead0ad8b47a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1880300ada0191e38830c6dc76b5fb9c3352d08848a870e9a674ead0ad8b47a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 巴西圣卡塔琳娜州军事消防局发布的照片显示，消防员12月25日在巴西南部波托贝洛的一家养老院扑救火灾。 （法新社）
 
@@ -786,7 +786,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 22:01｜冯嘉年*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7a1220584577e44f30abd8bb3378e13520fdaa539c63bd3ebc67b0fbbbbc0e5?w=1200&ssl=1&quality=75"></div><p align="center"><em>《纽约时报》使用内部AI工具分析行业数据发现，如果美国落实新出口管制，确实做到遏制中国复制美国AI模型的能力，美国还可将前沿AI模型的领先优势再拉长约两个半月。 （《纽约时报》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7a1220584577e44f30abd8bb3378e13520fdaa539c63bd3ebc67b0fbbbbc0e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《纽约时报》使用内部AI工具分析行业数据发现，如果美国落实新出口管制，确实做到遏制中国复制美国AI模型的能力，美国还可将前沿AI模型的领先优势再拉长约两个半月。 （《纽约时报》）</em></p>
 
 （华盛顿讯）美国总统 特朗普 表明将签署国会两院一致通过的人工智能晶片出口管制法案，收紧对华出口敏感科技，美国专家评估，法案落实有望使美国对中国的人工智能科技领先优势从目前的半年再扩大两个多月。
 
@@ -798,9 +798,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 她说：“全球AI竞争是世界最重要的科技竞赛，而出口管制为我们赢得这场竞赛争取了时间。这些措施将有助于扩大美国在AI模型开发上的领先优势，但我们谈的是几个月，而不是几年，每一天都很关键。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
 
 获取算力和英伟达生产的最先进晶片，在很大程度上决定了新AI模型开发和训练的速度。专家指，美国的对手正在利用AI开发新型网络攻击、加密破解和军事能力。如果美国继续保持领先，就能率先发现漏洞，并先对手一步开发出新的防御手段。
 
@@ -826,7 +826,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b74ab9ec2b00444fd82f3a0669f6b71e3d804c01423df5aaf4d67aff9c2b00e5?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日，在孟加拉国戈帕尔甘杰（Gopalganj）的公路上，流亡前总理哈西娜所属的人民联盟（Awami League）支持者们，正在举行抗议活动。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb74ab9ec2b00444fd82f3a0669f6b71e3d804c01423df5aaf4d67aff9c2b00e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，在孟加拉国戈帕尔甘杰（Gopalganj）的公路上，流亡前总理哈西娜所属的人民联盟（Awami League）支持者们，正在举行抗议活动。 （法新社）</em></p>
 
 孟加拉 国被推翻并流亡海外的前总理哈西娜（Sheikh Hasina）说，她不会被死刑执行令吓倒，并将于星期一（12月28日）回国。孟加拉政府则批评她的计划是政治作秀。
 
@@ -838,9 +838,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 不过，孟加拉驻新德里最高专员公署新闻公使拉赫曼（Saidur Rahman）驳斥了哈西娜的声明，称她无法绕过司法程序、逮捕令和旅行规定，“没有人把她宣布回国的消息当真”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c7084a3fa49fca6ece5401b44ed5cf2fbdbe819c0fcef1a82b3e10d9a4f4556?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟加拉成为中国歼-10CE战机最新买家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c7084a3fa49fca6ece5401b44ed5cf2fbdbe819c0fcef1a82b3e10d9a4f4556&q=75"></div><p align="center"><em>孟加拉成为中国歼-10CE战机最新买家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38826c55b4780c4289ed2ccc9e5c127b794ef9d950122b0b79fb52a3f48be824?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟加拉拦截开往马国船只救出317人 包括罗兴亚难民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38826c55b4780c4289ed2ccc9e5c127b794ef9d950122b0b79fb52a3f48be824&q=75"></div><p align="center"><em>孟加拉拦截开往马国船只救出317人 包括罗兴亚难民</em></p>
 
 拉赫曼说，任何回国行动都必须遵循法律和外交程序，并强调印度与孟加拉的关系比哈西娜的政治前途更为重要。他预测，12月28日当天，哈西娜或其他流亡的人民联盟（Awami League）领袖都不会跨越边境。
 
@@ -862,7 +862,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:37｜冯嘉年*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/820f3016a0bd47251b170a356af56a34decc9b546683972e9697ee776a8d94df?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰边境卫队星期四发布的空拍照片，显示芬兰空军击落侵入领空的疑似俄罗斯导弹的地点。芬兰总统斯图布星期五说，被击落的极可能是俄罗斯的Kh-101巡航导弹。这类导弹由战略轰炸机发射，可低空飞行避开雷达探测并携带450公斤弹头，在俄乌战争中广泛用于攻击乌克兰城市与能源设施。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F820f3016a0bd47251b170a356af56a34decc9b546683972e9697ee776a8d94df%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>芬兰边境卫队星期四发布的空拍照片，显示芬兰空军击落侵入领空的疑似俄罗斯导弹的地点。芬兰总统斯图布星期五说，被击落的极可能是俄罗斯的Kh-101巡航导弹。这类导弹由战略轰炸机发射，可低空飞行避开雷达探测并携带450公斤弹头，在俄乌战争中广泛用于攻击乌克兰城市与能源设施。 （法新社）</em></p>
 
 （赫尔辛基综合电） 芬兰 政府星期五证实，两天前在领空击落的不明飞行物，“极可能”是一枚载有爆炸物的 俄罗斯 巡航导弹；这是 俄乌战争 爆发以来，北欧和波罗的海地区首次通报拦截下俄方导弹。当天稍后，芬兰再通报，一架俄罗斯军机疑似在傍晚侵入领空。
 
@@ -872,11 +872,11 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 据芬兰边境卫队称，导弹入侵持续约35分钟，空军出动F/A-18大黄蜂战机跟踪拦截，最终在靠近中部城市皮哈耶尔维（Pyhajarvi）的郊区将导弹击落，当时距离存放火炮与迫击炮弹药的哈帕耶尔维（Haapajarvi）弹药库约30至40公里。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66f7a6989e759791f1e4f1eb3ac7c40e42507781d235df2f3c43074c4013c6b7?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰空军星期三派出F/A-18大黄蜂战机追踪疑似俄罗斯巡航导弹，最终在距离芬兰国防军哈帕耶尔维（Haapajarvi）弹药库约30至40公里处将导弹击落。芬兰空军指，这枚导弹是从圣彼得堡附近的拉多加湖（Lake Ladoga）一带直线飞向弹药库。图为芬兰战斗机师从机上拍摄的导弹坠毁地点照片。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66f7a6989e759791f1e4f1eb3ac7c40e42507781d235df2f3c43074c4013c6b7&q=75"></div><p align="center"><em>芬兰空军星期三派出F/A-18大黄蜂战机追踪疑似俄罗斯巡航导弹，最终在距离芬兰国防军哈帕耶尔维（Haapajarvi）弹药库约30至40公里处将导弹击落。芬兰空军指，这枚导弹是从圣彼得堡附近的拉多加湖（Lake Ladoga）一带直线飞向弹药库。图为芬兰战斗机师从机上拍摄的导弹坠毁地点照片。（路透社）</em></p>
 
 在记者会上，芬兰空军司令赫拉宁（Timo Herranen）少将说，这枚导弹被击落前正直接飞向弹药库，位于圣彼得堡的俄罗斯空中交通管制中心在导弹进入芬兰领空前，向芬兰当局发出警告。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6&q=75"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16eff12c299664fd818a6792a8a29d6389de4e1ffbbcb67dfda807b3dd959943&q=75"></div><p align="center"><em>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</em></p>
 
@@ -898,7 +898,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 芬兰东部与俄罗斯边境接壤长达1340公里。在俄军2023年全面入侵乌克兰后，芬兰于同年加入北约，结束延续数十年、历经冷战都未曾动摇的中立立场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fe8724012249b03ae0ebfbea59974ff486f31d12359ddd039278d914235c2b2?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌在圣诞节的停火一结束，乌克兰东南部的扎波罗热市一栋民宅被俄罗斯导弹击中，消防人员展开灭火和搜救工作。除了扎波罗热，首都基辅也有基础设施被导弹击中。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fe8724012249b03ae0ebfbea59974ff486f31d12359ddd039278d914235c2b2&q=75"></div><p align="center"><em>俄乌在圣诞节的停火一结束，乌克兰东南部的扎波罗热市一栋民宅被俄罗斯导弹击中，消防人员展开灭火和搜救工作。除了扎波罗热，首都基辅也有基础设施被导弹击中。（路透社）</em></p>
 
 俄罗斯与乌克兰为期48小时的圣诞停火于当地时间星期五晚上（新加坡时间星期六凌晨）结束。基辅市长克利奇科（Vitali Klitschko）过后在社媒警告， 俄军已发动弹道导弹袭击 ，当地一处基础设施被击中，敦促民众避难。
 
@@ -906,7 +906,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 停火期间，双方的大规模袭击明显减少。基辅星期五有数百人手持传统的圣诞星，唱着圣诞颂歌，列队穿过市中心。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8005a078965026f5eaf115aabc9b7e134f972a6687ccba670decd3a00f418ee?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞停火两日，乌克兰首都基辅星期五有数百人手持传统的圣诞星，唱着圣诞颂歌，列队穿过市中心。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8005a078965026f5eaf115aabc9b7e134f972a6687ccba670decd3a00f418ee&q=75"></div><p align="center"><em>俄乌圣诞停火两日，乌克兰首都基辅星期五有数百人手持传统的圣诞星，唱着圣诞颂歌，列队穿过市中心。（路透社）</em></p>
 
 不过，双方都通报前线地区发生战斗和无人机袭击。乌克兰指俄军在停火期间的袭击造成顿涅茨克州两人死亡。俄罗斯则指责乌克兰违反停火协议超过3000次，其中大多为无人机袭击。
 
@@ -924,7 +924,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56820519a469ba718c8c626ce55f90dd675967f5195e813ced50abe05f9e8cef?w=1200&ssl=1&quality=75"></div><p align="center"><em>3月18日，在巴格达戒备森严的“绿区”，一辆伊拉克陆军装甲车部署在底格里斯河畔，护卫美国大使馆总部（右侧建筑）。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56820519a469ba718c8c626ce55f90dd675967f5195e813ced50abe05f9e8cef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>3月18日，在巴格达戒备森严的“绿区”，一辆伊拉克陆军装甲车部署在底格里斯河畔，护卫美国大使馆总部（右侧建筑）。 （法新社档案照片）</em></p>
 
 由 伊朗 支持的 伊拉克 武装组织“真主党旅”（Kataib Hezbollah）警告居住在巴格达美国大使馆附近的民众撤离，并威胁受华盛顿支持的伊拉克总理扎伊迪的商业伙伴。
 
@@ -936,9 +936,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 扎伊迪一直试图将国内强大的武装派系，以及他们的武装力量纳入中央政府的管辖之下。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6198dd0ab32623bbf20023a50f8e7286293b858bf1eb41daa9aad81a627e4bf?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊拉克加强打击石油走私 特朗普支持中央政府接管库区部分油田</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6198dd0ab32623bbf20023a50f8e7286293b858bf1eb41daa9aad81a627e4bf&q=75"></div><p align="center"><em>伊拉克加强打击石油走私 特朗普支持中央政府接管库区部分油田</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8ec7339729ce41d63443f27c7963ae0b114ab2b4cbe8c69d5d127b8ebd8757a?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊拉克亲伊朗民兵组织袭击科威特美军基地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8ec7339729ce41d63443f27c7963ae0b114ab2b4cbe8c69d5d127b8ebd8757a&q=75"></div><p align="center"><em>伊拉克亲伊朗民兵组织袭击科威特美军基地</em></p>
 
 本月早些时候，扎伊迪设定最后期限，要求真主党旅武装分子撤出位于巴格达西南约60公里的城镇朱尔夫萨赫勒（Jurf al-Sakhar）的据点，并解除武装和解散组织。
 
@@ -954,7 +954,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:07｜姜贵瑛*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35223774dbb1c7f56425b5a921820caf9407cfa5fdc041d46059180e6f2cd63b?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝中社星期六发布的照片显示，朝鲜领导人金正恩（左四）及妻子李雪主（左三）在一处北胞胎山滑雪度假区竣工仪式结束后，观看女儿金珠爱滑雪。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F35223774dbb1c7f56425b5a921820caf9407cfa5fdc041d46059180e6f2cd63b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>朝中社星期六发布的照片显示，朝鲜领导人金正恩（左四）及妻子李雪主（左三）在一处北胞胎山滑雪度假区竣工仪式结束后，观看女儿金珠爱滑雪。 （法新社）</em></p>
 
 朝鲜 领导人 金正恩 携家人出席白头山（中国称长白山）附近三池渊市滑雪度假区竣工仪式，大批党政军高层集体亮相。分析认为，朝鲜加快开发山地旅游资源，既是为了吸引中国等外国游客，为受国际制裁的经济拓展外汇来源，也意在借革命圣地建设加强内部凝聚力。
 
@@ -966,9 +966,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 值得注意的是，朝鲜《劳动新闻》此次再度刊登两张金珠爱滑雪的独照。她身穿黑色长款皮衣，未佩戴头盔及护目镜，面容清晰可见。分析认为，这种宣传方式除了展示冬季度假设施，也可能意在提高金珠爱的公众辨识度，进一步塑造其潜在接班人形象。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9eeb230013c7e946641764ebcf4c7805bafd36abb7404ba7c7de46ea03df56cf?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜领导人金正恩将对中国进行国事访问</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9eeb230013c7e946641764ebcf4c7805bafd36abb7404ba7c7de46ea03df56cf&q=75"></div><p align="center"><em>朝鲜领导人金正恩将对中国进行国事访问</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721aeacaadfe504956395af3f457f1c59b41990a7e92a1e2dc1110c56c001bfd&q=75"></div><p align="center"><em>朝鲜滑雪度假村开业 金正恩赞劳动党革命建设成就</em></p>
 
 韩国国防研究院首席研究员李浩灵指出，三池渊地处朝中边境，朝鲜在当地开发滑雪旅游区，很可能是为了吸引中国游客。
 
@@ -1018,7 +1018,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1bdf4bf00a626713339f5d88e2b47d60b80cadf03c1ffe3fdcd270bb8e57c0d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本北海道星期六遭遇暴风雪，札幌中央区一名行人正沿着积雪的道路行走。日本多家航空公司被迫取消了200多趟航班，当局已发布严重暴风雪警报。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1bdf4bf00a626713339f5d88e2b47d60b80cadf03c1ffe3fdcd270bb8e57c0d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本北海道星期六遭遇暴风雪，札幌中央区一名行人正沿着积雪的道路行走。日本多家航空公司被迫取消了200多趟航班，当局已发布严重暴风雪警报。 （法新社）</em></p>
 
 （东京/纽约/耶路撒冷/里约热内卢综合电）全球多地在圣诞节和节礼日假期遭遇极端反常天气：日本与美国东部遭 暴风雪 侵袭，导致大量航班取消与停电；以色列和巴西则陷入异常 高温 及 干旱 。
 
@@ -1636,7 +1636,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 星期六适逢圣诞节长周末旅游高峰，数以万计的马国与外国旅客受影响，其中，新山关卡因自动通关系统无法使用，旅客被迫转往人工柜台，排队人龙一度延伸至关卡外数十米处，旅客耗时约两小时才通关。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442fbc2a4a66883f8d76a56fc65cc23ec51f088afc72cad36324a55bef66665f?w=1200&ssl=1&quality=75"></div><p align="center"><em>新山关卡星期六（12月26日）上午因通关系统故障，旅客须排队到人工柜台办理通关手续，人龙一度延伸至关卡外数十米的马路上。 （取自脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F442fbc2a4a66883f8d76a56fc65cc23ec51f088afc72cad36324a55bef66665f&q=75"></div><p align="center"><em>新山关卡星期六（12月26日）上午因通关系统故障，旅客须排队到人工柜台办理通关手续，人龙一度延伸至关卡外数十米的马路上。 （取自脸书）</em></p>
 
 《星报》引述马国内政部一名官员说，此次系统瘫痪不仅影响外籍旅客，马国公民也无法幸免。他形容这是一次重大故障，波及马国各地约114个出入境关卡，包括56个海路、30个陆路及28个航空口岸；其中，砂拉越受影响的口岸最多，共有34个，其次是柔佛16个和沙巴14个。
 

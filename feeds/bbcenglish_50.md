@@ -102,11 +102,11 @@ The Scottish Fire and Rescue Service responded to an alert at the BAE Systems ya
 
 
 ---
-### Temba Bavuma battles before England dismiss South Africa for 247
+### Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
 
-*2026-12-26 16:04*
+*2026-12-26 18:18*
 
-England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
+The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.
 
 
 ---
@@ -118,27 +118,19 @@ After the exceptionally mild Christmas Day, heavy rain and strong winds took hol
 
 
 ---
-### Unlicensed betting sponsors to be banned from Premier League
+### Hezbollah protests hit airport again after Christmas pause in Beirut
 
-*2026-12-26 06:07*
+*2026-12-26 18:27*
 
-Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
-
-
----
-### Two men die in Christmas Day house fire
-
-*2026-12-26 14:16*
-
-Police and fire investigations are under way at a house on King Street in Gainsborough.
+Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.
 
 
 ---
-### Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
+### Temba Bavuma battles before England dismiss South Africa for 247
 
-*2026-12-26 16:14*
+*2026-12-26 16:04*
 
-Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
+England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
 
 
 ---
@@ -147,6 +139,14 @@ Awami League activists erect barricades as police boost security ahead of the ex
 *2026-12-26 09:29*
 
 The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
+
+
+---
+### Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
+
+*2026-12-26 16:14*
+
+Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
 
 
 ---
