@@ -14,14 +14,6 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 
 ---
-### Heavy rain and strong winds to disrupt Boxing Day plans
-
-*2026-12-26 16:14*
-
-After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
-
-
----
 ### Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels
 
 *2026-12-26 16:34*
@@ -35,6 +27,14 @@ The King's Christmas message remained a focal point of the day and was watched b
 *2026-12-26 13:05*
 
 One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+
+
+---
+### Watch: Are Boxing Day sales as popular as they used to be?
+
+*2026-12-26 16:45*
+
+BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
 
 
 ---
@@ -94,11 +94,11 @@ The mother-of-three wants to encourage other women and says that if you have amb
 
 
 ---
-### Boxing Day sales off to steady start, early data suggests
+### Fire crews called after Royal Navy warship HMS Glasgow takes on water
 
-*2026-12-26 16:51*
+*2026-12-26 16:57*
 
-Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.
+The Scottish Fire and Rescue Service said it was called to BAE Systems' Scotstoun site just after 09:30 on Saturday.
 
 
 ---
@@ -110,11 +110,11 @@ England are held up by the grit of South Africa captain Temba Bavuma on a fluctu
 
 
 ---
-### Two men die in Christmas Day house fire
+### Heavy rain and strong winds to disrupt Boxing Day plans
 
-*2026-12-26 14:16*
+*2026-12-26 16:14*
 
-Police and fire investigations are under way at a house on King Street in Gainsborough.
+After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
 
 
 ---
@@ -126,11 +126,11 @@ Gambling firms not licensed in the UK will be banned from sponsoring sports team
 
 
 ---
-### Watch: Thousands gather on beaches for festive swims
+### Two men die in Christmas Day house fire
 
-*2026-12-26 14:02*
+*2026-12-26 14:16*
 
-More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
+Police and fire investigations are under way at a house on King Street in Gainsborough.
 
 
 ---
@@ -211,11 +211,3 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-21 22:01*
 
 50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
-
-
----
-### 'Absolute calamity' - where does Gruev rank in list of shocking own goals?
-
-*2026-12-26 16:28*
-
-Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?

@@ -88,7 +88,7 @@
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 

@@ -40,16 +40,6 @@
 
 
 ---
-### 共和国总统就一名阿尔及尔穆卢迪亚足球俱乐部球迷在一起交通事故中不幸遇难表示哀悼
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F54c2f528e82c9181e4fbe1c6118d535e.webp&q=75"></div>
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生于周日对发生在兄弟国家突尼斯共和国境内的一起交通事故表示悲痛。该事故涉及阿尔及尔穆卢迪亚足球俱乐部 (MCA) 的球迷，并导致其中一名球迷不幸遇难。总统向遇难者家属、俱乐部及其球迷表示诚挚的哀悼。
-
-
----
 ### 共和国总统下令成立国家委员会，审议国民教育课程及教学大纲的修改事宜
 
 *2026-12-21*
@@ -77,16 +67,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F52dd245a26b54ebd1d09483aeff18ece.webp&q=75"></div>
 
 阿尔及尔 ——共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，下令自明天（周一）起开通抗癌药物进口绿色通道，以保障癌症患者所需药物的进口。
-
-
----
-### 共和国总统对预算执行结算法的通过时间安排表示满意
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F8fe747c100cb71423c759fef954d47cc.webp&q=75"></div>
-
-阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生在周日主持召开的部长会议上，对往年预算执行结算法的通过时间安排表示满意。目前，与过去二十年相比，相关时间安排正在进行全面更新。
 
 
 ---

@@ -1906,7 +1906,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea?w=1200&ssl=1&quality=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b5ed513d6773101800373e794a5cd58aff2e744ef45c319eff40fb95c914e2e?w=1200&ssl=1&quality=75"></div><p align="center"><em>凯尔特人NBA十连胜 湖人不敌金块又折损东契奇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b5ed513d6773101800373e794a5cd58aff2e744ef45c319eff40fb95c914e2e&q=75"></div><p align="center"><em>凯尔特人NBA十连胜 湖人不敌金块又折损东契奇</em></p>
 
 文班亚马说：“我很高兴自己整场比赛都充满信心地出手，这正是我最后能投进关键球的原因。我这场投篮手感不算好，全队整体命中率也不理想，所以比分才会咬得这么紧。”
 

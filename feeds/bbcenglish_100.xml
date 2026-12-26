@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T16:51:44+00:00</updated>
+  <updated>2026-12-26T16:57:16+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,16 +31,6 @@
     <published>2026-12-26T16:48:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
-    <title>Heavy rain and strong winds to disrupt Boxing Day plans</title>
-    <updated>2026-12-26T16:14:45+00:00</updated>
-    <content type="html"><![CDATA[<p>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"/>
-    <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains</summary>
-    <published>2026-12-26T16:14:45+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
     <title>Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels</title>
     <updated>2026-12-26T16:34:51+00:00</updated>
@@ -59,6 +49,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
     <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</summary>
     <published>2026-12-26T13:05:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo</id>
+    <title>Watch: Are Boxing Day sales as popular as they used to be?</title>
+    <updated>2026-12-26T16:45:35+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo"/>
+    <summary>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.</summary>
+    <published>2026-12-26T16:45:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o</id>
@@ -131,14 +131,14 @@
     <published>2026-12-26T07:43:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvy00939y8ydo</id>
-    <title>Boxing Day sales off to steady start, early data suggests</title>
-    <updated>2026-12-26T16:51:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.
+    <id>https://www.bbc.co.uk/news/articles/cm79914yllelo</id>
+    <title>Fire crews called after Royal Navy warship HMS Glasgow takes on water</title>
+    <updated>2026-12-26T16:57:16+00:00</updated>
+    <content type="html"><![CDATA[<p>The Scottish Fire and Rescue Service said it was called to BAE Systems' Scotstoun site just after 09:30 on Saturday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvy00939y8ydo"/>
-    <summary>Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.</summary>
-    <published>2026-12-26T16:51:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm79914yllelo"/>
+    <summary>The Scottish Fire and Rescue Service said it was called to BAE Systems' Scotstoun site just after 09:30 on Saturday.</summary>
+    <published>2026-12-26T16:57:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o</id>
@@ -151,14 +151,14 @@
     <published>2026-12-26T16:04:16+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>
-    <title>Two men die in Christmas Day house fire</title>
-    <updated>2026-12-26T14:16:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Police and fire investigations are under way at a house on King Street in Gainsborough.
+    <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
+    <title>Heavy rain and strong winds to disrupt Boxing Day plans</title>
+    <updated>2026-12-26T16:14:45+00:00</updated>
+    <content type="html"><![CDATA[<p>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"/>
-    <summary>Police and fire investigations are under way at a house on King Street in Gainsborough.</summary>
-    <published>2026-12-26T14:16:51+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"/>
+    <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains</summary>
+    <published>2026-12-26T16:14:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
@@ -171,14 +171,14 @@
     <published>2026-12-26T06:07:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
-    <title>Watch: Thousands gather on beaches for festive swims</title>
-    <updated>2026-12-26T14:02:08+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.
+    <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>
+    <title>Two men die in Christmas Day house fire</title>
+    <updated>2026-12-26T14:16:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Police and fire investigations are under way at a house on King Street in Gainsborough.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmz77qnp82rdo"/>
-    <summary>More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.</summary>
-    <published>2026-12-26T14:02:08+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"/>
+    <summary>Police and fire investigations are under way at a house on King Street in Gainsborough.</summary>
+    <published>2026-12-26T14:16:51+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkk011ggjno</id>
@@ -279,15 +279,5 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
     <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
     <published>2026-12-21T22:01:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo</id>
-    <title>'Absolute calamity' - where does Gruev rank in list of shocking own goals?</title>
-    <updated>2026-12-26T16:28:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo"/>
-    <summary>Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?</summary>
-    <published>2026-12-26T16:28:27+00:00</published>
   </entry>
 </feed>
