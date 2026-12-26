@@ -1,8 +1,8 @@
-### Russia launches missile attack on Kyiv after Christmas ceasefire expires
+### Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor
 
-*2026-12-26 02:03*
+*2026-12-26 04:14*
 
-Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
+At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
 
 
 ---
@@ -30,19 +30,19 @@ Emma Heming Willis says it would increase research into the condition that has t
 
 
 ---
-### Strictly Come Dancing crowns its Christmas champions
+### Rescuers search for survivors after deadly Ecuador landslides
 
-*2026-12-25 18:38*
+*2026-12-26 03:50*
 
-The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
+At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
 
 
 ---
-### Wham's Last Christmas makes history as the 75th Christmas number one
+### US storms leave thousands without power and travel disrupted on Christmas Day
 
-*2026-12-25 15:19*
+*2026-12-25 21:15*
 
-The festive classic tops the chart on the 10th anniversary of singer George Michael's death.
+The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
 
 
 ---
@@ -86,6 +86,14 @@ Alice Goodridge's career is built around swimming in cold water but things chang
 
 
 ---
+### The Papers: 'The King and AI' and 'Cancer waiting time target missed'
+
+*2026-12-25 23:50*
+
+Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
+
+
+---
 ### China warns of global economic chaos over US chip law
 
 *2026-12-25 14:01*
@@ -94,11 +102,11 @@ Trump has acknowledged that the legislation would "likely cause a large-scale tr
 
 
 ---
-### The Papers: 'The King and AI' and 'Cancer waiting time target missed'
+### Strictly Come Dancing crowns its Christmas champions
 
-*2026-12-25 23:50*
+*2026-12-25 18:38*
 
-Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
+The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
 
 
 ---
@@ -123,14 +131,6 @@ Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zo
 *2026-12-25 19:24*
 
 After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.
-
-
----
-### Watch: The King's Christmas message in full
-
-*2026-12-25 15:10*
-
-King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
 
 
 ---

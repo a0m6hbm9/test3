@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T02:23:38+00:00</updated>
+  <updated>2026-12-26T04:13:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/tributes-flow-for-victims-of-tasmania-boating-tragedy/107537790</id>
+    <title>Tributes for victims of Tasmania's worst recreational boating tragedy in decades</title>
+    <updated>2026-12-26T04:13:46+00:00</updated>
+    <author>
+      <name>Ashleigh Barraclough</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tasmanians have come together to pay tribute to the five lives lost in a boating accident in the days leading up to Christmas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/tributes-flow-for-victims-of-tasmania-boating-tragedy/107537790"/>
+    <summary>Tasmanians have come together to pay tribute to the five lives lost in a boating accident in the days leading up to Christmas.</summary>
+    <category term="Marine Incidents"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-26T04:13:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/pet-sitters-for-dogs-with-special-needs-in-demand/107479290</id>
+    <title>Pet sitters for dogs with special needs are in demand</title>
+    <updated>2026-12-26T03:57:37+00:00</updated>
+    <author>
+      <name>Amanda Cranston</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sign language and pet first aid are just some of the skills required by people looking after dogs with special needs.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/pet-sitters-for-dogs-with-special-needs-in-demand/107479290"/>
+    <summary>Sign language and pet first aid are just some of the skills required by people looking after dogs with special needs.</summary>
+    <category term="Dogs"/>
+    <category term="Carers"/>
+    <published>2026-12-26T03:57:37+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690</id>
     <title>Firefighters praised for saving town on Christmas Day</title>
@@ -37,6 +67,7 @@
     <summary>Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.</summary>
     <category term="Sexual Activity"/>
     <category term="Pornography"/>
+    <category term="Women's Health"/>
     <published>2026-12-26T02:00:00+00:00</published>
   </entry>
   <entry>
@@ -138,7 +169,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172</id>
-    <title>'They've got one target': Dogs sniffing out toxic toads in tropical north</title>
+    <title>Detection dogs sniff out public enemy number one on remote northern island</title>
     <updated>2026-12-25T23:35:43+00:00</updated>
     <author>
       <name>Matt Garrick</name>
@@ -169,15 +200,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Live: Australia in trouble after lunch as Head falls short of half-century</title>
+    <title>Live: Frustration as light rain forces players off again with Aussies in hole</title>
     <updated>2026-12-25T22:51:52+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Kyle Jamieson removes Travis Head as New Zealand tightens its grip in the second session on day one of the Boxing Day Test in Melbourne. Follow live.
+    <content type="html"><![CDATA[<p>Kyle Jamieson removes Travis Head before the players are forced off for the second time on day one of the third Test in Melbourne. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
-    <summary>Kyle Jamieson removes Travis Head as New Zealand tightens its grip in the second session on day one of the Boxing Day Test in Melbourne. Follow live.</summary>
+    <summary>Kyle Jamieson removes Travis Head before the players are forced off for the second time on day one of the third Test in Melbourne. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-25T22:51:52+00:00</published>
@@ -216,10 +247,10 @@
     <author>
       <name>Claudia Williams</name>
     </author>
-    <content type="html"><![CDATA[<p>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternate bus routes in place.
+    <content type="html"><![CDATA[<p>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736"/>
-    <summary>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternate bus routes in place.</summary>
+    <summary>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.</summary>
     <category term="Urban Development and Planning"/>
     <published>2026-12-25T21:05:11+00:00</published>
   </entry>
@@ -281,7 +312,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548</id>
-    <title>Retailers look to Boxing Day sales for $1.64 billion boost after tough year</title>
+    <title>Retailers look to Boxing Day sales for a boost after a tough year</title>
     <updated>2026-12-25T19:44:17+00:00</updated>
     <author>
       <name>Melissa Brown</name>
@@ -335,39 +366,5 @@
     <summary>New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.</summary>
     <category term="Sailing"/>
     <published>2026-12-25T18:57:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176</id>
-    <title>Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman</title>
-    <updated>2026-12-25T18:52:11+00:00</updated>
-    <author>
-      <name>Velvet Winter</name>
-    </author>
-    <content type="html"><![CDATA[<p>The actor and filmmaker talks community theatre, Oscar bait and why The Debut wouldn't exist without its star, Julianne Moore.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176"/>
-    <summary>The actor and filmmaker talks community theatre, Oscar bait and why The Debut wouldn't exist without its star, Julianne Moore.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Theatre"/>
-    <published>2026-12-25T18:52:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726</id>
-    <title>Australia's housing crisis pushes would-be home owners overseas</title>
-    <updated>2026-12-25T18:50:31+00:00</updated>
-    <author>
-      <name>April McLennan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"/>
-    <summary>Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.</summary>
-    <category term="Rental Housing"/>
-    <category term="Home"/>
-    <category term="Housing Policy"/>
-    <category term="Migration Policy"/>
-    <category term="Cost of Living"/>
-    <published>2026-12-25T18:50:31+00:00</published>
   </entry>
 </feed>

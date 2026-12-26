@@ -22,7 +22,7 @@
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
@@ -98,7 +98,7 @@
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -228,7 +228,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -456,8 +456,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 國王的文告圍繞科技迅速發展與人際互動之間的張力，也觸及許多家庭在聖誕節當天可能正在面對的難題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
-
 國王說：「有時候，隨着變革步伐加快，我們周遭的社區不斷演變，我們很容易感到不安，甚至恐懼，並忽略了那些將我們團結起來的事物。」他補充說，新科技的潛力「幾乎無限，既可以帶來巨大的益處，也可以造成嚴重的傷害」。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3689%2Flive%2Fdf7ac6a0-ffcd-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（19/12/2026）</em></p>
@@ -666,8 +664,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 Meta公司表示將提起上訴，稱該決定是基於對其產品和隱私保護措施的「錯誤評估」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
-
 法院裁定，Meta 必須立即停止在荷蘭（Netherlands）銷售其智慧眼鏡。
 
 阿姆斯特丹地方法院表示，這家科技巨頭「負責提供缺乏足夠有效保障、以保護他人隱私的眼鏡」。
@@ -683,6 +679,8 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 《一般數據保護條例》（GDPR）是規範歐盟企業如何使用個人數據的隱私法。
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
 
@@ -1076,6 +1074,8 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
 世界各國紛紛譴責美國進一步限制向海外銷售最強大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的計劃。
 
 在新加坡和馬來西亞，專家警告，限制中國取得這些芯片的努力將徒勞無功。這兩個國家被指是涉嫌向中國走私 Nvidia（輝達／英偉達）芯片行動的核心地點。
@@ -1091,8 +1091,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 對當地半導體產業而言，這場風暴帶來了巨大衝擊。馬來西亞和新加坡與泰國、印尼及巴西一起被列入禁售名單，目前無法購買 Nvidia 的先進芯片。
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
@@ -1227,8 +1225,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -2613,8 +2609,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 圖像來源， iStock / Getty Images Plus
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 

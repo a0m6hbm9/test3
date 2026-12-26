@@ -1,3 +1,33 @@
+### High praise as Kim holds grand opening for ski resort
+
+*2026-12-26 11:28*
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong-un attended the grand opening of a ski resort with his...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882888_1_20261226094924.jpg&q=75"></div>
+
+Kim Jong-un smiles appreciatively as daughter Ju-ae ends her ski run at the resort's opening. Photo: KCNA via Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882888_2_20261226094924.jpg&q=75"></div>
+
+Kim Ju-ae makes the opening run at the Bukpo Taesan District Ski and Cultural Resort in Samjiyon City, Ryanggang. Photo: KCNA via Reuters
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong-un attended the grand opening of a ski resort with his family celebrating what state media said on Saturday was a reminder of the "level of civilised life" he wants to provide for the people. Kim praised the scenic Samjiyon mountain resort near the border with China as an accomplishment of "a high level of qualification," proving the success of ruling Workers' Party's revolutionary construction policy, KCNA state news agency said. "He hoped that the area will be renowned as an attractive ski resort conducive to the promotion of the physical training of the DPRK people and their civilised life," KCNA said, using the short form for the Democratic People's Republic of Korea. State media photos showed Kim, accompanied by his wife and senior party and military officials, grinning widely as his teenage daughter, known as Ju Ae, skis down the slope wearing a long leather coat and coming to a stop in front of her parents and cheering officials. Ju Ae, who has been seen frequently alongside her father in some of his more prominent public appearances, is believed to be groomed as his successor, according to South Korea's intelligence agency. Kim has poured a great deal of resources and personal interest in large construction works since taking power in 2011, earning the nickname "master builder" early in his reign, as he pushed ahead with resorts, water parks and apartment complex projects as part of his drive for economic development. (Reuters)
+
+
+---
+### Man dies after car hits kerb in Tsuen Wan
+
+*2026-12-26 10:48*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882891_1_20261226100611.jpg&q=75"></div>
+
+The New Territories South traffic special investigation team is investigating the accident. File photo: RTHK
+
+Police said a man died on Christmas night after he reportedly lost control of his car and hit a kerb in Tsuen Wan. Officers said the 52-year-old was driving the car along Tsing Long Highway towards Yuen Long at 8.22pm on Friday when the vehicle reportedly veered out of control and struck the kerb. He was taken unconscious to Yan Chai Hospital, where he was pronounced dead at 9.33pm. The New Territories South traffic special investigation team is investigating the accident.
+
+
+---
 ### King Charles warns on new technology's dangers
 
 *2026-12-26 08:33*
@@ -577,23 +607,3 @@ Bringing claw machine and pachinko-style shops under a licensing regime is a key
 The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
 
 Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in response held the dollar on track for its sharpest annual rise in four years and had bonds nursing losses. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 81 points, or 0.36 percent, at 22,512 but trimmed its losses in early trading to be down 16 points at one stage in early trading. The tech index slipped 13 points, or 0.37 percent, to 3,579 while the China Enterprises Index was 38 points, or 0.49 percent, lower at 7,668. Up north, the Shanghai Composite Index inched less than one point down to open at 3,578. The Shenzhen Component Index was 43 points, or 0.41 percent, lower at 10,480 while the ChiNext Index fell 11 points, or 0.5 percent, to 2,238. In Tokyo, the Nikkei opened 490 points, or 0.81 percent, higher at 60,687 but shed some of its gains to be 245 points up at one stage before noon. In Seoul, the Kospi opened 69 points, or 1.33 percent, up at 5,293 and, like the Nikkei movements, lost ground to be 41 points higher at one stage before lunch. The mixed openings came as China and the United States agreed a six-month extension of their tariff-capping Busan trade agreement to July 10. Part of the initial Sino-US agreement included Beijing waiving export controls on critical minerals used in high-tech manufacturing. Overnight on Wall Street a 4.4 percent gain in chipmaker Nvidia shares led indexes higher, with the S&P 500 up 0.8 percent, and the Nasdaq climbing 1.1 percent. US futures rose slightly early in the Asia session. The final US economic release of the year showed the year-on-year core inflation rate at a three-year high of 3.4 percent in November, locking in bets for interest rate hikes that have hurt bonds and hoisted the dollar. The rate expectations, together with solid US economic growth and lately a bit of risk aversion in equity markets have the dollar rallying sharply into the year end and up by more than eight percent versus major peers. The same factors have set developed-market bonds on their deepest rout in four years in 2026 as central banks have raised interest rates in response to inflation. Ten-year US Treasury yields rose a little overnight and at 4.86 percent are up nearly 140 basis points on the year, the largest annual rise since 2022 when the tenor had its worst year on record as inflation roared out of the pandemic. Japanese debt is capping a five-year rout that has sent the 10-year yield up more than 260 basis points as Japan emerged from decades of deflation. (Agencies)
-
-
----
-### Five missing after chemical plant explosion in Shanxi
-
-*2026-12-24 09:21｜Altis Wong*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882675_1_20261224091414.jpg&q=75"></div>
-
-Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
-
-Five workers were reported missing and one was slightly injured after an explosion at a chemical plant in Xinjiang county in north China's Shanxi province on Wednesday, local authorities said on Thursday. The explosion occurred at around 10.10pm at the county's economic and technological development zone, according to the county's emergency management bureau. On-site rescue operations and medical treatment are underway, and the cause of the explosion is under investigation. (Xinhua)
-
-
----
-### Catherine Pollard sworn in as UN interim leader
-
-*2026-12-24 07:59*
-
-Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader on Wednesday after the Security Council was unable to select a new secretary-general for the regular five-year term. The world body's General Assembly ratified Pollard, a senior UN insider, to fill in as secretary-general from January 1 to February 28. "I am mindful of the distinctive nature of my appointment. While this is a period of transition for the leadership of our organisation, it cannot be a period of interruption in our work," she said following her swearing-in. The council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31. But appears to be at an impasse for lack of agreement among the major powers with vetoes – China, France, Russia, the United Kingdom and the United States. An 11th vote last week again failed to produce a winner. Among the leading candidates are former Costa Rican vice president Rebeca Grynspan; the head of the International Atomic Energy Agency (IAEA), Argentina's Rafael Grossi; and Emirati diplomat Lana Nusseibeh. Grynspan, who temporarily left the United Nations Conference on Trade and Development to campaign, has topped the majority of the ballots but has been unable to avoid potential vetoes. Nusseibeh, who entered the race later and was initially presented as a potential consensus candidate, would reportedly face a British veto because of Abu Dhabi's alleged role in the conflict in Sudan. The date of the next vote is not known. Born in Guyana in 1960, Pollard will not be eligible to seek the permanent secretary-general post under the terms of the deal inked by the Security Council. Under the convention of geographical rotation customarily observed for the UN's top job, it would be the turn of a Latin American candidate to lead the world body. Several council members have also expressed a wish for a woman to be elevated for the first time. The United Nations is currently facing financial difficulties and a crisis of legitimacy, and has come under criticism from the Trump administration. (AFP)

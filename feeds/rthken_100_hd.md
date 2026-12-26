@@ -1,3 +1,33 @@
+### High praise as Kim holds grand opening for ski resort
+
+*2026-12-26 11:28*
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong-un attended the grand opening of a ski resort with his...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882888_1_20261226094924.jpg&q=75"></div>
+
+Kim Jong-un smiles appreciatively as daughter Ju-ae ends her ski run at the resort's opening. Photo: KCNA via Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882888_2_20261226094924.jpg&q=75"></div>
+
+Kim Ju-ae makes the opening run at the Bukpo Taesan District Ski and Cultural Resort in Samjiyon City, Ryanggang. Photo: KCNA via Reuters
+
+Democratic People's Republic of Korea (DPRK) leader Kim Jong-un attended the grand opening of a ski resort with his family celebrating what state media said on Saturday was a reminder of the "level of civilised life" he wants to provide for the people. Kim praised the scenic Samjiyon mountain resort near the border with China as an accomplishment of "a high level of qualification," proving the success of ruling Workers' Party's revolutionary construction policy, KCNA state news agency said. "He hoped that the area will be renowned as an attractive ski resort conducive to the promotion of the physical training of the DPRK people and their civilised life," KCNA said, using the short form for the Democratic People's Republic of Korea. State media photos showed Kim, accompanied by his wife and senior party and military officials, grinning widely as his teenage daughter, known as Ju Ae, skis down the slope wearing a long leather coat and coming to a stop in front of her parents and cheering officials. Ju Ae, who has been seen frequently alongside her father in some of his more prominent public appearances, is believed to be groomed as his successor, according to South Korea's intelligence agency. Kim has poured a great deal of resources and personal interest in large construction works since taking power in 2011, earning the nickname "master builder" early in his reign, as he pushed ahead with resorts, water parks and apartment complex projects as part of his drive for economic development. (Reuters)
+
+
+---
+### Man dies after car hits kerb in Tsuen Wan
+
+*2026-12-26 10:48*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882891_1_20261226100611.jpg&q=75"></div>
+
+The New Territories South traffic special investigation team is investigating the accident. File photo: RTHK
+
+Police said a man died on Christmas night after he reportedly lost control of his car and hit a kerb in Tsuen Wan. Officers said the 52-year-old was driving the car along Tsing Long Highway towards Yuen Long at 8.22pm on Friday when the vehicle reportedly veered out of control and struck the kerb. He was taken unconscious to Yan Chai Hospital, where he was pronounced dead at 9.33pm. The New Territories South traffic special investigation team is investigating the accident.
+
+
+---
 ### King Charles warns on new technology's dangers
 
 *2026-12-26 08:33*
@@ -1195,27 +1225,3 @@ A judge on Tuesday sentenced the final defendant in the landmark trial of men wh
 Evening News on TV32 - Dec 22
 
 - A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope. - Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice. - China warns of countermeasures if the US restricts the export of semi-conductor chips.
-
-
----
-### Flu bout leaves unvaccinated three-year-old critical
-
-*2026-12-22 18:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882481_1_20261222174205.jpg&q=75"></div>
-
-The Centre for Health Protection says the girl is in a critical condition at Prince of Wales Hospital. File photo: RTHK
-
-The Centre for Health Protection has reported a critical case involving severe paediatric influenza in an unvaccinated three-year-old girl with an underlying condition. The child developed a fever on Saturday and tested positive for influenza A the next day. She was taken to a private clinic and, later that same day, transferred to the accident and emergency department of Prince of Wales Hospital after suffering a seizure. She is now being treated in the paediatric intensive care unit and remains in a critical condition. Her clinical diagnosis was influenza A infection complicated by acute necrotising encephalopathy. A preliminary investigation found that the girl had not travelled during the incubation period, the centre said. A household contact of hers recently developed upper respiratory symptoms that did not require hospitalisation and has since recovered. Centre controller Edwin Tsui urged high-risk groups to get vaccinated immediately. He said an analysis showed that more than 90 percent of patients with severe influenza infection had personal risk factors, including not receiving the seasonal influenza vaccination (SIV) or having underlying illnesses. "Of the 12 cases of severe paediatric influenza infection recorded since October, none had received the 2026-27 SIV," Tsui said. "Receiving the SIV is the most effective way to prevent severe cases of seasonal influenza and its complications. "The SIV also reduces the risk of hospitalisation and death. "The CHP's analysis of data from the previous year also revealed that the rate of severe complications or death among unvaccinated children following influenza infection was approximately five times higher than that among vaccinated children." Tsui said the school vaccination outreach programme began in September. He urged parents whose children missed their school’s outreach day to take them to a private clinic participating in the vaccination subsidy scheme as soon as possible. He also advised parents to monitor their children closely and take them to an accident and emergency department immediately if their condition worsens with symptoms such as shortness of breath, wheezing, blue lips, chest pain, confusion, a persistent fever or convulsions. Other effective measures to reduce the spread of the disease include maintaining household hygiene, frequently cleaning and disinfecting frequently touched surfaces, practising good hand hygiene and ensuring proper indoor air circulation.
-
-
----
-### ASML warns new US curbs may make chip situation worse
-
-*2026-12-22 17:20*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882472_1_20261222164522.jpg&q=75"></div>
-
-ASML says it is concerned the act may affect companies and industries across the United States, Europe and other economies. File photo: Reuters
-
-Dutch chip giant ASML warned on Tuesday that US legislation to tighten export controls on chips crucial to AI could exacerbate global semiconductor shortages. US lawmakers on Monday passed a major bill, which could still be vetoed by US President Donald Trump, saying it was crucial for Washington to maintain its lead in the tech race. But the measures have alarmed US allies. ASML, the EU's biggest company by market value, is a vital cog in chip production worldwide and the Netherlands had been on the front line of the fight over the bill, called the Match Act. The legislation aims to pressure US allies, particularly in Europe, to strengthen export checks on their semiconductor manufacturing equipment or face US restrictions. On Tuesday ASML said it was "reviewing the legislation and assessing its potential implications for our customers". It said it was "concerned that the act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies". "The implementation process of this act is complex on many fronts and includes governmental negotiations," it said. "The Congressional vote does not in itself introduce immediate changes to ASML's operations" and the company was still planning to increase its capacity in 2027, it said. China on Tuesday accused the US of undermining international rules with the act and vowed "countermeasures". (AFP)

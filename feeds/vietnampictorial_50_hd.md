@@ -598,9 +598,9 @@
 
 据越南教育与培训部统计，第一批次共有681881名学生办理大学入学手续，涉及24个主要学科门类。其中，选择人数最多的12个学科门类共有594217名新生，占总人数的87.1%。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/26/226-10-5-12.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F26%2F226-10-5-12.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/26/326-10-5-15.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南全国共有4000家创新创业企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F26%2F326-10-5-15.png&q=75"></div><p align="center"><em>越南全国共有4000家创新创业企业</em></p>
 
 在2026年越南国家创新创业节——TECHFEST Vietnam 2026框架内，12月13日下午，创业与科技企业局同科学技术部国家创新研究院联合举办2026年越南创新创业生态系统报告发布会议。
 
@@ -614,9 +614,9 @@
 
 在2026年越南国家创新创业节——TECHFEST Vietnam 2026框架内，12月13日下午，创业与科技企业局同科学技术部国家创新研究院联合举办2026年越南创新创业生态系统报告发布会议。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/26/326-10-5-15.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F26%2F326-10-5-15.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/26/226-10-5-12.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F26%2F226-10-5-12.png&q=75"></div>
 
 標籤：越南全国共有4000家创新创业企业
 
@@ -630,7 +630,7 @@
 
 会上，越共中央政治局委员、外交部长黎怀忠作2026年工作报告。他指出，指导委员会成立后迅速审议通过一系列基础性文件，逐步完善组织架构和工作制度，充分发挥对外事务战略指导和协调作用，在战略参谋、协调解决跨部门问题、打通工作堵点等方面取得积极进展。然而，部分工作成效仍不尽如人意，尤其是在跨部门、跨领域协调以及各部门、各领域和地方在研究、形势研判、参谋建议和组织实施等方面的协作上仍有待进一步加强。 黎怀忠还介绍了指导委员会2027年工作计划、《第59号决议》实施两年情况总结、对外关系战略文件起草工作以及2027年越南APEC年筹备情况。 政府总理黎明兴建议深入分析2026年特殊的政治经济背景，进一步完善指导委员会的整体指导和战略协调机制，充分发挥各跨部门工作组及参谋辅助机构的作用，加强形势研判和参谋建议方面的协同配合。指导委员会各成员应进一步加强对分管领域工作的指导，主动协调解决跨部门问题，严明工作纪律，确保各项任务落到实处。 关于《第59号决议》实施两年情况总结，黎明兴要求紧扣重大战略任务和紧迫问题，全面梳理各项工作，明确具体任务和重点，为制定切实可行的工作计划奠定基础。 国会主席陈青敏指出，对外工作为促进经济增长、推动经济社会发展、维护国防安全和建设政治体系作出了积极贡献。2025—2026年，国会颁布了多项涉及对外关系和国际融入工作的重要法律和决议。 陈青敏建议，对外工作要紧密服务国家经济增长目标，继续完善体制机制，推动各项承诺落地见效；同时，加强面向海外越南人的宣传工作，帮助侨胞深入了解党和国家的路线、方针和政策，并制定具体计划，保护、传承越南语和民族文化。 苏林总书记、国家主席在会上强调，2027年，指导委员会要主动营造和平、稳定、有利于国家发展的国际环境，推动对外关系和国际融入更好地服务国家发展。他指出，对外关系每向前拓展一步、国际融入每深化一步，都必须转化为增强国家实力、促进国家繁荣的实际成果，让人民享有更加美好的生活。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp-8iY8BKtwQFyHaOIPUamhREYbDNOcj5NAVwZKlInuvpX0Le7NgS6QkGrN9uY-SLo5N152ugMWAebzWAjjnm8utQDoXqXjQ7RX1JgBFIilEozVIPPlvmqz0CeH9WGPvZzcVGcfX342V2BDX7xCS78ceSGnp8hHXUU9SQRnFTC8yK/vnanet_potal-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-trien-khai-nhiem-vu-nam-2027-9246423.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp-8iY8BKtwQFyHaOIPUamhREYbDNOcj5NAVwZKlInuvpX0Le7NgS6QkGrN9uY-SLo5N152ugMWAebzWAjjnm8utQDoXqXjQ7RX1JgBFIilEozVIPPlvmqz0CeH9WGPvZzcVGcfX342V2BDX7xCS78ceSGnp8hHXUU9SQRnFTC8yK%2Fvnanet_potal-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-trien-khai-nhiem-vu-nam-2027-9246423.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林主持召开中央对外关系与国际融入指导委员会会议，总结2026年工作，部署2027年工作任务。 图自越通社
 
@@ -694,7 +694,7 @@
 
 越共中央总书记、国家主席苏林代表中央政治局、书记处在会议总结讲话中强调，2026年，随着国家经济保持高增长，人民的物质和精神生活持续改善；人民对党、国家以及国家发展前景的信心不断增强；爱国精神与奋发向上的渴望得到充分彰显。 然而，各级党委、党组织和国家机关必须经常反躬自省，检视自身各项方针政策及组织实施情况；同时，切实做好政策宣传与解读工作，使人民群众充分理解、认同并支持政策的落地执行。 关于群众工作，苏林总书记、国家主席表示，中央政治局、书记处高度评价2026年整个政治体系在群众工作中付出的努力和取得的成效，其中包括民运、祖国阵线及各群众团体系统发挥的重要作用。上述机关在健全组织机构、创新工作方式、凝聚人民群众、关爱民生、帮扶困难群体等方面作出了不懈努力，为国家整体成就作出了积极贡献。 苏林总书记、国家主席指出，面对民情发生的深刻变化，整个政治体系尤其是民运、祖国阵线及各群众团体机关的群众工作必须作出与之相适应的革新；必须切实克服形式主义、行政化、脱离实际、脱离群众等弊端；绝不能让工作内容和方式滞后于社会的快速变革。 关于2027年及今后工作任务，中央政治局、书记处明确指出，必须大力革新群众工作思维。不仅要切实做好将方针政策送到人民群众身边的工作，还要切实将生活实践、人民群众的智慧、心声和愿望融入方针政策的制定过程；要更加深入地了解群众、更多地倾听群众、更好地关爱群众，并充分发挥人民当家作主的权利。 要不断提升民情研究、评估和预测能力；必须及早发现新出现的问题、政策中的不足以及人民生活中的困难，及时提出参谋意见并予以解决，切忌等到问题变得复杂化才予以重视。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8izlKp_Ldx6o40U_nQTfxYu2CDxT2I4fUb6YwN_L7NP3GCBNw7cofA9pHVRzw_W7S4HCJMzzZThL-F7II5DIswXWi3lxHXmo8xIx_Qw9As29J_PZ2aDHmBCXRBVVZBco_Jx8j3eH-Mslo09mXME6Or-Y5X_ZmmeZ8wlO6nXei3vA/vnanet_potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8izlKp_Ldx6o40U_nQTfxYu2CDxT2I4fUb6YwN_L7NP3GCBNw7cofA9pHVRzw_W7S4HCJMzzZThL-F7II5DIswXWi3lxHXmo8xIx_Qw9As29J_PZ2aDHmBCXRBVVZBco_Jx8j3eH-Mslo09mXME6Or-Y5X_ZmmeZ8wlO6nXei3vA%2Fvnanet_potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-2.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席讲话。图自越通社
 
@@ -714,25 +714,25 @@
 
 二、第十六届国会代表选举圆满成功；破解制度瓶颈的里程碑
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8ubhVy71thhToN9RbRlLCovgmSPhOazIsyTguDXmWt9Q/vnanet_e1baa2nh-2-be1baa7u-ce1bbad.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8ubhVy71thhToN9RbRlLCovgmSPhOazIsyTguDXmWt9Q%2Fvnanet_e1baa2nh-2-be1baa7u-ce1bbad.jpg.avif&q=75"></div>
 
 第十六届国会代表选举圆满成功。图自越通社
 
 ​ 3月15日，超过7600万名选民（投票率达99.7%）参加了投票，选出了第十六届国会代表500名、省级人民议会代表2552名以及2026—2031年任期乡级人民议会代表72438名。国会在第十六届国会第一次会议上选举并批准了国家主席、国会主席、政府总理以及36名高级领导职务人选。整个政治体系在任期第一年就坚决着力破解制度瓶颈：共颁布了62部法律和64项决议，梳理审查了超过4.37万份法律规范性文件，为完善法律体系、满足新阶段国家发展要求作出了贡献。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs93YMR-OFNzrhljr3EwadUR/vnanet_e1baa2nh-3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs93YMR-OFNzrhljr3EwadUR%2Fvnanet_e1baa2nh-3.jpg.avif&q=75"></div>
 
 GDP增速创历史新高。图自越通社
 
 经济的积极信号为实现GDP两位数增长目标奠定了坚实基础。工业生产指数（IIP）创2019—2026年阶段最高增幅；进出口总额突破1.2万亿美元；注册外商直接投资（FDI）超过580亿美元，创17年来新高。越南股市正式纳入全球指数体系，并被富时罗素（FTSE Russell）上调至次级新兴市场。穆迪（Moody's）将越南国家信用评级上调至Ba1，展望稳定。根据世界银行（WB）的分类标准，越南正式迈入中高收入国家行列。在中东冲突、全球能源危机及美国新关税政策带来诸多困难的背景下，上述成果彰显了重大意义。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs_6VKmhxCvl65Vlgjdhfyez/vnanet_anh-4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs_6VKmhxCvl65Vlgjdhfyez%2Fvnanet_anh-4.jpg.avif&q=75"></div>
 
 政治体系总体模式精简与完善。图自越通社
 
 经过一年多的运行，精简整合后的组织机构已基本稳定，运转顺畅，减少了中间层级，提升了服务群众和企业的效能。越共中央委员会要求及时化解新出现的困难和障碍，继续完善政治体系总体模式，大力向发展型治理转变，充分发挥地方和基层的积极性与创造力，确保实现“中央顶层设计、省级统筹协调、乡级具体落实”。整个政治体系将坚定不移地开展集中排查工作，全面梳理岗位设置体系、干部队伍建设以及2027—2031年阶段的人员编制管理。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5u2BhUblPRMG138En2Gz_Jcn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzRQ_eSuCI99k5X3lbeJOnNV8KPvHf3Ip2OMy4E95W6Z7kxLvbx_Fux0w0L-Rr-1b5aZE4UZ3_RSt6sWsQzCOVaPD9TMbyqt1Ac5ShlUpbAVH7LdikCKaeUaWlB7zi9ajbg/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164679-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5u2BhUblPRMG138En2Gz_Jcn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzRQ_eSuCI99k5X3lbeJOnNV8KPvHf3Ip2OMy4E95W6Z7kxLvbx_Fux0w0L-Rr-1b5aZE4UZ3_RSt6sWsQzCOVaPD9TMbyqt1Ac5ShlUpbAVH7LdikCKaeUaWlB7zi9ajbg%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-cap-cao-apec-2026-va-tiep-nhan-vai-tro-chu-nha-apec-2027-9164679-2.jpg.avif&q=75"></div>
 
 高层外交塑造合作机制，提升国家地位。图自越通社
 
@@ -740,7 +740,7 @@ GDP增速创历史新高。图自越通社
 
 六、明确战略性技术；国防工业留下深刻印记
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8QghqfLBV0_ZEewZHp6Iid/vnanet_e1baa3nh-6.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8QghqfLBV0_ZEewZHp6Iid%2Fvnanet_e1baa3nh-6.jpg.avif&q=75"></div>
 
 明确战略性技术；国防工业留下深刻印记。图自越通社
 
@@ -748,7 +748,7 @@ GDP增速创历史新高。图自越通社
 
 七、500个昼夜行动弘扬“饮水思源”传统美德
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs-dP86nGY8pLmtr0iq6lob2/vnanet_e1baa3nh-7.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs-dP86nGY8pLmtr0iq6lob2%2Fvnanet_e1baa3nh-7.jpg.avif&q=75"></div>
 
 500个昼夜行动弘扬“饮水思源”传统美德。图自越通社
 
@@ -756,19 +756,19 @@ GDP增速创历史新高。图自越通社
 
 八、“11·24”越南文化日活动首次举办
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8j9ddwDzfMCArsSvZZ80CS/vnanet_e1baa3nh-8.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs8j9ddwDzfMCArsSvZZ80CS%2Fvnanet_e1baa3nh-8.jpg.avif&q=75"></div>
 
 “11·24”越南文化日活动首次举办。图自越通社
 
 首届“越南文化日”产生了广泛的影响力，全国共举办了43888项活动，其中98%以上在基层开展，吸引了超过900万人次直接参与。400多场文化艺术项目的推出，以及“越南文化数字地图”在34个省市的普及应用表明，文化不仅得到了尊崇，还逐渐成为现实生活中的切实活动，为民众直接参与、创造和享受文化价值拓展了机遇。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs_-vlppS5cwVor3QLkXK2pL/vnanet_e1baa3nh-9.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs_-vlppS5cwVor3QLkXK2pL%2Fvnanet_e1baa3nh-9.jpg.avif&q=75"></div>
 
 为全民提供免费定期健康体检首次开展
 
 这项每年至少为全民提供一次免费定期健康体检或筛查的项目，旨在加强人民健康保护、保健和提升工作，主动预防疾病，做到早发现、早治疗，并实现全生命周期的健康管理。截至12月24日，已有近9400万人接受了体检，约占总人口的近92%，其中包括18岁以下人群超过2700万名；已在VNeID应用程序上拥有电子健康档案超过3500万人。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs-uV900sBoD0LfOGXeefK8b/vnanet_e1baa2nh-10.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs-uV900sBoD0LfOGXeefK8b%2Fvnanet_e1baa2nh-10.jpg.avif&q=75"></div>
 
 新增3个中央直辖市，拓展增长极。图自越通社
 
@@ -790,7 +790,7 @@ GDP增速创历史新高。图自越通社
 
 陈青敏强调，2027年是实施2026—2030年五年经济社会发展规划、实现两位数增长目标的第二年，也是越南承办亚太经合组织（APEC）领导人会议之年。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp2Hmg3pGfXNvvp1sJqz-obyX7SlX4nVs1usiwDP-orfe35kJHKP2PewV-EIa_OytY2z3Toa1LLzWvsGwQHfDFBjqAtubfigaRDtdRMtcnQ1Aw1F7JXBhNPWXjOgCfeZq8BDAxu8IoTiMTZRnnV9L-joXI4S8iKF6ZDiGI4VdcuyxoXBcGclguDNzam-04wfvJw/vnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-9243714.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp2Hmg3pGfXNvvp1sJqz-obyX7SlX4nVs1usiwDP-orfe35kJHKP2PewV-EIa_OytY2z3Toa1LLzWvsGwQHfDFBjqAtubfigaRDtdRMtcnQ1Aw1F7JXBhNPWXjOgCfeZq8BDAxu8IoTiMTZRnnV9L-joXI4S8iKF6ZDiGI4VdcuyxoXBcGclguDNzam-04wfvJw%2Fvnanet_potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-9243714.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏会见越南驻外大使和代表机构负责人 图自越通社
 
@@ -822,7 +822,7 @@ GDP增速创历史新高。图自越通社
 
 苏林总书记、国家主席强调，中央书记处办公厅要紧扣越共十四大决议、越共中央委员会任期工作计划以及政治局、书记处和书记处常务委员会的工作安排，主动开展研究、研判和政策建言，提前做好提交中央审议的各项方案准备，确保工作质量和进度。同时，加快完成党内文件全面梳理工作，提出调整和补充建议。 他指出，做好参谋工作，必须抓住问题实质，深入分析原因、研判发展趋势、比较不同方案，提出有理有据的政策建议。对于涉及多个行业和领域的新情况、复杂问题，要主动协调研究，按规定征求专家和研究机构意见，不能等到任务紧迫时才着手准备。与此同时，要加强对提交中央委员会、政治局和书记处审议的方案、文件的审核把关。 苏林总书记、国家主席要求，改革督促、协调和监督工作机制，将工作重点由跟踪进度转向评估中央决策的落实质量和实际成效。中央书记处办公厅要充分发挥统筹协调作用，加强与国家主席办公厅、政府办公厅和国会办公厅的工作衔接，明确牵头单位、责任分工、完成时限和协调机制；有效运行实时数字化监督平台，整合跨部门数据，建立任务延误预警机制。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp7ze8UiWw9dhMjni-riV-PLVapFLfrLwF4ffoFH91UPH5d2iW_A2m-_NpcpEuzn8Sw/vnanet_vnanet2-anh-2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp7ze8UiWw9dhMjni-riV-PLVapFLfrLwF4ffoFH91UPH5d2iW_A2m-_NpcpEuzn8Sw%2Fvnanet_vnanet2-anh-2.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席与与会代表合影 图自越通社
 
@@ -888,7 +888,7 @@ GDP增速创历史新高。图自越通社
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/26/226-10-5-12.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F26%2F226-10-5-12.png&q=75"></div>
 
 標籤：越南入境人员防疫规定
 
@@ -1086,6 +1086,30 @@ GDP增速创历史新高。图自越通社
 
 
 ---
+### 活力胡志明市——Vibrant Ho Chi Minh City 助力胡志明市品牌走向世界
+
+*2026-12-26 10:11｜vietnam.vnanet.vn*
+
+从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
+
+胡志明市文化与体育局代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F26%2F426-10-9-15.png&q=75"></div>
+
+该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
+
+在纽约，胡志明市形象在时报广场区域的百老汇广场（Broadway Plaza）LED大屏上展播。活动自2026年11月20日起持续6周，直至跨年夜，面向往来曼哈顿中心的庞大人流，包括国际游客以及在美生活、学习的越南侨胞和留学生。
+
+在澳大利亚墨尔本，活动自2026年11月20日起持续4周，在中央商务区（CBD）及通往墨尔本机场沿线的三个重点位置的LED屏幕上投放，同步触达市中心游客、航空口岸旅客以及计划返乡迎接2027年丁未春节的旅澳越南侨胞。
+
+在德国柏林，活动在波茨坦广场和亚历山大广场两大旅游中心半径2公里范围内的公交车站共布设99块LED屏幕，自2026年11月20日起持续投放4周。
+
+据胡志明市文化与体育局介绍，除海外宣传外，该活动还在市内新山一国际机场、阮惠步行街等重要地点的LED屏幕系统上同步播出，旨在建立起国际传播与游客实际体验之间的联系。
+
+下一阶段，胡志明市文化与体育局将继续将该宣传活动与年底一系列特色文化、艺术、体育和节庆活动相结合，把LED屏幕上的视觉印象转化为游客到访胡志明市的真实、难忘体验，助力本市文化旅游品牌进一步走近国际公众，为年底旅游旺季及今后几年进一步提升目的地吸引力注入新动力。 （完）
+
+
+---
 ### 探秘林海间的拉赫湖—容溪风光
 
 *2026-12-21 07:51｜vietnam.vnanet.vn*
@@ -1137,50 +1161,6 @@ GDP增速创历史新高。图自越通社
 该项目由Choice非营利有限公司在越南野生动植物保护基金和野生救援协会（WildAid）的支持下，于2026年至2029年期间实施。各项活动重点围绕提升社区保护意识、开展宣传教育以及动员重点地区民众的积极参与。 在宣光省，当地正积极推进与野生动植物保护国际组织（FFI）、生物多样性与濒危物种保护中心（CBES）及越南野生动物保护中心（SVW）等国内外保护机构的合作，实施栖息地保护计划；调查、监测并制定2026—2035年及展望2050年越南仰鼻猴保护行动计划。各项保护工作需与扶持缓冲区社区可持续生计相结合，并对涉及越南仰鼻猴栖息地的敏感坐标信息予以保密，以降低其遭受盗猎与侵害的风险。（完）
 
 標籤：保护濒临野外灭绝的越南仰鼻猴
-
-
----
-### “河内记忆”空间——首都独特的体验旅游产品
-
-*2026-12-18 11:59｜vietnam.vnanet.vn*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024396-22-11-48.jpg&q=75"></div>
-
-位于河内市巴亭坊五社街11号的“河内记忆”文化空间，通过实物、手工艺街故事及传统手工艺体验，开启了一场探索首都历史与文化的旅程。采用无展柜陈列方式，游客不仅可以观赏，还能亲手触摸、聆听、感受并参与到产品创作过程中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024596-22-11-55.jpg&q=75"></div>
-
-巴亭坊五社街11号的“河内记忆”文化空间正广为人知，成为推介升龙—河内历史文化价值与传统手工艺精华的目的地。越通社记者 庆和 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024686-22-11-50.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024676-22-11-51.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024626-22-11-53.jpg&q=75"></div>
-
-“河内记忆”文化空间再现了昔日首都历史、文化及街坊生活的独特风貌。越通社记者 庆和 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024426-22-12-5.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024526-22-11-59.jpg&q=75"></div>
-
-游客了解角梳的制作原料及各道工序。越通社记者 庆和 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024446-22-12-2.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024516-22-12-0.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024436-22-12-3.jpg&q=75"></div>
-
-“河内记忆”文化空间再现了历史、文化及街坊生活的独特风貌。越通社记者 庆和 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024556-22-11-58.jpg&q=75"></div>
-
-游客通过展区内的互动活动，以多感官方式探索河内文化。越通社记者 庆和 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F06%2Fvna-potal-khong-gian-ky-uc-ha-noi-san-pham-du-lich-trai-nghiem-doc-dao-cua-thu-do-92024566-22-11-57.jpg&q=75"></div>
-
-標籤：“河内记忆”空间——首都独特的体验旅游产品
 
 
 ---
@@ -1364,6 +1344,22 @@ GDP增速创历史新高。图自越通社
 
 
 ---
+### 中国学者：越南在推动湄公河—澜沧江合作中发挥重要作用
+
+*2026-12-26 10:11｜vietnam.vnanet.vn*
+
+作为湄公河下游流域的重要沿岸国家，越南不仅深度参与了澜沧江-湄公河合作机制（LMC）的形成与发展进程，更在推动实质性合作、协调利益分配及加强次区域合作框架互联互通方面作出了积极贡献。越南的积极与负责任参与，为巩固该机制的包容性、平衡性及多边化发挥了重要作用。
+
+在湄澜合作机制成立与发展的十周年之际接受越通社驻京记者的采访时，北京外国语大学东南亚研究中心主任米良教授指出，越南是湄澜合作从初创走向成熟的核心推动力量之一。 米良教授表示，越南自机制启动之初便深度参与全流程建设。越南始终以“积极、负责任的流域沿岸国”身份参与湄澜合作，秉持自身奉行的独立、自主、多边化、多样化外交路线，既深度融入湄澜合作整体进程，又充分结合自身区位优势与发展需求，推动湄澜合作与其他湄公河次区域合作框架形成协同互补，在平衡区域利益、兼顾多元诉求方面发挥了不可替代的协调作用。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F26%2F526-10-9-17.png&q=75"></div>
+
+谈到越南的具体贡献与实践行动时，米良教授表示，在湄澜合作机制正式启动前的筹备期，越南是核心参与方之一，主动围绕合作基本原则、组织架构设计、优先合作领域提出系统性方案，其中关于水资源协同管理、跨境经济互联互通的具体建议，得到其他成员国的广泛认同并最终落地。 米良教授表示，自该机制启动之初，越南便以积极、负责任的沿岸国家身份深度参与了整个建设进程。基于独立自主、全方位和多边化的外交路线，越南既主动参与共同合作进程，又结合自身地理优势与发展需求，推动湄公河—澜沧江合作机制同其他大湄公河次区域合作框架之间的协调与互补。他认为，越南实现区域内各国利益平衡和关系协调，从而有助于保持该机制的开放性与包容性，并推动互利共赢的合作。 越南围绕合作原则、组织架构以及优先领域提出的各项建议，特别是关于加强水资源联合管理与深化跨境经济互联互通的倡议，为该机制的建立奠定了重要基础。 在互联互通领域，越南积极推动跨境公路、铁路、口岸升级等基础设施项目落地，打通越南—东盟—中国的跨境物流通道，大幅提升次区域供应链流通效率。 在民生领域，米良教授认为，湄澜合作专项基金在越南全国范围内落地了近百个项目，覆盖智慧农业、农村基建、教育医疗、清洁供水等多个领域，切实改善了越南多地基层民众的生活福利，助力地方经济发展。 米良教授还强调了越南作用的独特价值。越南地处湄澜流域下游，是湄公河三角洲的核心所在，其深度参与湄澜合作，让全流域从上游到下游的发展诉求得到更充分的兼顾，有效提升了湄澜合作的包容性与代表性。 越南在数字经济、跨境物流、现代农业等领域的发展经验，也通过湄澜合作平台向其他成员国分享，丰富了次区域合作的经验储备，为湄澜合作打造多元包容的2.0版本提供了重要支撑。 米良教授指出，作为奉行独立自主外交路线的负责任成员国，越南的参与也让湄澜合作的多边属性更加凸显，进一步强化了机制“六国共商、共建、共享”的核心底色，助力湄澜合作始终沿着平等协商、互利共赢的方向持续推进。（完）
+
+標籤：中国学者：越南在推动湄公河—澜沧江合作中发挥重要作用
+
+
+---
 ### 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
 *2026-12-23 08:53｜vietnam.vnanet.vn*
@@ -1450,74 +1446,6 @@ GDP增速创历史新高。图自越通社
 
 
 ---
-### 在家乡重获新生
-
-*2026-12-15 06:24｜vietnam.vnanet.vn*
-
-在胸外血管外科，活检结果证实该肿块为神经内分泌肿瘤。手术团队面临的最大挑战是肿瘤体积巨大，导致胸腔内正常解剖结构改变，在肿瘤剥离过程中存在损伤残余肺组织、心脏及大血管根部的风险。 这段回国求医并成功战胜重症的经历，不仅让Q先生重返正常生活有了希望，也充分展现了越南医疗团队的专业水平，进一步增强了海外越南侨胞对本国医务人员的信任。
-
-在中国台湾务工4年后，N.V.Q.先生（32岁，河静人）因查出胸腔内存在巨大神经内分泌肿瘤，返回越南接受治疗。在白梅医院，医疗团队成功为其实施手术，完整切除了这枚重逾2.5公斤的肿瘤，彻底解除了对心脏、肺部及大血管的压迫。
-
-工厂里紧张繁忙的工作节奏，让N.V.Q.先生无暇顾及身体健康。直到胸闷、胸痛等症状日益明显，他才前往当地医院就诊。CT检查结果显示，一个巨大肿瘤几乎占据了整个右侧胸腔，导致右肺受到严重压迫并发生萎陷，并将心脏及大血管推离正常解剖位置。
-
-面对危急病情，他决定返回越南，前往白梅医院求治。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F328-11-27-42.jpg&q=75"></div>
-
-吴嘉庆医学博士在显示纵隔肿瘤CT影像的屏幕旁详细介绍患者病情。本报记者 功达 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F128-11-26-3.jpg&q=75"></div>
-
-白梅医院胸外血管外科医生在术前与患者及家属进行交流手术方案。本报记者 功达 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F228-11-28-51.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F428-11-28-55.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F528-11-32-1.jpg&q=75"></div>
-
-手术团队在白梅医院胸外血管外科开始实施手术。本报记者 功达 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F628-11-32-7.jpg&q=75"></div>
-
-手术团队由10余人组成；麻醉复苏团队全程值守，确保患者手术安全。本报记者 功达 摄
-
-医生决定采取扩大切口开胸术，以充分暴露手术视野，并严格识别和保护高危解剖结构。在手术团队与麻醉复苏团队的密切配合下，患者呼吸与循环功能保持稳定，经过数小时的努力，手术最终顺利完成。重达2.5公斤的肿瘤被完整摘除，术后未出现并发症。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F828-11-34-7.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F728-11-33-59.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F928-11-34-13.jpg&q=75"></div>
-
-手术团队确保患者手术安全。本报记者 功达 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1028-11-37-51.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1128-11-37-59.jpg&q=75"></div>
-
-2.5公斤的肿瘤被完整摘除，术后未出现并发症。本报记者 功达 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1828-11-42-30.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F2028-11-42-37.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F2128-11-43-35.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1228-11-39-15.jpg&q=75"></div>
-
-白梅医院胸外血管外科主任吴嘉庆医学博士在术后查房，查看患者恢复情况。本报记者 功达 摄
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1328-11-39-19.jpg&q=75"></div>
-
-白梅医院胸外血管外科医生在术后，了解患者的恢复情况并给予鼓励。本报记者 功达 摄
-
-白梅医院, 海外越南侨胞, 医务人员, 信任
-
-標籤：在家乡重获新生
-
-
----
 ### 越共十四届四中全会新闻公报（第二号）
 
 *2026-10-06 08:08｜vietnam.vnanet.vn*
@@ -1554,7 +1482,7 @@ GDP增速创历史新高。图自越通社
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F24%2F624-7-53-37.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/26/226-10-5-12.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F26%2F226-10-5-12.png&q=75"></div>
 
 標籤：安江省：集中资源推进服务APEC 2027的项目
 

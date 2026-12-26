@@ -1,8 +1,18 @@
+### 氣象局料周日最低溫約攝氏7度或以下
+
+*2026-12-26 07:40｜澳廣視 TDM（澳門廣播電視）*
+
+氣象局已發出黃色低溫提示，預料今日至下週一天氣寒冷及極為乾燥，周日最低氣溫約攝氏7度或以下。
+
+氣象局預測今日最高氣溫約為攝氏15度，晚間氣溫將下降至最低約攝氏9度，周日最低氣溫約為攝氏7度或以下，溫度體感會較實際溫度更低，下周初部分地區氣溫可降至嚴寒水平。展望下周中期，冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。
+
+
+---
 ### 今晨錄10.2℃  未來數日持續寒冷
 
 *2026-12-26 07:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/915fa8e753bd8a338db700818326dff7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F915fa8e753bd8a338db700818326dff7.jpg&q=75"></div>
 
 (澳門電台消息) 黃色低溫提示仍然生效，截至今日 (26日) 早上 7時半，大潭山氣象站錄得最低溫 10.2℃。氣象局預測未來數日天氣持續寒冷，天晴及極為乾燥，下週初部分地區氣溫可降至嚴寒水平。
 
@@ -16,79 +26,13 @@
 
 *2026-12-26 10:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c5bdcd60f2cef58e03d7a5e8da84512.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c5bdcd60f2cef58e03d7a5e8da84512.jpg&q=75"></div>
 
 (澳門電台消息) 望德聖母灣大馬路 2項新交通安排將於下週一(28日)起實施，分別於奧林匹克游泳館圓形地增設掉頭車道，以及於近軍營路口增設具備車流感應控制的交通燈。
 
 交通事務局表示，考慮到奧林匹克游泳館圓形地車流量大，為分流駛經車輛及配合道路條件，於近圓形地增設掉頭車道，供高度不超過 4.3米的車輛使用。而近軍營路段原設有讓先路口，鑑於主幹道車速較快，且駛經路口的車輛以重型客車為主，所以在路口增設可按車流自動調節的交通燈，進一步保障行車安全並平衡主次道路的通行效率。
 
 當局提醒，相關掉頭車道已設有限高門架及提示板，呼籲駕駛者留意現場交通標誌及燈號；局方亦會密切留意新安排實施後的交通情況，適時檢視成效。 (陳彩新 梁舒婷)
-
-
----
-### 氣象局料周日最低溫約攝氏7度或以下
-
-*2026-12-26 07:40｜澳廣視 TDM（澳門廣播電視）*
-
-氣象局已發出黃色低溫提示，預料今日至下週一天氣寒冷及極為乾燥，周日最低氣溫約攝氏7度或以下。
-
-氣象局預測今日最高氣溫約為攝氏15度，晚間氣溫將下降至最低約攝氏9度，周日最低氣溫約為攝氏7度或以下，溫度體感會較實際溫度更低，下周初部分地區氣溫可降至嚴寒水平。展望下周中期，冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。
-
-
----
-### 北區首個封路夜市下月舉行 冀引人流促消費
-
-*2026-12-26 10:25｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5553ce3c70300570c37853c3592d51f.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/17a22d71292449761f013d6d80de8933.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/756799fce4cdf96a23ac1c458a712bf1.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c03d8a351afd1f1cbf86a46b462241d.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cff4e57e418ba62a8c15163f82397226.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69a2deeee9f139577b1e8b44db5846f9.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 北區首個封路夜市將於明年(2027年) 1月 9日至 2月28日的逢週六日在祐漢舉行，設有約 40個攤位，涵蓋美食、零售和遊戲等。
-
-活動範圍包括祐漢新村第二街至騎士馬路之間的一段祐漢新村第六街，附近小食店負責人黃先生稱，社區消費連環賞結束後生意減少，期望夜市能帶動區內人流；蔘茸行負責人梁先生同樣期望藉活動吸引人流帶動生意，店鋪已參與活動提供優惠券。
-
-夜市於逢週六日下午 3時至晚上 9時舉行，街坊李先生稱，週六日區內交通相對工作日較少，能接受活動封路舉行，並認為活動可帶動區內商戶，促進社區發展；高女士稱，區內餐飲店鋪位置分散，其中只有幾間店鋪的人氣較旺，今次活動將店鋪集中，相信在帶動人流的同時，亦能更好惠及不同商戶。
-
-主辦方、北區工商聯會會長黃健中受訪時稱，夜市攤位將優先考慮讓區內商戶參與，其中 6成攤位供區內商戶，其餘 4成供其他區份商戶，夜市每週將設不同主題，涵蓋農曆新年、情人節等，期望用好祐漢靠近關閘的特點，吸引出入境人流帶動區內消費，他又提到，因應活動舉行，政府將“休”遊巴士站點遷至黃金停車場對面，而巴士上亦將設活動宣傳，進一步吸引車上乘客。 (譚偉浩 雷翠雲)
-
-
----
-### 《澳門講場特派員》2026年12月21日
-
-*2026-12-21 15:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F905ea92db9729a0e6ed80c9502daecf9.png&q=75"></div>
-
-東北大馬路空中走廊淪為狗公廁？！
-
-(澳門電台消息) 有《澳門講場》聽眾反映開通無耐嘅東北大馬路空中走廊，環境唔錯，但疑似有狗主帶狗狗在空中走廊隨處便溺!? 特派員在現場有發現......
-
-請點擊連結收看： https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all
-
-
----
-### 英王聖誕文告籲科技發展勿忽視人性關懷
-
-*2026-12-26 10:36｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca48c1aa98cf80ec7fff33ad67520c01.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e06cd6552a890d3955fcb24decbfb94.jpg?w=1200&ssl=1&quality=75"></div>
-
-(澳門電台消息) 英王查理斯三世發表年度聖誕文告，提醒在科技急速發展之際，切勿忽視人與人之間的關懷與連結。
-
-查理斯三世首次在私人住所海格羅夫莊園錄製聖誕文告。他在講話中先回顧曾祖父喬治五世於 1932年發表的首個廣播聖誕文告，指出新科技正在急劇改變世界，帶來的利弊影響亦難以估量。查理斯三世強調機器無法取代人類對創造更美好未來的渴望特質，期望世界將真誠、善良與寬恕的價值觀作為邁向新一年的指引。
-
-查理斯三世當地週五 (25日)聯同王儲威廉、凱特王妃及他們的 3名子女到諾福克郡出席聖誕禮拜，期間為已故父母伊利沙伯二世及菲臘親王的青銅紀念像揭幕。王后卡米拉因感染季節性流感缺席，白金漢宮代她慰問同樣因病打亂節日計劃的家庭。(曾雪菲 黃彩嬋)
 
 
 ---
@@ -114,17 +58,167 @@
 
 
 ---
+### 北區首個封路夜市下月舉行 冀引人流促消費
+
+*2026-12-26 10:25｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5553ce3c70300570c37853c3592d51f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F17a22d71292449761f013d6d80de8933.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F756799fce4cdf96a23ac1c458a712bf1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c03d8a351afd1f1cbf86a46b462241d.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcff4e57e418ba62a8c15163f82397226.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F69a2deeee9f139577b1e8b44db5846f9.jpg&q=75"></div>
+
+(澳門電台消息) 北區首個封路夜市將於明年(2027年) 1月 9日至 2月28日的逢週六日在祐漢舉行，設有約 40個攤位，涵蓋美食、零售和遊戲等。
+
+活動範圍包括祐漢新村第二街至騎士馬路之間的一段祐漢新村第六街，附近小食店負責人黃先生稱，社區消費連環賞結束後生意減少，期望夜市能帶動區內人流；蔘茸行負責人梁先生同樣期望藉活動吸引人流帶動生意，店鋪已參與活動提供優惠券。
+
+夜市於逢週六日下午 3時至晚上 9時舉行，街坊李先生稱，週六日區內交通相對工作日較少，能接受活動封路舉行，並認為活動可帶動區內商戶，促進社區發展；高女士稱，區內餐飲店鋪位置分散，其中只有幾間店鋪的人氣較旺，今次活動將店鋪集中，相信在帶動人流的同時，亦能更好惠及不同商戶。
+
+主辦方、北區工商聯會會長黃健中受訪時稱，夜市攤位將優先考慮讓區內商戶參與，其中 6成攤位供區內商戶，其餘 4成供其他區份商戶，夜市每週將設不同主題，涵蓋農曆新年、情人節等，期望用好祐漢靠近關閘的特點，吸引出入境人流帶動區內消費，他又提到，因應活動舉行，政府將“休”遊巴士站點遷至黃金停車場對面，而巴士上亦將設活動宣傳，進一步吸引車上乘客。 (譚偉浩 雷翠雲)
+
+
+---
+### 《澳門講場特派員》2026年12月21日
+
+*2026-12-21 15:46｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F905ea92db9729a0e6ed80c9502daecf9.png&q=75"></div>
+
+東北大馬路空中走廊淪為狗公廁？！
+
+(澳門電台消息) 有《澳門講場》聽眾反映開通無耐嘅東北大馬路空中走廊，環境唔錯，但疑似有狗主帶狗狗在空中走廊隨處便溺!? 特派員在現場有發現......
+
+請點擊連結收看： https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all
+
+
+---
+### 天氣凍市民添衣保暖 店鋪稱帶動生意
+
+*2026-12-26 12:13｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0abfb64f187c25efe4822f88acd41014.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa8b8e3af3980b6b3beeea713af2768.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F984eb8d8c39581565c456f6109f1dcd3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e757ee2d11b45ce9381b18c8c1df586.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5115c01e17d42298ae349e6fb2945be.jpg&q=75"></div>
+
+(澳門電台消息) 本澳天氣寒冷，今早(26日)氣溫降至最低約 10℃，街上不少市民穿著羽絨服和頸巾等衣物禦寒。
+
+在義字街一帶，有不少市民買餸及選購保暖用品。市民朱先生買餸準備打邊爐，他稱今日的溫度可接受，會特別注意小朋友添衣保暖。市民冼女士特意買菜及雞肉等煲湯，稱會注意均衡飲食預防感冒。
+
+凍肉店職員馮先生表示，天氣轉冷多了市民打邊爐，生意較平日增約 5成，當中較多購買肥牛、羊肉及火鍋丸類，對整體銷情滿意。童裝店職員林小姐稱，氣溫急降後，不少家長為小朋友購買外套等保暖衣物，帶旺生意，人流亦較平日多。售賣被鋪的陳小姐表示，多了市民選購棉被及毛巾等保暖用品的市民，生意較平日略增。 (蔡鎮涵 梁舒婷)
+
+
+---
+### 阿聯酋職業足球聯賽：沙比艾阿里 1-2 阿爾華達
+
+*2026-12-26 11:54｜澳廣視 TDM（澳門廣播電視）*
+
+阿聯酋職業足球聯賽，沙比艾阿里主場1比2，不敵阿爾華達，仍守在積分榜第四位。
+
+紅衫主場的沙比艾阿里，在聯賽走勢不俗，賽前錄得三連勝，但上半場差點先失守，賓迪基接應傳送門前撞入，不過沒有慶祝，便知入球不成立，慢鏡看到形成攻勢前，已經越位，沙比艾阿里，上半場有威脅的攻門不多，門將恩斯法蘭，出現尷尬場面，幸好門前有隊友解圍，半場互交白卷，換邊後6分鐘，入球終於出現，古柏斯基禁區外遠射得手，阿爾華達先開紀錄，這位阿根廷中場，表現相當活躍，之後還有機會改寫比數，賓迪基橫傳，古柏斯基無人看管下起腳，但過不了門將艾美基巴利，阿爾華達在下半場25分鐘，靠角球再有斬獲，建功的是賓迪基，這位36歲，曾效力不少英超球隊的前鋒，攻入今季個人第三球，落後兩球的沙比艾阿里，在完場前9分鐘，搏到十二碼，雖然由山度士射入追近，但為時已晚，最終沙比艾阿里，主場輸1比2，但仍守在積分榜第四。
+
+
+---
+### NBA：紐約人 91-93 馬刺
+
+*2026-12-26 11:53｜澳廣視 TDM（澳門廣播電視）*
+
+NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取得四連勝，繼續排在西岸榜首。
+
+聖誕大戰其中一場，重演上季總決賽戲碼，黑衫的馬刺，再次來到麥迪遜廣場花園，作客紐約人，兩隊今季首度交鋒，雲班耶馬渴望復仇，起手射入三分球，助馬刺拉開16分優勢，紐約人今季戰績一般，賽前錄得15勝15負，但這支衛冕總冠軍，不能輕視，唐斯及賓遜落力追分，賓遜無懼雲班耶馬的防守，搏到二加一，這位上季總決賽最有價值球員，取得隊中最高的32分，雲班耶馬隨即有回應，籃底補樽得手，他射入全場最高41分，馬刺的球迷，在第三節嚇一跳，雲班耶馬出手後，落地踏到唐斯，幸好這位法國球星，沒有大礙可以繼續比賽，對上一次在這個場地交手，馬刺領先29分下被逆轉，紐約人今場，差點又上演同樣的劇情，安盧洛比快攻入樽，主隊最後時刻，一度追至僅落後1分，但雲班耶馬，這次則沒有手軟，射入關鍵三分球，更搏到唐斯六犯離場，最終馬刺作客險勝93比91。
+
+
+---
+### 黃少澤: 以良政善治賦能澳門高水平安全
+
+*2026-12-26 11:45｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff21b5e4fb3069e68f578daa8a92ccb0f.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1535e5e7ce674294d6bc5d7cf58df5c1.jpg&q=75"></div>
+
+(澳門電台消息) 行政法務司司長黃少澤在《新安全》雜誌澳門專刊發表題為“以良政善治賦能澳門特區高水平安全與高質量發展”的署名文章，指出 27年來，歷屆特區政府行政法務範疇始終牢記中央囑託，全面貫徹“一國兩制”方針和澳門基本法，緊緊圍繞特區發展大局，堅持以民為本，促進良政善治。
+
+文章稱，行政法務範疇將全面落實“愛國者治澳”原則，著力建設忠誠、擔當、有為的特區管治隊伍。牢固樹立總體國家安全觀，將維護國家安全觀念貫穿法制建設的全過程，堅決防範和遏制外部勢力干預特區事務。繼續聚焦廣大市民關切的痛點難點，持續推動市政建設各項工作。進一步攻堅澳琴兩地深層次的規則銜接，致力為澳門居民在橫琴打造高度趨同於澳門的生活、就業與營商環境。 (梁舒婷 雷翠雲)
+
+
+---
+### 芬蘭稱可能擊落俄羅斯巡航導彈
+
+*2026-12-26 11:41｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa15b182d10a52942f18c3818dfb95959.jpg&q=75"></div>
+
+(澳門電台消息) 芬蘭總統斯圖布稱，芬蘭空軍週三(23日)擊落的飛行物很可能是 1枚攜帶爆炸物的俄羅斯巡航導彈，但目前尚無證據顯示事件是針對芬蘭的蓄意行動。
+
+斯圖布在首都赫爾辛基與芬蘭總理奧爾波共同舉行新聞發布會。他表示，事件極其嚴重且不尋常，表明俄烏衝突意外升級的風險確實存在，但同時強調芬蘭未面臨直接軍事威脅，目前亦沒有提高戰備等級。
+
+芬蘭邊防部隊司令哈西寧稱，根據芬蘭邊防部隊和俄羅斯方面提供的信息，俄羅斯沒有直接向芬蘭領空發射導彈的意圖，正就事件開展進一步調查，俄方亦已通過書面形式回應芬蘭方面詢問，雙方溝通的具體內容暫未公布。 (黃彩嬋 曾雪菲)
+
+
+---
+### 至早上11時18.4萬人次出入境
+
+*2026-12-26 11:21｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4dcbf4b382e7df6fbc7cee9938fe261.jpg&q=75"></div>
+
+(澳門電台消息) 治安警公布，今日 (26日) 截至早上 11時，各口岸共錄得 18.4萬人次出入境，當中入境 12.3萬人次，出境 6.1萬人次。
+
+期內 4.2萬人次旅客入境，近一半行經關閘口岸；出境旅客則有 1.5萬人次。 (陳彩新 雷翠雲)
+
+
+---
+### 巴西養老院火災釀13死8傷
+
+*2026-12-26 11:01｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a2c190526246965a30e04aa7ac6dba0.jpg&q=75"></div>
+
+(澳門電台消息) 巴西南部聖卡塔琳娜州有養老院發生火災，至今造成 13人死亡，另有 8人受傷送院。
+
+事發於當地週五 (25日)晚，現場是貝盧港市 1間養老院，消防部門接報後趕赴現場，火勢已得到控制，但建築物部分區域仍存在危險，搜救行動和現場檢查持續開展。當局正調查起火原因。(曾雪菲 黃彩嬋)
+
+
+---
+### 英王聖誕文告籲科技發展勿忽視人性關懷
+
+*2026-12-26 10:36｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca48c1aa98cf80ec7fff33ad67520c01.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e06cd6552a890d3955fcb24decbfb94.jpg&q=75"></div>
+
+(澳門電台消息) 英王查理斯三世發表年度聖誕文告，提醒在科技急速發展之際，切勿忽視人與人之間的關懷與連結。
+
+查理斯三世首次在私人住所海格羅夫莊園錄製聖誕文告。他在講話中先回顧曾祖父喬治五世於 1932年發表的首個廣播聖誕文告，指出新科技正在急劇改變世界，帶來的利弊影響亦難以估量。查理斯三世強調機器無法取代人類對創造更美好未來的渴望特質，期望世界將真誠、善良與寬恕的價值觀作為邁向新一年的指引。
+
+查理斯三世當地週五 (25日)聯同王儲威廉、凱特王妃及他們的 3名子女到諾福克郡出席聖誕禮拜，期間為已故父母伊利沙伯二世及菲臘親王的青銅紀念像揭幕。王后卡米拉因感染季節性流感缺席，白金漢宮代她慰問同樣因病打亂節日計劃的家庭。(曾雪菲 黃彩嬋)
+
+
+---
 ### 金正恩偕妻女出席三池淵滑雪場竣工儀式
 
 *2026-12-26 10:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f4dd6adc9bc166e12e8a65963aa02985.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff4dd6adc9bc166e12e8a65963aa02985.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/77b91db90c7482e0e4608dbd3b780052.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77b91db90c7482e0e4608dbd3b780052.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7b568cc6e5df8a649d4407a101a2afe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb7b568cc6e5df8a649d4407a101a2afe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/67e78a57c072fd38777b043d596941b3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F67e78a57c072fd38777b043d596941b3.jpg&q=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩到三池淵市出席北胞胎山滑雪度假村竣工儀式，夫人李雪主及女兒金主愛隨行。
 
@@ -170,9 +264,9 @@
 
 *2026-12-26 08:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e13124e4599b6c8f59dbbacf78f4be6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e13124e4599b6c8f59dbbacf78f4be6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb22806b9a3603bcf9377060a3dbd369.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb22806b9a3603bcf9377060a3dbd369.jpg&q=75"></div>
 
 (澳門電台消息) 美國多個州份受冬季風暴侵襲，超過 15萬戶當地週五 (25日) 聖誕節停電，主要集中在東海岸，大批航班受影響。
 
@@ -186,7 +280,7 @@
 
 *2026-12-26 08:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d643836a9dcdf953a677c7d29cbcc3a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d643836a9dcdf953a677c7d29cbcc3a.jpg&q=75"></div>
 
 (澳門電台消息) 尼日利亞南部克羅斯河州大批民眾湧入物資派發場地，導致人踩人，至今 19人死亡，另有 12人受傷。
 
@@ -198,7 +292,7 @@
 
 *2026-12-26 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0573ce007d03a5ef50f485ede43d6d1f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0573ce007d03a5ef50f485ede43d6d1f.jpg&q=75"></div>
 
 (澳門電台消息) 伊拉克什葉派武裝組織“真主旅”承認向美軍駐科威特基地發動無人機襲擊，報復美軍近日從有關基地空襲伊拉克南部。
 
@@ -242,7 +336,7 @@
 
 *2026-12-26 07:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42db067d0e251bfb03f36db711933af5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42db067d0e251bfb03f36db711933af5.jpg&q=75"></div>
 
 (澳門電台消息) 蘇丹武裝部隊與準軍事組織快速支援部隊持續交火，雙方互相宣稱獲勝。
 
@@ -258,7 +352,7 @@
 
 *2026-12-26 06:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/26e13a22f8fe51a421ba69d1d7afc4a1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F26e13a22f8fe51a421ba69d1d7afc4a1.jpg&q=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京下令明年 (2027年) 徵召 28.6萬公民參軍服役，規模較今年的 26.1萬人增加近 1成。
 
@@ -272,7 +366,7 @@
 
 *2026-12-26 00:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57ac799438e30622e2d45093251fbb4b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57ac799438e30622e2d45093251fbb4b.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，聖誕節 (25日)全日有 13.9萬人次旅客入境，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸通關；出境旅客則有 13.2萬人次。
 
@@ -284,7 +378,7 @@
 
 *2026-12-25 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/992af43c6c281a4e4c8b8acf34b20c9b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F992af43c6c281a4e4c8b8acf34b20c9b.jpg&q=75"></div>
 
 (澳門電台消息) 法國巴黎近郊發生槍擊事件，造成 1人死亡，1人傷勢嚴重，已送院救治。警方稱，槍擊發生在 1個毒品交易點附近，正追查槍手去向。
 
@@ -338,7 +432,7 @@
 
 *2026-12-25 23:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/050d7eb0d52913c035b36afc482c26cf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F050d7eb0d52913c035b36afc482c26cf.jpg&q=75"></div>
 
 (澳門電台消息) 馬來西亞落實收緊未成年人使用社交平台的限制，宣布由明年元旦日 (2027年1月1日)起，禁止未滿 16歲人士在 4個社交及視頻平台註冊新帳戶。
 
@@ -370,9 +464,9 @@
 
 *2026-12-25 22:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f48aaaebcee731d2ed0d2f596418882.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f48aaaebcee731d2ed0d2f596418882.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3561effaf77e36a7ef46170a02e56a9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3561effaf77e36a7ef46170a02e56a9.jpg&q=75"></div>
 
 (澳門電台消息) 中緬泰聯合清剿緬甸妙瓦底地區電詐園區行動中，再拘捕 478名犯罪嫌疑人，江西和廣西公安機關近日將他們押解回國。
 
@@ -694,7 +788,7 @@
 
 *2026-12-25 18:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f2ee3b27d66d694802ae291f565162ed.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff2ee3b27d66d694802ae291f565162ed.jpg&q=75"></div>
 
 (澳門電台消息) 美國總統特朗普稱，將在未來幾週內決定是否對古巴採取軍事行動。在北京，外交部發言人郭嘉昆表示，美方應正視國際社會的呼聲，立即停止對古巴的武力威脅和任何形式的封鎖制裁。中方將繼續堅定支持古巴維護國家主權，反對外來干涉。
 
@@ -706,11 +800,11 @@
 
 *2026-12-25 18:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/962db10cb2f302bbdeb6e326fe08e480.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F962db10cb2f302bbdeb6e326fe08e480.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1da81c9144d40e4bd4a5d5bd7912f12b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1da81c9144d40e4bd4a5d5bd7912f12b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/49996dc5274d610e3eab37c1f412ca30.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F49996dc5274d610e3eab37c1f412ca30.jpg&q=75"></div>
 
 (澳門電台消息) “樂韻悠揚大三巴”音樂會在聖誕夜(25日)上演。由澳門樂團與本澳 2所學校組成合唱團隊，演出多首佳節樂曲。
 
@@ -722,9 +816,9 @@
 
 *2026-12-25 17:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/72c87e377a11d1aa507d1b497e8a78c7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F72c87e377a11d1aa507d1b497e8a78c7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed46be155e7a31c217a50fefea8b4d52.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed46be155e7a31c217a50fefea8b4d52.jpg&q=75"></div>
 
 (澳門電台消息) 氣象局進一步下調氣溫預測，預料週日(27日)最低溫將跌至 7℃。
 
@@ -1493,115 +1587,3 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 發起訴訟的荷蘭消費者聯盟對裁決表示歡迎，並批評Meta的智能眼鏡外型過於低調，錄影指示燈也不夠明顯，令旁觀者在毫不知情下更容易被偷拍。
 
 Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認為，雖然這項禁令目前只限於荷蘭，但已成為全球針對智能眼鏡最嚴厲的限制之一，預計將促使歐洲各國進一步收緊相關的隱私執法。
-
-
----
-### 寒潮冷空氣影響 內地8省份局地降溫料逾14℃
-
-*2026-12-24 23:47｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb2caacd3b2bcc7704994277b404d1cd.jpg&q=75"></div>
-
-(澳門電台消息) 中央氣象台繼續發布大風藍色預警和寒潮藍色預警。受寒潮冷空氣影響，內地中東部地區氣溫今日 (24日)晚上起將先後下降 6至8℃，華南中東部等地部分地區降溫 8至 10℃，上海、浙江東部等地降溫 10至 12℃，局地降溫可達 14℃以上，預料直至週日 (27日)早上，最低氣溫 0℃線將南壓至華南北部一帶。
-
-另外，農業農村部和中國氣象局聯合發布農業低溫寒凍害風險預警，建議有關地區做好設施農業、畜禽圈舍、水產養殖防寒保溫工作。(蔡宛凌 林智文)
-
-
----
-### 中國海警在黃岩島附近救4大馬船員
-
-*2026-12-24 23:20｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F778673a533332e009f6f910242f2e140.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe5fc738103b260de582ef6f5bbb85d22.jpg&q=75"></div>
-
-(澳門電台消息) 央視報道，中國海警局在黃岩島附近海域緊急救援4名馬來西亞籍船員，目前遇險船員身體狀態良好，已被轉移至萬山艦妥善安置，相關救援工作持續展開。
-
-報道指，中國海警局今日 (24日)早上 9時許接到馬來西亞海事執法局通報，1艘馬來西亞籍遊艇在中國黃岩島西北約 110海里處發生電力故障，請求中國海警協助搜救，隨後中國海警萬山艦迅速趕赴事發海域，海警執法員登船為遇險船員提供飲食保障和醫療檢查，並協助開展故障維修。(蔡宛凌 林智文)
-
-
----
-### 治安警揭新口岸非法旅館
-
-*2026-12-24 23:14｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F66f248202d72bebeced91c2fb4688fee.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38df8f7512ea4da1e1c1a0d5bcdafa41.jpg&q=75"></div>
-
-(澳門電台消息) 治安警在新口岸區揭發非法旅館，經旅遊局調查證實非法提供住宿，已即時查封。警方在涉事單位內截獲 5名內地男女，5人均稱透過不知名人士介紹入住，日租約 120至 350港元不等。
-
-治安警稱，今年 (2026年) 1至 11月打擊非法旅館的行動次數，較去年同期上升逾 1成，有 479次；今年局方單獨及聯同旅遊局查封的非法旅館增至 197間；總查封單位增至 215個。
-
-當局將持續保持執法力度，嚴厲打擊非法旅館，適逢歲末節假日，當局並呼籲旅客來澳應選擇持有合法牌照的住宿場所，切勿入住未經許可的非法住宿單位，以免自身權益及安全缺乏保障。(李惠珊 林智文)
-
-
----
-### 大三巴平安夜報佳音氣氛熱鬧
-
-*2026-12-24 23:06｜澳廣視 TDM（澳門廣播電視）*
-
-主教座堂在平安夜舉行子夜彌撒，而在大三巴牌坊也有報佳音活動，為市民及旅客送上祝福。
-
-聖嬰進場、唱誦詩歌。子夜彌撒於晚上9時半開始，在主教座堂舉行，由天主教澳門教區主教李斌生主持，現場氣氛莊嚴肅穆，大批信徒和市民到場參與，現場座無虛席。
-
-信眾廖小姐：“可以一起慶祝耶穌的誕生。很多，有時沒有位子坐，但是都很開心，一起慶祝，反而有更多人會更加熱鬧。”
-
-海南旅客李先生：“我們今年是第一次來，就是為了過聖誕節過來。氣氛就是人很多，然後氛圍也很好，也是比較有秩序的那種。”
-
-另外，在大三巴這裡亦舉辦了“歡樂佳音平安夜”晚會，為市民和旅客獻上聖詩合唱、樂隊演奏、舞蹈等，吸引市民和旅客欣賞。
-
-廣州旅客張先生：“這邊的話，確實宗教氛圍多一點，包括我之前也在，有一個天主教的唱詩班，我們也在那邊聽了很久。”
-
-北京旅客馮先生：“上次我們來了感受特別好，所以又重回故地遊一遍。去年正好也趕上晚會，所以今年還是感興趣，還是想過來看看。”
-
-市民陳先生：“今次第一次來，人流都算多，但動線安排都合理。”
-
-主辦方表示，活動持續舉辦34年，期望透過表演，為觀眾帶來祝福。
-
-
----
-### 主教座堂子夜彌撒滿座 教堂前遊人觀馬槽
-
-*2026-12-24 22:30｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fda7cbb7330fa5de5dff4559e5fe7850c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f3bd5c7a6765d329526ed575fc681f9.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbedeb35902f945f6c65a1e415162b167.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4bee49aea42a4f029610290caf3ca76f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdc7efb80eea5a51244db431e779d668a.jpg&q=75"></div>
-
-(澳門電台消息) 天主教澳門教區在平安夜舉行多場子夜彌撒，其中在主教座堂，粵語彌撒儀式由教區主教李斌生主持，現場座無虛席。
-
-首次參與子夜彌撒的教徒冼小朋友稱，今年 (2026年)選擇參與儀式迎接聖誕，感受節日的傳統意義，感覺心情緊張；海南旅客李先生表示，來澳旅遊過節並參與彌撒，體驗澳門的宗教氛圍；市民馬先生帶同小朋友到場，觀賞大堂前地的聖誕馬槽等，亦會向小朋友講解聖誕節的由來等。(譚偉浩 林智文)
-
-
----
-### 俄烏互相指摘對方違反節日停火
-
-*2026-12-24 22:03｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffdc9de3d3f22e550d077e179b472f995.jpg&q=75"></div>
-
-(澳門電台消息) 俄烏首階段節日停火生效不久，雙方互相指摘對方違規。
-
-烏克蘭總統澤連斯基表示，當地週四 (24日)午夜零時以來，尚未發現俄軍發動大規模襲擊，但前線部分地區記錄到俄方使用無人機投彈和輕武器射擊，並造成死傷。他又稱，美方已啟動停火監督溝通管道，烏方將向監督小組提交記錄到的違規情況，並要求美方與俄方溝通，確保停火全面落實。
-
-另一方面，俄羅斯國防部通報指出，俄軍同日午夜起按停火規定駐守戰線和陣地，但烏軍繼續對俄實施炮擊和無人機攻擊，至今共記錄 346宗烏方違規行為，期間烏方使用 337架無人機攻擊俄軍陣地，並實施 9次火炮和迫擊炮射擊。(蔡宛凌 林智文)
-
-
----
-### 平安夜至晚上9時12.1萬人次旅客入境
-
-*2026-12-24 21:23｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00934a76971310d0b427dcd74080ec3c.jpg&q=75"></div>
-
-(澳門電台消息) 今日 (24日)是平安夜，治安警公布，截至晚上 9時，有 12.1萬人次旅客入境，主要經關閘口岸、橫琴口岸和港珠澳大橋口岸通關，出境旅客則約 10.3萬人次。
-
-截至晚上 9時，本澳各口岸共錄得逾 62萬人次出入境，當中入境逾 31萬人次，出境則近 31萬人次。(李惠珊 林智文)

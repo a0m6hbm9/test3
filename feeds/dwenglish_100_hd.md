@@ -1,3 +1,13 @@
+### Ecuador floods and landslides kill at least 17
+
+*2026-12-26 03:09*
+
+Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.
+
+標籤：News
+
+
+---
 ### Sudan: Rival armies clash near Ethiopian border, both claim victory
 
 *2026-12-25 20:54*
@@ -185,16 +195,6 @@ Despite a Japanese city's appeal against a ruling which recognized overseas same
 A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.
 
 標籤：News
-
-
----
-### Why are Iran's top universities slipping in the rankings?
-
-*2026-12-24 12:47*
-
-The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future "on hold," its universities are falling behind.
-
-標籤：World
 
 
 ---

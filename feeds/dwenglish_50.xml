@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-25T20:54:00+00:00</updated>
+  <updated>2026-12-26T03:09:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ecuador floods and landslides kill at least 17</title>
+    <updated>2026-12-26T03:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.</summary>
+    <category term="News"/>
+    <published>2026-12-26T03:09:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf</id>
     <title>Sudan: Rival armies clash near Ethiopian border, both claim victory</title>
@@ -218,17 +229,6 @@
     <summary>A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.</summary>
     <category term="News"/>
     <published>2026-12-24T12:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf</id>
-    <title>Why are Iran's top universities slipping in the rankings?</title>
-    <updated>2026-12-24T12:47:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future "on hold," its universities are falling behind.
-</p>]]></content>
-    <link href="https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future "on hold," its universities are falling behind.</summary>
-    <category term="World"/>
-    <published>2026-12-24T12:47:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf</id>

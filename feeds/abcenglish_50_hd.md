@@ -1,3 +1,23 @@
+### Tributes for victims of Tasmania's worst recreational boating tragedy in decades
+
+*2026-12-26 04:13｜Ashleigh Barraclough*
+
+Tasmanians have come together to pay tribute to the five lives lost in a boating accident in the days leading up to Christmas.
+
+標籤：Marine Incidents、Regional Communities
+
+
+---
+### Pet sitters for dogs with special needs are in demand
+
+*2026-12-26 03:57｜Amanda Cranston*
+
+Sign language and pet first aid are just some of the skills required by people looking after dogs with special needs.
+
+標籤：Dogs、Carers
+
+
+---
 ### Firefighters praised for saving town on Christmas Day
 
 *2026-12-26 02:23｜Jarrod Lucas, Rachel Jennings, Andrew Chounding, and Kirsty Lichtenstein*
@@ -14,7 +34,7 @@ Authorities hail the efforts of fire crews in Western Australia's Great Southern
 
 Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.
 
-標籤：Sexual Activity、Pornography
+標籤：Sexual Activity、Pornography、Women's Health
 
 
 ---
@@ -88,7 +108,7 @@ Green Bay Packers linebacker Zaire Franklin says his family is receiving death t
 
 
 ---
-### 'They've got one target': Dogs sniffing out toxic toads in tropical north
+### Detection dogs sniff out public enemy number one on remote northern island
 
 *2026-12-25 23:35｜Matt Garrick*
 
@@ -108,11 +128,11 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Australia in trouble after lunch as Head falls short of half-century
+### Live: Frustration as light rain forces players off again with Aussies in hole
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
-Kyle Jamieson removes Travis Head as New Zealand tightens its grip in the second session on day one of the Boxing Day Test in Melbourne. Follow live.
+Kyle Jamieson removes Travis Head before the players are forced off for the second time on day one of the third Test in Melbourne. Follow live.
 
 標籤：Cricket、Sport
 
@@ -142,7 +162,7 @@ The names Lucy, Noah and Theodore have topped the charts as the most popular bab
 
 *2026-12-25 21:05｜Claudia Williams*
 
-In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternate bus routes in place.
+In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.
 
 標籤：Urban Development and Planning
 
@@ -188,7 +208,7 @@ Clarence Munyai, South Africa's national 200-metre record holder, has died at th
 
 
 ---
-### Retailers look to Boxing Day sales for $1.64 billion boost after tough year
+### Retailers look to Boxing Day sales for a boost after a tough year
 
 *2026-12-25 19:44｜Melissa Brown*
 
@@ -225,23 +245,3 @@ Adam Caporn made history by becoming the first Australian-born head coach in the
 New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.
 
 標籤：Sailing
-
-
----
-### Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman
-
-*2026-12-25 18:52｜Velvet Winter*
-
-The actor and filmmaker talks community theatre, Oscar bait and why The Debut wouldn't exist without its star, Julianne Moore.
-
-標籤：Movies、Arts, Culture and Entertainment、Theatre
-
-
----
-### Australia's housing crisis pushes would-be home owners overseas
-
-*2026-12-25 18:50｜April McLennan*
-
-Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.
-
-標籤：Rental Housing、Home、Housing Policy、Migration Policy、Cost of Living

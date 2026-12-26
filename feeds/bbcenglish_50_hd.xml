@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T02:03:46+00:00</updated>
+  <updated>2026-12-26T04:14:53+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
-    <title>Russia launches missile attack on Kyiv after Christmas ceasefire expires</title>
-    <updated>2026-12-26T02:03:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
+    <title>Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor</title>
+    <updated>2026-12-26T04:14:53+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.</summary>
-    <published>2026-12-26T02:03:46+00:00</published>
+    <summary>At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.</summary>
+    <published>2026-12-26T04:14:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m2201g30l7o</id>
@@ -51,24 +51,24 @@
     <published>2026-12-25T21:01:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o</id>
-    <title>Strictly Come Dancing crowns its Christmas champions</title>
-    <updated>2026-12-25T18:38:38+00:00</updated>
-    <content type="html"><![CDATA[<p>The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
+    <id>https://www.bbc.co.uk/news/videos/cklyyvr00yvpo</id>
+    <title>Rescuers search for survivors after deadly Ecuador landslides</title>
+    <updated>2026-12-26T03:50:18+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o"/>
-    <summary>The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.</summary>
-    <published>2026-12-25T18:38:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
+    <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
+    <published>2026-12-26T03:50:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqy778zkn448o</id>
-    <title>Wham's Last Christmas makes history as the 75th Christmas number one</title>
-    <updated>2026-12-25T15:19:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The festive classic tops the chart on the 10th anniversary of singer George Michael's death.
+    <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
+    <title>US storms leave thousands without power and travel disrupted on Christmas Day</title>
+    <updated>2026-12-25T21:15:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqy778zkn448o"/>
-    <summary>The festive classic tops the chart on the 10th anniversary of singer George Michael's death.</summary>
-    <published>2026-12-25T15:19:36+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
+    <summary>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.</summary>
+    <published>2026-12-25T21:15:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>
@@ -121,6 +121,16 @@
     <published>2026-12-26T00:00:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqe88n01xpn5o</id>
+    <title>The Papers: 'The King and AI' and 'Cancer waiting time target missed'</title>
+    <updated>2026-12-25T23:50:51+00:00</updated>
+    <content type="html"><![CDATA[<p>Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqe88n01xpn5o"/>
+    <summary>Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.</summary>
+    <published>2026-12-25T23:50:51+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
     <title>China warns of global economic chaos over US chip law</title>
     <updated>2026-12-25T14:01:20+00:00</updated>
@@ -131,14 +141,14 @@
     <published>2026-12-25T14:01:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqe88n01xpn5o</id>
-    <title>The Papers: 'The King and AI' and 'Cancer waiting time target missed'</title>
-    <updated>2026-12-25T23:50:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
+    <id>https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o</id>
+    <title>Strictly Come Dancing crowns its Christmas champions</title>
+    <updated>2026-12-25T18:38:38+00:00</updated>
+    <content type="html"><![CDATA[<p>The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqe88n01xpn5o"/>
-    <summary>Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.</summary>
-    <published>2026-12-25T23:50:51+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o"/>
+    <summary>The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.</summary>
+    <published>2026-12-25T18:38:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3rrr5gdreveo</id>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
     <summary>After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.</summary>
     <published>2026-12-25T19:24:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmjrr240nz4wo</id>
-    <title>Watch: The King's Christmas message in full</title>
-    <updated>2026-12-25T15:10:04+00:00</updated>
-    <content type="html"><![CDATA[<p>King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmjrr240nz4wo"/>
-    <summary>King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.</summary>
-    <published>2026-12-25T15:10:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwm22l418qnno</id>

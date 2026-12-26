@@ -1,3 +1,77 @@
+### 希腊流感冠病住院人数激增 医疗系统承压
+
+*2026-12-26 04:05｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
+
+（希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
+
+据希腊国家公共卫生组织的数据，本月14日至20日期间，因流感入院治疗的人数，从前一周的474人，增加到796人。
+
+同期，因冠病入院治疗的人数，也从393人增加至544人。
+
+此外，共有10人死于经实验室确诊的流感，另有23人死于冠病
+
+与此同时，24名流感患者被送入加护病房，另有4名冠病患者需要插管治疗。
+
+希腊国家公共卫生组织指出，受监测地区的污水样本中，甲型流感病毒和新冠病毒的含量，依然处于极高水平。
+
+
+---
+### 安华：严打公款流失 杜绝滥权裙带关系
+
+*2026-12-26 03:35｜Wee Sing Chia*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
+
+（浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
+
+他说，政府在打击资金流失问题上绝不妥协，即使相关行动可能引起相关各方的不满，也不会因此退让。
+
+他说，拯救国家免受资金流失的影响，必须成为政府的首要任务，因为利用政府、部门及机构的职权谋取个人财富的行为，绝不能继续被纵容。
+
+安华指出，这类行为包括将政府合同、工程项目及奖学金，授予不符合资格的家庭成员或因私人关系而获得优待的人士。
+
+“为了拯救国家免受资金流失的侵害，我们绝不能妥协，无论是政治领袖、专业人士还是行政人员，凡是受托承担公共责任的人士，若利用部门或机构职权，为自己谋取不应得的财富，因为他们是自己的子女或亲属，就将政府合约、工程项目及奖学金授予他们，这种行为必须彻底制止。”
+
+安华表示，所有人都应根据各自的资格与公平原则获得应有的机会，而不是凭借亲属关系或个人利益获得优待。
+
+另一方面，他指出，大马皇家警察、大马反贪污委员会及其他执法机构采取积极行动，已成功揭发更多犯罪活动及舞弊案件。
+
+他说，国家安全取决于政府能否专注于经济发展、保障人民福祉，尤其是低收入群体的利益，以及持续遏制资金流失问题。
+
+
+---
+### 国家元首谕令巫统部长留任 安华：维护政治经济稳定
+
+*2026-12-26 03:22｜Wee Sing Chia*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
+
+（浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
+
+他表示，该谕令体现了陛下的英明，充分考虑到政治稳定、经济管理以及人民福祉的重要性。
+
+他指出，国家元首所作出的明确谕令应获得正面回应，并强调，政治稳定是确保国家持续发展，以及维护经济稳定的重要基础。
+
+“对于国家元首苏丹依布拉欣陛下所作出的明确谕令，我们应当给予正面回应。陛下展现了英明的领导，充分考量国家对政治稳定、良好经济管理，以及社会福利与福祉的需求。”
+
+他说，有时候，政治领袖在权力争夺过程中，往往忽略了人民所面对的问题，而与许多政局动荡、经济局势不明朗的国家相比，马来西亚能够保持稳定，是非常重要的。
+
+另一方面，针对早前提交辞职信的部长及副部长去留问题，安华表示，相关决定将暂缓处理，以给予有关人士时间，在近期内最终确定各自的立场。
+
+安华指出，他尊重所有内阁成员的立场，包括来自巫统的部长，并强调，对于他们在政府任职期间的工作表现及合作关系，他并无任何不满。
+
+“陛下审阅后指出，除了目前合法受委的副首相职位，即由来自砂拉越、代表砂盟（GPS）的拿督斯里法迪拉担任之外，其余相关职位则悬空。”
+
+“我当然会遵从陛下的谕令。我希望政府能够保持稳固与团结，也希望所有人能够如常继续参与政府运作。”
+
+对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
+
+此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
+
+
+---
 ### 安华：仍获128名国会议员支持 无需解散国会
 
 *2026-12-25 09:06｜Mui Chin Tay*
@@ -47,6 +121,104 @@ PC IMAGE高级销售执行员郑嘉钜表示，这次的优惠比往年更多，
 这项促销活动从12月25号起至2027年1月3号，在全国所有参与活动的PC IMAGE分行同步举行，包括沙巴及西马。
 
 PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞节的12月举行。
+
+
+---
+### Anwar junjung titah Agong kekalkan menteri, persembahkan nasihat terima peletakan jawatan Ahmad Zahid
+
+*2026-12-25 09:54｜更新：2026-12-25 09:54｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-25T175405.302.jpg&q=75"></div>
+
+LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim mempersembahkan nasihat kepada Yang di-Pertuan Agong Sultan Ibrahim supaya menerima peletakan jawatan Datuk Seri Dr Ahmad Zahid Hamidi sebagai Timbalan Perdana Menteri selepas Ahmad Zahid sendiri mengemukakan surat melepaskan jawatan.
+
+Anwar berkata langkah itu diambil susulan tindakan Ahmad Zahid menyatakan tidak lagi mempunyai keyakinan terhadap kepimpinan Perdana Menteri selain menarik sokongan terhadap Kerajaan Perpaduan.
+
+Pada masa sama, Anwar menjunjung titah Seri Paduka Baginda agar barisan Menteri dan Timbalan Menteri dikekalkan dalam kerajaan serta menyeru semua pihak menyambut baik titah berkenaan.
+
+“Titah tegas Agong perlu disambut secara positif kerana kebijaksanaan Tuanku itu memikirkan keperluan politik stabil, ekonomi yang terurus dan kebajikan dan kemaslahatan rakyat diduga, itu yang penting,” katanya kepada pemberita selepas menunaikan solat Jumaat di Masjid A’ishah dekat sini, hari ini.
+
+Beliau berkata titah Yang di-Pertuan Agong itu adalah demi memelihara kestabilan dan keharmonian negara manakala beliau selaku Perdana Menteri mesti mempersembahkan nasihat kepada Seri Paduka Baginda.
+
+“Bila rakan-rakan kita merasakan tidak mahu bersama dan bila ini disahkan dengan surat (peletakan jawatan) mantan Timbalan Perdana Menteri Datuk Seri (Ahmad) Zahid, dia tidak ada kepercayaan, maka saya tidak ada pilihan tapi untuk menerima peletakan jawatan dia, yang lain-lain itu hanya menyusul kemudian.
+
+“Setelah meneliti, maka Tuanku menyatakan kedudukan Timbalan Perdana Menteri yang sah sekarang hanya satu iaitu Datuk Seri Fadillah Yusof dari Sarawak yang mewakili GPS, yang lain itu dikosongkan.
+
+“Tapi menteri-menteri, timbalan menteri, Tuanku telah titah supaya meneruskan jawatan. Itu sekadar titah tegas Tuanku, saya sekadar menyampaikan,” katanya.
+
+Semalam, Sultan Ibrahim bertitah agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal hingga tamat tempoh ditetapkan.
+
+Titah itu dibuat susulan perkenan Seri Paduka Baginda menerima senarai nama Menteri dan Timbalan Menteri daripada Perdana Menteri, yang menyatakan hasrat mereka untuk meletakkan jawatan dalam pentadbiran Kerajaan Persekutuan.
+
+Selain itu, Anwar berkata ruang masa turut diberikan kepada barisan Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) untuk membuat keputusan muktamad, sambil memaklumkan bahawa Menteri Sumber Asli dan Kelestarian Alam Datuk Seri Arthur Joseph Kurup menyatakan akan bersama kerajaan.
+
+Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kerajaan Perpaduan serta hilang kepercayaan terhadap Perdana Menteri.
+
+Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
+
+Dengan penarikan 30 kerusi daripada BN, Kerajaan MADANI masih mempunyai 126 kerusi, iaitu 14 kerusi melebihi majoriti mudah 112 kerusi. -TVS
+
+
+---
+### Anwar beri amaran tindakan lebih tegas terhadap penyelewengan, ketirisan
+
+*2026-12-25 09:58｜更新：2026-12-25 10:00｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
+
+LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim memberi amaran akan bertindak lebih tegas terhadap kegiatan penyelewengan, kebocoran dana awam dan penyalahgunaan kuasa oleh mana-mana pihak.
+
+Anwar yang juga Menteri Dalam Negeri berkata tindakan membanteras ketirisan tidak boleh dikompromi walaupun mungkin tidak disenangi pihak tertentu, khususnya mereka yang terkesan dengan tindakan penguatkuasaan undang-undang.
+
+Beliau berkata usaha menyelamatkan negara daripada ketirisan perlu menjadi keutamaan kerana amalan menggunakan kedudukan dalam kerajaan, jabatan dan agensi untuk mengumpul kekayaan peribadi tidak boleh terus dibiarkan.
+
+Katanya amalan itu termasuk pemberian kontrak, projek dan biasiswa kepada ahli keluarga atau individu yang tidak layak kerana mempunyai hubungan dengan pihak tertentu.
+
+“Yang tak layak, oleh kerana dia anak pinak kita, kita serahkan. Baik kontrak, baik projek, baik biasiswa. Ini mesti dan wajib dihentikan. Kita nak anak-anak kita semua bersaing dan beri ruang kepada mereka, berikan keadilan kepada mereka,” katanya selepas menunaikan solat Jumaat di Masjid A’ishah di sini, hari ini.
+
+Perdana Menteri berkata peluang sewajarnya diberikan kepada semua pihak berdasarkan kelayakan dan prinsip keadilan, bukannya hubungan kekeluargaan atau kepentingan peribadi.
+
+Dalam pada itu, beliau berkata tindakan agresif Polis Diraja Malaysia (PRDM), Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) dan agensi penguat kuasa lain telah berjaya membongkar lebih banyak kegiatan jenayah serta penyelewengan.
+
+“Sebab itu orang menyatakan nampak sekarang (pembongkaran kes) banyak. Ya kerana pihak PDRM, SPRM, agensi-agensi penguatkuasaan lebih tegas dan keras sekarang,” katanya.
+
+Anwar berkata keselamatan negara bergantung pada tumpuan terhadap pembangunan ekonomi, pembelaan nasib rakyat khususnya golongan berpendapatan rendah serta usaha membendung ketirisan. -TVS
+
+
+---
+### PM Anwar sambut baik titah Agong demi kestabilan politik, pentadbiran
+
+*2026-12-25 09:48｜更新：2026-12-25 10:20｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
+
+LANGKAWI, 25 Dis: Datuk Seri Anwar Ibrahim menyambut positif titah Yang di-Pertuan Agong, Sultan Ibrahim supaya semua Menteri dan Timbalan Menteri daripada UMNO kekal dalam pentadbiran Kerajaan Persekutuan.
+
+Perdana Menteri berkata, titah berkenaan memperlihatkan kebijaksanaan baginda dalam mengambil kira kepentingan kestabilan politik, pengurusan ekonomi dan kebajikan rakyat.
+
+“Kadangkala, pemimpin terlalu sibuk dengan perebutan kuasa sehingga mengabaikan permasalahan rakyat.
+
+“Kestabilan penting untuk menjaga negara, lebih-lebih lagi apabila kita melihat negara lain berdepan ketidaktentuan ekonomi dan keadaan politik yang tidak stabil,” katanya.
+
+Beliau berkata demikian ketika ditemui selepas menunaikan solat Jumaat di Masjid A’ishah, Kampung Sungai Menghulu, Padang Matsirat, di sini, hari ini.
+
+Mengulas kedudukan menteri dan timbalan menteri yang sebelum ini mengemukakan surat peletakan jawatan, Anwar berkata, keputusan berhubung perkara itu ditangguhkan bagi memberi ruang kepada pihak terbabit memuktamadkan pendirian masing-masing dalam tempoh beberapa hari lagi.
+
+Menurut Anwar, beliau menghormati pendirian semua anggota Kabinet termasuk daripada UMNO, selain tidak mempunyai sebarang masalah dengan prestasi dan kerjasama yang diberikan sepanjang mereka menganggotai pentadbiran kerajaan.
+
+“Seri Paduka Baginda sendiri mengambil peranan dengan memberikan nasihat. Oleh itu, saya telah mengutuskan semua surat peletakan jawatan berkenaan kepada Tuanku untuk pertimbangan.
+
+“Selepas meneliti perkara itu, Tuanku menitahkan bahawa hanya seorang Timbalan Perdana Menteri dikekalkan dalam jawatan, iaitu Datuk Amar Fadillah Yusof dari Sarawak yang mewakili Gabungan Parti Sarawak (GPS), manakala jawatan Timbalan Perdana Menteri yang satu lagi dikosongkan.
+
+“Saya tentunya akur kepada titah Tuanku. Saya mahu kerajaan ini terus mantap dan kukuh serta semua pihak dapat menjalankan tugas seperti biasa,” ujarnya.
+
+Sementara itu, Anwar memaklumkan, beberapa wakil rakyat, termasuk daripada UMNO dan Barisan Nasional (BN), telah menyatakan pendirian untuk terus menyokong kerajaan, antaranya Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Kurup.
+
+Semalam, Sultan Ibrahim menitahkan semua menteri dan timbalan menteri supaya kekal dalam pentadbiran Kerajaan Persekutuan bagi memastikan kestabilan politik dan kelangsungan pentadbiran sehingga tamat penggal.
+
+Sebelum ini, semua Menteri dan Timbalan Menteri daripada UMNO dilaporkan menyerahkan surat peletakan jawatan masing-masing kepada Perdana Menteri pada Rabu.
+
+Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susulan ketetapan Majlis Kerja Tertinggi (MKT) UMNO pada Isnin untuk menarik balik sokongan terhadap kerajaan pimpinan Anwar. – TVS
 
 
 ---
@@ -111,68 +283,6 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 安华周四通过脸书发文表示，他与夫人拿督斯里旺阿兹莎，向马来西亚全体基督徒致以圣诞节祝福。
 
 他也呼吁全民携手维护社会和谐与团结，确保每一位人民，无论来自何种背景，都能在和平的环境中生活，彼此尊重，并建立相互信任的关系。
-
-
----
-### Anwar junjung titah Agong kekalkan menteri, persembahkan nasihat terima peletakan jawatan Ahmad Zahid
-
-*2026-12-25 09:54｜更新：2026-12-25 09:54｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T175405.302.jpg?w=800&ssl=1&quality=75"></div>
-
-LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim mempersembahkan nasihat kepada Yang di-Pertuan Agong Sultan Ibrahim supaya menerima peletakan jawatan Datuk Seri Dr Ahmad Zahid Hamidi sebagai Timbalan Perdana Menteri selepas Ahmad Zahid sendiri mengemukakan surat melepaskan jawatan.
-
-Anwar berkata langkah itu diambil susulan tindakan Ahmad Zahid menyatakan tidak lagi mempunyai keyakinan terhadap kepimpinan Perdana Menteri selain menarik sokongan terhadap Kerajaan Perpaduan.
-
-Pada masa sama, Anwar menjunjung titah Seri Paduka Baginda agar barisan Menteri dan Timbalan Menteri dikekalkan dalam kerajaan serta menyeru semua pihak menyambut baik titah berkenaan.
-
-“Titah tegas Agong perlu disambut secara positif kerana kebijaksanaan Tuanku itu memikirkan keperluan politik stabil, ekonomi yang terurus dan kebajikan dan kemaslahatan rakyat diduga, itu yang penting,” katanya kepada pemberita selepas menunaikan solat Jumaat di Masjid A’ishah dekat sini, hari ini.
-
-Beliau berkata titah Yang di-Pertuan Agong itu adalah demi memelihara kestabilan dan keharmonian negara manakala beliau selaku Perdana Menteri mesti mempersembahkan nasihat kepada Seri Paduka Baginda.
-
-“Bila rakan-rakan kita merasakan tidak mahu bersama dan bila ini disahkan dengan surat (peletakan jawatan) mantan Timbalan Perdana Menteri Datuk Seri (Ahmad) Zahid, dia tidak ada kepercayaan, maka saya tidak ada pilihan tapi untuk menerima peletakan jawatan dia, yang lain-lain itu hanya menyusul kemudian.
-
-“Setelah meneliti, maka Tuanku menyatakan kedudukan Timbalan Perdana Menteri yang sah sekarang hanya satu iaitu Datuk Seri Fadillah Yusof dari Sarawak yang mewakili GPS, yang lain itu dikosongkan.
-
-“Tapi menteri-menteri, timbalan menteri, Tuanku telah titah supaya meneruskan jawatan. Itu sekadar titah tegas Tuanku, saya sekadar menyampaikan,” katanya.
-
-Semalam, Sultan Ibrahim bertitah agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal hingga tamat tempoh ditetapkan.
-
-Titah itu dibuat susulan perkenan Seri Paduka Baginda menerima senarai nama Menteri dan Timbalan Menteri daripada Perdana Menteri, yang menyatakan hasrat mereka untuk meletakkan jawatan dalam pentadbiran Kerajaan Persekutuan.
-
-Selain itu, Anwar berkata ruang masa turut diberikan kepada barisan Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) untuk membuat keputusan muktamad, sambil memaklumkan bahawa Menteri Sumber Asli dan Kelestarian Alam Datuk Seri Arthur Joseph Kurup menyatakan akan bersama kerajaan.
-
-Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kerajaan Perpaduan serta hilang kepercayaan terhadap Perdana Menteri.
-
-Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
-
-Dengan penarikan 30 kerusi daripada BN, Kerajaan MADANI masih mempunyai 126 kerusi, iaitu 14 kerusi melebihi majoriti mudah 112 kerusi. -TVS
-
-
----
-### Anwar beri amaran tindakan lebih tegas terhadap penyelewengan, ketirisan
-
-*2026-12-25 09:58｜更新：2026-12-25 10:00｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
-
-LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim memberi amaran akan bertindak lebih tegas terhadap kegiatan penyelewengan, kebocoran dana awam dan penyalahgunaan kuasa oleh mana-mana pihak.
-
-Anwar yang juga Menteri Dalam Negeri berkata tindakan membanteras ketirisan tidak boleh dikompromi walaupun mungkin tidak disenangi pihak tertentu, khususnya mereka yang terkesan dengan tindakan penguatkuasaan undang-undang.
-
-Beliau berkata usaha menyelamatkan negara daripada ketirisan perlu menjadi keutamaan kerana amalan menggunakan kedudukan dalam kerajaan, jabatan dan agensi untuk mengumpul kekayaan peribadi tidak boleh terus dibiarkan.
-
-Katanya amalan itu termasuk pemberian kontrak, projek dan biasiswa kepada ahli keluarga atau individu yang tidak layak kerana mempunyai hubungan dengan pihak tertentu.
-
-“Yang tak layak, oleh kerana dia anak pinak kita, kita serahkan. Baik kontrak, baik projek, baik biasiswa. Ini mesti dan wajib dihentikan. Kita nak anak-anak kita semua bersaing dan beri ruang kepada mereka, berikan keadilan kepada mereka,” katanya selepas menunaikan solat Jumaat di Masjid A’ishah di sini, hari ini.
-
-Perdana Menteri berkata peluang sewajarnya diberikan kepada semua pihak berdasarkan kelayakan dan prinsip keadilan, bukannya hubungan kekeluargaan atau kepentingan peribadi.
-
-Dalam pada itu, beliau berkata tindakan agresif Polis Diraja Malaysia (PRDM), Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) dan agensi penguat kuasa lain telah berjaya membongkar lebih banyak kegiatan jenayah serta penyelewengan.
-
-“Sebab itu orang menyatakan nampak sekarang (pembongkaran kes) banyak. Ya kerana pihak PDRM, SPRM, agensi-agensi penguatkuasaan lebih tegas dan keras sekarang,” katanya.
-
-Anwar berkata keselamatan negara bergantung pada tumpuan terhadap pembangunan ekonomi, pembelaan nasib rakyat khususnya golongan berpendapatan rendah serta usaha membendung ketirisan. -TVS
 
 
 ---
@@ -383,69 +493,3 @@ Anwar berkata keselamatan negara bergantung pada tumpuan terhadap pembangunan ek
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
-
-
----
-### 砂元首：砂民须掌握科技 创自主经济价值
-
-*2026-12-24 10:31｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg&q=75"></div>
-
-（古晋24日讯）砂元首敦旺朱乃迪促请砂人民积极提升科技能力，掌握专业技能，并拥有自主知识产权，确保科技发展所创造的经济价值，不再由他人掌控。
-
-他说，过度依赖外国科技，可能削弱砂拉越的自主发展能力，限制砂掌握未来发展方向的主动权。
-
-“我希望看到砂子民不仅成为他人研发科技的使用者，更能成为科技创造者、开发者、拥有者及引领者。我们不应仅满足于具备使用科技的能力，而科技知识产权的创造，及由此产生的大部分经济价值，却被他方所掌控。”
-
-他指出，砂仍须继续与国际社会合作，但同时必须建立自身的专业技术与能力，以增强砂竞争力、经济韧性及科技自主权。
-
-因此，他鼓励砂子民积极探索人工智能（AI）、数据科学、网络安全、半导体、机器人技术、生物科技及清洁能源技术等领域。
-
-有鉴于此，他欢迎砂政府推行的免费高等教育计划，并形容这是一项培育未来人才的战略性投资。
-
-他希望砂子民善用这项计划，确保没有人因为经济压力，而在教育发展的道路上掉队。
-
-
----
-### 南市捐赠五台链锯 助力消拯应急救援
-
-*2026-12-24 09:17｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg&q=75"></div>
-
-（古晋24日讯）古晋南市市政局捐赠5台链锯予砂消拯局，以加强消拯人员处理市区树木倒塌事故及清除危险树枝的能力，进一步保障民众安全。
-
-古晋南市市长拿督黄鸿圣指出，这项捐赠是双方持续合作的一环，旨在提升应对紧急事故效率，确保民众生命与财产安全获得更好保障。
-
-“暴雨和强风来袭时，树木或粗大树枝可能突然倒下，不仅会阻碍道路通行、损坏车辆及财物，甚至可能危及行人和附近居民的安全。在障碍物尚未清除之前，道路交通可能受到影响，民众也可能无法安全通行。”
-
-黄鸿圣今日在古晋南市市政局举行的链锯移交仪式上致词时，如是表示。
-
-他也呼吁有意捐赠的民众，考虑为消拯单位提供援助。他指出，链锯等设备是消拯人员执行任务的重要工具，有助于提升应急处理及救援工作效率。
-
-另一方面，黄鸿圣透露，古晋南市市政局计划聘请专家，对辖区内的树木展开全面检查，相关工作预计于明年启动。
-
-他指出，尤其是成熟树木，单凭肉眼观察往往难以全面掌握其健康状况，因此有必要借助专业技术进行检查与评估。
-
-
----
-### 苏海里遭停职 总警长：非惩罚
-
-*2026-12-24 09:04｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KPN-KENYATAAN.jpg&q=75"></div>
-
-（吉隆坡24日讯）针对马来西亚边境管制与保护机构（AKPS）前总监拿督斯里莫哈末苏海里所发出的停职令，并不属于惩罚，也不代表已裁定他涉及任何罪行。全国总警长丹斯里莫哈末卡立解释，这项行动属于公务纪律管理程序中的行政措施。
-
-莫哈末卡立指出，有关停职令自2026年12月7日起生效，并由全国总警长以纪律当局的身份，根据《1967年警察法令》（第344号法令）第78（1）条文发出。
-
-他说，大马皇家警察始终确保警队成员的所有公务及纪律事务，均依据现行法律条文与规章处理，不论涉及者的职级或职位高低，一律依法办事。 同时，他强调，警方尊重目前正在法庭进行的司法程序。
-
-这项声明是在媒体于周三报道苏海里遭发出停职令后作出的回应。
-
-今年10月21日，苏海里在雪邦推事庭面控时，对两项蓄意致伤罪名表示不认罪。有关案件涉及他于9月28日在吉隆坡国际机场第一航站楼导致两名警员受伤。
-
-两项控状皆援引《刑事法典》第323条文。一旦罪名成立，可被判处最高一年监禁，或罚款不超过2000令吉，或两者兼施。
-
-周三，法庭择定明年1月21日再次过堂，同时审理苏海里申请获取相关文件以准备辩护的事宜。
