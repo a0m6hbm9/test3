@@ -26,7 +26,7 @@
 
 *2025-11-13*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.undp.org%2Fsites%2Fg%2Ffiles%2Fzskgke326%2Ffiles%2F2025-11%2F13071763043079-pic.jpg%3Fitok%3DtPj_5Nat&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.undp.org/sites/g/files/zskgke326/files/2025-11/13071763043079-pic.jpg?w=800&ssl=1&quality=75"></div>
 
 联合国开发计划署（UNDP）今日在京举办招待会， 庆祝联合国开发计划署成立60周年，并纪念其在华开展合作46年的历程 。活动汇聚了来自各级政府、学术界、私营部门、联合国系统、国际社会及媒体的长期合作伙伴。 各方嘉宾共同回顾双方携手取得的丰硕成果，并重申将继续深化合作、携手推动可持续发展的坚定承诺。
 

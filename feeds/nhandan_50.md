@@ -28,7 +28,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 *2026-12-26 14:51｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlgWiLoIJM27_VyCpizF8bVWQyF7WnEKJQQYQ78rOxZBJwihhy9yTk_r-y54mM5vhzPS4-ZFw9ZWhYjd6SfKSqMA/vnanet-potal-an-giang-thu-hoach-dat-gan-595000-tan-thuy-san.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlgWiLoIJM27_VyCpizF8bVWQyF7WnEKJQQYQ78rOxZBJwihhy9yTk_r-y54mM5vhzPS4-ZFw9ZWhYjd6SfKSqMA/vnanet-potal-an-giang-thu-hoach-dat-gan-595000-tan-thuy-san.jpg.webp"></div>
 
 为落实越共第十四届中央委员会关于将越南建设成为海洋强国的第20号决议（20-NQ/TW），安江省提出到2030年发展成为全国重要的海洋经济中心，推动海洋经济产业朝着现代化、绿色化和智能化方向发展，以数字化转型为动力、以环境保护为基础，并以提高沿海和海岛地区居民生活水平为目标。
 
@@ -126,7 +126,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp"></div>
 
 这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
 
@@ -522,30 +522,6 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 
 ---
-### 越共中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
-
-*2026-12-23 21:40｜更新：2026-12-23 22:24｜Nhan Dan Online*
-
-越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-就两国形势与合作方向交换意见时，郑文决同志高度评价越中关系取得的积极发展；强调需继续巩固社会基础，增进两国人民特别是青年一代的相互了解与友好情谊。在数字媒体和社交媒体影响力日益深远的背景下，思想与宣传工作机构需创新传播内容与方式，主动弘扬两国关系的美好价值，为减少虚假信息的影响作出贡献。
-
-郑文决同志建议广东省委宣传部加强理论交流，分享实践经验；协调开展面向青年一代的传统友好教育；推动新闻、媒体、出版、电影和文化领域合作。特别是双方需研究并协调推出关于越中友好关系的媒体产品，合作宣传推广2027 APEC越南年，其中包括“从深圳到富国”APEC媒体传播合作计划。
-
-胡劲军同志高度评价越共中央宣教部部长郑文决的交流意见和合作建议，认为这些都是切实可行的内容，为今后一段时期的落实工作指明了诸多方向，特别是广东省与越南在宣传、新闻和媒体领域的合作。在自身工作岗位上，胡劲军同志将推动与越南在新闻、文化和纪录片等领域的交流与合作。
-
-胡劲军同志指出，深圳APEC会议结束不到一个月，已有多批越南工作代表团前往深圳学习、交流经验并就具体问题开展对接合作。胡劲军同志强调，广东愿提供支持、分享经验，为协助越南成功举办2027年APEC会议作出贡献。
-
-胡劲军同志对越南整体经济特别是河内市的活力，以及越南青年一代在国家革新与发展事业中展现出的热情、创新与干劲表示印象深刻，并希望两国媒体机构在两党、两国高层领导的引领和定向下，继续发挥作用，为深化新时期友好合作关系作出切实贡献。
-
-此前，12月22日，胡劲军同志一行造访了越南通讯社，并与越通社社长武越庄共同启动了“从深圳到富国”APEC媒体传播合作计划。（完）
-
-標籤：中央宣教部部长、郑文决、中国广东省委、胡劲军、'中央宣教部部长、胡劲军'
-
-
----
 ### 河内圣诞氛围洋溢【组图】
 
 *2026-12-24 11:33｜更新：2026-12-24 12:21｜Nhan Dan Online*
@@ -601,6 +577,30 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 咖啡馆的装饰别具特色，引人注目。
 
 標籤：圣诞节、河内大教堂、河内市民、游客、观光拍照、'圣诞节、观光拍照'
+
+
+---
+### 越共中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
+
+*2026-12-23 21:40｜更新：2026-12-23 22:24｜Nhan Dan Online*
+
+越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+就两国形势与合作方向交换意见时，郑文决同志高度评价越中关系取得的积极发展；强调需继续巩固社会基础，增进两国人民特别是青年一代的相互了解与友好情谊。在数字媒体和社交媒体影响力日益深远的背景下，思想与宣传工作机构需创新传播内容与方式，主动弘扬两国关系的美好价值，为减少虚假信息的影响作出贡献。
+
+郑文决同志建议广东省委宣传部加强理论交流，分享实践经验；协调开展面向青年一代的传统友好教育；推动新闻、媒体、出版、电影和文化领域合作。特别是双方需研究并协调推出关于越中友好关系的媒体产品，合作宣传推广2027 APEC越南年，其中包括“从深圳到富国”APEC媒体传播合作计划。
+
+胡劲军同志高度评价越共中央宣教部部长郑文决的交流意见和合作建议，认为这些都是切实可行的内容，为今后一段时期的落实工作指明了诸多方向，特别是广东省与越南在宣传、新闻和媒体领域的合作。在自身工作岗位上，胡劲军同志将推动与越南在新闻、文化和纪录片等领域的交流与合作。
+
+胡劲军同志指出，深圳APEC会议结束不到一个月，已有多批越南工作代表团前往深圳学习、交流经验并就具体问题开展对接合作。胡劲军同志强调，广东愿提供支持、分享经验，为协助越南成功举办2027年APEC会议作出贡献。
+
+胡劲军同志对越南整体经济特别是河内市的活力，以及越南青年一代在国家革新与发展事业中展现出的热情、创新与干劲表示印象深刻，并希望两国媒体机构在两党、两国高层领导的引领和定向下，继续发挥作用，为深化新时期友好合作关系作出切实贡献。
+
+此前，12月22日，胡劲军同志一行造访了越南通讯社，并与越通社社长武越庄共同启动了“从深圳到富国”APEC媒体传播合作计划。（完）
+
+標籤：中央宣教部部长、郑文决、中国广东省委、胡劲军、'中央宣教部部长、胡劲军'
 
 
 ---

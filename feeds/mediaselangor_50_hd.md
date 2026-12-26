@@ -1,3 +1,129 @@
+### Amcorp Mall跳蚤市场 复古商品与手工艺品寻宝好去处
+
+*2026-12-26 11:00｜Nurdini Rosliza*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0ee73366ffad9bacab7a47f8d19ceada.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Amcorp Mall跳蚤市场 复古商品与手工艺品寻宝好去处</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/aeb3138e4458214957737d99167d2b4b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f4c5e5f98dc9b62417ea43f70a713c0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+（八打灵再也26日讯）复古商品、手工艺品及玩具收藏品，成为八打灵再也的Amcorp Mall持续吸引人潮的特色，让喜爱寻找独特商品的民众多了一个寻宝好去处。
+
+除了提供其他购物中心较难找到的商品，这里也为小型商家提供销售平台，让他们直接向顾客展示及推广创意作品。
+
+47岁的梅丽莎依萱说，Amcorp Mall的摊位租金相较其他购物中心更为实惠，因此成为她经营生意的首选。
+
+她经营的摊位主要售卖儿童及家庭用品，而购物中心内也有各类餐饮摊位，为顾客提供便利。
+
+她昨日接受《雪兰莪媒体》访问时说：“我售卖的商品主要面向儿童及家庭。这里也有很多美食摊位，因此顾客购物后也很容易找到食物。”
+
+46岁的杰希黄（译音，Jess Ng）则通过Amcorp Mall将制作手提包的兴趣发展成生意，并逐渐累积一批固定顾客。
+
+她指出，除了有顾客重复购买，也有人按照个人喜好及设计要求向她订制手提包。
+
+“很多顾客会再次光顾，有些甚至会按照自己的设计要求订制。有时候，也有来自其他国家的人到我的摊位逛逛。”
+
+Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人共度休闲时光。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/655f27c6823b1e4d5b98ca2d831e836e.jpg?w=1200&ssl=1&quality=75"></div>
+
+26岁的丹尼斯依扎说，他从小便跟随家人到访该购物中心，尤其喜欢这里丰富的复古商品及玩具选择。
+
+“如果想找复古商品或玩具，这里有很多选择。此外，也有钟表维修店，以及价格吸引人的商品。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/05b1248ea07f7e2f416c581cdf29c70d.jpg?w=1200&ssl=1&quality=75"></div>
+
+68岁的简林（译音，Jane Lim）则喜欢带孙子到Amcorp Mall寻找玩具，并认为这里适合家庭前来游逛。
+
+“我会带孙子来这里买玩具，这个地方很适合一家大小前来。”
+
+自1998年推出以来，Amcorp Mall跳蚤市场持续成为该购物中心的主要特色之一，尤其吸引古董、复古商品及独特收藏品爱好者。
+
+標籤：Amcorp Mall、跳蚤市场、购物中心
+
+
+---
+### 警吁家长关注孩子上网活动 儿童网络性剥削施害者或是熟人
+
+*2026-12-26 10:27｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a07e197af06e9300fbb590f0f6938e05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>警吁家长关注孩子上网活动 儿童网络性剥削施害者或是熟人</em></p>
+
+（莎阿南26日讯）儿童网络性剥削案件的施害者，可能是孩子认识甚至信任的人士，家长受促提高警惕，密切关注孩子的网络活动，避免孩子成为不法分子的目标。
+
+马来西亚皇家警察（PDRM）通过官方社交媒体发文提醒，儿童网络性剥削的施害者不一定是陌生人，也可能是孩子熟悉及信任的人士，并利用孩子的信任加以操控，以达到个人目的。
+
+警方指出，家长应时刻留意孩子在网络世界的活动，同时建立开放及良好的亲子沟通关系，让孩子愿意主动分享上网经历。
+
+此外，家长也应教导孩子提高警觉，一旦在网络上遇到可疑情况，应勇敢向家长或可信赖的成年人反映。
+
+警方呼吁家长加强防范意识，及早采取预防措施，保护孩子免受网络性剥削伤害，切勿等到事情发生后才采取行动。
+
+標籤：性剥削、皇家警察、网络危害、儿童
+
+
+---
+### 雪苏丹明年度完假后 揭新大臣人选
+
+*2026-12-26 09:50｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/3d3b7d75e0908babe6a6942223babb1e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪苏丹明年度完假后 揭新大臣人选</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/53390736efa7dcf343241238852a209b.png?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南26日讯）雪兰莪新任州务大臣人选，将在雪州苏丹沙拉夫丁殿下于明年1月2日结束度假后才能揭晓。
+
+雪州苏丹机要秘书拿督莫哈末慕尼尔说，有鉴于此，民众受促勿对这项任命作出任何揣测，或散播可能引起混淆的传言。
+
+他今天发文告说，各方应给予充分空间，以确保新任州务大臣的委任程序有序进行，同时也须考虑到适逢年终假期，大部分公务员也正在休假。
+
+“雪州苏丹殿下将在度假归来后，考虑并决定殿下认为合适的人选，并御准委任为新任雪州务大臣。
+
+“这符合1959年雪州宪法所赋予殿下委任州务大臣的特权。”
+
+莫哈末慕尼尔说，殿下目前正在雪州以外的地方度假，假期从本月23日至2027年1月2日。
+
+原任雪州大臣拿督斯里阿米鲁丁已于本月22日，在国家王宫国家元首苏丹依布拉欣陛下面前宣誓就任首相署部长。
+
+標籤：雪州大臣、雪州苏丹、阿米鲁丁
+
+
+---
+### 雪隆布及多州有雷雨至今晚9时
+
+*2026-12-26 09:45｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/d5a8bc8cd33a8a3fea09e7efcbf454c3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪隆布及多州有雷雨至今晚9时</em></p>
+
+（莎阿南26日讯）马来西亚气象局发布雷雨警报，全国多个州属及直辖区预计出现雷雨、豪雨及强风天气，其中雪兰莪州7个县、吉隆坡及布城均受影响，警报持续至今晚9时。
+
+根据气象局今日在官方脸书发布的雷雨警报，雪州受影响地区包括乌鲁冷岳、雪邦、瓜拉冷岳、八打灵、巴生、鹅唛及瓜拉雪兰莪。
+
+吉打： 居林、万拉峇鲁、华玲及瓜拉姆达。
+
+霹雳： 上霹雳、司南马、江沙、拉律马登、吉辇、近打、金宝、中霹雳、曼绒及下霹雳。
+
+吉兰丹： 日里、丹那美拉、瓜拉吉赖及话望生。
+
+彭亨： 而连突、马兰、淡马鲁、文冬、劳勿、立卑、百乐及金马仑高原。
+
+森美兰： 芙蓉、仁保、日叻务、瓜拉庇劳及淡边。
+
+砂拉越： 民都鲁省的实包勿及达岛、加帛省的加帛及桑、斯里阿曼、木中省的布沙及木中，以及三马拉汉、西连和古晋。
+
+<div align="center"><img src="https://scontent.fkul22-2.fna.fbcdn.net/v/t39.99422-6/981174272_29866351412984363_8359816481140072733_n.png?stp=dst-jpg_tt6&cstp=mx1100x740&ctp=s1100x740&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEloNaybN_aPQDNxjyKIrqNEux62YbSAD4S7HrZhtIAPtB3OmmsHTG9E_1cv7bJBJw&_nc_ohc=NnIKlVQzDL0Q7kNvwEv4Lrw&_nc_oc=Adr8X9E7BmGtnD322HU0RzHHId3nX065lMqcoXNtjEhyKj5mpBv8aZpJE_VSVjCi_OD4gXbjLfX8CsnlmX2DPjTA&_nc_zt=14&_nc_ht=scontent.fkul22-2.fna&_nc_gid=BpeKLBwmuGyNZ6cjMtfzqQ&_nc_ss=7b3a8&oh=00_AQVhpHz_2gSXA2De_pQ9i6waIwMeVnmFJaZiSqR0Idgcbg&oe=6B357731"></div><p align="center"><em>可能是包含下列内容的插图：地图和文字</em></p>
+
+气象局指出，当气象监测显示雷雨即将发生，或预计持续超过一小时，且降雨强度超过每小时20毫米时，当局便会发出雷雨警报。
+
+雷雨警报属于短期天气预警，每次发布的有效期限不超过6小时。
+
+当局提醒民众留意最新天气变化，尤其是在雷雨及强风期间提高警惕，避免前往容易发生闪电水灾及积水的地区。
+
+標籤：气象局
+
+
+---
 ### 六旬老翁失踪两天后毙命湖中
 
 *2026-12-26 09:26｜雪兰莪媒体团队*
@@ -692,99 +818,13 @@
 
 
 ---
-### 日本政府网站疑遭入侵 约30万人个资恐外泄
-
-*2026-12-26 02:18｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/968408acc5b50300c17316dbdac664cd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本政府网站疑遭入侵 约30万人个资恐外泄</em></p>
-
-（东京26日讯）日本政府一项电子申请系统遭入侵，约9000人的个人识别号码（My Number）及约30万人的个人资料可能外泄，另有约1万1000人的银行户头号码也可能受到影响。
-
-《共同社》引述日本数码厅周五发布的消息指出，目前尚未接获任何因个人资料遭滥用而蒙受损失的报告。
-
-日本数码厅表示，当局于周六发现，持有My Number卡的民众所使用的电子申请系统Mynaportal遭未经授权访问。
-
-当局随后于同日限制该系统与外部系统之间的通讯，以调查入侵事件的影响，包括是否发生资料外泄。
-
-为谨慎起见，当局暂时停止有关系统运作，导致部分服务无法使用，其中包括申报地址变更的申请服务。
-
-標籤：个资、日本、骇客、网络威胁
-
-
----
-### 灵市厅生态资源回收广场扬威国际　首尔发明展夺金奖及3项殊荣
-
-*2026-12-26 02:04｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11c567594ae2878627b66442930b66dc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>灵市厅生态资源回收广场扬威国际 首尔发明展夺金奖及3项殊荣</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/554e813f881f7a44b53e5685808814cd.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f1528523f56fb687ecaa8b672cc03e2e.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b35a07ecb26cc91144c6dc1a0c54ed6b.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/507f9c8a8e56799e10a897ee80701faf.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南26日讯）八打灵再也市政厅（MBPJ）凭借灵市生态资源回收广场（PJ Eco Recycling Plaza）创新项目，在韩国举行的2026年首尔国际发明展（SIIF 2026）中荣获金奖及另外3项荣誉，扬威国际。
-
-八打灵再也市政厅发文告指出，获奖项目主要展示生态资源回收广场如何通过社区参与，推动环境永续发展及提升资源回收管理水平。
-
-有关创新项目由市政厅固体废料管理及卫生组旗下的创新与创意小组（KIK）“Green Troopers”研发。
-
-小组成员包括娜再都艾妮、赛莫哈末、诺艾莎、莫哈末纳兹米、莫哈末阿兹马及莫哈末法迪里。
-
-文告指出，2026年首尔国际发明展于本月2日至5日在韩国首尔举行，共汇集来自13个国家的535项创新项目。
-
-这项国际展览也为八打灵再也市政厅提供平台，向国际社会展示地方政府在资源回收管理方面的最佳实践经验。
-
-展览期间，马来西亚驻韩国大使拿督莫哈末占鲁尼卡立也莅临八打灵再也市政厅展位参观。
-
-此外，市政厅企业传讯总监哈妮莎阿都哈密也与创新秘书处团队一同参与展览。
-
-市政厅表示，此次获奖不仅是对创新项目的肯定，也反映市政厅通过推广创新文化及鼓励社区参与，持续推动环境永续发展议程的决心。
-
-標籤：MBPJ、韩国、八打灵再也生态资源回收广场
-
-
----
-### 失踪4天卧尸车后座　23岁男子疑自行进入轿车
-
-*2026-12-26 01:43｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F420d949456963ebc4cf0cad59000cc21.webp&q=75"></div><p align="center"><em>失踪4天卧尸车后座 23岁男子疑自行进入轿车</em></p>
-
-（莎阿南26日讯）一名失踪4天的23岁男子，昨日在吉打州居林鲁乃迪南花园（Taman Tiram）一辆停放在住家前的轿车，发现卧尸后座，警方初步调查未发现任何刑事成分。
-
-死者遗体于昨日上午约10时40分，在一辆停放于住家前的宝腾Iswara轿车内被发现，当时死者躺卧在后座。
-
-据《Kosmo! Online》报道，居林警区主任三苏警监昨日发文告指出，警方接获公众投报后赶往现场检查，证实车内男子已身亡。
-
-他说，警方调查发现，死者的姐姐早于本月21日报案，指弟弟失踪。姐姐也根据死者失踪前所穿的衣服及身体特征，初步确认死者身份。
-
-他指出，初步调查显示，死者自出生以来便患有癫痫及语言障碍，并定期前往居林医院接受治疗。
-
-根据家属口供，死者生前与母亲及另外3名兄弟姐妹同住，过去曾多次自行进入停放在路旁的车辆。
-
-“调查发现，涉事轿车属于一名车主所有，对方表示最后一次使用该车是在今年9月，之后便一直将车停放在住家前，后车门也没有上锁。”
-
-他说，警方在现场展开初步调查后，并未发现任何刑事成分。
-
-死者遗体已被送往亚罗士打苏丹娜峇希雅医院法医部进行解剖，以确定真正死因。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Ffd4518161acf7fd38690d2ee09ebb995.jpg&q=75"></div><p align="center"><em>少年医院治疗期间身亡 母疑医护疏忽给药报警</em></p>
-
-標籤：居林警区、癫痫、轿车、死亡
-
-
----
 ### 分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景
 
 *2026-12-26 03:00｜Sheeda Fathil*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/11/08ada5f6d79bbf7bc6af26b7200788c2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F11%2F08ada5f6d79bbf7bc6af26b7200788c2.jpg&q=75"></div><p align="center"><em>分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/79eb13e2f4a7b7ae261b44397d8bbf73.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F79eb13e2f4a7b7ae261b44397d8bbf73.jpg&q=75"></div>
 
 （莎阿南26日讯）政治分析员拿督西瓦慕鲁甘认为，雪兰莪州务大臣的更迭过程，将成为考验人民公正党内部团结的重要关卡。
 
@@ -794,7 +834,7 @@
 
 他是针对雪州领导层权力交接的最新进展，发表评论时说：“（公正党）必须考虑各成员党之间的共识。更重要的是，有关人选必须能获得雪州立法议会多数议员的支持，并确保州政府行政稳定。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f730480ae31373925aaeac67ece65044.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff730480ae31373925aaeac67ece65044.jpg&q=75"></div>
 
 此外，西瓦慕鲁甘说，这次的权力交接，也将考验希盟与巫统在雪州的合作关系，包括双方是否继续维持合作，或在选举来临前重新评估彼此的政治共识。
 
@@ -818,7 +858,7 @@
 
 *2026-12-26 01:55｜Suhaila Shahrul Annuar*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3d0b01c1f9f9a4bc6bb368ad7aedf1bb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>斥资25万提升步行及脚车道 方便SS14及SS15居民往返轻快铁站</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3d0b01c1f9f9a4bc6bb368ad7aedf1bb.jpg&q=75"></div><p align="center"><em>斥资25万提升步行及脚车道 方便SS14及SS15居民往返轻快铁站</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4ec8b4b3a2a28c050bd9b1ba6425980.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -852,15 +892,15 @@
 
 *2026-12-26 01:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bd922b7596d7153423890a5f7c5430f0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>峇都知甲5所学校 获拨8.5万教育援助</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbd922b7596d7153423890a5f7c5430f0.jpg&q=75"></div><p align="center"><em>峇都知甲5所学校 获拨8.5万教育援助</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/130d1eafe8a422e6866550e1853ae998.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F130d1eafe8a422e6866550e1853ae998.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9f906e0503ba1f2446a87464e42c444.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9f906e0503ba1f2446a87464e42c444.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f51fee8b648a0c98479b5ef2827ed927.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff51fee8b648a0c98479b5ef2827ed927.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7f5488251405e80cf9a9e6f94f2f6d4d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f5488251405e80cf9a9e6f94f2f6d4d.jpg&q=75"></div>
 
 （莎阿南26日讯）峇都知甲州选区5所学校通过2026年雪州学校援助计划，获得总额8万5000令吉拨款，以支持学校发展及改善学生学习环境。
 
@@ -980,9 +1020,9 @@
 
 巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ede05171f7f43f889c7365e0c11b1d2c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/227750572714dc1f47b73def52767ab3.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）巴生中路甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam）一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
@@ -1002,7 +1042,7 @@
 
 *2026-12-25 08:13｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0285e1cf2d5b0728ff5e19e0bf9f283e.png&q=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
 
 （莎阿南12日讯）马来西亚气象局预测，雪兰莪州6个县属将出现雷暴、豪雨及强风天气，预料持续至下午5时。
 
@@ -1020,9 +1060,9 @@
 
 雪邦市议会计划在赛城开发数码孪生城市系统，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9751c74ea6ccb5e24e381e29f60fb69.jpg&q=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/da2d774f58f69c5977b0e48fa3c48c30.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda2d774f58f69c5977b0e48fa3c48c30.jpg&q=75"></div>
 
 （莎阿南25日讯）雪邦市议会计划在赛城（Cyberjaya）开发数码孪生城市系统 （Sistem bandar kembar digital） ，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
@@ -1052,7 +1092,7 @@
 
 *2026-12-25 07:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/07/52123c09fb5f0f1d311349233cda2938.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F07%2F52123c09fb5f0f1d311349233cda2938.jpg&q=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
 
 （莎阿南25日讯）针对社交媒体流传，有关士拉央医院一名14岁少年病患治疗质量受损的事件，雪兰莪州卫生局今日发文告澄清，院方一直为病患提供全面治疗与严密监护，敦促外界勿做任何未经证实的揣测。
 
@@ -1177,32 +1217,6 @@
 黄瑞林说，地方政府也可在有需要时，提出建议或申请额外拨款，而州政府愿意考虑有关申请。
 
 標籤：人行道、黄瑞林、雪州政府
-
-
----
-### 武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾
-
-*2026-12-25 02:45｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a7f38eeaadadbde9dc1bd4b9329ad91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bbfaa5510de93a7fefcabb3b64a3048.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754d36221850673f047f69c18bf675cd.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南24日讯）巴生武吉拉惹路口靠近永旺购物中心（AEON Bukit Raja）的路旁沟渠遭人乱丢垃圾，可能影响排水系统运作，增加发生闪电水灾的风险。
-
-巴生公共工程局通过脸书发文指出，当局检查后发现，沟渠内有大量垃圾，包括园艺废料、树枝、塑料袋及塑料瓶。
-
-该局表示，这些垃圾可能阻碍水流，导致沟渠堵塞。
-
-因此，巴生公共工程局人员已展开清理工作，确保排水系统正常运作，并降低有关地区发生闪电水灾的风险。
-
-该局也呼吁公众切勿将垃圾丢入沟渠或公共排水系统，并共同维护周围环境的清洁。
-
-“道路是大家共同的责任。确保道路时刻保持清洁、安全及舒适，不仅是有关当局的责任，也需要所有道路使用者共同配合及提高意识。”
-
-標籤：武吉拉惹、工程局、垃圾、沟渠
 
 
 ---
@@ -1450,7 +1464,7 @@
 
 “老人有权获得适当的医疗照护，也需要被尊重其意愿。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=1200&ssl=1&quality=75"></div>
 
 陪诊员陈运光分享，自己曾陪同一名40多岁的单身女子到医院看诊，却因对方手臂出现瘀青，被医生误以为遭受家暴，自己一度被当成施暴者。
 
@@ -1494,7 +1508,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=1200&ssl=1&quality=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 

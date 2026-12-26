@@ -1,3 +1,23 @@
+### Sudan: Rival armies clash near Ethiopian border, both claim victory
+
+*2026-12-26 10:10*
+
+Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
+
+標籤：World
+
+
+---
+### Boko Haram attack kills 56 Chadian soldiers, army says
+
+*2026-12-26 09:45*
+
+Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.
+
+標籤：News
+
+
+---
 ### Fire at retirement home in Brazil leaves several dead
 
 *2026-12-26 08:00*
@@ -38,11 +58,11 @@ Sheikh Hasina's Awami League party said she plans to return home to Bangladesh o
 
 
 ---
-### India News: 8 killed in explosion at illegal Meghalaya coal mine
+### India: Coal mine blast in Meghalaya kills 8
 
 *2026-12-26 04:56*
 
-An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.
+An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.
 
 標籤：News
 
@@ -53,16 +73,6 @@ An explosion at a rat-hole coal mine in Meghalaya has killed at least eight work
 *2026-12-26 03:09*
 
 Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.
-
-標籤：News
-
-
----
-### Sudan: Rival armies clash near Ethiopian border, both claim victory
-
-*2026-12-25 20:54*
-
-Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
 
 標籤：News
 
@@ -733,16 +743,6 @@ Why does Germany prohibit organ donation after circulatory death? Countries like
 *2026-12-13 19:29*
 
 As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.
-
-標籤：News
-
-
----
-### Germany news: Anti-AfD protests take place nationwide
-
-*2026-12-13 08:27*
-
-Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.
 
 標籤：News
 

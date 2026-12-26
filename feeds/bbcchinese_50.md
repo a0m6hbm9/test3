@@ -264,8 +264,6 @@
 
 特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
-
 圖像加註文字， 12月24日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園發表講話。
 
 中國警告，美國新的晶片出口管制措施一旦成為法律，將引發「國際產供鏈的巨大震盪和混亂」。
@@ -283,6 +281,8 @@
 「美相關立法如若實施，必將引發國際產供鏈的巨大震盪和混亂，美方對此應承擔全部責任。」聲明說。
 
 特朗普週三接受《華爾街日報》訪問時承認，新法可能對全球經濟造成嚴重影響，稱其「很可能引發大規模貿易戰，甚至更糟」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 中方聲明的強硬措辭，令全球兩大經濟體本週較早時候宣佈的 延長貿易戰休戰協議 蒙上陰影。
 
@@ -362,7 +362,7 @@
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -528,6 +528,8 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+
 圖像加註文字， 中國遊客在俄羅斯旅遊。圖中並非被罰款遊客。
 
 一名中國遊客在俄羅斯遠東城市符拉迪沃斯托克（Vladivostok；中國舊稱「海參崴」）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布（122美元；803元人民幣；4,006元新台幣）。
@@ -545,8 +547,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 12月10日，符拉迪沃斯托克列寧區法院裁定，這名在俄旅遊的中國男子違反《俄羅斯聯邦行政違法法典》中有關外國公民公開煽動仇恨或敵意的規定。
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
@@ -622,7 +622,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
@@ -1016,7 +1016,7 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
 

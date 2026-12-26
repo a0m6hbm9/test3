@@ -1,3 +1,23 @@
+### Sudan: Rival armies clash near Ethiopian border, both claim victory
+
+*2026-12-26 10:10*
+
+Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
+
+標籤：World
+
+
+---
+### Boko Haram attack kills 56 Chadian soldiers, army says
+
+*2026-12-26 09:45*
+
+Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.
+
+標籤：News
+
+
+---
 ### Fire at retirement home in Brazil leaves several dead
 
 *2026-12-26 08:00*
@@ -38,11 +58,11 @@ Sheikh Hasina's Awami League party said she plans to return home to Bangladesh o
 
 
 ---
-### India News: 8 killed in explosion at illegal Meghalaya coal mine
+### India: Coal mine blast in Meghalaya kills 8
 
 *2026-12-26 04:56*
 
-An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.
+An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.
 
 標籤：News
 
@@ -53,16 +73,6 @@ An explosion at a rat-hole coal mine in Meghalaya has killed at least eight work
 *2026-12-26 03:09*
 
 Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.
-
-標籤：News
-
-
----
-### Sudan: Rival armies clash near Ethiopian border, both claim victory
-
-*2026-12-25 20:54*
-
-Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
 
 標籤：News
 
@@ -485,13 +495,3 @@ A group of Andean villagers has filed a new David vs. Goliath lawsuit against a 
 The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.
 
 標籤：News
-
-
----
-### Is China's AI boom starting to show signs of being a bubble?
-
-*2026-12-17 11:07*
-
-China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?
-
-標籤：Business

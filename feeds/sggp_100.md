@@ -182,6 +182,56 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 国会主席陈青敏：大型民营企业集团应发挥先锋作用 带动越南企业共同发展
+
+*2026-12-26 16:41*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
+
+据越通社报道，12月26日，国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式上发表讲话，建议马山等大型民营企业集团继续发挥带动国内企业共同发展的先锋作用，加大科技创新和数字化转型力度，为建设独立自主、深度融入国际经济的越南经济作出贡献。
+
+陈青敏主席指出，党中央政治局关于发展民营经济的第68号《决议》和关于推动科技、创新及国家数字化转型实现突破的第57号《决议》，为企业发展带来新机遇，也提出了更高要求。大型民营企业集团应发挥促进国内企业共同成长的引领和带动作用。
+
+马山集团30年的发展历程见证了越南经济的重要变化。从调味品生产起步，该集团逐步拓展至消费品、零售和高科技材料领域，不断扩大经营规模，提升生产经营和管理能力，积极参与全球价值链。集团打造了多个越南知名品牌，创造就业岗位，连接供应链合作伙伴，并为国家财政作出贡献。
+
+陈青敏主席建议，马山集团继续坚持以市场和消费者需求为导向，严把产品质量和安全关，维护消费者权益，提升越南品牌在国内外市场的竞争力；加大科技、人工智能和数字化转型投入，将其应用于企业管理、生产和供应链，积极开展“全民数字扫盲”运动，提高劳动生产率，推动越南品牌走向国际市场。
+
+他同时强调，该集团应加强与中小企业、个体工商户和生产者的合作，为农村及困难地区创造更多发展机会；严格遵守法律法规，坚持透明治理，兼顾企业、国家、劳动者和社会各方利益，重视环境保护和员工福祉，积极履行社会责任。
+
+马山集团董事会主席阮登光表示，企业规模越大，肩负的消费者责任、社会责任和国家责任就越重。集团将继续坚持以消费者为中心，加大科技创新和数字化转型投入，增强越南产品和品牌的竞争力，弘扬自力更生、自强不息精神，坚持依法经营、透明治理，实现可持续发展。
+
+马山集团总经理丹尼·黎（Danny Le）介绍，集团1996年从调味品生产起步，经过30年发展，已成为业务涵盖消费品、零售和高科技材料的民营经济集团。目前，马山消费品公司的产品覆盖越南约98%的家庭；WinCommerce拥有6000多家超市和门店，与近2000家供应商合作，销售3万多种越南商品。数字平台Retail Supreme则连接约32万个零售合作伙伴，推动分销体系现代化。
+
+2020年至2025年，马山集团累计上缴国家财政29.185万亿元，其中2025年超过4.6万亿元。马山高科技材料公司积极参与越南资源深加工和全球工业供应链，2026年营业收入预计约14亿美元，主要来自出口。
+
+丹尼·黎总经理表示，集团通过与国际伙伴合作，引进资金、技术和先进管理经验，为拓展业务、提升竞争力和深入参与全球价值链奠定了基础。
+
+仪式上，陈青敏主席代表越南党和国家领导人向马山集团股份公司授予一级劳动勋章。政府副总理胡国勇向马山消费品股份公司董事会成员、高级副总经理阮黄燕和负责产品研发的副总经理黎氏娥颁发政府总理奖状。
+
+標籤：陈青敏、马山集团（Masan）、一级劳动勋章、民营企业、第68号《决议》、第57号《决议》、阮登光、丹尼·黎（Danny Le）、胡国勇、西贡解放日报
+
+
+---
+### 自2027年1月1日起，商品和服务增值税税率恢复至10%
+
+*2026-12-26 16:24｜刘水*
+
+12月26日上午，财政部通报，根据国会2025第204号《决议》实施的增值税（VAT）减税2%政策将于2026年12月31日到期。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/vat-17-3777jpg-5742.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>AI生成图片。制作：刘水</em></p>
+
+自2027年1月1日起，此前适用增值税税率从10%降至8%的商品和服务，将根据《增值税法》恢复适用10%的税率。
+
+根据国会2025年6月17日关于减征增值税的2025第204号《决议》，自2025年7月1日起至2026年12月31日止，对适用10%增值税税率的商品和服务类别减征2%的增值税，但部分不属于减税范围的商品和服务类别除外。
+
+不属于减税范围的类别包括：电信服务；金融、银行、证券、保险业务；房地产经营；金属制品；矿产品（煤炭除外）；应征特别消费税的商品和服务（汽油除外）。
+
+为确保自2027年1月1日起统一、规范实施相关政策，财政部已发文要求税务局、海关局做好通知、宣传和组织落实工作。
+
+標籤：增值税、10%税率、《增值税法》、2025年第204号《决议》、财政部、税务局、海关局、西贡解放日报
+
+
+---
 ### 主动为国际金融中心和监管沙盒机制提供法律参谋建议
 
 *2026-12-26 14:48｜锦娘、双梅*
@@ -208,7 +258,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 胡志明市文体厅代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/at9-1-ok20261207001136-9023.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。图自胡志明市文体厅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fat9-1-ok20261207001136-9023.jpg&q=75"></div><p align="center"><em>从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。图自胡志明市文体厅</em></p>
 
 该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
 
@@ -223,86 +273,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 下一阶段，胡志明市文体厅将继续将该宣传活动与年底一系列特色文化、艺术、体育和节庆活动相结合，把LED屏幕上的视觉印象转化为游客到访胡志明市的真实、难忘体验，助力本市文化旅游品牌进一步走近国际公众，为年底旅游旺季及今后几年进一步提升目的地吸引力注入新动力。
 
 標籤：越南、胡志明市、澳大利亚、墨尔本、德国、柏林、胡志明市文体厅、LED屏幕系统、新山一国际机场、阮惠步行街
-
-
----
-### 党中央总书记、国家主席苏林主持召开中央对外关系与国际融入指导委员会会议
-
-*2026-12-26 08:11*
-
-据越通社报道，12月25日下午，党中央总书记、国家主席苏林主持召开中央对外关系与国际融入指委会会议，总结2026年工作，部署2027年工作任务。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-trien-khai-nhiem-vu-nam-2027-1-294.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林发表讲话。图自越通社</em></p>
-
-会上，党中央政治局委员、外交部长黎怀忠作2026年工作报告。他指出，指委会成立后迅速审议通过一系列基础性文件，逐步完善组织架构和工作制度，充分发挥对外事务战略指导和协调作用，在战略参谋、协调解决跨部门问题、打通工作堵点等方面取得积极进展。然而，部分工作成效仍不尽如人意，尤其是在跨部门、跨领域协调以及各部门、各领域和地方在研究、形势研判、参谋建议和组织实施等方面的协作上仍有待进一步加强。
-
-黎怀忠部长还介绍了指委会2027年工作计划、第59号《决议》实施两年情况总结、对外关系战略文件起草工作以及2027年越南APEC年筹备情况。
-
-政府总理黎明兴建议深入分析2026年特殊的政治经济背景，进一步完善指委会的整体指导和战略协调机制，充分发挥各跨部门工作组及参谋辅助机构的作用，加强形势研判和参谋建议方面的协同配合。指导委员会各成员应进一步加强对分管领域工作的指导，主动协调解决跨部门问题，严明工作纪律，确保各项任务落到实处。
-
-关于第59号《决议》实施两年情况总结，黎明兴总理要求紧扣重大战略任务和紧迫问题，全面梳理各项工作，明确具体任务和重点，为制定切实可行的工作计划奠定基础。
-
-国会主席陈青敏指出，对外工作为促进经济增长、推动社经发展、维护国防安全和建设政治体系作出了积极贡献。2025—2026年，国会颁布了多项涉及对外关系和国际融入工作的重要法律和《决议》。
-
-陈青敏主席建议，对外工作要紧密服务国家经济增长目标，继续完善体制机制，推动各项承诺落地见效；同时，加强面向海外越南人的宣传工作，帮助侨胞深入了解党和国家的路线、方针和政策，并制定具体计划，保护、传承越南语和民族文化。
-
-苏林总书记、国家主席在会上强调，2027年，指委会要主动营造和平、稳定、有利于国家发展的国际环境，推动对外关系和国际融入更好地服务国家发展。他指出，对外关系每向前拓展一步、国际融入每深化一步，都必须转化为增强国家实力、促进国家繁荣的实际成果，让人民享有更加美好的生活。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-trien-khai-nhiem-vu-nam-2027-2-3219.jpg?w=800&ssl=1&quality=75"></div>
-
-党中央总书记、国家主席苏林主持召开中央对外关系与国际融入指委会会议，总结2026年工作，部署2027年工作任务。 图自越通社
-
-苏林总书记、国家主席要求外交、国防、公安和经济等部门加强协调配合，共同做好形势研判，针对不同情况提前制定应对方案，把握行动时机，及时向党中央政治局、党中央书记处提出参谋建议；积极把握国际合作机遇，推动增长模式创新，提高劳动生产率和经济自主能力。同时，要创新指委会的工作方式，提升统筹指导、战略协调和监督检查的效能。
-
-关于2027 APEC“越南年”，苏林总书记、国家主席强调，成功举办这一活动是首要任务。各项工作要重点围绕提高经济生产率，促进区域贸易和投资，增强经济韧性与活力、改善人民生活质量三大方向展开。越南还要精心筹备高层对外活动，加强与2027年东盟轮值主席国新加坡的协调配合，推动贸易、投资和数字化转型合作。2027年APEC国家委员会要与安江省及其他承办地方密切协作，确保各项工程按期建成、同步投入使用，并做好安全保障工作。
-
-关于新形势下国际融入工作第59号《决议》实施两年情况总结，苏林总书记、国家主席要求采用统一标准，对照评估决议实施前后的成效，避免重复统计。制定对外关系战略文件时，要将其置于国家建设和保卫总体战略框架下统筹考虑，精准确定各重要对外关系领域的突破口。
-
-苏林总书记、国家主席要求指委会每位成员切实履行职责，认真思考并回答好两个问题：共同解决了哪些问题？为国家和人民带来了哪些实际利益？他强调，要严格履行对国际伙伴作出的承诺，始终对党和人民负责到底。
-
-標籤：越南、苏林、党中央总书记、国家主席、黎明兴、黎怀忠、陈青敏、外交部、中央对外关系与国际融入指委会、第59号《决议》
-
-
----
-### 越南旅游业的转型发展
-
-*2026-12-26 07:36*
-
-据越通社报道，开放40年后，越南旅游业已发展成为全球增长最快的旅游目的地之一。2026年前11个月，越南接待国际游客近2160万人次，并第七次荣获“世界领先遗产目的地”称号。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/1-potal-da-nang-hut-khach-voi-chuoi-trai-nghiem-dip-quoc-khanh-5882.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>游客参观岘港著名的金桥。图：越通社发</em></p>
-
-1960年成立时，整个旅游行业仅有9家酒店，共152间客房。随着机制逐步开放、住宿业所有制形式日益多样化，国际游客人数在1995年增至130万人次，2000年达到210万人次，并于2019年攀升至1800万人次的峰值，为国内生产总值（GDP）贡献约9.2%。
-
-克服新冠疫情的考验后，这一“无烟产业”继续创造令人瞩目的新纪录：2025年接待国际游客2120万人次，总收入超过1万亿元；2026年前11个月，国际游客人数接近2160万人次。2026年前9个月，在全球国际游客人数仅增长1.3%的情况下，越南的增幅达到14.5%，是全球平均水平的11倍以上。
-
-在全球旅游版图上，越南凭借9处联合国教科文组织世界遗产展现自身吸引力，并于2026年12月举行的世界旅游大奖评选中第七次荣获“世界领先遗产目的地”称号。
-
-然而，在荣誉光环背后，遗产管理面临着日益严格的要求。联合国教科文组织驻越南首席代表乔纳森·华莱士·贝克（Jonathan Wallace Baker）高度评价越南与社区紧密相连的“活态遗产”体系。
-
-2026年8月22日，越南党中央政治局颁布第26-号《决议》，其中提出在新时代将旅游业发展成为拳头经济产业。政府通过第263号《决议》中的行动计划，将该《决议》具体化。决议提出的目标为，到2030年越南接待国际游客4500万至5000万人次，国内游客1.6亿人次，旅游总收入达到800亿至900亿美元，旅游业直接贡献GDP的10%—12%；到2045年，接待国际游客7000万人次，跻身全球旅游竞争力最强的30个国家之列。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/2-potal-doan-chu-tich-quoc-hoi-hungary-tham-tinh-ninh-binh-3241.jpg?w=800&ssl=1&quality=75"></div>
-
-游客参观宁平省长安名胜群。图：越通社
-
-新时代的增长也伴随着严格的绿色发展要求，以避免以牺牲环境和特色为代价。在广宁市下龙湾，100%的旅游船只已安装油水分离设备，94%的泡沫浮筒已被替换，旅游景点的一次性塑料垃圾减少了90%。在会安、宁平等地，许多社区旅游经营单位已实行无塑料垃圾模式。
-
-如果说现代化基础设施和便利的签证政策是打开旅游之门的钥匙，那么真正吸引游客一次又一次重返越南的，则是当地真实的生活节奏、丰富深厚的地方美食文化以及人们发自内心的友善。
-
-美国退伍军人马克伊兹（Markeiz）如今是优兔频道MarkeizEatsVietnam的内容创作者。他与越南结缘七年的经历，充分展现了这种吸引力。马克伊兹说：“让越南与众不同的，正是这里完全发自内心的友善。”
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/3-khach-quoc-te-tham-quan-trai-nghiem-khu-pho-dao-ngoc-ngu-xa-ba-dinh-8836.jpg?w=800&ssl=1&quality=70"></div>
-
-国际游客参观河内五社玉岛街区。图：nhandan.vn
-
-美国游客罗恩·怀曼（Ron Wyman）自2002年至2026年间已七八次重返越南，至今仍保持着早上6点起床逛当地市场、观看居民在公园锻炼，或乘坐三轮车游览河内古街区的习惯。对他而言，“仅美食本身就足以成为一次旅行的理由”。
-
-在传统旅游推广活动持续开展的同时，社交媒体正通过富有感染力的竖屏视频开辟充满活力的新宣传渠道。TikTok平台上的#HelloVietnam活动调查显示，每三名用户中就有一人受到内容创作者的启发而产生旅行意愿，84%的用户愿意前往国内目的地旅游探索，话题标签#HelloVietnam的播放量超过15亿次。
-
-40年的革新事业推动越南旅游业发展成为全球增长领先的旅游目的地，2026年前11个月接待游客近2160万人次。在第26号《决议》的指引下，未来越南旅游业将全面推进体制、技术和绿色发展规范方面的重构，朝着建设高质量尖端经济产业的目标迈进。
-
-標籤：越南、美国、旅游业、旅游目的地、国际游客、“世界领先遗产目的地”称号、联合国教科文组织、世界遗产、美食文化、三轮车
 
 
 ---
@@ -336,13 +306,91 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 同奈自然—文化保护区获颁“东盟遗产公园”称号
+
+*2026-12-26 17:44*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/8-12143825-3953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>同奈自然—文化保护区获颁“东盟遗产公园”称号。图自同奈报</em></p>
+
+据越通社报道，12月25日，同奈市人委会举行仪式，正式公布同奈自然—文化保护区荣获“东盟遗产公园”称号。
+
+据同奈自然—文化保护区介绍，该保护区于2011年被联合国教科文组织（UNESCO）认定为同奈世界生物圈保护区。“东盟遗产公园”称号既是对保护区突出自然价值与生物多样性的高度认可，也彰显了当地在自然保护、生态环境保护及可持续发展方面所肩负的责任。
+
+同奈市人委会副主席阮俊英强调，当地始终坚持经济发展与环境保护、自然生态和生物多样性保护并重，不断提升保护区的价值，并争取将其申报为世界自然遗产。他指出，获得这一新称号既是对当地长期森林保护工作的肯定，也意味着今后将承担更大的保护责任。特别是在城市化、工业化加快和人口不断增长的背景下，保护工作面临更大压力。
+
+今后，同奈市将加大基础设施投入，积极应用科学技术和数字化转型手段，全面提升森林管理与保护效能。
+
+越南自然与生物多样性保护局副局长黎文友博士表示，越南目前已拥有15个东盟遗产公园，提前完成了《至2030年国家生物多样性战略》既定目标，数量位居东盟首位。这一称号充分肯定了越南各自然保护区对本地区乃至全球的重要价值与意义。
+
+同奈自然—文化保护区被誉为越南东南部地区的“绿肺”，也是同奈世界生物圈保护区的核心区之一。这里将森林及湖泊生物多样性保护与历史、文化遗产保护有机结合。越南农业与环境部代表建议同奈市及保护区进一步加强宣传教育、提升社区环保意识，并充分发挥缓冲区在农村发展及应对气候变化中的积极作用。
+
+该保护区目前管理着超过10万公顷的森林和水域，其中包括逾6.3万公顷天然林、逾4700公顷生产林用地以及逾3.25万公顷的治安湖。这里的森林与湿地生态系统在保护生物多样性、涵养水源、调节气候及维持生态平衡方面发挥着至关重要的作用。
+
+此外，同奈自然—文化保护区还保存着珍贵的历史价值、革命传统及各民族社群的文化特色，拥有3处国家级历史遗迹、3处省/市级遗迹以及众多文化设施。
+
+標籤：同奈自然—文化保护区、东盟遗产公园、同奈市、联合国教科文组织（UNESCO）、同奈世界生物圈保护区、越南自然与生物多样性保护局、治安湖、生物多样性、西贡解放日报
+
+
+---
+### 为网约车司机免费更换机油、提供餐食
+
+*2026-12-26 17:12｜红桃*
+
+网约车司机了解"汽油车换成电动车"优惠计划，并参加“团结餐食—传递关爱”活动。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/2aoborm9w5bnlw0jsz2v7hhy0m5vtr9aqhx5eyto-8775jpg-8076.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>活动向生活困难的网约摩托车司机赠送礼物。图：红桃</em></p>
+
+12月26日，在胡志明市新造坊网约车行会休息站，胡志明市工会劳动者咨询与辅助中心联合基层行会管理工作组、胡志明市网约摩托车行会及新造坊工会，举办禁毒宣传、免费更换机油以及“团结餐食—传递关爱”活动。60多名网约摩托车行会会员参加了活动。
+
+活动期间，网约车司机听取了有关禁毒知识的宣传和普及，以提高认识和守法意识，主动防范与毒品有关的违法行为，保护自身健康，并为维护社会治安秩序作出贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ovunkhv/2026_12_26/2aoborm9w4g2ytyiwurixyklwztrobe3xwzg76bm-3222.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网约摩托车司机兴致勃勃地参加游戏赢取礼物。图：红桃</em></p>
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ovunkhv/2026_12_26/2aoborm9w5biui7ys9ixr27umpmntmj1rtntgy9i-9397.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网约摩托车司机共进温馨餐食，增进彼此情谊。图：红桃</em></p>
+
+此外，网约车司机还了解了Head - Visacoop系统推出的汽油车换成电动车优惠计划，参加游戏赢取礼物，并享受免费更换机油服务等。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ovunkhv/2026_12_26/2aoborm9w3y1abvobvlnpndpay7zkwr1nhcqaclo-3582.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网约车获免费更换机油服务。图：红桃</em></p>
+
+参加活动的司机们一起享用“团结餐食——传递关爱”，交流互动，分享谋生路上的困难。
+
+值此活动之际，组委会向生活困难的行会会员赠送了10份礼物。
+
+標籤：网约车司机、免费更换机油、汽油车换成电动车、新造坊、胡志明市工会劳动者咨询与辅助中心、胡志明市网约摩托车行会、禁毒宣传、Head - Visacoop、西贡解放日报
+
+
+---
+### 满载新春祝福的舰船启航赴长沙特区
+
+*2026-12-26 16:56*
+
+12月25日，海军第四区司令部在庆和省金兰军港举行欢送仪式，送行赴长沙特区向军民拜年的工作代表团。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-cho-tet-ra-dac-khu-truong-sa-9246713-1-8063.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴安省文江乡党委、政府和人民向长沙特区赠送的春节金橘。图自越通社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1YGFwtoiXN4Vg7abp2oud0hd1lcU1klRY3cP8DO8STOhLR6qFu4r5IKd-DdMWR9pihcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-cho-tet-ra-dac-khu-truong-sa-9246713-2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>庆和省领导和海军军种向负责向长沙各岛运送年货任务的部队赠送慰问品。图自越通社</em></p>
+
+据越通社报道，12月25日，越南海军第四区司令部在庆和省金兰军港举行欢送仪式，送行赴长沙特区向军民拜年的工作代表团。
+
+今年，海军第四区司令部的舰船继续运载数百吨物资和年货前往长沙特区各岛屿，保障丁未年春节期间驻岛军民的生活需求。
+
+除日常生活必需品外，全国各地方、企业和民众还向驻岛军民送去大量春节慰问品。
+
+庆和省人委会副主席阮清河在欢送仪式上强调，赴长沙特区各岛走访慰问军民、送上春节慰问品，充分体现了陆地与远海岛屿之间的紧密联系。庆和省党委、政府和人民始终是各岛军民的坚强后盾和精神支柱，支持他们安心履职，为捍卫祖国海洋和岛屿主权作出贡献。
+
+越南海军军种政委阮安峰中将强调，此次向长沙运送物资和春节慰问品，充分体现了党、国家、国防部以及全国人民和海外侨胞对海洋岛屿的关心与支持。他相信，全体干部、战士将坚定信念、齐心协力，迎难而上，确保工作代表团安全抵达长沙，顺利完成各项任务。
+
+標籤：长沙特区、越南海军第四区司令部、庆和省、金兰军港、丁未年春节、春节慰问品、海洋和岛屿主权、西贡解放日报
+
+
+---
 ### 同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言
 
 *2026-12-26 16:06｜富银*
 
 12月26日，同奈市春禄坊公安表示，经核实，社交网上流传的“女子在春禄工业区遭艾滋病毒感染者持刀袭击”的消息并不属实。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/image-1225-9873png-6054.jpg"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/image-1225-9873png-6054.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
 
 此前，春禄坊公安在开展网络动态监测工作时，发现一个名为“T.A”的Facebook账号发布消息称，在春禄工业区风筝放飞道路区域，有艾滋病毒感染者持带血的刀具划伤自己的大腿，以此威胁并对女性实施性侵。
 
@@ -396,7 +444,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 12月23日晚，圣诞星灯巡游系列庆祝活动开幕式在沙功那空府塔雷社区举行。傍晚，华灯初上，一辆辆装饰着各式星灯的花车沿社区主要街道缓缓行进。色彩斑斓的星灯与街道两旁的灯饰交相辉映，古朴的街区洋溢着浓郁的节日气息。笔者在现场看到，花车上的人们不时向沿街民众挥手致意，抛撒糖果和节日小礼物，沿途欢呼声此起彼伏。沿街的传统民居和历史建筑在各式星灯的映衬下流光溢彩。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/32491ceb-0efc-4696-be0e-bed8b7e3e8c1-zsite-480.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/32491ceb-0efc-4696-be0e-bed8b7e3e8c1-zsite-480.jpg"></div>
 
 步行街上，特色美食、传统靛蓝染织品及各式手工艺品琳琅满目。游客还可亲手用竹条扎制星灯，体验当地传统手工技艺。
 
@@ -404,7 +452,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 泰国国家旅游局局长塔佩妮表示，沙功那空府圣诞星灯巡游展现了当地居民的传统文化、手工技艺和生活方式，为游客了解泰国提供了独特视角。泰方希望在保护和传承地方文化的同时，通过丰富旅游体验，增进游客与当地居民之间的交流，吸引游客延长停留时间，为当地社区带来持续的经济效益。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/433c148e-c21c-42a3-a855-1f0f27bab966-zsite-1052.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/433c148e-c21c-42a3-a855-1f0f27bab966-zsite-1052.jpg?w=800&ssl=1&quality=75"></div>
 
 据介绍，圣诞星灯巡游是沙功那空府颇具代表性的传统民俗活动。早年，每逢圣诞前夜，当地居民便用竹条扎成五角星形骨架，内置蜡烛，手持星灯，边走边唱，绕村巡游。随着时代变迁，这一传统逐渐演变为集手工技艺、花车巡游和灯光艺术于一体的地方特色节庆活动。
 
@@ -458,42 +506,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
-### 航班延后30分钟起飞，为患儿运送移植心脏
-
-*2026-12-26 11:58｜玉蓉*
-
-12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
-
-此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
-
-其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
-
-﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
-
-转运过程中，富寿省交警力量全力开辟绿色通道，护送载有器官及组织的医疗车辆快速抵达机场及各接收医院；越南国家航空公司亦特事特办，推迟航班起飞时间30分钟，保障医护团队顺利携心脏飞赴胡志明市。
-
-由于心脏离体后的黄金保存时间最长仅为6小时，医护团队分秒必争、疾驰转运，抵达胡志明市后便连夜于12月24日晚顺利实施了心脏移植手术。
-
-標籤：富寿省、交警力量、心脏移植手术、胡志明市、越南国家航空公司、推迟航班起飞时间、第二儿童医院、肾脏、心脏、肝脏
-
-
----
-### 尼日利亚发生踩踏事件致19人死亡
-
-*2026-12-26 11:40｜洪泽华*
-
-据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
-
-標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
-
-
----
 ### 胡志明市近1900间住房产权证办理取得进展
 
 *2026-12-25 20:40｜更新：2026-12-26 11:57｜清闲*
@@ -506,7 +518,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 投资商代表表示，该项目已于2026年10月移交并开始入住。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9683-8057.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9683-8057.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 1645工作组举行工作会议。清闲摄
 
@@ -674,13 +686,49 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
+### 航班延后30分钟起飞，为患儿运送移植心脏
+
+*2026-12-26 11:58｜玉蓉*
+
+12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
+
+此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
+
+其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
+
+﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
+
+转运过程中，富寿省交警力量全力开辟绿色通道，护送载有器官及组织的医疗车辆快速抵达机场及各接收医院；越南国家航空公司亦特事特办，推迟航班起飞时间30分钟，保障医护团队顺利携心脏飞赴胡志明市。
+
+由于心脏离体后的黄金保存时间最长仅为6小时，医护团队分秒必争、疾驰转运，抵达胡志明市后便连夜于12月24日晚顺利实施了心脏移植手术。
+
+標籤：富寿省、交警力量、心脏移植手术、胡志明市、越南国家航空公司、推迟航班起飞时间、第二儿童医院、肾脏、心脏、肝脏
+
+
+---
+### 尼日利亚发生踩踏事件致19人死亡
+
+*2026-12-26 11:40｜洪泽华*
+
+据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+
+標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
+
+
+---
 ### 对多种欠税场合暂缓实施限制出境措施
 
 *2026-12-26 11:28｜刘水*
 
 财政部刚通报关于政府12月25日签发颁行的第51号《决议》，其中明确规定对若干欠税场合暂停适用限制出境措施。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tam-hoan-xc-1946-8651jpg-1-711.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftam-hoan-xc-1946-8651jpg-1-711.jpg&q=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
 
 该《决议》针对纳税申报卷宗、发票通知与报告、行政违法处罚、终止已存续满10年以上的税号效力以及限制出境措施等制定了多项特殊政策规定。
 
@@ -710,7 +758,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据新华社报道，12月25日从公安部获悉，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方近日密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_26/bat-giu-9408jpg-3740.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fbat-giu-9408jpg-3740.jpg&q=75"></div>
 
 2025年以来，中缅泰三国警方协力对缅甸妙瓦底地区电诈园区开展多轮次集中打击行动，抓获一大批犯罪嫌疑人，KK园区、亚太新城数百栋涉诈建筑被拆除。但受不法利益驱动，近期妙瓦底地区电诈犯罪有所抬头。
 
@@ -728,7 +776,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据越通社報道，为发挥国际贸易门户优势，西宁省力争到2030年实现边境货物进出口总额达60亿至62亿美元，到2035年达95亿至100亿美元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tay-ninh-huong-toi-kim-ngach-xuat-nhap-khau-qua-bien-gioi-dat-10-ty-usd-vao-nam-2035-2554.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新南口岸。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftay-ninh-huong-toi-kim-ngach-xuat-nhap-khau-qua-bien-gioi-dat-10-ty-usd-vao-nam-2035-2554.jpg&q=75"></div><p align="center"><em>新南口岸。图自越通社</em></p>
 
 西宁省人委会副主席张清廉表示，该省明确按照“口岸经济—工业—贸易—旅游”模式促进边境经济发展，以泛亚经济走廊上的木牌口岸为核心，以物流为基础，以工业、贸易和旅游为带动动力。西宁省力争2026—2030年边境货物进出口额年均增长10.5%至11%，2031—2035年年均增长10%至10.5%。
 
@@ -752,7 +800,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -778,81 +826,11 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 *2026-12-26 09:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=800&ssl=1&quality=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
 標籤：莲华寺释惟镇、莲华寺、释惟镇、释惟镇和尚、祝贺
-
-
----
-### 2026 HOZO国际音乐节：彰显富有胡志明市特色的音乐品牌
-
-*2026-12-26 09:01｜小新、黄潮*
-
-12月25日晚，2026年第六届胡志明市国际音乐节—— Hò Dô（HOZO）在胡志明市西贡坊黎利街和阮惠步行街隆重开幕。本次活动于12月25和26日连续两晚免费向公众开放，预计将吸引超过20万人次观众到场。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-khai-mac-ho-do-2026-3542.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
-
-以“世界音乐之城”（City of world music）为主题，2026年Hò Dô国际音乐节成为汇聚越南及国际多代音乐人的艺术盛会。
-
-本届音乐节的一大亮点是采用两大艺术空间并行运作的模式：设于黎利街的“Hozo Super Fest”国际主舞台，以及位于阮惠步行街的“Hozo International Inspired Talent”舞台（致力于打造社区文化空间及新生代音乐人的孵化平台）。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
-
-﻿各位代表出席2026年Hò Dô国际音乐节开幕式。图：黄潮
-
-胡志明市人委会副主席阮孟强在开幕式致辞中评价指出，Hò Dô国际音乐节是将艺术与旅游、商业、服务业及科技有机融合的成功实践模式。
-
-阮孟强副主席强调：“胡志明市已将发展文化产业确立为重要战略方向之一，旨在打造具有高附加值、广泛传播力以及国际市场发展与竞争力的文化产品。本市承诺将继续与国内外各机构、企业及广大文艺工作者携手同行，共同推动构建专业化、现代化、富有浓郁地方特色的音乐产业创作、合作与发展生态。”
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
-
-﻿歌手高柏兴献上融合当代音乐与本土文化素材的精彩节目。
-
-在总导演兼音乐人辉俊的统筹执导下，2026年Hò Dô国际音乐节呈现出多元包容的音乐版图，涵盖流行音乐（Pop）、独立摇滚（Indie Rock）、另类摇滚（Alternative Rock）、迷幻摇滚（Psychedelic）、放克（Funk）、爵士（Jazz）、蓝调（Blues）以及电子音乐等多种曲风。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
-
-﻿韩国GUGU乐队带来令人印象深刻的现场演出。图：黄潮
-
-在以“爱之城”（City of Love）为主题的开幕夜演出中，节目通过当代音乐与本土文化元素的交融碰撞，充分弘扬大爱精神，引发广泛的情感共鸣与社区联结。
-
-標籤：“爱之城”（City of Love）、2026年Hò Dô国际音乐节、阮孟强、文艺工作者、胡志明市、市人委会副主席、阮惠步行街、黎利街、“Hozo Super Fest”国际主舞台、“Hozo International Inspired Talent”舞台
-
-
----
-### 巴西南部一养老院发生火灾致13人死亡
-
-*2026-12-26 09:08｜杨家和、陈昊佺*
-
-据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
-
-標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
-
-
----
-### 冷空气南下影响中部，南部明早气温将降温
-
-*2026-12-26 08:39｜福厚*
-
-据国家气象水文预报中心消息称，12月26日清晨，强劲冷空气已影响中部南面部分地区。此前，这股冷空气团已将影响范围从北部逐步扩展至中部。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/theo-du-bao-ha-noi-ret-dam-nhiet-do-thap-nhat-ve-dem-va-sang-trua-chieu-nang-troi-hanh-kho-8711.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>据气象预报，河内市天气严寒，夜间及清晨气温最低，午间至下午转晴，气候干冷。图：福厚</em></p>
-
-今(26)日清晨，中部多地气温降至15至16摄氏度。北部地区气温普遍在14至16度之间，山区为11至13度，局地低于10度。预报今晚，北部和中部地区气温还将进一步下降。本轮寒潮的最冷时段将出现在今晚至明早（12月27日）。预报显示，在此轮降温过程中，北部地区最低气温普遍为8至11度，山区为4至7度，高寒山区局地将低于3度。
-
-河内市无雨，大范围出现严寒且气候干冷，最低气温普遍维持在9至11度。从清化至河靖一带最低气温为9至12度。从广治至顺化市天气寒冷，最低气温在14至17度之间。
-
-在持续南压过程中，冷空气与暖湿气流交汇，给中部地区带来明显降雨。据国家气象水文预报中心预报，今天从广治至岘港市，以及从广义至德乐各省东面区域将出现中到大雨，局地有特大强降雨和雷暴。
-
-在南部地区，白天天气依然晴朗，但受冷空气向南扩散影响，整体气温较前几日有所回落；傍晚时分部分地区可能出现阵雨和雷暴。预计明早（12月27日），南部地区气温将明显下降。
-
-至于胡志明市，据南部气象水文台预报，沿河低洼地带面临潮汛引发的内涝风险。自12月25日傍晚起，本市多个区域已出现积水内涝现象。未来2至3天内，受潮汛期影响，胡志明市各河流、河涌水位仍将持续上涨，预计超过三级警戒线。
-
-標籤：国家气象水文预报中心、南部气象水文台、潮汛、冷空气、三级警戒线、南部地区、北部地区、胡志明市、寒冷、气溫
 
 
 ---
@@ -1292,37 +1270,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
-### 越南批准《至2035年国家水资源战略和2075年展望》
-
-*2026-12-23 07:26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fpotal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551-3102-3575.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
-
-据越通社报道，越南政府副总理胡国勇近日签署第2495号决定，批准《至2035年国家水资源战略和2075年展望》。
-
-战略提出，到2035年，越南将实现主要流域水资源规划全覆盖，建立以数字技术为基础的智能化水资源管理体系，主动调配跨省流域水资源，加强水源保护和供水基础设施建设，全面提升国家水资源安全保障能力。
-
-根据战略，到2035年，越南所有主要流域均须制定水资源规划，所有跨省流域水资源将依据水源情景、决策支持工具和实时数据进行主动调配。国家水资源信息系统和数据库将实现统一、互联互通、安全运行，确保数据准确、完整、动态更新和共享。
-
-在水资源保护和防灾方面，越南将加强森林保护和水源涵养，恢复退化、枯竭及受污染水源，严格管理已列入禁止填埋名录的湖泊、池塘和湿地，重点防范河内、岘港、胡志明市和芹苴等城市内涝。同时，加强干旱、缺水、海水入侵、洪涝、河岸侵蚀和地面沉降等灾害防治，保护河流行洪空间。
-
-在基础设施建设方面，越南将提高水库蓄水能力，优化现有水利工程运行，研究建设多目标蓄水和调节工程。优先加大对城市供水设施，特别是九龙江平原、河内、胡志明市，以及北部山区、中南部沿海和西原等经常发生干旱、缺水和海水入侵的地区的投资和升级改造力度。同时，加强乡镇、跨乡和农村供水设施建设，重点保障少数民族地区、山区和特别困难村庄的生活用水。
-
-战略还强调以数字技术推动水资源治理现代化，应用大数据、人工智能（AI）、物联网（IoT）和数字孪生技术，加强水资源监测、预测、预警和调配，实现实时监管和数据共享。越南将完善国家水资源数据库，推动水资源开发利用申报和登记数字化，并加强基础调查，重点寻找特困地区、缺水地区、受气候变化影响严重地区及有人居住岛屿的生活水源。
-
-展望2075年，越南力争建成先进、现代、高效的水资源治理体系，全面运用数字孪生技术开展水资源调配，完善从水源到用水主体的统一管理法律体系，使国家水资源安全指数跻身全球水资源安全保障水平较高的国家行列。
-
-標籤：第2495号决定、至2035年国家水资源战略、越南政府副总理、胡国勇、水资源规划、国家水资源信息系统、智能化水资源管理、水源保护
-
-
----
 ### 2027年起惠及民众的人口政策
 
 *2026-12-26 06:35｜玉蓉*
 
 2027年起实施的新人口政策，重点鼓励生育两个孩子，支持婚前健康检查、产前筛查及老年人照护。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/muc-sinh-thap-8948jpg-2717.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fmuc-sinh-thap-8948jpg-2717.jpg&q=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
 
 据越南卫生部人口局称，2026年越南总和生育率预计为每名妇女生育1.90个孩子，低于2.1个孩子的更替水平生育率。在生育率下降的背景下，多个地方已出台支持女性生育的政策。
 
@@ -1332,7 +1286,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 根据新规定，若村、乡当年生育的女性中，至少60%生育两个孩子以上，并连续3年保持这一比例，即可获得鼓励和支持。若连续保持5年，补助标准将更高。负责符合上述标准地区的人口工作协作者也属于支持对象。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vowklcvo/2026_12_24/img-8012-2-4335.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvowklcvo%2F2026_12_24%2Fimg-8012-2-4335.jpg.webp&q=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
 
 另一项新内容是将婚前健康咨询和检查指标纳入鼓励政策。根据规定，若一个乡连续3年达到婚前接受健康咨询和检查的男女比例不低于90%，即可获得补助。
 
@@ -1397,6 +1351,42 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 在此基础上，阮孟强副主席传达了将食品安全厅改组为卫生厅直属食品安全分局的方针。胡志明市人委会领导要求发展现代化、多层次、专业化医疗体系，朝东盟区域医疗保健中心的目标迈进；重点开展全民健康检查和风险分级，提升医疗站服务质量，加强老年人保健，按风险管理食品安全，并加快人工智能、电子病历应用及KPI绩效管理。
 
 標籤：胡志明市、卫生厅、医疗部门、175军医医院、全民体检、电子病历、健康档案、基层医疗、专科医疗、医疗服务
+
+
+---
+### 2026 HOZO国际音乐节：彰显富有胡志明市特色的音乐品牌
+
+*2026-12-26 09:01｜小新、黄潮*
+
+12月25日晚，2026年第六届胡志明市国际音乐节—— Hò Dô（HOZO）在胡志明市西贡坊黎利街和阮惠步行街隆重开幕。本次活动于12月25和26日连续两晚免费向公众开放，预计将吸引超过20万人次观众到场。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-khai-mac-ho-do-2026-3542.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
+
+以“世界音乐之城”（City of world music）为主题，2026年Hò Dô国际音乐节成为汇聚越南及国际多代音乐人的艺术盛会。
+
+本届音乐节的一大亮点是采用两大艺术空间并行运作的模式：设于黎利街的“Hozo Super Fest”国际主舞台，以及位于阮惠步行街的“Hozo International Inspired Talent”舞台（致力于打造社区文化空间及新生代音乐人的孵化平台）。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
+
+﻿各位代表出席2026年Hò Dô国际音乐节开幕式。图：黄潮
+
+胡志明市人委会副主席阮孟强在开幕式致辞中评价指出，Hò Dô国际音乐节是将艺术与旅游、商业、服务业及科技有机融合的成功实践模式。
+
+阮孟强副主席强调：“胡志明市已将发展文化产业确立为重要战略方向之一，旨在打造具有高附加值、广泛传播力以及国际市场发展与竞争力的文化产品。本市承诺将继续与国内外各机构、企业及广大文艺工作者携手同行，共同推动构建专业化、现代化、富有浓郁地方特色的音乐产业创作、合作与发展生态。”
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
+
+﻿歌手高柏兴献上融合当代音乐与本土文化素材的精彩节目。
+
+在总导演兼音乐人辉俊的统筹执导下，2026年Hò Dô国际音乐节呈现出多元包容的音乐版图，涵盖流行音乐（Pop）、独立摇滚（Indie Rock）、另类摇滚（Alternative Rock）、迷幻摇滚（Psychedelic）、放克（Funk）、爵士（Jazz）、蓝调（Blues）以及电子音乐等多种曲风。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
+
+﻿韩国GUGU乐队带来令人印象深刻的现场演出。图：黄潮
+
+在以“爱之城”（City of Love）为主题的开幕夜演出中，节目通过当代音乐与本土文化元素的交融碰撞，充分弘扬大爱精神，引发广泛的情感共鸣与社区联结。
+
+標籤：“爱之城”（City of Love）、2026年Hò Dô国际音乐节、阮孟强、文艺工作者、胡志明市、市人委会副主席、阮惠步行街、黎利街、“Hozo Super Fest”国际主舞台、“Hozo International Inspired Talent”舞台
 
 
 ---
@@ -1522,6 +1512,48 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
+### 越南旅游业的转型发展
+
+*2026-12-26 07:36*
+
+据越通社报道，开放40年后，越南旅游业已发展成为全球增长最快的旅游目的地之一。2026年前11个月，越南接待国际游客近2160万人次，并第七次荣获“世界领先遗产目的地”称号。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/1-potal-da-nang-hut-khach-voi-chuoi-trai-nghiem-dip-quoc-khanh-5882.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>游客参观岘港著名的金桥。图：越通社发</em></p>
+
+1960年成立时，整个旅游行业仅有9家酒店，共152间客房。随着机制逐步开放、住宿业所有制形式日益多样化，国际游客人数在1995年增至130万人次，2000年达到210万人次，并于2019年攀升至1800万人次的峰值，为国内生产总值（GDP）贡献约9.2%。
+
+克服新冠疫情的考验后，这一“无烟产业”继续创造令人瞩目的新纪录：2025年接待国际游客2120万人次，总收入超过1万亿元；2026年前11个月，国际游客人数接近2160万人次。2026年前9个月，在全球国际游客人数仅增长1.3%的情况下，越南的增幅达到14.5%，是全球平均水平的11倍以上。
+
+在全球旅游版图上，越南凭借9处联合国教科文组织世界遗产展现自身吸引力，并于2026年12月举行的世界旅游大奖评选中第七次荣获“世界领先遗产目的地”称号。
+
+然而，在荣誉光环背后，遗产管理面临着日益严格的要求。联合国教科文组织驻越南首席代表乔纳森·华莱士·贝克（Jonathan Wallace Baker）高度评价越南与社区紧密相连的“活态遗产”体系。
+
+2026年8月22日，越南党中央政治局颁布第26-号《决议》，其中提出在新时代将旅游业发展成为拳头经济产业。政府通过第263号《决议》中的行动计划，将该《决议》具体化。决议提出的目标为，到2030年越南接待国际游客4500万至5000万人次，国内游客1.6亿人次，旅游总收入达到800亿至900亿美元，旅游业直接贡献GDP的10%—12%；到2045年，接待国际游客7000万人次，跻身全球旅游竞争力最强的30个国家之列。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/2-potal-doan-chu-tich-quoc-hoi-hungary-tham-tinh-ninh-binh-3241.jpg?w=800&ssl=1&quality=75"></div>
+
+游客参观宁平省长安名胜群。图：越通社
+
+新时代的增长也伴随着严格的绿色发展要求，以避免以牺牲环境和特色为代价。在广宁市下龙湾，100%的旅游船只已安装油水分离设备，94%的泡沫浮筒已被替换，旅游景点的一次性塑料垃圾减少了90%。在会安、宁平等地，许多社区旅游经营单位已实行无塑料垃圾模式。
+
+如果说现代化基础设施和便利的签证政策是打开旅游之门的钥匙，那么真正吸引游客一次又一次重返越南的，则是当地真实的生活节奏、丰富深厚的地方美食文化以及人们发自内心的友善。
+
+美国退伍军人马克伊兹（Markeiz）如今是优兔频道MarkeizEatsVietnam的内容创作者。他与越南结缘七年的经历，充分展现了这种吸引力。马克伊兹说：“让越南与众不同的，正是这里完全发自内心的友善。”
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/3-khach-quoc-te-tham-quan-trai-nghiem-khu-pho-dao-ngoc-ngu-xa-ba-dinh-8836.jpg?w=800&ssl=1&quality=70"></div>
+
+国际游客参观河内五社玉岛街区。图：nhandan.vn
+
+美国游客罗恩·怀曼（Ron Wyman）自2002年至2026年间已七八次重返越南，至今仍保持着早上6点起床逛当地市场、观看居民在公园锻炼，或乘坐三轮车游览河内古街区的习惯。对他而言，“仅美食本身就足以成为一次旅行的理由”。
+
+在传统旅游推广活动持续开展的同时，社交媒体正通过富有感染力的竖屏视频开辟充满活力的新宣传渠道。TikTok平台上的#HelloVietnam活动调查显示，每三名用户中就有一人受到内容创作者的启发而产生旅行意愿，84%的用户愿意前往国内目的地旅游探索，话题标签#HelloVietnam的播放量超过15亿次。
+
+40年的革新事业推动越南旅游业发展成为全球增长领先的旅游目的地，2026年前11个月接待游客近2160万人次。在第26号《决议》的指引下，未来越南旅游业将全面推进体制、技术和绿色发展规范方面的重构，朝着建设高质量尖端经济产业的目标迈进。
+
+標籤：越南、美国、旅游业、旅游目的地、国际游客、“世界领先遗产目的地”称号、联合国教科文组织、世界遗产、美食文化、三轮车
+
+
+---
 ### 顺化旅游——从文化目的地迈向独具特色的遗产之城
 
 *2026-12-26 04:35*
@@ -1530,21 +1562,21 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 旅游业继续成为顺化市经济社会发展中的一大亮点。2026年前11个月，该市预计接待游客728万人次，同比增长24.6%；其中国际游客约225万人次，增长28.3%。旅游收入达18.47万亿元，增长57.3%，表明旅游资源开发效能不断提升，旅游业的经济效益也呈现积极增长态势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/hue-mien-tinh-lang-cua-du-lich-viet-8735137-1-9358.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhue-mien-tinh-lang-cua-du-lich-viet-8735137-1-9358.jpg&q=75"></div><p align="center"><em>2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发</em></p>
 
 这一成果得益于遗产保护、修复和价值弘扬方面的持续投入，基础设施的改善，旅游产品的多样化以及各类文化节庆活动的举办。四季顺化艺术节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。
 
 顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。历史价值、社区文化与自然景观的交融塑造了独特魅力，为开发有深度的旅游产品提供了优势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/201-7477.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F201-7477.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/202-9640.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F202-9640.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/60-9998.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F60-9998.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/27-9123.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F27-9123.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/46-579.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F46-579.jpg&q=75"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
 
 除资源优势外，创新开发模式正为目的地增添新吸引力。节庆、艺术演出、互动体验与数字技术的应用，让游客不仅停留在观光层面，更能亲身探索并与遗产互动；传统艺术与当代创意的结合，也拓宽了外界接触顺化文化的渠道。
 
@@ -1552,7 +1584,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 为保持增长势头并提升竞争力，顺化需高效开发资源、丰富产品供给、拓展客源市场并提升服务质量。越南国家旅游局局长阮重庆强调，要加强与国内主要中心城市及国际市场的航空联通；发挥遗产旅游和会奖旅游（MICE）优势，开发专题产品，打造相互衔接的旅游体验线路，旨在吸引更多游客并延长游客停留时间。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/hoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046-2273.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国家旅游局局长阮重庆。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046-2273.jpg&q=75"></div><p align="center"><em>越南国家旅游局局长阮重庆。图自越通社</em></p>
 
 加大对基础设施和高端住宿设施的投入、提升服务质量，也是满足高消费客群需求的重要举措。
 
@@ -1560,29 +1592,29 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 这一方向要求深入研究各市场尤其是国际客源的需求与特点，打造契合细分市场的产品，提升旅游人力资源质量，同时为企业和社区共同参与创造条件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/21088adddf1349ee8b2d6d4ca4ad180e-4506.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F21088adddf1349ee8b2d6d4ca4ad180e-4506.jpg&q=45"></div>
 
 宣传推广需突出重点，紧扣产品和目标市场，运用数据评估宣传推广成效，推进数字化转型与遗产数字化，以拓宽公众接触和体验顺化文化的渠道。
 
 据越南文化、体育与旅游部部长林氏芳清表示：“顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/avar-thanh-6485.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Favar-thanh-6485.png&q=75"></div>
 
 立足遗产基础，顺化正着力挖掘会奖旅游、文化产业、美食及生态旅游等潜力领域。古都遗迹群与会议、活动设施的结合，为促进会奖旅游发展并实现客源多元化创造了空间。美术、手工艺、美食、时尚与设计有望成为重要基石，赋予文化产业及创意经济产品独特吸引力。目前，部分相关模式已在古都遗迹群内实施，有助于将创意元素融入遗产空间。
 
 美食是得到顺化政府重视的特色优势。顺化正准备申报2027年联合国教科文组织创意城市网络，申报领域为美食。此外，活态美食博物馆、顺化集市与厨房探索之旅、顺化府邸饮食、素食及禅文化等创意构想，有望打造出独具特色的体验。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/du-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632-7776.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fdu-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632-7776.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485-1253.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485-1253.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756-1044.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756-1044.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757-5434.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757-5434.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924-9878.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924-9878.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/festival-hue-2024-le-hoi-am-thuc-chay-7421761-3484.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美食是顺化市重点发展的旅游优势。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Ffestival-hue-2024-le-hoi-am-thuc-chay-7421761-3484.jpg&q=75"></div><p align="center"><em>美食是顺化市重点发展的旅游优势。图自越通社</em></p>
 
 开展遗产经济价值评估研究也开辟了新路径。若获政府批准，遗产总经济价值（TEV）评估方案将率先在顺化古都实施，成为越南8项世界遗产系列评估项目中的首个试点，助力精准识别遗产对经济社会发展的价值与贡献。
 
@@ -1592,25 +1624,25 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 越南国家旅游局重点支持顺化推进跨区域旅游联动、打造专题产品、遴选重点市场并加强地方协作，其中重点是协同推进陵姑—景阳国家旅游区开发，力争按照《2021—2030年时期及2045年愿景越南旅游系统规划》获得认定，同时协助制作多媒体宣传内容及联动推广项目。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnanet-dai-noi-hue-net-co-kinh-ben-dong-song-huong-7972756-2671.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-dai-noi-hue-net-co-kinh-ben-dong-song-huong-7972756-2671.jpg&q=75"></div><p align="center"><em>顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/16-6576.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F16-6576.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/30-5220.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F30-5220.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/41-2645.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F41-2645.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/40-9931.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F40-9931.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnanet-201-2822.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-201-2822.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnenet-714.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnenet-714.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801-3583.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801-3583.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/29-8812.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F29-8812.jpg&q=50"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/54-8820.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F54-8820.jpg&q=75"></div>
 
 顺化市始终坚持将本市建设成为文化、遗产、绿色、智慧且可持续的城市，将文化特色保护与城市发展、旅游业、服务业发展及生活质量提升紧密结合。该市将继续发展文化产业与创意经济，提升顺化文化节（Festival Huế）品牌影响力，举办国家级和国际级文化、体育活动，并将“越南文化日”打造成年度活动。
 
@@ -1618,7 +1650,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 2026年的增长数据是一个积极信号，但顺化的长远目标不仅在于吸引更多游客，更在于打造有深度、难忘的旅行体验，鼓励游客延长停留时间、深入探索。当保护与创新同行、遗产融入生活、民众成为发展主体，顺化有望进一步确立其作为越南特色遗产城市的地位，让历史价值持续为未来赋能。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/721-4960.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>游客参观世界文化遗产——顺化古都遗迹群内的顺化京城旗台。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F721-4960.jpg&q=75"></div><p align="center"><em>游客参观世界文化遗产——顺化古都遗迹群内的顺化京城旗台。图自越通社</em></p>
 
 標籤：顺化旅游、遗产之城、四季顺化艺术节、第80号《决议》、第26号《决议》、阮重庆、林氏芳清、创意城市网络、遗产总经济价值（TEV）、陵姑—景阳国家旅游区
 
@@ -1652,15 +1684,15 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1764,15 +1796,15 @@ quangcaohoavan09@gmail.com;
 
 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1792,13 +1824,25 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 巴西南部一养老院发生火灾致13人死亡
+
+*2026-12-26 09:08｜杨家和、陈昊佺*
+
+据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+
+標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
+
+
+---
 ### 废塑料制成建筑砖块
 
 *2026-12-25 19:39｜映云*
 
 韩国首尔国立大学研究人员与Korea Science公司合作，成功研发出利用废塑料批量生产建筑材料的技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9692-4902.jpeg&q=75"></div><p align="center"><em>完全由废塑料制成的各类砖块。图片：首尔国立大学/NEWSWIRE</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9692-4902.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>完全由废塑料制成的各类砖块。图片：首尔国立大学/NEWSWIRE</em></p>
 
 以往采用模压方式逐件生产，如今研究团队改用连续挤压技术，将塑料加热后挤入模具成型。
 
@@ -1818,7 +1862,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-25 13:38*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/anh-an-ninh-mang-564.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fanh-an-ninh-mang-564.jpg&q=75"></div><p align="center"><em>附图。图自Vietnam+</em></p>
 
 据越通社报道，12月24日，在马来西亚将国家网络安全警戒级别从“中等”上调至“警戒”的背景下，马来西亚个人数据保护委员会呼吁各机构和民众加强个人数据保护措施。
 
@@ -1840,7 +1884,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
 
@@ -1852,7 +1896,7 @@ quangcaohoavan09@gmail.com;
 
 12月24日，俄罗斯宣布禁止146名欧洲人入境，以回应欧盟（EU）对俄实施的第22轮制裁。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/nga-9957jpg-6309.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fnga-9957jpg-6309.jpg&q=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
 
 据俄罗斯塔斯社报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，禁止入境名单已扩大，涵盖欧盟机构、欧盟成员国以及其他一些支持布鲁塞尔对俄制裁政策的欧洲国家的代表。
 
@@ -1944,7 +1988,7 @@ quangcaohoavan09@gmail.com;
 
 十、2026年世界杯以空前规模创下历史性里程碑
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV/vnanet_qt10.jpg.avif?w=800&ssl=1&quality=50"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV/vnanet_qt10.jpg.avif?w=800&ssl=1&quality=55"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
 
 2026年世界杯决赛阶段比赛于6月11日至7月19日在美国、加拿大和墨西哥的16座城市举行，标志着世界足球史上的一个重大转折点：参赛球队首次从32支增加至48支，比赛场次也从64场增至104场。西班牙队第二次夺得冠军。传奇球星莱昂内尔·梅西于8月底宣布退出国家队，时年39岁，因此这可能是他的最后一届世界杯。
 
@@ -1958,7 +2002,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -1970,7 +2014,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，新加坡警方12月24日凌晨发布消息称，一名40岁的印度籍巴士司机23日晚在多条高速公路上危险驾驶，并连续撞击其他车辆。警方在多次警告无效后开枪制止，该司机随后因伤势过重死亡。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_24/screenshot-2026-08-27-142833-9605-876-4166.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fscreenshot-2026-08-27-142833-9605-876-4166.png&q=75"></div>
 
 新加坡警方在一份声明中表示，警方于23日18时50分左右接到求助电话，随后展开追踪，并疏导周边交通。初步调查显示，该男子有精神疾病史，事发时有精神状态异常的迹象。
 
@@ -2038,7 +2082,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，联合国大会12月23日通过决议，任命主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9604-4998-8451.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9604-4998-8451.jpg&q=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
 
 安理会12月21日通过决议，建议联大任命波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，并决定不考虑任命波拉德为下一任联合国秘书长。联大决议根据安理会推荐作出任命，任期与安理会推荐一致。联大决议强调，遴选和任命下一任秘书长的程序将继续进行。
 
@@ -2082,7 +2126,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
@@ -2094,7 +2138,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
@@ -2106,7 +2150,7 @@ quangcaohoavan09@gmail.com;
 
 据俄罗斯RT电视台报道，瑞典知名汽车制造商沃尔沃汽车（Volvo Cars）近日宣布，计划出售其位于比利时根特市（Ghent）工厂的大部分股权，同时将其位于中国成都的工厂转让给吉利集团旗下子公司。这两项交易均属于沃尔沃更广泛的重组战略，旨在降低生产成本。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075001-3035-6854.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075001-3035-6854.jpg&q=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
 
 根据沃尔沃汽车于12月22日发布的公告，根特工厂将通过沃尔沃汽车、吉利汽车和吉利控股共同成立的合资企业，转型为多品牌生产中心。
 
@@ -2158,7 +2202,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
 
@@ -2194,13 +2238,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
@@ -2236,7 +2280,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：塞尔维亚、军工厂爆炸、遇难人数、贝尔格莱德、巴里奇地区、“第一火花”军工厂、西贡解放日报
 
@@ -2272,7 +2316,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，新加坡樟宜机场集团12月10日表示，该集团发生网络安全事件，大量与航班预订相关的个人资料被外泄，包括约170万名乘客的护照信息。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 樟宜机场集团告知，事件于12月6日被发现，集团一个云端计算环境遭未经授权访问。该环境用于运行辅助系统，机场关键系统未受影响。初步调查显示，此次事件未涉及信用卡或银行账户资料。
 
@@ -2378,7 +2422,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_21/nga-6951-8563-7773-3896.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_21%2Fnga-6951-8563-7773-3896.jpg&q=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
 
 拉夫罗夫的表态是在美国总统特使史蒂夫·威特科夫和贾里德·库什纳正在乌克兰和俄罗斯之间进行穿梭外交背景下作出的。
 
@@ -2438,6 +2482,28 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 
 ---
+### 冷空气南下影响中部，南部明早气温将降温
+
+*2026-12-26 08:39｜福厚*
+
+据国家气象水文预报中心消息称，12月26日清晨，强劲冷空气已影响中部南面部分地区。此前，这股冷空气团已将影响范围从北部逐步扩展至中部。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/theo-du-bao-ha-noi-ret-dam-nhiet-do-thap-nhat-ve-dem-va-sang-trua-chieu-nang-troi-hanh-kho-8711.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>据气象预报，河内市天气严寒，夜间及清晨气温最低，午间至下午转晴，气候干冷。图：福厚</em></p>
+
+今(26)日清晨，中部多地气温降至15至16摄氏度。北部地区气温普遍在14至16度之间，山区为11至13度，局地低于10度。预报今晚，北部和中部地区气温还将进一步下降。本轮寒潮的最冷时段将出现在今晚至明早（12月27日）。预报显示，在此轮降温过程中，北部地区最低气温普遍为8至11度，山区为4至7度，高寒山区局地将低于3度。
+
+河内市无雨，大范围出现严寒且气候干冷，最低气温普遍维持在9至11度。从清化至河靖一带最低气温为9至12度。从广治至顺化市天气寒冷，最低气温在14至17度之间。
+
+在持续南压过程中，冷空气与暖湿气流交汇，给中部地区带来明显降雨。据国家气象水文预报中心预报，今天从广治至岘港市，以及从广义至德乐各省东面区域将出现中到大雨，局地有特大强降雨和雷暴。
+
+在南部地区，白天天气依然晴朗，但受冷空气向南扩散影响，整体气温较前几日有所回落；傍晚时分部分地区可能出现阵雨和雷暴。预计明早（12月27日），南部地区气温将明显下降。
+
+至于胡志明市，据南部气象水文台预报，沿河低洼地带面临潮汛引发的内涝风险。自12月25日傍晚起，本市多个区域已出现积水内涝现象。未来2至3天内，受潮汛期影响，胡志明市各河流、河涌水位仍将持续上涨，预计超过三级警戒线。
+
+標籤：国家气象水文预报中心、南部气象水文台、潮汛、冷空气、三级警戒线、南部地区、北部地区、胡志明市、寒冷、气溫
+
+
+---
 ### 海军第二区助力渔民出海守海
 
 *2026-12-25 21:59｜孟胜*
@@ -2484,7 +2550,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 胡志明市城市交通管理运营中心（所属市建设厅）对西贡河隧道（守添隧道）进行检测，以评估隧道结构现状、承载能力及安全状况。该隧道投入运营已有15年。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9716-7080.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市对西贡河隧道通车15年后进行检测。茶江</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9716-7080.jpg&q=75"></div><p align="center"><em>胡志明市对西贡河隧道通车15年后进行检测。茶江</em></p>
 
 12月25日晚，胡志明市城市交通管理运营中心主任段文晋接受《西贡解放报》记者采访时表示，检测工作从当晚开始，如进展顺利，预计2至3个晚上即可完成。
 
@@ -2616,33 +2682,33 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 傍晚时分，胡志明市多条街道已洋溢着浓厚的圣诞气氛。随着夜幕降临，上街的人潮逐渐增多。下班后，不少家庭带着孩子外出游玩，年轻人也相约逛街、聚餐和拍照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9654-9676.jpeg&q=75"></div><p align="center"><em>圣诞节期间，少儿拍照留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9654-9676.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节期间，少儿拍照留念。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9655-8256.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9655-8256.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 胡志明市中心涌现欢度圣诞的人潮。
 
 在胡志明市中心，崛起街、黎利街、黎笋街、阮惠街等街道灯火璀璨。各大购物中心、酒店及商店前，圣诞树、圣诞老人、驯鹿和各种主题布景装饰得格外亮眼。不少小朋友穿上圣诞老人服装，戴着红帽子，兴高采烈地跟随父母上街欢度佳节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9656-5657.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9656-5657.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9657-1218.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9657-1218.jpeg?w=800&ssl=1&quality=75"></div>
 
 民众在钻石广场购物中心前拍照。
 
 市圣母大教堂、市中心邮局及阮文平书香街是圣诞期间许多人选择前往的地点。今年，市圣母大教堂装设了多彩LED灯饰，在市中心格外醒目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9658-8167.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9658-8167.jpeg?w=800&ssl=1&quality=75"></div>
 
 民众在圣母大教堂前参观、拍照，欢度圣诞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9659-5277.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9659-5277.jpeg?w=800&ssl=1&quality=75"></div>
 
 民众在圣母大教堂前留下美好照片。
 
 除了教堂，不少购物中心也举办圣诞游乐活动及文艺表演，成为许多有小孩的家庭在平安夜聚餐、购物和游玩的好去处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9660-95.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9660-95.jpeg?w=800&ssl=1&quality=75"></div>
 
 少儿在左关教堂弥撒结束后表演圣诞舞蹈节目。
 
@@ -2660,7 +2726,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 在土龙木坊，通往富强主教座堂的各条道路上人潮络绎不绝，民众纷纷前来参观，并在灯光璀璨的主题布景旁拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9662-3522.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9662-3522.jpeg?w=800&ssl=1&quality=75"></div>
 
 富强主教座堂在圣诞夜灯火璀璨。
 
@@ -2684,7 +2750,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月24日下午，胡志明市市委宣教处与胡志明市文体厅配合举行新闻发布会，通报胡志明市经济社会相关情况。发布会由胡志明市市委宣教处副主任曾友锋、胡志明市文体厅副厅长阮玉回共同主持。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg&q=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
 
 胡志明市公安厅社会秩序行政管理警察科副科长胡氏领上校表示，情义快速响应小组通过连接1022热线，协助民众在家办理死亡登记，是行政改革工作与“民运巧手”运动相结合的转折点，推动服务模式从等待民众前来提交卷宗，转向主动上门服务。
 
@@ -2725,67 +2791,3 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 在迎来微凉天气之前，12月25日和26日南部地区整体天气仍较为闷热。白天晴朗，最高气温普遍为32至35摄氏度，部分地区超过35摄氏度。民众需留意12月25日和26日局地可能出现反季节雷阵雨，部分地方或有中雨、大雨，并伴有雷电。
 
 標籤：南部天气、胡志明市、南部气象水文台、冷空气、微凉天气、反季节雷阵雨、同奈省、河内、严寒天气、西贡解放日报
-
-
----
-### 独特创意：3500多个方便面包装袋变身圣诞树
-
-*2026-12-24 19:06*
-
-据越通社报道，近日，嘉莱省民众兴致勃勃地前往观赏位于归仁西坊“NNC回收园”内的一棵由3500多个各类方便面包装袋编织、拼接而成的圣诞树。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-gia-lai-y-nghia-cay-thong-noel-duoc-tet-noi-bang-hon-3500-vo-my-tom-cac-loai-9241798-5225.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。图自越通社</em></p>
-
-阮娥残疾人辅助分会会长阮氏清娥表示，这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。在此期间，大家齐心协力将废弃方便面包装袋收集到园内，进行分类并用104根塑料绳将包装袋编织、连接起来。最终成品是一棵从地面到树顶高逾6米、底座直径超过2米的圣诞树。
-
-前来观赏圣诞树的绥福乡居民阮成龙分享道，利用方便面包装袋制作圣诞树极具意义。这项活动不仅能增强社区居民的环保意识，倡导减少使用对环境不利的产品，增加环保产品的使用，还为在“NNC回收园”的残疾儿童提供了展示才能、发挥创造性思维以及锻炼身体的机会。通过大家前来参观、了解并在圣诞树旁拍照留念，孩子们也有了更多交流互动的机会，从而更早地融入社会。
-
-“NNC回收园”建在一片占地近1公顷的土地上。这里专门将看似无用、被视作垃圾的废旧物品转化为生活中的实用之物，尤其是为弱势群体创造了就业机会、收入来源和融入社会的平台。
-
-標籤：阮娥残疾人辅助分会、阮氏清娥、NNC回收园、归仁西坊、嘉莱省、圣诞树、残疾儿童
-
-
----
-### 芒登森林一外国女游客迷路获救
-
-*2026-12-24 18:25｜阮庄*
-
-12月24日，广义省芒登乡人委会表示，职能部门近日成功救出一名在游览玉礼山时于森林中迷路的外国女游客。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/du-khach-sggp-647jpg-5006.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>职能力量找到女游客。图：芒登乡人委会</em></p>
-
-据悉，这名女游客（1977年出生）于12月23日上午开始行程，骑摩托车前往芒登乡昆图朗村，随后将摩托车停放在吊桥附近，继续徒步上山。途中，她误入德克乡辖区的森林区域。由于地形险峻，无法辨认出口方向，女游客将自己的定位发送给朋友，请求协助。
-
-当天下午约15时30分，广义省林检分局第六区域林检站接到女游客朋友提供的信息。随后，林检站联合芒登乡公安、昆雷林业一成员有限责任公司、森林保护力量、村长及昆图朗村民展开搜寻。
-
-搜寻过程中，职能力量始终与女游客保持联系，安抚并指导她保持冷静，留在发送定位的位置，不要擅自移动，以便搜寻人员顺利接近。
-
-12月23日约17时45分，搜寻人员在德克乡462林区发现并接近这名女游客。当日约18时30分，女游客被安全带出森林，并被送往医院检查身体，之后返回住宿地点。
-
-標籤：芒登森林、外国女游客、迷路获救、广义省、芒登乡人委会、玉礼山、昆图朗村、德克乡、广义省林检分局、西贡解放日报
-
-
----
-### 金瓯机场完成升级改造后迎来首批航班
-
-*2026-12-24 17:34*
-
-12月24日上午，越南航空港总公司与越南航空公司及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-cang-hang-khong-ca-mau-don-nhung-chuyen-bay-dau-tien-sau-nang-cap-mo-rong-9243035-1529.jpg&q=75"></div><p align="center"><em>金瓯机场完成升级改造后迎来首批航班。图自越通社</em></p>
-
-据越通社报道，12月24日上午，越南航空港总公司（ACV）与越南航空公司（Vietnam Airlines）及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
-
-历经一年多施工后，总投资超过2.39万亿元的金瓯机场扩建升级项目自2026年12月24日起正式竣工并恢复运营，标志着当地航空交通基础设施取得重要突破，有助于金瓯省破除互联互通障碍，满足人民出行需求，为经济社会发展注入新动力。
-
-越南航空港总公司副总经理陈英羽在首航欢迎仪式上表示，金瓯机场在全省乃至九龙江平原的交通体系中占据重要地位，有助于将越南最南端地区与全国各经济、文化和旅游中心紧密相连。
-
-当天上午，金瓯机场连续迎来了三家航空公司的首航航班，包括越南航空公司从胡志明市飞往金瓯的首航航班、越南服务航空公司（VASCO）从胡志明市飞往金瓯的首航航班，以及越凤凰航空（VietPhoenixAir）从首都河内飞往金瓯的首航航班。
-
-在2026年12月24日至31日期间，金瓯—胡志明市往返航线执行每周4班，其中3班由空客A321执飞，1班由ATR72执飞。自2027年1月1日起，将增至每日2班，1班使用空客A321机型执飞和1班使用ATR72机型执飞。开航初期单程票价为85万元起（含税费）。
-
-将载客量更大的机型投入商业运营将大幅缩短出行时间，同时拓展“地角”地区与全国各大经济中心之间的客货运输能力。
-
-金瓯省人委会副主席吴武升表示，金瓯机场今日恢复运营并举行首航欢迎仪式是推介当地形象、潜力与优势的良好契机，为全省吸引资金投向可再生能源、工业区基础设施、旅游、海港服务及物流等领域创造了有利条件。
-
-標籤：金瓯机场、升级改造、首批航班、越南航空港总公司（ACV）、越南航空公司（Vietnam Airlines）、金瓯省人委会、陈英羽、越南服务航空公司（VASCO）、越凤凰航空（VietPhoenixAir）、空客A321

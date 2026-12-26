@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T08:00:00+00:00</updated>
+  <updated>2026-12-26T10:10:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sudan: Rival armies clash near Ethiopian border, both claim victory</title>
+    <updated>2026-12-26T10:10:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.</summary>
+    <category term="World"/>
+    <published>2026-12-26T10:10:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf</id>
+    <title>Boko Haram attack kills 56 Chadian soldiers, army says</title>
+    <updated>2026-12-26T09:45:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.
+</p>]]></content>
+    <link href="https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.</summary>
+    <category term="News"/>
+    <published>2026-12-26T09:45:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf</id>
     <title>Fire at retirement home in Brazil leaves several dead</title>
@@ -55,13 +77,13 @@
     <published>2026-12-26T07:09:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf</id>
-    <title>India News: 8 killed in explosion at illegal Meghalaya coal mine</title>
+    <id>https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf</id>
+    <title>India: Coal mine blast in Meghalaya kills 8</title>
     <updated>2026-12-26T04:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.
+    <content type="html"><![CDATA[<p>An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.
 </p>]]></content>
-    <link href="https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf"/>
-    <summary>An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.</summary>
+    <link href="https://www.dw.com/en/india-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf"/>
+    <summary>An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.</summary>
     <category term="News"/>
     <published>2026-12-26T04:56:00+00:00</published>
   </entry>
@@ -75,17 +97,6 @@
     <summary>Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.</summary>
     <category term="News"/>
     <published>2026-12-26T03:09:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sudan: Rival armies clash near Ethiopian border, both claim victory</title>
-    <updated>2026-12-25T20:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
-</p>]]></content>
-    <link href="https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.</summary>
-    <category term="News"/>
-    <published>2026-12-25T20:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the "energy shock that started in March" amid the outbreak of conflict between Iran and the US.</summary>
     <category term="News"/>
     <published>2026-12-17T14:54:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-all-1573-rdf</id>
-    <title>Is China's AI boom starting to show signs of being a bubble?</title>
-    <updated>2026-12-17T11:07:00+00:00</updated>
-    <content type="html"><![CDATA[<p>China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?
-</p>]]></content>
-    <link href="https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-all-1573-rdf"/>
-    <summary>China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?</summary>
-    <category term="Business"/>
-    <published>2026-12-17T11:07:00+00:00</published>
   </entry>
 </feed>

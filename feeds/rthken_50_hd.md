@@ -1,3 +1,41 @@
+### Kyiv attacked after truce ends
+
+*2026-12-26 17:21*
+
+Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Christmas ceasefire ended, killing one...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882922_1_20261226172124.jpg&q=75"></div>
+
+A resident walks on a dark street near a cafe powered by a generator during a power blackout in Kyiv after critical civil infrastructure was hit by Russian missile and drone strikes earlier. Photo: Reuters
+
+Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Christmas ceasefire ended, killing one person, wounding 13 and cutting power to parts of the capital, officials said. The first of three planned holiday pauses in fighting in the Russia-Ukraine war ended at 2101 GMT on Friday, just over an hour before Kyiv Mayor Vitali Klitschko reported the attack. Russia had also pounded the capital with missiles shortly before the first of three ceasefires began on Wednesday. Ukraine's state grid operator said Russia's overnight attack cut power to parts of Kyiv, as well as to users in Volyn, Zhytomyr and Zaporizhzhia regions. It said engineers were working to restore damage where the safety situation allowed. The latest attack piles more misery on residents of Ukraine's capital, who spent much of the two-day ceasefire without power. Ukraine's air force said on Saturday morning Russia attacked with an unspecified number of ballistic missiles and 73 drones, of which 56 were downed. More drones continued flying into Ukraine after that statement. Authorities in the central Ukrainian city of Vinnytsia said two people had been wounded there. Throughout the ceasefire, both sides reported battlefield clashes and drone attacks in areas close to the front. However, no long-range attacks on cities far from the battlefield were reported. Previous ceasefires in the war Russia launched in February 2022 had mixed success, with each side accusing the other of violations. A US-backed peace effort has so far produced few concrete results apart from exchanges of prisoners. Russia's defence ministry accused Ukraine of violating the ceasefire 3,210 times over the previous 24 hours, including thousands of drone strikes as well as an attack and six attempts to advance towards Russian positions. Ukraine's General Staff said Russian troops had broken the Christmas ceasefire 7,383 times since it started, killing and wounding civilians in frontline regions. Similar ceasefires are due to be observed from December 31 to January 2 to mark the New Year, and from January 6 to January 8 for the Orthodox Christmas. The US military said on Friday that both countries had halted major long-range attacks during the ceasefire. The Kremlin on Thursday rebuffed a proposal by Ukrainian President Volodymyr Zelenskiy to extend the first holiday ceasefire through January 8. Russian President Vladimir Putin told a television interviewer that Moscow had received no proposal on observing the ceasefires other than during the three two-day periods. (Reuters)
+
+
+---
+### Over 100 flights axed in Japan amid severe blizzard
+
+*2026-12-26 17:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882915_1_20261226163852.jpg&q=75"></div>
+
+New Chitose on Hokkaido is one of the airports inundated with snow. Photo: AFP
+
+Heavy snow forced airlines to cancel more than 100 flights in Japan on Saturday as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely visible and people shovelling snow to dig their cars out of parking spaces. People in Hokkaido should be alert for heavy snow, severe blizzards, and transport disruptions caused by snowdrifts, strong winds and high waves through Saturday, the local meteorological office said. Japan Airlines said it scrapped more than 80 flights flying to and from the northern Hokkaido and western Tottori prefectures, while All Nippon Airways cancelled around 30 flights. Airports were crowded with travellers in the holiday period, according to local media reports. In western Japan, the Tottori meteorological office issued a heavy snowfall alert on Saturday after 40 centimetres of precipitation was recorded over a period of six hours in the town of Daisen. Forecasters warned of further heavy snow in Japan through Saturday and Sunday. (AFP)
+
+
+---
+### Observatory issues frost warning
+
+*2026-12-26 17:01*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882909_1_20261226170137.jpg&q=75"></div>
+
+The observatory has warned that it will be very cold in the New Territories on Saturday night and Sunday morning. Photo: RTHK
+
+The observatory has issued a frost warning amid a cold snap that grips Hong Kong. The forecasters warned that ground frost is likely on Sunday morning on high ground or inland in the New Territories. Temperatures dropped to 10 to 12 degrees Celsius in the early hours of Saturday, with Tai Mo Shan recording a low of 1.1 degrees, according to the observatory. The cold weather warning, the third this winter, was issued on Friday. The strong monsoon signal has also been issued, with strong northerly winds expected. The minimum temperature on Saturday evening and Sunday morning will be about 9 degrees in the urban areas, and it'll be very cold in the New Territories, the observatory said. And it will remain cold on Monday morning before the mercury rebounds.
+
+
+---
 ### Public transport to get up to speed for Sunday influx
 
 *2026-12-26 16:45*
@@ -571,35 +609,3 @@ Singapore police fatally shot a driver who ploughed his employer's empty bus int
 The truce between China and the US was due to expire on January 10. File photo: AFP
 
 China and the United States have agreed to extend their trade truce by six months to July 2027. The Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10. Under the strategic guidance of the important consensus reached by the two heads of state at their meeting in Miami earlier this month, the economic and trade teams of the two sides agreed on the extension through consultations, the ministry said. The two sides will continue to maintain constructive communication through the China-US economic and trade consultation mechanism and jointly promote the steady development of bilateral economic and trade relations, it added. In a statement, a ministry spokesperson said the extension meets the expectations of the two peoples and will inject greater certainty and stability into China-US economic and trade cooperation and the world economy. It also fully demonstrates that, in the spirit of equality, respect and mutual benefit, the two sides can constructively manage differences and find solutions to problems through dialogue and cooperation, the spokesperson added. The trade truce was due to expire on January 10. (Agencies)
-
-
----
-### Seven arrested over 'smuggled' slimming jabs
-
-*2026-12-24 12:47*
-
-Customs officers arrested seven people and seized around 1,124 suspected controlled slimming injections, worth more than HK$2.3 million, being smuggled into the SAR in a series of operations earlier this month. The suspects, aged between 31 and 57, were arrested across five separate cases involving illicit online sales as well as smuggling via air and land. In two cases, investigators uncovered suspects illegally importing and selling the injections through social media platforms and raided a flat in Ma On Shan believed to be used as a storage centre. A man and a woman suspected of running the online shop, alongside a male and a female customer, were arrested. In three other import cases, officers intercepted incoming air and land consignments declared as ballpoint pens, glass bottles, and health supplements. They found the smuggled injections hidden inside the shipments. A truck driver and two consignees were subsequently arrested. Investigator Woo Suet-yi, from the Syndicate Crimes Investigation Bureau on Thursday said these unknown goods had not been stored properly, posing serious health threats to users. “During the investigation, we found that the goods were not stored at the required temperature, raising questions about their transit and storage conditions,” she said, citing serious doubts about the quality and safety of these products. “Therefore, we urge the public not to buy slimming injections of unknown origin online." Woo said all seven suspects have been released on bail pending further investigation and did not rule out the possibility of more arrests. Senior pharmacist Chan Hon-wah from the Department of Health warned that the public could face health risks if they purchase drugs from unknown sources or through illegal means. He reminded residents that pharmaceutical products that contain Part 1 poisons and prescription drugs can only be taken under a doctor’s supervision.
-
-
----
-### Over 29mn subsidies granted in China population push
-
-*2026-12-24 12:35｜Robert Yeap*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882698_1_20261224120340.jpg&q=75"></div>
-
-The number of newborns has remained at eight million despite a decline in births in recent years. File photo courtesy of Xinhua
-
-China has granted childcare subsidies to more than 29 million people across the country since the beginning of this year, according to data released by the National Health Commission on Thursday. It said applications for the 2026 childcare subsidy will remain open through the end of this year. The country introduced a nationwide childcare subsidy programme in 2025, offering an annual tax-free subsidy of 3,600 yuan for each child under the age of three. China has developed a full-cycle maternity support system covering pre-pregnancy, pregnancy and childbirth, and child-rearing, including maternity allowances, childcare subsidies, medical insurance reimbursement, and affordable childcare services, to ease the financial burden on families with children. These policies are among China's broader efforts to build a birth-friendly society amid declining birth rates and an ageing population. Building a "birth-friendly society" has become a key focus of the latest 15th Five-Year Plan. The outline sets out measures, including incentives to encourage births and efforts to reduce the costs of childbirth, childcare and education. China's population currently stands at 1.405 billion, and the fundamentals of China as a populous country remain unchanged, commission chief Lei Haichao has said. Although the number of newborns has declined in recent years, it has remained at around eight million, a number very few countries can match, he added. (Xinhua)
-
-
----
-### Visitors flock to HK to soak up festive atmosphere
-
-*2026-12-24 12:31*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882700_1_20261224123100.jpg&q=75"></div>
-
-Long queues were seen at the West Kowloon High-Speed Rail Station as people headed out of Hong Kong for the Christmas break. Photo: RTHK
-
-Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up the festive atmosphere. At West Kowloon High-Speed Rail Station, one visitor, Sun, from Shenzhen said that, with Christmas not being a public holiday across the border, he had planned a day trip to the SAR. “Hong Kong has great Christmas vibes, better than on the mainland. I’m planning a city walk through Mong Kok, Tsim Sha Tsui and Central,” he said. “I’m not planning to go shopping. I might grab a bite at some local eateries and visit sightseeing spots to take in the harbour view. I expect to spend around HK$500 for the day.” Another visitor, a woman surnamed Li, is travelling with two friends from Guangzhou and plans to spend about HK$3,000 on cosmetics. “We travel to Hong Kong very often because it feels so familiar. It’s mainly Cantonese-speaking, so we feel right at home here,” she said. “I feel warmly welcomed, and the festive atmosphere feels different from other places. There are lots of Christmas trees, such as at China Hong Kong City and on Hong Kong Island – they look great, and I plan to take photos there.” Meanwhile, a couple from Shanghai said they expected to spend around 40,000 to 50,000 yuan during their three-day stay, with plans to buy new phones, toys and souvenirs. Further afield, a couple from Singapore turned to artificial intelligence to help plan their itinerary in Hong Kong. “We used AI to do a search and put together a guide,” the husband said. “It recommended WinterFest at the Peak, walking around Tsim Sha Tsui to see the parks and Christmas lights.” Long queues were also seen at the station on Thursday morning as people headed out of Hong Kong for the Christmas break. A traveller, who gave her name as Wong, is heading to Jiangxi for its wintry climate and arrived early to beat the crowds. “The tour leader said we need an hour and a half to get through immigration and clearance,” she said. “I hope to see snow, and mostly just take in the beautiful natural scenery.” Wong said she and her friends chose to spend Christmas on the mainland because taking the high-speed rail was more convenient than a long-haul flight, and she had never visited Jiangxi before. The Travel Industry Council said around 1,900 tour groups are expected to depart Hong Kong between December 20 and 29, similar to last year's figure. The council's executive director, Fanny Yeung, said short-haul tours account for the bulk of the bookings. "Because this year's Christmas holiday, counting weekends, only has three days, short-haul tour groups account for more. The most popular destinations are in the Greater Bay Area, within Guangdong. Some themed tours are the most popular, such as those including concert tickets or celebrity galas," she said. Yeung added that more than 65 percent of tour groups are taking the high-speed rail instead of flights due to high fuel surcharges.

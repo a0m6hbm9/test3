@@ -1,3 +1,97 @@
+### 多区自来水反复浑浊 张庆信促水务公司彻查
+
+*2026-12-26 10:00｜Wee Sing Chia*
+
+（民都鲁26日讯）民都鲁多个住宅区居民长期面对自来水浑浊问题，尽管多次向有关单位投诉，水务人员也曾上门处理漏水及进行管道冲洗，但水质异常始终未获根本解决，近期更频密发生，严重影响居民日常生活。
+
+对此，民都鲁区国会议员拿督斯里张庆信严正促请砂水务有限公司立即正视问题，彻底调查水质异常原因，不能让居民长期承受不必要的生活负担。
+
+张庆信表示，他近日连续接获居民投诉，其中一名住在丹绒峇都一带的居民，长期面对自来水浑浊问题。据了解，丹绒峇都、民都鲁花园、丽雅花园及幸运花园等多个住宅区，也有居民反映类似情况，有关单位有必要确认实际受影响范围及水质异常原因。
+
+根据投诉者提供的资料，其住家早在2026年8月便出现水压不足的问题。当时，他曾向当地议员寻求协助，却被建议自行安装水泵改善水压。
+
+投诉者认为，要求居民自行安装水泵并非解决供水问题的理想方案，确保正常及稳定供水本来就是水务单位应尽的责任，因此他继续向砂水务公司反映情况。随后，水务人员上门检查并处理漏水问题。
+
+然而，自2026年10月起，其住家陆续出现自来水浑浊的情况，而且问题持续至今。投诉者指出，过去大约每隔两三天才发生一次，但近期明显恶化，一天内可能反复出现数次，甚至在短短几分钟内再次发生。
+
+他举例，有时正在冲凉时，水质看似已经恢复清澈，但不到五分钟又再次变得浑浊，迫使他重新打开水龙头排水，直到水色逐渐转清，才敢继续冲凉。
+
+面对持续发生的水质问题，投诉者于2026年12月22日再次向其他议员反映，希望协助跟进，但问题仍未改善。他随后于12月24日再次向砂水务公司民都鲁分局投诉。截至其提供资料时，家中的水质问题仍未获得妥善解决。
+
+投诉者表示，反复出现的水质问题不仅造成困扰，也浪费大量水资源。每次水质变得浑浊，都必须花费额外时间排水等待，不仅增加水费及购买矿泉水的开销，也严重影响日常生活。
+
+更令人困扰的是，即使住家外已安装滤水器，仍无法有效改善问题，连洗过的衣物及毛巾也受到影响。由于无法安心使用自来水煮食及饮用，家中还必须额外购买矿泉水，进一步加重经济负担。
+
+张庆信指出，居民缴付水费，理应获得稳定及符合安全标准的自来水，而不是每天打开水龙头都必须担心水质是否干净，甚至连冲凉也得等待浑浊的水排走。
+
+“长期面对异常水质，不仅影响居民煮食、饮用、洗澡及清洁等基本生活需求，也可能带来潜在健康风险。若居民连最基本的用水安全都无法获得保障，甚至必须额外花钱购买矿泉水，这已经不只是生活上的不便，更反映出供水服务及管理有必要受到认真检视。”
+
+“过去小弟已多次通过内部沟通及不同管道向有关单位反映民生问题，但居民面对的实际情况始终没有获得令人满意的改善。我不希望民众的投诉只是被记录下来，随后便不了了之，这不是应有的服务质量和态度！”
+
+他说，不能每次居民投诉，就只是派人进行简单冲洗，过几天问题又再次发生。他质问，有关单位到底有没有查明问题根源？如果没有找出真正原因，再多次冲洗也只是治标不治本，最终受苦的还是居民。
+
+张庆信也质疑砂水务有限公司管理层的监督及处理态度，尤其面对同一个问题反复发生，首席执行员及高层管理人员是否真正了解居民的困境，为何至今没有亲自前往受影响地区实地勘查。
+
+“难道每次发生水质问题，有关单位唯一想到的解决方式就是冲洗吗？水务公司有没有从源头调查，包括水处理厂的运作、处理程序，以及整个输水系统是否出现异常？如果问题一再发生，就必须深入检查整个供水环节，而不是每次等到居民投诉，才安排人员冲洗管道。”
+
+他认为，管理层也有必要检视现有的监督及处理机制，不能让居民反复投诉，却始终无法获得根本解决。
+
+“人民的投诉不是可以随意记录，处理一下便不了了之的事情。尤其涉及基本生活用水及水质安全的问题，更不应该被当成小事。我希望管理层真正重视人民的声音，亲自了解情况，并给人民一个交代！”
+
+张庆信严正促请砂水务有限公司立即派员前往受影响住宅区，展开全面水质检测及供水系统检查，查明浑浊水反复出现的真正原因，并确认是否涉及输水管道、水处理厂或其他供水环节。
+
+他也要求有关单位扩大检查范围，关注丹绒峇都、民都鲁花园、丽雅花园及幸运花园等地区，并提出明确的改善方案及时间表，向居民交代调查结果。
+
+张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.48.57.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
+
+
+---
+### 圣多玛座堂欢庆圣诞 砂元首与总理亲临同庆
+
+*2026-12-26 09:39｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-78.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋26日讯）砂元首敦旺朱乃迪与砂元首后杜潘弗兹雅，今日出席在古晋圣多玛教堂举办的圣诞节开放门户活动。元首伉俪抵达时，受到砂总理阿邦佐哈里与其千金达央诺姬韩的迎接。
+
+活动在两首圣诞歌曲的歌声中拉开序幕，随后由圣多玛座堂长许统民牧师主持开幕祷告。
+
+接着，由砂汶圣公会主教拿督唐纳祖致欢迎词，随后由砂总理致词。
+
+砂元首也在会上颁发5000令吉的爱心捐款予3个慈善团体，分别是古晋自闭症协会、砂儿童癌症协会，以及砂特殊儿童家长协会。
+
+
+---
+### 蔡文铎盼联邦政局早日恢复稳定 砂持续优化营商环境
+
+*2026-12-26 09:35｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot_2026_1226_104353.png?w=800&ssl=1&quality=75"></div>
+
+（古晋26日讯）砂工商联合总会会长拿督蔡文铎衷心祈愿联邦政局能够早日恢复稳定，并呼吁各政党领袖摒弃政治歧见，以国家利益和人民福祉为重，超越党派利益。
+
+他在发表2027年元旦献词时指出，该会对当前联邦政府所面对的政治动荡深表关注。
+
+“倘若政局持续不明朗，势必影响投资者的信心，打击工商界的经商信心，并对国家的经济增长与发展带来负面影响。”
+
+他说，稳定的政局、连贯的政策以及良好的施政，是推动经济持续增长与国家繁荣发展的重要基石。
+
+与此同时，蔡文铎代表砂工商联合总会，衷心祝贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在其高瞻远瞩的领导下，带领砂政党联盟（GPS）在刚落幕的砂选举中取得压倒性的胜利。
+
+“随着砂政府再次获得人民的强力委托，我们期待各项经济与发展政策能够持续稳健地推行，并寄望砂能够全面实现2030年后冠病疫情发展策略所制定的各项愿景与目标，尤其是在经济繁荣、社会包容及环境永续发展三大领域取得丰硕的成果。”
+
+他称，在砂迈入新的发展阶段之际，该会期待政府进一步优化营商环境，提升本地企业的竞争力，吸引更多优质投资，并为人民创造更多优质的就业与创业机会。
+
+展望未来，蔡文铎说，该会将继续与政府及各相关利益方保持密切合作，致力于为砂打造一个更加完善、更具竞争力及韧性的营商环境。
+
+“让我们怀抱新的希望，坚定信心，携手并进，共同开创砂更加美好与繁荣的未来。祈愿2027年是政局稳定、百业兴旺、全民共享繁荣的一年！”
+
+值此辞旧迎新之际，蔡文铎也向全体砂人民，尤其是工商界同仁，致以最诚挚的新年祝福，祝愿大家在新的一年里身体健康、阖家幸福、事业兴旺，并迎来更多的发展机遇。
+
+
+---
 ### 捍卫多元宗教和谐 砂拨6.85亿挺UNIFOR
 
 *2026-12-26 08:44｜Bong Yi Sien*
@@ -41,6 +135,130 @@
 西马方面，受影响的地区包括登嘉楼全境、彭亨的关丹、北根和云冰，以及柔佛的丰盛港和哥打丁宜。当地预料将持续降雨至星期天（12月27日）。
 
 当局促请受影响地区的民众提高警惕，时刻留意最新天气变化，并提前做好防范准备。
+
+
+---
+### Mayat mangsa bot karam di Wallace Bay ditemukan
+
+*2026-12-25 10:57｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T171903.983.jpg?w=800&ssl=1&quality=75"></div>
+
+TAWAU, 25 Dis: Mayat lelaki yang dilaporkan hilang selepas bot nelayan karam di perairan Wallace Bay, Pulau Sebatik, semalam ditemukan di kawasan bakau pesisir Sungai Gagasan, petang tadi.
+
+Mangsa, Syed Mohd Idrus Syed Umar Ali, 37, ditemukan pasukan penyelamat pada pukul 1.48 petang ketika air surut.
+
+Maritime Rescue Sub Centre (MRSC) Kota Kinabalu dalam kenyataan hari ini memaklumkan mayat mangsa dibawa ke Jeti Gunasama APMM-PPM sebelum diserahkan kepada polis untuk tindakan lanjut.
+
+“Ahli keluarga mangsa turut berada di lokasi bagi proses pengecaman dan mengesahkan identiti mangsa yang dicari,” menurut kenyataan itu.
+
+Dalam kejadian kira-kira pukul 4.10 pagi semalam, bot nelayan berkenaan dilaporkan karam dipukul ombak ketika dalam perjalanan pulang selepas menangkap ikan.
+
+Operasi mencari dan menyelamat (CARILAMAT) yang memasuki hari kedua hari ini meliputi kawasan seluas 47 batu nautika persegi menerusi pencarian di laut dan pemantauan udara.
+
+Sebanyak enam aset laut dan sebuah helikopter Pasukan Gerakan Udara (PGU) polis digerakkan dalam operasi bersepadu membabitkan Maritim Malaysia, Pasukan Polis Marin (PPM), Jabatan Bomba dan Penyelamat Malaysia (JBPM) serta Angkatan Pertahanan Awam (APM) dengan bantuan komuniti maritim setempat.
+
+Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat mangsa. – TVS
+
+
+---
+### 2027 akan jadi tahun paling berjaya buat AS - Trump
+
+*2026-12-25 11:51｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/AFP__20261123__D8EF7G3__v1__MidRes__PresidentDonaldTrumpSpeaksAtTheDepartmentOfJusti.jpg?w=800&ssl=1&quality=75"></div>
+
+WASHINGTON, 25 Dis: Presiden Amerika Syarikat (AS) Donald Trump menyuarakan keyakinan bahawa tahun 2027 akan menjadi tahun paling berjaya buat negara itu.
+
+“Tahun hadapan akan menjadi tahun paling berjaya bagi kita,” kata Trump dalam satu majlis di Florida, lapor Sputnik/RIA Novosti.
+
+Terdahulu, Trump menyifatkan tahun yang bakal melabuhkan tirai ini sebagai “menakjubkan”.
+
+Sempena sambutan Krismas, beliau berharap AS akan terus dikurniakan keamanan dan kemakmuran yang disifatkannya bakal dinikmati secara meluas tidak lama lagi.
+
+“Keamanan dan kemakmuran untuk negara kita, itulah yang sedang kita kecapi. Kita sedang menikmati banyak kemakmuran. Dan tidak lama lagi kita akan mengecapi banyak keamanan,” katanya.
+
+Beliau turut berpandangan bahawa semua pihak kini menghormati AS.
+
+Mengulas tradisi sambutan Krismas keluarganya, Trump berkata mengunjungi gereja merupakan amalan tradisi mereka.
+
+“Kami gemar ke gereja. Kami melakukannya sekerap yang mungkin,” katanya ketika menjawab soalan mengenai tradisi Krismas keluarganya.
+
+Beliau memaklumkan akan meraikan Krismas, yang disambut oleh penganut Kristian Barat pada 25 Disember, di Florida, dengan ramai tetamu dijangka menghadiri majlis sambutan berkenaan bersamanya. -TVS
+
+
+---
+### Kedaulatan Sabah dalam Malaysia muktamad - Mustapha
+
+*2026-12-25 14:30｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T220542.980.jpg?w=800&ssl=1&quality=75"></div>
+
+KOTA KINABALU, 25 Dis: Kedaulatan Sabah sebagai sebahagian daripada Malaysia adalah muktamad dan tidak boleh dikompromi sejak pembentukan Persekutuan Malaysia pada 16 Sept 1963, kata Menteri di Jabatan Perdana Menteri (Sabah dan Sarawak) Datuk Mustapha Sakmud.
+
+Beliau berkata pendirian itu jelas dan konsisten apabila Kementerian Luar menolak sama sekali tuntutan Filipina terhadap mana-mana bahagian di Sabah.
+
+Mustapha berkata sebarang urusan bantuan konsular kepada warganegara asing tidak seharusnya dikaitkan dengan tuntutan wilayah.
+
+“Penguatkuasaan undang-undang di Sabah termasuk aspek keselamatan dan imigresen terletak sepenuhnya dalam bidang kuasa Malaysia sebagai negara yang berdaulat,” katanya dalam kenyataan di sini malam ini.
+
+Beliau berkata Kerajaan MADANI kekal komited memperkukuh infrastruktur keselamatan, kesiapsiagaan anggota serta kawalan sempadan darat dan maritim Sabah bagi memastikan keselamatan rakyat dan keutuhan wilayah negara sentiasa terpelihara.
+
+Katanya hubungan diplomatik yang baik dengan Filipina sebagai negara jiran dan rakan ASEAN perlu terus dikekalkan berlandaskan prinsip saling menghormati kedaulatan wilayah masing-masing.
+
+“Malaysia tidak akan berkompromi dalam soal kedaulatan negara,” katanya.
+
+Terdahulu hari ini, Wisma Putra menerusi kenyataan menolak sama sekali tuntutan tidak berasas Filipina ke atas mana-mana bahagian Sabah susulan kenyataan Jabatan Hal Ehwal Luar Negeri Filipina bertarikh 23 Dis yang mengulangi tuntutan berkenaan.
+
+Pada 17 Dis lepas, Mahkamah Sesyen Lahad Datu mensabitkan tujuh warganegara Filipina selepas mereka mengaku bersalah atas kesalahan berkaitan senjata api dan imigresen. -TVS
+
+
+---
+### Polis Betong bantu pemandu wanita terkandas akibat tayar pancit
+
+*2026-12-25 11:45｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-18.16.53.jpeg?w=800&ssl=1&quality=75"></div>
+
+BETONG, 25 Dis: Keprihatinan anggota polis membantu seorang pemandu wanita yang mengalami tayar pancit di Jalan Feeder, Betong, tengah hari tadi, membolehkan wanita itu meneruskan perjalanan dengan selamat.
+
+Bantuan diberikan anggota kereta peronda (MPV) Ibu Pejabat Polis Daerah (IPD) Betong ketika menjalankan rondaan Sektor 1 kira-kira jam 12 tengah hari.
+
+Menurut kenyataan IPD Betong, ketika rondaan, anggota MPV Betong 316 terserempak dengan sebuah kenderaan awam yang dipandu seorang wanita berbangsa Iban sebelum menyedari tayar belakang kenderaan itu kelihatan kurang angin.
+
+“Anggota polis kemudian mengarahkan pemandu berkenaan berhenti di bahu jalan untuk pemeriksaan lanjut sebelum mendapati tayar kenderaannya pancit sepenuhnya.
+
+“Bertindak atas keadaan itu, anggota MPV berkenaan segera membantu menukar tayar pancit kepada tayar gantian, sekali gus membolehkan pemandu meneruskan perjalanan,” kata kenyataan itu.
+
+Pemandu turut dinasihatkan supaya mendapatkan pemeriksaan dan membaiki tayar yang bocor di kedai tayar berhampiran.
+
+Dalam kejadian sama, anggota polis turut merakamkan penghargaan kepada seorang pengguna jalan raya yang sudi meminjamkan peralatan bagi memudahkan urusan menukar tayar.
+
+Tindakan pantas itu mencerminkan keprihatinan anggota polis dalam membantu masyarakat, selain menunjukkan peranan pasukan keselamatan yang bukan sahaja menjaga keamanan, malah sentiasa bersedia menghulurkan bantuan kepada pengguna jalan raya yang berdepan kesulitan.-TVS
+
+
+---
+### Kes anggota tentera jatuh ke Sungai Sedili diklasifikasi orang hilang - Polis
+
+*2026-12-25 13:08｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/08/logo_polis_1633594109-e1684308094497-2-1.jpg?w=800&ssl=1&quality=75"></div>
+
+JOHOR BAHRU, 25 Dis: Kes seorang anggota tentera yang terjatuh ke Sungai Sedili ketika menjalankan tugas rondaan pos kawalan di Jeti Agensi Penguatkuasaan Maritim Malaysia (APMM), Tanjung Sedili di Kota Tinggi, awal pagi tadi, diklasifikasikan sebagai orang hilang.
+
+Ketua Polis Daerah Kota Tinggi Supt Yusof Othman berkata Pusat Kawalan Daerah Kota Tinggi menerima maklumat berhubung kejadian itu kira-kira 2.58 pagi.
+
+Beliau berkata bertindak atas maklumat itu, sepasukan anggota dari Balai Polis Kuala Sedili digerakkan ke lokasi bagi menyelaraskan usaha mencari dan menyelamat (SAR) di sekitar kawasan kejadian.
+
+“Susulan itu, Pos Kawalan Tempat Kejadian (PKTK) dibuka bagi mengaktifkan tugas SAR serta-merta melibatkan pegawai dan anggota pelbagai agensi penyelamat,” katanya dalam kenyataan hari ini.
+
+Yusof berkata agensi terlibat terdiri daripada Ibu Pejabat Polis Daerah (IPD) Kota Tinggi, Balai Bomba dan Penyelamat (BBP) Kota Tinggi dan APMM Zon Maritim Tanjung Sedili.
+
+Beliau berkata operasi SAR yang masih giat dijalankan bagi mengesan mangsa menggunakan kaedah pencarian di permukaan air serta selaman.
+
+Yusof berkata kes itu disiasat oleh Pegawai Penyiasat yang juga Ketua Polis Balai Kuala Sedili SM Mohamad Aizat Ahmad.
+
+Orang ramai yang mempunyai maklumat berkaitan diminta menghubungi Pusat Kawalan Daerah IPD Kota Tinggi di talian 07-8837222 atau pegawai penyiasat kes di talian 018-2464667. -TVS
 
 
 ---
@@ -136,159 +354,11 @@
 
 
 ---
-### Anwar junjung titah Agong kekalkan menteri, persembahkan nasihat terima peletakan jawatan Ahmad Zahid
-
-*2026-12-25 09:54｜更新：2026-12-25 09:54｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-25T175405.302.jpg&q=75"></div>
-
-LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim mempersembahkan nasihat kepada Yang di-Pertuan Agong Sultan Ibrahim supaya menerima peletakan jawatan Datuk Seri Dr Ahmad Zahid Hamidi sebagai Timbalan Perdana Menteri selepas Ahmad Zahid sendiri mengemukakan surat melepaskan jawatan.
-
-Anwar berkata langkah itu diambil susulan tindakan Ahmad Zahid menyatakan tidak lagi mempunyai keyakinan terhadap kepimpinan Perdana Menteri selain menarik sokongan terhadap Kerajaan Perpaduan.
-
-Pada masa sama, Anwar menjunjung titah Seri Paduka Baginda agar barisan Menteri dan Timbalan Menteri dikekalkan dalam kerajaan serta menyeru semua pihak menyambut baik titah berkenaan.
-
-“Titah tegas Agong perlu disambut secara positif kerana kebijaksanaan Tuanku itu memikirkan keperluan politik stabil, ekonomi yang terurus dan kebajikan dan kemaslahatan rakyat diduga, itu yang penting,” katanya kepada pemberita selepas menunaikan solat Jumaat di Masjid A’ishah dekat sini, hari ini.
-
-Beliau berkata titah Yang di-Pertuan Agong itu adalah demi memelihara kestabilan dan keharmonian negara manakala beliau selaku Perdana Menteri mesti mempersembahkan nasihat kepada Seri Paduka Baginda.
-
-“Bila rakan-rakan kita merasakan tidak mahu bersama dan bila ini disahkan dengan surat (peletakan jawatan) mantan Timbalan Perdana Menteri Datuk Seri (Ahmad) Zahid, dia tidak ada kepercayaan, maka saya tidak ada pilihan tapi untuk menerima peletakan jawatan dia, yang lain-lain itu hanya menyusul kemudian.
-
-“Setelah meneliti, maka Tuanku menyatakan kedudukan Timbalan Perdana Menteri yang sah sekarang hanya satu iaitu Datuk Seri Fadillah Yusof dari Sarawak yang mewakili GPS, yang lain itu dikosongkan.
-
-“Tapi menteri-menteri, timbalan menteri, Tuanku telah titah supaya meneruskan jawatan. Itu sekadar titah tegas Tuanku, saya sekadar menyampaikan,” katanya.
-
-Semalam, Sultan Ibrahim bertitah agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal hingga tamat tempoh ditetapkan.
-
-Titah itu dibuat susulan perkenan Seri Paduka Baginda menerima senarai nama Menteri dan Timbalan Menteri daripada Perdana Menteri, yang menyatakan hasrat mereka untuk meletakkan jawatan dalam pentadbiran Kerajaan Persekutuan.
-
-Selain itu, Anwar berkata ruang masa turut diberikan kepada barisan Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) untuk membuat keputusan muktamad, sambil memaklumkan bahawa Menteri Sumber Asli dan Kelestarian Alam Datuk Seri Arthur Joseph Kurup menyatakan akan bersama kerajaan.
-
-Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kerajaan Perpaduan serta hilang kepercayaan terhadap Perdana Menteri.
-
-Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
-
-Dengan penarikan 30 kerusi daripada BN, Kerajaan MADANI masih mempunyai 126 kerusi, iaitu 14 kerusi melebihi majoriti mudah 112 kerusi. -TVS
-
-
----
-### 安华：仍获128名国会议员支持 无需解散国会
-
-*2026-12-25 09:06｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=800&ssl=1&quality=75"></div>
-
-（浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
-
-他说，目前国家行政运作顺畅，也没有出现任何足以构成解散国会理由的问题。
-
-“为什么要解散国会？我们还有一年的任期，有什么理由要解散国会？政府仍获得128名国会议员支持，哪里不稳定了？是发展项目停摆、拨款不足，还是经济衰退？一切都进展顺利，根本没有理由解散国会，除非是为了满足少数人想要掌权的欲望。”
-
-安华今日在浮罗交怡的阿依莎清真寺，完成周五祈祷后，接受媒体访问时，这么表示。
-
-他也重申，一旦失去多数国会议员的支持，他愿意辞去首相职务，不过，目前政府的地位依然稳固。
-
-“如果有充分的依据证明我已失去支持，我就会退位。但目前我仍获得强而有力的支持，各项工作也进展顺利。我知道有些人感到不满，是因为我们态度强硬。他们沿用过去的手段为自己敛财，打着马来人和伊斯兰的旗号。如今，我绝不允许他们这么做。鉴于过去几周发生的事情，我将采取更强硬的立场，有些人在面对打击时会软弱下来，但我不会。”
-
-巫统本周一宣布撤回对团结政府的支持，并表明对安华的领导失去信心。
-
-巫统主席拿督斯里阿末扎希也宣布辞去副首相职务，另有7名来自巫统的部长及5名副部长一并辞职。
-
-随着政局出现变化，包括巫统及反对党在内的多方，纷纷促请解散国会。
-
-
----
-### Anwar beri amaran tindakan lebih tegas terhadap penyelewengan, ketirisan
-
-*2026-12-25 09:58｜更新：2026-12-25 10:00｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
-
-LANGKAWI, 25 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim memberi amaran akan bertindak lebih tegas terhadap kegiatan penyelewengan, kebocoran dana awam dan penyalahgunaan kuasa oleh mana-mana pihak.
-
-Anwar yang juga Menteri Dalam Negeri berkata tindakan membanteras ketirisan tidak boleh dikompromi walaupun mungkin tidak disenangi pihak tertentu, khususnya mereka yang terkesan dengan tindakan penguatkuasaan undang-undang.
-
-Beliau berkata usaha menyelamatkan negara daripada ketirisan perlu menjadi keutamaan kerana amalan menggunakan kedudukan dalam kerajaan, jabatan dan agensi untuk mengumpul kekayaan peribadi tidak boleh terus dibiarkan.
-
-Katanya amalan itu termasuk pemberian kontrak, projek dan biasiswa kepada ahli keluarga atau individu yang tidak layak kerana mempunyai hubungan dengan pihak tertentu.
-
-“Yang tak layak, oleh kerana dia anak pinak kita, kita serahkan. Baik kontrak, baik projek, baik biasiswa. Ini mesti dan wajib dihentikan. Kita nak anak-anak kita semua bersaing dan beri ruang kepada mereka, berikan keadilan kepada mereka,” katanya selepas menunaikan solat Jumaat di Masjid A’ishah di sini, hari ini.
-
-Perdana Menteri berkata peluang sewajarnya diberikan kepada semua pihak berdasarkan kelayakan dan prinsip keadilan, bukannya hubungan kekeluargaan atau kepentingan peribadi.
-
-Dalam pada itu, beliau berkata tindakan agresif Polis Diraja Malaysia (PRDM), Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) dan agensi penguat kuasa lain telah berjaya membongkar lebih banyak kegiatan jenayah serta penyelewengan.
-
-“Sebab itu orang menyatakan nampak sekarang (pembongkaran kes) banyak. Ya kerana pihak PDRM, SPRM, agensi-agensi penguatkuasaan lebih tegas dan keras sekarang,” katanya.
-
-Anwar berkata keselamatan negara bergantung pada tumpuan terhadap pembangunan ekonomi, pembelaan nasib rakyat khususnya golongan berpendapatan rendah serta usaha membendung ketirisan. -TVS
-
-
----
-### PM Anwar sambut baik titah Agong demi kestabilan politik, pentadbiran
-
-*2026-12-25 09:48｜更新：2026-12-25 10:20｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
-
-LANGKAWI, 25 Dis: Datuk Seri Anwar Ibrahim menyambut positif titah Yang di-Pertuan Agong, Sultan Ibrahim supaya semua Menteri dan Timbalan Menteri daripada UMNO kekal dalam pentadbiran Kerajaan Persekutuan.
-
-Perdana Menteri berkata, titah berkenaan memperlihatkan kebijaksanaan baginda dalam mengambil kira kepentingan kestabilan politik, pengurusan ekonomi dan kebajikan rakyat.
-
-“Kadangkala, pemimpin terlalu sibuk dengan perebutan kuasa sehingga mengabaikan permasalahan rakyat.
-
-“Kestabilan penting untuk menjaga negara, lebih-lebih lagi apabila kita melihat negara lain berdepan ketidaktentuan ekonomi dan keadaan politik yang tidak stabil,” katanya.
-
-Beliau berkata demikian ketika ditemui selepas menunaikan solat Jumaat di Masjid A’ishah, Kampung Sungai Menghulu, Padang Matsirat, di sini, hari ini.
-
-Mengulas kedudukan menteri dan timbalan menteri yang sebelum ini mengemukakan surat peletakan jawatan, Anwar berkata, keputusan berhubung perkara itu ditangguhkan bagi memberi ruang kepada pihak terbabit memuktamadkan pendirian masing-masing dalam tempoh beberapa hari lagi.
-
-Menurut Anwar, beliau menghormati pendirian semua anggota Kabinet termasuk daripada UMNO, selain tidak mempunyai sebarang masalah dengan prestasi dan kerjasama yang diberikan sepanjang mereka menganggotai pentadbiran kerajaan.
-
-“Seri Paduka Baginda sendiri mengambil peranan dengan memberikan nasihat. Oleh itu, saya telah mengutuskan semua surat peletakan jawatan berkenaan kepada Tuanku untuk pertimbangan.
-
-“Selepas meneliti perkara itu, Tuanku menitahkan bahawa hanya seorang Timbalan Perdana Menteri dikekalkan dalam jawatan, iaitu Datuk Amar Fadillah Yusof dari Sarawak yang mewakili Gabungan Parti Sarawak (GPS), manakala jawatan Timbalan Perdana Menteri yang satu lagi dikosongkan.
-
-“Saya tentunya akur kepada titah Tuanku. Saya mahu kerajaan ini terus mantap dan kukuh serta semua pihak dapat menjalankan tugas seperti biasa,” ujarnya.
-
-Sementara itu, Anwar memaklumkan, beberapa wakil rakyat, termasuk daripada UMNO dan Barisan Nasional (BN), telah menyatakan pendirian untuk terus menyokong kerajaan, antaranya Menteri Sumber Asli dan Kelestarian Alam, Datuk Seri Arthur Kurup.
-
-Semalam, Sultan Ibrahim menitahkan semua menteri dan timbalan menteri supaya kekal dalam pentadbiran Kerajaan Persekutuan bagi memastikan kestabilan politik dan kelangsungan pentadbiran sehingga tamat penggal.
-
-Sebelum ini, semua Menteri dan Timbalan Menteri daripada UMNO dilaporkan menyerahkan surat peletakan jawatan masing-masing kepada Perdana Menteri pada Rabu.
-
-Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susulan ketetapan Majlis Kerja Tertinggi (MKT) UMNO pada Isnin untuk menarik balik sokongan terhadap kerajaan pimpinan Anwar. – TVS
-
-
----
-### Mayat mangsa bot karam di Wallace Bay ditemukan
-
-*2026-12-25 10:57｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-25T171903.983.jpg?w=800&ssl=1&quality=75"></div>
-
-TAWAU, 25 Dis: Mayat lelaki yang dilaporkan hilang selepas bot nelayan karam di perairan Wallace Bay, Pulau Sebatik, semalam ditemukan di kawasan bakau pesisir Sungai Gagasan, petang tadi.
-
-Mangsa, Syed Mohd Idrus Syed Umar Ali, 37, ditemukan pasukan penyelamat pada pukul 1.48 petang ketika air surut.
-
-Maritime Rescue Sub Centre (MRSC) Kota Kinabalu dalam kenyataan hari ini memaklumkan mayat mangsa dibawa ke Jeti Gunasama APMM-PPM sebelum diserahkan kepada polis untuk tindakan lanjut.
-
-“Ahli keluarga mangsa turut berada di lokasi bagi proses pengecaman dan mengesahkan identiti mangsa yang dicari,” menurut kenyataan itu.
-
-Dalam kejadian kira-kira pukul 4.10 pagi semalam, bot nelayan berkenaan dilaporkan karam dipukul ombak ketika dalam perjalanan pulang selepas menangkap ikan.
-
-Operasi mencari dan menyelamat (CARILAMAT) yang memasuki hari kedua hari ini meliputi kawasan seluas 47 batu nautika persegi menerusi pencarian di laut dan pemantauan udara.
-
-Sebanyak enam aset laut dan sebuah helikopter Pasukan Gerakan Udara (PGU) polis digerakkan dalam operasi bersepadu membabitkan Maritim Malaysia, Pasukan Polis Marin (PPM), Jabatan Bomba dan Penyelamat Malaysia (JBPM) serta Angkatan Pertahanan Awam (APM) dengan bantuan komuniti maritim setempat.
-
-Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat mangsa. – TVS
-
-
----
 ### 安华：严打公款流失 杜绝滥权裙带关系
 
 *2026-12-26 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
 
@@ -312,7 +382,7 @@ Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat 
 
 *2026-12-26 03:22｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
 
@@ -335,6 +405,32 @@ Operasi berkenaan ditamatkan pada pukul 2.40 petang tadi susulan penemuan mayat 
 对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
 
 此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
+
+
+---
+### 安华：仍获128名国会议员支持 无需解散国会
+
+*2026-12-25 09:06｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
+
+（浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
+
+他说，目前国家行政运作顺畅，也没有出现任何足以构成解散国会理由的问题。
+
+“为什么要解散国会？我们还有一年的任期，有什么理由要解散国会？政府仍获得128名国会议员支持，哪里不稳定了？是发展项目停摆、拨款不足，还是经济衰退？一切都进展顺利，根本没有理由解散国会，除非是为了满足少数人想要掌权的欲望。”
+
+安华今日在浮罗交怡的阿依莎清真寺，完成周五祈祷后，接受媒体访问时，这么表示。
+
+他也重申，一旦失去多数国会议员的支持，他愿意辞去首相职务，不过，目前政府的地位依然稳固。
+
+“如果有充分的依据证明我已失去支持，我就会退位。但目前我仍获得强而有力的支持，各项工作也进展顺利。我知道有些人感到不满，是因为我们态度强硬。他们沿用过去的手段为自己敛财，打着马来人和伊斯兰的旗号。如今，我绝不允许他们这么做。鉴于过去几周发生的事情，我将采取更强硬的立场，有些人在面对打击时会软弱下来，但我不会。”
+
+巫统本周一宣布撤回对团结政府的支持，并表明对安华的领导失去信心。
+
+巫统主席拿督斯里阿末扎希也宣布辞去副首相职务，另有7名来自巫统的部长及5名副部长一并辞职。
+
+随着政局出现变化，包括巫统及反对党在内的多方，纷纷促请解散国会。
 
 
 ---
@@ -388,37 +484,11 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 
 ---
-### 2027 akan jadi tahun paling berjaya buat AS - Trump
-
-*2026-12-25 11:51｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/AFP__20261123__D8EF7G3__v1__MidRes__PresidentDonaldTrumpSpeaksAtTheDepartmentOfJusti.jpg?w=800&ssl=1&quality=75"></div>
-
-WASHINGTON, 25 Dis: Presiden Amerika Syarikat (AS) Donald Trump menyuarakan keyakinan bahawa tahun 2027 akan menjadi tahun paling berjaya buat negara itu.
-
-“Tahun hadapan akan menjadi tahun paling berjaya bagi kita,” kata Trump dalam satu majlis di Florida, lapor Sputnik/RIA Novosti.
-
-Terdahulu, Trump menyifatkan tahun yang bakal melabuhkan tirai ini sebagai “menakjubkan”.
-
-Sempena sambutan Krismas, beliau berharap AS akan terus dikurniakan keamanan dan kemakmuran yang disifatkannya bakal dinikmati secara meluas tidak lama lagi.
-
-“Keamanan dan kemakmuran untuk negara kita, itulah yang sedang kita kecapi. Kita sedang menikmati banyak kemakmuran. Dan tidak lama lagi kita akan mengecapi banyak keamanan,” katanya.
-
-Beliau turut berpandangan bahawa semua pihak kini menghormati AS.
-
-Mengulas tradisi sambutan Krismas keluarganya, Trump berkata mengunjungi gereja merupakan amalan tradisi mereka.
-
-“Kami gemar ke gereja. Kami melakukannya sekerap yang mungkin,” katanya ketika menjawab soalan mengenai tradisi Krismas keluarganya.
-
-Beliau memaklumkan akan meraikan Krismas, yang disambut oleh penganut Kristian Barat pada 25 Disember, di Florida, dengan ramai tetamu dijangka menghadiri majlis sambutan berkenaan bersamanya. -TVS
-
-
----
 ### 菲律宾再声索沙巴 大马：毫无根据
 
 *2026-12-25 03:46｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
 
@@ -442,7 +512,7 @@ Beliau memaklumkan akan meraikan Krismas, yang disambut oleh penganut Kristian B
 
 *2026-12-25 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T175358.059.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
 
@@ -451,83 +521,3 @@ Beliau memaklumkan akan meraikan Krismas, yang disambut oleh penganut Kristian B
 安华周四通过脸书发文表示，他与夫人拿督斯里旺阿兹莎，向马来西亚全体基督徒致以圣诞节祝福。
 
 他也呼吁全民携手维护社会和谐与团结，确保每一位人民，无论来自何种背景，都能在和平的环境中生活，彼此尊重，并建立相互信任的关系。
-
-
----
-### 婆航获选东运会官方航司 承接11国健儿航班安排
-
-*2026-12-24 18:30｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
-
-（古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，婆航届时将负责为来自11个参赛国家的运动员安排航班。
-
-阿邦佐哈里在2026年圣诞节及2027年新年献词中指出，随着航线网络持续拓展，婆航不仅将为民众出行提供更多便利，也将促进旅游、贸易、投资及区域商业往来，有望为砂经济发展带来更多效益。
-
-他也表示，砂作为本届东运会联合东道主之一，将承办43个竞赛大项中的18项，赛会正式开幕仪式也将在砂体育场举行。
-
-在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
-
-随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
-
-
----
-### 砂消协圣诞献爱心 110住院儿童获赠礼
-
-*2026-12-24 11:14｜Jeeridyne*
-
-（古晋24日讯）配合圣诞佳节，砂消费者协会（PPS）举办“砂团结与人道关怀”（Sarawak Unity for Humanity）慈善活动，为砂中央医院儿童病房110名住院儿童送上食品礼篮及圣诞礼物，让孩子们感受到佳节温暖与喜悦。
-
-该协会希望通过这项活动，为住院儿童带来欢乐，同时给予他们精神上支持与鼓励，让他们勇敢面对疾病考验，早日康复，并在这个充满意义的佳节里，感受到来自社会各界的关爱与祝福。
-
-这也是砂消费者协会连续第三年在砂中央医院儿童病房举办这项慈善活动，体现该协会持续推动社会团结、关怀与互助的承诺，不分种族、宗教及背景，为有需要群体送上温暖。
-
-除了为住院儿童送上礼物，这项活动也特别向在佳节期间依然坚守岗位的医护人员表达敬意与感谢。
-
-为此，Taka Patisserie特别赞助两粒蛋糕，赠予医生、护士及医院工作人员，以感谢他们的无私奉献，以及为病患健康与福祉所付出的努力。
-
-这项活动也获得多家企业及热心人士的支持与捐助，包括Hong Tai Seafood (Sarawak) Sdn. Bhd.、Kimyap (KCH) Sdn. Bhd.、UGS Gas Safety Malaysia、Kwong Hing Lee Sdn. Bhd.、Teo Hong Tai Sdn. Bhd.、Taka Patisserie及Borneo Planner Management Sdn. Bhd.。
-
-参与捐助的个人则包括Chieng Chuo Ting、Chong Hui Lin、Chiong Siew Ying及Goh Zi Ying。
-
-砂消费者协会衷心感谢所有慷慨解囊的企业及热心人士，让这项慈善活动得以顺利举行。有关捐助不仅为住院儿童提供食品礼篮及圣诞礼物，也体现了企业社会责任，以及社会各界对有需要群体的关怀。
-
-砂消费者协会主席王得宾指出，欢庆佳节不仅在于热闹与喜庆，更重要的是与他人分享喜悦，确保没有任何群体被遗忘。
-
-“我们希望这份心意能为孩子们带来欢乐，也为正在经历艰难时刻的孩子及其家人，带来鼓励与力量。”
-
-“同时，我们也不应忘记那些依然坚守岗位的医护人员。他们牺牲与家人团聚时间，继续为病患提供适当照护。我们相信，真正团结精神，体现在实际行动和人与人之间的相互关怀。”
-
-王得宾也强调，砂消费者协会将继续努力，把“砂团结与人道关怀”慈善活动发展为每年佳节期间举办的常年活动，确保有需要群体，尤其是面对困境的儿童及家庭，能持续获得社会关怀与支持。
-
-该协会相信，这类慈善活动不仅有助于减轻受惠者的负担，也能进一步加强社会各界、企业及非政府组织之间的联系，共同建设一个更具关怀、爱心与团结精神的社会。
-
-民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
-
-
----
-### 砂明年拨2亿推免费高教 阿邦佐：拓宽学子升学之路
-
-*2026-12-24 11:02｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
-
-（古晋24日讯）砂政府明年将拨款2亿令吉，继续推行砂免费高等教育计划（FTES），预计将惠及多达1万零600名学生。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里在发表2026年圣诞节及2027年新年献词时指出，这项拨款是砂政府扩大高等教育机会的举措之一，旨在让更多砂子弟有机会接受高等教育。
-
-“2027年，砂政府将拨款2亿令吉，继续推行免费高等教育计划，预计将惠及多达1万零600名学生。我预计，到了2030年，砂政府落实这项计划的开销将达约10亿令吉。”
-
-他指出，截至今年9月30日，已有6246名学生获得砂政府旗下4所高等学府在免费高等教育计划下发出的录取通知。
-
-这4所高等学府分别为斯威本科技大学砂分校、砂科技大学、科廷大学及砂敦奥本科技大学（TAHOTECH）。
-
-“更令人鼓舞的是，这项计划所涵盖的64项课程，招生人数已从2025年的1528人，大幅增加至2026年的3491人。”
-
-阿邦佐哈里强调，砂盟政府始终致力于照顾各族群利益，确保教育机会惠及不同族群的砂子弟。
-
-他说，每一名砂子弟都是砂宝贵资产，应享有平等发展机会，通过教育改变人生，为自己创造更美好未来。

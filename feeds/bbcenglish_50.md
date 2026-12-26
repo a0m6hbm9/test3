@@ -1,8 +1,16 @@
-### Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor
+### Russia resumes strikes across Ukraine after ceasefire ends
 
-*2026-12-26 07:32*
+*2026-12-26 09:35*
 
-One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
+One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
+
+
+---
+### Heavy rain and strong winds to disrupt Boxing Day plans
+
+*2026-12-26 10:09*
+
+After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
 
 
 ---
@@ -14,14 +22,6 @@ Gambling firms not licensed in the UK will be banned from sponsoring sports team
 
 
 ---
-### Bruce Willis' wife calls for US dementia registry
-
-*2026-12-25 21:01*
-
-Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-
-
----
 ### Man arrested on suspicion of Christmas Day murder
 
 *2026-12-26 08:08*
@@ -30,11 +30,11 @@ The woman was pronounced dead at the scene and a 59-year-old man is being questi
 
 
 ---
-### Japan's defence minister admits communication failures in soldier's death
+### Boko Haram kills 56 Chad soldiers near Niger border, army says
 
-*2026-12-26 05:10*
+*2026-12-26 08:34*
 
-The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
 
 
 ---
@@ -70,11 +70,11 @@ Squishies have become one of the biggest toy crazes of the year - driven by chil
 
 
 ---
-### Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds
+### Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
-*2026-12-26 00:00*
+*2026-12-26 09:50*
 
-The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
+From keeping labels intact to avoiding online scammers, experts share their tips.
 
 
 ---
@@ -91,6 +91,22 @@ Alice Goodridge's career is built around swimming in cold water but things chang
 *2026-12-26 07:43*
 
 The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".
+
+
+---
+### Bruce Willis' wife calls for US dementia registry
+
+*2026-12-25 21:01*
+
+Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+
+
+---
+### Japan's defence minister admits failures over soldier's death
+
+*2026-12-26 05:10*
+
+The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
 
 
 ---
@@ -118,14 +134,6 @@ At least 17 people have been killed in Esmeraldas province following landslides 
 
 
 ---
-### Boko Haram kills 56 Chad soldiers near Niger border, army says
-
-*2026-12-26 08:34*
-
-The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-
-
----
 ### The Papers: 'The King and AI' and 'Cancer waiting time target missed'
 
 *2026-12-26 04:52*
@@ -139,14 +147,6 @@ Many of the papers on Boxing Day lead with the King's Christmas message and his 
 *2026-12-26 00:07*
 
 The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
-
-
----
-### German voice actors fear being dubbed out of existence by AI
-
-*2026-12-26 00:15*
-
-Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
 
 
 ---
@@ -230,6 +230,14 @@ LeBron and Bronny James make history as the first father-son duo to play against
 
 
 ---
+### Bears seal play-off spot as Bills close in on AFC top seed
+
+*2026-12-26 10:13*
+
+The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.
+
+
+---
 ### The reasons behind Liverpool's curious running stats
 
 *2026-12-26 06:25*
@@ -251,11 +259,3 @@ After winning the F1 Academy title, Alisha Palmowski is preparing to compete at 
 *2026-12-25 12:02*
 
 If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
-
-
----
-### The 26 best sports photos of 2026 - and the stories behind them
-
-*2026-12-25 08:35*
-
-How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?

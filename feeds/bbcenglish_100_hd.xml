@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T08:53:15+00:00</updated>
+  <updated>2026-12-26T10:13:49+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,23 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
-    <title>Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</title>
-    <updated>2026-12-26T07:32:20+00:00</updated>
-    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
+    <title>Russia resumes strikes across Ukraine after ceasefire ends</title>
+    <updated>2026-12-26T09:35:19+00:00</updated>
+    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.</summary>
-    <published>2026-12-26T07:32:20+00:00</published>
+    <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.</summary>
+    <published>2026-12-26T09:35:19+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
+    <title>Heavy rain and strong winds to disrupt Boxing Day plans</title>
+    <updated>2026-12-26T10:09:42+00:00</updated>
+    <content type="html"><![CDATA[<p>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"/>
+    <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains</summary>
+    <published>2026-12-26T10:09:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
@@ -31,16 +41,6 @@
     <published>2026-12-26T06:07:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4ggpd407ljo</id>
-    <title>Bruce Willis' wife calls for US dementia registry</title>
-    <updated>2026-12-25T21:01:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"/>
-    <summary>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.</summary>
-    <published>2026-12-25T21:01:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c35yydj582kvo</id>
     <title>Man arrested on suspicion of Christmas Day murder</title>
     <updated>2026-12-26T08:08:05+00:00</updated>
@@ -51,14 +51,14 @@
     <published>2026-12-26T08:08:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo</id>
-    <title>Japan's defence minister admits communication failures in soldier's death</title>
-    <updated>2026-12-26T05:10:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+    <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>
+    <title>Boko Haram kills 56 Chad soldiers near Niger border, army says</title>
+    <updated>2026-12-26T08:34:20+00:00</updated>
+    <content type="html"><![CDATA[<p>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"/>
-    <summary>The case of a young soldier allegedly beaten to death during a training session has shocked Japan.</summary>
-    <published>2026-12-26T05:10:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"/>
+    <summary>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.</summary>
+    <published>2026-12-26T08:34:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmz77qnp82rdo</id>
@@ -101,14 +101,14 @@
     <published>2026-12-26T00:00:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o</id>
-    <title>Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds</title>
-    <updated>2026-12-26T00:00:17+00:00</updated>
-    <content type="html"><![CDATA[<p>The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
+    <id>https://www.bbc.co.uk/news/articles/c35y19vlx8vpo</id>
+    <title>Keep the labels and sell it straight away - how to make money from unwanted Christmas presents</title>
+    <updated>2026-12-26T09:50:53+00:00</updated>
+    <content type="html"><![CDATA[<p>From keeping labels intact to avoiding online scammers, experts share their tips.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o"/>
-    <summary>The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?</summary>
-    <published>2026-12-26T00:00:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c35y19vlx8vpo"/>
+    <summary>From keeping labels intact to avoiding online scammers, experts share their tips.</summary>
+    <published>2026-12-26T09:50:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo</id>
@@ -129,6 +129,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo"/>
     <summary>The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".</summary>
     <published>2026-12-26T07:43:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4ggpd407ljo</id>
+    <title>Bruce Willis' wife calls for US dementia registry</title>
+    <updated>2026-12-25T21:01:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"/>
+    <summary>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.</summary>
+    <published>2026-12-25T21:01:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo</id>
+    <title>Japan's defence minister admits failures over soldier's death</title>
+    <updated>2026-12-26T05:10:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"/>
+    <summary>The case of a young soldier allegedly beaten to death during a training session has shocked Japan.</summary>
+    <published>2026-12-26T05:10:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqz00rxr929lo</id>
@@ -161,16 +181,6 @@
     <published>2026-12-26T03:50:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm700e9dg8xwo</id>
-    <title>Boko Haram kills 56 Chad soldiers near Niger border, army says</title>
-    <updated>2026-12-26T08:34:20+00:00</updated>
-    <content type="html"><![CDATA[<p>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"/>
-    <summary>The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.</summary>
-    <published>2026-12-26T08:34:20+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe88n01xpn5o</id>
     <title>The Papers: 'The King and AI' and 'Cancer waiting time target missed'</title>
     <updated>2026-12-26T04:52:17+00:00</updated>
@@ -189,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqvggmdy33ryo"/>
     <summary>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.</summary>
     <published>2026-12-26T00:07:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3rrr5gdreveo</id>
-    <title>German voice actors fear being dubbed out of existence by AI</title>
-    <updated>2026-12-26T00:15:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3rrr5gdreveo"/>
-    <summary>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.</summary>
-    <published>2026-12-26T00:15:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
@@ -301,6 +301,16 @@
     <published>2026-12-26T08:53:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo</id>
+    <title>Bears seal play-off spot as Bills close in on AFC top seed</title>
+    <updated>2026-12-26T10:13:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo"/>
+    <summary>The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.</summary>
+    <published>2026-12-26T10:13:49+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no</id>
     <title>The reasons behind Liverpool's curious running stats</title>
     <updated>2026-12-26T06:25:23+00:00</updated>
@@ -329,15 +339,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo"/>
     <summary>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.</summary>
     <published>2026-12-25T12:02:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
-    <title>The 26 best sports photos of 2026 - and the stories behind them</title>
-    <updated>2026-12-25T08:35:33+00:00</updated>
-    <content type="html"><![CDATA[<p>How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo"/>
-    <summary>How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?</summary>
-    <published>2026-12-25T08:35:33+00:00</published>
   </entry>
 </feed>
