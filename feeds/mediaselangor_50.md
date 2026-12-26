@@ -1514,7 +1514,7 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 

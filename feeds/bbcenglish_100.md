@@ -22,6 +22,14 @@ His warning comes after one person was killed and 13 others injured in a strike 
 
 
 ---
+### Hezbollah's top military commander targeted in air strike, Israel says
+
+*2026-12-26 21:38*
+
+It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+
+
+---
 ### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
 
 *2026-12-26 16:34*
@@ -35,14 +43,6 @@ The King's Christmas message remained a focal point of the day and was watched b
 *2026-12-26 21:21*
 
 UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
-
-
----
-### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
-
-*2026-12-26 19:03*
-
-The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
 
 
 ---
@@ -86,6 +86,14 @@ The Scottish Fire and Rescue Service responded to an alert at the BAE Systems ya
 
 
 ---
+### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
+
+*2026-12-26 19:03*
+
+The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+
+
+---
 ### Heavy rain and strong winds sweep in on Boxing Day
 
 *2026-12-26 20:38*
@@ -115,14 +123,6 @@ The unusual sight saw a series of curling waves appear in the sky, mirroring tho
 *2026-12-26 20:45*
 
 The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.
-
-
----
-### Hezbollah protests hit airport again after Christmas pause in Beirut
-
-*2026-12-26 18:27*
-
-Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.
 
 
 ---

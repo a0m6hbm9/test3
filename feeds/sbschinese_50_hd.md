@@ -8,7 +8,7 @@
 
 Published 26 December 2026 1:54 pm
 
-Updated 15 hrs ago, 5:31 pm
+Updated 16 hrs ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -100,7 +100,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 15 hrs ago, 5:20 pm
+Updated 16 hrs ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
@@ -544,35 +544,27 @@ Published 20 August 2026 3:04 pm
 
 
 ---
-### 澳洲各地加强节日期间道路安全执法 遏制危险驾驶行为
+### 【SBS学英语】夏日特别系列之节庆时光
 
-*2026-12-26 08:18*
+*2026-12-25 18:00｜Kate Onomichi*
 
-新州道路事务部长卡特利表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为。
+《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣的内容，帮助您在这个假期享受用英语交流的乐趣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fdrive.jpg&q=75"></div><p align="center"><em>drink driving NSW</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fab%2F6f%2F7c3c71d143499153d455e4c7fcab%2Fgettyimages-2288564987.jpg&q=75"></div><p align="center"><em>A group of people celebrating Christmas</em></p>
 
-Source: Pixabay
+There is a group of friends celebrating Christmas on an outdoor area of a suburban home, The table is decorated, there is food and drink on the table. Source: Getty / Marnie Griffiths/Getty Images
 
-Published 26 December 2026 8:18 am
+Published 25 December 2026 6:00 pm
 
-随着强降雨、山洪暴发及巨浪持续影响沿海地区，新南威尔士州紧急服务部门SES呼吁度假游客、露营人士及沿海社区居民保持警惕。
+《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，轻松有趣且易于跟学，让您在感受夏日氛围的同时，掌握日常英语。
 
-预计恶劣天气将在节礼日期间向南移动，影响伊拉瓦拉（Illawarra）及新州南海岸地区。
+您是否觉得选购礼物很是让人头疼？在本系列第一集，我们将了解一些在挑选礼物时常用的表达，以及如何向店员寻求帮助。
 
-新州警方呼吁驾驶人士减速慢行，并根据实际路况调整驾驶方式。
+体验其他文化的最佳方式莫过于通过美食。在这一集，我们将探讨如何分享和描述我们自己文化中的美食。
 
-仅在过去一周，新州已有12人在道路交通事故中丧生。
+作为本系列的收官之作，这一集我们将探讨如何谈论最近的假期。别让节后的失落影响了您的心情；不妨借此机会，尝试一下使用这些英语表达吧。
 
-此前，一名女子因涉嫌酒后驾驶在圣诞节当天被吊扣驾照。据称，她在路边呼气酒精检测中的酒精含量超过法定上限的三倍。
-
-维州警方表示，随着警方在节日期间加强巡逻，这名女子在靠近新州边境的沃东加（Wodonga）被警方拦下接受检查。
-
-目前，她的驾照已被暂停使用，车辆也将被扣押28天。
-
-除维州外，澳大利亚其他地区也在开展类似的道路安全专项执法行动。新州道路事务部长卡特利（Yasmin Catley）表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为：
-
-“今年，我们允许大家迟到。我们宁愿你们迟到，也希望你们能够平安抵达目的地，与家人和朋友一起享受这个夏天。”
+想了解更多内容吗？别忘了收听我们的《夏日特别系列之日常时刻》（Festive moments）。
 
 
 ---
@@ -710,27 +702,35 @@ Skip to article content
 
 
 ---
-### 【SBS学英语】夏日特别系列之节庆时光
+### 澳洲各地加强节日期间道路安全执法 遏制危险驾驶行为
 
-*2026-12-25 18:00｜Kate Onomichi*
+*2026-12-26 08:18*
 
-《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣的内容，帮助您在这个假期享受用英语交流的乐趣。
+新州道路事务部长卡特利表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fab%2F6f%2F7c3c71d143499153d455e4c7fcab%2Fgettyimages-2288564987.jpg&q=75"></div><p align="center"><em>A group of people celebrating Christmas</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fdrive.jpg&q=75"></div><p align="center"><em>drink driving NSW</em></p>
 
-There is a group of friends celebrating Christmas on an outdoor area of a suburban home, The table is decorated, there is food and drink on the table. Source: Getty / Marnie Griffiths/Getty Images
+Source: Pixabay
 
-Published 25 December 2026 6:00 pm
+Published 26 December 2026 8:18 am
 
-《夏日特别系列之节庆时刻》是我们推出的学英语夏季系列节目，轻松有趣且易于跟学，让您在感受夏日氛围的同时，掌握日常英语。
+随着强降雨、山洪暴发及巨浪持续影响沿海地区，新南威尔士州紧急服务部门SES呼吁度假游客、露营人士及沿海社区居民保持警惕。
 
-您是否觉得选购礼物很是让人头疼？在本系列第一集，我们将了解一些在挑选礼物时常用的表达，以及如何向店员寻求帮助。
+预计恶劣天气将在节礼日期间向南移动，影响伊拉瓦拉（Illawarra）及新州南海岸地区。
 
-体验其他文化的最佳方式莫过于通过美食。在这一集，我们将探讨如何分享和描述我们自己文化中的美食。
+新州警方呼吁驾驶人士减速慢行，并根据实际路况调整驾驶方式。
 
-作为本系列的收官之作，这一集我们将探讨如何谈论最近的假期。别让节后的失落影响了您的心情；不妨借此机会，尝试一下使用这些英语表达吧。
+仅在过去一周，新州已有12人在道路交通事故中丧生。
 
-想了解更多内容吗？别忘了收听我们的《夏日特别系列之日常时刻》（Festive moments）。
+此前，一名女子因涉嫌酒后驾驶在圣诞节当天被吊扣驾照。据称，她在路边呼气酒精检测中的酒精含量超过法定上限的三倍。
+
+维州警方表示，随着警方在节日期间加强巡逻，这名女子在靠近新州边境的沃东加（Wodonga）被警方拦下接受检查。
+
+目前，她的驾照已被暂停使用，车辆也将被扣押28天。
+
+除维州外，澳大利亚其他地区也在开展类似的道路安全专项执法行动。新州道路事务部长卡特利（Yasmin Catley）表示，警方正在圣诞新年假期期间出动大批警力，以遏制危险驾驶行为：
+
+“今年，我们允许大家迟到。我们宁愿你们迟到，也希望你们能够平安抵达目的地，与家人和朋友一起享受这个夏天。”
 
 
 ---

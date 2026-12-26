@@ -1,4 +1,24 @@
-### Locals, visitors urged to leave Wimmera before catastrophic fire day
+### Sports power couple Mary Fowler and Nathan Cleary announce engagement
+
+*2026-12-26 22:08｜Shannon Corvo*
+
+Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
+
+標籤：Sport、Soccer、NRL
+
+
+---
+### Tropical low expected to reach category one off Far North Queensland
+
+*2026-12-26 22:04*
+
+A tropical low is expected to intensify into a cyclone this afternoon before making landfall tomorrow morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.
+
+標籤：Cyclones
+
+
+---
+### Locals, visitors told to leave early as Wimmera faces catastrophic fire day
 
 *2026-12-26 21:25｜Melissa Brown*
 
@@ -225,23 +245,3 @@ Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG
 One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.
 
 標籤：Unrest, Conflict and War
-
-
----
-### Telstra services being restored after mobile user issue
-
-*2026-12-26 08:37*
-
-As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.
-
-標籤：Telecommunications Services Industry、Mobile Phones、Information and Communication
-
-
----
-### Police recover body after car drives over Darwin wharf
-
-*2026-12-26 08:21｜Tilda Colling and Kylie Stevenson*
-
-Northern Territory Police has recovered a man's body in Darwin Harbour after a car was driven off a popular wharf near the city centre.
-
-標籤：Police

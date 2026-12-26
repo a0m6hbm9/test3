@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T21:25:37+00:00</updated>
+  <updated>2026-12-26T22:08:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716</id>
+    <title>Sports power couple Mary Fowler and Nathan Cleary announce engagement</title>
+    <updated>2026-12-26T22:08:50+00:00</updated>
+    <author>
+      <name>Shannon Corvo</name>
+    </author>
+    <content type="html"><![CDATA[<p>Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716"/>
+    <summary>Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."</summary>
+    <category term="Sport"/>
+    <category term="Soccer"/>
+    <category term="NRL"/>
+    <published>2026-12-26T22:08:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712</id>
+    <title>Tropical low expected to reach category one off Far North Queensland</title>
+    <updated>2026-12-26T22:04:53+00:00</updated>
+    <content type="html"><![CDATA[<p>A tropical low is expected to intensify into a cyclone this afternoon before making landfall tomorrow morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"/>
+    <summary>A tropical low is expected to intensify into a cyclone this afternoon before making landfall tomorrow morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.</summary>
+    <category term="Cyclones"/>
+    <published>2026-12-26T22:04:53+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640</id>
-    <title>Locals, visitors urged to leave Wimmera before catastrophic fire day</title>
+    <title>Locals, visitors told to leave early as Wimmera faces catastrophic fire day</title>
     <updated>2026-12-26T21:25:37+00:00</updated>
     <author>
       <name>Melissa Brown</name>
@@ -353,32 +380,5 @@
     <summary>One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.</summary>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-26T10:56:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190</id>
-    <title>Telstra services being restored after mobile user issue</title>
-    <updated>2026-12-26T08:37:57+00:00</updated>
-    <content type="html"><![CDATA[<p>As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"/>
-    <summary>As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.</summary>
-    <category term="Telecommunications Services Industry"/>
-    <category term="Mobile Phones"/>
-    <category term="Information and Communication"/>
-    <published>2026-12-26T08:37:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216</id>
-    <title>Police recover body after car drives over Darwin wharf</title>
-    <updated>2026-12-26T08:21:33+00:00</updated>
-    <author>
-      <name>Tilda Colling and Kylie Stevenson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Northern Territory Police has recovered a man's body in Darwin Harbour after a car was driven off a popular wharf near the city centre.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216"/>
-    <summary>Northern Territory Police has recovered a man's body in Darwin Harbour after a car was driven off a popular wharf near the city centre.</summary>
-    <category term="Police"/>
-    <published>2026-12-26T08:21:33+00:00</published>
   </entry>
 </feed>

@@ -708,9 +708,9 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261224145221_10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261224145221_10.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261224145244_86.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261224145244_86.JPG&q=75"></div>
 
 【本報訊】迎接聖誕節報佳音。介壽國中小附設幼兒園大班藍天班、白雲班小朋友，今天上午走訪警察局、農會、消防局及縣政府，傳遞聖誕祝福。上午抵達縣府時，縣長王忠銘、副縣長陳冠人等特別在縣府門口迎接，與孩子歡度歲末佳節；王忠銘叮嚀小朋友聽從父母與老師的教導，祝福大家聖誕夜愉快，並致贈縣府準備的禮物，現場洋溢歡樂氣氛。
 

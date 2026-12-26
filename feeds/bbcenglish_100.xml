@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T21:21:45+00:00</updated>
+  <updated>2026-12-26T21:38:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,6 +41,16 @@
     <published>2026-12-26T13:05:14+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
+    <title>Hezbollah's top military commander targeted in air strike, Israel says</title>
+    <updated>2026-12-26T21:38:10+00:00</updated>
+    <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
+    <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
+    <published>2026-12-26T21:38:10+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
     <title>Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels</title>
     <updated>2026-12-26T16:34:51+00:00</updated>
@@ -59,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"/>
     <summary>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.</summary>
     <published>2026-12-26T21:21:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo</id>
-    <title>Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells</title>
-    <updated>2026-12-26T19:03:59+00:00</updated>
-    <content type="html"><![CDATA[<p>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"/>
-    <summary>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.</summary>
-    <published>2026-12-26T19:03:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo</id>
@@ -121,6 +121,16 @@
     <published>2026-12-26T16:57:16+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo</id>
+    <title>Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells</title>
+    <updated>2026-12-26T19:03:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"/>
+    <summary>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.</summary>
+    <published>2026-12-26T19:03:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
     <title>Heavy rain and strong winds sweep in on Boxing Day</title>
     <updated>2026-12-26T20:38:06+00:00</updated>
@@ -159,16 +169,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"/>
     <summary>The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.</summary>
     <published>2026-12-26T20:45:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6y44ped40gzo</id>
-    <title>Hezbollah protests hit airport again after Christmas pause in Beirut</title>
-    <updated>2026-12-26T18:27:47+00:00</updated>
-    <content type="html"><![CDATA[<p>Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6y44ped40gzo"/>
-    <summary>Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.</summary>
-    <published>2026-12-26T18:27:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkk011ggjno</id>
