@@ -1,10 +1,20 @@
+### 广治省：达昆机场历史遗迹的旅游吸引力
+
+*2026-12-26 08:00*
+
+在9号公路-溪山战场经历激烈战斗近60年后，达昆机场历史遗迹（广治省）已成为吸引众多国内外游客的旅游目的地。
+
+標籤：广治省、达昆机场、历史遗迹、溪山、9号公路、战争遗迹、军用飞机
+
+
+---
 ### 2026年学生就读人数最多的12个专业类别
 
 *2026-12-26 07:30*
 
 据越南教育与培训部统计，第一批次共有681881名学生办理大学入学手续，涉及24个主要学科门类。其中，选择人数最多的12个学科门类共有594217名新生，占总人数的87.1%。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FqJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV%2Fde-an.png.avif&q=75"></div>
 
 《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
 
@@ -30,19 +40,57 @@
 
 
 ---
-### 隆城国际机场成功进行实机试飞
+### 芹苴市：让科技走近学生
 
-*2026-12-25 15:00｜更新：2026-12-25 15:06*
+*2026-12-26 13:56*
 
-越通社同奈——在机场运营准备、启动和过渡（Operational Readiness and Airport Transfer – ORAT）计划框架内，12月25日，越南航空港总公司（ACV）同相关单位配合，在隆城国际机场（隆城机场）成功进行了ORAT试飞。 这是隆城机场ORAT计划首次引入真实飞机参与运行，标志着该机场在综合运营能力验证进程中迈出了重要一步。 本次试飞的重点是通过泰国曼谷至隆城之间的模拟航程场景，全面检验国际航班服务流程。 为服务该计划，越捷航空（Vietjet Air）调派了一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当日8时00分降落，并于9时30分离开隆城返回新山一。
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn24XZB0adBNq9b_RPEkpamqIrw1tY6otu2V_bfYQeDErA9qVSc8nlgx7vQrC0dlY2n9e3VC_feutGSS1emQS0Pk6JrI9aInZ4GL-ZTi-PEA66XCKh98PXX-YY2QMQNhq-jyhNz0V2q5tXMA2ZmLS2QN/vnanet_potal-can-tho-dua-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-den-gan-hon-voi-hoc-sinh-9214869.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs9O-Mm6WU7U7mka8W-yen9lpbLD96ZSRRie4VEtqUSeFM9a0U4n0GwnbO7oPns7hQRGC8Baa4JW_eWa6g2qfVCuAXRwOIhk9M4yN2cu9GO71FoFoi5eR8FbHldypbA-ZXWhcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-to-chuc-thanh-cong-chuyen-bay-orat-bang-tau-bay-thuc-te-tai-san-bay-long-thanh-9245927-2.jpg.avif&q=75"></div>
+越通社芹苴——芹苴市正大力推动学校与科学技术单位的对接，将STEM体验设备与空间以及数字化转型引入教育领域，帮助学生接触新技术、培养创新思维和创业精神。
 
-A321客机降落隆城机场。图自越通社
+芹苴市创业与创新中心主任武明海表示，中心致力于连接各学校与科技合作伙伴，为师生创造体验新设备和新解决方案的条件。中心正朝着协同建设智慧教室、集成数字化转型解决方案的方向推进。
 
-在航空器运行及地面服务方面，A321客机降落后接受了水门礼，随后滑入停机位并严格按照国际航班标准流程接受保障服务。登机桥、客梯车以及地面电源车、气源车等特种保障车辆按既定顺序依次靠接飞机；保障作业完成后，飞机被推出、牵引至滑行道并起飞。整个过程在专为ORAT计划制定的安全保障方案及应急预案基础上，实现了空中交通管制、机组、飞行区运营力量与地面服务单位之间的紧密协同。 在旅客服务方面，来自各参与机关和单位的200名工作人员被分为两组，按照既定脚本，分别由100人扮演进港航班旅客、100人扮演离港航班旅客。其中，模拟VJ9660次航班的离港旅客组演练了国际出发全流程：从航空公司值机柜台开始，进行VeriPax信息核验，依次通过卫生检疫、出境检查、安全检查、海关查验等环节，最终前往登机口。 ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有运行流程均按模拟脚本执行，并非商业航班，也不承担旅客运输任务。通过采用真实飞机和员工模拟旅客的国际航班保障活动，该计划重点评估机场各系统及旅客服务、行李处理、航空器运行和地面保障等流程的协同能力与同步性。 该计划的实施结果将作为ACV及各相关单位调整和完善运行流程与保障方案的重要依据。ACV表示，隆城机场以建设成为智慧、现代且环保友好的航空港为发展定位，其中科技与数字化转型在整个运营链条中发挥着基础性作用。（完）
+芹苴市位新坊周文廉初中学校（黄耀分校）教师郑阮清心表示，此前师生们主要通过网络自行了解软件和科技解决方案。在中心的实地体验不仅激发了学生的学习兴趣，也帮助他们更清晰地理解技术本质，点燃探索与创新精神。
 
-標籤：隆城国际机场、ORAT试飞、越南航空港总公司、越捷航空、国际航班、VJ9660航班、智慧环保航空港、An toàn giao thông、ATGT
+嘉明科技与教育有限责任公司总经理陈氏金莲认为，STEM教育需要营造供学生探索、实践、制作产品和解决实际问题的环境。相关解决方案应着眼于构建从学习空间、设备、教学资料到教师培训的同步生态系统。机器人技术、编程、自动化、人工智能（AI）及物联网（IoT）等实践模式，有助于学生直观地接触科学、工程和数学知识，培养逻辑思维与团队协作能力。
+
+支持校园创业与创新武明海介绍，中心正与企业、个人及学校携手合作，支持师生培育和发展创业创意与项目。各项培训课程均以实用为导向进行设计，帮助学习者学以致用。
+
+MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要基础设施、设备与数字平台之间形成同步生态系统。人工智能、大数据和智慧课堂有助于创新教学与管理模式，实现学习路径的个性化。数据分析还能帮助教师识别出具有天赋或遇到困难的学生，从而予以及时支持。她提醒各学校避免仅注重硬件投入，而忽视教学法创新、互动教学资料建设以及教师应用技术的能力培养。
+
+芹苴大学经济学院高级讲师黎阮端魁认为，应将科研与市场需求紧密结合，以研发具备商业化潜力的产品；进一步加强学校、科学家、企业与投资者之间的联动，同时注重知识产权保护，依托科研成果孵化创业企业。芹苴大学在科研团队、实验室、学生资源及合作网络方面具备优势，能够有力推动本地区的创新生态系统建设。
+
+通过连接学校、企业和科学界，芹苴市期望让科学技术更加贴近师生，为创新教学模式、点燃科研热情、培养年轻一代的创新思维和掌握技术的能力作出积极贡献。（完）
+
+標籤：芹苴市、科技、学生
+
+
+---
+### 越韩加强环境教育与文化交流
+
+*2026-11-12 04:40*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt7IbWCcZxKZmgwMWhiCG8fYCtMgRXfVzs-vroGU_y6oVnxbYz61sREinXWu3RKrBScXOvPc1zJjg-4elpIbh_zTlslksz7oqobdsJRkkBmYQ/vnanet_potal-rung-cuc-phuong-hut-khach-mua-buom-8054624.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社宁平省——韩国国际代表团及“2026年始华湖青年大使计划”20名青年大使11月10日到访越南菊芳国家公园，开展环境教育与文化交流活动。活动由始华湖可持续伙伴关系协会、韩国始兴市、安山市和华城市青少年基金会、韩国环境国际组织（KEI）与菊芳国家公园联合举办。 此次活动旨在促进韩国始华湖流域与越南菊芳国家公园两个生态区域之间的交流合作。始华湖流域是韩国生态水文修复的典型案例，菊芳国家公园是越南首个国家公园，被誉为越南的“自然保护之都”。 活动期间，韩国青年大使与菊芳初中10名优秀学生通过生态理论学习、森林实地考察和互动交流，增进对环境保护的认识。两国学生共同参观菊芳国家公园野生动物救护与保护项目，了解越南珍稀濒危野生动物的救护和照料工作。 在菊芳博物馆，韩国青年大使分享始华湖水质改善和生态修复经验，并了解菊芳国家公园的自然历史。两国学生还共同创作环保主题画作，参加友谊体育比赛和文艺交流活动，增进友谊，分享自然保护理念。 菊芳国家公园环境教育与服务中心代表强调，环境教育是该国家公园的重要工作支柱。此次活动体现了“热爱自然没有国界”的理念，也为菊芳国家公园与国际合作伙伴深化环境教育和生物多样性保护合作创造了机会。（完）
+
+標籤：越韩合作、环境教育、文化交流、菊芳国家公园、始华湖、青年大使、生物多样性保护、野生动物保护、CPTPP、NQ 59
+
+
+---
+### UNESCO驻越南首席代表：国子监蕴含的价值为新教育理念提供启迪
+
+*2026-11-11 16:09｜更新：2026-11-11 16:13*
+
+越通社河内——2026年，越南纪念国子监建成950周年和第一次全国文化大会召开80周年。全国还将于11月18日至24日举行全民族大团结文化周，将越南文化日（11月24日）与全民族大团结日（11月18日）相结合。今年也是联合国教科文组织（UNESCO）与越南建立合作关系50周年。 值此机会，联合国教科文组织驻越南首席代表乔纳森·华莱士·贝克（Jonathan Wallace Baker）就上述活动的意义、国子监的遗产价值、UNESCO与越南的合作历程、充分发挥文化作为内生发展动力的作用等问题接受越通社记者采访。 乔纳森·华莱士·贝克认为，越南拥有极其丰富多样的文化遗产，这些遗产由54个兄弟般民族的传统、知识和创造力共同积淀而成。各种文化实践、节庆活动、语言、手工艺以及共同遗产为每个人展现自身特色、增进相互理解、增强社区凝聚力创造了条件。 他认为，为越南文化日等倡议产生持久影响，需要鼓励公众积极参与各项文化活动，确保民众有机会主动参与塑造文化生活。这要求对文化教育、地方文化机构建设以及由社区主导的倡议进行长期投资。 UNESCO承诺将继续与越南密切配合，保护文化遗产，促进文化多样性，提升文化在建设更加包容、可持续未来中的作用。 国子监始建于1076年，被视为越南第一所大学，是越南崇尚学习、重用人才悠久传统的象征。乔纳森·华莱士·贝克表示，这一历史遗迹提醒我们，知识、才能和道德责任长期以来在越南社会中紧密相连。 遗迹内的82块进士碑于2011年被列入UNESCO《世界记忆名录》，是研究越南三百多年历史和教育发展的珍贵文献资料。这一遗迹成为了解越南与东亚其他文化之间历史联系，同时充分认识越南民族文化特色的重要参考。 他高兴地看到越南正通过一系列重大教育改革延续这一传统，其中包括2025年颁布首部《教师法》、关于推进教育培训突破发展的第71-NQ/TW号决议和实施公立学校免学费政策等。目前，越南已有6座城市加入UNESCO全球学习型城市网络，并在VinUni大学设立了首个UNESCO教席。这些发展举措充分体现了越南对尊师重道、扩大优质教育机会、促进终身学习以及加强国际学术合作的坚定承诺。 展望未来，乔纳森·华莱士·贝克相信国子监所蕴含的价值应继续为我们的教育理念和实践提供启迪。 国子监等历史遗迹能够为学生了解历史、学习文化传统，并融入自己的视角和创造力创造机会。
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tD5PA9fUx6M7e_YCsI5Qr6ewNGgekP7cc9iDev1hYfCD4_8MkkfrxzGgfBQvV2-segnAkBozwJGVjj6xHBiSCnHzpl2erCqo4ecBd1pme5PcprGdg9smqyy1Mvlymem-MJIaenyEddRT1JBGcVMLzIo/vnanet_potal-viet-nam-da-the-hien-nang-luc-xay-dung-diem-chung-giua-cac-quoc-gia-9037963.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+联合国教科文组织驻越南首席代表乔纳森·华莱士·贝克。图自越通社
+
+乔纳森·华莱士·贝克表示，过去五十多年来，UNESCO与越南的伙伴关系不断发展，始终与越南的国家优先事项同行。 UNESCO与越南中央及地方政府密切合作，改善世界遗产管理工作，保护非物质文化遗产，并深化体制机制改革，提供政策咨询等。 遗产保护是双方伙伴关系的核心之一。UNESCO特别重视防灾工作以及提升遗产应对气候变化的韧性。2025年底发生严重洪灾后，UNESCO已动员紧急援助，支持顺化古都遗迹群和会安古城的遗产修复工作。此外，UNESCO还在2024年台风“摩羯”过后，支持对永严寺木版库进行紧急修缮，并帮助修复在得乐省洪灾中受损的阮朝敕封文书。 同样重要的是确保遗产保护工作惠及当地社区。长安名胜群就是一个典型例子，表明遗产保护、负责任旅游和地方经济发展机遇能够相互补充、相互促进。 另一个重要领域是发展越南文化与创意生态系统。通过UNESCO创意城市网络，UNESCO支持各城市将文化与创意融入城市发展进程。河内创意设计节和Photo Hanoi摄影节等倡议为创意工作者与国际同行及公众搭建了交流平台。近期，与SOVICO集团的合作通过“促进越南文化与创意产业活力发展项目（2025—2030年）” 进一步拓展了相关活动，为青年创意工作者、文化机构营造必要政策环境，推动创意产业强劲发展。 国际合作是这一伙伴关系的另一特点。越南日益积极在全球文化讨论中分享其经验和观点，越南主导的可持续发展文化国际十年倡议（2027—2036年）”进一步彰显了越南为国际文化议程作出的贡献。 五十年来，越南始终是UNESCO高度认可的负责任伙伴，积极为该组织活动作出贡献，并深入参与塑造UNESCO的区域和全球议程。（完）
+
+標籤：国子监、新教育理念、UNESCO、联合国教科文组织驻越南首席代表乔纳森·华莱士·贝克、联合国教科文组织、第71号决议、第80号决议、教育、文化之光、Nghị quyết 71
 
 
 ---
@@ -74,39 +122,11 @@ A321客机降落隆城机场。图自越通社
 
 
 ---
-### 安江省：集中资源推进服务APEC 2027的项目
-
-*2026-12-24 07:30*
-
-安江省将筹备APEC 2027领导人会议视为国家一项极其重要的政治外交任务，也是为富国岛完善基础设施结构、提升城区面貌、开辟突破性发展机遇的战略契机。为此，该省集中资源，对整个建设区域内的各项项目进行同步指导和管理，严格遵循“三不”原则，加紧管控进度，提高公共投资拨付效率，以坚决推进在富国特区服务APEC 2027领导人会议的重点工程。
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/qJNpX8zmUfo1R6S6HYqiMwXuFx0px5kSajYQKRp4-lawBXOKBNQOqaNd_hZTQBKV/de-an.png.avif?w=800&ssl=1&quality=75"></div>
-
-《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》实施成果
-
-展开实施《2026-2030年阶段和远期展望至2035年服务于国家数字化转型的人口数据、身份识别及电子认证应用发展方案》（06号提案），依托国家人口数据库、居民身份证和VNeID电子身份认证平台等三大平台，逐步改变国家管理方式，精简业务流程，减少人工工作量和人力资源需求。
-
-標籤：集中资源、APEC2027、富国岛、战略契机、三不原则
-
-
----
-### 安江省严格管控渔船进出港 打击非法、不报告和不受管制捕捞行为
-
-*2026-11-18 15:56｜更新：2026-11-18 16:01*
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt0P4v4AU0PBxSDBpIkqNtPlG3-E5MqnxDXkLM9-aquWxFYAu3XjqNbV8jdEdOToNXCweBWhV-DIucstZVAT79SXfOdR0urlyrA6hhtU9bPlO0a7UQNp4HK_KqjNSVgmW2CLYU6FK5VXL_ZgewiCCs1QjrMrk9pvHMYyPQ2TY0yneQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-an-giang-cap-bach-khac-phuc-cac-ton-tai-dap-ung-khuyen-nghi-cua-ec-de-go-the-vang-iuu-8779920.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-越通社安江——安江省多措并举打击非法、不报告和不受管制（IUU）捕捞行为，加强渔船队伍管理，严格管控渔船进出港活动，做好水产品来源追溯工作，实施欧盟委员会（EC）提出的各项建议。 据安江省IUU指导委员会消息，目前安江省共有10896艘渔船已完成登记，信息已录入国家渔业数据库（VNFishbase），其中10555艘持有有效捕捞许可证，3529艘已安装船舶监控设备（VMS）。该省正与各地方协调，对尚未登记或不具备作业条件的渔船进行排查和分类，并定期向职能部门提供名单，以便跟踪管理，坚决防止此类渔船出海捕捞。 严格管控渔船进出港、停泊点以及水产品溯源是当前的一项重点措施。安江省农业与环境厅已公布全省21个临时水产品卸货集散点，与边防部队联合开展培训活动，指导相关干部、企业和渔民管理集散点，安装和使用电子水产品可追溯系统（eCDT），依法办理渔船进出港手续。 该省还加强海上巡逻和检查活动，严厉处理违反VMS设备使用规定以及在外国海域非法捕捞等行为。2026年年初至10月底，各职能力量已开展1500多次巡逻检查行动。 除加强管控和处理违规行为外，安江省还实施扶持政策，帮助船主更换VMS设备，同时支持渔民转产，对受损且不再符合捕捞作业要求的渔船实行报废制度。这些措施逐步彻底解决渔船“三无”问题，保障渔民生计稳定。 本着严格管控捕捞活动、确保水产品来源透明以及提高每位船主责任意识的决心，安江省正与全国一道努力解除欧盟委员会发出的“黄牌”警告，推动渔业朝着负责任、安全和可持续的方向发展。（完）
-
-標籤：安江省、严格管控、渔船、进出港、非法、不报告和不受管制、捕捞、行为、IUU、黄牌警告
-
-
----
 ### 活力胡志明市——Vibrant Ho Chi Minh City 助力胡志明市品牌走向世界
 
 *2026-12-26 10:00*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw/at9-1-ok20261207001136.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8ih2aJfyLQmSEHWUIGObmxapQcEWTevYNEfO3lOVExjWw%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
 
 越通社河内——从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
 
@@ -125,16 +145,6 @@ A321客机降落隆城机场。图自越通社
 下一阶段，胡志明市文化与体育局将继续将该宣传活动与年底一系列特色文化、艺术、体育和节庆活动相结合，把LED屏幕上的视觉印象转化为游客到访胡志明市的真实、难忘体验，助力本市文化旅游品牌进一步走近国际公众，为年底旅游旺季及今后几年进一步提升目的地吸引力注入新动力。 （完）
 
 標籤：活力、胡志明市、Vibrant Ho Chi Minh City、品牌、走向世界
-
-
----
-### 广治省：达昆机场历史遗迹的旅游吸引力
-
-*2026-12-26 08:00*
-
-在9号公路-溪山战场经历激烈战斗近60年后，达昆机场历史遗迹（广治省）已成为吸引众多国内外游客的旅游目的地。
-
-標籤：广治省、达昆机场、历史遗迹、溪山、9号公路、战争遗迹、军用飞机
 
 
 ---
@@ -742,23 +752,11 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 
 ---
-### 越南政府发布通知 要求同步、有效落实国家反腐败、反消极战略
-
-*2026-12-25 10:47｜更新：2026-12-25 11:27*
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt4Zj-2rO5g9RKCTFSWl-bBIkDJKg9vEVKdXCQ2E5qp7C8bbj30Zyzl0g8of_kU4QXg/6b23cae27a76e6b91328efa2.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-越通社河内 ——越南政府总理近日颁布第2459/QĐ-TTg号通知，旨在落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。 该计划旨在具体化并同步、全面、有效落实战略各项任务措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。 重点任务措施包括：完善经济社会管理和反腐败、反消极政策法律；健全组织机构，完善公务制度，建设廉洁干部、公务员和职员队伍；提高执法效率；加强检查监督；发挥社会作用和责任，提高该领域国际合作效果。 完善体制，防范潜在腐败风险 计划要求继续审查、修改、补充并同步完善国家和非国有部门经济社会管理和反腐败、反消极政策法律，重点解决重点、关键、潜在腐败消极风险高领域中的漏洞、不足、重叠问题。 同时，重视完善数字经济、数字资产和网络空间交易等新领域管理机制；建立早期识别、同步处理体制瓶颈的机制，防止其被利用进行腐败、消极行为。继续审查、精简组织机构，推进分级分权与权力控制相结合，完善公务员、职员薪酬政策。 计划要求严明纪律规矩，在检查、监督、监察、审计、调查、起诉、审判和执行活动中控制权力。同时，在反腐败职能机关，特别是专门机关、单位中践行廉洁，坚决反腐败、反消极。 检查监督方法需朝着主动预防方向革新，及时建议完善体制政策；加强早期识别、预测、预警和处理违规行为。对政策法律执行以及重要计划、项目、工程的跟踪、监督需从初期阶段加强。 发挥社会作用，提高国际合作效果 为提高社会认识和发扬社会责任，计划要求革新反腐败、反消极法律宣传普及教育内容和形式，结合数字技术应用和现代传播。反腐败、反消极和廉洁教育内容继续按不同学段和对象纳入教育培训培养计划。 与此同时，提高信息传播质量；按规定鼓励、奖励和保护提供信息、举报腐败消极行为的人，同时严肃处理故意诬告、制造混乱的虚假举报行为。 计划还鼓励、支持企业建设经营廉洁文化，加强与国家机关配合，及时预防、发现和处理腐败、消极行为，特别是在非国有部门。同时，越南继续积极参与并充分履行《联合国反腐败公约》成员国权利和义务，为提升该领域国际合作效果作出贡献。（完）
-
-標籤：反腐败、反消极、反浪费、PCTN
-
-
----
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-23 15:05｜更新：2026-12-23 15:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ%2Fu17-nu-chau-a.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn0P_1MJsl4dVuJf4XxUGmV_Ee1w9sbozfTFt3g9osXsuQ/u17-nu-chau-a.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内——据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。 在C组中，日本队属于第一档种子队，也是上届赛事的亚军。该队在2026年决赛中以1比5负于朝鲜队。澳大利亚队属于第二档种子队，是上一届赛事并列第三名的两支球队之一。印度尼西亚队则位列第四档种子队，在预选赛中获得B组第一名，从而取得参加2027年亚足联U17女足亚洲杯决赛阶段的资格。
 
@@ -774,7 +772,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 越通社河内——12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。 老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 颁奖典礼。图自越通社
 
@@ -788,7 +786,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-14 16:30｜更新：2026-12-14 16:37*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA%2F214214-phan-hien-thu-huong.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEY1pLCjnb5MGMuCD_6yfCsCZ_cu9w8Au5YcrqtqYgRuEHidgF7ZVyZhtvQBWqxWvA/214214-phan-hien-thu-huong.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社宁平——12月19日至20日，宁平将成为来自35个国家和地区的1000多名体育舞蹈选手同场竞技的舞台，届时这里将举办一系列亚洲和世界级赛事。 系列赛事包括世界体育舞蹈联合会（WDSF）拉丁秀舞世界锦标赛、WDSF拉丁舞和标准舞青年亚洲锦标赛、WDSF拉丁舞中年组II亚洲锦标赛，以及2026年宁平国际排名赛。各项比赛将在华闾坊丁先皇路宁平省体育馆举行。 组委会表示，潘显—邓秋香、玉安—黎素鸳等知名选手将代表越南体育舞蹈队参加WDSF拉丁秀舞世界锦标赛。体育舞蹈爱好者将有机会在本土赛场上，现场为参加国际赛事的越南选手加油助威。 本次活动的一大亮点是两位体育舞蹈名将志英和庆诗共同参与赛事专业组织工作。凭借丰富的比赛和执教经验，以及对国际体育舞蹈的深入了解，两人致力于在越南打造高水平竞技平台，为国内选手拓展参赛机会，并让国内观众有机会近距离欣赏高水平表演。 WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参赛。越南的两对选手潘显—邓秋香、玉安—黎素鸳将与来自美国、意大利、法国、奥地利、捷克等国家的选手展开角逐。潘显和邓秋香曾凭借融合舞蹈技巧与越南历史文化元素的参赛作品，在2025年美国举行的WDSF拉丁秀舞世界锦标赛上获得铜牌。这是越南在该项目世界锦标赛上获得的首枚铜牌。 本次活动以“舞动巅峰，汇聚遗产”为主题，秉持“把世界带到越南，让越南连接世界”的理念。除赛事活动外，国际代表团还将有机会探访华闾古都，体验当地文化，游览被联合国教科文组织列入《世界遗产名录》的长安名胜群世界文化与自然遗产。通过分享体验和故事，宁平形象和越南文化特色将进一步传播给国际友人。（完）
 
@@ -800,7 +798,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-11 15:40｜更新：2026-12-11 15:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos%2Fvnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt8_qdXNqzuab3MS6T_ZlzpLEkG7edbxx5iIdQO-ePDJKevunv9SPKj57VerAgIZnVnvZDgdo7yOL_Kxuh6Q3ax2PwrD7KB7e2mBACF78IowgAeZMB0ojiwYRtTunB9uz4B8Kjc9ipeUcO4zv-PwuHDa28_RsgsAQ8--1Z8KaGxos/vnanet_potal-hon-400-van-dong-vien-tham-du-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-9212599.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社老街 ——老街省文化、体育和旅游厅10日表示，截至目前，已有400多名越南和中国运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛。其中，越方有来自全国多个省市的23个代表团200多名运动员报名参赛。 比赛预计于2026年12月18日至20日举行，为期3天，由老街省与中国云南省红河州教育体育局联合举办。这是两地每年轮流主办的国际体育交流活动，有助于促进交流、合作并增进越中两国友谊。 各名运动员将在山地自行车（Mountain Bike）和公路自行车（Road Bike）两个项目中，按男女年龄组展开角逐。比赛将在越南老街省老街坊、甘塘坊和中国云南省红河州河口县举行。 比赛特别之处是越中友谊团体项目。两国俱乐部、协会或单位联合组成参赛队，每队6名运动员，其中3名越南运动员和3名中国运动员。由此，比赛成为运动员在跨境赛道上交流、分享经验和增进团结的机会。 目前，老街省文化、体育和旅游厅正与各部门、地方和中方配合完善相关工作，如审查路线、基础设施、安全保障、交通秩序、医疗和搜救方案、运动员出入境手续等。（完）
 
@@ -812,7 +810,7 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-07 11:25｜更新：2026-12-07 11:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg%2Faaaaaaaaaaaaaa.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hVZE-h9_5vOWb4iofj0LRFfm81VynFBpnEKwRPErcQVg/aaaaaaaaaaaaaa.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社广治省——12月6日晚，2026年越南长山国际越野拉力短道赛（Petrolimex XCR Sprint Cup Vietnam 2026 - Trường Sơn Rally）组委会在广治省举行闭幕式暨颁奖典礼，表彰取得优异成绩的车队和运动员。 在这项首次在越南举办的国际标准拉力短道赛上，泰国车队包揽汽车组前三名，展现出强劲实力；越南车手吴登科及其搭档表现亮眼，最终获得总成绩第八名。 在汽车组方面，泰国Isuzu Suphan Trane Titanium Yokohama Nexter Racing Team车队以37分44秒的总成绩夺得总冠军，亚军和季军同样由泰国车队摘得。由车手吴登科和领航员阮怀南组成的越南Redline 108 Racing车队以42分43秒的总成绩位列第八，并顺利完成全部9个特殊赛段，未出现任何受罚情况。 这一成绩标志着越南车手在逐步适应国际赛事标准、参与国际赛事方面迈出了令人鼓舞的一步。 在摩托车组方面，越南车手阮春添和阮光容分别夺得ADV组和Big ADV组冠军。 车手吴登科表示，希望长山国际越野拉力赛能够在越南每年定期举办，为国内运动员提供切磋交流、提升专业水平的平台，为越南车手进一步征战国际赛事创造条件。 赛事组委会副主任阮青海表示，按照国际标准举办该项赛事有助于越南车手熟悉通用竞赛规则，逐步融入世界赛车运动体系。 2026年越南长山国际越野拉力短道赛于12月2日至6日在广治省举行，隶属日本创办并拥有版权的XCR系列赛事，共吸引包括11支国际车队和5支越南车队在内的16支汽车车队以及34名摩托车手同场竞技。 国际拉力短道赛首次在越南成功举办，不仅为推动越南赛车运动向专业化方向发展奠定基础，还为吸引体育领域投资创造契机，同时向国际友人推介广治省的形象与旅游潜力，助力迎接2027年广治国家旅游年。（完）
 
@@ -824,10 +822,22 @@ VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起
 
 *2026-12-24 16:18｜更新：2026-12-24 16:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt2Ej2graJxdZLOxEYKkwRt51JPMrFNgySaIOxKeF477S%2F8x0a6069.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt2Ej2graJxdZLOxEYKkwRt51JPMrFNgySaIOxKeF477S/8x0a6069.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越通社河内 ——著名舞蹈诗剧《只此青绿》（The Journey of a Legendary Landscape Painting）将首次亮相越南，于2027年1月12日至15日在河内还剑湖剧院演出5场。 上述信息由还剑湖剧院院长、人民艺术家阮公贝少将在12月24日举行的记者见面会上公布。 此次活动由还剑剧院与中国东方演艺集团及有关单位联合举办，向越南公众介绍中国当代表演艺术，同时促进两国文化艺术交流。
 
 《只此青绿》灵感源自《千里江山图》，是融合传统绘画、舞蹈艺术、音乐和当代舞台美术的舞蹈诗剧作品，通过富有造型感的表演语言再现东方美学之美。全剧以“展卷、问篆、唱丝、寻石、习笔、淬墨、入画”七个篇章为纲目，构筑古今时空联结。 《只此青绿》2021年8月20日在中国北京国家大剧院首演，成为中国当代突出艺术现象，获第十七届文华大奖。该作品曾在新加坡、土耳其、俄罗斯、加拿大和美国等多国巡演。 中国东方演艺集团董事长景小勇表示，2027年1月在越南的演出是一份非常有意义的文化礼物，恰逢中越建交77周年之际。组织单位希望，巡演将成为连接两国人民艺术和心灵共鸣的桥梁。舞剧还为两国艺术家开辟更广泛的艺术交流机会，有助于加深友谊，并推动从音乐、舞蹈、创作、表演到学术研究等全面合作。（完）
 
 標籤：舞蹈诗剧、只此青绿、首次亮相、还剑湖剧院、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
+
+
+---
+### 欧洲新闻台镜头下的越南北部令游客着迷
+
+*2026-12-24 15:10｜更新：2026-12-24 15:22*
+
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIaEU4ZqtZMdV8u73HgeNvICRe27_dg6sy95A9rM3ynM31La_y6kDxU9chpOeQnOzPZxi_6zD4Q8NWqZFFvHvBKt_AE62fH2VXC6T_o9dN-qwkHidgF7ZVyZhtvQBWqxWvA/vna-potal-mien-bac-viet-nam-me-hoac-du-khach-qua-ong-kinh-euronews-9242548.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+越通社河内——从河内熙熙攘攘的街道，到传统手工艺村以及长安山水如画的景致，在欧洲新闻台（Euronews）的镜头下，越南北部展现出迷人的魅力，将自然之美、文化底蕴与现代生活节奏融为一体。 越通社驻法国记者报道，在12月23日发布题为《Grand Voyager在河内：探索越南北部历史与风光之旅》的专题报道中，欧洲新闻台带领观众跟随主持人莉莉·杜斯（Lilly Douse），一同探索构成这片土地独具吸引力的精彩之处。 莉莉·杜斯以一场令人兴奋的韦斯帕（Vespa）摩托车河内探索之旅开启了她的行程。在Vespa Adventures旅游公司导游的陪同下，她穿梭在熙熙攘攘的街道上，驶过饱经沧桑的龙边桥，并参观了B-52轰炸机残骸遗址，深入了解越南的历史以及塑造这个国家的重大事件。 离开喧嚣的市区，莉莉·杜斯在Vietnam in Focus导游的带领下来到了以传统春卷皮制作工艺闻名的土河村。在这里，她有幸亲眼目睹了越南美食中这一常见食材的制作过程，同时了解了当地民众代代相传、精心守护的制作秘诀与技艺。 美食也是莉莉·杜斯探索越南文化之旅的一大亮点。通过参加烹饪课程，她有机会亲手烹制越南菜肴，领略丰富的新鲜食材以及构成越南美食独特魅力的标志性风味。 税后，她来到了广富球制香手工艺村。通过一道道细致入微的制香工序，主持人切身感受到了当地手工艺人的心灵手巧，并进一步了解了与越南人文化生活息息相关的线香是如何制作而成的。 探索传统手工艺村后，莉莉·杜斯来到了坐落于雄伟石灰岩山景之间、历史底蕴深厚的华闾古都、获联合国教科文组织（UNESCO）评为世界遗产——长安名胜群。乘船顺着群山环绕的蜿蜒水道前行，她欣赏到了壮丽的自然风光，并探索了隐藏在山体深处的溶洞。 据欧洲新闻台（Euronews）报道，从河内充满活力的生活节奏与历史印记，到传统手工艺村的淳朴日常，从当地美食的独特风味，到长安令人心醉神迷的山水景致，这场越南北部探索之旅为游客徐徐展开了一幅关于这片土地的文化、历史与自然的迷人画卷。（完）
+
+標籤：欧洲新闻台、越南北部旅游、河内韦斯帕之旅、龙边桥、传统手工艺村、广富球制香村、长安名胜群、VNHP

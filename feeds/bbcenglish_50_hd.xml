@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T06:07:10+00:00</updated>
+  <updated>2026-12-26T06:27:25+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -251,6 +251,16 @@
     <published>2026-12-25T12:02:24+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no</id>
+    <title>The reasons behind Liverpool's curious running stats</title>
+    <updated>2026-12-26T06:25:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no"/>
+    <summary>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?</summary>
+    <published>2026-12-26T06:25:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
     <title>The 26 best sports photos of 2026 - and the stories behind them</title>
     <updated>2026-12-25T08:35:33+00:00</updated>
@@ -261,6 +271,16 @@
     <published>2026-12-25T08:35:33+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cm7448219y40o</id>
+    <title>Who am I? Plus today's other quizzes</title>
+    <updated>2026-12-26T06:27:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm7448219y40o"/>
+    <summary>Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.</summary>
+    <published>2026-12-26T06:27:25+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo</id>
     <title>Tribe out of tour after Christmas Eve eye surgery</title>
     <updated>2026-12-25T09:43:10+00:00</updated>
@@ -269,25 +289,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo"/>
     <summary>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.</summary>
     <published>2026-12-25T09:43:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o</id>
-    <title>When England's players held a Christmas panto</title>
-    <updated>2026-12-25T12:04:29+00:00</updated>
-    <content type="html"><![CDATA[<p>How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o"/>
-    <summary>How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.</summary>
-    <published>2026-12-25T12:04:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo</id>
-    <title>Paul knocked out before farcical KSI confrontation</title>
-    <updated>2026-12-24T23:52:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo"/>
-    <summary>Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.</summary>
-    <published>2026-12-24T23:52:31+00:00</published>
   </entry>
 </feed>

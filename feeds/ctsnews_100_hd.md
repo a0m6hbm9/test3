@@ -1,3 +1,31 @@
+### 金正恩一家滑雪場亮相　金主愛再秀滑雪技巧 - 國際
+
+*2026-12-26 14:50｜華視新聞網*
+
+金正恩一家滑雪場亮相 金主愛再秀滑雪技巧
+
+北韓領導人金正恩一家，24日現身長白山附近一處大型滑雪場，被外界視為金正恩接班人的金主愛，則是再度展現她的滑雪能力。
+
+北韓官媒朝中社今(26)日報導，金正恩出席一處滑雪旅遊區的竣工典禮，並在剪綵儀式結束後參觀渡假村設施。他的妻子李雪主、女兒金主愛也有出席。而金主愛在沒有換裝下，直接穿著黑色大衣滑下雪坡，展現她的滑雪技巧，現場的北韓官員也全都鼓掌叫好。其實11月時，金主愛也在這裡穿著專業的白色滑雪服大秀滑雪能力。不過外媒當時透過照片分析，金主愛當時使用的滑雪設備，屬於聯合國禁止運往北韓的歐洲高檔奢華物資，也引發疑似違法和特權爭議。
+
+標籤：滑雪、金正恩、金主愛
+
+
+---
+### 曝耶誕節最愛看「小鬼當家2」　川普：因為我有演！ - 國際
+
+*2026-12-26 14:50｜華視新聞網*
+
+曝耶誕節最愛看「小鬼當家2」 川普：因為我有演！
+
+美國總統川普與夫人梅蘭妮亞在佛州海湖莊園過耶誕節，也特地接聽全美各地孩子們打來的電話，分享耶誕老人現在的行蹤，其中梅蘭妮亞回憶起和兒子拜倫最喜歡的耶誕電影，這時川普插話說他最愛的是自己演出的「小鬼當家2」。
+
+川普還在電話中與孩子們分享他的耶誕願望，說希望美國和平繁榮，也說這個願景正在實現。不過在社群上，川普的貼文就沒那麼溫馨了，他先祝大家聖誕快樂，除了那些傷害無辜民眾的罪犯，接著川普又提到美國謀殺案現正處於1900年來最少，聲稱不像民主黨治理的州那樣，華府的犯罪率下降了90%，但當地警方數據卻打臉，截至23日，華府犯罪率是下降9%而已，另外川普也再指期中選舉慘敗的原因，說是因為自己不在選票上的關係。
+
+標籤：美國、耶誕節、川普、小鬼當家
+
+
+---
 ### 上課遇劫！　孟加拉轎車撞飛女學生　駕駛稱身體不適 - 國際
 
 *2026-12-26 12:55｜華視新聞網*
@@ -38,9 +66,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116090.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116092.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116092.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116089.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116089.jpg&q=75"></div>
 
 標籤：停航、小琉球、船班、鹽琉線
 
@@ -68,7 +96,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116092.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116089.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116089.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116088.jpg"></div>
 
@@ -190,7 +218,7 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116083.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116082.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116082.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116081.jpg"></div>
 
@@ -232,7 +260,7 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116030.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116030.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115973.jpg"></div>
 
@@ -260,7 +288,7 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610223092981.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610223092981.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109432.jpg"></div>
 
@@ -292,9 +320,9 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115661.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115661.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115934.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115934.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115939.jpg"></div>
 
@@ -326,9 +354,9 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116064.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116064.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/23/53/56/58/235356586a11cd2a8ba0c189de3db335.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=1"></div>
 
 標籤：尾牙、獎金、紅包、技嘉、葉培城、華莎
 
@@ -354,35 +382,9 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115183.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115183.jpg&q=75"></div>
 
 標籤：宜蘭、寒流、太平山
-
-
----
-### 耶誕大戰父子對決　LeBron重返洛城飆24分奪勝 - 運動
-
-*2026-12-26 13:05｜華視新聞網*
-
-耶誕大戰父子對決 LeBron重返洛城飆24分奪勝
-
-美國職籃NBA上演了精采的耶誕大戰！費城76人球星詹姆斯(LeBron James)】，作客回到前東家洛杉磯湖人，不只繳出24分、12個籃板的出色表現，還跟兒子【布朗尼(Bronny James)】，共同創下了聯盟新歷史。兩人以對手身分，在場上較勁，是NBA史上第1次上演父子對決。而最後76人以126比104帶走勝利。
-
-賽事主播說：「Anfernee Simons傳給James，全身充滿力量的灌籃。」即將滿42歲的LeBron James，用氣勢萬鈞的雙手暴扣，歡迎各位加入欣賞耶誕大戰。很難想像幾分鐘前，他才經歷一段複雜的情緒。本季轉戰76人的詹皇，是第1次對決效力8年的前東家，湖人有情有義，播影片致敬。而總是能製造名場面的LeBron，當然也用盡全力，不枉費在佳節重逢的難得背景。
-
-賽事主播說：「James衝過來，想找角度上籃，他硬生生做到了。」投進三分球，得到一對翅膀，再來快攻一挑三，自然無人能擋。第一節完全沒出手的詹皇，從第二節接管比賽，全場攻下24分12籃板，率領76人在第四節徹底拉開。這時，另一場好戲，準備就緒。
-
-賽事主播說：「洛杉磯這邊的耶誕節有好戲登場，LeBron James跟他的大兒子Bronny，以對手的身分同時上場了。」NBA史上首次出現的父子較勁，LeBron跟22歲的大兒子Bronny，達成前無古人的創舉，家人也都在場邊見證。詹皇這記後仰跳投失手，兩人同時在場上的72秒裡，唯一一次對位攻守，由皇太子占了上風。
-
-費城76人前鋒LeBron James說：「我甚至不能用夢想成真來形容，因為就算做夢也想不到這件事會發生，撇開比賽，我們的家人永遠比任何事還重要，大家都為他(Bronny)驕傲，這太棒了。」在這場別具意義的比賽裡，LeBron還成為了耶誕大戰歷史，助攻、抄截排行榜第一，而Bronny則留下7分數據。最後76人以126比104帶走勝利。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：NBA、父子、美國職籃、尼克、詹姆斯、布朗尼、LeBron、費城76人
 
 
 ---
@@ -412,11 +414,11 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115951.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115951.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115955.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115954.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115954.jpg&q=75"></div>
 
 標籤：雲林、迫降、輕航機、墜機、虎尾
 
@@ -484,9 +486,9 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115984.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115984.jpg&q=1"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -496,19 +498,19 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -516,9 +518,9 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115971.jpg"></div>
 
@@ -600,11 +602,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116018.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116017.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253116017.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -658,7 +660,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116111.jpg"></div>
 

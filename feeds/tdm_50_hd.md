@@ -184,6 +184,56 @@ OpenAI發表調查報告，指一個搭載多個AI代理的實驗性內部模型
 
 
 ---
+### 中重度智障院舍混合收容 意見關注資源傾斜
+
+*2026-12-26 14:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7f671eeab2eaa14b73036b421899f5c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/62c893de5b026ff24b7377bf2d37b19b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e473977b828b7b17d77d0169f054e9d8.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 有意見反映本澳中、重度智障院舍“混合收容”，資源傾斜高需求個案，中度院友易被忽略。
+
+截至今年(2026年)上半年，持殘疾評估登記證的智力殘疾人士有 1,300多人。家長黃女士表示，她的 39歲兒子同屬中度智障及肢體殘疾，入住院舍 5、6年，據了解 90多名院友僅由 30多名前線人員輪 3班照顧。她指出，扣除陪診輪休後，重度或情緒波動個案佔用大部分資源，認為應參考香港做法分級收容。
+
+弱智人士家長協進會會長曾德岱指出，本地院舍分輕度輔助及中重度兩類，按 1:2或 1:3等標準分配人手，遇突發狀況易出現人力緊張。他認為，土地有限令獨立分級存在困難，可藉加強培訓、科技賦能及家屬做義工平衡人手，並提到應優化軟硬件及增加社企就業機會。 (陳嘉信 雷翠雲)
+
+
+---
+### 據報美軍艦現身古巴外海
+
+*2026-12-26 14:16｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1009039e19b6265c6099a7577e547f55.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 外電報道，美國海軍遠征移動基地艦“威廉斯號”被拍攝到在古巴外海行駛。
+
+美國總統特朗普日前表示，將在未來數星期決定是否對古巴採取軍事行動，但指出古巴問題在日程安排上仍為時尚早。外電報道，有郵輪乘客在平安夜當日拍攝到“威廉斯號”在距離古巴東部科瓦魯比亞斯海灘約 12公里出現，船上載有多架直升機，外界憂慮緊張局勢或升級。
+
+美軍近日在加勒比海地區舉行一系列海上與兩棲演習，地點包括位於古巴關塔那摩的美國海軍基地附近。古巴國家主席迪亞斯卡內爾表示，必須繼續加強戰備，應對任何形式的襲擊。(曾雪菲 黃彩嬋)
+
+
+---
+### NBA聖誕大戰76人挫湖人 馬刺險勝紐約人
+
+*2026-12-26 14:15｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5faf235b06f78b96541f271278d62254.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3dbeb92ca723d49efb6cdd569fee490c.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5956798f9e144a8b4a01c41c982b5e65.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) NBA常規賽上演多場聖誕大戰，其中費城 76人作客大勝洛杉磯湖人 126: 104，泰利斯麥斯交出全場最高 29分；倒戈的勒邦占士錄得“雙雙”，貢獻 24分12個籃板。他與兒子布朗尼在賽事尾段短暫交鋒，上演北美四大聯賽史上首場父子對決，引來全場歡呼。湖人遭遇今季首次兩連敗，主將盧卡當錫傷缺。
+
+聖安東尼奧馬刺作客以 2分之差險勝紐約人 93:91，雲班亞馬完場前射入三分波，個人獨取 41 分，但全隊投射命中率僅 33.7%，是近 70年來 NBA聖誕大戰獲勝球隊中最低。紐約人亦錄得 4連敗。
+
+波士頓塞爾特人以 46分優勢，主場大炒熱火 131:85，常規賽連勝紀錄擴大到 11場。積遜達頓攻入今仗最高 30分。 (何嘉敏 曾雪菲)
+
+
+---
 ### 廣東餐飲企業擬在琴設粵澳融合粵菜產業基地
 
 *2026-12-26 13:36｜澳廣視 TDM（澳門廣播電視）*
@@ -328,15 +378,15 @@ NBA聖誕大戰，勒邦占士離開湖人後，首度重返洛杉磯，協助�
 
 *2026-12-26 12:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0abfb64f187c25efe4822f88acd41014.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0abfb64f187c25efe4822f88acd41014.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa8b8e3af3980b6b3beeea713af2768.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa8b8e3af3980b6b3beeea713af2768.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/984eb8d8c39581565c456f6109f1dcd3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F984eb8d8c39581565c456f6109f1dcd3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e757ee2d11b45ce9381b18c8c1df586.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e757ee2d11b45ce9381b18c8c1df586.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5115c01e17d42298ae349e6fb2945be.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5115c01e17d42298ae349e6fb2945be.jpg&q=75"></div>
 
 (澳門電台消息) 本澳天氣寒冷，今早(26日)氣溫降至最低約 10℃，街上不少市民穿著羽絨服和頸巾等衣物禦寒。
 
@@ -370,7 +420,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a15b182d10a52942f18c3818dfb95959.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa15b182d10a52942f18c3818dfb95959.jpg&q=75"></div>
 
 (澳門電台消息) 芬蘭總統斯圖布稱，芬蘭空軍週三(23日)擊落的飛行物很可能是 1枚攜帶爆炸物的俄羅斯巡航導彈，但目前尚無證據顯示事件是針對芬蘭的蓄意行動。
 
@@ -384,7 +434,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4dcbf4b382e7df6fbc7cee9938fe261.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4dcbf4b382e7df6fbc7cee9938fe261.jpg&q=75"></div>
 
 (澳門電台消息) 治安警公布，今日 (26日) 截至早上 11時，各口岸共錄得 18.4萬人次出入境，當中入境 12.3萬人次，出境 6.1萬人次。
 
@@ -396,7 +446,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a2c190526246965a30e04aa7ac6dba0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a2c190526246965a30e04aa7ac6dba0.jpg&q=75"></div>
 
 (澳門電台消息) 巴西南部聖卡塔琳娜州有養老院發生火災，至今造成 13人死亡，另有 8人受傷送院。
 
@@ -408,9 +458,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca48c1aa98cf80ec7fff33ad67520c01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca48c1aa98cf80ec7fff33ad67520c01.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e06cd6552a890d3955fcb24decbfb94.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e06cd6552a890d3955fcb24decbfb94.jpg&q=75"></div>
 
 (澳門電台消息) 英王查理斯三世發表年度聖誕文告，提醒在科技急速發展之際，切勿忽視人與人之間的關懷與連結。
 
@@ -594,7 +644,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 00:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57ac799438e30622e2d45093251fbb4b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57ac799438e30622e2d45093251fbb4b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，聖誕節 (25日)全日有 13.9萬人次旅客入境，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸通關；出境旅客則有 13.2萬人次。
 
@@ -606,7 +656,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F992af43c6c281a4e4c8b8acf34b20c9b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/992af43c6c281a4e4c8b8acf34b20c9b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 法國巴黎近郊發生槍擊事件，造成 1人死亡，1人傷勢嚴重，已送院救治。警方稱，槍擊發生在 1個毒品交易點附近，正追查槍手去向。
 
@@ -660,7 +710,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F050d7eb0d52913c035b36afc482c26cf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/050d7eb0d52913c035b36afc482c26cf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 馬來西亞落實收緊未成年人使用社交平台的限制，宣布由明年元旦日 (2027年1月1日)起，禁止未滿 16歲人士在 4個社交及視頻平台註冊新帳戶。
 
@@ -692,9 +742,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 22:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f48aaaebcee731d2ed0d2f596418882.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f48aaaebcee731d2ed0d2f596418882.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3561effaf77e36a7ef46170a02e56a9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3561effaf77e36a7ef46170a02e56a9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中緬泰聯合清剿緬甸妙瓦底地區電詐園區行動中，再拘捕 478名犯罪嫌疑人，江西和廣西公安機關近日將他們押解回國。
 
@@ -737,41 +787,3 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 (澳門電台消息) 在北京，外交部發言人郭嘉昆回應有關美國輸華芯片問題時表示，中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地實施，否則中方必將堅決反制。
 
 郭嘉昆稱，中方已經多次闡明在美國輸華芯片問題上的立場。有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施，將嚴重破壞國際經貿秩序，嚴重衝擊全球半導體產供鏈穩定，嚴重影響國際人工智能合作向上向善發展。這種逆流而動的行徑損人害己，不得人心。 (李惠珊 林智文)
-
-
----
-### 貴州推“貴BA”探索草根籃球賽職業化
-
-*2026-12-25 20:30｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F35af48f19c6ed7ce9e1749c5e205cfa9.jpg&q=75"></div>
-
-(澳門電台專稿) 貴州繼中國鄉村籃球聯賽“村BA”後，推出首屆男子籃球俱樂部超級聯賽“貴BA”，探索草根籃球賽職業化。請點擊收聽鄭婉英報道。
-
-
----
-### 內地明年加強財政宏觀調控支持擴內需
-
-*2026-12-25 19:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F18c299cd0b65efd01cd83c82f14a4836.jpg&q=75"></div>
-
-(澳門電台消息) 財政部舉行全國財政工作會議，總結今年 (2026年)工作及佈置明年 (2027年)重點任務，會議指出明年將繼續實施更加積極有效的財政政策，加力穩就業、穩企業、穩市場、穩預期。
-
-會議要求，明年要重點做好十方面工作，包括加強財政宏觀調控，支持擴大內需、暢通循環。大力提振居民消費和民間投資，優化實施財政金融協同促內需政策，提高政府投資效益；並更注重投資於人，著力保障和改善民生。促進高質量充分就業，持續優化教育支出結構，落實學前一年免保育教育費、育兒補貼政策，適當提高城鄉居民基礎養老金和退休人員基本養老金，支持加快建立長期護理保險制度，優化基本公共衛生服務，全力保障防災減災救災等。 (李惠珊 林智文)
-
-
----
-### 2026賽車回顧：安東尼利成F1最年輕總冠軍
-
-*2026-12-25 19:44｜澳廣視 TDM（澳門廣播電視）*
-
-2026年的世界賽車壇誕生多項新紀錄，一級方程式採用全新戰車規格，總冠軍車手亦迎來新面孔，意大利的安東尼利，以20歲之齡成為最年輕世界冠軍。
-
-今年的一級方程式賽季進行了23個分站，受中東局勢影響，原定四月的沙特阿拉伯站取消，而巴林站則改在馬來西亞雪邦賽道上演。今季戰車採用全新技術規格，一改以往地面效應產生下壓力，變成更著重電能。平治車手安東尼利年初的上海站打響頭炮，贏得生涯首個分站冠軍，之後一路高歌猛進，總共收穫10個分站冠軍，包括家鄉的意大利站。倒數第五站墨西哥以第三名完成，提前贏得年度車手總冠軍，以20歲之齡打破已退役的德國車手維迪爾創下的紀錄，成為歷來最年輕的一級方程式世界冠軍。
-
-至於世界拉力錦標賽亦出現新的總冠軍車手，英國的伊雲斯經歷過去三季屈居亞軍，鬥到最後一站意大利，終於一嘗總冠軍滋味。
-
-而世界耐力錦標賽最高級別的超級賽車組，瑞士車手布美聯同新西蘭的赫尼及日本的平川亮，第三次贏得年度總冠軍。
-
-電單車方面，世界格蘭披治電單車賽迎來一個時代的終結，駕駛標誌性的93號戰車，西班牙名將馬基斯煞科戰華倫西亞站正賽前突然宣布退役，震驚車迷及賽場對手。33歲的馬基斯今季最多曾落後102分，成功後上封王，創下格電史上最大分差的逆轉奪冠紀錄，19年職業生涯，8個頂級組別總冠軍，傳奇完美謝幕。

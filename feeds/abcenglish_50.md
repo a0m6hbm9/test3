@@ -1,3 +1,23 @@
+### Quick hits: The no-ball that never was and an MCG slip 'n' slide
+
+*2026-12-26 06:36｜Henry Hanson*
+
+Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.
+
+標籤：Cricket、Sport
+
+
+---
+### Shehbaz Singh identified as Gunnamatta Beach drowning victim
+
+*2026-12-26 06:31｜Andi Yu*
+
+An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.
+
+標籤：Drownings
+
+
+---
 ### Electrolux says credit card-skimming code affected its websites since September
 
 *2026-12-26 05:45｜Dan Harrison*
@@ -168,11 +188,11 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Stumps called after rain plays spoilsport on Boxing Day at the MCG
+### Rain plays spoilsport as Australia loses top-order wickets on Boxing Day
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
-Kyle Jamieson removes Travis Head before the players are forced off for the second time on day one of the third Test in Melbourne. Follow live.
+Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.
 
 標籤：Cricket、Sport
 
@@ -215,23 +235,3 @@ In an unprecedented move, Brisbane's Story Bridge is closing for three weeks fro
 Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.
 
 標籤：Sport
-
-
----
-### The year that showed Peter Malinauskas is no longer invincible
-
-*2026-12-25 21:00｜Thomas Kelsall*
-
-The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
-
-標籤：Political Leadership、State and Territory Parliament、ALP、Parliament
-
-
----
-### Drag queen's circus skills and Australian roots shine on global stage
-
-*2026-12-25 20:01｜Sandra Moon and Sarah Krieg*
-
-Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.
-
-標籤：Performing Arts、Arts, Culture and Entertainment、Human Interest

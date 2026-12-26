@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.cts.com.tw/</id>
   <title>華視新聞網 CTS（中華電視公司）</title>
-  <updated>2026-12-26T13:05:00+08:00</updated>
+  <updated>2026-12-26T14:50:00+08:00</updated>
   <author>
     <name>華視新聞網 CTS（中華電視公司）</name>
   </author>
@@ -10,6 +10,47 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.cts.com.tw.ico</icon>
   <subtitle>華視新聞網 CTS（中華電視公司） 自動轉載 ─ 授權：版權屬中華電視股份有限公司及公眾</subtitle>
+  <entry>
+    <id>https://news.cts.com.tw/cts/international/202612/202612263116117.html</id>
+    <title>金正恩一家滑雪場亮相　金主愛再秀滑雪技巧 - 國際</title>
+    <updated>2026-12-26T14:50:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>金正恩一家滑雪場亮相 金主愛再秀滑雪技巧
+</p>
+<p>北韓領導人金正恩一家，24日現身長白山附近一處大型滑雪場，被外界視為金正恩接班人的金主愛，則是再度展現她的滑雪能力。
+</p>
+<p>北韓官媒朝中社今(26)日報導，金正恩出席一處滑雪旅遊區的竣工典禮，並在剪綵儀式結束後參觀渡假村設施。他的妻子李雪主、女兒金主愛也有出席。而金主愛在沒有換裝下，直接穿著黑色大衣滑下雪坡，展現她的滑雪技巧，現場的北韓官員也全都鼓掌叫好。其實11月時，金主愛也在這裡穿著專業的白色滑雪服大秀滑雪能力。不過外媒當時透過照片分析，金主愛當時使用的滑雪設備，屬於聯合國禁止運往北韓的歐洲高檔奢華物資，也引發疑似違法和特權爭議。
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/international/202612/202612263116117.html"/>
+    <summary>金正恩一家滑雪場亮相　金主愛再秀滑雪技巧</summary>
+    <category term="滑雪"/>
+    <category term="金正恩"/>
+    <category term="金主愛"/>
+    <published>2026-12-26T14:50:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/international/202612/202612263116116.html</id>
+    <title>曝耶誕節最愛看「小鬼當家2」　川普：因為我有演！ - 國際</title>
+    <updated>2026-12-26T14:50:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>曝耶誕節最愛看「小鬼當家2」 川普：因為我有演！
+</p>
+<p>美國總統川普與夫人梅蘭妮亞在佛州海湖莊園過耶誕節，也特地接聽全美各地孩子們打來的電話，分享耶誕老人現在的行蹤，其中梅蘭妮亞回憶起和兒子拜倫最喜歡的耶誕電影，這時川普插話說他最愛的是自己演出的「小鬼當家2」。
+</p>
+<p>川普還在電話中與孩子們分享他的耶誕願望，說希望美國和平繁榮，也說這個願景正在實現。不過在社群上，川普的貼文就沒那麼溫馨了，他先祝大家聖誕快樂，除了那些傷害無辜民眾的罪犯，接著川普又提到美國謀殺案現正處於1900年來最少，聲稱不像民主黨治理的州那樣，華府的犯罪率下降了90%，但當地警方數據卻打臉，截至23日，華府犯罪率是下降9%而已，另外川普也再指期中選舉慘敗的原因，說是因為自己不在選票上的關係。
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/international/202612/202612263116116.html"/>
+    <summary>曝耶誕節最愛看「小鬼當家2」　川普：因為我有演！</summary>
+    <category term="美國"/>
+    <category term="耶誕節"/>
+    <category term="川普"/>
+    <category term="小鬼當家"/>
+    <published>2026-12-26T14:50:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.cts.com.tw/cts/international/202612/202612263116097.html</id>
     <title>上課遇劫！　孟加拉轎車撞飛女學生　駕駛稱身體不適 - 國際</title>
@@ -54,9 +95,9 @@
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116090.jpg"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116092.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116092.jpg&q=1"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116089.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116089.jpg&q=75"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/society/202612/202612263116093.html"/>
     <summary>屏東鹽琉線「連假無預警停航」　遊客錯愕不知所措</summary>
@@ -85,7 +126,7 @@
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116092.jpg"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116089.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116089.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116088.jpg"/>
 </p>]]></content>
@@ -215,7 +256,7 @@
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116083.jpg"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116082.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116082.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116081.jpg"/>
 </p>]]></content>
@@ -265,7 +306,7 @@
 </p>
 <p>月輪鸚鵡飼主說：「去年也有來，只是沒有帶牠來，我就覺得好可惜喔，所以我今年就想說一定要帶牠來。」月輪鸚鵡飼主說：「看一下這個雪景，終於就下雪了，好開心喔。」氣溫一路下探到零下5度，大家臉頰雖然凍得紅通通，但都是滿滿笑容，這場冰雪派對，想必將會是最難忘的金色記憶球之一。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116030.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116030.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115973.jpg"/>
 </p>]]></content>
@@ -293,7 +334,7 @@
 </p>
 <p>救護人員說：「從這邊鐵片會飛來飛去很危險，我們帶你從這邊繞。」金屬支架也被強風吹倒，散落在工地路旁，連路過民眾也直呼風勢真的太驚人。民眾說：「風很大(整晚都這樣)對很吵。」強陣風造成圍籬倒塌，受傷的男騎士為了閃避自摔，造成手腳多處擦挫傷還好沒有生命危險，強風接連在鹿港發威，陣陣狂風持續吹襲。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610223092981.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610223092981.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109432.jpg"/>
 </p>]]></content>
@@ -326,9 +367,9 @@
 </p>
 <p>而雄獅旅遊表示會加強宣導，提醒旅客使用束帶時務必確實扣緊固定，五福旅遊考量到旅客實際使用需求，以及行李束帶具有品牌識別功能，是旅遊業常見的品牌輔銷品，因此在兼顧雙方需求的前提下，會審慎評估研擬相關配套措施，東南旅遊則說，將持續關注桃機相關宣導與後續措施，出國旅遊如何在茫茫行李中，一眼辨認出自己的行李箱，又不會影響機場運輸安全，愛用束帶的旅客，恐怕得想想新的替代辦法。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115661.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115661.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115934.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115934.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115939.jpg"/>
 </p>]]></content>
@@ -361,11 +402,11 @@
 </p>
 <p>技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=1"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116064.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116064.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/23/53/56/58/235356586a11cd2a8ba0c189de3db335.webp"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=1"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/money/202612/202612253115805.html"/>
     <summary>傳砸千萬邀華莎開唱　技嘉員工：最愛公司的一天</summary>
@@ -394,7 +435,7 @@
 </p>
 <p>記者王顥蓉說：「吃飽穿暖一樣重要，現場還有準備燒肉粽跟熱騰騰的茶葉蛋，讓民眾可以暖手又暖胃。」還有人自備熱呼呼的麵食，感受寒冬中的療癒暖意，就盼雪花從天而降讓這趟追雪之旅留下最難忘的冬日回憶。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115183.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115183.jpg&q=1"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/life/202612/202612253115973.html"/>
     <summary>宜蘭太平山湧人潮　民眾備泡麵.暖暖包盼瑞雪降</summary>
@@ -402,37 +443,6 @@
     <category term="寒流"/>
     <category term="太平山"/>
     <published>2026-12-25T18:55:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.cts.com.tw/cts/sports/202612/202612263116102.html</id>
-    <title>耶誕大戰父子對決　LeBron重返洛城飆24分奪勝 - 運動</title>
-    <updated>2026-12-26T13:05:00+08:00</updated>
-    <author>
-      <name>華視新聞網</name>
-    </author>
-    <content type="html"><![CDATA[<p>耶誕大戰父子對決 LeBron重返洛城飆24分奪勝
-</p>
-<p>美國職籃NBA上演了精采的耶誕大戰！費城76人球星詹姆斯(LeBron James)】，作客回到前東家洛杉磯湖人，不只繳出24分、12個籃板的出色表現，還跟兒子【布朗尼(Bronny James)】，共同創下了聯盟新歷史。兩人以對手身分，在場上較勁，是NBA史上第1次上演父子對決。而最後76人以126比104帶走勝利。
-</p>
-<p>賽事主播說：「Anfernee Simons傳給James，全身充滿力量的灌籃。」即將滿42歲的LeBron James，用氣勢萬鈞的雙手暴扣，歡迎各位加入欣賞耶誕大戰。很難想像幾分鐘前，他才經歷一段複雜的情緒。本季轉戰76人的詹皇，是第1次對決效力8年的前東家，湖人有情有義，播影片致敬。而總是能製造名場面的LeBron，當然也用盡全力，不枉費在佳節重逢的難得背景。
-</p>
-<p>賽事主播說：「James衝過來，想找角度上籃，他硬生生做到了。」投進三分球，得到一對翅膀，再來快攻一挑三，自然無人能擋。第一節完全沒出手的詹皇，從第二節接管比賽，全場攻下24分12籃板，率領76人在第四節徹底拉開。這時，另一場好戲，準備就緒。
-</p>
-<p>賽事主播說：「洛杉磯這邊的耶誕節有好戲登場，LeBron James跟他的大兒子Bronny，以對手的身分同時上場了。」NBA史上首次出現的父子較勁，LeBron跟22歲的大兒子Bronny，達成前無古人的創舉，家人也都在場邊見證。詹皇這記後仰跳投失手，兩人同時在場上的72秒裡，唯一一次對位攻守，由皇太子占了上風。
-</p>
-<p>費城76人前鋒LeBron James說：「我甚至不能用夢想成真來形容，因為就算做夢也想不到這件事會發生，撇開比賽，我們的家人永遠比任何事還重要，大家都為他(Bronny)驕傲，這太棒了。」在這場別具意義的比賽裡，LeBron還成為了耶誕大戰歷史，助攻、抄截排行榜第一，而Bronny則留下7分數據。最後76人以126比104帶走勝利。
-</p>]]></content>
-    <link href="https://news.cts.com.tw/cts/sports/202612/202612263116102.html"/>
-    <summary>耶誕大戰父子對決　LeBron重返洛城飆24分奪勝</summary>
-    <category term="NBA"/>
-    <category term="父子"/>
-    <category term="美國職籃"/>
-    <category term="尼克"/>
-    <category term="詹姆斯"/>
-    <category term="布朗尼"/>
-    <category term="LeBron"/>
-    <category term="費城76人"/>
-    <published>2026-12-26T13:05:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.cts.com.tw/cts/general/202612/202612253115956.html</id>
@@ -529,9 +539,9 @@
 </p>
 <p>2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115984.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115984.jpg&q=1"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/arts/202612/202612253115985.html"/>
     <summary>上千宮廟齊聚佛光山　宗教團體跨海交流進場方式大不同</summary>
@@ -548,7 +558,7 @@
     <author>
       <name>華視新聞網</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"/>
 </p>
 <p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em>
 </p>
@@ -556,17 +566,17 @@
 </p>
 <p>蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"/>
 </p>
 <p>從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 </p>
 <p>蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115971.jpg"/>
 </p>]]></content>
@@ -659,11 +669,11 @@
 </p>
 <p>主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116018.jpg"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116017.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253116017.jpg&q=1"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/arts/202603/202603282568721.html"/>
     <category term="宜蘭"/>
@@ -730,7 +740,7 @@
 </p>
 <p>只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116111.jpg"/>
 </p>

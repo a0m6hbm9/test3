@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T05:45:50+00:00</updated>
+  <updated>2026-12-26T06:36:07+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770</id>
+    <title>Quick hits: The no-ball that never was and an MCG slip 'n' slide</title>
+    <updated>2026-12-26T06:36:07+00:00</updated>
+    <author>
+      <name>Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770"/>
+    <summary>Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-26T06:36:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990</id>
+    <title>Shehbaz Singh identified as Gunnamatta Beach drowning victim</title>
+    <updated>2026-12-26T06:31:02+00:00</updated>
+    <author>
+      <name>Andi Yu</name>
+    </author>
+    <content type="html"><![CDATA[<p>An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990"/>
+    <summary>An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.</summary>
+    <category term="Drownings"/>
+    <published>2026-12-26T06:31:02+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944</id>
     <title>Electrolux says credit card-skimming code affected its websites since September</title>
@@ -260,15 +289,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Live: Stumps called after rain plays spoilsport on Boxing Day at the MCG</title>
+    <title>Rain plays spoilsport as Australia loses top-order wickets on Boxing Day</title>
     <updated>2026-12-25T22:51:52+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Kyle Jamieson removes Travis Head before the players are forced off for the second time on day one of the third Test in Melbourne. Follow live.
+    <content type="html"><![CDATA[<p>Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
-    <summary>Kyle Jamieson removes Travis Head before the players are forced off for the second time on day one of the third Test in Melbourne. Follow live.</summary>
+    <summary>Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-25T22:51:52+00:00</published>
@@ -327,38 +356,5 @@
     <summary>Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.</summary>
     <category term="Sport"/>
     <published>2026-12-25T21:00:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128</id>
-    <title>The year that showed Peter Malinauskas is no longer invincible</title>
-    <updated>2026-12-25T21:00:24+00:00</updated>
-    <author>
-      <name>Thomas Kelsall</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128"/>
-    <summary>The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.</summary>
-    <category term="Political Leadership"/>
-    <category term="State and Territory Parliament"/>
-    <category term="ALP"/>
-    <category term="Parliament"/>
-    <published>2026-12-25T21:00:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378</id>
-    <title>Drag queen's circus skills and Australian roots shine on global stage</title>
-    <updated>2026-12-25T20:01:50+00:00</updated>
-    <author>
-      <name>Sandra Moon and Sarah Krieg</name>
-    </author>
-    <content type="html"><![CDATA[<p>Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378"/>
-    <summary>Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.</summary>
-    <category term="Performing Arts"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Human Interest"/>
-    <published>2026-12-25T20:01:50+00:00</published>
   </entry>
 </feed>

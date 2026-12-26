@@ -1,16 +1,74 @@
+### 一生钟情笙乐 演奏家余昌松逝世
+
+*2026-12-26 14:27｜管雅凡*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/56f84f7d2e7d794291ecc4eb1da2897021716d2c1349dcd85266a02fdd05dfff?w=800&ssl=1&quality=75"></div><p align="center"><em>余昌松吹笙逾50年，毕生致力于推广笙乐。 （受访者提供）</em></p>
+
+本地笙演奏家及指导老师余昌松逝世，生前吹笙逾50年，毕生致力于推广笙乐，在新加坡及海外教导数百名学生，培育笙乐爱好者。
+
+余昌松星期三（12月23日）因肺癌引发的肺炎离世，享寿71岁，遗下妻子与一对儿女。《新明日报》记者走访灵堂时，遗孀黄基和（66岁，退休人士）与女儿余祐谆（41岁，采购人员）受访指出，余昌松一生钟情笙乐，是名副其实的“笙痴”。
+
+黄基和回忆，丈夫少年时在立化中学加入乐队而与笙结缘。“起初他父亲反对，但他很执着，从未放弃，毕业后仍参与其他华乐团，服役期间也抽空演奏。”两人当年同在乐队，黄基和弹奏柳琴，因乐结缘结为连理。“为能与他合奏，我33岁重学扬琴，常在家中合奏，孩子也在乐声中长大。”
+
+退伍后，余昌松曾任银行职员两三年，但每周末仍照常练乐。为了发展志趣，他80年代辞职加入当时的人民协会华乐团任全职笙手，90年代起指导多所学校华乐团，今年仍活跃于教学。
+
+除了教学外，他也是本地少有能为京剧伴奏的笙手，今年初尚有登台。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/340f8cf18699612a9c04ba711bfed20536fcbf0f2e4c74ae57bf3112bbe97e4f?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡交响乐团荣誉指挥朱晖逝世</em></p>
+
+黄基和说，丈夫技艺精湛、自律甚严，曾赴中国拜师，并掌握清理与修笙技巧。他还曾到马来西亚授课，不少门生已能登台。她指丈夫毕生心愿，是让更多人认识这件“神秘乐器”。
+
+完整报道，请翻阅2026年12月26日的《新明日报》。
+
+標籤：民生民声、华乐
+
+
+---
+### 法院委三代表管理 失智妇8000万元资产
+
+*2026-12-26 14:27｜李耀文*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/426c82dceb2ae61900570ce1eb8009e10765350e673fb2e7f5a207a09ad7feee?w=800&ssl=1&quality=75"></div><p align="center"><em>老妇入住高档疗养院，由两名帮佣轮班照料。 （示意图／istockphoto）</em></p>
+
+坐拥约8000万元资产、患有失智症的76岁未婚老妇因未立遗嘱也未设持久授权书，家事司法法院裁定采取“分权制”，委任三名代表分别管理其个人福利与财务，以防潜在利益冲突。
+
+家事庭判词显示，老妇未婚无子女，上有两名哥哥及一名姐姐。她与其中一名哥哥原本是已故父母遗产的信托人，但因两人健康每况愈下，老妇的侄女与侄女婿随后获委任为遗产共同信托人。
+
+老妇资产达8000万元，包括澳洲五处房产。不过，她于2024年12月与哥哥擅闯邻居私宅时跌倒，送院后确诊患上混合型失智症，目前与哥哥一同入住疗养院。
+
+老妇的侄女随后入禀法庭，申请出任老妇的代理人照料个人福利，并建议委任专业代理人公司Padang Trust Singapore掌管老妇的财务事项。
+
+对此，老妇81岁的姐姐与媳妇提出反对，指侄女已是父母遗产共同信托人，不宜再任代理人。姐姐也称自己是遗产受益人之一，但侄女未就遗产状况作出全面交代。姐姐因此申请与媳妇出任共同代理人照料老妇的个人福利，并委任一名律师和审计师掌管老妇的财务事项。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5723135bba64ecb05204233385b5b8819efae2ad696ce3699fc22d15ffc3948?w=800&ssl=1&quality=75"></div><p align="center"><em>900万元家族洋房引骨肉对簿公堂 长子争产败诉</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/579e25922871da89d31e185e34af63b019e9a56a02e0517181998c3dd8700d80?w=800&ssl=1&quality=75"></div><p align="center"><em>商界女强人逾19亿元遗产掀遗嘱之争 八旬外甥跨港新两地追查</em></p>
+
+法官在审讯后，指侄女具医生背景，且获老妇哥哥与看护支持，并与疗养院职员保持联系，较适合出任主管个人福利的代理人；同时考量姐姐提议的律师与会计师具专业资格及代理经验，裁定两人也出任代理人，处理老妇财务。
+
+法官提到，Padang Trust Singapore曾因违反新加坡金融管理局反洗黑钱条例，在今年5月遭罚款30万元。法官指该公司虽看似缺乏提供代理人服务的经验，但无理由质疑其能力。
+
+法官表明，为免老妇侄女与Padang Trust Singapore合作管理资产时，衍生缺乏独立性或动机可疑的顾虑，因此决定委任其他人出任代理人，掌管老妇的财务事项。
+
+完整报道，请翻阅2026年12月26日的《新明日报》。
+
+標籤：失智、法庭新闻、遗产
+
+
+---
 ### 巴士连撞45车 警带一家四口沿公路走1公里撤离
 
 *2026-12-26 14:15｜张曦予*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/1816182150c852fef0df068075b5b61163769fdb44a7d74a5ad1ed0b5f6c02fe?w=800&ssl=1&quality=65"></div><p align="center"><em>陈丽燕当时所驾驶的轿车受到撞击后，右侧车身受损。 （受访者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/119b5e9739a66e973bf398a731de3505531c6689c175f5591cdd87474a1a6229?w=800&ssl=1&quality=75"></div><p align="center"><em>陈丽燕当时所驾驶的汽车受到撞击后，右侧车身受损。 （受访者提供）</em></p>
 
-巴士连撞45辆车，父母与两名年幼孩子所乘轿车遭撞毁，四人在现场滞留近三小时。她申诉，未获安排乘搭接驳巴士，最终只能带着孩子，在警方带领下沿快速公路步行约1公里撤离。
+巴士连撞45辆车，父母与两名年幼孩子所乘汽车遭撞毁，四人在现场滞留近三小时。她申诉，未获安排乘搭接驳巴士，最终只能带着孩子，在警方带领下沿快速公路步行约1公里撤离。
 
-这起骇人的车祸发生于本周三（23日）晚上。
+这起骇人的车祸发生于星期三（12月23日）晚上。
 
 《新明日报》记者隔天走访新民通道的AutoCity汽车维修坊时，找到了遭遇无妄之灾的其中一名驾驶人士陈丽燕（38岁，会计）。
 
-她受访时说，当时正驾驶着姐姐的轿车，载着丈夫和9岁儿子与12岁女儿，晚上约8时30分沿着中央快速公路往宏茂桥方向行驶。
+她受访时说，当时正驾驶着姐姐的汽车，载着丈夫和9岁儿子与12岁女儿，晚上约8时30分沿着中央快速公路往宏茂桥方向行驶。
 
 她说，当时交通缓慢，她的车身处第四条车道，突然从后视镜看见一辆巴士高速驶来，还伴随着警车的警示灯和警笛声。
 
@@ -20,17 +78,17 @@
 
 “接下来几秒钟，巴士就撞上我后方的三辆车。其中一辆车的车尾严重损毁，另外两辆则被撞得打转，最后冲向护栏。”
 
-接着她的轿车右侧也遭巴士撞击，右侧车身受损，右后轮也因损毁而无法转动。突如其来的撞击吓坏他们四人。所幸两名孩子仅头部撞到前方座椅，并无大碍。
+接着她的汽车右侧也遭巴士撞击，右侧车身受损，右后轮也因损毁而无法转动。突如其来的撞击吓坏他们四人。所幸两名孩子仅头部撞到前方座椅，并无大碍。
 
 “我看到其他车受损严重，因此立即下车查看我们车子的情况。”
 
 陈丽燕心有余悸地说，当时现场很混乱，他们在事故发生后也未能立即获得协助。
 
-“我带着孩子被迫困在现场约3个小时，直到午夜11时30分左右才得以离开。”
+“我带着孩子被迫困在现场约三个小时，直到午夜11时30分左右才得以离开。”
 
 她透露，现场曾有一辆小型接驳巴士载送部分受影响的车主，但她和孩子并未获安排乘搭。
 
-“我当时看到部分司机在警方的安排下登上一辆小型巴士，大约载了十人。”
+“我当时看到部分司机在警方的安排下登上一辆小型巴士，大约载了10人。”
 
 然而，接驳巴士驶离后就未再折返。这导致她们得步行离开快速公路，令她深感无助与无奈。
 
@@ -42,7 +100,7 @@
 
 完整报道，请翻阅2026年12月26日的《新明日报》。
 
-標籤：巴士、车祸
+標籤：巴士、车祸、民生民声
 
 
 ---
@@ -52,15 +110,19 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/cfdf4cd63dfc4dd6ed98294b4b24717680067265848fc6a1c9232ccd2e09fe7a?w=800&ssl=1&quality=75"></div><p align="center"><em>电眼显示女佣用手抓米奇的脸部。 （受访者提供）</em></p>
 
-女佣涉嫌在深夜对两岁特需男童动粗，不光抓脸和捂嘴，还大力推撞他去墙壁、甚至将其按在墙上，相关行径被电眼拍下，男童母亲发现后心痛报警。
+女佣涉嫌在深夜对2岁特需男童动粗，不光抓脸和捂嘴，还大力推他去撞墙壁、甚至将其按在墙上，相关行径被电眼拍下，男童母亲发现后心痛报警。
 
-这起事件于10月28日发生，男童的母亲爱丽丝（化名）告诉《新明日报》，该名20多岁，来自印尼的女佣“萨利”是家婆去年8月雇佣的。
+这起事件于10月28日发生，男童的母亲爱丽丝（化名）告诉《新明日报》，该名20多岁，来自印度尼西亚的女佣“萨利”是家婆去年8月雇佣的。
 
-“我有两个孩子，其中两岁多的米奇是一名特需儿童。”
+“我有两个孩子，其中2岁多的米奇是一名特需儿童。”
 
-爱丽丝说，女佣主要负责照顾2个孩子，并在夜间带他们睡觉。她忆述，10月28日清晨5时，女佣突然把她叫醒，称米奇摔倒，撞到头部，还出现呕吐症状。当时米奇脸部满是伤痕，她便赶紧将他送院。
+爱丽丝说，女佣主要负责照顾两个孩子，并在夜间带他们睡觉。她忆述，10月28日清晨5时，女佣突然把她叫醒，称米奇摔倒，撞到头部，还出现呕吐症状。当时米奇脸部满是伤痕，她便赶紧将他送院。
 
 爱丽丝当时觉得孩子的伤势不对劲，便在医院查看家中电眼画面，结果看到了令她心碎的一幕。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e424f7345a291ad1d921fa1381bbc47f8fd378357be7b8f3056a8774789cb81?w=800&ssl=1&quality=75"></div><p align="center"><em>女子大力拍打女童哄睡 直播引议网民报警</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/2b972cd69d43eaa7d778f6339dbace446cfb6e8544ad020d5cbec8bc431fa25c?w=800&ssl=1&quality=75"></div><p align="center"><em>女佣偷拍三小雇主 虐打自闭症男童</em></p>
 
 电眼画面显示，女佣疑似不满米奇吵醒她，先是用手抓他的脸颊，导致他哭泣；接着又粗暴地将他推向墙壁，甚至疑似用手捂住他的嘴巴，企图阻止他继续哭闹。
 
@@ -72,13 +134,13 @@
 
 爱丽丝说，她当下便质问女佣，但对方没有任何歉意或解释。
 
-“我非常生气，立刻报警。警方到场后，便将女佣带走。”爱丽丝过后也将此事告知“慈母舰”（Mothership）。
+“我非常生气，立刻报警。警方到场后，便将女佣带走。”爱丽丝过后也将此事告知媒体“慈母舰”（Mothership）。
 
-警方在回复本报询问时证实，已接获相关报案，目前案件仍在调查中。
+警方在回复《新明日报》询问时证实，已接获相关报案，目前案件仍在调查中。
 
 完整报道，请翻阅2026年12月26日的《新明日报》。
 
-標籤：女佣、民生民声
+標籤：女佣、民生民声、特需人士、虐打
 
 
 ---
@@ -184,7 +246,7 @@
 
 2013年开始运作的市区线，随着第三阶段延长线通车，全长增至44.6公里，投入运作的地铁站增至37个。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beaa437de82dcc65db3a6e80933e78d5cd313e0366dc27b2ed1803ddd9f83330?w=800&ssl=1&quality=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeaa437de82dcc65db3a6e80933e78d5cd313e0366dc27b2ed1803ddd9f83330&q=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4511f69dedf9383c42d9444c7a8f58a1b6f3a051642ce86e89066fae28543974&q=75"></div><p align="center"><em>陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式</em></p>
 
@@ -274,59 +336,25 @@
 
 
 ---
-### 我国空军出动直升机将船上人员送院救治
+### 中国将加快出台数据规则 支持AI训练和推理
 
-*2026-12-26 09:41｜联合早报*
+*2026-12-26 14:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6202415e943474b6c2379354761be7fd176435a773da29d417495b8c6a93563c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65e4b694195399f001a06dbb0f20b31b4da4d6ee6eb5466482d3dc374ec00990?w=800&ssl=1&quality=75"></div><p align="center"><em>中国计划加快出台政策，支持将依法获取的数据用于人工智能（AI）训练和推理。 （路透社档案照片）</em></p>
 
-我国空军部队星期六（12月26日）清晨出动“救援10号”（RESCUE 10）H225M中型直升机到一艘海上船只，协助将一名急需医疗救助的患者，送往新加坡中央医院。 （新加坡空军部队脸书）
+中国计划加快出台政策，支持将依法获取的数据用于人工智能（AI）训练和推理。
 
-我国空军部队星期六（12月26日）早上出动直升机，协助将一名在海上船只的人员送往医院救治。
+据央视新闻报道，全国数据工作会议星期五（12月25日）举行，指中国将在2027年深化全国一体化数据市场建设。
 
-新加坡空军部队星期六在脸书发文说，当天清晨出动“救援10号”（RESCUE 10）H225M中型直升机到一艘海上船只，协助将一名急需医疗救助的患者，送往新加坡中央医院。
+中国国家数据局负责人说，将针对重点行业在数据流通和利用中遇到的问题，研究制定涵盖数据产权、收益分配和安全治理等方面的细化指引；加快出台关于完善数据规则赋能AI创新发展的政策，支持合法获取的数据用于AI训练和推理。
 
-空军部队在贴文中也祝患者早日康复，并肯定参与救援工作的空军人员和医疗团队，同时表示防卫工作从未停歇，空军部队无论昼夜，风雨无阻，将随时待命。
+中国国家数据局也将推动建立公共数据资源开发利用责任制，解决公共数据供给难题，并配合财政部推进企业数据资产入表，稳慎推动数据资产化。
 
-標籤：新加坡空军部队、新加坡中央医院、救援、国防、空军
+在基础设施方面，中国国家数据局将制定《国家数据基础设施建设行动计划》，支持中小企业、科研机构依托数据基础设施安全高效传输数据，用好全国一体化算力网，降低AI开发应用门槛。国家数据局同日在微信公众号发文说，要深化数据领域国际合作和多边沟通机制建设，打造国际合作品牌；创新数据跨境模式，深化国际合作试点。
 
+据彭博社报道，中国已将建设全国统一数据市场、打造高质量AI数据集列为2027年重点工作。中国政府部门和企业掌握大量数据，当局一直在探索如何借助AI挖掘这些数据的价值，为经济增长和发展提供支撑。
 
----
-### 圣诞节傍晚伦多台私宅失火 消防员破门救出一人
-
-*2026-12-25 23:07｜何家炜*
-
-圣诞节傍晚，伦多台一间私宅发生火患，消防员破门进入屋内灭火，救出一人送院。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b53bf397b03b59563d8740a76c49ad4f3735e7228d17322685542e5d07ca301?w=800&ssl=1&quality=75"></div>
-
-根据谷歌街景图像，事发地点一带是有地私宅区，沿街可见多间排屋。 （谷歌街景截图）
-
-傍晚，伦多台一间私宅发生，消防员破门进入屋内灭火，救出一人送院。
-
-答复《联合早报》询问时说，当局星期五（12月25日）傍晚约6时50分接获通报，指宏茂桥伦多台（Lentor Terrace）一间住宅失火。
-
-消防员抵达现场后，破门进入失火单位，发现屋内二楼公共区域的物品起火，随后使用一支水枪将火扑灭。
-
-消防员也从屋内救出一人，并将其送往兀兰医院接受治疗。民防部队未透露获救者的年龄、性别及伤势。
-
-根据谷歌街景图像，事发地点一带是有地私宅区，沿街可见多间排屋。
-
-德曼花园组屋圣诞节凌晨失火 三人送院约120人疏散
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90dd24769de108497c96ea7c342219923ab1b59faeb49edbc2a47f9935b56939?w=800&ssl=1&quality=75"></div>
-
-淡滨尼组屋凌晨发生火患 五人送院约80人疏散
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f651d945e4dcdc17b40f6ee2a907a4d5fb06e6766f1c34d40a6526c973ed36c?w=800&ssl=1&quality=75"></div>
-
-民防部队指出，住宅火患的三大主要起因分别是烹煮食物时无人看管、电气火患，以及无人看管的点燃物品。
-
-当局提醒公众，烹煮食物时切勿离开炉灶，并应定期清理炉灶、抽油烟机和烤箱，避免油垢堆积。
-
-公众也应避免电源插座负荷过重，或在无人看管的情况下为电子设备通宵充电。点燃的香火和香烟等物品也不应无人看管，并须确保完全熄灭后才丢弃。
-
-標籤：民生民声、火患、圣诞节、宏茂桥
+標籤：中国、数据、人工智能
 
 
 ---
@@ -571,32 +599,6 @@
 戴琼海是现任清华大学信息科学技术学院院长，北京信息科学与技术国家研究中心主任，中国工程院院士，民革中央副主席，民革北京市委员会副主任委员，国务院参事。
 
 標籤：洪都拉斯、台湾、中国大陆
-
-
----
-### 港中大深圳一毕业生坠亡 网传生前在华为财经遭职场欺凌
-
-*2026-12-26 10:52｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-一份通报显示，深圳一名22岁女子坠楼身亡，警方排除刑事案件的可能。网传死者是香港中文大学（深圳）应届毕业生，入职华为财经约三个月。一名自称死者家属的人发文，指她入职后遭到职场欺凌。
-
-深圳市公安局龙岗分局星期五（12月25日）通报，龙岗区杨宜路附近一处小区12月21日发生一起高坠事件，急救人员到场后确认22岁的许姓女子已无生命体征。警方经现场勘查和走访调查，认定她符合高坠死亡特征，排除刑事案件的可能。相关情况仍在调查中。
-
-据网传消息，许姓女子是今年从港中大（深圳）经管学院会计学专业毕业的许艺馨。她9月入职华为财经，事发时仍在试用期。
-
-自称死者家属的发文者指，许艺馨入职后长期受到带教导师冷落和打压，三个多月里仅获两次实质性辅导。家属称，许艺馨请教代码问题时，对方只让她自行查阅数百页文档，还曾在她提交工作后说：“新来的都会了，你还不会呀。”
-
-据悉，华为财经是华为负责财务与会计运营的职能部门，业务覆盖全球170多个国家和地区，职责涵盖账务管理、资金管理、税务管理、经营管理、销售融资、定价管理等。
-
-目前，华为暂未公开回应此事。网上另流传一份据称由华为法务部门发布的声明，否认许艺馨因职场欺凌离世，但这份声明的真实性尚未获证实。
-
-星期五凌晨，有港中大（深圳）学生在印有许艺馨照片的校内毕业生荣誉墙前献花、点蜡烛悼念。据媒体报道，悼念物品随后被撤走，展板也在当晚被清空。
-
-校方经管学院星期五上午发表公开信，称对“一名年轻校友不幸离世”深表悲痛，并就先前的处理及未及时作出说明引发误解致歉。学院说，经与家属沟通，已恢复相关视频及报道，并呼吁外界避免继续传播涉及逝者及家属隐私的信息。
-
-標籤：华为、深圳、中国企业
 
 
 ---
@@ -1258,7 +1260,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 在凯利板挂牌、自去年4月1日起停牌的中云集团（SinoCloud，前称信天集团），会在12月30日早上9时正式除牌。同时，由于财务状况恶化，且未获股东或第三方支持，集团无法向股东提供现金退出要约（cash exit offer）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=800&ssl=1&quality=75"></div>
 
 除牌后，中云集团将成为在百慕大注册的非上市公司，不再受凯利板条例约束，股份流动性极为有限。 （档案照片）
 
@@ -1618,11 +1620,67 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 
 ---
+### 年仅28岁 南非200米全国纪录保持者穆尼亚伊逝世
+
+*2026-12-26 14:48｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/505a242f5af1cb5482647d988a8f3c54b0db5c0ccc5d647be91058dd5a7cac9b?w=800&ssl=1&quality=75"></div>
+
+年仅28岁的南非全国200米纪录保持者穆尼亚伊逝世，家人公布这项消息时并未透露他的死因。 （法新社档案照）
+
+（路透电）南非全国200米纪录保持者克拉伦斯·穆尼亚伊（Clarence Munyai）的家人星期五（12月25日）说，这名田径健儿已经逝世，得年28岁。
+
+穆尼亚伊2018年在南非首都比勒陀利亚（Pretoria）跑出19秒69的成绩创下了这项全国纪录，并于2022年在毛里求斯举行的非洲锦标赛上获得200米铜牌。
+
+他的家人在一份声明中说：“克拉伦斯是深受爱戴的儿子、兄弟和家人，他的离世在我们心中留下了巨大的空洞。”
+
+穆尼亚伊曾是南非田径队的一员，这支队伍在2021年世界田径接力赛上因队友坦多·德洛德洛（Thando Dlodlo）被检出违禁物质呈阳性而被剥夺了4x100米接力金牌。
+
+与男友成婚仅数周 爱尔兰跑步名将席亚拉癌逝得年34岁
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7b718ca660e1eb08526d40fa9b9184dfd387fe76de047269e41d06fae26591d?w=800&ssl=1&quality=75"></div>
+
+日本奥运体操五金得主冢原光男去世 享年78岁
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9069385d7f0b1cbc3997d9735df13a88c262eece86297633b373bbe655def8a7?w=800&ssl=1&quality=75"></div>
+
+穆尼亚伊今年退出了传统田径运动，转而参加允许运动员在医疗监督下、使用提高成绩物质如兴奋剂的增强运动会（Enhanced Games）。
+
+標籤：田径、南非
+
+
+---
+### 曼联主帅波切蒂诺欲招揽美国前锋巴洛贡
+
+*2026-12-26 14:36｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c96a7b4a99d026d5f7681491f153b6fb3923ba4b66a07bf6d8401d6c83b9d89b?w=800&ssl=1&quality=75"></div><p align="center"><em>巴洛贡本赛季在各项赛事中代表摩纳哥出场15次，贡献了九个进球和两次助攻。 （法新社）</em></p>
+
+（伦敦综合电） 曼联 （Manchester United）主帅波切蒂诺（Pochettino）据报道有意在冬季引援窗口签下美国前锋巴洛贡（Balogun），以舒缓球队当前的困境。
+
+现年25岁的巴洛贡目前效力于法甲球队摩纳哥（AS Monaco）。他在波切蒂诺麾下代表美国男足出场17次并攻入八球，其中包括在2026年世界杯美国队闯入16强期间攻进的三球。据英国《镜报》星期五报道，在9月同意接任曼联主教练并于11月正式执教球队后，波切蒂诺打算将这名射脚收罗麾下。
+
+巴洛贡出生于纽约布鲁克林，在伦敦长大，曾代表阿申纳（Arsenal）在英超联赛出场两次。在2023年加盟摩纳哥之前，他还曾效力于英冠球队米德尔斯伯勒（Middlesbrough）和法国球队兰斯（Reims）。
+
+据《队报》报道，曼联并不是唯一追逐巴洛贡的球会，意甲球队尤文图斯（Juventus）和体育米兰（AC Milan）也对他感兴趣。
+
+本赛季，巴洛贡在各项赛事中代表摩纳哥出场15次，贡献了九个进球和两次助攻。其中有五次参与进球是在他最近的三场比赛中完成的。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f77b0b34213d93bebefca5e9141a59ddfe30986d5355b0057da5eab4dcecbfed?w=800&ssl=1&quality=75"></div><p align="center"><em>曼联门将拉门斯：下轮英超主场对森林是“一生最重要比赛”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6653f7043ded3fda28aede86a7b636a516fd310a71bbe4659665708395d6d0b8?w=800&ssl=1&quality=75"></div><p align="center"><em>不满FIFA未就巴洛贡事件修订条款 比利时足总或采取法律行动</em></p>
+
+今年9月，巴洛贡在体检期间出现问题后，放弃了一笔拟议中价值5400万美元（约7015万新元）转会至埃弗顿（Everton）的交易。他在这笔交易最终告吹后继续留在了摩纳哥。
+
+標籤：曼联、英超联赛、英超、足球
+
+
+---
 ### 凯尔特人NBA十连胜 湖人不敌金块又折损东契奇
 
 *2026-12-24 15:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca4e81dc72655a461e31a20e192e8b5d7ea6abb42a4518acab3a7b4f4424efbc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>塔图姆（0号）在加时赛攻入一记漂亮的三分球，帮助球队拉开六分领先优势后，引起全场沸腾。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca4e81dc72655a461e31a20e192e8b5d7ea6abb42a4518acab3a7b4f4424efbc?w=800&ssl=1&quality=75"></div><p align="center"><em>塔图姆（0号）在加时赛攻入一记漂亮的三分球，帮助球队拉开六分领先优势后，引起全场沸腾。 （法新社）</em></p>
 
 （洛杉矶法新电）塔图姆（Tatum）克服开局慢热拿下26分，帮助波士顿凯尔特人（Boston Celtics）在新加坡时间星期四（12月24日）的 美国职业篮球赛 （NBA）中，于主场以107比104加时击败波特兰拓荒者（Portland Trail Blazers），将常规赛连胜纪录延长至10场。
 
@@ -1634,9 +1692,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 尽管塔图姆上半场表现不尽如人意，凯尔特人主帅马祖拉（Mazzulla）仍称赞了他在第四节和加时赛关键时刻的沉着表现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea&q=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9e60c35e6371beadf561f0612fadf1e0d191592126584365862aa5439d871fea?w=800&ssl=1&quality=75"></div><p align="center"><em>脱售未来篮球联赛股份 詹姆斯：与耐吉关系“一切没变”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F447d841e0ac1b2a4304001b1f5d26e665b56cd8e16cccbc452eaa2b42c6859b6&q=75"></div><p align="center"><em>飙18记三分球创赛季新高 小牛击败勇士取NBA二连胜</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/447d841e0ac1b2a4304001b1f5d26e665b56cd8e16cccbc452eaa2b42c6859b6?w=800&ssl=1&quality=75"></div><p align="center"><em>飙18记三分球创赛季新高 小牛击败勇士取NBA二连胜</em></p>
 
 马祖拉说：“以他的标准来看，他上半场打得不好，但他没有放弃，我觉得他在最后阶段执行得非常好。”
 
@@ -1666,7 +1724,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 13:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe5d87dc42cbc4b1a69036b3205f4cb2a7e2f66023dcd3787510b54844615bf5c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>虽然才刚击败国米赢得意大利超级杯，但拉齐奥主帅加图索不会让球员在意甲争冠的路上松懈下来。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e5d87dc42cbc4b1a69036b3205f4cb2a7e2f66023dcd3787510b54844615bf5c?w=800&ssl=1&quality=75"></div><p align="center"><em>虽然才刚击败国米赢得意大利超级杯，但拉齐奥主帅加图索不会让球员在意甲争冠的路上松懈下来。 （路透社）</em></p>
 
 （米兰路透电）球员时代，加图索（Gattuso）曾以表现证明自己，打破外界对他的质疑；如今转任教练，他再次让质疑者刮目相看。他星期三（12月23日）率领拉齐奥（Lazio）击败国际米兰（Inter Milan）夺得意大利超级杯冠军，这场胜利或许将成为他执教生涯的转折点。
 
@@ -1678,9 +1736,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 他说：“我球员时代背负的标签，对我造成很大的影响。成为教练后，我依然摆脱不了这个标签，但没关系，时间还很充裕。如果有人认为加图索只靠热血和拼劲，那我也无能为力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c92d083ec15f49eac68e0a6fe9e7307d5e852ab139acaadac7b3bf43fc71fe8&q=75"></div><p align="center"><em>伊萨克森梅开二度 拉齐奥力克国米夺意超杯</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c92d083ec15f49eac68e0a6fe9e7307d5e852ab139acaadac7b3bf43fc71fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>伊萨克森梅开二度 拉齐奥力克国米夺意超杯</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0939946c351d88ff55b08d561d178522c7616680a4892f6896eaf7068556bf87&q=75"></div><p align="center"><em>那波利遭亚特兰大逼平 球会主席社媒批球员致电直播力挺主帅</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0939946c351d88ff55b08d561d178522c7616680a4892f6896eaf7068556bf87?w=800&ssl=1&quality=75"></div><p align="center"><em>那波利遭亚特兰大逼平 球会主席社媒批球员致电直播力挺主帅</em></p>
 
 加图索的俱乐部执教生涯横跨瑞士、意大利、希腊、西班牙、法国和克罗地亚，但他最低潮的时刻，却发生在执掌意大利国家队期间。
 
@@ -1710,7 +1768,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 11:47｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd1f10f825c10e8de5310853fb775b12c81db41745c18fb0b1bada4b5d7893b2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>暴风雨警报的情况下，在户外踢球有遭雷击的风险。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd1f10f825c10e8de5310853fb775b12c81db41745c18fb0b1bada4b5d7893b2?w=800&ssl=1&quality=75"></div><p align="center"><em>暴风雨警报的情况下，在户外踢球有遭雷击的风险。 （档案照片）</em></p>
 
 （约翰内斯堡法新电） 南非 地方官员星期三（12月23日）透露，有六人在北部一座村庄踢足球时遭雷击身亡，另有11人受伤。
 
@@ -1720,9 +1778,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 南非目前正值夏季，天气状况不稳定，部分地区天气炎热，其他地区则遭遇大雨和雷暴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84efccf6c1d78031481c9ba2322b536a618a59584328ce6675c50349b83178f0&q=75"></div><p align="center"><em>泰南足球场发生雷击 一球员被击毙12人受伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84efccf6c1d78031481c9ba2322b536a618a59584328ce6675c50349b83178f0?w=800&ssl=1&quality=75"></div><p align="center"><em>泰南足球场发生雷击 一球员被击毙12人受伤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F12705037397d04e97bcf0290114e74a934652b6adf550b2e051e884bb0a3f927&q=75"></div><p align="center"><em>马六甲足球赛三人遇雷击 一死一伤一无碍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/12705037397d04e97bcf0290114e74a934652b6adf550b2e051e884bb0a3f927?w=800&ssl=1&quality=75"></div><p align="center"><em>马六甲足球赛三人遇雷击 一死一伤一无碍</em></p>
 
 南非气象局星期三针对林波波省发布严重雷暴警报，提醒当地可能出现大雨、强风、冰雹及频繁雷击。
 
@@ -1740,7 +1798,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 11:46｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F775fee6454a8c26c4028b42b7bc1607596f345b8fbe9e6566c18fdd65abc7871%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>NBA巨星詹姆斯将出售未来篮球联赛股份，以保住与耐吉的丰厚合作关系。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/775fee6454a8c26c4028b42b7bc1607596f345b8fbe9e6566c18fdd65abc7871?w=800&ssl=1&quality=75"></div><p align="center"><em>NBA巨星詹姆斯将出售未来篮球联赛股份，以保住与耐吉的丰厚合作关系。 （法新社）</em></p>
 
 （路透讯） 美国职业篮球联赛 （ NBA ）超级球星勒布朗· 詹姆斯 （LeBron James）说，他将出售他在“未来篮球联赛”（Futures Basketball League）中的股份，以保住与 耐吉 （Nike）的丰厚合作关系。
 
@@ -1748,17 +1806,17 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 彭博社星期二（12月22日）报道称，如果詹姆斯保留他在未来篮球联赛的投资，耐吉曾讨论过放弃他作为其终身代言人，因为这个联赛与耐吉旗下的青少年篮球赛事形成竞争关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdeef410710fe405707f8cebb0b3ac6a619e3ea75b5c764cfd38608790d2d287f&q=75"></div><p align="center"><em>詹姆斯多年来穿上的不同鞋款，为耐吉带来丰厚利润。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/deef410710fe405707f8cebb0b3ac6a619e3ea75b5c764cfd38608790d2d287f?w=800&ssl=1&quality=75"></div><p align="center"><em>詹姆斯多年来穿上的不同鞋款，为耐吉带来丰厚利润。（法新社）</em></p>
 
 这一报道传出几天前，耐吉刚刚结束与另一名NBA球星杜兰特（Durant）近20年的合作关系，后者也投资了这个青少年篮球联赛。
 
 詹姆斯星期四（24日）在社交媒体上发贴文说：“只是为了避免产生混淆，我和耐吉之间什么都没有改变。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bb216bae5537a79cc1601cf8349a83902a0451e93efa426d2b53868f3882d82&q=75"></div><p align="center"><em>维尼修斯：敬佩詹姆斯和哈密尔顿 坚持对抗体坛种族歧视</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bb216bae5537a79cc1601cf8349a83902a0451e93efa426d2b53868f3882d82?w=800&ssl=1&quality=75"></div><p align="center"><em>维尼修斯：敬佩詹姆斯和哈密尔顿 坚持对抗体坛种族歧视</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1f8b2ee22d5e7de568e604d7dde78a296c8dd1ed427ba3e024b54af46c83cc2e&q=75"></div><p align="center"><em>遭耐吉终止终身合约 杜兰特直言“心碎”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f8b2ee22d5e7de568e604d7dde78a296c8dd1ed427ba3e024b54af46c83cc2e?w=800&ssl=1&quality=75"></div><p align="center"><em>遭耐吉终止终身合约 杜兰特直言“心碎”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4e31df15d51b5680d3d42b0428e6e35b6f977ba0f7ac93c7a7b4fda06729eb7&q=75"></div><p align="center"><em>詹姆斯在Instagram限时动态发文说，自己和耐吉之间的关系没有改变。（Instagram截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4e31df15d51b5680d3d42b0428e6e35b6f977ba0f7ac93c7a7b4fda06729eb7?w=800&ssl=1&quality=75"></div><p align="center"><em>詹姆斯在Instagram限时动态发文说，自己和耐吉之间的关系没有改变。（Instagram截图）</em></p>
 
 “我和合伙人一起投资了一个新联赛。当我在耐吉的合作伙伴对这个联赛表示关注时，我告诉我的团队我需要出售我的股权。
 
@@ -1774,7 +1832,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 11:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc05650cc5b45343881eb3755d91b54161c1e58f35a32a433d6a8bffe76f31208%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>利物浦队长范戴克（右）上次为红军上阵，是在12月5日0比3输给切尔西的英超联赛中。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c05650cc5b45343881eb3755d91b54161c1e58f35a32a433d6a8bffe76f31208?w=800&ssl=1&quality=75"></div><p align="center"><em>利物浦队长范戴克（右）上次为红军上阵，是在12月5日0比3输给切尔西的英超联赛中。 （路透社）</em></p>
 
 （利物浦法新电）“红军” 利物浦 主帅伊拉奥拉（Iraola）希望，已经缺阵三周的队长范戴克（van Dijk）能在本周末英超比赛中复出，缓解球队后防线的用人压力。
 
@@ -1786,9 +1844,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 现年35岁的荷兰国脚范戴克一直受到膝伤困扰。他上一次代表利物浦出场是在12月5日，当时球队在英超客场0比3不敌 切尔西 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05d75678accca2e3334a2d51f8de528d670d2d166b54499596486063d4118880&q=75"></div><p align="center"><em>哈克波梅开二度 率利物浦险胜热刺升英超第三</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05d75678accca2e3334a2d51f8de528d670d2d166b54499596486063d4118880?w=800&ssl=1&quality=75"></div><p align="center"><em>哈克波梅开二度 率利物浦险胜热刺升英超第三</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a6736a4eaae12371d8da238227d4b8d70f929ca4aa41b66e5e999dc2f0a172c&q=75"></div><p align="center"><em>利物浦小将闪耀英联赛杯 助球队淘汰伯恩茅斯晋级四强</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a6736a4eaae12371d8da238227d4b8d70f929ca4aa41b66e5e999dc2f0a172c?w=800&ssl=1&quality=75"></div><p align="center"><em>利物浦小将闪耀英联赛杯 助球队淘汰伯恩茅斯晋级四强</em></p>
 
 长期缺阵的中后卫莱奥尼（Leoni）也已接近重返一线队赛场。他在2025年9月的首秀中遭遇前十字韧带撕裂，至今已过去15个月。
 
@@ -1808,7 +1866,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 10:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6bec47ae5e48fc1bedf5987254c49c2906ff1f65bc5557e6302508761f87e8f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6bec47ae5e48fc1bedf5987254c49c2906ff1f65bc5557e6302508761f87e8f?w=800&ssl=1&quality=75"></div>
 
 桑德兰前锋布罗比很可能因为伤病错过繁忙的英超圣诞赛程。 （路透社）
 
@@ -1824,11 +1882,11 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 水晶宫补时再失球平桑德兰 逃离榜末但仍处降级区
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d671d2ea726fe97b4181fa9bf650dce575441ebb99e4d979bd238f6ffad948b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d671d2ea726fe97b4181fa9bf650dce575441ebb99e4d979bd238f6ffad948b?w=800&ssl=1&quality=75"></div>
 
 87岁桑德兰球迷追随球队逾八十载 每季奔波数万公里不言弃
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Face33d15d56a5cad5a755f01e7b00db36e9f9b5504c2c064bf17489d161556b1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ace33d15d56a5cad5a755f01e7b00db36e9f9b5504c2c064bf17489d161556b1?w=800&ssl=1&quality=75"></div>
 
 桑德兰目前以第16名的积分榜排名进入假期赛程，仅比降级区高出两分。
 
@@ -1840,7 +1898,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 10:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42937786d9d763f8a033e7a186fa0fc685b71a12892d9a41437776bb841aa55d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>克·罗纳尔多（前排中）捧起冠军奖杯，和队友们兴奋庆祝。球队主帅波斯特科格鲁（左上）赢得他今年7月入主执教后的首个冠军。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42937786d9d763f8a033e7a186fa0fc685b71a12892d9a41437776bb841aa55d?w=800&ssl=1&quality=75"></div><p align="center"><em>克·罗纳尔多（前排中）捧起冠军奖杯，和队友们兴奋庆祝。球队主帅波斯特科格鲁（左上）赢得他今年7月入主执教后的首个冠军。 （路透社）</em></p>
 
 （科威特城综合电）葡萄牙球星 克·罗纳尔多 （C.Ronaldo）在新加坡时间星期四（12月24日）凌晨的沙特阿拉伯超级杯决赛中，于下半场攻入罚球，帮助艾纳斯（Al Nassr）以3比1打败阿赫利（Al Ahli）夺冠。
 
@@ -1852,9 +1910,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 这是帅罗自2022年加盟艾纳斯以来夺得的第二座正式赛事冠军奖杯。今年5月，他随队赢得了2025—26赛季沙特职业联赛冠军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8f9ae20993d5ecea73bbd498dcdc94a12bebdc74f399e5b95019b4d41e1c411&q=75"></div><p align="center"><em>梅开二度达助艾纳斯获胜 帅罗距千球里程碑仅个位数</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8f9ae20993d5ecea73bbd498dcdc94a12bebdc74f399e5b95019b4d41e1c411?w=800&ssl=1&quality=75"></div><p align="center"><em>梅开二度达助艾纳斯获胜 帅罗距千球里程碑仅个位数</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe519870e2fe848e80ea90412b9bdc1823728f09e65f62b57b8c615344331c5e7&q=75"></div><p align="center"><em>父子同场踢球指日可待？ 帅罗长子与艾纳斯一线队同训练</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e519870e2fe848e80ea90412b9bdc1823728f09e65f62b57b8c615344331c5e7?w=800&ssl=1&quality=75"></div><p align="center"><em>父子同场踢球指日可待？ 帅罗长子与艾纳斯一线队同训练</em></p>
 
 这名葡萄牙前锋近来状态出色。算上这个进球，他在最近代表艾纳斯参加的10场各项赛事中已攻入七球，继续冲击1000个进球的里程碑。
 
@@ -1866,7 +1924,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 09:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d1a37df08a510a28196cbd2edb6d35b4610075f3b4f4d7bef3897e1a03f7c5a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英格兰国脚萨卡因受伤关系，已超过两个月没有上场比赛。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d1a37df08a510a28196cbd2edb6d35b4610075f3b4f4d7bef3897e1a03f7c5a?w=800&ssl=1&quality=75"></div><p align="center"><em>英格兰国脚萨卡因受伤关系，已超过两个月没有上场比赛。 （路透社）</em></p>
 
 （伦敦法新电）“炮兵” 阿申纳 （Arsenal）主帅阿特塔（Arteta）表明，在萨卡（Saka）即将伤愈复出之际，球队将竭尽所能“把所有风险降至最低”，避免球员过早回归赛场。
 
@@ -1878,7 +1936,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 阿特塔说：“他非常渴望回归，目前的状态也很好，但我们现在必须谨慎，不会急着让他重返赛场。我们希望他确定复出时已恢复到最佳状态，并把所有风险降至最低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90184eb63cbb4415918b22e882748b290661cae6ff075a763576698539b5ea2d&q=75"></div><p align="center"><em>因卡皮耶获涨薪延长合同 成本月第三名续约阿申纳球员</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90184eb63cbb4415918b22e882748b290661cae6ff075a763576698539b5ea2d?w=800&ssl=1&quality=75"></div><p align="center"><em>因卡皮耶获涨薪延长合同 成本月第三名续约阿申纳球员</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9621b56cd0c68bd3096997b07813d0447c3e649e91d2b8ab63114279228f6e59&q=75"></div><p align="center"><em>英超客场败给阿申纳 曼联90年来首在圣诞垫底</em></p>
 
@@ -1900,95 +1958,59 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 
 ---
-### 比赛期间住家入贼 切尔西球星帕尔默珠宝与名表被盗
+### 我国空军出动直升机将船上人员送院救治
 
-*2026-12-24 09:32｜联合早报*
+*2026-12-26 09:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe18b4648b863229a9460397edbe17f60fac71c2142a9a95549d5aa0d84c72a73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>切尔西球星帕尔默的住家在他比赛期间遭歹徒破门盗窃。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6202415e943474b6c2379354761be7fd176435a773da29d417495b8c6a93563c?w=800&ssl=1&quality=75"></div>
 
-（伦敦综合电）英格兰球星帕尔默（Palmer）在星期一（12月21日）晚间代表 切尔西 （Chelsea）对阵阿斯顿维拉（Aston Villa）的比赛期间，住家遭歹徒入室盗窃。
+我国空军部队星期六（12月26日）清晨出动“救援10号”（RESCUE 10）H225M中型直升机到一艘海上船只，协助将一名急需医疗救助的患者，送往新加坡中央医院。 （新加坡空军部队脸书）
 
-消息人士告诉ESPN，这名24岁的球员在蓝军于伦敦斯坦福桥主场以0比2落败的比赛中下半场替补出场，赛后才得知这一事件。
+我国空军部队星期六（12月26日）早上出动直升机，协助将一名在海上船只的人员送往医院救治。
 
-萨里郡警方在一份给ESPN的声明中说：“我们目前正在调查一起于12月21日晚上8时30分左右发生在科巴姆（Cobham）一处地址的入室盗窃报告。
+新加坡空军部队星期六在脸书发文说，当天清晨出动“救援10号”（RESCUE 10）H225M中型直升机到一艘海上船只，协助将一名急需医疗救助的患者，送往新加坡中央医院。
 
-“据报有一件珠宝和一只手表被盗。确定具体情况的询问工作正在进行中，调查仍在进行。”
+空军部队在贴文中也祝患者早日康复，并肯定参与救援工作的空军人员和医疗团队，同时表示防卫工作从未停歇，空军部队无论昼夜，风雨无阻，将随时待命。
 
-帕尔默与他的伴侣奥利维亚·霍尔德（Olivia Holder）住在靠近球队训练基地的科巴姆区。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F873345c50f713dd0c6d261c1190f401900b1e92253449fa2c09cb3feb5dc72f0&q=75"></div><p align="center"><em>阿利松双响送圣诞大礼 10人维拉客挫切尔西迎英超12场不败</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90184eb63cbb4415918b22e882748b290661cae6ff075a763576698539b5ea2d&q=75"></div><p align="center"><em>因卡皮耶获涨薪延长合同 成本月第三名续约阿申纳球员</em></p>
-
-切尔西主帅哈维·阿隆索（Xabi Alonso）星期三（23日）说：“我和他谈过了，他没事。发生这种事从来都不是什么好事，但希望不会产生影响。他训练得不错。他正在处理这件事。”
-
-率先爆出这一消息的《太阳报》（The Sun）声称，在据称发生盗窃时，奥利维亚就在屋内，但她没有受伤。
-
-帕尔默是最新一名遭遇入室盗窃的 英超 球星。埃弗顿（Everton）的巴里（Barry）、诺丁汉森林（Nottingham Forest）的吉布斯-怀特（Gibbs-White）以及 曼联 （Manchester United）的布鲁诺·费尔南德斯（Bruno Fernandes）都曾在类似事件中成为目标。
-
-帕尔默于2023年以4000万英镑（约6648万新元）的身价从 曼市 （Manchester City）加盟切尔西，目前已为俱乐部出场超过100次。
-
-他在2024年欧锦赛决赛对阵西班牙的比赛中为英格兰攻入扳平球，但在近期被主教练图赫尔（Tuchel）排除在英格兰最新的欧国联大名单之外。
-
-本赛季，他在16次英超联赛出场中攻入四球并送出三次助攻。切尔西目前排名第10位，下一场比赛将于12月27日客战考文垂（Coventry）。
-
-標籤：切尔西、英超联赛、英超、足球、破门行窃
+標籤：新加坡空军部队、新加坡中央医院、救援、国防、空军
 
 
 ---
-### 因卡皮耶获涨薪延长合同 成本月第三名续约阿申纳球员
+### 圣诞节傍晚伦多台私宅失火 消防员破门救出一人
 
-*2026-12-23 22:40｜联合早报*
+*2026-12-25 23:07｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27c24caeb1d83aeb1f080ac9331d97c68758597b4cf2b172d6477ecfc15536af%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>因卡皮耶在上轮阿申纳以3比2击败曼联的英超比赛中，为球队攻入第二个进球。 （路透社）</em></p>
+圣诞节傍晚，伦多台一间私宅发生火患，消防员破门进入屋内灭火，救出一人送院。
 
-（伦敦综合电）因卡皮耶（Hincapie）星期三（12月23日）和 阿申纳 延长了原本的长期合同，成为本月第三名与这支 英超 卫冕冠军续约的球员。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b53bf397b03b59563d8740a76c49ad4f3735e7228d17322685542e5d07ca301?w=800&ssl=1&quality=75"></div>
 
-在上轮英超阿申纳以3比2击败 曼联 （Manchester United）的比赛中，这名24岁的厄瓜多尔后卫曾攻入一球，如今又迎来续约的好消息。
+根据谷歌街景图像，事发地点一带是有地私宅区，沿街可见多间排屋。 （谷歌街景截图）
 
-因卡皮耶在2025年9月从莱沃库森（Leverkusen）租借加盟阿申纳，并在今年6月正式转会，签下五年合同。据外媒报道，他的新合同比原本延长一年，将持续至2032年，且球队为他大幅涨薪。
+傍晚，伦多台一间私宅发生，消防员破门进入屋内灭火，救出一人送院。
 
-Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the club 🇪🇨
+答复《联合早报》询问时说，当局星期五（12月25日）傍晚约6时50分接获通报，指宏茂桥伦多台（Lentor Terrace）一间住宅失火。
 
-阿申纳在声明中说：“皮耶罗（因卡皮耶）决定将自己的长远未来交给俱乐部，阿申纳全体成员都为此感到高兴。
+消防员抵达现场后，破门进入失火单位，发现屋内二楼公共区域的物品起火，随后使用一支水枪将火扑灭。
 
-“皮耶罗已经为球队作出了重要贡献。我们将继续争取赢得各项重要赛事的冠军，他也将是球队实现这一目标的重要一员。”
+消防员也从屋内救出一人，并将其送往兀兰医院接受治疗。民防部队未透露获救者的年龄、性别及伤势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9621b56cd0c68bd3096997b07813d0447c3e649e91d2b8ab63114279228f6e59&q=75"></div><p align="center"><em>英超客场败给阿申纳 曼联90年来首在圣诞垫底</em></p>
+根据谷歌街景图像，事发地点一带是有地私宅区，沿街可见多间排屋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff107586a2f6bfd3ca631496090c72ba1b1b0d9883d0b16da253f92e6a180663d&q=75"></div><p align="center"><em>赖斯与阿申纳续签长约 周薪据报逾50万元成队内顶薪</em></p>
+德曼花园组屋圣诞节凌晨失火 三人送院约120人疏散
 
-中场赖斯（Rice）和后卫廷贝尔（Timber）也在本月与阿申纳续约。此外，队长厄德高（Odegaard）的合同将在下赛季结束后到期，但主教练阿特塔（Arteta）上周透露，续约谈判已经展开。有消息指出，球队同样在和门将拉亚（Raya）谈续约。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90dd24769de108497c96ea7c342219923ab1b59faeb49edbc2a47f9935b56939?w=800&ssl=1&quality=75"></div>
 
-標籤：阿申纳、英超
+淡滨尼组屋凌晨发生火患 五人送院约80人疏散
 
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f651d945e4dcdc17b40f6ee2a907a4d5fb06e6766f1c34d40a6526c973ed36c?w=800&ssl=1&quality=75"></div>
 
----
-### 法院委三代表管理 失智妇8000万元资产
+民防部队指出，住宅火患的三大主要起因分别是烹煮食物时无人看管、电气火患，以及无人看管的点燃物品。
 
-*2026-12-26 14:27｜李耀文*
+当局提醒公众，烹煮食物时切勿离开炉灶，并应定期清理炉灶、抽油烟机和烤箱，避免油垢堆积。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/426c82dceb2ae61900570ce1eb8009e10765350e673fb2e7f5a207a09ad7feee?w=800&ssl=1&quality=75"></div><p align="center"><em>老妇入住高档疗养院，由两名帮佣轮班照料。 （示意图／istockphoto）</em></p>
+公众也应避免电源插座负荷过重，或在无人看管的情况下为电子设备通宵充电。点燃的香火和香烟等物品也不应无人看管，并须确保完全熄灭后才丢弃。
 
-坐拥约8000万元资产、患有失智症的76岁未婚老妇因未立遗嘱也未设持久授权书，家事司法法院裁定采取“分权制”，委任三名代表分别管理其个人福利与财务，以防潜在利益冲突。
-
-家事庭判词显示，老妇未婚无子女，上有两名哥哥及一名姐姐。她与其中一名哥哥原本是已故父母遗产的信托人，但因两人健康每况愈下，老妇的侄女与侄女婿随后获委任为遗产共同信托人。
-
-老妇资产达8000万元，包括澳洲五处房产。不过，她于2024年12月与哥哥擅闯邻居私宅时跌倒，送院后确诊患上混合型失智症，目前与哥哥一同入住疗养院。
-
-老妇的侄女随后入禀法庭，申请出任老妇的代理人照料个人福利，并建议委任专业代理人公司Padang Trust Singapore掌管老妇的财务事项。
-
-对此，老妇81岁的姐姐与媳妇提出反对，指侄女已是父母遗产共同信托人，不宜再任代理人。姐姐也称自己是遗产受益人之一，但侄女未就遗产状况作出全面交代。姐姐因此申请与媳妇出任共同代理人照料老妇的个人福利，并委任一名律师和审计师掌管老妇的财务事项。
-
-法官在审讯后，指侄女具医生背景，且获老妇哥哥与看护支持，并与疗养院职员保持联系，较适合出任主管个人福利的代理人；同时考量姐姐提议的律师与会计师具专业资格及代理经验，裁定两人也出任代理人，处理老妇财务。
-
-法官提到，Padang Trust Singapore曾因违反新加坡金融管理局反洗黑钱条例，在今年5月遭罚款30万元。法官指该公司虽看似缺乏提供代理人服务的经验，但无理由质疑其能力。
-
-法官表示，为免老妇侄女与Padang Trust Singapore合作管理资产时，衍生缺乏独立性或动机可疑的顾虑，因此决定委任其他人出任代理人，掌管老妇的财务事项。
-
-完整报道，请翻阅2026年12月26日的《新明日报》。
-
-標籤：失智
+標籤：民生民声、火患、圣诞节、宏茂桥
 
 
 ---
@@ -1996,7 +2018,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 *2026-12-25 19:21｜李庚洧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29cb3e2f4eeb742cf79f6a2a6ba112d9b88de898bcce29624697e0e17bb9b98c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新航一架飞往印度德里的空客A380客机，12月24日因起落架舱门故障，在起飞约一小时后折返樟宜机场。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29cb3e2f4eeb742cf79f6a2a6ba112d9b88de898bcce29624697e0e17bb9b98c?w=800&ssl=1&quality=75"></div><p align="center"><em>新航一架飞往印度德里的空客A380客机，12月24日因起落架舱门故障，在起飞约一小时后折返樟宜机场。 （档案照片）</em></p>
 
 新加坡航空公司 SQ406航班星期四（12月24日）从新加坡起飞前往印度德里，因起落架舱门出现技术故障，在起飞约一小时后折返樟宜机场。接替执飞的客机也因舱门被发现有轻微凹痕而延迟起飞。
 
@@ -2008,9 +2030,9 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 发言人说，原机组人员若继续执飞，将超过监管规定的飞行时间限制，因此新航安排了替换客机和机组人员，并在乘客候机时发放餐券。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96fc0ff379158978550d19cd30066f8c96c3fbf99ed58b1c8613e1ba953cb800&q=75"></div><p align="center"><em>阿姆斯特丹飞新途中机舱冒烟 新航客机改道备降</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96fc0ff379158978550d19cd30066f8c96c3fbf99ed58b1c8613e1ba953cb800?w=800&ssl=1&quality=75"></div><p align="center"><em>阿姆斯特丹飞新途中机舱冒烟 新航客机改道备降</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feadc028005b155741f08ecf6b2eebc41157a929a668fb540e890228e2176c470&q=75"></div><p align="center"><em>机舱六天内两度冒烟 新航客机再次折返澳洲同一机场</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eadc028005b155741f08ecf6b2eebc41157a929a668fb540e890228e2176c470?w=800&ssl=1&quality=75"></div><p align="center"><em>机舱六天内两度冒烟 新航客机再次折返澳洲同一机场</em></p>
 
 不过，接替的客机也因舱门被发现有轻微凹痕而延迟起飞。
 
@@ -2030,7 +2052,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 *2026-12-25 17:04｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d461a34f190eae41d1cff039c30fa2c8d375c90ecfe0eb88324a3ee15c6149%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>协会发布的画面显示，一条红绳系在组屋外墙的晾衣杆插座上，另一端则绑着八哥的双脚。这只通体黝黑、嘴喙呈黄色的八哥头朝下，整个身躯悬在半空中。 （取自新加坡关爱动物研究协会脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8d461a34f190eae41d1cff039c30fa2c8d375c90ecfe0eb88324a3ee15c6149?w=800&ssl=1&quality=75"></div><p align="center"><em>协会发布的画面显示，一条红绳系在组屋外墙的晾衣杆插座上，另一端则绑着八哥的双脚。这只通体黝黑、嘴喙呈黄色的八哥头朝下，整个身躯悬在半空中。 （取自新加坡关爱动物研究协会脸书）</em></p>
 
 为了阻止八哥飞入家中，竟有人将一只活生生的八哥绑住双脚，倒挂在组屋窗外，企图以此吓退其他八哥。 关爱动物研究协会 接获通报后将八哥救出，并将事件交由 国家公园局 调查。
 
@@ -2042,9 +2064,9 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 协会也在贴文透露，单是今年就接获多起涉及八哥遭虐待的通报，其中一只八哥被人以胶带缠绑身体，导致严重创伤及内出血，最终死亡；另一只八哥则因脚部遭塑料束带勒紧，导致血液无法循环而腐烂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe44deb7f0c60afdac0ed6d497fc249e08f33ef1915f2b060f96275b449071e6&q=75"></div><p align="center"><em>八哥闯民宅“偷吃” 疑遭胶带封嘴绑翅“训话”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/be44deb7f0c60afdac0ed6d497fc249e08f33ef1915f2b060f96275b449071e6?w=800&ssl=1&quality=75"></div><p align="center"><em>八哥闯民宅“偷吃” 疑遭胶带封嘴绑翅“训话”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F612581582b4df99301cdb5cb11ce6ac01742edcc3d122ead4748396f4d376635&q=75"></div><p align="center"><em>一年1.6万通求助电话 佳节人手紧 关爱动物研究协会吁公众耐心等救援</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/612581582b4df99301cdb5cb11ce6ac01742edcc3d122ead4748396f4d376635?w=800&ssl=1&quality=75"></div><p align="center"><em>一年1.6万通求助电话 佳节人手紧 关爱动物研究协会吁公众耐心等救援</em></p>
 
 根据协会公布的数据，从2024年至今年12月23日，协会共接获36起城市鸟类遭蓄意捆绑或受到其他不人道对待的通报，其中30起涉及塑料束带、绳子或胶带等物品。
 
@@ -2064,7 +2086,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 *2026-12-25 15:26｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为9新元，从新山出发为9令吉。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c?w=800&ssl=1&quality=75"></div><p align="center"><em>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为9新元，从新山出发为9令吉。 （档案照片）</em></p>
 
 明年2月通车的 新柔地铁 （RTS）单程车资终于揭晓： 新加坡出发9新元，新山出发9令吉 。
 
@@ -2076,13 +2098,13 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 但对越堤族来说，时间固然是金钱，钱包里的现金流说不定还更现实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b&q=75"></div><p align="center"><em>新柔地铁公布标准票价 网民算“早坐巴士晚搭地铁”省逾半</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁公布标准票价 网民算“早坐巴士晚搭地铁”省逾半</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d&q=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
 
 若只算越过柔佛海峡的费用，目前乘搭 跨境巴士 往返兀兰关卡与新山关卡，一天来回约2.60新元；新柔地铁则从新加坡出发9新元、新山出发9令吉，往返约11.80新元。若以每月工作22天计算，巴士月费约57新元，新柔地铁则约260新元，两者相差逾203新元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a31aec35399b47f0e7af80e0104145650bb09f858dd7f7988460530d8e27081&q=75"></div><p align="center"><em>横跨柔佛海峡的长堤，一直是新马两地人日常通勤与消费的必经之路。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a31aec35399b47f0e7af80e0104145650bb09f858dd7f7988460530d8e27081?w=800&ssl=1&quality=75"></div><p align="center"><em>横跨柔佛海峡的长堤，一直是新马两地人日常通勤与消费的必经之路。（档案照片）</em></p>
 
 对收入有限的部分越堤族来说，省下的几十分钟，是否值得花这笔钱？尤其工作地点距离地铁站还有一段路的人，节省的时间是否真的能抵消额外开销？
 
@@ -2092,7 +2114,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 新柔地铁将两地列车行程缩短至约五分钟，即使实际“门到门”的通勤时间可能更长一些，却也让整体的通勤时间变得更可预测。这或许会让越堤族重新考虑：如果每天往返不再那么耗时，是否还有必要承担高昂租金？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8cd9c8953c8eb1ca2fc57da5e7ffa2b2d1e3a3ea5c04e8bda57267ace5a15dc&q=75"></div><p align="center"><em>希望周末回家的人，或许会更倾向于在地铁沿线的地区租房。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8cd9c8953c8eb1ca2fc57da5e7ffa2b2d1e3a3ea5c04e8bda57267ace5a15dc?w=800&ssl=1&quality=75"></div><p align="center"><em>希望周末回家的人，或许会更倾向于在地铁沿线的地区租房。（陈斌勤摄）</em></p>
 
 即使加上新山的接驳费，若能省下几百元房租，还能天天回家吃饭、陪伴家人，这群人的“退租通勤”动力可能更强。工作地点靠近兀兰或方便搭地铁的人，或许会考虑退租回家；但在裕廊岛等交通较不便地区上班，或是收入较高、更看重时间的人，则未必会做出同样选择。
 
@@ -2102,7 +2124,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 马国媒体曾报道，中国跨境电商以“超低价”和“一件包邮”进军马国后，当地网购已从日用品延伸到大件商品，让承担高昂营运成本与税务的商家倍感吃力。有顾客甚至拿网购价格要求现场折价，价格竟比商家进货价还低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38df98d8d219bc3883e854c07fb29f8268e4b1b7747d05362ac0228fa80328ad&q=75"></div><p align="center"><em>中国电商巨头拼多多近期打出“一件包邮”旗号，向新加坡消费者降低免运门槛。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38df98d8d219bc3883e854c07fb29f8268e4b1b7747d05362ac0228fa80328ad?w=800&ssl=1&quality=75"></div><p align="center"><em>中国电商巨头拼多多近期打出“一件包邮”旗号，向新加坡消费者降低免运门槛。 （档案照片）</em></p>
 
 新加坡也面对类似情况。 《联合早报》2025年1月曾报道 ，副总理兼能源贸工部长（贸易） 颜金勇 指出，本地零售商同时面对网购业者及柔佛业者的竞争，政府将通过津贴协助商家开拓线上渠道。
 
@@ -2120,7 +2142,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 *2026-12-25 14:15｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16990406d4acf29bbdaf1d137902856655841587625602aa3429d1b83238ffbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>男子于裕廊西61街第651座组屋底层涉嫌手持菜刀被捕。 （截图自小红书用户“波妞”）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16990406d4acf29bbdaf1d137902856655841587625602aa3429d1b83238ffbd?w=800&ssl=1&quality=75"></div><p align="center"><em>男子于裕廊西61街第651座组屋底层涉嫌手持菜刀被捕。 （截图自小红书用户“波妞”）</em></p>
 
 一名25岁男子涉嫌在公共场所携带菜刀，星期四（12月24日）傍晚在裕廊西61街第651座组屋底层被捕。警方扣押一把菜刀作为证物。
 
@@ -2132,9 +2154,9 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 警方早前指出，在公共场所携带攻击性武器一旦罪成，可面对监禁和鞭刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F2d6c12a9cc15f963637102ea007420abbd616390b1303e9b84dba47136b65d32&q=75"></div><p align="center"><em>35岁男榜鹅组屋楼下亮刀 芽笼落网</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/2d6c12a9cc15f963637102ea007420abbd616390b1303e9b84dba47136b65d32?w=800&ssl=1&quality=75"></div><p align="center"><em>35岁男榜鹅组屋楼下亮刀 芽笼落网</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a0135dc53bc355d0e506dccd7085678d897bf0152297e46ab5139401f73626e&q=75"></div><p align="center"><em>宏茂桥咖啡店持刀伤人案 嫌犯被捕警方起获疑似受管制药物</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a0135dc53bc355d0e506dccd7085678d897bf0152297e46ab5139401f73626e?w=800&ssl=1&quality=75"></div><p align="center"><em>宏茂桥咖啡店持刀伤人案 嫌犯被捕警方起获疑似受管制药物</em></p>
 
 標籤：民生民声、裕廊西、武器、持刀
 
@@ -2144,7 +2166,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 *2026-12-25 12:44｜黄俊贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dc887d60f96cd969978e3875cf0f0cb49509642723339e9efdf30af5d4a9195%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>关税局透露，今年首10个月，共有3万4936名旅客在我国海陆空关卡入境时，因未准确或完整申报须缴关税及消费税的物品而被查获，涉及物品包括奢侈品、集换式卡牌和漏水烟酒等。 （新加坡关税局提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dc887d60f96cd969978e3875cf0f0cb49509642723339e9efdf30af5d4a9195?w=800&ssl=1&quality=75"></div><p align="center"><em>关税局透露，今年首10个月，共有3万4936名旅客在我国海陆空关卡入境时，因未准确或完整申报须缴关税及消费税的物品而被查获，涉及物品包括奢侈品、集换式卡牌和漏水烟酒等。 （新加坡关税局提供）</em></p>
 
 每到年底，互联网都会流传一张梗图，那就是圣诞女王玛丽亚·凯里（Mariah Carey）和不老男神 刘德华 要“解封”了！
 
@@ -2156,9 +2178,9 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 这些违例案件涉及的物品五花八门，从服饰、珠宝首饰、手机、手表、保健品到玩具和收藏品都有。有人以为海外朋友赠送的礼物不必申报，有人携带名贵手表入境却没有如实申报，甚至有人试图携带商业用途的集换式卡牌蒙混过关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9e7721797113b3c509da52760c2184328c1fbac47a7505911500cd0dd442894&q=75"></div><p align="center"><em>“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9e7721797113b3c509da52760c2184328c1fbac47a7505911500cd0dd442894?w=800&ssl=1&quality=75"></div><p align="center"><em>“朋友送的”也要申报 近3.5万旅客入境未如实为物品申报共罚830万元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d2ca5aade5898d908534cf3f5303070f9308698157bdf3b204e44b0317ee04&q=75"></div><p align="center"><em>收藏卡热度升 关税局促旅客保留收据 携卡入境超过减免额须缴税</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d2ca5aade5898d908534cf3f5303070f9308698157bdf3b204e44b0317ee04?w=800&ssl=1&quality=75"></div><p align="center"><em>收藏卡热度升 关税局促旅客保留收据 携卡入境超过减免额须缴税</em></p>
 
 另一边厢， 移民局也在两天后通过脸书发文 ，提醒公众双十二网购节将至，切勿购买违禁物品；若购买的是受管制物品，则必须在进口前取得相关批准。
 
@@ -2170,7 +2192,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 至于在关卡因税务问题被查获的旅客，反映的或许不只是公众对消费税规定认识不足，也可能是部分人抱着侥幸心理，以为只要不主动申报，就有机会蒙混过关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd590f7314e4433b1245dddd6d77d216e9f768523249f49eab19797d658a1fcf&q=75"></div><p align="center"><em>年底佳节期间，更多人出国旅游，但可要记得，别让在国外买回来的“战利品”回国时变成麻烦。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd590f7314e4433b1245dddd6d77d216e9f768523249f49eab19797d658a1fcf?w=800&ssl=1&quality=75"></div><p align="center"><em>年底佳节期间，更多人出国旅游，但可要记得，别让在国外买回来的“战利品”回国时变成麻烦。（吴先邦摄）</em></p>
 
 移民与关卡局 数据显示，我国2025年共处理约2亿4486万旅客人次，较前一年增加6.3%，创下历来新高，平均每天约有67万人次经过我国关卡。
 
@@ -2194,7 +2216,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 *2026-12-25 09:50｜董柏汝*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb109f0de902de5c988220b1c03df3c4788c03d2e1e1e15350c69124f26680c1e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这起火患发生在星期五（12月25日）凌晨约零时45分，地点在德曼花园路第44座组屋。 （取自吕思憓脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b109f0de902de5c988220b1c03df3c4788c03d2e1e1e15350c69124f26680c1e?w=800&ssl=1&quality=75"></div><p align="center"><em>这起火患发生在星期五（12月25日）凌晨约零时45分，地点在德曼花园路第44座组屋。 （取自吕思憓脸书）</em></p>
 
 圣诞节 凌晨惊传火警，德曼花园一座组屋六楼单位的卧室失火，三人送院，约120人被紧急疏散。受影响居民直到凌晨3时至4时之间，才陆续返回住家。
 
@@ -2204,19 +2226,19 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 经医护人员检查，两人吸入浓烟，其中一人也被烧伤，两人随后被送往新加坡中央医院。另一人因摔伤，被送往黄廷方综合医院接受治疗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffca509cc0983b90797c59b3985ecbf85fd385270468dbed7252dea02ad57240f&q=75"></div><p align="center"><em>新加坡民防部队受询时说，火患涉及一个六楼单位卧室内的一些物品。（取自吕思憓脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fca509cc0983b90797c59b3985ecbf85fd385270468dbed7252dea02ad57240f?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡民防部队受询时说，火患涉及一个六楼单位卧室内的一些物品。（取自吕思憓脸书）</em></p>
 
 初步调查显示，火患可能源自失火卧室内的电源。为安全起见，警方和民防部队从这座组屋疏散约120人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Feccd1dda146942d7769ffd50d17221fd60aeca51952c1674bfbd6edf3cd5f863&q=75"></div><p align="center"><em>疑无人看管锅着火 阿嫂吸入浓烟送院</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/eccd1dda146942d7769ffd50d17221fd60aeca51952c1674bfbd6edf3cd5f863?w=800&ssl=1&quality=75"></div><p align="center"><em>疑无人看管锅着火 阿嫂吸入浓烟送院</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fc8eb9d3ee00c1810abf1cf307341a200444a0403ed700b4d710d130871b2121c&q=75"></div><p align="center"><em>淡滨尼火患致五人送院 组屋消防立管失灵</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/c8eb9d3ee00c1810abf1cf307341a200444a0403ed700b4d710d130871b2121c?w=800&ssl=1&quality=75"></div><p align="center"><em>淡滨尼火患致五人送院 组屋消防立管失灵</em></p>
 
 西海岸—裕廊西集选区议员 吕思憓 在脸书发文指出，被疏散的居民已于凌晨3时至4时之间陆续返回住家。组屋供电虽然一度中断，但除了失火单位和紧邻的两个单位，其他单位的电力已恢复。
 
 她感谢及时通报火患的居民、救援人员和挺身相助的人士，并表示当局与相关机构会协助受影响家庭尽快恢复日常生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7c360311fdf8d25ddaa9176d75df9eda33e45a47fb80c544a197185526d656a&q=75"></div><p align="center"><em>为安全起见，警方和民防部队从这座组屋疏散约120人。（取自吕思憓脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7c360311fdf8d25ddaa9176d75df9eda33e45a47fb80c544a197185526d656a?w=800&ssl=1&quality=75"></div><p align="center"><em>为安全起见，警方和民防部队从这座组屋疏散约120人。（取自吕思憓脸书）</em></p>
 
 民防部队提醒公众，为预防电器火患，应避免电源插座过载、不使用电器时将其关闭，并定期检查电线，及时更换磨损或破裂的电线。
 
@@ -2230,7 +2252,7 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 *2026-12-25 05:00｜李静仪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f1f7a41685c1ba2d5059da48e7307354b97edc40d6d08fd7ff559b904151e3d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>汤东线工程复杂，且与多项工程如新柔系统和未来樟宜机场第五搭客大厦地铁站等多项工程同步推展。此外，这条地铁线分好几个阶段通车，启用初期的乘客量和车资收入难以估算。因此，当局当初决定在汤东线运营初期，暂时改用类似公共巴士发包合约的营运模式。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f1f7a41685c1ba2d5059da48e7307354b97edc40d6d08fd7ff559b904151e3d?w=800&ssl=1&quality=75"></div><p align="center"><em>汤东线工程复杂，且与多项工程如新柔系统和未来樟宜机场第五搭客大厦地铁站等多项工程同步推展。此外，这条地铁线分好几个阶段通车，启用初期的乘客量和车资收入难以估算。因此，当局当初决定在汤东线运营初期，暂时改用类似公共巴士发包合约的营运模式。 （吴先邦摄）</em></p>
 
 汤申—东海岸线 是唯一由政府直接收取车资，用于支付经营者服务费的地铁线。 陆路交通管理局 正在检讨 汤东线 的长期营运安排。受访学者认为，短期内应保留现有的融资模式，直至乘客量和营运成本更可预测，才逐步过渡到由业者承担较大车资风险的模式。
 
@@ -2242,9 +2264,9 @@ Finding his home at Arsenal ❤️ Piero Hincapie has signed a new deal with the
 
 SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，可延长两年。首阶段路线在2020年1月底通车，经营执照将于2029年到期。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beaa437de82dcc65db3a6e80933e78d5cd313e0366dc27b2ed1803ddd9f83330?w=800&ssl=1&quality=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeaa437de82dcc65db3a6e80933e78d5cd313e0366dc27b2ed1803ddd9f83330&q=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F71524f3e86744b139241d65d16beaeaa877d0a65fd46809ee9365cbdd4117010&q=75"></div><p align="center"><em>汤东线衔接至樟宜机场T5延长线 隧道和设施建筑耗资逾4亿元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71524f3e86744b139241d65d16beaeaa877d0a65fd46809ee9365cbdd4117010?w=800&ssl=1&quality=75"></div><p align="center"><em>汤东线衔接至樟宜机场T5延长线 隧道和设施建筑耗资逾4亿元</em></p>
 
 陆交局当时说，在首个经营合约期满后，会按照新地铁融资框架（New Rail Financing Framework，简称NRFF）为汤东线经营权招标。兴建中的新地铁线如 裕廊区域线 和 跨岛线 ，也都将采用类似汤东线的经营模式。
 
@@ -2254,7 +2276,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 根据陆交局年报，政府为汤东线提供的补贴，随着更多地铁站陆续启用而逐年增加，2025财年达5亿2500万元，同年车资和非车资收入则仅为7900万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa88e73ea3aedd00a5fbbe075fb387effa04e0bb66d879a5673ba377e882dbcfe&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a88e73ea3aedd00a5fbbe075fb387effa04e0bb66d879a5673ba377e882dbcfe?w=800&ssl=1&quality=75"></div>
 
 至于是否会在SMRT经营执照到期后更新或重新招标，陆交局说，目前正在检讨汤东线的长期营运安排，会在准备就绪后公布更多详情。
 
@@ -2280,7 +2302,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 05:00｜卢慧菁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2f6d1693c72a4f073f0715ae8420468bc4d3cd1ec46f5fe371ae4e0383962ef%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥上月在社交媒体发布视频，预告东部三个新地铁站，即汤东线勿洛南站、滨海市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将在12月26日启用。 （萧振祥脸书视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2f6d1693c72a4f073f0715ae8420468bc4d3cd1ec46f5fe371ae4e0383962ef?w=800&ssl=1&quality=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥上月在社交媒体发布视频，预告东部三个新地铁站，即汤东线勿洛南站、滨海市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将在12月26日启用。 （萧振祥脸书视频截图）</em></p>
 
 兴建一条地铁线须耗时15年至17年，规划工作因此必须远远走在需求之前。政府当年规划 汤申—东海岸线 时，尽管客流量预测显示，采用三节车厢的列车已足以应付需求，但考虑到未来的发展，最终决定采用四节车厢的列车，即使这意味着须投入更多资源，工程难度也更大。
 
@@ -2294,7 +2316,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4511f69dedf9383c42d9444c7a8f58a1b6f3a051642ce86e89066fae28543974&q=75"></div><p align="center"><em>陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F459890c605453b90bc8c21eaa265d8d1f67baff652eccf21810b3e7603c0327c&q=75"></div><p align="center"><em>从构思到通车 汤东线建设背后是多方协调与权衡取舍</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/459890c605453b90bc8c21eaa265d8d1f67baff652eccf21810b3e7603c0327c?w=800&ssl=1&quality=75"></div><p align="center"><em>从构思到通车 汤东线建设背后是多方协调与权衡取舍</em></p>
 
 这意味着须建造更长的月台和更大的车厂，占用更多土地，施工难度也随之增加。此外，汤东线每个地铁站也从一开始就确保从站内大厅到月台，会设置两部电梯，确保其中一部电梯维修时，另一部仍可使用。
 
@@ -2312,7 +2334,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 他说：“看到汤东线从纸上的构想，变成一条真正投入运作的地铁线，对我们两人来说，别有一番感触。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbfd8915084d361c6a698b433add6c12fbe1227b4c0736245f94eb80fc415fb0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbfd8915084d361c6a698b433add6c12fbe1227b4c0736245f94eb80fc415fb0?w=800&ssl=1&quality=75"></div>
 
 贯通我国南北及东部的汤东线，自2020年1月底起分阶段通车。来临的星期六（12月26日），全长4.3公里的汤东线第五阶段和滨海市区线第三阶段延长线将 正式通车 。汤东线勿洛南站、市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将同步启用，进一步完善东部的地铁网络。
 
@@ -2326,7 +2348,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-24 23:54｜李嘉敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ff0158123a9032706112cefe73d03401adafed0eb24cc86e7707f04504a7bb6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>平安夜的乌节路人头攒动，不少到场参加街头派对的公众都把握机会，在璀璨的圣诞灯饰下拍照留念。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ff0158123a9032706112cefe73d03401adafed0eb24cc86e7707f04504a7bb6?w=800&ssl=1&quality=75"></div><p align="center"><em>平安夜的乌节路人头攒动，不少到场参加街头派对的公众都把握机会，在璀璨的圣诞灯饰下拍照留念。 （吴先邦摄）</em></p>
 
 过去每逢 圣诞节 ，张宝卿都会与丈夫带着三个孩子到 乌节路 感受佳节气氛。如今孩子都已长大，在海外发展，夫妻俩今年携爱犬重游乌节路，重温昔日一家大小欢庆圣诞的美好回忆。
 
@@ -2338,7 +2360,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 星期四（12月24日）是平安夜，平日车水马龙的乌节路化身大型街头派对，吸引本地居民和外国游客前来，在璀璨灯饰和歌舞声中迎接圣诞节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ed928df3daf755e66e8b4820c07eb26bff33ee33e318920b5b4a934215eac51&q=70"></div><p align="center"><em>平安夜乌节路部分路段人潮非常拥挤 警方吁公众避免涌入</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ed928df3daf755e66e8b4820c07eb26bff33ee33e318920b5b4a934215eac51?w=800&ssl=1&quality=70"></div><p align="center"><em>平安夜乌节路部分路段人潮非常拥挤 警方吁公众避免涌入</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396&q=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
 
@@ -2346,7 +2368,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 据《联合早报》记者现场所见，活动现场设有围栏，并有不少警员和保安人员维持秩序，也有救护车在场待命。封闭路段于晚上8时正式开放予公众入场，现场人潮汹涌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87b26009e39b114d488a0b1c16539d0866a8be32e640701a9ac69edcc39230b4&q=75"></div><p align="center"><em>乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。图为从义安城高岛屋停车场俯瞰乌节路的景象。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87b26009e39b114d488a0b1c16539d0866a8be32e640701a9ac69edcc39230b4?w=800&ssl=1&quality=75"></div><p align="center"><em>乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。图为从义安城高岛屋停车场俯瞰乌节路的景象。（吴先邦摄）</em></p>
 
 乌节路商联会发言人答复《联合早报》询问时说，去年的平安夜乌节路街头秀吸引了近30万人次参与，今年的情况预计与去年相近。
 
@@ -2376,7 +2398,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-24 22:40｜许翔宇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdac9f006185fc58969e94ca310348e3013f0231eb81d9332930504b5b1d5a74%3Fo%3Dzbimg%26oloc%3Dse&q=70"></div><p align="center"><em>公共交通业者SMRT星期四上午在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌或索美塞等地铁站。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdac9f006185fc58969e94ca310348e3013f0231eb81d9332930504b5b1d5a74?w=800&ssl=1&quality=70"></div><p align="center"><em>公共交通业者SMRT星期四上午在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌或索美塞等地铁站。 （吴先邦摄）</em></p>
 
 平安夜晚上10时许， 乌节路 部分道路与人行道人潮非常拥堵，警方的实时人流监控网站吁请公众避免继续涌入这一带。
 
@@ -2492,35 +2514,29 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 
 ---
-### 康福德高明年1月起调高平台费 召车须多付3角至4角
+### 港中大深圳一毕业生坠亡 网传生前在华为财经遭职场欺凌
 
-*2026-12-24 18:13｜林伟杰*
+*2026-12-26 10:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e6cb9cb8d9b159dc72ede5d21f40771dc538e3183a8bf01b85afcb25f683c20%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>全国私人出租车司机协会（NPHVA）星期四（12月24日）下午在脸书发文指出，召车和配送平台Grab和康福德高旗下出行应用“劲”（Zig），会从1月1日起调整乘客平台费，以应对公积金缴款增加和更高的劳工保障成本。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
-继 Grab 后， 康福德高 也将从明年1月1日起调高平台与合作伙伴费用，增幅比Grab还大，上调3角至4角。
+一份通报显示，深圳一名22岁女子坠楼身亡，警方排除刑事案件的可能。网传死者是香港中文大学（深圳）应届毕业生，入职华为财经约三个月。一名自称死者家属的人发文，指她入职后遭到职场欺凌。
 
-全国私人出租车司机协会（NPHVA）星期四（12月24日）下午在 脸书发文 指出，召车和配送平台Grab和康福德高旗下出行应用“劲”（Zig），会从1月1日起调整乘客平台费，以应对公积金缴款增加和更高的劳工保障成本。
+深圳市公安局龙岗分局星期五（12月25日）通报，龙岗区杨宜路附近一处小区12月21日发生一起高坠事件，急救人员到场后确认22岁的许姓女子已无生命体征。警方经现场勘查和走访调查，认定她符合高坠死亡特征，排除刑事案件的可能。相关情况仍在调查中。
 
-协会强调，平台费由乘客承担，而不是司机。
+据网传消息，许姓女子是今年从港中大（深圳）经管学院会计学专业毕业的许艺馨。她9月入职华为财经，事发时仍在试用期。
 
-根据随贴文上载的图表，乘客从1月1日起通过康福德高的“劲”应用电召德士和私召车，须为每趟行程多付3角至4角。平台费从原来的1元至1元3角，调涨到1元3角至1元7角。
+自称死者家属的发文者指，许艺馨入职后长期受到带教导师冷落和打压，三个多月里仅获两次实质性辅导。家属称，许艺馨请教代码问题时，对方只让她自行查阅数百页文档，还曾在她提交工作后说：“新来的都会了，你还不会呀。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeff8338e47d42e03131695c50d33931b29447dbf586f39e1288b91e2b3b8c88&q=75"></div><p align="center"><em>Grab明年1月起调高平台费 召车涨2角送餐超市快递起1角</em></p>
+据悉，华为财经是华为负责财务与会计运营的职能部门，业务覆盖全球170多个国家和地区，职责涵盖账务管理、资金管理、税务管理、经营管理、销售融资、定价管理等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca72d0363e86894098dc077ba36eed48f8466f7d5dcb2feef06c2e4147c7b8d&q=75"></div><p align="center"><em>油价续上涨 多家德士和私召车平台临时加价措施延至明年2月底</em></p>
+目前，华为暂未公开回应此事。网上另流传一份据称由华为法务部门发布的声明，否认许艺馨因职场欺凌离世，但这份声明的真实性尚未获证实。
 
-Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与合作伙伴费用；交通服务上调2角，配送服务则上调1角。
+星期五凌晨，有港中大（深圳）学生在印有许艺馨照片的校内毕业生荣誉墙前献花、点蜡烛悼念。据媒体报道，悼念物品随后被撤走，展板也在当晚被清空。
 
-全国私人出租车司机协会的脸书贴文说，能理解费用的增加可能会引发消费者疑问，质疑额外收费将被如何使用，以及司机会否从中受益。协会也指出，尽管收费调整旨在应对公积金缴款和劳工保障成本上升的情况，司机依然关心他们实际到手的收入。
+校方经管学院星期五上午发表公开信，称对“一名年轻校友不幸离世”深表悲痛，并就先前的处理及未及时作出说明引发误解致歉。学院说，经与家属沟通，已恢复相关视频及报道，并呼吁外界避免继续传播涉及逝者及家属隐私的信息。
 
-协会在与平台运营商沟通交流时始终强调，因加强平台人员保障而产生的额外成本，不应转嫁给司机。此外，协会将继续就收费透明度、费用扣除及收入分配机制，与平台运营商进行沟通，以确保在加强平台人员保障的同时，也维持他们的生计。
-
-《平台人员法令》于2025年1月1日正式生效。法令规定，1995年1月1日或之后出生的平台人员须额外缴交公积金，较年长者则可自行选择是否加入，平台运营商也须承担相应份额。
-
-双方的公积金缴交率自2025年起逐年调整，直到2029年与一般雇员和雇主齐平。
-
-標籤：康福德高、Grab、德士、私召车
+標籤：华为、深圳、中国企业
 
 
 ---
@@ -2528,7 +2544,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-26 10:20｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1c2221c4406ab55e8c732b48e342294e2f5bb5377a62cd676333c30bd4babd2?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方通报，将中缅泰警方联手在缅甸抓获的478名涉诈嫌犯押解回国。 （中国公安部微信公号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1c2221c4406ab55e8c732b48e342294e2f5bb5377a62cd676333c30bd4babd2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方通报，将中缅泰警方联手在缅甸抓获的478名涉诈嫌犯押解回国。 （中国公安部微信公号）</em></p>
 
 中国官方通报，将中缅泰警方联手在缅甸抓获的478名涉诈嫌犯押解回国。
 
@@ -2540,9 +2556,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 去年12月，中国公安部公布，派出工作组会同缅甸、泰国执法部门，在缅甸妙瓦底地区联合开展新一轮赌诈园区集中清剿行动，952名中国籍涉电诈嫌犯被押解回国。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/838d92e63cc3aeba50d77d4e5259d0bffc3aa72415f4d488c760324cd43d52d5?w=800&ssl=1&quality=75"></div><p align="center"><em>中缅泰联手清剿妙瓦底赌诈园区 952名中国籍嫌犯被押解回国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F838d92e63cc3aeba50d77d4e5259d0bffc3aa72415f4d488c760324cd43d52d5&q=75"></div><p align="center"><em>中缅泰联手清剿妙瓦底赌诈园区 952名中国籍嫌犯被押解回国</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd5c983b63b70758a8a6cf065807f19e0e056ab37bd5535bd80c5d5a81a4281?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】中国警方将清剿缅甸赌诈园区行动1500余嫌犯押解回国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd5c983b63b70758a8a6cf065807f19e0e056ab37bd5535bd80c5d5a81a4281&q=75"></div><p align="center"><em>【视频】中国警方将清剿缅甸赌诈园区行动1500余嫌犯押解回国</em></p>
 
 今年2月，中国公安部再通报，山东、广西公安机关组织警力，将近期中缅泰联合清剿缅甸妙瓦底赌诈园区行动中抓获的1500余嫌犯押解回国。
 
@@ -2554,7 +2570,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-26 10:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f43ee6cd2267491d329a22aeb3fcb8204f641131b6b01574f8fe15527f7b0d4?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f43ee6cd2267491d329a22aeb3fcb8204f641131b6b01574f8fe15527f7b0d4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 中国今年前11个月的实际使用外资6616.3亿元（人民币，下同，1280亿新元），同比下降4.6%。图为位于深圳的办公楼在夜幕下亮起灯光。 （路透社）
 
@@ -2576,7 +2592,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-26 09:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0ffe659e33e293692e4c26754bb75ce334a104a4989c96feb0817382b3b52ba?w=800&ssl=1&quality=75"></div><p align="center"><em>中国央行提出，将完善资本市场稳市机制，提供充足流动性保障，并密切关注债券市场主要投资者的非理性交易行为。图为位于北京的中国人民银行。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0ffe659e33e293692e4c26754bb75ce334a104a4989c96feb0817382b3b52ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国央行提出，将完善资本市场稳市机制，提供充足流动性保障，并密切关注债券市场主要投资者的非理性交易行为。图为位于北京的中国人民银行。 （路透社档案照片）</em></p>
 
 中国国债收益率跌至历史低位之际，中国央行提出，将完善资本市场稳市机制，提供充足流动性保障，并密切关注债券市场主要投资者的非理性交易行为。
 
@@ -2604,7 +2620,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-26 09:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d079258894249e8be3a06ff7d4fe7b040cd8d00509e72f68fd2c4e7ac9d2fe2?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国务委员谌贻琴（中）星期四（12月24日）至星期五（25日）在湖北调研时提出，要加大对高校毕业生等重点群体的就业支持力度。 （中国央视新闻视频截屏）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d079258894249e8be3a06ff7d4fe7b040cd8d00509e72f68fd2c4e7ac9d2fe2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国务委员谌贻琴（中）星期四（12月24日）至星期五（25日）在湖北调研时提出，要加大对高校毕业生等重点群体的就业支持力度。 （中国央视新闻视频截屏）</em></p>
 
 中国国务委员谌贻琴在湖北调研时提出，要加大对高校毕业生等重点群体的就业支持力度。
 
@@ -2616,7 +2632,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 她也提出，要强化农民工稳岗拓岗、技能培训，深化欠薪治理。做好灵活就业人员和新就业群体权益保障。主动适应引领新一轮科技革命和产业变革，加强对人工智能就业影响的监测评估和有效应对。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90467eda6cf5af2d46a8dfdae20faedb1921c3937f9e48ffd13c8bb04a035df8?w=800&ssl=1&quality=75"></div><p align="center"><em>中国财政部：扩大支出规模对经济增长形成有力支撑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90467eda6cf5af2d46a8dfdae20faedb1921c3937f9e48ffd13c8bb04a035df8&q=75"></div><p align="center"><em>中国财政部：扩大支出规模对经济增长形成有力支撑</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c069f9bffcdad2f3ea6f2df222ae13b52c58aa83d447f23d6eb9e3c40582bfdb?w=800&ssl=1&quality=75"></div><p align="center"><em>中央经济工作会议提稳就业、扩内需、促转型 学者：为二十一大前经济工作定调</em></p>
 
@@ -2630,7 +2646,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-26 08:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39455e133c75c7a7de4d821fad4b31098cec640ae142720584b10db800bcddbd?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局星期四（12月24日）至星期五（25日）召开民主生活会，中共总书记习近平主持会议并发表讲话。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39455e133c75c7a7de4d821fad4b31098cec640ae142720584b10db800bcddbd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共政治局星期四（12月24日）至星期五（25日）召开民主生活会，中共总书记习近平主持会议并发表讲话。 （新华社）</em></p>
 
 中共总书记习近平在民主生活会上说，中共领导干部要模范贯彻执行民主集中制，特别是高级干部要在坚持原则基础上善于把不同意见统一起来，为科学决策提供依据，加强对各级党组织贯彻执行民主集中制情况的监督。
 
@@ -2642,7 +2658,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 他提到，领导干部特别是高级干部要善于营造畅所欲言、团结和谐的民主氛围，通过广开言路、广纳善言凝聚智慧和力量，对违反民主集中制的错误行为严肃批评、坚决纠正。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/533d6ec2b360b67dcfc58456aaa9d9c2e232fb48e94a87129fe7f10d6232fe65?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局召开民主生活会 马兴瑞继续缺席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F533d6ec2b360b67dcfc58456aaa9d9c2e232fb48e94a87129fe7f10d6232fe65&q=75"></div><p align="center"><em>中共政治局召开民主生活会 马兴瑞继续缺席</em></p>
 
 习近平并强调，领导干部要取信于民，就得察实情、出实招、求实效，身先士卒、靠前指挥，干出实实在在的业绩，力戒形式主义和官僚主义。
 
@@ -2700,7 +2716,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-26 07:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案。 （路透社）</em></p>
 
 美国总统特朗普称将签署收紧对华AI晶片出口的法案。中国商务部再警告称必将坚决反制，并指相关立法如若实施，将引发国际产供链的混乱，美国对此应承担全部责任。
 
@@ -2712,9 +2728,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 中国外交部发言人郭嘉昆星期五在例行记者会上也再次回应，敦促美方不得推动AI晶片法案落地生效，否则将面对反制。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c28a4203833e90213513ac8b6266259d6c39099d5be6194d0f81a90ad36da1ae?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外交部促美国不得推动AI晶片法案落地生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc28a4203833e90213513ac8b6266259d6c39099d5be6194d0f81a90ad36da1ae&q=75"></div><p align="center"><em>中国外交部促美国不得推动AI晶片法案落地生效</em></p>
 
 標籤：中美关系、晶片
 
@@ -2873,34 +2889,6 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 三养食品会长金正洙在竣工仪式上说：“三养食品选择中国作为海外生产基地，是因为我们一直以来与中国消费者建立的信任，以及对中国市场未来的信心。”
 
 標籤：中韩关系、浙江
-
-
----
-### 梁杰财家属将返华 告知梁母儿子死讯
-
-*2026-12-25 17:46｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F708de0c5cdef69e319fd352dca52a3b2c9998236669f77fb7ff7490d8e3dbc88%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东42岁厨师梁杰财上月下班回家，在地铁上被三名青少年袭击受伤，最终在本月初不治身亡。纽约市民12月20日手持梁杰财的海报出席在皇后区举行的追悼会。 （路透社）</em></p>
-
-中国广东42岁厨师梁杰财11月25日在下班乘地跌回家途中被三名青少年袭击受伤，12月4日不治身亡，并已在12月18日举行葬礼。他的表亲吴继明在声明中说，家属将返回中国将梁杰财的死讯告诉他的母亲。
-
-据中国新闻社旗下中国侨网微信公号消息，吴继明当地时间星期四（12月24日）在声明中说，家属后续将返回祖籍地中国广东省恩平市，当面告知75岁的梁杰财母亲儿子遇害的噩耗，并依照家族传统，将梁杰财的牌位安放在家族祖先牌位旁。
-
-吴继明称，“杰财的离世并非终点，而是我们致力推动实质改变的开始。” 家属计划设立非营利组织 “我们都是梁杰财基金会”（We Are Jacky Foundation，暂译），致力于推动刑事及少年司法制度改革、强化公共安全治理、消除针对亚裔的仇恨与暴力，基金会具体宗旨后续另行对外公布。
-
-截至12月24日，吴继明在众筹平台GoFundMe 发起的家属募捐仍在进行，累计收到约16.6万笔捐款，筹得约1296万美元（1683万新元）。
-
-吴继明对联邦众议员孟昭文和纽约市议员佐兰·马姆达尼12月23日推出的 “平安回家”（Get Home Safe）联邦政策倡议表示欢迎，呼吁美国加大投入，防范青少年暴力与仇恨犯罪、改善公共交通出行安全、增进警民互信。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8&q=75"></div><p align="center"><em>“这可能发生在任何人身上” 纽约民众排长龙送别梁杰财</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75"></div><p align="center"><em>梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒</em></p>
-
-此案发生后，纽约华人社区多次举行集会游行，悼念梁杰财，呼吁改善城市公共安全环境，减少针对亚裔的暴力伤害事件发生。
-
-据中国红星新闻12月中报道，梁杰财的母亲尚不知道儿子已遇害，当地村干部称，为怕老人想不开，村里已安顿好了老人的生活，安排亲戚照料陪护。
-
-標籤：美国、中国、广东、纽约
 
 
 ---
@@ -3076,7 +3064,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-25 17:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08fb2b79cd9c4fb797edc9d44b0d60ac4762f55f93f99bec8e80580d98afbeff%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特朗普12月24日重申，不容许古巴拥有可能威胁美国安全的武器。图为他当天在佛罗里达州海湖庄园参加北美防空司令部的圣诞老人追踪活动。 （路透社）</em></p>
 
 美国总统特朗普说，他将在未来两周评估是否有必要对古巴采取军事行动，并强调美国绝不允许古巴拥有可能威胁美国安全的进攻性武器。
 

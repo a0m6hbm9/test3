@@ -190,6 +190,14 @@ If you're on social media at this time of year, it's almost impossible to avoid 
 
 
 ---
+### The reasons behind Liverpool's curious running stats
+
+*2026-12-26 06:25*
+
+Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
+
+
+---
 ### The 26 best sports photos of 2026 - and the stories behind them
 
 *2026-12-25 08:35*
@@ -198,24 +206,16 @@ How exactly do you photograph cars racing at 200mph? Why is getting drenched som
 
 
 ---
+### Who am I? Plus today's other quizzes
+
+*2026-12-26 06:27*
+
+Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.
+
+
+---
 ### Tribe out of tour after Christmas Eve eye surgery
 
 *2026-12-25 09:43*
 
 Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
-
-
----
-### When England's players held a Christmas panto
-
-*2026-12-25 12:04*
-
-How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.
-
-
----
-### Paul knocked out before farcical KSI confrontation
-
-*2026-12-24 23:52*
-
-Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.

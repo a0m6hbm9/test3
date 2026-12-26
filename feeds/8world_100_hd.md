@@ -1,3 +1,41 @@
+### 马国自动通关系统瘫痪约两小时 已恢复正常运作
+
+*2026-12-26 14:42｜8world*
+
+摘要：马来西亚移民局自动通关系统26日上午故障约2小时后恢复运作。
+
+故障波及全国移民关卡，柔佛受影响关卡自动通关闸门一度无法使用。
+
+当局开放人工柜台疏导人潮，预计约1小时清散滞留旅客；故障原因和受影响人数待确认。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/border.jpg?w=1200&ssl=1&quality=75"></div>
+
+马国自动通关系统一度瘫痪，大批旅客在关卡排队等候通关。（图：新海峡时报）
+
+马来西亚移民局自动通关系统在发生故障约两个小时后 ，已恢复正常运作，预计当局需要约一个小时疏散滞留的旅客。
+
+马国媒体《新海峡时报》（NST）报道，今天（26日）上午发生的关卡技术故障，波及马国全国各地的移民关卡。
+
+柔佛州公共工程、交通、基础设施及通讯委员会主席莫哈末法兹里（Mohamad Fazli Mohamad Salleh）证实，目前包括MyBorderPass二维码通关系统在内的自动通关系统已恢复运作。
+
+这起于上午9点40分通报的系统故障，导致柔佛州受影响关卡的所有自动通关闸门无法使用。
+
+马国边境管制与保护机构较早前已开放人工柜台，疏导旅客人潮。
+
+此次事故再次引发外界对马国移民通关系统稳定性的担忧，尤其是每天承载大量通勤人潮的新马两个陆路关卡。
+
+过去两年，马国多个主要入境关卡曾多次发生类似技术故障。
+
+系统故障的原因及受影响的旅客人数仍有待确认。
+
+標籤：border、马来西亚、关卡、技术故障、恢复运作
+
+
+---
 ### 兀兰关卡出境交通拥堵 前往新山需至少两个小时
 
 *2026-12-26 12:31｜8world*
@@ -122,7 +160,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -158,7 +196,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.46.59_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.46.59_pm.jpeg%3Fitok%3Dtryxg4qU&q=75"></div>
 
 年底物品收集站内堆满了各式各样的物品。（图：公众提供）
 
@@ -168,7 +206,7 @@
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -182,9 +220,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -216,7 +254,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_6.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_6.png%3Fitok%3DYIgOoSI3&q=75"></div>
 
 日本这个周末预计迎来入冬以来最强的冷空气。（图：日本放送协会NHK）
 
@@ -248,7 +286,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_5.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_5.png%3Fitok%3D__Q7oyVe&q=75"></div>
 
 中国一名45岁女子冒用女儿证件出境。（图：羊城晚报）
 
@@ -282,7 +320,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_hero_image_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_hero_image_0.jpg%3Fitok%3D7TraO-lx&q=75"></div>
 
 骆建佑在社媒上透露自己即将再次当爸。（图：Instagram/lohkeanyew）
 
@@ -294,7 +332,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 这则贴文附上骆建佑与家人在马来西亚槟城欢度圣诞的照片和视频。在其中一段视频中，他与太太和孩子，站在圣诞树前的暗色轮廓，而太太的孕肚已相当明显。骆建佑在贴文中并未透露，二宝的预产期是何时。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_wife.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=75"></div>
 
 骆建佑太太的孕肚已相当明显。（图：Instagram/lohkeanyew）
 
@@ -322,7 +360,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/tpe%20accident%20edited.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Ftpe%2520accident%2520edited.jpg%3Fitok%3DiLImmeml&q=75"></div>
 
 涉事德士的车头严重损毁，有拖车到场处理。（图：TikTok/Desiree Oh）
 
@@ -352,7 +390,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_10.36.24_am.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_10.36.24_am.jpeg%3Fitok%3Db6lwfXpJ&q=75"></div>
 
 我国东海岸综合车厂创下吉尼斯世界纪录，成为全球最大的叠层式地铁车厂建筑。（视频截图：Facebook/陆路交通管理局）
 
@@ -384,7 +422,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/us.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fus.jpg%3Fitok%3Di1q2qzEC&q=75"></div>
 
 美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
 
@@ -405,36 +443,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 视频曝光后，不少网民赞赏餐厅经理坚持原则，没有因对方的网红身份而给予特殊待遇。
 
 標籤：美国、Hong Kong、餐馆、网红、优先座位
-
-
----
-### 天主教教宗对各国儿童在战火中所承受的苦难表示痛心
-
-*2026-12-26 10:44｜8world*
-
-摘要：教宗良十四世圣诞献词呼吁唤醒世人良知，以仁爱重新认识人性的意义。
-
-他痛心乌克兰、卡萨和苏丹儿童及平民受战火影响，特别指出卡萨援助不足、苏丹民众缺粮缺药。
-
-教宗谴责冲突中违反国际法行为，并警惕经济利益凌驾生命、资本主义逐利及AI挑战。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_4.png%3Fitok%3Dv5Ipn_v2&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
-
-罗马天主教教宗良十四世呼吁唤醒世人的良知，并对乌克兰、卡萨和苏丹儿童在战火中所承受的苦难表示痛心。
-
-良十四世在梵蒂冈圣彼得广场（Piazza San Pietro）向大约2万5000名信众发表圣诞献词，呼吁人们重新认识人性的意义，并以仁爱之心待人。
-
-教宗对乌克兰平民在战火中伤亡表示痛心。他也指出，人道援助不足，加上近日的降雨，使卡萨巴勒斯坦人的处境进一步恶化，而苏丹旷日持久的战事也导致数以百万计民众缺乏粮食和药物。
-
-教宗也谴责全球多场冲突中违反国际法的行为，并关注遭遗弃的儿童、孤儿和无家可归者的处境。他也批评资本主义使社会过于追求利润和成功，而忽略共同建设未来的重要性。
-
-另外，教宗在主持圣诞节弥撒时，也提醒人们不要把经济利益置于人类生命之上，并指出人工智能带来的挑战日益复杂和迫切。
-
-標籤：罗马天主教教宗、教宗良十四世、乌克兰、卡萨、苏丹、战火
 
 
 ---
@@ -1020,57 +1028,33 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 
 ---
-### 佐哈利强调遵从元首谕令留任 分析：巫统领导层陷两难
+### 天主教教宗对各国儿童在战火中所承受的苦难表示痛心
 
-*2026-12-25 15:54｜8world*
+*2026-12-26 10:44｜8world*
 
-摘要：巫统副主席佐哈利将继续任部长，政治分析指此举使巫统领导层陷入两难。
+摘要：教宗良十四世圣诞献词呼吁唤醒世人良知，以仁爱重新认识人性的意义。
 
-若处分佐哈利，巫统或被视为惩处遵从国家元首谕令的领袖；若不处分，或加剧党内分裂、动摇阿末扎希地位。
+他痛心乌克兰、卡萨和苏丹儿童及平民受战火影响，特别指出卡萨援助不足、苏丹民众缺粮缺药。
 
-分析员也质疑国阵突然退出团结政府是否受个人利益影响，并指多名国阵部长辞职措辞不同，显示党内或有分歧。
+教宗谴责冲突中违反国际法行为，并警惕经济利益凌驾生命、资本主义逐利及AI挑战。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fumno.jpg%3Fitok%3D9AdCUkox&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_4.png%3Fitok%3Dv5Ipn_v2&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
 
-分析人士认为，巫统不应将党主席阿末扎希的个人利益置于国家及政党利益之上。(图：Umno Online）
+罗马天主教教宗良十四世呼吁唤醒世人的良知，并对乌克兰、卡萨和苏丹儿童在战火中所承受的苦难表示痛心。
 
-马来西亚巫统副主席佐哈利强调，自己遵从国家元首谕令，将继续履行部长职责 。政治分析人士指出，佐哈利留任使巫统领导层陷入两难境地，可能进一步加剧党内分裂，并动摇党主席阿末扎希的领导地位。
+良十四世在梵蒂冈圣彼得广场（Piazza San Pietro）向大约2万5000名信众发表圣诞献词，呼吁人们重新认识人性的意义，并以仁爱之心待人。
 
-《自由今日大马》（FMT）报道，马来西亚工艺大学政治分析人士玛兹兰阿里（Mazlan Ali）指出，佐哈利在国民阵线宣布退出团结政府后，仍决定继续留任部长，使巫统领导层陷入两难境地。
+教宗对乌克兰平民在战火中伤亡表示痛心。他也指出，人道援助不足，加上近日的降雨，使卡萨巴勒斯坦人的处境进一步恶化，而苏丹旷日持久的战事也导致数以百万计民众缺乏粮食和药物。
 
-他分析，巫统若对佐哈利采取纪律行动，可能被外界视为惩处一名遵从国家元首谕令的领袖，给党带来严重后果；若不采取行动，则可能促使其他党领袖效仿，进一步加剧巫统内部分裂，并动摇扎希的领导地位。
+教宗也谴责全球多场冲突中违反国际法的行为，并关注遭遗弃的儿童、孤儿和无家可归者的处境。他也批评资本主义使社会过于追求利润和成功，而忽略共同建设未来的重要性。
 
-玛兹兰强调，佐哈利选择留任，体现了他对国家元首和国家的忠诚，并将国家稳定与繁荣置于政党的政治立场和决定之上。
+另外，教宗在主持圣诞节弥撒时，也提醒人们不要把经济利益置于人类生命之上，并指出人工智能带来的挑战日益复杂和迫切。
 
-他相信，此举将受到重视经济和政治稳定的民众欢迎，因为这表明佐哈利将人民福祉置于政治角力之上。
-
-不过，玛兹兰指出，从巫统的利益来看，佐哈利的做法与党的决定不一致，而他身为巫统三名副主席之一，可能面临党纪处分。
-
-玛兹兰相信，佐哈利是在多方权衡、慎重考虑后，才作出留任决定。
-
-战略与公共事务咨询机构Global Asia Consulting分析员阿末扎哈鲁丁（Ahmad Zaharuddin Sani Ahmad Sabri）则指出，巫统不应仅为了维护扎希而危及党的前途，或抹杀旗下部长所作出的贡献。
-
-他说，如果巫统与团结政府之间的纷争只是围绕党主席的职位展开，就不应因此导致国家失去数名有能力的领导人，政党也不应沦为维护个别领袖的工具。
-
-他指出，国阵在宣布退出团结政府的几天前，还重申将留在政府直至任期届满，如此突然改变立场，让人质疑个人利益是否被置于联盟利益之上。
-
-他强调，国家和政党的利益不应让位于个人利益。
-
-“巫统比扎希更重要，正如马来西亚比巫统更重要。”
-
-扎哈鲁丁也指出，国阵部长宣布辞职时所采用的措辞有所不同，让人质疑他们是否认同党的立场。
-
-他说，尽管扎希指责首相安华企图削弱巫统领导层，但其他部长的措辞则相对温和。
-
-例如，辞去高等教育部长职务的赞比里感谢政府给予他在内阁服务的机会，辞去国防部长职务的莫哈末卡立则感谢国防部人员的付出。佐哈利则表明，他将继续担任部长，直至本届政府任期届满。
-
-扎哈鲁丁指出，党内领袖遵从党的决定，并不意味着他们认同有关决定。
-
-標籤：马国国阵退出团结政府、UMNO、巫统、政治分析员、国家利益
+標籤：罗马天主教教宗、教宗良十四世、乌克兰、卡萨、苏丹、战火
 
 
 ---
@@ -2594,6 +2578,54 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 
 ---
+### 林梅娇迎来63岁生日，黄暄婷安排酒店度假暖心庆生
+
+*2026-12-26 14:12｜陈祎婷*
+
+摘要：林梅娇12月24日迎来63岁生日，黄暄婷特地安排母女到Capella Singapore小度假庆生，刘怡伶和谢静仪也到场献唱生日歌。
+
+林梅娇发文感谢黄暄婷的用心安排，也感谢Cassia准备素食餐点，并分享雨中池畔时光，形容这是简单又珍贵的陪伴。
+
+多名艺人留言送祝福，田铭耀以“HBD LMJ”贺寿，却被许美珍一度看成粗话；两人随后用英文名缩写互动，为庆生添上笑点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_linmeijiao_chantalleng_2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+本地资深艺人林梅娇12月24日迎来63岁生日，女儿黄暄婷特地安排到新加坡嘉佩乐酒店（Capella Singapore）度假，为妈妈庆生。黄暄婷的好友刘怡伶及谢静仪也陪同庆生，献唱生日歌。多名艺人纷纷送上祝福，其中田铭耀的留言更意外引发笑料。
+
+黄暄婷早前受访表示 ，圣诞节不仅是与家人团聚的节日，更有一层特别意义，因为妈妈林梅娇的生日正好落在12月24日平安夜。
+
+黄暄婷在社交媒体分享庆生点滴，甜蜜写道：“妈妈，生日快乐！一趟特别的小度假。”
+
+寿星林梅娇也发文感谢大家送上的生日祝福，并特别感谢宝贝女儿悉心安排这场美好的庆生之旅，以及酒店中餐厅Cassia贴心准备的素食餐点。“我的心里充满喜悦与感恩，真的觉得自己很幸福，也被满满的爱包围。”
+
+她也不忘将祝福送给大家，祝愿众人身体健康、幸福平安，愿爱与喜悦常伴大家及挚爱左右。
+
+林梅娇也在IG限时动态分享泳池畔下着绵绵细雨的画面，感性写道：“完美的天气，微微细雨、轻柔微风，还有美好的宁静。没有什么比女儿陪伴在身边，一起享受这些简单的时光更珍贵。”
+
+林梅娇迎来生日，不少艺人好友也纷纷留言送上祝福，其中田铭耀的留言却意外闹出笑话。
+
+田铭耀以英文缩写留言“HBD Lmj”，并附上爱心表情符号，祝贺林梅娇生日快乐，没想到却让许美珍一时看错，以为他在爆粗口。
+
+许美珍幽默回应：“有那么一瞬间，我还以为你在骂粗话。好好拼写啦，JC！”
+
+“LMJ”是林梅娇英文名字的缩写，而许美珍也不忘以田铭耀英文名字Jeremy Chan的缩写“JC”回应，逗趣互动为生日祝福增添几分欢乐。
+
+標籤：黄暄婷、Chantalle Ng、Lin Mei Jiao、林梅娇
+
+
+---
 ### 港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症
 
 *2026-12-26 08:21｜vibes by 8world*
@@ -2614,7 +2646,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DXbrZtYsi&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯） 62岁香港艺人张达明2011年确诊第3期鼻咽癌，虽然成功抗癌，却因化疗副作用导致体内重金属铂含量一度超标63倍，留下四肢麻痹、肌肉萎缩等后遗症。
 
@@ -2630,7 +2662,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 经过漫长的电疗及化疗，张达明成功抗癌，却因化疗导致体内重金属铂含量一度超标63倍，引发严重中毒，造成神经系统受损及四肢长期麻痹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming_2.jpg%3Fitok%3DbYYS4nnc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming_2.jpg?w=1200&ssl=1&quality=75"></div>
 
 抗癌期间，不少圈中好友向张达明伸出援手。吴镇宇曾教他站桩及气功等，周润发更每天6.30am陪伴他慢跑锻炼。
 
@@ -2666,7 +2698,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_sbahle_mpisane_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_sbahle_mpisane_01.jpg%3Fitok%3Dv_qSFBMM&q=75"></div>
 
 （综合讯）33岁南非实境秀女星、知名时尚网红Sbahle Mpisane昨天（24日）惊传遇害，遗体在约翰尼斯堡一处非正式聚落附近被发现，警方初步确认她是遭利器刺杀身亡。由于案情疑点重重，警方已约谈一名关键关系人，并交由豪登省政治谋杀专案小组（PKTT）接手，实际犯案动机及经过仍待厘清。
 
@@ -2677,44 +2709,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 警方已针对一名与案件有关的关键关系人进行讯问，但截至今天尚未宣布逮捕任何人，犯案动机也仍不明。由于案件可能涉及更复杂的因素，调查已交由豪登省政治谋杀专案小组主导，并由鉴定人员及犯罪情报单位协助追查。
 
 標籤：Sbahle Mpisane
-
-
----
-### 王祖贤晒圣诞赏枫美拍，网赞风采不减！
-
-*2026-12-25 18:20｜vibes by 8world*
-
-泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
-
-失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
-
-Joey Wong shares Christmas maple-viewing snaps, fans say she's still as radiant as ever
-
-Joey Wong, 59, has kept a low profile for years after stepping away from showbiz and moving to Canada, but has recently returned to the public eye through social media and programme interviews.
-
-With Christmas here, Wong posted a 1-minute-33-second video and selfies on Xiaohongshu, writing “Merry Christmas, Happy New Year” as she sent festive wishes to fans.
-
-The video appeared to have been filmed by Lake Tahoe in California, where Wong was seen strolling along the streets, walking through maple woods and taking in the lake views. The overall visuals looked like scenes from a film.
-
-After the post surfaced, many netizens left Christmas greetings in the comments and praised Wong for looking as elegant as ever and being in great form.
-
-（综合讯）59岁“永远的小倩”王祖贤淡出演艺圈多年，移居加拿大，近来透过社媒平台和节目专访重返大众视野。今天（25日）适逢圣诞节，她在小红书分享一段1分33秒的视频，从漫步街头、穿梭枫林，到悠闲欣赏湖光山色，人美景也美，就像是在拍电影。
-
-王祖贤晒出圣诞自拍，视频开头就写道“Merry Christmas、Happy New Year”字样，祝大家圣诞快乐、新年快乐。她所在之处疑似现身美国加州太浩湖畔，只见她披着一头乌黑长发，身穿咖啡色宽松针织毛衣，坐在街边的石墩上，手中把玩着一片红色枫叶。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_02.jpg.jpg?w=1200&ssl=1&quality=75"></div>
-
-王祖贤将枫叶举到眼前端详，歪头甩甩长发，又把枫叶吹到空中，举手投足颇有昔日银幕上的风采。她还穿梭在山林间，被橘红色的枫叶和绿色针叶林包围，每一格画面都像电影剧照。
-
-標籤：王祖贤、Joey Wong
 
 
 ---
