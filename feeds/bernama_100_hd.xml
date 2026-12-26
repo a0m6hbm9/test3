@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://bernama.com/man/</id>
   <title>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</title>
-  <updated>2026-12-26T12:13:00+00:00</updated>
+  <updated>2026-12-26T12:48:00+00:00</updated>
   <author>
     <name>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</name>
   </author>
@@ -11,13 +11,52 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fbernama.com.ico</icon>
   <subtitle>馬新社中文網 BERNAMA（馬來西亞國家新聞社） 自動轉載 ─ 授權：版權屬馬來西亞國家新聞社（BERNAMA）所有</subtitle>
   <entry>
+    <id>https://bernama.com/man/news.php?id=2652065</id>
+    <title>军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患</title>
+    <updated>2026-12-26T12:48:00+00:00</updated>
+    <author>
+      <name>BERNAMA</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7?w=1200&ssl=1&quality=75"/>
+</p>
+<p>（哥打峇鲁26日马新社讯）大马武装部队总司令丹斯里马烈拉萨上将指出，武装部队及其他安全机构时时准备就绪，以协助吉兰丹人民应对东北季风期间可能发生的水灾。
+</p>
+<p>他说，尽管当前的天气尚未导致水位明显上涨，居民仍须时刻保持警惕，尤其是住在沿海及水灾风险区的居民。
+</p>
+<p>他在甘榜沙柏（Kampung Sabak）昌明领养村计划主持推介礼时说：“有些地区可能已很久没发生水灾，但这不意味着往后不会发生，因为我们过去也曾经历意料之外的大水灾。
+</p>
+<p>“全球气候正在变化，任何事都可能发生。因此，居民须时刻做好准备。”
+</p>
+<p>马烈拉萨指出，武装部队、大马民防部队、大马海事执法机构、大马皇家警察及消拯局随时准备联手展开水灾救援行动，尤其是在经常遭遇水灾的丹州。
+</p>
+<p>他说，多次应对水灾的经验，让丹州相关机构得以做好更充分的准备，以展开救援行动及援助居民。
+</p>
+<p>“武装部队及其他机构随时准备协助丹州人民应对水灾。”
+</p>
+<p>他说，各方在通常持续至2月底或3月初的雨季期间，须时刻保持戒备，同时确保各机构与州政府之间的协调工作顺利进行。
+</p>
+<p>回顾在格拉那（Kok Lanas）英雄村军营（Kem Desa Pahlawan）皇家马来军团第16营服役的经历，马烈拉萨指出，当年他负责的水灾救援范围涵盖巴西富地，当地在落实防洪工程前经常面对水位上涨的问题。
+</p>
+<p>他说，兰斗班让由于毗邻哥乐河，至今仍是水灾频发的地区之一。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac-medium?w=1200&ssl=1&quality=75"/>
+</p>]]></content>
+    <link href="https://bernama.com/man/news.php?id=2652065"/>
+    <summary>军方随时准备助丹州应对水灾·沿海及</summary>
+    <category term="军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患"/>
+    <category term="news malaysia"/>
+    <published>2026-12-26T12:48:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://bernama.com/man/news.php?id=2652054</id>
     <title>国行：银行体系稳健存款安全·民众可通过多种渠道办理交易</title>
     <updated>2026-12-26T12:13:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac?w=1200&ssl=1&quality=75"/>
 </p>
 <p>（吉隆坡26日马新社讯）国家银行强调，国内银行体系依然稳健，存放在各银行机构中的存款安全无虞。
 </p>
@@ -41,7 +80,9 @@
 </p>
 <p>国行也劝请民众通过其官方渠道、政府机构、金融机构或支付服务供应商获取最新及可靠资讯，并时刻提防任何诈骗企图。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fde32127477177d2825e3337175c6addc685e40b7112f8-medium&q=75"/>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2652054"/>
     <summary>国行：银行体系稳健存款安全·民众可</summary>
@@ -56,7 +97,7 @@
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F19322c714bee60d586778f41bcd646236b2e20e4e7788&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788?w=1200&ssl=1&quality=75"/>
 </p>
 <p>（浮罗交怡25日马新社讯）首相拿督斯里安华强调，鉴于昌明政府仍获得大部分国会议员的力挺，因此没有必要在现阶段解散国会。
 </p>
@@ -89,6 +130,10 @@
 <p>安华说，政府也给予国阵部长和副部长空间，以作出最终决定，并透露天然资源及环境永续部长拿督斯里亚瑟古律已表明将继续与政府同行。
 </p>
 <p>随着国阵30个国会议员撤回对团结政府的支持，昌明政府仍掌握126席，比112席的简单多数执政门槛多出14席。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2651880"/>
     <summary>仍获大部分议员支持·安华：没理由解</summary>
@@ -99,13 +144,13 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2651854</id>
     <title>内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册</title>
-    <updated>2026-12-25T15:22:00+00:00</updated>
+    <updated>2026-12-26T05:22:14.139498+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
     <content type="html"><![CDATA[<p>内政部元旦推外籍人士数码身份·MyNIIS
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b&q=75"/>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b?w=1200&ssl=1&quality=75"/>
 </p>
 <p>（布城25日马新社讯）内政部将从明年1月1日起推介外籍人士数码身份（FDID），为国家综合移民系统（MyNIISe）应用程序的非公民用户提供数码身份验证机制。
 </p>
@@ -128,43 +173,14 @@
 <p>该部指出，落实FDID体现该部持续致力善用数码科技加强国家边境安全，并为旅客提供更高效便捷的移民服务。
 </p>
 <p>欲知详情，可浏览移民局官网 www.imi.gov.my 。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2651854"/>
     <summary>内政部元旦推外籍人士数码身份·MyNIIS</summary>
     <category term="内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册"/>
     <category term="news malaysia"/>
     <published>2026-12-25T15:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bernama.com/man/news.php?id=2651834</id>
-    <title>巴基斯坦葬礼遇袭至少27死·安华敦促将涉案者绳之以法</title>
-    <updated>2026-12-25T14:29:00+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffee5befa2d0fd802ee4e7ade76e723906acb0afb106b9&q=75"/>
-</p>
-<p>（吉隆坡25日马新社讯）首相拿督斯里安华指出，马来西亚强烈谴责发生在巴基斯坦西北部一场葬礼的自杀式炸弹袭击事件，并敦促将涉案者绳之以法。
-</p>
-<p>他今日在面子书贴文说，人们聚集在一起悼念逝者、慰问家属，杀害他们毫无正当理由。
-</p>
-<p>“巴基斯坦开伯尔普什图赫瓦省发生自杀式炸弹袭击，夺走了前来参加葬礼祈祷仪式的吊唁者的生命，我对此深感悲痛。他们是前来悼念逝者，慰问生者。
-</p>
-<p>“大马以最强烈的措辞谴责这起恐怖行径。杀害正在祈祷的人毫无正当理由。”
-</p>
-<p>安华也向罹难者家属、巴基斯坦总理沙巴兹谢里夫及巴基斯坦人民致以最深切的哀悼，并祝愿伤者早日完全康复。
-</p>
-<p>他重申，在这悲痛时刻，大马与巴基斯坦同在。
-</p>
-<p>美联社引述警方及救援官员报道，巴基斯坦坎巴尔凯尔村周四一名当地居民的葬礼期间，发生自杀式炸弹袭击，造成至少27人死亡，另约20人受伤。
-</p>
-<p>美联社引述巴基斯坦紧急救援部门发言人比拉法伊兹报道，这是该国近年来伤亡最惨重的袭击事件之一。
-</p>]]></content>
-    <link href="https://bernama.com/man/news.php?id=2651834"/>
-    <summary>巴基斯坦葬礼遇袭至少27死·安华敦促</summary>
-    <category term="巴基斯坦葬礼遇袭至少27死·安华敦促将涉案者绳之以法"/>
-    <category term="news malaysia"/>
-    <published>2026-12-25T14:29:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2652058</id>
@@ -195,7 +211,11 @@
 </p>
 <p>“此外，乘客也可选择购买Rapid Kota一日通行证，全天无限次乘搭吉隆坡快捷通公共交通网络，让出行更加方便。”
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fde32127477177d2825e3337175c6addc685e40b7112f8-medium&q=75"/>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2652058"/>
     <summary>Rapid Kl跨年夜延长公交时间·部分巴士</summary>
@@ -232,7 +252,9 @@
 </p>
 <p>“其中一个例子是首相拿督斯里安华与缅甸总统（敏昂莱）会面，就是为了寻求解决方案，即使无法彻底解决这个问题，也能设法缓解，以便将缅甸难民遣返回国。”
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fde32127477177d2825e3337175c6addc685e40b7112f8-medium&q=75"/>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac-medium&q=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2652056"/>
     <summary>农业援助重才华与努力·末沙布：不看</summary>
@@ -270,6 +292,8 @@
 <p>参与的政府单位包括财政部、教育部、卫生部、内政部、工程部、投资、贸易及工业部、人力资源部，以及旅游、艺术及文化部。
 </p>
 <p>其他签署谅解备忘录的单位还包括数码部、科技创新部、外交部、青年及体育部、联邦直辖区局、法律事务组，以及沙巴及砂拉越事务组。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2652053"/>
     <summary>Mycc与政府部门联手打击围标集团·阿</summary>
@@ -309,6 +333,8 @@
 <p>至于抵触其他相关条文的罪行，违例者可被判罚款不少于路税费差额的5倍，或监禁最长5年，或两者兼施。
 </p>
 <p>他说，过去缺乏明确的法律条文而难以对付上述行为；但随着法律的修订，陆交局如今能够对这些违反相关规定的车主采取行动。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2652052"/>
     <summary>陆交局过去两年扣押4792豪车·三成车</summary>
@@ -371,6 +397,8 @@
 <p>“所以有人说，现在看来有很多案件被揭发。没错，因为警方、反贪会及各执法机构如今采取更严厉及强硬的行动。”
 </p>
 <p>安华指出，国家安全取决于能否专注经济发展、维护人民尤其是低收入群体的福祉，以及遏制资源流失。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2651923"/>
     <summary>安华：严打舞弊与滥权·遏制公帑流失</summary>
@@ -468,6 +496,8 @@
 <p>他说，大马放眼在2030年成为亚太区乃至全球航空连通性最高的航空枢纽，这是衡量我国航空业发展进度的指标之一，而吉隆坡国际机场则是这一航空网络的核心。
 </p>
 <p>“吉隆坡国际机场将始终是主要枢纽，同时我们也会继续吸引更多航空公司开通飞往槟城、浮罗交怡、古晋及亚庇的航线。这些都是我们一直重点关注的机场。”
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2651797"/>
     <summary>大马年底前料迎来17新航司·与各国网</summary>
@@ -503,6 +533,8 @@
 <p>同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 </p>
 <p>安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2650453"/>
     <summary>安华回顾2026年外交成果 · 大马在国际</summary>
@@ -548,6 +580,8 @@
 <p>本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 </p>
 <p>较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648887"/>
     <summary>7菲籍男子被控持械非法入境·待传通</summary>
@@ -601,6 +635,10 @@
 <p>调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
 </p>
 <p>苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2648068"/>
     <summary>印尼警方捣毁两大贩毒集团 · 大马男</summary>
@@ -698,6 +736,8 @@
 <p>“保诚希望鼓励年轻人及早建立理财基础，让他们更有信心地管理当下的财务，同时为自己和所爱的人逐步实现理想的未来。”
 </p>
 <p>本次嘉年华由保诚保险与砂拉越马来西亚大学（UNIMAS）联办，并获得瀚亚投资、国民信托基金公司（ASNB）、艾芬银行、砂拉越进步阵线（AZAM），及砂拉越经济发展机构（SEDC）的支持。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2639364"/>
     <summary>携手UNIMAS办青年理财嘉年华 · 保诚：</summary>
@@ -757,6 +797,10 @@
 <p>她说，该公司计划于2027年上半年在大马半岛开设20家零售店，并在东马开设5家；下半年也放眼相同的扩展目标。
 </p>
 <p>“凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2650608"/>
     <summary>特百惠委任唯一经销商续留大马市场</summary>
@@ -806,6 +850,10 @@
 <p>谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
 </p>
 <p>他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2650582"/>
     <summary>逾213亿令吉多缴税款已退还 · 允商家</summary>
@@ -855,6 +903,10 @@
 <p>他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
 </p>
 <p>政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2650376"/>
     <summary>石油收入占比降至15% · 财政逐步摆脱</summary>
@@ -912,6 +964,10 @@
 <p>该框架涵盖重新界定中小微企业，检讨沿用逾10年的中小微企业定义；保障现金流，避免企业受到款项拖欠和延迟付款问题影响，以及推动“人工智能赋能中小微企业”（AI for SMEs），协助企业运用AI技术降低成本和提高生产力。
 </p>
 <p>其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2650158"/>
     <summary>强化中小微企业生态系统·企合部扩大</summary>
@@ -951,6 +1007,10 @@
 <p>此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
 </p>
 <p>“在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649519"/>
     <summary>推槟城港口私人5G试点计划 · 张念群</summary>
@@ -986,6 +1046,10 @@
 <p>首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
 </p>
 <p>不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649178"/>
     <summary>安华：年拨10亿仍不足应付债务 · 联</summary>
@@ -1067,6 +1131,10 @@
 <p>安华昨日在联合记者会上说，应拉赫蒙邀请，他计划于明年初对塔吉克展开正式回访。
 </p>
 <p>这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2647118"/>
     <summary>拉赫蒙结束访问离马</summary>
@@ -1112,6 +1180,10 @@
 <p>他也指出，大马秉持基于稳定、互信和互相尊重的外交方针，与东西方国家保持建设性关系，有助于加强与美国和中国等经济体的国际经济关系。
 </p>
 <p>此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646783"/>
     <summary>安华：大马支持塔吉克提议·参与工业</summary>
@@ -1143,6 +1215,10 @@
 <p>他也呼吁两国善用拉赫蒙丰富的区域领导经验，造福国际社会更广泛范围。
 </p>
 <p>“让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646734"/>
     <summary>马塔加强穆斯林世界合作 · 安华：齐</summary>
@@ -1184,6 +1260,10 @@
 <p>另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
 </p>
 <p>出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2646732"/>
     <summary>安华应拉赫蒙邀请明年出访 · 成大马</summary>
@@ -1223,6 +1303,10 @@
 <p>此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
 </p>
 <p>SOURCE: HKC Corporation Limited
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2651468"/>
     <summary>HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT</summary>
@@ -1262,6 +1346,10 @@
 <p>SOURCE: Pacific Union Seychelles Limited
 </p>
 <p>DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2651254"/>
     <summary>PU Prime 荣获 2026 年 Myfxbook“最佳移动</summary>
@@ -1306,6 +1394,10 @@
 <p>此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
 </p>
 <p>SOURCE: YYForce Inc.
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2651186"/>
     <summary>YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为</summary>
@@ -1365,6 +1457,10 @@
 <p>投资者联系人 Kristen Kelleher investors@parabilismed.com
 </p>
 <p>SOURCE: Parabilis Medicines, Inc.
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649688"/>
     <summary>Parabilis Medicines 启动 Zolucatetide 治疗硬</summary>
@@ -1374,27 +1470,50 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2649675</id>
     <title>YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务</title>
-    <updated>2026-12-25T01:13:30.948348+00:00</updated>
-    <author>
-      <name>BERNAMA</name>
-    </author>
-    <content type="html"><![CDATA[<p>YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
-</p>
-<p>旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
+    <updated>2026-12-26T05:22:14.139498+00:00</updated>
+    <content type="html"><![CDATA[<p><strong>旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%</strong>
 </p>
 <p>新加坡, Dec 18 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，以下简称“YYForce”或“公司”) 是一家总部位于新加坡的 AI 赋能型一线劳动力、机器人及设施解决方案提供商。公司今日宣布，其于新加坡注册成立的子公司 FacadeVision AI Pte. Ltd. (以下简称“FacadeVision AI”) 已成功完成在新加坡的首个商业无人机清洗项目——为一处有地住宅物业清洗太阳能电池板。
 </p>
 <p>依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
 </p>
+<p><strong>现场效率与商业可扩展性</strong>
+</p>
 <p>在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
 </p>
 <p>当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 </p>
+<p><strong>新加坡建筑业与太阳能领域的广阔市场机遇</strong>
+</p>
 <p>FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
+</p>
+<p>*    <strong>强制性定期外立面检查 (PFI)：</strong>根据新加坡建设局 (BCA) 的 PFI 制度，楼龄超过 20 年且高度超过 13 米的建筑必须每七年接受一次强制性外立面检查，其中包括对建筑外立面进行 100% 目视检查；经认证的无人驾驶航空系统 (UAS) 获认可用于安全、高效的航拍数据采集。 *    <strong>高密度高层建筑存量：</strong>新加坡全岛拥有超过 10,000 栋组屋，以及数千座高层商业大厦、酒店、公寓和工业设施。如此密集的垂直城市环境，需要持续进行外墙清洗、重新粉刷前的准备工作及预防性维护。 *    <strong>屋顶太阳能快速扩张：</strong>新加坡已提前实现最初设定的 2 吉瓦峰值 (GWp) 太阳能目标，并将全国太阳能部署目标上调至 2030 年达到 3 GWp、2035 年达到 4 GWp，覆盖超过 5,300 栋配备太阳能设施的 HDB 组屋、商业建筑屋顶、工业园区及有地住宅。随着装机容量不断增长，定期清洗太阳能电池板对于保障资产发电收益变得愈发重要。据国际能源署 (International Energy Agency) 光伏发电系统项目统计，太阳能电池板上积聚的污垢与污染物预计会导致全球约 4% 至 7% 的太阳能发电损失。
+</p>
+<p><strong>相比传统绳索作业的关键运营优势</strong> *    <strong>提升作业安全并减轻疲劳：</strong>无人机作业大幅减少了技术人员在高处亲自作业、长时间悬空以及直接暴露于阳光下的需要。通过轮换多名持证无人机飞手，FacadeVision AI 能够在较长时间内保持高专注度与高产能，同时降低身体劳损。 *    <strong>降低锚点基建成本：</strong>建筑物若无合适的屋面锚点，在开展绳索作业前，通常需要实施成本高昂的钻孔、锚点安装工程，并且还要取得专业工程师 (PE) 认证背书。无人机清洗无需进行此类结构改造，只需配备合格人员、落实场地安全规范并取得新加坡民航局 (CAAS) 相应审批即可作业。 *    <strong>改善可达性并保护物业：</strong>由于无人机不会对屋顶结构施加物理重量，因此可安全清洗脆弱屋顶、玻璃雨棚及复杂建筑构件，同时降低结构或外立面受损风险，从而扩大清洗覆盖范围，使常规太阳能电池板维护更具可行性。
+</p>
+<p>可在此观看 FacadeVision AI 在另一项目中利用无人机清洗玻璃雨棚的短视频：<a href="https://www.globenewswire.com/Tracker?data=Bq0VtxZpZmChSrdFmleHFBVnPXxMrsxTwUUqLgzBijVaegL_2aqTZDSIjNmEA339mU73RVtavBsWSpOUyvyHsDkHDwHwSCQ96dOU_Dji9ZciKRHcdAhNx7YHLZGoFMuNXi5O5FIl-NVxfYNKlXiuSDCakmPZyQPP4E4VhCIqKEM=">https://www.youtube.com/shorts/HM1A65SFjUk</a>
+</p>
+<p>YYForce 董事长兼集团首席执行官 Mike Fu 表示：“_在新加坡完成首个无人机清洗项目，是将实用型机器人技术与 AI 引入日常设施管理的重要里程碑。凭借六年来积累的一线绳索作业经验，我们的团队清楚传统作业方式的短板所在。虽然传统绳索作业在专项整改和重型工程中仍不可或缺，但无人机技术为新加坡各地的业主提供了一种更安全、更快速、更具可扩展性的日常外立面和太阳能电池板维护解决方案。_”
+</p>
+<p>展望未来，FacadeVision AI 计划将符合 CAAS 规范的无人机清洗与检测服务拓展至新加坡的商业写字楼、酒店物业、工业设施、公共组屋社区及住宅开发项目。
+</p>
+<p><strong>关于 FacadeVision AI Pte. Ltd.</strong>
+</p>
+<p>FacadeVision AI Pte. Ltd. 是 YYForce Inc. 与 Integral Cleaning 在新加坡成立的合资企业，专注于提供无人机辅助及 AI 驱动的外立面检测、外墙清洗和太阳能电池板维护解决方案。
+</p>
+<p><strong>关于 YYForce Inc.</strong>
+</p>
+<p>YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+</p>
+<p>如需了解更多信息，请访问 <a href="https://www.globenewswire.com/Tracker?data=Bq0VtxZpZmChSrdFmleHFF-SEQ8TP3KWnGDYl6u3IvCoATDzmdTzqo5-r49J8C2jkxPh3jFlo4aryw3gcgqg9q8pb1vGiRfnBURjH0Wb5yA=">https://www.yyforce.ai</a>。
+</p>
+<p><strong>安全港声明</strong>
+</p>
+<p>本新闻稿包含经修订的《1933 年证券法》第 27A 条及经修订的《1934 年证券交易法》第 21E 条所界定的前瞻性陈述，包括大型项目预估节省时间、无人机清洗与检测的市场需求，以及 FacadeVision AI 在新加坡扩展服务的计划。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括取得并维持新加坡民航局及其他监管审批；天气与现场条件；无人机设备的性能、可靠性与安全性；与空中作业相关的责任及保险风险；对公司合资伙伴的依赖；客户接受度；竞争；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。大型项目的时间节省估算基于单一已完成项目及管理层假设，实际结果可能有所不同。公司网站、YouTube 频道或本新闻稿提及的任何视频中所包含或可通过其访问的信息，均不并入本新闻稿，亦不构成本新闻稿的一部分。除法律要求外，公司无义务更新前瞻性陈述。
+</p>
+<p><strong>投资者关系</strong>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649675"/>
-    <summary>YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无</summary>
-    <category term="news malaysia"/>
     <published>2026-12-18T17:53:00+00:00</published>
   </entry>
   <entry>
@@ -1458,6 +1577,10 @@
 <p>SOURCE: GTC Global Trade Capital Co. Limited
 </p>
 <p>DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649507"/>
     <summary>​GTCFX 在迪拜举行 Golden Falcon Awards 2026</summary>
@@ -1481,6 +1604,10 @@
 <p>面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 </p>
 <p>AWING 的生态体系由四大商业解决方案构成：
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649326"/>
     <summary>AWING 深耕越南十年后战略焕新，推出</summary>
@@ -1518,6 +1645,10 @@
 <p>布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
 </p>
 <p>SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1d78dc75ed0a8a67658566745b77530767dd402e267c7-medium?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2649087"/>
     <summary>国际关注度大幅攀升，昭示阿根廷新</summary>

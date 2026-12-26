@@ -1,26 +1,18 @@
-### 克宫：普京总统向特朗普总统致圣诞贺电
+### 俄外交部谈莫斯科对德国计划向基辅提供情报的反应
 
-*2026-12-26 07:15｜俄罗斯卫星通讯社*
+*2026-12-26 08:52｜俄罗斯卫星通讯社*
 
-LiveInternet counter /LiveInternet
+俄罗斯卫星通讯社莫斯科12月26日电 俄罗斯外交部第三欧洲司司长奥列格·佳普金在接受卫星通讯社采访时，就德国计划向基辅提供俄境内军事目标情报一事表示，俄罗斯在国家安全受到任何威胁时都将采取一切必要回应措施。
 
-俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯总统新闻秘书佩斯科夫对俄新社表示，俄罗斯总统普京向美国领导人特朗普致圣诞贺电。 2026年12月26日, 俄罗斯卫星通讯社
+佳普金说：“对我们而言，不可动摇的一点是：只要我国国家安全受到任何威胁，无论来自何方，都将采取一切必要的遏制和回应措施。”
 
-2026-12-26T07:15+0800
+关于俄德关系，佳普金指出，“在政府的积极‘努力’下，两国关系已跌至最低点”。
 
-佩斯科夫说：“是的，已就天主教圣诞节发去了贺电。” 此前，特朗普向美国民众致以圣诞祝福，祝愿美国和平与繁荣。
+他提醒说：“即使在‘冷战’最激烈的阶段，当时的德国政界人士与现在不同，仍能对与莫斯科的接触和联系保持务实、建设性的态度。”
 
-© Sputnik / Natalia Seliverstova
+此前德国媒体报道称，自2027年1月1日起，一项扩大德国对外情报和反间谍部门权限的新法律将生效，其中包括向基辅政权提供俄罗斯境内军事目标情报的可能性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A154%3A3094%3A1894_1920x0_80_0_0_7529bd1f7f8c553403ff422889ac9806.jpg&q=75"></div><p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯总统新闻秘书佩斯科夫对俄新社表示，俄罗斯总统普京向美国领导人特朗普致圣诞贺电。
-
-佩斯科夫说：“是的，已就天主教发去了贺电。”
-
-此前，特朗普向美国民众致以圣诞祝福，祝愿美国和平与繁荣。
-
-標籤：俄罗斯、普京、美国、圣诞节
+標籤：俄罗斯、德国、国家安全
 
 
 ---
@@ -120,21 +112,21 @@ GIUK缺口（即格陵兰岛—冰岛—英国线）位于北大西洋，连接�
 
 
 ---
-### 摩尔多瓦外长：退出独联体的决定不可逆转
+### 流失美国80年，子弹库战国帛书《四时令》回归中国
 
-*2026-12-26 02:12｜俄罗斯卫星通讯社*
+*2026-12-26 10:38｜俄罗斯卫星通讯社*
 
-摩尔多瓦副总理兼外长米哈伊·波普绍伊表示，摩尔多瓦退出独联体的决定已成定局，不可逆转。
+根据央视新闻消息，国家文物局12月26日在北京举行新闻发布会。发布会上介绍，流失美国80年的子弹库战国帛书第一卷《四时令》已于11月11日安全运抵北京。至此，子弹库帛书三卷全部回归，国宝终得合璧。
 
-波普绍伊在接受摩尔多瓦国家通讯社采访时表示：“我们已经明确宣布，摩尔多瓦将退出独联体。按照国际法的规定，目前只需等待相关期限届满，但退出的决定已无法更改。这一点十分明确。”
+“子弹库帛书”分三卷，字数超过900字，是发现的首个典籍意义上的古书，对于中国古文字、古文献研究以及中国学术史、思想史研究都是不可忽视的源头，价值巨大、无可替代。
 
-波普绍伊今年3月曾表示，摩尔多瓦希望在退出独联体后，继续留在独联体自由贸易区，并保留与独联体签署的部分经济协议。据他介绍，摩尔多瓦将于2027年4月8日正式退出独联体。
+1942年，帛书在长沙子弹库一座楚墓中被盗掘出土，因此称为“子弹库帛书”，它是目前已知唯一的战国帛书，也是迄今发现的中国最早的帛书。被盗掘出土后几经辗转，于1946年非法流失美国。
 
-摩尔多瓦反对派认为，该国领导层推行的退出独联体政策有悖于国家利益，也不同绝大民众的意愿相符合。
+此前，子弹库帛书第二卷《五行令》、第三卷《攻守占》已于2025年5月回归中国。
 
-摩尔多瓦总统玛雅·桑杜于4月8日签署总统令，废止与独联体各国签署的有关成立独联体的协议。截至目前，摩尔多瓦与独联体签署的283项协议中，已有76项被废止，另有60项正在履行废止程序。
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/05/1074496936_0:31:1080:463_1920x0_80_0_0_f544b50977b89756213de46687b43681.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中国3件被盗文物从法国成功追回 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
 
-標籤：摩尔多瓦、独联体、退出、决定
+標籤：中国、文物、美国
 
 
 ---
@@ -914,37 +906,29 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 莫斯科挫败针对一名俄军高级军官的恐怖袭击图谋
+### 克宫：普京总统向特朗普总统致圣诞贺电
 
-*2026-12-25 14:16｜更新：2026-12-25 14:59｜俄罗斯卫星通讯社*
+*2026-12-26 07:15｜俄罗斯卫星通讯社*
 
 LiveInternet counter /LiveInternet
 
-俄罗斯联邦安全局通报称，莫斯科一起由乌克兰安全局策划、针对俄军高级军官的恐怖袭击已被成功阻止。 2026年12月25日, 俄罗斯卫星通讯社
+俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯总统新闻秘书佩斯科夫对俄新社表示，俄罗斯总统普京向美国领导人特朗普致圣诞贺电。 2026年12月26日, 俄罗斯卫星通讯社
 
-2026-12-25T14:16+0800
+2026-12-26T07:15+0800
 
-2026-12-25T14:59+0800
+佩斯科夫说：“是的，已就天主教圣诞节发去了贺电。” 此前，特朗普向美国民众致以圣诞祝福，祝愿美国和平与繁荣。
 
-俄联邦安全局表示，用于实施恐怖袭击的简易爆炸装置被伪装成便携式充电站。通报指出，两名乌克兰安全局特工因涉嫌策划莫斯科恐袭被拘捕，两人分别是彼尔姆和圣彼得堡居民。该局称，袭击者原计划在这名军人位于莫斯科的住所附近引爆一辆装有炸药的汽车。这辆车从彼尔姆开来，原本计划从乌克兰境内远程引爆。
+© Sputnik / Natalia Seliverstova
 
-恐怖袭击, 乌克兰, 俄罗斯, 俄罗斯联邦安全局
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0c%2F1069760318_0%3A154%3A3094%3A1894_1920x0_80_0_0_891baf9ed35b4312d6f176c42cda6751.jpg.webp&q=75"></div><p align="center"><em>克宫：普京总统向特朗普总统致圣诞贺电 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
-© Sputnik / Dmitry Makeev
+俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯总统新闻秘书佩斯科夫对俄新社表示，俄罗斯总统普京向美国领导人特朗普致圣诞贺电。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F08%2F1c%2F1061213277_0%3A42%3A1350%3A801_1920x0_80_0_0_d6b57a07c90dca396e6e2f242ca14f84.jpg&q=75"></div><p align="center"><em>莫斯科挫败针对一名俄军高级军官的恐怖袭击图谋 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+佩斯科夫说：“是的，已就天主教发去了贺电。”
 
-俄罗斯联邦安全局通报称，莫斯科一起由乌克兰安全局策划、针对俄军高级军官的恐怖袭击已被成功阻止。
+此前，特朗普向美国民众致以圣诞祝福，祝愿美国和平与繁荣。
 
-俄联邦安全局表示，用于实施恐怖袭击的简易爆炸装置被伪装成便携式充电站。
-
-通报指出，两名乌克兰安全局特工因涉嫌策划莫斯科恐袭被拘捕，两人分别是彼尔姆和圣彼得堡居民。
-
-该局称，袭击者原计划在这名军人位于的住所附近引爆一辆装有炸药的汽车。
-
-这辆车从彼尔姆开来，原本计划从乌克兰境内远程引爆。
-
-標籤：恐怖袭击、乌克兰、俄罗斯、俄罗斯联邦安全局
+標籤：俄罗斯、普京、美国、圣诞节
 
 
 ---
@@ -1178,24 +1162,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 流失美国80年，子弹库战国帛书《四时令》回归中国
-
-*2026-12-26 10:38｜俄罗斯卫星通讯社*
-
-根据央视新闻消息，国家文物局12月26日在北京举行新闻发布会。发布会上介绍，流失美国80年的子弹库战国帛书第一卷《四时令》已于11月11日安全运抵北京。至此，子弹库帛书三卷全部回归，国宝终得合璧。
-
-“子弹库帛书”分三卷，字数超过900字，是发现的首个典籍意义上的古书，对于中国古文字、古文献研究以及中国学术史、思想史研究都是不可忽视的源头，价值巨大、无可替代。
-
-1942年，帛书在长沙子弹库一座楚墓中被盗掘出土，因此称为“子弹库帛书”，它是目前已知唯一的战国帛书，也是迄今发现的中国最早的帛书。被盗掘出土后几经辗转，于1946年非法流失美国。
-
-此前，子弹库帛书第二卷《五行令》、第三卷《攻守占》已于2025年5月回归中国。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F05%2F1074496936_0%3A31%3A1080%3A463_1920x0_80_0_0_f544b50977b89756213de46687b43681.jpg.webp&q=75"></div><p align="center"><em>中国3件被盗文物从法国成功追回 - 俄罗斯卫星通讯社, 1920, 05.12.2026</em></p>
-
-標籤：中国、文物、美国
-
-
----
 ### 俄外交部阐述世界人工智能合作组织与美国硅和平联盟之间的区别
 
 *2026-12-25 19:14｜俄罗斯卫星通讯社*
@@ -1344,7 +1310,7 @@ NBC电视台25日报道，美国总统特朗普表示，尽管对法案可能带
 
 2月28日，美国和以色列开始对伊朗境内目标发动打击，伊朗方面随后进行了反击。尽管战事暂时平息，但各方仍未能就冲突达成最终解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F03%2F1066247381_0%3A273%3A3640%3A1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:273:3640:1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：国际、中东、中国、沙特
 
@@ -1400,7 +1366,7 @@ LiveInternet counter /LiveInternet
 
 报道称，12月24日22时27分，中国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。遥感五十一号01-03星主要用于科学试验、电磁环境探测等领域。这次任务是长征系列运载火箭的第689次飞行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F19%2F1074812905_0%3A0%3A2275%3A1279_1920x0_80_0_0_6365ba4c34078ce2fba71ef095dbf23b.jpg&q=75"></div><p align="center"><em>中国成功发射遥感五十一号01-03星 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/19/1074812905_0:0:2275:1279_1920x0_80_0_0_6365ba4c34078ce2fba71ef095dbf23b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国成功发射遥感五十一号01-03星 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 据央视新闻报道，12月24日，中国在西昌卫星发射中心成功发射遥感五十一号01-03星。
 
@@ -1448,24 +1414,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 俄外交部谈莫斯科对德国计划向基辅提供情报的反应
-
-*2026-12-26 08:52｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月26日电 俄罗斯外交部第三欧洲司司长奥列格·佳普金在接受卫星通讯社采访时，就德国计划向基辅提供俄境内军事目标情报一事表示，俄罗斯在国家安全受到任何威胁时都将采取一切必要回应措施。
-
-佳普金说：“对我们而言，不可动摇的一点是：只要我国国家安全受到任何威胁，无论来自何方，都将采取一切必要的遏制和回应措施。”
-
-关于俄德关系，佳普金指出，“在政府的积极‘努力’下，两国关系已跌至最低点”。
-
-他提醒说：“即使在‘冷战’最激烈的阶段，当时的德国政界人士与现在不同，仍能对与莫斯科的接触和联系保持务实、建设性的态度。”
-
-此前德国媒体报道称，自2027年1月1日起，一项扩大德国对外情报和反间谍部门权限的新法律将生效，其中包括向基辅政权提供俄罗斯境内军事目标情报的可能性。
-
-標籤：俄罗斯、德国、国家安全
-
-
----
 ### 伊朗央行：俄罗斯和伊朗已完成两国支付系统整合的最后阶段
 
 *2026-12-25 22:13｜俄罗斯卫星通讯社*
@@ -1478,7 +1426,7 @@ LiveInternet counter /LiveInternet
 
 帕什姆奇进一步表示，为实现这一功能，用户需要在智能手机上安装支持NFC功能的银行应用程序，将银行卡信息添加到应用程序中，之后便可在俄罗斯商店进行支付。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441039_0%3A56%3A2000%3A1181_1920x0_80_0_0_338e75a8d43c3e96ea925189c911b653.jpg.webp&q=75"></div><p align="center"><em>伊朗央行：俄罗斯和伊朗已完成两国支付系统整合的最后阶段 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/02/1040441039_0:56:2000:1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗央行：俄罗斯和伊朗已完成两国支付系统整合的最后阶段 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 伊朗央行副行长马苏德·帕什姆奇表示，俄罗斯支付系统“MIR”与伊朗支付系统Shetab整合工作的最后阶段已经完成，现在，伊朗公民可使用伊朗银行卡在俄罗斯商店消费。
 
@@ -1568,7 +1516,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Kirill Zykov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0a%2F12%2F1073669667_0%3A42%3A1024%3A618_1920x0_80_0_0_849e6710b45df124ee53dfadb82dd48f.jpg&q=75"></div><p align="center"><em>俄副总理：过去三年俄罗斯经济增长10% - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/12/1073669667_0:42:1024:618_1920x0_80_0_0_bfb5b01ace2c64c9f0f184bb082e1bad.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄副总理：过去三年俄罗斯经济增长10% - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯副总理诺瓦克表示，过去三年，俄罗斯经济增长了10%，保持着稳定。
 
@@ -1640,7 +1588,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ilya Timin
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F1c%2F1072519784_0%3A91%3A3319%3A1958_1920x0_80_0_0_4bd6a8298028edccb4e34ba8ff4f1c16.jpg.webp&q=75"></div><p align="center"><em>克宫：北极应成为合作地区 俄方愿与美国及其他国家开展合作 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/1c/1072519784_0:91:3319:1958_1920x0_80_0_0_f5e8412530a4b69684f8c3baea2aedab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：北极应成为合作地区 俄方愿与美国及其他国家开展合作 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯总统新闻秘书佩斯科夫表示，北极应成为合作而非对抗的地区，莫斯科对与美国及其他国家开展合作持开放态度。
 
@@ -1702,7 +1650,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯国防部此前宣布，新年和圣诞节期间，在特别军事行动区整个战斗接触线以及全境实施停火。自莫斯科时间12月24日零时1分至12月26日零时1分天主教圣诞节期间、12月31日零时1分至2027年1月2日零时1分新年期间、2027年1月6日零时1分至1月8日零时1分东正教圣诞节期间实施停火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102908%2F06%2F1029080623_0%3A605%3A7360%3A3549_1920x0_80_0_0_f0695c255edb38a80b6c4af7f0210a2b.jpg&q=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102908/06/1029080623_0:605:7360:3549_1920x0_80_0_0_f0695c255edb38a80b6c4af7f0210a2b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：俄罗斯、乌克兰、乌克兰冲突、国际
 
@@ -1722,7 +1670,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Vasily Batanov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101904%2F22%2F1019042229_0%3A62%3A1201%3A737_1920x0_80_0_0_14c4d07cb97d7e0183edcacd7004bdf2.jpg&q=75"></div><p align="center"><em>俄国防部：乌军12月19日至23日在特别军事行动中损失约6105名军人 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101904/22/1019042229_0:62:1201:737_1920x0_80_0_0_14c4d07cb97d7e0183edcacd7004bdf2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：乌军12月19日至23日在特别军事行动中损失约6105名军人 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 据俄罗斯国防部发布的战报，12月19日至23日，乌军在特别军事行动中损失约6105名军人。
 
@@ -1746,7 +1694,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ramil Sitdikov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F06%2F17%2F1033945142_0%3A0%3A1000%3A563_1920x0_80_0_0_e549d18ce5a207925950455af479fadb.jpg&q=75"></div><p align="center"><em>俄国防部：俄军12月19-23日击中14艘向乌克兰运送军用物资的干货船 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/06/17/1033945142_0:0:1000:563_1920x0_80_0_0_f73f8811b7948821cdf860cbc39ad9eb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军12月19-23日击中14艘向乌克兰运送军用物资的干货船 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 据俄罗斯国防部消息，12月19日至23日，俄军击中14艘向乌克兰运送武器、军用设备和两用物资的干货船。
 
@@ -1754,7 +1702,7 @@ LiveInternet counter /LiveInternet
 
 俄国防部战报显示：“停火生效前，12月19日至23日，俄罗斯武装力量击中14艘向运送武器、军用设备和两用物资的干货船。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F03%2F0e%2F1057689675_0%3A410%3A3072%3A1639_1920x0_80_0_0_596c98f596060721d6b81e280b64a6c4.jpg&q=75"></div><p align="center"><em>圣诞停火期间顿涅茨克记录到乌军两次袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/03/0e/1057689675_0:410:3072:1639_1920x0_80_0_0_a85229a7ed729afe2b8b15da8ffe35d7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞停火期间顿涅茨克记录到乌军两次袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 標籤：俄罗斯、乌克兰、乌克兰冲突、国际
 
@@ -1838,7 +1786,7 @@ LiveInternet counter /LiveInternet
 
 《雷雨》是曹禺的代表作，也是中国现代话剧走向成熟的里程碑作品，问世九十余年来长演不衰，深深扎根在中国戏剧舞台。这部经典作品很早就进入俄罗斯公众视野，1958年，《雷雨》首次在苏联舞台公演，反响热烈；1960年收录《雷雨》的俄文版《曹禺戏剧集》正式出版，此后该剧多次在俄罗斯展演，持续获得当地观众认可，成为中俄戏剧交流的重要符号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F0a%2F1068812366_0%3A410%3A3072%3A1639_1920x0_80_0_0_b1d588c2cf93a493b02edec2a37e5005.jpg&q=75"></div><p align="center"><em>中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求 - 俄罗斯卫星通讯社, 1920, 19.02.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0c/0a/1068812366_0:410:3072:1639_1920x0_80_0_0_b1d588c2cf93a493b02edec2a37e5005.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求 - 俄罗斯卫星通讯社, 1920, 19.02.2026</em></p>
 
 中国文字著作权协会：俄罗斯图书市场对中国文学有强劲的需求
 
@@ -1958,7 +1906,7 @@ LiveInternet counter /LiveInternet
 
 中国考察队成员感谢俄罗斯考察人员及时给予帮助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F09%2F1072697172_0%3A185%3A2275%3A1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg&q=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/08/09/1072697172_0:185:2275:1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
 
 標籤：俄罗斯、中国、俄中关系、国际关系、南极
 
@@ -2032,7 +1980,7 @@ LiveInternet counter /LiveInternet
 
 与上月相比，进口量也呈现积极增长势头，增长了15%。 11月，俄罗斯跻身中国土豆进口国前五名。泰国是最大的进口国，进口额达1070万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F03%2F1038641865_0%3A160%3A3073%3A1888_1920x0_80_0_0_aa6fe77a7bdef1dc15fbaa80c7b0ca6f.jpg&q=75"></div><p align="center"><em>11月俄罗斯从中国进口的土豆增长四分之一 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/03/1038641865_0:160:3073:1888_1920x0_80_0_0_aa6fe77a7bdef1dc15fbaa80c7b0ca6f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯从中国进口的土豆增长四分之一 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月俄罗斯从中国进口的土豆同比增长四分之一，达到120万美元。
 
@@ -2058,7 +2006,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Ng Han Guan
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F04%2F1074476581_0%3A0%3A2501%3A1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg&q=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/04/1074476581_0:0:2501:1407_1920x0_80_0_0_072245390880bc84e80fe8b4c8a46342.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯连续第四个月减少中国啤酒进口 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月20日电 据卫星通讯社援引中国海关数据报道， 11月份俄罗斯继续减少中国啤酒进口，进口额较10月份下降25%，至403万美元。
 
@@ -2066,7 +2014,7 @@ LiveInternet counter /LiveInternet
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：俄罗斯、俄中关系、俄中贸易
 
@@ -2110,7 +2058,7 @@ The World Bank Group headquarters building in Washington, D.C
 
 乌总理：乌克兰已收到世界银行提供的超14亿美元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102978%2F45%2F1029784573_0%3A313%3A2529%3A1736_1920x0_80_0_0_275610dd864374d803110aa154d1977e.jpg.webp&q=75"></div><p align="center"><em>乌总理：乌克兰已收到世界银行提供的超14亿美元 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102978/45/1029784573_0:313:2529:1736_1920x0_80_0_0_2e54b87ccddb1ccf254372c126d26616.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌总理：乌克兰已收到世界银行提供的超14亿美元 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 乌克兰总理谢尔盖·科列茨基12月25日表示，乌克兰已收到世界银行提供的超过14亿美元资金。
 
@@ -2134,7 +2082,7 @@ LiveInternet counter /LiveInternet
 
 © AP Photo / Kamran Jebreili
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F09%2F1070688186_0%3A0%3A2706%3A1523_1920x0_80_0_0_59a5ea3d5e237843c46b3ce629471716.jpg&q=75"></div><p align="center"><em>英国海上贸易行动办公室表示一艘油轮在沙特阿拉伯东北海岸被不明炮弹袭击 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/09/1070688186_0:0:2706:1523_1920x0_80_0_0_59a5ea3d5e237843c46b3ce629471716.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英国海上贸易行动办公室表示一艘油轮在沙特阿拉伯东北海岸被不明炮弹袭击 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 英国海上贸易行动办公室表示，一艘油轮在沙特阿拉伯东北海岸附近被不明炮弹袭击。
 
@@ -2190,7 +2138,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Mikhail Voskresenskiy
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F01%2F0c%2F1056300504_0%3A39%3A1178%3A701_1920x0_80_0_0_881669f081526d6febe132600fab6a38.png&q=75"></div><p align="center"><em>也门媒体：太阳能电站遭到沙特袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/01/0c/1056300504_0:39:1178:701_1920x0_80_0_0_881669f081526d6febe132600fab6a38.png?w=800&ssl=1&quality=75"></div><p align="center"><em>也门媒体：太阳能电站遭到沙特袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社多哈12月25日电 也门Al Masirah电视台记者报道，也门西部荷台达省最大的太阳能电站遭到沙特空军的袭击。
 
@@ -2198,7 +2146,7 @@ LiveInternet counter /LiveInternet
 
 此外，据初步消息，空袭了有外国船只进出的荷台达省拉斯伊萨港，造成2人死亡、另有10人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F03%2F1066247381_0%3A273%3A3640%3A1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:273:3640:1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：也门、沙特、国际、太阳能电站
 

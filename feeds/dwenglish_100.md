@@ -1,3 +1,13 @@
+### India News: 8 killed in explosion at illegal Meghalaya coal mine
+
+*2026-12-26 04:56*
+
+An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.
+
+標籤：News
+
+
+---
 ### Ecuador floods and landslides kill at least 17
 
 *2026-12-26 03:09*
@@ -185,16 +195,6 @@ A month after a Pakistani minister visited New Delhi, India and Pakistan are aga
 Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.
 
 標籤：World
-
-
----
-### Pakistan: Suicide bombing at funeral kills at least 27 people
-
-*2026-12-24 12:52*
-
-A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.
-
-標籤：News
 
 
 ---

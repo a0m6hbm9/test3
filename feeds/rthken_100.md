@@ -1,3 +1,27 @@
+### Firms urged to innovate amid wary consumer spending
+
+*2026-12-26 13:08*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882897_1_20261226122406.jpg&q=75"></div>
+
+Wingco Lo says he hopes the Chinese Manufacturers' Association will work further with the business sector to promote innovation and development. File photo: RTHK
+
+Hong Kong businesses must keep innovating as consumers remain cautious, a senior representative of the business sector said, calling for higher funding for small and medium-sized enterprises (SMEs) as government finances stabilise. Speaking on a local television programme on Saturday, Wingco Lo, president of the Chinese Manufacturers' Association of Hong Kong, said the market had been lively recently but that people in the city remain cautious about spending. "Indeed, per-capita consumption has fallen, and people are spending more cautiously," Lo said. "Businesses need to innovate or change their operating models. "Whether in products or services, quality must improve, and there must be more innovative elements. More effort must be put into the consumption experience." Lo said the association is gathering views from its members as the government is consulting the public and stakeholders for the upcoming budget in February. SMEs, he stressed, need to upgrade and transform, digitalise, apply artificial intelligence and develop emerging markets. "The Dedicated Fund on Branding, Upgrading and Domestic Sales is very important because it enables SMEs to conduct marketing and develop emerging markets," Lo said of the government funding scheme to help non-listed companies. "As the government’s finances gradually stabilise and the deficit is reduced in future fiscal years, I hope the government will review these funding schemes and raise the funding amounts again." With his term as association president coming to an end this year, Lo said he hopes the association would build on its past achievements and carry forward its work with the business sector to promote innovation and development.
+
+
+---
+### HK holidaymakers defy heavy snow in Japan
+
+*2026-12-26 13:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882896_1_20261226113749.jpg&q=75"></div>
+
+One Hongkonger says heavy snowfall reduced visibility at her resort, forcing some uphill ski-lift services to be suspended. Photo courtesy of Vivian
+
+Hong Kong holidaymakers in Japan are continuing with their itineraries despite heavy snow. The Japan Meteorological Agency warns that the strongest cold wave of the winter is moving south and will bring heavy snow to northern and western regions along the Sea of Japan coast. Footage from Japan’s public broadcaster NHK shows early-morning snow falling in Sapporo, with heavy snow covering the roads and vehicles moving slowly. A Hong Kong resident, Vivian, who is visiting Otaru, said about 60 centimetres of snow had accumulated by the time she woke up. Driving to a ski resort this morning, she slowed to 20 kilometres per hour but still skidded and ploughed into a snow mound at one point. "While I was driving to the ski resort, I passed by numerous traffic accidents along the way," Vivian said. "As for myself, I was already driving really slow because the snow is thick and my visibility was low, but I still hit a snow pile. "Luckily, it wasn't too deep so I was able to drive back out. However, it did take double the time that it usually takes me to reach the resort." Vivian said heavy snow also reduced visibility at the resort, forcing some uphill ski-lift services to be suspended. Yuen Chun-ning of Hong Kong travel agency WWPKG said about 20 tour groups, comprising several hundred people, are currently spread across Hokkaido. He said the groups’ itineraries had not been affected by the snowfall and no sightseeing stops needed to be cancelled, although tour coaches would have to travel more slowly and safely. Steve Huen, chairman and executive director of EGL Tours, said 15 of the agency’s tour groups are in Hokkaido and their itineraries had also not been affected by the snowstorm.
+
+
+---
 ### High praise as Kim holds grand opening for ski resort
 
 *2026-12-26 11:28*
@@ -1203,25 +1227,3 @@ Gadi Eisenkot, who leads the centre-right Yashar party, says he expects the meet
 Jamie Clarke reports
 
 US President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for the first time on Tuesday. Eisenkot, who took office on December 10, is looking to get on solid footing with Trump during the sit-down at the president's Mar-a-Lago residence. The US leader had endorsed former prime minister Benjamin Netanyahu in Israel's October election but has said he's on the “same wavelength” with Eisenkot when it comes to their approach to Iran. Eisenkot, who leads the centre-right Yashar party, said he expected Tuesday's meeting to be short and focused. “We will discuss aspects of Israel’s national security, regional relations, and the significance of joint action by the United States and Israel in order to advance our shared interests and strengthen the security of the State of Israel,” Eisenkot said before boarding the plane for Florida. The prime minister has signalled a less hard-line tone than Netanyahu, a longtime ally of Trump who nevertheless at times frustrated the Republican president. Still, Trump plans to use the moment to get a better understanding of Eisenkot's vision – particularly on preventing Iran from obtaining a nuclear weapon – and to gauge the new Israeli government's willingness to accept Trump’s 20-point peace plan for Gaza, according to a White House official familiar with the administration's planning for the meeting. Netanyahu had delayed for months decisions on establishing a new governance mechanism in Gaza. Trump will also look to press Eisenkot on how he'll follow through on campaign promises to stabilise the Israeli-occupied West Bank, which has been on edge due to surging Israeli settler violence targeting Palestinians, said the White House official, who was not authorised to comment publicly and spoke on the condition of anonymity. “I think the optics will be good,” said David Schenker, a senior State Department official during Trump’s first term who is now with the Washington Institute for Near East Policy. “Trump is looking for a strong working relationship with Eisenkot and vice versa.” (AP)
-
-
----
-### Sixth man jailed for sex assault in Pelicot-like case
-
-*2026-12-22 20:47*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882494_1_20261222203006.jpg&q=75"></div>
-
-People carry placards to support Joanne Young outside Winchester Crown Court ahead of the sentencing of her ex-husband Philip Young. Photo: Reuters
-
-A judge on Tuesday sentenced the final defendant in the landmark trial of men who raped or sexually assaulted a British woman, Joanne Young, while she was drugged, to eight years in prison. The British woman's husband, Philip Young, received a life term on Monday after pleading guilty to sedating her and advertising online for men to have unprotected sex with her while she was unconscious as well as other offences. He will have to spend at least 24 years in prison. The case featured on the front pages of almost all British newspapers on Tuesday after Joanne Young voluntarily relinquished her right to anonymity to expose the horrors of her case, similar to that of France's Gisèle Pelicot. She was hailed as a "hero of our times" by judge Pushpinder Saini, who condemned the "utter depravity" of her husband's actions. On Tuesday morning the judge sentenced Mohammed Hassan, a 38-year-old Amazon warehouse manager, for one offence of sexual assault by touching, at Winchester Crown Court in southwestern England. Hassan chose not to give evidence at the trial and gave a "no comment" statement to police. The judge said in sentencing remarks aired on a live video feed that from messages exchanged, "I infer that you said yes to unprotected sex" with the victim. Four other men who responded to Young's advertisements and raped or sexually assaulted her received sentences on Monday of between nine and 14 years. There was no evidence the five men expected a non-consensual encounter, but when they entered the bedroom, it would have been obvious that the victim was unable to consent and they went ahead regardless, the judge told them. The incident involving Hassan in February 2023 was the first time that Joanne Young woke up and found out her husband had been bringing other men to have sex with her. She recalled during her cross-examination she woke up to find "two people" in her bedroom while she was blindfolded and restrained, believing one of them to be her husband. "One was touching my wrist and the other giving me oral sex," said Young. The next morning, her husband was apologetic and said he had been looking on "forums" and had "invited someone around the house to watch us have sex", the mother-of-three told police. Hassan was the only defendant not shown in a video recording of offending made by Philip Young. Wiltshire Police said the investigation was ongoing to identify another suspect partly seen in a video. (AFP)
-
-
----
-### Evening News on TV32 - Dec 22
-
-*2026-12-22 20:31*
-
-Evening News on TV32 - Dec 22
-
-- A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope. - Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice. - China warns of countermeasures if the US restricts the export of semi-conductor chips.

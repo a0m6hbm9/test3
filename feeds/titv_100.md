@@ -36,11 +36,11 @@
 ---
 ### 北市原民會主委 Bakan Pawan確定留任
 
-*2026-12-26 04:08｜更新：2026-12-26 04:29｜黃聖逸/數位編輯*
+*2026-12-26 04:08｜更新：2026-12-26 05:00｜黃聖逸/數位編輯*
 
 都市原住民族人口增加，族人在生活保障、文化傳承及就業發展上的需求也跟著改變。台北市原民會主委巴干．巴萬在蔣萬安第二任期獲得留任，除了延續現有政策，也提出新任期施政方向，從福利服務、族語傳承到平埔族群權益保障，都將是接下來的工作重點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%8C%97%E5%B8%82%E5%8E%9F%E6%B0%91%E6%9C%83%E4%B8%BB%E5%A7%94-Bakan-Pawan%E7%A2%BA%E5%AE%9A%E7%95%99%E4%BB%BB.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HGz7XBoHMOY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
 
 站在台北市長蔣萬安身後，與市府團隊合影，台北市原民會主委巴干．巴萬確定續任，這也是主委自民國108年接任以來，再次獲得市府肯定。
 

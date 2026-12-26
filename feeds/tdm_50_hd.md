@@ -98,25 +98,67 @@
 
 
 ---
+### 黃少澤：以良政善治賦能特區高質量發展
+
+*2026-12-26 12:57｜澳廣視 TDM（澳門廣播電視）*
+
+行政法務司司長黃少澤於昨日出版的《新安全》雜誌澳門專刊，發表題為“以良政善治賦能澳門特區高水平安全與高質量發展”的署名文章。
+
+行政法務司司長黃少澤在文章中表示，回歸以來的27年發展歷程，深刻體會到行政法務工作取得的各項成效，離不開幾項原則的把握與堅守。必須始終堅守“一國”之本，善用“兩制”之利；必須統籌高水平安全與高質量發展；必須堅持以民為本，推動良政善治；必須主動融入和服務國家發展大局，勇於開拓創新。當前，澳門正處於落實第三個五年規劃的關鍵時期，行政法務範疇在中央的大力支持和行政長官的堅強領導下，以改革創新為根本動力，全面提升施政水平。
+
+
+---
+### 普京: 確保經濟穩定是俄政府今年主要成績
+
+*2026-12-26 12:55｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf0d74ab2ff05c9bcd724247e61bd0ee.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 俄羅斯總統普京表示，今年(2026年)以來，俄羅斯聯邦和地方政府經受住很多挑戰和考驗，取得的最主要成績是確保俄羅斯經濟穩定。
+
+普京當地週五(25日)會見政府各部門負責人。他指出，2026年俄羅斯貨幣信貸政策和財政狀況保持穩定，截至年底，預算赤字預計為國內生產總值的 2.7%，低於早前預期目標。普京強調，俄羅斯未來經濟增長的根基仍是發展國內市場，以及擴大國內需求，將繼續調整經濟結構，根據科研成果推廣新技術並提高勞動生產率。
+
+俄羅斯總理米舒斯京發言時亦表示，今年俄羅斯經濟結構發生轉變，科研、數字技術和人工智能應用相關的高技術產業佔比已超過 26%。 (曾雪菲 黃彩嬋)
+
+
+---
+### 北京與河北首條跨省地鐵通車
+
+*2026-12-26 12:39｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/332dca06fbdc833574d96e411d373394.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2c1dd1482d798832287269117f79dc4d.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c2e1aea3ac7233d49b1427337bca17a1.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 首條橫跨北京與河北的城市軌道交通、北京地鐵 22號線開通，河北廊坊市北三縣納入首都“1小時交通圈”。從河北燕郊鎮約 11分鐘可到北京市副中心；約 37分鐘可抵達核心商業區。
+
+首班由燕郊站開出的跨省地鐵座無虛席，清晨 6時許駛向北京朝陽區紅廟站，有乘客帶同一家大小“嚐鮮”。內地傳媒引述受訪乘客稱列車速度快，感覺舒適；亦有乘客認為新線路方便兩地通勤，單程通勤時間可縮短 1小時。
+
+北京地鐵 22號線全長約 78公里，共有 20站，串聯北京核心區、河北燕郊及北京平谷新城等重點功能區，最高時速 160公里，可容納 2,600多人，全程票價 9元人民幣。 (何嘉敏 黃彩嬋)
+
+
+---
 ### 天氣凍市民添衣保暖 店鋪稱帶動生意
 
 *2026-12-26 12:13｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0abfb64f187c25efe4822f88acd41014.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0abfb64f187c25efe4822f88acd41014.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa8b8e3af3980b6b3beeea713af2768.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa8b8e3af3980b6b3beeea713af2768.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F984eb8d8c39581565c456f6109f1dcd3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/984eb8d8c39581565c456f6109f1dcd3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e757ee2d11b45ce9381b18c8c1df586.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e757ee2d11b45ce9381b18c8c1df586.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5115c01e17d42298ae349e6fb2945be.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c5115c01e17d42298ae349e6fb2945be.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本澳天氣寒冷，今早(26日)氣溫降至最低約 10℃，街上不少市民穿著羽絨服和頸巾等衣物禦寒。
 
 在義字街一帶，有不少市民買餸及選購保暖用品。市民朱先生買餸準備打邊爐，他稱今日的溫度可接受，會特別注意小朋友添衣保暖。市民冼女士特意買菜及雞肉等煲湯，稱會注意均衡飲食預防感冒。
 
-凍肉店職員馮先生表示，天氣轉冷多了市民打邊爐，生意較平日增約 5成，當中較多購買肥牛、羊肉及火鍋丸類，對整體銷情滿意。童裝店職員林小姐稱，氣溫急降後，不少家長為小朋友購買外套等保暖衣物，帶旺生意，人流亦較平日多。售賣被鋪的陳小姐表示，多了市民選購棉被及毛巾等保暖用品的市民，生意較平日略增。 (蔡鎮涵 梁舒婷)
+凍肉店職員馮先生表示，天氣轉冷多了市民打邊爐，生意較平日增約 5成，當中較多購買肥牛、羊肉及火鍋丸類，對整體銷情滿意。童裝店職員林小姐稱，氣溫急降後，不少家長為小朋友購買外套等保暖衣物，帶旺生意，人流亦較平日多。售賣被鋪的陳小姐表示，多了市民選購棉被及毛巾等保暖用品，生意較平日略增。 (蔡鎮涵 梁舒婷)
 
 
 ---
@@ -144,9 +186,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff21b5e4fb3069e68f578daa8a92ccb0f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f21b5e4fb3069e68f578daa8a92ccb0f.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1535e5e7ce674294d6bc5d7cf58df5c1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1535e5e7ce674294d6bc5d7cf58df5c1.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 行政法務司司長黃少澤在《新安全》雜誌澳門專刊發表題為“以良政善治賦能澳門特區高水平安全與高質量發展”的署名文章，指出 27年來，歷屆特區政府行政法務範疇始終牢記中央囑託，全面貫徹“一國兩制”方針和澳門基本法，緊緊圍繞特區發展大局，堅持以民為本，促進良政善治。
 
@@ -158,7 +200,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa15b182d10a52942f18c3818dfb95959.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a15b182d10a52942f18c3818dfb95959.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 芬蘭總統斯圖布稱，芬蘭空軍週三(23日)擊落的飛行物很可能是 1枚攜帶爆炸物的俄羅斯巡航導彈，但目前尚無證據顯示事件是針對芬蘭的蓄意行動。
 
@@ -172,7 +214,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4dcbf4b382e7df6fbc7cee9938fe261.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4dcbf4b382e7df6fbc7cee9938fe261.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，今日 (26日) 截至早上 11時，各口岸共錄得 18.4萬人次出入境，當中入境 12.3萬人次，出境 6.1萬人次。
 
@@ -184,7 +226,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 11:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1a2c190526246965a30e04aa7ac6dba0.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1a2c190526246965a30e04aa7ac6dba0.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 巴西南部聖卡塔琳娜州有養老院發生火災，至今造成 13人死亡，另有 8人受傷送院。
 
@@ -196,9 +238,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca48c1aa98cf80ec7fff33ad67520c01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca48c1aa98cf80ec7fff33ad67520c01.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6e06cd6552a890d3955fcb24decbfb94.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6e06cd6552a890d3955fcb24decbfb94.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英王查理斯三世發表年度聖誕文告，提醒在科技急速發展之際，切勿忽視人與人之間的關懷與連結。
 
@@ -212,13 +254,13 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 10:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff4dd6adc9bc166e12e8a65963aa02985.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f4dd6adc9bc166e12e8a65963aa02985.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F77b91db90c7482e0e4608dbd3b780052.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/77b91db90c7482e0e4608dbd3b780052.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb7b568cc6e5df8a649d4407a101a2afe.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b7b568cc6e5df8a649d4407a101a2afe.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F67e78a57c072fd38777b043d596941b3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/67e78a57c072fd38777b043d596941b3.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 朝鮮領袖金正恩到三池淵市出席北胞胎山滑雪度假村竣工儀式，夫人李雪主及女兒金主愛隨行。
 
@@ -264,9 +306,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 08:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e13124e4599b6c8f59dbbacf78f4be6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e13124e4599b6c8f59dbbacf78f4be6.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb22806b9a3603bcf9377060a3dbd369.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb22806b9a3603bcf9377060a3dbd369.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國多個州份受冬季風暴侵襲，超過 15萬戶當地週五 (25日) 聖誕節停電，主要集中在東海岸，大批航班受影響。
 
@@ -280,7 +322,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 08:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d643836a9dcdf953a677c7d29cbcc3a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d643836a9dcdf953a677c7d29cbcc3a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 尼日利亞南部克羅斯河州大批民眾湧入物資派發場地，導致人踩人，至今 19人死亡，另有 12人受傷。
 
@@ -292,7 +334,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 07:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0573ce007d03a5ef50f485ede43d6d1f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0573ce007d03a5ef50f485ede43d6d1f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 伊拉克什葉派武裝組織“真主旅”承認向美軍駐科威特基地發動無人機襲擊，報復美軍近日從有關基地空襲伊拉克南部。
 
@@ -336,7 +378,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 07:04｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F42db067d0e251bfb03f36db711933af5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/42db067d0e251bfb03f36db711933af5.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 蘇丹武裝部隊與準軍事組織快速支援部隊持續交火，雙方互相宣稱獲勝。
 
@@ -352,7 +394,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 06:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F26e13a22f8fe51a421ba69d1d7afc4a1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/26e13a22f8fe51a421ba69d1d7afc4a1.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯總統普京下令明年 (2027年) 徵召 28.6萬公民參軍服役，規模較今年的 26.1萬人增加近 1成。
 
@@ -366,7 +408,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 00:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57ac799438e30622e2d45093251fbb4b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57ac799438e30622e2d45093251fbb4b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，聖誕節 (25日)全日有 13.9萬人次旅客入境，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸通關；出境旅客則有 13.2萬人次。
 
@@ -378,7 +420,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F992af43c6c281a4e4c8b8acf34b20c9b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/992af43c6c281a4e4c8b8acf34b20c9b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 法國巴黎近郊發生槍擊事件，造成 1人死亡，1人傷勢嚴重，已送院救治。警方稱，槍擊發生在 1個毒品交易點附近，正追查槍手去向。
 
@@ -432,7 +474,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F050d7eb0d52913c035b36afc482c26cf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/050d7eb0d52913c035b36afc482c26cf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 馬來西亞落實收緊未成年人使用社交平台的限制，宣布由明年元旦日 (2027年1月1日)起，禁止未滿 16歲人士在 4個社交及視頻平台註冊新帳戶。
 
@@ -464,9 +506,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 22:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f48aaaebcee731d2ed0d2f596418882.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f48aaaebcee731d2ed0d2f596418882.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3561effaf77e36a7ef46170a02e56a9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3561effaf77e36a7ef46170a02e56a9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中緬泰聯合清剿緬甸妙瓦底地區電詐園區行動中，再拘捕 478名犯罪嫌疑人，江西和廣西公安機關近日將他們押解回國。
 
@@ -480,7 +522,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 21:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44414e2cd1bd1a5af371628be43e12cf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44414e2cd1bd1a5af371628be43e12cf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中共中央政治局召開民主生活會，中共中央總書記習近平主持會議並發表重要講話。
 
@@ -494,7 +536,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 21:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F03cc200f7ecc6c692c5ad72a5eb5be3a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/03cc200f7ecc6c692c5ad72a5eb5be3a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日 (25日)聖誕節，治安警公布，截至晚上 9時，各口岸共錄得逾 61.7萬人次出入境，旅客佔 24.1萬多人次，當中入境旅客 13.2萬人次，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸來澳，出境旅客則有 10.9萬人次。 (陳嘉信 林智文)
 
@@ -504,7 +546,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 20:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd7357463c70e5cf32b65ac6eb9631273.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d7357463c70e5cf32b65ac6eb9631273.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 在北京，外交部發言人郭嘉昆回應有關美國輸華芯片問題時表示，中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地實施，否則中方必將堅決反制。
 
@@ -516,7 +558,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F35af48f19c6ed7ce9e1749c5e205cfa9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/35af48f19c6ed7ce9e1749c5e205cfa9.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台專稿) 貴州繼中國鄉村籃球聯賽“村BA”後，推出首屆男子籃球俱樂部超級聯賽“貴BA”，探索草根籃球賽職業化。請點擊收聽鄭婉英報道。
 
@@ -526,7 +568,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 19:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F18c299cd0b65efd01cd83c82f14a4836.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/18c299cd0b65efd01cd83c82f14a4836.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 財政部舉行全國財政工作會議，總結今年 (2026年)工作及佈置明年 (2027年)重點任務，會議指出明年將繼續實施更加積極有效的財政政策，加力穩就業、穩企業、穩市場、穩預期。
 
@@ -709,75 +751,3 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 氣象局氣象技術員馮健韶：“預測12月26日的天氣會是天氣寒冷及乾燥，多雲，後轉天晴，氣溫約為攝氏9至15度，相對濕度介乎百分之35至70之間。而12月27日的天氣會是天氣嚴寒及極為乾燥，天晴，氣溫約為攝氏7至14度，相對濕度介乎百分之30至65之間。展望下週中期，冬季季風有所緩和，本澳氣溫回升，早晚天氣仍然清涼，雲量增多及有幾陣微雨。”
 
 勞工事務局提醒所有工友要注意保暖，以防因嚴寒引致低溫症；僱主應盡量減少僱員身處戶外時間，以及為僱員提供適當的保暖措施。對於室內的工作環境，亦不可長期緊閉門窗或以明火取暖，避免一氧化碳或有害氣體的積聚。
-
-
----
-### 團體倡雀仔園街市聯同外圍攤檔一併優化
-
-*2026-12-25 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-雀仔園街市用餐區及輕食類攤位均已開放，市民認為環境舒適，但人流仍較少。市販互助會表示，雀仔園街市面積較小，建議聯同外圍攤販一併活化，形成互補，以吸引人流。
-
-早前市政署對雀仔園街市進行“微更新、輕改造”，增設用餐區並引入三個輕食攤位，目前已投入使用。有市民肯定優化後的街市環境舒適，但人流仍較少，建議增設打卡位及加強宣傳等。
-
-市民：“人很有趣的，吃人氣的，排隊其實未必好吃，都會有興致。其實網上宣傳很重要，若街上增加（指示牌），都是那些人，反而網上更好，因為現在網絡強大。”
-
-旅客：“路過時我在門口看，裡面有吃的，我就順便過來看了一眼。（指示明顯嗎？）不仔細看確實很難發現。我覺得（類型）還是少了點，因為我剛從大三巴逛過來，我覺得那邊比較多，相比之下反差比較大。”
-
-有首次創業的檔主表示，人流逐漸增加，建議再加強宣傳。
-
-輕食檔主：“現在做了幾天，我覺得人流首幾天沒甚麼人，這幾天較多人，慢慢可能會更多人。外面是很多人，但沒甚麼人知道這裡有東西吃，可能別人知道了，有更多人走進來就會好些。”
-
-輕食檔主：“這裡的廁所有很多人會借，公共設施，看看可否引導他們進來這裡，或從某個門口進來，然後看到這個街市裡有舖位、攤檔，或遊客最喜歡打卡，然後做宣傳。”
-
-市販互助會表示，市政署近年優化多個街市，氹仔街市受惠官也街帶動，成效較顯著；而雀仔園街市面積較小，認為需配合外圍攤販一併優化，形成互補，以吸引人流。
-
-市販互助會會長柯清煌：“外面不少小販檔已退場，甚至有些攤檔較小，我們是否可以擴大範圍，配合街市內的攤檔，形成互補？將來應該會面向遊客，走進攤檔光顧的機率較高，就要採取重新競投的方式，吸引有意創業的青壯年進入攤檔（經營）。”
-
-他期望政府持續推進其他街市優化，若條件許可增加美食或輕食等攤檔，相信更能吸引市民和旅客走進街市。
-
-
----
-### 荔枝碗一連三日辦冬日飄雪美食巡禮
-
-*2026-12-25 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-聖誕節期間，各區有不同的活動，其中荔枝碗片區一連三日舉辦冬日飄雪美食巡禮，活動匯聚十多個本地商戶，不少市民及旅客到場參與，主辦方期望藉活動帶動荔枝碗片區及路環市區的人流，促進社區經濟。
-
-飄雪搭配聖誕樹，漫天飛舞的“雪花”為荔枝碗增添了幾分冬日聖誕的氛圍感。離島工商業聯合會舉辦的荔枝碗冬日飄雪美食巡禮，由12月25日起一連三日舉行，活動現場集合10多個本地餐飲及文創攤位，不少市民和旅客到場參與。
-
-旅客吳小姐：“今天（25日）聖誕節，剛出門的時候沒感覺，但來到現場氣氛已經夠了，更有氣氛了，天氣越冷聖誕氣氛越足。”
-
-市民楊先生：“覺得市集挺多元化，路環有路環的氣氛，澳門有澳門的氣氛，我喜歡這裡不會太擁擠，太人擠人。荔枝碗這個片區，節日時多了活動，路環市區也有各方各面活動，（能帶動社區經濟）都有，有旅客亦有本地市民，像我們沒有出外旅行，就會到這邊受氣氛，都會帶動到，都會消費。”
-
-有檔主稱，活動首日人流達預期，期望藉此機會宣傳自家品牌。
-
-商戶施先生：“希望活動幾天人流也多些，我店舖位置不在旅遊區，就走到這裡參加市集，希望能幫助增加收入。”
-
-商戶莊小姐：“可推廣商家，推廣自家品牌，我覺得非常好。（人流如何）很滿，我覺得在這裡推展路環，真的非常好。”
-
-離島工商業聯合會會長楊景開表示，期望藉活動帶動荔枝碗片區及路環市區的人流與消費；指出路環市區已增設臨時停車場，政府亦計劃在附近興建小型停車場；又稱氹仔舊城區近期已有不少輕食、咖啡等小店，因應人流商機陸續進駐，期望透過完善各項配套，增加旅遊吸引力。
-
-
----
-### 片區設導賞體驗 讓市民了解歷史文化
-
-*2026-12-25 19:01｜澳廣視 TDM（澳門廣播電視）*
-
-聖誕節期間，不少市民都會外出活動，有家長專程帶小朋友來到媽閣塘片區，參加導賞及體驗活動，感受節日氛圍。
-
-聖誕節除了逛市集與交換禮物之外，亦有市民選擇參加導賞及體驗活動，走進澳門不同片區，感受節日氛圍。
-
-“這三艘船代表我們中方的一些商船，這種船夠力度出遠航。”
-
-在媽閣塘片區這裡，有家長專程帶小朋友接觸傳統工藝製作。
-
-家長：“第一次參加覺得很新奇，可以體驗傳統文化，（可以教懂小朋友）一些傳統工藝，平時很少在學習上接觸到，很特別，可以讓小朋友認識更多澳門文化。”
-
-家長：“挺好的，導遊是說粵語的，小朋友聽得懂，小朋友可以參與其中，活動可以讓小朋友知道以前的歷史是這樣的，現在又變成了這樣，了解到歷史的不同。”
-
-參加者：“（最印象深刻的）都是媽閣廟，（為什麼？）因為仔細講了一些船及造船（的故事），還有（‘媽閣三奇石’）。”
-
-活動除了參觀媽閣廟與海事工房1號之外，還讓參加者製作手工香牌，從調香到搓香，就可以製成我手上這塊以“葡磚”為造型的香牌。
-
-活動設四條導賞路線，分別為媽閣塘片區、荔枝碗船廠片區、益隆炮竹廠片區及草堆街片區，設聖誕薑餅製作、花生糖製作以及印製年曆等手作坊，供市民及旅客體驗，活動舉行至本月27日。

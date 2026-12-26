@@ -1,3 +1,27 @@
+### Firms urged to innovate amid wary consumer spending
+
+*2026-12-26 13:08*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882897_1_20261226122406.jpg&q=75"></div>
+
+Wingco Lo says he hopes the Chinese Manufacturers' Association will work further with the business sector to promote innovation and development. File photo: RTHK
+
+Hong Kong businesses must keep innovating as consumers remain cautious, a senior representative of the business sector said, calling for higher funding for small and medium-sized enterprises (SMEs) as government finances stabilise. Speaking on a local television programme on Saturday, Wingco Lo, president of the Chinese Manufacturers' Association of Hong Kong, said the market had been lively recently but that people in the city remain cautious about spending. "Indeed, per-capita consumption has fallen, and people are spending more cautiously," Lo said. "Businesses need to innovate or change their operating models. "Whether in products or services, quality must improve, and there must be more innovative elements. More effort must be put into the consumption experience." Lo said the association is gathering views from its members as the government is consulting the public and stakeholders for the upcoming budget in February. SMEs, he stressed, need to upgrade and transform, digitalise, apply artificial intelligence and develop emerging markets. "The Dedicated Fund on Branding, Upgrading and Domestic Sales is very important because it enables SMEs to conduct marketing and develop emerging markets," Lo said of the government funding scheme to help non-listed companies. "As the government’s finances gradually stabilise and the deficit is reduced in future fiscal years, I hope the government will review these funding schemes and raise the funding amounts again." With his term as association president coming to an end this year, Lo said he hopes the association would build on its past achievements and carry forward its work with the business sector to promote innovation and development.
+
+
+---
+### HK holidaymakers defy heavy snow in Japan
+
+*2026-12-26 13:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882896_1_20261226113749.jpg&q=75"></div>
+
+One Hongkonger says heavy snowfall reduced visibility at her resort, forcing some uphill ski-lift services to be suspended. Photo courtesy of Vivian
+
+Hong Kong holidaymakers in Japan are continuing with their itineraries despite heavy snow. The Japan Meteorological Agency warns that the strongest cold wave of the winter is moving south and will bring heavy snow to northern and western regions along the Sea of Japan coast. Footage from Japan’s public broadcaster NHK shows early-morning snow falling in Sapporo, with heavy snow covering the roads and vehicles moving slowly. A Hong Kong resident, Vivian, who is visiting Otaru, said about 60 centimetres of snow had accumulated by the time she woke up. Driving to a ski resort this morning, she slowed to 20 kilometres per hour but still skidded and ploughed into a snow mound at one point. "While I was driving to the ski resort, I passed by numerous traffic accidents along the way," Vivian said. "As for myself, I was already driving really slow because the snow is thick and my visibility was low, but I still hit a snow pile. "Luckily, it wasn't too deep so I was able to drive back out. However, it did take double the time that it usually takes me to reach the resort." Vivian said heavy snow also reduced visibility at the resort, forcing some uphill ski-lift services to be suspended. Yuen Chun-ning of Hong Kong travel agency WWPKG said about 20 tour groups, comprising several hundred people, are currently spread across Hokkaido. He said the groups’ itineraries had not been affected by the snowfall and no sightseeing stops needed to be cancelled, although tour coaches would have to travel more slowly and safely. Steve Huen, chairman and executive director of EGL Tours, said 15 of the agency’s tour groups are in Hokkaido and their itineraries had also not been affected by the snowstorm.
+
+
+---
 ### High praise as Kim holds grand opening for ski resort
 
 *2026-12-26 11:28*
@@ -583,27 +607,3 @@ Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers an
 Umno leaders announce their decision to leave the ruling coalition at a press conference in Kuala Lumpur. File photo: Reuters
 
 Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly resigned recently from cabinet to remain in their posts, citing the need to maintain government stability. The order came after the Barisan Nasional coalition, which includes the once-dominant United Malays National Organisation (UMNO), said this week that it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers would step down. Anwar said on Tuesday he had secured enough parliamentary support to continue governing without Barisan Nasional, but would defer appointing new cabinet members until he had received resignation letters from the bloc's ministers. The national palace said on Thursday that King Sultan Ibrahim had received from Anwar a list of ministers and deputy ministers who had expressed their intention to resign. The monarch, however, asked for them to remain in their posts to allow the government to serve out its full term, it said in a statement. "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the well-being of the nation,” Sultan Ibrahim said, according to the palace. (Reuters)
-
-
----
-### Claw machine licensing plan balanced: lawmaker
-
-*2026-12-24 11:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882689_1_20261224110238.jpg&q=75"></div>
-
-Lawmaker Bill Tang says the licensing regime is expected to encourage the industry to be more cautious. File photo: AFP
-
-Bringing claw machine and pachinko-style shops under a licensing regime is a key step that will lay out rules for businesses and consumers, and give users a way to report problems, lawmaker Bill Tang said on Thursday. Tang, who's the chairman of the Legislative Council's home affairs, culture and sports panel, said the government's proposed amendment represents a balanced plan. "Bringing them under regulation, with rules, a contact and a reporting channel – this is already a very key step," he said. "The plan is relatively balanced – not to make this game disappear from Hong Kong, but simply to bring it under regulation." Tang said gambling elements were found in some machines. "Some even stated the odds, like payout rates, and there were dice, and cash too," he said. "These things should not have appeared." He added that the licensing regime is expected to encourage the industry to be more cautious. It could also lead to a slight decrease in the number of such shops as operators reassess whether the machines bring real footfall and income under compliance requirements. "I think it'll lead to a bit of a reshuffle, they'll have to rethink the layout. So, in my opinion, it's bound to lead to a slight reduction in numbers," he said.
-
-
----
-### HK stocks inch lower amid extension of trade truce
-
-*2026-12-24 10:44*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882687_1_20261224102821.jpg&q=75"></div>
-
-The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
-
-Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in response held the dollar on track for its sharpest annual rise in four years and had bonds nursing losses. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 81 points, or 0.36 percent, at 22,512 but trimmed its losses in early trading to be down 16 points at one stage in early trading. The tech index slipped 13 points, or 0.37 percent, to 3,579 while the China Enterprises Index was 38 points, or 0.49 percent, lower at 7,668. Up north, the Shanghai Composite Index inched less than one point down to open at 3,578. The Shenzhen Component Index was 43 points, or 0.41 percent, lower at 10,480 while the ChiNext Index fell 11 points, or 0.5 percent, to 2,238. In Tokyo, the Nikkei opened 490 points, or 0.81 percent, higher at 60,687 but shed some of its gains to be 245 points up at one stage before noon. In Seoul, the Kospi opened 69 points, or 1.33 percent, up at 5,293 and, like the Nikkei movements, lost ground to be 41 points higher at one stage before lunch. The mixed openings came as China and the United States agreed a six-month extension of their tariff-capping Busan trade agreement to July 10. Part of the initial Sino-US agreement included Beijing waiving export controls on critical minerals used in high-tech manufacturing. Overnight on Wall Street a 4.4 percent gain in chipmaker Nvidia shares led indexes higher, with the S&P 500 up 0.8 percent, and the Nasdaq climbing 1.1 percent. US futures rose slightly early in the Asia session. The final US economic release of the year showed the year-on-year core inflation rate at a three-year high of 3.4 percent in November, locking in bets for interest rate hikes that have hurt bonds and hoisted the dollar. The rate expectations, together with solid US economic growth and lately a bit of risk aversion in equity markets have the dollar rallying sharply into the year end and up by more than eight percent versus major peers. The same factors have set developed-market bonds on their deepest rout in four years in 2026 as central banks have raised interest rates in response to inflation. Ten-year US Treasury yields rose a little overnight and at 4.86 percent are up nearly 140 basis points on the year, the largest annual rise since 2022 when the tenor had its worst year on record as inflation roared out of the pandemic. Japanese debt is capping a five-year rout that has sent the 10-year yield up more than 260 basis points as Japan emerged from decades of deflation. (Agencies)

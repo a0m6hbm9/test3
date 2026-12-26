@@ -1,3 +1,55 @@
+### 芬蘭領空被懷疑俄羅斯巡航導彈闖入，卡尼與北約譴責
+
+*2026-12-25 22:39*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Frussia-ukraine-war-32231.png&q=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+
+由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
+
+由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。
+
+照片： (llmavoimat/The Associated Press)
+
+芬蘭戰斗機周三在該國上空擊落一個常見於俄羅斯對烏克蘭襲擊的巡航導彈，芬蘭總統稱事件“非常嚴重且非比尋常”。加拿大總理卡尼與北約及歐盟發聲譴責。
+
+卡尼譴責俄羅斯發射了一枚 極可能 是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
+
+加拿大對芬蘭、烏克蘭以及我們北大西洋公約組織（NATO）盟友的支持永遠不會動搖 ，卡尼在聲明中說。
+
+芬蘭空軍表示，在該導彈接近并越過芬蘭東部邊境時，開始對其追蹤。戰斗機在周三中午前，于芬蘭中部哈武卡邁基（Havukkamäki）地區一片對平民風險最小的區域將其擊落。
+
+周五，芬蘭總統斯圖布（Alexander Stubb）確認該巡航導彈為Kh-101，這是一種由戰略轟炸機發射、低空飛行以躲避探測的噴氣動力武器。該導彈可攜帶450公斤彈頭，并被俄羅斯廣泛應用在襲擊烏克蘭城市和能源基礎設施行動上。
+
+斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falexander-stubb-mark-carney.jpg&q=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
+
+今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
+
+今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。
+
+照片：La Presse canadienne / Sean Kilpatrick
+
+芬蘭外交部已召見俄羅斯大使 要求俄羅斯當局作出解釋 。
+
+芬蘭空軍司令赫拉寧（Timo Herranen）周三表示，這是芬蘭自二戰以來，首次在境內向敵對目標開火。芬蘭與俄羅斯有長達1340公里的共同邊界，自莫斯科于2022年對烏克蘭發動全面入侵以來，一直對俄羅斯可能發動的混合戰爭或常規襲擊保持警惕。
+
+芬蘭在經歷了數十年軍事不結盟政策后，于2023年加入北約。
+
+北約秘書長呂特（Mark Rutte）在社交媒體上表示： 這是俄羅斯對烏克蘭戰爭導致的又一起危險事件。
+
+北約與我們的盟友芬蘭完全團結一致。在推動和平的同時，我們將繼續加強東翼的防御，并繼續支持烏克蘭。
+
+烏克蘭方面，則提出幫助芬蘭加強防空能力。外交部長瑟比加（Andrii Sybiha）在社交媒體上寫道： 必須以團結、決心和堅定的回應來面對俄羅斯蓄意升級局勢、侵犯領空以及企圖恐嚇鄰國的行為。
+
+上個月，就在歐洲軍隊舉行軍事演習之際，三枚俄羅斯導彈擊中波蘭領土，波蘭隨后敦促北約盟友考慮擊落威脅北約領土的導彈和無人機。
+
+不過，烏克蘭無人機也曾出現偏航。近幾個月，除了在芬蘭邊境附近飛行并墜毀在該國外，基輔的無人機還撞擊了愛沙尼亞一家發電廠的煙囪，擊中拉脫維亞的空燃料罐，并被駐扎在立陶宛的羅馬尼亞戰斗機擊落。
+
+烏克蘭對此表示歉意，稱這些無人機當時正在瞄準俄羅斯境內的軍事目標，但受俄羅斯的電子干擾而偏離航線
+
+
+---
 ### 卡尼圣誕致辭：頌揚加拿大團結
 
 *2026-12-25 15:27*
@@ -288,6 +340,8 @@ Radio Canada International.
 
 *2026-12-24 16:44*
 
+加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-banks-cash.png&q=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
 周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。 照片：(Alex Lupul/CBC)
@@ -389,84 +443,6 @@ Radio Canada International.
 她表示黎是英國公民，政府必須在為時已晚之前接他回家。 鑒于黎智英健康狀況惡化，下個月在巴爾莫勒爾堡迎接李強總理將是違背良知的。
 
 這將是自2015年10月中國國家主席習近平訪英以來，中國最高級別的官員訪問英國。
-
-
----
-### 芯片管制法案令特朗普陷入兩難
-
-*2026-12-23 21:45*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump.png&q=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
-
-美國國會日前一致通過芯片出口管制法案，令總統特朗普被夾在中國與兩院議員之間。 照片：(Evan Vucci/Reuters)
-
-美國國會日前一致通過芯片出口管制法案，令總統特朗普被夾在中國與兩院議員之間。
-
-照片：(Evan Vucci/Reuters)
-
-美國國會日前一致通過芯片出口管制法案，令美國總統特朗普面臨兩難：若簽署法案使其生效，他或面臨與中國之間高科技材料貿易戰升級的風險；但不簽署，他則可能再次遭到國會的跨黨派斥責。
-
-眾議院周一以331票贊成、0票反對的結果通過法案，進一步收緊中國獲取半導體材料的限制。參議院早前也已一致通過法案。
-
-兩黨政治人物都擔心，先進芯片可能讓中國這個超級大國競爭對手，在人工智能和軍事發展方面占據優勢。
-
-英偉達（亦稱輝達，Nvidia）首席執行官 黃仁勛與 一名涉嫌參與將公司先進芯片走私至中國的女子有染 。同時外界也 強烈質疑為什么特朗普政府沒有采取更多措施來阻止這些交易 ；種種丑聞日益令政界不滿。
-
-此前有報道稱，特朗普及其內閣官員除了為黃仁勛辯護外，更表示愿意向中國出口更多芯片。上周在佛羅里達州舉行的二十國集團（G20）峰會上，特朗普亦被指向中國再次傳達了這一信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
-
-此前有報道稱，美國總統特朗普在上周的二十國集團（G20）峰會上，曾向中國表示愿意出口更多芯片。 照片：Reuters / Jonathan Ernst
-
-此前有報道稱，美國總統特朗普在上周的二十國集團（G20）峰會上，曾向中國表示愿意出口更多芯片。
-
-照片：Reuters / Jonathan Ernst
-
-但國會的出口限制法案，可能會令中國及華府的如意算盤打不響。
-
-眾議院外交事務委員會屬共和黨的主席馬斯特（Brian Mast）表示： 讓中國遠離美國盟友的計算能力。如果中國無法購買、在線租賃、走私我們的芯片或提取我們的模型，也無法使用我們的工具制造自己的芯片，那么我們就能保持在‘超級智能’（super intelligence , SI）領域的領先地位。
-
-（特朗普堅持將 人工智能 或AI重新命名為 超級智能 [SI]，因為他不喜歡 人工 一詞聽起來像假的。）
-
-這項獲一致支持的法案賦予國會對先進芯片出口許可證的監督權，強制采取措施以偵測芯片非法轉移給受限買家的行為，并要求盟國采取相對應的管制措施。
-
-據中國官方通訊社新華社報道，中國商務部發言人表示，如果美國一意孤行推行出口機制，中方 將堅決采取反制措施，維護自身主權、安全和發展利益 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-chine-puces-electroniques-contre-mesures.JPG&q=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
-
-對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。 照片：Reuters / Dado Ruvic
-
-對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。
-
-照片：Reuters / Dado Ruvic
-
-雖然中國沒有具體說明可能采取何種報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。稀土被廣泛用于制造電動汽車摩打、智能手機和一系列其他熱門產品。
-
-去年在與特朗普升級關稅戰期間， 中國曾限制稀土對美出口，隨后雙方達成休戰協議 ，該協議將于2027年1月10日到期。
-
-華盛頓大學（University of Washington）人工智能政策教授汪叢青 （Alvin Wang Graylin）表示： 現實是，中國手中有很多籌碼可以動用，包括稀土。如果發生這種情況，美國乃至世界其他地區的工廠可能會停工。
-
-至于強制其他國家配合美國出口政策的規定，也引起歐洲和日本官員的強烈抗議，他們指此舉越權，可能會打亂他們自己的貿易計劃。
-
-汪叢青表示，這可能會激起貿易伙伴之間的敵意。
-
-他說： 目前國會內存在非常強烈的保護主義情緒和反華情緒，我認為這令人擔憂，因為每當任何事情變得如此極端時，就表明可能存在輕微的失衡和非理性。
-
-美國傳統貿易盟友過去幾年一直因特朗普的經濟政策和關稅而造成關系緊張，這次新措施雖源自國會，但情況無異。
-
-專門研究出口管制的馬里蘭州律師肯德勒（Thea Kendler）說： 美國需要非常清楚地向盟友和伙伴說明我們所感知的國家安全威脅，并認識到對于一些面臨重大經濟下行風險的國家來說，這是艱難的一步。
-
-特朗普最近宣布，計劃簽署授權本屆國會會期尾聲通過的多項法案，但他未有表明將如何處理這項芯片出口限制的一籃子法案。
-
-周二，當記者問及是否會簽署這些管制措施時，特朗普只說： 走著看吧。我現在正在看。我剛拿到。
-
-由于民主黨人和共和黨人在兩院均一致支持法案，那即便總統動用否決權，聯邦議員仍擁有足夠三分之二多數票力量推翻總統的決定。
-
-上周，兩院就曾作 示范 ，駁回特朗普否決一項法案，該法案要求聯邦政府公布更多有關性罪犯愛潑斯坦（Jeffrey Epstein）調查的文件。
-
-1月3日，中期選舉獲出者將宣誓就職，民主黨將在參眾兩院獲得絕對多數席位。曾任商務部出口管理助理部長的肯德勒表示，下一批議員可能會更落力打擊中國獲取先進芯片的方法。
-
-她說： 如果總統不簽署這項立法，我懷疑我們可能會看到一個更嚴厲、規定更具體的法案版本。
 
 
 ---
@@ -4476,67 +4452,81 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 
 ---
-### 俄羅斯無人機擊中加拿大駐基輔外交人員住所
+### 芯片管制法案令特朗普陷入兩難
 
-*2026-12-23 17:12*
+*2026-12-23 21:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fguerre-ukraine-frappe-drone.jpg&q=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump.png&q=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
 
-俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。 照片：afp via getty images / SERHII DILIN
+美國國會日前一致通過芯片出口管制法案，令總統特朗普被夾在中國與兩院議員之間。 照片：(Evan Vucci/Reuters)
 
-俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。
+美國國會日前一致通過芯片出口管制法案，令總統特朗普被夾在中國與兩院議員之間。
 
-照片：afp via getty images / SERHII DILIN
+照片：(Evan Vucci/Reuters)
 
-周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
+美國國會日前一致通過芯片出口管制法案，令美國總統特朗普面臨兩難：若簽署法案使其生效，他或面臨與中國之間高科技材料貿易戰升級的風險；但不簽署，他則可能再次遭到國會的跨黨派斥責。
 
-阿南德譴責俄羅斯的襲擊 令人發指 ，并稱 任何針對外交使團及駐外人員的威脅皆無可辯解 。目前加拿大正傳喚俄羅斯駐加拿大大使以明確傳達立場。
+眾議院周一以331票贊成、0票反對的結果通過法案，進一步收緊中國獲取半導體材料的限制。參議院早前也已一致通過法案。
 
-她周三在社交媒體上表示： 我想親自感謝我們在基輔一線團隊的持續奉獻與服務。在俄羅斯持續不斷的襲擊下，他們在極其艱難的環境中日復一日地開展重要工作。
+兩黨政治人物都擔心，先進芯片可能讓中國這個超級大國競爭對手，在人工智能和軍事發展方面占據優勢。
 
-目前并沒有消息證實該大樓內居住的是加拿大公民還是為加拿大政府工作的當地烏克蘭人。
+英偉達（亦稱輝達，Nvidia）首席執行官 黃仁勛與 一名涉嫌參與將公司先進芯片走私至中國的女子有染 。同時外界也 強烈質疑為什么特朗普政府沒有采取更多措施來阻止這些交易 ；種種丑聞日益令政界不滿。
 
-事發在圣誕停火協議即將生效前，俄羅斯向基輔及其他主要城市發射了導彈和無人機。在周二至周三夜的猛烈襲擊中，已有至少19人死亡、數十人受傷。
+此前有報道稱，特朗普及其內閣官員除了為黃仁勛辯護外，更表示愿意向中國出口更多芯片。上周在佛羅里達州舉行的二十國集團（G20）峰會上，特朗普亦被指向中國再次傳達了這一信息。
 
-在靠近戰爭前線、近幾周遭遇愈發猛烈襲擊的烏克蘭東南部城市扎波羅熱（Zaporizhzhia），襲擊已造成9人死亡。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png&q=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
+此前有報道稱，美國總統特朗普在上周的二十國集團（G20）峰會上，曾向中國表示愿意出口更多芯片。 照片：Reuters / Jonathan Ernst
 
-烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。 照片：(Thomas Peter/Reuters)
+此前有報道稱，美國總統特朗普在上周的二十國集團（G20）峰會上，曾向中國表示愿意出口更多芯片。
 
-烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。
+照片：Reuters / Jonathan Ernst
 
-照片：(Thomas Peter/Reuters)
+但國會的出口限制法案，可能會令中國及華府的如意算盤打不響。
 
-烏克蘭總統澤連斯基（Volodymyr Zelenskyy）表示，俄羅斯在夜間襲擊中發射了76枚導彈（包括36枚彈道導彈）和240架無人機。他說，俄羅斯周三又發射了一波飛向烏克蘭的巡航導彈，并稱俄方襲擊的目標，是能源和物流設施以及烏克蘭城市的日常生活。
+眾議院外交事務委員會屬共和黨的主席馬斯特（Brian Mast）表示： 讓中國遠離美國盟友的計算能力。如果中國無法購買、在線租賃、走私我們的芯片或提取我們的模型，也無法使用我們的工具制造自己的芯片，那么我們就能保持在‘超級智能’（super intelligence , SI）領域的領先地位。
 
-烏克蘭官員稱俄軍在最新襲擊中打擊了能源、供水、供熱和物流設施。
+（特朗普堅持將 人工智能 或AI重新命名為 超級智能 [SI]，因為他不喜歡 人工 一詞聽起來像假的。）
 
-外交部長西比哈（Andrii Sybiha）指責俄羅斯試圖破壞基輔水電站大壩，給平民帶來了不可接受的人道主義風險，屬戰爭罪行。
+這項獲一致支持的法案賦予國會對先進芯片出口許可證的監督權，強制采取措施以偵測芯片非法轉移給受限買家的行為，并要求盟國采取相對應的管制措施。
 
-數千名基輔居民在地下地鐵站過夜，躲避俄羅斯的空襲。
+據中國官方通訊社新華社報道，中國商務部發言人表示，如果美國一意孤行推行出口機制，中方 將堅決采取反制措施，維護自身主權、安全和發展利益 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing.png&q=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-chine-puces-electroniques-contre-mesures.JPG&q=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
 
-在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。 照片： (Valentyn Ogirenko/Reuters)
+對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。 照片：Reuters / Dado Ruvic
 
-在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。
+對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。
 
-照片： (Valentyn Ogirenko/Reuters)
+照片：Reuters / Dado Ruvic
 
-澤連斯基在X平臺上表示： 在已商定的圣誕停火即將到來之際，俄羅斯暴露了其無理的邪惡以及摧毀生命的企圖。 他敦促烏克蘭的外國伙伴表達支持。
+雖然中國沒有具體說明可能采取何種報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。稀土被廣泛用于制造電動汽車摩打、智能手機和一系列其他熱門產品。
 
-雙方商定的停火共三次，首個48小時節日停火將于美東時間周三下午四時生效。
+去年在與特朗普升級關稅戰期間， 中國曾限制稀土對美出口，隨后雙方達成休戰協議 ，該協議將于2027年1月10日到期。
 
-總理卡尼周三在X平臺譴責俄羅斯的最新襲擊，并誓言加拿大將繼續與盟友合作，支持烏克蘭的防御，并提供援助以及 在和平到來時維護和平的安全保障 。
+華盛頓大學（University of Washington）人工智能政策教授汪叢青 （Alvin Wang Graylin）表示： 現實是，中國手中有很多籌碼可以動用，包括稀土。如果發生這種情況，美國乃至世界其他地區的工廠可能會停工。
 
-卡尼寫道： 在圣誕停火前夕的這種殘暴行徑令人發指。它既不會削弱烏克蘭人民的決心，也不會動搖其盟友的支持。
+至于強制其他國家配合美國出口政策的規定，也引起歐洲和日本官員的強烈抗議，他們指此舉越權，可能會打亂他們自己的貿易計劃。
 
-對于即將到來的停火有否變數，克里姆林宮發言人佩斯科夫（Dmitry Peskov）表示，只要烏克蘭遵守即將到來的停火協議，俄羅斯也會遵守。
+汪叢青表示，這可能會激起貿易伙伴之間的敵意。
 
-俄羅斯國防部周三表示，已在俄羅斯西部多個地區以及克里米亞上空攔截了852架烏克蘭無人機。
+他說： 目前國會內存在非常強烈的保護主義情緒和反華情緒，我認為這令人擔憂，因為每當任何事情變得如此極端時，就表明可能存在輕微的失衡和非理性。
 
-烏克蘭和俄羅斯雙方均否認在軍事行動中以平民為目標。
+美國傳統貿易盟友過去幾年一直因特朗普的經濟政策和關稅而造成關系緊張，這次新措施雖源自國會，但情況無異。
+
+專門研究出口管制的馬里蘭州律師肯德勒（Thea Kendler）說： 美國需要非常清楚地向盟友和伙伴說明我們所感知的國家安全威脅，并認識到對于一些面臨重大經濟下行風險的國家來說，這是艱難的一步。
+
+特朗普最近宣布，計劃簽署授權本屆國會會期尾聲通過的多項法案，但他未有表明將如何處理這項芯片出口限制的一籃子法案。
+
+周二，當記者問及是否會簽署這些管制措施時，特朗普只說： 走著看吧。我現在正在看。我剛拿到。
+
+由于民主黨人和共和黨人在兩院均一致支持法案，那即便總統動用否決權，聯邦議員仍擁有足夠三分之二多數票力量推翻總統的決定。
+
+上周，兩院就曾作 示范 ，駁回特朗普否決一項法案，該法案要求聯邦政府公布更多有關性罪犯愛潑斯坦（Jeffrey Epstein）調查的文件。
+
+1月3日，中期選舉獲出者將宣誓就職，民主黨將在參眾兩院獲得絕對多數席位。曾任商務部出口管理助理部長的肯德勒表示，下一批議員可能會更落力打擊中國獲取先進芯片的方法。
+
+她說： 如果總統不簽署這項立法，我懷疑我們可能會看到一個更嚴厲、規定更具體的法案版本。
 
 
 ---
@@ -4714,57 +4704,67 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 
 ---
-### 芬蘭領空被懷疑俄羅斯巡航導彈闖入，卡尼與北約譴責
+### 俄羅斯無人機擊中加拿大駐基輔外交人員住所
 
-*2026-12-25 22:39*
+*2026-12-23 17:12*
 
-卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fguerre-ukraine-frappe-drone.jpg&q=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=800&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。 照片：afp via getty images / SERHII DILIN
 
-由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
+俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。
 
-由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。
+照片：afp via getty images / SERHII DILIN
 
-照片： (llmavoimat/The Associated Press)
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
-芬蘭戰斗機周三在該國上空擊落一個常見於俄羅斯對烏克蘭襲擊的巡航導彈，芬蘭總統稱事件“非常嚴重且非比尋常”。加拿大總理卡尼與北約及歐盟發聲譴責。
+阿南德譴責俄羅斯的襲擊 令人發指 ，并稱 任何針對外交使團及駐外人員的威脅皆無可辯解 。目前加拿大正傳喚俄羅斯駐加拿大大使以明確傳達立場。
 
-卡尼譴責俄羅斯發射了一枚 極可能 是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
+她周三在社交媒體上表示： 我想親自感謝我們在基輔一線團隊的持續奉獻與服務。在俄羅斯持續不斷的襲擊下，他們在極其艱難的環境中日復一日地開展重要工作。
 
-加拿大對芬蘭、烏克蘭以及我們北大西洋公約組織（NATO）盟友的支持永遠不會動搖 ，卡尼在聲明中說。
+目前并沒有消息證實該大樓內居住的是加拿大公民還是為加拿大政府工作的當地烏克蘭人。
 
-芬蘭空軍表示，在該導彈接近并越過芬蘭東部邊境時，開始對其追蹤。戰斗機在周三中午前，于芬蘭中部哈武卡邁基（Havukkamäki）地區一片對平民風險最小的區域將其擊落。
+事發在圣誕停火協議即將生效前，俄羅斯向基輔及其他主要城市發射了導彈和無人機。在周二至周三夜的猛烈襲擊中，已有至少19人死亡、數十人受傷。
 
-周五，芬蘭總統斯圖布（Alexander Stubb）確認該巡航導彈為Kh-101，這是一種由戰略轟炸機發射、低空飛行以躲避探測的噴氣動力武器。該導彈可攜帶450公斤彈頭，并被俄羅斯廣泛應用在襲擊烏克蘭城市和能源基礎設施行動上。
+在靠近戰爭前線、近幾周遭遇愈發猛烈襲擊的烏克蘭東南部城市扎波羅熱（Zaporizhzhia），襲擊已造成9人死亡。
 
-斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png&q=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alexander-stubb-mark-carney.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
+烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。 照片：(Thomas Peter/Reuters)
 
-今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
+烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。
 
-今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。
+照片：(Thomas Peter/Reuters)
 
-照片：La Presse canadienne / Sean Kilpatrick
+烏克蘭總統澤連斯基（Volodymyr Zelenskyy）表示，俄羅斯在夜間襲擊中發射了76枚導彈（包括36枚彈道導彈）和240架無人機。他說，俄羅斯周三又發射了一波飛向烏克蘭的巡航導彈，并稱俄方襲擊的目標，是能源和物流設施以及烏克蘭城市的日常生活。
 
-芬蘭外交部已召見俄羅斯大使 要求俄羅斯當局作出解釋 。
+烏克蘭官員稱俄軍在最新襲擊中打擊了能源、供水、供熱和物流設施。
 
-芬蘭空軍司令赫拉寧（Timo Herranen）周三表示，這是芬蘭自二戰以來，首次在境內向敵對目標開火。芬蘭與俄羅斯有長達1340公里的共同邊界，自莫斯科于2022年對烏克蘭發動全面入侵以來，一直對俄羅斯可能發動的混合戰爭或常規襲擊保持警惕。
+外交部長西比哈（Andrii Sybiha）指責俄羅斯試圖破壞基輔水電站大壩，給平民帶來了不可接受的人道主義風險，屬戰爭罪行。
 
-芬蘭在經歷了數十年軍事不結盟政策后，于2023年加入北約。
+數千名基輔居民在地下地鐵站過夜，躲避俄羅斯的空襲。
 
-北約秘書長呂特（Mark Rutte）在社交媒體上表示： 這是俄羅斯對烏克蘭戰爭導致的又一起危險事件。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing.png&q=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
 
-北約與我們的盟友芬蘭完全團結一致。在推動和平的同時，我們將繼續加強東翼的防御，并繼續支持烏克蘭。
+在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。 照片： (Valentyn Ogirenko/Reuters)
 
-烏克蘭方面，則提出幫助芬蘭加強防空能力。外交部長瑟比加（Andrii Sybiha）在社交媒體上寫道： 必須以團結、決心和堅定的回應來面對俄羅斯蓄意升級局勢、侵犯領空以及企圖恐嚇鄰國的行為。
+在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。
 
-上個月，就在歐洲軍隊舉行軍事演習之際，三枚俄羅斯導彈擊中波蘭領土，波蘭隨后敦促北約盟友考慮擊落威脅北約領土的導彈和無人機。
+照片： (Valentyn Ogirenko/Reuters)
 
-不過，烏克蘭無人機也曾出現偏航。近幾個月，除了在芬蘭邊境附近飛行并墜毀在該國外，基輔的無人機還撞擊了愛沙尼亞一家發電廠的煙囪，擊中拉脫維亞的空燃料罐，并被駐扎在立陶宛的羅馬尼亞戰斗機擊落。
+澤連斯基在X平臺上表示： 在已商定的圣誕停火即將到來之際，俄羅斯暴露了其無理的邪惡以及摧毀生命的企圖。 他敦促烏克蘭的外國伙伴表達支持。
 
-烏克蘭對此表示歉意，稱這些無人機當時正在瞄準俄羅斯境內的軍事目標，但受俄羅斯的電子干擾而偏離航線
+雙方商定的停火共三次，首個48小時節日停火將于美東時間周三下午四時生效。
+
+總理卡尼周三在X平臺譴責俄羅斯的最新襲擊，并誓言加拿大將繼續與盟友合作，支持烏克蘭的防御，并提供援助以及 在和平到來時維護和平的安全保障 。
+
+卡尼寫道： 在圣誕停火前夕的這種殘暴行徑令人發指。它既不會削弱烏克蘭人民的決心，也不會動搖其盟友的支持。
+
+對于即將到來的停火有否變數，克里姆林宮發言人佩斯科夫（Dmitry Peskov）表示，只要烏克蘭遵守即將到來的停火協議，俄羅斯也會遵守。
+
+俄羅斯國防部周三表示，已在俄羅斯西部多個地區以及克里米亞上空攔截了852架烏克蘭無人機。
+
+烏克蘭和俄羅斯雙方均否認在軍事行動中以平民為目標。
 
 
 ---
@@ -4772,7 +4772,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 *2026-12-22 16:12*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-22271.png?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
 
 在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
 
@@ -4816,7 +4816,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
 
@@ -4840,7 +4840,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ursula-von-der-leyen.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
 
 總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
 
@@ -4870,7 +4870,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/mark-carney-danielle-smith-pipeline-alberta.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
 
 艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -4886,7 +4886,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/angine-de-poitrine-vancouver-89772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
 
 出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
 
@@ -4906,7 +4906,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 *2026-12-21 17:36*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
@@ -4922,7 +4922,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
 美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
@@ -4960,7 +4960,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 *2026-12-21 16:50*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
 
 財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
 

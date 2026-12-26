@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-26T11:34:00+08:00</updated>
+  <updated>2026-12-26T13:10:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,46 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882900-20261226.htm</id>
+    <title>巴西南部一間安老院火警　最少13人喪生多人受傷</title>
+    <updated>2026-12-26T13:10:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882900_1_20261226131308.jpg&q=75"/>
+</p>
+<p>巴西南部一間安老院發生火警，最少13人喪生，多人受傷。 當地傳媒報道，聖卡塔琳娜州貝盧港市一間安老院，當地時間星期五晚起火。消防和警察等趕到現場救援，最少8人送院。 當局暫時未公布起火原因及遇難者身分。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882900-20261226.htm"/>
+    <summary>巴西南部一間安老院發生火警，最少13人喪生，多人受傷。 當地傳媒報道，聖卡塔琳娜州貝盧港市一間安老院，當地時間星期五晚起火。消防和警察等趕到現場救援，最少8人送院。 當局暫時未公布起火原因及遇難者身分。 編輯：盧曉珊</summary>
+    <published>2026-12-26T13:10:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882899-20261226.htm</id>
+    <title>冬日美食節舉行　不少市民到場　有人買海味留待農曆新年做節</title>
+    <updated>2026-12-26T12:58:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882899_1_20261226131343.jpg&q=75"/>
+</p>
+<p>香港冬日美食節在會展舉行，不少市民趁聖誕假期到場選購。（林漢山攝）
+</p>
+<p>香港冬日美食節在會展舉行，不少市民趁聖誕假期到場選購，有人說預算消費1000元以內，包括購買海味留待農曆新年做節。 有商戶表示，天氣轉冷吸引市民留在室內消費，預期今日的人流會增加。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882899-20261226.htm"/>
+    <summary>香港冬日美食節在會展舉行，不少市民趁聖誕假期到場選購，有人說預算消費1000元以內，包括購買海味留待農曆新年做節。 有商戶表示，天氣轉冷吸引市民留在室內消費，預期今日的人流會增加。 編輯：汪溟曦</summary>
+    <published>2026-12-26T12:58:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm</id>
+    <title>天文台︰早上各區降至10至12度　料下周二起氣溫回升</title>
+    <updated>2026-12-26T12:27:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>受強烈冬季季候風影響，本港天氣寒冷，今早各區氣溫普遍下降至10至12度，高地氣溫顯著較低，大帽山最低曾降至1.1度。 天文台預測，今日天氣寒冷及乾燥，下午大致多雲，晚上漸轉天晴，新界部分地區嚴寒。隨著季候風緩和，預料下周二起氣溫回升，預測星期四最高溫度23度。 此外，受天文大潮及季候風的共同影響，預料本港今晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm"/>
+    <summary>受強烈冬季季候風影響，本港天氣寒冷，今早各區氣溫普遍下降至10至12度，高地氣溫顯著較低，大帽山最低曾降至1.1度。 天文台預測，今日天氣寒冷及乾燥，下午大致多雲，晚上漸轉天晴，新界部分地區嚴寒。隨著季候風緩和，預料下周二起氣溫回升，預測星...</summary>
+    <published>2026-12-26T12:27:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882895-20261226.htm</id>
     <title>受強烈冬季季候風影響　本港風勢頗大早晚寒冷</title>
-    <updated>2026-12-26T11:34:00+08:00</updated>
+    <updated>2026-12-26T03:34:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882895_1_20261226113432.jpg&q=75"/>
 </p>
 <p>天文台表示，受到強烈冬季季候風影響，本港風勢頗大，早晚寒冷，明日市區最低氣溫在9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 天文台提醒市民注意保暖，並關顧長者及慢性病患者，又說由於風勢頗大，空曠地方、特別是高地風寒效應明顯，提醒市民、尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。 天文台又說，受到天文大潮及季候風的共同影響，預料本港今晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。
@@ -25,7 +62,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882894-20261226.htm</id>
     <title>金正恩與女兒等出席三池淵市北胞胎山地區滑雪度假村完工典禮</title>
-    <updated>2026-12-26T11:31:00+08:00</updated>
+    <updated>2026-12-26T03:31:00+00:00</updated>
     <content type="html"><![CDATA[
 <p>朝鮮三池淵市北胞胎山地區的滑雪度假村，日前舉行完工典禮，領袖金正恩與家人出席。 朝中社發布照片，見到金正恩在多名官員陪同下主持剪綵儀式，也見到金正恩的女兒金主愛穿著黑色大衣滑雪。 報道指，這處現代化度假村設有滑雪場、酒店、及商業與公共餐飲設施。 金正恩視察後表示十分滿意，說度假村項目是朝鮮勞動黨建設政策的縮影，也是象徵社會主義文明進步的驕傲之作。 朝中社上月亦曾經公布金正恩視察三池淵市一處旅遊區建設工地的消息，當時亦有公開金主愛滑雪的照片。
 </p>]]></content>
@@ -652,43 +689,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882832-20261225.htm"/>
     <summary>一名已接種本年度流感疫苗的11歲男童，被診斷為甲型流感併發腦病變，目前情況嚴重。 男童以往健康良好，本月13日發燒及咳嗽帶痰，同日及本月15日兩度到私家診所求診。他於12月20日因出現疲倦及反應遲緩，被帶到私家醫院求診，同日獲轉介到瑪嘉烈醫...</summary>
     <published>2026-12-25T15:36:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm</id>
-    <title>機場南停機坪交通意外　載維修工小巴疑與拖頭相撞致9人傷</title>
-    <updated>2026-12-25T14:36:51.418967+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882830_1_20261225154733.jpg&q=75"/>
-</p>
-<p>機場禁區內發生交通意外，9人受傷。 事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882830-20261225.htm"/>
-    <summary>機場禁區內發生交通意外，9人受傷。 事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。 編輯：任順熙</summary>
-    <published>2026-12-25T15:12:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm</id>
-    <title>韓國海關旅客網上申報系統疑遭攻擊　或致86萬名旅客資料外洩</title>
-    <updated>2026-12-25T14:36:51.418967+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882828_1_20261225143933.jpg&q=75"/>
-</p>
-<p>韓國海關一個旅客網上申報系統，懷疑遭受網絡攻擊，可能導致86萬名旅客的個人資料，包括姓名、出生日期、護照號碼前三位數字等外洩。 韓國關稅廳說，星期二發現系統有異常情況，懷疑黑客利用人工智能技術攻擊網上申報系統，已即時採取緊急安全措施予以阻止，正調查事故原因及實際影響範圍。 另外，日本數字相古川俊治表示，政府面向「個人編號卡」持有人設立的網站系統，遭到未經授權存取，大約30萬人的個人資料，包括個人編號可能外洩。 他說，相關部門本月19日檢測到有關系統遭到非法訪問，當日起切斷與外部的通信，並展開調查。作為預防措施，系統已暫停運作，遷居申報等部分服務目前無法使用。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm"/>
-    <summary>韓國海關一個旅客網上申報系統，懷疑遭受網絡攻擊，可能導致86萬名旅客的個人資料，包括姓名、出生日期、護照號碼前三位數字等外洩。 韓國關稅廳說，星期二發現系統有異常情況，懷疑黑客利用人工智能技術攻擊網上申報系統，已即時採取緊急安全措施予以阻止...</summary>
-    <published>2026-12-25T14:39:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882827-20261225.htm</id>
-    <title>阿根廷新增一宗漢坦病毒感染病例</title>
-    <updated>2026-12-25T14:36:51.418967+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882827_1_20261225142100.jpg&q=75"/>
-</p>
-<p align="center"><em>阿根廷新增一宗漢坦病毒感染病例</em>
-</p>
-<p>阿根廷通報新增一宗漢坦病毒感染病例。 內烏肯省衛生部門表示，患者是一名年輕男子，本月19日出現發燒、呼吸困難、嘔吐、腹瀉和肌肉痛等病徵，22日入院，由於患者病情惡化，其後轉到省首府內烏肯市一間醫院繼續接受治療。 衛生部門正在調查患者的密切接觸者，目前有3人正在居家隔離，目前未有證據顯示患者與今年較早時「洪迪厄斯號」郵輪爆發的漢坦病毒疫情存在關連。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882827-20261225.htm"/>
-    <summary>阿根廷通報新增一宗漢坦病毒感染病例。 內烏肯省衛生部門表示，患者是一名年輕男子，本月19日出現發燒、呼吸困難、嘔吐、腹瀉和肌肉痛等病徵，22日入院，由於患者病情惡化，其後轉到省首府內烏肯市一間醫院繼續接受治療。 衛生部門正在調查患者的密切接...</summary>
-    <published>2026-12-25T14:21:00+08:00</published>
   </entry>
 </feed>

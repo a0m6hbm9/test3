@@ -1,3 +1,111 @@
+### 兀兰关卡出境交通拥堵 前往新山需至少两个小时
+
+*2026-12-26 12:31｜8world*
+
+兀兰关卡出境交通繁忙，前往马来西亚新山需两个小时以上。移民与关卡局今天（26日）上午11点半在Facebook发文说，马来西亚方向的车龙回堵，导致兀兰关卡出境交通阻塞，公众可能面对更长时间的延误，并吁请开车人士出发前先查看交通情况。根据手机应用程序checkpoint.sg，截至中午12点14分，从兀兰关卡出境到马来西亚预计车程为120分钟。Beat The Jam应用则估计，从兀兰关卡出境到马来西亚需要166分钟。据马来西亚媒体《星报》报道，全国出入境管理系统今天（26日）上午9点半起出故障，关卡人员得以人工方式为旅客办理通关手续，多地口岸出现排队现象。报道也说，内政部透露，此次系统故障波及全国几乎所有114个关卡，其中包括56个海路关卡、30个陆路关卡和28个机场关卡。
+
+摘要：兀兰关卡出境交通繁忙，前往马来西亚新山需两个小时以上。
+
+移民与关卡局说，马来西亚方向的车龙回堵， 公众可能面对更长时间的延误。
+
+根据Beat The Jam应用则估计，从兀兰关卡出境到马来西亚需要166分钟。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/woodlands_causeway.jpg?w=1200&ssl=1&quality=75"></div>
+
+新柔长堤12月26日中午交通情况。(图：陆路交通管理One Motoring网站)
+
+兀兰关卡出境交通繁忙，前往马来西亚新山需两个小时以上。
+
+移民与关卡局今天（26日）上午11点半在Facebook发文说，马来西亚方向的车龙回堵，导致兀兰关卡出境交通阻塞，公众可能面对更长时间的延误，并吁请开车人士出发前先查看交通情况。
+
+根据手机应用程序checkpoint.sg，截至中午12点14分，从兀兰关卡出境到马来西亚预计车程为120分钟。Beat The Jam应用则估计，从兀兰关卡出境到马来西亚需要166分钟。
+
+据马来西亚媒体《星报》报道，全国出入境管理系统今天（26日）上午9点半起出故障，关卡人员得以人工方式为旅客办理通关手续，多地口岸出现排队现象。
+
+报道也说，内政部透露，此次系统故障波及全国几乎所有114个关卡，其中包括56个海路关卡、30个陆路关卡和28个机场关卡。
+
+標籤：兀兰关卡、Woodlands Checkpoint、新柔长堤、Immigration and Checkpoint Authority、移民与关卡局
+
+
+---
+### 马国移民通关系统大瘫痪 新马两陆路关卡大排长龙
+
+*2026-12-26 12:24｜8world*
+
+摘要：马来西亚移民通关系统26日上午严重故障，全国114个关卡几乎全受影响，数以万计旅客排长龙。
+
+电脑通关系统和相关应用无法使用，移民局人员被迫为本国和外国旅客人工办理通关。
+
+受影响包括56个海路、30个陆路和28个机场关卡；当局仍在抢修系统。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_7.png?w=1200&ssl=1&quality=75"></div>
+
+马国移民通关系统严重故障，全国关卡大排长龙。（图：Facebook@Yisiang Lee，Facebook@Toh Yew Lye）
+
+马来西亚移民通关系统发生严重技术故障，马国全国114个关卡几乎全部受到影响，包括与新加坡衔接的两个陆路关卡，导致数以万计的旅客大排长龙。
+
+马国媒体《星报》（The Star）报道，从今天（26日）上午9点半起，所有电脑通关系统及相关应用程序据信均无法使用，移民局人员被迫以人工方式为本国及外国旅客办理通关手续。
+
+马国内政部一名官员透露，全国56个海路、30个陆路及28个机场关卡几乎都受到影响，包括吉隆坡国际机场第一及第二搭客大厦。
+
+受影响的系统包括MyBorderPass二维码通关系统、国家综合移民系统（NIISe）及马来西亚移民系统（myIMMs）。故障可能源于布城的移民局主要数据中心。
+
+当局已调派移民局人员及志愿警卫团成员，到新山苏丹依斯干达大厦、苏丹阿布峇卡关卡及全国其他主要关卡维持秩序。
+
+新山关卡的移民局人员须逐一检查旅客的护照，人龙甚至延伸至大厦外。
+
+适逢圣诞假期出游高峰期，当局正设法恢复系统运作，并呼吁旅客提前规划行程，出发前留意官方社交媒体发布的消息。
+
+这是过去三年来，新马两个陆路关卡的自动通关闸门第六次发生严重故障。
+
+去年7月也曾发生类似事故，涉及200个自动通关闸门，系统耗时超过24小时才恢复运作。
+
+每当系统发生故障，数以万计的旅客便受到影响，其中以年长者和儿童最为辛苦，须等候长达两个小时才能通关。
+
+標籤：马来西亚、技术故障、关卡、大排长龙
+
+
+---
+### 东部三个新地铁站正式启用 中午迎来首批乘客
+
+*2026-12-26 12:21｜8world*
+
+摘要：汤申-东海岸线第五阶段和滨海市区线第三阶段延长线26日中午正式通车。
+
+勿洛南、双溪勿洛及锡林三个新地铁站迎来首批乘客。
+
+汤东线和市区延长线新开路段长分别为2.1公里以及2.2公里。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4211.jpg?w=1200&ssl=1&quality=75"></div>
+
+交通部长萧振祥出席三个新地铁站的启用仪式。（图：亚洲新闻台/Lim Li Ting）
+
+汤申-东海岸线第五阶段和滨海市区线第三阶段延长线今天中午正式通车。三个新地铁站勿洛南、双溪勿洛及锡林站中午12点开始，迎来首批乘客。
+
+交通部长兼财政部第二部长萧振祥今天（26日）为三个新地铁站主持启用仪式，并搭乘首趟通往三个地铁站的列车。一些基层领袖也受邀出席活动。
+
+不少居民和地铁迷一早就来到勿洛南地铁站外等候，准备抢搭列车。有些早在上午11点半之前就已经抵达。
+
+汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
+
+配合汤东线第五阶段通车，陆路交通管理局出版纪念册，回顾这条地铁线从构思、规划到建成的历程。
+
+標籤：汤东线、滨海市区线
+
+
+---
 ### 诚信党副主席促扎希暂卸主席职务 让巫统独立评估立场
 
 *2026-12-26 11:00｜8world*
@@ -14,7 +122,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=1200&ssl=1&quality=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -50,7 +158,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.46.59_pm.jpeg%3Fitok%3Dtryxg4qU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.46.59_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 年底物品收集站内堆满了各式各样的物品。（图：公众提供）
 
@@ -60,7 +168,7 @@
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -74,9 +182,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=1200&ssl=1&quality=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -108,7 +216,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_6.png%3Fitok%3DYIgOoSI3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_6.png?w=1200&ssl=1&quality=75"></div>
 
 日本这个周末预计迎来入冬以来最强的冷空气。（图：日本放送协会NHK）
 
@@ -140,7 +248,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_5.png%3Fitok%3D__Q7oyVe&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_5.png?w=1200&ssl=1&quality=75"></div>
 
 中国一名45岁女子冒用女儿证件出境。（图：羊城晚报）
 
@@ -174,7 +282,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_hero_image_0.jpg%3Fitok%3D7TraO-lx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_hero_image_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 骆建佑在社媒上透露自己即将再次当爸。（图：Instagram/lohkeanyew）
 
@@ -186,7 +294,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 这则贴文附上骆建佑与家人在马来西亚槟城欢度圣诞的照片和视频。在其中一段视频中，他与太太和孩子，站在圣诞树前的暗色轮廓，而太太的孕肚已相当明显。骆建佑在贴文中并未透露，二宝的预产期是何时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_wife.jpg?w=1200&ssl=1&quality=75"></div>
 
 骆建佑太太的孕肚已相当明显。（图：Instagram/lohkeanyew）
 
@@ -214,7 +322,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Ftpe%2520accident%2520edited.jpg%3Fitok%3DiLImmeml&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/tpe%20accident%20edited.jpg?w=1200&ssl=1&quality=75"></div>
 
 涉事德士的车头严重损毁，有拖车到场处理。（图：TikTok/Desiree Oh）
 
@@ -244,7 +352,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_10.36.24_am.jpeg%3Fitok%3Db6lwfXpJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_10.36.24_am.jpeg?w=1200&ssl=1&quality=75"></div>
 
 我国东海岸综合车厂创下吉尼斯世界纪录，成为全球最大的叠层式地铁车厂建筑。（视频截图：Facebook/陆路交通管理局）
 
@@ -276,7 +384,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fus.jpg%3Fitok%3Di1q2qzEC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/us.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
 
@@ -355,90 +463,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 院方表示，正针对事件展开调查，并采取适当措施应对。
 
 標籤：安微尼亚山医院、IT Security Incident
-
-
----
-### 印尼林贾尼火山明年元旦起暂停登山活动三个月
-
-*2026-12-26 10:35｜8world*
-
-摘要：印尼龙目岛林贾尼火山明年1月1日至3月31日暂停登山活动。
-
-林贾尼国家公园管理局说，关闭是为让生态系统恢复，并防范极端天气和自然灾害风险。
-
-年底登山游客最迟本月29日订票、31日出发，明年1月3日前离园；已购票者可按票面日期登山。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
-
-印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
-
-印度尼西亚旅游胜地龙目岛的林贾尼火山（Mount Rinjani），将从明年1月1日起暂停登山活动三个月，直到3月31日。
-
-印尼安塔拉通讯社报道，林贾尼国家公园管理局表示，暂时关闭登山路线是为了让公园的生态系统得到恢复，同时防范极端天气及相关自然灾害带来的风险。
-
-有意在今年底登山的游客，最迟必须在本月29日订票，并在31日出发登山，明年1月3日之前离开国家公园。已经购票的游客仍可按照门票注明的日期登山。
-
-关闭措施涵盖所有登山路线的入口。当局促请游客和当地居民留意相关安排，提前规划行程。
-
-標籤：印度尼西亚、龙目岛、林贾尼火山、Mount Rinjani
-
-
----
-### 美国军舰在圣诞节期间出现在古巴附近海域
-
-*2026-12-26 10:25｜8world*
-
-摘要：美国一艘军舰平安夜出现在距古巴海岸约12公里海域，加剧美古紧张下古巴民众对军事袭击的忧虑。
-
-美军近日在加勒比海及关塔那摩湾基地附近军演；古巴已调整国防计划、加强戒备。
-
-美国切断古巴燃料供应后双边关系恶化；特朗普政府多次暗示可能入侵，古巴誓言抵抗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_2.png%3Fitok%3Dg8008Zbz&q=75"></div>
-
-美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
-
-美国一艘军舰在圣诞节期间出现在古巴附近海域。随着美古关系日趋紧张，古巴民众对美国可能发动军事袭击的忧虑加剧。
-
-路透社核实的一段社交媒体视频显示，一艘游轮的乘客在平安夜发现美国军舰出现在距离古巴海岸约12公里的海域。乘客也看到军舰上有直升机。
-
-美军近日在加勒比海展开一系列海上和两栖军事演习，包括在美国位于古巴关塔那摩湾的海军基地附近举行军演。古巴政府也已调整国防计划，加强军事戒备，以应对美国可能发动的袭击。
-
-美军南方司令部和古巴驻美国大使馆都没有立即回应路透社的询问。
-
-美国几个月前切断古巴的燃料供应后，两国关系持续恶化，古巴的经济危机进一步加剧，旅游业也受到重创。
-
-美国总统特朗普领导的政府多次暗示可能入侵古巴。古巴政府则誓言抵抗任何企图推翻古巴社会主义制度的行动。
-
-標籤：美国军舰、圣诞节、古巴 Cuba
-
-
----
-### 东部三个新地铁站正式启用 中午迎来首批乘客
-
-*2026-12-26 12:21｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4211.jpg%3Fitok%3DCJ4oDP-K&q=75"></div>
-
-交通部长萧振祥出席三个新地铁站的启用仪式。（图：亚洲新闻台/Lim Li Ting）
-
-汤申-东海岸线第五阶段和滨海市区线第三阶段延长线今天中午正式通车。三个新地铁站勿洛南、双溪勿洛及锡林站中午12点开始，迎来首批乘客。
-
-交通部长兼财政部第二部长萧振祥今天（26日）为三个新地铁站主持启用仪式。居住在沿线的基层领袖也受邀出席活动。
-
-汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
-
-配合汤东线第五阶段通车，陆路交通管理局出版纪念册，回顾这条地铁线从构思、规划到建成的历程。
-
-標籤：汤东线、滨海市区线
 
 
 ---
@@ -674,77 +698,33 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 
 ---
-### 紫色企鹅“回家”过圣诞 刘洁敏感谢热心公众帮助
+### 印尼林贾尼火山明年元旦起暂停登山活动三个月
 
-*2026-12-25 17:03｜8world*
+*2026-12-26 10:35｜8world*
 
-一只、两只、三只……八只企鹅齐聚圣诞树旁，拍下一张可爱的家族“全家福”！人力部代部长兼数码发展及新闻部高级政务部长刘洁敏早前因幼子心爱的紫色企鹅玩偶不见了，在网上发文求助，希望公众帮忙寻找遗失的企鹅玩偶，并向准备到澳大利亚度假的家长求助。结果真的有热心人士从澳大利亚菲利普岛带回同款玩偶，加上朋友送来另外两只企鹅，让企鹅一家在圣诞节得以一家欢聚。刘洁敏今天（25日）在Instagram上分享了这段趣味十足的定格动画视频。视频中，企鹅玩偶一只接一只登场，陆续聚集在迷你圣诞树旁，最终八只企鹅齐齐入镜，上演了一场温馨的圣诞节大团圆。刘洁敏在帖文中表示，澳大利亚菲利普岛（Phillip Island）的企鹅白天出海，每到日落时分，便会摇摇摆摆地走上沙滩，返回巢穴与家人团聚。她特别感谢一名“神秘圣诞老人”，将紫色企鹅从遥远的菲利普岛带回我国。刘洁敏透露，自从上次发文求助后，还有热心朋友送来了另外两只企鹅玩偶，让企鹅家族再添新成员。一只企鹅牵动众多网民的心 热心人士纷纷伸援手《8视界新闻网》早前报道，刘洁敏小儿子心爱的紫色企鹅玩偶上个月在星耀樟宜或樟宜机场遗失。于是，刘洁敏上网发文求助，希望近期到菲利普岛度假的家长，能帮忙在当地礼品店购买一只同款紫色企鹅玩偶。没想到，这则寻觅企鹅的帖文吸引许多人点赞，不少热心网民纷纷响应，还有人主动分享网上售卖同款企鹅玩偶的链接。这场企鹅团圆记，也让刘洁敏再次感受到人与人之间的善意。“这段经历让我们体会到，有时那些意想不到的人，也十分乐意伸出援手。”刘洁敏感谢当时身在菲利普岛并主动提出帮忙的国人、热心分享网上购物链接的民众，也感谢大家发来的私信。
+摘要：印尼龙目岛林贾尼火山明年1月1日至3月31日暂停登山活动。
 
-摘要：人力部代部长兼数码发展及新闻部高级政务部长刘洁敏早前在网上为小儿子寻觅紫色企鹅玩偶，如今在热心人士的帮助下，紫色企鹅终于跨洋来报到，赶上圣诞大团圆。
+林贾尼国家公园管理局说，关闭是为让生态系统恢复，并防范极端天气和自然灾害风险。
 
-刘洁敏今天在Instagram分享一段趣味十足的定格动画视频，八只企鹅玩偶陆续聚集在迷你圣诞树旁，组成一张温馨的企鹅家族“全家福”。
-
-刘洁敏感谢热心民众纷纷伸出援手，让她再次感受到人与人之间的善意。
+年底登山游客最迟本月29日订票、31日出发，明年1月3日前离园；已购票者可按票面日期登山。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Funtitled_design.jpg%3Fitok%3Dfes7hm-4&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
 
-人力部代部长兼数码发展及新闻部高级政务部长刘洁敏晒了一张企鹅全家福。(图：Instagram/刘洁敏）
+印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
 
-一只、两只、三只……八只企鹅齐聚圣诞树旁，拍下一张可爱的家族“全家福”！
+印度尼西亚旅游胜地龙目岛的林贾尼火山（Mount Rinjani），将从明年1月1日起暂停登山活动三个月，直到3月31日。
 
-人力部代部长兼数码发展及新闻部高级政务部长刘洁敏早前因幼子心爱的紫色企鹅玩偶不见了，在网上发文求助，希望公众帮忙寻找遗失的企鹅玩偶，并向准备到澳大利亚度假的家长求助。
+印尼安塔拉通讯社报道，林贾尼国家公园管理局表示，暂时关闭登山路线是为了让公园的生态系统得到恢复，同时防范极端天气及相关自然灾害带来的风险。
 
-结果真的有热心人士从澳大利亚菲利普岛带回同款玩偶，加上朋友送来另外两只企鹅，让企鹅一家在圣诞节得以一家欢聚。
+有意在今年底登山的游客，最迟必须在本月29日订票，并在31日出发登山，明年1月3日之前离开国家公园。已经购票的游客仍可按照门票注明的日期登山。
 
-刘洁敏今天（25日）在Instagram上分享了这段趣味十足的定格动画视频。
+关闭措施涵盖所有登山路线的入口。当局促请游客和当地居民留意相关安排，提前规划行程。
 
-视频中，企鹅玩偶一只接一只登场，陆续聚集在迷你圣诞树旁，最终八只企鹅齐齐入镜，上演了一场温馨的圣诞节大团圆。
-
-刘洁敏在帖文中表示，澳大利亚菲利普岛（Phillip Island）的企鹅白天出海，每到日落时分，便会摇摇摆摆地走上沙滩，返回巢穴与家人团聚。
-
-她特别感谢一名“神秘圣诞老人”，将紫色企鹅从遥远的菲利普岛带回我国。
-
-刘洁敏透露，自从上次发文求助后，还有热心朋友送来了另外两只企鹅玩偶，让企鹅家族再添新成员。
-
-《8视界新闻网》 早前报道 ，刘洁敏小儿子心爱的紫色企鹅玩偶上个月在星耀樟宜或樟宜机场遗失。
-
-于是，刘洁敏上网发文求助，希望近期到菲利普岛度假的家长，能帮忙在当地礼品店购买一只同款紫色企鹅玩偶。
-
-没想到，这则寻觅企鹅的帖文吸引许多人点赞，不少热心网民纷纷响应，还有人主动分享网上售卖同款企鹅玩偶的链接。
-
-这场企鹅团圆记，也让刘洁敏再次感受到人与人之间的善意。
-
-“这段经历让我们体会到，有时那些意想不到的人，也十分乐意伸出援手。”
-
-刘洁敏感谢当时身在菲利普岛并主动提出帮忙的国人、热心分享网上购物链接的民众，也感谢大家发来的私信。
-
-標籤：圣诞节、人力部代部长兼数码发展及新闻部高级政务部长刘洁敏、企鹅、Australia、christmas、penguin
-
-
----
-### 马国移民通关系统严重故障 全国关卡大排长龙
-
-*2026-12-26 12:24｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_7.png%3Fitok%3DuPCUqgOH&q=75"></div>
-
-马国移民通关系统严重故障，全国关卡大排长龙。（图：Facebook@Yisiang Lee，Facebook@Toh Yew Lye）
-
-马来西亚移民通关系统发生严重技术故障，导致马国全国114个关卡几乎全部受到影响，数以万计的旅客大排长龙。
-
-马国《星报》（The Star）报道，从今天（26日）上午9点半起，所有电脑通关系统及相关应用程序据信均无法使用，移民局人员被迫以人工方式为本国及外国旅客办理通关手续。
-
-马国内政部一名官员透露，受影响的关卡包括56个海路关卡、30个陆路关卡及28个机场关卡。其中，砂拉越拥有最多关卡，共34个，其次是柔佛州的16个及沙巴州的14个。此次系统故障不仅影响外国旅客，也波及马国公民。
-
-受影响的系统包括MyBorderPass二维码通关系统、国家综合移民系统（NIISe）及马来西亚移民系统（myIMMs）。
-
-当局形容此次故障情况严重，截至发稿时，仍在设法恢复系统运作。
-
-標籤：马来西亚、技术故障、关卡、大排长龙
+標籤：印度尼西亚、龙目岛、林贾尼火山、Mount Rinjani
 
 
 ---
@@ -762,7 +742,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012_0.png%3Fitok%3DWBDJN1tg&q=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
 
 适逢圣诞假期，不少游客前往马来西亚云顶高原度假，导致缆车站人潮拥挤。有游客申诉，排队等候长达三小时仍无法搭上缆车，最终因双脚疲累而放弃。
 
@@ -794,7 +774,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fistock-2249443361.jpg%3Fitok%3D6kKMcK6j&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/istock-2249443361.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 印度尼西亚苏拉威西地区发生5.5级地震。
 
@@ -1091,6 +1071,40 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 扎哈鲁丁指出，党内领袖遵从党的决定，并不意味着他们认同有关决定。
 
 標籤：马国国阵退出团结政府、UMNO、巫统、政治分析员、国家利益
+
+
+---
+### 美国军舰在圣诞节期间出现在古巴附近海域
+
+*2026-12-26 10:25｜8world*
+
+摘要：美国一艘军舰平安夜出现在距古巴海岸约12公里海域，加剧美古紧张下古巴民众对军事袭击的忧虑。
+
+美军近日在加勒比海及关塔那摩湾基地附近军演；古巴已调整国防计划、加强戒备。
+
+美国切断古巴燃料供应后双边关系恶化；特朗普政府多次暗示可能入侵，古巴誓言抵抗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_2.png?w=1200&ssl=1&quality=75"></div>
+
+美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
+
+美国一艘军舰在圣诞节期间出现在古巴附近海域。随着美古关系日趋紧张，古巴民众对美国可能发动军事袭击的忧虑加剧。
+
+路透社核实的一段社交媒体视频显示，一艘游轮的乘客在平安夜发现美国军舰出现在距离古巴海岸约12公里的海域。乘客也看到军舰上有直升机。
+
+美军近日在加勒比海展开一系列海上和两栖军事演习，包括在美国位于古巴关塔那摩湾的海军基地附近举行军演。古巴政府也已调整国防计划，加强军事戒备，以应对美国可能发动的袭击。
+
+美军南方司令部和古巴驻美国大使馆都没有立即回应路透社的询问。
+
+美国几个月前切断古巴的燃料供应后，两国关系持续恶化，古巴的经济危机进一步加剧，旅游业也受到重创。
+
+美国总统特朗普领导的政府多次暗示可能入侵古巴。古巴政府则誓言抵抗任何企图推翻古巴社会主义制度的行动。
+
+標籤：美国军舰、圣诞节、古巴 Cuba
 
 
 ---
@@ -2286,6 +2300,100 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 
 ---
+### 泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
+
+*2026-12-26 11:41｜陈祎婷*
+
+行李还没到，泰迪熊先来了！泰国曼谷素万那普机场（Suvarnabhumi Airport）配合圣诞佳节，于12月24日及25日向抵境的国际旅客免费派送2000只白色泰迪熊，为旅客送上暖心的节日惊喜。机场别出心裁地将一只只可爱的白色泰迪熊放在行李输送带上，让原本等待领取行李的旅客收获意外惊喜，现场洋溢着欢乐的节日气氛。素万那普机场也在社交媒体分享这一温馨画面，并俏皮写道：“当行李输送带变成快乐输送带。”这项圣诞送礼活动在机场客运大楼二楼的国际抵境大厅举行，收到礼物的旅客包括搭乘北欧航空（Scandinavian Airlines）SK973航班从丹麦哥本哈根抵境，以及搭乘英国航空（British Airways）BA2231航班从英国伦敦抵境的旅客。机场希望通过这份小礼物，让旅客在圣诞期间的旅程中增添一段美好的回忆，为泰国之旅留下难忘的印象。
+
+摘要：泰国曼谷素万那普机场配合圣诞节，于12月24日及25日向国际抵境旅客免费送出2000只白色泰迪熊。
+
+机场把泰迪熊放上行李输送带，让等候领行李的旅客收获意外惊喜，现场洋溢欢乐节日气氛。
+
+活动在国际抵境大厅举行，北欧航空SK973及英国航空BA2231部分旅客获赠礼物，机场盼为旅程增添美好回忆。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div>
+
+失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div>
+
+（图：Suvarnabhumi Airport FB）
+
+泰国曼谷素万那普机场（Suvarnabhumi Airport）配合圣诞佳节，于12月24日及25日向抵境的国际旅客免费派送2000只白色泰迪熊，为旅客送上暖心的节日惊喜。
+
+机场别出心裁地将一只只可爱的白色泰迪熊放在行李输送带上，让原本等待领取行李的旅客收获意外惊喜，现场洋溢着欢乐的节日气氛。
+
+素万那普机场也在社交媒体分享这一温馨画面，并俏皮写道：“当行李输送带变成快乐输送带。”
+
+这项圣诞送礼活动在机场客运大楼二楼的国际抵境大厅举行，收到礼物的旅客包括搭乘北欧航空（Scandinavian Airlines）SK973航班从丹麦哥本哈根抵境，以及搭乘英国航空（British Airways）BA2231航班从英国伦敦抵境的旅客。
+
+机场希望通过这份小礼物，让旅客在圣诞期间的旅程中增添一段美好的回忆，为泰国之旅留下难忘的印象。
+
+標籤：Suvarnabhumi airport、素万那普机场、Thailand、泰国
+
+
+---
+### 和新加坡富商离婚3年，徐若瑄揭婚变内幕
+
+*2026-12-26 11:07｜vibes by 8world*
+
+摘要：徐若瑄离婚后受访谈人生体悟，强调女性要经济独立，才能在关系中保有自尊与选择权。
+
+徐若瑄直言反感“付钱的人说话很大声”，认为再有钱也不该以金钱压人，尊重比物质更重要。
+
+谈到育儿，徐若瑄曾因儿子把坏情绪留给自己而受挫，后来理解那是孩子对妈妈的信任，也要引导孩子表达情绪。
+
+徐若瑄表示，忙于事业与家庭之余仍要照顾身心健康，把握当下，珍惜陪伴家人的时间。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+（综合讯） 台湾女星徐若瑄2023年宣布与新加坡海运富商李云峰结束9年婚姻，两人育有一子Dalton。离婚后的她一边忙于演艺事业，一边陪伴儿子成长。
+
+近日，徐若瑄接受网络节目专访，谈及感情观、亲子关系及人生体悟，强调女性经济独立的重要性，更直言最讨厌“付钱的那个人说话很大声”。
+
+经历一段婚姻后，徐若瑄对女性经济自主有了更深刻的体悟。她认为，无论另一半有多疼爱自己，女性仍须具备经济独立的能力，因为没有人知道未来会发生什么事。
+
+主持人Peggy提到，女性拥有独立的经济能力，在婚姻中受到不公平对待时，便有底气勇敢离开。徐若瑄对此深表认同，直呼：“对，我刚才不好意思讲这么直接。”
+
+她接着坦言：“我很讨厌的事情就是付钱的那个人说话很大声。自尊心都没了，这样对吗？”
+
+徐若瑄也强调，无论经济条件有多优渥，都不应该仗着自己有钱而不尊重他人，“拿钱砸人这件事，千万不要，我们就算有钱也不要拿钱砸人，要尊重”。
+
+她也强调，经济独立是女性最大的底气，女性必须成为自己人生的老板，掌握人生的方向盘。
+
+事实上，徐若瑄14岁便因家庭因素开始赚钱养家，从小养成分配金钱的习惯。她也将自己比喻为一棵圣诞树，外表看似坚强、不轻易倒下，但仍需要家人及工作团队的陪伴与支持，让人生更加丰富，不再孤单。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+除了分享感情观，徐若瑄也谈及与儿子的相处点滴。她坦言，过去曾因儿子总是将脾气、不耐烦及不开心的一面留给自己而感到挫折，直到后来读到一篇文章，才逐渐转换心态。
+
+她意识到，孩子或许是因为最信任妈妈、在妈妈身边最有安全感，才愿意展现自己不完美的一面。
+
+徐若瑄认为，亲近的人有时会通过发脾气传递求救信号，因此除了理解孩子的感受，也要教导孩子如何正确表达情绪。
+
+至于如何兼顾工作、家庭与自我，徐若瑄认为，保持快乐非常重要，无论生活多忙碌，都不能忽略自己的身心健康，并尽量确保每天有7至8小时的睡眠。
+
+她也感性分享，人生除了要有目标，更要懂得把握当下，因为时间不等人，想拥抱的人就要赶快去拥抱，也别忽略陪伴家人的珍贵时光。
+
+標籤：徐若瑄、Vivian Hsu
+
+
+---
 ### 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
 *2026-12-26 10:25｜vibes by 8world*
@@ -2304,15 +2412,15 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
+泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
-上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_8.jpg%3Fitok%3DSNcFZ92L&q=75"></div>
-
-港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DJje65lZy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
 
 资深艺人谢贤今年7月离世，家人一度陷入丧亲之痛。随着时间推移，女儿谢婷婷与母亲狄波拉逐渐走出阴霾。谢婷婷近日在社交媒体分享一家人来新加坡欢度圣诞节的照片，温馨画面引起网民关注。
 
@@ -2346,11 +2454,11 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_8.jpg%3Fitok%3DSNcFZ92L&q=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DJje65lZy&q=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：陈祎婷）</em></p>
 
 来自中国上海的烘焙连锁品牌 HOT CRUSH （趁热集合）正式进军新加坡，于怡丰城（ VivoCity ）开设本地首家旗舰店，带来 30 多款法式酥皮点心、创意面包及特调饮品。
 
@@ -2368,7 +2476,7 @@ HOT CRUSH 创立于 2022 年，以新鲜现制、现烤出炉为主打，品牌�
 
 他认为，新加坡华人居多，其实饮食口味与中国消费者相似，加上如今消费者越来越注重健康，口味调适或许在于甜度和咸度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_3.jpg%3Fitok%3DaA_gLWAn&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_3.jpg?w=1200&ssl=1&quality=75"></div>
 
 趁热开心果奶酪核桃马卡龙（摄影：陈祎婷）
 
@@ -2376,7 +2484,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 趁热奶酪核桃马卡龙打破传统法式马卡龙小巧圆润的造型，以长条形呈现，选用核桃搭配新西兰奶油奶酪。带有颗粒感的核桃外壳与细腻香滑的奶酪内馅形成口感对比，坚果香气与奶酪的香甜相互交织，吃起来别有一番风味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_4.jpg%3Fitok%3DJDWxIBb9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_4.jpg?w=1200&ssl=1&quality=75"></div>
 
 比利时黑巧刨花甘纳许蛋糕（摄影：陈祎婷）
 
@@ -2384,7 +2492,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 饮品方面有泰式奶茶拿铁、开心果拿铁、紫山药拿铁、美式咖啡等选择，可搭配不同风味的美食享用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_7.jpg%3Fitok%3DbIDcw9NK&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_7.jpg?w=1200&ssl=1&quality=75"></div>
 
 店面装潢以暖桃色为主调，搭配圆润的线条设计及暖色灯光，营造温馨的烘焙空间。店内设有开放式烘焙工作区及靠窗座位，消费者除了外带，也可坐下来享用面包、甜点和饮品。
 
@@ -2395,54 +2503,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 地点：怡丰城（ VivoCity ）， 1 HarbourFront Walk, Singapore 098585 时间： 12pm – 10pm
 
 標籤：趁热集合、hot crush
-
-
----
-### 港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症
-
-*2026-12-26 08:21｜vibes by 8world*
-
-摘要：张达明2011年在事业高峰确诊第三期鼻咽癌，完成《花心大丈夫》演出后才求医；虽成功抗癌，却因化疗致体内铂含量一度超标63倍，留下麻痹等后遗症。
-
-近3年，张达明再出现重影、听力退化、口齿不清等状况。抗癌期间获吴镇宇、周润发等好友支持，周润发更每天6.30am陪他慢跑锻炼。
-
-张达明2016年与何念慈结束15年婚姻，但仍共同抚养子女；尽管历经病痛与婚变，他保持乐观，继续编剧和演出，并于2020年凭《麦路人》获香港电影金像奖最佳男配角。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DXbrZtYsi&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
-
-（综合讯） 62岁香港艺人张达明2011年确诊第3期鼻咽癌，虽然成功抗癌，却因化疗副作用导致体内重金属铂含量一度超标63倍，留下四肢麻痹、肌肉萎缩等后遗症。
-
-张达明近日接受港媒访问，回顾过去62年的人生，张达明坦言，自己欢笑多于悲伤，“不开心极少，但48岁后，治病的痛多”。
-
-他透露，约3年前开始出现眼睛重影、听力逐渐退化及口齿不清等症状，手脚也不听使唤。尽管身体状况影响日常生活，他仍努力表达自己，没有放弃热爱的编剧工作。
-
-张达明早于1994年创作舞台剧《长河之末》，透过主角辗转多地生活的经历探讨“家”的意义，该剧更勇夺香港舞台剧奖“最佳剧本”、“最佳导演”等4项大奖。
-
-2011年，正值演艺事业高峰的张达明，在舞台剧《花心大丈夫》最后一天彩排时，惊悉自己患上第三期鼻咽癌。
-
-当时他仅将病情告知时任妻子何念慈，并秉持专业精神，强忍流鼻血完成5场公演，直到演出结束后才着手求医。他甚至因担心无力负担医疗费用，一度上网搜寻骨灰龛资料。
-
-经过漫长的电疗及化疗，张达明成功抗癌，却因化疗导致体内重金属铂含量一度超标63倍，引发严重中毒，造成神经系统受损及四肢长期麻痹。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming_2.jpg%3Fitok%3DbYYS4nnc&q=75"></div>
-
-抗癌期间，不少圈中好友向张达明伸出援手。吴镇宇曾教他站桩及气功等，周润发更每天6.30am陪伴他慢跑锻炼。
-
-然而，走过抗癌低谷的张达明，婚姻却亮起红灯。他与陪伴自己接受化疗的何念慈于2016年发表联合声明，宣布结束15年婚姻，并表示会共同抚养一对子女。
-
-张达明后来接受电台节目《旧日的足迹》访问时，谈及离婚原因，表示：“是希望大家会过得好一些，就是这样简单。”他当时也透露自己没有新恋情。
-
-尽管经历病痛及婚姻变故，张达明依然保持乐观心态，直言“其实没什么绝症”，并鼓励大家以愉快的态度面对人生。
-
-他后来陆续重返演艺圈，更于2020年凭电影《麦路人》夺得香港电影金像奖最佳男配角。如今，即使身体饱受后遗症困扰，他仍坚持创作，继续在自己热爱的领域耕耘。
-
-標籤：张达明、Cheung Tat Ming
 
 
 ---
@@ -2462,7 +2522,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_lingzhen.jpg%3Fitok%3DI_bZaS90&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_lingzhen.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）81岁马来西亚 资深华语歌手凌震确诊第4期肺癌，体重骤减11kg。尽管饱受病痛折磨，他仍保持乐观心态，积极寻求治疗。
 
@@ -2500,7 +2560,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_langlang.jpg%3Fitok%3D6Nco94RZ&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_langlang.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 （综合讯） 国际钢琴大师郎朗24日晚在台北国家音乐厅举行独奏会，原是一场备受乐迷期待的音乐盛事，岂料演出期间观众席杂音不断，不仅有人交谈、打呼、擤鼻涕，甚至有人剔牙、喝饮料，现场还传出手机铃声及闹钟声，让不少乐迷大感不满，更有观众在中场休息时提前离场。
 
@@ -2524,149 +2584,53 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 
 ---
-### 圣诞节为什么挂袜子、祝“Merry Christmas”……这些冷知识你知道吗？
+### 港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症
 
-*2026-12-25 16:00｜vibes by 8world*
+*2026-12-26 08:21｜vibes by 8world*
 
-摘要：圣诞老人原型之一是4世纪的Saint Nicholas，他乐善好施，后来逐渐演变成圣诞老人送礼传统。
+摘要：张达明2011年在事业高峰确诊第三期鼻咽癌，完成《花心大丈夫》演出后才求医；虽成功抗癌，却因化疗致体内铂含量一度超标63倍，留下麻痹等后遗症。
 
-圣诞袜习俗源自Saint Nicholas暗中赠金的传说；早期圣诞老人服装颜色不一，Coca-Cola于1931年的广告强化了红衣形象。
+近3年，张达明再出现重影、听力退化、口齿不清等状况。抗癌期间获吴镇宇、周润发等好友支持，周润发更每天6.30am陪他慢跑锻炼。
 
-“Merry Christmas”因长期语言与文化传播而成固定祝福语，Charles Dickens的“A Christmas Carol”也推动其普及。
-
-槲寄生下接吻与北欧神话有关；芬兰罗瓦涅米的圣诞老人总邮局每年都会收到来自190多个国家和地区的信件。
+张达明2016年与何念慈结束15年婚姻，但仍共同抚养子女；尽管历经病痛与婚变，他保持乐观，继续编剧和演出，并于2020年凭《麦路人》获香港电影金像奖最佳男配角。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-圣诞节年年过，但你真的了解这个节日吗？从熟悉的圣诞习俗到意想不到的节日趣闻，今天（25日）就来解锁几个圣诞冷知识，看看哪些会颠覆你的既有印象！
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DXbrZtYsi&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
-我们熟悉的圣诞老人，白胡子、红色衣服、背着一大袋礼物，其实这个角色真的有个历史原型的！圣诞老人的原型之一，是生活在公元4世纪的Saint Nicholas，据说他出生于一个富裕家庭，父母早逝后继承了家产，却没有把财富留给自己，而是选择帮助贫困的人。
+（综合讯） 62岁香港艺人张达明2011年确诊第3期鼻咽癌，虽然成功抗癌，却因化疗副作用导致体内重金属铂含量一度超标63倍，留下四肢麻痹、肌肉萎缩等后遗症。
 
-其中一个广为流传的故事，就是他曾秘密向有需要的家庭送上金钱和帮助，后来，Saint Nicholas乐于助人的形象逐渐演变成圣诞老人送礼物的传统。
+张达明近日接受港媒访问，回顾过去62年的人生，张达明坦言，自己欢笑多于悲伤，“不开心极少，但48岁后，治病的痛多”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_04.jpg%3Fitok%3D-AIsPZsY&q=75"></div>
+他透露，约3年前开始出现眼睛重影、听力逐渐退化及口齿不清等症状，手脚也不听使唤。尽管身体状况影响日常生活，他仍努力表达自己，没有放弃热爱的编剧工作。
 
-圣诞袜几乎是每年布置圣诞装饰时少不了的元素，但为什么是袜子，而不是鞋子或礼物盒？其实这个习俗据说和Saint Nicholas帮助贫困家庭的故事有关，相传他曾偷偷把金子送给一户贫困家庭，金子刚好掉进挂在壁炉旁晾干的袜子里。后来，这个故事逐渐演变成圣诞节挂袜子的习俗，孩子们会在圣诞夜把袜子挂在壁炉旁或床边，期待圣诞老人把礼物放进去。
+张达明早于1994年创作舞台剧《长河之末》，透过主角辗转多地生活的经历探讨“家”的意义，该剧更勇夺香港舞台剧奖“最佳剧本”、“最佳导演”等4项大奖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_02.jpg%3Fitok%3DVfEInhoJ&q=75"></div>
+2011年，正值演艺事业高峰的张达明，在舞台剧《花心大丈夫》最后一天彩排时，惊悉自己患上第三期鼻咽癌。
 
-现在一说到圣诞老人，想必你的脑海中马上浮现红色外套、白色毛边和大胡子的经典造型。不过，圣诞老人并不是从一开始就穿红色衣服！
+当时他仅将病情告知时任妻子何念慈，并秉持专业精神，强忍流鼻血完成5场公演，直到演出结束后才着手求医。他甚至因担心无力负担医疗费用，一度上网搜寻骨灰龛资料。
 
-早期不同地区的圣诞老人形象和服装颜色并不统一，也曾出现绿色、棕色等造型，后来，Coca-Cola于1931年推出的圣诞广告，采用插画家Haddon Sundblom创作的红衣圣诞老人形象，让这个温暖、亲切的角色广受欢迎。
+经过漫长的电疗及化疗，张达明成功抗癌，却因化疗导致体内重金属铂含量一度超标63倍，引发严重中毒，造成神经系统受损及四肢长期麻痹。
 
-不过，红衣圣诞老人并不是Coca-Cola凭空创造的，红色造型在广告出现之前就已经存在，只是这系列广告进一步巩固了大家熟悉的圣诞老人形象。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming_2.jpg%3Fitok%3DbYYS4nnc&q=75"></div>
 
-每年圣诞节，大家都会互相祝福“Merry Christmas”而不是“Happy Christmas”。其实，Merry和Happy都有快乐的意思，Merry带有热闹、欢庆和喜气洋洋的感觉，刚好符合圣诞节聚会、唱圣诞歌和交换礼物的气氛。
+抗癌期间，不少圈中好友向张达明伸出援手。吴镇宇曾教他站桩及气功等，周润发更每天6.30am陪伴他慢跑锻炼。
 
-而这个说法在英语中早有历史，16世纪的书信里已经出现类似表达，到了1843年，英国作家Charles Dickens的经典作品“A Christmas Carol”中广泛使用Merry Christmas，加上同年商业圣诞贺卡开始流行，这句话也逐渐成为大家熟悉的节日祝福语。所以，Merry Christmas并不是随便搭配出来的，而是经过长时间的语言和文化传播，才成为今天的固定说法。
+然而，走过抗癌低谷的张达明，婚姻却亮起红灯。他与陪伴自己接受化疗的何念慈于2016年发表联合声明，宣布结束15年婚姻，并表示会共同抚养一对子女。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_03.jpg%3Fitok%3DbAI2tIPd&q=75"></div>
+张达明后来接受电台节目《旧日的足迹》访问时，谈及离婚原因，表示：“是希望大家会过得好一些，就是这样简单。”他当时也透露自己没有新恋情。
 
-在不少西方圣诞电影里，常常会出现一个浪漫桥段：两个人刚好站在悬挂的槲寄生（Mistletoe）下面，就要交换一个吻。在北欧神话中，爱与美之神Frigg的儿子Baldur曾被槲寄生制成的箭射杀，Frigg的眼泪化作了槲寄生上的白色浆果，使儿子起死回生。为了感谢槲寄生，Frigg发誓，凡是站在槲寄生下的人，都不再相互仇恨，而是要以亲吻来代表爱与宽恕。
+尽管经历病痛及婚姻变故，张达明依然保持乐观心态，直言“其实没什么绝症”，并鼓励大家以愉快的态度面对人生。
 
-过去甚至有一个有趣的小规矩：每亲吻一次，就摘下一颗槲寄生的白色果实，当果实全部摘完，这个“索吻特权”也就结束了。所以，下次在圣诞装饰中看到挂着的槲寄生，就可以带另一半或暧昧对象偷偷交换一个浪漫之吻啦！
+他后来陆续重返演艺圈，更于2020年凭电影《麦路人》夺得香港电影金像奖最佳男配角。如今，即使身体饱受后遗症困扰，他仍坚持创作，继续在自己热爱的领域耕耘。
 
-在芬兰罗瓦涅米（Rovaniemi）的圣诞老人总邮局，每年都会收到来自世界各地的信件，寄信者来自190多个国家和地区，无论是想要礼物，还是单纯想向圣诞老人说声圣诞快乐，都可以试着寄出一封信！
-
-如果想寄信给圣诞老人，可以寄到这个地址： Santa Claus，Tähtikuja 1，96930 Arctic Circle ， Finland。
-
-標籤：圣诞2026、圣诞节、Christmas
-
-
----
-### 泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
-
-*2026-12-26 11:41｜陈祎婷*
-
-行李还没到，泰迪熊先来了！泰国曼谷素万那普机场（Suvarnabhumi Airport）配合圣诞佳节，于12月24日及25日向抵境的国际旅客免费派送2000只白色泰迪熊，为旅客送上暖心的节日惊喜。机场别出心裁地将一只只可爱的白色泰迪熊放在行李输送带上，让原本等待领取行李的旅客收获意外惊喜，现场洋溢着欢乐的节日气氛。素万那普机场也在社交媒体分享这一温馨画面，并俏皮写道：“当行李输送带变成快乐输送带。”这项圣诞送礼活动在机场客运大楼二楼的国际抵境大厅举行，收到礼物的旅客包括搭乘北欧航空（Scandinavian Airlines）SK973航班从丹麦哥本哈根抵境，以及搭乘英国航空（British Airways）BA2231航班从英国伦敦抵境的旅客。机场希望通过这份小礼物，让旅客在圣诞期间的旅程中增添一段美好的回忆，为泰国之旅留下难忘的印象。
-
-摘要：泰国曼谷素万那普机场配合圣诞节，于12月24日及25日向国际抵境旅客免费送出2000只白色泰迪熊。
-
-机场把泰迪熊放上行李输送带，让等候领行李的旅客收获意外惊喜，现场洋溢欢乐节日气氛。
-
-活动在国际抵境大厅举行，北欧航空SK973及英国航空BA2231部分旅客获赠礼物，机场盼为旅程增添美好回忆。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div>
-
-失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
-
-（图：Suvarnabhumi Airport FB）
-
-泰国曼谷素万那普机场（Suvarnabhumi Airport）配合圣诞佳节，于12月24日及25日向抵境的国际旅客免费派送2000只白色泰迪熊，为旅客送上暖心的节日惊喜。
-
-机场别出心裁地将一只只可爱的白色泰迪熊放在行李输送带上，让原本等待领取行李的旅客收获意外惊喜，现场洋溢着欢乐的节日气氛。
-
-素万那普机场也在社交媒体分享这一温馨画面，并俏皮写道：“当行李输送带变成快乐输送带。”
-
-这项圣诞送礼活动在机场客运大楼二楼的国际抵境大厅举行，收到礼物的旅客包括搭乘北欧航空（Scandinavian Airlines）SK973航班从丹麦哥本哈根抵境，以及搭乘英国航空（British Airways）BA2231航班从英国伦敦抵境的旅客。
-
-机场希望通过这份小礼物，让旅客在圣诞期间的旅程中增添一段美好的回忆，为泰国之旅留下难忘的印象。
-
-標籤：Suvarnabhumi airport、素万那普机场、Thailand、泰国
-
-
----
-### 和新加坡富商离婚3年，徐若瑄揭婚变内幕
-
-*2026-12-26 11:07｜vibes by 8world*
-
-摘要：徐若瑄离婚后受访谈人生体悟，强调女性要经济独立，才能在关系中保有自尊与选择权。
-
-徐若瑄直言反感“付钱的人说话很大声”，认为再有钱也不该以金钱压人，尊重比物质更重要。
-
-谈到育儿，徐若瑄曾因儿子把坏情绪留给自己而受挫，后来理解那是孩子对妈妈的信任，也要引导孩子表达情绪。
-
-徐若瑄表示，忙于事业与家庭之余仍要照顾身心健康，把握当下，珍惜陪伴家人的时间。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
-
-（综合讯） 台湾女星徐若瑄2023年宣布与新加坡海运富商李云峰结束9年婚姻，两人育有一子Dalton。离婚后的她一边忙于演艺事业，一边陪伴儿子成长。
-
-近日，徐若瑄接受网络节目专访，谈及感情观、亲子关系及人生体悟，强调女性经济独立的重要性，更直言最讨厌“付钱的那个人说话很大声”。
-
-经历一段婚姻后，徐若瑄对女性经济自主有了更深刻的体悟。她认为，无论另一半有多疼爱自己，女性仍须具备经济独立的能力，因为没有人知道未来会发生什么事。
-
-主持人Peggy提到，女性拥有独立的经济能力，在婚姻中受到不公平对待时，便有底气勇敢离开。徐若瑄对此深表认同，直呼：“对，我刚才不好意思讲这么直接。”
-
-她接着坦言：“我很讨厌的事情就是付钱的那个人说话很大声。自尊心都没了，这样对吗？”
-
-徐若瑄也强调，无论经济条件有多优渥，都不应该仗着自己有钱而不尊重他人，“拿钱砸人这件事，千万不要，我们就算有钱也不要拿钱砸人，要尊重”。
-
-她也强调，经济独立是女性最大的底气，女性必须成为自己人生的老板，掌握人生的方向盘。
-
-事实上，徐若瑄14岁便因家庭因素开始赚钱养家，从小养成分配金钱的习惯。她也将自己比喻为一棵圣诞树，外表看似坚强、不轻易倒下，但仍需要家人及工作团队的陪伴与支持，让人生更加丰富，不再孤单。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_vivianhsu_2.jpg%3Fitok%3DSun5IpO3&q=75"></div>
-
-除了分享感情观，徐若瑄也谈及与儿子的相处点滴。她坦言，过去曾因儿子总是将脾气、不耐烦及不开心的一面留给自己而感到挫折，直到后来读到一篇文章，才逐渐转换心态。
-
-她意识到，孩子或许是因为最信任妈妈、在妈妈身边最有安全感，才愿意展现自己不完美的一面。
-
-徐若瑄认为，亲近的人有时会通过发脾气传递求救信号，因此除了理解孩子的感受，也要教导孩子如何正确表达情绪。
-
-至于如何兼顾工作、家庭与自我，徐若瑄认为，保持快乐非常重要，无论生活多忙碌，都不能忽略自己的身心健康，并尽量确保每天有7至8小时的睡眠。
-
-她也感性分享，人生除了要有目标，更要懂得把握当下，因为时间不等人，想拥抱的人就要赶快去拥抱，也别忽略陪伴家人的珍贵时光。
-
-標籤：徐若瑄、Vivian Hsu
+標籤：张达明、Cheung Tat Ming
 
 
 ---
@@ -2684,9 +2648,11 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_sbahle_mpisane_01.jpg%3Fitok%3Dv_qSFBMM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_sbahle_mpisane_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）33岁南非实境秀女星、知名时尚网红Sbahle Mpisane昨天（24日）惊传遇害，遗体在约翰尼斯堡一处非正式聚落附近被发现，警方初步确认她是遭利器刺杀身亡。由于案情疑点重重，警方已约谈一名关键关系人，并交由豪登省政治谋杀专案小组（PKTT）接手，实际犯案动机及经过仍待厘清。
 
@@ -2706,11 +2672,13 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_01.jpg.jpg%3Fitok%3DgNgOpI63&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 Joey Wong shares Christmas maple-viewing snaps, fans say she's still as radiant as ever
 
@@ -2726,7 +2694,7 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 王祖贤晒出圣诞自拍，视频开头就写道“Merry Christmas、Happy New Year”字样，祝大家圣诞快乐、新年快乐。她所在之处疑似现身美国加州太浩湖畔，只见她披着一头乌黑长发，身穿咖啡色宽松针织毛衣，坐在街边的石墩上，手中把玩着一片红色枫叶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_02.jpg.jpg%3Fitok%3DA8p0t0vz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_02.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 王祖贤将枫叶举到眼前端详，歪头甩甩长发，又把枫叶吹到空中，举手投足颇有昔日银幕上的风采。她还穿梭在山林间，被橘红色的枫叶和绿色针叶林包围，每一格画面都像电影剧照。
 
@@ -2750,17 +2718,19 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 澳门猪扒包吃得多，但用Champion Bolo Bun的菠萝包来夹新加坡煮炒的咖啡排骨，你试过没？位于Tan Boon Liat Building的餐厅Cloudfields，配合农历新年与本地烘焙品牌Champion Bolo Bun联手，推出限定新品 “Coffee Meets Bolo” ，从2027年1月11日至2月28日独家开卖，售价 $28 。
 
 这道联名菜灵感来自新加坡煮炒摊常见的咖啡排骨：栗子猪里脊拍薄、腌制后裹上薄脆面衣油炸，再淋上Cloudfields招牌咖啡酱汁。酱汁用红糖、黑酱油、伍斯特酱（Worcestershire sauce）和米醋熬成，甜中带微酸。猪扒夹进Champion Bolo Bun的菠萝包里，配上焦糖洋葱和芥末蛋黄酱；旁边还有混合生菜、胡萝卜丝和黄瓜丝拌成的achar沙律，撒上花生碎，一口咬下有两种脆感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-1.jpg%3Fitok%3DLk_Kw6u9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_cloudfields-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向。配合开幕1周年，餐厅也推出10道新菜，全部纳入全天候菜单。早餐桌灵感的有 Kaya French Toast（$24） ，班兰咖椰抹在brioche上，配温泉蛋、cheddar和枫糖培根，再撒椰子碎和黑胡椒；泰式烤肉串启发的 Mooping Benny（$28） ，用mooping猪肉饼代替火腿做班尼迪克蛋，配青芒果slaw、水波蛋和荷兰酱。
 
@@ -2794,29 +2764,31 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
 农历新年快到，TWG Tea也端出应景新品！配合火羊年，品牌推出限量版“Red Mountain Tea”（红山茶），包装以抢眼的深红与金色为主，印上优雅的山羊图案，茶罐本身就像一件收藏品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-1.jpg%3Fitok%3DuBdjF6qO&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 这款来自Grand Mode Tea Collection的高海拔红茶，茶汤呈明亮琥珀红色，入口有熟莓果和柔和焦糖香，再带一点佛手柑与香草豆的细致气息，尾韵丝滑悠长。
 
 Red Mountain Tea每罐100g售价$50，2026年12月28日起在全岛TWG Tea沙龙与精品店及官网发售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-2.jpg%3Fitok%3DLNrksfft&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 配合新茶，TWG Tea也推出限定版8个装的Red Mountain Tea红包封套，同样以深红配金色，寓意丰盛、活力与好运。2026年12月28日起，凡购买Red Mountain Tea，即可获赠一套8个红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。品牌同时推荐搭配传统宜兴紫砂茶壶，1.2ℓ售价$188，让茶香与茶具相得益彰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-3.jpg%3Fitok%3Dz_sg8VN1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 Traditional King’s Cale Infused with Almond Tea（图：商家提供）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-4.jpg%3Fitok%3DVRWLPv2y&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_twg-4.jpg?w=1200&ssl=1&quality=75"></div>
 
 Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
@@ -2844,11 +2816,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-7.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -2856,13 +2830,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 这次不只经典鸡肉及牛肉福气汉堡，还多了一款全新的“Bountiful Prosperity”系列，汉堡里加入鲜嫩蘑菇，让黑胡椒香气更有层次。配合新菜单，还有百香果气泡饮（Passionfruit McFizz）、伯爵薰衣草甜点，以及 McDonaldland 盲盒和“福”字装饰，年味直接拉满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-1.png%3Fitok%3D_kQbYU5y&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-1.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 先说大家最关心的汉堡。经典福气鸡肉堡（Prosperity Chicken Burger）和福气牛肉堡（Prosperity Beef Burger）从2026年12月28日起开卖，鸡肉嫩滑、牛肉多汁，淋上招牌黑胡椒酱再夹洋葱，夹在松软芝麻面包里，无论是单层还是双层，一口下去就是熟悉的年味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-2.jpg%3Fitok%3D-AoXyM3O&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -2870,23 +2844,23 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 配餐方面，升级扭扭薯条（Prosperity Twister Fries）只要$1，金黄酥脆、内里松软，很适合新年分享。升级百香果气泡饮（Passionfruit McFizz）只要$0.70，酸甜清爽，解腻一流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-3.jpg%3Fitok%3Dwq3gfh30&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-3.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 2027年1月7日起，颇受欢迎的Sweet 'N Sour酱和辣味鸡块（Spicy Chicken McNuggets）也回来了，另外还有一款神秘新酱料会在之后揭晓，麦当劳卖关子说“先不剧透”。甜点则是全新的伯爵薰衣草系列，从$1.50起，有甜筒、圣代和McFlurry，伯爵茶香配淡淡薰衣草，吃完汉堡来一份刚刚好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-4.png%3Fitok%3D1qdtRg7u&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-4.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
 想在家办聚餐的话，2027年1月21日起有Prosperity Huat Bundle，从$38.80起，里面有6块McCrispy炸鸡、大份扭扭薯条、两盒coleslaw、6块鸡块和4个McWings，一大盘足够一家人“围炉”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-5.png%3Fitok%3D9erpC-SF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-5.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-6.png%3Fitok%3DfV7Q-jfA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_mcdonalds-6.png?w=1200&ssl=1&quality=75"></div>
 
 （图：McDonald's Singapore）
 
@@ -2914,9 +2888,11 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
 
@@ -2944,9 +2920,11 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=1200&ssl=1&quality=75"></div>
 
 港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。
 
@@ -2956,7 +2934,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_01.jpg%3Fitok%3DVsJFZzLA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 双金影后贾静雯与陈靖可领衔主演的都市爱情剧《紫色大丽花》，讲述中年美丽富婆辛丽花（贾静雯饰）的人生看似什么都有，实际上正站在低谷：婚姻破裂，身边还藏着家庭阴谋。她不再是等别人拯救的女主角，而是一个看得懂局、也敢下场的人。
 
@@ -2964,13 +2942,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 剧中两人各怀心思、彼此试探，辛丽花明知对方另有目的，却仍选择走进这场局。谈及这段复杂的情感关系，贾静雯以“始于欺骗，最终救赎”形容两人之间的情感转折。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_02.jpg%3Fitok%3DGS-_U06I&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 心理惊悚剧“The Twin”由Jamie Dornan、Mackenzie Davis、Gary Lewis、Iain De Caestecker及 Issy MacDonald主演。
 
 Jamie Dornan一人分饰疏远多年的同卵双胞胎Adam与Lee，Mackenzie Davis饰演Adam的妻子Nicola。当Lee突然回到两人生活，一段纠缠的旧情、一场突发事故与为保护孩子而维持的谎言，把3人推向一周的秘密风暴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_04.jpg%3Fitok%3DowQaZPXF&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 年度最具话题性的恐怖电影“Obsession”，凭借“愿望成真却逐渐失控”的独特设定，在全球掀起热烈讨论。这部作品以低制作成本，缔造了票房佳绩，并一举拿下西班牙锡切斯奇幻影展3项大奖，成为今年最令人惊艳的恐怖片黑马。
 
@@ -3002,11 +2980,13 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
 
 （图：Sony Pictures ）
 
@@ -3018,11 +2998,11 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_01.jpeg%3Fitok%3DLG0z8km3&q=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_02.jpeg%3Fitok%3DP3PYpRYa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_02.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_03.png%3Fitok%3DPnOWXSOS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_03.png?w=1200&ssl=1&quality=75"></div>
 
 其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
 
@@ -3052,11 +3032,13 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成本太高、制作太难而只能停留在脑海里的点子，终于有机会实现。
 
@@ -3064,7 +3046,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 来自柔佛，目前已是新加坡永久居民的丘俊鑫，在狮城生活打拼了整整10年。对他来说，涉猎儿童内容不只是事业上的新尝试，更像是用自己擅长的创意和手上的科技资源，实实在在为下一代做点有趣又有意义的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_02.png%3Fitok%3D9881A8bg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_02.png?w=1200&ssl=1&quality=75"></div>
 
 “欢”主打8岁以下的小朋友，核心成员是10个代表不同职业的动物卡通角色，例如警察、医生、飞行员、消防员等。以后不仅有好听又洗脑的原创儿歌，还会搭配轻松好玩的AI 3D动画短片。与其干巴巴地说教，不如让孩子们跟着这些可爱的小伙伴们边唱边看，在潜移默化中认识各行各业，并把勇气、爱心、责任感和团队精神这些好品格种进心里。
 
@@ -3092,7 +3074,9 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3130,7 +3114,9 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
@@ -3160,9 +3146,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261226_ls_food_hotcrush_8.jpg%3Fitok%3DSNcFZ92L&q=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DJje65lZy&q=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
@@ -3190,7 +3176,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3244,7 +3232,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3274,6 +3264,64 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 
 ---
+### 圣诞节为什么挂袜子、祝“Merry Christmas”……这些冷知识你知道吗？
+
+*2026-12-25 16:00｜vibes by 8world*
+
+摘要：圣诞老人原型之一是4世纪的Saint Nicholas，他乐善好施，后来逐渐演变成圣诞老人送礼传统。
+
+圣诞袜习俗源自Saint Nicholas暗中赠金的传说；早期圣诞老人服装颜色不一，Coca-Cola于1931年的广告强化了红衣形象。
+
+“Merry Christmas”因长期语言与文化传播而成固定祝福语，Charles Dickens的“A Christmas Carol”也推动其普及。
+
+槲寄生下接吻与北欧神话有关；芬兰罗瓦涅米的圣诞老人总邮局每年都会收到来自190多个国家和地区的信件。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+
+圣诞节年年过，但你真的了解这个节日吗？从熟悉的圣诞习俗到意想不到的节日趣闻，今天（25日）就来解锁几个圣诞冷知识，看看哪些会颠覆你的既有印象！
+
+我们熟悉的圣诞老人，白胡子、红色衣服、背着一大袋礼物，其实这个角色真的有个历史原型的！圣诞老人的原型之一，是生活在公元4世纪的Saint Nicholas，据说他出生于一个富裕家庭，父母早逝后继承了家产，却没有把财富留给自己，而是选择帮助贫困的人。
+
+其中一个广为流传的故事，就是他曾秘密向有需要的家庭送上金钱和帮助，后来，Saint Nicholas乐于助人的形象逐渐演变成圣诞老人送礼物的传统。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_04.jpg%3Fitok%3D-AIsPZsY&q=75"></div>
+
+圣诞袜几乎是每年布置圣诞装饰时少不了的元素，但为什么是袜子，而不是鞋子或礼物盒？其实这个习俗据说和Saint Nicholas帮助贫困家庭的故事有关，相传他曾偷偷把金子送给一户贫困家庭，金子刚好掉进挂在壁炉旁晾干的袜子里。后来，这个故事逐渐演变成圣诞节挂袜子的习俗，孩子们会在圣诞夜把袜子挂在壁炉旁或床边，期待圣诞老人把礼物放进去。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_02.jpg%3Fitok%3DVfEInhoJ&q=75"></div>
+
+现在一说到圣诞老人，想必你的脑海中马上浮现红色外套、白色毛边和大胡子的经典造型。不过，圣诞老人并不是从一开始就穿红色衣服！
+
+早期不同地区的圣诞老人形象和服装颜色并不统一，也曾出现绿色、棕色等造型，后来，Coca-Cola于1931年推出的圣诞广告，采用插画家Haddon Sundblom创作的红衣圣诞老人形象，让这个温暖、亲切的角色广受欢迎。
+
+不过，红衣圣诞老人并不是Coca-Cola凭空创造的，红色造型在广告出现之前就已经存在，只是这系列广告进一步巩固了大家熟悉的圣诞老人形象。
+
+每年圣诞节，大家都会互相祝福“Merry Christmas”而不是“Happy Christmas”。其实，Merry和Happy都有快乐的意思，Merry带有热闹、欢庆和喜气洋洋的感觉，刚好符合圣诞节聚会、唱圣诞歌和交换礼物的气氛。
+
+而这个说法在英语中早有历史，16世纪的书信里已经出现类似表达，到了1843年，英国作家Charles Dickens的经典作品“A Christmas Carol”中广泛使用Merry Christmas，加上同年商业圣诞贺卡开始流行，这句话也逐渐成为大家熟悉的节日祝福语。所以，Merry Christmas并不是随便搭配出来的，而是经过长时间的语言和文化传播，才成为今天的固定说法。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_03.jpg%3Fitok%3DbAI2tIPd&q=75"></div>
+
+在不少西方圣诞电影里，常常会出现一个浪漫桥段：两个人刚好站在悬挂的槲寄生（Mistletoe）下面，就要交换一个吻。在北欧神话中，爱与美之神Frigg的儿子Baldur曾被槲寄生制成的箭射杀，Frigg的眼泪化作了槲寄生上的白色浆果，使儿子起死回生。为了感谢槲寄生，Frigg发誓，凡是站在槲寄生下的人，都不再相互仇恨，而是要以亲吻来代表爱与宽恕。
+
+过去甚至有一个有趣的小规矩：每亲吻一次，就摘下一颗槲寄生的白色果实，当果实全部摘完，这个“索吻特权”也就结束了。所以，下次在圣诞装饰中看到挂着的槲寄生，就可以带另一半或暧昧对象偷偷交换一个浪漫之吻啦！
+
+在芬兰罗瓦涅米（Rovaniemi）的圣诞老人总邮局，每年都会收到来自世界各地的信件，寄信者来自190多个国家和地区，无论是想要礼物，还是单纯想向圣诞老人说声圣诞快乐，都可以试着寄出一封信！
+
+如果想寄信给圣诞老人，可以寄到这个地址： Santa Claus，Tähtikuja 1，96930 Arctic Circle ， Finland。
+
+標籤：圣诞2026、圣诞节、Christmas
+
+
+---
 ### 浪漫有假！爱情诈骗如何一步步攻陷你的心？
 
 *2026-12-24 13:46｜高明*
@@ -3290,7 +3338,9 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3368,7 +3418,9 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3394,50 +3446,6 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 
 ---
-### 你是固定菜色派，还是尝鲜派？吃杂菜饭看出你的本性！
-
-*2026-12-22 14:05｜高明*
-
-摘要：这个心理测验从杂菜饭点菜习惯切入，指出人们偏爱固定选择或不断尝鲜，可能反映不同的生活态度与性格倾向。
-
-“固定菜色派”通常较实际、有主见，偏好熟悉、稳定和有规律的安排，优点是稳重可靠，但也可能较少尝试新事物。
-
-“尝鲜探索派”则较开放灵活，喜欢变化与新体验，容易从生活小变化中找到乐趣，但偶尔会因选择太多而拿不定主意。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
-
-站在杂菜饭档口前，有些人会用眼睛扫过整排菜色，最后还是点回那几样最熟悉、最爱吃的；有些人却喜欢每天换花样，什么都想试一试，吃饭也要寻求新鲜感。
-
-看似只是点菜的小习惯，也可能反映一个人的生活态度和性格倾向。
-
-不管档口今天推出什么新菜，你总有自己的“必点名单”。咖喱鸡、卤肉、炒蛋、豆腐……只要是自己喜欢的，吃多少次都不会厌倦。
-
-你是一个比较实际、有主见的人，知道自己喜欢什么，也不喜欢为了新鲜感而随便改变。对你来说，熟悉的味道就是一种满足，不需要每天花时间研究吃什么。
-
-在生活中，你可能也比较喜欢有计划、有规律的安排。面对选择时，倾向于采用自己熟悉、觉得可靠的方式，不喜欢无谓冒险。
-
-你的优点是稳重、可靠、懂得珍惜已经拥有的东西。不过，有时也可能因为太习惯原有模式，而错过一些值得尝试的新事物。
-
-今天试试新推出的冬菇焖鸡，明天尝一份从没吃过的咖喱马尼菜，即使偶尔踩雷，你也觉得没关系，至少尝试过了！
-
-你通常是一个比较开放、乐于接受新事物的人，不喜欢生活一成不变。面对未知的事物，你往往抱着尝试的心态，觉得人生有趣的地方，就是不断发现新的可能。
-
-在生活中，你可能也喜欢探索新餐馆、认识新朋友、体验不同活动。你不一定喜欢冒险，但通常不会轻易被熟悉的环境限制。
-
-你的优点是灵活、好奇、适应力强，容易从生活中的小变化找到乐趣。不过，有时也可能因为选择太多而犹豫，甚至为了尝鲜而忽略了自己真正喜欢的东西。
-
-標籤：quiz、心理测验、性格分析
-
-
----
 ### 快闪新山Sutera巡店 杨明2026年收获满满
 
 *2026-12-24 11:05｜李宛纹*
@@ -3452,7 +3460,9 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
@@ -3516,7 +3526,9 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3596,7 +3608,9 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
@@ -3611,3 +3625,65 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
 標籤：新柔地铁、RTS Link
+
+
+---
+### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
+
+*2026-12-18 10:46｜林家豪*
+
+摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
+
+艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
+
+艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
+
+谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
+
+在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
+
+艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
+
+艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
+
+艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
+
+“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
+
+艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
+
+艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
+
+两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
+
+虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
+
+艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
+
+她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
+
+尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
+
+艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
+
+她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
+
+艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
+
+標籤：艾薇、Ivy Lee

@@ -1,3 +1,111 @@
+### 兀兰关卡出境交通拥堵 前往新山需至少两个小时
+
+*2026-12-26 12:31｜8world*
+
+兀兰关卡出境交通繁忙，前往马来西亚新山需两个小时以上。移民与关卡局今天（26日）上午11点半在Facebook发文说，马来西亚方向的车龙回堵，导致兀兰关卡出境交通阻塞，公众可能面对更长时间的延误，并吁请开车人士出发前先查看交通情况。根据手机应用程序checkpoint.sg，截至中午12点14分，从兀兰关卡出境到马来西亚预计车程为120分钟。Beat The Jam应用则估计，从兀兰关卡出境到马来西亚需要166分钟。据马来西亚媒体《星报》报道，全国出入境管理系统今天（26日）上午9点半起出故障，关卡人员得以人工方式为旅客办理通关手续，多地口岸出现排队现象。报道也说，内政部透露，此次系统故障波及全国几乎所有114个关卡，其中包括56个海路关卡、30个陆路关卡和28个机场关卡。
+
+摘要：兀兰关卡出境交通繁忙，前往马来西亚新山需两个小时以上。
+
+移民与关卡局说，马来西亚方向的车龙回堵， 公众可能面对更长时间的延误。
+
+根据Beat The Jam应用则估计，从兀兰关卡出境到马来西亚需要166分钟。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/woodlands_causeway.jpg?w=800&ssl=1&quality=75"></div>
+
+新柔长堤12月26日中午交通情况。(图：陆路交通管理One Motoring网站)
+
+兀兰关卡出境交通繁忙，前往马来西亚新山需两个小时以上。
+
+移民与关卡局今天（26日）上午11点半在Facebook发文说，马来西亚方向的车龙回堵，导致兀兰关卡出境交通阻塞，公众可能面对更长时间的延误，并吁请开车人士出发前先查看交通情况。
+
+根据手机应用程序checkpoint.sg，截至中午12点14分，从兀兰关卡出境到马来西亚预计车程为120分钟。Beat The Jam应用则估计，从兀兰关卡出境到马来西亚需要166分钟。
+
+据马来西亚媒体《星报》报道，全国出入境管理系统今天（26日）上午9点半起出故障，关卡人员得以人工方式为旅客办理通关手续，多地口岸出现排队现象。
+
+报道也说，内政部透露，此次系统故障波及全国几乎所有114个关卡，其中包括56个海路关卡、30个陆路关卡和28个机场关卡。
+
+標籤：兀兰关卡、Woodlands Checkpoint、新柔长堤、Immigration and Checkpoint Authority、移民与关卡局
+
+
+---
+### 马国移民通关系统大瘫痪 新马两陆路关卡大排长龙
+
+*2026-12-26 12:24｜8world*
+
+摘要：马来西亚移民通关系统26日上午严重故障，全国114个关卡几乎全受影响，数以万计旅客排长龙。
+
+电脑通关系统和相关应用无法使用，移民局人员被迫为本国和外国旅客人工办理通关。
+
+受影响包括56个海路、30个陆路和28个机场关卡；当局仍在抢修系统。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_7.png?w=800&ssl=1&quality=75"></div>
+
+马国移民通关系统严重故障，全国关卡大排长龙。（图：Facebook@Yisiang Lee，Facebook@Toh Yew Lye）
+
+马来西亚移民通关系统发生严重技术故障，马国全国114个关卡几乎全部受到影响，包括与新加坡衔接的两个陆路关卡，导致数以万计的旅客大排长龙。
+
+马国媒体《星报》（The Star）报道，从今天（26日）上午9点半起，所有电脑通关系统及相关应用程序据信均无法使用，移民局人员被迫以人工方式为本国及外国旅客办理通关手续。
+
+马国内政部一名官员透露，全国56个海路、30个陆路及28个机场关卡几乎都受到影响，包括吉隆坡国际机场第一及第二搭客大厦。
+
+受影响的系统包括MyBorderPass二维码通关系统、国家综合移民系统（NIISe）及马来西亚移民系统（myIMMs）。故障可能源于布城的移民局主要数据中心。
+
+当局已调派移民局人员及志愿警卫团成员，到新山苏丹依斯干达大厦、苏丹阿布峇卡关卡及全国其他主要关卡维持秩序。
+
+新山关卡的移民局人员须逐一检查旅客的护照，人龙甚至延伸至大厦外。
+
+适逢圣诞假期出游高峰期，当局正设法恢复系统运作，并呼吁旅客提前规划行程，出发前留意官方社交媒体发布的消息。
+
+这是过去三年来，新马两个陆路关卡的自动通关闸门第六次发生严重故障。
+
+去年7月也曾发生类似事故，涉及200个自动通关闸门，系统耗时超过24小时才恢复运作。
+
+每当系统发生故障，数以万计的旅客便受到影响，其中以年长者和儿童最为辛苦，须等候长达两个小时才能通关。
+
+標籤：马来西亚、技术故障、关卡、大排长龙
+
+
+---
+### 东部三个新地铁站正式启用 中午迎来首批乘客
+
+*2026-12-26 12:21｜8world*
+
+摘要：汤申-东海岸线第五阶段和滨海市区线第三阶段延长线26日中午正式通车。
+
+勿洛南、双溪勿洛及锡林三个新地铁站迎来首批乘客。
+
+汤东线和市区延长线新开路段长分别为2.1公里以及2.2公里。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/llt_4211.jpg?w=800&ssl=1&quality=75"></div>
+
+交通部长萧振祥出席三个新地铁站的启用仪式。（图：亚洲新闻台/Lim Li Ting）
+
+汤申-东海岸线第五阶段和滨海市区线第三阶段延长线今天中午正式通车。三个新地铁站勿洛南、双溪勿洛及锡林站中午12点开始，迎来首批乘客。
+
+交通部长兼财政部第二部长萧振祥今天（26日）为三个新地铁站主持启用仪式，并搭乘首趟通往三个地铁站的列车。一些基层领袖也受邀出席活动。
+
+不少居民和地铁迷一早就来到勿洛南地铁站外等候，准备抢搭列车。有些早在上午11点半之前就已经抵达。
+
+汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
+
+配合汤东线第五阶段通车，陆路交通管理局出版纪念册，回顾这条地铁线从构思、规划到建成的历程。
+
+標籤：汤东线、滨海市区线
+
+
+---
 ### 诚信党副主席促扎希暂卸主席职务 让巫统独立评估立场
 
 *2026-12-26 11:00｜8world*
@@ -14,7 +122,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=800&ssl=1&quality=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -50,7 +158,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.46.59_pm.jpeg%3Fitok%3Dtryxg4qU&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.46.59_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 年底物品收集站内堆满了各式各样的物品。（图：公众提供）
 
@@ -60,7 +168,7 @@
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=800&ssl=1&quality=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -74,9 +182,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -108,7 +216,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_6.png%3Fitok%3DYIgOoSI3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_6.png?w=800&ssl=1&quality=75"></div>
 
 日本这个周末预计迎来入冬以来最强的冷空气。（图：日本放送协会NHK）
 
@@ -140,7 +248,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_5.png%3Fitok%3D__Q7oyVe&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_5.png?w=800&ssl=1&quality=75"></div>
 
 中国一名45岁女子冒用女儿证件出境。（图：羊城晚报）
 
@@ -174,7 +282,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_hero_image_0.jpg%3Fitok%3D7TraO-lx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_hero_image_0.jpg?w=800&ssl=1&quality=75"></div>
 
 骆建佑在社媒上透露自己即将再次当爸。（图：Instagram/lohkeanyew）
 
@@ -186,7 +294,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 这则贴文附上骆建佑与家人在马来西亚槟城欢度圣诞的照片和视频。在其中一段视频中，他与太太和孩子，站在圣诞树前的暗色轮廓，而太太的孕肚已相当明显。骆建佑在贴文中并未透露，二宝的预产期是何时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=1"></div>
 
 骆建佑太太的孕肚已相当明显。（图：Instagram/lohkeanyew）
 
@@ -214,7 +322,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Ftpe%2520accident%2520edited.jpg%3Fitok%3DiLImmeml&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/tpe%20accident%20edited.jpg?w=800&ssl=1&quality=75"></div>
 
 涉事德士的车头严重损毁，有拖车到场处理。（图：TikTok/Desiree Oh）
 
@@ -276,7 +384,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fus.jpg%3Fitok%3Di1q2qzEC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/us.jpg?w=800&ssl=1&quality=75"></div>
 
 美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
 
@@ -355,90 +463,6 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 院方表示，正针对事件展开调查，并采取适当措施应对。
 
 標籤：安微尼亚山医院、IT Security Incident
-
-
----
-### 印尼林贾尼火山明年元旦起暂停登山活动三个月
-
-*2026-12-26 10:35｜8world*
-
-摘要：印尼龙目岛林贾尼火山明年1月1日至3月31日暂停登山活动。
-
-林贾尼国家公园管理局说，关闭是为让生态系统恢复，并防范极端天气和自然灾害风险。
-
-年底登山游客最迟本月29日订票、31日出发，明年1月3日前离园；已购票者可按票面日期登山。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
-
-印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
-
-印度尼西亚旅游胜地龙目岛的林贾尼火山（Mount Rinjani），将从明年1月1日起暂停登山活动三个月，直到3月31日。
-
-印尼安塔拉通讯社报道，林贾尼国家公园管理局表示，暂时关闭登山路线是为了让公园的生态系统得到恢复，同时防范极端天气及相关自然灾害带来的风险。
-
-有意在今年底登山的游客，最迟必须在本月29日订票，并在31日出发登山，明年1月3日之前离开国家公园。已经购票的游客仍可按照门票注明的日期登山。
-
-关闭措施涵盖所有登山路线的入口。当局促请游客和当地居民留意相关安排，提前规划行程。
-
-標籤：印度尼西亚、龙目岛、林贾尼火山、Mount Rinjani
-
-
----
-### 美国军舰在圣诞节期间出现在古巴附近海域
-
-*2026-12-26 10:25｜8world*
-
-摘要：美国一艘军舰平安夜出现在距古巴海岸约12公里海域，加剧美古紧张下古巴民众对军事袭击的忧虑。
-
-美军近日在加勒比海及关塔那摩湾基地附近军演；古巴已调整国防计划、加强戒备。
-
-美国切断古巴燃料供应后双边关系恶化；特朗普政府多次暗示可能入侵，古巴誓言抵抗。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_2.png%3Fitok%3Dg8008Zbz&q=75"></div>
-
-美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
-
-美国一艘军舰在圣诞节期间出现在古巴附近海域。随着美古关系日趋紧张，古巴民众对美国可能发动军事袭击的忧虑加剧。
-
-路透社核实的一段社交媒体视频显示，一艘游轮的乘客在平安夜发现美国军舰出现在距离古巴海岸约12公里的海域。乘客也看到军舰上有直升机。
-
-美军近日在加勒比海展开一系列海上和两栖军事演习，包括在美国位于古巴关塔那摩湾的海军基地附近举行军演。古巴政府也已调整国防计划，加强军事戒备，以应对美国可能发动的袭击。
-
-美军南方司令部和古巴驻美国大使馆都没有立即回应路透社的询问。
-
-美国几个月前切断古巴的燃料供应后，两国关系持续恶化，古巴的经济危机进一步加剧，旅游业也受到重创。
-
-美国总统特朗普领导的政府多次暗示可能入侵古巴。古巴政府则誓言抵抗任何企图推翻古巴社会主义制度的行动。
-
-標籤：美国军舰、圣诞节、古巴 Cuba
-
-
----
-### 东部三个新地铁站正式启用 中午迎来首批乘客
-
-*2026-12-26 12:21｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4211.jpg%3Fitok%3DCJ4oDP-K&q=75"></div>
-
-交通部长萧振祥出席三个新地铁站的启用仪式。（图：亚洲新闻台/Lim Li Ting）
-
-汤申-东海岸线第五阶段和滨海市区线第三阶段延长线今天中午正式通车。三个新地铁站勿洛南、双溪勿洛及锡林站中午12点开始，迎来首批乘客。
-
-交通部长兼财政部第二部长萧振祥今天（26日）为三个新地铁站主持启用仪式。居住在沿线的基层领袖也受邀出席活动。
-
-汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
-
-配合汤东线第五阶段通车，陆路交通管理局出版纪念册，回顾这条地铁线从构思、规划到建成的历程。
-
-標籤：汤东线、滨海市区线
 
 
 ---
@@ -674,77 +698,33 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 
 ---
-### 紫色企鹅“回家”过圣诞 刘洁敏感谢热心公众帮助
+### 印尼林贾尼火山明年元旦起暂停登山活动三个月
 
-*2026-12-25 17:03｜8world*
+*2026-12-26 10:35｜8world*
 
-一只、两只、三只……八只企鹅齐聚圣诞树旁，拍下一张可爱的家族“全家福”！人力部代部长兼数码发展及新闻部高级政务部长刘洁敏早前因幼子心爱的紫色企鹅玩偶不见了，在网上发文求助，希望公众帮忙寻找遗失的企鹅玩偶，并向准备到澳大利亚度假的家长求助。结果真的有热心人士从澳大利亚菲利普岛带回同款玩偶，加上朋友送来另外两只企鹅，让企鹅一家在圣诞节得以一家欢聚。刘洁敏今天（25日）在Instagram上分享了这段趣味十足的定格动画视频。视频中，企鹅玩偶一只接一只登场，陆续聚集在迷你圣诞树旁，最终八只企鹅齐齐入镜，上演了一场温馨的圣诞节大团圆。刘洁敏在帖文中表示，澳大利亚菲利普岛（Phillip Island）的企鹅白天出海，每到日落时分，便会摇摇摆摆地走上沙滩，返回巢穴与家人团聚。她特别感谢一名“神秘圣诞老人”，将紫色企鹅从遥远的菲利普岛带回我国。刘洁敏透露，自从上次发文求助后，还有热心朋友送来了另外两只企鹅玩偶，让企鹅家族再添新成员。一只企鹅牵动众多网民的心 热心人士纷纷伸援手《8视界新闻网》早前报道，刘洁敏小儿子心爱的紫色企鹅玩偶上个月在星耀樟宜或樟宜机场遗失。于是，刘洁敏上网发文求助，希望近期到菲利普岛度假的家长，能帮忙在当地礼品店购买一只同款紫色企鹅玩偶。没想到，这则寻觅企鹅的帖文吸引许多人点赞，不少热心网民纷纷响应，还有人主动分享网上售卖同款企鹅玩偶的链接。这场企鹅团圆记，也让刘洁敏再次感受到人与人之间的善意。“这段经历让我们体会到，有时那些意想不到的人，也十分乐意伸出援手。”刘洁敏感谢当时身在菲利普岛并主动提出帮忙的国人、热心分享网上购物链接的民众，也感谢大家发来的私信。
+摘要：印尼龙目岛林贾尼火山明年1月1日至3月31日暂停登山活动。
 
-摘要：人力部代部长兼数码发展及新闻部高级政务部长刘洁敏早前在网上为小儿子寻觅紫色企鹅玩偶，如今在热心人士的帮助下，紫色企鹅终于跨洋来报到，赶上圣诞大团圆。
+林贾尼国家公园管理局说，关闭是为让生态系统恢复，并防范极端天气和自然灾害风险。
 
-刘洁敏今天在Instagram分享一段趣味十足的定格动画视频，八只企鹅玩偶陆续聚集在迷你圣诞树旁，组成一张温馨的企鹅家族“全家福”。
-
-刘洁敏感谢热心民众纷纷伸出援手，让她再次感受到人与人之间的善意。
+年底登山游客最迟本月29日订票、31日出发，明年1月3日前离园；已购票者可按票面日期登山。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Funtitled_design.jpg%3Fitok%3Dfes7hm-4&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
 
-人力部代部长兼数码发展及新闻部高级政务部长刘洁敏晒了一张企鹅全家福。(图：Instagram/刘洁敏）
+印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
 
-一只、两只、三只……八只企鹅齐聚圣诞树旁，拍下一张可爱的家族“全家福”！
+印度尼西亚旅游胜地龙目岛的林贾尼火山（Mount Rinjani），将从明年1月1日起暂停登山活动三个月，直到3月31日。
 
-人力部代部长兼数码发展及新闻部高级政务部长刘洁敏早前因幼子心爱的紫色企鹅玩偶不见了，在网上发文求助，希望公众帮忙寻找遗失的企鹅玩偶，并向准备到澳大利亚度假的家长求助。
+印尼安塔拉通讯社报道，林贾尼国家公园管理局表示，暂时关闭登山路线是为了让公园的生态系统得到恢复，同时防范极端天气及相关自然灾害带来的风险。
 
-结果真的有热心人士从澳大利亚菲利普岛带回同款玩偶，加上朋友送来另外两只企鹅，让企鹅一家在圣诞节得以一家欢聚。
+有意在今年底登山的游客，最迟必须在本月29日订票，并在31日出发登山，明年1月3日之前离开国家公园。已经购票的游客仍可按照门票注明的日期登山。
 
-刘洁敏今天（25日）在Instagram上分享了这段趣味十足的定格动画视频。
+关闭措施涵盖所有登山路线的入口。当局促请游客和当地居民留意相关安排，提前规划行程。
 
-视频中，企鹅玩偶一只接一只登场，陆续聚集在迷你圣诞树旁，最终八只企鹅齐齐入镜，上演了一场温馨的圣诞节大团圆。
-
-刘洁敏在帖文中表示，澳大利亚菲利普岛（Phillip Island）的企鹅白天出海，每到日落时分，便会摇摇摆摆地走上沙滩，返回巢穴与家人团聚。
-
-她特别感谢一名“神秘圣诞老人”，将紫色企鹅从遥远的菲利普岛带回我国。
-
-刘洁敏透露，自从上次发文求助后，还有热心朋友送来了另外两只企鹅玩偶，让企鹅家族再添新成员。
-
-《8视界新闻网》 早前报道 ，刘洁敏小儿子心爱的紫色企鹅玩偶上个月在星耀樟宜或樟宜机场遗失。
-
-于是，刘洁敏上网发文求助，希望近期到菲利普岛度假的家长，能帮忙在当地礼品店购买一只同款紫色企鹅玩偶。
-
-没想到，这则寻觅企鹅的帖文吸引许多人点赞，不少热心网民纷纷响应，还有人主动分享网上售卖同款企鹅玩偶的链接。
-
-这场企鹅团圆记，也让刘洁敏再次感受到人与人之间的善意。
-
-“这段经历让我们体会到，有时那些意想不到的人，也十分乐意伸出援手。”
-
-刘洁敏感谢当时身在菲利普岛并主动提出帮忙的国人、热心分享网上购物链接的民众，也感谢大家发来的私信。
-
-標籤：圣诞节、人力部代部长兼数码发展及新闻部高级政务部长刘洁敏、企鹅、Australia、christmas、penguin
-
-
----
-### 马国移民通关系统严重故障 全国关卡大排长龙
-
-*2026-12-26 12:24｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_7.png%3Fitok%3DuPCUqgOH&q=75"></div>
-
-马国移民通关系统严重故障，全国关卡大排长龙。（图：Facebook@Yisiang Lee，Facebook@Toh Yew Lye）
-
-马来西亚移民通关系统发生严重技术故障，导致马国全国114个关卡几乎全部受到影响，数以万计的旅客大排长龙。
-
-马国《星报》（The Star）报道，从今天（26日）上午9点半起，所有电脑通关系统及相关应用程序据信均无法使用，移民局人员被迫以人工方式为本国及外国旅客办理通关手续。
-
-马国内政部一名官员透露，受影响的关卡包括56个海路关卡、30个陆路关卡及28个机场关卡。其中，砂拉越拥有最多关卡，共34个，其次是柔佛州的16个及沙巴州的14个。此次系统故障不仅影响外国旅客，也波及马国公民。
-
-受影响的系统包括MyBorderPass二维码通关系统、国家综合移民系统（NIISe）及马来西亚移民系统（myIMMs）。
-
-当局形容此次故障情况严重，截至发稿时，仍在设法恢复系统运作。
-
-標籤：马来西亚、技术故障、关卡、大排长龙
+標籤：印度尼西亚、龙目岛、林贾尼火山、Mount Rinjani
 
 
 ---
@@ -762,7 +742,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012_0.png%3Fitok%3DWBDJN1tg&q=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
 
 适逢圣诞假期，不少游客前往马来西亚云顶高原度假，导致缆车站人潮拥挤。有游客申诉，排队等候长达三小时仍无法搭上缆车，最终因双脚疲累而放弃。
 
@@ -794,7 +774,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fistock-2249443361.jpg%3Fitok%3D6kKMcK6j&q=60"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/istock-2249443361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 印度尼西亚苏拉威西地区发生5.5级地震。
 
@@ -1091,6 +1071,40 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 扎哈鲁丁指出，党内领袖遵从党的决定，并不意味着他们认同有关决定。
 
 標籤：马国国阵退出团结政府、UMNO、巫统、政治分析员、国家利益
+
+
+---
+### 美国军舰在圣诞节期间出现在古巴附近海域
+
+*2026-12-26 10:25｜8world*
+
+摘要：美国一艘军舰平安夜出现在距古巴海岸约12公里海域，加剧美古紧张下古巴民众对军事袭击的忧虑。
+
+美军近日在加勒比海及关塔那摩湾基地附近军演；古巴已调整国防计划、加强戒备。
+
+美国切断古巴燃料供应后双边关系恶化；特朗普政府多次暗示可能入侵，古巴誓言抵抗。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_2.png?w=800&ssl=1&quality=75"></div>
+
+美国一艘军舰在圣诞节期间出现在古巴附近海域。（图：路透社）
+
+美国一艘军舰在圣诞节期间出现在古巴附近海域。随着美古关系日趋紧张，古巴民众对美国可能发动军事袭击的忧虑加剧。
+
+路透社核实的一段社交媒体视频显示，一艘游轮的乘客在平安夜发现美国军舰出现在距离古巴海岸约12公里的海域。乘客也看到军舰上有直升机。
+
+美军近日在加勒比海展开一系列海上和两栖军事演习，包括在美国位于古巴关塔那摩湾的海军基地附近举行军演。古巴政府也已调整国防计划，加强军事戒备，以应对美国可能发动的袭击。
+
+美军南方司令部和古巴驻美国大使馆都没有立即回应路透社的询问。
+
+美国几个月前切断古巴的燃料供应后，两国关系持续恶化，古巴的经济危机进一步加剧，旅游业也受到重创。
+
+美国总统特朗普领导的政府多次暗示可能入侵古巴。古巴政府则誓言抵抗任何企图推翻古巴社会主义制度的行动。
+
+標籤：美国军舰、圣诞节、古巴 Cuba
 
 
 ---

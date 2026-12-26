@@ -1,6 +1,6 @@
 ### Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor
 
-*2026-12-26 04:14*
+*2026-12-26 04:59*
 
 At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
 
@@ -88,7 +88,7 @@ Alice Goodridge's career is built around swimming in cold water but things chang
 ---
 ### The Papers: 'The King and AI' and 'Cancer waiting time target missed'
 
-*2026-12-25 23:50*
+*2026-12-26 04:52*
 
 Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
 

@@ -1,26 +1,130 @@
-### 寒流急凍日韓！　北海道暴雪機場快車停駛　險搭不上機 - 國際
+### 耶誕大戰父子對決　LeBron重返洛城飆24分奪勝 - 運動
 
-*2026-12-26 12:45｜華視新聞網*
+*2026-12-26 13:05｜華視新聞網*
 
-寒流急凍日韓！ 北海道暴雪機場快車停駛 險搭不上機
+耶誕大戰父子對決 LeBron重返洛城飆24分奪勝
 
-南韓今(26)日也碰上今年最強寒流來襲，最冷地區來到零下23.2度，體感溫度甚至到了負34.6度，首爾都會區預計27日也會有最多五公分的積雪。另一方面，在日本北海道玩的旅客，也碰上暴風雪攪局。部分地區積雪多達60公分，交通大亂，不只航班取消，還有旅客在社群發布影片表示，本來拖著行李要搭乘新幹線到新千歲機場，列車卻一度停駛的窘境，提醒近期要赴日韓的民眾要特別注意。
+美國職籃NBA上演了精采的耶誕大戰！費城76人球星詹姆斯(LeBron James)】，作客回到前東家洛杉磯湖人，不只繳出24分、12個籃板的出色表現，還跟兒子【布朗尼(Bronny James)】，共同創下了聯盟新歷史。兩人以對手身分，在場上較勁，是NBA史上第1次上演父子對決。而最後76人以126比104帶走勝利。
 
-漫天大雪中，沉重的行李箱碰上路面積雪，更像裝了千斤頂一樣難以拖行。旅客說：「拉行李都很難拉。」好不容易進了車站，還發現列車停駛，讓旅客心累到懷疑人生。旅客說：「停駛還有延誤，我的媽啊。」
+賽事主播說：「Anfernee Simons傳給James，全身充滿力量的灌籃。」即將滿42歲的LeBron James，用氣勢萬鈞的雙手暴扣，歡迎各位加入欣賞耶誕大戰。很難想像幾分鐘前，他才經歷一段複雜的情緒。本季轉戰76人的詹皇，是第1次對決效力8年的前東家，湖人有情有義，播影片致敬。而總是能製造名場面的LeBron，當然也用盡全力，不枉費在佳節重逢的難得背景。
 
-受到快速發展的低氣壓系統影響，日本北海道從25日耶誕節當天不斷降雪，截至當地時間26日上午六點，部分地區積雪最高快要60公分，6小時內的降雪量，甚至突破過往12月單月最多紀錄，造成當地多條高速公路關閉，JR北海道部分列車停駛，連接札幌和新千歲機場的快速列車減班，北海道兩個機場已有18架班機取消。
+賽事主播說：「James衝過來，想找角度上籃，他硬生生做到了。」投進三分球，得到一對翅膀，再來快攻一挑三，自然無人能擋。第一節完全沒出手的詹皇，從第二節接管比賽，全場攻下24分12籃板，率領76人在第四節徹底拉開。這時，另一場好戲，準備就緒。
 
-記者說：「截至清晨六點六小時的降雪量，北海道羅臼町達31公分。」根據氣象台預報，截至27日上午24小時內，降雪量最大可能累積有40公分，日本海沿岸和鄂霍次克海沿岸，降雪量都是40公分。
+賽事主播說：「洛杉磯這邊的耶誕節有好戲登場，LeBron James跟他的大兒子Bronny，以對手的身分同時上場了。」NBA史上首次出現的父子較勁，LeBron跟22歲的大兒子Bronny，達成前無古人的創舉，家人也都在場邊見證。詹皇這記後仰跳投失手，兩人同時在場上的72秒裡，唯一一次對位攻守，由皇太子占了上風。
 
-南韓也遭到今年冬天最強寒流襲擊，全國多達220處發布寒流特報，以及強降雪預警，最冷地區江原道光德山氣溫，來到攝氏零下23.2度，體感溫度甚至低到負34.6度。YTN記者說：「就積雪量而言全羅南道光州廣山區，積雪量最大達22.8公分，其次是鬱陵島17.3公分，濟州島三閣峰14.4公分，長城9.9公分靈岩9.7公分，和長興8.4公分。」
+費城76人前鋒LeBron James說：「我甚至不能用夢想成真來形容，因為就算做夢也想不到這件事會發生，撇開比賽，我們的家人永遠比任何事還重要，大家都為他(Bronny)驕傲，這太棒了。」在這場別具意義的比賽裡，LeBron還成為了耶誕大戰歷史，助攻、抄截排行榜第一，而Bronny則留下7分數據。最後76人以126比104帶走勝利。
 
-南韓氣象局也報導，首爾氣溫也降至攝氏零下12.9度，創下今年冬天最低溫紀錄，隨著風向轉變從27日下午開始，首爾都市圈預計也會出現1到5公分的積雪，提醒用路人路面可能結冰，造成交通風險。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：NBA、父子、美國職籃、尼克、詹姆斯、布朗尼、LeBron、費城76人
+
+
+---
+### 上課遇劫！　孟加拉轎車撞飛女學生　駕駛稱身體不適 - 國際
+
+*2026-12-26 12:55｜華視新聞網*
+
+上課遇劫！ 孟加拉轎車撞飛女學生 駕駛稱身體不適
+
+孟加拉日前發生一起死亡車禍，一名17歲女學生上課途中遭失控轎車撞進路邊店家，頭部受到重創，送醫搶救後仍宣告不治，另外還有兩人受傷。警方已逮捕60歲肇事駕駛，但駕駛聲稱事發前身體不適，不清楚車禍原因，詳細肇事原因仍待警方調查。
+
+監視器畫面中可以看到，一輛轎車直直向店門口衝，剛好路過門口的兩名女子閃避不及，直接被撞飛，店家玻璃門碎片四處噴濺，轎車這才停下。轎車車頭毀損嚴重，可見撞擊力道之大，孟加拉日前發生一起駭人車禍，兩名女子突然被一輛疾駛而來的汽車撞擊，其中一名女學生，甚至整個人被撞進路邊的一家傳統服飾紗麗店內，最後頭部受到重創，送醫搶救後仍回天乏術。
+
+孟加拉媒體主播說：「一名年輕女子在這起，事故中喪生另有兩人受傷。」警方逮捕了60歲肇事駕駛，不過他在接受訊問時表示，自己在事件發生前，有感到身體不適，對於事故發生的原因是一頭霧水。至於轎車為什麼會失控，以及事故的詳細原因，還有待警方調查釐清。
+
+標籤：車禍、搶劫、駕駛、孟加拉
+
+
+---
+### 屏東鹽琉線「連假無預警停航」　遊客錯愕不知所措 - 社會
+
+*2026-12-26 12:50｜華視新聞網*
+
+屏東鹽琉線「連假無預警停航」 遊客錯愕不知所措
+
+屏東鹽埔漁港往返小琉球的船班，昨(25)日連假期間無預警停航，讓不少遊客不知所措，船公司的三艘船全都停在港邊停止航運，服務櫃台更是人去樓空，根據了解，是船公司新舊股東之間私權糾紛，新股東提前向法院聲請假扣押，因此停航，目前交旅處以及小琉球區公所正在準備相關因應做法，以維持離島居民通行權利。
+
+屏東鹽埔漁港3艘客運船，全都停在港邊，暫停航運，碼頭櫃台物品全被搬空，牆上更貼公告，售票口辦公室，在11月底終止租賃契約。25日連假期間，無預警斷航，不少遊客不知所措，有人分享下午打電話問有沒有尾班船，突然說沒開了整個大傻眼，還有人說因為不想去東港碼頭人擠人，所以都是去鹽埔搭，可惜了！
+
+屏東往返小琉球，過去有兩條航線，東琉線是從東港碼頭出發，但只要遇到連假，船班時常客滿，另一條鹽琉線從鹽埔漁港出發，因為當地商家比較少，人流沒有東港來的多，來搭船乘客幾乎都是想避開人潮。
+
+屏東交旅處副處長張瑞裕說：「就目前大福公司停航系屬於公司內部考量，縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民的通行權利。」
+
+縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民之通行權利。根據了解，疑似新舊股東之間私權問題，原本預計12月31日停航，但新股東提早向法院申請假扣押因此提早停航，目前小琉球鄉公所也在跟聯營洽談鹽琉線的航班幫忙後續載運乘客及學生上下課的問題，預計28號將重新啟航。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116090.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116092.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116089.jpg&q=75"></div>
+
+標籤：停航、小琉球、船班、鹽琉線
+
+
+---
+### 冷颼颼！知本民眾泡湯暖身　苗栗花海節湧賞花潮 - 生活
+
+*2026-12-26 12:50｜華視新聞網*
+
+冷颼颼！知本民眾泡湯暖身 苗栗花海節湧賞花潮
+
+冷氣團發威，全台各地冷颼颼，今(26)日一早台東知本氣溫下探14度，不少民眾直呼真的好冷，紛紛衝往溫泉區泡湯取暖。另外在苗栗後龍，同樣吹起陣陣寒風，但首創的圖騰花海節盛開，還是吸引許多民眾包緊緊出門賞花。
+
+滾燙的溫泉水，不斷冒出陣陣白煙，民眾泡進暖呼呼的湯池裡，露出滿足表情一股暖流瞬間湧上心頭，泡溫泉讓整個身子暖了起來，寒流來襲，全台各地明顯降溫，26日一早台東知本一帶氣溫下探14度，又濕又冷的天氣讓民眾直呼快受不了，紛紛衝往知本溫泉區泡湯驅寒。民眾說：「很久沒有這麼冷，所以剛好這麼冷的天氣，來泡溫泉是個不錯的選擇，(有感覺到氣溫下降嗎)下降超多的跟昨天比。」
+
+趁著冷氣團報到，大家把握機會享受冬天限定的泡湯樂趣，同樣頂著低溫，來到苗栗後龍，則是有人包緊緊也要出門賞花海，眼前這片盛開的波斯菊花海，有粉嫩、橘黃色彩交織，美得就像一幅浪漫的彩色花毯，民眾穿著厚外套圍巾包緊緊，人群中還有準畢業生特地換上學士服，在花海裡開心留影。民眾說：「所以想說來這邊拍個照留下一些紀念，來這邊覺得很開心很漂亮。」
+
+苗栗縣後龍鎮今年首度策劃圖騰花海節，鏡頭拉高從空拍俯瞰，這片花海還暗藏玄機，特別設計好吃的後龍西瓜，小朋友最愛的可愛天鵝，以及配合聖誕氣氛的繽紛聖誕樹。苗栗縣後龍鎮長謝清輝說：「打造春天夏天看海邊，冬天和秋天到我們後龍山邊看花海。」冷氣團持續發威，全台各地冷颼颼，有人泡湯驅寒，也有人包緊緊出門賞花，各自玩出冬日樂趣。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116092.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116089.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116088.jpg"></div>
 
-標籤：北海道、日本、寒流、南韓、暴雪
+標籤：賞花、泡湯、知本溫泉
+
+
+---
+### 冬季風暴亂美耶誕　逾24萬戶停電.上萬航班取消 - 國際
+
+*2026-12-26 12:50｜華視新聞網*
+
+冬季風暴亂美耶誕 逾24萬戶停電.上萬航班取消
+
+美國民眾這個耶誕假期過得可不平靜！強烈冬季風暴侵襲美國多地，豪雨引發水患，部分地區甚至發布強制撤離命令，全美一度有超過24萬戶停電。碰上年底旅遊旺季，光是耶誕夜到耶誕節短短兩天，美國境內及進出美國的航班就有上萬架次取消或延誤。而氣象專家預測，下周初恐怕又有另一波風暴侵襲美國東岸。
+
+一輛輛汽車全泡在水裡，放眼望去一片汪洋，美國民眾這個耶誕假期，迎來的卻是一場水患，從新罕布夏州到康乃狄克州，連日強降雨導致河川暴漲，多地道路遭洪水淹沒，康乃狄克的諾里奇市區甚至針對部分沿河地區，發布強制撤離命令。樹木清除業者Rich Van Cleft說：「等我們把屋頂上的防水帆布固定好，最快星期六最晚星期一(12/28)，我們就會試著把這棵橡樹從房屋上移走。」
+
+鏡頭稍微往南來到紐澤西，猛烈風勢吹倒不少樹木，更造成大範圍停電，當地早在耶誕夜前夕，就宣布全州進入緊急狀態，電力公司甚至從外州調派人力，趕在耶誕假期加緊搶修，從豪雨強風到大雪，偏偏碰上美國年底旅遊旺季，耶誕夜到耶誕節短短兩天，全美就有超過1.2萬架次航班，不是取消就是延誤。
+
+CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波風暴即將來襲，為95號州際公路沿線帶來更多降雨，新英格蘭北部也將迎來降雪，時間就在週日(12/27)晚間到週一(12/28)。」眼看下禮拜又有另一波風暴侵襲東岸，好不容易熬過風雨交加的耶誕節，接下來的返家之路，恐怕還得看老天爺的臉色。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116038.jpg&q=75"></div>
+
+標籤：停電、航班、聖誕節、耶誕節、取消、暴雪
 
 
 ---
@@ -39,6 +143,12 @@
 陳宜退黨後，遭到不少網友批評背叛民進黨，對此鄭文婷在社群平台發文，透露這次選舉黨團幫忙有限，更直言黨不應把黨籍議員當衛生紙用過就丟。基隆市議員(民)鄭文婷說：「黨部主委沒有去踐踏陳宜嗎，沒有去出賣陳宜嗎，黨部主委不願意自己請辭的話，我會向中央黨部提出申訴。」
 
 民進黨基隆市黨部主委林明智說：「原則上，我們應該會採取開除黨籍動作，以正視聽，那下禮拜我就馬上來執行這樣的動作。」議長選舉塵埃落定，但民進黨內跑票後續引爆的不滿，正浮上檯面。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115952.jpg"></div>
 
@@ -63,6 +173,12 @@
 言下之意就是2028沒有要再更上層樓，不過藍營誰來跟總統賴清德一較高下，也受到高度關注，國民黨立委柯志恩就點名，前新北市長侯友宜立法院長韓國瑜，以及預告展開聽台灣之旅的盧秀燕，3人是潛在人選，而且明年3月前有意參選者就該大方表態。台北市長蔣萬安說：「2028政黨輪替仍然是在野陣營共同的盼望，希望黨中央能盡快決定提名辦法以及人選，黨內可以共同承擔但不能對問題視而不見。」
 
 記者VS.國民黨主席鄭麗文說：「主席想請問怎麼看柯志恩委員是呼籲說，明年3月前要盡速地表態(對於)要選總統的人，您認同這個時程嗎。」鄭麗文面對記者多次喊話一句都沒回，而且一到現場，面對鏡頭先比了個噓就快步進場，離開時一度走錯路，隨後也快速離場，國民黨誰來戰2028，看來主席心中的答案還無法公開。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113726.jpg&q=1"></div>
 
@@ -92,6 +208,12 @@
 
 非本案律師黃柏榮說：「如果公車司機未保持安全距離，或是有違反其他交通規則部分，如果就這個情況有過失，導致乘客受傷的情況下，需要負擔損害賠償責任。」警方釐清，不過大眾運輸承載乘客安全，閃車急剎害摔被指責，公車駕駛也無奈。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fwd9HP26CS94%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FvGshooB_f2Y%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fn8wihqMPIQ4%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116083.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116082.jpg&q=75"></div>
@@ -99,32 +221,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116081.jpg"></div>
 
 標籤：公車、車禍、計程車、駕駛、急剎
-
-
----
-### 餐廳歇業「餐券限年底前用」惹議　YTR Judy尚未回應 - 社會
-
-*2026-12-26 12:25｜華視新聞網*
-
-餐廳歇業「餐券限年底前用」惹議 YTR Judy尚未回應
-
-過去經常找來啦啦隊女神站台、人氣超旺的韓式餐酒館，竟然無預警宣布歇業！南韓籍YouTuber Judy透過社群表示，主要是因為開店後面臨員工管理難題，因此做出艱難決定不再繼續。不過店內餐券使用期限，只剩短短一週左右時間，也讓不少消費者措手不及。律師表示，消費者如果是付費購買餐券，依法未使用，業者需全額退費，但如果是餐廳贈送的話則不在此限。對於消費者的疑慮，Judy至截稿前尚未回應。
-
-道地韓式拌麵搭配水煮蛋，生菜還有海苔絲，再點店內招牌四色煎餅，享受美食的同時，也時常有啦啦隊驚喜現身，知名啦啦隊員金吉娜、李素泳、廉世彬等人都曾到店站台。這家是在YT頻道擁有超過77萬訂閱，南韓籍YouTuber Judy開的，韓式馬格利餐酒館，「全州喜比食堂」人氣超旺，但好景不常年底就要結束營業。
-
-韓籍YouTuber Judy說：「我的店就是要收了，其實這是我等好久好久的一天。」Judy透露開店後才發現餐廳跟拍影片，經營啦啦隊完全不同，管理員工也是比想像中難，並提到自己遇過的問題，包含員工臨時無法上班，沒整理好前一天東西，穿制服在餐廳前抽菸，擦桌子抹布很臭還被反駁沒用多久，直呼真的沒辦法接受，只能做出這個艱難的決定，但顧客手上的餐券該怎麼辦？
-
-韓籍YouTuber Judy說說：「可能有些人會說，這個餐券...的效期是明年，然後為什麼現在收店，我沒辦法我來不及用，如果這樣說的話，我就對不起。」Judy拍影片也在餐廳官方IG提醒，餐券在31號前要使用完畢，且僅能在台北市的101分店完成兌換，讓不少外縣市的消費者直呼不方便，手上還有上千元的餐劵。
-
-律師李育昇說：「消費者付費購買的餐券，不得限制使用期限，即便餐廳即將歇業，業者也不得強迫消費者，在短時間內使用完畢，更不能片面宣布逾期作廢，消費者有權要求全額退，還未使用餐券的款項也不得收取手續費。」
-
-律師補充如果是業者，純粹無償贈送的餐券，原則上可以約定使用期限，逾期未使用也可失效，不過未來該如何解決餐券使用問題，可能成為Judy下一個課題，而截稿前她尚未對此做出回應。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116083.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116082.jpg&q=75"></div>
-
-標籤：餐廳、餐券、YouTuber
 
 
 ---
@@ -156,7 +252,13 @@
 
 月輪鸚鵡飼主說：「去年也有來，只是沒有帶牠來，我就覺得好可惜喔，所以我今年就想說一定要帶牠來。」月輪鸚鵡飼主說：「看一下這個雪景，終於就下雪了，好開心喔。」氣溫一路下探到零下5度，大家臉頰雖然凍得紅通通，但都是滿滿笑容，這場冰雪派對，想必將會是最難忘的金色記憶球之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116030.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116030.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115973.jpg"></div>
 
@@ -178,219 +280,17 @@
 
 救護人員說：「從這邊鐵片會飛來飛去很危險，我們帶你從這邊繞。」金屬支架也被強風吹倒，散落在工地路旁，連路過民眾也直呼風勢真的太驚人。民眾說：「風很大(整晚都這樣)對很吵。」強陣風造成圍籬倒塌，受傷的男騎士為了閃避自摔，造成手腳多處擦挫傷還好沒有生命危險，強風接連在鹿港發威，陣陣狂風持續吹襲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610223092981.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fwd9HP26CS94%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FvGshooB_f2Y%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fn8wihqMPIQ4%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610223092981.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109432.jpg"></div>
 
 標籤：媽祖遶境、強風、圍籬、鹿港
-
-
----
-### 宏都拉斯傳欲與台復交？　外交部：樂見正面聲音 - 政治
-
-*2026-12-26 12:10｜華視新聞網*
-
-宏都拉斯傳欲與台復交？ 外交部：樂見正面聲音
-
-宏都拉斯與台灣斷交超過三年，現在傳出宏都拉斯，正在進行與我國恢復邦交的可行性評估，且評估報告已經交給總統阿斯夫拉。同時宏都拉斯國會在這個月也正式籌組「友台小組」，規劃明年初訪台。背後的關鍵，是宏都拉斯當年轉向與中國建交後，原本期盼的經濟成長不如預期，不但白蝦產業重創，貿易逆差也擴大，讓當地各界期盼重啟對台關係。對此，我外交部回應，樂見支持重建台宏關係的聲音。
-
-外交部長林佳龍本月3日會見中美洲議會訪問團，其中站在右側第三位深色西裝藍領帶的，就是宏都拉斯執政黨議員卡斯拉諾斯，當面感念台宏80多年合作期盼新發展。
-
-這股友台氛圍也在宏國發酵，國會12月除了籌組「友台小組」，更規劃明年初訪問台灣，總統阿斯夫拉也在評估重啟台宏邦交，宏國外交部日前就證實，已經完成與台灣復交的可能性評估，並將相關分析交給阿斯夫拉。外交部發言人蕭光偉說：「外交部持續密切關注宏都拉斯政經情勢，樂見宏國各界支持重建台宏友好關係的正面聲音。」
-
-外交部持續密切關注宏都拉斯政經情勢，樂見宏國各界支持重建台宏友好關係的正面聲音，宏都拉斯2023年與台灣斷交轉向與中國建交，原本指望中國帶來商機卻淪為空頭支票，南部白蝦失去台灣市場，1萬5千個工作機會至今難以回血，中宏經濟實力不對稱貿易逆差擴大，中國製品傾銷更壓垮當地中小企業，與過去台灣務實合作形成強烈對比。
-
-立委(民)王定宇說：「中國動輒用大撒幣，開大支票的方式，去買走台灣的邦交關係，反而製造相關國家的貪汙腐敗不斷的問題，2026年快要過了，在2027年也許我們可以迎來外交的好消息。」宏都拉斯府會同步釋出對台友善訊號，外交部密切關注台宏關係或許有望重啟新頁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116087.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116083.jpg"></div>
-
-標籤：外交、台灣、外交部、宏都拉斯、復交
-
-
----
-### 連鎖壽司耶誕盲盒被偷開　客轟：好東西被拿走 - 社會
-
-*2026-12-26 12:05｜華視新聞網*
-
-連鎖壽司耶誕盲盒被偷開 客轟：好東西被拿走
-
-為了搶攻耶誕節商機，不少業者紛紛推出耶誕節相關限定商品，但有消費者指控到一間連鎖壽司店用餐，沒想到隔壁桌顧客竟偷掀還在軌道上的聖誕造型盲盒，誇張行徑讓消費者的家人表示好東西被拿走，只能一直吃到重複的美食。對此，當事業者表示，聖誕盲盒數量已全數售罄，活動期間門市現場狀況，會提醒門市同仁加強巡視。
-
-聖誕造型的盲盒，在軌道上繞呀繞，下一秒隔壁桌民眾，突然伸出手快速掀開盲盒蓋子，又默默把蓋子蓋上，誇張行徑全被拍下。還有消費者25日PO文表示，她帶著兒女，到一間知名連鎖壽司店吃飯，沒想到兒女竟看到隔壁桌民眾，把每個盲盒都打開來看，消費者一開始，還以為是民眾把塑膠蓋，放回去，不料用手機蒐證，才發現隔壁桌民眾，用手掀開偷看盲盒，家人抱怨好東西都被拿走，只能吃重複的，第一時間和店員檢舉。
-
-非當事民眾說：「就覺得滿沒品的，因為就是它(業者)已經是採用一個盲盒的方式，然後你還可以這樣去把它(盲盒)打開，你已經把它(盲盒)打開了，那個東西就算不合你的意，你還是要把它(盲盒)拿起來。」非當事民眾說：「因為我是覺得這個就是一個遊戲，那遊戲就遵照遊戲規則去玩，這樣才會有趣啊，不然就不有趣了。」
-
-針對爭議延燒，對此當事業者回應，這次聖誕盲盒數量，已經全數售罄，活動期間門市現場狀況，提醒門市同仁加強巡視，維持現場服務秩序，讓消費者安心參與活動。這回盲盒亂象，不只破壞活動公平性，也讓其他消費者的期待大打折扣。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116088.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116087.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116083.jpg"></div>
-
-標籤：壽司、偷開、盲盒
-
-
----
-### 寒流發威！　體感溫度剩個位數　外送員禦寒裝備出動 - 生活
-
-*2026-12-26 12:05｜華視新聞網*
-
-寒流發威！ 體感溫度剩個位數 外送員禦寒裝備出動
-
-寒流來襲，台北市區在週六一早，體感低溫只剩下6度左右，四處騎車奔波的外送員，禦寒裝備全數出動！不少外送員至少穿了4層衣物保暖，連褲子也都要兩層以上，最外層還一定要是「防風防水」的材質，才能應對濕冷天氣。
-
-寒流發威體感剩6度，細雨綿綿寒風更刺骨，週末濕冷的台北市區，外送員照常騎車送餐，比起跑單，最重要的還是禦寒。外送員說：「我穿1、2、3、4，4件以上吧。再冷的話會穿雨衣啊，我們暖暖包沒有用啦，衣服穿得厚就好了，雨衣是防風啦，下雨一定會穿的啊，今天一定要做保暖的啊，不然今天那麼冷。」
-
-就怕迎面而來的強風，灌進全身凍到發抖，上身包緊緊下身也要顧。外送員說：「手套啊，厚的啊，防風的啊，雨衣啊，毛褲啊。」外送員說：「我也是穿發熱褲，然後再加那個雨褲，穿個雨鞋啊，如果下雨天我通常就穿拖鞋，但是如果沒有穿襪子的話，腳冷的話身體也會抖，所以我穿雨鞋比較好。」
-
-讓全身保暖的小撇步，除了穿著多層之外，最貼身的發熱衣講究輕薄，中層搭厚一點的毛衣針織，尤其外送員在外奔波，外層最好是防風防水材質，才能隨時應對天氣變化。
-
-外送員說：「(這麼冷的天氣，單有變多嗎)，有啊，單還滿好的，大概兩倍吧，就平常可能一次送一張，現在一次要送兩張這樣，下雨又天氣很冷，大家不想出門就會叫外送，不要斷單就好了啦，(天冷)順順跑就好。」週末全台急凍，外送員保暖措施全出動，不只寒流期間，也要設法度過整個寒冬。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115493.jpg&q=1"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116083.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116081.jpg"></div>
-
-標籤：寒流、禦寒、外送員
-
-
----
-### 民眾衝合歡山「等雪」　武嶺停車場塞爆候位逾3小時 - 生活
-
-*2026-12-26 12:05｜華視新聞網*
-
-民眾衝合歡山「等雪」 武嶺停車場塞爆候位逾3小時
-
-入冬首波寒流來襲，合歡山武嶺一早的氣溫在3到4度左右，因為氣溫還不夠低，山上並沒有下雪或下冰霰，僅有濕冷的飄雨，即使天氣又濕又冷，武嶺停車場還是擠滿追雪遊客車輛，民眾說大約要等超過3個小時才有車位，還有大學生凌晨3點就跑來武嶺等雪，但等了一個上午都沒看到，有些失望。
-
-合歡山武嶺停車場停滿了上山賞雪的車輛，入口處顯示的剩餘車位數量，從一早7點多就一直是「0」，民眾排隊等車位，要等上超過3個小時。
-
-記者虞子煜說：「000的這個數字，從早上7點翠峰管制站，警方開放之後，滿位的狀況從清晨就一直持續到現在。」記者VS.排隊等車位民眾說：「(你早上幾點就來排隊)，7點半，(從7點半到現在都還沒有位子)，，不能進去啊。」
-
-警方在現場疏導車流，上山車輛不能左轉進停車場，必須繞到後方順向排隊等候，也因此從小冰宮路段，出現車流大排長龍的景象​。入冬首波寒流來襲，合歡山武嶺一早的氣溫在3到4度左右，因為氣溫還不夠低，山上沒有下雪或冰霰，有大學生特地從台南跑來武嶺追雪卻撲了空。
-
-記者VS.大學生說：「(預計是打算來要看到什麼)，雪，(雪跟冰霰嗎)，(現在雨還滿明顯的，會不會有點小失落)，覺得很冷。」記者VS.民眾說：「(寒流來有可能下雪，所以前一天就來了)，對，(結果上來)，就沒有(雪)，有點失望。」
-
-氣象署預估，26日晚間到27日清晨是這波寒流威力最強的時段，因此26日下午到傍晚，山上有機會下雪或冰霰，民眾想上山追雪，最好事先評估交通資訊並做好保暖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113691.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2F44%2Fd3%2F03%2Fac44d30307a9c26b292c3afbddb1709b.webp&q=1"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116081.jpg"></div>
-
-標籤：下雪、合歡山、武嶺、塞車、停車場、等雪、武嶺停車場
-
-
----
-### 耶誕跑趴驚魂！　信義夜店男噴辣椒水　4男2女送醫 - 社會
-
-*2026-12-26 12:05｜華視新聞網*
-
-耶誕跑趴驚魂！ 信義夜店男噴辣椒水 4男2女送醫
-
-耶誕連假跑趴驚魂！台北市信義區一間夜店今(26)日凌晨傳出有人朝群眾噴灑辣椒水，造成6人身體不適送醫。原來是一名陳姓男子疑似為了搭訕包廂內的女子，和其他人爆發口角，一氣之下掏出辣椒水朝包廂噴灑後離開，警方後續通知到案說明，將依社維法移請裁處。
-
-耶誕連假夜晚，信義區夜店擠滿跑趴人潮，但怎麼一群人全聚集夜店外。員警VS.民眾說：「所以是辣椒水噴到，(對)。」警獲報到場，原來夜店裡，有人對著群眾噴灑辣椒水，好好的狂歡派對瞬間變調。
-
-五光十色的燈光震耳欲聾的音樂，舞池裡人擠人，26日凌晨2點多，一名20多歲的陳姓男子原本想搭訕夜店包廂裡的女子，卻引起其他人不滿，雙方爆發口角，陳男供稱對方作勢要打他，情急之下才掏出辣椒水朝包廂噴灑，4男2女感到不適送醫，顧客也緊急疏散。
-
-華視新聞記者李思琪說：「事發就在台北信義這間夜店，正值連假期間，人潮眾多，儘管夜店都會有安檢，不過疑似就是辣椒水瓶身太小，才讓男子順利帶進場。」
-
-市面上常見的防狼或辣椒噴霧，一般民眾購買不需特別申請，但能不能帶進夜店演唱會，得看各場館的入場規定，無故攜帶或噴灑致人受傷，都有可能觸法。
-
-三張犁派出所長呂俊逸說：「陳男經警方通知，於同日凌晨4時許，到案說明。」警方調閱監視器，鎖定涉案的陳姓男子，依違反社維法移請裁處，原本只是想搭訕，卻鬧到6個人送醫，自己也得面對法律責任。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116081.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116080.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116075.jpg&q=1"></div>
-
-標籤：夜店、信義區、送醫、辣椒水、跑趴
-
-
----
-### 母抱2幼子一度困火場　消防隔空教「關門待救」保命 - 社會
-
-*2026-12-26 12:05｜華視新聞網*
-
-母抱2幼子一度困火場 消防隔空教「關門待救」保命
-
-高雄仁武區一棟透天厝昨(25)日下午發生火警，消防人員趕赴現場搶救，抱著受困屋內的7個月大男嬰，以及3歲男童衝出火場，孩子臉上都戴著共生面罩，包含媽媽一共3個人，全在打火弟兄救援下平安脫困，另一名6歲女童則是機警地自行逃生。而這起火警保命關鍵，除了受困母親清楚告知受困位置等資訊，還有119勤務員透過電話冷靜指導媽媽關門避難，才能在打火弟兄到場前，爭取黃金救援時間。
-
-透天厝二樓竄出濃煙，屋內有1名媽媽，帶著2名幼子受困，只見消防員，抱著7個月大男嬰衝出火場，孩子臉上戴著共生面罩，在保護下平安脫困，緊接著3歲男童也被救了出來，母親走在後頭同樣平安脫困，讓所有人鬆了一口氣。
-
-受災戶家屬說：「她的女兒先從二樓，她在那邊睡覺，然後起床之後看到火，然後下來叫她阿嬤，她阿嬤在一樓，她阿嬤要上去的時候整個都是火了。」
-
-發生在25日，高雄仁武區這起火警，疑似是老舊冷氣起火釀災，當時屋內6歲女童機警，先自行逃生，但還有1大2小受困。119值勤員VS.受困媽媽說：「我跟我兒子在3樓房間下不去，先拿布把那個門縫先塞起來，拿乾淨的衣服或是布，把它都塞起來，塞起來了塞起來了，窗戶打開外面也是煙那先關起來喔。」
-
-危急時刻119值勤員，線上指導如何避難。119值勤員VS.受困媽媽說：「好我會陪妳等一下喔，我們的人到了，妳現在撐一下，妳用衣服把妳口鼻遮住然後趴低，妳可以敲門讓他們聽到妳的聲音，妳喊的我怕他們聽不到用敲的，有有有有人跟我喊了。」
-
-而當時消防員替男嬰戴的共生面罩，也成了另一個保命關鍵，在火場救援時，消防員戴著自己的面罩，讓受困者戴著頭套，兩個人共用同一瓶空氣，就能在撤離途中，繼續給受困者供氣。
-
-高雄消防局第四大隊分隊第二中隊中隊長王志福說：「(順利脫困)一個非常重要關鍵，就是受困媽媽在報案時，清楚告知119受困的位置及受困人數，以及消防局119派遣員在電話中線上指導(避難)。」這回透過消防人員發揮專業，冷靜指導協助民眾避難，在危急時刻，成了關鍵保命符。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116076.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116069.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116067.jpg&q=75"></div>
-
-標籤：消防員、火災、受困、失火
-
-
----
-### 11架新F-16V已抵台　顧立雄著飛行夾克登戰機座艙 - 政治
-
-*2026-12-26 11:05｜華視新聞網*
-
-11架新F-16V已抵台 顧立雄著飛行夾克登戰機座艙
-
-我國向美國採購的66架F-16V戰機，目前已經有11架抵台。國防部長顧立雄昨天前往空軍第七聯隊視導，也親自坐上戰機座艙。
-
-======，可以看到，顧立雄特別穿上F-16V戰機的飛行夾克，與飛官一同比讚合影，並聽取相關報告、了解後續訓練規劃，慰勉官兵執行接裝任務的辛勞，期許大家秉持忠勇軍風，持續精進專業職能，共同肩負守護國家領空的重任。新F-16V已抵台顧立雄著飛行夾克登戰機座艙，
-
-標籤：顧立雄、戰機、F-16V
-
-
----
-### 氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季 解析臺灣農業的淨零轉型與韌性治理藍圖 - 生活
-
-*2026-12-26 11:00｜華視新聞網*
-
-氣候危機下的綠色突圍！《台灣引路人》專訪農業部長陳駿季 解析臺灣農業的淨零轉型與韌性治理藍圖
-
-面對全球氣候變遷加劇與淨零浪潮，臺灣農業如何兼顧糧食安全、農民生計與環境永續？由陳雅琳主持的知名節目《台灣引路人》特別邀請農業部長陳駿季親臨專訪，深入解析臺灣農業超前部署的淨零策略，並展現如何透過科技創新、循環經濟與公私協力，將減碳挑戰轉化為產業升級的新契機。
-
-四大策略佈局農業淨零 打造低碳永續產業新模式
-
-陳駿季部長在訪談中表示，農業是高度依賴自然環境的產業，面對氣候變遷，農業部早在民國111年便提出「農業淨零排放策略」，並規劃「減量、增匯、循環、綠趨勢」四大主軸。其中，「減量」著重低碳農法、精準施肥及節能農機；「增匯」則透過森林、土壤與海洋碳匯，提升自然吸碳能力；「循環」將農業剩餘資源轉化為肥料、能源及再生材料；「綠趨勢」則藉由農業碳權、ESG合作、碳足跡標示與人才培育，建立支持產業永續轉型的友善環境。
-
-科技導入田間管理 土壤碳匯與低碳灌溉成減碳關鍵
-
-在科技應用方面，農業部積極發展土壤碳匯監測技術，運用數位土壤繪圖掌握全臺土壤有機碳分布與增匯潛力，並研發光譜感測技術，讓土壤碳含量能透過手持式儀器快速量測，部分場域預測準確率已達約90%。此外，農業部也推動「乾濕交替灌溉法（AWD）」，改善傳統水田長期淹水造成的厭氧環境，從源頭降低甲烷排放。臺中地區初期試驗顯示，每公頃每年減排幅度約達37%，未來將持續透過示範場域及政策誘因，協助農民導入低碳耕作技術。
-
-農業剩餘資源變身高價值產品 循環經濟創造產業新契機
-
-除了減少生產排放，農業剩餘資源的循環再利用，也是推動永續農業的重要方向。農業部透過「循環農業業界參與計畫」，協助業者將原本可能廢棄的農業資材轉化為高附加價值產品。例如，鳳梨採收後留下的葉片，可萃取天然纖維製成包袋及衣帽，相關產品更拓展至美國、日本市場；牡蠣殼則經加工製成奈米級粉末，結合回收寶特瓶再生纖維，開發具有抗菌功能的機能襪。透過技術創新與跨產業合作，讓農業廢棄物重新成為產業資源。
-
-碳足跡標籤走入日常消費 讓民眾用選擇支持綠色農業
-
-在消費端，農業部也積極推動農產品碳足跡標示，讓消費者除了價格與產地之外，也能掌握產品從原料、生產、運輸、使用到廢棄處理等生命週期的碳排資訊。目前已修訂15項「農產品產品類別規則（PCR）」，並結合數位工具降低農民盤查負擔，同時推動具有碳足跡標籤的農產品進入大賣場、便利商店等零售通路，讓民眾在日常採購中也能透過消費選擇支持環境永續。
-
-農業ESG串聯企業力量 公私協力拓展永續合作模式
-
-企業參與更是農業永續轉型的重要力量。農業部建置「農業永續ESG STORE」媒合平台，串聯企業資金、技術及通路資源與農業現場需求。其中，「台灣無印良品」與農業單位及在地農民合作，推動國產大豆契作，不僅將豆渣製成米酥餅、豆奶收益捐助大鹿林道森林復育，更回收林場受損木材製成門市裝潢與生物炭除濕包並支持永續漁業標章漁獲，打造涵蓋農田、山林到海洋的永續供應鏈；「新光保全」則透過長期契作支持宜蘭在地青農投入有機農業，並結合農田生態營造、食農教育及剩餘稻稈循環利用，將永續行動從農田延伸至海洋珊瑚復育，攜手企業實現從農田到海洋的跨界生態守護。
-
-展望未來十年，陳駿季部長表示，農業部的目標不僅是達成淨零，更要讓農民成為轉型過程中的實質受益者，並持續以農業教育、技術創新、政策輔導及公私協力為基礎 ，打造兼顧農業生產、農民生計與生態環境的永續體系，讓臺灣農業在氣候變遷挑戰下，持續提升韌性，成為帶動綠色成長的重要力量。
-
-標籤：永續農業、台灣引路人、開啟卓越新時代、農業部長陳駿季、農業淨零轉型
 
 
 ---
@@ -412,11 +312,17 @@
 
 而雄獅旅遊表示會加強宣導，提醒旅客使用束帶時務必確實扣緊固定，五福旅遊考量到旅客實際使用需求，以及行李束帶具有品牌識別功能，是旅遊業常見的品牌輔銷品，因此在兼顧雙方需求的前提下，會審慎評估研擬相關配套措施，東南旅遊則說，將持續關注桃機相關宣導與後續措施，出國旅遊如何在茫茫行李中，一眼辨認出自己的行李箱，又不會影響機場運輸安全，愛用束帶的旅客，恐怕得想想新的替代辦法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115661.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115934.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115939.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115661.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115934.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115939.jpg&q=75"></div>
 
 標籤：機場、行李箱、卡住、轉盤、束帶、桃機
 
@@ -438,11 +344,17 @@
 
 技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116064.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116064.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/23/53/56/58/235356586a11cd2a8ba0c189de3db335.webp"></div>
 
 標籤：尾牙、獎金、紅包、技嘉、葉培城、華莎
 
@@ -462,53 +374,47 @@
 
 記者王顥蓉說：「吃飽穿暖一樣重要，現場還有準備燒肉粽跟熱騰騰的茶葉蛋，讓民眾可以暖手又暖胃。」還有人自備熱呼呼的麵食，感受寒冬中的療癒暖意，就盼雪花從天而降讓這趟追雪之旅留下最難忘的冬日回憶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115183.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115183.jpg"></div>
 
 標籤：宜蘭、寒流、太平山
 
 
 ---
-### 冷颼颼！知本民眾泡湯暖身　苗栗花海節湧賞花潮 - 生活
+### 寒流急凍日韓！　北海道暴雪機場快車停駛　險搭不上機 - 國際
 
-*2026-12-26 12:50｜華視新聞網*
+*2026-12-26 12:45｜華視新聞網*
 
-冷颼颼！知本民眾泡湯暖身 苗栗花海節湧賞花潮
+寒流急凍日韓！ 北海道暴雪機場快車停駛 險搭不上機
 
-冷氣團發威，全台各地冷颼颼，今(26)日一早台東知本氣溫下探14度，不少民眾直呼真的好冷，紛紛衝往溫泉區泡湯取暖。另外在苗栗後龍，同樣吹起陣陣寒風，但首創的圖騰花海節盛開，還是吸引許多民眾包緊緊出門賞花。
+南韓今(26)日也碰上今年最強寒流來襲，最冷地區來到零下23.2度，體感溫度甚至到了負34.6度，首爾都會區預計27日也會有最多五公分的積雪。另一方面，在日本北海道玩的旅客，也碰上暴風雪攪局。部分地區積雪多達60公分，交通大亂，不只航班取消，還有旅客在社群發布影片表示，本來拖著行李要搭乘新幹線到新千歲機場，列車卻一度停駛的窘境，提醒近期要赴日韓的民眾要特別注意。
 
-滾燙的溫泉水，不斷冒出陣陣白煙，民眾泡進暖呼呼的湯池裡，露出滿足表情一股暖流瞬間湧上心頭，泡溫泉讓整個身子暖了起來，寒流來襲，全台各地明顯降溫，26日一早台東知本一帶氣溫下探14度，又濕又冷的天氣讓民眾直呼快受不了，紛紛衝往知本溫泉區泡湯驅寒。民眾說：「很久沒有這麼冷，所以剛好這麼冷的天氣，來泡溫泉是個不錯的選擇，(有感覺到氣溫下降嗎)下降超多的跟昨天比。」
+漫天大雪中，沉重的行李箱碰上路面積雪，更像裝了千斤頂一樣難以拖行。旅客說：「拉行李都很難拉。」好不容易進了車站，還發現列車停駛，讓旅客心累到懷疑人生。旅客說：「停駛還有延誤，我的媽啊。」
 
-趁著冷氣團報到，大家把握機會享受冬天限定的泡湯樂趣，同樣頂著低溫，來到苗栗後龍，則是有人包緊緊也要出門賞花海，眼前這片盛開的波斯菊花海，有粉嫩、橘黃色彩交織，美得就像一幅浪漫的彩色花毯，民眾穿著厚外套圍巾包緊緊，人群中還有準畢業生特地換上學士服，在花海裡開心留影。民眾說：「所以想說來這邊拍個照留下一些紀念，來這邊覺得很開心很漂亮。」
+受到快速發展的低氣壓系統影響，日本北海道從25日耶誕節當天不斷降雪，截至當地時間26日上午六點，部分地區積雪最高快要60公分，6小時內的降雪量，甚至突破過往12月單月最多紀錄，造成當地多條高速公路關閉，JR北海道部分列車停駛，連接札幌和新千歲機場的快速列車減班，北海道兩個機場已有18架班機取消。
 
-苗栗縣後龍鎮今年首度策劃圖騰花海節，鏡頭拉高從空拍俯瞰，這片花海還暗藏玄機，特別設計好吃的後龍西瓜，小朋友最愛的可愛天鵝，以及配合聖誕氣氛的繽紛聖誕樹。苗栗縣後龍鎮長謝清輝說：「打造春天夏天看海邊，冬天和秋天到我們後龍山邊看花海。」冷氣團持續發威，全台各地冷颼颼，有人泡湯驅寒，也有人包緊緊出門賞花，各自玩出冬日樂趣。
+記者說：「截至清晨六點六小時的降雪量，北海道羅臼町達31公分。」根據氣象台預報，截至27日上午24小時內，降雪量最大可能累積有40公分，日本海沿岸和鄂霍次克海沿岸，降雪量都是40公分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116092.jpg&q=1"></div>
+南韓也遭到今年冬天最強寒流襲擊，全國多達220處發布寒流特報，以及強降雪預警，最冷地區江原道光德山氣溫，來到攝氏零下23.2度，體感溫度甚至低到負34.6度。YTN記者說：「就積雪量而言全羅南道光州廣山區，積雪量最大達22.8公分，其次是鬱陵島17.3公分，濟州島三閣峰14.4公分，長城9.9公分靈岩9.7公分，和長興8.4公分。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116089.jpg&q=75"></div>
+南韓氣象局也報導，首爾氣溫也降至攝氏零下12.9度，創下今年冬天最低溫紀錄，隨著風向轉變從27日下午開始，首爾都市圈預計也會出現1到5公分的積雪，提醒用路人路面可能結冰，造成交通風險。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116089.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116088.jpg"></div>
 
-標籤：賞花、泡湯、知本溫泉
-
-
----
-### 冬季風暴亂美耶誕　逾24萬戶停電.上萬航班取消 - 國際
-
-*2026-12-26 12:50｜華視新聞網*
-
-冬季風暴亂美耶誕 逾24萬戶停電.上萬航班取消
-
-美國民眾這個耶誕假期過得可不平靜！強烈冬季風暴侵襲美國多地，豪雨引發水患，部分地區甚至發布強制撤離命令，全美一度有超過24萬戶停電。碰上年底旅遊旺季，光是耶誕夜到耶誕節短短兩天，美國境內及進出美國的航班就有上萬架次取消或延誤。而氣象專家預測，下周初恐怕又有另一波風暴侵襲美國東岸。
-
-一輛輛汽車全泡在水裡，放眼望去一片汪洋，美國民眾這個耶誕假期，迎來的卻是一場水患，從新罕布夏州到康乃狄克州，連日強降雨導致河川暴漲，多地道路遭洪水淹沒，康乃狄克的諾里奇市區甚至針對部分沿河地區，發布強制撤離命令。樹木清除業者Rich Van Cleft說：「等我們把屋頂上的防水帆布固定好，最快星期六最晚星期一(12/28)，我們就會試著把這棵橡樹從房屋上移走。」
-
-鏡頭稍微往南來到紐澤西，猛烈風勢吹倒不少樹木，更造成大範圍停電，當地早在耶誕夜前夕，就宣布全州進入緊急狀態，電力公司甚至從外州調派人力，趕在耶誕假期加緊搶修，從豪雨強風到大雪，偏偏碰上美國年底旅遊旺季，耶誕夜到耶誕節短短兩天，全美就有超過1.2萬架次航班，不是取消就是延誤。
-
-CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波風暴即將來襲，為95號州際公路沿線帶來更多降雨，新英格蘭北部也將迎來降雪，時間就在週日(12/27)晚間到週一(12/28)。」眼看下禮拜又有另一波風暴侵襲東岸，好不容易熬過風雨交加的耶誕節，接下來的返家之路，恐怕還得看老天爺的臉色。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116038.jpg&q=75"></div>
-
-標籤：停電、航班、聖誕節、耶誕節、取消、暴雪
+標籤：北海道、日本、寒流、南韓、暴雪
 
 
 ---
@@ -532,9 +438,15 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 不過短短不到一年，雲林虎尾接連發生兩起輕航機事故，加上當地過去有多次違規飛航舉報，也讓這一帶飛航管理問題引發關注。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115951.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115955.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115955.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115954.jpg&q=75"></div>
 
@@ -566,6 +478,12 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F61%2Fe9%2F18%2F5a61e91855291b9e7f00e378bc16f5bc.webp&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
@@ -592,9 +510,15 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115984.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115984.jpg&q=1"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -618,11 +542,17 @@ CNN氣象專家Derek Van Dam說：「雨勢之後會短暫停歇，但另一波�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115971.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115971.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -696,9 +626,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/yUBgeD9yft8/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gbJsQMsvknM/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Md9AiNoEEns/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253116018.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253116018.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253116017.jpg&q=75"></div>
 
@@ -748,10 +684,16 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fwd9HP26CS94%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FvGshooB_f2Y%2Fmaxresdefault.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fn8wihqMPIQ4%2Fmaxresdefault.jpg&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115870.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115869.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115869.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

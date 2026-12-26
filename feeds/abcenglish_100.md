@@ -1,3 +1,23 @@
+### Hitting the road or grabbing a flight this summer break? Here's what to expect
+
+*2026-12-26 04:39｜Georgie Hewson and Fergus Gregg*
+
+Where to fill up and what to know about flights if you're heading on holiday this week.
+
+標籤：Travel and Tourism、Air Transport Industry、Petrol Prices
+
+
+---
+### Object shot down likely a Russian cruise missile, Finland says
+
+*2026-12-26 04:35*
+
+Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
+
+標籤：World Politics、Defence and National Security、Defence Forces、Unrest, Conflict and War
+
+
+---
 ### Tributes for victims of Tasmania's worst recreational boating tragedy in decades
 
 *2026-12-26 04:13｜Ashleigh Barraclough*
@@ -58,11 +78,11 @@ A 39-year-old man who allegedly struck a police officer with his car in Alice Sp
 
 
 ---
-### Live: Sydney Hobart begins as supermaxis battle out of the harbour
+### Live: Tribeca Loyal leads early down the NSW coast
 
 *2026-12-26 00:58｜Andrew McGarry*
 
-Ninety-two yachts, including four Supermaxis chasing line honours, are in Sydney Harbour ready for the start of the 628-nautical-mile Sydney Hobart race. Follow live.
+Supermaxi Tribeca Loyal makes the strongest start and leads down the NSW coast in light winds on day one of the 628-nautical-mile Sydney to Hobart race. Follow live.
 
 標籤：Sailing、Sport
 
@@ -215,33 +235,3 @@ Clarence Munyai, South Africa's national 200-metre record holder, has died at th
 Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.
 
 標籤：Retail Industry
-
-
----
-### New Sydney-made device that will save lives globally tested half a world away
-
-*2026-12-25 19:00｜Sarah Gerathy*
-
-Landmines are still scattered in fields in about 60 countries around the world, and the job of clearing them is time consuming and dangerous.
-
-標籤：Unrest, Conflict and War、Science and Technology
-
-
----
-### Why Australia's first NBA coach has mixed feelings about getting the gig
-
-*2026-12-25 18:59｜Kamin Gock*
-
-Adam Caporn made history by becoming the first Australian-born head coach in the NBA, but he describes the moment as "unfortunate".
-
-標籤：Basketball
-
-
----
-### The Sydney Hobart Yacht Race explained
-
-*2026-12-25 18:57｜James Dunlevie*
-
-New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.
-
-標籤：Sailing
