@@ -1386,7 +1386,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-10 18:04｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75"></div>
 
 【生活中心／綜合報導】苗栗縣山邊媽祖宮將於本週六（12日）前往新北淡水，舉辦「大台北懷古贊境之旅」遶境參香活動。隊伍將以徒步方式行經淡水老街及周邊道路，全程約2.1公里，並前往參拜龍山寺、清水巖及福佑宮3間宮廟，活動期間部分路段也將開放信眾鑽轎腳。適逢假日預期將吸引大批信眾及遊客前往，淡水警分局宣布，當日下午1時至晚間7時將實施彈性交通管制，呼籲用路人提前改道，並多加利用大眾運輸工具。
 
@@ -1394,7 +1394,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 考量遶境期間人潮與車流交織，警方將在中正路、文化路、中山路及清水街等周邊路口部署警力與義交，依現場人潮及交通狀況，彈性管制汽機車通行。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-927708452-1454795403500667-8148040196767470774-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>山邊媽祖宮將於12日到淡水徒步遶境，行經淡水老街及周邊道路，全程約2.1公里，部分路段也將開放信眾鑽轎腳。資料照，圖取自財團法人苗栗縣山邊媽祖宮FB</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-927708452-1454795403500667-8148040196767470774-n.webp&q=75"></div><p align="center"><em>山邊媽祖宮將於12日到淡水徒步遶境，行經淡水老街及周邊道路，全程約2.1公里，部分路段也將開放信眾鑽轎腳。資料照，圖取自財團法人苗栗縣山邊媽祖宮FB</em></p>
 
 淡水警分局指出，當日下午1時至晚間7時，將針對中正路老街、中山路、清水街、中山路129巷及三民街等路段實施交通管制，並於中正路與文化路口、文化路與三民街口、文化路與重建街口、中山路與文化路口、中山路與中山路129巷口、中山路與原德路口、中山路與中山路95巷口、中山路與清水街口，以及中山路與中正路口等9處路口設崗疏導，必要時實施改道措施。
 
@@ -1408,13 +1408,13 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-01 12:09｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796098156.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796098156.webp&q=75"></div>
 
 【生活中心／綜合報導】飛機上禁紙菸及電子煙已行之多年，但對「加熱菸」卻無明確規範，為確保航空器飛航及緊急逃生安全，從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定，違規者依《民用航空法》第102條規定，處5年以下有期徒刑、拘役或新台幣15萬元以下罰金；致重傷者，處3年以上10年以下有期徒刑；因而致人於死者，處無期徒刑或7年以上有期徒刑。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/04/1920x1280_wmkn_52034899703_0-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定。示意圖／圖取自Pixabay圖庫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F04%2F1920x1280_wmkn_52034899703_0-jpg.webp&q=75"></div><p align="center"><em>從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定。示意圖／圖取自Pixabay圖庫</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-01-file-1796096845.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796096845.webp&q=75"></div>
 
 民航局提醒，民眾搭機前可至航空公司網站或於報到櫃檯確認相關規定；搭機後，應將電子煙、加熱菸等相關用品保持關閉狀態，並於飛航全程不得使用，以共同維護安全、舒適之飛行環境。
 
@@ -1432,13 +1432,13 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-11 18:47｜莊勝鴻*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
 
 【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
 
 屏東科技大學今天舉辦「放勢創新、共下行前，2026：客家研究的跨域與新視野」，曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，蕭新煌透過台灣與東南亞、中國的比較，剖析公部門政策對客家認同的影響。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00590.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，分析台灣客家發展的獨特性。莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00590.webp&q=75"></div><p align="center"><em>曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，分析台灣客家發展的獨特性。莊勝鴻攝</em></p>
 
 蕭新煌指出，東南亞的客家文化傳承主要靠家庭與會館，中國原鄉則是把客家人當作少數地方族群的一支，並沒有客家政策，「但是台灣早就把客家人當作國家族群的一支。」蕭新煌說：這一切的源頭來自1988年的客家運動，「沒有客家運動，不會有客委會；沒有客委會，也就沒有三大學院，也沒有三個研究所，也沒有電視台、電台，也沒有《客家基本法》。」他認為正是這些制度的支撐，讓台灣的客家集體經驗發展出與其他國家截然不同的客家文化。
 
@@ -1446,13 +1446,13 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 根據客委會自2004年起歷年的「客家人口及語言基礎調查」，住在客庄、家中仍講客語的民眾，客家認同度一直最高；但蕭新煌說，最奇妙的是「不住在客庄也不講客家話的、不講客語的客家人，他的客家認同也逐年上升。」他對此現象回顧過往的研究，發現政府的客家政策影響很大。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00613.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00613.webp&q=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
 
 蕭新煌表示，2008年他與其他學者評估客家運動20年成效時，對於台北、新北等地舉辦的義民節等節慶，並沒有意識到這類的慶典活動對客家有什麼影響；但再經過了10年、也就是30年的長期觀察，他的看法有了轉變，他說：「20年前我不太重視這個慶典，但現在我非常重視這個慶典。」他說，由政府主辦或支持地方舉辦的活動，能夠「讓慶典來提醒我們是客家人」，在語言慢慢消失時，認同還能繼續成長，「就是靠這些公共政策」，且「這一點，東南亞沒有，全世界沒有，台灣只有。」
 
 蕭新煌指出，語言消失了，但客家認同增加了，正是外在的客家政策促成，他將這種語言減少、認同卻持續成長的現象，稱為「新族群性」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00587-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00587-1.webp&q=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
 
 談到當代客家，蕭新煌在專題演講後受訪時補充說明，現在談「係客家人」、「𠊎係客家人」，不能只限於會不會講客家話、是不是住在客家庄。他指出，許多不講客語、不把客語當作主要家庭用語，或是不住在客家庄的都會人，客家認同依然持續提升，這是歷年來客委會努力的成果，應該被重視與肯定。
 
@@ -1460,7 +1460,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 蕭新煌也特別提到客家文學大老鍾肇政生前的名言「客家話沒了，客家人就沒了」，他表示現在必須做一些修正：「客語慢慢消失了，但是客家還是存在。」他強調，客語推廣與復振要繼續做，但不要用排除法，只要認同是客家人，都應該用更寬容、包容的態度去吸收和接納。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00690.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>蕭新煌指出，鍾肇政生前的名言「客家話沒了，客家人就沒了」，必須做一些修正：「客語慢慢消失了，但是客家還是存在。」莊勝鴻攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00690.webp&q=75"></div><p align="center"><em>蕭新煌指出，鍾肇政生前的名言「客家話沒了，客家人就沒了」，必須做一些修正：「客語慢慢消失了，但是客家還是存在。」莊勝鴻攝</em></p>
 
 對於不會客語卻從事客家歌曲、影視創作者，客家界的看法有些分歧，蕭新煌認為這反而應該鼓勵，他說，也許透過音樂創作，反而會讓一些不太會講客語的人慢慢學會，客家電台、講客廣播電臺的努力也絕對不會白費。
 
@@ -1474,19 +1474,19 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-07 14:07｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75"></div>
 
 【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp&q=75"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
 
 根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
 
 雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-1-3.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
 
 雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
 
@@ -1528,7 +1528,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E8%97%8D%E7%B6%A0%E7%99%BD%E5%9B%8A%E6%8B%AC34%E5%B8%AD%E6%AC%A1-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
 
 【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
 
@@ -1788,7 +1788,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 <div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2026/01/2026-01-29-1-6-050.webp?w=800&ssl=1&quality=60"></div><p align="center"><em>美濃板條美食地圖。《客新聞》製圖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2026/01/2026-01-29-7-12-060.webp?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2026%2F01%2F2026-01-29-7-12-060.webp&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2026/01/2026-01-29-1314-070.webp?w=800&ssl=1&quality=50"></div>
 
@@ -1796,7 +1796,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 一碗60元的「湯粄條」由熬製三小時的大骨湯頭搭配每日現炸油蔥，胡椒香氣明顯，化解了大骨和油蔥的油膩，味道溫潤清爽，被在地人認證為「最不油的粄條」；粄條粗細不一、厚度偏薄，色澤微微透明，Q彈滑順，讓人忍不住大口吸入，吃完口齒留香、不會口渴。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-07-gma36-1020.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「阿城粄條」的人氣「湯粄條」味道溫潤清爽。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-07-gma36-1020.webp&q=75"></div><p align="center"><em>「阿城粄條」的人氣「湯粄條」味道溫潤清爽。洪藝晅攝</em></p>
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-07-gma36-1019.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「粉腸」口感柔軟中帶彈性，淋上店家特調的醬油白醋蒜醬，酸香不嗆。洪藝晅攝</em></p>
 
@@ -1870,33 +1870,33 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2022-03-24 11:45｜更新：2022-03-28 09:08｜生活中心*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-07-jpeg-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-07-jpeg-webp.webp&q=75"></div>
 
 【生活中心/綜合報導】清明連假將至，客委會最近推出桐花時節的春遊網站「2022客庄小旅行：有閒來尞」，介紹全台客庄的新鮮事、新玩法及各地美食，其中，針對即將到來的傳統節日客家人的傳統粄食，網站上也有詳細推薦，除了一般人熟知的客家粢粑、菜包外，客家人再清明節必吃的艾粄更是美味珍品，大家可趁連假到客庄嚐嚐各式美味。
 
 客家人的粄食都以糯米或在來米製作，有各種鹹甜口味，製作時需要蒸的熟透，才能耐保存，除了能當日常小點心以外，也是各種歲時節令中最主要的祭祀食品，且還方便工作外出時攜帶，可見粄食在客家飲食文化中的重要性。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-04-jpeg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圖片/客委會客庄小旅行提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-04-jpeg.webp&q=75"></div><p align="center"><em>圖片/客委會客庄小旅行提供</em></p>
 
 綠色的艾粄是用艾草混合粄脆製成，如果使用不同的青草植物，則會有不同的名稱，用苧麻葉做的叫「苧麻粄」，若用狗貼耳草則叫「狗貼耳粄」。傳統客家人認為在即將進入夏暑的清明時節食用艾粄，具有祛濕排毒、補氣保健之功效。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-05.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-05.jpeg&q=75"></div>
 
 紅通通的紅粄充滿喜氣的感覺，上頭印上的龜甲花紋則象徵著吉祥長壽，內餡通常包著甜膩的紅豆泥，是客家人在婚禮、新添男丁，或是祝壽等喜慶時會出現的米食祭品。除了向神明祈求幸福圓滿外，也將喜悅分享給親朋好友。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-06-jpeg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-06-jpeg.webp&q=75"></div>
 
 客家人的「粢粑」，是用杵臼搥打糯米，將其打出黏性而成，口感香軟可口。和一般麻糬不一樣的是，客家粢粑是沾裹著花生糖粉吃，而非將餡料包在裡面，由於原料簡單，作法容易，是日常或是宴客場合上常出現的傳統小點。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-03-jpeg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-03-jpeg.webp&q=75"></div>
 
 粄條也稱作「面帕粄」，是具代表性的客家米食，吃起來滑順扎實，很有飽足感。不管是加入高湯與韭菜、豆芽同煮的滾燙湯粄條，還是和油蔥酥、蝦米一同快炒的乾爽乾粄條，都是美味又常見的粄條吃法。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-02-jpeg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-02-jpeg.webp&q=75"></div>
 
 將蘿蔔絲、香菇、油蔥、乾蝦皮等內餡炒過後，用糯米外皮包裹，即成一顆餡料豐富的菜包。由於外形像豬籠，因此又稱「豬籠粄」，是每逢過年過節必備的美味，用來祭祖敬天，祈求平安、吉利、好彩頭。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/03/hakka-eat-02-01.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F03%2Fhakka-eat-02-01.jpeg&q=75"></div>
 
 米篩目就是俗稱的「米苔目」，滑溜軟Q的口感，讓人稀哩呼嚕的一口接著一口。米篩目不管做成甜的或鹹的都很適合，加入糖水、剉冰，甜的米篩目涼爽消暑，配上肉燥、油蔥，鹹的米篩目鹹香美味。
 
@@ -1912,7 +1912,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2024-09-05 14:43｜范修語*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp&q=75"></div>
 
 【宋佩遙、范修語／苗栗報導】出爐嘍！苗栗市幸福餅店第二代的黃家豪（Marcus）端著一盤剛出爐的「小肚臍一口凸」，現場眾人直接被排列整齊的小肚臍餅可愛爆擊，能一口吃下的大小，讓人不自覺地一口接一口。國外返鄉的Marcus，傳承爸爸40多年好手藝，讓苗栗這份經典伴手禮繼續溫暖每一位顧客的心。
 
@@ -1922,13 +1922,13 @@ Marcus提到十幾年前，苗栗縣文化局認證肚臍餅為苗栗縣伴手�
 
 原本在南苗市場內的幸福城烘焙屋，是苗栗人從小吃到大的餅店，因為創始人黃阿四中風倒下，這兩年由原先在國外工作的兒子Marcus返鄉接手，目前店址也搬到苗栗市中正路上。鑽研歐式麵包的Marcus，長年在國外奔波當烘焙顧問，在國外打拚15年，很少返家。2019年底，Covid19疫情爆發，打亂了Marcus所有美好夢想——在澳洲伯斯開設連鎖烘焙坊。他表示，澳洲封城讓他規劃好的四、五家店，一夕之間成為泡沫，甚至連人都被困住無法離開。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-40_260919.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>餅店二代黃家豪（Marcus），在國外打拼15年，返鄉接手40年餅店。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-40_260919.jpg&q=75"></div><p align="center"><em>餅店二代黃家豪（Marcus），在國外打拼15年，返鄉接手40年餅店。范修語攝</em></p>
 
 Marcus說他在國外擔任烘焙顧問，幾乎每年都會到不同國家協助企業成立烘焙品牌，從研發、裝潢、培訓團隊等等，有一群一起朝著夢想前進的夥伴。無奈新冠疫情爆發、澳洲封城，一年的時間，什麼事情都無法推進，房租、生活費持續燒，直到2021年返鄉，接手爸爸經營40多年的老餅店。雖然爸爸黃阿四不曾強迫他或弟弟接手家業，Marcus還是決定讓經營40多年的「幸福城烘焙屋」延續下去。
 
 新冠疫情期間是Marcus的人生低谷，事業賠了很多錢，崩潰好幾年。接手家業後，他成立餅店的Line群組，許多可愛的「群友」加油鼓勵他，也會在群組內許願想要吃什麼麵包、甜點，讓他找回做烘焙的熱情。Marcus說，群友會提醒他要照顧自己身體，知道他整天待在店內還特地購買其他地方的甜點麵包送給他參考，讓他很暖心。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/09/hakkanews.tw-2024-09-05_11-25-38_017831-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「小肚臍一口凸」是苗栗縣認證的苗栗伴手禮。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_11-25-38_017831-jpg.webp&q=75"></div><p align="center"><em>「小肚臍一口凸」是苗栗縣認證的苗栗伴手禮。范修語攝</em></p>
 
 Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪在他身邊共同打拚。Marcus坦言「壓力是很大的。」當年曾在雲南開店，卻在半年間關門倒閉；也曾在台北開過連鎖甜點店，風光一時。隨著歲數增長，遇到太太後，才讓自己平靜下來，資金運用更加謹慎。
 
@@ -2060,7 +2060,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/03/2025-03-19-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-19-1.webp&q=75"></div>
 
 【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
 
@@ -2070,23 +2070,23 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 詢問美濃在地人、左營高鐵站司機，哪裡可以買到道地的「花生豆腐」？所有人的答案都一樣，饕客遙指美濃國中校門口斜對面，店門口掛著一塊寫著「花生豆腐」帆布的店家。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1116.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1116.webp&q=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
 
 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝
 
 《客新聞》記者這天約早上11點左右抵達這家「花生豆腐」，店門口放著一疊製作「花生豆腐」的木棧板，這些木棧板就和一般傳統豆腐店製作擺放豆腐的棧板一樣。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1120.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1120.webp&q=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
 
 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝
 
 走進店裡的左手邊，有兩個深約1.5公尺的大鍋，其中一個鍋子裡面裝滿濃稠的花生米漿，有個機械攪拌棒正不停地攪拌，鍋底的瓦斯不斷加熱中。店裡面謙稱不是老闆的一位工作人員表示，「花生豆腐」是用花生和在來米磨成漿，再添加一些地瓜粉、糖、鹽，調和再一起煮，鍋子在大火煮開的狀況下，必須不停地攪拌，小火慢滾5、6個小時。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1117.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1117.webp&q=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
 
 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1119.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1119.webp&q=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
 
 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝
 
@@ -2104,11 +2104,11 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 營養師則提醒，花生豆腐不是豆腐而是「粄」、「粿」，吃了就不能吃麵飯類，以免醣類和熱量過量！
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000786.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000786.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
 
 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000691.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000691.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
 
 帶皮生花生仁2米杯、地瓜粉1米杯、在來米粉1米杯、水850c.c.
 
@@ -2124,7 +2124,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 文／梁芸齊 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E7%AE%97%E7%9B%A4%E5%AD%90-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590-jpg.webp&q=75"></div>
 
 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這次浪漫台三線藝術季的實驗廚房菜單裡。
 
@@ -2284,7 +2284,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 目前就讀三年級的兒子謝昊宸則在旁默默地害羞表示，買菜很好玩，第一個先去買梅干菜，然後再買兩顆馬鈴薯，老闆還有送一顆玉米跟一把菜，「可以自己買東西、選喜歡的菜，自己做決定很棒。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-19-18.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>參加「客庄市場好好玩」的家長王俞棻（左）帶著目前就讀三年級的兒子謝昊宸（右）體驗買菜。謝昊宸則害羞表示，買菜很好玩，「可以自己買東西、選喜歡的菜，自己做決定很棒。」廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-19-18.webp&q=75"></div><p align="center"><em>參加「客庄市場好好玩」的家長王俞棻（左）帶著目前就讀三年級的兒子謝昊宸（右）體驗買菜。謝昊宸則害羞表示，買菜很好玩，「可以自己買東西、選喜歡的菜，自己做決定很棒。」廖晟文攝</em></p>
 
 同樣帶女兒參加的陳小姐也表示，小朋友通常沒什麼機會自己去買菜，來這邊買菜、還殺了價，就會感到滿足，女兒還跑來報告說，買了一個空心菜，被送兩根玉米筍很開心、很有成就感；那現在她稍微有點概念之後，未來也會帶著一起去市場買菜，覺得今天的活動辦得很好。
 

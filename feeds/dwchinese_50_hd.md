@@ -170,7 +170,7 @@
 
 辱罵、吐口水，甚至暴力襲擊——對德鐵員工而言，上班正面臨越來越大的安全風險。最新警方數據顯示，今年前10個月，德國已發生超過3100起針對鐵路員工的襲擊事件，逼近去年全年總數。在一名列車乘務員因查票遭毆打致死後，德鐵加大了安保投入，但工會認為，這些措施仍是「杯水車薪」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78054422_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>鐵路行業工會一直呼籲增加乘務人員，確保不再有列車乘務員需要獨自在一趟列車上執勤、查驗車票。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78054422_605.jpg&q=75"></div><p align="center"><em>鐵路行業工會一直呼籲增加乘務人員，確保不再有列車乘務員需要獨自在一趟列車上執勤、查驗車票。</em></p>
 
 長期以來，鐵路行業工會一直呼籲增加乘務人員，確保不再有列車乘務員需要獨自在一趟列車上執勤、查驗車票。 圖片來源： Angelika Warmuth/dpa/picture alliance
 
@@ -182,7 +182,7 @@
 
 襲擊事件發生後，DB採取了多項措施，以加強對員工的安全保護。今年，該公司已將安保人員數量從4500人增至5000人，2027年計畫再增加200人。此外，這DB還計畫從2027年起，將年度安保預算提高4500萬歐元，增至2.45億歐元。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75980197_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>列車員遭襲致死事件後，德鐵逐步為列車員配備隨身攝影機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75980197_605.jpg&q=75"></div><p align="center"><em>列車員遭襲致死事件後，德鐵逐步為列車員配備隨身攝影機</em></p>
 
 今年2月列車員遭襲致死事件後，德鐵逐步為列車員配備隨身攝影機 圖片來源： Marcus Brandt/dpa/picture alliance
 
@@ -206,7 +206,7 @@
 
 據《紐約時報》報導，美國情報機構近期在檢查一批伊朗無人機時，發現內部裝載有NVIDIA的Jetson Thor等晶片。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78173904_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>無人機和城門</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78173904_605.jpg&q=75"></div><p align="center"><em>無人機和城門</em></p>
 
 伊朗無人機 圖片來源： Vahid Salemi/AP Photo/dpa/picture alliance
 
@@ -230,7 +230,7 @@ AMD也在聲明中表示，公司「致力於保護美國國家安全，並強�
 
 新政府上台，舊傳統被打破。隨著極右翼德國選擇黨（AfD）執掌德國東部薩安州，當地天主教會表示不再安排傳統的「三王頌歌」隊伍到訪州政府，以避免這一活動被政治利用。按照傳統，每年1月初，兒童和青少年會走街串巷，送上新年祝福，並為世界各地有需要的兒童募集善款。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75347279_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>每年1月6日三王節前後，德國各地數以萬計的兒童和青少年會裝扮成《聖經》中前往朝拜耶穌的「東方三博士」唱歌、送上祝福，並為兒童募集善款。這一傳統也被稱為「三王頌歌」（Sternsingen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75347279_605.jpg&q=75"></div><p align="center"><em>每年1月6日三王節前後，德國各地數以萬計的兒童和青少年會裝扮成《聖經》中前往朝拜耶穌的「東方三博士」唱歌、送上祝福，並為兒童募集善款。這一傳統也被稱為「三王頌歌」（Sternsingen）。</em></p>
 
 每年1月6日三王節（又稱主顯節）前後，德國各地數以萬計的兒童和青少年會裝扮成《聖經》中前往朝拜耶穌的「東方三博士」唱歌、送上祝福，並為兒童募集善款。這一傳統也被稱為「三王頌歌」（Sternsingen）。 圖片來源： Philipp von Ditfurth/dpa/picture alliance
 
@@ -254,7 +254,7 @@ AMD也在聲明中表示，公司「致力於保護美國國家安全，並強�
 
 咨詢公司安永（EY）周五（12月24日）發表的分析報告顯示，去一年，德國大型企業的營收顯著增長，但利潤卻略有下滑，汽車行業的危機拖累了整體表現。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71520887_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾汽車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71520887_605.jpg&q=75"></div><p align="center"><em>大眾汽車</em></p>
 
 安永指出，唯一出現明顯營業額下滑的行業是汽車業——大眾、梅賽德斯-賓士和寶馬三大汽車製造商的營業額都有所下降。 圖片來源： Hendrik Schmidt/dpa/picture alliance
 
@@ -1334,34 +1334,6 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 
 ---
-### 孟加拉國向中國採購20架殲-10CE戰機
-
-*2026-12-24 12:12｜德正*
-
-孟加拉國軍方周四宣佈，已與中方簽署採購20架殲-10CE戰機的協議。自前總理哈西娜2024年下台以來，孟加拉國與印度關係趨緊，中國則不斷擴大在該國的經濟和軍事影響力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72490060_605.jpg&q=75"></div><p align="center"><em>China Zhuhai 2021 | J-10 CE Düsenjäger</em></p>
-
-圖片來源： Costfoto/picture alliance
-
-（德國之聲中文網）孟加拉國軍方周四（12月24日）表示，該國已簽署協議，購買20架中國製造的殲-10CE多用途戰鬥機。這是達卡與北京防務合作日益密切的又一跡象。
-
-據孟加拉國媒體估計，這筆交易價值23億美元。孟加拉國空軍與中國國有企業中國航空技術進出口公司在達卡舉行儀式，簽署了採購協議。
-
-孟加拉國軍方公共關係部門在一份聲明中表示，這款現代化戰機列裝後，將提升孟加拉國空軍保衛本國領空、執行空中作戰任務及開展各類軍事行動的能力。
-
-據路透社2025年5月的報導，兩名美國官員告訴路透社，一架中國製造的巴基斯坦戰機 擊落了至少兩架 印度軍用飛機，這可能標誌著中國戰機發展歷程的一個 重大里程碑 。其中一位不願透露姓名的美國官員表示，美方高度確信巴基斯坦使用了中國製造的殲-10戰機對印度戰機發射了空對空導彈。
-
-中國是孟加拉國最大的武器供應國，也是其重要貿易夥伴。除了為當地基礎設施建設提供資金，中國還向孟加拉國提供從戰鬥機到潛艇等各類軍事裝備。
-
-英國智庫查塔姆研究所援引的數據顯示，2019年至2023年，孟加拉國進口的武器中，超過70%來自中國。
-
-2024年8月，孟加拉國爆發由學生領導的抗議運動，時任總理哈西娜（Sheikh Hasina）被迫下台， 隨後逃往印度。 哈西娜與印度關係密切，她的下台令孟加拉國與印度之間傳統的密切關係受到衝擊，也為中國擴大在這個南亞國家的影響力提供了契機。
-
-今年2月大選後就任孟加拉國總理的拉赫曼（Tarique Rahman）於6月訪問北京。雙方同意進一步加強在貿易、投資和防務領域的合作。
-
-
----
 ### 魏默要求TikTok在2027年第一季度前展現談判意願，TikTok斥其為「無稽之談」
 
 *2026-12-24 10:26｜德正*
@@ -2234,7 +2206,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 即將卸任的德國總統施泰因邁爾在任內最後一次聖誕致辭中警告，仇恨和憤怒正在毒化社會氣氛。不過，他對德國民主依然充滿信心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287758_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287758_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
 
 國家元首施泰因邁爾：「多樣性並非負擔，而是我們的力量。」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -2258,7 +2230,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 「真正心懷感恩的人，也會感到自己有責任做些什麼。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287733_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287733_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
 
 聯邦總統施泰因邁爾身處裝飾一新的官邸中：「難得的休憩」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -2271,3 +2243,73 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 「民主之所以強大，是因為有這麼多人在支撐它。多元不是負擔，而是我們的力量。正是這樣的多元性孕育了同理心、責任感和互助精神，而這些都是其他一切賴以建立的基礎。」
 
 此次聖誕致辭首次在德國總統新的辦公地點錄製。位於柏林的總統府貝爾維尤宮目前正在進行全面翻修，數年後才能重新投入使用。自今年7月起，德國總統在柏林政府區施普雷河灣的一處臨時辦公地點辦公。
+
+
+---
+### 戲服靈感來自達賴喇嘛，《沙丘3》中國首映禮及點映全部取消
+
+*2026-12-19 13:46｜德聞*
+
+據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+
+2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
+
+（德國之聲中文網）據新片《沙丘3》官方微博消息，該片的中國首映禮周六（12月19日）被取消。此前有報導稱，主演提莫西‧查拉梅（Timothée Chalamet）的一套戲服以達賴喇嘛著裝為靈感來源，引發軒然大波。
+
+達賴喇嘛 是藏傳佛教精神領袖、諾貝爾和平獎得主，北京稱他為分裂分子，並譴責外國政府與這位91歲的僧人的任何接觸。
+
+美國《好萊塢報導者》此前報導說，北京的監管部門已告知國內影院，《沙丘3》越過了「紅線」。該片原定12月31日在中國正式公映。
+
+據該刊援引不具名消息人士的話，問題出在影片服裝設計師對查拉梅所穿一件「華美」長袍的評論上。查拉梅在片中飾演主角保羅‧厄崔迪。
+
+服裝設計師賈桂林‧韋斯特（Jacqueline West）在12月11日刊出的《W》雜誌專訪中說：「它的靈感來自我看到 達賴喇嘛穿過的一款服裝 的設計，但它是在義大利手工織造的。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
+
+2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）。 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
+
+據報導，韋斯特說查拉梅「非常喜歡」這件厚重、類似僧袍的棕色長袍。「他說他一穿上，就像個苦行僧一樣，以瑜伽姿勢沉坐在地上。」
+
+北京和深圳多家影院發布聲明說，原定本周末舉行的超前點映已經取消，但未說明原因。
+
+《沙丘3》官方微博隨後宣佈，原定於12月21日（周一）及22日（周二）舉辦的中國首映禮及相關觀影活動，「因活動安排調整，現決定全部取消」。
+
+該帳號此前曾說，導演丹尼斯‧維倫紐瓦（Denis Villeneuve）將出席在北京舉行的首映禮。
+
+網上仍可購買12月31日在全國正式上映之後場次的電影票。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+
+2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
+
+維倫紐瓦根據美國作家弗蘭克‧赫伯特（Frank Herbert）科幻小說改編的前兩部《沙丘》電影，在中國斬獲了數千萬美元票房。
+
+周五，影迷湧入美國影院觀看《沙丘3》首映，以及漫威多元宇宙系列最新作品《復仇者聯盟：毀滅日》（Avengers: Doomsday）。後者已在中國上映。
+
+兩部影片口碑褒貶不一，但據票房公司Boxoffice Company估算，僅在北美，兩片合計票房就將達到5億美元。
+
+一些微博用戶表達了失望，但也支持中國當局明顯的強硬立場。
+
+一名用戶說：「無辜的主創、影迷和參與製作的工作人員付出的努力——所有人的心血——就要這樣被浪費掉嗎？」
+
+另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+
+2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
+
+外國電影在中國獲准上院線放映，有時過程艱難。
+
+迪士尼旗下的漫威系列大受歡迎，但直到2023年才在時隔四年後重返利潤豐厚的中國電影市場。
+
+隸屬於中共中央宣傳部的國家電影局，沒有說明漫威電影缺席中國的原因。
+
+但在此期間，迪士尼拒絕刪除漫威電影中涉及同性關係的內容，包括2021年的《永恆族》（Eternals）和次年的《奇異博士2：瘋狂多元宇宙》。
+
+除了 達賴喇嘛 和電影， 其他政治和歷史題材在中國也很敏感 。
+
+今年10月，皇家馬德里球員姆巴佩（Kylian Mbappe）發表涉及已故中國領導人毛澤東的言論後，中國國家電視台停播西班牙足球甲級聯賽。
+
+在多個中國品牌取消與姆巴佩的贊助合同後，這位法國球星為自己「考慮不周」的言論道歉，西甲聯盟也表示「深感遺憾」。

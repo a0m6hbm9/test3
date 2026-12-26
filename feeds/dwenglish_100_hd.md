@@ -8,7 +8,7 @@ The AfD in Germany is not alone: In many European countries, parties far to the 
 
 
 ---
-### Congo: Ebola outbreak death toll tops 7,000
+### DR Congo: Ebola outbreak death toll tops 7,000
 
 *2026-12-26 10:48*
 
@@ -88,7 +88,7 @@ Sheikh Hasina's Awami League party said she plans to return home to Bangladesh o
 
 
 ---
-### India: Coal mine blast in Meghalaya kills 8
+### India news: Coal mine blast in Meghalaya kills 8
 
 *2026-12-26 04:56*
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T11:22:44+00:00</updated>
+  <updated>2026-12-26T12:09:19+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296</id>
+    <title>Congo's deadliest Ebola outbreak surpasses 7,000 deaths</title>
+    <updated>2026-12-26T12:09:19+00:00</updated>
+    <content type="html"><![CDATA[<p>The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"/>
+    <summary>The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.</summary>
+    <category term="Ebola"/>
+    <published>2026-12-26T12:09:19+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278</id>
     <title>Sixers fielder left bloodied in 'nasty' BBL match collision</title>
@@ -275,15 +286,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270</id>
-    <title>Palm Beach XI takes the lead late on day one</title>
+    <title>Tribeca Loyal reclaims the lead late on day one</title>
     <updated>2026-12-26T00:58:12+00:00</updated>
     <author>
       <name>Andrew McGarry</name>
     </author>
-    <content type="html"><![CDATA[<p>Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.
+    <content type="html"><![CDATA[<p>Supermaxi Tribeca Loyal reclaims the top spot at the end of day one of the Sydney to Hobart race.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270"/>
-    <summary>Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.</summary>
+    <summary>Supermaxi Tribeca Loyal reclaims the top spot at the end of day one of the Sydney to Hobart race.</summary>
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-26T00:58:12+00:00</published>
@@ -345,21 +356,5 @@
     <category term="American Football"/>
     <category term="Sport"/>
     <published>2026-12-26T00:00:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172</id>
-    <title>Detection dogs sniff out public enemy number one on remote northern island</title>
-    <updated>2026-12-25T23:35:43+00:00</updated>
-    <author>
-      <name>Matt Garrick</name>
-    </author>
-    <content type="html"><![CDATA[<p>They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172"/>
-    <summary>They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.</summary>
-    <category term="Biosecurity"/>
-    <category term="Pests"/>
-    <category term="Environmental Impacts"/>
-    <published>2026-12-25T23:35:43+00:00</published>
   </entry>
 </feed>

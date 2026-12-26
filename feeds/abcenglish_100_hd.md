@@ -1,3 +1,13 @@
+### Congo's deadliest Ebola outbreak surpasses 7,000 deaths
+
+*2026-12-26 12:09*
+
+The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.
+
+標籤：Ebola
+
+
+---
 ### Sixers fielder left bloodied in 'nasty' BBL match collision
 
 *2026-12-26 11:22｜Tom Wildie*
@@ -188,11 +198,11 @@ A 39-year-old man who allegedly struck a police officer with his car in Alice Sp
 
 
 ---
-### Palm Beach XI takes the lead late on day one
+### Tribeca Loyal reclaims the lead late on day one
 
 *2026-12-26 00:58｜Andrew McGarry*
 
-Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.
+Supermaxi Tribeca Loyal reclaims the top spot at the end of day one of the Sydney to Hobart race.
 
 標籤：Sailing、Sport
 
@@ -235,13 +245,3 @@ Descendants of Samuel Isaacs, who entered the surf alongside 16-year-old Grace B
 Green Bay Packers linebacker Zaire Franklin says his family is receiving death threats following a play the Chicago Bears viewed as dirty.
 
 標籤：American Football、Sport
-
-
----
-### Detection dogs sniff out public enemy number one on remote northern island
-
-*2026-12-25 23:35｜Matt Garrick*
-
-They aren't sniffing out drugs or weapons, but the target of these detection dogs in the NT's tropical north is potentially even more destructive.
-
-標籤：Biosecurity、Pests、Environmental Impacts

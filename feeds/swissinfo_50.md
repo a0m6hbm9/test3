@@ -1,3 +1,19 @@
+### 纽西兰野火烧毁19栋民宅　耶诞节数百人撤离
+
+*2026-12-26 11:20｜更新：2026-12-26 11:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92598567.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基督城26日电） 纽西兰紧急救援单位今天表示，纽西兰南岛（South Island）发生野火，至少焚毁19栋民宅，数百人被迫在耶诞节当天撤离。
+
+法新社报导，纽西兰消防和紧急救援局（Fire and Emergency New Zealand）指出，纽西兰第二大城基督城（Christchurch）以西约12公里处的西梅尔顿（West Melton）附近，已有逾2900公顷土地遭野火焚烧。
+
+野火在强风及大片干燥土地助长下持续延烧，现场冒出大量浓烟，基督城市长毛格（Phil Mauger）今天上午宣布当地进入紧急状态。
+
+耶诞节当天，逾600人被迫撤离，放弃原定的假期计画，近百名消防人员及数支直升机机组则投入控制火势工作。
+
+
+---
 ### 巴西安养院耶诞夜大火 至少14死8伤
 
 *2026-12-26 07:20｜更新：2026-12-26 07:35｜SWI swissinfo.ch*
@@ -190,7 +206,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 22:35｜更新：2026-12-25 23:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597597.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597597.jpg%3Fver%3Dfebe1d87&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅25日电） 俄罗斯与乌克兰为期48小时的耶诞节停火协议，于格林威治标准时间今天21时1分（台湾时间今晨5时1分）结束。未来两周内，莫斯科与基辅还同意另外实施两段停火。
 
@@ -220,7 +236,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 20:50｜更新：2026-12-25 21:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597491.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597491.jpg%3Fver%3Dd556f737&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社金夏沙25日电） 刚果民主共和国（简称民主刚果）官员今天指出，首都金夏沙（Kinshasa）连日遭遇豪雨，洪水冲毁道路、房屋遭泥流掩埋，并引发山崩，至少造成115人死亡、12人失踪，搜救工作仍在持续进行。
 
@@ -238,7 +254,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 19:50｜更新：2026-12-25 20:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597378.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597378.jpg%3Fver%3Db473798b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社科威特市25日电） 科威特今天指控，24日针对科威特发动的无人机攻击是从伊拉克境内发起，警告此举将危及区域安全稳定，要求伊拉克采取必要措施，阻止其领土成为敌对行动的基地。这是科威特本周第二度遭遇类似攻击。
 
@@ -262,7 +278,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 18:50｜更新：2026-12-25 20:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597392.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597392.jpg%3Fver%3Dbd16adb2&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰25日电） 伊朗官方媒体今天引述伊朗首席谈判代表谈话报导，在美伊交战期间，伊朗曾采取特别措施，确保中国船只安全通过具有战略重要性的荷莫兹海峡（Strait of Hormuz）。
 
@@ -284,7 +300,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 17:35｜更新：2026-12-25 18:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597245.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597245.jpg%3Fver%3D569cbc08&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社奈及利亚拉哥斯25日电） 奈及利亚媒体报导，南部克罗斯河州（Cross River State）今天举行耶诞节食物发放活动，由于民众争抢食物发生踩踏事故，至少造成19人死亡、12人受伤。
 
@@ -306,7 +322,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 15:50｜更新：2026-12-25 16:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597075.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597075.jpg%3Fver%3Dc8c56c47&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦25日电） 在人工智慧（AI）发展引发越来越多疑虑之际，英国国王查尔斯三世（King Charles III）今天在年度耶诞谈话中呼吁，不应让新科技「掩盖」人性。
 
@@ -320,7 +336,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 12:50｜更新：2026-12-25 13:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596513.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596513.jpg%3Fver%3D01591221&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布鲁塞尔25日电） 在芬兰指控俄罗斯侵犯其领空后，欧盟外交和安全政策高级代表卡拉斯（Kaja Kallas）今天谴责俄方做出「鲁莽的挑衅行为」。
 
@@ -336,7 +352,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 12:35｜更新：2026-12-25 13:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596527.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596527.jpg%3Fver%3Db1b9e957&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社赫尔辛基25日电） 芬兰总统史塔布（Alexander Stubb）今天表示，芬兰空军击落一架无人飞行物，可能是俄罗斯飞弹，但这起事件似乎并非蓄意针对芬兰。
 
@@ -354,7 +370,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 12:05｜更新：2026-12-25 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596479.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596479.jpg%3Fver%3D52375235&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅25日电） 俄罗斯与乌克兰为期48小时的耶诞停火预定今天稍晚结束，在停火进入倒数最后几个小时之际，俄乌均通报对方违反停火的情事。
 
@@ -368,7 +384,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 11:20｜更新：2026-12-25 11:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596330.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596330.jpg%3Fver%3D5e07bc33&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦25日电） 英国白金汉宫发布声明表示，王后卡蜜拉（Queen Camilla）罹患季节性流感，目前正康复中，将缺席今天举行的王室传统耶诞节礼拜活动。
 
@@ -388,7 +404,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 10:05｜更新：2026-12-25 10:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596123.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596123.jpg%3Fver%3Da917134c&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社法国庞坦24日电） 法国巴黎郊区居民昨天目睹一名48岁男子，将一对3个月大双胞胎女婴从3楼窗户丢下，造成1人丧命、1人伤势危急。法国当局今天设立心理辅导小组，协助当地民众。
 
@@ -408,7 +424,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 09:35｜更新：2026-12-25 10:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596091.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596091.jpg%3Fver%3D663d2a01&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社大马士革25日电） 叙利亚当局表示，首都大马士革一处高级地段昨天发生爆炸，造成3人丧命。一名安全部门消息人士指出，这是一起汽车炸弹攻击。
 
@@ -422,7 +438,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 09:05｜更新：2026-12-25 09:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92596002.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596002.jpg%3Fver%3De675d502&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨25日电） 澳洲最大城雪梨居民今天迎来多年来最寒冷的耶诞节，当地发布强风及豪雨警报。
 
@@ -440,7 +456,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 06:35｜更新：2026-12-25 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595549.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595549.jpg%3Fver%3D0843be28&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约24日电） 美国今天在耶诞假期旅运繁忙期间遭遇大型冬季风暴侵袭，强风豪雨及降雪造成纽约等地平安夜航班大乱。
 
@@ -470,7 +486,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 06:35｜更新：2026-12-25 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595535.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595535.jpg%3Fver%3Deb754f6e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社古巴25日电） 古巴外交部今天表示，千里达及托巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，千里达及托巴哥成为最新一个与这个共产岛国断交的国家。
 
@@ -482,7 +498,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 06:20｜更新：2026-12-25 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595506.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595506.jpg%3Fver%3D6057e461&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿24日电） 美国总统川普今天表示，他不会否决国会通过的一项法案。这项法案将对半导体晶片实施严格的新出口管制，尽管川普对法案可能引发北京报复行动有所顾虑。
 
@@ -502,7 +518,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 03:20｜更新：2026-12-25 03:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595400.jpg%3Fver%3D5f3402f3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州棕榈滩24日电） 美国总统川普今天说，塞尔维亚炸药工厂爆炸事件原因将在「未来24小时内」厘清。「纽约时报」先前报导，美国情报单位将此事归咎于俄罗斯军事情报局（GRU）。
 
@@ -522,7 +538,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-25 02:50｜更新：2026-12-25 03:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595372.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595372.jpg%3Fver%3Db18d5dcf&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社梵蒂冈24日电） 天主教教宗良十四世（Pope Leo XIV）今天祈求「耶诞和平」传遍全球。与此同时，被尊为耶稣诞生地的伯利恒（Bethlehem）民众也欢庆佳节，期盼在多年战火后迎来更美好的未来。
 
@@ -560,7 +576,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-24 21:50｜更新：2026-12-24 22:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595226.jpg%3Fver%3D57ab2152&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿24日电） 美国总统川普今天表示，他将在「未来几周内」决定是否对古巴采取军事行动。这番说法显示，川普预期不会在年底前对古巴发动军事干预。
 
@@ -582,7 +598,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-24 13:50｜更新：2026-12-24 14:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593869.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593869.jpg%3Fver%3D68413160&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社墨西哥市23日电） 地方当局表示，墨西哥南部契亚帕斯州（Chiapas）山区今天发生巴士车祸，造成至少11人死亡、8人受伤。
 
@@ -600,7 +616,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-24 13:35｜更新：2026-12-24 14:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593883.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593883.jpg%3Fver%3D4ab95a4b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰与俄罗斯为期两天的耶诞停火已正式生效。乌克兰总统泽伦斯基（Volodymyr Zelenskyy）表示，截至今天下午， 双方停火在多数前线地区大致维持，但仍记录到部分违规情事。 泽伦斯基在社群平台X发文表示：「截至目前，今天开始以来尚未记录到俄方发动飞弹攻击、使用航空炸弹或大规模无人机攻击。前线多数地区维持平静。然而，令人遗憾的是，仍记录到俄方违规行为。」
 
@@ -610,7 +626,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-24 13:20｜更新：2026-12-24 13:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593723.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593723.jpg%3Fver%3D3ebb2d7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京24日电） 针对前日本自卫队军官村田晃大持刀闯入中国驻日本大使馆一案，日本东京地方法院今天判处其1年6个月拘禁刑，缓刑4年并附带保护观察。
 
@@ -630,7 +646,7 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-24 13:05｜更新：2026-12-24 13:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593709.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593709.jpg%3Fver%3D674c8a50&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰政府机构表示，在与俄罗斯的交换行动中接收251具推定为军人的遗体，并归还22具给俄方。这是交战双方少数维持合作的领域，俄乌已展开为期2天耶诞停火。
 
@@ -650,22 +666,10 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 
 *2026-12-24 12:05｜更新：2026-12-24 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593386.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593386.jpg%3Fver%3D1b08f152&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京24日电） 美国国会参众两院近日通过晶片出口管制法案并送交总统川普签署，中国外交部发言人郭嘉昆今天在例行记者会表示，相关法案严重损害中美两国关系。 郭嘉昆指称，「中方已经多次阐明在美国输华芯片问题上的立场，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系」。
 
 他还说：「一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。」
 
 郭嘉昆更指出：「中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地实施，否则中方必将坚决反制。」
-
-
----
-### 巴基斯坦自杀炸弹攻击增至27死　另37人受伤
-
-*2026-12-24 11:35｜更新：2026-12-24 12:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593200.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伊斯兰马巴德24日电） 地方当局发言人表示，巴基斯坦西北部开柏普赫图瓦省一场葬礼今天发生自杀炸弹攻击，死亡人数增至27人，另外有37人受伤。
-
-开柏普赫图赫瓦省（Khyber Pakhtunkhwa）政府发言人毕鲁（Samar Bilour）表示，爆炸发生在开柏地区（Khyber district），造成37人受伤。当地安全部队正与日益猖獗的武装分子交战。

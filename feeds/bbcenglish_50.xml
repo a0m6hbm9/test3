@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T10:52:21+00:00</updated>
+  <updated>2026-12-26T11:48:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -131,34 +131,24 @@
     <published>2026-12-26T07:43:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4ggpd407ljo</id>
-    <title>Bruce Willis' wife calls for US dementia registry</title>
-    <updated>2026-12-25T21:01:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+    <id>https://www.bbc.co.uk/news/articles/cm2kkx4k04gko</id>
+    <title>Dad and son rescued from beach mud on Christmas Day</title>
+    <updated>2026-12-26T09:29:57+00:00</updated>
+    <content type="html"><![CDATA[<p>The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"/>
-    <summary>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.</summary>
-    <published>2026-12-25T21:01:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm2kkx4k04gko"/>
+    <summary>The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.</summary>
+    <published>2026-12-26T09:29:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq2eex1y23w4o</id>
     <title>Two men die in Christmas Day house fire</title>
-    <updated>2026-12-26T10:52:21+00:00</updated>
+    <updated>2026-12-26T11:48:10+00:00</updated>
     <content type="html"><![CDATA[<p>Police and fire investigations are under way at a house on King Street in Gainsborough.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"/>
     <summary>Police and fire investigations are under way at a house on King Street in Gainsborough.</summary>
-    <published>2026-12-26T10:52:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9m2201g30l7o</id>
-    <title>Technology must never eclipse light of humanity, King says in Christmas broadcast</title>
-    <updated>2026-12-25T15:33:54+00:00</updated>
-    <content type="html"><![CDATA[<p>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m2201g30l7o"/>
-    <summary>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.</summary>
-    <published>2026-12-25T15:33:54+00:00</published>
+    <published>2026-12-26T11:48:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo</id>
@@ -171,16 +161,6 @@
     <published>2026-12-26T05:10:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqz00rxr929lo</id>
-    <title>Al Jazeera network banned from operating in Pakistan</title>
-    <updated>2026-12-26T07:05:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqz00rxr929lo"/>
-    <summary>The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.</summary>
-    <published>2026-12-26T07:05:51+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cklyyvr00yvpo</id>
     <title>Rescuers search for survivors after deadly Ecuador landslides</title>
     <updated>2026-12-26T03:50:18+00:00</updated>
@@ -189,6 +169,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
     <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
     <published>2026-12-26T03:50:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4ggpd407ljo</id>
+    <title>Bruce Willis' wife calls for US dementia registry</title>
+    <updated>2026-12-25T21:01:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"/>
+    <summary>Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.</summary>
+    <published>2026-12-25T21:01:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>
@@ -319,15 +309,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no"/>
     <summary>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?</summary>
     <published>2026-12-26T06:25:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo</id>
-    <title>From caravans to Las Vegas - Palmowski's road to F1 Academy glory</title>
-    <updated>2026-12-26T07:54:39+00:00</updated>
-    <content type="html"><![CDATA[<p>After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo"/>
-    <summary>After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.</summary>
-    <published>2026-12-26T07:54:39+00:00</published>
   </entry>
 </feed>

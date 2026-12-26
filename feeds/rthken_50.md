@@ -1,3 +1,27 @@
+### Evening News on TV32 - Dec 26
+
+*2026-12-26 20:26*
+
+Evening News on TV32 - Dec 26
+
+- A lawmaker warns IT security specialists need help to combat a wave of cyberattacks. - The government's urged to provide more support for SMEs as consumers remain cautious. - China, Myanmar and Thailand arrest hundreds over suspected scam farms.
+
+
+---
+### Hasina supporters rally ahead of her Bangladesh return
+
+*2026-12-26 19:43*
+
+Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took to the streets on Saturday and som...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882934_1_20261226194327.jpg&q=75"></div>
+
+Security forces guard the Benapole crossing where Sheikh Hasina plans to return on Monday. Photo: Reuters
+
+Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party has said, urging supporters to gather in huge numbers. Around 15,000 Awami League supporters, some armed with machetes and Molotov cocktails, gathered in southern Bangladesh's Faridpur district, one of Hasina's strongholds, police said. "They detonated Molotov cocktails, set tyres on fire, vandalised toll booths and other establishments, and set them ablaze," senior police officer Mohammed Raihan Gafur told AFP. "We are protecting the police station, as the number of protesters now is 10-15,000. We are waiting for further reinforcement." At Jessore, police erected checkpoints and deployed special forces near the Benapole crossing border post with India, where Hasina has lived in exile since fleeing a student-led uprising that toppled her government in August 2024. Supporters of Hasina's banned party – thousands of whom have been arrested in recent months – have been accused of felling trees and disrupting transport in several districts of Bangladesh. The prospect of her return has reignited political divisions in the South Asian nation, with activists from the rival Bangladesh Nationalist Party (BNP) vowing to stop her supporters from mobilising. "We have kept our people on standby at all key points," Shawkat Shahid, a BNP leader in the party stronghold of Jessore, told AFP. "Even so, if they still start marching, people will beat them to death." Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters during the 2024 uprising, which killed an estimated 1,400 people, according to the United Nations. She has rejected the charges, dismissing her trial as a "jurisprudential joke". At the Benapole border crossing in Jessore, police established at least six new checkpoints, while BNP activists gathered along roads to monitor suspicious movements. "We are making sure that vehicles registered outside Jessore don't go unchecked," a police officer told AFP, requesting anonymity because he was not authorised to speak to the media. Senior police officer Rezaul Karim said four prison vans had been placed on standby. "We came to know that some people without passports and travel documents might arrive. As part of our preparations, we brought in the vans," he said. Special Weapons and Tactics teams had also been deployed "to prevent any acts of sabotage", Karim said. BNP leaders have issued warnings against any attempt by Hasina or her supporters to enter Bangladesh. "Those who flee Bangladesh with nothing but the clothes on their backs don't return with elaborate arrangements," Anindya Islam Amit, a BNP lawmaker from Jessore, told a rally on Friday. "If they really want to come back, they will have to sneak in," he said. "The people of this country have been waiting to give you a grand reception. They will take you to the tribunal to ensure that the verdict is implemented." Clashes between rival political factions have killed at least 26 people across Bangladesh since November, according to police and rights groups, with thousands of Awami League supporters arrested. The unrest has disrupted transport across large parts of Bangladesh, with more than a dozen districts cut off from the capital Dhaka. Travellers between Dhaka and southern Bangladesh were avoiding the key Padma Multipurpose Bridge over security fears after Awami League supporters staged surprise processions. (AFP)
+
+
+---
 ### Kyiv attacked after truce ends
 
 *2026-12-26 17:21*
@@ -581,31 +605,3 @@ Mainland and Hong Kong stocks ended higher on Thursday as an extension of the tr
 The Jockey Club is taking over ownership of Doodle (pictured) and providing temporary stabling for Elmo. Screenshot courtesy of International Riding Centre's website
 
 The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo) and Doodle, two horses still left stranded as a result of the International Riding Centre going out of business, despite neither being former racehorses. The club said it has been closely monitoring the situation since being notified of the closure of the privately operated riding school, taken in several of its horses and ponies, providing veterinary assistance and actively working with "relevant parties" to secure suitable arrangements for the horses. Owners and the centre operator should be responsible for making appropriate arrangements for the horses, it stressed, while pointing out that options that it had proposed for the future care of the remaining horses had been declined by the school's operator. Given the urgency of the situation, the club has decided to take ownership of Doodle and provide temporary accommodation and appropriate care for Elmo, while his new owner secures long-term stabling arrangements.
-
-
----
-### 21 injured in Singapore expressway rampage
-
-*2026-12-24 14:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_1_20261224133122.jpg&q=75"></div>
-
-Emergency responders attend to commuters hit by the coach during its rampage through Singapore's expressway. Photo: Xinhua
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_2_20261224133122.jpg&q=75"></div>
-
-Traffic is brought to a halt on one of the expressways in the wake of the rampage by the bus driver. Photo: Xinhua
-
-Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities said on Thursday. The 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds following the incident late on Wednesday. "There is currently no evidence to suggest that the incident was terror related," police said in a Facebook post early on Thursday. Officers said the man had exhibited signs of an "altered state of mind" and posed a serious threat to public safety. The incident sparked a two-hour chase across the city-state, known for its strict enforcement laws and high levels of public safety. The 21 injured were taken to hospital with non-life-threatening injuries. Home Affairs Minister K. Shanmugam defended the police action, saying it was necessary to prevent further injuries. "I have told the police that public safety comes first – and if anyone threatens public safety, police should use lethal force as necessary and justified under the law," he said on Facebook. The driver was "warned several times to stop, but he ignored the warnings", prompting the police to open fire, Shanmugam said. (AFP)
-
-
----
-### Beijing confirms China-US trade truce extension
-
-*2026-12-24 12:57｜Aaron Tam*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882707_1_20261224125730.jpg&q=75"></div>
-
-The truce between China and the US was due to expire on January 10. File photo: AFP
-
-China and the United States have agreed to extend their trade truce by six months to July 2027. The Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10. Under the strategic guidance of the important consensus reached by the two heads of state at their meeting in Miami earlier this month, the economic and trade teams of the two sides agreed on the extension through consultations, the ministry said. The two sides will continue to maintain constructive communication through the China-US economic and trade consultation mechanism and jointly promote the steady development of bilateral economic and trade relations, it added. In a statement, a ministry spokesperson said the extension meets the expectations of the two peoples and will inject greater certainty and stability into China-US economic and trade cooperation and the world economy. It also fully demonstrates that, in the spirit of equality, respect and mutual benefit, the two sides can constructively manage differences and find solutions to problems through dialogue and cooperation, the spokesperson added. The trade truce was due to expire on January 10. (Agencies)

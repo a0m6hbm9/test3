@@ -94,27 +94,19 @@ The mother-of-three wants to encourage other women and says that if you have amb
 
 
 ---
-### Bruce Willis' wife calls for US dementia registry
+### Dad and son rescued from beach mud on Christmas Day
 
-*2026-12-25 21:01*
+*2026-12-26 09:29*
 
-Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
+The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.
 
 
 ---
 ### Two men die in Christmas Day house fire
 
-*2026-12-26 10:52*
+*2026-12-26 11:48*
 
 Police and fire investigations are under way at a house on King Street in Gainsborough.
-
-
----
-### Technology must never eclipse light of humanity, King says in Christmas broadcast
-
-*2026-12-25 15:33*
-
-This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
 
 
 ---
@@ -126,19 +118,19 @@ The case of a young soldier allegedly beaten to death during a training session 
 
 
 ---
-### Al Jazeera network banned from operating in Pakistan
-
-*2026-12-26 07:05*
-
-The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
-
-
----
 ### Rescuers search for survivors after deadly Ecuador landslides
 
 *2026-12-26 03:50*
 
 At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
+
+
+---
+### Bruce Willis' wife calls for US dementia registry
+
+*2026-12-25 21:01*
+
+Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
 
 
 ---
@@ -243,11 +235,3 @@ The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC to
 *2026-12-26 06:25*
 
 Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
-
-
----
-### From caravans to Las Vegas - Palmowski's road to F1 Academy glory
-
-*2026-12-26 07:54*
-
-After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.

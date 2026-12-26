@@ -1,10 +1,64 @@
+### 雲豹不敵特攻 替補徐宏瑋連兩場得分上雙
+
+*2026-12-26 11:21｜更新：2026-12-26 11:34｜黃聖逸/數位編輯*
+
+桃園台啤永豐雲豹於聖誕節主場迎戰新北中信特攻，終場以84比99吞敗，不過雲豹替補上陣的泰雅族球員徐宏瑋表現亮眼，連續兩場得分上雙，成為這場比賽的另一大亮點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3CE3Nb79Ro4%2Fhqdefault.jpg&q=75"></div>
+
+聖誕節當天，桃園台啤永豐雲豹在主場迎戰新北中信特攻，不少球迷也特別換上聖誕裝扮到場觀賽。比賽上半場雙方比分緊咬，不過中信特攻全場靠著洋將猛士及強斯合砍50分的挹注，加上本土球員謝亞軒貢獻11分、6助攻，讓台啤永豐雲豹最終以84比99不敵特攻。
+
+桃園台啤永豐雲豹總教練 羅德爾：「我們球隊是過去在七天裡面，有四場的比賽，那今天（25）是最後一場，我覺得球員也是感到有點疲勞，所以造成我們今天失誤比較多，然後讓對方球隊的上籃切入，都比較容易所以我覺得，這是我們今天（25）輸球的，一個關鍵點。」
+
+新北中信特攻球員 謝亞軒：「當然就是自己開季到現在，面臨很長的低潮，除了自己心態上的調整之外，平常在訓練絕對就是，拿出更多的努力跟付出去，反映在球場上。」
+
+雖然最終沒能守住主場勝利，不過雲豹陣中仍有球員繳出亮眼表現。徐宏瑋掌握防守機會，抄截後一路推進籃下完成上籃，還造成對手犯規，加罰得手，單次進攻拿下3分，也帶動場上氣氛。此役替補上場的他攻下10分，連續兩場得分達雙位數。
+
+桃園台啤永豐雲豹球員 徐宏瑋：「我覺得就是，上去就做好我自己該做的事，然後小高（高錦瑋）的部分，就可能他累的時候，我會幫他多帶球，然後讓他去攻擊，然後我自己的部分，其實我自己也是失誤很多，也四個（失誤）所以我覺得這場，自己表現也沒有到特別特別好。」
+
+聖誕大戰落幕，新北中信特攻成功帶走了勝利，而桃園台啤永豐雲豹則將迎來兩周的休兵期，兩隊也將各自把握時間調整狀態，備戰接下來的例行賽程。
+
+標籤：體育
+
+
+---
+### 何欣純就任台中市長 高馨寧接掌原民會務
+
+*2026-12-26 11:15｜更新：2026-12-26 11:32｜王景涵/數位編輯*
+
+台中市第五屆市長何欣純，12/25正式宣誓就職，並完成新任一級機關首長布達，新任原民會主委由泰雅族Ciwas Tapas（高馨寧）接任，過去具有22年教育工作經驗，未來希望深入部落了解族人需求，持續推動原住民族教育及相關服務。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHSqaCaI6R-4%2Fhqdefault.jpg&q=75"></div>
+
+由交通部長陳世凱擔任監交人，將印信交給新任市長，台中市第五屆新任市府團隊正式交接。曾擔任台中市議員的他，從地方民意代表到中央行政首長，對城市治理有不同體會，也期許新任市長帶領台中持續進步。
+
+交通部長 陳世凱：「新的市長為台中市民帶來，以我這個市民的身分跟大家一樣，期待他能夠帶來我們所，殷切期盼的市政建設，跟台中的進步。」
+
+接下市長印信，何欣純表示，市長職務雖然完成交接，但市政推動不能中斷，未來將延續既有政策，加速正在推動的工作，並針對尚未啟動及需要解決的問題，全力推進。她也強調，未來四年將以行動、溫度、創新三大原則推動市政。
+
+台中市長 何欣純：「剛剛從盧市長的手中接過印信，老實說比我想像中的還要重，287萬台中市民的期盼跟期許，我想從今天開始，就是我責無旁貸的重責大任，也是我的使命，真的謝謝所有的市民朋友們，你們的託付、這一份重量，是未來四年，我最大的依靠以及動力，謝謝你們、真的非常謝謝。」
+
+在人事布局方面，新任台中市原住民族事務委員會主委，由泰雅族Ciwas Tapas（高馨寧）接任。過去從事教育工作多年的經驗，這次從教育現場轉任行政職務，希望將教育經驗延伸到原住民族公共服務，讓更多族人及部落受惠。
+
+台中市原民會主委 Ciwas Tapas（高馨寧）：「我希望可以深耕，我們原民的教育，讓我們的原民孩子，或者是原民的族人，可以有更多的福利可以繼續延續，然後要深入各個不同的部落，然後把一些教育、最新的，最創新的 AI的東西，都可以帶給大家。」
+
+除了延續原住民族教育工作，新任主委也表示，上任後將優先了解不同部落及區域的實際需求，作為未來政策規劃及資源投入的參考。
+
+台中市原民會主委 Ciwas Tapas（高馨寧）：「首先我一定要先了解，所有原民他們心中的一些想法，所以我會去探訪，很多不同的部落或者是區域，然後真正了解說原民，我們到底需要在哪裡從事一些，可以更加的增強補進的地方。」
+
+新一屆市府團隊正式展開任期，從整體市政推動到原住民族事務，未來如何將施政理念轉化為具體政策，並回應不同區域及族群的需求，也將成為新團隊上任後的重要課題。
+
+標籤：政經
+
+
+---
 ### 特富野火警波及祭屋 小米播種祭受影響
 
 *2026-12-26 11:10｜更新：2026-12-26 11:32｜王景涵/數位編輯*
 
 嘉義縣阿里山鄉特富野部落，12/25發生嚴重火警，造成5戶建築受損，其中包含傳統祭屋，也讓原定明年1月舉行的小米播種祭受到影響。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/87CbeQvFRIU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F87CbeQvFRIU%2Fhqdefault.jpg&q=75"></div>
 
 火災過後，現場殘骸仍不時冒出白煙。嘉義阿里山鄉特富野部落，12/25發生火警，火勢延燒數戶民宅，其中更包含傳統祭屋，這場火災也牽動明年1月1號，各家族原定舉行的小米播種祭，高家耆老表示，希望高家祭儀如期舉行，但因祭屋遭到燒毀，恐怕影響後續準備工作。
 
@@ -32,7 +86,7 @@
 
 近期花蓮受氣溫驟降與降雨影響，路面濕滑導致意外頻傳，除了台9線發生天雨路滑的連環推撞車禍外，12/25在台11丙線更發生一起離奇事故，一隻野生台灣水鹿突然從分隔島竄出，與轎車發生擦撞，雖然駕駛沒有受傷，但水鹿疑似右前肢骨折，受傷逃入草叢後失蹤。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/oRB6DmJ6XHM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoRB6DmJ6XHM%2Fhqdefault.jpg&q=75"></div>
 
 一輛黑色轎車由北往南，在經過台9線嘉里路口循道路方向左彎時，疑似天雨路滑而失控，不慎撞上對向正在停等紅燈的白色轎車。由於撞擊力道太大造成推撞，共有3台車輛損壞，警方獲報到場後立即展開處理。
 
@@ -58,7 +112,7 @@
 
 為歡度聖誕佳節，台東達仁鄉台坂村25日晚間熱鬧舉辦歲末聯歡活動，現場不僅有卡拉OK飆唱、摸彩送紅包，更首度開打兒童戰鬥陀螺賽，吸引老中青三代與旅外族人同樂，在歌聲與歡笑中溫暖迎新年。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/y5r03sFBPWQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fy5r03sFBPWQ%2Fhqdefault.jpg&q=75"></div>
 
 3、2、1，發射！兩顆戰鬥陀螺在盤內高速旋轉、激烈碰撞，小小選手個個架式十足，比拚技術，裝備也非常講究！
 
@@ -94,7 +148,7 @@
 
 新竹市國際城市拳擊邀請賽熱血登場，阿美族拳擊好手陳念琴、泰雅族選手郭怡萱，分別迎戰泰國、日本選手。這次在家鄉出賽，兩人都有親朋好友到場加油，連陳念琴的好友職棒明星古林睿煬也到場觀賽，也讓她們在擂臺上打得更有自信。
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E8%B3%BD%E7%99%BB%E5%A0%B4-%E5%8F%A4%E6%9E%97%E7%9D%BF%E7%85%AC%E7%8F%BE%E8%BA%AB%E6%8C%BA%E9%99%B3%E5%BF%B5%E7%90%B4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E8%B3%BD%E7%99%BB%E5%A0%B4-%E5%8F%A4%E6%9E%97%E7%9D%BF%E7%85%AC%E7%8F%BE%E8%BA%AB%E6%8C%BA%E9%99%B3%E5%BF%B5%E7%90%B4.jpg&q=75"></div>
 
 頭戴聖誕帽的陳念琴一出場，在鏡頭前秀了段舞蹈，高人氣的她在歡呼聲中，走上拳擊擂臺。
 
@@ -130,7 +184,7 @@
 
 都市原住民族人口增加，族人在生活保障、文化傳承及就業發展上的需求也跟著改變。台北市原民會主委巴干．巴萬在蔣萬安第二任期獲得留任，除了延續現有政策，也提出新任期施政方向，從福利服務、族語傳承到平埔族群權益保障，都將是接下來的工作重點。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HGz7XBoHMOY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHGz7XBoHMOY%2Fhqdefault.jpg&q=75"></div>
 
 站在台北市長蔣萬安身後，與市府團隊合影，台北市原民會主委巴干．巴萬確定續任，這也是主委自民國108年接任以來，再次獲得市府肯定。
 
@@ -152,7 +206,7 @@
 
 轉換到另一個賽場，同樣是爭奪最後的八強席次，新竹高商與南湖高中正面交鋒。新竹高商展現團隊韌性，在學姊鼓勵下打出好表現，最終以67比51擊敗南湖，拿下勝利；南湖球員則難掩失落，賽後落下眼淚。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/i7MytazlrNM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fi7MytazlrNM%2Fhqdefault.jpg&q=75"></div>
 
 比賽過程中，新竹高商逐漸掌握節奏，球員彼此鼓勵、互相補位，場上場下都展現團隊凝聚力。115學年度HBL女子組外卡賽，新竹高商再度對戰南湖高中，球員表示，這次雙方的比賽強度與先前交手時有明顯不同。
 
@@ -182,7 +236,7 @@
 
 HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力拚八強門票。金甌靠著外線火力掌握比賽節奏，淡商張雨瞳則攻下全場最高33分，雖然一度追近比分，最終仍由金甌以22分差距收下勝利。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/IUiARN0YccY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FIUiARN0YccY%2Fhqdefault.jpg&q=75"></div>
 
 115學年度HBL女子組外卡賽由淡水商工對上金甌女中，淡水商工張雨瞳率先開張，接連透過轉身拋投、切入上籃及外線出手取分 。但金甌女中也馬上反擊，先是郭瑩瑩連續命中兩記三分球，接著團隊靠著多點開花的外線火力，持續擴大領先 。
 
@@ -206,7 +260,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 聖誕節除了感受濃厚的過節氣氛，也能品嚐在地特色美食。台東縣達仁鄉公所在鄉立圖書館前舉辦「幸福達仁、聖誕傳愛」活動，集結超過10家特色攤商，從風味烤肉、手作麵包到水果飲品，提供民眾多元的美食選擇，也期盼透過節慶市集，提升在地商家能見度，帶動地方產業發展。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UpNj9jcCqkk/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUpNj9jcCqkk%2Fhqdefault.jpg&q=75"></div>
 
 烤肉在烤爐上滋滋作響，散發陣陣香氣，一旁還有各式手作麵包及水果飲品。為了迎接聖誕佳節，台東縣達仁鄉公所特別在鄉立圖書館前舉辦聖誕市集，集結超過10家特色攤商，讓民眾在歡度佳節的同時，也能品嚐不同的在地特色美食。
 
@@ -230,7 +284,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 嘉義縣阿里山鄉特富野部落今天（25）下午發生住宅大火，由於現場多是相連的木造房屋，火勢迅速延燒，造成5戶民宅受損，另外還有3個家族的傳統祭屋遭到燒毀，所幸無人傷亡。不過，特富野全村目前仍停電，鄉公所也將協助受災族人處理後續事宜。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zZcGBZ1P7bo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzZcGBZ1P7bo%2Fhqdefault.jpg&q=75"></div>
 
 猛烈火勢不斷竄出，大片黑煙直衝天際，整棟木造房屋陷入火海，火勢也迅速延燒到隔壁民宅。
 
@@ -258,7 +312,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 曾在2003年人肉炸彈案中，喬裝成電視臺記者與嫌犯談判的退休刑警施俊雄，今天正式接任新北市烏來區長。從警近38年的施俊雄表示，上任後將優先振興烏來觀光，以及爭取增設第2停車場，改善遊客停車不易的問題。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ULC1GtiWD5o/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FULC1GtiWD5o%2Fhqdefault.jpg&q=75"></div>
 
 舉起右手宣誓，施俊雄12/25正式接下印信，成為新北市第4屆烏來區長。在擔任區長前，施俊雄曾在警界服務近38年；2003年震驚全臺的人肉炸彈案，當時正是施俊雄喬裝成電視臺記者，冒著生命危險與嫌犯談判。如今接任區長，對施俊雄來說，服務鄉親的心依舊不變。
 
@@ -286,7 +340,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 高雄市議會12/25舉行新任議員就職典禮，其中四位原民議員也出席，希望未來在議會中替族人持續發聲。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/1PlAXgZp8Yg/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1PlAXgZp8Yg%2Fhqdefault.jpg&q=75"></div>
 
 宣讀誓詞，新任議員正式就職 。高雄市議會25號舉行議員就職典禮，新科議員巫振興表示，心情不錯但接下職務深感責任重大，希望替族人持續發聲 。
 
@@ -314,7 +368,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 花蓮縣長的宣誓就職及交接，由原民會主委曾智勇擔任監交人，卸任縣長徐榛蔚把印信移交給新任縣長游淑貞，代表花蓮縣政正式邁入新的發展階段，不過典禮中卻發生意外插曲，主持人口誤用錯成語，讓現場氣氛一度凝結，也引發網路熱議，不過游淑貞在致詞時，先是感謝鄉親，也感謝兩位前縣長，最後更提出了十年縣政藍圖。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YM-WBYcgDlU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FYM-WBYcgDlU%2Fhqdefault.jpg&q=75"></div>
 
 在徐榛蔚跟傅崐萁陪同下，新任縣長游淑貞抵達就任會場，在鄉親掌聲下步入會場，她也一一跟到場的鄉親致意。
 
@@ -346,7 +400,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 臺東縣第20屆縣長正式交接，新任縣長吳秀華特別戴上排灣族頸鍊宣誓就職，用行動展現原住民媳婦的身分認同；不過，在面對前任饒慶鈴原鄉的高人氣，以及拿麥就唱的好歌喉，她透露私下已經開始練唱，就怕被拿來比較。至於饒慶鈴也幽默接話，表示不少族人說要發起連署，讓她做一輩子的縣長，現場笑聲不斷。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/-RcmcH5TQyY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-RcmcH5TQyY%2Fhqdefault.jpg&q=75"></div>
 
 舉起右手、莊嚴宣誓，臺東縣第20屆縣長吳秀華正式就任，她穿著一襲紫色西裝，配戴排灣族貴族頸鍊，在莊重的就職典禮上，不僅展現出臺東南島原鄉的文化底蘊，更凸顯自己身為原住民媳婦的身分認同。
 
@@ -374,7 +428,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 1980年代紅極一時的歌手錢幽蘭，淡出幕前22年後重返螢光幕。許多人不知道她其實是泰雅族人，近年旅居法國陪伴兒子生活的錢幽蘭，談起家鄉最想念的，竟然是童年媽媽親手做的傳統泰雅族美食。迎來出道40周年，她也宣布要轉身當伯樂，發掘歌壇新聲音。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/o3EamNejsv0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fo3EamNejsv0%2Fhqdefault.jpg&q=75"></div>
 
 唱著當年的經典成名曲 〈就在那一秒〉，昔日以玉女歌手形象出道的錢幽蘭，淡出幕前22年後重返螢光幕。很多人可能不知道，錢幽蘭其實是泰雅族人。難得在媒體前露面，她也聊起小時候最懷念的部落美食。
 
@@ -396,7 +450,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 新竹市國際城市拳擊邀請賽即將登場，12/24舉行賽前公開過磅，拳擊眾星齊聚新竹，包括巴黎奧運銅牌得主陳念琴、吳詩儀，以及郭怡萱等好手都將站上擂臺，迎戰來自五個國家的拳擊選手。
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E9%82%80%E8%AB%8B%E8%B3%BD%E5%80%92%E6%95%B8-%E7%9C%BE%E6%98%9F%E4%B8%BB%E5%A0%B4%E8%BF%8E%E4%BA%94%E5%9C%8B%E5%BC%B7%E6%95%B5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E6%96%B0%E7%AB%B9%E6%8B%B3%E6%93%8A%E9%82%80%E8%AB%8B%E8%B3%BD%E5%80%92%E6%95%B8-%E7%9C%BE%E6%98%9F%E4%B8%BB%E5%A0%B4%E8%BF%8E%E4%BA%94%E5%9C%8B%E5%BC%B7%E6%95%B5.jpg&q=75"></div>
 
 站上磅秤確認體重，接著和日本選手握拳合影，正式交手前，雙方先來個賽前見面 。新竹市國際城市拳擊邀請賽25號開打，選手們比賽前一天齊聚擂臺為賽事暖身 。
 
@@ -424,7 +478,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 聖誕節拳擊熱血開打！2026新竹市國際城市拳擊邀請賽，今天在新竹市立體育館登場，集結五個國家的拳擊好手來台挑戰，台灣拳擊名將陳念琴、吳詩儀也將出戰。接下來把時間交給現場記者 Pisaw。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/AtX96Zn0G68/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAtX96Zn0G68%2Fhqdefault.jpg&q=75"></div>
 
 記者Pisaw Iying（張權）：「好的主播各位觀眾，記者Pisaw現在所在的位置就是新竹市立體育館。今天雖然是聖誕節，但現場可是相當熱血！這次新竹市首次舉辦國際城市拳擊邀請賽，邀請日本、韓國、泰國、越南和菲律賓的選手，和台灣好手同場較勁。今天從白天到晚上，一共安排28場比賽，涵蓋青少年、青年菁英以及國際菁英組，晚間還有職業拳擊賽。這次台灣選手陣容也相當堅強，像是兩位巴黎奧運銅牌得主陳念琴、吳詩儀，以及泰雅族拳擊選手郭怡萱等人，都將站上擂台迎戰國際選手，另外次比賽也全程免費入場，讓民眾近距離感受拳擊的魅力，也讓年輕選手有機會在國內，就能和國際好手交手、累積經驗。接下來就看台灣拳擊好手，如何在擂台上打出自己的實力。以上是現場最新情況，將時間交還給主播。」
 
@@ -438,7 +492,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 迎接聖誕節，都蘭社區發展協會攜手臺灣地板滾球運動聯盟，首辦《東海岸聖誕盃》交流賽，邀集都蘭、隆昌、興昌文健站長輩，透過球賽凝聚部落情感，現場還祭出鍋子、湯勺和鐮刀等獎品，為長輩送上最接地氣的聖誕禮物。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BtokhE-0JMY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBtokhE-0JMY%2Fhqdefault.jpg&q=75"></div>
 
 專注瞄準前方，將手中的球穩穩丟出去，透過力道控制與策略運用，盡可能將球丟到目標位置 。適逢聖誕節前夕，臺東都蘭社區發展協會特別攜手臺灣地板滾球運動聯盟，共同舉辦首屆《東海岸聖誕盃》交流賽，邀集都蘭、隆昌、興昌三個文健站長輩齊聚一堂、切磋球技 。
 
@@ -460,7 +514,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 排灣族雙管鼻笛是傳統文化重要的聲音記憶，過去吹奏技藝多以口耳相傳，甚至有傳男不傳女的傳統限制。排灣族口、鼻笛藝師少妮瑤．久分勒分（Sauniaw Tjuveljevelj），投入近三十年田野調查，將多年經驗整理出版成書，希望透過系統化教學，讓珍貴的傳統樂音延續下去。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/aito5hiP0vY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Faito5hiP0vY%2Fhqdefault.jpg&q=75"></div>
 
 一管吹奏旋律，一管延續長音，交織出排灣族獨特的雙管鼻笛樂聲。過去技藝多靠口耳相傳，甚至有傳男不傳女的傳統限制，如今透過藝師少妮瑤近三十年的田野調查與研究，讓這項傳統技藝有了新的傳承方式 。
 
@@ -486,7 +540,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 花蓮縣政府12/22舉辦「115年度原住民部落事務組長聯席會議暨婦女幹部聯席會」，邀集來自全縣13鄉鎮、208個部落的事務組長及婦女幹部。透過政策宣導、意見交流及成果展示，讓部落第一線幹部有機會直接表達地方需求，凝聚族人共識，為花蓮原住民族事務的推動注入新的力量。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ccxBdWcS5e8/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FccxBdWcS5e8%2Fhqdefault.jpg&q=75"></div>
 
 原住民部落事務組長聯席會議暨婦女幹部聯席會議，各部落幹部踴躍提出建議，反映不同部落的實際需求。縣長徐榛蔚表示，感謝過去八年來各部落幹部及族人的支持與協助，讓縣府在推動原住民族事務上能夠持續前進。原住民族文化是台灣這片土地最珍貴的資產，期盼透過世代接力，讓傳統文化與族群價值持續傳承。
 
@@ -508,7 +562,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 12/25是全臺各地新任公職人員就職日，而高雄市長賴瑞隆市府小內閣人事布局，原住民族事務委員會主委一職由副主委陳幸雄升任。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/V1xIcYz9QZQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FV1xIcYz9QZQ%2Fhqdefault.jpg&q=75"></div>
 
 九合一大選落幕，新任公職人員12/25正式上任，高雄市長賴瑞隆市府小內閣人事名單，原住民族事務委員會主委一職由副主委陳幸雄升任，陳幸雄出身高雄那瑪夏區，是卡那卡那富族人。
 
@@ -530,7 +584,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 台灣傳奇左投陳偉殷出版新書，回顧長報21年的旅外棒球生涯，昔日戰友高國輝也現身發表會力挺。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/94svlBwTSI4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F94svlBwTSI4%2Fhqdefault.jpg&q=75"></div>
 
 前旅外職棒選手陳偉殷將旅外達21年生涯濃縮成冊，舉辦新書發表，回顧從台灣、日本到美國大聯盟的起伏，其中讓他最難忘的，莫過於自18歲就隻身赴日的那段歲月。
 
@@ -550,7 +604,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 *2026-12-24 11:36｜更新：2026-12-24 12:08｜黃聖逸/數位編輯*
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/lhRIJ4Dszlc/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FlhRIJ4Dszlc%2Fhqdefault.jpg&q=75"></div>
 
 阿美族拳擊選手陳念琴在掌聲中走上舞臺，她獲頒運動精英獎最佳運動精神獎，這也是她在抗癌後重返擂臺、持續挑戰自己的肯定。
 
@@ -584,7 +638,7 @@ HBL女子組外卡賽火熱開打，金甌女中對上淡水商工，雙方力�
 
 AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基金會研發族語AI系統，結合語音辨識、逐字稿、語音合成及翻譯，不只協助族語記錄與教學，還能模擬族人的聲音，讓輸入的族語文字轉換成語音，而科技如何協助族語走進日常生活。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/tQ3NNC0m-PQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FtQ3NNC0m-PQ%2Fhqdefault.jpg&q=75"></div>
 
 帶著記者實際操作，只要錄下一段聲音，系統就能抓取說話者的發音及語調，再透過聲音模擬講出別的字句 。這是由原住民族語言研究發展基金會研發的族語AI應用 。原語會從113年1月到114年12月啟動第一階段訓練，至今已陸續研發四套系統，包含語音辨識、逐字稿辨識、語音合成及基礎翻譯，讓族語從聲音記錄到文字轉換都能透過科技處理 。其中，語音辨識的發展，也讓過去仰賴人工聆聽、記錄的工作有機會縮短處理時間 。
 
@@ -610,7 +664,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 無人機除了航拍，也逐漸應用在農業、土地調查及災害救援。為提升山區無人機操作能力，原民會辦理特種無人機操作認證先備課程，透過專業講師授課及實際飛行訓練，培養學員操作技術，也期待未來將無人機運用在部落及山區各項工作。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/cxZGred2PXo/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcxZGred2PXo%2Fhqdefault.jpg&q=75"></div>
 
 為培養山區無人機專業操作人才，原民會日前辦理「山區特種無人機操作認證先備課程」，邀請具備無人機操作及教學經驗的講師，帶領學員認識操作規範、學科考試內容，以及基本級和專業級術科測驗項目，並安排實際飛行練習，讓學員從理論到實作，逐步熟悉無人機操作。
 
@@ -638,7 +692,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 為了讓返鄉青年有更好的創業空間，花蓮縣玉里鎮公所將公所舊宿舍拆除重建，12/22舉辦青創基地改建工程動土典禮，未來將提供店面與交流空間，活絡在地產業。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/p9pOBdxizvQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fp9pOBdxizvQ%2Fhqdefault.jpg&q=75"></div>
 
 在各界見證下，鎮長與貴賓拿起金鏟，依序完成三鏟動土儀式，象徵工程平安順利，也期盼青創能量能在玉里落地扎根。
 
@@ -660,7 +714,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 迎接聖誕及跨年佳節，臺東縣太麻里鄉公所今年特別規劃兩大特色燈區，分別在金崙火車站及太麻里鄉公所前打造星河大道及巨型月球裝置，結合在地溫泉文化及浪漫燈飾，希望帶動冬季觀光，也為地方產業創造商機。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9-Wj2yS5Ekk/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9-Wj2yS5Ekk%2Fhqdefault.jpg&q=75"></div>
 
 伴隨浪漫飄雪，現場民眾紛紛拿起手機記錄這難得的冬夜美景 。今年太麻里鄉公所特別規劃兩大特色燈區，其中位在金崙火車站前的燈區，打造長達150公尺的星河大道，金色鹿群穿梭在流星燈海中，還有坐在木製浴桶裡泡湯的可愛黑熊，巧妙融入金崙在地溫泉文化，展現地方觀光特色 。
 
@@ -684,7 +738,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 花蓮瑞穗鄉一名54歲程姓男子，因缺資金日前在臉書看到貸款廣告，但申辦卻要求寄送郵局提款卡作為資產證明，程男到超商準備寄出，店員察覺有異立刻報警，警方與店員勸說半小時，程男才打消念頭。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/fWWHLmI4Qyw/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfWWHLmI4Qyw%2Fhqdefault.jpg&q=75"></div>
 
 民眾 程姓男子 VS 員警：「不是啦（你這裡面是什麼，你打開，你要寄提款卡給誰）我要貸款啊，這不是詐騙啦。」
 
@@ -710,7 +764,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 台南殺警案，被告林信吾由死刑轉為無期徒刑引發眾怒，內政部長劉世芳也說，會支持檢方提起上訴，求處死刑。不過對於死刑執行的狀況，在野黨仍抱持質疑，批評台灣已進入實質廢死的狀態。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q6PcTTPT-bw/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQ6PcTTPT-bw%2Fhqdefault.jpg&q=75"></div>
 
 國民黨立法委員 洪孟楷：「78.2%的民眾支持政府儘速執行死刑，我們不好殺，但是依法行政，是政府應該要做的事情。」
 
@@ -740,7 +794,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 持續關心台南殺警案嫌犯改判無期徒刑的爭議事件，內政部長劉世芳12/24指出，兩名殉職員警的訴訟費用，由內政部全額支應。另外也針對警察執勤安全，提出3.0方案，預計明後兩年投入超過12億元經費，強化員警裝備。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/f3V3FoBQ-ro/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ff3V3FoBQ-ro%2Fhqdefault.jpg&q=75"></div>
 
 台南殺警案嫌犯林信吾二審改判無期徒刑，隨即帶動社會對警察執勤安全討論。內政部及警政署24號出席立法院備詢，指出116至117年，將投入超過12億元經費，執行精進員警執勤安全方案3.0，強化員警執勤安全。
 
@@ -766,7 +820,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 明年元旦起，多項民生新制即將上路。行政院12/24公布2027年重大政策及惠民措施，從最低工資調漲、軍公教加薪，到兒少成長津貼及育兒制度調整，不過，明年度中央政府總預算案仍待立法院審議，政策能否如期推動也受到關注。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0L7WvXpbTuc/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0L7WvXpbTuc%2Fhqdefault.jpg&q=75"></div>
 
 新的一年即將到來，民眾的薪資收入及家庭開銷也將有所變化。行政院12/24公布2027年元旦起實施的重大政策及惠民措施，將透過加薪、減稅及擴大福利，來減輕民眾的生活負擔。
 
@@ -788,7 +842,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 陶樸閣文化健康站舉辦年度成果展，透過走秀方式，展現一年來文化復振的成果，讓太魯閣族傳統織布、陶藝飾品及服飾工藝，重新走進長者的生活。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/lzEqj_E7Dc0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FlzEqj_E7Dc0%2Fhqdefault.jpg&q=75"></div>
 
 穿上傳統族服，踏上舞臺，長者臉上洋溢著自信與笑容 。今年陶樸閣文健站透過多元文化課程，帶領長者重新認識太魯閣族文化，從織布、陶藝到傳統服飾，不僅學習文化技藝，也讓長者重新找回與部落文化的連結 。
 
@@ -814,7 +868,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 跨越中央山脈的遷徙歷史，透過歌謠再次被聽見。屏東嵐天樂集帶著《東遷記憶－嘉蘭部落魯凱族歌謠集》走進霧臺國小，舉辦贈書暨音樂分享活動，把記錄西魯凱族從屏東舊好茶東遷到臺東嘉蘭部落的傳統歌謠，送回文化記憶的起點，也希望透過校園教育，讓珍貴的族群歷史持續傳承。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/iuQsx1p8tXw/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FiuQsx1p8tXw%2Fhqdefault.jpg&q=75"></div>
 
 悠揚的歌聲響起，旋律中承載著族人對故鄉、家族與土地的情感。嵐天樂集走進霧臺國小，透過歌謠演唱與文化分享，帶領師生認識一段跨越山脈的魯凱族遷徙歷史。
 
@@ -840,7 +894,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 現在不少車輛都配備智駕輔助系統，不過，部分駕駛卻將輔助駕駛當成自動駕駛，反而增加行車風險。對此，交通部12/22公布「使用駕駛輔助系統安全指引」，除了提醒民眾留意系統的6大辨識限制，也要求車商在交車時，向車主完整說明操作方式，協助駕駛建立正確的使用觀念。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/I-6FlgvrPrU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FI-6FlgvrPrU%2Fhqdefault.jpg&q=75"></div>
 
 近年國道頻傳駕駛開啟輔助駕駛系統ADAS後，因未注意前方路況而發生追撞事故。為了避免駕駛過度依賴系統，交通部12/22公布「使用駕駛輔助系統安全指引」，提醒駕駛正確的使用方式。
 
@@ -862,7 +916,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 今年行憲紀念日和明年元旦都有3天連假，預計將湧現不少返鄉及出遊人潮。交通部22號公布連假疏運措施，除了加開台鐵及高鐵班次，國道部分路段也將實施交通管制。交通部提醒，連假期間民眾可多利用台鐵及國道客運，並隨時注意交通資訊，才能避開連假車潮。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/XZzpVCOScAk/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXZzpVCOScAk%2Fhqdefault.jpg&q=75"></div>
 
 隨著年底將近，不少民眾開始安排出遊行程。加上今年（115）行憲紀念日和明年（116）元旦剛好都落在星期五，連同周末，民眾可以連續兩周享受3天連假。對於不少在外工作、求學的人來說，也是回家團聚的好時機。
 
@@ -892,7 +946,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 潮流IP 周同學正式登陸花蓮！花蓮縣政府推出「周遊花蓮記」，快閃店12/23正式啟動，結合周同學創意角色、數位集章及互動體驗。「汎札萊原夢館」期盼透過角色創意吸引民眾走進館內，增加場館參訪人潮，同時帶動花蓮觀光遊客到訪，創造文化與觀光行銷雙重效益。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/aRIeiNqeM-E/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaRIeiNqeM-E%2Fhqdefault.jpg&q=75"></div>
 
 潮流IP 周同學正式登陸花蓮！活動現場可以看到大型周同學氣膜裝置，吸引民眾拍照打卡，還有特色快閃商品及線上互動遊戲，透過潮流IP結合數位體驗，打造不同以往的觀光亮點。
 
@@ -914,7 +968,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 第21屆臺北城市盃青少年棒球邀請賽，12/23舉行閉幕暨頒獎典禮。這次共有32支國內外球隊參賽，經過5天、64場比賽，最終由桃園新明國中拿下冠軍，球隊也抱回多項個人獎項。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/OwdWgq165k4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOwdWgq165k4%2Fhqdefault.jpg&q=75"></div>
 
 頒獎人員一一替球員戴上獎牌，肯定他們這5天在球場上的表現。來自國內外的青少年棒球隊齊聚一堂，參與臺北城市盃青少年棒球邀請賽的閉幕典禮。
 
@@ -942,7 +996,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 台北城市盃青少年棒球賽冠軍戰，由桃園新明國中對上新北市二重國中。新明靠著邱唯喆首局陽春全壘打先馳得點，第四局更是一口氣攻下6分，終場以10比3、五局提前結束比賽，睽違14年奪冠，也終結連續五年亞軍的紀錄。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HL1vcj58ez4/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHL1vcj58ez4%2Fhqdefault.jpg&q=75"></div>
 
 看準球一棒揮出，新明國中邱唯喆開賽首局就轟出陽春砲，替球隊先馳得點。下個打席再敲出二壘安打，打擊火力相當猛烈。
 
@@ -970,7 +1024,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 迎接聖誕節，桃園市復興區羅浮高中洋溢著濃厚的過節氣氛，各班動手布置聖誕裝飾，家長會也特別進到班級發糖果送祝福，師生互動溫馨熱絡。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vXqb4Es4j48/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FvXqb4Es4j48%2Fhqdefault.jpg&q=75"></div>
 
 隨著聖誕節即將到來，桃園市復興區羅浮高中家長會特地走訪各班發放糖果，在歡樂的歌聲中送上佳節關懷。
 
@@ -998,7 +1052,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 新竹縣五峰鄉12/19舉辦清泉溫泉系列活動，首日音樂季以原聲原語為主軸，邀請多組原民歌手登臺演出，其中許多北漂追夢的音樂創作者，以族語呈現在外打拚和思鄉的心路歷程。
 
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E5%8E%9F%E8%81%B2%E5%8E%9F%E8%AA%9E%E9%9F%BF%E5%BE%B9%E4%BA%94%E5%B3%B0-%E5%8C%97%E6%BC%82%E5%89%B5%E4%BD%9C%E8%80%85%E5%94%B1%E5%87%BA%E8%BF%BD%E5%A4%A2%E6%95%85%E4%BA%8B.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%8E%9F%E8%81%B2%E5%8E%9F%E8%AA%9E%E9%9F%BF%E5%BE%B9%E4%BA%94%E5%B3%B0-%E5%8C%97%E6%BC%82%E5%89%B5%E4%BD%9C%E8%80%85%E5%94%B1%E5%87%BA%E8%BF%BD%E5%A4%A2%E6%95%85%E4%BA%8B.jpg&q=75"></div>
 
 五峰鄉山與光音樂季12/19熱鬧登場，集結來自各地的原民歌手接力開唱，帶來各自的族語音樂作品，對離開家鄉、到都市打拚的創作者而言，站上舞臺不只是演出，更像是唱出一路追夢的故事。
 
@@ -1020,7 +1074,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 五峰鄉山與光系列活動，雖然周末遇上濕冷雨天，但結合清泉溫泉重新啟用，依舊吸引民眾上山體驗，也帶動周邊買氣。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/s3IvZM2_rFc/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs3IvZM2_rFc%2Fhqdefault.jpg&q=75"></div>
 
 儘管周末新竹五峰山區天氣濕冷，山與光系列活動兩天遇上連續降雨，鄉公所仍然希望藉由溫泉重啟結合音樂活動，為地方帶來新氣象。
 
@@ -1046,7 +1100,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 入冬後，太麻里金崙野溪溫泉吸引不少民眾及遊客前往泡湯。不過，由於臺東縣府正在進行金崙溪堤防災後復建工程，考量施工及水域安全，近期封閉通往野溪溫泉的出入口。但選在冬季泡湯旺季及年節前夕封閉，也引來民眾正反兩極的意見。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HRRuAZcKBiQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHRRuAZcKBiQ%2Fhqdefault.jpg&q=75"></div>
 
 天氣冷颼颼，不少民眾喜歡去泡溫泉或是到溫泉野溪享受大自然的天然暖泉，不過著名的金崙溪溫泉由於金崙溪正在進行整治工程，現場也張貼公告禁止進入，仍然還是有民眾到溪邊泡大自然的溫泉，對於縣府公告也引來民眾正反不同的聲音 。
 
@@ -1070,7 +1124,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 台南佳里區北頭洋綜合服務中心興建工程，近年多次受到颱風、豪雨影響，如今順利完工。台南市府也替這全國首座平埔原住民族群綜合服務中心，舉辦完工祈福典禮。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/5VdxAq-ouhg/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5VdxAq-ouhg%2Fhqdefault.jpg&q=75"></div>
 
 斥資1億多元興建的北頭洋綜合服務中心，終於正式完工，台南市府特別辦理完工祈福典禮，市長黃偉哲提到，興建過程多次遇到豪雨、風災影響，如今順利落成，未來將成為平埔原住民族群，舉辦傳統祭儀、推廣文化及提供公共服務的重要場域。
 
@@ -1094,7 +1148,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 南投埔里噶哈巫族牛眠社區，依循傳統每年都會在農曆11/14舉辦夜祭，對應今年新曆就是12/22，在意義上也是過年的意思，結束過往邁向新一年的開始。今年夜祭除了既有的Azem古調祭歌吟唱、族語能力展現等節目外，現場也展出噶哈巫族爭取正名過程的靜態展覽，不僅喚起許多旅外族親的重視，相繼回鄉參與祭典。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/aCjVc66aIUU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaCjVc66aIUU%2Fhqdefault.jpg&q=75"></div>
 
 南投埔里牛眠社區噶哈巫族人每年都依循傳統，固定農曆11/14辦理年祭，今年年祭雖然是上班日，但參與的族人仍是相當多，甚至遠從外地來的他族青年也都前來參與相互打氣。
 
@@ -1120,7 +1174,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 桃園市議會12/25將選出新一屆正副議長，國民黨推出現任議長邱奕勝爭取連任，搭配市議員梁為超角逐副議長。民進黨則由鄭淑方參選議長，平地原住民議員林志強角逐副議長。由於藍綠席次都未過半，無黨籍及民眾黨議員手中的11張選票，也成為雙方積極爭取的關鍵。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/jkr7qE8ex-E/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fjkr7qE8ex-E%2Fhqdefault.jpg&q=75"></div>
 
 隨著新一屆縣市議員即將在12/25宣誓就職，各縣市議會也將選出正副議長。其中，桃園市議會國民黨團推出現任議長邱奕勝爭取連任，副議長則由市議員梁為超出來角逐。民進黨團則推舉鄭淑方參選議長，搭配平地原住民議員林志強角逐副議長。
 
@@ -1144,7 +1198,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 原住民保留地禁伐補償金調高後，原住民族綜合發展基金的財務缺口也持續受到關注。立委質疑行政院撥補進度不如預期，要求提出具體期程，甚至加碼凍結預算；行政院則提出分年撥補計畫，承諾最晚2030年補足缺口。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0rL5ER0_mvw/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0rL5ER0_mvw%2Fhqdefault.jpg&q=75"></div>
 
 原住民保留地禁伐補償金，自114年起從每年每公頃新臺幣3萬元調高至6萬元，而原住民族綜合發展基金過去也曾支應部分禁伐補償經費，導致基金長期短絀。立法院內政委員會12/23審查行政院相關預算，立委高金素梅認為，行政院應加快基金撥補進度，因此提出凍結預算案，要求限期提出具體規畫。
 
@@ -1168,7 +1222,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 原住民自製獵槍安全使用訓練今年底終於啟動，但這一波先開放10場次，但有不少民眾反映，報名系統對長輩來說操作不便，加上訓練場地安排缺乏東部地區等問題。對此，立委12/23在內政委員會，要求原民會檢視執行效率，原民會則承諾加強協調及宣導。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3X4OxxIsZ5g/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3X4OxxIsZ5g%2Fhqdefault.jpg&q=75"></div>
 
 族人等待多時的《原住民自製獵槍安全使用訓練》，是族人依規定申請製造、運輸或持有自製獵槍前，必須完成的訓練。原民會規劃在115年12月至116年6月辦理40場次，不過第一波報名開放10場次後，族人陸續反映報名操作、訓練名額及場地安排等問題，立法院內政委員會12/23審查原民會預算，也針對相關執行措施提出質疑。
 
@@ -1196,7 +1250,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 立法院12/23審查原民會預算，針對土地相關業務，遭到立法委員凍結500萬元。主要是因為前陣子司法判決，認定傳統領域不包含私有地的相關辦法違法不適用，不過原民會遲遲沒有做出修法或是相應行動。立委呼籲原民會提出相關進度報告，才能將這500萬元解凍。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dw8j8SHocSM/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDw8j8SHocSM%2Fhqdefault.jpg&q=75"></div>
 
 無黨籍立法委員 Ciwas Ali（高金素梅）：「最高行政法院已經指出，把傳統領域限於公有土地違法，它是還有私人土地的，所以我還是要講，難道我們每一次族人，碰到每一次的開發案，都要打一場官司嗎？」
 
@@ -1222,7 +1276,7 @@ AI科技也能成為族語傳承的新幫手。原住民族語言研究發展基
 
 撒奇萊雅青年從家族系譜出發，透過長輩口述和田野調查，重新認識家族與部落的文化，也將這段尋根歷程拍成紀錄片《Mapalaway的血脈》。繼10月在花蓮首映後，12/20下午來到台北放映，團隊也透過映後座談，分享這兩年走訪部落的收穫與挑戰。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/qk6kpVeVrVc/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fqk6kpVeVrVc%2Fhqdefault.jpg&q=75"></div>
 
 循著祖先名字，青年們回到部落，向長輩請教，記下家族故事。這些過去比較少聽聞的生命經歷，成了他們重新認識部落文化的起點。
 
@@ -1245,61 +1299,3 @@ Mapalaway的血脈計畫成員 ‘O’ol Acing(高涪暄)：「在兩個地方�
 團隊也希望，透過這部紀錄片和後續的文化活動，讓更多在都市成長的原住民族青年，有機會從祖先名字、家族故事開始，一步步走回部落，找到屬於自己的文化連結。
 
 標籤：生活
-
-
----
-### JHBL國乙預賽 大溪國中擊敗陽明挺進8強
-
-*2026-12-23 04:30｜更新：2026-12-23 04:39｜王景涵/數位編輯*
-
-115學年度國中籃球乙級聯賽桃園市預賽火熱開打！以泰雅族小將為主力的大溪國中野猴籃球隊，展現強大進攻火力，終場以71比32大勝楊明國中，順利挺進八強賽事。
-
-<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/JHBL%E5%9C%8B%E4%B9%99%E9%A0%90%E8%B3%BD-%E5%A4%A7%E6%BA%AA%E5%9C%8B%E4%B8%AD%E6%93%8A%E6%95%97%E9%99%BD%E6%98%8E%E6%8C%BA%E9%80%B28%E5%BC%B7.jpg?w=800&ssl=1&quality=75"></div>
-
-開賽積極進攻，大溪國中迅速掌握比賽節奏，第一節就取得14比6領先，並且每節持續擴大比分，最終以71比32擊敗楊明國中。115學年度國民中學籃球乙級聯賽持續進行，大溪國中拿下這一勝後，也順利晉級桃園市預賽八強。
-
-大溪國中體育組長兼籃球隊教練 Walis（胡夢凡）：「我們因為是體育班的模式，所以每一屆大概會招收，八到十位同學，那目前現況是，籃球隊總共有25人，那大概有21人都是原住民，大概是泰雅族居多，然後也有幾位阿美族跟布農族。」
-
-不只場上球員全力拚戰，場邊沒有上場的隊友，也化身最熱情的啦啦隊，透過吶喊和掌聲為隊友加油，展現球隊凝聚力。大溪國中野猴籃球隊，球員多數來自大溪及復興區，以泰雅族為主力，在預賽一路過關斬將，用默契與拚勁打出好成績。
-
-大溪國中籃球隊員 Yawi（吳楀宸）：「教練就說在比賽前熱身的時候，他就說要放開打，然後進攻的企圖心要有，就是還有很多地方要調整的，就是控球的時候，遇到壓迫難免還是會緊張。」
-
-大溪國中籃球隊員 Watan（林楷晟）：「那時候防守的時候有抄到球，然後就是主動去防（對方）後衛，讓那個比較會進攻的，分擔一下壓力，防守的壓力。」
-
-大溪國中籃球隊員 Upaw（胡樂）：「我是打那個小前鋒，然後今天（22）在球場上，就是（很可惜）放不開（來）打，然後在防守時太緊張了，就有時候會一直被過。」
-
-除了帶領球隊訓練，教練同時也身兼學校體育組長，行政與訓練兩頭燒，在人力有限的情況下，如何維持球隊運作，也成為持續帶隊的一項挑戰。
-
-大溪國中體育組長兼籃球隊教練 Walis（胡夢凡）：「所以我覺得現在，真的是人力上（有限），可是這個好像也是現在，沒有辦法就是無解的地方啦，那我們大溪國中這幾年大概都可以在，桃園市在前四名這樣子，當然每年都會想要目標，設定先在可以進北區，看抽籤再來就是看八強，是最關鍵的時候。」
-
-大溪國中野猴籃球隊持續朝北區代表權邁進，教練期盼將每一場實戰化作養分，讓這群來自大溪與復興區的籃球小將，在球場上打出屬於自己的亮眼成績。
-
-標籤：體育
-
-
----
-### 建天空之城公托據點 壽豐親子館搶先開箱
-
-*2026-12-23 04:11｜更新：2026-12-23 04:32｜王景涵/數位編輯*
-
-為了減輕家庭育兒負擔，花蓮縣政府持續擴大公共托育服務，12/17舉辦壽豐托嬰中心及親子館開箱活動，以「天空之城」為主題，打造兼具托育、親子遊戲及親職支持的空間，提供在地家庭更多元的育兒資源。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FDO4_jIYwaY/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
-
-色彩繽紛的遊戲空間，搭配充滿童趣的設計，這座天空之城分為一、二樓，一樓規劃托嬰中心，預計收托32名嬰幼兒，二樓設置親子館，提供親子共玩、共讀及親職教育等服務。
-
-縣府投入近億元經費興建，托嬰中心預計農曆春節後開始收托，親子館則預計明年一月中旬營運，希望讓家長在工作與育兒之間獲得更多支持。
-
-花蓮縣長 徐榛蔚：「就是我們豐濱的親子館，現在是跟豐濱鄉公所，我們的圖書館的合作，所以等待豐濱的圖書館蓋好了以後，我們一樓就是親子館，那如果有其他的地方，還沒有親子館的還沒有新蓋，那就用我們的故事屋，或者是我們的巡迴的這個外展的活動，無論是我們的巡迴車故事車或者是，這個電影車、爆米花車，這些整個巡迴都可以來做親子的服務，所以這是花蓮縣政府對於，我們花蓮縣13鄉鎮以及南北這麼狹長，所以我們做的因應，因應彈性地來處置作為和政策。」
-
-花蓮縣目前已有9處親子館，未來預計擴增到15處，並在秀林鄉文蘭村、卓溪鄉及萬榮鄉設置3處部落遊戲屋，將育兒支持資源深入部落，提供青年及孩童安全的活動與照顧空間。
-
-花蓮縣政府社會處長 黃舒儀：「那目前我們已經完成了就是說，有8個親子館，那還有3個部落遊戲屋，那富里的部分呢，在目前已經在動工了預計就是明年，也會布建親子館，那壽豐呢當然今天就會開箱了。」
-
-對在地家長來說，公共托育空間的增加，也代表孩子有更多安全、便利的照顧選擇。
-
-壽豐鄉居民 高女士：「大一點1歲左右其實比較放心，其實他現在還不會走路什麼的，我覺得自己帶比較好，我小孩子來就送來這邊給人家帶，我當然就是為了要賺錢，那如果說這裡免費，我賺的錢當然我可以發揮更大的作用。」
-
-縣府表示，未來將持續擴充公共托育據點，讓照顧資源深入社區與部落，打造更友善的育兒環境，陪伴孩子幸福成長。
-
-標籤：原鄉、生活

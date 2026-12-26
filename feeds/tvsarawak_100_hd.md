@@ -138,32 +138,6 @@
 
 
 ---
-### 2027 akan jadi tahun paling berjaya buat AS - Trump
-
-*2026-12-25 11:51｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/AFP__20261123__D8EF7G3__v1__MidRes__PresidentDonaldTrumpSpeaksAtTheDepartmentOfJusti.jpg?w=1200&ssl=1&quality=75"></div>
-
-WASHINGTON, 25 Dis: Presiden Amerika Syarikat (AS) Donald Trump menyuarakan keyakinan bahawa tahun 2027 akan menjadi tahun paling berjaya buat negara itu.
-
-“Tahun hadapan akan menjadi tahun paling berjaya bagi kita,” kata Trump dalam satu majlis di Florida, lapor Sputnik/RIA Novosti.
-
-Terdahulu, Trump menyifatkan tahun yang bakal melabuhkan tirai ini sebagai “menakjubkan”.
-
-Sempena sambutan Krismas, beliau berharap AS akan terus dikurniakan keamanan dan kemakmuran yang disifatkannya bakal dinikmati secara meluas tidak lama lagi.
-
-“Keamanan dan kemakmuran untuk negara kita, itulah yang sedang kita kecapi. Kita sedang menikmati banyak kemakmuran. Dan tidak lama lagi kita akan mengecapi banyak keamanan,” katanya.
-
-Beliau turut berpandangan bahawa semua pihak kini menghormati AS.
-
-Mengulas tradisi sambutan Krismas keluarganya, Trump berkata mengunjungi gereja merupakan amalan tradisi mereka.
-
-“Kami gemar ke gereja. Kami melakukannya sekerap yang mungkin,” katanya ketika menjawab soalan mengenai tradisi Krismas keluarganya.
-
-Beliau memaklumkan akan meraikan Krismas, yang disambut oleh penganut Kristian Barat pada 25 Disember, di Florida, dengan ramai tetamu dijangka menghadiri majlis sambutan berkenaan bersamanya. -TVS
-
-
----
 ### Kedaulatan Sabah dalam Malaysia muktamad - Mustapha
 
 *2026-12-25 14:30｜Bernama*
@@ -190,27 +164,25 @@ Pada 17 Dis lepas, Mahkamah Sesyen Lahad Datu mensabitkan tujuh warganegara Fili
 
 
 ---
-### Polis Betong bantu pemandu wanita terkandas akibat tayar pancit
+### Kakitangan TH selamatkan RM2.59 juta simpanan pendeposit daripada penipuan
 
-*2026-12-25 11:45｜TVS*
+*2026-12-25 23:52｜Lukman Mohd Amin*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-18.16.53.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KL-TH-SIMPANAN.jpg?w=1200&ssl=1&quality=75"></div>
 
-BETONG, 25 Dis: Keprihatinan anggota polis membantu seorang pemandu wanita yang mengalami tayar pancit di Jalan Feeder, Betong, tengah hari tadi, membolehkan wanita itu meneruskan perjalanan dengan selamat.
+KUALA LUMPUR, 26 Dis: Tindakan pantas dan proaktif 18 kakitangan Lembaga Tabung Haji (TH) daripada lapan cawangan di seluruh negara berjaya menyelamatkan wang simpanan pendeposit berjumlah RM2.59 juta daripada menjadi sasaran penipuan.
 
-Bantuan diberikan anggota kereta peronda (MPV) Ibu Pejabat Polis Daerah (IPD) Betong ketika menjalankan rondaan Sektor 1 kira-kira jam 12 tengah hari.
+Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama), Dr Zulkifli Hasan berkata, kejayaan itu mendapat pengiktirafan Polis Diraja Malaysia (PDRM) menerusi pemberian sijil penghargaan kepada kakitangan terbabit.
 
-Menurut kenyataan IPD Betong, ketika rondaan, anggota MPV Betong 316 terserempak dengan sebuah kenderaan awam yang dipandu seorang wanita berbangsa Iban sebelum menyedari tayar belakang kenderaan itu kelihatan kurang angin.
+“18 kakitangan TH ini diberikan sijil penghargaan daripada Pengarah Jabatan Siasatan Jenayah Komersial (JSJK) PDRM sebagai pengiktirafan terhadap usaha dan kepekaan mereka melindungi wang simpanan pendeposit.
 
-“Anggota polis kemudian mengarahkan pemandu berkenaan berhenti di bahu jalan untuk pemeriksaan lanjut sebelum mendapati tayar kenderaannya pancit sepenuhnya.
+“Setinggi tahniah dan syabas kepada semua kakitangan TH yang terlibat,” katanya menerusi hantaran di media sosial hari ini.
 
-“Bertindak atas keadaan itu, anggota MPV berkenaan segera membantu menukar tayar pancit kepada tayar gantian, sekali gus membolehkan pemandu meneruskan perjalanan,” kata kenyataan itu.
+Menurut laporan, antara kes penipuan yang berjaya digagalkan ialan melibatkan seorang wanita warga emas di Kuala Terengganu yang hampir kehilangan keseluruhan wang simpanannya berjumlah RM1.19 juta selepas diperdaya individu yang menyamar sebagai pegawai polis.
 
-Pemandu turut dinasihatkan supaya mendapatkan pemeriksaan dan membaiki tayar yang bocor di kedai tayar berhampiran.
+Dalam satu lagi kes di Sungai Petani, kakitangan TH berjaya menyelamatkan wang simpanan seorang wanita warga emas berjumlah RM300,000 selepas mengesan transaksi mencurigakan serta mengambil inisiatif menghubungi ahli keluarga mangsa.
 
-Dalam kejadian sama, anggota polis turut merakamkan penghargaan kepada seorang pengguna jalan raya yang sudi meminjamkan peralatan bagi memudahkan urusan menukar tayar.
-
-Tindakan pantas itu mencerminkan keprihatinan anggota polis dalam membantu masyarakat, selain menunjukkan peranan pasukan keselamatan yang bukan sahaja menjaga keamanan, malah sentiasa bersedia menghulurkan bantuan kepada pengguna jalan raya yang berdepan kesulitan.-TVS
+Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendeposit berjumlah RM790,000 di Bukit Mertajam serta masing-masing RM90,000 di Alor Setar dan Sandakan. – TVS
 
 
 ---
@@ -238,25 +210,45 @@ Orang ramai yang mempunyai maklumat berkaitan diminta menghubungi Pusat Kawalan 
 
 
 ---
-### Kakitangan TH selamatkan RM2.59 juta simpanan pendeposit daripada penipuan
+### Dua mangsa tersepit dalam kemalangan empat kenderaan di Lundu
 
-*2026-12-25 23:52｜Lukman Mohd Amin*
+*2026-12-26 02:18｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KL-TH-SIMPANAN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg?w=1200&ssl=1&quality=75"></div>
 
-KUALA LUMPUR, 26 Dis: Tindakan pantas dan proaktif 18 kakitangan Lembaga Tabung Haji (TH) daripada lapan cawangan di seluruh negara berjaya menyelamatkan wang simpanan pendeposit berjumlah RM2.59 juta daripada menjadi sasaran penipuan.
+LUNDU, 26 Dis: Empat individu cedera dalam kemalangan jalan raya membabitkan empat kenderaan di Jalan Lundu-Sematan, Kampung Titi Akar, malam tadi.
 
-Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama), Dr Zulkifli Hasan berkata, kejayaan itu mendapat pengiktirafan Polis Diraja Malaysia (PDRM) menerusi pemberian sijil penghargaan kepada kakitangan terbabit.
+Dalam kejadian itu, dua mangsa, masing-masing lelaki dan wanita berusia 62 dan 51 tahun, berjaya dikeluarkan oleh orang awam sebelum ketibaan pasukan bomba.
 
-“18 kakitangan TH ini diberikan sijil penghargaan daripada Pengarah Jabatan Siasatan Jenayah Komersial (JSJK) PDRM sebagai pengiktirafan terhadap usaha dan kepekaan mereka melindungi wang simpanan pendeposit.
+Bagaimanapun, dua lagi mangsa berusia 32 dan 28 tahun didapati masih tersepit di dalam sebuah kereta Perodua Bezza.
 
-“Setinggi tahniah dan syabas kepada semua kakitangan TH yang terlibat,” katanya menerusi hantaran di media sosial hari ini.
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.19 malam sebelum sepasukan anggota dari Balai Bomba dan Penyelamat (BBP) Lundu tiba di lokasi enam minit kemudian.
 
-Menurut laporan, antara kes penipuan yang berjaya digagalkan ialan melibatkan seorang wanita warga emas di Kuala Terengganu yang hampir kehilangan keseluruhan wang simpanannya berjumlah RM1.19 juta selepas diperdaya individu yang menyamar sebagai pegawai polis.
+“Anggota bomba menjalankan operasi menyelamat menggunakan peralatan khas bagi mengeluarkan kedua-dua mangsa yang tersepit di bahagian pemandu dan penumpang hadapan.
 
-Dalam satu lagi kes di Sungai Petani, kakitangan TH berjaya menyelamatkan wang simpanan seorang wanita warga emas berjumlah RM300,000 selepas mengesan transaksi mencurigakan serta mengambil inisiatif menghubungi ahli keluarga mangsa.
+“Kesemua empat mangsa kemudian diberikan rawatan awal oleh pasukan perubatan sebelum dihantar ke Hospital Lundu menggunakan ambulans Kementerian Kesihatan Malaysia (KKM) dan Unit Emergency Medical Rescue Services (EMRS) JBPM untuk rawatan lanjut,” kata kenyataan itu.
 
-Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendeposit berjumlah RM790,000 di Bukit Mertajam serta masing-masing RM90,000 di Alor Setar dan Sandakan. – TVS
+Operasi menyelamat melibatkan lima anggota BBP Lundu dengan bantuan sebuah jentera CFRT dan sebuah unit EMRS, selain kerjasama Polis Diraja Malaysia (PDRM) serta KKM.
+
+Pasukan bomba turut menjalankan kerja-kerja pembersihan sisa kemalangan di atas jalan raya bagi memastikan keadaan lokasi selamat.
+
+Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 malam.- TVS
+
+
+---
+### Dua kapal tangki minyak terbakar di Selat Hormuz, utara Pulau Ghanam: IRGC
+
+*2026-12-25 13:45｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/AFP__20260217__97WK48C__v1__HighRes__IranUsConflictIrgcDrills.jpg?w=1200&ssl=1&quality=75"></div>
+
+TEHRAN, 25 Dis: Tentera Laut Kor Pengawal Revolusi Islam (IRGC) memaklumkan pada Jumaat bahawa dua kapal tangki minyak terbakar susulan dua letupan berasingan di perairan timur Selat Hormuz dan utara Pulau Ghanam.
+
+Agensi Berita Republik Islam (IRNA) melaporkan bahawa Tentera Laut IRGC berkata insiden berkenaan berlaku selepas kedua-dua kapal terbabit melanggar periuk api, selain mendedahkan kapal tangki itu terlibat dalam aktiviti penyeludupan minyak menerusi pemindahan dari kapal ke kapal (STS).
+
+Menurut kenyataan itu, seluruh kawasan Selat Hormuz kekal berada di bawah pengawasan perisikan dan kawalan tentera laut berkenaan.
+
+Ia turut memberi amaran kepada pemilik kapal serta syarikat perkapalan bahawa tindakan terhadap sebarang pelanggaran maritim tidak hanya terhad di Selat Hormuz, sambil menegaskan bahawa meninggalkan laluan perairan itu tidak akan melepaskan tanggungjawab pihak yang terlibat. -TVS
 
 
 ---
