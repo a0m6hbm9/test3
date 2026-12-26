@@ -2234,7 +2234,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112540-072b5791676ed5261f6187264f193ed5-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112559-f95128721a87012a62b3d85256b23418-mobile.jpg&q=75"></div><p align="center"><em>2026年11月7日，正式祭典前，賽夏族南、北群族人依約相聚於苗栗縣南庄鄉中港溪畔，舉行'a'iyalaeho:（河邊會談）。依照paSta'ay（矮靈祭）的祭儀規矩，南、北群族人會在祭典前一、兩週舉行會談，共同檢討上次祭典的缺失，並交流此次祭典的籌備進度。（攝影／謝佩穎）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210112619-a3a715c54de5a7a3c62de79b934ee82d-mobile.jpg&q=75"></div>
 
@@ -2390,9 +2390,9 @@ Lisa Murzin的作品《Oak Tree | Human》，源於她與家門前一棵200歲�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112823-ad7f2247e1c2888e5fbf21138cff4fc2-mobile.JPG&q=75"></div><p align="center"><em>Isabelle Gagné《Echoes of a River》作品局部，細菌、真菌與孢子在歷史影像上生長，形成獨特的有機圖像。（攝影／劉千鈺）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111112614-8bcd583366845a4316b6c18fc60edce5-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大藝術家Isabelle Gagné《Echoes of a River》作品局部，河水中的微生物在培養皿中生長，逐漸改變原有的歷史影像。（攝影／鄭宇辰）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111112614-8bcd583366845a4316b6c18fc60edce5-mobile.jpg&q=75"></div><p align="center"><em>加拿大藝術家Isabelle Gagné《Echoes of a River》作品局部，河水中的微生物在培養皿中生長，逐漸改變原有的歷史影像。（攝影／鄭宇辰）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111113055-d93055051dca8446ab58a019167caba8-mobile.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Isabelle Gagné《Echoes of a River》展出現場，透過培養皿、河水樣本與歷史影像，探索河流與記憶之間的關係。（攝影／劉千鈺）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111113055-d93055051dca8446ab58a019167caba8-mobile.JPG&q=75"></div><p align="center"><em>Isabelle Gagné《Echoes of a River》展出現場，透過培養皿、河水樣本與歷史影像，探索河流與記憶之間的關係。（攝影／劉千鈺）</em></p>
 
 加拿大藝術家Isabelle Gagné的作品《Echoes of a River》則將河流作為合作對象，水體是否擁有自身的記憶，又如何讓河流所乘載的記憶於影像中顯現？
 

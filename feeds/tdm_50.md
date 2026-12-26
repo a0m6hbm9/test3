@@ -1,3 +1,17 @@
+### 今晨錄10.2℃  未來數日持續寒冷
+
+*2026-12-26 07:46｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/915fa8e753bd8a338db700818326dff7.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 黃色低溫提示仍然生效，截至今日 (26日) 早上 7時半，大潭山氣象站錄得最低溫 10.2℃。氣象局預測未來數日天氣持續寒冷，天晴及極為乾燥，下週初部分地區氣溫可降至嚴寒水平。
+
+氣象局表示，下週中期冬季季風有所緩和，氣溫將回升，雲量增多及有幾陣微雨，早晚仍然清涼。 (曾雪菲 何嘉敏)
+
+音頻：氣象局氣象高級技術員冼桓明講述天氣
+
+
+---
 ### 黃少澤: 以良政善治賦能澳門高水平安全
 
 *2026-12-26 13:32｜澳廣視 TDM（澳門廣播電視）*
@@ -56,17 +70,15 @@
 
 
 ---
-### 今晨錄10.2℃  未來數日持續寒冷
+### 司警半年阻截33名公檢法電騙潛在被害人
 
-*2026-12-26 07:46｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-26 15:08｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/915fa8e753bd8a338db700818326dff7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/37f16dedc5013b3b15e61510f29ac7ab.jpg?w=800&ssl=1&quality=75"></div>
 
-(澳門電台消息) 黃色低溫提示仍然生效，截至今日 (26日) 早上 7時半，大潭山氣象站錄得最低溫 10.2℃。氣象局預測未來數日天氣持續寒冷，天晴及極為乾燥，下週初部分地區氣溫可降至嚴寒水平。
+(澳門電台消息) 保安司司長辦公室表示，司警今年(2026年) 4月起加強與本澳電訊營運商合作，電訊業界根據司警提供的電話騙案特徵，運用人工智能技術及大數據模型識別風險數據，再由司警根據風險程度採取發放防騙提示短訊、電話回訪及上門排查勸阻等措施，截至 9月累計識別出逾 1.6萬筆風險數據資料，並對中、高風險個案開展逾 2,300次電話回訪勸阻。期內並成功識別出 33名已墮入“公檢法”電話詐騙的潛在被害人，及時挽回逾 783萬元潛在損失。
 
-氣象局表示，下週中期冬季季風有所緩和，氣溫將回升，雲量增多及有幾陣微雨，早晚仍然清涼。 (曾雪菲 何嘉敏)
-
-音頻：氣象局氣象高級技術員冼桓明講述天氣
+保安司司長辦公室回覆議員梁孫旭書面質詢時稱，司警與電訊業界建立通報及快速屏蔽釣魚網站機制，自 2023年 7月推行至今年 9月，已成功處置逾 2,000個釣魚網站。司警將深化與電訊營運商合作，積極推動業界優化大數據預警與聯動勸阻機制。 (陳彩新 梁舒婷)
 
 
 ---
@@ -81,32 +93,6 @@
 交通事務局表示，考慮到奧林匹克游泳館圓形地車流量大，為分流駛經車輛及配合道路條件，於近圓形地增設掉頭車道，供高度不超過 4.3米的車輛使用。而近軍營路段原設有讓先路口，鑑於主幹道車速較快，且駛經路口的車輛以重型客車為主，所以在路口增設可按車流自動調節的交通燈，進一步保障行車安全並平衡主次道路的通行效率。
 
 當局提醒，相關掉頭車道已設有限高門架及提示板，呼籲駕駛者留意現場交通標誌及燈號；局方亦會密切留意新安排實施後的交通情況，適時檢視成效。 (陳彩新 梁舒婷)
-
-
----
-### 北區首個封路夜市下月舉行 冀引人流促消費
-
-*2026-12-26 10:25｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5553ce3c70300570c37853c3592d51f.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/17a22d71292449761f013d6d80de8933.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/756799fce4cdf96a23ac1c458a712bf1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c03d8a351afd1f1cbf86a46b462241d.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cff4e57e418ba62a8c15163f82397226.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69a2deeee9f139577b1e8b44db5846f9.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 北區首個封路夜市將於明年(2027年) 1月 9日至 2月28日的逢週六日在祐漢舉行，設有約 40個攤位，涵蓋美食、零售和遊戲等。
-
-活動範圍包括祐漢新村第二街至騎士馬路之間的一段祐漢新村第六街，附近小食店負責人黃先生稱，社區消費連環賞結束後生意減少，期望夜市能帶動區內人流；蔘茸行負責人梁先生同樣期望藉活動吸引人流帶動生意，店鋪已參與活動提供優惠券。
-
-夜市於逢週六日下午 3時至晚上 9時舉行，街坊李先生稱，週六日區內交通相對工作日較少，能接受活動封路舉行，並認為活動可帶動區內商戶，促進社區發展；高女士稱，區內餐飲店鋪位置分散，其中只有幾間店鋪的人氣較旺，今次活動將店鋪集中，相信在帶動人流的同時，亦能更好惠及不同商戶。
-
-主辦方、北區工商聯會會長黃健中受訪時稱，夜市攤位將優先考慮讓區內商戶參與，其中 6成攤位供區內商戶，其餘 4成供其他區份商戶，夜市每週將設不同主題，涵蓋農曆新年、情人節等，期望用好祐漢靠近關閘的特點，吸引出入境人流帶動區內消費，他又提到，因應活動舉行，政府將“休”遊巴士站點遷至黃金停車場對面，而巴士上亦將設活動宣傳，進一步吸引車上乘客。 (譚偉浩 雷翠雲)
 
 
 ---
@@ -184,15 +170,15 @@ OpenAI發表調查報告，指一個搭載多個AI代理的實驗性內部模型
 
 
 ---
-### 司警半年阻截33名公檢法電騙潛在被害人
+### 韓國啟動核潛艇建造程序
 
-*2026-12-26 15:08｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-26 15:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/37f16dedc5013b3b15e61510f29ac7ab.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e20508002edd81e40e68acc114f3dff.jpg?w=800&ssl=1&quality=75"></div>
 
-(澳門電台消息) 保安司司長辦公室表示，司警今年(2026年) 4月起加強與本澳電訊營運商合作，電訊業界根據司警提供的電話騙案特徵，運用人工智能技術及大數據模型識別風險數據，再由司警根據風險程度採取發放防騙提示短訊、電話回訪及上門排查勸阻等措施，截至 9月累計識別出逾 1.6萬筆風險數據資料，並對中、高風險個案開展逾 2,300次電話回訪勸阻。期內並成功識別出 33名已墮入“公檢法”電話詐騙的潛在被害人，及時挽回逾 783萬元潛在損失。
+(澳門電台消息) 韓國總統李在明宣布，韓國已啟動核動力潛艇建造程序，將通過落實相關預算，著手展開詳細的設計工作。
 
-保安司司長辦公室回覆議員梁孫旭書面質詢時稱，司警與電訊業界建立通報及快速屏蔽釣魚網站機制，自 2023年 7月推行至今年 9月，已成功處置逾 2,000個釣魚網站。司警將深化與電訊營運商合作，積極推動業界優化大數據預警與聯動勸阻機制。 (陳彩新 梁舒婷)
+李在明在社交媒體上稱，韓國可以憑藉自主技術建造核動力潛艇。根據早前韓美兩國元首達成的協議，美方已同意韓國將核材料用於潛艇建造。目前，韓美雙方正就從美國引進潛艇燃料用濃縮鈾的相關程序協商。(黃彩嬋 林智文)
 
 
 ---
@@ -482,6 +468,32 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 
 ---
+### 北區夜市下月舉行 冀引人流促消費
+
+*2026-12-26 10:25｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5553ce3c70300570c37853c3592d51f.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/17a22d71292449761f013d6d80de8933.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/756799fce4cdf96a23ac1c458a712bf1.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c03d8a351afd1f1cbf86a46b462241d.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cff4e57e418ba62a8c15163f82397226.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/69a2deeee9f139577b1e8b44db5846f9.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) “北區悠遊夜市”為北區首個封路夜市，將於明年(2027年) 1月 9日至 2月28日的逢週六日在祐漢舉行，設有約 40個攤位，涵蓋美食、零售和遊戲等。
+
+活動範圍包括祐漢新村第二街至騎士馬路之間的一段祐漢新村第六街，附近小食店負責人黃先生稱，社區消費連環賞結束後生意減少，期望夜市能帶動區內人流；蔘茸行負責人梁先生同樣期望藉活動吸引人流帶動生意，店鋪已參與活動提供優惠券。
+
+夜市於逢週六日下午 3時至晚上 9時舉行，街坊李先生稱，週六日區內交通相對工作日較少，能接受活動封路舉行，並認為活動可帶動區內商戶，促進社區發展；高女士稱，區內餐飲店鋪位置分散，其中只有幾間店鋪的人氣較旺，今次活動將店鋪集中，相信在帶動人流的同時，亦能更好惠及不同商戶。
+
+主辦方、北區工商聯會會長黃健中受訪時稱，夜市攤位將優先考慮讓區內商戶參與，其中 6成攤位供區內商戶，其餘 4成供其他區份商戶，夜市每週將設不同主題，涵蓋農曆新年、情人節等，期望用好祐漢靠近關閘的特點，吸引出入境人流帶動區內消費，他又提到，因應活動舉行，政府將“休”遊巴士站點遷至黃金停車場對面，而巴士上亦將設活動宣傳，進一步吸引車上乘客。 (譚偉浩 雷翠雲)
+
+
+---
 ### 智障院舍資源拉鋸？家長促分級收容
 
 *2026-12-26 10:06｜澳廣視 TDM（澳門廣播電視）*
@@ -656,7 +668,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-26 00:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57ac799438e30622e2d45093251fbb4b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57ac799438e30622e2d45093251fbb4b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，聖誕節 (25日)全日有 13.9萬人次旅客入境，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸通關；出境旅客則有 13.2萬人次。
 
@@ -668,7 +680,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F992af43c6c281a4e4c8b8acf34b20c9b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/992af43c6c281a4e4c8b8acf34b20c9b.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 法國巴黎近郊發生槍擊事件，造成 1人死亡，1人傷勢嚴重，已送院救治。警方稱，槍擊發生在 1個毒品交易點附近，正追查槍手去向。
 
@@ -722,7 +734,7 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 23:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F050d7eb0d52913c035b36afc482c26cf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/050d7eb0d52913c035b36afc482c26cf.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 馬來西亞落實收緊未成年人使用社交平台的限制，宣布由明年元旦日 (2027年1月1日)起，禁止未滿 16歲人士在 4個社交及視頻平台註冊新帳戶。
 
@@ -754,9 +766,9 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 22:44｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f48aaaebcee731d2ed0d2f596418882.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f48aaaebcee731d2ed0d2f596418882.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff3561effaf77e36a7ef46170a02e56a9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f3561effaf77e36a7ef46170a02e56a9.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中緬泰聯合清剿緬甸妙瓦底地區電詐園區行動中，再拘捕 478名犯罪嫌疑人，江西和廣西公安機關近日將他們押解回國。
 
@@ -770,20 +782,10 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 
 *2026-12-25 21:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44414e2cd1bd1a5af371628be43e12cf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44414e2cd1bd1a5af371628be43e12cf.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 中共中央政治局召開民主生活會，中共中央總書記習近平主持會議並發表重要講話。
 
 習近平強調，中央政治局同志要繼續發揮帶頭示範作用，要修好 “心學”強黨性，要守好公心，全心全意為人民服務，自覺保持政治本色，時時處處抵住 “圍獵”同侵蝕。要注重增強戰略思維，領導幹部要胸懷大局、把握全局，要善於登高望遠、審時度勢，提高準確判斷戰略時機，作出戰略決斷的能力。
 
 習近平並指出，明年 (2027年)將召開黨的二十一大，這是黨和國家政治生活中的一件大事。中央政治局的同志要以強烈的政治責任感和歷史使命感，履職盡責、擔當作為，認真做好各項工作，力爭交出高質量的答卷。 (李惠珊 林智文)
-
-
----
-### 至晚上9時13.2萬人次旅客入境
-
-*2026-12-25 21:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F03cc200f7ecc6c692c5ad72a5eb5be3a.jpg&q=75"></div>
-
-(澳門電台消息) 今日 (25日)聖誕節，治安警公布，截至晚上 9時，各口岸共錄得逾 61.7萬人次出入境，旅客佔 24.1萬多人次，當中入境旅客 13.2萬人次，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸來澳，出境旅客則有 10.9萬人次。 (陳嘉信 林智文)

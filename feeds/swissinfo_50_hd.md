@@ -1,3 +1,131 @@
+### 巴西安养院耶诞夜大火 至少14死8伤
+
+*2026-12-26 07:20｜更新：2026-12-26 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597968.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社巴西利亚25日电） 巴西地方政府官员表示，南部一间安养院今天发生火灾，造成至少14人丧生、8人受伤。
+
+圣卡塔里纳州（Santa Catarina）军事消防局表示，在当地时间今天晚间7时24分接获报案，前往波多贝洛市（Porto Belo）处理这起耶诞节发生的大火，目前火势「已获得控制」。
+
+目前尚不清楚罹难者是否都是年长者，但消防局发言人告诉法新社，「可能性很高」。
+
+这座人口接近3万2000人的沿海城镇将哀悼7天，悼念这起「悲剧」。
+
+波多贝洛市政府今天透过声明表示，由于「部分区域仍有风险且处于不安全状态」，消防人员正谨慎进入建筑物内。
+
+声明补充指出，救灾人员将致力于「检查建筑物所有区域，以协助厘清事故经过」。
+
+波多贝洛市所在的圣卡塔里纳州政府表示，正「迅速采取行动，给家属一个交代」。
+
+州政府并将展开「鉴识调查，以厘清起火原因及可能的责任归属」。
+
+
+---
+### 查德军：博科圣地攻击巡逻部队　56名官兵丧生
+
+*2026-12-26 07:20｜更新：2026-12-26 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597996.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社查德恩加米那26日电） 查德军方昨夜表示，博科圣地（Boko Haram）武装分子24日在查德湖（Lake Chad）地区攻击查德军方巡逻部队，造成56名官兵丧生、145人受伤。
+
+军方发言人在国家电视台表示：「我方有56名烈士在战场上阵亡，我们为此哀悼，另有145人受伤，其中3人伤势严重。」
+
+他还说，200名博科圣地武装分子在战斗中身亡。
+
+
+---
+### 印度非法煤矿爆炸酿8死　两周内第2起矿灾
+
+*2026-12-26 07:05｜更新：2026-12-26 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597982.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社新德里26日电） 印度媒体今天报导，印度东北部一座非法煤矿发生爆炸，造成至少8名矿工死亡，这是印度两周来第2起重大矿灾。
+
+这起煤矿爆炸发生于24日，地点位于梅加拉雅邦（Meghalaya）东贾恩提亚县（East Jaintia）一座俗称「鼠洞」的煤矿。这种采矿方式要求矿工钻进狭窄的地下坑道开采煤炭。
+
+此前，西孟加拉邦（West Bengal）一座国营煤矿13日发生爆炸，造成42名工人丧生。
+
+「印度人报」（The Hindu）今天引述警方消息报导，「爆炸造成8人死亡，全都是来自（邻近的）阿萨姆省（Assam）。」
+
+据当地媒体报导，地方官员表示，将全面搜索事故现场，以确认是否还有矿工受困地底。
+
+「鼠洞」采矿因具有危险性，已遭当局禁止，但在印度东北部部分地区仍屡禁不止。当地贫困村民冒着生命危险，在狭窄的人工挖掘坑道中开采煤炭。
+
+矿工通常必须爬行通过坑道，用十字镐从煤层挖取煤炭，作业时往往缺乏安全设备或现代化机具。
+
+今年2月，梅加拉雅邦同一县也曾发生煤矿爆炸，造成33名矿工死亡。
+
+印度今年煤矿矿灾死亡人数可能超过100人，高于2025年的90人及2024年的49人。
+
+
+---
+### 北韩滑雪场启用　金正恩出席、女儿下场滑雪
+
+*2026-12-26 06:50｜更新：2026-12-26 07:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597797.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔26日电） 北韩官媒今天报导，最高领导人金正恩出席位于中朝边境附近一座新滑雪度假村的开幕仪式，他正值青少年的女儿也被拍到在其中一条雪道上滑雪。
+
+北韩近年积极开发旅游景点，试图为饱受制裁重创的经济开辟新的收入来源。
+
+北韩官方《朝中社》（KCNA）报导，这座度假村「具备滑雪文化所需的所有绝佳条件，包括高耸入云、刺激的滑雪道，以及饭店、住宿设施、滑雪服务中心与独具魅力的商业及公共餐饮设施」。
+
+报导指出，金正恩24日出席开幕典礼，并亲自剪下「启用彩带」。
+
+这座度假村位于邻近中国边境的三池渊郡（Samjiyon），也靠近被北韩人视为金正恩父亲金正日出生地的长白山（Mount Paektu,北韩称白头山）。
+
+金正恩与被外界普遍视为接班人的女儿金主爱今年稍早也曾视察该处，当时这名少女滑雪时似乎身穿瑞士品牌的顶级滑雪服。
+
+官媒盛赞这座度假村是金正恩卓越领导力的见证，展现他改善北韩人民生活水准及扩展休闲机会的努力。
+
+《朝中社》公布的照片显示，金主爱身穿看似长版的黑色皮大衣、戴着黑色手套，未戴任何头部护具，在其中一条雪道上滑行。另一张照片则显示，金正恩在官员与金主爱的簇拥下于度假村剪断红彩带，背景则是北韩国旗。
+
+金正恩决定派遣部队与提供武器协助俄罗斯对乌克兰作战，也为他赢得俄罗斯总统普丁的关键支持，帮助北韩减轻因核武与飞弹计画而遭到联合国制裁的冲击。
+
+南韩中央银行今年稍早估计，北韩经济在2025年连续第3年成长超过3%，主要动力正是平壤「扩大与俄罗斯的经济合作」。
+
+金正恩本周稍早表示，平壤已采取「额外措施」强化核武力量，重申北韩保留核武库的决心。这项宣布是在一场关键的执政党会议上所发表，而该会议是金正恩每年底订定政策优先顺序的年度集会。
+
+分析师指出，这座度假村的开幕典礼「是全体会议结束后，首度在神圣的白头山附近召集党中央高层官员的公开活动」还说，这场活动似乎具有宣誓效忠并强化内部团结的意味。
+
+
+---
+### 天气搅局　美大量民众耶诞出游受阻
+
+*2026-12-26 06:35｜更新：2026-12-26 07:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597783.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约25日电） 强劲的冬季风暴席卷美国东半部，带来豪雨、大雪与强阵风，导致本周数千架次航班取消与延误，让美国旅客在耶诞节当天面临严重的交通中断。
+
+这波恶劣天气打乱数百万人出行计画，而今年12月21到27日排定起降的航班超过30万5000架次，原本被预期是美国航空业20年来最繁忙的假期旺季。
+
+根据航班追踪网站FlightAware数据，平安夜当天全美有超过8000架次航班延误、788架次取消；截至当地时间25日上午11时15分，也已累积近1500架次延误及347架次取消。
+
+此外，大停电也打乱数十万家户的过节气氛。根据停电监测网站PowerOutage.us统计，光东北部的缅因州，耶诞节早晨就有约11万7000户无电可用。
+
+中西部一些机场与道路也出现延误与天气相关事故，明尼苏达州巡警通报一起死亡车祸。而在德州东南部，22日深夜一场龙卷风袭卷贾斯珀郡（Jasper County），造成1死。
+
+美国联邦航空总署（FAA）表示，明尼阿波利斯-圣保罗国际机场（Minneapolis-St. Paul International Airport）24日因大雪导致一架客机滑出跑道，造成班机延误，机上的达美航空（Delta）乘客被迫下机疏散，所幸无人受伤。
+
+美国国家气象局（NWS）在25日的报告中说：「2026的耶诞节，美国东西两岸皆面临蠢蠢欲动的天气系统。」
+
+NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪水警报依然生效，并警告一道「强劲冷锋」将使东岸气温骤降。
+
+大雪覆盖包括爱荷华州在内的大平原地区各州；而在纽约州西部邻近5大湖的区域，强烈的「大湖效应」降雪预计25日重创水牛城（Buffalo）及周边地区，局部地区降雪量恐高达51公分）。水牛城机场目前已取消近半数的离站航班。
+
+糟糕的天气预报促使纽泽西州州长夏瑞尔（Mikie Sherrill）23日晚间提前宣布进入紧急状态。尽管当地最恶劣的天气已过，但她仍不敢大意，表示目前已造成当地道路与部分州级公路封闭的洪水灾情，可能还会持续一段时间。纽约市与长岛（Long Island）同样发布洪水警报。
+
+美国运输部长达菲（Sean Duffy）先前表示，美国航空旅运即将迎来20年来最繁忙的假期旺季，仅23日一天就创下排定近5万架次航班纪录。他指出12月21至27日期间，总计排定超过30万5000架次航班。
+
+受风暴影响，美国各家航空公司目前已豁免旅客的改票手续费。
+
+
+---
 ### 芬兰击落疑似俄飞弹　盟邦谴责俄国
 
 *2026-12-26 04:35｜更新：2026-12-26 05:05｜SWI swissinfo.ch*
@@ -312,7 +440,7 @@
 
 *2026-12-25 06:35｜更新：2026-12-25 07:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595549.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595549.jpg%3Fver%3D0843be28&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约24日电） 美国今天在耶诞假期旅运繁忙期间遭遇大型冬季风暴侵袭，强风豪雨及降雪造成纽约等地平安夜航班大乱。
 
@@ -342,7 +470,7 @@
 
 *2026-12-25 06:35｜更新：2026-12-25 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595535.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595535.jpg%3Fver%3Deb754f6e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社古巴25日电） 古巴外交部今天表示，千里达及托巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，千里达及托巴哥成为最新一个与这个共产岛国断交的国家。
 
@@ -354,7 +482,7 @@
 
 *2026-12-25 06:20｜更新：2026-12-25 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595506.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595506.jpg%3Fver%3D6057e461&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿24日电） 美国总统川普今天表示，他不会否决国会通过的一项法案。这项法案将对半导体晶片实施严格的新出口管制，尽管川普对法案可能引发北京报复行动有所顾虑。
 
@@ -374,7 +502,7 @@
 
 *2026-12-25 03:20｜更新：2026-12-25 03:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595400.jpg%3Fver%3D5f3402f3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛罗里达州棕榈滩24日电） 美国总统川普今天说，塞尔维亚炸药工厂爆炸事件原因将在「未来24小时内」厘清。「纽约时报」先前报导，美国情报单位将此事归咎于俄罗斯军事情报局（GRU）。
 
@@ -394,7 +522,7 @@
 
 *2026-12-25 02:50｜更新：2026-12-25 03:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595372.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595372.jpg%3Fver%3Db18d5dcf&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社梵蒂冈24日电） 天主教教宗良十四世（Pope Leo XIV）今天祈求「耶诞和平」传遍全球。与此同时，被尊为耶稣诞生地的伯利恒（Bethlehem）民众也欢庆佳节，期盼在多年战火后迎来更美好的未来。
 
@@ -432,7 +560,7 @@
 
 *2026-12-24 21:50｜更新：2026-12-24 22:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595226.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595226.jpg%3Fver%3D57ab2152&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿24日电） 美国总统川普今天表示，他将在「未来几周内」决定是否对古巴采取军事行动。这番说法显示，川普预期不会在年底前对古巴发动军事干预。
 
@@ -454,7 +582,7 @@
 
 *2026-12-24 13:50｜更新：2026-12-24 14:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593869.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593869.jpg%3Fver%3D68413160&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社墨西哥市23日电） 地方当局表示，墨西哥南部契亚帕斯州（Chiapas）山区今天发生巴士车祸，造成至少11人死亡、8人受伤。
 
@@ -472,7 +600,7 @@
 
 *2026-12-24 13:35｜更新：2026-12-24 14:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593883.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593883.jpg%3Fver%3D4ab95a4b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰与俄罗斯为期两天的耶诞停火已正式生效。乌克兰总统泽伦斯基（Volodymyr Zelenskyy）表示，截至今天下午， 双方停火在多数前线地区大致维持，但仍记录到部分违规情事。 泽伦斯基在社群平台X发文表示：「截至目前，今天开始以来尚未记录到俄方发动飞弹攻击、使用航空炸弹或大规模无人机攻击。前线多数地区维持平静。然而，令人遗憾的是，仍记录到俄方违规行为。」
 
@@ -482,7 +610,7 @@
 
 *2026-12-24 13:20｜更新：2026-12-24 13:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593723.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593723.jpg%3Fver%3D3ebb2d7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京24日电） 针对前日本自卫队军官村田晃大持刀闯入中国驻日本大使馆一案，日本东京地方法院今天判处其1年6个月拘禁刑，缓刑4年并附带保护观察。
 
@@ -502,7 +630,7 @@
 
 *2026-12-24 13:05｜更新：2026-12-24 13:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593709.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593709.jpg%3Fver%3D674c8a50&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅24日电） 乌克兰政府机构表示，在与俄罗斯的交换行动中接收251具推定为军人的遗体，并归还22具给俄方。这是交战双方少数维持合作的领域，俄乌已展开为期2天耶诞停火。
 
@@ -522,7 +650,7 @@
 
 *2026-12-24 12:05｜更新：2026-12-24 12:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593386.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593386.jpg%3Fver%3D1b08f152&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京24日电） 美国国会参众两院近日通过晶片出口管制法案并送交总统川普签署，中国外交部发言人郭嘉昆今天在例行记者会表示，相关法案严重损害中美两国关系。 郭嘉昆指称，「中方已经多次阐明在美国输华芯片问题上的立场，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系」。
 
@@ -536,7 +664,7 @@
 
 *2026-12-24 11:35｜更新：2026-12-24 12:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593200.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593200.jpg%3Fver%3D8931cc9e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德24日电） 地方当局发言人表示，巴基斯坦西北部开柏普赫图瓦省一场葬礼今天发生自杀炸弹攻击，死亡人数增至27人，另外有37人受伤。
 
@@ -589,95 +717,3 @@
 开柏普赫图赫瓦省（Khyber Pakhtunkhwa）政府发言人毕鲁（Simour Bilour）公布的伤亡人数为13死25伤，高于其他官员的说法。
 
 当地紧急应变单位发言人费齐（Bilal Ahmed Faizi）指出，爆炸发生时民众正在进行葬礼祈祷，已造成10人死亡、19人受伤，部分伤者伤势危急。
-
-
----
-### 美国晶片法案对中国与全球贸易有何影响
-
-*2026-12-24 08:05｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
-
-（法新社纽约24日电） 美国国会本周通过法案，严格限制中国取得用于训练尖端人工智慧（AI）系统的美国先进晶片。
-
-这些新措施也限制美国盟友向中国出口晶片制造技术，将如何影响全球贸易与科技业？
-
-美国总统川普（Donald Trump）不排除动用否决权，并警告新法案「很可能引发大规模贸易战，甚至更糟」。
-
-不过，联邦众议院21日无异议通过这项法案，川普若要否决恐怕不容易。国会议员能以2/3多数推翻总统否决。
-
-乔治城大学（Georgetown University）安全与新兴科技中心（Center for Security and Emerging Technology）分析师费尔德盖斯（Jacob Feldgoise）说：「有鉴于国会对法案的支持程度，如果这套法案最后没有签署成为法律，我会很意外。」
-
-中国企业原本就已大多无法直接取得效能最强的美国AI晶片，未来也将无法使用海外的资料中心。
-
-欧洲议会贸易委员会主席、德国籍议员朗吉（Bernd Lange）建议预先准备好因应美国法案的措施。这项法案试图要求盟友也实施类似的出口限制。
-
-朗吉点名「阻断法」（blocking statute），该法禁止欧盟企业和法院遵守特定外国制裁法律；他也提到另一项从未动用、俗称「火箭筒」（bazooka）的工具，用意是吓阻其他国家对欧盟施加地缘政治压力。
-
-
----
-### 闯中国驻日大使馆　自称爱国日本男子获缓刑
-
-*2026-12-24 08:05｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592262.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社东京24日电） 日本一名前自卫队员持刀闯入中国驻日本大使馆，并扬言会有其他爱国者杀害中国外交官，日本法院今天判他有罪，但给予缓刑。
-
-东京地方法院判处村田晃大（Kodai Murata）1年6个月徒刑，但考量他案发时的精神状态等因素，宣告缓刑。
-
-村田晃大今年3月越过大使馆的带刺铁丝网围篱，并对馆内人员说：「日本的爱国者将代替诸神，赐你们一死。」
-
-他接着要求与大使会面，坚称许多日本民众对北京当局对日态度强硬感到「愤慨」。
-
-根据判决书，他还说：「我现在来这里直接谈判，是出于爱国心。」
-
-日本首相高市早苗去年11月暗示，如果台湾遭到攻击，日本可能介入，日中关系此后持续紧张。
-
-
----
-### 美法官暂缓川普政府索马利亚难民遣返计画
-
-*2026-12-24 07:35｜更新：2026-12-24 08:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592129.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿23日电） 美国联邦法官今天暂缓执行川普政府的一项计画，这项计画拟遣返尚未取得美国永久居留权的索马利亚难民。
-
-联邦地区法院法官明俊（Myong Joun，音译）对「索马利亚难民遣返政策」发布行政暂缓令，效期到明年1月8日，让双方有时间提出论点。这项政策将影响4440名索马利亚难民。
-
-明俊表示：「在这段期间，被告及他们的代理人不得实施或执行这项受到挑战的政策。」
-
-美国国务院上周宣布，尚未取得永久居留身分的索马利亚难民可能遭到遣返，因为他们对美国「外交政策造成严重不利后果」。
-
-国务院表示，索马利亚构成「持续的恐怖主义威胁」，索马利亚难民则是「威胁美国公共安全与国家利益的一类外籍人士」。
-
-国土安全部22日表示，尚未取得永久居留权的索马利亚难民必须在明年2月中之前离境，否则将面临遣返。
-
-国土安全部长穆林（Markwayne Mullin）在社群平台X发文说：「具难民身分的索马利亚公民可在2月15日前自行离境，领取3000美元和免费返国机票，否则将面临立即遣返和驱逐。」
-
-这是川普政府打压索马利亚移民社群的最新举措，总统川普经常贬低这个社群。
-
-国土安全部先前已撤销索马利亚人的临时保护身分（TPS）。这项身分可保障持有者免遭遣返，适用对象是因战争、自然灾害或其他特殊情况返回原籍国后可能面临危险的人士。
-
-
----
-### 美军古巴外海演习升高紧张　联合国吁保持冷静
-
-*2026-12-24 07:05｜更新：2026-12-24 07:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591931.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社哈瓦那23日电） 美军在古巴外海展开演习，引发岛上居民恐惧、怀疑与反抗等不同反应。联合国也对双方「言辞升温」的风险表达关切，呼吁和平解决分歧。
-
-美军本周宣布将在古巴东南沿海的关达那摩湾（Guantanamo Bay）海军基地附近举行演习，但未透露演习规模及持续时间等细节。
-
-这项宣布加上有报导指出美国总统川普正考虑对古巴共产党领导阶层采取军事行动，升高外界对这两个冷战时期宿敌可能在耶诞节前后爆发对抗的疑虑。
-
-72岁的罗德里格斯（Francisco Rodriguez）在哈瓦那告诉法新社：「有些人或许不这么认为，但这确实令人担忧，战争就是战争。」
-
-联合国秘书长古特瑞斯（Antonio Guterres）对「言辞升温表达关切」，并敦促双方和平解决分歧、尊重国际法。
-
-川普政府将古巴视为国家安全威胁，川普本人也曾多次公开谈及对古巴采取军事行动及推翻古巴政府的可能性。
-
-美军突袭委内瑞拉首都卡拉卡斯、逮捕总统马杜洛（Nicolas Maduro），使哈瓦那失去重要盟友后，美国对古巴的压力进一步升高。
-
-古巴总统狄亚士－卡奈（Miguel Diaz-Canel）表示，他不希望与美国发生任何军事冲突，但警告，任何人若攻击古巴，都将面临「人间炼狱」。

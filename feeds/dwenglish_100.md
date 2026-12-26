@@ -1,8 +1,38 @@
-### Sheikh Hasina to return to Bangladesh on December 28
+### Fire at retirement home in Brazil leaves several dead
+
+*2026-12-26 08:00*
+
+At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.
+
+標籤：News
+
+
+---
+### Iran: Victims without justice one year after protests
+
+*2026-12-26 07:40*
+
+A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
+
+標籤：World
+
+
+---
+### Ukraine: Russian missiles hit Kyiv as Christmas truce ends
+
+*2026-12-26 07:40*
+
+Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.
+
+標籤：News
+
+
+---
+### Sheikh Hasina plans to return to Bangladesh on December 28
 
 *2026-12-26 07:09*
 
-Sheikh Hasina's Awami League party announced late Friday that the ousted leader was going to attempt to return to Bangladesh on Monday. There has been several similar announcements in recent days too.
+Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
 
 標籤：News
 
@@ -88,16 +118,6 @@ The prospect of Hasina returning to Bangladesh has sparked protests and unrest a
 
 
 ---
-### Iran: Victims without justice one year after protests
-
-*2026-12-25 13:20*
-
-A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
-
-標籤：World
-
-
----
 ### Pope Leo XIV marks Christmas with AI warning, hope for peace
 
 *2026-12-25 12:30*
@@ -175,26 +195,6 @@ Thousands of flights have been delayed or grounded at one of the busiest times o
 The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.
 
 標籤：Germany
-
-
----
-### Meta ordered to stop selling smart glasses in the Netherlands
-
-*2026-12-24 15:06*
-
-A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.
-
-標籤：News
-
-
----
-### India and Pakistan close 2026 with old rows, new accusations
-
-*2026-12-24 12:56*
-
-A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.
-
-標籤：World
 
 
 ---

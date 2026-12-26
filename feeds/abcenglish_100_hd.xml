@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T07:06:29+00:00</updated>
+  <updated>2026-12-26T07:43:34+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106</id>
+    <title>Pope Leo urges world to 'wake up' in Christmas message</title>
+    <updated>2026-12-26T07:43:34+00:00</updated>
+    <author>
+      <name>Rex Siu</name>
+    </author>
+    <content type="html"><![CDATA[<p>Pope Leo laments the "darkness" of the world's wars, urges people to "wake up" to human suffering and sounds the alarm about AI in his Christmas Day addresses.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106"/>
+    <summary>Pope Leo laments the "darkness" of the world's wars, urges people to "wake up" to human suffering and sounds the alarm about AI in his Christmas Day addresses.</summary>
+    <category term="Religion"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Community and Society"/>
+    <published>2026-12-26T07:43:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834</id>
     <title>Boxing Day rain saves Australia from another probing batting exam</title>
@@ -43,9 +59,6 @@
     <id>https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990</id>
     <title>Shehbaz Singh identified as Gunnamatta Beach drowning victim</title>
     <updated>2026-12-26T06:31:02+00:00</updated>
-    <author>
-      <name>Andi Yu</name>
-    </author>
     <content type="html"><![CDATA[<p>An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990"/>
@@ -161,10 +174,10 @@
     <author>
       <name>Jarrod Lucas, Rachel Jennings, Andrew Chounding, and Kirsty Lichtenstein</name>
     </author>
-    <content type="html"><![CDATA[<p>Authorities hail the efforts of fire crews in Western Australia's Great Southern region who saved a small town from a devastating bushfire on Christmas Day.
+    <content type="html"><![CDATA[<p>Authorities hail the efforts of fire crews in Western Australia's Great Southern region, who saved a small town from a devastating bushfire on Christmas Day.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690"/>
-    <summary>Authorities hail the efforts of fire crews in Western Australia's Great Southern region who saved a small town from a devastating bushfire on Christmas Day.</summary>
+    <summary>Authorities hail the efforts of fire crews in Western Australia's Great Southern region, who saved a small town from a devastating bushfire on Christmas Day.</summary>
     <category term="Bushfires"/>
     <published>2026-12-26T02:23:38+00:00</published>
   </entry>
@@ -210,15 +223,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270</id>
-    <title>Live: Tribeca Loyal leads early down the NSW coast</title>
+    <title>Live: Palm Beach XI takes the lead late on day one</title>
     <updated>2026-12-26T00:58:12+00:00</updated>
     <author>
       <name>Andrew McGarry</name>
     </author>
-    <content type="html"><![CDATA[<p>Supermaxi Tribeca Loyal makes the strongest start and leads down the NSW coast in light winds on day one of the 628-nautical-mile Sydney to Hobart race. Follow live.
+    <content type="html"><![CDATA[<p>Supermaxi Tribeca Loyal leads down the NSW coast but Palm Beach XI makes a charge late on day one of the Sydney to Hobart race. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270"/>
-    <summary>Supermaxi Tribeca Loyal makes the strongest start and leads down the NSW coast in light winds on day one of the 628-nautical-mile Sydney to Hobart race. Follow live.</summary>
+    <summary>Supermaxi Tribeca Loyal leads down the NSW coast but Palm Beach XI makes a charge late on day one of the Sydney to Hobart race. Follow live.</summary>
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-26T00:58:12+00:00</published>
@@ -356,19 +369,5 @@
     <category term="Children"/>
     <category term="Human Interest"/>
     <published>2026-12-25T21:15:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736</id>
-    <title>What to know about the three-week closure of Brisbane's Story Bridge</title>
-    <updated>2026-12-25T21:05:11+00:00</updated>
-    <author>
-      <name>Claudia Williams</name>
-    </author>
-    <content type="html"><![CDATA[<p>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736"/>
-    <summary>In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.</summary>
-    <category term="Urban Development and Planning"/>
-    <published>2026-12-25T21:05:11+00:00</published>
   </entry>
 </feed>

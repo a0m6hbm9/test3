@@ -4,7 +4,7 @@
 
 每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/39b9/live/7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39b9%2Flive%2F7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
 
 圖像加註文字， 寶拉·諾加萊斯－阿斯庫蘭茲（Paola Nogales-Ascarrunz）領導了一項研究，確認 Tigrino 為一種獨立的虎貓物種。
 
@@ -16,7 +16,7 @@
 
 但他們萬萬沒想到，差不多十年後，這隻曾經的家庭寵物竟會成為一個全新科學分類的首個成員——蒂爾卡約虎貓（Leopardus tilcayo）——一個超過一個世紀以來首次被發現的現存野生貓科動物新物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9cc2/live/fe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9cc2%2Flive%2Ffe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
 
 圖像加註文字， 蒂格里諾長約45公分，重量僅1.36公斤。
 
@@ -34,7 +34,7 @@
 
 2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/95b5/live/85824f70-fd65-11f1-857b-116d6e26972c.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F95b5%2Flive%2F85824f70-fd65-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
 
 圖像加註文字， 一種鮮豔的紅橘色八放珊瑚，是2026年9月南大西洋馬德普拉塔（Mar del Plata）海底峽谷探勘中發現的57個物種之一。
 
@@ -50,7 +50,7 @@
 
 「物種多樣性是描述一個地區生物多樣性的基本方式，而這些知識亦有助制定海洋保護及保育措施。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db99/live/b5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb99%2Flive%2Fb5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
 
 圖像加註文字， 這種裝甲蟋蟀是在一趟為期三週、前往安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原的科學考察行程中被發現的，牠會捕食其他昆蟲。
 
@@ -64,7 +64,7 @@
 
 泰勒說：「他們非常熟悉當地的動植物，也清楚知道應該會找到哪些物種。他們能夠辨認出不尋常的生物，而且往往一眼就能察覺。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c252/live/fbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc252%2Flive%2Ffbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
 
 圖像加註文字， 泰勒表示，探險往往需要經歷漫長而艱辛的旅程。
 
@@ -78,7 +78,7 @@
 
 泰勒補充，待樣本的基因研究完成後，當中許多標本將會送回安哥拉，供日後科學研究使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8bb/live/e456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8bb%2Flive%2Fe456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
 
 圖像加註文字， 科學家長期以來一直在爭論巴布亞企鵝究竟有多少個物種或亞種。
 
@@ -90,7 +90,7 @@
 
 這是逾一個世紀以來首次發現新的企鵝物種。新命名的物種學名為東南方巴布亞企鵝（Pygoscelis kerguelensis），除了體型和叫聲略有不同，外形幾乎與其他巴布亞企鵝一模一樣。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/503b/live/fe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F503b%2Flive%2Ffe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
 
 圖像加註文字， 加州大學河濱分校的莎拉·施羅德（右）表示，針對昆蟲的研究遠少於哺乳動物。
 
@@ -108,7 +108,7 @@
 
 她向BBC表示：「相比之下，哺乳類動物估計已有95%的物種被辨認出來，約有6,700種；但昆蟲目前只有3%至20%的物種獲得正式描述。我們估計，仍有500萬至3,000萬種昆蟲尚未被科學界發現。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d7c/live/81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d7c%2Flive%2F81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
 
 圖像加註文字， 諾加萊斯－阿斯庫蘭茲希望能在野外發現一隻蒂爾卡約虎貓。
 
@@ -132,7 +132,7 @@
 
 距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3bf/live/0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3bf%2Flive%2F0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp&q=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
 
 圖像加註文字， 劇中三位主角：阿拉貝拉·史坦頓飾演妙麗·格蘭傑、多明尼克·麥克勞克林飾演哈利·波特，以及阿拉斯泰爾·史陶特飾演榮恩·衛斯理。
 
@@ -158,7 +158,7 @@
 
 編劇也為霍格華茲校長鄧不利多（Dumbledore）創作了一條全新的故事線，讓他在劇中嘗試破解一道棘手的難題。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c8d/live/394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c8d%2Flive%2F394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp&q=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
 
 圖像加註文字， 身穿霍格華茲魔法學校制服的《哈利波特》粉絲珍妮弗·佩羅認為，新版電視劇更忠於原著。
 
@@ -178,7 +178,7 @@
 
 她說，她很喜歡劇集中有關妙麗家庭生活的新情節，這些都是原著沒有的內容。電視劇也有更多空間呈現電影版無法容納的細節。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c4d9/live/b6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc4d9%2Flive%2Fb6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp&q=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
 
 圖像加註文字， 12歲的《哈利波特》粉絲安娜斯塔西婭很喜歡新版電視劇，認為新版哈利和妙麗更容易讓人產生共鳴。
 
@@ -206,7 +206,7 @@
 
 「演員們生活在一個不可思議的平行世界。他們在攝影棚裏上學，每天都在霍格華茲的片場度過，」他說，位於英格蘭赫特福德郡的片場實際上是一幢按照霍格華茲的模樣建造、可以在裏面自由走動的建築物。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prhckw.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prhckw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
 
 不過，並非所有人都是《哈利波特》的粉絲。《每日郵報》（Daily Mail）的劇評指出：「對於一般觀眾，尤其是較年輕的觀眾而言，這一切可能有點太多了。」
 
@@ -234,7 +234,7 @@
 
 這名作家近年因在性別認同議題上直言不諱而受到關注。她表示自己是在捍衛女性權利，並否認有關她歧視跨性別者的指控。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d920/live/5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd920%2Flive%2F5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp&q=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
 
 圖像加註文字， 珍妮特·麥提爾飾演的麥教授帶領一眾學生走進霍格華茲的餐廳。這是華納兄弟利維斯登攝影棚內新搭建的場景。
 
@@ -264,7 +264,7 @@
 
 特朗普承認，有關法案「很可能引發大規模貿易戰，甚至帶來更嚴重的後果」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe9b7%2Flive%2F60f9b700-006d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>特朗普身穿藍色西裝、打着紅色領帶，在美國國旗前發表講話。</em></p>
 
 圖像加註文字， 12月24日，美國總統特朗普在佛羅里達州棕櫚灘的海湖莊園發表講話。
 
@@ -298,7 +298,7 @@
 
 他否認有關他執行出口管制不力的指控，但承認晶片「走私的確存在」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c79/live/3c61b680-005a-11f2-a018-bd4753dcd909.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>盧特尼克身穿藍色西裝、打着領帶，在麥克風前一邊發言，一邊做手勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c79%2Flive%2F3c61b680-005a-11f2-a018-bd4753dcd909.jpg.webp&q=75"></div><p align="center"><em>盧特尼克身穿藍色西裝、打着領帶，在麥克風前一邊發言，一邊做手勢。</em></p>
 
 圖像加註文字， 美國商務部長盧特尼克12月17日在國會作證。
 
@@ -358,11 +358,11 @@
 
 另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1821/live/c1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -372,7 +372,7 @@
 
 長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a151/live/40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa151%2Flive%2F40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
 
 圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
 
@@ -386,7 +386,7 @@
 
 不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbfe/live/d29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbfe%2Flive%2Fd29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
 
 圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
 
@@ -412,7 +412,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e45b/live/8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe45b%2Flive%2F8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp&q=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
 
 聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
 
@@ -426,7 +426,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/477b/live/12be7760-002c-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F477b%2Flive%2F12be7760-002c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
 
 圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
 
@@ -546,13 +546,13 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
 值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b766/live/2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>海參崴風光</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb766%2Flive%2F2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>海參崴風光</em></p>
 
 符拉迪沃斯托克位於俄羅斯遠東地區，是俄羅斯太平洋沿岸的重要港口，也是太平洋艦隊司令部所在地。
 
@@ -570,7 +570,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 他表示，中俄邊界問題的處理，始終受到兩國外交關係影響。雙方關係友好時，往往傾向尋求共識，對於難以解決的分歧則可能暫時擱置。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1da7/live/3361d660-0045-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1da7%2Flive%2F3361d660-0045-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
 
 圖像加註文字， 中國小學生身著紅軍服參加海參崴紀念二戰勝利81周年的國際兒童遊行。
 
@@ -812,7 +812,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 至少在這短暫的一刻，蘇梅似乎恢復了和平。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8230/live/3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8230%2Flive%2F3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 標籤：烏克蘭、蘇梅、俄烏戰爭、俄羅斯、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、軍事、防衛戰
 
@@ -834,7 +834,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87bc%2Flive%2F67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
 
 圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -848,7 +848,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
 
 圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
 
@@ -866,7 +866,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 但這次政府施加的壓力巨大，已直接影響市場供需，邢麟舟質疑大規模清退的必要性，並推測整治行動或許與地方財政壓力下的收入考量有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7fa2%2Flive%2Feb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
 
 圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
 
@@ -882,7 +882,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F994f%2Flive%2F26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
 
 圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
 
@@ -898,7 +898,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98f5%2Flive%2F58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
 
 圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
 
@@ -922,7 +922,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海是中國首個將出租車和網約車納入同一法規管理的省市。姚迪預計，類似的措施日後亦會擴展至其他省市。他指出，隨着市場飽和、監管趨嚴，以及自動駕駛技術發展，未來產業容納新進勞工的空間將會越來越小。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba71%2Flive%2Ffc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
 
 圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
 
@@ -946,7 +946,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c80e/live/c8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc80e%2Flive%2Fc8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
 
 圖像來源， Press Association
 
@@ -958,7 +958,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 照片顯示，英王面帶微笑，站在熊熊燃燒的壁爐前，旁邊是一棵掛滿燈飾和金銀絲裝飾的聖誕樹。這裏是海格羅夫宅邸（Highgrove House）的大廳，也是今年聖誕文告的發表地點。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbce3%2Flive%2Fafa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
 
 圖像加註文字， 這張英王在海格羅夫莊園的照片攝於本月較早前，當時正在錄製聖誕節文告。
 
@@ -1016,7 +1016,7 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
 

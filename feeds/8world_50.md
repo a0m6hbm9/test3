@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国新疆维吾尔自治区首府乌鲁木齐出现中东呼吸综合征（MERS）病例，再度引发人们对这种疾病的关注。
 
@@ -50,7 +50,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/border.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fborder.jpg%3Fitok%3DZpZblsRI&q=75"></div>
 
 马国自动通关系统一度瘫痪，大批旅客在关卡排队等候通关。（图：新海峡时报）
 
@@ -90,7 +90,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/woodlands_causeway.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwoodlands_causeway.jpg%3Fitok%3D5rwQK-Fs&q=75"></div>
 
 新柔长堤12月26日中午交通情况。(图：陆路交通管理One Motoring网站)
 
@@ -198,7 +198,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -234,7 +234,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.46.59_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.46.59_pm.jpeg%3Fitok%3Dtryxg4qU&q=75"></div>
 
 年底物品收集站内堆满了各式各样的物品。（图：公众提供）
 
@@ -244,7 +244,7 @@
 
 救世军受询时表示，每年12月至农历新年是捐赠高峰期，收到的捐赠物品数量约为平时的三倍，当中以衣物居多，其次是鞋子、包包、玩具及家居用品。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.50_pm_1.jpeg%3Fitok%3DN9WkZihB&q=75"></div>
 
 救世军位于巴西班让路的物品收集站。（图：公众提供）
 
@@ -258,9 +258,9 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 他指出，以往有不少捐赠物品得交由回收公司处理，但今年收到的大部分物品都适合在二手商店出售，销售收入也随之增加。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.53_pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.53_pm.jpeg%3Fitok%3DFF21fGqb&q=75"></div><p align="center"><em>MINDS培训员阿南与特需学员合照。（图：吕思娴）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_5.45.54_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_5.45.54_pm.jpeg%3Fitok%3DkAQU37Ez&q=75"></div>
 
 目前，MINDS位于女皇镇的区域中心共有15名特需学员轮流在二手商店工作，负责检查和分类捐赠物品，并为物品定价。
 
@@ -292,7 +292,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_6.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_6.png%3Fitok%3DYIgOoSI3&q=75"></div>
 
 日本这个周末预计迎来入冬以来最强的冷空气。（图：日本放送协会NHK）
 
@@ -324,7 +324,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_5.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_5.png%3Fitok%3D__Q7oyVe&q=75"></div>
 
 中国一名45岁女子冒用女儿证件出境。（图：羊城晚报）
 
@@ -358,7 +358,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_hero_image_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_hero_image_0.jpg%3Fitok%3D7TraO-lx&q=75"></div>
 
 骆建佑在社媒上透露自己即将再次当爸。（图：Instagram/lohkeanyew）
 
@@ -370,7 +370,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 这则贴文附上骆建佑与家人在马来西亚槟城欢度圣诞的照片和视频。在其中一段视频中，他与太太和孩子，站在圣诞树前的暗色轮廓，而太太的孕肚已相当明显。骆建佑在贴文中并未透露，二宝的预产期是何时。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/lky_wife.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Flky_wife.jpg%3Fitok%3D32M53P1p&q=75"></div>
 
 骆建佑太太的孕肚已相当明显。（图：Instagram/lohkeanyew）
 
@@ -398,7 +398,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/tpe%20accident%20edited.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Ftpe%2520accident%2520edited.jpg%3Fitok%3DiLImmeml&q=75"></div>
 
 涉事德士的车头严重损毁，有拖车到场处理。（图：TikTok/Desiree Oh）
 
@@ -428,7 +428,7 @@ MINDS培训员阿南观察到，越来越多公众会在捐赠前，主动询问
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_10.36.24_am.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_10.36.24_am.jpeg%3Fitok%3Db6lwfXpJ&q=75"></div>
 
 我国东海岸综合车厂创下吉尼斯世界纪录，成为全球最大的叠层式地铁车厂建筑。（视频截图：Facebook/陆路交通管理局）
 
@@ -682,7 +682,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
 
 印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
 
@@ -712,7 +712,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012_0.png%3Fitok%3DWBDJN1tg&q=75"></div><p align="center"><em>云顶缆车。（图：光明日报）</em></p>
 
 适逢圣诞假期，不少游客前往马来西亚云顶高原度假，导致缆车站人潮拥挤。有游客申诉，排队等候长达三小时仍无法搭上缆车，最终因双脚疲累而放弃。
 
@@ -744,7 +744,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/16/istock-2249443361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F16%2Fistock-2249443361.jpg%3Fitok%3D6kKMcK6j&q=60"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 印度尼西亚苏拉威西地区发生5.5级地震。
 
@@ -1004,7 +1004,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927_4.png?w=800&ssl=1&quality=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_4.png%3Fitok%3Dv5Ipn_v2&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：美联社）</em></p>
 
 罗马天主教教宗良十四世呼吁唤醒世人的良知，并对乌克兰、卡萨和苏丹儿童在战火中所承受的苦难表示痛心。
 
@@ -1170,7 +1170,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/02/22/7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F02%2F22%2F7.jpg%3Fitok%3DgtRFpoZ7&q=75"></div><p align="center"><em>俄罗斯士兵。（图：路透社）</em></p>
 
 俄罗斯总统普京签署总统令，明年将征召28万6000名公民义务参军，比今年增加2万5000人，增幅达一成。
 
@@ -1200,7 +1200,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/Screenshot%202026-12-05%20073012.png?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-05%2520073012.png%3Fitok%3DC2eUiz47&q=75"></div><p align="center"><em>澳大利亚海军。（图：法新社）</em></p>
 
 伊朗将澳大利亚海军列为“恐怖组织”，以报复澳洲将伊朗革命卫队列为“恐怖主义国家赞助者”。
 
@@ -1228,7 +1228,7 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012_0.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012_0.png%3Fitok%3Df2RauIS7&q=75"></div>
 
 俄罗斯和乌克兰首轮停火结束，基辅随即传出爆炸声。（图：法新社）
 
@@ -1298,7 +1298,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012.png%3Fitok%3DBvJEpUD3&q=75"></div>
 
 意大利支付服务集团Nexi。（图：路透社）
 
@@ -1358,7 +1358,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/us.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fus.jpg%3Fitok%3Di1q2qzEC&q=75"></div>
 
 美国网红（右）试图要求优先入座，遭香港餐厅经理拒绝。（图：香港文汇网）
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T07:05:51+00:00</updated>
+  <updated>2026-12-26T07:54:39+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
     <title>Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</title>
-    <updated>2026-12-26T04:59:12+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
+    <updated>2026-12-26T07:32:20+00:00</updated>
+    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.</summary>
-    <published>2026-12-26T04:59:12+00:00</published>
+    <summary>One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.</summary>
+    <published>2026-12-26T07:32:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
@@ -29,16 +29,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo"/>
     <summary>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.</summary>
     <published>2026-12-26T06:07:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
-    <title>Harry Potter fans and critics give their verdicts on new TV show</title>
-    <updated>2026-12-25T17:42:42+00:00</updated>
-    <content type="html"><![CDATA[<p>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6dj1vp210eeo"/>
-    <summary>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.</summary>
-    <published>2026-12-25T17:42:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4ggpd407ljo</id>
@@ -71,14 +61,14 @@
     <published>2026-12-26T03:50:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>
-    <title>UK player wins EuroMillions £44.8m Christmas Day jackpot</title>
-    <updated>2026-12-26T00:07:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
+    <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
+    <title>Harry Potter fans and critics give their verdicts on new TV show</title>
+    <updated>2026-12-25T17:42:42+00:00</updated>
+    <content type="html"><![CDATA[<p>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqvggmdy33ryo"/>
-    <summary>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.</summary>
-    <published>2026-12-26T00:07:34+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6dj1vp210eeo"/>
+    <summary>After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.</summary>
+    <published>2026-12-25T17:42:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
@@ -121,6 +111,26 @@
     <published>2026-12-26T00:00:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqz00rxr929lo</id>
+    <title>Al Jazeera network banned from operating in Pakistan</title>
+    <updated>2026-12-26T07:05:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqz00rxr929lo"/>
+    <summary>The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.</summary>
+    <published>2026-12-26T07:05:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c9m2201g30l7o</id>
+    <title>Technology must never eclipse light of humanity, King says in Christmas broadcast</title>
+    <updated>2026-12-25T15:33:54+00:00</updated>
+    <content type="html"><![CDATA[<p>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c9m2201g30l7o"/>
+    <summary>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.</summary>
+    <published>2026-12-25T15:33:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmy5530nvexxo</id>
     <title>At least 14 elderly killed in retirement home fire in southern Brazil</title>
     <updated>2026-12-26T05:23:39+00:00</updated>
@@ -141,14 +151,14 @@
     <published>2026-12-26T04:52:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqz00rxr929lo</id>
-    <title>Al Jazeera network banned from operating in Pakistan</title>
-    <updated>2026-12-26T07:05:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
+    <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>
+    <title>UK player wins EuroMillions £44.8m Christmas Day jackpot</title>
+    <updated>2026-12-26T00:07:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqz00rxr929lo"/>
-    <summary>The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.</summary>
-    <published>2026-12-26T07:05:51+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqvggmdy33ryo"/>
+    <summary>The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.</summary>
+    <published>2026-12-26T00:07:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
@@ -161,16 +171,6 @@
     <published>2026-12-25T21:15:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o</id>
-    <title>Strictly Come Dancing crowns its Christmas champions</title>
-    <updated>2026-12-25T18:38:38+00:00</updated>
-    <content type="html"><![CDATA[<p>The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o"/>
-    <summary>The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.</summary>
-    <published>2026-12-25T18:38:38+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3rrr5gdreveo</id>
     <title>German voice actors fear being dubbed out of existence by AI</title>
     <updated>2026-12-26T00:15:05+00:00</updated>
@@ -179,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c3rrr5gdreveo"/>
     <summary>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.</summary>
     <published>2026-12-26T00:15:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c5zjjde47nwno</id>
-    <title>Watch: Rare pygmy hippo born at Virginia zoo days before Christmas</title>
-    <updated>2026-12-25T19:25:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c5zjjde47nwno"/>
-    <summary>Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.</summary>
-    <published>2026-12-25T19:25:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0740mk59ydo</id>
@@ -221,6 +211,16 @@
     <published>2026-12-19T07:19:50+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwnvvjrd4zn7o</id>
+    <title>Scottish dad goes viral for New York subway La Bamba performance</title>
+    <updated>2026-12-24T11:32:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwnvvjrd4zn7o"/>
+    <summary>Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment.</summary>
+    <published>2026-12-24T11:32:55+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
     <title>Download now</title>
     <updated>2025-04-30T14:04:28+00:00</updated>
@@ -241,6 +241,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no</id>
+    <title>The reasons behind Liverpool's curious running stats</title>
+    <updated>2026-12-26T06:25:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no"/>
+    <summary>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?</summary>
+    <published>2026-12-26T06:25:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo</id>
     <title>66 goals in 10 games - the most remarkable day in English football history?</title>
     <updated>2026-12-25T12:02:24+00:00</updated>
@@ -251,14 +261,14 @@
     <published>2026-12-25T12:02:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no</id>
-    <title>The reasons behind Liverpool's curious running stats</title>
-    <updated>2026-12-26T06:25:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
+    <id>https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo</id>
+    <title>From caravans to Las Vegas - Palmowski's road to F1 Academy glory</title>
+    <updated>2026-12-26T07:54:39+00:00</updated>
+    <content type="html"><![CDATA[<p>After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no"/>
-    <summary>Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?</summary>
-    <published>2026-12-26T06:25:23+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo"/>
+    <summary>After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.</summary>
+    <published>2026-12-26T07:54:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
@@ -279,15 +289,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cm7448219y40o"/>
     <summary>Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.</summary>
     <published>2026-12-26T06:27:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo</id>
-    <title>Tribe out of tour after Christmas Eve eye surgery</title>
-    <updated>2026-12-25T09:43:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo"/>
-    <summary>Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.</summary>
-    <published>2026-12-25T09:43:10+00:00</published>
   </entry>
 </feed>

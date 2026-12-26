@@ -1,3 +1,13 @@
+### Pope Leo urges world to 'wake up' in Christmas message
+
+*2026-12-26 07:43｜Rex Siu*
+
+Pope Leo laments the "darkness" of the world's wars, urges people to "wake up" to human suffering and sounds the alarm about AI in his Christmas Day addresses.
+
+標籤：Religion、Unrest, Conflict and War、Community and Society
+
+
+---
 ### Boxing Day rain saves Australia from another probing batting exam
 
 *2026-12-26 07:06｜Dean Bilton*
@@ -20,7 +30,7 @@ Opinions are divided over a line-ball call that goes New Zealand's way and a pit
 ---
 ### Shehbaz Singh identified as Gunnamatta Beach drowning victim
 
-*2026-12-26 06:31｜Andi Yu*
+*2026-12-26 06:31*
 
 An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.
 
@@ -102,7 +112,7 @@ Sign language and pet first aid are just some of the skills required by people l
 
 *2026-12-26 02:23｜Jarrod Lucas, Rachel Jennings, Andrew Chounding, and Kirsty Lichtenstein*
 
-Authorities hail the efforts of fire crews in Western Australia's Great Southern region who saved a small town from a devastating bushfire on Christmas Day.
+Authorities hail the efforts of fire crews in Western Australia's Great Southern region, who saved a small town from a devastating bushfire on Christmas Day.
 
 標籤：Bushfires
 
@@ -138,11 +148,11 @@ A 39-year-old man who allegedly struck a police officer with his car in Alice Sp
 
 
 ---
-### Live: Tribeca Loyal leads early down the NSW coast
+### Live: Palm Beach XI takes the lead late on day one
 
 *2026-12-26 00:58｜Andrew McGarry*
 
-Supermaxi Tribeca Loyal makes the strongest start and leads down the NSW coast in light winds on day one of the 628-nautical-mile Sydney to Hobart race. Follow live.
+Supermaxi Tribeca Loyal leads down the NSW coast but Palm Beach XI makes a charge late on day one of the Sydney to Hobart race. Follow live.
 
 標籤：Sailing、Sport
 
@@ -235,13 +245,3 @@ More than 1,000 emergency service volunteers have been out in the community sinc
 The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.
 
 標籤：Babies、Children、Human Interest
-
-
----
-### What to know about the three-week closure of Brisbane's Story Bridge
-
-*2026-12-25 21:05｜Claudia Williams*
-
-In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternative bus routes in place.
-
-標籤：Urban Development and Planning

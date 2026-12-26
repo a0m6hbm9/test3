@@ -1,8 +1,34 @@
+### 砂盟挺团结政府至国会解散
+
+*2026-12-26 07:26｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KUCHING-ZAIMZHARFAN-ABANGJOHARI-01.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋26日讯）砂政党联盟（GPS）将继续支持由首相拿督斯里安华领导的团结政府，直至国会解散。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，这项立场是基于维护国家政治与经济稳定的考量，尤其是在全球经济面临不确定性的情况下。
+
+“首先，我要澄清，砂盟支持并拥护由首相拿督斯里安华领导的政府。其次，我们必须维护目前的政治与经济稳定，因为我国正面对不稳定的经济局势。因此，国家政府的稳定必须摆在首位。”
+
+阿邦佐哈里今日在古晋圣多玛教堂出席圣诞节开放门户活动后，向媒体发表上述谈话。
+
+阿邦佐哈里表示，除了维持对团结政府的支持直至国会解散，砂盟也将遵从国家元首的谕令，确保国家持续和平，并依据联邦宪法所规定的民主制度运作。
+
+针对国阵主席拿督斯里阿末扎希有意与他会面一事，身兼砂盟主席的阿邦佐哈里表示，截至目前，他尚未收到任何正式会面请求。
+
+不过，他强调，自己始终持开放态度，欢迎任何会面。
+
+“目前没有收到任何正式的会面请求。虽然我也听闻有传言指他想与我会面，但我们的大门始终敞开。不过，最重要的还是国家稳定。”
+
+另一方面，针对砂拉越新内阁的阵容，包括是否可能任命委任14名正部长一事，阿邦佐哈里促请各方耐心等待，相关名单预计将于明日公布。
+
+
+---
 ### 希腊流感冠病住院人数激增 医疗系统承压
 
 *2026-12-26 04:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2023/04/PIXX-20230419-ENVATO-COVID-SWABTEST.jpg?w=1200&ssl=1&quality=75"></div>
 
 （希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
 
@@ -95,32 +121,6 @@
 巫统主席拿督斯里阿末扎希也宣布辞去副首相职务，另有7名来自巫统的部长及5名副部长一并辞职。
 
 随着政局出现变化，包括巫统及反对党在内的多方，纷纷促请解散国会。
-
-
----
-### PC IMAGE圣诞大促销 笔电最高折扣1500令吉
-
-*2026-12-25 08:14｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
-
-（古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
-
-PC IMAGE高级销售执行员郑嘉钜表示，这次的优惠比往年更多，凡购买任何型号的笔记型电脑，还可获得价值高达100令吉的购物礼券。
-
-“这次我们推出更多优惠，尤其是笔记型电脑，最高减价1500令吉。同时还会赠送购物礼券，凡购买任何型号的笔记型电脑，都可获得价值高达100令吉的PC IMAGE购物礼券，可用来购买店内任何商品。”
-
-他说，这项促销活动也开放给学生参与，包括有意通过砂基金局提供的援助，添购学习所需电子设备的学生。
-
-他补充，除了笔记型电脑，多款科技产品及配件，包括连接线、音箱、耳机、滑鼠及键盘等，也享有高达80%的折扣。
-
-“此外，我们也推出幸运轮盘活动，凡消费超过200令吉，就有机会转动幸运轮盘一次，赢取购物礼券及精美礼品；消费超过800令吉，还可参与掷骰子游戏，赢取购物礼券，或以超低优惠价加购商品。”
-
-郑嘉钜今日在古晋青统大厦的PC IMAGE分行，配合WOW BIG SALE大促销活动受访时，这么表示。
-
-这项促销活动从12月25号起至2027年1月3号，在全国所有参与活动的PC IMAGE分行同步举行，包括沙巴及西马。
-
-PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞节的12月举行。
 
 
 ---
@@ -222,13 +222,39 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 
 
 ---
+### PC IMAGE圣诞大促销 笔电最高折扣1500令吉
+
+*2026-12-25 08:14｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
+
+（古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
+
+PC IMAGE高级销售执行员郑嘉钜表示，这次的优惠比往年更多，凡购买任何型号的笔记型电脑，还可获得价值高达100令吉的购物礼券。
+
+“这次我们推出更多优惠，尤其是笔记型电脑，最高减价1500令吉。同时还会赠送购物礼券，凡购买任何型号的笔记型电脑，都可获得价值高达100令吉的PC IMAGE购物礼券，可用来购买店内任何商品。”
+
+他说，这项促销活动也开放给学生参与，包括有意通过砂基金局提供的援助，添购学习所需电子设备的学生。
+
+他补充，除了笔记型电脑，多款科技产品及配件，包括连接线、音箱、耳机、滑鼠及键盘等，也享有高达80%的折扣。
+
+“此外，我们也推出幸运轮盘活动，凡消费超过200令吉，就有机会转动幸运轮盘一次，赢取购物礼券及精美礼品；消费超过800令吉，还可参与掷骰子游戏，赢取购物礼券，或以超低优惠价加购商品。”
+
+郑嘉钜今日在古晋青统大厦的PC IMAGE分行，配合WOW BIG SALE大促销活动受访时，这么表示。
+
+这项促销活动从12月25号起至2027年1月3号，在全国所有参与活动的PC IMAGE分行同步举行，包括沙巴及西马。
+
+PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞节的12月举行。
+
+
+---
 ### 误信积分兑换骗局 女子损失1.7万
 
 *2026-12-25 07:35｜Wee Sing Chia*
 
 一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
@@ -250,7 +276,7 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 
 *2026-12-25 03:46｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
 
@@ -274,7 +300,7 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 
 *2026-12-25 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T175358.059.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
 
@@ -290,7 +316,7 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 
 *2026-12-24 18:30｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/11/IMG_7010.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
 
@@ -338,7 +364,7 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 
 民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
 
 
 ---
@@ -430,13 +456,13 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 
 此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg&q=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg&q=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg&q=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
 
 
 ---
@@ -444,7 +470,7 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 
 *2026-12-24 10:36｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
 
@@ -459,37 +485,3 @@ Peletakan jawatan membabitkan tujuh menteri dan lima timbalan menteri itu susula
 与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
 
 他强调，科技进步必须与思想成熟同步发展。
-
-
----
-### 碳山观音堂珍藏古老符咒 木雕刻印板见证文化传承
-
-*2026-12-24 10:34｜Jeeridyne*
-
-（古晋24日讯）坐落于古晋高原路的碳山观音堂，珍藏着一对难得一见的古老木雕符咒刻印板。这对具有传统宗教文化特色的文物，不仅承载着早年民间信仰的历史记忆，也见证了传统文化传承。
-
-碳山观音堂以观音娘娘为主神，亦被善信尊称为“碳山娘娘”。尽管目前并无明确文献记载该庙的始建年代，但据估计已有百年历史，而庙内珍藏的这对木雕符咒刻印板，相信也有相当悠久历史。
-
-碳山观音堂署理主席方文祥在展示这对木雕符咒刻印板并接受访问时指出，有关刻印板相信是早年用于在符纸上印制符咒的工具，以确保印制出来的符号准确无误，供善信使用。
-
-他表示，由于年代久远，后期接管庙务的理事及执事人员，已无法确定这对符咒刻印板的实际用途，究竟是用于印制供善信随身佩戴的平安符，还是张贴于门上的护宅符。
-
-因此，庙方并未继续使用，而是将其作为具有传统宗教文化价值的文物妥善珍藏。
-
-方文祥指出，将符咒雕刻于木板，再印制于符纸上的方式，与中国古代的雕版印刷技术有相似之处。早在隋唐时期，中国已有雕版印刷技术，而这种传统印制方式也体现了古人智慧。
-
-对于符咒文化演变，方文祥表示，根据一些传统文化说法，早期符咒主要以卦象和特定符号呈现，后来随着文字发展，逐渐融入文字元素，形成流传至今的符咒文化。
-
-对《易经》及道家文化颇有研究的方文祥，也援引《淮南子·本经训》中“昔者苍颉作书，而天雨粟，鬼夜哭”的记载，分享有关仓颉造字的古老传说。
-
-他指出，在部分民间信仰与神话传说中，仓颉被视为文字的创造者，也被赋予与道教文字文化相关象征意义。不过，这些说法多源于古代神话与民间传说，其实际历史背景仍有待考证。
-
-另一方面，碳山观音堂早年只是一座建筑简朴的小庙，直至本世纪初，才由理事会在原址进行重建，并采用盐木结构，打造成为一座富有传统建筑特色的庙宇。
-
-古色古香的建筑风格，配合庙内“紫竹林中观自在”对联，更彰显出浓厚宗教文化底蕴与庄严祥和氛围。
-
-庙内至今仍供奉着据称已有百年历史的观音娘娘神像及其他神明神像，深受善信敬仰，也吸引不少游客专程前来参观、进香祈福。
-
-历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>

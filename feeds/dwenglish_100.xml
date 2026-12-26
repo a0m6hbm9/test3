@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T07:09:00+00:00</updated>
+  <updated>2026-12-26T08:00:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -11,13 +11,46 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
   <entry>
-    <id>https://www.dw.com/en/sheikh-hasina-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sheikh Hasina to return to Bangladesh on December 28</title>
-    <updated>2026-12-26T07:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Sheikh Hasina's Awami League party announced late Friday that the ousted leader was going to attempt to return to Bangladesh on Monday. There has been several similar announcements in recent days too.
+    <id>https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf</id>
+    <title>Fire at retirement home in Brazil leaves several dead</title>
+    <updated>2026-12-26T08:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.
 </p>]]></content>
-    <link href="https://www.dw.com/en/sheikh-hasina-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Sheikh Hasina's Awami League party announced late Friday that the ousted leader was going to attempt to return to Bangladesh on Monday. There has been several similar announcements in recent days too.</summary>
+    <link href="https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf"/>
+    <summary>At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.</summary>
+    <category term="News"/>
+    <published>2026-12-26T08:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf</id>
+    <title>Iran: Victims without justice one year after protests</title>
+    <updated>2026-12-26T07:40:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
+</p>]]></content>
+    <link href="https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.</summary>
+    <category term="World"/>
+    <published>2026-12-26T07:40:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine: Russian missiles hit Kyiv as Christmas truce ends</title>
+    <updated>2026-12-26T07:40:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-26T07:40:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf</id>
+    <title>Sheikh Hasina plans to return to Bangladesh on December 28</title>
+    <updated>2026-12-26T07:09:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
+</p>]]></content>
+    <link href="https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.</summary>
     <category term="News"/>
     <published>2026-12-26T07:09:00+00:00</published>
   </entry>
@@ -110,17 +143,6 @@
     <published>2026-12-25T13:34:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf</id>
-    <title>Iran: Victims without justice one year after protests</title>
-    <updated>2026-12-25T13:20:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
-</p>]]></content>
-    <link href="https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.</summary>
-    <category term="World"/>
-    <published>2026-12-25T13:20:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf</id>
     <title>Pope Leo XIV marks Christmas with AI warning, hope for peace</title>
     <updated>2026-12-25T12:30:00+00:00</updated>
@@ -207,28 +229,6 @@
     <summary>The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.</summary>
     <category term="Germany"/>
     <published>2026-12-24T16:05:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf</id>
-    <title>Meta ordered to stop selling smart glasses in the Netherlands</title>
-    <updated>2026-12-24T15:06:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.
-</p>]]></content>
-    <link href="https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.</summary>
-    <category term="News"/>
-    <published>2026-12-24T15:06:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf</id>
-    <title>India and Pakistan close 2026 with old rows, new accusations</title>
-    <updated>2026-12-24T12:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.</summary>
-    <category term="World"/>
-    <published>2026-12-24T12:56:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf</id>

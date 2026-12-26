@@ -1,8 +1,8 @@
 ### Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor
 
-*2026-12-26 04:59*
+*2026-12-26 07:32*
 
-At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
+One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.
 
 
 ---
@@ -11,14 +11,6 @@ At least 11 people were reported injured, and water supply cut to the entire eas
 *2026-12-26 06:07*
 
 Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
-
-
----
-### Harry Potter fans and critics give their verdicts on new TV show
-
-*2026-12-25 17:42*
-
-After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 
 
 ---
@@ -46,11 +38,11 @@ At least 17 people have been killed in Esmeraldas province following landslides 
 
 
 ---
-### UK player wins EuroMillions £44.8m Christmas Day jackpot
+### Harry Potter fans and critics give their verdicts on new TV show
 
-*2026-12-26 00:07*
+*2026-12-25 17:42*
 
-The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
+After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 
 
 ---
@@ -86,6 +78,22 @@ Alice Goodridge's career is built around swimming in cold water but things chang
 
 
 ---
+### Al Jazeera network banned from operating in Pakistan
+
+*2026-12-26 07:05*
+
+The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
+
+
+---
+### Technology must never eclipse light of humanity, King says in Christmas broadcast
+
+*2026-12-25 15:33*
+
+This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+
+
+---
 ### At least 14 elderly killed in retirement home fire in southern Brazil
 
 *2026-12-26 05:23*
@@ -102,11 +110,11 @@ Many of the papers on Boxing Day lead with the King's Christmas message and his 
 
 
 ---
-### Al Jazeera network banned from operating in Pakistan
+### UK player wins EuroMillions £44.8m Christmas Day jackpot
 
-*2026-12-26 07:05*
+*2026-12-26 00:07*
 
-The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.
+The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.
 
 
 ---
@@ -118,27 +126,11 @@ The northeast has been hardest hit, and more than 2,700 flights have been delaye
 
 
 ---
-### Strictly Come Dancing crowns its Christmas champions
-
-*2026-12-25 18:38*
-
-The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
-
-
----
 ### German voice actors fear being dubbed out of existence by AI
 
 *2026-12-26 00:15*
 
 Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
-
-
----
-### Watch: Rare pygmy hippo born at Virginia zoo days before Christmas
-
-*2026-12-25 19:25*
-
-Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
 
 
 ---
@@ -166,6 +158,14 @@ The four-year-old Siberian cat, from Nottingham, is feline fine after scooping t
 
 
 ---
+### Scottish dad goes viral for New York subway La Bamba performance
+
+*2026-12-24 11:32*
+
+Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment.
+
+
+---
 ### Download now
 
 *2025-04-30 14:04*
@@ -182,6 +182,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### The reasons behind Liverpool's curious running stats
+
+*2026-12-26 06:25*
+
+Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
+
+
+---
 ### 66 goals in 10 games - the most remarkable day in English football history?
 
 *2026-12-25 12:02*
@@ -190,11 +198,11 @@ If you're on social media at this time of year, it's almost impossible to avoid 
 
 
 ---
-### The reasons behind Liverpool's curious running stats
+### From caravans to Las Vegas - Palmowski's road to F1 Academy glory
 
-*2026-12-26 06:25*
+*2026-12-26 07:54*
 
-Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?
+After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.
 
 
 ---
@@ -211,11 +219,3 @@ How exactly do you photograph cars racing at 200mph? Why is getting drenched som
 *2026-12-26 06:27*
 
 Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.
-
-
----
-### Tribe out of tour after Christmas Eve eye surgery
-
-*2026-12-25 09:43*
-
-Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.
