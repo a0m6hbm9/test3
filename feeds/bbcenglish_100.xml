@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T16:57:16+00:00</updated>
+  <updated>2026-12-26T17:46:02+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -42,12 +42,12 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
-    <title>Russia resumes strikes across Ukraine after ceasefire ends</title>
+    <title>Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire</title>
     <updated>2026-12-26T13:05:14+00:00</updated>
-    <content type="html"><![CDATA[<p>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+    <content type="html"><![CDATA[<p>His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</summary>
+    <summary>His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</summary>
     <published>2026-12-26T13:05:14+00:00</published>
   </entry>
   <entry>
@@ -152,13 +152,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
-    <title>Heavy rain and strong winds to disrupt Boxing Day plans</title>
-    <updated>2026-12-26T16:14:45+00:00</updated>
-    <content type="html"><![CDATA[<p>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
+    <title>Heavy rain and strong winds sweep in on Boxing Day</title>
+    <updated>2026-12-26T17:46:02+00:00</updated>
+    <content type="html"><![CDATA[<p>After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"/>
-    <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains</summary>
-    <published>2026-12-26T16:14:45+00:00</published>
+    <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.</summary>
+    <published>2026-12-26T17:46:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T16:36:00+00:00</updated>
+  <updated>2026-12-26T17:20:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf</id>
+    <title>Two women killed in Riyadh as Yemen fighting escalates</title>
+    <updated>2026-12-26T17:20:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.
+</p>]]></content>
+    <link href="https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"/>
+    <summary>In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.</summary>
+    <category term="News"/>
+    <published>2026-12-26T17:20:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine: Zelenskyy warns of large Russian strikes before New Year</title>
+    <updated>2026-12-26T17:10:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The Ukrainian president warned that "massive" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The Ukrainian president warned that "massive" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-26T17:10:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf</id>
     <title>Mada Masr case in Egypt puts independent journalism on trial</title>
@@ -132,17 +154,6 @@
     <published>2026-12-26T08:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine: Russian missiles hit Kyiv as Christmas truce ends</title>
-    <updated>2026-12-26T07:40:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.</summary>
-    <category term="News"/>
-    <published>2026-12-26T07:40:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf</id>
     <title>Iran: Victims without justice one year after protests</title>
     <updated>2026-12-26T07:40:00+00:00</updated>
@@ -218,17 +229,6 @@
     <summary>Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?</summary>
     <category term="World"/>
     <published>2026-12-25T18:28:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf</id>
-    <title>Finland downed suspected Russian cruise missile, Stubb says</title>
-    <updated>2026-12-25T13:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a "serious and exceptional" breach of airspace.
-</p>]]></content>
-    <link href="https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a "serious and exceptional" breach of airspace.</summary>
-    <category term="News"/>
-    <published>2026-12-25T13:45:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf</id>

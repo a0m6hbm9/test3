@@ -218,7 +218,7 @@
 
 美軍其他動向也引發猜測。據《國會山報》（The Hill）報導，五角大樓將在未來幾周向關塔那摩灣海軍基地增派數百名海軍陸戰隊員參加訓練。防務網站和航班追蹤者稱，聖誕節以來有近20架美軍加油機飛往或準備飛往佛羅里達州。美方沒有說明原因，也沒有證實這與古巴有關。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76815500_605.jpg&q=75"></div><p align="center"><em>圖為2026年4月16日，迪亞斯-卡內爾（圖中）在哈瓦那出席古巴革命社會主義性質宣佈65周年紀念活動。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76815500_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年4月16日，迪亞斯-卡內爾（圖中）在哈瓦那出席古巴革命社會主義性質宣佈65周年紀念活動。</em></p>
 
 上周五（12月18日），川普曾預測古巴將發生「非常戲劇性、非常積極的事情」。古巴國家主席迪亞斯-卡內爾（Miguel Diaz-Canel）隨後警告，任何軍隊若進攻古巴，都將面對「人間地獄」。 圖片來源： Ramon Espinosa/AP Photo/dpa/picture alliance
 

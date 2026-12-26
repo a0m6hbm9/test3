@@ -1,3 +1,23 @@
+### Two women killed in Riyadh as Yemen fighting escalates
+
+*2026-12-26 17:20*
+
+In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.
+
+標籤：News
+
+
+---
+### Ukraine: Zelenskyy warns of large Russian strikes before New Year
+
+*2026-12-26 17:10*
+
+The Ukrainian president warned that "massive" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.
+
+標籤：News
+
+
+---
 ### Mada Masr case in Egypt puts independent journalism on trial
 
 *2026-12-26 16:36*
@@ -108,16 +128,6 @@ At least 14 people were killed and several others were injured in a fire at a re
 
 
 ---
-### Ukraine: Russian missiles hit Kyiv as Christmas truce ends
-
-*2026-12-26 07:40*
-
-Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.
-
-標籤：News
-
-
----
 ### Iran: Victims without justice one year after protests
 
 *2026-12-26 07:40*
@@ -185,16 +195,6 @@ As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to 
 Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?
 
 標籤：World
-
-
----
-### Finland downed suspected Russian cruise missile, Stubb says
-
-*2026-12-25 13:45*
-
-Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a "serious and exceptional" breach of airspace.
-
-標籤：News
 
 
 ---

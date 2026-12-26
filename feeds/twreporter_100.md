@@ -1022,7 +1022,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 韓國1980年的光州民主化運動，讓光州雙年展長期以來與歷史與社會議題產生連結，但2026年的策展並未從政治控訴或創傷出發，而是將「改變」的宏大敘事，拉回微觀分子、肉身感受與「呼吸」一般的日常。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215213449-0dc72b924affdc45afb4029d0318c925-mobile.jpg&q=75"></div><p align="center"><em>Goldin+Senneby，〈松脂池〉（Resin Pond），2026年。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 

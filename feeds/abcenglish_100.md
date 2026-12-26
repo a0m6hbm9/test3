@@ -1,3 +1,23 @@
+### Eight of the best podcasts to listen to this summer
+
+*2026-12-26 17:30｜Nicola Heath, Hannah Reich, Ruby Ritchie, Katherine Smyrk, and Hannah Story*
+
+Our favourite podcasts of the year include a dive into a composer's relationship with AI, the story of a couple's strange surrogacy plot, and an upbeat book club.
+
+標籤：Media、Entertainment、Radio、Popular Culture、Arts, Culture and Entertainment
+
+
+---
+### Advice from a 'letter midwife' on writing life's five essential letters
+
+*2026-12-26 17:30｜Lucy Sweeney*
+
+We're more digitally connected than ever, so the idea of sitting down with paper and pen can feel almost archaic. But for dedicated letter writers, there are some occasions that call for connection that goes deeper than a text.
+
+標籤：Family and Relationships、History、Community and Society、Human Interest、Hobbies、Media
+
+
+---
 ### Congo's deadliest Ebola outbreak surpasses 7,000 deaths
 
 *2026-12-26 12:09*
@@ -225,23 +245,3 @@ The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine
 A Perth trail running group fears it could be "decimated" over concerns its activity is having an impact on threatened bushland in the city's southern suburbs.
 
 標籤：Running、Environmental Impacts、Conservation、Plants
-
-
----
-### Relatives urge rethink of famous WA shipwreck after 150 years
-
-*2026-12-26 00:03｜Georgia Loney*
-
-Descendants of Samuel Isaacs, who entered the surf alongside 16-year-old Grace Bussell to save survivors of the SS Georgette, say the story needs to be re-examined.
-
-標籤：19th Century、Marine Incidents、Human Interest
-
-
----
-### NFL player says family receiving death threats after 'dirty' Christmas act
-
-*2026-12-26 00:00*
-
-Green Bay Packers linebacker Zaire Franklin says his family is receiving death threats following a play the Chicago Bears viewed as dirty.
-
-標籤：American Football、Sport

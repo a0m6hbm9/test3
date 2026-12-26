@@ -22,11 +22,11 @@ The King's Christmas message remained a focal point of the day and was watched b
 
 
 ---
-### Russia resumes strikes across Ukraine after ceasefire ends
+### Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
 
 *2026-12-26 13:05*
 
-One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 
 
 ---
@@ -110,11 +110,11 @@ England are held up by the grit of South Africa captain Temba Bavuma on a fluctu
 
 
 ---
-### Heavy rain and strong winds to disrupt Boxing Day plans
+### Heavy rain and strong winds sweep in on Boxing Day
 
-*2026-12-26 16:14*
+*2026-12-26 17:46*
 
-After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
+After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.
 
 
 ---
