@@ -1,3 +1,43 @@
+### Officer dies after suffering medical episode during chase
+
+*2026-12-26 23:04*
+
+A police officer died at the scene after pursuing a 20-year-old man at Beaudesert, south of Brisbane on Boxing Day.
+
+標籤：Police
+
+
+---
+### My fiancé's plane vanished when I was pregnant. I never stopped loving him
+
+*2026-12-26 23:00*
+
+Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her life.
+
+標籤：Relationships
+
+
+---
+### Boxing Day break-ins leave two Canberra schools extensively damaged
+
+*2026-12-26 22:45｜Penny Travers*
+
+ACT police say two schools in Canberra's south have been broken into and extensively damaged by vandals.
+
+標籤：Vandalism
+
+
+---
+### Live: Smith off to fast start as Australia looks to rebuild on day two
+
+*2026-12-26 22:42｜Chris De Silva and Henry Hanson*
+
+Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
 ### A poetry workshop changed a lifetime of self-perception for Daniel J Townsend
 
 *2026-12-26 22:13｜Clancy Balen*
@@ -205,43 +245,3 @@ Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I d
 For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.
 
 標籤：Music、Music Playlist、Pop Music、Indie Music、Indigenous Music、Guitar Music、Country Music、Arts, Culture and Entertainment
-
-
----
-### Eight of the best podcasts to listen to this summer
-
-*2026-12-26 17:30｜Nicola Heath, Hannah Reich, Ruby Ritchie, Katherine Smyrk, and Hannah Story*
-
-Our favourite podcasts of the year include a dive into a composer's relationship with AI, the story of a couple's strange surrogacy plot, and an upbeat book club.
-
-標籤：Media、Entertainment、Radio、Popular Culture、Arts, Culture and Entertainment
-
-
----
-### Advice from a 'letter midwife' on writing life's five essential letters
-
-*2026-12-26 17:30｜Lucy Sweeney*
-
-We're more digitally connected than ever, so the idea of sitting down with paper and pen can feel almost archaic. But for dedicated letter writers, there are some occasions that call for connection that goes deeper than a text.
-
-標籤：Family and Relationships、History、Community and Society、Human Interest、Hobbies、Media
-
-
----
-### Congo's deadliest Ebola outbreak surpasses 7,000 deaths
-
-*2026-12-26 12:09*
-
-The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.
-
-標籤：Ebola
-
-
----
-### Fielder taken in ambulance after 'nasty' BBL collision
-
-*2026-12-26 11:22｜Tom Wildie*
-
-Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.
-
-標籤：Cricket

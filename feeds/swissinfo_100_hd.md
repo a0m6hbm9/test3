@@ -1,3 +1,53 @@
+### 法新社分析：美军调动关键军机至古巴附近
+
+*2026-12-26 22:35｜更新：2026-12-26 23:16｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600171.jpg%3Fver%3D56793088&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿/迈阿密26日电） 法新社今天检视航班资料发现，过去24小时内，美军已从全国各地调动近20架空中加油机，至距古巴仅咫尺之遥的佛罗里达州。
+
+在媒体报导白宫与五角大厦正拟定可能采取行动的计画之际，外界日益揣测美国可能发动推翻古巴共产党政府的行动。
+
+美军南方司令部（Southern Command）发言人不愿说明这些军机重新部署的原因。
+
+这19架降落于佛州坦帕（Tampa）麦克迪空军基地（Macdill Air Force Base）及杰克森维尔市（Jacksonville）军民两用希赛尔机场（Cecil Airport）的军机，包括KC-135同温层加油机（KC-135 Stratotanker）和KC-46A加油机。
+
+
+---
+### 泽伦斯基警告：俄军跨年前恐发动大规模攻击
+
+*2026-12-26 22:05｜更新：2026-12-26 23:15｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600157.jpg%3Fver%3Dd58cdc11&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅26日电） 乌克兰总统泽伦斯基今天指出，耶诞节停火结束后，俄罗斯「几乎立刻」以飞弹与无人机猛轰乌克兰，导致基辅数以千计民众在低温中无暖气可用；他并警告俄方可能在跨年前发动「大规模」攻击。
+
+泽伦斯基（Volodymyr Zelenskyy）表示，俄罗斯发射了11枚弹道飞弹及数十架无人机，导致基辅至少3000栋公寓大楼断暖；根据乌克兰当局，全国至少3人丧生。
+
+泽伦斯基说，乌克兰情报单位已「取得明确情报」，显示「跨年前几天可能会有大规模空袭」，呼吁乌克兰民众保持警戒。
+
+俄罗斯方面则证实恢复攻势。俄国国防部在社群媒体表示：「随着停火到期，俄罗斯武装部队正继续执行特别军事行动。」
+
+
+---
+### 青年运动飞弹遭拦截　残骸坠沙乌地首都酿2死
+
+*2026-12-26 22:05｜更新：2026-12-26 22:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600114.jpg%3Fver%3Dbe460147&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社利雅德26日电） 沙乌地阿拉伯当局表示，叶门叛军「青年运动」发射的一枚飞弹遭拦截后，其坠落残骸今天在沙国首都利雅德造成2名妇女丧生、24人受伤。同时，获伊朗支持的青年运动也通报沙国对叶门发动致命空袭。
+
+沙乌地民防单位透过声明指出：「这起事件造成2名妇女死亡，其中1人为埃及籍，另1人为叙利亚籍，另有24人受伤，其中包括8名沙乌地公民。」
+
+声明也通报有「财产损失」，但未说明残骸坠落在利雅德（Riyadh）何处。
+
+自10月青年运动（Houthi）袭击利雅德国际机场，造成14人丧生以来，这是沙乌地首都再度发生致命攻击事件。
+
+埃及外交部谴责这起针对利雅德的攻击，并表示全力声援沙乌地阿拉伯。
+
+
+---
 ### 日本遭大雪侵袭航空交通大乱 超过200航班取消
 
 *2026-12-26 14:20｜更新：2026-12-26 14:36｜SWI swissinfo.ch*

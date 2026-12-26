@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-27T06:20:00+08:00</updated>
+  <updated>2026-12-27T06:55:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,10 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882959-20261227.htm</id>
+    <title>天文台截至上午6時30分錄得9度　入冬以來最低紀錄</title>
+    <updated>2026-12-27T06:55:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882959_1_20261227065910.jpg&q=75"/>
+</p>
+<p>本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。（天文台網頁圖片）
+</p>
+<p>天文台表示，截至上午6時30分，錄得最低氣溫9度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。天文台預料，星期一早上輻射冷卻較明顯，天氣仍然寒冷。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882959-20261227.htm"/>
+    <summary>天文台表示，截至上午6時30分，錄得最低氣溫9度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點...</summary>
+    <published>2026-12-27T06:55:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882958-20261227.htm</id>
     <title>截至上午5時30分天文台錄得最低9.4度　入冬以來最低紀錄</title>
-    <updated>2026-12-27T06:20:00+08:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882958_1_20261227062330.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882958_1_20261227062330.jpg&q=75"/>
 </p>
 <p>天文台說，強烈冬季季候風正影響廣東沿岸。（港台圖片）
 </p>
@@ -27,8 +41,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882957-20261227.htm</id>
     <title>天文台料今早市區最低氣溫於9度左右　高地氣溫接近冰點</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882957_1_20261227054946.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882957_1_20261227054946.jpg&q=75"/>
 </p>
 <p>天文台提醒市民關顧長者及慢性病患者。（港台圖片）
 </p>
@@ -41,8 +55,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882956-20261227.htm</id>
     <title>英超侯城主場1:1逼和利物浦</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882956_1_20261227062239.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882956_1_20261227062239.jpg&q=75"/>
 </p>
 <p align="center"><em>艾根射入為侯城扳平的一球。（路透社）</em>
 </p>
@@ -55,8 +69,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882955-20261227.htm</id>
     <title>哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882955_1_20261227054822.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882955_1_20261227054822.jpg&q=75"/>
 </p>
 <p>以色列指今次打擊的哈馬斯人員，策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。（路透社資料圖片）
 </p>
@@ -69,8 +83,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882954-20261227.htm</id>
     <title>佛羅里達州有住宅發生懷疑兇殺案　4人死亡</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882954_1_20261227054113.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882954_1_20261227054113.jpg&q=75"/>
 </p>
 <p>美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。
 </p>]]></content>
@@ -81,8 +95,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882953-20261227.htm</id>
     <title>強烈季候風信號取消</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882953_1_20261227053929.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882953_1_20261227053929.jpg&q=75"/>
 </p>
 <p align="center"><em>天文台取消強烈季候風信號。（港台圖片）</em>
 </p>
@@ -95,8 +109,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882952-20261227.htm</id>
     <title>美當局據報要求往邁阿密地區及周邊機場國際航班沿指定航線飛行</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882952_1_20261227032854.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882952_1_20261227032854.jpg&q=75"/>
 </p>
 <p>聯邦航空局據報要求飛往邁阿密地區及周邊4座機場的國際航班，沿指定航線飛行。（法新社資料圖片）
 </p>
@@ -109,8 +123,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882951-20261227.htm</id>
     <title>英超新特蘭淨勝愛華頓兩球　白禮頓4:0大破富咸</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882951_1_20261227023228.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882951_1_20261227023228.jpg&q=75"/>
 </p>
 <p align="center"><em>新特蘭球員慶祝入球。（路透社）</em>
 </p>
@@ -123,10 +137,10 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882950-20261227.htm</id>
     <title>王楚欽助山東魏橋隊晉級中國乒超男團決賽</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
     <content type="html"><![CDATA[<p>昨晚在廣州舉行的中國乒乓球俱樂部超級聯賽總決賽男團四強賽，山東魏橋·向尚運動隊擊敗對手，晉級決賽後會在今日與上海地產集團隊爭奪本賽季乒超男團冠軍。 幫助山東魏橋晉級的王楚欽表示，希望明年展現一個充滿動力及嶄新的自己。 王楚欽說...
 </p>
-<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882950_1_20261227022938.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882950_1_20261227022938.jpg&q=75"/>
 </p>
 <p align="center"><em>王楚欽在比賽中慶祝得分。（新華社）</em>
 </p>
@@ -139,8 +153,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882949-20261227.htm</id>
     <title>尼日利亞再發生人踩人最少20死　涉及聖誕食品發放活動</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882949_1_20261227022754.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882949_1_20261227022754.jpg&q=75"/>
 </p>
 <p>當地執法人員在場協助一名感到不適的女子。（路透社）
 </p>
@@ -153,8 +167,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882948-20261227.htm</id>
     <title>天文台料今早市區最低氣溫在9度左右　高地氣溫近冰點</title>
-    <updated>2026-12-26T22:39:44.228548+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882948_1_20261227032457.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-26T23:06:22.887832+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882948_1_20261227032457.jpg&q=75"/>
 </p>
 <p align="center"><em>天文台提醒市民注意保暖。（港台圖片）</em>
 </p>
@@ -1341,19 +1355,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882828-20261225.htm"/>
     <summary>韓國海關一個旅客網上申報系統，懷疑遭受網絡攻擊，可能導致86萬名旅客的個人資料，包括姓名、出生日期、護照號碼前三位數字等外洩。 韓國關稅廳說，星期二發現系統有異常情況，懷疑黑客利用人工智能技術攻擊網上申報系統，已即時採取緊急安全措施予以阻止...</summary>
     <published>2026-12-25T14:39:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882827-20261225.htm</id>
-    <title>阿根廷新增一宗漢坦病毒感染病例</title>
-    <updated>2026-12-25T14:36:51.418967+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882827_1_20261225142100.jpg&q=75"/>
-</p>
-<p align="center"><em>阿根廷新增一宗漢坦病毒感染病例</em>
-</p>
-<p>阿根廷通報新增一宗漢坦病毒感染病例。 內烏肯省衛生部門表示，患者是一名年輕男子，本月19日出現發燒、呼吸困難、嘔吐、腹瀉和肌肉痛等病徵，22日入院，由於患者病情惡化，其後轉到省首府內烏肯市一間醫院繼續接受治療。 衛生部門正在調查患者的密切接觸者，目前有3人正在居家隔離，目前未有證據顯示患者與今年較早時「洪迪厄斯號」郵輪爆發的漢坦病毒疫情存在關連。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882827-20261225.htm"/>
-    <summary>阿根廷通報新增一宗漢坦病毒感染病例。 內烏肯省衛生部門表示，患者是一名年輕男子，本月19日出現發燒、呼吸困難、嘔吐、腹瀉和肌肉痛等病徵，22日入院，由於患者病情惡化，其後轉到省首府內烏肯市一間醫院繼續接受治療。 衛生部門正在調查患者的密切接...</summary>
-    <published>2026-12-25T14:21:00+08:00</published>
   </entry>
 </feed>

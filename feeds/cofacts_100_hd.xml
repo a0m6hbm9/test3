@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-26T14:26:53.126000+00:00</updated>
+  <updated>2026-12-26T22:39:32.799000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3589guvilay67</id>
+    <title>https://health.tvbs.com.tw/sleep/sleep-lifestyle/368338?utm_medium=health_fb_cmt…</title>
+    <updated>2026-12-26T22:39:32.799000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://health.tvbs.com.tw/sleep/sleep-lifestyle/368338?utm_medium=health_fb_cmttext&utm_campaign=20261226_insomnia_ip&fbclid=IwdGRzaAWcokxjbGNrBZyhxmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMx
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3589guvilay67"/>
+    <summary><![CDATA[https://health.tvbs.com.tw/sleep/sleep-lifestyle/368338?utm_medium=health_fb_cmttext&utm_campaign=20261226_insomnia_ip&fbclid=IwdGRzaAWcokxjbGNrBZyhxmV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMx]]></summary>
+    <published>2026-12-26T22:39:32.799000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/v55vw3lbj0p4</id>
     <title>親愛的你也可以多和我說說你的心裡話，不要把我當外人哦，這樣我們才能靠的更近，說說這些年吃過的苦和心酸，很多事情雖然我們自己能夠承受，但說出來還是會舒服很多，情緒…</title>
@@ -1502,41 +1515,5 @@
     <link href="https://cofacts.tw/article/dxd208e66hxk"/>
     <summary>親愛的 Apple 用戶您好：</summary>
     <published>2026-12-25T07:06:26.607000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/Ojr7q6IBEY7yIwhphBQR</id>
-    <title>[09:01:00.00]啟動 BOOST 智算雲 終端程式</title>
-    <updated>2026-12-25T06:55:17.004000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>[09:01:06.230] 開始監測今日可操控拉抬個股
-</p>
-<p>09:01:19.436 偵測到的股票是 2316 楠梓電 偵測到馬上進場拉抬
-</p>
-<p>09:01 REMIND 系統監測: 雲端系統監測
-</p>
-<p>交易代號
-</p>
-<p>2316.TW 楠梓電
-</p>
-<p>成交量 : 隱蔽進場(平均成交量:
-</p>
-<p>訊號: 可以入場進行系統性拉升 (09:01 以 146.00 進場)
-</p>
-<p>動態分析: 系統將持續監控並自動調整策略,確保進場點精準有效。
-</p>
-<p>[09:02:24.000] 雲端數據庫上傳中,顯示上傳進度 10%
-</p>
-<p>09:01 REMIND 系統監測: 運算系統監測
-</p>
-<p>2316.TW 定位價格: 146.00 TWD
-</p>
-<p>系統判斷:資金流入強烈,符合進場拉抬條件
-</p>]]></content>
-    <link href="https://cofacts.tw/article/Ojr7q6IBEY7yIwhphBQR"/>
-    <summary>[09:01:00.00]啟動 BOOST 智算雲 終端程式</summary>
-    <published>2026-12-25T06:55:17.004000+00:00</published>
   </entry>
 </feed>

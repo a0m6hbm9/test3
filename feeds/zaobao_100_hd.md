@@ -702,6 +702,38 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 亲内坦亚胡示威酿冲突纵火 至少13警员受伤
+
+*2026-12-27 06:59｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd631c639e79008af10a333465aec7ef1ee672a3506761f532990a8d34586e133%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>应以色列前总理内坦亚胡号召，数千名示威者12月26日聚集在特拉维夫抗议新政府，期间一名右翼活动人士挥舞国旗，人群随后冲破警戒线，封锁主干道。 （法新社）</em></p>
+
+特拉维夫街头星期六（12月26日）再爆激烈警民冲突，数千名亲以色列前总理内坦亚胡的示威者在集会后冲破警戒线，封锁主干道，并在路面纵火、施放信号弹及燃放鞭炮。
+
+警方部署逾2000名警力维持秩序，暴乱分子冲破警戒线造成至少13名警员受伤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4bdf364665a89f791fb72fce95cdbeb5096b5a3a0167952ac9394d67fcebd89&q=75"></div><p align="center"><em>暴乱分子冲破警戒线并与警员发生冲突，警方通报造成至少13名警员受伤。（路透社）</em></p>
+
+内坦亚胡当晚通过视频向集会人群喊话，宣称抗议将持续至新政府倒台，并指责执政联盟受阿拉伯政党控制、支持左翼“深层政府”打压抗议，斥之为“民主最大的敌人”。
+
+不过，他同时呼吁和平示威，称“绝不允许你们摧毁我们唯一的国家”，并要求民众不要对警察或任何人动手，也不要高喊“阿拉伯人去死”。
+
+总理艾森科特则连日强硬回击。他星期五已批评，一边空洞呼吁停火，一边散布仇恨言论或纵容暴乱毫无意义。星期六他又在X平台发文，要求政治领袖在合法抗议与煽动仇恨之间划清界限。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc&q=75"></div><p align="center"><em>以媒：美方和以军不支持 内坦亚胡袭伊计划告吹</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
+
+据报道，这波演变为暴力的亲内坦亚胡抗议始于两周前的特拉维夫集会，此后零星抗议不断，期间屡现堵路及针对疑似阿拉伯裔驾驶者的袭击事件。
+
+局势升温促使高层紧急应对。艾森科特已宣布星期天（27日）召开国家安全委员会特别会议，讨论社会暴力与仇恨煽动问题。公共安全部长戈兰办公室也声明，戈兰将与艾森科特举行紧急会议，应对全国暴力升级及私刑企图。
+
+艾森科特星期六还透露，本周末已有数名以色列人因威胁民选官员及策划暗杀被捕，强调这是对社会稳定的“直接、紧迫威胁”。
+
+標籤：以色列、警民冲突、内坦亚胡
+
+
+---
 ### 国际特稿：核威慑加剧 全球安全护栏渐失
 
 *2026-12-27 05:00｜蔡添成*
@@ -993,36 +1025,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 不过，三池渊旅游项目的盈利前景很大程度上取决于中国客源。若斥巨资兴建的旅游设施无法吸引足够外国游客，反而可能加重朝鲜的经济负担。朝中首脑12月初的会谈能否推动两国人员往来及边境进一步开放，将成为影响该项目成败的关键。
 
 標籤：朝鲜、金正恩、金珠爱
-
-
----
-### 因矿场遇袭报道 巴基斯坦关闭半岛电视台当地业务
-
-*2026-12-26 20:34｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F679c1064e4f8102b3190497fa1fa6433a33293914966cb5c2a8a17620d2183da%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为12月21日，一名记者在伊斯兰堡通过电视观看巴基斯坦军方发言人有关雷科迪克矿场袭击的简报会。 （法新社档案照片）</em></p>
-
-由于中东半岛电视台（Al Jazeera）对12月4日雷科迪克（Reko Diq）铜金矿项目遇袭事件的报道， 巴基斯坦 当局已关闭这家卡塔尔媒体在当地的业务。
-
-根据路透社星期六（12月26日）看到的一份12月24日发出的政令，巴基斯坦政府称，半岛电视台未能满足监管要求，因此吊销半岛电视台在巴基斯坦的运营许可。
-
-巴基斯坦新闻部长塔拉尔（Attaullah Tarar）说：“半岛电视台在报道雷科迪克恐怖袭击事件时，将恐怖分子描绘成‘战士’和‘分离主义分子’，这种做法应受严厉谴责，令人无法接受。”
-
-这场袭击造成三名外国人和五名巴基斯坦人死亡，分离主义组织“俾路支解放阵线”（Baloch Liberation Front）宣称对此次袭击负责。
-
-半岛电视台针对巴基斯坦当局的制裁发表声明，谴责这个决定是“破坏新闻自由和新闻独立性的严重升级”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c&q=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7a8056237ec4e680cc86ca5d78c204fbb3d9cd9143a677b7e8c7816d15e24d&q=75"></div><p align="center"><em>阿富汗报复空袭巴基斯坦情报设施 称24人死伤</em></p>
-
-电视台也表示，自12月5日以来，旗下英语电视广播以及在巴基斯坦访问网站的服务就已受到干扰。
-
-巴基斯坦政府针对半岛电视台采取行动之际，外界正担忧外国媒体在当地运营面临越来越多的限制。在无国界记者组织（Reporters Without Borders）发布的2026年新闻自由指数中，巴基斯坦在180个国家中排名第153位，属于“非常严峻”类别。
-
-12月4日针对巴里克矿业矿场项目的袭击，使巴基斯坦由军方主导、旨在吸引国际投资进入俾路支省采矿和矿产行业的努力造成重大挫折。俾路支省位于巴基斯坦西南部，当地贫困且数十年来一直存在叛乱活动。
-
-標籤：巴基斯坦、媒体、新闻自由、袭击
 
 
 ---
@@ -3042,6 +3044,36 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
+### 因矿场遇袭报道 巴基斯坦关闭半岛电视台当地业务
+
+*2026-12-26 20:34｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F679c1064e4f8102b3190497fa1fa6433a33293914966cb5c2a8a17620d2183da%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为12月21日，一名记者在伊斯兰堡通过电视观看巴基斯坦军方发言人有关雷科迪克矿场袭击的简报会。 （法新社档案照片）</em></p>
+
+由于中东半岛电视台（Al Jazeera）对12月4日雷科迪克（Reko Diq）铜金矿项目遇袭事件的报道， 巴基斯坦 当局已关闭这家卡塔尔媒体在当地的业务。
+
+根据路透社星期六（12月26日）看到的一份12月24日发出的政令，巴基斯坦政府称，半岛电视台未能满足监管要求，因此吊销半岛电视台在巴基斯坦的运营许可。
+
+巴基斯坦新闻部长塔拉尔（Attaullah Tarar）说：“半岛电视台在报道雷科迪克恐怖袭击事件时，将恐怖分子描绘成‘战士’和‘分离主义分子’，这种做法应受严厉谴责，令人无法接受。”
+
+这场袭击造成三名外国人和五名巴基斯坦人死亡，分离主义组织“俾路支解放阵线”（Baloch Liberation Front）宣称对此次袭击负责。
+
+半岛电视台针对巴基斯坦当局的制裁发表声明，谴责这个决定是“破坏新闻自由和新闻独立性的严重升级”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c&q=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff7a8056237ec4e680cc86ca5d78c204fbb3d9cd9143a677b7e8c7816d15e24d&q=75"></div><p align="center"><em>阿富汗报复空袭巴基斯坦情报设施 称24人死伤</em></p>
+
+电视台也表示，自12月5日以来，旗下英语电视广播以及在巴基斯坦访问网站的服务就已受到干扰。
+
+巴基斯坦政府针对半岛电视台采取行动之际，外界正担忧外国媒体在当地运营面临越来越多的限制。在无国界记者组织（Reporters Without Borders）发布的2026年新闻自由指数中，巴基斯坦在180个国家中排名第153位，属于“非常严峻”类别。
+
+12月4日针对巴里克矿业矿场项目的袭击，使巴基斯坦由军方主导、旨在吸引国际投资进入俾路支省采矿和矿产行业的努力造成重大挫折。俾路支省位于巴基斯坦西南部，当地贫困且数十年来一直存在叛乱活动。
+
+標籤：巴基斯坦、媒体、新闻自由、袭击
+
+
+---
 ### 全球圣诞假期天气两极化 日美暴风雪 以色列巴西现异常高温
 
 *2026-12-26 20:26｜联合早报*
@@ -3379,33 +3411,3 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 乍得曾于2024年突然终止与法国的军事伙伴关系，但近期重启了军事合作，法国军队本月初还参加了在乍得举行的军事演习。
 
 標籤：非洲、圣战、袭击
-
-
----
-### 李在明：韩国已开始核潜艇建造工作
-
-*2026-12-26 14:25｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d2c0bbda619633aaec4cd2620f3644e0587dc8a3026d47dfc716332cf0b755e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国总统李在明说，韩美双方目前正在就从美国引进潜艇燃料用浓缩铀的相关程序展开磋商。图为李在明（左）12月18日在佛罗里达州海湖庄园与美国总统特朗普会晤。 （路透社）</em></p>
-
-韩国总统 李在明 说， 韩国 已经启动核潜艇建造工作，正在落实相关资金，并着手进行详细设计。
-
-李在明星期六（12月26日）在社媒平台X上宣布这一消息。
-
-他表明，根据韩国与美国领导人去年10月达成的协议，韩方潜艇已获准使用核材料。“然而，由于潜艇所需的浓缩铀必须从美国获取，我们目前正在就核燃料进口程序展开磋商。”
-
-首尔今年早些时候宣布，计划在本土建造首艘核动力潜艇，并于2030年代中期下水。韩国希望借此加强对邻国朝鲜的威慑能力。
-
-핵추진잠수함은 우리 독자기술로 건조할 수 있고 이미 건조절차를 시작했습니다. 이제 그 절차의 일부로 예산을 확보해 상세설계에 착수하는 것입니다. 잠수함 연료용 핵물질 이용 제한은 한미 양국간 양자합의에 따른 것인데 2025. 10. 한미 정상간 경주합의에 따라 핵물질 잠수함 사용은… https://t.co/NQbKusEt4W
-
-韩国是美国在亚太地区的关键盟友之一，并设有美军基地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb5063e962ed6025a1a9aca80f5dc3822cc679cae5ae1804fe632975fe87d1519&q=75"></div><p align="center"><em>李在明星期五会特朗普 料聚焦核潜艇与对美投资</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13e2a654b37c3298a79d27c76957e18220f455a37b535a4813018db8199ee13e&q=75"></div><p align="center"><em>日本修订安保三文件 提高军费强化反击与无人机战力</em></p>
-
-不过，李在明强调：“在国防上依赖别国，无异于将国家存亡托付于人。因此，实现自主国防是一个国家生存的最低要求。”
-
-他指出，正如美国所要求的那样，韩国必须承担起自我防卫的责任，“事实上，韩国也完全有能力做到”。
-
-標籤：李在明、韩国、核潜艇

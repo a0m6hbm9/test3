@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-27T00:17:00+00:00</updated>
+  <updated>2026-12-27T06:57:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -212,6 +212,24 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275345"/>
     <published>2026-12-21T15:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276974</id>
+    <title>尼日利亞慈善活動再現人踩人釀20死</title>
+    <updated>2026-12-27T06:57:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c74dad3ae438e65473300e05a8bf018.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 尼日利亞再出現人踩人事故，至今 20人死亡。
+</p>
+<p>事發於尼日利亞東北部包奇州，政府官員稱，原計劃週六 (26日)聖誕節翌日舉行慈善活動派發食品，吸引大量人群聚集，部分人強行衝破大門闖入州長官邸，推擠下造成 20名婦女喪生。
+</p>
+<p>而在事發前 1天聖誕節，尼日利亞南部亦發生領取物資引起的人踩人事故，導致 19人死亡。總統蒂努布表示，對 2宗事故造成傷亡感到痛惜。 (曾雪菲  何嘉敏)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276974"/>
+    <published>2026-12-27T06:57:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276971</id>
@@ -1010,29 +1028,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1276800"/>
     <published>2026-12-26T13:28:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276689</id>
-    <title>芬蘭指早前被擊落飛行物或是俄國導彈</title>
-    <updated>2026-12-26T13:27:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>芬蘭表示，早前在領空被擊落的飛行物極可能是一枚俄羅斯巡航導彈，形容事件是非常嚴重。俄方表示，在完成調查之前不作評論。
-  </p>
-  <p>芬蘭空軍周三派戰機在芬蘭中部擊落一枚由東部進入領空的飛行物後，芬蘭總統斯圖布周五召開新聞發布會，表示空軍擊落的飛行物很可能是一枚攜帶爆炸品的俄羅斯巡航導彈，形容事件非常嚴重及不尋常，表明俄烏戰事意外升級的風險確實存在。但他同時強調，目前沒有理由相信是俄方蓄意行為，認為芬蘭並未面臨直接的軍事威脅，亦未因這宗事件提高戰備等級。
-  </p>
-  <p>如果屬實，這將是俄烏戰事爆發以來首次有俄羅斯巡航導彈在北歐波羅的海地區被擊落。芬蘭外交部已召見俄羅斯駐芬蘭大使，要求解釋事件。芬蘭邊防部隊稱，曾聯繫俄方，但未收到回覆。俄羅斯傳媒引述克里姆林宮發言人佩斯科夫指，在完成相關調查之前，俄方不作評論。
-  </p>
-  <p>另外，芬蘭國防部周五亦通報一架俄羅斯軍機涉嫌在波羅的海一帶侵犯芬蘭領空，當局已就事件展開調查。
-  </p>
-  <p>芬蘭與俄羅斯的接壤邊界長達1340公里。俄烏戰事爆發後，芬蘭在2023年加入北約，結束維持了數十年的中立地位。北約秘書長呂特表示，北約與芬蘭團結一致，會持續強化東翼防禦以及支持烏克蘭。
-  </p>
-  <p>另一方面，俄羅斯總統普京周五簽署總統令，要求聯邦政府、聯邦各主體的執行機關及徵兵委員會須於明年全年確保完成徵召28萬6千名年齡18歲至30歲未列入預備役的俄羅斯公民參軍服役，並為服役期滿的士兵中士和軍士長辦理退役。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276689"/>
-    <published>2026-12-26T13:27:00+00:00</published>
   </entry>
 </feed>

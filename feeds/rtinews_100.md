@@ -4,6 +4,8 @@
 
 [Rti央廣新聞] 以色列前總理尼坦雅胡(Benjamin Netanyahu)26日在特拉維夫的一場集會表示，抗議活動將會持續，直到以色...
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb70e3c7f-b4b2-4631-ae23-12013fab1a41.jpg&q=75"></div><p align="center"><em>以色列前總理尼坦雅胡(Benjamin Netanyahu)支持者發起反新政府抗議活動。</em></p>
+
 以色列前總理尼坦雅胡(Benjamin Netanyahu)26日在特拉維夫的一場集會表示，抗議活動將會持續，直到以色列新政府下台為止。示威者隨後和警方爆發衝突，並封鎖一條主要道路。
 
 尼坦雅胡在集會播放的視訊演說中指出，新政府是由以色列的阿拉伯政黨所掌控，並支持左派分子的「深層政府」(deep state)企圖，要讓這些抗議活動噤聲。
@@ -22,11 +24,29 @@
 
 
 ---
+### 青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷
+
+*2026-12-27 05:59｜吳寧康*
+
+[Rti央廣新聞] 沙烏地阿拉伯當局表示，葉門叛軍「青年運動」發射的一枚飛彈遭攔截後，其墜落殘骸26日在沙國首都利雅德...
+
+2026-12-27 05:59(12-27 07:00更新)
+
+沙烏地阿拉伯當局表示，葉門叛軍「青年運動」發射的一枚飛彈遭攔截後，其墜落殘骸26日在沙國首都利雅德造成2名婦女喪生、24人受傷。同時，獲伊朗支持的青年運動也通報沙國對葉門發動致命空襲。法新社報導，沙烏地民防單位透過聲明指出：「這起事件造成2名婦女死亡，其中1人為埃及籍，另1人為敘利亞籍，另有24人受傷，其中包括8名沙烏地公民。」
+
+聲明也通報有「財產損失」，但未說明殘骸墜落在利雅德（Riyadh）何處。自10月青年運動（Houthi）襲擊利雅德國際機場，造成14人喪生以來，這是沙烏地首都再度發生致命攻擊事件。埃及外交部譴責這起針對利雅德的攻擊，並表示全力聲援沙烏地阿拉伯。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 美駐聯合國大使稱古巴政權搖搖欲墜　兩黨議員反對軍事干預
 
 *2026-12-27 05:58｜吳寧康*
 
 [Rti央廣新聞] 美國總統川普權衡是否對古巴採取軍事行動之際，美國駐聯合國大使瓦爾茲（Mike Waltz）26日發布影片表示...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa7e4c7b8-953e-4e6d-98d0-ca10af5238cd.jpg&q=75"></div><p align="center"><em>美國駐聯合國大使瓦爾茲(Mike Waltz)表示，古巴政權正失去立足之地、搖搖欲墜，並處於史上最孤立的外交處境。</em></p>
 
 美國總統川普權衡是否對古巴採取軍事行動之際，美國駐聯合國大使瓦爾茲（Mike Waltz）26日發布影片表示，古巴政權正失去立足之地、搖搖欲墜，並處於史上最孤立的外交處境。另外，美國兩黨國會議員都表達反對軍事干預古巴。 瓦爾茲將於明年1月轉任白宮新聞秘書。他26日在社群平台X發布的影片中表示，古巴「政權正失去立足之地、搖搖欲墜，它正處於史上最孤立的外交處境，它近70年來賴以維持的神話與虛假宣傳，正在世人眼前崩潰瓦解」。 瓦爾茲這番話正值美國軍艦在耶誕假期期間現蹤古巴外海，美國軍事打擊古巴的疑慮升溫。 共和黨、民主黨國會議員都對美國可能對古巴共產政權採取軍事行動表達反對。 即將卸任的共和黨聯邦參議員凱西迪（Bill Cassidy）在X發文寫道，「除非美國面臨立即威脅，否則對古巴發動先發制人的攻擊應經國會批准」，但目前沒看到任何努力去論證，古巴對美國構成重大國家安全風險。 民主黨籍聯邦參議員金安迪（Andy Kim）表示，川普在未提出任何立即威脅的情況下，持續威脅對古巴採取軍事行動，「我們必須重申美國人民的意志，並拒絕任何未經國會批准的非法且違憲行動」。 另一名民主黨籍參議員加勒戈（Ruben Gallego）也發文寫道：「我們為什麼要入侵另一個對我們國安沒有構成威脅的國家？古巴政府很糟糕，但這並未賦予我們入侵他們的權利。」
 
@@ -49,18 +69,6 @@
 奈及利亞東北部包奇州（Bauchi）州長與警方26日表示，當地發生踩踏事件，造成至少20名婦女死亡；這是奈國近日發放耶誕節食物期間發生的第2起踩踏意外。 美聯社報導，這起踩踏事件發生在包奇州政府大樓，當時民眾正聚集該處領取食物。 這是奈及利亞發放耶誕節食物期間發生的第2起踩踏事件。南部城市卡拉巴（Calabar）25日一場耶誕慈善活動也發生踩踏事故，導致19人喪命。 包奇州州長穆罕默德（Bala Mohammed）視察現場後表示：「由於人群推擠與往前衝，20名婦女失去性命。現場人潮實在太多，大門甚至被擠壞了。」
 
 警方發言人哈比（Nafui Habib）指出，民眾進入州政府大樓的過程中，部分參與者強行突破大門，在洶湧的人潮中跌倒，並遭到其他人踩踏。 奈及利亞總統提努布（Bola Tinubu）推動大規模經濟改革，取消燃油補貼並讓貨幣貶值後，引發高通膨。 世界銀行（World Bank）今年稍早發布的技術報告指出，目前有1億3900萬名奈及利亞人處於貧窮狀態或面臨貧窮風險。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅里達州
-
-*2026-12-27 05:51｜吳寧康*
-
-[Rti央廣新聞] 美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中...
-
-美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中加油機於25日與26日陸續飛抵佛羅里達州。 「邁阿密前鋒報」（Miami Herald）報導，至少8架KC-135同溫層加油機（KC-135 Stratotanker）降落在佛州坦帕（Tampa）麥克迪空軍基地（Macdill Air Force Base）。 另有8架較新型的KC-46A飛馬（KC-46A Pegasus）加油機，抵達佛州傑克森維爾市（Jacksonville）的希賽爾機場（Cecil Airport）。 1架E-3哨兵（E-3 Sentry）空中雷達預警暨指揮機也飛越佛州南部上空。五角大廈尚未公開說明這些飛行任務。 美軍南方司令部（U.S. Southern Command）日前宣布在加勒比海地區舉行演習，範圍涵蓋古巴關達那摩灣（Guantanamo Bay）美國海軍基地附近海域，但未揭露參演部隊、規模或結束日期。 美國廣播公司新聞網（ABC News）報導，派往該基地的數百名官兵將以陸戰隊員為主力。 邁阿密前鋒報稍早報導，1架從肯塔基州坎貝爾堡（Fort Campbell）起飛的達美航空（Delta）包機，已於本月15日降落關達那摩。 坎貝爾堡是今年1月執行抓捕委內瑞拉時任總統馬杜洛（Nicolas Maduro）任務的直升機部隊駐地。 福斯新聞（Fox News）昨天報導，川普（Donald Trump）正考慮是否對古巴祭出新的軍事與經濟打擊措施。 根據「華爾街日報」（The Wall Street Journal），美國官員起草的初步方案包括擊殺或抓捕古巴政要、摧毀古巴部分武器，以及加強制裁以切斷領導層收入來源。 軍方指揮官與中央情報局（CIA）也擬定了有限打擊方案，一名消息人士稱之為「鳴槍示警」（warning shot）。 「紐約時報」（The New York Times）報導，潛在打擊目標包括防空系統、無人機及其他軍事裝備。 據報秘密攻擊也是選項之一，至於突襲抓捕前古巴領導人勞爾．卡斯楚（Raul Castro）或其親屬，目前被認為可能性較低。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2038,6 +2046,20 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 
 ---
+### 川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅里達州
+
+*2026-12-27 05:51｜吳寧康*
+
+[Rti央廣新聞] 美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F67f1fa56-51b1-40a9-82c5-98797a8ca03d.jpg&q=75"></div><p align="center"><em>美媒報導指出，美軍10多架空中加油機抵佛羅里達州。圖為KC-135同溫層加油機(KC-135 Stratotanker)。資料照。</em></p>
+
+美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中加油機於25日與26日陸續飛抵佛羅里達州。 「邁阿密前鋒報」（Miami Herald）報導，至少8架KC-135同溫層加油機（KC-135 Stratotanker）降落在佛州坦帕（Tampa）麥克迪空軍基地（Macdill Air Force Base）。 另有8架較新型的KC-46A飛馬（KC-46A Pegasus）加油機，抵達佛州傑克森維爾市（Jacksonville）的希賽爾機場（Cecil Airport）。 1架E-3哨兵（E-3 Sentry）空中雷達預警暨指揮機也飛越佛州南部上空。五角大廈尚未公開說明這些飛行任務。 美軍南方司令部（U.S. Southern Command）日前宣布在加勒比海地區舉行演習，範圍涵蓋古巴關達那摩灣（Guantanamo Bay）美國海軍基地附近海域，但未揭露參演部隊、規模或結束日期。 美國廣播公司新聞網（ABC News）報導，派往該基地的數百名官兵將以陸戰隊員為主力。 邁阿密前鋒報稍早報導，1架從肯塔基州坎貝爾堡（Fort Campbell）起飛的達美航空（Delta）包機，已於本月15日降落關達那摩。 坎貝爾堡是今年1月執行抓捕委內瑞拉時任總統馬杜洛（Nicolas Maduro）任務的直升機部隊駐地。 福斯新聞（Fox News）昨天報導，川普（Donald Trump）正考慮是否對古巴祭出新的軍事與經濟打擊措施。 根據「華爾街日報」（The Wall Street Journal），美國官員起草的初步方案包括擊殺或抓捕古巴政要、摧毀古巴部分武器，以及加強制裁以切斷領導層收入來源。 軍方指揮官與中央情報局（CIA）也擬定了有限打擊方案，一名消息人士稱之為「鳴槍示警」（warning shot）。 「紐約時報」（The New York Times）報導，潛在打擊目標包括防空系統、無人機及其他軍事裝備。 據報秘密攻擊也是選項之一，至於突襲抓捕前古巴領導人勞爾．卡斯楚（Raul Castro）或其親屬，目前被認為可能性較低。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊
 
 *2026-12-27 05:47｜吳寧康*
@@ -2045,6 +2067,10 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 [Rti央廣新聞] 烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）26日指出，耶誕節停火結束後，俄羅斯「幾乎立刻」以飛彈...
 
 2026-12-27 05:47(12-27 05:47更新)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F54856d96-a2b8-4be5-b414-d622f6901015.jpg&q=75"></div>
+
+烏克蘭總統澤倫斯基(Volodymyr Zelensky)表示，耶誕節停火結束後，俄羅斯「幾乎立刻」以飛彈與無人機猛轟烏克蘭。
 
 烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）26日指出，耶誕節停火結束後，俄羅斯「幾乎立刻」以飛彈與無人機猛轟烏克蘭，導致基輔數以千計民眾在低溫中無暖氣可用；他並警告俄方可能在跨年前發動「大規模」攻擊。法新社報導，澤倫斯基表示，俄羅斯發射了11枚彈道飛彈及數十架無人機，導致基輔至少3000棟公寓大樓斷暖；根據烏克蘭當局，全國至少3人喪生。澤倫斯基說，烏克蘭情報單位已「取得明確情報」，顯示「跨年前幾天可能會有大規模空襲」，呼籲烏克蘭民眾保持警戒。俄羅斯方面則證實恢復攻勢。俄國國防部在社群媒體表示：「隨著停火到期，俄羅斯武裝部隊正繼續執行特別軍事行動。」
 
@@ -2057,6 +2083,8 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 *2026-12-27 05:45｜吳寧康*
 
 [Rti央廣新聞] 描繪美國獨立建國歷程的百老匯熱門音樂劇「漢密爾頓」（Hamilton）正在全球巡演，然而其製作人指出，原...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff9639741-15b4-46c7-b265-9b001958e765.jpg&q=75"></div><p align="center"><em>百老匯熱門音樂劇「漢密爾頓」(Hamilton)描繪美國獨立建國歷程。(圖：Hamilton臉書)</em></p>
 
 描繪美國獨立建國歷程的百老匯熱門音樂劇「漢密爾頓」（Hamilton）正在全球巡演，然而其製作人指出，原定在北京、上海及香港舉行的演出都將無法如期登場，原因是當地政府尚未核發許可。 「紐約時報」（The New York Times）報導，「漢密爾頓」製作人表示，當地合作夥伴告知，原定明年春季在上海與北京進行的表演遲未取得必要許可，明年秋季在香港排定的演出已告吹，另外3座中國城市的初步演出許可也遭撤回。 製作人說，他們並未獲得任何關於演出受阻的解釋。中國政府也沒有回應紐時的置評請求。 原定赴中國演出的巡演劇團本月15日已在韓國釜山展開表演。在釜山5週後，劇團預定前往首爾8週，接著原規劃赴上海8週、北京7週，之後再轉往東京、台灣與香港。 這趟巡演預計持續至少3年，並造訪亞洲其他地區以及中東、歐洲與非洲，如今必須在沒有中國站的情況下重新調整行程。 專研中國電影與社會的南加州大學（University of Southern California）政治學教授駱思典（Stanley Rosen）指出，中國政府不作解釋的情況並不少見，每當中國封殺文化作品，通常是因為當局擔憂作品內容或相關人士的言行。 他說：「向來很難確切知道究竟是誰在做決定，而且就算已經獲得批准，只要有重要人士介入，就足以推翻原案。」
 
@@ -2100,6 +2128,8 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 獲伊朗支持的民兵組織「真主黨旅」（Kataib Hezbollah），要求住在美國駐巴格達大使館附近的居民搬離，...
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5fe118ba-1b10-4411-9910-df9e07ffe799.jpg&q=75"></div><p align="center"><em>伊拉克總理總理柴迪(Ali al-Zaidi)試圖鎮壓真主黨旅及其他武裝派系，並對這些組織施壓，要求他們向當局交出武器。資料照。</em></p>
+
 獲伊朗支持的民兵組織「真主黨旅」（Kataib Hezbollah），要求住在美國駐巴格達大使館附近的居民搬離，並威脅伊拉克總理柴迪的商業夥伴後，伊拉克當局26日下令安全與軍事部隊進入最高戒備狀態。 路透社報導，柴迪（Ali al-Zaidi）一直試圖鎮壓真主黨旅及其他武裝派系，並對這些組織施壓，要求他們向當局交出武器。 柴迪是政壇新人，自伊拉克前總統海珊（Saddam Hussein）政權2003年倒台以來，他被視為伊拉克最親美的領導人之一。 真主黨旅是伊朗在伊拉克最強大的民兵夥伴，該組織在一份由其安全高層阿薩夫（Abu Mujahid al-Assaf）署名的聲明中表示：「住在美國駐巴格達大使館附近的居民，必須搬到距離大使館至少250公尺以外的地方。」
 
 真主黨旅指控柴迪逮捕其成員，並呼籲一家該組織聲稱屬於柴迪的銀行的存戶於3天內領出存款。真主黨旅也要求，與身價數百萬美元的柴迪有關聯的企業，其員工必須在同樣期限內辭職。 為回應真主黨旅的聲明，伊拉克內政部長馬里奇（Yasser al-Maliki）下令在首都巴格達各地部署安全部隊。國防部則表示正與安全機構協調，保護國內重要設施及利益。伊拉克是主要產油國之一。 伊拉克反恐局（Counter-Terrorism Service）也強調，將對任何危害國家穩定的人「採取強硬手段」。
@@ -2113,6 +2143,8 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 *2026-12-27 05:35｜吳寧康*
 
 [Rti央廣新聞] 日本受到入冬以來最強冷空氣南下影響，26日從北海道至中國地方的日本海側降下大雪，重創歲末返鄉及旅遊...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F08930132-dbd7-470d-902a-bd9fca3e6a88.jpg&q=75"></div><p align="center"><em>北海道札幌市出現猛烈暴風雪，導致鐵路大範圍停駛。圖為月台擠滿人潮。</em></p>
 
 日本受到入冬以來最強冷空氣南下影響，26日從北海道至中國地方的日本海側降下大雪，重創歲末返鄉及旅遊交通，全日本國內線有204架次航班取消，北海道鐵路大範圍停駛。氣象廳預估，截至27日傍晚的24小時內，北陸地區降雪量最多恐達80公分，呼籲民眾避免非必要外出。 日本放送協會（NHK）、北海道放送報導，受到強烈冬季型氣壓配置及入冬以來最強冷空氣流入上空影響，北海道、北陸及新潟縣等地降雪持續增強。 北海道札幌市出現猛烈暴風雪，能見度低到連車燈都模糊不清，人行道完全遭積雪掩埋，部分卡車受困道路、動彈不得，居民從清晨起就忙著鏟雪。 截至26日晚間8時，札幌市積雪達62公分、鳥取市36公分、兵庫縣豐岡市23公分、福井縣小濱市20公分。此外，包括東京23區在內的太平洋側地區也出現降雪，從關東至九州共有21處觀測地點迎來今冬初雪，包括千葉縣銚子市、名古屋市、大阪市、高松市及福岡市等。 氣象廳預估，「日本海寒帶氣團輻合帶」（JPCZ）27日將影響東日本的日本海側地區，降雪將進一步增強，平時較少積雪的太平洋側平地也可能降雪。 截至27日傍晚的24小時內，預估降雪量最多為北陸80公分，岐阜縣、近畿及中國地方60公分，東北及新潟縣40公分，北海道30公分，四國25公分，九州北部15公分。 歲末交通受重創 新千歲機場大排長龍
 
@@ -2132,6 +2164,10 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 2026-12-27 05:35(12-27 05:37更新)
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F193f3778-32ce-4c4c-abc5-03bef5755930.jpg&q=75"></div>
+
+加拿大羅傑斯通訊爆發資安事件，部分用戶個資恐遭存取。圖為羅傑斯通訊位於購物中心內的一間門市。
+
 加拿大電信業巨頭羅傑斯通訊公司（Rogers Communications Inc.）26日表示，公司發現一起資安事件，部分網路與電視用戶的個資可能遭到存取。路透社報導，羅傑斯通訊發言人透過電子郵件聲明指出，第三方可能已存取用戶姓名、地址、電郵信箱、電話號碼及帳號等資料。根據羅傑斯通訊，用戶的信用卡號碼、出生日期及密碼等敏感資訊並未外洩。羅傑斯通訊表示，公司已立即確保平台安全，並針對第三方未經授權存取一事展開調查。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
@@ -2144,7 +2180,7 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb1b34d60-3fbf-4298-b2fa-98ec888f977e.jpg&q=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)即將結束流亡返國。(路透社/達志影像)</em></p>
 
 在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今天（26日）上街聲援她，部分人士投擲汽油彈。
 
@@ -2168,7 +2204,7 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fae4430-d6d7-4f4f-b30e-b3af35a7fa86.jpg&q=75"></div><p align="center"><em>伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」26日發布聲明，警告巴格達美國大使館附近居民撤離。圖為駐守巴格達美國大使館的美軍士兵。 (圖：美國國防部)</em></p>
 
 伊拉克勢力龐大的親伊朗武裝團體「真主黨旅」（Kataib Hezbollah）今天（26日）發布聲明，警告巴格達美國大使館附近居民撤離，並威脅獲美國支持的總理柴迪（Ali al-Zaidi）的商業夥伴。
 
@@ -2194,7 +2230,7 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 史瓦帝尼王國年度重要傳統慶典「勇士節」(Incwala)24日舉辦盛大行軍活動。台灣團隊第7度受邀參加，不畏...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000086.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣第7度受邀參加史瓦帝尼勇士節，由台灣駐史國大使館、技術團及醫療團共18位男性同仁組成「台灣勇士團」，不畏低溫風雨完成行程，以實際行動展現對史國社會文化的高度尊重與認同。圖為史瓦帝尼王國國王恩史瓦帝三世（前排左6）和駐史瓦帝尼大使崔靜麟（前排左7）及台灣勇士團合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261226000086.jpg&q=75"></div><p align="center"><em>台灣第7度受邀參加史瓦帝尼勇士節，由台灣駐史國大使館、技術團及醫療團共18位男性同仁組成「台灣勇士團」，不畏低溫風雨完成行程，以實際行動展現對史國社會文化的高度尊重與認同。圖為史瓦帝尼王國國王恩史瓦帝三世（前排左6）和駐史瓦帝尼大使崔靜麟（前排左7）及台灣勇士團合影。</em></p>
 
 史瓦帝尼王國年度重要傳統慶典「勇士節」(Incwala)24日舉辦盛大行軍活動。台灣團隊第7度受邀參加，不畏低溫風雨完成行程，以實際行動展現對史國社會文化的高度尊重與認同，見證台史深厚邦誼。 這支「台灣勇士團」由台灣駐史國大使館、技術團及醫療團共18位男性同仁組成，身著史國傳統服飾，頸部配戴台史國旗圖樣飾品，自當天下午1時許開始，先與來自全國各地的勇士一起進行戰歌、戰舞及祈福儀式，接著行軍9公里至目的地，活動至傍晚6時左右結束。 駐史國大使館指出，勇士節象徵國家團結、文化傳承及對王室的尊崇，每年活動都吸引數萬名勇士參與，由史王帶領行軍，沿途民眾聚集歡呼，表達對國王及國家的支持與熱愛，對史國人民具有深遠的歷史與文化意義。台灣勇士團多次親身參與行軍，以實際行動展現對駐在國的高度尊重與認同。 然而當天天候不佳，低溫約攝氏10至14度，史王首次提供上半身獸皮供勇士們披穿保暖。行軍途中更一度下雨，參與者頭髮濕透。但面對寒冷風雨，台灣勇士團仍維持昂揚精神，以高度紀律、團隊默契與熱情跟隨隊伍完成行程，展現台灣團隊積極融入當地社會、尊重傳統文化的真誠態度，也為這場年度盛典增添獨特的台灣元素。 這是台灣第7度受邀參加勇士節行軍。當天除了台灣勇士團，還有聯合國駐史瓦帝尼協調員瓦奇拉(George Wachira)也加入行軍行列。 台灣與史國維持近60年邦誼，長期在醫療、農業、教育及婦女賦權等領域合作，累積深厚互信情誼。台灣團隊參與勇士節，不僅是文化交流，也透過實際行動拉近與當地人民的距離。
 
@@ -2208,7 +2244,7 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 
 [Rti央廣新聞] 色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成。這項傳統技藝更於2020年獲聯合國教科文組織（UNESCO）列入非物質文化遺產名錄。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261226000078.jpg&q=75"></div><p align="center"><em>擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成。這項傳統技藝更於2020年獲聯合國教科文組織（UNESCO）列入非物質文化遺產名錄。</em></p>
 
 色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成；這項傳統技藝在2020年獲聯合國教科文組織（UNESCO）列入人類非物質文化遺產名錄。
 
@@ -2240,7 +2276,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 一名伊拉克安全消息人士向法新社表示，伊拉克高層代表團今天（26日）抵達德黑蘭，商討近期一系列油輪遇...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5fe118ba-1b10-4411-9910-df9e07ffe799.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克總理總理柴迪本週下令成立委員會，追蹤船隻襲擊案並赴伊朗查明背後「動機」，此舉形同指影射伊朗涉案。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5fe118ba-1b10-4411-9910-df9e07ffe799.jpg&q=75"></div><p align="center"><em>伊拉克總理總理柴迪本週下令成立委員會，追蹤船隻襲擊案並赴伊朗查明背後「動機」，此舉形同指影射伊朗涉案。</em></p>
 
 一名伊拉克安全消息人士向法新社表示，伊拉克高層代表團今天（26日）抵達德黑蘭，商討近期一系列油輪遇襲事件，以及伊拉克當局試圖將親伊朗武裝團體納入國家控制的作法。
 
@@ -2280,7 +2316,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 好萊塢明星李察吉爾(Richard Gere)近日受訪時，提醒台灣正視現實，並以香港、西藏等地的處境為鑑。他形...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1c59c6d3-3edb-437b-97ee-30551300e83a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>好萊塢明星李察吉爾(Richard Gere)表示，台灣是一座燈塔，並呼籲台灣面對中國時保持清醒，不要失去自由民主。(IG@richardgere)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1c59c6d3-3edb-437b-97ee-30551300e83a.jpg&q=75"></div><p align="center"><em>好萊塢明星李察吉爾(Richard Gere)表示，台灣是一座燈塔，並呼籲台灣面對中國時保持清醒，不要失去自由民主。(IG@richardgere)</em></p>
 
 好萊塢明星李察吉爾( Richard Gere)近日受訪時，提醒台灣正視現實，並以香港、西藏等地的處境為鑑。他形容台灣是一座燈塔，並呼籲台灣面對中國時保持清醒，不要失去自由民主。
 
@@ -2306,7 +2342,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 新加坡醫療機構近日遭到網攻，恐導致逾百萬筆個資外洩。新加坡專家今天（26日）指出，生成式AI讓駭客更...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/464a3eb9-20f1-4380-bd1b-2da80e6885bc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>專家指出，生成式AI讓駭客更容易識別系統弱點及自動化攻擊，從大醫院到中小型診所等機構的AI輔助偵測及跨機構聯防，也須加快腳步。(示意圖/Pexels)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F464a3eb9-20f1-4380-bd1b-2da80e6885bc.jpg&q=75"></div><p align="center"><em>專家指出，生成式AI讓駭客更容易識別系統弱點及自動化攻擊，從大醫院到中小型診所等機構的AI輔助偵測及跨機構聯防，也須加快腳步。(示意圖/Pexels)</em></p>
 
 新加坡醫療機構近日遭到網攻，恐導致逾百萬筆個資外洩。新加坡專家今天（26日）指出，生成式AI讓駭客更容易識別系統弱點及自動化攻擊，從大醫院到中小型診所等機構的AI輔助偵測及跨機構聯防，也須加快腳步。
 
@@ -2340,7 +2376,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 日本岡山縣總社市市長片岡聰一日前救援一隻遭人遺棄的小貓，原本打算替牠尋找認養家庭，沒想到小貓對他...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bee05361-ad93-4677-ad13-72683f46a4e5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本岡山縣總社市市長片岡聰一日前救援一隻遭人遺棄的小貓，他26日公開與小貓「總君」共度耶誕節的溫馨畫面，再度引發網友熱議。(翻攝IG@kataoka_soichi)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbee05361-ad93-4677-ad13-72683f46a4e5.jpg&q=75"></div><p align="center"><em>日本岡山縣總社市市長片岡聰一日前救援一隻遭人遺棄的小貓，他26日公開與小貓「總君」共度耶誕節的溫馨畫面，再度引發網友熱議。(翻攝IG@kataoka_soichi)</em></p>
 
 日本岡山縣總社市市長片岡聰一日前救援一隻遭人遺棄的小貓，原本打算替牠尋找認養家庭，沒想到小貓對他展現出滿滿的依戀，讓網友紛紛勸他乾脆自己收養。他今天（26日）公開與小貓「總君」共度耶誕節的溫馨畫面，再度引發網友熱議。
 
@@ -2366,7 +2402,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 政府26日公布的數據顯示，剛果民主共和國（DR Congo，簡稱民主剛果）的伊波拉疫情已造成逾7000人死亡，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2bf8f146-baa5-4c6d-b87a-f295c36cd706.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>剛果民主共和國的伊波拉疫情已造成逾7000人死亡。(路透/達志影像)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2bf8f146-baa5-4c6d-b87a-f295c36cd706.jpg&q=75"></div><p align="center"><em>剛果民主共和國的伊波拉疫情已造成逾7000人死亡。(路透/達志影像)</em></p>
 
 政府26日公布的數據顯示，剛果民主共和國（DR Congo，簡稱民主剛果）的伊波拉疫情已造成逾7000人死亡，疫情擴散速度已超越防疫速度。
 
@@ -2396,7 +2432,7 @@ Rautis導覽員在現場向記者展示從吹製、鍍銀、上色到組裝的�
 
 [Rti央廣新聞] 日本北海道今天(26日)受到入冬以來最強寒流侵襲，多地降雪量刷新12月觀測紀錄，札幌24小時降雪量達44公...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9b23b64a-cbf0-4e20-b9cf-880a3dcd9b3d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本北海道26日受到入冬以來最強寒流侵襲，多地降雪量刷新12月觀測紀錄。(Pixabay)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9b23b64a-cbf0-4e20-b9cf-880a3dcd9b3d.jpg&q=75"></div><p align="center"><em>日本北海道26日受到入冬以來最強寒流侵襲，多地降雪量刷新12月觀測紀錄。(Pixabay)</em></p>
 
 日本北海道今天(26日)受到入冬以來最強寒流侵襲，多地降雪量刷新12月觀測紀錄，札幌24小時降雪量達44公分，路面電車更是10年來首度因大雪全線停駛。
 
@@ -2426,7 +2462,7 @@ JR北海道表示，受到大雪影響，包括102班往返新千歲機場的快
 
 2026-12-26 18:03(12-26 18:05更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a6aa9477-7187-43c8-900f-5e511f0d39dc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fa6aa9477-7187-43c8-900f-5e511f0d39dc.jpg&q=75"></div>
 
 韓國首都首爾26日氣溫降至接近攝氏零下13度，體感溫度則低於攝氏零下20度。(Unsplash)
 
@@ -2454,7 +2490,7 @@ JR北海道表示，受到大雪影響，包括102班往返新千歲機場的快
 
 [Rti央廣新聞] 菲律賓最新民調顯示，76%受訪民眾支持政府與美國合作維護菲律賓海域安全，69%支持與日本合作，另有19...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/880e56e9-9b62-4727-8124-24a93e80cdf7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律賓最新民調顯示，76%受訪民眾支持政府與美國合作維護菲律賓海域安全。(美聯社/達志影像)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F880e56e9-9b62-4727-8124-24a93e80cdf7.jpg&q=75"></div><p align="center"><em>菲律賓最新民調顯示，76%受訪民眾支持政府與美國合作維護菲律賓海域安全。(美聯社/達志影像)</em></p>
 
 菲律賓最新民調顯示，76%受訪民眾支持政府與美國合作維護菲律賓海域安全，69%支持與日本合作，另有19%受訪者認為應把台灣列為合作夥伴，在調查的10個國家或地區中排名第8。
 
@@ -2490,7 +2526,7 @@ Stratbase執行長曼希特(Dindo Manhit)表示，調查結果反映出民眾意
 
 2026-12-26 17:30(12-26 17:32更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/442d3c83-c1cc-41a2-8485-74c85602e5fe.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F442d3c83-c1cc-41a2-8485-74c85602e5fe.jpg&q=75"></div>
 
 查德軍方25日發表聲明表示，博科聖地(Boko Haram)武裝分子發動攻擊，造成56名查德官兵喪生、145人受傷。(翻攝X@ZagazOlaMakama)
 
@@ -2505,31 +2541,5 @@ Stratbase執行長曼希特(Dindo Manhit)表示，調查結果反映出民眾意
 發言人說：「我方有56名烈士在戰場上陣亡，我們為此哀悼，另有145人受傷，其中3人傷勢嚴重。」
 
 聲明還說：「武裝部隊參謀總部向這些烈士致敬，並祝願傷者早日康復。」
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 蘇丹內戰升溫 衣索比亞稱憂心並否認涉入攻擊
-
-*2026-12-26 17:22｜李昱葳*
-
-[Rti央廣新聞] 衣索比亞今天（26日）對西部邊境沿線蘇丹政府軍（SAF）與準軍事組織「快速支援部隊」（RSF）之間不斷升...
-
-2026-12-26 17:22(12-26 17:28更新)
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b8b0f481-0393-4a74-b029-e73576f0dd35.jpg?w=800&ssl=1&quality=75"></div>
-
-衣索比亞外交部發布聲明表示，蘇丹政府軍與準軍事組織「快速支援部隊」間的衝突加劇令人憂心，呼籲立即停火，透過談判協商解決方案。(pexels)
-
-衣索比亞今天（26日）對西部邊境沿線蘇丹政府軍（SAF）與準軍事組織「快速支援部隊」（RSF）之間不斷升溫的衝突表達關切。
-
-交戰雙方25日在衣索比亞邊境附近爆發衝突，蘇丹政府軍與當地居民稱，快速支援部隊是從衣索比亞境內發動攻擊。
-
-衣索比亞外交部發布聲明，否認近期攻擊來自衣國境內，並表示雙方衝突加劇令人憂心，呼籲立即停火，透過談判協商解決方案。
-
-聲明指出：「儘管衣索比亞與蘇丹接壤的邊境漫長且控管鬆懈，造成重大的安全挑戰，衣索比亞仍將持續努力，防止自身領土被衝突各方利用。」
-
-蘇丹內戰已持續逾3年，造成數萬人喪生、數百萬人流離失所，並加劇區域緊張。蘇丹軍方主導的政府數週來持續警告，快速支援部隊正在衣索比亞一側的邊境集結兵力，企圖開闢東部新戰線。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

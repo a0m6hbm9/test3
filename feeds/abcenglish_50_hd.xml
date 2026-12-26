@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T22:13:59+00:00</updated>
+  <updated>2026-12-26T23:04:37+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,57 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814</id>
+    <title>Officer dies after suffering medical episode during chase</title>
+    <updated>2026-12-26T23:04:37+00:00</updated>
+    <content type="html"><![CDATA[<p>A police officer died at the scene after pursuing a 20-year-old man at Beaudesert, south of Brisbane on Boxing Day.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814"/>
+    <summary>A police officer died at the scene after pursuing a 20-year-old man at Beaudesert, south of Brisbane on Boxing Day.</summary>
+    <category term="Police"/>
+    <published>2026-12-26T23:04:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/love-story-yvonne-was-pregnant-when-she-lost-her-fiance-philip/107526488</id>
+    <title>My fiancé's plane vanished when I was pregnant. I never stopped loving him</title>
+    <updated>2026-12-26T23:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her life.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/love-story-yvonne-was-pregnant-when-she-lost-her-fiance-philip/107526488"/>
+    <summary>Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her life.</summary>
+    <category term="Relationships"/>
+    <published>2026-12-26T23:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742</id>
+    <title>Boxing Day break-ins leave two Canberra schools extensively damaged</title>
+    <updated>2026-12-26T22:45:29+00:00</updated>
+    <author>
+      <name>Penny Travers</name>
+    </author>
+    <content type="html"><![CDATA[<p>ACT police say two schools in Canberra's south have been broken into and extensively damaged by vandals.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742"/>
+    <summary>ACT police say two schools in Canberra's south have been broken into and extensively damaged by vandals.</summary>
+    <category term="Vandalism"/>
+    <published>2026-12-26T22:45:29+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702</id>
+    <title>Live: Smith off to fast start as Australia looks to rebuild on day two</title>
+    <updated>2026-12-26T22:42:23+00:00</updated>
+    <author>
+      <name>Chris De Silva and Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"/>
+    <summary>Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-26T22:42:23+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020</id>
     <title>A poetry workshop changed a lifetime of self-perception for Daniel J Townsend</title>
@@ -325,67 +376,5 @@
     <category term="Country Music"/>
     <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-26T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/best-podcasts-2026-blood-memory-book-club-dead-cant-sue/107504170</id>
-    <title>Eight of the best podcasts to listen to this summer</title>
-    <updated>2026-12-26T17:30:00+00:00</updated>
-    <author>
-      <name>Nicola Heath, Hannah Reich, Ruby Ritchie, Katherine Smyrk, and Hannah Story</name>
-    </author>
-    <content type="html"><![CDATA[<p>Our favourite podcasts of the year include a dive into a composer's relationship with AI, the story of a couple's strange surrogacy plot, and an upbeat book club.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/best-podcasts-2026-blood-memory-book-club-dead-cant-sue/107504170"/>
-    <summary>Our favourite podcasts of the year include a dive into a composer's relationship with AI, the story of a couple's strange surrogacy plot, and an upbeat book club.</summary>
-    <category term="Media"/>
-    <category term="Entertainment"/>
-    <category term="Radio"/>
-    <category term="Popular Culture"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-26T17:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/the-five-essential-letters-of-your-life/107469672</id>
-    <title>Advice from a 'letter midwife' on writing life's five essential letters</title>
-    <updated>2026-12-26T17:30:00+00:00</updated>
-    <author>
-      <name>Lucy Sweeney</name>
-    </author>
-    <content type="html"><![CDATA[<p>We're more digitally connected than ever, so the idea of sitting down with paper and pen can feel almost archaic. But for dedicated letter writers, there are some occasions that call for connection that goes deeper than a text.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/the-five-essential-letters-of-your-life/107469672"/>
-    <summary>We're more digitally connected than ever, so the idea of sitting down with paper and pen can feel almost archaic. But for dedicated letter writers, there are some occasions that call for connection that goes deeper than a text.</summary>
-    <category term="Family and Relationships"/>
-    <category term="History"/>
-    <category term="Community and Society"/>
-    <category term="Human Interest"/>
-    <category term="Hobbies"/>
-    <category term="Media"/>
-    <published>2026-12-26T17:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296</id>
-    <title>Congo's deadliest Ebola outbreak surpasses 7,000 deaths</title>
-    <updated>2026-12-26T12:09:19+00:00</updated>
-    <content type="html"><![CDATA[<p>The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"/>
-    <summary>The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.</summary>
-    <category term="Ebola"/>
-    <published>2026-12-26T12:09:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278</id>
-    <title>Fielder taken in ambulance after 'nasty' BBL collision</title>
-    <updated>2026-12-26T11:22:44+00:00</updated>
-    <author>
-      <name>Tom Wildie</name>
-    </author>
-    <content type="html"><![CDATA[<p>Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278"/>
-    <summary>Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.</summary>
-    <category term="Cricket"/>
-    <published>2026-12-26T11:22:44+00:00</published>
   </entry>
 </feed>

@@ -164,7 +164,7 @@ Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendepos
 
 *2026-12-26 07:33｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2FPIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg&q=75"></div>
 
 KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
 
@@ -180,7 +180,7 @@ Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media
 
 *2026-12-26 02:18｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg&q=75"></div>
 
 LUNDU, 26 Dis: Empat individu cedera dalam kemalangan jalan raya membabitkan empat kenderaan di Jalan Lundu-Sematan, Kampung Titi Akar, malam tadi.
 

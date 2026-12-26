@@ -28,7 +28,7 @@ A prison sentence for Lina Attalah, a court order to shut down the news portal M
 
 
 ---
-### Two women killed in Riyadh as Yemen fighting escalates
+### 2 women killed in Riyadh as Yemen fighting escalates
 
 *2026-12-26 17:20*
 

@@ -1,3 +1,97 @@
+### 内坦亚胡支持者再示威 警民冲突至少13名警员受伤
+
+*2026-12-27 06:54｜8world*
+
+摘要：内坦亚胡支持者再次在特拉维夫示威，堵塞主要道路并同警方冲突，至少13名警员受伤。
+
+内坦亚胡26日称示威将持续到以色列新政府垮台；警方指部分蒙面男子纵火、发射照明弹。
+
+总理艾森科特称保障示威权但严打暴力；公共安全部长将同他开紧急会议应对暴力升级。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_065326.png%3Fitok%3DHiXOL0q-&q=75"></div>
+
+以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：美联社）
+
+以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威，堵塞主要道路，并同警方发生冲突，造成至少13名警员受伤。
+
+《路透社》报道，内坦亚胡昨天（26日）通过视频向示威者发表讲话，扬言示威活动将持续到以色列新政府垮台为止。
+
+以色列总理艾森科特早前表示，政府将保障民众示威的权利，但会严厉打击暴力行为。他谴责煽动性言论引发带有种族主义色彩的暴力事件。
+
+警方公布的视频画面显示，一些蒙面男子在特拉维夫的主要道路上纵火，并发射照明弹。一些示威者冲破警方设置的警戒线，同警员发生冲突。
+
+内坦亚胡早前号召支持者举行示威，反对新政府。他的支持者两个星期前在特拉维夫举行集会，之后又举行多场规模较小的集会，其中一些演变成暴力事件。
+
+以色列公共安全部长戈兰今天将同艾森科特召开紧急会议，讨论如何应对全国各地日益严重的暴力事件和企图动用私刑的行为。
+
+標籤：内坦亚胡、示威者、警民冲突、示威活动、protests
+
+
+---
+### 俄军圣诞停火结束约一小时后袭击基辅 造成1死13伤
+
+*2026-12-27 06:49｜8world*
+
+摘要：圣诞节首轮停火26日清晨结束约一小时后，俄罗斯袭击基辅，造成1人死亡、13人受伤。
+
+泽连斯基说，俄军动用弹道导弹和喷气式无人机大举袭击乌克兰。
+
+泽连斯基指普京蓄意破坏美国外交努力，并呼吁美国更积极防止局势升级。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
+
+俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
+
+俄罗斯在圣诞节停火协议结束约一个小时后，出动导弹和无人机袭击乌克兰首都基辅，造成一人死亡、13人受伤。
+
+《路透社》报道，俄乌双方原定在佳节期间三度暂时停火，首轮停火在新加坡时间昨天（26日）清晨5点零1分结束。
+
+乌克兰总统泽连斯基说，俄军随后就出动弹道导弹和喷气式无人机，大举袭击乌克兰。
+
+泽连斯基指责俄罗斯总统普京蓄意破坏美国的外交努力，即使双方同意暂时停火，也要让乌克兰民众的生活陷入困境。他希望美国采取更积极的行动，维护外交努力取得的进展，并防止局势升级。
+
+在为期两天的停火期间，基辅居民大部分时间都面对电力供应中断的问题。最新一轮袭击使他们的处境雪上加霜。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
+
+
+---
+### 英超：曼城客胜纽卡斯尔 利物浦遭赫尔市逼平
+
+*2026-12-27 06:43｜8world*
+
+英格兰超级足球联赛消息：客场作战的曼彻斯特市队在节礼日的第17轮比赛中，以2比1战胜纽卡斯尔。同样客场作战的利物浦和赫尔市打成平手，比数是1比1。阿斯顿维拉以2比0，打败利兹联队。埃弗顿以0比2，不敌桑德兰。布莱顿以4比0，轻取富勒姆。伊普斯维奇踢和布伦特福德，两队都毫无建树。托特纳姆以1比0，小胜伯恩茅斯。
+
+摘要：英超第17轮节礼日赛，曼城客场2比1击败纽卡斯尔。
+
+利物浦客场1比1战平赫尔市；热刺1比0小胜伯恩茅斯。
+
+阿斯顿维拉2比0胜利兹联，布莱顿4比0大胜富勒姆。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064259.png%3Fitok%3D5qoN8LSQ&q=75"></div><p align="center"><em>曼彻斯特市队和纽卡斯尔。（图：路透社）</em></p>
+
+客场作战的曼彻斯特市队在节礼日的第17轮比赛中，以2比1战胜纽卡斯尔。
+
+同样客场作战的利物浦和赫尔市打成平手，比数是1比1。
+
+伊普斯维奇踢和布伦特福德，两队都毫无建树。
+
+標籤：英格兰超级足球联赛、English Premier League、曼彻斯特市队、纽卡斯尔
+
+
+---
 ### 女子圣诞夜突倒地 青年飞奔找除颤器 众人接力施援
 
 *2026-12-26 23:15｜8world*
@@ -12,7 +106,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/untitled_design.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Funtitled_design.jpg%3Fitok%3DkXfY6Fst&q=75"></div>
 
 圣诞佳节，一名女子在怡丰城的星巴克咖啡店内疑似突发疾病。（图：小红书/常晓雷）
 
@@ -68,7 +162,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_11.50.36_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_11.50.36_pm.jpeg%3Fitok%3DvMwZkIat&q=75"></div>
 
 一辆小型巴士在切换车道时，同后方驶来的德士相撞，德士随即翻覆，小巴过后又撞上另一辆车。（图：Facebook/SGRV Admin）
 
@@ -104,7 +198,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/20200820_ls_maldives_img_20.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F20200820_ls_maldives_img_20.jpg%3Fitok%3D1pew44Pb&q=75"></div>
 
 马尔代夫度假村。（图：pbemedia）
 
@@ -359,22 +453,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 三巴旺圣诞夜发生一起涉及摩托车和行人的交通事故，三人送院。警方答复《8视界新闻网》询问时表示，星期五（25日）晚上7点55分左右接获通报，指坎贝拉连路（Canberra Link）往义顺2道方向发生车祸。32岁的摩托车男骑士、34岁的后座女乘客和18岁的女行人，送院时都意识清醒。民防部队受询时证实，三人被送往邱德拔医院。网上流传的照片显示，现场路面湿漉漉，数名身穿雨衣的人员蹲在路上施援，路旁也可见一辆摩托车。警方仍在调查这起事故。
 
 標籤：车祸、Traffic Accident、三巴旺、Sembawang
-
-
----
-### 马国通关系统全面恢复运作 当局持续监测确保稳定
-
-*2026-12-26 20:45｜8world*
-
-马来西亚移民局证实，马来西亚移民系统（MyIMMs）于今天早上（26日）9点41分发生技术故障，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于同一天早上11点38分全面恢复运作。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_204442.png%3Fitok%3Dh5Op13N2&q=75"></div>
-
-新山苏丹依斯干达大厦综合大楼外大排长龙。（图： Facebook/I Love JB）
-
-马来西亚移民局证实，马来西亚移民系统（MyIMMs）于，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
-
-標籤：新山关卡、border、技术故障、关卡
 
 
 ---
@@ -688,6 +766,22 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 
 ---
+### 马国通关系统全面恢复运作 当局持续监测确保稳定
+
+*2026-12-26 20:45｜8world*
+
+马来西亚移民局证实，马来西亚移民系统（MyIMMs）于今天早上（26日）9点41分发生技术故障，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于同一天早上11点38分全面恢复运作。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_204442.png%3Fitok%3Dh5Op13N2&q=75"></div>
+
+新山苏丹依斯干达大厦综合大楼外大排长龙。（图： Facebook/I Love JB）
+
+马来西亚移民局证实，马来西亚移民系统（MyIMMs）于，影响系统的正常使用。马来西亚移民局总监扎卡里亚（Zakaria bin Shaaban）发布声明说，技术团队立即展开修复工作，系统于。不过，声明中没有交代故障的具体原因，以及积压人潮何时完全疏散。当局正持续监测系统，以确保系统稳定及移民服务顺畅运作，并针对故障对公众造成的不便表示歉意。
+
+標籤：新山关卡、border、技术故障、关卡
+
+
+---
 ### 忧冲击边境经济 泰国检讨海陆17新元入境旅游费计划
 
 *2026-12-26 18:47｜8world*
@@ -702,7 +796,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg%3Fitok%3DUoRO_te9&q=55"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 由于担心边境地区经济受到冲击，泰国政府重新审视将450泰铢（约17新元）的入境旅游费，扩大至由陆路和海路入境的外国游客的决定。
 
@@ -744,7 +838,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_3.png%3Fitok%3DZ3PAfoVm&q=75"></div>
 
 马来西亚新山关卡今早（26日）因自动通关系统故障，人龙一度延伸至马路。（图：KK、danny7jebatt）
 
@@ -760,7 +854,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 梁先生表示，队伍一度完全没有移动，恢复移动后，情况也相当混乱。大概近一小时后，他才通过自动通关系统过了关卡。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_2.png%3Fitok%3D582qTLrL&q=75"></div>
 
 马来西亚新山关卡今早（26日）自动通关系统故障，出现人龙。（图：受访者提供）
 
@@ -778,7 +872,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 她说，早上11点过后，关卡大楼内外都挤满了人。所幸她排到的人工柜台处理速度较快，在早上11点半过后顺利通关。当时，自动通关闸门也已恢复运作。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_at_5.35.06_pm.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_at_5.35.06_pm.png%3Fitok%3DaLGd5_P1&q=75"></div>
 
 新加坡旅客李先生早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客，决定调头返回。（图：李先生）
 
@@ -896,7 +990,7 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -1261,72 +1355,6 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 死者父亲纳加拉詹（Nagarajan）表示，儿子从未想过伤害任何人，对于儿子的遭遇感到悲痛。
 
 標籤：印度、India、巴士司机、家属、遗体、CTE巴士撞多车
-
-
----
-### 印尼否认将获土耳其移交俄制S400防空系统
-
-*2026-12-26 16:50｜8world*
-
-摘要：印尼国防部否认土耳其将向印尼移交俄罗斯制S-400防空系统。
-
-印尼强调至今没有达成采购协议，也没有相关采购计划。
-
-较早前路透社引述消息称土耳其即将移交；土耳其仅证实已启动放弃持有S-400程序，未说明去向。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_165051.png%3Fitok%3DG_9DZAqy&q=75"></div>
-
-俄军在胜利日阅兵典礼上展示俄制的S-400防空导弹系统。（图：路透社）
-
-印度尼西亚国防部否认有关土耳其将向印尼移交俄罗斯制造的S-400型防空导弹系统的报道，并强调印尼政府至今没有达成任何采购协议，也没有相关采购计划。
-
-较早前，《路透社》引述两名知情人士，包括一名美国官员的消息报道，土耳其即将在数小时内，开始向印尼移交S-400防空系统。
-
-不过，土耳其国防部当时只证实，已启动放弃持有S-400系统的程序，并未透露有关装备的运送目的地以及移交时间表。
-
-报道说，如果土耳其成功转售S-400防空系统，将可能为解决土耳其与美国之间长期存在的军事采购争端铺平道路，使土耳其有机会重新购买美国制造的F-35型战斗机。
-
-对此，印尼国防部向《路透社》发表声明表示，有关土耳其将移交S-400防空系统的消息并不属实。
-
-印尼国防部也表示，在评估国防装备现代化选项时，将采取全面、审慎及负责任的做法，并根据国家战略防务需求和相关法律法规进行评估。
-
-標籤：印度尼西亚、土耳其、S-400型防空导弹系统、Indonesia、Turkey
-
-
----
-### 印度克什米尔遭强降雪和雪崩 至少七死一失踪
-
-*2026-12-26 16:27｜8world*
-
-摘要：印度控制的克什米尔遭强降雪和雪崩等恶劣天气，至少7人死亡、多人受伤，1人失踪。
-
-北部图莱尔地区发生雪崩，造成3人死亡，包括1名4岁儿童。
-
-巴尼哈尔镇附近巨石砸中汽车致4人死亡；救援人员仍在搜寻图莱尔失踪女童。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FScreenshot%25202026-12-26%2520161713.png%3Fitok%3DXsV2ZdpR&q=65"></div>
-
-克什米尔地区遭遇强降雪和雪崩等恶劣天气，导致至少七死多伤。（图：法新社/Habib NAQASH）
-
-印度控制的克什米尔地区遭遇强降雪和雪崩等恶劣天气，造成至少七人死亡、多人受伤，另外一人失踪。
-
-《法新社》报道，恶劣天气也严重影响这个喜马拉雅山脉热门旅游胜地的交通和基本公共服务。
-
-当地政府表示，克什米尔北部图莱尔地区（Tulail）发生雪崩，造成三人死亡，包括一名四岁儿童。
-
-另外，巴尼哈尔镇（Banihal）附近有一块巨石砸中一辆汽车，造成四人死亡。
-
-查谟和克什米尔首席部长奥马尔·阿卜杜拉（Omar Abdullah）的办公室发表声明表示，救援人员仍在图莱尔地区搜寻一名失踪女童，而巴尼哈尔事故中的伤者已被送往医院接受治疗。
-
-標籤：印度、克什米尔地区、强降雪、雪崩、India、Kashmir、avalanche
 
 
 ---
@@ -2255,20 +2283,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
 
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
-
-
----
-### 意甲：亚特兰大3比0轻取热那亚
-
-*2026-12-15 08:52｜8world*
-
-意大利甲组足球联赛消息：亚特兰大以3比0，轻取热那亚。尤文图斯以1比2，败给蒙扎。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2Fscreenshot_2026-12-15_085229.png%3Fitok%3DhaaNCdnX&q=75"></div>
-
-亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
-
-標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
 
 ---
