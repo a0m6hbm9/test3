@@ -1,3 +1,35 @@
+### 阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散
+
+*2026-12-26 14:25｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a?w=800&ssl=1&quality=75"></div>
+
+（古晋26日马新社讯）砂拉越总理兼砂盟主席丹斯里阿邦佐哈里指出，砂盟将继续支持首相拿督斯里安华领导的政府，直至国会解散，以维护国家政治与经济稳定。
+
+他说，在我国和全球经济面临不确定性之际，维持政局稳定是当务之急，砂盟同时也遵奉国家元首苏丹依布拉欣陛下的谕令，以便维护国家和平，并依照宪法落实民主制度。
+
+他今日出席圣公会圣多玛座堂举办的2026年圣诞节餐聚后，对记者说：“首先，砂盟支持由拿督斯里安华以首相身分领导的政府。其次，我们必须维护现有的政治与经济稳定，因为我们正面对经济不明朗的问题。
+
+“第三，我们将继续给予支持，直至国会解散。这是我们的立场。第四，我们遵奉国家元首的谕令，维护我国和平，并继续依照宪法落实民主制度。”
+
+询及有传闻指国阵主席拿督斯里阿末扎希博士有意就当前政局发展与他会面，阿邦佐哈里否认此事，惟强调砂盟的大门始终敞开。
+
+“没有，没有（与阿末扎希会面）。我确实听到一些风声，说他想见面，我们的大门是敞开的。不过，重要的是国家稳定，这非常重要。
+
+“我们遵循国家元首的决定和谕令。国家元首希望维持稳定，并继续治理好（国家），直至国会解散。况且，距离（国会解散）也只剩下约一年时间。”
+
+安华昨日强调，目前没必要解散国会，因为昌明政府获得128名国会议员的坚定支持，依然稳固，这也符合团结政府合作直至5年任期届满的共识。
+
+砂盟总秘书拿督斯里阿历山大南达林奇也于本月21日表明，昌明政府应继续执政直至国会解散，以保障政治与经济稳定。
+
+在此之前，兼任巫统主席的阿末扎希决定撤回对团结政府的支持，并辞去副首相职，同时证实所有国阵正副部长辞去联邦政府内阁职务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium&q=75"></div>
+
+標籤：阿邦佐哈里：维护政经稳定·砂盟挺安华政府至国会解散、news malaysia
+
+
+---
 ### 军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患
 
 *2026-12-26 12:48｜BERNAMA*
@@ -24,7 +56,7 @@
 
 他说，兰斗班让由于毗邻哥乐河，至今仍是水灾频发的地区之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium&q=75"></div>
 
 標籤：军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患、news malaysia
 
@@ -104,40 +136,6 @@
 
 
 ---
-### 内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册
-
-*2026-12-25 15:22｜BERNAMA*
-
-内政部元旦推外籍人士数码身份·MyNIIS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b?w=800&ssl=1&quality=75"></div>
-
-（布城25日马新社讯）内政部将从明年1月1日起推介外籍人士数码身份（FDID），为国家综合移民系统（MyNIISe）应用程序的非公民用户提供数码身份验证机制。
-
-FDID是根据非公民的生物识别资料生成的个人专属识别码，用于识别及核实国家综合移民系统（NIISe）内的个人档案记录。
-
-内政部指出，秉持“一人一个数码身份”理念的FDID是完善NIISe的措施之一，旨在提高核实入境及身处我国的外籍人士身份的准确性、加强数据安全，以及降低身份遭伪造及滥用的风险。
-
-内政部今日发文告说：“已注册MyNIISe应用程序的非公民用户无需重新注册，系统将自动生成FDID识别号码，并通过用户注册时提供的电邮地址通知他们。”
-
-该部指出，欲使用MyNIISe应用程序的非公民新用户须登记生物识别资料，以便核实身份。
-
-每名用户将拥有一个FDID识别号码，用于验证身份及登入该应用程序。
-
-内政部强调，落实FDID旨在验证MyNIISe应用程序用户的数码身份，并非强制所有旅客使用该应用程序。
-
-“未使用MyNIISe应用程序的旅客，只要符合资格，仍可持实体护照通过NIISe自动通关闸门接受移民检查及通关，或如常通过人工柜台办理通关手续。
-
-“旅客也不会因拥有FDID而获豁免携带我国移民法律及条例规定的有效护照、旅行证件、签证、准证或许可证。”
-
-该部指出，落实FDID体现该部持续致力善用数码科技加强国家边境安全，并为旅客提供更高效便捷的移民服务。
-
-欲知详情，可浏览移民局官网 www.imi.gov.my 。
-
-標籤：内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册、news malaysia
-
-
----
 ### Rapid Kl跨年夜延长公交时间·部分巴士服务延至凌晨2时30分
 
 *2026-12-26 12:13｜BERNAMA*
@@ -164,7 +162,7 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 
 “此外，乘客也可选择购买Rapid Kota一日通行证，全天无限次乘搭吉隆坡快捷通公共交通网络，让出行更加方便。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bc40917eeeb08ad0b441c704183f36367da45a2cbd20-medium&q=75"></div>
 
 標籤：Rapid Kl跨年夜延长公交时间·部分巴士服务延至凌晨2时30分、news malaysia
 
@@ -195,8 +193,6 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 末沙布也谈及政府持续采取的应对措施，以处理外籍人士包括难民在我国逗留，可能给本地人民带来的社会滋扰及治安威胁。
 
 “其中一个例子是首相拿督斯里安华与缅甸总统（敏昂莱）会面，就是为了寻求解决方案，即使无法彻底解决这个问题，也能设法缓解，以便将缅甸难民遣返回国。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac-medium&q=75"></div>
 
 標籤：农业援助重才华与努力·末沙布：不看政治倾向、news malaysia
 
@@ -602,17 +598,51 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 
 ---
+### 内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册
+
+*2026-12-25 15:22｜BERNAMA*
+
+内政部元旦推外籍人士数码身份·MyNIIS
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b?w=800&ssl=1&quality=75"></div>
+
+（布城25日马新社讯）内政部将从明年1月1日起推介外籍人士数码身份（FDID），为国家综合移民系统（MyNIISe）应用程序的非公民用户提供数码身份验证机制。
+
+FDID是根据非公民的生物识别资料生成的个人专属识别码，用于识别及核实国家综合移民系统（NIISe）内的个人档案记录。
+
+内政部指出，秉持“一人一个数码身份”理念的FDID是完善NIISe的措施之一，旨在提高核实入境及身处我国的外籍人士身份的准确性、加强数据安全，以及降低身份遭伪造及滥用的风险。
+
+内政部今日发文告说：“已注册MyNIISe应用程序的非公民用户无需重新注册，系统将自动生成FDID识别号码，并通过用户注册时提供的电邮地址通知他们。”
+
+该部指出，欲使用MyNIISe应用程序的非公民新用户须登记生物识别资料，以便核实身份。
+
+每名用户将拥有一个FDID识别号码，用于验证身份及登入该应用程序。
+
+内政部强调，落实FDID旨在验证MyNIISe应用程序用户的数码身份，并非强制所有旅客使用该应用程序。
+
+“未使用MyNIISe应用程序的旅客，只要符合资格，仍可持实体护照通过NIISe自动通关闸门接受移民检查及通关，或如常通过人工柜台办理通关手续。
+
+“旅客也不会因拥有FDID而获豁免携带我国移民法律及条例规定的有效护照、旅行证件、签证、准证或许可证。”
+
+该部指出，落实FDID体现该部持续致力善用数码科技加强国家边境安全，并为旅客提供更高效便捷的移民服务。
+
+欲知详情，可浏览移民局官网 www.imi.gov.my 。
+
+標籤：内政部元旦推外籍人士数码身份·MyNIISe现有用户无需重新注册、news malaysia
+
+
+---
 ### 特百惠委任唯一经销商续留大马市场
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d2499d54f1257731e0c8b375c89c906d6b29211532b24?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -662,7 +692,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -706,7 +736,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -748,7 +778,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -802,7 +832,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -836,7 +866,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -1190,7 +1220,9 @@ SOURCE: Parabilis Medicines, Inc.
 ---
 ### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
 
-*2026-12-18 17:53*
+*2026-12-18 17:53｜BERNAMA*
+
+YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
 
@@ -1198,41 +1230,13 @@ SOURCE: Parabilis Medicines, Inc.
 
 依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
 
-现场效率与商业可扩展性
-
 在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
 
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
-新加坡建筑业与太阳能领域的广阔市场机遇
-
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-* 强制性定期外立面检查 (PFI)： 根据新加坡建设局 (BCA) 的 PFI 制度，楼龄超过 20 年且高度超过 13 米的建筑必须每七年接受一次强制性外立面检查，其中包括对建筑外立面进行 100% 目视检查；经认证的无人驾驶航空系统 (UAS) 获认可用于安全、高效的航拍数据采集。 * 高密度高层建筑存量： 新加坡全岛拥有超过 10,000 栋组屋，以及数千座高层商业大厦、酒店、公寓和工业设施。如此密集的垂直城市环境，需要持续进行外墙清洗、重新粉刷前的准备工作及预防性维护。 * 屋顶太阳能快速扩张： 新加坡已提前实现最初设定的 2 吉瓦峰值 (GWp) 太阳能目标，并将全国太阳能部署目标上调至 2030 年达到 3 GWp、2035 年达到 4 GWp，覆盖超过 5,300 栋配备太阳能设施的 HDB 组屋、商业建筑屋顶、工业园区及有地住宅。随着装机容量不断增长，定期清洗太阳能电池板对于保障资产发电收益变得愈发重要。据国际能源署 (International Energy Agency) 光伏发电系统项目统计，太阳能电池板上积聚的污垢与污染物预计会导致全球约 4% 至 7% 的太阳能发电损失。
-
-相比传统绳索作业的关键运营优势 * 提升作业安全并减轻疲劳： 无人机作业大幅减少了技术人员在高处亲自作业、长时间悬空以及直接暴露于阳光下的需要。通过轮换多名持证无人机飞手，FacadeVision AI 能够在较长时间内保持高专注度与高产能，同时降低身体劳损。 * 降低锚点基建成本： 建筑物若无合适的屋面锚点，在开展绳索作业前，通常需要实施成本高昂的钻孔、锚点安装工程，并且还要取得专业工程师 (PE) 认证背书。无人机清洗无需进行此类结构改造，只需配备合格人员、落实场地安全规范并取得新加坡民航局 (CAAS) 相应审批即可作业。 * 改善可达性并保护物业： 由于无人机不会对屋顶结构施加物理重量，因此可安全清洗脆弱屋顶、玻璃雨棚及复杂建筑构件，同时降低结构或外立面受损风险，从而扩大清洗覆盖范围，使常规太阳能电池板维护更具可行性。
-
-可在此观看 FacadeVision AI 在另一项目中利用无人机清洗玻璃雨棚的短视频： https://www.youtube.com/shorts/HM1A65SFjUk
-
-YYForce 董事长兼集团首席执行官 Mike Fu 表示：“_在新加坡完成首个无人机清洗项目，是将实用型机器人技术与 AI 引入日常设施管理的重要里程碑。凭借六年来积累的一线绳索作业经验，我们的团队清楚传统作业方式的短板所在。虽然传统绳索作业在专项整改和重型工程中仍不可或缺，但无人机技术为新加坡各地的业主提供了一种更安全、更快速、更具可扩展性的日常外立面和太阳能电池板维护解决方案。_”
-
-展望未来，FacadeVision AI 计划将符合 CAAS 规范的无人机清洗与检测服务拓展至新加坡的商业写字楼、酒店物业、工业设施、公共组屋社区及住宅开发项目。
-
-关于 FacadeVision AI Pte. Ltd.
-
-FacadeVision AI Pte. Ltd. 是 YYForce Inc. 与 Integral Cleaning 在新加坡成立的合资企业，专注于提供无人机辅助及 AI 驱动的外立面检测、外墙清洗和太阳能电池板维护解决方案。
-
-关于 YYForce Inc.
-
-YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-安全港声明
-
-本新闻稿包含经修订的《1933 年证券法》第 27A 条及经修订的《1934 年证券交易法》第 21E 条所界定的前瞻性陈述，包括大型项目预估节省时间、无人机清洗与检测的市场需求，以及 FacadeVision AI 在新加坡扩展服务的计划。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括取得并维持新加坡民航局及其他监管审批；天气与现场条件；无人机设备的性能、可靠性与安全性；与空中作业相关的责任及保险风险；对公司合资伙伴的依赖；客户接受度；竞争；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。大型项目的时间节省估算基于单一已完成项目及管理层假设，实际结果可能有所不同。公司网站、YouTube 频道或本新闻稿提及的任何视频中所包含或可通过其访问的信息，均不并入本新闻稿，亦不构成本新闻稿的一部分。除法律要求外，公司无义务更新前瞻性陈述。
-
-投资者关系
+標籤：news malaysia
 
 
 ---

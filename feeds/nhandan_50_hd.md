@@ -1,3 +1,83 @@
+### 2026年学生就读人数最多的12个专业类别【图表新闻】
+
+*2026-12-26 12:58｜Nhan Dan Online*
+
+据越南教育与培训部统计，第一批次共有681881名学生办理大学入学手续，涉及24个主要学科门类。其中，选择人数最多的12个学科门类共有594217名新生，占总人数的87.1%。
+
+標籤：入学手续、教育、学科门类、培训、'入学手续、培训'
+
+
+---
+### 活力胡志明市——Vibrant Ho Chi Minh City 助力胡志明市品牌走向世界
+
+*2026-12-26 12:28｜Nhan Dan Online*
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFCX_N3S-NO2_rur0bLS0OzsNXwk0rqrrSiMpKMs_zgcfFxvHwkplSoISjD_SzM7s0/at9-1-ok20261207001136.jpg.webp"></div>
+
+从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
+
+胡志明市文化与体育局代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
+
+该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
+
+在纽约，胡志明市形象在时报广场区域的百老汇广场（Broadway Plaza）LED大屏上展播。活动自2026年11月20日起持续6周，直至跨年夜，面向往来曼哈顿中心的庞大人流，包括国际游客以及在美生活、学习的越南侨胞和留学生。
+
+在澳大利亚墨尔本，活动自2026年11月20日起持续4周，在中央商务区（CBD）及通往墨尔本机场沿线的三个重点位置的LED屏幕上投放，同步触达市中心游客、航空口岸旅客以及计划返乡迎接2027年丁未春节的旅澳越南侨胞。
+
+在德国柏林，活动在波茨坦广场和亚历山大广场两大旅游中心半径2公里范围内的公交车站共布设99块LED屏幕，自2026年11月20日起持续投放4周。
+
+据胡志明市文化与体育局介绍，除海外宣传外，该活动还在市内新山一国际机场、阮惠步行街等重要地点的LED屏幕系统上同步播出，旨在建立起国际传播与游客实际体验之间的联系。
+
+下一阶段，胡志明市文化与体育局将继续将该宣传活动与年底一系列特色文化、艺术、体育和节庆活动相结合，把LED屏幕上的视觉印象转化为游客到访胡志明市的真实、难忘体验，助力本市文化旅游品牌进一步走近国际公众，为年底旅游旺季及今后几年进一步提升目的地吸引力注入新动力。
+
+標籤：胡志明市、旅游、时报广场、澳大利亚、'胡志明市、澳大利亚'
+
+
+---
+### 越南总理黎明兴就任后首次访华：时机特殊 意义多重
+
+*2026-12-26 12:26｜Nhan Dan Online*
+
+应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
+
+谈到越南政府总理黎明兴此访的意义与展望时，张建国大使从双边和多边层面进行了充分的解读。
+
+双边层面，此访延续了2026年中越高层密集互动的势头。此前越共中央总书记、国家主席苏林于4月对华进行国事访问，双方发表联合声明，明确将铁路合作作为两国战略合作新亮点，并签署了同登—河内、芒街—下龙湾—海防标准轨铁路线路规划项目实施协议。6月，李强总理同黎明兴总理通电话，保持战略沟通。此访有望进一步推动铁路互联互通、跨境经济合作区、数字经济等共识落地。
+
+多边层面，越南作为澜湄合作下一任共同主席国，此访兼具“接棒”与“衔接”功能。2026年恰逢澜湄合作十周年，各方正推动机制从“成长期”迈向“提质期”。黎明兴总理在此节点亲自率团出席会议，有助于确保主席国交接的平稳过渡，并将自身关切的九龙江三角洲可持续发展、水资源合作等议题纳入下一阶段议程。
+
+鉴于中越已建立外交、国防、公安“3+3”战略对话机制并在2026年3月举行首次部长级会议，双方在安全与执法领域的协调基础更为扎实。此访有望在跨境铁路融资与技术标准对接、农产品贸易便利化、澜湄专项基金项目新增支持等方面取得可视成果。
+
+成果预期方面，张建国大使认为，鉴于中越已建立外交、国防、公安“3+3”战略对话机制并在2026年3月举行首次部长级会议，双方在安全与执法领域的协调基础更为扎实。此访有望在跨境铁路融资与技术标准对接、农产品贸易便利化、澜湄专项基金项目新增支持等方面取得可视成果。
+
+有关澜湄合作十年成果与越南在该机制中的角色，张建国大使表示，澜湄合作启动十年来，已成为次区域最具活力的机制之一。六国政治互信显著增强，中柬、中老、中缅、中泰、中越先后宣布构建命运共同体，澜湄地区实现了双多边命运共同体建设全覆盖。
+
+互联互通方面，中老铁路运营已满四年，累计发送旅客超6250万人次、货物超7250万吨，跨境运输商品种类拓展至3800余种，成为中国与东盟之间的国际物流黄金大通道。中国连续多年保持越南、柬埔寨、缅甸、泰国最大贸易伙伴地位，越南则是中国在东盟内最大贸易伙伴。合作领域从水资源、农业延伸至创新走廊、跨境执法安全等新兴议题，2025年外长会以“金色10年”为主题，就打造澜湄合作“2.0版”达成共识。
+
+张建国大使强调，越南在这一机制中既是积极参与者，也是关键推动者。在务实合作层面，老街—河内—海防标准轨铁路项目第一部分已于2025年12月正式开工，两国铁路互联互通迈出实质性步伐。在民生领域，澜湄合作专项基金支持的金瓯省净水项目有效缓解了当地居民用水困难。在安全合作层面，越南于2026年正式加入澜湄综合执法安全合作中心，成为完善区域执法安全机制的重要里程碑。尤为值得关注的是，越南还将接任澜湄合作共同主席国，将在机制升级进程中发挥承上启下的关键作用。
+
+越南在这一机制中既是积极参与者，也是关键推动者······尤为值得关注的是，越南还将接任澜湄合作共同主席国，将在机制升级进程中发挥承上启下的关键作用。
+
+有关中越两国在多边机制中的协调配合方向，张建国大使特别谈到，近年来，中越两国在APEC、澜湄合作、联合国、中国—东盟等框架内的协调已有良好基础。2026年APEC领导人非正式会议在深圳举行，越南作为2027年东道主，双方在议程衔接上具备天然合作空间。联合声明亦明确双方将继续加强在联合国、世贸组织、亚太经合组织、金砖国家、亚欧会议、中国—东盟、澜湄合作等框架内协调配合，在国际组织职位竞选中相互支持。
+
+张建国大使认为，未来可从三个维度深化中越两国在多边机制中的协调配合：
+
+首先，以澜湄合作主席国交接为契机强化机制协同。越南接任共同主席国后，中越可在“澜湄合作2.0版”议程设计中形成合力，将创新走廊、数字互联、绿色转型等新增长点纳入共同优先方向，同时衔接中国—东盟自贸区升级版建设，避免机制碎片化。
+
+其二，以APEC东道主接力为纽带提升区域议程影响力。中国与越南连续主办APEC，为两国协调亚太经贸规则议程提供了罕见窗口。双方可在供应链韧性、数字经济规则、包容性增长等议题上预先对表，确保两年议程的连贯性，共同维护亚太合作的正向势头。
+
+第三，以非传统安全合作为增量拓展多边协作深度。越南正式加入澜湄执法合作中心后，中越在打击跨境电信诈骗、毒品走私、人口贩运等领域的多边联合行动能力将显著提升。双方可推动将执法合作经验向中国—东盟框架推广，使澜湄实践成为区域安全公共产品供给的示范样本。
+
+张建国大使总结道，中越在多边框架内的协调正从“相互支持”走向“议程共建”。在地区格局深刻演变背景下，两国以务实合作锚定共同利益，以机制协调管控分歧外溢，既服务于各自发展目标，也为澜湄地区乃至亚太的和平稳定注入确定性。（完）
+
+標籤：中国、澜湄合作、张建国大使、黎明兴总理、'中国、黎明兴总理'
+
+
+---
 ### 越共中央总书记、国家主席苏林主持召开越共中央对外与融入国际指导委员会会议
 
 *2026-12-25 23:05｜更新：2026-12-26 06:05｜Nhan Dan Online*
@@ -16,7 +96,7 @@
 
 国会主席陈青敏建议，对外工作要紧密服务国家经济增长目标，继续完善体制机制，推动各项承诺落地见效；同时，加强面向海外越南人的宣传工作，帮助侨胞深入了解党和国家的路线、方针和政策，并制定具体计划，保护、传承越南语和民族文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PWmtExZRQ7AvgMi4NDe6W9jNGvLHoTm4iqV0DQ2f6sHA%2F2026-12-25tbt6.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PWmtExZRQ7AvgMi4NDe6W9jNGvLHoTm4iqV0DQ2f6sHA/2026-12-25tbt6.png.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年工作总结暨2027年工作部署会议现场。（登科 摄）
 
@@ -40,69 +120,9 @@
 
 越共中央对外与融入国际指导委员会12月25日下午在河内举行2026年工作总结暨2027年工作部署会议。越共中央总书记、国家主席、指导委员会主任苏林主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDhoYb7Qx3G5U2qSPOwmQYqaOS6F1UhFiQNZ2GDe9Klc9A%2F261225bct01.png.avif&q=75"></div><p align="center"><em>越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会就2026年民众情况和民运工作举行工作会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDhoYb7Qx3G5U2qSPOwmQYqaOS6F1UhFiQNZ2GDe9Klc9A/261225bct01.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会就2026年民众情况和民运工作举行工作会议。</em></p>
 
 標籤：越共中央对外与融入国际指导委员会、'越共中央对外与融入国际指导委员会'
-
-
----
-### 中国学者：越南在推动湄公河—澜沧江合作中发挥重要作用
-
-*2026-12-25 23:04｜更新：2026-12-26 06:04｜Nhan Dan Online*
-
-作为湄公河下游流域的重要沿岸国家，越南不仅深度参与了澜沧江-湄公河合作机制（LMC）的形成与发展进程，更在推动实质性合作、协调利益分配及加强次区域合作框架互联互通方面作出了积极贡献。越南的积极与负责任参与，为巩固该机制的包容性、平衡性及多边化发挥了重要作用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhe02Vkk6b9kt5hfZk3oeEWA%2F2026-12-25a09.png.webp&q=75"></div>
-
-据越通社报道，在湄澜合作机制成立与发展的十周年之际接受越通社驻京记者的采访时，北京外国语大学东南亚研究中心主任米良教授指出，越南是湄澜合作从初创走向成熟的核心推动力量之一。
-
-米良教授表示，越南自机制启动之初便深度参与全流程建设。越南始终以“积极、负责任的流域沿岸国”身份参与湄澜合作，秉持自身奉行的独立、自主、多边化、多样化外交路线，既深度融入湄澜合作整体进程，又充分结合自身区位优势与发展需求，推动湄澜合作与其他湄公河次区域合作框架形成协同互补，在平衡区域利益、兼顾多元诉求方面发挥了不可替代的协调作用。
-
-谈到越南的具体贡献与实践行动时，米良教授表示，在湄澜合作机制正式启动前的筹备期，越南是核心参与方之一，主动围绕合作基本原则、组织架构设计、优先合作领域提出系统性方案，其中关于水资源协同管理、跨境经济互联互通的具体建议，得到其他成员国的广泛认同并最终落地。
-
-米良教授表示，自该机制启动之初，越南便以积极、负责任的沿岸国家身份深度参与了整个建设进程。基于独立自主、全方位和多边化的外交路线，越南既主动参与共同合作进程，又结合自身地理优势与发展需求，推动湄公河—澜沧江合作机制同其他大湄公河次区域合作框架之间的协调与互补。他认为，越南实现区域内各国利益平衡和关系协调，从而有助于保持该机制的开放性与包容性，并推动互利共赢的合作。
-
-越南围绕合作原则、组织架构以及优先领域提出的各项建议，特别是关于加强水资源联合管理与深化跨境经济互联互通的倡议，为该机制的建立奠定了重要基础。
-
-在互联互通领域，越南积极推动跨境公路、铁路、口岸升级等基础设施项目落地，打通越南—东盟—中国的跨境物流通道，大幅提升次区域供应链流通效率。
-
-在民生领域，米良教授认为，湄澜合作专项基金在越南全国范围内落地了近百个项目，覆盖智慧农业、农村基建、教育医疗、清洁供水等多个领域，切实改善了越南多地基层民众的生活福利，助力地方经济发展。
-
-米良教授还强调了越南作用的独特价值。越南地处湄澜流域下游，是湄公河三角洲的核心所在，其深度参与湄澜合作，让全流域从上游到下游的发展诉求得到更充分的兼顾，有效提升了湄澜合作的包容性与代表性。
-
-越南在数字经济、跨境物流、现代农业等领域的发展经验，也通过湄澜合作平台向其他成员国分享，丰富了次区域合作的经验储备，为湄澜合作打造多元包容的2.0版本提供了重要支撑。
-
-米良教授指出，作为奉行独立自主外交路线的负责任成员国，越南的参与也让湄澜合作的多边属性更加凸显，进一步强化了机制“六国共商、共建、共享”的核心底色，助力湄澜合作始终沿着平等协商、互利共赢的方向持续推进。（完）
-
-標籤：湄公河—澜沧江合作、水资源、互联互通、'湄公河—澜沧江合作、互联互通'
-
-
----
-### 越南教育培训部公布2026年十大突出成果
-
-*2026-12-25 23:03｜更新：2026-12-26 06:04｜Nhan Dan Online*
-
-越南教育与培训部12月25日公布教育行业2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhNWogiWvAcjDicGJRqurjevCfhIj7g9pJOP6nmE0u65M%2F2026-12-25a11-9057.png.webp&q=75"></div>
-
-据越通社报道，2026年，与教育培训领域有关的四部法律和一项决议同步生效，包括《教师法》《教育法》若干条款修改补充法、《高等教育法》《职业教育法》和关于促进教育培训突破性发展的若干特殊机制和政策的第248/2025/QH15号决议。
-
-自2026—2027学年起，19个边境乡的108所九年一贯制寄宿学校投入运行，满足11.3万多名学生学习需求。该部还推进公立教育机构重组，精简牵头单位，集中投资资源。
-
-另一值得注意的成果是自2026—2027学年起在全国统一使用一套教科书，同时加快免费教科书路线图，预计自2028—2029学年实施。3至5岁儿童学前教育普及、初中义务教育、奖学金和学费支持政策继续为学习者扩大学习机会。
-
-在人力资源培训方面，STEM组大学确认入学人数占33.6%；约11万名学生就读关键工程和战略技术专业。该行业已批准103个天才工程师、硕士培养项目和59个半导体微电路培养项目。
-
-科学技术和创新创造活动出现积极转变。2026年，高等教育机构有26424篇科研项目被Scopus收录，同比增长22.4%；33所机构进入QS亚洲排行榜。近520份专利申请和1022项可转让产品，其中包括5G芯片、光子芯片和机器人。
-
-数字化转型和人工智能应用继续得到推进。该行业已数字化99%学习者数据、教育机构数据和8500万份文凭、证书；投入运行3个国家数字平台，同时在普通教育开展AI教学内容。
-
-在国际和地区奥林匹克竞赛中，越南学生共获15枚金牌、21枚银牌、7枚铜牌和一张奖状。国际合作方面，共签署10份合作文件，推动培育培训、科学研究和技术发展对接。
-
-上述成果为教育行业继续推进革新、提高培训质量并满足新阶段国家发展要求奠定基础。（完）
-
-標籤：教育与培训部、2026年十大重要成果、'教育与培训部、2026年十大重要成果'
 
 
 ---
@@ -122,7 +142,7 @@
 
 2027年“家乡之春”活动的一大新亮点是预计首次在活动框架内组织优秀海外侨胞代表团前往义安省瞻仰胡志明主席故乡。义安省是克服诸多困难与挑战、跃升为经济增长较快地区之一的地方，同时在海外拥有众多同乡会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PYNpNeql0vMJroaWHOU1aWZM1SdO0AHEUrQ718rmLG3g%2F2026-12-25a10-1877.png.avif&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PYNpNeql0vMJroaWHOU1aWZM1SdO0AHEUrQ718rmLG3g/2026-12-25a10-1877.png.avif"></div>
 
 越南外交部副部长黎氏秋姮。（图片来源：越南外交部海外越南人国家委员会官网）
 
@@ -150,7 +170,7 @@
 
 越南工商联合会（VCCI）副主席阮光荣认为， VCCI将继续发挥越南企业与国际商界之间的桥梁纽带作用，主动与外交部及相关机构配合，有效开展民间外交工作，特别是在筹备和实施2027越南APEC年过程中。VCCI将积极动员企业界参与，推动提出旨在改善区域营商环境的建议，并助力成功举办亚太经合组织工商领导人峰会（APEC CEO Summit）。VCCI拥有63年贸易与投资促进经验，建立了涵盖200个国际合作伙伴的网络，并长期参与包括亚太经合组织工商咨询理事会（ABAC）在内的多项区域合作机制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9MdHXhS6UnZP3dWd41_xJa58KKOsJEpSGFPL0hrzqmb-w%2F2026-12-25a08.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9MdHXhS6UnZP3dWd41_xJa58KKOsJEpSGFPL0hrzqmb-w/2026-12-25a08.png.avif?w=1200&ssl=1&quality=75"></div>
 
 参加会议的代表。（图片来源：越通社）
 
@@ -172,7 +192,7 @@
 
 12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向和重点任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gG2CrAM8rg2mRfe8-MO32eL70nuW8k7DAuCQ0s4p1EjQ%2Fvnanet-kieu-bao.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gG2CrAM8rg2mRfe8-MO32eL70nuW8k7DAuCQ0s4p1EjQ/vnanet-kieu-bao.png.webp?w=1200&ssl=1&quality=75"></div>
 
 越南外交部副部长黎氏秋姮在会上高度评价新闻媒体机构的支持与配合，认为各媒体及时、全面地报道越南各项对外活动，为2026年国家外交工作取得成功作出了贡献。
 
@@ -210,35 +230,35 @@
 
 越共中央总书记、国家主席苏林12月25日上午在党中央总部主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct02.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q/261225bct02.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q%2F261225bct03.png.avif&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q/261225bct03.png.avif"></div>
 
 越共中央委员、中央民运、阵线及中央各团体党委常务副书记阮飞龙在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q%2F261225bct04.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q/261225bct04.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct05.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q/261225bct05.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央政治局委员、中央书记处书记、中央民运、阵线及中央各团体党委书记、越南祖国阵线中央委员会主席裴氏明怀在会上发言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct06.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q/261225bct06.png.avif?w=1200&ssl=1&quality=75"></div>
 
 党、国家领导同志和各位代表出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct07.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q/261225bct07.png.avif?w=1200&ssl=1&quality=75"></div>
 
 中央民运、阵线及中央各团体党委常委会同志出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct08.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q/261225bct08.png.avif?w=1200&ssl=1&quality=75"></div>
 
 各位代表出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct09.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q/261225bct09.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林和党、国家领导人同与会代表合影。
 
@@ -420,45 +440,35 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林出席越共中央办公厅2027年任务部署会议【组图】
+### 中国学者：越南在推动湄公河—澜沧江合作中发挥重要作用
 
-*2026-12-24 21:37｜更新：2026-12-24 22:57｜Nhan Dan Online*
+*2026-12-25 23:04｜更新：2026-12-26 06:04｜Nhan Dan Online*
 
-12月24日下午在河内，越共中央总书记、国家主席苏林出席越共中央办公厅2026年工作总结暨2027年任务部署会议。
+作为湄公河下游流域的重要沿岸国家，越南不仅深度参与了澜沧江-湄公河合作机制（LMC）的形成与发展进程，更在推动实质性合作、协调利益分配及加强次区域合作框架互联互通方面作出了积极贡献。越南的积极与负责任参与，为巩固该机制的包容性、平衡性及多边化发挥了重要作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dU0vBRdNVWO-hDSJiklOdE%2F2-7526.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhe02Vkk6b9kt5hfZk3oeEWA%2F2026-12-25a09.png.webp&q=75"></div>
 
-越共中央总书记、国家主席苏林同各位领导和与会代表出席会议。
+据越通社报道，在湄澜合作机制成立与发展的十周年之际接受越通社驻京记者的采访时，北京外国语大学东南亚研究中心主任米良教授指出，越南是湄澜合作从初创走向成熟的核心推动力量之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_ebLJMkm64wydfli7iywE70%2F3-8573.jpg.avif&q=75"></div>
+米良教授表示，越南自机制启动之初便深度参与全流程建设。越南始终以“积极、负责任的流域沿岸国”身份参与湄澜合作，秉持自身奉行的独立、自主、多边化、多样化外交路线，既深度融入湄澜合作整体进程，又充分结合自身区位优势与发展需求，推动湄澜合作与其他湄公河次区域合作框架形成协同互补，在平衡区域利益、兼顾多元诉求方面发挥了不可替代的协调作用。
 
-越共中央办公厅领导及与会代表出席会议。
+谈到越南的具体贡献与实践行动时，米良教授表示，在湄澜合作机制正式启动前的筹备期，越南是核心参与方之一，主动围绕合作基本原则、组织架构设计、优先合作领域提出系统性方案，其中关于水资源协同管理、跨境经济互联互通的具体建议，得到其他成员国的广泛认同并最终落地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_e9eYm_iTu-sLHzwQTu4s3w%2F4-5111.jpg.avif&q=75"></div>
+米良教授表示，自该机制启动之初，越南便以积极、负责任的沿岸国家身份深度参与了整个建设进程。基于独立自主、全方位和多边化的外交路线，越南既主动参与共同合作进程，又结合自身地理优势与发展需求，推动湄公河—澜沧江合作机制同其他大湄公河次区域合作框架之间的协调与互补。他认为，越南实现区域内各国利益平衡和关系协调，从而有助于保持该机制的开放性与包容性，并推动互利共赢的合作。
 
-越共中央委员、中央办公厅主任阮海宁在会上发言。
+越南围绕合作原则、组织架构以及优先领域提出的各项建议，特别是关于加强水资源联合管理与深化跨境经济互联互通的倡议，为该机制的建立奠定了重要基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fQwB1n6ZgVAXGniSFmEJzL%2F1-3142.jpg.avif&q=75"></div>
+在互联互通领域，越南积极推动跨境公路、铁路、口岸升级等基础设施项目落地，打通越南—东盟—中国的跨境物流通道，大幅提升次区域供应链流通效率。
 
-苏林总书记、国家主席在会上发表指导性讲话。
+在民生领域，米良教授认为，湄澜合作专项基金在越南全国范围内落地了近百个项目，覆盖智慧农业、农村基建、教育医疗、清洁供水等多个领域，切实改善了越南多地基层民众的生活福利，助力地方经济发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_e3Hm-I9j5xH4K9KjkM_1aR%2F2-8532.jpg.avif&q=75"></div>
+米良教授还强调了越南作用的独特价值。越南地处湄澜流域下游，是湄公河三角洲的核心所在，其深度参与湄澜合作，让全流域从上游到下游的发展诉求得到更充分的兼顾，有效提升了湄澜合作的包容性与代表性。
 
-苏林总书记、国家主席在会上发表指导性讲话。
+越南在数字经济、跨境物流、现代农业等领域的发展经验，也通过湄澜合作平台向其他成员国分享，丰富了次区域合作的经验储备，为湄澜合作打造多元包容的2.0版本提供了重要支撑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fTZCkaZihRauTx624EFYB6%2F5-8747.jpg.avif&q=75"></div>
+米良教授指出，作为奉行独立自主外交路线的负责任成员国，越南的参与也让湄澜合作的多边属性更加凸显，进一步强化了机制“六国共商、共建、共享”的核心底色，助力湄澜合作始终沿着平等协商、互利共赢的方向持续推进。（完）
 
-越共中央委员、中央办公厅主任阮海宁向优秀个人颁发二等和三等劳动勋章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cC9nnx7OgZMAFOgwsTh1ud%2F6-9971.jpg.avif&q=75"></div>
-
-越共中央委员、中央办公厅主任阮海宁向优秀集体和个人颁发政府竞赛旗及政府总理奖状。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_ecWjH5M-5sePhwX61-zsJL%2F3-956.jpg.avif&q=75"></div>
-
-苏林总书记、国家主席同与会代表合影。（登科 摄）
-
-標籤：苏林、中央办公厅、任务部署会议、'苏林、任务部署会议'
+標籤：湄公河—澜沧江合作、水资源、互联互通、'湄公河—澜沧江合作、互联互通'
 
 
 ---
@@ -468,7 +478,7 @@
 
 向海外开展线上销售要求企业深入理解市场、制定契合的营销策略并实现高效运营。不同的市场需要采取差异化的切入方式与销售组织模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhO0t7FNKjOdtp7D3kI_5KQw%2F2026-12-25a14.png.webp&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhO0t7FNKjOdtp7D3kI_5KQw/2026-12-25a14.png.webp"></div>
 
 Mr. Phin品牌诞生于2021年，依托拥有超过30年咖啡生产经验的芳薇咖啡。该品牌于2025年9月开设美国TikTok Shop店铺。自2026年5月起，企业在“Beyond Vietnam - 越南商品启航”倡议下加大业务拓展力度，并于2026年5月22日收获首笔订单。
 
@@ -500,7 +510,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 据胡志明市各出口加工区和工业园区管理委员会统计，2026年该市各出口加工区、工业园区及自由贸易区吸引投资总额预计超过166.5亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhknXg8_MCzokRn8gyMm70Rg%2F2026-12-25a13.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhknXg8_MCzokRn8gyMm70Rg/2026-12-25a13.png.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，各自由贸易区吸引注册投资总额超过255.478万亿越盾（约合98亿多美元）。各出口加工区和工业园区吸引投资预计达68亿美元，完成2026年年度计划（42.5亿美元）的158.93%。在各出口加工区和工业园区的外商直接投资（FDI）预计超过50亿美元，其中包括120个新批项目（注册总额超37亿美元）和164个增资项目（增资总额超13亿美元）。
 
@@ -526,7 +536,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 本次活动是2026年第十一届大叻花卉节的12项主要活动之一，由林同省投资、贸易与旅游促进中心协办，旨在打造一个规模化、具有联动效应和辐射力的产品展示与贸易交流平台。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagWn179hfz3ZXn92U7EBz5QeQ7eLTZ5qgOcH71XJjh1u%2F14.jpg.avif&q=75"></div><p align="center"><em>林同省人民委员会副主席阮玉福在活动上发表讲话。（宝文 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagWn179hfz3ZXn92U7EBz5QeQ7eLTZ5qgOcH71XJjh1u/14.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>林同省人民委员会副主席阮玉福在活动上发表讲话。（宝文 摄）</em></p>
 
 在活动上，林同省人民委员会副主席阮玉福强调，凭借独特的自然条件、气候和土壤以及传统生产优势，该省形成了多个特色农业产区，产出一批品质优良、附加值高的产品，受到国内外市场的认可。其中，茶叶、咖啡、葡萄酒、蔬菜、花卉和OCOP产品是林同省最具代表性的特色产品，彰显了当地的形象、品牌和地域特色。
 
@@ -534,41 +544,17 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 本次活动共有120家单位参与，其中30家企业参加茶叶、咖啡、葡萄酒及OCOP特色产品街区活动，另有90家企业、合作社和生产经营单位参加蔬菜花卉集市。众多行业、产品和品牌汇聚于此，形成丰富多样的展示和交易空间，让当地居民和游客有机会了解、体验和选购林同省特色产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtauMJUoZXelCS0_b8YFfgdyYn-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>当地居民和游客体验林同省特色产品。（宝文 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtauMJUoZXelCS0_b8YFfgdyYn-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>当地居民和游客体验林同省特色产品。（宝文 摄）</em></p>
 
 活动期间，越南农业与环境部农业贸易促进中心还设立越南OCOP产品展示区，吸引来自全国16个省市的50多家企业和合作社参展。
 
 林同省女企业家协会将设立一个联合展位，推广由女性经营者生产的OCOP产品，并于12月31日下午举办女企业家奥黛走秀活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanr5ePZZD8RlER_LXaz4GeIn-oJDRa8DENpxTrjPgc-6%2F6.jpg.avif&q=75"></div><p align="center"><em>活动汇聚多个行业的特色产品和知名品牌，打造内容丰富、形式多样的展示空间，让当地居民和游客有机会现场了解、体验和品尝林同省特色产品。（宝文 摄）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanr5ePZZD8RlER_LXaz4GeIn-oJDRa8DENpxTrjPgc-6/6.jpg.avif"></div><p align="center"><em>活动汇聚多个行业的特色产品和知名品牌，打造内容丰富、形式多样的展示空间，让当地居民和游客有机会现场了解、体验和品尝林同省特色产品。（宝文 摄）</em></p>
 
 林同省领导希望茶叶、咖啡、葡萄酒及OCOP特色产品街区和蔬菜花卉集市能成为温馨的相聚之地，汇聚林同大地的物产精华与人文特色，促进文化交流和经贸合作，展现家乡物产的魅力，让每一位到访的居民和游客都能在2026年第十一届大叻花卉节期间收获愉快的体验、美好的印象和难忘的回忆。（完）
 
 標籤：林同省、特色产品街区、物产精华、文化交流、'林同省、文化交流'
-
-
----
-### 芹苴市举办第二届水乡文化节暨2027年迎新系列活动
-
-*2026-12-25 19:01｜Nhan Dan Online*
-
-12月24日下午，在2026年年终新闻发布会上，芹苴市文化体育与旅游局副局长黎明俊表示，芹苴市人民委员会将举办2026年第二届水乡文化节暨2027年迎新系列活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gkQ5kGs5fCN2bjHMxWm0VjXKuj793rGz85MS70_HQVrA%2F2512cantho1.jpg.webp&q=75"></div>
-
-活动将于2026年12月30日至2027年1月4日举行，主要举办地点包括宁桥坊、丐溪坊和芹苴市人民委员会办公驻地。
-
-活动的首个亮点是将于12月30日19时在宁桥码头步行桥区域举行的开幕式文艺演出。演出舞台设计独特，搭建在水面上相互连接的驳船之上，节目融合光影投影、水上音乐表演、舞台烟花和无人机灯光秀等多种表演形式，并有众多知名艺人参与。
-
-文化节期间，当地居民和游客将有机会体验独具越南西南部特色的文化空间。
-
-特别是，12月31日晚，后江公园将上演精彩纷呈的2027年跨年倒计时灯光音乐盛会，汇聚众多知名艺人，并于2027年1月1日零时以绚丽的高空烟花表演落下帷幕。
-
-此外，新年伊始，芹苴市人民委员会办公驻地将向公众开放，迎接游客前来观赏景观小品和热气球，并欣赏令人印象深刻的3D光影投影秀。
-
-系列活动不仅营造欢乐喜庆的新年氛围，还有助于弘扬水乡文化特色，宣传芹苴市充满活力、重情重义、可持续发展的城市形象。（完）
-
-標籤：芹苴市、第二届水乡文化节、芹苴市人民委员会、'芹苴市、芹苴市人民委员会'
 
 
 ---
@@ -716,13 +702,41 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 
 ---
+### 越南教育培训部公布2026年十大突出成果
+
+*2026-12-25 23:03｜更新：2026-12-26 06:04｜Nhan Dan Online*
+
+越南教育与培训部12月25日公布教育行业2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhNWogiWvAcjDicGJRqurjevCfhIj7g9pJOP6nmE0u65M/2026-12-25a11-9057.png.webp?w=1200&ssl=1&quality=75"></div>
+
+据越通社报道，2026年，与教育培训领域有关的四部法律和一项决议同步生效，包括《教师法》《教育法》若干条款修改补充法、《高等教育法》《职业教育法》和关于促进教育培训突破性发展的若干特殊机制和政策的第248/2025/QH15号决议。
+
+自2026—2027学年起，19个边境乡的108所九年一贯制寄宿学校投入运行，满足11.3万多名学生学习需求。该部还推进公立教育机构重组，精简牵头单位，集中投资资源。
+
+另一值得注意的成果是自2026—2027学年起在全国统一使用一套教科书，同时加快免费教科书路线图，预计自2028—2029学年实施。3至5岁儿童学前教育普及、初中义务教育、奖学金和学费支持政策继续为学习者扩大学习机会。
+
+在人力资源培训方面，STEM组大学确认入学人数占33.6%；约11万名学生就读关键工程和战略技术专业。该行业已批准103个天才工程师、硕士培养项目和59个半导体微电路培养项目。
+
+科学技术和创新创造活动出现积极转变。2026年，高等教育机构有26424篇科研项目被Scopus收录，同比增长22.4%；33所机构进入QS亚洲排行榜。近520份专利申请和1022项可转让产品，其中包括5G芯片、光子芯片和机器人。
+
+数字化转型和人工智能应用继续得到推进。该行业已数字化99%学习者数据、教育机构数据和8500万份文凭、证书；投入运行3个国家数字平台，同时在普通教育开展AI教学内容。
+
+在国际和地区奥林匹克竞赛中，越南学生共获15枚金牌、21枚银牌、7枚铜牌和一张奖状。国际合作方面，共签署10份合作文件，推动培育培训、科学研究和技术发展对接。
+
+上述成果为教育行业继续推进革新、提高培训质量并满足新阶段国家发展要求奠定基础。（完）
+
+標籤：教育与培训部、2026年十大重要成果、'教育与培训部、2026年十大重要成果'
+
+
+---
 ### 永隆省确立越南自然洲渚体系最多地方纪录
 
 *2026-12-25 23:02｜更新：2026-12-26 06:02｜Nhan Dan Online*
 
 12月25日，永隆省文化、体育和旅游厅举行2026年全省旅游活动总结会议，并公布“越南自然洲渚体系最多地方”纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhKLnsGJgNZ07uRBZW8JPA-w%2F2026-12-25a12.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhKLnsGJgNZ07uRBZW8JPA-w/2026-12-25a12.png.webp?w=1200&ssl=1&quality=75"></div>
 
 永隆省人民委员会副主席阮黄善在会议上表示，旅游促进、宣传、对接、合作活动日益扩大，有助于提高永隆在越南旅游版图上的地位。2027年，该省力争接待游客近700万人次，逐步使旅游成为经济增长动力之一。
 
@@ -742,7 +756,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 在2026年世界经济面临诸多不利因素的背景下，欧亚经济联盟（EAEU）成为一个值得关注的亮点。近日在俄罗斯举行的最高欧亚经济理事会会议上通过的一系列决策进一步明确了欧亚经济联盟在逐步形成的多极世界中确立自身作为独立自主的经济中心地位的目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gNNijsrPTa6qIAwNicgIbVpCk1RNfCdzf9gd5gFU7d6Q%2F2512au.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gNNijsrPTa6qIAwNicgIbVpCk1RNfCdzf9gd5gFU7d6Q/2512au.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 在全球地缘政治格局日益碎片化的背景下，欧亚经济空间依然展现出值得肯定的发展韧性。由俄罗斯、白俄罗斯、哈萨克斯坦、亚美尼亚和吉尔吉斯斯坦五个成员国组成的欧亚经济联盟通过不断巩固共同价值链，逐步化解外部压力。这一成果最有力的佐证是联盟内部贸易额保持良好增长势头，预计到年底将突破1000亿美元的历史性关口。
 
@@ -772,7 +786,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 *2026-12-25 19:01｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE_yIwVOHX_zSlaJDCTusQcRERNoqXBWcfIL9aoen7qXDlmhhrD6qafoiYEFFWffmzwojyJekmZQRUEmECYTNxhds2tBL6vg7CfG8_E1NePT3QBoFSdrXKv-wky--wTiXJB1tiCQ1MHFSTLIikQUTl59Nb180TXD3EF8BHwST0486Rzu0-PxADBZ047-qi_E7VCA2NyvybNtmMQ21Qv2blA8qEpXY7SMWsuKVltod04nSj0DNST7TDxY_wKCt7ElxIn-oJDRa8DENpxTrjPgc-6%2F3-dai-dien-lanh-dao-tinh-ca-mau-vietnam-airlines-va-cac-don-vi-lien-quan-chup-anh-luu-niem-tai-su-kien-danh-dau-viec-khoi-phuc-ket-noi-hang-khong-giua-tp-ho-chi-minh-va-ca-mau-anh-vna.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE_yIwVOHX_zSlaJDCTusQcRERNoqXBWcfIL9aoen7qXDlmhhrD6qafoiYEFFWffmzwojyJekmZQRUEmECYTNxhds2tBL6vg7CfG8_E1NePT3QBoFSdrXKv-wky--wTiXJB1tiCQ1MHFSTLIikQUTl59Nb180TXD3EF8BHwST0486Rzu0-PxADBZ047-qi_E7VCA2NyvybNtmMQ21Qv2blA8qEpXY7SMWsuKVltod04nSj0DNST7TDxY_wKCt7ElxIn-oJDRa8DENpxTrjPgc-6/3-dai-dien-lanh-dao-tinh-ca-mau-vietnam-airlines-va-cac-don-vi-lien-quan-chup-anh-luu-niem-tai-su-kien-danh-dau-viec-khoi-phuc-ket-noi-hang-khong-giua-tp-ho-chi-minh-va-ca-mau-anh-vna.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南航空总公司（Vietnam Airlines）于12月24日重新开通胡志明市至金瓯航线，并采用载客量更大的空客A321机型执飞，以提升运输能力，更好满足旅客出行需求，加强通往金瓯省的航空联系。
 
@@ -931,48 +945,6 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 在海上，越南海警第二区司令部严格落实各级值班制度，加强24小时全天候观察值守，确保及时发现、跟踪和监控所有在交界海域作业的渔船；结合巡逻执法，提前防范和处置潜在的违反IUU捕捞相关规定的行为，重点防止越南渔船非法捕捞，全力推动解除IUU“黄牌”警告。（完）
 
 標籤：加强渔船、防范、非法捕捞行为、越南国家渔业数据库、违反IUU规定行为、'加强渔船、违反IUU规定行为'
-
-
----
-### 将科学技术融入增长脉络
-
-*2026-12-25 12:02｜Nhan Dan Online*
-
-在越共中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57-NQ/TW号决议近两年后，该决议的落实正迎来一场重要考验：将政治决心转化为经济价值。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iLycfpLZRVI_7d3Ivlfcp8dBwce0hWe-z5WwRMHY0I2w%2F2512congnghe.jpg.webp&q=75"></div>
-
-回顾第57-NQ/TW号决议颁布近两年来的历程，资源投入的流向是顶层思维转变最清晰的证明。越南科学技术部部长武海军表示，该领域的财政预算已从2025年的75万亿越盾增至2026年的95万亿越盾，并预计在2027年达到120万亿越盾。
-
-这笔“种子资金”迅速激发了数字技术产业的活力。2025年，全行业营收达2150亿美元，出口额突破1720亿美元，较2024年分别增长36%和30%。这一加速势头丝毫未见减弱，2026年前10个月，全行业营收估计已达2546亿美元，出口额达2120亿美元，同比分别增长53%和46.2%。
-
-伴随亮眼的出口数据，国家数字基础设施也实现强劲突破，使越南跻身全球移动互联网网速最快的8个国家之列。越南工程师不再置身事外，已初步掌握多项具有战略意义的核心技术，包括5G网络、机器人、无人机（UAV）、人工智能（AI）摄像头以及疫苗生产技术。
-
-从一个正在成长的市场视角来看，创新生态系统已初具雏形，拥有约4000家创新型初创企业、200多家投资基金以及67家支持机构。截至2026年10月25日，科学技术交易所已记录80笔成功交易，总价值达13.544万亿越盾。
-
-越南国民经济大学副教授、博士阮常谅认为，第57-NQ/TW号决议在体制、资源和基础设施三大支柱上均推动了显著转变。这就是经济体逐步摆脱依赖资源和廉价劳动力的增长模式、迈向以知识、技术和生产力为驱动的增长轨道的跳板。
-
-武海军部长评估称，第57-NQ/TW号决议的落实仍存在诸多瓶颈，即资金拨付率偏低、研究成果商业化水平有限、知识产权估值存在困难，以及战略技术部署和数据建设进展缓慢。
-
-在机制方面，胡志明市国家大学下属理工大学校长梅清风教授和政策与传媒发展研究院院长阮光同明确指出一个悖论：科学研究具有不确定性，但财务管理却过于偏重前端审批手续，缺乏同步指导，且干部存在畏难退缩、怕担风险的心理。因此，将科研风险与违法违规行为明确区分开来十分必要。
-
-在人才与市场方面，尽管胡志明市理工大学的VNU350计划在三年内吸引了30名青年科学家，但留住人才仍是一大挑战。科研界与企业之间的联系仍显松散：在河内技术交易所（HanoTEX），尽管汇集了47项解决方案、82项需求并签署了超过25份谅解备忘录，但最终敲定商业合同依然举步维艰。越南国家创新中心（NIC）副主任武春怀建议，国家应扮演“首位客户”的角色，为越南科技产品打开市场通道。
-
-此外，数字化转型中的形式主义问题也亟待克服。阮常谅副教授指出，中小企业在资金、人才和发展方向上仍面临障碍；而FPT Smart Cloud总经理黎红越强调，数据若缺乏开发利用就会沦为“死资源”，而当工具运行良好却无人使用时，责任在于使用单位和投资决策者。
-
-需从“投资技术”的思维转向“投资创造价值”的思维
-
-为确保2027年落实第57-NQ/TW号决议的120万亿越盾资金真正产生效益，下一阶段需要将思维轴心从“投资技术”转向“投资创造价值”，聚焦执行质量并明确各主体的责任。
-
-首先，需破解财务体制瓶颈，从对投入的“事前审批”转向以产出结果为导向的“事后监管”，扩大以最终产品为准的经费包干制的适用范围，并配套建立问责机制。越南数字传媒协会副主席黎德骚还建议，应尽早建立受控试点机制（沙盒机制，Sandbox），为新模式营造法律安全区。
-
-第二，国家资源必须集中投入战略重点领域，而非分散投入。阮常谅副教授建议，2026—2030年阶段应优先解决生产、能源、农业、医疗和物流领域的实际课题，并由企业从一开始就参与科研订单的提出。
-
-第三，国家需通过公开透明的采购订单培育市场，提升中介机构和技术交易所的能级，使发明创造获得知识产权保护、实现公允估值并创造营收。
-
-第四，需针对不同群体设计差异化政策：大型企业进行长期研发（R&D）投入，而中小企业则获得咨询指导、技能培训以及以合理成本获取技术平台的支持，从而具备选择、运营和改进技术的能力。（完）
-
-標籤：第57号决议、数字技术产业、2027年预算、科研成果商业化、沙盒机制、国家首位客户、投资创造价值、'第57号决议、投资创造价值'
 
 
 ---
@@ -1174,6 +1146,48 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 
 ---
+### 越共中央总书记、国家主席苏林出席越共中央办公厅2027年任务部署会议【组图】
+
+*2026-12-24 21:37｜更新：2026-12-24 22:57｜Nhan Dan Online*
+
+12月24日下午在河内，越共中央总书记、国家主席苏林出席越共中央办公厅2026年工作总结暨2027年任务部署会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_dU0vBRdNVWO-hDSJiklOdE%2F2-7526.jpg.avif&q=75"></div>
+
+越共中央总书记、国家主席苏林同各位领导和与会代表出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_ebLJMkm64wydfli7iywE70%2F3-8573.jpg.avif&q=75"></div>
+
+越共中央办公厅领导及与会代表出席会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_e9eYm_iTu-sLHzwQTu4s3w%2F4-5111.jpg.avif&q=75"></div>
+
+越共中央委员、中央办公厅主任阮海宁在会上发言。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fQwB1n6ZgVAXGniSFmEJzL%2F1-3142.jpg.avif&q=75"></div>
+
+苏林总书记、国家主席在会上发表指导性讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_e3Hm-I9j5xH4K9KjkM_1aR%2F2-8532.jpg.avif&q=75"></div>
+
+苏林总书记、国家主席在会上发表指导性讲话。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fTZCkaZihRauTx624EFYB6%2F5-8747.jpg.avif&q=75"></div>
+
+越共中央委员、中央办公厅主任阮海宁向优秀个人颁发二等和三等劳动勋章。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cC9nnx7OgZMAFOgwsTh1ud%2F6-9971.jpg.avif&q=75"></div>
+
+越共中央委员、中央办公厅主任阮海宁向优秀集体和个人颁发政府竞赛旗及政府总理奖状。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_ecWjH5M-5sePhwX61-zsJL%2F3-956.jpg.avif&q=75"></div>
+
+苏林总书记、国家主席同与会代表合影。（登科 摄）
+
+標籤：苏林、中央办公厅、任务部署会议、'苏林、任务部署会议'
+
+
+---
 ### 黎明兴总理出席银行业2027年任务部署会议【组图】
 
 *2026-12-24 21:40｜更新：2026-12-24 22:57｜Nhan Dan Online*
@@ -1216,27 +1230,27 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 12月24日下午，越南国会主席陈青敏在国会大厦会见了越南驻外大使和代表机构负责人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WV5l_EUedF0Td-3ON4tMeNw%2F20261224-bnd-8142.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WV5l_EUedF0Td-3ON4tMeNw/20261224-bnd-8142.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLRFRRjCErEX7Mq9cEiRFtqB8J-EiPuD2kk4_qeYTS7rkw%2F20261224-bnd.jpg.avif&q=75"></div><p align="center"><em>会见场景。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLRFRRjCErEX7Mq9cEiRFtqB8J-EiPuD2kk4_qeYTS7rkw/20261224-bnd.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>会见场景。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQQDUNpaQTX1Y0Hu7yUTge7kWXja_8Al0F__jHQWAWe2w%2F20261224-bnd-1561.jpg.avif&q=75"></div><p align="center"><em>国防、安全与对外委员会和国会办公厅领导出席会见。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQQDUNpaQTX1Y0Hu7yUTge7kWXja_8Al0F__jHQWAWe2w/20261224-bnd-1561.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>国防、安全与对外委员会和国会办公厅领导出席会见。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLS4r6LKEtDBpoLyPHdICxojhu5O94Z50M1Q9vcVTZBRDw%2F20261224-bnd-4526.jpg.avif&q=75"></div><p align="center"><em>外交部常务副部长阮明武在会见中作报告。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLS4r6LKEtDBpoLyPHdICxojhu5O94Z50M1Q9vcVTZBRDw/20261224-bnd-4526.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>外交部常务副部长阮明武在会见中作报告。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQkwVhViioj4UkBtUAJz4BZHDrTctFjvbkqufvjbTOb2w%2F20261224-bnd-5450.jpg.avif&q=75"></div><p align="center"><em>越南驻外大使和代表机构负责人出席会见。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQkwVhViioj4UkBtUAJz4BZHDrTctFjvbkqufvjbTOb2w/20261224-bnd-5450.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南驻外大使和代表机构负责人出席会见。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLTuvP7vbMQlEEt11kvGfAe4iLsPwgklkdYeDBjMyqaQjA%2F20261224-bnd-1221.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏主持会见。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLTuvP7vbMQlEEt11kvGfAe4iLsPwgklkdYeDBjMyqaQjA/20261224-bnd-1221.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏主持会见。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSrM7q28AJL-2-0lxJc4p0xT6Rv7NvNdjtk5ZCGEn7nTQ%2F20261224-bnd-4704.jpg.avif&q=75"></div><p align="center"><em>外交部副部长黎英俊在会见中发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSrM7q28AJL-2-0lxJc4p0xT6Rv7NvNdjtk5ZCGEn7nTQ/20261224-bnd-4704.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>外交部副部长黎英俊在会见中发表讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQe-30WwvdEFFI_c3hYxPlxqzmfKggf3cY-3kwPqi7b6Q%2F20261224-bnd-6827.jpg.avif&q=75"></div><p align="center"><em>外交部副部长黎氏秋姮在会见中发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQe-30WwvdEFFI_c3hYxPlxqzmfKggf3cY-3kwPqi7b6Q/20261224-bnd-6827.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>外交部副部长黎氏秋姮在会见中发表讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSh33YIXGzKzAYxOvJVK04SY7rP1VsF15JbhGR854NnMA%2F20261224-bnd-3460.jpg.avif&q=75"></div><p align="center"><em>外交部副部长阮明姮在会见中发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSh33YIXGzKzAYxOvJVK04SY7rP1VsF15JbhGR854NnMA/20261224-bnd-3460.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>外交部副部长阮明姮在会见中发表讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WhwpoqzTrKSMVLm_Z7JIZtQ%2F20261224-bnd-8145.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏发表指导性讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WhwpoqzTrKSMVLm_Z7JIZtQ/20261224-bnd-8145.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏发表指导性讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLTOmOuTruTu-mLxl-oYSUw0Ns_cKNGX0gG8SDiA8KrIOg%2F20261224-bnd-8580.jpg.avif&q=75"></div><p align="center"><em>外交部领导同越南驻外大使和代表机构负责人出席会见。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLTOmOuTruTu-mLxl-oYSUw0Ns_cKNGX0gG8SDiA8KrIOg/20261224-bnd-8580.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>外交部领导同越南驻外大使和代表机构负责人出席会见。</em></p>
 
 標籤：越南国会主席陈青敏、越南驻外大使、越南驻外代表机构、'越南国会主席陈青敏、越南驻外代表机构'
 
@@ -1248,7 +1262,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1270,7 +1284,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
 
@@ -1292,7 +1306,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1310,7 +1324,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 据越南外交部介绍，2027年越南APEC标志以越南莲花形象为灵感，将民族文化特色、APEC合作精神与地区发展愿景和谐融为一体。为传达APEC年主题，该标志围绕三个核心层次构思，并通过色彩和字体设计加以呈现。
 
@@ -1332,7 +1346,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 据联合国工业发展组织在11月4日至6日于奥地利维也纳举行的2026年全球质量论坛上公布的《2026年可持续发展质量基础设施指数》，越南得分为52.8分，在接受评估的170个国家和地区中排名第47位。与2024年相比，越南得分提高1.6分，从51.2分升至52.8分，但排名从第42位降至第47位，部分原因是接受评估的国家和地区数量从155个增加至170个。
 
@@ -1344,39 +1358,61 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 ---
 ### 12月25日越南证券市场数据一览 【图表新闻】
 
-*2026-12-25 20:30｜更新：2026-12-26 06:05｜Nhan Dan Online*
+*2026-12-25 20:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgqcObyRn3RQq1ZR_5EWDtTbkWUZqJWDRQnlgtS_TjF7A%2Fchung-khoan-20-7.png.webp&q=75"></div>
+类别
 
-2026年12月25日星期五 20:30
+* 视频
 
 当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
 
-標籤：证劵市场、证劵交易所、VN-Index、HNX-Index、'证劵市场、HNX-Index'
+2026年12月25日星期五 20:30
+
+; "Facebook"); "Twitter"); "Gửi mail"); "Print")
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/eQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w/chung-khoan-20-7.png.avif?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdBycA6J4VEl4vKU_23-lzU6Iv9TjSRloUnOg_jhFW0hdAR/2010.png.avif?w=1200&ssl=1&quality=75"></div>
+
+最多点击
+
+滚动新闻
+
+2026年12月10日星期四 19:22 2026年12月10日越南证券市场数据一览 【图表新闻】
+
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
+
+2026年12月09日星期三 15:37 12月9日越南证券市场数据一览 【图表新闻】
+
+2026年12月09日星期三 09:02 越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月08日星期二 23:17 12月8日越南证券市场数据一览 【图表新闻】
+
+2026年12月08日星期二 13:52 ESG标准化——提升上市企业竞争力
 
 
 ---
-### 在升龙皇城遗产空间展现老街之美
+### 芹苴市举办第二届水乡文化节暨2027年迎新系列活动
 
-*2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
+*2026-12-25 19:01｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg%2F2412laocai.jpg.webp&q=75"></div>
+12月24日下午，在2026年年终新闻发布会上，芹苴市文化体育与旅游局副局长黎明俊表示，芹苴市人民委员会将举办2026年第二届水乡文化节暨2027年迎新系列活动。
 
-12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gkQ5kGs5fCN2bjHMxWm0VjXKuj793rGz85MS70_HQVrA%2F2512cantho1.jpg.webp&q=75"></div>
 
-近100幅展现老街省自然风光、人文风貌，尤其是各民族群众多彩生活的摄影作品在河内升龙皇城展出，吸引了广大公众的关注。
+活动将于2026年12月30日至2027年1月4日举行，主要举办地点包括宁桥坊、丐溪坊和芹苴市人民委员会办公驻地。
 
-本次大赛于2026年3月12日至10月31日在全国范围内开展，旨在向国内外公众展示老街省壮丽的自然风光、山区景观以及各民族独具特色的文化价值。
+活动的首个亮点是将于12月30日19时在宁桥码头步行桥区域举行的开幕式文艺演出。演出舞台设计独特，搭建在水面上相互连接的驳船之上，节目融合光影投影、水上音乐表演、舞台烟花和无人机灯光秀等多种表演形式，并有众多知名艺人参与。
 
-大赛启动7个多月以来，组委会共收到来自18个省市133名作者的912幅作品，并从中遴选出98幅代表性作品在老街省和河内市展出，同时评选出11幅获奖作品，其中一等奖1幅、二等奖2幅、三等奖3幅、鼓励奖5幅。
+文化节期间，当地居民和游客将有机会体验独具越南西南部特色的文化空间。
 
-在展览上，公众通过摄影作品领略老街省的独特魅力，包括Tà Chì Nhù云海、木江界梯田、北河赛马节、沙巴和乌贵胡的自然风光，以及侬族Nùng Dín支系的锣舞、红瑶人的度戒仪式、泰族的Xòe舞蹈艺术和赫蒙族的蜂蜡绘纹技艺等独具特色的传统文化。
+特别是，12月31日晚，后江公园将上演精彩纷呈的2027年跨年倒计时灯光音乐盛会，汇聚众多知名艺人，并于2027年1月1日零时以绚丽的高空烟花表演落下帷幕。
 
-老街省文学艺术联合会主席阮氏玉燕表示，参赛作品紧扣主题，真实、生动地展现了老街省的自然之美、各民族群众的劳动生活和文化特色。
+此外，新年伊始，芹苴市人民委员会办公驻地将向公众开放，迎接游客前来观赏景观小品和热气球，并欣赏令人印象深刻的3D光影投影秀。
 
-通过此次大赛和展览，老街省进一步丰富了服务于宣传、对外工作和旅游推介工作的高质量艺术摄影资料，为推动当地朝着“绿色、和谐、富有特色、幸福”的方向实现快速、可持续发展作出贡献。（完）
+系列活动不仅营造欢乐喜庆的新年氛围，还有助于弘扬水乡文化特色，宣传芹苴市充满活力、重情重义、可持续发展的城市形象。（完）
 
-標籤：升龙皇城、老街省、摄影作品、'升龙皇城、摄影作品'
+標籤：芹苴市、第二届水乡文化节、芹苴市人民委员会、'芹苴市、芹苴市人民委员会'
 
 
 ---
@@ -1386,7 +1422,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1404,7 +1440,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 *2026-12-21 21:06｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag%2Fdua-xe-dap.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag/dua-xe-dap.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
@@ -1417,23 +1453,3 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
 
 標籤：越南、中国、老街、红河、自行车赛、'越南、自行车赛'
-
-
----
-### 2026年国际体育舞蹈系列赛在宁平省举行
-
-*2026-12-21 06:25｜Nhan Dan Online*
-
-越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_2Fp4Apu7W7cXq067x_eZFg%2F261220a10.png.webp&q=75"></div>
-
-2026年国际体育舞蹈系列赛由世界体育舞蹈联合会（WDSF）世界成人拉丁舞锦标赛，WDSF亚洲青年拉丁舞及标准舞锦标赛以及WDSF亚洲壮年二组拉丁舞锦标赛组成，共吸引来自35个国家和地区的1000多名运动员参赛。
-
-本次赛事是评估越南运动员的培训工作及竞技水平的契机，同时为国内外运动员交流切磋搭建重要平台。
-
-宁平省文化体育旅游厅副厅长、赛事组委会主任阮孟强在致开幕辞时强调，2026年国际体育舞蹈系列赛的承办有利于宣传本省形象、吸引游客，也有助于推动本省乃至越南的经济社会发展。
-
-赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
-
-標籤：体育舞蹈、宁平省、世界体育舞蹈联合会、'体育舞蹈、世界体育舞蹈联合会'

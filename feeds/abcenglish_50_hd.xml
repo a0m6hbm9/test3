@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T04:39:00+00:00</updated>
+  <updated>2026-12-26T05:45:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944</id>
+    <title>Electrolux says credit card-skimming code affected its websites since September</title>
+    <updated>2026-12-26T05:45:50+00:00</updated>
+    <author>
+      <name>Dan Harrison</name>
+    </author>
+    <content type="html"><![CDATA[<p>Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944"/>
+    <summary>Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.</summary>
+    <category term="Cyber Crime"/>
+    <category term="Consumer Protection"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-26T05:45:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050</id>
+    <title>Melbourne to Hobart yacht race course re-routed</title>
+    <updated>2026-12-26T05:32:01+00:00</updated>
+    <author>
+      <name>Costa Haritos</name>
+    </author>
+    <content type="html"><![CDATA[<p>Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050"/>
+    <summary>Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.</summary>
+    <category term="Sailing"/>
+    <published>2026-12-26T05:32:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146</id>
     <title>Hitting the road or grabbing a flight this summer break? Here's what to expect</title>
@@ -230,7 +260,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Live: Frustration as light rain forces players off again with Aussies in hole</title>
+    <title>Live: Stumps called after rain plays spoilsport on Boxing Day at the MCG</title>
     <updated>2026-12-25T22:51:52+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
@@ -244,13 +274,16 @@
     <published>2026-12-25T22:51:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548</id>
-    <title>More damaging winds, heavy rain forecast for Boxing Day in parts of NSW</title>
+    <id>https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548</id>
+    <title>NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up</title>
     <updated>2026-12-25T21:24:17+00:00</updated>
-    <content type="html"><![CDATA[<p>More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.
+    <author>
+      <name>Piper Duffy and Miriah Davis</name>
+    </author>
+    <content type="html"><![CDATA[<p>More than 1,000 emergency service volunteers have been out in the community since Christmas Eve when wild weather wreaked havoc across NSW.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548"/>
-    <summary>More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.</summary>
+    <link href="https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548"/>
+    <summary>More than 1,000 emergency service volunteers have been out in the community since Christmas Eve when wild weather wreaked havoc across NSW.</summary>
     <category term="Weather Warnings"/>
     <published>2026-12-25T21:24:17+00:00</published>
   </entry>
@@ -327,31 +360,5 @@
     <category term="Arts, Culture and Entertainment"/>
     <category term="Human Interest"/>
     <published>2026-12-25T20:01:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544</id>
-    <title>Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28</title>
-    <updated>2026-12-25T19:59:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544"/>
-    <summary>Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.</summary>
-    <category term="Athletics"/>
-    <category term="Sport"/>
-    <published>2026-12-25T19:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548</id>
-    <title>Retailers look to Boxing Day sales for a boost after a tough year</title>
-    <updated>2026-12-25T19:44:17+00:00</updated>
-    <author>
-      <name>Melissa Brown</name>
-    </author>
-    <content type="html"><![CDATA[<p>Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"/>
-    <summary>Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.</summary>
-    <category term="Retail Industry"/>
-    <published>2026-12-25T19:44:17+00:00</published>
   </entry>
 </feed>

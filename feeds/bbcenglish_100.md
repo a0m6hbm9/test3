@@ -1,4 +1,4 @@
-### Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor
+### Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor
 
 *2026-12-26 04:59*
 
@@ -6,11 +6,11 @@ At least 11 people were reported injured, and water supply cut to the entire eas
 
 
 ---
-### Technology must never eclipse light of humanity, King says in Christmas broadcast
+### Unlicensed betting sponsors to be banned from Premier League
 
-*2026-12-25 15:33*
+*2026-12-26 06:07*
 
-This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
 
 
 ---
@@ -30,19 +30,19 @@ Emma Heming Willis says it would increase research into the condition that has t
 
 
 ---
+### Japan's defence minister admits communication failures in soldier's death
+
+*2026-12-26 05:10*
+
+The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+
+
+---
 ### Rescuers search for survivors after deadly Ecuador landslides
 
 *2026-12-26 03:50*
 
 At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.
-
-
----
-### US storms leave thousands without power and travel disrupted on Christmas Day
-
-*2026-12-25 21:15*
-
-The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
 
 
 ---
@@ -86,11 +86,27 @@ Alice Goodridge's career is built around swimming in cold water but things chang
 
 
 ---
+### At least 14 elderly killed in retirement home fire in southern Brazil
+
+*2026-12-26 05:23*
+
+A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.
+
+
+---
 ### The Papers: 'The King and AI' and 'Cancer waiting time target missed'
 
 *2026-12-26 04:52*
 
 Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.
+
+
+---
+### US storms leave thousands without power and travel disrupted on Christmas Day
+
+*2026-12-25 21:15*
+
+The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
 
 
 ---
@@ -126,19 +142,27 @@ Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zo
 
 
 ---
-### UK sees one of its mildest Christmas Days on record
+### Why TV prices are beating inflation
 
-*2026-12-25 19:24*
+*2026-12-23 00:01*
 
-After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.
+When most things are getting more expensive, televisions have become better value. Why is that?
 
 
 ---
-### Murder arrest after man found stabbed in Birmingham house
+### 'They could end up being your boss': The risks and rewards of workplace romances
 
-*2026-12-25 12:23*
+*2026-12-22 00:01*
 
-The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
+Many relationships start at work, despite there being a host of emotional and professional risks.
+
+
+---
+### Meet Donut - a deaf cat with the world's loudest miaow
+
+*2026-12-19 07:19*
+
+The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.
 
 
 ---
@@ -163,14 +187,6 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-25 12:02*
 
 If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
-
-
----
-### Take on BBC Sport's Christmas crossword
-
-*2026-12-24 06:27*
-
-All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
 
 
 ---

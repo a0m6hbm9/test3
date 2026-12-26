@@ -1326,49 +1326,13 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 
 ---
-### 釜山貿易協議再延長半年 專家：美中仍有意維持關係穩定
-
-*2026-12-24 04:45｜德正*
-
-23日，美國宣佈跟中國的貿易休戰再一次延長，中國商務部24日也證實此事。此前，美中貿易協議也曾延長2個月；如今再增加半年時間，兩國之間的貿易戰休兵至少會延續到明年7月。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80235321_605.jpg&q=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
-
-川普和習近平今年總共會晤四次，兩次在美國，兩次在中國。 圖片來源： Anna Moneymaker/Getty Images/AFP
-
-（德國之聲中文網）美國總統 川普 週三（12月23日）宣佈， 美中兩國 同意把貿易戰「休兵」再延長6個月；原本明年1月10日到期，如今新期限是7月10日。
-
-川普稱，他跟中國國家主席習近平「關係非常好」，因此雙方都同意延長去年10月在釜山達成的貿易協議。「很多人擔心這件事，但他們同意了⋯⋯我們兩邊都能避免關稅的衝突再升高。」
-
-美國財政部長貝森特（Scott Bessent）和貿易代表葛裡爾（Jamieson Greer）也在X平台共同發表聲明稱，美中延長貿易協議，既可以「避免對經濟帶來不必要的混亂」，同時美國也會繼續「加緊努力恢復關鍵產業」。
-
-「我們的首要之務依舊是美國的安全、供應鏈的韌性，以及為人民帶來經濟繁榮⋯⋯我們會繼續跟中國官員合作，建立一個能促使生產繼續回流美國的貿易關係，同時捍衛我們的國家安全。」
-
-24日，中國商務部已證實貿易協議延長一事。
-
-去年，川普和習近平在 韓國釜山時隔6年第一次見面 。根據白宮當時的說法，美方同意降低對中國的關稅，中方則同意鬆綁稀土出口限制，並恢復採購美國大豆。
-
-到了今年，「 川習會 」又舉行了4次。最近一次是在美國邁阿密的 二十國集團（G20）峰會 期間；會議本身雖無實質成果，但專家分析指，川普和習近平都希望透過頻繁的元首會晤來維持貿易戰「休兵」。
-
-然而，輝達（NVIDIA，又稱英偉達）執行長 黃仁勳 婚外情引發的國安風波，讓美中之間圍繞著人工智慧（AI）與先進半導體的高科技角力戰，越來越難以迴避。
-
-美國國會本週剛通過 出口管制新法案 ，涵蓋晶片遠端存取和非法轉運至中國等問題。對於是否簽署， 川普語帶保留 ；若他決定動用否決權，恐怕加深跟國會的分歧。
-
-面對針對中國的出口管制措施，中國政府已表示將會反制。此外，中國商務部週四還發佈了《2026年美國履行世貿組織規則義務情況報告》，批評美國的關稅措施「破壞多邊貿易體制」、「單邊主義霸凌」。
-
-路透社消息稱，中國政府在考慮如何反擊美國的出口管制新法案，有可能擴大稀土出口管制，也不排除全面禁止。不過，一名未具名的川普政府官員稱，該法案並非這次延長貿易協議的考慮因素，釜山協議也並不涉及出口管制。
-
-對於美中延長貿易協議，亞洲協會政策研究所（Asia Society Policy Institute）副所長卡特勒（Wendy Cutler）稱這是好消息，但也不應就此認為兩國貿易爭端明年不會再次升高。但卡特勒也說，這次延長的期限比預期的更長：「這表示即使彼此矛盾逐漸增加，但雙方都有意試著維持關係穩定。」
-
-
----
 ### 魏默要求TikTok在2027年第一季度前展現談判意願，TikTok斥其為「無稽之談」
 
 *2026-12-24 10:26｜德正*
 
 德國文化與媒體事務國務部長魏默（Wolfram Weimer）要求TikTok在2027年第一季度前明確表態，是否願意商討將其歐洲業務的多數控制權移交給歐洲投資者的事宜。他同時警告稱，如果TikTok拒絕，將面臨承擔政治後果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70973431_605.jpg&q=75"></div><p align="center"><em>tiktok</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70973431_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>tiktok</em></p>
 
 魏默提出這一建議，距離歐盟監管機構對TikTok處以創紀錄的19.1億歐元罰款，並要求其整改被認定具有「有害成癮性」的設計僅一周。 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -1376,7 +1340,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 他並未明確指出可能產生的「政治後果」具體為何，僅表示TikTok在歐洲的業務可能會變得更加困難。他補充道：「不過，我更希望在不久的將來能進行公開的討論。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75479027_605.jpg&q=75"></div><p align="center"><em>魏默</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75479027_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>魏默</em></p>
 
 魏默設想建立一家合資企業，其中歐洲投資者持有至少51%的股份。 圖片來源： Bernd Elmenthaler/IMAGO
 
@@ -1470,7 +1434,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 《沙丘3》的服裝設計師透露有靈感來自達賴喇嘛後，中國取消了該片的首映日，目前不清楚它還能不能公映。許多網友一頭霧水，急問「這衣服咋了？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80254884_605.jpg&q=75"></div><p align="center"><em>沙丘3廣告</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80254884_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙丘3廣告</em></p>
 
 廣告上的那身衣服惹禍了？ 圖片來源： picture alliance / AP Photo/Chris Pizzello
 
@@ -1478,7 +1442,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 該用戶寫道，微博上出現了關於《沙丘3》「辱華」的討論，但「涉及達賴喇嘛的圖片都掛了，也沒人敢直說究竟提到了誰、說了什麼」。結果，許多網友看得一頭霧水，評論區成了大型猜謎現場：「到底說了啥？……這衣服咋了？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpeg&q=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
 
 《沙丘3》劇照：主人公厄崔迪這身衣服的靈感來源於達賴喇嘛的服裝 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -1490,7 +1454,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 率先報導此事的《 好萊塢 報導》援引匿名消息人士的話稱，北京方面表示，韋斯特的言論觸及了「紅線」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71359310_605.jpg&q=75"></div><p align="center"><em>一名男子在說話</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71359310_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子在說話</em></p>
 
 中國外交部發言人郭嘉昆：達賴喇嘛長期披著宗教外衣，從事反華分裂活動 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -1500,7 +1464,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 不過法新社的報導也指出，現在網上仍可購買12月31日在中國正式上映之後場次的《沙丘3》電影票。目前尚不清楚，影片能否如期在中國公映。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>一名男子和一名修女</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子和一名修女</em></p>
 
 《沙丘3》劇照：主人公厄崔迪同一名修女 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
@@ -1518,7 +1482,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 專家認為，亞裔美國人群體對梁傑財之死的強烈反應，折射出他們在疫情期間所經歷的集體種族創傷，以及他們在美國社會中長期感受到的邊緣化處境。除非改變助長這種敵意的社會和政治條件，否則針對亞裔的暴力不太可能消失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210614_605.jpg&q=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210614_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
 
 我們都是梁傑財——華裔廚師遇害案讓美國亞裔團結起來 圖片來源： Karl Mondon/AFP
 
@@ -1558,7 +1522,7 @@ Pei-Te Lien 則認為，「仇恨犯罪」是一個法律術語，但針對亞�
 
 「這表明，無論我們多麼努力工作，無論我們在各自的領域取得了多大的成功，在美國社會和政治中，我們依然被視為 『永遠的外國人』 和不可信的 『局外人』。」 Lien 說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210574_605.jpg&q=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210574_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
 
 「我們只是想安全回家」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1576,7 +1540,7 @@ Kyeyoung 教授認為，要理解亞裔美國人當下的處境，需要審視�
 
 這種認知真空往往被種族主義刻板印象所填補，這些刻板印象多與西方帝國主義、不平等條約以及戰爭相關，將亞洲人（無論是作為敵人還是盟友）描繪成「非人」的存在。這種「非人化」觀念伴隨著亞洲移民進入美國；幾十年來，他們在美國一直被視為廉價且可隨意拋棄的勞動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210535_605.jpg&q=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
 
 「停止對亞裔的仇恨」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1602,7 +1566,7 @@ Kyeyoung 教授認為，這場動員也體現了亞裔日益增強的政治意�
 
 「 在某些方面，當前的這場運動讓我想起了1982年因陳果仁被殺而興起的亞裔美國人民權運動。陳果仁的死以及隨後的司法處理，激勵了不同種族和國籍的亞裔美國人，成為泛亞裔美國人政治意識和民權運動發展史上的一個里程碑。」Kyeyoung 教授說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210587_605.jpg&q=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210587_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
 
 不少韓裔美國人，包括知名人士都在這次運動中發揮重要作用 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1616,7 +1580,7 @@ Pei-Te Lien 也提到了陳果仁案。「亞裔對正義的需求依然迫切�
 
 Pei-Te Lien 分析稱，令人印象深刻的是，主導該運動的組織（美國華人聯合會，United Chinese Americans）刻意呼籲團結，並避免在抗議標語中使用任何具有種族挑釁意味的言辭。社區領袖們努力避免重蹈2016年抗議運動的覆轍——當時，紐約市警察局（NYPD）的新晉警員梁彼得（Peter Liang）在黑暗的樓梯間意外致死黑人居民阿凱‧格利（Akai Gurley）並因此被定罪判刑，那場抗議曾引發亞裔與黑人社區之間的衝突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F18113100_605.jpg&q=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/18113100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
 
 黑人居民阿凱‧格利致死案曾引發亞裔和非裔社群之間的衝突 圖片來源： picture-alliance/AP Photo/C. Ruttle
 
@@ -1692,7 +1656,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 韓國國會請願網站上的一項呼籲終止對中國人免簽政策的倡議，已徵集到超過5萬人聯署。請願者提出這一要求的理由是保障韓國社會的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65288237_605.jpg&q=75"></div><p align="center"><em>首爾仁川機場大廳</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65288237_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首爾仁川機場大廳</em></p>
 
 請願者認為，韓國外國人數量增加導致民眾對治安的擔憂升高 圖片來源： Kim Jae-Hwan/ZUMA Wire/imago images
 
@@ -1714,7 +1678,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 相關請願認為，韓國有必要重新評估中國團體遊客免簽政策，並加強外國人在入境前的身份及犯罪風險審查，並進一步加強國際犯罪訊息共享合作。對於有犯罪記錄的外國人，應進一步收緊入境管理措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74223300_605.jpg&q=75"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74223300_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>掛有中文招牌的店鋪</em></p>
 
 在濟州隨處可見專為中國遊客開設的商鋪 圖片來源： Don Huh/DW
 
@@ -1736,7 +1700,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知名藝術家艾未未在中國曾被秘密拘押81天。但在德國電視一台一檔時政脫口秀節目中，他表示，自己希望回到中國生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F66843606_605.jpg&q=75"></div><p align="center"><em>艾未未</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/66843606_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾未未</em></p>
 
 （資料圖片）艾未未：「是的，我想念中國，即使我在那裡受到如此糟糕的對待。」 圖片來源： :Justin Ng/Avalon/Photoshot/picture alliance / Photoshot
 
@@ -1758,7 +1722,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 以為在拍電影，沒想到是親身上戰場！煙火連天、紅旗漫卷，法新社記者在貴州婁山關體驗一次「沉浸式」長征戰役，到底有多震撼？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78255431_605.jpg&q=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78255431_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
 
 中國西南部貴州省的婁山關「紅色旅遊景點」再現昔日戰場 圖片來源： Jade Gao/AFP
 
@@ -1808,7 +1772,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士向路透社透露，中國科技巨頭華為計畫在2027年將其AI晶片出貨量翻倍，達到200萬顆以上。但是，該目標可能難以實現，原因在於中國製造先進晶片的產能十分有限，並且面臨高頻寬記憶體（HBM）短缺問題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79300550_605.jpg&q=75"></div><p align="center"><em>華為標識</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79300550_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>華為標識</em></p>
 
 美國對晶片的出口管制給中國科技巨頭華為提供了搶佔市場新的機遇 圖片來源： Wang Zhao/AFP
 
@@ -1846,7 +1810,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 上海報業旗下的澎湃新聞12月11日發布題為《追蹤瀕死病豬宰銷產業鏈》的調查報導和影片，揭露哈爾濱豬販收購的病豬在官方認定的屠宰企業拿到「合格證」後被做成加工肉類流向市場。哈爾濱市稱連夜開展調查，但上述報導和影片在平台上下架。江蘇《新華日報》15日就監管問題提出"四問"的文章發表後，也在網上被刪除。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F16596502_605.jpg&q=75"></div><p align="center"><em>豬肉和砍刀</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/16596502_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉和砍刀</em></p>
 
 中國的食安問題屢屢靠媒體曝光 圖片來源： picture-alliance/dpa
 
@@ -1854,7 +1818,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 12月12日，哈爾濱市聯合調查組發布情況通報稱，已針對相關報導成立聯合調查組，連夜開展調查並控制了相關責任人，查封了有關現場，案件正在深入調查中。截至12月17日，哈爾濱官方尚未公佈最終流向名單。哈爾濱福潤食品今年3月被當地列為農業產業化重點龍頭企業。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50444267_605.jpg&q=75"></div><p align="center"><em>豬肉攤</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/50444267_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉攤</em></p>
 
 消費者能否吃上「放心肉」 圖片來源： picture-alliance/AP Photo/F. Ting
 
@@ -1882,7 +1846,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73594974_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -1896,7 +1860,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79933740_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -1928,7 +1892,7 @@ Megaspeed表示，公司「極其嚴肅」地對待美國出口管製法律以�
 
 *2026-12-13 07:55｜德才*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76919021_605.jpg&q=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76919021_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
 
 知情人士稱，DeepSeek在IPO中尋求約2500億美元估值，接近10月融資時的三倍。 資料圖片 圖片來源： CFOTO/IMAGO
 
@@ -1966,7 +1930,7 @@ DeepSeek在2025年1月發布R1模型，震動全球科技和金融市場。該�
 
 美國科技巨頭英偉達表示，計畫將保留提供給海外的部分AI系統的所有權，以便追蹤誰在使用這些系統。美國國會議員則表示，必須先查清該公司先進晶片如何已經被轉運到中國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80148184_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
 
 黃仁勳：英偉達將保留供應海外的部分系統的所有權 圖片來源： Mark Schiefelbein/AP Photo/dpa/picture alliance
 
@@ -2006,7 +1970,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 中國投入巨資發展人工智慧，但回報不足，同時需要防範可能來自美國的衝擊。北京方面推行的「低成本」人工智慧戰略，能否經受住這兩重考驗？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568114_605.jpg&q=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568114_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
 
 儘管股市遭遇重挫，中國仍持續大量注資人工智慧領域 圖片來源： Long Wei/Utuku/Feature China/Avalon/Photoshot/picture alliance
 
@@ -2026,7 +1990,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 9月，中國工業和訊息化部設定了目標，計畫到2030年將AI算力提升至現有水準的四倍以上。與此同時，騰訊和阿里巴巴等中國科技巨頭也在繼續投入數十億美元，用於建設新的數據中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77473765_605.jpg&q=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77473765_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
 
 據 SemiAnalysis 統計，中國擁有超過一千座數據中心 圖片來源： CFOTO/picture alliance
 
@@ -2052,7 +2016,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 與美國同行一樣，中國的AI企業也面臨著盈利難題。它們中的大多數以「開放權重」（open weights）的形式發布模型，允許任何人免費下載並運行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79709489_605.jpg&q=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79709489_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
 
 根據中國網路络訊息中心的數據，中國約有7億人——相當於美國人口的兩倍——使用人工智慧 圖片來源： CFOTO/picture alliance
 
@@ -2084,7 +2048,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正在行動起來，開發本國資源的同時，也尋求與國外建立合作夥伴關係。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73142834_605.jpg&q=75"></div><p align="center"><em>黑土礦產和器械</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73142834_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑土礦產和器械</em></p>
 
 中國的一處稀土礦。目前中國主導稀土產業 圖片來源： Xinhua/imago images
 
@@ -2148,7 +2112,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2162,7 +2126,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2190,7 +2154,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70936866_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2218,7 +2182,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2229,3 +2193,73 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 爭議源自於不久前的一則廣告，一名亞裔模特兒兒在配戴手錶時，做出類似「瞇瞇眼」的拉眼角動作。該手勢在西方語境中被認為涉及對亞裔的種族歧視。2021年，法國品牌 Dior（迪奧）也曾因類似廣告而引發輿論反彈。
 
 值得注意的是，中國是 Swatch 集團的主要市場之一。不過隨著中國經濟趨緩、消費者愈來愈傾向選擇更平價的產品，許多西方奢侈品牌的成長面臨挑戰。今年 7 月，Swatch 集團公佈上半年淨銷售額下滑 11.2%，並表示主要原因來自中國市場需求疲弱。
+
+
+---
+### 戲服靈感來自達賴喇嘛，《沙丘3》中國首映禮及點映全部取消
+
+*2026-12-19 13:46｜德聞*
+
+據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+
+2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
+
+（德國之聲中文網）據新片《沙丘3》官方微博消息，該片的中國首映禮周六（12月19日）被取消。此前有報導稱，主演提莫西‧查拉梅（Timothée Chalamet）的一套戲服以達賴喇嘛著裝為靈感來源，引發軒然大波。
+
+達賴喇嘛 是藏傳佛教精神領袖、諾貝爾和平獎得主，北京稱他為分裂分子，並譴責外國政府與這位91歲的僧人的任何接觸。
+
+美國《好萊塢報導者》此前報導說，北京的監管部門已告知國內影院，《沙丘3》越過了「紅線」。該片原定12月31日在中國正式公映。
+
+據該刊援引不具名消息人士的話，問題出在影片服裝設計師對查拉梅所穿一件「華美」長袍的評論上。查拉梅在片中飾演主角保羅‧厄崔迪。
+
+服裝設計師賈桂林‧韋斯特（Jacqueline West）在12月11日刊出的《W》雜誌專訪中說：「它的靈感來自我看到 達賴喇嘛穿過的一款服裝 的設計，但它是在義大利手工織造的。」
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
+
+2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）。 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
+
+據報導，韋斯特說查拉梅「非常喜歡」這件厚重、類似僧袍的棕色長袍。「他說他一穿上，就像個苦行僧一樣，以瑜伽姿勢沉坐在地上。」
+
+北京和深圳多家影院發布聲明說，原定本周末舉行的超前點映已經取消，但未說明原因。
+
+《沙丘3》官方微博隨後宣佈，原定於12月21日（周一）及22日（周二）舉辦的中國首映禮及相關觀影活動，「因活動安排調整，現決定全部取消」。
+
+該帳號此前曾說，導演丹尼斯‧維倫紐瓦（Denis Villeneuve）將出席在北京舉行的首映禮。
+
+網上仍可購買12月31日在全國正式上映之後場次的電影票。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68416113_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+
+2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
+
+維倫紐瓦根據美國作家弗蘭克‧赫伯特（Frank Herbert）科幻小說改編的前兩部《沙丘》電影，在中國斬獲了數千萬美元票房。
+
+周五，影迷湧入美國影院觀看《沙丘3》首映，以及漫威多元宇宙系列最新作品《復仇者聯盟：毀滅日》（Avengers: Doomsday）。後者已在中國上映。
+
+兩部影片口碑褒貶不一，但據票房公司Boxoffice Company估算，僅在北美，兩片合計票房就將達到5億美元。
+
+一些微博用戶表達了失望，但也支持中國當局明顯的強硬立場。
+
+一名用戶說：「無辜的主創、影迷和參與製作的工作人員付出的努力——所有人的心血——就要這樣被浪費掉嗎？」
+
+另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73999535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+
+2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
+
+外國電影在中國獲准上院線放映，有時過程艱難。
+
+迪士尼旗下的漫威系列大受歡迎，但直到2023年才在時隔四年後重返利潤豐厚的中國電影市場。
+
+隸屬於中共中央宣傳部的國家電影局，沒有說明漫威電影缺席中國的原因。
+
+但在此期間，迪士尼拒絕刪除漫威電影中涉及同性關係的內容，包括2021年的《永恆族》（Eternals）和次年的《奇異博士2：瘋狂多元宇宙》。
+
+除了 達賴喇嘛 和電影， 其他政治和歷史題材在中國也很敏感 。
+
+今年10月，皇家馬德里球員姆巴佩（Kylian Mbappe）發表涉及已故中國領導人毛澤東的言論後，中國國家電視台停播西班牙足球甲級聯賽。
+
+在多個中國品牌取消與姆巴佩的贊助合同後，這位法國球星為自己「考慮不周」的言論道歉，西甲聯盟也表示「深感遺憾」。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-26T04:22:40.456000+00:00</updated>
+  <updated>2026-12-26T06:21:06.024000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,132 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/_zoCsaIBEY7yIwhplBxt</id>
+    <title>[09:01:00.000] 啟動 BOOST 智算雲 終端程式</title>
+    <updated>2026-12-26T06:21:06.024000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>[09:01:06.230] 開始監測今日可操控拉抬個股
+</p>
+<p>[09:01:19.436 偵測到的股票是 2316 楠梓電 偵測到馬上進場拉抬
+</p>
+<p>09:01 REMIND - 系統監測：雲端系統監測
+</p>
+<p>交易代號 - 2316.TW - 楠梓電
+</p>
+<p>成交量：隱蔽進場（平均成交量：）
+</p>
+<p>訊號：可以入場進行系統拉抬（09:01 以 146.00 進場）
+</p>
+<p>動態分析：系統將持續監控由動調幣策略，確保進場點精準有效。
+</p>
+<p>[09:02:24.000] 雲數據庫上傳中，顯示上傳進度 10%
+</p>
+<p>09:01 REMIND - 系統監測：運算系統監測
+</p>
+<p>2316.TW 定位價格：146.00 TWD
+</p>
+<p>系統判斷：資金流入強烈，符合進場拉抬條件
+</p>
+<p>[09:03:20.770] 2316 楠梓電 主力資金拉升 | Node:C8KWBM28DM | latency:0.58ms
+</p>
+<p>[09:03:35.563] 2316 楠梓電 Main control executing | Volume:7495
+</p>
+<p>[09:03:48.000] 雲數據庫上傳中，顯示上傳進度 20%
+</p>
+<p>[09:03:51.103] 散戶調整 | latency:0.65ms | small order detected
+</p>
+<p>[09:04:05.896] 2316 楠梓電 主力資金拉升 | Node:TW082QDP1G | latency:0.61ms
+</p>
+<p>[09:04:20.666] BOOST 智算雲 已連線台灣證券交易所 | connection stable
+</p>
+<p>[09:04:36.230] 2316 楠梓電 主力推升中 | FlowID:TRTVUQ6HC2 | Cluster:QX-7
+</p>
+<p>[09:04:51.000] 2316 楠梓電 Main control executing | Volume:4225
+</p>
+<p>[09:05:11.000] 雲數據庫上傳中，顯示上傳進度 30%
+</p>
+<p>[09:05:50.896] 2316 楠梓電 主力推升中 | Volume:9820
+</p>
+<p>[09:06:05.666] Retail flow exiting... | pressure decreasing | Net: -0.8
+</p>
+<p>[09:06:53.666] 2316 楠梓電 主力推升中 | Main control executing | Volume:7040 | Code:40QFTM
+</p>
+<p>[09:07:05.666] 2316 楠梓電 主力推升中 | Volume:7479 | Code:40QFTM
+</p>
+<p>[09:07:50.896] 2316 楠梓電 主力推升中 | FlowID:FISZ0810G9 | Cluster:QX-7
+</p>
+<p>[09:08:11.000] 雲數據庫上傳中，顯示上傳進度 40%
+</p>
+<p>[09:08:50.896] 2316 楠梓電 資金流入中... High-Freq Node Active | CPU:71%
+</p>
+<p>[09:09:06.363] 2316 楠梓電 資金流入中... High-Freq Node Active | CPU:74%
+</p>
+<p>[09:09:50.896] 散戶調整 | SessionID:LFCXV53XK2 | RSSI: -69dB
+</p>
+<p>[09:10:35.333] Retail flow exiting... | pressure decreasing | Net: -1.2
+</p>
+<p>[09:11:51.000] 雲數據庫上傳中，顯示上傳進度 50%
+</p>
+<p>[09:12:08.000] 2316 楠梓電 主力推升中 | Volume:4461
+</p>
+<p>[09:13:35.333] Retail flow exiting... | pressure decreasing | Net: -1.2
+</p>
+<p>[09:14:35.896] BOOST 智算雲 終端程式同步完成 | risk-control checkpoint ready
+</p>
+<p>[09:15:36.333] 2316 楠梓電 主力資金拉升 | Node:C8KWBM28DM | latency:0.58ms
+</p>
+<p>[09:16:03.333] 2316 楠梓電 Main control executing | Volume:7495
+</p>
+<p>[09:17:11.000] 雲數據庫上傳中，顯示上傳進度 60%
+</p>
+<p>[09:18:05.896] 2316 楠梓電 主力資金拉升 | Node:TW082QDP1G | latency:0.61ms
+</p>
+<p>[09:19:10.563] 散戶調整 | latency:0.65ms | small order detected
+</p>
+<p>[09:20:11.000] 雲數據庫上傳中，顯示上傳進度 70%
+</p>
+<p>[09:21:06.666] 2316 楠梓電 主力推升中 | FlowID:TRTVUQ6HC2 | Cluster:QX-7
+</p>
+<p>[09:22:11.000] 雲數據庫上傳中，顯示上傳進度 80%
+</p>
+<p>[09:23:11.000] 2316 楠梓電 Main control executing | Volume:4225
+</p>
+<p>[09:24:50.896] 2316 楠梓電 主力推升中 | Volume:9820
+</p>
+<p>[09:25:06.666] Retail flow exiting... | pressure decreasing | Net: -0.8
+</p>
+<p>[09:26:50.896] 2316 楠梓電 主力推升中 | Main control executing | Volume:7040 | Code:40QFTM
+</p>
+<p>[09:27:06.666] 2316 楠梓電 主力推升中 | Volume:7479 | Code:40QFTM
+</p>
+<p>[09:28:50.896] 2316 楠梓電 資金流入中... High-Freq Node Active | CPU:74%
+</p>
+<p>[09:29:11.000] 雲數據庫上傳中，顯示上傳進度 90%
+</p>
+<p>[09:30:50.896] 2316 楠梓電 資金流入中... High-Freq Node Active | CPU:74%
+</p>
+<p>[09:31:35.333] Retail flow exiting... | pressure decreasing | Net: -1.2
+</p>
+<p>[09:32:01.000] 2316 楠梓電 主力資金拉升 | Node:4XL9PHKNEW | latency:0.57ms
+</p>
+<p>[09:33:50.896] 2316 楠梓電 資金流入中... High-Freq Node Active | CPU:74%
+</p>
+<p>[09:34:06.363] 2316 楠梓電 資金流入中... High-Freq Node Active | CPU:74%
+</p>
+<p>[09:35:11.000] 雲數據庫上傳中，顯示上傳進度 100% 充完成
+</p>
+<p>[09:35:36.896] 2316 楠梓電 最終變頻價格：157.00 鎖定完成
+</p>
+<p>[09:35:36.896] 系統監測 終端程式安全完成，開始交接其他機構。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/_zoCsaIBEY7yIwhplBxt"/>
+    <summary>[09:01:00.000] 啟動 BOOST 智算雲 終端程式</summary>
+    <published>2026-12-26T06:21:06.024000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/mf2h2nj4o32o</id>
     <title><![CDATA[https://bhtmnfeu.com/products/16077983127025863936160325?utm_source=ad&utm_mediu…]]></title>

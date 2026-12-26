@@ -1,3 +1,23 @@
+### Electrolux says credit card-skimming code affected its websites since September
+
+*2026-12-26 05:45｜Dan Harrison*
+
+Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.
+
+標籤：Cyber Crime、Consumer Protection、Retail Industry
+
+
+---
+### Melbourne to Hobart yacht race course re-routed
+
+*2026-12-26 05:32｜Costa Haritos*
+
+Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.
+
+標籤：Sailing
+
+
+---
 ### Hitting the road or grabbing a flight this summer break? Here's what to expect
 
 *2026-12-26 04:39｜Georgie Hewson and Fergus Gregg*
@@ -148,7 +168,7 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Frustration as light rain forces players off again with Aussies in hole
+### Live: Stumps called after rain plays spoilsport on Boxing Day at the MCG
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
@@ -158,11 +178,11 @@ Kyle Jamieson removes Travis Head before the players are forced off for the seco
 
 
 ---
-### More damaging winds, heavy rain forecast for Boxing Day in parts of NSW
+### NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up
 
-*2026-12-25 21:24*
+*2026-12-25 21:24｜Piper Duffy and Miriah Davis*
 
-More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.
+More than 1,000 emergency service volunteers have been out in the community since Christmas Eve when wild weather wreaked havoc across NSW.
 
 標籤：Weather Warnings
 
@@ -215,23 +235,3 @@ The Labor premier won a parliamentary majority in 2026 that could take more than
 Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.
 
 標籤：Performing Arts、Arts, Culture and Entertainment、Human Interest
-
-
----
-### Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28
-
-*2026-12-25 19:59*
-
-Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.
-
-標籤：Athletics、Sport
-
-
----
-### Retailers look to Boxing Day sales for a boost after a tough year
-
-*2026-12-25 19:44｜Melissa Brown*
-
-Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.
-
-標籤：Retail Industry

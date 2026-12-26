@@ -1,3 +1,103 @@
+### 阿邦佐哈里：维护政经稳定 砂盟挺安华政府至国会解散
+
+*2026-12-26 06:28｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/66436e80287739ab2f9886c417bbb263.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿邦佐哈里：维护政经稳定 砂盟挺安华政府至国会解散</em></p>
+
+（古晋26日讯）砂拉越总理兼砂盟主席丹斯里阿邦佐哈里指出，砂盟将继续支持首相拿督斯里安华领导的政府，直至国会解散，以维护国家政治与经济稳定。
+
+他说，在我国和全球经济面临不确定性之际，维持政局稳定是当务之急，砂盟同时也遵奉国家元首 苏丹依布拉欣陛下 的谕令，以便维护国家和平，并依照宪法落实民主制度。
+
+他今日出席圣公会圣多玛座堂举办的2026年圣诞节餐聚后，对记者说：“首先，砂盟支持由拿督斯里安华以首相身分领导的政府。其次，我们必须维护现有的政治与经济稳定，因为我们正面对经济不明朗的问题。
+
+“第三，我们将继续给予支持，直至国会解散。这是我们的立场。第四，我们遵奉国家元首的谕令，维护我国和平，并继续依照宪法落实民主制度。”
+
+询及有传闻指国阵主席拿督斯里阿末扎希博士有意就当前政局发展与他会面，阿邦佐哈里否认此事，惟强调砂盟的大门始终敞开。
+
+“没有，没有（与阿末扎希会面）。我确实听到一些风声，说他想见面，我们的大门是敞开的。不过，重要的是国家稳定，这非常重要。
+
+“我们遵循国家元首的决定和谕令。国家元首希望维持稳定，并继续治理好（国家），直至国会解散。况且，距离（国会解散）也只剩下约一年时间。”
+
+安华昨日强调，目前 没必要解散国会 ，因为昌明政府获得128名国会议员的坚定支持，依然稳固，这也符合团结政府合作直至5年任期届满的共识。
+
+砂盟总秘书拿督斯里阿历山大南达林奇也于本月21日表明，昌明政府应继续执政直至国会解散，以保障政治与经济稳定。
+
+在此之前，兼任巫统主席的阿末扎希决定撤回对团结政府的支持，并辞去副首相职，同时证实所有国阵正副部长辞去联邦政府内阁职务。
+
+標籤：砂拉越、阿邦佐哈里、砂盟、安华、国阵总辞
+
+
+---
+### 民众肯定阿米鲁丁任内政绩 赞福利援民助减日常开销
+
+*2026-12-26 06:09｜Nurdini Rosliza*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/96cffe501053afe3b5d6aafb86a89569.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众肯定阿米鲁丁任内政绩 赞福利援民助减日常开销</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/09/0b75c5f416d26a99fd750ec64532abde.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/13667f8156f39f4baf8ebf754ef16717.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/9906dbd342151170253016001bf922c2.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/05/64b3536a8dad8ed23c31c7a4445cf7db.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/73ccb985c6d2aa8624981d08dbbf0f87.jpg?w=800&ssl=1&quality=75"></div>
+
+（八打灵再也26日讯）自2018年领导雪兰莪州政府以来，雪州大臣拿督斯里阿米鲁丁沙里推行的各项福利措施、生活成本援助及基础设施发展计划，获得民众肯定。
+
+雪州民众认为，这些措施不仅为有需要的群体提供援助，也有助于减轻日常开销，并改善社区设施。
+
+32岁的私人界员工赛阿都卡利指出，我的雪兰莪房屋计划（Rumah Selangorku）及益山慈悯市集（Jualan Ehsan Rahmah）等措施，直接让居民受惠，尤其有助于管理每月开销。
+
+“他执政期间，人民获得不少福利，其中包括我的雪兰莪房屋计划及雪州慈悯廉价销售计划。这些援助在一定程度上减轻了每月的开销负担。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/6a9ca52f3de82595fe3e0bc58ead7eb4.jpg?w=800&ssl=1&quality=75"></div>
+
+68岁的简林（译音，Jane Lim）也认同上述看法，并认为雪州政府推出的各项措施，是居住在雪州的优势之一。
+
+她说，相较于其他州属，雪州居民能够享有多项福利，而州政府也设有相关基金，通过不同计划协助人民。
+
+23岁的Scoopbarr业者沙温阿拉姆甘则肯定阿米鲁丁在发生水灾时亲自到灾区了解居民情况，同时也赞赏雪州的基础设施发展。
+
+“我感谢他的付出，因为每当发生水灾，他都会亲自到场了解人民的情况。我也对雪州现有的发展感到欣慰。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4f093ec19ab8ce109d5187a8a023ee78.jpg?w=800&ssl=1&quality=75"></div>
+
+阿米鲁丁将在新任大臣受委后，才 调任首相署部长 。
+
+阿米鲁丁此前保证，在正式 交棒予继任者 之前，他将确保雪州行政过渡工作有序推进，让新旧团队顺利交接。
+
+在他领导雪州政府期间，州政府通过“雪州关爱承诺”（Iltizam Selangor Penyayang）框架推行多项福利计划，同时落实2021年至2025年的 第一雪兰莪计划 （RS-1），推动中期发展规划。
+
+標籤：雪州大臣、阿米鲁丁、首相署部长
+
+
+---
+### 涉恐吓持刀刺亲姐 25岁清洁工延扣4天
+
+*2026-12-26 05:41｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>涉恐吓持刀刺亲姐 25岁清洁工延扣4天</em></p>
+
+（加央26日讯）玻璃市一名25岁私人公司清洁工，涉嫌在住家恐吓要刺伤亲姐姐，今日起遭警方延扣4天，以协助调查。
+
+加央警区主任尤沙里夫丁助理总监指出，警方昨日上午10时30分发现，一段长约1分钟的视频在TikTok平台流传，并于同日下午约3时，在加央希拉花园（Taman Hijrah）一间住家逮捕嫌犯。
+
+他说，有关视频声称涉及虐童事件，但警方初步调查发现，案件相信涉及刑事恐吓，而非视频所指的虐童事件。
+
+他今日发文告指出，事件于本月24日晚上7时30分发生，嫌犯涉嫌恐吓30岁的亲姐姐，并扬言：“不是你刺我，就是我刺你。”
+
+尤沙里夫丁指出，嫌犯也涉嫌踢坏姐姐的房门，导致房门脱落倒下，使女事主心生恐惧，最终被迫离家寻求庇护。
+
+警方初步调查发现，嫌犯拥有9项涉及刑事及毒品案件的前科。
+
+警方目前援引刑事法典第506条文（刑事恐吓）调查此案。
+
+標籤：清洁工、加央警区、刑事恐吓
+
+
+---
 ### 军方随时准备助丹州应对水灾 沿海及易淹水区居民须防水患
 
 *2026-12-26 05:22｜马新社*
@@ -562,47 +662,13 @@
 
 
 ---
-### 峇都知甲5所学校 获拨8.5万教育援助
-
-*2026-12-26 01:00｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bd922b7596d7153423890a5f7c5430f0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>峇都知甲5所学校 获拨8.5万教育援助</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/130d1eafe8a422e6866550e1853ae998.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9f906e0503ba1f2446a87464e42c444.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f51fee8b648a0c98479b5ef2827ed927.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7f5488251405e80cf9a9e6f94f2f6d4d.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南26日讯）峇都知甲州选区5所学校通过2026年雪州学校援助计划，获得总额8万5000令吉拨款，以支持学校发展及改善学生学习环境。
-
-峇都知甲州议员丹尼尔指出，这项援助是雪州政府支持教育机构需求的举措，旨在为学生打造更完善的学习环境。
-
-他说，获得拨款的5所学校分别是20区国小（SK Seksyen 20），获2万令吉；18区国中（SMK Seksyen 18），获1万9724令吉；巴当爪哇国小（SK Padang Jawa），获1万8600令吉。
-
-另外，武吉古打女子小学（SK Perempuan Bukit Kuda）获得1万令吉，武吉古打国小（SK Bukit Kuda）则获得1万6676令吉。
-
-丹尼尔通过脸书发文指出，走访有关学校也让他有机会直接聆听校方行政人员及教师的意见，了解他们在营造良好学习环境方面的需求与挑战。
-
-他说，每名孩子的成长与成功背后，都有父母的付出、教师的用心教导，以及学校工作人员的努力，确保每名学生都有机会取得成就。
-
-他希望有关拨款能获得妥善运用，以满足学校需求，并进一步保障学生的福利与教育权益。
-
-丹尼尔也感谢教育工作者持续投入教育工作，确保每名学生都能获得良好的教育机会。
-
-標籤：丹尼尔、教育拨款、峇都知甲
-
-
----
 ### 大马泰拳名将Jojo 1月22日迎战泰国拳手
 
 *2026-12-26 00:30｜雪兰莪媒体团队*
 
 大马泰拳名将佐汉加扎里，将于明年1月22日在泰国曼谷仑披尼体育场举行的ONE: The Inner Circle 44赛事中，对阵泰国拳手兆苏雅伊。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/12/f66ce1f54da914cfab2626369ddcf0a2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大马泰拳名将Jojo 1月22日迎战泰国拳手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F12%2Ff66ce1f54da914cfab2626369ddcf0a2.jpg&q=75"></div><p align="center"><em>大马泰拳名将Jojo 1月22日迎战泰国拳手</em></p>
 
 （莎阿南26日讯）大马泰拳名将佐汉加扎里，绰号“Jojo”，将于明年1月22日在泰国曼谷仑披尼体育场举行的ONE: The Inner Circle 44赛事中，对阵泰国拳手兆苏雅伊（Jaosuayai Mor Krungthepthonburi）。
 
@@ -688,53 +754,37 @@
 
 
 ---
-### 电商诈骗案首11个月捕4652人 受害者增三成至1.9万
+### 峇都知甲5所学校 获拨8.5万教育援助
 
-*2026-12-25 11:36｜雪兰莪媒体团队*
+*2026-12-26 01:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d310822813ec25185c94be592e417b10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>电商诈骗案首11个月捕4652人 受害者增三成至1.9万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fbd922b7596d7153423890a5f7c5430f0.jpg&q=75"></div><p align="center"><em>峇都知甲5所学校 获拨8.5万教育援助</em></p>
 
-（莎阿南25日讯）电子商务诈骗活动猖獗，今年1月至11月共有4652人因涉及电商罪案被捕，受害人数更比去年增加30.6%。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F130d1eafe8a422e6866550e1853ae998.jpg&q=75"></div>
 
-武吉阿曼商业罪案调查局总监拿督鲁斯迪莫哈末依沙指出，去年全年共有4959人被捕，2024年则有4443人。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9f906e0503ba1f2446a87464e42c444.jpg&q=75"></div>
 
-他说，截至今年11月，相关案件的提控人数也增至4339人，较2025年的3593人及2024年的3513人进一步上升。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff51fee8b648a0c98479b5ef2827ed927.jpg&q=75"></div>
 
-他接受《每日新闻》访问时指出，今年1月至11月，共有1万9262人成为电商诈骗受害者，比去年记录的1万4753人增加4509人，增幅达30.6%；与2024年的7662名受害者相比，更增加超过一倍。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f5488251405e80cf9a9e6f94f2f6d4d.jpg&q=75"></div>
 
-他说，受害人数持续增加，反映民众在通过电子商务平台进行网上购物或销售时，仍面对令人担忧的诈骗风险。
+（莎阿南26日讯）峇都知甲州选区5所学校通过2026年雪州学校援助计划，获得总额8万5000令吉拨款，以支持学校发展及改善学生学习环境。
 
-鲁斯迪指出，今年所有受害者当中，男性占1万1981人，女性则有7281人。
+峇都知甲州议员丹尼尔指出，这项援助是雪州政府支持教育机构需求的举措，旨在为学生打造更完善的学习环境。
 
-按职业类别分析，私人界员工是受害人数最多的群体，共有8773人，其次是公务员，共5235人。
+他说，获得拨款的5所学校分别是20区国小（SK Seksyen 20），获2万令吉；18区国中（SMK Seksyen 18），获1万9724令吉；巴当爪哇国小（SK Padang Jawa），获1万8600令吉。
 
-他指出，更令人担忧的是，公务员受骗人数较去年记录的1371人，几乎增加至4倍。
+另外，武吉古打女子小学（SK Perempuan Bukit Kuda）获得1万令吉，武吉古打国小（SK Bukit Kuda）则获得1万6676令吉。
 
-其他受害者包括无业人士1694人、学生1494人、商人1044人、退休人士495人、教师335人、私人界文员118人、政府部门文员51人，以及安全部队成员23人。
+丹尼尔通过脸书发文指出，走访有关学校也让他有机会直接聆听校方行政人员及教师的意见，了解他们在营造良好学习环境方面的需求与挑战。
 
-標籤：警方、电子商务、诈骗
+他说，每名孩子的成长与成功背后，都有父母的付出、教师的用心教导，以及学校工作人员的努力，确保每名学生都有机会取得成就。
 
+他希望有关拨款能获得妥善运用，以满足学校需求，并进一步保障学生的福利与教育权益。
 
----
-### 安华提醒家长善用学校假期 陪伴孩子增进亲子关系
+丹尼尔也感谢教育工作者持续投入教育工作，确保每名学生都能获得良好的教育机会。
 
-*2026-12-25 11:19｜马新社*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/a018e8cccc519593dbf645bbba9e7d5e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华提醒家长善用学校假期 陪伴孩子增进亲子关系</em></p>
-
-（浮罗交怡25日讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
-
-他说，学校假期不仅是带孩子外出度假的机会，也可借此多了解孩子的成长情况，包括他们的祈祷、学业和与同龄朋友交往的情况。
-
-“因此，在假期期间，要抽出时间与孩子交流，关心他们的祈祷、学业及交友情况，这就是我们教育孩子的方式。要守护国家，就必须从家庭做起。”
-
-他今天在双溪孟胡鲁阿依沙清真寺，与民众一起完成周五聚礼后，对记者这么说。
-
-他说，培养年轻一代和守护国家未来，必须从家庭做起，而家长在教育子女方面起到重要作用。
-
-他希望各家庭能够善用假期，尤其是多关注孩子的教育和宗教信仰。
-
-標籤：学校假期、安华、家长
+標籤：丹尼尔、教育拨款、峇都知甲
 
 
 ---
@@ -808,9 +858,9 @@
 
 *2026-12-25 10:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd13ff00b4022d3f1fee69895be64b739.jpg&q=70"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/62990ba93f4dc732af6112019ac11e18.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F62990ba93f4dc732af6112019ac11e18.jpg&q=50"></div>
 
 （莎阿南25日讯）瓜拉冷岳县夜市小贩因违反多项卫生及食品安全条例，遭地方政府开出43张违例通知。
 
@@ -836,9 +886,9 @@
 
 巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ede05171f7f43f889c7365e0c11b1d2c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/227750572714dc1f47b73def52767ab3.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）巴生中路甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam）一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
@@ -858,7 +908,7 @@
 
 *2026-12-25 08:13｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0285e1cf2d5b0728ff5e19e0bf9f283e.png&q=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
 
 （莎阿南12日讯）马来西亚气象局预测，雪兰莪州6个县属将出现雷暴、豪雨及强风天气，预料持续至下午5时。
 
@@ -876,9 +926,9 @@
 
 雪邦市议会计划在赛城开发数码孪生城市系统，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9751c74ea6ccb5e24e381e29f60fb69.jpg&q=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/da2d774f58f69c5977b0e48fa3c48c30.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda2d774f58f69c5977b0e48fa3c48c30.jpg&q=75"></div>
 
 （莎阿南25日讯）雪邦市议会计划在赛城（Cyberjaya）开发数码孪生城市系统 （Sistem bandar kembar digital） ，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
@@ -908,7 +958,7 @@
 
 *2026-12-25 07:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/07/52123c09fb5f0f1d311349233cda2938.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F07%2F52123c09fb5f0f1d311349233cda2938.jpg&q=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
 
 （莎阿南25日讯）针对社交媒体流传，有关士拉央医院一名14岁少年病患治疗质量受损的事件，雪兰莪州卫生局今日发文告澄清，院方一直为病患提供全面治疗与严密监护，敦促外界勿做任何未经证实的揣测。
 
@@ -940,7 +990,7 @@
 
 *2026-12-25 05:42｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a0066700d1f6c2da16d2cd4428b4767.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a0066700d1f6c2da16d2cd4428b4767.jpg&q=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
 
 （莎阿南25日讯）雪兰莪苏丹沙拉夫丁殿下与苏丹后东姑诺拉希金配合圣诞节，呼吁全体人民继续加强团结，巩固多元种族和宗教社会的和谐关系。
 
@@ -1004,9 +1054,9 @@
 
 *2026-12-25 03:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/b78e4b977cb1a8eaa1a0c7054636e0d6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fb78e4b977cb1a8eaa1a0c7054636e0d6.jpg&q=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a81be2196171c1cc8038e4d302144c2d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa81be2196171c1cc8038e4d302144c2d.jpg&q=75"></div>
 
 （莎阿南25日讯）雪兰莪州政府目前正规划建设长达30公里的人行道设施，并将每隔2、3个月召开会议，密切监督及维护相关设施，确保为公众创造更多出行便利。
 
@@ -1020,7 +1070,7 @@
 
 据悉，截至目前，雪州已拥有总长87公里的人行道，另有30公里的人行道正在规划中，以方便居民出行，预计到2027年中，将有更多新的人行道竣工，惟部分路段仍需更多时间才能完成。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/bca77fca513c2f31725c7cacebda0410.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fbca77fca513c2f31725c7cacebda0410.jpg&q=75"></div>
 
 然而，工程的竣工速度并非唯一考量，施工质量仍是首要重点，以确保工程不会草率进行或敷衍了事。
 
@@ -1040,11 +1090,11 @@
 
 *2026-12-25 02:45｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a7f38eeaadadbde9dc1bd4b9329ad91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a7f38eeaadadbde9dc1bd4b9329ad91.jpg&q=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bbfaa5510de93a7fefcabb3b64a3048.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0bbfaa5510de93a7fefcabb3b64a3048.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754d36221850673f047f69c18bf675cd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754d36221850673f047f69c18bf675cd.jpg&q=75"></div>
 
 （莎阿南24日讯）巴生武吉拉惹路口靠近永旺购物中心（AEON Bukit Raja）的路旁沟渠遭人乱丢垃圾，可能影响排水系统运作，增加发生闪电水灾的风险。
 
@@ -1066,9 +1116,9 @@
 
 *2026-12-25 02:23｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/abf7aa353634287bdb27d6739dc820b6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州卫生局突检瓜冷建筑工地 起获疑未注册药物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fabf7aa353634287bdb27d6739dc820b6.jpg&q=75"></div><p align="center"><em>雪州卫生局突检瓜冷建筑工地 起获疑未注册药物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f8591fd80e29b3fc22ee14a6b245376f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff8591fd80e29b3fc22ee14a6b245376f.jpg&q=75"></div>
 
 （莎阿南24日讯）雪兰莪州卫生局（JKNS）于12月18日联合执法行动中，在瓜拉冷岳一处建筑工地起获疑未向卫生部注册的药物产品。
 
@@ -1092,7 +1142,7 @@
 
 *2026-12-25 02:04｜Nadiah Zamlus*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d0e37ee599a221e0fb16d0e4c7868e13.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fd0e37ee599a221e0fb16d0e4c7868e13.jpg&q=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
 
 （莎阿南25日讯）为有效降低沿海地区的水灾发生问题，截至目前，雪兰莪州共展开26项、总长81.48公里的海岸防洪堤提升工程，涉及拨款超过2亿3200万令吉。
 
@@ -1120,7 +1170,7 @@
 
 *2026-12-25 01:29｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/599b832fb37a152113f846caabb79422.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MPAJ提升AU2美食中心 打造更整洁舒适用餐环境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F599b832fb37a152113f846caabb79422.jpg&q=75"></div><p align="center"><em>MPAJ提升AU2美食中心 打造更整洁舒适用餐环境</em></p>
 
 （莎阿南24日讯）安邦再也市议会（MPAJ）已于9月25日完成乌鲁冷岳AU2（联邦土地发展局）美食中心的基础设施提升工程，耗资48万5680令吉。
 
@@ -1135,54 +1185,6 @@ MPAJ表示，工程旨在提升排水系统效率、改善基础设施，并建�
 有关工程是MPAJ“设施焕新：公共设施改革”计划的一部分，旨在提升公共基础设施质量，打造更清洁、整齐及有序的美食中心，改善安邦再也社区的生活环境。
 
 標籤：MPAJ、美食中心
-
-
----
-### LRT3带动沿线产业价值 莎阿南巴生房产更具吸引力
-
-*2026-12-25 00:00｜Adam Azman*
-
-REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房产更具吸引力，并带动商业活动。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bd8e9be0596c63c51f34624d939b536b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>LRT3带动沿线产业价值 莎阿南巴生房产更具吸引力</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/4370b638865d8175b5a0c94d717209e6.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e680370f5d12bc7126b2e1e18a405397.jpg?w=800&ssl=1&quality=75"></div>
-
-（八打灵再也25日讯）马来西亚房地产发展商公会（REHDA）指出，莎阿南 轻快铁第三路线 （LRT3）投入运作后，预计将提升沿线地区的产业价值，并通过改善公共交通便利性，带动当地商业活动。
-
-该会总秘书陈汉霖指出，尤其是莎阿南及巴生一带，靠近LRT3车站的房产可能更具吸引力。随着交通衔接改善，预计将 吸引更多购屋者及投资者 。
-
-不过，他强调，交通便利性提高，并不意味日常生活成本必然上涨。
-
-他说，人流增加当然有利于商业区，但商家不一定会因此调高商品及食物价格。
-
-他表示，最大的影响将体现在房地产市场，住在车站附近的屋主，可能受惠于更高的产业价值及更强劲的二手房转售价格。
-
-陈汉霖接受《雪兰莪媒体》访问时，以武吉拉惹为例，指出该地区邻近LRT3巴生路段，可能从铁路服务带来的交通便利中受惠。
-
-他补充，现有屋主若决定出售产业，也可能争取更高售价，而邻近LRT3车站将成为房产的一项卖点。
-
-他是在回应LRT3对产业增值及生活成本的潜在影响时，发表上述看法。有关课题也涉及民众对房屋负担能力，以及现有居民可能被迫迁离的担忧。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/d6dea63cda248d12d9aa948c48495661.jpg?w=800&ssl=1&quality=75"></div>
-
-莎阿南线于 6月29日投入运作 ，连接巴生佐汉斯迪亚（Johan Setia）与八打灵再也万达镇（Bandar Utama）。
-
-全线长37.8公里，共设20个车站，其中包括2.5公里地下路段，并分别在格林玛丽站（Glenmarie）及及万达镇站，衔接格拉那再也轻快铁线及加影捷运线。
-
-陈汉霖指出，铁路服务将让居民通勤更加方便，轻易前往吉隆坡，同时有望缩短交通时间及降低交通开销。
-
-不过，他强调，若要鼓励更多民众使用公共交通，必须改善从住家到车站的整体交通衔接。
-
-他说，居住在距离车站数公里以外的居民，仍可能需要依赖私人汽车、德士或其他交通工具前往车站。
-
-他也呼吁当局改善步行道的安全性及连贯性，因为破损或中断的 步行路线 ，以及不安全的过马路设施，都可能打消民众步行前往车站的意愿。
-
-他说，当局必须解决这些 衔接问题 ，确保居民能够安全抵达车站及返家，让社区真正受惠于铁路服务。
-
-標籤：LRT3、房产、REHDA
 
 
 ---

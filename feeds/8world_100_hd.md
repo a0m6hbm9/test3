@@ -1338,40 +1338,6 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 
 ---
-### 日本政府系统遭到网络攻击 约30万人信息或外泄
-
-*2026-12-26 06:59｜8world*
-
-日本政府网上服务平台遭到网络攻击，大约30万人的个人资料可能外泄。共同社和法新社报道，遭到网络攻击的是供民众报税和办理其他政府事务的网上服务平台Mynaportal。平台目前有大约8700万名注册用户。日本数字厅表示，可能外泄的资料主要是用户的姓名和住址，另外约9000人的个人身份识别号码，以及1万1000人的银行账号也可能外泄。当局目前没有发现资料遭盗用而造成损失的情况。当局本月19日发现系统遭到非法访问后，暂停相关系统的运作，预计明年1月恢复服务。日本数字部长古川俊治就事件向公众道歉，并表示当局将陆续通知可能受影响的用户。数字厅也提醒民众提防可疑电邮和电话。日本近几个月接连发生网络安全事故，银行、超级市场和地方政府的系统都曾遭到入侵。
-
-摘要：日本政府网上服务平台Mynaportal遭网络攻击，约30万人个人资料可能外泄。
-
-可能外泄资料包括姓名和住址；约9000人的个人身份识别号码和1万1000人的银行账号也可能受影响。
-
-当局已暂停相关系统，预计明年1月恢复服务；目前未发现资料遭盗用造成损失。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F15%2Fistock-945430836.jpg%3Fitok%3DnVLPOReo&q=75"></div><p align="center"><em>日本东京。（图：iStock）</em></p>
-
-日本政府网上服务平台遭到网络攻击，大约30万人的个人资料可能外泄。
-
-共同社和法新社报道，遭到网络攻击的是供民众报税和办理其他政府事务的网上服务平台Mynaportal。平台目前有大约8700万名注册用户。
-
-日本数字厅表示，可能外泄的资料主要是用户的姓名和住址，另外约9000人的个人身份识别号码，以及1万1000人的银行账号也可能外泄。当局目前没有发现资料遭盗用而造成损失的情况。
-
-当局本月19日发现系统遭到非法访问后，暂停相关系统的运作，预计明年1月恢复服务。
-
-日本数字部长古川俊治就事件向公众道歉，并表示当局将陆续通知可能受影响的用户。数字厅也提醒民众提防可疑电邮和电话。
-
-日本近几个月接连发生网络安全事故，银行、超级市场和地方政府的系统都曾遭到入侵。
-
-標籤：日本政府、网络攻击、个人资料、资料外泄、cyber attacks
-
-
----
 ### Nexi遭网络攻击 银行卡资料等交易数据外泄
 
 *2026-12-26 06:48｜8world*
@@ -1386,7 +1352,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012.png%3Fitok%3DBvJEpUD3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012.png?w=1200&ssl=1&quality=75"></div>
 
 意大利支付服务集团Nexi。（图：路透社）
 
@@ -1401,6 +1367,34 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 意大利国家网络安全局这个星期较早时呼吁民众提高警惕，防范黑客利用人工智能发动网络攻击，并警告这类攻击在年底佳节期间构成的威胁更大。
 
 標籤：支付服务、cyber attacks、网络攻击、黑客、银行卡、Nexi
+
+
+---
+### 俄称乌违反停火逾3500次 克里姆林宫称停火仍有效
+
+*2026-12-25 22:52｜8world*
+
+摘要：俄乌相互指责对方在48小时停火期间发动袭击，违反停火协议。
+
+俄罗斯称乌军违反协议逾3500次；克里姆林宫仍强调停火有效，希望后续两轮停火顺利落实。
+
+乌方称扎波罗热过去一天遭500多次袭击、4人受伤；泽连斯基说美国已启动机制监督停火执行。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+俄罗斯和乌克兰指责对方在48小时停火期间发动袭击，违反了停火协议。俄罗斯国防部指乌军停火期间违反协议超过3500次。不过克里姆林宫强调，停火协议仍有效，希望接下来的两轮停火顺利落实。
+
+乌克兰南部扎波罗热当局通报，当地过去一天内遭到500多次袭击，造成四人受伤，也有民宅受损。
+
+而在赫尔松，一栋高层住宅楼被无人机击中，导致两个住宅单位起火。
+
+针对乌克兰要求从圣诞节起持续停火至少两个星期的提议，克里姆林宫表示，双方还没就此展开讨论。
+
+乌克兰总统泽连斯基也说，美国已启动机制，监督停火协议的执行情况，乌方将向美方提交俄军违反协议的证据，并要求美方同俄罗斯沟通，确保停火协议得到全面落实。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、停火协议
 
 
 ---
@@ -2318,13 +2312,15 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Suvarnabhumi Airport FB）
 
@@ -2361,6 +2357,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 （综合讯） 台湾女星徐若瑄2023年宣布与新加坡海运富商李云峰结束9年婚姻，两人育有一子Dalton。离婚后的她一边忙于演艺事业，一边陪伴儿子成长。
 
@@ -2454,7 +2452,11 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -2520,7 +2522,11 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_lingzhen.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -2558,7 +2564,11 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg%3Fitok%3Dw8ZaPaTH&q=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_langlang.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2601,6 +2611,8 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_cheungtatming.jpg%3Fitok%3DXbrZtYsi&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2652,6 +2664,8 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_sbahle_mpisane_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）33岁南非实境秀女星、知名时尚网红Sbahle Mpisane昨天（24日）惊传遇害，遗体在约翰尼斯堡一处非正式聚落附近被发现，警方初步确认她是遭利器刺杀身亡。由于案情疑点重重，警方已约谈一名关键关系人，并交由豪登省政治谋杀专案小组（PKTT）接手，实际犯案动机及经过仍待厘清。
@@ -2677,6 +2691,8 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -2721,6 +2737,8 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2767,6 +2785,8 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2819,6 +2839,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2892,6 +2914,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -2923,6 +2947,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=1200&ssl=1&quality=75"></div>
 
@@ -2984,6 +3010,8 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
@@ -3036,6 +3064,8 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
@@ -3078,6 +3108,8 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
@@ -3118,6 +3150,8 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
@@ -3150,6 +3184,8 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -3179,6 +3215,8 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3236,6 +3274,8 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
@@ -3283,6 +3323,8 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -3341,6 +3383,8 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3422,6 +3466,8 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
@@ -3463,6 +3509,8 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
@@ -3529,6 +3577,8 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3614,6 +3664,8 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
@@ -3647,6 +3699,8 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_thailand_suvarnabhumi_airport_bangkok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国机场送圣诞惊喜！2000只泰迪熊亮相行李输送带，游客一人一只领回家</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_vivianhsu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>和新加坡富商离婚3年，徐若瑄揭婚变内幕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jennifertse_deborahlee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 

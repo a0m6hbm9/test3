@@ -96,55 +96,55 @@ URM Group 的 強斯頓 （Anthony Johnston） 向澳聯社表示：「接下來
 
 
 ---
-### 生活開支壓力大但預計「拆禮物日」大減價澳洲民眾仍會花費 16.4 億
+### 生活成本高企 澳洲民眾仍料花16.4億元拆禮物日掃貨
 
 *2026-12-26 11:23*
 
-Millions are expected to chase Boxing Day bargains despite ongoing cost-of-living pressures
+生活成本持續高企，但一年一度「拆禮物日」減價優惠依然吸引不少人趁機購物。預計全國消費額將達到 16.4 億元，反映面對經濟壓力，市民仍希望把握折扣優惠，節省購物開支。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg&q=75"></div><p align="center"><em>Dense crowds of pedestrians fill a tree-lined city shopping street, with a large digital advertising screen displaying a black-and-white portrait of a man.</em></p>
 
-Despite Black Friday swallowing some of its appeal, the Boxing Day sales tradition still has a lot of pull with shoppers. Source: AAP / Stephen Saphore
+隨著零售商在「拆禮物日」推出大減價優惠，預計數以百萬計的澳洲民眾趁機外出購物。 Source: AAP / Stephen Saphore
 
 Published 26 December 2026 11:23 am
 
-隨著零售商在「拆禮物日」推出減價促銷，預計將有數百萬澳洲民眾會出外搶購。
+Updated 3 min ago, 5:20 pm
 
-雖然澳洲零售協會（Australian Retail Council）形容今年對零售業而言，是「充滿挑戰的一年」，但預計消費者仍會花費達 16.4 億元購物。
+零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
-該協會總監羅德韋爾 （Chris Rodwell ）表示：「零售商是澳洲社區的核心，像『拆禮物日』這樣的傳統銷售日子，對他們來說依然意義重大。」
+澳洲零售協會 (Australian Retail Council) 形容， 2026 年對零售業而言是「充滿挑戰的一年」，但預計消費者在「拆禮物日」購物總額，仍將達到 16.4 億元。
 
-「一個銷售高的單日銷售業績，將有助零售商減少庫存，並獲得營運所需的現金流。」
+協會總監羅德韋爾 (Chris Rodwell) 表示：「零售商是澳洲社區重要一環，『拆禮物日』等傳統促銷日子，依然意義重大。」
 
-除了預期會有許多民眾前往實體購物中心之外，澳洲郵政（Australia Post）亦正為網購需求增加作準備。
+他指出，單日銷售額大幅增加，有助零售商清理庫存，帶來維持日常營運所需的現金流。
 
-比較網站 Finder 的一項調查顯示，有三分一的澳洲計劃在減價期間購物，預計每人會平均花費 486 元。
+除了預計有大批民眾前往實體購物中心，澳洲郵政 (Australia Post) 亦正為網購需求增加作好準備。比較網站 Finder 一項調查顯示，約三份之一澳洲民眾計劃趁減價期間購物，預計每人平均消費 486 元。各類消費項目中，家庭用品預計佔最大開支，達 4.99 億元，其次是食品，佔 3.94 億元，而百貨公司商品涉及 1.25 億元。
 
-在各類消費項目中，預計以「家庭用品」的開支佔最高比例，達 4.99 億元；其次是食物（3.94 億元）及百貨公司商品（1.25 億元）。
+消費者分析師辛格 (Sonika Singh) 指出，對於正面對生活成本壓力的家庭而言，「拆禮物日」減價促銷仍然相當重要。
 
-消費者分析師辛格（Sonika Singh） 指出，對於面對生活開支壓力的消費者而言，「拆禮物日」減價依然相當重要。
+她接受澳洲聯合新聞社 (AAP) 訪問時表示：「對精打細算的消費者來說，大減價十分重要，因為可以趁機到不同商店選購所需商品。」
 
-她向澳聯社（AAP）表示：「對於精打細算的消費者來說，大減價是非常重要，因為可讓他們有機會前往各式各樣的商店選購。」
+又指出，雖然不少家庭面對經濟壓力，但民眾未完全停止消費，只是在購物時變得更謹慎。
 
-「總括來說，雖然家庭面對經濟壓力，但民眾卻並未完全停止購物，不過，他們在消費時已變得更加謹慎。」
+另一方面，銀行業界提醒消費者，大減價期間必須提高警覺，慎防各類購物詐騙，包括冒充合法零售商的假網站、偽造訂單確認電郵、假冒送貨通知短訊，以及虛假資料外洩警告。
 
-銀行業則提醒消費者，在大減價期間必須對詐騙保持警覺。包括：冒充合法零售商的假網站、偽造的訂單確認郵件、假冒的送件通知訊息及虛假的資料外洩警示。
+澳洲銀行公會 (Australian Banking Association) 行政總裁伯明罕 (Simon Birmingham) 表示：「大家的電郵信箱將會充斥各種『拆禮物日』減價促銷訊息，詐騙分子很可能混在其中。」
 
-澳洲銀行公會（Australian Banking Association）行政總裁伯明罕（Simon Birmingham ）表示：「大家的電郵信箱將被各種『拆禮物日』的減價促銷訊息塞爆，而詐騙份子很可能就會混在其中。」
+提醒消費者，如懷疑自己受騙，應立即聯絡銀行。
 
-「如果懷疑自己受騙，請務必立即聯絡呢的銀行。」
+零售業目前面對不少挑戰。多間零售企業，包括 Kmart 和 Bonds，早前接連發生資料外洩事件，加上老牌百貨公司 David Jones 倒閉消息，令零售市場再添不明朗因素。
 
-零售業目前正處於艱難時期，除了有多間零售公司包括 Kmart 和 Bonds 但發生資料外洩事件，加上老牌百貨公司 David Jones 宣告倒閉， 但估計今年「拆禮物日」消費者在百貨公司的花費總額，將達到 1.25 億元，較去年（2025）增加 2.5%。
+不過，預計今年「拆禮物日」消費者在百貨公司商品的總開支，仍將達到 1.25 億元，較 2025 年增加 2.5%。
 
-辛格指出，經常性的折扣促銷，正令零售商的利潤空間減低，這亦可能會令未來的折扣幅度減少。
+辛格指出，零售商頻繁推出折扣促銷，正進一步壓縮利潤空間，長遠可能令減價幅度收窄。
 
-她表示：「例如原本可能是4折的減價，現在可能降為 5 折或 75 折。」
+她表示：「以往可能有六折優惠，現在減價幅度可能只有五折，甚至七五折。」
 
-「但同時，減價活動的頻率卻會增加；因為如果不這麼做，消費者根本就不會往店裡消費。」
+又指出，雖然折扣幅度可能減少，但促銷活動的頻率卻會增加，因零售商如果不持續推出優惠，消費者可能根本不會進店購物。
 
-商店、分銷及相關僱員協會（Shop, Distributive and Allied Employees Association）則認為，隨著「黑色星期五」（Black Friday）的減價活動受歡迎，令「拆禮物日」大減價的重要性已大不如前。
+商店、分銷及相關僱員協會 (Shop, Distributive and Allied Employees Association) 則認為，隨著「黑色星期五」(Black Friday) 減價促銷日漸普及，「拆禮物日」大減價對零售業的重要性已不如以往。
 
-該協會全國副主席史密斯（Bernie Smith） 說：「我們察覺到在過去數年， 聖誕節前已經開始『折扣戰』，這嚴重侵蝕了商企的結構性利潤。」
+協會全國副主席史密斯 (Bernie Smith) 表示：「我們留意到過去數年，零售商在聖誕節前，已開始展開減價戰，嚴重侵蝕企業的結構性利潤。」
 
 
 ---
@@ -160,7 +160,7 @@ Published 26 December 2026 11:23 am
 
 Published 25 December 2026 4:03 pm
 
-Updated 17 hrs ago, 11:07 pm
+Updated 18 hrs ago, 11:07 pm
 
 2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 
@@ -188,7 +188,7 @@ Updated 17 hrs ago, 11:07 pm
 
 Published 25 December 2026 3:16 pm
 
-Updated 17 hrs ago, 11:01 pm
+Updated 18 hrs ago, 11:01 pm
 
 Presented by Aaron Wan
 
@@ -228,7 +228,7 @@ Presented by Aaron Wan
 
 Published 25 December 2026 2:31 pm
 
-Updated 17 hrs ago, 11:15 pm
+Updated 18 hrs ago, 11:15 pm
 
 Presented by Aaron Wan
 

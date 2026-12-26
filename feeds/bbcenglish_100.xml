@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T04:59:12+00:00</updated>
+  <updated>2026-12-26T06:07:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,7 +12,7 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
-    <title>Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor</title>
+    <title>Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor</title>
     <updated>2026-12-26T04:59:12+00:00</updated>
     <content type="html"><![CDATA[<p>At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
 </p>]]></content>
@@ -21,14 +21,14 @@
     <published>2026-12-26T04:59:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9m2201g30l7o</id>
-    <title>Technology must never eclipse light of humanity, King says in Christmas broadcast</title>
-    <updated>2026-12-25T15:33:54+00:00</updated>
-    <content type="html"><![CDATA[<p>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+    <id>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo</id>
+    <title>Unlicensed betting sponsors to be banned from Premier League</title>
+    <updated>2026-12-26T06:07:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m2201g30l7o"/>
-    <summary>This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.</summary>
-    <published>2026-12-25T15:33:54+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo"/>
+    <summary>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.</summary>
+    <published>2026-12-26T06:07:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6dj1vp210eeo</id>
@@ -51,6 +51,16 @@
     <published>2026-12-25T21:01:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo</id>
+    <title>Japan's defence minister admits communication failures in soldier's death</title>
+    <updated>2026-12-26T05:10:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"/>
+    <summary>The case of a young soldier allegedly beaten to death during a training session has shocked Japan.</summary>
+    <published>2026-12-26T05:10:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cklyyvr00yvpo</id>
     <title>Rescuers search for survivors after deadly Ecuador landslides</title>
     <updated>2026-12-26T03:50:18+00:00</updated>
@@ -59,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"/>
     <summary>At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.</summary>
     <published>2026-12-26T03:50:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
-    <title>US storms leave thousands without power and travel disrupted on Christmas Day</title>
-    <updated>2026-12-25T21:15:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
-    <summary>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.</summary>
-    <published>2026-12-25T21:15:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqvggmdy33ryo</id>
@@ -121,6 +121,16 @@
     <published>2026-12-26T00:00:55+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmy5530nvexxo</id>
+    <title>At least 14 elderly killed in retirement home fire in southern Brazil</title>
+    <updated>2026-12-26T05:23:39+00:00</updated>
+    <content type="html"><![CDATA[<p>A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmy5530nvexxo"/>
+    <summary>A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.</summary>
+    <published>2026-12-26T05:23:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqe88n01xpn5o</id>
     <title>The Papers: 'The King and AI' and 'Cancer waiting time target missed'</title>
     <updated>2026-12-26T04:52:17+00:00</updated>
@@ -129,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cqe88n01xpn5o"/>
     <summary>Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.</summary>
     <published>2026-12-26T04:52:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck055pjm7gyno</id>
+    <title>US storms leave thousands without power and travel disrupted on Christmas Day</title>
+    <updated>2026-12-25T21:15:05+00:00</updated>
+    <content type="html"><![CDATA[<p>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck055pjm7gyno"/>
+    <summary>The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.</summary>
+    <published>2026-12-25T21:15:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno</id>
@@ -171,24 +191,34 @@
     <published>2026-12-25T19:25:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
-    <title>UK sees one of its mildest Christmas Days on record</title>
-    <updated>2026-12-25T19:24:16+00:00</updated>
-    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.
+    <id>https://www.bbc.co.uk/news/articles/cw0740mk59ydo</id>
+    <title>Why TV prices are beating inflation</title>
+    <updated>2026-12-23T00:01:37+00:00</updated>
+    <content type="html"><![CDATA[<p>When most things are getting more expensive, televisions have become better value. Why is that?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
-    <summary>After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.</summary>
-    <published>2026-12-25T19:24:16+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw0740mk59ydo"/>
+    <summary>When most things are getting more expensive, televisions have become better value. Why is that?</summary>
+    <published>2026-12-23T00:01:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwm22l418qnno</id>
-    <title>Murder arrest after man found stabbed in Birmingham house</title>
-    <updated>2026-12-25T12:23:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.
+    <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
+    <title>'They could end up being your boss': The risks and rewards of workplace romances</title>
+    <updated>2026-12-22T00:01:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Many relationships start at work, despite there being a host of emotional and professional risks.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwm22l418qnno"/>
-    <summary>The victim was declared dead at the property in the Springfield area on Christmas Eve, police say.</summary>
-    <published>2026-12-25T12:23:23+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
+    <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
+    <published>2026-12-22T00:01:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6j4rr48158do</id>
+    <title>Meet Donut - a deaf cat with the world's loudest miaow</title>
+    <updated>2026-12-19T07:19:50+00:00</updated>
+    <content type="html"><![CDATA[<p>The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6j4rr48158do"/>
+    <summary>The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.</summary>
+    <published>2026-12-19T07:19:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -219,16 +249,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo"/>
     <summary>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.</summary>
     <published>2026-12-25T12:02:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
-    <title>Take on BBC Sport's Christmas crossword</title>
-    <updated>2026-12-24T06:27:38+00:00</updated>
-    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
-    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
-    <published>2026-12-24T06:27:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo</id>
