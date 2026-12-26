@@ -2,7 +2,7 @@
 
 *2026-12-26 08:33*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882883_1_20261226083324.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882883_1_20261226083324.jpg&q=75"></div>
 
 King Charles speaks with Reverend Canon Paul Rhys Williams, as his family walk behind, after attending a Christmas Day morning service. Photo: Reuters
 
@@ -16,7 +16,7 @@ New technology should not be allowed to "eclipse" the "light of humanity within 
 
 It didn't take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cedric Doumb...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882882_1_20261226082353.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882882_1_20261226082353.jpg&q=75"></div>
 
 Cedric Doumbe looks on after knocking down Jake Paul. Photo: Reuters
 
@@ -28,7 +28,7 @@ It didn't take long for Jake Paul to walk back the promise he made to retire fro
 
 *2026-12-26 08:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882881_1_20261226081611.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882881_1_20261226081611.jpg&q=75"></div>
 
 England's Asa Tribe scored 56 and 36 on his debut in England's 218-run win in the first Test in Johannesburg. File photo: Reuters
 
@@ -40,7 +40,7 @@ England batsman Asa Tribe will miss the rest of the Test series against South Af
 
 *2026-12-26 08:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882880_1_20261226080907.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882880_1_20261226080907.jpg&q=75"></div>
 
 Picture from the scene taken near the interception place where the Finnish Air Force intercepted a suspected "unmanned aircraft" in the Havukkamaki area. Photo: Reuters
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T00:58:12+00:00</updated>
+  <updated>2026-12-26T01:55:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,30 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802</id>
+    <title>LeBron James faces son on Christmas Day in NBA first</title>
+    <updated>2026-12-26T01:55:02+00:00</updated>
+    <content type="html"><![CDATA[<p>LeBron James is welcomed back to LA by Lakers fans, before facing his son Bronny for the first time in an NBA game.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802"/>
+    <summary>LeBron James is welcomed back to LA by Lakers fans, before facing his son Bronny for the first time in an NBA game.</summary>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-26T01:55:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/man-charged-hitting-alice-springs-police-officer-with-car/107537770</id>
+    <title>39yo allegedly struck police officer with car in Alice Springs</title>
+    <updated>2026-12-26T01:08:26+00:00</updated>
+    <content type="html"><![CDATA[<p>A 39-year-old man who allegedly struck a police officer with his car in Alice Springs on Christmas Eve has been charged with nine offences, including recklessly endangering life and drink-driving.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/man-charged-hitting-alice-springs-police-officer-with-car/107537770"/>
+    <summary>A 39-year-old man who allegedly struck a police officer with his car in Alice Springs on Christmas Eve has been charged with nine offences, including recklessly endangering life and drink-driving.</summary>
+    <category term="Police"/>
+    <category term="Crime"/>
+    <published>2026-12-26T01:08:26+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270</id>
     <title>Live: Sydney Hobart fleet make final preparations for iconic race</title>
@@ -116,15 +140,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
-    <title>Live: Rain stops play after NZ's double strike puts Aussies under pressure</title>
+    <title>Live: Play resumes after delay as NZ's double strike puts Aussies under pressure</title>
     <updated>2026-12-25T22:51:52+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Jake Weatherald and Jack Clayton both fall cheaply on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
+    <content type="html"><![CDATA[<p>Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
-    <summary>Jake Weatherald and Jack Clayton both fall cheaply on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.</summary>
+    <summary>Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-25T22:51:52+00:00</published>
@@ -345,37 +369,5 @@
     <category term="Movies"/>
     <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-25T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860</id>
-    <title>ABC book lovers reveal what they're reading this summer</title>
-    <updated>2026-12-25T17:30:00+00:00</updated>
-    <author>
-      <name>Dee Salmin, Lisa Millar, Cassie McCullagh, Claire Nichols, Sarah L'Estrange, and Nicola Heath</name>
-    </author>
-    <content type="html"><![CDATA[<p>Find out who wants to read the year's most talked-about book, who leans into self-help books in January, and who rips up books on holidays.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860"/>
-    <summary>Find out who wants to read the year's most talked-about book, who leans into self-help books in January, and who rips up books on holidays.</summary>
-    <category term="Books"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Authors"/>
-    <category term="Novels"/>
-    <category term="Fiction"/>
-    <published>2026-12-25T17:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982</id>
-    <title>ABC 50/50 quiz: Regrettable 90s #1s, Trivial Pursuit and Boxing Day at the 'G</title>
-    <updated>2026-12-25T17:30:00+00:00</updated>
-    <author>
-      <name>Lincoln Archer</name>
-    </author>
-    <content type="html"><![CDATA[<p>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982"/>
-    <summary>Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.</summary>
-    <category term="Games"/>
-    <published>2026-12-25T17:30:00+00:00</published>
   </entry>
 </feed>

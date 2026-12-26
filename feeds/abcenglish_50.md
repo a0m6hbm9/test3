@@ -1,3 +1,23 @@
+### LeBron James faces son on Christmas Day in NBA first
+
+*2026-12-26 01:55*
+
+LeBron James is welcomed back to LA by Lakers fans, before facing his son Bronny for the first time in an NBA game.
+
+標籤：Basketball、Sport
+
+
+---
+### 39yo allegedly struck police officer with car in Alice Springs
+
+*2026-12-26 01:08*
+
+A 39-year-old man who allegedly struck a police officer with his car in Alice Springs on Christmas Eve has been charged with nine offences, including recklessly endangering life and drink-driving.
+
+標籤：Police、Crime
+
+
+---
 ### Live: Sydney Hobart fleet make final preparations for iconic race
 
 *2026-12-26 00:58｜Andrew McGarry*
@@ -68,11 +88,11 @@ The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first
 
 
 ---
-### Live: Rain stops play after NZ's double strike puts Aussies under pressure
+### Live: Play resumes after delay as NZ's double strike puts Aussies under pressure
 
 *2026-12-25 22:51｜Chris De Silva and Henry Hanson*
 
-Jake Weatherald and Jack Clayton both fall cheaply on day one of the Boxing Day Test between Australia and New Zealand at the MCG. Follow live.
+Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.
 
 標籤：Cricket、Sport
 
@@ -225,23 +245,3 @@ Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endan
 From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.
 
 標籤：Movies、Arts, Culture and Entertainment
-
-
----
-### ABC book lovers reveal what they're reading this summer
-
-*2026-12-25 17:30｜Dee Salmin, Lisa Millar, Cassie McCullagh, Claire Nichols, Sarah L'Estrange, and Nicola Heath*
-
-Find out who wants to read the year's most talked-about book, who leans into self-help books in January, and who rips up books on holidays.
-
-標籤：Books、Arts, Culture and Entertainment、Authors、Novels、Fiction
-
-
----
-### ABC 50/50 quiz: Regrettable 90s #1s, Trivial Pursuit and Boxing Day at the 'G
-
-*2026-12-25 17:30｜Lincoln Archer*
-
-Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.
-
-標籤：Games

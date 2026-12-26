@@ -1,3 +1,155 @@
+### 灵市厅生态资源回收广场扬威国际　首尔发明展夺金奖及3项殊荣
+
+*2026-12-26 02:04｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/11c567594ae2878627b66442930b66dc.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>灵市厅生态资源回收广场扬威国际 首尔发明展夺金奖及3项殊荣</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/554e813f881f7a44b53e5685808814cd.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f1528523f56fb687ecaa8b672cc03e2e.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b35a07ecb26cc91144c6dc1a0c54ed6b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/507f9c8a8e56799e10a897ee80701faf.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南26日讯）八打灵再也市政厅（MBPJ）凭借灵市生态资源回收广场（PJ Eco Recycling Plaza）创新项目，在韩国举行的2026年首尔国际发明展（SIIF 2026）中荣获金奖及另外3项荣誉，扬威国际。
+
+八打灵再也市政厅发文告指出，获奖项目主要展示生态资源回收广场如何通过社区参与，推动环境永续发展及提升资源回收管理水平。
+
+有关创新项目由市政厅固体废料管理及卫生组旗下的创新与创意小组（KIK）“Green Troopers”研发。
+
+小组成员包括娜再都艾妮、赛莫哈末、诺艾莎、莫哈末纳兹米、莫哈末阿兹马及莫哈末法迪里。
+
+文告指出，2026年首尔国际发明展于本月2日至5日在韩国首尔举行，共汇集来自13个国家的535项创新项目。
+
+这项国际展览也为八打灵再也市政厅提供平台，向国际社会展示地方政府在资源回收管理方面的最佳实践经验。
+
+展览期间，马来西亚驻韩国大使拿督莫哈末占鲁尼卡立也莅临八打灵再也市政厅展位参观。
+
+此外，市政厅企业传讯总监哈妮莎阿都哈密也与创新秘书处团队一同参与展览。
+
+市政厅表示，此次获奖不仅是对创新项目的肯定，也反映市政厅通过推广创新文化及鼓励社区参与，持续推动环境永续发展议程的决心。
+
+標籤：MBPJ、韩国、八打灵再也生态资源回收广场
+
+
+---
+### 斥资25万提升步行及脚车道　方便SS14及SS15居民往返轻快铁站
+
+*2026-12-26 01:55｜Suhaila Shahrul Annuar*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3d0b01c1f9f9a4bc6bb368ad7aedf1bb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>斥资25万提升步行及脚车道 方便SS14及SS15居民往返轻快铁站</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e4ec8b4b3a2a28c050bd9b1ba6425980.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南26日讯）为方便居民使用公共交通，雪兰莪州政府斥资25万令吉，提升连接梳邦再也SS14及SS15住宅区、SS15轻快铁站和贞卡大道地Persiaran Jengka）的行人及脚车道设施，改善当地交通衔接问题。
+
+梳邦再也区州议员黄美诗指出，有关工程是在“雪州关爱计划”（Projek Selangor Penyayang）下展开，主要解决现有步行及脚车道衔接中断的问题，目前工程进入最后阶段，即将竣工。
+
+她接受《雪兰莪媒体》访问时表示，当局希望完善区内所有行人道、脚车道及电子移动交通设施，让居民能够更方便地前往轻快铁站。
+
+“我们希望完成所有步行、脚车及电子移动交通路线的衔接工程，让居民更容易抵达轻快铁站。”
+
+她说，在展开提升工程前，其团队也与非政府组织合作，鉴定需要改善的地点，包括评估增设其他电子移动交通设施的需求。
+
+她指出，相关设施的规划也将天气因素纳入考量，同时确保各条路线能够有效衔接公共交通枢纽。
+
+“作为政府，我们有责任完善这些基础设施，确保居民能够安全、舒适地使用。”
+
+与此同时，黄美诗建议地方政府在公共交通及城市规划方面，考虑采纳“15分钟生活圈”（15-minute rule）概念。
+
+她表示，城市规划应让居民能够在15分钟内，通过步行、骑脚车或乘搭公共交通，抵达工作场所、杂货店、学校、医疗设施及公园等日常生活所需地点。
+
+“试想想，如果这些基础设施都能完善衔接，我们就能确保每个人都可以在15分钟内，通过步行、骑脚车或乘车，从一个公共交通枢纽前往目的地，这将成为解决交通拥堵问题的一项策略。”
+
+她认为，这项概念也可作为其他地方政府的规划参考，确保交通规划不只是提供公共交通服务，而是涵盖居民从出发地到目的地的整个出行过程。
+
+標籤：公共交通、黄美诗、雪州关爱计划、人行道、脚车道
+
+
+---
+### 失踪4天卧尸车后座　23岁男子疑自行进入轿车
+
+*2026-12-26 01:43｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/420d949456963ebc4cf0cad59000cc21.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>失踪4天卧尸车后座 23岁男子疑自行进入轿车</em></p>
+
+（莎阿南26日讯）一名失踪4天的23岁男子，昨日在吉打州居林鲁乃迪南花园（Taman Tiram）一辆停放在住家前的轿车，发现卧尸后座，警方初步调查未发现任何刑事成分。
+
+死者遗体于昨日上午约10时40分，在一辆停放于住家前的宝腾Iswara轿车内被发现，当时死者躺卧在后座。
+
+据《Kosmo! Online》报道，居林警区主任三苏警监昨日发文告指出，警方接获公众投报后赶往现场检查，证实车内男子已身亡。
+
+他说，警方调查发现，死者的姐姐早于本月21日报案，指弟弟失踪。姐姐也根据死者失踪前所穿的衣服及身体特征，初步确认死者身份。
+
+他指出，初步调查显示，死者自出生以来便患有癫痫及语言障碍，并定期前往居林医院接受治疗。
+
+根据家属口供，死者生前与母亲及另外3名兄弟姐妹同住，过去曾多次自行进入停放在路旁的车辆。
+
+“调查发现，涉事轿车属于一名车主所有，对方表示最后一次使用该车是在今年9月，之后便一直将车停放在住家前，后车门也没有上锁。”
+
+他说，警方在现场展开初步调查后，并未发现任何刑事成分。
+
+死者遗体已被送往亚罗士打苏丹娜峇希雅医院法医部进行解剖，以确定真正死因。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/fd4518161acf7fd38690d2ee09ebb995.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>少年医院治疗期间身亡 母疑医护疏忽给药报警</em></p>
+
+標籤：居林警区、癫痫、轿车、死亡
+
+
+---
+### 陆交局豪车取缔行动　全国扣押4792辆豪车
+
+*2026-12-26 01:31｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed3f734e6543246280727f4ae0b05e21.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局豪车取缔行动 全国扣押4792辆豪车</em></p>
+
+（哥打峇鲁26日讯）陆路交通局（JPJ）自2025年展开“豪车行动”（Ops Luxury）以来，截至昨晚在全国扣押4792辆豪华轿车。
+
+陆路交通局执法组高级主任拿督莫哈末基夫里指出，其中785辆于2025年被扣押，另有4007辆是在今年被扣押。
+
+他说，当局发现部分豪华轿车及超级跑车车主，利用纳闽、浮罗交怡、沙巴及砂拉越等地区的较低路税税率缴纳汽车路税，尽管有关车辆实际上是在马来西亚半岛使用。
+
+“当局共发现1655辆豪华轿车及超级跑车涉及这种情况，其中1038辆在纳闽缴纳路税、522辆在浮罗交怡、37辆在沙巴，以及58辆在砂拉越。”
+
+他昨晚在哥打峇鲁召开有关“豪车行动”的记者会时，如是指出。
+
+莫哈末基夫里表示，半岛与上述地区的汽车路税税率存在显着差异，是部分豪车车主选择在其他地区缴纳较低路税的主要原因之一。
+
+他举例，一辆以公司名义注册、引擎排量达8000cc的宾利（Bentley）豪华轿车，若在半岛缴纳路税，费用约为5万2000令吉，但若在纳闽缴纳，费用则不到5000令吉。
+
+他说，有鉴于此，陆路交通局将从明年1月1日起，对已鉴定的1655名车主展开执法行动，并促请有关车主尽快根据车辆实际使用地点，更新及缴纳正确的路税。
+
+莫哈末基夫里指出，相关违法行为可在1987年陆路交通法令下受到对付，包括罚款1000至2000令吉，或监禁最高6个月，或两者兼施。
+
+至于触犯其他相关条文者，则可能面对不少于路税差额5倍的罚款，或监禁最高5年，或两者兼施。
+
+他说，过去由于缺乏明确的法律条文，当局难以针对这类行为采取执法行动，但随着相关法律修订，陆路交通局如今已可对违反规定的车主采取行动。
+
+標籤：陆路交通局、JPJ、豪车行动
+
+
+---
+### 马斯克：AI最快明年或在所有领域超越人类
+
+*2026-12-26 01:14｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/03/ae2a2944c868ea0af81cb7f807226a22.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马斯克：AI最快明年或在所有领域超越人类</em></p>
+
+（莫斯科26日讯）美国科技企业家马斯克预测，超级人工智能（AI）最快可能在2027年于所有领域超越人类的能力。
+
+俄罗斯卫星通讯社（Sputnik）及俄新社（RIA Novosti）报道，马斯克在社交平台X发文指出，数码超级智能到了2027年，将在几乎所有领域（甚至可能是所有领域）超越人类。
+
+马斯克是在回应麻省理工学院（MIT）物理学家马克斯泰格马克（Max Tegmark）的言论时，作出上述预测。
+
+泰格马克声称，人工智能公司的内部人士曾向他透露，人类可能在明年失去对人工智能的控制权。
+
+马斯克此前也曾预测，随着人工智能技术迅速发展，2027年将成为极不寻常的一年。
+
+標籤：马斯克、人工智能、AI
+
+
+---
 ### 中缅泰联合打击电信诈骗　逮捕478名嫌犯
 
 *2026-12-26 01:08｜雪兰莪媒体团队*
@@ -126,7 +278,7 @@
 
 *2026-12-25 12:17｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F996bbd7adbd02d8c8c8f485a849746f0.jpg&q=75"></div><p align="center"><em>安华：严打舞弊与滥权 遏制公帑流失绝不妥协</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/996bbd7adbd02d8c8c8f485a849746f0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：严打舞弊与滥权 遏制公帑流失绝不妥协</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华警告将采取更严厉的行动，以打击任何一方涉及舞弊、造成公帑流失及滥用职权的行为。
 
@@ -154,9 +306,9 @@
 
 *2026-12-25 11:59｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F56854dea4e27f824dd3c4b8a327c91c2.png&q=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/56854dea4e27f824dd3c4b8a327c91c2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb1694998089fb34b81eba5241a2ad110.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1694998089fb34b81eba5241a2ad110.jpg?w=1200&ssl=1&quality=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华说，对于国家元首苏丹依布拉欣陛下 谕令现任部长和副部长 继续留任，各方必须以积极态度看待。
 
@@ -192,7 +344,7 @@
 
 *2026-12-25 11:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd310822813ec25185c94be592e417b10.jpg&q=75"></div><p align="center"><em>电商诈骗案首11个月捕4652人 受害者增三成至1.9万</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d310822813ec25185c94be592e417b10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>电商诈骗案首11个月捕4652人 受害者增三成至1.9万</em></p>
 
 （莎阿南25日讯）电子商务诈骗活动猖獗，今年1月至11月共有4652人因涉及电商罪案被捕，受害人数更比去年增加30.6%。
 
@@ -220,7 +372,7 @@
 
 *2026-12-25 11:19｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fa018e8cccc519593dbf645bbba9e7d5e.jpg&q=75"></div><p align="center"><em>安华提醒家长善用学校假期 陪伴孩子增进亲子关系</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/a018e8cccc519593dbf645bbba9e7d5e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华提醒家长善用学校假期 陪伴孩子增进亲子关系</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
 
@@ -242,9 +394,9 @@
 
 *2026-12-25 10:58｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6e4cdef12af5ca6673a290337b88b577.jpg&q=75"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/6e4cdef12af5ca6673a290337b88b577.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F08c4cc70408c42d2b0af4e7990bca543.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/08c4cc70408c42d2b0af4e7990bca543.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）冷巴再也区州议员赛阿末指出，在其选区分阶段实施的防洪工程已凑效，自2021年底以来，当地未再发生严重的水灾事故。
 
@@ -294,9 +446,9 @@
 
 *2026-12-25 10:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd13ff00b4022d3f1fee69895be64b739.jpg&q=75"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F62990ba93f4dc732af6112019ac11e18.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/62990ba93f4dc732af6112019ac11e18.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南25日讯）瓜拉冷岳县夜市小贩因违反多项卫生及食品安全条例，遭地方政府开出43张违例通知。
 
@@ -320,7 +472,7 @@
 
 *2026-12-25 10:01｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5bbcfefa5fd4cdb4548f6c496eec5285.jpg&q=75"></div><p align="center"><em>电缆被偷酿ECRL服务受影响 幸已恢复运作</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5bbcfefa5fd4cdb4548f6c496eec5285.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>电缆被偷酿ECRL服务受影响 幸已恢复运作</em></p>
 
 （吉隆坡25日讯）东海岸铁路（ECRL）文冬至马兰路段，今日因发生电缆盗窃事件导致列车服务一度受阻，所幸目前已恢复运作。
 
@@ -346,7 +498,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者32岁儿子日前被捕后，即日起被延扣7天，以协助调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
 
 （莎阿南25日讯）51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者日前被捕后，即日起被延扣7天，以协助调查。
 
@@ -376,7 +528,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 南北大道（PLUS）第265.7公里处，即美诺拉隧道通往怡保方向的路段，今早发生一起涉及两辆拖格罗里的交通事故，导致南下方向出现长达20公里的车龙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F74e3af9d9fb63bc7929065a64a72c29d.jpg&q=75"></div><p align="center"><em>南北大道今晨发生罗里相撞 南下方向现20公里车龙</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/74e3af9d9fb63bc7929065a64a72c29d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南北大道今晨发生罗里相撞 南下方向现20公里车龙</em></p>
 
 （怡保25日讯）南北大道（PLUS）第265.7公里处，即美诺拉隧道（Terowong Menora）通往怡保方向的路段，今早发生一起涉及两辆拖格罗里的交通事故，导致南下方向出现长达20公里的车龙。
 
@@ -400,7 +552,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 09:12｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75"></div><p align="center"><em>圣诞节遇持续降雨 雪隆与9州属料有雨至7pm</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞节遇持续降雨 雪隆与9州属料有雨至7pm</em></p>
 
 （莎阿南25日讯）圣诞节遇持续降雨！全国10个州属，包括雪兰莪、吉隆坡和布城皆预计将出现雷雨天气，直至今日晚上7时。
 
@@ -420,7 +572,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 08:58｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F089a0985cad3d8e8fd7ec5938da4c83f.jpg&q=75"></div><p align="center"><em>仍获大部分议员支持 安华：没理由解散国会</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/089a0985cad3d8e8fd7ec5938da4c83f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>仍获大部分议员支持 安华：没理由解散国会</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，鉴于昌明政府仍获得 大部分国会议员 的力挺，因此没有必要在现阶段解散国会。
 
@@ -447,30 +599,6 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 这是因为国家元首谕令政府 等待正式呈交辞职信 ，原因是部分原本表明有意辞职的部长及副部长，已同意继续留在政府服务。
 
 標籤：国阵总辞、安华、解散国会
-
-
----
-### 甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全
-
-*2026-12-25 08:58｜雪兰莪媒体团队*
-
-巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=75"></div>
-
-（莎阿南25日讯）巴生中路甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam）一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
-
-行动指挥官莫哈末纳津指出，加叻消拯局于早上9时35分接获紧急投报，随后派出5名消拯员及一辆消防救援车（FRT）赶往现场。
-
-他说，消拯队伍于早上9时45分抵达，并展开检查，评估现场安全情况，同时确认是否有人受困或受伤。
-
-他通过脸书发文指出，事发地点距离消拯局约8公里。经检查后，证实土崩发生在投报者住家前方。
-
-随后，消拯队伍已将现场移交巴生皇城市政厅（MBDK），以采取进一步行动。
-
-標籤：消拯局、土崩、中路
 
 
 ---
@@ -501,56 +629,6 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 该部指出，落实FDID体现该部持续致力善用数码科技加强国家边境安全，并为旅客提供更高效便捷的移民服务。
 
 標籤：MyNIISe、内政部、外籍人士
-
-
----
-### 雪州6县发布恶劣天气预警 雷雨强风持续至下午5时
-
-*2026-12-25 08:13｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0285e1cf2d5b0728ff5e19e0bf9f283e.png&q=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
-
-（莎阿南12日讯）马来西亚气象局预测，雪兰莪州6个县属将出现雷暴、豪雨及强风天气，预料持续至下午5时。
-
-受影响地区包括沙白安南、瓜拉雪兰莪、巴生、瓜拉冷岳、雪邦及八打灵。
-
-气象局通过脸书发文指出，布城、槟城及马六甲也预计出现相同天气，其他受影响地区则包括吉打、登嘉楼、彭亨、森美兰、柔佛及砂拉越部分地区。
-
-標籤：天气预报、气象局
-
-
----
-### 赛城引入数码孪生城市系统 协助预测低洼地区水位变化
-
-*2026-12-25 08:13｜Adam Azman*
-
-雪邦市议会计划在赛城开发数码孪生城市系统，预计有助应对城市发展所面对的挑战，包括水灾问题。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9751c74ea6ccb5e24e381e29f60fb69.jpg&q=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda2d774f58f69c5977b0e48fa3c48c30.jpg&q=75"></div>
-
-（莎阿南25日讯）雪邦市议会计划在赛城（Cyberjaya）开发数码孪生城市系统 （Sistem bandar kembar digital） ，预计有助应对城市发展所面对的挑战，包括水灾问题。
-
-雪邦市议会主席拿汀巴杜卡阿妮阿末博士指出，这项计划目前仍处于初步阶段，未来可通过真实城市环境模拟，协助市议会掌握降雨分布及可能影响城市的开发情况。
-
-她说，系统将整合现有的排水系统、地形资料，以及马来西亚气象局提供的天气数据，以识别可能因水位上升而受影响的地区。
-
-“市议会有望预测暴雨过后两小时内，哪些低洼地区可能出现水位上升的情况。”
-
-数码孪生城市系统是通过数字技术，将城市的物理实体、基础设施、人口、环境等要素进行建模与模拟，构建一个虚拟的城市副本，以高精度、高度还原的方式呈现城市各层面与维度，协助决策者制定科学有效的城市规划与发展策略。
-
-阿妮日前在雪州地方政府大会上指出，系统将设有可视化仪表板，展示城市发展及降雨分布可能造成的影响，让城市规划人员更容易识别高风险地点，并据此作出更准确的决策。
-
-她补充，系统也将纳入排水沟深度及微型排水系统等额外资料，以提高模拟结果的准确性。
-
-不过，她表示，数码孪生城市系统的开发需要时间，因为涉及全面收集地理资讯系统（GIS）资料及其他技术信息。
-
-阿妮指出，赛城之所以获选，是因为当地已有GIS资料，以及由Cyberview制定的总体发展蓝图，可作为落实这项计划的基础。
-
-她说，这项计划未来有望成为城市规划的重要组成部分，让有关单位在实际影响发生之前，通过数码城市模型预判潜在风险。
-
-標籤：MPSepang、赛城
 
 
 ---
@@ -616,129 +694,77 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 
 ---
-### 巴基斯坦葬礼遇袭至少27死 安华敦促将涉案者绳之以法
+### 甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全
 
-*2026-12-25 06:57｜马新社*
+*2026-12-25 08:58｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1c8170162ffea1d3945d1c7f2c5d9ae1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴基斯坦葬礼遇袭至少27死 安华敦促将涉案者绳之以法</em></p>
+巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-（吉隆坡25日讯）首相拿督斯里安华指出，马来西亚强烈谴责发生在巴基斯坦西北部一场葬礼的自杀式炸弹袭击事件，并敦促将涉案者绳之以法。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
 
-他今日在脸书贴文说，人们聚集在一起悼念逝者、慰问家属，杀害他们毫无正当理由。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=75"></div>
 
-“巴基斯坦开伯尔普什图赫瓦省发生自杀式炸弹袭击，夺走了前来参加葬礼祈祷仪式的吊唁者的生命，我对此深感悲痛。他们是前来悼念逝者，慰问生者。
+（莎阿南25日讯）巴生中路甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam）一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-“大马以最强烈的措辞谴责这起恐怖行径。杀害正在祈祷的人毫无正当理由。”
+行动指挥官莫哈末纳津指出，加叻消拯局于早上9时35分接获紧急投报，随后派出5名消拯员及一辆消防救援车（FRT）赶往现场。
 
-安华也向罹难者家属、巴基斯坦总理沙巴兹谢里夫及巴基斯坦人民致以最深切的哀悼，并祝愿伤者早日完全康复。
+他说，消拯队伍于早上9时45分抵达，并展开检查，评估现场安全情况，同时确认是否有人受困或受伤。
 
-他重申，在这悲痛时刻，大马与巴基斯坦同在。
+他通过脸书发文指出，事发地点距离消拯局约8公里。经检查后，证实土崩发生在投报者住家前方。
 
-美联社引述警方及救援官员报道，巴基斯坦坎巴尔凯尔村周四一名当地居民的葬礼期间，发生自杀式炸弹袭击，造成至少27人死亡，另约20人受伤。
+随后，消拯队伍已将现场移交巴生皇城市政厅（MBDK），以采取进一步行动。
 
-美联社引述巴基斯坦紧急救援部门发言人比拉法伊兹报道，这是该国近年来伤亡最惨重的袭击事件之一。
-
-標籤：安华、巴基斯坦、炸弹爆炸
+標籤：消拯局、土崩、中路
 
 
 ---
-### 安邦发生“拖车纠纷” 男子被5拖车员殴打
+### 雪州6县发布恶劣天气预警 雷雨强风持续至下午5时
 
-*2026-12-25 06:42｜雪兰莪媒体团队*
+*2026-12-25 08:13｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>安邦发生“拖车纠纷” 男子被5拖车员殴打</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
 
-（安邦再也25日讯）第二中环公路的安邦莲花超市附近，日前发生“拖车纠纷”，一名男子疑因拖欠车贷而与5名拖车员发生肢体冲突，期间更被围殴至受伤。
+（莎阿南12日讯）马来西亚气象局预测，雪兰莪州6个县属将出现雷暴、豪雨及强风天气，预料持续至下午5时。
 
-安邦再也警区主任凯鲁阿努亚助理总监发文告指出，警方于12月24日傍晚约6时50分接获投报，指一名男子在上述地点被一群身份不明的男子殴打。
+受影响地区包括沙白安南、瓜拉雪兰莪、巴生、瓜拉冷岳、雪邦及八打灵。
 
-他表示，警方调查发现，约5名疑是拖车员的男子找上门，随即双方发生冲突，期间嫌犯出手殴打事主，导致后者额头和嘴唇受伤，且其蓝色本田Type R轿车更被强硬开走。
+气象局通过脸书发文指出，布城、槟城及马六甲也预计出现相同天气，其他受影响地区则包括吉打、登嘉楼、彭亨、森美兰、柔佛及砂拉越部分地区。
 
-“经调查，相信这起事件与事主拖欠车贷长达3个月有关，据悉事主此前曾通过所谓的‘续供’安排，将车辆交由另一人接手偿还贷款，惟有关安排疑引发后续纠纷。”
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/808f5c34b635cb69091168d939fb2133.png?w=1200&ssl=1&quality=75"></div>
-
-凯鲁表示，警方发现，事发过程被拍下并于12月24日晚上9时05分，在Threads上广为流传而引发关注，目前警方已援引刑事法典第147条文（骚乱）、第427条文（蓄意破坏）及第379A条文（偷窃机动车辆），展开调查。
-
-一旦罪成，相关罪行可被判处最高7年监禁及罚款，实际刑罚视所涉及的罪名及法律条文而定。
-
-此外，警方也提醒公众，切勿在涉及车辆所有权或拖车纠纷时，自行采取行动，任何相关事务都应通过合法管道处理，避免发生不愉快事件。
-
-同时，警方呼吁知情者主动向警方提供线索助查。
-
-標籤：拖车、纠纷、安邦再也警区、警方
+標籤：天气预报、气象局
 
 
 ---
-### 主妇误信兼职骗局 痛失逾8万令吉
+### 赛城引入数码孪生城市系统 协助预测低洼地区水位变化
 
-*2026-12-25 06:24｜雪兰莪媒体团队*
+*2026-12-25 08:13｜Adam Azman*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/81a510ddd2eb654b58dd13d47c8d576a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>主妇误信兼职骗局 痛失逾8万令吉</em></p>
+雪邦市议会计划在赛城开发数码孪生城市系统，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
-（瓜拉登嘉楼25日讯）又是招聘骗局！一名家庭主妇误坠线上兼职招聘诈骗圈套，白白损失逾8万令吉。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
 
-瓜登警区主任阿兹里莫哈末诺指出，40余岁的受害者于本月22日，通过WhatsApp接获一名自称是某家公司代表的男子，所发出的信息。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/da2d774f58f69c5977b0e48fa3c48c30.jpg?w=1200&ssl=1&quality=75"></div>
 
-他今日发文告表示，受害者声称，嫌犯游说她从事产品评论员的兼职工作，并按照指示关注指定网站，宣称可赚取高额且丰厚的佣金。
+（莎阿南25日讯）雪邦市议会计划在赛城（Cyberjaya）开发数码孪生城市系统 （Sistem bandar kembar digital） ，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
-“受害者随后被拉入一个拥有数百名成员的Telegram群组，以接收工作指示，并须先支付600令吉的代理费，之后再根据任务费用决定佣金金额。”
+雪邦市议会主席拿汀巴杜卡阿妮阿末博士指出，这项计划目前仍处于初步阶段，未来可通过真实城市环境模拟，协助市议会掌握降雨分布及可能影响城市的开发情况。
 
-阿兹里说，受害者为了获取工作任务，动用个人积蓄及向家人借来的款项，先后进行了10次汇款，总额达逾8万4400令吉。
+她说，系统将整合现有的排水系统、地形资料，以及马来西亚气象局提供的天气数据，以识别可能因水位上升而受影响的地区。
 
-“该名女子声称，她不仅未获任何酬劳，反被指在执行任务时失误，因此被要求支付额外费用。”
+“市议会有望预测暴雨过后两小时内，哪些低洼地区可能出现水位上升的情况。”
 
-他表示，受害者怀疑自己受骗后，已于昨日下午2时52分向警方报案，目前警方正援引刑事法典第420条文（欺骗），调查此案。
+数码孪生城市系统是通过数字技术，将城市的物理实体、基础设施、人口、环境等要素进行建模与模拟，构建一个虚拟的城市副本，以高精度、高度还原的方式呈现城市各层面与维度，协助决策者制定科学有效的城市规划与发展策略。
 
-標籤：家庭主妇、兼职骗局、瓜登警区主任、警方、诈骗
+阿妮日前在雪州地方政府大会上指出，系统将设有可视化仪表板，展示城市发展及降雨分布可能造成的影响，让城市规划人员更容易识别高风险地点，并据此作出更准确的决策。
 
+她补充，系统也将纳入排水沟深度及微型排水系统等额外资料，以提高模拟结果的准确性。
 
----
-### 男子外出洗船失踪 今晨被发现溺毙亡
+不过，她表示，数码孪生城市系统的开发需要时间，因为涉及全面收集地理资讯系统（GIS）资料及其他技术信息。
 
-*2026-12-25 06:01｜雪兰莪媒体团队*
+阿妮指出，赛城之所以获选，是因为当地已有GIS资料，以及由Cyberview制定的总体发展蓝图，可作为落实这项计划的基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>男子外出洗船失踪 今晨被发现溺毙亡</em></p>
+她说，这项计划未来有望成为城市规划的重要组成部分，让有关单位在实际影响发生之前，通过数码城市模型预判潜在风险。
 
-（龙运25日讯）一名男子于本周二（22日）离家后失踪，今晨被发现在甘榜遮莫（Kampung Chemuak）附近的龙运河，溺毙身亡。
-
-马慕镇消防与拯救局局长莫哈末阿兹鲁指出，死者为37岁的莫哈末米达兰，消拯人员于今晨时30分，在距离其失踪位置约8公里外，发现死者漂浮在河面上。
-
-他表示，居住在甘榜宗洛峇都（Kampung Jongok Batu）的死者，据称于案发当晚7时30分外出清洗船只。
-
-他今日受询时说，由于死者迟迟未返家，尔后家属开始寻人，其父亲随后在河岸发现死者的摩托车。
-
-他提及，搜救行动共动员约40名来自不同机构的人员，包括警方、消拯局、志愿消防队及当地村民，并在事发地点周围半径2公里的范围内，展开搜索。
-
-死者遗体随后已移交警方，并送往龙运医院法医单位进行验尸。
-
-標籤：溺毙、失踪、龙运、消拯局
-
-
----
-### 骑车期间失控撞路牌电线杆 14岁男学生魂断公路
-
-*2026-12-25 05:25｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Febe23f02c20c9656858e4b1260eab731.webp&q=75"></div><p align="center"><em>骑车期间失控撞路牌电线杆 14岁男学生魂断公路</em></p>
-
-（登嘉楼25日讯）士兆班达柏迈苏里（Bandar Permaisuri）昨日（24日）发生一起夺命车祸，一名14岁男中学生骑摩托车时，疑失控翻覆并撞上路牌和电线杆，不幸伤重毙命。
-
-士兆警区主任扎里尔警监指出，死者为14岁的莫哈末艾斯达因，为当地一所中学的中二生，对方发生车祸后，因头部及胸部严重受伤而当场身亡。
-
-他说，警方于昨晚11时15分，接获这起发生于甘榜拉惹-瓜拉登嘉楼路第75公里处的车祸投报。
-
-他表示，初步调查发现，死者当时骑着一辆本田Vario摩托车，正从甘榜拉惹朝瓜拉登嘉楼方向行驶，而当死者抵达事发地点，时疑失控冲向道路左侧，撞上路牌及电线杆。
-
-“到场的医护人员随后证实，死者已当场身亡。”
-
-他说，死者遗体已被送往实兆医院太平间进行解剖，以查明死因。
-
-警方目前已援引1987年陆路交通法令第41（1）条文，开档调查。
-
-此外，他也呼吁目击者前往实兆警区总部交通组提供线索，或致电：09-609 8222联系查案官莫哈末陶菲克，以协助调查。
-
-標籤：车祸、男学生、登嘉楼、警方
+標籤：MPSepang、赛城
 
 
 ---
@@ -1488,7 +1514,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 

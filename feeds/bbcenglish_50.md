@@ -1,3 +1,11 @@
+### Russia launches missile attack on Kyiv after Christmas ceasefire expires
+
+*2026-12-26 01:15*
+
+Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
+
+
+---
 ### Technology must never eclipse light of humanity, King says in Christmas broadcast
 
 *2026-12-25 15:33*
@@ -11,14 +19,6 @@ This year's traditional Christmas message had a personal feel to it having been 
 *2026-12-25 15:10*
 
 King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
-
-
----
-### Russia launches missile attack on Kyiv after Christmas ceasefire expires
-
-*2026-12-25 23:21*
-
-Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
 
 
 ---
@@ -102,6 +102,14 @@ Many of the papers on Boxing Day lead with the King's Christmas message and his 
 
 
 ---
+### German voice actors fear being dubbed out of existence by AI
+
+*2026-12-26 00:15*
+
+Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.
+
+
+---
 ### Watch: Rare pygmy hippo born at Virginia zoo days before Christmas
 
 *2026-12-25 19:25*
@@ -123,14 +131,6 @@ After the mildest Christmas morning on record, Christmas Day came fractionally c
 *2026-12-25 21:01*
 
 Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-
-
----
-### South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
-
-*2026-12-25 19:26*
-
-Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.
 
 
 ---

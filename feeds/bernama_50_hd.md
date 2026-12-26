@@ -1,6 +1,6 @@
-### 仍获大部分议员支持·安华：没理由解散国会
+### 仍获大部分议员支持·安华：没理由解散国会【视频】
 
-*2026-12-25 16:42｜BERNAMA*
+*2026-12-26 09:10｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F19322c714bee60d586778f41bcd646236b2e20e4e7788&q=75"></div>
 
@@ -38,7 +38,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b-medium&q=75"></div>
 
-標籤：仍获大部分议员支持·安华：没理由解散国会、news malaysia
+標籤：仍获大部分议员支持·安华：没理由解散国会【视频】、news malaysia
 
 
 ---
@@ -126,17 +126,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 ---
 ### 安华：严打舞弊与滥权·遏制公帑流失绝不妥协
 
-*2026-12-25 18:26*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-普通新闻
-
-25/12/2026 06:26 PM
+*2026-12-25 18:26｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0014659d99c8767a227a4e5375f1a036b2e444996af6&q=75"></div>
 
@@ -158,59 +148,35 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 安华指出，国家安全取决于能否专注经济发展、维护人民尤其是低收入群体的福祉，以及遏制资源流失。
 
-KEYWORDS
-
-15h ago
-
-16h ago
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b-medium&q=75"></div>
 
-17h ago
+標籤：安华：严打舞弊与滥权·遏制公帑流失绝不妥协、news malaysia
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
 
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+---
+### 安华：大马续支持缅和平进程
 
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+*2026-12-25 16:46｜BERNAMA*
 
-PORTAL KERJAYA BERNAMA
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3b343ea725bc3e8a32b10eeeb2f3f7b86b2e442b652c8&q=75"></div>
 
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+（吉隆坡25日马新社讯）首相拿督斯里安华重申，大马将继续通过与缅甸领导层及所有利益相关方对话，支持该国的和平进程。
 
-Close
+他说，大马认为，恢复与缅甸的关系及让缅甸重新全面参与东盟事务，理应以明确且实质的进展为基础。
 
-Para Pelanggan Yang Dihormati,
+安华今日在面子书贴文指出，这是他与缅甸总统敏昂莱通电话时讨论的课题之一，双方也谈及当前局势及双边关系。
 
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+“因此，在东盟框架下，我重申大马的立场，即任何后续举措皆须分阶段落实，并以已取得的进展为依据。”
 
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+安华说，与缅甸领导层及所有利益相关方展开建设性对话至关重要，尤其是在处理安全课题方面。
 
-Maklum balas yang diberikan adalah SULIT.
+他也感谢缅方简化遣返缅甸公民程序所给予的配合。
 
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+“我们也谈及加强两国经贸关系的努力，包括提议贸易代表团于明年初到访。”
 
-Sila klik pautan berikut:
+他指出，大马始终愿意根据东盟的愿景及框架发挥建设性作用，支持缅甸寻求和平、包容且持久的解决方案。
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2651923#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：安华：大马续支持缅和平进程、news malaysia
 
 
 ---
@@ -265,6 +231,86 @@ Post
 “在沙巴执行大马法律，纯属大马的主权事务。”
 
 標籤：菲再声索沙主权·大马斥毫无根据、news malaysia
+
+
+---
+### 安华吁国人互相尊重珍视多元
+
+*2026-12-24 18:04*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+普通新闻
+
+24/12/2026 06:04 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd&q=75"></div>
+
+（吉隆坡24日马新社讯）配合圣诞节的到来，首相拿督斯里安华呼吁国人继续强化团结精神、互相尊重，并珍视多元，因为这正是大马的优势所在。
+
+他说，宗教、种族及文化差异不应成为彼此之间的隔阂，反而应以此为基础，建设一个更成熟、团结及相互理解的社会。
+
+他今日在面子书贴文说：“我和阿兹莎（拿督斯里旺阿兹莎医生）祝全马基督徒圣诞节快乐。”
+
+安华也呼吁人民共同维护社会和谐与安宁，确保不同背景的人民都能在和平、互相尊重及彼此信任的环境中生活。
+
+KEYWORDS
+
+15h ago
+
+16h ago
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/icon_video.png?w=1200&ssl=1&quality=75"></div>
+
+53m ago
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2651650#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---
@@ -354,7 +400,17 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 ---
 ### 马银行加强网安预防措施·网页版暂停至周六早8时
 
-*2026-12-24 18:00｜BERNAMA*
+*2026-12-24 18:00*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+普通新闻
+
+24/12/2026 06:00 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16ac1822366b38eb0eac56e7f98d8be9635b98d5e12e1&q=75"></div>
 
@@ -366,57 +422,15 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 马银行较早前原宣布，Maybank2u网站每日晚上10时至翌日早上8时进行定期维护，直至2027年1月4日，并劝请客户提前规划银行交易，在维护时段开始前完成相关交易。
 
-標籤：马银行加强网安预防措施·网页版暂停至周六早8时、news malaysia
-
-
----
-### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
-
-*2026-12-21 18:19*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-国际
-
-21/12/2026 06:19 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
-
-（吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
-
-首相兼财长拿督斯里安华在面子书发布视频说，马来西亚也扮演积极角色，致力构建更公平及包容的世界秩序，尤其是在全球面对各种动荡与不确定性之际。
-
-他指出，我国善用一系列出访的机会，加上各大洲的国家领导访马，以促进跨越国界与文化的相互理解，并始终立足于国家利益和普世人道原则。
-
-“有鉴于此，在世界日益动荡和充满不确定性之际，马来西亚坚持的立场是权力之争不应以牺牲人道精神为代价，分歧不应引发敌意，各方应共享繁荣。
-
-“我们所建立的每一段友谊及合作，最终必定转化为让全民受惠的实际利益，无论是在经济机会、投资、教育，或掌握最先进的知识与技术方面。”
-
-安华在这段长达2分17秒的视频，分享他在菲律宾举行的东盟与美国特别峰会、在印度举行的第18届金砖国家领导人峰会、中国举行的第33届亚太经合组织峰会，以及菲律宾举行的第49届东盟峰会期间，为加强外交关系所作出的努力。
-
-视频展示的片段，包括安华与俄罗斯总统普汀进行双边会谈，以及为建立战略合作关系而到中国、日本、土库曼斯坦、土耳其及泰国展开官访，以及迎接官访我国的法国总统马克龙、印度总理莫迪和埃及总统塞西。
-
-同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
-
-安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
-
 KEYWORDS
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/350a3faaa1db1116159f4cbdb2d0f9e26ab8b1f09e745-medium?w=1200&ssl=1&quality=75"></div>
+15h ago
 
-7m ago
+16h ago
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dcad056cb7b18393e40c5c0826adf6bc695b3338bd691-medium?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/icon_video.png?w=1200&ssl=1&quality=75"></div>
 
-28m ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
-
-1h ago
+53m ago
 
 <div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
 
@@ -452,7 +466,7 @@ Malaysian National News Agency
 
 Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-[[click here]](https://bernama.com/man/news.php?id=2650453#) helpdesk[at]bernama.com
+[[click here]](https://bernama.com/man/news.php?id=2651647#) helpdesk[at]bernama.com
 
 Post
 
@@ -461,6 +475,36 @@ Post
 <div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
 
 <div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+
+
+---
+### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
+
+*2026-12-21 18:19｜BERNAMA*
+
+安华回顾2026年外交成果 · 大马在国际
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
+
+（吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
+
+首相兼财长拿督斯里安华在面子书发布视频说，马来西亚也扮演积极角色，致力构建更公平及包容的世界秩序，尤其是在全球面对各种动荡与不确定性之际。
+
+他指出，我国善用一系列出访的机会，加上各大洲的国家领导访马，以促进跨越国界与文化的相互理解，并始终立足于国家利益和普世人道原则。
+
+“有鉴于此，在世界日益动荡和充满不确定性之际，马来西亚坚持的立场是权力之争不应以牺牲人道精神为代价，分歧不应引发敌意，各方应共享繁荣。
+
+“我们所建立的每一段友谊及合作，最终必定转化为让全民受惠的实际利益，无论是在经济机会、投资、教育，或掌握最先进的知识与技术方面。”
+
+安华在这段长达2分17秒的视频，分享他在菲律宾举行的东盟与美国特别峰会、在印度举行的第18届金砖国家领导人峰会、中国举行的第33届亚太经合组织峰会，以及菲律宾举行的第49届东盟峰会期间，为加强外交关系所作出的努力。
+
+视频展示的片段，包括安华与俄罗斯总统普汀进行双边会谈，以及为建立战略合作关系而到中国、日本、土库曼斯坦、土耳其及泰国展开官访，以及迎接官访我国的法国总统马克龙、印度总理莫迪和埃及总统塞西。
+
+同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
+
+安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
 
 ---
@@ -626,15 +670,7 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 ---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
-*2026-12-22 18:00*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-22/12/2026 06:00 PM
+*2026-12-22 18:00｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
@@ -650,57 +686,7 @@ Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysi
 
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
-KEYWORDS
-
-14h ago
-
-15h ago
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650799#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
@@ -900,15 +886,9 @@ Post
 ---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
-*2026-12-21 12:53*
+*2026-12-21 12:53｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-21/12/2026 12:53 PM
+石油收入占比降至15% · 财政逐步摆脱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
@@ -944,51 +924,7 @@ Post
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
-
-6h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650376#) helpdesk[at]bernama.com
+標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
 
 ---

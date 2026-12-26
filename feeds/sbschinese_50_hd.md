@@ -1,3 +1,51 @@
+### 「雪梨至荷巴特帆船大賽」天氣變化多端或令熱門船隊失利
+
+*2026-12-26 12:54*
+
+在今天舉行的「雪梨至荷巴特帆船大賽」（Sydney to Hobart Yacht Race）， 可能會因著風向轉變，恐怕會令一些有望奪冠的熱門船隊面臨嚴峻挑戰。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/50/88/20997ecf4d04b3acd5f59bc4bafe/20261225114814648666-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A person wearing a transparent rain poncho holds a purple umbrella while photographing rough seas from a waterfront lookout under dark, stormy skies.</em></p>
+
+雪梨經歷有紀錄以來風勢最強勁的一個聖誕節。 Source: AAP / Christian Gillies
+
+Published 26 December 2026 12:54 pm
+
+在雪梨經歷了有紀錄以來風勢最強的一個聖誕節後，「雪梨至荷巴特帆船大賽」的選手正嚴陣以待，準備應對接下來難以預測的天氣狀況。
+
+聖誕節當天，雪梨不但遭受強風侵襲，亦創下了自 1887 年以來，雨量最多的一個聖誕節的紀錄；雪梨港的陣風風速高達 48 海里，機場則錄得陣風達 51海里。
+
+雖然聖誕節當天， 大賽賽事的起點區飽受惡劣天氣肆虐，但主辦單位已向參賽的 92 艘船隊表示，最壞的情況已經過去；不過，南下航程的天氣預報，仍顯示船隊將會面對嚴峻挑戰。
+
+預計海面在強風過後，將變得波濤洶湧；賽事初期，東北風亦將逐漸減弱，隨後風勢減慢，可能會拖慢船隊向終點進發的速度。
+
+對於四艘角逐冠軍的「超級大帆船」（supermaxis）而言，多變的天氣狀況， 可能會徹底改變競爭的局勢。
+
+奪冠熱門船隊「Tribeca Loyal」與「InfoTrack」所面對的大風及海面情況，可能對他們的競賽形式不利，並且反而能讓對手「Palm Beach XI」及被視為黑馬的「Wild Thing 100」佔優。
+
+「Loyal」號船長貝爾（Anthony Bell）表示，由於天氣不穩，將令賽事的結果充滿了變數。
+
+貝爾說：「這場比賽並沒有絕對的熱門船隊。」
+
+「所有駕駛超級大帆船的隊伍，都曾被視為是奪冠熱門，但也有過失利的經驗。天氣因素影響巨大，而大家都具有競爭實力。」
+
+貝爾又說：「就像是一場頂尖對決，你會希望所有對手都拿出最佳狀態，而這場比賽確實有這種感覺。」
+
+變化多端的天氣，將會令膚質領航員的工作變得格外重要；貝爾對奧運冠軍斯林斯比（Tom Slingsby）回歸擔任該船的領航員感到十分高興。
+
+貝爾形容斯林斯比是「帆船界的『碧咸』。」
+
+他又指斯林斯比擁有「神奇的天賦」，而且不單單是在駕駛帆船、掌舵或讓船隻加速上都極具能力之外，他認為對方的領導能力亦相當卓越。
+
+如果風勢真的像預期轉弱的話，或許會對規模較小的「大帆船」更為有利；其中包括 URM Group 船隊，他們希望能夠重現 2023 年的佳績，再次成為最先抵達終點的船隊以及在「讓賽」中亦能奪冠。
+
+URM Group 的 強斯頓 （Anthony Johnston） 向澳聯社表示：「接下來會有一段順風航段，隨後天氣似乎會變得變幻莫測；這對我們這類船隻來說，將是伺機突圍的好機會。」
+
+他又表示：「我們最終的表現如何，將取決於我們能否妥善把握這瞬息萬變的狀況。」
+
+「我們會密切看準機會，一旦良機出現，便會全力衝刺。」
+
+
+---
 ### 生活開支壓力大但預計「拆禮物日」大減價澳洲民眾仍會花費 16.4 億
 
 *2026-12-26 11:23*
@@ -56,19 +104,19 @@ Published 26 December 2026 11:23 am
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統，發現於今年 8 月及 9 月遭未經授權登入，約 110 萬名居民的個人資料被未經授權存取。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F05%2F68%2Febbabaf4434d800d80ff4b12d5cf%2Fpexels-shkrabaanthony-5475779.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/05/68/ebbabaf4434d800d80ff4b12d5cf/pexels-shkrabaanthony-5475779.jpg?w=1200&ssl=1&quality=75"></div>
 
 新加坡國立保健集團 (NHG Health) 客戶關係管理系統遭黑客三度非法入侵。 Credit: Pexels/Antoni Shkraba
 
 Published 25 December 2026 4:03 pm
 
-Updated 13 hrs ago, 11:07 pm
+Updated 14 hrs ago, 11:07 pm
 
 2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 
 保健衛生部長王乙康在社交媒體上發文，訊息技術機構過去星期二 (12 月 22 日) 發現事件，相信是黑客利用外部廠商提供的顧客滿意度調查程式漏洞，入侵託管於外部雲端的客戶關係管理系統 (CRM)。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F8d%2F4c%2Fbf136cfe456790732f232213ef4b%2F20180612001349257843-original.jpg&q=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/8d/4c/bf136cfe456790732f232213ef4b/20180612001349257843-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SINGAPORE USA NORTH KOREA SUMMIT</em></p>
 
 2018 年新加坡時任外長維文 (左) 在新加坡濱海藝術中心附近，與北韓領袖金正恩 (中) 及新加坡時任教育部長王乙康 (右) 合照。 Source: AAP / EPA
 
@@ -84,13 +132,13 @@ Updated 13 hrs ago, 11:07 pm
 
 新州聖誕節 (12 月 25 日) 假期受惡劣天氣影響，雪梨機場附近多條主要道路出現水浸，交通大受影響，駕駛人士需要預留額外時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbc%2Ffa%2Fae530d9445bf935c5b712784c15d%2F20261225168574668575-original.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/bc/fa/ae530d9445bf935c5b712784c15d/20261225168574668575-original.jpg?w=1200&ssl=1&quality=75"></div>
 
 新州多個地區聖誕日天氣不穩定，雪梨機場附近因路面積水，一度造成混亂。 Source: AAP / Anthony Behar
 
 Published 25 December 2026 3:16 pm
 
-Updated 13 hrs ago, 11:01 pm
+Updated 14 hrs ago, 11:01 pm
 
 Presented by Aaron Wan
 
@@ -98,7 +146,7 @@ Presented by Aaron Wan
 
 鄰近 Arncliffe 的 Marsh Street，來回方向亦受交通擠塞影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0f%2F3c%2Fba1eccfb43f580882a68f5029768%2F20261225126415311777-original.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/0f/3c/ba1eccfb43f580882a68f5029768/20261225126415311777-original.jpg?w=1200&ssl=1&quality=75"></div>
 
 雪梨橫風橫雨，多處地方出現水浸。 Source: AAP / CHRISTIAN GILLIES
 
@@ -124,13 +172,13 @@ Presented by Aaron Wan
 
 星期三在塔州 Launceston 附近海面遇上風浪後，失蹤的三名兒童及兩名成人遺體，相信已尋獲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F23%2F71%2Fb66f0dc547b1bf2d8a14d9d79777%2F20241003187316574570-original.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/23/71/b66f0dc547b1bf2d8a14d9d79777/20241003187316574570-original.jpg?w=1200&ssl=1&quality=75"></div>
 
 塔州警方指揮官 Jason Elmer 負責與媒體溝通，更新案件進度。 Source: AAP / ETHAN JAMES
 
 Published 25 December 2026 2:31 pm
 
-Updated 13 hrs ago, 11:15 pm
+Updated 14 hrs ago, 11:15 pm
 
 Presented by Aaron Wan
 
@@ -138,7 +186,7 @@ Presented by Aaron Wan
 
 塔州緊急服務部門昨日 (12 月 24 日) 發現三名兒童遺體，分別是 11、12 和 14 歲。今天 (12 月 25 日) 再找到兩名分別 57 及 62 歲男子，二人是兄弟關係。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2a%2Fac%2F530c3a2e4298b8e05cdd2b739625%2F20230801001826578320-original.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/2a/ac/530c3a2e4298b8e05cdd2b739625/20230801001826578320-original.jpg?w=1200&ssl=1&quality=75"></div>
 
 圖為捕捉岩龍蝦概況。 Source: AAP / JAMES ROSS
 
@@ -147,50 +195,6 @@ Presented by Aaron Wan
 警方表示，清早重新展開搜索行動，早上 6 時 15 分於 Bicheno 北面 Four Mile Creek，先找到其中一名男子遺體，再於 9 時在南面找到另一人。雖然遺體未被正式辨認，但相信這兩天尋獲的五具遺骸，屬於該五名失蹤者。
 
 據悉，三名兒童中，12 歲和 14 歲兩人為兄弟關係，而三名兒童均由兩名成年死者中，其中一人及其妻子照顧。這宗慘劇將交由死因庭調查。
-
-
----
-### 聖誕送電子產品 家長如何保障孩子網絡安全？
-
-*2026-12-24 13:05*
-
-聖誕節不少孩子會收到手機、平板電腦及遊戲裝置，澳洲聯邦警察 (AFP) 提醒家長，除了設定家長監護功能，亦要留意定位、私隱及網上聊天等潛在風險。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fkids_w_phones_gettyimages-1216426532.jpg&q=75"></div><p align="center"><em>kids w phones</em></p>
-
-網上遊戲及社交平台可能成為不法分子接觸兒童的途徑，家長應留意孩子的網上活動。 Source: Getty / Getty Images/Halfpoint Images
-
-Published 24 December 2026 1:05 pm
-
-Updated 2 days ago, 2:50 pm
-
-澳洲聯邦警察 (AFP) 主導的澳洲反剝削兒童中心 (ACCCE) 推出「聖誕科技檢查」指引，提醒家長及照顧者檢查孩子的新舊電子產品，尤其要留意家長監護、私隱及網上通訊功能。
-
-負責人口剝削事務部門指揮官卡麥隆 (Jo Cameron) 表示，科技為孩子帶來學習、社交及娛樂機會，但網上遊戲及其他兒童聚集的平台，可能成為不法分子接觸兒童的途徑，涉及網上誘騙、虐待及性剝削。提醒家長應在孩子開始使用電子產品前做好防護，並在日常使用期間持續留意情況。
-
-家長應先了解電子產品的功能及網絡連接方式，掌握裝置可瀏覽、接收及分享哪些資料，再按孩子年齡及需要設定使用限制。
-
-大部份手機、平板電腦及遊戲機設有家長監護功能。家長可利用功能限制孩子瀏覽成人網站、設定應用程式及遊戲年齡限制，亦可啟用搜尋引擎的安全搜尋，以及 YouTube 限制觀看模式。此外，應關閉不必要的定位功能，避免孩子實際位置及行蹤資料外洩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F40%2F1a%2Fccd41c4a43dab810feb6368bfd08%2Fscreenshot-2026-12-24-125304.png&q=75"></div><p align="center"><em>AFP Commander Human Exploitation Jo Cameron</em></p>
-
-澳洲聯邦警察 (AFP) 呼籲家長，聖誕節為子女的新電子產品設定適當的網絡安全措施，減低兒童接觸網上誘騙的風險。 Credit: AFP
-
-家長亦應檢查裝置內，預先安裝的應用程式，移除不適合孩子使用項目，並設定下載新程式前，須經家長批准，同時關閉應用程式購買功能。批准下載前，應先查看年齡、評級及私隱設定。
-
-社交平台及遊戲帳戶應盡量設為私人，限制陌生人查看個人資料或發送訊息。家長亦可與孩子一起檢查設定，確保他們與現實生活中認識及信任的人聯繫。建立帳戶時，應避免使用包含全名、生日、年齡或住址等個人資料的用戶名稱。
-
-至於網上遊戲及應用程式的聊天功能，家長可考慮關閉，以減少陌生人接觸孩子的機會。如孩子需要透過聊天與其他玩家交流，應在家長陪同下使用，並開啟揚聲器，以便留意對話內容。
-
-除了技術設定，家長亦應熟悉各平台的封鎖及舉報功能，教導孩子如何處理令人不安的訊息或網上接觸。一旦遇到可疑情況，孩子應知道如何封鎖對方、舉報事件及向家長或信任成年人求助。
-
-又建議家長與孩子共同訂立家庭網絡安全計劃，清楚約定每日使用電子產品的時間、哪些地方不應使用裝置，如睡房及浴室，定期檢查孩子下載和使用的應用程式。隨著孩子年齡及成熟程度增加，家長可適時調整限制。
-
-家長可參考 澳洲網絡安全專員辦公室 (eSafety) 及 ThinkUKnow 網站資料，了解如何制定家庭網絡安全守則。
-
-澳洲反剝削兒童中心強調，單靠設定家長監護功能，不足以保障孩子。家長要從小與孩子保持坦誠溝通，教導辨識網上不當行為，以及如何保護個人資料。孩子若在網上遇到不愉快或令人不安的經歷，最重要是知道可以向家長或信任成年人求助，而不會因此受到責備或批評。
-
-家長及照顧者可瀏覽 澳洲反剝削兒童中心網站 ，了解更多兒童網絡安全資訊及支援服務。網站亦提供舉報途徑，供市民舉報懷疑網上兒童性剝削個案。
 
 
 ---
@@ -670,39 +674,47 @@ Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 B
 
 
 ---
-### 中美同意延長貿易休戰協議至明年7月10日
+### 聖誕送電子產品 家長如何保障孩子網絡安全？
 
-*2026-12-24 12:49*
+*2026-12-24 13:05*
 
-美國與中國同意將原定於 2027 年 1 月 10 日屆滿的貿易休戰協議，延長六個月。
+聖誕節不少孩子會收到手機、平板電腦及遊戲裝置，澳洲聯邦警察 (AFP) 提醒家長，除了設定家長監護功能，亦要留意定位、私隱及網上聊天等潛在風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2e%2F17%2F6fd6d6db40adbd24237db46fe2a1%2F20261222126530561742-original.jpg&q=75"></div><p align="center"><em>Roundtable Event At the Mar-a-Lago Club - FL</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fkids_w_phones_gettyimages-1216426532.jpg&q=75"></div><p align="center"><em>kids w phones</em></p>
 
-美國財長貝森特 (Scott Bessent)。 Source: ABACA / Pool/ABACA/PA
+網上遊戲及社交平台可能成為不法分子接觸兒童的途徑，家長應留意孩子的網上活動。 Source: Getty / Getty Images/Halfpoint Images
 
-Published 24 December 2026 12:49 pm
+Published 24 December 2026 1:05 pm
 
-Updated 2 days ago, 2:55 pm
+Updated 2 days ago, 2:50 pm
 
-美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
+澳洲聯邦警察 (AFP) 主導的澳洲反剝削兒童中心 (ACCCE) 推出「聖誕科技檢查」指引，提醒家長及照顧者檢查孩子的新舊電子產品，尤其要留意家長監護、私隱及網上通訊功能。
 
-貝森特在社交平台 X 發表，與美國貿易代表格里爾 (Jamieson Greer) 的聯合聲明，宣布有關安排，旨在避免短期內對雙邊經貿造成不必要干擾，為全球市場在 2027 年上半年提供更明確的預期。
+負責人口剝削事務部門指揮官卡麥隆 (Jo Cameron) 表示，科技為孩子帶來學習、社交及娛樂機會，但網上遊戲及其他兒童聚集的平台，可能成為不法分子接觸兒童的途徑，涉及網上誘騙、虐待及性剝削。提醒家長應在孩子開始使用電子產品前做好防護，並在日常使用期間持續留意情況。
 
-他在聲明中表示，美國總統特朗普 (Donald Trump) 領導下，以及中美元首年內四度會晤後，兩國關係取得進展。特朗普與中國國家主席習近平在互相尊重的基礎上，應對不斷變化的局勢，而雙方日益增強的互惠關係有助美國繁榮。
+家長應先了解電子產品的功能及網絡連接方式，掌握裝置可瀏覽、接收及分享哪些資料，再按孩子年齡及需要設定使用限制。
 
-貝森特強調，美國延長貿易休戰協議的同時，亦會加強恢復本土關鍵產業的力度。他指美方首要任務始終是國家安全、供應鏈韌性及經濟繁榮，因此必須確保中美關係維持戰略穩定、平衡及公平。美國將繼續與中方合作，在維護國家安全前提下，建立能夠將更多生產活動帶回美國的貿易關係。
+大部份手機、平板電腦及遊戲機設有家長監護功能。家長可利用功能限制孩子瀏覽成人網站、設定應用程式及遊戲年齡限制，亦可啟用搜尋引擎的安全搜尋，以及 YouTube 限制觀看模式。此外，應關閉不必要的定位功能，避免孩子實際位置及行蹤資料外洩。
 
-中國商務部新聞發言人 12 月 17 日曾表示，中美關稅貿易休戰協議將進一步延期。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F40%2F1a%2Fccd41c4a43dab810feb6368bfd08%2Fscreenshot-2026-12-24-125304.png&q=75"></div><p align="center"><em>AFP Commander Human Exploitation Jo Cameron</em></p>
 
-「釜山協議」是第三度延期，美國總統特朗普去年 10 月在韓國釜山與國家主席習近平會晤時，雙方同意貿易休戰至 2026 年 11 月 10 日。其後兩國於今年 9 月首度延長兩個月，至 2027 年 1 月10 日。
+澳洲聯邦警察 (AFP) 呼籲家長，聖誕節為子女的新電子產品設定適當的網絡安全措施，減低兒童接觸網上誘騙的風險。 Credit: AFP
 
-特朗普在消息宣布同日下午，在海湖莊園舉行法案簽署儀式，主要是《2026 年農業、食品與國家安全法》，特朗普簽署前致辭，指法案大幅增加貿易促進計劃，為美國農業出口帶來巨大勝利。
+家長亦應檢查裝置內，預先安裝的應用程式，移除不適合孩子使用項目，並設定下載新程式前，須經家長批准，同時關閉應用程式購買功能。批准下載前，應先查看年齡、評級及私隱設定。
 
-他指：「中國是我們最大買家，現在將購買更多，較過往任何時候多。美國剛同意延長我們的釜山協議六個月，雙方將避免進一步升級，這是指關稅。」
+社交平台及遊戲帳戶應盡量設為私人，限制陌生人查看個人資料或發送訊息。家長亦可與孩子一起檢查設定，確保他們與現實生活中認識及信任的人聯繫。建立帳戶時，應避免使用包含全名、生日、年齡或住址等個人資料的用戶名稱。
 
-早前美國國會通過《2026 年出口管制現代化法案》，法案以收緊 Nvidia 等美國企業對中國銷售先進技術的限制，賦予國會對半導體及 AI 相關技術出口更大監督權，還施壓盟友跟進限制對中國出售晶片製造設備。
+至於網上遊戲及應用程式的聊天功能，家長可考慮關閉，以減少陌生人接觸孩子的機會。如孩子需要透過聊天與其他玩家交流，應在家長陪同下使用，並開啟揚聲器，以便留意對話內容。
 
-特朗普早前訪問時表示，法案很可能引發大規模貿易戰，甚至造成更嚴重後果。目前特朗普尚未表示會否決法案。但即使特朗普否決，美國國會已有足夠票數推翻總統否決。
+除了技術設定，家長亦應熟悉各平台的封鎖及舉報功能，教導孩子如何處理令人不安的訊息或網上接觸。一旦遇到可疑情況，孩子應知道如何封鎖對方、舉報事件及向家長或信任成年人求助。
+
+又建議家長與孩子共同訂立家庭網絡安全計劃，清楚約定每日使用電子產品的時間、哪些地方不應使用裝置，如睡房及浴室，定期檢查孩子下載和使用的應用程式。隨著孩子年齡及成熟程度增加，家長可適時調整限制。
+
+家長可參考 澳洲網絡安全專員辦公室 (eSafety) 及 ThinkUKnow 網站資料，了解如何制定家庭網絡安全守則。
+
+澳洲反剝削兒童中心強調，單靠設定家長監護功能，不足以保障孩子。家長要從小與孩子保持坦誠溝通，教導辨識網上不當行為，以及如何保護個人資料。孩子若在網上遇到不愉快或令人不安的經歷，最重要是知道可以向家長或信任成年人求助，而不會因此受到責備或批評。
+
+家長及照顧者可瀏覽 澳洲反剝削兒童中心網站 ，了解更多兒童網絡安全資訊及支援服務。網站亦提供舉報途徑，供市民舉報懷疑網上兒童性剝削個案。
 
 
 ---
@@ -1278,13 +1290,49 @@ By Niv Sadrolodabaee
 
 
 ---
+### 中美同意延長貿易休戰協議至明年7月10日
+
+*2026-12-24 12:49*
+
+美國與中國同意將原定於 2027 年 1 月 10 日屆滿的貿易休戰協議，延長六個月。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2e%2F17%2F6fd6d6db40adbd24237db46fe2a1%2F20261222126530561742-original.jpg&q=75"></div><p align="center"><em>Roundtable Event At the Mar-a-Lago Club - FL</em></p>
+
+美國財長貝森特 (Scott Bessent)。 Source: ABACA / Pool/ABACA/PA
+
+Published 24 December 2026 12:49 pm
+
+Updated 2 days ago, 2:55 pm
+
+美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
+
+貝森特在社交平台 X 發表，與美國貿易代表格里爾 (Jamieson Greer) 的聯合聲明，宣布有關安排，旨在避免短期內對雙邊經貿造成不必要干擾，為全球市場在 2027 年上半年提供更明確的預期。
+
+他在聲明中表示，美國總統特朗普 (Donald Trump) 領導下，以及中美元首年內四度會晤後，兩國關係取得進展。特朗普與中國國家主席習近平在互相尊重的基礎上，應對不斷變化的局勢，而雙方日益增強的互惠關係有助美國繁榮。
+
+貝森特強調，美國延長貿易休戰協議的同時，亦會加強恢復本土關鍵產業的力度。他指美方首要任務始終是國家安全、供應鏈韌性及經濟繁榮，因此必須確保中美關係維持戰略穩定、平衡及公平。美國將繼續與中方合作，在維護國家安全前提下，建立能夠將更多生產活動帶回美國的貿易關係。
+
+中國商務部新聞發言人 12 月 17 日曾表示，中美關稅貿易休戰協議將進一步延期。
+
+「釜山協議」是第三度延期，美國總統特朗普去年 10 月在韓國釜山與國家主席習近平會晤時，雙方同意貿易休戰至 2026 年 11 月 10 日。其後兩國於今年 9 月首度延長兩個月，至 2027 年 1 月10 日。
+
+特朗普在消息宣布同日下午，在海湖莊園舉行法案簽署儀式，主要是《2026 年農業、食品與國家安全法》，特朗普簽署前致辭，指法案大幅增加貿易促進計劃，為美國農業出口帶來巨大勝利。
+
+他指：「中國是我們最大買家，現在將購買更多，較過往任何時候多。美國剛同意延長我們的釜山協議六個月，雙方將避免進一步升級，這是指關稅。」
+
+早前美國國會通過《2026 年出口管制現代化法案》，法案以收緊 Nvidia 等美國企業對中國銷售先進技術的限制，賦予國會對半導體及 AI 相關技術出口更大監督權，還施壓盟友跟進限制對中國出售晶片製造設備。
+
+特朗普早前訪問時表示，法案很可能引發大規模貿易戰，甚至造成更嚴重後果。目前特朗普尚未表示會否決法案。但即使特朗普否決，美國國會已有足夠票數推翻總統否決。
+
+
+---
 ### 反猶主義特使促監察公營傳媒對以色列加沙報道
 
 *2026-12-23 16:13*
 
 調查反猶主義與社會凝聚力的皇家委員會，上周提交報告後，反猶主義特使作出回應，表示不同意部份建議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8a%2F6d%2F8f116e2a469a85aa6eee5fb86060%2Fpeople.png&q=75"></div><p align="center"><em>Jillian Segal ABC SBS</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8a/6d/8f116e2a469a85aa6eee5fb86060/people.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Jillian Segal ABC SBS</em></p>
 
 西格爾建議對兩間公營傳媒有關以色列和加沙的報道，進行獨立檢討，並對未來的報道設立外部監察專員。
 

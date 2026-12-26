@@ -1,3 +1,143 @@
+### 空军佳节坚守岗位 出动直升机救援海上病患
+
+*2026-12-26 09:23｜8world*
+
+摘要：我国空军部队今早（26日）出动直升机，救援海上病患。
+
+“救援10号”H225M中型直升机前往海上一艘船只，将急需医疗救治的病患安全送往新加坡中央医院。
+
+空军部队祝愿病患早日康复，并向参与救援的空军人员和医疗团队致敬。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/984036592_1466139278965652_3965568971852820272_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+新加坡空军部队今早（26日）出动直升机，将一名病患紧急送院。（图：Facebook/新加坡空军部队）
+
+佳节期间坚守岗位，我国空军部队今早（26日）出动直升机，将一名在海上船只上急需医疗救治的病患紧急送院。
+
+新加坡空军部队通过Facebook发贴文说，对于那些坚守岗位的人来说，圣诞节有些不一样。
+
+“当我们许多人正同亲朋好友共度清晨时光时，我们的‘救援10号’机组人员却在空中执行任务。”
+
+部队今早出动了“救援10号”（Rescue 10）H225M中型直升机，前往海上的一艘船只展开救援行动。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/935476562_2237157973500077_7960518922561069059_n.jpeg?w=1200&ssl=1&quality=75"></div>
+
+机组人员随后安全地将这名病患送往新加坡中央医院接受进一步治疗。
+
+空军部队祝愿病患早日康复，并向参与救援行动的空军人员和医疗团队致敬。
+
+空军部队也表示，无论昼夜，无论风雨，部队始终严阵以待，随时准备在关键时刻采取行动。
+
+標籤：新加坡空军部队、Republic of Singapore Air Force、RSAF、Rescue 10、救援10号
+
+
+---
+### 多雨天气淹水风险高 傅海燕化身主播吁公众做好防范
+
+*2026-12-26 09:14｜8world*
+
+摘要：我国正值季候风季节，突发性淹水风险高。
+
+永续发展与环境部长傅海燕今天（26日）发布视频，吁公众通过myENV和公用事业局Telegram获取暴雨与淹水警告。
+
+公众遇积水应折返改道，并把重要物品移高；相关人士应检查防洪栅栏和排水沟。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_9.32.27_am.jpeg?w=1200&ssl=1&quality=75"></div>
+
+永续发展与环境部长傅海燕特制视频，化身主播吁请公众做好防范准备。（视频截图：Instagram/傅海燕）
+
+我国正值季候风季节，随时随地可能发生突发性淹水。永续发展与环境部长傅海燕特制视频，化身主播吁请公众做好防范准备。
+
+傅海燕今早（26日）通过社交媒体平台发布短视频，只见她化身新闻主播说道：“让我来为您播报最新天气预报。现在正值季候风季节，今天的天气预报是下雨、下雨，还是下雨！有些人可能会想，还好没有遇上突发性淹水。但要避开水患，可不能单靠运气。”
+
+她呼吁公众通过myENV应用程序和公用事业局Telegram频道，及时获取暴雨、淹水和突发性淹水警告。
+
+公众也应留意积水路段，切勿低估淹水的危险。如果遇到积水的情况，应折返并寻找更安全的路线。
+
+部长还提醒公众，确保自家范围内的排水沟畅通，并将重要物品移到较高处，同时检查防洪栅栏。
+
+她说：“突发性淹水随时随地都可能发生，任何人都有可能遇上。但幸好，做好防范水患的准备并不需要靠运气。”
+
+標籤：突发性淹水、flash flood、季候风、多雨天气、monsoon、傅海燕、Grace Fu
+
+
+---
+### 西海岸路两巴士站明起迁移 部分巴士路线调整
+
+*2026-12-26 07:52｜8world*
+
+摘要：配合跨岛线CR18地铁站工程，西海岸路两个巴士站12月27日清晨5点30分起迁移。
+
+30号、51号、78号、143号、285号和655号巴士路线将调整，但服务维持不变。
+
+原本的道路将暂时关闭并改为工地；道路调整预计持续至2032年第二季。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_7.59.30_am.jpeg?w=1200&ssl=1&quality=75"></div>
+
+为配合地铁跨岛线的建筑工程，西海岸路的两个巴士站将从12月27日清晨5点30分起迁移。（图：Facebook/新捷运）
+
+为配合地铁跨岛线的建筑工程，西海岸路的两个巴士站将从明天（27日）清晨5点30分起迁移，六条巴士路线也将随之调整。
+
+根据公共巴士业者易塔通和新捷运在Facebook分享的告示，为配合跨岛线CR18地铁站的建筑工程，西海岸路部分道路将暂时关闭并改为工地，编号20299和20291的两个巴士站将迁移至新路段。
+
+新捷运表示，30号、51号、78号、143号、285号和655号巴士的行驶路线将因此进行调整。
+
+巴士服务将维持不变，但公众受促提前规划行程。现场也将设置警示牌和告示，提醒公众注意。
+
+工程团队将于今早（26日）9点半开始进行道路改道工程。迁移后的巴士站将从明早5点半启用。
+
+此次道路调整预计将持续至2032年第二季度。
+
+標籤：西海岸路、west coast road、巴士站、改道、地铁跨岛线、cross island line
+
+
+---
+### 美国东部遭遇强劲冬季风暴 大批航班延误或取消
+
+*2026-12-26 08:51｜8world*
+
+摘要：美国东部遭强劲冬季风暴，暴雨、大雪和强风扰乱数以百万计民众圣诞出行。
+
+平安夜逾8000趟航班延误、近800趟取消；25日上午又近1500趟延误、逾340趟取消。
+
+恶劣天气造成数十万户断电；洪水警报仍生效，东岸气温将骤降。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_085927.png?w=1200&ssl=1&quality=75"></div>
+
+美国东部遭遇强劲冬季风暴，导致大批航班延误或取消。（图：法新社）
+
+美国东部遭遇强劲冬季风暴，多个地区出现暴雨、大雪和强风，导致大批航班延误或取消，数以百万计民众的圣诞假期出行计划受到影响。
+
+法新社报道，航班追踪网站FlightAware的数据显示，美国平安夜（24日）有超过8000趟航班延误，近800趟取消。截至当地时间圣诞节（25日）上午11点多，又有近1500趟航班延误，超过340趟取消。
+
+恶劣天气也导致数十万户家庭断电。单是东北部的缅因州，圣诞节早上就有大约11万7000个用户无电可用。
+
+美国国家气象局表示，纽约市等地的雨势虽然已经减弱，但洪水警报仍然生效。随着一股强劲冷锋来袭，美国东岸的气温将骤降。
+
+纽约州西部的布法罗及周边地区预计将迎来大雪，部分地区的积雪可能厚达51公分。当地机场已有近半数出发航班取消。
+
+美国今年原本预计迎来20年来最繁忙的航空旅游旺季，本月21日到27日期间安排了超过30万5000趟航班。受风暴影响，美国多家航空公司已豁免更改航班的手续费。
+
+標籤：winter storm、冬季风暴、强风暴雨、大雪、航班延误
+
+
+---
 ### 车费高应用程序难操作 残障人士出行挑战多
 
 *2026-12-26 07:51｜8world*
@@ -304,78 +444,6 @@ Zig则计划明年探索多项改进措施，包括引入人工智能辅助电�
 
 
 ---
-### Nexi遭网络攻击 银行卡资料等交易数据外泄
-
-*2026-12-26 06:48｜8world*
-
-摘要：意大利支付服务集团Nexi本月10日发现网络攻击，确认部分支付交易数据被盗，包括银行卡资料。
-
-少数银行卡安全验证码外泄，极少数客户联络资料受影响；Nexi称事态已受控并加强防诈骗监测。
-
-Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以完成需手机应用或生物识别验证的付款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-05_073012.png?w=1200&ssl=1&quality=75"></div>
-
-意大利支付服务集团Nexi。（图：路透社）
-
-意大利支付服务集团Nexi遭网络攻击，黑客窃取了包括银行卡资料在内的支付交易数据。
-
-路透社报道，集团本月10日发现网络安全事故，经调查后确认部分支付交易数据被盗。少数银行卡的安全验证码也外泄，另有极少数客户的联络资料受到影响。
-
-集团表示，事态已受到控制，并已加强防诈骗监测，同时向有关当局和银行卡支付网络通报事件。
-
-集团也促请客户留意可疑交易，并向银行举报。集团强调，黑客单凭窃取的资料，无法完成需要通过手机应用程序或生物识别技术验证身份的支付交易。
-
-意大利国家网络安全局这个星期较早时呼吁民众提高警惕，防范黑客利用人工智能发动网络攻击，并警告这类攻击在年底佳节期间构成的威胁更大。
-
-標籤：支付服务、cyber attacks、网络攻击、黑客、银行卡、Nexi
-
-
----
-### 马国女网民发帖“应征”副首相 安华幽默回应：须减薪20%
-
-*2026-12-25 23:49｜8world*
-
-摘要：马来西亚女网民在Threads发文“应征”副首相，首相安华亲自幽默回应：可以，但薪水扣20%。
-
-女网民随后更新领英资料，自称“通过Threads获委任的副首相”，帖文引发网民热议。
-
-马国目前一名副首相职位悬空；另一名副首相为砂拉越政党联盟的法迪拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/WhatsApp%20Image%202026-12-26%20at%2000.28.30.jpeg?w=1200&ssl=1&quality=75"></div>
-
-马国女网民发帖“应征”副首相。（图：Threads截图）
-
-马来西亚一名女网民在社交媒体发文表示有意应征副首相一职，没想到竟获得首相安华亲自回应，幽默表示“可以”，但薪水须减20%。
-
-这名女网民在社交平台Threads发文，说有意应征副首相一职，还列出求职条件，并标记安华的账号。
-
-她在帖文写道“薪水可商量” “离职通知期需一个月” “愿意搬到布城”。
-
-她随后补充说：“如果要安排面试，我倾向线上进行。面对面也可以，但必须提早通知，因为我要申请年假。”
-
-没想到，安华在大约四个小时后亲自留言回应：“可以，但薪水要扣20%。”
-
-获得安华回复后，这名网民也更新了自己的领英（LinkedIn）账号资料，注明自己是“通过Threads获委任的副首相”。
-
-帖文引起网民热议，不少人纷纷留言表示支持。
-
-在安华回应之前，胡丝妮娜还感谢其中一名网民的支持，并打趣说，如果自己当上副首相，将确保民众可以在美妆药店使用慈悯基本援助金（MyKasih）。
-
-随着国阵兼巫统主席阿末扎希辞职，马国目前仅剩砂拉越政党联盟的法迪拉一名副首相，另一副首相职位悬空。
-
-標籤：马国国阵退出团结政府、马来西亚、Malaysia、Anwar、安华
-
-
----
 ### 伦多台有地住宅单位失火 民防部队破门救一人送院
 
 *2026-12-25 23:36｜8world*
@@ -390,7 +458,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/Screenshot%202026-12-25%20235718.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FScreenshot%25202026-12-25%2520235718.png%3Fitok%3DrKswPEhO&q=75"></div>
 
 一间住宅在圣诞节傍晚发生火患，民防部队到场后破门冲入屋内，救出了一人并将他送往医院。（图：谷歌地图）
 
@@ -430,7 +498,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/untitled_design.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Funtitled_design.jpg%3Fitok%3Dfes7hm-4&q=75"></div>
 
 人力部代部长兼数码发展及新闻部高级政务部长刘洁敏晒了一张企鹅全家福。(图：Instagram/刘洁敏）
 
@@ -482,7 +550,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/missing_old_man.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fmissing_old_man.jpg%3Fitok%3DDZStzRFB&q=75"></div>
 
 74岁的Mohamed Noor Bin Mohamed Kassim下落不明，警方发布寻人启事，呼吁公众提供线索。
 
@@ -510,7 +578,7 @@ Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_221540.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_221540.png%3Fitok%3DNnnLYoL5&q=75"></div>
 
 一名大姐因为搭错车，热心巴士女车长主动带路到地铁站，却意外收获了一份友谊。（视频截图：TikTok/Captain DongDong – SG）
 
@@ -590,7 +658,7 @@ TikTok用户Captain DongDong – SG这个月中发布了一段视频，以一首
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/eciggie_on_orcahrd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Feciggie_on_orcahrd.jpg%3Fitok%3DJX3Pkfms&q=75"></div>
 
 一名男子在乌节路吃冰淇淋却意外捡到违禁品。（图：Facebook/GK Haw)
 
@@ -638,7 +706,7 @@ TikTok用户Captain DongDong – SG这个月中发布了一段视频，以一首
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_10.02.29_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_10.02.29_pm.jpeg%3Fitok%3DZIleXYe2&q=75"></div>
 
 一名女子日前乘巴士回家途中因身体不适而提前下车，幸获热心安娣伸出援手，如今康复后发文希望找到这名热心路人并向她道谢。（图：Instagram/yiksim）
 
@@ -684,7 +752,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_161141.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_161141.png%3Fitok%3Dh8Rz_gIa&q=75"></div>
 
 律政部长兼内政部第二部长唐振辉走访巴耶利峇消防局，感谢民防人员和其他前线人员在佳节期间坚守岗位，保障国人的安全。（图：Facebook/新加坡民防部队）
 
@@ -704,123 +772,43 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 
 ---
-### 大学生陪伴长者欢度圣诞 善心人多年坚持为安老院送暖
+### 马国女网民发帖“应征”副首相 安华幽默回应：须减薪20%
 
-*2026-12-25 19:36｜谢伟健*
+*2026-12-25 23:49｜8world*
 
-摘要：圣诞佳节洋溢温情，11名大学生走进马西岭日爱乐龄活跃中心，陪伴年长者唱歌、玩游戏，让他们感受节日欢乐。
+摘要：马来西亚女网民在Threads发文“应征”副首相，首相安华亲自幽默回应：可以，但薪水扣20%。
 
-中心希望通过跨代交流，鼓励年长者走出家门，尤其让独居长者感受到陪伴和关怀。
+女网民随后更新领英资料，自称“通过Threads获委任的副首相”，帖文引发网民热议。
 
-另一方面，位于波东巴西的圣约翰安老院也举办圣诞庆祝活动，善心人士兰妮和家人延续多年的传统，为院内年长者送上丰盛的圣诞晚餐。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-圣诞佳节，有人献上陪伴，也有人送上暖心的晚餐。本地有大学生走进乐龄中心，陪年长者唱歌、玩游戏，也有善心人士延续多年的家族传统，为安老院的年长者送上圣诞晚餐，让他们感受到节日的温暖。
-
-位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动，现场有欢快的歌声、圣诞老人，还有令人期待的圣诞礼物。今年也有11名大学生参与庆祝活动，为年长者带来青春活力。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/1000082375.jpg?w=1200&ssl=1&quality=75"></div>
-
-位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动。
-
-中心负责人祖莱哈表示，希望通过活动鼓励年长者走出家门，扩大社交圈子，也让独居长者感受到陪伴和关怀。
-
-“我们希望给年长者带来欢乐，尤其是他们大多独居，让他们走出家门，到中心参与活动，过得更开心，像一家人一样。”
-
-参与活动的南洋理工大学学生义工马可表示，学生们除了陪伴年长者唱歌和参与活动，也用不同语言与他们交流，拉近彼此的距离。
-
-“我们给活动增添青春活力，和年长者一起唱歌、参与活动，还用不同的语言交流，气氛非常温馨，也很有包容性。”
-
-居民黎金妹每年都会参与圣诞庆祝活动。对她而言，过节最开心的莫过于和大家聚在一起。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas2.jpeg?w=1200&ssl=1&quality=75"></div>
-
-波东巴西的圣约翰安老院让年长者欢聚一堂。
-
-位于波东巴西的圣约翰安老院也举办圣诞庆祝活动，让院内年长者欢聚一堂。
-
-善心人士兰妮和家人一如往年，为安老院的年长者送上丰盛的圣诞晚餐。这份心意，也成了这个家庭多年来坚持的圣诞传统。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/gfx_xmas1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
-
-圣约翰安老院筹款与企业传讯主任黄丽吟表示，社会各界的关怀和支持，对院内年长者尤其重要。
-
-她表示，正是因为有兰妮和家人这样的善心人士，安老院的居民才不会感到孤单或被遗忘，尤其是在圣诞节这样的特别日子。
-
-標籤：日爱乐龄活跃中心、圣诞节、平安夜、圣约翰安老院、年长者
-
-
----
-### 新航客机出问题折返樟宜机场 替代客机又发现凹痕 航班延误逾六小时
-
-*2026-12-25 19:29｜8world*
-
-摘要：新加坡航空公司一架飞往印度德里的空中巴士A380客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。新航随后安排替代客机，却又发现客机舱门有轻微凹痕，导致航班进一步延误。
-
-新航表示，这趟SQ406航班原定昨天下午4点40分从新加坡飞往德里，但客机起飞后不久，因起落架舱门出现技术问题而折返新加坡，并于傍晚6点05分安全降陆。
-
-替代客机原定晚上9点30分起飞，但工作人员在将餐车装载到客机上时，发现客机舱门有轻微凹痕。工程人员随后到场进行评估，并确认客机可以安全执飞。替代客机最终于晚上10点50分从新加坡起飞，比原定航班起飞时间迟了六小时10分钟，并于德里当地时间今天（25日）凌晨2点抵达目的地。
+马国目前一名副首相职位悬空；另一名副首相为砂拉越政党联盟的法迪拉。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/iStock-1434923667.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FWhatsApp%2520Image%25202026-12-26%2520at%252000.28.30.jpeg%3Fitok%3DPuH6FkEe&q=75"></div>
 
-一架飞往印度德里的新航客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。（示意图：AFP/Roslan Rahman）
+马国女网民发帖“应征”副首相。（图：Threads截图）
 
-新加坡航空公司一架飞往印度德里的空中巴士A380客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。新航随后安排替代客机，却又发现客机舱门有轻微凹痕，导致航班进一步延误。
+马来西亚一名女网民在社交媒体发文表示有意应征副首相一职，没想到竟获得首相安华亲自回应，幽默表示“可以”，但薪水须减20%。
 
-新航发言人回复《8视界新闻网》询问时表示，这趟SQ406航班原定昨天（24日）下午4点40分从新加坡飞往德里，但客机起飞后不久，因起落架舱门出现技术问题而折返新加坡，并于傍晚6点05分安全降陆。
+这名女网民在社交平台Threads发文，说有意应征副首相一职，还列出求职条件，并标记安华的账号。
 
-机上456名乘客和27名机组人员均正常下机。
+她在帖文写道“薪水可商量” “离职通知期需一个月” “愿意搬到布城”。
 
-由于原有机组人员的飞行时间将超出规定上限，新航安排了替代客机及机组人员，并在乘客等候期间提供餐券。
+她随后补充说：“如果要安排面试，我倾向线上进行。面对面也可以，但必须提早通知，因为我要申请年假。”
 
-替代客机原定晚上9点30分起飞，但工作人员在将餐车装载到客机上时，发现客机舱门有轻微凹痕。
+没想到，安华在大约四个小时后亲自留言回应：“可以，但薪水要扣20%。”
 
-工程人员随后到场进行评估，并确认客机可以安全执飞。
+获得安华回复后，这名网民也更新了自己的领英（LinkedIn）账号资料，注明自己是“通过Threads获委任的副首相”。
 
-替代客机最终于晚上10点50分从新加坡起飞，比原定航班起飞时间迟了六小时10分钟，并于德里当地时间今天（25日）凌晨2点抵达目的地。
+帖文引起网民热议，不少人纷纷留言表示支持。
 
-新航表示，公司定时向受影响乘客提供最新消息及必要的协助，包括为他们重新安排衔接航班。
+在安华回应之前，胡丝妮娜还感谢其中一名网民的支持，并打趣说，如果自己当上副首相，将确保民众可以在美妆药店使用慈悯基本援助金（MyKasih）。
 
-新航就航班延误给乘客造成的不便致歉，并强调乘客及机组人员的安全始终是公司的首要考量。
+随着国阵兼巫统主席阿末扎希辞职，马国目前仅剩砂拉越政党联盟的法迪拉一名副首相，另一副首相职位悬空。
 
-標籤：新航、Singapore Airline、印度
-
-
----
-### 全岛多个教堂举办庆祝活动 迎接圣诞到来
-
-*2026-12-25 18:45｜8world*
-
-从平安夜的午夜弥撒，到圣诞节早上的礼拜活动。全岛多地的教堂，都沉浸在浓浓的圣诞氛围中。
-
-大家在祝福亲朋好友平安喜乐的同时，也祈愿新的一年更加顺遂。还有不少人期盼世界更加和平。
-
-长长的队伍、座无虚席的长椅，以及浓厚的节日氛围。
-
-本地历史最悠久的天主教堂善牧主教座堂，举行了一场特别的圣诞午夜弥撒。
-
-大家一同迎接圣诞到来，并祈愿所爱之人平安幸福。
-
-有参与弥撒活动的教友说：“通过圣诞节这个节日，可以跟家人、朋友和亲戚，和我们所爱的人一起相聚，是一个很好的时间。”
-
-也有人说：“我的圣诞愿望是我想每个人都会开心、健康，能够感受到身边朋友的爱和关怀。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fc5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg%3Fitok%3DDBwTZ2iZ&q=75"></div>
-
-这种美好的愿望，还延续到了本地最早的土生华人教堂之一、卫理公会甘榜加卜堂。
-
-不同世代的人在圣诞节早晨齐聚一堂，一起唱响熟悉的圣诞颂歌。
-
-教会早前也举办社区活动，同附近居民一起欢庆圣诞，分享佳节的喜悦。
-
-標籤：圣诞节、Christmas、庆祝活动、教堂
+標籤：马国国阵退出团结政府、马来西亚、Malaysia、Anwar、安华
 
 
 ---
@@ -1164,6 +1152,38 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 
 ---
+### Nexi遭网络攻击 银行卡资料等交易数据外泄
+
+*2026-12-26 06:48｜8world*
+
+摘要：意大利支付服务集团Nexi本月10日发现网络攻击，确认部分支付交易数据被盗，包括银行卡资料。
+
+少数银行卡安全验证码外泄，极少数客户联络资料受影响；Nexi称事态已受控并加强防诈骗监测。
+
+Nexi促客户留意可疑交易并向银行举报，强调被盗资料不足以完成需手机应用或生物识别验证的付款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-05_073012.png%3Fitok%3DBvJEpUD3&q=75"></div>
+
+意大利支付服务集团Nexi。（图：路透社）
+
+意大利支付服务集团Nexi遭网络攻击，黑客窃取了包括银行卡资料在内的支付交易数据。
+
+路透社报道，集团本月10日发现网络安全事故，经调查后确认部分支付交易数据被盗。少数银行卡的安全验证码也外泄，另有极少数客户的联络资料受到影响。
+
+集团表示，事态已受到控制，并已加强防诈骗监测，同时向有关当局和银行卡支付网络通报事件。
+
+集团也促请客户留意可疑交易，并向银行举报。集团强调，黑客单凭窃取的资料，无法完成需要通过手机应用程序或生物识别技术验证身份的支付交易。
+
+意大利国家网络安全局这个星期较早时呼吁民众提高警惕，防范黑客利用人工智能发动网络攻击，并警告这类攻击在年底佳节期间构成的威胁更大。
+
+標籤：支付服务、cyber attacks、网络攻击、黑客、银行卡、Nexi
+
+
+---
 ### 俄称乌违反停火逾3500次 克里姆林宫称停火仍有效
 
 *2026-12-25 22:52｜8world*
@@ -1206,7 +1226,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fhero_image.png%3Fitok%3DiDySEjCP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/hero_image.png?w=1200&ssl=1&quality=75"></div>
 
 尼日利亚南部城市卡拉巴尔（Calabar）发生踩踏事故，大批民众因误信有人在圣诞节派发白米的消息而聚集。（图：尼日利亚媒体Punch）
 
@@ -1240,7 +1260,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_10.16.16_pm.png%3Fitok%3DuIqm71vz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_10.16.16_pm.png?w=1200&ssl=1&quality=75"></div>
 
 日本东京昭岛市八名居民起诉物流地产开发商普洛斯（GLP），要求叫停当地一项大型数据中心和物流设施工程。（图：路透社）
 
@@ -1294,7 +1314,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F2026-12-25t111245z_1724712914_rc2yepa52zqk_rtrmadp_3_ukraine-crisis-finland-russia.jpg%3Fitok%3Da9NcQLjo&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/2026-12-25t111245z_1724712914_rc2yepa52zqk_rtrmadp_3_ukraine-crisis-finland-russia.jpg?w=1200&ssl=1&quality=75"></div>
 
 芬兰总统斯图布（Alexander Stubb）。（图：路透社）
 
@@ -1338,7 +1358,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fistock-2225603787.jpg%3Fitok%3DRl40VMVy&q=75"></div><p align="center"><em>冰岛。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/istock-2225603787.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>冰岛。（图：iStock）</em></p>
 
 北欧岛国冰岛近年来越来越受到中国游客青睐，今年首11个月接待超过13万7000名中国游客，是2022年全年人数的五倍多。社交媒体的推波助澜、冠病疫情后的报复性旅游，以及新航线的开通，都带动了这股旅游热潮。
 
@@ -1346,7 +1366,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 在冰岛担任导游的35岁中国女子Zheng Yiqun表示，冰岛的旅游旺季一般在秋季接近尾声，但今年中国国庆黄金周期间，大批中国游客涌入，旅游价格回升至接近夏天旺季的水平，酒店客房也变得难订。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_8.32.58_pm.png%3Fitok%3DZCA2ULbH&q=75"></div><p align="center"><em>冰岛旅客。（图：法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.32.58_pm.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>冰岛旅客。（图：法新社）</em></p>
 
 中国国际航空今年10月26日开通北京经丹麦哥本哈根飞往冰岛首都雷克雅未克的航线，每周提供三趟航班。
 
@@ -1354,7 +1374,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 对假期有限的中国上班族而言，冰岛的吸引力在于短短几天内就能欣赏极光、冰川、火山等不同自然景观。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_8.35.24_pm.png%3Fitok%3DXpgLa9Og&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.35.24_pm.png?w=1200&ssl=1&quality=75"></div>
 
 35岁中国女子Zheng Yiqun在冰岛担任导游五年。（图：美国有线电视新闻网/ Zheng Yiqun）
 
@@ -1366,7 +1386,7 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 
 其中，冰岛斯奈山半岛一座红顶教堂，因外形酷似中国民众验眼时在验光仪内看到的红色小屋，在小红书走红，成为中国游客的热门打卡地点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_8.36.36_pm.png%3Fitok%3DIYGtHEqy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_at_8.36.36_pm.png?w=1200&ssl=1&quality=75"></div>
 
 冰岛。（图：美国有线电视新闻网/ Liu Yu）
 
@@ -1381,66 +1401,6 @@ Instagram用户yiksim星期三（23日）在社媒发文分享了这次经历。
 另一名导游Zheng Yiqun也提出了同样的担忧，她希望业界能够共享冰岛旅游市场带来的商机，而不是为了争夺客源陷入恶性竞争，最终损害整个行业的利益。
 
 標籤：冰岛、中国游客、iceland、Chinese tourists
-
-
----
-### 【一文看懂】美国对古巴动武可能性多大？一旦动武有何风险？
-
-*2026-12-25 19:50｜8world*
-
-摘要：特朗普表示未来几周决定是否对古巴采取军事行动，美国已加大经济和外交施压。
-
-公开追踪资料未显示美军大规模集结；专家认为目前更像武力威胁，但军事冲突风险上升。
-
-分析认为美国难复制委内瑞拉行动；古巴权力分散，动武或加剧美国政治争议及古巴人道危机。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-美国总统特朗普表示， 将在未来几周内决定是否对古巴采取军事行动 。继今年初美国抓捕委内瑞拉总统马杜罗后，古巴会否成为美国下一个军事行动目标？
-
-美国为何不断加大对古巴施压？目前有哪些动武迹象？一旦对古巴采取军事行动，两国又将面对哪些风险？
-
-特朗普重返白宫后，加大对古巴的经济和外交压力，要求古巴进行政治和经济改革。
-
-英国广播公司（BBC）报道，特朗普政府认为，古巴与中国、俄罗斯及伊朗等国关系密切，对美国国家安全构成威胁。
-
-美国今年1月 抓捕委内瑞拉总统马杜罗后 ，也进一步限制古巴的石油供应，加剧当地能源和经济危机。不过，古巴政府至今仍拒绝就改变政治体制与美国展开谈判。
-
-古巴长期依赖进口能源， 美国的施压措施 进一步加剧当地经济危机，导致电力、食品和药物供应短缺。
-
-特朗普昨天（24日）接受美国《全国广播公司》电话访问时表示，将在未来几个星期内决定 是否有必要对古巴展开军事行动 ，并强调不会允许古巴拥有任何可能威胁美国的攻击性武器。
-
-尽管近期传出美军为可能采取的军事行动作准备，BBC通过公开的船只和飞机追踪资料进行核查，并未发现美军明显大规模集结的迹象。
-
-佛罗里达国际大学国家安全专家布莱恩·丰塞卡（Brian Fonseca）接受美国哥伦比亚广播公司（CBS）访问时指出，目前没有明显迹象显示美国即将全面入侵古巴，特朗普政府仍可能希望通过施压，迫使古巴作出政治和经济让步。
-
-他早前接受美国全国公共广播电台（NPR）访问时也说：“在我看来，这仍然是武力威胁，而不是使用武力。”
-
-不过，他也指出，美国并非纯粹虚张声势，相关军事力量可迅速投入行动。
-
-美国智库苏凡中心（The Soufan Center）则指出，特朗普政府结合经济制裁、外交压力和军事手段推动古巴政治变革，使两国直接发生军事冲突的风险增加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_7.54.52_pm.png%3Fitok%3Dk_b0pf18&q=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
-
-分析员认为，即使美国对古巴采取军事行动，也未必能取得与委内瑞拉相同的结果。
-
-美国美利坚大学政治学教授威廉·利奥格兰德（William LeoGrande）和美国国家安全档案馆古巴文献项目主任彼得·科恩布鲁（Peter Kornbluh）在《外交政策》杂志撰文中说，若美国采取行动抓捕古巴前领导人劳尔·卡斯特罗，所付出的代价可能更高，成效却未必能与抓捕马杜罗相比。
-
-和委内瑞拉不同的是，古巴的政治权力分布在共产党领导体系内，撤换个别领导人未必能促使整个政治体制改变。
-
-苏凡中心指出，美国目前仍卷入伊朗战争，如果同时在古巴展开军事行动，并处理行动后的政治局势，可能增加美国实现两地政策目标的难度。
-
-另一方面，特朗普在竞选期间曾承诺不让美国卷入新的战争。BBC分析指出，若美国再对古巴动武，可能加剧特朗普支持者内部的分歧，未经国会授权采取军事行动也可能引发政治争议。
-
-对古巴而言，军事冲突则可能进一步加剧当地原本已相当严重的能源、经济及人道主义危机。
-
-古巴政府已表明将抵抗任何外来军事行动，而美国至今尚未正式宣布对古巴动武。
-
-標籤：特朗普、古巴、Cuba、Donald Trump、一文看懂
 
 
 ---
@@ -2450,7 +2410,7 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 
 ---
-### 港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症
+### 港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症
 
 *2026-12-26 08:21｜vibes by 8world*
 
@@ -2466,9 +2426,9 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-（综合讯） 62岁香港艺人张达明2011年确诊第三期鼻咽癌，虽然成功抗癌，却因化疗副作用导致体内重金属铂含量一度超标63倍，留下四肢麻痹、肌肉萎缩等后遗症。
+（综合讯） 62岁香港艺人张达明2011年确诊第3期鼻咽癌，虽然成功抗癌，却因化疗副作用导致体内重金属铂含量一度超标63倍，留下四肢麻痹、肌肉萎缩等后遗症。
 
 张达明近日接受港媒访问，回顾过去62年的人生，张达明坦言，自己欢笑多于悲伤，“不开心极少，但48岁后，治病的痛多”。
 
@@ -2578,7 +2538,7 @@ Yasminne也在节目中分享自己现阶段的人生态度，如今的她更重
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -2678,7 +2638,7 @@ Simon D透露，犯人将手机切换成自拍模式，再用胶水固定在住�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_zo_in-sung_01.jpg.jpg%3Fitok%3DZ_Xf435r&q=75"></div>
 
@@ -2702,6 +2662,46 @@ Simon D透露，犯人将手机切换成自拍模式，再用胶水固定在住�
 
 
 ---
+### 持续咳嗽不见好转，马来西亚歌手凌震确诊第4期肺癌
+
+*2026-12-26 08:51｜vibes by 8world*
+
+摘要：81岁马来西亚资深华语歌手凌震自9月频频咳嗽，检查发现肺部积水加剧，10月住院15天后确诊第四期肺癌。
+
+凌震受病情影响体重骤减11kg，但仍积极面对治疗，近日飞往中国深圳求医，盼通过进一步评估控制病情、减轻不适。
+
+来自柔佛的凌震是马来西亚70年代华语乐坛代表人物之一，凭《山南山北走一回》走红，也长期参与慈善演出。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_lingzhen.jpg?w=1200&ssl=1&quality=75"></div>
+
+（综合讯）81岁马来西亚 资深华语歌手凌震确诊第4期肺癌，体重骤减11kg。尽管饱受病痛折磨，他仍保持乐观心态，积极寻求治疗。
+
+凌震透露，自己从9月开始频频咳嗽，在医生建议下到医院接受X光检查，结果发现肺部积水。原以为经过治疗后情况会有所改善，岂料再次接受X光检查时，发现肺部积水情况更加严重。
+
+他于10月入院长达15天，经过一系列深入检查后，最终确诊第四期肺癌。
+
+受病情影响，凌震体重骤减11kg。他坦言，这段日子并不好过，但并未放弃求医，仍积极寻找适合自己的治疗方案。
+
+谈及对生命的期望，凌震表示，自己已81岁，并不奢求长命百岁，只希望病情能够得到控制，通过适当治疗减轻身体不适，不必再承受太多痛苦。据报道，为了争取更多治疗机会，他日前飞往中国深圳求医，希望通过进一步医疗评估，寻找适合自己的治疗方案，为抗癌之路争取一线希望。
+
+来自柔佛的凌震是马来西亚70年代华语乐坛的代表人物之一。他早年参加“柔佛之星歌唱大赛”夺得冠军，随后获麻坡达德唱片赏识并签约，正式踏入歌坛，更享有“抒情歌王”的美誉。
+
+凌震于1969年推出首张唱片，其后凭歌曲《山南山北走一回》走红乐坛，陆续推出多张唱片专辑。
+
+除了歌唱事业，凌震也热心公益，多年来积极参与慈善演出，不计酬劳为公益活动献唱，深获圈内人士赞赏。
+
+標籤：凌震、Ling Zhen
+
+
+---
 ### 33岁女星平安夜惊传遇害，凶手犯案动机成谜！
 
 *2026-12-25 18:45｜vibes by 8world*
@@ -2718,7 +2718,7 @@ Simon D透露，犯人将手机切换成自拍模式，再用胶水固定在住�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_sbahle_mpisane_01.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -2742,13 +2742,13 @@ Simon D透露，犯人将手机切换成自拍模式，再用胶水固定在住�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div>
 
-港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症
+港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div>
 
 与前夫相伴22年，Class 95 DJ Yasminne 曝已离婚
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_01.jpg.jpg%3Fitok%3DgNgOpI63&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_01.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 Joey Wong shares Christmas maple-viewing snaps, fans say she's still as radiant as ever
 
@@ -2764,7 +2764,7 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 王祖贤晒出圣诞自拍，视频开头就写道“Merry Christmas、Happy New Year”字样，祝大家圣诞快乐、新年快乐。她所在之处疑似现身美国加州太浩湖畔，只见她披着一头乌黑长发，身穿咖啡色宽松针织毛衣，坐在街边的石墩上，手中把玩着一片红色枫叶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_02.jpg.jpg%3Fitok%3DA8p0t0vz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_02.jpg.jpg?w=1200&ssl=1&quality=75"></div>
 
 王祖贤将枫叶举到眼前端详，歪头甩甩长发，又把枫叶吹到空中，举手投足颇有昔日银幕上的风采。她还穿梭在山林间，被橘红色的枫叶和绿色针叶林包围，每一格画面都像电影剧照。
 
@@ -2788,25 +2788,25 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_01.jpg%3Fitok%3DAxQfC0wf&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）中国女星金晨昨天（24日）晚间直播吃火锅，看着手中一盘午餐肉脱口说出“怎么这么像假的，白白的”，不料因“午餐肉”恰好是女星王楚然在综艺《现在就出发4》中的暱称，瞬间引发热议。话题延烧後甚至惊动知名火锅品牌海底捞，大批网友湧入官方账号留言，业者面对媒体询问时强调食材真实可靠。
 
 从流出的直播画面可见，身穿灰色连帽上衣、额前夹着发夹的金晨，一开场便开心喊着“终于开饭了”，随后端起一盘午餐肉端详，皱眉直呼“这午餐肉怎么这么像假的呢，这个，白白的”，接着见留言区气氛沉寂，还笑问观众“你们好安静啊”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_02.jpg.jpeg%3Fitok%3D1bk_clw9&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_02.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
 
 由于同一场直播中，金晨才刚反驳网传她“不请自来”录制《现在就出发4》收官，无奈表示团队劝她别再提节目，更反问“我是从石头缝里蹦出来的吗？”敏感时机让评价午餐肉的言论迅速发酵。
 
 据了解，接替成为《现在就出发4》常驻嘉宾的王楚然，因姓名缩写“WCR”与“午餐肉”拼音首字母相同，先前曾在收官长文中主动认领“午餐肉小姐”称号。针对金晨的发言，网友意见分为两派，有人认为只是对食材外观的日常感受，不该过度解读；另一派则质疑艺人不可能不知道这个热梗，在争议节点点名显得意有所指。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_03.jpg.jpeg%3Fitok%3DdnymXXML&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_03.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
 
 风波一路烧向餐饮业，大批网友湧入海底捞社媒账号留言“有明星质疑你家午餐肉”，甚至有人反串笑亏“对不起品牌方，我家姐姐假假的，所以看啥都假假的”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_04.jpg.jpeg%3Fitok%3DAyzPCUZn&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_04.jpg.jpeg?w=1200&ssl=1&quality=75"></div>
 
 中国媒体《蓝鲸新闻》联系海底捞分店及官方客服专线后，业者强调已注意到网络上的不实评论，门市在售的是大颗粒午餐肉，均有严格的供应商审核、各方送检与进货查验，符合食品安全要求、真实可靠。
 
@@ -2832,63 +2832,19 @@ Lisa此前曾与Frédéric Arnault、Blue传出绯闻，前者被猜测已分开
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_01.jpeg%3Fitok%3DV-wbyysN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_01.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）韩国天团BLACKPINK泰籍成员Lisa近年积极拓展个人演艺版图，从歌手、演员到时尚领域皆交出亮眼成绩，一举一动都受到外界关注，近日，她登上节目罕见谈起婚姻观，认了“想早点结婚”，让她的感情状况再次受到关注。
 
 Lisa感情世界始终受到大家好奇，先前曾跟法国精品集团LVMH三公子Frédéric Arnault传绯闻，常常被拍到同框画面，虽然两人都没认爱，但今年上半年就爆出互动减少，彼此社媒也互相取消关注，让 外界猜测已经分手 ，后续Lisa又跟泰国男星、有“泰版车银优”之称的Blue（Pongtiwat Tangwancharoen）传交往，绯闻延烧近一年， 男方才在上个月否认 ，强调自己单身。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_04.jpg%3Fitok%3DQDNv1U8V&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_04.jpg?w=1200&ssl=1&quality=75"></div>
 
 而她近来登上综艺节目《什么都帮你做－秘书阵》，透露自己虽然认为结婚没有一个特定的时机点，但她希望能够早点结婚，不避讳表示有想像过婚礼场面，也盼望未来结婚的时候，父亲能够牵着她的手走红地毯，一番言论再度引发粉丝讨论。
 
 標籤：Blackpink Lisa、Lisa
-
-
----
-### 筹备8年，丘俊鑫借AI打造儿童品牌“欢乐伙伴Happy Mascots”，陪娃一起长大！
-
-*2026-12-25 13:33｜高明*
-
-摘要：丘俊鑫早在2018年构想原创儿童卡通品牌“欢乐伙伴Happy Mascots”，今年在AI技术和导演林保声支持下，正式推出首波作品。
-
-品牌先发布1张收录6首英语圣诞歌的歌辑，由丘俊鑫亲自献唱，主要面向8岁以下小朋友。
-
-“欢乐伙伴Happy Mascots”设有10个不同职业的动物角色，未来将结合原创儿歌与AI 3D动画，带出职业认知、品格培养等内容。
-
-丘俊鑫盼品牌从新加坡和马来西亚起步，逐步打入亚洲及国际市场；新歌辑已上线Spotify、Apple Music和KKBOX。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
-
-AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成本太高、制作太难而只能停留在脑海里的点子，终于有机会实现。
-
-跨足企业界的多栖艺人丘俊鑫早在2018年，就已经构想出原创儿童卡通品牌“欢乐伙伴Happy Mascots”，一晃8年，今年圣诞节，在AI技术的助力，以及本地青年导演林保声的鼎力支持下，这个梦想终于正式落地——率先推出的，是一张收录6首英语圣诞歌，并由他亲自献唱的全新歌辑，送给小朋友一份满满仪式感的节日礼物。
-
-来自柔佛，目前已是新加坡永久居民的丘俊鑫，在狮城生活打拼了整整10年。对他来说，涉猎儿童内容不只是事业上的新尝试，更像是用自己擅长的创意和手上的科技资源，实实在在为下一代做点有趣又有意义的事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_02.png%3Fitok%3D9881A8bg&q=75"></div>
-
-“欢”主打8岁以下的小朋友，核心成员是10个代表不同职业的动物卡通角色，例如警察、医生、飞行员、消防员等。以后不仅有好听又洗脑的原创儿歌，还会搭配轻松好玩的AI 3D动画短片。与其干巴巴地说教，不如让孩子们跟着这些可爱的小伙伴们边唱边看，在潜移默化中认识各行各业，并把勇气、爱心、责任感和团队精神这些好品格种进心里。
-
-这6首圣诞歌只是“欢”开跑的第一步。接下来，品牌还会陆续推出更多主题的原创音乐和3D动画短片，内容从安全教育、生活常识、良好习惯，一直延伸到品格培养、节庆文化和环保意识，让爸妈和孩子在平时互动时有更多好玩又涨知识的新选择。
-
-丘俊鑫也希望，这个诞生在AI时代的原创品牌，能从新加坡和马来西亚出发，慢慢走进亚洲甚至国际市场，让更多家庭看到本地创意团队的活力与潜能。
-
-丘俊鑫的最新英语圣诞歌辑可在 Spotify 、 Apple Music 、 KKBOX 等平台收听。
-
-標籤：丘俊鑫、Lawrence Hiew、欢乐伙伴Happy Mascots、圣诞2026、圣诞节、圣诞歌曲、亲子攻略、亲子
 
 
 ---
@@ -2910,7 +2866,7 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2954,9 +2910,9 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_sbahle_mpisane_01.jpg%3Fitok%3DJc8y5ye3&q=75"></div><p align="center"><em>33岁女星平安夜惊传遇害，凶手犯案动机成谜！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_kim_woo-bin_01.jpg%3Fitok%3DfttPfAJi&q=75"></div><p align="center"><em>连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3008,7 +2964,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3080,7 +3036,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
@@ -3112,7 +3068,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
@@ -3172,7 +3128,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3206,6 +3162,50 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 
 ---
+### 筹备8年，丘俊鑫借AI打造儿童品牌“欢乐伙伴Happy Mascots”，陪娃一起长大！
+
+*2026-12-25 13:33｜高明*
+
+摘要：丘俊鑫早在2018年构想原创儿童卡通品牌“欢乐伙伴Happy Mascots”，今年在AI技术和导演林保声支持下，正式推出首波作品。
+
+品牌先发布1张收录6首英语圣诞歌的歌辑，由丘俊鑫亲自献唱，主要面向8岁以下小朋友。
+
+“欢乐伙伴Happy Mascots”设有10个不同职业的动物角色，未来将结合原创儿歌与AI 3D动画，带出职业认知、品格培养等内容。
+
+丘俊鑫盼品牌从新加坡和马来西亚起步，逐步打入亚洲及国际市场；新歌辑已上线Spotify、Apple Music和KKBOX。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成本太高、制作太难而只能停留在脑海里的点子，终于有机会实现。
+
+跨足企业界的多栖艺人丘俊鑫早在2018年，就已经构想出原创儿童卡通品牌“欢乐伙伴Happy Mascots”，一晃8年，今年圣诞节，在AI技术的助力，以及本地青年导演林保声的鼎力支持下，这个梦想终于正式落地——率先推出的，是一张收录6首英语圣诞歌，并由他亲自献唱的全新歌辑，送给小朋友一份满满仪式感的节日礼物。
+
+来自柔佛，目前已是新加坡永久居民的丘俊鑫，在狮城生活打拼了整整10年。对他来说，涉猎儿童内容不只是事业上的新尝试，更像是用自己擅长的创意和手上的科技资源，实实在在为下一代做点有趣又有意义的事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_02.png%3Fitok%3D9881A8bg&q=75"></div>
+
+“欢”主打8岁以下的小朋友，核心成员是10个代表不同职业的动物卡通角色，例如警察、医生、飞行员、消防员等。以后不仅有好听又洗脑的原创儿歌，还会搭配轻松好玩的AI 3D动画短片。与其干巴巴地说教，不如让孩子们跟着这些可爱的小伙伴们边唱边看，在潜移默化中认识各行各业，并把勇气、爱心、责任感和团队精神这些好品格种进心里。
+
+这6首圣诞歌只是“欢”开跑的第一步。接下来，品牌还会陆续推出更多主题的原创音乐和3D动画短片，内容从安全教育、生活常识、良好习惯，一直延伸到品格培养、节庆文化和环保意识，让爸妈和孩子在平时互动时有更多好玩又涨知识的新选择。
+
+丘俊鑫也希望，这个诞生在AI时代的原创品牌，能从新加坡和马来西亚出发，慢慢走进亚洲甚至国际市场，让更多家庭看到本地创意团队的活力与潜能。
+
+丘俊鑫的最新英语圣诞歌辑可在 Spotify 、 Apple Music 、 KKBOX 等平台收听。
+
+標籤：丘俊鑫、Lawrence Hiew、欢乐伙伴Happy Mascots、圣诞2026、圣诞节、圣诞歌曲、亲子攻略、亲子
+
+
+---
 ### 罗大佑岁末来新开唱，呈现人生最美乐章！
 
 *2026-12-24 14:57｜高明*
@@ -3222,7 +3222,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3262,9 +3262,9 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -3294,9 +3294,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3324,7 +3324,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3380,11 +3380,11 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：People People Brewing Co.）
 
@@ -3394,7 +3394,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek2.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：People People Brewing Co.）
 
@@ -3432,13 +3432,13 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_01.jpg%3Fitok%3DB6VtcY_n&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 一开始，他每天早安晚安，关心你吃得好不好、睡得香不香；后来，他说你是生命中最重要的人，甚至描绘两个人的未来。直到某天他突然遇上困难，需要你转一笔钱……这时你才发现，这段看似浪漫的感情，从头到尾都是一场骗局。
 
 爱情诈骗又称“杀猪盘”。普通诈骗靠制造恐慌让人匆忙转账，爱情诈骗则是先让人动心，再让人舍不得怀疑——骗子不急着要钱，而是先花时间用陪伴和甜言蜜语经营感情，等你产生依赖与信任后，再一步步将感情变现。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_04.jpg%3Fitok%3D80ffi8ZB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_04.jpg?w=1200&ssl=1&quality=75"></div>
 
 骗子往往花上数周、数月甚至更久与你聊天，摸清你的生活、兴趣、家庭和情感需求。受害者投入的不只是钱，还有时间、感情与对未来的期待；相处越久，越觉得关系真实，也越难接受被骗的事实。
 
@@ -3448,7 +3448,7 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 被骗后除了存款蒸发，还会伴随羞愧、自责与失落。很多人不敢告诉家人、害怕被嘲笑，或因不愿面对真相而迟迟不报案——骗子利用的正是这种心理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_03.jpg%3Fitok%3Ddy-02epS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_03.jpg?w=1200&ssl=1&quality=75"></div>
 
 包装成事业有成的商人、海外工程师、军官、医生、设计师或驻外专业人士。他们成熟、多金、体贴，又刚好总有时间陪你，完美得像梦中情人。
 
@@ -3470,7 +3470,7 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 不愿认赔的沉没成本：投入了数月时间和大量感情后，很多人宁愿抱着“都走到这一步了，再帮他最后一次也许就能解决”的侥幸，结果越陷越深。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_02.jpg%3Fitok%3DAdHsLNJT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_lifetips_why-does-love-scam-works_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 不只听甜言蜜语，务必核实身份：对方若长期拒绝见面、回避实时视频通话，却不断谈情说未来，必须提高警惕，切勿轻信对方提供的照片、职业资料和个人故事。
 
@@ -3508,11 +3508,11 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 假设你已提前订好餐厅、预留了座位，但临近用餐时突然改变主意不想去了。
 
@@ -3550,11 +3550,11 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg?w=1200&ssl=1&quality=75"></div>
 
 站在杂菜饭档口前，有些人会用眼睛扫过整排菜色，最后还是点回那几样最熟悉、最爱吃的；有些人却喜欢每天换花样，什么都想试一试，吃饭也要寻求新鲜感。
 
@@ -3596,25 +3596,25 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming1a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=75"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
 
 香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
 
@@ -3662,19 +3662,19 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>港星张达明患第3期鼻咽癌，化疗致铂中毒留下严重后遗症</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=75"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
 
 这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
 
@@ -3684,31 +3684,31 @@ HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用�
 
 来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=75"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=75"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills08.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills07.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills09.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills12.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
 
 今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
 
@@ -3723,41 +3723,3 @@ Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Maka
 重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
 
 標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
-
-
----
-### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-*2026-12-22 17:54｜吴淑慧*
-
-摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
-
-车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
-
-RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-上海烘焙品牌HOT CRUSH热乎乎登陆新加坡！法式酥皮烤出甜咸新滋味
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261226_ls_food_hotcrush_8.jpg?w=1200&ssl=1&quality=75"></div>
-
-港星张达明患第三期鼻咽癌，化疗致铂中毒留下严重后遗症
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_cheungtatming.jpg?w=1200&ssl=1&quality=75"></div>
-
-与前夫相伴22年，Class 95 DJ Yasminne 曝已离婚
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
-
-新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
-
-RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
-
-RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
-
-標籤：新柔地铁、RTS Link
