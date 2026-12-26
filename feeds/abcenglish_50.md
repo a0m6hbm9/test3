@@ -1,3 +1,23 @@
+### Hobart stadium contract posted online, but 1,000 pages blacked out
+
+*2026-12-26 19:48｜Jano Gibson*
+
+The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 2042.
+
+標籤：Infrastructure、State and Territory Government
+
+
+---
+### El Niño may increase shark attack risk in NSW, marine ecologist says
+
+*2026-12-26 19:48｜Danuta Kozaki*
+
+There is no evidence of an increase in overall shark numbers, but their behaviour has changed, the professor says, as authorities urge beachgoers to take safety precautions.
+
+標籤：Shark Attacks、El Niño、Climate Change
+
+
+---
 ### Soft plastics recycling 'crisis' as processors face raw material shortage
 
 *2026-12-26 18:57｜Emma Siossian and Lauren Bohane*
@@ -98,7 +118,7 @@ The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more tha
 
 
 ---
-### Sixers fielder left bloodied in 'nasty' BBL match collision
+### Fielder taken in ambulance after 'nasty' BBL collision
 
 *2026-12-26 11:22｜Tom Wildie*
 
@@ -225,23 +245,3 @@ Where to fill up and what to know about flights if you're heading on holiday thi
 Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.
 
 標籤：World Politics、Defence and National Security、Defence Forces、Unrest, Conflict and War
-
-
----
-### Tributes for victims of Tasmania's worst recreational boating tragedy in decades
-
-*2026-12-26 04:13｜Ashleigh Barraclough*
-
-Tasmanians have come together to pay tribute to the five lives lost in a boating accident in the days leading up to Christmas.
-
-標籤：Marine Incidents、Regional Communities
-
-
----
-### Pet sitters for dogs with special needs are in demand
-
-*2026-12-26 03:57｜Amanda Cranston*
-
-Sign language and pet first aid are just some of the skills required by people looking after dogs with special needs.
-
-標籤：Dogs、Carers

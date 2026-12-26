@@ -14,7 +14,7 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 
 ---
-### Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels
+### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
 
 *2026-12-26 16:34*
 
@@ -198,8 +198,8 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Rooney says Moyes criticism is unfair, but can he survive latest slump?
+### Ngumoha shines but Isak poor - player ratings for Hull v Liverpool
 
-*2026-12-26 19:22*
+*2026-12-26 19:34*
 
-Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?
+How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.

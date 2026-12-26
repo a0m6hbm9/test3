@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-26T18:57:58+00:00</updated>
+  <updated>2026-12-26T19:48:31+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,37 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838</id>
+    <title>Hobart stadium contract posted online, but 1,000 pages blacked out</title>
+    <updated>2026-12-26T19:48:31+00:00</updated>
+    <author>
+      <name>Jano Gibson</name>
+    </author>
+    <content type="html"><![CDATA[<p>The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 2042.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838"/>
+    <summary>The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 2042.</summary>
+    <category term="Infrastructure"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-26T19:48:31+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628</id>
+    <title>El Niño may increase shark attack risk in NSW, marine ecologist says</title>
+    <updated>2026-12-26T19:48:05+00:00</updated>
+    <author>
+      <name>Danuta Kozaki</name>
+    </author>
+    <content type="html"><![CDATA[<p>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, the professor says, as authorities urge beachgoers to take safety precautions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628"/>
+    <summary>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, the professor says, as authorities urge beachgoers to take safety precautions.</summary>
+    <category term="Shark Attacks"/>
+    <category term="El Niño"/>
+    <category term="Climate Change"/>
+    <published>2026-12-26T19:48:05+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982</id>
     <title>Soft plastics recycling 'crisis' as processors face raw material shortage</title>
@@ -170,7 +201,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278</id>
-    <title>Sixers fielder left bloodied in 'nasty' BBL match collision</title>
+    <title>Fielder taken in ambulance after 'nasty' BBL collision</title>
     <updated>2026-12-26T11:22:44+00:00</updated>
     <author>
       <name>Tom Wildie</name>
@@ -346,35 +377,5 @@
     <category term="Defence Forces"/>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-26T04:35:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/tributes-flow-for-victims-of-tasmania-boating-tragedy/107537790</id>
-    <title>Tributes for victims of Tasmania's worst recreational boating tragedy in decades</title>
-    <updated>2026-12-26T04:13:46+00:00</updated>
-    <author>
-      <name>Ashleigh Barraclough</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tasmanians have come together to pay tribute to the five lives lost in a boating accident in the days leading up to Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/tributes-flow-for-victims-of-tasmania-boating-tragedy/107537790"/>
-    <summary>Tasmanians have come together to pay tribute to the five lives lost in a boating accident in the days leading up to Christmas.</summary>
-    <category term="Marine Incidents"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-26T04:13:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-26/pet-sitters-for-dogs-with-special-needs-in-demand/107479290</id>
-    <title>Pet sitters for dogs with special needs are in demand</title>
-    <updated>2026-12-26T03:57:37+00:00</updated>
-    <author>
-      <name>Amanda Cranston</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sign language and pet first aid are just some of the skills required by people looking after dogs with special needs.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-26/pet-sitters-for-dogs-with-special-needs-in-demand/107479290"/>
-    <summary>Sign language and pet first aid are just some of the skills required by people looking after dogs with special needs.</summary>
-    <category term="Dogs"/>
-    <category term="Carers"/>
-    <published>2026-12-26T03:57:37+00:00</published>
   </entry>
 </feed>

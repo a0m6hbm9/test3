@@ -74,29 +74,15 @@
 
 
 ---
-### 廈門中醫任衛生局長惹議　陳玉珍：別用政治眼光 - 政治
+### 寒流冷到下週一探6度！　19縣市低溫　明晨-上午最凍 - 氣象
 
-*2026-12-25 18:55｜華視新聞網*
+*2026-12-26 12:20｜華視新聞網*
 
-廈門中醫任衛生局長惹議 陳玉珍：別用政治眼光
+寒流冷到下週一探6度！ 19縣市低溫 明晨-上午最凍
 
-金門縣長陳玉珍今(25)日就任，不過她任命的衛生局長張陽揚，中醫背景卻引發質疑！原來，張陽揚被揭露，他的學歷與執照全來自中國，依法台灣根本不予採認，如今卻要管理全金門的醫療體系！不過陳玉珍也批評，不該用政治眼光看待優秀金門子弟。但張陽揚還曾受訪高喊中國是祖國，加上中國學經歷，能否讓金門醫師們服氣，成為他的任內課題。
+今(26)日寒流影響，各地天氣寒冷，北部及宜蘭整天氣溫只有9到15度，中部整天約12至14度，而南部及花東清晨低溫12到15度，白天高溫約15到17度，特別在清晨及夜間高雄以北及宜花地區有１０度以下低溫發生的機率，請多添加衣物注意保暖，使用瓦斯及電暖器具請注意通風及用電安全；降雨方面，北台灣降雨機率高，雨區範圍廣，其他地區也有局部短暫雨，尤其北海岸及大台北、宜花山區有局部大雨發生的機率，外出建議攜帶雨具備用；若溫度與水氣條件配合，北部、宜蘭海拔1500至2000公尺山區及其他地區海拔3000公尺以上高山有路面結冰及零星降雪的機率，山區活動請注意安全。
 
-金門縣長陳玉珍說：「恪遵國家法令。」金門縣長陳玉珍台上風光就任，底下小內閣各局處首長也就位，但其中陳玉珍任命的衛生局長張陽揚，背景卻受到質疑，金門縣衛生局長 張陽揚(2024/12/5)說：「然後當時就來到廈門大學念書嘛，中醫是源自於大陸，祖國大陸嘛。」
-
-高喊中國是「祖國」，張陽揚兩年前就以中醫師身分，接受中國官媒專訪，事實上他從高中之後就赴中國，先後取得中國廈門大學，中醫學士中醫內科學碩士，博士班讀的則是廣州中醫藥大學針灸推拿，曾在廈門長庚醫院擔任中醫師，也曾到內蒙古偏鄉義診。
-
-但台灣青年民主協會理事張育萌就質疑，單憑中國的中醫學歷，張陽揚沒有報考台灣中醫師國考的資格，更不用說看診，也就是說一個只有中國的中醫師執照，沒有台灣執業登記不能在台灣看診的人，在陳玉珍的同意之下，準備要管金門大大小小的診所，和金門的醫生、中醫師和牙醫師。
-
-翻開《兩岸人民關係條例》第22條，就明定醫療法所稱醫事人員相關的大陸地區高等學校學歷不予採認，事實上張陽揚自己受訪就曾這樣說，金門縣衛生局長 張陽揚說：「大家也知道就是法律跟會計，大陸我們這邊的學歷也是不承認，那於是我就想說，那不然既然都不承認嘛，那我就選一個，可以一邊跟人家交流，又可以發揮，就是可以治病救人的這種方式。」
-
-金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=1"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=1"></div>
-
-標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -208,18 +194,6 @@
 
 
 ---
-### 寒流冷到下週一探6度！　19縣市低溫　明晨-上午最凍 - 氣象
-
-*2026-12-26 12:20｜華視新聞網*
-
-寒流冷到下週一探6度！ 19縣市低溫 明晨-上午最凍
-
-今(26)日寒流影響，各地天氣寒冷，北部及宜蘭整天氣溫只有9到15度，中部整天約12至14度，而南部及花東清晨低溫12到15度，白天高溫約15到17度，特別在清晨及夜間高雄以北及宜花地區有１０度以下低溫發生的機率，請多添加衣物注意保暖，使用瓦斯及電暖器具請注意通風及用電安全；降雨方面，北台灣降雨機率高，雨區範圍廣，其他地區也有局部短暫雨，尤其北海岸及大台北、宜花山區有局部大雨發生的機率，外出建議攜帶雨具備用；若溫度與水氣條件配合，北部、宜蘭海拔1500至2000公尺山區及其他地區海拔3000公尺以上高山有路面結冰及零星降雪的機率，山區活動請注意安全。
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
 ### 上千宮廟齊聚佛光山　宗教團體跨海交流進場方式大不同 - 藝文
 
 *2026-12-25 19:45｜華視新聞網*
@@ -236,11 +210,11 @@
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116150.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116142.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116142.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -250,23 +224,23 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
@@ -342,9 +316,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116230.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116230.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116229.jpg"></div>
 
@@ -400,10 +374,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116111.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116111.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116109.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116109.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

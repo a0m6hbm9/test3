@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T19:22:15+00:00</updated>
+  <updated>2026-12-26T19:34:43+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -32,7 +32,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
-    <title>Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels</title>
+    <title>Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels</title>
     <updated>2026-12-26T16:34:51+00:00</updated>
     <content type="html"><![CDATA[<p>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
 </p>]]></content>
@@ -261,13 +261,13 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo</id>
-    <title>Rooney says Moyes criticism is unfair, but can he survive latest slump?</title>
-    <updated>2026-12-26T19:22:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?
+    <id>https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo</id>
+    <title>Ngumoha shines but Isak poor - player ratings for Hull v Liverpool</title>
+    <updated>2026-12-26T19:34:43+00:00</updated>
+    <content type="html"><![CDATA[<p>How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo"/>
-    <summary>Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?</summary>
-    <published>2026-12-26T19:22:15+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo"/>
+    <summary>How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.</summary>
+    <published>2026-12-26T19:34:43+00:00</published>
   </entry>
 </feed>
