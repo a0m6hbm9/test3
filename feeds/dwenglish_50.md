@@ -1,4 +1,4 @@
-### Serbia: Student List's Radomir Saicic set to win presidential election
+### Serbia's student movement declares victory in presidential election
 
 *2026-12-27 20:31*
 

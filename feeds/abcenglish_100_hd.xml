@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T21:18:52+00:00</updated>
+  <updated>2026-12-27T21:21:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986</id>
+    <title>Songbird blamed for killing eucalypt trees</title>
+    <updated>2026-12-27T21:21:46+00:00</updated>
+    <author>
+      <name>Mikayla McGuirk-Scolaro</name>
+    </author>
+    <content type="html"><![CDATA[<p>The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986"/>
+    <summary>The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.</summary>
+    <category term="Native Species"/>
+    <category term="Plant Diseases"/>
+    <published>2026-12-27T21:21:46+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/qld-landlord-learns-difficulty-of-evicting-unapproved-tenants/107471744</id>
     <title>Landlord shocked to learn of difficult process to evict extra tenants after arrest</title>
@@ -360,20 +375,5 @@
     <category term="Basketball"/>
     <category term="Sport"/>
     <published>2026-12-27T07:59:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056</id>
-    <title>Australia stumbles into untimely transition, with NZ poised to profit</title>
-    <updated>2026-12-27T07:52:18+00:00</updated>
-    <author>
-      <name>Dean Bilton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056"/>
-    <summary>Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-27T07:52:18+00:00</published>
   </entry>
 </feed>

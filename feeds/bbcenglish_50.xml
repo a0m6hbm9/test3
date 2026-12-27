@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T21:11:37+00:00</updated>
+  <updated>2026-12-27T21:55:31+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -71,6 +71,16 @@
     <published>2026-12-27T15:45:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqm223kp3py8o</id>
+    <title>Trump says he plans to ban US cash transfers to Somalia</title>
+    <updated>2026-12-27T21:44:15+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president said on Sunday he will be signing an executive order to ban US remittances to Somalia. The country receives an estimated $2bn a year in overseas funds from its diaspora.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqm223kp3py8o"/>
+    <summary>The US president said on Sunday he will be signing an executive order to ban US remittances to Somalia. The country receives an estimated $2bn a year in overseas funds from its diaspora.</summary>
+    <published>2026-12-27T21:44:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
     <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
     <updated>2026-12-27T18:18:37+00:00</updated>
@@ -131,16 +141,6 @@
     <published>2026-12-26T23:05:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
-    <title>Beau Greaves: How the 22-year-old darts player has seen her stock rise</title>
-    <updated>2026-12-27T06:23:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
-    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
-    <published>2026-12-27T06:23:46+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
     <title>Deluxe albums are keeping us hooked - for better or worse</title>
     <updated>2026-12-27T07:36:04+00:00</updated>
@@ -149,6 +149,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o"/>
     <summary>Artists are adding to albums to keep us listening, but some critics question the quality of the music.</summary>
     <published>2026-12-27T07:36:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o</id>
+    <title>Five WSL players we should all know about for 2027</title>
+    <updated>2026-12-27T08:35:14+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport takes a look at five under-the-radar players in the Women's Super League.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o"/>
+    <summary>BBC Sport takes a look at five under-the-radar players in the Women's Super League.</summary>
+    <published>2026-12-27T08:35:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
@@ -163,12 +173,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
     <title>More than 20 killed in crush at Cameroon stadium before Tiakola concert</title>
-    <updated>2026-12-27T15:37:15+00:00</updated>
+    <updated>2026-12-27T21:55:31+00:00</updated>
     <content type="html"><![CDATA[<p>People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro"/>
     <summary>People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.</summary>
-    <published>2026-12-27T15:37:15+00:00</published>
+    <published>2026-12-27T21:55:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
@@ -283,12 +293,12 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo</id>
     <title>A rare win - but who rated highest for Man Utd against Nottm Forest?</title>
-    <updated>2026-12-27T18:24:04+00:00</updated>
+    <updated>2026-12-27T21:30:23+00:00</updated>
     <content type="html"><![CDATA[<p>Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo"/>
     <summary>Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.</summary>
-    <published>2026-12-27T18:24:04+00:00</published>
+    <published>2026-12-27T21:30:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo</id>
@@ -299,5 +309,15 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo"/>
     <summary>Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.</summary>
     <published>2026-12-27T16:40:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo</id>
+    <title>'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?</title>
+    <updated>2026-12-27T21:32:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo"/>
+    <summary>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?</summary>
+    <published>2026-12-27T21:32:06+00:00</published>
   </entry>
 </feed>

@@ -46,6 +46,14 @@ Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning t
 
 
 ---
+### Trump says he plans to ban US cash transfers to Somalia
+
+*2026-12-27 21:44*
+
+The US president said on Sunday he will be signing an executive order to ban US remittances to Somalia. The country receives an estimated $2bn a year in overseas funds from its diaspora.
+
+
+---
 ### Record Himalayan snow and rain raises threat of avalanches and landslides
 
 *2026-12-27 18:18*
@@ -94,19 +102,19 @@ The unique culinary traditions that have long defined Korean food are becoming h
 
 
 ---
-### Beau Greaves: How the 22-year-old darts player has seen her stock rise
-
-*2026-12-27 06:23*
-
-Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-
-
----
 ### Deluxe albums are keeping us hooked - for better or worse
 
 *2026-12-27 07:36*
 
 Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+
+
+---
+### Five WSL players we should all know about for 2027
+
+*2026-12-27 08:35*
+
+BBC Sport takes a look at five under-the-radar players in the Women's Super League.
 
 
 ---
@@ -120,7 +128,7 @@ President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures
 ---
 ### More than 20 killed in crush at Cameroon stadium before Tiakola concert
 
-*2026-12-27 15:37*
+*2026-12-27 21:55*
 
 People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.
 
@@ -216,7 +224,7 @@ Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corn
 ---
 ### A rare win - but who rated highest for Man Utd against Nottm Forest?
 
-*2026-12-27 18:24*
+*2026-12-27 21:30*
 
 Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.
 
@@ -227,3 +235,11 @@ Youri Tielemans and Marcus Rashford scored in Manchester United's win against No
 *2026-12-27 16:40*
 
 Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.
+
+
+---
+### 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
+
+*2026-12-27 21:32*
+
+Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?

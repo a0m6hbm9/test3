@@ -2038,6 +2038,10 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 12:58｜Nhan Dan Online*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHL0ScMXwP3tbOJegYslb1lU_ccpjdkWzUEFUxT8KFmoJThA18wE0HdH-tNcPNW5shY28H1Jx1YK7_HPxzvHHROZpmpKnsHfKJ1jVwBmmnL0g%2Fnhung-moc-thoi-gian-sat-suon-voi-thi-sinh-thi-tot-nghiep-thpt-2026.jpg.webp&q=75"></div>
+
+2026年12月26日星期六 12:58
+
 据越南教育与培训部统计，第一批次共有681881名学生办理大学入学手续，涉及24个主要学科门类。其中，选择人数最多的12个学科门类共有594217名新生，占总人数的87.1%。
 
 標籤：入学手续、教育、学科门类、培训、'入学手续、培训'

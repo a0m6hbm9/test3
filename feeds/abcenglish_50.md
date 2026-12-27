@@ -1,3 +1,13 @@
+### Songbird blamed for killing eucalypt trees
+
+*2026-12-27 21:21｜Mikayla McGuirk-Scolaro*
+
+The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.
+
+標籤：Native Species、Plant Diseases
+
+
+---
 ### Landlord shocked to learn of difficult process to evict extra tenants after arrest
 
 *2026-12-27 21:18｜Lottie Twyford*
@@ -235,13 +245,3 @@ Organisers of the popular Victorian music festival have shortened the four-day e
 Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.
 
 標籤：Basketball、Sport
-
-
----
-### Australia stumbles into untimely transition, with NZ poised to profit
-
-*2026-12-27 07:52｜Dean Bilton*
-
-Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.
-
-標籤：Cricket、Sport
