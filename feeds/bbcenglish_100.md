@@ -22,14 +22,6 @@ Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue unt
 
 
 ---
-### Man charged with murdering woman on Christmas Day
-
-*2026-12-27 09:20*
-
-The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
-
-
----
 ### Rail passengers urged not to travel as 'extremely busy' services expected
 
 *2026-12-27 11:17*
@@ -38,11 +30,11 @@ Services are expected to be "exceptionally busy", rail authorities have said.
 
 
 ---
-### Rare The Hobbit book found in charity shop sells for £5,200
+### Man charged with murdering woman on Christmas Day
 
-*2026-12-27 09:59*
+*2026-12-27 09:20*
 
-The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
+The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
 
 
 ---
@@ -54,7 +46,7 @@ Beau Greaves' run to the PDC World Championship third round means she is provisi
 
 
 ---
-### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
+### Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year
 
 *2026-12-26 23:51*
 
@@ -94,35 +86,27 @@ People started pushing at the entrance of the venue, resulting in some falling a
 
 
 ---
+### Beirut flights to resume after street protests stopped air travel
+
+*2026-12-27 09:18*
+
+Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.
+
+
+---
+### Rare The Hobbit book found in charity shop sells for £5,200
+
+*2026-12-27 09:59*
+
+The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
+
+
+---
 ### Watch: Landslide captured on CCTV in Indonesia
 
 *2026-12-26 20:33*
 
 The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
-
-
----
-### The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'
-
-*2026-12-27 07:13*
-
-A first look at what is dominating Sunday's front page headlines.
-
-
----
-### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
-
-*2026-12-27 08:33*
-
-UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
-
-
----
-### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
-
-*2026-12-26 19:03*
-
-The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
 
 
 ---
@@ -227,11 +211,3 @@ The Washington Commanders keep their play-off hopes alive and the Cincinnati Ben
 *2026-12-26 21:16*
 
 Andoni Iraola says referee Darren England made "a lot of mistakes in a row" leading up to Hull's equaliser against Liverpool.
-
-
----
-### Man Utd and Barcelona eye Mateta - Sunday's gossip
-
-*2026-12-26 20:21*
-
-Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.

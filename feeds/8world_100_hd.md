@@ -1,3 +1,39 @@
+### BKE往兀兰关卡一带疑接连发生两起车祸 出境通关或延误
+
+*2026-12-27 19:09｜8world*
+
+摘要：武吉知马快速公路通往兀兰关卡的路段，今天（27日）下午疑接连发生两起车祸。移民与关卡局提醒出境旅客，通关时间可能延长。
+
+当局下午3点55分通报车祸，傍晚5点12分宣布所有车道恢复通行，却在短短27分钟后再次通报同一路段发生车祸，导致四条车道中的一条受阻。
+
+截至晚上7点，通过兀兰关卡前往新山的预计通关时间介于45到65分钟。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwoodlands_checkpoint.jpg%3Fitok%3DadB_XpTL&q=75"></div>
+
+根据Checkpoint.SG的实时交通信息，截至晚上7点，经兀兰关卡前往新山，预计需时45到65分钟。（图：Checkpoint.SG）
+
+武吉知马快速公路（BKE）通往兀兰关卡的路段，今天（27日）下午疑接连发生两起车祸。移民与关卡局提醒，计划通过兀兰关卡离境的旅客，须做好行程延误的准备。
+
+移民与关卡局今天（27日）下午3点55分在Facebook发文说，武吉知马快速公路（BKE）通往兀兰关卡方向、靠近10B出口前的路段发生车祸，四条车道中有一条受阻。
+
+当局随后在傍晚5点12分更新消息，指事故现场已清理完毕，所有车道恢复通行。
+
+不过，时隔短短27分钟，当局又在傍晚5点39分发文通报，指同一路段发生车祸，再次导致四条车道中的一条受阻。
+
+当局提醒驾车人士留意移民与关卡局Facebook专页，掌握最新交通情况。
+
+根据手机应用程序Checkpoint.SG的实时交通信息，截至晚上7点，经兀兰关卡前往新山，预计需时45到65分钟。
+
+《8视界新闻网》也已向警方和民防部队询问事故详情。
+
+標籤：BKE、武吉知马快速公路、兀兰关卡、Woodlands Checkpoint
+
+
+---
 ### 幕后支援性质零工年底受欢迎 仓储类岗位班次年比增加一倍
 
 *2026-12-27 18:48｜8world*
@@ -150,7 +186,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fhougang_lorry_accident.png%3Fitok%3DORyViT2T&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/accident_lorry.png?w=1200&ssl=1&quality=75"></div>
 
 一辆冷藏货车今天（27日）清晨在后港3道疑似打滑，冲上人行道并撞倒一段铁丝网围栏。
 
@@ -451,58 +487,6 @@ Wholesome Harvest Pte Ltd答复《8视界新闻网》询问时证实，公司并
 尽管回国的行程一再耽搁，经历了惊险车程的林依婷仍庆幸自己平安无事，也希望其他受困旅客都能早日脱困，平安踏上归途。
 
 標籤：日本、Japan、北海道、Hokkaido、强暴雪、snow storm、新千岁机场、new chitose airport、乘客滞留、stranded
-
-
----
-### 梁杰财家属飞抵广州 将赴广东恩平安放牌位
-
-*2026-12-27 16:29｜8world*
-
-摘要：纽约地铁遇袭身亡的华裔厨师梁杰财，其7名家属27日凌晨抵达广州。
-
-家属将前往广东恩平，把梁杰财牌位带回家乡，并亲自告知其75岁母亲噩耗。
-
-家属计划成立“我们都是梁杰财基金会”，推动司法改革、公共安全及反亚裔仇恨工作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712jacky.jpeg%3Fitok%3D2xwLgrTI&q=75"></div>
-
-梁杰财的家属已于星期天（27日）凌晨飞抵中国广州，他们将前往广东恩平，把梁杰财的牌位带回家乡。（图：新民周刊）
-
-在美国纽约地铁遇袭身亡的华裔厨师梁杰财，其家属一行七人今天（27日）凌晨抵达中国广州。他们将前往广东恩平，把梁杰财的牌位带回家乡，并亲自向他75岁的母亲告知儿子离世的消息。 综合中国《新民周刊》和《上游新闻》报道，梁杰财家属乘搭的航班从纽约出发，于今天凌晨3点50分抵达广州白云机场。 梁杰财的表弟吴继明与其他家属随后出现在机场出口处，一行人均戴着口罩，低调离开机场。 家属代表律师莫虎告诉媒体，吴继明将与家人一同前往广东恩平，并亲自向梁杰财的母亲告知儿子不幸离世的消息。
-
-根据家属早前发表的声明，他们计划按照家族传统，将梁杰财的牌位安放在家族祖先的牌位旁。 家属也计划成立名为“我们都是梁杰财基金会“（We Are Jacky Foundation，暂译）的非营利组织，推动刑事及少年司法制度改革、加强公共安全，以及消除针对亚裔的仇恨与暴力。基金会的具体宗旨将在稍后公布。
-
-標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、地铁遇袭、Subway Attack、中国广州、牌位
-
-
----
-### BKE往兀兰关卡一带疑接连发生两起车祸 出境通关或延误
-
-*2026-12-27 19:09｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwoodlands_checkpoint.jpg%3Fitok%3DadB_XpTL&q=75"></div>
-
-根据Checkpoint.SG的实时交通信息，截至晚上7点，经兀兰关卡前往新山，预计需时45到65分钟。（图：Checkpoint.SG）
-
-武吉知马快速公路（BKE）通往兀兰关卡的路段，今天（27日）下午疑接连发生两起车祸。移民与关卡局提醒，计划通过兀兰关卡离境的旅客，须做好行程延误的准备。
-
-移民与关卡局今天（27日）下午3点55分在Facebook发文说，武吉知马快速公路（BKE）通往兀兰关卡方向、靠近10B出口前的路段发生车祸，四条车道中有一条受阻。
-
-当局随后在傍晚5点12分更新消息，指事故现场已清理完毕，所有车道恢复通行。
-
-不过，时隔短短27分钟，当局又在傍晚5点39分发文通报，指同一路段发生车祸，再次导致四条车道中的一条受阻。
-
-当局提醒驾车人士留意移民与关卡局Facebook专页，掌握最新交通情况。
-
-根据手机应用程序Checkpoint.SG的实时交通信息，截至晚上7点，经兀兰关卡前往新山，预计需时45到65分钟。
-
-《8视界新闻网》也已向警方和民防部队询问事故详情。
-
-標籤：BKE、武吉知马快速公路、兀兰关卡、Woodlands Checkpoint
 
 
 ---
@@ -1433,6 +1417,32 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 澳洲的热带气旋季从每年11月持续到隔年4月，期间平均会出现十个热带气旋。不过，由于受到厄尔尼诺现象影响，预计本季形成的热带气旋数量将低于平均水平。
 
 標籤：热带气旋、水患、强风暴雨、tropical cyclone
+
+
+---
+### 梁杰财家属飞抵广州 将赴广东恩平安放牌位
+
+*2026-12-27 16:29｜8world*
+
+摘要：纽约地铁遇袭身亡的华裔厨师梁杰财，其7名家属27日凌晨抵达广州。
+
+家属将前往广东恩平，把梁杰财牌位带回家乡，并亲自告知其75岁母亲噩耗。
+
+家属计划成立“我们都是梁杰财基金会”，推动司法改革、公共安全及反亚裔仇恨工作。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712jacky.jpeg%3Fitok%3D2xwLgrTI&q=75"></div>
+
+梁杰财的家属已于星期天（27日）凌晨飞抵中国广州，他们将前往广东恩平，把梁杰财的牌位带回家乡。（图：新民周刊）
+
+在美国纽约地铁遇袭身亡的华裔厨师梁杰财，其家属一行七人今天（27日）凌晨抵达中国广州。他们将前往广东恩平，把梁杰财的牌位带回家乡，并亲自向他75岁的母亲告知儿子离世的消息。 综合中国《新民周刊》和《上游新闻》报道，梁杰财家属乘搭的航班从纽约出发，于今天凌晨3点50分抵达广州白云机场。 梁杰财的表弟吴继明与其他家属随后出现在机场出口处，一行人均戴着口罩，低调离开机场。 家属代表律师莫虎告诉媒体，吴继明将与家人一同前往广东恩平，并亲自向梁杰财的母亲告知儿子不幸离世的消息。
+
+根据家属早前发表的声明，他们计划按照家族传统，将梁杰财的牌位安放在家族祖先的牌位旁。 家属也计划成立名为“我们都是梁杰财基金会“（We Are Jacky Foundation，暂译）的非营利组织，推动刑事及少年司法制度改革、加强公共安全，以及消除针对亚裔的仇恨与暴力。基金会的具体宗旨将在稍后公布。
+
+標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、地铁遇袭、Subway Attack、中国广州、牌位
 
 
 ---
@@ -2420,9 +2430,13 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png%3Fitok%3DwZTWbNGY&q=75"></div>
 
 （综合讯）中国歌手华晨宇近日不慎摔断一根肋骨，医生建议休养约3个月。尽管受伤，他昨晚（26日）仍登上赣州音乐节舞台，亲曝身体状况。
 
@@ -2582,6 +2596,8 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2619,6 +2635,8 @@ Paul Ooi分享，自己2003年48岁遭裁员后与妻子创业，在顾客多年
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -2692,6 +2710,8 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 
 材料：鸡蛋/2个隔夜白饭/1碗（约300g）食用油/适量蒜末/1茶匙虾仁、午餐肉（切块）/各50g盐/半茶匙白胡椒粉/少许生抽/半茶匙葱花/少许做法：1. 将1个鸡蛋打散，倒入隔夜白饭中，充分拌匀，让每粒米饭均匀裹上一层薄薄的蛋液。2. 将锅烧热，加入少许油，将另一个鸡蛋炒至蓬松、约七成熟，盛出备用。3. 锅中加入适量食用油，放入蒜末爆香，再加入虾仁和午餐肉块，炒至熟透并散发香气。4. 倒入黄金蛋液米饭，转中大火，不断用锅铲推、压、翻炒，将米饭炒散。炒至饭粒松散、蛋香浓郁，颜色呈现漂亮的金黄色。5. 加入盐、白胡椒粉及少许生抽，翻炒均匀，再放入之前炒好的鸡蛋。6. 撒上葱花，快速翻炒几下，即可出锅。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2723,6 +2743,8 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_jk-zone_andy-lau-and-jj-lin-are-relatives.jpeg%3Fitok%3DeEQxltX-&q=75"></div>
 
@@ -2759,6 +2781,8 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
@@ -2799,6 +2823,8 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
@@ -2868,6 +2894,8 @@ Hilary Swank于2023年、48岁时首次成为母亲，诞下一对龙凤胎。�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2906,6 +2934,8 @@ Hilary Swank于2023年、48岁时首次成为母亲，诞下一对龙凤胎。�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2941,6 +2971,8 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2983,6 +3015,8 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3031,6 +3065,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3100,6 +3136,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -3127,6 +3165,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 *2026-12-24 13:56｜vibes by 8world*
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
@@ -3184,6 +3224,8 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
@@ -3232,6 +3274,8 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
@@ -3270,6 +3314,8 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
@@ -3306,6 +3352,8 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
@@ -3334,6 +3382,8 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -3359,6 +3409,8 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3411,6 +3463,8 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_01.jpg%3Fitok%3D8lpSPZW2&q=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
 
@@ -3466,6 +3520,8 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_career-bts_01.png%3Fitok%3D2vdqUubN&q=75"></div>
 
 （图：taemellhv@IG、翻拍The Kallang视频）
@@ -3507,6 +3563,8 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 

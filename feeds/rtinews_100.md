@@ -1,10 +1,58 @@
+### 布拉格鐘樓辦特展 揭開共產秘密警察監視西方外交官
+
+*2026-12-27 19:35｜許嘉芫*
+
+[Rti央廣新聞] 布拉格聖尼古拉鐘樓近期推出特展，開放19世紀鐘樓管理員居住的公寓，以及在捷克斯洛伐克共產時期，秘密...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261227000098.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>布拉格聖尼古拉鐘樓近期推出特展，開放19世紀鐘樓管理員居住的公寓，以及在捷克斯洛伐克共產時期，秘密警察利用鐘樓監控小城區西方外交人員的監視室。</em></p>
+
+布拉格聖尼古拉鐘樓近期推出特展，開放19世紀鐘樓管理員居住的公寓，以及在捷克斯洛伐克共產時期，秘密警察利用鐘樓監控小城區西方外交人員的監視室。記者實地走訪，一探這段不為人知的歷史。
+
+布拉格小城區的聖尼古拉鐘樓位於聖尼古拉教堂（St Nicholas Church）旁，由著名巴洛克建築師迪恩岑霍夫（Kilián Ignác Dientzenhofer）設計，是小城區最具代表性的地標之一。
+
+展覽指出，直到1891年以前，駐守聖尼古拉鐘樓的守望員都會留意城市的狀況，一旦發生火災，便立即發出警報。
+
+根據布拉格國際廣播電台（Radio Prague International）的引述，策展人馬尼亞克（ Vratislav Maňák ）說：「這裡保留原始的室內格局。遊客可以看到鐘樓管理員的原始住所，也就是夜間守望員或敲鐘人居住的地方。他們的工作包括敲響鐘聲、替時鐘上發條，以及執行其他職務。鐘樓最主要的用途，就是在發生火災等危險時向城市發出警報。」
+
+布拉格小城區的聖尼古拉鐘樓位於聖尼古拉教堂（St Nicholas）旁，是小城區最具代表性的地標之一。 （圖：中央社）
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000100.jpg?w=800&ssl=1&quality=75"></div>
+
+布拉格聖尼古拉鐘樓特展指出，1891年前，駐守聖尼古拉鐘樓的守望員都會留意城市的狀況，一旦發生火災，便立即發出警報。圖為鐘樓管理員的原始住所。（圖：中央社）
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000097.jpg?w=800&ssl=1&quality=75"></div>
+
+然而，在共產政權統治時期，這座鐘樓卻被賦予截然不同的用途，秘密警察利用它監視西方外交官。1959年，捷克斯洛伐克共產當局驅逐塔樓最後一批住戶，4年後便以「消防安全」為藉口，在此設立國家安全警察（StB）觀察哨，讓祕密警察暗中監控小城區動態。
+
+StB是捷克共產政權令人聞風喪膽的機構，如同蘇聯KGB或東德史塔西（Stasi），長期透過捏造審判、綁架與暗殺迫害異議人士與民眾。1964年，這座鐘樓正式納入監控系統，成為代號「Kajka」的「支援據點」。
+
+由於布拉格城堡下方聚集多座大使館，國家安全警察得以居高臨下，同時監視西方外交官與當地居民的往來。在1970至1980年代，針對使館區的監視網絡不斷擴張且極為綿密。光是1974年，StB便監控超過200名對象、執行超過5000次跟監行動，並在監視器死角安插線人與觀察員，讓整座城市無處不在嚴密監控之下。
+
+馬尼亞克解釋道：「國家安全警察在小城區各地設置大量監視據點，用來監控西方外交官，因此很難找到足夠的人手來駐守。於是，秘密警察也招募退休人員加入，而這種做法被人們戲稱為『老頭子機器』。」
+
+這間監視室的部分設施至今仍保留著原本的樣貌，牆上甚至還貼著當年的報紙剪報，內容涉及足球與冰上曲棍球賽事。
+
+在安置16世紀聖尼古拉鐘的區域，則設有一個專門介紹「記憶之鐘」（Bells of Memory）計畫的展區，旨在紀念那些曾挺身對抗極權政權的人士。展區還設有互動設施，讓遊客聆聽鐘聲，並認識部分歷史人物。
+
+布拉格聖尼古拉鐘設有一個專門介紹「記憶之鐘」 （Bells of Memory）計畫的展區，旨在紀念曾挺身對抗極權政權的人士。展區內還設有互動設施，讓遊客聆聽鐘聲，並認識部分歷史人物。（圖：中央社）
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000099.jpg?w=800&ssl=1&quality=75"></div>
+
+布拉格城市旅遊局發言人揚德羅娃（Klára Janderová）表示：「每個月的特定日子，我們都會敲響這口鐘，紀念那些反抗極權政權的重要歷史人物。通常每個月會紀念三至四位人士。」
+
+聖尼古拉鐘樓每年吸引約5萬名捷克本地及外國遊客前來參觀。鐘樓的觀景平台距離地面65公尺，遊客必須攀登215階樓梯才能抵達。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 天氣預報／跨年夜天氣穩定低溫17度 元旦再迎冷氣團
 
 *2026-12-27 19:23｜陳怡君*
 
 [Rti央廣新聞] 中央氣象署表示，明天(28日)清晨高雄以北局部地區仍要留意攝氏10度以下低溫，白天起逐漸回溫；跨年夜各...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2ed4ba49-ce90-4001-880f-6999c61c44ea.jpg&q=75"></div><p align="center"><em>氣象署發布低溫特報，27日晚間至明晨受到強烈大陸冷氣團影響，各地天氣寒冷。圖為民眾穿外套、戴圍巾加強保暖。 資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2ed4ba49-ce90-4001-880f-6999c61c44ea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>氣象署發布低溫特報，27日晚間至明晨受到強烈大陸冷氣團影響，各地天氣寒冷。圖為民眾穿外套、戴圍巾加強保暖。 資料照。</em></p>
 
 中央 氣象署表示，明天(28日)清晨高雄以北局部地區仍要留意攝氏10度以下低溫，白天起逐漸回溫；跨年夜各地低溫約17至19度，天氣大致穩定；下一波冷氣團預計明年元旦南下，中部以北低溫下探11度。 氣象署發布低溫特報，今天(27日)晚間至明晨受到強烈大陸冷氣團影響，各地天氣寒冷，台中以北、宜蘭、花蓮地區及金門為橙色燈號，防持續10度左右或以下氣溫，高雄以北局部地區為黃色燈號，注意10度左右或以下氣溫發生。 氣象署預報員張承傳表示，明天受冷氣團及輻射冷卻影響，清晨依舊寒冷，白天起冷氣團減弱，氣溫明顯回升，北部、東半部高溫約18至20度，中南部約21至23度，要留意日夜溫差；明天各地多雲到晴，僅花東、恆春半島有零星短暫雨。 張承傳表示，明晚起水氣漸增，29日水氣偏多，北部、東半部、恆春半島有局部短暫雨，其他地區也有零星降雨；30、31日水氣略減，僅東半部、恆春半島有局部短暫雨，北部降雨轉為零星，中南部為多雲。 張承傳指出，29日至31日氣溫逐漸回升，各地低溫約17至20度；高溫部分，北部及東半部約24至25度，中南部約27至28度。預估31日跨年夜的天氣情況，由於冷空氣尚未南下，氣溫不會太低，北部、東北部低溫約17度，中南部約18、19度，降雨主要分布在東半部及恆春半島，北部較為零星，整體天氣尚稱穩定。 張承傳表示，明年元旦大陸冷氣團南下，白天起各地氣溫逐漸下降，並持續影響至明年1月3日；這波冷氣團最冷的時間點預估是1月3日清晨，中部以北、東北部低溫約11至13度，高溫約14、15度。 張承傳提到，明年元旦水氣較多，北部、東半部、恆春半島有局部短暫雨，中部山區有零星降雨；明年1月2、3日水氣略減，東半部、恆春半島仍有局部短暫雨，中部以北山區有零星降雨，北部平地與中南部轉為多雲到晴。 張承傳提醒，29日至31日夜晚清晨中部以北及金門、馬祖易有局部低雲或霧，影響能見度。若水氣及溫度能配合，明年1月2、3日中部以北3000公尺以上高山有機會飄雪。
 
@@ -20,7 +68,7 @@
 
 2026-12-27 19:04(12-27 19:05更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F41153067-3eea-4d0d-a76a-8e84e78a8527.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/41153067-3eea-4d0d-a76a-8e84e78a8527.jpg?w=800&ssl=1&quality=75"></div>
 
 中國大連海事局發布航行警告，27日下午4時至2027年1月10日下午4時，渤海海峽黃海北部部分海域執行軍事任務，禁止駛入。
 
@@ -42,7 +90,7 @@
 
 [Rti央廣新聞] 中國今天(27日)表示，已結束兩項針對美國貿易壁壘的調查，但並未透露調查結果。正值美中兩大強權數日前...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6f438810-9227-4e70-bb90-6e387b7bcc33.jpg&q=75"></div><p align="center"><em>中國27日宣布結束兩項針對美國貿易壁壘的調查，但未公布結果，美中數日前才延長貿易休戰協議，北京後續動向備受關注。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6f438810-9227-4e70-bb90-6e387b7bcc33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國27日宣布結束兩項針對美國貿易壁壘的調查，但未公布結果，美中數日前才延長貿易休戰協議，北京後續動向備受關注。</em></p>
 
 中國今天(27日)表示，已結束兩項針對美國貿易壁壘的調查，但並未透露調查結果。正值美中兩大強權數日前剛延長貿易休戰協議，此舉使得北京的下一步動向仍充滿變數。
 
@@ -57,60 +105,6 @@
 北京9月27日將調查期限延長3個月，至12月27日止。
 
 儘管雙方處於貿易休戰狀態，但摩擦升級的威脅依然存在，因為中國正在研擬報復措施，以回應美國一項旨在限制其取得新建人工智慧(AI)晶片的新法案。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 德國駐捷克使館曾收留數千名東德難民 打開通往西方之路
-
-*2026-12-27 18:30｜許嘉芫*
-
-[Rti央廣新聞] 德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261227000086.jpg&q=75"></div><p align="center"><em>德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批尋求庇護的東德民眾，一度形同難民營。這座大使館最終為他們打開通往西方的自由之門，成為國際媒體焦點，也為柏林圍牆倒塌與中東歐共產政權瓦解揭開序幕。</em></p>
-
-德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批尋求庇護的東德民眾，一度形同難民營。使館最終為他們打開通往西方的自由之門，成為國際媒體焦點，也為柏林圍牆倒塌與中東歐共產政權瓦解揭開序幕。
-
-位於捷克首都布拉格小城區（Malá Strana）的洛布科維茨宮（Lobkowicz Palace）為德國駐捷克大使館，在近代歐洲外交史上佔有舉足輕重的地位。近期大使館難得開放，中央社記者受邀前往參觀。
-
-洛布科維茨宮的歷史可追溯至18世紀初，這座宮殿長期作為波希米亞貴族洛布科維茨家族的府邸，建築外觀宏偉，內部保有精美壁畫與洛可可風裝飾。1973年，西德與當時的捷克斯洛伐克簽署條約正式建交；經籌備與修繕，這座宮殿自1974年起正式作為西德大使館。
-
-洛布科維茨宮（Lobkowicz Palace）的歷史可追溯至18世紀初，這座宮殿長期作為波希米亞貴族洛布科維茨家族的府邸，建築外觀宏偉，內部保有精美壁畫與洛可可風裝飾。如今為德國駐捷克大使館。（圖：中央社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261227000085.jpg&q=75"></div>
-
-這座大使館最廣為人知的歷史，莫過於1989年收留許多東德難民，並為他們打開通往西方的自由之門。
-
-當時，數千名東德人民為了逃離共產政權，湧入這座西德駐布拉格大使館。由於人數不斷增加，大使館花園逐漸變成臨時難民營，許多人已在園區內停留數週，生活環境惡劣。附近街道則散落著難民遺棄的東德汽車Trabant與Wartburg。
-
-根據布拉格國際廣播電台（Radio Prague International）引述，曾親身經歷這段歷史、當時年僅10歲的阿爾特海德（David Altheide）回憶：「那真是令人難以置信。我們抵達後，往大使館的花園裡一看，眼前的景象讓我想起西部電影裡的牛仔與印第安人。花園裡到處都是大型帳篷，煙霧瀰漫，許多衣衫不整、看起來十分狼狽的人從帳篷裡走出來。」
-
-捷克歷史學家普雷坎（Vilém Prečan）指出，當時由德國紅十字會負責照顧難民，現場不僅生活條件艱困，也面臨傳染病風險，對難民的身心都是極大考驗。
-
-隨著捷克斯洛伐克、東德與西德政府對難民危機日益憂心，西德外交部長根舍（Hans-Dietrich Genscher）在9月30日當天進行最後協商，隨後登上大使館的陽台宣布：「我們來到這裡，是要通知各位，今天你們將獲准離境前往……」
-
-根舍話音未落，現場便響起震耳欲聾的歡呼聲。這句因群眾歡呼而未能說完的話，成為德國歷史上最著名的演說片段之一。根舍日後回憶，這是他一生中最令人動容的時刻之一。這場改變數以萬計東德人民命運的歷史性宣告，不僅成為冷戰末期鐵幕崩解的重要象徵，也為柏林圍牆倒塌與中東歐共產政權瓦解揭開序幕。
-
-1989年，時任西德外交部長根舍（Hans-Dietrich Genscher）登上德國駐捷克大使館的陽台宣布：「我們來到這裡，是要通知各位，今天你們將獲准離境前往……」話音未落，現場便響起震耳欲聾的歡呼聲，成為德國歷史上最著名的演說片段之一。（圖：中央社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261227000084.jpg&q=50"></div>
-
-不過，難民隨後得知，前往西德的列車必須經過東德領土，一度再度引發不安。普雷坎回憶，根舍花費不少心力安撫難民，說服他們不必擔心。
-
-當晚，約6000名東德難民開始搭乘巴士前往布拉格利本區（Libeň）火車站，再轉乘列車經東德前往西德。消息迅速傳開，10月初又有大批東德人湧入大使館，更多列車載運難民西行。整個過程持續發展，最終約有8萬名東德人民經由捷克斯洛伐克移居西德。
-
-這場難民潮並非孤立事件。1989年5月，匈牙利當局決定拆除與奧地利接壤邊境的鐵絲網，讓東德人民有機會經由匈牙利前往西方，進一步加速東德社會與政治危機。當時蘇聯推動「公開性」及「改革重建」政策，東歐共產體制已逐漸鬆動，各國人民對政治改革及自由的期待日益高漲。
-
-普雷坎指出，東德人民大規模出走產生骨牌效應。
-
-隨著東德政權失去穩定，捷克斯洛伐克共產黨也逐漸失去重要盟友，最終在1989年11月的絲絨革命（Velvet Revolution）中被迫下台。而1989年11月9日，柏林圍牆已經倒塌，東德人民終於能自由前往想去的地方。
-
-如今，德國駐捷克大使館花園內，矗立著捷克前衛藝術家切爾尼（David Černý）創作的四腳東德汽車Trabant雕塑，紀念當年透過大使館尋求自由的東德人民。
-
-德國駐捷克大使館花園內，矗立著捷克前衛藝術家切爾尼（David Černý）創作的四腳東德汽車Trabant雕塑，紀念當年透過大使館尋求自由的東德人民。（圖：中央社）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261227000081.jpg&q=70"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -506,7 +500,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 2026-12-26 14:43(12-26 14:46更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6f438810-9227-4e70-bb90-6e387b7bcc33.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6f438810-9227-4e70-bb90-6e387b7bcc33.jpg?w=800&ssl=1&quality=75"></div>
 
 中國今年前11個月實際使用外資人民幣6616.3億元，年減4.6%。(路透社/達志影像)
 
@@ -1960,13 +1954,35 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 
 ---
+### 哀悼巨星辭世 阿諾：世上再無克林伊斯威特
+
+*2026-12-23 11:41｜吳寧康*
+
+[Rti央廣新聞] 好萊塢巨星克林伊斯威特(Clint Eastwood)22日與世長辭，影星阿諾史瓦辛格(Arnold Schwarzenegger)盛...
+
+2026-12-23 11:41(12-23 11:54更新)
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg&q=75"></div>
+
+美國老牌影星與導演克林伊斯威特(Clint Eastwood)辭世，享耆壽96歲。
+
+好萊塢巨星克林伊斯威特(Clint Eastwood)22日與世長辭，影星阿諾史瓦辛格(Arnold Schwarzenegger)盛讚這位友人的傳奇演藝生涯，並表示自己曾夢想成為「另一個」伊斯威特。
+
+史瓦辛格在社群媒體平台X發文哀悼，他表示「世上再也沒有另一個克林伊斯威特」。
+
+這位動作片巨星也和克林伊斯威特一樣曾涉足政壇。史瓦辛格表示，他在從祖國奧地利移居美國之前，就已經認識並敬佩這位硬派的美國演員。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 國會交接前夕卡關 美參院擋下1.15兆美元國防授權法案
 
 *2026-12-20 18:30｜李昱葳*
 
 [Rti央廣新聞] 美國參議院今天（20日）拒絕推進明年度的國防政策立法。共和黨高層試圖趕在1月3日民主黨接掌國會前通過...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fefbccd8f-6a72-4551-a306-6e9c1172dcdc.jpg&q=75"></div><p align="center"><em>美國參議院20日阻擋明年度國防政策法案推進。圖為夜間的美國國會大廈。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/efbccd8f-6a72-4551-a306-6e9c1172dcdc.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國參議院20日阻擋明年度國防政策法案推進。圖為夜間的美國國會大廈。</em></p>
 
 美國參議院今天（20日）拒絕推進明年度的國防政策立法。共和黨高層試圖趕在1月3日民主黨接掌國會前通過該法案。
 
@@ -1987,28 +2003,6 @@ NDAA除其他條款外，也授權採購從軍機到艦艇等各類軍事裝備�
 透過這項立法，美國總統川普（Donald Trump）試圖大幅提高國防部的預算支出，去年核准的金額接近9000億美元。 而此時美國與伊朗戰事仍持續延燒。美國與以色列於2月下旬聯手對伊朗發動攻擊。
 
 民主黨人對伊朗戰爭所付出的成本與冗長戰期尤為不滿，因為川普當時在未經國會授權下，便下令對伊朗發動攻擊。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 哀悼巨星辭世 阿諾：世上再無克林伊斯威特
-
-*2026-12-23 11:41｜吳寧康*
-
-[Rti央廣新聞] 好萊塢巨星克林伊斯威特(Clint Eastwood)22日與世長辭，影星阿諾史瓦辛格(Arnold Schwarzenegger)盛...
-
-2026-12-23 11:41(12-23 11:54更新)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7fddec5d-55d7-43f2-b181-1c111cfdb532.jpg&q=75"></div>
-
-美國老牌影星與導演克林伊斯威特(Clint Eastwood)辭世，享耆壽96歲。
-
-好萊塢巨星克林伊斯威特(Clint Eastwood)22日與世長辭，影星阿諾史瓦辛格(Arnold Schwarzenegger)盛讚這位友人的傳奇演藝生涯，並表示自己曾夢想成為「另一個」伊斯威特。
-
-史瓦辛格在社群媒體平台X發文哀悼，他表示「世上再也沒有另一個克林伊斯威特」。
-
-這位動作片巨星也和克林伊斯威特一樣曾涉足政壇。史瓦辛格表示，他在從祖國奧地利移居美國之前，就已經認識並敬佩這位硬派的美國演員。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2042,13 +2036,67 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 
 ---
+### 德國駐捷克使館曾收留數千名東德難民 打開通往西方之路
+
+*2026-12-27 18:30｜許嘉芫*
+
+[Rti央廣新聞] 德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261227000086.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批尋求庇護的東德民眾，一度形同難民營。這座大使館最終為他們打開通往西方的自由之門，成為國際媒體焦點，也為柏林圍牆倒塌與中東歐共產政權瓦解揭開序幕。</em></p>
+
+德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批尋求庇護的東德民眾，一度形同難民營。使館最終為他們打開通往西方的自由之門，成為國際媒體焦點，也為柏林圍牆倒塌與中東歐共產政權瓦解揭開序幕。
+
+位於捷克首都布拉格小城區（Malá Strana）的洛布科維茨宮（Lobkowicz Palace）為德國駐捷克大使館，在近代歐洲外交史上佔有舉足輕重的地位。近期大使館難得開放，中央社記者受邀前往參觀。
+
+洛布科維茨宮的歷史可追溯至18世紀初，這座宮殿長期作為波希米亞貴族洛布科維茨家族的府邸，建築外觀宏偉，內部保有精美壁畫與洛可可風裝飾。1973年，西德與當時的捷克斯洛伐克簽署條約正式建交；經籌備與修繕，這座宮殿自1974年起正式作為西德大使館。
+
+洛布科維茨宮（Lobkowicz Palace）的歷史可追溯至18世紀初，這座宮殿長期作為波希米亞貴族洛布科維茨家族的府邸，建築外觀宏偉，內部保有精美壁畫與洛可可風裝飾。如今為德國駐捷克大使館。（圖：中央社）
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000085.jpg?w=800&ssl=1&quality=65"></div>
+
+這座大使館最廣為人知的歷史，莫過於1989年收留許多東德難民，並為他們打開通往西方的自由之門。
+
+當時，數千名東德人民為了逃離共產政權，湧入這座西德駐布拉格大使館。由於人數不斷增加，大使館花園逐漸變成臨時難民營，許多人已在園區內停留數週，生活環境惡劣。附近街道則散落著難民遺棄的東德汽車Trabant與Wartburg。
+
+根據布拉格國際廣播電台（Radio Prague International）引述，曾親身經歷這段歷史、當時年僅10歲的阿爾特海德（David Altheide）回憶：「那真是令人難以置信。我們抵達後，往大使館的花園裡一看，眼前的景象讓我想起西部電影裡的牛仔與印第安人。花園裡到處都是大型帳篷，煙霧瀰漫，許多衣衫不整、看起來十分狼狽的人從帳篷裡走出來。」
+
+捷克歷史學家普雷坎（Vilém Prečan）指出，當時由德國紅十字會負責照顧難民，現場不僅生活條件艱困，也面臨傳染病風險，對難民的身心都是極大考驗。
+
+隨著捷克斯洛伐克、東德與西德政府對難民危機日益憂心，西德外交部長根舍（Hans-Dietrich Genscher）在9月30日當天進行最後協商，隨後登上大使館的陽台宣布：「我們來到這裡，是要通知各位，今天你們將獲准離境前往……」
+
+根舍話音未落，現場便響起震耳欲聾的歡呼聲。這句因群眾歡呼而未能說完的話，成為德國歷史上最著名的演說片段之一。根舍日後回憶，這是他一生中最令人動容的時刻之一。這場改變數以萬計東德人民命運的歷史性宣告，不僅成為冷戰末期鐵幕崩解的重要象徵，也為柏林圍牆倒塌與中東歐共產政權瓦解揭開序幕。
+
+1989年，時任西德外交部長根舍（Hans-Dietrich Genscher）登上德國駐捷克大使館的陽台宣布：「我們來到這裡，是要通知各位，今天你們將獲准離境前往……」話音未落，現場便響起震耳欲聾的歡呼聲，成為德國歷史上最著名的演說片段之一。（圖：中央社）
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000084.jpg?w=800&ssl=1&quality=55"></div>
+
+不過，難民隨後得知，前往西德的列車必須經過東德領土，一度再度引發不安。普雷坎回憶，根舍花費不少心力安撫難民，說服他們不必擔心。
+
+當晚，約6000名東德難民開始搭乘巴士前往布拉格利本區（Libeň）火車站，再轉乘列車經東德前往西德。消息迅速傳開，10月初又有大批東德人湧入大使館，更多列車載運難民西行。整個過程持續發展，最終約有8萬名東德人民經由捷克斯洛伐克移居西德。
+
+這場難民潮並非孤立事件。1989年5月，匈牙利當局決定拆除與奧地利接壤邊境的鐵絲網，讓東德人民有機會經由匈牙利前往西方，進一步加速東德社會與政治危機。當時蘇聯推動「公開性」及「改革重建」政策，東歐共產體制已逐漸鬆動，各國人民對政治改革及自由的期待日益高漲。
+
+普雷坎指出，東德人民大規模出走產生骨牌效應。
+
+隨著東德政權失去穩定，捷克斯洛伐克共產黨也逐漸失去重要盟友，最終在1989年11月的絲絨革命（Velvet Revolution）中被迫下台。而1989年11月9日，柏林圍牆已經倒塌，東德人民終於能自由前往想去的地方。
+
+如今，德國駐捷克大使館花園內，矗立著捷克前衛藝術家切爾尼（David Černý）創作的四腳東德汽車Trabant雕塑，紀念當年透過大使館尋求自由的東德人民。
+
+德國駐捷克大使館花園內，矗立著捷克前衛藝術家切爾尼（David Černý）創作的四腳東德汽車Trabant雕塑，紀念當年透過大使館尋求自由的東德人民。（圖：中央社）
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000081.jpg?w=800&ssl=1&quality=70"></div>
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 巫統主席見過馬來西亞國家元首後 同意續留安華政府
 
 *2026-12-27 18:19｜余思瑩*
 
 [Rti央廣新聞] 馬來西亞具影響力政治聯盟「國民陣線」(Barisan Nasional, BN)領導人暨聯盟主要政黨巫統主席阿末扎希...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb4b34b4c-627a-4011-aabc-a6d6d33a1c1f.jpg&q=75"></div><p align="center"><em>馬來西亞國民陣線領袖、巫統主席阿末扎希(圖)27日表示，與國家元首會面後，同意續留首相安華領導的團結政府。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b4b34b4c-627a-4011-aabc-a6d6d33a1c1f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬來西亞國民陣線領袖、巫統主席阿末扎希(圖)27日表示，與國家元首會面後，同意續留首相安華領導的團結政府。資料照。</em></p>
 
 馬來西亞具影響力政治聯盟「國民陣線」(Barisan Nasional, BN)領導人暨聯盟主要政黨巫統主席阿末扎希(Ahmad Zahid Hamidi)今天(27日)表示，他與國家元首蘇丹伊布拉欣(Ibrahim)會面後，同意繼續留在首相安華(Anwar Ibrahim)的團結政府。
 
@@ -2076,7 +2124,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 華爾街日報分析逾10年中國艦艇活動紀錄指出，中國海軍近年大幅擴張，近6年穿越日本周邊海峽605次，突破...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb57868ee-58bd-4e67-bb56-0f48c34623dd.jpg&q=75"></div><p align="center"><em>分析指出，中國海軍近6年穿越日本周邊海峽605次，逐步突破第一島鏈、延伸至第二島鏈及西太平洋，藉常態化部署蒐集海洋情報、熟悉戰場，強化遠洋作戰能力。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b57868ee-58bd-4e67-bb56-0f48c34623dd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>分析指出，中國海軍近6年穿越日本周邊海峽605次，逐步突破第一島鏈、延伸至第二島鏈及西太平洋，藉常態化部署蒐集海洋情報、熟悉戰場，強化遠洋作戰能力。資料照。</em></p>
 
 華爾街日報分析逾10年中國艦艇活動紀錄指出，中國海軍近年大幅擴張，近6年穿越日本周邊海峽605次，突破第一島鏈，並逐步將活動範圍延伸至第二島鏈及更遼闊的西太平洋，目的不僅是建立遠洋作戰能力，也藉由常態化部署蒐集海洋環境情報、熟悉戰場，降低未來作戰的不確定性。
 
@@ -2120,7 +2168,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 法新社今天(27日)報導，在遭到一名美國官員批評後，馬爾地夫已撤銷了針對耶誕節和新年慶祝活動的禁令。...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbd342cd7-b0ed-42d0-9da4-543972d38419.jpg&q=75"></div><p align="center"><em>馬爾地夫位於印度洋，是頂級的奢華旅遊勝地。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bd342cd7-b0ed-42d0-9da4-543972d38419.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>馬爾地夫位於印度洋，是頂級的奢華旅遊勝地。資料照。</em></p>
 
 法新社今天(27日)報導，在遭到一名美國官員批評後，馬爾地夫已撤銷了針對耶誕節和新年慶祝活動的禁令。
 
@@ -2156,7 +2204,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 以色列前總理尼坦雅胡下台，由艾森科特接任，以埃關係似有新契機。然埃及政治學者指出，艾森科特與尼坦...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdd39eafc-1894-4047-a268-7f6dcf3bc6f7.jpg&q=75"></div><p align="center"><em>以色列政權更替，外界關注以埃關係能否改善；埃及學者指出，新總理艾森科特(右)雖與尼坦雅胡(左)作風不同，但對加薩問題的基本立場並未改變。合成圖。(AFP/RT/達志影像)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dd39eafc-1894-4047-a268-7f6dcf3bc6f7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列政權更替，外界關注以埃關係能否改善；埃及學者指出，新總理艾森科特(右)雖與尼坦雅胡(左)作風不同，但對加薩問題的基本立場並未改變。合成圖。(AFP/RT/達志影像)</em></p>
 
 以色列前總理尼坦雅胡下台，由艾森科特接任，以埃關係似有新契機。然埃及政治學者指出，艾森科特與尼坦雅胡的差異主要在政治風格與溝通方式，對於加薩問題的基本立場未有實質改變。埃及將對新政府抱持審慎態度。
 
@@ -2192,7 +2240,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 主辦單位表示，南韓超過2,000名國中與高中生，今天(27日)不畏嚴寒，在首爾舉行示威遊行，抗議針對大...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5c3b9887-17e2-4daf-b201-1886c3f6ba98.jpg&q=75"></div><p align="center"><em>大學生們23日在首爾舉行示威遊行，抗議針對大法院院長曹喜大的彈劾案。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5c3b9887-17e2-4daf-b201-1886c3f6ba98.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大學生們23日在首爾舉行示威遊行，抗議針對大法院院長曹喜大的彈劾案。資料照。</em></p>
 
 主辦單位表示，南韓超過2,000名國中與高中生，今天(27日)不畏嚴寒，在首爾舉行示威遊行，抗議針對大法院院長曹喜大(Jo Hee-de)的彈劾案。繼近期南韓大學校園內一連串的抗議活動後，此次由中學生發起的示威行動相當罕見。
 
@@ -2226,7 +2274,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 伊朗支持的武裝組織真主黨(Hezbollah)今天(27日)表示，以色列軍方在貝魯特(Beirut)以南擊斃該組織參...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb087b052-a7b1-481f-a152-c477994a099d.jpg&q=75"></div><p align="center"><em>真主黨支持者26日抗議黎巴嫩政府打壓，封鎖通往首都貝魯特機場的主要道路。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b087b052-a7b1-481f-a152-c477994a099d.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>真主黨支持者26日抗議黎巴嫩政府打壓，封鎖通往首都貝魯特機場的主要道路。</em></p>
 
 伊朗支持的武裝組織真主黨(Hezbollah)今天(27日)表示，以色列軍方在貝魯特(Beirut)以南擊斃該組織參謀長。這是以色列新政府上台後，首度發動這類針對真主黨高層的攻擊。
 
@@ -2276,7 +2324,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 日本計劃在2027年度編列298億4000萬日圓（約新台幣59.7億元）當作政府宣傳相關經費，是2026年度的3.5倍...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261224000178.jpg&q=75"></div><p align="center"><em>日本計劃在2027年度編列298億4000萬日圓當作政府宣傳相關經費，其中主要負責首相官邸宣傳的預算則大幅提高至60億8000萬日圓。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261224000178.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本計劃在2027年度編列298億4000萬日圓當作政府宣傳相關經費，其中主要負責首相官邸宣傳的預算則大幅提高至60億8000萬日圓。示意圖。</em></p>
 
 日本計劃在2027年度編列298億4000萬日圓（約新台幣59.7億元）當作政府宣傳相關經費，是2026年度的3.5倍左右，其中主要負責首相官邸宣傳的預算則大幅提高至60億8000萬日圓。
 
@@ -2308,7 +2356,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 瑞士私人銀行Syz集團列出2027年金融市場可能面臨的10大意外情境，強調這些並非預測，而是市場未曾預期...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F867d839c-5abc-400d-acfd-06ddd77db9f5.jpg&q=75"></div><p align="center"><em>瑞士私人銀行Syz集團列出2027年金融市場可能面臨的10大意外情境。(RT/達志影像)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/867d839c-5abc-400d-acfd-06ddd77db9f5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞士私人銀行Syz集團列出2027年金融市場可能面臨的10大意外情境。(RT/達志影像)</em></p>
 
 瑞士私人銀行Syz集團列出2027年金融市場可能面臨的10大意外情境，強調這些並非預測，而是市場未曾預期、卻可能發生的事件，內容包括駭客利用人工智慧（AI）攻擊某間央行的支付系統、減重藥衝擊食品業等。
 
@@ -2362,7 +2410,7 @@ Syz集團表示，這項發生機率中等的情境，將促使一家歐洲大�
 
 [Rti央廣新聞] 香港「南華早報」報導，分析師指出，美中領袖之間已形成「政治上相互利用，卻缺乏具體戰略互信」的局面...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdb39ab06-c559-4962-b79a-3f61dfeb3f08.jpg&q=75"></div><p align="center"><em>華府智庫中美研究中心資深研究員表示，現在美中兩國高層看起來很穩定，其實是頭重腳輕。美中關係示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/db39ab06-c559-4962-b79a-3f61dfeb3f08.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>華府智庫中美研究中心資深研究員表示，現在美中兩國高層看起來很穩定，其實是頭重腳輕。美中關係示意圖。</em></p>
 
 香港「南華早報」報導，分析師指出，美中領袖之間已形成「政治上相互利用，卻缺乏具體戰略互信」的局面。
 
@@ -2406,7 +2454,7 @@ Syz集團表示，這項發生機率中等的情境，將促使一家歐洲大�
 
 [Rti央廣新聞] 台泰時報今天（27日）報導，泰國面臨人口高齡化及出生率下降，零售業者開始調整經營策略，透過親子休閒...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F94f613cc-5e50-405d-8fba-fa67632e1afe.jpg&q=75"></div><p align="center"><em>泰國中央開發公司觀察指出，目前泰國2至13歲兒童的家庭消費模式逐漸改變，家長更加重視子女的學習環境、休閒體驗及多元能力培養。示意圖。(Yuri Shirota/Unsplash圖庫)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/94f613cc-5e50-405d-8fba-fa67632e1afe.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泰國中央開發公司觀察指出，目前泰國2至13歲兒童的家庭消費模式逐漸改變，家長更加重視子女的學習環境、休閒體驗及多元能力培養。示意圖。(Yuri Shirota/Unsplash圖庫)</em></p>
 
 台泰時報今天（27日）報導，泰國面臨人口高齡化及出生率下降，零售業者開始調整經營策略，透過親子休閒、兒童教育及體驗式消費拓展家庭客群。泰國中央開發公司（Central Pattana，CPN）指出，儘管兒童人口受到少子化影響，但家長投入個別子女的教育及休閒支出增加，使阿爾法世代（Generation Alpha）成為零售產業關注的新興消費族群。
 
@@ -2430,7 +2478,7 @@ Syz集團表示，這項發生機率中等的情境，將促使一家歐洲大�
 
 [Rti央廣新聞] 台泰時報報導，人工智慧（AI）逐步改變泰國就業市場及企業人才招募模式。國際人力資源顧問公司羅伯特華...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd3af25c5-1718-42bc-9e6e-23b39e75d7c4.jpg&q=75"></div><p align="center"><em>一份調查指出，80%的泰國求職者已使用AI工具協助尋找工作。示意圖。(Pixabay圖庫)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d3af25c5-1718-42bc-9e6e-23b39e75d7c4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一份調查指出，80%的泰國求職者已使用AI工具協助尋找工作。示意圖。(Pixabay圖庫)</em></p>
 
 台泰時報報導，人工智慧（AI）逐步改變泰國就業市場及企業人才招募模式。國際人力資源顧問公司羅伯特華特斯（Robert Walters）泰國分公司公布《2027年薪資調查》指出，80%的泰國求職者已運用AI輔助求職，企業也陸續導入AI工具進行履歷篩選及面試，以提高招募效率。不過，70%的受訪員工仍較信任由真人進行的面試與評估。
 
@@ -2456,7 +2504,7 @@ Syz集團表示，這項發生機率中等的情境，將促使一家歐洲大�
 
 [Rti央廣新聞] 美國國會日前通過嚴格的晶片出口管制包裹法案，對美中關係的影響受到各界關注。學者分析，除晶片管制法...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9b78975e-a3d5-4a3b-b07c-6e855bea699c.jpg&q=75"></div><p align="center"><em>美國國會通過嚴格的晶片出口管制包裹法案，各界關注對美中關係的影響。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9b78975e-a3d5-4a3b-b07c-6e855bea699c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國國會通過嚴格的晶片出口管制包裹法案，各界關注對美中關係的影響。示意圖。</em></p>
 
 美國國會日前通過嚴格的晶片出口管制包裹法案，對美中關係的影響受到各界關注。學者分析，除晶片管制法案外，民主黨掌控美國國會，加上2028年美國總統大選初選階段可能釋放的對中鷹派聲浪，且中共將同時舉行21大，明年美中關係不確定性將增加，且達成綜合性協議的難度將明顯上升。
 
@@ -2478,7 +2526,7 @@ Syz集團表示，這項發生機率中等的情境，將促使一家歐洲大�
 
 [Rti央廣新聞] 韓國國會通過憲政史上首例大法院（最高法院）院長彈劾案，引發各界反彈，昨（26日）夜至今天（27日）凌...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261224000001.jpg&q=75"></div><p align="center"><em>韓國國會通過憲政史上首例大法院院長彈劾案，引發反彈。來自各地的大學生23日走上街頭，手舉標語高喊「反對因不服判決、出於政治報復而提出的彈劾，譴責破壞憲政秩序的執政勢力」。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261224000001.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韓國國會通過憲政史上首例大法院院長彈劾案，引發反彈。來自各地的大學生23日走上街頭，手舉標語高喊「反對因不服判決、出於政治報復而提出的彈劾，譴責破壞憲政秩序的執政勢力」。</em></p>
 
 韓國國會通過憲政史上首例大法院（最高法院）院長彈劾案，引發各界反彈，昨（26日）夜至今天（27日）凌晨，韓國各地多所大學通過譴責彈劾的決議案，列為學生正式立場的大學累計增至22所。
 
@@ -2504,7 +2552,7 @@ Syz集團表示，這項發生機率中等的情境，將促使一家歐洲大�
 
 2026-12-27 12:02(12-27 12:02更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F7b6f5cf7-0080-40a2-9601-322d1e23c7d3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7b6f5cf7-0080-40a2-9601-322d1e23c7d3.jpg?w=800&ssl=1&quality=75"></div>
 
 日本北海道岩內町共6棟住宅27日清晨發生火災。
 
@@ -2737,37 +2785,5 @@ BBC認為，川普總統任期即將進入最後兩年，此時對古巴採取�
 具有週期性的聖嬰氣候現象會升高太平洋水溫，並打亂全球各地的降雨型態。這次的聖嬰現象在中美洲造成嚴重乾旱，並在安地斯山脈國家帶來豪雨與洪災。
 
 今年的聖嬰現象特別強大，預料強烈階段將會持續至明年2月。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 美國協助多明尼加扣押運油船　阻止燃料運往古巴
-
-*2026-12-27 10:11｜宋皖媛*
-
-[Rti央廣新聞] 多明尼加共和國工業部26日表示，該國已在美國協助下扣押1艘運載燃料、原定駛往古巴的船隻。近期華府正...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2feb801c-0b85-44f7-be00-fe9ce43340d8.jpg&q=75"></div><p align="center"><em>今年1月，美國幾乎阻斷有石油輸入古巴的管道，並持續施壓，企圖切斷哈瓦那(Havana)的燃料供應，迫使古巴政府屈服。美古關係示意圖。(AI生成圖)</em></p>
-
-多明尼加共和國工業部26日表示，該國已在美國協助下扣押1艘運載燃料、原定駛往古巴的船隻。近期華府正對古巴加強施壓。
-
-法新社報導，古巴今年初以來面臨柴油短缺，不僅衝擊國內經濟，還造成長時間停電。
-
-多明尼加工業部表示，當局扣押的貨物包括10個貨櫃，共裝有約26萬5000公升柴油。這次行動是在美國政府機關協助下執行。
-
-今年1月，美國幾乎阻斷有石油輸入古巴的管道，並持續施壓，企圖切斷哈瓦那（Havana）的燃料供應，迫使古巴政府屈服。
-
-工業部指出，遭扣押船隻懸掛葛摩聯邦（Comoros）國旗，事發當時已進入多明尼加海納港（Haina），申報目的地則是古巴。
-
-這次扣押行動前，美國總統川普表示正考慮對古巴採取軍事行動。
-
-華府自2025年8月起在加勒比海維持軍事部署，名義上是為打擊區域毒品走私，這項部署行動也為美軍今年1月逮捕委內瑞拉總統馬杜洛（Nicolas Maduro）創造有利條件。
-
-馬杜洛是古巴總統狄亞士－卡奈（Miguel Diaz-Canel）及多位前任總統的親密盟友，過去也向古巴供應石油。馬杜洛被捕後，華府禁止委國向古巴供油。
-
-美國本月22日開始在古巴東南岸的關達那摩灣（Guantanamo Bay）海軍基地附近舉行軍事演習。
-
-美國海軍「赫舍爾．伍迪．威廉斯號」（USS Hershel "Woody" Williams）近日在距離古巴海岸不到20公里的海域航行。飛航資料則顯示，近20架空中加油機已從美國各地調往佛羅里達州，當地距離古巴僅約145公里。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
