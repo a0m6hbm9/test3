@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-27T03:43:00+00:00</updated>
+  <updated>2026-12-27T06:17:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf</id>
+    <title>Israel kills Hezbollah chief of staff in strike south of Beirut</title>
+    <updated>2026-12-27T06:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p>In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.
+</p>]]></content>
+    <link href="https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf"/>
+    <summary>In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.</summary>
+    <category term="News"/>
+    <published>2026-12-27T06:17:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Texas couple held over child sexual abuse</title>
+    <updated>2026-12-27T05:54:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.</summary>
+    <category term="News"/>
+    <published>2026-12-27T05:54:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf</id>
     <title>Cuba's president vows 'no surrender' as US tensions rise</title>
@@ -207,28 +229,6 @@
     <summary>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.</summary>
     <category term="World"/>
     <published>2026-12-26T07:40:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf</id>
-    <title>Sheikh Hasina plans to return to Bangladesh on December 28</title>
-    <updated>2026-12-26T07:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
-</p>]]></content>
-    <link href="https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.</summary>
-    <category term="News"/>
-    <published>2026-12-26T07:09:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Coal mine blast in Meghalaya kills 8</title>
-    <updated>2026-12-26T04:56:00+00:00</updated>
-    <content type="html"><![CDATA[<p>An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf"/>
-    <summary>An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.</summary>
-    <category term="News"/>
-    <published>2026-12-26T04:56:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf</id>

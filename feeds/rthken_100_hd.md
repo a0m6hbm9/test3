@@ -1,8 +1,20 @@
+### Flu outbreak may last till CNY, says expert
+
+*2026-12-27 13:15*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882981_1_20261227130859.jpg?w=1200&ssl=1&quality=75"></div>
+
+David Hui says the current flu outbreak is lasting longer than usual. Photo: RTHK
+
+Respiratory health expert David Hui on Sunday said the flu outbreak in the city had yet to reach its peak and might last until the Lunar New Year holiday. This came as health authorities said Hong Kong had recorded 33 cases of severe paediatric influenza infections since it entered the influenza season in late June. Speaking after a TV programme, Hui said the city recorded more serious cases among children because the current outbreak is lasting longer. “For four consecutive weeks, the flu positive rate among respiratory tract samples has been on the rise,” he said. “And with other data – such as hospital admissions, outpatient consultations, outbreaks in care homes and schools, sewage surveillance – all of them are rising, so the outbreak has not yet peaked. “The outbreak may continue for several more weeks, and even last until the Lunar New Year holiday.” Hui said the pattern of flu seasons had changed after the Covid-19 pandemic, meaning the winter influenza season may not fall between January and March. He said people should get vaccinated as soon as possible if surveillance indicators for flu go up.
+
+
+---
 ### Observatory logs min temperature of 8.8 degrees
 
 *2026-12-27 12:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882976_1_20261227113946.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Observatory called on the public to stay warm. File photo: RTHK
 
@@ -14,7 +26,7 @@ The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday 
 
 *2026-12-27 12:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882975_1_20261227113520.jpg?w=1200&ssl=1&quality=75"></div>
 
 Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
 
@@ -28,7 +40,7 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 
 Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882974_1_20261227113202.jpg?w=1200&ssl=1&quality=75"></div>
 
 The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
@@ -40,7 +52,7 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 
 *2026-12-27 10:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882972_1_20261227105630.jpg?w=1200&ssl=1&quality=75"></div>
 
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
@@ -52,7 +64,7 @@ Cuban President Miguel Diaz-Canel declared on Saturday that his country would no
 
 *2026-12-27 10:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882969_1_20261227103108.jpg?w=1200&ssl=1&quality=75"></div>
 
 Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
 
@@ -64,7 +76,7 @@ Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after
 
 *2026-12-27 07:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882964_1_20261227075837.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882964_1_20261227075837.jpg?w=1200&ssl=1&quality=75"></div>
 
 Red Cross workers disinfect a hospital, as aid agencies battle an Ebola outbreak involving the Bundibugyo strain in Democratic Republic of Congo. File photo: Reuters
 
@@ -76,7 +88,7 @@ The Ebola epidemic striking the Democratic Republic of the Congo has killed more
 
 *2026-12-27 07:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882962_1_20261227074845.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882962_1_20261227074845.jpg?w=1200&ssl=1&quality=75"></div>
 
 Israeli right-wing supporters protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv
 
@@ -88,7 +100,7 @@ Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli
 
 *2026-12-27 07:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882961_1_20261227073232.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882961_1_20261227073232.jpg?w=1200&ssl=1&quality=75"></div>
 
 Manchester City's Erling Haaland celebrates scoring their first goal. Photo: Reuters
 
@@ -100,7 +112,7 @@ Manchester City beat Newcastle 2-1 to cut Arsenal's Premier League lead to three
 
 *2026-12-26 22:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882943_1_20261226222716.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882943_1_20261226222716.jpg?w=1200&ssl=1&quality=75"></div>
 
 Mahamat Idriss Deby says operations to find the militants were ongoing. File photo: Reuters
 
@@ -112,7 +124,7 @@ The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram mil
 
 *2026-12-26 22:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882942_1_20261226221945.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882942_1_20261226221945.jpg?w=1200&ssl=1&quality=75"></div>
 
 Authorities say the crowd surged and broke through the main gate, triggering the crush. Photo: Reuters
 
@@ -136,7 +148,7 @@ Evening News on TV32 - Dec 26
 
 Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took to the streets on Saturday and som...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882934_1_20261226194327.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882934_1_20261226194327.jpg?w=1200&ssl=1&quality=75"></div>
 
 Security forces guard the Benapole crossing where Sheikh Hasina plans to return on Monday. Photo: Reuters
 
@@ -150,7 +162,7 @@ Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took
 
 Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Christmas ceasefire ended, killing one...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882922_1_20261226172124.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882922_1_20261226172124.jpg?w=1200&ssl=1&quality=75"></div>
 
 A resident walks on a dark street near a cafe powered by a generator during a power blackout in Kyiv after critical civil infrastructure was hit by Russian missile and drone strikes earlier. Photo: Reuters
 
@@ -162,7 +174,7 @@ Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Chr
 
 *2026-12-26 17:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882915_1_20261226163852.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882915_1_20261226163852.jpg?w=1200&ssl=1&quality=75"></div>
 
 New Chitose on Hokkaido is one of the airports inundated with snow. Photo: AFP
 
@@ -174,7 +186,7 @@ Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday,
 
 *2026-12-26 17:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882909_1_20261226170137.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882909_1_20261226170137.jpg?w=1200&ssl=1&quality=75"></div>
 
 The observatory has warned that it will be very cold in the New Territories on Saturday night and Sunday morning. Photo: RTHK
 
@@ -1213,17 +1225,3 @@ Health officials have seized a range of suspected unregistered pharmaceutical pr
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
 A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed. Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)
-
-
----
-### Yemen's Houthis say at least 19 killed in Saudi strike
-
-*2026-12-23 11:11*
-
-Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
-
-Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
-
-Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished minority group's encampment outside Sanaa, blaming Saudi Arabia for the attack and announcing three retaliatory strikes on the kingdom. The Houthis and Riyadh, which supports Yemen's internationally recognised government, have been exchanging near-daily strikes since a four-year truce in Yemen's civil war collapsed in July. "The strike resulted in the deaths of 19 civilians, including 12 children, three women, and an elderly woman," Houthi health ministry spokesman Anees Alasbahi said, adding that 35 people were wounded. Members of the minority group of black Yemenis known as "Muhamasheen" – literally the "Marginalised" – live in dismal conditions in densely populated slums. The site of the alleged attack is a shanty town in the desert where the community lives in makeshift houses of tin, mud and concrete, some of them crumbling and with broken roofs. The Houthis' Almasirah television said dead and injured people were pouring into hospitals in the capital. In response Houthi military spokesperson Yahya Sarea said the group had carried out "three targeted military operations" inside Saudi Arabia. The first "targeted the Uthmaniyah gas facility" in Saudi Arabia's Eastern Province, he said, adding that "the strike was precise and direct... causing a major fire." The second "targeted the Aramco company in Riyadh," while the third "targeted the port of Jizan. The strike... caused significant damage to port facilities," he added. The broadcaster also shared footage of what appeared to be lifeless bodies, many of them children, covered in blood inside a hospital room. It also showed bodies wrapped in blankets and white sheets transported in the back of a truck. The Muhamasheen are among the poorest people in one of the world's most impoverished countries, which has been blighted by more than a decade of war. Black Yemenis have long struggled to survive, confined as they are to low-paying jobs like street sweeping or collecting garbage. Almasirah also reported that another strike in Sanaa killed one person. A journalist shared footage from the city of a building with a blackened impact hole. Since the truce fell apart in July, the Houthis have seized Yemen's entire Red Sea coast and encircled the city of Taiz, causing a humanitarian crisis. They have also launched near-daily strikes on Saudi Arabia, targeting tankers, energy facilities, airports and even Riyadh's landmark skyscrapers. In response, the Saudi-led coalition has launched air strikes on areas under Houthi control with the group reporting near-daily deadly attacks. The Houthis took control of Sanaa in 2014 and captured swathes of the country, prompting a Saudi-led coalition to intervene in 2015 in support of the internationally recognised government. (AFP)

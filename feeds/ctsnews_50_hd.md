@@ -1,22 +1,104 @@
-### 日本入冬最強寒流　北海道大雪逾200班機停飛 - 國際
+### 真主黨支持者封路抗議　貝魯特機場航班暫停起降 - 國際
 
-*2026-12-27 12:45｜華視新聞網*
+*2026-12-27 14:25｜華視新聞網*
 
-日本入冬最強寒流 北海道大雪逾200班機停飛
+真主黨支持者封路抗議 貝魯特機場航班暫停起降
 
-日本受到入冬以來最強寒流侵襲，日本海沿岸都下起大雪，國內線超過200架班機因此受到影響取消，北海道還有上百班列車停駛，部分列車一度延誤6小時以上，打亂交通狀況，甚至在札幌的路面電車，還創下10年來首度因雪全面停駛。
+黎巴嫩真主黨支持者，這幾天發起抗議活動，封鎖通往機場的道路，黎巴嫩民航總局昨(26)日宣布，今(27)日早上6點到中午12點，暫停貝魯特國際機場所有航班。
 
-冰天雪地下一輛汽車駛過，車尾鋪了一層雪，民眾小心翼翼的穿過道路，日本北海道降下大雪，有台灣遊客表示開車爬坡上不去，最後只能在路人指揮下倒車離開。
+當局表示抗議者封鎖道路，導致機組人員和其他員工無法到達工作地點。黎國航空公司中東航空則另外宣布，取消36架往返貝魯特的航班。受這次混亂影響，德國漢莎航空、瑞士國際航空和卡達航空，已在26日取消飛往貝魯特的航班。
 
-札幌市的路面電車，則是10年來首度，因為積雪全面停駛，人行道上的雪更是積到腳踝的高度，日本記者說：「我現在在札幌市內的路上走，雪像這樣完全蓋住，已經是看不到人行道的狀態。」
+標籤：抗議、黎巴嫩、真主黨
 
-大雪也影響到航班，北海道26日，超過200架次航班取消，民眾只能在機場內過夜，民眾說：「現在的話就只能聽天由命，只能先待在機場這樣。」機場也為滯留旅客，提供地墊毯子礦泉水等物資，打算坐計程車離開機場的民眾，也在候車處拉出一條人龍。列車同樣受到影響，上百班次取消，甚至有列車延誤6個小時以上，民眾說：「我已經等了2個小時，但車好像一直都沒有來。」
 
-暴雪狂下不只讓視野一片白茫茫，根本看不見前方，還有車輛行駛中不慎卡進雪中，駕駛沒有辦法只能徒手開挖，日本記者vs.民眾說：「需要幫忙嗎還好嗎，卡在這邊多久了，剛剛而已，不小心打滑撞進雪堆。」最後挖了20分鐘，車輛才順利脫困。
+---
+### 拚市占！　SK海力士提前量產第7代高頻寬記憶體 - 國際
 
-日本氣象廳表示，雪最大的時候已經過去，但預計仍會下到27日晚間，呼籲民眾持續留意，大雪對交通造成的影響。
+*2026-12-27 14:25｜華視新聞網*
 
-標籤：北海道、日本、寒流、航班、停飛、大雪
+拚市占！ SK海力士提前量產第7代高頻寬記憶體
+
+南韓記憶體大廠「SK海力士」今(27)日宣布，已完成第七代高頻寬記憶體產品「HBM4E」的研發工作，並正式啟動量產。
+
+韓聯社報導，「HBM4E」為8層堆疊，是晶片業界首例。與上一代產品HBM4相比，單引腳數據傳輸速率超過每秒16GB，是業界最高水準，電能效率提高20%以上。
+
+SK海力士表示，將透過此次提前量產，向全球客戶大量提供商用樣品進行驗證。韓媒報導，SK海力士為輝達在AI晶片的供應商之一，與三星電子在HBM市場競爭激烈，如今SK宣布提前量產，也凸顯積極搶攻輝達AI商機。
+
+標籤：南韓、記憶體、SK
+
+
+---
+### 日神戶公車撞公寓外牆　含駕駛至少15人傷 - 國際
+
+*2026-12-27 14:10｜華視新聞網*
+
+日神戶公車撞公寓外牆 含駕駛至少15人傷
+
+日本兵庫縣神戶市的垂水區一處住宅區，今(27)日上午傳出公車撞上公寓牆壁，造成車上至少15人受傷，不過都還保有意識。
+
+從畫面可以看到車輛停在對向人行道上，駕駛座一側的擋風玻璃嚴重毀損。發生事故的是「山陽巴士」的公車，當時車上有約20名乘客。日本放送協會指出，雖附近前一天有下雪，但意外現場並沒有積雪，目前事故起因尚不明瞭，仍有待調查。
+
+標籤：事故、公車、神戶
+
+
+---
+### 全國新生兒從母姓達6.5%創新高！　台東全台居冠 - 生活
+
+*2026-12-27 13:50｜華視新聞網*
+
+全國新生兒從母姓達6.5%創新高！ 台東全台居冠
+
+新生兒出生，除了取名字外，究竟要從父姓還是從母姓，也是不少家庭討論的課題。根據內政部最新統計，2026年1到11月，全台新生兒從母姓比例達到6.5％，創下歷年新高，其中又以台東縣16.3％最高，花蓮縣14.4％居次，反映出東部地區在家庭姓氏選擇，及原住民身分傳承上的地方特色。統計資料也顯示，雖然從父姓仍是目前主要選擇，但從母姓比例有逐年增加的趨勢，除了受到性別平權觀念影響，家庭文化傳承及育兒社福考量，也成為決定姓氏的重要因素。
+
+嬰兒呱呱墜地，來到這個世界，除了名字怎麼取有講究，姓氏要跟著爸爸還是媽媽，也成為不少家庭討論的課題，根據內政部統計，2026年1月到11月，全國新生兒從母姓比例達到6.5%，創下歷年新高，其中又以台東縣比例最高，以16.3%居全台第一，花蓮縣14.4%居次，連江縣10.2%排名第三。
+
+原住民尤先生說：「原住民在那種社福啊，在相關的資源的依助上可能會佔比較多優勢啦，比方說爸爸是漢人，媽媽是原住民的話，當然就是以媽媽為主。」
+
+選擇從母姓，反映出東部地區在家庭姓氏選擇，及原住民身分傳承上的地方特色，加上性別平權意識抬頭，姓名決定方式，在父母雙方共同約定的情況下，從父姓者占96％，從母姓者占3.9％，顯示從父姓仍是目前主要選擇，但從母姓比例呈逐年增加趨勢。原住民尤先生說：「也沒有在分說一定要從爸爸的姓啊，可能說生兩個，一個姓爸爸一個姓媽媽，性別平等，都公平的嘛。」
+
+根據內政部統計，2021年和2026年同期相比，從父姓者比率下降1.4%，從母姓者比率則增加1.4%，且男女嬰從姓結構相似，雖然從父姓仍是目前主流，但從母姓比例逐年增加，也反映出傳統姓氏觀念，正隨著時代轉變，如何決定孩子跟誰姓，除了考量家庭文化與身分傳承，也可能納入育兒及社福需求，讓姓氏選擇有更多討論空間。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116341.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116343.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116331.jpg"></div>
+
+標籤：新生兒、姓氏、母姓
+
+
+---
+### 傳徵召吳皇昇戰台中立委補選　陳清龍：不等國民黨了 - 政治
+
+*2026-12-27 12:50｜華視新聞網*
+
+傳徵召吳皇昇戰台中立委補選 陳清龍：不等國民黨了
+
+何欣純接任台中市長，留下第七選區立委席次空缺，補選時間緊迫，明年1月4日開始登記，藍白原先有意整合人選卻遲遲沒進展，民眾黨決定不等了，傳出將徵召吳皇昇角逐台中立委補選，本人也證實有被強力徵詢，表態全力以赴，而彰化第四選區立委補選也傳出民眾黨有意布局，可能推派現任民眾黨彰化縣黨部副主委賴銀柱投入選戰。
+
+台中市長何欣純，上任的第一個行程，出席在海線的浩天宮所舉辦的媽祖盃全國花燈彩繪大賽，外界仍關注，何欣純留下的第七選區立委空缺，台中市長何欣純說：「我們尊重中央黨部，主席也正在徵詢當中。」
+
+立委補選，1月4日就要開放登記，民進黨還沒確定人選，原先國民黨、民眾黨，有意透過藍白合作整合人選，但遲遲沒進展，民眾黨這回不想等了，民眾黨台中市黨部主委陳清龍說：「時間也滿緊迫，我們沒辦法一直等國民黨吧，台灣民眾黨有自己的選舉步調，是推出吳皇昇。」
+
+由於時間急迫，3月13日就要補選，傳出民眾黨決定徵召吳皇昇來參選，而本人也以文字回應，證實有被強力徵詢，更表態黨如果有需要，就是全力以赴，台中議會國民黨團書記長李中說：「國民黨有一個候選人，民眾黨有一個候選人，先讓他們兩個人比一個民調，誰贏誰就代表。」
+
+面對民眾黨率先提出立委人選，國民黨表示仍有合作空間，不過除了台中，彰化縣長陳素月上任後，第四選區立委空缺，民眾黨也不想放棄有意布局，據地方人士透露，黨主席黃國昌26日南下，與彰化黨籍當選人座談，與會人士推舉，現任民眾黨彰化縣黨部副主委賴銀柱，參與立委補選，他長年投入地方公共事務與黨務工作，還是民眾黨大金主，最快28日就會進行徵召作業。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f4/60/36/9b/f460369b826fe2ab4a5c2edd9cfbd00c.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114730.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/0f/1f/3e/82/0f1f3e8206c7ed5e4f025d201677a520.webp"></div>
+
+標籤：台中、立委、彰化、國民黨、補選、民眾黨
 
 
 ---
@@ -48,6 +130,10 @@
 
 透天厝裡有神明廳，但沒有在點香，起火原因還要進一步調查，只是快要迎接新年，一場惡火燒毀家園，又遇上寒流低溫，對受災戶而言，無疑是雪上加霜。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116045.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116324.jpg&q=1"></div>
@@ -69,6 +155,10 @@
 七道紫光開場，化為滿天綻放的紫色花火，用韓團BTS的應援紫色，向他們致敬，花火最大10吋，搭配防彈少年團的歌曲替煙火配唱，緊接著愛心煙火登場，火樹銀花點亮港灣天際，結尾再以金黃色花火，預告明年韓團BIGBANG將到高雄開唱，高雄市府公布「亞灣跨年花火」模擬影片，藏了滿滿的韓國天團彩蛋。
 
 義大煙火秀也相當精彩，開場就施放大量的五彩千輪煙火，形成空中花海，在夜空盛開，還有多段的變色花柱煙火，華麗又璀璨，跨年夜當晚除了999秒的大型煙火秀，還有7分鐘的無人機展演，有可愛的吉祥物在高空和大家見面，至於夢時代的跨年晚會，更是卡司堅強，金曲歌后孫淑媚、台語歌王許富凱、彭佳慧、畢書盡等多組實力派歌手，接力登台獻唱，陪民眾一起告別2026，歡慶迎接2027年。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107930.jpg&q=75"></div>
 
@@ -100,6 +190,10 @@
 
 同黨立委接連出現雙胞胎提案，也讓這場預算審查再添爭議。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116326.jpg&q=1"></div>
 
 標籤：立委、國民黨、提案、葉元之、羅廷瑋
@@ -121,6 +215,10 @@
 預告28日去台南才要回，畢竟近期死刑再次在社會引起熱議，也是因為台南殺警案，二審改判無期徒刑，目前台灣死刑定讞的受刑人有34人，洪孟楷的呼籲如果真的成真，新總統上任後一個月就會有大批死囚遭處刑，立委(民)王定宇說：「可以說是創下全世界民主國家，學習獨裁國家做法的先例，更是把受害人的悲劇，以及國家刑法死刑的運用，拿來當作選舉操弄的工具。」
 
 死刑議題，國民黨打算延伸到總統大選，民進黨如何拆彈，也先看藍營的有志大位之士，怎麼回應！
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
 
@@ -146,6 +244,10 @@
 
 這幾天白沙屯媽祖造訪，剛好遇上寒流來襲，天氣冷颼颼，大家都想喝喝熱湯暖胃暖身，廟方的美意，也讓更多人再次品嘗到，東港飯湯的好滋味。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116326.jpg&q=1"></div>
@@ -160,7 +262,7 @@
 
 *2026-12-27 12:10｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116315.jpg&q=75"></div><p align="center"><em>太平山冰封化身雪國仙境 路面結冰民眾摔傷</em></p>
+太平山冰封化身雪國仙境 路面結冰民眾摔傷
 
 寒流發威，民眾一大早衝上太平山，欣賞如仙境般的冰封奇景，但腳下每一步都得格外小心！因在太平山上，不管是木棧道或是樓梯都嚴重結冰，不少人因此打滑摔傷，今(27)日一早更驚動救護車上山，究竟在結冰路面該如何防滑？帶您一起來看。
 
@@ -169,6 +271,10 @@
 雖然美景，讓人捨不得移開視線，不過每走一步，還是要看清楚，因為腳下危機重重，原本熟悉的步道，因為結冰變得又濕又滑，一不小心就可能重心不穩，27日一早，就有救護車上山，帶摔傷民眾就醫，想要確保安全，大家只能手拉著手，互相攙扶移動，或是手腳併用緩步前行。民眾說：「我剛剛一下車就差點摔倒，兒子也摔倒。」民眾說：「比想像中還要滑，剛剛也差點摔倒。」民眾說：「以前會上山融冰的時候很滑，所以帶了登山杖防滑。」
 
 記者王顥蓉說：「路面結冰沒有冰爪該怎麼辦，專家也提醒，下腳前可以先踩一踩，確認滑度，或是小碎步像企鵝移動，才會比較安全。」就擔心再有意外發生，太平山工作人員不敢大意，趕緊在坡道入口，拉起警示布條禁止通行，也對著結冰路面潑灑熱水，加速冰層融化，讓民眾賞美景之餘，也能平平安安。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116082.jpg&q=75"></div>
 
@@ -196,6 +302,10 @@
 
 冬天騎車出門前，除了看氣溫也別忘了留意風勢和雨勢，穿得暖還得擋得住風雨，才不會出門覺得還好，一騎上路就冷到皮皮剉。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116263.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
@@ -220,39 +330,15 @@
 
 全台低溫，南投杉林溪也出現美景，當冷空氣經過溪流水面，升起一縷縷白色霧氣，隨著氣流在溪谷間飄散，宛如一層輕柔白紗，呈現夢幻的自然仙境，也難怪吸引民眾，趁著最後一天連假，上山賞美景。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/17/a5/6e/a8/17a56ea80f22d0243009a7cbf85c4d28.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116012.jpg&q=75"></div>
 
 標籤：合歡山、車潮、交通、違規
-
-
----
-### 澤倫斯基示警　俄恐跨年前夕大規模攻擊烏 - 國際
-
-*2026-12-27 10:45｜華視新聞網*
-
-烏克蘭總統澤倫斯基26日警告，俄羅斯可能會在跨年前夕，對烏克蘭發動大規模攻擊。
-
-澤倫斯基當天晚間談話時引述情資指出，莫斯科企圖在雙方達成協議前，刻意製造更多苦難，基輔將向國際夥伴通報這項威脅。烏克蘭官員表示，烏俄耶誕停火協議結束後約1小時，俄國就對烏克蘭首都基輔發動飛彈與無人機攻擊，造成至少1死13傷，並導致基輔部分地區斷電斷水，連暖氣供應都被迫中斷。
-
-烏克蘭總統澤倫斯基：「烏克蘭軍事情報局，已掌握明確情資，顯示俄羅斯正籌備，發動新一波攻擊，這屬於俄方那種極度瘋狂的戰術，即在雙方約定的停火空檔之前，刻意製造苦難，因此在跨年前幾天，可能會爆發大規模攻擊。」
-
-標籤：烏克蘭、俄羅斯、攻擊、澤倫斯基、俄烏戰爭
-
-
----
-### 強降雨引發土石流　印尼觀景台崩塌埋25車 - 國際
-
-*2026-12-27 10:25｜華視新聞網*
-
-強降雨引發土石流 印尼觀景台崩塌埋25車
-
-印尼西蘇門答臘省曼德群島的1間旅遊度假村觀景台，25日發生土石流，導致當地道路封閉、電力中斷，所幸初步顯示沒有人員傷亡。
-
-監視器畫面可以看到，當時正下著大雨，遠處山坡土石慢慢往下方滑動，短短數十秒鐘，樹木、電線杆、柏油路通通被沖下坡。當局初步評估是強降雨導致山坡崩塌，約有10輛汽車和15輛機車被掩埋。
-
-標籤：土石流、印尼、觀景台、崩塌
 
 
 ---
@@ -274,9 +360,13 @@
 
 金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107400.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107128.jpg"></div>
 
 標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
 
@@ -308,6 +398,10 @@
 
 雲林縣農業處副處長蔡耿宇說：「獼猴入侵，不要去餵食，不要去接觸，盡速通報在地公所及縣府農業處。」，猴群頻頻下山侵擾，甚至出現攻擊行為，如今更直接衝上大馬路逛大街，雲林縣農業處也提醒，民眾遇到猴群不要餵食，以免讓猴群養成依賴習慣，危及用路人安全。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109080.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116171.jpg&q=75"></div>
@@ -315,34 +409,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116169.jpg&q=75"></div>
 
 標籤：猴子、雲林、馬路、闖
-
-
----
-### 米津玄師來台唱！　歌迷不滿動線　主辦歉.助周邊取貨 - 娛樂
-
-*2026-12-27 12:50｜華視新聞網*
-
-米津玄師來台唱！ 歌迷不滿動線 主辦歉.助周邊取貨
-
-日本創作歌手米津玄師這兩(26、27)日登上台北大巨蛋舞台開唱，吸引滿滿歌迷朝聖，但也掀起不少抱怨，其中關於販售的周邊，除了能當天申請整理券入場，事先也開放線上預購，再分時段現場取貨，但排隊動線和時間分配讓部分歌迷不滿，主辦單位致歉外，今(27)日也安排專屬隊伍，協助排隊取貨。
-
-日本創作歌手米津玄師，日前登上頒獎典禮舞台，擔任表演嘉賓，而他也正展開世界巡迴演唱會，26、27兩日在台北大巨蛋開唱，和台灣歌迷們見面，而鄰近的松山文創園區有販售周邊，卻惹來不少抱怨。
-
-左看右看放眼望去全是人頭，讓人搞不清楚現場狀況，米津玄師周邊販售，除了能當日申請整理券入場，事前也有先開放線上預購，在這兩天分時段到現場取貨，但排隊動線時間分配，引來不少人的不滿。
-
-12月26日排隊民眾程先生說：「預購跟領券的隊伍後面不知道為什麼混在一起，然後因為它是在中間，兩邊都有人潮進來，就是大家都排到很躁，然後天氣又這麼冷，我的預約時間是下午兩點到下午兩點半，像是預購時間，或是排隊動線，以及當下危機應變處理，我覺得都可以再更好。」
-
-社群上不少人分享，這排隊的狀況，就怕遇上類似的亂象，27日早早就有民眾，到現場排隊守候，排隊民眾說：「我大概九點(到)，因為昨天(12/26)看Threads說排很久然後還領不到，我怕說領不到我是不是變要郵寄的，那不方便，我想說我們外地來的，乾脆早一點，反正都來了。」排隊民眾說：「(昨天)比較有點混亂，感覺是，所以就今天一大早過來，(今天)可能有比較好的改善，我看他們今天(12/27)也是安排我們排這邊。」
-
-主辦單位在社群致歉，除了26日演唱會結束後，開放繼續領貨，同時也有提供免費宅配，還沒領到預購周邊的人，27日安排了專屬的隊伍可以排隊取貨，或是也能選擇取消退款，而原先就預約27日取貨的人，主辦單位也公告變更報到地點，由工作人員引導取貨，希望別再出現排隊亂象，造成歌迷困擾。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F68%2F99%2Fcf%2F70%2F6899cf707aa6ecffd88cd225c661d631.webp&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610083087759.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103340.jpg&q=75"></div>
-
-標籤：演唱會、動線、大巨蛋、周邊、米津玄師
 
 
 ---
@@ -370,6 +436,10 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F61%2Fe9%2F18%2F5a61e91855291b9e7f00e378bc16f5bc.webp&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
@@ -396,11 +466,15 @@
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116142.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116142.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -410,25 +484,29 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -502,37 +580,17 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116230.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116229.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116230.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116229.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 台鐵柳營站昨出軌1人腰挫傷送醫　原因調查中 - 社會
-
-*2026-12-27 09:50｜華視新聞網*
-
-台鐵柳營站昨出軌1人腰挫傷送醫 原因調查中
-
-台鐵新自強號昨(26)日下午3點多發生出軌事故！1輛132次列車行經台南柳營站時，第9車「轉向架」出軌，導致車廂下方嚴重受損，車上乘客全都得改搭區間車，不少人全都嚇壞了。其中還有一名女性因腰部挫傷送醫治療。台鐵成立一級應變小組後隨即展開搶修，預計在今(27)日早上恢復雙線通車，部分列車停駛。台鐵也表示受到影響的旅客，可在1年內完成退費。
-
-旅客說：「蛤，噢我的天啊。」旅客下車後驚魂未定，因為剛剛搭的這班火車，居然發生出軌事故，旅客說：「這邊有沒有，陷下去了。」車廂邊緣疑似出現破損，月台邊也能看到下方的轉向架，明顯偏離軌道。
-
-12月26日下午3點08分，一輛132次3000型自強號，在台南柳營站內，第9車轉向架出軌，台鐵隨即成立一級應變小組，通知機工電單位跟路警，到現場處理搶修，晚上6點08分，運安會同意放行後，總計動員搶修人員60人、怪手2輛、搶修車輛4輛，事故列車預計在夜間封鎖路線時全數拖離，預估27日5時30分前恢復雙線通車。
-
-台鐵副總經理劉雙火說：「因為那是3000型是新車，保養紀錄一定是沒問題的，現在我們要整個去了解一下它的，到底是什麼原因造成的，會有蒐集所有的資料去研判。」
-
-台南市長陳亭妃則發文表示，消防局同仁已會同台鐵人員進行處理，人員接駁由台鐵公司調動區間車，有一名65歲以上的女性民眾腰部受傷，已協助送往柳營奇美就醫，市府會持續掌握後續狀況，與台鐵及相關單位保持聯繫，盡全力協助處理。
-
-正值連假期間，民眾都想快樂出門、平安回家，究竟為何火車會出軌，還有待進一步調查釐清。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116168.jpg&q=75"></div>
-
-標籤：事故、台鐵、出軌、新自強號
 
 
 ---
@@ -563,6 +621,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 不只台灣女孩，還有台灣男孩，像是BTS師弟團CORTIS，CORTIS成員趙雨凡說：「準備好了嗎。」，成員中的趙雨凡，以及&TEAM成員王奕翔，都是來自台灣新北，還有一個團體，讓粉絲等好久，今(5)日下午約4點半，終於走進機場入境大廳，有24個人的大型團tripleS，成員中的許念慈，則是台灣台北人，5位台灣囡仔，這次都隨團回家鄉演出。
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Wh7V8wa2ZUI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Lo3EuDMp9kg/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 

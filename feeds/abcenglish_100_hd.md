@@ -1,3 +1,33 @@
+### Record number of NDIS fraudsters jailed this year
+
+*2026-12-27 06:38｜Digby Werthmuller*
+
+Disability advocates are welcoming the government crackdown on NDIS fraudsters, as data reveals more scammers have been jailed in 2026.
+
+標籤：Disabilities、Federal Government
+
+
+---
+### End of an era as beloved Adelaide craft store closes after 45 years
+
+*2026-12-27 06:33｜Will Hunter and George Yankovich*
+
+After more than 40 years of knitting and sewing for generations of South Australians, Barbara Noll has closed the doors of her beloved beachside haberdashery for the final time.
+
+標籤：Craft、Fashion Design、Human Interest、Small Businesses
+
+
+---
+### Perth AI freeway cameras fine 2600 drivers in two weeks
+
+*2026-12-27 06:13｜Madigan Landry*
+
+New AI cameras along Mitchell Freeway capture more than 2600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.
+
+標籤：AI、Road Accidents and Incidents、Police
+
+
+---
 ### Newcombe says de Minaur can crack world's top four
 
 *2026-12-27 03:50*
@@ -28,7 +58,7 @@ Hardware giant Bunnings has written to all customers who have shopped online wit
 
 
 ---
-### Woman dead and man fighting for life following house fire south of Brisbane
+### Neighbours woken by sounds of fire that left woman dead
 
 *2026-12-27 02:31*
 
@@ -72,7 +102,7 @@ Revered by First Nation's people, celebrated by monks and researched by scientis
 
 *2026-12-27 00:38*
 
-The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.
+The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
 
 標籤：Unrest, Conflict and War、World Politics
 
@@ -158,11 +188,11 @@ ACT police say two schools in Canberra's south have been broken into and extensi
 
 
 ---
-### Live: Australia hunting quick wickets after being rolled for 228
+### Live: More Carey magic boosts Australia late on day two
 
 *2026-12-26 22:42｜Chris De Silva and Henry Hanson*
 
-Australia is desperate for an early breakthrough after Rachin Ravindra took four wickets to end the hosts' first innings on 228. Follow live.
+Alex Carey snaffles another sharp chance while up to the stumps as Australia stays in the fight late on day two. Follow live.
 
 標籤：Cricket、Sport
 
@@ -215,33 +245,3 @@ Authorities say extreme heat and gusty winds will put lives at risk if a fire br
 The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.
 
 標籤：Film Industry、Movies
-
-
----
-### Fire experts warn of dangers lurking in popular Christmas gifts
-
-*2026-12-26 21:09｜Jordan Bissell*
-
-Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.
-
-標籤：Transport Industry、Fires
-
-
----
-### Bunnings facial recognition rollout on track despite data breaches
-
-*2026-12-26 21:02｜Malcolm Sutton*
-
-Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.
-
-標籤：Data Privacy、AI、Cyber Crime、Cyber Security
-
-
----
-### El Niño is an unreliable weather predictor when it comes to SA weather
-
-*2026-12-26 20:59｜Lincoln Rothall*
-
-While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.
-
-標籤：Weather Phenomena、Grain Growing、Climate Change

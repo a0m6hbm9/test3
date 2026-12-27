@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T03:50:03+00:00</updated>
+  <updated>2026-12-27T06:38:45+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,54 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994</id>
+    <title>Record number of NDIS fraudsters jailed this year</title>
+    <updated>2026-12-27T06:38:45+00:00</updated>
+    <author>
+      <name>Digby Werthmuller</name>
+    </author>
+    <content type="html"><![CDATA[<p>Disability advocates are welcoming the government crackdown on NDIS fraudsters, as data reveals more scammers have been jailed in 2026.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994"/>
+    <summary>Disability advocates are welcoming the government crackdown on NDIS fraudsters, as data reveals more scammers have been jailed in 2026.</summary>
+    <category term="Disabilities"/>
+    <category term="Federal Government"/>
+    <published>2026-12-27T06:38:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/glenelg-craft-store-closes-after-four-decades-south-australia/107538992</id>
+    <title>End of an era as beloved Adelaide craft store closes after 45 years</title>
+    <updated>2026-12-27T06:33:02+00:00</updated>
+    <author>
+      <name>Will Hunter and George Yankovich</name>
+    </author>
+    <content type="html"><![CDATA[<p>After more than 40 years of knitting and sewing for generations of South Australians, Barbara Noll has closed the doors of her beloved beachside haberdashery for the final time.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/glenelg-craft-store-closes-after-four-decades-south-australia/107538992"/>
+    <summary>After more than 40 years of knitting and sewing for generations of South Australians, Barbara Noll has closed the doors of her beloved beachside haberdashery for the final time.</summary>
+    <category term="Craft"/>
+    <category term="Fashion Design"/>
+    <category term="Human Interest"/>
+    <category term="Small Businesses"/>
+    <published>2026-12-27T06:33:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074</id>
+    <title>Perth AI freeway cameras fine 2600 drivers in two weeks</title>
+    <updated>2026-12-27T06:13:45+00:00</updated>
+    <author>
+      <name>Madigan Landry</name>
+    </author>
+    <content type="html"><![CDATA[<p>New AI cameras along Mitchell Freeway capture more than 2600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"/>
+    <summary>New AI cameras along Mitchell Freeway capture more than 2600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.</summary>
+    <category term="AI"/>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Police"/>
+    <published>2026-12-27T06:13:45+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112</id>
     <title>Newcombe says de Minaur can crack world's top four</title>
@@ -55,7 +103,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054</id>
-    <title>Woman dead and man fighting for life following house fire south of Brisbane</title>
+    <title>Neighbours woken by sounds of fire that left woman dead</title>
     <updated>2026-12-27T02:31:34+00:00</updated>
     <content type="html"><![CDATA[<p>Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.
 </p>]]></content>
@@ -114,10 +162,10 @@
     <id>https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874</id>
     <title>Israel strikes Lebanon while protesters clash with police in Tel Aviv</title>
     <updated>2026-12-27T00:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.
+    <content type="html"><![CDATA[<p>The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"/>
-    <summary>The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.</summary>
+    <summary>The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.</summary>
     <category term="Unrest, Conflict and War"/>
     <category term="World Politics"/>
     <published>2026-12-27T00:38:00+00:00</published>
@@ -235,15 +283,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702</id>
-    <title>Live: Australia hunting quick wickets after being rolled for 228</title>
+    <title>Live: More Carey magic boosts Australia late on day two</title>
     <updated>2026-12-26T22:42:23+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Australia is desperate for an early breakthrough after Rachin Ravindra took four wickets to end the hosts' first innings on 228. Follow live.
+    <content type="html"><![CDATA[<p>Alex Carey snaffles another sharp chance while up to the stumps as Australia stays in the fight late on day two. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"/>
-    <summary>Australia is desperate for an early breakthrough after Rachin Ravindra took four wickets to end the hosts' first innings on 228. Follow live.</summary>
+    <summary>Alex Carey snaffles another sharp chance while up to the stumps as Australia stays in the fight late on day two. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-26T22:42:23+00:00</published>
@@ -321,53 +369,5 @@
     <category term="Film Industry"/>
     <category term="Movies"/>
     <published>2026-12-26T21:10:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094</id>
-    <title>Fire experts warn of dangers lurking in popular Christmas gifts</title>
-    <updated>2026-12-26T21:09:19+00:00</updated>
-    <author>
-      <name>Jordan Bissell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094"/>
-    <summary>Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.</summary>
-    <category term="Transport Industry"/>
-    <category term="Fires"/>
-    <published>2026-12-26T21:09:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558</id>
-    <title>Bunnings facial recognition rollout on track despite data breaches</title>
-    <updated>2026-12-26T21:02:18+00:00</updated>
-    <author>
-      <name>Malcolm Sutton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"/>
-    <summary>Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.</summary>
-    <category term="Data Privacy"/>
-    <category term="AI"/>
-    <category term="Cyber Crime"/>
-    <category term="Cyber Security"/>
-    <published>2026-12-26T21:02:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252</id>
-    <title>El Niño is an unreliable weather predictor when it comes to SA weather</title>
-    <updated>2026-12-26T20:59:01+00:00</updated>
-    <author>
-      <name>Lincoln Rothall</name>
-    </author>
-    <content type="html"><![CDATA[<p>While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252"/>
-    <summary>While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.</summary>
-    <category term="Weather Phenomena"/>
-    <category term="Grain Growing"/>
-    <category term="Climate Change"/>
-    <published>2026-12-26T20:59:01+00:00</published>
   </entry>
 </feed>

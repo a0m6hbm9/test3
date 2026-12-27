@@ -614,6 +614,14 @@ Koveve and her daughter narrowly missed the moment gunfire shattered so many liv
 
 
 ---
+### 【簡單煎出餐廳風味】黑椒紐約牛扒
+
+*2026-12-16 16:35*
+
+黑椒紐約牛扒以肉味濃郁的紐約客牛扒為主角，煎至表面焦香，鎖住肉汁，再配上香濃微辣的黑椒醬汁。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 聖誕節暗藏危機 一不小心變寵物「受難日」
 
 *2026-12-16 15:45*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 08:30*
 
 塔州西北部地區一所大學因學生不足而需將大學部份是土地更改用途。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS 晚間新聞 (2026 年 12 月 14 日)
-
-*2026-12-14 18:33*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

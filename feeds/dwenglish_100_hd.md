@@ -1,3 +1,23 @@
+### Israel kills Hezbollah chief of staff in strike south of Beirut
+
+*2026-12-27 06:17*
+
+In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.
+
+標籤：News
+
+
+---
+### India news: Texas couple held over child sexual abuse
+
+*2026-12-27 05:54*
+
+The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.
+
+標籤：News
+
+
+---
 ### Cuba's president vows 'no surrender' as US tensions rise
 
 *2026-12-27 03:43*
@@ -175,26 +195,6 @@ At least 14 people were killed and several others were injured in a fire at a re
 A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
 
 標籤：World
-
-
----
-### Sheikh Hasina plans to return to Bangladesh on December 28
-
-*2026-12-26 07:09*
-
-Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.
-
-標籤：News
-
-
----
-### India news: Coal mine blast in Meghalaya kills 8
-
-*2026-12-26 04:56*
-
-An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.
-
-標籤：News
 
 
 ---

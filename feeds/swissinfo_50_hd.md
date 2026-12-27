@@ -1,8 +1,58 @@
+### 美国出手协助多明尼加扣押运油船　阻止燃料运往古巴
+
+*2026-12-27 04:35｜更新：2026-12-27 05:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600435.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社圣多明哥26日电） 多明尼加共和国工业部今天表示，该国已在美国协助下扣押1艘运载燃料、原定驶往古巴的船只。近期华府正对古巴加强施压。
+
+法新社报导，古巴今年初以来面临柴油短缺，不仅冲击国内经济，还造成长时间停电。
+
+多明尼加工业部表示，当局扣押的货物包括10个货柜，共装有约26万5000公升柴油。这次行动是在美国政府机关协助下执行。
+
+今年1月，美国几乎阻断有石油输入古巴的管道，并持续施压，企图切断哈瓦那（Havana）的燃料供应，迫使古巴政府屈服。
+
+工业部指出，遭扣押船只悬挂葛摩联邦（Comoros）国旗，事发当时已进入多明尼加海纳港（Haina），申报目的地则是古巴。
+
+这次扣押行动前，美国总统川普表示正考虑对古巴采取军事行动。
+
+华府自2025年8月起在加勒比海维持军事部署，名义上是为打击区域毒品走私，这项部署行动也为美军今年1月逮捕委内瑞拉总统马杜洛（Nicolas Maduro）创造有利条件。
+
+马杜洛是古巴总统狄亚士－卡奈（Miguel Diaz-Canel）及多位前任总统的亲密盟友，过去也向古巴供应石油。马杜洛被捕后，华府禁止委国向古巴供油。
+
+美国本月22日开始在古巴东南岸的关达那摩湾（Guantanamo Bay）海军基地附近举行军事演习。
+
+美国海军「赫舍尔．伍迪．威廉斯号」（USS Hershel “Woody” Williams）近日在距离古巴海岸不到20公里的海域航行。飞航资料则显示，近20架空中加油机已从美国各地调往佛罗里达州，当地距离古巴仅约145公里。
+
+
+---
+### 真主党支持者封路示威 贝鲁特机场暂停上午航班起降
+
+*2026-12-27 04:35｜更新：2026-12-27 05:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600449.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社贝鲁特27日电） 黎巴嫩贝鲁特机场当局今天宣布，上午将暂停航班起降，原因是真主党（Hezbollah）支持者封锁通往机场的道路，使持续数周的反政府抗议进一步升级。
+
+法新社报导，这波抗议行动源于黎巴嫩当局12月1日决定将查获的半吨真主党爆裂物移送专门审理国家安全犯罪的特别法庭，引发真主党支持者连日封路，部分抗议甚至升级为暴力冲突。
+
+黎巴嫩当局承诺将伊朗支持的真主党解除武装，但遭该组织反对。真主党将目前与当局的对峙形容为「攸关存亡」的抵抗，双方都不愿退让。
+
+在抗议活动主办单位的号召下，真主党支持者自26日中午12时30分左右开始封锁通往贝鲁特机场的道路，包括机场入口附近路段。主办单位罕见警告民众，若非必要，应更改行程。目前适逢耶诞节至新年旅游旺季，部分旅客被迫拖着行李，徒步穿越混乱的抗议现场前往航厦。
+
+机场当局26日深夜宣布，今天上午6时至中午12时，往返贝鲁特的航班将暂停起降。声明指出，抗议者封锁机场联外道路，导致机组人员、航空公司员工及机场工作人员无法上班，因此决定停飞。
+
+黎国航空公司中东航空（Middle East Airlines）26日深夜宣布，取消36架往返贝鲁特的航班，部分原定今天上午停飞时段之前起飞的航班似乎也已取消。
+
+在首都南方的卡德（Khaldeh）地区，也有支持者试图封锁道路，引发紧张情势。黎巴嫩国家通讯社（NNA）报导，当地传出「密集枪声」后，安全部队介入。当地过去也曾发生部分居民与真主党之间的冲突。
+
+
+---
 ### 哥伦比亚总统大砍40%官僚 专家质疑难以达成
 
 *2026-12-27 03:05｜更新：2026-12-27 03:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600361.jpg%3Fver%3Da6647f86&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600361.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社波哥大26日电） 哥伦比亚总统艾思普雷雅为因应不断扩大的财政赤字，下令缩减40%政府编制，预定2027年6月前达标。但专家质疑多数法定支出无法削减，此一瘦身幅度恐难达成。
 
@@ -28,7 +78,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600375.jpg%3Fver%3D6b152e83&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600375.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那26日电） 在外界日益揣测美国可能对古巴采取军事行动之际，国营「格兰玛报」（Granma）报导，总统狄亚士-卡奈（Miguel Diaz-Canel）今天宣示，面对美方侵略绝不投降。
 
@@ -50,7 +100,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600389.jpg%3Fver%3D4009ff7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600389.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社日内瓦26日电） 欧洲安全暨合作组织（OSCE）轮值主席国瑞士今天表示，已就未来领导层达成协议，挪威将于2027年接任主席国，其后依序由亚塞拜然、奥地利与亚美尼亚接力。
 
@@ -72,7 +122,7 @@
 
 *2026-12-27 02:50｜更新：2026-12-27 03:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600345.jpg%3Fver%3Dfc9a4fbb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600345.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿26日电） 美军在过去一天内，至少将22架空中加油机调往佛罗里达州，同时派遣搜救机与大型军舰逼近古巴外海，外界认为美军对古巴动武的机会持续上升。
 
@@ -102,7 +152,7 @@
 
 *2026-12-27 01:05｜更新：2026-12-27 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600287.jpg%3Fver%3D58ade1d1&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600287.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷26日电） 继一周前，一场反对新任总理艾森科特（Gadi Eisenkot）政府的集会演变为暴力冲突后，数千人今天再度响应以色列前总理尼坦雅胡（Benjamin Netanyahu）号召，走上特拉维夫（Tel Aviv）街头。
 
@@ -126,7 +176,7 @@
 
 *2026-12-27 00:20｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600245.jpg%3Fver%3Df3228d38&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600245.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华沙26日电） 波兰国防部长科西尼亚克-卡梅什（Wladyslaw Kosiniak-Kamysz）在社群平台X发文表示，一架疑似来自俄罗斯的无人机，今天晚间坠落波兰东南部一处农田。
 
@@ -150,7 +200,7 @@
 
 *2026-12-27 00:05｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600231.jpg%3Fver%3Dc6d70454&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600231.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷26日电） 以色列军方今天表示，以军空袭黎巴嫩首都贝鲁特以南，锁定真主党军事部门首长。军方消息人士指出，目前尚未确认他是否身亡。
 
@@ -172,7 +222,7 @@
 
 *2026-12-26 22:35｜更新：2026-12-26 23:16｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600171.jpg%3Fver%3D56793088&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600171.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿/迈阿密26日电） 法新社今天检视航班资料发现，过去24小时内，美军已从全国各地调动近20架空中加油机，至距古巴仅咫尺之遥的佛罗里达州。
 
@@ -188,7 +238,7 @@
 
 *2026-12-26 22:05｜更新：2026-12-26 23:15｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600157.jpg%3Fver%3Dd58cdc11&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600157.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅26日电） 乌克兰总统泽伦斯基今天指出，耶诞节停火结束后，俄罗斯「几乎立刻」以飞弹与无人机猛轰乌克兰，导致基辅数以千计民众在低温中无暖气可用；他并警告俄方可能在跨年前发动「大规模」攻击。
 
@@ -204,7 +254,7 @@
 
 *2026-12-26 22:05｜更新：2026-12-26 22:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600114.jpg%3Fver%3Dbe460147&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600114.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社利雅德26日电） 沙乌地阿拉伯当局表示，叶门叛军「青年运动」发射的一枚飞弹遭拦截后，其坠落残骸今天在沙国首都利雅德造成2名妇女丧生、24人受伤。同时，获伊朗支持的青年运动也通报沙国对叶门发动致命空袭。
 

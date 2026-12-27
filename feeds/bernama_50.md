@@ -1,12 +1,40 @@
-### 砂新内阁14部长32副部长·增设数码及通讯部推动科技
+### 扎希遵元首谕令国阵留在政府履职
 
-*2026-12-27 12:39｜BERNAMA*
+*2026-12-27 14:24｜BERNAMA*
 
-砂新内阁14部长32副部长·增设数码及
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d6bfb87cf7465ff78ae9e28030a5897d6b30af280383f?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4085c912522522fe2f176b50eb9822286b3096969a88c&q=75"></div>
+（吉隆坡27日马新社讯）国阵兼巫统主席拿督斯里阿末扎希博士今天觐见国家元首苏丹依布拉欣陛下后表明，遵从陛下谕令国阵继续在联邦政府履行副首相、部长和副部长的委托。
 
-（古晋27日马新社讯）砂拉越总理丹斯里阿邦佐哈里今天宣布砂拉越新内阁阵容，由14名部长和32名副部长组成。
+阿末扎希今天在面子书专页发文说，他与全体巫统和国阵党员，谨向陛下致以崇高谢意，感谢陛下以国家稳定、联邦政府行政连贯性和人民福祉为重所颁布的谕令。
+
+“正如臣此前向陛下禀明，巫统早前所作出的决定，是为了捍卫这个神圣政党尊严的政治决定，无意推翻政府。
+
+“事实上，现任政府仍获得多数支持，足以组成内阁阵容，并继续履行治理国家的职责。”
+
+阿末扎希说，该党的决定并无违抗陛下谕令之意，而巫统的立场始终明确，即马来统治者的尊严与主权必须受到维护，不应被卷入政党政治事务。
+
+“遵循陛下今日的谕令，巫统和国阵将一如过去4年，继续做出贡献和履行承诺，以确保继续推进人民福祉和国家发展议程。”
+
+较早前，阿末扎希在柔佛新山巴西柏兰宜王宫觐见陛下。
+
+本月24日，国家元首陛下谕令所有部长和副部长继续留任，以避免政局出现不确定性，并确保现任政府能够继续执政至任期届满。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F94f01fa2fdfe9ae52de0f4533b2939a86b30887bbbfb0-medium&q=75"></div>
+
+標籤：扎希遵元首谕令国阵留在政府履职、news malaysia
+
+
+---
+### 砂新内阁14部长33副部长·增设数码及通讯部推动科技
+
+*2026-12-27 14:40｜BERNAMA*
+
+砂新内阁14部长33副部长·增设数码及
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4085c912522522fe2f176b50eb9822286b3096969a88c?w=800&ssl=1&quality=75"></div>
+
+（古晋27日马新社讯）砂拉越总理丹斯里阿邦佐哈里今天宣布砂拉越新内阁阵容，由14名部长和33名副部长组成。
 
 本次扩大行政阵容，是随着2025年11月24日通过砂拉越州宪法修正案，将部长人数上限从10人增至14人所作出的调整。
 
@@ -22,9 +50,9 @@
 
 所有新受委的正副部长将于明天在砂拉越州元首府宣誓就职。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc44c0574d8aa71a06789c2767486e7556add90c2ee845-medium&q=75"></div>
+副部长：拿督阿都拉曼朱乃迪（计划监督、古晋北市市政局及伊斯兰事务）、拿督法兹鲁丁（企业事务及砂公共通讯单位）、拿督哈兹兰（能源）、克力斯多福吉拉（循环经济、永续发展）
 
-標籤：砂新内阁14部长32副部长·增设数码及通讯部推动科技、news malaysia
+標籤：砂新内阁14部长33副部长·增设数码及通讯部推动科技、news malaysia
 
 
 ---
@@ -32,7 +60,7 @@
 
 *2026-12-26 17:46｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc44c0574d8aa71a06789c2767486e7556add90c2ee845&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c44c0574d8aa71a06789c2767486e7556add90c2ee845?w=800&ssl=1&quality=75"></div>
 
 （莎阿南26日马新社讯）雪兰莪新任州务大臣人选，将在雪州苏丹沙拉弗丁殿下于明年1月2日结束度假后才能揭晓。
 
@@ -56,7 +84,7 @@
 
 *2026-12-26 14:25｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b4ddf54630ccfb82e225d526d1ff704f6b2f5de18fd6a?w=800&ssl=1&quality=75"></div>
 
 （古晋26日马新社讯）砂拉越总理兼砂盟主席丹斯里阿邦佐哈里指出，砂盟将继续支持首相拿督斯里安华领导的政府，直至国会解散，以维护国家政治与经济稳定。
 
@@ -82,33 +110,45 @@
 
 
 ---
-### 军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患
+### 遮拉丁站入口道路因水灾受阻·东铁促乘客改用邻近车站乘车
 
-*2026-12-26 12:48｜BERNAMA*
+*2026-12-27 14:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1d78dc75ed0a8a67658566745b77530767dd402e267c7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ee99a013c897611b4d67fb42844495eb6a30bb0323838?w=800&ssl=1&quality=75"></div>
 
-（哥打峇鲁26日马新社讯）大马武装部队总司令丹斯里马烈拉萨上将指出，武装部队及其他安全机构时时准备就绪，以协助吉兰丹人民应对东北季风期间可能发生的水灾。
+（关丹27日马新社讯）尽管进入东海岸铁路（ECRL）关丹遮拉丁站的道路受水灾影响，但东铁服务仍照常运作。
 
-他说，尽管当前的天气尚未导致水位明显上涨，居民仍须时刻保持警惕，尤其是住在沿海及水灾风险区的居民。
+东铁营运私人有限公司（EOSB）发文告指出，原定从遮拉丁站上车的乘客，受促改到苏丹阿末沙城（KotaSAS）站或朱盖站乘搭列车。
 
-他在甘榜沙柏（Kampung Sabak）昌明领养村计划主持推介礼时说：“有些地区可能已很久没发生水灾，但这不意味着往后不会发生，因为我们过去也曾经历意料之外的大水灾。
+“乘搭从鹅唛前往东海岸方向的M34及M36列车，且计划在遮拉丁站下车的乘客，受促改在前一站或后一站下车。
 
-“全球气候正在变化，任何事都可能发生。因此，居民须时刻做好准备。”
+“受影响的乘客受促留意上述替代车站安排，并时刻以安全为先。”
 
-马烈拉萨指出，武装部队、大马民防部队、大马海事执法机构、大马皇家警察及消拯局随时准备联手展开水灾救援行动，尤其是在经常遭遇水灾的丹州。
+EOSB指出，有关水灾情况及车站通道的最新进展，将在东铁官方社交媒体平台适时公布。
 
-他说，多次应对水灾的经验，让丹州相关机构得以做好更充分的准备，以展开救援行动及援助居民。
+“对于所造成的不便，我们深表歉意，并感谢乘客的耐心与配合。”
 
-“武装部队及其他机构随时准备协助丹州人民应对水灾。”
+標籤：遮拉丁站入口道路因水灾受阻·东铁促乘客改用邻近车站乘车、news malaysia
 
-他说，各方在通常持续至2月底或3月初的雨季期间，须时刻保持戒备，同时确保各机构与州政府之间的协调工作顺利进行。
 
-回顾在格拉那（Kok Lanas）英雄村军营（Kem Desa Pahlawan）皇家马来军团第16营服役的经历，马烈拉萨指出，当年他负责的水灾救援范围涵盖巴西富地，当地在落实防洪工程前经常面对水位上涨的问题。
+---
+### “我照亮你”倒数6天 · 各界名人亮相新年游行
 
-他说，兰斗班让由于毗邻哥乐河，至今仍是水灾频发的地区之一。
+*2026-12-27 14:52｜BERNAMA*
 
-標籤：军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患、news malaysia
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/94f01fa2fdfe9ae52de0f4533b2939a86b30887bbbfb0?w=800&ssl=1&quality=75"></div>
+
+（布城27日马新社讯）配合迈向城市可持续照明创新项目的第二届“我照亮你”（I Lite U 2.0），民众将有机会于明年1月2日参与新年游行庆典活动，共庆马来西亚70年辉煌成就。
+
+根据房屋及地方政府部面子书专页发布的帖文，该庆典的口号为“点亮你心中的冠军”（Nyalakan Juara Dalam Dirimu），活动将从当天晚上8时开始在吉隆坡柏威年举行，并由首相拿督斯里安华主持亮灯仪式。
+
+“I LITE U”是迈向城市化的基础设施、照明、创新、科技及生态可持续发展的缩写，这是一项照明创新倡议，旨在美化城市环境，使其更具可持续性、永续及宜居。
+
+早前，房屋及地方政府部长倪可敏说，上一届活动录得线上观看超过1亿次，尤其是奥斯卡影后丹斯里杨紫琼亮相所带动的观看量。
+
+他提到，2027年度的“我照亮你”活动则有来自不同领域的多名我国杰出人物出席，包括杨紫琼、乐坛天后拿督斯里茜蒂诺哈丽莎、壁球传奇拿督妮科大卫、羽球名将拿督李宗伟、残奥羽球金牌得主谢儮好、高塔竞速世界冠军苏为庆、2026年世界小姐季军塔努希雅，以及摇滚天后艾拉。
+
+標籤：“我照亮你”倒数6天 · 各界名人亮相新年游行、news malaysia
 
 
 ---
@@ -118,7 +158,7 @@
 
 我国5年通报1293宗土崩·极端天气加剧
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1e327c31ddea229ad8ec5c8b7a47a9a263a6ca432efcc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1e327c31ddea229ad8ec5c8b7a47a9a263a6ca432efcc?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡27日马新社讯）消拯局总监拿督斯里诺希山指出，我国正面临日益严峻的土崩问题，从2021年至2026年9月期间，全国通报1293宗土崩事故，其中今年首9个月已发生84宗。
 
@@ -156,8 +196,6 @@
 
 根据政府间气候变化专门委员会（IPCC）的全球气候模型预测，未来极端降雨事件如雷暴，可能变得更加频繁及强烈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc44c0574d8aa71a06789c2767486e7556add90c2ee845-medium&q=75"></div>
-
 標籤：我国5年通报1293宗土崩·极端天气加剧斜坡失稳、news malaysia
 
 
@@ -168,7 +206,7 @@
 
 Rapid Kl跨年夜延长公交时间·部分巴士
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6b5e0f98563bc9b880cc165fe8b579c86370b1a68980a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6b5e0f98563bc9b880cc165fe8b579c86370b1a68980a?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡26日马新社讯）配合2027年跨年庆祝活动，吉隆坡快捷通（Rapid KL）将延长部分轨道交通服务的营运时间至凌晨2时，至于双威线快捷通巴士（BRT）、部分巴士路线及吉隆坡快捷通电召客货车服务（ROD）的营运时间则延长至凌晨2时30分。
 
@@ -196,7 +234,7 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 
 *2026-12-26 11:30｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bc40917eeeb08ad0b441c704183f36367da45a2cbd20&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5bc40917eeeb08ad0b441c704183f36367da45a2cbd20?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡26日马新社讯）农业及粮食安全部长拿督斯里莫哈末沙布指出，政府在向企业家及农业从业者提供援助时，看重的是个人才华与努力，而非他们的政治理念或倾向。
 
@@ -228,7 +266,7 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 
 Mycc与政府部门联手打击围标集团·阿
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fde32127477177d2825e3337175c6addc685e40b7112f8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/de32127477177d2825e3337175c6addc685e40b7112f8?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡26日马新社讯）国内贸易及生活成本部长拿督阿米占指出，通过大马竞争委员会（MyCC）与15个联邦政府单位之间的战略合作，政府采购官员如今获授权，成为保护公共资金免受围标集团威胁的第一道防线。
 
@@ -254,13 +292,37 @@ Mycc与政府部门联手打击围标集团·阿
 
 
 ---
+### 外劳体检收费案：驻尼泊尔外交官再延扣3天
+
+*2026-12-26 14:38｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07deec993b917e48820d0d41d4dacb476b2cc79216594&q=75"></div>
+
+（布城26日马新社讯）涉嫌收贿的大马驻尼泊尔外交官延扣期再延长3天至29日，以协助调查涉及生物医药系统（BMS）体检费用案件。
+
+推事依扎祖莱卡今日在布城推事庭批准反贪污委员会的申请，延长这名40多岁男子的延扣期限。
+
+消息人士指出，嫌犯涉嫌收受两家公司的贿金，作为协助它们继续向有意赴马工作的尼泊尔员工，收取每人3000尼泊尔卢比的BMS费用。
+
+“反贪会初步调查发现，从2019年至2024年期间，所收取的BMS费用总额约达4600万令吉。”
+
+反贪会主席拿督斯里阿都哈林证实，此案援引2009年反贪污委员会法令第16条文调查。
+
+日前，推事依兹琳批准延扣嫌犯3天，从周四起至今日。
+
+这名男子于周三下午约4时，前往布城反贪会总部录供时被捕。
+
+標籤：外劳体检收费案：驻尼泊尔外交官再延扣3天、news malaysia
+
+
+---
 ### 陆交局过去两年扣押4792豪车·三成车主利用地区差价缴路税
 
 *2026-12-26 11:21｜BERNAMA*
 
 陆交局过去两年扣押4792豪车·三成车
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6359c848f9bdfda2386083e81df734a86ab8e74034076&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6359c848f9bdfda2386083e81df734a86ab8e74034076?w=800&ssl=1&quality=75"></div>
 
 （哥打峇鲁26日马新社讯）自2025年推行“豪华车行动”以来，截至昨晚，陆路交通局已在全国扣押4792辆豪华车。
 
@@ -292,7 +354,7 @@ Mycc与政府部门联手打击围标集团·阿
 
 *2026-12-26 10:57｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9c541d7dec4a3083de1b30653d158e486b2f2d42ed4b1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9c541d7dec4a3083de1b30653d158e486b2f2d42ed4b1?w=800&ssl=1&quality=75"></div>
 
 （爱极乐26日马新社讯）高教部副部长阿当阿里说，尽管高教部长的去留尚未有定案，但部门各项事务如常推进。
 
@@ -309,80 +371,6 @@ Mycc与政府部门联手打击围标集团·阿
 “我们要确保校方管理层及讲师都有机会作出解释，因为此事不仅涉及记者会上提出的问题，还有其他需要深究的前因后果。”
 
 標籤：高教部长去留至今未定案·阿当阿里：部门如常运作、news malaysia
-
-
----
-### “我照亮你”倒数6天 · 各界名人亮相新年游行
-
-*2026-12-27 11:39｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F94f01fa2fdfe9ae52de0f4533b2939a86b30887bbbfb0&q=75"></div>
-
-（布城27日马新社讯）配合迈向城市可持续照明创新项目的第二届“我照亮你”（I Lite U 2.0），民众将有机会于明年1月2日参与新年游行庆典活动，共庆马来西亚70年辉煌成就。
-
-根据房屋及地方政府部面子书专页发布的帖文，该庆典的口号为“点亮你心中的冠军”（Nyalakan Juara Dalam Dirimu），活动将从当天晚上8时开始在吉隆坡柏威年举行，并由首相拿督斯里安华主持亮灯仪式。
-
-“I LITE U”是迈向城市化的基础设施、照明、创新、科技及生态可持续发展的缩写，这是一项照明创新倡议，旨在美化城市环境，使其更具可持续性、永续及宜居。
-
-早前，房屋及地方政府部长倪可敏说，上一届活动录得线上观看超过1亿次，尤其是奥斯卡影后丹斯里杨紫琼亮相所带动的观看量。
-
-他提到，2027年度的“我照亮你”活动则有来自不同领域的多名我国杰出人物出席，包括杨紫琼、乐坛天后拿督斯里茜蒂诺哈丽莎、壁球传奇拿督妮科大卫、羽球名将拿督李宗伟、残奥羽球金牌得主谢儮好、高塔竞速世界冠军苏为庆、2026年世界小姐季军塔努希雅，以及摇滚天后艾拉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc44c0574d8aa71a06789c2767486e7556add90c2ee845-medium&q=75"></div>
-
-標籤：“我照亮你”倒数6天 · 各界名人亮相新年游行、news malaysia
-
-
----
-### 外劳体检收费案：驻尼泊尔外交官再延扣3天
-
-*2026-12-26 14:38｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07deec993b917e48820d0d41d4dacb476b2cc79216594&q=75"></div>
-
-（布城26日马新社讯）涉嫌收贿的大马驻尼泊尔外交官延扣期再延长3天至29日，以协助调查涉及生物医药系统（BMS）体检费用案件。
-
-推事依扎祖莱卡今日在布城推事庭批准反贪污委员会的申请，延长这名40多岁男子的延扣期限。
-
-消息人士指出，嫌犯涉嫌收受两家公司的贿金，作为协助它们继续向有意赴马工作的尼泊尔员工，收取每人3000尼泊尔卢比的BMS费用。
-
-“反贪会初步调查发现，从2019年至2024年期间，所收取的BMS费用总额约达4600万令吉。”
-
-反贪会主席拿督斯里阿都哈林证实，此案援引2009年反贪污委员会法令第16条文调查。
-
-日前，推事依兹琳批准延扣嫌犯3天，从周四起至今日。
-
-这名男子于周三下午约4时，前往布城反贪会总部录供时被捕。
-
-標籤：外劳体检收费案：驻尼泊尔外交官再延扣3天、news malaysia
-
-
----
-### 安华：严打舞弊与滥权·遏制公帑流失绝不妥协
-
-*2026-12-25 18:26｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0014659d99c8767a227a4e5375f1a036b2e444996af6&q=75"></div>
-
-（浮罗交怡25日马新社讯）首相拿督斯里安华警告将采取更严厉的行动，以打击任何一方涉及舞弊、造成公帑流失及滥用职权的行为。
-
-他说，遏制资源流失的努力绝不容妥协，即使此举可能引起特定方面的不满，尤其是受执法行动影响的人士。
-
-他说，必须优先遏制国家资源流失，因为利用在政府、各局及机构任职之便聚敛个人财富的行为，不能再放任下去。
-
-安华也是内政部长，他今天在阿依沙清真寺完成周五聚礼后说，这包括将合约、工程及奖学金批给家人，或让不符资格者凭借与特定人士的关系受惠。
-
-“明明不符合资格，只因为是我们的子女亲属，我们就批给他们。无论是合约、工程还是奖学金，这种行为都必须杜绝。我们希望所有孩子都能参与竞争，要给他们机会，公平对待他们。”
-
-首相说，应根据资格及公平原则给予各方机会，而非以亲属关系或个人利益为考量。
-
-此外，他指出，大马皇家警察、大马反贪污委员会及其他执法机构积极采取行动，成功揭发更多犯罪及舞弊活动。
-
-“所以有人说，现在看来有很多案件被揭发。没错，因为警方、反贪会及各执法机构如今采取更严厉及强硬的行动。”
-
-安华指出，国家安全取决于能否专注经济发展、维护人民尤其是低收入群体的福祉，以及遏制资源流失。
-
-標籤：安华：严打舞弊与滥权·遏制公帑流失绝不妥协、news malaysia
 
 
 ---
@@ -586,11 +574,101 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 
 ---
+### 军方随时准备助丹州应对水灾·沿海及易淹水区居民须防水患
+
+*2026-12-26 12:48*
+
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div>
+
+普通新闻
+
+26/12/2026 12:48 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1d78dc75ed0a8a67658566745b77530767dd402e267c7&q=75"></div>
+
+（哥打峇鲁26日马新社讯）大马武装部队总司令丹斯里马烈拉萨上将指出，武装部队及其他安全机构时时准备就绪，以协助吉兰丹人民应对东北季风期间可能发生的水灾。
+
+他说，尽管当前的天气尚未导致水位明显上涨，居民仍须时刻保持警惕，尤其是住在沿海及水灾风险区的居民。
+
+他在甘榜沙柏（Kampung Sabak）昌明领养村计划主持推介礼时说：“有些地区可能已很久没发生水灾，但这不意味着往后不会发生，因为我们过去也曾经历意料之外的大水灾。
+
+“全球气候正在变化，任何事都可能发生。因此，居民须时刻做好准备。”
+
+马烈拉萨指出，武装部队、大马民防部队、大马海事执法机构、大马皇家警察及消拯局随时准备联手展开水灾救援行动，尤其是在经常遭遇水灾的丹州。
+
+他说，多次应对水灾的经验，让丹州相关机构得以做好更充分的准备，以展开救援行动及援助居民。
+
+“武装部队及其他机构随时准备协助丹州人民应对水灾。”
+
+他说，各方在通常持续至2月底或3月初的雨季期间，须时刻保持戒备，同时确保各机构与州政府之间的协调工作顺利进行。
+
+回顾在格拉那（Kok Lanas）英雄村军营（Kem Desa Pahlawan）皇家马来军团第16营服役的经历，马烈拉萨指出，当年他负责的水灾救援范围涵盖巴西富地，当地在落实防洪工程前经常面对水位上涨的问题。
+
+他说，兰斗班让由于毗邻哥乐河，至今仍是水灾频发的地区之一。
+
+KEYWORDS
+
+30m ago
+
+2m ago
+
+14m ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fkerjaya.png&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fen%2Fassets%2Fimg%2Fbnr-hubungi-kami.jpg&q=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2FfotoBERNAMA-eng.png&q=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2652065#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_left.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Farrow_right.svg&q=75"></div>
+
+
+---
 ### 国行：银行体系稳健存款安全·民众可通过多种渠道办理交易
 
 *2026-12-26 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0b7253be856a3384ba1dfae586de066e5e736337314ac&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0b7253be856a3384ba1dfae586de066e5e736337314ac?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡26日马新社讯）国家银行强调，国内银行体系依然稳健，存放在各银行机构中的存款安全无虞。
 
@@ -622,13 +700,13 @@ UNIMAS经济与商业学院高级讲师柯丽雅康杜博士对800名学生的�
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d2499d54f1257731e0c8b375c89c906d6b29211532b24?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -678,7 +756,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -722,7 +800,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -764,7 +842,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -818,7 +896,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -852,7 +930,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -880,7 +958,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 16:23｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -900,7 +978,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-14 16:24｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -916,7 +994,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -946,7 +1024,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -986,7 +1064,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1012,7 +1090,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 

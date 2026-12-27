@@ -1,14 +1,14 @@
-### Police investigating double murderer Simon Levy over new sexual assault reports
+### England faces more water restrictions this summer unless heavy rain falls
 
-*2026-12-26 13:35*
+*2026-12-27 05:08*
 
-Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
 
 
 ---
-### Hezbollah's top military commander targeted in air strike, Israel says
+### Hezbollah's top military commander killed in Israeli air strike
 
-*2026-12-27 00:38*
+*2026-12-27 06:48*
 
 It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 
@@ -19,14 +19,6 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 *2026-12-27 00:40*
 
 Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
-
-
----
-### Finland accuses Russia of new airspace violation, days after shooting down suspected missile
-
-*2026-12-26 16:48*
-
-Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 
 
 ---
@@ -51,6 +43,14 @@ UN ambassador Mike Waltz's remarks come as speculation grows that the US is cons
 *2026-12-26 13:18*
 
 The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+
+
+---
+### Police investigating double murderer Simon Levy over new sexual assault reports
+
+*2026-12-26 13:35*
+
+Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
 
 
 ---
@@ -206,6 +206,22 @@ Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may n
 
 
 ---
+### The basketball player who has a whole tribe watching him
+
+*2026-12-27 06:16*
+
+RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.
+
+
+---
+### 'She's world class' - Greaves' stock continues to rise
+
+*2026-12-27 06:23*
+
+Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+
+
+---
 ### Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings
 
 *2026-12-26 22:00*
@@ -219,14 +235,6 @@ How Newcastle and Man City players rated following their Premier League match.
 *2026-12-26 21:16*
 
 Andoni Iraola says referee Darren England made "a lot of mistakes in a row" leading up to Hull's equaliser against Liverpool.
-
-
----
-### Ngumoha shines but Isak poor - player ratings for Hull v Liverpool
-
-*2026-12-26 19:34*
-
-How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.
 
 
 ---

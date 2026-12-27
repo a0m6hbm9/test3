@@ -1,8 +1,20 @@
+### Flu outbreak may last till CNY, says expert
+
+*2026-12-27 13:15*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882981_1_20261227130859.jpg?w=1200&ssl=1&quality=75"></div>
+
+David Hui says the current flu outbreak is lasting longer than usual. Photo: RTHK
+
+Respiratory health expert David Hui on Sunday said the flu outbreak in the city had yet to reach its peak and might last until the Lunar New Year holiday. This came as health authorities said Hong Kong had recorded 33 cases of severe paediatric influenza infections since it entered the influenza season in late June. Speaking after a TV programme, Hui said the city recorded more serious cases among children because the current outbreak is lasting longer. “For four consecutive weeks, the flu positive rate among respiratory tract samples has been on the rise,” he said. “And with other data – such as hospital admissions, outpatient consultations, outbreaks in care homes and schools, sewage surveillance – all of them are rising, so the outbreak has not yet peaked. “The outbreak may continue for several more weeks, and even last until the Lunar New Year holiday.” Hui said the pattern of flu seasons had changed after the Covid-19 pandemic, meaning the winter influenza season may not fall between January and March. He said people should get vaccinated as soon as possible if surveillance indicators for flu go up.
+
+
+---
 ### Observatory logs min temperature of 8.8 degrees
 
 *2026-12-27 12:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882976_1_20261227113946.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Observatory called on the public to stay warm. File photo: RTHK
 
@@ -14,7 +26,7 @@ The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday 
 
 *2026-12-27 12:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882975_1_20261227113520.jpg?w=1200&ssl=1&quality=75"></div>
 
 Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
 
@@ -28,7 +40,7 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 
 Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882974_1_20261227113202.jpg?w=1200&ssl=1&quality=75"></div>
 
 The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
@@ -40,7 +52,7 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 
 *2026-12-27 10:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882972_1_20261227105630.jpg?w=1200&ssl=1&quality=75"></div>
 
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
@@ -52,7 +64,7 @@ Cuban President Miguel Diaz-Canel declared on Saturday that his country would no
 
 *2026-12-27 10:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882969_1_20261227103108.jpg?w=1200&ssl=1&quality=75"></div>
 
 Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
 
@@ -64,7 +76,7 @@ Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after
 
 *2026-12-27 07:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882964_1_20261227075837.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882964_1_20261227075837.jpg?w=1200&ssl=1&quality=75"></div>
 
 Red Cross workers disinfect a hospital, as aid agencies battle an Ebola outbreak involving the Bundibugyo strain in Democratic Republic of Congo. File photo: Reuters
 
@@ -76,7 +88,7 @@ The Ebola epidemic striking the Democratic Republic of the Congo has killed more
 
 *2026-12-27 07:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882962_1_20261227074845.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882962_1_20261227074845.jpg?w=1200&ssl=1&quality=75"></div>
 
 Israeli right-wing supporters protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv
 
@@ -88,7 +100,7 @@ Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli
 
 *2026-12-27 07:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882961_1_20261227073232.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882961_1_20261227073232.jpg?w=1200&ssl=1&quality=75"></div>
 
 Manchester City's Erling Haaland celebrates scoring their first goal. Photo: Reuters
 
@@ -100,7 +112,7 @@ Manchester City beat Newcastle 2-1 to cut Arsenal's Premier League lead to three
 
 *2026-12-26 22:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882943_1_20261226222716.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882943_1_20261226222716.jpg?w=1200&ssl=1&quality=75"></div>
 
 Mahamat Idriss Deby says operations to find the militants were ongoing. File photo: Reuters
 
@@ -112,7 +124,7 @@ The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram mil
 
 *2026-12-26 22:19*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882942_1_20261226221945.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882942_1_20261226221945.jpg?w=1200&ssl=1&quality=75"></div>
 
 Authorities say the crowd surged and broke through the main gate, triggering the crush. Photo: Reuters
 
@@ -136,7 +148,7 @@ Evening News on TV32 - Dec 26
 
 Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took to the streets on Saturday and som...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882934_1_20261226194327.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882934_1_20261226194327.jpg?w=1200&ssl=1&quality=75"></div>
 
 Security forces guard the Benapole crossing where Sheikh Hasina plans to return on Monday. Photo: Reuters
 
@@ -150,7 +162,7 @@ Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took
 
 Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Christmas ceasefire ended, killing one...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882922_1_20261226172124.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882922_1_20261226172124.jpg?w=1200&ssl=1&quality=75"></div>
 
 A resident walks on a dark street near a cafe powered by a generator during a power blackout in Kyiv after critical civil infrastructure was hit by Russian missile and drone strikes earlier. Photo: Reuters
 
@@ -162,7 +174,7 @@ Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Chr
 
 *2026-12-26 17:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882915_1_20261226163852.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882915_1_20261226163852.jpg?w=1200&ssl=1&quality=75"></div>
 
 New Chitose on Hokkaido is one of the airports inundated with snow. Photo: AFP
 
@@ -174,7 +186,7 @@ Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday,
 
 *2026-12-26 17:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882909_1_20261226170137.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882909_1_20261226170137.jpg?w=1200&ssl=1&quality=75"></div>
 
 The observatory has warned that it will be very cold in the New Territories on Saturday night and Sunday morning. Photo: RTHK
 
@@ -597,15 +609,3 @@ Tottenham have agreed to sell out-of-favour forward Richarlison to Trabzonspor i
 The six-month extension of the US-China trade truce lifted spirits on Wall Street. File photo: Reuters
 
 Global stocks rose on Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports. "Investors have been unwrapping a little more good news, with the extension of the US-China trade truce lifting spirits," which could help underpin global growth next year, said Susannah Streeter, chief investment strategist at Wealth Club. Wall Street opened higher and stayed in positive territory throughout a sleepy holiday-shortened session. The Dow led the major indices with a 0.9 percent gain. In Europe, London and Paris closed higher after a half-day of holiday eve trading. Frankfurt was closed. That followed a largely positive day in Asia, where tech-heavy indices in Tokyo and Seoul climbed, along with Hong Kong, while Shanghai dipped. China said on Thursday it will maintain "constructive communication" with the United States, as the world's top two economies stave off an all-out trade war. While a six-month extension to the truce was largely expected, it had been thrown into doubt after US lawmakers passed legislation this week to tighten export controls on chips crucial to artificial intelligence. Beijing and the European Union both hit out at the proposed curbs, which come after a scandal at AI giant Nvidia involving its CEO Jensen Huang. US President Donald Trump told NBC on Thursday that he had misgivings about the bill but would not veto it. Sentiment was also helped by a drop in oil prices, which came after the US president said in a news conference with Israel's new Prime Minister Gadi Eisenkot that he had no "immediate" plans to resume attacks on Iran. Still, strikes in the Middle East continue, with tankers and other transport ships in the region targeted on a regular basis. Analysts have also pointed to seasonal dynamics, with late December historically a strong period for equities. "Markets are well positioned for further upside into year-end, as the tape is likely to be dull amidst minimal hurdles in the next few sessions in light of a lack of economic data and corporate earnings reports," said Jose Torres of Interactive Brokers. In company news, Japanese car giant Nissan Motor soared more than 14 percent after reports it had begun talks with Toyota over cooperation on engines for hybrid vehicles. And Carlsberg India surged more than 20 percent on its market debut in Mumbai, after raising nearly US$400 million in its initial public offering. The S&P 500 rose 0.7 percent, to 7,431, the Dow rose 0.9 percent to 50,539, while the Nasdaq rose 0.6 percent, to 25,187. (AFP)
-
-
----
-### Trump says he will not veto chip export control bill
-
-*2026-12-25 06:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882782_1_20261225054045.jpg&q=75"></div>
-
-US President Donald Trump told NBC News he would sign the bill. File photo: Reuters
-
-US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export controls on semiconductor chips, despite having reservations about a measure that could invite retaliation from Beijing. "I think it's a bill that can cause lots of problems but I'm going to sign it," Trump told US broadcaster NBC News. "I'm not going to do a veto." Congress this week passed the comprehensive bill, which tightens export controls for semiconductor chips that are vital to the development of artificial intelligence technology. The bill passed with broad bipartisan support in both the House and the Senate, and any veto by Trump – which he had earlier hinted he might use – would likely not have stood for long. China has strongly opposed the new curbs, with Foreign Ministry spokesman Guo Jiakun saying on Thursday that the new bill "severely damages" relations. (AFP)

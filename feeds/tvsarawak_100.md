@@ -1,3 +1,63 @@
+### 明年首季检讨内阁表现 阿邦佐要求交出实绩
+
+*2026-12-27 05:37｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-5-3.png?w=800&ssl=1&quality=75"></div>
+
+（古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，检讨工作将重点评估各部门在落实施政重点、工作目标及预期成果方面的进展，确保各部门履行职责，并按计划推进各项工作。
+
+他说，身为砂总理，他将全面监督各部门运作，确保各项政策、发展计划及措施得到有效协调和落实，并符合砂整体发展方向。
+
+阿邦佐哈里强调，新内阁成员的遴选经过审慎考量，兼顾族群平衡，确保砂多元族群获得公平代表。
+
+“委任新面孔及年轻成员，也体现砂政府对领导层新老交替及接班人培养的重视，确保砂在2030年及未来发展具有延续性。”
+
+他强调，年轻领袖将有机会累积经验、提升领导能力，为未来肩负更大责任做好准备，而资深内阁成员则可凭借丰富经验，为新一代领袖提供指导。
+
+阿邦佐哈里也要求所有内阁成员秉持廉正、尽责及问责精神，以果断领导、有效执行力及可衡量的施政成果，兑现对人民的承诺，不负人民所托。
+
+
+---
+### 砂新内阁48人阵容出炉 华裔正副部长职务迎调整
+
+*2026-12-27 05:25｜更新：2026-12-27 06:53｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T110351.403.png?w=800&ssl=1&quality=75"></div>
+
+（古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里今天公布新一届砂内阁名单，除了他本人及3名副总理，新内阁还包括11名其他正部长和33名副部长，整个行政团队共有48人。
+
+除了扩大内阁阵容，砂政府也重新整合多个部门，并调整部长职务及管辖范围，涵盖能源、新经济、财政、基本建设、数码科技及社会发展等领域。
+
+根据最新公布的内阁名单，阿邦佐哈里将亲自掌管能源与新经济部，负责新能源、绿色能源、石油与天然气、循环经济，以及砂未来主权财富基金等事务。
+
+砂督区议员拿督依布拉欣巴基则获擢升为能源与新经济部第二部长。
+
+3名副总理方面，拿督阿玛道格拉斯将掌管财政部与基本建设及港口发展部，交通事务也纳入其管辖范围。
+
+拿督阿玛阿旺登雅则掌管土地发展及规划、城市化、房屋及环境部，负责天然资源、土地管理、城市规划、房屋发展及环境等事务。
+
+拿督阿玛沈桂贤继续掌管公共卫生及地方政府部，原有的房屋事务则划归阿旺登雅所领导的部门。
+
+华裔正副部长人事安排方面，原任砂旅游、创意产业及表演艺术部副部长兼砂人联党秘书长拿督陈超耀，获擢升为正部长，掌管青年及体育部。
+
+副部长方面，拿督程明智转任法律及社会发展部副部长，主管法律事务。
+
+钱进一受委为土地发展及规划、城市化、房屋及环境部副部长，负责安置及徙置事务。
+
+峇都吉当区议员拿督罗克强及马拉端区议员拿督陈冠勋双双受委为副部长，分别主管交通及家庭福祉事务。
+
+值得关注的是，原任砂交通部长拿督斯里李景胜未列入新内阁名单，转任砂交通部顾问。
+
+此外，哥打圣淘沙区议员叶耀星则获委为砂议会副议长。
+
+相较于2021年砂选举后组成的内阁，本届正部长人数由10人增至14人，副部长则由26人增至32人。
+
+连同砂总理在内，新一届砂政府行政团队由原有37人扩大至47人，增加了10人。
+
+
+---
 ### 多区自来水反复浑浊 张庆信促水务公司彻查
 
 *2026-12-26 10:00｜Wee Sing Chia*
@@ -44,7 +104,7 @@
 
 张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-17.48.57.jpeg&q=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.48.57.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
 
 
 ---
@@ -52,7 +112,7 @@
 
 *2026-12-26 09:39｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-78.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-78.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋26日讯）砂元首敦旺朱乃迪与砂元首后杜潘弗兹雅，今日出席在古晋圣多玛教堂举办的圣诞节开放门户活动。元首伉俪抵达时，受到砂总理阿邦佐哈里与其千金达央诺姬韩的迎接。
 
@@ -68,7 +128,7 @@
 
 *2026-12-26 09:35｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot_2026_1226_104353.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot_2026_1226_104353.png?w=800&ssl=1&quality=75"></div>
 
 （古晋26日讯）砂工商联合总会会长拿督蔡文铎衷心祈愿联邦政局能够早日恢复稳定，并呼吁各政党领袖摒弃政治歧见，以国家利益和人民福祉为重，超越党派利益。
 
@@ -98,7 +158,7 @@
 
 砂拉越政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-79.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-79.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋26日讯）砂政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
 
@@ -120,24 +180,6 @@
 
 
 ---
-### 【气象局警报】砂多地料迎2天持续降雨
-
-*2026-12-26 08:40｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F943750153_2238918390310511_5749616253552050222_n.jpg&q=75"></div>
-
-（古晋26日讯）大马气象局在今天下午2点发布持续降雨警报，预测西马东海岸、柔佛部分地区，以及砂拉越多个省份，未来几天将迎来持续降雨。
-
-根据气象局文告，当局预测砂拉越南部多个地区将从下周一起迎来连续降雨。受影响的地区包括古晋、三马拉汉、西连，以及木中省的浮刹和甲望，还有斯里阿曼省的龙芽和板督。
-
-气象局指出，这波持续降雨预计将从下星期一（12月28日）持续至星期二（12月29日）。
-
-西马方面，受影响的地区包括登嘉楼全境、彭亨的关丹、北根和云冰，以及柔佛的丰盛港和哥打丁宜。当地预料将持续降雨至星期天（12月27日）。
-
-当局促请受影响地区的民众提高警惕，时刻留意最新天气变化，并提前做好防范准备。
-
-
----
 ### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
 
 *2026-12-26 07:33｜Bernama*
@@ -151,28 +193,6 @@ MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh 
 Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
 
 Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
-
-
----
-### Polis rampas 31.40 gram Erimin 5 di Jalan Song
-
-*2026-12-26 04:17｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KCH-IPD-ERAMIN.jpg&q=75"></div>
-
-KUCHING, 26 Dis: Seorang lelaki berusia 33 tahun ditahan polis selepas disyaki memiliki dadah jenis Erimin 5 seberat 31.40 gram dalam operasi di Jalan Song di sini, kelmarin.
-
-Suspek ditahan sepasukan pegawai dan anggota Jabatan Siasatan Jenayah Narkotik (JSJN) Ibu Pejabat Polis Kontinjen (IPK) Sarawak kira-kira jam 3.20 petang ketika berada di hadapan sebuah kedai di kawasan berkenaan.
-
-Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, hasil pemeriksaan terhadap suspek menemukan dadah disyaki jenis Pil Erimin 5 dengan berat keseluruhan 31.40 gram, yang dianggarkan bernilai RM2,260.
-
-“Ujian saringan awal air kencing terhadap suspek turut didapati positif dadah jenis Benzo, manakala semakan mendapati lelaki berkenaan mempunyai satu rekod jenayah lampau.
-
-“Kes disiasat mengikut Seksyen 39A(2) Akta Dadah Berbahaya 1952,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember ini mengikut Seksyen 117 Kanun Prosedur Jenayah bagi membantu siasatan.
-
-“Kejayaan tangkapan itu hasil risikan berterusan serta kerjasama orang awam dalam usaha membanteras kegiatan pengedaran dan penyalahgunaan dadah,” tegasnya. – TVS
 
 
 ---
@@ -198,11 +218,57 @@ Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.
 
 
 ---
+### Lelaki dikhuatiri dibaham buaya di Sungai Lasun belum ditemui
+
+*2026-12-26 13:29｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T202252.405.jpg?w=800&ssl=1&quality=75"></div>
+
+LAHAD DATU, 26 Dis: Seorang lelaki berusia 45 tahun yang dipercayai dibaham buaya ketika memancing di Sungai Lasun, di sini, masih belum ditemukan selepas operasi mencari dan menyelamat (SAR) memasuki hari kedua hari ini.
+
+Operasi pencarian hari ini diperluas kepada radius 10 kilometer berbanding tiga kilometer semalam dari lokasi terakhir mangsa dilaporkan hilang.
+
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sabah dalam kenyataan memaklumkan tiga bot digunakan bagi memperluas kawasan pencarian dengan tumpuan di permukaan sungai.
+
+“Semasa operasi SAR dijalankan pasukan penyelamat menjumpai seekor buaya bersaiz besar dan petugas Jabatan Hidupan Liar telah melepaskan satu das tembakan ke arah buaya berkenaan,” menurut kenyataan itu.
+
+Bagaimanapun, tiada maklumat lanjut mengenai keadaan reptilia berkenaan atau sama ada ia terbabit dalam kejadian itu.
+
+Dalam kejadian kira-kira jam 12.30 tengah hari pada Khamis, mangsa bersama adik iparnya sedang memancing dengan menaiki sebuah perahu sebelum mangsa yang berada di bahagian belakang perahu dipercayai disambar buaya dan ditarik ke dalam sungai.
+
+Adik ipar mangsa menunggu kira-kira 20 minit di lokasi kejadian sebelum beredar untuk mendapatkan bantuan dan membuat laporan polis.
+
+JBPM menerima panggilan kecemasan pada jam 7.39 pagi semalam sebelum menggerakkan lima anggota dari Balai Bomba dan Penyelamat (BBP) Lahad Datu ke lokasi kejadian.
+
+Operasi bersepadu itu turut disertai Polis Diraja Malaysia (PDRM), Jabatan Hidupan Liar (JHL), Angkatan Pertahanan Awam Malaysia (APM) dan Pasukan Gerakan Am (PGA).
+
+Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditemukan dan akan disambung semula esok. – TVS
+
+
+---
+### 【气象局警报】砂多地料迎2天持续降雨
+
+*2026-12-26 08:40｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/943750153_2238918390310511_5749616253552050222_n.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋26日讯）大马气象局在今天下午2点发布持续降雨警报，预测西马东海岸、柔佛部分地区，以及砂拉越多个省份，未来几天将迎来持续降雨。
+
+根据气象局文告，当局预测砂拉越南部多个地区将从下周一起迎来连续降雨。受影响的地区包括古晋、三马拉汉、西连，以及木中省的浮刹和甲望，还有斯里阿曼省的龙芽和板督。
+
+气象局指出，这波持续降雨预计将从下星期一（12月28日）持续至星期二（12月29日）。
+
+西马方面，受影响的地区包括登嘉楼全境、彭亨的关丹、北根和云冰，以及柔佛的丰盛港和哥打丁宜。当地预料将持续降雨至星期天（12月27日）。
+
+当局促请受影响地区的民众提高警惕，时刻留意最新天气变化，并提前做好防范准备。
+
+
+---
 ### 古晋南市深化对华交流 青年计划开启合作新篇章
 
 *2026-12-26 08:38｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-15.25.02.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-15.25.02.jpeg?w=800&ssl=1&quality=75"></div>
 
 （中国镇江26日讯）古晋南市市政局与中国江苏省镇江市进一步深化长期友好关系，双方正式签署《青年交流计划协议》，为两市双边合作开启新篇章。
 
@@ -248,7 +314,7 @@ Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.
 
 *2026-12-26 07:26｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KUCHING-ZAIMZHARFAN-ABANGJOHARI-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KUCHING-ZAIMZHARFAN-ABANGJOHARI-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋26日讯）砂政党联盟（GPS）将继续支持由首相拿督斯里安华领导的团结政府，直至国会解散。
 
@@ -274,7 +340,7 @@ Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.
 
 *2026-12-26 04:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2023/04/PIXX-20230419-ENVATO-COVID-SWABTEST.jpg?w=800&ssl=1&quality=75"></div>
 
 （希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
 
@@ -294,7 +360,7 @@ Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.
 
 *2026-12-26 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
 
@@ -318,7 +384,7 @@ Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.
 
 *2026-12-26 03:22｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
 
@@ -344,39 +410,11 @@ Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.
 
 
 ---
-### Lelaki dikhuatiri dibaham buaya di Sungai Lasun belum ditemui
-
-*2026-12-26 13:29｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T202252.405.jpg&q=75"></div>
-
-LAHAD DATU, 26 Dis: Seorang lelaki berusia 45 tahun yang dipercayai dibaham buaya ketika memancing di Sungai Lasun, di sini, masih belum ditemukan selepas operasi mencari dan menyelamat (SAR) memasuki hari kedua hari ini.
-
-Operasi pencarian hari ini diperluas kepada radius 10 kilometer berbanding tiga kilometer semalam dari lokasi terakhir mangsa dilaporkan hilang.
-
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sabah dalam kenyataan memaklumkan tiga bot digunakan bagi memperluas kawasan pencarian dengan tumpuan di permukaan sungai.
-
-“Semasa operasi SAR dijalankan pasukan penyelamat menjumpai seekor buaya bersaiz besar dan petugas Jabatan Hidupan Liar telah melepaskan satu das tembakan ke arah buaya berkenaan,” menurut kenyataan itu.
-
-Bagaimanapun, tiada maklumat lanjut mengenai keadaan reptilia berkenaan atau sama ada ia terbabit dalam kejadian itu.
-
-Dalam kejadian kira-kira jam 12.30 tengah hari pada Khamis, mangsa bersama adik iparnya sedang memancing dengan menaiki sebuah perahu sebelum mangsa yang berada di bahagian belakang perahu dipercayai disambar buaya dan ditarik ke dalam sungai.
-
-Adik ipar mangsa menunggu kira-kira 20 minit di lokasi kejadian sebelum beredar untuk mendapatkan bantuan dan membuat laporan polis.
-
-JBPM menerima panggilan kecemasan pada jam 7.39 pagi semalam sebelum menggerakkan lima anggota dari Balai Bomba dan Penyelamat (BBP) Lahad Datu ke lokasi kejadian.
-
-Operasi bersepadu itu turut disertai Polis Diraja Malaysia (PDRM), Jabatan Hidupan Liar (JHL), Angkatan Pertahanan Awam Malaysia (APM) dan Pasukan Gerakan Am (PGA).
-
-Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditemukan dan akan disambung semula esok. – TVS
-
-
----
 ### 安华：仍获128名国会议员支持 无需解散国会
 
 *2026-12-25 09:06｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
 
@@ -402,7 +440,7 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 *2026-12-25 08:14｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
 
@@ -430,7 +468,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
@@ -445,43 +483,3 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 “经进一步检查发现，受害者的TNG账户余额增加了约6000令吉，但她最终仍蒙受约1万7000令吉的净损失。”
 
 此案目前援引《刑事法典》第420条文（诈骗）展开调查。
-
-
----
-### 菲律宾再声索沙巴 大马：毫无根据
-
-*2026-12-25 03:46｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
-
-（吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
-
-外交部今日发文告指出，马来西亚断然拒绝菲律宾外交部于12月23日对沙巴任何部分提出毫无根据的主张。
-
-外交部强调，沙巴的地位已是定论，是马来西亚不可分割的一部分。
-
-菲律宾外交部周三发表声明表示，该国从未放弃对沙巴部分地区的主权声索，并声称有关主张具有历史及法律依据，理由是菲律宾为苏禄苏丹国主权的继承者。
-
-声明指出，马尼拉将继续依据国际法，通过和平方式维护有关主张。
-
-有关声明是在7名菲律宾公民于本月17日被判刑后发表。这7人此前在沙巴水域被扣留，并承认涉及枪械及移民事务的罪名。
-
-7人随后于12月17日认罪，因涉及移民违法、非法持有枪械及弹药等罪名，各被判处15年监禁。
-
-其中5人另被判处最多24下鞭刑，另外两人则因年龄因素获豁免鞭刑。
-
-
----
-### 安华：珍惜多元文化 巩固国家团结
-
-*2026-12-25 03:35｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
-
-（吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
-
-他表示，宗教、种族及文化差异不应成为彼此之间的隔阂，反之，应成为建设一个更加成熟、团结及相互理解社会的基础。
-
-安华周四通过脸书发文表示，他与夫人拿督斯里旺阿兹莎，向马来西亚全体基督徒致以圣诞节祝福。
-
-他也呼吁全民携手维护社会和谐与团结，确保每一位人民，无论来自何种背景，都能在和平的环境中生活，彼此尊重，并建立相互信任的关系。

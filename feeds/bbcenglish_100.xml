@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T02:07:06+00:00</updated>
+  <updated>2026-12-27T06:48:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,24 +11,24 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cj4ggx43ek5po</id>
-    <title>Police investigating double murderer Simon Levy over new sexual assault reports</title>
-    <updated>2026-12-26T13:35:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+    <id>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo</id>
+    <title>England faces more water restrictions this summer unless heavy rain falls</title>
+    <updated>2026-12-27T05:08:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
-    <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
-    <published>2026-12-26T13:35:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo"/>
+    <summary>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.</summary>
+    <published>2026-12-27T05:08:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
-    <title>Hezbollah's top military commander targeted in air strike, Israel says</title>
-    <updated>2026-12-27T00:38:41+00:00</updated>
+    <title>Hezbollah's top military commander killed in Israeli air strike</title>
+    <updated>2026-12-27T06:48:17+00:00</updated>
     <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
     <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
-    <published>2026-12-27T00:38:41+00:00</published>
+    <published>2026-12-27T06:48:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo</id>
@@ -39,16 +39,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"/>
     <summary>Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.</summary>
     <published>2026-12-27T00:40:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo</id>
-    <title>Finland accuses Russia of new airspace violation, days after shooting down suspected missile</title>
-    <updated>2026-12-26T16:48:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"/>
-    <summary>Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.</summary>
-    <published>2026-12-26T16:48:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
@@ -79,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o"/>
     <summary>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.</summary>
     <published>2026-12-26T13:18:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cj4ggx43ek5po</id>
+    <title>Police investigating double murderer Simon Levy over new sexual assault reports</title>
+    <updated>2026-12-26T13:35:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
+    <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
+    <published>2026-12-26T13:35:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
@@ -271,6 +271,26 @@
     <published>2026-12-26T23:41:23+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o</id>
+    <title>The basketball player who has a whole tribe watching him</title>
+    <updated>2026-12-27T06:16:51+00:00</updated>
+    <content type="html"><![CDATA[<p>RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o"/>
+    <summary>RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.</summary>
+    <published>2026-12-27T06:16:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
+    <title>'She's world class' - Greaves' stock continues to rise</title>
+    <updated>2026-12-27T06:23:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
+    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
+    <published>2026-12-27T06:23:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo</id>
     <title>Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings</title>
     <updated>2026-12-26T22:00:02+00:00</updated>
@@ -289,16 +309,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo"/>
     <summary>Andoni Iraola says referee Darren England made "a lot of mistakes in a row" leading up to Hull's equaliser against Liverpool.</summary>
     <published>2026-12-26T21:16:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo</id>
-    <title>Ngumoha shines but Isak poor - player ratings for Hull v Liverpool</title>
-    <updated>2026-12-26T19:34:43+00:00</updated>
-    <content type="html"><![CDATA[<p>How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo"/>
-    <summary>How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.</summary>
-    <published>2026-12-26T19:34:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o</id>
