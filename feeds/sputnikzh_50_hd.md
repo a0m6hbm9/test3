@@ -1468,7 +1468,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / 俄罗斯联邦经济发展部新闻处
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/17/1049787822_0:0:2077:1168_1920x0_80_0_0_add9b231ab782fd502fd71d7c033c9ba.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>萨克森州州长米哈伊尔·克雷奇默 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F17%2F1049787822_0%3A0%3A2077%3A1168_1920x0_80_0_0_add9b231ab782fd502fd71d7c033c9ba.jpg&q=75"></div><p align="center"><em>萨克森州州长米哈伊尔·克雷奇默 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社柏林电 萨克森州州长米哈伊尔·克雷奇默表示，德国必须恢复从俄罗斯购买天然气和石油，因为对莫斯科实施的制裁正在严重损害德国自身。
 
@@ -1478,7 +1478,7 @@ LiveInternet counter /LiveInternet
 
 他还说：“我们实施的制裁对自己造成了巨大伤害”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/09/13/1032167059_0:408:3083:1641_1920x0_80_0_0_92db806e8ddb1cf3a7f41df050558df8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国议会 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F09%2F13%2F1032167059_0%3A408%3A3083%3A1641_1920x0_80_0_0_92db806e8ddb1cf3a7f41df050558df8.jpg&q=75"></div><p align="center"><em>德国议会 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
 
 標籤：国际、德国、俄罗斯、天然气、石油
 

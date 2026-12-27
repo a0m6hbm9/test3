@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T20:42:11+00:00</updated>
+  <updated>2026-12-27T21:18:52+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/qld-landlord-learns-difficulty-of-evicting-unapproved-tenants/107471744</id>
+    <title>Landlord shocked to learn of difficult process to evict extra tenants after arrest</title>
+    <updated>2026-12-27T21:18:52+00:00</updated>
+    <author>
+      <name>Lottie Twyford</name>
+    </author>
+    <content type="html"><![CDATA[<p>It has sparked calls to simplify the process, especially in extreme circumstances where a crime has been alleged to have occurred.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/qld-landlord-learns-difficulty-of-evicting-unapproved-tenants/107471744"/>
+    <summary>It has sparked calls to simplify the process, especially in extreme circumstances where a crime has been alleged to have occurred.</summary>
+    <category term="Rental Housing"/>
+    <published>2026-12-27T21:18:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260</id>
     <title>Heavy rain and strong winds expected from Tropical Low 04U</title>
@@ -40,7 +54,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522</id>
-    <title>This remote public pool servicing a region bigger than Victoria could close</title>
+    <title>This remote region's only swimming pool is at threat of closure</title>
     <updated>2026-12-27T20:33:41+00:00</updated>
     <author>
       <name>Elsie Lange</name>
@@ -143,7 +157,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724</id>
-    <title>PM avoids Trump blow-up while keeping China steady over 12 tumultuous months</title>
+    <title>Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval</title>
     <updated>2026-12-27T19:15:14+00:00</updated>
     <content type="html"><![CDATA[<p>Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
 </p>]]></content>
@@ -361,20 +375,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-27T07:52:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788</id>
-    <title>Quick hits: Cummins the batter, Ravindra the bowler and a special grab</title>
-    <updated>2026-12-27T07:39:27+00:00</updated>
-    <author>
-      <name>Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788"/>
-    <summary>A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-27T07:39:27+00:00</published>
   </entry>
 </feed>

@@ -1584,17 +1584,17 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-04 20:02｜更新：2026-12-05 20:02｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796385697.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75"></div>
 
 【簡琬真／新北報導】「從小和阿公、阿嬤、爸爸、媽媽都是講客語長大的，客家文化已經刻入身體裡。」月初才剛上任的 客家委員會 政務副主任委員徐佩鈴，今（4）天出席活動「2026後生行世界客家實習計畫」成果分享會，除了肯定青年赴海外交流，也分享個人在客委會的期待與展望。她表示，以前待在文化局、觀光局、教育局所有的經歷，好像都是為今天做準備，希望帶著這些經驗，在客委會深耕文化及觀光事務。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-42026.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>月初才剛上任的客家委員會副主任委員徐佩鈴，今（4）天現身第一場公開活動「2026後生行世界客家實習計畫」成果分享會。簡琬真攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-42026.webp&q=75"></div><p align="center"><em>月初才剛上任的客家委員會副主任委員徐佩鈴，今（4）天現身第一場公開活動「2026後生行世界客家實習計畫」成果分享會。簡琬真攝</em></p>
 
 徐佩鈴是來自台中東勢的客家人，說著道地大埔腔投入公眾事務，畢業於東吳大學中國文學系，一路從台中市東勢區公所區長做起，到台中市政府文化局港區藝術中心主任、交通部觀光局專門委員、嘉義縣文化觀光局局長，至今服務於客家委員會，擔任政務副主委一職。
 
 徐佩鈴說，很高興加入客委會大家庭，一起推動客家文化，在總統賴清德的「客家六箭」政策裡，與今天活動相關的就是客家青年，在記者會上，看到許多台灣後生一起了解客家文化，期待未來除了青年，也可以讓不同族群更加認識客家。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-file-1796382851.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家委員會副主任委員徐佩鈴肯定客家後生行世界的實習成果。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796382851.webp&q=75"></div><p align="center"><em>客家委員會副主任委員徐佩鈴肯定客家後生行世界的實習成果。客委會提供</em></p>
 
 徐佩鈴感慨地指出，下一代越來越少人會講客語，要致力保存客家文化，無論是用講的、文字或文化紀錄，都要存留下來，讓後生朋友記得自己是客家人，了解自己的文化與根源是從何而來。
 
@@ -1608,7 +1608,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-10 15:31｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
 
 【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
 
@@ -1704,7 +1704,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-11 14:55｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div>
 
 【要聞中心／綜合報導】國軍明年教召名單出爐，近期掀起新一波資格查詢熱潮。國防部今（11）天表示，在維持現行召訓天數、召訓次數及召集年限不變前提下，將每2年施訓1次，調整為為1年1次「固定編組、連訓4年、每次14天」，強化常、後備部隊戰力銜接。
 
@@ -1770,7 +1770,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 【生活中心／綜合報導】行政院力拚春節前普發現金1萬元，當心紅包錢還沒領到，詐騙先來攪局！財政部示警，普發1萬的官方網站尚未公布，也還沒開始發放，已有詐騙集團已蠢蠢欲動設下陷阱，提醒民眾提高警覺，政府不會發簡訊或電子郵件通知領錢及登錄，也不會用電話通知到ATM或網銀操作轉帳。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-twqr-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2026-1-1.webp&q=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
 
@@ -1924,7 +1924,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 文／梁芸齊 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E5%90%83%E5%96%9D%E5%8F%B0%E4%B8%89%E7%B7%9A_%E7%AE%97%E7%9B%A4%E5%AD%90-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%2590%2583%25E5%2596%259D%25E5%258F%25B0%25E4%25B8%2589%25E7%25B7%259A_%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590-jpg.webp&q=75"></div>
 
 坐落於新竹縣峨眉鄉的悅鄉田園，沿著台三線拐進赤柯山農路即可抵達，能在此邊遠眺新竹五峰山，邊吃著全系列的苦茶油料理。悅鄉田園創辦人黃守仁為人好客、風趣，就連主廚葉曼青也是朋友帶來用餐後才認識的，因理念契合，三不五時會來餐廳調整菜餚的風味、指導菜色。後來2位討論後，將經典料理調整成現代口味的《算盤子》，並融入這次浪漫台三線藝術季的實驗廚房菜單裡。
 
@@ -1932,11 +1932,11 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 雖然葉曼青的母親是雲南人、父親是山東人，但自小跟著是客家人，亦是醫生的姨丈在新竹縣新埔鎮長大，姨丈經常帶她吃許多酒家菜與客家菜。葉曼青表示，當時的「酒家」指高級飯店，亦是文人雅士聚會的場所，嘗試多元料理的兒時經驗，也培養出她對於味覺的敏銳度，以及勇於將客家菜與現代飲食習慣結合，去改良客家菜「鹹、油、香」的傳統印象中。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E7%AE%97%E7%9B%A4%E5%AD%90%E9%80%99%E9%81%93%E6%96%99%E7%90%86%E6%98%AF%E4%BB%A5%E8%8A%8B%E9%A0%AD%E6%90%93%E6%88%90%E7%9A%84%E7%90%83%E7%8B%80%E5%BD%A2%E5%A6%82%E7%AE%97%E7%9B%A4%E4%B8%8A%E7%9A%84%E5%AD%90%E6%89%80%E5%91%BD%E5%90%8D%E7%9A%84%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E7%25AE%2597%25E7%259B%25A4%25E5%25AD%2590%25E9%2580%2599%25E9%2581%2593%25E6%2596%2599%25E7%2590%2586%25E6%2598%25AF%25E4%25BB%25A5%25E8%258A%258B%25E9%25A0%25AD%25E6%2590%2593%25E6%2588%2590%25E7%259A%2584%25E7%2590%2583%25E7%258B%2580%25E5%25BD%25A2%25E5%25A6%2582%25E7%25AE%2597%25E7%259B%25A4%25E4%25B8%258A%25E7%259A%2584%25E5%25AD%2590%25E6%2589%2580%25E5%2591%25BD%25E5%2590%258D%25E7%259A%2584%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75"></div><p align="center"><em>《算盤子》這道料理是以芋頭搓成的球狀形如算盤上的子所命名的。鴻梅文創志業股份有限公司提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E8%80%81%E9%97%86%E9%BB%83%E5%AE%88%E4%BB%81%E8%88%87%E4%BE%86%E7%94%A8%E9%A4%90%E7%9A%84%E8%91%89%E6%9B%BC%E9%9D%92%EF%BC%8C%E7%90%86%E5%BF%B5%E5%A5%91%E5%90%88%EF%BC%8C%E6%88%90%E7%82%BA%E5%BE%8C%E7%BA%8C%E9%96%8B%E7%99%BC%E6%96%99%E7%90%86%E7%9A%84%E5%A5%BD%E5%A4%A5%E4%BC%B4%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E8%2580%2581%25E9%2597%2586%25E9%25BB%2583%25E5%25AE%2588%25E4%25BB%2581%25E8%2588%2587%25E4%25BE%2586%25E7%2594%25A8%25E9%25A4%2590%25E7%259A%2584%25E8%2591%2589%25E6%259B%25BC%25E9%259D%2592%25EF%25BC%258C%25E7%2590%2586%25E5%25BF%25B5%25E5%25A5%2591%25E5%2590%2588%25EF%25BC%258C%25E6%2588%2590%25E7%2582%25BA%25E5%25BE%258C%25E7%25BA%258C%25E9%2596%258B%25E7%2599%25BC%25E6%2596%2599%25E7%2590%2586%25E7%259A%2584%25E5%25A5%25BD%25E5%25A4%25A5%25E4%25BC%25B4%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75"></div><p align="center"><em>老闆黃守仁與來用餐的葉曼青，理念契合，成為後續開發料理的好夥伴。鴻梅文創志業股份有限公司提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/10/%E9%80%8F%E9%81%8E%E5%BA%97%E5%85%A7%E7%9A%84%E7%AA%97%E6%88%B6%E5%BE%80%E5%A4%96%E6%9C%9B%E5%8E%BB%E6%98%AF%E4%B8%80%E7%89%87%E8%8D%89%E5%9C%B0%E3%80%82%E9%B4%BB%E6%A2%85%E6%96%87%E5%89%B5%E5%BF%97%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8F%90%E4%BE%9B-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F10%2F%25E9%2580%258F%25E9%2581%258E%25E5%25BA%2597%25E5%2585%25A7%25E7%259A%2584%25E7%25AA%2597%25E6%2588%25B6%25E5%25BE%2580%25E5%25A4%2596%25E6%259C%259B%25E5%258E%25BB%25E6%2598%25AF%25E4%25B8%2580%25E7%2589%2587%25E8%258D%2589%25E5%259C%25B0%25E3%2580%2582%25E9%25B4%25BB%25E6%25A2%2585%25E6%2596%2587%25E5%2589%25B5%25E5%25BF%2597%25E6%25A5%25AD%25E8%2582%25A1%25E4%25BB%25BD%25E6%259C%2589%25E9%2599%2590%25E5%2585%25AC%25E5%258F%25B8%25E6%258F%2590%25E4%25BE%259B-jpg.webp&q=75"></div><p align="center"><em>透過店內的窗戶往外望去是一片草地。鴻梅文創志業股份有限公司提供</em></p>
 
 「料理其實是一個方程式接一個方程式，解開就不難了。」葉曼青充滿自信地說。她強調客家菜的「香、滑順」，才有了這道養身的《算盤子》。現在她也運用冷鏈技術製作半成品，協助社區做老人共餐的料理。
 
@@ -1952,11 +1952,11 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2024-06-07 15:29｜更新：2026-06-03 14:27｜生活中心*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp&q=75"></div>
 
 【特約記者王湘仁／桃園報導】端午佳節前夕，許多家庭動起來採買或是包粽子，龍潭客庄經營超過20年的客家米食專賣店負責人葉群芳指出，客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種，這3種粽子風味和特色各有不同：客家米粽在糯米的烹煮方法上有兩種，但都是講究粒粒分明；粄粽是由粄的外皮包裹配料，再包入粽葉。對客家人而言，米粽和粄粽都會包入靈魂配料「菜脯」；鹼粽則是由糯米和鹼油攪拌後，包入粽葉並水煮，有不包餡沾糖吃的原味，還有加入蜜紅豆等的變化口味。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-30_101235-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-30_101235-jpg.webp&q=75"></div><p align="center"><em>客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝</em></p>
 
 每年這個時候網路上戰南北粽哪個比較好吃？已快變成一項習俗，但你知道客家人的米粽（四縣腔：miˋ zung，又稱糯飯粽「no fan zung」、鹹粽「hamˇzung」）對糯米烹煮方式也不太一樣嗎？
 
@@ -1964,17 +1964,17 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 第二種做法同樣先把配料爆香後裝起來備用，接著把浸泡好的生米加入炒鍋中，並放入適量的清水，適度的拌炒讓糯米吸飽水份，把香料的美味帶入粽子裡面。糯米炒至七、八分熟，水份收乾後，便可以把糯米飯和香料依適當的比例包入粽葉中，再用粽索（四縣腔：zung sogˋ，粽繩）綁起來。可以用水煮或是蒸煮，兩者的差別在於水煮的速度會比用蒸的快一些，但用蒸的粽子比較不會軟爛，也比較能保存久一些。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-26-38_611747.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-38_611747.jpg&q=75"></div><p align="center"><em>米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-26-43_908457.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-43_908457.jpg&q=75"></div><p align="center"><em>米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝</em></p>
 
 鹼粽，客語稱為焿粽（四縣腔：giˊ zung），吃起來口感Q彈，外觀呈現半透明，製作過程以糯米加上焿油（四縣腔：giˊ iuˇ，鹼油）攪拌，以粽葉包裹綁上粽繩之後，滾水烹煮4小時。傳統的鹼粽不加任何配料，煮好放涼後，可以放入冰箱冰鎮，再沾砂糖、黑糖或是蜂蜜等沾料品嘗。後也有加入蜜紅豆的口味，紅豆的香甜味搭配下，不用另外沾料就能夠享受軟Q好吃的鹼粽。
 
 多年打粄經驗的粄食師傅葉群芳說，鹼粽看似材料簡單，但卻是最不容易包的，因為糯米在水煮的時候會膨脹，所以粽葉裡面需要預留適當的空間，水煮的時候粽體才不會漏出來，也因為要預留空間，摺粽葉、包粽子有技巧，粽繩也不宜綁太緊。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-20-59_782276-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-20-59_782276-jpg.webp&q=75"></div><p align="center"><em>晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-07_494368-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-07_494368-jpg.webp&q=75"></div><p align="center"><em>鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝</em></p>
 
 南粽、北粽哪種好吃，每年端午節網路總是掀起論戰。其實，大家忽略的板粽絕對有資格雄霸一方。粄粽和北部粽的粒粒分明，以及南部粽的軟嫩不同，粄的Q彈外皮配上好吃且香氣十足配料，加上粽葉香氣，一次滿足吃粄和吃粽的雙重享受。
 
@@ -1982,15 +1982,15 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 粽葉的部分，不論哪一種粽子，都可以使用月桃葉、竹葉或是竹殼。採買時要留意粽葉顏色是否自然，要有天然粽葉香氣者，而非顏色過於鮮綠。一般粽葉可以合法使用添加物亞硫酸鹽類避免粽葉變色，但若添加過量可能會導致二氧化硫殘留。若有殘留疑慮，包粽子前記得將粽葉泡水、以刷子刷洗，再用滾水煮過，可以有效減少可能的二氧化硫殘留。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-20_339114-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>粄粽是最富客家特色的粽子。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-20_339114-jpg.webp&q=75"></div><p align="center"><em>粄粽是最富客家特色的粽子。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-14_307766-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-14_307766-jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_11-56-58_870685-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-56-58_870685-jpg.webp&q=75"></div><p align="center"><em>粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_11-58-29_247924-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>把炒好的配料包入粄團之中。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-29_247924-jpg.webp&q=75"></div><p align="center"><em>把炒好的配料包入粄團之中。宋佩遙攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_11-58-23_748401-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>將餡料包入粄團內。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-23_748401-jpg.webp&q=75"></div><p align="center"><em>將餡料包入粄團內。宋佩遙攝</em></p>
 
 看更多《客新聞》： https://hakkanews.tw/
 
@@ -2648,7 +2648,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-s-182304902.webp&q=75"></div><p align="center"><em>行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
 卓榮泰也被問及國安單位公布今年境外滲透增加到139件，北京複製俄羅斯模式，創下最大規模介選，接下來2028年大選怎麼防範。
 

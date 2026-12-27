@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T20:01:39+00:00</updated>
+  <updated>2026-12-27T21:11:37+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -52,13 +52,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
-    <title>Polls close in Serbia's election for new president weeks after Vučić ousted</title>
-    <updated>2026-12-27T20:01:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.
+    <title>Serbia's student-led movement declares victory in presidential election</title>
+    <updated>2026-12-27T21:08:48+00:00</updated>
+    <content type="html"><![CDATA[<p>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro"/>
-    <summary>The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.</summary>
-    <published>2026-12-27T20:01:39+00:00</published>
+    <summary>Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.</summary>
+    <published>2026-12-27T21:08:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
@@ -69,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo"/>
     <summary>Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.</summary>
     <published>2026-12-27T15:45:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo</id>
-    <title>Atkinson keeps England alive in gripping Test</title>
-    <updated>2026-12-27T15:54:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo"/>
-    <summary>Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.</summary>
-    <published>2026-12-27T15:54:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
@@ -181,6 +171,16 @@
     <published>2026-12-27T15:37:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
+    <title>'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues</title>
+    <updated>2026-12-27T18:22:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Simon Harris says the Irish government will step up its planning for unification in the new year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"/>
+    <summary>Simon Harris says the Irish government will step up its planning for unification in the new year.</summary>
+    <published>2026-12-27T18:22:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
     <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention</title>
     <updated>2026-12-27T08:33:11+00:00</updated>
@@ -199,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"/>
     <summary>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.</summary>
     <published>2026-12-27T12:01:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c60rrq5gnxpro</id>
-    <title>Historic Paris BHV department store closes after 170 years</title>
-    <updated>2026-12-27T16:09:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c60rrq5gnxpro"/>
-    <summary>The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.</summary>
-    <published>2026-12-27T16:09:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvrllk3l9598o</id>
@@ -271,6 +261,26 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo</id>
+    <title>Disasi defiant, Tzolis struggles - Palace v Arsenal ratings</title>
+    <updated>2026-12-27T21:09:17+00:00</updated>
+    <content type="html"><![CDATA[<p>How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo"/>
+    <summary>How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.</summary>
+    <published>2026-12-27T21:09:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro</id>
+    <title>Rashford ends two-year wait for Man Utd goal - but no corner turned yet</title>
+    <updated>2026-12-27T21:11:37+00:00</updated>
+    <content type="html"><![CDATA[<p>Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro"/>
+    <summary>Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.</summary>
+    <published>2026-12-27T21:11:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo</id>
     <title>A rare win - but who rated highest for Man Utd against Nottm Forest?</title>
     <updated>2026-12-27T18:24:04+00:00</updated>
@@ -289,15 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo"/>
     <summary>Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.</summary>
     <published>2026-12-27T16:40:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo</id>
-    <title>'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?</title>
-    <updated>2026-12-27T18:07:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Joao Pedro marked his Chelsea return after two months out with a goal.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo"/>
-    <summary>Joao Pedro marked his Chelsea return after two months out with a goal.</summary>
-    <published>2026-12-27T18:07:23+00:00</published>
   </entry>
 </feed>

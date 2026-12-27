@@ -1,3 +1,13 @@
+### Landlord shocked to learn of difficult process to evict extra tenants after arrest
+
+*2026-12-27 21:18｜Lottie Twyford*
+
+It has sparked calls to simplify the process, especially in extreme circumstances where a crime has been alleged to have occurred.
+
+標籤：Rental Housing
+
+
+---
 ### Heavy rain and strong winds expected from Tropical Low 04U
 
 *2026-12-27 20:42｜Holly Richardson*
@@ -18,7 +28,7 @@ The stampede happened late on Saturday evening in the capital Yaoundé as thousa
 
 
 ---
-### This remote public pool servicing a region bigger than Victoria could close
+### This remote region's only swimming pool is at threat of closure
 
 *2026-12-27 20:33｜Elsie Lange*
 
@@ -88,7 +98,7 @@ Images and symbols are being put on medical scrubs to help patients with communi
 
 
 ---
-### PM avoids Trump blow-up while keeping China steady over 12 tumultuous months
+### Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval
 
 *2026-12-27 19:15*
 
@@ -233,15 +243,5 @@ Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in th
 *2026-12-27 07:52｜Dean Bilton*
 
 Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.
-
-標籤：Cricket、Sport
-
-
----
-### Quick hits: Cummins the batter, Ravindra the bowler and a special grab
-
-*2026-12-27 07:39｜Henry Hanson*
-
-A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.
 
 標籤：Cricket、Sport

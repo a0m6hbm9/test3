@@ -30,11 +30,11 @@ Thames Valley Police says two of its motorcycle officers were seriously injured 
 
 
 ---
-### Polls close in Serbia's election for new president weeks after Vučić ousted
+### Serbia's student-led movement declares victory in presidential election
 
-*2026-12-27 20:01*
+*2026-12-27 21:08*
 
-The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.
+Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
 
 
 ---
@@ -43,14 +43,6 @@ The campaign has been overshadowed by a factory explosion earlier this month, in
 *2026-12-27 15:45*
 
 Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
-
-
----
-### Atkinson keeps England alive in gripping Test
-
-*2026-12-27 15:54*
-
-Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.
 
 
 ---
@@ -134,6 +126,14 @@ People started pushing at the entrance of the venue, resulting in some falling a
 
 
 ---
+### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
+
+*2026-12-27 18:22*
+
+Simon Harris says the Irish government will step up its planning for unification in the new year.
+
+
+---
 ### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
 
 *2026-12-27 08:33*
@@ -147,14 +147,6 @@ UN ambassador Mike Waltz's remarks come as speculation grows that the US is cons
 *2026-12-27 12:01*
 
 The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-
-
----
-### Historic Paris BHV department store closes after 170 years
-
-*2026-12-27 16:09*
-
-The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.
 
 
 ---
@@ -206,6 +198,22 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Disasi defiant, Tzolis struggles - Palace v Arsenal ratings
+
+*2026-12-27 21:09*
+
+How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.
+
+
+---
+### Rashford ends two-year wait for Man Utd goal - but no corner turned yet
+
+*2026-12-27 21:11*
+
+Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.
+
+
+---
 ### A rare win - but who rated highest for Man Utd against Nottm Forest?
 
 *2026-12-27 18:24*
@@ -219,11 +227,3 @@ Youri Tielemans and Marcus Rashford scored in Manchester United's win against No
 *2026-12-27 16:40*
 
 Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.
-
-
----
-### 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
-
-*2026-12-27 18:07*
-
-Joao Pedro marked his Chelsea return after two months out with a goal.

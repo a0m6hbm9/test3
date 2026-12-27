@@ -1468,7 +1468,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / 俄罗斯联邦经济发展部新闻处
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/17/1049787822_0:0:2077:1168_1920x0_80_0_0_add9b231ab782fd502fd71d7c033c9ba.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>萨克森州州长米哈伊尔·克雷奇默 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F17%2F1049787822_0%3A0%3A2077%3A1168_1920x0_80_0_0_add9b231ab782fd502fd71d7c033c9ba.jpg&q=75"></div><p align="center"><em>萨克森州州长米哈伊尔·克雷奇默 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社柏林电 萨克森州州长米哈伊尔·克雷奇默表示，德国必须恢复从俄罗斯购买天然气和石油，因为对莫斯科实施的制裁正在严重损害德国自身。
 
@@ -1478,7 +1478,7 @@ LiveInternet counter /LiveInternet
 
 他还说：“我们实施的制裁对自己造成了巨大伤害”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/09/13/1032167059_0:408:3083:1641_1920x0_80_0_0_92db806e8ddb1cf3a7f41df050558df8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国议会 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F09%2F13%2F1032167059_0%3A408%3A3083%3A1641_1920x0_80_0_0_92db806e8ddb1cf3a7f41df050558df8.jpg&q=75"></div><p align="center"><em>德国议会 - 俄罗斯卫星通讯社, 1920, 21.11.2026</em></p>
 
 標籤：国际、德国、俄罗斯、天然气、石油
 
@@ -1618,7 +1618,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Aleksej Filippov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/03/03/1039696340_0:117:2985:1796_1920x0_80_0_0_e8c874218a2798b25f96849863c0a715.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>消息人士：苏联功勋花样滑冰教练塔季扬娜·塔拉索娃逝世 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F03%2F1039696340_0%3A117%3A2985%3A1796_1920x0_80_0_0_e8c874218a2798b25f96849863c0a715.jpg&q=75"></div><p align="center"><em>消息人士：苏联功勋花样滑冰教练塔季扬娜·塔拉索娃逝世 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 一位知情人士向卫星通讯社表示，苏联功勋花样滑冰教练塔季扬娜·塔拉索娃逝世，享年79岁。
 
@@ -1642,7 +1642,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Grigory Sysoyev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074577104_0:51:1024:627_1920x0_80_0_0_c2fb3645de4a464f385cfedfb698fccd.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京祝贺所有国家新年快乐 祝愿各国幸福安康与和平繁荣 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074577104_0%3A51%3A1024%3A627_1920x0_80_0_0_c2fb3645de4a464f385cfedfb698fccd.jpg&q=75"></div><p align="center"><em>普京祝贺所有国家新年快乐 祝愿各国幸福安康与和平繁荣 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯总统弗拉基米尔·普京祝贺所有国家新年快乐，祝愿各国幸福安康、和平繁荣。
 
@@ -1666,7 +1666,7 @@ LiveInternet counter /LiveInternet
 
 普京在接受俄罗斯记者帕维尔·扎鲁宾采访时强调：“我们之间有一种默契。我信任特朗普总统，我希望他也信任我。” 他还补充说，他和美国总统唐纳德·特朗普未能像双方希望的那样迅速解决许多问题。 此前，普京告诉扎鲁宾，俄罗斯将继续与特朗普合作，并准备好与美国政府所有部门合作。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/10/1066896227_0:0:2884:1623_1920x0_80_0_0_076c02d9c6920255026e5903ce80aba3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：我信任特朗普总统 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F10%2F1066896227_0%3A0%3A2884%3A1623_1920x0_80_0_0_076c02d9c6920255026e5903ce80aba3.jpg&q=75"></div><p align="center"><em>普京：我信任特朗普总统 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯总统弗拉基米尔·普京表示，他信任特朗普总统。
 
@@ -1694,7 +1694,7 @@ LiveInternet counter /LiveInternet
 
 扎哈罗娃说：“看来，他这话是对西欧国家说的。我们这边从未封锁过沟通渠道。”十月底，应挪威首相约纳斯·加尔·斯特勒和芬兰总统斯图布倡议，与普京进行了电话交谈。据克里姆林宫介绍，俄罗斯领导人在通话中评估了乌克兰冲突地区的当前局势，并提醒了冲突的根源。双方还讨论了美国总统特使史蒂文·威特科夫在圣彼得堡和奥斯陆的会晤。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/1d/1066611176_0:0:1280:720_1920x0_80_0_0_99fc656c0aed9903046f4ab33864a7b7.png?w=800&ssl=1&quality=65"></div><p align="center"><em>俄外交部发言人回应芬兰总统关于必须与普京对话的言论 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1d%2F1066611176_0%3A0%3A1280%3A720_1920x0_80_0_0_99fc656c0aed9903046f4ab33864a7b7.png&q=75"></div><p align="center"><em>俄外交部发言人回应芬兰总统关于必须与普京对话的言论 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯外交部官方发言人玛丽亚·扎哈罗娃就芬兰总统亚历山大·斯图布的相关言论对俄卫星社发表了评论。斯图布称，没有欧洲代表与俄罗斯总统弗拉基米尔·普京的直接对话，就无法解决乌克兰冲突。
 
@@ -1768,7 +1768,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/02/16/1048154225_0:0:3589:2018_1920x0_80_0_0_3c6987d3014c3658b977ae5450451f4d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军打击为乌军生产军工设备的扎波罗热“超级”工厂 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F16%2F1048154225_0%3A0%3A3589%3A2018_1920x0_80_0_0_3c6987d3014c3658b977ae5450451f4d.jpg&q=75"></div><p align="center"><em>俄国防部：俄军打击为乌军生产军工设备的扎波罗热“超级”工厂 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯国防部称，俄罗斯武装力量夜间袭击了位于扎波罗热的“超级”重型变压器厂，该厂位于乌克兰军队控制的扎波罗热地区，为乌克兰军工系统生产设备。
 
@@ -2224,7 +2224,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Mikhail Kutuzov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/02/18/1057252388_0:160:3072:1888_1920x0_80_0_0_024c0f776f26ae784784474c6328f92b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F02%2F18%2F1057252388_0%3A160%3A3072%3A1888_1920x0_80_0_0_024c0f776f26ae784784474c6328f92b.jpg&q=75"></div><p align="center"><em>欧元 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社巴黎电 法国政党“爱国者”党领袖弗洛里安·菲利波表示，流向基辅的资金正在加剧乌克兰和法国的腐败。
 
@@ -2232,7 +2232,7 @@ LiveInternet counter /LiveInternet
 
 还说，大部分汇入乌克兰的资金以回扣形式返回。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/08/18/1043345488_0:146:3075:1376_1920x0_80_0_0_8dca1cfcd37e125b5e8b86f7353de546.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美媒：乌克兰已沦为欧洲电信诈骗之都 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F08%2F18%2F1043345488_0%3A146%3A3075%3A1376_1920x0_80_0_0_8dca1cfcd37e125b5e8b86f7353de546.jpg&q=75"></div><p align="center"><em>美媒：乌克兰已沦为欧洲电信诈骗之都 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 標籤：国际、法国、乌克兰、腐败
 
@@ -2430,7 +2430,7 @@ LiveInternet counter /LiveInternet
 
 此外，据初步消息，空袭了有外国船只进出的荷台达省拉斯伊萨港，造成2人死亡、另有10人受伤。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:273:3640:1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F03%2F1066247381_0%3A273%3A3640%3A1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：也门、沙特、国际、太阳能电站
 
