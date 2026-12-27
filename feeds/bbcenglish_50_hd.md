@@ -40,7 +40,7 @@ His warning comes after one person was killed and 13 others injured in a strike 
 ---
 ### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
 
-*2026-12-26 21:21*
+*2026-12-27 02:07*
 
 UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
 

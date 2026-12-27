@@ -1,3 +1,23 @@
+### Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision
+
+*2026-12-27 02:16*
+
+Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.
+
+標籤：Cricket、Sport
+
+
+---
+### 18,000 customers potentially impacted by Electrolux credit card-skimming code
+
+*2026-12-27 01:41｜Scout Wallen*
+
+Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.
+
+標籤：Cyber Crime、Consumer Protection、Cyber Security
+
+
+---
 ### What Darwin's deeply rooted love for its banyan trees can teach us about survival
 
 *2026-12-27 01:00｜Ruby Vella*
@@ -118,7 +138,7 @@ Music has been a constant in his life, but the way Townsend understands his plac
 
 
 ---
-### Sports power couple Mary Fowler and Nathan Cleary announce engagement
+### 'Break a leg': Nathan Cleary and Mary Fowler announce engagement
 
 *2026-12-26 22:08｜Shannon Corvo*
 
@@ -225,23 +245,3 @@ Living her best, low-cost, luscious life, tree changer Natasha Wood is creating 
 Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.
 
 標籤：Cricket、Sport
-
-
----
-### Hobart stadium contract posted online, but 1,000 pages blacked out
-
-*2026-12-26 19:48｜Jano Gibson*
-
-The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 2042.
-
-標籤：Infrastructure、State and Territory Government
-
-
----
-### Shark drone surveillance technology 'refined' as swimmers urged to stay safe
-
-*2026-12-26 19:48｜Danuta Kozaki*
-
-There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.
-
-標籤：Shark Attacks、El Niño、Climate Change

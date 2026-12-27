@@ -146,6 +146,8 @@
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
 
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -231,6 +233,8 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

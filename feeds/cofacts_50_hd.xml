@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-27T00:43:06.439000+00:00</updated>
+  <updated>2026-12-27T02:06:43.713000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1ctueeuul3cts</id>
+    <title>拜託滑到這篇的先停一下，手機突然跳出「正在安裝系統更新，請勿關機或重啓設備」，更新好幾個小時都沒好，千萬不要傻傻放著！ 你手機正在被駭客遠端轉錢！</title>
+    <updated>2026-12-27T02:06:43.713000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>昨天我們手機店來了一位客人，螢幕卡在更新畫面，進度條一直從 0% 跑到 99% 又重來，（注意，這是假更新畫面，假的！）
+</p>
+<p>他不敢亂動就放了兩天完全無法操作。 結果超扯，螢幕完全不能點，但 LINE 訊息照響、電話也打得進來。
+</p>
+<p>後來他覺得不對勁拿來找我，一查真的出大事： 這兩天他好幾家網銀的錢全被轉光，帳戶還直接被拿去當車手洗錢，一直有不明款項匯進來再轉出去。
+</p>
+<p>他跑去報案，警察說沒辦法證明不是他自己做的，加上手機被更新畫面鎖死，完全無法操作，整個人超無助。
+</p>
+<p>我進後台抓到一個怪程式，應用程式清單裡完全看不到，網路也查不到資料，疑似就是這個，但權限全開，客人自己也不知道什麼時候裝的。
+</p>
+<p>身為手機維修師真的要奉勸各位，遇到「畫面卡在更新、但通知聲還在響」：
+</p>
+<p>1. 馬上拔 SIM 卡、關 Wi-Fi，直接物理斷網！
+</p>
+<p>2. 別想著先救資料，每一秒錢都在被轉走。
+</p>
+<p>3. 立刻拿去信任的手機店「重灌」，徹底清掉異常程式。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1ctueeuul3cts"/>
+    <summary>拜託滑到這篇的先停一下，手機突然跳出「正在安裝系統更新，請勿關機或重啓設備」，更新好幾個小時都沒好，千萬不要傻傻放著！ 你手機正在被駭客遠端轉錢！</summary>
+    <published>2026-12-27T02:06:43.713000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/5TrztKIBEY7yIwhpiiKL</id>
     <title>老蔣當年從大陸帶走的黃金，真的是台灣經濟崛起的關鍵嗎？</title>
@@ -1415,139 +1445,5 @@
     <link href="https://cofacts.tw/article/VzoKraIBEY7yIwhp7haZ"/>
     <summary>19:50</summary>
     <published>2026-12-25T11:51:44.530000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2u6g7fmbxkc2o</id>
-    <title>購物訂單成立通知</title>
-    <updated>2026-12-25T10:06:00.834000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>親愛的顧客您好：
-</p>
-<p>我們已收到您本次提交的購物訂單，相關訂購資訊及交易明細如下，敬請您撥冗確認。
-</p>
-<p>一、訂單資訊
-</p>
-<p>● 下單日期：2026年12月25日  17:45
-</p>
-<p>● 商品名稱：iPhone 18 Pro Max 1TB－勃根地紅色
-</p>
-<p>● 商品單價：NT$71,900
-</p>
-<p>● 購買數量：2件
-</p>
-<p>● 訂單總金額：NT$143,800
-</p>
-<p>二、訂單基本資料
-</p>
-<p>● 訂單狀態：訂單已成立
-</p>
-<p>● 付款方式：MASTER 金融卡／信用卡（網路交易）
-</p>
-<p>● 付款狀態：交易處理中（款項確認中）
-</p>
-<p>● 配送方式：宅配配送
-</p>
-<p>三、訂單確認說明
-</p>
-<p>請您確認上述訂購商品、數量及金額等資訊是否正確。
-</p>
-<p>若上述訂單內容均與您的實際購買紀錄相符，則無須進行其他操作，請耐心等候後續付款確認及配送通知。
-</p>
-<p>若非本人授權請聯絡客服取消處理。否則系統將依綁定「信用卡 / 簽帳金融卡」自動扣款並寄出
-</p>
-<p>Apple Store客服中心 LINE：https://lin.ee/SwrWGsO
-</p>
-<p>Apple Store客服中心 LINE ID ：@926tqfzc
-</p>
-<p>感謝您的支持與惠顧。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2u6g7fmbxkc2o"/>
-    <summary>購物訂單成立通知</summary>
-    <published>2026-12-25T10:06:00.834000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/380dkhy22mm82</id>
-    <title>伊維菌素治癒各種疾病及疑難雜症，包括</title>
-    <updated>2026-12-25T10:05:32.029000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>• 新冠病毒病
-</p>
-<p>• 疫苗損傷
-</p>
-<p>• 癌症
-</p>
-<p>• 類風濕性關節炎
-</p>
-<p>• 僵直性脊椎炎
-</p>
-<p>• 纖維肌痛
-</p>
-<p>• 乾癬
-</p>
-<p>• 克隆氏症
-</p>
-<p>• 變性鼻炎
-</p>
-<p>• 流行性感冒（流感）
-</p>
-<p>• 普通感冒
-</p>
-<p>• 單純皰疹
-</p>
-<p>• 帶狀皰疹
-</p>
-<p>• 鼻竇炎
-</p>
-<p>• 憩室炎
-</p>
-<p>• 脂肪肝（肝脂肪變性）
-</p>
-<p>• 心臟損傷／心臟功能受損
-</p>
-<p>• 肺栓塞
-</p>
-<p>• 外傷
-</p>
-<p>• 骨科損傷
-</p>
-<p>• 神經損傷／神經損傷
-</p>
-<p>• 胰島素抗性／糖代謝受損
-</p>
-<p>• 膽固醇／脂質代謝紊亂
-</p>
-<p>• 殺蟲劑相關肝損傷
-</p>
-<p>• 寄生蟲感染
-</p>
-<p>• 發炎
-</p>
-<p>• 病毒感染
-</p>
-<p>• 細菌感染
-</p>
-<p>• 轉移性癌症
-</p>
-<p>• 化療抗藥性
-</p>
-<p>近百種病症，一種藥物，同時可以消除疫苗因m RNA在體內的複製（引發各種不同疾病）。
-</p>
-<p>伊維菌素Ivermectin,70多年前由日本人大村智發現，並且得諾貝爾獎醫學獎。（大村智是高中夜校的教師，是日本第一位來自私立學校榮獲諾貝爾醫學獎者，他在美術和繪畫方面的造詣也遠遠超出了興趣愛好的範疇，為其研究生活增添了多彩的光環）。
-</p>
-<p>伊維菌素能治癒各種癌症及免疫系統失調疾病，但被主流醫學全球嚴禁出售，用以保障其每年數兆美元的既得利益，取而代之的是每年數千萬無辜生靈的死亡！
-</p>
-<p>但大多數人都被主流醫學控制的全球媒體洗腦，渾然不知醒悟。
-</p>
-<p>這是一個充滿罪惡的末世景象！
-</p>]]></content>
-    <link href="https://cofacts.tw/article/380dkhy22mm82"/>
-    <summary>伊維菌素治癒各種疾病及疑難雜症，包括：</summary>
-    <published>2026-12-25T10:05:32.029000+00:00</published>
   </entry>
 </feed>

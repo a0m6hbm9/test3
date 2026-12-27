@@ -38,6 +38,10 @@
 
 中国通过参与人才培训、经验交流，以及推动研究成果与当地学校和社区建立联系，正在帮助柬埔寨加强考古专业人才队伍建设，并鼓励年轻一代关注和参与国家文化遗产保护工作。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -124,6 +128,10 @@
 
 央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -209,6 +217,8 @@
 双方领导人就进一步加强两国立法机构和行政机构之间的合作交换了意见，强调无论在双边还是多边层面，都应以两国人民的利益为中心。 两国议会还支持将双方战略对话机制从“2+2”扩大至“3+3”，由两国外长、国防部长以及内政部长或公共安全部门负责人共同参与。
 
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

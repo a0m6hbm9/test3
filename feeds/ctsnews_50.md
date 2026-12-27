@@ -1,3 +1,17 @@
+### 耶誕停火結束1小時...俄飛彈襲烏克蘭基輔釀1死 - 國際
+
+*2026-12-27 09:55｜華視新聞網*
+
+耶誕停火結束1小時...俄飛彈襲烏克蘭基輔釀1死
+
+烏克蘭與俄羅斯的耶誕停火，在台灣時間26日早上到期，而在停火結束後不久，俄方立刻發射飛彈攻擊烏克蘭首都基輔。
+
+烏克蘭總統澤倫斯基指控，俄方在停火結束後，不到1小時便發動這次攻擊，根據他的說法，俄軍發射11枚彈道飛彈，其中還包括北韓製的飛彈，還有數十架無人機攻擊能源設施，導致3千位基輔居民沒有暖氣可用。
+
+標籤：烏克蘭、俄羅斯、飛彈、攻擊、俄烏戰爭
+
+
+---
 ### 織田翔希母校來台交流　橫濱高校監督讚台灣投手 - 運動
 
 *2026-12-27 09:50｜華視新聞網*
@@ -20,7 +34,7 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113502.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116273.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116273.jpg"></div>
 
 標籤：棒球、投手、青棒、織田翔希、橫濱高校
 
@@ -76,7 +90,7 @@
 
 台鐵緊急成立一級應變小組搶修，至於為何會突然脫軌？相關單位也要盡速調查釐清。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116271.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116271.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116168.jpg"></div>
 
@@ -134,100 +148,6 @@
 
 
 ---
-### 馬刺.尼克重演總冠軍賽戲碼　「斑馬」領軍砍41分 - 運動
-
-*2026-12-27 09:30｜華視新聞網*
-
-馬刺.尼克重演總冠軍賽戲碼 「斑馬」領軍砍41分
-
-另外一場NBA耶誕大戰，則是重演了上個賽季「總冠軍賽」的戲碼。由聖安東尼克馬刺作客踢館紐約尼克，當家球星文班亞馬全場攻下41分，決勝第4節包辦了18分，帶領馬刺93比91成功復仇。然而在比賽中，尼克的中鋒唐斯(Karl-Anthony Towns)為了阻止他投籃、多次「撲防」，導致「斑馬」兩度踩到腳扭傷，在賽後引發球迷們討論。
-
-耶誕大戰場場精彩，馬刺跟尼克重演上一季，爭搶總冠軍的戲碼，Victor Wembanyama一心雪恥，先賞給Karl-Anthony Towns一記麻辣火鍋，再當一下進攻萬花筒。
-
-賽事主播說：「他猶豫了一下是否要跳投，接著直接拔起來命中，大空檔三分出手，Wembanyama回敬一球。」
-
-開賽就火力上膛的Wemby，半場就轟進17分，帶著馬刺，整場比賽大多是領先的那一方，「法國怪物」遠投近切、怎樣都弄得進，也讓對位防守的球員頭很痛，只能想辦法犯規阻擋，卻差點出事。
-
-賽事主播說：「Vassell回傳Wemby，在Towns頭上出手，Towns領到本場第3次犯規。」
-
-第三節還剩五分多鐘，Wembanyama想要來個中距離跳投，尼克的KAT跳上前防守，沒有留給他「落地空間」，直接被裁判認定，這是一級惡意犯規。
-
-「斑馬」扭傷之後看起來好痛，不斷抓著左腳踝，隨後罰完球，就暫時退場、回到休息室。不過他的身體跟鐵打的一樣，過沒幾分鐘，再度回到場上，還化悲憤為力量。
-
-賽事主播說：「Castle往上一拋，『斑馬』用左手空中接力，安全落地，這是這兩支球隊，從總冠軍賽第5戰後首度交手，Vassell沒放進，但Wembanyama從後面飛身補籃。」
-
-紐約大蘋果，很努力在第四節追分，一度將比分扳平，但是「法國怪物」鐵了心，不想讓勝利溜走，他在第4節，單節就有18分4籃板的表現，還有致勝的四分打、把Towns打到六犯畢業，整場狂轟了41分，直接粉碎尼克逆轉美夢，最終比數93比91，馬刺雪恥成功。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116262.jpg&q=1"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116261.jpg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116263.jpg&q=75"></div>
-
-標籤：NBA、籃球、尼克、馬刺
-
-
----
-### 馬年交棒給羊年！　大阪通天閣舉行生肖交接儀式 - 國際
-
-*2026-12-27 09:25｜華視新聞網*
-
-馬年交棒給羊年！ 大阪通天閣舉行生肖交接儀式
-
-日本大阪知名景點通天閣，在25日舉行了一年一度的生肖交接，現場還請來退役職棒選手和一名主播，分別代表馬年和羊年，宣讀融入諧音哏的新年賀詞。
-
-除了兩位名人，主辦單位還找來阪神賽馬場的明星小馬，以及來自大阪府堺市的一隻綿羊，在台上亮相，順利完成生肖交接。共同社報導，通天閣的生肖交接儀式，從1956年延續至今，是祈求新年幸福與繁榮的例行活動。
-
-日本退役職棒選手糸井嘉男：「這一年『馬上』就過完了，多虧了大家一切都馬到成功。」
-
-日本自由主播當麻陽香：「希望新的一年能成為，宛如羊毛般溫暖，喜氣『羊羊』的一年。」
-
-標籤：日本、生肖、大阪、羊年、馬年、通天閣
-
-
----
-### 寒流騎車更冷！　戶外8度　「催到60」體感恐只剩2度 - 生活
-
-*2026-12-27 09:10｜華視新聞網*
-
-寒流騎車更冷！ 戶外8度 「催到60」體感恐只剩2度
-
-寒流來襲，加上東北風明顯偏強，機車族騎車出門更有感。
-
-有氣象粉專指出，冬天騎車時，車速越快，身體熱量散失也越快，若室外氣溫只有8度，以時速60公里騎乘，體感溫度可能只剩2度，遇上逆風或下雨，感覺還會更冷，其實這就是所謂的「風寒效應」，風速越強，身體熱量散失越快，感覺自然更冷。
-
-標籤：寒流、機車族、騎車
-
-
----
-### 失智父外出未歸兒急報案　警尋獲倒臥水溝亡 - 社會
-
-*2026-12-27 09:10｜華視新聞網*
-
-失智父外出未歸兒急報案 警尋獲倒臥水溝亡
-
-新北市五股區四維路發生一起意外事故，一名失智的74歲陳姓長者，25日晚間出門後遲遲沒有回家，他的兒子心急如焚，報案表示自己的爸爸失蹤了，希望能快點找到父親，不料警方調閱監視器掌握路線後，在今(27)日凌晨12點50分發現陳姓長者倒臥於水溝內，已經失去呼吸心跳。
-
-警消人員來到事故地點，在現場擺放三角錐，拉起封鎖線。男子離家失聯後卻意外身亡，鑑識人員到場勘驗，初步未發現有外傷及排除他殺可能，全案依規定報請新北地檢署檢察官刑事相驗。
-
-標籤：意外、失蹤、身亡
-
-
----
-### 川普考慮襲古巴　美軍逾10架空中加油機抵佛州 - 國際
-
-*2026-12-27 09:10｜華視新聞網*
-
-川普考慮襲古巴 美軍逾10架空中加油機抵佛州
-
-美國總統「川普」傳出考慮對古巴採取軍事打擊之際，根據開源航班追蹤資料指出，有10多架美國空軍空中加油機，在25、26日陸續飛抵佛州。
-
-邁阿密前鋒報報導，至少有8架KC-135同溫層加油機，降落在佛州坦帕麥克迪空軍基地。另外還有8架較新型的KC-46A飛馬加油機，抵達佛州傑克森維爾市的希賽爾機場。五角大廈尚未就這些飛行活動做出公開解釋。
-
-標籤：古巴、美軍、川普
-
-
----
 ### 交棒首日　王惠美.陳素月.謝衣鳯同框零交流 - 政治
 
 *2026-12-26 20:00｜華視新聞網*
@@ -258,7 +178,7 @@
 
 *2026-12-26 19:55｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116203.jpg&q=75"></div><p align="center"><em>中覬覦台先進晶片 紐時揭「3手法」盜獵技術</em></p>
+中覬覦台先進晶片 紐時揭「3手法」盜獵技術
 
 輝達執行長黃仁勳爆發婚外情風波，又扯上晶片走私，如今美國總統川普即將簽署，國會通過的晶片出口管制法案。而先進晶片的主要生產來源台灣，也無法在這場科技大戰當中置身事外，紐約時報25日報導，揭露中國除了透過走私，還藉由吸收間諜、人頭公司等手法，試圖獲得台灣的先進半導體技術。
 
@@ -366,17 +286,55 @@
 
 
 ---
-### 耶誕停火結束1小時...俄飛彈襲烏克蘭基輔釀1死 - 國際
+### 馬刺.尼克重演總冠軍賽戲碼　「斑馬」領軍砍41分 - 運動
 
-*2026-12-27 09:55｜華視新聞網*
+*2026-12-27 09:30｜華視新聞網*
 
-耶誕停火結束1小時...俄飛彈襲烏克蘭基輔釀1死
+馬刺.尼克重演總冠軍賽戲碼 「斑馬」領軍砍41分
 
-烏克蘭與俄羅斯的耶誕停火，在台灣時間26日早上到期，而在停火結束後不久，俄方立刻發射飛彈攻擊烏克蘭首都基輔。
+另外一場NBA耶誕大戰，則是重演了上個賽季「總冠軍賽」的戲碼。由聖安東尼克馬刺作客踢館紐約尼克，當家球星文班亞馬全場攻下41分，決勝第4節包辦了18分，帶領馬刺93比91成功復仇。然而在比賽中，尼克的中鋒唐斯(Karl-Anthony Towns)為了阻止他投籃、多次「撲防」，導致「斑馬」兩度踩到腳扭傷，在賽後引發球迷們討論。
 
-烏克蘭總統澤倫斯基指控，俄方在停火結束後，不到1小時便發動這次攻擊，根據他的說法，俄軍發射11枚彈道飛彈，其中還包括北韓製的飛彈，還有數十架無人機攻擊能源設施，導致3千位基輔居民沒有暖氣可用。
+耶誕大戰場場精彩，馬刺跟尼克重演上一季，爭搶總冠軍的戲碼，Victor Wembanyama一心雪恥，先賞給Karl-Anthony Towns一記麻辣火鍋，再當一下進攻萬花筒。
 
-標籤：烏克蘭、俄羅斯、飛彈、攻擊、俄烏戰爭
+賽事主播說：「他猶豫了一下是否要跳投，接著直接拔起來命中，大空檔三分出手，Wembanyama回敬一球。」
+
+開賽就火力上膛的Wemby，半場就轟進17分，帶著馬刺，整場比賽大多是領先的那一方，「法國怪物」遠投近切、怎樣都弄得進，也讓對位防守的球員頭很痛，只能想辦法犯規阻擋，卻差點出事。
+
+賽事主播說：「Vassell回傳Wemby，在Towns頭上出手，Towns領到本場第3次犯規。」
+
+第三節還剩五分多鐘，Wembanyama想要來個中距離跳投，尼克的KAT跳上前防守，沒有留給他「落地空間」，直接被裁判認定，這是一級惡意犯規。
+
+「斑馬」扭傷之後看起來好痛，不斷抓著左腳踝，隨後罰完球，就暫時退場、回到休息室。不過他的身體跟鐵打的一樣，過沒幾分鐘，再度回到場上，還化悲憤為力量。
+
+賽事主播說：「Castle往上一拋，『斑馬』用左手空中接力，安全落地，這是這兩支球隊，從總冠軍賽第5戰後首度交手，Vassell沒放進，但Wembanyama從後面飛身補籃。」
+
+紐約大蘋果，很努力在第四節追分，一度將比分扳平，但是「法國怪物」鐵了心，不想讓勝利溜走，他在第4節，單節就有18分4籃板的表現，還有致勝的四分打、把Towns打到六犯畢業，整場狂轟了41分，直接粉碎尼克逆轉美夢，最終比數93比91，馬刺雪恥成功。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116262.jpg&q=1"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116261.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116263.jpg"></div>
+
+標籤：NBA、籃球、尼克、馬刺
+
+
+---
+### 馬年交棒給羊年！　大阪通天閣舉行生肖交接儀式 - 國際
+
+*2026-12-27 09:25｜華視新聞網*
+
+馬年交棒給羊年！ 大阪通天閣舉行生肖交接儀式
+
+日本大阪知名景點通天閣，在25日舉行了一年一度的生肖交接，現場還請來退役職棒選手和一名主播，分別代表馬年和羊年，宣讀融入諧音哏的新年賀詞。
+
+除了兩位名人，主辦單位還找來阪神賽馬場的明星小馬，以及來自大阪府堺市的一隻綿羊，在台上亮相，順利完成生肖交接。共同社報導，通天閣的生肖交接儀式，從1956年延續至今，是祈求新年幸福與繁榮的例行活動。
+
+日本退役職棒選手糸井嘉男：「這一年『馬上』就過完了，多虧了大家一切都馬到成功。」
+
+日本自由主播當麻陽香：「希望新的一年能成為，宛如羊毛般溫暖，喜氣『羊羊』的一年。」
+
+標籤：日本、生肖、大阪、羊年、馬年、通天閣
 
 
 ---
@@ -400,7 +358,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116064.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=1"></div>
 
 標籤：尾牙、獎金、紅包、技嘉、葉培城、華莎
 
@@ -440,6 +398,20 @@
 
 
 ---
+### 寒流騎車更冷！　戶外8度　「催到60」體感恐只剩2度 - 生活
+
+*2026-12-27 09:10｜華視新聞網*
+
+寒流騎車更冷！ 戶外8度 「催到60」體感恐只剩2度
+
+寒流來襲，加上東北風明顯偏強，機車族騎車出門更有感。
+
+有氣象粉專指出，冬天騎車時，車速越快，身體熱量散失也越快，若室外氣溫只有8度，以時速60公里騎乘，體感溫度可能只剩2度，遇上逆風或下雨，感覺還會更冷，其實這就是所謂的「風寒效應」，風速越強，身體熱量散失越快，感覺自然更冷。
+
+標籤：寒流、機車族、騎車
+
+
+---
 ### 寒潮冰封東亞！　數千公里「冷平流雲系」超震撼 - 氣象
 
 *2026-12-27 09:05｜華視新聞網*
@@ -470,11 +442,11 @@
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116142.jpg&q=70"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116142.jpg"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -484,23 +456,23 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
@@ -576,11 +548,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116230.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116230.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116229.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116229.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -600,11 +572,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 降雨方面，今(27)日剩下中部以北和南部山區，雲量比較多，有機會下一點零星雨。明(28)日水氣更少，幾乎全台都可以看到陽光。不過週二開始水氣又會增加，中部以北和東半部地區，降雨機率又要增加。週四跨年到週六，北部和東半部還是要留意，會有短暫雨的情形。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116256.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116256.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116247.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116230.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116230.jpg"></div>
 
 標籤：天氣、氣象、華視生活氣象
 
@@ -638,10 +610,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116111.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116111.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116109.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116109.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

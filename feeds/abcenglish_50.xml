@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T01:00:35+00:00</updated>
+  <updated>2026-12-27T02:16:06+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,34 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002</id>
+    <title>Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision</title>
+    <updated>2026-12-27T02:16:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002"/>
+    <summary>Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-27T02:16:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966</id>
+    <title>18,000 customers potentially impacted by Electrolux credit card-skimming code</title>
+    <updated>2026-12-27T01:41:29+00:00</updated>
+    <author>
+      <name>Scout Wallen</name>
+    </author>
+    <content type="html"><![CDATA[<p>Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"/>
+    <summary>Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.</summary>
+    <category term="Cyber Crime"/>
+    <category term="Consumer Protection"/>
+    <category term="Cyber Security"/>
+    <published>2026-12-27T01:41:29+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238</id>
     <title>What Darwin's deeply rooted love for its banyan trees can teach us about survival</title>
@@ -186,7 +214,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716</id>
-    <title>Sports power couple Mary Fowler and Nathan Cleary announce engagement</title>
+    <title>'Break a leg': Nathan Cleary and Mary Fowler announce engagement</title>
     <updated>2026-12-26T22:08:50+00:00</updated>
     <author>
       <name>Shannon Corvo</name>
@@ -340,36 +368,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-26T20:09:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838</id>
-    <title>Hobart stadium contract posted online, but 1,000 pages blacked out</title>
-    <updated>2026-12-26T19:48:31+00:00</updated>
-    <author>
-      <name>Jano Gibson</name>
-    </author>
-    <content type="html"><![CDATA[<p>The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 2042.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838"/>
-    <summary>The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 2042.</summary>
-    <category term="Infrastructure"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-26T19:48:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628</id>
-    <title>Shark drone surveillance technology 'refined' as swimmers urged to stay safe</title>
-    <updated>2026-12-26T19:48:05+00:00</updated>
-    <author>
-      <name>Danuta Kozaki</name>
-    </author>
-    <content type="html"><![CDATA[<p>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628"/>
-    <summary>There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.</summary>
-    <category term="Shark Attacks"/>
-    <category term="El Niño"/>
-    <category term="Climate Change"/>
-    <published>2026-12-26T19:48:05+00:00</published>
   </entry>
 </feed>

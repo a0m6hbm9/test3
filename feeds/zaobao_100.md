@@ -412,6 +412,28 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 台湾今年新生儿从母姓比率再创新高
+
+*2026-12-27 09:48｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5db0b9159c80c530dae6aeea1fd731244a4760c6d51027cb7fe17e32baa7e635?w=800&ssl=1&quality=75"></div>
+
+12月6日，台湾屏东居民和孩子们在路边观看当地宗教游行。 （法新社）
+
+台湾今年前11个月出生婴儿从母姓者占6.5％，即每15个孩子有一人从母姓，比率继去年突破6%后，再创历年新高。
+
+台湾内政部统计处星期六（12月26日）在官网发布数据显示，今年1月至11月出生婴儿8万5404人，从父姓者占93.4％，从母姓者占6.5％，为历年新高。
+
+台湾2007年5月修法，将子女原则上从父姓的规定，改为由父母双方约定姓氏，可从父姓或母姓。
+
+以县市来看，今年前11个月出生婴儿的从母姓比率以台东县（16.3％）、花莲县（14.4％）及连江县（10.2％）分居前三名；最后三名则是云林县、彰化县及金门县。
+
+《联合报》报道，台湾新生儿人数自2016年起逐年下滑，从当年的20万8440人，减至去年的10万7812人，减少近五成。不过，从母姓的新生儿人数同期仅减少约29%，显示从母姓新生儿的占比持续上升。
+
+標籤：台湾、出生率
+
+
+---
 ### 毛泽东曾孙发表署名文章：忠诚践行习近平训词
 
 *2026-12-27 09:02｜联合早报*
@@ -452,7 +474,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-27 08:55｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7635a6a6b4d30ed52d68b4fa754eb116b919a341e41f55c5909416e5a19dce54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新任中共上海市委书记张国清说，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。 （“上海发布”微信公众号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7635a6a6b4d30ed52d68b4fa754eb116b919a341e41f55c5909416e5a19dce54?w=800&ssl=1&quality=75"></div><p align="center"><em>新任中共上海市委书记张国清说，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。 （“上海发布”微信公众号）</em></p>
 
 新任中共上海市委书记张国清说，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。他也强调，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。
 
@@ -464,9 +486,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 张国清表示，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。要以红色文化涵养党性，让党员干部从党的奋斗历程和伟大建党精神中感悟初心使命。要在践行正确政绩观中彰显党性，为人民出政绩、以实干出政绩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78?w=800&ssl=1&quality=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a&q=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a?w=800&ssl=1&quality=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
 
 张国清也指出，要把严的基调长期坚持下去，严字当头、全面从严、一严到底，真管真严、敢管敢严、长管长严，不断将全面从严治党向纵深推进。要全方位扎紧制度笼子，严格执行民主集中制，坚决维护党中央权威和集中统一领导，严格规范“一把手”履职用权。要提高制度执行力，让铁规矩长出铁牙齿。
 
@@ -490,9 +512,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 卢秀燕也说，她长期主张蓝白合，无论是选举还是日常政务，都坚持蓝白合，“我就走在这条路上”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab&q=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab?w=800&ssl=1&quality=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e&q=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e?w=800&ssl=1&quality=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
 
 美国在台协会（AIT）处长谷立言早前拜会卢秀燕。卢秀燕星期五证实，谷立言邀请她近期再度访美，但由于此前忙于市政，访美行程暂时没有定案。
 
@@ -671,42 +693,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 中国最高法称，郝刚收受虚拟货币后又通过他人账户变现进行“自洗钱”，对他受贿、洗钱犯罪进行数罪并罚，体现了对传统职务犯罪与新型洗钱犯罪的全面追责与精准打击。“涉虚拟货币领域并非法外之地，任何利用虚拟货币实施的违法犯罪，都将受到相应的法律制裁。”
 
 標籤：中国、中共反腐、北京、反腐、比特币
-
-
----
-### 中纪委：严查以拜年名义搞串联 深挖党员干部赌博酒驾
-
-*2026-12-26 19:28｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
-
-中国将迎来元旦和春节假期，中共中央纪律检查委员会发布通知，要求严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
-
-中央纪委国家监委网站星期六（12月26日）公布《关于做好2027年元旦春节期间正风肃纪工作的通知》。
-
-通知首先提到“弘扬务实之风，坚决纠治政绩观偏差”，要求各级纪检监察机关，要坚决整治抓工作敷衍应付、搞总结弄虚作假、新官不理旧账、搞“政绩工程”等问题，坚决防范年底以总结和谋划工作为名随意向基层派任务、要材料，严肃纠治督查检查考核和调研过多过频等现象。
-
-通知也说，要聚焦安全生产责任和措施落实，督促各级领导干部强化底线思维，及时纠治执行制度不严格、安全检查搞形式、问题整改走过场等问题，坚决防范重特大事故发生。
-
-在“弘扬清廉之风，有力遏制享乐奢靡”方面，通知要求各级纪检监察机关紧盯年节关口作风顽疾，抓典型抓现行抓通报，持续加固中共中央八项规定堤坝。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b&q=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
-
-具体而言，通知称，要从严查处违规违纪问题，对违规吃喝、违规收送礼品礼金、违规发放津贴补贴、违规操办宴席借机敛财、公车私用等问题零容忍，着力纠治由商人老板、管理对象和下属安排所谓“家宴”、“家庭式”出游等行为，严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
-
-通知也提到从严落实厉行节约规定，推动各级党政机关坚持过紧日子，进一步规范公务接待、会议培训等活动，严防年底突击花钱；从严压实监管责任，督促行业主管部门加强行风动态分析和有效监管，特别是抓好师德师风、医德医风、艺德艺风建设。
-
-通知还在“弘扬亲民之风，深入解决群众急难愁盼”方面作出要求，称各级纪检监察机关要把群众利益放在第一位，强力整治群众身边不正之风和腐败问题。
-
-通知举例，要落实好惠民政策，监督推动养老金、低保金、失业保险金等按时足额发放，加强对特殊困难老年人、残疾人、困境儿童等弱势群体救助帮扶，严查贪污侵占、截留挪用、虚报冒领、吃拿卡要等问题；解决好民众诉求，持续抓好民生领域信访问题化解，督促深化治理农民工欠薪问题，坚决纠治就业、养老、社保、住房、教育、医疗、“三农”等领域漠视侵害群众利益问题，让群众有更多获得感。
-
-在“弘扬时代新风，纠树并举破除陈规陋习”方面，通知称，各级纪检监察机关要将弘扬新风正气同传承节日文化结合起来，做实警示教育、谈心谈话、廉洁家访，纠正“吃喝无碍”、“过节例外”等错误观念，推动党员干部破除特权思想和特权行为，严格家教家风，带头力戒“无事酒”、“天价彩礼”、铺张浪费。
-
-通知最后也说，纪检监察干部要带头树新风、扬正气、讲规矩，主动接受最严格的约束和监督，坚决防治“灯下黑”。
-
-標籤：中纪委、中国、中国政治
 
 
 ---
@@ -1384,11 +1370,39 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 
 ---
+### 泰国放眼2027年旅游收入达1080亿新元
+
+*2026-12-27 10:01｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6346a09c8111d333026155cb3177e66079d69b797dec564c71df695bc657ddc0?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国当局预料2027年将迎来3300万名外国游客。图为12月26日，身穿泰国传统服饰的游客在曼谷郑王庙前合影。 （彭博社）</em></p>
+
+泰国国家旅游政策委员会周五在曼谷开会，把2027年旅游收入目标定在2.82万亿泰铢（约1080亿新元），比2026年预测高出3.3%，并料迎3300万名外国游客。
+
+据泰国官方预估，2027年外客消费达1.63万亿泰铢，国内出行2.08亿人次。
+
+在泰国副首相兼商务部长素帕吉星期五（12月25日）主持会议期间，商界建议结合旅游与医疗，融合按摩、水疗和草药发展康养旅游，以推高人均消费。
+
+有关构想源自公私联合磋商，属政府扶持的七大产业计划之一。当局在“快赢”政策下，短期先顾新年出行与消费，长远则盼吸引高消费客群、创造就业并惠及社区，另设小组委员会维持机构重组期间的重点项目。
+
+针对曼谷素万那普机场（Suvarnabhumi Airport）旺季日均约10万人次入境，超出7万人次查验上限的拥堵投诉，委员会要求交通部立即增派人手分流及协助使用自动闸机，并研议调整动线与扩建空间。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b7a0e470b39239bf5d63cc081182dc198cba09b2c74fe9a6473af2ece2d72db?w=800&ssl=1&quality=75"></div><p align="center"><em>忧冲击边境旅游业 泰国检讨海陆入境17新元旅游费计划</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c?w=800&ssl=1&quality=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
+
+此外，泰国政府去年12月中旬原则上批准的450泰铢（约18新元）入境费，拟在刊登宪报180天后率先向乘搭飞机抵境的外国游客开征，缴付一次可在首次入境起30天内多次往返泰国。
+
+至于陆路与海路口岸，因业界忧虑影响边境社区生计与日常往来，当局仍在检讨落实细节。为免收费手续拖慢通关，交通部、内政部与外交部将联同警方打通数据库。
+
+標籤：泰国、旅游业
+
+
+---
 ### 砂盟重申挺安华团结政府 直至国会解散
 
 *2026-12-26 19:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F849eced0fd85aea44115448339fde1d8f13affe423aea67515887a659179bbbc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>砂拉越邦总理阿邦佐哈里领导的砂拉越政党联盟在马来西亚国会下议院握有23席，是首相安华领导的团结政府能否维持国会多数支持的关键。 （马新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/849eced0fd85aea44115448339fde1d8f13affe423aea67515887a659179bbbc?w=800&ssl=1&quality=75"></div><p align="center"><em>砂拉越邦总理阿邦佐哈里领导的砂拉越政党联盟在马来西亚国会下议院握有23席，是首相安华领导的团结政府能否维持国会多数支持的关键。 （马新社）</em></p>
 
 （古晋/吉隆坡综合讯） 马来西亚 砂拉越邦总理阿邦佐哈里强调，砂拉越政党联盟将继续支持首相 安华 领导的团结政府，直至国会解散，以维护国家政治与经济稳定。
 
@@ -1400,9 +1414,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 此事在巫统内部掀起争议。佐哈里星期六出席公开活动后受询时强调，遵从国家元首的谕令是理所当然的事，也是所有人的责任，各方都须维护与遵守谕令。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433&q=75"></div><p align="center"><em>东马两大政治联盟都表态支持安华政府</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433?w=800&ssl=1&quality=75"></div><p align="center"><em>东马两大政治联盟都表态支持安华政府</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa139b3d1023324c342b27b90faad822b26a65983ed152d530854b1a020b187c4&q=75"></div><p align="center"><em>砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a139b3d1023324c342b27b90faad822b26a65983ed152d530854b1a020b187c4?w=800&ssl=1&quality=75"></div><p align="center"><em>砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”</em></p>
 
 除了佐哈里，沙巴国阵成员沙巴人民团结党主席亚瑟古律也留任天然资源及环境永续部长。他从一开始就没有响应阿末扎希的辞职呼吁，外界盛传他因此面临辞去沙巴国阵主席职的压力。
 
@@ -1426,7 +1440,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-26 17:09｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2fcbd68d3229c2c08b3b1969a7c67eb5512449724a7656c972043e143336903%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，柬埔寨首都金边一家7-Eleven便利店的招牌在正式结业前已拆下。泰国正大集团子公司CP All早前宣布，柬埔寨7-Eleven从圣诞节起全面停运。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2fcbd68d3229c2c08b3b1969a7c67eb5512449724a7656c972043e143336903?w=800&ssl=1&quality=75"></div><p align="center"><em>12月23日，柬埔寨首都金边一家7-Eleven便利店的招牌在正式结业前已拆下。泰国正大集团子公司CP All早前宣布，柬埔寨7-Eleven从圣诞节起全面停运。 （法新社）</em></p>
 
 （金边法新电）受 泰国 与 柬埔寨 边境冲突及随之而来的民间抵制潮冲击，由泰国企业经营的7-Eleven便利店在柬埔寨的门店圣诞节正式全面熄灯。
 
@@ -1438,9 +1452,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 泰国方便面品牌Mama在柬埔寨运营20多年后，关闭了当地的工厂。一名高管透露，公司此前还曾考虑更名。此外，泰国加油站连锁企业PTT和能量饮料制造商Carabao在柬埔寨的销售额也大幅下滑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ccc2e3b5b556f63c072e545a1a49f4b550966f45732fb8cfb0f8bdf23546065&q=75"></div><p align="center"><em>阿努廷敦促柬埔寨避免将双边分歧诉诸国际舞台</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ccc2e3b5b556f63c072e545a1a49f4b550966f45732fb8cfb0f8bdf23546065?w=800&ssl=1&quality=75"></div><p align="center"><em>阿努廷敦促柬埔寨避免将双边分歧诉诸国际舞台</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38180f44776e5220508c0ac93fbfdb14db23416fd5a989f236d687574d70091b&q=75"></div><p align="center"><em>边境冲突引发抵制潮 泰国快熟面MAMA关闭在柬工厂</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38180f44776e5220508c0ac93fbfdb14db23416fd5a989f236d687574d70091b?w=800&ssl=1&quality=75"></div><p align="center"><em>边境冲突引发抵制潮 泰国快熟面MAMA关闭在柬工厂</em></p>
 
 柬埔寨海关总署数据显示，2026年前11个月，柬埔寨从泰国进口商品总值18亿7000万美元（约24亿新元），较冲突爆发前的2024年同期暴跌40.2%。
 
@@ -1458,7 +1472,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-26 17:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4bf9e7d04bf3d8118fe66044eb89bd5ccd58b6423a431b1ce457585b70acc70%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为公众圣诞夜（12月24日）在曼谷尚泰中央世界购物中心的圣诞装饰前合影。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4bf9e7d04bf3d8118fe66044eb89bd5ccd58b6423a431b1ce457585b70acc70?w=800&ssl=1&quality=75"></div><p align="center"><em>图为公众圣诞夜（12月24日）在曼谷尚泰中央世界购物中心的圣诞装饰前合影。 （法新社）</em></p>
 
 泰国 计划从明年起陆续对从机场、港口和陆路关口入境的游客征收450泰铢（约17新元）的旅游费，但由于私营界担忧这将冲击边境经济，当局正检讨向海陆入境的旅客征收这项费用的计划。
 
@@ -1470,9 +1484,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 根据拟议安排，入境费最初将针对航空入境旅客征收，并在公告于政府宪报颁布的180天后生效。对陆路和海路入境旅客的征收工作则将在一年后启动，好让当局有约18个月的时间开发支付系统，并把边境社区的经济状况纳入考量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3623d4e24c69620afe1c9fc44e0a6fa3fe7a6aff098ce1556b617198b904ba2&q=75"></div><p align="center"><em>中国游客赴泰人数下滑 泰国旅游业复苏恐受阻</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3623d4e24c69620afe1c9fc44e0a6fa3fe7a6aff098ce1556b617198b904ba2?w=800&ssl=1&quality=75"></div><p align="center"><em>中国游客赴泰人数下滑 泰国旅游业复苏恐受阻</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c&q=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c?w=800&ssl=1&quality=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
 
 不过，私营界代表在会上对这项收费可能对边境地区经济和旅游业造成的影响表示担忧，也对旅游基金管理的透明度以及拟议的收费方式提出质疑。边境地区的外国游客，经常频繁出入境泰国。
 
@@ -1490,7 +1504,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-26 16:59｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚联昌银行（CIMB）及马来亚银行（Maybank）分别宣布调低海外转账及部分线上交易限额，作为应对网络安全威胁的预防措施之一。 （示意图/路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚联昌银行（CIMB）及马来亚银行（Maybank）分别宣布调低海外转账及部分线上交易限额，作为应对网络安全威胁的预防措施之一。 （示意图/路透社）</em></p>
 
 （吉隆坡综合讯）配合马来西亚国家网络安全威胁级别上调的预防措施，马来亚银行与联昌银行宣布调低海外转账及部分线上交易限额，直至另行通知。
 
@@ -1502,9 +1516,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 联昌银行说明，这项调整只针对从未修改预设限额的客户；若之前已自行设定限额，现有额度将维持不变。客户转账至自己名下其他银行账户也不受影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c104d32be2ad53c06c37b43f7b8cd22cdf249b7e40cf8eb9e26e5d3e407bc65&q=75"></div><p align="center"><em>马来亚银行在本地推令吉来往户头 为新加坡首家</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c104d32be2ad53c06c37b43f7b8cd22cdf249b7e40cf8eb9e26e5d3e407bc65?w=800&ssl=1&quality=75"></div><p align="center"><em>马来亚银行在本地推令吉来往户头 为新加坡首家</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c&q=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c?w=800&ssl=1&quality=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
 
 新限额适用于CIMB OCTO手机应用和CIMB Clicks线上银行转账服务，包括二维码转账在内。若客户申请调高限额，须经过12小时冷静期才会生效。
 
@@ -1520,7 +1534,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 *2026-12-26 15:56｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb56ff0023336f304fd1721398849878d71d53fe7491f40788ad789104c5b541f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年10月8日，马来西亚首相安华（右）在布城接待到访的缅甸总统敏昂莱。 （取自安华脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b56ff0023336f304fd1721398849878d71d53fe7491f40788ad789104c5b541f?w=800&ssl=1&quality=75"></div><p align="center"><em>今年10月8日，马来西亚首相安华（右）在布城接待到访的缅甸总统敏昂莱。 （取自安华脸书）</em></p>
 
 马来西亚首相 安华 透露，他已和缅甸总统 敏昂莱 通电话，重申马国会继续支持缅甸和平进程，但缅甸要恢复与亚细安的关系及重新全面参与亚细安事务，则须在和平进程上有明确且实质的进展。
 
@@ -1532,9 +1546,9 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 缅甸总统办公室发言人周五在即时通讯应用Telegram上发布消息说，敏昂莱访华期间还计划会见香港特别行政区行政长官及工商界代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50cd39f7d84b461fb64de9d4cd513357d8b92b59eb58f6833b805d156fed6ac6&q=75"></div><p align="center"><em>【红蚂蚁】缅甸制造难民悲剧 马来西亚蒸热烫手山芋谁敢接？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50cd39f7d84b461fb64de9d4cd513357d8b92b59eb58f6833b805d156fed6ac6?w=800&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】缅甸制造难民悲剧 马来西亚蒸热烫手山芋谁敢接？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbecc00554dc369240542bd40f5199e07eace7799900258d78e0089d9c1882e9&q=75"></div><p align="center"><em>近1500名缅甸移民从马国返抵缅甸</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbecc00554dc369240542bd40f5199e07eace7799900258d78e0089d9c1882e9?w=800&ssl=1&quality=75"></div><p align="center"><em>近1500名缅甸移民从马国返抵缅甸</em></p>
 
 这是敏昂莱今年就任缅甸文职领导人以来，第二次访华。 他曾在6月对中国展开为期五天的国事访问，并与中国国家主席习近平会晤。
 
@@ -1546,7 +1560,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 *2026-12-26 15:40｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabbdc56553b67edee2bb0612b12373f4e89229dd21de389b808ba4ed4baca1f4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2025年5月9日，在俄罗斯首都莫斯科举行的卫国战争胜利80周年阅兵仪式上，展出的S-400防空导弹系统。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abbdc56553b67edee2bb0612b12373f4e89229dd21de389b808ba4ed4baca1f4?w=800&ssl=1&quality=75"></div><p align="center"><em>图为2025年5月9日，在俄罗斯首都莫斯科举行的卫国战争胜利80周年阅兵仪式上，展出的S-400防空导弹系统。 （路透社档案照片）</em></p>
 
 印度尼西亚 国防部说，并不计划从 土耳其 购买俄罗斯制造的S-400型防空系统，否认了路透社关于这项军备转移的报道。
 
@@ -1558,9 +1572,9 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 路透社星期四（24日）引述包括一名美国官员在内的两名知情人士报道，土耳其准备在接下来的数小时内，开始向印尼实际移交S-400系统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82ad5c10161ca6b9fd8dd955e3537dfcbff036124ba5131a7a647d4e9b3dd594&q=75"></div><p align="center"><em>阔别25年高票当选 印尼重返国际民航组织理事会</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82ad5c10161ca6b9fd8dd955e3537dfcbff036124ba5131a7a647d4e9b3dd594?w=800&ssl=1&quality=75"></div><p align="center"><em>阔别25年高票当选 印尼重返国际民航组织理事会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49b26649b4f93ecedb581f807bfdc48976afff66a633f153a3ed2a79315acaf4&q=75"></div><p align="center"><em>印尼重申军备升级不针对邻国 否认与澳巴新结军事同盟</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49b26649b4f93ecedb581f807bfdc48976afff66a633f153a3ed2a79315acaf4?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼重申军备升级不针对邻国 否认与澳巴新结军事同盟</em></p>
 
 土耳其国防部此前曾发表声明称，已启动放弃S-400系统的程序，但未说明这批系统的运往目的地，也未提供移交时间表。
 
@@ -1582,7 +1596,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 *2026-12-26 13:34｜范晓琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0cd61e68c3d9ad43bab94f355d5678a9f35c6fd5a378e6d9dc4c3eecbbaf701%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）上午，马来西亚柔佛州新山苏丹依斯干达大厦移民关卡各个入境柜台前排起长龙。 （星报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0cd61e68c3d9ad43bab94f355d5678a9f35c6fd5a378e6d9dc4c3eecbbaf701?w=800&ssl=1&quality=75"></div><p align="center"><em>星期六（12月26日）上午，马来西亚柔佛州新山苏丹依斯干达大厦移民关卡各个入境柜台前排起长龙。 （星报）</em></p>
 
 马来西亚 移民局系统星期六上午发生重大技术故障，导致全马各地100多个出入境关卡全面瘫痪，包括新山关卡和新马第二通道关卡，以及吉隆坡国际机场。系统当天中午恢复正常，当局强调故障源于主要数据库出现技术问题，并非遭黑客入侵或网络攻击所致。
 
@@ -1590,15 +1604,15 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 星期六适逢圣诞节长周末旅游高峰，数以万计的马国与外国旅客受影响，其中，新山关卡因自动通关系统无法使用，旅客被迫转往人工柜台，排队人龙一度延伸至关卡外数十米处，旅客耗时约两小时才通关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F442fbc2a4a66883f8d76a56fc65cc23ec51f088afc72cad36324a55bef66665f&q=45"></div><p align="center"><em>新山关卡星期六（12月26日）上午因通关系统故障，旅客须排队到人工柜台办理通关手续，人龙一度延伸至关卡外数十米的马路上。 （取自脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442fbc2a4a66883f8d76a56fc65cc23ec51f088afc72cad36324a55bef66665f?w=800&ssl=1&quality=40"></div><p align="center"><em>新山关卡星期六（12月26日）上午因通关系统故障，旅客须排队到人工柜台办理通关手续，人龙一度延伸至关卡外数十米的马路上。 （取自脸书）</em></p>
 
 《星报》引述马国内政部一名官员说，此次系统瘫痪不仅影响外籍旅客，马国公民也无法幸免。他形容这是一次重大故障，波及马国各地约114个出入境关卡，包括56个海路、30个陆路及28个航空口岸；其中，砂拉越受影响的口岸最多，共有34个，其次是柔佛16个和沙巴14个。
 
 马国移民局总监查卡里亚告诉第三电视（TV3），当局上午9时40分左右发现系统故障，自动通关闸门无法读取主数据库资料，影响移民局的通关检查程序。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b&q=75"></div><p align="center"><em>【红蚂蚁】新柔地铁开价九块钱 生活是照旧还是改变？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b?w=800&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】新柔地铁开价九块钱 生活是照旧还是改变？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04d0aa74a0ef27647b084db5ab6edcae20625f65153bfbaf7ff3cd1b3ea99da5&q=75"></div><p align="center"><em>两小时连破获四起走私案 移民局逮三男一女 查获640条漏税烟</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04d0aa74a0ef27647b084db5ab6edcae20625f65153bfbaf7ff3cd1b3ea99da5?w=800&ssl=1&quality=75"></div><p align="center"><em>两小时连破获四起走私案 移民局逮三男一女 查获640条漏税烟</em></p>
 
 移民局技术团队与系统供应商展开故障排查及维修后，系统于上午11时30分左右恢复运作，但由于当时积压了大批等候通关的人群，旅客仍须等候约一小时才能通关。
 
@@ -1683,38 +1697,6 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 阿末扎希星期一（21日）宣布巫统及国阵撤回对团结政府的支持，国阵正副部长当时也一致同意辞去政府职务。不过，国家元首星期四谕令所有正副部长继续留任，以避免政治局势陷入不确定性，让现有政府完成本届任期。
 
 標籤：马来西亚、安华、国家元首
-
-
----
-### 菲律宾再声索沙巴 马外交部斥毫无根据
-
-*2026-12-25 11:53｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9842a175e123b0203057c30ac84e1821e3d31aa42e50f17d7c4a08eaec495e5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-马国外交部12月25日发文告，驳斥菲律宾重申沙巴主权声索及拟援助涉事公民的声明。 （《星报》档案照片）
-
-马来西亚外交部坚决驳斥菲律宾再度提出沙巴主权声索，指有关主张毫无根据。
-
-马国外交部星期五（12月25日）发文告指出，菲外交部23日声明重申立场，除提供领事、法律及人道援助外，还以苏禄苏丹国继承者自居，称对沙巴部分地区具历史与法律权利且从未放弃声索。
-
-马方强调：“沙巴的地位早有定论，它是马国不可分割的一部分。”
-
-事件源于本月8日，马国安全部队在沙巴拿笃海域逮捕七名菲籍男子，包括两名菲律宾警察，并查获枪械弹药。七人17日认罪，各判监禁15年，五人另判鞭笞24下，两人因年龄免鞭。
-
-菲律宾塔威塔威省省长萨利随后致函沙巴首长哈芝芝，称船只因引擎故障漂流闯入，盼人道遣返。马方重申：“在沙巴执行马国法律，纯属马国的主权事务。”
-
-在沙巴垂钓误闯菲水域 15名中国与马国游客被捕
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F812f9f072d435921b17b8296db969cc10f73e970dbd4228b85d0e9a68067138f&q=75"></div>
-
-菲省长促沙巴协助释放七名涉闯马国海域公民
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F776efab5269198c4d53e4872d862ddef5f6953ea142a4d2b90d8561acd50ccf8&q=75"></div>
-
-菲方的主张源于1878年苏禄苏丹与英商的协议，菲方认定是租赁，马方则认为是永久割让。自1963年沙巴加入马来西亚后，马方始终不予承认。
-
-標籤：菲律宾、沙巴、马来西亚
 
 
 ---
@@ -2642,11 +2624,47 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
+### 中纪委：严查以拜年名义搞串联 深挖党员干部赌博酒驾
+
+*2026-12-26 19:28｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142?w=800&ssl=1&quality=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
+
+中国将迎来元旦和春节假期，中共中央纪律检查委员会发布通知，要求严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
+
+中央纪委国家监委网站星期六（12月26日）公布《关于做好2027年元旦春节期间正风肃纪工作的通知》。
+
+通知首先提到“弘扬务实之风，坚决纠治政绩观偏差”，要求各级纪检监察机关，要坚决整治抓工作敷衍应付、搞总结弄虚作假、新官不理旧账、搞“政绩工程”等问题，坚决防范年底以总结和谋划工作为名随意向基层派任务、要材料，严肃纠治督查检查考核和调研过多过频等现象。
+
+通知也说，要聚焦安全生产责任和措施落实，督促各级领导干部强化底线思维，及时纠治执行制度不严格、安全检查搞形式、问题整改走过场等问题，坚决防范重特大事故发生。
+
+在“弘扬清廉之风，有力遏制享乐奢靡”方面，通知要求各级纪检监察机关紧盯年节关口作风顽疾，抓典型抓现行抓通报，持续加固中共中央八项规定堤坝。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b?w=800&ssl=1&quality=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+
+具体而言，通知称，要从严查处违规违纪问题，对违规吃喝、违规收送礼品礼金、违规发放津贴补贴、违规操办宴席借机敛财、公车私用等问题零容忍，着力纠治由商人老板、管理对象和下属安排所谓“家宴”、“家庭式”出游等行为，严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
+
+通知也提到从严落实厉行节约规定，推动各级党政机关坚持过紧日子，进一步规范公务接待、会议培训等活动，严防年底突击花钱；从严压实监管责任，督促行业主管部门加强行风动态分析和有效监管，特别是抓好师德师风、医德医风、艺德艺风建设。
+
+通知还在“弘扬亲民之风，深入解决群众急难愁盼”方面作出要求，称各级纪检监察机关要把群众利益放在第一位，强力整治群众身边不正之风和腐败问题。
+
+通知举例，要落实好惠民政策，监督推动养老金、低保金、失业保险金等按时足额发放，加强对特殊困难老年人、残疾人、困境儿童等弱势群体救助帮扶，严查贪污侵占、截留挪用、虚报冒领、吃拿卡要等问题；解决好民众诉求，持续抓好民生领域信访问题化解，督促深化治理农民工欠薪问题，坚决纠治就业、养老、社保、住房、教育、医疗、“三农”等领域漠视侵害群众利益问题，让群众有更多获得感。
+
+在“弘扬时代新风，纠树并举破除陈规陋习”方面，通知称，各级纪检监察机关要将弘扬新风正气同传承节日文化结合起来，做实警示教育、谈心谈话、廉洁家访，纠正“吃喝无碍”、“过节例外”等错误观念，推动党员干部破除特权思想和特权行为，严格家教家风，带头力戒“无事酒”、“天价彩礼”、铺张浪费。
+
+通知最后也说，纪检监察干部要带头树新风、扬正气、讲规矩，主动接受最严格的约束和监督，坚决防治“灯下黑”。
+
+標籤：中纪委、中国、中国政治
+
+
+---
 ### 中国多地圣诞元旦活动缩减或取消 有商场提前撤下圣诞树
 
 *2026-12-26 19:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc?w=800&ssl=1&quality=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
 
 （上海/香港综合讯）圣诞和元旦双节期间，中国多个城市的节庆活动缩减或取消，不少商场在圣诞节前临时拆除圣诞树，多地也表示不组织跨年庆祝活动。
 
@@ -2658,9 +2676,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 有商场则保留圣诞树，但未亮灯。有网民感叹节日氛围大减，也有人认为会此举不免影响商场的节日消费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c&q=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
 
 不过，并非所有场所都撤下圣诞装饰，例如上海外滩的“德式冬日市集”仍保留装饰。平安夜当晚，不少民众冒雨逛圣诞市集，市集内的大型圣诞树仍灯火璀璨。
 
@@ -2680,7 +2698,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 18:32｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb?w=800&ssl=1&quality=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
 
 星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。
 
@@ -2973,32 +2991,6 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 李四川强调，新北市有超过60万名市民每日前往台北市上班，未来将与台北市携手合作打造双北30分钟核心生活圈，并规划在台北市大稻埕与新北市三重忠孝码头之间，兴建延伸人行与自行车使用的景观桥。
 
 標籤：台湾政治
-
-
----
-### 俄媒：俄罗斯下月启用远东输气线路 扩大对华供气
-
-*2026-12-26 15:04｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c842778312d91ac5fb05a85ce0f4b29c48541d9c13f80e6dd28b1d28a7e1563%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯天然气工业集团总裁米勒透露，将在一个月后启用远东输气线路。图为在中国国家管网集团天津液化天然气（LNG）接收站的码头区。 （新华社）</em></p>
-
-俄罗斯媒体报道，俄罗斯天然气工业集团总裁米勒透露，将在一个月后启用远东输气线路。这将是继中俄东线之后，俄罗斯第二条对华天然气输送线路。
-
-俄罗斯卫星通讯社报道，米勒在年度工作总结会议上说：“我们对华出口将继续增长。就在不久之后，确切地说，大约一个月后，我们将启动向中国输送天然气的另一条、也就是第二条出口路线，即远东路线。”
-
-按规划，远东线路将从俄罗斯境内的萨哈林—哈巴罗夫斯克—符拉迪沃斯托克天然气管道接出一条通往中国的支线，将俄罗斯远东地区的天然气输往中国。
-
-中俄2022年2月签署远东线路的长期天然气购销合同，并在2025年商定，将这条线路的年输气能力从100亿立方米提高至120亿立方米。
-
-目前已投入运营的中俄东线天然气管道（俄称“西伯利亚力量”）在2019年开通，全长逾8000公里。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc56333e508ef6729de58c1c2959bcca6cc659cfe0391de951c2612a20d8cd70f&q=75"></div><p align="center"><em>丁薛祥与普京会面：中俄加强远东开发合作前景广阔</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed52d0e8eda369c468cc885b445ba985111044ff83c053bec9440a1a65066748&q=75"></div><p align="center"><em>克宫：俄中天然气管道项目有进展但未达成协议</em></p>
-
-俄罗斯卫星通讯社此前报道，俄副总理诺瓦克今年10月说，俄罗斯2026年经中俄东线向中国供应的天然气预计达390亿立方米，超过合同约定的供应量。双方已商定，将这条线路的供气量进一步提高至440亿立方米。
-
-標籤：中国、俄罗斯、中俄关系、天然气
 
 
 ---

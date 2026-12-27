@@ -1,10 +1,48 @@
+### 澳洲今季首個熱帶氣旋將形成 昆州北部料迎狂風暴雨
+
+*2026-12-27 13:10*
+
+熱帶氣旋歐文 (Owen) 預料於周日及周一影響昆州最北部沿岸地區。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/73/6f/93b8063a48539f8f9512adaf6e39/cyclone-owen-storm-far-north-queensland.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A car goes through a flooded road lined with trees, splashing water around it</em></p>
+
+澳洲氣象局表示，凱恩斯以北地區預料將受到惡劣天氣影響。 Source: AAP / Brian Cassey
+
+Published 27 December 2026 1:10 pm
+
+澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
+
+位於昆州最北部對開海域的一個熱帶低氣壓，預料將發展成熱帶氣旋，並在向西南方 Cape Melville 移動期間，增強為一級熱帶氣旋。
+
+風暴預料將帶來時速高達 120 公里的破壞性陣風，影響範圍最南可達 Cooktown，並帶來暴雨及山洪暴發的威脅。
+
+熱帶低氣壓 04U 預料於周日及周一影響昆州最北部沿岸地區，其中周一的降雨情況預料最為嚴重。
+
+澳洲氣象局 (BoM) 表示，該熱帶低氣壓預料於周日晚增強至熱帶氣旋級別，屆時將命名為歐文 (Owen)。
+
+風暴預料將維持其強度，並於周一早上在 Cape Melville 附近登陸。
+
+澳洲氣象局高級氣象專家何德 (Jonathan How) 周日早上接受澳洲廣播公司 (ABC) 電視訪問時表示：「它在開闊海域停留的時間越長，便有更多時間增強及發展。一旦開始向沿岸移動，登陸時的移動速度將相當緩慢，約相當於步行至慢跑的速度。」
+
+位於凱恩斯以北、Cape Melville 至 Cape Tribulation 之間地區的人士，包括 Cooktown 及 Wujal Wujal，應做好應對惡劣天氣的準備。
+
+當局呼籲身處上述地區的人士採取防範措施，並留意最新指引。
+
+何德表示：「我們可能會見到山洪暴發，隨著風暴逐漸逼近，預料亦會出現非常大的風暴潮。」
+
+他亦呼籲民眾不要過於著重熱帶氣旋的級別，指其強風已足以吹倒樹木及造成破壞。
+
+他指︰「這可能造成相當程度的破壞，尤其是對目前正在昆州最北部各地度假的人士。」
+
+
+---
 ### 【暗星系真的存在？】澳洲博士生有望解開困擾天文學界數十年謎團
 
 *2026-12-27 12:31*
 
 數十年來，科學家一直尋找暗星系存在的證據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F31%2F8b%2F4a9aac8d4e9695d75556b85ca1b4%2F20260410190659116955-original.jpg&q=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/31/8b/4a9aac8d4e9695d75556b85ca1b4/20260410190659116955-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
 
 澳洲研究人員相信，近日發現的天體可能是一個幾乎不含任何恆星的星系。 Source: AAP / NASA / PA
 
@@ -58,7 +96,7 @@ Published 27 December 2026 12:31 pm
 
 芬蘭總統表示，烏克蘭戰事「已波及我們的鄰近地區，並引發魯莽及危險的情況」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
 
 芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里的 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
 
@@ -116,7 +154,7 @@ Published 27 December 2026 11:27 am
 
 *2026-12-27 09:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/0a/43/62727efd4d4881660451a51c0943/gettyimages-2009717153.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
 
 這場山火令人想起新西蘭 Port Hills 於 2024 年發生的山火，當時亦有數百名當地居民被迫撤離。 Source: Getty / Joe Allison
 
@@ -148,7 +186,7 @@ Published 27 December 2026 9:20 am
 
 Published 26 December 2026 1:54 pm
 
-Updated 19 hrs ago, 5:31 pm
+Updated 20 hrs ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -198,7 +236,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 26 December 2026 12:54 pm
 
-Updated 19 hrs ago, 5:40 pm
+Updated 20 hrs ago, 5:40 pm
 
 在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
 
@@ -240,7 +278,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 19 hrs ago, 5:20 pm
+Updated 20 hrs ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
@@ -286,7 +324,7 @@ Updated 19 hrs ago, 5:20 pm
 
 新州聖誕節 (12 月 25 日) 假期受惡劣天氣影響，雪梨機場附近多條主要道路出現水浸，交通大受影響，駕駛人士需要預留額外時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbc%2Ffa%2Fae530d9445bf935c5b712784c15d%2F20261225168574668575-original.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/bc/fa/ae530d9445bf935c5b712784c15d/20261225168574668575-original.jpg?w=1200&ssl=1&quality=75"></div>
 
 新州多個地區聖誕日天氣不穩定，雪梨機場附近因路面積水，一度造成混亂。 Source: AAP / Anthony Behar
 
@@ -300,7 +338,7 @@ Presented by Aaron Wan
 
 鄰近 Arncliffe 的 Marsh Street，來回方向亦受交通擠塞影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0f%2F3c%2Fba1eccfb43f580882a68f5029768%2F20261225126415311777-original.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/0f/3c/ba1eccfb43f580882a68f5029768/20261225126415311777-original.jpg?w=1200&ssl=1&quality=75"></div>
 
 雪梨橫風橫雨，多處地方出現水浸。 Source: AAP / CHRISTIAN GILLIES
 
@@ -317,38 +355,6 @@ Presented by Aaron Wan
 此外，新州緊急服務部預計，過去星期三 (12 月 23 日) 風暴造成的善後工作將持續至周六 (12 月 26日)。當局早前接獲數百宗求助電話，涉及供電電線受損，增加清理工作的難度。
 
 發言人 Andrew Edmunds 表示，Hornsby、雪梨市中心及 Parramatta 是受影響最嚴重地區，清理工作仍需時間。
-
-
----
-### 塔州近27年最嚴重船難五人死 包括三名兒童
-
-*2026-12-25 14:31*
-
-星期三在塔州 Launceston 附近海面遇上風浪後，失蹤的三名兒童及兩名成人遺體，相信已尋獲。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F23%2F71%2Fb66f0dc547b1bf2d8a14d9d79777%2F20241003187316574570-original.jpg&q=75"></div>
-
-塔州警方指揮官 Jason Elmer 負責與媒體溝通，更新案件進度。 Source: AAP / ETHAN JAMES
-
-Published 25 December 2026 2:31 pm
-
-Updated 2 days ago, 11:15 pm
-
-Presented by Aaron Wan
-
-這是塔州自 1999 年以來，最嚴重休閒船隻事故。
-
-塔州緊急服務部門昨日 (12 月 24 日) 發現三名兒童遺體，分別是 11、12 和 14 歲。今天 (12 月 25 日) 再找到兩名分別 57 及 62 歲男子，二人是兄弟關係。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2a%2Fac%2F530c3a2e4298b8e05cdd2b739625%2F20230801001826578320-original.jpg&q=75"></div>
-
-圖為捕捉岩龍蝦概況。 Source: AAP / JAMES ROSS
-
-兩名男死者於星期三，帶同三名兒童由 Launceston 出發，前往塔州東面 Bicheno 鎮沿岸一帶檢查捕捉岩龍蝦的籠網 (cray pots)。
-
-警方表示，清早重新展開搜索行動，早上 6 時 15 分於 Bicheno 北面 Four Mile Creek，先找到其中一名男子遺體，再於 9 時在南面找到另一人。雖然遺體未被正式辨認，但相信這兩天尋獲的五具遺骸，屬於該五名失蹤者。
-
-據悉，三名兒童中，12 歲和 14 歲兩人為兄弟關係，而三名兒童均由兩名成年死者中，其中一人及其妻子照顧。這宗慘劇將交由死因庭調查。
 
 
 ---
@@ -1436,39 +1442,35 @@ By Niv Sadrolodabaee
 
 
 ---
-### 中美同意延長貿易休戰協議至明年7月10日
+### 塔州近27年最嚴重船難五人死 包括三名兒童
 
-*2026-12-24 12:49*
+*2026-12-25 14:31*
 
-美國與中國同意將原定於 2027 年 1 月 10 日屆滿的貿易休戰協議，延長六個月。
+星期三在塔州 Launceston 附近海面遇上風浪後，失蹤的三名兒童及兩名成人遺體，相信已尋獲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2e%2F17%2F6fd6d6db40adbd24237db46fe2a1%2F20261222126530561742-original.jpg&q=75"></div><p align="center"><em>Roundtable Event At the Mar-a-Lago Club - FL</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F23%2F71%2Fb66f0dc547b1bf2d8a14d9d79777%2F20241003187316574570-original.jpg&q=75"></div>
 
-美國財長貝森特 (Scott Bessent)。 Source: ABACA / Pool/ABACA/PA
+塔州警方指揮官 Jason Elmer 負責與媒體溝通，更新案件進度。 Source: AAP / ETHAN JAMES
 
-Published 24 December 2026 12:49 pm
+Published 25 December 2026 2:31 pm
 
-Updated 24 December 2026 2:55 pm
+Updated 2 days ago, 11:15 pm
 
-美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
+Presented by Aaron Wan
 
-貝森特在社交平台 X 發表，與美國貿易代表格里爾 (Jamieson Greer) 的聯合聲明，宣布有關安排，旨在避免短期內對雙邊經貿造成不必要干擾，為全球市場在 2027 年上半年提供更明確的預期。
+這是塔州自 1999 年以來，最嚴重休閒船隻事故。
 
-他在聲明中表示，美國總統特朗普 (Donald Trump) 領導下，以及中美元首年內四度會晤後，兩國關係取得進展。特朗普與中國國家主席習近平在互相尊重的基礎上，應對不斷變化的局勢，而雙方日益增強的互惠關係有助美國繁榮。
+塔州緊急服務部門昨日 (12 月 24 日) 發現三名兒童遺體，分別是 11、12 和 14 歲。今天 (12 月 25 日) 再找到兩名分別 57 及 62 歲男子，二人是兄弟關係。
 
-貝森特強調，美國延長貿易休戰協議的同時，亦會加強恢復本土關鍵產業的力度。他指美方首要任務始終是國家安全、供應鏈韌性及經濟繁榮，因此必須確保中美關係維持戰略穩定、平衡及公平。美國將繼續與中方合作，在維護國家安全前提下，建立能夠將更多生產活動帶回美國的貿易關係。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F2a%2Fac%2F530c3a2e4298b8e05cdd2b739625%2F20230801001826578320-original.jpg&q=75"></div>
 
-中國商務部新聞發言人 12 月 17 日曾表示，中美關稅貿易休戰協議將進一步延期。
+圖為捕捉岩龍蝦概況。 Source: AAP / JAMES ROSS
 
-「釜山協議」是第三度延期，美國總統特朗普去年 10 月在韓國釜山與國家主席習近平會晤時，雙方同意貿易休戰至 2026 年 11 月 10 日。其後兩國於今年 9 月首度延長兩個月，至 2027 年 1 月10 日。
+兩名男死者於星期三，帶同三名兒童由 Launceston 出發，前往塔州東面 Bicheno 鎮沿岸一帶檢查捕捉岩龍蝦的籠網 (cray pots)。
 
-特朗普在消息宣布同日下午，在海湖莊園舉行法案簽署儀式，主要是《2026 年農業、食品與國家安全法》，特朗普簽署前致辭，指法案大幅增加貿易促進計劃，為美國農業出口帶來巨大勝利。
+警方表示，清早重新展開搜索行動，早上 6 時 15 分於 Bicheno 北面 Four Mile Creek，先找到其中一名男子遺體，再於 9 時在南面找到另一人。雖然遺體未被正式辨認，但相信這兩天尋獲的五具遺骸，屬於該五名失蹤者。
 
-他指：「中國是我們最大買家，現在將購買更多，較過往任何時候多。美國剛同意延長我們的釜山協議六個月，雙方將避免進一步升級，這是指關稅。」
-
-早前美國國會通過《2026 年出口管制現代化法案》，法案以收緊 Nvidia 等美國企業對中國銷售先進技術的限制，賦予國會對半導體及 AI 相關技術出口更大監督權，還施壓盟友跟進限制對中國出售晶片製造設備。
-
-特朗普早前訪問時表示，法案很可能引發大規模貿易戰，甚至造成更嚴重後果。目前特朗普尚未表示會否決法案。但即使特朗普否決，美國國會已有足夠票數推翻總統否決。
+據悉，三名兒童中，12 歲和 14 歲兩人為兄弟關係，而三名兒童均由兩名成年死者中，其中一人及其妻子照顧。這宗慘劇將交由死因庭調查。
 
 
 ---
