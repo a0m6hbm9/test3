@@ -1,3 +1,15 @@
+### 'IP key to cultural, creative and tourism development'
+
+*2026-12-27 16:36*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882990_1_20261227163635.jpg?w=1200&ssl=1&quality=75"></div>
+
+Rosanna Law (centre) says IP is crucial for cultural, creative and tourism development. Photo: RTHK
+
+Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the government will keep working with various stakeholders to offer tourists experiences that they can't find anywhere else. She made the remarks at the launch ceremony for a large-scale balloon parade at the Kai Tak Sports Park, noting that the event marked its largest-scale ever by featuring 17 giant balloons and 20 world-renowned and local IP characters this time. “IP has taken the world by storm, bringing us a lot of joy and serving as an important driving force for cultural, creative and tourism development,” the minister said. “The government will continue to join hands with the industry to support the hosting of more major events with Hong Kong-characteristics, so as to encourage tourists to come here to enjoy unique IP offerings only in Hong Kong.” With the wave of events held in December, including the largest-ever New Year’s Eve fireworks display that will see more than 50,000 fireworks across Victoria Harbour, Law said she is confident visitor arrivals will surpass 55 million for the whole year.
+
+
+---
 ### Hasina 'faces immediate arrest upon return'
 
 *2026-12-27 15:51*
@@ -52,7 +64,7 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 
 Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882974_1_20261227113202.jpg?w=1200&ssl=1&quality=75"></div>
 
 The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
@@ -64,7 +76,7 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 
 *2026-12-27 10:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882972_1_20261227105630.jpg?w=1200&ssl=1&quality=75"></div>
 
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
@@ -76,7 +88,7 @@ Cuban President Miguel Diaz-Canel declared on Saturday that his country would no
 
 *2026-12-27 10:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882969_1_20261227103108.jpg?w=1200&ssl=1&quality=75"></div>
 
 Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
 
@@ -597,15 +609,3 @@ Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, sei
 Russian President Vladimir Putin told a TV interviewer there had been only minor infringements of the truce. Photo: Reuters
 
 Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Russian President Vladimir Putin said the ceasefire was being observed "on the whole" by both sides, but said there had been some minor infringements. Putin told a Russian television interviewer that there had been no artillery strikes, missile attacks or air strikes deep inside the territory of either country. "If there are some minor violations, they are not really significant, so we shall see what happens next. For now, both sides are observing it," he said. In his televised remarks, Putin said Moscow had received no proposal on observing the ceasefires other than during the three two-day periods. Ukrainian President Volodymyr Zelenskiy said most of the battlefield remained "calm", but a number of civilians had died in Russian attacks on the front line, without going into more details on casualties. He said the Russian violations included attacks by first-person-view drones and shelling, but that Moscow had not carried out any missile strikes, bombings or massive drone attacks. Moscow's Defence Ministry said its forces were "strictly observing" the ceasefire, but that it had recorded 346 Ukrainian violations, Russian news agency Interfax reported, without describing the incidents. Kyiv's General Staff did not directly address that assertion but said it had logged more than 100 Russian violations. It said Kyiv's forces were "ensuring the protection of our positions." The planned pauses in fighting follow an intensified air-strike campaign by Moscow against Ukraine's power grid and infrastructure, leaving cities in long periods of darkness. Russian attacks on cities including the capital Kyiv killed at least 20 people on Wednesday, before the truce started. Putin, meanwhile, said Russian forces, engaged in their long-running drive through Ukraine's eastern Donetsk region, were continuing to advance "very confidently, consistently, and effectively." (Reuters)
-
-
----
-### Tottenham agree to sell Richarlison to Trabzonspor
-
-*2026-12-25 07:47*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882765_1_20261224232501.jpg&q=75"></div>
-
-Richarlison has scored just 32 goals in 134 appearances for Spurs since he joined from Everton in 2022. File photo: Reuters
-
-Tottenham have agreed to sell out-of-favour forward Richarlison to Trabzonspor in a £10 million deal, according to British media reports. The 29-year-old, who had six months remaining on his Spurs contract, is said to have agreed personal terms with the Turkish club, whose squad includes former Liverpool forward Mohamed Salah. Richarlison's sole senior appearance this season came in a 3-0 defeat at Brentford on the opening weekend before he was left out of Tottenham's 25-man Premier League squad list. His only other appearance came when he scored for the club's Under-21 side as a permitted over-age player in a 2-2 draw against fourth-tier Cheltenham in the English Football League Trophy on October 13. Richarlison has scored 32 goals across 134 appearances for Tottenham since he joined from Everton in 2022 and was the club's top-scorer last season with 11 Premier League goals as they narrowly avoided relegation. Tottenham are 12th in the table ahead of their match at home to Bournemouth on Saturday. (AFP)

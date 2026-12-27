@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T07:58:57+00:00</updated>
+  <updated>2026-12-27T09:20:18+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -32,17 +32,17 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo</id>
-    <title>Scores injured as Pro-Netanyahu protesters clash with Israeli police</title>
-    <updated>2026-12-27T07:45:52+00:00</updated>
+    <title>Scores injured as pro-Netanyahu protesters clash with Israeli police</title>
+    <updated>2026-12-27T09:13:58+00:00</updated>
     <content type="html"><![CDATA[<p>Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"/>
     <summary>Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.</summary>
-    <published>2026-12-27T07:45:52+00:00</published>
+    <published>2026-12-27T09:13:58+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
-    <title>Demonstrators clash with police at Tel Aviv Protest</title>
+    <title>Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv</title>
     <updated>2026-12-27T07:58:57+00:00</updated>
     <content type="html"><![CDATA[<p>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
 </p>]]></content>
@@ -51,34 +51,44 @@
     <published>2026-12-27T07:58:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
-    <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention</title>
-    <updated>2026-12-27T02:07:06+00:00</updated>
-    <content type="html"><![CDATA[<p>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+    <id>https://www.bbc.co.uk/news/articles/ckj00r3050rro</id>
+    <title>Man charged with murdering woman on Christmas Day</title>
+    <updated>2026-12-27T09:20:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"/>
-    <summary>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.</summary>
-    <published>2026-12-27T02:07:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
-    <title>Nine people killed in crush at Cameroon stadium before Tiakola concert</title>
-    <updated>2026-12-27T07:26:19+00:00</updated>
-    <content type="html"><![CDATA[<p>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro"/>
-    <summary>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.</summary>
-    <published>2026-12-27T07:26:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckj00r3050rro"/>
+    <summary>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.</summary>
+    <published>2026-12-27T09:20:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>
-    <title>Rare The Hobbit book found in Oxfam sells for £5,200</title>
+    <title>Rare The Hobbit book found in charity shop sells for £5,200</title>
     <updated>2026-12-27T07:25:52+00:00</updated>
     <content type="html"><![CDATA[<p>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c5n44x07mrx8o"/>
     <summary>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.</summary>
     <published>2026-12-27T07:25:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
+    <title>Beau Greaves: How the 22-year-old darts player has seen her stock rise</title>
+    <updated>2026-12-27T06:23:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
+    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
+    <published>2026-12-27T06:23:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
+    <title>Korean food is having a global moment but is struggling at home</title>
+    <updated>2026-12-26T23:05:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck987736p3v4o"/>
+    <summary>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.</summary>
+    <published>2026-12-26T23:05:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
@@ -91,64 +101,34 @@
     <published>2026-12-26T23:51:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
-    <title>Korean food is having a global moment - but is struggling at home</title>
-    <updated>2026-12-26T23:05:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+    <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
+    <title>Deluxe albums are keeping us hooked - for better or worse</title>
+    <updated>2026-12-27T07:36:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Artists are adding to albums to keep us listening, but some critics question the quality of the music.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck987736p3v4o"/>
-    <summary>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.</summary>
-    <published>2026-12-26T23:05:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o"/>
+    <summary>Artists are adding to albums to keep us listening, but some critics question the quality of the music.</summary>
+    <published>2026-12-27T07:36:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c98rrdk7p86yo</id>
-    <title>Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes</title>
-    <updated>2026-12-27T00:03:03+00:00</updated>
-    <content type="html"><![CDATA[<p>How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
+    <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
+    <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention</title>
+    <updated>2026-12-27T08:33:11+00:00</updated>
+    <content type="html"><![CDATA[<p>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c98rrdk7p86yo"/>
-    <summary>How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?</summary>
-    <published>2026-12-27T00:03:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"/>
+    <summary>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.</summary>
+    <published>2026-12-27T08:33:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c32lldq57wppo</id>
-    <title>Watch: Landslide captured on CCTV in Indonesia</title>
-    <updated>2026-12-26T20:33:37+00:00</updated>
-    <content type="html"><![CDATA[<p>The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
+    <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
+    <title>Nine people killed in crush at Cameroon stadium before Tiakola concert</title>
+    <updated>2026-12-27T07:26:19+00:00</updated>
+    <content type="html"><![CDATA[<p>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c32lldq57wppo"/>
-    <summary>The landslide in the Mandeh area caused power outages and damage to roads and vehicles.</summary>
-    <published>2026-12-26T20:33:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
-    <title>Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire</title>
-    <updated>2026-12-26T13:05:14+00:00</updated>
-    <content type="html"><![CDATA[<p>His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</summary>
-    <published>2026-12-26T13:05:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cj4ggx43ek5po</id>
-    <title>Police investigating double murderer Simon Levy over new sexual assault reports</title>
-    <updated>2026-12-26T13:35:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
-    <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
-    <published>2026-12-26T13:35:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm79914yllelo</id>
-    <title>Fire crews called after Royal Navy warship HMS Glasgow takes on water</title>
-    <updated>2026-12-26T16:57:16+00:00</updated>
-    <content type="html"><![CDATA[<p>The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm79914yllelo"/>
-    <summary>The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.</summary>
-    <published>2026-12-26T16:57:16+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro"/>
+    <summary>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.</summary>
+    <published>2026-12-27T07:26:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo</id>
@@ -161,6 +141,16 @@
     <published>2026-12-26T19:03:59+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/c32lldq57wppo</id>
+    <title>Watch: Landslide captured on CCTV in Indonesia</title>
+    <updated>2026-12-26T20:33:37+00:00</updated>
+    <content type="html"><![CDATA[<p>The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c32lldq57wppo"/>
+    <summary>The landslide in the Mandeh area caused power outages and damage to roads and vehicles.</summary>
+    <published>2026-12-26T20:33:37+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6x22ywwq58eo</id>
     <title>The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'</title>
     <updated>2026-12-27T07:13:09+00:00</updated>
@@ -171,6 +161,16 @@
     <published>2026-12-27T07:13:09+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm79914yllelo</id>
+    <title>Fire crews called after Royal Navy warship HMS Glasgow takes on water</title>
+    <updated>2026-12-26T16:57:16+00:00</updated>
+    <content type="html"><![CDATA[<p>The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm79914yllelo"/>
+    <summary>The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.</summary>
+    <published>2026-12-26T16:57:16+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
     <title>Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels</title>
     <updated>2026-12-26T16:34:51+00:00</updated>
@@ -179,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o"/>
     <summary>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.</summary>
     <published>2026-12-26T16:34:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkk011ggjno</id>
-    <title>Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return</title>
-    <updated>2026-12-26T16:14:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkk011ggjno"/>
-    <summary>Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.</summary>
-    <published>2026-12-26T16:14:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
@@ -289,16 +279,6 @@
     <link href="https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o"/>
     <summary>RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.</summary>
     <published>2026-12-27T06:16:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
-    <title>'She's world class' - Greaves' stock continues to rise</title>
-    <updated>2026-12-27T06:23:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
-    <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
-    <published>2026-12-27T06:23:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo</id>

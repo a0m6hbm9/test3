@@ -1,3 +1,191 @@
+### 模范党支部书记：维持党组织在私营经济领域中作用的关键秘诀
+
+*2026-12-27 16:12｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA/bithu.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+入选宁平省2026年全国优秀党支部书记受表彰名单的三名个人之一，嘉丰乡春权建设有限责任公司党支部书记、经理阮文权先生为公司党支部赢得了荣誉。更重要的是，这一成绩充分彰显了非国有企业党建工作的强大生命力，为推动该模式继续在当地得到推广注入了动力。
+
+在首都参加全国优秀党支部书记表彰大会载誉归来后，春权建设有限责任公司党支部书记、经理阮文权先生继续在党建工作和生产经营管理中弘扬先锋模范精神。
+
+阮文权先生表示，这一国家级荣誉是对公司党支部全体成员和广大员工不懈努力的肯定，也为企业进一步发展生产、创造就业机会以及为家乡建设作贡献注入了新的动力。
+
+凭借在砖瓦生产、浮桥收费服务经营以及移动式工程建设等领域的优势，公司在省内外树立了良好的信誉。其突出亮点在于率先将生产基地布局到农村地区，为低洼水田地区的600多名工人提供职业培训并解决就业问题，使其获得每人月均约1000万越南盾的稳定收入。
+
+公司始终确保党在发展战略中的全面领导，党支部注重从管理人员、技术人员和一线生产工人中发现和培养优秀积极分子。目前，党支部共有16名正式党员；仅2026年，就有4名优秀群众参加了入党积极分子培训班，作为继续培养发展的对象。
+
+发扬已取得的成绩，2026年，党支部集体和党支部书记个人继续荣获“出色完成任务”称号。经过10年的建设与成长，春权建设有限责任公司党支部明确彰显了党组织在非国有企业中的作用。
+
+曾连任多届原宁平省嘉远县企业协会主席、现为宁平省退伍军人企业家协会会员的阮文权先生，始终发挥模范党员的担当精神。他深刻认识到党组织的作用，于2017年在本单位达到3名党员条件时提交了成立党支部的申请，并获原嘉远县委常委会指定担任党支部书记。
+
+阮文权认为，非国有企业党支部的领导成效，必须体现在扎实的生产经营成果、员工的信任与拥护，以及地方党委和政府的认可。
+
+在推进经济发展和党建工作的同时，他高度重视社会责任，积极响应知恩图报、奖学助教、新农村建设以及支持防灾减灾、疫情防控等各项运动。自2017年至今，公司用于社会民生保障的资金总额已超过100亿越盾。
+
+凭借不懈贡献，他获得了各级各部门颁发的数百张奖状和表扬信，并于2019年荣获三等劳动勋章。
+
+宁平省嘉丰乡党委书记、人民议会主席吴雄庆表示，阮文权先生入选2026年全国96名优秀党支部书记，是全乡党组织的荣幸，也印证了在私营经济领域建设党组织的正确方向。党支部集体、公司及阮文权个人都是当地的“排头兵”和示范标杆，可供今后进一步推广。（完）
+
+標籤：全国优秀书记、非国有企业、党建、解决就业、嘉丰乡、先锋模范作用、'全国优秀书记、先锋模范作用'
+
+
+---
+### 越共中央总书记、国家主席苏林：侦查安全工作要助力营造发展空间、建设有序守纪的社会
+
+*2026-12-27 16:12｜Nhan Dan Online*
+
+据越通社报道，越南公安部12月27日上午在河内举行侦查安全力量传统日75周年纪念典礼（1951年12月31日—2026年12月31日），暨“人民武装力量英雄”称号颁授仪式（第二次）。越共中央总书记、国家主席苏林出席大会并发表讲话。
+
+苏林总书记、国家主席在活动上发表讲话时强调，75年来，在党的领导下，侦查安全力量秉持“为国忘身、为民服务”的精神与革命事业同行，不断成熟壮大，锤炼出过硬的政治定力、意志品质与战斗力量，充分彰显了在维护国家安全、建设和保卫祖国事业中的特别重要作用。
+
+苏林总书记、国家主席高度评价中央公安党委、公安部的深入有力领导与指导，以及中央各部门、各行业和地方的关心协调与强有力的支持，使侦查安全力量在各方面不断成长壮大，胜任新形势下的任务要求。
+
+苏林总书记、国家主席明确指出，新革命阶段维护国家安全不仅要保持政治稳定与社会安全，更要展现主动先行、引领创造的作用，夯实基本有利条件，以有效落实党的各项关键革命任务，在任何情况下都牢牢掌握主动权。
+
+苏林总书记、国家主席提出，侦查安全工作必须为营造和平与稳定、未雨绸缪地捍卫制度安全与执政安全作出重要贡献。新革命阶段的侦查安全工作不能仅停留在以往的传统思维下查处涉案人员；更为重要的是，通过办理危害国家安全案件，要主动发现并及时建议处置来自国境线之外及内部的国家安全风险与挑战，坚决防止陷入被动、突发、出乎意料的局面。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWv7jmX2riHUHZO7sZ9sgpM/cand2.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越共中央总书记、国家主席苏林向公安部安全调查局授予“人民武装力量英雄”称号。（图：阮登科 摄）
+
+苏林总书记、国家主席要求，必须主动甄别、侦查并处置新兴空间与新领域中的新型危害国家安全犯罪。侦查安全力量要敏锐把握、主动识别侵害国家民族利益以及组织和个人正当合法权益的新型犯罪；建言献策完善法律框架，及时开展高效侦查处置，坚决遏制犯罪多发高发态势。
+
+侦查安全工作必须为营造发展空间、建设有序守纪的社会作出重要贡献。在侦查和处置危害国家安全犯罪过程中，必须全面贯彻维护国家主权、提升越南声誉与形象的原则，最大限度为调动国家发展资源创造有利条件。
+
+在新的革命阶段，打击和预防犯罪工作不能一味追求“多办案、多处理”，而要大力向预防转变；通过侦查活动，及时发现并建议弥补国家管理工作中的漏洞与不足，最大限度减少犯罪滋生的原因和条件。既要确保对违法犯罪行为依法严惩，又要形成强大的震慑与警示效应，起到警示一片、规范一域的作用。同时，还要为立法与执法工作作出积极贡献，推动建设尊法守法、严明纪律、公平正义、民主文明的社会。
+
+发扬光荣传统，依托经验丰富、富有热忱、怀揣革新与奉献抱负的干部队伍，苏林总书记、国家主席希望侦查安全力量按照“忠诚、尽责、机智、人文、公正”的方针生活、战斗和开展工作。
+
+在纪念典礼上，苏林总书记、国家主席向公安部安全调查局授予“人民武装力量英雄”称号，表彰其在维护政治安全、社会治安秩序方面取得的特别优异突出成绩，为建设社会主义和保卫祖国事业作出贡献。（完）
+
+標籤：侦查安全力量、传统日、苏林总书记、人民武装力量英雄、主动预防为主、新型安全犯罪、忠诚尽责机智人文公正、'侦查安全力量、忠诚尽责机智人文公正'
+
+
+---
+### 越共中央总书记、国家主席苏林出席侦查安全力量传统日75周年纪念典礼【组图】
+
+*2026-12-27 16:12｜Nhan Dan Online*
+
+12月27日上午，越南公安部在河内举行侦查安全力量传统日75周年纪念典礼（1951年12月31日—2026年12月31日），暨“人民武装力量英雄”称号颁授仪式（第二次）。越共中央总书记、国家主席苏林出席典礼并发表讲话。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWiQjwTfDNvbjNLD4xw5-I2/cand1.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越共中央总书记、国家主席苏林出席侦查安全力量传统日75周年纪念典礼。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVctdAKyPRtz7aoaWqLvrCC/cand3.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+出席活动的各位领导、代表。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWqkdEPIlqo4-ErkFbNqCrd/cand6.jpg.avif"></div>
+
+出席活动的代表。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXmjDjD5qxfToGUyLT0zzqn/cand8.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+出席活动的代表。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXv991n_M-VPUPaxRAA87Qh/cand4.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+苏林总书记、国家主席在纪念典礼上发表讲话。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWdbWooby9JpHPALAzuSpp2/cand5.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+出席典礼的代表发表讲话。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW3SpmbRsJRgzLWSEtiGO9j/cand7.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+出席典礼的代表发表讲话。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWvTcmmqamc1mQNx62okNeh/cand.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+苏林总书记、国家主席在侦查安全力量传统日75周年纪念典礼上发表讲话。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXd0hOPku2KV59rkDgzh8nv/cand0.jpg.avif"></div>
+
+苏林总书记、国家主席向公安部安全调查局授予“人民武装力量英雄”称号。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+苏林总书记、国家主席同各位代表合影留念。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWZ5RsxGe9tV55B2es6CuMg/cand10.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+苏林总书记、国家主席同各位代表合影留念。
+
+標籤：越共中央总书记、国家主席苏林、公安部、安全调查局、“人民武装力量英雄”称号、侦查安全力量传统日、75周年、纪念典礼、'越共中央总书记、纪念典礼'
+
+
+---
+### 越南政府总理黎明兴会见中国广西壮族自治区党委书记陈刚
+
+*2026-12-27 16:11｜Nhan Dan Online*
+
+据越通社驻中国记者报道，12月27日，出席在中国广西壮族自治区桂林市举行的湄澜合作第五次领导人会议期间，越南政府总理黎明兴会见了中共中央委员、广西壮族自治区党委书记陈刚。
+
+会见中，黎明兴总理对广西经济社会发展成就表示祝贺，相信广西落实好中国党和国家提出的战略定位，早日建成繁荣富裕、美丽和谐的社会主义现代化自治区。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN/quangtay1.jpg.avif"></div>
+
+出席会见的黎明兴总理与越南高级代表团。（图：何清江 摄）
+
+广西壮族自治区党委书记陈刚对出席湄澜合作第五次领导人会议期间首次迎来越南政府总理黎明兴访问广西感到高兴与荣幸。陈刚同志强调，越南是广西亲密相连的近邻和首要重要战略伙伴，并重申广西壮族自治区党委和政府高度重视并始终将发展同越南各地方的友好交流与全面合作放在优先位置；广西将继续走在前列，全面、有效贯彻落实两党两国最高领导人达成的重要共识，为越中关系发展作出贡献。
+
+双方共同回顾了近年来合作成果，同时强调广西与越南各地方的合作正处于极其有利的时期，黎明兴总理建议双方努力打造“五个典范”，即落实高层重要共识的典范；基础设施互联互通与跨境经济发展的典范；科技创新合作的典范；人文交流与友好纽带的典范；建设和平、友好、合作、发展边界线的典范。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVDe3qYVtQZ83CV7F_xYV6H/quangtay3.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+会议现场。（图：何清江 摄）
+
+黎明兴总理建议双方各地方提升合作机制的质量与效能，加快交通基础设施互联互通，协同构建多式联运体系，提高通关效率，为越南农林水产品对华出口创造便利条件；将智慧口岸模式尽早投入运行并推进跨境经济合作区建设；拓展高质量投资合作，鼓励广西大型企业在绿色农业、清洁能源、可再生能源及高科技加工等领域赴越投资等。
+
+黎明兴总理还建议双方密切协作、管好陆地边界，主动妥善处理遗留与新发问题，联合打击跨境犯罪；扎实开展边境民间交往与青年交流活动。
+
+广西壮族自治区党委书记陈刚重申，广西将继续同越南各部委及地方密切配合、发挥合作与交流机制效能，推动落实高层重要共识。陈刚同志希望推动双方经贸合作可持续发展，尤其是农产品贸易；重申广西愿为扩大进口越南优质农产品创造便利条件，并加强检验检疫合作。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXfIOaVbW7SyM4jKvT4ujr9/quangtay4.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越南政府总理黎明兴与广西壮族自治区党委书记陈刚见证河内市与广西签署加强数字化转型合作谅解备忘录。（图：何清江 摄）
+
+陈刚同志建议双方加强基础设施同步、高效互通，特别是广西与越南之间的多式联运交通基础设施，加快推进智慧口岸和跨境经济合作区等新对接项目；拓展高科技领域合作，尤其是人工智能在农业、教育、医疗中的应用；深化文化、旅游、教育、民间交往及两国青年交流合作；妥善保护好广西境内胡志明主席及越南革命历史遗迹；认真落实两国陆地边界管理法律文件，进一步增进广西与越南各地方之间的友好情谊与相互理解。（完）
+
+標籤：越桂合作、五个典范、智慧口岸、跨境经济合作区、农产品贸易、陆地边界管理、人工智能合作、黎明兴总理、陈刚、'越桂合作
+
+
+---
+### 胡志明市旅游业挖掘遗产和海洋景观的经济价值
+
+*2026-12-27 16:11｜Nhan Dan Online*
+
+年末阶段，胡志明市旅游业致力于将活动的吸引力转化为切实的经济价值，通过延长游客停留时间、增加游客消费、拓展企业经营机会，并让旅游业带来的收益惠及各地方和民众。
+
+胡志明市昆岛特区人民委员会副主席阮文孟表示，这里的遗产不仅留存在记忆和历史书籍中，也体现在保护自然环境的责任之中，通过艺术和真挚情感得以传播，并通过一个个绿色、人文、可持续的旅游产品延续和弘扬下去。
+
+为让这座海上前哨岛屿的独特风貌更加贴近胡志明市公众和游客，2026年12月，昆岛特区人民委员会在胡志明市西贡坊阮文平书街展出80幅画作，介绍昆岛的历史遗迹、自然风光和传统节庆。
+
+阮文孟先生补充说，2026年最后几个月，许多将文化、遗产与旅游相结合的活动留下了鲜明印记。其中较为突出的是书籍展览空间、昆岛历史知识介绍活动；被列为国家级非物质文化遗产的菲燕夫人忌辰节；七家旅游经营单位获评“2026年友好旅游目的地”，以及“情感讲述者”比赛。这些活动有助于提升旅游目的地导游队伍的服务质量。
+
+在胡志明市旅游业发展方向中，昆岛是一个具有鲜明特色的旅游目的地，其历史、文化和自然价值共同构成了独特的吸引力。胡志明市旅游业致力于将昆岛发展成为高品质、可持续和负责任的旅游目的地，以遗产保护为基础，以提升游客体验质量为目标，并将旅游发展与当地社区利益相结合。
+
+此外，昆岛拥有一批与革命斗争历史相关的国家级特别遗迹，以及包括昆岛国家公园和拉姆萨尔湿地在内的自然保护区。这些资源为开发融合传统教育与自然体验的旅游项目创造了优势。
+
+通过此次考察，旅游企业有机会与昆岛当地有关单位就旅游线路、各景点停留时间及团队组织方式进行交流，从而根据不同游客群体的特点，制定结合生态体验的寻根之旅项目。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyURvH0e-GhCbQUGCCx8iHdJlHQm4Gj1Dm6RKVL1pfjtnA/vnanet-vung-tau.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。（图片来源：越通社）</em></p>
+
+2026年12月，头顿坊举办了一系列活动，包括艺术表演、文化体验、传统手工艺村体验、地方美食展示和旅游产品推介。胡志明市旅游部门与当地政府组织这一系列活动，旨在为民众和游客提供丰富多样的休闲、娱乐和体验空间，同时宣传头顿坊乃至胡志明市的形象和旅游产品。
+
+2026年，胡志明市旅游业取得令人瞩目的成绩，接待国际游客1130万人次、国内游客5250万人次，旅游总收入达365万亿越盾，均超过既定目标，尤其是同比增长30%以上。
+
+胡志明市旅游局局长范辉平指出，在旅游发展空间不断扩大的背景下，发掘和推广具有代表性的模式、产品和服务，对于连接资源、拓展市场以及提升旅游经济价值具有切实意义。此外，胡志明市拥有突出的优势，具备多元化的旅游生态体系，涵盖现代化都市、文化遗产、特色美食、自然风光和海岛资源。这为该市扩大旅游产品种类、提升竞争力以及开拓高价值国际游客市场奠定了基础。
+
+除了文化旅游、历史旅游、美食旅游和都市生活方式体验等优势外，占湖（Hồ Tràm）的高端度假设施，包括Angsana、Dhawa、InterContinental、Holiday Inn等品牌，以及The Bluffs高尔夫球场等，也为开发综合旅游项目创造了机遇，以服务消费能力较强、需要长期停留的游客群体。
+
+范辉平先生强调，通过将旅游目的地考察、商务对接与重点旅游活动系列相结合，胡志明市旅游局致力于构建协调统一、内容深入的旅游推广模式，以市场拓展成效和经济价值为导向。这是该市旅游推广方式的一项创新，旨在同时挖掘活动的传播价值和商业价值，有效发挥组织资源的作用，扩大企业经营机会，助力活动经济、夜间经济发展以及胡志明市经济增长。（完）
+
+標籤：胡志明市旅游业、昆岛、头顿、范辉平、旅游总收入、'胡志明市旅游业、旅游总收入'
+
+
+---
 ### 越南政府总理黎明兴抵达中国广西桂林市 开始出席湄澜合作第五次领导人会议之行
 
 *2026-12-27 13:38｜Nhan Dan Online*
@@ -19,92 +207,6 @@
 越南出席湄澜合作第五次领导人会议，旨在进一步重申独立自主、对外关系多边化多样化以及主动、积极、深层次、全面、高效融入国际社会的外交路线，体现越南对湄公河次区域合作及与各成员国友好合作关系的高度重视。（完）
 
 標籤：黎明兴总理、桂林两江机场、湄澜合作峰会、机制成立十周年、五年行动计划、李强与阿努廷、次区域合作共识、'黎明兴总理、次区域合作共识'
-
-
----
-### 海上风电亟需具备足够吸引力的购电协议 引入国际长期资本
-
-*2026-12-27 13:37｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII/vnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-随着《电力法》（修正案）将于2027年6月1日起正式生效，越南海上风电发展的法律框架已逐步完善，有助于破解初期发展瓶颈。
-
-在接受越通社记者采访时，由哥本哈根基础建设基金（CIP）管理的哥本哈根海上合作伙伴公司（COP）总经理兼CIP首席代表亚历山德罗·安东尼奥利（Alessandro Antonioli）强调，完善法律框架仅是第一步，越南需尽快制定专项购电协议（PPA），确保项目融资能力并推进首批海上风电项目落地。
-
-安东尼奥利先生表示，凭借漫长的海岸线、便利的风能条件、不断增加的电力需求以及发展的海上油气工业，越南拥有发展海上风电的坚实基础。然而，越南必须清晰区分“拥有丰富风能资源”与“具备开发高效商业化项目的能力”。
-
-安东尼奥利先生认为，越南目前面临三大主要挑战：一是建立透明且具高度可预期性的项目审批与开发流程；二是构建足以吸引国际资本的商业机制；三是基础设施和产业就绪度方面的挑战。
-
-然而，越南已培养出在海洋工程设计、制造和施工方面具备较强能力与经验的专家队伍，并在应对上述挑战方面取得了积极进展。越南政府已展现出发展海上风电的坚定承诺，近期法律改革也正逐步破除长期存在的障碍。
-
-安东尼奥利先生透露，目前CIP正积极推动相关实施细则的出台以及海上风电专项PPA框架的构建，并纳入国际公认的项目融资原则。CIP相信，这一做法既能吸引国际长期资本，又能切实维护越南的经济利益。
-
-为按调整后的《第八个电力规划》到2030年海上风电总装机容量达6000兆瓦，到2035年达1.7万兆瓦的目标，安东尼奥利先生认为，越南需重点推进四大优先事项：一是加快首批海上风电项目的开发进度，为后续项目的许可审批、融资、建设和运营树立先例。
-
-二是制定符合国际融资标准的海上风电专项PPA，帮助项目开发商对接国际银行、开发性金融机构以及出口信贷机构，从而有效降低融资成本。
-
-三是实现海上风电开发与输电电网基础设施的协同规划与建设。四是制定发展国内海上风电产业的长期规划。
-
-然而，海上风电发展政策需将投资优惠措施与合理的国内产业发展路线图相结合；鼓励国际项目开发商与越南企业开展合作、促进技术转让，支持本土企业融入区域和全球供应链，从而创造高技能就业岗位，推动工业发展并提升越南的竞争力。
-
-安东尼奥利先生表示，与越南国家工业与能源集团（Petrovietnam）的合作关系是CIP在越南长期投资与发展进程的重要支柱之一。
-
-根据CIP与Petrovietnam签署的联合开发协议（JDA），双方正在林同省联合开发“中部以南1号”海上风电项目，初期装机容量约1吉瓦，并具备扩建至2吉瓦的潜力。CIP相信，该项目有望成为越南首批商业化规模海上风电场之一，同时成为越南能源转型进程中的重要里程碑。
-
-除该项目外，CIP还希望为越南构建可持续发展的海上风电产业作出贡献。CIP已向越南企业授予了价值数亿美元的合同，委托其制造并提供海上变电站及相关基础设施，服务于CIP在亚太地区的海上风电项目。
-
-这些合同充分表明，越南企业完全有能力满足国际关于技术、质量和交付进度的严苛标准。
-
-秉持与越南长期合作的承诺，CIP的目标不仅是在越南开发海上风电场，更希望助力越南既成为具备大规模海上风电生产能力的国家，又成为区域海上风电工业及技术服务供应链中心。（完）
-
-標籤：海上风电、购电协议、能源安全、第70号决议、清洁电力、'海上风电、清洁电力'
-
-
----
-### 金瓯省：奋力实现两位数增长目标
-
-*2026-12-27 12:18｜更新：2026-12-27 13:38｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLssTuijT2B_S-QkoXLMM0J_qCQ0WvAxDacU64z4HPug/ca-mau.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-2026年，金瓯省22项主要指标中有20项达到或超过计划目标，初步彰显了该省在攻坚克难过程中展现出的内生动力。这也为全省坚定信心、迈入2027年加速发展新阶段、奋力实现两位数增长目标奠定了基础。
-
-2026年具有特殊重要意义，是金瓯省落实越共金瓯省第一次代表大会（2025—2030年任期）决议、运行两级地方政府模式的第一年。面对国际形势变化和气候变化带来的不利影响，金瓯省党部、政府和人民克服困难、奋力拼搏，22项主要指标中有20项达到或超过计划目标，其中8项超额完成。
-
-2026年，金瓯省地区生产总值（GRDP）预计增长8.06%，创历史新高；人均GRDP达到9030万越盾。农林渔业继续发挥经济发展坚实支柱作用，增长5.51%。水产业进一步巩固其经济支柱产业地位，预计总产量超过130万吨，增长5.9%；其中，虾类产量达到63.6万吨，增长6.9%。
-
-值得关注的是，打击非法、不报告和不受管制捕捞（IUU）工作得到严格管控，所有纳入监管范围的渔船均保持船舶航行监控设备正常运行，未发生渔船侵犯外国海域的情况。
-
-金瓯省其他增长动力也呈现强劲发展势头。工业和建筑业增长11.21%，服务业增长9.08%。商品零售总额和服务业营业收入总额接近165万亿越盾，增长16.4%；出口额超过28.3亿美元，增长8.3%；国家财政收入达到12.85万亿多越盾，超出预算12.7%。旅游业呈现良好发展势头，接待游客约880万人次，增长8.6%，旅游总收入达到9.69万亿越盾。
-
-金瓯省工贸厅厅长阮志善在介绍2026年全省发展成果时表示：“能源领域取得重大进展，首次有多个项目在年内开工建设。截至2026年底，全省累计有17个风电项目及部分项目投入商业运营，总装机容量达到994.2兆瓦，另有近20个项目正在施工建设或办理相关手续。”
-
-在推动经济发展的同时，金瓯省文化社会事业和民生保障也呈现积极变化。金瓯省提前完成公立教育机构体系调整工作，将机构数量从746所精简至359所，完成时间在全国排名第七。
-
-在民生保障方面，仅用5个月时间，全省便动员社会各界筹集超过1080亿越盾资金，为贫困户、近贫困户和政策优抚对象新建并竣工1069套住房（不包括公安部援建的500套），为将全省贫困户比例降至0.1%作出了积极贡献。
-
-在取得上述成果的同时，金瓯省也坦承，仍有两项指标未达到计划目标，分别是地区生产总值（GRDP）增长率（计划目标为10%）和全社会投资总额（实际达到78.4万亿越盾，低于90万亿越盾的计划目标）。
-
-在进一步分析发展瓶颈时，金瓯省财政厅厅长黄功军指出：“财政资源和公共资产的动员力度尚未与发展潜力相匹配；部分闲置房屋和土地在法律手续方面仍存在障碍，中央财政为大型项目拨付的资金也低于预期。”
-
-为实现2027年地区生产总值（GRDP）增长10%以上、人均GRDP达到1亿越盾、全社会投资总额达到95万亿越盾、出口额达到31亿美元的目标，黄功军提出了四大重点措施。
-
-其中，财政部门将调整优化预算收支结构，力争实现财政收入13.43万亿多越盾，较2026年预算目标增长17.8%，并逐步实现经常性支出自我平衡。同时，全省需要加快转变闲置公共资产管理方式，从单纯整理、处置转向有效挖掘其经济价值，预计2027年通过拍卖、出租闲置房屋和土地，增加收入超过7460亿越盾。
-
-此外，全省还将大力动员社会资源，积极协助投资者解决困难，推动水产品加工、风电、住房等项目尽早投入运营，力争将全省企业总数提升至13580家。
-
-2027年是加速发展、实现突破、积蓄发展动能、夯实发展基础的关键一年，旨在为圆满完成越共金瓯省代表大会整个任期的决议目标创造有利条件。基于这一要求，金瓯省委副书记、省人民委员会主席吕光外要求各级党委和政府将2027年的各项任务具体化为量化指标，做到责任到人、任务明确、时限清晰、成果具体，并按月检查评估落实情况。
-
-吕光外同志强调：“全省各级各部门主要负责人必须亲自指挥、检查和督促落实，坚决杜绝等待观望、回避问题、推卸责任的现象。”
-
-在畅通资源渠道方面，越共中央委员、金瓯省委书记阮胡海同志作出指示，要求集中力量彻底解决征地拆迁、建筑材料等方面的瓶颈问题，从年初起加快公共投资资金拨付进度。对于积压项目以及闲置房屋、土地和公共资产，全省将进行全面梳理，按照公开透明、依法依规的原则彻底处理，确保“出售多少、收回多少，就将相应资金返还到位”，坚决杜绝资金流失和浪费。
-
-他强调，每一名干部、公务员都必须切实转变思想观念，从“管理”转向“服务”，以人民群众和企业的满意度作为衡量履职质量的标准。
-
-转变服务理念、坚持务实行动、坚决破解发展瓶颈，正是金瓯省在2027年实现两位数增长目标、激发新的发展动能的关键所在。（完）
-
-標籤：金瓯省、两位数增长、破解瓶颈、两级地方政府、'金瓯省、两级地方政府'
 
 
 ---
@@ -204,7 +306,7 @@
 
 在祖国边陲，海浪日夜轻拍着洁白的沙滩，沿海居民的生活与这片土地的历史沧桑紧密相连。每逢春天来临，人们总会不约而同地走向一处已有数百年历史的神圣之地。那就是广宁市芒街二坊的万宁古亭，一座承载着祖国边陲世代居民记忆、信仰与文化特色的古老建筑。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V/720.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V%2F720.jpg.avif&q=75"></div>
 
 每年初春，当节庆彩旗将整个村庄装点得一片火红时，万宁村民便齐聚村亭，共同参加万宁亭传统庙会。这是一项具有浓郁东北沿海文化特色的传统节庆活动。
 
@@ -278,7 +380,7 @@
 
 十年来，湄公河－澜沧江合作成为连接六国的重要纽带。出席第五次湄澜合作领导人会议，越南将以创始成员国的责任担当，与各方携手开启务实、可持续、以人民为中心的合作新“金色十年”，推动越中关系取得更多务实成果。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTofUEYw47s5cM8N2tcv6002J_qCQ0WvAxDacU64z4HPug/img.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTofUEYw47s5cM8N2tcv6002J_qCQ0WvAxDacU64z4HPug%2Fimg.jpg.webp&q=75"></div>
 
 应中国国务院总理李强邀请，越南政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴广西桂林出席第五次湄公河－澜沧江合作（湄澜合作）领导人会议。这是黎明兴总理首次出席湄澜合作领导人会议，也是他首次以政府总理身份访华。
 
@@ -316,10 +418,6 @@
 
 *2026-12-26 22:11｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrIBDXmU6vDb6nJDeje6Vo8AXsvD5JV32uXAPcka0c0KA/dsc-2446.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-2026年12月26日星期六 22:11
-
 12月26日下午，越南政府总理黎明兴在河内出席外交部门2026年工作总结和2027年重点任务部署会议。
 
 標籤：''
@@ -332,7 +430,7 @@
 
 2026年，越南旅游业继续保持积极增长态势。2027年，全行业设定了接待2800万至2900万人次国际游客的目标，同时将迎来借助越南主办2027越南APEC年宣传国家形象、提升旅游目的地地位的宝贵机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTr_H_QqApuHtr6xzxIQ8M9jj92UNTzLJQVAxJbJjnHuyg/phuquoc.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTr_H_QqApuHtr6xzxIQ8M9jj92UNTzLJQVAxJbJjnHuyg%2Fphuquoc.jpg.webp&q=75"></div>
 
 据越南国家旅游局统计，2026年越南共接待国际游客约2400万人次，同比增长13.2%；国内游客达1.52亿人次，同比增长9.4%。旅游总收入估计达1125万亿越盾，同比增长12.5%，而同期全球旅游业增幅预计仅为1%至2%。根据联合国旅游组织（UN Tourism）的评估，越南位居全球国际游客增长最快的国家行列。
 
@@ -368,99 +466,93 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 12月26日上午，越南政府总理黎明兴在河内市出席建设部2026年工作总结暨2027年任务部署会议。越共中央政治局委员、政府常务副总理范嘉足以及中央各行业部委领导代表一同出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDg8eKr6K7lRydr-oIBZ48mpBAFXmXBG8dAqKEY5oDRzJQ/2026-12-25tbt1.png.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席在会上发表指导性讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDg8eKr6K7lRydr-oIBZ48mpBAFXmXBG8dAqKEY5oDRzJQ%2F2026-12-25tbt1.png.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席在会上发表指导性讲话。</em></p>
 
 標籤：黎明兴、建设部、竞赛旗、二级劳动勋章、'黎明兴、二级劳动勋章'
 
 
 ---
-### 越南政府总理黎明兴：推动基础设施建设成为经济增长的重要动力
+### 第10号决议：以投资优惠政策吸引外商直接投资
 
-*2026-12-26 15:08｜更新：2026-12-26 22:08｜Nhan Dan Online*
+*2026-12-27 16:11｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD/a2.jpg.webp?w=800&ssl=1&quality=75"></div>
+谅山省凭借国际贸易门户的区位优势、日益完善的交通基础设施、不断扩大的工业用地规模以及投资扶持政策，正逐步从进出口货物中转地向生产、加工制造和物流业发展转型，增强对外国直接投资（FDI）的吸引力。
 
-12月26日上午，越南政府总理黎明兴在河内出席建设部2026年工作总结暨2027年工作任务部署会议，要求重点发展战略性交通基础设施和现代物流体系，加快推进重点项目建设，强化区域和国际互联互通，提升国家竞争力，为经济增长注入新动力。
+谅山与中国接壤边境线长231多公里，是越南、东盟与中国市场之间的重要陆路贸易门户。凭借友谊国际口岸、同登国际铁路站以及面积达3.94万公顷的同登-谅山口岸经济区，该省具备发展贸易、服务业和物流业的诸多有利条件。
 
-据会议报告，2026年，建筑业全行业增加值预计增长11.8%以上。其中，建筑业增长约14.5%，运输和仓储业增长约12%，建材生产增长约14%。全行业对全国GDP增长的贡献超过2个百分点，约占经济增长总量的五分之一。
+2026年，经谅山省各类口岸通道进出口的货物总额预计达1320亿美元，比2025年增长40%，约占全国进出口总额的11%。进出口活动带来的财政收入预计达22.3万亿越盾，增长83%。
 
-交通基础设施建设取得积极进展。全国新增投入运营高速公路395公里，高速公路总里程达到3345公里，南北高速公路东段全线建成通车。铁路建设方面，河内—广宁高速铁路和7条城市铁路项目相继开工，总里程约271公里。2026年，客运量同比增长17.3%，货运量增长15.8%。
+根据政府总理于2026年9月25日签发关于批准《同登-谅山口岸经济区至2045年总体规划调整方案》的第1855/QĐ-TTg号决定，该经济区将被建设成为越南北部山区与丘陵地区的贸易、服务、旅游和工业中心，同时成为连接越南、东盟与中国的战略枢纽。
 
-在城市发展和住房领域，全国城镇化率达53.4%，城市居民集中供水覆盖率达95%。建设至少100万套保障性住房项目，完成率达93.8%。仅2026年，全国就有183个保障性住房项目竣工。
+在发展口岸经济的同时，谅山省注重扩大工业用地规模。根据规划，到2030年，该省计划发展8个工业园区，总面积约2253公顷；建设28个产业集群，总面积超过2283公顷。其中，同彭工业园区和VSIP谅山工业园区已获批成立，为吸引入园投资者奠定了基础。
 
-越南政府总理黎明兴在会上发表指导讲话时强调，交通运输和建筑业是经济发展的基础性领域，既是推动经济增长的重要动力，也是促进经济社会发展的先导力量。现代化、协调发展的交通基础设施和具有竞争力的运输企业将有助于保障货物流通、便利民众出行、降低物流成本、加强区域联通和国际融入。
+在各工业园区中，VSIP谅山工业园区有望成为吸引外商直接投资的亮点。该工业园区占地近600公顷，重点吸引电子、机械制造、配套工业以及高附加值加工制造等行业。目前，已有9家企业登记投资，总用地面积约43公顷，其中4个项目已获颁投资登记证书。
 
-黎明兴总理要求，2027年，建筑业主动制定增长方案，提升预测能力、规划质量和组织实施效率。基础设施建设要统筹推进实体基础设施、数字基础设施和自然基础设施三大支柱，并与区域发展空间和经济走廊布局紧密结合。
+新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP（谅山）项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
 
-对于重点项目，要集中资源加快隆城机场、嘉平机场、南北高速铁路以及服务2027 越南APEC年的各项工程建设，推动门户海港和国际中转港发展。同时，优先推进连接老挝、柬埔寨的交通项目以及与中国的铁路互联互通，进一步拓展与俄罗斯和中亚地区的交通联系。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUpctXZy7hvB3_8LTIkMfyWCYNib9mNW_p77PlVkhvBos_9SLsQ6YntT5TplH4ZEsRh5gjqQIoEgqc5Cnyg-qdf/vnanet-potal-lang-son-xay-dung-ha-tang-logistics-hien-dai.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。（图片来源：越通社）</em></p>
 
-黎明兴总理要求全力实现2027年公共投资资金100%拨付到位，彻底解决征地拆迁、建筑材料供应和人力资源等方面的困难；积极推进公私合作（PPP）模式，以公共投资发挥引导和带动作用。加快项目建设必须以保障工程质量为前提，坚决防止腐败、浪费和消极现象。
+目前，谅山省有18个外商直接投资项目正在运营，注册资本总额超过4.1亿美元，投资者主要来自中国、韩国和新加坡。这为该省进一步扩大外资规模、提升外资质量奠定了基础。
 
-在城市发展方面，黎明兴总理要求建设部制定相关方案，力争到2045年发展至少5座具有国际水准的城市，协同推动河内和胡志明市都市圈发展，使其成为全国重要增长极。同时，加快建设绿色、智慧城市，推进以公共交通为导向的城市发展模式，优先投资供排水、污水处理、防洪排涝和缓解交通拥堵等基础设施，增强城市应对气候变化的能力。
+凭借区位和基础设施优势，谅山省注重落实投资、税收、土地和土地租金等方面的法律优惠政策；同时大力推进行政手续改革，实行“一站式”联动服务机制，缩短审批时间，并在项目实施过程中为投资者提供支持。
 
-黎明兴总理还强调，要增强科技、工业和人力资源自主能力，将战略性基础设施项目与技术引进、转让和自主掌握相结合，重点掌握高速铁路技术，发展铁路工业和新型建筑材料产业，为越南企业参与重点项目创造有利条件。
+劳动力资源也是谅山的一项优势。目前，全省劳动力约54.7万人，受过培训的劳动者占67%。值得注意的是，约有12万名谅山籍劳动者正在省外工业园区和工业集群就业。这些劳动者拥有一定工作经验，在当地出现合适就业机会时，有望返乡就业。
 
-黎明兴总理指出，建筑业在优化国家发展空间布局、推动基础设施建设实现突破、提升经济互联互通能力和发展现代城市方面发挥着重要作用。全行业要继续转变思维、创新工作方式，进一步发挥基础设施投资对经济发展的带动作用。
+WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山一号产业集群投资者吴文德表示，企业在项目实施过程中得到了地方政府和有关职能部门的指导与支持。企业希望该省继续完善基础设施，支持招聘和劳动力供应，为企业稳定、长期开展生产经营创造条件。
 
-会议期间，越南政府总理黎明兴向部分集体和个人颁发二等劳动勋章和政府竞赛旗。政府常务副总理范嘉足向建设部部分集体和个人颁发政府总理奖状。（完）
+据谅山省人民委员会介绍，目前该省正重点招商引资，推动一批重点项目建设，包括占地1650公顷的谅山保税区-内陆港-城市-国际货物仓储中心综合体，以及新清、那阳、同登等工业园区和内陆港。优先招商领域包括物流、口岸服务、加工制造业、配套工业、农林产品深加工和可再生能源。
 
-標籤：黎明兴、基础设施、经济增长、物流、'黎明兴、物流'
+谅山省人民委员会副主席段青山表示，该省将继续改善投资环境，缩短行政手续办理时间，做好基础设施、土地资源和人力资源准备，同时积极与企业同行，及时解决企业在项目实施过程中遇到的困难和问题。
 
+谅山省本着发挥口岸优势，推动工业和物流业发展，并持续改善投资环境的方向，有望吸引更多拥有先进技术、现代化管理能力和高附加值的外商直接投资项目，为推动当地经济结构转型作出贡献。（完）
 
----
-### 芹苴市：让科技走近学生
-
-*2026-12-26 14:51｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHHNFuKOom4u45vjAuMWwqsxwkx-8HyAyHjt0yt-TTEMgsBIG0ID9uP2BECkh7TtyuHXhbzCYqrs5jYnDiiwpFipdV22z5hoMOvC_e4LLgxnM1Pc4dIHf8EgvS7zJhIkQ0/162619-can-tho-dua-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-den-gan-hon-voi-hoc-sinh.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-据越通社报道，芹苴市正大力推动学校与科学技术单位的对接，将STEM体验设备与空间以及数字化转型引入教育领域，帮助学生接触新技术、培养创新思维和创业精神。
-
-芹苴市创业与创新中心主任武明海表示，本中心致力于连接各学校与科技合作伙伴，为师生创造体验新设备和新解决方案的条件。中心正朝着协同建设智慧教室、集成数字化转型解决方案的方向推进。
-
-芹苴市位新坊周文廉初中学校（黄耀分校）教师郑阮清心表示，此前师生们主要通过网络自行了解软件和科技解决方案。在中心的实地体验不仅激发了学生的学习兴趣，也帮助他们更清晰地理解技术本质，点燃探索与创新精神。
-
-嘉明科技与教育有限责任公司总经理陈氏金莲认为，STEM教育需要营造供学生探索、实践、制作产品和解决实际问题的环境。相关解决方案应着眼于构建从学习空间、设备、教学资料到教师培训的同步生态系统。机器人技术、编程、自动化、人工智能（AI）及物联网（IoT）等实践模式，有助于学生直观地接触科学、工程和数学知识，培养逻辑思维与团队协作能力。
-
-芹苴市创业与创新中心代表武明海介绍，中心正与企业、个人及学校携手合作，支持师生培育和发展创业创意项目。各项培训课程均以实用为导向进行设计，帮助学习者学以致用。
-
-MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要基础设施、设备与数字平台之间形成同步生态系统。人工智能、大数据和智慧课堂有助于创新教学与管理模式，实现学习路径的个性化。数据分析还能帮助教师识别出具有天赋或遇到困难的学生，从而予以及时支持。她提醒各学校避免仅注重硬件投入，而忽视教学法创新、互动教学资料建设以及教师应用技术的能力培养。
-
-芹苴大学经济学院高级讲师黎阮端魁认为，应将科研与市场需求紧密结合，以研发具备商业化潜力的产品；进一步加强学校、科学家、企业与投资者之间的联动，同时注重知识产权保护，依托科研成果孵化创业企业。芹苴大学在科研团队、实验室、学生资源及合作网络方面具备优势，能够有力推动本地区的创新生态系统建设。
-
-通过连接学校、企业和科学界，芹苴市期望让科学技术更加贴近师生，为创新教学模式、点燃科研热情、培养年轻一代的创新思维和掌握技术的能力作出积极贡献。（完）
-
-標籤：芹苴市、科技、数字化转型、教育、'芹苴市、教育'
+標籤：谅山省、国际贸易、交通基础设施、投资扶持政策、外国直接投资、同登-谅山口岸经济区、'谅山省、同登-谅山口岸经济区'
 
 
 ---
-### 越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】
+### 金瓯省：奋力实现两位数增长目标
 
-*2026-12-26 13:55｜Nhan Dan Online*
+*2026-12-27 12:18｜更新：2026-12-27 13:38｜Nhan Dan Online*
 
-12月26日上午，越南国会主席陈青敏在胡志明市统一会堂出席马山（Masan）集团股份公司成立30周年纪念活动。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLssTuijT2B_S-QkoXLMM0J_qCQ0WvAxDacU64z4HPug/ca-mau.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
+2026年，金瓯省22项主要指标中有20项达到或超过计划目标，初步彰显了该省在攻坚克难过程中展现出的内生动力。这也为全省坚定信心、迈入2027年加速发展新阶段、奋力实现两位数增长目标奠定了基础。
 
-国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式。
+2026年具有特殊重要意义，是金瓯省落实越共金瓯省第一次代表大会（2025—2030年任期）决议、运行两级地方政府模式的第一年。面对国际形势变化和气候变化带来的不利影响，金瓯省党部、政府和人民克服困难、奋力拼搏，22项主要指标中有20项达到或超过计划目标，其中8项超额完成。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif?w=800&ssl=1&quality=75"></div>
+2026年，金瓯省地区生产总值（GRDP）预计增长8.06%，创历史新高；人均GRDP达到9030万越盾。农林渔业继续发挥经济发展坚实支柱作用，增长5.51%。水产业进一步巩固其经济支柱产业地位，预计总产量超过130万吨，增长5.9%；其中，虾类产量达到63.6万吨，增长6.9%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
+值得关注的是，打击非法、不报告和不受管制捕捞（IUU）工作得到严格管控，所有纳入监管范围的渔船均保持船舶航行监控设备正常运行，未发生渔船侵犯外国海域的情况。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif?w=800&ssl=1&quality=75"></div>
+金瓯省其他增长动力也呈现强劲发展势头。工业和建筑业增长11.21%，服务业增长9.08%。商品零售总额和服务业营业收入总额接近165万亿越盾，增长16.4%；出口额超过28.3亿美元，增长8.3%；国家财政收入达到12.85万亿多越盾，超出预算12.7%。旅游业呈现良好发展势头，接待游客约880万人次，增长8.6%，旅游总收入达到9.69万亿越盾。
 
-国会主席陈青敏向马山集团股份公司授予国家主席一级劳动勋章。
+金瓯省工贸厅厅长阮志善在介绍2026年全省发展成果时表示：“能源领域取得重大进展，首次有多个项目在年内开工建设。截至2026年底，全省累计有17个风电项目及部分项目投入商业运营，总装机容量达到994.2兆瓦，另有近20个项目正在施工建设或办理相关手续。”
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif?w=800&ssl=1&quality=75"></div>
+在推动经济发展的同时，金瓯省文化社会事业和民生保障也呈现积极变化。金瓯省提前完成公立教育机构体系调整工作，将机构数量从746所精简至359所，完成时间在全国排名第七。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif?w=800&ssl=1&quality=75"></div>
+在民生保障方面，仅用5个月时间，全省便动员社会各界筹集超过1080亿越盾资金，为贫困户、近贫困户和政策优抚对象新建并竣工1069套住房（不包括公安部援建的500套），为将全省贫困户比例降至0.1%作出了积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif?w=800&ssl=1&quality=75"></div>
+在取得上述成果的同时，金瓯省也坦承，仍有两项指标未达到计划目标，分别是地区生产总值（GRDP）增长率（计划目标为10%）和全社会投资总额（实际达到78.4万亿越盾，低于90万亿越盾的计划目标）。
 
-政府副总理胡国勇向两名表现突出的个人颁发政府总理奖状。
+在进一步分析发展瓶颈时，金瓯省财政厅厅长黄功军指出：“财政资源和公共资产的动员力度尚未与发展潜力相匹配；部分闲置房屋和土地在法律手续方面仍存在障碍，中央财政为大型项目拨付的资金也低于预期。”
 
-標籤：陈青敏、马山集团、成立、纪念、'陈青敏、纪念'
+为实现2027年地区生产总值（GRDP）增长10%以上、人均GRDP达到1亿越盾、全社会投资总额达到95万亿越盾、出口额达到31亿美元的目标，黄功军提出了四大重点措施。
+
+其中，财政部门将调整优化预算收支结构，力争实现财政收入13.43万亿多越盾，较2026年预算目标增长17.8%，并逐步实现经常性支出自我平衡。同时，全省需要加快转变闲置公共资产管理方式，从单纯整理、处置转向有效挖掘其经济价值，预计2027年通过拍卖、出租闲置房屋和土地，增加收入超过7460亿越盾。
+
+此外，全省还将大力动员社会资源，积极协助投资者解决困难，推动水产品加工、风电、住房等项目尽早投入运营，力争将全省企业总数提升至13580家。
+
+2027年是加速发展、实现突破、积蓄发展动能、夯实发展基础的关键一年，旨在为圆满完成越共金瓯省代表大会整个任期的决议目标创造有利条件。基于这一要求，金瓯省委副书记、省人民委员会主席吕光外要求各级党委和政府将2027年的各项任务具体化为量化指标，做到责任到人、任务明确、时限清晰、成果具体，并按月检查评估落实情况。
+
+吕光外同志强调：“全省各级各部门主要负责人必须亲自指挥、检查和督促落实，坚决杜绝等待观望、回避问题、推卸责任的现象。”
+
+在畅通资源渠道方面，越共中央委员、金瓯省委书记阮胡海同志作出指示，要求集中力量彻底解决征地拆迁、建筑材料等方面的瓶颈问题，从年初起加快公共投资资金拨付进度。对于积压项目以及闲置房屋、土地和公共资产，全省将进行全面梳理，按照公开透明、依法依规的原则彻底处理，确保“出售多少、收回多少，就将相应资金返还到位”，坚决杜绝资金流失和浪费。
+
+他强调，每一名干部、公务员都必须切实转变思想观念，从“管理”转向“服务”，以人民群众和企业的满意度作为衡量履职质量的标准。
+
+转变服务理念、坚持务实行动、坚决破解发展瓶颈，正是金瓯省在2027年实现两位数增长目标、激发新的发展动能的关键所在。（完）
+
+標籤：金瓯省、两位数增长、破解瓶颈、两级地方政府、'金瓯省、两级地方政府'
 
 
 ---
@@ -552,7 +644,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 12月24日上午，在河内，越共中央反腐败、反浪费、反消极指导委员会召开2026年反腐败、反浪费、反消极工作总结暨2027年任务部署会议。越共中央总书记、国家主席苏林以及各位党和国家领导人共同主持会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDg8eKr6K7lRydr-oIBZ48mpBAFXmXBG8dAqKEY5oDRzJQ/2026-12-25tbt1.png.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席在会上发表指导性讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDg8eKr6K7lRydr-oIBZ48mpBAFXmXBG8dAqKEY5oDRzJQ%2F2026-12-25tbt1.png.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席在会上发表指导性讲话。</em></p>
 
 標籤：苏林、反腐败反浪费反消极、总结会议、'苏林、总结会议'
 
@@ -564,7 +656,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8%2F261225-dai-su-truong-kien-quoc.jpg.webp&q=75"></div>
 
 这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
 
@@ -608,51 +700,51 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 随着2026年圣诞节临近，河内多条街道装饰一新，处处洋溢着浓浓的节日气息。大批市民和游客前往各条街道和购物中心选购装饰品、观光拍照，沉浸在弥漫于首都各处的温馨圣诞氛围之中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_foXtGIQqcIHDBlL--Ll52D%2F2-4890.jpg.avif&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_foXtGIQqcIHDBlL--Ll52D/2-4890.jpg.avif?w=800&ssl=1&quality=65"></div>
 
 圣诞主题景观吸引市民和游客驻足观赏、拍照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_csddWgIFVMjlkPfP0drzaw%2F3-6890.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_csddWgIFVMjlkPfP0drzaw/3-6890.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 众多外国游客在教堂周边漫步、拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_f9glRgU7hCq3yZxyfllxZb%2F4-6985.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_f9glRgU7hCq3yZxyfllxZb/4-6985.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 外国游客一家在河内大教堂前合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fxASV4pqTUW438qsYgifJ1%2F5-3781.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fxASV4pqTUW438qsYgifJ1/5-3781.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 众多外国游客在教堂周边漫步、拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cgI9wt9QDafBLgj42RDDcI%2F6-541.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cgI9wt9QDafBLgj42RDDcI/6-541.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 河内大教堂一带吸引众多年轻人前来拍照留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cJZF4grx2znQB_4OoAz0Qc%2F7-9304.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cJZF4grx2znQB_4OoAz0Qc/7-9304.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 外国游客兴致勃勃地与越南民众合影，共享圣诞季的欢乐氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cZSTJ4An4IU0JtViZtSyOn%2F8.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cZSTJ4An4IU0JtViZtSyOn/8.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 行马街色彩斑斓，洋溢着浓厚的圣诞节日气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cdrCg5vISHsAV4ZEvFidNp%2F9.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cdrCg5vISHsAV4ZEvFidNp/9.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 外国游客在行马街选购纪念品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eZG0M4mwcfD2cFuB62Tolw%2F10.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eZG0M4mwcfD2cFuB62Tolw/10.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 咸龙教堂灯火辉煌，迎接圣诞夜的到来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eip5HnH9_DzjMOUKcp3Nlt%2F1-5455.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eip5HnH9_DzjMOUKcp3Nlt/1-5455.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 商场装饰风格简约，却依然绚丽多彩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM%2F12.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM/12.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 众多外国游客漫步街头，共享2026年圣诞节的欢乐氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cbSd71Y8bUilzztCiPCOlV%2F13.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cbSd71Y8bUilzztCiPCOlV/13.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 咖啡馆的装饰别具特色，引人注目。
 
@@ -666,7 +758,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴将赴华出席湄公河—澜沧江合作第五次领导人会议。值此之际，云南省社会科学院中国（昆明）南亚东南亚研究院越南研究所所长王育谦接受越南《人民报》驻华记者专访时高度评价澜湄合作十年成果与越南的角色和作用，期待黎明兴总理此访圆满成功，越南与云南的合作不断走深走实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w%2F261225-van-nam.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w/261225-van-nam.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 谈到澜湄合作十年成果与越南的角色和作用时，王育谦所长认为，澜湄合作十年间已从倡议成长为区域合作的“金色样板”。其成果可从三个方面体现。其一，发展动能方面，中国与湄公河五国贸易额突破5000亿美元，较十年前增长150%，约占中国同东盟贸易额的一半；其二，安全与治理方面，“平安澜湄行动”与湄公河联合巡逻执法持续运行，跨境网赌电诈打击与水文信息共享机制逐步成型；其三，制度与人文合作方面，六国共同建立了包括领导人会议、外长会、高官会、联合工作组会在内的多层次、宽领域合作架构。
 
@@ -702,35 +794,35 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 越共中央总书记、国家主席苏林12月25日上午在党中央总部主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct02.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q/261225bct02.png.avif?w=800&ssl=1&quality=1"></div>
 
 越共中央总书记、国家主席苏林主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q%2F261225bct03.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q/261225bct03.png.avif?w=800&ssl=1&quality=1"></div>
 
 越共中央委员、中央民运、阵线及中央各团体党委常务副书记阮飞龙在会上作报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q%2F261225bct04.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q/261225bct04.png.avif?w=800&ssl=1&quality=1"></div>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct05.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q/261225bct05.png.avif?w=800&ssl=1&quality=1"></div>
 
 越共中央政治局委员、中央书记处书记、中央民运、阵线及中央各团体党委书记、越南祖国阵线中央委员会主席裴氏明怀在会上发言。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct06.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q/261225bct06.png.avif?w=800&ssl=1&quality=1"></div>
 
 党、国家领导同志和各位代表出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct07.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q/261225bct07.png.avif?w=800&ssl=1&quality=1"></div>
 
 中央民运、阵线及中央各团体党委常委会同志出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct08.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q/261225bct08.png.avif?w=800&ssl=1&quality=1"></div>
 
 各位代表出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct09.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q/261225bct09.png.avif?w=800&ssl=1&quality=1"></div>
 
 越共中央总书记、国家主席苏林和党、国家领导人同与会代表合影。
 
@@ -738,11 +830,51 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 
 ---
+### 海上风电亟需具备足够吸引力的购电协议 引入国际长期资本
+
+*2026-12-27 13:37｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII/vnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+随着《电力法》（修正案）将于2027年6月1日起正式生效，越南海上风电发展的法律框架已逐步完善，有助于破解初期发展瓶颈。
+
+在接受越通社记者采访时，由哥本哈根基础建设基金（CIP）管理的哥本哈根海上合作伙伴公司（COP）总经理兼CIP首席代表亚历山德罗·安东尼奥利（Alessandro Antonioli）强调，完善法律框架仅是第一步，越南需尽快制定专项购电协议（PPA），确保项目融资能力并推进首批海上风电项目落地。
+
+安东尼奥利先生表示，凭借漫长的海岸线、便利的风能条件、不断增加的电力需求以及发展的海上油气工业，越南拥有发展海上风电的坚实基础。然而，越南必须清晰区分“拥有丰富风能资源”与“具备开发高效商业化项目的能力”。
+
+安东尼奥利先生认为，越南目前面临三大主要挑战：一是建立透明且具高度可预期性的项目审批与开发流程；二是构建足以吸引国际资本的商业机制；三是基础设施和产业就绪度方面的挑战。
+
+然而，越南已培养出在海洋工程设计、制造和施工方面具备较强能力与经验的专家队伍，并在应对上述挑战方面取得了积极进展。越南政府已展现出发展海上风电的坚定承诺，近期法律改革也正逐步破除长期存在的障碍。
+
+安东尼奥利先生透露，目前CIP正积极推动相关实施细则的出台以及海上风电专项PPA框架的构建，并纳入国际公认的项目融资原则。CIP相信，这一做法既能吸引国际长期资本，又能切实维护越南的经济利益。
+
+为按调整后的《第八个电力规划》到2030年海上风电总装机容量达6000兆瓦，到2035年达1.7万兆瓦的目标，安东尼奥利先生认为，越南需重点推进四大优先事项：一是加快首批海上风电项目的开发进度，为后续项目的许可审批、融资、建设和运营树立先例。
+
+二是制定符合国际融资标准的海上风电专项PPA，帮助项目开发商对接国际银行、开发性金融机构以及出口信贷机构，从而有效降低融资成本。
+
+三是实现海上风电开发与输电电网基础设施的协同规划与建设。四是制定发展国内海上风电产业的长期规划。
+
+然而，海上风电发展政策需将投资优惠措施与合理的国内产业发展路线图相结合；鼓励国际项目开发商与越南企业开展合作、促进技术转让，支持本土企业融入区域和全球供应链，从而创造高技能就业岗位，推动工业发展并提升越南的竞争力。
+
+安东尼奥利先生表示，与越南国家工业与能源集团（Petrovietnam）的合作关系是CIP在越南长期投资与发展进程的重要支柱之一。
+
+根据CIP与Petrovietnam签署的联合开发协议（JDA），双方正在林同省联合开发“中部以南1号”海上风电项目，初期装机容量约1吉瓦，并具备扩建至2吉瓦的潜力。CIP相信，该项目有望成为越南首批商业化规模海上风电场之一，同时成为越南能源转型进程中的重要里程碑。
+
+除该项目外，CIP还希望为越南构建可持续发展的海上风电产业作出贡献。CIP已向越南企业授予了价值数亿美元的合同，委托其制造并提供海上变电站及相关基础设施，服务于CIP在亚太地区的海上风电项目。
+
+这些合同充分表明，越南企业完全有能力满足国际关于技术、质量和交付进度的严苛标准。
+
+秉持与越南长期合作的承诺，CIP的目标不仅是在越南开发海上风电场，更希望助力越南既成为具备大规模海上风电生产能力的国家，又成为区域海上风电工业及技术服务供应链中心。（完）
+
+標籤：海上风电、购电协议、能源安全、第70号决议、清洁电力、'海上风电、清洁电力'
+
+
+---
 ### 网络攻击：跨境威胁
 
 *2026-12-26 23:55｜更新：2026-12-27 03:56｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ%2Ftoan-canh-an-ninh-mang-tuong-lai.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ/toan-canh-an-ninh-mang-tuong-lai.png.webp?w=800&ssl=1&quality=75"></div>
 
 网络攻击的严重性及其广泛影响正对许多国家的安全、经济稳定和社会生活构成直接威胁。网络空间正在形成复杂的对抗态势，国际社会亟须采取更加有力的行动。
 
@@ -790,7 +922,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 越共中央政治局第57-NQ/TW号决议明确指出，人民和企业是国家科技创新和数字化转型发展的中心、主体、资源和主要动力。该决议专门提出一系列任务和解决方案，旨在大力推动企业开展科学技术、创新和数字化转型活动，其中强调要制定优惠和鼓励政策，支持企业，特别是中小企业，投入研究、应用科学技术、推进技术创新和数字化转型，以提高生产经营和企业管理效率。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpIqDcxOgW2l1CvL7bPr_oSEv3c62heywpiZD5r0y8nlarTX9XbkD7GHIjPbbOX_EXnVdlDrLIzOoMN02Clw7ewL4xR3irk9akrmexZmzNOxSinlMGtQiNiv2VY52MG5UwMSQB8rcvF_23vdpLsn4yb%2F1797894999762-8045670994625634192-g9076580649026870465-8a9074419d7e64a62f19dcb264071b8c.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpIqDcxOgW2l1CvL7bPr_oSEv3c62heywpiZD5r0y8nlarTX9XbkD7GHIjPbbOX_EXnVdlDrLIzOoMN02Clw7ewL4xR3irk9akrmexZmzNOxSinlMGtQiNiv2VY52MG5UwMSQB8rcvF_23vdpLsn4yb/1797894999762-8045670994625634192-g9076580649026870465-8a9074419d7e64a62f19dcb264071b8c.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 为落实这一主张，近期，越南科学技术部推出了一项面向企业的新扶持政策，即对企业购买用于技术应用和转让的机器设备及生产线所产生的贷款给予利息补贴。企业可获得国家技术创新基金（NATIF）按信贷合同约定贷款利率的50%给予的利息补贴，补贴利率最高不超过6%，最长补贴期限为5年。通过分担部分融资成本，国家能够进一步动员社会资源投入技术创新，同时发挥企业在投资决策中的主动性。
 
@@ -914,83 +1046,37 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 
 ---
-### 嘉莱省“家乡渔船之路”落成 社区生态旅游线路正式亮相
+### 越南政府总理黎明兴：推动基础设施建设成为经济增长的重要动力
 
-*2026-12-26 22:13｜Nhan Dan Online*
+*2026-12-26 15:08｜更新：2026-12-26 22:08｜Nhan Dan Online*
 
-12月26日上午，嘉莱省绥福乡人民委员会在广云村举行“家乡渔船之路”落成仪式，并正式推出“江村－绥福”社区生态旅游线路。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD/a2.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrEbGEPA_Lc-Zs0WhQ1RBqySSUYgpXZqIshoUm09kjQsg/tp-c-b7.jpg.webp?w=800&ssl=1&quality=75"></div>
+12月26日上午，越南政府总理黎明兴在河内出席建设部2026年工作总结暨2027年工作任务部署会议，要求重点发展战略性交通基础设施和现代物流体系，加快推进重点项目建设，强化区域和国际互联互通，提升国家竞争力，为经济增长注入新动力。
 
-据越通社报道，绥福乡文化社会处处长阮氏清竹介绍，“家乡渔船之路”的创意源于当地落实支持渔民转产、拆解不再使用或不符合捕捞条件的渔船政策。当地将这些曾经陪伴渔民出海的旧渔船重新利用，改造成文化展示载体，并邀请艺术家在船体上进行艺术创作，让退役渔船焕发新的生机。
+据会议报告，2026年，建筑业全行业增加值预计增长11.8%以上。其中，建筑业增长约14.5%，运输和仓储业增长约12%，建材生产增长约14%。全行业对全国GDP增长的贡献超过2个百分点，约占经济增长总量的五分之一。
 
-这条特色道路由202艘登记拆解的渔船组成，每艘船平均长约10米。艺术家以船体为画布，描绘绥福乡的风土人情和家乡风貌。整条道路长约2公里，宛如一幅徐徐展开的家乡画卷。旧渔船由此从生产工具变身为文化艺术作品，也为当地发展旅游、拓宽居民生计开辟了新路径。
+交通基础设施建设取得积极进展。全国新增投入运营高速公路395公里，高速公路总里程达到3345公里，南北高速公路东段全线建成通车。铁路建设方面，河内—广宁高速铁路和7条城市铁路项目相继开工，总里程约271公里。2026年，客运量同比增长17.3%，货运量增长15.8%。
 
-“江村－绥福”社区生态旅游线路则以越南国语字的形成和传播历史为主线，带领游客探寻当地深厚的文化底蕴。400多年前，随着施耐（Thị Nại）泻湖贸易往来日益繁荣，咸水（Nước Mặn）港成为不同语言文化交流的重要场所，也见证了越南国语字形成初期的发展历程。两个多世纪后，江村（Làng Sông）印刷所作为越南最早的三家国语字印刷所之一，为国语字的传播和知识普及作出了贡献。
+在城市发展和住房领域，全国城镇化率达53.4%，城市居民集中供水覆盖率达95%。建设至少100万套保障性住房项目，完成率达93.8%。仅2026年，全国就有183个保障性住房项目竣工。
 
-旅游线路还安排游客在APEC主题船前拍照留念，欣赏清河两岸的田园风光、稻田和花田，参观江村小修院，感受其融合东西方建筑风格的独特魅力。此外，游客还可以了解当地鲸鱼崇拜信仰和祈鱼节，品尝诗施耐泻湖特色美食。
+越南政府总理黎明兴在会上发表指导讲话时强调，交通运输和建筑业是经济发展的基础性领域，既是推动经济增长的重要动力，也是促进经济社会发展的先导力量。现代化、协调发展的交通基础设施和具有竞争力的运输企业将有助于保障货物流通、便利民众出行、降低物流成本、加强区域联通和国际融入。
 
-为丰富旅游体验，绥福乡人民委员会还宣布成立发牌唱曲、划船号子、传统戏曲、传统武术和旅游导游俱乐部。这些俱乐部将成为保护和传承地方传统文化、展示家乡风貌、提升旅游服务质量的重要力量。
+黎明兴总理要求，2027年，建筑业主动制定增长方案，提升预测能力、规划质量和组织实施效率。基础设施建设要统筹推进实体基础设施、数字基础设施和自然基础设施三大支柱，并与区域发展空间和经济走廊布局紧密结合。
 
-绥福乡人民委员会副主席泰文顺在仪式上表示，当地坚持把旅游发展与文化保护、环境保护结合起来，充分发挥社区主体作用，让居民真正从旅游发展中受益。他强调，发展旅游不仅是为了吸引游客，更重要的是创造就业机会、增加居民收入、拓宽生计渠道，让每一位居民更加热爱自己的家乡。（完）
+对于重点项目，要集中资源加快隆城机场、嘉平机场、南北高速铁路以及服务2027 越南APEC年的各项工程建设，推动门户海港和国际中转港发展。同时，优先推进连接老挝、柬埔寨的交通项目以及与中国的铁路互联互通，进一步拓展与俄罗斯和中亚地区的交通联系。
 
-標籤：嘉莱省、生态旅游线路、'嘉莱省、生态旅游线路'
+黎明兴总理要求全力实现2027年公共投资资金100%拨付到位，彻底解决征地拆迁、建筑材料供应和人力资源等方面的困难；积极推进公私合作（PPP）模式，以公共投资发挥引导和带动作用。加快项目建设必须以保障工程质量为前提，坚决防止腐败、浪费和消极现象。
 
+在城市发展方面，黎明兴总理要求建设部制定相关方案，力争到2045年发展至少5座具有国际水准的城市，协同推动河内和胡志明市都市圈发展，使其成为全国重要增长极。同时，加快建设绿色、智慧城市，推进以公共交通为导向的城市发展模式，优先投资供排水、污水处理、防洪排涝和缓解交通拥堵等基础设施，增强城市应对气候变化的能力。
 
----
-### 同奈自然—文化保护区获颁“东盟遗产公园”称号
+黎明兴总理还强调，要增强科技、工业和人力资源自主能力，将战略性基础设施项目与技术引进、转让和自主掌握相结合，重点掌握高速铁路技术，发展铁路工业和新型建筑材料产业，为越南企业参与重点项目创造有利条件。
 
-*2026-12-26 17:11｜更新：2026-12-26 22:11｜Nhan Dan Online*
+黎明兴总理指出，建筑业在优化国家发展空间布局、推动基础设施建设实现突破、提升经济互联互通能力和发展现代城市方面发挥着重要作用。全行业要继续转变思维、创新工作方式，进一步发挥基础设施投资对经济发展的带动作用。
 
-12月25日，同奈市人民委员会举行仪式，正式公布同奈自然—文化保护区荣获“东盟遗产公园”称号。
+会议期间，越南政府总理黎明兴向部分集体和个人颁发二等劳动勋章和政府竞赛旗。政府常务副总理范嘉足向建设部部分集体和个人颁发政府总理奖状。（完）
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTqre1ifn4WaFgNEgDlgKtSh2MqYBV4_xtaJiYYIItYDhA/khu-bao-ton.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-据同奈自然—文化保护区介绍，该保护区于2011年被联合国教科文组织（UNESCO）公认为同奈世界生物圈保护区。“东盟遗产公园”称号既是对保护区突出自然价值与生物多样性的高度认可，也彰显了当地在自然保护、生态环境保护及可持续发展方面所肩负的责任。
-
-同奈省人民委员会副主席阮俊英强调，当地始终坚持经济发展与环境保护、自然生态和生物多样性保护并重，不断提升保护区的价值，并争取将其申报为世界自然遗产。他指出，获得这一新称号既是对当地长期森林保护工作的肯定，也意味着今后将承担更大的保护责任。特别是在城市化、工业化加快和人口不断增长的背景下，保护工作面临更大压力。
-
-今后，同奈市将加大基础设施投入，积极应用科学技术和数字化转型手段，全面提升森林管理与保护效能。
-
-越南自然与生物多样性保护局副局长黎文友博士表示，越南目前已拥有15个东盟遗产公园，提前完成了《至2030年国家生物多样性战略》既定目标，数量位居东盟首位。这一称号充分肯定了越南各自然保护区对本地区乃至全球的重要价值与意义。
-
-同奈自然—文化保护区被誉为越南东南部地区的“绿肺”，也是同奈世界生物圈保护区的核心区之一。这里将森林及湖泊生物多样性保护与历史、文化遗产保护有机结合。越南农业与环境部代表建议同奈市及保护区进一步加强宣传教育、提升社区环保意识，并充分发挥缓冲区在农村发展及应对气候变化中的积极作用。
-
-该保护区目前管理着超过10万公顷的森林和水域，其中包括逾6.3万公顷天然林、逾4700公顷生产林用地以及逾3.25万公顷的治安湖。这里的森林与湿地生态系统在保护生物多样性、涵养水源、调节气候及维持生态平衡方面发挥着至关重要的作用。
-
-此外，同奈自然—文化保护区还保存着珍贵的历史价值、革命传统及各民族社群的文化特色，拥有3处国家级历史遗迹、3处省级遗迹以及众多文化设施。（完）
-
-標籤：同奈省、东盟遗产公园、'同奈省、东盟遗产公园'
-
-
----
-### 美国不会放松对非法移民的遣返力度
-
-*2026-12-26 20:10｜更新：2026-12-26 22:10｜Nhan Dan Online*
-
-美国国土安全部（DHS）部长马克韦恩·马林明确表示，尽管民主党在11月3日举行的中期选举后掌控了国会，但唐纳德·特朗普总统领导的政府仍将继续严格执行联邦移民法律，不会放松对非法移民的遣返力度。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpQQli-2g7A33ptD7J1C03pCk1RNfCdzf9gd5gFU7d6Q/2612mi.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-在回答媒体有关减少移民执法行动呼声的提问时，马林部长强调，特朗普政府不会改变现行政策。他表示，防止发生危害美国民众生命安全的事件，是有关部门继续履行职责的重要动力。
-
-马林部长认为，国会力量对比的变化不会影响美国国土安全部的执法职责。他强调，美国国土安全部没有立法权，其职责是执行国会通过的法律。因此，在国会对相关法律作出调整之前，该部门将继续执行现行规定。
-
-马林部长还批评部分政客利用移民问题谋取党派利益，同时强调，美国国土安全部的职责是维护美国领土安全、保障民众安全，不受政治盘算的左右。
-
-据白宫提供的数据，自特朗普总统重返白宫以来，约有350万名非法移民被驱逐出境或自愿离开美国。其中，约130万人被驱逐出境，另有约220万人自愿离开美国。美国政府还记录了约140万次移民执法逮捕。
-
-特朗普总统于2025年7月4日签署的《大而美法案》（OBBBA）追加拨款450亿美元，用于扩大美国移民与海关执法局（ICE）的移民拘留能力。这笔资金可使用至2029年9月30日。
-
-马林部长表示，在特朗普总统的领导下，美国已连续19个月没有将边境地区的非法移民释放并安置到美国内陆地区。他还表示，美国治安状况在多个方面有所改善，其中，因芬太尼过量服用而死亡的人数下降了45%，相当于挽救了约4.7万人的生命。他认为，这是值得肯定的成果，不应成为政治争议的议题。
-
-在国家安全方面，马林部长表示，特朗普政府已逮捕2600多名被认定或涉嫌与恐怖主义活动有关的人员，并将2700多名此类人员驱逐出境。
-
-美国安全部门使用“已知或疑似恐怖分子”（Known or Suspected Terrorists，简称KSTs）这一术语，指被列为已知或疑似与恐怖主义活动有关的人员。然而，被列为KST人员并不意味着其已被法院判定犯有恐怖主义罪行，也不意味着其一定是在上一届政府执政期间进入美国的。
-
-上述表态表明，特朗普政府继续将移民执法和边境管控视为政策优先事项之一，同时释放出信号，即使民主党从2027年初开始掌控国会，特朗普政府仍将坚持这一政策方向。然而，双方在预算、移民管理机构运作监督以及移民权益保障规定等问题上的分歧，可能成为新一届国会中两党争论的焦点。（完）
-
-標籤：美国、非法移民、美国国土安全部、'美国、美国国土安全部'
+標籤：黎明兴、基础设施、经济增长、物流、'黎明兴、物流'
 
 
 ---
@@ -1100,13 +1186,43 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 
 ---
+### 越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】
+
+*2026-12-26 13:55｜Nhan Dan Online*
+
+12月26日上午，越南国会主席陈青敏在胡志明市统一会堂出席马山（Masan）集团股份公司成立30周年纪念活动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
+
+国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif&q=75"></div>
+
+国会主席陈青敏向马山集团股份公司授予国家主席一级劳动勋章。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif&q=75"></div>
+
+政府副总理胡国勇向两名表现突出的个人颁发政府总理奖状。
+
+標籤：陈青敏、马山集团、成立、纪念、'陈青敏、纪念'
+
+
+---
 ### 越共中央总书记、国家主席苏林主持越共中央对外与融入国际指导委员会2026年工作总结会议【组图】
 
 *2026-12-25 23:04｜更新：2026-12-26 06:05｜Nhan Dan Online*
 
 越共中央对外与融入国际指导委员会12月25日下午在河内举行2026年工作总结暨2027年工作部署会议。越共中央总书记、国家主席、指导委员会主任苏林主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXnSj7_fVSLMMgknJ-Ws5M4eJ_qCQ0WvAxDacU64z4HPug%2Fdsc-2446.jpg.avif&q=75"></div><p align="center"><em>与会代表合影。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXnSj7_fVSLMMgknJ-Ws5M4eJ_qCQ0WvAxDacU64z4HPug/dsc-2446.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>与会代表合影。</em></p>
 
 標籤：越共中央对外与融入国际指导委员会、'越共中央对外与融入国际指导委员会'
 
@@ -1118,7 +1234,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1140,7 +1256,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN%2F1080.jpg.avif&q=75"></div>
 
 2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
 
@@ -1162,7 +1278,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1180,7 +1296,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-%2F1080.jpg.avif&q=75"></div>
 
 据越南外交部介绍，2027年越南APEC标志以越南莲花形象为灵感，将民族文化特色、APEC合作精神与地区发展愿景和谐融为一体。为传达APEC年主题，该标志围绕三个核心层次构思，并通过色彩和字体设计加以呈现。
 
@@ -1196,29 +1312,45 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 
 ---
-### 挖掘海洋潜力 打造经济增长新动力
+### APEC 2027：创新——开拓新发展空间的动力
 
-*2026-12-26 14:51｜Nhan Dan Online*
+*2026-12-27 16:11｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlgWiLoIJM27_VyCpizF8bVWQyF7WnEKJQQYQ78rOxZBJwihhy9yTk_r-y54mM5vhzPS4-ZFw9ZWhYjd6SfKSqMA/vnanet-potal-an-giang-thu-hoach-dat-gan-595000-tan-thuy-san.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQtCCtCVxq-HdBu5-NTNGVEj92UNTzLJQVAxJbJjnHuyg/phuquoc.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-为落实越共第十四届中央委员会关于将越南建设成为海洋强国的第20号决议（20-NQ/TW），安江省提出到2030年发展成为全国重要的海洋经济中心，推动海洋经济产业朝着现代化、绿色化和智能化方向发展，以数字化转型为动力、以环境保护为基础，并以提高沿海和海岛地区居民生活水平为目标。
+创新正日益成为塑造各经济体竞争力与增长前景的重要动力之一。在此背景下，科学、技术与创新合作越来越受到亚太经合组织（APEC）各经济体的关注。这也是越南提出的2027 APEC年主题——“共建自立自强、创新创意与共同繁荣的新纪元”中的突出内容。 创新——区域发展的动力
 
-2026-2030年期间，安江省力争地区生产总值（GRDP）年均增长11%以上，旅游总收入年均增长10.3%，其中海岛旅游收入占80%。到2030年，水产养殖总产量预计达到414540吨。展望2045年，安江省将发展成为海洋强省、海洋富省，建立现代化海洋治理体系，应用先进海洋科技，将经济发展与国防安全保障及海岛主权维护紧密结合。
+数十年来，亚太地区的经济增长一直与扩大贸易、投资、生产以及深度融入全球供应链紧密相连。步入新的发展阶段，科学技术的飞速进步，特别是数字技术和人工智能，正在深刻改变生产、经营和竞争方式。创新日益成为提高生产率、创造新产品与新服务、拓展各经济体发展空间的重要动力。
 
-发展高科技海水养殖是安江省的重点方向之一。该省正逐步推动海水养殖从传统模式向工业化规模生产转型。安江省农业与环境厅厅长黎友全表示，2021-2026年期间，全省海水养殖产量从69269吨增至约13.3万吨，年均增长13.9%；预计生产总值超过2.7万亿越盾。
+这一导向已由APEC领导人在2020年11月APEC领导人会议上通过的《2040年APEC布特拉加亚愿景》中确定。该愿景确定了三大经济动力，其中包括“创新与数字化”。据此，APEC致力于为数字经济和创新营造有利环境；推进结构性改革，提升经济生产率与活力；发展数字基础设施，加快数字化转型，弥合数字鸿沟，促进数据流动，并增强消费者和企业在数字交易中的信任。
 
-安江省已支持建设117个采用高密度聚乙烯（HDPE）材料的养殖网箱，鼓励按照VietGAP标准养殖高经济价值水产品，并为382家网箱养殖场颁发识别代码。值得关注的是，安江省已原则同意5家企业投资建设高科技海水养殖项目，总面积2908公顷，注册投资资金1.116万亿越盾。其中，澳大利亚越南水产有限责任公司在坚海特区实施的项目占地420公顷，设计年产鱼量达3万吨，总投资额为4千亿越盾。
+在这一长期导向基础上，APEC创新合作越来越紧密地围绕数字化转型与技术应用中的具体问题展开。在2026年7月23日于中国成都举行的APEC数字与人工智能部长级会议上，各位部长通过了主题为“数字技术与人工智能促进亚太共同体发展”的《成都宣言》。宣言强调推动负责任地应用数字技术和人工智能，以提高各经济体的生产率、效率和韧性；鼓励制造业、农业和服务业推进数字化转型；支持中小企业获取适宜的数字解决方案。该文件同时提出提升民众的数字与人工智能素养及技能，并加强在互联互通基础设施、数据安全及可靠的数字环境方面的合作。
 
-2026-2030年期间，安江省力争实现海水养殖产量25万吨、珍珠产量52万颗，预计生产总值达19.487万亿越盾，为当地4.7万多名劳动者创造就业机会和可持续生计。该省计划发展约14000个鱼类养殖网箱，其中6600个采用高科技养殖技术；同时将贝类养殖面积扩大至2.69万公顷。
+至2026年11月19日在中国深圳举行的APEC第37届部长级会议及11月18日至19日举行的APEC领导人 会议上，创新继续被确认为实现长期增长与经济转型的重要动力之一。APEC各项文件强调，要利用技术进步推动基于创新与生产率的增长；扩大数字技术和新兴技术在各经济部门及公共服务领域的应用；发展数字基础设施，提升劳动力技能，支持中小企业。与此同时，还提出了数据保护权、隐私权、知识产权以及防范数字环境衍生风险的要求。
 
-为实现上述目标，安江省将根据各区域的环境承载能力和生态特点，重新规划海水养殖空间，解决养殖业自发、无序发展的问题。富国、坚海、土珠等海岛地区将重点发展高科技网箱养鱼，结合珍珠贝及其他高价值水产品养殖，并与生态旅游相结合。沿海地区则重点发展贝类养殖，同时加强红树林保护与修复，维护沿海生态系统。
+从这一进程可以看出，APEC创新合作正在从关于数字经济和提高生产率的长期导向，转向越来越具体、紧密贴合生产、经营和生活中技术应用的内容。重点不仅在于开发新技术，还在于扩大技术的可及性与利用能力，提高人力资源素质，保障安全的数字环境，使各经济体和企业能够共同参与并共享数字化转型成果。
 
-与规划工作同步，安江省将加快推动传统木质网箱向耐风浪的HDPE网箱转型，应用自动化投喂设备、环境监测传感器、数字化数据管理和产品溯源技术。农业部门将与科技部门合作，实施10项重点课题和项目，总经费超过180亿越盾，重点培育优质水产苗种。
+对越南而言，推动科学技术、创新和数字化转型是革新增长模式、提高经济生产率与竞争力的重要导向。越共中央政治局2024年12月22日颁布的第57-NQ/TW号决议明确指出，发展国家科学技术、创新和数字化转型是至关重要的突破口，是快速发展现代生产力、完善生产关系、革新国家治理方式和推动经济社会发展的主要动力。
 
-通过发展绿色、高科技海水养殖并实施科学规划管理，安江省希望有效发挥海洋和海岛资源优势，培育新的经济增长动力，同时保护生态系统，为当地居民创造可持续生计。（完）
+在APEC合作进程中，越南在科学技术与创新领域作出了诸多贡献，重点集中在发展数字人力资源、促进创新创业以及在生产中应用新技术。
 
-標籤：海洋、经济、海水养殖、网箱、安江省、'海洋、安江省'
+2017年担任APEC东道主期间，越南提出并推动制定了《APEC数字时代人力资源开发框架》。该框架于2017年APEC部长级会议上获得通过，确立了帮助劳动者适应新技术影响、发展数字技能、推进教育、职业培训和终身学习的合作导向。
+
+同样在2017年，越南牵头提出了“促进创新创业企业倡议”，旨在为初创企业营造有利环境，加强与大型企业对接并推动公私合作。该倡议体现了越南对中小企业及初创企业在开发新产品、新服务和新商业模式方面所发挥作用的重视，为提升区域竞争力作出贡献。
+
+2019年7月18日，越南外交部、劳动荣军与社会部同APEC秘书处联合举办了主题为“为数字时代的包容性就业未来开展创新技能培训”的APEC研讨会。这是越南提出的倡议，旨在继续落实2017 APEC年关于数字时代人力资源开发和促进数字经济的重要成果，受到了APEC成员的高度评价。
+
+2025年，在韩国举行的APEC粮食安全部长级会议上，越南提出了人工智能在农业领域应用的合作方向，包括：构建开放数据库；制定农业人工智能使用原则；连接创新生态系统；推动支持性机制与资源建设。这些建议旨在将新技术引入解决生产与粮食安全方面的实际问题。
+
+担任2027年APEC东道主，为越南在区域经济合作议程中进一步推进上述议题创造了更多有利条件。在2026年11月27日举行的2027 APEC年国际新闻发布会上，越南外交部常务副部长阮明宇表示，越南提出了三项合作优先事项，其中包括优先提高经济生产率以创造新的增长动力，加快向基于科学技术、创新、数字化转型和绿色经济的增长模式转型。
+
+在2026年12月7日于嘉莱省归仁举行的2027年APEC年优先事项国际会议上，越南政府常务副总理范嘉足强调，越南下定决心推动增长模式转型，以科学技术、创新和数字化转型作为关键动力。会议重点讨论了提高生产率、挖掘新增长动力以及加强各经济体互联互通的解决方案。
+
+值得注意的是，在2027年APEC领导人会议周框架内，除了APEC工商领导人峰会（APEC CEO Summit）外，越南还计划举办科学技术与创新高级别会议。越南同时推进“APEC挑战赛”（APEC Challenge）倡议——一项面向亚太地区青年的技术与创新竞赛。如果说高级别会议为交流合作导向与政策搭建了论坛，那么“APEC挑战赛”则旨在鼓励青年发挥创意、提出创新解决方案，从而扩大区域内各主体对创新活动的参与度。
+
+作为2027 APEC年东道主，越南正主动推动科学技术、创新和数字化转型方面的合作优先事项，加强互联互通与知识共享，有效挖掘区域技术潜力。借此，越南继续彰显自身作用，为建设一个自强、充满活力和繁荣的亚太地区作出负责任的贡献。（完）
+
+標籤：富国国际机场、T2航站楼、APEC、亚太经合组织、APEC挑战赛、'富国国际机场、APEC挑战赛'
 
 
 ---
@@ -1226,7 +1358,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 *2026-12-26 12:28｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFCX_N3S-NO2_rur0bLS0OzsNXwk0rqrrSiMpKMs_zgcfFxvHwkplSoISjD_SzM7s0%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFCX_N3S-NO2_rur0bLS0OzsNXwk0rqrrSiMpKMs_zgcfFxvHwkplSoISjD_SzM7s0/at9-1-ok20261207001136.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
 
@@ -1254,7 +1386,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向和重点任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gG2CrAM8rg2mRfe8-MO32eL70nuW8k7DAuCQ0s4p1EjQ%2Fvnanet-kieu-bao.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gG2CrAM8rg2mRfe8-MO32eL70nuW8k7DAuCQ0s4p1EjQ/vnanet-kieu-bao.png.webp?w=800&ssl=1&quality=75"></div>
 
 越南外交部副部长黎氏秋姮在会上高度评价新闻媒体机构的支持与配合，认为各媒体及时、全面地报道越南各项对外活动，为2026年国家外交工作取得成功作出了贡献。
 
@@ -1296,7 +1428,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 在纪念活动上，与会代表共同回顾了65年前胡志明主席视察中央体育中专（即北宁体育大学前身）这一历史性时刻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh%2F261227a02.png.avif&q=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh/261227a02.png.avif"></div>
 
 与会代表在北宁体育大学校史馆合影。（图片来源：NH）
 
@@ -1308,7 +1440,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 近年来，学校不断提高体育人才培养质量，注重人才培养，加大科学研究力度，推动科技成果应用与转让。学校干部、教师、学生和运动员积极参与各项政治任务和社会活动，服务国家举办的多项重大活动，留下了美好的印记。凭借优异成绩，学校以及众多集体和个人荣获党和国家授予的多项崇高奖励和荣誉称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I%2F261227a03.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I/261227a03.png.avif?w=800&ssl=1&quality=1"></div>
 
 文化体育与旅游部领导向2025年竞赛运动先进单位——北宁体育大学赠送竞赛锦旗。（图片来源：NH）
 
@@ -1328,7 +1460,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1368,7 +1500,7 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 2026年外交成就表明，越南在主动参与、积极贡献和塑造地区及国际议程方面发挥着日益重要的作用。在此基础上，担任2027年亚太经济合作组织（APEC）东道主是越南推动地区共识、加强多边合作和提高国际地位的机会。这是澳大利亚国立大学（ANU）科拉尔·贝尔亚太事务学院国际关系专业研究生潘春勇在接受越通社驻澳大利亚记者采访时的评价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ%2F2512apec.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ/2512apec.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 评价越南2026年对外活动时，潘春勇先生强调了三大印记。第一，与大国关系继续朝着平衡方向巩固，取得许多务实成果。第二，伙伴网络不断扩展，伙伴关系不断深化。第三，越南在多边事务中的声音和作用日益受到重视，体现在对地区和国际问题的积极贡献上。
 
@@ -1390,128 +1522,30 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 
 ---
-### 欧亚经济联盟着力巩固自身地位
+### 美国不会放松对非法移民的遣返力度
 
-*2026-12-25 19:02｜Nhan Dan Online*
+*2026-12-26 20:10｜更新：2026-12-26 22:10｜Nhan Dan Online*
 
-在2026年世界经济面临诸多不利因素的背景下，欧亚经济联盟（EAEU）成为一个值得关注的亮点。近日在俄罗斯举行的最高欧亚经济理事会会议上通过的一系列决策进一步明确了欧亚经济联盟在逐步形成的多极世界中确立自身作为独立自主的经济中心地位的目标。
+美国国土安全部（DHS）部长马克韦恩·马林明确表示，尽管民主党在11月3日举行的中期选举后掌控了国会，但唐纳德·特朗普总统领导的政府仍将继续严格执行联邦移民法律，不会放松对非法移民的遣返力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gNNijsrPTa6qIAwNicgIbVpCk1RNfCdzf9gd5gFU7d6Q%2F2512au.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpQQli-2g7A33ptD7J1C03pCk1RNfCdzf9gd5gFU7d6Q/2612mi.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-在全球地缘政治格局日益碎片化的背景下，欧亚经济空间依然展现出值得肯定的发展韧性。由俄罗斯、白俄罗斯、哈萨克斯坦、亚美尼亚和吉尔吉斯斯坦五个成员国组成的欧亚经济联盟通过不断巩固共同价值链，逐步化解外部压力。这一成果最有力的佐证是联盟内部贸易额保持良好增长势头，预计到年底将突破1000亿美元的历史性关口。
+在回答媒体有关减少移民执法行动呼声的提问时，马林部长强调，特朗普政府不会改变现行政策。他表示，防止发生危害美国民众生命安全的事件，是有关部门继续履行职责的重要动力。
 
-值得注意的是，欧亚经济联盟已奠定坚实的粮食安全基础，食品自给率超过93%，谷物、肉类、蛋类和乳制品等基本食品已实现完全自给，无需依赖从第三国进口。
+马林部长认为，国会力量对比的变化不会影响美国国土安全部的执法职责。他强调，美国国土安全部没有立法权，其职责是执行国会通过的法律。因此，在国会对相关法律作出调整之前，该部门将继续执行现行规定。
 
-上述里程碑反映出一个事实：欧亚经济联盟正在培育自身的内生增长动力。欧亚经济联盟各成员国并未完全依赖潜藏诸多风险的外部市场，而是主动拓展联盟内部的合作空间。可以看出，联盟并未选择被动防御，而是灵活重构供应链，将地缘政治挑战转化为自立自强的动力。
+马林部长还批评部分政客利用移民问题谋取党派利益，同时强调，美国国土安全部的职责是维护美国领土安全、保障民众安全，不受政治盘算的左右。
 
-在巩固2026年发展成果的基础上，在俄罗斯圣彼得堡举行的最高欧亚经济理事会会议重点讨论了事关未来发展的基础性决策。分析人士认为，此次会议最引人注目的成果是各国领导人通过了《2030年前共同天然气市场发展计划》。在能源安全关乎各国经济“命脉”的背景下，建立统一的市场运行机制将有助于形成更加稳定、更具可预见性的价格水平。
+据白宫提供的数据，自特朗普总统重返白宫以来，约有350万名非法移民被驱逐出境或自愿离开美国。其中，约130万人被驱逐出境，另有约220万人自愿离开美国。美国政府还记录了约140万次移民执法逮捕。
 
-这将成为助力欧亚经济联盟企业优化生产成本、提升竞争力的有力杠杆，并为其抵御国际市场价格冲击构筑坚实屏障。
+特朗普总统于2025年7月4日签署的《大而美法案》（OBBBA）追加拨款450亿美元，用于扩大美国移民与海关执法局（ICE）的移民拘留能力。这笔资金可使用至2029年9月30日。
 
-圣彼得堡会议还标志着欧亚经济联盟在拓展对外合作空间的战略上实现重大转变。会议决定给予缅甸和尼加拉瓜观察员地位，并启动与拥有近2.6亿人口的巴基斯坦缔结自由贸易协定的谈判进程，进一步明确了欧亚经济联盟的发展愿景。
+马林部长表示，在特朗普总统的领导下，美国已连续19个月没有将边境地区的非法移民释放并安置到美国内陆地区。他还表示，美国治安状况在多个方面有所改善，其中，因芬太尼过量服用而死亡的人数下降了45%，相当于挽救了约4.7万人的生命。他认为，这是值得肯定的成果，不应成为政治争议的议题。
 
-加强同南亚、东南亚以及拉丁美洲的联系不仅有助于联盟实现供应链多元化、寻找新的增长动力，也彰显出欧亚一体化模式日益增强的吸引力。这些合作的背后传递出一个明确信号：欧亚经济联盟正充满信心地在全球贸易格局中确立自身作为开放、充满活力且具有广阔发展前景的经济一极的地位。
+在国家安全方面，马林部长表示，特朗普政府已逮捕2600多名被认定或涉嫌与恐怖主义活动有关的人员，并将2700多名此类人员驱逐出境。
 
-然而，欧亚经济联盟仍面临不少结构性障碍，尤其是成员国之间外交政策上的差异。当前最为突出的是亚美尼亚的“去留难题”。近段时间以来，亚美尼亚明确表现出进一步向欧盟（EU）靠拢的意愿，甚至提及就加入欧盟举行全民公投的可能性。面对这一动向，被视为欧亚经济联盟“领头羊”的俄罗斯迅速划出了明确的“红线”。
+美国安全部门使用“已知或疑似恐怖分子”（Known or Suspected Terrorists，简称KSTs）这一术语，指被列为已知或疑似与恐怖主义活动有关的人员。然而，被列为KST人员并不意味着其已被法院判定犯有恐怖主义罪行，也不意味着其一定是在上一届政府执政期间进入美国的。
 
-俄罗斯总统弗拉基米尔·普京直言，一个国家不可能同时成为欧亚经济联盟和欧盟的成员国。分析人士认为，亚美尼亚只能在两者之间作出选择。如果亚美尼亚退出欧亚经济联盟，双方都将面临不容忽视的经济和政治影响。
+上述表态表明，特朗普政府继续将移民执法和边境管控视为政策优先事项之一，同时释放出信号，即使民主党从2027年初开始掌控国会，特朗普政府仍将坚持这一政策方向。然而，双方在预算、移民管理机构运作监督以及移民权益保障规定等问题上的分歧，可能成为新一届国会中两党争论的焦点。（完）
 
-鉴于世界地缘政治格局始终存在诸多变数，欧亚经济联盟未来的发展道路难免充满坎坷。然而，联盟内部商品流通所展现出的持久活力和强烈的自主发展精神已为未来发展奠定坚实基础。欧亚经济联盟正努力克服挑战，增强内生动力，构建稳定的发展空间。（完）
-
-標籤：欧亚经济联盟、世界经济、俄罗斯、'欧亚经济联盟、俄罗斯'
-
-
----
-### 从寻于豪气到西南部土地与人民的英雄赞歌
-
-*2026-12-22 10:50｜更新：2026-12-22 13:33｜Nhan Dan Online*
-
-1945年9月23日法国殖民者再次开枪侵略我国后，响应胡伯伯发出的全国抗战号召，秉持抗击外国侵略者的爱国精神，西南部地区军民组织了多场战斗，给敌军造成重大损失。其中，最具代表性的是芹苴寻于（Tầm Vu）大捷。1946年至1948年间接连进行的四次伏击战，不仅使法军的扫荡和补给图谋破产，还标志着革命武装力量的跨越式成长和人民团结的力量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q%2Fhatien.jpg.webp&q=75"></div>
-
-1945年底，法军从丐冷战线出发占领丐则，企图打通通往隆美、渭清、迪石和上乌明北部地区的道路。芹苴、迪石的主力部队与新富盛乡游击队坚守阵地，在这条交通要道上不断阻击敌军。掌握敌方运兵运粮机动车队的行动规律后，我军决定在寻于桥头设伏。
-
-据芹苴省党部历史记载，1946年1月20日上午，一支近一个排的突击队分成三个班提前埋伏。
-
-当由一辆小轿车领头，后面跟着两辆满载士兵的护卫卡车进入火力射程时,各班突然同时开火。法军士兵惊慌跳车，向道路两侧疯狂扫射。面对敌方火力，我军迅速沿河岸安全撤离。寻于第一战毙伤敌军10余人，其中包括法国远征军西部司令德赛尔（Dessert）上校，他是法军在印度支那战场的五名高级军官之一。
-
-10多个月后，1946年11月12日，在同一条道路上，第68连与城市工作队、冲锋公安队和奉协游击排在吴鸿佳同志的指挥下，再次对法军车队予以沉重打击。仅约15分钟的交战中，我军摧毁敌车3辆，歼灭法军60人，缴获各类枪支60支以及大量军需物资。寻于第二战的胜利吸引了大批民兵和游击队员申请加入第68连，为战线增添了生力军。
-
-约半年后，1947年5月3日，由西南部区区长黄潘户指挥的区属部队和芹苴武装力量（吴鸿佳同志指挥芹苴武装力量）在寻于第三战中取得新的进展。凭借区兵工厂自制的地雷、手榴弹，结合缴获的武器，并增配一个装备重机枪和迫击炮的火力支援排，我军在距寻于桥500米、朝着沥瑰（Rạch Gòi）方向设伏，截击从芹苴出发为京穷（Kinh Cùng）哨所运送补给的敌车队。此战我军摧毁敌军车8辆中的6辆，毙伤法军近200人，缴获重机枪8挺和大量枪支弹药，我方仅6名战士负伤。
-
-近一年后，1948年4月19日，由区长陈文饶和参谋长武光英指挥的寻于第四战，无论在规模还是作战艺术上都达到了巅峰。此时，芹苴武装力量已发展为第122团。此战集中了主力部队、地方部队、武装公安特动队三种部队以及民兵游击队和前线民工的协同力量。
-
-此战经过一个多月的周密准备，以佯攻、诱敌、迷惑敌人的战术给人留下深刻印象。1948年4月18日下午，部队秘密进入埋伏阵地。4月19日15时，敌车队从沥瑰方向开往芹苴，进入伏击圈，我军同时开火。此战歼敌100余人（其中有一名上尉），俘敌80人，摧毁敌机动车14辆中的12辆，缴获枪支200余支，并首次缴获一门105毫米重炮。当地群众牵来一对水牛帮助拖炮，并用船只将其安全运回根据地。
-
-寻于第四战的胜利是西南部战场与1947年秋冬战役主战场的紧密配合的结果，削弱和牵制了敌军力量，使其无法支援主战场；彰显了指挥艺术的成熟和抗击外国侵略战争中“依靠人民”的力量。寻于大捷的豪迈气势鼓舞、激励了西南部地区军民，形成强大的感召力，推动他们奋起抗敌救国。
-
-寻于第四战的胜利是西南部战场与1947年秋冬战役主战场的紧密配合，削弱和牵制了敌军力量，使其无法支援主战场；彰显了指挥艺术的成熟和抗击外国侵略战争中“依靠人民”的力量。
-
-在迪石—河仙水乡（今坚江省及周边地区），这一精神迅速融入全国的共同脉搏，将沼泽地和河渠变成战斗堡垒和坚强后方。
-
-据省委宣教部编纂、2015年出版的《坚江抗法斗争（1930—1954）》一书，响应这一号召，迪石、河仙地区军民投入战斗，主动态势日益明显。从1946年底到1947年，锄奸、破伪政权、发展救国团体的运动广泛开展，瘫痪了敌人的许多基层机构，扩大了农村的自主地区。
-
-卫国团、“黄守部队”“陈胜部队”“陈骑部队”等地方武装力量与民兵游击队接连立功：在翁虎角伏击敌车队，在白旗击沉装甲船，拔除隆梁哨所，破坏群桥，阻断敌人水陆交通。到1947年底，迪石和河仙的许多村社已摆脱殖民者的“平定”统治。
-
-在河网密布的地区，我军民筑坝拦河、挖沟破路，成为抗战运动中富有力量的创举。从安边县的第四、第六、第七堤坝，洪民县的扎冰堤坝、塘莫堤坝，到永济河、迪石—河仙运河上的各堤坝，群众既拦截敌船，又巧妙地开挖便道、用树木筑坝以保护水流和农田。1948年8月4日在迪石—朔隋线上的伏击战、1948年12月对忠师密探网络的打击等多场大胆的战斗，沉重打击了敌人的平定和侦察图谋。
-
-在军事斗争的同时，解放区也是建设新生活的地方。抗战政权逐步实行减租，向农民临时分配土地，动员献田，开办平民学务班扫除文盲，关心医疗卫生和文化生活。在后方，“养军米缸”、战士母亲会，以及碾米、缝衣、照料伤病员的一个个夜晚，深刻铭刻了鱼水般的军民情谊。
-
-1949年至1951年间，当地党部和军民面临重重考验：敌人疯狂镇压，农业歉收，有时出现饥荒，机械执行经济封锁方针导致粮食积压，给群众带来不便。然而，正是在艰难困苦中，坚持依靠人民、纠正错误、团结一致的精神使运动重新振作起来。经济政策更加贴近实际，集体生产和商品流通得到疏通等。
-
-据安江省委宣教部副部长李玉定介绍，根据原坚江省党部历史资料，进入1953—1954年冬春，与“煊赫五洲，震动地球”的奠边府大捷相呼应，迪石—河仙、安边地区军民同时发起进攻，将作战与敌运工作紧密结合。从1954年2月初攻打第三市镇，到1954年3月6日的浮门大捷，再到1954年4月底完全解放安边县，解放区不断扩大。到1954年7月初，原来两个省的大部分地区已获得解放。此后，《日内瓦协议》于1954年7月21日签署，为艰苦卓绝而光荣的抗法战争画上句号。
-
-从当年的全国抗战号召到威震四方的寻于大捷，西南部地区军民所形成的感召力和豪迈气势表明：党心与民心相融合时，人民战争的力量能够战胜一切历史风暴，走向全面胜利。（完）
-
-標籤：寻于、西南部、全国抗战、法国殖民者、'寻于、法国殖民者'
-
-
----
-### 1946年底身处两极格局漩涡中的越南
-
-*2026-12-18 23:59｜Nhan Dan Online*
-
-从1946年底世界地缘政治的视角重新审视越南共产党和胡志明主席发动全国抗战的决定，更能深刻认识到，面对第二次世界大战后国际秩序的剧烈变动，越南革命展现出了坚定的独立自主精神和敏锐的战略思维。
-
-1946年底，世界大战结束后，国际政治格局发生深刻变化。苏联、美国和英国三大国在雅尔塔会议（1945年2月）和波茨坦会议（1945年7月）上达成的协议，勾勒出以划分势力范围为基础的世界新秩序。然而，到了1946年下半年，反法西斯同盟迅速瓦解，取而代之的是苏联和美国两大超级大国之间的对抗加剧。
-
-在欧洲，1946年3月5日，英国前首相温斯顿·丘吉尔在美国富尔顿发表“铁幕演说”，此后东西方分裂的态势日益明显。在当时的全球地缘政治棋局中，各大国的首要任务是战后经济重建和巩固在欧洲的势力范围。东南亚地区，特别是印度支那，当时尚未成为大国地缘政治博弈的焦点，由此形成了某种“权力真空”，为旧殖民主义势力谋求卷土重来提供了可乘之机。
-
-大国的地缘政治考量及其对法国殖民主义势力的妥协
-
-1946年底，西方大国态度的转变，使越南民主共和国捍卫国家独立的斗争面临极为不利的局面。
-
-摆脱德国法西斯的占领后，法国经济遭受重创，政局持续动荡，仅1946年就更换了四任总理。对于巴黎当局而言，重新夺回原有的殖民地体系，尤其是资源丰富的印度支那，被视为恢复经济和重振国际大国地位的关键。在法国国内，殖民主义主战派日益占据上风，直接破坏了枫丹白露会议（1946年7月至9月）后的和平谈判努力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl%2F1812kahngchien2.jpg.avif&q=75"></div>
-
-1946年7月6日，在法国举行的枫丹白露会议开幕式全景。（图片来源：越南国家档案中心）
-
-美国尽管曾在《大西洋宪章》中宣称支持各民族的自决权，但到1946年底，面对欧洲和亚洲共产主义运动的不断壮大，美国总统哈里·杜鲁门领导的政府开始调整战略。华盛顿需要一个稳定的法国，以此制衡苏联、遏制苏联在西欧影响力的扩大，因此，美国逐步向法国作出让步，并通过欧洲重建贷款等方式，为法国重新侵占印度支那提供所需的资金和武器支持。
-
-与此同时，英国和中华民国政府的妥协使越南进一步陷入不利境地。此前，进入北纬16度线以南地区解除日军武装的2万名英军，为法国军队于1945年9月23日发动武装进攻、重新侵占越南南方打开了道路。在越南北部，根据1946年2月28日在重庆签署的《中法协定》，蒋介石政府同意将约20万军队撤回国内，以集中兵力投入与中国共产党的内战，并正式将接替其在越南北部解除日军武装的权力移交给法国远征军。
-
-在这一风云变幻的国际背景下，新生的越南民主共和国在外交上陷入孤立境地。截至1946年底，世界上尚无任何国家同越南正式建立外交关系。
-
-作为世界社会主义阵营的重要力量，苏联正集中力量克服卫国战争造成的严重后果。同时在欧洲承受来自西方的巨大压力，因此尚无法将其影响力直接延伸至印度支那。在亚洲，尽管印度、印度尼西亚和缅甸等国的民族解放运动日益高涨，但这些国家仍在为争取自身独立而艰苦奋斗，尚无足够的资源相互支持。
-
-法国殖民主义者充分利用越南在外交上被孤立的处境，并依据1946年3月6日签署的《初步协定》，向越南北部派遣1.5万名正规军，随后不断增兵至数万人，并逐步控制各战略要地。尽管越南通过1946年9月14日签署的《临时协定》充分表达了维护和平的诚意，法国殖民主义者却公然背信弃约：于1946年11月攻占海防和谅山，12月17日在河内行奔街—安宁街制造血腥惨案，并于12月18日发出最后通牒，要求解散自卫武装力量，企图夺取首都控制权。
-
-在深刻研判世界局势和敌人阴谋的基础上，1946年12月12日，党中央常委会发布《全民抗战》指示，深刻揭示法国殖民主义者的反动本质，确立全民抗战、全面抗战、持久抗战和自力更生的抗战方针。该文件还明确指出，在遭受围困的形势下，应坚持的对外方针是紧密团结全国人民，同柬埔寨、老挝团结一致，同世界各爱好和平的民族友好相处，并联合法国人民共同反对法国殖民主义反动势力。
-
-自力更生、自强不息的精神及其在国际舞台上的反响
-
-从1946年底极为严峻的国际形势来看，越共中央和胡志明主席发动全国抗战的决定，体现了超越时代的战略眼光和坚定的政治定力。当法国殖民主义者彻底关闭了通往和平的大门，越南已无法寄希望于外部干预之时，越南选择了依靠全民族大团结的力量、自主决定自身命运的道路。1946年12月19日晚，胡志明主席发表《全国抗战号召书》，道出了不朽的真理：“我们希望和平，就必须作出让步。但是，我们越是让步，法国殖民主义者就越是得寸进尺，因为他们决心再次侵占我们的国家！不！我们宁可牺牲一切，也决不肯亡国，决不肯做奴隶。”
-
-1946年12月19日20时03分，河内打响了抗战的第一枪。此后，越南军民为保卫首都进行了长达60个昼夜的顽强战斗，初步粉碎了法国殖民主义者“速战速决”的战略，同时在当时的国际媒体和舆论界引起了强烈反响。早在1946年底，法国《人道报》（L'Humanité）等进步报刊以及美联社（AP）、《纽约时报》等西方媒体，就不得不接连报道越南军民面对一支装备先进武器的职业远征军所展现出的超乎想象的激烈抵抗。正是这一顽强战斗的实践，迫使世界认识到，越南是一个不可征服的独立实体，从而逐步打破被围困和孤立的局面，进而于1950年初获得中国、苏联及各人民民主国家的正式外交承认。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE%2F1812khangchien3.jpg.avif&q=75"></div>
-
-法国及其他西方国家报刊对1946年底越南军民战斗情况的报道。（资料图片）
-
-八十年后的今天，回望历史，1946年底国际形势所带来的历史启示至今仍具有深刻的现实意义。当今世界正经历大国间激烈的战略竞争和难以预料的地缘政治变动，越南坚定奉行独立、自主、和平、友好、合作与发展的对外路线，推动国际关系多边化、多样化。
-
-1946年冬天的历史证明了一个永恒不变的真理：唯有强大的内生力量和坚定的独立自主精神，才能使国家在时代的各种风浪中屹立不倒，将国际形势带来的挑战转化为奋发向上的动力，从早从远牢牢捍卫祖国。（完）
-
-標籤：越南、世界地缘政治、第二次世界大战、'越南、第二次世界大战'
+標籤：美国、非法移民、美国国土安全部、'美国、美国国土安全部'

@@ -52,7 +52,7 @@ After more than 40 years of knitting and sewing for generations of South Austral
 
 *2026-12-27 06:13｜Madigan Landry*
 
-New AI cameras along Mitchell Freeway capture more than 2,600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.
+New AI cameras along Mitchell Freeway have captured more than 2,600 motorists flouting road rules during the first two weeks of December.
 
 標籤：AI、Road Accidents and Incidents、Police
 

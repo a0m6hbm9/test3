@@ -150,6 +150,72 @@
 
 
 ---
+### 明料最低8℃ 氣溫回升元旦再迎冷空氣
+
+*2026-12-27 17:28｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/80130ca8584ad237e2cb2625df516187.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 黃色低溫及火災風險提示生效。氣象局表示，受強烈冬季季風影響，預料明日 (28日)天氣持續寒冷乾燥，明日最低溫 8℃，呼籲市民注意保暖及小心防火。
+
+氣象局預料，隨後數日季風將緩和，氣溫逐步回升，但早晚仍然清涼，雲量增多及有微雨；展望另一股冬季季風會於週五元旦抵達華南，氣溫將再度下降，北風增強，週末至下週初天氣寒冷。(李芬艷 黃翠婷)
+
+
+---
+### 清花高速今正式通車
+
+*2026-12-27 17:27｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6fd690b931d9083ff4fa35693d51230e.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 連接清遠清新至廣州花都的高速公路今日 (27日)正式通車，來往兩地的車程可縮短約 20分鐘。
+
+清花高速公路全長近 54公里，設計時速 120公里。項目串聯廣州與清遠兩市三區七鎮一街，以及 6個工業園區，全線設 9個高速出入口，並同步開通美林服務區及黃龍停車區；當中的清花大橋是目前內地建成規模最大的四塔斜拉橋，作為粵港澳大灣區北部高速公路網的關鍵組成部分。
+
+中新社報道，清花高速能進一步緩解許廣高速的交通壓力，強化大灣區對清遠的輻射帶動作用，促進沿線產業及文旅發展。 (李惠珊 林智文)
+
+
+---
+### 至下午5時11.6萬人次旅客訪澳
+
+*2026-12-27 17:20｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c51ad914ef8321bf694cc109d82afa71.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d4f990706dd1171540e7993086fe81e8.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 聖誕假期尾聲，治安警公布今日( 27日)截至下午 5時，本澳各口岸共有 43萬多人次出入境，其中入境佔 24.9萬人次。
+
+截至下午 5時，有 11.6萬多人次旅客入境，主要經關閘及港珠澳大橋口岸；出境旅客有 7.4萬多人次。(譚偉浩 黃翠婷)
+
+
+---
+### 北美冰球：颶風 8-2 企鵝
+
+*2026-12-27 16:21｜澳廣視 TDM（澳門廣播電視）*
+
+北美冰球聯賽，卡羅萊納颶風主場8比2反勝匹茲堡企鵝，排東岸大都會分區首位。
+
+颶風主場迎戰企鵝，雖然開賽後先失守，來到第二節更一度賽至2平，但羅賓遜在門前混亂中得手後以3比2領先，形成分水嶺。颶風是目前聯賽中戰績最佳的球隊，攻守兼備，最後一節更大爆發，史丹高雲接應夏爾的助攻，近門一射，擴大優勢至4比2。這是夏爾職業生涯第1017場賽事，達成500次助攻里程碑。僅僅相隔約20秒，馬丁諾基把握到對手失誤，將冰球送入網，改寫比數至5比2。稍後查維斯和高斯迪斯比爾接連得手，颶風領先至7比2，令勝負失去懸念。完場前約1分鐘，夏爾又交出助攻，由比歷克錦上添花。結果颶風大勝8比2。排東岸大都會分區首位，兩連敗的企鵝在同區包尾。
+
+
+---
+### 雅培宣布召回部分治療用營養品
+
+*2026-12-27 16:03｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/272e77fc1dc3449ab34941c49f500cde.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 美國食品和藥物管理局發布公告，雅培製藥有限公司上週三( 23日)宣布自願召回存在變質風險的 52批次治療用營養品。
+
+公告稱，這些產品為 8盎司液體裝，主要銷售給醫院、養老院和醫療中心等機構客戶，以及地處美國和部分加勒比島嶼的經銷商。今次召回不影響面向普通消費者零售的類似產品，嬰兒配方奶粉也不受影響。
+
+公告表示，機構、經銷商和患者應立即停止使用問題批次的產品，並予以銷毀，食用變質產品可能導致短暫的腸胃症狀。
+
+雅培 2022年 2月曾因產品安全問題召回數款配方奶粉，關閉設在美國密歇根州的工廠。(黃彩嬋 李芬艷)
+
+
+---
 ### 巴西南部老人院聖誕夜火災至少14死
 
 *2026-12-27 15:54｜澳廣視 TDM（澳門廣播電視）*
@@ -234,13 +300,13 @@
 
 *2026-12-27 15:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f2c5dd77eb1f56f457f84325a101bfb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f2c5dd77eb1f56f457f84325a101bfb.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea161cd40c2d848b56172885eb4a7dc3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ea161cd40c2d848b56172885eb4a7dc3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6925e1f654a5e6f82d077bf1d6be36ca.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6925e1f654a5e6f82d077bf1d6be36ca.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe882753be6e9606157ed0d5e0ee7b8bc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e882753be6e9606157ed0d5e0ee7b8bc.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 個人資料保護局出台大廈外牆安裝錄像系統指引，規範申請要求、鏡頭設置、私隱保障及資料安全管理。
 
@@ -470,7 +536,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 12:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7597fce9733b40aa266429e5aad7d534.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7597fce9733b40aa266429e5aad7d534.jpg&q=75"></div>
 
 (澳門電台消息) 美國正評估是否對古巴採取軍事行動。古巴國家主席迪亞斯卡內爾表示，非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直就情況做準備，強調古巴不會投降。
 
@@ -484,13 +550,13 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 12:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/10b0376215b87cb5a3f26b2991fc426c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10b0376215b87cb5a3f26b2991fc426c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a9255ed4e95a526b50ad37a7f9418b5c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9255ed4e95a526b50ad37a7f9418b5c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e35228326aaf9badf1107ed0eb8b73ea.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe35228326aaf9badf1107ed0eb8b73ea.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ba070e83bb1c2ab0bf472f6ed2102fd3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fba070e83bb1c2ab0bf472f6ed2102fd3.jpg&q=75"></div>
 
 (澳門電台消息) 學者同盟舉辦首屆社科研究徵文評選活動，圍繞完善“一國兩制”制度體系、保持澳門長期繁榮穩定的問題與對策等 4個主題，共 28份作品獲獎，獲獎作品將結集出版，亦會分送政府相關部門等。
 
@@ -508,21 +574,21 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 11:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb2011d24c6659fc7fe882a0cbcf700a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb2011d24c6659fc7fe882a0cbcf700a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/845c66e3eb01c2531c04e430a9df8548.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F845c66e3eb01c2531c04e430a9df8548.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1d6b2612c96ef90137b2712a56812c7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1d6b2612c96ef90137b2712a56812c7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/173bf982b36c2553a4e3fa0e964cfd0e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F173bf982b36c2553a4e3fa0e964cfd0e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85c1db4a2c4b064a8904bff862c51de3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85c1db4a2c4b064a8904bff862c51de3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1829f0f8c0a6e0b05c325381af817de.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1829f0f8c0a6e0b05c325381af817de.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c012960eb027265be607f66213c45dbe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc012960eb027265be607f66213c45dbe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/33b368ddff3fedac54f4e244deb56bb8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F33b368ddff3fedac54f4e244deb56bb8.jpg&q=75"></div>
 
 (澳門電台消息) 聖誕節連週末假期最後一天，大三巴一帶早上有不少旅客打卡購物。
 
@@ -540,7 +606,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 11:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/70b861a875e4d2fe1d54c63222f37a8d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70b861a875e4d2fe1d54c63222f37a8d.jpg&q=75"></div>
 
 (澳門電台消息) 聖誕假期尾聲，治安警公布今日( 27日)截至上午 11時，本澳各口岸有 16.5萬多人次出入境，其中入境佔 10.3萬。
 
@@ -614,7 +680,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 09:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffbbfc910be3a9419f3435b4335c24a58.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fbbfc910be3a9419f3435b4335c24a58.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國佛羅里達州聖彼德堡發生倫常命案，有男子在住所持刀施襲，造成 4人死亡，包括 3名兒童，另有 2名兒童重傷。疑犯事後自殘，現時情況危殆。
 
@@ -628,9 +694,9 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 08:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9b62ece59c9e4cc1f2d19a2eefc8d6a4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9b62ece59c9e4cc1f2d19a2eefc8d6a4.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1661632382b70d9593825f1e07c965bf.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1661632382b70d9593825f1e07c965bf.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 加沙再遭以色列空襲，至今造成 10人死亡。以軍稱，行動中擊斃巴勒斯坦武裝組織哈馬斯在約旦河西岸總部的負責人奧韋維。
 
@@ -644,7 +710,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 07:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9591fb920bdd19fd748c4c63c9c6d942.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9591fb920bdd19fd748c4c63c9c6d942.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 波蘭防長卡梅什表示，1架疑似俄羅斯無人機越境，在波蘭東南部墜毀。
 
@@ -658,7 +724,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 07:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb36c5ff5426e26c7164167bcd7c3abdd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b36c5ff5426e26c7164167bcd7c3abdd.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 以色列空襲黎巴嫩首都貝魯特南部山區，打擊真主黨二號人物、總參謀長伊薩的藏身之所，軍方稱，行動旨在消除直接威脅，相信伊薩已被擊斃。真主黨未有回應。
 
@@ -672,7 +738,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 06:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c74dad3ae438e65473300e05a8bf018.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c74dad3ae438e65473300e05a8bf018.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 尼日利亞再出現人踩人事故，至今 20人死亡。
 
@@ -761,73 +827,3 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 有本地及內地藝術團體合辦竹木雕詩書畫聯展，期望進一步深化兩地藝術界的聯繫。
 
 展覽以“匠心傳承”為主題，共展出80多幅作品，涵蓋竹木雕刻、書法及中國畫等多種風格，呈現本澳及新會兩地藝術工作者的創作成果。主辦單位表示，期望透過展覽進一步深化兩地藝術界的聯繫，促進互學互鑒，未來將繼續團結粵港澳大灣區文化界，共同推動中華優秀傳統文化的傳承與發展。
-
-
----
-### 俄烏聖誕停火結束後 基輔多地遭襲多人死傷
-
-*2026-12-26 23:21｜澳廣視 TDM（澳門廣播電視）*
-
-俄羅斯在聖誕停火結束後恢復打擊烏克蘭，包括首都基輔等地受襲，當地傳媒報道，襲擊造成境內至少四人死亡逾二十人受傷。
-
-俄羅斯和烏克蘭為期四十八小時的聖誕節停火結束後，烏克蘭多地當地周六隨即遭俄軍空襲，首都基輔有住宅大樓受波及，大樓頂部和窗戶受損，襲擊造成多人死傷及導致當地部分地區停水，數千戶斷電。當地傳媒報道引述烏克蘭一間私人能源公司稱，俄方目標是能源基礎設施，公司正努力恢復受影響住戶的電力供應。
-
-東南部工業重鎮扎波羅熱也有住宅受襲起火冒出濃煙，消防到場撲救。烏軍表示，當地周五晚十一時零一分、即停火結束後至周六早上，俄軍向烏克蘭發射多枚彈道導彈和七十多架無人機，境內十處地點遇襲，烏軍就擊落五十多架無人機。俄羅斯國防部表示，打擊基輔一座為烏方軍工企業供電的發電廠及一艘載有烏方軍用物資的貨船。
-
-這次聖誕停火期間，俄烏雙方亦指責對方多次違反停火協議，烏克蘭指，扎波羅熱和赫爾松等地停火期間都受俄軍襲擊，造成平民傷亡。俄方則表示，記錄到烏方逾五千次違反停火規定的行為。
-
-今次俄烏達成的節日停火分三階段，其後兩輪分別安排在元旦和明年一月東正教聖誕節期間。烏克蘭總統澤連斯基早前在聖誕當日到基輔探訪兒童時，指自己的聖誕願望是實現和平，呼籲俄方停火後不要恢復攻擊。
-
-
----
-### 韓國宣布啟動核潛艇建造程序
-
-*2026-12-26 23:19｜澳廣視 TDM（澳門廣播電視）*
-
-韓國宣布啟動核潛艇建造程序，並將與美國協商進口核燃料所需的濃縮鈾。
-
-韓國總統李在明在社交平台宣布，已展開核動力潛艇的建造流程。政府正積極落實相關財政預算，並啟動具體的潛艇設計工作。李在明強調，韓國已具備足夠的本土技術，能獨立完成核動力潛艇的研發與建造。
-
-至於核燃料供應方面，隨著美韓元首早前達成共識，華府已同意韓方將核材料應用於潛艇建設，韓國現正與美方就進口核燃料所需的濃縮鈾進行磋商。李在明又承諾，將帶領國家開創強大自主的國防時代。
-
-韓國今年五月提出有關計劃，目標是自行研製和生產核動力常規攻擊潛艇，將力爭到2030年代中期實現第一艘核潛艇下水，並在2030年代後半期投入部署。
-
-
----
-### 印控克什米爾雨雪成災7死4傷
-
-*2026-12-26 23:18｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3d799a744053328c8b22f30ff2e1d38b.jpg&q=75"></div>
-
-(澳門電台消息) 印度控制克什米爾地區持續強降雨及降雪，引發雪崩和山體落石，至今 7人死亡、4人受傷，另有 1名女童失蹤。
-
-印度傳媒報道，雪崩發生在北部 1條村莊，多棟房屋受損，救援人員尋獲 3具遇難者遺體，並正搜救失蹤的 7歲女童；亦有的士在行經蘭本地區公路時被滾落的巨石擊中，造成 4人死亡及 4人受傷。
-
-報道又稱，受持續降雪影響，斯利那加機場今日 (26日)所有航班停飛；氣象部門預計，雨雪天氣仍會持續數日。 (李惠珊 林智文)
-
-
----
-### 女網邀請賽：莎巴蘭卡反勝拉芭堅娜晉決賽
-
-*2026-12-26 23:16｜澳廣視 TDM（澳門廣播電視）*
-
-在韓國舉行國際女子網球邀請賽，白俄羅斯的莎巴蘭卡盤數2比1反勝哈薩克的拉芭堅娜，率先晉身決賽。
-
-“一姐”拉芭堅娜首圈輪空，次圈亮相與世界第三位的白俄羅斯球手莎巴蘭卡爭決賽席位，兩人首盤便展開激戰，打了43分鐘，四度打至刁時，包括第五局，莎巴蘭卡強而有力的發球，拉芭堅娜還可以回一板落點刁鑽的斜線，率先完成破發。莎巴蘭卡上一場直落兩盤淘汰大坂娜奧米，之後不甘示弱，來回多板，在底線逼至對方回球出界，以一個不失分局將局數追至4平。雙方再度陷入苦戰，至到第十一局，莎巴蘭卡主動搶攻，但出現失誤，打落網。拉芭堅娜再度破發，接著關鍵的一局，亦順利保發，贏7比5。不過這位領先一盤的哈薩克球手其後表現有所下滑，未能拆解莎巴蘭卡的強攻，這盤第二局便失發球局，莎巴蘭卡以6比3扳平大分，將比賽拖入決勝盤，繼續佔據上風。這次上前意想不到的回球，亦令對手招架不住，莎巴蘭卡力保發球局，取得賽點，板板力度十足，跟進上到網前反手抽一板，取得最後一分，贏6比4。最終莎巴蘭卡盤數2比1反勝拉芭堅娜，率先取得決賽席位，將會對排世界第二位的安達莉娃。
-
-這名俄羅斯球手在四強迎戰前一姐波蘭的絲維特克，拉鋸之下在第十局再破發，先贏6比4。雖然安達莉娃第二盤一度落後局數0比3，但並未因此亂了陣腳，一口氣連贏六局，以6比3反勝。結果安達莉娃用了近一個半小時，直落兩盤淘汰絲維特克晉級。
-
-
----
-### 乙組七人足球：千葉9碼2比0險勝濠星奪冠
-
-*2026-12-26 23:15｜澳廣視 TDM（澳門廣播電視）*
-
-乙組七人足球錦標賽煞科，千葉法定時間0比0賽和濠星，最終憑藉互射九碼2比0險勝，贏得冠軍。
-
-這場決賽在拆禮物日上演，千葉和濠星都渴望這份冠軍大禮，開賽後互有攻守，半場過後維持0比0。乙組冠、亞、季軍均獲升班資格，千葉和濠星已經確定來季可征戰甲組。雙方都有不少具威脅攻勢，但欠缺把握力。千葉尾段加強進攻，馬丁禁區邊一射，踢中對方防守球員，皮球高出。稍後祖利亞獨自闖入禁區，但犯手球在先，在球證示意後入球都只是無效球。雙方法定時間都沒有進帳，需要互射九碼分勝負。千葉兩輪順利將皮球送入網，濠星則全部射失，最終千葉憑藉互射九碼2比0險勝濠星，贏得冠軍。
-
-千葉副隊長蔡永豪：“我們有時進攻的情況下，一失主導權的情況下，我們被一個反擊就容易失，他們的防守令我們進攻方面有些困難。大家都感到滿意，大家都出了百分之百的力，所以就算第二或者第一都好，我們都算是合格的。”
-
-季軍戰方面，慈青和猛虎同樣開賽後陷入僵局，半場互無紀錄。至到換邊後，慈青憑藉吳宇軒大演帽子戲法，結果以3比0擊敗猛虎，獲得季軍，來季同樣升上甲組。

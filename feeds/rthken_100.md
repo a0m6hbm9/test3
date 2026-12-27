@@ -1,3 +1,15 @@
+### 'IP key to cultural, creative and tourism development'
+
+*2026-12-27 16:36*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882990_1_20261227163635.jpg?w=800&ssl=1&quality=75"></div>
+
+Rosanna Law (centre) says IP is crucial for cultural, creative and tourism development. Photo: RTHK
+
+Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the government will keep working with various stakeholders to offer tourists experiences that they can't find anywhere else. She made the remarks at the launch ceremony for a large-scale balloon parade at the Kai Tak Sports Park, noting that the event marked its largest-scale ever by featuring 17 giant balloons and 20 world-renowned and local IP characters this time. “IP has taken the world by storm, bringing us a lot of joy and serving as an important driving force for cultural, creative and tourism development,” the minister said. “The government will continue to join hands with the industry to support the hosting of more major events with Hong Kong-characteristics, so as to encourage tourists to come here to enjoy unique IP offerings only in Hong Kong.” With the wave of events held in December, including the largest-ever New Year’s Eve fireworks display that will see more than 50,000 fireworks across Victoria Harbour, Law said she is confident visitor arrivals will surpass 55 million for the whole year.
+
+
+---
 ### Hasina 'faces immediate arrest upon return'
 
 *2026-12-27 15:51*
@@ -52,7 +64,7 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 
 Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882974_1_20261227113202.jpg?w=800&ssl=1&quality=75"></div>
 
 The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
@@ -64,7 +76,7 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 
 *2026-12-27 10:56*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882972_1_20261227105630.jpg?w=800&ssl=1&quality=75"></div>
 
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
@@ -76,7 +88,7 @@ Cuban President Miguel Diaz-Canel declared on Saturday that his country would no
 
 *2026-12-27 10:31*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882969_1_20261227103108.jpg?w=800&ssl=1&quality=75"></div>
 
 Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
 
@@ -1213,15 +1225,3 @@ The Controller of the Centre for Health Protection Edwin Tsui on Wednesday calle
 *2026-12-23 12:25*
 
 The government has proposed amending the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. The bill will be tabled for first reading in the Legislative Council on January 6, and an 18-month administrative adaptation period will be set after the new law takes effect. Once the amendment is passed, shops operating claw machines will need to apply for a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the proposal, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "The main reason we're regulating this is to reduce the 'betting small to win big' element and lower the risk of people becoming addicted," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. Shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers, Li said. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.
-
-
----
-### Unregistered weight-loss injections seized in Tuen Mun
-
-*2026-12-23 12:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
-
-The Department of Health warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
-
-Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday. The haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines. Officers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate. Tirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea. Oral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes. Topical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site. Under the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons. The inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires. Products containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription. The Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number. The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.

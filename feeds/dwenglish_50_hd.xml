@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-27T06:17:00+00:00</updated>
+  <updated>2026-12-27T09:12:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf</id>
+    <title>Four killed in helicopter crash in Nepal</title>
+    <updated>2026-12-27T09:12:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.
+</p>]]></content>
+    <link href="https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.</summary>
+    <category term="News"/>
+    <published>2026-12-27T09:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf</id>
+    <title>Israel: Pro-Netanyahu protesters clash with police in Tel Aviv</title>
+    <updated>2026-12-27T08:44:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.
+</p>]]></content>
+    <link href="https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.</summary>
+    <category term="World"/>
+    <published>2026-12-27T08:44:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf</id>
     <title>Israel kills Hezbollah chief of staff in strike south of Beirut</title>
@@ -207,28 +229,6 @@
     <summary>Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.</summary>
     <category term="News"/>
     <published>2026-12-26T09:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf</id>
-    <title>Fire at retirement home in Brazil leaves several dead</title>
-    <updated>2026-12-26T08:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.
-</p>]]></content>
-    <link href="https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf"/>
-    <summary>At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.</summary>
-    <category term="News"/>
-    <published>2026-12-26T08:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf</id>
-    <title>Iran: Victims without justice one year after protests</title>
-    <updated>2026-12-26T07:40:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
-</p>]]></content>
-    <link href="https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.</summary>
-    <category term="World"/>
-    <published>2026-12-26T07:40:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf</id>

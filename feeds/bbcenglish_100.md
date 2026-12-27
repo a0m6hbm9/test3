@@ -14,15 +14,15 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 
 ---
-### Scores injured as Pro-Netanyahu protesters clash with Israeli police
+### Scores injured as pro-Netanyahu protesters clash with Israeli police
 
-*2026-12-27 07:45*
+*2026-12-27 09:13*
 
 Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
 
 
 ---
-### Demonstrators clash with police at Tel Aviv Protest
+### Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv
 
 *2026-12-27 07:58*
 
@@ -30,9 +30,57 @@ Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue unt
 
 
 ---
+### Man charged with murdering woman on Christmas Day
+
+*2026-12-27 09:20*
+
+The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
+
+
+---
+### Rare The Hobbit book found in charity shop sells for £5,200
+
+*2026-12-27 07:25*
+
+The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
+
+
+---
+### Beau Greaves: How the 22-year-old darts player has seen her stock rise
+
+*2026-12-27 06:23*
+
+Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+
+
+---
+### Korean food is having a global moment but is struggling at home
+
+*2026-12-26 23:05*
+
+The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+
+
+---
+### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
+
+*2026-12-26 23:51*
+
+How much attention did you pay to what happened in the world over the past seven days?
+
+
+---
+### Deluxe albums are keeping us hooked - for better or worse
+
+*2026-12-27 07:36*
+
+Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+
+
+---
 ### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
 
-*2026-12-27 02:07*
+*2026-12-27 08:33*
 
 UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
 
@@ -46,35 +94,11 @@ People started pushing at the entrance of the venue, resulting in some falling a
 
 
 ---
-### Rare The Hobbit book found in Oxfam sells for £5,200
+### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
 
-*2026-12-27 07:25*
+*2026-12-26 19:03*
 
-The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
-
-
----
-### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
-
-*2026-12-26 23:51*
-
-How much attention did you pay to what happened in the world over the past seven days?
-
-
----
-### Korean food is having a global moment - but is struggling at home
-
-*2026-12-26 23:05*
-
-The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
-
-
----
-### Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes
-
-*2026-12-27 00:03*
-
-How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
+The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
 
 
 ---
@@ -86,19 +110,11 @@ The landslide in the Mandeh area caused power outages and damage to roads and ve
 
 
 ---
-### Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
+### The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'
 
-*2026-12-26 13:05*
+*2026-12-27 07:13*
 
-His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
-
-
----
-### Police investigating double murderer Simon Levy over new sexual assault reports
-
-*2026-12-26 13:35*
-
-Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+A first look at what is dominating Sunday's front page headlines.
 
 
 ---
@@ -110,35 +126,11 @@ The Scottish Fire and Rescue Service responded to an alert at the BAE Systems ya
 
 
 ---
-### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
-
-*2026-12-26 19:03*
-
-The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
-
-
----
-### The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'
-
-*2026-12-27 07:13*
-
-A first look at what is dominating Sunday's front page headlines.
-
-
----
 ### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
 
 *2026-12-26 16:34*
 
 The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
-
-
----
-### Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return
-
-*2026-12-26 16:14*
-
-Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.
 
 
 ---
@@ -219,14 +211,6 @@ Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may n
 *2026-12-27 06:16*
 
 RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.
-
-
----
-### 'She's world class' - Greaves' stock continues to rise
-
-*2026-12-27 06:23*
-
-Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
 
 
 ---

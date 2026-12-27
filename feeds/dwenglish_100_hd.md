@@ -1,3 +1,23 @@
+### Four killed in helicopter crash in Nepal
+
+*2026-12-27 09:12*
+
+A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.
+
+標籤：News
+
+
+---
+### Israel: Pro-Netanyahu protesters clash with police in Tel Aviv
+
+*2026-12-27 08:44*
+
+Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.
+
+標籤：World
+
+
+---
 ### Israel kills Hezbollah chief of staff in strike south of Beirut
 
 *2026-12-27 06:17*
@@ -175,26 +195,6 @@ Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking 
 Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.
 
 標籤：News
-
-
----
-### Fire at retirement home in Brazil leaves several dead
-
-*2026-12-26 08:00*
-
-At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.
-
-標籤：News
-
-
----
-### Iran: Victims without justice one year after protests
-
-*2026-12-26 07:40*
-
-A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.
-
-標籤：World
 
 
 ---
