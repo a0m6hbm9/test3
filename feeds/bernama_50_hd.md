@@ -146,6 +146,36 @@ Rapid Kl跨年夜延长公交时间·部分巴士
 
 
 ---
+### 农业援助重才华与努力·末沙布：不看政治倾向
+
+*2026-12-26 11:30｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5bc40917eeeb08ad0b441c704183f36367da45a2cbd20&q=75"></div>
+
+（吉隆坡26日马新社讯）农业及粮食安全部长拿督斯里莫哈末沙布指出，政府在向企业家及农业从业者提供援助时，看重的是个人才华与努力，而非他们的政治理念或倾向。
+
+他说，政治格局不断变化，个人的政党立场也可能随之改变，但他们为推动国家经济发展所付出的努力，仍需继续获得支持。
+
+末沙布今日在面子书发布的视频中说：“他们现在可能是伊斯兰党党员，日后可能转投其他政党，也可能原本是巫统党员，后来转变（政党）。
+
+“因此，我个人更看重他们的才华和努力。我也指示所有官员采取这项方针，以发掘有才华的人，我们继续给予援助，让他们取得成功。”
+
+此外，末沙布深信，马来人及土著未来能在农业食品领域取得更辉煌的成就。
+
+他说，这一点可从一些企业家的经历得到印证，他们改用现代科技种植洋葱、黄梨及水稻后，收入比过去采用传统种植方式来得高。
+
+“我们不能靠抨击其他族群取得成功。其他族群已取得成功，就让他们继续努力，我们也要设法与他们竞争，而非贬责任何族群。
+
+“重要的是，我们必须继续努力，携手建设一个更繁荣、公平及安宁的马来西亚。若真主应允，穆斯林及马来人将不会掉队。”
+
+末沙布也谈及政府持续采取的应对措施，以处理外籍人士包括难民在我国逗留，可能给本地人民带来的社会滋扰及治安威胁。
+
+“其中一个例子是首相拿督斯里安华与缅甸总统（敏昂莱）会面，就是为了寻求解决方案，即使无法彻底解决这个问题，也能设法缓解，以便将缅甸难民遣返回国。”
+
+標籤：农业援助重才华与努力·末沙布：不看政治倾向、news malaysia
+
+
+---
 ### Mycc与政府部门联手打击围标集团·阿米占：采购官员已成第一道防线
 
 *2026-12-26 11:23｜BERNAMA*
@@ -238,17 +268,7 @@ Mycc与政府部门联手打击围标集团·阿
 ---
 ### 安华：严打舞弊与滥权·遏制公帑流失绝不妥协
 
-*2026-12-25 18:26*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-普通新闻
-
-25/12/2026 06:26 PM
+*2026-12-25 18:26｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc0014659d99c8767a227a4e5375f1a036b2e444996af6&q=75"></div>
 
@@ -270,63 +290,7 @@ Mycc与政府部门联手打击围标集团·阿
 
 安华指出，国家安全取决于能否专注经济发展、维护人民尤其是低收入群体的福祉，以及遏制资源流失。
 
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
-
-15h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d3c6f5ba19c6ecae17ac5bb67e77895c6836e860f1c6b-medium?w=1200&ssl=1&quality=75"></div>
-
-17h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2651923#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：安华：严打舞弊与滥权·遏制公帑流失绝不妥协、news malaysia
 
 
 ---
@@ -542,15 +506,7 @@ Post
 ---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
-*2026-12-22 18:00*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-22/12/2026 06:00 PM
+*2026-12-22 18:00｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
@@ -566,63 +522,7 @@ Post
 
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c0014659d99c8767a227a4e5375f1a036b2e444996af6-medium?w=1200&ssl=1&quality=75"></div>
-
-14h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa84360f01fdbf1bdb95b38c7e1849b865ed39663ae62-medium?w=1200&ssl=1&quality=75"></div>
-
-15h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/19322c714bee60d586778f41bcd646236b2e20e4e7788-medium?w=1200&ssl=1&quality=75"></div>
-
-16h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650799#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
@@ -766,15 +666,9 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
-*2026-12-21 12:53*
+*2026-12-21 12:53｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
-
-21/12/2026 12:53 PM
+石油收入占比降至15% · 财政逐步摆脱
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
@@ -810,51 +704,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
-KEYWORDS
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium?w=1200&ssl=1&quality=75"></div>
-
-6h ago
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650376#) helpdesk[at]bernama.com
+標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
 
 ---

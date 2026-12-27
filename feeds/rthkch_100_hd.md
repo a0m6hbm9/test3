@@ -1,8 +1,18 @@
+### 霜凍警告取消
+
+*2026-12-27 07:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882963_1_20261227075902.jpg&q=75"></div><p align="center"><em>霜凍警告取消</em></p>
+
+天文台在上午7時45分，取消霜凍警告特別報告。
+
+
+---
 ### 強烈季候風信號生效
 
 *2026-12-27 07:22*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882960_1_20261227072245.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>強烈季候風信號生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882960_1_20261227072245.jpg&q=75"></div><p align="center"><em>強烈季候風信號生效</em></p>
 
 天文台在早上7時15分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過四十公里，陣風間中達烈風程度。 另外，寒冷天氣警告及霜凍警告同時生效。
 
@@ -12,7 +22,7 @@
 
 *2026-12-27 06:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882959_1_20261227065910.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882959_1_20261227065910.jpg&q=75"></div>
 
 本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。（天文台網頁圖片）
 
@@ -24,7 +34,7 @@
 
 *2026-12-27 06:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882958_1_20261227062330.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882958_1_20261227062330.jpg&q=75"></div>
 
 天文台說，強烈冬季季候風正影響廣東沿岸。（港台圖片）
 
@@ -36,7 +46,7 @@
 
 *2026-12-27 05:10*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882957_1_20261227054946.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882957_1_20261227054946.jpg&q=75"></div>
 
 天文台提醒市民關顧長者及慢性病患者。（港台圖片）
 
@@ -48,7 +58,7 @@
 
 *2026-12-27 04:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882956_1_20261227062239.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾根射入為侯城扳平的一球。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882956_1_20261227062239.jpg&q=75"></div><p align="center"><em>艾根射入為侯城扳平的一球。（路透社）</em></p>
 
 英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
 
@@ -58,7 +68,7 @@
 
 *2026-12-27 04:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882955_1_20261227054822.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882955_1_20261227054822.jpg&q=75"></div>
 
 以色列指今次打擊的哈馬斯人員，策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。（路透社資料圖片）
 
@@ -70,7 +80,7 @@
 
 *2026-12-27 04:28*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882954_1_20261227054113.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882954_1_20261227054113.jpg&q=75"></div>
 
 美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。
 
@@ -80,7 +90,7 @@
 
 *2026-12-27 03:57*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882953_1_20261227053929.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天文台取消強烈季候風信號。（港台圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882953_1_20261227053929.jpg&q=75"></div><p align="center"><em>天文台取消強烈季候風信號。（港台圖片）</em></p>
 
 天文台在凌晨3時45分，取消強烈季候風信號。
 
@@ -90,7 +100,7 @@
 
 *2026-12-27 03:28*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882952_1_20261227032854.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882952_1_20261227032854.jpg&q=75"></div>
 
 聯邦航空局據報要求飛往邁阿密地區及周邊4座機場的國際航班，沿指定航線飛行。（法新社資料圖片）
 
@@ -102,7 +112,7 @@
 
 *2026-12-27 02:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882951_1_20261227023228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新特蘭球員慶祝入球。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882951_1_20261227023228.jpg&q=75"></div><p align="center"><em>新特蘭球員慶祝入球。（路透社）</em></p>
 
 英超比賽，新特蘭作客兩球淨勝愛華頓。 安古路在41分鐘協助客軍領先一球完上半場，隊友沙迪基在70分鐘射成2:0，比分維持至完場。 白禮頓亦作客取勝，4:0大破富咸。 軒素活在開波後6分鐘就為客軍先拔頭籌，他在50分鐘個人再下一城。隊友高斯杜拉斯在7分鐘之後，將分差擴大到三球。艾耶利在90分鐘埋齋。 熱刺主場一球小勝般尼茅夫，占士麥迪臣在上半場12分鐘，一箭定江山。葉士域治主場與賓福特互交白卷。阿士東維拉主場2:0擊敗列斯聯。
 
@@ -114,7 +124,7 @@
 
 昨晚在廣州舉行的中國乒乓球俱樂部超級聯賽總決賽男團四強賽，山東魏橋·向尚運動隊擊敗對手，晉級決賽後會在今日與上海地產集團隊爭奪本賽季乒超男團冠軍。 幫助山東魏橋晉級的王楚欽表示，希望明年展現一個充滿動力及嶄新的自己。 王楚欽說...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882950_1_20261227022938.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>王楚欽在比賽中慶祝得分。（新華社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882950_1_20261227022938.jpg&q=75"></div><p align="center"><em>王楚欽在比賽中慶祝得分。（新華社）</em></p>
 
 昨晚在廣州舉行的中國乒乓球俱樂部超級聯賽總決賽男團四強賽，山東魏橋·向尚運動隊擊敗對手，晉級決賽後會在今日與上海地產集團隊爭奪本賽季乒超男團冠軍。 幫助山東魏橋晉級的王楚欽表示，希望明年展現一個充滿動力及嶄新的自己。 王楚欽說今年5月隨國乒男隊在倫敦世乒賽團體賽奪得男團冠軍後，自己一度有些鬆懈，覺得已經很累了，但作為一名中國乒乓球隊運動員，任何時候都應該有迎難而上、不斷向上的態度。
 
@@ -124,7 +134,7 @@
 
 *2026-12-27 01:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882949_1_20261227022754.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882949_1_20261227022754.jpg&q=75"></div>
 
 當地執法人員在場協助一名感到不適的女子。（路透社）
 
@@ -136,7 +146,7 @@
 
 *2026-12-27 00:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882948_1_20261227032457.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天文台提醒市民注意保暖。（港台圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882948_1_20261227032457.jpg&q=75"></div><p align="center"><em>天文台提醒市民注意保暖。（港台圖片）</em></p>
 
 天文台在發出特別天氣提示，指出受強烈冬季季候風影響，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。由於初時風勢頗大，空曠地方，特別是高地的風寒效應明顯，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。
 
@@ -146,7 +156,7 @@
 
 *2026-12-26 22:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"></div>
 
 阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 
@@ -158,7 +168,7 @@
 
 *2026-12-26 22:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"></div>
 
 圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 
@@ -170,7 +180,7 @@
 
 *2026-12-26 22:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"></div>
 
 截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 
@@ -182,7 +192,7 @@
 
 *2026-12-26 22:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"></div>
 
 日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 
@@ -194,7 +204,7 @@
 
 *2026-12-26 21:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
 
 Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 
@@ -206,7 +216,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:40*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
 
 一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 
@@ -218,7 +228,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
 
 伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 
@@ -228,7 +238,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -238,7 +248,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -250,7 +260,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -262,7 +272,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -742,7 +752,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 03:14*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882872_1_20261226031431.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼日利亞派米慈善活動人踩人最少19死</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882872_1_20261226031431.jpg&q=75"></div><p align="center"><em>尼日利亞派米慈善活動人踩人最少19死</em></p>
 
 尼日利亞發生人踩人事故，最少19人死亡，12人受傷。 克羅斯河州警方發言人在當地星期五表示，該州首府卡拉巴爾市當日舉行一場聖誕慈善活動，向民眾發放大米等物資，由於參與人數超過預期，民眾領取物資時互相踐踏，警方已派人到事發地區控制局勢。
 
@@ -752,7 +762,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 02:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882871_1_20261226032009.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882871_1_20261226032009.jpg&q=75"></div>
 
 惡劣天氣打亂美國民眾的出行計劃。（路透社）
 
@@ -764,7 +774,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 01:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882870_1_20261226031652.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882870_1_20261226031652.jpg&q=75"></div>
 
 迪羅辛今季為金塊上陣26場，均以後備身份出戰。（路透社資料圖片）
 
@@ -776,7 +786,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 01:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882869_1_20261226030638.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882869_1_20261226030638.jpg&q=75"></div>
 
 山東魯能隊球員蒯曼在單打比賽中回球，最終她以3:0擊敗黃石東楚隊球員的韓菲兒。（新華社）
 
@@ -788,7 +798,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:45*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882868_1_20261226025621.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882868_1_20261226025621.jpg&q=75"></div>
 
 有關信息系統遭受網絡攻擊，要暫停運作。（法新社資料圖片）
 
@@ -808,7 +818,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882866_1_20261226024939.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882866_1_20261226024939.jpg&q=75"></div>
 
 斯圖布指事件極其嚴重，而且不尋常。（路透社）
 
@@ -820,7 +830,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 00:16*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882865_1_20261226031150.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882865_1_20261226031150.jpg&q=75"></div>
 
 天文台提醒市民注意保暖，並關顧長者及慢性病患者。（港台圖片）
 
@@ -1083,13 +1093,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 衞生防護中心表示，男童在潛伏期內並無外遊，他的其中一名家居接觸者近日曾出現上呼吸道病徵。（港台圖片）
 
 一名已接種本年度流感疫苗的11歲男童，被診斷為甲型流感併發腦病變，目前情況嚴重。 男童以往健康良好，本月13日發燒及咳嗽帶痰，同日及本月15日兩度到私家診所求診。他於12月20日因出現疲倦及反應遲緩，被帶到私家醫院求診，同日獲轉介到瑪嘉烈醫院急症室，需留院接受治療，留院期間情況惡化，被安排到兒童深切治療部留醫。 衞生防護中心表示，男童在潛伏期內並無外遊。他的其中一名家居接觸者近日曾出現上呼吸道病徵，病況輕微，毋須入院。中心會繼續調查個案。 中心說，香港今年6月下旬進入夏季流感季節，流感活躍程度在9月初達到高峰後一度回落，但在過去數周持續回升，顯示本港已進入冬季流感季節。自10月起錄得的13宗兒童流感嚴重個案中，12宗沒有接種2026/27年度季節性流感疫苗。中心說，接種流感疫苗是最有效預防季節性流感重症及其併發症的方法，亦可減低入院及死亡風險。
-
-
----
-### 機場南停機坪交通意外　載維修工小巴疑與拖頭相撞致9人傷
-
-*2026-12-25 15:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882830_1_20261225154733.jpg&q=75"></div>
-
-機場禁區內發生交通意外，9人受傷。 事發在下午1時許，一輛載有維修工人的小巴在機場南停機坪位置，懷疑撞到拖頭，車上1男8女受傷，送往北大嶼山醫院治理。

@@ -108,7 +108,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 当局会根据每条道路的具体通行容量和交通流量来调整允许施工的时段。例如，淡马锡林荫道（Temasek Boulevard）仅在星期六傍晚5时至8时禁止施工；文礼道（Boon Lay Way）则获准全天施工。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ae129740d5c0cabf107111e4384a0cf455600045f591cae44e1e9fbe3006855f?w=800&ssl=1&quality=75"></div><p align="center"><em>智能监测结合定期道路维修 本地坑洼数量锐减逾六成</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fae129740d5c0cabf107111e4384a0cf455600045f591cae44e1e9fbe3006855f&q=75"></div><p align="center"><em>智能监测结合定期道路维修 本地坑洼数量锐减逾六成</em></p>
 
 陆交局工程承包商HSC管道工程执行董事徐鸿胜（40岁）对放宽施工时段限制表示欢迎，并估计能将整体项目的工期缩短约两成。
 
@@ -426,9 +426,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 卢秀燕也说，她长期主张蓝白合，无论是选举还是日常政务，都坚持蓝白合，“我就走在这条路上”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab?w=800&ssl=1&quality=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab&q=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e?w=800&ssl=1&quality=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e&q=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
 
 美国在台协会（AIT）处长谷立言早前拜会卢秀燕。卢秀燕星期五证实，谷立言邀请她近期再度访美，但由于此前忙于市政，访美行程暂时没有定案。
 
@@ -446,7 +446,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 过去一年，台湾通报的大陆军机活动架次减少四成，军舰艘次基本持平，公务船通报量却从6月起激增。《联合早报》梳理了730份台海军事动态报告，访问军事、国际法及网络安全学者，并结合美英学者对台海航运风险的分析，进一步探讨北京对台施压方式的转变，以及一旦海运受阻、网络遭攻击，台湾如何维持供电、通讯和金融服务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6400793342efb0faa331d7052de2a88bfe9884619b3712d2274c8ebad9b59ae?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6400793342efb0faa331d7052de2a88bfe9884619b3712d2274c8ebad9b59ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 过去一年，台湾官方通报的中国大陆军机活动架次同比减少43.3%。图为解放军空军“八一”飞行表演队的歼-10战斗机12月7日在广东珠海举行的中国国际航空航天博览会（简称“中国航展”）期间进行飞行表演。歼-10目前是台海周边“联合战备警巡”与空域监侦中常见的机种。 （路透社）
 
@@ -464,7 +464,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 22:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6748365b71dc0e528ab115be1f802f118256a8307a1753cc8c1862e180960c1f?w=800&ssl=1&quality=75"></div><p align="center"><em>中共陕西省委常委、西安市委书记李九红星期六（12月26日）调研秦岭生态环境保护工作。 （西安电视台视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6748365b71dc0e528ab115be1f802f118256a8307a1753cc8c1862e180960c1f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共陕西省委常委、西安市委书记李九红星期六（12月26日）调研秦岭生态环境保护工作。 （西安电视台视频截图）</em></p>
 
 中国西部重镇西安“一把手”今年两度换人，继蒿慧杰1月履新中共西安市委书记次日即到秦岭调研后，刚接任蒿慧杰的新书记李九红首次调研也到秦岭，称要牢记中共总书记习近平谆谆告诫，汲取秦岭违建事件教训。
 
@@ -476,7 +476,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 秦岭被视为中国重要生态安全屏障，早有条例规定，禁止在秦岭北麓区域内从事房地产开发，但开发商据报长期利用“生态”“文化”的虚假外衣，裹挟政府职能部门打擦边球。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c37f13fe0a239e05a37509730f4fb7cf363423f3b37bfecbfdf78471695c19c9?w=800&ssl=1&quality=75"></div><p align="center"><em>习近平：决不允许违法建设豪华别墅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc37f13fe0a239e05a37509730f4fb7cf363423f3b37bfecbfdf78471695c19c9&q=75"></div><p align="center"><em>习近平：决不允许违法建设豪华别墅</em></p>
 
 中国官媒曾揭露，习近平从2014年5月到2018年7月，先后六次就“秦岭违建”作出批示指示，但直到2018年7月，陕西省才彻查此案。违建案最终导致中共陕西省委原书记赵正永、西安市委原书记魏民洲等大批高官落马。这起案件被官方树为地方官员违反政治纪律的典型，也是对地方违法违规建设豪华别墅的警示。
 
@@ -496,7 +496,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 22:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 有“中文电脑之父”美誉的仓颉输入法发明人朱邦复去世，享年89岁。
 
@@ -518,7 +518,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:41｜沈泽玮*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a2d7ab32e124d14bfe4253c3a0ca719bff4fdc6de9ceacef5d846bee5900a044?w=800&ssl=1&quality=75"></div><p align="center"><em>美国参议院12月20日无异议通过《2026年出口管制现代化法案》，众议院21日也以331票赞成、零票反对通过。图为美国商务部长卢特尼克12月17日在参议院银行委员会关于美国出口管制监督的听证会上宣誓作证。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa2d7ab32e124d14bfe4253c3a0ca719bff4fdc6de9ceacef5d846bee5900a044%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国参议院12月20日无异议通过《2026年出口管制现代化法案》，众议院21日也以331票赞成、零票反对通过。图为美国商务部长卢特尼克12月17日在参议院银行委员会关于美国出口管制监督的听证会上宣誓作证。 （法新社）</em></p>
 
 今年进入尾声，中美围绕人工智能（AI）晶片与半导体产业链的博弈骤然升级。面对美国总统特朗普表态将签署国会通过的《2026年出口管制现代化法案》，中国官方与官媒接连发出反制警告。
 
@@ -554,7 +554,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aec19bc8ed35088dec20bde1613a06844b348033cae46fcda1e8a4c7d8ab3c12?w=800&ssl=1&quality=75"></div><p align="center"><em>中国首都北京和临近的河北省之间开通首条跨省地铁。从被称为“北京睡城”的燕郊等五个河北站点乘车进京实行“人票合一”核验，需录入人脸绑定身份信息。 （取自微信公众号“三河发布”）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faec19bc8ed35088dec20bde1613a06844b348033cae46fcda1e8a4c7d8ab3c12%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国首都北京和临近的河北省之间开通首条跨省地铁。从被称为“北京睡城”的燕郊等五个河北站点乘车进京实行“人票合一”核验，需录入人脸绑定身份信息。 （取自微信公众号“三河发布”）</em></p>
 
 中国首都北京和临近的河北省之间开通首条跨省地铁。从被称为“北京睡城”的燕郊等五个河北站点乘车进京实行“人票合一”核验，需录入人脸绑定身份信息。官方称，这条地铁将有效分流进京检查站人流。
 
@@ -566,9 +566,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 据介绍，乘客进行“人票合一”核验，可采取线上提前绑定或车站现场办理，录入人脸验证通过后即可乘车。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20a6ef7a1814b4fd63fcb770a029504e404f7fc3d9d4378f131f9166b36e7c9e?w=800&ssl=1&quality=75"></div><p align="center"><em>京冀首条跨省域地铁通车 燕郊37分钟可达北京CBD</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20a6ef7a1814b4fd63fcb770a029504e404f7fc3d9d4378f131f9166b36e7c9e&q=75"></div><p align="center"><em>京冀首条跨省域地铁通车 燕郊37分钟可达北京CBD</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a4b915236094e4cea7d380d735e44bbafecfe6936c14797dbbb316085fa1533?w=800&ssl=1&quality=75"></div><p align="center"><em>中国特稿：全国经济地位不升反降 疫情封控冲击京津冀一体化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a4b915236094e4cea7d380d735e44bbafecfe6936c14797dbbb316085fa1533&q=75"></div><p align="center"><em>中国特稿：全国经济地位不升反降 疫情封控冲击京津冀一体化</em></p>
 
 《北京日报》以在车站自动售票机购买单程票为例，实地体验了22号线河北段“人票合一”核验流程。据报道，在购票时，乘客需要在屏幕上录入姓名、身份证号，并完成拍照。刷卡进站时，面向闸机进行人脸核验。
 
@@ -588,7 +588,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 20:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9ea75eb025105387fcf08b8a53e818ef55b6bc8fb9540bf5f7cafcf2eb1dd661?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官方披露北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ea75eb025105387fcf08b8a53e818ef55b6bc8fb9540bf5f7cafcf2eb1dd661%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方披露北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。 （互联网）</em></p>
 
 中国官方披露北京一名金融官员受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。
 
@@ -614,7 +614,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 19:28｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142?w=800&ssl=1&quality=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
 
 中国将迎来元旦和春节假期，中共中央纪律检查委员会发布通知，要求严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
 
@@ -626,9 +626,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 在“弘扬清廉之风，有力遏制享乐奢靡”方面，通知要求各级纪检监察机关紧盯年节关口作风顽疾，抓典型抓现行抓通报，持续加固中共中央八项规定堤坝。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b?w=800&ssl=1&quality=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b&q=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
 
 具体而言，通知称，要从严查处违规违纪问题，对违规吃喝、违规收送礼品礼金、违规发放津贴补贴、违规操办宴席借机敛财、公车私用等问题零容忍，着力纠治由商人老板、管理对象和下属安排所谓“家宴”、“家庭式”出游等行为，严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
 
@@ -650,7 +650,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 19:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc?w=800&ssl=1&quality=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
 
 （上海/香港综合讯）圣诞和元旦双节期间，中国多个城市的节庆活动缩减或取消，不少商场在圣诞节前临时拆除圣诞树，多地也表示不组织跨年庆祝活动。
 
@@ -662,9 +662,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 有商场则保留圣诞树，但未亮灯。有网民感叹节日氛围大减，也有人认为会此举不免影响商场的节日消费。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c&q=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
 
 不过，并非所有场所都撤下圣诞装饰，例如上海外滩的“德式冬日市集”仍保留装饰。平安夜当晚，不少民众冒雨逛圣诞市集，市集内的大型圣诞树仍灯火璀璨。
 
@@ -684,7 +684,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 18:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb?w=800&ssl=1&quality=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
 
 星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。
 
@@ -696,7 +696,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 “毛主席纪念堂”坐落在天安门广场旁，占地面积5.72公顷，总建筑面积3.38万平方米。1976年10月，中国官方决定建立毛主席纪念堂，并在当年11月正式开工建设，1977年5月主体建筑完工，9月举行落成典礼并对外开放。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ed55c4b6bd619c592f7b10051e61e7e1c550593cbca08acb035457fb7d64e1f?w=800&ssl=1&quality=75"></div><p align="center"><em>毛泽东诞辰133周年纪念日 韶山限预约入场人潮汹涌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ed55c4b6bd619c592f7b10051e61e7e1c550593cbca08acb035457fb7d64e1f&q=75"></div><p align="center"><em>毛泽东诞辰133周年纪念日 韶山限预约入场人潮汹涌</em></p>
 
 另一方面，在毛泽东故乡湖南韶山，虽然当地早前颁例星期五（12月25日）起进入毛泽东广场须实名预约，但民众热情未减，广场当晚人潮汹涌。
 
@@ -704,11 +704,39 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班
+
+*2026-12-27 07:53｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffef4bb0d6227f9d7bc2bd659489052ae8c63fa7970d875f0040a167406819883%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，黎巴嫩真主党的支持者在贝鲁特重启封路抗议期间，旅客拖着行李走向军方检查站。 （法新社）</em></p>
+
+黎巴嫩真主党支持者周六在贝鲁特拉菲克·哈里里国际机场（Beirut–Rafic Hariri）外发动迄今最长静坐抗议并封锁道路，迫使机场宣布于当地时间12月27日6时至12时暂停所有进出港航班。
+
+黎巴嫩民航局和贝鲁特机场管理局周六（12月26日）发表联合声明，确认受道路封锁影响实施上述停航。中东航空公司此前也通报，取消逾30班27日进出港航班，圣诞假期后的航空出行遭受重创。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf356daa87e2928008fd99cd7d256f86be0a266c5c11ad17b18dc889d0cb70fa&q=75"></div><p align="center"><em>伊朗支持的真主党封锁贝鲁特机场通道期间，真主党支持者在现场焚烧轮胎。（法新社）</em></p>
+
+据黎巴嫩国家通讯社报道，真主党支持者周六在机场附近设置路障，倾倒建筑废料和泥土，堆起沙堤并焚烧轮胎，导致交通中断，抵离旅客被迫徒步翻越泥土路。
+
+中东航空在声明中指出，封路导致地勤、其他员工及机组人员无法到岗，航班调度陷入停摆。
+
+与以往多仅持续数小时的静坐相比，此次抗议持续时间显著拉长。示威在平安夜和圣诞节短暂暂停后，于当地时间周六中午12时刚过重启，六小时后主干道仍未解封。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2eb6003f01a5eeb86e8fad2f38a0f02a054a62af63109224182aa1dcb92de026&q=75"></div><p align="center"><em>伊拉克武装组织发警告 促美使馆周边居民撤离</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd929e570a0d29e5af1cf5144ea6bfb62f0344e7a3dbae2408771518b971f972d&q=75"></div><p align="center"><em>黎巴嫩真主党办最大规模集会 扬言抗议无上限</em></p>
+
+自12月1日起，真主党便在贝鲁特等多地抗议，反对内阁将涉及其爆炸物运输案交由司法委员会审理，并要求归还查获物资，释放被捕人员。真主党称，这批物资原拟用于打击黎巴嫩南部以军。同时，这一受伊朗支持的组织也持续施压，试图推翻政府的禁军令。
+
+標籤：黎巴嫩、真主党、中东局势、航班
+
+
+---
 ### 圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅
 
 *2026-12-27 07:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5453e2418725cef718ae1906ba05ba31ffcae277c470ba4314732955630219fc?w=800&ssl=1&quality=75"></div><p align="center"><em>12月26日，俄军夜袭基辅后，一栋受损住宅楼的院内留下弹坑。乌克兰当局说，俄方无视延长圣诞停火的呼吁，打破短暂休战。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5453e2418725cef718ae1906ba05ba31ffcae277c470ba4314732955630219fc%3Fo%3Dzbimg%26oloc%3Dse&q=65"></div><p align="center"><em>12月26日，俄军夜袭基辅后，一栋受损住宅楼的院内留下弹坑。乌克兰当局说，俄方无视延长圣诞停火的呼吁，打破短暂休战。 （法新社）</em></p>
 
 乌克兰总统泽连斯基周六说，俄罗斯对基辅一座发电厂动用了朝鲜弹道导弹。此次袭击发生在假日三阶段计划停火中的首轮停火结束约一小时后，造成基辅一人死亡、13人受伤，部分地区水电暖中断。
 
@@ -720,9 +748,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 同时，泽连斯基转述情报主管警告称，俄军正囤积导弹，可能在年底最后几天发动袭击。国防情报人员也掌握明确信息，显示俄方正赶在商定的新年假期停火前筹备新一轮打击。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=800&ssl=1&quality=60"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=35"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67778d8e1d019e1733f31f2f5dca974ec36deb1cf9a85de1928f7b1e435fd9b4?w=800&ssl=1&quality=65"></div><p align="center"><em>涉无人机违规 SpaceX首次承认限速乌克兰星链</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67778d8e1d019e1733f31f2f5dca974ec36deb1cf9a85de1928f7b1e435fd9b4&q=50"></div><p align="center"><em>涉无人机违规 SpaceX首次承认限速乌克兰星链</em></p>
 
 俄方对此给出不同说法。据塔斯社报道，俄国防部称俄军周六12小时内在多地拦截并摧毁172架乌军无人机，并声明以无人机、导弹和火炮打击了乌军在42个区的临时部署点。
 
@@ -734,13 +762,13 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-27 06:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d631c639e79008af10a333465aec7ef1ee672a3506761f532990a8d34586e133?w=800&ssl=1&quality=75"></div><p align="center"><em>应以色列前总理内坦亚胡号召，数千名示威者12月26日聚集在特拉维夫抗议新政府，期间一名右翼活动人士挥舞国旗，人群随后冲破警戒线，封锁主干道。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd631c639e79008af10a333465aec7ef1ee672a3506761f532990a8d34586e133%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>应以色列前总理内坦亚胡号召，数千名示威者12月26日聚集在特拉维夫抗议新政府，期间一名右翼活动人士挥舞国旗，人群随后冲破警戒线，封锁主干道。 （法新社）</em></p>
 
 特拉维夫街头星期六（12月26日）再爆激烈警民冲突，数千名亲以色列前总理内坦亚胡的示威者在集会后冲破警戒线，封锁主干道，并在路面纵火、施放信号弹及燃放鞭炮。
 
 警方部署逾2000名警力维持秩序，暴乱分子冲破警戒线造成至少13名警员受伤。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4bdf364665a89f791fb72fce95cdbeb5096b5a3a0167952ac9394d67fcebd89?w=800&ssl=1&quality=70"></div><p align="center"><em>暴乱分子冲破警戒线并与警员发生冲突，警方通报造成至少13名警员受伤。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4bdf364665a89f791fb72fce95cdbeb5096b5a3a0167952ac9394d67fcebd89&q=75"></div><p align="center"><em>暴乱分子冲破警戒线并与警员发生冲突，警方通报造成至少13名警员受伤。（路透社）</em></p>
 
 内坦亚胡当晚通过视频向集会人群喊话，宣称抗议将持续至新政府倒台，并指责执政联盟受阿拉伯政党控制、支持左翼“深层政府”打压抗议，斥之为“民主最大的敌人”。
 
@@ -748,9 +776,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 总理艾森科特则连日强硬回击。他星期五已批评，一边空洞呼吁停火，一边散布仇恨言论或纵容暴乱毫无意义。星期六他又在X平台发文，要求政治领袖在合法抗议与煽动仇恨之间划清界限。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc?w=800&ssl=1&quality=75"></div><p align="center"><em>以媒：美方和以军不支持 内坦亚胡袭伊计划告吹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc&q=75"></div><p align="center"><em>以媒：美方和以军不支持 内坦亚胡袭伊计划告吹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204?w=800&ssl=1&quality=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
 
 据报道，这波演变为暴力的亲内坦亚胡抗议始于两周前的特拉维夫集会，此后零星抗议不断，期间屡现堵路及针对疑似阿拉伯裔驾驶者的袭击事件。
 
@@ -768,7 +796,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 冷战时期以美国和苏联为核心的核威慑格局，经过几十年的发展已变得更为复杂。虽然世界各国都在高度警惕核军备竞赛，但许多国家仍不断投入资金更新核军备，加上军控机制弱化、大国战略博弈加剧，越来越多国家似乎已得出结论：加强武力是保证自身安全的出路。但也有人警告，这条路本身就是风险的来源。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d926d8c68bc7089cceffd3013cd81b196079c7d6dc5b350b81570ec78888cb1?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d926d8c68bc7089cceffd3013cd81b196079c7d6dc5b350b81570ec78888cb1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 法国总统马克龙今年3月提出“前沿威慑”构想，争取到多个欧洲国家加入，并参与法国的核演习。 （路透社）
 
@@ -786,7 +814,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 23:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c4c3289efc31d311a600b69cfa83103539d5038be7129a26e1c3c8e548d4a343?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc4c3289efc31d311a600b69cfa83103539d5038be7129a26e1c3c8e548d4a343%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月26日，在胡塞武装与也门政府军持续交战之际，塔伊兹周边的山区冒起滚滚浓烟。 （法新社）
 
@@ -808,7 +836,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 22:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7dd8012041ec6a78dfd56ee11245addb935a5928fc5b5fe51dddd629cfeaa8c2?w=800&ssl=1&quality=75"></div><p align="center"><em>12月16日，多架水上飞机停靠在马尔代夫胡鲁莱岛（Hulhule）的水上飞机航站楼。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7dd8012041ec6a78dfd56ee11245addb935a5928fc5b5fe51dddd629cfeaa8c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月16日，多架水上飞机停靠在马尔代夫胡鲁莱岛（Hulhule）的水上飞机航站楼。 （法新社档案照片）</em></p>
 
 在一份限制节庆活动的政府通知招致美国批评后， 马尔代夫 当局星期六（12月26日）表示，游客仍可照常进行圣诞节和新年庆祝活动。
 
@@ -820,9 +848,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 在招致批评后，马尔代夫旅游与民航部星期六澄清说：“旅游度假村将继续照常举办圣诞节和新年庆祝活动。度假村无须更改现有的节庆项目或安排。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49c2ae4b9e0ba26a918b58eb14272d39b663cc20059d3566d78339fb9f93de9a?w=800&ssl=1&quality=75"></div><p align="center"><em>卡尼气旋逼近马尔代夫 当局停课并暂停水上活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49c2ae4b9e0ba26a918b58eb14272d39b663cc20059d3566d78339fb9f93de9a&q=75"></div><p align="center"><em>卡尼气旋逼近马尔代夫 当局停课并暂停水上活动</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d5fff885624ae632736f28b468a2f6067fdf8dda22de28ca27a25ad1beb6159?w=800&ssl=1&quality=75"></div><p align="center"><em>罕见气旋过境马尔代夫 预警及时无伤亡报告</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d5fff885624ae632736f28b468a2f6067fdf8dda22de28ca27a25ad1beb6159&q=75"></div><p align="center"><em>罕见气旋过境马尔代夫 预警及时无伤亡报告</em></p>
 
 伊斯兰事务与宗教基金部星期六也表示，此前通告是在未获得必要批准的情况下发布的，部门已启动内部审查，以查明发布通告的相关情况。
 
@@ -836,7 +864,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 巴西南部圣卡塔琳娜州沿海城市波托贝洛（Porto Belo）一家养老院圣诞节当天发生火灾，造成至少14人死亡。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1880300ada0191e38830c6dc76b5fb9c3352d08848a870e9a674ead0ad8b47a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1880300ada0191e38830c6dc76b5fb9c3352d08848a870e9a674ead0ad8b47a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 巴西圣卡塔琳娜州军事消防局发布的照片显示，消防员12月25日在巴西南部波托贝洛的一家养老院扑救火灾。 （法新社）
 
@@ -858,7 +886,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 22:01｜冯嘉年*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7a1220584577e44f30abd8bb3378e13520fdaa539c63bd3ebc67b0fbbbbc0e5?w=800&ssl=1&quality=75"></div><p align="center"><em>《纽约时报》使用内部AI工具分析行业数据发现，如果美国落实新出口管制，确实做到遏制中国复制美国AI模型的能力，美国还可将前沿AI模型的领先优势再拉长约两个半月。 （《纽约时报》）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7a1220584577e44f30abd8bb3378e13520fdaa539c63bd3ebc67b0fbbbbc0e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《纽约时报》使用内部AI工具分析行业数据发现，如果美国落实新出口管制，确实做到遏制中国复制美国AI模型的能力，美国还可将前沿AI模型的领先优势再拉长约两个半月。 （《纽约时报》）</em></p>
 
 （华盛顿讯）美国总统 特朗普 表明将签署国会两院一致通过的人工智能晶片出口管制法案，收紧对华出口敏感科技，美国专家评估，法案落实有望使美国对中国的人工智能科技领先优势从目前的半年再扩大两个多月。
 
@@ -870,9 +898,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 她说：“全球AI竞争是世界最重要的科技竞赛，而出口管制为我们赢得这场竞赛争取了时间。这些措施将有助于扩大美国在AI模型开发上的领先优势，但我们谈的是几个月，而不是几年，每一天都很关键。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8?w=800&ssl=1&quality=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
 
 获取算力和英伟达生产的最先进晶片，在很大程度上决定了新AI模型开发和训练的速度。专家指，美国的对手正在利用AI开发新型网络攻击、加密破解和军事能力。如果美国继续保持领先，就能率先发现漏洞，并先对手一步开发出新的防御手段。
 
@@ -898,7 +926,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:43｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b74ab9ec2b00444fd82f3a0669f6b71e3d804c01423df5aaf4d67aff9c2b00e5?w=800&ssl=1&quality=75"></div><p align="center"><em>12月26日，在孟加拉国戈帕尔甘杰（Gopalganj）的公路上，流亡前总理哈西娜所属的人民联盟（Awami League）支持者们，正在举行抗议活动。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb74ab9ec2b00444fd82f3a0669f6b71e3d804c01423df5aaf4d67aff9c2b00e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，在孟加拉国戈帕尔甘杰（Gopalganj）的公路上，流亡前总理哈西娜所属的人民联盟（Awami League）支持者们，正在举行抗议活动。 （法新社）</em></p>
 
 孟加拉 国被推翻并流亡海外的前总理哈西娜（Sheikh Hasina）说，她不会被死刑执行令吓倒，并将于星期一（12月28日）回国。孟加拉政府则批评她的计划是政治作秀。
 
@@ -910,9 +938,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 不过，孟加拉驻新德里最高专员公署新闻公使拉赫曼（Saidur Rahman）驳斥了哈西娜的声明，称她无法绕过司法程序、逮捕令和旅行规定，“没有人把她宣布回国的消息当真”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c7084a3fa49fca6ece5401b44ed5cf2fbdbe819c0fcef1a82b3e10d9a4f4556?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉成为中国歼-10CE战机最新买家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c7084a3fa49fca6ece5401b44ed5cf2fbdbe819c0fcef1a82b3e10d9a4f4556&q=75"></div><p align="center"><em>孟加拉成为中国歼-10CE战机最新买家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38826c55b4780c4289ed2ccc9e5c127b794ef9d950122b0b79fb52a3f48be824?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉拦截开往马国船只救出317人 包括罗兴亚难民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38826c55b4780c4289ed2ccc9e5c127b794ef9d950122b0b79fb52a3f48be824&q=75"></div><p align="center"><em>孟加拉拦截开往马国船只救出317人 包括罗兴亚难民</em></p>
 
 拉赫曼说，任何回国行动都必须遵循法律和外交程序，并强调印度与孟加拉的关系比哈西娜的政治前途更为重要。他预测，12月28日当天，哈西娜或其他流亡的人民联盟（Awami League）领袖都不会跨越边境。
 
@@ -934,7 +962,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-26 21:37｜冯嘉年*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/820f3016a0bd47251b170a356af56a34decc9b546683972e9697ee776a8d94df?w=800&ssl=1&quality=60"></div><p align="center"><em>芬兰边境卫队星期四发布的空拍照片，显示芬兰空军击落侵入领空的疑似俄罗斯导弹的地点。芬兰总统斯图布星期五说，被击落的极可能是俄罗斯的Kh-101巡航导弹。这类导弹由战略轰炸机发射，可低空飞行避开雷达探测并携带450公斤弹头，在俄乌战争中广泛用于攻击乌克兰城市与能源设施。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F820f3016a0bd47251b170a356af56a34decc9b546683972e9697ee776a8d94df%3Fo%3Dzbimg%26oloc%3Dse&q=35"></div><p align="center"><em>芬兰边境卫队星期四发布的空拍照片，显示芬兰空军击落侵入领空的疑似俄罗斯导弹的地点。芬兰总统斯图布星期五说，被击落的极可能是俄罗斯的Kh-101巡航导弹。这类导弹由战略轰炸机发射，可低空飞行避开雷达探测并携带450公斤弹头，在俄乌战争中广泛用于攻击乌克兰城市与能源设施。 （法新社）</em></p>
 
 （赫尔辛基综合电） 芬兰 政府星期五证实，两天前在领空击落的不明飞行物，“极可能”是一枚载有爆炸物的 俄罗斯 巡航导弹；这是 俄乌战争 爆发以来，北欧和波罗的海地区首次通报拦截下俄方导弹。当天稍后，芬兰再通报，一架俄罗斯军机疑似在傍晚侵入领空。
 
@@ -944,13 +972,13 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 据芬兰边境卫队称，导弹入侵持续约35分钟，空军出动F/A-18大黄蜂战机跟踪拦截，最终在靠近中部城市皮哈耶尔维（Pyhajarvi）的郊区将导弹击落，当时距离存放火炮与迫击炮弹药的哈帕耶尔维（Haapajarvi）弹药库约30至40公里。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66f7a6989e759791f1e4f1eb3ac7c40e42507781d235df2f3c43074c4013c6b7?w=800&ssl=1&quality=75"></div><p align="center"><em>芬兰空军星期三派出F/A-18大黄蜂战机追踪疑似俄罗斯巡航导弹，最终在距离芬兰国防军哈帕耶尔维（Haapajarvi）弹药库约30至40公里处将导弹击落。芬兰空军指，这枚导弹是从圣彼得堡附近的拉多加湖（Lake Ladoga）一带直线飞向弹药库。图为芬兰战斗机师从机上拍摄的导弹坠毁地点照片。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F66f7a6989e759791f1e4f1eb3ac7c40e42507781d235df2f3c43074c4013c6b7&q=75"></div><p align="center"><em>芬兰空军星期三派出F/A-18大黄蜂战机追踪疑似俄罗斯巡航导弹，最终在距离芬兰国防军哈帕耶尔维（Haapajarvi）弹药库约30至40公里处将导弹击落。芬兰空军指，这枚导弹是从圣彼得堡附近的拉多加湖（Lake Ladoga）一带直线飞向弹药库。图为芬兰战斗机师从机上拍摄的导弹坠毁地点照片。（路透社）</em></p>
 
 在记者会上，芬兰空军司令赫拉宁（Timo Herranen）少将说，这枚导弹被击落前正直接飞向弹药库，位于圣彼得堡的俄罗斯空中交通管制中心在导弹进入芬兰领空前，向芬兰当局发出警告。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6?w=800&ssl=1&quality=75"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a3b4a62b82bfa1554512f480f501d561519eb99fa6ca59a143a1322550597c6&q=75"></div><p align="center"><em>泽连斯基：若能结束俄乌战争 愿随时下台不再参选</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/16eff12c299664fd818a6792a8a29d6389de4e1ffbbcb67dfda807b3dd959943?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F16eff12c299664fd818a6792a8a29d6389de4e1ffbbcb67dfda807b3dd959943&q=75"></div><p align="center"><em>俄乌首轮节日停火进入最后一天 扎波罗热仍遭袭多人受伤</em></p>
 
 斯图布说：“芬兰并未面对直接的军事威胁。但无论如何，这起事件非常严重且异常。”
 
@@ -970,7 +998,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 芬兰东部与俄罗斯边境接壤长达1340公里。在俄军2023年全面入侵乌克兰后，芬兰于同年加入北约，结束延续数十年、历经冷战都未曾动摇的中立立场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fe8724012249b03ae0ebfbea59974ff486f31d12359ddd039278d914235c2b2?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌在圣诞节的停火一结束，乌克兰东南部的扎波罗热市一栋民宅被俄罗斯导弹击中，消防人员展开灭火和搜救工作。除了扎波罗热，首都基辅也有基础设施被导弹击中。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fe8724012249b03ae0ebfbea59974ff486f31d12359ddd039278d914235c2b2&q=75"></div><p align="center"><em>俄乌在圣诞节的停火一结束，乌克兰东南部的扎波罗热市一栋民宅被俄罗斯导弹击中，消防人员展开灭火和搜救工作。除了扎波罗热，首都基辅也有基础设施被导弹击中。（路透社）</em></p>
 
 俄罗斯与乌克兰为期48小时的圣诞停火于当地时间星期五晚上（新加坡时间星期六凌晨）结束。基辅市长克利奇科（Vitali Klitschko）过后在社媒警告， 俄军已发动弹道导弹袭击 ，当地一处基础设施被击中，敦促民众避难。
 
@@ -978,7 +1006,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 停火期间，双方的大规模袭击明显减少。基辅星期五有数百人手持传统的圣诞星，唱着圣诞颂歌，列队穿过市中心。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b8005a078965026f5eaf115aabc9b7e134f972a6687ccba670decd3a00f418ee?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞停火两日，乌克兰首都基辅星期五有数百人手持传统的圣诞星，唱着圣诞颂歌，列队穿过市中心。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8005a078965026f5eaf115aabc9b7e134f972a6687ccba670decd3a00f418ee&q=75"></div><p align="center"><em>俄乌圣诞停火两日，乌克兰首都基辅星期五有数百人手持传统的圣诞星，唱着圣诞颂歌，列队穿过市中心。（路透社）</em></p>
 
 不过，双方都通报前线地区发生战斗和无人机袭击。乌克兰指俄军在停火期间的袭击造成顿涅茨克州两人死亡。俄罗斯则指责乌克兰违反停火协议超过3000次，其中大多为无人机袭击。
 
@@ -989,36 +1017,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 同一天，总统普京还签署总统令， 要求在明年征召28万6000名俄罗斯公民入伍，义务服役。
 
 標籤：俄乌战争、北约、芬兰、导弹、普京、泽连斯基
-
-
----
-### 伊拉克武装组织发警告 促美使馆周边居民撤离
-
-*2026-12-26 21:10｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56820519a469ba718c8c626ce55f90dd675967f5195e813ced50abe05f9e8cef?w=800&ssl=1&quality=75"></div><p align="center"><em>3月18日，在巴格达戒备森严的“绿区”，一辆伊拉克陆军装甲车部署在底格里斯河畔，护卫美国大使馆总部（右侧建筑）。 （法新社档案照片）</em></p>
-
-由 伊朗 支持的 伊拉克 武装组织“真主党旅”（Kataib Hezbollah）警告居住在巴格达美国大使馆附近的民众撤离，并威胁受华盛顿支持的伊拉克总理扎伊迪的商业伙伴。
-
-路透社报道，真主党旅星期六（12月26日）发表声明，警告美国大使馆附近的民众撤离。
-
-就在这项警告发出的前一天（25日），真主党旅宣称已在星期四（24日）袭击了位于科威特的一处美军基地，以回应美国近期对伊拉克的所谓侵略行为。
-
-真主党旅指责扎伊迪逮捕组织成员，并呼吁一家据称属于扎伊迪的银行的储户，在三天内取出资金，同时要求与扎伊迪有关联企业的员工在相同期限内辞职。
-
-扎伊迪一直试图将国内强大的武装派系，以及他们的武装力量纳入中央政府的管辖之下。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6198dd0ab32623bbf20023a50f8e7286293b858bf1eb41daa9aad81a627e4bf?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克加强打击石油走私 特朗普支持中央政府接管库区部分油田</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8ec7339729ce41d63443f27c7963ae0b114ab2b4cbe8c69d5d127b8ebd8757a?w=800&ssl=1&quality=75"></div><p align="center"><em>伊拉克亲伊朗民兵组织袭击科威特美军基地</em></p>
-
-本月早些时候，扎伊迪设定最后期限，要求真主党旅武装分子撤出位于巴格达西南约60公里的城镇朱尔夫萨赫勒（Jurf al-Sakhar）的据点，并解除武装和解散组织。
-
-最后期限过后，真主党旅表达了抗命态度；目前尚不清楚他们是否已遵守扎伊迪的撤离命令。
-
-自美国和以色列于2月底对伊朗发动战争以来，受伊朗支持的伊拉克民兵组织已宣称袭击了地区内多处美军基地，以示对德黑兰的支持，海湾国家则呼吁巴格达政府阻止从伊拉克领土发动的袭击。
-
-標籤：伊拉克、美国
 
 
 ---

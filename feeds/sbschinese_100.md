@@ -2,7 +2,7 @@
 
 *2026-12-27 09:20*
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/0a/43/62727efd4d4881660451a51c0943/gettyimages-2009717153.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
 
 這場山火令人想起新西蘭 Port Hills 於 2024 年發生的山火，當時亦有數百名當地居民被迫撤離。 Source: Getty / Joe Allison
 
@@ -34,7 +34,7 @@ Published 27 December 2026 9:20 am
 
 Published 26 December 2026 1:54 pm
 
-Updated 17 hrs ago, 5:31 pm
+Updated 18 hrs ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -84,7 +84,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 26 December 2026 12:54 pm
 
-Updated 17 hrs ago, 5:40 pm
+Updated 18 hrs ago, 5:40 pm
 
 在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
 
@@ -126,7 +126,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 17 hrs ago, 5:20 pm
+Updated 18 hrs ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
@@ -178,7 +178,7 @@ Updated 17 hrs ago, 5:20 pm
 
 Published 25 December 2026 3:16 pm
 
-Updated 1 day ago, 11:01 pm
+Updated 2 days ago, 11:01 pm
 
 Presented by Aaron Wan
 
@@ -250,7 +250,7 @@ Presented by Aaron Wan
 
 Published 25 December 2026 4:03 pm
 
-Updated 1 day ago, 11:07 pm
+Updated 2 days ago, 11:07 pm
 
 2026 年 12 月 22 日進行例行檢查時，發現異常，追查後確認系統於 8 月及 9 月期間，三度遭非法登入。
 

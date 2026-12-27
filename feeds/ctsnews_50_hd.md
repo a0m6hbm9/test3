@@ -94,7 +94,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
 
 標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
 
@@ -162,35 +162,11 @@
 
 
 ---
-### 只有台灣人懂？　國軍影片藏注音密碼「ㄅㄊㄨㄍㄏ」 - 綜合
-
-*2026-12-26 19:30｜華視新聞網*
-
-只有台灣人懂？ 國軍影片藏注音密碼「ㄅㄊㄨㄍㄏ」
-
-國防部在臉書粉專發布一支影片，裡面出現一串注音密碼「ㄅㄊㄨㄍㄏ」，附註據說只有台灣人能一眼看懂。記者實際上街詢問，民眾幾乎都一頭霧水！有網友留言解答，原來是「把台灣顧好」，意指國軍弟兄在耶誕節，仍要堅守崗位守護家園。
-
-國軍弟兄整裝待發，即使耶誕節仍堅守崗位，但國防部這段影片，卻不斷出現一串注音ㄅㄊㄨㄍㄏ，附註據說只有台灣人，能一眼看出內容，民眾說：「拜...拜託什麼東西，我，嗯...看不出來。」，民眾說：「對，看不懂。」，欸...實在有點尷尬，街訪民眾都看不懂，這串注音文究竟是什麼意思，公布解答。
-
-民眾VS.記者說：「(把台灣顧好)，好喔，(會不會覺得這樣有點難懂)，超級難，如果這樣講的話，我覺得它是拜託我剛好。」，雖然民眾沒答出，還是有不少網友留言答出正解，也謝謝國軍弟兄不眠不休守護台灣，暖心回覆顧好台灣之餘，也記得顧好自己。
-
-不只用創意貼文，拉近與民眾的距離，國防戰力持續升級，國防部長顧立雄昨(25)日親自前往空軍台東志航基地，視察對美採購的全新F-16V，戰機交機與換訓進度，砲聲隆隆氣勢磅礡，隨著即將跨年，國防部濃縮陸海空三軍，整年度的演訓影片，從趣味的注音密碼，到精實的建軍備戰，用實際行動向國人展現，「把台灣顧好」的決心。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116194.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116193.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116191.jpg&q=75"></div>
-
-標籤：國軍、密碼、影片、注音
-
-
----
 ### 磊山保經2026年獲16項專業獎項肯定 - 產業
 
 *2026-12-24 14:07｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c4/19/f8/7e/c419f87ea52fb6adeaa2a1c76622f5d5.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"></div>
 
 磊山保經2026年在企業治理、財務管理、數位創新、人才培育、品牌傳播及社會責任等領域，共獲16項獎項及認證肯定，自2010年創立以來累計達160項。來自不同領域的肯定，不僅展現磊山各部門的專業實力，也反映企業多元且均衡發展的經營成果，其中，記錄《你 我 我們音樂會》的微電影《讓愛，成為彼此的光》，於12月22日獲頒「2026第十屆台北金鵰微電影展」網路最佳人氣獎，也是本屆唯一獲獎的保經公司。
 
@@ -206,15 +182,15 @@
 
 磊山持續將企業的專業與資源轉化為社會影響力，讓企業成長與社會共好相互成就。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/48/32/02/12/483202128bfa0f74ab3447eb1332f238.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F48%2F32%2F02%2F12%2F483202128bfa0f74ab3447eb1332f238.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5a/61/e9/18/5a61e91855291b9e7f00e378bc16f5bc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F61%2Fe9%2F18%2F5a61e91855291b9e7f00e378bc16f5bc.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110527.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110285.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109458.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
 
 標籤：公益
 
@@ -240,7 +216,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116142.jpg&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116142.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -268,7 +244,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 

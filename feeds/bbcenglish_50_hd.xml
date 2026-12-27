@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-26T21:38:10+00:00</updated>
+  <updated>2026-12-27T00:03:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -81,24 +81,34 @@
     <published>2026-12-26T13:18:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo</id>
-    <title>Watch: Are Boxing Day sales as popular as they used to be?</title>
-    <updated>2026-12-26T16:45:35+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
+    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
+    <title>Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?</title>
+    <updated>2026-12-26T23:51:05+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo"/>
-    <summary>BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.</summary>
-    <published>2026-12-26T16:45:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
+    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
+    <published>2026-12-26T23:51:05+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
-    <title>Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?</title>
-    <updated>2026-12-26T00:00:29+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
+    <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
+    <title>Korean food is having a global moment - but is struggling at home</title>
+    <updated>2026-12-26T23:05:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmgll2pn877eo"/>
-    <summary>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.</summary>
-    <published>2026-12-26T00:00:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ck987736p3v4o"/>
+    <summary>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.</summary>
+    <published>2026-12-26T23:05:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c98rrdk7p86yo</id>
+    <title>Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes</title>
+    <updated>2026-12-27T00:03:03+00:00</updated>
+    <content type="html"><![CDATA[<p>How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c98rrdk7p86yo"/>
+    <summary>How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?</summary>
+    <published>2026-12-27T00:03:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c32lldq57wppo</id>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/videos/c32lldq57wppo"/>
     <summary>The landslide in the Mandeh area caused power outages and damage to roads and vehicles.</summary>
     <published>2026-12-26T20:33:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo</id>
-    <title>From backstabbing to books: Rachel Duffy a year on from Traitors win</title>
-    <updated>2026-12-26T07:43:55+00:00</updated>
-    <content type="html"><![CDATA[<p>The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo"/>
-    <summary>The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".</summary>
-    <published>2026-12-26T07:43:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm79914yllelo</id>
@@ -191,54 +191,54 @@
     <published>2026-12-24T00:09:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
-    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
-    <updated>2026-12-25T01:25:04+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
+    <id>https://www.bbc.co.uk/news/articles/cmgll2pn877eo</id>
+    <title>Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?</title>
+    <updated>2026-12-26T00:00:29+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
-    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
-    <published>2026-12-25T01:25:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmgll2pn877eo"/>
+    <summary>How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.</summary>
+    <published>2026-12-26T00:00:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0740mk59ydo</id>
-    <title>Why TV prices are beating inflation</title>
-    <updated>2026-12-23T00:01:37+00:00</updated>
-    <content type="html"><![CDATA[<p>When most things are getting more expensive, televisions have become better value. Why is that?
+    <id>https://www.bbc.co.uk/news/articles/cmj44xpd44y1o</id>
+    <title>Was a Warwick man last in England executed for witchcraft?</title>
+    <updated>2026-12-22T06:09:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Research suggests Richard Wallton was hanged for witchcraft 40 years after the last woman.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0740mk59ydo"/>
-    <summary>When most things are getting more expensive, televisions have become better value. Why is that?</summary>
-    <published>2026-12-23T00:01:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmj44xpd44y1o"/>
+    <summary>Research suggests Richard Wallton was hanged for witchcraft 40 years after the last woman.</summary>
+    <published>2026-12-22T06:09:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqlymmdy7djko</id>
-    <title>'They could end up being your boss': The risks and rewards of workplace romances</title>
-    <updated>2026-12-22T00:01:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Many relationships start at work, despite there being a host of emotional and professional risks.
+    <id>https://www.bbc.co.uk/news/articles/cjwyylpww463o</id>
+    <title>Blind horse beats sighted rivals to national title</title>
+    <updated>2026-12-23T13:15:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Milo, a 16-year-old horse, was crowned a dressage champion at the London International Horse Show.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqlymmdy7djko"/>
-    <summary>Many relationships start at work, despite there being a host of emotional and professional risks.</summary>
-    <published>2026-12-22T00:01:13+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cjwyylpww463o"/>
+    <summary>Milo, a 16-year-old horse, was crowned a dressage champion at the London International Horse Show.</summary>
+    <published>2026-12-23T13:15:58+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6j4rr48158do</id>
-    <title>Meet Donut - a deaf cat with the world's loudest miaow</title>
-    <updated>2026-12-19T07:19:50+00:00</updated>
-    <content type="html"><![CDATA[<p>The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.
+    <id>https://www.bbc.co.uk/news/articles/c63rg228pjrpo</id>
+    <title>My £83 a year pension forecast was a shock - it's never too late to start saving</title>
+    <updated>2026-12-17T12:02:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC hears from women playing "pension catch-up", starting to make or increasing their contributions later in life.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6j4rr48158do"/>
-    <summary>The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.</summary>
-    <published>2026-12-19T07:19:50+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c63rg228pjrpo"/>
+    <summary>The BBC hears from women playing "pension catch-up", starting to make or increasing their contributions later in life.</summary>
+    <published>2026-12-17T12:02:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwnvvjrd4zn7o</id>
-    <title>Scottish dad goes viral for New York subway La Bamba performance</title>
-    <updated>2026-12-24T11:32:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment.
+    <id>https://www.bbc.co.uk/news/articles/cqdeeyj8lrn8o</id>
+    <title>Lottery winner 'believed I'd be a millionaire by 21'</title>
+    <updated>2026-12-21T15:07:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Shea Huddlestone, a painter and decorator, wins £1m on his second ever play on the National Lottery.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwnvvjrd4zn7o"/>
-    <summary>Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment.</summary>
-    <published>2026-12-24T11:32:55+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqdeeyj8lrn8o"/>
+    <summary>Shea Huddlestone, a painter and decorator, wins £1m on his second ever play on the National Lottery.</summary>
+    <published>2026-12-21T15:07:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -259,6 +259,16 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
     <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
     <published>2026-12-21T22:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/articles/cv366e94dpn1o</id>
+    <title>Another 'huge mistake' - even Maresca says Donnarumma may need rest</title>
+    <updated>2026-12-26T23:41:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/cv366e94dpn1o"/>
+    <summary>Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.</summary>
+    <published>2026-12-26T23:41:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo</id>

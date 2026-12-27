@@ -146,6 +146,44 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 2027 APEC“越南年”：越南旅游业迎来突破发展新机遇
+
+*2026-12-27 07:00*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-pho-co-hoi-an-tap-nap-du-khach-ngay-dau-nam-2026-8507419-1-7179.jpg&q=75"></div><p align="center"><em>菲律宾国际游客团在会安古镇受到热烈欢迎。图自越通社</em></p>
+
+据越通社报道，2026年，越南旅游业继续保持积极增长态势。2027年，全行业设定了接待2800万至2900万人次国际游客的目标，同时将迎来借助越南主办2027 APEC“越南年”宣传国家形象、提升旅游目的地地位的宝贵机遇。
+
+据越南国家旅游局统计，2026年越南共接待国际游客约2400万人次，同比增长13.2%；国内游客达1.52亿人次，同比增长9.4%。旅游总收入估计达1125万亿元，同比增长12.5%，而同期全球旅游业增幅预计仅为1%至2%。根据联合国旅游组织（UN Tourism）的评估，越南位居全球国际游客增长最快的国家行列。
+
+在2026年全球旅游业发展指数（TTDI）排行榜上，越南跃升7位，排名第52位。各项国际殊荣继续助力巩固越南国家旅游品牌，其中越南第7次荣膺“世界领先遗产目的地”称号，第8次获评“亚洲领先目的地”，并连续第10年蝉联“亚洲最佳高尔夫目的地”称号。
+
+越南国家旅游局局长阮重庆表示，2026年是越南通过党、政府和国会的一系列决议，持续完善旅游业发展体制和政策的重要一年。
+
+2027年，越南旅游业力争接待国内游客1.55亿人次，实现旅游总收入1250万亿元。
+
+文体与旅游部部长林氏芳青要求全部门紧扣第26号《决议》，创新思维与工作方法，严格按增长情景开展调控管理；重新优化旅游空间布局，充分发挥河内、岘港、胡志明市三大增长极的作用，并将富国岛打造成为新的增长极。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif&q=75"></div><p align="center"><em>黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社</em></p>
+
+林氏芳青部长强调，要充分利用2027 APEC“越南年”大力推广国家旅游品牌；推动韩国客源市场恢复增长；深度挖掘2026—2027年越中旅游合作年及2027—2028年越日旅游合作年潜能。全部门须将旅游与文化、文化产业紧密结合，不断提升人力资源素质，并推进基于数据的治理模式创新。
+
+2027 APEC“越南年”——提升越南旅游品牌影响力的契机
+
+BestPrice旅游公司营销总监裴清秀认为，接待2800万至2900万人次国际游客的目标具备现实基础，但要求在2026年预计2400万人次的基础上保持约17%至21%的增速。越南在签证政策、航线网络及APEC辐射效应方面拥有明显优势。为实现这一目标，越南仍需加大重点客源市场推广力度，拓展客源市场，完善基础设施，开发更具竞争力的旅游产品。同时，应着力提高游客人均消费水平，延长游客停留时间，提升回头客比例。
+
+裴清秀指出，2027 APEC“越南年”既是机遇，也是对国际游客接待能力的全面检验。企业需要推进服务标准化，提升外语水平和跨文化沟通能力，并加大技术投入。越南旅游业必须推动竞争优势从“拼价格”转向“重品质、求差异、深文化体验”。
+
+Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委员会副主任范海鹏认为，APEC为接触占全球GDP总量62%的21个成员经济体开辟了广阔空间。其中，中国、韩国、日本、美国、澳大利亚、加拿大和新加坡均是越南重要的客源市场。
+
+范海鹏将2027 APEC“越南年”比作一场超大规模的营销策略，能够在会前、会中及会后持续吸引客流。目前，Bluetour正着力打造高端度假及结合文化体验的邮轮旅游产品；积极对接国际合作伙伴，储备熟悉市场的专业人才及西班牙语导游。同时，企业大力推进运营流程数字化，目前数字化率已达约85%。
+
+主办2027 APEC“越南年”为越南宣传国家形象、拓展国际市场创造了难得契机。最终成效取决于能否将盛会的辐射效应切实转化为具竞争力的产品与服务，从而推动越南旅游业迈上新台阶。
+
+標籤：2027 APEC“越南年”、越南旅游业、国际游客、越南国家旅游局、阮重庆、林氏芳青、第26号《决议》、富国岛、黑婆山国家旅游区、BestPrice
+
+
+---
 ### 越南人口日：老龄化挑战如何转化为银发经济机遇
 
 *2026-12-27 06:00*
@@ -291,36 +329,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 会议期间，政府总理黎明兴向部分集体和个人颁发二等劳动勋章和政府竞赛旗。政府常务副总理范家足向建设部部分集体和个人颁发政府总理奖状。
 
 標籤：黎明兴、基础设施建设、经济增长、建设部、战略性交通基础设施、现代物流体系、南北高速公路东段、隆城机场、嘉平机场、南北高速铁路
-
-
----
-### 国会主席陈青敏：大型民营企业集团应发挥先锋作用 带动越南企业共同发展
-
-*2026-12-26 16:41*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg&q=75"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
-
-据越通社报道，12月26日，国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式上发表讲话，建议马山等大型民营企业集团继续发挥带动国内企业共同发展的先锋作用，加大科技创新和数字化转型力度，为建设独立自主、深度融入国际经济的越南经济作出贡献。
-
-陈青敏主席指出，党中央政治局关于发展民营经济的第68号《决议》和关于推动科技、创新及国家数字化转型实现突破的第57号《决议》，为企业发展带来新机遇，也提出了更高要求。大型民营企业集团应发挥促进国内企业共同成长的引领和带动作用。
-
-马山集团30年的发展历程见证了越南经济的重要变化。从调味品生产起步，该集团逐步拓展至消费品、零售和高科技材料领域，不断扩大经营规模，提升生产经营和管理能力，积极参与全球价值链。集团打造了多个越南知名品牌，创造就业岗位，连接供应链合作伙伴，并为国家财政作出贡献。
-
-陈青敏主席建议，马山集团继续坚持以市场和消费者需求为导向，严把产品质量和安全关，维护消费者权益，提升越南品牌在国内外市场的竞争力；加大科技、人工智能和数字化转型投入，将其应用于企业管理、生产和供应链，积极开展“全民数字扫盲”运动，提高劳动生产率，推动越南品牌走向国际市场。
-
-他同时强调，该集团应加强与中小企业、个体工商户和生产者的合作，为农村及困难地区创造更多发展机会；严格遵守法律法规，坚持透明治理，兼顾企业、国家、劳动者和社会各方利益，重视环境保护和员工福祉，积极履行社会责任。
-
-马山集团董事会主席阮登光表示，企业规模越大，肩负的消费者责任、社会责任和国家责任就越重。集团将继续坚持以消费者为中心，加大科技创新和数字化转型投入，增强越南产品和品牌的竞争力，弘扬自力更生、自强不息精神，坚持依法经营、透明治理，实现可持续发展。
-
-马山集团总经理丹尼·黎（Danny Le）介绍，集团1996年从调味品生产起步，经过30年发展，已成为业务涵盖消费品、零售和高科技材料的民营经济集团。目前，马山消费品公司的产品覆盖越南约98%的家庭；WinCommerce拥有6000多家超市和门店，与近2000家供应商合作，销售3万多种越南商品。数字平台Retail Supreme则连接约32万个零售合作伙伴，推动分销体系现代化。
-
-2020年至2025年，马山集团累计上缴国家财政29.185万亿元，其中2025年超过4.6万亿元。马山高科技材料公司积极参与越南资源深加工和全球工业供应链，2026年营业收入预计约14亿美元，主要来自出口。
-
-丹尼·黎总经理表示，集团通过与国际伙伴合作，引进资金、技术和先进管理经验，为拓展业务、提升竞争力和深入参与全球价值链奠定了基础。
-
-仪式上，陈青敏主席代表越南党和国家领导人向马山集团股份公司授予一级劳动勋章。政府副总理胡国勇向马山消费品股份公司董事会成员、高级副总经理阮黄燕和负责产品研发的副总经理黎氏娥颁发政府总理奖状。
-
-標籤：陈青敏、马山集团（Masan）、一级劳动勋章、民营企业、第68号《决议》、第57号《决议》、阮登光、丹尼·黎（Danny Le）、胡国勇、西贡解放日报
 
 
 ---
@@ -510,6 +518,36 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 国会主席陈青敏：大型民营企业集团应发挥先锋作用 带动越南企业共同发展
+
+*2026-12-26 16:41*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg&q=75"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
+
+据越通社报道，12月26日，国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式上发表讲话，建议马山等大型民营企业集团继续发挥带动国内企业共同发展的先锋作用，加大科技创新和数字化转型力度，为建设独立自主、深度融入国际经济的越南经济作出贡献。
+
+陈青敏主席指出，党中央政治局关于发展民营经济的第68号《决议》和关于推动科技、创新及国家数字化转型实现突破的第57号《决议》，为企业发展带来新机遇，也提出了更高要求。大型民营企业集团应发挥促进国内企业共同成长的引领和带动作用。
+
+马山集团30年的发展历程见证了越南经济的重要变化。从调味品生产起步，该集团逐步拓展至消费品、零售和高科技材料领域，不断扩大经营规模，提升生产经营和管理能力，积极参与全球价值链。集团打造了多个越南知名品牌，创造就业岗位，连接供应链合作伙伴，并为国家财政作出贡献。
+
+陈青敏主席建议，马山集团继续坚持以市场和消费者需求为导向，严把产品质量和安全关，维护消费者权益，提升越南品牌在国内外市场的竞争力；加大科技、人工智能和数字化转型投入，将其应用于企业管理、生产和供应链，积极开展“全民数字扫盲”运动，提高劳动生产率，推动越南品牌走向国际市场。
+
+他同时强调，该集团应加强与中小企业、个体工商户和生产者的合作，为农村及困难地区创造更多发展机会；严格遵守法律法规，坚持透明治理，兼顾企业、国家、劳动者和社会各方利益，重视环境保护和员工福祉，积极履行社会责任。
+
+马山集团董事会主席阮登光表示，企业规模越大，肩负的消费者责任、社会责任和国家责任就越重。集团将继续坚持以消费者为中心，加大科技创新和数字化转型投入，增强越南产品和品牌的竞争力，弘扬自力更生、自强不息精神，坚持依法经营、透明治理，实现可持续发展。
+
+马山集团总经理丹尼·黎（Danny Le）介绍，集团1996年从调味品生产起步，经过30年发展，已成为业务涵盖消费品、零售和高科技材料的民营经济集团。目前，马山消费品公司的产品覆盖越南约98%的家庭；WinCommerce拥有6000多家超市和门店，与近2000家供应商合作，销售3万多种越南商品。数字平台Retail Supreme则连接约32万个零售合作伙伴，推动分销体系现代化。
+
+2020年至2025年，马山集团累计上缴国家财政29.185万亿元，其中2025年超过4.6万亿元。马山高科技材料公司积极参与越南资源深加工和全球工业供应链，2026年营业收入预计约14亿美元，主要来自出口。
+
+丹尼·黎总经理表示，集团通过与国际伙伴合作，引进资金、技术和先进管理经验，为拓展业务、提升竞争力和深入参与全球价值链奠定了基础。
+
+仪式上，陈青敏主席代表越南党和国家领导人向马山集团股份公司授予一级劳动勋章。政府副总理胡国勇向马山消费品股份公司董事会成员、高级副总经理阮黄燕和负责产品研发的副总经理黎氏娥颁发政府总理奖状。
+
+標籤：陈青敏、马山集团（Masan）、一级劳动勋章、民营企业、第68号《决议》、第57号《决议》、阮登光、丹尼·黎（Danny Le）、胡国勇、西贡解放日报
+
+
+---
 ### 自2027年1月1日起，商品和服务增值税税率恢复至10%
 
 *2026-12-26 16:24｜刘水*
@@ -527,28 +565,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 为确保自2027年1月1日起统一、规范实施相关政策，财政部已发文要求税务局、海关局做好通知、宣传和组织落实工作。
 
 標籤：增值税、10%税率、《增值税法》、2025年第204号《决议》、财政部、税务局、海关局、西贡解放日报
-
-
----
-### 同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言
-
-*2026-12-26 16:06｜富银*
-
-12月26日，同奈市春禄坊公安表示，经核实，社交网上流传的“女子在春禄工业区遭艾滋病毒感染者持刀袭击”的消息并不属实。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fimage-1225-9873png-6054.jpg&q=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
-
-此前，春禄坊公安在开展网络动态监测工作时，发现一个名为“T.A”的Facebook账号发布消息称，在春禄工业区风筝放飞道路区域，有艾滋病毒感染者持带血的刀具划伤自己的大腿，以此威胁并对女性实施性侵。
-
-经实地核查，职能力量确认并不存在帖文所述事件。坊公安继续调查，查明账号持有人为T.A.T（2012年出生，姓名已作更改），是当地一所小学和初中学校的学生。
-
-在家属见证下接受警方询问时，T.承认自己听到他人转述的消息，尚未核实便将其发布到班级群组。随后，该内容继续在社交媒体上传播。
-
-由于T.年龄尚小、法律意识有限，坊公安对其进行宣传教育和提醒，并要求删除相关帖文。T.及其家属承诺不再重犯。
-
-通过此事，春禄坊公安提醒民众，不要发布或转发未经核实的信息，尤其是涉及社会治安、可能影响公众心理的内容。
-
-標籤：同奈市、春禄坊公安、春禄工业区、驳斥传言、艾滋病病毒感染者、持刀袭击、社交网、宣传教育、西贡解放日报
 
 
 ---
@@ -760,6 +776,28 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
+### 同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言
+
+*2026-12-26 16:06｜富银*
+
+12月26日，同奈市春禄坊公安表示，经核实，社交网上流传的“女子在春禄工业区遭艾滋病毒感染者持刀袭击”的消息并不属实。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fimage-1225-9873png-6054.jpg&q=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
+
+此前，春禄坊公安在开展网络动态监测工作时，发现一个名为“T.A”的Facebook账号发布消息称，在春禄工业区风筝放飞道路区域，有艾滋病毒感染者持带血的刀具划伤自己的大腿，以此威胁并对女性实施性侵。
+
+经实地核查，职能力量确认并不存在帖文所述事件。坊公安继续调查，查明账号持有人为T.A.T（2012年出生，姓名已作更改），是当地一所小学和初中学校的学生。
+
+在家属见证下接受警方询问时，T.承认自己听到他人转述的消息，尚未核实便将其发布到班级群组。随后，该内容继续在社交媒体上传播。
+
+由于T.年龄尚小、法律意识有限，坊公安对其进行宣传教育和提醒，并要求删除相关帖文。T.及其家属承诺不再重犯。
+
+通过此事，春禄坊公安提醒民众，不要发布或转发未经核实的信息，尤其是涉及社会治安、可能影响公众心理的内容。
+
+標籤：同奈市、春禄坊公安、春禄工业区、驳斥传言、艾滋病病毒感染者、持刀袭击、社交网、宣传教育、西贡解放日报
+
+
+---
 ### 春泰山乡一处仓库发生猛烈火灾
 
 *2026-12-26 15:56*
@@ -882,18 +920,6 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
-### 尼日利亚发生踩踏事件致19人死亡
-
-*2026-12-26 11:40｜洪泽华*
-
-据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
-
-標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
-
-
----
 ### 对多种欠税场合暂缓实施限制出境措施
 
 *2026-12-26 11:28｜刘水*
@@ -1009,6 +1035,18 @@ The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
 標籤：特选菜单跨年盛宴尽享节庆风味、特选菜单、节庆风味、跨年盛宴、特选节庆风味、跨年、Union Square、The Grand Festive Menu、圣诞、朋友欢聚
+
+
+---
+### 尼日利亚发生踩踏事件致19人死亡
+
+*2026-12-26 11:40｜洪泽华*
+
+据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+
+標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
 
 
 ---
@@ -1352,7 +1390,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9639-4240-1999.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
 
 这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
 
@@ -1558,7 +1596,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 阮氏波（证件姓名：Nguyễn Thị Ba），77岁，现与丈夫居住在西宁省（原隆安省）美禄乡顺南邑。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_22/img-6309-6486-2914.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_22%2Fimg-6309-6486-2914.jpeg&q=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
 
 阮氏波患有高血压20多年，疫情期间开始出现肾病，当时仅靠服药控制病情。两年多前，肾病逐渐恶化，必须接受洗肾治疗，至今一直在7A军医医院洗肾，每周3次。由于病情严重，也引发其他并发症，包括高血压、甲状腺肿及心脏衰竭等。每月医疗费用约需600万元，对家庭而言是一笔沉重的负担。
 
@@ -1588,7 +1626,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 自2026年12月14日至2026年12月18日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_03_02/trai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
 
 捐给陈美珍 : 许福麟 200万元；诗敏-诗意、宝珊、Chen Shu Hui 各 100万元；伟成合家-福名氏、 全兴隆 各50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi 、李文丽、Thái Minh Hưng、Kitty-定慧(回向已故先姐) 各30万元；陈坚强、宗惠琼、戚海欣、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；迥向已故父母、福名氏 (编号997) 各15万元；标哥、福名氏 (编号981)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、洪婉霞、仲玲、大梅姐、锺秀娴、曹胜智 各10万元；合共1070万元。
 
@@ -1657,108 +1695,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 40年的革新事业推动越南旅游业发展成为全球增长领先的旅游目的地，2026年前11个月接待游客近2160万人次。在第26号《决议》的指引下，未来越南旅游业将全面推进体制、技术和绿色发展规范方面的重构，朝着建设高质量尖端经济产业的目标迈进。
 
 標籤：越南、美国、旅游业、旅游目的地、国际游客、“世界领先遗产目的地”称号、联合国教科文组织、世界遗产、美食文化、三轮车
-
-
----
-### 顺化旅游——从文化目的地迈向独具特色的遗产之城
-
-*2026-12-26 04:35*
-
-2026年前11个月，顺化市接待游客728万人次，旅游收入达18.47万亿元。顺化正通过创新举措为遗产价值注入新活力，依托古都底蕴，致力于建设保护与发展并行的特色遗产城市。
-
-旅游业继续成为顺化市经济社会发展中的一大亮点。2026年前11个月，该市预计接待游客728万人次，同比增长24.6%；其中国际游客约225万人次，增长28.3%。旅游收入达18.47万亿元，增长57.3%，表明旅游资源开发效能不断提升，旅游业的经济效益也呈现积极增长态势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhue-mien-tinh-lang-cua-du-lich-viet-8735137-1-9358.jpg&q=75"></div><p align="center"><em>2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发</em></p>
-
-这一成果得益于遗产保护、修复和价值弘扬方面的持续投入，基础设施的改善，旅游产品的多样化以及各类文化节庆活动的举办。四季顺化艺术节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。
-
-顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。历史价值、社区文化与自然景观的交融塑造了独特魅力，为开发有深度的旅游产品提供了优势。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F201-7477.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F202-9640.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F60-9998.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F27-9123.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F46-579.jpg&q=75"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
-
-除资源优势外，创新开发模式正为目的地增添新吸引力。节庆、艺术演出、互动体验与数字技术的应用，让游客不仅停留在观光层面，更能亲身探索并与遗产互动；传统艺术与当代创意的结合，也拓宽了外界接触顺化文化的渠道。
-
-这一发展方向得到了多项方针政策的有力支撑，其中包括关于发展文化的第80号《决议》和关于发展旅游业的第26号《决议》。顺化市坚持以人民为中心，鼓励艺人、厨师、企业和个体工商户共同参与目的地品牌建设，致力于让每一位顺化市民都成为文化大使。
-
-为保持增长势头并提升竞争力，顺化需高效开发资源、丰富产品供给、拓展客源市场并提升服务质量。越南国家旅游局局长阮重庆强调，要加强与国内主要中心城市及国际市场的航空联通；发挥遗产旅游和会奖旅游（MICE）优势，开发专题产品，打造相互衔接的旅游体验线路，旨在吸引更多游客并延长游客停留时间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046-2273.jpg&q=75"></div><p align="center"><em>越南国家旅游局局长阮重庆。图自越通社</em></p>
-
-加大对基础设施和高端住宿设施的投入、提升服务质量，也是满足高消费客群需求的重要举措。
-
-越南文化、体育与旅游部部长林氏芳清认为，顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。
-
-这一方向要求深入研究各市场尤其是国际客源的需求与特点，打造契合细分市场的产品，提升旅游人力资源质量，同时为企业和社区共同参与创造条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F21088adddf1349ee8b2d6d4ca4ad180e-4506.jpg&q=45"></div>
-
-宣传推广需突出重点，紧扣产品和目标市场，运用数据评估宣传推广成效，推进数字化转型与遗产数字化，以拓宽公众接触和体验顺化文化的渠道。
-
-据越南文化、体育与旅游部部长林氏芳清表示：“顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Favar-thanh-6485.png&q=75"></div>
-
-立足遗产基础，顺化正着力挖掘会奖旅游、文化产业、美食及生态旅游等潜力领域。古都遗迹群与会议、活动设施的结合，为促进会奖旅游发展并实现客源多元化创造了空间。美术、手工艺、美食、时尚与设计有望成为重要基石，赋予文化产业及创意经济产品独特吸引力。目前，部分相关模式已在古都遗迹群内实施，有助于将创意元素融入遗产空间。
-
-美食是得到顺化政府重视的特色优势。顺化正准备申报2027年联合国教科文组织创意城市网络，申报领域为美食。此外，活态美食博物馆、顺化集市与厨房探索之旅、顺化府邸饮食、素食及禅文化等创意构想，有望打造出独具特色的体验。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fdu-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632-7776.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485-1253.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756-1044.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757-5434.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924-9878.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Ffestival-hue-2024-le-hoi-am-thuc-chay-7421761-3484.jpg&q=75"></div><p align="center"><em>美食是顺化市重点发展的旅游优势。图自越通社</em></p>
-
-开展遗产经济价值评估研究也开辟了新路径。若获政府批准，遗产总经济价值（TEV）评估方案将率先在顺化古都实施，成为越南8项世界遗产系列评估项目中的首个试点，助力精准识别遗产对经济社会发展的价值与贡献。
-
-除核心遗产区外，陵姑—景阳国家旅游区正向滨海地带拓展发展空间。四季顺化艺术节以及包括越韩艺术交流项目在内的各类当代文化活动与国际交流，持续对年轻游客和外国游客保持强劲吸引力。
-
-越南文化、体育与旅游部与顺化市签署的2026—2030年文化、体育与旅游发展协调行动计划，为新阶段指明了方向，其中明确将旅游业确立为支柱经济产业。
-
-越南国家旅游局重点支持顺化推进跨区域旅游联动、打造专题产品、遴选重点市场并加强地方协作，其中重点是协同推进陵姑—景阳国家旅游区开发，力争按照《2021—2030年时期及2045年愿景越南旅游系统规划》获得认定，同时协助制作多媒体宣传内容及联动推广项目。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-dai-noi-hue-net-co-kinh-ben-dong-song-huong-7972756-2671.jpg&q=75"></div><p align="center"><em>顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F16-6576.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F30-5220.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F41-2645.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F40-9931.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-201-2822.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnenet-714.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801-3583.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F29-8812.jpg&q=50"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F54-8820.jpg&q=75"></div>
-
-顺化市始终坚持将本市建设成为文化、遗产、绿色、智慧且可持续的城市，将文化特色保护与城市发展、旅游业、服务业发展及生活质量提升紧密结合。该市将继续发展文化产业与创意经济，提升顺化文化节（Festival Huế）品牌影响力，举办国家级和国际级文化、体育活动，并将“越南文化日”打造成年度活动。
-
-顺化市文化、体育与旅游厅厅长黎明仁表示：“守护文化不仅是保护遗产，更是培育城市的文化气质、激活发展资源、打造可持续发展动能；保护是为了守住文化特色，弘扬是为了让遗产价值在社区中永续传承。”
-
-2026年的增长数据是一个积极信号，但顺化的长远目标不仅在于吸引更多游客，更在于打造有深度、难忘的旅行体验，鼓励游客延长停留时间、深入探索。当保护与创新同行、遗产融入生活、民众成为发展主体，顺化有望进一步确立其作为越南特色遗产城市的地位，让历史价值持续为未来赋能。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F721-4960.jpg&q=75"></div><p align="center"><em>游客参观世界文化遗产——顺化古都遗迹群内的顺化京城旗台。图自越通社</em></p>
-
-標籤：顺化旅游、遗产之城、四季顺化艺术节、第80号《决议》、第26号《决议》、阮重庆、林氏芳清、创意城市网络、遗产总经济价值（TEV）、陵姑—景阳国家旅游区
 
 
 ---
@@ -2020,7 +1956,7 @@ quangcaohoavan09@gmail.com;
 
 12月24日，俄罗斯宣布禁止146名欧洲人入境，以回应欧盟（EU）对俄实施的第22轮制裁。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/nga-9957jpg-6309.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fnga-9957jpg-6309.jpg&q=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
 
 据俄罗斯塔斯社报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，禁止入境名单已扩大，涵盖欧盟机构、欧盟成员国以及其他一些支持布鲁塞尔对俄制裁政策的欧洲国家的代表。
 
@@ -2044,7 +1980,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日在接受美国全国广播公司电话采访时表示，美国将评估是否对古巴采取军事行动，并将在未来几周内作出决定。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/sggp-donald-trump-fglqjpg-8065.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fsggp-donald-trump-fglqjpg-8065.jpg&q=75"></div><p align="center"><em>美国总统特朗普</em></p>
 
 据报道，当被问及美国军事介入古巴的可能性时，特朗普总统说，“我们目前还不清楚，但在接下来的几周内我们会弄清楚的”。
 
@@ -2068,7 +2004,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-25 08:38*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/qt1-7098.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年3月29日，以色列袭击黎巴嫩首都贝鲁特南部哈雷特赫赖克地区后，建筑物冒出浓烟。图：新华社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fqt1-7098.jpg&q=75"></div><p align="center"><em>2026年3月29日，以色列袭击黎巴嫩首都贝鲁特南部哈雷特赫赖克地区后，建筑物冒出浓烟。图：新华社/越通社</em></p>
 
 据越通社报道，岁序更替，2026年即将落下帷幕，2027年的新篇章即将开启。值此辞旧迎新之际，越通社盘点并推出2026年十大国际新闻。
 
@@ -2076,33 +2012,33 @@ quangcaohoavan09@gmail.com;
 
 自2月28日起，美国和以色列对伊朗发动军事袭击，导致伊朗最高精神领袖阿里·哈梅内伊及多名伊朗高级领导人身亡，加之地区国家之间相互开展军事报复行动；美国对委内瑞拉进行军事干预并于1月3日抓捕总统尼古拉斯·马杜罗。这些事件加剧了中东和拉美地区的地缘政治紧张局势。上述事态进一步加剧全球动荡，扰乱石油运输，特别是经由霍尔木兹海峡的石油运输，推高能源价格，威胁全球能源安全，同时造成供应链中断，给世界贸易和经济增长带来巨大压力。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN3fVlGQIsW_Iz732DqGNEND/vnanet_qt2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，俄罗斯、乌克兰和美国在阿联酋首都阿布扎比举行三方谈判。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN3fVlGQIsW_Iz732DqGNEND%2Fvnanet_qt2.jpg.avif&q=75"></div><p align="center"><em>2026年11月10日，俄罗斯、乌克兰和美国在阿联酋首都阿布扎比举行三方谈判。图：新华社/越通社发</em></p>
 
 在俄乌双方继续加大实地军事行动力度的背景下，各方加强外交努力，寻求解决俄乌冲突的办法。在美俄乌三方于瑞士日内瓦以及阿联酋阿布扎比举行的各场会谈，以及美中俄三方在于中国深圳举行的2026年APEC领导人会议周期间召开的领导人会晤之后，俄罗斯和乌克兰在大规模交换战俘以及围绕圣诞节和2027年新年分三个阶段实施停火等方面取得了一些进展。然而，双方在核心问题上的分歧仍未缩小，和平前景依然面临诸多障碍。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1O4H1SIoMMiho9_8l9LYz3/vnanet_qt3.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>韩国位于首都首尔以南60公里处的平泽货运港全景。图：韩联社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1O4H1SIoMMiho9_8l9LYz3%2Fvnanet_qt3.jpg.avif&q=60"></div><p align="center"><em>韩国位于首都首尔以南60公里处的平泽货运港全景。图：韩联社/越通社</em></p>
 
 得益于人工智能（AI）投资浪潮为增长创造新动力，国际货币基金组织（IMF）认为全球经济增长3.1%，而经济合作与发展组织（OECD）预测增长3.2%。尽管如此，全球经济增长仍较2025年的3.5%放缓，原因是中东地缘政治动荡引发能源“冲击”，美国新税收政策扰乱贸易活动。黄金价格升至每盎司5595美元（1月29日）；通胀预计为4.7%，迫使各国央行长期维持高利率水平。增长分化明显，优势属于能源出口国和AI供应链领先国家，而燃料进口国承受更大压力。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1hSQzFlEH8SyVcHMiu1dez/vnanet_qt4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月3日，美国伊利诺伊州芝加哥中期选举中的选民正在投票。图：美国联合通讯社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1hSQzFlEH8SyVcHMiu1dez%2Fvnanet_qt4.jpg.avif&q=75"></div><p align="center"><em>2026年11月3日，美国伊利诺伊州芝加哥中期选举中的选民正在投票。图：美国联合通讯社/越通社发</em></p>
 
 11月3日的中期选举使美国政坛出现转折，民主党夺得众议院和参议院控制权，终结共和党的多数地位，改变国会权力格局，影响法案、预算的通过以及现任政府的立法优先事项。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN21N2XTn7rUu-3AG6hHENWh/vnanet_qt5.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>澳大利亚遭遇大规模网络攻击浪潮。图中：伍尔沃斯集团正应对网络攻击造成的后果，该攻击导致1400万客户记录泄露。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN21N2XTn7rUu-3AG6hHENWh%2Fvnanet_qt5.jpg.avif&q=75"></div><p align="center"><em>澳大利亚遭遇大规模网络攻击浪潮。图中：伍尔沃斯集团正应对网络攻击造成的后果，该攻击导致1400万客户记录泄露。图：越通社</em></p>
 
 人工智能（AI）的爆发推动各国战略竞争，同时加剧对安全、网络安全的担忧以及AI失控的风险。针对美国机场、欧洲和澳大利亚超市系统以及科技集团等关键基础设施的一系列事件和网络攻击，提出治理挑战。在11月巴黎和平论坛上，法国提出AI安全国际合作倡议，旨在建立共同治理原则和机制，确保AI安全、负责任发展。在美国举行的G20峰会也警告AI带来的经济风险，并呼吁制定国际规则以有效管控AI。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1FDNAOvUht7zPySKnRoQLP/vnanet_qt6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月11日，西班牙巴塞罗那民众参加游行，要求改善生活条件和住房可及性。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN1FDNAOvUht7zPySKnRoQLP%2Fvnanet_qt6.jpg.avif&q=75"></div><p align="center"><em>2026年11月11日，西班牙巴塞罗那民众参加游行，要求改善生活条件和住房可及性。图：新华社/越通社发</em></p>
 
 欧洲经历了充满挑战的一年，经济增长停滞不前，生活成本和能源价格居高不下，加剧了社会动荡，并在多个国家引发抗议和罢工浪潮；俄乌冲突带来的成本增加了安全和国防压力，与此同时，极右翼势力不断扩大影响力，影响政治格局，并进一步加剧了地区分裂。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0NMWsfkeyXOGvevKhmLKjR/vnanet_anh-bia.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月3日，阿根廷圣克鲁斯省冰川国家公园内的佩里托莫雷诺冰川全景。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0NMWsfkeyXOGvevKhmLKjR%2Fvnanet_anh-bia.jpg.avif&q=75"></div><p align="center"><em>2026年1月3日，阿根廷圣克鲁斯省冰川国家公园内的佩里托莫雷诺冰川全景。图：新华社/越通社发</em></p>
 
 气候变化形势日趋复杂，全球气温较工业化前水平首次超过升高2摄氏度的门槛。厄尔尼诺现象增强，加剧了热浪、干旱、森林火灾、山洪暴发、山体滑坡等极端天气事件，造成严重损失。其中，委内瑞拉6月发生的地震造成6500多人死亡、近1.7万人受伤；尼泊尔8月发生的冰雪崩塌并引发山洪，造成4568人死亡（截至12月24日）。《联合国气候变化框架公约》第三十一次缔约方大会（COP31）期间，各方在气候资金、化石燃料和减排路线图等问题上存在分歧，表明全球应对气候变化合作仍面临诸多障碍。
 
 八、 “阿耳忒弥斯二号”任务标志着人类探索月球取得新进展
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN25CtZtAreuB8kibARm7cVH/vnanet_qt8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>阿尔忒弥斯二号乘组于2026年4月6日从猎户座飞船上拍摄的“地落”照片。图：共同社/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN25CtZtAreuB8kibARm7cVH%2Fvnanet_qt8.jpg.avif&q=75"></div><p align="center"><em>阿尔忒弥斯二号乘组于2026年4月6日从猎户座飞船上拍摄的“地落”照片。图：共同社/越通社</em></p>
 
 美国国家航空航天局（NASA）的“阿耳忒弥斯二号”任务于4月将4名宇航员送往月球轨道飞行，标志着半个多世纪以来，人类首次执行飞往月球方向、飞越地球低轨道范围的载人飞行任务。这是对“猎户座”飞船及发射系统的一次重要测试，同时也为人类重返月球、实现长期驻留以及拓展深空探索活动奠定了基础。
 
@@ -2112,7 +2048,7 @@ quangcaohoavan09@gmail.com;
 
 十、2026年世界杯以空前规模创下历史性里程碑
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV/vnanet_qt10.jpg.avif?w=800&ssl=1&quality=55"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbaogprJ-EJQJe3USpdIAgEN0goG9hOeLJpnUMOE-0C5kV%2Fvnanet_qt10.jpg.avif&q=35"></div><p align="center"><em>西班牙队夺得2026年世界杯冠军的时刻，距该队2010年首次登上世界之巅已过去16年。图：新华社/越通社发</em></p>
 
 2026年世界杯决赛阶段比赛于6月11日至7月19日在美国、加拿大和墨西哥的16座城市举行，标志着世界足球史上的一个重大转折点：参赛球队首次从32支增加至48支，比赛场次也从64场增至104场。西班牙队第二次夺得冠军。传奇球星莱昂内尔·梅西于8月底宣布退出国家队，时年39岁，因此这可能是他的最后一届世界杯。
 
@@ -2138,7 +2074,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，新加坡警方12月24日凌晨发布消息称，一名40岁的印度籍巴士司机23日晚在多条高速公路上危险驾驶，并连续撞击其他车辆。警方在多次警告无效后开枪制止，该司机随后因伤势过重死亡。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_24/screenshot-2026-08-27-142833-9605-876-4166.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fscreenshot-2026-08-27-142833-9605-876-4166.png&q=75"></div>
 
 新加坡警方在一份声明中表示，警方于23日18时50分左右接到求助电话，随后展开追踪，并疏导周边交通。初步调查显示，该男子有精神疾病史，事发时有精神状态异常的迹象。
 
@@ -2160,7 +2096,7 @@ quangcaohoavan09@gmail.com;
 
 *2026-12-24 14:10*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9630-2004-3537.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9630-2004-3537.jpg&q=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
 
 据新华社报道，中国商务部12月24日对外发布，在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。双方将根据各自国内程序，适时公布落实延期的相关公告。
 
@@ -2186,7 +2122,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报导，俄罗斯国防部24日凌晨通报说，莫斯科时间24日至26日，俄军在特别军事行动的整条交火线上实施临时停火。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_24/617980285071163-2742-7498-8851-6533.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄军临时停火。图源：rbc.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2F617980285071163-2742-7498-8851-6533.jpg&q=75"></div><p align="center"><em>俄军临时停火。图源：rbc.ru</em></p>
 
 通报说，根据俄武装力量最高统帅决定，俄方将在乌克兰特别军事行动区域实施停火，停火时间为莫斯科时间2026年12月24日零时1分至12月26日零时1分。特别军事行动区域内的俄联合部队集群指挥部已下达命令，要求在上述时间段内确保整个接触线全面停火，并停止对乌克兰领土纵深的打击。停火期间，俄武装力量将在乌克兰全境停止一切炮击、导弹袭击、空袭，停止使用各类远程高精度武器和无人机。
 
@@ -2206,7 +2142,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，联合国大会12月23日通过决议，任命主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9604-4998-8451.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9604-4998-8451.jpg&q=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
 
 安理会12月21日通过决议，建议联大任命波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，并决定不考虑任命波拉德为下一任联合国秘书长。联大决议根据安理会推荐作出任命，任期与安理会推荐一致。联大决议强调，遴选和任命下一任秘书长的程序将继续进行。
 
@@ -2230,7 +2166,7 @@ quangcaohoavan09@gmail.com;
 
 12月23日，美国总统特朗普发出警报称，一项旨在阻止包括中国在内的美国竞争对手获取美方最先进芯片的法案，一旦获批成为正式法律，可能会引发一场大规模贸易战。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/tq-9473-8796-8152-8360.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Ftq-9473-8796-8152-8360.jpeg&q=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
 
 美国总统在发送给《华尔街日报》的一则信息中直言，当前芯片市场正处于急剧下滑态势，同时警报该项相关法案恐将引爆大规模贸易冲突，甚至给美国国内农民带来严重负面冲击，阻碍中方扩大进口美国农产品。
 
@@ -2274,7 +2210,7 @@ quangcaohoavan09@gmail.com;
 
 据俄罗斯RT电视台报道，瑞典知名汽车制造商沃尔沃汽车（Volvo Cars）近日宣布，计划出售其位于比利时根特市（Ghent）工厂的大部分股权，同时将其位于中国成都的工厂转让给吉利集团旗下子公司。这两项交易均属于沃尔沃更广泛的重组战略，旨在降低生产成本。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075001-3035-6854.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075001-3035-6854.jpg&q=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
 
 根据沃尔沃汽车于12月22日发布的公告，根特工厂将通过沃尔沃汽车、吉利汽车和吉利控股共同成立的合资企业，转型为多品牌生产中心。
 
@@ -2304,7 +2240,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，12月22日， 美国总统特朗普22日在佛罗里达州海湖庄园会见以色列新任总理艾森科特。特朗普在会晤后表示，目前没有立即针对伊朗采取新军事行动的计划。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075019-661-8203.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列总理加迪·艾森科特（左）于12月14日在议会会议上。图片：新华社（THX）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075019-661-8203.jpg&q=75"></div><p align="center"><em>以色列总理加迪·艾森科特（左）于12月14日在议会会议上。图片：新华社（THX）</em></p>
 
 这是艾森科特就任以色列总理后，美以领导人首次面对面会晤。
 
@@ -2338,7 +2274,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社12月21日报道，据法国《回声报》21日报道，法国初创企业Alatyr计划利用机器人在距地面约800公里的太空轨道上组装模块化数据中心，以满足日益增长的人工智能算力需求，并为地面信息系统提供应急保障。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
 
 该公司在其官网介绍说，公司正在研发一款配备三条机械臂的机器人，其中两条机械臂用于沿着数据中心的整体结构移动，另一条用于组装。按照设想，机器人将在无人干预的情况下，在轨自主组装长度可达240米的太空数据中心。
 
@@ -2362,13 +2298,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
@@ -2382,7 +2318,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月21日（美国东部时间），美国众议院以331票赞成、0票反对的结果表决通过收紧先进芯片出口管制的法案，以阻止中国获取美国敏感的半导体技术。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/gw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fgw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg&q=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
 
 据美国媒体报道，该法案已提交美国总统唐纳德·特朗普审议签署颁布。
 

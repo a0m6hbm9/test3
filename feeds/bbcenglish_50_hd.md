@@ -54,19 +54,27 @@ The unusual sight saw a series of curling waves appear in the sky, mirroring tho
 
 
 ---
-### Watch: Are Boxing Day sales as popular as they used to be?
+### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
 
-*2026-12-26 16:45*
+*2026-12-26 23:51*
 
-BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.
+How much attention did you pay to what happened in the world over the past seven days?
 
 
 ---
-### Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?
+### Korean food is having a global moment - but is struggling at home
 
-*2026-12-26 00:00*
+*2026-12-26 23:05*
 
-How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
+The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+
+
+---
+### Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes
+
+*2026-12-27 00:03*
+
+How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?
 
 
 ---
@@ -75,14 +83,6 @@ How much attention did you pay to what happened in the world between April and J
 *2026-12-26 20:33*
 
 The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
-
-
----
-### From backstabbing to books: Rachel Duffy a year on from Traitors win
-
-*2026-12-26 07:43*
-
-The mother-of-three wants to encourage other women and says that if you have ambition and drive, "you can achieve anything you want".
 
 
 ---
@@ -142,43 +142,43 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
+### Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?
 
-*2026-12-25 01:25*
+*2026-12-26 00:00*
 
-How much attention did you pay to what happened in the world between January and March 2026?
-
-
----
-### Why TV prices are beating inflation
-
-*2026-12-23 00:01*
-
-When most things are getting more expensive, televisions have become better value. Why is that?
+How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.
 
 
 ---
-### 'They could end up being your boss': The risks and rewards of workplace romances
+### Was a Warwick man last in England executed for witchcraft?
 
-*2026-12-22 00:01*
+*2026-12-22 06:09*
 
-Many relationships start at work, despite there being a host of emotional and professional risks.
-
-
----
-### Meet Donut - a deaf cat with the world's loudest miaow
-
-*2026-12-19 07:19*
-
-The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records.
+Research suggests Richard Wallton was hanged for witchcraft 40 years after the last woman.
 
 
 ---
-### Scottish dad goes viral for New York subway La Bamba performance
+### Blind horse beats sighted rivals to national title
 
-*2026-12-24 11:32*
+*2026-12-23 13:15*
 
-Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment.
+Milo, a 16-year-old horse, was crowned a dressage champion at the London International Horse Show.
+
+
+---
+### My £83 a year pension forecast was a shock - it's never too late to start saving
+
+*2026-12-17 12:02*
+
+The BBC hears from women playing "pension catch-up", starting to make or increasing their contributions later in life.
+
+
+---
+### Lottery winner 'believed I'd be a millionaire by 21'
+
+*2026-12-21 15:07*
+
+Shea Huddlestone, a painter and decorator, wins £1m on his second ever play on the National Lottery.
 
 
 ---
@@ -195,6 +195,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-21 22:01*
 
 50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
+
+
+---
+### Another 'huge mistake' - even Maresca says Donnarumma may need rest
+
+*2026-12-26 23:41*
+
+Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.
 
 
 ---

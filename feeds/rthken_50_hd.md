@@ -1,3 +1,39 @@
+### Congo Ebola death toll tops 7,000
+
+*2026-12-27 07:58*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882964_1_20261227075837.jpg&q=75"></div>
+
+Red Cross workers disinfect a hospital, as aid agencies battle an Ebola outbreak involving the Bundibugyo strain in Democratic Republic of Congo. File photo: Reuters
+
+The Ebola epidemic striking the Democratic Republic of the Congo has killed more than 7,000 people out of nearly 14,000 confirmed cases, according to the latest data from local health authorities, reviewed by AFP on Saturday. The current outbreak, which was officially declared in mid-May, is already the deadliest in the DRC's history, with 7,021 recorded deaths out of 13,946 confirmed cases, according to the figures. The worst of the outbreak is in Ituri in the northeast and North Kivu in the east, two provinces rocked by fighting between the military and armed groups. The World Health Organisation said on Friday that four of the eight provinces where the disease has been present have gone 42 days without any new cases — the threshold to be considered free of the virus. WHO chief Tedros Adhanom Ghebreyesus said they were "positive signs", but emphasised that "vigilance remains crucial to prevent a resurgence of the virus". There is no approved vaccine for the Bundibugyo strain hitting the country, which explains the high fatality rates, though trials have begun. (AFP)
+
+
+---
+### Another round of anti-govt protests rock Israel
+
+*2026-12-27 07:48*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882962_1_20261227074845.jpg&q=75"></div>
+
+Israeli right-wing supporters protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv
+
+Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli premier Benjamin Netanyahu, a week after another rally against his successor Gadi Eisenkot's new government turned violent. Shortly after the protest began, crowds stormed past security barriers and blocked one of the city's main roads. Police, who deployed more than 2,000 personnel, said 31 officers were injured in clashes with protesters, adding 29 "rioters" had been arrested. AFP journalists saw demonstrators setting debris alight on a major road and throwing firecrackers. Netanyahu, turfed out of office this month following elections late October, has spent the weeks since denouncing his rival's governing coalition as illegitimate because of its reliance on parties from Israel's Arab minority. He has painted those parties as supporters of terrorism, and at the protest he instigated last week, which also drew thousands of people, demonstrators chanted "death to Arabs" and attacked Arab Israelis and journalists. The rally began around 8.30pm, with thousands waving Israeli flags and holding signs reading: "Shame on you, Gadi Eisenkot. Liar, crook, fraud." Netanyahu, who had urged supporters to turn out "en masse", addressed the crowd in a live video speech. "We will not let you destroy our one and only country. We will keep fighting," he declared. On Friday, Eisenkot took aim at his predecessor, saying "hollow calls to end the violence have no value if they are immediately followed by the spreading of hateful, false and vile statements". More than 8,000 people attended last Saturday's rally, according to AFP journalists' estimates. That protest descended into riots, leaving 43 people injured and 45 arrested, police said. The crowd also blocked a major thoroughfare in Tel Aviv, Israel's commercial hub. Demonstrators threw rocks and metal barriers at security forces, torched police vehicles and lobbed pyrotechnics, while police responded with water cannons and tear gas. Protesters also made it onto nearby railway tracks, blocking services for several hours. Netanyahu has condemned violence at previous anti-government protests, while continuing to allege that the new government is "controlled by supporters of terrorism who want to bring an end to the Jewish state". In his speech Saturday, he called for peaceful protests, saying: "Do not raise a hand against a police officer. Do not raise a hand against anyone. Do not chant 'Death to Arabs' or call for anyone's death." Eisenkot said Saturday that political leaders had a duty to distinguish between real protest and dangerous incitement. "It is the duty of leaders to draw a clear line between legitimate and appropriate protest and dangerous, false incitement intended to inflame the streets and fuel strife and discord," he wrote on X. Among the Arab politicians that Netanyahu and his Likud Party have accused of supporting Palestinian militant group Hamas is Mansour Abbas, head of Raam, who has condemned the October 7, 2023 attack against Israel and indirectly labelled the group terrorists. The other major Arab party, the Joint List, has not labelled Hamas a terror group. It abstained in the vote that installed Eisenkot as premier, and he has enough votes for his government to survive without its support. Eisenkot has announced a special meeting on Sunday of the National Security Council on "violence and the incitement of hatred in Israeli society". (AFP)
+
+
+---
+### Man City beat Newcastle to close on Arsenal
+
+*2026-12-27 07:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882961_1_20261227073232.jpg&q=75"></div>
+
+Manchester City's Erling Haaland celebrates scoring their first goal. Photo: Reuters
+
+Manchester City beat Newcastle 2-1 to cut Arsenal's Premier League lead to three points as Liverpool stumbled once more in a contentious 1-1 draw at Hull on Saturday. Brighton had surged ahead of City into second place earlier in the day with a 4-0 thrashing of Fulham. But City overcame another high-profile error from goalkeeper Gianluigi Donnarumma to secure a first away league win since October thanks to goals from Erling Haaland and Jeremy Doku at St James' Park. Haaland sprinted through the heart of the Newcastle defence to score for the seventh consecutive game. Donnarumma then gifted the Magpies an equaliser when he threw the ball into the path of Jacob Murphy, who chipped the stranded Italian 'keeper from long range. Doku's spectacular strike restored City's lead within a minute and spared Donnarumma's blushes. "Probably we need to think to give him some rest because we cannot continue to concede silly goals," said City boss Enzo Maresca on Donnarumma's struggles. But the state of City's title challenge will become much clearer once a verdict on their appeal against widespread breaches of financial rules is reached. The 10-time English champions likely face a severe points deduction unless they can overturn a guilty verdict on over 100 charges of wrongdoing. Jack Hinshelwood scored twice as Brighton moved to within four points of Arsenal, who visit Crystal Palace on Sunday, with another comprehensive win for Fabian Hurzeler's side. Brighton are the league's top scorers with 36 goals and have also conceded the fewest with 11. A 10th consecutive game without a win for Fulham will ramp up the pressure on former Real Madrid boss Alvaro Arbeloa. Liverpool dropped points for the ninth time in 17 league games under Andoni Iraola as Hull extended their unbeaten record at home. However, Iraola was furious about the circumstances of the Tigers' equaliser as Joe Gomez was forced to leave the field after the referee stopped play when he went down injured. John Egan slotted in when Liverpool were temporarily down to 10 men to cancel out Alexis Mac Allister's opener just before half-time. "The referee has made a lot of mistakes in that play, after he made more but it's a clear foul to Joe," said Iraola. A point leaves Liverpool in fourth, seven points off the top. Aston Villa are the form side in the battle for a place in next season's Champions League as they beat Leeds 2-0 thanks in part to a comical own goal from Ilia Gruev. Unai Emery's men are unbeaten in the Premier League since September after taking some time to adjust to an overhaul of the squad that won last season's Europa League. Nicolas Jackson swept home his 13th goal of the season from Johan Manzambi's cross. Gruev then doubled the Villa lead when he overhit a backpass from midway inside his own half past James Trafford. James Maddison scored the only goal as Tottenham got back to winning ways after a four-game winless run with a 1-0 victory over Bournemouth. Sunderland gave their hopes of survival a massive boost in a 2-0 win at Everton that continued the Toffees' slide towards the relegation zone. Nilson Angulo and Noah Sadiki fired the Black Cats to just a second away win of the season. Ipswich snapped their losing streak under caretaker boss Sone Aluko, but a 0-0 draw at home to Brentford extends their wait since October for a Premier League win. The failure of both Fulham and Ipswich to win means that bottom-of-the-table Manchester United can escape the relegation zone if they beat Nottingham Forest at home on Sunday. (AFP)
+
+
+---
 ### Chad says Boko Haram killed 56 of its soldiers
 
 *2026-12-26 22:27*
@@ -569,39 +605,3 @@ A truce between Ukraine and Russia appeared to be holding on most parts of the f
 Evening News on TV32 - Dec 24
 
 - China and the United States agree to extend their trade truce. - Tourists are flocking to Hong Kong to ring in Christmas. - Ikea says a data breach has occurred at a third-party logistics service provider, potentially affecting over 16,000 customers.
-
-
----
-### 119 arrested over 'scams worth HK$120m'
-
-*2026-12-24 19:09*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882740_1_20261224181222.jpg&q=75"></div>
-
-Police say the forged concert tickets contained typos and blurry watermarks. Photo: RTHK
-
-The police on Thursday said 119 people were arrested as officers cracked 117 scam cases involving a total of HK$120 million in a recent operation. The cases included phone scams, as well as investment, job and shopping scams perpetrated through the use of social media and messaging apps. Elaborating on one of the scams, senior inspector Ng Tsz-wing said the syndicate defrauded victims using highly convincing forged concert tickets. Two suspects allegedly sold the fake tickets to eight victims, netting around HK$45,000. "To lower the victims’ guard, the scammers offered to provide ticket verification services when they met, to try to show they're genuine," Ng said. "They then asked the victims to pay in cash. During the transaction, the scammers attempted to create an impression of authority and professionalism, taking out a UV lamp to show the victims anti-counterfeiting watermarks on the back of the tickets, convincing them the tickets were genuine." Ng said officers seized 17 forged tickets, but that typographical errors and blurred watermarks could still be seen following careful observation. The senior inspector urged the public to only buy tickets for mega events through official channels.
-
-
----
-### 'US chip legislation disrupts global trade order'
-
-*2026-12-24 17:11｜Edmond Fong*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882733_2_20261224171134.jpg&q=75"></div>
-
-Guo Jiakun says new US legislation tightening export controls on chips crucial to AI "harm others and oneself". File photo: AFP
-
-China on Thursday urged the United States not to implement new legislation to tighten export controls on chips crucial to artificial intelligence, saying it "severely damages" relations and repeating threats of countermeasures. "The legislation in question represents a serious deviation from the important consensus reached by the two heads of state and the arrangements made during bilateral economic and trade consultations, and it severely damages the relationship between the two countries," Foreign Ministry spokesman Guo Jiakun said in a regular news briefing. "If implemented, it would gravely disrupt the international economic and trade order, deal a major blow to the stability of global semiconductor production and supply chains, and significantly hinder the positive and constructive development of international cooperation in artificial intelligence. "Such actions, which run against the tide of the times, harm others and oneself, and are deeply unpopular." US President Donald Trump can choose to veto the legislation passed by lawmakers on Monday, which has also alarmed Washington's allies, including the European Union. Beijing's comments came after China and the US agreed to extend by six months until July 10 a truce in their trade war first agreed in 2025. (AFP)
-
-
----
-### Ikea says delivery service hacking led to HK$1.5m scam
-
-*2026-12-24 17:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882723_1_20261224154536.jpg&q=75"></div>
-
-Ikea says it has been proactive in notifying customers of their risks in wake of the data breach. Screenshot courtesy of Ikea Hong Kong's website
-
-Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000 customers. Its confirmation came after scammers bilked a Hong Kong YouTuber, Chan 22, out of HK$1.5 million after he purchased a piece of furniture online from the Swedish giant, by accurately citing his personal and order details to get him to lower his guard. Ikea said there was no evidence, following an investigation, of unauthorised access to, or data leakage from, its own system but confirmed the unauthorised access to the logistics provider's delivery and fleet management system on December 15, potentially involving customer names, phone numbers, order numbers and delivery addresses. More than 16,000 customers who placed delivery orders between November 30 and December 15 were affected. Ikea said it has immediately suspended the service upon identifying security issues at the third-party provider and been proactively notifying customers who may have been affected. "Since taking these measures, we have received no further reports of suspected scams involving new orders," it said. Ikea said it would continue to monitor the situation closely, apologised for the inconvenience caused and promised to strengthen protection of customer's personal information.

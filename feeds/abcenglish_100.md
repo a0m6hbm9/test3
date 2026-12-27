@@ -1,3 +1,33 @@
+### US military repositions key aircraft near Cuba
+
+*2026-12-27 00:07*
+
+The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.
+
+標籤：World Politics、Military Equipment、Air Force
+
+
+---
+### Helicopter flights in 47C heat no stress for these new rangers
+
+*2026-12-27 00:00｜Natasha Clark*
+
+Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.
+
+標籤：Environmental Management、Indigenous Culture、Human Interest、Women
+
+
+---
+### Cobb & Co restorer finds connection, mateship and something to do in retirement
+
+*2026-12-26 23:48｜Lachlan Ford*
+
+In his backyard workshop, the former drover has resurrected Cobb & Co wagons from piles of scrap and shared his wheelwrighting skills with a mate.
+
+標籤：History、Leisure、Agricultural Workers
+
+
+---
 ### The niche publications taking back control of video game journalism
 
 *2026-12-26 23:35｜Mitchell Abram*
@@ -208,40 +238,10 @@ With operations cut back to just two days a week, Australia’s largest soft pla
 
 
 ---
-### 'What about your partner?': Travellers say going solo still brings scrutiny
+### Partnered, retired, and still judged for travelling solo
 
 *2026-12-26 18:52｜Angelica Silva and Libby Hogan*
 
 Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.
 
 標籤：Human Interest、Women、Travel and Tourism
-
-
----
-### Windsors weather a wild year of scandal, return and recovery
-
-*2026-12-26 18:49｜Syan Vallance*
-
-Members of the royal family were never far from the headlines in 2026, even as King Charles tried his best to keep calm and carry on.
-
-標籤：Royalty
-
-
----
-### What Labor's summer of discontent means for Albanese
-
-*2026-12-26 18:44｜Clare Armstrong*
-
-When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges Australia now faces.
-
-標籤：Government and Politics、Parliament
-
-
----
-### 'My heart sank': Family loses $7k in Booking.com scam
-
-*2026-12-26 18:42｜Kristy Sexton-McGrath*
-
-As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.
-
-標籤：Scams and Fraud、Travel and Tourism、Business, Economics and Finance

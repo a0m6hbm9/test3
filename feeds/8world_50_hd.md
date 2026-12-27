@@ -1,3 +1,91 @@
+### 遵从国家元首谕令 马国环境部长阿图继续履行职责
+
+*2026-12-27 07:48｜8world*
+
+摘要：马来西亚环境部长阿图表示，将遵从国家元首谕令，继续履行部长职责。
+
+阿图26日致函首相安华表明立场，是继贸工部长佐哈里后第二名表态留任的部长。
+
+国家元首早前在国阵撤回对安华支持后，谕令所有正副部长留任，以维持联邦政府稳定。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_074550.png%3Fitok%3DkpXpVkiB&q=75"></div><p align="center"><em>马来西亚环境部长阿图。（图：马新社）</em></p>
+
+马来西亚环境部长阿图（Arthur Joseph Kurup）表示，将遵从国家元首苏丹依布拉欣的谕令，继续履行部长职责。
+
+马新社报道，阿图昨天（26日）致函首相安华，表明立场。
+
+也是沙巴州国民阵线主席的阿图，，第二名响应国家元首谕令、表明愿意继续留任的部长。
+
+阿图在信中表示，他将遵从国家元首要求联邦政府行政成员继续履行职务的谕令。
+
+国家元首苏丹依布拉欣早前在国阵宣布撤回对安华的支持后，以确保联邦政府保持稳定，政务有序运作。
+
+標籤：马国国阵退出团结政府、马国国家元首苏丹依布拉欣、留任
+
+
+---
+### 加密货币平台Coinbase遭黑客攻击 少量公司资金被盗
+
+*2026-12-27 07:42｜8world*
+
+摘要：Coinbase遭黑客攻击，少量公司资金被盗；客户资金未受影响。
+
+Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设法追回资金。
+
+网传被盗约8000万美元未经证实，Coinbase未回应金额询问。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_074208.png%3Fitok%3Dmxnp-CPC&q=75"></div>
+
+加密货币交易平台Coinbase。（图：路透社）
+
+加密货币交易平台Coinbase遭到黑客攻击，少量公司资金被盗，但客户资金未受影响。
+
+《路透社》报道，Coinbase首席安全官在社交媒体平台X发文说，黑客利用平台的一个系统漏洞盗取资金。公司已修复漏洞，目前正追查涉案人员，并设法追回被盗资金。
+
+较早前，社交媒体平台X有未经证实的帖文声称，被盗金额约为8000万美元。Coinbase随后证实遭到黑客攻击，但没有立即回应路透社有关被盗金额的询问。
+
+两个月前，Coinbase的竞争对手币安（Binance）也发生资金被窃取事件，涉及金额高达63亿美元。
+
+与此同时，人工智能破解加密技术的潜在风险，也引发市场对整个加密资产类别的担忧。
+
+標籤：coinbase、黑客攻击、hackers
+
+
+---
+### 全岛六个小贩中心和巴刹 下周陆续关闭清洗
+
+*2026-12-27 07:37｜8world*
+
+摘要：全岛六个小贩中心和巴刹明天（28日）起将暂时关闭，进行例常清洗工作。
+
+其中，大巴窑4巷第93座小贩中心将关闭一天，加冷区巴刹与熟食中心将关闭三天，其余四个将关闭两天。
+
+金文泰西2街第726座巴刹与小贩中心和直落布兰雅坡巴刹的维修和重新粉刷工程，预计分别于今天（27日）和下星期四（31日）完成。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FCapture_1046.JPG%3Fitok%3Dq8vA7STA&q=75"></div><p align="center"><em>凤山巴刹和小贩中心 图: Google Maps</em></p>
+
+全岛六个小贩中心和巴刹下周将陆续关闭进行例常清洗工作。其中，加冷区巴刹与熟食中心将关闭三天。
+
+国家环境局在官网上表示，为了确保环境卫生，当局会定期在小贩中心展开清洗大扫除以及维修和翻新工程。
+
+在这同时，目前因维修和重新粉刷工程而关闭的金文泰西2街第726座巴刹与小贩中心和直落布兰雅坡巴刹，工程预计分别于今天（27日）和下周四（31日）完成。
+
+標籤：小贩中心、巴刹、国家环境局、例常清洗
+
+
+---
 ### 疑来自俄罗斯无人机闯波兰领空 坠毁东南部无人员伤亡
 
 *2026-12-27 07:26｜8world*
@@ -12,7 +100,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_072630.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_072630.png%3Fitok%3DfQCdMdjC&q=75"></div>
 
 警方驻守在无人机坠毁的地点。（图：路透社）
 
@@ -50,7 +138,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_071059.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_071059.png%3Fitok%3DZy14bVm6&q=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -86,7 +174,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_065326.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_065326.png%3Fitok%3DHiXOL0q-&q=75"></div>
 
 以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：美联社）
 
@@ -120,7 +208,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064952.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
 
 俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
 
@@ -154,7 +242,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064259.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>曼彻斯特市队和纽卡斯尔。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064259.png%3Fitok%3D5qoN8LSQ&q=75"></div><p align="center"><em>曼彻斯特市队和纽卡斯尔。（图：路透社）</em></p>
 
 客场作战的曼彻斯特市队在节礼日的第17轮比赛中，以2比1战胜纽卡斯尔。
 
@@ -180,7 +268,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/untitled_design.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Funtitled_design.jpg%3Fitok%3DkXfY6Fst&q=75"></div>
 
 圣诞佳节，一名女子在怡丰城的星巴克咖啡店内疑似突发疾病。（图：小红书/常晓雷）
 
@@ -236,7 +324,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/whatsapp_image_2026-12-26_at_11.50.36_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fwhatsapp_image_2026-12-26_at_11.50.36_pm.jpeg%3Fitok%3DvMwZkIat&q=75"></div>
 
 一辆小型巴士在切换车道时，同后方驶来的德士相撞，德士随即翻覆，小巴过后又撞上另一辆车。（图：Facebook/SGRV Admin）
 
@@ -272,7 +360,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/20200820_ls_maldives_img_20.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F20200820_ls_maldives_img_20.jpg%3Fitok%3D1pew44Pb&q=75"></div>
 
 马尔代夫度假村。（图：pbemedia）
 
@@ -304,7 +392,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_232123.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_232123.png%3Fitok%3DBd1Ebhy9&q=75"></div>
 
 一家位于日本东京的连锁折扣店唐吉诃德（Don Quijote）。（图：共同社）
 
@@ -326,38 +414,6 @@
 
 
 ---
-### 仓颉输入法发明人朱邦复逝世
-
-*2026-12-26 22:44｜8world*
-
-摘要：仓颉输入法发明人朱邦复25日凌晨辞世，享年89岁。
-
-朱邦复1976年底发表“形意检字法”，后命名为“仓颉输入法”。
-
-他1982年放弃专利、公开供业界免费使用，推动繁体中文电脑普及。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_224406.png?w=1200&ssl=1&quality=75"></div>
-
-有“中文电脑之父“美誉的仓颉输入法发明人朱邦复于25日辞世，享年89岁。（图：联合新闻网)
-
-有“中文电脑之父“美誉的仓颉输入法发明人朱邦复于25日凌晨安详辞世，享年89岁。
-
-联合新闻网报道，朱邦复工作室25日清晨通过留言板发文表示，“朱老师于12月25日凌晨3时55分安详辞世。“工作室未进一步说明死因及后续治丧安排。
-
-朱邦复1937年10月12日出生于湖北省，1950年随父母迁至台湾，毕业于台湾省立农学院农艺系（中兴大学前身）。退伍后短暂从事教职，后赴巴西学习音乐并专攻理论作曲。1973年回到台湾后，开始钻研中文字检索，于1976年底发表“形意检字法“，后命名为“仓颉输入法“。
-
-为推动中文电脑普及，朱邦复于1982年宣布放弃仓颉输入法专利权，全面公开供业界免费使用，造福港澳台等地多代繁体中文用户。此外，他还发明中文终端机、汉卡，并与宏碁合作开发“天龙中文电脑“，为中文信息化奠定基础。
-
-1999年，朱邦复出任香港文化传信副主席并迁居澳门，晚年专注于中文电子书及汉字基因等研究。
-
-標籤：仓颉输入法、朱邦复、逝世
-
-
----
 ### 为什么开枪不射巴士轮胎？警方解释截停重型车辆风险
 
 *2026-12-26 22:48｜8world*
@@ -372,7 +428,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/261226-top10-l10-cte-bus.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>261226-top10-l10-cte-bus</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F261226-top10-l10-cte-bus.png%3Fitok%3D6OgbwhJJ&q=75"></div><p align="center"><em>261226-top10-l10-cte-bus</em></p>
 
 为什么开枪不射巴士轮胎？警方解释截停重型车辆风险。
 
@@ -405,38 +461,6 @@
 警方表示，将全面调查警员开枪的情况和司机的死因。
 
 標籤：中央快速公路、CTE巴士撞多车、开枪、重型车辆、公众安全
-
-
----
-### 参加幼儿园玩雪活动失踪 日本三岁童倒卧水沟送院不治
-
-*2026-12-26 22:28｜8world*
-
-摘要：日本一名三岁男童在新潟县汤泽町参加幼儿园玩雪活动时失踪，随后被发现倒卧在排水沟内，送院不治。
-
-幼儿园职员在清点人数时发现男童失踪，搜寻约一小时无果后报警。
-
-消防人员随后在玩雪地点附近一条有水流过的排水沟内发现男童。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/istock-486573959.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
-
-日本一名三岁男童参加幼儿园组织的玩雪活动时失踪，随后被发现倒卧在一条水沟内，送院后宣告不治。
-
-日本共同社报道，这起事件今天（26日）发生新潟县滑雪胜地汤泽町。
-
-来自横滨市的男童参加了为期两天的玩雪活动，随行的还包括约130名幼儿园孩童，以及40名人员。
-
-当天早上，孩童们在住宿地点附近的空地玩雪。幼儿园职员于早上11点左右清点人数时，发现男童不见踪影，在搜寻约一个小时无果后报警。
-
-据报道，消防人员于下午2点20分左右，在附近住宅区的一条排水沟内发现男童。他当时身穿滑雪服，仰面倒卧在水沟内，随后被送往医院，但最终宣告不治。
-
-警方表示，发现男童的排水沟就在孩童们玩雪的空地附近，沟内有水流过。
-
-標籤：滑雪、日本、男童
 
 
 ---
@@ -734,46 +758,6 @@ Robin Yoong将所在地列为新加坡。（图：X/@robinyoong)
 
 
 ---
-### 东部三个新地铁站正式启用 中午迎来首批乘客
-
-*2026-12-26 12:21｜8world*
-
-摘要：汤申-东海岸线第五阶段和滨海市区线第三阶段延长线26日中午正式通车。
-
-勿洛南、双溪勿洛及锡林三个新地铁站迎来首批乘客。
-
-汤东线和市区延长线新开路段长分别为2.1公里以及2.2公里。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-汤申-东海岸线第五阶段和滨海市区线第三阶段延长线今天中午正式通车。三个新地铁站勿洛南、双溪勿洛及锡林站中午12点开始，迎来首批乘客。
-
-交通部长兼财政部第二部长萧振祥今天（26日）为三个新地铁站主持启用仪式，并搭乘首趟通往三个地铁站的列车。一些基层领袖也受邀出席活动。
-
-不少居民和地铁迷一早就来到勿洛南地铁站外等候，准备抢搭列车。有些早在上午11点半之前就已经抵达。
-
-有公众说：“因为我们就住在地铁站的门口，然后就等了五年终于开了。我们很兴奋、很开心。” 另一名公众指出：“因为以前我老婆上下班都是我接她，现在地铁好了 她自己要搭了。”
-
-汤东线第五阶段从碧湾站延伸到勿洛南站和双溪勿洛站，全长约2.1公里。市区线第三阶段延长线则从博览站延伸到锡林站和双溪勿洛站，全长约2.2公里。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4269.jpg%3Fitok%3D9RQHCfyr&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_4266.jpg%3Fitok%3DXMsnRewT&q=75"></div><p align="center"><em>双溪勿洛站。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3919.jpg%3Fitok%3DAFwh_ZgK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fllt_3893.jpg%3Fitok%3DXSn3J6ay&q=75"></div>
-
-靠近双溪勿洛地铁站的勿洛熟食中心，在地铁站启用第一天，迎来大批食客。有摊主表示，这个周末的生意特别好。 一名摊主说：“生意多70%了，那时候还没通车我的生意很差，差50%到60%吧。今天很好、很热闹、很开心。” 也有摊主指出：“现在很热闹，毕竟是第一天通车，生意到底会如何，日久见真章，现在还可以。”
-
-配合汤东线第五阶段通车，陆路交通管理局出版纪念册，回顾这条地铁线从构思、规划到建成的历程。
-
-標籤：汤东线、滨海市区线、地铁汤申—东海岸线、thomson east coast line、地铁滨海市区线、downtown line
-
-
----
 ### 曾借抵制潮开设58家分店 马国本土炸鸡连锁宣布停业
 
 *2026-12-26 21:51｜8world*
@@ -844,7 +828,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/11/2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F11%2F2026-04-15t211346z_648135215_rc2tieack7ap_rtrmadp_3_imf-worldbank-thailand.jpg%3Fitok%3DUoRO_te9&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 由于担心边境地区经济受到冲击，泰国政府重新审视将450泰铢（约17新元）的入境旅游费，扩大至由陆路和海路入境的外国游客的决定。
 
@@ -886,7 +870,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_3.png%3Fitok%3DZ3PAfoVm&q=75"></div>
 
 马来西亚新山关卡今早（26日）因自动通关系统故障，人龙一度延伸至马路。（图：KK、danny7jebatt）
 
@@ -902,7 +886,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 梁先生表示，队伍一度完全没有移动，恢复移动后，情况也相当混乱。大概近一小时后，他才通过自动通关系统过了关卡。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/hero_image_2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fhero_image_2.png%3Fitok%3D582qTLrL&q=75"></div>
 
 马来西亚新山关卡今早（26日）自动通关系统故障，出现人龙。（图：受访者提供）
 
@@ -920,7 +904,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 她说，早上11点过后，关卡大楼内外都挤满了人。所幸她排到的人工柜台处理速度较快，在早上11点半过后顺利通关。当时，自动通关闸门也已恢复运作。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_at_5.35.06_pm.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_at_5.35.06_pm.png%3Fitok%3DaLGd5_P1&q=75"></div>
 
 新加坡旅客李先生早上10点15分左右搭巴士抵达新山关卡时，看见现场已有大批旅客，决定调头返回。（图：李先生）
 
@@ -1038,7 +1022,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -1184,43 +1168,35 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 
 ---
-### 安华：砂盟法迪拉为唯一合法副首相 另一职悬空
+### 参加幼儿园玩雪活动失踪 日本三岁童倒卧水沟送院不治
 
-*2026-12-25 20:32｜8world*
+*2026-12-26 22:28｜8world*
 
-摘要：安华说，马国元首认定目前唯一合法副首相是法迪拉，另一副首相职位悬空。
+摘要：日本一名三岁男童在新潟县汤泽町参加幼儿园玩雪活动时失踪，随后被发现倒卧在排水沟内，送院不治。
 
-元首谕令所有部长和副部长继续留任，以维持政局稳定和政府运作。
+幼儿园职员在清点人数时发现男童失踪，搜寻约一小时无果后报警。
 
-安华将暂缓处理正副部长辞职，并称多名巫统及国阵议员表明继续支持政府。
+消防人员随后在玩雪地点附近一条有水流过的排水沟内发现男童。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-a6b8a8bf.jpg%3Fitok%3Dco9bjbGG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fistock-486573959.jpg%3Fitok%3D-xCzHg0m&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
-马来西亚首相安华表示，国家元首苏丹依布拉欣确认，目前唯一合法的副首相是来自砂盟的法迪拉。（图：星洲日报）
+日本一名三岁男童参加幼儿园组织的玩雪活动时失踪，随后被发现倒卧在一条水沟内，送院后宣告不治。
 
-马来西亚首相安华说，国家元首苏丹依布拉欣表明，马国目前唯一合法的副首相是来自砂拉越政党联盟的法迪拉，另一副首相职位则悬空。
+日本共同社报道，这起事件今天（26日）发生新潟县滑雪胜地汤泽町。
 
-另外，国家元首也谕令所有部长和副部长继续留任，以确保政局稳定及政府行政运作不受影响。
+来自横滨市的男童参加了为期两天的玩雪活动，随行的还包括约130名幼儿园孩童，以及40名人员。
 
-《星洲日报》报道，安华今天（25日）在浮罗交怡接受媒体访问时指出，国家元首是在考虑国家政治稳定、经济管理和人民福祉后，作出这项决定。
+当天早上，孩童们在住宿地点附近的空地玩雪。幼儿园职员于早上11点左右清点人数时，发现男童不见踪影，在搜寻约一个小时无果后报警。
 
-安华表示，他将暂缓对正副部长辞职事宜作出最终决定，给予相关人士空间，让他们正式和公开表明立场。
+据报道，消防人员于下午2点20分左右，在附近住宅区的一条排水沟内发现男童。他当时身穿滑雪服，仰面倒卧在水沟内，随后被送往医院，但最终宣告不治。
 
-他说，他尊重包括巫统成员在内的部长所作出的决定，也不认为他们任职期间的表现和合作存在任何问题。
+警方表示，发现男童的排水沟就在孩童们玩雪的空地附近，沟内有水流过。
 
-安华透露，目前已有多名来自巫统及国阵的国会议员表明将继续支持政府，当中包括天然资源及环境永续部长亚瑟古律。
-
-安华说，支持政府的国会议员人数已有所增加。他将遵从国家元首的谕令，确保政府保持稳定，并致力打击各种舞弊行为。
-
-他也指出，国家元首并不经常介入政治事务，但有责任维护国家的稳定与和谐。
-
-谈及阿末扎希辞去副首相职务，安华表示，阿末扎希已通过信函表明对他失去信任，加上合作伙伴表明不愿继续共事，他别无选择，只能接受阿末扎希的辞呈。
-
-標籤：马来西亚、副首相、法迪拉、Fadillah
+標籤：滑雪、日本、男童
 
 
 ---
@@ -1340,35 +1316,35 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 
 ---
-### 伊拉克代表团据报赴德黑兰 谈油轮遇袭与武装管控
+### 仓颉输入法发明人朱邦复逝世
 
-*2026-12-26 19:03｜8world*
+*2026-12-26 22:44｜8world*
 
-摘要：伊拉克高级代表团抵达德黑兰，磋商近期油轮遇袭及亲伊朗武装武器纳入国家管控等问题。
+摘要：仓颉输入法发明人朱邦复25日凌晨辞世，享年89岁。
 
-伊拉克称，近日逾10艘油轮在南部外海遭袭；总理扎伊迪本周已下令成立委员会调查。
+朱邦复1976年底发表“形意检字法”，后命名为“仓颉输入法”。
 
-扎伊迪面对美国要求解除亲伊朗武装、遏制伊朗影响力的压力，巴格达与德黑兰关系趋紧。
+他1982年放弃专利、公开供业界免费使用，推动繁体中文电脑普及。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_190302.png%3Fitok%3DIqQn96fS&q=75"></div><p align="center"><em>伊拉克海军。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_224406.png%3Fitok%3DQIDIHXDj&q=75"></div>
 
-伊拉克一个高级代表团抵达伊朗首都德黑兰，就近期一连串油轮遇袭事件，以及伊拉克政府推动亲伊朗武装组织的武器纳入国家管控等问题举行磋商。
+有“中文电脑之父“美誉的仓颉输入法发明人朱邦复于25日辞世，享年89岁。（图：联合新闻网)
 
-伊拉克安全部门消息人士今天向《法新社》透露这个消息。
+有“中文电脑之父“美誉的仓颉输入法发明人朱邦复于25日凌晨安详辞世，享年89岁。
 
-报道指出，伊拉克总理扎伊迪（Ali al-Zaidi）正面对美国施压，要求解除这些武装组织的武装，并遏制伊朗在伊拉克的影响力，导致巴格达与德黑兰的关系趋于紧张。
+联合新闻网报道，朱邦复工作室25日清晨通过留言板发文表示，“朱老师于12月25日凌晨3时55分安详辞世。“工作室未进一步说明死因及后续治丧安排。
 
-伊拉克政府表示，近日已有超过十艘油轮在伊拉克南部外海遭到袭击。
+朱邦复1937年10月12日出生于湖北省，1950年随父母迁至台湾，毕业于台湾省立农学院农艺系（中兴大学前身）。退伍后短暂从事教职，后赴巴西学习音乐并专攻理论作曲。1973年回到台湾后，开始钻研中文字检索，于1976年底发表“形意检字法“，后命名为“仓颉输入法“。
 
-尽管伊朗并未宣称对这些袭击负责，但自今年2月中东战争爆发以来，伊朗已在霍尔木兹海峡及周边海域攻击多艘船只。
+为推动中文电脑普及，朱邦复于1982年宣布放弃仓颉输入法专利权，全面公开供业界免费使用，造福港澳台等地多代繁体中文用户。此外，他还发明中文终端机、汉卡，并与宏碁合作开发“天龙中文电脑“，为中文信息化奠定基础。
 
-扎伊迪这个星期下令成立委员会，跟进调查油轮遇袭事件。
+1999年，朱邦复出任香港文化传信副主席并迁居澳门，晚年专注于中文电子书及汉字基因等研究。
 
-標籤：伊拉克、伊朗、Iraq、Iran
+標籤：仓颉输入法、朱邦复、逝世
 
 
 ---
