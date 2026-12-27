@@ -16,7 +16,7 @@
 
 前台北市議員秦慧珠說：「我是中國國民黨的忠貞黨員，我是黃復興黨部的黨員，我不會因為你支持我或者反對我，我就附和你們的言論，所有綠營朋友們，你們不要認為我在蹭你們。」秦慧珠強調自己有堅定的中心思想，也喊話綠營支持者互相尊重，與網友的立場之爭，也持續在社群上掀起話題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102408.jpg&q=1"></div>
 
@@ -70,9 +70,9 @@
 
 民眾黨主席黃國昌說：「因為時程非常短14日就要登記了，那如果有戶口的問題的話早上，明天只剩下一天要把它處理完成，那所以我一定要在明天早上先開中央委員會。」}沒正面回應，接下來是否還會跟國民黨討論人選，在國民黨還在舉棋不定之時，黃國昌的搶先，看似又替民眾黨留下談判籌碼！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116331.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112118.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112118.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=1"></div>
 
@@ -122,7 +122,7 @@
 
 墾管處也強調，為了遏止類似不法行為再發生，未來除加強海域巡邏密度外，也協請在地潛水業者，以及潛水同好一同守護，如果在水下發現疑似違規破壞行為，請協助拍照攝影蒐證立即通報，共同保護珍貴的海洋生態資源。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107583.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107583.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=1"></div>
 
@@ -150,7 +150,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116415.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116408.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116408.jpg&q=75"></div>
 
 標籤：健身、爭議、愛犬、受凍
 
@@ -178,7 +178,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116415.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116408.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116408.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116406.jpg"></div>
 
@@ -202,7 +202,7 @@
 
 合歡山下起毛毛雨，體感溫度都在0度以下，雖沒能下雪，不過高海拔路面仍有結冰機率，台14甲線翠峰至大禹嶺路段，傍晚道路會預警性封閉，車輛只出不進，預計隔天，視天候與路況再決定開放通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116077.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116077.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114474.jpg&q=75"></div>
 
@@ -246,7 +246,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe3%2F3a%2Faf%2Fbe%2Fe33aafbe6a8ed30404628c2de94dad2f.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610193091498.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610193091498.jpg&q=1"></div>
 
 標籤：紅毛猩猩、寒流、孟加拉虎、狐獴
 
@@ -308,7 +308,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116392.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116389.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116389.jpg&q=1"></div>
 
 標籤：猴子、雲林、馬路、闖
 

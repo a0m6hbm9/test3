@@ -1454,7 +1454,7 @@ By Niv Sadrolodabaee
 
 Published 25 December 2026 2:31 pm
 
-Updated 2 days ago, 11:15 pm
+Updated 25 December 2026 11:15 pm
 
 Presented by Aaron Wan
 

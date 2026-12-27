@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T07:59:30+00:00</updated>
+  <updated>2026-12-27T12:21:39+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488</id>
+    <title>Beyond The Valley cancels first two days due to extreme weather</title>
+    <updated>2026-12-27T12:21:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488"/>
+    <summary>Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.</summary>
+    <category term="Extreme Weather Events"/>
+    <category term="Pop Music"/>
+    <published>2026-12-27T12:21:39+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390</id>
     <title>Boomers duo hit the scoreboard in frustrating NBA defeats</title>
@@ -355,21 +367,5 @@
     <category term="Disability Access"/>
     <category term="Disabilities"/>
     <published>2026-12-26T22:13:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716</id>
-    <title>'Break a leg': Nathan Cleary and Mary Fowler announce engagement</title>
-    <updated>2026-12-26T22:08:50+00:00</updated>
-    <author>
-      <name>Shannon Corvo and Nandini Dhir</name>
-    </author>
-    <content type="html"><![CDATA[<p>Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716"/>
-    <summary>Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."</summary>
-    <category term="Sport"/>
-    <category term="Soccer"/>
-    <category term="NRL"/>
-    <published>2026-12-26T22:08:50+00:00</published>
   </entry>
 </feed>

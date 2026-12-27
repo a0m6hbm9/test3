@@ -788,48 +788,6 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 
 ---
-### 越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会举行工作会议【组图】
-
-*2026-12-25 19:02｜更新：2026-12-25 21:21｜Nhan Dan Online*
-
-越共中央总书记、国家主席苏林12月25日上午在党中央总部主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct02.png.avif&q=75"></div>
-
-越共中央总书记、国家主席苏林主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q%2F261225bct03.png.avif&q=75"></div>
-
-越共中央委员、中央民运、阵线及中央各团体党委常务副书记阮飞龙在会上作报告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q%2F261225bct04.png.avif&q=75"></div>
-
-越共中央总书记、国家主席苏林在会上发表指导性讲话。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct05.png.avif&q=75"></div>
-
-越共中央政治局委员、中央书记处书记、中央民运、阵线及中央各团体党委书记、越南祖国阵线中央委员会主席裴氏明怀在会上发言。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct06.png.avif&q=75"></div>
-
-党、国家领导同志和各位代表出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct07.png.avif&q=75"></div>
-
-中央民运、阵线及中央各团体党委常委会同志出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct08.png.avif&q=75"></div>
-
-各位代表出席会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct09.png.avif&q=75"></div>
-
-越共中央总书记、国家主席苏林和党、国家领导人同与会代表合影。
-
-標籤：越共中央政治局、中央书记处、中央民运、阵线及中央各团体党委、'越共中央政治局、阵线及中央各团体党委'
-
-
----
 ### 海上风电亟需具备足够吸引力的购电协议 引入国际长期资本
 
 *2026-12-27 13:37｜Nhan Dan Online*
@@ -1549,3 +1507,35 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 上述表态表明，特朗普政府继续将移民执法和边境管控视为政策优先事项之一，同时释放出信号，即使民主党从2027年初开始掌控国会，特朗普政府仍将坚持这一政策方向。然而，双方在预算、移民管理机构运作监督以及移民权益保障规定等问题上的分歧，可能成为新一届国会中两党争论的焦点。（完）
 
 標籤：美国、非法移民、美国国土安全部、'美国、美国国土安全部'
+
+
+---
+### 欧亚经济联盟着力巩固自身地位
+
+*2026-12-25 19:02｜Nhan Dan Online*
+
+在2026年世界经济面临诸多不利因素的背景下，欧亚经济联盟（EAEU）成为一个值得关注的亮点。近日在俄罗斯举行的最高欧亚经济理事会会议上通过的一系列决策进一步明确了欧亚经济联盟在逐步形成的多极世界中确立自身作为独立自主的经济中心地位的目标。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gNNijsrPTa6qIAwNicgIbVpCk1RNfCdzf9gd5gFU7d6Q%2F2512au.jpg.webp&q=75"></div>
+
+在全球地缘政治格局日益碎片化的背景下，欧亚经济空间依然展现出值得肯定的发展韧性。由俄罗斯、白俄罗斯、哈萨克斯坦、亚美尼亚和吉尔吉斯斯坦五个成员国组成的欧亚经济联盟通过不断巩固共同价值链，逐步化解外部压力。这一成果最有力的佐证是联盟内部贸易额保持良好增长势头，预计到年底将突破1000亿美元的历史性关口。
+
+值得注意的是，欧亚经济联盟已奠定坚实的粮食安全基础，食品自给率超过93%，谷物、肉类、蛋类和乳制品等基本食品已实现完全自给，无需依赖从第三国进口。
+
+上述里程碑反映出一个事实：欧亚经济联盟正在培育自身的内生增长动力。欧亚经济联盟各成员国并未完全依赖潜藏诸多风险的外部市场，而是主动拓展联盟内部的合作空间。可以看出，联盟并未选择被动防御，而是灵活重构供应链，将地缘政治挑战转化为自立自强的动力。
+
+在巩固2026年发展成果的基础上，在俄罗斯圣彼得堡举行的最高欧亚经济理事会会议重点讨论了事关未来发展的基础性决策。分析人士认为，此次会议最引人注目的成果是各国领导人通过了《2030年前共同天然气市场发展计划》。在能源安全关乎各国经济“命脉”的背景下，建立统一的市场运行机制将有助于形成更加稳定、更具可预见性的价格水平。
+
+这将成为助力欧亚经济联盟企业优化生产成本、提升竞争力的有力杠杆，并为其抵御国际市场价格冲击构筑坚实屏障。
+
+圣彼得堡会议还标志着欧亚经济联盟在拓展对外合作空间的战略上实现重大转变。会议决定给予缅甸和尼加拉瓜观察员地位，并启动与拥有近2.6亿人口的巴基斯坦缔结自由贸易协定的谈判进程，进一步明确了欧亚经济联盟的发展愿景。
+
+加强同南亚、东南亚以及拉丁美洲的联系不仅有助于联盟实现供应链多元化、寻找新的增长动力，也彰显出欧亚一体化模式日益增强的吸引力。这些合作的背后传递出一个明确信号：欧亚经济联盟正充满信心地在全球贸易格局中确立自身作为开放、充满活力且具有广阔发展前景的经济一极的地位。
+
+然而，欧亚经济联盟仍面临不少结构性障碍，尤其是成员国之间外交政策上的差异。当前最为突出的是亚美尼亚的“去留难题”。近段时间以来，亚美尼亚明确表现出进一步向欧盟（EU）靠拢的意愿，甚至提及就加入欧盟举行全民公投的可能性。面对这一动向，被视为欧亚经济联盟“领头羊”的俄罗斯迅速划出了明确的“红线”。
+
+俄罗斯总统弗拉基米尔·普京直言，一个国家不可能同时成为欧亚经济联盟和欧盟的成员国。分析人士认为，亚美尼亚只能在两者之间作出选择。如果亚美尼亚退出欧亚经济联盟，双方都将面临不容忽视的经济和政治影响。
+
+鉴于世界地缘政治格局始终存在诸多变数，欧亚经济联盟未来的发展道路难免充满坎坷。然而，联盟内部商品流通所展现出的持久活力和强烈的自主发展精神已为未来发展奠定坚实基础。欧亚经济联盟正努力克服挑战，增强内生动力，构建稳定的发展空间。（完）
+
+標籤：欧亚经济联盟、世界经济、俄罗斯、'欧亚经济联盟、俄罗斯'

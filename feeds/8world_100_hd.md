@@ -1,3 +1,65 @@
+### 男乘客疑偷拍空服员拒删视频 抵日本后遭警方带走
+
+*2026-12-27 20:34｜8world*
+
+摘要：长荣航空BR118航班26日从桃园飞往仙台，一名男乘客疑偷拍空服员并拒删视频，抵达后被警方带走。
+
+男子经机组多次劝阻和机长广播警告仍疑继续拍摄，还试图进入商务舱并与机组人员推挤。
+
+客机降落后，两名乘客协助制止男子；警方登机处理约50分钟，最终将他带离客机。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712eva.jpg%3Fitok%3D1YcOML5m&q=75"></div>
+
+男乘客疑在机上偷拍空服员，之后还推挤空服员，抵达日本仙台后遭警方带走。（图：网罗）
+
+一名男乘客疑在飞机上偷拍空服员，经多次劝阻仍拒绝删除视频，还与机组人员发生推挤冲突，最终在客机抵达日本仙台后遭警方带走。 台湾中时新闻网报道，涉事航班是长荣航空星期六（26日）从台湾桃园飞往日本仙台的BR118航班。 长荣航空证实，一名旅客在机上出现失序行为，机组人员多次劝导无效，因此在客机抵达仙台后，依照标准作业程序通报警方，协助将男子带离客机。 根据其他乘客在网上分享的视频及描述，男子疑在空服员派餐时拿出手机拍摄。空服员发现后，告知男子不得拍摄其他乘客及机组人员，并要求他删除相关视频，但男子拒绝配合。 男子随后疑似试图进入商务舱继续拍摄，并与上前劝阻的机组人员发生推挤冲突。 尽管机长通过机上广播发出警告，男子仍未停止有关行为。
+
+目击乘客指出，客机即将降落时，男子仍拒绝按规定返回座位。客机降落后，他再次试图进入商务舱，并推挤上前阻拦的空服员。 两名乘客见状，立即上前协助制止男子，并将他带回座位。 警方随后登机处理，但男子仍拒绝配合。经过一番劝说，增援警员也赶到现场，男子最终被带离客机并押上警车，整个过程耗时约50分钟。 长荣航空强调，绝不容忍任何影响或危害旅客及机组人员安全的行为，机组人员将依照标准作业程序处理相关事件，确保飞行安全。
+
+標籤：偷拍、推挤、长荣航空、失序行为
+
+
+---
+### 特拉维夫反政府示威后爆发骚乱 31警伤百人被捕
+
+*2026-12-27 20:19｜8world*
+
+摘要：特拉维夫反政府示威后爆发骚乱，31名警员受伤，100人被捕。
+
+红大卫盾会称，共123人送院或现场治疗；阿亚隆高速公路被封锁7小时。
+
+警方出动近2000名警员，以水炮和震撼弹驱散人群；警马受伤、警车遭纵火。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_202214.png%3Fitok%3Dt1MXIBCF&q=75"></div>
+
+以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：法新社/Jack GUEZ）
+
+以色列警方表示，首都特拉维夫前一天举行反政府示威，随后爆发骚乱，造成31名警员受伤，100人被捕。
+
+这是以色列前总理内坦亚胡自新总理艾森科特在这个月10日上任以来，连续第三个星期号召支持者举行反政府示威。
+
+《法新社》报道，以色列警方表示，警方一匹马被利器刺伤，一辆警车也遭纵火焚烧。这是特拉维夫一个星期内第二起警车遭纵火事件。
+
+以色列紧急救援机构红大卫盾会（Magen David Adom，简称 MDA）表示，共有123人被送院或在现场接受治疗。
+
+贯穿特拉维夫市中心的主要交通干道阿亚隆高速公路（Ayalon Highway）被封锁长达七小时。
+
+警方出动近2000名警员，并使用水炮和震撼弹驱散参与骚乱的人群。
+
+骚乱也蔓延到附近住宅区，有人在公寓大楼附近纵火和燃放烟花。
+
+標籤：以色列、示威者、警民冲突、示威活动、内坦亚胡、Israel、protests
+
+
+---
 ### BKE往兀兰关卡一带疑接连发生两起车祸 出境通关或延误
 
 *2026-12-27 19:09｜8world*
@@ -28,7 +90,9 @@
 
 根据手机应用程序Checkpoint.SG的实时交通信息，截至晚上7点，经兀兰关卡前往新山，预计需时45到65分钟。
 
-《8视界新闻网》也已向警方和民防部队询问事故详情。
+新加坡民防部队回复《8视界新闻网》询问表示，今天傍晚5点30分左右接获通报，指武吉知马快速公路通往关卡方向、靠近高架桥前的路段发生车祸。一人被送往邱德拔医院。
+
+《8视界新闻网》也已向警方询问事故详情。
 
 標籤：BKE、武吉知马快速公路、兀兰关卡、Woodlands Checkpoint
 
@@ -112,10 +176,6 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_18.34.13.jpeg%3Fitok%3D3S6ju5g-&q=75"></div>
-
-仁慈兀兰疗养院利用人脸识别技术，让住户能够更自由地进出病房。院方也采用感应系统，在住户起身离床时发出警报，提醒护理人员。（图：视频截图）
-
 本地越来越多疗养院通过引进科技和调整护理方式等，在保障失智症长者安全的同时，维护他们的尊严和自主权。不过，如何让家属以及护理人员转变观念，接受增加行动自由带来的风险，仍然是一大挑战。
 
 亚洲新闻台CNA报道，仁慈兀兰疗养院利用人脸识别技术，让住户能够更自由地进出病房。院方也采用感应系统，在住户起身离床时发出警报，提醒护理人员。
@@ -186,7 +246,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/accident_lorry.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Faccident_lorry.png%3Fitok%3DcKWhaty-&q=75"></div>
 
 一辆冷藏货车今天（27日）清晨在后港3道疑似打滑，冲上人行道并撞倒一段铁丝网围栏。
 
@@ -418,85 +478,9 @@ Wholesome Harvest Pte Ltd答复《8视界新闻网》询问时证实，公司并
 
 
 ---
-### 北海道暴雪航班取消 狮城旅客睡机场互助见温情
-
-*2026-12-27 16:30｜关佑昇*
-
-摘要：北海道暴雪重创交通，截至26日下午4点，新千岁机场81趟航班取消，北海道488趟列车停驶。
-
-多名新加坡旅客受困机场；一家五口航班取消后席地过夜，27日已抵达东京。
-
-另一名新加坡旅客改搭27日下午3点航班赴东京，最早29日才能返抵新加坡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F8World%2520-%2520Hero%2520Image%2520%282%29.jpg%3Fitok%3DXjGtmRk5&q=75"></div>
-
-45岁的林宝琳和丈夫带着三名孩子于本月21日到日本北海道滑雪度假。（图：林宝琳）
-
-日本北海道遭暴雪侵袭，陆空交通大受影响。新加坡一家五口冒着风雪，历经数小时颠簸车程赶往机场，却因航班取消，不得不席地而睡。
-
-尽管旅程受阻，素不相识的旅客仍互相照应，还有人主动让出空位和物资，为寒冷的夜晚增添一丝暖意。
-
-综合日本札幌电视台（STV）和北海道电视台（HTB）报道，截至昨天（26日）下午4点，新千岁机场共有81趟航班取消，北海道铁路也有488趟列车停驶。
-
-受高速公路关闭影响，往返札幌和机场的接驳巴士也暂停服务。
-
-为避免更多旅客滞留机场，新千岁机场昨天下午一度限制抵境航班。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_passengers_stranded_at_new_chitose_airport_1.jpg%3Fitok%3DdSeHqsYI&q=75"></div>
-
-日本北海道遭暴雪侵袭，新千岁机场多趟航班取消，需要被滞留在机场的旅客无奈当场席地而睡。（图：林宝琳）
-
-45岁的居家烘焙业者林宝琳接受《8视界新闻网》访问时说，她和丈夫带着三名孩子于本月21日到北海道滑雪度假，原定昨天晚上7点30分搭乘全日空航班飞往东京。
-
-她说，昨天清晨起床时，户外已是风雪交加，能见度极低。
-
-一家五口花了将近四小时才抵达机场，途中陆续接到航班延误和取消的通知。
-
-不少商店和餐馆已经打烊，由于找不到酒店，一家五口只好在机场打地铺，并从自动贩卖机购买饮用水。
-
-到了晚上11点多，机场工作人员开始向受困旅客分发垫子和毛毯。
-
-让林宝琳感到暖心的是，尽管机场挤满了滞留的旅客，大家依然保持冷静，还会主动腾出空间，让其他旅客休息。
-
-她的丈夫向一名日本旅客询问哪里可以领取垫子时，虽然双方语言不通，对方却主动提出把自己的垫子让给他，随后还指引他到楼下领取物资。
-
-第一次遇上这种情况的林宝琳也不忘苦中作乐，笑称在星耀樟宜露营还得付钱，没想到这回真的在机场露营了。
-
-一家五口今天（27日）已顺利抵达东京，但原定两天一夜的箱根之旅不得不取消。他们预计明年1月1日离开日本，隔天返回新加坡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_passengers_stranded_at_new_chitose_airport_2.jpg%3Fitok%3DLthSf3Fq&q=75"></div><p align="center"><em>许多旅客被迫滞留在机场。（图：林依婷）</em></p>
-
-另一名新加坡旅客、25岁的健身教练林依婷和朋友到日本度假两个星期。她原定昨天经东京返回新加坡，不料事先预订的私人机场接送服务，竟在约定接送时间前半小时突然取消。
-
-她受访时说，当地列车不是延误就是停驶，两人又迟迟叫不到车，一时慌了手脚。所幸她们最终找到愿意载送她们的司机，冒着暴雪赶往机场。
-
-她说：“两个多小时的车程非常颠簸，能见度也很低。许多道路和高速公路因交通事故关闭，感觉非常危险，所幸司机的经验丰富。”
-
-她们好不容易平安抵达机场，却在准备办理登机手续时，才得知航班已经取消。
-
-由于酒店客满，加上担心再次经历惊险的车程，林依婷决定留在机场过夜。 她说，机场工作人员虽然有分发垫子、睡袋和饮用水，但登机柜台前大排长龙，现场秩序较为混乱，要买到食物也不容易。
-
-晚上9点，餐馆陆续打烊，附近只剩一家便利店仍在营业。等到她排队进入便利店时，不少即食食品已经售罄。
-
-林依婷已改搭今天下午3点飞往东京的航班，但最早也只能搭乘明天晚上10点55分飞往新加坡的航班，预计后天（29日）才能抵达我国。
-
-尽管回国的行程一再耽搁，经历了惊险车程的林依婷仍庆幸自己平安无事，也希望其他受困旅客都能早日脱困，平安踏上归途。
-
-標籤：日本、Japan、北海道、Hokkaido、强暴雪、snow storm、新千岁机场、new chitose airport、乘客滞留、stranded
-
-
----
 ### 夜生活振兴措施推出逾一年 延长售酒申请增至163份
 
 *2026-12-27 15:55｜蔡可涵*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fnightlife_05.jpeg%3Fitok%3D0E-nIm0y&q=75"></div>
-
-政府推出夜生活振兴措施超过一年，警方累计批准163宗延长售酒时间申请，但业者对措施成效看法不一。
 
 政府去年8月推出夜生活振兴措施以来，克拉码头、驳船码头和沙球朥路上段，获批准延长售酒时间的申请共达到163份，比今年6月公布的92份增加71份。
 
@@ -609,10 +593,6 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fdsc_1472.jpg%3Fitok%3DsVJAiL2O&q=75"></div>
-
-涉及在快速公路驾驶巴士撞多车事故的已故纳兰基利（Nalangilli Nagarajan）亲属拉着行李箱，随警员进入停尸间。（图：亚洲新闻台CNA/Syamil Sapari）
 
 涉及开巴士连撞多辆车的男司机遗体，今天中午被家属认领。之后，司机的遗体将运回印度南部家乡火化。
 
@@ -787,10 +767,6 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_131443.png%3Fitok%3DpcJrEiq-&q=75"></div>
-
-阿末扎希在柔佛新山巴西柏兰宜王宫觐见国家元首。（图：Facebook / Zahid Hamidi﻿）
 
 马来西亚副首相兼国民阵线主席阿末扎希宣布，国家元首苏丹依布拉欣已谕令他和所有国阵正副部长重返联邦政府，继续履行职责。他也透露，国家元首谕令最迟于明年6月举行第16届全国大选，巫统将遵从谕令。
 
@@ -1132,6 +1108,78 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 
 ---
+### 北海道暴雪航班取消 狮城旅客睡机场互助见温情
+
+*2026-12-27 16:30｜关佑昇*
+
+摘要：北海道暴雪重创交通，截至26日下午4点，新千岁机场81趟航班取消，北海道488趟列车停驶。
+
+多名新加坡旅客受困机场；一家五口航班取消后席地过夜，27日已抵达东京。
+
+另一名新加坡旅客改搭27日下午3点航班赴东京，最早29日才能返抵新加坡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F8World%2520-%2520Hero%2520Image%2520%282%29.jpg%3Fitok%3DXjGtmRk5&q=75"></div>
+
+45岁的林宝琳和丈夫带着三名孩子于本月21日到日本北海道滑雪度假。（图：林宝琳）
+
+日本北海道遭暴雪侵袭，陆空交通大受影响。新加坡一家五口冒着风雪，历经数小时颠簸车程赶往机场，却因航班取消，不得不席地而睡。
+
+尽管旅程受阻，素不相识的旅客仍互相照应，还有人主动让出空位和物资，为寒冷的夜晚增添一丝暖意。
+
+综合日本札幌电视台（STV）和北海道电视台（HTB）报道，截至昨天（26日）下午4点，新千岁机场共有81趟航班取消，北海道铁路也有488趟列车停驶。
+
+受高速公路关闭影响，往返札幌和机场的接驳巴士也暂停服务。
+
+为避免更多旅客滞留机场，新千岁机场昨天下午一度限制抵境航班。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F8World%2520-%2520Hero%2520Image%2520%281%29.jpg%3Fitok%3DcCqnaGzM&q=75"></div>
+
+日本北海道遭暴雪侵袭，新千岁机场多趟航班取消，需要被滞留在机场的旅客无奈当场席地而睡。（图：林宝琳）
+
+45岁的居家烘焙业者林宝琳接受《8视界新闻网》访问时说，她和丈夫带着三名孩子于本月21日到北海道滑雪度假，原定昨天晚上7点30分搭乘全日空航班飞往东京。
+
+她说，昨天清晨起床时，户外已是风雪交加，能见度极低。
+
+一家五口花了将近四小时才抵达机场，途中陆续接到航班延误和取消的通知。
+
+不少商店和餐馆已经打烊，由于找不到酒店，一家五口只好在机场打地铺，并从自动贩卖机购买饮用水。
+
+到了晚上11点多，机场工作人员开始向受困旅客分发垫子和毛毯。
+
+让林宝琳感到暖心的是，尽管机场挤满了滞留的旅客，大家依然保持冷静，还会主动腾出空间，让其他旅客休息。
+
+她的丈夫向一名日本旅客询问哪里可以领取垫子时，虽然双方语言不通，对方却主动提出把自己的垫子让给他，随后还指引他到楼下领取物资。
+
+第一次遇上这种情况的林宝琳也不忘苦中作乐，笑称在星耀樟宜露营还得付钱，没想到这回真的在机场露营了。
+
+一家五口今天（27日）已顺利抵达东京，但原定两天一夜的箱根之旅不得不取消。他们预计明年1月1日离开日本，隔天返回新加坡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_passengers_stranded_at_new_chitose_airport_2.jpg%3Fitok%3DLthSf3Fq&q=75"></div><p align="center"><em>许多旅客被迫滞留在机场。（图：林依婷）</em></p>
+
+另一名新加坡旅客、25岁的健身教练林依婷和朋友到日本度假两个星期。她原定昨天经东京返回新加坡，不料事先预订的私人机场接送服务，竟在约定接送时间前半小时突然取消。
+
+她受访时说，当地列车不是延误就是停驶，两人又迟迟叫不到车，一时慌了手脚。所幸她们最终找到愿意载送她们的司机，冒着暴雪赶往机场。
+
+她说：“两个多小时的车程非常颠簸，能见度也很低。许多道路和高速公路因交通事故关闭，感觉非常危险，所幸司机的经验丰富。”
+
+她们好不容易平安抵达机场，却在准备办理登机手续时，才得知航班已经取消。
+
+由于酒店客满，加上担心再次经历惊险的车程，林依婷决定留在机场过夜。 她说，机场工作人员虽然有分发垫子、睡袋和饮用水，但登机柜台前大排长龙，现场秩序较为混乱，要买到食物也不容易。
+
+晚上9点，餐馆陆续打烊，附近只剩一家便利店仍在营业。等到她排队进入便利店时，不少即食食品已经售罄。
+
+林依婷已改搭今天下午3点飞往东京的航班，但最早也只能搭乘明天晚上10点55分飞往新加坡的航班，预计后天（29日）才能抵达我国。
+
+尽管回国的行程一再耽搁，经历了惊险车程的林依婷仍庆幸自己平安无事，也希望其他受困旅客都能早日脱困，平安踏上归途。
+
+標籤：日本、Japan、北海道、Hokkaido、强暴雪、snow storm、新千岁机场、new chitose airport、乘客滞留、stranded
+
+
+---
 ### 以军警告黎巴嫩东部村庄居民撤离 称将袭真主党设施
 
 *2026-12-27 16:04｜8world*
@@ -1168,6 +1216,8 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 *2026-12-27 15:28｜8world*
 
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭，目标是真主党参谋长阿布·伊萨（Bilal Abu Issa）。真主党其后证实，阿布·伊萨在以色列袭击中身亡。这是以色列总理艾森科特领导的新政府宣誓就职以来，以军首次在黎巴嫩发动大规模袭击，也是今年6月在美国斡旋下达成的停火协议生效以来，以军最接近贝鲁特的一次空袭。一名以军官员告诉《美国有线电视新闻网》，这次空袭是为了消除迫在眉睫的威胁。这名官员说，以色列发现真主党多次试图重建军事力量，而阿布·伊萨是其中的核心人物之一。社交媒体上流传的视频似乎显示，贝鲁特以南多哈特霍斯地区一个住宅区内的公寓楼受损。真主党发表声明，谴责以色列发动袭击，并形容阿布·伊萨为“殉难者”。以军发动空袭之际，真主党支持者继续在贝鲁特举行示威，部分示威者封锁了所有通往机场的道路。以色列官员透露，以方在发动空袭前已知会美国，并同美军就这次行动进行了充分协调。
+
 摘要：以军空袭贝鲁特以南地区，目标是真主党参谋长阿布·伊萨；真主党证实他身亡。
 
 这是以色列新政府上台后首次在黎巴嫩发动大规模袭击，也是6月停火以来最接近贝鲁特的空袭。
@@ -1178,11 +1228,9 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ytEPUX6s--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F27%2Fw_0.jpg%3Fitok%3Dsdzp8C9E&q=75"></div>
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭，。真主党其后证实，阿布·伊萨在以色列袭击中身亡。
 
-以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
-
-以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭， 目标是真主党参谋长阿布·伊萨（Bilal Abu Issa） 。真主党其后证实，阿布·伊萨在以色列袭击中身亡。
+目标是真主党参谋长阿布·伊萨（Bilal Abu Issa）
 
 这是以色列总理艾森科特领导的新政府宣誓就职以来，以军首次在黎巴嫩发动大规模袭击，也是今年6月在美国斡旋下达成的停火协议生效以来，以军最接近贝鲁特的一次空袭。
 
@@ -1236,8 +1284,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 *2026-12-27 11:12｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_111155.png%3Fitok%3DJshsM-7C&q=75"></div><p align="center"><em>日本松江城被大雪覆盖。（图：共同网）</em></p>
-
 日本气象厅预计，日本东部和西部靠近日本海的沿岸地区将迎来大雪，并警告降雪和路面结冰可能导致交通受阻。
 
 《共同网》报道，气象厅说，日本正迎来入冬以来最强的冷空气。日本东部距离地面约5500米的高空，气温将降至摄氏零下39度或更低，西部同一高度的气温则将降至零下33度或更低。
@@ -1263,10 +1309,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_100158.png%3Fitok%3DLhiDkWY5&q=75"></div>
-
-真主党支持者在贝鲁特以机场行李推车封锁通往机场的道路。（图：法新社）
 
 黎巴嫩真主党支持者持续封锁通往首都贝鲁特国际机场的道路，机场当局宣布，今天（27日）上午暂停所有航班起降六个小时。
 
@@ -1368,10 +1410,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_082201.png%3Fitok%3D-T2EpDfn&q=75"></div>
-
-尼日利亚过去两天的圣诞节庆祝活动接连发生人踩人事故。（图：路透社）
-
 尼日利亚过去两天的圣诞节庆祝活动接连发生人踩人事故，造成至少39人死亡。
 
 当地警方告诉美联社，南部城市卡拉巴尔（Calabar）前天（25日）举行圣诞节慈善活动时，有关分发食物的不实消息引来大批民众聚集，结果酿成人踩人事故，造成至少19人死亡。
@@ -1385,38 +1423,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 包奇州居民以回教徒居多，但也有不少基督徒。州政府自2019年以来，每年都在圣诞节期间向基督徒分发食物和其他礼物，以促进宗教和谐。
 
 標籤：圣诞节、庆祝活动、人踩人
-
-
----
-### 澳洲东北部海域料今形成热带气旋 昆士兰部分地区恐迎强风暴雨
-
-*2026-12-27 08:12｜8world*
-
-摘要：澳大利亚气象局预计，东北部沿海海域27日将形成热带气旋，影响昆士兰州部分地区。
-
-凯恩斯以北约500公里处的热带低气压，可能27日下午增强为热带气旋，并在28日凌晨登陆。
-
-气旋料带来时速高达120公里阵风和暴雨，沿海部分地区可能发生突发性水患。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_081209.png%3Fitok%3DYuiU7930&q=75"></div>
-
-风暴期间，树木被连根拔起。（图：澳大利亚新闻网）
-
-澳大利亚气象局预计，澳洲东北部沿海海域今天（27日）将形成热带气旋，在昆士兰州部分地区带来破坏性强风和暴雨，并可能引发水患。
-
-《路透社》报道，气象局发布警报说，目前位于旅游城市凯恩斯（Cairns）以北大约500公里处的热带低气压，可能在今天下午增强为热带气旋，并在明天凌晨登陆。
-
-气象局预计，热带气旋将带来时速高达120公里的阵风和暴雨，沿海部分地区可能发生突发性水患。
-
-气象局一名高级气象专家接受电视台访问时说，热带气旋在逼近海岸时，可能增强为二级，甚至三级热带气旋。
-
-澳洲的热带气旋季从每年11月持续到隔年4月，期间平均会出现十个热带气旋。不过，由于受到厄尔尼诺现象影响，预计本季形成的热带气旋数量将低于平均水平。
-
-標籤：热带气旋、水患、强风暴雨、tropical cyclone
 
 
 ---
@@ -1515,10 +1521,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_092803.png%3Fitok%3D697BSLTV&q=75"></div>
-
-中国战国时期珍贵文物“子弹库帛书”。（图：新华社）
 
 流失海外80年、拥有2300年历史的中国战国时期珍贵文物“子弹库帛书”，三卷已全部回归中国。
 
@@ -1823,38 +1825,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 院方对死者家属表示慰问，并承诺全力配合调查及依法依规追责。
 
 標籤：中国 广州、CT scan、电脑断层扫描、检查、男孩
-
-
----
-### 梁杰财家属拟设基金会 将返中国告知七旬母亲儿子遇害噩耗
-
-*2026-12-25 10:41｜8world*
-
-摘要：纽约地铁遇害华裔厨师梁杰财家属计划成立非营利基金会，推动公共安全及司法制度改革。
-
-家属将返回广东恩平，亲自告知梁杰财75岁母亲噩耗，并按传统安放牌位。
-
-家属已更换律师团队，评估潜在民事责任和联邦法律途径；众筹已达约1296万美元。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_at_12.55.33_pm.png%3Fitok%3DZ4cljtIy&q=75"></div><p align="center"><em>梁杰财。（图：《侨报网》）</em></p>
-
-在美国纽约地铁遭围殴致死的华裔厨师梁杰财家属宣布，计划成立非营利基金会，推动公共安全及司法制度改革。家属也将返回中国，亲自告知梁杰财75岁的母亲儿子遇害的噩耗。
-
-《中国侨网》报道，家属代表、梁杰财表亲吴继明昨天（24日）发表声明说，家属将返回中国广东省恩平市，并按照家族传统，将梁杰财的牌位安放在祖先牌位旁。
-
-另外，家属也计划成立暂译为“我们都是梁杰财基金会”（We Are Jacky Foundation）的非营利组织，致力于推动刑事及少年司法制度改革、加强公共安全，以及打击针对亚裔的仇恨与暴力。
-
-在法律事务方面，家属已于12月14日终止与原律师事务所的委托关系，改由莫虎、莫丽主导的律师团队处理相关事务。新团队将评估潜在民事责任，并研究其他可行的联邦法律途径。
-
-此外，家属也委托国际律师事务所Charles Russell Speechlys的两名律师协助筹备基金会。吴继明强调，相关律师均无偿提供服务，不会从众筹款项中收取任何费用。
-
-截至昨天（24日），家属发起的GoFundMe募捐活动已筹得约1296万美元（约1683万新元），累计收到约16万6000笔捐款。
-
-標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、地铁遇袭、Subway Attack
 
 
 ---
@@ -2430,13 +2400,9 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png%3Fitok%3DwZTWbNGY&q=75"></div>
 
 （综合讯）中国歌手华晨宇近日不慎摔断一根肋骨，医生建议休养约3个月。尽管受伤，他昨晚（26日）仍登上赣州音乐节舞台，亲曝身体状况。
 
@@ -2596,8 +2562,6 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2635,8 +2599,6 @@ Paul Ooi分享，自己2003年48岁遭裁员后与妻子创业，在顾客多年
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -2710,8 +2672,6 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 
 材料：鸡蛋/2个隔夜白饭/1碗（约300g）食用油/适量蒜末/1茶匙虾仁、午餐肉（切块）/各50g盐/半茶匙白胡椒粉/少许生抽/半茶匙葱花/少许做法：1. 将1个鸡蛋打散，倒入隔夜白饭中，充分拌匀，让每粒米饭均匀裹上一层薄薄的蛋液。2. 将锅烧热，加入少许油，将另一个鸡蛋炒至蓬松、约七成熟，盛出备用。3. 锅中加入适量食用油，放入蒜末爆香，再加入虾仁和午餐肉块，炒至熟透并散发香气。4. 倒入黄金蛋液米饭，转中大火，不断用锅铲推、压、翻炒，将米饭炒散。炒至饭粒松散、蛋香浓郁，颜色呈现漂亮的金黄色。5. 加入盐、白胡椒粉及少许生抽，翻炒均匀，再放入之前炒好的鸡蛋。6. 撒上葱花，快速翻炒几下，即可出锅。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2743,8 +2703,6 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_jk-zone_andy-lau-and-jj-lin-are-relatives.jpeg%3Fitok%3DeEQxltX-&q=75"></div>
 
@@ -2781,8 +2739,6 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
@@ -2823,8 +2779,6 @@ RITSU原定2027年2月5日的生日活动将取消庆生形式，改为举办告
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
@@ -2894,8 +2848,6 @@ Hilary Swank于2023年、48岁时首次成为母亲，诞下一对龙凤胎。�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2934,8 +2886,6 @@ Hilary Swank于2023年、48岁时首次成为母亲，诞下一对龙凤胎。�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
@@ -2971,8 +2921,6 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3015,8 +2963,6 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3065,8 +3011,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3136,8 +3080,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -3165,8 +3107,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 *2026-12-24 13:56｜vibes by 8world*
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
@@ -3224,8 +3164,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
@@ -3274,8 +3212,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
@@ -3314,8 +3250,6 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
@@ -3352,8 +3286,6 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
@@ -3382,8 +3314,6 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -3409,8 +3339,6 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3463,8 +3391,6 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_01.jpg%3Fitok%3D8lpSPZW2&q=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
 
@@ -3520,8 +3446,6 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_career-bts_01.png%3Fitok%3D2vdqUubN&q=75"></div>
 
 （图：taemellhv@IG、翻拍The Kallang视频）
@@ -3563,8 +3487,6 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hua-chenyu-breaks-a-rib-in-fall.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>华晨宇摔断肋骨 带伤上台曝伤势</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 

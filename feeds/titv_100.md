@@ -4,7 +4,7 @@
 
 為了傳承職棒捕手的專業技術，林泓育、凃壯勳等人籌備成立台灣棒球捕手推廣協會，26號在平鎮高中棒球場舉辦首屆C2（C-two）推廣捕手訓練營，邀集八名職棒捕手擔任教練，指導全台十五所高中棒球隊的年輕捕手，透過近距離的訓練與交流，讓基層選手累積更多實戰經驗。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/485UAjS3y4E/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F485UAjS3y4E%2Fhqdefault.jpg&q=75"></div>
 
 蹲低身體，調整手套位置，仔細接住每一顆球。學生捕手們站在一旁，仔細聆聽職棒學長的指導，隨後也跟著練習，試著調整自己的接球動作。
 
@@ -34,7 +34,7 @@
 
 學生籃球聯賽HBL的最新戰況。12/27登場的女子組外卡賽最終決戰，不僅決定最後一張八強門票，更看見來自宜蘭南澳的籃球小將在最高殿堂拚戰。金甌隊長郭瑩瑩對上南湖新秀林宜臻，學姊學妹場上正面交鋒、火力全開，最終金甌以67比60力克南湖晉級。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/UeGiQeCIWew/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FUeGiQeCIWew%2Fhqdefault.jpg&q=75"></div>
 
 終場哨響前再補上一顆三分球！金甌女中最終以 67比60力克南湖高中，全隊激動相擁慶祝。HBL外卡生死戰落幕，金甌女中成功突圍，搶下珍貴的8強門票。隨著外卡賽結果出爐，本屆女子組八強席次也正式底定。
 
@@ -62,7 +62,7 @@
 
 116年元旦將有20項勞動新制上路。勞動部近日公布新制內容，除了最低工資連續11年調漲外，也推出多項育兒友善措施，讓勞工能更兼顧家庭及工作。另外，在促進就業及職災預防方面，也有多項新措施。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PcheKVxRBoA/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPcheKVxRBoA%2Fhqdefault.jpg&q=75"></div>
 
 再過幾天就要迎接新的一年，不過勞工的薪資、休假，到就業及工作安全，明年（116）都將有新的規定。勞動部公布明年（116）元旦即將上路的20項勞動新制，其中最低工資將突破3萬元，時薪也首度突破200元，勞動部預估將有220萬名勞工因此受惠。
 
@@ -90,7 +90,7 @@
 
 臺中市議員古秀英遭檢方指控涉嫌以2千元現金向選民買票，臺中地檢署偵查終結後，依違反《公職人員選舉罷免法》投票行賄罪提起公訴，並另外向法院提起當選無效之訴。針對指控，古秀英在就職時喊冤，檢方也發布新聞稿說明。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hztkArZHZZg/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FhztkArZHZZg%2Fhqdefault.jpg&q=75"></div>
 
 檢方指出，古秀英涉嫌在今年5月22日晚間拜票時，將2千元現金塞入選民褲子口袋，要求對方投票支持，選民事後也將鈔票拍照傳至家人群組。檢方依相關事證提起公訴及當選無效之訴，對於檢方26日發布的聲明，至於古秀英對相關指控的說法，以及是否涉及賄選，仍待法院審理釐清。
 
@@ -106,7 +106,7 @@
 
 各地方政府近期陸續完成新一屆首長及議會交接，花蓮縣議會也完成新任議員就職與正副議長選舉，由林宗昆以24票當選議長，順利完成議會龍頭交接。不過，鳳林鎮長當選人蕭文龍因羈押禁見，無法出席25日的就職典禮，後續鎮政將暫由代理鎮長接手。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nI5zl7goQoU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnI5zl7goQoU%2Fhqdefault.jpg&q=75"></div>
 
 這次議會正副議長選舉，國民黨成功整合多數無黨籍議員，林宗昆、徐子芳分別以24票取得正副議長職務。卸任議長張峻也將議長印信交給林宗昆，完成新舊任交接。
 
@@ -126,7 +126,7 @@
 
 連假進入最後一天，國道北向出現收假車潮，高公局表示，整體交通量與今年國慶日連假同期大致相同，提醒民眾善用1968APP查詢路況，並注意匝道封閉等疏導措施。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q8RH2GFkc2U/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQ8RH2GFkc2U%2Fhqdefault.jpg&q=75"></div>
 
 連假最後一天，國道車流逐漸湧現。截至12/27下午3點高公局觀測，北部國道新竹系統及國三大溪路段與中部霧峰系統交流道、國一北向造橋及員林路段車流較多，南部整體路況大致正常。另外，國五北向宜蘭至頭城路段，以及頭城至坪林，也都有車多情形。
 
@@ -148,7 +148,7 @@
 
 連續假期碰上入冬首波寒流，全臺氣溫明顯下降，不過越冷也越適合泡湯，在臺東延平鄉的紅葉野溪溫泉，今天（27）就湧現不少遊客，許多人利用石頭堆疊或挖道引水，讓冰涼溪水跟溫泉水混合，調節最適合自己的水溫，在山林美景中享受泡湯樂趣。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/jyB9ov272NI/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjyB9ov272NI%2Fhqdefault.jpg&q=75"></div>
 
 清澈溪水在石頭間緩緩流動，發出潺潺聲響，一旁群山環繞、環境優美，民眾泡在暖呼呼的溫泉裡享受放鬆時光 。這裡是臺東延平鄉紅葉溪，也是著名的野溪溫泉勝地，隨著聖誕連假加上這兩天寒流報到，不少民眾趁著假期安排泡湯行程 。
 
@@ -172,7 +172,7 @@
 
 這幾天出門天氣冷颼颼，厚外套幾乎少不了，不過12/28白天終於有機會回暖，各地大多是多雲到晴的好天氣，只有花東及恆春半島有零星降雨機會。白天雖然暖和一些，但早晚還是偏冷，也提醒民眾出門記得做好保暖。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/mzE8bamGx18/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmzE8bamGx18%2Fhqdefault.jpg&q=75"></div>
 
 氣象署預報員 張承傳：「明天（28）白天之後，隨著這個強烈大陸冷氣團的減弱，整個氣溫就會有比較明顯地回升，預計明天（28）白天的話，在北部跟東半部的高溫，可以回升到大概19度到20度左右，中南部也可以來到大概22到23（度），所以跟（28日）清晨相比，回溫的幅度是滿大的。」
 

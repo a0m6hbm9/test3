@@ -1,3 +1,39 @@
+### 【封頂收費有變】媽閣交通樞紐停車場明年起調整收費
+
+*2026-12-27 13:30｜澳廣視 TDM（澳門廣播電視）*
+
+媽閣交通樞紐停車場輕型汽車及電單車泊位，由明年1月1日凌晨零時起，每24小時泊車收費上限調整至澳門元75元和10元。
+
+為更好地回應公眾泊車需求並提升泊車體驗，輕軌公司繼今年4月推出封頂收費後，由明年1月1日凌晨零時起，將輕型汽車每連續停泊24小時收費上限，由澳門元60元上調至75元，而電單車則由澳門元15元下調至10元，保障泊車位合理流轉的同時，也鼓勵電單車駕駛者善用停車場，其餘收費規則均保持不變。另外，媽閣交通樞紐重型客車停車場將延續首小時免費泊車優惠，鼓勵業界繼續善用泊車資源。
+
+
+---
+### 坊會交諮委冀調整停車場收費助流轉
+
+*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
+
+對於媽閣停車場調整封頂式收費，有坊會及交諮委認為有助鼓勵電單車入泊及提升車位流轉。
+
+媽閣交通樞紐停車場現時有194個輕型汽車泊車位和403個電單車泊車位，自4月開始實施封頂式收費，並在明年1月1日起把封頂收費由60元上調至75元。有住在附近的私家車駕駛者就表示，自從停車場實施封頂式收費後，車位經常飽和。
+
+私家車駕駛者：“現行措施實施後幾日泊過，之後就泊不進去，長期滿。（現時私家車封頂調升價格，你認為如何？）要實際運行才知道，我也不知道75元是便宜還是貴。”
+
+價錢有上調亦都有下降，媽閣交通樞紐停車場電單車車位就由15元下調至10元，又是否能吸引電單車駕駛者使用呢？
+
+電單車駕駛者：“不是那麼實際，區分選擇上，在媽閣那邊，媽閣通常駕駛電單車都不會去到那裡。（所以價錢不是問題？）錢不是問題，是地點問題。”
+
+媽閣交通樞紐停車場附近的民生區下環街周邊的小路較多，隨處都看到違泊的電單車。下環坊會表示，區內電單車的違泊情況讓消防隱患一直存在，在4月媽閣交通樞紐停車場實施封頂收費後情況未見改善，坊會歡迎今次價格的調整。
+
+下環坊會會長羅志文：“特別留意到下環區舊城區電單車非法泊位是很嚴重，我們更加關注的是消防隱患，希望今次的（電單車封頂）減價能夠紓緩到這個隱患。我們向市民解釋都是說方便的，因為都有巴士接駁出來，這裡和那邊都有一個站，但都需要市民一定的接受度。”
+
+交通諮詢委員會委員葉偉強認同是次收費調整。
+
+交通諮詢委員會委員葉偉強：“媽閣位置有一個片區，節假日有活動時泊車需求比較大，透過費用的調整令有關停車場車位資源更充分使用。”
+
+他又認為當局目前有因應各區域的實際情況採取靈活的收費模式。
+
+
+---
 ### 媽閣停車場封頂收費元旦起調整
 
 *2026-12-27 12:03｜澳廣視 TDM（澳門廣播電視）*
@@ -9,74 +45,6 @@
 (澳門電台消息) 明年元旦(2027年1月1日) 凌晨零時起，媽閣交通樞紐停車場的 24小時泊車封頂收費調整，私家車由 60元上調至 75元，電單車由 15元下調至 10元，其餘收費規則保持不變；重型客車首小時免費泊車優惠同步延續。
 
 媽閣交通樞紐停車場今年 4月起推出封頂收費，輕軌公司稱，經綜合評估不同使用者泊車需求，並廣泛聽取使用者意見後，調整相關收費，以保障泊車位合理流轉，同時鼓勵電單車駕駛者善用停車場。輕軌公司將持續關注轄下停車場各項措施運作情況，適時調整服務安排。(陳彩新 黃翠婷)
-
-
----
-### 【封頂收費有變】媽閣交通樞紐停車場明年起調整收費
-
-*2026-12-27 13:30｜澳廣視 TDM（澳門廣播電視）*
-
-媽閣交通樞紐停車場輕型汽車及電單車泊位，由明年1月1日凌晨零時起，每24小時泊車收費上限調整至澳門元75元和10元。
-
-為更好地回應公眾泊車需求並提升泊車體驗，輕軌公司繼今年4月推出封頂收費後，由明年1月1日凌晨零時起，將輕型汽車每連續停泊24小時收費上限，由澳門元60元上調至75元，而電單車則由澳門元15元下調至10元，保障泊車位合理流轉的同時，也鼓勵電單車駕駛者善用停車場，其餘收費規則均保持不變。另外，媽閣交通樞紐重型客車停車場將延續首小時免費泊車優惠，鼓勵業界繼續善用泊車資源。
-
-
----
-### 【氣象局料元旦再降溫】嚴寒天氣 市民無懼寒冬外出運動
-
-*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-本澳今早天氣持續寒冷，各區最低氣溫介乎攝氏7至9度。氣象局預料隨後數日氣溫逐步回升，有市民繼續無懼嚴寒外出運動。
-
-本澳近日天氣轉冷，羽絨、厚外套成為不少人外出的必備品，不過儘管天氣再凍，亦無阻小朋友外出“放電”，市區內的公園仍然熱鬧。
-
-市民：“不怕（太冷），沒有冷風，出來曬曬太陽也可以的。（今天暖了點，所以就帶小朋友出來活動。）是的，曬曬太陽挺好的。”
-
-天氣再冷，有市民亦堅持每日和朋友出來做運動，鍛煉身體。
-
-市民：“穿很多衣服了，不過幸好沒什麼風又有太陽，天氣好好。我們除了下雨差不多每天運動。”
-
-市民：“做多些運動就會暖，保持心境開朗，人人都要健健康康。”
-
-氣象局預料隨後數日氣溫逐步回升。
-
-氣象局氣象技術員劉豪聯：“預料明天天氣持續寒冷乾燥，隨後數日季風將會緩和，氣溫逐步回升，但早晚仍然清涼，雲量增多和有微雨。”
-
-氣象局又預料，另一股冬季季風會於周五即元旦日抵達華南，氣溫將會再度下降。
-
-【此稿於18:50修改內容】
-
-
----
-### 日本多地持續大雪 北海道機場大批旅客滯留
-
-*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-日本繼續受入冬以來最強的冷空氣影響，北海道和關西地區多地下大雪，陸空交通嚴重受阻，其中北海道新千歲機場有大批旅客滯留。本澳旅遊局表示，暫時未收到澳門居民有關日本暴風雪的查詢或求助。
-
-日本北海道札幌繼續大雪紛飛。當地傳媒指，截至今早六時，札幌的積雪已達57厘米，而鳥取縣及兵庫縣亦有逾30厘米的積雪。
-
-受降雪影響，日本昨日有逾二百班國內航班取消，今日空中交通繼續受阻，往返鳥取縣的航班停飛。在北海道新千歲機場，不少旅客滯留，要席地而睡過夜。而JR北海道及札幌地區的部分列車服務仍停駛或延誤。
-
-公路方面，靠近日本海的米子高速公路以及關西的阪和高速公路，部分路段封閉。
-
-日本氣象廳表示，受到入冬以來最強冷空氣影響，日本海沿岸由西至東的廣泛地區周日迎來降雪高峰，會持續下大雪至到今晚，局部地區短時間內降雪激增。當局預計未來一日，北陸及東海地區的降雪量將達60厘米，四國和九州北部亦會有10厘米降雪。氣象官員指，積雪可能壓斷電線引致停電，呼籲大雪地區的民眾避免外出。
-
-大雪下，事故頻發。一名來自神奈川縣的三歲男童昨日下午在新潟縣湯澤町滑雪旅行期間失蹤，其後被發現昏迷倒臥於路邊坑渠，送院後證實不治。當地警方指，坑渠內及周圍都沒有積雪，初步排除踩空等意外，正調查事故原因。
-
-
----
-### 明料最低8℃ 氣溫回升元旦再迎冷空氣
-
-*2026-12-27 17:28｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F80130ca8584ad237e2cb2625df516187.jpg&q=75"></div>
-
-(澳門電台消息) 黃色低溫及火災風險提示生效。氣象局表示，受強烈冬季季風影響，預料明日 (28日)天氣持續寒冷乾燥，明日最低溫 8℃，呼籲市民注意保暖及小心防火。
-
-氣象局預料，隨後數日季風將緩和，氣溫逐步回升，但早晚仍然清涼，雲量增多及有微雨；展望另一股冬季季風會於週五元旦抵達華南，氣溫將再度下降，北風增強，週末至下週初天氣寒冷。(李芬艷 黃翠婷)
-
-音頻：氣象局氣象技術員劉豪聯講述天氣預測。
 
 
 ---
@@ -108,19 +76,79 @@
 
 
 ---
-### 吳惠嫻：經濟適度多元築牢經濟安全根基
+### 【氣象局料元旦再降溫】嚴寒天氣 市民無懼寒冬外出運動
 
-*2026-12-27 13:26｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
 
-經濟財政司司長吳惠嫻在《新安全》澳門專刊發表署名文章，指經濟安全是國家安全的重要組成部分，近年來澳門堅持統籌發展和安全，透過“1+4”策略推動經濟適度多元發展，讓經濟發展之“穩”護航“一國兩制”事業。
+本澳今早天氣持續寒冷，各區最低氣溫介乎攝氏7至9度。氣象局預料隨後數日氣溫逐步回升，有市民繼續無懼嚴寒外出運動。
 
-經濟財政司司長吳惠嫻在文章指，經濟安全是國家安全的重要組成部分，近年來澳門堅持統籌發展和安全，透過“1+4”策略推動經濟適度多元發展，在產業升級、制度完善、監管協同及風險防範等方面持續發力，進一步增強經濟韌性和抗風險能力。
+本澳近日天氣轉冷，羽絨、厚外套成為不少人外出的必備品，不過儘管天氣再凍，亦無阻小朋友外出“放電”，市區內的公園仍然熱鬧。
 
-當中，特區政府圍繞澳門“三五”規劃推動“四新”產業，推廣中醫藥大健康產業，“澳門註冊+橫琴生產+海外銷售”模式貫通產業全鏈條，實現文化安全與經濟安全雙向賦能；以“通、信、規”三方舉措統籌金融發展和安全，守牢風險底線，持續完善金融法制建設，將澳門金融業發展定位由“現代金融”進一步聚焦為“特色金融”；以國家戰略科技力量培育新質生產力，支撐經濟安全，依托四所在澳全國重點實驗室，着力構建“澳門研發、橫琴轉化”科技創新生態體系；以國際平台優勢服務高水平開放，推動會展商貿和文化體育等重點產業發展，打造區域會展中心和具有國際影響力的演藝之都。
+市民：“不怕（太冷），沒有冷風，出來曬曬太陽也可以的。（今天暖了點，所以就帶小朋友出來活動。）是的，曬曬太陽挺好的。”
 
-未來特區政府將持續深化“澳門研發、橫琴轉化”發展模式，夯實規則銜接、機制對接與民生融合根基，穩步推動澳琴一體化走深走實，在“一國”之下善用“兩制”之利，為經濟適度多元拓展空間。
+天氣再冷，有市民亦堅持每日和朋友出來做運動，鍛煉身體。
 
-【此稿於13:00新增內容】
+市民：“穿很多衣服了，不過幸好沒什麼風又有太陽，天氣好好。我們除了下雨差不多每天運動。”
+
+市民：“做多些運動就會暖，保持心境開朗，人人都要健健康康。”
+
+氣象局預料隨後數日氣溫逐步回升。
+
+氣象局氣象技術員劉豪聯：“預料明天天氣持續寒冷乾燥，隨後數日季風將會緩和，氣溫逐步回升，但早晚仍然清涼，雲量增多和有微雨。”
+
+氣象局又預料，另一股冬季季風會於周五即元旦日抵達華南，氣溫將會再度下降。
+
+【此稿於18:50修改內容】
+
+
+---
+### 明料最低8℃ 氣溫回升元旦再迎冷空氣
+
+*2026-12-27 17:28｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F80130ca8584ad237e2cb2625df516187.jpg&q=75"></div>
+
+(澳門電台消息) 黃色低溫及火災風險提示生效。氣象局表示，受強烈冬季季風影響，預料明日 (28日)天氣持續寒冷乾燥，明日最低溫 8℃，呼籲市民注意保暖及小心防火。
+
+氣象局預料，隨後數日季風將緩和，氣溫逐步回升，但早晚仍然清涼，雲量增多及有微雨；展望另一股冬季季風會於週五元旦抵達華南，氣溫將再度下降，北風增強，週末至下週初天氣寒冷。(李芬艷 黃翠婷)
+
+音頻：氣象局氣象技術員劉豪聯講述天氣預測。
+
+
+---
+### 日本多地持續大雪 北海道機場大批旅客滯留
+
+*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
+
+日本繼續受入冬以來最強的冷空氣影響，北海道和關西地區多地下大雪，陸空交通嚴重受阻，其中北海道新千歲機場有大批旅客滯留。本澳旅遊局表示，暫時未收到澳門居民有關日本暴風雪的查詢或求助。
+
+日本北海道札幌繼續大雪紛飛。當地傳媒指，截至今早六時，札幌的積雪已達57厘米，而鳥取縣及兵庫縣亦有逾30厘米的積雪。
+
+受降雪影響，日本昨日有逾二百班國內航班取消，今日空中交通繼續受阻，往返鳥取縣的航班停飛。在北海道新千歲機場，不少旅客滯留，要席地而睡過夜。而JR北海道及札幌地區的部分列車服務仍停駛或延誤。
+
+公路方面，靠近日本海的米子高速公路以及關西的阪和高速公路，部分路段封閉。
+
+日本氣象廳表示，受到入冬以來最強冷空氣影響，日本海沿岸由西至東的廣泛地區周日迎來降雪高峰，會持續下大雪至到今晚，局部地區短時間內降雪激增。當局預計未來一日，北陸及東海地區的降雪量將達60厘米，四國和九州北部亦會有10厘米降雪。氣象官員指，積雪可能壓斷電線引致停電，呼籲大雪地區的民眾避免外出。
+
+大雪下，事故頻發。一名來自神奈川縣的三歲男童昨日下午在新潟縣湯澤町滑雪旅行期間失蹤，其後被發現昏迷倒臥於路邊坑渠，送院後證實不治。當地警方指，坑渠內及周圍都沒有積雪，初步排除踩空等意外，正調查事故原因。
+
+
+---
+### Anthropic購書訓練AI後銷毀惹議 中企抵制
+
+*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
+
+美國人工智能企業Anthropic早前被揭發在亞洲多地收購大量書籍，用作訓練人工智能模型後隨即銷毀，做法引起爭議，內地多間公司近日宣布發起抵制。
+
+美國人工智能巨頭Anthropic近日被揭發在韓國、日本及台灣地區等地低價收購逾850噸實體書，切除書脊並逐頁掃描，用於訓練人工智能模型後隨即銷毀。據報中國內地的簡體字書籍亦在搜購目錄上。事件引發外界廣泛關注，有人批評這種做法是現代版“焚書”，不僅對出版業帶來重大衝擊，亦會釀成人類文明的災難。
+
+與此同時，Anthropic限制外界使用其AI模型進行人工智能領域的研究，並對中國內地的用戶實施無差別訪問限制，引發科技界強烈反感。
+
+近日多間中國企業出手抵制，其中人工智能企業原點星輝明確禁止Anthropic將其產品作商業及非商業使用，螞蟻集團旗下的人工智能模型亦限制Anthropic的人工智能模型Claude訪問。
+
+《大公報》發表社評，指書籍是人類文明的主要載體，當人類文明集中在少數機構手中並用於大模型訓練，意味著這些極少數機構將掌握人類文明的詮釋權，足以重新定義人類歷史與未來，人類文明的多元性亦將被終結。
+
+又指當美國極少數人工智能巨頭壟斷文明，與美國霸權主義結合起來，潘多拉魔盒將被打開，人工智能失控的風險與日俱增，足以毀滅人類本身。社評認為，美國版“焚書”事件再次敲響警鐘，凸顯全球人工智能治理的緊迫性和重要性。
 
 
 ---
@@ -154,13 +182,27 @@
 
 
 ---
+### 日本多地持續大雪 陸空交通受阻
+
+*2026-12-27 20:41｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F080438b09c9d95993745cce7b26e4a0f.jpg&q=75"></div>
+
+(澳門電台消息) 日本持續受寒流侵襲，多地出現嚴寒及大雪天氣，陸空交通嚴重受阻，其中北海道新千歲機場一度約 3,900名旅客滯留過夜。氣象廳預料，今輪大雪高峰已過，但日本海一側的降雪會持續至明日 (28日)，呼籲民眾留意最新天氣變化。
+
+日本傳媒報道，受大雪影響，北海道鐵路公司今日停駛逾 200班列車，函館線部分路段全天停運，部分高速公路亦需封閉。鐵路公司預計，明日列車服務大致恢復正常，但提醒民眾出發前留意最新營運狀態。
+
+氣溫方面，北海道陸別町今日低見零下 32.1°C，東京市中心亦跌至零下 1°C。另外，北陸地區及岐阜縣持續落大雪，岐阜縣白川村積雪達曾錄得 45厘米，福井縣小野市 42厘米，鳥取市亦有 29厘米。 (李惠珊 林智文)
+
+
+---
 ### 粵澳牌司機涉走私鯊魚鰭到內地被截
 
 *2026-12-27 19:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45b9eb0a9f4d7d21775d22530272a797.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45b9eb0a9f4d7d21775d22530272a797.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0309e4ecf88af7087d5bed716c91b4b1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0309e4ecf88af7087d5bed716c91b4b1.jpg&q=75"></div>
 
 (澳門電台消息) 拱北海關所屬港珠澳大橋海關查獲粵澳兩地牌車司機走私瀕危鯊魚鰭到內地，共重5.97公斤。
 
@@ -172,57 +214,13 @@
 
 *2026-12-27 19:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d628583692865cbca5852bbed1f79197.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd628583692865cbca5852bbed1f79197.jpg&q=75"></div>
 
 (澳門電台消息) 法國汽車製造商雷諾集團因車輛零部件存在缺陷，或引發電機起火，已要求 1,152輛阿爾派 A390電動汽車停止行駛。相關車主已收到停駛通知。
 
 新華社報道，相關車型後部驅動電機逆變器存在缺陷，可能導致電機過熱。由於無法排除起火風險，集團要求相關車主停止使用車輛，目前正為受影響車主尋求解決方案。
 
 阿爾派是雷諾集團旗下高端汽車品牌，A390是品牌的四輪驅動電動汽車。今年 (2026年) 1至11月相關品牌汽車銷量 1.5萬輛。 (李惠珊 林智文)
-
-
----
-### Anthropic購書訓練AI後銷毀惹議 中企抵制
-
-*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-美國人工智能企業Anthropic早前被揭發在亞洲多地收購大量書籍，用作訓練人工智能模型後隨即銷毀，做法引起爭議，內地多間公司近日宣布發起抵制。
-
-美國人工智能巨頭Anthropic近日被揭發在韓國、日本及台灣地區等地低價收購逾850噸實體書，切除書脊並逐頁掃描，用於訓練人工智能模型後隨即銷毀。據報中國內地的簡體字書籍亦在搜購目錄上。事件引發外界廣泛關注，有人批評這種做法是現代版“焚書”，不僅對出版業帶來重大衝擊，亦會釀成人類文明的災難。
-
-與此同時，Anthropic限制外界使用其AI模型進行人工智能領域的研究，並對中國內地的用戶實施無差別訪問限制，引發科技界強烈反感。
-
-近日多間中國企業出手抵制，其中人工智能企業原點星輝明確禁止Anthropic將其產品作商業及非商業使用，螞蟻集團旗下的人工智能模型亦限制Anthropic的人工智能模型Claude訪問。
-
-《大公報》發表社評，指書籍是人類文明的主要載體，當人類文明集中在少數機構手中並用於大模型訓練，意味著這些極少數機構將掌握人類文明的詮釋權，足以重新定義人類歷史與未來，人類文明的多元性亦將被終結。
-
-又指當美國極少數人工智能巨頭壟斷文明，與美國霸權主義結合起來，潘多拉魔盒將被打開，人工智能失控的風險與日俱增，足以毀滅人類本身。社評認為，美國版“焚書”事件再次敲響警鐘，凸顯全球人工智能治理的緊迫性和重要性。
-
-
----
-### 坊會交諮委冀調整停車場收費助流轉
-
-*2026-12-27 19:02｜澳廣視 TDM（澳門廣播電視）*
-
-對於媽閣停車場調整封頂式收費，有坊會及交諮委認為有助鼓勵電單車入泊及提升車位流轉。
-
-媽閣交通樞紐停車場現時有194個輕型汽車泊車位和403個電單車泊車位，自4月開始實施封頂式收費，並在明年1月1日起把封頂收費由60元上調至75元。有住在附近的私家車駕駛者就表示，自從停車場實施封頂式收費後，車位經常飽和。
-
-私家車駕駛者：“現行措施實施後幾日泊過，之後就泊不進去，長期滿。（現時私家車封頂調升價格，你認為如何？）要實際運行才知道，我也不知道75元是便宜還是貴。”
-
-價錢有上調亦都有下降，媽閣交通樞紐停車場電單車車位就由15元下調至10元，又是否能吸引電單車駕駛者使用呢？
-
-電單車駕駛者：“不是那麼實際，區分選擇上，在媽閣那邊，媽閣通常駕駛電單車都不會去到那裡。（所以價錢不是問題？）錢不是問題，是地點問題。”
-
-媽閣交通樞紐停車場附近的民生區下環街周邊的小路較多，隨處都看到違泊的電單車。下環坊會表示，區內電單車的違泊情況讓消防隱患一直存在，在4月媽閣交通樞紐停車場實施封頂收費後情況未見改善，坊會歡迎今次價格的調整。
-
-下環坊會會長羅志文：“特別留意到下環區舊城區電單車非法泊位是很嚴重，我們更加關注的是消防隱患，希望今次的（電單車封頂）減價能夠紓緩到這個隱患。我們向市民解釋都是說方便的，因為都有巴士接駁出來，這裡和那邊都有一個站，但都需要市民一定的接受度。”
-
-交通諮詢委員會委員葉偉強認同是次收費調整。
-
-交通諮詢委員會委員葉偉強：“媽閣位置有一個片區，節假日有活動時泊車需求比較大，透過費用的調整令有關停車場車位資源更充分使用。”
-
-他又認為當局目前有因應各區域的實際情況採取靈活的收費模式。
 
 
 ---
@@ -402,7 +400,7 @@
 
 *2026-12-27 18:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aa77c1fdccc46cf1a6d19f90626fda46.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faa77c1fdccc46cf1a6d19f90626fda46.jpg&q=75"></div>
 
 (澳門電台消息) 日本北海道岩內町多棟建築起火事故，外電引述當地消防稱，火災造成 2 人死亡、3 人失蹤。1名 50 多歲的男子獲救時意識清醒，隨即被送往醫院接受治療。
 
@@ -414,15 +412,15 @@
 
 *2026-12-27 18:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0351d9f7cf0aa39b61c6dff1e3050881.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0351d9f7cf0aa39b61c6dff1e3050881.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d028358d3974829b94a74a9d5a965a7f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd028358d3974829b94a74a9d5a965a7f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9a366e6102d4e4f4c0b6d92eeff8a08b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a366e6102d4e4f4c0b6d92eeff8a08b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aab19cd4e501f55d4aaac157697282fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faab19cd4e501f55d4aaac157697282fb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/99687c4f21ce4e4b3df897463f2d7a37.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99687c4f21ce4e4b3df897463f2d7a37.jpg&q=75"></div>
 
 (澳門電台消息) 媽閣交通樞紐停車場的 24小時泊車封頂收費明年元旦(2027年1月1日) 起調整，私家車上調至 75元，電單車下調至 10元。
 
@@ -468,23 +466,23 @@
 
 *2026-12-27 17:49｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2fa4e9cbc62c6b6ae0a6e04438f64b35.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2fa4e9cbc62c6b6ae0a6e04438f64b35.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/208be204ec77bfd5eaa1134f95b0202b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F208be204ec77bfd5eaa1134f95b0202b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d606033d380f197f202bf8038e5e1ec9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd606033d380f197f202bf8038e5e1ec9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0423130329608911b40de86f15d3676b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0423130329608911b40de86f15d3676b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1dcc29cd8f0a191934216349f2f47d26.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1dcc29cd8f0a191934216349f2f47d26.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4aa9279d62f4106b035e9f74373b5c7e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4aa9279d62f4106b035e9f74373b5c7e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3ddedfd18f88917c77dcbbb3635034e6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3ddedfd18f88917c77dcbbb3635034e6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e41467c68783ccc9a73cd5c2f409ca8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e41467c68783ccc9a73cd5c2f409ca8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/551068b637032dd66ca52119840684ca.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F551068b637032dd66ca52119840684ca.jpg&q=75"></div>
 
 (澳門電台消息) 澳門中樂團在藝術博物館舉行音樂會，演奏描繪自然風光與花木景致的 6首中樂曲目，作為花木題材故宮文物展覽的周邊活動，吸引近 50名觀眾到場賞樂。
 
@@ -498,21 +496,21 @@
 
 *2026-12-27 17:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8f037288cbed62733bd1953843574a9e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8f037288cbed62733bd1953843574a9e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7d84e401c88004a1c3277cf7e0729515.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7d84e401c88004a1c3277cf7e0729515.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6beab7391fbd81c5be830c286bd70bdf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6beab7391fbd81c5be830c286bd70bdf.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28921966ab96197ba969424a150b3e53.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28921966ab96197ba969424a150b3e53.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/abaf1fb669dea18603cd376c9b036114.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fabaf1fb669dea18603cd376c9b036114.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/29e13c606c4b92807f4de35a3ee3e347.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F29e13c606c4b92807f4de35a3ee3e347.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/89edba0528d29f61b7700f2623f30b1a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F89edba0528d29f61b7700f2623f30b1a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4c867e1a64299a6a866f8ccad13a04d3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4c867e1a64299a6a866f8ccad13a04d3.jpg&q=75"></div>
 
 (澳門電台消息)“媽閣燈火小集”今日( 27日)結束，不少人趁最後一日到場逛市集，並觀賞樂隊表演。同場並舉行“街坊廚神大賽”頒獎禮。
 
@@ -526,7 +524,7 @@
 
 *2026-12-27 17:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6fd690b931d9083ff4fa35693d51230e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6fd690b931d9083ff4fa35693d51230e.jpg&q=75"></div>
 
 (澳門電台消息) 連接清遠清新至廣州花都的高速公路今日 (27日)正式通車，來往兩地的車程可縮短約 20分鐘。
 
@@ -540,9 +538,9 @@
 
 *2026-12-27 17:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c51ad914ef8321bf694cc109d82afa71.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc51ad914ef8321bf694cc109d82afa71.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d4f990706dd1171540e7993086fe81e8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd4f990706dd1171540e7993086fe81e8.jpg&q=75"></div>
 
 (澳門電台消息) 聖誕假期尾聲，治安警公布今日( 27日)截至下午 5時，本澳各口岸共有 43萬多人次出入境，其中入境佔 24.9萬人次。
 
@@ -564,7 +562,7 @@
 
 *2026-12-27 16:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8c473a23acd5a0ad2fd28180841cbc3b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8c473a23acd5a0ad2fd28180841cbc3b.jpg&q=75"></div>
 
 (澳門電台消息) 美國食品和藥物管理局發布公告，雅培製藥有限公司上週三( 23日)宣布自願召回存在變質風險的 52批次治療用營養品。
 
@@ -592,7 +590,7 @@
 
 *2026-12-27 15:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/86eaad9658bb502dadb0677a2f03d4e8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F86eaad9658bb502dadb0677a2f03d4e8.jpg&q=75"></div>
 
 (澳門電台消息) 塞爾維亞總統選舉在當地週日 ( 27日)早上 7時正式開始投票，投票站將於當地晚上 8時關閉。選舉共設有 8,307個投票站，其中 81個設在海外；登記選民有逾 644萬人。
 
@@ -604,27 +602,27 @@
 
 *2026-12-27 15:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac0eea9eccdce4152e3d12609a20318f.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fac0eea9eccdce4152e3d12609a20318f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f77baf5cbf6b50c6e6ca3456f9642d6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f77baf5cbf6b50c6e6ca3456f9642d6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d81676e756f1b4254168f31e24eb901c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd81676e756f1b4254168f31e24eb901c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/308f153d75405befc272c8a4f074204e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F308f153d75405befc272c8a4f074204e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2df0daacc7e89d06616e92227a07ed62.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2df0daacc7e89d06616e92227a07ed62.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6d94e0bb62080f7e7664db8278fc79d6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6d94e0bb62080f7e7664db8278fc79d6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c3fb90e228ef6978c9253b4a9b2e5080.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc3fb90e228ef6978c9253b4a9b2e5080.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bd8c82932afac07900818ce747db057.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7bd8c82932afac07900818ce747db057.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c0ffbece94a6ca44e8ab9e4813388f15.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc0ffbece94a6ca44e8ab9e4813388f15.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a3b9393f4352c170e4479cd4ba0723b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a3b9393f4352c170e4479cd4ba0723b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9342abcd5b631ac0bf260e1a2a2e5c5b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9342abcd5b631ac0bf260e1a2a2e5c5b.jpg&q=75"></div>
 
 (澳門電台消息) 離島工商聯會舉辦的“海陸雙賞．周末趣遊”活動今日 (27日) 迎來最後一場，20多名參加者由媽閣碼頭乘船出發前往路環碼頭，及後遊覽路環舊市區、體驗手作和到指定商戶使用消費券。有商鋪及參加者認為活動有助帶動路環人流及社區經濟。
 
@@ -640,15 +638,15 @@
 
 *2026-12-27 15:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38268bf4b3eae8e9e27ba59f1bb065f6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F38268bf4b3eae8e9e27ba59f1bb065f6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/247c7e1a4be14a340944cdae74142410.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F247c7e1a4be14a340944cdae74142410.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/029754f85068eb70a997643d55ff5686.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F029754f85068eb70a997643d55ff5686.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5752666b6b11275ec449727b48172b71.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5752666b6b11275ec449727b48172b71.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c6441e333a832b4f11cc431c78f0664b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc6441e333a832b4f11cc431c78f0664b.jpg&q=75"></div>
 
 (澳門電台消息) 2026橫琴馬拉松今早 (27日)在橫琴金融島中央公園起跑，吸引逾 1.8萬名選手參賽，其中澳門選手 754人。
 
@@ -660,13 +658,13 @@
 
 *2026-12-27 15:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2f2c5dd77eb1f56f457f84325a101bfb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f2c5dd77eb1f56f457f84325a101bfb.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ea161cd40c2d848b56172885eb4a7dc3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea161cd40c2d848b56172885eb4a7dc3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6925e1f654a5e6f82d077bf1d6be36ca.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6925e1f654a5e6f82d077bf1d6be36ca.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e882753be6e9606157ed0d5e0ee7b8bc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe882753be6e9606157ed0d5e0ee7b8bc.jpg&q=75"></div>
 
 (澳門電台消息) 個人資料保護局出台大廈外牆安裝錄像系統指引，規範申請要求、鏡頭設置、私隱保障及資料安全管理。
 
@@ -776,6 +774,22 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 
 ---
+### 吳惠嫻：經濟適度多元築牢經濟安全根基
+
+*2026-12-27 13:26｜澳廣視 TDM（澳門廣播電視）*
+
+經濟財政司司長吳惠嫻在《新安全》澳門專刊發表署名文章，指經濟安全是國家安全的重要組成部分，近年來澳門堅持統籌發展和安全，透過“1+4”策略推動經濟適度多元發展，讓經濟發展之“穩”護航“一國兩制”事業。
+
+經濟財政司司長吳惠嫻在文章指，經濟安全是國家安全的重要組成部分，近年來澳門堅持統籌發展和安全，透過“1+4”策略推動經濟適度多元發展，在產業升級、制度完善、監管協同及風險防範等方面持續發力，進一步增強經濟韌性和抗風險能力。
+
+當中，特區政府圍繞澳門“三五”規劃推動“四新”產業，推廣中醫藥大健康產業，“澳門註冊+橫琴生產+海外銷售”模式貫通產業全鏈條，實現文化安全與經濟安全雙向賦能；以“通、信、規”三方舉措統籌金融發展和安全，守牢風險底線，持續完善金融法制建設，將澳門金融業發展定位由“現代金融”進一步聚焦為“特色金融”；以國家戰略科技力量培育新質生產力，支撐經濟安全，依托四所在澳全國重點實驗室，着力構建“澳門研發、橫琴轉化”科技創新生態體系；以國際平台優勢服務高水平開放，推動會展商貿和文化體育等重點產業發展，打造區域會展中心和具有國際影響力的演藝之都。
+
+未來特區政府將持續深化“澳門研發、橫琴轉化”發展模式，夯實規則銜接、機制對接與民生融合根基，穩步推動澳琴一體化走深走實，在“一國”之下善用“兩制”之利，為經濟適度多元拓展空間。
+
+【此稿於13:00新增內容】
+
+
+---
 ### 神二十四滿月 航天員持續開展實驗試驗
 
 *2026-12-27 13:25｜澳廣視 TDM（澳門廣播電視）*
@@ -856,7 +870,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 12:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7597fce9733b40aa266429e5aad7d534.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7597fce9733b40aa266429e5aad7d534.jpg&q=75"></div>
 
 (澳門電台消息) 美國正評估是否對古巴採取軍事行動。古巴國家主席迪亞斯卡內爾表示，非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直就情況做準備，強調古巴不會投降。
 
@@ -870,13 +884,13 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 12:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/10b0376215b87cb5a3f26b2991fc426c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10b0376215b87cb5a3f26b2991fc426c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a9255ed4e95a526b50ad37a7f9418b5c.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9255ed4e95a526b50ad37a7f9418b5c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e35228326aaf9badf1107ed0eb8b73ea.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe35228326aaf9badf1107ed0eb8b73ea.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ba070e83bb1c2ab0bf472f6ed2102fd3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fba070e83bb1c2ab0bf472f6ed2102fd3.jpg&q=75"></div>
 
 (澳門電台消息) 學者同盟舉辦首屆社科研究徵文評選活動，圍繞完善“一國兩制”制度體系、保持澳門長期繁榮穩定的問題與對策等 4個主題，共 28份作品獲獎，獲獎作品將結集出版，亦會分送政府相關部門等。
 
@@ -894,21 +908,21 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 11:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb2011d24c6659fc7fe882a0cbcf700a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb2011d24c6659fc7fe882a0cbcf700a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/845c66e3eb01c2531c04e430a9df8548.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F845c66e3eb01c2531c04e430a9df8548.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1d6b2612c96ef90137b2712a56812c7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1d6b2612c96ef90137b2712a56812c7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/173bf982b36c2553a4e3fa0e964cfd0e.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F173bf982b36c2553a4e3fa0e964cfd0e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85c1db4a2c4b064a8904bff862c51de3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85c1db4a2c4b064a8904bff862c51de3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1829f0f8c0a6e0b05c325381af817de.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1829f0f8c0a6e0b05c325381af817de.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c012960eb027265be607f66213c45dbe.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc012960eb027265be607f66213c45dbe.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/33b368ddff3fedac54f4e244deb56bb8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F33b368ddff3fedac54f4e244deb56bb8.jpg&q=75"></div>
 
 (澳門電台消息) 聖誕節連週末假期最後一天，大三巴一帶早上有不少旅客打卡購物。
 
@@ -926,18 +940,8 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 11:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/70b861a875e4d2fe1d54c63222f37a8d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70b861a875e4d2fe1d54c63222f37a8d.jpg&q=75"></div>
 
 (澳門電台消息) 聖誕假期尾聲，治安警公布今日( 27日)截至上午 11時，本澳各口岸有 16.5萬多人次出入境，其中入境佔 10.3萬。
 
 截至上午 11時，有 3.7萬多人次旅客入境，主要經關閘及港珠澳大橋口岸；出境旅客有 1.7萬多人次。(李芬艷 黃翠婷)
-
-
----
-### 【橙色低溫 今早最低溫7.3℃】明氣溫回升 料元旦後再降溫
-
-*2026-12-27 11:30｜澳廣視 TDM（澳門廣播電視）*
-
-氣象局發出橙色低溫提示，本澳今日天氣非常寒冷，今早大潭山氣象監測站錄得最低氣溫為攝氏7.3度。
-
-氣象局表示，一股冬季季風正影響本澳，天氣嚴寒及極為乾燥，今早大潭山氣象監測站錄得最低氣溫為攝氏7.3度。預料明日天氣持續寒冷乾燥，隨後數日季風將緩和，氣溫逐步回升，但早晚仍然清涼。而另一股冬季季風會於本周五即元旦抵達華南，氣溫將再度下降。

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T11:17:00+00:00</updated>
+  <updated>2026-12-27T12:53:59+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,13 +22,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
-    <title>Hezbollah's top military commander killed in Israeli air strike</title>
-    <updated>2026-12-27T06:48:17+00:00</updated>
+    <title>Funeral procession taking place for Hezbollah commander killed in Israeli strike</title>
+    <updated>2026-12-27T12:53:59+00:00</updated>
     <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
     <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
-    <published>2026-12-27T06:48:17+00:00</published>
+    <published>2026-12-27T12:53:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
@@ -51,14 +51,24 @@
     <published>2026-12-27T11:17:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckj00r3050rro</id>
-    <title>Man charged with murdering woman on Christmas Day</title>
-    <updated>2026-12-27T09:20:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
+    <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>
+    <title>Two women killed by intercepted Houthi missile debris in Riyadh, officials say</title>
+    <updated>2026-12-27T12:01:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckj00r3050rro"/>
-    <summary>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.</summary>
-    <published>2026-12-27T09:20:18+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"/>
+    <summary>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.</summary>
+    <published>2026-12-27T12:01:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
+    <title>Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year</title>
+    <updated>2026-12-26T23:51:05+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between July and September?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
+    <summary>How much attention did you pay to what happened in the world between July and September?</summary>
+    <published>2026-12-26T23:51:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
@@ -69,16 +79,6 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o"/>
     <summary>Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.</summary>
     <published>2026-12-27T06:23:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
-    <title>Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year</title>
-    <updated>2026-12-26T23:51:05+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
-    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
-    <published>2026-12-26T23:51:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
@@ -109,6 +109,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cvrllk3l9598o"/>
     <summary>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.</summary>
     <published>2026-12-27T10:29:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckj00r3050rro</id>
+    <title>Man charged with murdering woman on Christmas Day</title>
+    <updated>2026-12-27T09:20:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckj00r3050rro"/>
+    <summary>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.</summary>
+    <published>2026-12-27T09:20:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
@@ -259,25 +269,5 @@
     <link href="https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o"/>
     <summary>RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.</summary>
     <published>2026-12-27T06:16:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo</id>
-    <title>Commanders keep play-off hopes alive as Bengals win</title>
-    <updated>2026-12-27T10:44:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo"/>
-    <summary>The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.</summary>
-    <published>2026-12-27T10:44:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo</id>
-    <title>Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal</title>
-    <updated>2026-12-26T21:16:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Andoni Iraola says referee Darren England made "a lot of mistakes in a row" leading up to Hull's equaliser against Liverpool.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo"/>
-    <summary>Andoni Iraola says referee Darren England made "a lot of mistakes in a row" leading up to Hull's equaliser against Liverpool.</summary>
-    <published>2026-12-26T21:16:32+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,13 @@
+### Beyond The Valley cancels first two days due to extreme weather
+
+*2026-12-27 12:21*
+
+Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.
+
+標籤：Extreme Weather Events、Pop Music
+
+
+---
 ### Boomers duo hit the scoreboard in frustrating NBA defeats
 
 *2026-12-27 07:59*
@@ -235,13 +245,3 @@ Alex Carey snaffles another sharp chance while up to the stumps as Australia jus
 Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.
 
 標籤：People With Disability、Music、Human Interest、Disability Access、Disabilities
-
-
----
-### 'Break a leg': Nathan Cleary and Mary Fowler announce engagement
-
-*2026-12-26 22:08｜Shannon Corvo and Nandini Dhir*
-
-Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
-
-標籤：Sport、Soccer、NRL

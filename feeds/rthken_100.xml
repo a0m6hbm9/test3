@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-27T19:33:00+08:00</updated>
+  <updated>2026-12-27T20:31:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,22 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1883013-20261227.htm</id>
+    <title>Evening News on TV32 - Dec 27</title>
+    <updated>2026-12-27T20:31:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>Evening News on TV32 - Dec 27
+</p>
+<p>- A health expert warns the flu outbreak may last until the Lunar New Year. - Financial Secretary Paul Chan embraces a bottom-line mentality to cope with uncertainties. - Cuba warns it won't surrender in the face of US aggression.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1883013-20261227.htm"/>
+    <summary><![CDATA[<font style="font-size:110%" my="my"><b>Top stories for Sunday, Dec 27, 2026</b>&l...]]></summary>
+    <published>2026-12-27T20:31:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1883010-20261227.htm</id>
     <title>Israel steps up military campaign in Lebanon</title>
-    <updated>2026-12-27T19:33:00+08:00</updated>
+    <updated>2026-12-27T11:33:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883010_1_20261227193322.jpg&q=75"/>
 </p>
 <p>An Israeli strike on Saturday south of Beirut killed Hezbollah military commander Mohammed Ali Sharf. Photo: Reuters
@@ -1470,19 +1483,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882592-20261223.htm"/>
     <summary>The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally ex...</summary>
     <published>2026-12-23T15:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882585-20261223.htm</id>
-    <title>Worker killed in Tseung Kwan O industrial accident</title>
-    <updated>2026-12-27T01:41:43.004751+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882585_1_20261223150751.jpg&q=75"/>
-</p>
-<p>Police say the worker was certified dead at the construction site. File photo: RTHK
-</p>
-<p>A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwan O, with photos showing that the crane's jib appeared to have snapped. Police were alerted to the incident at around 1.30pm. The man was certified dead at the scene. The Labour Department is investigating the case. In response to media enquiries, the Housing Department said foundation works for a public housing development were being carried out at the site, adding that it has ordered the contractor to suspend work and handle follow-up arrangements. The department said it is taking the incident seriously and will fully cooperate with the Labour Department's investigation.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882585-20261223.htm"/>
-    <summary>A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwa...</summary>
-    <published>2026-12-23T15:07:00+08:00</published>
   </entry>
 </feed>

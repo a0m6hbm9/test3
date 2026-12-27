@@ -1,3 +1,13 @@
+### Evening News on TV32 - Dec 27
+
+*2026-12-27 20:31*
+
+Evening News on TV32 - Dec 27
+
+- A health expert warns the flu outbreak may last until the Lunar New Year. - Financial Secretary Paul Chan embraces a bottom-line mentality to cope with uncertainties. - Cuba warns it won't surrender in the face of US aggression.
+
+
+---
 ### Israel steps up military campaign in Lebanon
 
 *2026-12-27 19:33*
@@ -1217,15 +1227,3 @@ The Philippine Senate and House of Representatives on Wednesday confirmed Presid
 Beijing says it fined two Japanese firms for illegally exporting large quantities of a critical mineral. File photo: Xinhua
 
 The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally exporting gallium, a strategic mineral subject to the country's export controls. The ministry launched investigations into Shin-Etsu (Changting) Technology Co., Ltd. and Ganzhou Santoku Rare Earth Industries Co., Ltd. in June and July 2026, respectively, over suspected violations of China's Export Control Law, a ministry spokesperson said in a statement. Investigations found that the two companies had circumvented China's export control measures and exported large quantities of gallium without authorisation, the statement said. In accordance with relevant laws and regulations, and taking into account the facts, nature, circumstances and severity of the violations, the ministry ordered the two companies to cease their illegal activities and confiscated their illegal gains. The two companies were fined approximately 445 million yuan and 73.55 million yuan, respectively. The cases concern only the individual companies involved in the violations and would not affect normal economic and trade ties between China and Japan, the spokesperson stressed, adding that foreign-invested enterprises that operate with integrity and abide by the law had nothing to worry about. All companies, domestic and foreign alike, must strictly comply with Chinese laws and regulations when doing business in China, the spokesperson said. (Xinhua)
-
-
----
-### Worker killed in Tseung Kwan O industrial accident
-
-*2026-12-23 15:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882585_1_20261223150751.jpg&q=75"></div>
-
-Police say the worker was certified dead at the construction site. File photo: RTHK
-
-A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwan O, with photos showing that the crane's jib appeared to have snapped. Police were alerted to the incident at around 1.30pm. The man was certified dead at the scene. The Labour Department is investigating the case. In response to media enquiries, the Housing Department said foundation works for a public housing development were being carried out at the site, adding that it has ordered the contractor to suspend work and handle follow-up arrangements. The department said it is taking the incident seriously and will fully cooperate with the Labour Department's investigation.

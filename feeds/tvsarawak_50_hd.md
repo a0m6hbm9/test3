@@ -240,34 +240,6 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 
 ---
-### Arthur sedia terus berkhidmat dalam Kerajaan Persekutuan, junjung titah Agong
-
-*2026-12-26 12:12｜更新：2026-12-26 12:17｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T201227.557.jpg&q=75"></div>
-
-KUALA LUMPUR, 26 Dis: Datuk Seri Arthur Joseph Kurup bersedia untuk terus berkhidmat sebagai anggota pentadbiran kerajaan Persekutuan susulan titah Yang di-Pertuan Agong Sultan Ibrahim.
-
-Pendirian Pengerusi Barisan Nasional (BN) Sabah itu dinyatakan menerusi surat kepada Perdana Menteri Datuk Seri Anwar Ibrahim bertarikh hari ini yang dikongsikan kepada media.
-
-“Sehubungan itu, saya dengan penuh rasa tanggungjawab menyatakan kesediaan untuk terus menggalas amanah sebagai anggota pentadbiran Kerajaan Persekutuan di bawah kepimpinan Datuk Seri.
-
-“Kesediaan ini didasari oleh prinsip “Kesetiaan kepada Raja dan Negara” serta iltizam untuk terus berkhidmat demi kepentingan rakyat,” menurut Menteri Sumber Asli dan Kelestarian Alam itu.
-
-Pada 24 Dis, Sultan Ibrahim bertitah agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik, sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal hingga tamat tempoh ditetapkan.
-
-Titah itu dibuat susulan perkenan Seri Paduka Baginda menerima senarai nama Menteri dan Timbalan Menteri daripada Perdana Menteri yang menyatakan hasrat mereka untuk meletakkan jawatan dalam pentadbiran Kerajaan Persekutuan.
-
-Semalam, Anwar ketika ditemui pemberita selepas menunaikan solat Jumaat di Masjid A’ishah, Langkawi, Kedah, berkata ruang masa turut diberikan kepada barisan Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) untuk membuat keputusan muktamad.
-
-Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kerajaan Perpaduan serta hilang kepercayaan terhadap Perdana Menteri.
-
-Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
-
-Sebelum ini, Menteri Pelaburan, Perdagangan dan Industri Datuk Seri Johari Abdul Ghani turut menyatakan akan terus berkhidmat dalam Kabinet sehingga akhir penggal ini selaras dengan titah Yang di-Pertuan Agong. -TVS
-
-
----
 ### Anwar ucap selamat ulang tahun kepada Presiden Timor-Leste
 
 *2026-12-26 14:00｜Bernama*
@@ -287,6 +259,58 @@ Selain itu, beliau mendoakan agar persahabatan kedua-dua negara terus mekar, ber
 Perdana Menteri turut menitipkan ucapan ringkas dalam bahasa Portugis berbunyi “Feliz aniversário, meu amigo!” yang bermaksud “Selamat hari lahir, sahabatku!”
 
 Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan Nobel 1996 atas usaha berterusan beliau mencari penyelesaian damai terhadap konflik di Timor-Leste dan kini berkhidmat sebagai Presiden negara berkenaan bagi penggal kedua sejak Mei 2022. -TVS
+
+
+---
+### Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh sembilan bulan
+
+*2026-12-26 14:45｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20250817__69R86KF__v1__MidRes__PalestinianIsraelConflictWomen.jpg&q=75"></div>
+
+BANDARAYA GAZA/ISTANBUL, 26 Dis: Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh sembilan bulan pertama 2026, menurut Kementerian Kesihatan Gaza pada Sabtu, yang mengaitkan keadaan itu dengan kesan dahsyat perang genosid Israel terhadap kesihatan wanita serta kemusnahan sistem penjagaan kesihatan di wilayah berkenaan.
+
+Timbalan Menteri Kesihatan Maher Shamiya mendedahkan angka itu pada majlis perasmian persidangan tahunan obstetrik dan ginekologi edisi kelapan di Kompleks Perubatan Al-Shifa di Bandaraya Gaza, lapor Anadolu Ajansi (AA) memetik kenyataan kementerian itu.
+
+“Lebih 6,500 kes keguguran direkodkan dari Januari hingga September 2026, termasuk 3,950 kes dalam tempoh enam bulan pertama tahun ini sahaja, tiga kali ganda angka yang direkodkan pada separuh kedua 2025,” kata Shamiya.
+
+Beliau berkata 74.4 peratus wanita hamil di Gaza mengalami komplikasi kehamilan, termasuk keguguran, kelahiran pramatang dan kelahiran mati, manakala hanya 34.1 peratus menerima penjagaan pranatal secara berkala.
+
+Daripada 50,000 wanita hamil di wilayah itu, 10,000 tinggal di dalam khemah yang sejuk dan lembap, manakala kira-kira 107,000 wanita hamil dan ibu yang menyusukan anak berdepan risiko kesihatan yang serius, katanya.
+
+Peratusan wanita hamil yang mengalami anemia meningkat daripada 41 peratus sebelum perang kepada 61 peratus pada 2026, manakala 86.6 peratus wanita hamil memerlukan sokongan psikologi.
+
+Shamiya berkata satu pertiga daripada kehamilan di Gaza diklasifikasikan sebagai berisiko tinggi, dengan kadar penghunian unit neonatal mencecah 151 peratus, manakala kadar penghunian unit penjagaan khas mencapai 199 peratus.
+
+Kecacatan kongenital dan kelahiran pramatang
+
+Shamiya berkata sebanyak 322 bayi dilahirkan dengan kecacatan kongenital pada 2025 berbanding 184 pada 2022, manakala 260 lagi kes direkodkan pada 2026.
+
+Gaza turut merekodkan 4,051 kelahiran pramatang pada 2025, katanya.
+
+Kira-kira 700,000 wanita dan kanak-kanak perempuan di wilayah itu berdepan kesukaran mendapatkan bekalan kebersihan haid, manakala prevalens jangkitan saluran kencing dan saluran reproduktif mencecah 73.3 peratus.
+
+Kesan konflik terhadap wanita dan penjagaan kesihatan
+
+Shamiya berkata genosid Israel meragut nyawa lebih 38,000 wanita dan kanak-kanak perempuan serta menyebabkan 28,560 wanita menjadi balu.
+
+Peratusan isi rumah yang diketuai wanita meningkat daripada 12 peratus sebelum perang kepada 23 peratus, melibatkan 86,290 keluarga, katanya.
+
+Mengenai sistem penjagaan kesihatan Gaza, Shamiya berkata 94 peratus hospital dan 100 daripada 162 pusat kesihatan di wilayah itu mengalami kerosakan atau musnah.
+
+Kesemua sembilan klinik kesuburan di Gaza turut musnah, mengakibatkan kehilangan lebih 4,000 embrio beku.
+
+Shamiya menggesa langkah segera diambil bagi melindungi wanita yang mengalami kehamilan berisiko tinggi, memastikan akses kepada perkhidmatan bersalin yang selamat, memperkukuh penjagaan kesihatan primer serta menyediakan suplemen pemakanan dan bekalan keperluan kebersihan diri.
+
+Beliau turut menekankan keperluan untuk memperluas penyelidikan saintifik, menyiasat punca peningkatan kadar keguguran dan kecacatan kongenital serta merangka pelan pemulihan secara berperingkat bagi sistem penjagaan kesihatan Gaza dengan kerjasama rakan tempatan dan antarabangsa.
+
+Wanita hamil di Gaza terus berdepan keadaan kemanusiaan dan kesihatan yang amat meruncing akibat genosid Israel, termasuk terpaksa berpindah berulang kali, kekurangan zat makanan, akses terhad kepada rawatan perubatan serta tinggal di dalam khemah yang kekurangan kemudahan asas.
+
+Meskipun gencatan senjata berkuat kuasa sejak 10 Okt 2025, Israel terus menyekat kemasukan bantuan kemanusiaan dan bekalan perubatan ke Gaza, sekali gus memburukkan lagi penderitaan rakyat Palestin, khususnya wanita, kanak-kanak dan pesakit.
+
+Pelanggaran gencatan senjata oleh Israel turut mengakibatkan 1,833 rakyat Palestin terkorban dan 6,637 lagi cedera setakat 26 Dis, menurut Kementerian Kesihatan Gaza.
+
+Sejak Oktober 2023, Israel melakukan genosid di Gaza yang mengorbankan kira-kira 75,000 rakyat Palestin dan mencederakan 176,750 yang lain, kebanyakannya wanita dan kanak-kanak, selain memusnahkan kira-kira 90 peratus infrastruktur di wilayah itu. -TVS
 
 
 ---
@@ -587,3 +611,25 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-17.48.57.jpeg&q=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
+
+
+---
+### Warga emas maut motosikal dirempuh kereta
+
+*2026-12-26 13:30｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F08%2FPIXX-20250820-ENVATO-DEADBODY-MAYAT.jpg&q=75"></div>
+
+JERTIH, 26 Dis: Seorang lelaki warga emas maut selepas motosikal yang ditungganginya dirempuh sebuah kereta dalam kemalangan di Kampung Padang Landak, Jalan Kota Bharu-Kuala Terengganu, di sini hari ini.
+
+Dalam kejadian kira-kira 12.50 tengah hari itu, mangsa Mustapha Ismail, 66, mengalami kecederaan parah di bahagian kepala sebelum dikejarkan ke Hospital Besut untuk mendapatkan rawatan.
+
+Ketua Polis Daerah Besut Supt Mohd Rozaime Ab Rahim berkata kereta jenis Perodua Myvi yang dipandu lelaki berusia 41 tahun itu dalam perjalanan dari arah Setiu menghala ke Pasir Puteh, Kelantan.
+
+Beliau berkata siasatan awal mendapati mangsa yang menunggang motosikal jenis Honda EX5 dipercayai sedang menyeberang jalan untuk ke sebelah kanan dari bahu jalan sebelah kiri.
+
+“Pemandu kereta berkenaan tidak sempat membrek atau mengelak sebelum melanggar motosikal terbabit,” katanya dalam kenyataan hari ini.
+
+Mohd Rozaime berkata pemandu kereta itu tidak mengalami sebarang kecederaan, manakala mangsa disahkan meninggal dunia kira-kira 3 petang ketika menerima rawatan di hospital berkenaan.
+
+Beliau berkata kes disiasat mengikut Seksyen 41(1) Akta Pengangkutan Jalan 1987. -TVS

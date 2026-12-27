@@ -6,9 +6,9 @@ Most of England is in drought for the second year in a row with many of the rese
 
 
 ---
-### Hezbollah's top military commander killed in Israeli air strike
+### Funeral procession taking place for Hezbollah commander killed in Israeli strike
 
-*2026-12-27 06:48*
+*2026-12-27 12:53*
 
 It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 
@@ -30,11 +30,19 @@ Services are expected to be "exceptionally busy", rail authorities have said.
 
 
 ---
-### Man charged with murdering woman on Christmas Day
+### Two women killed by intercepted Houthi missile debris in Riyadh, officials say
 
-*2026-12-27 09:20*
+*2026-12-27 12:01*
 
-The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
+The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
+
+
+---
+### Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year
+
+*2026-12-26 23:51*
+
+How much attention did you pay to what happened in the world between July and September?
 
 
 ---
@@ -43,14 +51,6 @@ The charge comes after a woman was pronounced dead at a house in Hartlepool, Tee
 *2026-12-27 06:23*
 
 Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
-
-
----
-### Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year
-
-*2026-12-26 23:51*
-
-How much attention did you pay to what happened in the world over the past seven days?
 
 
 ---
@@ -75,6 +75,14 @@ Artists are adding to albums to keep us listening, but some critics question the
 *2026-12-27 10:29*
 
 BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
+
+
+---
+### Man charged with murdering woman on Christmas Day
+
+*2026-12-27 09:20*
+
+The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
 
 
 ---
@@ -195,19 +203,3 @@ Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may n
 *2026-12-27 06:16*
 
 RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.
-
-
----
-### Commanders keep play-off hopes alive as Bengals win
-
-*2026-12-27 10:44*
-
-The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.
-
-
----
-### Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal
-
-*2026-12-26 21:16*
-
-Andoni Iraola says referee Darren England made "a lot of mistakes in a row" leading up to Hull's equaliser against Liverpool.

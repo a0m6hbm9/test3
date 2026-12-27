@@ -1,3 +1,13 @@
+### Evening News on TV32 - Dec 27
+
+*2026-12-27 20:31*
+
+Evening News on TV32 - Dec 27
+
+- A health expert warns the flu outbreak may last until the Lunar New Year. - Financial Secretary Paul Chan embraces a bottom-line mentality to cope with uncertainties. - Cuba warns it won't surrender in the face of US aggression.
+
+
+---
 ### Israel steps up military campaign in Lebanon
 
 *2026-12-27 19:33*
@@ -589,17 +599,3 @@ The number of outbound tour groups has dropped this festive season, travel indus
 The Shanghai Composite Index opened down almost six points, or 0.16 percent, at 3,577 on Friday. File photo: RTHK
 
 Mainland stocks opened lower on Friday in a mostly closed Asian market, with the benchmark Shanghai Composite Index down almost six points, or 0.16 per cent, to 3,577. The Shenzhen Component Index fell 30 points, or 0.29 percent, to 10,447, while the ChiNext fell 12 points, or 0.54 percent, to 2,226. The Star Composite Index, which reflects the performance of stocks on China's sci-tech innovation board, opened almost 10 points, or 0.68 percent, lower at 1,449, while the Star50 Index was 12 points, or 1.02 percent, down at 1,250. In Tokyo, the Nikkei opened down 122 points, or 0.2 percent, at 60,493 as tech stocks declined, tracking moves in US chip stocks overnight. The broader Topix inched up four points to 3,929. The Nikkei fell 266 points at one point before lunch. (Agencies)
-
-
----
-### Christmas cheer arrives for hotels and restaurants
-
-*2026-12-25 10:57*
-
-Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to indust...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882804_1_20261225093857.jpg&q=75"></div>
-
-Restaurants are seeing their fair share of cash registers ringing this Christmas. File photo: RTHK
-
-Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to industry representatives. The chairman of the Hong Kong Feast and Retreat Association, Edward Leung, said hotel occupancy rates had risen from last year, with bookings expected to top 90 percent over Christmas and New Year’s Day. Room rates have also surged by 10 to 15 percent year on year, he added, with rates on New Year’s Eve double those over Christmas, showing how much of a draw the Victoria Harbour fireworks are for revellers. Speaking on RTHK, Leung noted that five-star hotel buffets on both sides of Victoria Harbour were fully booked for two sittings, while more prominent Western restaurants in Central and Tsim Sha Tsui saw bookings rise by 10 to 15 percent. He said even Chinese restaurants – not traditionally associated with the Christmas atmosphere – have seen a boost in business. A large influx of mainland visitors is expected this weekend, he said, even though Christmas isn't a holiday across the border. “If we look back at Halloween not long ago, it fell on a weekend so the atmosphere was much richer,” Leung said. “This year, Christmas fell on a Friday. During the weekend that follows it, travellers from the mainland can come to Hong Kong after work without needing to take leave, so there will be more of them.” Various large-scale concerts running between Christmas and New Year’s Day will also be a big draw for travellers, Leung added. Simon Wong, president of the Hong Kong Federation of Restaurants and Related Trades, estimated that catering revenue on Christmas Eve had reached HK$350 million. “While this number is not a record – because during peak periods before the pandemic, we saw HK$430 million in revenue at one stage – HK$350 million is a relatively high figure since the end of the pandemic,” he said. “As for Christmas Day, the level of business done normally differs by around 10 percent from Christmas Eve, meaning revenue could reach around HK$320 million. "This is still an increase compared to last year.” Wong said locals accounted for around 88 percent of recent revenue for the catering sector and were more willing to spend towards the end of the year, partly thanks to government-held festive events across different districts. With cooler weather expected between Christmas and the New Year, he said hotpot and poon choi eateries will fare well. For the year as a whole, Wong said the catering sector saw a 10 percent boost in business compared to last year, with Western and themed restaurants performing better than Chinese eateries.
