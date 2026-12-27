@@ -40,6 +40,8 @@
 
 文／鍾孝昇，國小教師、中壢客家人，這下戴中壢（四縣腔） 十一月底，天時燒暖，日頭企到半天高，連一息仔雲都看毋著。這日，𠊎摎登山社个朋友來到苗栗銅鑼，恁好彩，堵著一年一擺个「杭菊生活節」，乜赴著杭菊開到最靚个時節。 尖豐公路脣，一坵又一坵个杭菊，白个像雪，黃个像金，細細蕊个花仔，一蕊r接等一蕊，日頭一照，特別打眼。遠遠个...
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-1-3.webp&q=75"></div>
 
 文／鍾孝昇，國小教師、中壢客家人，這下戴中壢（四縣腔）
@@ -150,6 +152,8 @@
 
 文∕何來美（資深媒體人） 冬至前迎來今年首波寒流，「食完冬節粄又添一歲了」。歲末寒冬也是感恩的季節，西方有感恩節，客家人亦有「春祈冬酬」的「還天神福」，演收冬戲酬神，感謝上蒼一年來的賜福，並宴請親友聯誼，熱鬧又溫馨。 客家人崇祀五穀爺，也拜三官大帝，即天官、地官、水官大帝，分掌天、地、水，即天官賜福、地官赦罪、水官解厄...
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-1-1.webp&q=75"></div>
 
 冬至前迎來今年首波寒流，「食完冬節粄又添一歲了」。歲末寒冬也是感恩的季節，西方有感恩節，客家人亦有「春祈冬酬」的「還天神福」，演 收冬戲 酬神，感謝上蒼一年來的賜福，並宴請親友聯誼，熱鬧又溫馨。
@@ -248,6 +252,10 @@
 
 *2026-12-25 04:00｜MyGoPen事實查證網站*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798121417712.webp&q=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
@@ -289,6 +297,8 @@ TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動�
 ### 巨大魟魚游入台東美術館！「潮脊之嶼」地景藝術吸晶亮相
 
 *2026-12-24 19:29｜廖文琪*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798078601.webp&q=75"></div>
 
@@ -367,6 +377,10 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 ### 入冬最強寒流明報到！竹苗有機會跌破6度、高山拚降雪
 
 *2026-12-24 15:27｜更新：2026-12-24 15:27｜簡琬真*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2FB0004622_0.jpg&q=75"></div>
 
@@ -578,6 +592,8 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 *2026-12-23 14:14｜廖文琪*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=75"></div>
 
 【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
@@ -636,6 +652,8 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 *2026-12-23 10:38｜洪藝晅*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div>
 
 【生活中心／綜合報導】聖誕節（行憲紀念日）及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮，其中 高鐵預計自由座在尖峰時段，等候時間可能長達1小時以上。 交通部呼籲，台鐵及國道客運仍有6至7成的餘位，旅客可多加利用。
@@ -659,6 +677,10 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 ### 【易誤解】網傳影片：臺灣沐浴乳甲醛標準是歐盟100倍？混淆總量上限與警語門檻
 
 *2026-12-24 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798016809155.webp&q=75"></div>
 
@@ -698,6 +720,10 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 11:01｜李宥妍*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-5.webp&q=75"></div>
 
 【生活中心／綜合報導】運動部「揮汗有禮延續活動」抽籤直播，抽出超過5萬名「500元運動幣」得主，同時公布明（2027）年全新運動任務方案，鼓勵國人持續規律運動。
@@ -725,6 +751,10 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 ### 齊柏林基金會走進花東　學童手繪海報、情境劇展現環教成果
 
 *2026-12-23 10:17｜李宥妍*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930231.webp&q=75"></div>
 
@@ -784,6 +814,10 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 04:00｜MyGoPen事實查證網站*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797925997928.webp&q=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
@@ -821,6 +855,10 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 ### 阿里山林鐵新車「森里號」元旦啟程　12/25開放搶先參觀
 
 *2026-12-22 18:36｜蔡依璇*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-49a2ca256bcb46aeb7e6820d5187812f.webp&q=75"></div>
 
@@ -886,6 +924,8 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 *2026-12-21 14:00｜蔡依璇*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-600.webp&q=75"></div>
 
 【客庄中心／綜合報導】台北市政府客家事務委員會舉辦「我們在一起了，說自家的故事」音樂會20日在台北表演藝術中心球劇場落幕，吸引600多名觀眾到場。活動以「後生文學×音樂創作」為主題，由米莎、邱淑蟬等6組音樂團隊在金曲製作人黃培育統籌下，將8位後生文學獎得主分享的生命故事及地方風土轉化為8首歌曲，唱出當代後生對客家文化的多元詮釋。
@@ -920,6 +960,10 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 *2026-12-17 18:57｜更新：2026-12-17 19:12｜蔡依璇*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-file-1797505027.webp&q=75"></div>
 
 【客庄中心／綜合報導】為了彰顯12月28日 全國客家日 「 還我母語運動 」的語言平權精神，新竹市政府將於12月19日在二二八和平紀念公園舉辦「新竹市全國客家日－竹城好客・收冬同樂」，邀請羅時豐、黃子軒與山平快、柔米等歌手輪番獻唱，並規劃客家特色市集、文化DIY、趣味闖關及傳統童玩，結合聖誕節慶布置，邀請民眾共度歲末盛會。
@@ -939,6 +983,10 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 ### 跨國催生「台客流」！黃子軒、邱舒攜加拿大音樂人發4語言新歌
 
 *2026-12-16 18:21｜李台源*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-16-1-1.webp&q=75"></div>
 
@@ -978,6 +1026,10 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-14 19:28｜蔡依璇*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-t-0.webp&q=75"></div>
 
 【生活中心／綜合報導】文化總會製作的春節特別節目《2027 WE ARE 我們的除夕夜》宣布回歸，迎接開播五週年，今年規劃10大主題單元，延續跨界共演特色，更加碼攜手總統府、中華職棒大聯盟推出國家級聯名周邊「羊年限定聯名帽T」，即日起於「台灣狼」網站開賣，節目則將於2027年2月5日晚間8時播出。
@@ -1005,6 +1057,10 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 ### 林郁婷挑戰實境節目「興奮到睡不著」　客台《人生撞走》9選手闖客庄
 
 *2026-12-14 18:29｜蔡依璇*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-2.webp&q=75"></div>
 
@@ -1035,6 +1091,10 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 *2026-12-23 13:45｜更新：2026-12-23 14:56｜廖文琪*
 
 文／陳權欣 資深媒體人，曾獲客家新聞獎、兩岸新聞報導獎、吳舜文新聞獎及曾虛白新聞獎等，目前亦是客家委員會諮詢委員。 2023年中秋節，一個颱風外圍環流影響台灣。那天，新竹市的天空一度變得通透，我站在熱鬧的民生路上，沿著街道朝山那頭拍了一張照片；近處是車潮、紅綠燈和一塊塊店家招牌，遠處兩排樓房之間，竟露出一座平頂陡壁、方...
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-2.webp&q=75"></div>
 
@@ -1082,6 +1142,10 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-23 14:15｜廖文琪*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=75"></div>
 
 【客庄中心／苗栗報導】 苗栗縣 西湖 鄉金獅村的天福宮，保存蘇派交趾陶名匠朱朝鳳及朱文淵父子的泥塑、廣東大埔刻花匠師楊玉書神龕，及神龕牌樓木雕、大木匠師葉金萬拜殿藻井等具高度藝術價值的代表作品，苗栗縣府於18日召開古蹟歷建審議會議後，將天福宮登錄為 歷史建築 ，再為地方添一認識重要工藝技術及信仰記憶之 文化資產 。
@@ -1110,6 +1174,10 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-01 11:35｜蔡依璇*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796096096.webp&q=75"></div>
 
 【客庄中心／綜合報導】新竹縣敬老卡及愛心卡再擴大使用範圍，今（1）天起新增30家農會（直銷站）、105家藥局及21家醫療院所，合計156處據點可使用敬老卡及愛心卡點數折抵，涵蓋農產品採購、保健用品及醫療掛號費，預計近10萬名長者及身障朋友受惠。
@@ -1131,6 +1199,10 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 ### 苗栗老茶廠二代返鄉敲茶磚 讓遊客從手作認識酸柑茶
 
 *2026-12-22 14:47｜更新：2026-12-22 16:50｜張鈺昀*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797922046.webp&q=75"></div>
 
@@ -1176,6 +1248,10 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-22 15:06｜蔡依璇*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div>
 
 【客庄中心／綜合報導】冬天迎接草莓季，除了苗栗大湖，桃園也有不少草莓農場值得走訪！桃園市政府農業局與桃園市草莓推廣協會推出「 桃園市草莓農場地圖 」，集結全市35家草莓農場，並結合AI智慧導覽，民眾出發前就能查看果園即時畫面、草莓成熟程度及人潮資訊；此外桃園草莓農場多採溫室栽培不擔心風吹雨淋，成為冬季親子出遊的新選擇。
@@ -1203,6 +1279,10 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 ### 可愛爆擊！「小肚臍一口凸」　傳承40年的好滋味
 
 *2024-09-05 14:43｜范修語*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F09%2Fhakkanews.tw-2024-09-05_14-25-47_453175-jpg.webp&q=75"></div>
 
@@ -1233,6 +1313,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 台中友善石虎農作再添6生力軍　44農友守護82公頃棲地
 
 *2026-12-23 15:40｜廖文琪*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798011607.webp&q=75"></div>
 
@@ -1267,6 +1351,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 「地獄罐頭」台中原客版！實測試吃魚豬醃生肉　臭酸撲鼻超美味
 
 *2022-07-14 12:22｜更新：2024-12-25 21:37｜玩樂中心*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F07%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E5%259C%25B0%25E7%258D%2584%25E7%25BD%2590%25E9%25A0%25AD_2080_4.jpg&q=75"></div>
 
@@ -1336,6 +1424,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-22 17:31｜廖文琪*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797929739.webp&q=75"></div>
 
 【生活中心／桃園報導】 桃園市 兒童美術館 推出年度主題展「巴魯巴的謎題」，邀集11位國內外藝術家參與，以藝術觀念、幾何圖形、物件雕塑、錄像、大自然的聲響與故事為靈感，發想六道謎題展區，展期自23日起至2027年5月23日，邀請大小朋友入館參觀，透過觀察、體會的過程，創造屬於自己的「巴魯巴」作品。
@@ -1372,6 +1464,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-10 18:04｜蔡依璇*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75"></div>
 
 【生活中心／綜合報導】苗栗縣山邊媽祖宮將於本週六（12日）前往新北淡水，舉辦「大台北懷古贊境之旅」遶境參香活動。隊伍將以徒步方式行經淡水老街及周邊道路，全程約2.1公里，並前往參拜龍山寺、清水巖及福佑宮3間宮廟，活動期間部分路段也將開放信眾鑽轎腳。適逢假日預期將吸引大批信眾及遊客前往，淡水警分局宣布，當日下午1時至晚間7時將實施彈性交通管制，呼籲用路人提前改道，並多加利用大眾運輸工具。
@@ -1393,6 +1489,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 週末變天北台灣轉濕冷　吳德榮：苗栗以北低溫8度以下
 
 *2026-12-18 10:20｜更新：2026-12-18 10:23｜李台源*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-file-1797560580.webp&q=75"></div>
 
@@ -1418,6 +1518,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-01 12:09｜洪藝晅*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-01-file-1796098156.webp&q=75"></div>
 
 【生活中心／綜合報導】飛機上禁紙菸及電子煙已行之多年，但對「加熱菸」卻無明確規範，為確保航空器飛航及緊急逃生安全，從今天（12月1日）起，「加熱菸」於航空器上全程禁止使用；「電子煙」則維持全程禁止使用之規定，違規者依《民用航空法》第102條規定，處5年以下有期徒刑、拘役或新台幣15萬元以下罰金；致重傷者，處3年以上10年以下有期徒刑；因而致人於死者，處無期徒刑或7年以上有期徒刑。
@@ -1441,6 +1545,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 2024年不分區立委名單出爐　藍綠白囊括34席次
 
 *2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
 
@@ -1468,6 +1576,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-18 17:13｜更新：2026-12-18 17:42｜李台源*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-313-1.webp&q=75"></div>
 
 【李台源／綜合報導】九合一大選後共有8席區域 立委 因當選縣市長而須補選， 中央選舉委員會 今天會議討論通過，第11屆立法委員缺額補選投票日期，定於明年年3月13日（星期六）舉行投票。
@@ -1486,11 +1598,61 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 
 ---
+### 客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長
+
+*2026-12-11 18:47｜莊勝鴻*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
+
+【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
+
+屏東科技大學今天舉辦「放勢創新、共下行前，2026：客家研究的跨域與新視野」，曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，蕭新煌透過台灣與東南亞、中國的比較，剖析公部門政策對客家認同的影響。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00590.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，分析台灣客家發展的獨特性。莊勝鴻攝</em></p>
+
+蕭新煌指出，東南亞的客家文化傳承主要靠家庭與會館，中國原鄉則是把客家人當作少數地方族群的一支，並沒有客家政策，「但是台灣早就把客家人當作國家族群的一支。」蕭新煌說：這一切的源頭來自1988年的客家運動，「沒有客家運動，不會有客委會；沒有客委會，也就沒有三大學院，也沒有三個研究所，也沒有電視台、電台，也沒有《客家基本法》。」他認為正是這些制度的支撐，讓台灣的客家集體經驗發展出與其他國家截然不同的客家文化。
+
+蕭新煌指出，移居世界各地的客家人融入當地社會的「在地化」過程中，往往會導致「去客家化」，普遍的狀況是客語流失、文化被壓抑；但台灣因為有客家運動與公共政策，發展出「再客家化」，「東南亞沒有，北美沒有，大洋洲沒有，至少我們沒看到，但是台灣有。」
+
+根據客委會自2004年起歷年的「客家人口及語言基礎調查」，住在客庄、家中仍講客語的民眾，客家認同度一直最高；但蕭新煌說，最奇妙的是「不住在客庄也不講客家話的、不講客語的客家人，他的客家認同也逐年上升。」他對此現象回顧過往的研究，發現政府的客家政策影響很大。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00613.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
+
+蕭新煌表示，2008年他與其他學者評估客家運動20年成效時，對於台北、新北等地舉辦的義民節等節慶，並沒有意識到這類的慶典活動對客家有什麼影響；但再經過了10年、也就是30年的長期觀察，他的看法有了轉變，他說：「20年前我不太重視這個慶典，但現在我非常重視這個慶典。」他說，由政府主辦或支持地方舉辦的活動，能夠「讓慶典來提醒我們是客家人」，在語言慢慢消失時，認同還能繼續成長，「就是靠這些公共政策」，且「這一點，東南亞沒有，全世界沒有，台灣只有。」
+
+蕭新煌指出，語言消失了，但客家認同增加了，正是外在的客家政策促成，他將這種語言減少、認同卻持續成長的現象，稱為「新族群性」。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00587-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
+
+談到當代客家，蕭新煌在專題演講後受訪時補充說明，現在談「係客家人」、「𠊎係客家人」，不能只限於會不會講客家話、是不是住在客家庄。他指出，許多不講客語、不把客語當作主要家庭用語，或是不住在客家庄的都會人，客家認同依然持續提升，這是歷年來客委會努力的成果，應該被重視與肯定。
+
+蕭新煌認為，在客家庄保住客家話仍是政策重點，但對於其他地方不講客語、不住客庄的人，「我們也要重視、要欣賞他們的客家認同。」他說，這樣的觀點能讓政策更有包容性、不會排他，「因為你光講『不會講客家話就不是客家人』，這個有排他性。所以我們要融入，要有這個吸納更多的人，這樣大家心安一點。你不會講客家話沒關係，你要認同客家。」
+
+蕭新煌也特別提到客家文學大老鍾肇政生前的名言「客家話沒了，客家人就沒了」，他表示現在必須做一些修正：「客語慢慢消失了，但是客家還是存在。」他強調，客語推廣與復振要繼續做，但不要用排除法，只要認同是客家人，都應該用更寬容、包容的態度去吸收和接納。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00690.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蕭新煌指出，鍾肇政生前的名言「客家話沒了，客家人就沒了」，必須做一些修正：「客語慢慢消失了，但是客家還是存在。」莊勝鴻攝</em></p>
+
+對於不會客語卻從事客家歌曲、影視創作者，客家界的看法有些分歧，蕭新煌認為這反而應該鼓勵，他說，也許透過音樂創作，反而會讓一些不太會講客語的人慢慢學會，客家電台、講客廣播電臺的努力也絕對不會白費。
+
+不過蕭新煌也坦言，語言復振的速度很慢，目前老人家講客語沒有問題，小孩在學校也透過鄉土教學慢慢學母語，流失最嚴重的是中年人，至於推動「客語家庭」，他認為要好好思考作法，不要用強制性的。
+
+標籤：1988客家運動、2026客家研究的跨域與新視野、再客家化、客委會、客家政策、客家認同、客語家庭、客語流失、屏東科技大學、新族群性
+
+
+---
 ### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
 
 *2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/04/hakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 準客家委員會主委古秀妃歷任中央到地方客家事務，目前擔任台南市政府客家事務委員會主委，歷練完整，她自信、低調又簡樸，充分展現客家人氣質，丈夫是導演陳文彬。
 
@@ -1500,7 +1662,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 古秀妃就讀東海大學時期熱心客家事務，創立客家社，曾參與社運，投入反美濃水庫運動，並參與美濃愛鄉協進會推動社區事務，編纂美濃鎮誌，也曾任中央研究院研究助理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-49-57_538377-jpg.webp&q=75"></div><p align="center"><em>準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/04/hakkanews.tw-2024-04-19_11-49-57_538377-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝</em></p>
 
 看更多《客新聞》： https://hakkanews.tw/
 
@@ -1520,51 +1682,13 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 
 ---
-### 客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長
-
-*2026-12-11 18:47｜莊勝鴻*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
-
-【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
-
-屏東科技大學今天舉辦「放勢創新、共下行前，2026：客家研究的跨域與新視野」，曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，蕭新煌透過台灣與東南亞、中國的比較，剖析公部門政策對客家認同的影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00590.webp&q=75"></div><p align="center"><em>曾獲客家貢獻獎的學者蕭新煌以〈從我的30年客家研究三部曲談起〉發表專題演講，分析台灣客家發展的獨特性。莊勝鴻攝</em></p>
-
-蕭新煌指出，東南亞的客家文化傳承主要靠家庭與會館，中國原鄉則是把客家人當作少數地方族群的一支，並沒有客家政策，「但是台灣早就把客家人當作國家族群的一支。」蕭新煌說：這一切的源頭來自1988年的客家運動，「沒有客家運動，不會有客委會；沒有客委會，也就沒有三大學院，也沒有三個研究所，也沒有電視台、電台，也沒有《客家基本法》。」他認為正是這些制度的支撐，讓台灣的客家集體經驗發展出與其他國家截然不同的客家文化。
-
-蕭新煌指出，移居世界各地的客家人融入當地社會的「在地化」過程中，往往會導致「去客家化」，普遍的狀況是客語流失、文化被壓抑；但台灣因為有客家運動與公共政策，發展出「再客家化」，「東南亞沒有，北美沒有，大洋洲沒有，至少我們沒看到，但是台灣有。」
-
-根據客委會自2004年起歷年的「客家人口及語言基礎調查」，住在客庄、家中仍講客語的民眾，客家認同度一直最高；但蕭新煌說，最奇妙的是「不住在客庄也不講客家話的、不講客語的客家人，他的客家認同也逐年上升。」他對此現象回顧過往的研究，發現政府的客家政策影響很大。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00613.webp&q=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
-
-蕭新煌表示，2008年他與其他學者評估客家運動20年成效時，對於台北、新北等地舉辦的義民節等節慶，並沒有意識到這類的慶典活動對客家有什麼影響；但再經過了10年、也就是30年的長期觀察，他的看法有了轉變，他說：「20年前我不太重視這個慶典，但現在我非常重視這個慶典。」他說，由政府主辦或支持地方舉辦的活動，能夠「讓慶典來提醒我們是客家人」，在語言慢慢消失時，認同還能繼續成長，「就是靠這些公共政策」，且「這一點，東南亞沒有，全世界沒有，台灣只有。」
-
-蕭新煌指出，語言消失了，但客家認同增加了，正是外在的客家政策促成，他將這種語言減少、認同卻持續成長的現象，稱為「新族群性」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00587-1.webp&q=75"></div><p align="center"><em>來自全台各地的客家學者專心聆聽蕭新煌的研究心得。莊勝鴻攝</em></p>
-
-談到當代客家，蕭新煌在專題演講後受訪時補充說明，現在談「係客家人」、「𠊎係客家人」，不能只限於會不會講客家話、是不是住在客家庄。他指出，許多不講客語、不把客語當作主要家庭用語，或是不住在客家庄的都會人，客家認同依然持續提升，這是歷年來客委會努力的成果，應該被重視與肯定。
-
-蕭新煌認為，在客家庄保住客家話仍是政策重點，但對於其他地方不講客語、不住客庄的人，「我們也要重視、要欣賞他們的客家認同。」他說，這樣的觀點能讓政策更有包容性、不會排他，「因為你光講『不會講客家話就不是客家人』，這個有排他性。所以我們要融入，要有這個吸納更多的人，這樣大家心安一點。你不會講客家話沒關係，你要認同客家。」
-
-蕭新煌也特別提到客家文學大老鍾肇政生前的名言「客家話沒了，客家人就沒了」，他表示現在必須做一些修正：「客語慢慢消失了，但是客家還是存在。」他強調，客語推廣與復振要繼續做，但不要用排除法，只要認同是客家人，都應該用更寬容、包容的態度去吸收和接納。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00690.webp&q=75"></div><p align="center"><em>蕭新煌指出，鍾肇政生前的名言「客家話沒了，客家人就沒了」，必須做一些修正：「客語慢慢消失了，但是客家還是存在。」莊勝鴻攝</em></p>
-
-對於不會客語卻從事客家歌曲、影視創作者，客家界的看法有些分歧，蕭新煌認為這反而應該鼓勵，他說，也許透過音樂創作，反而會讓一些不太會講客語的人慢慢學會，客家電台、講客廣播電臺的努力也絕對不會白費。
-
-不過蕭新煌也坦言，語言復振的速度很慢，目前老人家講客語沒有問題，小孩在學校也透過鄉土教學慢慢學母語，流失最嚴重的是中年人，至於推動「客語家庭」，他認為要好好思考作法，不要用強制性的。
-
-標籤：1988客家運動、2026客家研究的跨域與新視野、再客家化、客委會、客家政策、客家認同、客語家庭、客語流失、屏東科技大學、新族群性
-
-
----
 ### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
 
 *2026-12-07 14:07｜洪藝晅*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75"></div>
 
@@ -1596,6 +1720,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 *2026-12-11 14:55｜簡琬真*
 
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div>
 
 【要聞中心／綜合報導】國軍明年教召名單出爐，近期掀起新一波資格查詢熱潮。國防部今（11）天表示，在維持現行召訓天數、召訓次數及召集年限不變前提下，將每2年施訓1次，調整為為1年1次「固定編組、連訓4年、每次14天」，強化常、後備部隊戰力銜接。
@@ -1618,9 +1746,41 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 
 ---
+### 普發1萬最快1/26入帳！當心詐騙假訊息　財政部：勿點不明連結
+
+*2026-12-21 17:32｜更新：2026-12-22 10:35｜簡琬真*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1126-1.webp&q=75"></div>
+
+【生活中心／綜合報導】行政院力拚春節前普發現金1萬元，當心紅包錢還沒領到，詐騙先來攪局！財政部示警，普發1萬的官方網站尚未公布，也還沒開始發放，已有詐騙集團已蠢蠢欲動設下陷阱，提醒民眾提高警覺，政府不會發簡訊或電子郵件通知領錢及登錄，也不會用電話通知到ATM或網銀操作轉帳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2026-1-1.webp&q=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
+
+立法院上週表決通過普發現金預算提前動支案，同意將明年度中央政府總預算編列的2357億1727萬元先行撥用，代表全民普發1萬元的經費可提前動支。行政院說明，財政部已依相關程序積極進行準備作業，並加速行政效率，讓民眾能在農曆年前領取1萬元。
+
+若依先前財政部規劃時程預估，最快1月20日開放預登記、1月25日正式登記，符合資格者自1月26日起入帳。不過，目前財政部仍尚未公布普發現金相關執行細節，但網路社群平台卻已出現通知領取普發1萬元假訊息。
+
+財政部表示，詐騙集團已蠢蠢欲動設下陷阱，網路上也開始流傳相關資訊圖卡，請大家提高警覺，「目前普發現金1萬元尚未開始發放」，具體時程須等行政院指定發放日後，會再正式對外說明。 ⠀⠀ 財政部也強調，政府「不會主動」發簡訊或電子郵件通知領錢、登錄，或電話通知民眾到ATM或網銀操作轉帳；若看到可疑訊息「牢記三不」要點，不點擊來路不明的連結、不提供個人或金融資料、不依指示操作ATM或網銀，如有接獲可疑網站或訊息，立即撥打165反詐騙專線。
+
+財政部示警，呼籲民眾提高警覺，目前普發現金1萬元尚未開始發放，具體時程須等行政院指定發放日後，會再正式對外說明，敬請鎖定行政院或財政部官網及社群粉專。
+
+標籤：1萬、ATM、普發一萬、普發現金、登錄、簡訊、網銀、詐騙、財政部、轉帳
+
+
+---
 ### 徐佩鈴任客委會副主委盼深耕文化觀光　「客家文化已刻入身體」
 
 *2026-12-04 20:02｜更新：2026-12-05 20:02｜簡琬真*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-file-1796385697.webp&q=75"></div>
 
@@ -1645,6 +1805,10 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 ### 台灣11月新生兒7923人　總人口連35個月負成長
 
 *2026-12-10 15:31｜蔡依璇*
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/themes/hakkanews-chrismas-2027/assets/img/festival/xmas-B_plate.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2023/06/2023LINEFriendsAddJPG-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客新聞 LINE 官方帳號 好友大募集</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
 
@@ -1671,27 +1835,3 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 就縣市別言，0至14歲人口比率最高為新竹市14.61%，最低為金門縣7.48%；15至64歲人口比率最高為連江縣73.00%，最低為台北市63.44%；65歲以上人口比率最高為台北市25.04%，最低為新竹縣15.66%。
 
 標籤：11月新生兒、人口、人口統計、人口自然增加、人口遷徙、內政部統計、出生人數、台灣人口、少子化、死亡人數
-
-
----
-### 普發1萬最快1/26入帳！當心詐騙假訊息　財政部：勿點不明連結
-
-*2026-12-21 17:32｜更新：2026-12-22 10:35｜簡琬真*
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1126-1.webp?w=1200&ssl=1&quality=75"></div>
-
-【生活中心／綜合報導】行政院力拚春節前普發現金1萬元，當心紅包錢還沒領到，詐騙先來攪局！財政部示警，普發1萬的官方網站尚未公布，也還沒開始發放，已有詐騙集團已蠢蠢欲動設下陷阱，提醒民眾提高警覺，政府不會發簡訊或電子郵件通知領錢及登錄，也不會用電話通知到ATM或網銀操作轉帳。
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-twqr-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2026-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
-
-立法院上週表決通過普發現金預算提前動支案，同意將明年度中央政府總預算編列的2357億1727萬元先行撥用，代表全民普發1萬元的經費可提前動支。行政院說明，財政部已依相關程序積極進行準備作業，並加速行政效率，讓民眾能在農曆年前領取1萬元。
-
-若依先前財政部規劃時程預估，最快1月20日開放預登記、1月25日正式登記，符合資格者自1月26日起入帳。不過，目前財政部仍尚未公布普發現金相關執行細節，但網路社群平台卻已出現通知領取普發1萬元假訊息。
-
-財政部表示，詐騙集團已蠢蠢欲動設下陷阱，網路上也開始流傳相關資訊圖卡，請大家提高警覺，「目前普發現金1萬元尚未開始發放」，具體時程須等行政院指定發放日後，會再正式對外說明。 ⠀⠀ 財政部也強調，政府「不會主動」發簡訊或電子郵件通知領錢、登錄，或電話通知民眾到ATM或網銀操作轉帳；若看到可疑訊息「牢記三不」要點，不點擊來路不明的連結、不提供個人或金融資料、不依指示操作ATM或網銀，如有接獲可疑網站或訊息，立即撥打165反詐騙專線。
-
-財政部示警，呼籲民眾提高警覺，目前普發現金1萬元尚未開始發放，具體時程須等行政院指定發放日後，會再正式對外說明，敬請鎖定行政院或財政部官網及社群粉專。
-
-標籤：1萬、ATM、普發一萬、普發現金、登錄、簡訊、網銀、詐騙、財政部、轉帳

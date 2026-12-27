@@ -1,3 +1,13 @@
+### Serbia votes for president in shadow of factory blasts
+
+*2026-12-27 09:46*
+
+Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.
+
+標籤：News
+
+
+---
 ### Four killed in helicopter crash in Nepal
 
 *2026-12-27 09:12*
@@ -185,16 +195,6 @@ Several ski resorts in Germany have issued warnings about avalanche danger level
 Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
 
 標籤：World
-
-
----
-### Boko Haram attack kills 56 Chadian soldiers, army says
-
-*2026-12-26 09:45*
-
-Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.
-
-標籤：News
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-27T09:12:00+00:00</updated>
+  <updated>2026-12-27T09:46:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf</id>
+    <title>Serbia votes for president in shadow of factory blasts</title>
+    <updated>2026-12-27T09:46:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.
+</p>]]></content>
+    <link href="https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.</summary>
+    <category term="News"/>
+    <published>2026-12-27T09:46:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf</id>
     <title>Four killed in helicopter crash in Nepal</title>
@@ -218,17 +229,6 @@
     <summary>Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.</summary>
     <category term="World"/>
     <published>2026-12-26T10:10:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf</id>
-    <title>Boko Haram attack kills 56 Chadian soldiers, army says</title>
-    <updated>2026-12-26T09:45:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.
-</p>]]></content>
-    <link href="https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.</summary>
-    <category term="News"/>
-    <published>2026-12-26T09:45:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf</id>

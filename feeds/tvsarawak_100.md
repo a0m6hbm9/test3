@@ -1,3 +1,89 @@
+### 镇江锅盖面有望进驻古晋 砂胡椒放眼拓展中国市场
+
+*2026-12-27 10:39｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋27日讯）古晋南市市政局与中国江苏省镇江市进一步深化美食及文化交流，探讨将镇江著名的锅盖面引进古晋，同时推动砂胡椒拓展中国市场，为两地餐饮业者创造更多商业合作机会。
+
+古晋南市市长拿督黄鸿圣日前与镇江市文化旅游产业促进会会长凌苏、镇江市餐饮协会会长缪真健及协会成员会面，探讨两地在美食、文化交流及商业领域进一步合作的潜能。
+
+出席会面者还有古晋南市市议员郑神彬及南市市政局高级助理秘书刘丽莲。
+
+古晋南市市政局与镇江自2012年签署谅解备忘录以来，一直保持友好关系。多年来，两地通过各项文化及美食交流活动，不断深化友谊，拉近两地民众之间的距离。
+
+2025年，镇江厨师曾受邀参与古晋美食节，向本地民众及游客介绍包括著名锅盖面在内的多款镇江地道美食。
+
+黄鸿圣在会面中指出，镇江锅盖面与深受古晋民众喜爱的哥罗面，在面条口感及特色方面有不少相似之处。
+
+“尽管两种面食各有独特的制作方式及风味，但这些相似之处，可成为两地进一步推动美食交流的切入点。”
+
+他说，作为大马首个获联合国教科文组织认可的“创意美食之都”，古晋不仅应推动美食示范及节庆交流，也应进一步将美食交流转化为实际的经济效益及商业机会。
+
+为此，黄鸿圣鼓励镇江餐饮业者探讨在古晋南市开设正宗锅盖面专卖店的可行性。
+
+“这不仅能让古晋民众品尝到地道的镇江美食，也能为两地餐饮业者创造更多合作机会。”
+
+同时，双方也探讨向镇江厨师、餐厅经营者及餐饮业者推广砂胡椒的机会。
+
+砂胡椒以优良品质、独特香气及风味闻名，若能融入镇江菜肴，不仅可丰富当地美食体验，也有助于提高砂胡椒在中国市场的知名度及市场曝光率。
+
+黄鸿圣也邀请镇江厨师参与2027年古晋节，展示更多地道的镇江美食，并与本地厨师及餐饮业者交流烹饪知识和技艺。
+
+古晋南市市政局希望通过这些举措，进一步深化与镇江的友好关系，以美食为桥梁，促进文化交流、旅游推广、创业发展及经济合作，为两地民众创造更多互惠共赢的发展机会。
+
+
+---
+### 【网贷陷阱】妻不堪追债压力离家 夫偿还巨款仍遭恐吓
+
+*2026-12-27 10:28｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-18-at-15.21.38.jpeg?w=800&ssl=1&quality=75"></div>
+
+（古晋27日讯）网络非法借贷再添受害者！古晋一名家庭主妇因轻信脸书上的快速借贷广告，从最初借款1000令吉却仅收到600令吉，逐步陷入以债养债的困境，最终因不堪追债及恐吓压力而离家出走，一度萌生轻生念头。
+
+丈夫得知实情后，前后已偿还约2万1500令吉，却仍不断遭人追债，甚至收到威胁绑架儿子及贩卖其器官的恐吓讯息，令一家人陷入恐慌。
+
+砂人联党公共投诉局主任符祥威日前接获事主丈夫求助后，严厉谴责有关借贷集团以恐吓及勒索手段向受害者追债，并呼吁警方与大马通讯及多媒体委员会（MCMC）联手打击社交媒体上的非法借贷活动。
+
+据事主丈夫叙述，其妻子最初在脸书上看到快速借贷广告后，主动联系对方。
+
+当时，对方提出的借贷条件是借款1000令吉，实际仅汇入600令吉，却要求她在7天内偿还全额1000令吉。
+
+由于妻子无法如期还款，对方便以逾期一天罚款500令吉相威胁。
+
+就在她不知所措之际，另一名自称借贷公司代表的人士通过WhatsApp主动联系她，声称可以提供另一笔贷款，以偿还原有债务。
+
+妻子在恐慌之下不断借新债还旧债，导致债务越滚越大，而借贷条件也越来越苛刻，从借款1000令吉仅收到500令吉，恶化至仅收到400令吉，却必须在3天内全数偿还。
+
+符祥威指出，这类借贷手法使受害者陷入难以摆脱的债务困境，最终无力偿还。
+
+本月2日，事主妻子为了偿还网络借贷债务，甚至向本地借贷者借了3000令吉。
+
+到了本月5日，她因无法承受连日遭追债及恐吓的压力，收拾行李离家出走，一度萌生轻生念头，所幸最终打消念头，并发讯息向丈夫求助。
+
+丈夫得知实情后，主动要求妻子将自己的电话号码交给追债者，希望独自承担债务，让妻子摆脱困境。
+
+然而，他前后已向不同借贷者支付约2万1500令吉，原以为事情能就此了结，岂料仍不断有人出现，声称尚有债务未清。
+
+当丈夫决定停止付款并封锁对方的电话号码后，竟收到恐吓讯息，威胁要绑架其儿子，并将孩子卖到器官市场。
+
+符祥威指出，有关行为已超出一般追债范畴，涉及涉嫌刑事恐吓、勒索及绑架威胁，严重危及受害者及其家人安全。
+
+符祥威呼吁警方立即介入调查，并促请通讯部及大马通讯及多媒体委员会加强监管社交媒体平台，打击非法借贷广告，避免更多民众受害。
+
+他也提醒民众，切勿轻信社交媒体上的快速借贷广告，更不要在陷入债务困境后，试图通过借新债偿还旧债。
+
+一旦遭遇非法借贷或恐吓，应立即报警，并妥善保存所有通讯记录、恐吓讯息、转账凭证及相关银行户头资料，以协助警方调查。
+
+若恐吓涉及家人或孩子安全，也应及时通知家人及校方，提高警惕。
+
+符祥威透露，其办公室几乎每天都接获类似求助个案，网络非法借贷不仅导致受害者蒙受经济损失，也严重影响家庭生活及身心健康。
+
+他说，事主目前已在他的劝说下报警，他将持续跟进此案，并促请有关执法单位采取行动，遏制网络非法借贷活动，保障民众安全。
+
+
+---
 ### 达万达雅路突发水灾 消拯员出艇救援母子
 
 *2026-12-27 09:19｜Bong Yi Sien*
@@ -28,6 +114,30 @@
 
 
 ---
+### 亨利吉纳获委砂副部长 同日辞去党内第二高职
+
+*2026-12-27 09:18｜更新：2026-12-27 09:40｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/03/WATERMARK-TVS-DO-NOT-DELETE-3.jpg?w=800&ssl=1&quality=75"></div>
+
+（古晋27日讯）砂政坛突抛震撼弹！碧湖区议员拿督亨利吉纳宣布辞去民进党署理主席，即日起生效。
+
+亨利吉纳向民进党主席拿督斯里张庆信提交一封志期12月27日的辞职信，辞去党内第二高职。
+
+他在信中感谢党领导层与全体党员一直以来给予他的信任与支持，让他有机会担任署理主席。
+
+亨利吉纳说，能为党服务，并为党发展与愿景贡献力量，是他的荣幸。
+
+他也感谢在任期间积累的宝贵经历与建立的情谊，并祝福张庆信、领导层及党员继续取得成功。
+
+不过，亨利在辞职信中并没有说明辞职原因，也未提及是否退党，显示他仍保留党员身份。
+
+新届砂内阁今早才正式宣布，亨利受召入阁，受委出任法律及社会发展部副部长，负责掌管福利事务。
+
+根据新内阁名单，民进党副主席拿督朋光曼吉受委为旅游、艺术及文化部长；另一名民进党副主席拿督罗兰杜亚则受委为砂总理署副部长，负责移民劳工及安全事务。
+
+
+---
 ### 叶耀星受委砂议会副议长
 
 *2026-12-27 09:12｜Bong Yi Sien*
@@ -45,6 +155,136 @@
 在第13届砂选举中，叶耀星代表砂盟捍卫哥打圣淘沙选区，成功击败砂行动党主席张健仁，蝉联该区议员。
 
 随着新一届砂内阁阵容揭晓，叶耀星获委出任副议长，也标志着砂议会领导层迎来新人事布局。
+
+
+---
+### Dua lelaki ditahan curi bateri lori di Betong
+
+*2026-12-26 12:49｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T200041.844.jpg?w=800&ssl=1&quality=75"></div>
+
+BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
+
+Ketua Polis Daerah Betong, Superintendan Irwan Saimi berkata, kedua-dua suspek berusia 19 dan 20 tahun itu ditahan di lokasi berasingan hasil tindakan susulan dan siasatan polis.
+
+“Kejadian dipercayai berlaku kira-kira jam 8 pagi apabila seorang pekerja mendapati penghadang bateri lori terbuka dan mempunyai kesan umpilan.
+
+“Kecurian itu menyebabkan kerugian dianggarkan sebanyak RM350,” katanya dalam kenyataan hari ini.
+
+Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.30 pagi hingga 11.20 pagi pada hari sama.
+
+“Maklumat yang diperoleh daripada suspek turut membantu polis menemukan dan merampas semula bateri yang dicuri.
+
+“Kedua-dua suspek akan dibawa ke mahkamah esok, 27 Disember, bagi permohonan reman untuk membantu siasatan lanjut,” tegasnya.-TVS
+
+
+---
+### Batik Sadong tarik perhatian pengunjung di Festival Kraf Johor 2026
+
+*2026-12-26 12:46｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=800&ssl=1&quality=75"></div>
+
+JOHOR BAHRU, 26 Dis: Keunikan motif yang berteraskan identiti lima etnik utama Sarawak menjadi keistimewaan Batik Sadong dari Kampung Pelandok Laut, Sadong Jaya, yang diperkenalkan pada Festival Kraf Johor 2026.
+
+Pemilik Kraf Batik Sadong, Abdul Wahab Ayob, 61, berkata, setiap motif yang dihasilkan bukan sekadar menampilkan keindahan seni tekstil, malah membawa makna tersendiri yang mencerminkan identiti dan warisan masyarakat Sarawak.
+
+Beliau berkata lima motif utama yang diketengahkan mewakili etnik Iban, Bidayuh, Orang Ulu, Melayu Sarawak dan Melanau.
+
+“Setiap etnik mempunyai identiti dan keunikan tersendiri yang diterjemahkan melalui motif batik. Kami mahu memperkenalkan kepelbagaian budaya Sarawak kepada masyarakat menerusi hasil seni ini,” katanya ketika di TVS di festival itu di sini, hari ini.
+
+Menurutnya, selain menitikberatkan keunikan motif, kualiti produk turut menjadi keutamaan bagi memastikan setiap hasil batik memenuhi standard yang ditetapkan.
+
+Beliau berkata Kraf Batik Sadong yang mula beroperasi lima tahun lalu diusahakan bersama isterinya, Piut Jawi, dengan memberi tumpuan kepada penghasilan batik berteraskan identiti dan budaya Sarawak.
+
+Sementara itu, Abdul Wahab berkata, penyertaan buat kali pertama dalam Festival Kraf Johor 2026 memberi peluang kepada pihaknya memperkenalkan Batik Sadong kepada pasaran lebih luas.
+
+“Sambutan pengunjung amat menggalakkan, khususnya dalam kalangan masyarakat Johor, selain turut mendapat perhatian pengunjung dari Singapura.
+
+Festival Kraf Johor 2026 yang berlangsung dari 17 hingga 28 Disember di Padang Akasia, Angsana Johor Bahru Mall, menghimpunkan lebih 200 usahawan kraf dari seluruh negara.
+
+Edisi ke-13 bertemakan “Kraf Inspirasi Kehidupan” itu dianjurkan Kementerian Pelancongan, Seni dan Budaya menerusi Perbadanan Kemajuan Kraftangan Malaysia bagi memperluas pasaran produk kraf tempatan, mengukuhkan jaringan perniagaan serta meningkatkan daya saing usahawan.
+
+Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonstrasi pembuatan kraf, aktiviti interaktif, pameran, persembahan kesenian dan permainan tradisional bagi memberi peluang kepada pengunjung mengenali warisan kraf negara. – TVS
+
+
+---
+### Lelaki dikhuatiri dibaham buaya di Sungai Lasun belum ditemui
+
+*2026-12-26 13:29｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T202252.405.jpg?w=800&ssl=1&quality=75"></div>
+
+LAHAD DATU, 26 Dis: Seorang lelaki berusia 45 tahun yang dipercayai dibaham buaya ketika memancing di Sungai Lasun, di sini, masih belum ditemukan selepas operasi mencari dan menyelamat (SAR) memasuki hari kedua hari ini.
+
+Operasi pencarian hari ini diperluas kepada radius 10 kilometer berbanding tiga kilometer semalam dari lokasi terakhir mangsa dilaporkan hilang.
+
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sabah dalam kenyataan memaklumkan tiga bot digunakan bagi memperluas kawasan pencarian dengan tumpuan di permukaan sungai.
+
+“Semasa operasi SAR dijalankan pasukan penyelamat menjumpai seekor buaya bersaiz besar dan petugas Jabatan Hidupan Liar telah melepaskan satu das tembakan ke arah buaya berkenaan,” menurut kenyataan itu.
+
+Bagaimanapun, tiada maklumat lanjut mengenai keadaan reptilia berkenaan atau sama ada ia terbabit dalam kejadian itu.
+
+Dalam kejadian kira-kira jam 12.30 tengah hari pada Khamis, mangsa bersama adik iparnya sedang memancing dengan menaiki sebuah perahu sebelum mangsa yang berada di bahagian belakang perahu dipercayai disambar buaya dan ditarik ke dalam sungai.
+
+Adik ipar mangsa menunggu kira-kira 20 minit di lokasi kejadian sebelum beredar untuk mendapatkan bantuan dan membuat laporan polis.
+
+JBPM menerima panggilan kecemasan pada jam 7.39 pagi semalam sebelum menggerakkan lima anggota dari Balai Bomba dan Penyelamat (BBP) Lahad Datu ke lokasi kejadian.
+
+Operasi bersepadu itu turut disertai Polis Diraja Malaysia (PDRM), Jabatan Hidupan Liar (JHL), Angkatan Pertahanan Awam Malaysia (APM) dan Pasukan Gerakan Am (PGA).
+
+Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditemukan dan akan disambung semula esok. – TVS
+
+
+---
+### Arthur sedia terus berkhidmat dalam Kerajaan Persekutuan, junjung titah Agong
+
+*2026-12-26 12:12｜更新：2026-12-26 12:17｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T201227.557.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Datuk Seri Arthur Joseph Kurup bersedia untuk terus berkhidmat sebagai anggota pentadbiran kerajaan Persekutuan susulan titah Yang di-Pertuan Agong Sultan Ibrahim.
+
+Pendirian Pengerusi Barisan Nasional (BN) Sabah itu dinyatakan menerusi surat kepada Perdana Menteri Datuk Seri Anwar Ibrahim bertarikh hari ini yang dikongsikan kepada media.
+
+“Sehubungan itu, saya dengan penuh rasa tanggungjawab menyatakan kesediaan untuk terus menggalas amanah sebagai anggota pentadbiran Kerajaan Persekutuan di bawah kepimpinan Datuk Seri.
+
+“Kesediaan ini didasari oleh prinsip “Kesetiaan kepada Raja dan Negara” serta iltizam untuk terus berkhidmat demi kepentingan rakyat,” menurut Menteri Sumber Asli dan Kelestarian Alam itu.
+
+Pada 24 Dis, Sultan Ibrahim bertitah agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik, sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal hingga tamat tempoh ditetapkan.
+
+Titah itu dibuat susulan perkenan Seri Paduka Baginda menerima senarai nama Menteri dan Timbalan Menteri daripada Perdana Menteri yang menyatakan hasrat mereka untuk meletakkan jawatan dalam pentadbiran Kerajaan Persekutuan.
+
+Semalam, Anwar ketika ditemui pemberita selepas menunaikan solat Jumaat di Masjid A’ishah, Langkawi, Kedah, berkata ruang masa turut diberikan kepada barisan Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) untuk membuat keputusan muktamad.
+
+Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kerajaan Perpaduan serta hilang kepercayaan terhadap Perdana Menteri.
+
+Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
+
+Sebelum ini, Menteri Pelaburan, Perdagangan dan Industri Datuk Seri Johari Abdul Ghani turut menyatakan akan terus berkhidmat dalam Kabinet sehingga akhir penggal ini selaras dengan titah Yang di-Pertuan Agong. -TVS
+
+
+---
+### Anwar ucap selamat ulang tahun kepada Presiden Timor-Leste
+
+*2026-12-26 14:00｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/981939273_1783485573133002_3853762059115512783_n.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 26 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan ucapan selamat ulang tahun kelahiran ke-77 kepada Presiden Timor-Leste Jose Ramos-Horta.
+
+Menerusi hantaran di Facebook hari ini, beliau menyifatkan Ramos-Horta sebagai sahabat yang mempunyai keteguhan nurani seorang negarawan.
+
+“Perjalanan hidup dan perjuangan beliau adalah cerminan keteguhan nurani seorang negarawan yang tidak pernah lelah memperjuang kebebasan, keamanan dan martabat bangsanya,” menurut hantaran itu.
+
+Anwar turut mendoakan agar pemimpin berkenaan sentiasa dikurniakan kesihatan yang baik, kebijaksanaan serta kekuatan untuk terus memimpin rakyat Timor-Leste menuju masa depan lebih makmur dan sejahtera.
+
+Selain itu, beliau mendoakan agar persahabatan kedua-dua negara terus mekar, berpaksikan semangat persaudaraan, saling hormat serta memiliki tekad dan iltizam bersama dalam membina rantau ASEAN yang aman, adil, berukun dan berdaya tahan.
+
+Perdana Menteri turut menitipkan ucapan ringkas dalam bahasa Portugis berbunyi “Feliz aniversário, meu amigo!” yang bermaksud “Selamat hari lahir, sahabatku!”
+
+Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan Nobel 1996 atas usaha berterusan beliau mencari penyelesaian damai terhadap konflik di Timor-Leste dan kini berkhidmat sebagai Presiden negara berkenaan bagi penggal kedua sejak Mei 2022. -TVS
 
 
 ---
@@ -141,164 +381,6 @@
 迈入第13届的手工艺节，以“手工艺启发生活”为主题，汇集超过200名手工艺业者，并推出展览、产品展销、现场制作示范及互动体验等活动。
 
 活动除了为业者提供推广产品、拓展市场及建立商业人脉的平台，也让民众进一步认识我国各地丰富多元的传统手工艺，感受不同族群文化特色。
-
-
----
-### 多区自来水反复浑浊 张庆信促水务公司彻查
-
-*2026-12-26 10:00｜Wee Sing Chia*
-
-（民都鲁26日讯）民都鲁多个住宅区居民长期面对自来水浑浊问题，尽管多次向有关单位投诉，水务人员也曾上门处理漏水及进行管道冲洗，但水质异常始终未获根本解决，近期更频密发生，严重影响居民日常生活。
-
-对此，民都鲁区国会议员拿督斯里张庆信严正促请砂水务有限公司立即正视问题，彻底调查水质异常原因，不能让居民长期承受不必要的生活负担。
-
-张庆信表示，他近日连续接获居民投诉，其中一名住在丹绒峇都一带的居民，长期面对自来水浑浊问题。据了解，丹绒峇都、民都鲁花园、丽雅花园及幸运花园等多个住宅区，也有居民反映类似情况，有关单位有必要确认实际受影响范围及水质异常原因。
-
-根据投诉者提供的资料，其住家早在2026年8月便出现水压不足的问题。当时，他曾向当地议员寻求协助，却被建议自行安装水泵改善水压。
-
-投诉者认为，要求居民自行安装水泵并非解决供水问题的理想方案，确保正常及稳定供水本来就是水务单位应尽的责任，因此他继续向砂水务公司反映情况。随后，水务人员上门检查并处理漏水问题。
-
-然而，自2026年10月起，其住家陆续出现自来水浑浊的情况，而且问题持续至今。投诉者指出，过去大约每隔两三天才发生一次，但近期明显恶化，一天内可能反复出现数次，甚至在短短几分钟内再次发生。
-
-他举例，有时正在冲凉时，水质看似已经恢复清澈，但不到五分钟又再次变得浑浊，迫使他重新打开水龙头排水，直到水色逐渐转清，才敢继续冲凉。
-
-面对持续发生的水质问题，投诉者于2026年12月22日再次向其他议员反映，希望协助跟进，但问题仍未改善。他随后于12月24日再次向砂水务公司民都鲁分局投诉。截至其提供资料时，家中的水质问题仍未获得妥善解决。
-
-投诉者表示，反复出现的水质问题不仅造成困扰，也浪费大量水资源。每次水质变得浑浊，都必须花费额外时间排水等待，不仅增加水费及购买矿泉水的开销，也严重影响日常生活。
-
-更令人困扰的是，即使住家外已安装滤水器，仍无法有效改善问题，连洗过的衣物及毛巾也受到影响。由于无法安心使用自来水煮食及饮用，家中还必须额外购买矿泉水，进一步加重经济负担。
-
-张庆信指出，居民缴付水费，理应获得稳定及符合安全标准的自来水，而不是每天打开水龙头都必须担心水质是否干净，甚至连冲凉也得等待浑浊的水排走。
-
-“长期面对异常水质，不仅影响居民煮食、饮用、洗澡及清洁等基本生活需求，也可能带来潜在健康风险。若居民连最基本的用水安全都无法获得保障，甚至必须额外花钱购买矿泉水，这已经不只是生活上的不便，更反映出供水服务及管理有必要受到认真检视。”
-
-“过去小弟已多次通过内部沟通及不同管道向有关单位反映民生问题，但居民面对的实际情况始终没有获得令人满意的改善。我不希望民众的投诉只是被记录下来，随后便不了了之，这不是应有的服务质量和态度！”
-
-他说，不能每次居民投诉，就只是派人进行简单冲洗，过几天问题又再次发生。他质问，有关单位到底有没有查明问题根源？如果没有找出真正原因，再多次冲洗也只是治标不治本，最终受苦的还是居民。
-
-张庆信也质疑砂水务有限公司管理层的监督及处理态度，尤其面对同一个问题反复发生，首席执行员及高层管理人员是否真正了解居民的困境，为何至今没有亲自前往受影响地区实地勘查。
-
-“难道每次发生水质问题，有关单位唯一想到的解决方式就是冲洗吗？水务公司有没有从源头调查，包括水处理厂的运作、处理程序，以及整个输水系统是否出现异常？如果问题一再发生，就必须深入检查整个供水环节，而不是每次等到居民投诉，才安排人员冲洗管道。”
-
-他认为，管理层也有必要检视现有的监督及处理机制，不能让居民反复投诉，却始终无法获得根本解决。
-
-“人民的投诉不是可以随意记录，处理一下便不了了之的事情。尤其涉及基本生活用水及水质安全的问题，更不应该被当成小事。我希望管理层真正重视人民的声音，亲自了解情况，并给人民一个交代！”
-
-张庆信严正促请砂水务有限公司立即派员前往受影响住宅区，展开全面水质检测及供水系统检查，查明浑浊水反复出现的真正原因，并确认是否涉及输水管道、水处理厂或其他供水环节。
-
-他也要求有关单位扩大检查范围，关注丹绒峇都、民都鲁花园、丽雅花园及幸运花园等地区，并提出明确的改善方案及时间表，向居民交代调查结果。
-
-张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.48.57.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
-
-
----
-### Dua lelaki ditahan curi bateri lori di Betong
-
-*2026-12-26 12:49｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T200041.844.jpg?w=800&ssl=1&quality=75"></div>
-
-BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
-
-Ketua Polis Daerah Betong, Superintendan Irwan Saimi berkata, kedua-dua suspek berusia 19 dan 20 tahun itu ditahan di lokasi berasingan hasil tindakan susulan dan siasatan polis.
-
-“Kejadian dipercayai berlaku kira-kira jam 8 pagi apabila seorang pekerja mendapati penghadang bateri lori terbuka dan mempunyai kesan umpilan.
-
-“Kecurian itu menyebabkan kerugian dianggarkan sebanyak RM350,” katanya dalam kenyataan hari ini.
-
-Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.30 pagi hingga 11.20 pagi pada hari sama.
-
-“Maklumat yang diperoleh daripada suspek turut membantu polis menemukan dan merampas semula bateri yang dicuri.
-
-“Kedua-dua suspek akan dibawa ke mahkamah esok, 27 Disember, bagi permohonan reman untuk membantu siasatan lanjut,” tegasnya.-TVS
-
-
----
-### Lelaki dikhuatiri dibaham buaya di Sungai Lasun belum ditemui
-
-*2026-12-26 13:29｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T202252.405.jpg?w=800&ssl=1&quality=75"></div>
-
-LAHAD DATU, 26 Dis: Seorang lelaki berusia 45 tahun yang dipercayai dibaham buaya ketika memancing di Sungai Lasun, di sini, masih belum ditemukan selepas operasi mencari dan menyelamat (SAR) memasuki hari kedua hari ini.
-
-Operasi pencarian hari ini diperluas kepada radius 10 kilometer berbanding tiga kilometer semalam dari lokasi terakhir mangsa dilaporkan hilang.
-
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sabah dalam kenyataan memaklumkan tiga bot digunakan bagi memperluas kawasan pencarian dengan tumpuan di permukaan sungai.
-
-“Semasa operasi SAR dijalankan pasukan penyelamat menjumpai seekor buaya bersaiz besar dan petugas Jabatan Hidupan Liar telah melepaskan satu das tembakan ke arah buaya berkenaan,” menurut kenyataan itu.
-
-Bagaimanapun, tiada maklumat lanjut mengenai keadaan reptilia berkenaan atau sama ada ia terbabit dalam kejadian itu.
-
-Dalam kejadian kira-kira jam 12.30 tengah hari pada Khamis, mangsa bersama adik iparnya sedang memancing dengan menaiki sebuah perahu sebelum mangsa yang berada di bahagian belakang perahu dipercayai disambar buaya dan ditarik ke dalam sungai.
-
-Adik ipar mangsa menunggu kira-kira 20 minit di lokasi kejadian sebelum beredar untuk mendapatkan bantuan dan membuat laporan polis.
-
-JBPM menerima panggilan kecemasan pada jam 7.39 pagi semalam sebelum menggerakkan lima anggota dari Balai Bomba dan Penyelamat (BBP) Lahad Datu ke lokasi kejadian.
-
-Operasi bersepadu itu turut disertai Polis Diraja Malaysia (PDRM), Jabatan Hidupan Liar (JHL), Angkatan Pertahanan Awam Malaysia (APM) dan Pasukan Gerakan Am (PGA).
-
-Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditemukan dan akan disambung semula esok. – TVS
-
-
----
-### Batik Sadong tarik perhatian pengunjung di Festival Kraf Johor 2026
-
-*2026-12-26 12:46｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=800&ssl=1&quality=75"></div>
-
-JOHOR BAHRU, 26 Dis: Keunikan motif yang berteraskan identiti lima etnik utama Sarawak menjadi keistimewaan Batik Sadong dari Kampung Pelandok Laut, Sadong Jaya, yang diperkenalkan pada Festival Kraf Johor 2026.
-
-Pemilik Kraf Batik Sadong, Abdul Wahab Ayob, 61, berkata, setiap motif yang dihasilkan bukan sekadar menampilkan keindahan seni tekstil, malah membawa makna tersendiri yang mencerminkan identiti dan warisan masyarakat Sarawak.
-
-Beliau berkata lima motif utama yang diketengahkan mewakili etnik Iban, Bidayuh, Orang Ulu, Melayu Sarawak dan Melanau.
-
-“Setiap etnik mempunyai identiti dan keunikan tersendiri yang diterjemahkan melalui motif batik. Kami mahu memperkenalkan kepelbagaian budaya Sarawak kepada masyarakat menerusi hasil seni ini,” katanya ketika di TVS di festival itu di sini, hari ini.
-
-Menurutnya, selain menitikberatkan keunikan motif, kualiti produk turut menjadi keutamaan bagi memastikan setiap hasil batik memenuhi standard yang ditetapkan.
-
-Beliau berkata Kraf Batik Sadong yang mula beroperasi lima tahun lalu diusahakan bersama isterinya, Piut Jawi, dengan memberi tumpuan kepada penghasilan batik berteraskan identiti dan budaya Sarawak.
-
-Sementara itu, Abdul Wahab berkata, penyertaan buat kali pertama dalam Festival Kraf Johor 2026 memberi peluang kepada pihaknya memperkenalkan Batik Sadong kepada pasaran lebih luas.
-
-“Sambutan pengunjung amat menggalakkan, khususnya dalam kalangan masyarakat Johor, selain turut mendapat perhatian pengunjung dari Singapura.
-
-Festival Kraf Johor 2026 yang berlangsung dari 17 hingga 28 Disember di Padang Akasia, Angsana Johor Bahru Mall, menghimpunkan lebih 200 usahawan kraf dari seluruh negara.
-
-Edisi ke-13 bertemakan “Kraf Inspirasi Kehidupan” itu dianjurkan Kementerian Pelancongan, Seni dan Budaya menerusi Perbadanan Kemajuan Kraftangan Malaysia bagi memperluas pasaran produk kraf tempatan, mengukuhkan jaringan perniagaan serta meningkatkan daya saing usahawan.
-
-Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonstrasi pembuatan kraf, aktiviti interaktif, pameran, persembahan kesenian dan permainan tradisional bagi memberi peluang kepada pengunjung mengenali warisan kraf negara. – TVS
-
-
----
-### Arthur sedia terus berkhidmat dalam Kerajaan Persekutuan, junjung titah Agong
-
-*2026-12-26 12:12｜更新：2026-12-26 12:17｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T201227.557.jpg?w=800&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 26 Dis: Datuk Seri Arthur Joseph Kurup bersedia untuk terus berkhidmat sebagai anggota pentadbiran kerajaan Persekutuan susulan titah Yang di-Pertuan Agong Sultan Ibrahim.
-
-Pendirian Pengerusi Barisan Nasional (BN) Sabah itu dinyatakan menerusi surat kepada Perdana Menteri Datuk Seri Anwar Ibrahim bertarikh hari ini yang dikongsikan kepada media.
-
-“Sehubungan itu, saya dengan penuh rasa tanggungjawab menyatakan kesediaan untuk terus menggalas amanah sebagai anggota pentadbiran Kerajaan Persekutuan di bawah kepimpinan Datuk Seri.
-
-“Kesediaan ini didasari oleh prinsip “Kesetiaan kepada Raja dan Negara” serta iltizam untuk terus berkhidmat demi kepentingan rakyat,” menurut Menteri Sumber Asli dan Kelestarian Alam itu.
-
-Pada 24 Dis, Sultan Ibrahim bertitah agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik, sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal hingga tamat tempoh ditetapkan.
-
-Titah itu dibuat susulan perkenan Seri Paduka Baginda menerima senarai nama Menteri dan Timbalan Menteri daripada Perdana Menteri yang menyatakan hasrat mereka untuk meletakkan jawatan dalam pentadbiran Kerajaan Persekutuan.
-
-Semalam, Anwar ketika ditemui pemberita selepas menunaikan solat Jumaat di Masjid A’ishah, Langkawi, Kedah, berkata ruang masa turut diberikan kepada barisan Menteri dan Timbalan Menteri daripada Barisan Nasional (BN) untuk membuat keputusan muktamad.
-
-Pada 21 Dis lepas, Ahmad Zahid mengumumkan UMNO dan BN tidak lagi menyokong Kerajaan Perpaduan serta hilang kepercayaan terhadap Perdana Menteri.
-
-Serentak dengan itu, semua Menteri dan Timbalan Menteri daripada BN bersetuju untuk meletakkan jawatan dalam Kabinet.
-
-Sebelum ini, Menteri Pelaburan, Perdagangan dan Industri Datuk Seri Johari Abdul Ghani turut menyatakan akan terus berkhidmat dalam Kabinet sehingga akhir penggal ini selaras dengan titah Yang di-Pertuan Agong. -TVS
 
 
 ---
@@ -436,6 +518,56 @@ Sebelum ini, Menteri Pelaburan, Perdagangan dan Industri Datuk Seri Johari Abdul
 
 
 ---
+### 多区自来水反复浑浊 张庆信促水务公司彻查
+
+*2026-12-26 10:00｜Wee Sing Chia*
+
+（民都鲁26日讯）民都鲁多个住宅区居民长期面对自来水浑浊问题，尽管多次向有关单位投诉，水务人员也曾上门处理漏水及进行管道冲洗，但水质异常始终未获根本解决，近期更频密发生，严重影响居民日常生活。
+
+对此，民都鲁区国会议员拿督斯里张庆信严正促请砂水务有限公司立即正视问题，彻底调查水质异常原因，不能让居民长期承受不必要的生活负担。
+
+张庆信表示，他近日连续接获居民投诉，其中一名住在丹绒峇都一带的居民，长期面对自来水浑浊问题。据了解，丹绒峇都、民都鲁花园、丽雅花园及幸运花园等多个住宅区，也有居民反映类似情况，有关单位有必要确认实际受影响范围及水质异常原因。
+
+根据投诉者提供的资料，其住家早在2026年8月便出现水压不足的问题。当时，他曾向当地议员寻求协助，却被建议自行安装水泵改善水压。
+
+投诉者认为，要求居民自行安装水泵并非解决供水问题的理想方案，确保正常及稳定供水本来就是水务单位应尽的责任，因此他继续向砂水务公司反映情况。随后，水务人员上门检查并处理漏水问题。
+
+然而，自2026年10月起，其住家陆续出现自来水浑浊的情况，而且问题持续至今。投诉者指出，过去大约每隔两三天才发生一次，但近期明显恶化，一天内可能反复出现数次，甚至在短短几分钟内再次发生。
+
+他举例，有时正在冲凉时，水质看似已经恢复清澈，但不到五分钟又再次变得浑浊，迫使他重新打开水龙头排水，直到水色逐渐转清，才敢继续冲凉。
+
+面对持续发生的水质问题，投诉者于2026年12月22日再次向其他议员反映，希望协助跟进，但问题仍未改善。他随后于12月24日再次向砂水务公司民都鲁分局投诉。截至其提供资料时，家中的水质问题仍未获得妥善解决。
+
+投诉者表示，反复出现的水质问题不仅造成困扰，也浪费大量水资源。每次水质变得浑浊，都必须花费额外时间排水等待，不仅增加水费及购买矿泉水的开销，也严重影响日常生活。
+
+更令人困扰的是，即使住家外已安装滤水器，仍无法有效改善问题，连洗过的衣物及毛巾也受到影响。由于无法安心使用自来水煮食及饮用，家中还必须额外购买矿泉水，进一步加重经济负担。
+
+张庆信指出，居民缴付水费，理应获得稳定及符合安全标准的自来水，而不是每天打开水龙头都必须担心水质是否干净，甚至连冲凉也得等待浑浊的水排走。
+
+“长期面对异常水质，不仅影响居民煮食、饮用、洗澡及清洁等基本生活需求，也可能带来潜在健康风险。若居民连最基本的用水安全都无法获得保障，甚至必须额外花钱购买矿泉水，这已经不只是生活上的不便，更反映出供水服务及管理有必要受到认真检视。”
+
+“过去小弟已多次通过内部沟通及不同管道向有关单位反映民生问题，但居民面对的实际情况始终没有获得令人满意的改善。我不希望民众的投诉只是被记录下来，随后便不了了之，这不是应有的服务质量和态度！”
+
+他说，不能每次居民投诉，就只是派人进行简单冲洗，过几天问题又再次发生。他质问，有关单位到底有没有查明问题根源？如果没有找出真正原因，再多次冲洗也只是治标不治本，最终受苦的还是居民。
+
+张庆信也质疑砂水务有限公司管理层的监督及处理态度，尤其面对同一个问题反复发生，首席执行员及高层管理人员是否真正了解居民的困境，为何至今没有亲自前往受影响地区实地勘查。
+
+“难道每次发生水质问题，有关单位唯一想到的解决方式就是冲洗吗？水务公司有没有从源头调查，包括水处理厂的运作、处理程序，以及整个输水系统是否出现异常？如果问题一再发生，就必须深入检查整个供水环节，而不是每次等到居民投诉，才安排人员冲洗管道。”
+
+他认为，管理层也有必要检视现有的监督及处理机制，不能让居民反复投诉，却始终无法获得根本解决。
+
+“人民的投诉不是可以随意记录，处理一下便不了了之的事情。尤其涉及基本生活用水及水质安全的问题，更不应该被当成小事。我希望管理层真正重视人民的声音，亲自了解情况，并给人民一个交代！”
+
+张庆信严正促请砂水务有限公司立即派员前往受影响住宅区，展开全面水质检测及供水系统检查，查明浑浊水反复出现的真正原因，并确认是否涉及输水管道、水处理厂或其他供水环节。
+
+他也要求有关单位扩大检查范围，关注丹绒峇都、民都鲁花园、丽雅花园及幸运花园等地区，并提出明确的改善方案及时间表，向居民交代调查结果。
+
+张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.48.57.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
+
+
+---
 ### 圣多玛座堂欢庆圣诞 砂元首与总理亲临同庆
 
 *2026-12-26 09:39｜Mui Chin Tay*
@@ -449,77 +581,3 @@ Sebelum ini, Menteri Pelaburan, Perdagangan dan Industri Datuk Seri Johari Abdul
 接着，由砂汶圣公会主教拿督唐纳祖致欢迎词，随后由砂总理致词。
 
 砂元首也在会上颁发5000令吉的爱心捐款予3个慈善团体，分别是古晋自闭症协会、砂儿童癌症协会，以及砂特殊儿童家长协会。
-
-
----
-### 蔡文铎盼联邦政局早日恢复稳定 砂持续优化营商环境
-
-*2026-12-26 09:35｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot_2026_1226_104353.png?w=800&ssl=1&quality=75"></div>
-
-（古晋26日讯）砂工商联合总会会长拿督蔡文铎衷心祈愿联邦政局能够早日恢复稳定，并呼吁各政党领袖摒弃政治歧见，以国家利益和人民福祉为重，超越党派利益。
-
-他在发表2027年元旦献词时指出，该会对当前联邦政府所面对的政治动荡深表关注。
-
-“倘若政局持续不明朗，势必影响投资者的信心，打击工商界的经商信心，并对国家的经济增长与发展带来负面影响。”
-
-他说，稳定的政局、连贯的政策以及良好的施政，是推动经济持续增长与国家繁荣发展的重要基石。
-
-与此同时，蔡文铎代表砂工商联合总会，衷心祝贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在其高瞻远瞩的领导下，带领砂政党联盟（GPS）在刚落幕的砂选举中取得压倒性的胜利。
-
-“随着砂政府再次获得人民的强力委托，我们期待各项经济与发展政策能够持续稳健地推行，并寄望砂能够全面实现2030年后冠病疫情发展策略所制定的各项愿景与目标，尤其是在经济繁荣、社会包容及环境永续发展三大领域取得丰硕的成果。”
-
-他称，在砂迈入新的发展阶段之际，该会期待政府进一步优化营商环境，提升本地企业的竞争力，吸引更多优质投资，并为人民创造更多优质的就业与创业机会。
-
-展望未来，蔡文铎说，该会将继续与政府及各相关利益方保持密切合作，致力于为砂打造一个更加完善、更具竞争力及韧性的营商环境。
-
-“让我们怀抱新的希望，坚定信心，携手并进，共同开创砂更加美好与繁荣的未来。祈愿2027年是政局稳定、百业兴旺、全民共享繁荣的一年！”
-
-值此辞旧迎新之际，蔡文铎也向全体砂人民，尤其是工商界同仁，致以最诚挚的新年祝福，祝愿大家在新的一年里身体健康、阖家幸福、事业兴旺，并迎来更多的发展机遇。
-
-
----
-### 捍卫多元宗教和谐 砂拨6.85亿挺UNIFOR
-
-*2026-12-26 08:44｜Bong Yi Sien*
-
-砂拉越政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-79.jpg?w=800&ssl=1&quality=75"></div>
-
-（古晋26日讯）砂政府持续捍卫多元宗教和谐。自2017年以来，砂政府已透过砂其他宗教事务单位（UNIFOR），累计拨出6亿8500万令吉，支持全砂非伊斯兰宗教场所和教会学校发展。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，这笔庞大的拨款体现了砂政府致力照顾各宗教社群需求的承诺。
-
-当中，5亿6500万令吉用于协助各宗教膜拜场所，另外1亿2000万令吉则用于支援教会及宗教使命活动。
-
-“砂政府的政策是确保所有群体都能参与其中，共同把砂拉越建设得更美好。”
-
-阿邦佐哈里是今日出席圣公会古晋教区2026年圣诞节门户开放活动后，受访时，如是表示。
-
-他也希望各宗教团体能够继续在人力资本发展、教育及社会福祉方面发挥作用，不分背景地协助有需要的人。
-
-阿邦佐哈里强调，这项努力也符合2030年后疫情发展策略的三大核心支柱，即经济繁荣、社会包容以及环境永续。
-
-他补充，随着全球经济格局不断演变，科技扮演的角色越来越重要，因此必须确保砂人民具备的足够的知识与技能，掌握并善用科技，才能与世界接轨。
-
-他有信心，只要砂拉越继续维持和平与和谐，就能稳步向前，取得比国内其他州属更亮眼的发展成就。
-
-
----
-### 【气象局警报】砂多地料迎2天持续降雨
-
-*2026-12-26 08:40｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/943750153_2238918390310511_5749616253552050222_n.jpg?w=800&ssl=1&quality=75"></div>
-
-（古晋26日讯）大马气象局在今天下午2点发布持续降雨警报，预测西马东海岸、柔佛部分地区，以及砂拉越多个省份，未来几天将迎来持续降雨。
-
-根据气象局文告，当局预测砂拉越南部多个地区将从下周一起迎来连续降雨。受影响的地区包括古晋、三马拉汉、西连，以及木中省的浮刹和甲望，还有斯里阿曼省的龙芽和板督。
-
-气象局指出，这波持续降雨预计将从下星期一（12月28日）持续至星期二（12月29日）。
-
-西马方面，受影响的地区包括登嘉楼全境、彭亨的关丹、北根和云冰，以及柔佛的丰盛港和哥打丁宜。当地预料将持续降雨至星期天（12月27日）。
-
-当局促请受影响地区的民众提高警惕，时刻留意最新天气变化，并提前做好防范准备。

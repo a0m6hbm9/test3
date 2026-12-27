@@ -1,20 +1,20 @@
-### 首爾塔愛情鎖太多太重　2027年1月起分階段拆除 - 國際
+### 中狂產人工鑽打亂市場　「白菜價」衝擊鑽石龍頭 - 國際
 
-*2026-12-27 17:30｜華視新聞網*
+*2026-12-27 18:50｜華視新聞網*
 
-首爾塔愛情鎖太多太重 2027年1月起分階段拆除
+中狂產人工鑽打亂市場 「白菜價」衝擊鑽石龍頭
 
-南韓首都首爾知名的地標「首爾塔」，在2005年耗資了，大約3千7百多萬台幣翻新，還打造了觀景台。而在塔頂上，有非常知名的愛情鎖，經過韓劇、還有綜藝節目的宣傳，如今密密麻麻，欄杆上都被掛滿了。由於擔心建築的結構無法承受。也怕生鏽的鎖具、有可能造成環境污染，首爾塔從明年1月起，將會分階段拆除。
+路透社報導，中國透過實驗室培育鑽石的企業，在河南省設有3間工廠，一年可以生產多達200萬克拉的培育鑽石。由於培育鑽石的價格，只有天然鑽石的十分之一，許多中國人開始不買天然鑽石，而改買白菜價的培育鑽石，而這股培育鑽石熱潮，已經衝擊全球傳統鑽石市場。鑽石龍頭「戴比爾斯」今年第3季鑽石原石產量就下滑11%，今年前9個月得平均實際售價，也比去年同期下跌37%，母公司甚至考慮出售「戴比爾斯」。
 
-能夠俯瞰整個首爾的觀景台，欄杆上掛著密密麻麻的鎖具，出現在韓劇女神降臨中的這個場景，正是南韓首爾知名地標首爾塔。
+中國佳睿福鑽石創辦人馮燦軍說：「買培育鑽石不是讓你保值的，而是讓你愉悅的，讓自己的心情開朗舒服。」這些鑽石，是中國實驗室培育鑽石企業，佳睿福鑽石出產的培育鑽石，培育鑽石的物理，化學與光學性質，都與天然鑽石相同，主要差別在於誕生環境是實驗室。
 
-馬來西亞遊客說：「我在韓劇裡見過這裡，這裡太美了，我喜歡看韓劇真的是粉絲。」首爾塔2005年花費15億韓元，約3715萬台幣翻新，打造能夠俯瞰整個首爾的觀景台，2006年重新開放，欄杆上原本只有2個愛情鎖，2007年8月正式以情侶鎖推廣後，多次出現在韓劇與綜藝節目中，因此成為許多外國遊客，到首爾時的必訪景點。
+中國佳睿福鑽石創辦人馮燦軍說：「這個培育鑽石的話，市場不斷地在增加，說實話，歐洲市場也開始陸續升溫了，從今年呢，2026年上半年開始，從剛開始的認知到現在的需求量，是未來北美市場的3倍。」
 
-巴西遊客(2024)說：「我不久前去南山時，看到一個鎖，因為男朋友沒能一起來韓國，所以我寫了名字掛上去。」
+中國官媒9月引述，河南省中原珠寶創新研究院資料顯示，中國占全球培育鑽石毛胚產能約63%，產量規模達2500萬克拉左右，佳睿福在河南省設有3間工廠，一年可以生產，多達200萬克拉的實驗室培育鑽石。
 
-由於擔心觀景台建築建築，難以負荷將近20年來，累積的大量鎖具重量，而且生鏽鎖具可能引發環境污染，加上民眾鎖好鎖具後，把鑰匙丟到下方，也增加安全事故風險，首爾塔方面決定從2027年1月起，分階段拆除愛情鎖。
+中國佳睿福鑽石創辦人馮燦軍說：「天然鑽石和培育鑽石它肯定是共存的，我們沒有想到去，怎樣把它擠滅掉，而且，把它完全占領，這些是不可能也不現實。」不過路透社指出，中國培育鑽石產量和需求量激增，而且價格只有天然鑽石的十分之一，嚴重衝擊全球傳統鑽石市場，全球鑽石巨頭戴比爾斯，2026年第3季鑽石原石產量下滑11%，前9個月平均實際售價，比2025年同期下跌37%。
 
-京畿道安陽市居民說：「我們2019年來，秋天時掛上了鎖，現在有了寶寶，順便來這裡回憶一下，我好像更想找回(以前掛的鎖)，原本打算放棄的，不過我現在覺得得去找找看。」首爾塔方面計畫保管拆下的鎖一段時間，並安排鎖的主人親自前往領回，而無人領回的鎖，則有可能集中製成新裝置紀念品。
+中國實驗室培育鑽石顧客王小姐說：「主要是這個培育鑽，它價格也比天然鑽，確實也便宜一些，然後款型，主要是款式和顏色也比較多，然後我們選擇的方面比較多嘛。」面對白菜價中國培育鑽石，從供應和需求兩端的夾擊，礦業巨擘英美資源公司，甚至尋求出售戴比爾斯。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -24,31 +24,29 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109812.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112326.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109810.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611243104669.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109232.jpg"></div>
-
-標籤：拆除、南韓、愛情鎖、首爾塔
+標籤：價格、中國、市場、鑽石
 
 
 ---
-### 就職隔天意外！　苗栗「3連霸里長」自撞身亡將補選 - 政治
+### 墾丁巨型珊瑚遭刻「BRYAN」　墾管處怒：查獲重罰 - 綜合
 
-*2026-12-27 17:05｜華視新聞網*
+*2026-12-27 18:50｜華視新聞網*
 
-就職隔天意外！ 苗栗「3連霸里長」自撞身亡將補選
+墾丁巨型珊瑚遭刻「BRYAN」 墾管處怒：查獲重罰
 
-苗栗縣通霄鎮一名81歲的賴姓里長，已經連任三屆，他在25日才剛宣誓就職，結果隔一天的昨(26)日晚間就傳出車禍憾事，賴姓里長晚上8點多，疑似開車巡視鄰里，行經路口處時突然偏移方向，猛烈自撞中央分隔島，他身受重傷，當場失去呼吸心跳，經送醫搶救後仍然不治，警方初步了解沒有毒駕酒駕，詳細原因要再釐清。
+墾丁國家公園海底生態又遭人為破壞！繼先前恆春萬里桐海域一處珊瑚遭人惡意刻上不雅字眼後，又有潛水教練在同一處海域發現，團塊型微孔珊瑚也遭受毒手，被人刻了五個英文大字，分享的PO文引發大批網友撻伐，直呼刻字的人太可惡，而墾丁國家公園管理處也痛批這樣的行為太野蠻，將會同國家公園警察隊，找出破壞者施以重罰。
 
-轎車才剛開過路口，突然失控偏移，猛烈撞上電線桿跟中央分隔島，車子旋轉180度，車門車頭嚴重變形，駕駛受困車內。救護人員說：「人救出來了嗎。」消防人員到場破窗救人，但駕駛已經沒了呼吸心跳，現場車殼零件散落一地，右側車身幾乎撞爛，可見撞擊力道猛烈。
+巨大的團塊型微孔珊瑚上，原本完整的表面，卻出現一道道明顯的白色刮痕，被人一筆一畫刻出「BRYAN」，五個大寫英文字母，旁邊一個也一樣，都被刻了字，這裡是著名的潛水點，屏東恆春萬里桐海域。
 
-苗栗縣消防局通霄分隊隊員沈詠凱說：「現場患者意識不清，臉部，肢體，多處擦挫傷。」沒有生命跡象傷勢嚴重，事故發生在26日晚間8點多，駕駛是81歲賴姓男子，也是苗栗通霄鎮五北里，三連霸的里長，25日才剛宣誓就職，隔天晚上他開車，疑似在巡視鄰里，沒想到竟自撞分隔島傷重不治。
+海裡生態豐富，各種類魚群優游，在海草中穿梭，只是海中美景屢遭破壞，12月2日時，同一處海域，也是一座團塊型微孔珊瑚，被人刻了不雅字眼，沒想到12月25日，又有珊瑚慘遭毒手，發現的潛水教練，網路平台PO文分享，不少網友留言撻伐，都說太可惡太過分，而墾管處也說重話，痛批破壞者太野蠻，也表示將會積極找出刻字的人。
 
-苗栗縣警通霄分局通霄派出所副所長鄭湘穎說：「緊急送醫搶救，仍宣告不治，初步調查，無酒駕毒駕情形。」
+墾丁國家公園管理處副處長曾添丁說：「經查獲將依違反「國家公園法」，處以新台幣3千元罰款，如果因此造成珊瑚死亡，將函請屏東縣政府，依「漁業法」加重處分。」
 
-初步了解，賴姓里長沒有酒駕也沒毒駕，但因年紀大了身體較虛弱，加上正在接受化療，是否是身體因素造成車禍，警方後續還要調查釐清，賴姓里長生前熱心服務關懷里民，才剛展開第三任期卻車禍身亡，地方人士接獲噩耗都很不捨，苗栗縣選舉委員會也表示，依公職人員選舉罷免法規定，將擇期辦理里長補選。
+墾管處也強調，為了遏止類似不法行為再發生，未來除加強海域巡邏密度外，也協請在地潛水業者，以及潛水同好一同守護，如果在水下發現疑似違規破壞行為，請協助拍照攝影蒐證立即通報，共同保護珍貴的海洋生態資源。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -58,33 +56,29 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116354.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107583.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610313095999.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116416.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611233104418.jpg"></div>
-
-標籤：苗栗、里長、補選、身亡、自撞
+標籤：墾丁、珊瑚、破壞、重罰
 
 
 ---
-### NBA最年輕紀錄！　20歲C.　Flagg狂轟41分15助攻 - 運動
+### 主人健身愛犬挨凍！　狗遭綁機車旁發抖等逾1小時 - 綜合
 
-*2026-12-27 17:00｜華視新聞網*
+*2026-12-27 18:50｜華視新聞網*
 
-NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
+主人健身愛犬挨凍！ 狗遭綁機車旁發抖等逾1小時
 
-關心美國職籃NBA，達拉斯獨行俠的超級球星旗子哥(Cooper Flagg)持續刷新聯盟的紀錄。現在才20歲又5天的他，今(27)日在對上鳳凰城太陽的比賽，再度轟進了41分、外加15次助攻，成為NBA史上最年輕，單場可以至少拿下40分、15助攻的球員，他也率領球隊收下了4連勝。
+寒流來襲，新北市林口接連傳出兩起毛小孩受凍爭議！有飼主到健身房運動，卻把狗狗綁在機車旁，冷得不停發抖，還有工廠犬獨自在戶外過夜。新北市動保處提醒，飼主得為狗狗做好保暖措施，若因疏忽，導致動物失溫死亡，最高可罰7萬5千元，若故意致死，更得面臨刑責。
 
-有個江湖傳說，外傳NBA新秀球員，都會有二年級生症候群，在菜鳥球季表現亮眼的選手，職業生涯的第二年，都會因為各式各樣的原因，成績明顯下滑。不過獨行俠這位「旗子哥」COOPERFLAGG，似乎沒有在怕。
+黑色狗狗套著橘色胸背帶，被綁在藍色機車旁，不時轉頭望向遠方，但仔細看，牠的身體在不停發抖。目擊民眾Artest說：「這樣子起碼已經半年以上了，我自己看到應該也五六次了吧，狗狗在外起碼一個小時以上，對啊都在發抖了。」原來飼主到健身房運動，卻把狗狗留在外頭苦等，甚至早在13日，就有民眾目擊狗狗在雨中，等了將近一小時，而同樣在新北林口。
 
-賽事主播說：「過掉防守者，清出空間後來一記暴扣。」差點失誤怎麼辦，那就加速切入、過掉一個個防守者，轟炸籃框！台灣時間27日，獨行俠在主場迎戰，近況不錯的鳳凰城太陽，這位20歲小弟弟，上半場就進帳21分、6助攻。然而對面的「奪命書生」Devin Booker沒讓他太好過，全場31分領軍，讓獨行俠打完半場有3分落後，甚至一度在第三節，相差了14分。
+目擊民眾說：「狗狗一個人在裡面，很害怕。」深夜工廠狗狗瑟縮在狗屋裡，卻沒有飼料及乾淨飲用水，碰上這幾天寒流來襲，氣溫下探10度，就怕毛小孩的身體也吃不消。
 
-賽事主播說：「球傳出去給Bridges ，他強行切入之後灌籃，太陽隊換個方式得分。」氣勢看起來在太陽這邊，但是「旗子哥」說：別急別急，第四節才輪到他的表演。隊友Santi Aldama先在外線放火，醞釀獨行俠的反撲，Cooper Flagg則是抓準時機、揮舞大旗！
+獸醫說：「一般如果有心血管問題的狗，就會出現一些問題在，心臟休克啊，血液變得比較緩慢，然後腎臟就出現問題。」雖然狗狗有一身毛，卻不見得都耐寒，像是吉娃娃臘腸犬法鬥，毛髮短而薄保暖能力較差，至於厚實雙層毛的犬類，耐寒能力較佳，但當氣溫降到7度以下，部分犬隻就可能感到不適，碰上強風淋雨，加上長時間沒有活動，更容易受寒。
 
-賽事主播說：「本來要傳給Booker ，但被抄截了，在大家見證下關鍵抄截， Cooper Flagg暴扣，迫使鳳凰城太陽喊出暫停。」
-
-抄截、暴扣一氣呵成，狀元郎沒在跟你客氣，他在第4節趁著太陽當機、徹底接管比賽，最後2分鐘還變成個人舞台。 Cooper Flagg全場狂轟41分、15助攻，以20歲又5天的年紀，成為NBA史上最年輕，單場至少拿下40分15助攻的球員，他也帶著獨行俠，以117比109氣走太陽，收下四連勝。
+新北市動保處長楊淑方說：「若因疏忽導致動物受低溫傷害甚至死亡，依照動保法可罰15000元以上，75000元以下罰鍰。」新北市動保處接獲通報後，經勸導未改善就會開罰飼主，雖然台灣很少降到10度以下，但東北季風加上下雨潮溼，體感溫度低日夜溫差大，別忘了幫毛小孩注意保暖，才能平安過冬。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -94,25 +88,35 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：NBA、鳳凰城太陽、達拉斯獨行俠
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116416.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116415.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116408.jpg"></div>
+
+標籤：健身、爭議、愛犬、受凍
 
 
 ---
-### 當零元購？　紐約星巴克遭嫌連3天大喇喇洗劫 - 國際
+### 中山商圈男遭控故意靠近女性擦撞　警：已通知到案 - 綜合
 
-*2026-12-27 16:45｜華視新聞網*
+*2026-12-27 18:50｜華視新聞網*
 
-當零元購？ 紐約星巴克遭嫌連3天大喇喇洗劫
+中山商圈男遭控故意靠近女性擦撞 警：已通知到案
 
-紐約郵報報導，美國紐約皇后區有一間星巴克，連續三天遭到一名男子入店行竊，他大喇喇地洗劫店內商品，接著神色自若地走出店家，有網友指稱他疑似對同一間店下手將近3年。
+「台灣版撞人族」出沒台北市中山商圈！昨(26)日下午三點多，有一名女子遭到另一名中年男子擦撞，然後又目擊他再擦撞另外兩名路人，看起來相當故意，警方調閱監視器後，發現即便一群人朝男子走過來，他卻選擇和人相撞，同天受害的就至少四人。而影片PO上網後，有人說曾經在東門商圈遇到他，也是同樣狀況，轄區警方表示已經掌握男子身分，已通知他到案說明、釐清原因。
 
-民眾說：「先生女士們連續三天，兄弟你就繼續偷。」一名男子穿著羽絨衣以及輕便雨衣，不斷將貨架上的商品，放進手中的塑膠袋，一旁目擊民眾也傻眼。民眾說：「我們看得到你的臉老兄，信不信我把你牙齒打斷。」男子像是沒聽見一樣，像是逛賣場一樣繼續搜刮，接著神色自若地往門口走去，還不忘比個YA的手勢。
+背著後背包的男子，雙手插口袋逛大街，對向人群走向前，他卻直直往前，像是刻意要撞人完全沒要禮讓，有女生被撞後覺得不太對勁，回頭看發現，男子用左側身體，擦撞對向路人後，回頭撇了一眼，沒多久後又有人受害。
 
-嫌犯說：「我愛你們全部人。」紐約郵報昨(26)日報導，美國紐約皇后區，一間星巴克連續三天遭小偷，嫌犯大搖大擺，像是沒有其他人在一樣，拍下影片的攝影師表示，男子疑似已經持續3年，對這間店下手，至今偷了約5萬美金，相當165萬新台幣的商品，並轉賣獲利。
+目擊民眾說：「來喔，來喔，你看他在撞。」同一名穿羽絨服的男子，看到女子走來，卻放慢腳步故意貼近，撞到人後若無其事繼續走，這行為讓人感覺太故意，受害女子說：「走在路上有特意閃避，但還是有跟他擦撞到肩膀，後來想想他是不是故意撞過來，就回去那邊等。」
 
-網友說：「各位紐約市到底怎麼了。」有民眾批評紐約市長曼達尼打擊犯罪不力，表示嫌犯知道就算被捕，也不會遭到起訴，檢察官很快就會放他出來，星巴克員工也不敢制止。
+26日下午三點多，有人發現一名男子，在台北中山商圈閒晃，似乎刻意「找人撞」，民眾透露，他不只在大馬路上犯案，還闖入耶誕市集尋找目標，光是當天受害的就至少四人。
 
-因為2023年就發生，有歹徒持槍闖入另一家星巴客，兩名員工挺身而出將歹徒制伏，最後卻遭到解雇，當時星巴克表示，這兩名員工沒有遵守公司政策，也就是服從要求並避免會增加風險的行為，這項決定也遭到網友批評，是在助長嫌犯搶劫。
+中山商圈逛街民眾說：「沒有撞很大力，應該不太會有警覺，如果知道他會走這邊，那就少走這邊。」中山商圈逛街民眾說：「應該就是故意的，那個撞人族那種。」那個撞人族那種，影片PO上網後，引起熱烈討論，不少網友說，雙北市撞人族出沒，不是第一次，除了中山商圈外，同一名男子，疑似也曾在東門商圈犯案，另外有人在新北林口OUTLET，被一名阿北撞，台北101附近也有類似情況，而這群人都專挑人多場合犯案，受害者大多是女性。
+
+中山商圈逛街民眾說：「如果他撞得很用力的話，很刻意的話。」中山商圈逛街民眾說：「我就會說不好意思先生，那個。」中山商圈逛街民眾說：「就是可以看一下嗎，稍微看一下之類的。」
+
+走路不小心撞到人，說聲抱歉就沒事，但若連續性故意擦撞路人，恐怕會涉及社維法或刑法強制罪，警方表示已經通知男子到案說明，釐清原因，並將依法究辦。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -122,13 +126,195 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116376.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116415.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116373.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116408.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116366.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116406.jpg"></div>
 
-標籤：星巴克、紐約、洗劫、零元購
+標籤：女性、擦撞、故意、中山商圈、撞人族
+
+
+---
+### 搶看武嶺結霜美景車排長龍　民眾「穿冰爪」挑戰主峰 - 綜合
+
+*2026-12-27 18:45｜華視新聞網*
+
+搶看武嶺結霜美景車排長龍 民眾「穿冰爪」挑戰主峰
+
+合歡山武嶺低溫下探0度，但沒有下雪，不過整片山頭仍是一片銀白色，山坡植栽結了一層冰霜，成了冰封世界。民眾把握最後一天連假衝上山，除了等雪，也有人專程挑戰登山，還穿上「冰爪」防滑，由於車潮眾多，車輛塞住大排長龍，有民眾等不及竟逆向插隊，導致交通大打結。
+
+合歡山武嶺雖然沒下雪，但低溫加上濕氣，整面山壁上的植栽，都結上一層厚厚冰霜，呈現一片銀白色美景，連假最後一天，民眾不畏寒冷低溫，連夜直衝合歡山，除了來等雪，還有人是專程來登山，挑戰不一樣的體驗。
+
+登山民眾說：「我們等下應該是會去走主峰，有看到步道有結冰，所以才有去裝這個冰爪，才想說比較安全一點。」
+
+武嶺停車場，已經一位難求，外頭車輛大排長龍，有上山民眾塞在車陣中等不及，違規插隊，逆向開到對面車道，結果遇到下山的車子，導致整個交通大打結。駕駛說：「插隊插隊上面下不來了還不是要退後。」違規情況層出不窮，路面又濕滑就怕出車禍，警方也跟民間業者合作，派遣全吊式拖吊車上山待命。記者虞子煜說：「拖吊車兩個用途除了車禍也要處理違停狀況。」
+
+合歡山下起毛毛雨，體感溫度都在0度以下，雖沒能下雪，不過高海拔路面仍有結冰機率，台14甲線翠峰至大禹嶺路段，傍晚道路會預警性封閉，車輛只出不進，預計隔天，視天候與路況再決定開放通行。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116077.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114474.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612203113922.jpg"></div>
+
+標籤：合歡山、民眾、武嶺、結霜
+
+
+---
+### 台灣鯛生魚片掀論戰！　日網友：不習慣.有土味 - 綜合
+
+*2026-12-27 18:40｜華視新聞網*
+
+台灣鯛生魚片掀論戰！ 日網友：不習慣.有土味
+
+您喜歡吃生魚片嗎？近期有知名連鎖超市，推出多款生魚片商品，其中一款台灣鯛生魚片，吸引不少民眾嘗鮮。但有一名在台灣的日本網友，買了同款生魚片嘗鮮，卻被濃厚土味及魚腥味嚇壞，更直言最後只能用薑片和醬油壓住腥味。對此專家也表示，其實台灣鯛就是經過育種改良和品管後的吳郭魚，通常若要做成生魚片，就會特別著重水質，來降低魚腥味，但口味見仁見智，是否願意買單，還是要看各自口味接受度。
+
+粉嫩透亮生魚片，一口咬下嘴裡滿是豐富層次，配上芥末和醬油提味更唰嘴，但這生魚片不是常見的鮪魚也不是鮭魚，而是「台灣鯛」，吃起來...。非當事民眾說：「口感滿紮實，入口之後，感覺(口感)是粉粉的，有吳郭魚的味道。」
+
+非當事民眾說：「(台灣鯛生魚片)是有嚼勁，但是不會到很硬，就是我覺得算有(喜愛有嚼勁的)那一派類的人，會喜歡這種口感。」您沒聽錯也沒吃錯，台灣鯛能做成生魚片。
+
+漁業專家洪忠博說：「台灣鯛來講的話就是俗稱的吳郭魚，或者是改良版的吳郭魚，叫做福壽魚，(吳郭魚)顏色是黑色的，因為是淡水魚的關係，所以說有些客人吃起來的話會反映說腥味。」
+
+雖然口味見仁見智，但有一名在台灣的日本民眾，在網路上發表感想引發討論，他說當時在知名連鎖超市，看到生魚片商品，購了一盒台灣鯛生魚片嘗鮮，沒想到一吃就被濃厚土味和魚腥味嚇到，最後只能搭配，大量薑片和醬油壓住腥味。
+
+農業部水產試驗所前所長陳君如說：「(台灣)鯛的飼料基本上都有市售的商業飼料，是牠的水質要求，反而比其他的魚來的沒有那麼苛刻，(台灣鯛和吳郭魚)對環境的耐受性反而更好，魚收獲以後，沒有定期的去把這個池做處理，那可能做容易會有臭土味。」民眾花錢消費，除了希望價格與份量符合期待，也期待吃得新鮮美味，至於台灣鯛生魚片，能不能征服消費者，就要看各自口味接受度。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/b9/95/06/d6/b99506d6a72907ca18583db7a4d08342.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/cf/6d/f6/da/cf6df6da2cc8b2743bf8f737b6aa1afc.webp"></div>
+
+標籤：日本、網友、生魚片、台灣鯛
+
+
+---
+### 寒流發威! 全台凍番薯「體感探6度」18縣市低溫特報 - 氣象
+
+*2026-12-27 18:36｜華視新聞網*
+
+寒流發威! 全台凍番薯「體感探6度」18縣市低溫特報
+
+今(27)日強烈大陸冷氣團影響，各地天氣寒冷，隨著水氣及雲量減少，漸轉為乾冷的天氣型態，東半部地區及恆春半島有零星短暫雨，中部以北山區、南部地區及基隆北海岸為零星雨後多雲，其他地區為多雲；清晨西半部及宜蘭、花蓮有局部10度以下低溫，白天北部及宜蘭、花蓮高溫約13、14度，其他地區溫度比昨天略上升，中南部及臺東高溫約16至18度，入夜後氣溫再度下降，臺南以北及宜蘭、花蓮又會出現10度以下低溫，其他地區低溫約11至13度，請多添加衣物注意保暖，使用瓦斯及電暖器具請注意通風及用電安全。
+
+離島天氣：澎湖陰時多雲，15至16度；金門晴時多雲，8至13度；馬祖晴時多雲，8至9度。
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### 透抽「特別會抽」　？！民眾手作透抽尾牙喜中獎 - 綜合
+
+*2026-12-27 18:30｜華視新聞網*
+
+透抽「特別會抽」 ？！民眾手作透抽尾牙喜中獎
+
+去年口耳相傳尾牙想抽到大獎就要靠唱花木蘭會有財神相助，但是今年網友實測帶上自己做的透抽似乎特別有效不只自己中了獎連摸過的同事也通通有獎，網友上網分享自己用紙做透抽的過程，還提醒大家記得做透抽的眼睛好讓它看清楚大獎在哪裡，許多網友也學起來想要試試透抽保佑是不是特別會抽中！
+
+是拜哪一尊財神爺，尾牙抽獎這麼開心喔耶，是手裡這一隻神奇大透抽，據說能保佑你特別會被抽中獎，因為網路江湖上有人實測，尾牙帶上這隻大透抽喜獲禮券3000元，讓所有人從嘲笑變成朝拜的大透抽，怎麼做呢，有人在家裡用過期日曆紙，裁剪捲一捲做出透抽的身體，再裁剪做出一根一根觸鬚，據說要做10根觸鬚才有用，觸鬚上也畫上錢的圖案，最重要的步驟來了。
+
+務必要做一對眼睛，貼在透抽身上，好讓它看清楚大獎在哪裡，透抽身體寫上特別會抽，才特別靈驗，有人說要用公司的廢紙最有效，但有人實測不只尾牙抽獎有用，刮刮樂也帶去，這也激起不少網友，動手做透抽的鬥志，做到手抽筋，只要能抽中最大獎金。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116408.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116406.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116402.jpg"></div>
+
+標籤：尾牙、中獎、透抽
+
+
+---
+### 生日.鍵盤規律密碼當心　專家：AI幾秒即可破解 - 生活
+
+*2026-12-27 18:25｜華視新聞網*
+
+生日.鍵盤規律密碼當心 專家：AI幾秒即可破解
+
+台灣十大常見密碼出爐，鍵盤規律、英文名字加密碼通通上榜，專家提醒如果密碼太簡單，可能成為駭客眼中的肥羊。不少人為了方便，多個帳號共用同一組密碼，隨著算力與AI進化，強度較弱的密碼恐怕幾秒內就會被破解，設置時最好增加複雜度、拉長長度，並定期更換以防萬一。
+
+敲打鍵盤輕按幾個按鍵，簡單好記的密碼快速登入，一連好幾個帳號都使用同一組，不會記錯也不會忘記，但小心了方便恐怕觸動資安警報，遭有心人士鎖定。民眾說：「就是我會有些(密碼)，是我自己知道的，但每個帳號，依帳號的不一樣性，我(密碼)會有不一樣的地方。」
+
+民眾說：「我是會方便，所以都設，盡量設一樣的，我朋友好像也都是耶。」有些人會刻意增加密碼的，困難以及複雜度，但有些人還是想追求便利，而密碼管理平台做出統計報告，2026台灣前十常見密碼，包含123456，台灣人密碼偏好吉祥數字，與諧音A8個8A等，但仔細看其中zxcv0000等，看似沒規律也複雜，為什麼也容易被破解，敲敲鍵盤一目了然，1qaz2wsx是根據鍵盤順序，不僅有直的，橫的ZXCV也名列前十名，專家示警可能被「暴力破解」。
+
+台灣數位安全發展協會理事長劉彥伯說：「不只是這個透過這種所謂的資料庫中，一般型邏輯式的撞庫攻擊，它會根據這個被害人本身可能會衍生出來，使用者的拓撲，然後透過邏輯的方式來猜。」
+
+專家提醒AI猜密碼的方式，還比過去更厲害，現代電腦算力越來越強，常見的弱密碼，被破解的機會也越來越高。台灣數位安全發展協會理事長劉彥伯說：「AI，的技術，或之後的這個，我們在考慮到後量子資安的話，我會建議長度的部分要留意，那最好的方式，可能要從過去的8位數，最好現在已經到14位數。」
+
+資安防線不只靠運氣，專家建議除了把密碼，拉長到14位數以上定期更換，也別忘了開啟多因素驗證或改用Passkey，平台端同樣得做好防護雙管齊下，才能在AI攻防時代守住帳號安全。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116408.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116406.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116402.jpg"></div>
+
+標籤：生日、密碼、破解、AI、當心
+
+
+---
+### 紅毛猩猩.狐獴取暖萌樣　孟加拉虎幼崽喜迎寒流 - 綜合
+
+*2026-12-27 18:25｜華視新聞網*
+
+紅毛猩猩.狐獴取暖萌樣 孟加拉虎幼崽喜迎寒流
+
+寒流來襲，小動物們也必須做好防寒措施。像是新竹市立動物園的紅毛猩猩，走到哪都全身緊緊包裹著毛毯，模樣超可愛，而六福村的狐獴則是努力挺直背桿，靠近保溫燈來取暖。另外就連南部，高雄壽山動物園的小動物，也感受到寒流，卻只有孟加拉虎小虎，似乎滿享受涼意，蹦蹦跳跳活力滿滿。
+
+紅毛猩猩坐在木板上，全身包裹毛毯一邊吃東西，因為強烈冷氣團來襲，連猩猩都凍未條。遊客說：「牠跑出來了欸，牠跑出來了。」一看到紅毛猩猩走出來，興奮地大聲驚呼，冬季限定的毛毯造型，不只保暖也超可愛。
+
+新竹市立動物園獸醫洪鳴遠說：「我們每一年都會定期給牠一條毛毯，讓牠能夠在寒冷的時候可以禦寒，比如說我們的蘇卡達象龜，我們就會用一些熱水的地熱的功能。」
+
+不只紅毛猩猩和蘇卡達象龜需要保暖，六福村的狐獴也感受到寒流威力，紛紛來到保溫燈下，挺直背桿靠近燈泡取暖，寒流侵襲全台灣，鏡頭來到高雄壽山動物園，樹懶也離不開保溫燈，吊掛在一旁的樹枝上，才能對抗低溫，不過孟加拉虎小虎可不畏寒冷，反而開心享受涼意，在木板道上蹦蹦跳跳，還不時玩起玩具，看到的遊客也好開心。
+
+遊客說：「牠們會趴在一起取暖。」遊客說：「我覺得應該他們都保暖的做得挺好嘛。」遊客說：「他們看起來很精神哦，比我很有精神。」壽山動物園管理中心主任莊絢智說：「一些爬蟲動物的話，我們提供保溫燈之外，我們也會提供他們一個比較可以遮風的一些獸舍。」
+
+強烈大陸冷氣團持續發威，不少地區都下探10度以下的低溫，不只民眾受到低溫影響，動物們也需要保暖，園方為動物做好各種措施，就怕小動物們受寒，而冬季限定的可愛畫面，也讓遊客心暖暖。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/e3/3a/af/be/e33aafbe6a8ed30404628c2de94dad2f.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610193091498.jpg"></div>
+
+標籤：紅毛猩猩、寒流、孟加拉虎、狐獴
 
 
 ---
@@ -202,11 +388,11 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116045.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253116045.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116324.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116324.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116318.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116318.jpg"></div>
 
 標籤：高雄、透天厝、起火
 
@@ -232,11 +418,11 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612033107930.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033107930.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114262.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114262.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fce%2Fae%2Fc2%2F42%2Fceaec242603a990bec8a8be81f8dded2.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ce/ae/c2/42/ceaec242603a990bec8a8be81f8dded2.webp"></div>
 
 標籤：高雄、煙火、跨年、義大、無人機
 
@@ -336,7 +522,7 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116326.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116324.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116324.jpg"></div>
 
 標籤：美食、白沙屯媽祖、東隆宮、拱天宮、飯湯
 
@@ -364,9 +550,9 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116082.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116082.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115973.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115973.jpg"></div>
 
 標籤：寒流、太平山、摔傷、結冰
 
@@ -398,7 +584,7 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116263.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116263.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
 
@@ -432,7 +618,7 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/17/a5/6e/a8/17a56ea80f22d0243009a7cbf85c4d28.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116012.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253116012.jpg"></div>
 
 標籤：合歡山、車潮、交通、違規
 
@@ -464,9 +650,9 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107400.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107128.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
 
 標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
 
@@ -508,11 +694,47 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109080.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116171.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116392.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116169.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116389.jpg"></div>
 
 標籤：猴子、雲林、馬路、闖
+
+
+---
+### 南首長抗寒害！賴瑞隆垃圾車提醒禦寒.蔡易餘送毯 - 政治
+
+*2026-12-27 18:10｜華視新聞網*
+
+南首長抗寒害！賴瑞隆垃圾車提醒禦寒.蔡易餘送毯
+
+全台冷颼颼，就連南台灣也急凍，這讓新上任的首長們連忙動起來！高雄市的垃圾車廣播，換上賴瑞隆的聲音，提醒市民穿暖禦寒；嘉義縣長蔡易餘，則是走訪基層關懷弱勢長輩，分送毯子，而嘉義台灣鯛養殖場，為了照顧嬌貴的台灣鯛小魚苗，也替魚塭「包膜」，讓魚苗能夠抗寒。
+
+高雄市長賴瑞隆說：「最近天氣轉冷，早晚溫差大，提醒大家出門記得多加件衣物。」垃圾車廣播，換成新任市長賴瑞隆的聲音，提醒市民朋友要禦寒，就職第三天，賴瑞隆前往視察芋寮滯洪池的同時，不忘關心農漁業寒害。
+
+高雄市長賴瑞隆說：「請海洋局長前往一些養殖魚塭去了解整個寒害的狀況，還有請農業局長也前往去了解農損的一些狀況，立即來協助我們所有的農民，農會相關的事宜。」
+
+寒流來襲全台變成凍番薯，南台灣氣溫驟降，走馬上任的南部首長們，立刻動起來，除了啟動防寒應變機制，也走訪基層替長者送暖。嘉義縣長蔡易餘說：「環境來稍微整理一下。」
+
+老宅屋頂破損，冷風直接灌入屋內，嘉義縣長蔡易餘關懷長輩，看到這一幕，指示社會局協助修繕，並送上毯子給長者禦寒。嘉義縣長蔡易餘說：「包括過年快到了，一些毛毯和一些簡單的物資給他們。」
+
+鏡頭轉到嘉義的台灣鯛養殖場，為了照顧嬌貴的小魚苗，業者替魚塭「包膜」，覆蓋防風棚，避免低溫，影響魚苗成長速度。台灣鯛繁殖場場長林篤毅說：「利用太陽能的基樁裡面，有一個基樁，我們去弄一個帆布，把它做在北風的時候，把它做一個溫度的阻絕。」
+
+南部迎來今年入冬以來最低溫，氣溫就像溜滑梯持續下探，不僅讓農漁民嚴陣以待，這波急凍天氣，更成了新任地方首長們，剛就職後面臨的首波民生考驗。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114826.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612193113676.jpg"></div>
+
+標籤：高雄、垃圾車、賴瑞隆、蔡易餘
 
 
 ---
@@ -527,6 +749,36 @@ NBA最年輕紀錄！ 20歲C. Flagg狂轟41分15助攻
 當局表示抗議者封鎖道路，導致機組人員和其他員工無法到達工作地點。黎國航空公司中東航空則另外宣布，取消36架往返貝魯特的航班。受這次混亂影響，德國漢莎航空、瑞士國際航空和卡達航空，已在26日取消飛往貝魯特的航班。
 
 標籤：抗議、黎巴嫩、真主黨
+
+
+---
+### 疑感情.債務糾紛　男2人攻擊！　遭丟包醫院搶救不治 - 社會
+
+*2026-12-27 18:10｜華視新聞網*
+
+疑感情.債務糾紛 男2人攻擊！ 遭丟包醫院搶救不治
+
+25日耶誕節當晚，新竹縣驚傳一起命案！一名林姓男子疑似因為感情還有債務糾紛，在竹東住處被兩名嫌犯持折疊刀攻擊，重傷後被丟包在台大醫院新竹分院的急診室外。院方緊急搶救，男子仍宣告不治。目前兩名嫌犯已經自首被移送偵辦，不過還有其他共犯在逃，詳細案情還有待進一步調查。
+
+救護員十萬火急，跪在擔架床上，為男子進行CPR急救，因為他身上流血，疑似還有刀傷生命垂危，時間回到幾分鐘前，當時有民眾經過發現他倒地不起，趕緊通報院方，院方一開始推輪椅，後改以擔架床將男子送醫急救，事發在25日耶誕節晚間9點多，林姓男子疑似遭人開車，丟包在台大醫院新竹分院急診室外。
+
+根據了解當晚兩名嫌犯，前往林姓男子家中喬事情，林姓男子疑似有感情和債務糾紛，雙方爆發口角後，兩名嫌犯竟用折疊刀攻擊對方，林姓男子身受重傷，送醫搶救後還是不治身亡。
+
+警方獲報後展開追查，其中兩名嫌犯，犯案後就向警方自首坦承犯行，嫌犯偵訊後雙雙被移送新竹地檢署偵辦，不過目前還有共犯在逃警方全力追查，犯案細節雙方關係以及案發動機，都還有待警方進一步調查。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/cb/07/0c/dd/cb070cdd5ed294ed464f0835090d10b6.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610013085120.jpg"></div>
+
+標籤：命案、糾紛、債務
 
 
 ---
@@ -725,6 +977,38 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116229.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 運出軌車又「馱運車滑脫」卡平交道　台鐵：單線雙向通車 - 綜合
+
+*2026-12-27 18:10｜華視新聞網*
+
+運出軌車又「馱運車滑脫」卡平交道 台鐵：單線雙向通車
+
+台鐵132車次新自強號昨(26)日下午行經台南市柳營站時，發生車廂出軌撞擊月台事故，台鐵連夜搶修後，今(27)日上午恢復雙向通車，只是，沒想到在上午8點58時，事故車廂拖至新營站停放時，當下拖載的馱運車滑脫，接著，中午12點5分預計要拖移至新營站的側線，行經一處平交道時，馱運車又出現滑脫狀況，最後事故列車跟馱運車都卡住，動彈不得！
+
+平交道柵欄已經放下，警示鈴噹噹響，但是列車卻卡在軌道上動彈不得，而這列列車，就是26日下午，在台南柳營站發生事故的，132車次新自強號，沒想到27日中午又出狀況，而且幾個小時前，也在新營站卡住，一度傳出事故列車再度出軌，台鐵做出澄清。
+
+台灣鐵路公司副總劉雙火說：「事故車輛晃動比較大的問題啦，所以下面的馱運車比較容易重心不穩會滑脫。」台鐵132車次新自強號，12月26日下午3點時，行經台南柳營站，車廂出軌撞月台，工程人員連夜搶修，12月27日上午，事故列車從柳營拖至新營站，停放的過程，8點58分時，載運的馱運車滑脫，快動作復位後，卻又在要拉移到側線時，12點05分，行經到離新營站，約300公尺處的平交道時，馱運車再度滑脫，台鐵緊急處置，單線雙向通車。
+
+而台鐵的工程人員，現場想辦法要處理，只是拖移過程頻頻出狀況，現場鐵道迷都跟著緊張。鐵道迷說：「也是希望說(台鐵)就是可以螺絲再鎖緊一點。」
+
+後續132車次的第九車廂，再次被扶上馱運車，拖拉至側線停放，台鐵隨後也發出聲明，由於是採馱運方式調車，轉線困難費時，仍持續處置中，27日9點10分起，東西正線已恢復正常行車，新營站上下行列車，以東主正線及東副正線行車，列車行車正常，這次連假期間，台鐵狀況連連，造成部分列車大誤點，打亂了乘客行程，台鐵雖然致歉，旅客還是難免抱怨。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/SqcczGOssw4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nZOhKP7Ov24/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/4y4F3_cklP0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xZnKmRANEoY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116271.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116272.jpg"></div>
+
+標籤：台鐵、出軌、平交道
 
 
 ---

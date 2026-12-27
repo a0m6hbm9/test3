@@ -366,7 +366,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 据韩国外交部介绍，两国外长重申就维护坚如磐石的韩美同盟关系的意志。任雄淳将于下月访问美国华盛顿，同鲁比奥举行会谈，并就落实韩美元首共识、推进韩半岛无核化等事宜进行讨论。任雄淳还解释，韩国对美贸易顺差并非源自不公正贸易等贸易惯性。在18日举行的韩美首脑会谈上，特朗普就韩国对美贸易顺差提出质疑，并谈及驻韩美军撤离可能性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225001000881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225001000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
@@ -462,7 +462,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -638,7 +638,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -804,7 +804,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---

@@ -142,7 +142,7 @@
 
 12月25日下午，在广宁市，由越南广宁市边防部队指挥部指挥长阮光和大校率领的代表团，与由中国广西边防部队队长徐兴锦大校率领的代表团举行2026年年度工作会谈。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEu6xSI0iUlkOPF628QLIjNHcpSw68AJxDF28QP8hnqZQ/1-9783-20261227.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEu6xSI0iUlkOPF628QLIjNHcpSw68AJxDF28QP8hnqZQ/1-9783-20261227.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南广宁市边防部队代表团迎接中国广西边防部队代表团
 
@@ -186,7 +186,7 @@
 
 经过一年多的投资建设，安炭工业集群已完成主要技术基础设施项目，具备条件迎接二级企业入驻投资生产经营。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGIqqKyeZOiBQ0j0ncloHBq/yt222222.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGIqqKyeZOiBQ0j0ncloHBq/yt222222.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、市国会代表团团长管明强向项目献花祝贺。
 
@@ -1348,7 +1348,7 @@
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 钙麟国际集装箱码头一角。
 

@@ -1,8 +1,56 @@
+### 截至下午4時　近55萬4千人次出入境
+
+*2026-12-27 18:25*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883001_1_20261227182503.jpg&q=75"></div>
+
+截至下午4時，有近55萬4千人次出入境。（港台圖片）
+
+聖誕節假期長周末最後一日，截至下午4時，有近55萬4千人次出入境。入境方面，有28萬5千多人次，其中港人佔17萬6千多人次，而出境有26萬8千多人次。 在入境方面，最多港人經羅湖口岸入境，有近3萬1千400人次，其次是經港珠澳大橋，有約3萬1千200多人次。至於出境方面，最多人經機場出境，其次是經羅湖口岸。
+
+
+---
+### 高鐵西九龍站下午人潮不絕　有內地旅客來港感受聖誕氣氛
+
+*2026-12-27 18:18*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883000_1_20261227181822.jpg&q=75"></div>
+
+聖誕假期尾聲，高鐵西九龍站下午人潮不絕。（鄧穎琳攝）
+
+聖誕假期尾聲，高鐵西九龍站下午人潮不絕。抵港大堂人山人海，通往九龍站及機場快綫的升降機位置放置鐵馬，亦有工作人員維持秩序，指示乘客排隊等候，的士站大排長龍。 市民蔡小姐與家人去潮州玩三日兩夜，她說當地天氣比預期中寒冷，部分景點因為風太大而關閉，因擔心愈夜回港人流愈多，特地提早退房回港，她說沿途交通暢順，又讚揚西九龍高鐵站安排不錯，人潮無預期中多，不算太擠擁。她又說，買了滷水鵝、牛丸等回港，連同酒店、高鐵車票總共花費約6000元。 同樣為避開人潮提早回港的梁先生表示，與朋友一行8人到潮汕陸豐踩單車看海，三天行程，每天踩40至50公里，連同聖誕節吃海鮮慶祝，他花費1000元左右。 離港閘口亦人頭湧湧，不少旅客拖着行李箱，帶著手信預備乘車。許小姐說，與朋友從東莞來港半日遊，到尖沙咀感受聖誕氣氛並購物。她們形容，香港服務好、商場環境舒服、貨品齊全，共花費兩萬多元，購買手機、保健品及零食等。 至於湖南旅客饒女士說，家人喜歡看香港電影，特地到紅磡、銅鑼灣及尖沙咀拍照，並看演唱會渡過聖誕節，她說，香港的品牌選擇及款式較長沙多，共花費數千元購物，希望日後來港觀看賽馬。另一名旅客殷先生就特地帶女兒來香港迪士尼樂園渡過聖誕節，整個行程花費大約一萬多元，他形容香港迪士尼較上海迪士尼細，但服務好，人亦較少，將來有計劃重遊。
+
+
+---
+### 政府開放18間臨時避寒中心供有需要市民避寒
+
+*2026-12-27 17:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882998_1_20261227180226.jpg&q=75"></div>
+
+民政事務總署已在各區開放共18間臨時避寒中心。（港台圖片）.jpg
+
+民政事務總署已在各區開放共18間臨時避寒中心，供有需要的市民避寒。中心會於寒冷天氣警告持續生效期間繼續開放。 各臨時避寒中心在開放期間會免費提供墊褥和毛氈、棉被、熱食和熱水予入住人士使用。
+
+
+---
+### 雷諾因起火風險　要求逾千輛電動車停駛
+
+*2026-12-27 17:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882995_1_20261227171930.jpg&q=75"></div>
+
+雷諾要求相關車主停止使用車輛，正為受影響車主尋求解決方案。（法新社資料圖片）
+
+法國汽車製造商雷諾因車輛零部件存在缺陷、可能引發電機起火，已要求1100多輛阿爾派A390電動車停止行駛。 新華社報道，有關車型後部驅動電機逆變器存在缺陷，可能導致電機過熱。由於無法排除起火風險，雷諾要求相關車主停止使用車輛，正為受影響車主尋求解決方案。相關車主已於過去數天收到停駛通知。
+
+
+---
 ### 洪水橋車庫起火消防發現油缸疑屬非法加油站　火警原因待調查
 
 *2026-12-27 17:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882993_1_20261227170916.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882993_1_20261227170916.jpg&q=75"></div>
 
 車庫內一個貨櫃，發現6個油缸及一批入油工具，懷疑現場是一個非法加油站。（陳裕行攝）
 
@@ -14,7 +62,7 @@
 
 *2026-12-27 17:00*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882992_1_20261227164702.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>警方出動水炮車驅散示威人群。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882992_1_20261227164702.jpg&q=75"></div><p align="center"><em>警方出動水炮車驅散示威人群。（路透社）</em></p>
 
 以色列多地星期六舉行大規模反政府示威，反對總理艾森科特領導的新一屆政府依賴以色列阿拉伯裔政黨提供政治支持，其中中部城市特拉維夫的示威引發騷亂，警方出動水炮車驅散示威人群。急救組織表示，示威衝突造成包括示威者和警員在內共至少123人受傷。警方說拘捕約100人。 今次是特拉維夫連續第三個周末舉行反政府示威，反對黨領導人、前總理內塔尼亞胡向示威者發表視像講話時指責艾森科特政府壓制言論和抗議自由，揚言抗議活動會持續至新政府倒台為止，但呼籲示威者避免使用暴力。 艾森科特在社交平台表示，政府將維護民眾示威及表達意見的權利，但領導人有責任區分合法抗議與危險的虛假煽動，誓言嚴厲打擊暴力行為。他又說警方近期已拘捕多名涉嫌威脅民選官員的人，包括一名涉嫌策劃謀殺總理的男子。 公共安全部長戈蘭表示，星期日會與艾森科特召開緊急會議，商討應對全國各地升級的暴力事件。
 
@@ -24,7 +72,7 @@
 
 *2026-12-27 16:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882991_1_20261227164450.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>天文台發出霜凍警告。（港台圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882991_1_20261227164450.jpg&q=75"></div><p align="center"><em>天文台發出霜凍警告。（港台圖片）</em></p>
 
 天文台發出霜凍警告， 並提醒農友及有關人士，明早在新界部分內陸地區可能出現地面霜。
 
@@ -42,7 +90,7 @@
 
 *2026-12-27 15:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882988_1_20261227162517.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882988_1_20261227162517.jpg&q=75"></div>
 
 孫東表示，香港發展新型工業已經展現良好勢頭。（港台圖片）
 
@@ -54,7 +102,7 @@
 
 *2026-12-27 15:45*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882987_1_20261227160920.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882987_1_20261227160920.jpg&q=75"></div>
 
 運輸署提醒計劃駕駛私家車經大橋返港的市民妥善規劃行程，預留充裕交通時間，同時在輪候時保持忍讓。（港台圖片）
 
@@ -66,7 +114,7 @@
 
 *2026-12-27 15:42*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882985_1_20261227155636.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882985_1_20261227155636.jpg&q=75"></div>
 
 北都辦表示，在過去一年，《北部都會區發展條例》獲通過並刊憲，在法律層面為北都「拆牆鬆綁」。（北部都會區）
 
@@ -78,7 +126,7 @@
 
 *2026-12-27 15:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882984_1_20261227154139.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882984_1_20261227154139.jpg&q=75"></div>
 
 有選民到貝爾格萊德一個票站投票。（路透社）
 
@@ -90,7 +138,7 @@
 
 *2026-12-27 14:46*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882983_1_20261227154310.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882983_1_20261227154310.jpg&q=75"></div>
 
 懲教署已將事件通知警方，死因裁判法庭將進行死因研訊。（港台圖片）
 
@@ -102,7 +150,7 @@
 
 *2026-12-27 13:46*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882982_1_20261227134653.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882982_1_20261227134653.jpg&q=75"></div>
 
 在特拉維夫，不少示威者參與示威活動。（路透社）
 
@@ -114,7 +162,7 @@
 
 *2026-12-27 12:38*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882980_1_20261227124140.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882980_1_20261227124140.jpg&q=75"></div>
 
 聖誕節假期長周末最後一日，截至上午10時，有超過18萬人次出入境。（港台圖片）
 
@@ -126,7 +174,7 @@
 
 *2026-12-27 12:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882979_1_20261227123303.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882979_1_20261227123303.jpg&q=75"></div>
 
 數字辦說，餘下的首批效能提升項目將於明年陸續落地。（港台圖片）
 
@@ -146,7 +194,7 @@
 
 *2026-12-27 11:49*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882977_1_20261227114950.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>強烈季候風信號取消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882977_1_20261227114950.jpg&q=75"></div><p align="center"><em>強烈季候風信號取消</em></p>
 
 強烈季候風信號在上午11時45分取消。
 
@@ -156,11 +204,11 @@
 
 *2026-12-27 11:28*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882973_1_20261227113116.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882973_1_20261227113116.jpg&q=75"></div>
 
 盧建業（右）在社區藥房的獨立諮詢房間內，向病人講解藥物用法。 （政府新聞網）
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882973_2_20261227113116.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882973_2_20261227113116.jpg&q=75"></div>
 
 李詩詠說，截至本月中，已有逾600名病人完成配對社區藥房，認為反應不俗。（政府新聞網）。
 
@@ -509,43 +557,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
 漁護署表示，全日約2150人預約到訪萬宜水庫東壩破邊洲段，實際約1420人到訪，約740人爽約；約1470人在預約時段開始前24小時取消預約，與早前未設爽約處理機制期間相比，爽約人數有減少。 署方在社交專頁指，漁護署人員密切監察入場情況，加派人員處理預約核證。訪客非常配合現場人員指示，於幾分鐘內順利完成核證，有序入場，提醒明日破邊洲段預約已全日滿額。 署方又指，已加派人員在場巡邏及維持秩序，並在萬宜地質步道東壩段及標尖角段分別安排打卡點及導賞服務，協助分散人流，今日萬宜水庫東壩一帶的山徑及觀景台的人流與預期相若，整體情況大致暢順，秩序良好。 署方提到，截至今日下午5時，漁護署在西貢東郊野公園一共有8宗執法個案，包括亂拋垃圾、隨地吐痰、非法露營等，強調署方對任何違法行為會果斷執法。 另外，漁護署假期期間按計劃加強鹹田灣營地、浪茄灣營地及西灣營地的管理、清潔同垃圾收集工作，並使用閉路電視系統協助監察營地情況，亦加派人員日夜巡邏同駐守，署方於鹹田灣和西灣營地預備小型爐火架，供有需要的營友使用，昨晚於鹹田灣營地、浪茄灣營地及西灣營地共有約180個帳篷。 橋咀洲方面，今日有約100人到訪，署方派員在海岸位置巡查，提醒遊人切勿採集海洋生物，人流秩序大致良好。
-
-
----
-### 韓國啟動核潛艇建造程序　將與美國協商進口核燃料所需濃縮鈾
-
-*2026-12-26 19:26*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882932_1_20261226192628.jpg&q=75"></div>
-
-李在明指出，若果國防要依賴其他國家，等同要依靠其他國家保障國家生存。（路透社資料圖片）
-
-韓國總統李在明宣布，已啟動核動力潛艇建造程序，將透過落實相關預算，著手展開詳細的設計工作。 李在明在社交平台說，韓國可以憑藉自主技術建造核動力潛艇。根據韓美元首早前達成的協議，美方同意韓國將核材料用於建造潛艇，目前正與美國協商進口核燃料所需的濃縮鈾。 他指出，若果國防要依賴其他國家，等同要依靠其他國家保障國家生存，表明會與全體國民手攜手，開創強大自主的國防時代。 韓國今年5月公布有關計劃，目前是自主研發和建造核動力常規攻擊潛艇，第一艘潛艇預計2030年代後期投入實戰部署。
-
-
----
-### 【重溫】2026年12月26日新聞天地
-
-*2026-12-26 19:22*
-
-詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。
-
-
----
-### 習近平：明年中共二十一大是黨和國家政治生活一件大事
-
-*2026-12-26 19:17*
-
-中共中央政治局召開民主生活會，中共中央總書記習近平主持會議並發表重要講話。 習近平指出，明年將召開中共二十一大，這是黨和國家政治生活一件大事，中央政治局各人要以強烈的政治責任感和歷史使命感，履職盡責、擔當作為，認真做好各項工作，力爭交出高質量的答卷。
-
-
----
-### 剛果民主共和國本輪伊波拉疫情已導致超過7000人死亡
-
-*2026-12-26 19:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882930_1_20261226191627.jpg&q=75"></div>
-
-自這波疫情爆發以來，個案死亡率持續攀升。圖為當地一間治療患者的醫療中心。(路透社)
-
-剛果民主共和國本輪伊波拉疫情，已導致全國超過7000人死亡。 剛果民主共和國在5月15日宣布爆發伊波拉疫情。政府最新數據顯示，確診個案累計達到近14000宗，其中7021人不治。自這波疫情爆發以來，個案死亡率持續攀升至本月初的超過五成，意味過半數患者不治。 這波疫情的嚴重程度，僅次於2014至2016年間的西非伊波拉疫情，當時疫情橫跨幾內亞、利比里亞與塞拉利昂，造成超過28600人感染，並奪走超過11000人的性命。

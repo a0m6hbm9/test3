@@ -1,3 +1,87 @@
+### 签约金最高3万3000元 巴士业者多管齐下抢本地人入行
+
+*2026-12-27 18:00｜卢慧菁*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bd7705d6908ebc149af8eb5a3603e8e25a01cd08522fbdf0f8b171717ac1749a?w=1200&ssl=1&quality=75"></div><p align="center"><em>我国公共巴士车长队伍日益老龄化，本地车长占比也在下滑。四家巴士业者积极通过增加签约金、提供灵活工作安排和更多福利等方式，招揽更多公民和永久居民入行。 （李冠卫摄）</em></p>
+
+本地人从事 巴士车长 的占比持续下滑，四家公共 巴士 业者加大招聘力度，其中三家今年进一步调高签约金，最高达3万3000元。业者也通过灵活工作安排、育儿福利和拓宽职业发展途径等方式，吸引更多新加坡公民和永久居民入行。
+
+政府今年6月宣布，2027年1月起将出资把新聘本地巴士车长的每月起薪调高450元，入职首年的签约金也增加2000元。这是政府首次直接出资调高本地巴士车长的起薪。
+
+新措施落实后，大部分新聘本地车长入职首年的月均收入可增加600元，计入加班费、津贴和奖金等，月均收入可超过4000元。
+
+《联合早报》在新措施生效前向四家公共巴士业者了解最新招聘情况，发现 SMRT 、 Go-Ahead 和 易塔通 今年都加码签约金。
+
+SMRT巴士副董事经理倪政权受询时说，公司今年初提供的签约金为2万元，4月调高至最高3万元。符合条件的公民和永久居民若及早签约，还可获得额外3000元，使总额最高达3万3000元。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eef0b421ebf30a8ff1b71034459c2755b13d9752019090aff1e23bce328d012b?w=1200&ssl=1&quality=75"></div><p align="center"><em>SMRT加码招聘巴士车长 签约金增至3万元另送奖金</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/14f20af0151eebaaa4c648e5e6a1c83f844c66e1751212eb6ec67ffe6af1d32d?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府首次出资为新招本地巴士车长起薪加450元 也加码2000元签约奖金</em></p>
+
+他说，公司调高签约金后收到更多本地人的求职申请，反应令人鼓舞。签约金分期发放，车长须符合相关条件，并保持良好的工作记录。
+
+为准备明年6月接手实龙岗—友诺士巴士配套，SMRT仍在持续招聘车长。
+
+另一家业者Go-Ahead则把签约金从2万元，调高至最高2万5000元，适用于首次加入巴士行业、持有4级或4A级驾照的新加坡公民。持有3级驾照的应征者若符合条件，也可获得最高6000元的签约金。
+
+易塔通今年将签约金从7200元调高至1万元，分两年发放，每年5000元。应征者须是首次入行，或已离开巴士行业超过一年。
+
+易塔通发言人说，公司今年6月至12月招聘本地车长的情况与去年同期相近。公司目前有超过1600名车长，其中约900名是本地居民。
+
+易塔通仍有约60个车长职缺，明年也会继续招聘，填补员工退休或离职留下的空缺。
+
+“我们欢迎更多新加坡人加入，并在运营情况允许的前提下，让车长选择每周工作较少天数、属意班次或兼职，以满足他们在人生不同阶段的需要。”
+
+本地最大公共巴士业者 新捷运 聘有逾5000名车长，其中41%是公民和永久居民。
+
+新捷运发言人陈贵珍说，公司自2024年10月起，为符合条件的新车长提供2万元签约金，以及高达4800元的培训奖励。
+
+随着政府明年1月起额外资助2000元签约金，新车长可获得的签约金将增至最高2万2000元。
+
+新捷运也通过推荐奖励计划扩大招聘范围。员工成功推荐亲友入行，可获最高3500元奖金；公众每成功推荐一人，则可获1000元。易塔通也设有1000元的推荐奖金。
+
+我国公共巴士车长队伍日益老龄化，本地车长占比也从2021年的54%，降至2025年的41%，今年进一步减至40%。
+
+交通部长萧振祥今年7月答复国会议员询问时说，全国约9900名巴士车长中，四成是公民和永久居民，其余为工作准证持有者。七成车长年龄超过40岁，60岁以上的车长占13%。
+
+除了提高薪酬待遇，四家公共巴士业者也通过灵活工作安排，照顾员工不同需求。
+
+新捷运车长可选择每周工作四天、五天或六天，也可兼职。育有13岁以下子女的女车长，每年还可获得1000元补助，以减轻育儿开销。
+
+易塔通则让车长选择每周工作五天或六天，兼职车长每周工作20至35小时。公司也为员工提供照顾年长家人的假期；女员工的产假连同10周共享育儿假，最长可达36周。
+
+Go-Ahead除了提供五天工作制、兼职及兼顾家庭需要的值班安排，也为车长提供可用于支付托儿和学生托管费的福利。
+
+SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安排。公司也与全国职工总会妇女与家庭事务处合作，通过量身定制的培训和灵活工作选项，协助有意重返职场的女性成为车长。
+
+四家业者也为车长提供不同的职业发展途径，让他们有机会发挥其他专长。
+
+新捷运和SMRT的资深车长除了可晋升至更高职位，也可担任培训导师。有意转任非驾驶岗位的新捷运车长，也有机会从事巴士转换站和车厂的运营管理及培训等工作。
+
+易塔通今年则试行亲年长员工的方案，并增设“巴士执行员”（Bus Executive Officer）职位，让员工除了驾驶巴士，也有机会参与营运监督，培养熟悉前线运作的管理人才。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4dabc37e6a35a0174fb20e48513ebe14366f7f393499643a2dd2e23568b4c63?w=1200&ssl=1&quality=75"></div><p align="center"><em>54岁的林文河原是起重机操作员，今年7月转换职业跑道，加入Go-Ahead当巴士车长。（白艳琳摄）</em></p>
+
+一名70多岁、身形有些佝偻的老妇，每次搭乘林文河驾驶的巴士下班回家，下车时总不忘向他道谢。这句简单的谢谢，让入行不到半年的林文河倍感温暖。
+
+54岁的公民林文河原是自由接案的起重机操作员，收入不固定。妻子从事美甲工作，三个孩子仍在求学。为了有一份稳定的收入，他今年下半年转行，成为Go-Ahead巴士车长。
+
+林文河接受《联合早报》访问时说，他看到Go-Ahead的招聘广告后前去应征，顺利在7月中旬加入公司。持有5级驾照的他经过近两个月的培训，于9月9日正式上路载客。他将分五年领取总额2万元的签约金。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1803fde9ca1162ab1cd8e413d144abcf36ccc5ebc1772aabfa12fd68b2eef5bf?w=1200&ssl=1&quality=75"></div><p align="center"><em>对于有意入行成为巴士车长者的人，林文河建议不妨趁年轻尝试，随着工作经验和年资增加，收入也会逐步提高。（白艳琳摄）</em></p>
+
+他目前负责驾驶往返榜鹅和实龙岗一带的82号巴士。上岗三个多月，林文河除了逐渐熟悉巴士路线，也摸索出如何更好地照顾不同乘客的需要。遇到坐轮椅的乘客，他会主动询问对方在哪一站下车，以便提前考虑如何停靠巴士和放下斜板，让乘客安全下车。
+
+等候交通灯转绿时，他也会留意车内的情况，确保乘客坐好或扶稳。若有年长乘客在巴士还未停稳时起身，他会出声提醒，以免他们跌倒。
+
+林文河说，不少乘客下车时都会向他道谢，这些看似平常的举动，也让他感受到这份工作的意义。他鼓励有意入行者趁年轻尝试，因为随着经验和年资的积累，收入也会逐步提高。
+
+他说：“越年轻入行越好。当车长最重要的是细心和耐心，凡事以乘客为主。”
+
+標籤：巴士车长、巴士、SMRT、新捷运、易塔通、前进新加坡
+
+
+---
 ### 理工院明年新增或更新课程 助学生掌握未来职场所需技能
 
 *2026-12-27 17:31｜胡洁梅*
@@ -88,7 +172,7 @@
 
 不过，如果将警方从接获通报到开枪后的处置连起来看，会发现贯穿整个过程的，其实是同一个问题：如何在制止危险的同时，避免让更多无辜者陷入险境？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185&q=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185?w=1200&ssl=1&quality=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/904327b71181f470ab6a9669399020175ef3c9fdefe12c96ab1ae4a87b73b673?w=1200&ssl=1&quality=75"></div><p align="center"><em>驾巴士在快速公路上连撞20多辆车 警朝有精神病史司机开枪</em></p>
 
@@ -380,47 +464,57 @@
 
 
 ---
-### 偷拍性爱视频恐吓已婚妇 男子监22周
+### 台铁自强号车厢脱轨擦撞月台 一乘客受伤
 
-*2026-12-27 14:23｜李耀文*
+*2026-12-27 17:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/4f5aff79333d046ea4f39537dbc3d5f560a789bde6c2d957e96d739fe47de9f7?w=1200&ssl=1&quality=75"></div><p align="center"><em>被告偷拍性爱视频恐吓已婚妇。 （示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/24c84a922777edfdf7e92ad18a5a2f6e0b78b946727e19f4c08368ce07797d06?w=1200&ssl=1&quality=75"></div>
 
-男子约已婚妇到酒店开房并偷拍性爱视频，对方中途借故离开后，他以截图恐吓逼迫再发生关系，还勒索钱财，被判坐牢22周。
+台铁132次新自强号列车12月26日下午行经台南柳营站进站时，发生脱轨事故，第8、9车厢出现明显偏移及车体受损。 （香港中通社）
 
-缅甸籍被告索敏图（24岁，Saw Min Htoo）面对一项偷拍及两项恐吓散播偷拍录像的控状，他承认其中两项，余项待法官下判时一并考虑。
+台湾铁路一列“新自强号”列车星期六（12月26日）在台南进站时，车厢脱轨并擦撞月台，造成一名女乘客受伤送院。
 
-受害者是一名31岁的菲律宾籍妇女。为保护受害者，法官令媒体不得报道任何会泄露其身份的资料。
+综合台湾《自由时报》《联合报》等报道，台铁132次EMU3000型新自强号列车星期六下午3时许，北上途经台南柳营站内西正线时，第九节车厢全车出轨并擦撞月台，车内显示器被震落，马桶也被撞成碎片。
 
-案情显示，被告经TikTok结识受害者，互传短信后，同意于今年9月11日在被告下榻的廉价酒店见面并发生关系。当天傍晚5时30分，被告趁受害者在酒店浴室冲凉时，将手机藏在隐蔽处并开启录影，打算拍下两人性爱视频供日后观看。
+一名65岁的女乘客因撞击致腰部及左下肋骨疼痛，清醒送往医院治疗。
 
-不料，两人胡搞约10分钟至15分钟后，受害者称当晚须出国，匆匆离去。被告疑心对方不喜欢自己，隔天传了一段性爱视频截图给对方，扬言若遭封锁便将视频放上网。
+据悉，列车第九节车厢四个轮轴全数脱轨，第8、9车明显偏移，车体受损。多名乘客在社交平台Threads上回忆，事故发生前曾闻到烧焦味，也有人目睹车外道碴飞溅。现场视频显示，车厢剧烈晃动，乘客不断高声呼喊。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21e89b06a64c2984325895885c02309c5cb1fd2c8a768ee1eeb48c394aae16d1?w=1200&ssl=1&quality=75"></div><p align="center"><em>六天内泳池厕所偷拍38男洗澡 六旬叔监17周</em></p>
+台湾运输安全调查委员会初步检视指出，事故车第9车全车出轨，转向架有明显扭曲及变形，且自林凤营站至柳营站间，沿线轨道石碴及道版均发现疑似异物拖行所留下的痕迹，后续还需厘清痕迹来源及与本次出轨事故的关联性。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8ce82c6ce03c87b5c7a3f6b7aeb084b4629cd1323d647fde638118a55417ea1?w=1200&ssl=1&quality=75"></div><p align="center"><em>不甘外遇对象分手 男子散播性爱视频报复监20周</em></p>
+標籤：台铁、出轨
 
-受害者哀求被告放她一马，称自己有丈夫和孩子，希望被告不要上传视频。
 
-被告随后要求与受害者再次见面发生性关系，但受害者不肯，被告因此于同月13日向她索讨150元。他继而发出一小段视频及受害者一名友人TikTok账号的截图给对方。
+---
+### 中国大陆再赴台湾以东海域执法　陆委会指大陆船只半年来“有换班没离开”
 
-受害者恐视频被传给友人，最终转账30元。
+*2026-12-27 17:40｜联合早报*
 
-被告发现妇女付款后不再回复，竟在当天五小时内发出51则短信、拨打19通电话骚扰。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开第二次交通专项执法行动。图为位于台北的101大楼。 （路透社档案照片）</em></p>
 
-他更在短信中恐吓，若对方不接电话，便会把视频发给她的家人和友人。
+（北京／台北综合讯）中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开 第二次交通专项执法行动 。台湾陆委会指，大陆船半年来在台湾东部海域“有换班，没离开”。
 
-今年9月23日，被告又恐吓受害者，说他会把视频发到一个群组里。他知悉对方来自菲律宾，10月1日又威胁会把视频上传至社交媒体及一个菲律宾群组。
+据新华社报道，为全面履行中国海上行政执法管辖权、保障船舶航行安全，中国大陆交通运输部星期三至六（12月23日至26日）组织福建海事局、上海海事局和东海救助局，在台湾以东海域执行第二次海上交通专项执法，并进行海上人命安全救助演练。
 
-警方在接获受害者报案后，于今年10月8日逮捕被告。
+报道指出，这是针对日菲早前单方面宣布启动台湾以东所谓 海域划界谈判 、严重侵犯中国领土主权和海洋权益所采取的必要行动。
 
-被告自行求情时称自己是初犯，也是家中唯一经济支柱，须工作赚钱奉养年迈父母，恳请法官轻判。
+这次执法行动出动百米级大型海事巡逻船“海巡06”“海巡01”以及专业救助船“东海救113”。海事人员对重要锚地、海上施工作业区和商渔船碰撞高风险警示区进行巡查，并提醒船舶遵守航行规则。
 
-控方陈词时指出，被告多次恐吓受害者，企图逼迫对方见面发生性关系，还向她索款，令受害者承受精神折磨。
+报道称，执法行动总航程为1075海里（约1990公里），点验过往船舶205艘次，维护了船舶航行安全，并进一步检验了海上应急救援能力。
 
-控方续指，被告属预谋干案，偷拍行径也严重侵犯隐私，因此促请法官判处他坐牢22周至27周。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1f41b4936c5e9f313470133530cda52def490158369e11f9d07570008225392?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国特稿：灰色暗流涌动 看得见与看不见的围台</em></p>
 
-標籤：民生民声、偷拍、性爱视频、恐吓、法庭新闻
+今年6月，中国大陆交通运输部同样以反制日菲海域划界谈判为由，在台湾东部海域展开 首次交通专项执法行动 。
+
+台湾外交部星期天（27日）发新闻稿谴责北京公然违反国际公约，在台湾已经和平管辖并有效执法超过70年的海域骚扰船只航行自由，破坏区域安全及稳定。外交部呼吁北京理性自制，立即停止灰色地带侵扰行径。
+
+台湾陆委会副主委梁文杰星期四（24日）在例行记者会上则说：“上个礼拜才 双城论坛 结束，（台北市长蒋万安）还呼吁不要双方对峙，现在马上又来了，我们对此表示遗憾。”台北上海双城论坛刚于12月16日在台北举行。
+
+被问及大陆船只是否自今年6月就未离开台湾东部海域，梁文杰回应：“有换班，没有离开。”
+
+日本与菲律宾今年5月底宣布拟启动专属经济区和大陆架海域划界谈判后，大陆在台湾以东的海警、军事和科研活动随之增多。台湾方面则强调，台湾在东部专属经济海域拥有主权权利和管辖权，大陆对台湾各海域绝无管辖权。
+
+標籤：两岸关系、中日关系、中菲关系、台海局势、台湾陆委会
 
 
 ---
@@ -540,7 +634,7 @@
 
 *2026-12-27 14:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a0855d9cd4a6cf1015e1465b30514360d2b1334e8503e435c6b74f32e3c57ad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国媒体引述消息报道，黑客借助人工智能（AI）工具，对中国50多家第三方支付机构相关的结算账户发起攻击。图为黑客入侵示意图。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a0855d9cd4a6cf1015e1465b30514360d2b1334e8503e435c6b74f32e3c57ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国媒体引述消息报道，黑客借助人工智能（AI）工具，对中国50多家第三方支付机构相关的结算账户发起攻击。图为黑客入侵示意图。 （路透社）</em></p>
 
 中国媒体引述消息报道，黑客借助人工智能（AI）工具，对中国50多家第三方支付机构相关的结算账户发起攻击，其中一家企业被盗划数百万元人民币（100万元人民币约为19.3万新元）。
 
@@ -552,7 +646,7 @@
 
 报道称，在接到中国人民银行的网络安全风险提示后，中国各家银行敦促企业客户为网上转账增加审核程序。金蝶和用友星期五（25日）向客户发出紧急风险提示，其中金蝶建议企业在增加验证措施前，暂停银企直联支付结算服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0731497af070a1b76a8172b312ad216ad123d2691cc21d9de619d556d88d8faa&q=75"></div><p align="center"><em>专家：AI加快网安攻防 全球恐掀“漏洞海啸”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0731497af070a1b76a8172b312ad216ad123d2691cc21d9de619d556d88d8faa?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：AI加快网安攻防 全球恐掀“漏洞海啸”</em></p>
 
 全球金融系统遭遇最新一波AI辅助攻击已波及欧洲、美国、日本、韩国、澳大利亚、拉丁美洲和香港等地的机构。
 
@@ -574,7 +668,7 @@
 
 台湾国安局称，由于Geodnet相关设备可搜集精准定位资讯，并支援北斗卫星导航系统，引发台湾国安及资安疑虑。台湾国安局依《国家情报工作法》建立专案机制，将相关设备的国安风险评估结果及站点位置提供各业管机关，依法进行查缉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6642df79ab74cad41471a5b6f0dce248365ab62eed953233d95b7bf48649462b&q=75"></div><p align="center"><em>中国将对北斗卫星导航系统实施在轨升级</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6642df79ab74cad41471a5b6f0dce248365ab62eed953233d95b7bf48649462b?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国将对北斗卫星导航系统实施在轨升级</em></p>
 
 台湾国安局称，台湾国家通讯传播委员会（NCC）已协同警政署，依据国安局提供的47处卫星定位基准站确切位置，逐一进行现地勘查，并依《电信管理法》查处，截至星期五（12月25日）为止，47处卫星定位天线均已移除。
 
@@ -600,9 +694,9 @@
 
 各方也提到，将进一步完善保险资金、年金基金等入市政策，全面落实长周期考核，积极发展壮大中长期投资力量。督促引导国有上市公司在市值管理、分红回购等方面发挥好带头示范作用，不断提高自身发展质量和投资价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2668f25de2cff6ae69ee7f305057e874638eac73ee03ec967452f013e1071782&q=75"></div><p align="center"><em>浙江宣传：完善稳市机制并非为投资者收益兜底</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2668f25de2cff6ae69ee7f305057e874638eac73ee03ec967452f013e1071782?w=1200&ssl=1&quality=75"></div><p align="center"><em>浙江宣传：完善稳市机制并非为投资者收益兜底</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
 中国本月召开的中央经济工作会议提出，完善资本市场稳市机制，促进资本市场平稳健康发展。
 
@@ -612,57 +706,61 @@
 
 
 ---
-### 流失海外80年 中国最早帛书三卷全部回归
+### 以色列反政府示威演变成骚乱 100人被捕31警受伤
 
-*2026-12-27 13:05｜联合早报*
+*2026-12-27 18:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff0f803f01e5087d1a2332b571938d8966db5bf617005487b156324095f6034f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家文物局星期六（12月26日）在北京召开新闻发布会，宣布流失美国80年的子弹库战国帛书第一卷已回归中国。图为子弹库战国帛书第一卷《四时令》。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
 
-（北京综合讯）中国现存最早的帛书子弹库帛书，在流失海外80年后终于全部回归中国。继第二卷和第三卷去年回归后，第一卷也在今年11月从美国运抵中国。
+以色列特拉维夫连续第三个星期六举行反对艾森科特政府的抗议活动，并再次演变成骚乱，造成数十名警员受伤，100人被警方逮捕。
 
-据新华社报道，中国国家文物局星期六（12月26日）在北京召开例行新闻发布会，宣布子弹库战国帛书第一卷回归中国。加上去年5月回归中国的子弹库帛书第二卷和第三卷，至此，子弹库帛书三卷全部回归。
+法新社报道，以色列警方星期天（12月27日）说，星期六（26日）的抗议活动导致31名警员受伤，一匹警马遭利器刺伤，还有一辆警车被纵火焚烧。
 
-子弹库战国帛书1942年出土于湖南长沙子弹库楚墓，分为《四时令》《五行令》《攻守占》三卷，是目前出土的唯一战国帛书，也是迄今发现的中国最早帛书和首部具有典籍意义的古书，对于中国古文字、古文献及学术史、思想史研究具有不可替代的价值。
+这是自艾森科特政府于12月10日就职以来，前总理内坦亚胡连续第三个周末号召的抗议活动。
 
-子弹库帛书1946年流入美国，1966年第一卷由美国医生赛克勒收藏。
+当天，贯穿特拉维夫市中心的主要干道阿亚隆高速公路（Ayalon highway）一度受阻长达七小时；骚乱也蔓延至附近的住宅区，有人在公寓楼附近纵火并燃放烟花。
 
-子弹库帛书（第一卷）存有墨书文字900多个，四边及四角绘有图画，图文相映，构成了一件独具特色的古代文献。它为了解先秦时期的文化传统、宗教信仰、哲学思想和科技观念，研究古文字学、文献学等提供了实物依据。
+当局部署近2000名警员，动用高压水炮和震爆弹驱散骚乱者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a0f595fcfee9fa69caf6512134e5a3b3b739bca2114650b4c3d4629599da2e0&q=75"></div><p align="center"><em>【图集】中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
 
-中国国家文物局11月9日接收美国亚瑟·M·赛克勒基金会赠予的子弹库帛书第一卷。赛克勒基金会以此纪念已故的赛克勒医生，实现他生前希望这件中国古代文书回归故土的心愿。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
 
-子弹库帛书11月11日安全运抵北京，目前已运至湖南省博物馆开展保护研究。
+以色列红色大卫盾急救组织（Magen David Adom）说，他们将74人送往医院，其中包括23名警员；另有49人在现场接受治疗，其中包括14名警员。
 
-央视新闻引述清华大学出土文献研究与保护中心教授李守奎说，子弹库帛书是中华民族的瑰宝，它的回归是中国国运的象征。“当国家衰弱，出土了好东西也可能会流失出去。今天国家兴盛了，它回来了。”
+与前几个星期六一样，内坦亚胡通过直播向现场群众发表讲话。他在谴责暴力的同时，也发表激烈言论，抨击现政府是一个“由支持恐怖主义、企图终结犹太国家的人所控制的政府”。
 
-標籤：文物、中国、中美关系
+针对这些抗议活动，总理艾森科特在每周内阁会议开始时说：“一方面，我们看到一场充分体现民主精神的示威，民众勇敢表达自己的观点。与此同时，我们也看到骚乱、针对阿拉伯裔民众的袭击、与警方的冲突，以及大量人员受伤。”
+
+艾森科特呼吁“各政治派别的领袖”采取负责任的态度，并强调：“我们必须对诉诸暴力、伤害他人以及进行危险煽动的人采取坚定行动。”
+
+標籤：以色列、抗议活动、内坦亚胡、艾森科特
 
 
 ---
-### 翔安机场投运前演练厦门—台北航班流程
+### 尼泊尔直升机坠毁 机上四人全罹难
 
-*2026-12-27 12:34｜联合早报*
+*2026-12-27 18:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdab87dd953a5069832a61fc2352d0e6bf19eb457d1cf82d84f9359bb68c026b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国福建厦门翔安国际机场星期六（12月26日）完成投运前第四次综合演练，首次在演练中加入厦门—台北模拟航班。 （厦门翔安机场微信公众号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33c992b1aa663482fc0146104c24393dccc5558d912c05c3a4f85f4ffc06e647?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名士兵星期天（12月27日）在直升机坠毁现场扑灭残骸火势。 （路透社）</em></p>
 
-中国福建厦门翔安国际机场完成投运前第四次综合演练，首次在演练中加入厦门—台北模拟航班，测试台湾旅客出入境通关流程。
+尼泊尔一架直升机在东部坠毁，包括飞行员在内的机上四人全部遇难。
 
-翔安机场在官方微信公众号发布，星期六（12月26日）上午组织开展投运前第四次综合演练，共模拟航班78架次、进出港旅客1万人次、托运行李6800件次。
+法新社报道，尼泊尔警方说，这起事故发生在星期天（12月27日），当时这架由私营的西姆里克航空（Simrik Air）运营的直升机，正从首都加德满都飞往多拉卡区（Dolakha）一座水力发电站，途中不幸坠毁。
 
-据介绍，此次演练增加了厦门—台北模拟航班，检验台湾旅客出入境通关流程，涵盖了值机、海关、边检、安检、行李提取等环节。
+警方发言人在坠机现场告诉媒体：“我们在塔马科西河河岸发现全部四具遗体。”
 
-演练重点内容也包括飞行区作业保障，新增飞行区运行异常响应与处置科目，重点检验航空器地面运行、机坪作业保障、突发情况处置以及各驻场单位之间的协同联动能力。
+西姆里克航空董事经理乔希（Muralidhar Joshi）透露，直升机当时载有三名水电工程师以及一些建筑材料。
 
-作为综合交通枢纽，翔安机场同步开展综合交通保障演练。现场设置大巴车120辆、小客车90辆，并组织约500辆私家车参与通行测试；同时设计约600名旅客通过地铁抵达，并经地面交通中心完成换乘，重点检验多种交通方式接驳、车辆疏导、旅客分流引导保障能力。
+近年来，尼泊尔航空业蓬勃发展，不仅负责将物资与人员运往偏远地区，也载送外国徒步客与登山者。然而，由于培训与维修不足，加上尼泊尔多山的险峻地形，当地航空业长期饱受安全问题困扰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43b922534a5f1c2df4e7b660eff1c9362040b974bcffece900dbadeb23a6aaa0&q=75"></div><p align="center"><em>下午察：厦门翔安机场能成为两岸交流门户吗？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b12476898b102eb6ce8fbc6b77ad9c95e6412480af8256768f1a2dcae6ebdc2b?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国佛州小飞机坠毁致九死 事发地邻近特朗普庄园</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75574412bc45359d88d2ef6dace1a6bb19f299f7476e8fe31c3c55c1a95edc63&q=75"></div><p align="center"><em>台国安会秘书长：金厦不可能共用翔安机场</em></p>
+尼泊尔的航空安全记录一向欠佳。尼泊尔拥有全球部分最偏远且最棘手的飞机跑道，跑道两侧雪峰耸立，进场降落极具挑战性，即使对经验丰富的飞行员也是如此。
 
-翔安机场计划于明年1月21日零时起投入运营。届时，通航43年的厦门高崎机场将同步关闭。翔安机场位于厦门东南部的大嶝岛，与台湾外岛金门隔海相望，最近处相距仅约3公里。
+就在上个月，珠穆朗玛峰地区也曾发生两架直升机在试图降落时相撞坠毁的事故，造成一名印度游客丧命。
 
-標籤：厦门、台北、机场、两岸
+標籤：尼泊尔、直升机、空难
 
 
 ---
@@ -952,45 +1050,49 @@
 
 
 ---
-### 朝媒重播金正日纪录片 删统一表述
+### Coinbase遭黑客攻击 估计超过8000万美元资产被盗取
 
-*2026-12-27 13:42｜联合早报*
+*2026-12-27 18:34｜萧维旸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82b776b88e58625e318256018abc0a41875420130e70872f0ae3015f271fac2c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06ba31aadbc71227cc484794b5908f9df9d07a4743a5f29a06e01e953160ca51?w=1200&ssl=1&quality=75"></div><p align="center"><em>Coinbase的一个客户账号在星期五证实，公司遭黑客攻击，估计约有价值8000万美元的USDC稳定币被盗取；加密货币新闻网站The Block则在向分析师核实后报道，上述事件发生期间，共有8140万美元的USDC，以及价值500万美元的Coinbase cbBTC加密货币被盗取。 （路透社）</em></p>
 
-12月17日，平壤民众走过降半旗致哀的国旗，悼念朝鲜已故领导人金正日逝世15周年。 （法新社）
+美国 加密货币 交易平台Coinbase遭黑客攻击，估计有超8000万美元（约1亿零390万新元）的资产被盗取。
 
-朝鲜中央电视台近日重播金正日纪录片，删去旁白中“祖国统一”表述，并清理涉韩与半岛画面。
+Coinbase的一个客户账号在星期五（12月25日）证实，公司遭黑客攻击，估计约有价值8000万美元的USDC稳定币被盗取；加密货币新闻网站The Block则在向分析师核实后报道，上述事件发生期间，共有8140万美元的USDC，以及价值500万美元的Coinbase cbBTC加密货币被盗取。
 
-韩联社星期天（12月27日）报道，朝鲜中央电视台本月24日重播2012年制作的相关纪录片，纪念金正日获推举为人民军最高司令35周年。新版解说词剔除了“祖国统一”，仅在金日成生前录音中保留该词。
+Coinbase首席安全官朗尔霍弗（Jeff Lunglhofer）事后在社交媒体上发文直言，在25日清晨发现有黑客利用Coinbase存款处理系统的一处漏洞，盗取了少量公司资金。
 
-画面与文字同步收紧。原版中导弹、雷达与舰艇叠加地图、红标地球仪及未标示军事分界线的朝鲜半岛镜头均告删除。1993年3月《劳动新闻》版面上的“南朝鲜”和“韩朝”字样也已打码。
+朗尔霍弗强调，客户资金未受任何影响。公司正追查涉事人员的责任，并设法追回相关资金。
 
-分析认为，此举延续了金正恩2023年底定调“交战两国”后的去统一化路线。朝鲜此前已在宪法与党章党规中删去相关表述。本月17日，金正日逝世15周年中央追悼大会上，金正恩致辞同样未提统一。
+《联合早报》针对此事询问Coinbase，但直至截稿，公司未给予任何回应。
 
-標籤：韩朝关系、金正日、纪录片
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d36019b0aa0fda7c9b88f416ab623fe8f4fd57a20e54687bd87bda164f7b8d71?w=1200&ssl=1&quality=75"></div><p align="center"><em>币安遭网袭涉及逾60亿美元资产 美国FBI传介入调查</em></p>
+
+2012年创立的Coinbase，从事加密货币交易、加密资产托管、稳定币支付等业务。在今年第三季，Coinbase的月交易用户约740万人。截至9月30日，Coinbase为客户持有或管理的加密资产等，总值3770亿美元。
+
+近期有多家金融科技公司面临黑客攻击。加密货币交易所 币安（Binance）在10月遭黑客入侵 ，约有64亿美元加密资产被盗；加密货币交易所Bitget在9月遭黑客攻击，部分热钱包出现未经授权转账，涉及金额约3亿5160万美元。
+
+標籤：加密货币、黑客、黑客入侵、网络安全
 
 
 ---
-### 雷诺因起火风险 促逾千辆阿尔卑A390停驶
+### 分析：明年受管制电价料先涨后跌 中东局势改善为前提
 
-*2026-12-27 12:14｜联合早报*
+*2026-12-27 17:44｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fcbd92b0eb1b24eeb637e92bbb942899d33dd8ec7f1537ff121047ef8c261c7c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2599044cd1fab84cfd9a1ac563fa412b57a320d8776b93484189fa0dd82c074e?w=1200&ssl=1&quality=75"></div>
 
-雷诺日前因电机起火风险，要求1152辆阿尔卑（图）A390电动车停驶。 （法新社档案照片）
+随着中东局势改善，分析师预计油价在2027年将进一步回落，新加坡受管制电价也有望在第一季之后回跌，但全年多数时间仍可高于中东冲突前的每千瓦时（不含消费税）新元26.71分。 （吴先邦摄）
 
-法国雷诺集团（Renault）因起火风险，要求1152辆阿尔卑（Alpine）A390电动车暂停行驶。
+尽管布伦特原油期货价格从2026年10月间的高峰回跌至每桶90美元（约117新元）左右，新加坡受管制电价（electricity tariff）在2027年第一季仍可能进一步上升。
 
-据法国商业调频电视台星期六（12月26日）报道，受影响车主已于24日和25日收到停驶通知。涉事车辆后部驱动电机逆变器存在缺陷，可能诱发电热。
+油价在2026年迄今上涨至少40%。布伦特油价在圣诞节前夕下跌0.7%，至每桶90.02美元，因美国总统特朗普表明眼下不会对伊朗采取军事行动，缓解了市场对中东石油供应中断的担忧。
 
-由于无法排除起火风险，雷诺要求车主立即停止用车，并正寻求解决方案。
+随着中东局势改善，分析师预计油价在2027年将进一步回落，新加坡受管制电价也有望在第一季之后回跌，但全年多数时间仍可能高于中东冲突前的每千瓦时（不含消费税）新元26.71分。
 
-阿尔卑是雷诺旗下高端品牌，A390为四轮驱动纯电车型。法媒称，阿尔卑2025年销量约1万1000辆，2026年前11个月已达1万5000辆。
-
-销量走高之际突发停驶，短期内恐添口碑与服务压力，后续维修或召回细则仍待公布。
-
-標籤：雷诺、起火、召回
+標籤：布伦特原油、油价、电价、中东局势、地缘政治、液化天然气
 
 
 ---
@@ -1050,7 +1152,7 @@ IHG东南亚及韩国董事经理巴拉（Vivek Bhalla）近日接受《联合�
 
 8M房地产以逾5亿元收购丹戎巴葛43间保留店屋，创下本地这类房地产历来最大宗交易纪录。资方单区持有店屋增至95间，对租金的定价及商家组合的规划必有极高影响力。若因此推高商业门槛，老街修复了外观，还能否留住人情与烟火气？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d664ac7a7b127025ccef6f9599cbc2f569782e5bffd4e7b7322629df67e014de?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd664ac7a7b127025ccef6f9599cbc2f569782e5bffd4e7b7322629df67e014de%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 丹戎巴葛路一带夜间亮起灯光的保留店屋，底层设有餐饮及零售商铺；当地近年屡现大宗成交与资本整并，引发对租金与街区生态的关注。 （吴先邦摄）
 
@@ -1068,7 +1170,7 @@ IHG东南亚及韩国董事经理巴拉（Vivek Bhalla）近日接受《联合�
 
 *2026-12-27 05:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad5c9ea31ad59640176057d2f1e1d26a55f7284c66b1b23e7c698735b0033a51?w=1200&ssl=1&quality=75"></div><p align="center"><em>每到12月，我们通常会做几件熟悉的事：检视投资组合、盘点一年来的盈亏，并为来年设定目标。多存点钱、少花点钱，又或是想早点退休。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad5c9ea31ad59640176057d2f1e1d26a55f7284c66b1b23e7c698735b0033a51%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>每到12月，我们通常会做几件熟悉的事：检视投资组合、盘点一年来的盈亏，并为来年设定目标。多存点钱、少花点钱，又或是想早点退休。 （吴先邦摄）</em></p>
 
 我不知道过去12个月，你过得怎样。有些人可能失去了挚爱，或因照顾亲人而身心俱疲；有些人可能失去工作、被诊断患上令人闻之色变的疾病，或被工作和经济重担压得喘不过气。
 
@@ -1078,9 +1180,9 @@ IHG东南亚及韩国董事经理巴拉（Vivek Bhalla）近日接受《联合�
 
 每到12月，我们通常会做几件熟悉的事：检视投资组合、盘点一年来的盈亏，并为来年设定目标。多存点钱、少花点钱，又或是想早点退休。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/243423f95fe6d4ee99f063bcd0b40875cc9845a25da740d80518e2e378a85341?w=1200&ssl=1&quality=75"></div><p align="center"><em>ETF投资集中度上升 分析：投资者或高估分散效果</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F243423f95fe6d4ee99f063bcd0b40875cc9845a25da740d80518e2e378a85341&q=75"></div><p align="center"><em>ETF投资集中度上升 分析：投资者或高估分散效果</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/047d0d0b8724e5a1396fd1fdbff96d5d08a7da017155e3a4c4291a137afcdaf7?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡投资者面对期望与行动落差</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F047d0d0b8724e5a1396fd1fdbff96d5d08a7da017155e3a4c4291a137afcdaf7&q=75"></div><p align="center"><em>新加坡投资者面对期望与行动落差</em></p>
 
 检讨本身并没有错。但经历了艰难的一年后，这么做可能让人感到沉重，甚至像是在惩罚自己。因为我们往往从哪里做得不好，或还有什么尚未实现开始检讨。
 
@@ -1132,7 +1234,7 @@ IHG东南亚及韩国董事经理巴拉（Vivek Bhalla）近日接受《联合�
 
 *2026-12-27 05:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bb83ca4919be48954a47f792617b203deb86e27e0cd18ab597acdb1be90dfc9?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI时代带来的变化更快，也更复杂。代理能自主决策和行动，黑客也能调动多个代理。企业必须防护的攻击面，已从设备和账户扩展至AI代理。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bb83ca4919be48954a47f792617b203deb86e27e0cd18ab597acdb1be90dfc9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>AI时代带来的变化更快，也更复杂。代理能自主决策和行动，黑客也能调动多个代理。企业必须防护的攻击面，已从设备和账户扩展至AI代理。 （路透社）</em></p>
 
 近期，全球多地企业接连遭受 网络攻击 并导致数据泄露，新加坡也有企业受影响。过去， 网络安全 常被视为必要但不显眼的防御环节。如今，它已成为企业运营中的重要议题。短短一代人的时间，网络安全先后经历互联网、云端时代和 人工智能 （AI）三个发展周期，每个周期中，必须进行安全防护的范围都在逐步扩大。
 
@@ -1144,9 +1246,9 @@ AI时代带来的变化更快，也更复杂。代理能自主决策和行动，
 
 一家美国网络安全公司指出，AI模型成本大幅下降，导致这一变化急剧加速。目前，多达九成的攻击已实现完全自动化。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/448294ce5af77e1972d62e246286059dd6dcedf616fa04e501fc233fad88a630?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲银行假期期间 高度警惕网络攻击</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F448294ce5af77e1972d62e246286059dd6dcedf616fa04e501fc233fad88a630&q=75"></div><p align="center"><em>亚洲银行假期期间 高度警惕网络攻击</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0c3b079dc7aee4fc4d50a01b68d09b7aee81b1eb552bbb7746ce1e81778e060?w=1200&ssl=1&quality=75"></div><p align="center"><em>【早知】本地网袭频发是AI惹祸？网络威胁警戒提高公众该如何应对？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0c3b079dc7aee4fc4d50a01b68d09b7aee81b1eb552bbb7746ce1e81778e060&q=75"></div><p align="center"><em>【早知】本地网袭频发是AI惹祸？网络威胁警戒提高公众该如何应对？</em></p>
 
 仅依靠人工防御，难以应对以机器速度发动的攻击。这种差距正推动行业持续创新：防守方必须更早发现风险，先发制人，并及时采取应对措施。
 
@@ -1186,7 +1288,7 @@ AI既可用于网络防御，也可能被用于攻击，但这并不意味着网
 
 随着Shopee、Grab和TikTok等平台加快布局，亚细安科技平台的消费信贷业务正从辅助电商交易的支付工具，转变为独立的盈利引擎。数据显示，这类贷款总额已逼近200亿美元（约260亿新元）。本期《悉看大势》探讨这个商业模式转变背后的驱动力。科技巨头进军传统金融领域，将如何重塑区域信贷市场，又为消费者带来哪些机遇和风险？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83f80beed00af37df12a668dc62c1f7c5063f49e5664ef790281b40cf9307884?w=1200&ssl=1&quality=75"></div><p align="center"><em>（插图／陈锐勤）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83f80beed00af37df12a668dc62c1f7c5063f49e5664ef790281b40cf9307884%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（插图／陈锐勤）</em></p>
 
 你是否留意到，一些原本用来购物、叫车或订餐的手机应用，如今也成了可借钱的渠道？
 
@@ -1202,7 +1304,7 @@ AI既可用于网络防御，也可能被用于攻击，但这并不意味着网
 
 *2026-12-26 17:14｜胡渊文*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea27f55f0d74cf4dd29be40c7615166dd8bea928f13cf3c89b07d7e22f015a16?w=1200&ssl=1&quality=75"></div><p align="center"><em>Kiddy Palace在12月关闭在裕廊坊长达32年的分店。 （海峡时报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fea27f55f0d74cf4dd29be40c7615166dd8bea928f13cf3c89b07d7e22f015a16%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Kiddy Palace在12月关闭在裕廊坊长达32年的分店。 （海峡时报）</em></p>
 
 本地儿童及婴幼儿用品零售商Kiddy Palace即将再关闭一家分店，这次是位于实龙岗Nex购物中心的门店。这是Kiddy Palace今年宣布关闭的第五家分店。
 
@@ -1214,9 +1316,9 @@ Kiddy Palace星期六（12月26日）通过 官方脸书宣布 ，Nex分店从12
 
 Kiddy Palace今年已陆续关闭多家分店，包括8月关闭淡滨尼世纪广场（Century Square）和盛港勘宝坊（Compass One）分店，9月关闭蔡厝港第一乐广场（Lot One Shoppers’ Mall）分店，以及12月关闭在裕廊坊（Jurong Point）长达32年的分店。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eadef2f15114e8ed23046d8317425e69e1960e0566e01076513c08c750bdef84?w=1200&ssl=1&quality=75"></div><p align="center"><em>知名品牌纷瘦身 本地零售店首三季反净增2588家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feadef2f15114e8ed23046d8317425e69e1960e0566e01076513c08c750bdef84&q=75"></div><p align="center"><em>知名品牌纷瘦身 本地零售店首三季反净增2588家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f05402411362db167f1378094abdf2f7fcc104b864befbeee1e5b4ef2b952ed1?w=1200&ssl=1&quality=75"></div><p align="center"><em>H&M明年1月关闭Nex门店 在本地门店数量六年减半</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff05402411362db167f1378094abdf2f7fcc104b864befbeee1e5b4ef2b952ed1&q=75"></div><p align="center"><em>H&M明年1月关闭Nex门店 在本地门店数量六年减半</em></p>
 
 Kiddy Palace成立于1992年，首家分店设在义顺Northpoint购物中心，主要销售儿童服饰、玩具、婴幼儿及孕妇用品等。
 
@@ -1242,7 +1344,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 *2026-12-26 10:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e75e62d5fb6e98d313079a99a7dbae94d31d37c8cf78dd902a8014bade80fdd?w=1200&ssl=1&quality=75"></div><p align="center"><em>截至今年9月底，海底捞在海外共有132家门店，比一年前增加六家。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e75e62d5fb6e98d313079a99a7dbae94d31d37c8cf78dd902a8014bade80fdd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>截至今年9月底，海底捞在海外共有132家门店，比一年前增加六家。 （档案照片）</em></p>
 
 中国最大火锅连锁品牌 海底捞 今年斥资近1亿元人民币（约1887万新元），向近万名资深员工颁发纪念金币和金条，以表彰他们多年来对公司的贡献。
 
@@ -1254,9 +1356,9 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 除了海底捞，越来越多中国企业也以黄金作为激励和留住员工的手段。扫地机器人制造商追觅科技在今年农历新年前向员工赠送1克重的定制金钞，游戏开发商沐瞳科技则在今年10月向员工发放5克重的黄金手链。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/102b0b271a367057be652aeb324eee5196bc1954856d72d29cf95ca110710530?w=1200&ssl=1&quality=75"></div><p align="center"><em>海底捞创办人家族减持逾4%股份 股价跌至四年半低点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F102b0b271a367057be652aeb324eee5196bc1954856d72d29cf95ca110710530&q=75"></div><p align="center"><em>海底捞创办人家族减持逾4%股份 股价跌至四年半低点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/029d71c8f05f5ee47711b9062681efdc0fd310780b92c65d65e2b7a9649b26b6?w=1200&ssl=1&quality=75"></div><p align="center"><em>海底捞联合创办人施永宏家族以8500万元买入优质洋房</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F029d71c8f05f5ee47711b9062681efdc0fd310780b92c65d65e2b7a9649b26b6&q=75"></div><p align="center"><em>海底捞联合创办人施永宏家族以8500万元买入优质洋房</em></p>
 
 中国智库中国企业研究所高级研究员唐大杰接受《南华早报》采访时说，从企业角度来看，金币的象征意义大于它的金钱价值，不仅可作为员工的纪念品，也有助于增强员工的归属感和忠诚度，加深员工与企业之间的联系。
 
@@ -1270,77 +1372,69 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 
 ---
-### 金价连续三周走低 分析师看好明年下半年重拾涨势
+### 泰国今年入境旅客料跌4% 远低于原定目标
 
-*2026-12-26 09:03｜胡渊文*
+*2026-12-27 17:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d09f2672ee7f1ba5b0b35ff18e83a49677fb8233442204a0d31223d6ad6404e?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际金价自今年1月底创下每安士5594.82美元的历史新高以来，已下跌35%。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c277919e806c3441271b59179c893ce840b3d6809fa356618ab17ab3ffed4978?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为12月26日晚间，从曼谷湄南河对岸一条游人如织的小巷，远眺亮灯的郑王庙（Wat Arun）。 （彭博社）</em></p>
 
-美国通货膨胀压力挥之不去，市场对 美国联邦储备局 明年进一步加息的预期升温，国际 金价 连续第三周走低。分析师普遍认为，金价明年上半年仍将承压，待美联储货币政策转向后，下半年有望重拾涨势。
+受中东战争、油价上涨及中国市场需求疲弱等因素影响，泰国今年全年的国际入境旅客人数，预计将比原定目标少520万人次。
 
-受 美元 走软带动，现货黄金价格星期四（12月24日）上涨0.4%，收盘报每安士3639.45美元（约4726新元），一周累计下跌0.5%。
+泰国《民族报》引述泰国旅游局星期天（12月27日）发布的年终展望报告报道，今年国际旅客预计达3150万人次，同比下跌4%。
 
-凯投宏观（Capital Economics）高级气候与大宗商品经济师侯赛因（Hamad Hussain）指出，美元强势和美联储进一步收紧货币政策的预期，仍对金价构成压力，限制金价短期内的上涨空间。
+报道指出，这一数字虽能达到政府下调后的目标，但仍远低于原定吸引3670万人的雄心。
 
-美国11月份消费价格指数环比增速如预期放缓，但潜在通胀压力依然存在，第三季经济增长也显著加快。
+泰国原本计划今年创下3万亿泰铢（约1148亿新元）的旅游收入，但水灾、经济困境和生活费上涨等挑战接踵而至。旅游局预计，今年国际旅客消费将同比减少3%，国内旅游收入则增长3%。
 
-芝加哥商品交易所集团的美联储观察工具显示，交易员预计美联储明年1月加息25个基点的概率为85%，3月再加息25个基点的概率约为63%。
+展望明年，泰国旅游局将国际旅客目标定为3400万人次，比今年预估数字增约8%，基准预测则为3294万人次。即使最终达标，这个目标仍比今年最初设定目标少270万人次。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0eeebe1036390ea0b2d693854978b176b29e3352effe39a0da3a19b78b22a83d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美元涨势停滞带动金价反弹 今年迄今跌逾15%恐创2013年来最差</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/971e32e491bb78474fab66c9c1655821708fbfeeaf645b0bbb1d432fc50476e0?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国放眼2027年旅游收入达1080亿新元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e0e264a6f6a1154a51e0421a80f35c70f871ae90038244b39310d35c0184d82?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际金价上周再跌近2% 今年累挫15%势创2013年来最差表现</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b7a0e470b39239bf5d63cc081182dc198cba09b2c74fe9a6473af2ece2d72db&q=75"></div><p align="center"><em>忧冲击边境旅游业 泰国检讨海陆入境17新元旅游费计划</em></p>
 
-国际金价自今年1月底创下每安士5594.82美元的历史新高以来，已下跌35%。随着各国央行为遏制战争引发的通胀而加息，金价今年迄今下跌超15.7%，势将创下2013年以来最大年度跌幅。
+此外，明年国内旅游预计增长4%至2亿1440万人次；旅游总收入目标定为2.9万亿泰铢（国际旅客1.63万亿泰铢、国内旅游1.27万亿泰铢），也仍比今年原定目标少1000亿泰铢。
 
-展望2027年，多家金融机构认为，随着能源价格引发的通胀压力减轻，以及美联储结束加息周期，黄金投资需求有望回升。
+国内旅游方面，尽管泰国家庭面临经济困难，但仍具韧性。旅游局预计，今年国内旅游达2亿零570万人次，比去年增长2%，但仍比原定的2亿1000万人次目标少430万人次。
 
-贵金属公司贺利氏（Heraeus Precious Metals）预测，明年金价料将在每安士3250美元至5000美元之间波动。各国央行继续购金，以及黄金挂牌基金（ETF）持仓量保持韧性，将为金价提供支撑，但金价能否稳步回升，仍取决于投资者信心能否改善。
-
-荷兰国际集团（ING）预计，金价明年初料在目前水平附近盘整，随后逐步走高，上半年平均价格为每安士4000美元，第四季升至4500美元，全年平均价格为4200美元。
-
-随着市场逐步消化美联储明年第四季降息的预期，加上美元走软，金价回升势头有望加快，但重返今年历史高位的可能性不大。
-
-德国商业银行（Commerzbank）预计，美联储将在明年第一季结束加息周期，政府债务不断增加、通胀居高不下及各国央行继续购金等结构性因素，将重新成为推动金价上涨的动力。该行预计，金价明年底将回升至每安士4100美元，低于今年7月预测的5000美元。
-
-瑞士宝盛银行（Julius Baer）则相对乐观，预计未来三个月和12个月的金价将分别达到每安士4300美元和4600美元。
-
-標籤：黄金、金价、利率、美国联邦储备局、投资理财
+標籤：泰国、旅游业
 
 
 ---
-### 丰益国际拟1346万元 收购摩洛哥合资企业Wilmaco剩余45%股权
+### 砂拉越新内阁历来规模最大 14名正部长及33名副部长
 
-*2026-12-26 08:36｜胡渊文*
+*2026-12-27 17:39｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/394bd1467fd164bb79e436116fc4913bd6b5d9cc1d7af1215cb37aeab809620f?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰益国际指出，Wilmaco成为集团的全资子公司后，将能充分利用集团的全球业务网络、行业专长和财务实力，加快业务增长。 （取自丰益国际公司网站）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/47f1b51c45b1408140bc3dffbae6af5b59660889179775780b3497784b296fc2?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂拉越邦总理阿邦佐哈里（中）星期天（12月27日）召开记者会，宣布新一届邦内阁阵容。陪同出席者包括砂拉越副总理道格拉斯（左二）及沈桂贤（右二）。 （马新社）</em></p>
 
-丰益国际 （Wilmar International）拟斥资1亿零693万摩洛哥迪拉姆（约1346万新元），收购摩洛哥合资企业Wilmaco的其余45%股权，进一步拓展集团在摩洛哥的业务。
+（古晋综合讯）马来西亚砂拉越新一届邦内阁阵容出炉，共有14名正部长及33名副部长，成为砂拉越历来规模最大的行政团队。
 
-丰益国际星期五（12月25日）发文告说，集团通过全资子公司Wilmar Africa Resources，于星期四（24日）与合作伙伴Cosumar签署协议，以现金收购后者持有的Wilmaco股权。
+砂拉越邦总理阿邦佐哈里星期天（12月27日）召开记者会公布内阁名单。跟选举前相比，内阁架构及职权大幅调整，四名原任副部长擢升正部长，副部长阵容则增加13名新人。
 
-Wilmaco的主要业务包括采购、生产和加工植物油精炼所需的原材料，以及生产、分销和销售特种油脂。文告说，自2025年投产以来，公司业务显著增长，反映摩洛哥工业客户对公司的产品、质量标准和技术能力日益信赖。
+四名擢升正部长者分别是数码及通讯部长连达立夫、法律及社会发展部长莎丽花哈茜达、青年及体育部长陈超耀，以及旅游、艺术及文化部长朋光曼吉。
 
-这项收购是丰益国际与Cosumar集团落实2023年业务分拆协议的最后一步。丰益国际此前已于2023年11月脱售所持的Cosumar股权，并于同年12月收购Cosumar持有的Durrah Advanced Development Company股权。
+阿邦佐哈里卸下财政部长职务，改由砂副总理道格拉斯接替。阿邦佐哈里则亲自掌管能源及新经济部，并委任依布拉欣峇基为第二部长。
 
-Cosumar是摩洛哥主要制糖企业，主要从事甜菜和甘蔗制糖、进口原糖精炼，以及糖产品的包装、分销和出口。公司在卡萨布兰卡证券交易所上市。
+原本隶属砂总理署的多项事务，以及主权财富基金、婆罗洲航空、智轨列车和丹绒恩邦发展计划等特别项目，均整合至能源及新经济部管辖。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa5c75a5824b4d28ea282fc78dd82492893df2a5e8c03d2621a659fbd12e54da?w=1200&ssl=1&quality=75"></div><p align="center"><em>郭孔丰儿子郭孟原 出任丰益国际副营运总监</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4505a84367087131939e36d108a063f32679a8d924ee1d707e8a371a08f01781?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：委任部长与解散国会均须遵循宪法 周一觐见元首</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/88d8092bee7d035ac24a15fe63daa051d7a5c9671865ada0638652991d739c30?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉违反烟霾污染法被调查 益资源已向环境局提交文件</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
 
-丰益国际指出，Wilmaco成为集团的全资子公司后，将能充分利用集团的全球业务网络、行业专长和财务实力，加快业务增长。
+新内阁也增设数码发展部门，着重推动数码化、人工智能、科技及创新，以促进经济增长并提升竞争力。
 
-集团说，这项收购是落实集团在摩洛哥长期工业发展战略的重要一步，也体现集团对当地经济潜力的信心。集团将继续推动Wilmaco的发展，支持摩洛哥食品业和当地工业生产的发展。
+阿邦佐哈里也是砂拉越政党联盟主席。他强调，砂政府将全力落实砂盟竞选宣言中的10项转型议程及《2030年后疫情发展策略》，争取在2030年前将砂拉越打造成高收入、发达且可持续发展的经济体。
 
-Wilmaco截至今年11月底的非流动资产价值5720万美元（7428万新元）。
+新内阁成员将于星期一（28日）在砂元首府宣誓就职。
 
-丰益国际将以内​​部资源为这项收购融资，预计交易不会对集团截至今年底财年的综合有形资产净值和每股盈利产生重大影响。
+另一方面，砂政府也将继续通过与联邦政府的建设性接触，捍卫砂拉越在《1963年马来西亚协议》下的宪法权益。
 
-交易仍须获得摩洛哥竞争委员会和乌克兰反垄断委员会的批准，并满足其他惯常先决条件。交易完成后，丰益国际将间接持有Wilmaco的全部股权和投票权。
+谈及近期陷入动荡的联邦政治，阿邦佐哈里说，若首相安华献议委任更多砂盟领袖出任联邦部长，砂盟愿意接受，但强调委任权属于首相。
 
-丰益国际股价星期四涨0.71%至2.83元。
+他也重申，为维护国家稳定，应让团结政府执政至国会解散。“可能只剩下不到一年的时间，为什么还要制造问题？之后再让人民作出决定。”
 
-標籤：丰益国际、收购
+砂盟在12月12日举行的 第13届砂拉越邦选举 中取得压倒性胜利，赢得总数82个邦议席中的77席，以超过三分之二多数优势蝉联执政。阿邦佐哈里已于13日宣誓就职出任邦总理，开启他的第三个任期。
+
+標籤：马来西亚、砂拉越、安华
 
 
 ---
@@ -1362,11 +1456,11 @@ Wilmaco截至今年11月底的非流动资产价值5720万美元（7428万新元
 
 阿末扎希宣布，巫统及国阵将遵从依布拉欣的谕令，继续履行现有职务。他指出，依布拉欣谕令保留国阵原有的副首相、部长及副部长职位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4&q=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
 
 马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc0240a0a7425b1a433e72780e83f7820a24e3e8424dcfac3abef2df18eb4ede&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc0240a0a7425b1a433e72780e83f7820a24e3e8424dcfac3abef2df18eb4ede?w=1200&ssl=1&quality=75"></div>
 
 他也转述谕令指出，第16届全国大选最迟须于明年6月举行。
 
@@ -1518,9 +1612,9 @@ Wilmaco截至今年11月底的非流动资产价值5720万美元（7428万新元
 
 他期盼届时选民能行使民主权利，赋予新政府执政委托，以应对各项挑战，并维护马来西亚作为民族国家的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4&q=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc0240a0a7425b1a433e72780e83f7820a24e3e8424dcfac3abef2df18eb4ede&q=75"></div><p align="center"><em>马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc0240a0a7425b1a433e72780e83f7820a24e3e8424dcfac3abef2df18eb4ede?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府</em></p>
 
 阿末扎希也说，配合上述时间表，巫统将按原定计划于2027年1月9日召开特别代表大会，进一步检视党内备战状态及迎战全国大选的政治方向。“根据陛下今日的谕令，巫统及国阵将继续作出贡献并履行承诺，一如过去四年所付出的努力，确保人民福祉议程及国家发展工作持续落实。”
 
@@ -1578,7 +1672,7 @@ Wilmaco截至今年11月底的非流动资产价值5720万美元（7428万新元
 
 针对曼谷素万那普机场（Suvarnabhumi Airport）旺季日均约10万人次入境，超出7万人次查验上限的拥堵投诉，委员会要求交通部立即增派人手分流及协助使用自动闸机，并研议调整动线与扩建空间。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b7a0e470b39239bf5d63cc081182dc198cba09b2c74fe9a6473af2ece2d72db?w=1200&ssl=1&quality=75"></div><p align="center"><em>忧冲击边境旅游业 泰国检讨海陆入境17新元旅游费计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b7a0e470b39239bf5d63cc081182dc198cba09b2c74fe9a6473af2ece2d72db&q=75"></div><p align="center"><em>忧冲击边境旅游业 泰国检讨海陆入境17新元旅游费计划</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c&q=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
 
@@ -1587,73 +1681,3 @@ Wilmaco截至今年11月底的非流动资产价值5720万美元（7428万新元
 至于陆路与海路口岸，因业界忧虑影响边境社区生计与日常往来，当局仍在检讨落实细节。为免收费手续拖慢通关，交通部、内政部与外交部将联同警方打通数据库。
 
 標籤：泰国、旅游业
-
-
----
-### 砂盟重申挺安华团结政府 直至国会解散
-
-*2026-12-26 19:59｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F849eced0fd85aea44115448339fde1d8f13affe423aea67515887a659179bbbc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>砂拉越邦总理阿邦佐哈里领导的砂拉越政党联盟在马来西亚国会下议院握有23席，是首相安华领导的团结政府能否维持国会多数支持的关键。 （马新社）</em></p>
-
-（古晋/吉隆坡综合讯） 马来西亚 砂拉越邦总理阿邦佐哈里强调，砂拉越政党联盟将继续支持首相 安华 领导的团结政府，直至国会解散，以维护国家政治与经济稳定。
-
-据马国媒体报道，身兼砂盟主席的阿邦佐哈里星期六（12月26日）在古晋出席圣诞节门户开放活动后受访时说，砂盟的立场明确，就是要确保联邦政府在当前充满挑战的经济环境中继续有效运作。同时，砂盟也会遵从国家元首的谕令，维护国家政治稳定及良好治理。
-
-国民阵线星期一（21日）宣布撤回对联邦团结政府的支持后，阿邦佐哈里的表态备受关注。作为团结政府核心成员，砂盟在国会下议院握有23席，是安华能否维持多数支持的关键。若砂盟也撤回支持，安华将失去简单多数席而倒台。
-
-国阵兼巫统主席 阿末扎希 周一宣布退出团结政府时，曾指国阵所有正副部长将辞职。不过，国家元首苏丹依布拉欣星期四（24日）谕令国阵所有正副部长留任。巫统副主席佐哈里随即宣布留任投资、贸易及工业部长职至任期结束，成为巫统首位拒绝辞职的部长。
-
-此事在巫统内部掀起争议。佐哈里星期六出席公开活动后受询时强调，遵从国家元首的谕令是理所当然的事，也是所有人的责任，各方都须维护与遵守谕令。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433&q=75"></div><p align="center"><em>东马两大政治联盟都表态支持安华政府</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa139b3d1023324c342b27b90faad822b26a65983ed152d530854b1a020b187c4&q=75"></div><p align="center"><em>砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”</em></p>
-
-除了佐哈里，沙巴国阵成员沙巴人民团结党主席亚瑟古律也留任天然资源及环境永续部长。他从一开始就没有响应阿末扎希的辞职呼吁，外界盛传他因此面临辞去沙巴国阵主席职的压力。
-
-沙巴人民团结党宣传主任弗雷迪星期六否认传闻，斥责这是不负责任者蓄意散播的假消息。
-
-沙巴人民团结党目前是国阵在沙巴唯一的成员党。
-
-面对遵从党意与违抗王命的两难处境，巫统已定于明年1月9日召开特别代表大会，定夺党的前路。特大届时的决议，也将左右它与在野党伊斯兰党的合作走向。
-
-伊党表明，党最高决策机构长老协商理事会将先审议巫统特大的议决，再就巫伊合作事宜作出最终决定。
-
-伊党长老协商理事会主席阿末耶谷星期六说，目前还不清楚巫统特大会作出什么决定；在那之前，伊党不会针对两党未来的政治合作方向展开任何讨论或提出建议。
-
-不过他强调，伊党维持原有立场，即通过各项活动推动回教徒团结，其中也包括与巫统的政治合作。
-
-標籤：马来西亚政治、安华、砂拉越、巫统、国民阵线、伊斯兰党
-
-
----
-### 泰柬边境冲突引发抵制潮 7-Eleven正式全面撤出柬埔寨
-
-*2026-12-26 17:09｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2fcbd68d3229c2c08b3b1969a7c67eb5512449724a7656c972043e143336903%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，柬埔寨首都金边一家7-Eleven便利店的招牌在正式结业前已拆下。泰国正大集团子公司CP All早前宣布，柬埔寨7-Eleven从圣诞节起全面停运。 （法新社）</em></p>
-
-（金边法新电）受 泰国 与 柬埔寨 边境冲突及随之而来的民间抵制潮冲击，由泰国企业经营的7-Eleven便利店在柬埔寨的门店圣诞节正式全面熄灯。
-
-7-Eleven 虽由日本企业持有，但在柬埔寨的特许经营权由泰国正大集团子公司CP All持有。7-Eleven五年前进军柬埔寨，去年9月巅峰时期拥有125家门店，后来在冲突阴霾笼罩下，一年后锐减至仅剩23家。CP All于2026年11月决定，柬埔寨7-Eleven从圣诞节起全面停运。
-
-在金边市区一家已停业、正在装修换招牌的7-Eleven门店，前店员受访时说，柬泰边境爆发冲突后，柬埔寨民众开始抵制泰国货，便利店撑了近一年后实在难以维持，大楼业主将接手经营，但会改换店名，且不再卖泰国货。
-
-除了零售巨头，多家泰国知名企业也难逃冲击。泰国连锁电影院运营商Major Cineplex今年早些时候出售了在柬埔寨的六家影院。边境冲突以及民间抵制潮，导致这家影院在柬营收锐减近三成。
-
-泰国方便面品牌Mama在柬埔寨运营20多年后，关闭了当地的工厂。一名高管透露，公司此前还曾考虑更名。此外，泰国加油站连锁企业PTT和能量饮料制造商Carabao在柬埔寨的销售额也大幅下滑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ccc2e3b5b556f63c072e545a1a49f4b550966f45732fb8cfb0f8bdf23546065&q=75"></div><p align="center"><em>阿努廷敦促柬埔寨避免将双边分歧诉诸国际舞台</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38180f44776e5220508c0ac93fbfdb14db23416fd5a989f236d687574d70091b&q=75"></div><p align="center"><em>边境冲突引发抵制潮 泰国快熟面MAMA关闭在柬工厂</em></p>
-
-柬埔寨海关总署数据显示，2026年前11个月，柬埔寨从泰国进口商品总值18亿7000万美元（约24亿新元），较冲突爆发前的2024年同期暴跌40.2%。
-
-2025年，泰柬因长期存在的边境领土争端爆发一系列冲突。 尽管两国去年12月签署停火协议 ，但目前仍有超过2万名柬埔寨边民无法返乡，因泰军仍占据他们的原住地。
-
-柬埔寨民间对泰国充满怨恨情绪。金边一名市民说，她近一年前就不再购买泰国货。“如果我们继续购买他们的商品，就等于给他们送钱，让他们买武器来攻击我们。”
-
-美国哈佛大学研究员亚罗指出，随着泰国商品在柬埔寨滞销，柬埔寨一些本土企业表现良好，许多中国和越南制造商也趁势填补泰企留下的真空。柬埔寨政府内部也有人将冲突视为扶持本土产业的契机，形成“自上而下与自下而上并存”的局面。
-
-標籤：泰柬边境冲突、零售业、泰国、柬埔寨、7-Eleven、企业

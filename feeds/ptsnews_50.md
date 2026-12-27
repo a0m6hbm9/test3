@@ -1,3 +1,57 @@
+### 一週大事／《病主法》三讀 南韓學運（2026.12.21-12.27）
+
+*2026-12-27 17:06｜更新：2026-12-27 17:06｜洪詩宸*
+
+《公視新聞網》為您精選一週國內外大事，關注焦點包括：台鐵出軌、《病主法》三讀、普發1萬時程出爐、殺警案三審上訴、2027揮汗有禮任務公布、美國晶片管制法案、南韓學運。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306141%2Fconversions%2F3WW3S4IfDu7wsqEvvpfeBzVBivXTB871oKblB1Ut-cover_lg.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306142%2Fconversions%2F01MAVC0PN5N508STXJX7QWD5BK-webp.webp&q=75"></div><p align="center"><em>台鐵132次新自強號，26日下午行經台南柳營站時出軌。</em></p>
+
+台鐵132次新自強號，於26日下午行經台南柳營站時出軌，導致第9節車廂邊緣疑似破損，轉向架也偏離軌道，所幸僅一名旅客腰部挫傷送醫。
+
+不過在回送出軌的第9節車廂時，用來載運事故車廂的馱背車，卻在新營站一度發生脫落意外，但台鐵表示已立即排除問題，並於27日上午9時恢復雙線通車。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306143%2Fconversions%2F01MAVC0PSPTT18SWAS8DFTV4PV-webp.webp&q=75"></div><p align="center"><em>立法院22日三讀通過《病人自主權利法》部分條文修正案。（圖／資料照）</em></p>
+
+立法院22日三讀通過《病人自主權利法》部分條文修正案，修法重點包括明定關係人不得妨礙醫療機構執行病人預立之醫療決定，也不得代為撤回或變更等，共8條相關條文。
+
+衛福部統計，自從《病主法》在2019年上路後，截至今年12月22日為止，已經超過17萬人次簽署預立醫療決定；為保障病人善終權益，健保署也從2024年7月起，將符合資格者的預立醫療照護諮商納入健保給付，每人終生一次支付3000點。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306144%2F01MAVC0PXWHQ9QYSBCFFW2TCB9.webp&q=75"></div><p align="center"><em>行政院說明普發1萬規劃時程。（圖／資料照）</em></p>
+
+立法院18日在民眾黨團反對、民進黨立委不投票下，藍營以人數優勢通過普發現金1萬元經費先行動支案。
+
+23日行政院秘書長張惇涵對立院致謝，並說明規劃時程。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306145%2F01MAVC0Q21P8X92J70J451D68R.webp&q=75"></div><p align="center"><em>台南殺警案兇手林信吾二審被改判無期徒刑。（圖／資料照）</em></p>
+
+2022年台南殺警案兇手林信吾，一審被判2個死刑，但二審台南高分院認定林信吾罹患重度酒精使用障礙症，也非全無更生及再社會化可能，於本月18日改判無期徒刑。
+
+一審參與鑑定的醫師則指出， 二審沒有重新鑑定，與一審採用的是同一份鑑定報告 ，但不同的判決結果，恐讓鑑定人在未來協助時無所適從。
+
+台南高分檢表示，判決事實認定與法律適用有違背之處，已於21日提起第三審上訴。
+
+殺警案二審判決結果也引發朝野立委批評，並質疑重度酒精使用障礙症是否成為免死金牌？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306146%2Fconversions%2F01MAVC0Q619T6S6D55VVRKTDK2-webp.webp&q=75"></div><p align="center"><em>運動部公布2027年「揮汗有禮」方案。（圖／資料照）</em></p>
+
+運動部22日宣布，2027年「揮汗有禮」方案，將從明年1月18日開跑，全年共分為4季、每季12週，只要是年滿16歲國民，每週完成一項指定運動任務並上傳紀錄，經審核通過即可領取50元運動幣。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306147%2F01MAVC0QAFECGV4KW7800BHVCZ.webp&q=75"></div><p align="center"><em>美國國會通過晶片管制法案。（圖／資料照）</em></p>
+
+輝達高階晶片遭走私中國的爭議持續延燒，美國國會通過了被稱為史上最嚴格的AI晶片管制法案，要求未來出口的晶片需具備位置追蹤或庫存監控機制、相關企業也必須配合出口限制等。
+
+相關法案將在美國總統川普（Donald Trump）簽署後生效，雖然川普表示對法案內容有所疑慮，但仍然承諾會簽署。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306148%2Fconversions%2F01MAVC0QEPDJJX7XSR2EFCBHW1-webp.webp&q=75"></div><p align="center"><em>超過8000名市民與大學生上街抗議，要求國會撤回曹喜大彈劾案。（圖／美聯社）</em></p>
+
+南韓國會10日通過最高法院院長曹喜大彈劾案，引發南韓司法界與政界反彈。
+
+在南韓在野黨批評執政黨政治報復後，高麗大學等超過100所大學也發起串聯譴責彈劾案，並於23日上街抗議，估計有超過24所學校、超過8000名市民與大學生參與，該行動也獲得首爾市長支持。
+
+
+---
 ### 新北富貴角最低溫僅7.8℃ 元旦再有新一波大陸冷氣團南下
 
 *2026-12-27 12:32｜更新：2026-12-27 13:01｜陳泓屹*
@@ -64,21 +118,21 @@
 
 
 ---
-### 中方宣稱東部海域執法結束 我外交部斥責違反國際公約
+### 澎湖發現疑中製水下無人載具 海巡署：將送回台北鑑定
 
-*2026-12-27 12:42｜更新：2026-12-27 13:00｜謝其文*
+*2026-12-27 12:42｜更新：2026-12-27 18:08｜謝其文*
 
-中國昨（26）日宣布，第二次在台灣東部海域進行的「海上執法」行動結束，為期4天。海巡署發現，中方3艘公務船侵擾我國東部海域，由新北艦全程監控、廣播反制，外交部也譴責中國違反國際公約。針對近年中國漁船異常集結，疑似「海上民兵」行動，海巡署已將具中共黨政背景的船舶列入監控，也規劃建造大型巡防艦、研發低致命性武器，加強反制。
+中國昨（26）日宣稱，結束第2次「台灣東部海域海上執法」，為期4天過程中，海巡署發現中方3艘公務船侵擾我東部海域，外交部譴責中國公然違反國際公約。而今日一早，海巡人員則在澎湖的跨海大橋附近，發現一具疑似中國製、外型類似魚雷的水下無人載具，目前置放在岸巡隊，將運回台北進一步查驗。
 
-海巡署新北艦人員於12月25日時說道，「呼叫中國海巡06，這裡是中華民國台灣專屬經濟海域，中國沒有管轄權，請不要騷擾航行船隻。」
+回到現場仍可看到橘色殘骸，海巡人員27日清晨6時許，在澎湖跨海大橋附近執行巡邏勤務時，發現外型特殊的橘色不明載具，上面還印有中國西安「天和防務」的簡體字樣，隨即以吊車運回安置、等待進一步查驗。外界推測，應該是中國的小型無人水下載具，不排除有軍事探測的可能。
 
-發現中國公務船藉故侵擾我東部海域，海巡署全程監控並廣播反制，也同步向被騷擾的商貨輪喊話，保持正常航行，不用理會，也無須回應中船的廣播。
+海洋保育志工陳盡川認為，「被棄置，漂流應該是纏繞到海漂物，失去動力，造成它沒辦法回收操控。」
+
+海巡署第13巡防區指揮部巡防區主任甘禮維表示，「目前據研判，它有可能是新型的水下無人航行器，但實際上還是要經過專業判斷，所以我們已經通報相關有關單位，包含國安單位、海巡署，目前就是等待送回台北去鑑定。」
 
 中方23到26日啟動所謂「第2次台灣東部海域海上執法」，聲稱4天總航程達1075海里，期間點名查核過往船舶205艘次，並在台灣淺灘附近海域進行海上安全救助演練。我外交部譴責這是有意片面破壞現狀、妨礙航行自由。
 
 外交部副發言人陳怡君回應，「針對中國政府公然違反國際公約，在我國已經和平管轄並有效和平執法超過70年的海域，騷擾船隻的航行自由，呼籲中國理性自制，即刻停止灰色地帶侵擾的行徑。」
-
-在中方行動期間，宜蘭漁船「金協益168號」於24日凌晨在彭佳嶼東北方約32海里發生火災，船上6名船員棄船逃生，被對岸漁船救起，並在當天早上將船員移交給我方海巡署接駁返台，所幸沒有人員傷亡。
 
 不過根據海巡署送交立院的報告指出，中國漁船近年於東海及我國周邊海域的滯留時間，明顯異於一般漁業作業，疑似「海上民兵」行動，具有掩護、動員及模糊歸責等特性，海巡署已將具黨政官方背景的對岸船舶納入監控清單。
 
@@ -166,7 +220,7 @@
 
 *2026-12-27 12:45｜更新：2026-12-27 12:58｜方雋淮*
 
-被視為治療阿茲海默症的失智症新藥，在台上市短短1年半，食藥署已接獲65件疑似不良反應通報，其中「欣智樂」有49件，包括2件死亡通報；「樂意保」則有16件。食藥署強調，死亡個案是否與用藥有關仍待釐清，並要求藥品仿單加註警語、藥商落實風險管理。
+被視為阿茲海默症治療曙光的失智症新藥，在台上市短短1年半，傳出疑似2件死亡通報，根據統計，光是到今（2026）年12月上旬為止，就接獲65件疑似不良反應通報，而食藥署則強調，2件死亡通報未必與藥品使用有因果關係，正在釐清關聯性。
 
 台灣失智症人口突破35萬人，其中約7成是阿茲海默症，食藥署於2025年3月核准2款單株抗體新藥「欣智樂」與「樂意保」上市，皆是針對早期阿茲海默症患者，透過清除腦中致病的類澱粉蛋白，延緩神經退化，每年自費藥價上百萬元。
 
@@ -184,15 +238,15 @@
 ---
 ### 借錢買股恐更難 金管會擬祭信貸新規防堵
 
-*2026-12-27 12:47｜更新：2026-12-27 12:58｜郭俊麟*
+*2026-12-27 12:47｜更新：2026-12-27 18:26｜郭俊麟*
 
-民眾向銀行申請信貸，無擔保債務總額不得超過月收入22倍，以月薪5萬元為例，上限就是110萬元。現在傳出金管會銀行局發函提醒銀行，不宜將股票或ETF市值折算成月收入。學者分析，習慣借錢投資、借新還舊的民眾，未來資金調度恐怕更吃緊。
+傳出金管會銀行局，近期函示金融機構，辦理無擔保授信時，將回歸不超過「平均月收入22倍」的規範。同時也不宜將股票或ETF市值，折算計入月收入。學者分析，習慣「借新還舊」槓桿操作的投資人，將面對新的財務壓力。
 
 今（2026）年10月底之前，台股加權指數不斷創高，吸引不少投資人以槓桿進場操作，帶動各大銀行信貸雙位數成長。
 
 為防範過度擴張槓桿引發市場動盪，傳出金管會銀行局將控管信貸風險，未來銀行辦理無擔保授信，除了符合無擔保債務負債比規範，就連股票和ETF市值也不宜折算計入月收入。
 
-鍾姓大學生認為，「投資本來就會有風險，有一定的風險存在，我覺得會比較多少有點保障吧。」
+鍾姓大學生認為，「投資本來就會有風險，有一定的風險存在，透過規範，我覺得會比較多少有點保障吧。」
 
 針對無擔保授信DBR22倍，指的是銀行辦理無擔保債務總額，除以平均月收入，不超過22倍。假設月薪5萬乘以22倍後，等於民眾最高信貸額度上限就是110萬元。
 
@@ -1121,23 +1175,3 @@ Xác minh ban đầu cho thấy, nhóm thi công dưới cống hộp gồm 5 la
 ==Phó Giám đốc Dương Sùng Vĩ // Đồn Cảnh sát Yan-chao, Cao Hùng== Vụ việc đã được trình báo với Sở Kiểm sát Địa phương Qiao-tou để khám nghiệm tử thi, vụ việc cũng được thông báo cho Cục Lao động để đến hiện trường điều tra theo quy định.
 
 Để ngăn sự cố tái diễn, Cục Lao động yêu cầu các đơn vị thi công cần đảm bảo thông gió, kiểm tra nồng độ khí và bố trí người giám sát khi người lao động làm việc trong không gian chật hẹp. Bên cạnh đó đó, Phòng Kiểm tra Lao động cũng đã cử cán bộ hỗ trợ nạn nhân và gia đình giải quyết thủ tục y tế, bồi thường.
-
-
----
-### Mỹ thêm 3 nhóm hàng Đài Loan vào "Danh sách lao động cưỡng bức"
-
-*2026-12-25 17:17｜Tố Nga*
-
-Hiện nay, nhiều ngành sản xuất tại Đài Loan sử dụng lao động di trú. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ cập nhật "danh sách sản phẩm có sử dụng lao động trẻ em và lao động cưỡng bức", bổ sung thêm 3 nhóm hàng của Đài Loan: gồm xe đạp, sản phẩm điện tử và dệt may, bên cạnh thủy sản khai thác xa bờ đã có tên trước đó. Đây không phải lệnh cấm thương mại, nhưng là cảnh báo về "nguy cơ lao động cưỡng bức" đối với khách mua hàng quốc tế, khi thu mua những sản phẩm này.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306036%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Hình ảnh lao động nước ngoài vận hành máy đùn trong các nhà máy dây và cáp điện vốn đã rất quen thuộc tại các cơ sở sản xuất ở Đài Loan. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ vừa cập nhật "Danh sách hàng hóa do lao động trẻ em hoặc lao động cưỡng bức sản xuất". Theo đó, ngoài thủy hải sản đánh bắt xa bờ từng bị nêu tên trước đây, Đài Loan có thêm 3 nhóm sản phẩm bị đưa vào danh sách là xe đạp, sản phẩm điện tử và hàng dệt may, nâng tổng số mặt hàng bị liệt kê lên 4 nhóm.
-
-==Nhà sáng lập kiêm Giám đốc điều hành Thái Dịch Khiết // Tập đoàn Công nghệ DTF == (Phí môi giới) những năm trước đúng là có chuyện đó lúc đó chúng tôi có nói vì vấn đề chênh lệch thông tin nên nhiều người muốn tuyển dụng rất khó vì khó nên chủ sử dụng lao động phải chi một khoản tiền, và họ (lao động di trú) muốn ra nước ngoài cũng rất khó nên mức phí họ phải trả cũng tương đối cao.
-
-Nhu cầu nhân lực lớn của ngành sản xuất tại Đài Loan đã kéo theo làn sóng tuyển dụng lao động di trú, nhưng tư duy quản lý nhân sự lạc hậu ở một số doanh nghiệp đã khiến người lao động chịu ảnh hưởng bởi điều kiện làm việc chưa đảm bảo cùng mức phí môi giới cao, mặc dù các bất cập này đang từng bước được khắc phục trong những năm gần đây. Phía Bộ Kinh tế nhấn mạnh danh sách mới cập nhật của phía Mỹ chỉ mang tính "cảnh báo hành chính", không phải lệnh cấm thương mại, nhằm nâng cao nhận thức rủi ro cho doanh nghiệp, công chúng và nhắc nhở người tiêu dùng quốc tế lưu ý nguy cơ lao động cưỡng bức khi thu mua một số mặt hàng.
-
-==Đại diện đàm phán Trịnh Cẩm Tùng // Ban Đàm phán Kinh tế và Thương mại, Viện Hành chính== Các thương hiệu quốc tế cũng như các nhà bán lẻ họ có thể sẽ tăng cường kiểm tra, rà soát chuỗi cung ứng. Cơ quan Hải quan Mỹ cũng sẽ tiến hành tăng cường kiểm tra.
-
-Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác động không nhỏ. Ở ngành xe đạp, những tên tuổi như Merida hay nhà sản xuất xích lớn KMC có thể phải đối mặt với các đợt kiểm tra điều kiện lao động khắt khe hơn từ khách hàng Âu – Mỹ. Trong ngành điện tử, các tập đoàn lớn như Foxconn, Quanta hay Wistron đều sử dụng lao động di trú tại các nhà máy ở Đài Loan, do đó giới học giả dự báo chi phí tuân thủ quy định của các doanh nghiệp sẽ bị đẩy lên cao.

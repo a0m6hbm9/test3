@@ -40,7 +40,7 @@ The charge comes after a woman was pronounced dead at a house in Hartlepool, Tee
 ---
 ### Rare The Hobbit book found in charity shop sells for £5,200
 
-*2026-12-27 07:25*
+*2026-12-27 09:59*
 
 The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
 
@@ -51,6 +51,14 @@ The Hobbit was found among donations given to the Oxfam bookshop on Portobello R
 *2026-12-27 06:23*
 
 Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.
+
+
+---
+### Deluxe albums are keeping us hooked - for better or worse
+
+*2026-12-27 07:36*
+
+Artists are adding to albums to keep us listening, but some critics question the quality of the music.
 
 
 ---
@@ -70,19 +78,11 @@ How much attention did you pay to what happened in the world over the past seven
 
 
 ---
-### Deluxe albums are keeping us hooked - for better or worse
+### Investigation launched after Royal Navy warship HMS Glasgow took on water
 
-*2026-12-27 07:36*
+*2026-12-27 10:29*
 
-Artists are adding to albums to keep us listening, but some critics question the quality of the music.
-
-
----
-### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
-
-*2026-12-27 08:33*
-
-UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
 
 
 ---
@@ -91,6 +91,14 @@ UN ambassador Mike Waltz's remarks come as speculation grows that the US is cons
 *2026-12-27 07:26*
 
 People started pushing at the entrance of the venue, resulting in some falling and being trampled on.
+
+
+---
+### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+
+*2026-12-27 08:33*
+
+UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
 
 
 ---
@@ -115,14 +123,6 @@ The landslide in the Mandeh area caused power outages and damage to roads and ve
 *2026-12-27 07:13*
 
 A first look at what is dominating Sunday's front page headlines.
-
-
----
-### Fire crews called after Royal Navy warship HMS Glasgow takes on water
-
-*2026-12-26 16:57*
-
-The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.
 
 
 ---
@@ -214,11 +214,11 @@ RaeQuan Battle was the first member of his tribe to play college basketball and,
 
 
 ---
-### Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings
+### Commanders keep play-off hopes alive as Bengals win
 
-*2026-12-26 22:00*
+*2026-12-27 10:44*
 
-How Newcastle and Man City players rated following their Premier League match.
+The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.
 
 
 ---

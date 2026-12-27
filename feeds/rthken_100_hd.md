@@ -1,12 +1,36 @@
+### Suspected illegal filling station catches fire
+
+*2026-12-27 18:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882999_1_20261227180304.jpg&q=75"></div>
+
+The fire lasted for about 40 minutes before it was put out. Photo: RTHK
+
+The Fire Services Department said a blaze at a suspected illegal fuel-filling station at Hung Shui Kiu on Sunday morning damaged five vehicles. Firefighters were alerted to the No. 1 alarm fire at 9.22am, and the fire was extinguished in about 40 minutes. Five private cars were severely burnt. “The Fire Services Department found six fuel tanks in a container on site, which held around 3,500 litres of suspected petrol with a market value of HK$100,000, as well as a batch of refuelling tools including fuel nozzles, fuel metres and fuel pumps,” Law Tsun-fung, station officer of the department’s Fire Protection Task Force, said in a media briefing. “The department has reason to believe the site is an illegal fuel-filling station. “The Fire Services Department stresses that illegal refuelling activities are serious offences, and the department will continue to investigate the relevant offences and the cause of the fire.” Emergency personnel found a man about 600 metres from the site with a blackened face and multiple burns on his body. He was sent to Tuen Mun Hospital for treatment, and police are investigating if his injuries were related to the fire.
+
+
+---
+### Serbians elect a new president
+
+*2026-12-27 17:47*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882997_1_20261227174755.jpg&q=75"></div>
+
+Radomir Saicic casts his ballot in a polling station in Belgrade. He's widely seen as the frontrunner in the presidential election. Photo: Reuters
+
+Serbians go to the polls on Sunday in a presidential election overshadowed by a deadly arms factory blast, with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The vote comes three months after nationalist leader Aleksandar Vucic – who dominated Serbian politics for 14 years – cut short his second presidential term to run for prime minister, only to suffer a crushing defeat in parliamentary elections. The October 25 vote handed the student-led movement a clear parliamentary majority after nearly two years of anti-corruption protests sparked by a deadly railway station disaster in 2024. More than 6.4 million people are eligible to vote at some 8,300 polling stations, which opened at 7am local time (0600 GMT). Serbia's president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces. If no candidate secures more than 50 percent of the votes cast, the two leading contenders will face each other in a run-off. Voters will choose from three candidates, the smallest presidential field in nearly 25 years. The students' pick, Radomir Saicic, a 65-year-old chemistry professor and political newcomer, is widely seen as the frontrunner, riding the momentum of the movement's parliamentary victory, despite a lack of pre-election opinion polls. One of his rivals is political veteran Ivica Dacic, the outgoing interior minister and Socialist Party leader, a longtime coalition partner of Vucic who is running without his backing. The third candidate is businessman Bogoljub Karic, whose political movement was also an ally of Vucic. Unlike October's parliamentary election, the presidential race has seen little visible campaigning. That is largely due to the December 12 blast that devastated the town of Baric, killing at least 20 people, injuring nearly 1,800 and leaving hundreds homeless. All three candidates suspended campaigning after the tragedy. Public attention has since shifted to the aftermath of the blast and to Western media reports suggesting Russia's GRU military intelligence agency may have been behind the explosion. Moscow has denied the allegations, while Serbian authorities have yet to establish the cause of the explosion. The campaign has also been subdued by the absence of Vucic's Serbian Progressive Party (SNS), which opted neither to field nor endorse a candidate. "I don't think there is any point in us running in the election," Vucic, who was constitutionally barred from seeking a third term, said in early December. Polls close at 8pm local time (1900 GMT). (AFP)
+
+
+---
 ### 'IP key to cultural, creative and tourism development'
 
 *2026-12-27 16:36*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882990_1_20261227163635.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882990_1_20261227163635.jpg&q=75"></div>
 
 Rosanna Law (centre) says IP is crucial for cultural, creative and tourism development. Photo: RTHK
 
-Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the government will keep working with various stakeholders to offer tourists experiences that they can't find anywhere else. She made the remarks at the launch ceremony for a large-scale balloon parade at the Kai Tak Sports Park, noting that the event marked its largest-scale ever by featuring 17 giant balloons and 20 world-renowned and local IP characters this time. “IP has taken the world by storm, bringing us a lot of joy and serving as an important driving force for cultural, creative and tourism development,” the minister said. “The government will continue to join hands with the industry to support the hosting of more major events with Hong Kong-characteristics, so as to encourage tourists to come here to enjoy unique IP offerings only in Hong Kong.” With the wave of events held in December, including the largest-ever New Year’s Eve fireworks display that will see more than 50,000 fireworks across Victoria Harbour, Law said she is confident visitor arrivals will surpass 55 million for the whole year.
+Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the government will keep working with various stakeholders to offer tourists experiences they can't find anywhere else. She made the remarks at the launch ceremony for a large-scale balloon parade at the Kai Tak Sports Park, noting that the event marked its largest-scale ever by featuring 17 giant balloons and 20 world-renowned and local IP characters this time. “IP has taken the world by storm, bringing us a lot of joy and serving as an important driving force for cultural, creative and tourism development,” the minister said. “The government will continue to join hands with the industry to support the hosting of more major events with Hong Kong-characteristics, so as to encourage tourists to come here to enjoy unique IP offerings only in Hong Kong.” With the wave of events held in December, including the largest-ever New Year’s Eve fireworks display that will see more than 50,000 fireworks across Victoria Harbour, Law said she is confident visitor arrivals will surpass 55 million for the whole year.
 
 
 ---
@@ -14,7 +38,7 @@ Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the go
 
 *2026-12-27 15:51*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882986_1_20261227155147.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882986_1_20261227155147.jpg&q=75"></div>
 
 Bangladesh security forces guard the Benapole checkpoint, where Sheikh Hasina plans to return on Monday. Photo: Reuters
 
@@ -26,7 +50,7 @@ Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she ret
 
 *2026-12-27 13:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882981_1_20261227130859.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882981_1_20261227130859.jpg&q=75"></div>
 
 David Hui says the current flu outbreak is lasting longer than usual. Photo: RTHK
 
@@ -38,7 +62,7 @@ Respiratory health expert David Hui on Sunday said the flu outbreak in the city 
 
 *2026-12-27 12:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882976_1_20261227113946.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
 
 The Observatory called on the public to stay warm. File photo: RTHK
 
@@ -50,7 +74,7 @@ The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday 
 
 *2026-12-27 12:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882975_1_20261227113520.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
 
 Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
 
@@ -64,7 +88,7 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 
 Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882974_1_20261227113202.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
 
 The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
@@ -76,7 +100,7 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 
 *2026-12-27 10:56*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882972_1_20261227105630.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
 
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
@@ -88,7 +112,7 @@ Cuban President Miguel Diaz-Canel declared on Saturday that his country would no
 
 *2026-12-27 10:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882969_1_20261227103108.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
 
 Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
 
@@ -1205,23 +1229,3 @@ A construction worker died on Wednesday after being caught in a crane at a work 
 *2026-12-23 12:58*
 
 Total arrivals and departures at various land boundary control points during the Christmas and New Year festive periods are expected to reach 8.83 million, with Shenzhen Bay port to operate round the clock on New Year's Eve, the interdepartmental working group on festival arrangements announced on Wednesday. Citing Immigration Department estimates, the working group said there will be around 10.38 million trips, made by Hong Kong residents and visitors, through the city's sea, land and air control points between December 24 and 27 and from December 31 to January 3. Outbound passenger traffic through the land control points is expected to peak on Christmas Day, at about 769,000, while inbound passenger traffic is forecast to be busiest on December 27, at about 744,000. Lo Wu, the Lok Ma Chau Spur Line and Shenzhen Bay control points are expected to be busy, with daily averages of about 230,000, 200,000 and 170,000 arrivals and departures respectively. In view of a series of New Year's Eve countdown events, the working group said the Hong Kong-Zhuhai-Macao Bridge Hong Kong port and Huanggang port would maintain 24-hour operations as usual. With a consensus reached with Guangdong and Shenzhen authorities, the working group said two special arrangements would apply on New Year's Eve. Passenger clearance at Lo Wu, which usually closes at midnight, would be extended to 3am, with the last East Rail Line train from Admiralty to Lo Wu departing at 1.56am; and passenger and passenger vehicle clearance at Shenzhen Bay port would operate overnight, providing round-the-clock services. During the extended hours at Shenzhen Bay port — from midnight to 6.30am on New Year's Day — only cross-boundary private cars issued with Closed Road Permits for Huanggang port may use the Huanggang crossing, while cars holding permits for Shenzhen Bay, Huanggang, Heung Yuen Wai, Man Kam To or Sha Tau Kok may use Shenzhen Bay during those early hours to help divert traffic. The Immigration Department, the police, Customs and the MTR Corporation will set up a joint command centre at Lo Wu, and the department will maintain close communication with mainland authorities, the working group said.
-
-
----
-### CHP chief calls on parents to get their kids flu jabs
-
-*2026-12-23 12:46*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882572_1_20261223124642.jpg&q=75"></div>
-
-The CHP is urging parents who have not yet vaccinated their children to ensure they get their flu jabs. File photo: RTHK
-
-The Controller of the Centre for Health Protection Edwin Tsui on Wednesday called on parents to get their children, especially young ones, vaccinated against flu. His call came after a three-year-old girl with an underlying illness was reportedly in critical condition after contracting influenza. "The child's condition is still serious, and she is still in critical condition," Tsui said on an RTHK programme. He said the girl's school had held an outreach vaccination session in October, but she did not take part, and she was not vaccinated at a clinic afterwards. Tsui said parents sometimes underestimate influenza. Of the 32 severe paediatric flu cases recorded this season, five have died and two are critical, he said, with more than 90 percent of cases involving risk factors such as an underlying illness or no vaccination. He also pushed back on the idea that sickly children should avoid the jab. "There is hardly any serious disease that makes a person unsuitable for a flu jab," he said. "Those allergic to a particular vaccine could use a nasal spray version instead." Tsui also said child uptake remains a concern. Outreach sessions at schools finished before mid-October, with only about a dozen schools not taking part, with the jab rate in primary and secondary schools was around 60 to 70 percent. That leaves three to four in 10 children unvaccinated despite the school programme, he said, urging parents to bring their children to a private doctor, where vaccines are plentiful. One group worries him most: babies aged six months to two years, whose vaccination rate is "less than 20 percent". On the wider trend, Tsui said Hong Kong entered flu season in late June and has stayed at a very high level since, peaking around September before a slow decline in November. But since late November, cases have risen for three straight weeks, with the positivity rate climbing to over nine percent, from around five to six percent two to three weeks ago, against a peak of about 10 to 11 percent earlier this year. He said the flu season had already run 27 weeks, or about seven months, and would be longer than the seven-month season seen in 2024. "Usually around Christmas, and after the Lunar New Year holidays, once schools reopen, we often see that flu transmission gets much worse. So, seeing such a rapid surge right at this point, I believe this year's flu season will actually exceed these seven months, making it a rather prolonged one," he said. Tsui advised anyone with respiratory symptoms to avoid crowded places and gatherings, and to wear a mask if they do go out, warning that people who are not vaccinated can carry the virus home to children, babies and the elderly.
-
-
----
-### Govt proposes licensing regime for claw machines
-
-*2026-12-23 12:25*
-
-The government has proposed amending the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. The bill will be tabled for first reading in the Legislative Council on January 6, and an 18-month administrative adaptation period will be set after the new law takes effect. Once the amendment is passed, shops operating claw machines will need to apply for a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the proposal, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "The main reason we're regulating this is to reduce the 'betting small to win big' element and lower the risk of people becoming addicted," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. Shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers, Li said. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.

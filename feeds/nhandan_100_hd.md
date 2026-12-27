@@ -2,7 +2,7 @@
 
 *2026-12-27 16:12｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA/bithu.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA/bithu.jpg.webp"></div>
 
 入选宁平省2026年全国优秀党支部书记受表彰名单的三名个人之一，嘉丰乡春权建设有限责任公司党支部书记、经理阮文权先生为公司党支部赢得了荣誉。更重要的是，这一成绩充分彰显了非国有企业党建工作的强大生命力，为推动该模式继续在当地得到推广注入了动力。
 
@@ -76,7 +76,7 @@
 
 出席活动的各位领导、代表。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWqkdEPIlqo4-ErkFbNqCrd/cand6.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWqkdEPIlqo4-ErkFbNqCrd/cand6.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 出席活动的代表。
 
@@ -100,11 +100,11 @@
 
 苏林总书记、国家主席在侦查安全力量传统日75周年纪念典礼上发表讲话。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXd0hOPku2KV59rkDgzh8nv/cand0.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXd0hOPku2KV59rkDgzh8nv/cand0.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席向公安部安全调查局授予“人民武装力量英雄”称号。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif"></div>
 
 苏林总书记、国家主席同各位代表合影留念。
 
@@ -124,7 +124,7 @@
 
 会见中，黎明兴总理对广西经济社会发展成就表示祝贺，相信广西落实好中国党和国家提出的战略定位，早日建成繁荣富裕、美丽和谐的社会主义现代化自治区。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN/quangtay1.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN/quangtay1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 出席会见的黎明兴总理与越南高级代表团。（图：何清江 摄）
 
@@ -694,71 +694,13 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 
 ---
-### 河内圣诞氛围洋溢【组图】
-
-*2026-12-24 11:33｜更新：2026-12-24 12:21｜Nhan Dan Online*
-
-随着2026年圣诞节临近，河内多条街道装饰一新，处处洋溢着浓浓的节日气息。大批市民和游客前往各条街道和购物中心选购装饰品、观光拍照，沉浸在弥漫于首都各处的温馨圣诞氛围之中。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_foXtGIQqcIHDBlL--Ll52D/2-4890.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-圣诞主题景观吸引市民和游客驻足观赏、拍照。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_csddWgIFVMjlkPfP0drzaw/3-6890.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-众多外国游客在教堂周边漫步、拍照留念。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_f9glRgU7hCq3yZxyfllxZb/4-6985.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-外国游客一家在河内大教堂前合影留念。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fxASV4pqTUW438qsYgifJ1/5-3781.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-众多外国游客在教堂周边漫步、拍照留念。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cgI9wt9QDafBLgj42RDDcI/6-541.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-河内大教堂一带吸引众多年轻人前来拍照留念。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cJZF4grx2znQB_4OoAz0Qc/7-9304.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-外国游客兴致勃勃地与越南民众合影，共享圣诞季的欢乐氛围。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cZSTJ4An4IU0JtViZtSyOn/8.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-行马街色彩斑斓，洋溢着浓厚的圣诞节日气氛。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cdrCg5vISHsAV4ZEvFidNp/9.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-外国游客在行马街选购纪念品。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eZG0M4mwcfD2cFuB62Tolw/10.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-咸龙教堂灯火辉煌，迎接圣诞夜的到来。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eip5HnH9_DzjMOUKcp3Nlt/1-5455.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-商场装饰风格简约，却依然绚丽多彩。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM/12.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-众多外国游客漫步街头，共享2026年圣诞节的欢乐氛围。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cbSd71Y8bUilzztCiPCOlV/13.jpg.avif?w=1200&ssl=1&quality=75"></div>
-
-咖啡馆的装饰别具特色，引人注目。
-
-標籤：圣诞节、河内大教堂、河内市民、游客、观光拍照、'圣诞节、观光拍照'
-
-
----
 ### 打造澜湄合作“金色样板” 拓展滇越合作发展新空间
 
 *2026-12-25 10:21｜Nhan Dan Online*
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴将赴华出席湄公河—澜沧江合作第五次领导人会议。值此之际，云南省社会科学院中国（昆明）南亚东南亚研究院越南研究所所长王育谦接受越南《人民报》驻华记者专访时高度评价澜湄合作十年成果与越南的角色和作用，期待黎明兴总理此访圆满成功，越南与云南的合作不断走深走实。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w/261225-van-nam.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w%2F261225-van-nam.jpg.webp&q=75"></div>
 
 谈到澜湄合作十年成果与越南的角色和作用时，王育谦所长认为，澜湄合作十年间已从倡议成长为区域合作的“金色样板”。其成果可从三个方面体现。其一，发展动能方面，中国与湄公河五国贸易额突破5000亿美元，较十年前增长150%，约占中国同东盟贸易额的一半；其二，安全与治理方面，“平安澜湄行动”与湄公河联合巡逻执法持续运行，跨境网赌电诈打击与水文信息共享机制逐步成型；其三，制度与人文合作方面，六国共同建立了包括领导人会议、外长会、高官会、联合工作组会在内的多层次、宽领域合作架构。
 
@@ -785,6 +727,64 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 王育谦所长说到，2025年云南与越南双边贸易额为31.3亿美元，双边合作潜力、增量空间巨大。滇越双方具操作性的抓手主要有三点：其一，铁路与口岸的联动升级，老街—河口国际铁路口岸建设、老街—河内—海防标准轨铁路的推进，以及口岸通关效率的提升；其二，电力互联的规模化。云南与越南局部地区已实现电力互联互通，跨境电力贸易累计规模可观，但在澜湄合作框架下将电力合作从“局部互联”推向“区域绿电交易机制”的潜力尚未充分释放；其三，农产品与冷链物流的规则衔接，缩短越南鲜果检疫时间、打造农产品快速通关“绿色通道”。澜湄合作为滇越合作提供了议题转化落地的多边合作性平台。（完）
 
 標籤：中国、王育谦、澜湄合作、'中国、澜湄合作'
+
+
+---
+### 河内圣诞氛围洋溢【组图】
+
+*2026-12-24 11:33｜更新：2026-12-24 12:21｜Nhan Dan Online*
+
+随着2026年圣诞节临近，河内多条街道装饰一新，处处洋溢着浓浓的节日气息。大批市民和游客前往各条街道和购物中心选购装饰品、观光拍照，沉浸在弥漫于首都各处的温馨圣诞氛围之中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_foXtGIQqcIHDBlL--Ll52D%2F2-4890.jpg.avif&q=75"></div>
+
+圣诞主题景观吸引市民和游客驻足观赏、拍照。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_csddWgIFVMjlkPfP0drzaw%2F3-6890.jpg.avif&q=75"></div>
+
+众多外国游客在教堂周边漫步、拍照留念。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_f9glRgU7hCq3yZxyfllxZb%2F4-6985.jpg.avif&q=75"></div>
+
+外国游客一家在河内大教堂前合影留念。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fxASV4pqTUW438qsYgifJ1%2F5-3781.jpg.avif&q=75"></div>
+
+众多外国游客在教堂周边漫步、拍照留念。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cgI9wt9QDafBLgj42RDDcI%2F6-541.jpg.avif&q=75"></div>
+
+河内大教堂一带吸引众多年轻人前来拍照留念。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cJZF4grx2znQB_4OoAz0Qc%2F7-9304.jpg.avif&q=75"></div>
+
+外国游客兴致勃勃地与越南民众合影，共享圣诞季的欢乐氛围。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cZSTJ4An4IU0JtViZtSyOn%2F8.jpg.avif&q=75"></div>
+
+行马街色彩斑斓，洋溢着浓厚的圣诞节日气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cdrCg5vISHsAV4ZEvFidNp%2F9.jpg.avif&q=75"></div>
+
+外国游客在行马街选购纪念品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eZG0M4mwcfD2cFuB62Tolw%2F10.jpg.avif&q=75"></div>
+
+咸龙教堂灯火辉煌，迎接圣诞夜的到来。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eip5HnH9_DzjMOUKcp3Nlt%2F1-5455.jpg.avif&q=75"></div>
+
+商场装饰风格简约，却依然绚丽多彩。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM%2F12.jpg.avif&q=75"></div>
+
+众多外国游客漫步街头，共享2026年圣诞节的欢乐氛围。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cbSd71Y8bUilzztCiPCOlV%2F13.jpg.avif&q=75"></div>
+
+咖啡馆的装饰别具特色，引人注目。
+
+標籤：圣诞节、河内大教堂、河内市民、游客、观光拍照、'圣诞节、观光拍照'
 
 
 ---
@@ -1428,7 +1428,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 在纪念活动上，与会代表共同回顾了65年前胡志明主席视察中央体育中专（即北宁体育大学前身）这一历史性时刻。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh/261227a02.png.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh/261227a02.png.avif?w=1200&ssl=1&quality=75"></div>
 
 与会代表在北宁体育大学校史馆合影。（图片来源：NH）
 
@@ -2404,38 +2404,6 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 
 ---
-### 越共中央总书记、国家主席苏林：聚焦解决涉及人民群众切身利益的问题
-
-*2026-12-25 16:29｜Nhan Dan Online*
-
-12月25日上午，越共中央政治局、中央书记处同越南祖国阵线和中央各群众团体党委常委会在河内举行工作会议，总结2026年民情及群众工作情况。越共中央总书记、国家主席苏林主持会议。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jl70pXsZUiw5WHGHXY3bB_8J-EiPuD2kk4_qeYTS7rkw/2512lam.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-据越通社报道，越共中央总书记、国家主席苏林代表中央政治局、中央书记处在会议总结讲话中强调，2026年，随着国家经济保持高增长，人民的物质和精神生活持续改善；人民对党、国家以及国家发展前景的信心不断增强；爱国精神与奋发向上的渴望得到充分彰显。
-
-然而，各级党委、党组织和国家机关必须经常反躬自省，检视自身各项方针政策及组织实施情况；同时，切实做好政策宣传与解读工作，使人民群众充分理解、认同并支持政策的落地执行。
-
-关于群众工作，苏林总书记、国家主席表示，中央政治局、中央书记处高度评价2026年整个政治体系在群众工作中付出的努力和取得的成效，其中包括民运、祖国阵线及各群众团体系统发挥的重要作用。上述机关在健全组织机构、创新工作方式、凝聚人民群众、关爱民生、帮扶困难群体等方面作出了不懈努力，为国家整体成就作出了积极贡献。
-
-苏林总书记、国家主席指出，面对民情发生的深刻变化，整个政治体系尤其是民运、祖国阵线及各群众团体机关的群众工作必须作出与之相适应的革新；必须切实克服形式主义、行政化、脱离实际、脱离群众等弊端；绝不能让工作内容和方式滞后于社会的快速变革。
-
-关于2027年及今后工作任务，中央政治局、中央书记处明确指出，必须大力革新群众工作思维。不仅要切实做好将方针政策送到人民群众身边的工作，还要切实将生活实践、人民群众的智慧、心声和愿望融入方针政策的制定过程；要更加深入地了解群众、更多地倾听群众、更好地关爱群众，并充分保障人民当家作主的权利。
-
-要不断提升民情研究、评估和预测能力；必须及早发现新出现的问题、政策中的不足以及人民生活中的困难，及时提出参谋意见并予以解决，切忌等到问题复杂化才予以重视。
-
-苏林总书记、国家主席强调，要推动群众工作深入基层，聚焦解决涉及人民群众切身利益的问题。要特别关心困难群体、弱势群体和易受伤害群体，在国家发展进程中不让任何人掉队；必须从根本上解决消极的思想问题和社会情绪问题。
-
-中央政治局、中央书记处要求，切实革新民运、祖国阵线及各群众团体机关的工作内容和方式；履行好代表人民群众、维护人民群众正当合法权益的职能；创造有利条件，让人民群众更加广泛、更加切实地参与国家及社会共同事务。
-
-关于当前急需开展的工作，中央政治局、中央书记处要求中央民运、祖国阵线及各群众团体党委领导和指导革新民情掌握、评估与报告机制；梳理并确定2027年需集中解决的人民群众最重大、最紧迫的问题；全面梳理祖国阵线及各群众团体的工作内容、活动方式、竞赛运动及各项号召活动；同步完善与民运、祖国阵线工作相关的体制和组织机构，确保从中央到基层的高度统一。
-
-中央政治局、中央书记处责成中央民运、祖国阵线及各群众团体党委同各有关机关协调配合，将上述任务具体化，并切实有效地组织实施。（完）
-
-標籤：越共中央总书记、国家主席苏林、民情、群众工作、形式主义、群众心声、聚焦基层民生、不让任何人掉队、'越共中央总书记、不让任何人掉队'
-
-
----
 ### 2027越南APEC年：主动提出倡议 打造民间外交的具体成果
 
 *2026-12-25 23:01｜更新：2026-12-26 06:02｜Nhan Dan Online*
@@ -2461,6 +2429,38 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 此前，越南友好组织联合会副主席童辉纲在会上发言时建议，将民间外交“合作伙伴地图”打造成为共享的管理与信息工具，以精准识别国际关系网络中的优势与空白，针对不同目标遴选合适的合作伙伴，进一步提升外交系统各单位之间的协同效能。（完）
 
 標籤：2027 APEC“越南年”、越南工商联合会、亚太经合组织工商领导人峰会、亚太经合组织工商咨询理事会、'2027 APEC“越南年”、亚太经合组织工商咨询理事会'
+
+
+---
+### 越共中央总书记、国家主席苏林：聚焦解决涉及人民群众切身利益的问题
+
+*2026-12-25 16:29｜Nhan Dan Online*
+
+12月25日上午，越共中央政治局、中央书记处同越南祖国阵线和中央各群众团体党委常委会在河内举行工作会议，总结2026年民情及群众工作情况。越共中央总书记、国家主席苏林主持会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jl70pXsZUiw5WHGHXY3bB_8J-EiPuD2kk4_qeYTS7rkw%2F2512lam.jpg.webp&q=75"></div>
+
+据越通社报道，越共中央总书记、国家主席苏林代表中央政治局、中央书记处在会议总结讲话中强调，2026年，随着国家经济保持高增长，人民的物质和精神生活持续改善；人民对党、国家以及国家发展前景的信心不断增强；爱国精神与奋发向上的渴望得到充分彰显。
+
+然而，各级党委、党组织和国家机关必须经常反躬自省，检视自身各项方针政策及组织实施情况；同时，切实做好政策宣传与解读工作，使人民群众充分理解、认同并支持政策的落地执行。
+
+关于群众工作，苏林总书记、国家主席表示，中央政治局、中央书记处高度评价2026年整个政治体系在群众工作中付出的努力和取得的成效，其中包括民运、祖国阵线及各群众团体系统发挥的重要作用。上述机关在健全组织机构、创新工作方式、凝聚人民群众、关爱民生、帮扶困难群体等方面作出了不懈努力，为国家整体成就作出了积极贡献。
+
+苏林总书记、国家主席指出，面对民情发生的深刻变化，整个政治体系尤其是民运、祖国阵线及各群众团体机关的群众工作必须作出与之相适应的革新；必须切实克服形式主义、行政化、脱离实际、脱离群众等弊端；绝不能让工作内容和方式滞后于社会的快速变革。
+
+关于2027年及今后工作任务，中央政治局、中央书记处明确指出，必须大力革新群众工作思维。不仅要切实做好将方针政策送到人民群众身边的工作，还要切实将生活实践、人民群众的智慧、心声和愿望融入方针政策的制定过程；要更加深入地了解群众、更多地倾听群众、更好地关爱群众，并充分保障人民当家作主的权利。
+
+要不断提升民情研究、评估和预测能力；必须及早发现新出现的问题、政策中的不足以及人民生活中的困难，及时提出参谋意见并予以解决，切忌等到问题复杂化才予以重视。
+
+苏林总书记、国家主席强调，要推动群众工作深入基层，聚焦解决涉及人民群众切身利益的问题。要特别关心困难群体、弱势群体和易受伤害群体，在国家发展进程中不让任何人掉队；必须从根本上解决消极的思想问题和社会情绪问题。
+
+中央政治局、中央书记处要求，切实革新民运、祖国阵线及各群众团体机关的工作内容和方式；履行好代表人民群众、维护人民群众正当合法权益的职能；创造有利条件，让人民群众更加广泛、更加切实地参与国家及社会共同事务。
+
+关于当前急需开展的工作，中央政治局、中央书记处要求中央民运、祖国阵线及各群众团体党委领导和指导革新民情掌握、评估与报告机制；梳理并确定2027年需集中解决的人民群众最重大、最紧迫的问题；全面梳理祖国阵线及各群众团体的工作内容、活动方式、竞赛运动及各项号召活动；同步完善与民运、祖国阵线工作相关的体制和组织机构，确保从中央到基层的高度统一。
+
+中央政治局、中央书记处责成中央民运、祖国阵线及各群众团体党委同各有关机关协调配合，将上述任务具体化，并切实有效地组织实施。（完）
+
+標籤：越共中央总书记、国家主席苏林、民情、群众工作、形式主义、群众心声、聚焦基层民生、不让任何人掉队、'越共中央总书记、不让任何人掉队'
 
 
 ---
@@ -2829,12 +2829,6 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 *2026-12-23 21:14｜更新：2026-12-23 22:10｜Nhan Dan Online*
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴中国出席湄公河—澜沧江合作第五次领导人会议。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3VYEdKk0FZfApprVLni_jJ_qCQ0WvAxDacU64z4HPug/dsc-982.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月21日星期一 22:20
-
-12月21日，越共中央政治局委员、越南公安部部长梁三光大将在河内与柬埔寨王国政府副首相、国家禁毒委主席奈萨文举行会谈。
 
 標籤：越南政府总理黎明兴、中华人民共和国国务院总理李强、湄公河—澜沧江合作、'越南政府总理黎明兴、湄公河—澜沧江合作'
 

@@ -1,3 +1,45 @@
+### 马来西亚国阵同意续留安华政府
+
+*2026-12-27 10:20｜更新：2026-12-27 10:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601200.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社吉隆坡27日电） 马来西亚具影响力政治联盟「国民阵线」领导人暨联盟主要政党巫统主席阿末扎希今天表示，他与国家元首苏丹伊布拉欣会面后，同意继续留在首相安华的团结政府。
+
+「国民阵线」（Barisan Nasional，BN）1周前撤回对安华（Anwar Ibrahim）政府的支持，拒绝担任任何内阁职务。但其后伊布拉欣（Ibrahim）为确保国内政局稳定，谕令所有正副部长留任，包括来自国阵的内阁成员。
+
+兼任马来西亚副首相的阿末扎希（Ahmad Zahid Hamidi）今天在Instagram发文表示：「陛下谕令我与所有国阵同僚继续履行职责，我谨以谦卑之心向陛下致上最深谢意。」他还说，这么做是「将国家稳定、联邦政府的延续及人民福祉置于优先」。
+
+安华领导的「希望联盟」（Pakatan Harapan）在2022年大选未能取得足够组阁席次，导致安华在国家元首期待下与昔日政敌巫统（UMNO）及国阵结盟。但在最近几场州选举双方出现分裂迹象，国阵和巫统皆推派自家候选人。
+
+由于马来西亚距离最晚须在2028年2月举行大选仅剩约1年时间，国阵上周撤回对安华政府的支持，令他面临执政联盟摇摇欲坠困境。
+
+尽管安华表示，他的政府持续在国会「掌握稳固多数」；但巫统要求安华解散国会提前大选，以取得新的民意授权。
+
+阿末扎希在晋见伊布拉欣后还透露，大选可能最晚在明年6月举行。
+
+
+---
+### 尼泊尔东部直升机坠毁　警方寻获4具遗体
+
+*2026-12-27 09:50｜更新：2026-12-27 10:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601124.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社加德满都27日电） 尼泊尔警方表示，1架直升机今天在尼泊尔东部坠毁，机上包含飞行员在内的4人全数罹难。
+
+尼泊尔飞安纪录欠佳，过去数十年陆续发生多起小型飞机与直升机坠毁事故，造成人员丧命。
+
+尼泊尔多拉卡区（Dolakha）官员阿雅尔（Ramesh Aryal）表示，西姆里克航空（Simrik Air）1架直升机原订飞往区内1座水力发电厂，却在比古村（Bigu）坠毁。多拉卡区接壤中国西藏自治区。
+
+多拉卡区警方发言人卡德卡（Santosh Kumar Khadka）在案发现场告诉法新社：「我们已在塔马科西河（Tamakoshi River）河岸寻获全部4具罹难者遗体。」
+
+西姆里克航空总经理约希（Muralidhar Joshi）表示，这架直升机载有3名水力发电工程师和部分建材。
+
+加德满都机场救援协调中心（Rescue Coordination Centre）官员坎乃尔（Pramila Khanal）表示，事故详情及坠机原因尚不清楚。
+
+
+---
 ### 塞尔维亚总统大选登场　学生运动寻求巩固胜果
 
 *2026-12-27 06:50｜更新：2026-12-27 07:05｜SWI swissinfo.ch*
@@ -96,7 +138,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600361.jpg%3Fver%3Da6647f86&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600361.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社波哥大26日电） 哥伦比亚总统艾思普雷雅为因应不断扩大的财政赤字，下令缩减40%政府编制，预定2027年6月前达标。但专家质疑多数法定支出无法削减，此一瘦身幅度恐难达成。
 
@@ -122,7 +164,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600375.jpg%3Fver%3D6b152e83&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600375.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那26日电） 在外界日益揣测美国可能对古巴采取军事行动之际，国营「格兰玛报」（Granma）报导，总统狄亚士-卡奈（Miguel Diaz-Canel）今天宣示，面对美方侵略绝不投降。
 
@@ -144,7 +186,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600389.jpg%3Fver%3D4009ff7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600389.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社日内瓦26日电） 欧洲安全暨合作组织（OSCE）轮值主席国瑞士今天表示，已就未来领导层达成协议，挪威将于2027年接任主席国，其后依序由亚塞拜然、奥地利与亚美尼亚接力。
 
@@ -166,7 +208,7 @@
 
 *2026-12-27 02:50｜更新：2026-12-27 03:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600345.jpg%3Fver%3Dfc9a4fbb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600345.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿26日电） 美军在过去一天内，至少将22架空中加油机调往佛罗里达州，同时派遣搜救机与大型军舰逼近古巴外海，外界认为美军对古巴动武的机会持续上升。
 
@@ -196,7 +238,7 @@
 
 *2026-12-27 01:05｜更新：2026-12-27 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600287.jpg%3Fver%3D58ade1d1&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600287.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷26日电） 继一周前，一场反对新任总理艾森科特（Gadi Eisenkot）政府的集会演变为暴力冲突后，数千人今天再度响应以色列前总理尼坦雅胡（Benjamin Netanyahu）号召，走上特拉维夫（Tel Aviv）街头。
 
@@ -220,7 +262,7 @@
 
 *2026-12-27 00:20｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600245.jpg%3Fver%3Df3228d38&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600245.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华沙26日电） 波兰国防部长科西尼亚克-卡梅什（Wladyslaw Kosiniak-Kamysz）在社群平台X发文表示，一架疑似来自俄罗斯的无人机，今天晚间坠落波兰东南部一处农田。
 
@@ -244,7 +286,7 @@
 
 *2026-12-27 00:05｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600231.jpg%3Fver%3Dc6d70454&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600231.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷26日电） 以色列军方今天表示，以军空袭黎巴嫩首都贝鲁特以南，锁定真主党军事部门首长。军方消息人士指出，目前尚未确认他是否身亡。
 
@@ -266,7 +308,7 @@
 
 *2026-12-26 22:35｜更新：2026-12-26 23:16｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600171.jpg%3Fver%3D56793088&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600171.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿/迈阿密26日电） 法新社今天检视航班资料发现，过去24小时内，美军已从全国各地调动近20架空中加油机，至距古巴仅咫尺之遥的佛罗里达州。
 
@@ -282,7 +324,7 @@
 
 *2026-12-26 22:05｜更新：2026-12-26 23:15｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600157.jpg%3Fver%3Dd58cdc11&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600157.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅26日电） 乌克兰总统泽伦斯基今天指出，耶诞节停火结束后，俄罗斯「几乎立刻」以飞弹与无人机猛轰乌克兰，导致基辅数以千计民众在低温中无暖气可用；他并警告俄方可能在跨年前发动「大规模」攻击。
 
@@ -298,7 +340,7 @@
 
 *2026-12-26 22:05｜更新：2026-12-26 22:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600114.jpg%3Fver%3Dbe460147&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600114.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社利雅德26日电） 沙乌地阿拉伯当局表示，叶门叛军「青年运动」发射的一枚飞弹遭拦截后，其坠落残骸今天在沙国首都利雅德造成2名妇女丧生、24人受伤。同时，获伊朗支持的青年运动也通报沙国对叶门发动致命空袭。
 
@@ -839,37 +881,3 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 查尔斯三世的小儿子哈利王子（Prince Harry）也将缺席这场礼拜，预计改与妻子梅根马克尔（Meghan Markle）的母亲在美国共度耶诞假期。
 
 哈利、梅根和两名子女今夏搬回英国，距离他们与王室爆发激烈决裂已过6年。他们虽已与查尔斯三世会面，但哈利与兄长威廉王子（Prince William）关系仍疏远。
-
-
----
-### 巴黎郊区男子从公寓3楼丢下双胞胎女婴　当地民众震怒
-
-*2026-12-25 10:05｜更新：2026-12-25 10:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596123.jpg%3Fver%3Da917134c&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社法国庞坦24日电） 法国巴黎郊区居民昨天目睹一名48岁男子，将一对3个月大双胞胎女婴从3楼窗户丢下，造成1人丧命、1人伤势危急。法国当局今天设立心理辅导小组，协助当地民众。
-
-法新社报导，这起事件发生在昨天，地点是巴黎郊区庞坦（Pantin）。事发后，目击者殴打该名男子，他因伤势严重被送往医院。这名男子并非两名女婴的父亲。
-
-20岁学生萨拉巴南（Jerome Sarabanan）说，他走出自己住的建筑物时，看见「该名男子倒在地上，浑身是血」，消防人员则在一旁照料两名女婴。
-
-检察官德博谢尔（Alexandre de Bosschere）指出，该名男子后来从医院移送警方拘留，警方目前以故意杀害未成年人罪嫌调查此案。
-
-约有100名居民今天聚集在事发大楼附近，对这起事件表达震惊与愤怒。
-
-德博谢尔表示，事发大楼附近的一处区政中心已设有心理紧急应变小组，协助「目睹这起悲剧的民众」。
-
-
----
-### 叙利亚首都汽车炸弹攻击　酿3死7伤
-
-*2026-12-25 09:35｜更新：2026-12-25 10:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596091.jpg%3Fver%3D663d2a01&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社大马士革25日电） 叙利亚当局表示，首都大马士革一处高级地段昨天发生爆炸，造成3人丧命。一名安全部门消息人士指出，这是一起汽车炸弹攻击。
-
-叙利亚国营电视台报导，大马士革梅泽赫区（Mazzeh）一辆计程车发生爆炸。该区设有多国大使馆及联合国办公室，爆炸地点邻近一处安全检查站。 官媒叙利亚新闻社（SANA）引述卫生部指出，这起爆炸造成3人死亡、7人受伤。
-
-上述两家媒体均未说明爆炸原因，但前述不具名安全部门消息人士告诉法新社，该辆计程车后车厢内放置的爆裂装置发生爆炸。

@@ -452,6 +452,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 韩国海军近日实施今年第二次独岛防御演习
@@ -752,6 +754,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
+
 
 ---
 ### 朝鲜劳动党九届三中全会实施党政军高层人事调整
@@ -803,6 +807,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 *2026-12-24 15:33｜中文新闻组*
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---

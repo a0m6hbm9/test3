@@ -1,12 +1,36 @@
+### Suspected illegal filling station catches fire
+
+*2026-12-27 18:11*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882999_1_20261227180304.jpg&q=75"></div>
+
+The fire lasted for about 40 minutes before it was put out. Photo: RTHK
+
+The Fire Services Department said a blaze at a suspected illegal fuel-filling station at Hung Shui Kiu on Sunday morning damaged five vehicles. Firefighters were alerted to the No. 1 alarm fire at 9.22am, and the fire was extinguished in about 40 minutes. Five private cars were severely burnt. “The Fire Services Department found six fuel tanks in a container on site, which held around 3,500 litres of suspected petrol with a market value of HK$100,000, as well as a batch of refuelling tools including fuel nozzles, fuel metres and fuel pumps,” Law Tsun-fung, station officer of the department’s Fire Protection Task Force, said in a media briefing. “The department has reason to believe the site is an illegal fuel-filling station. “The Fire Services Department stresses that illegal refuelling activities are serious offences, and the department will continue to investigate the relevant offences and the cause of the fire.” Emergency personnel found a man about 600 metres from the site with a blackened face and multiple burns on his body. He was sent to Tuen Mun Hospital for treatment, and police are investigating if his injuries were related to the fire.
+
+
+---
+### Serbians elect a new president
+
+*2026-12-27 17:47*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882997_1_20261227174755.jpg&q=75"></div>
+
+Radomir Saicic casts his ballot in a polling station in Belgrade. He's widely seen as the frontrunner in the presidential election. Photo: Reuters
+
+Serbians go to the polls on Sunday in a presidential election overshadowed by a deadly arms factory blast, with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The vote comes three months after nationalist leader Aleksandar Vucic – who dominated Serbian politics for 14 years – cut short his second presidential term to run for prime minister, only to suffer a crushing defeat in parliamentary elections. The October 25 vote handed the student-led movement a clear parliamentary majority after nearly two years of anti-corruption protests sparked by a deadly railway station disaster in 2024. More than 6.4 million people are eligible to vote at some 8,300 polling stations, which opened at 7am local time (0600 GMT). Serbia's president serves a five-year term in a largely ceremonial role but nominates prime ministers and commands the armed forces. If no candidate secures more than 50 percent of the votes cast, the two leading contenders will face each other in a run-off. Voters will choose from three candidates, the smallest presidential field in nearly 25 years. The students' pick, Radomir Saicic, a 65-year-old chemistry professor and political newcomer, is widely seen as the frontrunner, riding the momentum of the movement's parliamentary victory, despite a lack of pre-election opinion polls. One of his rivals is political veteran Ivica Dacic, the outgoing interior minister and Socialist Party leader, a longtime coalition partner of Vucic who is running without his backing. The third candidate is businessman Bogoljub Karic, whose political movement was also an ally of Vucic. Unlike October's parliamentary election, the presidential race has seen little visible campaigning. That is largely due to the December 12 blast that devastated the town of Baric, killing at least 20 people, injuring nearly 1,800 and leaving hundreds homeless. All three candidates suspended campaigning after the tragedy. Public attention has since shifted to the aftermath of the blast and to Western media reports suggesting Russia's GRU military intelligence agency may have been behind the explosion. Moscow has denied the allegations, while Serbian authorities have yet to establish the cause of the explosion. The campaign has also been subdued by the absence of Vucic's Serbian Progressive Party (SNS), which opted neither to field nor endorse a candidate. "I don't think there is any point in us running in the election," Vucic, who was constitutionally barred from seeking a third term, said in early December. Polls close at 8pm local time (1900 GMT). (AFP)
+
+
+---
 ### 'IP key to cultural, creative and tourism development'
 
 *2026-12-27 16:36*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882990_1_20261227163635.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882990_1_20261227163635.jpg&q=75"></div>
 
 Rosanna Law (centre) says IP is crucial for cultural, creative and tourism development. Photo: RTHK
 
-Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the government will keep working with various stakeholders to offer tourists experiences that they can't find anywhere else. She made the remarks at the launch ceremony for a large-scale balloon parade at the Kai Tak Sports Park, noting that the event marked its largest-scale ever by featuring 17 giant balloons and 20 world-renowned and local IP characters this time. “IP has taken the world by storm, bringing us a lot of joy and serving as an important driving force for cultural, creative and tourism development,” the minister said. “The government will continue to join hands with the industry to support the hosting of more major events with Hong Kong-characteristics, so as to encourage tourists to come here to enjoy unique IP offerings only in Hong Kong.” With the wave of events held in December, including the largest-ever New Year’s Eve fireworks display that will see more than 50,000 fireworks across Victoria Harbour, Law said she is confident visitor arrivals will surpass 55 million for the whole year.
+Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the government will keep working with various stakeholders to offer tourists experiences they can't find anywhere else. She made the remarks at the launch ceremony for a large-scale balloon parade at the Kai Tak Sports Park, noting that the event marked its largest-scale ever by featuring 17 giant balloons and 20 world-renowned and local IP characters this time. “IP has taken the world by storm, bringing us a lot of joy and serving as an important driving force for cultural, creative and tourism development,” the minister said. “The government will continue to join hands with the industry to support the hosting of more major events with Hong Kong-characteristics, so as to encourage tourists to come here to enjoy unique IP offerings only in Hong Kong.” With the wave of events held in December, including the largest-ever New Year’s Eve fireworks display that will see more than 50,000 fireworks across Victoria Harbour, Law said she is confident visitor arrivals will surpass 55 million for the whole year.
 
 
 ---
@@ -14,7 +38,7 @@ Secretary for Culture, Sports and Tourism Rosanna Law said on Sunday that the go
 
 *2026-12-27 15:51*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882986_1_20261227155147.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882986_1_20261227155147.jpg&q=75"></div>
 
 Bangladesh security forces guard the Benapole checkpoint, where Sheikh Hasina plans to return on Monday. Photo: Reuters
 
@@ -26,7 +50,7 @@ Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she ret
 
 *2026-12-27 13:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882981_1_20261227130859.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882981_1_20261227130859.jpg&q=75"></div>
 
 David Hui says the current flu outbreak is lasting longer than usual. Photo: RTHK
 
@@ -38,7 +62,7 @@ Respiratory health expert David Hui on Sunday said the flu outbreak in the city 
 
 *2026-12-27 12:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882976_1_20261227113946.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
 
 The Observatory called on the public to stay warm. File photo: RTHK
 
@@ -50,7 +74,7 @@ The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday 
 
 *2026-12-27 12:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882975_1_20261227113520.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
 
 Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
 
@@ -64,7 +88,7 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 
 Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882974_1_20261227113202.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
 
 The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
@@ -76,7 +100,7 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 
 *2026-12-27 10:56*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882972_1_20261227105630.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
 
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
@@ -88,7 +112,7 @@ Cuban President Miguel Diaz-Canel declared on Saturday that his country would no
 
 *2026-12-27 10:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882969_1_20261227103108.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
 
 Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
 
@@ -583,29 +607,3 @@ Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas
 As of 1715 GMT, there had been about 3,300 flights delayed across the US and more than 490 cancellations. File photo: Reuters
 
 A major winter storm was wreaking havoc during the busy US holiday travel period on Thursday, with heavy rain and winds prompting Christmas Eve flight disruptions in New York and elsewhere. Some airports in the US Midwest saw another day of meaningful delays after a difficult Wednesday, but the storm's shifting trajectory steered much of the worst weather to the East Coast. A woeful forecast prompted New Jersey Governor Mikie Sherrill to declare a pre-emptive state of emergency on Wednesday night. "Heavy rain will continue across New Jersey throughout the day, with the risk of flash, river, and coastal flooding," Sherrill, who has urged travellers to wait until Friday, said on X. Jenny Sullivan, who was originally supposed to travel from Salt Lake City on Thursday morning, flew to the East Coast overnight instead. We "were supposed to leave Salt Lake City this morning, but we moved our flight to a red-eye last night to try to make it before the storm hit," Sullivan said after landing in Boston. Near 1715 GMT, there were about 3,300 flights delayed nationwide and more than 490 cancellations, according to FlightAware. Flights bound for Newark, New Jersey, were delayed an average of nearly four hours due to wind, while departures were averaging a 30-minute pushback, according to a US Federal Aviation Administration (FAA) website. Heavy winds were also delaying flights to New York's JFK Airport. New York's third major airport, LaGuardia, so far had seen the cancellation of more than one-quarter of its flights and the delay of nearly 40 percent. Flights were suspended on Thursday morning for a few hours at both JFK and LaGuardia due to heavy wind, the FAA said. The National Weather Service's latest forecast points to heavy snow over the Great Lakes and mountains in the Great Plains, the Pacific Northwest and California. The weather service signalled it expects heavy rains in the North-east and the mid-Atlantic, while the agency flagged a risk of "extreme cold" in southern Arizona. Transportation Secretary Sean Duffy has said US air travel was set to experience its busiest holiday season in 20 years, with a record of nearly 50,000 flights scheduled for Wednesday alone. In total, more than 305,000 flights are scheduled between December 21 and 27, he said. US airlines were waiving change fees due to the storm, which forecasters see building through Christmas Eve, with Christmas Day looking clearer. Currently almost 275,000 customers have lost power, with New York the most impacted state, followed by Connecticut and Michigan, according to Electric Choice. (AFP)
-
-
----
-### Yemen's Houthis seize peak overlooking besieged city
-
-*2026-12-25 07:51*
-
-Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, seizing a key advantage in their long-...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882768_1_20261225005651.jpg&q=75"></div>
-
-The Houthis have captured Mount Al-Arous, which overlooks the strategically important city of Taiz. File photo: Reuters
-
-Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, seizing a key advantage in their long-running siege of the city and raising fresh humanitarian concerns for its residents. Since October, the Iran-backed group has redoubled its efforts to topple the holdout city – one of Yemen's largest and perched in rugged highlands – as hostilities intensified following the collapse of a years-long truce over the summer. The Houthis' latest advance gives them control of the high ground overlooking Taiz, raising fears that they might now push into the city itself. "Taiz will never surrender," said Noha, a 42-year-old mother of two living in the city, where she heard strikes all morning. But she worried what might happen if the Houthis brought the fighting into its streets, saying: "We won't even be able to find basic necessities because we won't be able to leave our homes." Late Wednesday, the Houthi-run Saba news agency cited a military source as saying the group "secured the summit of Mount Al-Arous and its surroundings." Four officials from Yemen's Saudi-backed government also said the Houthis had taken Al-Arous, the highest point in Taiz governorate. "The fall of the mountain is a heavy loss for us," one official said, adding: "The fighting against the Houthis will now move towards the city centre." The development will give the Houthis "military and firepower superiority over central Taiz and facilitate their advance toward the heart of the city," another official said. Since July, fighting has displaced more than 400,000 people in Yemen, over half of them from Taiz governorate, the International Organisation for Migration says. The Houthis have also regularly attacked Saudi Arabia, hitting skyscrapers, energy facilities and airports, while reporting deadly Saudi airstrikes on areas they control in Yemen. (AFP)
-
-
----
-### Ukraine ceasefire being observed 'on the whole'
-
-*2026-12-25 07:49*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882775_1_20261225015535.jpg&q=75"></div>
-
-Russian President Vladimir Putin told a TV interviewer there had been only minor infringements of the truce. Photo: Reuters
-
-Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Russian President Vladimir Putin said the ceasefire was being observed "on the whole" by both sides, but said there had been some minor infringements. Putin told a Russian television interviewer that there had been no artillery strikes, missile attacks or air strikes deep inside the territory of either country. "If there are some minor violations, they are not really significant, so we shall see what happens next. For now, both sides are observing it," he said. In his televised remarks, Putin said Moscow had received no proposal on observing the ceasefires other than during the three two-day periods. Ukrainian President Volodymyr Zelenskiy said most of the battlefield remained "calm", but a number of civilians had died in Russian attacks on the front line, without going into more details on casualties. He said the Russian violations included attacks by first-person-view drones and shelling, but that Moscow had not carried out any missile strikes, bombings or massive drone attacks. Moscow's Defence Ministry said its forces were "strictly observing" the ceasefire, but that it had recorded 346 Ukrainian violations, Russian news agency Interfax reported, without describing the incidents. Kyiv's General Staff did not directly address that assertion but said it had logged more than 100 Russian violations. It said Kyiv's forces were "ensuring the protection of our positions." The planned pauses in fighting follow an intensified air-strike campaign by Moscow against Ukraine's power grid and infrastructure, leaving cities in long periods of darkness. Russian attacks on cities including the capital Kyiv killed at least 20 people on Wednesday, before the truce started. Putin, meanwhile, said Russian forces, engaged in their long-running drive through Ukraine's eastern Donetsk region, were continuing to advance "very confidently, consistently, and effectively." (Reuters)
