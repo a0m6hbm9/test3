@@ -1,3 +1,31 @@
+### 乒超聯賽山東魏橋與山東魯能分獲男女團冠軍
+
+*2026-12-28 01:37*
+
+中國乒乓球俱樂部超級聯賽總決賽決賽，山東魏橋·向尚運動隊、山東魯能隊，分別獲得男團、女團冠軍。 比賽採用15局8勝制。在男團決賽，由王楚欽、梁靖崑、周啟豪等組成的山東魏橋隊對林詩棟領軍的上海地產集團隊，一直打到第五盤才分出勝負...
+
+乒超聯賽山東魏橋與山東魯能分獲男女團冠軍
+
+中國乒乓球俱樂部超級聯賽總決賽決賽，山東魏橋·向尚運動隊、山東魯能隊，分別獲得男團、女團冠軍。 比賽採用15局8勝制。在男團決賽，由王楚欽、梁靖崑、周啟豪等組成的山東魏橋隊對林詩棟領軍的上海地產集團隊，一直打到第五盤才分出勝負。 賽後王楚欽說，非常高興再次贏到冠軍，每一年不論在面對壓力，抑或對比賽的渴望方面，隊伍的團結與拼搏進取都是有目共睹，今年從聯賽到總決賽，自己的狀態亦慢慢變好，希望透過這一輪冬訓，能夠再上一個台階。 女團決賽同樣打到第五盤，由蒯曼、陳幸同領軍的山東魯能隊以8:5擊敗陳熠、石洵瑤帶領的上海中心隊。蒯曼賽後表示自己今年參加不少國際及國內比賽，心態與技戰術都有較全面提升。
+
+
+---
+### 俄羅斯稱繼續打擊烏克蘭軍工與能源設施及烏軍所用船隻
+
+*2026-12-28 01:27*
+
+俄羅斯國防部在當地星期日通報，俄軍繼續打擊烏克蘭軍工、能源設施及烏軍使用的船隻。 通報說俄軍在一夜之間，打擊位於扎波羅熱市的大型變壓器廠，以及捷爾諾波爾、羅夫諾、文尼察及赫梅利尼茨基州的4處變電站，有關設施為烏克蘭軍工企業提供設備及電力支持。此外，俄軍在黑海水域打擊了一艘為烏克蘭運送軍用物資的乾貨船。 另外，根據俄羅斯國防部消息，防空部隊一夜之間在別爾哥羅德、布良斯克及庫爾斯克等州份與地區，以及黑海上空攔截並摧毀超過150架烏克蘭定翼無人機。
+
+
+---
+### 澤連斯基稱烏克蘭首用國產彈道導彈打擊俄羅斯境內目標
+
+*2026-12-28 01:20*
+
+烏克蘭總統澤連斯基說，烏克蘭於當地星期日首次使用本土的彈道導彈，成功打擊俄羅斯境內目標。 澤連斯基在社交媒體發文說，今次打擊目標是俄羅斯布良斯克州一間工廠，這間工廠為俄方生產「伊斯坎德爾」導彈及「匕首」導彈的關鍵部件。帖文又說，實現烏克蘭彈道導彈的實戰運用是烏方今年的任務，已經達標。 澤連斯基曾於過去的星期二表示，烏克蘭當日首次使用國產彈道導彈，成功打擊俄方軍事目標，但未有透露目標的具體位置等細節。
+
+
+---
 ### 普京稱希望烏克蘭能實現和平　指與特朗普之間有默契
 
 *2026-12-28 00:52*
@@ -26,7 +54,7 @@
 
 *2026-12-28 00:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883020_1_20261228001941.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883020_1_20261228001941.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方重申會持續加強執法，全力打擊「黃牛」活動。（港台圖片）
 
@@ -38,7 +66,7 @@
 
 *2026-12-27 22:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883011_1_20261227195159.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883011_1_20261227195159.jpg?w=1200&ssl=1&quality=75"></div>
 
 在貝魯特以南地區，有民眾檢視建築物遭襲擊後的損毀情況。（路透社）
 
@@ -50,7 +78,7 @@
 
 *2026-12-27 22:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883019_1_20261227224556.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883019_1_20261227224556.jpg?w=1200&ssl=1&quality=75"></div>
 
 截至晚上9時，有超過109萬人次出入境。（施華駿攝）
 
@@ -62,7 +90,7 @@
 
 *2026-12-27 22:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883018_1_20261227223548.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883018_1_20261227223548.jpg?w=1200&ssl=1&quality=75"></div>
 
 慈康邨康健樓一個單位，晚上有電暖水袋充電期間，懷疑短路過熱起火。
 
@@ -74,7 +102,7 @@
 
 *2026-12-27 21:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883017_1_20261227220306.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883017_1_20261227220306.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方下午4時許接報，有途人發現一名男子倒斃在丹桂村路花園的長椅，初步調查死因無可疑。
 
@@ -86,7 +114,7 @@
 
 *2026-12-27 21:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883015_1_20261227213709.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883015_1_20261227213709.jpg?w=1200&ssl=1&quality=75"></div>
 
 國泰航空就事件對受影響乘客造成不便深表歉意。(港台圖片)
 
@@ -98,7 +126,7 @@
 
 *2026-12-27 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883014_1_20261227212138.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883014_1_20261227212138.jpg?w=1200&ssl=1&quality=75"></div>
 
 雅培宣布自願召回存在變質風險的52批次治療用營養品。（法新社資料圖片）
 
@@ -110,7 +138,7 @@
 
 *2026-12-27 20:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883004_1_20261227191349.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883004_1_20261227191349.jpg?w=1200&ssl=1&quality=75"></div>
 
 佩澤希齊揚表示，伊朗仍在堅定前行，確保各項物資供應。（路透社資料圖片）
 
@@ -122,7 +150,7 @@
 
 *2026-12-27 19:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883012_1_20261227200028.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883012_1_20261227200028.jpg?w=1200&ssl=1&quality=75"></div>
 
 漁護署表示，12月25至27日期間，每日平均有約1400人到訪破邊洲段。(港台圖片)
 
@@ -134,7 +162,7 @@
 
 *2026-12-27 19:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883002_1_20261227184911.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883002_1_20261227184911.jpg?w=1200&ssl=1&quality=75"></div>
 
 商務部新聞發言人表示，已依法得出最終調查結論，將適時公布。（港台圖片）
 
@@ -170,7 +198,7 @@
 
 *2026-12-27 19:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883007_1_20261227192541.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883007_1_20261227192541.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方發現8輛私家車及7輛電單車懷疑涉及非法改裝，涉嫌違例。(警方提供)
 
@@ -190,7 +218,7 @@
 
 *2026-12-27 18:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882996_2_20261227212100.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882996_2_20261227212100.jpg?w=1200&ssl=1&quality=75"></div>
 
 在石川縣金澤市，道路佈滿積雪，有民眾冒著大雪外出。（法新社）
 
@@ -238,11 +266,11 @@
 
 *2026-12-27 17:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882993_2_20261227203149.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882993_2_20261227203149.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪水橋洪亮路一個車庫早上發生一級火。(消防處提供)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882993_3_20261227204028.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882993_3_20261227204028.jpg?w=1200&ssl=1&quality=75"></div>
 
 火警中有多架汽車被波及焚毀。(消防處提供)
 
@@ -511,37 +539,3 @@
 天文台說，強烈冬季季候風正影響廣東沿岸。（港台圖片）
 
 天文台表示，截至上午5時30分，錄得最低氣溫9.4度，是入冬以來的最低紀錄。 天文台說，強烈冬季季候風正影響廣東沿岸，本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。而在特別天氣提示中，天文台指今早新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。天文台預料，星期一早上輻射冷卻較明顯，天氣仍然寒冷。
-
-
----
-### 天文台料今早市區最低氣溫於9度左右　高地氣溫接近冰點
-
-*2026-12-27 05:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882957_1_20261227054946.jpg&q=75"></div>
-
-天文台提醒市民關顧長者及慢性病患者。（港台圖片）
-
-天文台在凌晨3時50分發出的特別天氣提示中指出，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。
-
-
----
-### 英超侯城主場1:1逼和利物浦
-
-*2026-12-27 04:44*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882956_1_20261227062239.jpg&q=75"></div><p align="center"><em>艾根射入為侯城扳平的一球。（路透社）</em></p>
-
-英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
-
-
----
-### 哈馬斯證實組織於約旦河西岸領導層成員死於以軍空襲
-
-*2026-12-27 04:37*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882955_1_20261227054822.jpg&q=75"></div>
-
-以色列指今次打擊的哈馬斯人員，策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。（路透社資料圖片）
-
-巴勒斯坦武裝組織哈馬斯於當地星期六發聲明，證實組織在約旦河西岸的領導層成員阿維維，在以軍對加沙城馬勒社區的空襲中身亡。 聲明指阿維維來自約旦河西岸希伯倫，曾被以色列監禁，獲釋後被驅逐至加沙地帶，之後承擔多項領導及組織工作。哈馬斯譴責今次襲擊，強調針對組織領導人的打擊，不會削弱巴勒斯坦人的意志。 較早時，以色列國防軍與國家安全總局發表聯合聲明，指以軍在加沙打擊一名哈馬斯高級成員。報道引述以軍一名消息人士說，今次打擊目標是哈馬斯所謂約旦河西岸總部的負責人，該機構負責招募武裝人員，並策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。

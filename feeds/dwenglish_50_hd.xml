@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-27T13:53:00+00:00</updated>
+  <updated>2026-12-27T17:38:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine strikes Russia with domestic ballistic missiles for first time</title>
+    <updated>2026-12-27T17:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.</summary>
+    <category term="News"/>
+    <published>2026-12-27T17:38:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf</id>
+    <title>Cameroon: Many killed in Tiakola concert crush</title>
+    <updated>2026-12-27T17:10:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.
+</p>]]></content>
+    <link href="https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.</summary>
+    <category term="News"/>
+    <published>2026-12-27T17:10:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany news: Police probe homophobic attack at Berlin bar</title>
@@ -207,17 +229,6 @@
     <summary>Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.</summary>
     <category term="News"/>
     <published>2026-12-26T15:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf</id>
-    <title>North Korea's Kim opens ski resort in tourism drive</title>
-    <updated>2026-12-26T13:47:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.
-</p>]]></content>
-    <link href="https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.</summary>
-    <category term="News"/>
-    <published>2026-12-26T13:47:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.</summary>
     <category term="Germany"/>
     <published>2026-12-17T17:14:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf</id>
-    <title>What Trump's TRIPP trade corridor means for Russia, Turkey and Iran</title>
-    <updated>2026-12-17T15:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.
-</p>]]></content>
-    <link href="https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.</summary>
-    <category term="Business"/>
-    <published>2026-12-17T15:24:00+00:00</published>
   </entry>
 </feed>

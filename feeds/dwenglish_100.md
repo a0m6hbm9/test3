@@ -1,3 +1,23 @@
+### Ukraine strikes Russia with domestic ballistic missiles for first time
+
+*2026-12-27 17:38*
+
+Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.
+
+標籤：News
+
+
+---
+### Cameroon: Many killed in Tiakola concert crush
+
+*2026-12-27 17:10*
+
+Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.
+
+標籤：News
+
+
+---
 ### Germany news: Police probe homophobic attack at Berlin bar
 
 *2026-12-27 13:53*
@@ -173,16 +193,6 @@ From election interference and AI-generated fakes to wartime propaganda and heat
 *2026-12-26 15:45*
 
 Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.
-
-標籤：News
-
-
----
-### North Korea's Kim opens ski resort in tourism drive
-
-*2026-12-26 13:47*
-
-Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.
 
 標籤：News
 
@@ -725,16 +735,6 @@ Walt Disney died 65 years later. An urban legend claims he was cryogenically pre
 Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.
 
 標籤：News
-
-
----
-### Manuela Schwesig: Can she rebuild Germany's battered SPD?
-
-*2026-12-14 17:35*
-
-Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz.
-
-標籤：Germany
 
 
 ---

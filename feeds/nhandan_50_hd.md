@@ -644,27 +644,13 @@
 
 
 ---
-### 越共中央总书记、国家主席苏林主持2026年反腐败、反浪费、反消极工作总结会议
-
-*2026-12-24 11:11｜更新：2026-12-24 12:21｜Nhan Dan Online*
-
-12月24日上午，在河内，越共中央反腐败、反浪费、反消极指导委员会召开2026年反腐败、反浪费、反消极工作总结暨2027年任务部署会议。越共中央总书记、国家主席苏林以及各位党和国家领导人共同主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FaqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDg8eKr6K7lRydr-oIBZ48mpBAFXmXBG8dAqKEY5oDRzJQ%2F2026-12-25tbt1.png.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席在会上发表指导性讲话。</em></p>
-
-越共中央总书记、国家主席苏林主持越共中央对外与融入国际指导委员会2026年工作总结会议【组图】
-
-標籤：苏林、反腐败反浪费反消极、总结会议、'苏林、总结会议'
-
-
----
 ### 打造澜湄合作“金色样板” 拓展滇越合作发展新空间
 
 *2026-12-25 10:21｜Nhan Dan Online*
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴将赴华出席湄公河—澜沧江合作第五次领导人会议。值此之际，云南省社会科学院中国（昆明）南亚东南亚研究院越南研究所所长王育谦接受越南《人民报》驻华记者专访时高度评价澜湄合作十年成果与越南的角色和作用，期待黎明兴总理此访圆满成功，越南与云南的合作不断走深走实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w%2F261225-van-nam.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w/261225-van-nam.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 谈到澜湄合作十年成果与越南的角色和作用时，王育谦所长认为，澜湄合作十年间已从倡议成长为区域合作的“金色样板”。其成果可从三个方面体现。其一，发展动能方面，中国与湄公河五国贸易额突破5000亿美元，较十年前增长150%，约占中国同东盟贸易额的一半；其二，安全与治理方面，“平安澜湄行动”与湄公河联合巡逻执法持续运行，跨境网赌电诈打击与水文信息共享机制逐步成型；其三，制度与人文合作方面，六国共同建立了包括领导人会议、外长会、高官会、联合工作组会在内的多层次、宽领域合作架构。
 
@@ -738,69 +724,11 @@
 
 
 ---
-### 河内圣诞氛围洋溢【组图】
-
-*2026-12-24 11:33｜更新：2026-12-24 12:21｜Nhan Dan Online*
-
-随着2026年圣诞节临近，河内多条街道装饰一新，处处洋溢着浓浓的节日气息。大批市民和游客前往各条街道和购物中心选购装饰品、观光拍照，沉浸在弥漫于首都各处的温馨圣诞氛围之中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_foXtGIQqcIHDBlL--Ll52D%2F2-4890.jpg.avif&q=75"></div>
-
-圣诞主题景观吸引市民和游客驻足观赏、拍照。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_csddWgIFVMjlkPfP0drzaw%2F3-6890.jpg.avif&q=75"></div>
-
-众多外国游客在教堂周边漫步、拍照留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_f9glRgU7hCq3yZxyfllxZb%2F4-6985.jpg.avif&q=75"></div>
-
-外国游客一家在河内大教堂前合影留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_fxASV4pqTUW438qsYgifJ1%2F5-3781.jpg.avif&q=75"></div>
-
-众多外国游客在教堂周边漫步、拍照留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cgI9wt9QDafBLgj42RDDcI%2F6-541.jpg.avif&q=75"></div>
-
-河内大教堂一带吸引众多年轻人前来拍照留念。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cJZF4grx2znQB_4OoAz0Qc%2F7-9304.jpg.avif&q=75"></div>
-
-外国游客兴致勃勃地与越南民众合影，共享圣诞季的欢乐氛围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cZSTJ4An4IU0JtViZtSyOn%2F8.jpg.avif&q=75"></div>
-
-行马街色彩斑斓，洋溢着浓厚的圣诞节日气氛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cdrCg5vISHsAV4ZEvFidNp%2F9.jpg.avif&q=75"></div>
-
-外国游客在行马街选购纪念品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eZG0M4mwcfD2cFuB62Tolw%2F10.jpg.avif&q=75"></div>
-
-咸龙教堂灯火辉煌，迎接圣诞夜的到来。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_eip5HnH9_DzjMOUKcp3Nlt%2F1-5455.jpg.avif&q=75"></div>
-
-商场装饰风格简约，却依然绚丽多彩。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM%2F12.jpg.avif&q=75"></div>
-
-众多外国游客漫步街头，共享2026年圣诞节的欢乐氛围。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FMItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_cbSd71Y8bUilzztCiPCOlV%2F13.jpg.avif&q=75"></div>
-
-咖啡馆的装饰别具特色，引人注目。
-
-標籤：圣诞节、河内大教堂、河内市民、游客、观光拍照、'圣诞节、观光拍照'
-
-
----
 ### 越南与广西具有加强互联互通的潜力
 
 *2026-12-27 17:14｜更新：2026-12-27 21:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjArWDvg7s4nj0KMHJvGZd1hycjgRwH8k5bgFOBgXp3-eSMGaLZte0RVefd8OJHmF6sHg3x0IjjBNEBp52rGsXhHkO3i02eaoDnB-9VyY4dbg%2Fpotal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjArWDvg7s4nj0KMHJvGZd1hycjgRwH8k5bgFOBgXp3-eSMGaLZte0RVefd8OJHmF6sHg3x0IjjBNEBp52rGsXhHkO3i02eaoDnB-9VyY4dbg/potal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴于2026年12月27日至28日率领越南高级代表团赴中国广西桂林出席湄公河—澜沧江合作第五次领导人会议。
 
@@ -828,7 +756,7 @@
 
 越南税务局12月25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q%2Fxnc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q/xnc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
@@ -858,7 +786,7 @@
 
 *2026-12-27 16:12｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA%2Fbithu.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA/bithu.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 入选宁平省2026年全国优秀党支部书记受表彰名单的三名个人之一，嘉丰乡春权建设有限责任公司党支部书记、经理阮文权先生为公司党支部赢得了荣誉。更重要的是，这一成绩充分彰显了非国有企业党建工作的强大生命力，为推动该模式继续在当地得到推广注入了动力。
 
@@ -938,7 +866,7 @@
 
 新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP（谅山）项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUpctXZy7hvB3_8LTIkMfyWCYNib9mNW_p77PlVkhvBos_9SLsQ6YntT5TplH4ZEsRh5gjqQIoEgqc5Cnyg-qdf%2Fvnanet-potal-lang-son-xay-dung-ha-tang-logistics-hien-dai.jpg.avif&q=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUpctXZy7hvB3_8LTIkMfyWCYNib9mNW_p77PlVkhvBos_9SLsQ6YntT5TplH4ZEsRh5gjqQIoEgqc5Cnyg-qdf/vnanet-potal-lang-son-xay-dung-ha-tang-logistics-hien-dai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。（图片来源：越通社）</em></p>
 
 目前，谅山省有18个外商直接投资项目正在运营，注册资本总额超过4.1亿美元，投资者主要来自中国、韩国和新加坡。这为该省进一步扩大外资规模、提升外资质量奠定了基础。
 
@@ -962,7 +890,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-27 13:37｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII%2Fvnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII/vnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 随着《电力法》（修正案）将于2027年6月1日起正式生效，越南海上风电发展的法律框架已逐步完善，有助于破解初期发展瓶颈。
 
@@ -1002,7 +930,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 23:55｜更新：2026-12-27 03:56｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ%2Ftoan-canh-an-ninh-mang-tuong-lai.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ/toan-canh-an-ninh-mang-tuong-lai.png.webp?w=1200&ssl=1&quality=75"></div>
 
 网络攻击的严重性及其广泛影响正对许多国家的安全、经济稳定和社会生活构成直接威胁。网络空间正在形成复杂的对抗态势，国际社会亟须采取更加有力的行动。
 
@@ -1266,23 +1194,23 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 12月26日上午，越南国会主席陈青敏在胡志明市统一会堂出席马山（Masan）集团股份公司成立30周年纪念活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
 
 国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 国会主席陈青敏向马山集团股份公司授予国家主席一级劳动勋章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 政府副总理胡国勇向两名表现突出的个人颁发政府总理奖状。
 
@@ -1569,3 +1497,99 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 上述表态表明，特朗普政府继续将移民执法和边境管控视为政策优先事项之一，同时释放出信号，即使民主党从2027年初开始掌控国会，特朗普政府仍将坚持这一政策方向。然而，双方在预算、移民管理机构运作监督以及移民权益保障规定等问题上的分歧，可能成为新一届国会中两党争论的焦点。（完）
 
 標籤：美国、非法移民、美国国土安全部、'美国、美国国土安全部'
+
+
+---
+### 从寻于豪气到西南部土地与人民的英雄赞歌
+
+*2026-12-22 10:50｜更新：2026-12-22 13:33｜Nhan Dan Online*
+
+1945年9月23日法国殖民者再次开枪侵略我国后，响应胡伯伯发出的全国抗战号召，秉持抗击外国侵略者的爱国精神，西南部地区军民组织了多场战斗，给敌军造成重大损失。其中，最具代表性的是芹苴寻于（Tầm Vu）大捷。1946年至1948年间接连进行的四次伏击战，不仅使法军的扫荡和补给图谋破产，还标志着革命武装力量的跨越式成长和人民团结的力量。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q/hatien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+1945年底，法军从丐冷战线出发占领丐则，企图打通通往隆美、渭清、迪石和上乌明北部地区的道路。芹苴、迪石的主力部队与新富盛乡游击队坚守阵地，在这条交通要道上不断阻击敌军。掌握敌方运兵运粮机动车队的行动规律后，我军决定在寻于桥头设伏。
+
+据芹苴省党部历史记载，1946年1月20日上午，一支近一个排的突击队分成三个班提前埋伏。
+
+当由一辆小轿车领头，后面跟着两辆满载士兵的护卫卡车进入火力射程时,各班突然同时开火。法军士兵惊慌跳车，向道路两侧疯狂扫射。面对敌方火力，我军迅速沿河岸安全撤离。寻于第一战毙伤敌军10余人，其中包括法国远征军西部司令德赛尔（Dessert）上校，他是法军在印度支那战场的五名高级军官之一。
+
+10多个月后，1946年11月12日，在同一条道路上，第68连与城市工作队、冲锋公安队和奉协游击排在吴鸿佳同志的指挥下，再次对法军车队予以沉重打击。仅约15分钟的交战中，我军摧毁敌车3辆，歼灭法军60人，缴获各类枪支60支以及大量军需物资。寻于第二战的胜利吸引了大批民兵和游击队员申请加入第68连，为战线增添了生力军。
+
+约半年后，1947年5月3日，由西南部区区长黄潘户指挥的区属部队和芹苴武装力量（吴鸿佳同志指挥芹苴武装力量）在寻于第三战中取得新的进展。凭借区兵工厂自制的地雷、手榴弹，结合缴获的武器，并增配一个装备重机枪和迫击炮的火力支援排，我军在距寻于桥500米、朝着沥瑰（Rạch Gòi）方向设伏，截击从芹苴出发为京穷（Kinh Cùng）哨所运送补给的敌车队。此战我军摧毁敌军车8辆中的6辆，毙伤法军近200人，缴获重机枪8挺和大量枪支弹药，我方仅6名战士负伤。
+
+近一年后，1948年4月19日，由区长陈文饶和参谋长武光英指挥的寻于第四战，无论在规模还是作战艺术上都达到了巅峰。此时，芹苴武装力量已发展为第122团。此战集中了主力部队、地方部队、武装公安特动队三种部队以及民兵游击队和前线民工的协同力量。
+
+此战经过一个多月的周密准备，以佯攻、诱敌、迷惑敌人的战术给人留下深刻印象。1948年4月18日下午，部队秘密进入埋伏阵地。4月19日15时，敌车队从沥瑰方向开往芹苴，进入伏击圈，我军同时开火。此战歼敌100余人（其中有一名上尉），俘敌80人，摧毁敌机动车14辆中的12辆，缴获枪支200余支，并首次缴获一门105毫米重炮。当地群众牵来一对水牛帮助拖炮，并用船只将其安全运回根据地。
+
+寻于第四战的胜利是西南部战场与1947年秋冬战役主战场的紧密配合的结果，削弱和牵制了敌军力量，使其无法支援主战场；彰显了指挥艺术的成熟和抗击外国侵略战争中“依靠人民”的力量。寻于大捷的豪迈气势鼓舞、激励了西南部地区军民，形成强大的感召力，推动他们奋起抗敌救国。
+
+寻于第四战的胜利是西南部战场与1947年秋冬战役主战场的紧密配合，削弱和牵制了敌军力量，使其无法支援主战场；彰显了指挥艺术的成熟和抗击外国侵略战争中“依靠人民”的力量。
+
+在迪石—河仙水乡（今坚江省及周边地区），这一精神迅速融入全国的共同脉搏，将沼泽地和河渠变成战斗堡垒和坚强后方。
+
+据省委宣教部编纂、2015年出版的《坚江抗法斗争（1930—1954）》一书，响应这一号召，迪石、河仙地区军民投入战斗，主动态势日益明显。从1946年底到1947年，锄奸、破伪政权、发展救国团体的运动广泛开展，瘫痪了敌人的许多基层机构，扩大了农村的自主地区。
+
+卫国团、“黄守部队”“陈胜部队”“陈骑部队”等地方武装力量与民兵游击队接连立功：在翁虎角伏击敌车队，在白旗击沉装甲船，拔除隆梁哨所，破坏群桥，阻断敌人水陆交通。到1947年底，迪石和河仙的许多村社已摆脱殖民者的“平定”统治。
+
+在河网密布的地区，我军民筑坝拦河、挖沟破路，成为抗战运动中富有力量的创举。从安边县的第四、第六、第七堤坝，洪民县的扎冰堤坝、塘莫堤坝，到永济河、迪石—河仙运河上的各堤坝，群众既拦截敌船，又巧妙地开挖便道、用树木筑坝以保护水流和农田。1948年8月4日在迪石—朔隋线上的伏击战、1948年12月对忠师密探网络的打击等多场大胆的战斗，沉重打击了敌人的平定和侦察图谋。
+
+在军事斗争的同时，解放区也是建设新生活的地方。抗战政权逐步实行减租，向农民临时分配土地，动员献田，开办平民学务班扫除文盲，关心医疗卫生和文化生活。在后方，“养军米缸”、战士母亲会，以及碾米、缝衣、照料伤病员的一个个夜晚，深刻铭刻了鱼水般的军民情谊。
+
+1949年至1951年间，当地党部和军民面临重重考验：敌人疯狂镇压，农业歉收，有时出现饥荒，机械执行经济封锁方针导致粮食积压，给群众带来不便。然而，正是在艰难困苦中，坚持依靠人民、纠正错误、团结一致的精神使运动重新振作起来。经济政策更加贴近实际，集体生产和商品流通得到疏通等。
+
+据安江省委宣教部副部长李玉定介绍，根据原坚江省党部历史资料，进入1953—1954年冬春，与“煊赫五洲，震动地球”的奠边府大捷相呼应，迪石—河仙、安边地区军民同时发起进攻，将作战与敌运工作紧密结合。从1954年2月初攻打第三市镇，到1954年3月6日的浮门大捷，再到1954年4月底完全解放安边县，解放区不断扩大。到1954年7月初，原来两个省的大部分地区已获得解放。此后，《日内瓦协议》于1954年7月21日签署，为艰苦卓绝而光荣的抗法战争画上句号。
+
+从当年的全国抗战号召到威震四方的寻于大捷，西南部地区军民所形成的感召力和豪迈气势表明：党心与民心相融合时，人民战争的力量能够战胜一切历史风暴，走向全面胜利。（完）
+
+標籤：寻于、西南部、全国抗战、法国殖民者、'寻于、法国殖民者'
+
+
+---
+### 1946年底身处两极格局漩涡中的越南
+
+*2026-12-18 23:59｜Nhan Dan Online*
+
+从1946年底世界地缘政治的视角重新审视越南共产党和胡志明主席发动全国抗战的决定，更能深刻认识到，面对第二次世界大战后国际秩序的剧烈变动，越南革命展现出了坚定的独立自主精神和敏锐的战略思维。
+
+1946年底，世界大战结束后，国际政治格局发生深刻变化。苏联、美国和英国三大国在雅尔塔会议（1945年2月）和波茨坦会议（1945年7月）上达成的协议，勾勒出以划分势力范围为基础的世界新秩序。然而，到了1946年下半年，反法西斯同盟迅速瓦解，取而代之的是苏联和美国两大超级大国之间的对抗加剧。
+
+在欧洲，1946年3月5日，英国前首相温斯顿·丘吉尔在美国富尔顿发表“铁幕演说”，此后东西方分裂的态势日益明显。在当时的全球地缘政治棋局中，各大国的首要任务是战后经济重建和巩固在欧洲的势力范围。东南亚地区，特别是印度支那，当时尚未成为大国地缘政治博弈的焦点，由此形成了某种“权力真空”，为旧殖民主义势力谋求卷土重来提供了可乘之机。
+
+大国的地缘政治考量及其对法国殖民主义势力的妥协
+
+1946年底，西方大国态度的转变，使越南民主共和国捍卫国家独立的斗争面临极为不利的局面。
+
+摆脱德国法西斯的占领后，法国经济遭受重创，政局持续动荡，仅1946年就更换了四任总理。对于巴黎当局而言，重新夺回原有的殖民地体系，尤其是资源丰富的印度支那，被视为恢复经济和重振国际大国地位的关键。在法国国内，殖民主义主战派日益占据上风，直接破坏了枫丹白露会议（1946年7月至9月）后的和平谈判努力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl/1812kahngchien2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+1946年7月6日，在法国举行的枫丹白露会议开幕式全景。（图片来源：越南国家档案中心）
+
+美国尽管曾在《大西洋宪章》中宣称支持各民族的自决权，但到1946年底，面对欧洲和亚洲共产主义运动的不断壮大，美国总统哈里·杜鲁门领导的政府开始调整战略。华盛顿需要一个稳定的法国，以此制衡苏联、遏制苏联在西欧影响力的扩大，因此，美国逐步向法国作出让步，并通过欧洲重建贷款等方式，为法国重新侵占印度支那提供所需的资金和武器支持。
+
+与此同时，英国和中华民国政府的妥协使越南进一步陷入不利境地。此前，进入北纬16度线以南地区解除日军武装的2万名英军，为法国军队于1945年9月23日发动武装进攻、重新侵占越南南方打开了道路。在越南北部，根据1946年2月28日在重庆签署的《中法协定》，蒋介石政府同意将约20万军队撤回国内，以集中兵力投入与中国共产党的内战，并正式将接替其在越南北部解除日军武装的权力移交给法国远征军。
+
+在这一风云变幻的国际背景下，新生的越南民主共和国在外交上陷入孤立境地。截至1946年底，世界上尚无任何国家同越南正式建立外交关系。
+
+作为世界社会主义阵营的重要力量，苏联正集中力量克服卫国战争造成的严重后果。同时在欧洲承受来自西方的巨大压力，因此尚无法将其影响力直接延伸至印度支那。在亚洲，尽管印度、印度尼西亚和缅甸等国的民族解放运动日益高涨，但这些国家仍在为争取自身独立而艰苦奋斗，尚无足够的资源相互支持。
+
+法国殖民主义者充分利用越南在外交上被孤立的处境，并依据1946年3月6日签署的《初步协定》，向越南北部派遣1.5万名正规军，随后不断增兵至数万人，并逐步控制各战略要地。尽管越南通过1946年9月14日签署的《临时协定》充分表达了维护和平的诚意，法国殖民主义者却公然背信弃约：于1946年11月攻占海防和谅山，12月17日在河内行奔街—安宁街制造血腥惨案，并于12月18日发出最后通牒，要求解散自卫武装力量，企图夺取首都控制权。
+
+在深刻研判世界局势和敌人阴谋的基础上，1946年12月12日，党中央常委会发布《全民抗战》指示，深刻揭示法国殖民主义者的反动本质，确立全民抗战、全面抗战、持久抗战和自力更生的抗战方针。该文件还明确指出，在遭受围困的形势下，应坚持的对外方针是紧密团结全国人民，同柬埔寨、老挝团结一致，同世界各爱好和平的民族友好相处，并联合法国人民共同反对法国殖民主义反动势力。
+
+自力更生、自强不息的精神及其在国际舞台上的反响
+
+从1946年底极为严峻的国际形势来看，越共中央和胡志明主席发动全国抗战的决定，体现了超越时代的战略眼光和坚定的政治定力。当法国殖民主义者彻底关闭了通往和平的大门，越南已无法寄希望于外部干预之时，越南选择了依靠全民族大团结的力量、自主决定自身命运的道路。1946年12月19日晚，胡志明主席发表《全国抗战号召书》，道出了不朽的真理：“我们希望和平，就必须作出让步。但是，我们越是让步，法国殖民主义者就越是得寸进尺，因为他们决心再次侵占我们的国家！不！我们宁可牺牲一切，也决不肯亡国，决不肯做奴隶。”
+
+1946年12月19日20时03分，河内打响了抗战的第一枪。此后，越南军民为保卫首都进行了长达60个昼夜的顽强战斗，初步粉碎了法国殖民主义者“速战速决”的战略，同时在当时的国际媒体和舆论界引起了强烈反响。早在1946年底，法国《人道报》（L'Humanité）等进步报刊以及美联社（AP）、《纽约时报》等西方媒体，就不得不接连报道越南军民面对一支装备先进武器的职业远征军所展现出的超乎想象的激烈抵抗。正是这一顽强战斗的实践，迫使世界认识到，越南是一个不可征服的独立实体，从而逐步打破被围困和孤立的局面，进而于1950年初获得中国、苏联及各人民民主国家的正式外交承认。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE/1812khangchien3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+
+法国及其他西方国家报刊对1946年底越南军民战斗情况的报道。（资料图片）
+
+八十年后的今天，回望历史，1946年底国际形势所带来的历史启示至今仍具有深刻的现实意义。当今世界正经历大国间激烈的战略竞争和难以预料的地缘政治变动，越南坚定奉行独立、自主、和平、友好、合作与发展的对外路线，推动国际关系多边化、多样化。
+
+1946年冬天的历史证明了一个永恒不变的真理：唯有强大的内生力量和坚定的独立自主精神，才能使国家在时代的各种风浪中屹立不倒，将国际形势带来的挑战转化为奋发向上的动力，从早从远牢牢捍卫祖国。（完）
+
+標籤：越南、世界地缘政治、第二次世界大战、'越南、第二次世界大战'

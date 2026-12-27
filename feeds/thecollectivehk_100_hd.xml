@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://thecollectivehk.com/</id>
   <title>集誌社 The Collecture</title>
-  <updated>2026-12-27T14:26:55+08:00</updated>
+  <updated>2026-12-27T14:03:05+08:00</updated>
   <author>
     <name>集誌社 The Collecture</name>
   </author>
@@ -10,20 +10,6 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fthecollectivehk.com.ico</icon>
   <subtitle>集誌社 The Collecture 自動轉載 ─ 授權：CC BY（見官方版權聲明）</subtitle>
-  <entry>
-    <id>https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c-2/</id>
-    <title>圖輯</title>
-    <updated>2026-12-27T09:35:03.499430+00:00</updated>
-    <author>
-      <name>集誌社記者</name>
-    </author>
-    <content type="html"><![CDATA[<p>強烈冬季季候風下，天文台發出寒冷天氣警告，低温、強風下，在塱原等地，過冬的鳥兒，羽毛也被吹得翻起，努力覓食，扺禦嚴寒。
-</p>]]></content>
-    <link href="https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c-2/"/>
-    <summary>強烈冬季季候風下，天文台發出寒冷天氣警告，低温、強風下，在塱原等地，過冬的鳥兒，羽毛也被吹得翻起，努力覓食，扺禦嚴寒。</summary>
-    <category term="圖輯"/>
-    <published>2026-12-27T14:26:55+08:00</published>
-  </entry>
   <entry>
     <id>https://thecollectivehk.com/%e5%af%92%e5%86%b7%e5%a4%a9%e6%b0%a3%e8%ad%a6%e5%91%8a%e4%b8%8b%e7%9a%84%e8%81%96%e8%aa%95%e5%81%87%e6%9c%9f/</id>
     <title>寒冷天氣警告下的聖誕假期</title>

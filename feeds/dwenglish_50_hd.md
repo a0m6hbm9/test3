@@ -1,3 +1,23 @@
+### Ukraine strikes Russia with domestic ballistic missiles for first time
+
+*2026-12-27 17:38*
+
+Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.
+
+標籤：News
+
+
+---
+### Cameroon: Many killed in Tiakola concert crush
+
+*2026-12-27 17:10*
+
+Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.
+
+標籤：News
+
+
+---
 ### Germany news: Police probe homophobic attack at Berlin bar
 
 *2026-12-27 13:53*
@@ -173,16 +193,6 @@ From election interference and AI-generated fakes to wartime propaganda and heat
 *2026-12-26 15:45*
 
 Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.
-
-標籤：News
-
-
----
-### North Korea's Kim opens ski resort in tourism drive
-
-*2026-12-26 13:47*
-
-Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.
 
 標籤：News
 
@@ -485,13 +495,3 @@ The AfD's Ulrich Siegmund is the first far-right head of government in Germany s
 Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.
 
 標籤：Germany
-
-
----
-### What Trump's TRIPP trade corridor means for Russia, Turkey and Iran
-
-*2026-12-17 15:24*
-
-The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.
-
-標籤：Business

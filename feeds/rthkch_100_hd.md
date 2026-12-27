@@ -1,3 +1,31 @@
+### 乒超聯賽山東魏橋與山東魯能分獲男女團冠軍
+
+*2026-12-28 01:37*
+
+中國乒乓球俱樂部超級聯賽總決賽決賽，山東魏橋·向尚運動隊、山東魯能隊，分別獲得男團、女團冠軍。 比賽採用15局8勝制。在男團決賽，由王楚欽、梁靖崑、周啟豪等組成的山東魏橋隊對林詩棟領軍的上海地產集團隊，一直打到第五盤才分出勝負...
+
+乒超聯賽山東魏橋與山東魯能分獲男女團冠軍
+
+中國乒乓球俱樂部超級聯賽總決賽決賽，山東魏橋·向尚運動隊、山東魯能隊，分別獲得男團、女團冠軍。 比賽採用15局8勝制。在男團決賽，由王楚欽、梁靖崑、周啟豪等組成的山東魏橋隊對林詩棟領軍的上海地產集團隊，一直打到第五盤才分出勝負。 賽後王楚欽說，非常高興再次贏到冠軍，每一年不論在面對壓力，抑或對比賽的渴望方面，隊伍的團結與拼搏進取都是有目共睹，今年從聯賽到總決賽，自己的狀態亦慢慢變好，希望透過這一輪冬訓，能夠再上一個台階。 女團決賽同樣打到第五盤，由蒯曼、陳幸同領軍的山東魯能隊以8:5擊敗陳熠、石洵瑤帶領的上海中心隊。蒯曼賽後表示自己今年參加不少國際及國內比賽，心態與技戰術都有較全面提升。
+
+
+---
+### 俄羅斯稱繼續打擊烏克蘭軍工與能源設施及烏軍所用船隻
+
+*2026-12-28 01:27*
+
+俄羅斯國防部在當地星期日通報，俄軍繼續打擊烏克蘭軍工、能源設施及烏軍使用的船隻。 通報說俄軍在一夜之間，打擊位於扎波羅熱市的大型變壓器廠，以及捷爾諾波爾、羅夫諾、文尼察及赫梅利尼茨基州的4處變電站，有關設施為烏克蘭軍工企業提供設備及電力支持。此外，俄軍在黑海水域打擊了一艘為烏克蘭運送軍用物資的乾貨船。 另外，根據俄羅斯國防部消息，防空部隊一夜之間在別爾哥羅德、布良斯克及庫爾斯克等州份與地區，以及黑海上空攔截並摧毀超過150架烏克蘭定翼無人機。
+
+
+---
+### 澤連斯基稱烏克蘭首用國產彈道導彈打擊俄羅斯境內目標
+
+*2026-12-28 01:20*
+
+烏克蘭總統澤連斯基說，烏克蘭於當地星期日首次使用本土的彈道導彈，成功打擊俄羅斯境內目標。 澤連斯基在社交媒體發文說，今次打擊目標是俄羅斯布良斯克州一間工廠，這間工廠為俄方生產「伊斯坎德爾」導彈及「匕首」導彈的關鍵部件。帖文又說，實現烏克蘭彈道導彈的實戰運用是烏方今年的任務，已經達標。 澤連斯基曾於過去的星期二表示，烏克蘭當日首次使用國產彈道導彈，成功打擊俄方軍事目標，但未有透露目標的具體位置等細節。
+
+
+---
 ### 普京稱希望烏克蘭能實現和平　指與特朗普之間有默契
 
 *2026-12-28 00:52*
@@ -26,7 +54,7 @@
 
 *2026-12-28 00:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883020_1_20261228001941.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883020_1_20261228001941.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方重申會持續加強執法，全力打擊「黃牛」活動。（港台圖片）
 
@@ -38,7 +66,7 @@
 
 *2026-12-27 22:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883011_1_20261227195159.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883011_1_20261227195159.jpg?w=1200&ssl=1&quality=75"></div>
 
 在貝魯特以南地區，有民眾檢視建築物遭襲擊後的損毀情況。（路透社）
 
@@ -50,7 +78,7 @@
 
 *2026-12-27 22:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883019_1_20261227224556.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883019_1_20261227224556.jpg?w=1200&ssl=1&quality=75"></div>
 
 截至晚上9時，有超過109萬人次出入境。（施華駿攝）
 
@@ -62,7 +90,7 @@
 
 *2026-12-27 22:27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883018_1_20261227223548.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883018_1_20261227223548.jpg?w=1200&ssl=1&quality=75"></div>
 
 慈康邨康健樓一個單位，晚上有電暖水袋充電期間，懷疑短路過熱起火。
 
@@ -74,7 +102,7 @@
 
 *2026-12-27 21:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883017_1_20261227220306.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883017_1_20261227220306.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方下午4時許接報，有途人發現一名男子倒斃在丹桂村路花園的長椅，初步調查死因無可疑。
 
@@ -86,7 +114,7 @@
 
 *2026-12-27 21:28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883015_1_20261227213709.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883015_1_20261227213709.jpg?w=1200&ssl=1&quality=75"></div>
 
 國泰航空就事件對受影響乘客造成不便深表歉意。(港台圖片)
 
@@ -98,7 +126,7 @@
 
 *2026-12-27 21:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883014_1_20261227212138.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883014_1_20261227212138.jpg?w=1200&ssl=1&quality=75"></div>
 
 雅培宣布自願召回存在變質風險的52批次治療用營養品。（法新社資料圖片）
 
@@ -110,7 +138,7 @@
 
 *2026-12-27 20:34*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883004_1_20261227191349.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883004_1_20261227191349.jpg?w=1200&ssl=1&quality=75"></div>
 
 佩澤希齊揚表示，伊朗仍在堅定前行，確保各項物資供應。（路透社資料圖片）
 
@@ -122,7 +150,7 @@
 
 *2026-12-27 19:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883012_1_20261227200028.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883012_1_20261227200028.jpg?w=1200&ssl=1&quality=75"></div>
 
 漁護署表示，12月25至27日期間，每日平均有約1400人到訪破邊洲段。(港台圖片)
 
@@ -134,7 +162,7 @@
 
 *2026-12-27 19:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883002_1_20261227184911.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883002_1_20261227184911.jpg?w=1200&ssl=1&quality=75"></div>
 
 商務部新聞發言人表示，已依法得出最終調查結論，將適時公布。（港台圖片）
 
@@ -170,7 +198,7 @@
 
 *2026-12-27 19:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883007_1_20261227192541.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883007_1_20261227192541.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方發現8輛私家車及7輛電單車懷疑涉及非法改裝，涉嫌違例。(警方提供)
 
@@ -190,7 +218,7 @@
 
 *2026-12-27 18:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882996_2_20261227212100.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882996_2_20261227212100.jpg?w=1200&ssl=1&quality=75"></div>
 
 在石川縣金澤市，道路佈滿積雪，有民眾冒著大雪外出。（法新社）
 
@@ -238,11 +266,11 @@
 
 *2026-12-27 17:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882993_2_20261227203149.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882993_2_20261227203149.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪水橋洪亮路一個車庫早上發生一級火。(消防處提供)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882993_3_20261227204028.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882993_3_20261227204028.jpg?w=1200&ssl=1&quality=75"></div>
 
 火警中有多架汽車被波及焚毀。(消防處提供)
 
@@ -1053,35 +1081,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882895_1_20261226113432.jpg&q=75"></div>
 
 天文台表示，受到強烈冬季季候風影響，本港風勢頗大，早晚寒冷，明日市區最低氣溫在9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 天文台提醒市民注意保暖，並關顧長者及慢性病患者，又說由於風勢頗大，空曠地方、特別是高地風寒效應明顯，提醒市民、尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。 天文台又說，受到天文大潮及季候風的共同影響，預料本港今晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。
-
-
----
-### 金正恩與女兒等出席三池淵市北胞胎山地區滑雪度假村完工典禮
-
-*2026-12-26 11:31*
-
-朝鮮三池淵市北胞胎山地區的滑雪度假村，日前舉行完工典禮，領袖金正恩與家人出席。 朝中社發布照片，見到金正恩在多名官員陪同下主持剪綵儀式，也見到金正恩的女兒金主愛穿著黑色大衣滑雪。 報道指，這處現代化度假村設有滑雪場、酒店、及商業與公共餐飲設施。 金正恩視察後表示十分滿意，說度假村項目是朝鮮勞動黨建設政策的縮影，也是象徵社會主義文明進步的驕傲之作。 朝中社上月亦曾經公布金正恩視察三池淵市一處旅遊區建設工地的消息，當時亦有公開金主愛滑雪的照片。
-
-
----
-### 有在日港人指小樽積雪厚　有旅行社稱北海道行程未有受風雪影響
-
-*2026-12-26 10:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882893_1_20261226104355.jpg&q=75"></div>
-
-北海道多處大雪，旅行團車輛要慢速行駛。（縱橫遊提供）
-
-日本氣象廳表示，今個冬季最強的一波寒流將會南下，為日本海沿岸的北部及西部地區帶來暴雪。 有在小樽的港人表示，一覺醒來積雪達到60厘米，今早自駕前往滑雪場期間減慢車速至每小時20公里，但仍一度「跣軚」剷上積雪，沿途見到不少交通事故，最終花多一倍時間才由酒店駛至滑雪場。她又說，受大雪影響，滑雪場能見度低，部分上山纜車服務要暫停。 旅行社縱橫遊常務董事袁振寧表示，目前約有20團共數百人在北海道不同地區，整體行程安排沒有受大雪影響，毋須取消景點遊覽，只是旅遊巴要安全駕駛，行車較慢。 東瀛遊集團主席及執行董事禤國全說，有15團在北海道，行程未有受風雪影響。
-
-
----
-### 日本多地周末料將有暴雪　當局強烈建議受影響地區民眾避免外出
-
-*2026-12-26 10:33*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882892_1_20261226103349.jpg&q=75"></div>
-
-日本傳媒引述氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區。（日本氣象廳網頁截圖）
-
-日本氣象廳表示，今個冬季最強的一波寒流預計將於周末南下，為日本海沿岸的北部及西部地區帶來暴雪，提醒民眾注意。 日本放送協會的畫面見到，北海道札幌清晨下雪，馬路路面被積雪覆蓋，車輛慢速行駛。 報道引述氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區，預計截至星期日上午的24小時內，關西地區降雪量最高達到80厘米、新潟縣60厘米、東北地區50厘米、北海道的降雪量預計亦達到40厘米。 當局提醒民眾留意，惡劣天氣可能導致交通受阻；又說如果樹枝或電線上有積雪，可能導致停電，亦需要防範雪崩風險，強烈建議住在受影響地區的民眾盡量避免外出。
