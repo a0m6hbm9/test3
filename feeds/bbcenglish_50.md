@@ -38,7 +38,7 @@ The deaths are the first in the Saudi capital as a consequence of fighting with 
 
 
 ---
-### Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year
+### In which countries was a total solar eclipse visible this year? Try our Quiz of the Year, Part three
 
 *2026-12-26 23:51*
 
@@ -88,7 +88,7 @@ BAE Systems said it had worked with the fire service, at its yard in Scotstoun, 
 ---
 ### Man in his 30s dies after Christmas Eve house fire
 
-*2026-12-27 13:26*
+*2026-12-27 14:50*
 
 Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.
 
@@ -102,11 +102,11 @@ Travellers were forced to drag luggage on foot amid worst showdown between Hezbo
 
 
 ---
-### Watch: Landslide captured on CCTV in Indonesia
+### Darts ace, 13, 'buzzing' after skills land him share of £10k prize
 
-*2026-12-26 20:33*
+*2026-12-27 07:25*
 
-The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
+Kian hit a 170 checkout in a £10,000 Big Fish comp but then was told he was not eligible to enter.
 
 
 ---

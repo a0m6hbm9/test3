@@ -182,15 +182,27 @@
 
 
 ---
+### 中方將適時公布對美2宗貿易壁壘調查最終結論
+
+*2026-12-27 22:42｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/80759a70a1058c7585b16f829b5a8daa.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 中方就美國有關破壞全球產供鏈及阻礙綠色產品貿易發起的 2宗貿易壁壘調查，在北京，商務部回應相關調查情況時表示，2宗調查目前已如期完成，商務部已依法得出最終調查結論，將適時公布。
+
+商務部稱，針對美國對華相關的 2宗 301調查，中方今年 (2026年) 3月宣布對等發起 2宗貿易壁壘調查，並於 9月 27日延期 3個月至今日 (12月27日)。立案後，中方依照有關法律規定，公平、公正、公開地展開調查。 (李惠珊 林智文)
+
+
+---
 ### 尼泊爾山區小型直升機墜毀4人遇難
 
 *2026-12-27 21:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46499e237a3a9abc2c7f6c7324f3d778.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/46499e237a3a9abc2c7f6c7324f3d778.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 尼泊爾東北部山區有小型直升機墜毀，機上 4人全部罹難。
 
-外電引述當地官員指，涉事直升機原定運送設備及人員到多拉卡縣的水力發電廠，但在中途墜毀。救援人員在機上尋獲 4具遺體，包括機師、技術人員，以及 2名在工作人員，正調查事故原因。 (李惠珊 林智文)
+外電引述當地官員指，涉事直升機原定運送設備及人員到多拉卡縣的水力發電廠，但在中途墜毀。救援人員在機上尋獲 4具遺體，包括機師、技術人員，以及 2名工作人員，正調查事故原因。 (李惠珊 林智文)
 
 
 ---
@@ -198,7 +210,7 @@
 
 *2026-12-27 21:22｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc3bc6c88c5cf00c4ffe71f75a4bee9e7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c3bc6c88c5cf00c4ffe71f75a4bee9e7.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聖誕假期尾聲，治安警公布今日 (27日)截至晚上 9時，本澳各口岸共有約 62.6萬人次出入境，其中入境佔約 32.6萬人次。
 
@@ -210,7 +222,7 @@
 
 *2026-12-27 20:41｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F080438b09c9d95993745cce7b26e4a0f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/080438b09c9d95993745cce7b26e4a0f.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本持續受寒流侵襲，多地出現嚴寒及大雪天氣，陸空交通嚴重受阻，其中北海道新千歲機場一度約 3,900名旅客滯留過夜。氣象廳預料，今輪大雪高峰已過，但日本海一側的降雪會持續至明日 (28日)，呼籲民眾留意最新天氣變化。
 
@@ -224,9 +236,9 @@
 
 *2026-12-27 19:50｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45b9eb0a9f4d7d21775d22530272a797.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45b9eb0a9f4d7d21775d22530272a797.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0309e4ecf88af7087d5bed716c91b4b1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0309e4ecf88af7087d5bed716c91b4b1.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 拱北海關所屬港珠澳大橋海關查獲粵澳兩地牌車司機走私瀕危鯊魚鰭到內地，共重5.97公斤。
 
@@ -238,7 +250,7 @@
 
 *2026-12-27 19:40｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd628583692865cbca5852bbed1f79197.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d628583692865cbca5852bbed1f79197.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 法國汽車製造商雷諾集團因車輛零部件存在缺陷，或引發電機起火，已要求 1,152輛阿爾派 A390電動汽車停止行駛。相關車主已收到停駛通知。
 
@@ -901,17 +913,3 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 清新區山塘臘味技藝傳承人梁力：“在銷售方面以前就比較單一，近幾年線上方面都有去推廣，豐富了我們的銷售渠道，珠三角、港澳地區，甚至廣東省外，杭州、上海、蘇州，我們都有很多客戶，可以令到更多的客戶以及年輕人，品嚐到山塘臘味。”
 
 山塘臘味製作技藝於2009年列入清遠市第二批市級非遺名錄，全鎮臘味年產量達48萬斤。
-
-
----
-### 古巴國家主席稱清楚面臨挑戰 拒絕投降
-
-*2026-12-27 12:18｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7597fce9733b40aa266429e5aad7d534.jpg&q=75"></div>
-
-(澳門電台消息) 美國正評估是否對古巴採取軍事行動。古巴國家主席迪亞斯卡內爾表示，非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直就情況做準備，強調古巴不會投降。
-
-迪亞斯卡內爾出席人民政權代表大會會議時稱，古巴目前不僅面臨能源封鎖等各種經濟壓力，同時面臨一場針對國家未來的心理戰和輿論攻勢，古巴將一貫以智慧和冷靜應對。他強調，古巴必須在極其艱難的環境下贏得經濟戰，捍衛國家。
-
-美國總統特朗普威脅對古巴採取軍事行動，有美軍軍艦近日被拍攝到出現在古巴近海；俄羅斯傳媒報道，約 20架美國空軍飛機已抵達距離古巴約 150公里的佛羅里達州。(曾雪菲 黃彩嬋)

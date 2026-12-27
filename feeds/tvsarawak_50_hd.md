@@ -160,58 +160,6 @@
 
 
 ---
-### Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh sembilan bulan
-
-*2026-12-26 14:45｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FAFP__20250817__69R86KF__v1__MidRes__PalestinianIsraelConflictWomen.jpg&q=75"></div>
-
-BANDARAYA GAZA/ISTANBUL, 26 Dis: Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh sembilan bulan pertama 2026, menurut Kementerian Kesihatan Gaza pada Sabtu, yang mengaitkan keadaan itu dengan kesan dahsyat perang genosid Israel terhadap kesihatan wanita serta kemusnahan sistem penjagaan kesihatan di wilayah berkenaan.
-
-Timbalan Menteri Kesihatan Maher Shamiya mendedahkan angka itu pada majlis perasmian persidangan tahunan obstetrik dan ginekologi edisi kelapan di Kompleks Perubatan Al-Shifa di Bandaraya Gaza, lapor Anadolu Ajansi (AA) memetik kenyataan kementerian itu.
-
-“Lebih 6,500 kes keguguran direkodkan dari Januari hingga September 2026, termasuk 3,950 kes dalam tempoh enam bulan pertama tahun ini sahaja, tiga kali ganda angka yang direkodkan pada separuh kedua 2025,” kata Shamiya.
-
-Beliau berkata 74.4 peratus wanita hamil di Gaza mengalami komplikasi kehamilan, termasuk keguguran, kelahiran pramatang dan kelahiran mati, manakala hanya 34.1 peratus menerima penjagaan pranatal secara berkala.
-
-Daripada 50,000 wanita hamil di wilayah itu, 10,000 tinggal di dalam khemah yang sejuk dan lembap, manakala kira-kira 107,000 wanita hamil dan ibu yang menyusukan anak berdepan risiko kesihatan yang serius, katanya.
-
-Peratusan wanita hamil yang mengalami anemia meningkat daripada 41 peratus sebelum perang kepada 61 peratus pada 2026, manakala 86.6 peratus wanita hamil memerlukan sokongan psikologi.
-
-Shamiya berkata satu pertiga daripada kehamilan di Gaza diklasifikasikan sebagai berisiko tinggi, dengan kadar penghunian unit neonatal mencecah 151 peratus, manakala kadar penghunian unit penjagaan khas mencapai 199 peratus.
-
-Kecacatan kongenital dan kelahiran pramatang
-
-Shamiya berkata sebanyak 322 bayi dilahirkan dengan kecacatan kongenital pada 2025 berbanding 184 pada 2022, manakala 260 lagi kes direkodkan pada 2026.
-
-Gaza turut merekodkan 4,051 kelahiran pramatang pada 2025, katanya.
-
-Kira-kira 700,000 wanita dan kanak-kanak perempuan di wilayah itu berdepan kesukaran mendapatkan bekalan kebersihan haid, manakala prevalens jangkitan saluran kencing dan saluran reproduktif mencecah 73.3 peratus.
-
-Kesan konflik terhadap wanita dan penjagaan kesihatan
-
-Shamiya berkata genosid Israel meragut nyawa lebih 38,000 wanita dan kanak-kanak perempuan serta menyebabkan 28,560 wanita menjadi balu.
-
-Peratusan isi rumah yang diketuai wanita meningkat daripada 12 peratus sebelum perang kepada 23 peratus, melibatkan 86,290 keluarga, katanya.
-
-Mengenai sistem penjagaan kesihatan Gaza, Shamiya berkata 94 peratus hospital dan 100 daripada 162 pusat kesihatan di wilayah itu mengalami kerosakan atau musnah.
-
-Kesemua sembilan klinik kesuburan di Gaza turut musnah, mengakibatkan kehilangan lebih 4,000 embrio beku.
-
-Shamiya menggesa langkah segera diambil bagi melindungi wanita yang mengalami kehamilan berisiko tinggi, memastikan akses kepada perkhidmatan bersalin yang selamat, memperkukuh penjagaan kesihatan primer serta menyediakan suplemen pemakanan dan bekalan keperluan kebersihan diri.
-
-Beliau turut menekankan keperluan untuk memperluas penyelidikan saintifik, menyiasat punca peningkatan kadar keguguran dan kecacatan kongenital serta merangka pelan pemulihan secara berperingkat bagi sistem penjagaan kesihatan Gaza dengan kerjasama rakan tempatan dan antarabangsa.
-
-Wanita hamil di Gaza terus berdepan keadaan kemanusiaan dan kesihatan yang amat meruncing akibat genosid Israel, termasuk terpaksa berpindah berulang kali, kekurangan zat makanan, akses terhad kepada rawatan perubatan serta tinggal di dalam khemah yang kekurangan kemudahan asas.
-
-Meskipun gencatan senjata berkuat kuasa sejak 10 Okt 2025, Israel terus menyekat kemasukan bantuan kemanusiaan dan bekalan perubatan ke Gaza, sekali gus memburukkan lagi penderitaan rakyat Palestin, khususnya wanita, kanak-kanak dan pesakit.
-
-Pelanggaran gencatan senjata oleh Israel turut mengakibatkan 1,833 rakyat Palestin terkorban dan 6,637 lagi cedera setakat 26 Dis, menurut Kementerian Kesihatan Gaza.
-
-Sejak Oktober 2023, Israel melakukan genosid di Gaza yang mengorbankan kira-kira 75,000 rakyat Palestin dan mencederakan 176,750 yang lain, kebanyakannya wanita dan kanak-kanak, selain memusnahkan kira-kira 90 peratus infrastruktur di wilayah itu. -TVS
-
-
----
 ### 明年首季检讨内阁表现 阿邦佐要求交出实绩
 
 *2026-12-27 05:37｜Jeeridyne*
@@ -238,7 +186,7 @@ Sejak Oktober 2023, Israel melakukan genosid di Gaza yang mengorbankan kira-kira
 
 *2026-12-27 03:56｜Amirah Shawel*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T115531.590.png?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 27 Dis: Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin akan dilantik sebagai penasihat kepada kementerian susulan penyusunan semula barisan Kabinet Sarawak yang baharu.
 
@@ -262,7 +210,7 @@ Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota 
 
 *2026-12-27 03:12｜更新：2026-12-27 05:55｜Amirah Shawel*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T110351.403.png?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 27 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mengumumkan senarai kabinet baharu Kerajaan Sarawak.
 
@@ -414,7 +362,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-26 23:55｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071948.011.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T071948.011.png?w=1200&ssl=1&quality=75"></div>
 
 TATAU, 27 Dis: Seorang lelaki cedera selepas lori yang dipandu terbabas di Jalan Sangan–Tatau, Ulu Merit, malam tadi.
 
@@ -431,6 +379,32 @@ Bagi mengelakkan risiko kepada jentera, anggota bomba menaiki kenderaan polis be
 Pemeriksaan mendapati tiada mangsa lain terlibat dan keadaan di lokasi disahkan selamat.
 
 Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam.-TVS
+
+
+---
+### Dua cedera dalam kemalangan
+
+*2026-12-26 23:46｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T071619.457.png?w=1200&ssl=1&quality=75"></div>
+
+SERIAN, 27 Dis: Seorang lelaki dan wanita, cedera selepas kereta dinaiki mereka terbabit dalam kemalangan di hadapan lampu isyarat Lebuh Raya Pan Borneo Kuching–Serian, malam tadi.
+
+Dalam kejadian sekitar jam 11.54 malam itu, pemandu wanita berusia 25 tahun mengalami kecederaan ringan, manakala penumpang lelaki berusia 23 tahun mengalami patah tulang selangka.
+
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, sepasukan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Serian digerakkan ke lokasi sejurus menerima panggilan kecemasan.
+
+“Jentera bomba tiba di lokasi pada jam 11.57 malam, kira-kira tiga minit selepas panggilan diterima.
+
+“Setibanya di lokasi, kedua-dua mangsa didapati telah dikeluarkan dari kenderaan oleh orang awam sebelum pasukan bomba memberikan bantuan awal,” menurut kenyataan itu.
+
+Anggota bomba bertindak menstabilkan mangsa lelaki dengan memasang anduh pada tangannya sementara menunggu ketibaan ambulans Kementerian Kesihatan Malaysia (KKM).
+
+Kedua-dua mangsa kemudian diserahkan kepada pihak ambulans untuk mendapatkan rawatan lanjut.
+
+Operasi yang diketuai PBK I Zaidel Zailani itu ditamatkan pada jam 12.12 tengah malam selepas keadaan di lokasi disahkan selamat.
+
+Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan KKM.-TVS
 
 
 ---
@@ -580,7 +554,7 @@ Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam
 
 *2026-12-27 08:25｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T115531.590.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂两名资深前内阁部长拿督斯里花蒂玛阿都拉及拿督斯里李景胜，虽然未列入新一届砂内阁名单，但将获委担任相关部门顾问，继续发挥多年来累积的行政经验及专业知识。
 
@@ -628,7 +602,7 @@ Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam
 
 *2026-12-27 05:25｜更新：2026-12-27 06:53｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T110351.403.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里今天公布新一届砂内阁名单，除了他本人及3名副总理，新内阁还包括11名其他正部长和33名副部长，整个行政团队共有48人。
 
@@ -659,53 +633,3 @@ Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam
 相较于2021年砂选举后组成的内阁，本届正部长人数由10人增至14人，副部长则由26人增至32人。
 
 连同砂总理在内，新一届砂政府行政团队由原有37人扩大至47人，增加了10人。
-
-
----
-### 多区自来水反复浑浊 张庆信促水务公司彻查
-
-*2026-12-26 10:00｜Wee Sing Chia*
-
-（民都鲁26日讯）民都鲁多个住宅区居民长期面对自来水浑浊问题，尽管多次向有关单位投诉，水务人员也曾上门处理漏水及进行管道冲洗，但水质异常始终未获根本解决，近期更频密发生，严重影响居民日常生活。
-
-对此，民都鲁区国会议员拿督斯里张庆信严正促请砂水务有限公司立即正视问题，彻底调查水质异常原因，不能让居民长期承受不必要的生活负担。
-
-张庆信表示，他近日连续接获居民投诉，其中一名住在丹绒峇都一带的居民，长期面对自来水浑浊问题。据了解，丹绒峇都、民都鲁花园、丽雅花园及幸运花园等多个住宅区，也有居民反映类似情况，有关单位有必要确认实际受影响范围及水质异常原因。
-
-根据投诉者提供的资料，其住家早在2026年8月便出现水压不足的问题。当时，他曾向当地议员寻求协助，却被建议自行安装水泵改善水压。
-
-投诉者认为，要求居民自行安装水泵并非解决供水问题的理想方案，确保正常及稳定供水本来就是水务单位应尽的责任，因此他继续向砂水务公司反映情况。随后，水务人员上门检查并处理漏水问题。
-
-然而，自2026年10月起，其住家陆续出现自来水浑浊的情况，而且问题持续至今。投诉者指出，过去大约每隔两三天才发生一次，但近期明显恶化，一天内可能反复出现数次，甚至在短短几分钟内再次发生。
-
-他举例，有时正在冲凉时，水质看似已经恢复清澈，但不到五分钟又再次变得浑浊，迫使他重新打开水龙头排水，直到水色逐渐转清，才敢继续冲凉。
-
-面对持续发生的水质问题，投诉者于2026年12月22日再次向其他议员反映，希望协助跟进，但问题仍未改善。他随后于12月24日再次向砂水务公司民都鲁分局投诉。截至其提供资料时，家中的水质问题仍未获得妥善解决。
-
-投诉者表示，反复出现的水质问题不仅造成困扰，也浪费大量水资源。每次水质变得浑浊，都必须花费额外时间排水等待，不仅增加水费及购买矿泉水的开销，也严重影响日常生活。
-
-更令人困扰的是，即使住家外已安装滤水器，仍无法有效改善问题，连洗过的衣物及毛巾也受到影响。由于无法安心使用自来水煮食及饮用，家中还必须额外购买矿泉水，进一步加重经济负担。
-
-张庆信指出，居民缴付水费，理应获得稳定及符合安全标准的自来水，而不是每天打开水龙头都必须担心水质是否干净，甚至连冲凉也得等待浑浊的水排走。
-
-“长期面对异常水质，不仅影响居民煮食、饮用、洗澡及清洁等基本生活需求，也可能带来潜在健康风险。若居民连最基本的用水安全都无法获得保障，甚至必须额外花钱购买矿泉水，这已经不只是生活上的不便，更反映出供水服务及管理有必要受到认真检视。”
-
-“过去小弟已多次通过内部沟通及不同管道向有关单位反映民生问题，但居民面对的实际情况始终没有获得令人满意的改善。我不希望民众的投诉只是被记录下来，随后便不了了之，这不是应有的服务质量和态度！”
-
-他说，不能每次居民投诉，就只是派人进行简单冲洗，过几天问题又再次发生。他质问，有关单位到底有没有查明问题根源？如果没有找出真正原因，再多次冲洗也只是治标不治本，最终受苦的还是居民。
-
-张庆信也质疑砂水务有限公司管理层的监督及处理态度，尤其面对同一个问题反复发生，首席执行员及高层管理人员是否真正了解居民的困境，为何至今没有亲自前往受影响地区实地勘查。
-
-“难道每次发生水质问题，有关单位唯一想到的解决方式就是冲洗吗？水务公司有没有从源头调查，包括水处理厂的运作、处理程序，以及整个输水系统是否出现异常？如果问题一再发生，就必须深入检查整个供水环节，而不是每次等到居民投诉，才安排人员冲洗管道。”
-
-他认为，管理层也有必要检视现有的监督及处理机制，不能让居民反复投诉，却始终无法获得根本解决。
-
-“人民的投诉不是可以随意记录，处理一下便不了了之的事情。尤其涉及基本生活用水及水质安全的问题，更不应该被当成小事。我希望管理层真正重视人民的声音，亲自了解情况，并给人民一个交代！”
-
-张庆信严正促请砂水务有限公司立即派员前往受影响住宅区，展开全面水质检测及供水系统检查，查明浑浊水反复出现的真正原因，并确认是否涉及输水管道、水处理厂或其他供水环节。
-
-他也要求有关单位扩大检查范围，关注丹绒峇都、民都鲁花园、丽雅花园及幸运花园等地区，并提出明确的改善方案及时间表，向居民交代调查结果。
-
-张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-17.48.57.jpeg&q=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>

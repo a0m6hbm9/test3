@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T14:00:47+00:00</updated>
+  <updated>2026-12-27T14:50:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -62,7 +62,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
-    <title>Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year</title>
+    <title>In which countries was a total solar eclipse visible this year? Try our Quiz of the Year, Part three</title>
     <updated>2026-12-26T23:51:05+00:00</updated>
     <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between July and September?
 </p>]]></content>
@@ -123,12 +123,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko</id>
     <title>Man in his 30s dies after Christmas Eve house fire</title>
-    <updated>2026-12-27T13:26:35+00:00</updated>
+    <updated>2026-12-27T14:50:27+00:00</updated>
     <content type="html"><![CDATA[<p>Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko"/>
     <summary>Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.</summary>
-    <published>2026-12-27T13:26:35+00:00</published>
+    <published>2026-12-27T14:50:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6y44ped40gzo</id>
@@ -141,14 +141,14 @@
     <published>2026-12-27T09:18:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c32lldq57wppo</id>
-    <title>Watch: Landslide captured on CCTV in Indonesia</title>
-    <updated>2026-12-26T20:33:37+00:00</updated>
-    <content type="html"><![CDATA[<p>The landslide in the Mandeh area caused power outages and damage to roads and vehicles.
+    <id>https://www.bbc.co.uk/news/articles/cwddd7vq50l4o</id>
+    <title>Darts ace, 13, 'buzzing' after skills land him share of £10k prize</title>
+    <updated>2026-12-27T07:25:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Kian hit a 170 checkout in a £10,000 Big Fish comp but then was told he was not eligible to enter.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c32lldq57wppo"/>
-    <summary>The landslide in the Mandeh area caused power outages and damage to roads and vehicles.</summary>
-    <published>2026-12-26T20:33:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwddd7vq50l4o"/>
+    <summary>Kian hit a 170 checkout in a £10,000 Big Fish comp but then was told he was not eligible to enter.</summary>
+    <published>2026-12-27T07:25:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>

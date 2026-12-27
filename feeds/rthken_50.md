@@ -1,4 +1,4 @@
-### Large crowds flock back to HK as holiday ends
+### Large crowds return to HK as holiday ends
 
 *2026-12-27 22:14*
 
@@ -6,7 +6,7 @@
 
 Authorities expect inbound passenger traffic to peak on Sunday. Photo: RTHK
 
-Various land boundary checkpoints have been busy handling an influx of people at the end of the long Christmas weekend. The Immigration Department has said inbound travel is expected to peak on Sunday with arrivals reaching 744,000. As of 4pm, the number of arrivals had topped 310,000, with more than half of them Hong Kong residents. There were crowds at various crossings, such as Lo Wu, Shenzhen Bay and the West Kowloon express rail terminus. Some travellers opted to return in the afternoon, hoping to avoid the peak evening period. One of them, a man surnamed Tong, said he spent his five-day vacation with his family in Heshan, Guangdong province. “I am worried that there would be long queues and I would have to wait three to four hours before I can get back," he said. "Our child does not need to go to school the next day, but for us adults, we have to go to work.” A woman who returned from Xinhui said she wrapped up her three-day trip shortly after lunch. “I am afraid of the crowds and traffic jams, and I think there would be a lot of people crossing the checkpoint," she said. "Therefore, I came back earlier.”
+Various land boundary checkpoints have been busy handling an influx of people at the end of the long Christmas weekend. The Immigration Department has said inbound travel is expected to peak on Sunday with arrivals reaching 744,000. As of 9pm, the number of arrivals had topped 664,000, with more than 75 percent of them Hong Kong residents. There were crowds at various crossings, such as Lo Wu, Shenzhen Bay and the West Kowloon express rail terminus. Some travellers opted to return in the afternoon, hoping to avoid the peak evening period. One of them, a man surnamed Tong, said he spent his five-day vacation with his family in Heshan, Guangdong province. “I am worried that there would be long queues and I would have to wait three to four hours before I can get back," he said. "Our child does not need to go to school the next day, but for us adults, we have to go to work.” A woman who returned from Xinhui said she wrapped up her three-day trip shortly after lunch. “I am afraid of the crowds and traffic jams, and I think there would be a lot of people crossing the checkpoint," she said. "Therefore, I came back earlier.”
 
 
 ---

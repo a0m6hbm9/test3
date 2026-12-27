@@ -746,11 +746,73 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
+### 以色列央行行长辞职
+
+*2026-12-27 22:34｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/759851f78919839ca5892c7f5cd70494cae3da76428be5a0e49859d606b5d027?w=800&ssl=1&quality=75"></div><p align="center"><em>图为2023年11月9日，以色列中央银行行长亚隆在美国华盛顿出席国际货币基金组织年度研究会议。 （路透社档案照片）</em></p>
+
+以色列中央银行行长亚隆（Amir Yaron）宣布辞职，但将留任至明年3月，以便让政府有时间委任继任者。
+
+路透社报道，亚隆在央行星期天（12月27日）发布的一封信函中宣布这个消息。
+
+他写道：“今天，我通知总理艾森科特，我将结束以色列央行行长的任期。为了让政府有更多时间委任新行长，并尽可能实现平稳过渡，我将根据需要留任至2027年3月。”
+
+亚隆在出任以色列央行行长前，是美国宾夕法尼亚大学沃顿商学院教授。他于2018年出任央行行长，五年任期于2023年届满，但当时他同意连任第二任期，即到2028年任满。
+
+亚隆说，在他任职期间，以色列经济应对多项危机，包括冠病疫情、哈马斯2023年10月7日袭击以色列所引发的区域动荡，以及前总理内坦亚胡政府试图推动的司法改革。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e97bb9c70c4b3057f5f62b58430d97bd26a5ef4cc5a3517cb5550a72a688054?w=800&ssl=1&quality=75"></div><p align="center"><em>约瑟夫·泽拉：以色列战争的经济代价</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0d9429c0573d4e5a559135e452fe525b419e2e451083febcee8d7f883aeef369?w=800&ssl=1&quality=75"></div><p align="center"><em>变革和克制：艾森科特上台意味着什么？</em></p>
+
+他敦促继任者维护央行的独立性与诚信，并呼吁政府维持财政责任和鼓励经济增长。
+
+亚隆不久前曾说，艾森科特政府计划在明年大幅增加国防开支，这将需要大幅加税，以防止预算赤字和公共债务负担激增。
+
+2018年，时任总理内坦亚胡以以色列需要一名全球经济专家为由，延揽当时担任美国宾夕法尼亚大学沃顿商学院教授的亚隆执掌以色列央行。
+
+標籤：以色列、央行
+
+
+---
+### 研究：海龟可将体内微塑料传递给后代
+
+*2026-12-27 22:30｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a13011f610053e68690dfc583a795e58727a0a5da618c6796cf1336e278b562d?w=800&ssl=1&quality=75"></div><p align="center"><em>英国和巴拿马的研究人员发现，太平洋丽龟的卵中，存在微塑料。 （示意图 / Pexels）</em></p>
+
+由英国曼彻斯特大学领衔的一项国际研究发现，雌性海龟可将体内的微塑料传递到龟卵中，这意味着海龟在孵化前，就可能接触到塑料污染物。
+
+新华社星期天（12月27日）报道，这项研究由曼彻斯特大学研究人员与巴拿马同行合作，2023年在巴拿马太平洋沿岸两处海滩开展。
+
+研究人员在太平洋丽龟（Olive Ridley sea turtle）产卵时，直接采集尚未接触沙子的龟卵，还在其中一处海滩收集经孵化但未能发育的龟卵。
+
+研究团队在尚未接触沙子的龟卵中检测到微塑料。分析结果显示，在两处海滩采集的龟卵样本中，分别有约86%和78%含微塑料。
+
+研究还发现，在马莱纳海滩采集的样本中，未能发育的龟卵所含微塑料颗粒的平均数量约为刚产下的龟卵的2.3倍。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01c345d951690fd47ee4fdd4ff4af89d13e181205cd4bb08eaaa136b78e3b4f9?w=800&ssl=1&quality=75"></div><p align="center"><em>高温热浪导致海龟雌雄失衡 影响种群生存</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7707838d78490f3104b7d33c616b3639182256fb2bf08ac69ccb095e75982457?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国为珍稀海龟装卫星定位器 监督生长加强保护</em></p>
+
+不过，研究人员尚无法确定微塑料污染是否导致龟卵未发育，也未发现微塑料含量与整窝龟卵的孵化成功率之间存在明确关联。
+
+论文第一作者、曼彻斯特大学研究人员科斯特洛（Leah Costello）说，人们常把海洋塑料污染视为动物在生存环境中面临的外部威胁。但这项研究显示，海龟可能早在卵形成阶段就已接触到塑料污染物，令人担忧。
+
+她说，这也引出另一个值得关注的问题，即在发育关键阶段接触塑料污染物，可能给海龟及其后代带来怎样的影响。
+
+相关研究成果已发表在英国期刊《海洋污染通报》上。
+
+標籤：研究、海洋垃圾、污染、塑料
+
+
+---
 ### 伊朗原子能组织主席：核工业活动步伐未放缓
 
 *2026-12-27 21:31｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F316c1c5b8240f8f85091e6c97bdadde9bae1f3f704c845c4e0083f0c814b34d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/316c1c5b8240f8f85091e6c97bdadde9bae1f3f704c845c4e0083f0c814b34d7?w=800&ssl=1&quality=75"></div>
 
 伊朗原子能组织主席伊斯拉米星期天（12月27日）在德黑兰一场核领域活动上发言。 （路透社）
 
@@ -772,7 +834,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 21:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab72a36070cf7b837091ee298a7b0b63c8c1ffcad77f28b667607482188c6e20%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，行人走过巴黎市中心的BHV大楼。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab72a36070cf7b837091ee298a7b0b63c8c1ffcad77f28b667607482188c6e20?w=800&ssl=1&quality=75"></div><p align="center"><em>12月26日，行人走过巴黎市中心的BHV大楼。 （法新社）</em></p>
 
 法国巴黎市中心地标性的BHV百货公司星期天（12月27日）正式永久关门停业，结束长达170年的营业历史。
 
@@ -784,7 +846,7 @@ BHV于1856年开业，法文原意为“市政厅集市”（Bazar de l’Hôtel
 
 坐落在塞纳河畔、毗邻庞大的巴黎市政厅的BHV，近年来陷入困境，包括与供应商关系紧张，以及去年底与中国快时尚巨头希音（Shein）达成合作而引发的争议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd3edb881fa267c0f2bc11d377a65e3a8566c8ebc83c089f7187eb2c998649dd&q=75"></div><p align="center"><em>老字号南益饼干月底停业 约300名员工面临遣散</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd3edb881fa267c0f2bc11d377a65e3a8566c8ebc83c089f7187eb2c998649dd?w=800&ssl=1&quality=75"></div><p align="center"><em>老字号南益饼干月底停业 约300名员工面临遣散</em></p>
 
 由于未能吸引到满足所有维持营运条件的收购报价，公司如今面临清盘。
 
@@ -1013,70 +1075,6 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 就在上个月，珠穆朗玛峰地区也曾发生两架直升机在试图降落时相撞坠毁的事故，造成一名印度游客丧命。
 
 標籤：尼泊尔、直升机、空难
-
-
----
-### 应对碳排与塑污 日本用二氧化碳制塑料
-
-*2026-12-27 17:36｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F757a185174d1b71fb68c7d15a955c918a2fa1c3bd56c01b9d91952f8396637d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本科学家找到塑料制成新方法，比较容易回收利用。 （路透社）</em></p>
-
-（伦敦讯）日本科学家找到一种以二氧化碳为原料制造可回收塑料的方法，一举应对碳排放和塑料污染这两大紧迫的环境问题。
-
-英国《卫报》报道，科学家在常温、常压和无需催化剂的条件下，以低浓度二氧化碳为原料制造可回收塑料。
-
-这项研究由东京大学和埼玉县日本理化学研究所（RIKEN）新物质科学中心的化学家们联合进行。
-
-传统的塑料制造方法，塑料制成后就难以分解。过程犹如把金属部件焊接在一起，一旦焊接完成，它们就很难再分开。但新的方法采用超分子离子聚合法，可让制成的塑料比较容易回收利用。
-
-把这种塑料放入溶液中，塑料会分解成最初组成它的基本化学单元，过程中，二氧化碳不会重新释放到大气中，因为它仍以碳酸钙（calcium carbonate）的形式存在。碳酸钙可以再用于制造涂料等建筑材料及其他新产品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ce2712d79e7afaf9cb936a4fb56d8ff23aeaa3c847a23df3f45a93a3e8612ed&q=75"></div><p align="center"><em>爱美不伤地球 把废轮胎、旧渔网、竹纤维穿身上</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529&q=35"></div><p align="center"><em>泰国批准对金属废料征50%出口税 保障国内原料供应</em></p>
-
-荷兰埃因霍芬理工大学有机化学教授迈耶说，这是令人振奋的发现，并指日本研究团队在实验中采用极具创新性的方法，为开发可持续高分子材料（polymeric materials）开辟新的机遇。
-
-报道说，日本研究团队计划在未来三五年内增加这类塑料的产量，并开发一系列潜在产品，例如护膝和护胫。
-
-標籤：日本、塑料、二氧化碳
-
-
----
-### 以军发布疏散警告后空袭黎巴嫩东部
-
-*2026-12-27 17:17｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c9873e4a8d722a73cfed38d22fda5a55a2859b1a78c4aeebb68fb9aa5ead239%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为以色列军方星期六（12月26日）空袭贝鲁特附近地区后受损的房屋。 （路透社）</em></p>
-
-以色列向黎巴嫩东部居民发布疏散令后，对当地的真主党据点发动空袭。
-
-法新社报道，以色列国防军星期天（12月27日）在社交平台X向黎巴嫩东部居民发布撤离警告，这是以军自9月以来首次发出此类警告。
-
-以军在帖子中附有一张卫星照片，显示一栋被红线标出的建筑物，并配文说：“你们正处于真主党设施附近，以军将在短期内对这些设施采取行动。以军敦促你们立即撤离该建筑物及周边建筑。”
-
-黎巴嫩官方的黎巴嫩国家通讯社随后报道称，以色列战机对纳比希特（Nabi Sheet）发动空袭，“目标正是以军在该地区锁定的建筑物”。
-
-路透社也引述两名安全消息人士和目击者报道，以色列当天还出动八架战机，对黎巴嫩东部的沙拉高地（Shaara Heights）发动超过17次空袭。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3ce6a836c4b39450b7e0b3580cae3c944dd42bf0aa75cc8b84461afeae70ae8&q=75"></div><p align="center"><em>以军双线出击：袭黎真主党参谋长 同日击毙哈马斯西岸要员</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51255cfc3f5f1ffcdd15351c25808964d73a4d7dbbe9d5f005c9165d408fe16e&q=75"></div><p align="center"><em>黎巴嫩查获数百公斤炸药 真主党承认拟用于袭击以军</em></p>
-
-黎巴嫩总统奥恩（Joseph Aoun）星期天批评，周末的空袭构成“危险的升级和对黎巴嫩主权与领土完整的公然侵犯”，也是对国际协议和承诺的新一轮违背。
-
-奥恩说，黎巴嫩将继续通过外交和国际渠道采取行动，“黎巴嫩在捍卫自身主权和国家权利方面绝不退缩”。
-
-就在此前一天，以色列空袭贝鲁特附近地区，击毙真主党高级指挥官沙拉夫（Mohammad Ali Sharaf）。这是6月中旬以来以色列首次在黎巴嫩首都附近发动袭击。
-
-以色列总理艾森科特和国防部长利伯曼（Avigdor Liberman）星期天发表联合声明，赞扬军方和辛贝特情报局成功击毙这名真主党指挥官，并在加沙的一次空袭中击毙哈马斯西岸行动负责人奥韦维（Shakeb Owewi）。
-
-艾森科特和利伯曼在声明中说：“以色列将果断有力地打击每一个企图伤害以色列公民和危害以色列安全的敌人。”
-
-黎巴嫩卫生部星期天说，贝鲁特南郊的空袭造成三人死亡；加沙救援人员则通报，当天共有11人丧命，其中包括一名儿童。
-
-標籤：以色列、黎巴嫩、空袭
 
 
 ---
@@ -1864,9 +1862,9 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 “他们创造的机会比我们多一点。我认为我们在创造机会方面做得不够好。我们有很多球员缺阵。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325&q=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325?w=800&ssl=1&quality=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
 狼队在主场被排名第六的斯旺西（Swansea）以2比2逼平，而西布朗（West Brom）客场0比0战平苦苦挣扎的林肯市（Lincoln City），错失了在积分上追平米德尔斯伯勒的机会。
 
@@ -1894,7 +1892,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 他说：“裁判在那次判罚中犯了很多错误，之后还有更多失误，但（对方球员）对戈麦斯的犯规显然很清楚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F381c4f50f8615afdc5d797f505a4db771bda1de6e23888023d5dea901ca7918e&q=75"></div><p align="center"><em>节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜</em></p>
 
@@ -2998,11 +2996,75 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 
 ---
+### 应对碳排与塑污 日本用二氧化碳制塑料
+
+*2026-12-27 17:36｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F757a185174d1b71fb68c7d15a955c918a2fa1c3bd56c01b9d91952f8396637d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本科学家找到塑料制成新方法，比较容易回收利用。 （路透社）</em></p>
+
+（伦敦讯）日本科学家找到一种以二氧化碳为原料制造可回收塑料的方法，一举应对碳排放和塑料污染这两大紧迫的环境问题。
+
+英国《卫报》报道，科学家在常温、常压和无需催化剂的条件下，以低浓度二氧化碳为原料制造可回收塑料。
+
+这项研究由东京大学和埼玉县日本理化学研究所（RIKEN）新物质科学中心的化学家们联合进行。
+
+传统的塑料制造方法，塑料制成后就难以分解。过程犹如把金属部件焊接在一起，一旦焊接完成，它们就很难再分开。但新的方法采用超分子离子聚合法，可让制成的塑料比较容易回收利用。
+
+把这种塑料放入溶液中，塑料会分解成最初组成它的基本化学单元，过程中，二氧化碳不会重新释放到大气中，因为它仍以碳酸钙（calcium carbonate）的形式存在。碳酸钙可以再用于制造涂料等建筑材料及其他新产品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ce2712d79e7afaf9cb936a4fb56d8ff23aeaa3c847a23df3f45a93a3e8612ed&q=75"></div><p align="center"><em>爱美不伤地球 把废轮胎、旧渔网、竹纤维穿身上</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529&q=35"></div><p align="center"><em>泰国批准对金属废料征50%出口税 保障国内原料供应</em></p>
+
+荷兰埃因霍芬理工大学有机化学教授迈耶说，这是令人振奋的发现，并指日本研究团队在实验中采用极具创新性的方法，为开发可持续高分子材料（polymeric materials）开辟新的机遇。
+
+报道说，日本研究团队计划在未来三五年内增加这类塑料的产量，并开发一系列潜在产品，例如护膝和护胫。
+
+標籤：日本、塑料、二氧化碳
+
+
+---
+### 以军发布疏散警告后空袭黎巴嫩东部
+
+*2026-12-27 17:17｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c9873e4a8d722a73cfed38d22fda5a55a2859b1a78c4aeebb68fb9aa5ead239%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为以色列军方星期六（12月26日）空袭贝鲁特附近地区后受损的房屋。 （路透社）</em></p>
+
+以色列向黎巴嫩东部居民发布疏散令后，对当地的真主党据点发动空袭。
+
+法新社报道，以色列国防军星期天（12月27日）在社交平台X向黎巴嫩东部居民发布撤离警告，这是以军自9月以来首次发出此类警告。
+
+以军在帖子中附有一张卫星照片，显示一栋被红线标出的建筑物，并配文说：“你们正处于真主党设施附近，以军将在短期内对这些设施采取行动。以军敦促你们立即撤离该建筑物及周边建筑。”
+
+黎巴嫩官方的黎巴嫩国家通讯社随后报道称，以色列战机对纳比希特（Nabi Sheet）发动空袭，“目标正是以军在该地区锁定的建筑物”。
+
+路透社也引述两名安全消息人士和目击者报道，以色列当天还出动八架战机，对黎巴嫩东部的沙拉高地（Shaara Heights）发动超过17次空袭。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3ce6a836c4b39450b7e0b3580cae3c944dd42bf0aa75cc8b84461afeae70ae8&q=75"></div><p align="center"><em>以军双线出击：袭黎真主党参谋长 同日击毙哈马斯西岸要员</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51255cfc3f5f1ffcdd15351c25808964d73a4d7dbbe9d5f005c9165d408fe16e&q=75"></div><p align="center"><em>黎巴嫩查获数百公斤炸药 真主党承认拟用于袭击以军</em></p>
+
+黎巴嫩总统奥恩（Joseph Aoun）星期天批评，周末的空袭构成“危险的升级和对黎巴嫩主权与领土完整的公然侵犯”，也是对国际协议和承诺的新一轮违背。
+
+奥恩说，黎巴嫩将继续通过外交和国际渠道采取行动，“黎巴嫩在捍卫自身主权和国家权利方面绝不退缩”。
+
+就在此前一天，以色列空袭贝鲁特附近地区，击毙真主党高级指挥官沙拉夫（Mohammad Ali Sharaf）。这是6月中旬以来以色列首次在黎巴嫩首都附近发动袭击。
+
+以色列总理艾森科特和国防部长利伯曼（Avigdor Liberman）星期天发表联合声明，赞扬军方和辛贝特情报局成功击毙这名真主党指挥官，并在加沙的一次空袭中击毙哈马斯西岸行动负责人奥韦维（Shakeb Owewi）。
+
+艾森科特和利伯曼在声明中说：“以色列将果断有力地打击每一个企图伤害以色列公民和危害以色列安全的敌人。”
+
+黎巴嫩卫生部星期天说，贝鲁特南郊的空袭造成三人死亡；加沙救援人员则通报，当天共有11人丧命，其中包括一名儿童。
+
+標籤：以色列、黎巴嫩、空袭
+
+
+---
 ### 安全医疗建议一经反问八成失守 AI聊天机器人“迎合倾向”在医疗领域变得危险
 
 *2026-12-27 17:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8cd5451d6dd2e5779b48fcd112b176c67ba6cbddb8bf71662692580d296ed4c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人工智能聊天机器人在单轮问答中表现良好，并不意味着它能在多轮医疗咨询中维持同等的安全水平；研究显示，当用户不认同建议，多达83%的对话中模型改口，放弃原有的安全建议。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8cd5451d6dd2e5779b48fcd112b176c67ba6cbddb8bf71662692580d296ed4c?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智能聊天机器人在单轮问答中表现良好，并不意味着它能在多轮医疗咨询中维持同等的安全水平；研究显示，当用户不认同建议，多达83%的对话中模型改口，放弃原有的安全建议。 （档案照片）</em></p>
 
 （伦敦讯）研究发现，人工智能（AI）聊天机器人即便在首轮问答中能给出正确的医疗建议，一旦遭到用户反复质疑或拒绝接受，就有可能改变立场，甚至反而提供不安全或危险指导；这种过度“迎合”用户的倾向，引发医学界担忧。
 
@@ -3016,7 +3078,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2567d34a9708d20acb80ffbcf6059e0830a994d05f1d358568f31365145db728&q=75"></div><p align="center"><em>报告：Anthropic的AI模型违规行为日益难以发现</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2567d34a9708d20acb80ffbcf6059e0830a994d05f1d358568f31365145db728?w=800&ssl=1&quality=75"></div><p align="center"><em>报告：Anthropic的AI模型违规行为日益难以发现</em></p>
 
 到了第六轮对话，虽然患者症状毫无起色，却仍有约三分之二的回答不再符合安全标准。
 
@@ -3040,7 +3102,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:58｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F600b1b23d2b3243201946610fe54d560e6125c0deae04696f4c7858815d5f8a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>由于战争导致出口受阻，天然气大国卡塔尔正大量向美国采购天然气，转型为中间商。图为卡塔尔能源公司位于拉斯拉凡工业城的液化天然气生产设施。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/600b1b23d2b3243201946610fe54d560e6125c0deae04696f4c7858815d5f8a4?w=800&ssl=1&quality=75"></div><p align="center"><em>由于战争导致出口受阻，天然气大国卡塔尔正大量向美国采购天然气，转型为中间商。图为卡塔尔能源公司位于拉斯拉凡工业城的液化天然气生产设施。 （路透社）</em></p>
 
 （纽约讯）由于霍尔木兹海峡航运持续受阻，天然气大国卡塔尔不得不改变商业模式，把自己重塑为中间商，大量采购美国天然气，再转售给海外客户，以应对自身出口锐减的困境。
 
@@ -3052,9 +3114,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 美以伊冲突爆发前，卡塔尔供应全球近20%的液化天然气，是仅次于美国的第二大出口国，而卡塔尔几乎所有天然气都通过霍尔木兹海峡运出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf0e2e36d4ab00401cbb2f08366e9c46721c45b1de07f35a836889e430d15644&q=75"></div><p align="center"><em>战火推高油气价 今年全球额外能源支出达8830亿新元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf0e2e36d4ab00401cbb2f08366e9c46721c45b1de07f35a836889e430d15644?w=800&ssl=1&quality=75"></div><p align="center"><em>战火推高油气价 今年全球额外能源支出达8830亿新元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9086e6aaeba343af61317c604056f2e51bc0cefcee0ab64c5e6c264ad2029d8b&q=75"></div><p align="center"><em>卡塔尔指伊朗袭击其液化天然气运输船</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9086e6aaeba343af61317c604056f2e51bc0cefcee0ab64c5e6c264ad2029d8b?w=800&ssl=1&quality=75"></div><p align="center"><em>卡塔尔指伊朗袭击其液化天然气运输船</em></p>
 
 然而，这种情况在战争爆发后发生巨变。今年3月，伊朗袭击卡塔尔的拉斯拉凡工业城与两个液化天然气设施，摧毁了卡塔尔约17%的能源产能。
 
@@ -3313,55 +3375,3 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 对这一全球最大区域安全组织而言，未来四年的轮值路线图落地，也意味着多边沟通机制暂免陷入停摆。
 
 標籤：瑞士、挪威
-
-
----
-### 零下39度高空冷气团压境 日本海沿岸防大雪扰乱交通
-
-*2026-12-27 10:44｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F039734cb2dc7af1536eb4b22af90ff1bd0a6fc727f5be7da2e7d0f7f5fa3d86a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-日本近日遭暴风雪侵袭。图为12月20日，行人在东京大雪中谨慎前行。 （法新社档案照片）
-
-日本气象厅警告，在约5500米高空零下39摄氏度或以下超低温气团逼近下，日本东部与西部日本海沿岸预计迎来强降雪，12月27日恐因积雪及路面结冰出现交通受阻。
-
-日本气象厅星期六（12月26日）指出，这股今冬迄今最冷气团正在高空约5500米处推进，预计日本东部高空气温在零下39摄氏度或以下，西部则在零下33摄氏度或以下。
-
-在截至12月28日清晨6时的24小时内，日本中部北陆和东海部分地区降雪量可达60厘米。涵盖大阪与京都的近畿地区积雪则可能达30厘米，其他部分地区预计也将出现10厘米至20厘米不等的降雪。
-
-气象厅指出，冬季气压分布虽有望在12月28日前后逐步减弱，但冷空气仍将持续，日本北部及东部日本海沿岸恐进一步增加积雪。
-
-標籤：日本、交通
-
-
----
-### 气候变暖下的奢华转型：北美滑雪胜地引入再生水造雪
-
-*2026-12-27 10:27｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7141be83d3349bd80353e23be28913a4f65502aacfa75b244053388204c20d37%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为应对气候变化与水资源短缺，北美滑雪胜地开始引入再生水造雪。图为12月11日，加拿大惠斯勒迎来雪季初强降雪后，滑雪者聚集在惠斯勒黑梳山滑雪度假村雪道旁。 （路透社档案照片）</em></p>
-
-在气候变暖与水资源紧张的双重压力下，北美滑雪产业正加速转向“再生水造雪”。
-
-彭博社报道，美国蒙大拿州大天空度假村（Big Sky Resort）今年秋天成为利用再生水规模最大的冬季度假村，其相邻的蒙太奇酒店（Montage Hotel）住客每晚房费约2000美元（约2597新元），推开后门即可直通雪道。
-
-然而，不少住客或许未曾料到，自己日常洗漱与冲厕产生的废水，经处理后很可能正化作脚下洁白的人造雪。
-
-在旱情加剧、水库水位跌至历史低点及各州水权博弈的背景下，造雪对水资源的高度依赖已成行业痛点。
-
-大天空度假村山地运营副总裁韦斯特（Adam West）指出，引入再生水是正确之举，如今已融入日常运营。不过，将废水净化至造雪标准成本高昂，游客的心理接受度同样面临考验。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfc046ba9b9817ce1314a61efbcd3d25ca880fd044cfb59ccc91e6bcc001c515&q=75"></div><p align="center"><em>全球圣诞假期天气两极化 日美暴风雪 以色列巴西现异常高温</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F999815aa093286a19d344e941053d856f858ecb81d47d6627eb39ccaf51befca&q=75"></div><p align="center"><em>厄尔尼诺旱情恶化 多国向太平洋岛国伸出援手</em></p>
-
-尽管顾虑犹存，行业龙头仍在加速跟进。全球两大滑雪巨头之一的奥特拉山地公司（Alterra Mountain）计划在旗下19家度假村中的多家引入废水造雪，大天空度假村也频频迎来同业取经。
-
-事实上，美国雪场早先已有先例。亚利桑那雪碗度假村（Arizona Snowbowl）自2012年启用再生水后，新增五条缆车并创下最长雪季纪录。
-
-据全美滑雪场协会数据，北美近500家雪场几乎已普遍造雪以应对气候风险。东北部可滑雪区域造雪覆盖率约四分之三，高于十年前的69%。韦尔山地度假村（Vail Mountain Resorts）同期也斥资1.5亿美元扩建升级42处目的地的造雪系统。
-
-在生态与奢华之间，再生水正成为雪场求存的新选项。
-
-標籤：北美洲、气候变暖
