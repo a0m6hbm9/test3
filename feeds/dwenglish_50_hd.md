@@ -1,3 +1,13 @@
+### Serbia: Voting wraps up as country awaits new president
+
+*2026-12-27 19:13*
+
+Polls have closed in Serbia's presidential vote, with chemistry professor Radomir Saicic being the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
+
+標籤：News
+
+
+---
 ### Ukraine strikes Russia with domestic ballistic missiles for first time
 
 *2026-12-27 17:38*
@@ -43,16 +53,6 @@ Victims were recorded in two separate incidents related to the extreme weather i
 *2026-12-27 10:53*
 
 Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.
-
-標籤：News
-
-
----
-### Serbia votes for president in shadow of factory blasts
-
-*2026-12-27 09:46*
-
-Chemistry professor Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the Serbian presidency.
 
 標籤：News
 

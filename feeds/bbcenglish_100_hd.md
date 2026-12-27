@@ -8,7 +8,7 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 ---
 ### Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
 
-*2026-12-27 14:00*
+*2026-12-27 19:16*
 
 Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
 
@@ -16,17 +16,17 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 ---
 ### Two police motorcyclists seriously injured in M40 crash
 
-*2026-12-27 18:02*
+*2026-12-27 19:30*
 
 Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
 
 ---
-### Record Himalayan snow and rain raises threat of avalanches and landslides
+### Polls close in Serbia's election for new president weeks after Vučić ousted
 
-*2026-12-27 18:18*
+*2026-12-27 19:30*
 
-At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.
 
 
 ---
@@ -43,6 +43,14 @@ Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning t
 *2026-12-27 15:54*
 
 Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.
+
+
+---
+### Record Himalayan snow and rain raises threat of avalanches and landslides
+
+*2026-12-27 18:18*
+
+At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 
 
 ---
@@ -67,14 +75,6 @@ Major cities including New York, Philadelphia and Washington are under flood wat
 *2026-12-27 15:14*
 
 Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
-
-
----
-### Investigation launched after Royal Navy warship HMS Glasgow took on water
-
-*2026-12-27 10:29*
-
-BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
 
 
 ---
@@ -134,14 +134,6 @@ Most of England is in drought for the second year in a row with many of the rese
 
 
 ---
-### Scores injured as pro-Netanyahu protesters clash with Israeli police
-
-*2026-12-27 07:58*
-
-Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
-
-
----
 ### Two women killed by intercepted Houthi missile debris in Riyadh, officials say
 
 *2026-12-27 12:01*
@@ -155,6 +147,14 @@ The deaths are the first in the Saudi capital as a consequence of fighting with 
 *2026-12-27 16:09*
 
 The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.
+
+
+---
+### Investigation launched after Royal Navy warship HMS Glasgow took on water
+
+*2026-12-27 10:29*
+
+BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
 
 
 ---
@@ -198,7 +198,7 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Rashford on target in vital Man Utd win - how they rated at Old Trafford
+### A rare win - but who rated highest for Man Utd against Nottm Forest?
 
 *2026-12-27 18:24*
 
@@ -219,11 +219,3 @@ Gus Atkinson rescued England against South Africa and removed any doubts over hi
 *2026-12-27 18:07*
 
 Joao Pedro marked his Chelsea return after two months out with a goal.
-
-
----
-### Dekker stuns Doets to set up potential Littler tie
-
-*2026-12-27 16:48*
-
-Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.

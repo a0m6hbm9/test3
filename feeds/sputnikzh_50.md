@@ -50,7 +50,7 @@ LiveInternet counter /LiveInternet
 
 目前两案调查已如期完成，商务部已依法得出最终调查结论。发言人补充道，商务部已依法得出最终调查结论，将适时公布。“301调查”是美国《1974年贸易法》的一项条款，也是美国政府惯用的一种贸易保护单边主义法律工具。2020年9月，世贸组织专家组裁定，美国对华采取的“301调查”关税措施违反了世贸组织相关规则。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103032/36/1030323678_0:121:3072:1849_1920x0_80_0_0_accb13549aa5e74f492eb08565f15e37.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103032%2F36%2F1030323678_0%3A121%3A3072%3A1849_1920x0_80_0_0_accb13549aa5e74f492eb08565f15e37.jpg&q=75"></div><p align="center"><em>中国商务部 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 中国商务部新闻发言人12月27日就相关调查答记者问表示，针对美方相关对华两起301调查，中方于3月27日对等发起“破坏全球产供链”和“阻碍绿色产品贸易”两起贸易壁垒调查，并于9月27日延期3个月至12月27日。
 
@@ -108,7 +108,7 @@ LiveInternet counter /LiveInternet
 
 俄罗斯卫星通讯社布拉迪斯拉发12月27日电 斯洛伐克总理罗伯特·菲科表示，乌克兰通往欧盟的道路将需要很多年的时间，欧洲国家将捍卫自身利益。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/images/sharing/article/chn/1074843733.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2Fsharing%2Farticle%2Fchn%2F1074843733.jpg%3F10633226911798388685&q=1"></div>
 
 12月中旬，表示斯洛伐克将在与就欧盟成员资格谈判中采取强硬态度，包括农业问题。
 
@@ -934,7 +934,7 @@ LiveInternet counter /LiveInternet
 
 值得一提的是，此前与中国一同跻身前三大供应国的还有越南和白俄罗斯。但这两个国家尚未公布新年和圣诞商品供应的最新数据。2021年前10个月，白俄罗斯对俄出口此类商品470万美元；2023年，越南对俄出口510万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/03/02/1064316669_0:410:3072:1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A410%3A3072%3A1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg&q=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：俄罗斯、中国、进出口、新年
 

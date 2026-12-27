@@ -22,8 +22,6 @@
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F15%2F00%2F9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg&q=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
-
 
 ---
 ### 明年将向每位议员和参议员拨款65亿苏姆用于社区项目
@@ -218,47 +216,13 @@
 
 
 ---
-### 国际足联不会对被暂停的大型投资项目进行独立审查
-
-*2026-12-16 23:11｜Sherzod Isayev*
-
-据“路透社”看到的一份文件，国际足球联合会（FIFA）拒绝了就与世界锦标赛相关的、被暂停的数十亿美元投资项目进行独立调查的呼吁。
-
-
----
-### 俄罗斯空军基地遭到大规模袭击
-
-*2025-06-02 08:30｜Sherzod Isayev*
-
-6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
-
-
----
 ### 金融时报: 欧元可能创下十年来的最大跌幅
 
 *2026-12-23 12:58｜Sherzod Isayev*
 
 伊朗战争和法国债券抛售引发的通胀恐慌，使欧元区经济前景受到质疑。就这样，欧元兑美元正经历十多年来最大的年度跌幅。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/29/18/44/3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
-
-
----
-### 俄乌战争中失踪人数已达31.5万人
-
-*2026-12-21 12:15｜Sherzod Isayev*
-
-据红十字国际委员会主席米里亚娜·斯波利亚里奇-埃格称，截至11月底，乌克兰战争中登记失踪人数为31.5万人。据报道，这一数字已超过自第二次世界大战以来记录的数字。
-
-
----
-### 会议讨论了苏尔汉河地区全面发展的优先事项
-
-*2026-02-27 15:10｜Sherzod Isayev*
-
-沙夫卡特·米尔济约耶夫总统召开会议，讨论苏尔汉河州社会经济发展问题。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -269,6 +233,24 @@
 沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+
+
+---
+### 足球：乌兹别克斯坦U-20国家队启程前往日本
+
+*2026-12-22 12:15｜Sherzod Isayev*
+
+正在备战足球世界杯和亚洲杯的乌兹别克斯坦U-20国家队已启程前往日出之国，参加在日本举行的“IBARAKI Next Generation Cup”国际友谊赛。
+
+
+---
+### 俄罗斯空军基地遭到大规模袭击
+
+*2025-06-02 08:30｜Sherzod Isayev*
+
+6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -427,3 +409,21 @@
 *2026-11-30 23:55｜Sherzod Isayev*
 
 在瑞士日内瓦举行的世界棋王争霸赛第6轮中，贾沃希尔·辛多罗夫执黑对阵现任世界冠军古克什·多马拉朱，展现了稳健的棋局。
+
+
+---
+### “宪法之旅”：为儿童创作了首部互动法律书籍和动画片
+
+*2026-11-18 15:10｜Sherzod Isayev*
+
+在首都举行了由“正义”国家法律信息中心制作的英文版“宪法之旅”互动书籍及其配套法律动画片的推介会。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2023%2F03%2F30%2F16%2F18%2FjdVxFBHN7lYraT28XTBo4g2jtCXqKvq9_low.jpg&q=75"></div><p align="center"><em>宪法加强了对保护家庭、儿童权利的保障</em></p>
+
+
+---
+### 在塔什干举行了约旦国王著作的推介会
+
+*2026-11-17 15:12｜Sherzod Isayev*
+
+在塔什干中亚国际研究所举行了约旦国王阿卜杜拉二世著作《我们最后的最佳机会：危险时期对和平的追求》的推介会。

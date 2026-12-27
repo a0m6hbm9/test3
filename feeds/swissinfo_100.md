@@ -2,7 +2,7 @@
 
 *2026-12-27 17:35｜更新：2026-12-27 18:15｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602222.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92602222.jpg%3Fver%3D65fe4dc8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社盖亚那首都乔治城27日电） 随外界日益担心华府恐采军事行动推翻古巴的共党政府，加勒比海共同体（CARICOM）今天提出愿居中斡旋古巴与美国的谈判。
 
@@ -30,7 +30,7 @@
 
 *2026-12-27 14:35｜更新：2026-12-27 15:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601851.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601851.jpg%3Fver%3De3f89fe1&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特27日电） 以色列军方今天表示，已对黎巴嫩东部2处真主党据点展开打击。
 
@@ -44,7 +44,7 @@
 
 *2026-12-27 14:20｜更新：2026-12-27 15:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601865.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601865.jpg%3Fver%3Dabfb1498&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特27日电） 黎巴嫩武装组织「真主党」（Hezbollah）执行委员会主席达穆什今天表示，以军击毙真主党参谋长伊萨，为黎巴嫩和中东区域带来危险后果，矢言他的鲜血「不会白流」。
 
@@ -58,7 +58,7 @@
 
 *2026-12-27 13:50｜更新：2026-12-27 14:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601728.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601728.jpg%3Fver%3Dde6a638b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尔地夫首都玛莱27日电） 以伊斯兰教为国教的马尔地夫，近日宣布禁止庆祝耶诞节与新年，遭美国官员批评此举将会影响当地观光后，现已撤销这道禁令。
 
@@ -833,25 +833,3 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 美国与以色列2月28日对伊朗发动攻击、引发中东战争以来，德黑兰已多次对波斯湾国家发动攻击。许多攻击目标是美军设施，但也包括民用区域及能源设施。
 
 科威特境内设有数座美国军事基地。11月底，科威特遭遇数个月来首次致命袭击，一架无人机发动攻击，造成两名义大利籍人士丧生。（编译：徐睿承）
-
-
----
-### 伊朗：美伊战争期间曾助中国船只安全通过荷莫兹海峡
-
-*2026-12-25 18:50｜更新：2026-12-25 20:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597392.jpg%3Fver%3Dbd16adb2&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社德黑兰25日电） 伊朗官方媒体今天引述伊朗首席谈判代表谈话报导，在美伊交战期间，伊朗曾采取特别措施，确保中国船只安全通过具有战略重要性的荷莫兹海峡（Strait of Hormuz）。
-
-美国与以色列2月对伊朗发动攻击后引发中东战争。伊朗对中东各地发动攻击，并封锁荷莫兹海峡，导致全球市场受到冲击。
-
-美国则对伊朗港口实施反封锁措施，试图进一步打击这个原本就因制裁而承受经济压力的国家。
-
-伊朗国会议长兼首席谈判代表卡利巴夫（Mohammad Bagher Ghalibaf）接受中国媒体在伊朗进行的专访时表示：「在美国实施封锁期间，大量中国船只在波斯湾遭遇困难，这些船只包括中国籍船只、中国船员驾驶的船只、运载中国货物的船只，或同时具备上述情况的船只。」
-
-他在伊朗国营电视台播出的访谈中指出：「我们采取了特别措施，协助这些船只通行，确保它们能安全通过荷莫兹海峡。」
-
-卡利巴夫表示，伊朗与中国的关系并不限于一、两个领域。「以双方关系的层次而言，我们讨论的不只是一、两个各别议题，而是全面推动整合性的战略合作，以达成涵盖多个面向的目标」。
-
-伊朗革命卫队经常对认定为亲美国家的船只发出警告，但允许视为友好国家的船只通行。（编译：徐睿承）

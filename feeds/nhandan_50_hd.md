@@ -650,7 +650,7 @@
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8%2F261225-dai-su-truong-kien-quoc.jpg.webp&q=75"></div>
 
 这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
 
@@ -728,7 +728,7 @@
 
 *2026-12-27 17:14｜更新：2026-12-27 21:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjArWDvg7s4nj0KMHJvGZd1hycjgRwH8k5bgFOBgXp3-eSMGaLZte0RVefd8OJHmF6sHg3x0IjjBNEBp52rGsXhHkO3i02eaoDnB-9VyY4dbg/potal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjArWDvg7s4nj0KMHJvGZd1hycjgRwH8k5bgFOBgXp3-eSMGaLZte0RVefd8OJHmF6sHg3x0IjjBNEBp52rGsXhHkO3i02eaoDnB-9VyY4dbg%2Fpotal-giao-luu-nghe-thuat-quang-ninh-quang-tay-nam-2026.jpg.webp&q=75"></div>
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴于2026年12月27日至28日率领越南高级代表团赴中国广西桂林出席湄公河—澜沧江合作第五次领导人会议。
 
@@ -756,7 +756,7 @@
 
 越南税务局12月25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q/xnc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q%2Fxnc.jpg.webp&q=75"></div>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
@@ -786,7 +786,7 @@
 
 *2026-12-27 16:12｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA/bithu.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA%2Fbithu.jpg.webp&q=75"></div>
 
 入选宁平省2026年全国优秀党支部书记受表彰名单的三名个人之一，嘉丰乡春权建设有限责任公司党支部书记、经理阮文权先生为公司党支部赢得了荣誉。更重要的是，这一成绩充分彰显了非国有企业党建工作的强大生命力，为推动该模式继续在当地得到推广注入了动力。
 
@@ -866,7 +866,7 @@
 
 新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP（谅山）项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUpctXZy7hvB3_8LTIkMfyWCYNib9mNW_p77PlVkhvBos_9SLsQ6YntT5TplH4ZEsRh5gjqQIoEgqc5Cnyg-qdf/vnanet-potal-lang-son-xay-dung-ha-tang-logistics-hien-dai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUpctXZy7hvB3_8LTIkMfyWCYNib9mNW_p77PlVkhvBos_9SLsQ6YntT5TplH4ZEsRh5gjqQIoEgqc5Cnyg-qdf%2Fvnanet-potal-lang-son-xay-dung-ha-tang-logistics-hien-dai.jpg.avif&q=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。（图片来源：越通社）</em></p>
 
 目前，谅山省有18个外商直接投资项目正在运营，注册资本总额超过4.1亿美元，投资者主要来自中国、韩国和新加坡。这为该省进一步扩大外资规模、提升外资质量奠定了基础。
 
@@ -890,7 +890,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-27 13:37｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII/vnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII%2Fvnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp&q=75"></div>
 
 随着《电力法》（修正案）将于2027年6月1日起正式生效，越南海上风电发展的法律框架已逐步完善，有助于破解初期发展瓶颈。
 
@@ -930,7 +930,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 23:55｜更新：2026-12-27 03:56｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ/toan-canh-an-ninh-mang-tuong-lai.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ%2Ftoan-canh-an-ninh-mang-tuong-lai.png.webp&q=75"></div>
 
 网络攻击的严重性及其广泛影响正对许多国家的安全、经济稳定和社会生活构成直接威胁。网络空间正在形成复杂的对抗态势，国际社会亟须采取更加有力的行动。
 
@@ -1194,23 +1194,23 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 12月26日上午，越南国会主席陈青敏在胡志明市统一会堂出席马山（Masan）集团股份公司成立30周年纪念活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiaF5MzGxSqx7yVrpMlsT8-Y%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式【组图】 ảnh 1</em></p>
 
 国会主席陈青敏出席马山集团股份公司成立30周年纪念仪式。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kic2XYXap3hZus-UwAJQOVgikKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-5371.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiVnQM07Huggcomm8o4dq5TukKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-2426.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏在纪念仪式上发表讲话。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSxfSQXN1s95beiUkLuOW3OkKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-6187.jpg.avif&q=75"></div>
 
 国会主席陈青敏向马山集团股份公司授予国家主席一级劳动勋章。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiSQ9fDVq0Yunp95pAJElJr0%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-728.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kiXiP7HsfEAjKKHBYJzQfUiekKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9228.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/mRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p/vna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FmRJQJgeCviMAzU1AQbY-nG10siaEWjmpxmTOIQBDTGlsBRAUcEoZBWP2zO3DRyCBVJH-k6D_TXJQVood2fxFWupz6sxYoBTD_vozcUD3d4NEUtf56s1buKCSBHWIB7x3uf_SvuauVOC8AF73KI8kide0CzypTGYGB9k7h6FIY0akKTVE18J3N_2B3mAVTt3p%2Fvna-potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-1132.jpg.avif&q=75"></div>
 
 政府副总理胡国勇向两名表现突出的个人颁发政府总理奖状。
 
@@ -1506,7 +1506,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 1945年9月23日法国殖民者再次开枪侵略我国后，响应胡伯伯发出的全国抗战号召，秉持抗击外国侵略者的爱国精神，西南部地区军民组织了多场战斗，给敌军造成重大损失。其中，最具代表性的是芹苴寻于（Tầm Vu）大捷。1946年至1948年间接连进行的四次伏击战，不仅使法军的扫荡和补给图谋破产，还标志着革命武装力量的跨越式成长和人民团结的力量。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q/hatien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q%2Fhatien.jpg.webp&q=75"></div>
 
 1945年底，法军从丐冷战线出发占领丐则，企图打通通往隆美、渭清、迪石和上乌明北部地区的道路。芹苴、迪石的主力部队与新富盛乡游击队坚守阵地，在这条交通要道上不断阻击敌军。掌握敌方运兵运粮机动车队的行动规律后，我军决定在寻于桥头设伏。
 
@@ -1562,7 +1562,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 摆脱德国法西斯的占领后，法国经济遭受重创，政局持续动荡，仅1946年就更换了四任总理。对于巴黎当局而言，重新夺回原有的殖民地体系，尤其是资源丰富的印度支那，被视为恢复经济和重振国际大国地位的关键。在法国国内，殖民主义主战派日益占据上风，直接破坏了枫丹白露会议（1946年7月至9月）后的和平谈判努力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl/1812kahngchien2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5bl8z-NQ__sX6PM5YQThBl%2F1812kahngchien2.jpg.avif&q=75"></div>
 
 1946年7月6日，在法国举行的枫丹白露会议开幕式全景。（图片来源：越南国家档案中心）
 
@@ -1584,7 +1584,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 1946年12月19日20时03分，河内打响了抗战的第一枪。此后，越南军民为保卫首都进行了长达60个昼夜的顽强战斗，初步粉碎了法国殖民主义者“速战速决”的战略，同时在当时的国际媒体和舆论界引起了强烈反响。早在1946年底，法国《人道报》（L'Humanité）等进步报刊以及美联社（AP）、《纽约时报》等西方媒体，就不得不接连报道越南军民面对一支装备先进武器的职业远征军所展现出的超乎想象的激烈抵抗。正是这一顽强战斗的实践，迫使世界认识到，越南是一个不可征服的独立实体，从而逐步打破被围困和孤立的局面，进而于1950年初获得中国、苏联及各人民民主国家的正式外交承认。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE/1812khangchien3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FB0XykLHbGRDSW7rD2aHIKJzaGcHqw9hwd3ECYTz6rz5iRjP_po2cHEMd6ivYThAE%2F1812khangchien3.jpg.avif&q=75"></div>
 
 法国及其他西方国家报刊对1946年底越南军民战斗情况的报道。（资料图片）
 

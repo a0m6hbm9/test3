@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T18:52:41+00:00</updated>
+  <updated>2026-12-27T19:24:32+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,104 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120</id>
+    <title>'Second home' for Sydney youth could soon close its doors</title>
+    <updated>2026-12-27T19:24:32+00:00</updated>
+    <author>
+      <name>Nandini Dhir</name>
+    </author>
+    <content type="html"><![CDATA[<p>A youth hub that provides food, support and a safe space for many young people in Sydney's inner west is under threat due to insecure funding.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120"/>
+    <summary>A youth hub that provides food, support and a safe space for many young people in Sydney's inner west is under threat due to insecure funding.</summary>
+    <category term="Young People"/>
+    <category term="Indigenous Australians"/>
+    <published>2026-12-27T19:24:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204</id>
+    <title>Medical scrubs give patients with communication disability a voice</title>
+    <updated>2026-12-27T19:19:33+00:00</updated>
+    <author>
+      <name>Natarsha Kallios</name>
+    </author>
+    <content type="html"><![CDATA[<p>Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204"/>
+    <summary>Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.</summary>
+    <category term="People With Disability"/>
+    <category term="Health"/>
+    <category term="Healthcare Facilities"/>
+    <category term="Medical Research"/>
+    <category term="Disabilities"/>
+    <published>2026-12-27T19:19:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724</id>
+    <title>PM avoids Trump blow-up while keeping China steady over 12 tumultuous months</title>
+    <updated>2026-12-27T19:15:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724"/>
+    <summary>Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.</summary>
+    <category term="Foreign Affairs"/>
+    <category term="World Politics"/>
+    <category term="National Security"/>
+    <category term="Treaties"/>
+    <published>2026-12-27T19:15:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094</id>
+    <title>How Türkiye became too powerful to ignore</title>
+    <updated>2026-12-27T19:11:38+00:00</updated>
+    <author>
+      <name>Laura Tingle</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the US disrupts the global order, Türkiye is positioning itself as a major military and diplomatic power.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094"/>
+    <summary>As the US disrupts the global order, Türkiye is positioning itself as a major military and diplomatic power.</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Weapons"/>
+    <category term="Defence Industry"/>
+    <published>2026-12-27T19:11:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/ships-life-from-fu-long-to-solana-star-to-brazil-cannabis-cans/107238494</id>
+    <title>Mischievous ship's extraordinary odyssey from drug runner to TV star</title>
+    <updated>2026-12-27T19:06:06+00:00</updated>
+    <author>
+      <name>Chris Lewis</name>
+    </author>
+    <content type="html"><![CDATA[<p>As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/ships-life-from-fu-long-to-solana-star-to-brazil-cannabis-cans/107238494"/>
+    <summary>As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world.</summary>
+    <category term="Popular Culture"/>
+    <category term="History"/>
+    <category term="Drug Offences"/>
+    <category term="Human Interest"/>
+    <category term="Television"/>
+    <published>2026-12-27T19:06:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410</id>
+    <title>Five rate hikes, AI and a fuel supply crisis: the economic year that was</title>
+    <updated>2026-12-27T19:00:19+00:00</updated>
+    <author>
+      <name>Daniel Ziffer</name>
+    </author>
+    <content type="html"><![CDATA[<p>From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410"/>
+    <summary>From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.</summary>
+    <category term="Business, Economics and Finance"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Monetary Policy"/>
+    <published>2026-12-27T19:00:19+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856</id>
     <title>Unravelling the demerit points scam promoted by a non-existent British lawyer</title>
@@ -282,93 +380,5 @@
     <summary>Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.</summary>
     <category term="House Fires"/>
     <published>2026-12-27T02:31:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002</id>
-    <title>Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision</title>
-    <updated>2026-12-27T02:16:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002"/>
-    <summary>Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-27T02:16:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966</id>
-    <title>Electrolux says 18,000 customers' credit card details may be stolen</title>
-    <updated>2026-12-27T01:41:29+00:00</updated>
-    <author>
-      <name>Scout Wallen</name>
-    </author>
-    <content type="html"><![CDATA[<p>Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"/>
-    <summary>Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Consumer Protection"/>
-    <category term="Cyber Security"/>
-    <published>2026-12-27T01:41:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238</id>
-    <title>Nature's air-con and a spiritual guide: Inside the secret life of banyan trees</title>
-    <updated>2026-12-27T01:00:35+00:00</updated>
-    <author>
-      <name>Ruby Vella</name>
-    </author>
-    <content type="html"><![CDATA[<p>Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238"/>
-    <summary>Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.</summary>
-    <category term="Trees"/>
-    <category term="Indigenous Australians"/>
-    <category term="Urban Development and Planning"/>
-    <category term="Cyclones"/>
-    <category term="Buddhism"/>
-    <published>2026-12-27T01:00:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874</id>
-    <title>Israel strikes Lebanon while protesters clash with police in Tel Aviv</title>
-    <updated>2026-12-27T00:38:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"/>
-    <summary>The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <published>2026-12-27T00:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838</id>
-    <title>US military repositions key aircraft near Cuba</title>
-    <updated>2026-12-27T00:07:02+00:00</updated>
-    <content type="html"><![CDATA[<p>The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"/>
-    <summary>The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.</summary>
-    <category term="World Politics"/>
-    <category term="Military Equipment"/>
-    <category term="Air Force"/>
-    <published>2026-12-27T00:07:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290</id>
-    <title>Female rangers' unrivalled knowledge playing key role in feral pig fight</title>
-    <updated>2026-12-27T00:00:27+00:00</updated>
-    <author>
-      <name>Natasha Clark</name>
-    </author>
-    <content type="html"><![CDATA[<p>Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290"/>
-    <summary>Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.</summary>
-    <category term="Environmental Management"/>
-    <category term="Indigenous Culture"/>
-    <category term="Human Interest"/>
-    <category term="Women"/>
-    <published>2026-12-27T00:00:27+00:00</published>
   </entry>
 </feed>

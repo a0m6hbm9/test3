@@ -1,3 +1,55 @@
+### 美国跨党派议员反对特朗普对古巴动武
+
+*2026-12-27 19:32｜华盛顿特约记者 陈米亚*
+
+美国总统特朗普（Donald Trump）持续对古巴施加经济及军事压力，并多次扬言可能对这个由共产党执政的加勒比海岛国采取行动，引发美国国会民主、共和两党议员反对。
+
+发表时间： 27/12/2026 - 20:32
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F25ff8b52-0077-11f2-8a2e-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26357702625753.jpg&q=75"></div><p align="center"><em>2026年12月23日星期三，在古巴哈瓦那，渔民亚历山大·罗德里格斯（Alexander Rodríguez）展示了他捕获的“鲣鱼”（bonito）。</em></p>
+
+2026年12月23日星期三，在古巴哈瓦那，渔民亚历山大·罗德里格斯（Alexander Rodríguez）展示了他捕获的“鲣鱼”（bonito）。 AP Photo/Ramon Espinosa - Ramon Espinosa
+
+多名跨党派议员警告，古巴并未对美国构成立即威胁，特朗普政府若未经国会批准便发动军事行动，可能违反宪法，并使美国陷入另一场不必要的战争。
+
+美国军方近期也加强在加勒比海地区的部署。媒体报导，美军过去24小时至少将22架空中加油机
+
+调往佛罗里达州基地，距离古巴约145公里。美国南方司令部（U.S. Southern Command）证实，正在加勒比海进行海上及两栖作战训练，包括古巴关塔那摩湾美国海军基地附近。特朗普则表示，将在未来数周内决定是否有必要对古巴采取军事行动。
+
+众议院少数党领袖杰弗里斯（Hakeem Jeffries）周六在社群平台X发文说：“侵略战争不是解决问题的方法。美国绝对不应对古巴发动军事行动。”他预计在明年1月3日民主党重新取得众议院多数席位后，出任众议院议长。
+
+共和党肯塔基州联邦参议员保罗（Rand Paul）也反对开辟新战场。他说：“我们能不能不要再开一场新战争？我们当中有些人还在努力阻止上一场战争。”
+
+民主党籍候任联邦参议员埃尔萨耶德（Abdul El-Sayed）表示，对古巴采取军事行动既没有必要，也缺乏正当理由，甚至可能违法。他指出，特朗普政府至今没有向美国民众提出合理的开战理由，并强调宣战权属于国会，而非总统。
+
+共和党路易斯安那州联邦参议员卡西迪（Bill Cassidy）也表示，除非古巴对美国构成立即威胁，否则任何先发制人的攻击都应先获得国会批准。他指出，政府完全没有提出证据，证明古巴对美国构成重大国家安全风险。
+
+民主党亚利桑那州联邦参议员加列戈（Ruben Gallego）则说，即使古巴政府施政令人不满，也不代表美国有权入侵。他指出，古巴并未威胁美国国家安全，反对美国再次卷入战争。
+
+不过，共和党内部并非一致反对。密苏里州联邦参议员施密特（Eric Schmitt）周日在福斯新闻（Fox News）表示，任何美国总统都应保留所有可能选项，尤其古巴位于美国所在的西半球。但
+
+他认为，现行经济制裁已经发挥作用，古巴政权正陷入孤立，未来可能难以维持。
+
+特朗普政府对古巴的施压已持续数月。美国今年1月加强对古巴的经济限制，透过关税威胁向古巴供应石油的国家，影响委内瑞拉及墨西哥对古巴的燃料供应，令当地能源危机恶化。美国国务院周五又宣布制裁两家在古巴境内进口中国太阳能板的企业。
+
+联合国驻古巴协调员鲁伊斯（Pablo Ruiz Hiebra）日前警告，古巴正面临数十年来最困难的一年，当地持续停电，约76%的基本药物出现短缺，超过230万人面临供水中断，部分地区断水超过两周。制裁也冲击古巴旅游业及基础建设，基本商品价格持续上涨。
+
+美国南方司令部表示，近期军事训练包括海上拦截、人员救援及伤患后送，目的是提升美军应对区域威胁的能力。圣诞节前夕，另有邮轮乘客拍摄到美国海军军舰“赫谢尔伍迪威廉斯号”（USS Hershel “Woody” Williams）出现在古巴外海，甲板上可见多架直升机。
+
+特朗普此前在佛罗里达州海湖庄园被问及是否以推翻古巴政府为目标时，回答：“我们看看古巴会发生什么事。”他并称，古巴目前非常虚弱，美国已经接管委内瑞拉，指的是美军今年1月拘捕委内瑞拉前总统马杜罗（Nicolás Maduro）的行动。马杜罗政府过去一直是古巴的重要盟友及能源供应来源。
+
+古巴总统迪亚斯—卡内尔（Miguel Díaz-Canel）周六则表示，古巴不会向美国屈服。古巴官方报章《格拉玛报》（Granma）引述他的谈话指出：“我们完全清楚自己正面对的挑战，以及国家可能遭受侵略的潜在危险。我们一直在为这种情况作准备，因为这里不会有人投降。”
+
+古巴驻联合国大使索贝隆（Ernesto Soberón Guzmán）也表示，古巴已准备好面对美国可能发动的军事行动。他说：“古巴没有人正在考虑投降，没有人打算逃走，也没有人打算抛弃自己的国家。”
+
+国际社会方面，中国外交部发言人郭嘉昆周五表示，美国以军事行动威胁古巴，违反《联合国宪章》，也会危害地区及国际和平与安全，敦促美国停止军事威胁并解除对古巴的制裁。伊朗外交部长阿拉格齐（Abbas Araghchi）周六也与古巴外长通电话，表达支持，并表示任何攻击古巴的行动都将违反国际法。
+
+特朗普政府今年2月未经国会正式批准对伊朗发动军事行动，已引发国会对总统战争权力的争议。美国众议院及参议院其后曾通过决议，要求特朗普依据1973年《战争权力决议》结束战争，但政府主张该法违宪。随着民主党即将重新取得众议院控制权，特朗普是否会在新一届国会上任前对古巴采取行动，也成为华盛顿关注焦点。
+
+標籤：美国、政治
+
+
+---
 ### 巴黎百货商场BHV永久关闭，结束170年经营历史，建筑未来用途尚不明朗
 
 *2026-12-27 18:38｜更新：2026-12-27 18:43｜左依*
@@ -6,7 +58,7 @@
 
 发表时间： 27/12/2026 - 19:38 更改时间： 27/12/2026 - 19:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9d6c10ee-0215-11f2-aab1-c96e65c7c051/w:1024/p:16x9/exterior-bhv-marais-by-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>універмаг париж</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9d6c10ee-0215-11f2-aab1-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by-1.jpg&q=75"></div><p align="center"><em>універмаг париж</em></p>
 
 BHV Marais（Bazar de l’Hôtel de Ville）位于历史悠久的玛黑区（Marais），坐落在巴黎市政厅对面，是巴黎最古老、最著名的百货商店之一。 © 网络
 
@@ -36,7 +88,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 16:58
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef1a2a32-020d-11f2-ac7d-b345180e84f4/w:1024/p:16x9/AP26361513523062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef1a2a32-020d-11f2-ac7d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26361513523062.jpg&q=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
 
 2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla） AP Photo/Hussein Malla - Hussein Malla
 
@@ -68,7 +120,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 16:32
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5c27fe32-020a-11f2-ace3-216aed18483f/w:1024/p:16x9/AP26360673785973.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5c27fe32-020a-11f2-ace3-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26360673785973.jpg&q=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
 
 2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit） AP Photo/Ariel Schalit - Ariel Schalit
 
@@ -118,7 +170,7 @@ BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BH
 
 发表时间： 27/12/2026 - 15:14
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6edf2edc-f225-11f1-8045-7347ce762d59/w:1024/p:16x9/AP26341080024056.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6edf2edc-f225-11f1-8045-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2FAP26341080024056.jpg&q=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
 
 在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社） Philippine Coast Guard via AP
 
@@ -207,70 +259,6 @@ Stratbase执行长曼希特（Dindo Manhit）表示，调查结果反映出民�
 更深层的矛盾在于政策资源的分配。面对美国的技术竞争，北京仍将大量资源投入人工智能、高端制造和产业升级，希望继续保持工业竞争优势。在这种政策优先序下，扩大居民消费虽然被反复强调，却难以获得与产业发展同等的资源支持。报道引用ING银行中国首席经济学家林恩·宋的观点，指出这既涉及资源配置，也涉及政策实施的可行性。
 
 標籤：经济、中国、法国世界报
-
-
----
-### 要闻解说 - 特朗普考虑对古巴采取军事行动：加勒比海局势是否正在走向冲突？
-
-*2026-12-27 13:09｜艾娃*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
-
-发表时间： 27/12/2026 - 14:09
-
-美国总统特朗普近日表示，将在未来几周内决定是否对古巴采取军事行动。与此同时，军方正在佛罗里达州及加勒比海地区加强部署。美国究竟在释放什么信号？军事干预古巴的可能性有多大？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F91f54ae0-012b-11f2-a07f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg&q=75"></div><p align="center"><em>The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 2026, in this screengrab obtained from a video. Scott Sanfilippo/ScottsCruises.com/via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. MANDATORY CREDIT. NO RESALES. NO ARCHIVES. THIS IMAGE WAS PROCESSED BY REUTERS TO ENHANCE QUALITY, AN UNPROCESSED VERSION HAS BEEN PROVIDED SEPARATELY. The location and date of the video was verified from original file metadata. Coordinates: 21.4435826,-76.6009737. Coordinates where the video was filmed are located 12 kilometers from Playa Covarrubias, Cuba. The identity of the vessel was verified from stern and deck that matched archive imagery of USS Hershel “Woody” Williams. Ship tracking data shows the US vessel passed right along the MS Volendam cruise, where the video was filmed, on December 24. TPX IMAGES OF THE DAY</em></p>
-
-The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 2026, in this screengrab obtained from a video. Scott Sanfilippo/ScottsCruises.com/via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. MANDATORY CREDIT. NO RESALES. NO ARCHIVES. THIS IMAGE WAS PROCESSED BY REUTERS TO ENHANCE QUALITY, AN UNPROCESSED VERSION HAS BEEN PROVIDED SEPARATELY. The location and date of the video was verified from original file metadata. Coordinates: 21.4435826,-76.6009737. Coordinates where the video was filmed are located 12 kilometers from Playa Covarrubias, Cuba. The identity of the vessel was verified from stern and deck that matched archive imagery of USS Hershel “Woody” Williams. Ship tracking data shows the US vessel passed right along the MS Volendam cruise, where the video was filmed, on December 24. TPX IMAGES OF THE DAY Scott Sanfilippo via REUTERS - Scott Sanfilippo
-
-从目前披露的信息来看，美国正在明显加强对古巴的军事威慑，但还没有公开证据证明特朗普已经作出发动军事行动的最终决定。
-
-根据法新社的报道，至少22架美国空中加油机，包括KC-135和KC-46A型加油机，近期出现在佛罗里达州的麦克迪尔空军基地，以及杰克逊维尔附近的塞西尔机场与航天港。这些飞机来自美国多个州，甚至包括位于美国西北部的华盛顿州。
-
-空中加油机能够延长战斗机和其他军机的飞行时间，为远程军事行动提供保障。因此，这类飞机的集中部署，具有一定的军事准备意义。
-
-海上方面，美国海军「赫舍尔·伍迪·威廉姆斯」号舰艇，曾出现在距离古巴海岸约50公里的海域。这类舰艇可以作为海上浮动基地，为包括特种作战部队在内的军事力量提供支持。
-
-此外，美国本周还在古巴关塔那摩海军基地的周边区域举行军事演习。
-
-不过，美国南方司令部拒绝说明这些军事调动的具体目的。因此，目前还不能把军事部署与美国即将发动攻击直接划等号。
-
-那么，特朗普政府为什么在这个时候进一步向古巴施压？这场危机背后又有哪些政治和经济因素？
-
-自今年1月以来，美国对古巴实施石油封锁，导致古巴燃料供应受到严重影响，旅游业、采矿业等重要经济部门承受巨大压力。华盛顿还对古巴相关官员和实体实施了新的制裁。
-
-在外交层面，美国也在推动古巴进一步孤立。
-
-美国常驻联合国代表迈克·沃尔兹近日声称，古巴政权在外交上比以往任何时候都更加孤立，并指出，联合国过去每年通过呼吁解除美国对古巴禁运的决议，获得的支持有所下降。
-
-这反映出特朗普政府正在综合运用经济封锁、外交施压和军事威慑，迫使哈瓦那面对更大的政治压力。
-
-古巴总统迪亚斯-卡内尔近日连续发表强硬讲话。他表示，古巴已经为可能发生的军事侵略做好准备，绝不会投降，并警告任何入侵者都将面临激烈抵抗。
-
-事实上，美古对抗有着长期的历史根源。自1959年古巴革命以来，两国关系一直充满矛盾。如今，委内瑞拉局势的变化，也使古巴面临新的战略压力，因为古巴长期依赖委内瑞拉等国家提供能源支持。
-
-特朗普说将在未来几周作出决定。那么，美国真的可能对古巴动武吗？如果军事冲突发生，又会带来什么后果 ？
-
-目前最关键的问题，是特朗普政府究竟希望通过军事威慑迫使古巴作出政治让步，还是已经认真考虑采取实际军事行动。
-
-这两者之间存在明显区别。军机和军舰的调动，说明美国正在增强军事行动能力，但并不意味着战争决定已经作出。
-
-如果美国最终选择军事干预，首先面对的将是古巴方面的抵抗。古巴政府已经明确表示不会投降，军事冲突可能造成严重后果。
-
-其次，冲突可能超出美古双边关系的范围。古巴距离美国佛罗里达州非常近，任何军事行动都可能冲击整个加勒比地区的安全格局，并引发拉丁美洲国家和国际社会的强烈反应。
-
-美国国内也需要面对军事行动的法律依据、国会授权以及后续政治责任等问题。
-
-因此，未来几周将成为观察美古关系的重要窗口。
-
-特朗普究竟会继续通过经济封锁和军事威慑迫使古巴让步，还是转向外交谈判，抑或最终批准军事行动，目前仍然存在很大的不确定性。
-
-可以确定的是，美古对抗正在进入一个新的阶段。对古巴来说，这是一场关系国家安全、经济生存和政治前途的严峻考验；对美国来说，则是如何在军事威慑与实际行动之间作出选择。
-
-加勒比海的紧张气氛正在升高，但美国是否真的会对古巴动武，目前仍不明朗。
-
-標籤：美国、古巴、国际、要闻解说
 
 
 ---
@@ -398,6 +386,70 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 
 ---
+### 要闻解说 - 特朗普考虑对古巴采取军事行动：加勒比海局势是否正在走向冲突？
+
+*2026-12-27 13:09｜艾娃*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
+
+发表时间： 27/12/2026 - 14:09
+
+美国总统特朗普近日表示，将在未来几周内决定是否对古巴采取军事行动。与此同时，军方正在佛罗里达州及加勒比海地区加强部署。美国究竟在释放什么信号？军事干预古巴的可能性有多大？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F91f54ae0-012b-11f2-a07f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg&q=75"></div><p align="center"><em>The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 2026, in this screengrab obtained from a video. Scott Sanfilippo/ScottsCruises.com/via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. MANDATORY CREDIT. NO RESALES. NO ARCHIVES. THIS IMAGE WAS PROCESSED BY REUTERS TO ENHANCE QUALITY, AN UNPROCESSED VERSION HAS BEEN PROVIDED SEPARATELY. The location and date of the video was verified from original file metadata. Coordinates: 21.4435826,-76.6009737. Coordinates where the video was filmed are located 12 kilometers from Playa Covarrubias, Cuba. The identity of the vessel was verified from stern and deck that matched archive imagery of USS Hershel “Woody” Williams. Ship tracking data shows the US vessel passed right along the MS Volendam cruise, where the video was filmed, on December 24. TPX IMAGES OF THE DAY</em></p>
+
+The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 2026, in this screengrab obtained from a video. Scott Sanfilippo/ScottsCruises.com/via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY. MANDATORY CREDIT. NO RESALES. NO ARCHIVES. THIS IMAGE WAS PROCESSED BY REUTERS TO ENHANCE QUALITY, AN UNPROCESSED VERSION HAS BEEN PROVIDED SEPARATELY. The location and date of the video was verified from original file metadata. Coordinates: 21.4435826,-76.6009737. Coordinates where the video was filmed are located 12 kilometers from Playa Covarrubias, Cuba. The identity of the vessel was verified from stern and deck that matched archive imagery of USS Hershel “Woody” Williams. Ship tracking data shows the US vessel passed right along the MS Volendam cruise, where the video was filmed, on December 24. TPX IMAGES OF THE DAY Scott Sanfilippo via REUTERS - Scott Sanfilippo
+
+从目前披露的信息来看，美国正在明显加强对古巴的军事威慑，但还没有公开证据证明特朗普已经作出发动军事行动的最终决定。
+
+根据法新社的报道，至少22架美国空中加油机，包括KC-135和KC-46A型加油机，近期出现在佛罗里达州的麦克迪尔空军基地，以及杰克逊维尔附近的塞西尔机场与航天港。这些飞机来自美国多个州，甚至包括位于美国西北部的华盛顿州。
+
+空中加油机能够延长战斗机和其他军机的飞行时间，为远程军事行动提供保障。因此，这类飞机的集中部署，具有一定的军事准备意义。
+
+海上方面，美国海军「赫舍尔·伍迪·威廉姆斯」号舰艇，曾出现在距离古巴海岸约50公里的海域。这类舰艇可以作为海上浮动基地，为包括特种作战部队在内的军事力量提供支持。
+
+此外，美国本周还在古巴关塔那摩海军基地的周边区域举行军事演习。
+
+不过，美国南方司令部拒绝说明这些军事调动的具体目的。因此，目前还不能把军事部署与美国即将发动攻击直接划等号。
+
+那么，特朗普政府为什么在这个时候进一步向古巴施压？这场危机背后又有哪些政治和经济因素？
+
+自今年1月以来，美国对古巴实施石油封锁，导致古巴燃料供应受到严重影响，旅游业、采矿业等重要经济部门承受巨大压力。华盛顿还对古巴相关官员和实体实施了新的制裁。
+
+在外交层面，美国也在推动古巴进一步孤立。
+
+美国常驻联合国代表迈克·沃尔兹近日声称，古巴政权在外交上比以往任何时候都更加孤立，并指出，联合国过去每年通过呼吁解除美国对古巴禁运的决议，获得的支持有所下降。
+
+这反映出特朗普政府正在综合运用经济封锁、外交施压和军事威慑，迫使哈瓦那面对更大的政治压力。
+
+古巴总统迪亚斯-卡内尔近日连续发表强硬讲话。他表示，古巴已经为可能发生的军事侵略做好准备，绝不会投降，并警告任何入侵者都将面临激烈抵抗。
+
+事实上，美古对抗有着长期的历史根源。自1959年古巴革命以来，两国关系一直充满矛盾。如今，委内瑞拉局势的变化，也使古巴面临新的战略压力，因为古巴长期依赖委内瑞拉等国家提供能源支持。
+
+特朗普说将在未来几周作出决定。那么，美国真的可能对古巴动武吗？如果军事冲突发生，又会带来什么后果 ？
+
+目前最关键的问题，是特朗普政府究竟希望通过军事威慑迫使古巴作出政治让步，还是已经认真考虑采取实际军事行动。
+
+这两者之间存在明显区别。军机和军舰的调动，说明美国正在增强军事行动能力，但并不意味着战争决定已经作出。
+
+如果美国最终选择军事干预，首先面对的将是古巴方面的抵抗。古巴政府已经明确表示不会投降，军事冲突可能造成严重后果。
+
+其次，冲突可能超出美古双边关系的范围。古巴距离美国佛罗里达州非常近，任何军事行动都可能冲击整个加勒比地区的安全格局，并引发拉丁美洲国家和国际社会的强烈反应。
+
+美国国内也需要面对军事行动的法律依据、国会授权以及后续政治责任等问题。
+
+因此，未来几周将成为观察美古关系的重要窗口。
+
+特朗普究竟会继续通过经济封锁和军事威慑迫使古巴让步，还是转向外交谈判，抑或最终批准军事行动，目前仍然存在很大的不确定性。
+
+可以确定的是，美古对抗正在进入一个新的阶段。对古巴来说，这是一场关系国家安全、经济生存和政治前途的严峻考验；对美国来说，则是如何在军事威慑与实际行动之间作出选择。
+
+加勒比海的紧张气氛正在升高，但美国是否真的会对古巴动武，目前仍不明朗。
+
+標籤：美国、古巴、国际、要闻解说
+
+
+---
 ### 巴黎标志性百货商店BHV在营业170年后永久关门
 
 *2026-12-27 12:55｜古莉*
@@ -406,7 +458,7 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 发表时间： 27/12/2026 - 13:55
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7098f2ce-01bd-11f2-821a-c96e65c7c051/w:1024/p:16x9/AP25308540533663.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7098f2ce-01bd-11f2-821a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25308540533663.jpg&q=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
 
 2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
 
@@ -444,7 +496,7 @@ BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就�
 
 发表时间： 27/12/2026 - 10:55 更改时间： 27/12/2026 - 12:44
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c0eb082e-0141-11f2-aba0-216aed18483f/w:1024/p:16x9/AFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0eb082e-0141-11f2-aba0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg&q=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
 
 Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026. AFP - OLIVER BUNIC
 
@@ -470,7 +522,7 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 
 发表时间： 27/12/2026 - 10:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/97d982e8-f481-11f1-9038-af8654021c81/w:1024/p:16x9/2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97d982e8-f481-11f1-9038-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg&q=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
 
 2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。 REUTERS - Anastasia Barashkova
 
@@ -498,7 +550,7 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -740,52 +792,6 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 
 ---
-### 参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜
-
-*2026-12-26 18:58｜华盛顿特约记者 陈米亚*
-
-美国国会通过法案，计划至少15年禁止与中国、俄罗斯、伊朗及朝鲜有关的汽车进口、制造及销售，并逐步限制相关国家的汽车软硬体进入美国市场。
-
-发表时间： 26/12/2026 - 19:58
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F75f195ca-ebdb-11f1-acc1-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26285558238982.jpg&q=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
-
-2026年10月12日，民众参观巴黎车展上的比亚迪展位。 AP Photo/Thibault Camus - Thibault Camus
-
-相关法案获得民主、共和两党支持，被视为保护美国汽车产业及国家安全的重要措施。不过，美国知名播客主持人乔罗根（Joe Rogan）认为，禁令背后的原因可能更直接，就是中国汽车性能更好、价格更便宜，美国车厂恐怕难以竞争。
-
-这项名为《连网汽车安全法》（Connected Vehicle Security Act）的法案，于12月16日获参议院一致同意通过，众议院翌日再以405票赞成、7票反对通过，完成国会审议。法案于12月22日正式送交美国总统特朗普（Donald Trump），目前仍待签署生效。共和党籍参议员莫雷诺（Bernie Moreno）表示，他相信特朗普会签署法案。
-
-法案将禁止与中国、俄罗斯、伊朗及朝鲜有关的汽车进口、制造及销售，并限制相关国家的连网汽车技术。其中，汽车软体限制将从2027年款车辆开始实施，相关硬体则从2030年起逐步限制，禁令至少延续至2042年。
-
-支持法案的美国议员表示，连网汽车涉及大量数据收集及通讯技术，可能带来国家安全风险，因此有必要防止相关技术受外国政府影响。
-
-民主党籍密歇根州参议员斯洛特金（Elissa Slotkin）是法案共同发起人之一。她表示，法案通过后，美国汽车产业肩负重大责任，必须把握机会提升竞争力。她说：“这项法案赋予我们的汽车产业重大责任，他们不应该把事情搞砸。”
-
-华盛顿智库民主防卫基金会（Foundation for Defense of Democracies）高级研究员辛格尔顿（Craig Singleton）表示，与其日后拆除已形成的依赖，不如及早预防。他说：“预防危险的依赖，远比事后拆除这种依赖容易。”
-
-不过，知名播客主持人乔罗根在其播客节目《乔罗根体验》（The Joe Rogan Experience）中，从市场竞争角度分析美国禁止中国汽车的原因。他与节目早期共同主持人、喜剧演员布莱恩雷德班（Brian Redban）讨论法案时表示，美国汽车业真正担心的，是中国汽车的竞争力。
-
-罗根说：“这纯粹是因为它们太出色了，对吧？美国人确实有充分理由担心，这些汽车将会摧毁美国的汽车公司。”
-
-他又指出，中国汽车不但价格便宜，产品表现也优于美国消费者目前能买到的车款。罗根说：“如果这些车真的来到美国，我们就完蛋了。它们比你们现在买得到的汽车好得多，而且价格更便宜。”
-
-他并以英国汽车评论员克里斯哈里斯（Chris Harris）试驾中国汽车的经验为例，指对方曾对中国与欧洲汽车制造商之间的技术差距感到震惊，认为欧美传统车厂可能低估了中国汽车的发展水平。
-
-美国汽车业界及工会普遍支持法案。汽车创新联盟（Alliance for Automotive Innovation）主席博泽拉（John Bozzella）表示，法案让美国汽车产业有机会维持全球竞争力，避免美国市场成为中国汽车扩大全球影响力的捷径。
-
-美国汽车工人联合会（United Auto Workers）主席费恩（Shawn Fain）表示，工会推动法案数月，希望保障美国蓝领工人的利益，并为重视劳工的汽车产业奠定基础。
-
-美国对中国汽车技术的限制并非始于这次立法。前任拜登（Joe Biden）政府已于2025年1月敲定规定，限制与中国及俄罗斯有关的汽车及部分汽车技术在美国进口和销售。新法案则将部分限制纳入法律，并扩大至伊朗及朝鲜。
-
-中国外交部发言人郭嘉昆在参议院通过法案后表示，美方应尊重市场原则，不要将经济及贸易问题政治化、工具化。他说，中方将密切关注事态发展，并“采取措施，坚决维护中国企业的正当合法权益”。中国驻美国大使馆当时未有即时回应美联社的置评要求。
-
-特朗普此前曾表示，愿意考虑让中国汽车制造商在美国设厂生产汽车。美联社指出，这项表态与国会如今推动限制中国汽车的方向形成对比，也反映美中两国在科技及经济竞争下，汽车产业已成为双方角力的重要领域。
-
-標籤：美国、中美贸易战、政治
-
-
----
 ### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月27日第二次播音 北京时间19-20点
 
 *2026-12-27 14:05｜RFI - 法国国际广播电台*
@@ -856,6 +862,52 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 
 ---
+### 参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜
+
+*2026-12-26 18:58｜华盛顿特约记者 陈米亚*
+
+美国国会通过法案，计划至少15年禁止与中国、俄罗斯、伊朗及朝鲜有关的汽车进口、制造及销售，并逐步限制相关国家的汽车软硬体进入美国市场。
+
+发表时间： 26/12/2026 - 19:58
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F75f195ca-ebdb-11f1-acc1-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26285558238982.jpg&q=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
+
+2026年10月12日，民众参观巴黎车展上的比亚迪展位。 AP Photo/Thibault Camus - Thibault Camus
+
+相关法案获得民主、共和两党支持，被视为保护美国汽车产业及国家安全的重要措施。不过，美国知名播客主持人乔罗根（Joe Rogan）认为，禁令背后的原因可能更直接，就是中国汽车性能更好、价格更便宜，美国车厂恐怕难以竞争。
+
+这项名为《连网汽车安全法》（Connected Vehicle Security Act）的法案，于12月16日获参议院一致同意通过，众议院翌日再以405票赞成、7票反对通过，完成国会审议。法案于12月22日正式送交美国总统特朗普（Donald Trump），目前仍待签署生效。共和党籍参议员莫雷诺（Bernie Moreno）表示，他相信特朗普会签署法案。
+
+法案将禁止与中国、俄罗斯、伊朗及朝鲜有关的汽车进口、制造及销售，并限制相关国家的连网汽车技术。其中，汽车软体限制将从2027年款车辆开始实施，相关硬体则从2030年起逐步限制，禁令至少延续至2042年。
+
+支持法案的美国议员表示，连网汽车涉及大量数据收集及通讯技术，可能带来国家安全风险，因此有必要防止相关技术受外国政府影响。
+
+民主党籍密歇根州参议员斯洛特金（Elissa Slotkin）是法案共同发起人之一。她表示，法案通过后，美国汽车产业肩负重大责任，必须把握机会提升竞争力。她说：“这项法案赋予我们的汽车产业重大责任，他们不应该把事情搞砸。”
+
+华盛顿智库民主防卫基金会（Foundation for Defense of Democracies）高级研究员辛格尔顿（Craig Singleton）表示，与其日后拆除已形成的依赖，不如及早预防。他说：“预防危险的依赖，远比事后拆除这种依赖容易。”
+
+不过，知名播客主持人乔罗根在其播客节目《乔罗根体验》（The Joe Rogan Experience）中，从市场竞争角度分析美国禁止中国汽车的原因。他与节目早期共同主持人、喜剧演员布莱恩雷德班（Brian Redban）讨论法案时表示，美国汽车业真正担心的，是中国汽车的竞争力。
+
+罗根说：“这纯粹是因为它们太出色了，对吧？美国人确实有充分理由担心，这些汽车将会摧毁美国的汽车公司。”
+
+他又指出，中国汽车不但价格便宜，产品表现也优于美国消费者目前能买到的车款。罗根说：“如果这些车真的来到美国，我们就完蛋了。它们比你们现在买得到的汽车好得多，而且价格更便宜。”
+
+他并以英国汽车评论员克里斯哈里斯（Chris Harris）试驾中国汽车的经验为例，指对方曾对中国与欧洲汽车制造商之间的技术差距感到震惊，认为欧美传统车厂可能低估了中国汽车的发展水平。
+
+美国汽车业界及工会普遍支持法案。汽车创新联盟（Alliance for Automotive Innovation）主席博泽拉（John Bozzella）表示，法案让美国汽车产业有机会维持全球竞争力，避免美国市场成为中国汽车扩大全球影响力的捷径。
+
+美国汽车工人联合会（United Auto Workers）主席费恩（Shawn Fain）表示，工会推动法案数月，希望保障美国蓝领工人的利益，并为重视劳工的汽车产业奠定基础。
+
+美国对中国汽车技术的限制并非始于这次立法。前任拜登（Joe Biden）政府已于2025年1月敲定规定，限制与中国及俄罗斯有关的汽车及部分汽车技术在美国进口和销售。新法案则将部分限制纳入法律，并扩大至伊朗及朝鲜。
+
+中国外交部发言人郭嘉昆在参议院通过法案后表示，美方应尊重市场原则，不要将经济及贸易问题政治化、工具化。他说，中方将密切关注事态发展，并“采取措施，坚决维护中国企业的正当合法权益”。中国驻美国大使馆当时未有即时回应美联社的置评要求。
+
+特朗普此前曾表示，愿意考虑让中国汽车制造商在美国设厂生产汽车。美联社指出，这项表态与国会如今推动限制中国汽车的方向形成对比，也反映美中两国在科技及经济竞争下，汽车产业已成为双方角力的重要领域。
+
+標籤：美国、中美贸易战、政治
+
+
+---
 ### 德国数字化部长警告在人工智能领域依赖美国和中国
 
 *2026-12-26 18:56｜柏林特约记者 丹兰*
@@ -888,7 +940,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:39 更改时间： 26/12/2026 - 19:44
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/55373404-bc45-11f1-857b-852b23529bb9/w:1024/p:16x9/images-296.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F55373404-bc45-11f1-857b-852b23529bb9%2Fw%3A1024%2Fp%3A16x9%2Fimages-296.jpg&q=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
 
 资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。 © Facebook
 
@@ -918,7 +970,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 17:23
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/63b6a756-0148-11f2-8b7c-93f4f5b28d02/w:1024/p:16x9/le-g%C3%A9n%C3%A9ral-Chanane-Issakha-Acheikh-porte-parole-de-l-arm%C3%A9e-tchadienne-25-12-2026.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63b6a756-0148-11f2-8b7c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2Fle-g%25C3%25A9n%25C3%25A9ral-Chanane-Issakha-Acheikh-porte-parole-de-l-arm%25C3%25A9e-tchadienne-25-12-2026.png&q=75"></div><p align="center"><em>乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日</em></p>
 
 乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日 © Reuters 视频截图
 
@@ -964,7 +1016,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 14:17 更改时间： 26/12/2026 - 14:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/876be98c-012e-11f2-8630-b345180e84f4/w:1024/p:16x9/AP25097602511866-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F876be98c-012e-11f2-8630-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP25097602511866-1.jpg&q=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
 
 2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片） AP
 
@@ -1009,34 +1061,6 @@ L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a é
 据报，在案发当晚进行的血液检测未发现该嫌凶体内有酒精或毒品成分。
 
 標籤：法国、社会、布基纳法索
-
-
----
-### 路透：一艘美国海军船舰出现在古巴海岸附近
-
-*2026-12-26 12:59｜古莉*
-
-路透社25日布宜诺斯艾利斯消息，游轮沃伦丹号上的乘客12月24日在古巴海岸附近发现了美国海军远征支援舰赫歇尔·伍迪·威廉姆斯号。与此同时，哈瓦那居民正因美国可能对该岛发动军事干预而保持高度警惕。
-
-发表时间： 26/12/2026 - 13:59
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F91f54ae0-012b-11f2-a07f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg&q=75"></div><p align="center"><em>2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。</em></p>
-
-2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。 Scott Sanfilippo via REUTERS - Scott Sanfilippo
-
-路透社核实的一段乘客拍摄的视频显示，在12月24日拍摄的视频中，美国海军赫歇尔·‘伍迪’·威廉姆斯号军舰（USS Hershel “Woody” Williams）正位于科瓦鲁比亚斯海滩（Playa Covarrubias）以西12公里处，该海滩距哈瓦那约10小时程。目击者还报告说，他们看到直升机出现在船的甲板上。
-
-船舶追踪数据显示，这艘美国军舰曾从客轮沃伦丹号（MS Volendam）旁边驶过，该视频正是从该客轮上拍摄的。
-
-尽管美国官员尚未证实任何相关计划，但多家媒体近日报道称，华盛顿可能会通过军事干预或秘密行动推翻古巴共产政权的统治。
-
-12月25日，美国总统特朗普表示，他将在未来几周内决定是否对古巴采取军事行动。
-
-美军近期在加勒比海地区，特别是靠近古巴关塔那摩湾海军基地附近，进行了一系列海上和两栖演习。
-
-古巴政府表示已更新了防卫计划，并加强了军事准备，以应对可能的袭击。
-
-標籤：美国、古巴、国际
 
 
 ---
@@ -1352,6 +1376,34 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 路透：一艘美国海军船舰出现在古巴海岸附近
+
+*2026-12-26 12:59｜古莉*
+
+路透社25日布宜诺斯艾利斯消息，游轮沃伦丹号上的乘客12月24日在古巴海岸附近发现了美国海军远征支援舰赫歇尔·伍迪·威廉姆斯号。与此同时，哈瓦那居民正因美国可能对该岛发动军事干预而保持高度警惕。
+
+发表时间： 26/12/2026 - 13:59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F91f54ae0-012b-11f2-a07f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg&q=75"></div><p align="center"><em>2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。</em></p>
+
+2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。 Scott Sanfilippo via REUTERS - Scott Sanfilippo
+
+路透社核实的一段乘客拍摄的视频显示，在12月24日拍摄的视频中，美国海军赫歇尔·‘伍迪’·威廉姆斯号军舰（USS Hershel “Woody” Williams）正位于科瓦鲁比亚斯海滩（Playa Covarrubias）以西12公里处，该海滩距哈瓦那约10小时程。目击者还报告说，他们看到直升机出现在船的甲板上。
+
+船舶追踪数据显示，这艘美国军舰曾从客轮沃伦丹号（MS Volendam）旁边驶过，该视频正是从该客轮上拍摄的。
+
+尽管美国官员尚未证实任何相关计划，但多家媒体近日报道称，华盛顿可能会通过军事干预或秘密行动推翻古巴共产政权的统治。
+
+12月25日，美国总统特朗普表示，他将在未来几周内决定是否对古巴采取军事行动。
+
+美军近期在加勒比海地区，特别是靠近古巴关塔那摩湾海军基地附近，进行了一系列海上和两栖演习。
+
+古巴政府表示已更新了防卫计划，并加强了军事准备，以应对可能的袭击。
+
+標籤：美国、古巴、国际
+
+
+---
 ### 毛泽东诞辰韶山人潮涌入中国青年高喊“革命无罪、造反有理”
 
 *2026-12-26 12:40｜古莉*
@@ -1386,13 +1438,13 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 *2026-12-26 12:12｜更新：2026-12-26 12:12｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 26/12/2026 - 13:12
 
 因为周末原因，今天出刊的法国主要报纸只有《解放报》和《费加罗报》，其中《解放报》为2026年回望特刊，报纸盘点了35件年度国际大事件，从美伊轰炸伊朗，德黑兰封锁霍尔木兹海峡、委内瑞拉总统马杜罗被美国特种部队突袭绑架至美国受审、以及席卷数十个国家的青年抗议浪潮等影响世界地缘政治重要事件，其中涉及中国的两大事件入选，一是被称为“新雅尔塔”的美中俄元首深圳三方峰会，另一件是“AI教父”英伟达总裁黄仁勋涉疑似中国间谍门婚外情事件。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99022d5e-12c6-11ea-be40-005056bf7c53/w:1024/p:16x9/2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99022d5e-12c6-11ea-be40-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2F2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG&q=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
 
 文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日 REUTERS/Stringer
 
@@ -1544,48 +1596,6 @@ Finland's president says object shot down in Finland was a Russian cruise missil
 
 
 ---
-### 美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国
-
-*2026-12-25 21:35｜更新：2026-12-25 21:36｜安娜*
-
-美国国防部在圣诞平安夜公布新版网络战略，主张采取更加主动的姿态应对外国对手。新战略的重点包括允许私营企业直接参与军事网络行动、扩大人工智能（AI）的应用，以及将中国列为首要安全关切。
-
-发表时间： 25/12/2026 - 22:35 更改时间： 25/12/2026 - 22:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1cc85b52-00ab-11f2-815d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-05T202410Z-462545380-RC2W1PAXPSMC-RTRMADP-3-USA-DEFENSE.jpg&q=75"></div><p align="center"><em>Reagan National Defense Forum at Air Force One Pavilion in Simi Valley</em></p>
-
-Reagan National Defense Forum at Air Force One Pavilion in Simi Valley REUTERS - David Swanson
-
-中央社援引印度《第一邮报》报道，美国国防部长赫格塞斯11月20日批准的这份《2026年网络战略》旨在加强军方与私营部门网络安全专家的合作，并可能改变美国实施网络战的方式。
-
-新战略的核心目标是在对手侵入美国网络之前识别并阻断相关威胁。赫格塞斯在随附的备忘录中称，美国国防部在网络空间将不再维持被动防御姿态，仅仅对对手的行动作出回应。
-
-报告警告称，敌对国家正在为可能针对美国本土发动具有重大破坏性的网络攻击作准备，而人工智能技术的迅猛发展可能使这些威胁更加复杂、更难防范和控制。
-
-新战略提出的最重大变革之一，是与私营部门建立一种名为“网络作战效果即服务”的合作模式。五角大楼将不再仅仅向企业采购网络安全软件、黑客工具或技术服务，而是直接委托企业完成特定的网络作战任务。
-
-此举将使私营网络安全企业的专业技术、基础设施和资源得以用于增强美军作战能力。
-
-美国国防部负责网络政策的助理部长凯蒂·萨顿在记者会上表示：“由我们确定行动目标，再由业界提供技术手段、基础设施和人才。”
-
-萨顿强调，这一合作模式将在美国政府的严格监督下运行，并不意味着允许民间黑客任意攻击外国实体。她表示：“这绝不是不受约束的民间黑客报复行动，也不是发放私掠许可证。”
-
-网络安全专家已对美军扩大私营部门参与范围可能产生的后果表示担忧。
-
-报道称，人工智能是五角大楼新版网络战略的另一大支柱。美军希望借助机器的高速运算能力识别网络入侵并应对威胁，同时帮助有关人员加快信息处理和作战决策。
-
-另一方面，保护美国最先进的人工智能模型也被列为新战略的优先事项，以防止这些模型遭外国对手窃取、复制或仿制。
-
-报告指出，美国国防部“必须按照技术发展的速度采取行动，而不是按照官僚机构的运转速度行事”。
-
-中国是五角大楼此次公布的新版网络战略摘要中唯一被明确点名的国家。相比之下，美国前总统拜登政府2023年公布的网络战略还将俄罗斯、伊朗和朝鲜列入其中。这一变化反映出，中国已成为美国最为担忧的外国威胁来源。
-
-报告还提出一项包含十点措施的行动计划，要求整合针对中国的网络和情报行动，并进一步运用美国的网络能力，维护和推进美国在西半球各地的利益。
-
-標籤：美国、中国、人工智能、科技、美洲
-
-
----
 ### 微言微语 - 中国年轻世代性欲消失了？ 消费低迷导致「性萧条」连亲密关系成本都负担不起
 
 *2026-09-19 11:17｜台北特约记者 陈筱涵*
@@ -1702,7 +1712,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 发表时间： 25/12/2026 - 22:20 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6e16388c-0f43-11ea-8070-005056bfe576/w:1024/p:16x9/66c666bedab0165c912230ef111bb89d70cb9248.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6e16388c-0f43-11ea-8070-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2F66c666bedab0165c912230ef111bb89d70cb9248.jpg&q=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
 
 德国国有开发银行复兴银行(KfW) AFP/Archivos
 
@@ -1732,7 +1742,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bfc63ba2-00a7-11f2-a3c9-93f4f5b28d02/w:1024/p:16x9/AP04070909886.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>两只兔狲特写。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfc63ba2-00a7-11f2-a3c9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP04070909886.jpg&q=75"></div><p align="center"><em>两只兔狲特写。</em></p>
 
 两只兔狲特写。 © ASSOCIATED PRESS - TOM UHLMAN摄影
 

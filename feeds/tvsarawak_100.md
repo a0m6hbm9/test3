@@ -372,6 +372,30 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 
 ---
+### Lantikan timbalan menteri bagi dua portfolio satu amanah besar
+
+*2026-12-27 09:23｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164239.638.png&q=75"></div>
+
+KUCHING, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Tupong, Dato Fazzrudin Abdul Rahman menyifatkan pelantikannya sebagai timbalan menteri yang menggalas tanggungjawab dalam dua portfolio berbeza sebagai satu amanah besar untuk terus berkhidmat kepada rakyat serta membantu merealisasikan visi Premier Sarawak.
+
+Beliau dilantik sebagai Timbalan Menteri Tenaga dan Ekonomi Baharu (Hal Ehwal Korporat dan Unit Komunikasi Awam Sarawak (UKAS)) serta Timbalan Menteri Belia dan Sukan (Sukan) dalam barisan kabinet baharu Sarawak.
+
+Menurutnya, kedua-dua portfolio berkenaan memainkan peranan penting dalam merealisasikan aspirasi Strategi Pembangunan Pasca COVID-19 2030 (PCDS 2030).
+
+“Sebagai timbalan menteri, saya akan membantu menteri-menteri berkaitan dalam melaksanakan dasar serta memperkukuh usaha yang telah dirangka,” katanya dalam kenyataan hari ini.
+
+Mengulas tanggungjawabnya di bawah Kementerian Belia dan Sukan, beliau berkata, pembangunan sukan bukan sekadar tertumpu kepada pencapaian atlet, sebaliknya turut merangkumi pembangunan modal insan, kesejahteraan masyarakat, perpaduan serta sumbangannya kepada pertumbuhan ekonomi Sarawak.
+
+Sementara itu, menyentuh peranan berkaitan UKAS dan komunikasi korporat, Fazzrudin berkata, usaha memastikan rakyat memahami hala tuju pembangunan negeri serta mengetahui peluang yang tersedia amat penting bagi membolehkan mereka turut serta menjayakan agenda pembangunan Sarawak.
+
+“Dalam aspek UKAS dan Komunikasi Korporat pula, adalah penting untuk memastikan rakyat memahami hala tuju pembangunan Sarawak, mengetahui peluang yang tersedia dan turut serta dalam menjayakan agenda pembangunan negeri,” ujarnya.
+
+Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhidmatan awam dan politik dapat dimanfaatkan sebaik mungkin dalam melaksanakan tanggungjawab yang diamanahkan.-TVS
+
+
+---
 ### Lelaki cedera selepas lori dipandu terbabas di Jalan Sangan–Tatau
 
 *2026-12-26 23:55｜TVS*
@@ -393,30 +417,6 @@ Bagi mengelakkan risiko kepada jentera, anggota bomba menaiki kenderaan polis be
 Pemeriksaan mendapati tiada mangsa lain terlibat dan keadaan di lokasi disahkan selamat.
 
 Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam.-TVS
-
-
----
-### Lantikan timbalan menteri bagi dua portfolio satu amanah besar
-
-*2026-12-27 09:23｜Amirah Shawel*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T164239.638.png?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Tupong, Dato Fazzrudin Abdul Rahman menyifatkan pelantikannya sebagai timbalan menteri yang menggalas tanggungjawab dalam dua portfolio berbeza sebagai satu amanah besar untuk terus berkhidmat kepada rakyat serta membantu merealisasikan visi Premier Sarawak.
-
-Beliau dilantik sebagai Timbalan Menteri Tenaga dan Ekonomi Baharu (Hal Ehwal Korporat dan Unit Komunikasi Awam Sarawak (UKAS)) serta Timbalan Menteri Belia dan Sukan (Sukan) dalam barisan kabinet baharu Sarawak.
-
-Menurutnya, kedua-dua portfolio berkenaan memainkan peranan penting dalam merealisasikan aspirasi Strategi Pembangunan Pasca COVID-19 2030 (PCDS 2030).
-
-“Sebagai timbalan menteri, saya akan membantu menteri-menteri berkaitan dalam melaksanakan dasar serta memperkukuh usaha yang telah dirangka,” katanya dalam kenyataan hari ini.
-
-Mengulas tanggungjawabnya di bawah Kementerian Belia dan Sukan, beliau berkata, pembangunan sukan bukan sekadar tertumpu kepada pencapaian atlet, sebaliknya turut merangkumi pembangunan modal insan, kesejahteraan masyarakat, perpaduan serta sumbangannya kepada pertumbuhan ekonomi Sarawak.
-
-Sementara itu, menyentuh peranan berkaitan UKAS dan komunikasi korporat, Fazzrudin berkata, usaha memastikan rakyat memahami hala tuju pembangunan negeri serta mengetahui peluang yang tersedia amat penting bagi membolehkan mereka turut serta menjayakan agenda pembangunan Sarawak.
-
-“Dalam aspek UKAS dan Komunikasi Korporat pula, adalah penting untuk memastikan rakyat memahami hala tuju pembangunan Sarawak, mengetahui peluang yang tersedia dan turut serta dalam menjayakan agenda pembangunan negeri,” ujarnya.
-
-Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhidmatan awam dan politik dapat dimanfaatkan sebaik mungkin dalam melaksanakan tanggungjawab yang diamanahkan.-TVS
 
 
 ---

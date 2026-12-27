@@ -1,3 +1,63 @@
+### 'Second home' for Sydney youth could soon close its doors
+
+*2026-12-27 19:24｜Nandini Dhir*
+
+A youth hub that provides food, support and a safe space for many young people in Sydney's inner west is under threat due to insecure funding.
+
+標籤：Young People、Indigenous Australians
+
+
+---
+### Medical scrubs give patients with communication disability a voice
+
+*2026-12-27 19:19｜Natarsha Kallios*
+
+Images and symbols are being put on medical scrubs to help patients with communication difficulties point to what symptoms and feelings they are experiencing.
+
+標籤：People With Disability、Health、Healthcare Facilities、Medical Research、Disabilities
+
+
+---
+### PM avoids Trump blow-up while keeping China steady over 12 tumultuous months
+
+*2026-12-27 19:15*
+
+Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.
+
+標籤：Foreign Affairs、World Politics、National Security、Treaties
+
+
+---
+### How Türkiye became too powerful to ignore
+
+*2026-12-27 19:11｜Laura Tingle*
+
+As the US disrupts the global order, Türkiye is positioning itself as a major military and diplomatic power.
+
+標籤：World Politics、Unrest, Conflict and War、Weapons、Defence Industry
+
+
+---
+### Mischievous ship's extraordinary odyssey from drug runner to TV star
+
+*2026-12-27 19:06｜Chris Lewis*
+
+As she slipped out of knots tethering her to life's more mundane bollards, this ship of many disguises created news headlines around the world.
+
+標籤：Popular Culture、History、Drug Offences、Human Interest、Television
+
+
+---
+### Five rate hikes, AI and a fuel supply crisis: the economic year that was
+
+*2026-12-27 19:00｜Daniel Ziffer*
+
+From rogue AI hacks to the global impact of a narrow shipping route in the Middle East, few could have predicted the events of 2026.
+
+標籤：Business, Economics and Finance、Economic Trends and Indicators、Monetary Policy
+
+
+---
 ### Unravelling the demerit points scam promoted by a non-existent British lawyer
 
 *2026-12-27 18:52｜Tom Hartley and Xanthe Kleinig*
@@ -185,63 +245,3 @@ Hardware giant Bunnings has written to all customers who have shopped online wit
 Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.
 
 標籤：House Fires
-
-
----
-### Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision
-
-*2026-12-27 02:16*
-
-Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.
-
-標籤：Cricket、Sport
-
-
----
-### Electrolux says 18,000 customers' credit card details may be stolen
-
-*2026-12-27 01:41｜Scout Wallen*
-
-Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.
-
-標籤：Cyber Crime、Consumer Protection、Cyber Security
-
-
----
-### Nature's air-con and a spiritual guide: Inside the secret life of banyan trees
-
-*2026-12-27 01:00｜Ruby Vella*
-
-Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.
-
-標籤：Trees、Indigenous Australians、Urban Development and Planning、Cyclones、Buddhism
-
-
----
-### Israel strikes Lebanon while protesters clash with police in Tel Aviv
-
-*2026-12-27 00:38*
-
-The Iran-backed Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.
-
-標籤：Unrest, Conflict and War、World Politics
-
-
----
-### US military repositions key aircraft near Cuba
-
-*2026-12-27 00:07*
-
-The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.
-
-標籤：World Politics、Military Equipment、Air Force
-
-
----
-### Female rangers' unrivalled knowledge playing key role in feral pig fight
-
-*2026-12-27 00:00｜Natasha Clark*
-
-Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.
-
-標籤：Environmental Management、Indigenous Culture、Human Interest、Women

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T18:24:04+00:00</updated>
+  <updated>2026-12-27T19:30:25+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,32 +23,32 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
     <title>Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services</title>
-    <updated>2026-12-27T14:00:47+00:00</updated>
+    <updated>2026-12-27T19:16:26+00:00</updated>
     <content type="html"><![CDATA[<p>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"/>
     <summary>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.</summary>
-    <published>2026-12-27T14:00:47+00:00</published>
+    <published>2026-12-27T19:16:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
     <title>Two police motorcyclists seriously injured in M40 crash</title>
-    <updated>2026-12-27T18:02:59+00:00</updated>
+    <updated>2026-12-27T19:30:25+00:00</updated>
     <content type="html"><![CDATA[<p>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
     <summary>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.</summary>
-    <published>2026-12-27T18:02:59+00:00</published>
+    <published>2026-12-27T19:30:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
-    <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
-    <updated>2026-12-27T18:18:37+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+    <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
+    <title>Polls close in Serbia's election for new president weeks after Vučić ousted</title>
+    <updated>2026-12-27T19:30:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
-    <summary>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
-    <published>2026-12-27T18:18:37+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro"/>
+    <summary>The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.</summary>
+    <published>2026-12-27T19:30:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo"/>
     <summary>Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.</summary>
     <published>2026-12-27T15:54:26+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
+    <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
+    <updated>2026-12-27T18:18:37+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
+    <summary>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
+    <published>2026-12-27T18:18:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cv8eedpjkle5o"/>
     <summary>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.</summary>
     <published>2026-12-27T15:14:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvrllk3l9598o</id>
-    <title>Investigation launched after Royal Navy warship HMS Glasgow took on water</title>
-    <updated>2026-12-27T10:29:17+00:00</updated>
-    <content type="html"><![CDATA[<p>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvrllk3l9598o"/>
-    <summary>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.</summary>
-    <published>2026-12-27T10:29:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
@@ -181,16 +181,6 @@
     <published>2026-12-27T05:08:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
-    <title>Scores injured as pro-Netanyahu protesters clash with Israeli police</title>
-    <updated>2026-12-27T07:58:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o"/>
-    <summary>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.</summary>
-    <published>2026-12-27T07:58:57+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>
     <title>Two women killed by intercepted Houthi missile debris in Riyadh, officials say</title>
     <updated>2026-12-27T12:01:12+00:00</updated>
@@ -209,6 +199,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c60rrq5gnxpro"/>
     <summary>The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.</summary>
     <published>2026-12-27T16:09:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cvrllk3l9598o</id>
+    <title>Investigation launched after Royal Navy warship HMS Glasgow took on water</title>
+    <updated>2026-12-27T10:29:17+00:00</updated>
+    <content type="html"><![CDATA[<p>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cvrllk3l9598o"/>
+    <summary>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.</summary>
+    <published>2026-12-27T10:29:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>
@@ -262,7 +262,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo</id>
-    <title>Rashford on target in vital Man Utd win - how they rated at Old Trafford</title>
+    <title>A rare win - but who rated highest for Man Utd against Nottm Forest?</title>
     <updated>2026-12-27T18:24:04+00:00</updated>
     <content type="html"><![CDATA[<p>Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.
 </p>]]></content>
@@ -289,15 +289,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo"/>
     <summary>Joao Pedro marked his Chelsea return after two months out with a goal.</summary>
     <published>2026-12-27T18:07:23+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
-    <title>Dekker stuns Doets to set up potential Littler tie</title>
-    <updated>2026-12-27T16:48:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"/>
-    <summary>Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.</summary>
-    <published>2026-12-27T16:48:58+00:00</published>
   </entry>
 </feed>
