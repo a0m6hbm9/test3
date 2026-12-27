@@ -1,3 +1,67 @@
+### 金正恩盛赞新滑雪度假村 女儿金主爱大展滑雪身手
+
+*2026-12-27 23:22｜8world*
+
+摘要：金正恩26日携妻女出席三池渊新滑雪度假村开幕，称工程体现劳动党建设政策成功。
+
+金正恩希望当地发展为滑雪胜地，促进人民体能训练并提升生活水平。
+
+金主爱现场滑雪；韩国国情院认为，她正被培养为金正恩接班人。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/2712daughterkju.jpg?w=800&ssl=1&quality=75"></div>
+
+金正恩与妻子观看女儿在三池渊滑雪，朝鲜高级官员则在一旁为她欢呼。（图：劳动新闻）
+
+朝鲜领导人金正恩携妻女出席新滑雪度假村开幕仪式，并盛赞这项工程体现执政劳动党“革命建设政策“的成功。被外界视为潜在接班人的女儿金主爱也在现场一展滑雪身手。 路透社引述朝鲜中央通讯社报道，金正恩星期六（26日）出席位于朝鲜三池渊（Samjiyon）、靠近中国边境的山地滑雪度假村开幕仪式。 金正恩赞扬这项工程展现了高水平的建设能力，并希望当地发展成为具有吸引力的滑雪胜地，既能促进朝鲜人民的体能训练，也能提升人民的文明生活水平。 金正恩自2011年掌权以来，投入大量资源兴建度假村、水上乐园及住宅区等设施，以促进国家经济发展，也因此在执政初期获得“建设大师“的称号。
+
+朝鲜官媒发布的画面显示，金正恩携妻女及多名劳动党和军方高级官员出席开幕仪式。 身穿长款皮衣的金主爱从滑雪坡道滑下，随后在父母及现场官员面前停下。金正恩开怀大笑，现场官员也为她喝彩。 金主爱近年来频频陪同父亲出席重要公开活动。韩国国家情报院认为，她正被培养为金正恩的接班人。
+
+標籤：金正恩、金主爱、朝鲜、接班人、Kim Jong Un
+
+
+---
+### 马来亚银行发生网络安全事故 138名客户账户遭擅自转走逾22万元
+
+*2026-12-27 23:22｜8world*
+
+摘要：马来亚银行新加坡（Maybank Singapore）发生网络安全事故，约1160名客户受影响。其中138名客户的账户出现未经授权的转账，涉及的总金额达到22万7000元。银行承诺，将赔偿因这起网安事故蒙受损失的客户。
+
+银行星期四（24日）发现部分客户的账户出现异常活动和交易后，从星期五（25日）起暂停网页版银行服务，但网上银行、银行卡和自动提款机服务仍可使用。
+
+银行目前正同金管局、网络安全局和警方磋商，继续展开调查，并提醒客户提防诈骗，同时将在确保安全的情况下尽快恢复受影响的服务。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/13/maybank.jpg?w=800&ssl=1&quality=75"></div>
+
+马来亚银行新加坡发生网络安全事故，涉及22万7000元未经授权转账。（图：法新社）
+
+马来亚银行新加坡（Maybank Singapore）发生网络安全事故，约1160名客户受影响。其中138名客户的账户出现未经授权的转账，涉及的总金额达到22万7000元。银行承诺，将赔偿因这起网安事故蒙受损失的客户。
+
+马来亚银行新加坡今天（27日）在官方网站发声明说，这起网络安全事故影响旗下Maybank2u SG的网上银行平台。相关网上银行服务自星期五（25日）起已经受到限制。
+
+银行指出，星期四（24日）发现部分个人客户的账户出现异常活动和交易，随即采取预防措施，暂时停止Maybank2u SG网上银行服务。
+
+网上银行、银行卡和自动提款机服务仍可照常使用。银行也延长部分分行的营业时间，为客户提供额外协助。
+
+银行表示，已联系账户受影响的客户，并将赔偿因这起事故出现未经授权转账而蒙受损失的客户。
+
+银行目前正同金融管理局、网络安全局和新加坡警察部队商讨，在展开调查的同时，检讨现有的安全防护措施。
+
+银行也提醒客户提高警惕，提防诈骗和冒充银行工作人员的行为，尤其是声称能协助客户恢复数码银行服务的可疑信息。
+
+银行还就服务中断给客户带来的不便和担忧致歉，并表示将在确保安全的情况下，尽快恢复受影响的服务。
+
+標籤：Maybank、马来亚银行、网络安全、cybersecurity
+
+
+---
 ### 兀兰关卡附近接连发生两起车祸 两摩托车骑士送院一司机被捕
 
 *2026-12-27 23:00｜8world*
@@ -12,7 +76,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fbke_woodlands_checkpoint_accident.jpg%3Fitok%3DNu1P_-1X&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/bke_woodlands_checkpoint_accident.jpg?w=800&ssl=1&quality=75"></div>
 
 武吉知马快速公路往兀兰路段接连发生两起车祸，有公众拍到车祸现场。（视频截图：Facebook/柔新关卡Both Checkpoint分享站）
 
@@ -46,7 +110,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_22.46.40.jpeg%3Fitok%3DuVBzXkhN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_22.46.40.jpeg?w=800&ssl=1&quality=75"></div>
 
 市镇理事会的工作人员在受影响的公共区域，展开电气维修，以及清洁和粉刷工程。（图：Facebook/吕思憓）
 
@@ -104,7 +168,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712senai.jpeg%3Fitok%3DmymIhRsR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/2712senai.jpeg?w=800&ssl=1&quality=75"></div>
 
 女骑士驾驶的摩托车与另一辆摩托车相撞，当场身亡。（图：马新社）
 
@@ -128,7 +192,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F19%2F2025-06-19_17h17_00.png%3Fitok%3DofnVarNh&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/19/2025-06-19_17h17_00.png?w=800&ssl=1&quality=70"></div>
 
 时尚杂志《Vogue》新加坡版的出版商Media Publishares私人有限公司拖欠员工薪水，也未按时为27名员工缴交今年11月的公积金。（图：CNA/Calvin Oh）
 
@@ -232,7 +296,7 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_223630.png%3Fitok%3DLjzFTSGT&q=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_223630.png?w=800&ssl=1&quality=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
 
 在美国纽约遇袭身亡的华裔厨师梁杰财，其 75 岁母亲今天（ 27 日）终于得知儿子离世的消息。
 
@@ -270,7 +334,7 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712eva.jpg%3Fitok%3D1YcOML5m&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/2712eva.jpg?w=800&ssl=1&quality=75"></div>
 
 男乘客疑在机上偷拍空服员，之后还推挤空服员，抵达日本仙台后遭警方带走。（图：网罗）
 
@@ -349,30 +413,6 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 《8视界新闻网》也已向警方询问事故详情。
 
 標籤：BKE、武吉知马快速公路、兀兰关卡、Woodlands Checkpoint
-
-
----
-### 中国逾50家支付公司遭AI网攻
-
-*2026-12-27 19:04｜8world*
-
-摘要：中国逾50家第三方支付公司24日晚遭AI辅助网络攻击，至少一家损失数百万元人民币。
-
-黑客利用企业内部管理系统漏洞，篡改代码并向银行发出转账指令，操控结算账户。
-
-业界预计黑客可能周末再发动攻击；金融监管机构25日要求金融机构加强网络安全防御。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712ai.jpeg%3Fitok%3DfcjH6uzT&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
-
-中国超过50家第三方支付公司遭黑客利用人工智能发动网络攻击。黑客入侵企业内部系统，篡改代码并向银行发出转账指令，其中一家企业蒙受数百万元人民币（至少约19万新元）的损失。 路透社引述中国财经媒体《财新》报道，这波网络攻击发生在星期四（24日）晚上。这是自今年9月底全球金融系统接连遭遇人工智能辅助网络攻击以来，中国首次发生类似事件。 消息人士透露，黑客利用企业内部管理系统的安全漏洞，篡改代码并向银行发出转账指令，从而操控企业的结算账户。 据报道，大多数支付公司通过金蝶国际软件集团（Kingdee International Software Group）及用友网络科技（Yonyou Network Technology）等供应商提供的企业管理软件，与网上银行系统连接。
-
-一名支付行业消息人士告诉《财新》，企业内部团队预计，黑客可能在这个周末再次发动攻击。 金融监管机构已于星期五（25日）向金融机构发出警告，要求加强网络安全防御，以应对日益严峻的网络安全威胁。
-
-標籤：网络攻击、人工智能、黑客、支付公司、中国
 
 
 ---
@@ -579,40 +619,6 @@ Wholesome Harvest Pte Ltd答复《8视界新闻网》询问时证实，公司并
 新加坡食品局答复《8视界新闻网》询问时表示，当局一般会先进行食品安全评估，再发出食品召回通知。目前，当局尚未发出任何召回通知，若情况有变，将另行通知。
 
 標籤：食品安全、调味料
-
-
----
-### 车流量较少路段放宽施工时段限制 陆交局：缩短工期并提高施工效率
-
-*2026-12-27 16:06｜8world*
-
-摘要：为了让承包商有更长的连续作业时间，陆路交通管理局自10月30日起，已放宽车流量较少路段的施工时段限制，以提高施工效率、缩短工期，同时减少道路工程对交通造成的反复干扰。
-
-以淡马锡林荫道（Temasek Boulevard）为例，这条道路星期六只在车流量较大的傍晚5点到晚上8点禁止施工，文礼大道（Boon Lay Way）则允许全天施工。
-
-按照原有规定，道路工程一般不得在早上6点到9点半，以及傍晚5点到晚上8点的交通高峰时段进行。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F10%2Fboon_lay_way_and_jurong_west_st_64_junction.png%3Fitok%3DUr0OaBgI&q=75"></div>
-
-文礼大道（Boon Lay Way）是获准全天进行道路工程的道路之一。（图：谷歌街景）
-
-为了让承包商有更长的连续作业时间，陆路交通管理局自10月30日起，已放宽车流量较少路段的施工时段限制，以提高施工效率、缩短工期，同时减少道路工程对交通造成的反复干扰。
-
-陆路交通管理局今天（27日）答复《8视界新闻网》询问时表示，当局早前试行这项措施并取得成效，因此从今年10月30日起，根据个别道路的车流量和通行能力，调整施工时段。
-
-当局表示，将继续监测交通情况，并定期检讨是否可将措施扩大到更多道路，同时尽量减少对交通的影响。
-
-陆路交通管理局也将从明年3月起，在全岛扩大使用临时路面标记。
-
-道路挖掘工程进行期间，施工人员每天都会暂时修复路面，让车辆通行。临时路面标记可让驾车人士知道，有关路段将在工程结束后重新铺设路面。
-
-当局指出，我国未来几年预计会展开更多公用设施工程，以改善基础设施，并为住家和商家提供必要服务，因此希望通过上述措施，加快道路工程进度，减少对驾车人士造成的不便。
-
-標籤：道路工程、道路施工、roadworks
 
 
 ---
@@ -1350,39 +1356,27 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 
 ---
-### 去年因航班受阻错过职员婚礼 我国驻印最高专员隔年登门祝贺
+### 中国逾50家支付公司遭AI网攻
 
-*2026-12-27 08:58｜8world*
+*2026-12-27 19:04｜8world*
 
-摘要：我国驻印度最高专员黄伟权兑现去年承诺，亲访职员夫妇所在村庄送上新婚祝福。
+摘要：中国逾50家第三方支付公司24日晚遭AI辅助网络攻击，至少一家损失数百万元人民币。
 
-他去年原定赴贾坎德邦出席婚礼，但因航班大规模受阻无法成行。
+黑客利用企业内部管理系统漏洞，篡改代码并向银行发出转账指令，操控结算账户。
 
-黄伟权趁印度传统满月节日期间到访，并在X发文分享“兑现承诺”的经历。
+业界预计黑客可能周末再发动攻击；金融监管机构25日要求金融机构加强网络安全防御。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_sg_high_commissioner_to_india_visits_staff_after_missing_wedding.jpg%3Fitok%3DRc7wveRf&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712ai.jpeg%3Fitok%3DfcjH6uzT&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
-我国驻印度最高专员黄伟权来到一名职员居住的村庄，亲自为他和妻子献上祝福。（图：X/@SGinIndia）
+中国超过50家第三方支付公司遭黑客利用人工智能发动网络攻击。黑客入侵企业内部系统，篡改代码并向银行发出转账指令，其中一家企业蒙受数百万元人民币（至少约19万新元）的损失。 路透社引述中国财经媒体《财新》报道，这波网络攻击发生在星期四（24日）晚上。这是自今年9月底全球金融系统接连遭遇人工智能辅助网络攻击以来，中国首次发生类似事件。 消息人士透露，黑客利用企业内部管理系统的安全漏洞，篡改代码并向银行发出转账指令，从而操控企业的结算账户。 据报道，大多数支付公司通过金蝶国际软件集团（Kingdee International Software Group）及用友网络科技（Yonyou Network Technology）等供应商提供的企业管理软件，与网上银行系统连接。
 
-我国驻印度最高专员黄伟权（Simon Wong）去年因航班取消，未能出席一名职员的婚礼，当时承诺隔年亲自到访，为新人送上祝福。时隔一年，他如约前往这名职员所在的村庄，与对方重聚，兑现当初的承诺。
+一名支付行业消息人士告诉《财新》，企业内部团队预计，黑客可能在这个周末再次发动攻击。 金融监管机构已于星期五（25日）向金融机构发出警告，要求加强网络安全防御，以应对日益严峻的网络安全威胁。
 
-印度新德里电视台（NDTV）报道，印度靛蓝航空（IndiGo）去年12月5日发生大规模航班取消和延误。黄伟权原定从新德里飞往贾坎德邦（Jharkhand）德奥加尔（Deoghar）出席一名职员的婚礼，却因航班取消而无法成行。
-
-他当时在社媒平台X发帖，表示自己也成了数以万计滞留旅客中的一员，并向等候他出席婚礼的职员致歉，直言自己“无言以对”。
-
-他随后通过视讯方式参加婚礼，并承诺隔年亲自到访，为这对夫妇送上祝福。
-
-一年后，黄伟权履行承诺，在印度教传统满月节（Margashirsha Purnima）期间，到访这名职员所在的村庄，与对方重聚。
-
-黄伟权在前天（25日）发布的帖文中以“月圆、事圆、幸福满满”（Full Moon, Full Circle, Full Happiness）形容这次相聚，并写下“兑现承诺”（Promise Fulfilled）。
-
-他也亲切地以印地语“Beta”（意指孩子或儿子）称呼这名职员，向对方送上祝贺，并欣喜地形容这是一场精彩的重聚派对。
-
-標籤：印度、India、贾坎德邦、Jharkhand、新加坡驻印度最高专员、黄伟权、Simon Wong、婚礼、航班取消、flight cancelled
+標籤：网络攻击、人工智能、黑客、支付公司、中国
 
 
 ---

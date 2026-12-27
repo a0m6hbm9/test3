@@ -1512,8 +1512,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
-
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
 但專家警告，要執行美國的規定，並確保東南亞不會成為繞過這些規定、向中國走私芯片的途徑，幾乎是不可能的。
@@ -1723,8 +1721,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>拼接圖片顯示一個放在架子邊緣的地球儀，旁邊是BBC記者約翰·辛普森</em></p>
 
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 

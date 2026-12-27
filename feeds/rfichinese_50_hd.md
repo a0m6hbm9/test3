@@ -1,3 +1,35 @@
+### 真主党证实其参谋长周六在以色列空袭中丧生 誓言继续对抗
+
+*2026-12-27 15:58｜古莉*
+
+真主党周日警告称，其军事首领在以色列空袭中遇害一事将在黎巴嫩及该地区引发严重后果，并誓言将继续与政府对抗，后者正试图迫使其解除武装。
+
+发表时间： 27/12/2026 - 16:58
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef1a2a32-020d-11f2-ac7d-b345180e84f4/w:1024/p:16x9/AP26361513523062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
+
+2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla） AP Photo/Hussein Malla - Hussein Malla
+
+据贝鲁特消息，黎巴嫩真主党周日证实，其军事首领在贝鲁特南部的一次以色列空袭中丧生，这是自以色列新总理艾森科特上台以来，首次有空袭发生在距离黎巴嫩首都如此近的范围内。
+
+周六晚间，以色列军方曾宣布他们于当天在黎巴嫩山地区发动空袭的目标是真主党参谋长比拉尔·阿布·伊萨（真名穆罕默德·阿里·沙拉夫），但未确认其死亡。
+
+周日，亲伊朗的黎巴嫩什叶派真主党在一份声明中宣布了他们的“圣战高级指挥官穆罕默德·阿里·沙拉夫因以色列的卑鄙袭击而殉难，并称他为保卫黎巴嫩及其人民献出了生命。”
+
+亲伊朗的真主党自12月初以来一直组织示威活动，这些活动于周六达到高潮，示威者封锁了贝鲁特机场，在年末节日期间引发混乱并扰乱了航空交通。
+
+18小时后，他们最终暂停了封锁，以便其支持者能参加穆罕默德·阿里·沙拉夫的葬礼。
+
+周日在首都贝鲁特南部一个普通居民区，真主党一位高级官员面对聚集的人群警告称，“这位伟大指挥官的遇刺……标志着一个局势升级的新阶段的开始”。
+
+真主党执行委员会主席阿里·达穆什在覆盖着鲜花和该组织黄绿双色旗帜的灵柩前警告称，他的死“不仅将对黎巴嫩，而且将对整个地区产生危险的后果”。
+
+为该组织提供资金和武器的伊朗也强烈谴责了这一被其称为“恐怖主义行为”的事件。
+
+標籤：以色列、黎巴嫩、中东
+
+
+---
 ### 特拉维夫数千示威者抗议阿拉伯政党支持的新政府 与警方发生激烈冲突
 
 *2026-12-27 15:32｜古莉*
@@ -220,7 +252,7 @@ The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 202
 
 发表时间： 27/12/2026 - 13:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7098f2ce-01bd-11f2-821a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25308540533663.jpg&q=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7098f2ce-01bd-11f2-821a-c96e65c7c051/w:1024/p:16x9/AP25308540533663.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
 
 2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
 
@@ -247,32 +279,6 @@ BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就�
 企业家塞德里克·梅斯顿（Cédric Meston）——他于10月收购了著名的法国玻璃器皿品牌杜拉莱克斯（Duralex）——曾考虑收购该百货公司。但他周六向法新社表示，由于未能与物业所有者布鲁克菲尔德基金（Brookfield）就租金金额达成一致，最终未提交正式报价。
 
 標籤：法国、经济
-
-
----
-### 塞尔维亚总统选举：民主转型成为核心议题
-
-*2026-12-27 09:55｜更新：2026-12-27 11:44｜艾娃*
-
-塞尔维亚今天（12月27日）举行总统选举，这一选举被视为该国民主转型的重要一步。前总统武契奇辞职后，由反腐败、支持民主的学生运动所支持的政治力量，在10月25日的议会选举中获胜，取得多数席位。
-
-发表时间： 27/12/2026 - 10:55 更改时间： 27/12/2026 - 12:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0eb082e-0141-11f2-aba0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg&q=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
-
-Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026. AFP - OLIVER BUNIC
-
-据报道，本次总统选举共有三名候选人，包括学生运动推举的贝尔格莱德大学化学教授拉多米尔·赛西奇、即将卸任的内政部长伊维察·达契奇，以及商人博戈柳布·卡里奇。前总统武契奇领导的塞尔维亚进步党没有推出候选人。此前民调显示，大选教授赛西奇的支持率领先其他候选人。
-
-本台驻贝尔格莱德记者发回的报道指出，塞尔维亚学生运动的崛起，源于2024年11月诺维萨德火车站顶棚坍塌事故。事故造成16人死亡，引发大规模反腐败抗议。此后，学生运动逐渐发展成为政治力量，并在议会选举中获得250个席位中的140席。
-
-新议会成立后，司法和警察系统展开一系列反腐行动，超过150名前政府时期的官员和商界人士被捕，其中包括前政府高层及安全部门负责人。不过，武契奇阵营仍保有约100个议席，并持续批评学生运动的政治路线。
-
-不过，塞尔维亚学生运动并未采取传统政党模式，而是通过各院系的学生举行会议，也就是所谓的“全体会议”，以集体讨论和投票方式决定政治事务。这种去中心化组织方式，既受到支持者的欢迎，也成为政治争议的焦点。
-
-新政府预计将于明年1月就职。反腐败、媒体透明度，以及安全部门改革，将成为新政治格局面临的主要挑战。不过，塞尔维亚是否能借本次选举实现制度性转型，仍有待观察。
-
-標籤：塞尔维亚、选举、欧洲
 
 
 ---
@@ -394,6 +400,32 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 
 ---
+### 塞尔维亚总统选举：民主转型成为核心议题
+
+*2026-12-27 09:55｜更新：2026-12-27 11:44｜艾娃*
+
+塞尔维亚今天（12月27日）举行总统选举，这一选举被视为该国民主转型的重要一步。前总统武契奇辞职后，由反腐败、支持民主的学生运动所支持的政治力量，在10月25日的议会选举中获胜，取得多数席位。
+
+发表时间： 27/12/2026 - 10:55 更改时间： 27/12/2026 - 12:44
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0eb082e-0141-11f2-aba0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg&q=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
+
+Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026. AFP - OLIVER BUNIC
+
+据报道，本次总统选举共有三名候选人，包括学生运动推举的贝尔格莱德大学化学教授拉多米尔·赛西奇、即将卸任的内政部长伊维察·达契奇，以及商人博戈柳布·卡里奇。前总统武契奇领导的塞尔维亚进步党没有推出候选人。此前民调显示，大选教授赛西奇的支持率领先其他候选人。
+
+本台驻贝尔格莱德记者发回的报道指出，塞尔维亚学生运动的崛起，源于2024年11月诺维萨德火车站顶棚坍塌事故。事故造成16人死亡，引发大规模反腐败抗议。此后，学生运动逐渐发展成为政治力量，并在议会选举中获得250个席位中的140席。
+
+新议会成立后，司法和警察系统展开一系列反腐行动，超过150名前政府时期的官员和商界人士被捕，其中包括前政府高层及安全部门负责人。不过，武契奇阵营仍保有约100个议席，并持续批评学生运动的政治路线。
+
+不过，塞尔维亚学生运动并未采取传统政党模式，而是通过各院系的学生举行会议，也就是所谓的“全体会议”，以集体讨论和投票方式决定政治事务。这种去中心化组织方式，既受到支持者的欢迎，也成为政治争议的焦点。
+
+新政府预计将于明年1月就职。反腐败、媒体透明度，以及安全部门改革，将成为新政治格局面临的主要挑战。不过，塞尔维亚是否能借本次选举实现制度性转型，仍有待观察。
+
+標籤：塞尔维亚、选举、欧洲
+
+
+---
 ### 东京举行要求释放被俄罗斯扣押的日本记者集会
 
 *2026-12-27 09:17｜东京特约记者 楚良一*
@@ -402,7 +434,7 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 发表时间： 27/12/2026 - 10:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/97d982e8-f481-11f1-9038-af8654021c81/w:1024/p:16x9/2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97d982e8-f481-11f1-9038-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg&q=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
 
 2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。 REUTERS - Anastasia Barashkova
 
@@ -430,7 +462,7 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -456,7 +488,7 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 发表时间： 26/12/2026 - 22:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bbdaaf26-0171-11f2-b906-216aed18483f/w:1024/p:16x9/2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbbdaaf26-0171-11f2-b906-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
 
 US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach REUTERS - Nathan Howard
 
@@ -502,7 +534,7 @@ US President Donald Trump and first lady Melania Trump talk to members of the US
 
 发表时间： 26/12/2026 - 22:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/256e28a6-fdf7-11f1-96f7-b345180e84f4/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F256e28a6-fdf7-11f1-96f7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg&q=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
 
 Anti-tank barriers on Poland's border with Russia REUTERS - Kuba Stezycki
 
@@ -608,7 +640,7 @@ Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY S
 
 发表时间： 26/12/2026 - 22:31 更改时间： 26/12/2026 - 22:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5fac58a-0173-11f2-97bc-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T211514Z-1969814075-RC2H0PAQJ0J1-RTRMADP-3-OSCE-CHAIR.jpg&q=75"></div><p align="center"><em>33rd OSCE Ministerial Council in Lugano</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5fac58a-0173-11f2-97bc-c96e65c7c051/w:1024/p:16x9/2026-12-26T211514Z-1969814075-RC2H0PAQJ0J1-RTRMADP-3-OSCE-CHAIR.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>33rd OSCE Ministerial Council in Lugano</em></p>
 
 33rd OSCE Ministerial Council in Lugano via REUTERS - MICHAEL BUHOLZER
 
@@ -644,7 +676,7 @@ Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY S
 
 发表时间： 26/12/2026 - 22:28 更改时间： 26/12/2026 - 22:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40e054e0-0173-11f2-94d8-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T122207Z-132306580-RC2DEPA1R985-RTRMADP-3-HEALTH-EBOLA-CONGO-CHRISTMAS.jpg&q=75"></div><p align="center"><em>Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/40e054e0-0173-11f2-94d8-93f4f5b28d02/w:1024/p:16x9/2026-12-25T122207Z-132306580-RC2DEPA1R985-RTRMADP-3-HEALTH-EBOLA-CONGO-CHRISTMAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni</em></p>
 
 Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni REUTERS - Gradel Muyisa Mumbere
 
@@ -680,7 +712,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F75f195ca-ebdb-11f1-acc1-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26285558238982.jpg&q=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/75f195ca-ebdb-11f1-acc1-1991d4929b54/w:1024/p:16x9/AP26285558238982.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
 
 2026年10月12日，民众参观巴黎车展上的比亚迪展位。 AP Photo/Thibault Camus - Thibault Camus
 
@@ -726,7 +758,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Dado Ruvic
 
@@ -739,36 +771,6 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 面对技术迅速发展的趋势，维尔德贝格建议年轻人选择手工业、护理行业或创意类职业。他认为，从长远来看，这些职业将保持相对稳定。人工智能虽然能够推动经济增长，但也会改变劳动力市场。对于一部分人来说，未来将更难适应这种变化。为了让学生更好地为未来做好准备，维尔德贝格呼吁加快人工智能在学校中的应用。他表示：“一位个性化的学习助手，可能比教师更能够根据每个学生的具体情况进行调整。”
 
 標籤：德国、政治
-
-
----
-### 全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%
-
-*2026-12-26 18:39｜更新：2026-12-26 18:44｜左依*
-
-据《金融时报》报道，全球实际房价正创下2008年以来最长连跌纪录，已连续16个季度下跌。"实际房价"是相较于"名义房价"而言的价格指标，市场上实际标出的房价通常没有扣除通胀因素，所以实际房价是指剔除通货膨胀因素后的房价，更能反映房地产真实价值的变化。因此，名义房价即使上涨，实际房价仍可能下跌。
-
-发表时间： 26/12/2026 - 19:39 更改时间： 26/12/2026 - 19:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F55373404-bc45-11f1-857b-852b23529bb9%2Fw%3A1024%2Fp%3A16x9%2Fimages-296.jpg&q=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
-
-资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。 © Facebook
-
-《金融时报》的数据源自国际清算银行（BIS）。今年第二季度，全球实际住宅价格同比下跌1.5%，创2023年以来最大跌幅。该报称，这意味着全球实际房价已连续16个季度同比下降，为该机构2008年开始记录相关数据以来最长的连续下跌期。
-
-究其原因，该报指出，今年的房价下跌主要受到中国、美国等大型经济体以及加拿大、印度尼西亚等其他市场的拖累。
-
-此外，该报还称，中国房地产市场的历史性下滑进一步拖累全球房价表现。当前，中国经济持续疲弱，消费者也失去信心，加之住房供应过剩及房地产开发商债务压力等，导致中国房价仍在下跌，一二线城市则接近触底。该报给出的数据显示，中国实际房价较2021年峰值已下跌了26%。
-
-回顾近几年全球房地产市场的价格，事实上，新冠疫情后，由于利率创下新低带动全球房地产市场上涨。但乌克兰战争逐渐加剧了全球经济的通胀，今年以来，中东冲突爆发导致霍尔木兹海峡被封堵也带动了全球能源价格上涨，进一步加剧通胀。这导致部分发达国家的房地产市场本来在2024年后出现了短暂回升，但今年2月开始实际房价再次下跌。
-
-不过，名义房价即使上涨，实际房价仍可能下跌。据法新社报导，根据美国商务部发布的数据，11月份美国新房销量大幅下滑。近几个月来，美国房地产市场陷入了严重的停滞状态。一方面是居高不下的房价，另一方面是攀升至纪录高位的抵押贷款利率，当前，购买力依然是美国民众最担忧的问题之一。
-
-法国也出现了类似的情况。法国房地产市场从今年9月开始放缓，而由于抵押贷款利率不断攀升，目前约4%，以及家庭购买力受到抑制，2027年现有住房市场的紧张局势更有可能加剧。不过巴黎仍然是法国房价最高的主要城市，每平方米房价为 9750 欧元。而法国经济类《回声报》也预测称明年法国房地产销售额将再次下降，但价格不会出现大幅下跌。
-
-值得注意的是，《金融时报》采访的专家表示，2008年至2009年全球金融危机期间，房价曾大幅暴跌，但这一次，通胀正在缓慢侵蚀房产的实际价值。因此，这位专家将当前的房地产市场低迷形容为“缓慢挤压，而非突然崩盘”。
-
-標籤：经济、国际
 
 
 ---
@@ -839,6 +841,36 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 第一次播音 北京时间 06:00-07:00 © RFI
 
 標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
+### 全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%
+
+*2026-12-26 18:39｜更新：2026-12-26 18:44｜左依*
+
+据《金融时报》报道，全球实际房价正创下2008年以来最长连跌纪录，已连续16个季度下跌。"实际房价"是相较于"名义房价"而言的价格指标，市场上实际标出的房价通常没有扣除通胀因素，所以实际房价是指剔除通货膨胀因素后的房价，更能反映房地产真实价值的变化。因此，名义房价即使上涨，实际房价仍可能下跌。
+
+发表时间： 26/12/2026 - 19:39 更改时间： 26/12/2026 - 19:44
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F55373404-bc45-11f1-857b-852b23529bb9%2Fw%3A1024%2Fp%3A16x9%2Fimages-296.jpg&q=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
+
+资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。 © Facebook
+
+《金融时报》的数据源自国际清算银行（BIS）。今年第二季度，全球实际住宅价格同比下跌1.5%，创2023年以来最大跌幅。该报称，这意味着全球实际房价已连续16个季度同比下降，为该机构2008年开始记录相关数据以来最长的连续下跌期。
+
+究其原因，该报指出，今年的房价下跌主要受到中国、美国等大型经济体以及加拿大、印度尼西亚等其他市场的拖累。
+
+此外，该报还称，中国房地产市场的历史性下滑进一步拖累全球房价表现。当前，中国经济持续疲弱，消费者也失去信心，加之住房供应过剩及房地产开发商债务压力等，导致中国房价仍在下跌，一二线城市则接近触底。该报给出的数据显示，中国实际房价较2021年峰值已下跌了26%。
+
+回顾近几年全球房地产市场的价格，事实上，新冠疫情后，由于利率创下新低带动全球房地产市场上涨。但乌克兰战争逐渐加剧了全球经济的通胀，今年以来，中东冲突爆发导致霍尔木兹海峡被封堵也带动了全球能源价格上涨，进一步加剧通胀。这导致部分发达国家的房地产市场本来在2024年后出现了短暂回升，但今年2月开始实际房价再次下跌。
+
+不过，名义房价即使上涨，实际房价仍可能下跌。据法新社报导，根据美国商务部发布的数据，11月份美国新房销量大幅下滑。近几个月来，美国房地产市场陷入了严重的停滞状态。一方面是居高不下的房价，另一方面是攀升至纪录高位的抵押贷款利率，当前，购买力依然是美国民众最担忧的问题之一。
+
+法国也出现了类似的情况。法国房地产市场从今年9月开始放缓，而由于抵押贷款利率不断攀升，目前约4%，以及家庭购买力受到抑制，2027年现有住房市场的紧张局势更有可能加剧。不过巴黎仍然是法国房价最高的主要城市，每平方米房价为 9750 欧元。而法国经济类《回声报》也预测称明年法国房地产销售额将再次下降，但价格不会出现大幅下跌。
+
+值得注意的是，《金融时报》采访的专家表示，2008年至2009年全球金融危机期间，房价曾大幅暴跌，但这一次，通胀正在缓慢侵蚀房产的实际价值。因此，这位专家将当前的房地产市场低迷形容为“缓慢挤压，而非突然崩盘”。
+
+標籤：经济、国际
 
 
 ---
@@ -1318,13 +1350,13 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-26 12:12｜更新：2026-12-26 12:12｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 26/12/2026 - 13:12
 
 因为周末原因，今天出刊的法国主要报纸只有《解放报》和《费加罗报》，其中《解放报》为2026年回望特刊，报纸盘点了35件年度国际大事件，从美伊轰炸伊朗，德黑兰封锁霍尔木兹海峡、委内瑞拉总统马杜罗被美国特种部队突袭绑架至美国受审、以及席卷数十个国家的青年抗议浪潮等影响世界地缘政治重要事件，其中涉及中国的两大事件入选，一是被称为“新雅尔塔”的美中俄元首深圳三方峰会，另一件是“AI教父”英伟达总裁黄仁勋涉疑似中国间谍门婚外情事件。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99022d5e-12c6-11ea-be40-005056bf7c53/w:1024/p:16x9/2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99022d5e-12c6-11ea-be40-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2F2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG&q=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
 
 文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日 REUTERS/Stringer
 
@@ -1360,7 +1392,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 26/12/2026 - 12:38
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/248d5166-011f-11f2-9a09-93f4f5b28d02/w:1024/p:16x9/%D1%83%D0%B4%D0%B0%D1%80%D0%B8-%D0%BF%D0%BE-%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%96.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰救援人员正在处理俄罗斯对文尼察发动袭击后的善后工作。2026年12月26日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F248d5166-011f-11f2-9a09-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F%25D1%2583%25D0%25B4%25D0%25B0%25D1%2580%25D0%25B8-%25D0%25BF%25D0%25BE-%25D0%25B2%25D1%2596%25D0%25BD%25D0%25BD%25D0%25B8%25D1%2586%25D1%2596.jpg&q=75"></div><p align="center"><em>乌克兰救援人员正在处理俄罗斯对文尼察发动袭击后的善后工作。2026年12月26日</em></p>
 
 乌克兰救援人员正在处理俄罗斯对文尼察发动袭击后的善后工作。2026年12月26日 © ДСНС України / Telegram
 
@@ -1390,7 +1422,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 26/12/2026 - 10:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/334e7e34-010e-11f2-90e8-93f4f5b28d02/w:1024/p:16x9/Aerial-View-Minamitori-Island-1987.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>属东京都小笠原村管辖的日本南鸟岛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F334e7e34-010e-11f2-90e8-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAerial-View-Minamitori-Island-1987.jpg&q=75"></div><p align="center"><em>属东京都小笠原村管辖的日本南鸟岛</em></p>
 
 属东京都小笠原村管辖的日本南鸟岛 © Wikipédia
 
@@ -1434,7 +1466,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 26/12/2026 - 10:15 更改时间： 26/12/2026 - 10:27
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日，</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F990caf9a-010c-11f2-af0c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg&q=75"></div><p align="center"><em>在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日，</em></p>
 
 在朝鲜两江道三池渊市举行的北浦泰山区滑雪文化度假村落成典礼上，朝鲜领导人金正恩在党政军高层官员陪同下观看女儿金主爱滑雪。2026年12月24日， via REUTERS - KCNA
 
@@ -1547,38 +1579,6 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 他表示：“鉴于两国关系所达到的水平，我们并非仅仅讨论一两个孤立的问题，而是要采取全面、协调一致的战略行动，以实现涵盖多个方面的目标。”他并强调：“我们与中国拥有共同的利益、共同的朋友和共同的敌人。”
 
 標籤：伊朗、中国、美国
-
-
----
-### 英国国王查尔斯三世圣诞致辞呼吁不要让科技掩盖人性
-
-*2026-12-25 21:44｜安娜*
-
-英国国王查尔斯三世25日在圣诞致辞中呼吁，不要让科技发展掩盖人性光辉。他在致辞中谈及人工智能带来的深刻变革及其引发的担忧。在多名专家警告人工智能可能对人类生存构成威胁后，英国首相伯纳姆承诺，将确保人工智能安全列为英国2027年担任G20轮值主席国期间的“紧迫优先要务”。
-
-发表时间： 25/12/2026 - 22:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a521526-00ac-11f2-b64a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T222748Z-1960190362-RC2YDPAQB3J8-RTRMADP-3-BRITAIN-ROYALS-KING.jpg&q=75"></div><p align="center"><em>King's Christmas broadcast</em></p>
-
-King's Christmas broadcast via REUTERS - Aaron Chown
-
-查尔斯三世强调：“新技术正以前所未有的加速度发展，拥有彻底改变世界的能力”，这些技术具有“近乎无限的力量，既能造福人类，也能造成巨大危害”。不过，他并未明确提及人工智能。
-
-2026年，与人工智能工具有关的事件和网络攻击频发。现年78岁的查尔斯三世再致辞中表示：“随着科技的光芒日益耀眼，我们绝不能让它掩盖最为珍贵的光芒——我们内心的人性之光。”
-
-在这段预先录制、时长约六分钟的圣诞致辞中，同时担任英格兰教会最高领袖的查尔斯三世还强调了计算机代码和电子芯片所无法承载的人类品质，包括“各大宗教所倡导的同情心与慷慨精神所蕴含的力量”，以及“帮助有需要之人的意愿”。
-
-作为全球最知名王室的君主，查尔斯三世近几个月来表现出对人工智能发展动向的密切关注。
-
-今年9月，查尔斯三世在位于苏格兰的邓弗里斯庄园召集人工智能领域的重量级人士举行会议，呼吁确保这些技术始终“服务于人类”。
-
-此次会议促成了12月初旨在加强人工智能治理的十项原则。这些原则由开放人工智能研究中心（OpenAI）、谷歌、深度思维公司（DeepMind）和英伟达等企业共同参与制定，构成一个不具约束力的框架，旨在推动发展“以人为本”的人工智能。
-
-在多名专家相继警告人工智能可能对人类生存构成威胁后，英国首相伯纳姆也承诺，将确保人工智能安全列为英国2027年担任二十国集团（G20）轮值主席国期间的“紧迫优先事项”。
-
-除了对就业、能源消耗和气候影响的担忧外，人工智能的迅猛发展也引发日益严重的安全关切。人们担心，人工智能开发者可能失去对其模型的控制，或者人工智能工具可能被用于破解银行交易等活动赖以保障安全的加密技术。
-
-標籤：英国、科技、人工智能、欧洲
 
 
 ---

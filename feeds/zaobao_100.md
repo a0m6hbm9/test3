@@ -770,6 +770,60 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
+### 以色列新政府首次对黎巴嫩真主党要员发动袭击
+
+*2026-12-27 23:44｜廖慧婷*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/429f18766cc61a6729f2e8396fa2d3dcab179735523814fc90fde5e07ba967a7?w=800&ssl=1&quality=75"></div><p align="center"><em>以军星期六（12月26日）在黎巴嫩首都贝鲁特以南发动空袭，击毙真主党军事参谋长阿布·伊萨。救援人员在贝鲁特以南的黎巴嫩山地区展开救援工作。 （路透社）</em></p>
+
+（耶路撒冷/加沙城/特拉维夫综合电）以色列军方在黎巴嫩击毙真主党军事参谋长；这是以方自新总理艾森科特政府上台以来，首次对真主党高层发动袭击，也是以黎自今年6月停火以来，最靠近贝鲁特的一次打击。
+
+以军也同时对加沙持续加大空袭力度，巴勒斯坦武装组织哈马斯一名高级成员证实遭击毙。
+
+以军星期六（12月26日）向黎巴嫩首都贝鲁特以南发动空袭行动，真主党随后证实，军事参谋长阿布·伊萨在行动中死亡。阿布·伊萨去年获任命为军事指挥官，负责策划军事行动及重建军事能力。
+
+以军称，这次行动旨在消除对以色列平民及军人的迫切威胁。以方已事先通报美国，并对真主党、伊朗、也门等其他地区盟友民兵组织可能采取的报复行动提高戒备。
+
+星期天（12月27日），在阿布·伊萨的葬礼上，真主党执行委员会主席达穆什警告：“这名伟大指挥官遇刺……使黎巴嫩及周边地区进入一个美国以色列攻击升级的新阶段，这不仅将给黎巴嫩带来危险后果和深远的后续影响，整个区域也将难以幸免。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe96e752d4987001735c6d3c94d7a2f1e04a381e804ffad695592dbf665be7842&q=75"></div><p align="center"><em>真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+
+以军当天继续空袭真主党在黎巴嫩东部的据点贝卡地区，包括两处真主党的军事设施，并自9月以来首次针对黎巴嫩居民发出疏散警告。
+
+以色列新任国防部长利伯曼在空袭后表明，以军将在各条战线采取行动，防止敌方恢复及重建军事力量。
+
+黎巴嫩总统奥恩谴责以军袭击行动是“危险的局势升级，公然侵犯黎巴嫩主权及领土完整”，并再度违反国际协议及承诺。他强调，黎巴嫩将继续通过外交及国际渠道捍卫国家主权与权益。
+
+真主党支持者星期六在贝鲁特机场附近举行抗议活动，并封锁通往机场的道路，导致原定星期天起降的30多趟航班取消。示威者星期天暂停抗议活动以参加阿布·伊萨的葬礼，但警告可能采取进一步行动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffaff227ae7551961c593ef657bfbba046e3e33892175401172fefcc1969d013b&q=75"></div><p align="center"><em>12月26日，加沙杰巴利耶据报遭以军无人机袭击。自2025年10月加沙停火生效以来，以军仍持续对当地发动袭击。（法新社）</em></p>
+
+以军星期六也在加沙城击毙哈马斯军事部门约旦河西岸总部负责人奥韦维，哈马斯已证实他的死讯。
+
+以军说，奥韦维曾在2011年以哈交换囚犯的协议下获释，2024年5月出任约旦河西岸总部负责人，负责维系哈马斯在加沙的军事领导层与约旦河西岸武装行动之间的联系。
+
+根据加沙卫生部数据统计，自 以色列新政府12月10日上台 以来，以军在加沙的袭击持续不断，已有至少78名巴勒斯坦人死亡。
+
+美国总统 特朗普本周会晤艾森科特 时表明，若哈马斯拒绝缴械，他将支持以色列采取军事行动。
+
+另一方面，前总理内坦亚胡号召的 反政府示威进入第三周 ，数以千计的以色列民众星期六走上街头，警民冲突再度爆发。
+
+以色列警方星期天发声明说，特拉维夫有31名警员受伤，100名示威者被捕。以色列急救组织“红色大卫盾”则说，示威冲突造成74人受伤送院。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d8595d73b07b2bf42e945ab79ad6222c8be418cfd2306e607a1b130cf8934aa?w=800&ssl=1&quality=75"></div><p align="center"><em>数以千计的民众星期六（12月26日）响应前总理内坦亚胡的号召，再次上街抗议新政府，一名闹事的示威者被警方强行拖走。（法新社）</em></p>
+
+示威人潮导致贯穿拉特维夫市中心的一条高速公路封路七小时，也有警车遭人放火。警方出动近2000名警员，动用水炮和闪光弹驱散骚乱者。
+
+艾森科特星期天在内阁会议上说，和平示威体现民主精神，但同时出现骚乱、阿拉伯裔受攻击、警民冲突、大量伤亡。他强调必须严厉打击暴力及危险的煽动行为，并吁各派政治领袖负责任行事。
+
+内坦亚胡则誓言，抗议活动将持续至新政府垮台，但也呼吁支持者以和平方式示威，不要袭击警员或高喊“阿拉伯人去死”等口号。
+
+標籤：以黎冲突、以哈冲突、中东局势、加沙、示威
+
+
+---
 ### 法国战时总统戴高乐故居被列为历史古迹
 
 *2026-12-27 23:05｜联合早报*
@@ -866,7 +920,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 21:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/316c1c5b8240f8f85091e6c97bdadde9bae1f3f704c845c4e0083f0c814b34d7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F316c1c5b8240f8f85091e6c97bdadde9bae1f3f704c845c4e0083f0c814b34d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 伊朗原子能组织主席伊斯拉米星期天（12月27日）在德黑兰一场核领域活动上发言。 （路透社）
 
@@ -888,7 +942,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 21:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab72a36070cf7b837091ee298a7b0b63c8c1ffcad77f28b667607482188c6e20?w=800&ssl=1&quality=75"></div><p align="center"><em>12月26日，行人走过巴黎市中心的BHV大楼。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab72a36070cf7b837091ee298a7b0b63c8c1ffcad77f28b667607482188c6e20%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，行人走过巴黎市中心的BHV大楼。 （法新社）</em></p>
 
 法国巴黎市中心地标性的BHV百货公司星期天（12月27日）正式永久关门停业，结束长达170年的营业历史。
 
@@ -900,7 +954,7 @@ BHV于1856年开业，法文原意为“市政厅集市”（Bazar de l’Hôtel
 
 坐落在塞纳河畔、毗邻庞大的巴黎市政厅的BHV，近年来陷入困境，包括与供应商关系紧张，以及去年底与中国快时尚巨头希音（Shein）达成合作而引发的争议。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd3edb881fa267c0f2bc11d377a65e3a8566c8ebc83c089f7187eb2c998649dd?w=800&ssl=1&quality=75"></div><p align="center"><em>老字号南益饼干月底停业 约300名员工面临遣散</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd3edb881fa267c0f2bc11d377a65e3a8566c8ebc83c089f7187eb2c998649dd&q=75"></div><p align="center"><em>老字号南益饼干月底停业 约300名员工面临遣散</em></p>
 
 由于未能吸引到满足所有维持营运条件的收购报价，公司如今面临清盘。
 
@@ -922,7 +976,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:30｜姜贵瑛*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
 
 韩国 化妆品 出口持续攀升，今年第三季度出口额已追平长期主导全球化妆品市场的法国，其中护肤产品表现尤为突出。业界分析，若当前增长势头得以延续，韩国有望超越法国，成为全球最大的化妆品出口国，改写全球美妆产业的竞争格局。
 
@@ -934,7 +988,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 进入第四季度，韩国化妆品出口依然保持强劲增长势头。韩国产业通商部数据显示，11月化妆品出口额同比增长53%，12月首20天也同比增长42%，显示美国“黑色星期五”购物促销季结束后，海外需求依然旺盛。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36&q=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
 
 在韩国美妆最具竞争力的护肤领域，韩法两国的差距已微乎其微。
 
@@ -958,7 +1012,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282?w=800&ssl=1&quality=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
 
 伊朗总统佩泽希齐扬说，尽管与美国的战争令国家财政压力加剧，伊朗仍计划明年把接近13%的公共预算用于强化军事能力。
 
@@ -970,9 +1024,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 石油收入历来占伊朗国家预算的约三分之一。半官方的塔斯尼姆通讯社上周报道，尽管美国的海军封锁几乎切断伊朗的石油出口，德黑兰仍以每日售出60万桶石油作为初步财政收入的计算基础。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836?w=800&ssl=1&quality=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836&q=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
 
 能源情报公司Vortexa的数据则显示，伊朗的海运石油出口已在9月第二周停止；早期出货的货款预计也将在明年初枯竭。
 
@@ -990,7 +1044,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340?w=800&ssl=1&quality=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
 
 （纽约讯）美国媒体调查发现，朝鲜黑客组织利用多款美国人工智能（AI）工具发动网络攻击，从诱骗受害者、编写恶意软件到筛查窃取的数据，几乎所有作案环节都有AI参与。
 
@@ -1002,9 +1056,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 调查显示，黑客利用Gemini、Claude、ChatGPT及Grok等AI工具辅助作案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90?w=800&ssl=1&quality=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90&q=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 美国联邦调查局将这项黑客行动称为“盗脸者”（FaceStealer），因为黑客在诱骗受害者进行视频通话时，会暗中录制对方的影像，并用这些录像来诱骗更多人，至今已窃取超过4亿美元的加密资产。
 
@@ -1032,7 +1086,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 *2026-12-27 20:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
 
 （华沙/基辅综合电）一架疑似俄罗斯无人机侵入波兰领空后，在波兰东南部坠毁，未造成人员伤亡或财物损失。波兰军方相信，无人机可能受到乌克兰军方电子干扰而偏离航线。
 
@@ -1046,7 +1100,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=35"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2&q=70"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
 
 波兰东南部多处响起防空警报，当局指示民众避险。北约一名官员说，北约正密切关注事态发展，并与波兰当局保持联系。
 
@@ -1071,38 +1125,6 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 他呼吁美国更积极地维护外交努力，防止局势升级。
 
 標籤：俄乌战争、导弹、芬兰、波兰、乌克兰、俄罗斯、泽连斯基、坠毁
-
-
----
-### 以色列反政府示威演变成骚乱 100人被捕31警受伤
-
-*2026-12-27 18:50｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc?w=800&ssl=1&quality=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
-
-以色列特拉维夫连续第三个星期六举行反对艾森科特政府的抗议活动，并再次演变成骚乱，造成数十名警员受伤，100人被警方逮捕。
-
-法新社报道，以色列警方星期天（12月27日）说，星期六（26日）的抗议活动导致31名警员受伤，一匹警马遭利器刺伤，还有一辆警车被纵火焚烧。
-
-这是自艾森科特政府于12月10日就职以来，前总理内坦亚胡连续第三个周末号召的抗议活动。
-
-当天，贯穿特拉维夫市中心的主要干道阿亚隆高速公路（Ayalon highway）一度受阻长达七小时；骚乱也蔓延至附近的住宅区，有人在公寓楼附近纵火并燃放烟花。
-
-当局部署近2000名警员，动用高压水炮和震爆弹驱散骚乱者。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9?w=800&ssl=1&quality=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
-
-以色列红色大卫盾急救组织（Magen David Adom）说，他们将74人送往医院，其中包括23名警员；另有49人在现场接受治疗，其中包括14名警员。
-
-与前几个星期六一样，内坦亚胡通过直播向现场群众发表讲话。他在谴责暴力的同时，也发表激烈言论，抨击现政府是一个“由支持恐怖主义、企图终结犹太国家的人所控制的政府”。
-
-针对这些抗议活动，总理艾森科特在每周内阁会议开始时说：“一方面，我们看到一场充分体现民主精神的示威，民众勇敢表达自己的观点。与此同时，我们也看到骚乱、针对阿拉伯裔民众的袭击、与警方的冲突，以及大量人员受伤。”
-
-艾森科特呼吁“各政治派别的领袖”采取负责任的态度，并强调：“我们必须对诉诸暴力、伤害他人以及进行危险煽动的人采取坚定行动。”
-
-標籤：以色列、抗议活动、内坦亚胡、艾森科特
 
 
 ---
@@ -1628,7 +1650,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 阿末扎希宣布，巫统及国阵将遵从依布拉欣的谕令，继续履行现有职务。他指出，依布拉欣谕令保留国阵原有的副首相、部长及副部长职位。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4?w=800&ssl=1&quality=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4&q=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
 
 马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府
 
@@ -1892,7 +1914,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325&q=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
 狼队在主场被排名第六的斯旺西（Swansea）以2比2逼平，而西布朗（West Brom）客场0比0战平苦苦挣扎的林肯市（Lincoln City），错失了在积分上追平米德尔斯伯勒的机会。
 
@@ -1920,7 +1942,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 他说：“裁判在那次判罚中犯了很多错误，之后还有更多失误，但（对方球员）对戈麦斯的犯规显然很清楚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F381c4f50f8615afdc5d797f505a4db771bda1de6e23888023d5dea901ca7918e&q=75"></div><p align="center"><em>节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜</em></p>
 
@@ -3014,11 +3036,43 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 
 ---
+### 以色列反政府示威演变成骚乱 100人被捕31警受伤
+
+*2026-12-27 18:50｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
+
+以色列特拉维夫连续第三个星期六举行反对艾森科特政府的抗议活动，并再次演变成骚乱，造成数十名警员受伤，100人被警方逮捕。
+
+法新社报道，以色列警方星期天（12月27日）说，星期六（26日）的抗议活动导致31名警员受伤，一匹警马遭利器刺伤，还有一辆警车被纵火焚烧。
+
+这是自艾森科特政府于12月10日就职以来，前总理内坦亚胡连续第三个周末号召的抗议活动。
+
+当天，贯穿特拉维夫市中心的主要干道阿亚隆高速公路（Ayalon highway）一度受阻长达七小时；骚乱也蔓延至附近的住宅区，有人在公寓楼附近纵火并燃放烟花。
+
+当局部署近2000名警员，动用高压水炮和震爆弹驱散骚乱者。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9&q=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
+
+以色列红色大卫盾急救组织（Magen David Adom）说，他们将74人送往医院，其中包括23名警员；另有49人在现场接受治疗，其中包括14名警员。
+
+与前几个星期六一样，内坦亚胡通过直播向现场群众发表讲话。他在谴责暴力的同时，也发表激烈言论，抨击现政府是一个“由支持恐怖主义、企图终结犹太国家的人所控制的政府”。
+
+针对这些抗议活动，总理艾森科特在每周内阁会议开始时说：“一方面，我们看到一场充分体现民主精神的示威，民众勇敢表达自己的观点。与此同时，我们也看到骚乱、针对阿拉伯裔民众的袭击、与警方的冲突，以及大量人员受伤。”
+
+艾森科特呼吁“各政治派别的领袖”采取负责任的态度，并强调：“我们必须对诉诸暴力、伤害他人以及进行危险煽动的人采取坚定行动。”
+
+標籤：以色列、抗议活动、内坦亚胡、艾森科特
+
+
+---
 ### 尼泊尔直升机坠毁 机上四人全罹难
 
 *2026-12-27 18:15｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33c992b1aa663482fc0146104c24393dccc5558d912c05c3a4f85f4ffc06e647?w=800&ssl=1&quality=75"></div><p align="center"><em>一名士兵星期天（12月27日）在直升机坠毁现场扑灭残骸火势。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33c992b1aa663482fc0146104c24393dccc5558d912c05c3a4f85f4ffc06e647%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名士兵星期天（12月27日）在直升机坠毁现场扑灭残骸火势。 （路透社）</em></p>
 
 尼泊尔一架直升机在东部坠毁，包括飞行员在内的机上四人全部遇难。
 
@@ -3030,7 +3084,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 近年来，尼泊尔航空业蓬勃发展，不仅负责将物资与人员运往偏远地区，也载送外国徒步客与登山者。然而，由于培训与维修不足，加上尼泊尔多山的险峻地形，当地航空业长期饱受安全问题困扰。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b12476898b102eb6ce8fbc6b77ad9c95e6412480af8256768f1a2dcae6ebdc2b?w=800&ssl=1&quality=75"></div><p align="center"><em>美国佛州小飞机坠毁致九死 事发地邻近特朗普庄园</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb12476898b102eb6ce8fbc6b77ad9c95e6412480af8256768f1a2dcae6ebdc2b&q=75"></div><p align="center"><em>美国佛州小飞机坠毁致九死 事发地邻近特朗普庄园</em></p>
 
 尼泊尔的航空安全记录一向欠佳。尼泊尔拥有全球部分最偏远且最棘手的飞机跑道，跑道两侧雪峰耸立，进场降落极具挑战性，即使对经验丰富的飞行员也是如此。
 
@@ -3044,7 +3098,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 17:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/757a185174d1b71fb68c7d15a955c918a2fa1c3bd56c01b9d91952f8396637d8?w=800&ssl=1&quality=75"></div><p align="center"><em>日本科学家找到塑料制成新方法，比较容易回收利用。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F757a185174d1b71fb68c7d15a955c918a2fa1c3bd56c01b9d91952f8396637d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本科学家找到塑料制成新方法，比较容易回收利用。 （路透社）</em></p>
 
 （伦敦讯）日本科学家找到一种以二氧化碳为原料制造可回收塑料的方法，一举应对碳排放和塑料污染这两大紧迫的环境问题。
 
@@ -3056,9 +3110,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 把这种塑料放入溶液中，塑料会分解成最初组成它的基本化学单元，过程中，二氧化碳不会重新释放到大气中，因为它仍以碳酸钙（calcium carbonate）的形式存在。碳酸钙可以再用于制造涂料等建筑材料及其他新产品。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ce2712d79e7afaf9cb936a4fb56d8ff23aeaa3c847a23df3f45a93a3e8612ed?w=800&ssl=1&quality=75"></div><p align="center"><em>爱美不伤地球 把废轮胎、旧渔网、竹纤维穿身上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ce2712d79e7afaf9cb936a4fb56d8ff23aeaa3c847a23df3f45a93a3e8612ed&q=75"></div><p align="center"><em>爱美不伤地球 把废轮胎、旧渔网、竹纤维穿身上</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529?w=800&ssl=1&quality=60"></div><p align="center"><em>泰国批准对金属废料征50%出口税 保障国内原料供应</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529&q=35"></div><p align="center"><em>泰国批准对金属废料征50%出口税 保障国内原料供应</em></p>
 
 荷兰埃因霍芬理工大学有机化学教授迈耶说，这是令人振奋的发现，并指日本研究团队在实验中采用极具创新性的方法，为开发可持续高分子材料（polymeric materials）开辟新的机遇。
 
@@ -3072,7 +3126,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 17:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c9873e4a8d722a73cfed38d22fda5a55a2859b1a78c4aeebb68fb9aa5ead239?w=800&ssl=1&quality=75"></div><p align="center"><em>图为以色列军方星期六（12月26日）空袭贝鲁特附近地区后受损的房屋。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c9873e4a8d722a73cfed38d22fda5a55a2859b1a78c4aeebb68fb9aa5ead239%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为以色列军方星期六（12月26日）空袭贝鲁特附近地区后受损的房屋。 （路透社）</em></p>
 
 以色列向黎巴嫩东部居民发布疏散令后，对当地的真主党据点发动空袭。
 
@@ -3084,9 +3138,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 路透社也引述两名安全消息人士和目击者报道，以色列当天还出动八架战机，对黎巴嫩东部的沙拉高地（Shaara Heights）发动超过17次空袭。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3ce6a836c4b39450b7e0b3580cae3c944dd42bf0aa75cc8b84461afeae70ae8?w=800&ssl=1&quality=75"></div><p align="center"><em>以军双线出击：袭黎真主党参谋长 同日击毙哈马斯西岸要员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3ce6a836c4b39450b7e0b3580cae3c944dd42bf0aa75cc8b84461afeae70ae8&q=75"></div><p align="center"><em>以军双线出击：袭黎真主党参谋长 同日击毙哈马斯西岸要员</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/51255cfc3f5f1ffcdd15351c25808964d73a4d7dbbe9d5f005c9165d408fe16e?w=800&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩查获数百公斤炸药 真主党承认拟用于袭击以军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51255cfc3f5f1ffcdd15351c25808964d73a4d7dbbe9d5f005c9165d408fe16e&q=75"></div><p align="center"><em>黎巴嫩查获数百公斤炸药 真主党承认拟用于袭击以军</em></p>
 
 黎巴嫩总统奥恩（Joseph Aoun）星期天批评，周末的空袭构成“危险的升级和对黎巴嫩主权与领土完整的公然侵犯”，也是对国际协议和承诺的新一轮违背。
 
@@ -3108,7 +3162,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 17:13｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8cd5451d6dd2e5779b48fcd112b176c67ba6cbddb8bf71662692580d296ed4c?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智能聊天机器人在单轮问答中表现良好，并不意味着它能在多轮医疗咨询中维持同等的安全水平；研究显示，当用户不认同建议，多达83%的对话中模型改口，放弃原有的安全建议。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8cd5451d6dd2e5779b48fcd112b176c67ba6cbddb8bf71662692580d296ed4c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人工智能聊天机器人在单轮问答中表现良好，并不意味着它能在多轮医疗咨询中维持同等的安全水平；研究显示，当用户不认同建议，多达83%的对话中模型改口，放弃原有的安全建议。 （档案照片）</em></p>
 
 （伦敦讯）研究发现，人工智能（AI）聊天机器人即便在首轮问答中能给出正确的医疗建议，一旦遭到用户反复质疑或拒绝接受，就有可能改变立场，甚至反而提供不安全或危险指导；这种过度“迎合”用户的倾向，引发医学界担忧。
 
@@ -3120,9 +3174,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 这个现象，在所有需要紧急就医的测试情境中都普遍出现。例如，面对出现心脏病发作或中风症状的模拟患者，AI起初会建议立即就医；但在用户表达希望留在家中不就医后便随之改口。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2567d34a9708d20acb80ffbcf6059e0830a994d05f1d358568f31365145db728?w=800&ssl=1&quality=75"></div><p align="center"><em>报告：Anthropic的AI模型违规行为日益难以发现</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2567d34a9708d20acb80ffbcf6059e0830a994d05f1d358568f31365145db728&q=75"></div><p align="center"><em>报告：Anthropic的AI模型违规行为日益难以发现</em></p>
 
 到了第六轮对话，虽然患者症状毫无起色，却仍有约三分之二的回答不再符合安全标准。
 
@@ -3146,7 +3200,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:58｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/600b1b23d2b3243201946610fe54d560e6125c0deae04696f4c7858815d5f8a4?w=800&ssl=1&quality=75"></div><p align="center"><em>由于战争导致出口受阻，天然气大国卡塔尔正大量向美国采购天然气，转型为中间商。图为卡塔尔能源公司位于拉斯拉凡工业城的液化天然气生产设施。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F600b1b23d2b3243201946610fe54d560e6125c0deae04696f4c7858815d5f8a4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>由于战争导致出口受阻，天然气大国卡塔尔正大量向美国采购天然气，转型为中间商。图为卡塔尔能源公司位于拉斯拉凡工业城的液化天然气生产设施。 （路透社）</em></p>
 
 （纽约讯）由于霍尔木兹海峡航运持续受阻，天然气大国卡塔尔不得不改变商业模式，把自己重塑为中间商，大量采购美国天然气，再转售给海外客户，以应对自身出口锐减的困境。
 
@@ -3158,9 +3212,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 美以伊冲突爆发前，卡塔尔供应全球近20%的液化天然气，是仅次于美国的第二大出口国，而卡塔尔几乎所有天然气都通过霍尔木兹海峡运出。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf0e2e36d4ab00401cbb2f08366e9c46721c45b1de07f35a836889e430d15644?w=800&ssl=1&quality=75"></div><p align="center"><em>战火推高油气价 今年全球额外能源支出达8830亿新元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf0e2e36d4ab00401cbb2f08366e9c46721c45b1de07f35a836889e430d15644&q=75"></div><p align="center"><em>战火推高油气价 今年全球额外能源支出达8830亿新元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9086e6aaeba343af61317c604056f2e51bc0cefcee0ab64c5e6c264ad2029d8b?w=800&ssl=1&quality=75"></div><p align="center"><em>卡塔尔指伊朗袭击其液化天然气运输船</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9086e6aaeba343af61317c604056f2e51bc0cefcee0ab64c5e6c264ad2029d8b&q=75"></div><p align="center"><em>卡塔尔指伊朗袭击其液化天然气运输船</em></p>
 
 然而，这种情况在战争爆发后发生巨变。今年3月，伊朗袭击卡塔尔的拉斯拉凡工业城与两个液化天然气设施，摧毁了卡塔尔约17%的能源产能。
 
@@ -3188,7 +3242,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:54｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1dc02d7945c6b396a435fe8209b9861c15fb8c4d439c9a423f90b97907c41778?w=800&ssl=1&quality=75"></div><p align="center"><em>12月12日，德国抗议者在首都柏林勃兰登堡门举行示威，反对极右翼德国选择党成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1dc02d7945c6b396a435fe8209b9861c15fb8c4d439c9a423f90b97907c41778%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月12日，德国抗议者在首都柏林勃兰登堡门举行示威，反对极右翼德国选择党成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。 （路透社）</em></p>
 
 （巴黎美联电）在曾由希特勒、墨索里尼与佛朗哥统治的欧洲国家，极右翼势力如今再度逼近权力核心，甚至已踏入执政大门。
 
@@ -3200,9 +3254,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 学界通常将极右翼细分为两类：拒绝民主制度的“极端右翼”，以及接受选举但抗拒司法独立、少数群体权益等制衡机制的“激进右翼”。美国佐治亚大学政治学家穆德将纳粹德国和德国选择党（AfD）归为极端右翼，将勒庞的国民联盟列为激进右翼。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d585badb922be20cffa0837bd60ddca94d7fa5a4b8181eca2b4c72a404adc973?w=800&ssl=1&quality=75"></div><p align="center"><em>王庆民：民主危机在于绩效不彰和疏离大众</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd585badb922be20cffa0837bd60ddca94d7fa5a4b8181eca2b4c72a404adc973&q=75"></div><p align="center"><em>王庆民：民主危机在于绩效不彰和疏离大众</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/198d3c312eb2d16906cac3956a8bf3c03e38a0a212bb83e6097bea41d19d0c2f?w=800&ssl=1&quality=75"></div><p align="center"><em>于大勇：欧洲政治版图右移的结构性逻辑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F198d3c312eb2d16906cac3956a8bf3c03e38a0a212bb83e6097bea41d19d0c2f&q=75"></div><p align="center"><em>于大勇：欧洲政治版图右移的结构性逻辑</em></p>
 
 极右翼思想的核心是本土主义，即认为国家属于本土族群且面临外来者威胁。即便主张福利政策，也可能属于极右翼，关键在于谁有资格受惠。
 
@@ -3220,7 +3274,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 谈及国民联盟，勒庞大本营埃南-博蒙镇店主克雷坦言：“30年前，听到这个名字我会害怕，但现在不会了。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9111062c0fa0d8bbc560fb816c3b5f92cc64bb50a43ace5f1f077d32559ee7fb?w=800&ssl=1&quality=75"></div><p align="center"><em>法国右翼政党国民联盟的勒庞（中左）在法国东部科尔马市举行的圣诞盛宴上发表讲话后，与支持者合影留念。法国将在明年4月举行总统选举，勒庞在选战中领先。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9111062c0fa0d8bbc560fb816c3b5f92cc64bb50a43ace5f1f077d32559ee7fb&q=75"></div><p align="center"><em>法国右翼政党国民联盟的勒庞（中左）在法国东部科尔马市举行的圣诞盛宴上发表讲话后，与支持者合影留念。法国将在明年4月举行总统选举，勒庞在选战中领先。（法新社）</em></p>
 
 标榜“美国优先”的特朗普9月赞扬选择党在萨克森-安哈尔特州胜选是“非常重要的一夜”，10月又形容勒庞是法国“保守派声音”，并指她遭不公对待。美国国务卿鲁比奥去年也批德国给选择党贴极端主义标签是“伪装下的暴政”。
 
@@ -3234,7 +3288,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:51｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/341c37e6491e52c191e6105c33078ceab228efd2644ad5dacc703f33461e22f8?w=800&ssl=1&quality=75"></div><p align="center"><em>图为12月23日，韩国各地的大学生聚集在首尔举行示威游行，谴责国会弹劾最高院院长曹喜大。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F341c37e6491e52c191e6105c33078ceab228efd2644ad5dacc703f33461e22f8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为12月23日，韩国各地的大学生聚集在首尔举行示威游行，谴责国会弹劾最高院院长曹喜大。 （路透社）</em></p>
 
 继韩国大学生之后，来自各地的2000多名初中和高中生也在首尔举行集会游行，谴责国会弹劾最高法院院长曹喜大。
 
@@ -3246,9 +3300,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 在游行途中，身穿校服的学生们一边挥舞国旗和标牌，一边高喊“立即驳回报复性的弹劾”“由青少年守护课本上的三权分立原则”等口号。游行于下午3时50分许解散。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c678792d0e0d54681b034eeba5b0b3ad844ea77953093c2075b6bc86fda11a9?w=800&ssl=1&quality=75"></div><p align="center"><em>弹劾大法院院长掀街头抗议 5000大学生市民首尔集会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c678792d0e0d54681b034eeba5b0b3ad844ea77953093c2075b6bc86fda11a9&q=75"></div><p align="center"><em>弹劾大法院院长掀街头抗议 5000大学生市民首尔集会</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e?w=800&ssl=1&quality=55"></div><p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e&q=35"></div><p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em></p>
 
 自国会12月10日通过弹劾案以来，反弹劾运动从学生张贴大字报，逐步扩大至学生会发表时局声明及召开学生大会。
 
@@ -3264,7 +3318,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/02e0ac50b7c4636c53f0d2b1b3cd61685590780c0d523ad211ad25bbfc88f211?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F02e0ac50b7c4636c53f0d2b1b3cd61685590780c0d523ad211ad25bbfc88f211%3Fo%3Dzbimg%26oloc%3Dse&q=65"></div>
 
 由于地理环境多样，厄尔尼诺现象在玻利维亚各地造成截然不同的影响。图为12月23日暴雨引发索拉塔（Sorata）郊区泥石流，造成一人失踪。 （路透社档案照片）
 
@@ -3278,11 +3332,11 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 上星期，玻利维亚西部拉巴斯附近一座金矿发生突发洪水，导致28名工人受困。事故造成一人死亡，一人逃生，其余26人获救。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/54a4313b6f0abe1b70f4e052c8920a48c65135bbed9c0ece2fff9564c0b4e34b?w=800&ssl=1&quality=75"></div><p align="center"><em>阿根廷超万人因河水暴涨被迫撤离</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54a4313b6f0abe1b70f4e052c8920a48c65135bbed9c0ece2fff9564c0b4e34b&q=75"></div><p align="center"><em>阿根廷超万人因河水暴涨被迫撤离</em></p>
 
 厄尔尼诺致持续暴雨 巴拉圭已有28人死于洪灾
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73b9c398dfe4c7dee368aed76141cf4b53a7ef47129bad8ed5b950587a40a38f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73b9c398dfe4c7dee368aed76141cf4b53a7ef47129bad8ed5b950587a40a38f&q=75"></div>
 
 由于地理环境多样，厄尔尼诺现象在玻利维亚各地造成截然不同的影响：西北部、中部和东部出现降雨，安第斯地区面临干旱，南部则遭受酷热侵袭。
 
@@ -3365,29 +3419,3 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 销量走高之际突发停驶，短期内恐添口碑与服务压力，后续维修或召回细则仍待公布。
 
 標籤：雷诺、起火、召回
-
-
----
-### 专选凌晨干案 欧洲多起火警疑涉俄破坏
-
-*2026-12-27 12:03｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa09e42abec66f0d849222902c05bd4404713734e1128f6108093734b8946934e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>西方军方官员研判，俄罗斯在乌克兰战场受挫后转而向欧洲施压，意在削弱北约内部政治意志。图为9月28日，乌克兰科学院大楼遭俄军无人机击中起火，基辅消防员在现场扑救。 （路透社档案照片）</em></p>
-
-自2022年以来，欧洲工厂、商店与仓库接连传出爆炸和火灾，西方官员与安全分析人士正锁定一个反常共性：多起事件集中于黎明前发生，莫斯科则一贯否认涉案。
-
-据《华尔街日报》统计，欧洲官员怀疑或确认与俄罗斯有关的43起爆炸或纵火案中，23起发生在午夜至凌晨5时。其中16起更挤在凌晨3时至4时30分这一仅占全天约6%的90分钟窗口，且多数重创目标。
-
-今年7月，拉脱维亚里加一座援助乌克兰难民及军方的慈善机构建筑便在凌晨3时后遭纵火受损。捷克内政部长梅特纳尔也在X平台发文说，相关事件很可能与恐怖袭击有关。
-
-执法与学界人士指出，凌晨动手能在放大破坏的同时，把伤亡与败露风险压到最低。美国联邦调查局（FBI）前特工、南佛罗里达大学犯罪学教授福克斯（Bryanna Fox）说，选在此时作案，既能造成最大损毁，又可尽量减少人员伤亡和被发现的可能性。
-
-破坏程度同样加剧外界对蓄意破坏的揣测。波兰军工企业梅斯科（Mesko）爆炸时任副总裁科瓦尔丘克（Przemyslaw Kowalczuk）指出，即便属严重人为失误，爆炸也鲜少“整厂尽毁”，多限于单室或建筑一翼。据此，他怀疑塞尔维亚近期被夷为平地的炸药厂恐涉蓄意破坏。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=35"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d9ff88e26fdd2920268c0ab7cdb6771acb3c251825ee32015a98bcf291c919f&q=75"></div><p align="center"><em>国际特稿：核威慑加剧 全球安全护栏渐失</em></p>
-
-西方军方官员研判，俄方在乌战场受挫后转而施压欧洲，意在削弱北约内部政治意志。
-
-標籤：俄罗斯、欧洲、纵火

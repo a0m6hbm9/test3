@@ -566,7 +566,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 03:58｜Amirah Shawel*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-5-3.png?w=1200&ssl=1&quality=75"></div>
 
 KUCHING, 27 Dis: Prestasi dan keberkesanan Kabinet baharu Kerajaan Sarawak akan dikaji dan dinilai semula pada suku pertama 2027.
 

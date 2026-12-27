@@ -1,50 +1,8 @@
-### 马来西亚国阵同意续留安华政府
-
-*2026-12-27 10:20｜更新：2026-12-27 10:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601200.jpg%3Fver%3D02629306&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社吉隆坡27日电） 马来西亚具影响力政治联盟「国民阵线」领导人暨联盟主要政党巫统主席阿末扎希今天表示，他与国家元首苏丹伊布拉欣会面后，同意继续留在首相安华的团结政府。
-
-「国民阵线」（Barisan Nasional，BN）1周前撤回对安华（Anwar Ibrahim）政府的支持，拒绝担任任何内阁职务。但其后伊布拉欣（Ibrahim）为确保国内政局稳定，谕令所有正副部长留任，包括来自国阵的内阁成员。
-
-兼任马来西亚副首相的阿末扎希（Ahmad Zahid Hamidi）今天在Instagram发文表示：「陛下谕令我与所有国阵同僚继续履行职责，我谨以谦卑之心向陛下致上最深谢意。」他还说，这么做是「将国家稳定、联邦政府的延续及人民福祉置于优先」。
-
-安华领导的「希望联盟」（Pakatan Harapan）在2022年大选未能取得足够组阁席次，导致安华在国家元首期待下与昔日政敌巫统（UMNO）及国阵结盟。但在最近几场州选举双方出现分裂迹象，国阵和巫统皆推派自家候选人。
-
-由于马来西亚距离最晚须在2028年2月举行大选仅剩约1年时间，国阵上周撤回对安华政府的支持，令他面临执政联盟摇摇欲坠困境。
-
-尽管安华表示，他的政府持续在国会「掌握稳固多数」；但巫统要求安华解散国会提前大选，以取得新的民意授权。
-
-阿末扎希在晋见伊布拉欣后还透露，大选可能最晚在明年6月举行。
-
-
----
-### 尼泊尔东部直升机坠毁　警方寻获4具遗体
-
-*2026-12-27 09:50｜更新：2026-12-27 10:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601124.jpg%3Fver%3D9858f759&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社加德满都27日电） 尼泊尔警方表示，1架直升机今天在尼泊尔东部坠毁，机上包含飞行员在内的4人全数罹难。
-
-尼泊尔飞安纪录欠佳，过去数十年陆续发生多起小型飞机与直升机坠毁事故，造成人员丧命。
-
-尼泊尔多拉卡区（Dolakha）官员阿雅尔（Ramesh Aryal）表示，西姆里克航空（Simrik Air）1架直升机原订飞往区内1座水力发电厂，却在比古村（Bigu）坠毁。多拉卡区接壤中国西藏自治区。
-
-多拉卡区警方发言人卡德卡（Santosh Kumar Khadka）在案发现场告诉法新社：「我们已在塔马科西河（Tamakoshi River）河岸寻获全部4具罹难者遗体。」
-
-西姆里克航空总经理约希（Muralidhar Joshi）表示，这架直升机载有3名水力发电工程师和部分建材。
-
-加德满都机场救援协调中心（Rescue Coordination Centre）官员坎乃尔（Pramila Khanal）表示，事故详情及坠机原因尚不清楚。
-
-
----
 ### 塞尔维亚总统大选登场　学生运动寻求巩固胜果
 
 *2026-12-27 06:50｜更新：2026-12-27 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600598.jpg%3Fver%3D28bb418f&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600598.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒27日电） 塞尔维亚民众今天在军工厂致命爆炸的阴影下前往投票，将选出新任总统。由学生主导的运动力图巩固10月击败长期执政民族主义政党的历史性选举胜果。
 
@@ -64,7 +22,7 @@
 
 *2026-12-27 05:35｜更新：2026-12-27 06:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600494.jpg%3Fver%3Da5193402&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600494.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雅恩德27日电） 喀麦隆国营媒体报导，大批群众26日进入首都雅恩德（Yaounde）1座体育场，准备观看法国饶舌歌手提亚柯拉（Tiakola）的演出时，发生推挤踩踏事件，造成至少9名女性丧生。
 
@@ -88,7 +46,7 @@
 
 *2026-12-27 04:35｜更新：2026-12-27 05:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600435.jpg%3Fver%3Dfcff0984&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600435.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社圣多明哥26日电） 多明尼加共和国工业部今天表示，该国已在美国协助下扣押1艘运载燃料、原定驶往古巴的船只。近期华府正对古巴加强施压。
 
@@ -116,7 +74,7 @@
 
 *2026-12-27 04:35｜更新：2026-12-27 05:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600449.jpg%3Fver%3D9a2facff&q=55"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600449.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特27日电） 黎巴嫩贝鲁特机场当局今天宣布，上午将暂停航班起降，原因是真主党（Hezbollah）支持者封锁通往机场的道路，使持续数周的反政府抗议进一步升级。
 
@@ -847,3 +805,89 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 史塔布表示，没有理由认为这是一起蓄意针对芬兰的行动。他还说，目前「芬兰并未面临直接军事威胁」，这起事件「极为严重且罕见」。
 
 北大西洋公约组织（NATO）秘书长吕特（Mark Rutte）今天在X平台发文谈及此事时写道，北约与芬兰同在，这是俄罗斯对乌克兰发动战争所引发的又一起危险事件。
+
+
+---
+### 俄乌48小时耶诞停火进入尾声　双方互控违规
+
+*2026-12-25 12:05｜更新：2026-12-25 12:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596479.jpg%3Fver%3D52375235&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅25日电） 俄罗斯与乌克兰为期48小时的耶诞停火预定今天稍晚结束，在停火进入倒数最后几个小时之际，俄乌均通报对方违反停火的情事。
+
+法新社报导，乌克兰表示，大规模攻击虽已减少，但俄军在前线顿内茨克州（Donetsk）发动攻击，造成2人死亡；俄罗斯则指控乌克兰违反停火协议逾3000次。
+
+俄乌规划在假期期间进行3次为期两日的停火，耶诞停火是第1次，第2及第3次停火预定分别于跨年夜及明年1月的东正教耶诞节实施，这些停火是由美国居中斡旋促成。 俄罗斯拒绝乌克兰及欧洲方面延长停火的呼吁。克里姆林宫今天指出，总统普丁（Vladimir Putin）尚未收到任何要求延长停火的「具体提案」。
+
+
+---
+### 英国王后卡蜜拉得流感　将缺席王室耶诞节礼拜
+
+*2026-12-25 11:20｜更新：2026-12-25 11:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596330.jpg%3Fver%3D5e07bc33&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦25日电） 英国白金汉宫发布声明表示，王后卡蜜拉（Queen Camilla）罹患季节性流感，目前正康复中，将缺席今天举行的王室传统耶诞节礼拜活动。
+
+法新社报导，英国王室年度耶诞节聚会将于英格兰东部、英王查尔斯三世（King Charles III）的山均汉姆堡（Sandringham Estate）举行。
+
+白金汉宫（Buckingham Palace）指出：「王后（卡蜜拉）对于无法出席这项传统教会礼拜活动，感到非常失望。」
+
+查尔斯三世的胞弟、前王子安德鲁（Andrew）也是缺席礼拜仪式的王室成员之一。他因与被定罪的性犯罪者艾普斯坦（Jeffrey Epstein）有关联，去年遭褫夺王室头衔。
+
+查尔斯三世的小儿子哈利王子（Prince Harry）也将缺席这场礼拜，预计改与妻子梅根马克尔（Meghan Markle）的母亲在美国共度耶诞假期。
+
+哈利、梅根和两名子女今夏搬回英国，距离他们与王室爆发激烈决裂已过6年。他们虽已与查尔斯三世会面，但哈利与兄长威廉王子（Prince William）关系仍疏远。
+
+
+---
+### 巴黎郊区男子从公寓3楼丢下双胞胎女婴　当地民众震怒
+
+*2026-12-25 10:05｜更新：2026-12-25 10:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596123.jpg%3Fver%3Da917134c&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社法国庞坦24日电） 法国巴黎郊区居民昨天目睹一名48岁男子，将一对3个月大双胞胎女婴从3楼窗户丢下，造成1人丧命、1人伤势危急。法国当局今天设立心理辅导小组，协助当地民众。
+
+法新社报导，这起事件发生在昨天，地点是巴黎郊区庞坦（Pantin）。事发后，目击者殴打该名男子，他因伤势严重被送往医院。这名男子并非两名女婴的父亲。
+
+20岁学生萨拉巴南（Jerome Sarabanan）说，他走出自己住的建筑物时，看见「该名男子倒在地上，浑身是血」，消防人员则在一旁照料两名女婴。
+
+检察官德博谢尔（Alexandre de Bosschere）指出，该名男子后来从医院移送警方拘留，警方目前以故意杀害未成年人罪嫌调查此案。
+
+约有100名居民今天聚集在事发大楼附近，对这起事件表达震惊与愤怒。
+
+德博谢尔表示，事发大楼附近的一处区政中心已设有心理紧急应变小组，协助「目睹这起悲剧的民众」。
+
+
+---
+### 叙利亚首都汽车炸弹攻击　酿3死7伤
+
+*2026-12-25 09:35｜更新：2026-12-25 10:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596091.jpg%3Fver%3D663d2a01&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社大马士革25日电） 叙利亚当局表示，首都大马士革一处高级地段昨天发生爆炸，造成3人丧命。一名安全部门消息人士指出，这是一起汽车炸弹攻击。
+
+叙利亚国营电视台报导，大马士革梅泽赫区（Mazzeh）一辆计程车发生爆炸。该区设有多国大使馆及联合国办公室，爆炸地点邻近一处安全检查站。 官媒叙利亚新闻社（SANA）引述卫生部指出，这起爆炸造成3人死亡、7人受伤。
+
+上述两家媒体均未说明爆炸原因，但前述不具名安全部门消息人士告诉法新社，该辆计程车后车厢内放置的爆裂装置发生爆炸。
+
+
+---
+### 澳洲雪梨耶诞节异常寒冷　创2012年以来同日最低温
+
+*2026-12-25 09:05｜更新：2026-12-25 09:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92596002.jpg%3Fver%3De675d502&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社雪梨25日电） 澳洲最大城雪梨居民今天迎来多年来最寒冷的耶诞节，当地发布强风及豪雨警报。
+
+法新社报导，由于耶诞节时逢南半球盛夏，雪梨居民通常会在海滩或自家庭院烤肉并享用海鲜，欢庆耶诞佳节。
+
+但今年耶诞夜降下大雨，雪梨居民今天醒来时，迎接他们的却是寒冷天气。澳洲气象局表示，当地气温摄氏17度，体感温度仅摄氏13度。
+
+澳洲气象局指出，这是2012年以来耶诞节当日最低气温，原因是「沿海低气压系统」（coastal low pressure system）影响。
+
+强风吹袭后，雪梨部分地区数以千计住户停电，电力供应商澳电网Ausgrid通报，雪梨各地均传出停电情况。

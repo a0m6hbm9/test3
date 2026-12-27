@@ -770,6 +770,60 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
+### 以色列新政府首次对黎巴嫩真主党要员发动袭击
+
+*2026-12-27 23:44｜廖慧婷*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/429f18766cc61a6729f2e8396fa2d3dcab179735523814fc90fde5e07ba967a7?w=1200&ssl=1&quality=75"></div><p align="center"><em>以军星期六（12月26日）在黎巴嫩首都贝鲁特以南发动空袭，击毙真主党军事参谋长阿布·伊萨。救援人员在贝鲁特以南的黎巴嫩山地区展开救援工作。 （路透社）</em></p>
+
+（耶路撒冷/加沙城/特拉维夫综合电）以色列军方在黎巴嫩击毙真主党军事参谋长；这是以方自新总理艾森科特政府上台以来，首次对真主党高层发动袭击，也是以黎自今年6月停火以来，最靠近贝鲁特的一次打击。
+
+以军也同时对加沙持续加大空袭力度，巴勒斯坦武装组织哈马斯一名高级成员证实遭击毙。
+
+以军星期六（12月26日）向黎巴嫩首都贝鲁特以南发动空袭行动，真主党随后证实，军事参谋长阿布·伊萨在行动中死亡。阿布·伊萨去年获任命为军事指挥官，负责策划军事行动及重建军事能力。
+
+以军称，这次行动旨在消除对以色列平民及军人的迫切威胁。以方已事先通报美国，并对真主党、伊朗、也门等其他地区盟友民兵组织可能采取的报复行动提高戒备。
+
+星期天（12月27日），在阿布·伊萨的葬礼上，真主党执行委员会主席达穆什警告：“这名伟大指挥官遇刺……使黎巴嫩及周边地区进入一个美国以色列攻击升级的新阶段，这不仅将给黎巴嫩带来危险后果和深远的后续影响，整个区域也将难以幸免。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe96e752d4987001735c6d3c94d7a2f1e04a381e804ffad695592dbf665be7842&q=75"></div><p align="center"><em>真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+
+以军当天继续空袭真主党在黎巴嫩东部的据点贝卡地区，包括两处真主党的军事设施，并自9月以来首次针对黎巴嫩居民发出疏散警告。
+
+以色列新任国防部长利伯曼在空袭后表明，以军将在各条战线采取行动，防止敌方恢复及重建军事力量。
+
+黎巴嫩总统奥恩谴责以军袭击行动是“危险的局势升级，公然侵犯黎巴嫩主权及领土完整”，并再度违反国际协议及承诺。他强调，黎巴嫩将继续通过外交及国际渠道捍卫国家主权与权益。
+
+真主党支持者星期六在贝鲁特机场附近举行抗议活动，并封锁通往机场的道路，导致原定星期天起降的30多趟航班取消。示威者星期天暂停抗议活动以参加阿布·伊萨的葬礼，但警告可能采取进一步行动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffaff227ae7551961c593ef657bfbba046e3e33892175401172fefcc1969d013b&q=75"></div><p align="center"><em>12月26日，加沙杰巴利耶据报遭以军无人机袭击。自2025年10月加沙停火生效以来，以军仍持续对当地发动袭击。（法新社）</em></p>
+
+以军星期六也在加沙城击毙哈马斯军事部门约旦河西岸总部负责人奥韦维，哈马斯已证实他的死讯。
+
+以军说，奥韦维曾在2011年以哈交换囚犯的协议下获释，2024年5月出任约旦河西岸总部负责人，负责维系哈马斯在加沙的军事领导层与约旦河西岸武装行动之间的联系。
+
+根据加沙卫生部数据统计，自 以色列新政府12月10日上台 以来，以军在加沙的袭击持续不断，已有至少78名巴勒斯坦人死亡。
+
+美国总统 特朗普本周会晤艾森科特 时表明，若哈马斯拒绝缴械，他将支持以色列采取军事行动。
+
+另一方面，前总理内坦亚胡号召的 反政府示威进入第三周 ，数以千计的以色列民众星期六走上街头，警民冲突再度爆发。
+
+以色列警方星期天发声明说，特拉维夫有31名警员受伤，100名示威者被捕。以色列急救组织“红色大卫盾”则说，示威冲突造成74人受伤送院。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8d8595d73b07b2bf42e945ab79ad6222c8be418cfd2306e607a1b130cf8934aa?w=1200&ssl=1&quality=75"></div><p align="center"><em>数以千计的民众星期六（12月26日）响应前总理内坦亚胡的号召，再次上街抗议新政府，一名闹事的示威者被警方强行拖走。（法新社）</em></p>
+
+示威人潮导致贯穿拉特维夫市中心的一条高速公路封路七小时，也有警车遭人放火。警方出动近2000名警员，动用水炮和闪光弹驱散骚乱者。
+
+艾森科特星期天在内阁会议上说，和平示威体现民主精神，但同时出现骚乱、阿拉伯裔受攻击、警民冲突、大量伤亡。他强调必须严厉打击暴力及危险的煽动行为，并吁各派政治领袖负责任行事。
+
+内坦亚胡则誓言，抗议活动将持续至新政府垮台，但也呼吁支持者以和平方式示威，不要袭击警员或高喊“阿拉伯人去死”等口号。
+
+標籤：以黎冲突、以哈冲突、中东局势、加沙、示威
+
+
+---
 ### 法国战时总统戴高乐故居被列为历史古迹
 
 *2026-12-27 23:05｜联合早报*
@@ -866,7 +920,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 21:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/316c1c5b8240f8f85091e6c97bdadde9bae1f3f704c845c4e0083f0c814b34d7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F316c1c5b8240f8f85091e6c97bdadde9bae1f3f704c845c4e0083f0c814b34d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 伊朗原子能组织主席伊斯拉米星期天（12月27日）在德黑兰一场核领域活动上发言。 （路透社）
 
@@ -888,7 +942,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 21:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab72a36070cf7b837091ee298a7b0b63c8c1ffcad77f28b667607482188c6e20?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日，行人走过巴黎市中心的BHV大楼。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab72a36070cf7b837091ee298a7b0b63c8c1ffcad77f28b667607482188c6e20%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，行人走过巴黎市中心的BHV大楼。 （法新社）</em></p>
 
 法国巴黎市中心地标性的BHV百货公司星期天（12月27日）正式永久关门停业，结束长达170年的营业历史。
 
@@ -900,7 +954,7 @@ BHV于1856年开业，法文原意为“市政厅集市”（Bazar de l’Hôtel
 
 坐落在塞纳河畔、毗邻庞大的巴黎市政厅的BHV，近年来陷入困境，包括与供应商关系紧张，以及去年底与中国快时尚巨头希音（Shein）达成合作而引发的争议。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd3edb881fa267c0f2bc11d377a65e3a8566c8ebc83c089f7187eb2c998649dd?w=1200&ssl=1&quality=75"></div><p align="center"><em>老字号南益饼干月底停业 约300名员工面临遣散</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd3edb881fa267c0f2bc11d377a65e3a8566c8ebc83c089f7187eb2c998649dd&q=75"></div><p align="center"><em>老字号南益饼干月底停业 约300名员工面临遣散</em></p>
 
 由于未能吸引到满足所有维持营运条件的收购报价，公司如今面临清盘。
 
@@ -922,7 +976,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:30｜姜贵瑛*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
 
 韩国 化妆品 出口持续攀升，今年第三季度出口额已追平长期主导全球化妆品市场的法国，其中护肤产品表现尤为突出。业界分析，若当前增长势头得以延续，韩国有望超越法国，成为全球最大的化妆品出口国，改写全球美妆产业的竞争格局。
 
@@ -934,7 +988,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 进入第四季度，韩国化妆品出口依然保持强劲增长势头。韩国产业通商部数据显示，11月化妆品出口额同比增长53%，12月首20天也同比增长42%，显示美国“黑色星期五”购物促销季结束后，海外需求依然旺盛。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36&q=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
 
 在韩国美妆最具竞争力的护肤领域，韩法两国的差距已微乎其微。
 
@@ -958,7 +1012,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
 
 伊朗总统佩泽希齐扬说，尽管与美国的战争令国家财政压力加剧，伊朗仍计划明年把接近13%的公共预算用于强化军事能力。
 
@@ -970,9 +1024,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 石油收入历来占伊朗国家预算的约三分之一。半官方的塔斯尼姆通讯社上周报道，尽管美国的海军封锁几乎切断伊朗的石油出口，德黑兰仍以每日售出60万桶石油作为初步财政收入的计算基础。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836?w=1200&ssl=1&quality=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836&q=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
 
 能源情报公司Vortexa的数据则显示，伊朗的海运石油出口已在9月第二周停止；早期出货的货款预计也将在明年初枯竭。
 
@@ -990,7 +1044,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340?w=1200&ssl=1&quality=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
 
 （纽约讯）美国媒体调查发现，朝鲜黑客组织利用多款美国人工智能（AI）工具发动网络攻击，从诱骗受害者、编写恶意软件到筛查窃取的数据，几乎所有作案环节都有AI参与。
 
@@ -1002,9 +1056,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 调查显示，黑客利用Gemini、Claude、ChatGPT及Grok等AI工具辅助作案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90?w=1200&ssl=1&quality=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90&q=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 美国联邦调查局将这项黑客行动称为“盗脸者”（FaceStealer），因为黑客在诱骗受害者进行视频通话时，会暗中录制对方的影像，并用这些录像来诱骗更多人，至今已窃取超过4亿美元的加密资产。
 
@@ -1032,7 +1086,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 *2026-12-27 20:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
 
 （华沙/基辅综合电）一架疑似俄罗斯无人机侵入波兰领空后，在波兰东南部坠毁，未造成人员伤亡或财物损失。波兰军方相信，无人机可能受到乌克兰军方电子干扰而偏离航线。
 
@@ -1046,7 +1100,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2&q=75"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
 
 波兰东南部多处响起防空警报，当局指示民众避险。北约一名官员说，北约正密切关注事态发展，并与波兰当局保持联系。
 
@@ -1071,38 +1125,6 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 他呼吁美国更积极地维护外交努力，防止局势升级。
 
 標籤：俄乌战争、导弹、芬兰、波兰、乌克兰、俄罗斯、泽连斯基、坠毁
-
-
----
-### 以色列反政府示威演变成骚乱 100人被捕31警受伤
-
-*2026-12-27 18:50｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
-
-以色列特拉维夫连续第三个星期六举行反对艾森科特政府的抗议活动，并再次演变成骚乱，造成数十名警员受伤，100人被警方逮捕。
-
-法新社报道，以色列警方星期天（12月27日）说，星期六（26日）的抗议活动导致31名警员受伤，一匹警马遭利器刺伤，还有一辆警车被纵火焚烧。
-
-这是自艾森科特政府于12月10日就职以来，前总理内坦亚胡连续第三个周末号召的抗议活动。
-
-当天，贯穿特拉维夫市中心的主要干道阿亚隆高速公路（Ayalon highway）一度受阻长达七小时；骚乱也蔓延至附近的住宅区，有人在公寓楼附近纵火并燃放烟花。
-
-当局部署近2000名警员，动用高压水炮和震爆弹驱散骚乱者。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
-
-以色列红色大卫盾急救组织（Magen David Adom）说，他们将74人送往医院，其中包括23名警员；另有49人在现场接受治疗，其中包括14名警员。
-
-与前几个星期六一样，内坦亚胡通过直播向现场群众发表讲话。他在谴责暴力的同时，也发表激烈言论，抨击现政府是一个“由支持恐怖主义、企图终结犹太国家的人所控制的政府”。
-
-针对这些抗议活动，总理艾森科特在每周内阁会议开始时说：“一方面，我们看到一场充分体现民主精神的示威，民众勇敢表达自己的观点。与此同时，我们也看到骚乱、针对阿拉伯裔民众的袭击、与警方的冲突，以及大量人员受伤。”
-
-艾森科特呼吁“各政治派别的领袖”采取负责任的态度，并强调：“我们必须对诉诸暴力、伤害他人以及进行危险煽动的人采取坚定行动。”
-
-標籤：以色列、抗议活动、内坦亚胡、艾森科特
 
 
 ---
@@ -1628,7 +1650,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 阿末扎希宣布，巫统及国阵将遵从依布拉欣的谕令，继续履行现有职务。他指出，依布拉欣谕令保留国阵原有的副首相、部长及副部长职位。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4&q=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
 
 马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府
 

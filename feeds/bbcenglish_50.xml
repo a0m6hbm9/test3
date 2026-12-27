@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T15:14:10+00:00</updated>
+  <updated>2026-12-27T15:58:11+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,16 +31,6 @@
     <published>2026-12-27T14:00:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo</id>
-    <title>England faces more water restrictions this summer unless heavy rain falls</title>
-    <updated>2026-12-27T05:08:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo"/>
-    <summary>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.</summary>
-    <published>2026-12-27T05:08:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
     <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
     <updated>2026-12-27T13:34:38+00:00</updated>
@@ -53,12 +43,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
     <title>Two police motorcyclists seriously injured in M40 crash</title>
-    <updated>2026-12-27T15:07:08+00:00</updated>
-    <content type="html"><![CDATA[<p>Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.
+    <updated>2026-12-27T15:58:11+00:00</updated>
+    <content type="html"><![CDATA[<p>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
-    <summary>Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.</summary>
-    <published>2026-12-27T15:07:08+00:00</published>
+    <summary>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.</summary>
+    <published>2026-12-27T15:58:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
+    <title>Ruth Jones vows Gavin and Stacey will not return to screens</title>
+    <updated>2026-12-27T15:45:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo"/>
+    <summary>Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.</summary>
+    <published>2026-12-27T15:45:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
@@ -101,6 +101,26 @@
     <published>2026-12-27T06:23:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo</id>
+    <title>England faces more water restrictions this summer unless heavy rain falls</title>
+    <updated>2026-12-27T05:08:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo"/>
+    <summary>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.</summary>
+    <published>2026-12-27T05:08:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
+    <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
+    <updated>2026-12-27T15:04:29+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
+    <summary>At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
+    <published>2026-12-27T15:04:29+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
     <title>Man charged with murder of teen stabbed in Eltham</title>
     <updated>2026-12-27T15:14:10+00:00</updated>
@@ -109,16 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cv8eedpjkle5o"/>
     <summary>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.</summary>
     <published>2026-12-27T15:14:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>
-    <title>Two women killed by intercepted Houthi missile debris in Riyadh, officials say</title>
-    <updated>2026-12-27T12:01:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"/>
-    <summary>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.</summary>
-    <published>2026-12-27T12:01:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
@@ -239,6 +249,16 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
     <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
     <published>2026-12-21T22:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo</id>
+    <title>Atkinson keeps England alive in gripping Test</title>
+    <updated>2026-12-27T15:54:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo"/>
+    <summary>Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.</summary>
+    <published>2026-12-27T15:54:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/articles/cv366e94dpn1o</id>

@@ -14,14 +14,6 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 
 
 ---
-### England faces more water restrictions this summer unless heavy rain falls
-
-*2026-12-27 05:08*
-
-Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
-
-
----
 ### El Niño-linked heatwave in Bolivia kills 13, president says
 
 *2026-12-27 13:34*
@@ -32,9 +24,17 @@ President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures
 ---
 ### Two police motorcyclists seriously injured in M40 crash
 
-*2026-12-27 15:07*
+*2026-12-27 15:58*
 
-Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.
+Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
+
+
+---
+### Ruth Jones vows Gavin and Stacey will not return to screens
+
+*2026-12-27 15:45*
+
+Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
 
 
 ---
@@ -70,19 +70,27 @@ Beau Greaves' run to the PDC World Championship third round means she is provisi
 
 
 ---
+### England faces more water restrictions this summer unless heavy rain falls
+
+*2026-12-27 05:08*
+
+Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
+
+
+---
+### Record Himalayan snow and rain raises threat of avalanches and landslides
+
+*2026-12-27 15:04*
+
+At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+
+
+---
 ### Man charged with murder of teen stabbed in Eltham
 
 *2026-12-27 15:14*
 
 Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
-
-
----
-### Two women killed by intercepted Houthi missile debris in Riyadh, officials say
-
-*2026-12-27 12:01*
-
-The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
 
 
 ---
@@ -179,6 +187,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-21 22:01*
 
 50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
+
+
+---
+### Atkinson keeps England alive in gripping Test
+
+*2026-12-27 15:54*
+
+Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.
 
 
 ---

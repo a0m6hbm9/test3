@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-27T15:06:25.180000+00:00</updated>
+  <updated>2026-12-27T15:52:01.610000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1kg7ya3cm5b2q</id>
+    <title>【 松下老矣！時不我與..】</title>
+    <updated>2026-12-27T15:52:01.610000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>火災釀300名員工失業！
+</p>
+<p>抗議勞資糾紛！
+</p>
+<p>TNEWS聯播網
+</p>
+<p>2026年12月24日
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1kg7ya3cm5b2q"/>
+    <summary>【 松下老矣！時不我與..】</summary>
+    <published>2026-12-27T15:52:01.610000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/HDoJuKIBEY7yIwhp4ikg</id>
     <title>4銀行跨年停機</title>
