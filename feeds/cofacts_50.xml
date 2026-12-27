@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-27T02:06:43.713000+00:00</updated>
+  <updated>2026-12-27T02:42:51.257000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1ts8fjp98h31x</id>
+    <title><![CDATA[https://d33q1vz7d7qkii.cloudfront.net/detail/ve84lQ52DsF3AEOOCcGr?from=google&ut…]]></title>
+    <updated>2026-12-27T02:42:51.257000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://d33q1vz7d7qkii.cloudfront.net/detail/ve84lQ52DsF3AEOOCcGr?from=google&utm_content=24631846206&adset_id=205616576289&ad_id=834890710441&opt_id=636375&aatid=3796344152&gad_source=2&gad_campaigni
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1ts8fjp98h31x"/>
+    <summary><![CDATA[https://d33q1vz7d7qkii.cloudfront.net/detail/ve84lQ52DsF3AEOOCcGr?from=google&utm_content=24631846206&adset_id=205616576289&ad_id=834890710441&opt_id=636375&aatid=3796344152&gad_source=2&gad_campaigni]]></summary>
+    <published>2026-12-27T02:42:51.257000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/1ctueeuul3cts</id>
     <title>拜託滑到這篇的先停一下，手機突然跳出「正在安裝系統更新，請勿關機或重啓設備」，更新好幾個小時都沒好，千萬不要傻傻放著！ 你手機正在被駭客遠端轉錢！</title>

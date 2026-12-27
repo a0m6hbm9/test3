@@ -8,11 +8,11 @@
 
 另外，400多名初中生和高中生当天下午将在国会前集会，反对弹劾最高法院院长。全国其余各大高校也将举行学生大会，讨论就弹劾最高院长一事的立场。具体包括高丽大学世宗校区、韩国科学技术院、庆熙大学国际校区、国民大学、明知大学、顺天乡大学、大邱加图立大学等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700190001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700190001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行表决。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700090001300_P4.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700090001300_P4.jpg&q=70"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行举手表决。 韩联社
 
@@ -26,7 +26,7 @@
 
 韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_04_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_04_i_P4.jpg&q=75"></div>
 
 图为2012年制作的金正日纪录片原版中出现的韩半岛地图（红圈）。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -34,7 +34,7 @@
 
 包含韩国及韩半岛地图的镜头也未出现。原版纪录片中曾出现叠加导弹、雷达、舰艇等图像的韩国地图、金正日身后大型地球仪以红色标示的韩半岛，以及未标注军事分界线的韩半岛地图等画面，而最新版中这些镜头均被删除。片中还出现朝鲜劳动党机关报《劳动新闻》1993年3月刊登的人民军最高司令命令的版面，其中的“南朝鲜”（韩国）、“韩朝”之类的词汇均被打上马赛克。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_05_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_05_i_P4.jpg&q=75"></div>
 
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -70,7 +70,7 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 国防部表示，联合军演的调整由韩美双方协商决定。为保持联合防卫态势、提升作战能力，双方将多项训练整合为营级联合训练，并分散至全年实施。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/03/14/PYH2026031407280006000_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩美联演现场 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F03%2F14%2FPYH2026031407280006000_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩美联演现场 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F27%2FMYH20261227001900038_P1.jpg&q=75"></div><p align="center"><em>朝媒在金正日纪录片中删除"统一"表述</em></p>
 
@@ -603,8 +603,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702740088100_P2.jpg&q=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---

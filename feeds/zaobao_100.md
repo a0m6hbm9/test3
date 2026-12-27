@@ -412,11 +412,35 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 中国11月规上工业企业利润增4.9% 增速大幅回落
+
+*2026-12-27 10:29｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf1ab4db616d46c7dc006eaa1fec71e8e0685077d100be574fb73072b8e12717%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国11月规模以上工业企业利润同比增长4.9%。图为11月2日，中国浙江省杭州市的一家金属家具工厂中，一名员工操作压力机，将户外家具用的金属部件压弯。 （路透社）</em></p>
+
+中国11月规模以上工业企业利润同比增长4.9%，增速较上月大幅回落。从累计数据看，人工智能（AI）相关需求带动电子行业今年前11个月利润增长一倍，成为工业利润增长的主要支撑。
+
+中国国家统计局星期六（12月27日）公布的数据显示，11月规上工业企业利润同比增长4.9%，较10月的20.1%大幅回落15.2个百分点。前11个月规上工业企业实现利润同比增长14.8%，增速较前10个月的16%有所放缓。
+
+今年前11个月，计算机、通信和其他电子设备制造业利润同比增长一倍，有色金属冶炼和压延加工业增长62.4%，煤炭开采和洗选业增长61.0%，化学原料和化学制品制造业增长47.2%，石油和天然气开采业增长24.3%，纺织业增长3.8%，通用设备制造业增长3.3%，石油、煤炭及其他燃料加工业由亏转盈。
+
+另一方面，专用设备制造业利润下降3.1%，电气机械和器材制造业下降7.9%，农副食品加工业下降19.0%，电力、热力生产和供应业下降21.7%，黑色金属冶炼和压延加工业下降25.4%，汽车制造业下降28.5%，非金属矿物制品业下降44.5%。
+
+规模以上工业企业指年主营业务收入2000万元（人民币，387万新元）及以上的企业。
+
+中国国家统计局工业司首席统计师于卫宁解读指出，从三大门类看，采矿业利润增长38.3%，制造业利润增长16.4%，电力、热力、燃气及水生产和供应业利润下降17.6%。
+
+卫宁指出，AI快速发展，算力晶片、智能终端、自动化制造以及基础材料等多个环节需求持续释放，带动电子行业利润保持高速增长。1月至11月，电子行业利润拉动全部规上工业企业利润增长10个百分点。
+
+標籤：工业企业利润、中国
+
+
+---
 ### 台湾今年新生儿从母姓比率再创新高
 
 *2026-12-27 09:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5db0b9159c80c530dae6aeea1fd731244a4760c6d51027cb7fe17e32baa7e635?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5db0b9159c80c530dae6aeea1fd731244a4760c6d51027cb7fe17e32baa7e635%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月6日，台湾屏东居民和孩子们在路边观看当地宗教游行。 （法新社）
 
@@ -474,7 +498,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-27 08:55｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7635a6a6b4d30ed52d68b4fa754eb116b919a341e41f55c5909416e5a19dce54?w=800&ssl=1&quality=75"></div><p align="center"><em>新任中共上海市委书记张国清说，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。 （“上海发布”微信公众号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7635a6a6b4d30ed52d68b4fa754eb116b919a341e41f55c5909416e5a19dce54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新任中共上海市委书记张国清说，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。 （“上海发布”微信公众号）</em></p>
 
 新任中共上海市委书记张国清说，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。他也强调，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。
 
@@ -486,9 +510,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 张国清表示，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。要以红色文化涵养党性，让党员干部从党的奋斗历程和伟大建党精神中感悟初心使命。要在践行正确政绩观中彰显党性，为人民出政绩、以实干出政绩。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78?w=800&ssl=1&quality=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a?w=800&ssl=1&quality=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a&q=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
 
 张国清也指出，要把严的基调长期坚持下去，严字当头、全面从严、一严到底，真管真严、敢管敢严、长管长严，不断将全面从严治党向纵深推进。要全方位扎紧制度笼子，严格执行民主集中制，坚决维护党中央权威和集中统一领导，严格规范“一把手”履职用权。要提高制度执行力，让铁规矩长出铁牙齿。
 
@@ -512,9 +536,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 卢秀燕也说，她长期主张蓝白合，无论是选举还是日常政务，都坚持蓝白合，“我就走在这条路上”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab?w=800&ssl=1&quality=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab&q=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e?w=800&ssl=1&quality=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e&q=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
 
 美国在台协会（AIT）处长谷立言早前拜会卢秀燕。卢秀燕星期五证实，谷立言邀请她近期再度访美，但由于此前忙于市政，访美行程暂时没有定案。
 
@@ -670,29 +694,55 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
-### 北京一官员不收现金收比特币 因受贿洗钱获刑11年
+### 零下39度高空冷气团压境 日本海沿岸防大雪扰乱交通
 
-*2026-12-26 20:41｜联合早报*
+*2026-12-27 10:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ea75eb025105387fcf08b8a53e818ef55b6bc8fb9540bf5f7cafcf2eb1dd661%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方披露北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F039734cb2dc7af1536eb4b22af90ff1bd0a6fc727f5be7da2e7d0f7f5fa3d86a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-中国官方披露北京一名金融官员受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。
+日本近日遭暴风雪侵袭。图为12月20日，行人在东京大雪中谨慎前行。 （法新社档案照片）
 
-中共中央机关报《人民日报》星期六（12月26日）报道，中国最高法院近日发布惩处洗钱犯罪典型案例，其中一起案例是“依法精准惩处利用虚拟货币洗钱——郝某受贿、洗钱案”。
+日本气象厅警告，在约5500米高空零下39摄氏度或以下超低温气团逼近下，日本东部与西部日本海沿岸预计迎来强降雪，12月27日恐因积雪及路面结冰出现交通受阻。
 
-公开信息显示，此案正是2025年2月一审宣判的北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案。
+日本气象厅星期六（12月26日）指出，这股今冬迄今最冷气团正在高空约5500米处推进，预计日本东部高空气温在零下39摄氏度或以下，西部则在零下33摄氏度或以下。
 
-中国最高法介绍，2017年至2023年，郝刚利用职务上的便利为他人谋取利益，收受他人给予的财物共计740余万元（人民币，下同，约合143万新元）。2021年3月至2022年6月，郝刚多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现共计700余万元，用于支付购房款或偿还借款。
+在截至12月28日清晨6时的24小时内，日本中部北陆和东海部分地区降雪量可达60厘米。涵盖大阪与京都的近畿地区积雪则可能达30厘米，其他部分地区预计也将出现10厘米至20厘米不等的降雪。
 
-审理此案的京市第二中级法院认为，郝刚身为国家工作人员，利用职务上的便利，非法收受他人财物，数额特别巨大；为掩饰、隐瞒贿赂犯罪所得及由此产生收益的来源和性质，通过转账转移资金，情节严重，行为已构成受贿罪、洗钱罪，应数罪并罚。郝刚投案自首，认罪认罚，并退缴全部赃款，可减轻处罚，最终被法院以受贿罪、洗钱罪数罪并罚判处有期徒刑11年，并处罚金130万元。
+气象厅指出，冬季气压分布虽有望在12月28日前后逐步减弱，但冷空气仍将持续，日本北部及东部日本海沿岸恐进一步增加积雪。
 
-中国最高法称，这起案件是利用虚拟货币受贿、洗钱的典型案例，并透露中国近年来利用虚拟货币洗钱的案件数量与涉案金额均呈增长态势：“虚拟货币具有匿名性、去中心化等特点，利用虚拟货币洗钱较传统洗钱手段更具隐蔽性，并与‘地下钱庄’功能渐趋重合，逐渐成为电信诈骗、贪污贿赂等犯罪常用的洗钱方式。”
+標籤：日本、交通
 
-根据中国法律规定，贪污贿赂犯罪中的“财物”包括货币、物品及其他财产性利益。财产性利益包括可折算为货币的物质利益以及通过支付货币获得的利益，因此虚拟货币具备财产属性，可被认定为财物。司法解释也明确将“虚拟资产交易”列为洗钱方式之一，为中国打击利用虚拟货币受贿、洗钱提供了法律依据。
 
-中国最高法称，郝刚收受虚拟货币后又通过他人账户变现进行“自洗钱”，对他受贿、洗钱犯罪进行数罪并罚，体现了对传统职务犯罪与新型洗钱犯罪的全面追责与精准打击。“涉虚拟货币领域并非法外之地，任何利用虚拟货币实施的违法犯罪，都将受到相应的法律制裁。”
+---
+### 气候变暖下的奢华转型：北美滑雪胜地引入再生水造雪
 
-標籤：中国、中共反腐、北京、反腐、比特币
+*2026-12-27 10:27｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7141be83d3349bd80353e23be28913a4f65502aacfa75b244053388204c20d37%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为应对气候变化与水资源短缺，北美滑雪胜地开始引入再生水造雪。图为12月11日，加拿大惠斯勒迎来雪季初强降雪后，滑雪者聚集在惠斯勒黑梳山滑雪度假村雪道旁。 （路透社档案照片）</em></p>
+
+在气候变暖与水资源紧张的双重压力下，北美滑雪产业正加速转向“再生水造雪”。
+
+彭博社报道，美国蒙大拿州大天空度假村（Big Sky Resort）今年秋天成为利用再生水规模最大的冬季度假村，其相邻的蒙太奇酒店（Montage Hotel）住客每晚房费约2000美元（约2597新元），推开后门即可直通雪道。
+
+然而，不少住客或许未曾料到，自己日常洗漱与冲厕产生的废水，经处理后很可能正化作脚下洁白的人造雪。
+
+在旱情加剧、水库水位跌至历史低点及各州水权博弈的背景下，造雪对水资源的高度依赖已成行业痛点。
+
+大天空度假村山地运营副总裁韦斯特（Adam West）指出，引入再生水是正确之举，如今已融入日常运营。不过，将废水净化至造雪标准成本高昂，游客的心理接受度同样面临考验。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfc046ba9b9817ce1314a61efbcd3d25ca880fd044cfb59ccc91e6bcc001c515&q=75"></div><p align="center"><em>全球圣诞假期天气两极化 日美暴风雪 以色列巴西现异常高温</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F999815aa093286a19d344e941053d856f858ecb81d47d6627eb39ccaf51befca&q=75"></div><p align="center"><em>厄尔尼诺旱情恶化 多国向太平洋岛国伸出援手</em></p>
+
+尽管顾虑犹存，行业龙头仍在加速跟进。全球两大滑雪巨头之一的奥特拉山地公司（Alterra Mountain）计划在旗下19家度假村中的多家引入废水造雪，大天空度假村也频频迎来同业取经。
+
+事实上，美国雪场早先已有先例。亚利桑那雪碗度假村（Arizona Snowbowl）自2012年启用再生水后，新增五条缆车并创下最长雪季纪录。
+
+据全美滑雪场协会数据，北美近500家雪场几乎已普遍造雪以应对气候风险。东北部可滑雪区域造雪覆盖率约四分之三，高于十年前的69%。韦尔山地度假村（Vail Mountain Resorts）同期也斥资1.5亿美元扩建升级42处目的地的造雪系统。
+
+在生态与奢华之间，再生水正成为雪场求存的新选项。
+
+標籤：北美洲、气候变暖
 
 
 ---
@@ -905,70 +955,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 伊斯兰事务与宗教基金部星期六也表示，此前通告是在未获得必要批准的情况下发布的，部门已启动内部审查，以查明发布通告的相关情况。
 
 標籤：马尔代夫、圣诞节、新年、美国
-
-
----
-### 巴西养老院圣诞节失火 至少14人死亡
-
-*2026-12-26 22:03｜联合早报*
-
-巴西南部圣卡塔琳娜州沿海城市波托贝洛（Porto Belo）一家养老院圣诞节当天发生火灾，造成至少14人死亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1880300ada0191e38830c6dc76b5fb9c3352d08848a870e9a674ead0ad8b47a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-巴西圣卡塔琳娜州军事消防局发布的照片显示，消防员12月25日在巴西南部波托贝洛的一家养老院扑救火灾。 （法新社）
-
-南部圣卡塔琳娜州沿海城市波托贝洛（Porto Belo）一家养老院圣诞节当天发生火灾，造成至少14人死亡。
-
-路透社报道，波托贝洛市政府在社交媒体发文说，消防员星期五（12月25日）晚间仍在建筑物内进行搜寻，评估建筑结构安全性，并展开清理工作。
-
-州消防局指出，当局于晚上7时24分接获火警报告，并指已有七人获救生还及送院治疗。
-
-圣卡塔琳娜州州长梅洛（Jorginho Mello）说，当局正努力查明起火原因。他也说：“偏偏在圣诞节这天，听到波托贝洛一家疗养院发生火灾的消息，我深感悲痛。”
-
-波托贝洛人口约3万2000人，距离州首府弗洛里亚诺波利斯（Florianopolis）约70公里。
-
-標籤：巴西、火灾
-
-
----
-### 《纽时》：美对华晶片出口管制可拉大AI优势多两个半月
-
-*2026-12-26 22:01｜冯嘉年*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7a1220584577e44f30abd8bb3378e13520fdaa539c63bd3ebc67b0fbbbbc0e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《纽约时报》使用内部AI工具分析行业数据发现，如果美国落实新出口管制，确实做到遏制中国复制美国AI模型的能力，美国还可将前沿AI模型的领先优势再拉长约两个半月。 （《纽约时报》）</em></p>
-
-（华盛顿讯）美国总统 特朗普 表明将签署国会两院一致通过的人工智能晶片出口管制法案，收紧对华出口敏感科技，美国专家评估，法案落实有望使美国对中国的人工智能科技领先优势从目前的半年再扩大两个多月。
-
-据西方专家当前评估，美国最先进的 人工智能 （AI） 业者Anthropic、OpenAI和谷歌所研发的前沿AI模型能力，比中国业者领先约六个月。
-
-《纽约时报》星期五（12月25日）发表分析报道称，它使用内部AI工具分析了公开的算力估算数据、贸易与企业数据，以及AI规模扩展的研究数据后发现，如果新法案确实做到遏制中国复制美国的AI模型，美国还可将优势再拉长约两个半月。
-
-这份评估获得受访的美国前国安官员和AI专家认同。曾在拜登执政时期担任商务部长、主导对华科技销售限制的雷蒙多（Gina Raimondo）告诉《纽约时报》，她很高兴国会和特朗普政府已开始采取行动，但表明这些管制“本应更早出台”。
-
-她说：“全球AI竞争是世界最重要的科技竞赛，而出口管制为我们赢得这场竞赛争取了时间。这些措施将有助于扩大美国在AI模型开发上的领先优势，但我们谈的是几个月，而不是几年，每一天都很关键。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
-
-获取算力和英伟达生产的最先进晶片，在很大程度上决定了新AI模型开发和训练的速度。专家指，美国的对手正在利用AI开发新型网络攻击、加密破解和军事能力。如果美国继续保持领先，就能率先发现漏洞，并先对手一步开发出新的防御手段。
-
-但另一方面，反对限制对华出口的人士长期以来则主张，向中国出售晶片才是更好的策略，因为中国已在全力研发自己的晶片，更严格的管制很可能会加快这一进程。
-
-不过，制造先进晶片难度极高，新法案除了将限制英伟达的Blackwell等先进晶片出口，还将收紧对华出售晶片制造设备，并要求贸易伙伴与美国的政策步伐一致，这可能让中国研制先进晶片的进程难上加难。
-
-华盛顿智库科技与治国方略中心（Center for Technology and Statecraft ）估计，在中国安装的晶片中约有38%是走私而来，而中国企业使用的AI算力中，约三分之一来自海外远程访问。
-
-曾在美国国家安全局担任高级AI官员，现任华府智库外交关系协会AI高级学者阮荣（Vinh Nguyen）认同，随着晶片管制和执法的加强，美国在AI领域约六个月的领先优势可能进一步扩大。
-
-但他指出，在把AI融入核心国防和科技产业，以及社会更广泛层面上，中国已远超美国。中国民间普遍对AI前景充满热情，美国人则担忧AI造成经济失序并威胁人类生存，数据中心建设也遭受强烈抵制。
-
-阮荣认为，AI在中国更广泛的采用很可能转化为更高的生产力并提升风险管理，这些进展比单纯的能力突破更为重要。
-
-他说：“如果美国拥有前沿优势却没有人愿意用它，又有何用？我们可以在排行榜上宣称领先，却还没有让AI去治愈疾病，或找到在战场上获得绝对优势的新方法。”
-
-標籤：人工智能、英伟达、中美科技战、晶片、AI
 
 
 ---
@@ -1374,7 +1360,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-27 10:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6346a09c8111d333026155cb3177e66079d69b797dec564c71df695bc657ddc0?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国当局预料2027年将迎来3300万名外国游客。图为12月26日，身穿泰国传统服饰的游客在曼谷郑王庙前合影。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6346a09c8111d333026155cb3177e66079d69b797dec564c71df695bc657ddc0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国当局预料2027年将迎来3300万名外国游客。图为12月26日，身穿泰国传统服饰的游客在曼谷郑王庙前合影。 （彭博社）</em></p>
 
 泰国国家旅游政策委员会周五在曼谷开会，把2027年旅游收入目标定在2.82万亿泰铢（约1080亿新元），比2026年预测高出3.3%，并料迎3300万名外国游客。
 
@@ -1386,9 +1372,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 针对曼谷素万那普机场（Suvarnabhumi Airport）旺季日均约10万人次入境，超出7万人次查验上限的拥堵投诉，委员会要求交通部立即增派人手分流及协助使用自动闸机，并研议调整动线与扩建空间。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3b7a0e470b39239bf5d63cc081182dc198cba09b2c74fe9a6473af2ece2d72db?w=800&ssl=1&quality=75"></div><p align="center"><em>忧冲击边境旅游业 泰国检讨海陆入境17新元旅游费计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3b7a0e470b39239bf5d63cc081182dc198cba09b2c74fe9a6473af2ece2d72db&q=75"></div><p align="center"><em>忧冲击边境旅游业 泰国检讨海陆入境17新元旅游费计划</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c?w=800&ssl=1&quality=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c&q=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
 
 此外，泰国政府去年12月中旬原则上批准的450泰铢（约18新元）入境费，拟在刊登宪报180天后率先向乘搭飞机抵境的外国游客开征，缴付一次可在首次入境起30天内多次往返泰国。
 
@@ -1402,7 +1388,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-26 19:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/849eced0fd85aea44115448339fde1d8f13affe423aea67515887a659179bbbc?w=800&ssl=1&quality=75"></div><p align="center"><em>砂拉越邦总理阿邦佐哈里领导的砂拉越政党联盟在马来西亚国会下议院握有23席，是首相安华领导的团结政府能否维持国会多数支持的关键。 （马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F849eced0fd85aea44115448339fde1d8f13affe423aea67515887a659179bbbc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>砂拉越邦总理阿邦佐哈里领导的砂拉越政党联盟在马来西亚国会下议院握有23席，是首相安华领导的团结政府能否维持国会多数支持的关键。 （马新社）</em></p>
 
 （古晋/吉隆坡综合讯） 马来西亚 砂拉越邦总理阿邦佐哈里强调，砂拉越政党联盟将继续支持首相 安华 领导的团结政府，直至国会解散，以维护国家政治与经济稳定。
 
@@ -1414,9 +1400,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 此事在巫统内部掀起争议。佐哈里星期六出席公开活动后受询时强调，遵从国家元首的谕令是理所当然的事，也是所有人的责任，各方都须维护与遵守谕令。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433?w=800&ssl=1&quality=75"></div><p align="center"><em>东马两大政治联盟都表态支持安华政府</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7994360d2fff6c511adc66ffae12560a7188b3fc7c762dc25733a746aaab5433&q=75"></div><p align="center"><em>东马两大政治联盟都表态支持安华政府</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a139b3d1023324c342b27b90faad822b26a65983ed152d530854b1a020b187c4?w=800&ssl=1&quality=75"></div><p align="center"><em>砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa139b3d1023324c342b27b90faad822b26a65983ed152d530854b1a020b187c4&q=75"></div><p align="center"><em>砂盟横扫77席狂胜蝉联执政 学者：西马政党未来大选仍须“看砂脸色”</em></p>
 
 除了佐哈里，沙巴国阵成员沙巴人民团结党主席亚瑟古律也留任天然资源及环境永续部长。他从一开始就没有响应阿末扎希的辞职呼吁，外界盛传他因此面临辞去沙巴国阵主席职的压力。
 
@@ -1440,7 +1426,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-26 17:09｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2fcbd68d3229c2c08b3b1969a7c67eb5512449724a7656c972043e143336903?w=800&ssl=1&quality=75"></div><p align="center"><em>12月23日，柬埔寨首都金边一家7-Eleven便利店的招牌在正式结业前已拆下。泰国正大集团子公司CP All早前宣布，柬埔寨7-Eleven从圣诞节起全面停运。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2fcbd68d3229c2c08b3b1969a7c67eb5512449724a7656c972043e143336903%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，柬埔寨首都金边一家7-Eleven便利店的招牌在正式结业前已拆下。泰国正大集团子公司CP All早前宣布，柬埔寨7-Eleven从圣诞节起全面停运。 （法新社）</em></p>
 
 （金边法新电）受 泰国 与 柬埔寨 边境冲突及随之而来的民间抵制潮冲击，由泰国企业经营的7-Eleven便利店在柬埔寨的门店圣诞节正式全面熄灯。
 
@@ -1452,9 +1438,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 泰国方便面品牌Mama在柬埔寨运营20多年后，关闭了当地的工厂。一名高管透露，公司此前还曾考虑更名。此外，泰国加油站连锁企业PTT和能量饮料制造商Carabao在柬埔寨的销售额也大幅下滑。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ccc2e3b5b556f63c072e545a1a49f4b550966f45732fb8cfb0f8bdf23546065?w=800&ssl=1&quality=75"></div><p align="center"><em>阿努廷敦促柬埔寨避免将双边分歧诉诸国际舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ccc2e3b5b556f63c072e545a1a49f4b550966f45732fb8cfb0f8bdf23546065&q=75"></div><p align="center"><em>阿努廷敦促柬埔寨避免将双边分歧诉诸国际舞台</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38180f44776e5220508c0ac93fbfdb14db23416fd5a989f236d687574d70091b?w=800&ssl=1&quality=75"></div><p align="center"><em>边境冲突引发抵制潮 泰国快熟面MAMA关闭在柬工厂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38180f44776e5220508c0ac93fbfdb14db23416fd5a989f236d687574d70091b&q=75"></div><p align="center"><em>边境冲突引发抵制潮 泰国快熟面MAMA关闭在柬工厂</em></p>
 
 柬埔寨海关总署数据显示，2026年前11个月，柬埔寨从泰国进口商品总值18亿7000万美元（约24亿新元），较冲突爆发前的2024年同期暴跌40.2%。
 
@@ -1472,7 +1458,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-26 17:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4bf9e7d04bf3d8118fe66044eb89bd5ccd58b6423a431b1ce457585b70acc70?w=800&ssl=1&quality=75"></div><p align="center"><em>图为公众圣诞夜（12月24日）在曼谷尚泰中央世界购物中心的圣诞装饰前合影。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4bf9e7d04bf3d8118fe66044eb89bd5ccd58b6423a431b1ce457585b70acc70%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为公众圣诞夜（12月24日）在曼谷尚泰中央世界购物中心的圣诞装饰前合影。 （法新社）</em></p>
 
 泰国 计划从明年起陆续对从机场、港口和陆路关口入境的游客征收450泰铢（约17新元）的旅游费，但由于私营界担忧这将冲击边境经济，当局正检讨向海陆入境的旅客征收这项费用的计划。
 
@@ -1484,9 +1470,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 根据拟议安排，入境费最初将针对航空入境旅客征收，并在公告于政府宪报颁布的180天后生效。对陆路和海路入境旅客的征收工作则将在一年后启动，好让当局有约18个月的时间开发支付系统，并把边境社区的经济状况纳入考量。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e3623d4e24c69620afe1c9fc44e0a6fa3fe7a6aff098ce1556b617198b904ba2?w=800&ssl=1&quality=75"></div><p align="center"><em>中国游客赴泰人数下滑 泰国旅游业复苏恐受阻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3623d4e24c69620afe1c9fc44e0a6fa3fe7a6aff098ce1556b617198b904ba2&q=75"></div><p align="center"><em>中国游客赴泰人数下滑 泰国旅游业复苏恐受阻</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c?w=800&ssl=1&quality=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F929456f159fbdd035843519d86d2ad5676d918eadb8592635d2e53fdac85a90c&q=75"></div><p align="center"><em>泰铢跌至20个月低点 旅游业放缓与外资撤离构成压力</em></p>
 
 不过，私营界代表在会上对这项收费可能对边境地区经济和旅游业造成的影响表示担忧，也对旅游基金管理的透明度以及拟议的收费方式提出质疑。边境地区的外国游客，经常频繁出入境泰国。
 
@@ -1504,7 +1490,7 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 *2026-12-26 16:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚联昌银行（CIMB）及马来亚银行（Maybank）分别宣布调低海外转账及部分线上交易限额，作为应对网络安全威胁的预防措施之一。 （示意图/路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚联昌银行（CIMB）及马来亚银行（Maybank）分别宣布调低海外转账及部分线上交易限额，作为应对网络安全威胁的预防措施之一。 （示意图/路透社）</em></p>
 
 （吉隆坡综合讯）配合马来西亚国家网络安全威胁级别上调的预防措施，马来亚银行与联昌银行宣布调低海外转账及部分线上交易限额，直至另行通知。
 
@@ -1516,9 +1502,9 @@ Piper Sandler首席投资策略师坎特罗维茨（Michael Kantrowitz）把近�
 
 联昌银行说明，这项调整只针对从未修改预设限额的客户；若之前已自行设定限额，现有额度将维持不变。客户转账至自己名下其他银行账户也不受影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c104d32be2ad53c06c37b43f7b8cd22cdf249b7e40cf8eb9e26e5d3e407bc65?w=800&ssl=1&quality=75"></div><p align="center"><em>马来亚银行在本地推令吉来往户头 为新加坡首家</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c104d32be2ad53c06c37b43f7b8cd22cdf249b7e40cf8eb9e26e5d3e407bc65&q=75"></div><p align="center"><em>马来亚银行在本地推令吉来往户头 为新加坡首家</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c?w=800&ssl=1&quality=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff13e44f9c2a0c814efd959887faf882bc2f9200b08d5a6f370b72f46c3c50a1c&q=75"></div><p align="center"><em>马国上调网络安全威胁级别 多家银行限制海外登入</em></p>
 
 新限额适用于CIMB OCTO手机应用和CIMB Clicks线上银行转账服务，包括二维码转账在内。若客户申请调高限额，须经过12小时冷静期才会生效。
 
@@ -1534,7 +1520,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 *2026-12-26 15:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b56ff0023336f304fd1721398849878d71d53fe7491f40788ad789104c5b541f?w=800&ssl=1&quality=75"></div><p align="center"><em>今年10月8日，马来西亚首相安华（右）在布城接待到访的缅甸总统敏昂莱。 （取自安华脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb56ff0023336f304fd1721398849878d71d53fe7491f40788ad789104c5b541f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年10月8日，马来西亚首相安华（右）在布城接待到访的缅甸总统敏昂莱。 （取自安华脸书）</em></p>
 
 马来西亚首相 安华 透露，他已和缅甸总统 敏昂莱 通电话，重申马国会继续支持缅甸和平进程，但缅甸要恢复与亚细安的关系及重新全面参与亚细安事务，则须在和平进程上有明确且实质的进展。
 
@@ -1546,9 +1532,9 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 缅甸总统办公室发言人周五在即时通讯应用Telegram上发布消息说，敏昂莱访华期间还计划会见香港特别行政区行政长官及工商界代表。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/50cd39f7d84b461fb64de9d4cd513357d8b92b59eb58f6833b805d156fed6ac6?w=800&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】缅甸制造难民悲剧 马来西亚蒸热烫手山芋谁敢接？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F50cd39f7d84b461fb64de9d4cd513357d8b92b59eb58f6833b805d156fed6ac6&q=75"></div><p align="center"><em>【红蚂蚁】缅甸制造难民悲剧 马来西亚蒸热烫手山芋谁敢接？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbecc00554dc369240542bd40f5199e07eace7799900258d78e0089d9c1882e9?w=800&ssl=1&quality=75"></div><p align="center"><em>近1500名缅甸移民从马国返抵缅甸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbbecc00554dc369240542bd40f5199e07eace7799900258d78e0089d9c1882e9&q=75"></div><p align="center"><em>近1500名缅甸移民从马国返抵缅甸</em></p>
 
 这是敏昂莱今年就任缅甸文职领导人以来，第二次访华。 他曾在6月对中国展开为期五天的国事访问，并与中国国家主席习近平会晤。
 
@@ -1560,7 +1546,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 *2026-12-26 15:40｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abbdc56553b67edee2bb0612b12373f4e89229dd21de389b808ba4ed4baca1f4?w=800&ssl=1&quality=75"></div><p align="center"><em>图为2025年5月9日，在俄罗斯首都莫斯科举行的卫国战争胜利80周年阅兵仪式上，展出的S-400防空导弹系统。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabbdc56553b67edee2bb0612b12373f4e89229dd21de389b808ba4ed4baca1f4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为2025年5月9日，在俄罗斯首都莫斯科举行的卫国战争胜利80周年阅兵仪式上，展出的S-400防空导弹系统。 （路透社档案照片）</em></p>
 
 印度尼西亚 国防部说，并不计划从 土耳其 购买俄罗斯制造的S-400型防空系统，否认了路透社关于这项军备转移的报道。
 
@@ -1572,9 +1558,9 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 路透社星期四（24日）引述包括一名美国官员在内的两名知情人士报道，土耳其准备在接下来的数小时内，开始向印尼实际移交S-400系统。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82ad5c10161ca6b9fd8dd955e3537dfcbff036124ba5131a7a647d4e9b3dd594?w=800&ssl=1&quality=75"></div><p align="center"><em>阔别25年高票当选 印尼重返国际民航组织理事会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82ad5c10161ca6b9fd8dd955e3537dfcbff036124ba5131a7a647d4e9b3dd594&q=75"></div><p align="center"><em>阔别25年高票当选 印尼重返国际民航组织理事会</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49b26649b4f93ecedb581f807bfdc48976afff66a633f153a3ed2a79315acaf4?w=800&ssl=1&quality=75"></div><p align="center"><em>印尼重申军备升级不针对邻国 否认与澳巴新结军事同盟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49b26649b4f93ecedb581f807bfdc48976afff66a633f153a3ed2a79315acaf4&q=75"></div><p align="center"><em>印尼重申军备升级不针对邻国 否认与澳巴新结军事同盟</em></p>
 
 土耳其国防部此前曾发表声明称，已启动放弃S-400系统的程序，但未说明这批系统的运往目的地，也未提供移交时间表。
 
@@ -1596,7 +1582,7 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 *2026-12-26 13:34｜范晓琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0cd61e68c3d9ad43bab94f355d5678a9f35c6fd5a378e6d9dc4c3eecbbaf701?w=800&ssl=1&quality=75"></div><p align="center"><em>星期六（12月26日）上午，马来西亚柔佛州新山苏丹依斯干达大厦移民关卡各个入境柜台前排起长龙。 （星报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0cd61e68c3d9ad43bab94f355d5678a9f35c6fd5a378e6d9dc4c3eecbbaf701%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）上午，马来西亚柔佛州新山苏丹依斯干达大厦移民关卡各个入境柜台前排起长龙。 （星报）</em></p>
 
 马来西亚 移民局系统星期六上午发生重大技术故障，导致全马各地100多个出入境关卡全面瘫痪，包括新山关卡和新马第二通道关卡，以及吉隆坡国际机场。系统当天中午恢复正常，当局强调故障源于主要数据库出现技术问题，并非遭黑客入侵或网络攻击所致。
 
@@ -1604,15 +1590,15 @@ CIMB也将通过ATM向其他银行转账的每日限额，从3万令吉下调至
 
 星期六适逢圣诞节长周末旅游高峰，数以万计的马国与外国旅客受影响，其中，新山关卡因自动通关系统无法使用，旅客被迫转往人工柜台，排队人龙一度延伸至关卡外数十米处，旅客耗时约两小时才通关。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/442fbc2a4a66883f8d76a56fc65cc23ec51f088afc72cad36324a55bef66665f?w=800&ssl=1&quality=40"></div><p align="center"><em>新山关卡星期六（12月26日）上午因通关系统故障，旅客须排队到人工柜台办理通关手续，人龙一度延伸至关卡外数十米的马路上。 （取自脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F442fbc2a4a66883f8d76a56fc65cc23ec51f088afc72cad36324a55bef66665f&q=45"></div><p align="center"><em>新山关卡星期六（12月26日）上午因通关系统故障，旅客须排队到人工柜台办理通关手续，人龙一度延伸至关卡外数十米的马路上。 （取自脸书）</em></p>
 
 《星报》引述马国内政部一名官员说，此次系统瘫痪不仅影响外籍旅客，马国公民也无法幸免。他形容这是一次重大故障，波及马国各地约114个出入境关卡，包括56个海路、30个陆路及28个航空口岸；其中，砂拉越受影响的口岸最多，共有34个，其次是柔佛16个和沙巴14个。
 
 马国移民局总监查卡里亚告诉第三电视（TV3），当局上午9时40分左右发现系统故障，自动通关闸门无法读取主数据库资料，影响移民局的通关检查程序。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b?w=800&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】新柔地铁开价九块钱 生活是照旧还是改变？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b&q=75"></div><p align="center"><em>【红蚂蚁】新柔地铁开价九块钱 生活是照旧还是改变？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04d0aa74a0ef27647b084db5ab6edcae20625f65153bfbaf7ff3cd1b3ea99da5?w=800&ssl=1&quality=75"></div><p align="center"><em>两小时连破获四起走私案 移民局逮三男一女 查获640条漏税烟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04d0aa74a0ef27647b084db5ab6edcae20625f65153bfbaf7ff3cd1b3ea99da5&q=75"></div><p align="center"><em>两小时连破获四起走私案 移民局逮三男一女 查获640条漏税烟</em></p>
 
 移民局技术团队与系统供应商展开故障排查及维修后，系统于上午11时30分左右恢复运作，但由于当时积压了大批等候通关的人群，旅客仍须等候约一小时才能通关。
 
@@ -2624,11 +2610,37 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
+### 北京一官员不收现金收比特币 因受贿洗钱获刑11年
+
+*2026-12-26 20:41｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9ea75eb025105387fcf08b8a53e818ef55b6bc8fb9540bf5f7cafcf2eb1dd661%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方披露北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。 （互联网）</em></p>
+
+中国官方披露北京一名金融官员受贿、洗钱案细节，指他多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现用于支付购房款或偿还借款，最终获刑11年。
+
+中共中央机关报《人民日报》星期六（12月26日）报道，中国最高法院近日发布惩处洗钱犯罪典型案例，其中一起案例是“依法精准惩处利用虚拟货币洗钱——郝某受贿、洗钱案”。
+
+公开信息显示，此案正是2025年2月一审宣判的北京市地方金融监督管理局（北京市金融工作局）原中共党组成员、副局长郝刚受贿、洗钱案。
+
+中国最高法介绍，2017年至2023年，郝刚利用职务上的便利为他人谋取利益，收受他人给予的财物共计740余万元（人民币，下同，约合143万新元）。2021年3月至2022年6月，郝刚多次将受贿所得比特币等虚拟货币通过他人账户变卖，再通过他人银行账户转账套现共计700余万元，用于支付购房款或偿还借款。
+
+审理此案的京市第二中级法院认为，郝刚身为国家工作人员，利用职务上的便利，非法收受他人财物，数额特别巨大；为掩饰、隐瞒贿赂犯罪所得及由此产生收益的来源和性质，通过转账转移资金，情节严重，行为已构成受贿罪、洗钱罪，应数罪并罚。郝刚投案自首，认罪认罚，并退缴全部赃款，可减轻处罚，最终被法院以受贿罪、洗钱罪数罪并罚判处有期徒刑11年，并处罚金130万元。
+
+中国最高法称，这起案件是利用虚拟货币受贿、洗钱的典型案例，并透露中国近年来利用虚拟货币洗钱的案件数量与涉案金额均呈增长态势：“虚拟货币具有匿名性、去中心化等特点，利用虚拟货币洗钱较传统洗钱手段更具隐蔽性，并与‘地下钱庄’功能渐趋重合，逐渐成为电信诈骗、贪污贿赂等犯罪常用的洗钱方式。”
+
+根据中国法律规定，贪污贿赂犯罪中的“财物”包括货币、物品及其他财产性利益。财产性利益包括可折算为货币的物质利益以及通过支付货币获得的利益，因此虚拟货币具备财产属性，可被认定为财物。司法解释也明确将“虚拟资产交易”列为洗钱方式之一，为中国打击利用虚拟货币受贿、洗钱提供了法律依据。
+
+中国最高法称，郝刚收受虚拟货币后又通过他人账户变现进行“自洗钱”，对他受贿、洗钱犯罪进行数罪并罚，体现了对传统职务犯罪与新型洗钱犯罪的全面追责与精准打击。“涉虚拟货币领域并非法外之地，任何利用虚拟货币实施的违法犯罪，都将受到相应的法律制裁。”
+
+標籤：中国、中共反腐、北京、反腐、比特币
+
+
+---
 ### 中纪委：严查以拜年名义搞串联 深挖党员干部赌博酒驾
 
 *2026-12-26 19:28｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142?w=800&ssl=1&quality=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）</em></p>
 
 中国将迎来元旦和春节假期，中共中央纪律检查委员会发布通知，要求严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
 
@@ -2640,9 +2652,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 在“弘扬清廉之风，有力遏制享乐奢靡”方面，通知要求各级纪检监察机关紧盯年节关口作风顽疾，抓典型抓现行抓通报，持续加固中共中央八项规定堤坝。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/da9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b?w=800&ssl=1&quality=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fda9845f6478f648a358f3ef5199afbaf59ec75e59c84a4042ebe0dd36018b05b&q=75"></div><p align="center"><em>中纪委：过去一周两名原中管干部被查 “打虎”力度不减</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
 
 具体而言，通知称，要从严查处违规违纪问题，对违规吃喝、违规收送礼品礼金、违规发放津贴补贴、违规操办宴席借机敛财、公车私用等问题零容忍，着力纠治由商人老板、管理对象和下属安排所谓“家宴”、“家庭式”出游等行为，严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风。
 
@@ -2664,7 +2676,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 19:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc?w=800&ssl=1&quality=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcac9fdbc1b5e195db4035f268b228620d82bc782696880b1c3a621e4dffef8fc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国多个城市的商场在圣诞节前夕宣布缩减或取消圣诞活动，包括提前拆除圣诞树，但也有一些场所的庆祝活动如常进行。图为星期四（12月24日）平安夜，一名女子在上海一处圣诞市集手持圣诞树造型的棉花糖。 （法新社）</em></p>
 
 （上海/香港综合讯）圣诞和元旦双节期间，中国多个城市的节庆活动缩减或取消，不少商场在圣诞节前临时拆除圣诞树，多地也表示不组织跨年庆祝活动。
 
@@ -2676,9 +2688,9 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 有商场则保留圣诞树，但未亮灯。有网民感叹节日氛围大减，也有人认为会此举不免影响商场的节日消费。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffc1ff62b75103571c44fd6b3dfd59a30dd4b2fc0dceddb5674b71263e9a3356&q=75"></div><p align="center"><em>【视频】中国多地商场节前拆除圣诞树 北上广仍见圣诞装饰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c&q=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
 
 不过，并非所有场所都撤下圣诞装饰，例如上海外滩的“德式冬日市集”仍保留装饰。平安夜当晚，不少民众冒雨逛圣诞市集，市集内的大型圣诞树仍灯火璀璨。
 
@@ -2698,7 +2710,7 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 *2026-12-26 18:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb?w=800&ssl=1&quality=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc55462249f1e6bb267bd64b48a0bd0fb16456ccbfe75178a2b05317e7b1d9fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。 （互联网）</em></p>
 
 星期六（12月26日）是中共已故领导人毛泽东诞辰133周年纪念日，毛泽东长女李敏、嫡孙毛新宇等后人当天到中国首都北京的“毛主席纪念堂”祭奠。
 
@@ -2914,6 +2926,8 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 据介绍，苗栗县平地原住民议员风志雄因胆囊发炎住院治疗，未能出席宣誓就职典礼。台北市国民党籍议员汪志冰和彰化县国民党籍议员白玉如涉嫌诈领公费助理费被羁押，台南市国民党籍议员翁语含则涉嫌违反《选罢法》及《反渗透法》被羁押。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F752867e90dba1f2f2fbec4f7bc4358d18dd95063202bcbd39e19c7178ebb5d77&q=75"></div><p align="center"><em>李四川就任新北市长：拼八年建造大巨蛋</em></p>
+
 標籤：台湾政治、议员
 
 
@@ -2970,27 +2984,67 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 
 
 ---
-### 李四川就任新北市长：拼八年建造大巨蛋
+### 巴西养老院圣诞节失火 至少14人死亡
 
-*2026-12-26 15:06｜联合早报*
+*2026-12-26 22:03｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2781ae81c5d2387fd5d73a12cc3edb09ee43ecf68251febadee78f78306ccb38%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新北市长李四川（中）星期五（12月25日）宣誓就职后，下午率团视察位于树林的新北大巨蛋预定地。 （新北市政府官网）</em></p>
+巴西南部圣卡塔琳娜州沿海城市波托贝洛（Porto Belo）一家养老院圣诞节当天发生火灾，造成至少14人死亡。
 
-新北市长李四川星期五（12月25日）宣誓就职时提出，“南有巨蛋城、北有科学城”建设目标，力拼八年内为新北新建一座大巨蛋。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1880300ada0191e38830c6dc76b5fb9c3352d08848a870e9a674ead0ad8b47a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-综合新北市政府官网消息和台湾《联合报》报道，李四川在就职仪式上致辞时强调，市长没有颜色也没有党派，承诺未来将以“每天24小时”全力以赴，回报市民的信任与托付，推动各项市政建设。
+巴西圣卡塔琳娜州军事消防局发布的照片显示，消防员12月25日在巴西南部波托贝洛的一家养老院扑救火灾。 （法新社）
 
-在在产业与空间发展上，李四川宣布将打造串联跨区资源的AI高科技廊带。他指出，随着英伟达（台湾称辉达）进驻北投士林科技园区，未来将推动兴建芦社大桥，串联双北AI高科技产业廊带，从汐止科学园区出发，经南港软体园区、内湖科技园区、北士科，再跨越芦社大桥，将科技产业延伸至五股、芦洲。
+南部圣卡塔琳娜州沿海城市波托贝洛（Porto Belo）一家养老院圣诞节当天发生火灾，造成至少14人死亡。
 
-他表示，前市长侯友宜任内完成五股垃圾山整治，接下来应推动土地重划引进科学园区，再透过台64、台65线快速道路串联板桥、土城，结合鸿海、土城工业区、树林大柑园及新店宝高智慧产业园区，形成完整产业廊带。
+路透社报道，波托贝洛市政府在社交媒体发文说，消防员星期五（12月25日）晚间仍在建筑物内进行搜寻，评估建筑结构安全性，并展开清理工作。
 
-针对备受瞩目的新北大巨蛋与新市镇开发，李四川提出“南有巨蛋城、北有科学城”目标，当天下午即前往树林视察大巨蛋预定地，加速推进都市计划，力拼在八年内让新北市拥有一座大巨蛋，并在板桥兴建小巨蛋。此外，也将尽速完成淡海新市镇二、三期重划，转型打造为科学园区。
+州消防局指出，当局于晚上7时24分接获火警报告，并指已有七人获救生还及送院治疗。
 
-新北城乡局说明，根据新北巨蛋城案，该市规划兴建可容纳5万人的国际级室内场馆，结合国际运动赛事、大型演唱会、艺文展演、休闲娱乐，引入观光与商业休闲机能，打造全年皆具营运动能的复合型场域。
+圣卡塔琳娜州州长梅洛（Jorginho Mello）说，当局正努力查明起火原因。他也说：“偏偏在圣诞节这天，听到波托贝洛一家疗养院发生火灾的消息，我深感悲痛。”
 
-李四川强调，新北市有超过60万名市民每日前往台北市上班，未来将与台北市携手合作打造双北30分钟核心生活圈，并规划在台北市大稻埕与新北市三重忠孝码头之间，兴建延伸人行与自行车使用的景观桥。
+波托贝洛人口约3万2000人，距离州首府弗洛里亚诺波利斯（Florianopolis）约70公里。
 
-標籤：台湾政治
+標籤：巴西、火灾
+
+
+---
+### 《纽时》：美对华晶片出口管制可拉大AI优势多两个半月
+
+*2026-12-26 22:01｜冯嘉年*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa7a1220584577e44f30abd8bb3378e13520fdaa539c63bd3ebc67b0fbbbbc0e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>《纽约时报》使用内部AI工具分析行业数据发现，如果美国落实新出口管制，确实做到遏制中国复制美国AI模型的能力，美国还可将前沿AI模型的领先优势再拉长约两个半月。 （《纽约时报》）</em></p>
+
+（华盛顿讯）美国总统 特朗普 表明将签署国会两院一致通过的人工智能晶片出口管制法案，收紧对华出口敏感科技，美国专家评估，法案落实有望使美国对中国的人工智能科技领先优势从目前的半年再扩大两个多月。
+
+据西方专家当前评估，美国最先进的 人工智能 （AI） 业者Anthropic、OpenAI和谷歌所研发的前沿AI模型能力，比中国业者领先约六个月。
+
+《纽约时报》星期五（12月25日）发表分析报道称，它使用内部AI工具分析了公开的算力估算数据、贸易与企业数据，以及AI规模扩展的研究数据后发现，如果新法案确实做到遏制中国复制美国的AI模型，美国还可将优势再拉长约两个半月。
+
+这份评估获得受访的美国前国安官员和AI专家认同。曾在拜登执政时期担任商务部长、主导对华科技销售限制的雷蒙多（Gina Raimondo）告诉《纽约时报》，她很高兴国会和特朗普政府已开始采取行动，但表明这些管制“本应更早出台”。
+
+她说：“全球AI竞争是世界最重要的科技竞赛，而出口管制为我们赢得这场竞赛争取了时间。这些措施将有助于扩大美国在AI模型开发上的领先优势，但我们谈的是几个月，而不是几年，每一天都很关键。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67bd134b59f9c7c9066485553d9c3ef90a6ffeca34cb7567503b277bc99b13fa&q=75"></div><p align="center"><em>特朗普将签对华晶片出口管制法案四大看点</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>中国贸促会反对美收紧晶片出口管制 批借国安维护技术垄断</em></p>
+
+获取算力和英伟达生产的最先进晶片，在很大程度上决定了新AI模型开发和训练的速度。专家指，美国的对手正在利用AI开发新型网络攻击、加密破解和军事能力。如果美国继续保持领先，就能率先发现漏洞，并先对手一步开发出新的防御手段。
+
+但另一方面，反对限制对华出口的人士长期以来则主张，向中国出售晶片才是更好的策略，因为中国已在全力研发自己的晶片，更严格的管制很可能会加快这一进程。
+
+不过，制造先进晶片难度极高，新法案除了将限制英伟达的Blackwell等先进晶片出口，还将收紧对华出售晶片制造设备，并要求贸易伙伴与美国的政策步伐一致，这可能让中国研制先进晶片的进程难上加难。
+
+华盛顿智库科技与治国方略中心（Center for Technology and Statecraft ）估计，在中国安装的晶片中约有38%是走私而来，而中国企业使用的AI算力中，约三分之一来自海外远程访问。
+
+曾在美国国家安全局担任高级AI官员，现任华府智库外交关系协会AI高级学者阮荣（Vinh Nguyen）认同，随着晶片管制和执法的加强，美国在AI领域约六个月的领先优势可能进一步扩大。
+
+但他指出，在把AI融入核心国防和科技产业，以及社会更广泛层面上，中国已远超美国。中国民间普遍对AI前景充满热情，美国人则担忧AI造成经济失序并威胁人类生存，数据中心建设也遭受强烈抵制。
+
+阮荣认为，AI在中国更广泛的采用很可能转化为更高的生产力并提升风险管理，这些进展比单纯的能力突破更为重要。
+
+他说：“如果美国拥有前沿优势却没有人愿意用它，又有何用？我们可以在排行榜上宣称领先，却还没有让AI去治愈疾病，或找到在战场上获得绝对优势的新方法。”
+
+標籤：人工智能、英伟达、中美科技战、晶片、AI
 
 
 ---
@@ -3345,69 +3399,3 @@ Wow prayers to the Miami Heat dancer. Hope she is okay🙏 pic.twitter.com/2avIU
 泛太平洋在接到旗下门店报告后，于10月18日报警。警方通过闭路电视画面及其他途径锁定了嫌犯身份。
 
 標籤：日本、超市、中国人
-
-
----
-### 战火推高油气价 今年全球额外能源支出达8830亿新元
-
-*2026-12-26 18:24｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8770ab910a6f2c15c784aa2f7d8f53bde032b705aeb5f84b8b1485f476ad583%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>9月17日，在波兰波罗的海海域，由波兰国有能源企业ORLEN和加拿大电力公司Northland Power合资建设的海上风电场在如火如荼施工中。今年伊朗战争和俄乌战事推高各国能源支出，也促使各国加紧推进能源多元化，降低对化石燃料的依赖。 （路透社）</em></p>
-
-（伦敦讯）最新分析显示， 伊朗战争与乌克兰袭击俄罗斯炼油厂推高国际能源价格 ，今年全球原油、天然气和精炼燃料进口国的能源支出，比预期多出6800亿美元（约8830亿新元）。
-
-据英国《金融时报》报道，芬兰智库能源与清洁空气研究中心的数据显示，欧盟、中国和印度的额外能源支出最为沉重。
-
-反观，美国则是最大受益者，因能源价格走高而增加收入约720亿美元。俄罗斯是第二大受益者，获得520亿美元的额外净收益，但这一数字计入了部分经俄罗斯港口出口的哈萨克斯坦石油。
-
-世界能源理事会秘书长威尔金森指出，能源廉价且易得的时代已经结束，即使油气价格回落，全球能源成本仍可能居高不下，因为能源系统承受了多重冲击，未来还须投入资金加强抵御网络袭击、气候风险和冲突的能力。
-
-国际能源署（IEA）警告，今年油气与燃料供应遭受的冲击，程度远超1970年代的历次石油危机。在供应最吃紧时，全球石油日产量减少逾1600万桶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65244f5e5f3a0c07b4332134bd78741b1040d756c61c4d0081f1e88f81c8076d&q=75"></div><p align="center"><em>特朗普称格陵兰岛即将展开大规模油气及矿产勘探</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd283268fb7aa152742f2e34e293e2072b03aa962d8b242c1548be17cceae58a&q=75"></div><p align="center"><em>美国向中东部署更多爱国者系统保护油气设施</em></p>
-
-美伊战争 爆发之初，尽管伊朗封锁霍尔木兹海峡，但当时石油市场库存充足，加上国际能源署成员国同意释出4亿桶战略石油储备，一定程度上减轻了供应冲击。然而，到了9月和10月，能源进口国承受的压力最为显著。
-
-能源与清洁空气研究中心估算，3月至12月间，全球燃料额外进口成本平均每天达22亿美元，10月更创下单月1050亿美元的高峰。
-
-虽然目前油价已从今年高点回落，但随着北半球入冬，12月液化天然气的额外进口成本估计高达190亿美元，是6月的四倍。
-
-欧洲央行行长拉加德12月17日也指出，始于3月的能源冲击在近几个月表现得更为持久，其全面影响仍在持续发酵。
-
-面对能源价格高涨，多数进口大国并未显著削减化石燃料需求。中国是例外，在今年早些时候将原油进口量减少近半，转而动用自身庞大的石油储备。
-
-国际能源署11月发布的年度展望报告指出，这场危机对各国的冲击极不平均，较贫穷的国家有时难以和其他国家竞购能源。多国政府试图通过补贴减轻消费者负担，如今却陷入高额补贴带来的财政压力。
-
-例如，埃及今年的额外能源进口支出达80亿美元，约占国内生产总值（GDP）2%，埃及政府12月将燃料价格上调10%。印度尼西亚也考虑明年调高燃料价格30%，这将是五年来首次涨价。
-
-国际能源署说，这场危机推动各国调整长期能源政策。波斯湾产油国正兴建可绕开霍尔木兹海峡的输油管道，并在出口目的地建造储油设施。油气进口国则加速推进能源多元化，降低对化石燃料的依赖。
-
-標籤：能源、能源安全、化石燃料
-
-
----
-### 印控克什米尔大雪与雪崩 至少七人死亡
-
-*2026-12-26 18:14｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F34aaad9ab7eeb15ef285401c150c28a7ba1c5f6e31a45e8a0f030a6342706108%3Fo%3Dzbimg%26oloc%3Dse&q=55"></div><p align="center"><em>12月25日，查谟和克什米尔夏季首府斯利那加（Srinagar）的民众在雪中通勤。 （法新社）</em></p>
-
-印度 控制的克什米尔地区发生雪崩，造成至少七人死亡。恶劣天气也导致喜马拉雅山区这个颇受欢迎的旅游胜地交通中断。
-
-法新社引述当地官员星期六（12月26日）报道，克什米尔北部图莱勒（Tulail）地区发生雪崩，造成包括一名四岁孩童在内的三人丧命；另有四人在巴尼哈尔（Banihal）镇附近因汽车被巨石击中而身亡。
-
-查谟和克什米尔首席部长阿卜杜拉（Omar Abdullah）的办公室发表声明说，图莱勒的搜救行动仍在进行，以寻找一名仍然失踪的女童，巴尼哈尔事故中的伤者则已被送往医院接受治疗。
-
-大雪和持续降雨已导致克什米尔地区各地的交通和基本服务中断。当局已暂停当地主要机场的航班、停运列车服务，并暂时叫停前往瓦伊什诺德维（Vaishno Devi）神庙的大型印度教朝圣活动。
-
-阿卜杜拉下令官员优先清理被积雪封堵的道路，恢复水电供应，并确保受灾地区民众能够获得医疗服务和食物。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff64e9019a475cf8f5e49a39f7f4c026ee7b48d7ef26bf3c91ea682e191123828&q=75"></div><p align="center"><em>印度尼泊尔暴雨洪灾造成70死 10人遭雪崩掩埋失踪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4612718f21549f55c912c384d7a56eece2a4478398fdeacb9c1651625898239&q=75"></div><p align="center"><em>智利安第斯山脉雪崩 造成三死四伤</em></p>
-
-12月和1月通常是克什米尔最寒冷的月份，喜马拉雅山高海拔地区此时往往被大雪覆盖。与此同时，冬季也是当地吸引游客的重要季节，来自印度各地的数十万名旅客会前往当地，欣赏银装素裹的雪景、体验冬季运动。
-
-標籤：印度、克什米尔地区、喜马拉雅山

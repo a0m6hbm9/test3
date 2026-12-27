@@ -154,32 +154,6 @@ Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media
 
 
 ---
-### Dua mangsa tersepit dalam kemalangan empat kenderaan di Lundu
-
-*2026-12-26 02:18｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-LUNDU-JBPM-KEMALANGAN.jpg&q=75"></div>
-
-LUNDU, 26 Dis: Empat individu cedera dalam kemalangan jalan raya membabitkan empat kenderaan di Jalan Lundu-Sematan, Kampung Titi Akar, malam tadi.
-
-Dalam kejadian itu, dua mangsa, masing-masing lelaki dan wanita berusia 62 dan 51 tahun, berjaya dikeluarkan oleh orang awam sebelum ketibaan pasukan bomba.
-
-Bagaimanapun, dua lagi mangsa berusia 32 dan 28 tahun didapati masih tersepit di dalam sebuah kereta Perodua Bezza.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu pada jam 7.19 malam sebelum sepasukan anggota dari Balai Bomba dan Penyelamat (BBP) Lundu tiba di lokasi enam minit kemudian.
-
-“Anggota bomba menjalankan operasi menyelamat menggunakan peralatan khas bagi mengeluarkan kedua-dua mangsa yang tersepit di bahagian pemandu dan penumpang hadapan.
-
-“Kesemua empat mangsa kemudian diberikan rawatan awal oleh pasukan perubatan sebelum dihantar ke Hospital Lundu menggunakan ambulans Kementerian Kesihatan Malaysia (KKM) dan Unit Emergency Medical Rescue Services (EMRS) JBPM untuk rawatan lanjut,” kata kenyataan itu.
-
-Operasi menyelamat melibatkan lima anggota BBP Lundu dengan bantuan sebuah jentera CFRT dan sebuah unit EMRS, selain kerjasama Polis Diraja Malaysia (PDRM) serta KKM.
-
-Pasukan bomba turut menjalankan kerja-kerja pembersihan sisa kemalangan di atas jalan raya bagi memastikan keadaan lokasi selamat.
-
-Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 malam.- TVS
-
-
----
 ### Polis rampas 31.40 gram Erimin 5 di Jalan Song
 
 *2026-12-26 04:17｜TVS*

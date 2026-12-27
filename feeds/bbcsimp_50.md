@@ -4,9 +4,9 @@
 
 BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fb2/live/287d2020-fe00-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張合成影像，顯示一個地球儀位於層架邊緣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fb2%2Flive%2F287d2020-fe00-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，顯示一個地球儀位於層架邊緣</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ca1b/live/724a19b0-fe00-11f1-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fca1b%2Flive%2F724a19b0-fe00-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div>
 
 過去60年我為BBC報導國際事務，如果說，這個經歷教會了我一件最重要的事，那就是不要以為明天必然會和昨天一樣。世界可能在毫無預警的情況下徹底改變。
 
@@ -28,7 +28,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 沙波斯基那場措辭失當的宣布發表後短短數小時，柏林圍牆便不再是東西德之間的屏障。人們爬上圍牆，在牆頂跳舞慶祝。到了翌晚，我也成為他們的一員。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/669f/live/c0bfeff0-fe02-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1989年11月9日，德國年輕人拿著鐵鎚與鑿子，敲打其中一段柏林圍牆。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F669f%2Flive%2Fc0bfeff0-fe02-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>1989年11月9日，德國年輕人拿著鐵鎚與鑿子，敲打其中一段柏林圍牆。</em></p>
 
 圖像加註文字， 柏林圍牆的倒塌讓許多人感到意外。
 
@@ -76,7 +76,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 按照薄熙來當年對我所說的話，這正是中國領導層缺乏安全感的原因。他們既擔心基層民眾的抗議，也對最高權力層內部的反對勢力感到不安。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p07bxm5f.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 一場學生運動，為何以武力鎮壓結尾？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp07bxm5f.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 一場學生運動，為何以武力鎮壓結尾？</em></p>
 
 1989年5月的天安門示威令中國陷入長達數星期的癱瘓。中國領導人鄧小平直到派遣軍隊在6月4日進行屠殺後，才重新掌握局勢。（如今，親中宣傳人士經常聲稱，這場屠殺是西方媒體捏造的。事實並非如此：那個可怕的晚上， 我就在天安門廣場和長安街 ，親眼目睹數十人在我面前被殺。）
 
@@ -84,7 +84,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 試想，如果普里戈津的部隊當時繼續向莫斯科進發，結果又會如何？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fafb/live/1d22a4d0-fe04-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄羅斯總統普京與中國國家主席習近平於2026年11月在亞太經濟合作會議（APEC）峰會上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffafb%2Flive%2F1d22a4d0-fe04-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>俄羅斯總統普京與中國國家主席習近平於2026年11月在亞太經濟合作會議（APEC）峰會上。</em></p>
 
 圖像加註文字， 普京與習近平皆未指定接班人。
 
@@ -128,13 +128,85 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 
 ---
+### 芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈
+
+*2026-12-27 02:33｜喬·因伍德（Joe Inwood）*
+
+芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6630%2Flive%2Fdca7bb10-012e-11f2-b23c-992667df8a33.jpg.webp&q=75"></div><p align="center"><em>芬蘭國防部長哈卡寧身穿深藍色西裝、繫着藍色領帶，在麥克風前發言。</em></p>
+
+圖像加註文字， 芬蘭國防部長哈卡寧表示，當局已展開調查。
+
+圖像來源， EPA-EFE/REX/Shutterstock
+
+芬蘭指控一架俄羅斯軍機侵犯其領空。就在數小時前，芬蘭當局宣佈，兩天前擊落的一個不明飛行物極有可能是俄羅斯導彈。
+
+芬蘭國防部表示，最新一宗涉嫌侵犯領空的事件發生在南部城市波爾沃（Porvoo）附近的芬蘭灣上空。
+
+國防部長安蒂·哈卡寧（Antti Häkkänen）表示，芬蘭「嚴肅看待這宗涉嫌侵犯領土的事件」，並已立即展開調查。
+
+相比之下，12月23日發生的事件可能更為嚴重。當天，一個如今被認為是俄羅斯Kh-101巡航導彈的飛行物進入芬蘭領空。
+
+芬蘭空軍隨即出動F/A-18「大黃蜂」戰鬥機追蹤該飛行物，並在哈武卡邁基（Havukkamäki）的空曠鄉郊地區上空將其擊落。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4382%2Flive%2Ffacc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg.webp&q=75"></div><p align="center"><em>一張航拍照片顯示芬蘭戰鬥機擊落無人機後的墜落地點。森林中央出現橙色火球，上方升起大量濃煙。</em></p>
+
+圖像加註文字， 芬蘭空軍提供的照片顯示，無人飛行物在哈武卡邁基被攔截後的情況。
+
+圖像來源， The Finnish Air Force/Reuters
+
+據信，這是第二次世界大戰以來，芬蘭首次在其領空擊落不明飛行物。
+
+芬蘭空軍司令蒂莫·赫拉寧（Timo Herranen）少將表示，按照該飛行物的飛行路線，它原本將飛越芬蘭其中一個最重要的彈藥庫。
+
+他在記者會上還表示，俄羅斯航空交通管制部門在該飛行物進入芬蘭領空之前，曾向芬蘭同行發出警告。
+
+芬蘭總統亞歷山大·斯圖布（Alexander Stubb）在社交媒體上表示，這宗事件「極其嚴重，且極不尋常」。不過，他表示，根據他的判斷，「芬蘭並未面臨軍事威脅」。
+
+芬蘭的盟友迅速譴責侵犯領空的行為。北約秘書長馬克·呂特（Mark Rutte）表示，這是俄羅斯入侵烏克蘭所引發的「又一起危險事件」。歐盟外交與安全政策高級代表卡婭·卡拉斯（Kaja Kallas）則形容，這是莫斯科一連串日益增多的「魯莽挑釁行為」中的最新一例。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff971%2Flive%2F6c0c2590-fee4-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>地圖顯示芬蘭中部哈武卡邁基的位置（紅底白字位置），芬蘭軍方在當地擊落了一個無人飛行物。該地位於芬蘭首都赫爾辛基以北約400公里，距離芬蘭與俄羅斯的邊境以西約180公里。</em></p>
+
+芬蘭外交部長埃琳娜·瓦爾托寧（Elina Valtonen）接受BBC訪問表示，北約將加強東翼和北翼的防禦。
+
+她還表示，芬蘭將與北約其他成員國「密切合作」，並透露已與英國外交大臣文立彬（Ed Miliband）取得聯繫。
+
+瓦爾托寧說：「我認為目前的局勢十分關鍵，聯盟內每一個成員國都必須確保我們加強防禦和威懾能力。」
+
+俄羅斯尚未就這兩宗事件發表評論，但芬蘭當局已召見俄羅斯駐芬蘭大使。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F772e%2Flive%2Fe61bdca0-014a-11f2-b31d-41f86b6a9378.jpg.webp&q=75"></div><p align="center"><em>瓦爾托寧身穿灰色開襟毛衣，圍着有圖案的圍巾，在室內面對鏡頭發言。</em></p>
+
+圖像加註文字， 瓦爾托寧警告，導彈若擊中芬蘭，可能造成嚴重破壞。
+
+芬蘭國會國防委員會主席海基·奧托（Heikki Autto）表示，俄羅斯自2022年起全面入侵烏克蘭，導致「歐洲各地出現各種危險情況」。
+
+不過，他在BBC第四電台《今日》（Today）節目中表示，目前沒有任何證據顯示最新一宗涉嫌侵犯領空的事件是蓄意為之，芬蘭政府也不認為國家面臨「任何迫在眉睫的威脅」。
+
+然而，國防情報公司賽比林（Sibylline）首席執行官賈斯汀·克倫普（Justin Crump）認為，導彈飛入芬蘭境內最有可能的解釋，是俄羅斯蓄意挑釁。
+
+他告訴BBC，一枚「配備相當先進電子系統的較新型導彈」不太可能以這種方式偏離航線，尤其是其飛行路線「將途經芬蘭的主要軍火庫，如果將這條路線延伸得足夠遠，甚至會抵達挪威軍方總部」。
+
+克倫普認為，更有可能的情況是，俄羅斯蓄意讓導彈飛入芬蘭境內，藉此測試對方的防禦能力和決心，同時避免局勢升級。
+
+他說，掌握北約空防系統、在芬蘭上空應對威脅所需的時間，以及北約能多快作出反應等大量資訊，「對俄羅斯而言非常有用」，而俄方同時仍可合理地否認這是蓄意行為。
+
+近年來，有關俄羅斯在歐洲發動「灰色地帶戰爭」或「混合戰爭」的警告日益增多，包括德國萊比錫機場發現載有爆炸物的無人機，以及國防設備生產設施涉嫌成為縱火和破壞陰謀的目標。
+
+克倫普認為，俄羅斯的最終目標是「通過接連發生的大量小型事件，令我們的決策陷入癱瘓，直至我們再也無法判斷甚麼程度的行為才算越過紅線」。
+
+標籤：俄羅斯、芬蘭、北大西洋公約組織、軍事、軍事設施、欧洲、俄烏戰爭
+
+
+---
 ### 從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種
 
 *2026-12-26 05:21*
 
 每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/39b9/live/7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F39b9%2Flive%2F7f96f390-fd56-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>生物學家寶拉·諾加萊斯－阿斯庫蘭茲在玻利維亞安第斯雲霧森林地區的 Senda Verde 野生動物保護區的籠子裡觀察新發現的 Leopardus tilcayo Tigrino，它長約45厘米，重量僅1.36公斤。</em></p>
 
 圖像加註文字， 寶拉·諾加萊斯－阿斯庫蘭茲（Paola Nogales-Ascarrunz）領導了一項研究，確認 Tigrino 為一種獨立的虎貓物種。
 
@@ -146,7 +218,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 但他們萬萬沒想到，差不多十年後，這隻曾經的家庭寵物竟會成為一個全新科學分類的首個成員——蒂爾卡約虎貓（Leopardus tilcayo）——一個超過一個世紀以來首次被發現的現存野生貓科動物新物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9cc2/live/fe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9cc2%2Flive%2Ffe010da0-fd57-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新發現的「蒂爾卡約虎貓」（Leopardus tilcayo）體長約 45 公分，體重僅 1.36 公斤；牠正漫步於玻利維亞安地斯山脈雲霧森林區（尤恩加斯地區）的「森達維德野生動物保護區」（Senda Verde Wildlife Sanctuary）地面上。</em></p>
 
 圖像加註文字， 蒂格里諾長約45公分，重量僅1.36公斤。
 
@@ -164,7 +236,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 2026年，諾加萊斯－阿斯庫蘭茲及其團隊發表研究報告，指出蒂爾卡約虎貓早在140萬年前，已經演化成一個獨立物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/95b5/live/85824f70-fd65-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F95b5%2Flive%2F85824f70-fd65-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一種鮮豔紅橙色的八放珊瑚，由米歇爾·泰勒博士博士所屬「海洋普查科學網絡」（Ocean Census Science Network）在南大西洋馬德普拉塔（Mar del Plata）海底峽谷的考察行動中所發現。</em></p>
 
 圖像加註文字， 一種鮮豔的紅橘色八放珊瑚，是2026年9月南大西洋馬德普拉塔（Mar del Plata）海底峽谷探勘中發現的57個物種之一。
 
@@ -180,7 +252,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 「物種多樣性是描述一個地區生物多樣性的基本方式，而這些知識亦有助制定海洋保護及保育措施。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db99/live/b5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdb99%2Flive%2Fb5e41030-fd66-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在一次為期三週的科學考察中，人們在安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原上發現了一種裝甲蟋蟀。此次考察由保護生態學家羅布·泰勒（Rob Taylor）領導，旨在執行「荒野計畫」（Wilderness Project）的相關任務。</em></p>
 
 圖像加註文字， 這種裝甲蟋蟀是在一趟為期三週、前往安哥拉偏遠的利西馬·利亞·姆沃諾（Lisima Lya Mwono）高原的科學考察行程中被發現的，牠會捕食其他昆蟲。
 
@@ -194,7 +266,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 泰勒說：「他們非常熟悉當地的動植物，也清楚知道應該會找到哪些物種。他們能夠辨認出不尋常的生物，而且往往一眼就能察覺。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c252/live/fbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc252%2Flive%2Ffbd43330-fdb2-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>在「荒野計畫」（Wilderness Project）一趟前往安哥拉偏遠的「利西馬·利亞·姆沃諾」（Lisima Lya Mwono）高原、為期三週的科學考察行程中，留著鬍子的保育生態學家羅伯·泰勒（Rob Taylor）——他身穿短褲、手持相機——與一名同事蹲在洞穴內，注視著一隻蝙蝠。</em></p>
 
 圖像加註文字， 泰勒表示，探險往往需要經歷漫長而艱辛的旅程。
 
@@ -208,7 +280,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 泰勒補充，待樣本的基因研究完成後，當中許多標本將會送回安哥拉，供日後科學研究使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b8bb/live/e456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb8bb%2Flive%2Fe456dff0-fd6c-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>兩隻巴布亞企鵝在雪地上並肩行走。</em></p>
 
 圖像加註文字， 科學家長期以來一直在爭論巴布亞企鵝究竟有多少個物種或亞種。
 
@@ -220,7 +292,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 這是逾一個世紀以來首次發現新的企鵝物種。新命名的物種學名為東南方巴布亞企鵝（Pygoscelis kerguelensis），除了體型和叫聲略有不同，外形幾乎與其他巴布亞企鵝一模一樣。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/503b/live/fe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F503b%2Flive%2Ffe71c670-fd7b-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>這張合成影像呈現了多個元素：創作歌手泰勒絲（Taylor Swift）——她戴著長款彩色耳環，並以金髮紅唇的招牌造型亮相；一種新發現、屬於「Swiftiephylus」屬的澳洲植食性昆蟲——其外觀呈淡黃色，並帶有紅色斑紋；以及加州大學河濱分校（University of California, Riverside）的莎拉·施羅德（Sarah Schroeder），畫面背景則位於加州的優勝美地國家公園（Yosemite National Park）。</em></p>
 
 圖像加註文字， 加州大學河濱分校的莎拉·施羅德（右）表示，針對昆蟲的研究遠少於哺乳動物。
 
@@ -238,7 +310,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 她向BBC表示：「相比之下，哺乳類動物估計已有95%的物種被辨認出來，約有6,700種；但昆蟲目前只有3%至20%的物種獲得正式描述。我們估計，仍有500萬至3,000萬種昆蟲尚未被科學界發現。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d7c/live/81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d7c%2Flive%2F81f8dbc0-fd7f-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>在玻利維亞安地斯雲霧森林地區永加斯的森達維德野生動物保護區新發現的豹紋虎貓蒂格里諾，長約45厘米，體重僅1.36公斤。</em></p>
 
 圖像加註文字， 諾加萊斯－阿斯庫蘭茲希望能在野外發現一隻蒂爾卡約虎貓。
 
@@ -262,7 +334,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3bf/live/0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3bf%2Flive%2F0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp&q=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
 
 圖像加註文字， 劇中三位主角：阿拉貝拉·史坦頓飾演妙麗·格蘭傑、多明尼克·麥克勞克林飾演哈利·波特，以及阿拉斯泰爾·史陶特飾演榮恩·衛斯理。
 
@@ -290,7 +362,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 編劇也為霍格華茲校長鄧不利多（Dumbledore）創作了一條全新的故事線，讓他在劇中嘗試破解一道棘手的難題。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c8d/live/394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c8d%2Flive%2F394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp&q=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
 
 圖像加註文字， 身穿霍格華茲魔法學校制服的《哈利波特》粉絲珍妮弗·佩羅認為，新版電視劇更忠於原著。
 
@@ -310,7 +382,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 她說，她很喜歡劇集中有關妙麗家庭生活的新情節，這些都是原著沒有的內容。電視劇也有更多空間呈現電影版無法容納的細節。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c4d9/live/b6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc4d9%2Flive%2Fb6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp&q=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
 
 圖像加註文字， 12歲的《哈利波特》粉絲安娜斯塔西婭很喜歡新版電視劇，認為新版哈利和妙麗更容易讓人產生共鳴。
 
@@ -338,7 +410,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 「演員們生活在一個不可思議的平行世界。他們在攝影棚裏上學，每天都在霍格華茲的片場度過，」他說，位於英格蘭赫特福德郡的片場實際上是一幢按照霍格華茲的模樣建造、可以在裏面自由走動的建築物。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prhckw.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prhckw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
 
 不過，並非所有人都是《哈利波特》的粉絲。《每日郵報》（Daily Mail）的劇評指出：「對於一般觀眾，尤其是較年輕的觀眾而言，這一切可能有點太多了。」
 
@@ -366,7 +438,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 這名作家近年因在性別認同議題上直言不諱而受到關注。她表示自己是在捍衛女性權利，並否認有關她歧視跨性別者的指控。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d920/live/5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd920%2Flive%2F5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp&q=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
 
 圖像加註文字， 珍妮特·麥提爾飾演的麥教授帶領一眾學生走進霍格華茲的餐廳。這是華納兄弟利維斯登攝影棚內新搭建的場景。
 
@@ -387,6 +459,84 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 「我們已經有了主題樂園、《哈利波特》專賣店和各種衍生作品。但我們這些深愛哈利魔法世界的人，自從踏進這個世界，就從未想過要離開。」
 
 標籤：Harry Potter、J.K.羅琳、電視、娛樂、文化
+
+
+---
+### 中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實
+
+*2026-12-25 10:08*
+
+中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F52bc%2Flive%2F1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
+
+圖像加註文字， 中國遊客在俄羅斯旅遊。圖中並非被罰款遊客。
+
+一名中國遊客在俄羅斯遠東城市符拉迪沃斯托克（Vladivostok；中國舊稱「海參崴」）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布（122美元；803元人民幣；4,006元新台幣）。
+
+據俄羅斯財經報章《生意人報》（Kommersant）及遠東地方媒體PrimaMedia報道，這名來自中國黑龍江省的男子，俄文姓名音譯為范金宇（Фань Цзиньюй，中文姓名未獲確認），在微信發布影片，將俄羅斯遠東地區稱為「歷史上的中國領土」。
+
+法院公開文件顯示，這條影片被俄方專家鑑定為「試圖透過俄羅斯遠東地區不再屬於中國，激發中國人的民族羞恥感」，影片將當地俄羅斯居民描述為「中國土地的佔領者」。
+
+截至發稿，BBC中文未能獨立核實影片內容，中國官方亦尚未就這宗案件公開表態。公開判決亦未交代影片的確切發布地點、微信帳號或俄方如何取得影片，也未詳細說明跨境網絡言論的司法管轄依據。
+
+香港時事評論員劉銳紹對BBC中文指出，北京可能傾向透過外交渠道低調處理，以免影響中俄關係，但這也可能引起中國民間的不滿。對於中國媒體至今鮮有報道此事，他認為，這可能與官方尚未對事件作出明確定調有關，而不單純是俄語新聞未被中國媒體注意到。
+
+對不少中國人而言，符拉迪沃斯托克並非一座普通的俄羅斯城市。這座港口的歷史歸屬，至今仍不時在中國社交媒體上引發爭論。
+
+12月10日，符拉迪沃斯托克列寧區法院裁定，這名在俄旅遊的中國男子違反《俄羅斯聯邦行政違法法典》中有關外國公民公開煽動仇恨或敵意的規定。
+
+法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
+
+男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
+
+值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb766%2Flive%2F2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp&q=75"></div><p align="center"><em>海參崴風光</em></p>
+
+符拉迪沃斯托克位於俄羅斯遠東地區，是俄羅斯太平洋沿岸的重要港口，也是太平洋艦隊司令部所在地。
+
+這座城市在中國被稱為「海參崴」，原屬清朝領土。1858年及1860年，清政府先後與沙俄簽訂《璦琿條約》及《中俄北京條約》，將包括海參崴在內的大片東北領土割讓予俄國。
+
+此後，海參崴一直由俄羅斯管轄。冷戰期間，中蘇關係一度惡化，兩國邊界問題長期懸而未決。直至蘇聯解體後，中俄逐步解決邊界爭議，並於2008年完成剩餘邊界的勘界工作。如今，兩國官方均承認海參崴屬於俄羅斯。
+
+然而，領土爭議在外交層面告一段落，並不意味着相關歷史記憶也隨之消失。
+
+2023年，中國海關總署宣布，允許吉林省內貿貨物經符拉迪沃斯托克港中轉，再運往中國東南沿海港口。消息引發網民熱議，部分自媒體甚至以「163年後，中國重獲海參崴出海口」為標題報道。
+
+華東師範大學俄羅斯研究中心副主任張昕當時接受 BBC中文採訪 指出，類似安排早在2007年已存在，此次只是擴大適用範圍，並不涉及俄羅斯讓渡主權。他認為，海參崴回歸中國在現實中的「可能性為零」。
+
+劉銳紹接受BBC中文採訪時則指出，雖然中俄多年來持續談判邊界問題，並宣布基本解決爭議，但相關談判的具體細節未有完全向公眾交代。他認為，這使部分中國民眾仍按照過去的歷史認知，理解海參崴的領土歸屬。
+
+他表示，中俄邊界問題的處理，始終受到兩國外交關係影響。雙方關係友好時，往往傾向尋求共識，對於難以解決的分歧則可能暫時擱置。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1da7%2Flive%2F3361d660-0045-11f2-857b-116d6e26972c.jpg.webp&q=65"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
+
+圖像加註文字， 中國小學生身著紅軍服參加海參崴紀念二戰勝利81周年的國際兒童遊行。
+
+海參崴在部分中國人，尤其是東北地區民眾的歷史記憶中，具有特殊的象徵意義。
+
+在抖音平台上，圍繞「海參崴」的討論中，不乏「為什麼香港能回歸，但是海參崴不能？」、「海參崴是中國人心裏的痛」等說法。
+
+對這些網民而言，海參崴不僅是一座俄羅斯港口，也象徵近代中國失去的領土。中國歷史教科書長期將《璦琿條約》及《中俄北京條約》列為不平等條約，使這段歷史成為中國近代國恥敘事的一部分。
+
+2020年，俄羅斯駐華大使館在微博發文紀念符拉迪沃斯托克建城160周年，並提及城市名稱意為「統治東方」，引發中國網民及部分媒體人士批評。《南華早報》當時報道了這場爭議，反映中國民間的歷史情緒與中俄現實外交關係之間的張力。
+
+今年5月，數十名來自浙江義烏的中國小學生，身穿仿中國紅軍軍服，參加海參崴紀念二戰勝利81周年的國際兒童遊行，再次引發爭議。
+
+部分中國網民批評，讓中國兒童在昔日割讓的土地上參加俄羅斯閱兵，是遺忘歷史屈辱；但也有人認為，中俄同為二戰反法西斯盟友，共同紀念戰爭勝利並無不妥。
+
+《人民日報》社主管的《平安校園》雜誌其後發文批評，稱外交再務實，也不能將「民族尊嚴和歷史記憶一起賤賣」。文章隨後被刪除，其他批評活動的網絡文章亦遭刪除。
+
+持續不斷的民間爭議實際上呈現了焦慮的民間情緒，儘管中俄官方已經確認現有邊界，海參崴的歷史歸屬仍不時觸動中國民間的民族主義情緒。而這次中國遊客遭俄羅斯法院罰款，也令這種歷史記憶與現實外交之間的矛盾再次浮現。
+
+對於這次中國遊客遭罰款，劉銳紹認為，案件可能不只是一般行政執法，也可能反映俄羅斯希望透過司法程序，進一步鞏固其對現有領土歸屬的立場。
+
+「俄羅斯很希望通過這樣的案例，進一步鞏固他們過去拿了中國的土地，然後慢慢變成合法。」他說。
+
+劉銳紹指出，俄烏戰爭以來，中俄在面對美國及西方壓力時，有維持合作關係的共同利益。北京需要與莫斯科保持良好關係，因此在涉及歷史領土及中國公民權益的問題上，可能更傾向採取低調處理的方式。
+
+標籤：中國、俄羅斯、法律、旅遊、政治、中俄關係史
 
 
 ---
@@ -430,7 +580,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 他否認有關他執行出口管制不力的指控，但承認晶片「走私的確存在」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c79/live/3c61b680-005a-11f2-a018-bd4753dcd909.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>盧特尼克身穿藍色西裝、打着領帶，在麥克風前一邊發言，一邊做手勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c79%2Flive%2F3c61b680-005a-11f2-a018-bd4753dcd909.jpg.webp&q=75"></div><p align="center"><em>盧特尼克身穿藍色西裝、打着領帶，在麥克風前一邊發言，一邊做手勢。</em></p>
 
 圖像加註文字， 美國商務部長盧特尼克12月17日在國會作證。
 
@@ -466,91 +616,13 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 
 ---
-### 中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實
-
-*2026-12-25 10:08*
-
-中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-圖像加註文字， 中國遊客在俄羅斯旅遊。圖中並非被罰款遊客。
-
-一名中國遊客在俄羅斯遠東城市符拉迪沃斯托克（Vladivostok；中國舊稱「海參崴」）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布（122美元；803元人民幣；4,006元新台幣）。
-
-據俄羅斯財經報章《生意人報》（Kommersant）及遠東地方媒體PrimaMedia報道，這名來自中國黑龍江省的男子，俄文姓名音譯為范金宇（Фань Цзиньюй，中文姓名未獲確認），在微信發布影片，將俄羅斯遠東地區稱為「歷史上的中國領土」。
-
-法院公開文件顯示，這條影片被俄方專家鑑定為「試圖透過俄羅斯遠東地區不再屬於中國，激發中國人的民族羞恥感」，影片將當地俄羅斯居民描述為「中國土地的佔領者」。
-
-截至發稿，BBC中文未能獨立核實影片內容，中國官方亦尚未就這宗案件公開表態。公開判決亦未交代影片的確切發布地點、微信帳號或俄方如何取得影片，也未詳細說明跨境網絡言論的司法管轄依據。
-
-香港時事評論員劉銳紹對BBC中文指出，北京可能傾向透過外交渠道低調處理，以免影響中俄關係，但這也可能引起中國民間的不滿。對於中國媒體至今鮮有報道此事，他認為，這可能與官方尚未對事件作出明確定調有關，而不單純是俄語新聞未被中國媒體注意到。
-
-對不少中國人而言，符拉迪沃斯托克並非一座普通的俄羅斯城市。這座港口的歷史歸屬，至今仍不時在中國社交媒體上引發爭論。
-
-12月10日，符拉迪沃斯托克列寧區法院裁定，這名在俄旅遊的中國男子違反《俄羅斯聯邦行政違法法典》中有關外國公民公開煽動仇恨或敵意的規定。
-
-法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
-
-男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
-
-值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b766/live/2ef46a20-0045-11f2-9009-1d72067ed471.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>海參崴風光</em></p>
-
-符拉迪沃斯托克位於俄羅斯遠東地區，是俄羅斯太平洋沿岸的重要港口，也是太平洋艦隊司令部所在地。
-
-這座城市在中國被稱為「海參崴」，原屬清朝領土。1858年及1860年，清政府先後與沙俄簽訂《璦琿條約》及《中俄北京條約》，將包括海參崴在內的大片東北領土割讓予俄國。
-
-此後，海參崴一直由俄羅斯管轄。冷戰期間，中蘇關係一度惡化，兩國邊界問題長期懸而未決。直至蘇聯解體後，中俄逐步解決邊界爭議，並於2008年完成剩餘邊界的勘界工作。如今，兩國官方均承認海參崴屬於俄羅斯。
-
-然而，領土爭議在外交層面告一段落，並不意味着相關歷史記憶也隨之消失。
-
-2023年，中國海關總署宣布，允許吉林省內貿貨物經符拉迪沃斯托克港中轉，再運往中國東南沿海港口。消息引發網民熱議，部分自媒體甚至以「163年後，中國重獲海參崴出海口」為標題報道。
-
-華東師範大學俄羅斯研究中心副主任張昕當時接受 BBC中文採訪 指出，類似安排早在2007年已存在，此次只是擴大適用範圍，並不涉及俄羅斯讓渡主權。他認為，海參崴回歸中國在現實中的「可能性為零」。
-
-劉銳紹接受BBC中文採訪時則指出，雖然中俄多年來持續談判邊界問題，並宣布基本解決爭議，但相關談判的具體細節未有完全向公眾交代。他認為，這使部分中國民眾仍按照過去的歷史認知，理解海參崴的領土歸屬。
-
-他表示，中俄邊界問題的處理，始終受到兩國外交關係影響。雙方關係友好時，往往傾向尋求共識，對於難以解決的分歧則可能暫時擱置。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1da7/live/3361d660-0045-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>在一個廣場上，前面是一群中國小學生、身著紅軍服飾，後面是當地居民。</em></p>
-
-圖像加註文字， 中國小學生身著紅軍服參加海參崴紀念二戰勝利81周年的國際兒童遊行。
-
-海參崴在部分中國人，尤其是東北地區民眾的歷史記憶中，具有特殊的象徵意義。
-
-在抖音平台上，圍繞「海參崴」的討論中，不乏「為什麼香港能回歸，但是海參崴不能？」、「海參崴是中國人心裏的痛」等說法。
-
-對這些網民而言，海參崴不僅是一座俄羅斯港口，也象徵近代中國失去的領土。中國歷史教科書長期將《璦琿條約》及《中俄北京條約》列為不平等條約，使這段歷史成為中國近代國恥敘事的一部分。
-
-2020年，俄羅斯駐華大使館在微博發文紀念符拉迪沃斯托克建城160周年，並提及城市名稱意為「統治東方」，引發中國網民及部分媒體人士批評。《南華早報》當時報道了這場爭議，反映中國民間的歷史情緒與中俄現實外交關係之間的張力。
-
-今年5月，數十名來自浙江義烏的中國小學生，身穿仿中國紅軍軍服，參加海參崴紀念二戰勝利81周年的國際兒童遊行，再次引發爭議。
-
-部分中國網民批評，讓中國兒童在昔日割讓的土地上參加俄羅斯閱兵，是遺忘歷史屈辱；但也有人認為，中俄同為二戰反法西斯盟友，共同紀念戰爭勝利並無不妥。
-
-《人民日報》社主管的《平安校園》雜誌其後發文批評，稱外交再務實，也不能將「民族尊嚴和歷史記憶一起賤賣」。文章隨後被刪除，其他批評活動的網絡文章亦遭刪除。
-
-持續不斷的民間爭議實際上呈現了焦慮的民間情緒，儘管中俄官方已經確認現有邊界，海參崴的歷史歸屬仍不時觸動中國民間的民族主義情緒。而這次中國遊客遭俄羅斯法院罰款，也令這種歷史記憶與現實外交之間的矛盾再次浮現。
-
-對於這次中國遊客遭罰款，劉銳紹認為，案件可能不只是一般行政執法，也可能反映俄羅斯希望透過司法程序，進一步鞏固其對現有領土歸屬的立場。
-
-「俄羅斯很希望通過這樣的案例，進一步鞏固他們過去拿了中國的土地，然後慢慢變成合法。」他說。
-
-劉銳紹指出，俄烏戰爭以來，中俄在面對美國及西方壓力時，有維持合作關係的共同利益。北京需要與莫斯科保持良好關係，因此在涉及歷史領土及中國公民權益的問題上，可能更傾向採取低調處理的方式。
-
-標籤：中國、俄羅斯、法律、旅遊、政治、中俄關係史
-
-
----
 ### 英王聖誕文告談 AI：科技絕不能掩蓋人性光輝
 
 *2026-12-25 16:43｜更新：2026-12-25 17:09｜海倫娜·威爾金森（Helena Wilkinson）*
 
 今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw3nzm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 英王查爾斯三世2026年聖誕文告全文（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw3nzm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 英王查爾斯三世2026年聖誕文告全文（英語影片）</em></p>
 
 英王查爾斯三世（King Charles III；查理斯國王）在聖誕節文告中強調，在科技迅速發展的世界裏，頌揚人之所以為人的特質至關重要。
 
@@ -570,7 +642,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 國王說：「有時候，隨着變革步伐加快，我們周遭的社區不斷演變，我們很容易感到不安，甚至恐懼，並忽略了那些將我們團結起來的事物。」他補充說，新科技的潛力「幾乎無限，既可以帶來巨大的益處，也可以造成嚴重的傷害」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3689/live/df7ac6a0-ffcd-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（19/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3689%2Flive%2Fdf7ac6a0-ffcd-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（19/12/2026）</em></p>
 
 圖像來源， Press Association
 
@@ -592,7 +664,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 他表示，相信這些價值觀始終「恆久不變、超越時間、永世長存」，並補充說，在我們這個複雜而動盪的世界裏，有時會令人覺得這些價值觀「十分匱乏」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b54f/live/79304060-006c-11f2-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年9月17日，蘇格蘭卡姆諾克的鄧弗里斯莊園，英王查爾斯與 Nvidia 行政總裁黃仁勳一同步行前往會議場地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb54f%2Flive%2F79304060-006c-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>2026年9月17日，蘇格蘭卡姆諾克的鄧弗里斯莊園，英王查爾斯與 Nvidia 行政總裁黃仁勳一同步行前往會議場地</em></p>
 
 圖像加註文字， 英王9月在蘇格蘭鄧弗里斯莊園舉行的人工智能會議，與會者之一便是 Nvidia 行政總裁黃仁勳。
 
@@ -648,7 +720,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1821/live/c1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
@@ -660,7 +732,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a151/live/40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa151%2Flive%2F40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
 
 圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
 
@@ -674,7 +746,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbfe/live/d29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbfe%2Flive%2Fd29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp&q=40"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
 
 圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
 
@@ -700,7 +772,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e45b/live/8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe45b%2Flive%2F8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp&q=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
 
 聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
 
@@ -714,7 +786,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/477b/live/12be7760-002c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F477b%2Flive%2F12be7760-002c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
 
 圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
 
@@ -756,7 +828,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/13ea/live/eaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
 潘石屹與張欣曾是中國房地產業最知名的企業家夫婦之一。兩人於1995年共同創辦SOHO中國，2007年帶領公司在香港上市，旗下物業遍布北京、上海等主要城市。
 
@@ -774,7 +846,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 微博上，有網民支持向富豪追稅，亦有人質疑：「上面高調放出消息，給當事人和相關人施加壓力……追回錢來，也落不到我們手裡。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6201/live/1d270580-0010-11f2-8437-978ecbd89184.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國財政部照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6201%2Flive%2F1d270580-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國財政部照片</em></p>
 
 離岸信託（offshore trust）是一種依照境外法律設立的財產管理安排，通常涉及三方：將資產放入信託的委託人、負責管理資產的受託人，以及享有信託利益的受益人。
 
@@ -794,7 +866,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 「我感到的只有惶恐，錢在中國不安全，在海外也不安全，但在中國肯定不安全。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9db4/live/315557a0-0010-11f2-8437-978ecbd89184.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9db4%2Flive%2F315557a0-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
 
 中國此次加強離岸信託稅務監管，正值國內經濟增長放緩、房地產市場持續調整，以及地方財政承受壓力之際。
 
@@ -818,7 +890,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 冷寧指出，政府對離岸收入徵稅並不罕見，但中國此次新規有兩個值得注意的特點：一是相關規定具有追溯效力，而追徵年限仍存在模糊空間，為執法部門留下相當大的裁量權；二是即使納稅人尚未實際收到現金收益，也可能產生納稅義務，跨年度抵扣資本損失亦受到限制。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c2a2/live/0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>香港銀行街畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2a2%2Flive%2F0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>香港銀行街畫面</em></p>
 
 她認為，這些規定可能增加民營企業家對財產安全的疑慮。
 
@@ -834,7 +906,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 該人士透露，其父親去年曾遭地方政府追查，被要求支付數億元人民幣，否則可能面臨五年監禁，最終支付5億元人民幣結案。BBC尚未能獨立核實這一說法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1e5a/live/fc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e5a%2Flive%2Ffc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
 
 但中國加強追稅，是否能夠減少資本外流，仍是另一個問題。
 
@@ -862,7 +934,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw1f64.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 「這份寂靜令我們感到恐懼」：停火帶來的平靜，讓烏克蘭前線城市的居民感到不安。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw1f64.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「這份寂靜令我們感到恐懼」：停火帶來的平靜，讓烏克蘭前線城市的居民感到不安。（英語影片）</em></p>
 
 平安夜（12月24日）早上，俄羅斯與烏克蘭為期兩天的停火協議已生效數小時。
 
@@ -892,7 +964,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 法拉特少校說：「我們在這裡始終保持高度戰備狀態，持續進行監視，並通報敵軍任何集結動向。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>25 歲的少校羅曼·法拉特（Roman Farat）留著極短的金髮，手臂上有刺青；他身穿酒紅色上衣，坐在木桌旁，身處於一間四周掛滿迷彩布的房間內。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3b83%2Flive%2F71de7e80-ffe0-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>25 歲的少校羅曼·法拉特（Roman Farat）留著極短的金髮，手臂上有刺青；他身穿酒紅色上衣，坐在木桌旁，身處於一間四周掛滿迷彩布的房間內。</em></p>
 
 圖像加註文字， 少校法拉特（Farat）不認為停火能帶來持久的和平。
 
@@ -914,7 +986,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 當天較早時，俄羅斯與烏克蘭在白俄羅斯邊境一個過境口岸交換陣亡士兵遺體。基輔的戰俘事務機構表示，251具相信屬於烏克蘭士兵的遺體已運返烏克蘭；白俄羅斯官方媒體則報道，俄羅斯接收了22具遺體。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2526/live/cc9aac20-ffdd-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一架裝飾著五彩聖誕燈、紅色飾條與聖誕襪的四輪無人車，停放在戶外潮濕的小徑上。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2526%2Flive%2Fcc9aac20-ffdd-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一架裝飾著五彩聖誕燈、紅色飾條與聖誕襪的四輪無人車，停放在戶外潮濕的小徑上。</em></p>
 
 圖像加註文字， 在烏克蘭城市蘇梅（Sumy）——一座時刻籠罩在威脅之下的城市——也能瞥見聖誕氣息；這裡有人將四輪無人車變成了節慶餐車。
 
@@ -944,7 +1016,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 至少在這短暫的一刻，蘇梅似乎恢復了和平。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8230/live/3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8230%2Flive%2F3f988fd0-0060-11f2-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>此地圖顯示俄軍沿烏克蘭東北部邊界（鄰近蘇梅與哈爾科夫）的部署位置。粉紅色區域代表俄軍控制區，橙色區域代表宣稱控制區，紅色條紋區域則代表有限控制區。地圖亦標示俄羅斯境內的庫爾斯克與別爾哥羅德。</em></p>
 
 標籤：烏克蘭、蘇梅、俄烏戰爭、俄羅斯、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、軍事、防衛戰
 
@@ -956,7 +1028,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0e23%2Flive%2Fa956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
 
 中國上海公布新修訂的出租車 規定 ，首次將計程車與網約車納入同一法規規管，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -966,7 +1038,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F87bc%2Flive%2F67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
 
 圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
 
@@ -980,7 +1052,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F21db%2Flive%2F990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
 
 圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
 
@@ -998,7 +1070,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 但這次政府施加的壓力巨大，已直接影響市場供需，邢麟舟質疑大規模清退的必要性，並推測整治行動或許與地方財政壓力下的收入考量有關。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7fa2%2Flive%2Feb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
 
 圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
 
@@ -1014,7 +1086,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F994f%2Flive%2F26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
 
 圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
 
@@ -1030,7 +1102,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F98f5%2Flive%2F58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
 
 圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
 
@@ -1054,7 +1126,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 上海是中國首個將出租車和網約車納入同一法規管理的省市。姚迪預計，類似的措施日後亦會擴展至其他省市。他指出，隨着市場飽和、監管趨嚴，以及自動駕駛技術發展，未來產業容納新進勞工的空間將會越來越小。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba71%2Flive%2Ffc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp&q=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
 
 圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
 
@@ -1211,40 +1283,6 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 與此同時，布拉金斯卡婭表示，那對未能在法律修改前簽署合約的中國夫婦，正等待看看新一年會否放寬規定。她補充說，其他準父母沒有這樣的希望。
 
 標籤：Surrogacy、欧洲、Pregnancy、喬治亞、孩子、輔助生殖技術、生育能力、家庭、中國、烏克蘭
-
-
----
-### 「聖誕樹」星團：佳節當前NASA分享珍貴影像
-
-*2026-12-25 00:22｜安格斯·湯普森（Angus Thompson）*
-
-這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8a56%2Flive%2Ff08bc310-ff94-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>美國太空總署錢德拉X射線天文台拍攝的聖誕樹星團（NGC 2264）影像，這片星雲形似一棵掛滿閃爍裝飾品的聖誕樹</em></p>
-
-圖像加註文字， 這個宇宙結構以「假色彩」呈現，有助科學家繪製肉眼不可見波長的分布圖。
-
-圖像來源， NASA/CXC/SAO/B Meincke/L Frattare
-
-美國太空總署（NASA；美國國家航空暨太空總署／美國宇航局）應節分享了一張年輕恆星星團的影像。這個距離地球約2500光年的星團，形狀猶如一棵閃閃發光的聖誕樹。
-
-這個宇宙結構由麒麟座（Monoceros；獨角獸座）NGC 2264區域的星際氣體和塵埃組成。NGC 2264又稱「聖誕樹星團」（Christmas Tree Star Cluster），位於銀河系內。
-
-這些恆星猶如閃爍着藍色和粉紅色光芒的裝飾品，會發出X射線。繞地球運行的美國太空總署錢德拉天文台（Chandra Observatory）探測到這些射線。美國太空總署形容，錢德拉天文台是全球功能最強大的望遠鏡。
-
-美國太空總署利用一種稱為「假色彩」（false colour）的技術，呈現圍繞恆星、形似聖誕樹的星際氣體和塵埃。這項技術將可見光譜以外的波長轉換成自然光。
-
-錢德拉天文台是一座X射線望遠鏡，而許多透過這棵「聖誕樹」發出光芒的恆星，只能透過這些波長觀測到。
-
-美國太空總署表示，這些「色彩繽紛的裝飾品」其實是年輕恆星，年齡介乎100萬至500萬年。相比之下，太陽的年齡約為45億年。
-
-美國太空總署表示，部分恆星的亮度會周期性變化，而閃爍的規律能提供有關其組成的線索。
-
-該機構補充說：「望遠鏡可以探測到這些亮度變化，但變化幅度太小、速度太慢，無法產生理想的節日閃爍燈光效果。」
-
-美國太空總署每天都會發布一張影像，並表示聖誕節當天的影像將是「雪天使」。
-
-標籤：美國太空總署（NASA）、Stars、天文學、Nebula、Space、外太空、科學天地
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T02:16:06+00:00</updated>
+  <updated>2026-12-27T02:36:05+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944</id>
+    <title>Bunnings data breach could be larger than first thought, email suggests</title>
+    <updated>2026-12-27T02:36:05+00:00</updated>
+    <author>
+      <name>Dan Harrison</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"/>
+    <summary>Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.</summary>
+    <category term="Cyber Crime"/>
+    <category term="Retail Industry"/>
+    <category term="Consumer Protection"/>
+    <published>2026-12-27T02:36:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054</id>
+    <title>Woman dead and man fighting for life following house fire south of Brisbane</title>
+    <updated>2026-12-27T02:31:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054"/>
+    <summary>Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.</summary>
+    <category term="House Fires"/>
+    <published>2026-12-27T02:31:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002</id>
     <title>Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision</title>
@@ -24,7 +51,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966</id>
-    <title>18,000 customers potentially impacted by Electrolux credit card-skimming code</title>
+    <title>Electrolux says 18,000 customers' credit card details may be stolen</title>
     <updated>2026-12-27T01:41:29+00:00</updated>
     <author>
       <name>Scout Wallen</name>
@@ -181,15 +208,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702</id>
-    <title>Live: Australia in big trouble as spectacular grab lights up day two</title>
+    <title>Live: Cummins reaches half-century as Aussie tail battles after lunch</title>
     <updated>2026-12-26T22:42:23+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Josh Inglis is dismissed late in the morning session and Steve Smith removed by a brilliant catch to have New Zealand well on top of Australia on day two of the Boxing Day Test. Follow live.
+    <content type="html"><![CDATA[<p>Pat Cummins continues to battle hard with the bat as wickets fall around him on day two of the Boxing Day Test against New Zealand. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"/>
-    <summary>Josh Inglis is dismissed late in the morning session and Steve Smith removed by a brilliant catch to have New Zealand well on top of Australia on day two of the Boxing Day Test. Follow live.</summary>
+    <summary>Pat Cummins continues to battle hard with the bat as wickets fall around him on day two of the Boxing Day Test against New Zealand. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-26T22:42:23+00:00</published>
@@ -340,33 +367,5 @@
     <summary>Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.</summary>
     <category term="Sailing"/>
     <published>2026-12-26T20:34:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308</id>
-    <title>Upcycling to slow down at tree changer's South Gippsland farm</title>
-    <updated>2026-12-26T20:13:06+00:00</updated>
-    <author>
-      <name>Rachael Lucas</name>
-    </author>
-    <content type="html"><![CDATA[<p>Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308"/>
-    <summary>Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.</summary>
-    <category term="Nursery and Flower Production"/>
-    <category term="Sustainable and Alternative Farming"/>
-    <category term="Sustainable Living"/>
-    <published>2026-12-26T20:13:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656</id>
-    <title>English import takes screamer to help Stars in Boxing Day BBL upset</title>
-    <updated>2026-12-26T20:09:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656"/>
-    <summary>Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-26T20:09:49+00:00</published>
   </entry>
 </feed>

@@ -1,8 +1,28 @@
+### 古巴國家主席：古巴非常清楚面臨的挑戰　強調古巴不會投降
+
+*2026-12-27 10:34*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882970_1_20261227103434.jpg&q=75"></div>
+
+迪亞斯卡內爾表示，古巴非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直為此做準備。（法新社資料圖片）
+
+古巴國家主席迪亞斯卡內爾表示，古巴非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直為此做準備，強調古巴不會投降。 迪亞斯卡內爾出席人民政權代表大會會議時說，古巴目前不僅面臨能源封鎖等各種經濟壓力，還面臨一場針對國家未來的心理戰和輿論攻勢，古巴將一貫以智慧和冷靜應對。他又說，古巴必須在極其艱難的環境下贏得這場經濟戰，這是當前捍衛祖國和革命的最佳途徑。 美國傳媒近日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。總統特朗普日前表示，不允許古巴擁有任何可能對美國構成威脅的軍事力量，將評估是否對古巴採取軍事行動，未來幾星期作決定。
+
+
+---
+### 陳茂波回顧今年經濟屬中央支持與各界努力成果　明年開啟新篇章
+
+*2026-12-27 10:29*
+
+財政司司長陳茂波表示，2026年即將過去，即將到來的2027年，是香港回歸祖國三十周年。新的一年，外圍環境仍然充滿變數，當局會以底線思維做好準備，管理好風險，與社會各界攜手努力把握機遇，為企業開拓更大市場，為市民創造更多事業發展空間。在積極融入和服務國家發展大局的同時，為香港發展開啟新篇章。 陳茂波在網誌表示，回望年初，外圍環境變亂交織，香港經濟面對不少挑戰；在中央的堅實支持、政府與社會各界齊心打拼下，今年的經濟表現勝於預期。首三季實質本地生產總值按年增長5.1%，是五年來同期最快；全年增長預測亦上調至4.8%。 特區政府今年亦積極推動民生基建，本月初，六號幹線全線通車；10月，新皇崗口岸啟用。東鐵綫古洞站預計明年啟用，將成為香港第100個重鐵車站。公營房屋持續落成，公屋綜合輪候時間降至4.4年，是十年來的新低。 陳茂波表示，回顧這些發展成果都是在中央堅實支持下，多屆政府和全社會不懈努力的成果。他又說，香港的金融市場、法治基礎、專業服務和國際網絡，在「一國兩制」下經過多年磨練，根基日益深厚；北都由規劃進入建設，創科由科研及人才培育，逐步邁向平台建設和產業發展都是得來不易，需要不斷鞏固和提升。
+
+
+---
 ### 波蘭國防部長指疑似俄羅斯無人機在波蘭境內墜毀
 
 *2026-12-27 09:32*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882967_1_20261227093205.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882967_1_20261227093205.jpg&q=75"></div>
 
 科西尼亞克卡梅什表示，一架疑似俄羅斯無人機在波蘭東南部墜毀。（路透社資料圖片）
 
@@ -14,7 +34,7 @@
 
 *2026-12-27 08:36*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882966_1_20261227083635.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>夏蘭特為曼城建功。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882966_1_20261227083635.jpg&q=75"></div><p align="center"><em>夏蘭特為曼城建功。（路透社）</em></p>
 
 英格蘭超級聯賽在拆禮物日上演多場賽事，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。換邊後，艾根右腳射入，為侯城扳平一球。雙方之後再無進帳，握手言和。 曼城作客2:1擊敗紐卡素。開賽17分鐘，曼城前鋒夏蘭特接應隊友傳送，為球隊先建一功。去到41分鐘，積及梅菲把握機會，為主隊扳平比數。不過，比數很快就被打破，杜古在夏蘭特的助攻下，為客軍再入一球，最終以2:1奠定勝局。 積分榜，曼城賽後以34分排第2，落後踢少一場、榜首的阿仙奴3分。白禮頓33分排第3，利物浦30分緊隨其後。
 
@@ -24,7 +44,7 @@
 
 *2026-12-27 08:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882965_1_20261227082436.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882965_1_20261227082436.jpg&q=75"></div>
 
 截至早上7時半，天文台錄得最低氣溫8.8度，是入冬以來的最低紀錄。（天文台網頁圖片）
 
@@ -36,7 +56,7 @@
 
 *2026-12-27 07:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882963_1_20261227075902.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>霜凍警告取消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882963_1_20261227075902.jpg&q=75"></div><p align="center"><em>霜凍警告取消</em></p>
 
 天文台在上午7時45分，取消霜凍警告特別報告。
 
@@ -46,7 +66,7 @@
 
 *2026-12-27 07:22*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882960_1_20261227072245.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>強烈季候風信號生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882960_1_20261227072245.jpg&q=75"></div><p align="center"><em>強烈季候風信號生效</em></p>
 
 天文台在早上7時15分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過四十公里，陣風間中達烈風程度。 另外，寒冷天氣警告及霜凍警告同時生效。
 
@@ -56,7 +76,7 @@
 
 *2026-12-27 06:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882959_1_20261227065910.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882959_1_20261227065910.jpg&q=75"></div>
 
 本港今早天氣寒冷，大部分地區氣溫下降至9度左右，而高地氣溫顯著較低。（天文台網頁圖片）
 
@@ -68,7 +88,7 @@
 
 *2026-12-27 06:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882958_1_20261227062330.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882958_1_20261227062330.jpg&q=75"></div>
 
 天文台說，強烈冬季季候風正影響廣東沿岸。（港台圖片）
 
@@ -80,7 +100,7 @@
 
 *2026-12-27 05:10*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882957_1_20261227054946.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882957_1_20261227054946.jpg&q=75"></div>
 
 天文台提醒市民關顧長者及慢性病患者。（港台圖片）
 
@@ -92,7 +112,7 @@
 
 *2026-12-27 04:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882956_1_20261227062239.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾根射入為侯城扳平的一球。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882956_1_20261227062239.jpg&q=75"></div><p align="center"><em>艾根射入為侯城扳平的一球。（路透社）</em></p>
 
 英超比賽，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。 換邊後，艾根右腳射入為侯城扳平的一球。 雙方之後再無進帳，握手言和。
 
@@ -102,7 +122,7 @@
 
 *2026-12-27 04:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882955_1_20261227054822.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882955_1_20261227054822.jpg&q=75"></div>
 
 以色列指今次打擊的哈馬斯人員，策劃從約旦河西岸發動、或在當地實施針對以色列的襲擊。（路透社資料圖片）
 
@@ -114,7 +134,7 @@
 
 *2026-12-27 04:28*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882954_1_20261227054113.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882954_1_20261227054113.jpg&q=75"></div>
 
 美國佛羅里達州聖彼得斯堡市一座住宅發生兇殺案，造成4人死亡，包括疑犯在內的3人受傷。 事發在當地星期六。警方表示，一名男子當日上午報案，聲稱殺害家人。警方抵達現場後，發現3名兒童及1名成年女子因刀傷死亡，另外2名兒童被送院，情況穩定。 年約40歲的男疑犯試圖自殺，目前情況穩定。警方未公布案中各人身份及他們之間的關係。
 
@@ -124,7 +144,7 @@
 
 *2026-12-27 03:57*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882953_1_20261227053929.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天文台取消強烈季候風信號。（港台圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882953_1_20261227053929.jpg&q=75"></div><p align="center"><em>天文台取消強烈季候風信號。（港台圖片）</em></p>
 
 天文台在凌晨3時45分，取消強烈季候風信號。
 
@@ -134,7 +154,7 @@
 
 *2026-12-27 03:28*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882952_1_20261227032854.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882952_1_20261227032854.jpg&q=75"></div>
 
 聯邦航空局據報要求飛往邁阿密地區及周邊4座機場的國際航班，沿指定航線飛行。（法新社資料圖片）
 
@@ -146,7 +166,7 @@
 
 *2026-12-27 02:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882951_1_20261227023228.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新特蘭球員慶祝入球。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882951_1_20261227023228.jpg&q=75"></div><p align="center"><em>新特蘭球員慶祝入球。（路透社）</em></p>
 
 英超比賽，新特蘭作客兩球淨勝愛華頓。 安古路在41分鐘協助客軍領先一球完上半場，隊友沙迪基在70分鐘射成2:0，比分維持至完場。 白禮頓亦作客取勝，4:0大破富咸。 軒素活在開波後6分鐘就為客軍先拔頭籌，他在50分鐘個人再下一城。隊友高斯杜拉斯在7分鐘之後，將分差擴大到三球。艾耶利在90分鐘埋齋。 熱刺主場一球小勝般尼茅夫，占士麥迪臣在上半場12分鐘，一箭定江山。葉士域治主場與賓福特互交白卷。阿士東維拉主場2:0擊敗列斯聯。
 
@@ -158,7 +178,7 @@
 
 昨晚在廣州舉行的中國乒乓球俱樂部超級聯賽總決賽男團四強賽，山東魏橋·向尚運動隊擊敗對手，晉級決賽後會在今日與上海地產集團隊爭奪本賽季乒超男團冠軍。 幫助山東魏橋晉級的王楚欽表示，希望明年展現一個充滿動力及嶄新的自己。 王楚欽說...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882950_1_20261227022938.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>王楚欽在比賽中慶祝得分。（新華社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882950_1_20261227022938.jpg&q=75"></div><p align="center"><em>王楚欽在比賽中慶祝得分。（新華社）</em></p>
 
 昨晚在廣州舉行的中國乒乓球俱樂部超級聯賽總決賽男團四強賽，山東魏橋·向尚運動隊擊敗對手，晉級決賽後會在今日與上海地產集團隊爭奪本賽季乒超男團冠軍。 幫助山東魏橋晉級的王楚欽表示，希望明年展現一個充滿動力及嶄新的自己。 王楚欽說今年5月隨國乒男隊在倫敦世乒賽團體賽奪得男團冠軍後，自己一度有些鬆懈，覺得已經很累了，但作為一名中國乒乓球隊運動員，任何時候都應該有迎難而上、不斷向上的態度。
 
@@ -168,7 +188,7 @@
 
 *2026-12-27 01:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882949_1_20261227022754.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882949_1_20261227022754.jpg&q=75"></div>
 
 當地執法人員在場協助一名感到不適的女子。（路透社）
 
@@ -180,7 +200,7 @@
 
 *2026-12-27 00:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882948_1_20261227032457.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天文台提醒市民注意保暖。（港台圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882948_1_20261227032457.jpg&q=75"></div><p align="center"><em>天文台提醒市民注意保暖。（港台圖片）</em></p>
 
 天文台在發出特別天氣提示，指出受強烈冬季季候風影響，本港天氣寒冷，今早市區最低氣溫在9度左右，新界嚴寒，高地氣溫接近冰點。 天文台提醒市民注意保暖，關顧長者及慢性病患者。由於初時風勢頗大，空曠地方，特別是高地的風寒效應明顯，應留意天氣變化，尤其是計劃進行戶外活動的人士，要做足禦寒準備。
 
@@ -190,7 +210,7 @@
 
 *2026-12-26 22:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882947_1_20261226230106.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882947_1_20261226230106.jpg&q=75"></div>
 
 阿拉格齊對巴格達當前局勢及事態發展表示關切。（法新社資料圖片）
 
@@ -202,7 +222,7 @@
 
 *2026-12-26 22:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882946_1_20261226224311.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882946_1_20261226224311.jpg&q=75"></div>
 
 圖為沙特阿拉伯首都利雅得。（路透社資料圖片）
 
@@ -214,7 +234,7 @@
 
 *2026-12-26 22:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882945_1_20261226223434.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882945_1_20261226223434.jpg&q=75"></div>
 
 截至晚上9時，本港有超過110萬人次出入境。（港台圖片）
 
@@ -226,7 +246,7 @@
 
 *2026-12-26 22:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882944_1_20261226223054.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882944_1_20261226223054.jpg&q=75"></div>
 
 日前有目擊者拍攝到一艘美軍軍艦出現在古巴近海。（路透社資料圖片）
 
@@ -238,7 +258,7 @@
 
 *2026-12-26 21:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882941_1_20261226215504.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882941_1_20261226215504.jpg&q=75"></div>
 
 Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。（Livi Bank社交專頁圖片）
 
@@ -250,7 +270,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:40*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882940_1_20261226214049.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882940_1_20261226214049.jpg&q=75"></div>
 
 一名男子報稱在巴士座位被針刺傷臀部，送往律敦治醫院治理。
 
@@ -262,7 +282,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882939_1_20261226213717.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882939_1_20261226213717.jpg&q=75"></div>
 
 伊拉克局勢轉趨緊張，什葉派民兵武裝「真主旅」證實，有組織成員被伊拉克安全部隊拘捕，要求美國駐巴格達大使館附近的居民撤離，從當地星期六傍晚起，與美國大使館保持至少250米距離。 伊拉克內政部長馬利基下令安全部隊在首都各地部署，內政部強調絕不容忍破壞安全與穩定企圖，國防部亦表明，將會與各安全機構協調，共同保護關鍵設施與利益。 「真主旅」星期五發表聲明，指組織前一日襲擊了一處美軍駐科威特基地，回應美軍近日從基地發動對伊拉克的襲擊。伊拉克安全部門消息人士說，安全部隊星期六凌晨在巴格達展開大規模拘捕行動，目標涉及「真主旅」的多名領導人及成員。
 
@@ -272,7 +292,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:18*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882938_1_20261226211838.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882938_1_20261226211838.jpg&q=75"></div>
 
 寒冷天氣警告、霜凍警告以及強烈季候風信號現正生效。 天文台表示，受強烈冬季季候風影響，本港早晚寒冷，明日市區最低氣溫在9度左右，新界嚴寒，預料星期一早上仍然寒冷，除夕日間溫暖、元旦再度轉涼。
 
@@ -282,7 +302,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 21:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882937_1_20261226211549.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882937_1_20261226211549.jpg&q=75"></div>
 
 日本受寒流影響，京都府在大雪下白茫茫一片。(法新社)
 
@@ -294,7 +314,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 20:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882935_1_20261226202127.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882935_1_20261226202127.jpg&q=75"></div>
 
 警方認為，包括被捕人在內的20多名買手使用帳戶，在東京都和千葉縣的30多間分店購買商品。(法新社資料圖片)
 
@@ -306,7 +326,7 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 
 *2026-12-26 19:41*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882933_1_20261226194109.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"></div>
 
 漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
 
@@ -523,25 +543,3 @@ Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882907_1_20261226154937.jpg&q=75"></div><p align="center"><em>救援人員清理淤泥。(路透社)</em></p>
 
 厄瓜多爾北部沿海省份埃斯梅拉達斯，在聖誕節期間出現與厄爾尼諾現象相關的暴雨及山泥傾瀉，至少17人死亡、多人受傷。 當地傳媒報道，埃斯梅拉達斯省過去兩日暴雨引發多處山泥傾瀉，導致多間房屋被埋。暴雨亦引發多處河流氾濫，長途汽車客運站、國道、水處理廠等基礎設施，因為洪水而要中斷服務或臨時關閉。 社交媒體片段顯示，居民穿過深及腰部的泥漿與積水，在瓦礫堆中搜索。 厄瓜多爾位於南美洲太平洋東岸，受本輪厄爾尼諾現象嚴重影響。國家風險管理秘書處表示，自8月29日宣布進入厄爾尼諾現象紅色警報狀態以來，極端天氣已造成過百人死亡。 秘魯南部過去一星期亦發生與厄爾尼諾現象相關的泥石流，至少73人遇難。在巴拉圭，自本月8日以來，連日豪雨已導致最少28人喪生。
-
-
----
-### 北海道新千歲機場解除降雪警報　部分航班與列車仍延誤或取消
-
-*2026-12-26 15:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882906_1_20261226152359.jpg&q=75"></div>
-
-受大雪影響，新千歲機場一度發出降雪警報。（法新社）
-
-日本氣象廳表示，今個冬季最強的一波寒流預計周末南下，為日本海沿岸的北部及西部地區帶來暴雪，提醒民眾注意。 北海道札幌清晨落雪，馬路被積雪覆蓋，車輛慢速行駛。新千歲機場昨晚一度發出降雪警報，到今早解除，但機場仍有航班取消，來往機場的部分列車班次亦要延誤或取消，機場呼籲旅客向航空公司查詢航班情況。 氣象廳表示，這一輪暴雪的影響範圍，集中在日本海沿岸地區，預計截至星期日上午的24小時內，關西地區降雪量最高達到80厘米、新潟縣60厘米、東北地區50厘米、北海道的降雪量預計亦達到40厘米。即使是平時較少積雪的太平洋沿岸平地，亦可能出現降雪。 當局提醒民眾留意，惡劣天氣可能導致交通受阻；又說如果樹枝或電線上有積雪，可能導致停電，亦需要防範雪崩風險，強烈建議住在受影響地區的民眾盡量避免外出。
-
-
----
-### 俄烏首階段節日停火結束　烏克蘭首都基輔隨即遭空襲至少11傷
-
-*2026-12-26 15:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882905_1_20261226150501.jpg&q=75"></div><p align="center"><em>基輔市民到地鐵站避難。(法新社)</em></p>
-
-俄羅斯與烏克蘭首階段節日停火結束後不久，俄羅斯隨即恢復對烏克蘭首都基輔的彈道導彈攻擊，至少11人受傷。 法新社報道，基輔在當地星期六凌晨左右傳出至少兩次爆炸聲，當時距離48小時的停火結束只是過了大約一小時。基輔市長克利奇科在通訊軟件表示，首都正遭受導彈攻擊，呼籲民眾前往避難。他後來表示，一處基礎設施被擊中，導致首都大片地區停水。 俄羅斯國防部證實，隨著停火期限結束，俄軍星期六凌晨使用陸基高精度武器，打擊位於基輔、為烏克蘭軍工企業提供能源保障的一座熱電廠。

@@ -8,11 +8,11 @@
 
 另外，400多名初中生和高中生当天下午将在国会前集会，反对弹劾最高法院院长。全国其余各大高校也将举行学生大会，讨论就弹劾最高院长一事的立场。具体包括高丽大学世宗校区、韩国科学技术院、庆熙大学国际校区、国民大学、明知大学、顺天乡大学、大邱加图立大学等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700190001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行表决。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700090001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700090001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行举手表决。 韩联社
 
@@ -26,7 +26,7 @@
 
 韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_04_i_P4.jpg&q=75"></div>
 
 图为2012年制作的金正日纪录片原版中出现的韩半岛地图（红圈）。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -34,7 +34,7 @@
 
 包含韩国及韩半岛地图的镜头也未出现。原版纪录片中曾出现叠加导弹、雷达、舰艇等图像的韩国地图、金正日身后大型地球仪以红色标示的韩半岛，以及未标注军事分界线的韩半岛地图等画面，而最新版中这些镜头均被删除。片中还出现朝鲜劳动党机关报《劳动新闻》1993年3月刊登的人民军最高司令命令的版面，其中的“南朝鲜”（韩国）、“韩朝”之类的词汇均被打上马赛克。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_05_i_P4.jpg&q=75"></div>
 
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -70,7 +70,7 @@ SK海力士人工智能（AI）基础设施业务总管（社长）金周宣（�
 
 国防部表示，联合军演的调整由韩美双方协商决定。为保持联合防卫态势、提升作战能力，双方将多项训练整合为营级联合训练，并分散至全年实施。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/03/14/PYH2026031407280006000_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩美联演现场 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F03%2F14%2FPYH2026031407280006000_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩美联演现场 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F27%2FMYH20261227001900038_P1.jpg&q=75"></div><p align="center"><em>朝媒在金正日纪录片中删除"统一"表述</em></p>
 
@@ -246,7 +246,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 疑似泄露的信息包括姓名、出生日期、护照号码前三位、部分海关申报记录、随行家属人数以及是否为机组或船舶乘务人员等。关税厅正在调查具体泄露规模及事发经过。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112506720001300_P4.jpg&q=75"></div>
 
 12月25日，在仁川机场本部海关作业场，海外直购包裹等货物堆积如山。 韩联社
 
@@ -464,8 +464,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 韩国海军近日实施今年第二次独岛防御演习
@@ -558,8 +556,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 韩总统府：韩美元首会谈推动双边关系获进展
@@ -608,8 +604,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702740088100_P2.jpg&q=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
@@ -627,8 +621,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702740088100_P2.jpg&q=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -667,8 +659,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702740088100_P2.jpg&q=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -726,8 +716,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -749,8 +737,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -777,8 +763,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702740088100_P2.jpg&q=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -818,8 +802,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702740088100_P2.jpg&q=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -827,8 +809,6 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -860,8 +840,6 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -869,8 +847,6 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -889,8 +865,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -916,8 +890,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -925,8 +897,6 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -944,8 +914,6 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -953,8 +921,6 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -992,8 +958,6 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 
 ---
 ### 韩国高校学生会要求政界就曹喜大弹劾案作出回应
@@ -1015,8 +979,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P4.jpg&q=75"></div>
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -1062,7 +1024,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 韩联社首尔12月24日电 韩国前总统尹锡悦涉嫌违法接受民调服务案24日迎来终审宣判，尹锡悦被判无罪。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
 
@@ -1070,13 +1032,11 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 今年7月，一审法院认定其中14次属实，相应的2792万韩元民调费用属于政治资金，并判处尹锡悦有期徒刑2年、明泰均有期徒刑1年6个月。但二审法院10月推翻一审判决，判处两人均无罪。二审法院认定，难以将明泰均向尹锡悦夫妇提供的利益视为“财产利益”，以受贿方取得财产利益为前提条件的“政治基金捐赠行为”不成立。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406520001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122406520001300_P4.jpg&q=75"></div>
 
 12月24日，大法院就尹锡悦涉嫌接受民调服务案进行终审宣判。 韩联社/大法院官方优兔截图（图片严禁转载复制）
 
 在此之前，金建希同样因涉嫌违法接受民调服务被另案起诉。大法院全员合议庭于上月19日就此案作出终审判决，判处相关指控不成立。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -1132,8 +1092,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
 2026年12月24日韩国主要报纸头条新闻
 
 
@@ -1144,7 +1102,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 韩联社首尔12月24日电 韩国多所高校学生23日举行大规模集会，谴责国会弹劾大法院（最高法院）院长曹喜大。学生们当天下午从首尔新村出发，游行至国会前，并于晚间结束集会。在历时约6小时的集会和游行中未发生特别的冲突。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323500001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122323500001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔新村，大学生们准备游行前往国会。 韩联社
 
@@ -1154,15 +1112,13 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 另外，在游行之前，联合行动发表题为《民主不该是这样》的联合宣言文，共32所大学总学生会参与。声明指出，将此次弹劾定性为不满判决结果而实施的政治报复，国会不是大法院的上级机构，议席多少不能成为判断法院审判结果的标准。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000200881_04_i_P4.jpg&q=75"></div>
 
 高丽大学毕业生向师弟师妹们提供的餐车 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122321480001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122321480001300_P4.jpg&q=75"></div>
 
 12月23日晚，在首尔西大门区的延世路，“捍卫民主宪政秩序全国大学总学生会联合行动”举行游行前的预备集会活动。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -1182,7 +1138,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 另外，尹锡悦指示向朝鲜平壤投放无人机案二审于12月4日宣判，尹锡悦被判有期徒刑23年，较一审判决减少7年。尹锡悦妨害执行拘留案已终审获刑7年。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/02/19/PYH2026021916720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F02%2F19%2FPYH2026021916720001300_P4.jpg&q=75"></div>
 
 资料图片：尹锡悦 韩联社/首尔中央地方法院供图（图片严禁转载复制）
 
@@ -1194,7 +1150,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 在出口飘红推动经济增长、韩元走强等利好推动下，今年韩国人均国民总收入（GNI）有望突破4万美元。韩国副总理兼财政经济部长官李炯日12月2日表示，人均国民总收入有望突破4万美元，预计韩国将成为全球第六个跻身“5040俱乐部”的国家。所谓“5040俱乐部”是指人口5000万以上、人均国民总收入破4万美元的国家，美国、德国、英国、法国和意大利已位列其中。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_01_i_P4.jpg&q=75"></div>
 
 资料图片：11月19日，在首尔江南区的韩国国际会展中心（COEX）广场，韩国贸易协会员工纪念韩国年度累计出口破1万亿美元大关。 韩联社/韩国贸易协会供图（图片严禁转载复制）
 
@@ -1208,7 +1164,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 此举在司法及社会各界引发强烈反弹。继全国法官代表会议和全国法院院长会议后，各级法院法官会议相继发表声明，谴责此举侵犯司法独立。律师、法学院师生纷纷发声批评其破坏三权分立原则。各大院校学生们纷纷加入集体发声反对的行列。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_06_i_P4.jpg&q=75"></div>
 
 资料图片：曹喜大 韩联社（图片严禁转载复制）
 
@@ -1218,7 +1174,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 保障尖端产业的水电供应问题有待解决，央地政府正联合相关机构组建工作组制定解决方案。环保团体则提出反对，认为相关项目有违国家温室气体减排目标。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/30/PYH2026063017840001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F30%2FPYH2026063017840001300_P4.jpg&q=75"></div>
 
 资料图片：李在明（右二）在全南光州参观AI半导体展 韩联社（图片严禁转载复制）
 
@@ -1230,7 +1186,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 除了改组检察体系，韩国政府今年还同步推进了法院系统改革。被视为司法改革核心之一的“司法三法”已于今年2月底获国会通过，并于3月12日正式颁布。根据新规，刑事司法人员歪曲法律最高可被判有期徒刑10年并被停止资格10年，宪法法院可撤销侵犯基本权利的法院判决，大法官人数则将从2028年3月起连续三年每年新增4人，最终由现有的14人增至26人。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/02/PYH2026100212320001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F02%2FPYH2026100212320001300_P4.jpg&q=75"></div>
 
 资料图片：位于首尔瑞草区的公诉厅 韩联社（图片严禁转载复制）
 
@@ -1240,7 +1196,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 与地方选举同时举行的14席国会议员再补选中，民主党获得9席，国民力量获得4席，无党籍候选人获得1席。民主党赢得过半席位，但在两大焦点选区——釜山北区甲和京畿平泽乙，分别败给无党籍候选人和国民力量，使得这场胜利也被评价为“留有遗憾”。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_04_i_P4.jpg&q=75"></div>
 
 资料图片：上下图分别是民主党和国民力量观看三大电视台地选出口民调结果，摄于6月3日。 韩联社/国会摄影记者团
 
@@ -1250,7 +1206,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 随后国会也成立“国政调查特别委员会”，朝野经协商通过了旨在任命独立检察官查明事件真相的法案。尽管如此，选票短缺风波仍未平。始于首尔松坡区蚕室七洞第二投票站的封锁示威，转移至此前曾作为开票站的奥林匹克公园手球竞技场，并演变成长期占据封锁的局面。示威者主张国民参政权遭侵犯，并要求重新投票。示威规模起初达数万人，自10月底独检组开箱验票后，参与人数减至数十人。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/18/PYH2026061804550001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F18%2FPYH2026061804550001300_P4.jpg&q=75"></div>
 
 资料图片：6月18日，在首尔松坡区奥林匹克公园的手球竞技赛场前，部分市民集会抗议地方选举选票短缺，并要求重新举行选举。 韩联社（图片严禁转载复制）
 
@@ -1260,7 +1216,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 得益于AI革命带来的半导体超级周期、政府政策，KOSPI仅在上半年就累计上涨101.14%，位居全球主要股指之首。然而，受AI泡沫论抬头和高息负担等因素叠加的影响，股市自下半年起出现剧烈震荡，政府推出的杠杆ETF产品‌被指‌加剧了市场波动。8月至9月，KOSPI险守6000点关口，10月一度跌破5000点，此后虽重新站上该点位，但下半年累计降幅在全球主要股指居首。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_03_i_P4.jpg&q=75"></div>
 
 资料图片：6月22日，在韩亚银行总交易大厅，电子屏显示KOSPI收盘价。 韩联社（图片严禁转载复制）
 
@@ -1274,7 +1230,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 在一系列事件发生后，国会发起有关停止高考作弊者报考资格10年的法案。政府也成立跨部门应对小组，启动对国家考试的改编工作。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111703590001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F17%2FPYH2026111703590001300_P4.jpg&q=75"></div>
 
 资料图片：11月17日，在首尔麻浦区的首尔警察厅，韩某在接受调查之前向媒体鞠躬致意。 韩联社（图片严禁转载复制）
 
@@ -1325,8 +1281,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 2018年 韩朝铁路公路对接及升级改造项目韩方考察团一行启程赴朝，对京义线公路开城地区路段进行补充考察，当天返韩。
 
 2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---
@@ -1511,8 +1465,6 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702740088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
 
 
 ---

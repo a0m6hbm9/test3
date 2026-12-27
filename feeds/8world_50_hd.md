@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_100158.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_100158.png%3Fitok%3DLhiDkWY5&q=75"></div>
 
 真主党支持者在贝鲁特以机场行李推车封锁通往机场的道路。（图：法新社）
 
@@ -44,7 +44,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_095810.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_095810.png%3Fitok%3DgBwibmDs&q=75"></div>
 
 古巴国家主席迪亚斯·卡内尔。（图：法新社）
 
@@ -78,7 +78,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.05_am.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
 
 男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
 
@@ -94,7 +94,7 @@
 
 救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
 
 救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
 
@@ -106,7 +106,7 @@
 
 为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
 
 狮城母子俩与救援队合影。（图：《哈尔滨日报》）
 
@@ -134,7 +134,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/carton_drinks.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fcarton_drinks.png%3Fitok%3DSzA8zbKI&q=75"></div>
 
 市面上售卖的纸盒装饮品。（图：CNA/Koh Wan Ting）
 
@@ -464,7 +464,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/Capture_1046.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>凤山巴刹和小贩中心 图: Google Maps</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FCapture_1046.JPG%3Fitok%3Dq8vA7STA&q=75"></div><p align="center"><em>凤山巴刹和小贩中心 图: Google Maps</em></p>
 
 全岛六个小贩中心和巴刹下周将陆续关闭进行例常清洗工作。其中，加冷区巴刹与熟食中心将关闭三天。
 
@@ -1256,7 +1256,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_072630.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_072630.png%3Fitok%3DfQCdMdjC&q=75"></div>
 
 警方驻守在无人机坠毁的地点。（图：路透社）
 
@@ -1294,7 +1294,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_071059.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_071059.png%3Fitok%3DZy14bVm6&q=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -1330,7 +1330,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_065326.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_065326.png%3Fitok%3DHiXOL0q-&q=75"></div>
 
 以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：美联社）
 
@@ -1364,7 +1364,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064952.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
 
 俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
 
@@ -1428,7 +1428,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_224406.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_224406.png%3Fitok%3DQIDIHXDj&q=75"></div>
 
 有“中文电脑之父“美誉的仓颉输入法发明人朱邦复于25日辞世，享年89岁。（图：联合新闻网)
 

@@ -1,3 +1,15 @@
+### Hezbollah cut off airport roads in renewed protest
+
+*2026-12-27 10:31*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
+
+Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
+
+Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after a brief Christmas reprieve from weeks of protests against the government, which insists on disarming the Iran-backed group. Protest organisers told Lebanese to reschedule non-essential travel — the first such warning since demonstrations including repeated roadblocks on the airport road began on December 1 — and vowed to keep up demonstrations if their demands go unmet. The escalation around the airport follows more than three weeks of roadblocks and sometimes violent protests triggered by a government decision to refer the seizure of a half-tonne of Hezbollah explosives to a special court handling national security crimes. Hezbollah opposes the government's push to disarm it and has framed its current stand-off with the authorities as existential, with neither side willing to back down. Following sporadic clashes around the prime minister's headquarters overnight, Hezbollah supporters blocked all roads leading to Beirut airport after a call from the protest organising committee. An AFP correspondent saw burning tyres near the entrance of Lebanon's main commercial airport, where dozens of protesters had gathered, some raising Hezbollah flags and blasting music. During the busy Christmas-New Year travel period, travellers were forced to walk to and from the terminal, dragging their luggage through the chaos. George Matta told AFP that "my wife and I came to the airport early after we heard about the roadblocks" to avoid missing their flight to Kuwait, where they work. Lebanese carrier Middle East Airlines said a Doha flight on Saturday evening was cancelled "due to the current circumstances". Samir Geagea, who heads Christian party the Lebanese Forces and is strongly opposed to Hezbollah, urged authorities to "bear their responsibilities and clear Lebanon's main roads, foremost the airport road, of these troublemakers". Trucks loaded with rubble and dirt dumped their loads to block the road. Hezbollah's Al-Manar television said the rubble was from previous Israeli airstrikes on the group's stronghold in Beirut's southern suburbs. (AFP)
+
+
+---
 ### Congo Ebola death toll tops 7,000
 
 *2026-12-27 07:58*
@@ -595,13 +607,3 @@ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses i
 An apartment building in Zaporizhzhia, Ukraine, is damaged by a Russian drone strike before the ceasefire comes into effect. Photo: Reuters
 
 A truce between Ukraine and Russia appeared to be holding on most parts of the front line as of Thursday afternoon, although some violations were being recorded, Ukrainian President Volodymyr Zelensky said. "As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day. The situation remains calm in most sectors of the front line. Unfortunately, however, violations by the Russian side are also being recorded," Zelensky said on X. The Kremlin said it had not discussed prolonging the Christmas ceasefire in Ukraine, following calls for an extension from Zelensky and European leaders. "There have been no discussions on this matter. We have taken note of a statement on the subject. But we are operating on the assumption that three ceasefires have been agreed upon: Catholic Christmas, New Year's Day, and Orthodox Christmas. No other decisions have been made," Russian presidential spokesman Dmitry Peskov told reporters. Five European powers and the European Union said the Christmas truce offered a "unique" chance to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. "This represents a unique opportunity to move towards a more permanent peace," said a joint statement by the leaders of France, Italy, Germany, Poland and the UK along with the EU's top officials, as the first of three 48-hour ceasefires planned over the year-end period took effect. "We therefore call for the establishment of a full and continuous ceasefire, on land, in the sky and at sea, spanning the whole holiday period from December 24th to January 8th. This ceasefire could be further extended," they said. In an accompanying post on social media, EU chief Ursula von der Leyen called for the ceasefire to be "fully respected". "Now we expect Russia to honour its commitment," she wrote. "We hope this can end the appalling strikes Ukraine has again suffered yesterday." In another development, Ukraine has received the bodies of 251 presumed soldiers in an exchange with Russia, Ukrainian authorities said. Russia received the bodies of 22 soldiers in return, Russian military journalist Alexander Kots said on Telegram. Ukraine and Russia have exchanged thousands of prisoners of war, as well as war dead, since the war began in February 2022. (Reuters)
-
-
----
-### Evening News on TV32 - Dec 24
-
-*2026-12-24 20:46*
-
-Evening News on TV32 - Dec 24
-
-- China and the United States agree to extend their trade truce. - Tourists are flocking to Hong Kong to ring in Christmas. - Ikea says a data breach has occurred at a third-party logistics service provider, potentially affecting over 16,000 customers.

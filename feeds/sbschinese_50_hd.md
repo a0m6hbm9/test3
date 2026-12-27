@@ -4,7 +4,7 @@
 
 熱帶氣旋歐文 (Owen) 預料於周日及周一影響昆州最北部沿岸地區。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/73/6f/93b8063a48539f8f9512adaf6e39/cyclone-owen-storm-far-north-queensland.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A car goes through a flooded road lined with trees, splashing water around it</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F73%2F6f%2F93b8063a48539f8f9512adaf6e39%2Fcyclone-owen-storm-far-north-queensland.jpg&q=75"></div><p align="center"><em>A car goes through a flooded road lined with trees, splashing water around it</em></p>
 
 澳洲氣象局表示，凱恩斯以北地區預料將受到惡劣天氣影響。 Source: AAP / Brian Cassey
 
@@ -42,7 +42,7 @@ Published 27 December 2026 1:10 pm
 
 數十年來，科學家一直尋找暗星系存在的證據。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/31/8b/4a9aac8d4e9695d75556b85ca1b4/20260410190659116955-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F31%2F8b%2F4a9aac8d4e9695d75556b85ca1b4%2F20260410190659116955-original.jpg&q=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
 
 澳洲研究人員相信，近日發現的天體可能是一個幾乎不含任何恆星的星系。 Source: AAP / NASA / PA
 
@@ -96,7 +96,7 @@ Published 27 December 2026 12:31 pm
 
 芬蘭總統表示，烏克蘭戰事「已波及我們的鄰近地區，並引發魯莽及危險的情況」。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/8d/b8/0a19b2dc4f69a72e22864d5eb209/20261224160546431544-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2Fb8%2F0a19b2dc4f69a72e22864d5eb209%2F20261224160546431544-original.jpg&q=75"></div><p align="center"><em>A bright orange glow and a thick plume of white smoke rise from a small fire among snow-covered evergreen trees on a steep mountainside.</em></p>
 
 芬蘭國防部長表示，空軍軍機從邊境開始追蹤一個飛行物，其後在芬蘭中部 Pihtipudas 東北約 20 公里的 Havukkamäki 地區將其擊落。 Source: AAP / Finland Air Force / EPA
 
@@ -154,7 +154,7 @@ Published 27 December 2026 11:27 am
 
 *2026-12-27 09:20*
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/0a/43/62727efd4d4881660451a51c0943/gettyimages-2009717153.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
 
 這場山火令人想起新西蘭 Port Hills 於 2024 年發生的山火，當時亦有數百名當地居民被迫撤離。 Source: Getty / Joe Allison
 
@@ -278,7 +278,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 20 hrs ago, 5:20 pm
+Updated 21 hrs ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
@@ -324,7 +324,7 @@ Updated 20 hrs ago, 5:20 pm
 
 新州聖誕節 (12 月 25 日) 假期受惡劣天氣影響，雪梨機場附近多條主要道路出現水浸，交通大受影響，駕駛人士需要預留額外時間。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/bc/fa/ae530d9445bf935c5b712784c15d/20261225168574668575-original.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbc%2Ffa%2Fae530d9445bf935c5b712784c15d%2F20261225168574668575-original.jpg&q=75"></div>
 
 新州多個地區聖誕日天氣不穩定，雪梨機場附近因路面積水，一度造成混亂。 Source: AAP / Anthony Behar
 
@@ -338,7 +338,7 @@ Presented by Aaron Wan
 
 鄰近 Arncliffe 的 Marsh Street，來回方向亦受交通擠塞影響。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/0f/3c/ba1eccfb43f580882a68f5029768/20261225126415311777-original.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0f%2F3c%2Fba1eccfb43f580882a68f5029768%2F20261225126415311777-original.jpg&q=75"></div>
 
 雪梨橫風橫雨，多處地方出現水浸。 Source: AAP / CHRISTIAN GILLIES
 

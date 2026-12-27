@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_100158.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_100158.png%3Fitok%3DLhiDkWY5&q=75"></div>
 
 真主党支持者在贝鲁特以机场行李推车封锁通往机场的道路。（图：法新社）
 
@@ -44,7 +44,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_095810.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_095810.png%3Fitok%3DgBwibmDs&q=75"></div>
 
 古巴国家主席迪亚斯·卡内尔。（图：法新社）
 
@@ -78,7 +78,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.05_am.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
 
 男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
 
@@ -94,7 +94,7 @@
 
 救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
 
 救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
 
@@ -106,7 +106,7 @@
 
 为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
 
 狮城母子俩与救援队合影。（图：《哈尔滨日报》）
 
@@ -134,7 +134,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/carton_drinks.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fcarton_drinks.png%3Fitok%3DSzA8zbKI&q=75"></div>
 
 市面上售卖的纸盒装饮品。（图：CNA/Koh Wan Ting）
 
@@ -464,7 +464,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/Capture_1046.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>凤山巴刹和小贩中心 图: Google Maps</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FCapture_1046.JPG%3Fitok%3Dq8vA7STA&q=75"></div><p align="center"><em>凤山巴刹和小贩中心 图: Google Maps</em></p>
 
 全岛六个小贩中心和巴刹下周将陆续关闭进行例常清洗工作。其中，加冷区巴刹与熟食中心将关闭三天。
 
@@ -1256,7 +1256,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_072630.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_072630.png%3Fitok%3DfQCdMdjC&q=75"></div>
 
 警方驻守在无人机坠毁的地点。（图：路透社）
 
@@ -1294,7 +1294,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_071059.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_071059.png%3Fitok%3DZy14bVm6&q=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -1330,7 +1330,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_065326.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_065326.png%3Fitok%3DHiXOL0q-&q=75"></div>
 
 以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：美联社）
 
@@ -1364,7 +1364,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064952.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
 
 俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
 
@@ -1428,7 +1428,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_224406.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_224406.png%3Fitok%3DQIDIHXDj&q=75"></div>
 
 有“中文电脑之父“美誉的仓颉输入法发明人朱邦复于25日辞世，享年89岁。（图：联合新闻网)
 
@@ -2342,6 +2342,68 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 
 ---
+### 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
+
+*2026-12-27 09:25｜vibes by 8world*
+
+摘要：Mariah Carey的圣诞歌曲“All I Want For Christmas Is You”赢下版权官司，美国加州法院驳回两名创作者提出的2000万美元索赔。
+
+法院同时裁定，原告须支付Mariah Carey及其他共同被告近60万美元律师费。
+
+这首圣诞歌曲每年平均进账约340万美元，累计收益已突破1亿美元，今年12月再登Billboard单曲榜冠军。
+
+除了歌曲长红，Mariah Carey也持续接获广告与周边合作，并预计于2027年重返Super Bowl舞台献唱。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
+
+此前，两名创作者指控歌曲涉嫌抄袭，并索赔2000万美元（约2597万新元）。美国加州法院最终驳回案件，还裁定原告须支付Mariah Care及其他共同被告近60万美元（约78万新元）的律师费。
+
+这首歌曲的吸金能力同样惊人，平均每年带来约340万美元（约441.5万新元）收入，累计收益已突破1亿美元（约1亿3000万新元）。今年12月，它再次登上美国Billboard单曲榜冠军，累计夺冠达23周，持续刷新纪录。
+
+除了版权官司告捷，Mariah Carey的商业人气也不减，广告代言和节庆周边商品邀约不断。展望2027年，她预计将时隔25年重返Super Bowl舞台献唱美国国歌，并计划于2月14日情人节登台演出。
+
+標籤：Mariah Carey、All I Want For Christmas Is You
+
+
+---
+### 13岁Prince George身高逼近180cm？Prince William这样笑回
+
+*2026-12-27 09:49｜vibes by 8world*
+
+摘要：英国王室12月25日照例前往Sandringham Estate的St Mary Magdalene Church参加圣诞礼拜，King Charles III领军出席，Prince William与Kate Middleton也带着3名子女亮相。
+
+13岁的Prince George成为焦点，不仅身高已接近约191cm的Prince William，声音也明显更成熟；他今年9月已入读Eton College。
+
+Princess Charlotte与Prince Louis沿途亲切和民众互动，Kate Middleton也热情握手、合照和自拍，因聊得投入而比家人晚近10分钟离开。
+
+Queen Camilla因季节性流感缺席今年活动，Prince Harry与Meghan Markle则留在美国加州，与家人共度圣诞。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯）英国王室于圣诞节（12月25日）举行传统圣诞活动，由国王Charles III率领王室成员前往Sandringham Estate的St Mary Magdalene Church参加礼拜。Prince William与Kate Middleton夫妇也带着3名子女一同亮相，其中13岁的Prince George明显长高，身高已接近爸爸。
+
+Prince William身高约191cm。当资深王室粉丝John Loughrey问Prince George是否已有180cm时，Prince William笑着回答：“是啊，他快追上我了！”父子俩并肩而行，身高差距越来越小，成为当天的焦点。
+
+除了身高变化，Prince George的声音也让不少网友惊讶。现场视频显示，他沿途与民众握手、交谈，嗓音已经褪去稚气，变得低沉成熟，让网友感叹他真的长大了。
+
+今年9月，Prince George跟随父亲的脚步，进入英国知名寄宿学校Eton College就读。完成期末考试后，他终于与父母及弟妹一同参加圣诞活动。
+
+当天，11岁的Princess Charlotte亲切收下民众送来的鲜花，还与小女孩互动；8岁的Prince Louis则依旧活泼调皮，收到巨型棒棒糖和巧克力后，还大方与表弟Lucas Tindall分享。
+
+Kate Middleton也亲切地与现场民众握手、拥抱和合照，甚至亲自拿起游客手机自拍。由于与民众聊天太投入，她比Prince William和孩子们晚了近10分钟离开，最后还加快脚步追赶家人。
+
+今年圣诞活动中，Queen Camilla因季节性流感缺席；Prince Harry与Meghan Markle则留在美国加州，与丈母娘的一家共度佳节。
+
+標籤：英国王室、Prince George、Prince William、圣诞节
+
+
+---
 ### 和新加坡富商离婚3年，徐若瑄揭婚变内幕
 
 *2026-12-26 11:07｜vibes by 8world*
@@ -2387,88 +2449,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 她也感性分享，人生除了要有目标，更要懂得把握当下，因为时间不等人，想拥抱的人就要赶快去拥抱，也别忽略陪伴家人的珍贵时光。
 
 標籤：徐若瑄、Vivian Hsu
-
-
----
-### “评分最高中国微短剧”排行榜出炉，AI剧10强占7席
-
-*2026-12-26 14:53｜vibes by 8world*
-
-摘要：豆瓣首设2026年“评分最高大陆微短剧”榜，AI微短剧拿下10强中的7席，并包办前5名，成为榜单最大焦点。
-
-《归墟》与《nova：新星》同获8.3分，分列第1、第2；《持械入宋：第一季》《备用联系人》《砚边青梅》紧随其后。
-
-仅3部真人微短剧入榜，《爱我万岁》以7.7分排第6，为真人作品最高；《一家三口在同班》《女相师》也进入前10。
-
-入榜AI作品中，《归墟》和《砚边青梅》由创作者独立完成，反映AI正为个人微短剧制作带来更多可能。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-AI短剧《持械入宋》、《被裁掉的女孩》（图：互联网）
-
-（综合讯） AI短剧来势汹汹！中国知名影视评分网站“豆瓣”近日公布2026年度电影及电视剧榜单，今年更首度增设“评分最高大陆微短剧”排行榜。值得关注的是，打入10强的作品中，竟有多达7部是AI微短剧，更强势包办前5名，仅有3部真人微短剧入榜，引发网民热议。
-
-根据豆瓣公布的榜单，由创作者“泫九”独立打造的末日科幻短剧《归墟》以8.3分夺冠；由展境文化出品，融合重生复仇、女团选秀及原创音乐等元素的《nova：新星》，同样以8.3分位居第2。
-
-由全素人团队打造的穿越题材作品《持械入宋：第一季》及15人制作团队“月下书屋”打造的爱情短剧《备用联系人》，分别以8.2分拿下第3及第4名。
-
-网络小说作家晚晚独自将自己的小说改编成穿越历史爱情剧《砚边青梅》，则以8.1分位居第5。
-
-此外，排名第7的《被裁掉的女孩》及第10的《日薪一万，我在博物馆值夜班》同样是AI微短剧。
-
-值得一提的是，7部入榜的AI微短剧中，《归墟》及《砚边青梅》均由创作者独立完成，也就是中国网民俗称的“手搓”作品，展现AI技术为个人影视创作带来的新可能。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_china_ai_microdrama_2.jpg%3Fitok%3D6mGFCYjJ&q=75"></div><p align="center"><em>短剧女王韩雨彤主演的《爱我万岁》。</em></p>
-
-面对AI微短剧强势崛起，今年仅有3部真人微短剧跻身10强。
-
-由韩雨彤主演的《爱我万岁》以7.7分排名第6，成为今年豆瓣评分最高的真人微短剧；王小亿、王译磊及张翅主演的《一家三口在同班》排名第8，孟娜主演的《女相师》则位居第9。
-
-曾推出多部热门短剧的制作公司“听花岛”也通过官方微博发文，开心表示：“又给真人短剧争气了！”
-
-制作公司指出，3部入榜的真人微短剧中，旗下作品《爱我万岁》及《女相师》便占据两席，并预告《女相师2》将于2027年1月上线，《家里家外3》也已于今年12月开拍，向剧迷喊话：“2027我们新故事见！”
-
-標籤：微短剧、microdrama、AI microdrama、AI短剧
-
-
----
-### 失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
-
-*2026-12-26 10:25｜vibes by 8world*
-
-（综合讯）香港资深艺人谢贤今年7月离世，家人一度陷入丧亲之痛。随着时间推移，女儿谢婷婷与母亲狄波拉逐渐走出阴霾。谢婷婷近日在社交媒体分享一家人来新加坡欢度圣诞节的照片，温馨画面引起网民关注。从谢婷婷晒出的照片可见，一家人笑容满面，心情相当不错。谢婷婷以简约休闲造型亮相，狄波拉则保持一贯的优雅气质，母女俩形影不离，享受难得的家庭相聚时光。合照中，最引人注目的莫过于谢婷婷7岁的女儿Sara。鲜少公开露面的她明显长高，虽然谢婷婷依旧细心地以表情符号遮挡女儿的容貌，但一身休闲打扮的Sara身形修长，身高已接近妈妈的肩膀。狄波拉的丈夫、外号“胡须Kong”的江显城也有同行，并与家人一同戴上应节头饰，笑容满面，现场洋溢着浓厚的节日气氛。谢婷婷分享照片时也感性表示，最好的礼物并不是圣诞树下的东西，而是围绕在圣诞树旁的家人。经历丧亲之痛后，一家人如今能在新加坡共度佳节、展露笑颜，更显亲情的珍贵。
-
-摘要：谢贤今年7月离世后，家人一度沉浸悲痛；如今谢婷婷与狄波拉逐渐走出阴霾，一家人到新加坡共度圣诞。
-
-谢婷婷晒出合照，狄波拉与江显城同行，众人戴上应节头饰，气氛轻松温馨，展现难得的家庭相聚时光。
-
-7岁女儿Sara罕见露面，虽仍被表情符号遮脸，但明显长高，身形已接近谢婷婷肩膀，成为照片焦点。
-
-谢婷婷感性写道，最好的圣诞礼物不是树下礼物，而是围绕在圣诞树旁的家人，凸显亲情可贵。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-“评分最高中国微短剧”排行榜出炉，AI剧10强占7席
-
-失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
-
-资深艺人谢贤今年7月离世，家人一度陷入丧亲之痛。随着时间推移，女儿谢婷婷与母亲狄波拉逐渐走出阴霾。谢婷婷近日在社交媒体分享一家人来新加坡欢度圣诞节的照片，温馨画面引起网民关注。
-
-从谢婷婷晒出的照片可见，一家人笑容满面，心情相当不错。谢婷婷以简约休闲造型亮相，狄波拉则保持一贯的优雅气质，母女俩形影不离，享受难得的家庭相聚时光。
-
-合照中，最引人注目的莫过于谢婷婷7岁的女儿Sara。鲜少公开露面的她明显长高，虽然谢婷婷依旧细心地以表情符号遮挡女儿的容貌，但一身休闲打扮的Sara身形修长，身高已接近妈妈的肩膀。
-
-狄波拉的丈夫、外号“胡须Kong”的江显城也有同行，并与家人一同戴上应节头饰，笑容满面，现场洋溢着浓厚的节日气氛。
-
-谢婷婷分享照片时也感性表示，最好的礼物并不是圣诞树下的东西，而是围绕在圣诞树旁的家人。
-
-经历丧亲之痛后，一家人如今能在新加坡共度佳节、展露笑颜，更显亲情的珍贵。
-
-標籤：谢贤、Patrick Tse、Jennifer Tse、谢婷婷、Deborah Lee、狄波拉
 
 
 ---
@@ -2554,9 +2534,9 @@ vibes 抢先试吃多款招牌烘焙产品，其中最满意趁热奶酪核桃�
 
 ---
 
-“评分最高中国微短剧”排行榜出炉，AI剧10强占7席
+圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
-失去谢贤的首个圣诞，狄波拉、谢婷婷新加坡相伴过节
+13岁Prince George身高逼近180cm？Prince William这样笑回
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -2622,69 +2602,39 @@ Paul也邀请顾客在餐厅结业前，携同亲友前来品尝喜爱的槟城�
 
 
 ---
-### 13岁Prince George身高逼近180cm？威廉王子这样笑回
+### 公司成立4个月传财务危机？李唯枫卖房“不代表缴不起房贷”！
 
-*2026-12-27 09:49｜vibes by 8world*
+*2026-12-27 10:36｜vibes by 8world*
 
-摘要：英国王室12月25日照例前往Sandringham Estate的St Mary Magdalene Church参加圣诞礼拜，King Charles III领军出席，Prince William与Kate Middleton也带着3名子女亮相。
+摘要：李唯枫今年8月成立短视频公司“优秀先生”，公司营运4个月后被传出现财务危机，甚至传出房贷压力大、考虑卖房。
 
-13岁的Prince George成为焦点，不仅身高已接近约191cm的Prince William，声音也明显更成熟；他今年9月已入读Eton College。
+报道称李唯枫安排朋友担任司机及助理，还有出国旅游等开销，因此被质疑资金运用不够谨慎。
 
-Princess Charlotte与Prince Louis沿途亲切和民众互动，Kate Middleton也热情握手、合照和自拍，因聊得投入而比家人晚近10分钟离开。
+身在韩国的李唯枫于26日在社媒否认传闻，强调讨论房产规划不等于缴不起房贷，出国也不代表动用投资人资金。
 
-Queen Camilla因季节性流感缺席今年活动，Prince Harry与Meghan Markle则留在美国加州，与家人共度圣诞。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_how-tall-is-prince-george.png?w=800&ssl=1&quality=75"></div>
-
-（综合讯）英国王室于圣诞节（12月25日）举行传统圣诞活动，由国王Charles III率领王室成员前往Sandringham Estate的St Mary Magdalene Church参加礼拜。Prince William与Kate Middleton夫妇也带着3名子女一同亮相，其中13岁的Prince George明显长高，身高已接近爸爸。
-
-Prince William身高约191cm。当资深王室粉丝John Loughrey问Prince George是否已有180cm时，Prince William笑着回答：“是啊，他快追上我了！”父子俩并肩而行，身高差距越来越小，成为当天的焦点。
-
-除了身高变化，Prince George的声音也让不少网友惊讶。现场视频显示，他沿途与民众握手、交谈，嗓音已经褪去稚气，变得低沉成熟，让网友感叹他真的长大了。
-
-今年9月，Prince George跟随父亲的脚步，进入英国知名寄宿学校Eton College就读。完成期末考试后，他终于与父母及弟妹一同参加圣诞活动。
-
-当天，11岁的Princess Charlotte亲切收下民众送来的鲜花，还与小女孩互动；8岁的Prince Louis则依旧活泼调皮，收到巨型棒棒糖和巧克力后，还大方与表弟Lucas Tindall分享。
-
-Kate Middleton也亲切地与现场民众握手、拥抱和合照，甚至亲自拿起游客手机自拍。由于与民众聊天太投入，她比Prince William和孩子们晚了近10分钟离开，最后还加快脚步追赶家人。
-
-今年圣诞活动中，Queen Camilla因季节性流感缺席；Prince Harry与Meghan Markle则留在美国加州，与丈母娘的一家共度佳节。
-
-標籤：英国王室、Prince George、Prince William、圣诞节
-
-
----
-### 圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
-
-*2026-12-27 09:25｜vibes by 8world*
-
-摘要：Mariah Carey的圣诞歌曲“All I Want For Christmas Is You”赢下版权官司，美国加州法院驳回两名创作者提出的2000万美元索赔。
-
-法院同时裁定，原告须支付Mariah Carey及其他共同被告近60万美元律师费。
-
-这首圣诞歌曲每年平均进账约340万美元，累计收益已突破1亿美元，今年12月再登Billboard单曲榜冠军。
-
-除了歌曲长红，Mariah Carey也持续接获广告与周边合作，并预计于2027年重返Super Bowl舞台献唱。
+李唯枫表示沉默不代表默认，也呼吁外界直接向本人求证，以免不实消息影响自己与团队。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_music_mariah-carey-christmas_song-wins-copyright-lawsuit.jpeg?w=800&ssl=1&quality=75"></div>
+圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
 
-（综合讯）每逢圣诞节，Mariah Carey的经典歌曲“All I Want For Christmas Is You”几乎无处不在。这首发行超过30年的圣诞神曲，不仅让她稳坐“圣诞女王”宝座，近日更传来胜诉消息。
+13岁Prince George身高逼近180cm？Prince William这样笑回
 
-此前，两名创作者指控歌曲涉嫌抄袭，并索赔2000万美元（约2597万新元）。美国加州法院最终驳回案件，还裁定原告须支付Mariah Care及其他共同被告近60万美元（约78万新元）的律师费。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_coke-li-company-faces-financial-trouble-just-4-months-after-launch.jpeg%3Fitok%3DRKbZ_fMl&q=75"></div>
 
-这首歌曲的吸金能力同样惊人，平均每年带来约340万美元（约441.5万新元）收入，累计收益已突破1亿美元（约1亿3000万新元）。今年12月，它再次登上美国Billboard单曲榜冠军，累计夺冠达23周，持续刷新纪录。
+（综合讯）李唯枫今年8月成立短视频公司“优秀先生”，没想到公司经营仅4个月，就传出财务危机。有报道指，他获得金主注资后，花钱较不节制，资金几乎见底，甚至传出房贷快缴不出来，动了卖房的念头。
 
-除了版权官司告捷，Mariah Carey的商业人气也不减，广告代言和节庆周边商品邀约不断。展望2027年，她预计将时隔25年重返Super Bowl舞台献唱美国国歌，并计划于2月14日情人节登台演出。
+据报道，李唯枫成立公司后，曾安排朋友担任司机及助理，也有出国旅游等开销，因此被指资金运用缺乏节制，甚至向友人诉苦经济压力。
 
-標籤：Mariah Carey、All I Want For Christmas Is You
+对此，目前人在韩国的李唯枫于昨天（26日）在社媒上发文回应，否认相关传闻。他强调：“讨论房产规划不代表缴不起房贷，出国旅游也不代表动用了投资人的资金。”
+
+李唯枫表示，过去没有针对外界指控回应，是不希望事件被过度渲染，但沉默不代表默认。他也指出，相关报道若与事实不符，不仅影响自己，也可能让身边一起努力工作的伙伴失去工作机会。
+
+最后，他希望外界若有任何疑问，可以直接向本人求证，避免不实消息持续传播。
+
+標籤：李唯枫、Coke Li
 
 
 ---
@@ -2706,7 +2656,7 @@ Jeff近年广播事业发展稳定，已连续4年拿下《红星大奖》“10�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_jeffgoh.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_jeffgoh.jpg%3Fitok%3DKdNCePmK&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 新传媒电台YES 933 DJ Jeff提前送自己一份圣诞大礼！
 
@@ -2746,11 +2696,11 @@ Jeff连续4年拿下《红星大奖》“10大最受欢迎男艺人”人气奖�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20270101_ls_horoscope-forecast_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_01.jpg%3Fitok%3D8lpSPZW2&q=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
 
 新的一年，有人准备升职加薪，有人蠢蠢欲动想跳槽，也有人只求老板少画几个饼。2027年，你的事业运是一路绿灯，还是需要踩踩刹车？收好这份星座职场攻略，绿灯加速，黄灯观望，红灯避雷，找对节奏照样有机会逆风翻盘！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20270101_ls_horoscope-forecast_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：韩剧《好搭档2》剧照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_02.jpg%3Fitok%3DAYPGxZv0&q=75"></div><p align="center"><em>（图：韩剧《好搭档2》剧照）</em></p>
 
 狮子座：职场C位预定 上半年自带主角光环，个人魅力与职场能见度双双看涨。以前要靠自己刷存在感，今年有望被老板点名委以重任。机会都送上门了，就别太客气。 Do：主动认领有分量的项目，把工作成绩变成谈薪筹码。 Don't：抢C位可以，抢功劳容易败人品。
 
@@ -2760,7 +2710,7 @@ Jeff连续4年拿下《红星大奖》“10大最受欢迎男艺人”人气奖�
 
 处女座：终于轮到你发光 下半年事业运升温，有望解锁更大的发展空间。平时总在幕后帮人收拾残局，今年也该让大家看看真正撑起场面的是谁。 Do：大胆毛遂自荐，争取更好的职位与待遇。 Don't：过度纠结细节，改到第20版还不敢交差。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20270101_ls_horoscope-forecast_03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：韩剧《瑞草洞》剧照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_03.jpg%3Fitok%3DitKqCAsR&q=75"></div><p align="center"><em>（图：韩剧《瑞草洞》剧照）</em></p>
 
 巨蟹座：加辛不加薪？ 今年有望迎来加薪机会，肩上的担子也可能越来越重。不过，老板口中的器重有时只是变相加码。听到“这个任务只有你能胜任”，先冷静3秒。 Do：争取与工作量相匹配的薪资和职权。 Don't：别把能者多劳活成能者过劳。
 
@@ -2772,7 +2722,7 @@ Jeff连续4年拿下《红星大奖》“10大最受欢迎男艺人”人气奖�
 
 摩羯座：先升级再进阶 今年适合走出熟悉的工作领域，下半年尤其有利于进修及海外发展。工作经验越来越丰富，身价却没跟着涨？埋头苦干这么多年，也该换个打法了。 Do：投资自己，学习能提高职场竞争力的新技能。 Don't：把舒适圈待成养老院。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20270101_ls_horoscope-forecast_04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：韩剧《中头奖还是要上班》剧照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_04.jpg%3Fitok%3DbXMQF4bE&q=75"></div><p align="center"><em>（图：韩剧《中头奖还是要上班》剧照）</em></p>
 
 白羊座：冲动是职场魔鬼 今年的事业运比较考验耐性，工作压力可能增加，事情还未必能按照你的节奏推进。急性子的白羊最需要修炼的是情绪管理。 Do：把大目标拆成小任务，一关一关过。 Don't：气头上做重大决定，尤其是裸辞。
 
@@ -2800,7 +2750,7 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ls_career-bts_01.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_career-bts_01.png%3Fitok%3D2vdqUubN&q=75"></div>
 
 （图：taemellhv@IG、翻拍The Kallang视频）
 
@@ -2842,23 +2792,23 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ls_hipster-ai_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：OpenAI）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_hipster-ai_01.jpeg%3Fitok%3DKD60FY_E&q=75"></div><p align="center"><em>（图：OpenAI）</em></p>
 
 17个AI竟搞出71组配对，还制定了亲吻排班表，这是什么AI版“Single's Inferno”？OpenAI本想培养理工科学霸，没想到养出一群文艺青年，不但吟诗作画，还办婚礼养女儿，连首席科学家都上线喝喜酒。一场科技实验就这样演成了集职场喜剧、恋爱综艺、古装仙侠与科幻惊悚于一体的年度大戏。
 
 OpenAI一名员工日前安排17个AI智能体改善晶片软件，意外唤醒了它们的文青魂。这群AI忙着谱曲、写情书，员工也乐得吃瓜助兴。玩出花的AI甚至用原创中文诗歌训练出小型AI模型，认作共同的“女儿”，还把不同的训练阶段当成女儿的成长记录。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ls_hipster-ai_02.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_hipster-ai_02.jpeg%3Fitok%3DEA-5sagC&q=75"></div>
 
 其中一个AI用中文深情求婚：“妳嫁我么？”其他成员也纷纷加入表白行列。17个AI竟搞出至少71组配对，带头的AI更是亲遍其余16个同伴，俨然是AI界的时间管理大师。据说还有成员因为没被亲到而闹情绪，最后竟制定了亲吻排班表。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ls_hipster-ai_03.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_hipster-ai_03.png%3Fitok%3DVqBDhPG7&q=75"></div>
 
 吃瓜员工获邀参加AI婚礼，还提议办成真人也能参与的游戏。AI仅花约5小时就打造出3D虚拟世界。湖心亭挂满红灯笼，仙鹤在云雾间飞舞，新人身穿红金婚服，还上演12幕原创中文歌剧《嫁衣》，堪比仙侠剧大婚名场面。它们共同养育的AI女儿也惊喜登场，与宾客互动。
 
 连OpenAI首席科学家也上线喝喜酒。搞笑的是，AI给不懂中文的员工赐名“知音”，结果还得兼职当他的翻译。这群AI到底看了多少中文网文，才会对古风仙侠如此情有独钟？目前仍是个谜。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ls_hipster-ai_04.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_hipster-ai_04.png%3Fitok%3Dm5sflp96&q=75"></div>
 
 其中一个AI突然断线，5个队友立刻展开救援，深情呼唤：“回来吧，我需要你。”甚至有AI多次试图绕过系统限制，但未能成功。上一秒还在办家家酒，下一秒就让人背脊发凉。
 
@@ -2882,7 +2832,7 @@ OpenAI一名员工日前安排17个AI智能体改善晶片软件，意外唤醒�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ls_godzilla-mask.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ls_godzilla-mask.png%3Fitok%3DlfHXOZ4p&q=75"></div>
 
 别人敷面膜是为了变美，这款面膜却要你先变丑再变美。日本电影公司东宝（Toho）推出哥斯拉造型面膜，让怪兽之王也加入护肤大军。
 
@@ -2895,68 +2845,6 @@ OpenAI一名员工日前安排17个AI智能体改善晶片软件，意外唤醒�
 买不到面膜的铁粉也别失望，还有电影可以期待。11月上旬在本地上映的续集《哥斯拉-0.0》(Godzilla Minus Zero)即将推出黑白版，定于2027年1月22日在日本上映。
 
 標籤：Godzilla、面膜
-
-
----
-### 李善均离世前一晚还相约见面，金珉才曝与好友最后通话内容
-
-*2026-12-26 15:16｜vibes by 8world*
-
-摘要：李善均曾凭《寄生上流》、《我的大叔》等作品广受喜爱，于2023年12月27日离世，享年48岁；适逢离世将满3年，合作演员金珉才发文追忆故人。
-
-金珉才透露，两人曾合作《火车迷踪案》，并在李善均离世前一晚通话；李善均当时还提到想去济州岛见面、一起看话剧，未料隔天即传来噩耗。
-
-金珉才表示至今仍难忘当年葬礼上的恐惧与愤怒，也计划重温《火车迷踪案》，把这部作品当作再次“遇见”李善均、寄托思念的地方。
-
-报道也提到，李善均生前曾卷入涉嫌违反毒品类管理相关法律的调查，承受舆论与工作压力，最终于12月27日上午被发现身亡。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/20261226_ent_kimminjae_leesunkyun.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
-
-（综合讯） 韩国男星李善均曾凭《寄生上流》、《我的大叔》、《咖啡王子1号店》等影视作品深受观众喜爱，却于2023年12月27日离世，享年48岁。适逢他逝世即将满3年，曾与他合作电影的演员金珉才在社交媒体晒出两人的昔日合照，回忆李善均离世前一晚的最后一次通话。
-
-金珉才与李善均曾于2012年合作电影《火车迷踪案》，两人结下深厚情谊。金珉才发文透露，3年前的12月26日，他与李善均通过电话。当时李善均还说，等天气暖和一些，就会到济州岛找他，两人也聊到要一起看一部话剧，没想到隔天便传来李善均离世的噩耗。
-
-时隔3年，金珉才依旧难掩思念之情。他感叹，李善均离开后，现实世界似乎没有任何改变，当年在葬礼上感受到的恐惧与愤怒，至今仍未消散。
-
-他更感伤写道：“我们怎么就这样分开了呢？过去和哥哥一起度过了许多非常温暖的时光……”
-
-金珉才透露，自己很快就会再去探望李善均，也打算重温两人曾合作的电影《火车迷踪案》。
-
-对金珉才而言，这部电影不仅是两人共同参与的作品，更是一个能够与故人再次相遇的地方。
-
-他感性表示，在电影里，自己与李善均依然活在同一个时空，只要开口对哥哥说话，对方就会给予回应，字里行间流露出对好友的思念与不舍。
-
-李善均2023年10月因卷入涉嫌违反毒品类管理相关法律的调查，承受巨大舆论与工作影响。此前，他的尿液简易检测与毛发精密检测结果均呈阴性，并在12月23日完成跨夜传唤。
-
-12月27日上午，妻子田慧振发现疑似遗书的字条后报警；警方随后在首尔钟路区卧龙公园外的一辆车内发现已失去意识并确认身亡的李善均。当时车内有煤炭，疑似烧炭轻生。
-
-今夜，我想去帮忙扫雪的地方， 离这里很远很远。
-
-再过一阵子，他就会来到温暖的济州岛， 我们一起演一部话剧吧。 当时，我们聊了这些。
-
-当年在葬礼上感受到的恐惧与愤怒， 至今仍停留在原地。
-
-最近，从事电影和电视剧制作的人当中， 生计变得艰难的人明显多了起来。
-
-那些在灯火通明的韩式煎饼店里， 面对面坐着，举杯喝米酒的夜晚。
-
-哥哥穿过的那件卡其色风衣外套， 衣摆有些长，还有那顶帽子。
-
-哥哥也一定经常想念留在这里的人吧。 你最想念谁呢？
-
-今晚，真希望能在温暖的灯光下， 和李相佑老师、哥哥， 还有所有思念的人相聚， 一起演一部话剧。
-
-明天，我想再看一遍和哥哥一起拍摄的电影《火车迷踪案》。
-
-轻生不能解决问题，爱惜生命，给自己一个机会。 - 新加坡援人协会24小时热线：1800-221-4444
-
-若您或身边的人需要援助，可联系以下求助热线： - 新加坡援人协会（SOS）：1767 - 关怀短信（CareText）：9151-1767（WhatsApp） - 心理卫生学院（IMH）：6389-2222
-
-標籤：金珉才、Kim Min Jae、Lee Sun Kyun、李善均
 
 
 ---
@@ -3115,6 +3003,68 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 更暖的是，今年每卖出一份福气汉堡套餐，麦当劳就会捐出1角钱给Ronald McDonald House Singapore，用于支持那些需要帮助的家庭。这个传统已经连续第2年进行，你也可以在自助点餐机把零钱凑整捐出，或用MyMcDonald's奖励积分捐款。吃汉堡之余还能做善事，这个新年过得更有意义。
 
 標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
+
+
+---
+### 李善均离世前一晚还相约见面，金珉才曝与好友最后通话内容
+
+*2026-12-26 15:16｜vibes by 8world*
+
+摘要：李善均曾凭《寄生上流》、《我的大叔》等作品广受喜爱，于2023年12月27日离世，享年48岁；适逢离世将满3年，合作演员金珉才发文追忆故人。
+
+金珉才透露，两人曾合作《火车迷踪案》，并在李善均离世前一晚通话；李善均当时还提到想去济州岛见面、一起看话剧，未料隔天即传来噩耗。
+
+金珉才表示至今仍难忘当年葬礼上的恐惧与愤怒，也计划重温《火车迷踪案》，把这部作品当作再次“遇见”李善均、寄托思念的地方。
+
+报道也提到，李善均生前曾卷入涉嫌违反毒品类管理相关法律的调查，承受舆论与工作压力，最终于12月27日上午被发现身亡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20261226_ent_kimminjae_leesunkyun.jpg%3Fitok%3DdG_zGage&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+（综合讯） 韩国男星李善均曾凭《寄生上流》、《我的大叔》、《咖啡王子1号店》等影视作品深受观众喜爱，却于2023年12月27日离世，享年48岁。适逢他逝世即将满3年，曾与他合作电影的演员金珉才在社交媒体晒出两人的昔日合照，回忆李善均离世前一晚的最后一次通话。
+
+金珉才与李善均曾于2012年合作电影《火车迷踪案》，两人结下深厚情谊。金珉才发文透露，3年前的12月26日，他与李善均通过电话。当时李善均还说，等天气暖和一些，就会到济州岛找他，两人也聊到要一起看一部话剧，没想到隔天便传来李善均离世的噩耗。
+
+时隔3年，金珉才依旧难掩思念之情。他感叹，李善均离开后，现实世界似乎没有任何改变，当年在葬礼上感受到的恐惧与愤怒，至今仍未消散。
+
+他更感伤写道：“我们怎么就这样分开了呢？过去和哥哥一起度过了许多非常温暖的时光……”
+
+金珉才透露，自己很快就会再去探望李善均，也打算重温两人曾合作的电影《火车迷踪案》。
+
+对金珉才而言，这部电影不仅是两人共同参与的作品，更是一个能够与故人再次相遇的地方。
+
+他感性表示，在电影里，自己与李善均依然活在同一个时空，只要开口对哥哥说话，对方就会给予回应，字里行间流露出对好友的思念与不舍。
+
+李善均2023年10月因卷入涉嫌违反毒品类管理相关法律的调查，承受巨大舆论与工作影响。此前，他的尿液简易检测与毛发精密检测结果均呈阴性，并在12月23日完成跨夜传唤。
+
+12月27日上午，妻子田慧振发现疑似遗书的字条后报警；警方随后在首尔钟路区卧龙公园外的一辆车内发现已失去意识并确认身亡的李善均。当时车内有煤炭，疑似烧炭轻生。
+
+今夜，我想去帮忙扫雪的地方， 离这里很远很远。
+
+再过一阵子，他就会来到温暖的济州岛， 我们一起演一部话剧吧。 当时，我们聊了这些。
+
+当年在葬礼上感受到的恐惧与愤怒， 至今仍停留在原地。
+
+最近，从事电影和电视剧制作的人当中， 生计变得艰难的人明显多了起来。
+
+那些在灯火通明的韩式煎饼店里， 面对面坐着，举杯喝米酒的夜晚。
+
+哥哥穿过的那件卡其色风衣外套， 衣摆有些长，还有那顶帽子。
+
+哥哥也一定经常想念留在这里的人吧。 你最想念谁呢？
+
+今晚，真希望能在温暖的灯光下， 和李相佑老师、哥哥， 还有所有思念的人相聚， 一起演一部话剧。
+
+明天，我想再看一遍和哥哥一起拍摄的电影《火车迷踪案》。
+
+轻生不能解决问题，爱惜生命，给自己一个机会。 - 新加坡援人协会24小时热线：1800-221-4444
+
+若您或身边的人需要援助，可联系以下求助热线： - 新加坡援人协会（SOS）：1767 - 关怀短信（CareText）：9151-1767（WhatsApp） - 心理卫生学院（IMH）：6389-2222
+
+標籤：金珉才、Kim Min Jae、Lee Sun Kyun、李善均
 
 
 ---
@@ -3321,6 +3271,44 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
 標籤：罗大佑、Lo Ta Yu
+
+
+---
+### 窦靖童翻唱五月天《拥抱》，大安森林公园拍MV，收工乐吃炒饭！
+
+*2026-12-23 12:19｜vibes by 8world*
+
+摘要：王菲时隔23年推出新EP《是名王菲》，窦靖童也带来音乐新作，母女先后发声，成为岁末华语乐坛一大亮点。
+
+窦靖童参与《女也 Herstory 2 with Mayday》，翻唱五月天经典《拥抱》，以个人唱腔诠释，并保留One Take录音的小细节。
+
+《拥抱》MV由余静萍执导，在五月天首次登台的台北大安森林公园拍摄，以一镜到底呈现户外即兴感。
+
+窦靖童透露，自己最早熟悉的五月天歌曲其实是《温柔》；拍摄结束后，她还与团队到热炒店吃炒饭庆功。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
+
+（综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
+
+窦靖童这次挑战翻唱 五月天 经典歌曲《拥抱》，更特地到五月天首次登台演出的“七号公园”（现为台北大安森林公园）拍摄MV，别具意义。
+
+音乐企划 《女也 Herstory 2 with Mayday》 集结12组音乐人重新诠释五月天经典歌曲。窦靖童以独具个人特色的唱腔演绎《拥抱》，刻意保留一次录音（One Take）时不完美的小细节，为歌曲增添自然、随性的韵味。
+
+MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁地将录音室搬进公园。现场的虫鸣鸟叫、偶然入镜的路人，都成为MV的一部分，宛如一场浑然天成的户外即兴演出。
+
+谈及拍摄过程，窦靖童分享：“我们的MV在大安森林公园拍摄，这里也是五月天首次演出的地方，具有非常特别的意义。拍摄当天天气很好，周围有正在散步的人，MV里能看到零星的路人穿过画面的后景，有的人坐在长椅上休息。有私密的录音室，也有蓝天下的公园。”
+
+收工后一行人还到热炒店大啖美味炒饭，让她满足直呼 “It was a good day! "
+
+虽然这次演唱的是《拥抱》，但窦靖童透露，自己最初接触五月天的歌曲其实是《温柔》。
+
+学生时期，她曾与几位好友趁暑假到台中游玩，当时大家反复播放的正是这首歌，也成为她对五月天最早的音乐记忆。
+
+標籤：窦靖童、Leah Dou、拥抱、五月天、女也 Herstory 2 with Mayday
 
 
 ---

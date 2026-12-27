@@ -1,3 +1,11 @@
+### https://d33q1vz7d7qkii.cloudfront.net/detail/ve84lQ52DsF3AEOOCcGr?from=google&ut…
+
+*2026-12-27 02:42｜Cofacts 真的假的（社群查核資料）*
+
+https://d33q1vz7d7qkii.cloudfront.net/detail/ve84lQ52DsF3AEOOCcGr?from=google&utm_content=24631846206&adset_id=205616576289&ad_id=834890710441&opt_id=636375&aatid=3796344152&gad_source=2&gad_campaigni
+
+
+---
 ### 拜託滑到這篇的先停一下，手機突然跳出「正在安裝系統更新，請勿關機或重啓設備」，更新好幾個小時都沒好，千萬不要傻傻放著！ 你手機正在被駭客遠端轉錢！
 
 *2026-12-27 02:06｜Cofacts 真的假的（社群查核資料）*

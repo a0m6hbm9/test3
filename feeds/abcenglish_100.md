@@ -1,3 +1,23 @@
+### Bunnings data breach could be larger than first thought, email suggests
+
+*2026-12-27 02:36｜Dan Harrison*
+
+Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.
+
+標籤：Cyber Crime、Retail Industry、Consumer Protection
+
+
+---
+### Woman dead and man fighting for life following house fire south of Brisbane
+
+*2026-12-27 02:31*
+
+Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.
+
+標籤：House Fires
+
+
+---
 ### Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision
 
 *2026-12-27 02:16*
@@ -8,7 +28,7 @@ Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-f
 
 
 ---
-### 18,000 customers potentially impacted by Electrolux credit card-skimming code
+### Electrolux says 18,000 customers' credit card details may be stolen
 
 *2026-12-27 01:41｜Scout Wallen*
 
@@ -118,11 +138,11 @@ ACT police say two schools in Canberra's south have been broken into and extensi
 
 
 ---
-### Live: Australia in big trouble as spectacular grab lights up day two
+### Live: Cummins reaches half-century as Aussie tail battles after lunch
 
 *2026-12-26 22:42｜Chris De Silva and Henry Hanson*
 
-Josh Inglis is dismissed late in the morning session and Steve Smith removed by a brilliant catch to have New Zealand well on top of Australia on day two of the Boxing Day Test. Follow live.
+Pat Cummins continues to battle hard with the bat as wickets fall around him on day two of the Boxing Day Test against New Zealand. Follow live.
 
 標籤：Cricket、Sport
 
@@ -225,23 +245,3 @@ An injury scare to captain Joe Root was the one lowlight of a solid opening day 
 Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.
 
 標籤：Sailing
-
-
----
-### Upcycling to slow down at tree changer's South Gippsland farm
-
-*2026-12-26 20:13｜Rachael Lucas*
-
-Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.
-
-標籤：Nursery and Flower Production、Sustainable and Alternative Farming、Sustainable Living
-
-
----
-### English import takes screamer to help Stars in Boxing Day BBL upset
-
-*2026-12-26 20:09*
-
-Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.
-
-標籤：Cricket、Sport

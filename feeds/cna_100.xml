@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-27T10:05:00+08:00</updated>
+  <updated>2026-12-27T10:23:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -11,42 +11,167 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.cna.com.tw.ico</icon>
   <subtitle>中央社 CNA 全球書面語新聞 自動轉載 ─ 授權：版權屬中央通訊社（中央社 CNA）及公眾</subtitle>
   <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612270024.aspx</id>
-    <title>Coinbase證實遭駭竊企業資金　但客戶資產無損</title>
-    <updated>2026-12-27T09:57:00+08:00</updated>
+    <id>https://www.cna.com.tw/news/aloc/202612270034.aspx</id>
+    <title>嘉義氣溫恐降至10度 蔡易餘提醒養殖漁業防寒</title>
+    <updated>2026-12-27T10:41:00+08:00</updated>
     <author>
-      <name>陳昱婷</name>
+      <name>蔡智明</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/960x640_wmkn_318128279294_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1600x900_wmky_0_C20261227000015.jpg&q=75"/>
 </p>
-<p align="center"><em>美國加密貨幣交易所Coinbase25日表示遭駭客利用平台漏洞竊取資金，客戶資金未受影響。（路透社）</em>
+<p align="center"><em>寒流來襲，嘉義縣長蔡易餘（左2）27日清晨頂著刺骨寒風視察東石文蛤、虱目魚混養池，提醒漁民做好防寒措施。中央社記者蔡智明攝 115年12月27日</em>
 </p>
-<p>（中央社紐約26日綜合外電報導）美國加密貨幣交易所Coinbase 25日表示，駭客利用其平台一項漏洞，竊取公司少量企業資金。全球企業近期接連遭到網路攻擊，受害對象從銀行到雜貨零售商均有。
+<p>（中央社記者 蔡智明 嘉義縣27日電）氣象署發布低溫特報，嘉義縣沿海鄉鎮有10°C左右或以下氣溫發生機率，嘉義縣長蔡易餘與農業處人員今天清晨視察東石文蛤池提醒漁民做好防寒措施，必要時提早收成虱目魚避免寒害損失。
 </p>
-<p>路透社報導，Coinbase資安長朗霍費爾（Jeff Lunglhofer）在社群平台X發文表示，客戶資金未受影響，該漏洞目前已修補完成。
+<p>蔡易餘清晨在縣府農業處漁業科長張建成、縣議員呂文正陪同下，赴東石鄉文蛤產銷班魚塭，視察及關心養殖漁業防寒情形，由產銷班長黃仁昌及班員現場說明相關防寒措施。
 </p>
-<p>朗霍費爾說：「我們目前正追查應對這起事件負責的人士，並設法追回遭竊資金。」
+<p>張建成告訴中央社記者，對養殖業來說，通常在低溫寒害時，文蛤池裡面的工作魚「虱目魚」最容易受害。因為文蛤池水深較淺、水溫喪失較快，養殖業者要特別強化文蛤池的防寒措施；必要時虱目魚應該提早收成，避免寒害損失。
 </p>
-<p>X上有一則未經證實的貼文聲稱，這起事件約有8000萬美元（約新台幣26.4億元）遭提領，Coinbase隨後在回應中證實遭到駭客攻擊。
+<p>張建成說，這一波寒流低溫會持續到星期一早晨，呼籲養殖業者做好相關防寒措施，包括把魚塭池水加高，或在北側搭設防風棚，避免水溫喪失。如果水溫低於15度，也要進行緊急處置，例如抽取較溫暖的井水讓魚隻保暖，避免寒流低溫期間因水溫太低，造成魚隻寒害損失。
 </p>
-<p>這起駭客攻擊事件發生在競爭對手幣安（Binance）遭竊63億美元的兩個月後；同時，人工智慧（AI）破解程式碼的疑慮也正衝擊整個加密資產市場。
+<p>蔡易餘表示，養殖漁業面對極端氣候，低溫可能會對越冬養殖的不耐寒魚種造成寒害風險，他已指示農業處要隨時掌握氣象資訊及養殖現場狀況，做好預警及宣導工作。
 </p>
-<p>路透社要求Coinbase置評時，公司僅請路透社參考先前聲明，並未就事件中遭提領的金額提供進一步資訊。（編譯： 陳昱婷 ）1151227
+<p>蔡易餘強調，如果有發生寒害災情，漁民要儘速向魚塭所在地公所通報，以利政府依程序啟動天然災害救助事宜，適時提供協助。（編輯：張銘坤）1151227
 </p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612270024.aspx"/>
-    <summary>美國加密貨幣交易所Coinbase 25日表示，駭客利用其平台一項漏洞，竊取公司少量企業資金。全球企業近期接連遭到網路攻擊，受害對象從銀行到雜貨零售商均有。</summary>
-    <category term="幣安"/>
-    <category term="人工智慧"/>
-    <category term="網路攻擊"/>
-    <category term="駭客"/>
-    <category term="加密貨幣"/>
-    <category term="Coinbase"/>
-    <published>2026-12-27T09:36:00+08:00</published>
+    <link href="https://www.cna.com.tw/news/aloc/202612270034.aspx"/>
+    <summary>氣象署發布低溫特報，嘉義縣沿海鄉鎮有10°C左右或以下氣溫發生機率，嘉義縣長蔡易餘與農業處人員今天清晨視察東石文蛤池提醒漁民做好防寒措施，必要時提早收成虱目魚避免寒害損失。</summary>
+    <category term="文蛤"/>
+    <category term="漁民"/>
+    <category term="虱目魚"/>
+    <category term="氣象署"/>
+    <category term="蔡易餘"/>
+    <category term="嘉義縣"/>
+    <category term="東石鄉"/>
+    <published>2026-12-27T10:23:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/afe/202612270033.aspx</id>
+    <title>台股波動牽動年節送禮預算　糕餅業搶攻K型消費</title>
+    <updated>2026-12-27T10:23:00+08:00</updated>
+    <author>
+      <name>何秀玲</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社記者 何秀玲 台北27日電）春節送禮旺季將至，糕餅業者觀察，高價送禮與平價自用需求並存，消費朝向「K型」分化。面對近期台股震盪與原物料、人力成本壓力，業者從定價、包裝到商品組合各自出招，兼顧消費者預算與送禮需求，爭取年節商機。
+</p>
+<p>近期台股震盪是否牽動送禮買氣，業者感受不一。郭元益副總經理郭建偉接受中央社記者訪問表示，目前未觀察到客戶明顯減少採購盒數或降低預算，且今年檔期有提早起跑趨勢，整體呈K型消費；企業採購偏向新台幣千元以上高價商品，約300元入門款則以個人自用為主。
+</p>
+<p>微熱山丘指出，目前未觀察到企業客戶需求明顯改變，也沒有因股市波動而延後確認、縮單或取消訂單的情況。企業採購通常在節前約1個月、一般消費者在節前2週較為明顯，現階段判斷整體春節買氣尚早。
+</p>
+<p>相較之下，大黑松小倆口總經理邱義榮認為，台股震盪與景氣氛圍確實影響送禮意願與預算；高收入客群受衝擊較小，其餘客群則更在意價格。由於禮盒並非日常必要支出，消費者預算承壓時會更重視物有所值。
+</p>
+<p>面對成本壓力，郭建偉表示，麵粉價格近期雖有回落，但奶油、奶粉近年價格上漲，加上人員薪資增加，帶來經營壓力。郭元益今年春節主力禮盒不調漲售價，而是透過高低價商品搭配，增加選擇，因應不同預算需求。
+</p>
+<p>微熱山丘則表示，原料多採長期契約合作，透過計畫採購平衡價格波動，近半年物料成本穩定。商品售價通常隔幾年綜合評估後調整，最近一次於今年4月，考量農民契作收購價格、人事、原物料及包材等成本，全品項平均調漲8%。
+</p>
+<p>為貼近預算考量與分送需求，邱義榮採取「價廉物美」策略，推出指定商品任選4件新台幣1000元，袋裝與盒裝可自由搭配，希望以少賺帶動銷量。
+</p>
+<p>邱義榮舉例，消費者可選購2包自用、2盒送禮，兼顧不同用途，藉此增加購買件數。他認為，小家庭增加，送禮未必追求大盒、多量，商品應兼顧品質、份量與實際食用需求。
+</p>
+<p>此外，郭元益今年除主打南棗核桃糕、蛋捲之外，並順應健康養生趨勢推出新品；微熱山丘則推出內含6小盒、每盒2顆鳳梨酥的禮盒，方便分送同事與客戶，另推出糕點搭配茶、咖啡的禮盒組合，搶攻團聚分享商機。（編輯：張良知）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612270033.aspx"/>
+    <summary>春節送禮旺季將至，糕餅業者觀察，高價送禮與平價自用需求並存，消費朝向「K型」分化。面對近期台股震盪與原物料、人力成本壓力，業者從定價、包裝到商品組合各自出招，兼顧消費者預算與送禮需求，爭取年節商機。</summary>
+    <category term="微熱山丘"/>
+    <category term="郭元益"/>
+    <category term="台股"/>
+    <published>2026-12-27T10:23:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/acn/202612270032.aspx</id>
+    <title>毛澤東133歲冥誕 李敏等後人前往紀念堂祭奠</title>
+    <updated>2026-12-27T10:19:00+08:00</updated>
+    <author>
+      <name>呂佳蓉</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社記者 呂佳蓉 台北27日電）26日是已故中共領導人毛澤東133歲冥誕，毛澤東長女李敏、嫡孫毛新宇等人當天到北京「毛主席紀念堂」祭奠。此外，毛澤東曾孫毛東東藉由紀念曾祖父發表署名文章，強調要將思想和行動統一到中共總書記習近平的決策部署上。
+</p>
+<p>新京報等媒體報導，26日上午，李敏、毛新宇和其夫人劉濱，以及毛澤東唯一的外孫女孔東梅前往毛主席紀念堂緬懷毛澤東。從發布的現場照片所見，李敏坐輪椅，與身穿軍裝的毛新宇及孔東梅、劉濱在花籃前合影。
+</p>
+<p>毛新宇之子毛東東未現身紀念堂，但他當天在中國國防科大公眾號發表署名文章「薪火永續守初心，強軍篤行擔使命」。文中回顧中共解放軍軍事工程學院（哈軍工）辦學歷程，表示毛澤東等人在1952年決定創辦該校，老一輩「哈軍工」人在「北疆苦寒，物資緊缺」下堅持「邊建、邊教、邊學」。
+</p>
+<p>這篇文章並強調，要把思想和行動統一到中共中央、中央軍委和中共總書記習近平決策部署上，踐行習近平訓詞、賀信和指示批示精神。
+</p>
+<p>北京電視台報導表示，26日當天有眾多民眾冒著嚴寒前往毛主席紀念堂，排起綿延1公里多的長隊。而中共北京市委機關報北京日報也在社媒微博發布「群眾冒嚴寒緬懷致敬毛主席」話題。（編輯：邱國強）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/acn/202612270032.aspx"/>
+    <summary>26日是已故中共領導人毛澤東133歲冥誕，毛澤東長女李敏、嫡孫毛新宇等人當天到北京「毛主席紀念堂」祭奠。此外，毛澤東曾孫毛東東藉由紀念曾祖父發表署名文章，強調要將思想和行動統一到中共總書記習近平的決策部署上。</summary>
+    <category term="毛新宇"/>
+    <category term="微博"/>
+    <category term="習近平"/>
+    <category term="李敏"/>
+    <category term="毛澤東"/>
+    <published>2026-12-27T10:19:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/asoc/202612270031.aspx</id>
+    <title>高雄路竹區透天厝起火　4人受困獲救其中1人送醫</title>
+    <updated>2026-12-27T10:26:00+08:00</updated>
+    <author>
+      <name>張已亷</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x900_wmkn_0_C20261227000014.jpg&q=75"/>
+</p>
+<p align="center"><em>高雄市路竹區一棟3層樓透天建築物27日上午發生火警，高雄市政府消防局出動20車、50人前往搶救，於上午8時1分許撲滅火勢，並協助4名民眾脫困。（高雄市政府警察局湖內分局提供）中央社記者張已亷傳真 115年12月27日</em>
+</p>
+<p>（中央社記者 張已亷 高雄27日電）高雄路竹區一棟透天厝今天上午起火，蕭姓一家四口經消防人員分別以電話引導、架設雙節梯協助脫困，其中81歲蕭姓男子疑有吸入性嗆傷，預防性送醫，起火原因待火調釐清。
+</p>
+<p>高雄市政府消防局說明，路竹區一甲路一棟3層樓、頂樓鐵皮加蓋透天建築物上午7時20分許發生火警，消防局出動20車、50人前往搶救，現場1樓客廳傢俱等雜物燃燒，火勢於7時43分許控制、8時1分許撲滅。
+</p>
+<p>高雄市政府消防局第五大隊第一中隊長宋博煜表示，火警當下有4人受困，消防人員透過電話引導協助位於3樓的1名民眾到隔壁建物避難，另架設雙節梯協助位於2樓陽台的3人脫困。
+</p>
+<p>高雄消防局指出，81歲蕭男疑有吸入性嗆傷、意識清楚，由救護車預防性送醫，其餘3人未送醫，初步研判疑為電器起火，確切起火原因尚待火調科調查釐清。（編輯：李淑華）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/asoc/202612270031.aspx"/>
+    <summary>高雄路竹區一棟透天厝今天上午起火，蕭姓一家四口經消防人員分別以電話引導、架設雙節梯協助脫困，其中81歲蕭姓男子疑有吸入性嗆傷，預防性送醫，起火原因待火調釐清。</summary>
+    <category term="消防人員"/>
+    <category term="高雄市政府消防局"/>
+    <category term="高雄市"/>
+    <category term="透天厝"/>
+    <published>2026-12-27T10:17:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/afe/202612270030.aspx</id>
+    <title>美股多收高台指期夜盤跌　投顧：晶片管制添變數</title>
+    <updated>2026-12-27T10:31:00+08:00</updated>
+    <author>
+      <name>何秀玲</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x637_wmky_198416098898_202612210068000000.jpg&q=75"/>
+</p>
+<p align="center"><em>圖為台股示意圖。 （中央社檔案照片）</em>
+</p>
+<p>（中央社記者 何秀玲 台北27日電）美股24日主要指數多數收高，費城半導體指數下跌0.9%，台指期夜盤下跌299點。投顧表示，年底關注集團與法人作帳，除輝達相關事件及利率走向外，晶片出口管制為市場重要變數。
+</p>
+<p>台股24日上漲768.89點，收38040.02點，成交值新台幣5732.27億元，上週下跌397.36點。根據證交所統計，24日三大法人合計買超246.59億元，其中外資及陸資買超252.99億元，自營商買超20.69億元，投信賣超27.09億元。
+</p>
+<p>美股24日道瓊工業指數上漲432.69點或0.86%，收50539.15點；標普500指數上漲52.49點或0.71%，收7430.93點；那斯達克指數上漲158.19點或0.63%，收25187.15點；費城半導體指數下跌88.01點或0.9%，收9743.25點。
+</p>
+<p>台指期24日夜盤收37988點，下跌299點，跌破38000點關卡。
+</p>
+<p>政策面方面，美國總統川普24日表態將簽署「現代化出口管制法案」，加強先進AI晶片出口管制。中國商務部25日表示反對，並警告將採取反制，美國相關立法如若實施，必將引發國際產業鏈巨大震盪和混亂，美方對此應承擔全部責任。
+</p>
+<p>展望年底盤勢，統一投顧董事長黎方國接受中央社記者電訪表示，年底集團與法人作帳是市場焦點，高殖利率概念股是另一個觀察方向。他預期，今年上市櫃公司獲利成長，有助支撐明年現金股利；部分股價修正後，殖利率吸引力提高，可能帶動高股息ETF調整成分股。
+</p>
+<p>他認為，明年上半年可留意高股息ETF的成分股調整，相關個股除股利支撐外，可能具有換股題材。（編輯：張良知）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612270030.aspx"/>
+    <summary>美股24日主要指數多數收高，費城半導體指數下跌0.9%，台指期夜盤下跌299點。投顧表示，年底關注集團與法人作帳，除輝達相關事件及利率走向外，晶片出口管制為市場重要變數。</summary>
+    <category term="高股息ETF"/>
+    <category term="輝達"/>
+    <category term="台股"/>
+    <category term="黎方國"/>
+    <category term="美股"/>
+    <category term="台指期"/>
+    <category term="川普"/>
+    <category term="中國商務部"/>
+    <published>2026-12-27T10:14:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612270029.aspx</id>
     <title>急凍下探10度以下　抗寒護肺4招迎跨年</title>
-    <updated>2026-12-27T10:05:00+08:00</updated>
+    <updated>2026-12-27T02:05:00+00:00</updated>
     <author>
       <name>陳婕翎</name>
     </author>
@@ -76,7 +201,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612270028.aspx</id>
     <title>AI駭客掀數位大疫　企業「清零」無望、危機中練出資安韌性</title>
-    <updated>2026-12-27T10:00:00+08:00</updated>
+    <updated>2026-12-27T02:00:00+00:00</updated>
     <author>
       <name>趙敏雅</name>
     </author>
@@ -145,11 +270,14 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612270027.aspx</id>
     <title>資安攻防進入速度戰　數發部以AI對抗AI力拚打造聯防網絡</title>
-    <updated>2026-12-27T10:00:00+08:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>趙敏雅</name>
     </author>
-    <content type="html"><![CDATA[
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1280x854_wmkn_23949948849_0.jpg&q=75"/>
+</p>
+<p align="center"><em>數發部資安署長蔡福隆接受中央社專訪，指出AI降低網路攻擊的技術門檻與成本。當駭客用AI發動攻擊，政府也把AI帶進防禦現場。（示意圖／圖取自Pixabay圖庫）</em>
+</p>
 <p>（中央社記者 趙敏雅 台北27日電）「10月、11月政府資安通報事件，較去年同期增加2倍，大部分是駭客用AI進行攻擊。」數發部資安署長蔡福隆接受中央社專訪時形容，AI降低網路攻擊的技術門檻與成本，「路上有機關槍，每個人都可以撿來打」。當駭客用AI發動攻擊，政府也把AI帶進防禦現場，攻防雙方展開一場速度競賽。
 </p>
 <p>駭客利用AI代理（AI Agent）作為滲透工具，攻擊中央與地方消防機關系統，竊取救護救災勤務派遣資訊；境外駭客也曾運用AI代理攻擊台灣政府機關。AI無差別攻擊快速蔓延至公私部門，蔡福隆坦言，「要做到零資安事件，真的非常難。」
@@ -157,8 +285,6 @@
 <p>AI代理、開源AI自主滲透測試框架ARTEX等工具出現，使全球網路攻擊頻率愈來愈密集。7月台灣政府網路偵測到的侵擾總數首次單月超過1億次，這些探測如同病毒不斷試探人體的免疫系統，尋找防線上的破口，一旦發現弱點，就會趁虛而入。
 </p>
 <p>如今，駭客不只利用AI尋找系統漏洞，更讓AI自動執行攻擊、反覆調整手法，甚至透過供應鏈攻擊擴大影響範圍。蔡福隆透露，政府遭受的AI攻擊事件中，以網站為最多，因此持續呼籲機關減少外部曝險，盡可能降低駭客與AI掃描工具能找到的潛在入口。
-</p>
-<p>數發部獲4大公司AI模型　「CT掃描」盼加速修補漏洞
 </p>
 <p>Anthropic、OpenAI等AI公司陸續推出防守方使用的AI檢測工具，讓團隊能借助AI尋找系統漏洞，在駭客利用弱點前及早修補。蔡福隆說，數發部7月與Anthropic、OpenAI、Google、Microsoft等4家公司接洽，目前已取得AI模型資源，「我們拿到的模型等級還不錯，也會持續爭取先進模型」，協助機關找出潛藏的資安漏洞。
 </p>
@@ -169,8 +295,6 @@
 <p>政府的資安防線還得延伸至委外廠商，有資安業者透露，近期曾經手政府單位的資安鑑識案件，發現相同問題短短幾個月內再度發生，原因在於「廠商來不及修補」。
 </p>
 <p>蔡福隆說，現行共同供應契約規定廠商要做傳統的原始碼檢測，就像照X光，主要檢查已知漏洞。AI檢測則像電腦斷層（CT）掃描，有機會進一步找出尚未被發現，或傳統工具未能檢出的漏洞，數發部明年將要求服務多個政府機關，或可能取得機關較高系統權限的廠商，進行AI原始碼檢測，避免供應商一旦遭入侵，成為攻擊政府系統的破口。
-</p>
-<p>資安署將攜手業者、公會築防護網　助企業提升免疫力
 </p>
 <p>台灣中小企業約有171萬家，蔡福隆直言，「資安是風險導向，否則資源再怎麼多也不夠用」。以金融業為例，涉及金流及個資，資安事件影響層面較大，數發部正與金管會討論，規劃建立AI原始碼檢測環境，供金融業者使用。
 </p>
@@ -198,139 +322,6 @@
     <category term="資安署"/>
     <category term="OpenAI"/>
     <published>2026-12-27T10:00:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612270026.aspx</id>
-    <title>美國協助多明尼加扣押運油船　阻止燃料運往古巴</title>
-    <updated>2026-12-27T09:51:00+08:00</updated>
-    <author>
-      <name>施施</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社聖多明哥26日綜合外電報導）多明尼加共和國工業部今天表示，該國已在美國協助下扣押1艘運載燃料、原定駛往古巴的船隻。近期華府正對古巴加強施壓。
-</p>
-<p>法新社報導，古巴今年初以來面臨柴油短缺，不僅衝擊國內經濟，還造成長時間停電。
-</p>
-<p>多明尼加工業部表示，當局扣押的貨物包括10個貨櫃，共裝有約26萬5000公升柴油。這次行動是在美國政府機關協助下執行。
-</p>
-<p>今年1月，美國幾乎阻斷有石油輸入古巴的管道，並持續施壓，企圖切斷哈瓦那（Havana）的燃料供應，迫使古巴政府屈服。
-</p>
-<p>工業部指出，遭扣押船隻懸掛葛摩聯邦（Comoros）國旗，事發當時已進入多明尼加海納港（Haina），申報目的地則是古巴。
-</p>
-<p>這次扣押行動前，美國總統川普表示正考慮對古巴採取軍事行動。
-</p>
-<p>華府自2025年8月起在加勒比海維持軍事部署，名義上是為打擊區域毒品走私，這項部署行動也為美軍今年1月逮捕委內瑞拉總統馬杜洛（Nicolas Maduro）創造有利條件。
-</p>
-<p>馬杜洛是古巴總統狄亞士－卡奈（Miguel Diaz-Canel）及多位前任總統的親密盟友，過去也向古巴供應石油。馬杜洛被捕後，華府禁止委國向古巴供油。
-</p>
-<p>美國本月22日開始在古巴東南岸的關達那摩灣（Guantanamo Bay）海軍基地附近舉行軍事演習。
-</p>
-<p>美國海軍「赫舍爾．伍迪．威廉斯號」（USS Hershel "Woody" Williams）近日在距離古巴海岸不到20公里的海域航行。飛航資料則顯示，近20架空中加油機已從美國各地調往佛羅里達州，當地距離古巴僅約145公里。（編譯： 施施 ）1151227
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612270026.aspx"/>
-    <summary>多明尼加共和國工業部今天表示，該國已在美國協助下扣押1艘運載燃料、原定駛往古巴的船隻。近期華府正對古巴加強施壓。</summary>
-    <category term="關達那摩灣"/>
-    <category term="哈瓦那"/>
-    <category term="多明尼加共和國"/>
-    <category term="馬杜洛"/>
-    <category term="美國"/>
-    <category term="古巴"/>
-    <published>2026-12-27T09:51:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/afe/202612270025.aspx</id>
-    <title>SK海力士開始生產HBM4E　迎戰三星追趕</title>
-    <updated>2026-12-27T09:45:00+08:00</updated>
-    <author>
-      <name>蔡佳敏</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社首爾27日綜合外電報導）韓國半導體大廠SK海力士（SK Hynix）今天表示，已開始生產新一代8層堆疊高頻寬記憶體（HBM）晶片HBM4E。
-</p>
-<p>路透社報導，SK海力士是輝達（Nvidia）的HBM晶片供應商，目前正面臨三星電子（Samsung Electronics）日益激烈的競爭，兩家公司競相爭取供應人工智慧（AI）資料中心所需的關鍵零組件。
-</p>
-<p>SK海力士表示，新一代HBM晶片在效能與能源效率方面都有顯著提升，能讓AI處理器更快速、有效率地處理複雜工作負載。
-</p>
-<p>SK海力士總裁金柱善（Justin Kim，音譯）表示：「透過提前啟動量產，我們能向多家全球客戶提供符合量產規格的產品，供其進行驗證。」他並未說明公司何時開始向客戶供貨。
-</p>
-<p>研調機構Omdia高級首席分析師宋明燮（M.S. Song）表示：「這次生產看來是為了向多家客戶提供商用樣品，而非大批出貨。」
-</p>
-<p>他說：「實際量產時程將取決於後續版本Rubin Ultra的推出時間，最快可能於明年下半年啟動。」他指的是輝達下一代Vera Rubin Ultra平台。
-</p>
-<p>SK海力士長期主導HBM晶片供應，但三星電子今年迅速縮小差距，讓雙方競爭日益白熱化。宋明燮預期，三星明年的HBM出貨量將與SK海力士相當。
-</p>
-<p>SK海力士的HBM4E晶片採用更先進的第6代10奈米級製程（1C）動態隨機存取記憶體（DRAM）技術，可製造容量為32Gb的晶粒，較先前用於HBM4晶片的晶粒具有更大的記憶體容量。（編譯： 蔡佳敏 ）1151227
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612270025.aspx"/>
-    <summary>韓國半導體大廠SK海力士（SK Hynix）今天表示，已開始生產新一代8層堆疊高頻寬記憶體（HBM）晶片HBM4E。</summary>
-    <category term="人工智慧"/>
-    <category term="輝達"/>
-    <category term="三星電子"/>
-    <category term="SK海力士"/>
-    <published>2026-12-27T09:45:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aloc/202612270023.aspx</id>
-    <title>太平山0度未降雪　霧淞妝點樹梢草木披上白衣</title>
-    <updated>2026-12-27T09:50:00+08:00</updated>
-    <author>
-      <name>王朝鈺</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1200x900_wmkn_0_C20261227000012.jpg?w=800&ssl=1&quality=40"/>
-</p>
-<p align="center"><em>太平山27日可見霧淞美景，太平山莊中央階梯步道樹枝覆蓋著厚重霧淞，在燈光映照下宛如銀白隧道，一旁還有旅客堆的小雪人。（農業部林業及自然保育署宜蘭分署提供）中央社記者王朝鈺傳真 115年12月27日</em>
-</p>
-<p>（中央社記者 王朝鈺 宜蘭27日電）受寒流影響，海拔1900餘公尺的太平山國家森林遊樂區今天氣溫降至攝氏0度，雖未降下冰霰或雪，但太平山莊至見晴步道仍可見霧淞，樹梢草木彷彿披上白衣。
-</p>
-<p>太平山莊中央階梯兩旁的樹枝覆蓋著厚重霧淞，在暖黃燈光映照下宛如冰雪隧道，階梯旁的護欄與平台上還有民眾堆製的可愛小雪人，而山區步道沿線的林木與山坡草木也結滿白霜，放眼望去呈現一片銀白世界。
-</p>
-<p>農業部林業及自然保育署宜蘭分署指出，太平山清晨6時氣溫攝氏0度，並未降下冰霰及雪，不過，太平山莊至見晴步道可見霧淞。截至上午8時，累計入園人數1333人、小客車405輛。
-</p>
-<p>宜蘭分署表示，清晨賞雪車潮一度回堵至家源橋，上午9時車流逐漸紓解，回堵約1公里，太平山莊停車場已無停車位，園區除會同太平山派出所加強交通疏導，也啟動路邊單向停車措施，入口售票站將視車流情形實施車輛入園管控。（編輯：張銘坤）1151227
-</p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1600x900_wmkn_0_C20261227000013.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>太平山27日清晨雖未降雪，但太平山莊至見晴步道路段沿線林木結滿霧淞，放眼望去一片銀白世界。（農業部林業及自然保育署宜蘭分署提供）中央社記者王朝鈺傳真 115年12月27日</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aloc/202612270023.aspx"/>
-    <summary>受寒流影響，海拔1900餘公尺的太平山國家森林遊樂區今天氣溫降至攝氏0度，雖未降下冰霰或雪，但太平山莊至見晴步道仍可見霧淞，樹梢草木彷彿披上白衣。</summary>
-    <category term="霧淞"/>
-    <category term="農業部林業及自然保育署宜蘭分署"/>
-    <category term="太平山國家森林遊樂區"/>
-    <published>2026-12-27T09:34:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612270022.aspx</id>
-    <title>俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定</title>
-    <updated>2026-12-27T01:07:00+00:00</updated>
-    <author>
-      <name>屈享平</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社日內瓦26日綜合外電報導）歐洲安全暨合作組織（OSCE）輪值主席國瑞士今天表示，已就未來領導層達成協議，挪威將於2027年接任主席國，其後依序由亞塞拜然、奧地利與亞美尼亞接力。
-</p>
-<p>法新社報導，輪值主席國瑞士表示，在成員國致力處理因俄羅斯對烏克蘭發動戰爭而引發的嚴重分歧之際，深陷危機的安全論壇歐安組織，已就未來領導層達成協議。
-</p>
-<p>瑞士外交部長凱西斯（Ignazio Cassis）今天晚間在社群平台X表示，經過在維也納進行的會談後，挪威將於2027年領導歐安組織，其後依序由亞塞拜然、奧地利與亞美尼亞輪值。
-</p>
-<p>歐安組織擁有57個成員國，是全球最大的區域安全組織。美國是其中成員，俄羅斯與烏克蘭亦是。
-</p>
-<p>瑞士任期於12月屆滿之際，成員原先一直無法就下任輪值主席國達成共識。喬治亞先前申請擔任主席國遭拒後，一直阻撓協議達成。
-</p>
-<p>凱西斯表示，這項協議若無成員國異議，將於12月31日生效，這是「確保歐安組織在未來4年維持延續性與行動能力的重大一步」。
-</p>
-<p>喬治亞駐維也納大使館在X上表示：「喬治亞展現負責且具建設性態度，支持此一歐安組織的4年主席國方案。」（編譯： 屈享平 ）1151227
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612270022.aspx"/>
-    <summary>歐洲安全暨合作組織（OSCE）輪值主席國瑞士今天表示，已就未來領導層達成協議，挪威將於2027年接任主席國，其後依序由亞塞拜然、奧地利與亞美尼亞接力。</summary>
-    <category term="挪威"/>
-    <category term="亞美尼亞"/>
-    <category term="歐洲安全暨合作組織"/>
-    <category term="瑞士"/>
-    <category term="奧地利"/>
-    <category term="喬治亞"/>
-    <category term="亞塞拜然"/>
-    <published>2026-12-27T09:07:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612260169.aspx</id>
@@ -621,13 +612,117 @@
     <published>2026-12-26T15:57:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612270024.aspx</id>
+    <title>加密貨幣交易所Coinbase遭駭　損失金額不明、客戶資產未受影響</title>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
+    <author>
+      <name>陳昱婷</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F960x640_wmkn_318128279294_0.jpg&q=75"/>
+</p>
+<p align="center"><em>美國加密貨幣交易所Coinbase25日表示遭駭客利用平台漏洞竊取資金，客戶資金未受影響。（路透社）</em>
+</p>
+<p>（中央社紐約26日綜合外電報導）美國加密貨幣交易所Coinbase 25日表示，駭客利用其平台一項漏洞，竊取公司少量企業資金。全球企業近期接連遭到網路攻擊，受害對象從銀行到雜貨零售商均有。
+</p>
+<p>路透社報導，Coinbase資安長朗霍費爾（Jeff Lunglhofer）在社群平台X發文表示，客戶資金未受影響，該漏洞目前已修補完成。
+</p>
+<p>朗霍費爾說：「我們目前正追查應對這起事件負責的人士，並設法追回遭竊資金。」
+</p>
+<p>X上有一則未經證實的貼文聲稱，這起事件約有8000萬美元（約新台幣26.4億元）遭提領，Coinbase隨後在回應中證實遭到駭客攻擊。
+</p>
+<p>這起駭客攻擊事件發生在競爭對手幣安（Binance）遭竊63億美元的兩個月後；同時，人工智慧（AI）破解程式碼的疑慮也正衝擊整個加密資產市場。
+</p>
+<p>路透社要求Coinbase置評時，公司僅請路透社參考先前聲明，並未就事件中遭提領的金額提供進一步資訊。（編譯： 陳昱婷 ）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612270024.aspx"/>
+    <summary>美國加密貨幣交易所Coinbase 25日表示，駭客利用其平台一項漏洞，竊取公司少量企業資金。全球企業近期接連遭到網路攻擊，受害對象從銀行到雜貨零售商均有。</summary>
+    <category term="幣安"/>
+    <category term="人工智慧"/>
+    <category term="網路攻擊"/>
+    <category term="駭客"/>
+    <category term="加密貨幣"/>
+    <category term="Coinbase"/>
+    <published>2026-12-27T09:36:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612270026.aspx</id>
+    <title>美國協助多明尼加扣押運油船　阻止燃料運往古巴</title>
+    <updated>2026-12-27T01:51:00+00:00</updated>
+    <author>
+      <name>施施</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社聖多明哥26日綜合外電報導）多明尼加共和國工業部今天表示，該國已在美國協助下扣押1艘運載燃料、原定駛往古巴的船隻。近期華府正對古巴加強施壓。
+</p>
+<p>法新社報導，古巴今年初以來面臨柴油短缺，不僅衝擊國內經濟，還造成長時間停電。
+</p>
+<p>多明尼加工業部表示，當局扣押的貨物包括10個貨櫃，共裝有約26萬5000公升柴油。這次行動是在美國政府機關協助下執行。
+</p>
+<p>今年1月，美國幾乎阻斷有石油輸入古巴的管道，並持續施壓，企圖切斷哈瓦那（Havana）的燃料供應，迫使古巴政府屈服。
+</p>
+<p>工業部指出，遭扣押船隻懸掛葛摩聯邦（Comoros）國旗，事發當時已進入多明尼加海納港（Haina），申報目的地則是古巴。
+</p>
+<p>這次扣押行動前，美國總統川普表示正考慮對古巴採取軍事行動。
+</p>
+<p>華府自2025年8月起在加勒比海維持軍事部署，名義上是為打擊區域毒品走私，這項部署行動也為美軍今年1月逮捕委內瑞拉總統馬杜洛（Nicolas Maduro）創造有利條件。
+</p>
+<p>馬杜洛是古巴總統狄亞士－卡奈（Miguel Diaz-Canel）及多位前任總統的親密盟友，過去也向古巴供應石油。馬杜洛被捕後，華府禁止委國向古巴供油。
+</p>
+<p>美國本月22日開始在古巴東南岸的關達那摩灣（Guantanamo Bay）海軍基地附近舉行軍事演習。
+</p>
+<p>美國海軍「赫舍爾．伍迪．威廉斯號」（USS Hershel "Woody" Williams）近日在距離古巴海岸不到20公里的海域航行。飛航資料則顯示，近20架空中加油機已從美國各地調往佛羅里達州，當地距離古巴僅約145公里。（編譯： 施施 ）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612270026.aspx"/>
+    <summary>多明尼加共和國工業部今天表示，該國已在美國協助下扣押1艘運載燃料、原定駛往古巴的船隻。近期華府正對古巴加強施壓。</summary>
+    <category term="關達那摩灣"/>
+    <category term="哈瓦那"/>
+    <category term="多明尼加共和國"/>
+    <category term="馬杜洛"/>
+    <category term="美國"/>
+    <category term="古巴"/>
+    <published>2026-12-27T09:51:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612270022.aspx</id>
+    <title>俄烏戰爭意見分歧　歐安組織未來4年主席國終敲定</title>
+    <updated>2026-12-27T01:07:00+00:00</updated>
+    <author>
+      <name>屈享平</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社日內瓦26日綜合外電報導）歐洲安全暨合作組織（OSCE）輪值主席國瑞士今天表示，已就未來領導層達成協議，挪威將於2027年接任主席國，其後依序由亞塞拜然、奧地利與亞美尼亞接力。
+</p>
+<p>法新社報導，輪值主席國瑞士表示，在成員國致力處理因俄羅斯對烏克蘭發動戰爭而引發的嚴重分歧之際，深陷危機的安全論壇歐安組織，已就未來領導層達成協議。
+</p>
+<p>瑞士外交部長凱西斯（Ignazio Cassis）今天晚間在社群平台X表示，經過在維也納進行的會談後，挪威將於2027年領導歐安組織，其後依序由亞塞拜然、奧地利與亞美尼亞輪值。
+</p>
+<p>歐安組織擁有57個成員國，是全球最大的區域安全組織。美國是其中成員，俄羅斯與烏克蘭亦是。
+</p>
+<p>瑞士任期於12月屆滿之際，成員原先一直無法就下任輪值主席國達成共識。喬治亞先前申請擔任主席國遭拒後，一直阻撓協議達成。
+</p>
+<p>凱西斯表示，這項協議若無成員國異議，將於12月31日生效，這是「確保歐安組織在未來4年維持延續性與行動能力的重大一步」。
+</p>
+<p>喬治亞駐維也納大使館在X上表示：「喬治亞展現負責且具建設性態度，支持此一歐安組織的4年主席國方案。」（編譯： 屈享平 ）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612270022.aspx"/>
+    <summary>歐洲安全暨合作組織（OSCE）輪值主席國瑞士今天表示，已就未來領導層達成協議，挪威將於2027年接任主席國，其後依序由亞塞拜然、奧地利與亞美尼亞接力。</summary>
+    <category term="挪威"/>
+    <category term="亞美尼亞"/>
+    <category term="歐洲安全暨合作組織"/>
+    <category term="瑞士"/>
+    <category term="奧地利"/>
+    <category term="喬治亞"/>
+    <category term="亞塞拜然"/>
+    <published>2026-12-27T09:07:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612270020.aspx</id>
     <title>尼坦雅胡號召示威連兩週爆衝突　31警傷29人被捕</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>蔡佳敏</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/960x640_wmkn_000027959036_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F960x640_wmkn_000027959036_0.jpg&q=75"/>
 </p>
 <p align="center"><em>以色列特拉維夫26日一場抗議活動中，有民眾手持印有前總理尼坦雅胡照片的標語牌。（路透社）</em>
 </p>
@@ -733,11 +828,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612270015.aspx</id>
     <title>美大批軍機船艦逼近古巴　外界揣測動武可能性增加</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>屈享平</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261226/720x1279_wmkn_581855358083_0.jpg?w=800&ssl=1&quality=55"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F720x1279_wmkn_581855358083_0.jpg&q=70"/>
 </p>
 <p align="center"><em>美國海軍軍艦「赫舍爾．伍迪．威廉斯號」24日現蹤古巴外海。（Scott Sanfilippo/ScottsCruises.com/via 路透社）</em>
 </p>
@@ -855,11 +950,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612270012.aspx</id>
     <title>羅馬抗通膨觀光熱度不減 耶誕跨年預計吸客逾81萬人</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>黃雅詩</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1200x900_wmky_0_C20261227000001.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x900_wmky_0_C20261227000001.jpg&q=75"/>
 </p>
 <p align="center"><em>羅馬市中心納佛納廣場的耶誕市集人聲鼎沸，與藝術大師貝尼尼設計的四河噴泉古蹟相映成趣。中央社記者黃雅詩羅馬攝 115年12月27日</em>
 </p>
@@ -877,19 +972,19 @@
 </p>
 <p>不過「羅馬假期」在耶誕新年的優異表現，未必能反映整個義大利明年的觀光業前景。義大利旅遊協會（Assoturismo Confesercenti）調查指出，針對2027年第1季的業績，6成業者認為可維持穩定，3成業者擔心下降，只有1成業者樂觀預估營收成長；主因是旅宿業管理花費上升，且大型訂房網站佣金收費增加，即使房客入住率很高，這些成本也會擠壓利潤空間。（編輯：唐聲揚）1151227
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/900x1200_wmky_0_C20261227000002.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F900x1200_wmky_0_C20261227000002.jpg&q=75"/>
 </p>
 <p align="center"><em>羅馬納佛納廣場耶誕市集有許多小吃攤位，其中現場炭烤的栗子香味四溢，十分受歡迎。中央社記者黃雅詩羅馬攝 115年12月27日</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1200x900_wmky_0_C20261227000003.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x900_wmky_0_C20261227000003.jpg&q=75"/>
 </p>
 <p align="center"><em>羅馬納佛納廣場耶誕市集有許多類似台灣夜市的遊戲攤位，包括投環、射氣球等，勝利者可獲得玩偶等獎品。中央社記者黃雅詩羅馬攝 115年12月27日</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1200x900_wmky_0_C20261227000004.jpg?w=800&ssl=1&quality=70"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x900_wmky_0_C20261227000004.jpg&q=75"/>
 </p>
 <p align="center"><em>由於梵蒂岡位在羅馬，在耶誕新年期間宗教氛圍濃厚。圖為聖伯多祿大教堂。中央社記者黃雅詩羅馬攝 115年12月27日</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/900x1200_wmky_0_C20261227000005.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F900x1200_wmky_0_C20261227000005.jpg&q=75"/>
 </p>
 <p align="center"><em>教宗良十四世在耶誕與新年期間主持多項典禮儀式，吸引全球許多聖徒前來。中央社記者黃雅詩羅馬攝 115年12月27日</em>
 </p>]]></content>
@@ -1159,57 +1254,45 @@
     <published>2026-12-26T13:13:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/acn/202612260043.aspx</id>
-    <title>中俄邊界問題未平　中國遊客微信談海參崴是中國領土遭俄羅斯罰款</title>
-    <updated>2026-12-26T03:55:00+00:00</updated>
+    <id>https://www.cna.com.tw/news/afe/202612270025.aspx</id>
+    <title>SK海力士開始生產HBM4E　迎戰三星追趕</title>
+    <updated>2026-12-27T01:45:00+00:00</updated>
     <author>
-      <name>朱建陵</name>
+      <name>蔡佳敏</name>
     </author>
     <content type="html"><![CDATA[
-<p>（中央社台北26日電）英國廣播公司（BBC）中文網引述俄羅斯媒體報導，一名中國遊客在海參崴（Vladivostok，中國稱符拉迪沃斯托克）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布（合4006元台幣）。
+<p>（中央社首爾27日綜合外電報導）韓國半導體大廠SK海力士（SK Hynix）今天表示，已開始生產新一代8層堆疊高頻寬記憶體（HBM）晶片HBM4E。
 </p>
-<p>俄羅斯生意人報（Kommersant）及遠東地方媒體Prima Media報導，這名來自中國黑龍江省的男子范金宇（音譯），在微信發布影片，將俄羅斯遠東地區稱為「歷史上的中國領土」。
+<p>路透社報導，SK海力士是輝達（Nvidia）的HBM晶片供應商，目前正面臨三星電子（Samsung Electronics）日益激烈的競爭，兩家公司競相爭取供應人工智慧（AI）資料中心所需的關鍵零組件。
 </p>
-<p>法院公開檔案顯示，這則影片被俄方專家鑒定為「試圖透過俄羅斯遠東地區不再屬於中國，激發中國人的民族羞恥感」，影片將當地俄羅斯居民描述為「中國土地的佔領者」。
+<p>SK海力士表示，新一代HBM晶片在效能與能源效率方面都有顯著提升，能讓AI處理器更快速、有效率地處理複雜工作負載。
 </p>
-<p>目前為止，中國官方尚未就這宗案件公開表態。公開判決亦未交代影片的確切發布地點、微信帳號或俄方如何取得影片，也未詳細說明跨境網路言論的司法管轄依據。
+<p>SK海力士總裁金柱善（Justin Kim，音譯）表示：「透過提前啟動量產，我們能向多家全球客戶提供符合量產規格的產品，供其進行驗證。」他並未說明公司何時開始向客戶供貨。
 </p>
-<p>海參崴位於俄羅斯遠東地區，是俄羅斯太平洋沿岸的重要港口，也是太平洋艦隊司令部所在地。這座城市在中國地圖上被標為「符拉迪沃斯托克（海參崴）」，原屬清朝領土。1858年及1860年，清政府先後與沙俄簽訂「璦琿條約」及「中俄北京條約」，將包括符拉迪沃斯托克在內的大片東北領土割讓予俄國。
+<p>研調機構Omdia高級首席分析師宋明燮（M.S. Song）表示：「這次生產看來是為了向多家客戶提供商用樣品，而非大批出貨。」
 </p>
-<p>此後，海參崴一直由俄羅斯管轄。蘇聯解體後，中俄逐步解決邊界爭議，並於2008年完成剩餘邊界的勘界工作。如今，兩國官方均承認海參崴屬於俄羅斯。
+<p>他說：「實際量產時程將取決於後續版本Rubin Ultra的推出時間，最快可能於明年下半年啟動。」他指的是輝達下一代Vera Rubin Ultra平台。
 </p>
-<p>報導指出，雖然中俄官方對邊界問題已經定調，但對不少中國人而言，海參崴並非一座普通的俄羅斯城市。這座港口的歷史歸屬，至今仍不時在中國社群媒體上引發爭論。
+<p>SK海力士長期主導HBM晶片供應，但三星電子今年迅速縮小差距，讓雙方競爭日益白熱化。宋明燮預期，三星明年的HBM出貨量將與SK海力士相當。
 </p>
-<p>香港時事評論員劉銳紹對BBC中文指出，北京可能傾向透過外交管道低調處理，以免影響中俄關係，但這也可能引起中國民間的不滿。
-</p>
-<p>俄羅斯法院公開檔案顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網路監察期間發現影片，隨後將材料移交檢察機關。法院委託海參崴國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
-</p>
-<p>男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
-</p>
-<p>值得注意的是，影片並非發布於俄羅斯社群平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院檔案指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
-</p>
-<p>華東師範大學俄羅斯研究中心副主任張昕早前接受BBC中文採訪時指出，海參崴回歸中國在現實中的「可能性為零」。
-</p>
-<p>劉銳紹接受BBC中文採訪時則指出，雖然中俄多年來持續談判邊界問題，並宣布基本解決爭議，但相關談判的具體細節未有完全向公眾交代。
-</p>
-<p>劉銳紹認為，這使部分中國民眾仍按過去的歷史認知，理解海參崴的領土歸屬。（編輯： 朱建陵 /周慧盈）1151226
+<p>SK海力士的HBM4E晶片採用更先進的第6代10奈米級製程（1C）動態隨機存取記憶體（DRAM）技術，可製造容量為32Gb的晶粒，較先前用於HBM4晶片的晶粒具有更大的記憶體容量。（編譯： 蔡佳敏 ）1151227
 </p>]]></content>
-    <link href="https://www.cna.com.tw/news/acn/202612260043.aspx"/>
-    <summary>英國廣播公司（BBC）中文網引述俄羅斯媒體報導，一名中國遊客在海參崴（Vladivostok，中國稱符拉迪沃斯托克）旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布（合4006元台幣）。</summary>
-    <category term="海參崴"/>
-    <category term="俄羅斯聯邦安全局"/>
-    <category term="微信"/>
-    <category term="俄羅斯"/>
-    <published>2026-12-26T11:55:00+08:00</published>
+    <link href="https://www.cna.com.tw/news/afe/202612270025.aspx"/>
+    <summary>韓國半導體大廠SK海力士（SK Hynix）今天表示，已開始生產新一代8層堆疊高頻寬記憶體（HBM）晶片HBM4E。</summary>
+    <category term="人工智慧"/>
+    <category term="輝達"/>
+    <category term="三星電子"/>
+    <category term="SK海力士"/>
+    <published>2026-12-27T09:45:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612270017.aspx</id>
     <title>台灣超越中國成美國第3大進口來源　近一年達9.7兆元</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>林宏翰</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1200x798_wmky_55412280168_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x798_wmky_55412280168_0.jpg&q=75"/>
 </p>
 <p align="center"><em>美國最新貿易統計顯示，去年11月至今年10月，台灣超越中國，成為美國第3大商品進口來源。（中央社檔案照片）</em>
 </p>
@@ -1340,97 +1423,6 @@
     <category term="台灣智庫"/>
     <category term="呂曜志"/>
     <published>2026-12-26T14:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/afe/202612260057.aspx</id>
-    <title>金價今年重挫後可望明年回升　華爾街預估漲2成</title>
-    <updated>2026-12-26T18:15:28.891480+00:00</updated>
-    <author>
-      <name>陳亦偉</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x834_wmky_841028159154_201202260091000000.jpg&q=75"/>
-</p>
-<p align="center"><em>金價從2026年初至今累計重挫15%來到目前每盎司約3630美元，創下自2013年以來最差的年度表現。（中央社檔案照片）</em>
-</p>
-<p>（中央社倫敦25日綜合外電報導）英國「金融時報」訪查華爾街分析圈後研判，在經歷13年來最大年度跌幅後，黃金價格料將於2027年反彈，2027年底金價預測中位數約每盎司4500美元，較2026年底反彈逾兩成。
-</p>
-<p>報導指出，今年1月凌厲的漲勢一度將金價推升至每盎司5500美元以上的歷史新高，然而隨美國利率與債券殖利率走升，大幅墊高持有黃金這類無孳息資產的機會成本，金價隨後急轉直落。金價從年初至今累計重挫15%來到目前每盎司約3630美元，創下自2013年以來最差的年度表現。
-</p>
-<p>而金融時報一份針對貴金屬市場分析師的最新訪查，分析圈對2027年底金價的預測中位數約為每盎司4500美元，較2026年底的交易價位高出逾兩成。
-</p>
-<p>高盛（Goldman Sachs）分析師們預測，接下來一段時間，聯準會政策利率上升將壓抑民間投資人需求，但各國央行持續買進黃金的結構性趨勢，將為金價提供有力支撐，讓金價逐步走高，預計明年底將達每盎司4650美元。
-</p>
-<p>許多分析師預期，2027年上半年金價仍將受美國利率上升壓力，直到貨幣政策轉向更有利於金價的方向。各國央行持續買進黃金，以及中國等國家的投資人增加黃金購入，加上中東局勢可望降溫緩解油價與通膨壓力，都被視為推升金價的因素。
-</p>
-<p>包括美國銀行（BofA）、德意志銀行（Deutsche Bank）及瑞銀（UBS）在內者預期，金價將強勁反彈至每盎司5000美元；渣打銀行（Standard Chartered）更樂觀認為金價到2027年第4季將達每盎司5100美元。
-</p>
-<p>法國外貿銀行（Natixis）、麥格理銀行（Macquarie）及MKS PAMP相對較保守，預測明年底金價將在每盎司4100美元左右。
-</p>
-<p>黃金在今年一度失去備受珍視的「避險」光環。在資金成本上升衝擊全球市場之際，金價未能在投資組合中發揮傳統的風險分散功能，反而與股市及其他風險性資產同步走跌。
-</p>
-<p>許多分析師預期，明年貨幣環境將再度轉為有利於金價。期貨市場交易人士預期，聯準會將於2027年上半年升息兩次，之後再轉向寬鬆政策；分析師指出，其他不確定因素也可能成為支撐金價的有利條件。
-</p>
-<p>全球性商品、外匯與金融服務管理機構StoneX歐洲、中東及亞非市場分析主管歐康奈爾（Rhona O'Connell）說：「2027年的一大未知數，是美國民主黨能否在期中選舉取得的『藍色浪潮』基礎上，提出連貫一致的經濟與政治政策，而這種不確定性對金價往往是利多。」StoneX預測，明年底金價將達每盎司4700美元。
-</p>
-<p>渣打銀行全球大宗商品研究主管古柏（Suki Cooper）認為近期金價下跌，很大程度是受市場流動性需求所驅動，而非市場對黃金的看法出現結構性轉變。
-</p>
-<p>MKS PAMP研究與金屬策略主管希爾斯（Nicky Shiels）預期，明年大部分時間金價都將維持在每盎司4000美元以上，但也提醒美國利率走勢仍充滿不確定性，可能導致金價在每盎司3000至5600美元之間大幅波動。
-</p>
-<p>世界黃金協會（WGC）表示若經濟情勢惡化，2027年金價可能反彈10%至20%；若金融市場面臨嚴重壓力，漲幅還可能更大。
-</p>
-<p>WGC指出，以黃金為擔保的指數股票型基金（ETF）需求持續增加，截至今年12月1日為止的一年內，黃金ETF吸引近400億美元資金流入；各國央行也持續增持黃金，今年前9個月合計增加675公噸。（編譯： 陳亦偉 ）1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612260057.aspx"/>
-    <summary>英國「金融時報」訪查華爾街分析圈後研判，在經歷13年來最大年度跌幅後，黃金價格料將於2027年反彈，2027年底金價預測中位數約每盎司4500美元，較2026年底反彈逾兩成。</summary>
-    <category term="渣打銀行"/>
-    <category term="聯準會"/>
-    <category term="黃金"/>
-    <category term="高盛"/>
-    <category term="升息"/>
-    <published>2026-12-26T13:08:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/afe/202612260025.aspx</id>
-    <title>非約定轉帳OTP退場倒數　公股銀推生物辨識、搖一搖強化資安</title>
-    <updated>2026-12-26T18:15:28.891480+00:00</updated>
-    <author>
-      <name>呂晏慈</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F2000x1330_wmkn_418410163970_0.jpg&q=75"/>
-</p>
-<p align="center"><em>金管會預計明年第1季底前，逐步淘汰網路銀行及行動銀行非約定轉帳的簡訊OTP驗證方式。（示意圖／圖取自Unsplash圖庫）</em>
-</p>
-<p>（中央社記者 呂晏慈 台北26日電）為強化金融資安，傳統簡訊一次性密碼（OTP）驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行動銀行APP導入FIDO生物辨識機制，也將陸續導入手機搖動、圖形辨識等作法，確保交易為本人實體手持裝置操作。
-</p>
-<p>金管會預計明年第1季底前逐步淘汰網路銀行及行動銀行非約定轉帳的簡訊OTP驗證方式，朝FIDO生物辨識等安全強度更高的驗證機制發展。財政部上週在公股金融事業例會中，亦指示行庫研議行動銀行APP、網路銀行非約定轉帳改採生物辨識認證，並完善沒有生物辨識功能手機的相關配套。
-</p>
-<p>目前包括兆豐銀等8家公股銀行均已規劃強化數位通路的交易驗證機制，並研擬搭配生物辨識、圖形辨識、手機搖動（搖一搖）、按壓音量鍵等操作方式作為輔助措施，將陸續於今年底至明年首季上路。
-</p>
-<p>兆豐銀說明，目前非約定轉帳須透過非簡訊傳送的手機OTP（並以密碼管控）進行交易驗證，另為持續精進數位金融交易安全防護機制，預計於今年12月底在行動銀行APP導入行動安全碼結合生物辨識驗證功能，同時評估結合行動裝置輔助驗證機制，例如透過搖一搖、按壓音量鍵，讓使用不同裝置的客戶仍可持續使用非約定轉帳服務。
-</p>
-<p>一銀表示，由於簡訊被駭時有所聞，自2016年6月已停止新台幣非約定轉帳交易的簡訊OTP服務，並以推播互動式安全認證機制取代。為進一步提升交易安全，今年11月27日起，Android平台手機透過行動銀行辦理新台幣非約定轉帳及ATM無卡提款，除了完成裝置綁定驗證外，還須搭配生物特徵驗證始可完成交易。
-</p>
-<p>華南銀說明，行動銀行APP自今年11月25日起，Android版非約定轉帳採生物辨識驗證；考量部分客戶無法使用生物辨識，預計於今年12月底新增「圖形或密碼搭配手機搖一搖」的驗證方式，客戶完成圖形或密碼驗證後，須親自搖動手機，以加強確認該筆交易由客戶本人操作。
-</p>
-<p>合庫銀表示，自今年12月22日起，先行調整Android版行動銀行APP非約定轉帳驗證方式，僅接受指紋辨識驗證，不再提供密碼或圖形鎖等替代驗證方式，亦研擬結合手機搖一搖等方式的替代方案，以讓民眾放心。
-</p>
-<p>彰銀說明，自今年12月21日起全面強化行動銀行APP Android系統，包括行動裝置安全偵測、搖動手機交易驗證等，客戶進行新台幣非約定轉帳等交易，須先搖動手機，再完成後續驗證程序，藉此降低不法人士遠端操控進行交易的風險，兼顧金融交易安全與客戶使用需求。
-</p>
-<p>台企銀表示，今年12月22日起推出行動銀行APP新版本，停用「安全快速交易」的圖形辨識驗證，未來客戶辦理非約定轉帳、無卡提款等帳務類交易時，須改採生物辨識完成驗證，以提升交易安全防護，並規劃於明年1月下旬重新推出升級版驗證機制，結合手機搖一搖與圖形辨識雙重確認，確保交易為本人實體手持裝置操作。
-</p>
-<p>台銀表示，目前已提供行動FIDO生物辨識驗證機制，並停止受理新申請或更換行動電話的簡訊OTP驗證申請，積極引導客戶以臉部或指紋辨識取代傳統簡訊OTP驗證。未來規劃分階段調整簡訊OTP使用方式，同時導入手機操作確認及裝置安全環境偵測等措施，以降低交易遭不法利用的風險。
-</p>
-<p>土銀說明，除FIDO生物辨識機制外，行動銀行APP目前已提供多項安全防護機制，包括裝置綁定、夜間鎖及跨境鎖，以及入扣帳通知等功能，且系統亦具備行動裝置安全偵測機制，可自動偵測客戶手機是否遭破解，並檢核行動銀行APP是否由官方管道下載。
-</p>
-<p>此外，一銀提醒，倘若手機遭惡意程式控制，導致帳號密碼等資訊遭竊取，並由駭客遠端操控客戶手機，在交易過程中若無客戶本人親自介入進行身分驗證情況下，仍有機會發生未經授權交易。（編輯：林淑媛）1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612260025.aspx"/>
-    <summary>為強化金融資安，傳統簡訊一次性密碼（OTP）驗證方式即將退場，各公股行庫已著手盤點相關配套，除在行動銀行APP導入FIDO生物辨識機制，也將陸續導入手機搖動、圖形辨識等作法，確保交易為本人實體手持裝置操作。</summary>
-    <category term="公股銀行"/>
-    <category term="資安"/>
-    <category term="財政部"/>
-    <category term="金管會"/>
-    <published>2026-12-26T11:07:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612260020.aspx</id>
@@ -1704,11 +1696,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250200.aspx</id>
     <title>NASA平安夜分享宇宙「耶誕樹」　五彩恆星宛如閃爍裝飾球</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>洪培英</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/863x1282_wmkn_09495842858_0.jpg?w=800&ssl=1&quality=70"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F863x1282_wmkn_09495842858_0.jpg&q=75"/>
 </p>
 <p align="center"><em>美國國家航空暨太空總署（NASA）應景迎接耶誕節，分享一張年輕恆星組成的星團影像。這個星團外形宛如一棵閃閃發光的耶誕樹，距離地球約2500光年。（圖取自NASA網頁nasa.gov）</em>
 </p>
@@ -1730,7 +1722,7 @@
 </p>
 <p>NASA每天都會發布一張天文照片，並預告耶誕節當天將分享名為「雪天使」（Snow Angel）的影像。（編譯： 洪培英 ）1151225
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/864x627_wmkn_349228712190_0.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F864x627_wmkn_349228712190_0.jpg&q=75"/>
 </p>
 <p align="center"><em>NASA於耶誕節當天分享名為「雪天使」（Snow Angel）的影像。（圖取自NASA網頁nasa.gov）</em>
 </p>]]></content>
@@ -1742,11 +1734,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250162.aspx</id>
     <title>阿波羅8號意外拍下中國氫彈試爆　近60年後AI揭開謎團</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>施施</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1125_wmkn_24171937233950_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1125_wmkn_24171937233950_0.jpg&q=75"/>
 </p>
 <p align="center"><em>1968年，美國阿波羅8號（Apollo 8）太空船完成首次載人繞月任務，返航途中，船上相機拍下地球影像，其中1張照片竟意外捕捉到中國核試的閃光。（圖取自x.com/nitarshan）</em>
 </p>
@@ -1760,7 +1752,7 @@
 </p>
 <p>阿波羅8號拍攝的照片中，最廣為人知的是太空人安德斯（William Anders）在12月24日拍下的「地出」（Earthrise）影像，呈現地球從月球地平線升起的景象。這張照片是20世紀最著名的影像之一，也普遍被認為啟發了現代環保運動。
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1041x1000_wmkn_448721895166_0.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1041x1000_wmkn_448721895166_0.jpg&q=75"/>
 </p>
 <p align="center"><em>太空人安德斯拍下的「地出」影像普遍被認為啟發了現代環保運動。（圖取自NASA網頁nasa.gov）</em>
 </p>
@@ -1791,8 +1783,8 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612253003.aspx</id>
     <title>SpaceX成AI基建關鍵推手　分析師看好2027年帶動AI概念股</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261014/1280x717_wmkn_635657660003_0.jpg?w=800&ssl=1&quality=75"/>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261014%2F1280x717_wmkn_635657660003_0.jpg&q=75"/>
 </p>
 <p align="center"><em>示意圖。（圖取自Pixabay圖庫）</em>
 </p>
@@ -1836,11 +1828,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250070.aspx</id>
     <title>OpenAI執行長示警AI發展已到轉捩點　籲美國政府加強監管</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>施施</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1600_wmky_512042717962_202309250116000000.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1600_wmky_512042717962_202309250116000000.jpg&q=75"/>
 </p>
 <p align="center"><em>OpenAI執行長阿特曼。（中央社檔案照片）</em>
 </p>
@@ -1882,13 +1874,13 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250023.aspx</id>
     <title>國際太空站冷卻泵故障　太空人平安夜出艙漫步維修</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>張曉雯</name>
     </author>
     <content type="html"><![CDATA[<p>（中央社華盛頓24日綜合外電報導）國際太空站（International Space Station）兩名太空人今天在平安夜進行6個多小時的太空漫步，開始更換這座軌道實驗室故障的冷卻泵。
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1580x981_wmkn_731317660837_0.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1580x981_wmkn_731317660837_0.jpg&q=75"/>
 </p>
 <p align="center"><em>國際太空站兩名太空人24日進行6個多小時的太空漫步，開始更換軌道實驗室故障的冷卻泵。（圖截自x.com/Space_Station）</em>
 </p>
@@ -1919,11 +1911,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612250018.aspx</id>
     <title>美通過AI晶片管制案牽連艾司摩爾　擬遊說爭取中國設備維修權</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>陳昱婷</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x800_wmkn_355323952842_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x800_wmkn_355323952842_0.jpg&q=75"/>
 </p>
 <p align="center"><em>ASML位於荷蘭費爾德霍芬的總部外觀。（路透社）</em>
 </p>
@@ -1999,11 +1991,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612240033.aspx</id>
     <title>NASA「好奇號」寫下火星探測新紀錄　自拍照見證里程碑</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>劉文瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/960x1200_wmkn_460858636874_0.jpg?w=800&ssl=1&quality=65"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F960x1200_wmkn_460858636874_0.jpg&q=75"/>
 </p>
 <p align="center"><em>NASA火星探測車「好奇號」23日打破火星地表任務運作時間最長紀錄。（圖取自x.com/NASAMars）</em>
 </p>
@@ -2061,11 +2053,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612270019.aspx</id>
     <title>台鐵新自強號柳營站出軌　上午9時恢復雙線雙向通車</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>余曉涵</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1320x1543_wmky_020047928485_202612260052000000.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1320x1543_wmky_020047928485_202612260052000000.jpg&q=75"/>
 </p>
 <p align="center"><em>台鐵132次新自強號26日下午在台南市柳營站內西線發生第9車廂出軌情形，台鐵預計27日上午9時恢復雙向通車。（翻攝相片）</em>
 </p>
@@ -2094,11 +2086,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612270018.aspx</id>
     <title>20縣市防10度低溫　吳德榮：明天白天起回溫</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>張雄風</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1168x876_wmkn_82456206168_0.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1168x876_wmkn_82456206168_0.jpg&q=75"/>
 </p>
 <p align="center"><em>中央氣象署發布低溫特報，27日受寒流影響，台中以北、南投、雲林至高雄、宜蘭地區及金門為橙色燈號，有持續10度左右或以下氣溫發生。（圖取自氣象署網頁cwa.gov.tw）</em>
 </p>
@@ -2128,7 +2120,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612275001.aspx</id>
     <title>早安世界》4大投顧高層展望2027年台股　慢牛走勢、5萬點不是夢</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <content type="html"><![CDATA[<p>4大投顧高層展望2027年台股，高點在下半年。寒流影響台灣，氣溫驟降，宜蘭太平山降冰霰。日本北海道遭遇大雪，陸空交通大亂。台灣中油油價凍漲至2027年1月3日。倉頡輸入法發明人朱邦復辭世，享壽89歲。
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F2000x1333_wmky_34464759211241_202511170009000000.jpg&q=75"/>
@@ -2143,7 +2135,7 @@
 </p>
 <p>國民黨籍前台中市長盧秀燕受訪時表示，國民黨若要重返執政，在野團結很重要，但這不容易，需非常堅定。台北市長 蔣萬安 表示，2028政黨輪替仍是在野陣營共同盼望，他也希望黨中央盡快決定提名辦法及人選，並盼盡快積極與友黨溝通協調。國民黨主席 鄭麗文 指出，台灣的民主正在度過最嚴寒的冬天，但有冬天就一定有春天，相信迎向2028年，國家美好的未來也不遠了。另外，前時代力量黨主席 徐永明 表示，在民眾黨主席黃國昌的邀請下，他幾經思考後，正式加入民眾黨，首要目標就是要推動司法改革。（ 看完整報導 ）
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/images/ad/ad750x120.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fimages%2Fad%2Fad750x120.jpg&q=75"/>
 </p>
 <p align="center"><em>加入好友</em>
 </p>
@@ -2313,31 +2305,6 @@
     <published>2026-12-26T21:17:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/asoc/202612260099.aspx</id>
-    <title>台88萬丹段接連2起車禍　大貨車、大客車駕駛受困送醫</title>
-    <updated>2026-12-26T14:48:43.581213+00:00</updated>
-    <author>
-      <name>李卉婷</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000051.jpg&q=75"/>
-</p>
-<p align="center"><em>台88線屏東萬丹段26日中午接連發生2起交通事故，警消獲報出動救援，將傷者送醫救治，現場一度造成嚴重車流回堵。（屏東警分局提供）中央社記者李卉婷傳真 115年12月26日</em>
-</p>
-<p>（中央社記者 李卉婷 屏東縣26日電）台88線屏東萬丹段今天中午接連發生2起交通事故，往高雄方向大貨車擦撞意外，受困駕駛送醫；往潮州方向則發生連環追撞，大客車駕駛受困，救出後送醫急救，車上另有8名遊客輕傷。
-</p>
-<p>屏東縣警察局屏東分局今天訊息表示，第一起事故發生於今天中午12時31分，地點在台88線快速道路往高雄方向13.4公里處，一輛大貨車與自小客車發生擦撞，大貨車駕駛因此受困車內，經搶救脫困後送醫，意識清楚，無生命危險。
-</p>
-<p>第二起事故則發生於下午1時15分，發生在往潮州方向13.6公里處。一輛大貨車疑追撞前方自小客車，遭後方大客車追撞，造成大客車駕駛受困，經搶救脫困後送醫急救中，車上另有8名遊客受到輕傷。
-</p>
-<p>警方指出，兩起事故現場已排除，台88線雙向道路恢復正常通行。呼籲駕駛應保持適當安全距離，共同維護道路交通安全。（編輯：林恕暉）1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/asoc/202612260099.aspx"/>
-    <summary>台88線屏東萬丹段今天中午接連發生2起交通事故，往高雄方向大貨車擦撞意外，受困駕駛送醫；往潮州方向則發生連環追撞，大客車駕駛受困，救出後送醫急救，車上另有8名遊客輕傷。</summary>
-    <category term="台88線"/>
-    <category term="屏東縣警察局屏東分局"/>
-    <published>2026-12-26T16:36:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260163.aspx</id>
     <title>台南市議員當選人翁語含涉賄起訴移審　地院裁定羈押</title>
     <updated>2026-12-26T12:48:00+00:00</updated>
@@ -2437,6 +2404,31 @@
     <published>2026-12-26T16:45:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/asoc/202612260099.aspx</id>
+    <title>台88萬丹段接連2起車禍　大貨車、大客車駕駛受困送醫</title>
+    <updated>2026-12-26T14:48:43.581213+00:00</updated>
+    <author>
+      <name>李卉婷</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F1200x900_wmkn_0_C20261226000051.jpg&q=75"/>
+</p>
+<p align="center"><em>台88線屏東萬丹段26日中午接連發生2起交通事故，警消獲報出動救援，將傷者送醫救治，現場一度造成嚴重車流回堵。（屏東警分局提供）中央社記者李卉婷傳真 115年12月26日</em>
+</p>
+<p>（中央社記者 李卉婷 屏東縣26日電）台88線屏東萬丹段今天中午接連發生2起交通事故，往高雄方向大貨車擦撞意外，受困駕駛送醫；往潮州方向則發生連環追撞，大客車駕駛受困，救出後送醫急救，車上另有8名遊客輕傷。
+</p>
+<p>屏東縣警察局屏東分局今天訊息表示，第一起事故發生於今天中午12時31分，地點在台88線快速道路往高雄方向13.4公里處，一輛大貨車與自小客車發生擦撞，大貨車駕駛因此受困車內，經搶救脫困後送醫，意識清楚，無生命危險。
+</p>
+<p>第二起事故則發生於下午1時15分，發生在往潮州方向13.6公里處。一輛大貨車疑追撞前方自小客車，遭後方大客車追撞，造成大客車駕駛受困，經搶救脫困後送醫急救中，車上另有8名遊客受到輕傷。
+</p>
+<p>警方指出，兩起事故現場已排除，台88線雙向道路恢復正常通行。呼籲駕駛應保持適當安全距離，共同維護道路交通安全。（編輯：林恕暉）1151226
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/asoc/202612260099.aspx"/>
+    <summary>台88線屏東萬丹段今天中午接連發生2起交通事故，往高雄方向大貨車擦撞意外，受困駕駛送醫；往潮州方向則發生連環追撞，大客車駕駛受困，救出後送醫急救，車上另有8名遊客輕傷。</summary>
+    <category term="台88線"/>
+    <category term="屏東縣警察局屏東分局"/>
+    <published>2026-12-26T16:36:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/asoc/202612260097.aspx</id>
     <title>台鐵新自強號第9車廂台南柳營站出軌　1人送醫</title>
     <updated>2026-12-26T12:46:02.589129+00:00</updated>
@@ -2533,31 +2525,34 @@
     <published>2026-12-26T16:04:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/asoc/202612260046.aspx</id>
-    <title>大學生欲出國深造　耶誕深夜遭父母趕下車被尋獲</title>
-    <updated>2026-12-26T18:52:10.689490+00:00</updated>
+    <id>https://www.cna.com.tw/news/aloc/202612270023.aspx</id>
+    <title>太平山0度未降雪　霧淞妝點樹梢草木披上白衣</title>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
-      <name>張榮祥</name>
+      <name>王朝鈺</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261226%2F963x1200_wmkn_0_C20261226000012.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x900_wmkn_0_C20261227000012.jpg&q=25"/>
 </p>
-<p align="center"><em>1名大學生搭高鐵返家過耶誕連假，為想出國深造和駕車接送父母口角，在台南市南區偏僻路段被趕下車，幸經附近住戶發現有異報警，警方獲報趕往安撫，再送大學生返家。（台南市政府警察局提供）中央社記者張榮祥傳真 115年12月26日</em>
+<p align="center"><em>太平山27日可見霧淞美景，太平山莊中央階梯步道樹枝覆蓋著厚重霧淞，在燈光映照下宛如銀白隧道，一旁還有旅客堆的小雪人。（農業部林業及自然保育署宜蘭分署提供）中央社記者王朝鈺傳真 115年12月27日</em>
 </p>
-<p>（中央社記者台南26日電）1名大學生搭高鐵返家過耶誕連假，由於想出國深造，和駕車接送的父母口角，在台南南區永成路偏僻路段被趕下車，身無分文，深夜只能在路邊哭泣，警方獲報送她回家。
+<p>（中央社記者 王朝鈺 宜蘭27日電）受寒流影響，海拔1900餘公尺的太平山國家森林遊樂區今天氣溫降至攝氏0度，雖未降下冰霰或雪，但太平山莊至見晴步道仍可見霧淞，樹梢草木彷彿披上白衣。
 </p>
-<p>台南市政府警察局第六分局今天告訴中央社記者，這名大學生從台北市搭高鐵回台南，父母昨天凌晨駕車到高鐵台南站接女兒回家，大學生卻在途中提及有意出國深造，和父母意見不合口角。父母當下情緒激動，在偏僻路段趕女兒下車後離去。
+<p>太平山莊中央階梯兩旁的樹枝覆蓋著厚重霧淞，在暖黃燈光映照下宛如冰雪隧道，階梯旁的護欄與平台上還有民眾堆製的可愛小雪人，而山區步道沿線的林木與山坡草木也結滿白霜，放眼望去呈現一片銀白世界。
 </p>
-<p>這名大學生當時未帶任何證件及財物，深夜無助傷心哭泣，幸好附近住戶發現有異，趕緊報警；警方獲報趕往安撫，再送大學生返家。
+<p>農業部林業及自然保育署宜蘭分署指出，太平山清晨6時氣溫攝氏0度，並未降下冰霰及雪，不過，太平山莊至見晴步道可見霧淞。截至上午8時，累計入園人數1333人、小客車405輛。
 </p>
-<p>警方呼籲民眾，家人應理性溝通，互相尊重，因一時情緒危及家人安全。（編輯：李明宗）1151226
+<p>宜蘭分署表示，清晨賞雪車潮一度回堵至家源橋，上午9時車流逐漸紓解，回堵約1公里，太平山莊停車場已無停車位，園區除會同太平山派出所加強交通疏導，也啟動路邊單向停車措施，入口售票站將視車流情形實施車輛入園管控。（編輯：張銘坤）1151227
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1600x900_wmkn_0_C20261227000013.jpg&q=75"/>
+</p>
+<p align="center"><em>太平山27日清晨雖未降雪，但太平山莊至見晴步道路段沿線林木結滿霧淞，放眼望去一片銀白世界。（農業部林業及自然保育署宜蘭分署提供）中央社記者王朝鈺傳真 115年12月27日</em>
 </p>]]></content>
-    <link href="https://www.cna.com.tw/news/asoc/202612260046.aspx"/>
-    <summary>1名大學生搭高鐵返家過耶誕連假，由於想出國深造，和駕車接送的父母口角，在台南南區永成路偏僻路段被趕下車，身無分文，深夜只能在路邊哭泣，警方獲報送她回家。</summary>
-    <category term="永成路"/>
-    <category term="高鐵台南站"/>
-    <category term="台南市政府警察局第六分局"/>
-    <category term="台北市"/>
-    <published>2026-12-26T12:12:00+08:00</published>
+    <link href="https://www.cna.com.tw/news/aloc/202612270023.aspx"/>
+    <summary>受寒流影響，海拔1900餘公尺的太平山國家森林遊樂區今天氣溫降至攝氏0度，雖未降下冰霰或雪，但太平山莊至見晴步道仍可見霧淞，樹梢草木彷彿披上白衣。</summary>
+    <category term="霧淞"/>
+    <category term="農業部林業及自然保育署宜蘭分署"/>
+    <category term="太平山國家森林遊樂區"/>
+    <published>2026-12-27T09:34:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612260171.aspx</id>
@@ -2773,49 +2768,13 @@
     <published>2026-12-26T18:35:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/aloc/202612260122.aspx</id>
-    <title>攝影師涉猥褻幼童遭押　新北擬訂外聘人員入校規範</title>
-    <updated>2026-12-27T01:43:20.747749+00:00</updated>
-    <author>
-      <name>黃旭昇</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F2000x1334_wmkn_49534545967261_0.jpg&q=75"/>
-</p>
-<p align="center"><em>新北市某國民小學附設幼兒園拍畢業照時，受委託的攝影師涉趁拍攝過程不當碰觸多名幼童私密部位，經教師機警察覺異狀通報家長及警方，檢方以涉妨害性自主罪嫌聲請羈押獲准。（示意圖／圖取自Pixabay圖庫）</em>
-</p>
-<p>（中央社記者 黃旭昇 新北26日電）新北市某國小附設幼兒園攝影師涉趁拍攝畢業照時猥褻幼童，遭法院裁准羈押。檢警擴大追查是否有其他幼童受害及影像外流；教育局今天表示，將研擬外聘人員入校拍攝的管理規範。
-</p>
-<p>新北市政府教育局今天表示，幼兒園委託外界拍攝畢業照，多是家長或校方、園方自行挑選廠商後簽約委託，幼生身心安全是教保服務的基本底線。
-</p>
-<p>教育局官員接受中央社記者電訪表示，檢討本案將研擬各級學校（幼兒園）訂定外聘人員入校拍攝的動線規劃及活動管理標準流程（SOP），並強化教保人員性平知能及通報應變作為。
-</p>
-<p>教育局表示，本案已設專責聯繫窗口，持續關懷幼生及家長身心健康，提供刑事與民事法律諮詢及心理輔導管道，以維護權益。另外，督導園方結合專業資源，依幼生需求提供必要輔導，確實保護幼生隱私，避免二度傷害。
-</p>
-<p>據悉，攝影師12月14日在某幼兒園拍攝畢業照後，幼童放學前與老師分享過程，陳述身體疼痛不適，老師懷疑攝影師不當碰觸幼童私密部位，經詢問並清查受害人後，立刻告知家長並報警，解除委託關係，也通報教育局。市府家庭暴力及性侵害防治中心出動多名社工員陪同家長與幼童赴醫院檢傷。
-</p>
-<p>檢警據報後相當重視，由新北地檢署主任檢察官親自帶隊，出動3組檢察官到醫院，經由司法詢問員協助詢問幼童筆錄後，認定情節重大立即簽發拘票逮人。並鎖定攝影師的行蹤，15日深夜於新北市深坑區埋伏後，將涉嫌人拘提到案，檢方偵訊後聲請羈押獲法院裁准。
-</p>
-<p>據悉，經擴大調查受害幼童疑有8人；知情家長透露，這名受委託的攝影師，自民國108年起疑曾在新北市板橋區、新莊區、台北市南港區、基隆市暖暖區等地拍攝過公私立幼兒園畢業照。也有這次受害幼童的家長擔心除了猥褻外，攝影師是否有偷拍不雅影片甚至外流。部分北北基的幼兒園探詢是哪名攝影師涉犯案。
-</p>
-<p>警方說，將待教育單位彙整相關資料後，會擴大調查偵辦。教育局說，案件已由檢察官指揮警方偵辦，教育局委由外聘委員調查學校在協助拍攝過程，是否有行政疏失。（編輯：李亨山）1151226
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aloc/202612260122.aspx"/>
-    <summary>新北市某國小附設幼兒園攝影師涉趁拍攝畢業照時猥褻幼童，遭法院裁准羈押。檢警擴大追查是否有其他幼童受害及影像外流；教育局今天表示，將研擬外聘人員入校拍攝的管理規範。</summary>
-    <category term="深坑區"/>
-    <category term="新北市政府教育局"/>
-    <category term="新北地檢署"/>
-    <category term="新北市"/>
-    <category term="北北基"/>
-    <published>2026-12-26T17:50:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/acul/202612270016.aspx</id>
     <title>從廟口、劇院到鍘美藝術節7萬人　孫凱琳：舞台是我的命【專訪】</title>
-    <updated>2026-12-27T02:20:15.393309+00:00</updated>
+    <updated>2026-12-27T02:55:34.717586+00:00</updated>
     <author>
       <name>林巧璉</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1599x900_wmky_0_C20261227000011.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1599x900_wmky_0_C20261227000011.jpg&q=75"/>
 </p>
 <p align="center"><em>春美歌劇團副團長孫凱琳說，接演廟口活動是戲班日常，而梳化、配件都是演員自己要負責，長期下來每個人都練就化各種角色妝容的能力。中央社記者董俊志攝 115年12月27日</em>
 </p>
@@ -2827,7 +2786,7 @@
 </p>
 <p>「鍘美藝術節」爆紅後，網路上不少人討論不同劇團間接演與拒演背後的考量。孫凱琳說，最初主辦方透過他人詢問劇團是否有「負心漢」戲碼。起初對方洽談的規模僅如廟口外台民戲，隨著討論推進，才從插演一路擴大成大公演規格。「對我來說我們本來就有這樣的戲碼，也沒有因為新聞事件要改寫或者暗罵誰，為什麼不接？」
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/957x1200_wmky_0_C20261227000009.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F957x1200_wmky_0_C20261227000009.jpg&q=75"/>
 </p>
 <p align="center"><em>春美歌劇團副團長孫凱琳因鍘美藝術節初嚐爆紅滋味，對她而言接演的原因很簡單，就是不願錯過傳統歌仔戲可以被看見的每一次機會。中央社記者董俊志攝 115年12月27日</em>
 </p>
@@ -2841,7 +2800,7 @@
 </p>
 <p>談起爆紅的滋味，孫凱琳面不改色地說，接下鍘美藝術節活動時，恰巧撞期衛武營國家藝術文化中心大戲「伽羅香」，後續還有數場大公演。她說，「等於同時間要準備多齣戲碼」，在演前一齣戲時就要先背熟下一齣的台詞，讓正式演出前的空檔成為複習而非臨時抱佛腳。
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/1200x900_wmky_0_C20261227000008.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F1200x900_wmky_0_C20261227000008.jpg&q=75"/>
 </p>
 <p align="center"><em>春美歌劇團副團長孫凱琳（右）在鍘美藝術節中演活了「陳世美」角色一夜爆紅，她接受中央社專訪娓娓談起戲班生活與接演動機。中央社記者董俊志攝 115年12月27日</em>
 </p>
@@ -2855,7 +2814,7 @@
 </p>
 <p>然而，隨著孫凱琳逐步獨當一面、並與母親同台飆戲、共同扛起劇團重任，兩人的關係更像「亦師亦友」的夥伴。郭春美不僅放心將重要角色全權交給她發揮，兩人也會討論劇本；遇到困難或心情低落時，她學會告知家人「我只是出去冷靜一下，別擔心」。
 </p>
-<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261227/800x1200_wmky_0_C20261227000010.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261227%2F800x1200_wmky_0_C20261227000010.jpg&q=75"/>
 </p>
 <p align="center"><em>春美歌劇團副團長孫凱琳在中央社專訪後率直地拉起袖子，跟記者介紹刺青中有媽媽的名字、不倒翁、狐狸，以及象徵發光發熱的太陽圖樣。中央社記者董俊志攝 115年12月27日</em>
 </p>
