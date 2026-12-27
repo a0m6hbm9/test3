@@ -1,3 +1,27 @@
+### Observatory logs min temperature of 8.8 degrees
+
+*2026-12-27 12:24*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
+
+The Observatory called on the public to stay warm. File photo: RTHK
+
+The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday morning, the lowest so far this winter. The weather forecaster said it was cold in the morning, with temperatures over most parts of the city falling to around nine degrees, as an intense winter monsoon affected the coast of Guangdong. It added that temperatures on high ground were significantly lower, and it was very cold over parts of the New Territories. The Observatory reminded the public to stay warm and take care of the elderly and chronically ill patients. Those with plans of outdoor activities should also be prepared for the cold weather, it added. At Tai Mo Shan, where temperatures dipped to minus 0.8 degrees at around 5am, some hikers still decided to embrace the cold. One man said he was well prepared for the cold weather. “I had planned to see the sunrise, but it was a bit cloudy so I decided to head down early,” he said. “It was quite cold, so I had a look to see if there was any frost up there, but there was none.” Another woman, who wore a hat and gloves to stay warm, said it was not too cold for her, and hiking was a way to exercise. The Observatory also said the weather was expected to remain cold on Monday morning.
+
+
+---
+### Bottom-line mentality to cope with uncertainties: FS
+
+*2026-12-27 12:21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
+
+Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
+
+The government will adopt a bottom-line mindset in the coming year to manage risks as the external environment remains uncertain, according to Financial Secretary Paul Chan. Writing on his weekly blog on Sunday, which looked back at the past year, he noted Hong Kong's economy faced a number of challenges at the beginning of the year due to a mix of turbulence and changes in the external environment, but its economic performance exceeded expectations thanks to the staunch support of the central government and the concerted efforts of the government and society. For instance, real GDP grew by 5.1 percent in the first three quarters of 2026, marking the fastest growth for the period in five years. The city's full-year economic growth forecast was also upgraded to 4.8 percent. Hong Kong also staged the Apec Finance Ministers’ Meeting for the first time, Chan added. He noted the city’s IPO fundraising had reached HK$410 billion in the first 11 months to rank second globally, saying that many of the firms were from the hard-tech sector such as AI and semi-conductors. All these achievements, Chan said, were hard-won, and have to be consolidated continuously and enhanced. Looking ahead, as the city marks the 30th anniversary of its return to the motherland, the minister said the government would work with all sectors within society to seize opportunities, open up bigger markets for firms so as to open a new chapter for the SAR while actively integrating into and serving the nation's development.
+
+
+---
 ### Industrial firm profits up 14.8pc in first 11 months
 
 *2026-12-27 11:32｜Tony Sabine*
@@ -1203,23 +1227,3 @@ Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people an
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
 Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished minority group's encampment outside Sanaa, blaming Saudi Arabia for the attack and announcing three retaliatory strikes on the kingdom. The Houthis and Riyadh, which supports Yemen's internationally recognised government, have been exchanging near-daily strikes since a four-year truce in Yemen's civil war collapsed in July. "The strike resulted in the deaths of 19 civilians, including 12 children, three women, and an elderly woman," Houthi health ministry spokesman Anees Alasbahi said, adding that 35 people were wounded. Members of the minority group of black Yemenis known as "Muhamasheen" – literally the "Marginalised" – live in dismal conditions in densely populated slums. The site of the alleged attack is a shanty town in the desert where the community lives in makeshift houses of tin, mud and concrete, some of them crumbling and with broken roofs. The Houthis' Almasirah television said dead and injured people were pouring into hospitals in the capital. In response Houthi military spokesperson Yahya Sarea said the group had carried out "three targeted military operations" inside Saudi Arabia. The first "targeted the Uthmaniyah gas facility" in Saudi Arabia's Eastern Province, he said, adding that "the strike was precise and direct... causing a major fire." The second "targeted the Aramco company in Riyadh," while the third "targeted the port of Jizan. The strike... caused significant damage to port facilities," he added. The broadcaster also shared footage of what appeared to be lifeless bodies, many of them children, covered in blood inside a hospital room. It also showed bodies wrapped in blankets and white sheets transported in the back of a truck. The Muhamasheen are among the poorest people in one of the world's most impoverished countries, which has been blighted by more than a decade of war. Black Yemenis have long struggled to survive, confined as they are to low-paying jobs like street sweeping or collecting garbage. Almasirah also reported that another strike in Sanaa killed one person. A journalist shared footage from the city of a building with a blackened impact hole. Since the truce fell apart in July, the Houthis have seized Yemen's entire Red Sea coast and encircled the city of Taiz, causing a humanitarian crisis. They have also launched near-daily strikes on Saudi Arabia, targeting tankers, energy facilities, airports and even Riyadh's landmark skyscrapers. In response, the Saudi-led coalition has launched air strikes on areas under Houthi control with the group reporting near-daily deadly attacks. The Houthis took control of Sanaa in 2014 and captured swathes of the country, prompting a Saudi-led coalition to intervene in 2015 in support of the internationally recognised government. (AFP)
-
-
----
-### Hang Seng shrugs off Wall Street tech slump
-
-*2026-12-23 11:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
-
-The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
-
-Local shares opened higher despite American lawmakers approving tighter restrictions on chip exports to China, a move which saw tech stocks take a beating on Wall Street overnight as investors fret about new trade tensions between Washington and Beijing. The Hang Seng Index gained 192 points, or 0.86 percent, to open at 22,422 on Wednesday. On the mainland, however, stocks opened lower, with the benchmark Shanghai Composite Index down 0.29 percent while the Shenzhen Component Index opened 0.12 percent lower. In Japan, equities fell for a second straight session in morning trade on Wednesday as an overnight rout in US semiconductor stocks weighed on the domestic sector. The benchmark Nikkei 225 fell 0.89 percent to 60,472. The broader Topix slipped 0.57 percent to 3,899. Although far off its record close of 72,366 reached in June, the Nikkei gauge is still on course for a 20 percent surge in 2026, driven largely by tech shares. (Agencies)
-
-
----
-### Hollywood icon Clint Eastwood dies at 96
-
-*2026-12-23 10:33*
-
-Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age of 96. The lean, laconic film giant evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the director of "Unforgiven,” "Million Dollar Baby” and other anguished portraits of a violent and unfathomable world. Eastwood's death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. A television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera. As a performer, Eastwood was heir to John Wayne as the embodiment of charismatic ruggedness, muttered straight talk and frontier justice. As a filmmaker, he mastered an understated, thoughtful style that appealed to actors, critics and audiences and served him well whether the setting was the Old West (“Unforgiven”), the streets of Boston (“Mystic River”) or the island of Iwo Jima (“Flags of Our Fathers”). (AP)

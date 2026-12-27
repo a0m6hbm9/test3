@@ -86,7 +86,7 @@
 
 *2026-12-26 21:26｜更新：2026-12-26 21:49*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798310904_50595_big.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798310904_50595_big.jpg&q=75"></div>
 
 双方讨论了设立和保障投票站的组织问题，以及投票站选举委员会成员的培训。
 
@@ -136,7 +136,7 @@
 
 *2026-12-26 17:28｜更新：2026-12-26 19:36*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798302968_50591_big.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798302968_50591_big.jpg&q=75"></div>
 
 总统有一次视察维捷布斯克州时到过上德文斯克区，了解企业情况，看看在工业、农业、社会领域干活的居民需要什么。他也关注过罗索内区的情况。帕维尔・穆拉韦伊科讲了发展这两片地方会动用哪些潜力。他说：“这是我们州很重要的区，旅游和农业发展潜力丰富。现在正在敲定它们的最终发展战略，但我已经可以明确地说，重点会放在旅游、把林地和其他用地纳入经济周转上，这应当让这些区各类产品的生产明显增长。”
 
@@ -360,7 +360,7 @@ noindex /noindex /noindex
 
 *2026-12-26 16:02｜更新：2026-12-26 21:58*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798290326_50587_big.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798290326_50587_big.png&q=75"></div>
 
 据这位部长说，为了及时应对治安形势可能的变化，内务部队的分队已调往边境地区。伊万・库布拉科夫解释说：“这涉及整条边界线，也就是与乌克兰、与其他国家相邻的地带。这样做是为了能对任何治安形势变化作出反应。”
 
@@ -368,13 +368,35 @@ noindex /noindex /noindex
 
 在群众性娱乐活动场所，民警勤务组和处置组的力量增加了。此外，靠全国公共安全监测系统对情况昼夜远程监控，连没有警力实地点位的地方也能顾到。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/2026_12_26_Kommentarij_Ministra_00_02_30_09_Still002_result.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F2026_12_26_Kommentarij_Ministra_00_02_30_09_Still002_result.jpg&q=75"></div>
 
 预防工作也受到特别重视。比如，社区民警把在册人员和有酗酒倾向的公民纳入了监控。
 
 这位部长指出，从宾馆和旅舍的入住情况看，节日期间来白俄罗斯的外国客人很多。他们来的主要目的是旅游，而他们把高水平的安全称作这个国家最具吸引力的因素。
 
 伊万・库布拉科夫强调：“总统提出的任务是全面保障我国公民的安全。每个人不管身在何处，都应当有安全感。我们什么都不怕，但要对什么都做好准备。我可以有把握地说，安全一定能保障。”
+
+
+---
+### 工业、投资：穆拉韦伊科谈维捷布斯克州发展的战略方向
+
+*2026-12-26 15:39｜更新：2026-12-26 21:59*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798288949_50585_big.jpg&q=75"></div>
+
+保罗・穆拉韦伊科今天向国家元首汇报了该州过去一年的初步发展结果。这位州执委会主席说：“总统清楚懂得，国家强要靠地方强，所以今天关心维捷布斯克州整体上发展得怎么样。他重点问了三个方向，也是我向他汇报的：州社会经济发展主要指标的完成情况，提高公民福利和生活质量，以及维捷布斯克州境内和边界内的安全与稳定问题。重点就在这些。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT5541_result.jpg&q=75"></div>
+
+保罗・穆拉韦伊科讲了哪些内容谈得更细。他说：“我们详细谈了工业、农业的发展，服务业的发展，以及用现代做法和现代技能服务居民，这些应当有需求、应当送到州里每个居民身边。我们还讨论了领土防御、民兵和保障全州公共安全的问题。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT5599_result.jpg&q=75"></div>
+
+这位州负责人还谈到本州经济中的投资部分。他通报说，到年底固定资产投资将超过 57 亿卢布，比 2025 年增长 3.5%。据州执委会主席说，本州的出口潜力也在增长，维捷布斯克企业产品的对外供货增长 70%，行销 73 个国家。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAHIT5362_result-1.jpg&q=75"></div>
+
+这位州负责人强调，2027 年 2 月本州还将在总统面前接受又一次考核。保罗・穆拉韦伊科回答白通社记者提问时讲了准备情况。他说：“州执委会各部门、各级官员都在把必要信息汇总起来，梳理出要向国家元首汇报的问题。报告分两部分。第一部分，我们报告 2026 年取得了什么成果，在各经济领域完成了什么，看到了哪些可以提高指标的潜在储备。第二部分，详细、实际上按步骤地分析 2027 年以及到 2030 年前远景要做的事。实际上，我们要分析并把本州到本五年期末的发展前景落到纸面上。”
 
 
 ---
@@ -459,104 +481,6 @@ Saturday, 26 December 2026
 机会平等的国家：卢卡申科寄语青年并呼吁热爱白俄罗斯
 
 noindex /noindex /noindex
-
-白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
-
-斯塔涅夫斯基都主教呼吁向新生的基督敞开自己的心门，并给出三条日常建议
-
-在大幅名画 “活过来” 的背景上跳波洛涅兹和卡德里尔：独立宫聚齐新年舞会参加者
-
-国家奥委会主席：对白俄罗斯人来说，体育过去是、现在仍然是公平竞争和相互尊重的领域
-
-蹦床运动员博尔季洛夫斯卡娅第二次获评全国最佳女运动员
-
-
----
-### 发展旅游和租赁住房：图尔钦在涅斯维日考察
-
-*2026-12-26 15:07｜更新：2026-12-26 21:57*
-
-Saturday, 26 December 2026
-
-白俄罗斯和塞尔维亚选举委员会讨论总统选举进程
-
-白俄罗斯代表开始对塞尔维亚总统选举进行国际观察x
-
-穆拉韦伊科讲述私营企业如何参与上德文斯克区和罗索内区发展
-
-赫列宁：武装力量突击战备检查是强有力的推动
-
-重点押在奶牛场和肉牛养殖：穆拉韦伊科谈维捷布斯克州农业的增长点
-
-库布拉科夫：内务部为节日期间采取了补充安全措施，包括边境地区
-
-节日期间的治安形势：卢卡申科听取库布拉科夫汇报
-
-工业、投资：穆拉韦伊科谈维捷布斯克州发展的战略方向
-
-卢卡申科听取国防部长关于周边军事形势的汇报
-
-发展旅游和租赁住房：图尔钦在涅斯维日考察
-
-北部发展、农工综合体与安全问题：卢卡申科听取维捷布斯克州负责人汇报
-
-萨巴伦卡战胜世界第一，打进仁川表演赛决赛
-
-他们从没忘记自己的根在哪里：库什纳家族与新格鲁多克的渊源
-
-从新五年发展规划到大规模演习：白俄罗斯国防领域十大主要事件
-
-莫洛杰奇诺的匠人讲述剪纸如何走进白俄罗斯人的现代生活
-
-卢卡申科祝贺边防老战士瑙姆・卡普兰百岁寿辰
-
-明斯克开启节日庆典：写信给严寒老人、手工蜡烛与毛毡玩具制作
-
-叶尔菲莫夫：白俄罗斯2026年地缘政治分量上升
-
-“出现了一线希望”：政治学家谈乌克兰冲突结束前景
-
-重新审视遗产与恢复剧目：白俄罗斯如何保存剧院文化密码
-
-花样滑冰运动员普扎诺夫夺得白俄罗斯男子单人滑冠军
-
-人工智能无法取代灵魂：大师谈如何区分真正的剪纸与仿制品
-
-词语的魔力、三种库季亚和童话般的财富：白俄罗斯国立大学教授谈白俄罗斯圣诞颂歌的主要意义
-
-青铜时代武器、德列戈维奇女子饰物、波兰立陶宛联邦钱币入藏“别列斯季耶”博物馆
-
-白俄罗斯文化“圈粉”海内外舞台，观众直呼“再来一次”
-
-都主教维尼阿明：愿造物主在圣诞之夜彰显的牺牲之爱在每个心中得到回应
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798286952_50583_big.jpg&q=75"></div>
-
-白通社明斯克 12 月 26 日电 白通社从政府新闻处报道。白俄罗斯总理亚历山大・图尔钦正在明斯克州考察。
-
-行程第一站是涅斯维日城堡。这个地方越来越受欢迎：客流稳步增长，新线路陆续开出，活动节目也排得很满，有音乐晚会，也有展览和节庆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FIMG_0520_result.png&q=75"></div>
-
-按国家元首的决定，已同意在城堡建筑群旁划出土地建停车场，这会给游客增添便利，让到城堡的路更好走。
-
-总理此次考察该地区，主要关注租赁住房的发展，这是白俄罗斯住房政策的关键方向之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FIMG_0621_result.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FIMG_0631_result.png&q=75"></div>
-
-重点是加快入住、由企业为本单位职工建租赁房以帮人才在地方扎根，还有质量要求。
-
-政府已通过决定，对此类住房的技术和卫生状况定下基本要求。这一标准是 “拎包入住” 的租赁房形式：精装修，配齐国产家具和家电。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FIMG_0600_result.png&q=75"></div>
-
-落实这一政策的实例是 “达利奥姆制药” 有限责任公司，它为员工建了第一栋租赁房。这栋 56 套的楼基本住满了。楼里有四种户型，包括单间小套。
-
-noindex /noindex /noindex
-
-卢卡申科谈独立宫的新年舞会：世界上最平民、最漂亮的舞会
 
 白俄罗斯内务部开始执行与白俄罗斯妇女年相关的赦免法
 

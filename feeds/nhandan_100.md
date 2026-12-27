@@ -1122,6 +1122,42 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 
 
 ---
+### 12月25日越南证券市场数据一览 【图表新闻】
+
+*2026-12-25 20:30*
+
+类别
+
+* 视频
+
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
+
+2026年12月25日星期五 20:30
+
+; "Facebook"); "Twitter"); "Gửi mail"); "Print")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FeQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w%2Fchung-khoan-20-7.png.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBycA6J4VEl4vKU_23-lzU6Iv9TjSRloUnOg_jhFW0hdAR%2F2010.png.avif&q=75"></div>
+
+最多点击
+
+滚动新闻
+
+2026年12月10日星期四 19:22 2026年12月10日越南证券市场数据一览 【图表新闻】
+
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
+
+2026年12月09日星期三 15:37 12月9日越南证券市场数据一览 【图表新闻】
+
+2026年12月09日星期三 09:02 越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月08日星期二 23:17 12月8日越南证券市场数据一览 【图表新闻】
+
+2026年12月08日星期二 13:52 ESG标准化——提升上市企业竞争力
+
+
+---
 ### 推动越南商品走向世界需要的不仅是订单
 
 *2026-12-25 23:03｜更新：2026-12-26 06:03｜Nhan Dan Online*

@@ -1,3 +1,27 @@
+### Observatory logs min temperature of 8.8 degrees
+
+*2026-12-27 12:24*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
+
+The Observatory called on the public to stay warm. File photo: RTHK
+
+The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday morning, the lowest so far this winter. The weather forecaster said it was cold in the morning, with temperatures over most parts of the city falling to around nine degrees, as an intense winter monsoon affected the coast of Guangdong. It added that temperatures on high ground were significantly lower, and it was very cold over parts of the New Territories. The Observatory reminded the public to stay warm and take care of the elderly and chronically ill patients. Those with plans of outdoor activities should also be prepared for the cold weather, it added. At Tai Mo Shan, where temperatures dipped to minus 0.8 degrees at around 5am, some hikers still decided to embrace the cold. One man said he was well prepared for the cold weather. “I had planned to see the sunrise, but it was a bit cloudy so I decided to head down early,” he said. “It was quite cold, so I had a look to see if there was any frost up there, but there was none.” Another woman, who wore a hat and gloves to stay warm, said it was not too cold for her, and hiking was a way to exercise. The Observatory also said the weather was expected to remain cold on Monday morning.
+
+
+---
+### Bottom-line mentality to cope with uncertainties: FS
+
+*2026-12-27 12:21*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
+
+Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
+
+The government will adopt a bottom-line mindset in the coming year to manage risks as the external environment remains uncertain, according to Financial Secretary Paul Chan. Writing on his weekly blog on Sunday, which looked back at the past year, he noted Hong Kong's economy faced a number of challenges at the beginning of the year due to a mix of turbulence and changes in the external environment, but its economic performance exceeded expectations thanks to the staunch support of the central government and the concerted efforts of the government and society. For instance, real GDP grew by 5.1 percent in the first three quarters of 2026, marking the fastest growth for the period in five years. The city's full-year economic growth forecast was also upgraded to 4.8 percent. Hong Kong also staged the Apec Finance Ministers’ Meeting for the first time, Chan added. He noted the city’s IPO fundraising had reached HK$410 billion in the first 11 months to rank second globally, saying that many of the firms were from the hard-tech sector such as AI and semi-conductors. All these achievements, Chan said, were hard-won, and have to be consolidated continuously and enhanced. Looking ahead, as the city marks the 30th anniversary of its return to the motherland, the minister said the government would work with all sectors within society to seize opportunities, open up bigger markets for firms so as to open a new chapter for the SAR while actively integrating into and serving the nation's development.
+
+
+---
 ### Industrial firm profits up 14.8pc in first 11 months
 
 *2026-12-27 11:32｜Tony Sabine*
@@ -585,27 +609,3 @@ Global stocks rose on Thursday in thin Christmas Eve trading, buoyed by the exte
 US President Donald Trump told NBC News he would sign the bill. File photo: Reuters
 
 US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export controls on semiconductor chips, despite having reservations about a measure that could invite retaliation from Beijing. "I think it's a bill that can cause lots of problems but I'm going to sign it," Trump told US broadcaster NBC News. "I'm not going to do a veto." Congress this week passed the comprehensive bill, which tightens export controls for semiconductor chips that are vital to the development of artificial intelligence technology. The bill passed with broad bipartisan support in both the House and the Senate, and any veto by Trump – which he had earlier hinted he might use – would likely not have stood for long. China has strongly opposed the new curbs, with Foreign Ministry spokesman Guo Jiakun saying on Thursday that the new bill "severely damages" relations. (AFP)
-
-
----
-### Bethlehem marks Christmas with hopes for better future
-
-*2026-12-24 22:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882762_1_20261224222440.jpg&q=75"></div>
-
-Palestinian scout band performs in Bethlehem on Christmas Eve. Photo: Reuters
-
-Bethlehem celebrated Christmas on Thursday with hopes for a better future, after years of war in the Middle East discouraged tourists from visiting the town venerated as the birthplace of Jesus Christ. Scouts from Palestinian Christian communities marched with drums and bagpipes to Christmas songs into Manger Square past a decorated tree, with the sound of the Muslim call to prayer audible behind them. Jerusalem's Latin patriarch will officiate a midnight Mass at the Church of the Nativity – built on the spot where Jesus is believed to have been born – days after paying a visit to Palestinians Christians in war-ravaged Gaza. The people of Gaza have "no food, no health, but they keep very high their dignity", Cardinal Pierbattista Pizzaballa told a cheering crowd as he arrived in Bethlehem, in the Israeli-occupied West Bank. "No weapons can extinguish their desire for life," he said. "It is our responsibility in Bethlehem, in Palestine, in all of our territories, to be their voice." Hundreds of people made their way to the square early in the day, mostly local residents or Palestinians from elsewhere in the West Bank or Israel, with fewer international tourists than the city was once accustomed to. "In previous years, the crowds and numbers of tourists were much larger," said Mariana Ishaq, who came from the neighbouring town of Beit Sahour. She said she hoped to celebrate Christmas without fears for safety, after a year when violence soared in the West Bank, Israel kept up strikes in Gaza, and the United States and Israel went to war with Iran, which retaliated by firing missiles and drones. "We hope that peace will prevail and that we can truly feel joy," Ishaq said. Some 600 Palestinian police and other personnel patrolled to ensure security, a police spokesman said, closing key streets. Christmas comes two weeks after the arrival of a new government in Israel under Prime Minister Gadi Eisenkot, who has promised to crack down on violence against Palestinians by extremist Israeli settlers in the West Bank. Settlers earlier this month desecrated three churches or other Christian sites in a coordinated spree of vandalism, drawing international outrage including from the United States, Israel's main ally. Bethlehem Mayor Hanna Hanania said not to expect major changes under Eisenkot. "There won't be any strategic changes – only perhaps some minor ways to make our lives easier," he told AFP. He said that Christmas offered "a message of peace on Earth, a message born here in Bethlehem with the birth of Jesus Christ". Israeli President Isaac Herzog, who holds a largely ceremonial role, toured a Christmas display in Jerusalem and called Christians "an essential part of our society". "We will do whatever it takes to protect and defend them," Herzog said. Christians constitute a small minority in the Holy Land, numbering no more than 185,000 in Israel and 47,000 in the Palestinian territories. (AFP)
-
-
----
-### Holiday spirit in the air on Christmas Eve
-
-*2026-12-24 21:52*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882758_1_20261224213043.jpg&q=75"></div>
-
-Crowd-control measures have been implemented at West Kowloon Cultural District. Photo: RTHK
-
-Both locals and tourists were out and about on Christmas Eve, soaking up the festive atmosphere at various party hotspots around town. A tourist from Guangxi, who visited the Tsim Sha Tsui harbourfront, said she opted to celebrate Christmas in Hong Kong because of the strong holiday spirit here. She said she was impressed by decorations in the city, such as Christmas trees, bells and ribbons. Local residents were also among those soaking up the festive atmosphere. A mother of two said her daughters were excited to celebrate the holiday season. “The Christmas lights in Tsim Sha Tsui are famous, and the views of Victoria Harbour are beautiful too, so we came to soak up the atmosphere,” she said. “The kids are having fun, and we adults are happy too. “Later we will go for a buffet, and then enjoy the lights before heading to The Peak.” A man who dressed up as Santa Claus said he hopes to create wonderful childhood memories for his son. At West Kowloon Cultural District, crowd-control measures were in place. People were told to enter the area via Museum Drive through Exit E4 of MTR Kowloon Station, while those leaving may head to Kowloon or Austin station via the Artist Square Bridge or Museum Drive, or take a ferry to Hong Kong Island.

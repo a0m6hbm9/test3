@@ -344,6 +344,34 @@ Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.
 
 
 ---
+### Lelaki dikhuatiri dibaham buaya di Sungai Lasun belum ditemui
+
+*2026-12-26 13:29｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T202252.405.jpg&q=75"></div>
+
+LAHAD DATU, 26 Dis: Seorang lelaki berusia 45 tahun yang dipercayai dibaham buaya ketika memancing di Sungai Lasun, di sini, masih belum ditemukan selepas operasi mencari dan menyelamat (SAR) memasuki hari kedua hari ini.
+
+Operasi pencarian hari ini diperluas kepada radius 10 kilometer berbanding tiga kilometer semalam dari lokasi terakhir mangsa dilaporkan hilang.
+
+Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sabah dalam kenyataan memaklumkan tiga bot digunakan bagi memperluas kawasan pencarian dengan tumpuan di permukaan sungai.
+
+“Semasa operasi SAR dijalankan pasukan penyelamat menjumpai seekor buaya bersaiz besar dan petugas Jabatan Hidupan Liar telah melepaskan satu das tembakan ke arah buaya berkenaan,” menurut kenyataan itu.
+
+Bagaimanapun, tiada maklumat lanjut mengenai keadaan reptilia berkenaan atau sama ada ia terbabit dalam kejadian itu.
+
+Dalam kejadian kira-kira jam 12.30 tengah hari pada Khamis, mangsa bersama adik iparnya sedang memancing dengan menaiki sebuah perahu sebelum mangsa yang berada di bahagian belakang perahu dipercayai disambar buaya dan ditarik ke dalam sungai.
+
+Adik ipar mangsa menunggu kira-kira 20 minit di lokasi kejadian sebelum beredar untuk mendapatkan bantuan dan membuat laporan polis.
+
+JBPM menerima panggilan kecemasan pada jam 7.39 pagi semalam sebelum menggerakkan lima anggota dari Balai Bomba dan Penyelamat (BBP) Lahad Datu ke lokasi kejadian.
+
+Operasi bersepadu itu turut disertai Polis Diraja Malaysia (PDRM), Jabatan Hidupan Liar (JHL), Angkatan Pertahanan Awam Malaysia (APM) dan Pasukan Gerakan Am (PGA).
+
+Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditemukan dan akan disambung semula esok. – TVS
+
+
+---
 ### 安华：仍获128名国会议员支持 无需解散国会
 
 *2026-12-25 09:06｜Mui Chin Tay*

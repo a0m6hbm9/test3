@@ -1,3 +1,25 @@
+### 台鐵新自強號柳營站出軌 受影響旅客1年內退票免手續費
+
+*2026-12-27 11:05｜更新：2026-12-27 11:25｜彭耀祖*
+
+台鐵昨（26）日發生132次新自強號下午在台南柳營站出軌的意外，預估在今日早上7時完成搶修作業，恢復雙線通車，不過正值連假疏運期間，台鐵近期接連傳出事故，也讓旅運和月台安全再度引發關注。
+
+台鐵132次新自強號，26日下午3時許在台南柳營站發生出軌的意外，第9節車廂轉向架出軌，部分軌道與號誌設備受損，所幸車上沒有旅客受傷，台鐵立即成立一級應變小組，緊急引導旅客下車，改搭區間車接駁。
+
+台鐵公司發言人劉雙火表示，「我們旅客全數安全，區間車把旅客接駁到新營端去轉乘自強號。」
+
+經運安會同意放行後，台鐵陸續將前後車廂解聯拖離，但第9節車廂因轉向架變形，得安裝「駝運車」拖移，台鐵動員60名人力連夜搶修，並提供受影響旅客1年內免手續費退票。
+
+不過外界也關注，才剛投入營運不久的新車怎麼會出軌？
+
+劉雙火說明，「因為那是3000型是新車，保養紀錄一定是沒有問題的，現在我們要整個去了解一下，到底是什麼原因造成的，之後再來會收集所有的資料去研判。」
+
+台鐵近期狀況頻頻，同一天傍晚，中壢到內壢間128次列車也因車輛故障一度請求救援，而先前也才發生鶯歌站嬰兒推車滑落軌道、以及12月初台北車站清潔人員連人帶車摔落軌道的意外。
+
+為了加強候車安全、防範落軌，台鐵目前也在高雄站第二月台，啟用首處耗資約1.5億元的韓製「纜繩式月台門」，進行為期4個月的耐用度試運轉，連假疏運期間從行車到月台安全，都面臨嚴峻考驗。
+
+
+---
 ### 盧秀燕證實獲AIT邀請訪美 啟動聽台灣之旅首赴基隆
 
 *2026-12-26 19:13｜更新：2026-12-26 20:02｜邱福財*
@@ -1057,25 +1079,3 @@ Saat kejadian, lima pekerja tengah bekerja di bawah jalur kereta cepat. Selain d
 ==Yang Chung-wei // Wakil Kepala Kantor Polisi Kaohsiung Cabang Yanchao== Kasus ini dilaporkan ke Kantor Kejaksaan Distrik Qiaotou untuk pemeriksaan Dan juga ke Divisi Inspeksi Ketenagakerjaan untuk penyelidikan
 
 Divisi Inspeksi Ketenagakerjaan menugaskan petugas khusus mendampingi korban dan keluarga mengurus perawatan serta kompensasi. Biro Tenaga Kerja mengingatkan, untuk pekerjaan di ruang terbatas, perusahaan wajib memastikan ventilasi baik, memeriksa konsentrasi gas, dan menempatkan pengawas demi mencegah kecelakaan berulang.
-
-
----
-### MOL rencana longgarkan aturan perekrutan pengasuh migran kedua
-
-*2026-12-25 17:09｜Shantina*
-
-Guna meringankan beban keluarga yang merawat penyandang disabilitas, Kementerian Ketenagakerjaan baru-baru ini berencana merevisi peraturan. Keluarga dengan kebutuhan perawatan intensif, berpeluang merekrut perawat migran kedua, paling cepat mulai bulan depan. Selain itu, ketentuan yang mewajibkan majikan menunggu 30 hari untuk mencari pengganti, setelah PMA hilang kontak, juga akan dihapus.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306026%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Perawatan pasien disabilitas berat kerap menuntut pendampingan 24 jam. Paling cepat pertengahan Januari depan, Kementerian Ketenagakerjaan (MOL) berencana memperluas izin pengasuh migran kedua bagi kebutuhan intensif, di luar kasus vegetatif atau skor Barthel nol.
-
-==Chang Shu-ching // Sekretaris Jenderal Federasi Kesejahteraan Lansia Taiwan (FWE)== Untuk perawatan intensitas tinggi selama 24 jam penuh Jika hanya mempekerjakan satu pekerja migran Tentu akan sangat memberatkan pekerja tersebut
-
-Demi mencegah kekosongan perawatan, MOL menyiapkan revisi aturan Januari depan agar majikan tak perlu menunggu 30 hari untuk mengganti pengasuh migran yang mengundurkan diri. Saat pengasuh cuti, pemberi kerja tetap bisa mengakses layanan perawatan jangka panjang (PJP) sesuai kebutuhan.
-
-Menaker Hung Sun-han, pada 24 Desember, mengakui perlindungan pengasuh migran lewat UU Standar Ketenagakerjaan masih sulit direalisasikan.
-
-==Hung Sun-han // Menteri Ketenagakerjaan Taiwan== Prioritas utama kami adalah Melakukan perbaikan sistem untuk memenuhi Kebutuhan keluarga pemberi kerja dalam hal perawatan
-
-MOL akan menyederhanakan perekrutan pekerja migran dan menghubungkannya dengan layanan perawatan PJP. Dengan sistem yang lebih mapan, pemerintah menyebut akan ada ruang yang lebih luas membahas perlindungan pekerja migran domestik.
