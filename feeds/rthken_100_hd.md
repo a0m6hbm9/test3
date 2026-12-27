@@ -252,7 +252,7 @@ England batsman Asa Tribe will miss the rest of the Test series against South Af
 
 *2026-12-26 08:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882880_1_20261226080907.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882880_1_20261226080907.jpg&q=75"></div>
 
 Picture from the scene taken near the interception place where the Finnish Air Force intercepted a suspected "unmanned aircraft" in the Havukkamaki area. Photo: Reuters
 
@@ -264,7 +264,7 @@ Hours after declaring that an object shot down by fighter jets this week was pro
 
 *2026-12-25 22:03｜Aaron Tam*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882863_1_20261225220331.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882863_1_20261225220331.jpg&q=75"></div>
 
 The Ministry of Finance says that fiscal work in 2027 will place greater emphasis on investing in people. File photo: AFP
 
@@ -276,7 +276,7 @@ The nation will implement a more proactive and effective fiscal policy in 2027 a
 
 *2026-12-25 20:48*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882860_1_20261225204859.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882860_1_20261225204859.jpg&q=75"></div>
 
 Pope Leo delivers the traditional Christmas Day speech from St Peter's Basilica. Photo: Reuters
 
@@ -676,7 +676,7 @@ The Hong Kong Jockey Club said on Thursday it would step in to safeguard the wel
 
 Emergency responders attend to commuters hit by the coach during its rampage through Singapore's expressway. Photo: Xinhua
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882709_2_20261224133122.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_2_20261224133122.jpg&q=75"></div>
 
 Traffic is brought to a halt on one of the expressways in the wake of the rampage by the bus driver. Photo: Xinhua
 
@@ -688,7 +688,7 @@ Singapore police fatally shot a driver who ploughed his employer's empty bus int
 
 *2026-12-24 12:57｜Aaron Tam*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882707_1_20261224125730.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882707_1_20261224125730.jpg&q=75"></div>
 
 The truce between China and the US was due to expire on January 10. File photo: AFP
 
@@ -708,7 +708,7 @@ Customs officers arrested seven people and seized around 1,124 suspected control
 
 *2026-12-24 12:35｜Robert Yeap*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882698_1_20261224120340.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882698_1_20261224120340.jpg&q=75"></div>
 
 The number of newborns has remained at eight million despite a decline in births in recent years. File photo courtesy of Xinhua
 
@@ -720,7 +720,7 @@ China has granted childcare subsidies to more than 29 million people across the 
 
 *2026-12-24 12:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882700_1_20261224123100.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882700_1_20261224123100.jpg&q=75"></div>
 
 Long queues were seen at the West Kowloon High-Speed Rail Station as people headed out of Hong Kong for the Christmas break. Photo: RTHK
 
@@ -732,7 +732,7 @@ Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up 
 
 *2026-12-24 12:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882704_1_20261224122422.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882704_1_20261224122422.jpg&q=75"></div>
 
 Following a review of the incident, Ocean Park has said it has decided to adopt more prudent criteria for suspending rides. File photo: RTHK
 
@@ -746,7 +746,7 @@ Ocean Park Tower will resume operations on Thursday after a technical investigat
 
 South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882694_1_20261224113233.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882694_1_20261224113233.jpg&q=75"></div>
 
 Chey Tae-won has said, through his lawyer, that he will pay his ex-wife US$706 million ordered by the courts. File photo: Reuters
 
@@ -760,7 +760,7 @@ South Korea's supreme court on Thursday upheld an appeals court ruling ordering 
 
 Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly r...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882691_1_20261224111201.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882691_1_20261224111201.jpg&q=75"></div>
 
 Umno leaders announce their decision to leave the ruling coalition at a press conference in Kuala Lumpur. File photo: Reuters
 
@@ -772,7 +772,7 @@ Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers an
 
 *2026-12-24 11:02*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882689_1_20261224110238.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882689_1_20261224110238.jpg&q=75"></div>
 
 Lawmaker Bill Tang says the licensing regime is expected to encourage the industry to be more cautious. File photo: AFP
 
@@ -784,7 +784,7 @@ Bringing claw machine and pachinko-style shops under a licensing regime is a key
 
 *2026-12-24 10:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882687_1_20261224102821.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882687_1_20261224102821.jpg&q=75"></div>
 
 The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
 
@@ -1004,11 +1004,11 @@ Evening News on TV32 - Dec 23
 
 Hong Kong’s religious leaders have raised concerns over the rapid advancement of artificial intelligence (AI) in t...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882610_1_20261223172913.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882610_1_20261223172913.jpg&q=75"></div>
 
 Cardinal Stephen Chow says human education must never be replaced by AI. Photo courtesy of Hong Kong Catholic Social Communications Office
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882610_2_20261223172913.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882610_2_20261223172913.jpg&q=75"></div>
 
 The Archbishop of the Hong Kong Anglican Church, Andrew Chan, says AI developments are testing what people can trust. Photo courtesy of Hong Kong Sheng Kung Hui
 
@@ -1020,7 +1020,7 @@ Hong Kong’s religious leaders have raised concerns over the rapid advancement 
 
 *2026-12-23 19:06*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882616_1_20261223190637.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882616_1_20261223190637.jpg&q=75"></div>
 
 Police urge members of the public to use public transportation during the festive season. Photo: RTHK
 
@@ -1082,7 +1082,7 @@ The Philippine Senate and House of Representatives on Wednesday confirmed Presid
 
 *2026-12-23 15:26｜Tony Sabine*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882592_1_20261223152629.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882592_1_20261223152629.jpg&q=75"></div>
 
 Beijing says it fined two Japanese firms for illegally exporting large quantities of a critical mineral. File photo: Xinhua
 
@@ -1094,7 +1094,7 @@ The Ministry of Commerce on Wednesday said that two Japanese-invested firms in C
 
 *2026-12-23 15:07*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882585_1_20261223150751.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882585_1_20261223150751.jpg&q=75"></div>
 
 Police say the worker was certified dead at the construction site. File photo: RTHK
 
@@ -1114,7 +1114,7 @@ Total arrivals and departures at various land boundary control points during the
 
 *2026-12-23 12:46*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882572_1_20261223124642.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882572_1_20261223124642.jpg&q=75"></div>
 
 The CHP is urging parents who have not yet vaccinated their children to ensure they get their flu jabs. File photo: RTHK
 
@@ -1134,7 +1134,7 @@ The government has proposed amending the law to bring prize games with gambling 
 
 *2026-12-23 12:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882565_1_20261223115713.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
 
 The Department of Health warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
 
@@ -1146,7 +1146,7 @@ Health officials have seized a range of suspected unregistered pharmaceutical pr
 
 *2026-12-23 11:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
 
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
@@ -1160,7 +1160,7 @@ A train derailed in Tokyo on Wednesday, local media said, with rescue workers he
 
 Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
 
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
@@ -1172,7 +1172,7 @@ Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people an
 
 *2026-12-23 11:08*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
 
 The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
 

@@ -412,7 +412,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
-### 毛东东：把红色基因融入血脉 忠诚践行习主席训词
+### 毛泽东曾孙发表署名文章：忠诚践行习近平训词
 
 *2026-12-27 09:02｜联合早报*
 
@@ -452,7 +452,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-27 08:55｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7635a6a6b4d30ed52d68b4fa754eb116b919a341e41f55c5909416e5a19dce54?w=1200&ssl=1&quality=75"></div><p align="center"><em>新任中共上海市委书记张国清说，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。 （“上海发布”微信公众号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7635a6a6b4d30ed52d68b4fa754eb116b919a341e41f55c5909416e5a19dce54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新任中共上海市委书记张国清说，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。 （“上海发布”微信公众号）</em></p>
 
 新任中共上海市委书记张国清说，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。他也强调，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。
 
@@ -464,9 +464,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 张国清表示，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。要以红色文化涵养党性，让党员干部从党的奋斗历程和伟大建党精神中感悟初心使命。要在践行正确政绩观中彰显党性，为人民出政绩、以实干出政绩。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a?w=1200&ssl=1&quality=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a&q=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
 
 张国清也指出，要把严的基调长期坚持下去，严字当头、全面从严、一严到底，真管真严、敢管敢严、长管长严，不断将全面从严治党向纵深推进。要全方位扎紧制度笼子，严格执行民主集中制，坚决维护党中央权威和集中统一领导，严格规范“一把手”履职用权。要提高制度执行力，让铁规矩长出铁牙齿。
 
@@ -490,9 +490,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 卢秀燕也说，她长期主张蓝白合，无论是选举还是日常政务，都坚持蓝白合，“我就走在这条路上”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9666946dd2d71d090ac51ea1dd024f02af919e7c678738b99b4d9fe59219ab&q=75"></div><p align="center"><em>卢秀燕证实获AIT处长谷立言邀请访美</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e?w=1200&ssl=1&quality=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9b989a02b2a35f69be8fa4dad6a503c67e5fcc3dd8b1a490d1c7f41f8223c07e&q=75"></div><p align="center"><em>国民党内催提名 柯志恩料卢秀燕提前表态参选</em></p>
 
 美国在台协会（AIT）处长谷立言早前拜会卢秀燕。卢秀燕星期五证实，谷立言邀请她近期再度访美，但由于此前忙于市政，访美行程暂时没有定案。
 
@@ -510,7 +510,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 过去一年，台湾通报的大陆军机活动架次减少四成，军舰艘次基本持平，公务船通报量却从6月起激增。《联合早报》梳理了730份台海军事动态报告，访问军事、国际法及网络安全学者，并结合美英学者对台海航运风险的分析，进一步探讨北京对台施压方式的转变，以及一旦海运受阻、网络遭攻击，台湾如何维持供电、通讯和金融服务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6400793342efb0faa331d7052de2a88bfe9884619b3712d2274c8ebad9b59ae?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6400793342efb0faa331d7052de2a88bfe9884619b3712d2274c8ebad9b59ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 过去一年，台湾官方通报的中国大陆军机活动架次同比减少43.3%。图为解放军空军“八一”飞行表演队的歼-10战斗机12月7日在广东珠海举行的中国国际航空航天博览会（简称“中国航展”）期间进行飞行表演。歼-10目前是台海周边“联合战备警巡”与空域监侦中常见的机种。 （路透社）
 
@@ -710,11 +710,39 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 
 ---
+### 美驻联合国代表称古巴“岌岌可危” 美军机群向周边调动
+
+*2026-12-27 09:38｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d9082fb3b6a96fd7837957a981849468d2be5b41ea06985b23b1f7f95698d6f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国与古巴紧张局势升级之际，一艘美军军舰12月24日在古巴北海岸外航行。 （法新社）</em></p>
+
+美国常驻联合国代表沃尔兹带头加大对古巴施压，在美军向周边集结兵力之际，周六公开宣称古巴政府“岌岌可危”，已陷入前所未有的外交孤立。
+
+获总统特朗普内定为下一任白宫新闻秘书的沃尔兹（Mike Waltz），星期六（12月26日）上午在X平台发布视频称，古巴政权正失稳，其维系近七十年的神话与虚假宣传正在世人眼前瓦解。
+
+过去一年，特朗普政府持续加大对古巴的经济施压。上周，特朗普还曾放话称，未来两年内古巴局势将出现变化。不过，部分共和党议员已警告不要发动袭击。
+
+在强硬言辞背后，美军调动也引发高度关注。据法新社周六梳理的飞行数据，过去一天内美军已将至少22架加油机从全美各地调往距古巴仅90英里的佛罗里达州。另有三架美国空军搜救机飞往佛罗里达群岛，一艘大型海军舰艇部署在距古巴东南部海岸约20英里（37公里）处。
+
+《迈阿密先驱报》也称，周五和周六两天有十多架空中加油机飞抵佛州。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f3ca05f4eb830ca8f3570924b60ce3c8c19d7a03996631148fdb9f92ade5130&q=75"></div><p align="center"><em>美国古巴局势加剧 古巴附近海域出现美军舰</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc6831b1d5c27c08115769c668e01ed6a24072de3ce8c934001e87c4882a2df1f&q=75"></div><p align="center"><em>特朗普将在未来两周评估是否有必要对古巴动武</em></p>
+
+美军南方司令部发言人拒绝说明调动原因，仅称出于作战安全考虑，不证实或否认美军资产位置与动向，也不对其参与军事行动置评。
+
+尽管尚无明确动武迹象，美军近期仍在关塔那摩海军基地附近开展海上与两栖训练。古巴总统迪亚斯-卡内尔周六则发布视察视频，赞扬部队与一线应急人员的英勇表现。
+
+標籤：特朗普政府、古巴
+
+
+---
 ### 以军双线出击：袭黎真主党参谋长 同日击毙哈马斯西岸要员
 
 *2026-12-27 08:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96bcd69f2489c5a86b0ad707ead420876e97fc8d21190aa69e5398610858f947?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日，以军袭击贝鲁特以南住宅区一处公寓后，当地居民聚集查看。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96bcd69f2489c5a86b0ad707ead420876e97fc8d21190aa69e5398610858f947%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，以军袭击贝鲁特以南住宅区一处公寓后，当地居民聚集查看。 （法新社）</em></p>
 
 以色列军方周六宣称，在黎巴嫩袭击真主党参谋长，并在加沙击毙哈马斯武装派别约旦河西岸分支负责人。
 
@@ -724,13 +752,13 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 目击者称，现场一栋低层公寓楼顶层疑遭打击，真主党关联机构人员正在搜寻遗体。真主党及卫生部暂未就此置评，以方也未调整以黎边境民防指引。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/faff227ae7551961c593ef657bfbba046e3e33892175401172fefcc1969d013b?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日，加沙杰巴利耶据报遭以军无人机袭击。自2025年10月加沙停火生效以来，以军仍持续对当地发动袭击。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffaff227ae7551961c593ef657bfbba046e3e33892175401172fefcc1969d013b&q=75"></div><p align="center"><em>12月26日，加沙杰巴利耶据报遭以军无人机袭击。自2025年10月加沙停火生效以来，以军仍持续对当地发动袭击。（法新社）</em></p>
 
 在加沙，以军称在加沙城中部击毙约旦河西岸分支负责人沙基布·奥韦维（Shakeeb Owewi）。哈马斯随后证实，奥韦维为该组织约旦河西岸领导办公室成员，并对他的死表示悼念。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e96e752d4987001735c6d3c94d7a2f1e04a381e804ffad695592dbf665be7842?w=1200&ssl=1&quality=75"></div><p align="center"><em>真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe96e752d4987001735c6d3c94d7a2f1e04a381e804ffad695592dbf665be7842&q=75"></div><p align="center"><em>真主党封路致贝鲁特机场停航六小时 中东航空取消逾30航班</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F18de4cf7fa24e8ad9f9d5905e32975d78c4ec74772bcfdf3e6842c8826a4c2ed&q=75"></div><p align="center"><em>以色列限哈马斯三个月内解除武装 否则将采取行动</em></p>
 
 奥韦维原籍希伯仑，2011年经换囚获释前往加沙，以方指他长期指挥西岸袭击。
 
@@ -744,13 +772,13 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-27 07:53｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fef4bb0d6227f9d7bc2bd659489052ae8c63fa7970d875f0040a167406819883?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日，黎巴嫩真主党的支持者在贝鲁特重启封路抗议期间，旅客拖着行李走向军方检查站。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffef4bb0d6227f9d7bc2bd659489052ae8c63fa7970d875f0040a167406819883%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，黎巴嫩真主党的支持者在贝鲁特重启封路抗议期间，旅客拖着行李走向军方检查站。 （法新社）</em></p>
 
 黎巴嫩真主党支持者周六在贝鲁特拉菲克·哈里里国际机场（Beirut–Rafic Hariri）外发动迄今最长静坐抗议并封锁道路，迫使机场宣布于当地时间12月27日6时至12时暂停所有进出港航班。
 
 黎巴嫩民航局和贝鲁特机场管理局周六（12月26日）发表联合声明，确认受道路封锁影响实施上述停航。中东航空公司此前也通报，取消逾30班27日进出港航班，圣诞假期后的航空出行遭受重创。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/af356daa87e2928008fd99cd7d256f86be0a266c5c11ad17b18dc889d0cb70fa?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗支持的真主党封锁贝鲁特机场通道期间，真主党支持者在现场焚烧轮胎。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faf356daa87e2928008fd99cd7d256f86be0a266c5c11ad17b18dc889d0cb70fa&q=75"></div><p align="center"><em>伊朗支持的真主党封锁贝鲁特机场通道期间，真主党支持者在现场焚烧轮胎。（法新社）</em></p>
 
 据黎巴嫩国家通讯社报道，真主党支持者周六在机场附近设置路障，倾倒建筑废料和泥土，堆起沙堤并焚烧轮胎，导致交通中断，抵离旅客被迫徒步翻越泥土路。
 
@@ -758,9 +786,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 与以往多仅持续数小时的静坐相比，此次抗议持续时间显著拉长。示威在平安夜和圣诞节短暂暂停后，于当地时间周六中午12时刚过重启，六小时后主干道仍未解封。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2eb6003f01a5eeb86e8fad2f38a0f02a054a62af63109224182aa1dcb92de026?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊拉克武装组织发警告 促美使馆周边居民撤离</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2eb6003f01a5eeb86e8fad2f38a0f02a054a62af63109224182aa1dcb92de026&q=75"></div><p align="center"><em>伊拉克武装组织发警告 促美使馆周边居民撤离</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d929e570a0d29e5af1cf5144ea6bfb62f0344e7a3dbae2408771518b971f972d?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩真主党办最大规模集会 扬言抗议无上限</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd929e570a0d29e5af1cf5144ea6bfb62f0344e7a3dbae2408771518b971f972d&q=75"></div><p align="center"><em>黎巴嫩真主党办最大规模集会 扬言抗议无上限</em></p>
 
 自12月1日起，真主党便在贝鲁特等多地抗议，反对内阁将涉及其爆炸物运输案交由司法委员会审理，并要求归还查获物资，释放被捕人员。真主党称，这批物资原拟用于打击黎巴嫩南部以军。同时，这一受伊朗支持的组织也持续施压，试图推翻政府的禁军令。
 
@@ -772,7 +800,7 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-27 07:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5453e2418725cef718ae1906ba05ba31ffcae277c470ba4314732955630219fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月26日，俄军夜袭基辅后，一栋受损住宅楼的院内留下弹坑。乌克兰当局说，俄方无视延长圣诞停火的呼吁，打破短暂休战。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5453e2418725cef718ae1906ba05ba31ffcae277c470ba4314732955630219fc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，俄军夜袭基辅后，一栋受损住宅楼的院内留下弹坑。乌克兰当局说，俄方无视延长圣诞停火的呼吁，打破短暂休战。 （法新社）</em></p>
 
 乌克兰总统泽连斯基周六说，俄罗斯对基辅一座发电厂动用了朝鲜弹道导弹。此次袭击发生在假日三阶段计划停火中的首轮停火结束约一小时后，造成基辅一人死亡、13人受伤，部分地区水电暖中断。
 
@@ -784,9 +812,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 同时，泽连斯基转述情报主管警告称，俄军正囤积导弹，可能在年底最后几天发动袭击。国防情报人员也掌握明确信息，显示俄方正赶在商定的新年假期停火前筹备新一轮打击。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67778d8e1d019e1733f31f2f5dca974ec36deb1cf9a85de1928f7b1e435fd9b4?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉无人机违规 SpaceX首次承认限速乌克兰星链</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67778d8e1d019e1733f31f2f5dca974ec36deb1cf9a85de1928f7b1e435fd9b4&q=75"></div><p align="center"><em>涉无人机违规 SpaceX首次承认限速乌克兰星链</em></p>
 
 俄方对此给出不同说法。据塔斯社报道，俄国防部称俄军周六12小时内在多地拦截并摧毁172架乌军无人机，并声明以无人机、导弹和火炮打击了乌军在42个区的临时部署点。
 
@@ -798,13 +826,13 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 *2026-12-27 06:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d631c639e79008af10a333465aec7ef1ee672a3506761f532990a8d34586e133?w=1200&ssl=1&quality=75"></div><p align="center"><em>应以色列前总理内坦亚胡号召，数千名示威者12月26日聚集在特拉维夫抗议新政府，期间一名右翼活动人士挥舞国旗，人群随后冲破警戒线，封锁主干道。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd631c639e79008af10a333465aec7ef1ee672a3506761f532990a8d34586e133%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>应以色列前总理内坦亚胡号召，数千名示威者12月26日聚集在特拉维夫抗议新政府，期间一名右翼活动人士挥舞国旗，人群随后冲破警戒线，封锁主干道。 （法新社）</em></p>
 
 特拉维夫街头星期六（12月26日）再爆激烈警民冲突，数千名亲以色列前总理内坦亚胡的示威者在集会后冲破警戒线，封锁主干道，并在路面纵火、施放信号弹及燃放鞭炮。
 
 警方部署逾2000名警力维持秩序，暴乱分子冲破警戒线造成至少13名警员受伤。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4bdf364665a89f791fb72fce95cdbeb5096b5a3a0167952ac9394d67fcebd89?w=1200&ssl=1&quality=75"></div><p align="center"><em>暴乱分子冲破警戒线并与警员发生冲突，警方通报造成至少13名警员受伤。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4bdf364665a89f791fb72fce95cdbeb5096b5a3a0167952ac9394d67fcebd89&q=75"></div><p align="center"><em>暴乱分子冲破警戒线并与警员发生冲突，警方通报造成至少13名警员受伤。（路透社）</em></p>
 
 内坦亚胡当晚通过视频向集会人群喊话，宣称抗议将持续至新政府倒台，并指责执政联盟受阿拉伯政党控制、支持左翼“深层政府”打压抗议，斥之为“民主最大的敌人”。
 
@@ -812,9 +840,9 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 
 总理艾森科特则连日强硬回击。他星期五已批评，一边空洞呼吁停火，一边散布仇恨言论或纵容暴乱毫无意义。星期六他又在X平台发文，要求政治领袖在合法抗议与煽动仇恨之间划清界限。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>以媒：美方和以军不支持 内坦亚胡袭伊计划告吹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc&q=75"></div><p align="center"><em>以媒：美方和以军不支持 内坦亚胡袭伊计划告吹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204?w=1200&ssl=1&quality=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
 
 据报道，这波演变为暴力的亲内坦亚胡抗议始于两周前的特拉维夫集会，此后零星抗议不断，期间屡现堵路及针对疑似阿拉伯裔驾驶者的袭击事件。
 
@@ -955,42 +983,6 @@ Give.Asia社区组发言人答复《联合早报》询问时说，计划旨在�
 他说：“如果美国拥有前沿优势却没有人愿意用它，又有何用？我们可以在排行榜上宣称领先，却还没有让AI去治愈疾病，或找到在战场上获得绝对优势的新方法。”
 
 標籤：人工智能、英伟达、中美科技战、晶片、AI
-
-
----
-### 孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀
-
-*2026-12-26 21:43｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb74ab9ec2b00444fd82f3a0669f6b71e3d804c01423df5aaf4d67aff9c2b00e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月26日，在孟加拉国戈帕尔甘杰（Gopalganj）的公路上，流亡前总理哈西娜所属的人民联盟（Awami League）支持者们，正在举行抗议活动。 （法新社）</em></p>
-
-孟加拉 国被推翻并流亡海外的前总理哈西娜（Sheikh Hasina）说，她不会被死刑执行令吓倒，并将于星期一（12月28日）回国。孟加拉政府则批评她的计划是政治作秀。
-
-现年79岁的哈西娜在2024年8月一场由学生主导的起义推翻其政府后逃往印度。尽管她在缺席的审判中被判处死刑，她仍计划于星期一经由贝纳波尔（Benapole）陆路边境回国。
-
-哈西娜星期六（26日）在声明中再次否认因致命镇压示威者而被定罪的危害人类罪名，并直言：“死刑执行令吓不倒我。”
-
-她说：“针对我生命的企图已发生过无数次。每一次，全能真主的恩典和你们的爱都在支撑着我。没有任何力量能够将我与我的人民分开。”
-
-不过，孟加拉驻新德里最高专员公署新闻公使拉赫曼（Saidur Rahman）驳斥了哈西娜的声明，称她无法绕过司法程序、逮捕令和旅行规定，“没有人把她宣布回国的消息当真”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c7084a3fa49fca6ece5401b44ed5cf2fbdbe819c0fcef1a82b3e10d9a4f4556&q=75"></div><p align="center"><em>孟加拉成为中国歼-10CE战机最新买家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38826c55b4780c4289ed2ccc9e5c127b794ef9d950122b0b79fb52a3f48be824&q=75"></div><p align="center"><em>孟加拉拦截开往马国船只救出317人 包括罗兴亚难民</em></p>
-
-拉赫曼说，任何回国行动都必须遵循法律和外交程序，并强调印度与孟加拉的关系比哈西娜的政治前途更为重要。他预测，12月28日当天，哈西娜或其他流亡的人民联盟（Awami League）领袖都不会跨越边境。
-
-拉赫曼也指责哈西娜自己在国外安全度日，却鼓动基层支持者动员，将他们置于危险之中。
-
-约1万5000名人民联盟支持者星期六聚集在孟加拉南部的法里德布尔（Faridpur）县，部分示威者还手持砍刀并投掷汽油弹。这里是哈西娜的据点之一。
-
-由于哈西娜的支持者与安全部队近期发生致命冲突，孟加拉当局已加强贝纳波尔边境关卡周围的保安。
-
-哈西娜是孟加拉独立英雄谢赫·穆吉布·拉赫曼（Sheikh Mujibur Rahman）的女儿，曾主导孟加拉政坛数十年，在推动经济转型的同时，也日益严厉地打压政治反对派和异议人士。
-
-她的政治生涯始于民主运动倡议者，最终却在一场暴力起义中落幕。据联合国统计，这场起义造成多达1400人死亡。
-
-標籤：孟加拉、政治
 
 
 ---

@@ -1086,7 +1086,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215215010-251378988667fb5383583c396851f979-mobile.jpg&q=75"></div><p align="center"><em>南和延（Nam Hwayeon），〈順伊〉（Suni），2026年。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261215214742-05da6ea16f02fab7126282c710edac8a-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>佐佐木健（Sasaki Ken），〈Black Hole ＃Thumb hole〉（左，2019年）、〈Choco Pie〉（右，2026年）。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215214742-05da6ea16f02fab7126282c710edac8a-mobile.jpg&q=75"></div><p align="center"><em>佐佐木健（Sasaki Ken），〈Black Hole ＃Thumb hole〉（左，2019年）、〈Choco Pie〉（右，2026年）。（攝影／Jeon Byung Cheol，照片提供／Gwangju Biennale）</em></p>
 
 在柔美哀傷的冥想背後，藏著殘酷壓迫歷史中小人物的故事。藝術家從歷史裡殉教的女子李順伊出發。當時天主教在朝鮮被視為異端而遭迫害，許多信徒只能靠製作陶甕這類底層生計維生，暗中保持信仰。這是當初女性為了堅持信念，與整個朝鮮階級社會決裂的個人行動；而攝影作品中餅的意象，也像肉身跟皮膚一樣被眾人捧起獻祭。她不像陸揚訴諸奇觀偶像的身體感，而是以物質性的意象（陶罐的陳列）與喃喃如儀式的聲音，與觀眾的身體感官共鳴。值得注意的是，這件作品也沒有把歷史壓迫推到前台（說政權多壞、抵抗多厲害），而是先用柔性方式吸引觀眾注意、形塑體感，等閱讀文件背景，才會感受到社會的恐怖，以及女性對抗當時社會信仰、堅持信念的堅韌。關鍵是她用了一種高度鬆弛的布置方式，讓人先體驗溫柔氛圍，再感覺到悼念的不安與哀傷。
 

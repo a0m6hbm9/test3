@@ -1,3 +1,191 @@
+### 織田翔希母校來台交流　橫濱高校監督讚台灣投手 - 運動
+
+*2026-12-27 09:50｜華視新聞網*
+
+織田翔希母校來台交流 橫濱高校監督讚台灣投手
+
+關心棒球動態，近年最受矚目的日本高中畢業投手織田翔希，球速可以來到157公里，前陣子放棄旅美，跟日職讀賣巨人簽約。而這週他的母校橫濱高校來到台灣，跟穀保家商、平鎮高中交流切磋。監督村田浩明認為台灣的青棒投手，平均實力比日本還要出色，因此想要把握機會，讓選手吸取經驗。
+
+不到10度的氣溫下，依舊喊出氣勢，展現團結紀律。來自日本的神奈川青棒聯隊，來到台灣，週六先跟穀保家商切磋，雖然最後神奈川以0：1輸球，但先發左投小林鐵三郎，完投9局只失1分，飆出7次三振，把握機會累積經驗。
+
+神奈川聯隊監督村田浩明：「他們(穀保投手)的球速都能超過140公里，在同一支球隊有這麼多好投手，是日本沒有的情況，能和台灣第一名的球隊交手，真的很期待，也很高興有機會來到這裡。」
+
+神奈川聯隊投手小林鐵三郎：「感覺他們不管是對直球變速球，還是其他各種球路，都能做出很多應對，該怎麼說就是很難投，感受到很多的壓力。」
+
+包括小林，神奈川聯隊中有15位選手，來自今年明治神宮大會冠軍，橫濱高校。知名校友包括松阪大輔、近藤健介，還有剛跟讀賣巨人簽約的18歲火球男織田翔希，具備優良傳統。
+
+神奈川聯隊投手小林鐵三郎：「目前我是想走職棒這條路，靠打棒球一拚，橫濱高校的學長們，認真的態度都讓我很佩服，也一直當作學習的榜樣，學校裡有很棒的投手很優秀的球員，還有很多很棒的學長，所以我也想向他們學習，讓橫濱高校變得越來越強。」
+
+比完賽，拿出竹掃把清理休息室，才整齊離開球場。週日神奈川聯隊還要跟平鎮高中交流，才結束這趟台灣行。近年日本棒球實力維持高水準，基層培養是一大關鍵，透過實戰對抗，也給台灣青棒更多啟發。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113502.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116273.jpg&q=75"></div>
+
+標籤：棒球、投手、青棒、織田翔希、橫濱高校
+
+
+---
+### 女遭毆控沒報警如梁傑財案翻版　影廳：加強訓練 - 社會
+
+*2026-12-27 09:50｜華視新聞網*
+
+女遭毆控沒報警如梁傑財案翻版 影廳：加強訓練
+
+高雄市前鎮區一處百貨公司的電影院，日前發生攻擊事件！一名蔡姓女子勸阻在影廳內使用手電筒的男子，沒想到雙方爆發口角爭執，演變肢體衝突。蔡姓女子多處掛彩，更控訴影廳人員沒有協助報案，冷處理的態度宛如「梁傑財事件」翻版！對此業者回應，同仁未能第一時間報警，通報及應變流程還有精進空間。
+
+記者VS.當事人說：「(身上有哪些傷口)。」拉起袖子露出原本瘀青處，膝蓋上也有大片擦挫傷，蔡小姐沒想到看個電影，卻遭到攻擊。
+
+當事人說：「(手電筒)就閃了好幾下，然後那過程就閃到我跟阿姨的眼睛，所以我就電影結束之後我才跟他反映，(他)在影廳裡面很大聲說，對啊妳們就是正義魔人，然後我跟阿姨就轉頭跟他說，我們不是你才是，然後他就衝過來就直接抓住我的手肘。」
+
+兩隻腳受傷包紮，後腦杓也禿一塊，可見當下男子下手之重，事發就在12日，高雄市前鎮區百貨公司電影院，蔡小姐跟阿姨電影看到一半，前排有人使用手機，一名楊姓男子拿手電筒照射，散場後蔡姓女子只是上前反映，沒想到和楊姓男子發生爭執，進而演變肢體衝突，造成她頭部鈍挫傷耳鳴失眠等，決定提告。
+
+當事人說：「(我們從監視器畫面看到，那個打我的那個男生，離開的時候臉還在笑，(我)也不敢去人多的地方，然後有就是男子，比較高大的男生靠近我就會害怕。」
+
+近兩個禮拜生活在恐懼之中，蔡小姐更控訴，影廳人員沒有協助報案，民眾說：「有可能會覺得說，哎怎麼大家都那麼冷漠，怎麼沒有人來幫忙協助這樣子。」民眾說：「現場有糾紛了，你連報警你都沒有辦法幫忙的話，我會覺得這樣子，在消費起來的時候，會覺得有點疑慮啊。」
+
+業者回應當下考量，由顧客向警方陳述會更清楚，但同仁未能第一時間報警，通報及應變流程仍有精進空間，會加強教育訓練。
+
+公眾場所上演全武行，工作人員的冷處理，宛如梁傑財事件翻版，當事人身體很痛心也好冷。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116272.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116271.jpg&q=75"></div>
+
+標籤：毆打、受傷、電影院、攻擊
+
+
+---
+### 台鐵出軌「車廂猛震」　乘客憶驚魂：跑馬燈狂閃 - 社會
+
+*2026-12-27 09:50｜華視新聞網*
+
+台鐵出軌「車廂猛震」 乘客憶驚魂：跑馬燈狂閃
+
+這起台鐵新自強號脫軌意外，事發前的驚悚畫面，也隨之曝光，有乘客拍下來，當時列車劇烈顛簸，還伴隨刺耳的聲響，卻遲遲沒有停下來，甚至疑似在煞車後，又突然加速，嚇得車上乘客形容，出現人生跑馬燈，以為命都要沒了。
+
+手機鏡頭晃到幾乎看不清，車廂也不斷劇烈顛簸，車體還傳出異常的摩擦聲響，不少乘客嚇得驚呼出聲，站務人員說：「大家盡量往前面走那個天橋到第二月台。」
+
+站務人員趕緊引導乘客下車疏散，但眾人還是驚魂未定，有乘客剛好在「脫軌」的第9節車廂內，形容當下被嚇到出現人生跑馬燈，坦言在那一刻以為命都要沒了，不過他質疑，車廂都晃得這麼大力，可以理解不能馬上停車，但也持續開太久了吧。
+
+站務人員VS.消防人員說：「趕快下車不要再待在車上了很危險，來所有的乘客請你們下車往出口移動謝謝。」台南市消防及義消人員，第一時間趕抵現場，沿著車廂走道逐一檢視，並查明到底是哪裡出了問題。
+
+而在事發當時有乘客分享，自己在睡夢中被硬生生晃醒，乘客說：「我那時候在睡覺我，很明顯感受到有那個晃動感，然後後續有換乘其他車前往其他站，(有受傷嗎)沒有受傷沒有受傷。」
+
+也有人同樣坐在脫軌的車廂，完整經歷驚悚瞬間，乘客說：「(我是)在9車的乘客然後就是先聽到有一個很大的巨響，就是有壓著東西然後狂往前拖，然後當下是覺得，車子沒有減速的跡象，然後很可怕，剎車之後，本來想說應該停了，然後但它就是有，準備就是要站起來，結果它又突然加速。」
+
+台鐵緊急成立一級應變小組搶修，至於為何會突然脫軌？相關單位也要盡速調查釐清。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116271.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116168.jpg&q=75"></div>
+
+標籤：乘客、台鐵、出軌、新自強號
+
+
+---
+### 台鐵柳營站昨出軌1人腰挫傷送醫　原因調查中 - 社會
+
+*2026-12-27 09:50｜華視新聞網*
+
+台鐵柳營站昨出軌1人腰挫傷送醫 原因調查中
+
+台鐵新自強號昨(26)日下午3點多發生出軌事故！1輛132次列車行經台南柳營站時，第9車「轉向架」出軌，導致車廂下方嚴重受損，車上乘客全都得改搭區間車，不少人全都嚇壞了。其中還有一名女性因腰部挫傷送醫治療。台鐵成立一級應變小組後隨即展開搶修，預計在今(27)日早上恢復雙線通車，部分列車停駛。台鐵也表示受到影響的旅客，可在1年內完成退費。
+
+旅客說：「蛤，噢我的天啊。」旅客下車後驚魂未定，因為剛剛搭的這班火車，居然發生出軌事故，旅客說：「這邊有沒有，陷下去了。」車廂邊緣疑似出現破損，月台邊也能看到下方的轉向架，明顯偏離軌道。
+
+12月26日下午3點08分，一輛132次3000型自強號，在台南柳營站內，第9車轉向架出軌，台鐵隨即成立一級應變小組，通知機工電單位跟路警，到現場處理搶修，晚上6點08分，運安會同意放行後，總計動員搶修人員60人、怪手2輛、搶修車輛4輛，事故列車預計在夜間封鎖路線時全數拖離，預估27日5時30分前恢復雙線通車。
+
+台鐵副總經理劉雙火說：「因為那是3000型是新車，保養紀錄一定是沒問題的，現在我們要整個去了解一下它的，到底是什麼原因造成的，會有蒐集所有的資料去研判。」
+
+台南市長陳亭妃則發文表示，消防局同仁已會同台鐵人員進行處理，人員接駁由台鐵公司調動區間車，有一名65歲以上的女性民眾腰部受傷，已協助送往柳營奇美就醫，市府會持續掌握後續狀況，與台鐵及相關單位保持聯繫，盡全力協助處理。
+
+正值連假期間，民眾都想快樂出門、平安回家，究竟為何火車會出軌，還有待進一步調查釐清。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116168.jpg&q=75"></div>
+
+標籤：事故、台鐵、出軌、新自強號
+
+
+---
+### 解散8年翻紅！　韓團BESTie等4908天奪出道首冠 - 娛樂
+
+*2026-12-27 09:35｜華視新聞網*
+
+解散8年翻紅！ 韓團BESTie等4908天奪出道首冠
+
+韓國女團BESTie解散8年，靠著13年前推出的歌曲「戀愛的條件」奇蹟翻紅，洗腦的旋律搭配俏皮舞步，掀起全球模仿熱潮，就連被歌詞點名的韓星姜棟元，都罕見發文，向BESTie致意。隨著歌曲人氣不斷攀升，BESTie在出道4908天後，終於拿下出道以來首座音放冠軍，同一天晚上還首度登上KBS歌謠大祝祭的舞台，讓台灣粉絲相當感動，更集資5萬元，在聖誕節點亮台北101應援。
+
+韓國女團BESTie，出道13年第一次登上KBS歌謠大祝祭的舞台，而讓她們奇蹟翻紅在解散8年後重組的，正是2013年推出的歌曲戀愛的條件，洗腦旋律加上輕快俏皮的舞步，席捲全球也掀起模仿熱潮，歌詞中唱出理想行條件，希望個子高一點長得像姜棟元一點，連被點名的韓星姜棟元，都透過自創時尚品牌的官方社群平台，發布以這首歌為背景音樂的影片。
+
+這股翻紅熱潮，少不了台灣粉絲助攻，這首「戀愛的條件」在11月初就搶先韓國，登上台灣音樂串流平台每日排行榜冠軍，隨著歌曲人氣攀升，BESTie獲得韓國音樂節目「音樂銀行」初一位，拿下出道以來首座音放冠軍，同一天晚上更登上KBS歌謠大祝祭，從出道到迎來這一刻她們等了4908天，讓一路陪伴的台灣粉絲相當感動，還特地集資5萬元在聖誕節點亮台北101應援，這份跨海送出的心意也被成員們看見紛紛轉發，成員海嶺還驚喜用中文留言，這輩子第一次收到這麼棒的聖誕驚喜。
+
+不過風光重返舞台的背後並不容易，隊長蕙妍：「後來向公司索取帳單明細，才發現自己竟然背負了高達1億韓元（約新台幣250萬元）的債務。」成員海嶺：「後來想轉行找工作時，才發現自己的履歷只能填高中畢業。」
+
+成員們上節目談起一路走來的辛苦，為了追逐夢想在演藝圈打拚5年，不僅沒能走紅還背負債務忍不住紅了眼眶，如今總算苦盡甘來，當年沒能唱紅的歌曲，在13年後紅遍全球，讓4名成員重聚同台演出，等到當年期盼的掌聲和歡呼。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611273105994.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116262.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116261.jpg"></div>
+
+標籤：台北101、女團、應援、BESTie
+
+
+---
+### 馬刺.尼克重演總冠軍賽戲碼　「斑馬」領軍砍41分 - 運動
+
+*2026-12-27 09:30｜華視新聞網*
+
+馬刺.尼克重演總冠軍賽戲碼 「斑馬」領軍砍41分
+
+另外一場NBA耶誕大戰，則是重演了上個賽季「總冠軍賽」的戲碼。由聖安東尼克馬刺作客踢館紐約尼克，當家球星文班亞馬全場攻下41分，決勝第4節包辦了18分，帶領馬刺93比91成功復仇。然而在比賽中，尼克的中鋒唐斯(Karl-Anthony Towns)為了阻止他投籃、多次「撲防」，導致「斑馬」兩度踩到腳扭傷，在賽後引發球迷們討論。
+
+耶誕大戰場場精彩，馬刺跟尼克重演上一季，爭搶總冠軍的戲碼，Victor Wembanyama一心雪恥，先賞給Karl-Anthony Towns一記麻辣火鍋，再當一下進攻萬花筒。
+
+賽事主播說：「他猶豫了一下是否要跳投，接著直接拔起來命中，大空檔三分出手，Wembanyama回敬一球。」
+
+開賽就火力上膛的Wemby，半場就轟進17分，帶著馬刺，整場比賽大多是領先的那一方，「法國怪物」遠投近切、怎樣都弄得進，也讓對位防守的球員頭很痛，只能想辦法犯規阻擋，卻差點出事。
+
+賽事主播說：「Vassell回傳Wemby，在Towns頭上出手，Towns領到本場第3次犯規。」
+
+第三節還剩五分多鐘，Wembanyama想要來個中距離跳投，尼克的KAT跳上前防守，沒有留給他「落地空間」，直接被裁判認定，這是一級惡意犯規。
+
+「斑馬」扭傷之後看起來好痛，不斷抓著左腳踝，隨後罰完球，就暫時退場、回到休息室。不過他的身體跟鐵打的一樣，過沒幾分鐘，再度回到場上，還化悲憤為力量。
+
+賽事主播說：「Castle往上一拋，『斑馬』用左手空中接力，安全落地，這是這兩支球隊，從總冠軍賽第5戰後首度交手，Vassell沒放進，但Wembanyama從後面飛身補籃。」
+
+紐約大蘋果，很努力在第四節追分，一度將比分扳平，但是「法國怪物」鐵了心，不想讓勝利溜走，他在第4節，單節就有18分4籃板的表現，還有致勝的四分打、把Towns打到六犯畢業，整場狂轟了41分，直接粉碎尼克逆轉美夢，最終比數93比91，馬刺雪恥成功。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116262.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116261.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116263.jpg&q=75"></div>
+
+標籤：NBA、籃球、尼克、馬刺
+
+
+---
+### 馬年交棒給羊年！　大阪通天閣舉行生肖交接儀式 - 國際
+
+*2026-12-27 09:25｜華視新聞網*
+
+馬年交棒給羊年！ 大阪通天閣舉行生肖交接儀式
+
+日本大阪知名景點通天閣，在25日舉行了一年一度的生肖交接，現場還請來退役職棒選手和一名主播，分別代表馬年和羊年，宣讀融入諧音哏的新年賀詞。
+
+除了兩位名人，主辦單位還找來阪神賽馬場的明星小馬，以及來自大阪府堺市的一隻綿羊，在台上亮相，順利完成生肖交接。共同社報導，通天閣的生肖交接儀式，從1956年延續至今，是祈求新年幸福與繁榮的例行活動。
+
+日本退役職棒選手糸井嘉男：「這一年『馬上』就過完了，多虧了大家一切都馬到成功。」
+
+日本自由主播當麻陽香：「希望新的一年能成為，宛如羊毛般溫暖，喜氣『羊羊』的一年。」
+
+標籤：日本、生肖、大阪、羊年、馬年、通天閣
+
+
+---
 ### 寒流騎車更冷！　戶外8度　「催到60」體感恐只剩2度 - 生活
 
 *2026-12-27 09:10｜華視新聞網*
@@ -40,114 +228,6 @@
 
 
 ---
-### 奈及利亞發耶誕節食物再傳踩踏　20人喪命 - 國際
-
-*2026-12-27 09:05｜華視新聞網*
-
-奈及利亞發耶誕節食物再傳踩踏 20人喪命
-
-奈及利亞東北部包奇州的政府大樓26日舉辦耶誕活動，大批民眾聚集領取食物，沒想到卻發生踩踏事件，造成至少20人死亡、多人受傷。
-
-據當地州長表示，當時大批人群推擠往前衝，大門甚至被擠壞了，20名婦女失去性命。這是奈及利亞最近因發放耶誕節食物發生的第2起踩踏意外。另外，南部城市卡拉巴一場耶誕慈善活動也發生踩踏事故，導致19人喪命。
-
-標籤：耶誕節、喪命、奈及利亞、踩踏
-
-
----
-### 台南「耶誕老人屋」掀打卡潮　屋主不堪亂象無奈拆 - 生活
-
-*2026-12-27 09:05｜華視新聞網*
-
-台南「耶誕老人屋」掀打卡潮 屋主不堪亂象無奈拆
-
-台南有一處「耶誕老人屋」，氛圍十足變身民眾打卡熱點，不過也衍伸交通亂象。
-
-台南安平一處民宅外牆爬滿了「充氣耶誕老人」，原來這是屋主為了滿足女兒的耶誕願望布置的，不過意外變成了民眾的打卡好去處，卻也產生停車亂象，民眾大聲聊天也造成住戶困擾，對此，屋主曾經多次喊話勸導但成效不彰，原先規劃展示到農曆年前，只好提前在26日熄燈全數裝飾拆除。
-
-標籤：台南、亂象、房屋、耶誕老人、打卡
-
-
----
-### 寒潮冰封東亞！　數千公里「冷平流雲系」超震撼 - 氣象
-
-*2026-12-27 09:05｜華視新聞網*
-
-寒潮冰封東亞！ 數千公里「冷平流雲系」超震撼
-
-寒流來襲，包含台灣在內，東亞多地都受到這波寒潮影響。
-
-從衛星雲圖就可以看見，這波強烈冷空氣從亞洲大陸南下橫掃東亞，朝鮮半島、日本，黃海、東海及日本海上空出現密集排列數千公里的冷平流雲系，景象相當壯觀。
-
-標籤：寒流、冷空氣、寒潮
-
-
----
-### 凍未條！　最強寒流發威　昨竹苗體感溫度剩3度 - 氣象
-
-*2026-12-27 09:05｜華視新聞網*
-
-凍未條！ 最強寒流發威 昨竹苗體感溫度剩3度
-
-這2天真的可以明顯感受到，天氣真的是好冷好凍！現在即時影像看到的是台北市區的景色，昨(26)日下半天開始，雨已經慢慢趨緩下來，不過還是非常冷，尤其是今(27)日和明(28)日清晨，可以說是最冷的時候，雖然作為指標的台北市中正區，氣溫最低是在11度，不過很多地方低溫已經下探10度，而且部分地區體感溫度在昨(26)日，甚至已經不到3度。
-
-先來看到今(27)日清晨最低溫出現在哪裡？馬祖6點50分最低溫來到6度，不過這次寒流影響，不只有這些地方，全台都有感，氣象署也是持續發布低溫特報，可以看到今(27)日清晨低溫，藍綠色區塊只有10度或10度以下，尤其北部和宜蘭深藍色空曠地區，甚至會來到6度以下低溫。明(28)日白天雖然氣溫就會回升，但是清晨輻射冷卻的關係，可以看到北部深藍色地區更多了，這些空曠地區都會出現不到6度的低溫。那昨(26)日在太平山和拉拉山都已經出現降雪和冰霰，今(27)日清晨北部、宜蘭海拔1500到2000公尺以上山區，還有各地3000公尺以上高山，還是有局部冰霰或零星降雪的機會，不過隨著水氣減少，今(27)日白天開始，降雪機率就會下降。
-
-從溫度趨勢來看，今(27)日北部和宜蘭地區一整天高溫不會超過13度，就連中南部地區，高溫也不會超過18度。而且明(28)日清晨還會再冷一波，北部宜蘭留意部分地區會出現6度以下低溫。明(28)日白天氣溫開始回升，尤其週四跨年當天的白天，全台高溫在24到26度，不過夜晚到元旦，又有一波冷空氣南下，雖然沒有這一波冷，但還是可能達到冷氣團等級。
-
-降雨方面，今(27)日剩下中部以北和南部山區，雲量比較多，有機會下一點零星雨。明(28)日水氣更少，幾乎全台都可以看到陽光。不過週二開始水氣又會增加，中部以北和東半部地區，降雨機率又要增加。週四跨年到週六，北部和東半部還是要留意，會有短暫雨的情形。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116256.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116247.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116230.jpg"></div>
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
-### 台北站擠爆「寒冬中等車」　高鐵深夜發文致歉 - 生活
-
-*2026-12-27 09:00｜華視新聞網*
-
-台北站擠爆「寒冬中等車」 高鐵深夜發文致歉
-
-連假期間高鐵再度湧現搭車人潮，昨(26)日台北站再度塞爆，高鐵深夜致歉了。
-
-高鐵台北站昨(26)日湧現搭車潮，大廳與乘車入口大量民眾拖著行李箱等候，高鐵加速疏運緊急加開8833車次，並在深夜時刻發文致歉，表示連假出遊潮加上非預期狀況導致壅塞，讓旅客在寒冬中等候多時感到非常抱歉。
-
-標籤：人潮、高鐵、連假、致歉
-
-
----
-### 台鋼雄鷹簽下日籍洋投阿部翔太　豪言奪首座總冠軍 - 運動
-
-*2026-12-27 08:35｜華視新聞網*
-
-台鋼雄鷹簽下日籍洋投阿部翔太 豪言奪首座總冠軍
-
-中職台鋼雄鷹隊宣布好消息，成功簽下日籍洋投阿部翔太。
-
-台鋼雄鷹深夜宣布消息，宣布簽下曾效力日職歐力士猛牛的投手阿部翔太，在2027球季將披上87號戰袍。阿部翔太曾在台鋼雄鷹與捷克隊的交流賽登板，連續飆出7顆三振讓教練團讚嘆不已，當時總教練洪一中還對阿部喊話明年見，而阿部也喊話要幫助台鋼雄鷹奪下隊史第一座總冠軍。
-
-標籤：棒球、中職、台鋼雄鷹、阿部翔太
-
-
----
-### 北海道暴雪亂交通　204航班取消.乘客滯留機場 - 國際
-
-*2026-12-27 08:35｜華視新聞網*
-
-北海道暴雪亂交通 204航班取消.乘客滯留機場
-
-受強勁冷空氣影響，日本海沿岸地區今(27)日持續降下大雪，截至當地時間早上6點，札幌降下57公分積雪，大雪也導致超過200個航班被取消。
-
-新千歲機場大廳乘客大排長龍，許多人不得不在機場過夜。日本航空截至昨(26)晚8點，共有109個航班被取消，全日空也有95個航班被取消，連接札幌和新千歲機場的快速機場列車服務，也取消了至少120班次。
-
-標籤：北海道、日本、停航、暴雪
-
-
----
 ### 交棒首日　王惠美.陳素月.謝衣鳯同框零交流 - 政治
 
 *2026-12-26 20:00｜華視新聞網*
@@ -164,11 +244,11 @@
 
 陳素月也表示，感謝王惠美過去的付出，未來縣政推動也會聽取她的意見，不過新舊任縣長交棒後首度同框，幾乎零互動，成了法會之外的焦點。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611223103957.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611223103957.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610123088922.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610123088922.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115766.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115766.jpg&q=75"></div>
 
 標籤：彰化、陳素月、王惠美、謝衣鳯
 
@@ -178,7 +258,7 @@
 
 *2026-12-26 19:55｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116203.jpg"></div><p align="center"><em>中覬覦台先進晶片 紐時揭「3手法」盜獵技術</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116203.jpg&q=75"></div><p align="center"><em>中覬覦台先進晶片 紐時揭「3手法」盜獵技術</em></p>
 
 輝達執行長黃仁勳爆發婚外情風波，又扯上晶片走私，如今美國總統川普即將簽署，國會通過的晶片出口管制法案。而先進晶片的主要生產來源台灣，也無法在這場科技大戰當中置身事外，紐約時報25日報導，揭露中國除了透過走私，還藉由吸收間諜、人頭公司等手法，試圖獲得台灣的先進半導體技術。
 
@@ -192,9 +272,9 @@
 
 紐約時報日前另一則報導，還點名輝達長期夥伴美超微，成為走私一大後門。官員和相關專家分析，未來中國的手段，可能還會更有「創意」。如今各界緊盯，經常把「和中國關係好」掛在嘴邊的川普，管制晶片出口是否要「玩真的」。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611163101699.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611163101699.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2b/8c/5a/4b/2b8c5a4b89c2e54c3ff2a6859a3e7ee9.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F8c%2F5a%2F4b%2F2b8c5a4b89c2e54c3ff2a6859a3e7ee9.webp&q=75"></div>
 
 標籤：中國、晶片、盜獵
 
@@ -218,7 +298,7 @@
 
 面對中共小動作頻頻，我方嚴密監控海空動態，全面提高警覺嚴陣以待。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116200.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116200.jpg&q=75"></div>
 
 標籤：中國、經濟學人、蟒蛇戰略
 
@@ -242,9 +322,9 @@
 
 金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107400.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107128.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
 
 標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
 
@@ -276,13 +356,27 @@
 
 雲林縣農業處副處長蔡耿宇說：「獼猴入侵，不要去餵食，不要去接觸，盡速通報在地公所及縣府農業處。」，猴群頻頻下山侵擾，甚至出現攻擊行為，如今更直接衝上大馬路逛大街，雲林縣農業處也提醒，民眾遇到猴群不要餵食，以免讓猴群養成依賴習慣，危及用路人安全。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612063109080.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109080.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116171.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116171.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116169.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116169.jpg&q=75"></div>
 
 標籤：猴子、雲林、馬路、闖
+
+
+---
+### 耶誕停火結束1小時...俄飛彈襲烏克蘭基輔釀1死 - 國際
+
+*2026-12-27 09:55｜華視新聞網*
+
+耶誕停火結束1小時...俄飛彈襲烏克蘭基輔釀1死
+
+烏克蘭與俄羅斯的耶誕停火，在台灣時間26日早上到期，而在停火結束後不久，俄方立刻發射飛彈攻擊烏克蘭首都基輔。
+
+烏克蘭總統澤倫斯基指控，俄方在停火結束後，不到1小時便發動這次攻擊，根據他的說法，俄軍發射11枚彈道飛彈，其中還包括北韓製的飛彈，還有數十架無人機攻擊能源設施，導致3千位基輔居民沒有暖氣可用。
+
+標籤：烏克蘭、俄羅斯、飛彈、攻擊、俄烏戰爭
 
 
 ---
@@ -302,11 +396,11 @@
 
 技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110477.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110477.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612263116064.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116064.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/23/53/56/58/235356586a11cd2a8ba0c189de3db335.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F53%2F56%2F58%2F235356586a11cd2a8ba0c189de3db335.webp&q=75"></div>
 
 標籤：尾牙、獎金、紅包、技嘉、葉培城、華莎
 
@@ -316,7 +410,7 @@
 
 *2026-12-24 14:07｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c4/19/f8/7e/c419f87ea52fb6adeaa2a1c76622f5d5.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"></div>
 
 磊山保經2026年在企業治理、財務管理、數位創新、人才培育、品牌傳播及社會責任等領域，共獲16項獎項及認證肯定，自2010年創立以來累計達160項。來自不同領域的肯定，不僅展現磊山各部門的專業實力，也反映企業多元且均衡發展的經營成果，其中，記錄《你 我 我們音樂會》的微電影《讓愛，成為彼此的光》，於12月22日獲頒「2026第十屆台北金鵰微電影展」網路最佳人氣獎，也是本屆唯一獲獎的保經公司。
 
@@ -332,17 +426,31 @@
 
 磊山持續將企業的專業與資源轉化為社會影響力，讓企業成長與社會共好相互成就。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/48/32/02/12/483202128bfa0f74ab3447eb1332f238.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F48%2F32%2F02%2F12%2F483202128bfa0f74ab3447eb1332f238.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5a/61/e9/18/5a61e91855291b9e7f00e378bc16f5bc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F61%2Fe9%2F18%2F5a61e91855291b9e7f00e378bc16f5bc.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110527.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110285.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109458.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
 
 標籤：公益
+
+
+---
+### 寒潮冰封東亞！　數千公里「冷平流雲系」超震撼 - 氣象
+
+*2026-12-27 09:05｜華視新聞網*
+
+寒潮冰封東亞！ 數千公里「冷平流雲系」超震撼
+
+寒流來襲，包含台灣在內，東亞多地都受到這波寒潮影響。
+
+從衛星雲圖就可以看見，這波強烈冷空氣從亞洲大陸南下橫掃東亞，朝鮮半島、日本，黃海、東海及日本海上空出現密集排列數千公里的冷平流雲系，景象相當壯觀。
+
+標籤：寒流、冷空氣、寒潮
 
 
 ---
@@ -362,11 +470,11 @@
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116142.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116142.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -376,25 +484,25 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -468,33 +576,37 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116230.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116230.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116229.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116229.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
 
 ---
-### 台鐵新自強號台南柳營站出軌　陳亭妃：全力協助 - 政治
+### 凍未條！　最強寒流發威　昨竹苗體感溫度剩3度 - 氣象
 
-*2026-12-26 18:05｜華視新聞網*
+*2026-12-27 09:05｜華視新聞網*
 
-台鐵新自強號台南柳營站出軌 陳亭妃：全力協助
+凍未條！ 最強寒流發威 昨竹苗體感溫度剩3度
 
-台鐵132次3000型自強號列車，今(26)日下午在台南市柳營站發生出軌事故，導致車廂連接處偏移、月台上散落許多磁磚，不只嚇壞不少旅客，還讓1名女性民眾腰部挫傷、送醫治療。火車暫時改以東正線單線雙向行車，現場以時速5公里慢速行駛，台鐵也隨即成立一級應變小組進行搶修，但詳細的事故原因還有待調查釐清。對此，台南市長陳亭妃則表示，市府會持續掌握後續狀況，盡全力協助處理。
+這2天真的可以明顯感受到，天氣真的是好冷好凍！現在即時影像看到的是台北市區的景色，昨(26)日下半天開始，雨已經慢慢趨緩下來，不過還是非常冷，尤其是今(27)日和明(28)日清晨，可以說是最冷的時候，雖然作為指標的台北市中正區，氣溫最低是在11度，不過很多地方低溫已經下探10度，而且部分地區體感溫度在昨(26)日，甚至已經不到3度。
 
-旅客驚魂未定，紛紛拿起手機，拍向火車底部，台鐵今日下午發生出軌事故，132次3000型新自強號，第9車轉向架出軌，車上旅客也被引導轉乘其他車次，旅客拍下的畫面顯示，車廂的連接處出現變形、明顯偏移，月台上也有不少磁磚散落，還有顯示器直接被震落，台鐵隨即成立一級應變小組，已通知機工電單位跟路警，到現場處理並進行搶修。
+先來看到今(27)日清晨最低溫出現在哪裡？馬祖6點50分最低溫來到6度，不過這次寒流影響，不只有這些地方，全台都有感，氣象署也是持續發布低溫特報，可以看到今(27)日清晨低溫，藍綠色區塊只有10度或10度以下，尤其北部和宜蘭深藍色空曠地區，甚至會來到6度以下低溫。明(28)日白天雖然氣溫就會回升，但是清晨輻射冷卻的關係，可以看到北部深藍色地區更多了，這些空曠地區都會出現不到6度的低溫。那昨(26)日在太平山和拉拉山都已經出現降雪和冰霰，今(27)日清晨北部、宜蘭海拔1500到2000公尺以上山區，還有各地3000公尺以上高山，還是有局部冰霰或零星降雪的機會，不過隨著水氣減少，今(27)日白天開始，降雪機率就會下降。
 
-聲源：台鐵副總經理劉雙火說：「保養紀錄一定是沒問題的，現在我們要整個去了解一下它的，到底是什麼原因造成的，會有蒐集所有的資料去研判。」，台南市長陳亭妃則發文表示，消防局同仁已會同台鐵人員進行處理，人員接駁由台鐵公司調動區間車，有一名65歲以上的女性民眾腰部受傷，已協助送往柳營奇美就醫，市府會持續掌握後續狀況，與台鐵及相關單位保持聯繫，盡全力協助處理。
+從溫度趨勢來看，今(27)日北部和宜蘭地區一整天高溫不會超過13度，就連中南部地區，高溫也不會超過18度。而且明(28)日清晨還會再冷一波，北部宜蘭留意部分地區會出現6度以下低溫。明(28)日白天氣溫開始回升，尤其週四跨年當天的白天，全台高溫在24到26度，不過夜晚到元旦，又有一波冷空氣南下，雖然沒有這一波冷，但還是可能達到冷氣團等級。
 
-旅客說：「被延誤了大概有四十到五十分鐘喔，從天橋那邊看下去是看到他們有，那個火車那邊有出軌的狀況。」，正值連假期間，民眾都想快樂出門、平安回家，火車究竟為何發生出軌意外，詳細的事故原因，還有待台鐵進一步調查釐清。
+降雨方面，今(27)日剩下中部以北和南部山區，雲量比較多，有機會下一點零星雨。明(28)日水氣更少，幾乎全台都可以看到陽光。不過週二開始水氣又會增加，中部以北和東半部地區，降雨機率又要增加。週四跨年到週六，北部和東半部還是要留意，會有短暫雨的情形。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116098.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116256.jpg&q=75"></div>
 
-標籤：台南、台鐵、出軌、陳亭妃、新自強號
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116247.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116230.jpg&q=75"></div>
+
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -526,10 +638,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116111.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116111.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116109.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116109.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

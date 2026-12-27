@@ -142,7 +142,7 @@
 
 *2026-12-26 07:33｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2FPIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg&q=75"></div>
 
 KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
 
@@ -184,7 +184,7 @@ Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 
 
 *2026-12-26 04:17｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KCH-IPD-ERAMIN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KCH-IPD-ERAMIN.jpg&q=75"></div>
 
 KUCHING, 26 Dis: Seorang lelaki berusia 33 tahun ditahan polis selepas disyaki memiliki dadah jenis Erimin 5 seberat 31.40 gram dalam operasi di Jalan Song di sini, kelmarin.
 
@@ -202,33 +202,25 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 
 ---
-### 国家元首谕令巫统部长留任 安华：维护政治经济稳定
+### Dua lelaki ditahan curi bateri lori di Betong
 
-*2026-12-26 03:22｜Wee Sing Chia*
+*2026-12-26 12:49｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T200041.844.jpg&q=75"></div>
 
-（浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
+BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
 
-他表示，该谕令体现了陛下的英明，充分考虑到政治稳定、经济管理以及人民福祉的重要性。
+Ketua Polis Daerah Betong, Superintendan Irwan Saimi berkata, kedua-dua suspek berusia 19 dan 20 tahun itu ditahan di lokasi berasingan hasil tindakan susulan dan siasatan polis.
 
-他指出，国家元首所作出的明确谕令应获得正面回应，并强调，政治稳定是确保国家持续发展，以及维护经济稳定的重要基础。
+“Kejadian dipercayai berlaku kira-kira jam 8 pagi apabila seorang pekerja mendapati penghadang bateri lori terbuka dan mempunyai kesan umpilan.
 
-“对于国家元首苏丹依布拉欣陛下所作出的明确谕令，我们应当给予正面回应。陛下展现了英明的领导，充分考量国家对政治稳定、良好经济管理，以及社会福利与福祉的需求。”
+“Kecurian itu menyebabkan kerugian dianggarkan sebanyak RM350,” katanya dalam kenyataan hari ini.
 
-他说，有时候，政治领袖在权力争夺过程中，往往忽略了人民所面对的问题，而与许多政局动荡、经济局势不明朗的国家相比，马来西亚能够保持稳定，是非常重要的。
+Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.30 pagi hingga 11.20 pagi pada hari sama.
 
-另一方面，针对早前提交辞职信的部长及副部长去留问题，安华表示，相关决定将暂缓处理，以给予有关人士时间，在近期内最终确定各自的立场。
+“Maklumat yang diperoleh daripada suspek turut membantu polis menemukan dan merampas semula bateri yang dicuri.
 
-安华指出，他尊重所有内阁成员的立场，包括来自巫统的部长，并强调，对于他们在政府任职期间的工作表现及合作关系，他并无任何不满。
-
-“陛下审阅后指出，除了目前合法受委的副首相职位，即由来自砂拉越、代表砂盟（GPS）的拿督斯里法迪拉担任之外，其余相关职位则悬空。”
-
-“我当然会遵从陛下的谕令。我希望政府能够保持稳固与团结，也希望所有人能够如常继续参与政府运作。”
-
-对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
-
-此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
+“Kedua-dua suspek akan dibawa ke mahkamah esok, 27 Disember, bagi permohonan reman untuk membantu siasatan lanjut,” tegasnya.-TVS
 
 
 ---
@@ -348,25 +340,33 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 
 ---
-### Dua lelaki ditahan curi bateri lori di Betong
+### 国家元首谕令巫统部长留任 安华：维护政治经济稳定
 
-*2026-12-26 12:49｜TVS*
+*2026-12-26 03:22｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T200041.844.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
 
-BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
+（浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
 
-Ketua Polis Daerah Betong, Superintendan Irwan Saimi berkata, kedua-dua suspek berusia 19 dan 20 tahun itu ditahan di lokasi berasingan hasil tindakan susulan dan siasatan polis.
+他表示，该谕令体现了陛下的英明，充分考虑到政治稳定、经济管理以及人民福祉的重要性。
 
-“Kejadian dipercayai berlaku kira-kira jam 8 pagi apabila seorang pekerja mendapati penghadang bateri lori terbuka dan mempunyai kesan umpilan.
+他指出，国家元首所作出的明确谕令应获得正面回应，并强调，政治稳定是确保国家持续发展，以及维护经济稳定的重要基础。
 
-“Kecurian itu menyebabkan kerugian dianggarkan sebanyak RM350,” katanya dalam kenyataan hari ini.
+“对于国家元首苏丹依布拉欣陛下所作出的明确谕令，我们应当给予正面回应。陛下展现了英明的领导，充分考量国家对政治稳定、良好经济管理，以及社会福利与福祉的需求。”
 
-Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.30 pagi hingga 11.20 pagi pada hari sama.
+他说，有时候，政治领袖在权力争夺过程中，往往忽略了人民所面对的问题，而与许多政局动荡、经济局势不明朗的国家相比，马来西亚能够保持稳定，是非常重要的。
 
-“Maklumat yang diperoleh daripada suspek turut membantu polis menemukan dan merampas semula bateri yang dicuri.
+另一方面，针对早前提交辞职信的部长及副部长去留问题，安华表示，相关决定将暂缓处理，以给予有关人士时间，在近期内最终确定各自的立场。
 
-“Kedua-dua suspek akan dibawa ke mahkamah esok, 27 Disember, bagi permohonan reman untuk membantu siasatan lanjut,” tegasnya.-TVS
+安华指出，他尊重所有内阁成员的立场，包括来自巫统的部长，并强调，对于他们在政府任职期间的工作表现及合作关系，他并无任何不满。
+
+“陛下审阅后指出，除了目前合法受委的副首相职位，即由来自砂拉越、代表砂盟（GPS）的拿督斯里法迪拉担任之外，其余相关职位则悬空。”
+
+“我当然会遵从陛下的谕令。我希望政府能够保持稳固与团结，也希望所有人能够如常继续参与政府运作。”
+
+对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
+
+此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
 
 
 ---

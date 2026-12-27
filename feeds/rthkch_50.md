@@ -2,7 +2,7 @@
 
 *2026-12-27 08:36*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882966_1_20261227083635.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>夏蘭特為曼城建功。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882966_1_20261227083635.jpg&q=75"></div><p align="center"><em>夏蘭特為曼城建功。（路透社）</em></p>
 
 英格蘭超級聯賽在拆禮物日上演多場賽事，侯城主場逼和利物浦1:1。 上半場補時階段，麥卡里士打接應隊友傳送後，頭槌破網，協助客軍先開紀錄。換邊後，艾根右腳射入，為侯城扳平一球。雙方之後再無進帳，握手言和。 曼城作客2:1擊敗紐卡素。開賽17分鐘，曼城前鋒夏蘭特接應隊友傳送，為球隊先建一功。去到41分鐘，積及梅菲把握機會，為主隊扳平比數。不過，比數很快就被打破，杜古在夏蘭特的助攻下，為客軍再入一球，最終以2:1奠定勝局。 積分榜，曼城賽後以34分排第2，落後踢少一場、榜首的阿仙奴3分。白禮頓33分排第3，利物浦30分緊隨其後。
 
@@ -12,7 +12,7 @@
 
 *2026-12-27 08:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882965_1_20261227082436.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882965_1_20261227082436.jpg&q=75"></div>
 
 截至早上7時半，天文台錄得最低氣溫8.8度，是入冬以來的最低紀錄。（天文台網頁圖片）
 
@@ -24,7 +24,7 @@
 
 *2026-12-27 07:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882963_1_20261227075902.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>霜凍警告取消</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882963_1_20261227075902.jpg&q=75"></div><p align="center"><em>霜凍警告取消</em></p>
 
 天文台在上午7時45分，取消霜凍警告特別報告。
 
@@ -34,7 +34,7 @@
 
 *2026-12-27 07:22*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882960_1_20261227072245.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>強烈季候風信號生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882960_1_20261227072245.jpg&q=75"></div><p align="center"><em>強烈季候風信號生效</em></p>
 
 天文台在早上7時15分發出強烈季候風信號，預料本港吹偏北強風，平均風速每小時超過四十公里，陣風間中達烈風程度。 另外，寒冷天氣警告及霜凍警告同時生效。
 

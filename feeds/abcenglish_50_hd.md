@@ -28,7 +28,7 @@ The movements came as speculation grew that the US could launch an operation to 
 
 
 ---
-### Helicopter flights in 47C heat no stress for these new rangers
+### Female rangers' unrivalled knowledge playing key role in feral pig fight
 
 *2026-12-27 00:00｜Natasha Clark*
 
@@ -98,11 +98,11 @@ ACT police say two schools in Canberra's south have been broken into and extensi
 
 
 ---
-### Live: Australia rocked by double-strike as Smith falls to freakish catch
+### Live: Australia in big trouble as spectacular grab lights up day two
 
 *2026-12-26 22:42｜Chris De Silva and Henry Hanson*
 
-Steve Smith and Cameron Green are both dismissed in quick succession as New Zealand gets on top of Australia early on day two. Follow live.
+Josh Inglis is dismissed late in the morning session and Steve Smith removed by a brilliant catch to have New Zealand well on top of Australia on day two of the Boxing Day Test. Follow live.
 
 標籤：Cricket、Sport
 
@@ -138,7 +138,7 @@ A tropical low is expected to intensify into a cyclone this afternoon before mak
 
 
 ---
-### Locals, visitors told to leave early as Wimmera faces catastrophic fire day
+### Locals, visitors urged to leave Wimmera before catastrophic fire day
 
 *2026-12-26 21:25｜Melissa Brown*
 
@@ -198,7 +198,7 @@ An injury scare to captain Joe Root was the one lowlight of a solid opening day 
 
 
 ---
-### Tribeca Loyal leads Sydney Hobart, two retirements on race's second day
+### Lightning strike knocks out Sydney Hobart hopeful, as Tribeca Loyal leads fleet
 
 *2026-12-26 20:34｜Adam Langenberg*
 
