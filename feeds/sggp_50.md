@@ -146,11 +146,43 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 推动越南商品走向世界需要的不仅是订单
+
+*2026-12-27 08:00*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-ket-noi-giao-thuong-ung-dung-so-trong-thuong-mai-dien-tu-9057981-4818.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>广义省举办通过关键意见领袖（KOL）支持企业、合作社将产品上架TikTok Shop平台的活动。图自越通社</em></p>
+
+据越通社报道，向海外开展线上销售要求企业深入理解市场、制定契合的营销策略并实现高效运营。不同的市场需要采取差异化的切入方式与销售组织模式。
+
+Mr. Phin品牌诞生于2021年，依托拥有超过30年咖啡生产经验的芳薇咖啡。该品牌于2025年9月开设美国TikTok Shop店铺。自2026年5月起，企业在“Beyond Vietnam - 越南商品启航”倡议下加大业务拓展力度，并于2026年5月22日收获首笔订单。
+
+由于罗布斯塔咖啡浓郁的口感与部分美国消费者习惯的清淡阿拉比卡咖啡不同，企业必须主动推介越南滴漏咖啡的风味与冲泡方式。据企业数据显示，经过约5个月的运营，Mr. Phin共开展了276场直播，斩获近1000笔订单，总交易额约1.5万美元。
+
+OnPoint高级销售总监香段认为，企业需要打造有说服力的品牌故事，并采用恰当的传播方式。
+
+VIFON通过传统分销渠道在美国市场深耕了约30年。自2026年初起，该企业发力线上渠道，于5月开设美国TikTok Shop店铺。VIFON美国市场电商部负责人阮英豪表示，短视频有助于消费者直观了解蟹肉粉丝的烹饪方法与独特风味。
+
+在中国市场，MVOT携手本土内容创作者通过直播试销冷冻榴莲。仅一周时间，企业便收获近4000笔订单，折合重量约15吨。MVOT代表陈氏丹青表示，中国消费者已熟知马来西亚和泰国榴莲，而越南品牌的知名度仍相对较低。为此，企业在视觉形象、包装设计、产区故事、质量把控及完善出口资质等方面加大了投入。
+
+FADO选取去皮青椰和钻石椰作为切入点试水中国市场。2025年11月至2026年7月，企业共售出约143096个椰子；店铺在开业近两个月后即达成1000笔订单。
+
+FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直播，既展示越南原料产区，又与中国买家实时互动。他同时提醒，企业必须做好货源、库存、包装和配送等环节的充分准备，以满足市场需求。
+
+线上出口要求企业在市场调研、产品、定价、法律文件、库存管理、物流运输以及客户服务等方面做好全方位准备。对于食品类商品，企业还须严格满足食品安全、商品标签、储存保鲜、进口准入条件等要求，并充分核算营销、运费及退换货成本。
+
+在越南和泰国提供电商服务的OnPoint表示，其拥有超过800名员工，为300多个品牌提供陪跑服务。不过，外包服务并不能替代企业自身在产品质量、货源供应以及兑现客户承诺方面所应承担的责任。
+
+越南电子商务与数字经济局局长黎黄莺认为，开展线上出口的企业必须满足法律合规要求、确保产品质量、提升数字技能并构建相匹配的物流体系。首笔订单只是起步的里程碑；真正的经营成效还取决于妥投率、运营成本、利润率以及客户复购能力。实现可持续发展离不开稳定的供应链保障和留住客户的能力。
+
+標籤：越南商品、世界、线上出口、跨境电商、TikTok Shop、Mr. Phin、芳薇咖啡、VIFON、MVOT、FADO
+
+
+---
 ### 2027 APEC“越南年”：越南旅游业迎来突破发展新机遇
 
 *2026-12-27 07:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-pho-co-hoi-an-tap-nap-du-khach-ngay-dau-nam-2026-8507419-1-7179.jpg&q=75"></div><p align="center"><em>菲律宾国际游客团在会安古镇受到热烈欢迎。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-pho-co-hoi-an-tap-nap-du-khach-ngay-dau-nam-2026-8507419-1-7179.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾国际游客团在会安古镇受到热烈欢迎。图自越通社</em></p>
 
 据越通社报道，2026年，越南旅游业继续保持积极增长态势。2027年，全行业设定了接待2800万至2900万人次国际游客的目标，同时将迎来借助越南主办2027 APEC“越南年”宣传国家形象、提升旅游目的地地位的宝贵机遇。
 
@@ -164,7 +196,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 文体与旅游部部长林氏芳青要求全部门紧扣第26号《决议》，创新思维与工作方法，严格按增长情景开展调控管理；重新优化旅游空间布局，充分发挥河内、岘港、胡志明市三大增长极的作用，并将富国岛打造成为新的增长极。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif&q=75"></div><p align="center"><em>黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA/vnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社</em></p>
 
 林氏芳青部长强调，要充分利用2027 APEC“越南年”大力推广国家旅游品牌；推动韩国客源市场恢复增长；深度挖掘2026—2027年越中旅游合作年及2027—2028年越日旅游合作年潜能。全部门须将旅游与文化、文化产业紧密结合，不断提升人力资源素质，并推进基于数据的治理模式创新。
 
@@ -188,7 +220,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 *2026-12-27 06:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc-9246980-4535.jpg&q=75"></div><p align="center"><em>在邦美蜀医药大学医院为老年患者诊疗。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc-9246980-4535.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在邦美蜀医药大学医院为老年患者诊疗。图：越通社</em></p>
 
 据越通社报道，越南人口老龄化速度居世界前列，但多数老年人养老储备不足，养老服务体系也不健全。面对这一局面，发展银发经济正成为越南开辟新增长空间的重要方向：既回应老年群体日益增长的需求，也让他们继续发挥经验和专长，为社会出力。
 
@@ -210,7 +242,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 他强调，银发经济不应只围绕老年人的衰老和失能提供服务，更应着眼于帮助他们保持健康、独立生活，让老年阶段积累的知识和经验继续创造价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp4d2zIvPy3YrEBugCbO8CVTw4YoV98e8Nv3uda1t7uH3efdDLwb1lvk6zY4-6QMMK7Y5ZuNyiO-6Zc5BCdDOWOOa_lGWz4dsng0Iw8Yc_gRYP6_5l9If132UsuK5TX4Cd9a3IESzAXojZQU_9p0IiGKk-qpoOYwiXOeIas8FSHYU%2Fvnanet_potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc-9246966.jpg.avif&q=75"></div><p align="center"><em>河南清廉县廉丰乡公安人员上门为老年人办理芯片公民身份证（2023年7月）。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp4d2zIvPy3YrEBugCbO8CVTw4YoV98e8Nv3uda1t7uH3efdDLwb1lvk6zY4-6QMMK7Y5ZuNyiO-6Zc5BCdDOWOOa_lGWz4dsng0Iw8Yc_gRYP6_5l9If132UsuK5TX4Cd9a3IESzAXojZQU_9p0IiGKk-qpoOYwiXOeIas8FSHYU/vnanet_potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc-9246966.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>河南清廉县廉丰乡公安人员上门为老年人办理芯片公民身份证（2023年7月）。图：越通社</em></p>
 
 越南老年人协会主席阮青平表示，随着人口老龄化加快，发展银发经济已具有战略意义。近年来，党的文件以及党和国家的指导部署对这一议题越来越重视。
 
@@ -232,7 +264,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 *2026-12-26 20:35*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-giao-su-trung-quoc-viet-nam-co-vai-tro-quan-trong-trong-thuc-day-hop-tac-mekong-lan-thuong-9247082-3329.jpg&q=75"></div><p align="center"><em>中国福建省华侨大学国际关系学院教授黄日涵接受记者采访 图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-giao-su-trung-quoc-viet-nam-co-vai-tro-quan-trong-trong-thuc-day-hop-tac-mekong-lan-thuong-9247082-3329.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国福建省华侨大学国际关系学院教授黄日涵接受记者采访 图自越通社</em></p>
 
 据越通社报道，中国福建省华侨大学国际关系学院教授黄日涵表示，湄公河－澜沧江合作机制（简称“湄澜合作机制”）成立10年来，合作持续深化，已从政策协调、经贸合作拓展至水资源管理、气候变化应对、非传统安全和人文交流等多个领域。越南凭借在九龙江平原经济发展方面积累的经验，以及积极参与区域合作的态度，在推动湄澜合作中发挥着重要作用。
 
@@ -260,7 +292,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 *2026-12-26 18:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fimg-1116-1047.jpg&q=75"></div><p align="center"><em>越南外交部常务副部长阮明羽 图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/img-1116-1047.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南外交部常务副部长阮明羽 图自越通社</em></p>
 
 据越通社报道，十年来，湄公河－澜沧江合作成为连接六国的重要纽带。出席第五次湄澜合作领导人会议，越南将以创始成员国的责任担当，与各方携手开启务实、可持续、以人民为中心的合作新“金色十年”，推动越中关系取得更多务实成果。
 
@@ -296,42 +328,6 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 
 ---
-### 政府总理黎明兴：推动基础设施建设成为经济增长的重要动力
-
-*2026-12-26 15:16*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-xay-dung-9247263-376.jpg&q=75"></div><p align="center"><em>政府总理黎明兴在建设部2026年工作总结暨2027年任务部署会议上发表讲话 图自越通社</em></p>
-
-据越通社报道，12月26日上午，政府总理黎明兴在河内出席建设部2026年工作总结暨2027年任务部署会议，要求重点发展战略性交通基础设施和现代物流体系，加快推进重点项目建设，强化区域和国际互联互通，提升国家竞争力，为经济增长注入新动力。
-
-据会议报告，2026年，建筑业全行业增加值预计增长11.8%以上。其中，建筑业增长约14.5%，运输和仓储业增长约12%，建材生产增长约14%。全行业对全国GDP增长的贡献超过2个百分点，约占经济增长总量的五分之一。
-
-交通基础设施建设取得积极进展。全国新增投入运营高速公路395公里，高速公路总里程达到3345公里，南北高速公路东段全线建成通车。铁路建设方面，河内—广宁高速铁路和7条城市铁路项目相继开工，总里程约271公里。2026年，客运量同比增长17.3%，货运量增长15.8%。
-
-在城市发展和住房领域，全国城镇化率达到53.4%，城市居民集中供水覆盖率达到95%。建设至少100万套保障性住房项目，完成率达93.8%。仅2026年，全国就有183个保障性住房项目竣工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp4d2zIvPy3YrEBugCbO8CVSX-XuSK3UsxLB-maVS67CkRSuzbahU2272jQEWyF4ur2Q42G_7T69iY9CozYoVYwlPC4meLQMhe9M2tLXbs3cH4PcmU1toB0qm2Mr-9l3nPmdEk-OrbvwtfaIE6KwUrBU%2Fvnanet_potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-nganh-xay-dung-9247370.jpg.avif&q=75"></div><p align="center"><em>政府总理黎明兴在河内出席建设部2026年工作总结暨2027年任务部署会议 图自越通社</em></p>
-
-政府总理黎明兴在会上发表指导讲话时强调，交通运输和建筑业是经济发展的基础性领域，既是推动经济增长的重要动力，也是促进经济社会发展的先导力量。现代化、协调发展的交通基础设施和具有竞争力的运输企业，将有助于保障货物流通、便利民众出行、降低物流成本、加强区域联通和国际融入。
-
-黎明兴总理要求，2027年，建筑业主动制定增长方案，提升预测能力、规划质量和组织实施效率。基础设施建设要统筹推进实体基础设施、数字基础设施和自然基础设施三大支柱，并与区域发展空间和经济走廊布局紧密结合。
-
-对于重点项目，要集中资源加快隆城机场、嘉平机场、南北高速铁路以及服务2027 APEC“越南年”的各项工程建设，推动门户海港和国际中转港发展。同时，优先推进连接老挝、柬埔寨的交通项目以及与中国的铁路互联互通，进一步拓展与俄罗斯和中亚地区的交通联系。
-
-黎明兴总理要求，全力实现2027年公共投资资金100%拨付到位，彻底解决征地拆迁、建筑材料供应和人力资源等方面的困难；积极推进公私合作（PPP）模式，以公共投资发挥引导和带动作用。加快项目建设必须以保障工程质量为前提，坚决防止腐败、浪费和消极现象。
-
-在城市发展方面，黎明兴总理要求建设部制定相关方案，力争到2045年发展至少5座具有国际水准的城市，协同推动河内和胡志明市都市圈发展，使其成为全国重要增长极。同时，加快建设绿色、智慧城市，推进以公共交通为导向的城市发展模式，优先投资供排水、污水处理、防洪排涝和缓解交通拥堵等基础设施，增强城市应对气候变化的能力。
-
-黎明兴总理还强调，要增强科技、工业和人力资源自主能力，将战略性基础设施项目与技术引进、转让和自主掌握相结合，重点掌握高速铁路技术，发展铁路工业和新型建筑材料产业，为越南企业参与重点项目创造有利条件。
-
-黎明兴总理指出，建筑业在优化国家发展空间布局、推动基础设施建设实现突破、提升经济互联互通能力和发展现代城市方面发挥着重要作用。全行业要继续转变思维、创新工作方式，进一步发挥基础设施投资对经济发展的带动作用。
-
-会议期间，政府总理黎明兴向部分集体和个人颁发二等劳动勋章和政府竞赛旗。政府常务副总理范家足向建设部部分集体和个人颁发政府总理奖状。
-
-標籤：黎明兴、基础设施建设、经济增长、建设部、战略性交通基础设施、现代物流体系、南北高速公路东段、隆城机场、嘉平机场、南北高速铁路
-
-
----
 ### 堤岸坊携手方济各教堂关爱贫困户
 
 *2026-12-26 14:10｜更新：2026-12-26 15:09｜心雨*
@@ -362,19 +358,39 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 
 ---
+### 自2027年1月1日起，商品和服务增值税税率恢复至10%
+
+*2026-12-27 08:06｜更新：2026-12-27 08:06｜刘水*
+
+12月26日上午，财政部通报，根据国会2025第204号《决议》实施的增值税（VAT）减税2%政策将于2026年12月31日到期。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/vat-17-3777jpg-5742.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>AI生成图片。制作：刘水</em></p>
+
+自2027年1月1日起，此前适用增值税税率从10%降至8%的商品和服务，将根据《增值税法》恢复适用10%的税率。
+
+根据国会2025年6月17日关于减征增值税的2025第204号《决议》，自2025年7月1日起至2026年12月31日止，对适用10%增值税税率的商品和服务类别减征2%的增值税，但部分不属于减税范围的商品和服务类别除外。
+
+不属于减税范围的类别包括：电信服务；金融、银行、证券、保险业务；房地产经营；金属制品；矿产品（煤炭除外）；应征特别消费税的商品和服务（汽油除外）。
+
+为确保自2027年1月1日起统一、规范实施相关政策，财政部已发文要求税务局、海关局做好通知、宣传和组织落实工作。
+
+標籤：增值税、10%税率、《增值税法》、2025年第204号《决议》、财政部、税务局、海关局、西贡解放日报
+
+
+---
 ### 胡志明市公安厅2026年取得多项突出成果
 
 *2026-12-26 19:34*
 
 12月26日下午，胡志明市公安厅召开2026年公安工作总结会议暨部署2027年工作计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2Fcong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-1-8758jpg-4443.jpg&q=75"></div><p align="center"><em>梁三光大将向胡志明市公安厅赠送鲜花祝贺。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_26/cong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-1-8758jpg-4443.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>梁三光大将向胡志明市公安厅赠送鲜花祝贺。图：越勇</em></p>
 
 2026年，胡志明市公安厅着力破解各项瓶颈，为胡志明市实现经济两位数增长目标营造有利环境。特别是发挥市科学技术、创新和数字化转型发展指导委员会常设机构的作用，市公安厅积极建言献策，推动实施100天行动计划，破解数字化转型中的多项瓶颈问题。
 
 为实现胡志明市到2030年建成无毒品城市的目标，胡志明市公安力量积极应用科学技术，建设集监督、指导和管理于一体的系统，涵盖11大功能模块，同时推进数据数字化，并通过关键绩效指标（KPI）评估各项工作的落实成效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2Fcong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-2-5842jpg-6536.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_26/cong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-2-5842jpg-6536.jpg?w=800&ssl=1&quality=75"></div>
 
 公安部领导和胡志明市领导出席会议。图：越勇
 
@@ -384,7 +400,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 此外，紧急信息接收与处理中心正式投入运行，将113报警热线、114消防救援热线以及“SOS—治安秩序”应用程式整合至同一系统。投入运行近两个月以来，该中心共接收并处理3万2500条报警信息，有助于提升警力调度能力，缩短各类事件的处理时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2Fcong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-4-2687jpg-1671.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_26/cong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-4-2687jpg-1671.jpg?w=800&ssl=1&quality=75"></div>
 
 梁三光大将、胡志明市委书记陈留光与各位代表参观胡志明市公安厅的各项展示模型。图：越勇
 
@@ -402,7 +418,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 据新华社消息，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2F1129229224-16718041934301n-8638.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_26/1129229224-16718041934301n-8638.jpg?w=800&ssl=1&quality=75"></div>
 
 据日本广播协会报道，截至当地时间26日18时，日本鸟取县大山地区的24小时降雪量达到77厘米，北海道罗臼町和大树町均为52厘米，广岛县庄原市高野地区为51厘米。
 
@@ -422,15 +438,15 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 12月26日，胡志明市公安表示，在2027年丁未年春节期间开展的打击和镇压犯罪高峰行动中，胡志明市公安已逮捕并传唤455名嫌疑人，其中包括多名外国人；查获的毒品估计价值逾100亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fcong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-5821jpg-5735.jpg&q=75"></div><p align="center"><em>胡志明市公安逮捕并传唤数百名涉毒人员。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-5821jpg-5735.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市公安逮捕并传唤数百名涉毒人员。图：胡志明市公安</em></p>
 
 在被逮捕、传唤的嫌疑人中，有3名为国内通缉犯，12名为境外通缉犯。查获的物证包括约37公斤大麻、3.5公斤合成毒品、3300个含有依托咪酯（Etomidate）及疑似含有大麻精油的烟弹、16片摇头丸。此外，还查获8升含有“Pod Chill”精油的液体、1支带有击针的枪支、6辆摩托车及其他相关物证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsquycgmv%2F2026_12_26%2Fcong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-0-4998.jpg.webp&q=75"></div><p align="center"><em>公安查获的涉毒物证及两名嫌疑人。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/squycgmv/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-0-4998.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>公安查获的涉毒物证及两名嫌疑人。图：胡志明市公安</em></p>
 
 据胡志明市公安称，毒品犯罪分子使用的作案方式和手段日益隐蔽、复杂。许多人利用网络空间发布毒品销售信息、进行毒品交易；使用境外通讯应用程式隐藏身份，躲避职能机关的侦查。部分嫌疑人持有枪支等武器，一旦被发现或逮捕，便会拒捕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsquycgmv%2F2026_12_26%2Fcong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-33-2235.jpg.webp&q=75"></div><p align="center"><em>一名涉毒外国人被捕。图：胡志明市公安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/squycgmv/2026_12_26/cong-an-tphcm-bat-nhieu-nguoi-nuoc-ngoai-lien-quan-ma-tuy-33-2235.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名涉毒外国人被捕。图：胡志明市公安</em></p>
 
 面对上述情况，毒品犯罪调查警察科网络侦查与实地侦查相结合，并与各单位、地方公安部门协作，打击和捣毁有组织、跨省活动及涉及外国因素的毒品非法买卖、运输网络。
 
@@ -444,7 +460,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 *2026-12-26 17:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2F8-12143825-3953.jpg&q=75"></div><p align="center"><em>同奈自然—文化保护区获颁“东盟遗产公园”称号。图自同奈报</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/8-12143825-3953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>同奈自然—文化保护区获颁“东盟遗产公园”称号。图自同奈报</em></p>
 
 据越通社报道，12月25日，同奈市人委会举行仪式，正式公布同奈自然—文化保护区荣获“东盟遗产公园”称号。
 
@@ -472,19 +488,19 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 网约车司机了解"汽油车换成电动车"优惠计划，并参加“团结餐食—传递关爱”活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2F2aoborm9w5bnlw0jsz2v7hhy0m5vtr9aqhx5eyto-8775jpg-8076.jpg&q=75"></div><p align="center"><em>活动向生活困难的网约摩托车司机赠送礼物。图：红桃</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/2aoborm9w5bnlw0jsz2v7hhy0m5vtr9aqhx5eyto-8775jpg-8076.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>活动向生活困难的网约摩托车司机赠送礼物。图：红桃</em></p>
 
 12月26日，在胡志明市新造坊网约车行会休息站，胡志明市工会劳动者咨询与辅助中心联合基层行会管理工作组、胡志明市网约摩托车行会及新造坊工会，举办禁毒宣传、免费更换机油以及“团结餐食—传递关爱”活动。60多名网约摩托车行会会员参加了活动。
 
 活动期间，网约车司机听取了有关禁毒知识的宣传和普及，以提高认识和守法意识，主动防范与毒品有关的违法行为，保护自身健康，并为维护社会治安秩序作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fovunkhv%2F2026_12_26%2F2aoborm9w4g2ytyiwurixyklwztrobe3xwzg76bm-3222.jpg.webp&q=75"></div><p align="center"><em>网约摩托车司机兴致勃勃地参加游戏赢取礼物。图：红桃</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ovunkhv/2026_12_26/2aoborm9w4g2ytyiwurixyklwztrobe3xwzg76bm-3222.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网约摩托车司机兴致勃勃地参加游戏赢取礼物。图：红桃</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fovunkhv%2F2026_12_26%2F2aoborm9w5biui7ys9ixr27umpmntmj1rtntgy9i-9397.jpg.webp&q=75"></div><p align="center"><em>网约摩托车司机共进温馨餐食，增进彼此情谊。图：红桃</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ovunkhv/2026_12_26/2aoborm9w5biui7ys9ixr27umpmntmj1rtntgy9i-9397.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网约摩托车司机共进温馨餐食，增进彼此情谊。图：红桃</em></p>
 
 此外，网约车司机还了解了Head - Visacoop系统推出的汽油车换成电动车优惠计划，参加游戏赢取礼物，并享受免费更换机油服务等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fovunkhv%2F2026_12_26%2F2aoborm9w3y1abvobvlnpndpay7zkwr1nhcqaclo-3582.jpg.webp&q=75"></div><p align="center"><em>网约车获免费更换机油服务。图：红桃</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ovunkhv/2026_12_26/2aoborm9w3y1abvobvlnpndpay7zkwr1nhcqaclo-3582.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网约车获免费更换机油服务。图：红桃</em></p>
 
 参加活动的司机们一起享用“团结餐食——传递关爱”，交流互动，分享谋生路上的困难。
 
@@ -500,9 +516,9 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 12月25日，海军第四区司令部在庆和省金兰军港举行欢送仪式，送行赴长沙特区向军民拜年的工作代表团。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-cho-tet-ra-dac-khu-truong-sa-9246713-1-8063.jpg&q=75"></div><p align="center"><em>兴安省文江乡党委、政府和人民向长沙特区赠送的春节金橘。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-cho-tet-ra-dac-khu-truong-sa-9246713-1-8063.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴安省文江乡党委、政府和人民向长沙特区赠送的春节金橘。图自越通社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1YGFwtoiXN4Vg7abp2oud0hd1lcU1klRY3cP8DO8STOhLR6qFu4r5IKd-DdMWR9pihcFwZyWC4M3Nqb7TjB-8n%2Fvnanet_potal-cho-tet-ra-dac-khu-truong-sa-9246713-2.jpg.avif&q=75"></div><p align="center"><em>庆和省领导和海军军种向负责向长沙各岛运送年货任务的部队赠送慰问品。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1YGFwtoiXN4Vg7abp2oud0hd1lcU1klRY3cP8DO8STOhLR6qFu4r5IKd-DdMWR9pihcFwZyWC4M3Nqb7TjB-8n/vnanet_potal-cho-tet-ra-dac-khu-truong-sa-9246713-2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>庆和省领导和海军军种向负责向长沙各岛运送年货任务的部队赠送慰问品。图自越通社</em></p>
 
 据越通社报道，12月25日，越南海军第四区司令部在庆和省金兰军港举行欢送仪式，送行赴长沙特区向军民拜年的工作代表团。
 
@@ -522,7 +538,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 *2026-12-26 16:41*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg&q=75"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-chu-tich-quoc-hoi-du-le-ky-niem-30-nam-thanh-lap-cong-ty-co-phan-tap-doan-masan-9247213-148.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式 图自越通社</em></p>
 
 据越通社报道，12月26日，国会主席陈青敏在马山集团股份公司（Masan）成立30周年纪念典礼暨一级劳动勋章授勋仪式上发表讲话，建议马山等大型民营企业集团继续发挥带动国内企业共同发展的先锋作用，加大科技创新和数字化转型力度，为建设独立自主、深度融入国际经济的越南经济作出贡献。
 
@@ -545,26 +561,6 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 仪式上，陈青敏主席代表越南党和国家领导人向马山集团股份公司授予一级劳动勋章。政府副总理胡国勇向马山消费品股份公司董事会成员、高级副总经理阮黄燕和负责产品研发的副总经理黎氏娥颁发政府总理奖状。
 
 標籤：陈青敏、马山集团（Masan）、一级劳动勋章、民营企业、第68号《决议》、第57号《决议》、阮登光、丹尼·黎（Danny Le）、胡国勇、西贡解放日报
-
-
----
-### 自2027年1月1日起，商品和服务增值税税率恢复至10%
-
-*2026-12-26 16:24｜刘水*
-
-12月26日上午，财政部通报，根据国会2025第204号《决议》实施的增值税（VAT）减税2%政策将于2026年12月31日到期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fvat-17-3777jpg-5742.jpg&q=75"></div><p align="center"><em>AI生成图片。制作：刘水</em></p>
-
-自2027年1月1日起，此前适用增值税税率从10%降至8%的商品和服务，将根据《增值税法》恢复适用10%的税率。
-
-根据国会2025年6月17日关于减征增值税的2025第204号《决议》，自2025年7月1日起至2026年12月31日止，对适用10%增值税税率的商品和服务类别减征2%的增值税，但部分不属于减税范围的商品和服务类别除外。
-
-不属于减税范围的类别包括：电信服务；金融、银行、证券、保险业务；房地产经营；金属制品；矿产品（煤炭除外）；应征特别消费税的商品和服务（汽油除外）。
-
-为确保自2027年1月1日起统一、规范实施相关政策，财政部已发文要求税务局、海关局做好通知、宣传和组织落实工作。
-
-標籤：增值税、10%税率、《增值税法》、2025年第204号《决议》、财政部、税务局、海关局、西贡解放日报
 
 
 ---
@@ -854,13 +850,49 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
+### 政府总理黎明兴：推动基础设施建设成为经济增长的重要动力
+
+*2026-12-26 15:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-xay-dung-9247263-376.jpg&q=75"></div><p align="center"><em>政府总理黎明兴在建设部2026年工作总结暨2027年任务部署会议上发表讲话 图自越通社</em></p>
+
+据越通社报道，12月26日上午，政府总理黎明兴在河内出席建设部2026年工作总结暨2027年任务部署会议，要求重点发展战略性交通基础设施和现代物流体系，加快推进重点项目建设，强化区域和国际互联互通，提升国家竞争力，为经济增长注入新动力。
+
+据会议报告，2026年，建筑业全行业增加值预计增长11.8%以上。其中，建筑业增长约14.5%，运输和仓储业增长约12%，建材生产增长约14%。全行业对全国GDP增长的贡献超过2个百分点，约占经济增长总量的五分之一。
+
+交通基础设施建设取得积极进展。全国新增投入运营高速公路395公里，高速公路总里程达到3345公里，南北高速公路东段全线建成通车。铁路建设方面，河内—广宁高速铁路和7条城市铁路项目相继开工，总里程约271公里。2026年，客运量同比增长17.3%，货运量增长15.8%。
+
+在城市发展和住房领域，全国城镇化率达到53.4%，城市居民集中供水覆盖率达到95%。建设至少100万套保障性住房项目，完成率达93.8%。仅2026年，全国就有183个保障性住房项目竣工。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp4d2zIvPy3YrEBugCbO8CVSX-XuSK3UsxLB-maVS67CkRSuzbahU2272jQEWyF4ur2Q42G_7T69iY9CozYoVYwlPC4meLQMhe9M2tLXbs3cH4PcmU1toB0qm2Mr-9l3nPmdEk-OrbvwtfaIE6KwUrBU%2Fvnanet_potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-nganh-xay-dung-9247370.jpg.avif&q=75"></div><p align="center"><em>政府总理黎明兴在河内出席建设部2026年工作总结暨2027年任务部署会议 图自越通社</em></p>
+
+政府总理黎明兴在会上发表指导讲话时强调，交通运输和建筑业是经济发展的基础性领域，既是推动经济增长的重要动力，也是促进经济社会发展的先导力量。现代化、协调发展的交通基础设施和具有竞争力的运输企业，将有助于保障货物流通、便利民众出行、降低物流成本、加强区域联通和国际融入。
+
+黎明兴总理要求，2027年，建筑业主动制定增长方案，提升预测能力、规划质量和组织实施效率。基础设施建设要统筹推进实体基础设施、数字基础设施和自然基础设施三大支柱，并与区域发展空间和经济走廊布局紧密结合。
+
+对于重点项目，要集中资源加快隆城机场、嘉平机场、南北高速铁路以及服务2027 APEC“越南年”的各项工程建设，推动门户海港和国际中转港发展。同时，优先推进连接老挝、柬埔寨的交通项目以及与中国的铁路互联互通，进一步拓展与俄罗斯和中亚地区的交通联系。
+
+黎明兴总理要求，全力实现2027年公共投资资金100%拨付到位，彻底解决征地拆迁、建筑材料供应和人力资源等方面的困难；积极推进公私合作（PPP）模式，以公共投资发挥引导和带动作用。加快项目建设必须以保障工程质量为前提，坚决防止腐败、浪费和消极现象。
+
+在城市发展方面，黎明兴总理要求建设部制定相关方案，力争到2045年发展至少5座具有国际水准的城市，协同推动河内和胡志明市都市圈发展，使其成为全国重要增长极。同时，加快建设绿色、智慧城市，推进以公共交通为导向的城市发展模式，优先投资供排水、污水处理、防洪排涝和缓解交通拥堵等基础设施，增强城市应对气候变化的能力。
+
+黎明兴总理还强调，要增强科技、工业和人力资源自主能力，将战略性基础设施项目与技术引进、转让和自主掌握相结合，重点掌握高速铁路技术，发展铁路工业和新型建筑材料产业，为越南企业参与重点项目创造有利条件。
+
+黎明兴总理指出，建筑业在优化国家发展空间布局、推动基础设施建设实现突破、提升经济互联互通能力和发展现代城市方面发挥着重要作用。全行业要继续转变思维、创新工作方式，进一步发挥基础设施投资对经济发展的带动作用。
+
+会议期间，政府总理黎明兴向部分集体和个人颁发二等劳动勋章和政府竞赛旗。政府常务副总理范家足向建设部部分集体和个人颁发政府总理奖状。
+
+標籤：黎明兴、基础设施建设、经济增长、建设部、战略性交通基础设施、现代物流体系、南北高速公路东段、隆城机场、嘉平机场、南北高速铁路
+
+
+---
 ### 潮汛导致胡志明市清多半岛多处积水
 
 *2026-12-26 15:00｜更新：2026-12-26 15:05｜鸿达 / 越通社*
 
 12月26日中午，胡志明市平贵坊人委会领导代表告知，辖区内环绕清多半岛的防洪堤坝并未发生决口事故。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1798270458330-vna-potal-tp-ho-chi-minh-ngap-cuc-bo-mot-so-tuyen-duong-du-nhieu-noi-khong-mua-9054538-jpg-2931.jpg&q=75"></div><p align="center"><em>胡志明市新兴坊14号路因潮汛而出现局部积水内涝（示意图）。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1798270458330-vna-potal-tp-ho-chi-minh-ngap-cuc-bo-mot-so-tuyen-duong-du-nhieu-noi-khong-mua-9054538-jpg-2931.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市新兴坊14号路因潮汛而出现局部积水内涝（示意图）。</em></p>
 
 当地部分区域出现内涝主要是由于潮汛水位猛涨，水漫入半岛内部，继而通过老旧排水管道以及低洼地带居民自建的内部围堤渗入居民区所致。地方政府已第一时间进行现场勘察，组织动员力量协助受灾群众，并全面部署各项抢险排涝与善后处置措施。
 
@@ -868,7 +900,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据积水较深区域实地观察，约有4至5间民户及6间出租屋受淹。洗衣机、冰箱、电风扇及个人生活用品等大量家用电器和生活物资遭洪水浸泡损毁；部分水产养殖物也被洪水冲走。当地居民表示，此前虽已主动将贵重物品及电器垫高以防潮汛，但仍对此次大潮的涨水幅度感到措手不及。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2F1798266856391-2160397230754141370-1062801895798653950-5fc23e42d05d341416a0c4361b9ffd4c-5094jpg-6461.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_26/1798266856391-2160397230754141370-1062801895798653950-5fc23e42d05d341416a0c4361b9ffd4c-5094jpg-6461.jpg?w=800&ssl=1&quality=75"></div>
 
 至26日中午，清多半岛多处仍然积水。图：坚强
 
@@ -884,7 +916,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 12月26日上午，胡志明市司法厅举行2026年司法工作总结暨2027年工作计划部署会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fimg-2562-5249jpeg-3111.jpg&q=75"></div><p align="center"><em>胡志明市人委会主席黎国峰与市人民议会主席武文明向先进集体和个人颁发三等劳动勋章。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/img-2562-5249jpeg-3111.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰与市人民议会主席武文明向先进集体和个人颁发三等劳动勋章。图：越勇</em></p>
 
 胡志明市人委会主席黎国峰在会上发表指导性讲话时，充分肯定了全市司法部门在2026年作出的积极贡献。他高度评价市司法厅主动、高效地为城市发展建设建言献策、完善体制机制与政策法规；特别是在短短1个多月的筹备时间内，司法部门紧密配合、深入参与，为党中央政治局制定关于新纪元建设和发展胡志明市的第09号《决议》提供了高质量参谋意见，为后续出台《都市发展法》奠定了坚实的政治基础。
 
@@ -893,30 +925,6 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 面对中央各机关为顺应发展需求而加快推进立法工作的态势，胡志明市人委会主席提示本市司法厅继续保持主动作为，及时就具体化落实各项特殊机制、法律规定及本市执法工作提出参谋建议。特别是，市司法厅须重点关注本市涌现的新型发展模式，如国际金融中心的运营管理、涉及国际法及国际组织的相关事务、获准试点实施的“监管沙盒”（sandbox）创新机制，以及为各机关、单位开展国际融入活动提供全方位法律保障的支撑机制。
 
 標籤：胡志明市、市司法厅、市人委会、黎国峰、都市发展法、司法部门、数字化转型、国际金融中心
-
-
----
-### 航班延后30分钟起飞，为患儿运送移植心脏
-
-*2026-12-26 11:58｜玉蓉*
-
-12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fanh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg&q=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
-
-此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
-
-其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg&q=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
-
-﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
-
-转运过程中，富寿省交警力量全力开辟绿色通道，护送载有器官及组织的医疗车辆快速抵达机场及各接收医院；越南国家航空公司亦特事特办，推迟航班起飞时间30分钟，保障医护团队顺利携心脏飞赴胡志明市。
-
-由于心脏离体后的黄金保存时间最长仅为6小时，医护团队分秒必争、疾驰转运，抵达胡志明市后便连夜于12月24日晚顺利实施了心脏移植手术。
-
-標籤：富寿省、交警力量、心脏移植手术、胡志明市、越南国家航空公司、推迟航班起飞时间、第二儿童医院、肾脏、心脏、肝脏
 
 
 ---

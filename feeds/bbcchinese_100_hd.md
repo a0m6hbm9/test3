@@ -150,8 +150,6 @@
 
 劇集主創團隊曾承諾，新劇將探索全新的故事線，這一點讓佩羅十分喜歡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 她說：「在小說裏，妙麗告訴我們，當『麻瓜出身』的巫師（父母都不會魔法的巫師）收到霍格華茲的入學通知書時，總會有一位老師親自上門解釋。」
 
 「而在電視劇裏，我們真的看到了這一幕。我覺得非常棒。」
@@ -284,8 +282,6 @@
 
 特朗普週三接受《華爾街日報》訪問時承認，新法可能對全球經濟造成嚴重影響，稱其「很可能引發大規模貿易戰，甚至更糟」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 中方聲明的強硬措辭，令全球兩大經濟體本週較早時候宣佈的 延長貿易戰休戰協議 蒙上陰影。
 
 延長協議原本旨在消除關稅及中國對美稀土供應的不確定性。稀土是包括電腦晶片在內的許多科技產品製造過程中不可或缺的原材料。
@@ -363,8 +359,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 
@@ -607,8 +601,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 *2026-12-25 07:16*
 
 中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 中國正加強對富裕階層海外資產的稅務監管，最新被點名的，是知名房地產商潘石屹的妻子、SOHO中國聯合創辦人張欣。
 
@@ -1017,8 +1009,6 @@ Meta 在聲明中補充：「我們的眼鏡內建的隱私保障遠超任何智
 《一般數據保護條例》（GDPR）是規範歐盟企業如何使用個人數據的隱私法。
 
 此案由消費者協會 Consumentenbond 以及權利團體 Offlimits 與 The Firewall 提告。 Consumentenbond 發言人米里亞姆·德維特（Mirjam de Witte）稱這項裁定對荷蘭是「極好的消息」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 她告訴路透社：「它（裁決）告訴我們，鏡頭眼鏡對社會、對每個人的隱私構成威脅。」
 

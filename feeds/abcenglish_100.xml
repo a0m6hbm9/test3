@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T00:38:00+00:00</updated>
+  <updated>2026-12-27T01:00:35+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238</id>
+    <title>What Darwin's deeply rooted love for its banyan trees can teach us about survival</title>
+    <updated>2026-12-27T01:00:35+00:00</updated>
+    <author>
+      <name>Ruby Vella</name>
+    </author>
+    <content type="html"><![CDATA[<p>Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238"/>
+    <summary>Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.</summary>
+    <category term="Trees"/>
+    <category term="Indigenous Australians"/>
+    <category term="Urban Development and Planning"/>
+    <category term="Cyclones"/>
+    <category term="Buddhism"/>
+    <published>2026-12-27T01:00:35+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874</id>
     <title>Israel strikes Lebanon while protesters clash with police in Tel Aviv</title>
@@ -283,7 +301,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624</id>
-    <title>Defending line honours champ leads Sydney Hobart fleet</title>
+    <title>Tribeca Loyal leads Sydney Hobart, two retirements on race's second day</title>
     <updated>2026-12-26T20:34:58+00:00</updated>
     <author>
       <name>Adam Langenberg</name>
@@ -353,21 +371,5 @@
     <category term="El Niño"/>
     <category term="Climate Change"/>
     <published>2026-12-26T19:48:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982</id>
-    <title>Soft plastics recycling 'crisis' as processors face raw material shortage</title>
-    <updated>2026-12-26T18:57:58+00:00</updated>
-    <author>
-      <name>Emma Siossian and Lauren Bohane</name>
-    </author>
-    <content type="html"><![CDATA[<p>With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982"/>
-    <summary>With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.</summary>
-    <category term="Recycling and Waste Management"/>
-    <category term="Sustainability"/>
-    <category term="Manufacturing"/>
-    <published>2026-12-26T18:57:58+00:00</published>
   </entry>
 </feed>

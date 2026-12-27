@@ -26,6 +26,22 @@
 
 
 ---
+### 哈馬斯領導層成員死於以軍空襲
+
+*2026-12-27 08:57｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9b62ece59c9e4cc1f2d19a2eefc8d6a4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1661632382b70d9593825f1e07c965bf.jpg?w=1200&ssl=1&quality=75"></div>
+
+(澳門電台消息) 加沙再遭以色列空襲，至今造成 10人死亡。以軍稱，行動中擊斃巴勒斯坦武裝組織哈馬斯在約旦河西岸總部的負責人阿維維。
+
+以軍發聲明稱，阿維維主要負責招攬武裝分子，並策劃針對以色列平民與士兵的襲擊，近日試圖恢復哈馬斯在加沙的軍事能力，鼓吹違反停火協議，以軍發動空襲旨在消除威脅。哈馬斯證實阿維維身亡，譴責以軍襲擊，強調巴勒斯坦人將繼續抵抗。
+
+另一方面，以色列特拉維夫再有抗議新政府的示威，前總理內塔尼亞胡的支持者上街，有人縱火和堵路，其後演變為警民衝突，造成 31名警員受傷，29人被捕。 (曾雪菲 何嘉敏)
+
+
+---
 ### 波蘭稱有疑似俄無人機越境並墜毀
 
 *2026-12-27 07:51｜澳廣視 TDM（澳門廣播電視）*
@@ -58,7 +74,7 @@
 
 *2026-12-27 06:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c74dad3ae438e65473300e05a8bf018.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c74dad3ae438e65473300e05a8bf018.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 尼日利亞再出現人踩人事故，至今 20人死亡。
 
@@ -72,7 +88,7 @@
 
 *2026-12-27 00:17｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F28f52397385b15ec8c51ba9654f7d761.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28f52397385b15ec8c51ba9654f7d761.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 治安警公布，聖誕節翌日 (26日)有 16.6萬人次旅客入境，主要行經關閘口岸、港珠澳大橋口岸和橫琴口岸；出境旅客則有 16.8萬人次。
 
@@ -84,7 +100,7 @@
 
 *2026-12-26 23:43｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d6f85ac9f265577035a813e76450f5d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d6f85ac9f265577035a813e76450f5d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國正評估是否對古巴採取軍事行動，俄羅斯傳媒報道，約 20架美國空軍飛機週六 (26日)由多座基地抵達佛羅里達州，當地與古巴的最近距離約 150公里。
 
@@ -184,7 +200,7 @@
 
 *2026-12-26 23:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3d799a744053328c8b22f30ff2e1d38b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3d799a744053328c8b22f30ff2e1d38b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 印度控制克什米爾地區持續強降雨及降雪，引發雪崩和山體落石，至今 7人死亡、4人受傷，另有 1名女童失蹤。
 
@@ -224,19 +240,19 @@
 
 *2026-12-26 23:14｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5c5e7731db34ad73ec55ae020b81b2c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f5c5e7731db34ad73ec55ae020b81b2c.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5642abf56051426f9f24fc2d8c980893.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5642abf56051426f9f24fc2d8c980893.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12ff2f99b8ec813af01bd77195119110.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/12ff2f99b8ec813af01bd77195119110.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a3b6b4c86d418c1f20c300c5e76b5ee.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a3b6b4c86d418c1f20c300c5e76b5ee.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3fe43f9c1f0a956d71a6478108839ec8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3fe43f9c1f0a956d71a6478108839ec8.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4de4e430b063e9348059523d2add006.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e4de4e430b063e9348059523d2add006.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2ce6eacfb875c7f1b83e08298e578db8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2ce6eacfb875c7f1b83e08298e578db8.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 衛生局表示，根據監測資料，上月 (11月)中旬至今，本澳流感病毒活躍程度上升，由上月的 24.3%增至上週的 42.6%。本月 (12月)流感樣疾病群集性感染較上月上升，主要為學校及托兒所，部分檢出甲型流感病毒，多數病情輕微，早前亦接獲流感危重症報告。
 
@@ -250,7 +266,7 @@
 
 *2026-12-26 22:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1185d6793583d285b387e392613f1e25.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1185d6793583d285b387e392613f1e25.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 國家工業和信息化部表示，明年 (2027年)要全力保持工業經濟平穩增長，發揮重點地區重點行業帶動作用，推動人工智能終端消費應用，培育銀髮產品、超高清、虛擬現實等消費增長點，建立保持製造業合理比重投入機制，增強新型工業化吸納就業能力。
 
@@ -262,7 +278,7 @@
 
 *2026-12-26 21:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f674908a6c6374dbab3fd481021f12a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f674908a6c6374dbab3fd481021f12a.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 非洲剛果民主共和國今輪伊波拉疫情，當地衛生部門表示，確診個案累計達 1.3萬多宗，其中逾 7,000人死亡。
 
@@ -276,7 +292,7 @@
 
 *2026-12-26 21:21｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8bef89d7c77ef78bb691f5e519436e19.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8bef89d7c77ef78bb691f5e519436e19.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日 (26日)聖誕節翌日，治安警公布，截至晚上 9時，各口岸共錄得 66.3萬人次出入境，當中入境 34.8萬人次，出境 31.5萬人次。
 
@@ -288,7 +304,7 @@
 
 *2026-12-26 21:12｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffc24380d9f3f7dcec3ea0dd9046b543d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fc24380d9f3f7dcec3ea0dd9046b543d.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 議員陳禮祺提出書面質詢，促請當局與內地姐妹學校深化合作成效，推動教育跨地域發展。他指出，本澳與內地及海外已締結逾 730對姐妹學校，促請當局說明未來在拓展 “內地—澳門—海外”三地合作網絡上的具體成果及量化目標。
 
@@ -300,7 +316,7 @@
 
 *2026-12-26 20:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9cec35c52b665f44e654f66262174be.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9cec35c52b665f44e654f66262174be.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 西日本鐵路公司 (JR西日本)向國土交通省提交申請上調鐵路票價方案，計劃 2028年 3月起實施。
 
@@ -314,9 +330,9 @@ JR西日本表示，倘方案獲批，全年預計增加 722億日元收入，�
 
 *2026-12-26 20:15｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34d8038cf6a85b67efd730ea036bdb07.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34d8038cf6a85b67efd730ea036bdb07.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8586288bb73779ac0c1b51d7117174ae.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8586288bb73779ac0c1b51d7117174ae.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 全國大學生信息安全競賽初賽明日 (27日) 線上舉行，本澳 4所高校共 6支隊伍將參與。初賽考核涵蓋密碼學、WEB安全、逆向工程、PWN 及 AI安全等，重點考驗學生實戰攻防能力與創新思維。
 
@@ -328,7 +344,7 @@ JR西日本表示，倘方案獲批，全年預計增加 722億日元收入，�
 
 *2026-12-26 19:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc1172e345568b20ed55788e82e5f80a7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c1172e345568b20ed55788e82e5f80a7.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氹仔機場大馬路的機場擴建工程地盤發生火警，消防到場開喉救熄並已完成降溫，事件中沒有人疏散及不適。
 
@@ -342,7 +358,7 @@ JR西日本表示，倘方案獲批，全年預計增加 722億日元收入，�
 
 *2026-12-26 19:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd18fbf4513757b728257b5bd2f26e3da.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d18fbf4513757b728257b5bd2f26e3da.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 加納中部發生 3車相撞交通事故，造成 10人死亡、約 50人受傷，已送院治療。警方及消防人員已趕抵現場救援並展開調查。
 
@@ -562,9 +578,9 @@ JR西日本表示，倘方案獲批，全年預計增加 722億日元收入，�
 
 *2026-12-26 17:34｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcee07d1c4361ea353dd904fdf3dd4912.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cee07d1c4361ea353dd904fdf3dd4912.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f7beaf1d5a087b9d59efede351e269b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9f7beaf1d5a087b9d59efede351e269b.jpg?w=1200&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氣象局發出橙色低溫提示，預料本澳週日(27日)非常寒冷，最低氣溫約為 7℃，提醒市民做好禦寒措施，注意保暖。
 
@@ -1425,29 +1441,3 @@ NBA聖誕大戰，聖安東尼奧馬刺，作客93比91，險勝紐約人，取�
 2026的足球體壇，是相當精彩的一年，四年一度的世界盃，首次由美加墨三國聯合主辦，擴軍到48支球隊下，進行了104場賽事，最終西班牙在決賽，通過加時1比0擊敗阿根廷，隊史第二次奪冠。
 
 2026世界盃，由美國、加拿大及墨西哥，共同承辦，是世界盃史上，首次由三個國家聯合舉行，並由以往的32支球隊，擴大至48隊，佛得角、庫拉索，約旦和烏茲別克，都是首次晉身決賽周，今屆賽事，留下不少令人回味的畫面，C朗拿度六度征戰世界盃，帶領葡萄牙打入十六強，但之後不敵西班牙出局，C朗拿度以淚光，告別世界盃舞台，同樣是第六次征戰世界盃的美斯，協助阿根廷連續兩屆躋身決賽，面對西班牙，相隔十六年再打入決賽的西班牙，在加時靠費蘭托里斯，攻入全場唯一入球，1比0擊敗阿根廷，奪得隊史第二座世界盃冠軍，隊長洛迪榮獲本屆金球獎，而法國球星麥巴比，憑10個入球4次助攻，奪得今屆金靴獎，球會方面，巴黎聖日耳門，可以說是全年最成功的球隊，在歐冠決賽，通過互射十二碼擊敗阿仙奴，成為繼2018年的皇家馬德里後，首支成功衛冕的球隊，這支法甲勁旅，全年共取得五個冠軍，包括法甲、法國超級盃，歐洲超級盃，及國際足協洲際球會盃，其他歐洲主流聯賽方面，阿仙奴打破，長達22年聯賽冠軍荒，奪得隊史第14座，英格蘭頂級聯賽冠軍，西甲賽場，巴塞羅那蟬聯錦標，主帥費歷克，成為西甲史上第七位，首兩季帶隊都封王的主帥，而在德甲，拜仁慕尼黑展現絕對統治力，贏到隊史第35冠，至於葡超及意甲的冠軍，分別由波爾圖及國際米蘭取得，亞洲足壇方面，焦點的亞洲冠軍精英聯賽，沙特球隊吉達艾阿里，在決賽加時1比0，擊敗日本的町田澤維亞，連續兩屆捧走冠軍獎盃，而亞冠二級聯賽，同樣來自日本的大阪飛腳，在決賽1比0擊敗，擁有C朗拿度坐鎮的艾納斯，相隔十八年再在亞洲賽事奪標。
-
-
----
-### 【聖誕節人流暢旺】 “休”遊巴士增班次
-
-*2026-12-25 19:29｜澳廣視 TDM（澳門廣播電視）*
-
-本澳各區人流暢旺，不少旅客特意來澳感受聖誕氣氛，而澳門歷史探遊記亦加開節日限定場次，以免費穿梭巴士的形式帶領乘客走進本澳多個歷史文化地標。
-
-聖誕節在澳門，市民和旅客除了可以打卡聖誕裝飾及慶祝活動外，文化體育局的“澳門歷史探遊記”文旅體驗路線亦加開多場節日限定場次，走訪本澳多處具歷史意義的地標，吸引不少旅客參與。
-
-旅客：“我不想帶著孩子走馬觀花地看一下澳門，希望他更多了解這個城市，然後有這樣的一個活動能夠讓他了解澳門的歷史、澳門的發展。”
-
-旅客：“挺好的，了解一下澳門的歷史，像這個（歷史地標）我們以前是不太清楚。”
-
-而因應聖誕假期訪澳客流增加，特區政府協同休企推出的“休”遊巴士在周末服務的基礎，12月25日亦增加營運班次，方便旅客在節慶期間透過免費接駁服務，往返本澳不同特色社區。在大三巴一帶人流絡繹不絕，有旅客表示特意來澳門感受聖誕氣氛。
-
-珠海旅客：“這邊活動比較多，然後我們就是過來湊個熱鬧。（之前有來過澳門嗎？）來過一次，這次我是帶我媽媽過來。（覺得這次跟之前有什麼不一樣？）就是感覺更熱鬧了。”
-
-江西旅客：“（知道晚上這邊有音樂會嗎？）我有刷到，所以我們今天（25日）特別過來。（晚上會再過來這邊看？）會。”
-
-香港旅客：“想要吃豬扒包，因為豬扒好像很好吃。（有沒有看到聖誕燈飾？）看到一棵很美的聖誕樹。”
-
-市民：“買些聖誕節的傳統的裝飾，然後帶小朋友出來走走，逛聖誕集市。他（小朋友）還挺喜歡參加唱歌，唱聖歌。”
-
-有手信店表示因應假期人流較多，增加人手應對。

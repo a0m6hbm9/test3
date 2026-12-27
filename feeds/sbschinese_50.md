@@ -94,7 +94,7 @@ Published 27 December 2026 9:20 am
 
 Published 26 December 2026 1:54 pm
 
-Updated 18 hrs ago, 5:31 pm
+Updated 19 hrs ago, 5:31 pm
 
 伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
@@ -144,7 +144,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 26 December 2026 12:54 pm
 
-Updated 18 hrs ago, 5:40 pm
+Updated 19 hrs ago, 5:40 pm
 
 在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
 
@@ -186,7 +186,7 @@ URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問�
 
 Published 26 December 2026 11:23 am
 
-Updated 18 hrs ago, 5:20 pm
+Updated 19 hrs ago, 5:20 pm
 
 零售商在「拆禮物日」推出減價促銷，預計數以百萬計的澳洲民眾將趁機外出購物。
 
@@ -1248,7 +1248,7 @@ Updated 3 March 2026 11:45 am
 
 負責籌辦新春活動主席鄧佩宜亦指出：「這項年度盛會匯聚社區領袖、家庭及朋友，在團結與喜悅的氛圍中共慶新春。這是一個極具意義的機會，讓我們在弘揚世代相傳傳統文化，同時進一步加強社區之間的聯繫與合作。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/52/d0/12a898db4c41b92f23735878c96e/lion-dotted-eyes2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/52/d0/12a898db4c41b92f23735878c96e/lion-dotted-eyes2.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
 
 澳洲華人公益金主席鄧小穎 (右二)、前聯邦移民及多元文化事務部長盧迪 (Philip Ruddock，左二) 及嘉賓為醒獅點睛。
 

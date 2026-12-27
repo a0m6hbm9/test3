@@ -268,6 +268,68 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 
 ---
+### 民主刚果伊波拉死亡人数破7000人
+
+*2026-12-26 22:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社金夏沙26日电） 根据法新社今天检视的当地卫生当局最新数据，肆虐刚果民主共和国的伊波拉（Ebola）疫情，累计近1万4000例确诊，死亡人数已超过7000人。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+数据显示，这波于今年5月中旬正式宣布爆发的疫情，已是民主刚果史上最致命的一次，累计1万3946例确诊、7021人死亡。
+
+疫情最严重的地区位于东北部伊图里省（Ituri）与东部北基伍省（North Kivu），这两个省分均因军方与武装团体交战而动荡不安。
+
+世界卫生组织（World Health Organization）昨天表示，曾出现疫情的8个省分中，已有4省连续42天没有新增病例，达到被认定不再有病毒传播的门槛。
+
+
+---
+### 青年运动飞弹遭拦截　残骸坠沙乌地首都酿2死
+
+*2026-12-26 22:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社利雅德26日电） 沙乌地阿拉伯当局表示，叶门叛军「青年运动」发射的一枚飞弹遭拦截后，其坠落残骸今天在沙国首都利雅德造成2名妇女丧生、24人受伤。同时，获伊朗支持的青年运动也通报沙国对叶门发动致命空袭。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+沙乌地民防单位透过声明指出：「这起事件造成2名妇女死亡，其中1人为埃及籍，另1人为叙利亚籍，另有24人受伤，其中包括8名沙乌地公民。」
+
+声明也通报有「财产损失」，但未说明残骸坠落在利雅德（Riyadh）何处。
+
+自10月青年运动（Houthi）袭击利雅德国际机场，造成14人丧生以来，这是沙乌地首都再度发生致命攻击事件。
+
+埃及外交部谴责这起针对利雅德的攻击，并表示全力声援沙乌地阿拉伯。
+
+
+---
+### 泽伦斯基警告：俄军跨年前恐发动大规模攻击
+
+*2026-12-26 22:32｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+
+（法新社基辅26日电） 乌克兰总统泽伦斯基今天指出，耶诞节停火结束后，俄罗斯「几乎立刻」以飞弹与无人机猛轰乌克兰，导致基辅数以千计民众在低温中无暖气可用；他并警告俄方可能在跨年前发动「大规模」攻击。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+泽伦斯基（Volodymyr Zelenskyy）表示，俄罗斯发射了11枚弹道飞弹及数十架无人机，导致基辅至少3000栋公寓大楼断暖；根据乌克兰当局，全国至少3人丧生。
+
+泽伦斯基说，乌克兰情报单位已「取得明确情报」，显示「跨年前几天可能会有大规模空袭」，呼吁乌克兰民众保持警戒。
+
+俄罗斯方面则证实恢复攻势。俄国国防部在社群媒体表示：「随着停火到期，俄罗斯武装部队正继续执行特别军事行动。」
+
+
+---
 ### 日本遭大雪侵袭航空交通大乱 超过200航班取消
 
 *2026-12-26 14:32｜RFI - 法国国际广播电台*
@@ -303,72 +365,6 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 事故发生地点的地方官员比斯（Machuei Bith）说道：「这架直升机在尝试起飞后坠毁，造成机上15人全数罹难。」
 
 比斯还提到，飞官在昨天稍早曾通报技术问题，但仍计画飞回首都朱巴（Juba）。
-
-
----
-### 印度克什米尔地区大雪酿灾　雪崩、落石至少7死多人受伤
-
-*2026-12-26 14:02｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社印度斯利那加26日电） 印度官员今天表示，印度控制的克什米尔地区发生雪崩和落石灾情，造成至少7人死亡，多人受伤。恶劣天候也严重影响这个喜马拉雅山区热门旅游胜地的交通。
-
-发表时间： 26/12/2026 - 15:02
-
-法新社报导，地方当局指出，克什米尔（Kashmir）北部图莱尔（Tulail）地区发生雪崩，造成3人死亡，其中包括一名4岁幼童。另外，在巴尼哈尔镇（Banihal）附近，落石击中一辆汽车，车上4人丧生。
-
-查摩与克什米尔行政首长阿布杜拉（Omar Abdullah）办公室发布声明表示，阿布杜拉对这2起事件「深感悲痛」。这2起事件也造成多人受伤。
-
-声明指出：「图莱尔地区的搜救行动仍在进行，以寻找一名下落不明的年轻女孩；巴尼哈尔事件中的伤者已送医治疗。」
-
-大雪加上持续降雨导致克什米尔地区多处交通及基本服务中断。在当地，冬季恶劣天气经常造成偏远山区聚落与外界的联络道路中断。
-
-每年12月和翌年1月，通常是克什米尔最寒冷的月份，高海拔喜玛拉雅山区此时往往被厚厚的积雪覆盖着。
-
-
----
-### 秘鲁东南部豪雨引发土石流灾情　死者增至73人
-
-*2026-12-26 13:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社利马25日电） 秘鲁东南部近日发生与圣婴现象（El Nino）相关的土石流灾害，当地一位官员今天表示，死亡总数已经增加到73人，而且还有数十人下落不明。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-法新社报导，这场土石流发生于21日晚间，地点在秘鲁普诺大区（Puno）圣加万（San Gaban）附近一条公路上，灾害导致多台车辆被压毁、翻覆或遭掩埋。
-
-圣加万当地官员艾士可瓦（Antonio Escobar）透过电话告诉法新社，已有73人丧命；民防当局昨天公布的死亡数为61人。
-
-根据官方通报资料，目前仍有大约60人失踪。
-
-普诺大区紧急应变当局指出，土石流波及长达2公里的公路，并摧毁19栋民宅。
-
-依据世界气象组织（World Meteorological Organization）说法，当地豪大雨跟目前的有记录以来最强圣婴现象相关。
-
-
----
-### 纽西兰野火烧毁19栋民宅　耶诞节数百人撤离
-
-*2026-12-26 11:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社基督城26日电） 纽西兰紧急救援单位今天表示，纽西兰南岛（South Island）发生野火，至少焚毁19栋民宅，数百人被迫在耶诞节当天撤离。
-
-将 RFI 添加到 Google 收藏夹中
-
-以便在搜索结果中优先显示 RFI 的内容。
-
-法新社报导，纽西兰消防和紧急救援局（Fire and Emergency New Zealand）指出，纽西兰第二大城基督城（Christchurch）以西约12公里处的西梅尔顿（West Melton）附近，已有逾2900公顷土地遭野火焚烧。
-
-野火在强风及大片干燥土地助长下持续延烧，现场冒出大量浓烟，基督城市长毛格（Phil Mauger）今天上午宣布当地进入紧急状态。
-
-耶诞节当天，逾600人被迫撤离，放弃原定的假期计画，近百名消防人员及数支直升机机组则投入控制火势工作。
 
 
 ---
@@ -754,13 +750,27 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 
 ---
+### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月27日第一次播音 北京时间6点至7点
+
+*2026-12-26 23:31｜更新：2026-12-26 23:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+
+第一次播音 北京时间 06:00-07:00 © RFI
+
+標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
 ### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月26日第二次播音 北京时间19-20点
 
 *2026-12-26 12:18｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbf0f7618-0ec6-11ea-80cc-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音（一小时） 北京时间 19:00-20:00</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bf0f7618-0ec6-11ea-80cc-005056a9aa4d/w:1024/p:16x9/di_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二次播音（一小时） 北京时间 19:00-20:00</em></p>
 
 第二次播音（一小时） 北京时间 19:00-20:00 RFI
 
@@ -802,7 +812,7 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 芬兰与俄罗斯关系紧张。芬兰国防部在一份声明中表示，周五傍晚，一架俄罗斯军机涉嫌在芬兰湾上空侵犯芬兰领空。另外， 芬兰总统亚历山大·斯图布（Alexander Stubb）周五表示，芬兰空军本周击落的一个物体很可能是一枚携带爆炸物的俄罗斯导弹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc044e900-0ec6-11ea-9859-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75"></div><p align="center"><em>要闻分析</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c044e900-0ec6-11ea-9859-005056a9aa4d/w:1024/p:16x9/yao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>要闻分析</em></p>
 
 要闻分析 RFI
 
@@ -857,42 +867,6 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 同一月份，一艘名为“斯巴达2号”（Sparta II）的俄罗斯货船在海湾地区遭到了乌克兰无人机的袭击；该船当时正处于乌克兰和美国的制裁之下，据信载有军事装备。
 
 標籤：芬兰、国际、要闻分析
-
-
----
-### 法国世界报 - 在中国张掖，兔狲和大型风电项目的斗争有进展了
-
-*2026-12-25 21:11｜呢喃*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
-
-发表时间： 25/12/2026 - 22:11
-
-本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfc63ba2-00a7-11f2-a3c9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP04070909886.jpg&q=75"></div><p align="center"><em>两只兔狲特写。</em></p>
-
-两只兔狲特写。 © ASSOCIATED PRESS - TOM UHLMAN摄影
-
-本期法国世界报与中国相关的内容有两则。首先是一篇对甘肃省兔狲与风力发电的报道。这篇文章指出，在甘肃张掖，兔狲这种小型猫科动物正在与大型风力发电项目做抗争，甘肃省环境部门已要求对该风电项目的生态影响重新进行评估。
-
-世界报表示，在中国西北部这篇干旱的土地上，生活着以捕猎为生的兔狲。这是一种体型敦实的小型猫科动物，耳朵圆润，体型与家猫相当。它浓密的皮毛能够抵御极端低温，甚至可以耐受零下50摄氏度的严寒。兔狲白天待在废弃的旱獭洞穴或岩石裂缝中，日落时分，便独自出发，追捕鼠兔。在中国，兔狲被列入国家重点保护野生动物名录。
-
-最近几周，这种哺乳动物的动保人士，开始与甘肃的一个风电项目做抗争。该项目包括16座由混凝土和钢材建造的风机塔筒，高度达160米，塔筒顶部将安装总扫掠直径达220米的超大型风机叶片。根据非政府组织的调查，与该风电项目相关的环境影响评估报告存在严重错误，认为项目建设方仅凭GPS数据、规划图纸和卫星图像，就获得了相关审批许可。根据这些资料，建设方得出结论：项目所在地不存在任何受保护的动物物种，而且当地主管部门对此也没有提出异议。然而，这家公司并不走运。协会的志愿者此前已连续12个月在该区域布设了数十台红外线自动相机。这些设备记录了29只兔狲在各自洞穴与捕猎领地之间活动的情况，其种群密度位居世界最高水平之列。
-
-世界报同时指出，张掖市在风电项目建设方面并非新手。目前该市已有约450座风电设施投入运行，另有数量相当的风电设施正在建设之中。张掖的目标是到2030年实现10吉瓦的装机容量，相当于芬兰全国风电场的装机规模。如今，甘肃省甚至已经将太阳能和风能发出的电力输送至工业化程度更高的东部省份。
-
-世界报表示，非政府组织起初的行政途径没有取得成果，随后在微信公众号上发布的公开警报，引来了光明日报微信公众号的回应。该报评论指出，“红外摄像机每个月都能拍摄到兔狲，但环境影响评估报告却声称不存在受保护动物：谁来弥补数据方面的缺失？”
-
-与此同时，中国环保组织“自然之友”也向法院提交了一份申请，要求采取预防性禁令，暂停相关工程。到10月底，甘肃省生态环境部门宣布，已责令张掖市有关工作人员开展现场核查。
-
-本期世界报与中国相关的第二篇报道关注的是英国博朗普顿自行车成为亚洲仿冒品的目标，包括中国。当中指出，这家伦敦品牌的折叠自行车越来越频繁地遭到仿制，并被放到网上销售。此前，该公司历经六年诉讼，成功胜诉了一家韩国仿制企业，还得以阻止相关自行车在德国和法国销售。和许多企业不同的是，该公司选择将全部生产保留在英国，分别设在伦敦和谢菲尔德的两家工厂，而不是将生产转移到国外。但这无法完全阻止国外的仿制。
-
-博朗普顿自行车方面表示，这些仿制品背后的企业大多位于亚洲的自行车制造中心，例如台中，和中国一些地方。
-
-该公司并非特例。英国制造业协会于12月初发布的一项调查显示，在接受调查的企业中，48%曾遭到设在国外的竞争对手侵犯知识产权。其中，五分之一的企业因对相关制度缺乏信心，而放弃为自己的创新成果申请专利。在知识产权遭到侵犯时，维护自身权利是一件“成本高昂、过程复杂且耗时的事情，尤其是在供应商、销售商和电子商务平台分布于不同司法管辖区的情况下”。
-
-標籤：中国、法国世界报
 
 
 ---
@@ -1420,6 +1394,42 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 法国世界报 - 在中国张掖，兔狲和大型风电项目的斗争有进展了
+
+*2026-12-25 21:11｜呢喃*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
+
+发表时间： 25/12/2026 - 22:11
+
+本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bfc63ba2-00a7-11f2-a3c9-93f4f5b28d02/w:1024/p:16x9/AP04070909886.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>两只兔狲特写。</em></p>
+
+两只兔狲特写。 © ASSOCIATED PRESS - TOM UHLMAN摄影
+
+本期法国世界报与中国相关的内容有两则。首先是一篇对甘肃省兔狲与风力发电的报道。这篇文章指出，在甘肃张掖，兔狲这种小型猫科动物正在与大型风力发电项目做抗争，甘肃省环境部门已要求对该风电项目的生态影响重新进行评估。
+
+世界报表示，在中国西北部这篇干旱的土地上，生活着以捕猎为生的兔狲。这是一种体型敦实的小型猫科动物，耳朵圆润，体型与家猫相当。它浓密的皮毛能够抵御极端低温，甚至可以耐受零下50摄氏度的严寒。兔狲白天待在废弃的旱獭洞穴或岩石裂缝中，日落时分，便独自出发，追捕鼠兔。在中国，兔狲被列入国家重点保护野生动物名录。
+
+最近几周，这种哺乳动物的动保人士，开始与甘肃的一个风电项目做抗争。该项目包括16座由混凝土和钢材建造的风机塔筒，高度达160米，塔筒顶部将安装总扫掠直径达220米的超大型风机叶片。根据非政府组织的调查，与该风电项目相关的环境影响评估报告存在严重错误，认为项目建设方仅凭GPS数据、规划图纸和卫星图像，就获得了相关审批许可。根据这些资料，建设方得出结论：项目所在地不存在任何受保护的动物物种，而且当地主管部门对此也没有提出异议。然而，这家公司并不走运。协会的志愿者此前已连续12个月在该区域布设了数十台红外线自动相机。这些设备记录了29只兔狲在各自洞穴与捕猎领地之间活动的情况，其种群密度位居世界最高水平之列。
+
+世界报同时指出，张掖市在风电项目建设方面并非新手。目前该市已有约450座风电设施投入运行，另有数量相当的风电设施正在建设之中。张掖的目标是到2030年实现10吉瓦的装机容量，相当于芬兰全国风电场的装机规模。如今，甘肃省甚至已经将太阳能和风能发出的电力输送至工业化程度更高的东部省份。
+
+世界报表示，非政府组织起初的行政途径没有取得成果，随后在微信公众号上发布的公开警报，引来了光明日报微信公众号的回应。该报评论指出，“红外摄像机每个月都能拍摄到兔狲，但环境影响评估报告却声称不存在受保护动物：谁来弥补数据方面的缺失？”
+
+与此同时，中国环保组织“自然之友”也向法院提交了一份申请，要求采取预防性禁令，暂停相关工程。到10月底，甘肃省生态环境部门宣布，已责令张掖市有关工作人员开展现场核查。
+
+本期世界报与中国相关的第二篇报道关注的是英国博朗普顿自行车成为亚洲仿冒品的目标，包括中国。当中指出，这家伦敦品牌的折叠自行车越来越频繁地遭到仿制，并被放到网上销售。此前，该公司历经六年诉讼，成功胜诉了一家韩国仿制企业，还得以阻止相关自行车在德国和法国销售。和许多企业不同的是，该公司选择将全部生产保留在英国，分别设在伦敦和谢菲尔德的两家工厂，而不是将生产转移到国外。但这无法完全阻止国外的仿制。
+
+博朗普顿自行车方面表示，这些仿制品背后的企业大多位于亚洲的自行车制造中心，例如台中，和中国一些地方。
+
+该公司并非特例。英国制造业协会于12月初发布的一项调查显示，在接受调查的企业中，48%曾遭到设在国外的竞争对手侵犯知识产权。其中，五分之一的企业因对相关制度缺乏信心，而放弃为自己的创新成果申请专利。在知识产权遭到侵犯时，维护自身权利是一件“成本高昂、过程复杂且耗时的事情，尤其是在供应商、销售商和电子商务平台分布于不同司法管辖区的情况下”。
+
+標籤：中国、法国世界报
+
+
+---
 ### 芬兰称其击落的飞行物疑似俄罗斯巡航导弹，欧洲领导人密集发声
 
 *2026-12-25 19:26｜呢喃*
@@ -1428,7 +1438,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 20:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff4d4e8b0-fee6-11f1-917a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26357548312890.jpg&q=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f4d4e8b0-fee6-11f1-917a-216aed18483f/w:1024/p:16x9/AP26357548312890.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
 
 芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。 © llmavoimat via AP摄影
 
@@ -1460,7 +1470,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 19:08 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8fc41ca4-f327-11f1-a0ef-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg&q=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
 
 美国国防部长赫格塞斯（Pete Hegseth） REUTERS - Evelyn Hockstein
 
@@ -1510,7 +1520,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 18:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44420f76-eaf2-11f1-bd4c-81bc2b1dcd65%2Fw%3A1024%2Fp%3A16x9%2FAP26331416736252.jpg&q=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
 
 塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
 
@@ -1562,7 +1572,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 17:08
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1db865b2-007d-11f2-9fd0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26358424679117.jpg&q=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1db865b2-007d-11f2-9fd0-93f4f5b28d02/w:1024/p:16x9/AP26358424679117.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
 
 2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊） AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi
 
@@ -1608,7 +1618,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 16:34 更改时间： 25/12/2026 - 17:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg&q=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
 
 图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。 © Saul Loeb / AFP
 
@@ -1720,13 +1730,13 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 *2026-09-13 14:28｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 13/09/2026 - 16:28
 
 标注日期为9月13和14号的法国 « 世界报 »周末版头版关注内容非常丰富，包括中东战争最新局势，在也门胡塞武装周四控制了曼德海峡给沙特阿拉伯造成的困局；法国总统大选最新动态以及关于“人工智能引起的人类末日”的争论愈演愈烈等话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1d8aa40-ac5c-11f1-982e-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F000-C7NZ6T4.jpg&q=75"></div><p align="center"><em>2026年9月8日，在毛泽东逝世50周年纪念日前一天，在中国中部湖南省韶山市铜像广场上的人群</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1d8aa40-ac5c-11f1-982e-005056bf30b7/w:1024/p:16x9/000-C7NZ6T4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月8日，在毛泽东逝世50周年纪念日前一天，在中国中部湖南省韶山市铜像广场上的人群</em></p>
 
 2026年9月8日，在毛泽东逝世50周年纪念日前一天，在中国中部湖南省韶山市铜像广场上的人群 © Hector Retamal / AFP
 
@@ -1772,7 +1782,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F526b59d8-fe2d-11f1-aa72-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-0859-1.jpeg&q=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
 
 Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
 
@@ -1804,7 +1814,7 @@ Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 dé
 
 发表时间： 24/12/2026 - 21:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F587f86b8-ffdc-11f1-9c64-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg&q=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/587f86b8-ffdc-11f1-9c64-216aed18483f/w:1024/p:16x9/2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em></p>
 
 Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right) © MANDAI WILDLIFE GROUP
 
@@ -1817,39 +1827,3 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 截至 12 月下旬刚满月不久，正处于人工辅助喂养阶段（此前报道体重分别约 1100 克和 800～880 克），预计约 90 天长到亚成体/成年体型；幼崽暂难分辨雌雄。
 
 標籤：动物保护、中国
-
-
----
-### 中国考虑停止出口稀土—— 德国汽车业可能受影响
-
-*2026-12-24 18:25｜柏林特约记者 丹兰*
-
-据德国《焦点》周刊报道，美国试图限制中国获取高性能人工智能芯片。北京可能采取的反制措施，也可能波及德国汽车制造商。投资者已经开始在股市中感受到相关影响。
-
-发表时间： 24/12/2026 - 19:25
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9bf527e0-1204-11ea-80ac-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fterres_rares_rfi_0.jpg&q=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
-
-存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
-
-据路透社周三援引两名知情人士的消息报道，在与美国的争端中，中国正在考虑大幅收紧稀土出口限制，甚至不排除实施出口禁令。
-
-北京方面还在研究，是否对含有中国稀土、但在海外制造的芯片生产设备也实施限制。目前尚不清楚中国是否会采取这些措施，以及哪些国家可能受到影响。
-
-引发中国考虑采取上述措施的原因，是美国国会于本周一通过的一项法案。该法案旨在禁止向中国企业出售性能特别强大的美国芯片。这类处理器被用于训练人工智能模型。此前，尽管美国已经实施出口管制，先进的英伟达芯片仍然流入中国，这也是推动新法案出台的原因之一。今后，美国企业将必须追踪芯片的最终流向。此外，美国还希望荷兰和日本进一步限制向中国出售芯片制造设备。
-
-美国总统唐纳德·特朗普周二尚未明确表示是否会签署这项法案。据路透社报道，特朗普周三上午在给《华尔街日报》的消息中警告称，可能爆发大规模贸易战。特朗普表示，美国应该只限制英伟达Blackwell这一代芯片以及未来的顶尖型号，而其他所有芯片仍应继续向中国出售。
-
-周二，英伟达股价在华尔街下跌了4.6%。同一天，评级机构标准普尔下调了该公司的信用评级。新的出口规定对英伟达造成的直接经济损失可能相对有限，因为此前的限制措施已经使该公司基本失去了中国数据中心市场。
-
-但荷兰芯片设备制造商ASML面临的情况则有所不同。ASML生产的设备能够将极其微小的电路图案印制到硅片上。据路透社分析，中国市场约占ASML营业收入的四分之一。美国新的出口规定甚至可能涉及已经售出设备的维护服务。如果ASML因此限制对华供货，公司将面临营业收入下降的风险。但另一方面，如果北京采取反制措施，限制稀土出口，ASML自身也可能缺少重要零部件。
-
-根据公司年度报告，自2024年以来，ASML一直在为中国可能限制磁体出口做准备。周二，ASML在阿姆斯特丹的股价下跌了3.2%。
-
-德国汽车制造商同样依赖中国稀土磁体。稀土是制造高性能永磁体的重要原材料，而这类磁体被广泛应用于许多电动汽车的驱动系统。
-
-2025年4月，中国对七种稀土实施出口许可制度。据国际能源署（IEA）称，当时一些汽车制造商不得不减少生产，甚至暂时停产。
-
-德国复兴信贷银行（KfW）对德国的进口数据进行了分析。结果显示：2026年1月至8月，德国从欧盟以外国家进口的稀土中，有97%直接来自中国。这意味着，如果中国进一步收紧稀土出口，德国工业，尤其是汽车制造业，也可能受到明显影响。
-
-標籤：德国、美国、稀土、汽车、中国

@@ -1,3 +1,13 @@
+### What Darwin's deeply rooted love for its banyan trees can teach us about survival
+
+*2026-12-27 01:00｜Ruby Vella*
+
+Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.
+
+標籤：Trees、Indigenous Australians、Urban Development and Planning、Cyclones、Buddhism
+
+
+---
 ### Israel strikes Lebanon while protesters clash with police in Tel Aviv
 
 *2026-12-27 00:38*
@@ -188,7 +198,7 @@ An injury scare to captain Joe Root was the one lowlight of a solid opening day 
 
 
 ---
-### Defending line honours champ leads Sydney Hobart fleet
+### Tribeca Loyal leads Sydney Hobart, two retirements on race's second day
 
 *2026-12-26 20:34｜Adam Langenberg*
 
@@ -235,13 +245,3 @@ The contract for Hobart’s new $1.25 billion stadium has been published online,
 There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.
 
 標籤：Shark Attacks、El Niño、Climate Change
-
-
----
-### Soft plastics recycling 'crisis' as processors face raw material shortage
-
-*2026-12-26 18:57｜Emma Siossian and Lauren Bohane*
-
-With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.
-
-標籤：Recycling and Waste Management、Sustainability、Manufacturing

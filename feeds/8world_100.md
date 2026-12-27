@@ -1,3 +1,25 @@
+### 缅甸总统敏昂莱访华三天 出席区域峰会并会晤中国政府官员
+
+*2026-12-27 08:57｜8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--0qaR-Dkv--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/09/01/w_4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>缅甸总统敏昂莱。（图：路透社）</em></p>
+
+缅甸总统敏昂莱今天（27日）起对中国展开为期三天的访问，出席区域峰会，并同中国政府官员举行会谈。
+
+《路透社》报道，缅甸总统发言人通过通讯平台Telegram表示，敏昂莱将在中国南部城市桂林出席峰会，并同中国政府官员举行会谈。他也将会见香港特区行政长官李家超和商界代表。
+
+这是敏昂莱今年出任总统以来第二次访华。他今年6月曾对中国进行为期五天的国事访问，并同中国国家主席习近平会晤。
+
+从本月24日起，暂停对多个反政府武装组织的一切进攻行动，为期两天。
+
+缅甸政府也计划明年2月5日到9日，在首都内比都召开和平会议。
+
+《路透社》报道，由军方主导的国家团结与和平谈判委员会已拟定新的框架，让缅甸多个武装组织通过不同途径参与和平进程。
+
+缅甸军方2021年发动政变，推翻昂山素季领导的民选政府后，缅甸就一直深陷内战。冲突至今已造成超过10万人死亡，380万人流离失所。
+
+
+---
 ### 尼日利亚过去两天接连发人踩人惨剧 酿至少39死
 
 *2026-12-27 08:22｜8world*
@@ -116,7 +138,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_074550.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚环境部长阿图。（图：马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_074550.png%3Fitok%3DkpXpVkiB&q=75"></div><p align="center"><em>马来西亚环境部长阿图。（图：马新社）</em></p>
 
 马来西亚环境部长阿图（Arthur Joseph Kurup）表示，将遵从国家元首苏丹依布拉欣的谕令，继续履行部长职责。
 
@@ -146,7 +168,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_074208.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_074208.png%3Fitok%3Dmxnp-CPC&q=75"></div>
 
 加密货币交易平台Coinbase。（图：路透社）
 
@@ -178,7 +200,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/Capture_1046.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>凤山巴刹和小贩中心 图: Google Maps</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FCapture_1046.JPG%3Fitok%3Dq8vA7STA&q=75"></div><p align="center"><em>凤山巴刹和小贩中心 图: Google Maps</em></p>
 
 全岛六个小贩中心和巴刹下周将陆续关闭进行例常清洗工作。其中，加冷区巴刹与熟食中心将关闭三天。
 
@@ -204,7 +226,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_072630.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_072630.png%3Fitok%3DfQCdMdjC&q=75"></div>
 
 警方驻守在无人机坠毁的地点。（图：路透社）
 
@@ -242,7 +264,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_071059.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_071059.png%3Fitok%3DZy14bVm6&q=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -464,7 +486,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F261226-top10-l10-cte-bus.png%3Fitok%3D6OgbwhJJ&q=75"></div><p align="center"><em>261226-top10-l10-cte-bus</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/261226-top10-l10-cte-bus.png?w=800&ssl=1&quality=75"></div><p align="center"><em>261226-top10-l10-cte-bus</em></p>
 
 为什么开枪不射巴士轮胎？警方解释截停重型车辆风险。
 
@@ -606,7 +628,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 新学年即将开始，不少家长陆续带孩子理发。受访理发业者指出，过去两个星期，理发的学生人数有所增加，预计开学前一个星期将迎来高峰期。 印刷业者也赶着印制教材，为新学年做准备。有印刷业者指出，接到更多来自补习中心的订单，这个月同上个月相比，增加约一成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_173829.png%3Fitok%3DqoRp3Eed&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/screenshot_2026-12-26_173829.png?w=800&ssl=1&quality=75"></div>
 
 位于武吉知马购物中心excelprint solutions印刷店，12月份的整体印刷订单比11月份增加约一成，补习中心主要印制新学年的课程表、练习簿、测验卷和参考答案等，部分教材的印刷量可达数千份。（图：曾琬瑜）
 
@@ -614,7 +636,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 位于乌节路的Be Salon发廊则观察到，近期前来理发的学生有所增加，不过由于不少顾客习惯提前规划，因此理发需求相对分散。 发廊总监梁文豪说，一些学生会在出国度假前先理发一次，回国后再修剪头发，为开学做准备。多数学生还是选择在开学前一个星期理发。 发廊约九成的顾客通过预约上门，有些甚至提前一个月预约。为了应付年底理发需求，发廊有时也会延长营业时间。 梁文豪说：“我们尽量不要拒绝客人，但是有可能会把营业时间拉长。比如说我们8点半关门，经常都要9点半、10点半。” 他也指出，有些顾客希望以新造型迎接新的一年，所以上门理发，进一步带动生意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimage_-_2026-12-26t174927.784.jpeg%3Fitok%3D9lv1gx9n&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/image_-_2026-12-26t174927.784.jpeg?w=800&ssl=1&quality=75"></div>
 
 位于乌节路的Be Salon发廊也观察到，近期前来理发的学生有所增加，不过由于不少顾客习惯提前规划，理发需求相对分散。（图：曾琬瑜）
 
@@ -642,7 +664,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 记者今早（26日）走访位于芽笼的沈氏坊巴刹与熟食中心，远远就能看到高挂的大红灯笼，走近还能闻到阵阵牛油香。圣诞节才刚过，这里已洋溢着浓浓的年味。 循着香气来到老字号汉发糕饼屋（Hung Huat Cakes and Pastries），只见黄梨挞、青豆饼和榴梿球等各式年饼已摆上货架。业者已推出约30种年饼，并陆续接到顾客的订单。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fimg_6382.jpg%3Fitok%3DJFe7mp-l&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/img_6382.jpg?w=800&ssl=1&quality=75"></div>
 
 沈伟杰手握2027新春系列的新产品——榴梿球。（图：黄秋怡）
 
@@ -650,7 +672,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 同样赶在圣诞节前开卖年货的，还有位于饼店对面的童年装饰店（Childhood Toys & Festival Decoration Shop）。圣诞帽还没收起，红包封、灯笼和各式新春饰品已陆续登场，两个佳节的装饰品同场争艳。 老板黄敦平说，店家从12月中旬就开始售卖新年装饰品，这种提早迎接农历新年的做法已持续多年。 他一般会提前半年订货，如果两个佳节相隔较近，就会同时售卖圣诞商品和新年饰品。 “这样的安排也方便顾客一次过买齐两个佳节的装饰品，等家里大扫除后，就能直接换上新春装饰。” 黄敦平观察到，今年12月的买气比去年同期略逊，不过，购买新年饰品的顾客当中，约七成使用邻里购物券付款。 他说：“印象深刻的是一名30多岁的女顾客，一次购买价值两三百元的商品，单是红包就花了100多元。她一开始问我可不可以用邻里购物券，我说可以，她就把所有邻里购物券都用光。” 黄敦平认为，随着购物券使用期限临近，加上使用购物券无需自掏现金，一些顾客也更舍得消费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fchildhood_toys.png%3Fitok%3DOBkDG3YK&q=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/childhood_toys.png?w=800&ssl=1&quality=75"></div><p align="center"><em>童年装饰店的新春和圣诞饰品同场争艳。</em></p>
 
 在大巴窑一带，不少邻里商家也已摆出年货，吸引民众上门挑选。 五金店Y.Y. Household早在12月初就开始售卖新年饰品。店员洪键颂说，不少顾客希望有更多款式可供选择，因此店家每年都会提早备货。目前约六至七成顾客是来购买年货的。 达人面包店（Baker Talent）则从12月22日开始售卖年饼，比往年更早。 店员吴声娇坦言，提早开卖是为了争取更多生意。 “行情不好，要早一点。” 虽然一些顾客认为现在办年货还太早，但也有人趁着促销，一次买下七八罐年饼。 除了邻里小店，超市也从圣诞前夕开始陆续将各式年饼摆上货架。 有受访民众表示，趁年货刚上市，款式齐全，看到心仪的新年饰品就会考虑买下，以免日后商品售罄，想买也买不到。 也有民众乐见圣诞与新春的热闹氛围交织，认为商家提早摆出年货，更添逛街的乐趣。 “现在有佳节气氛，大家都喜欢出来逛逛，是最好的时节。”
 
@@ -1024,7 +1046,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/26/malaysia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fmalaysia.jpg%3Fitok%3Db5iAukb2&q=75"></div>
 
 马夫兹促阿末扎希告假，将个人与政党利益区分开来。（图：中国报）
 
@@ -1127,46 +1149,6 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 欧洲-地中海地震中心（EMSC）表示，地震在当地时间清晨5点52分发生，震源位于米纳哈萨县（Minahasa），距离苏拉威西首府帕卢（Palu）大约200公里，深度为35公里。
 
 標籤：indonesia earthquake、印度尼西亚、苏拉威西、地震
-
-
----
-### 马国女网民发帖“应征”副首相 安华幽默回应：须减薪20%
-
-*2026-12-25 23:49｜8world*
-
-摘要：马来西亚女网民在Threads发文“应征”副首相，首相安华亲自幽默回应：可以，但薪水扣20%。
-
-女网民随后更新领英资料，自称“通过Threads获委任的副首相”，帖文引发网民热议。
-
-马国目前一名副首相职位悬空；另一名副首相为砂拉越政党联盟的法迪拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2FWhatsApp%2520Image%25202026-12-26%2520at%252000.28.30.jpeg%3Fitok%3DPuH6FkEe&q=75"></div>
-
-马国女网民发帖“应征”副首相。（图：Threads截图）
-
-马来西亚一名女网民在社交媒体发文表示有意应征副首相一职，没想到竟获得首相安华亲自回应，幽默表示“可以”，但薪水须减20%。
-
-这名女网民在社交平台Threads发文，说有意应征副首相一职，还列出求职条件，并标记安华的账号。
-
-她在帖文写道“薪水可商量” “离职通知期需一个月” “愿意搬到布城”。
-
-她随后补充说：“如果要安排面试，我倾向线上进行。面对面也可以，但必须提早通知，因为我要申请年假。”
-
-没想到，安华在大约四个小时后亲自留言回应：“可以，但薪水要扣20%。”
-
-获得安华回复后，这名网民也更新了自己的领英（LinkedIn）账号资料，注明自己是“通过Threads获委任的副首相”。
-
-帖文引起网民热议，不少人纷纷留言表示支持。
-
-在安华回应之前，胡丝妮娜还感谢其中一名网民的支持，并打趣说，如果自己当上副首相，将确保民众可以在美妆药店使用慈悯基本援助金（MyKasih）。
-
-随着国阵兼巫统主席阿末扎希辞职，马国目前仅剩砂拉越政党联盟的法迪拉一名副首相，另一副首相职位悬空。
-
-標籤：马国国阵退出团结政府、马来西亚、Malaysia、Anwar、安华
 
 
 ---

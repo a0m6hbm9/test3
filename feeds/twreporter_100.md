@@ -160,15 +160,15 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154159-5fc354ac59ebd0718a33ecf5c60f8d62-mobile.jpg&q=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154208-ced2407e2a4e78fa0c54c65eda01ac44-mobile.jpg&q=55"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154208-ced2407e2a4e78fa0c54c65eda01ac44-mobile.jpg?w=800&ssl=1&quality=35"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154217-de239f678afb6bbbbeeca2cf2558c70c-mobile.jpg&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154217-de239f678afb6bbbbeeca2cf2558c70c-mobile.jpg?w=800&ssl=1&quality=35"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154224-dbacd16d35580901e90c90bf3d47f667-mobile.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154232-729fd7c455b7ab05a678b79ff06382b1-mobile.jpg&q=40"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154241-f6334d0829a9c4a540fd894d67e26258-mobile.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154241-f6334d0829a9c4a540fd894d67e26258-mobile.jpg?w=800&ssl=1&quality=50"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222154248-e965bb0d72256e1d8cf2ec915369badc-mobile.jpg&q=70"></div>
 
