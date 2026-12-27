@@ -2182,38 +2182,6 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 
 ---
-### 12月25日越南证券市场数据一览 【图表新闻】
-
-*2026-12-25 20:30*
-
-类别
-
-2026年12月27日周日 07:58 Nhan Dan Online
-
-* 视频
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
-
-2026年12月25日星期五 08:30
-
-; "Facebook"); "Twitter"); "Print")
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FeQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w%2Fchung-khoan-20-7.png.avif&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBycA6J4VEl4vKU_23-lzU6Iv9TjSRloUnOg_jhFW0hdAR%2F2010.png.avif&q=75"></div>
-
-最多点击
-
-滚动新闻
-
-08/12/2026 11:17 12月8日越南证券市场数据一览 【图表新闻】
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1642.96点和223.39点。
-
-08/12/2026 01:52 ESG标准化——提升上市企业竞争力
-
-
----
 ### 2026年十大科技事件【图表新闻】
 
 *2026-12-25 16:29｜Nhan Dan Online*

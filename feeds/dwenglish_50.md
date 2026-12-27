@@ -1,3 +1,23 @@
+### Germany news: Police probe homophobic attack at Berlin bar
+
+*2026-12-27 13:53*
+
+After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives. DW has more.
+
+標籤：News
+
+
+---
+### Kashmir: Srinagar sees heaviest snowfall in decades
+
+*2026-12-27 13:33*
+
+Victims were recorded in two separate incidents related to the extreme weather in Srinagar. This comes at a time when tourists flock to the region for New Year's celebrations.
+
+標籤：News
+
+
+---
 ### Israel hits east Lebanon after strike kills Hezbollah leader
 
 *2026-12-27 10:53*
@@ -175,26 +195,6 @@ Under heavy international sanctions, Pyongyang is courting Chinese and Russian t
 The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?
 
 標籤：World
-
-
----
-### DR Congo: Ebola outbreak death toll tops 7,000
-
-*2026-12-26 10:48*
-
-Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.
-
-標籤：News
-
-
----
-### Germany news: Avalanche warnings in place in Bavarian Alps
-
-*2026-12-26 10:47*
-
-Several ski resorts in Germany have issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic output.
-
-標籤：News
 
 
 ---

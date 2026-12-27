@@ -160,108 +160,6 @@
 
 
 ---
-### Batik Sadong tarik perhatian pengunjung di Festival Kraf Johor 2026
-
-*2026-12-26 12:46｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-81.jpg&q=75"></div>
-
-JOHOR BAHRU, 26 Dis: Keunikan motif yang berteraskan identiti lima etnik utama Sarawak menjadi keistimewaan Batik Sadong dari Kampung Pelandok Laut, Sadong Jaya, yang diperkenalkan pada Festival Kraf Johor 2026.
-
-Pemilik Kraf Batik Sadong, Abdul Wahab Ayob, 61, berkata, setiap motif yang dihasilkan bukan sekadar menampilkan keindahan seni tekstil, malah membawa makna tersendiri yang mencerminkan identiti dan warisan masyarakat Sarawak.
-
-Beliau berkata lima motif utama yang diketengahkan mewakili etnik Iban, Bidayuh, Orang Ulu, Melayu Sarawak dan Melanau.
-
-“Setiap etnik mempunyai identiti dan keunikan tersendiri yang diterjemahkan melalui motif batik. Kami mahu memperkenalkan kepelbagaian budaya Sarawak kepada masyarakat menerusi hasil seni ini,” katanya ketika di TVS di festival itu di sini, hari ini.
-
-Menurutnya, selain menitikberatkan keunikan motif, kualiti produk turut menjadi keutamaan bagi memastikan setiap hasil batik memenuhi standard yang ditetapkan.
-
-Beliau berkata Kraf Batik Sadong yang mula beroperasi lima tahun lalu diusahakan bersama isterinya, Piut Jawi, dengan memberi tumpuan kepada penghasilan batik berteraskan identiti dan budaya Sarawak.
-
-Sementara itu, Abdul Wahab berkata, penyertaan buat kali pertama dalam Festival Kraf Johor 2026 memberi peluang kepada pihaknya memperkenalkan Batik Sadong kepada pasaran lebih luas.
-
-“Sambutan pengunjung amat menggalakkan, khususnya dalam kalangan masyarakat Johor, selain turut mendapat perhatian pengunjung dari Singapura.
-
-Festival Kraf Johor 2026 yang berlangsung dari 17 hingga 28 Disember di Padang Akasia, Angsana Johor Bahru Mall, menghimpunkan lebih 200 usahawan kraf dari seluruh negara.
-
-Edisi ke-13 bertemakan “Kraf Inspirasi Kehidupan” itu dianjurkan Kementerian Pelancongan, Seni dan Budaya menerusi Perbadanan Kemajuan Kraftangan Malaysia bagi memperluas pasaran produk kraf tempatan, mengukuhkan jaringan perniagaan serta meningkatkan daya saing usahawan.
-
-Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonstrasi pembuatan kraf, aktiviti interaktif, pameran, persembahan kesenian dan permainan tradisional bagi memberi peluang kepada pengunjung mengenali warisan kraf negara. – TVS
-
-
----
-### Dua lelaki ditahan curi bateri lori di Betong
-
-*2026-12-26 12:49｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T200041.844.jpg&q=75"></div>
-
-BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
-
-Ketua Polis Daerah Betong, Superintendan Irwan Saimi berkata, kedua-dua suspek berusia 19 dan 20 tahun itu ditahan di lokasi berasingan hasil tindakan susulan dan siasatan polis.
-
-“Kejadian dipercayai berlaku kira-kira jam 8 pagi apabila seorang pekerja mendapati penghadang bateri lori terbuka dan mempunyai kesan umpilan.
-
-“Kecurian itu menyebabkan kerugian dianggarkan sebanyak RM350,” katanya dalam kenyataan hari ini.
-
-Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.30 pagi hingga 11.20 pagi pada hari sama.
-
-“Maklumat yang diperoleh daripada suspek turut membantu polis menemukan dan merampas semula bateri yang dicuri.
-
-“Kedua-dua suspek akan dibawa ke mahkamah esok, 27 Disember, bagi permohonan reman untuk membantu siasatan lanjut,” tegasnya.-TVS
-
-
----
-### Lelaki dikhuatiri dibaham buaya di Sungai Lasun belum ditemui
-
-*2026-12-26 13:29｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T202252.405.jpg&q=75"></div>
-
-LAHAD DATU, 26 Dis: Seorang lelaki berusia 45 tahun yang dipercayai dibaham buaya ketika memancing di Sungai Lasun, di sini, masih belum ditemukan selepas operasi mencari dan menyelamat (SAR) memasuki hari kedua hari ini.
-
-Operasi pencarian hari ini diperluas kepada radius 10 kilometer berbanding tiga kilometer semalam dari lokasi terakhir mangsa dilaporkan hilang.
-
-Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sabah dalam kenyataan memaklumkan tiga bot digunakan bagi memperluas kawasan pencarian dengan tumpuan di permukaan sungai.
-
-“Semasa operasi SAR dijalankan pasukan penyelamat menjumpai seekor buaya bersaiz besar dan petugas Jabatan Hidupan Liar telah melepaskan satu das tembakan ke arah buaya berkenaan,” menurut kenyataan itu.
-
-Bagaimanapun, tiada maklumat lanjut mengenai keadaan reptilia berkenaan atau sama ada ia terbabit dalam kejadian itu.
-
-Dalam kejadian kira-kira jam 12.30 tengah hari pada Khamis, mangsa bersama adik iparnya sedang memancing dengan menaiki sebuah perahu sebelum mangsa yang berada di bahagian belakang perahu dipercayai disambar buaya dan ditarik ke dalam sungai.
-
-Adik ipar mangsa menunggu kira-kira 20 minit di lokasi kejadian sebelum beredar untuk mendapatkan bantuan dan membuat laporan polis.
-
-JBPM menerima panggilan kecemasan pada jam 7.39 pagi semalam sebelum menggerakkan lima anggota dari Balai Bomba dan Penyelamat (BBP) Lahad Datu ke lokasi kejadian.
-
-Operasi bersepadu itu turut disertai Polis Diraja Malaysia (PDRM), Jabatan Hidupan Liar (JHL), Angkatan Pertahanan Awam Malaysia (APM) dan Pasukan Gerakan Am (PGA).
-
-Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditemukan dan akan disambung semula esok. – TVS
-
-
----
-### Anwar ucap selamat ulang tahun kepada Presiden Timor-Leste
-
-*2026-12-26 14:00｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F981939273_1783485573133002_3853762059115512783_n.jpg&q=75"></div>
-
-KUALA LUMPUR, 26 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan ucapan selamat ulang tahun kelahiran ke-77 kepada Presiden Timor-Leste Jose Ramos-Horta.
-
-Menerusi hantaran di Facebook hari ini, beliau menyifatkan Ramos-Horta sebagai sahabat yang mempunyai keteguhan nurani seorang negarawan.
-
-“Perjalanan hidup dan perjuangan beliau adalah cerminan keteguhan nurani seorang negarawan yang tidak pernah lelah memperjuang kebebasan, keamanan dan martabat bangsanya,” menurut hantaran itu.
-
-Anwar turut mendoakan agar pemimpin berkenaan sentiasa dikurniakan kesihatan yang baik, kebijaksanaan serta kekuatan untuk terus memimpin rakyat Timor-Leste menuju masa depan lebih makmur dan sejahtera.
-
-Selain itu, beliau mendoakan agar persahabatan kedua-dua negara terus mekar, berpaksikan semangat persaudaraan, saling hormat serta memiliki tekad dan iltizam bersama dalam membina rantau ASEAN yang aman, adil, berukun dan berdaya tahan.
-
-Perdana Menteri turut menitipkan ucapan ringkas dalam bahasa Portugis berbunyi “Feliz aniversário, meu amigo!” yang bermaksud “Selamat hari lahir, sahabatku!”
-
-Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan Nobel 1996 atas usaha berterusan beliau mencari penyelesaian damai terhadap konflik di Timor-Leste dan kini berkhidmat sebagai Presiden negara berkenaan bagi penggal kedua sejak Mei 2022. -TVS
-
-
----
 ### Lebih 6,500 kes keguguran direkodkan di Gaza dalam tempoh sembilan bulan
 
 *2026-12-26 14:45｜Bernama*
@@ -311,6 +209,228 @@ Meskipun gencatan senjata berkuat kuasa sejak 10 Okt 2025, Israel terus menyekat
 Pelanggaran gencatan senjata oleh Israel turut mengakibatkan 1,833 rakyat Palestin terkorban dan 6,637 lagi cedera setakat 26 Dis, menurut Kementerian Kesihatan Gaza.
 
 Sejak Oktober 2023, Israel melakukan genosid di Gaza yang mengorbankan kira-kira 75,000 rakyat Palestin dan mencederakan 176,750 yang lain, kebanyakannya wanita dan kanak-kanak, selain memusnahkan kira-kira 90 peratus infrastruktur di wilayah itu. -TVS
+
+
+---
+### 明年首季检讨内阁表现 阿邦佐要求交出实绩
+
+*2026-12-27 05:37｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
+
+（古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，检讨工作将重点评估各部门在落实施政重点、工作目标及预期成果方面的进展，确保各部门履行职责，并按计划推进各项工作。
+
+他说，身为砂总理，他将全面监督各部门运作，确保各项政策、发展计划及措施得到有效协调和落实，并符合砂整体发展方向。
+
+阿邦佐哈里强调，新内阁成员的遴选经过审慎考量，兼顾族群平衡，确保砂多元族群获得公平代表。
+
+“委任新面孔及年轻成员，也体现砂政府对领导层新老交替及接班人培养的重视，确保砂在2030年及未来发展具有延续性。”
+
+他强调，年轻领袖将有机会累积经验、提升领导能力，为未来肩负更大责任做好准备，而资深内阁成员则可凭借丰富经验，为新一代领袖提供指导。
+
+阿邦佐哈里也要求所有内阁成员秉持廉正、尽责及问责精神，以果断领导、有效执行力及可衡量的施政成果，兑现对人民的承诺，不负人民所托。
+
+
+---
+### Fatimah, Kim Shin penasihat kementerian
+
+*2026-12-27 03:56｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
+
+KUCHING, 27 Dis: Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin akan dilantik sebagai penasihat kepada kementerian susulan penyusunan semula barisan Kabinet Sarawak yang baharu.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, kedua-dua mereka yang sebelum ini menganggotai kabinet negeri akan terus menyumbang pengalaman dan kepakaran dalam membantu kementerian berkaitan.
+
+“Berhubung dengan dua anggota kabinet terdahulu yang tidak disenaraikan dalam barisan baharu iaitu Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin, mereka akan menggalas peranan sebagai penasihat bagi portfolio-portfolio yang berkaitan,” katanya.
+
+Beliau berkata demikian pada Sidang Media Khas yang diadakan di Kompleks Sri Pertiwi di sini, hari ini.
+
+Sebelum ini, Fatimah telah menerajui portfolio berkaitan pembangunan wanita, kanak-kanak dan kesejahteraan komuniti selama lebih 15 tahun.
+
+Lee Kim Shin yang menerajui Kementerian Pengangkutan Sarawak sejak penubuhannya pada Ogos 2019 telah berkhidmat dalam portfolio itu selama lebih tujuh tahun.
+
+Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota Sentosa, Wilfred Yap Yao Sin sebagai Timbalan Speaker Dewan Undangan Negeri (DUN) Sarawak.
+
+“Saya juga berbesar hati untuk mengumumkan bahawa Ahli bagi N12, Kota Sontasa, Wilfred Yap akan dilantik sebagai Timbalan Speaker bagi Dewan Undangan Negeri Sarawak,” ujarnya.-TVS
+
+
+---
+### Premier umum senarai kabinet baharu Kerajaan Sarawak, 14 menteri dan 32 timbalan menteri
+
+*2026-12-27 03:12｜更新：2026-12-27 05:55｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
+
+KUCHING, 27 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mengumumkan senarai kabinet baharu Kerajaan Sarawak.
+
+Beliau berkata, sebanyak 13 kementerian diperkenal yang akan dipimpin oleh 14 menteri dan 32 timbalan menteri.
+
+Menurutnya, senarai kabinet itu disusun dengan strategik dan menyeluruh bagi memastikan semua aspek pembangunan Sarawak diberi perhatian.
+
+“Fokus kami merangkumi transformasi global dan pembangunan infrastruktur, industri pertanian dan makanan, tenaga boleh baharu, pembangunan modal insan, penjagaan kesihatan, perumahan, serta kebajikan sosial,” katanya.
+
+Beliau berkata demikian pada Sidang Media Khas di Kompleks Sri Pertiwi di sini, hari ini.
+
+Antara kementerian baharu ialah Kementerian Digital dan Komunikasi, selain Kementerian Undang-Undang dan Pembangunan Sosial.
+
+Beliau berkata, Kerajaan Sarawak juga akan terus memperkukuh hubungan dengan Kerajaan Persekutuan menerusi pendekatan libat urus konstruktif bagi merealisasikan sepenuhnya hak dan kepentingan Sarawak.
+
+Berikut merupakan senarai yang diumumkan:
+
+Kementerian Tenaga dan Ekonomi Baharu
+
+Menteri: Datuk Patinggi Tan Sri Abang Johari Tun Openg Menteri II: Datuk Ibrahim Baki
+
+Timbalan Menteri (Pemantauan Projek, DBKU dan Hal Ehwal Islam): Datuk Dr Abdul Rahman Junaidi
+
+Timbalan Menteri (Hal Ehwal Korporat dan UKAS): Dato Fazzrudin Abdul Rahman
+
+Timbalan Menteri (Tenaga): Datuk Dr Hazland Abang Hipni
+
+Timbalan Menteri (Kelestarian Ekonomi Kitaran): Christopher Gira Sambang
+
+Kementerian Kewangan
+
+Menteri: Datuk Amar Douglas Uggah Embas
+
+Timbalan Menteri: Datuk Dr Annuar Rapaee
+
+Kementerian Infrastruktur dan Pembangunan Pelabuhan
+
+Timbalan Menteri (Pembangunan Infrastruktur): Datuk Aidel Lariwoo
+
+Timbalan Menteri (Pelabuhan): Datuk Gerald Rentap Jabu
+
+Timbalan Menteri (Pengangkutan): Dato Lo Khere Chiang
+
+Kementerian Pembangunan Tanah, Perancangan, Urbanisasi dan Perumahan dan Alam Sekitar
+
+Menteri: Datuk Amar Awang Tengah Ali Hasan
+
+Timbalan Menteri (Pembangunan Tanah): Datuk Dr Mohammad Razi Sitam
+
+Timbalan Menteri (Perancangan Bandar dan Perumahan): Abdul Yakub Arbi
+
+Timbalan Menteri (Alam Sekitar): Dr Johnichal Rayong Ngipa
+
+Timbalan Menteri (Penempatan Baharu dan Penempatan Semula): Joseph Chieng Jin Ek
+
+Kementerian Kesihatan Awam dan Kerajaan Tempatan
+
+Menteri: Datuk Amar Dr Sim Kui Hian
+
+Timbalan Menteri (Kerajaan Tempatan): Datuk Dr Abdul Rahman Ismail
+
+Timbalan Menteri (Kesihatan Awam): Datuk Dr Jerip Susil
+
+Kementerian Industri Makanan, Komoditi dan Pembangunan Pertanian
+
+Menteri: Dato Sri Dr Stephen Rundi Utom
+
+Timbalan Menteri (Industri Makanan dan Pembangunan Pertanian): Datuk Dr Juanda Jaya
+
+Timbalan Menteri (Komoditi): Datuk Liwan Lagang
+
+Kementerian Utiliti dan Telekomunikasi
+
+Menteri: Dato Sri Julaihi Narawi
+
+Timbalan Menteri (Telekomunikasi): Datuk Martin Ben
+
+Timbalan Menteri Utiliti (Air): Azizul Annuar Adenan
+
+Kementerian Perdagangan, Perindustrian, Industri Kreatif dan Pembangunan Usahawan
+
+Menteri: Dato Sri Abdul Karim Rahman Hamzah
+
+Timbalan Menteri (Perdagangan, Industri dan Pelaburan): Datuk Dr Malcolm Mussen Lamoh
+
+Timbalan Menteri (Industri dan Taman Agro): Allan Siden Gramong
+
+Timbalan Menteri (Pembangunan Usahawan): Dayang Noorazah Awang Sohor
+
+Kementerian Pendidikan, Inovasi dan Pembangunan Bakat
+
+Menteri: Dato Sri Roland Sagah Wee Inn
+
+Timbalan Menteri (Pendidikan dan Inovasi): Datuk Dr Annuar Rapaee
+
+Timbalan Menteri (Pembangunan Bakat): Dato Miro Simuh
+
+Kementerian Digital dan Komunikasi
+
+Menteri: Datuk Len Talif Salleh
+
+Timbalan Menteri (Digital): Datuk Snowdan Lawan
+
+Timbalan Menteri (Komunikasi): Datuk Abdullah Saidol
+
+Kementerian Pelancongan, Seni dan Budaya
+
+Menteri: Datuk Dr Penguang Manggil
+
+Timbalan Menteri (Pelancongan): Datuk Dr Ripin Lamat
+
+Timbalan Menteri (Seni dan Budaya): Datuk Majang Renggi
+
+Kementerian Belia dan Sukan
+
+Menteri: Datuk Sebastian Ting Chiew Yew
+
+Timbalan Menteri (Belia): Dato Dennis Ngau
+
+Timbalan Menteri (Sukan): Dato Fazzrudin Abdul Rahman
+
+Kementerian Undang-Undang dan Pembangunan Sosial
+
+Menteri: Datuk Sharifah Hasidah Sayeed Aman Ghazali
+
+Timbalan Menteri (Undang-undang): Datuk Michael Tiang Ming Tee
+
+Timbalan Menteri (Kebajikan): Datuk Henry Harry Jinep
+
+Timbalan Menteri (Kesejahteraan Kebajikan): Datuk Ding Kuong Hiing
+
+Jabatan Premier Sarawak (Undang-Undang dan Hak Adat Bumiputera)
+
+Menteri: Dato Sri John Sikie Tayai
+
+Timbalan Menteri (Integriti dan Ombudsman): Dr Safiee Ahmad
+
+Timbalan Menteri (Undang-Undang dan Hak Adat Bumiputera): Datuk Jefferson Jamit Unyat
+
+Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan)
+
+Menteri: Datuk Gerawat Gala
+
+Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
+
+
+---
+### Lelaki cedera selepas lori dipandu terbabas di Jalan Sangan–Tatau
+
+*2026-12-26 23:55｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071948.011.png&q=75"></div>
+
+TATAU, 27 Dis: Seorang lelaki cedera selepas lori yang dipandu terbabas di Jalan Sangan–Tatau, Ulu Merit, malam tadi.
+
+Dalam kejadian sekitar jam 8.13 malam, mangsa terlebih dahulu dikeluarkan oleh orang awam sebelum dibawa ke Klinik Tatau menggunakan ambulans Kementerian Kesihatan Malaysia (KKM).
+
+Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu sebelum anggota dari Balai Bomba dan Penyelamat (BBP) Tatau digerakkan ke lokasi.
+
+“Pasukan bomba tiba di lokasi pada jam 9.15 malam selepas menempuh perjalanan sejauh 61 kilometer.
+
+“Bagaimanapun, jentera bomba tidak dapat memasuki kawasan kejadian berikutan laluan berkenaan merupakan jalan balak yang tidak berturap selain keadaan bukit yang mengalami gelongsoran tanah sehingga menutupi sebahagian jalan akibat hujan,” menurut kenyataan itu.
+
+Bagi mengelakkan risiko kepada jentera, anggota bomba menaiki kenderaan polis bersama peralatan menyelamat untuk melakukan pemantauan di lokasi kejadian.
+
+Pemeriksaan mendapati tiada mangsa lain terlibat dan keadaan di lokasi disahkan selamat.
+
+Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam.-TVS
 
 
 ---
@@ -504,28 +624,6 @@ Sejak Oktober 2023, Israel melakukan genosid di Gaza yang mengorbankan kira-kira
 
 
 ---
-### 明年首季检讨内阁表现 阿邦佐要求交出实绩
-
-*2026-12-27 05:37｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
-
-（古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，检讨工作将重点评估各部门在落实施政重点、工作目标及预期成果方面的进展，确保各部门履行职责，并按计划推进各项工作。
-
-他说，身为砂总理，他将全面监督各部门运作，确保各项政策、发展计划及措施得到有效协调和落实，并符合砂整体发展方向。
-
-阿邦佐哈里强调，新内阁成员的遴选经过审慎考量，兼顾族群平衡，确保砂多元族群获得公平代表。
-
-“委任新面孔及年轻成员，也体现砂政府对领导层新老交替及接班人培养的重视，确保砂在2030年及未来发展具有延续性。”
-
-他强调，年轻领袖将有机会累积经验、提升领导能力，为未来肩负更大责任做好准备，而资深内阁成员则可凭借丰富经验，为新一代领袖提供指导。
-
-阿邦佐哈里也要求所有内阁成员秉持廉正、尽责及问责精神，以果断领导、有效执行力及可衡量的施政成果，兑现对人民的承诺，不负人民所托。
-
-
----
 ### 砂新内阁48人阵容出炉 华裔正副部长职务迎调整
 
 *2026-12-27 05:25｜更新：2026-12-27 06:53｜Jeeridyne*
@@ -611,25 +709,3 @@ Sejak Oktober 2023, Israel melakukan genosid di Gaza yang mengorbankan kira-kira
 张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-17.48.57.jpeg&q=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
-
-
----
-### Warga emas maut motosikal dirempuh kereta
-
-*2026-12-26 13:30｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F08%2FPIXX-20250820-ENVATO-DEADBODY-MAYAT.jpg&q=75"></div>
-
-JERTIH, 26 Dis: Seorang lelaki warga emas maut selepas motosikal yang ditungganginya dirempuh sebuah kereta dalam kemalangan di Kampung Padang Landak, Jalan Kota Bharu-Kuala Terengganu, di sini hari ini.
-
-Dalam kejadian kira-kira 12.50 tengah hari itu, mangsa Mustapha Ismail, 66, mengalami kecederaan parah di bahagian kepala sebelum dikejarkan ke Hospital Besut untuk mendapatkan rawatan.
-
-Ketua Polis Daerah Besut Supt Mohd Rozaime Ab Rahim berkata kereta jenis Perodua Myvi yang dipandu lelaki berusia 41 tahun itu dalam perjalanan dari arah Setiu menghala ke Pasir Puteh, Kelantan.
-
-Beliau berkata siasatan awal mendapati mangsa yang menunggang motosikal jenis Honda EX5 dipercayai sedang menyeberang jalan untuk ke sebelah kanan dari bahu jalan sebelah kiri.
-
-“Pemandu kereta berkenaan tidak sempat membrek atau mengelak sebelum melanggar motosikal terbabit,” katanya dalam kenyataan hari ini.
-
-Mohd Rozaime berkata pemandu kereta itu tidak mengalami sebarang kecederaan, manakala mangsa disahkan meninggal dunia kira-kira 3 petang ketika menerima rawatan di hospital berkenaan.
-
-Beliau berkata kes disiasat mengikut Seksyen 41(1) Akta Pengangkutan Jalan 1987. -TVS

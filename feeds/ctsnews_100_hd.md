@@ -1,31 +1,3 @@
-### 政論發言挨批「蹭綠」　秦慧珠重申立場：永不支持台獨 - 政治
-
-*2026-12-27 19:25｜華視新聞網*
-
-政論發言挨批「蹭綠」 秦慧珠重申立場：永不支持台獨
-
-前台北市議員秦慧珠卸下職務後，今(27)日又重返市議會門口，舉辦送物資活動，談到接下來的規劃，她表示會持續做公益、上節目，也會持續為民眾服務；近日她在社群上相當活躍，政論節目上的發言，更收穫部分綠營支持者好感，但也引來有人批評說，秦慧珠是在「蹭綠」，對此秦慧珠直言，她永遠不支持台灣獨立，還強調自己是中華民國派，再度掀起話題。
-
-親自將一袋又一袋的麵條，交到民眾手中，前台北市議員秦慧珠，24日正式卸下長達25年的議員工作，不過27日他又再次現身台北市議會門口，為的就是舉辦公益活動。前台北市議員秦慧珠說：「雖然我們已經離開市議會，但我現在還會以社會公益人士的身分，繼續舉辦很多的活動。」
-
-秦慧珠也現場宣傳，卸任後地方服務不停歇，未來還是會持續在里辦公室舉辦各式活動，外界好奇是不是為了2028做準備。
-
-前台北市議員秦慧珠說：「第一個，黨主席並沒有針對2028立委的選舉，做任何的宣告，當遊戲規則都沒有公布的時候，個人要做什麼樣的想像都很困難，所以我呢，目前就是，繼續努力做公益活動，持續地上媒體。」
-
-儘管沒有正面回應選立委，但秦慧珠這番未來規劃，看似就是為了保溫聲量做準備，不只勤辦地方活動，網路社群更是活躍，喀擦，但有網友質疑，秦慧珠在節目上持續爆料，讓部分台派產生好感是在「蹭綠」，還指出如果她支持台獨就收回質疑，對此秦慧珠也留言直球對決，永遠不支持台灣獨立，更強調自己是中華民國派。
-
-前台北市議員秦慧珠說：「我是中國國民黨的忠貞黨員，我是黃復興黨部的黨員，我不會因為你支持我或者反對我，我就附和你們的言論，所有綠營朋友們，你們不要認為我在蹭你們。」秦慧珠強調自己有堅定的中心思想，也喊話綠營支持者互相尊重，與網友的立場之爭，也持續在社群上掀起話題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102408.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100870.jpg&q=75"></div>
-
-標籤：秦慧珠、發言、政論、立場
-
-
----
 ### 徐永明昔為昌轟柯.今轉戰白營　柯文哲：能理解 - 政治
 
 *2026-12-27 19:15｜華視新聞網*
@@ -44,7 +16,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116383.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116427.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116427.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=1"></div>
 
@@ -180,7 +152,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116408.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116406.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116406.jpg&q=1"></div>
 
 標籤：女性、擦撞、故意、中山商圈、撞人族
 
@@ -308,9 +280,37 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116392.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116389.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116389.jpg&q=75"></div>
 
 標籤：猴子、雲林、馬路、闖
+
+
+---
+### 政論發言挨批「蹭綠」　秦慧珠重申立場：永不支持台獨 - 政治
+
+*2026-12-27 19:25｜華視新聞網*
+
+政論發言挨批「蹭綠」 秦慧珠重申立場：永不支持台獨
+
+前台北市議員秦慧珠卸下職務後，今(27)日又重返市議會門口，舉辦送物資活動，談到接下來的規劃，她表示會持續做公益、上節目，也會持續為民眾服務；近日她在社群上相當活躍，政論節目上的發言，更收穫部分綠營支持者好感，但也引來有人批評說，秦慧珠是在「蹭綠」，對此秦慧珠直言，她永遠不支持台灣獨立，還強調自己是中華民國派，再度掀起話題。
+
+親自將一袋又一袋的麵條，交到民眾手中，前台北市議員秦慧珠，24日正式卸下長達25年的議員工作，不過27日他又再次現身台北市議會門口，為的就是舉辦公益活動。前台北市議員秦慧珠說：「雖然我們已經離開市議會，但我現在還會以社會公益人士的身分，繼續舉辦很多的活動。」
+
+秦慧珠也現場宣傳，卸任後地方服務不停歇，未來還是會持續在里辦公室舉辦各式活動，外界好奇是不是為了2028做準備。
+
+前台北市議員秦慧珠說：「第一個，黨主席並沒有針對2028立委的選舉，做任何的宣告，當遊戲規則都沒有公布的時候，個人要做什麼樣的想像都很困難，所以我呢，目前就是，繼續努力做公益活動，持續地上媒體。」
+
+儘管沒有正面回應選立委，但秦慧珠這番未來規劃，看似就是為了保溫聲量做準備，不只勤辦地方活動，網路社群更是活躍，喀擦，但有網友質疑，秦慧珠在節目上持續爆料，讓部分台派產生好感是在「蹭綠」，還指出如果她支持台獨就收回質疑，對此秦慧珠也留言直球對決，永遠不支持台灣獨立，更強調自己是中華民國派。
+
+前台北市議員秦慧珠說：「我是中國國民黨的忠貞黨員，我是黃復興黨部的黨員，我不會因為你支持我或者反對我，我就附和你們的言論，所有綠營朋友們，你們不要認為我在蹭你們。」秦慧珠強調自己有堅定的中心思想，也喊話綠營支持者互相尊重，與網友的立場之爭，也持續在社群上掀起話題。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102408.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100870.jpg&q=75"></div>
+
+標籤：秦慧珠、發言、政論、立場
 
 
 ---

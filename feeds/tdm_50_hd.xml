@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-27T20:41:00+00:00</updated>
+  <updated>2026-12-27T21:45:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -248,6 +248,38 @@
     <published>2026-12-21T15:46:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277196</id>
+    <title>尼泊爾山區小型直升機墜毀4人遇難</title>
+    <updated>2026-12-27T21:45:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46499e237a3a9abc2c7f6c7324f3d778.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 尼泊爾東北部山區有小型直升機墜毀，機上 4人全部罹難。
+</p>
+<p>外電引述當地官員指，涉事直升機原定運送設備及人員到多拉卡縣的水力發電廠，但在中途墜毀。救援人員在機上尋獲 4具遺體，包括機師、技術人員，以及 2名在工作人員，正調查事故原因。 (李惠珊 林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277196"/>
+    <published>2026-12-27T21:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277193</id>
+    <title>至晚上9時入境旅客13萬人次</title>
+    <updated>2026-12-27T21:22:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc3bc6c88c5cf00c4ffe71f75a4bee9e7.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 聖誕假期尾聲，治安警公布今日 (27日)截至晚上 9時，本澳各口岸共有約 62.6萬人次出入境，其中入境佔約 32.6萬人次。
+</p>
+<p>截至晚上9時，有約 13.3萬人次旅客入境，主要經關閘及港珠澳大橋口岸；出境旅客有約 13.3萬人次。(何霆軒 林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277193"/>
+    <published>2026-12-27T21:22:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277187</id>
     <title>日本多地持續大雪 陸空交通受阻</title>
     <updated>2026-12-27T20:41:00+00:00</updated>
@@ -260,7 +292,7 @@
 </p>
 <p>日本傳媒報道，受大雪影響，北海道鐵路公司今日停駛逾 200班列車，函館線部分路段全天停運，部分高速公路亦需封閉。鐵路公司預計，明日列車服務大致恢復正常，但提醒民眾出發前留意最新營運狀態。
 </p>
-<p>氣溫方面，北海道陸別町今日低見零下 32.1°C，東京市中心亦跌至零下  1°C。另外，北陸地區及岐阜縣持續落大雪，岐阜縣白川村積雪達曾錄得 45厘米，福井縣小野市 42厘米，鳥取市亦有 29厘米。 (李惠珊 林智文)
+<p>氣溫方面，北海道陸別町今日低見零下 32.1°C，東京市中心亦跌至零下  1°C。另外，北陸地區及岐阜縣持續落大雪，岐阜縣白川鄉積雪曾錄得 45厘米，福井縣小野市 42厘米，鳥取市亦有 29厘米。 (李惠珊 林智文)
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277187"/>
     <published>2026-12-27T20:41:00+00:00</published>
@@ -422,6 +454,26 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277163"/>
     <published>2026-12-27T19:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277190</id>
+    <title>港澳小球賽：澳門 1-2 香港</title>
+    <updated>2026-12-27T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>本年度港澳小球埠際賽在鮑思高球場上演，澳門1比2不敵香港，連續四屆落敗。
+  </p>
+  <p>今屆輪值本澳舉行，澳門以本年度甲組七人足球錦標賽冠軍更新弟兄代表出戰，面對同往年班底差不多的香港，開賽後有來有往，澳門在上半場有不少攻勢都具威脅性，但把握力未如理想，防線方面則頂住壓力多次化解危機，雙方半場互無紀錄。香港近三屆都能夠奪冠，換邊後5分鐘把握到澳門稍有鬆懈，劉浩霖傳送給基奧雲尼一控一射，先開紀錄，有主場之利的澳門並未氣餒，相隔7分鐘一次反擊，後備入替的蘇顯能上場1分鐘便交到功課，取得皮球後推順一射，扳平比數。兩隊重回原點，再度陷入僵局，去到完場前4分鐘，香港獲得罰球機會，由射手基奧雲尼處理，直接射向龍門，力度十足，個人梅開二度。澳門之後未能扭轉敗局，最終1比2不敵香港。
+  </p>
+  <p>澳門隊隊長黃志順：“大概都滿意，只不過可能最後可能有少少緊張，亦有些少吝嗇，沒有清到那球，被他們反擊取得入球，感到很可惜。但前面打得不錯，我們亦沒有失禮澳門，都取得入球，但都感到遺憾。”
+  </p>
+  <p>香港連續四屆捧起冠軍獎盃。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277190"/>
+    <published>2026-12-27T19:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277007</id>
@@ -1130,85 +1182,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277034"/>
     <published>2026-12-27T12:18:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277037</id>
-    <title>社科研究徵文28份作品獲獎</title>
-    <updated>2026-12-27T12:57:42.357330+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10b0376215b87cb5a3f26b2991fc426c.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9255ed4e95a526b50ad37a7f9418b5c.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe35228326aaf9badf1107ed0eb8b73ea.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fba070e83bb1c2ab0bf472f6ed2102fd3.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 學者同盟舉辦首屆社科研究徵文評選活動，圍繞完善“一國兩制”制度體系、保持澳門長期繁榮穩定的問題與對策等 4個主題，共 28份作品獲獎，獲獎作品將結集出版，亦會分送政府相關部門等。
-</p>
-<p>活動舉行頒獎典禮及學術研討會，澳門中聯辦副主任張應杰等人出席。獲獎者之一、學者同盟監事長李略受訪稱，作品研究行政長官述職制度的治理功效和實踐路徑，他認為相關制度在貫徹中央全面管治權和落實特區高度自治權方面起了很大作用，展示中央對特區的肯定以及鼓勵，同時幫助特區更好調整政策。
-</p>
-<p>對於最新公布的重點產業人才需求調研報告顯示，勞動力市場結構有較明顯的分化特徵。學者同盟會員大會主席駱偉建稱，以學術界為例，本地人才和引進人才各佔一半，本地人才更掌握澳門實際情況，而引進人才具國際宏觀視野，他認為澳門的新興產業等，亦可由本地及引進人才結合發展。
-</p>
-<p>同盟會長葉桂平稱，澳門就業結構存在部分錯配問題，應屆大學畢業生會關注自身能否銜接就業，但不少企業認為部分職位未必能在本地找到合適人才，他期望各界為本地青年提供更多就業和成長機會，而對於較為稀缺的人才，亦要積極引領補充，均衡完善澳門的人才引進、留才和就業。(譚偉浩　李芬艷)
-</p>
-<p>註：此稿於 12:34增加內容。<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277037"/>
-    <published>2026-12-27T12:01:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277031</id>
-    <title>業界:聖誕旅客量理想 酒店入住率近9成</title>
-    <updated>2026-12-27T12:57:42.357330+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb2011d24c6659fc7fe882a0cbcf700a.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F845c66e3eb01c2531c04e430a9df8548.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1d6b2612c96ef90137b2712a56812c7.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F173bf982b36c2553a4e3fa0e964cfd0e.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85c1db4a2c4b064a8904bff862c51de3.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1829f0f8c0a6e0b05c325381af817de.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc012960eb027265be607f66213c45dbe.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F33b368ddff3fedac54f4e244deb56bb8.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 聖誕節連週末假期最後一天，大三巴一帶早上有不少旅客打卡購物。
-</p>
-<p>有廣州旅客來澳一天遊，將到休企遊覽，計劃買杏仁餅做手信，亦有品嚐雞仔餅、葡撻等小食。有山東旅客來澳觀賞演唱會，順便玩 2、3天，指出酒店房價一晚 1,000元比預期貴，又稱 2人買了近 400元蛋卷、肉乾等手信。
-</p>
-<p>主打豬扒包的小食店店長形容這幾天生意一般，和平常的週末差不多，展望除夕元旦內地旅客增加會帶動生意；亦有手信店員工認為近日人流多但消費力低，加上不少地方禁止肉乾入境，生意較往年大減，杏仁餅、蛋卷等產品已減價吸客。
-</p>
-<p>旅遊業議會會長胡景光表示，聖誕假期入境旅客理想，酒店入住率近 9成，房價不及黃金周價錢高；期內東南亞等國際旅客亦較多。他預計除夕元旦受內地3日假期帶動，入境旅客和酒店客量維持高水平，日均入境旅客有望超過16萬人次，期內金光大道酒店預訂接近售罄，其餘市區酒店房價約1,000多元。
-</p>
-<p>中區南區工商聯會會長李卓君表示，受經濟下行影響，旅客消費謹慎，出現旺丁不旺財情況，建議政府參考過往經驗，重推節日消費優惠活動、消費大獎賞等短期措施，支援中小微企。(陳彩新  黃翠婷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277031"/>
-    <published>2026-12-27T11:52:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1277025</id>
-    <title>至上午11時3.7萬人次旅客入境</title>
-    <updated>2026-12-27T12:57:42.357330+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70b861a875e4d2fe1d54c63222f37a8d.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 聖誕假期尾聲，治安警公布今日( 27日)截至上午 11時，本澳各口岸有 16.5萬多人次出入境，其中入境佔 10.3萬。
-</p>
-<p>截至上午 11時，有 3.7萬多人次旅客入境，主要經關閘及港珠澳大橋口岸；出境旅客有 1.7萬多人次。(李芬艷  黃翠婷)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1277025"/>
-    <published>2026-12-27T11:33:00+00:00</published>
   </entry>
 </feed>

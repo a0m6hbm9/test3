@@ -1,3 +1,27 @@
+### Large crowds flock back to HK as holiday ends
+
+*2026-12-27 22:14*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882994_1_20261227171707.jpg&q=75"></div>
+
+Authorities expect inbound passenger traffic to peak on Sunday. Photo: RTHK
+
+Various land boundary checkpoints have been busy handling an influx of people at the end of the long Christmas weekend. The Immigration Department has said inbound travel is expected to peak on Sunday with arrivals reaching 744,000. As of 4pm, the number of arrivals had topped 310,000, with more than half of them Hong Kong residents. There were crowds at various crossings, such as Lo Wu, Shenzhen Bay and the West Kowloon express rail terminus. Some travellers opted to return in the afternoon, hoping to avoid the peak evening period. One of them, a man surnamed Tong, said he spent his five-day vacation with his family in Heshan, Guangdong province. “I am worried that there would be long queues and I would have to wait three to four hours before I can get back," he said. "Our child does not need to go to school the next day, but for us adults, we have to go to work.” A woman who returned from Xinhui said she wrapped up her three-day trip shortly after lunch. “I am afraid of the crowds and traffic jams, and I think there would be a lot of people crossing the checkpoint," she said. "Therefore, I came back earlier.”
+
+
+---
+### China completes trade barrier probes into US actions
+
+*2026-12-27 21:30｜Edmond Fong*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883016_1_20261227213025.jpg&q=75"></div>
+
+The Commerce Ministry says the findings will be released in due course. File photo: Xinhua
+
+China has completed two trade barrier investigations into US actions that undermine global production and supply chains and impede trading of green products, and will release the final findings at an appropriate time, the Ministry of Commerce said on Sunday. A spokesperson said the ministry has conducted the investigations in a fair, impartial and transparent manner and drawn conclusions in accordance with relevant laws and regulations. The two investigations were launched on March 27 as a reciprocal move after Washington launched two Section 301 investigations targeting China earlier that month, into claims of excess industrial capacity and forced labour. Beijing extended the probes by three months on September 27 to Sunday. The announcement by the Ministry of Commerce came days after the two countries agreed to extend their trade truce by six months to July 2027 and Beijing criticised legislation passed by US lawmakers to tighten export controls on chips crucial to artificial intelligence, saying it would disrupt the global trade order. (Xinhua & agencies)
+
+
+---
 ### Evening News on TV32 - Dec 27
 
 *2026-12-27 20:31*
@@ -1203,27 +1227,3 @@ Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it wou
 Cathay Pacific says fuel surcharges will be cut by up to 18 percent starting from next Friday. File photo: RTHK
 
 Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across much of its network by up to 18 percent, starting from next Friday. Under the revised rates announced on Wednesday, fuel surcharges on long-haul fights from Hong Kong to destinations in the South West Pacific, North America, Europe, the Middle East and Africa will fall by 18.1 percent, from HK$1,191 to HK$975. For flights from Hong Kong to South Asia and Kazakhstan, fuel surcharges were cut by HK$80 to HK$361 from HK$441, also effective from January 1. Rates for other flights will be cut to HK$210 from HK$257, while those for flights between Hong Kong and the mainland will remain unchanged. Fuel surcharges on cargo departing Hong Kong with Cathay Pacific will also be adjusted, with charges for short-haul, medium-haul and long-haul freight falling by around 15 percent.
-
-
----
-### Philippines Congress confirms Sotto as new VP
-
-*2026-12-23 15:59*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882595_1_20261223155921.jpg&q=75"></div>
-
-Senator Vicente "Tito" Sotto gestures after his confirmation to become Vice President of Philippines, replacing Sara Duterte following her conviction. Photo: Reuters
-
-The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice presidential nominee to replace Sara Duterte after an impeachment court expelled her on a charge of amassing unexplained wealth. The two chambers of Congress, which is dominated by Marcos’ allies, swiftly confirmed the nomination of senator Vicente Sotto III. Several legislators cited the new vice president’s extensive political experience and image as a consensus-builder. The choice of a political ally by Marcos, who has less than two years left in office, allows him to consolidate power after his stormy ties with Duterte, who was removed from office on December 17 and permanently banned from holding a government position. Philippine Senate President Sherwin Gatchalian hailed the 78-year-old Sotto as “one of our most experienced, one of our most hard-working and a unifier here in the Senate.” Sotto, who thanked his congressional colleagues ahead of taking the oath of office Thursday, is the longest-serving senator in Philippine history and once served as president of the 24-member Senate. Sotto was a former TV comedy host and actor before entering politics. He was elected vice mayor of suburban Quezon City in the capital region in 1988. He was later elected to a seat in the 24-member Senate, where he served five terms. In 2022, he ran for vice president but lost to Duterte. Sotto was one of 15 senators who, sitting as an impeachment court, found Duterte guilty of amassing unexplained wealth and falsely declaring her assets and net worth in recent years. She became the highest-ranking official in the Philippines to lose her post through impeachment. The House of Representatives impeached Duterte in May on charges of unexplained wealth, misuse of confidential state funds, bribery and a public threat to have Marcos, his wife and a former House speaker assassinated if she herself were killed. She has denied any wrongdoing. Duterte said on Friday she would comply with the ruling and asked her followers not to protest to avoid violence. Duterte, however, said the vice presidency was stolen from her as part of what she regarded as political attacks, but she would wait for her lawyers’ recommendations on what to do next. The 48-year-old lawyer and daughter of former president Rodrigo Duterte said she would focus on fighting corrupt politicians. The verdict against Sara Duterte dealt a crushing blow to her plan to run for president in 2028, when Marcos’ six-year term ends. She had been regarded as a front-runner to replace Marcos, her running mate in the 2022 election before their alliance fell apart and gave way to a bitter rivalry between two of the country’s most influential political clans. Duterte and her father still command considerable public support despite his arrest last year and handover to the International Criminal Court, which has put him on trial in The Hague for alleged crimes against humanity over his bloody anti-drug crackdown while in office. (AP)
-
-
----
-### Japan firms fined for illegal critical mineral export
-
-*2026-12-23 15:26｜Tony Sabine*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882592_1_20261223152629.jpg&q=75"></div>
-
-Beijing says it fined two Japanese firms for illegally exporting large quantities of a critical mineral. File photo: Xinhua
-
-The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally exporting gallium, a strategic mineral subject to the country's export controls. The ministry launched investigations into Shin-Etsu (Changting) Technology Co., Ltd. and Ganzhou Santoku Rare Earth Industries Co., Ltd. in June and July 2026, respectively, over suspected violations of China's Export Control Law, a ministry spokesperson said in a statement. Investigations found that the two companies had circumvented China's export control measures and exported large quantities of gallium without authorisation, the statement said. In accordance with relevant laws and regulations, and taking into account the facts, nature, circumstances and severity of the violations, the ministry ordered the two companies to cease their illegal activities and confiscated their illegal gains. The two companies were fined approximately 445 million yuan and 73.55 million yuan, respectively. The cases concern only the individual companies involved in the violations and would not affect normal economic and trade ties between China and Japan, the spokesperson stressed, adding that foreign-invested enterprises that operate with integrity and abide by the law had nothing to worry about. All companies, domestic and foreign alike, must strictly comply with Chinese laws and regulations when doing business in China, the spokesperson said. (Xinhua)

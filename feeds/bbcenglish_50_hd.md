@@ -1,3 +1,19 @@
+### Funeral taking place for Hezbollah commander killed in Israeli strike
+
+*2026-12-27 12:53*
+
+It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+
+
+---
+### Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
+
+*2026-12-27 14:00*
+
+Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+
+
+---
 ### England faces more water restrictions this summer unless heavy rain falls
 
 *2026-12-27 05:08*
@@ -6,27 +22,11 @@ Most of England is in drought for the second year in a row with many of the rese
 
 
 ---
-### Funeral procession taking place for Hezbollah commander killed in Israeli strike
+### El Niño-linked heatwave in Bolivia kills 13, president says
 
-*2026-12-27 12:53*
+*2026-12-27 13:34*
 
-It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
-
-
----
-### Scores injured as pro-Netanyahu protesters clash with Israeli police
-
-*2026-12-27 07:58*
-
-Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
-
-
----
-### Rail passengers urged not to travel as 'extremely busy' services expected
-
-*2026-12-27 11:17*
-
-Services are expected to be "exceptionally busy", rail authorities have said.
+President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
 
 
 ---
@@ -46,6 +46,14 @@ How much attention did you pay to what happened in the world between July and Se
 
 
 ---
+### Deluxe albums are keeping us hooked - for better or worse
+
+*2026-12-27 07:36*
+
+Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+
+
+---
 ### Beau Greaves: How the 22-year-old darts player has seen her stock rise
 
 *2026-12-27 06:23*
@@ -62,11 +70,11 @@ The unique culinary traditions that have long defined Korean food are becoming h
 
 
 ---
-### Deluxe albums are keeping us hooked - for better or worse
+### Scores injured as pro-Netanyahu protesters clash with Israeli police
 
-*2026-12-27 07:36*
+*2026-12-27 07:58*
 
-Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
 
 
 ---
@@ -78,19 +86,11 @@ BAE Systems said it had worked with the fire service, at its yard in Scotstoun, 
 
 
 ---
-### Man charged with murdering woman on Christmas Day
+### Man in his 30s dies after Christmas Eve house fire
 
-*2026-12-27 09:20*
+*2026-12-27 13:26*
 
-The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
-
-
----
-### Nine people killed in crush at Cameroon stadium before Tiakola concert
-
-*2026-12-27 07:26*
-
-People started pushing at the entrance of the venue, resulting in some falling and being trampled on.
+Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.
 
 
 ---
@@ -102,14 +102,6 @@ Travellers were forced to drag luggage on foot amid worst showdown between Hezbo
 
 
 ---
-### Rare The Hobbit book found in charity shop sells for £5,200
-
-*2026-12-27 09:59*
-
-The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
-
-
----
 ### Watch: Landslide captured on CCTV in Indonesia
 
 *2026-12-26 20:33*
@@ -118,11 +110,11 @@ The landslide in the Mandeh area caused power outages and damage to roads and ve
 
 
 ---
-### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
+### Rare The Hobbit book found in charity shop sells for £5,200
 
-*2026-12-26 16:34*
+*2026-12-27 09:59*
 
-The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
+The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
 
 
 ---

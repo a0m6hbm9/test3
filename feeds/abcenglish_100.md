@@ -1,3 +1,13 @@
+### Lebanon condemns Israel's 'dangerous escalation' of attacks
+
+*2026-12-27 13:01*
+
+Israeli strikes continue to rain down on Lebanon in a fresh wave of attacks against Hezbollah despite a ceasefire.
+
+標籤：Unrest, Conflict and War
+
+
+---
 ### Beyond The Valley cancels first two days due to extreme weather
 
 *2026-12-27 12:21*
@@ -235,13 +245,3 @@ ACT police say two schools in Canberra's south have been broken into and extensi
 Alex Carey snaffles another sharp chance while up to the stumps as Australia just about stays in the fight against New Zealand at the MCG.
 
 標籤：Cricket、Sport
-
-
----
-### A poetry workshop changed a lifetime of self-perception for Daniel J Townsend
-
-*2026-12-26 22:13｜Clancy Balen*
-
-Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.
-
-標籤：People With Disability、Music、Human Interest、Disability Access、Disabilities

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-27T20:41:00+00:00</updated>
+  <updated>2026-12-27T21:45:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -248,6 +248,38 @@
     <published>2026-12-21T15:46:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277196</id>
+    <title>尼泊爾山區小型直升機墜毀4人遇難</title>
+    <updated>2026-12-27T21:45:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46499e237a3a9abc2c7f6c7324f3d778.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 尼泊爾東北部山區有小型直升機墜毀，機上 4人全部罹難。
+</p>
+<p>外電引述當地官員指，涉事直升機原定運送設備及人員到多拉卡縣的水力發電廠，但在中途墜毀。救援人員在機上尋獲 4具遺體，包括機師、技術人員，以及 2名在工作人員，正調查事故原因。 (李惠珊 林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277196"/>
+    <published>2026-12-27T21:45:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277193</id>
+    <title>至晚上9時入境旅客13萬人次</title>
+    <updated>2026-12-27T21:22:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc3bc6c88c5cf00c4ffe71f75a4bee9e7.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 聖誕假期尾聲，治安警公布今日 (27日)截至晚上 9時，本澳各口岸共有約 62.6萬人次出入境，其中入境佔約 32.6萬人次。
+</p>
+<p>截至晚上9時，有約 13.3萬人次旅客入境，主要經關閘及港珠澳大橋口岸；出境旅客有約 13.3萬人次。(何霆軒 林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277193"/>
+    <published>2026-12-27T21:22:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277187</id>
     <title>日本多地持續大雪 陸空交通受阻</title>
     <updated>2026-12-27T20:41:00+00:00</updated>
@@ -260,7 +292,7 @@
 </p>
 <p>日本傳媒報道，受大雪影響，北海道鐵路公司今日停駛逾 200班列車，函館線部分路段全天停運，部分高速公路亦需封閉。鐵路公司預計，明日列車服務大致恢復正常，但提醒民眾出發前留意最新營運狀態。
 </p>
-<p>氣溫方面，北海道陸別町今日低見零下 32.1°C，東京市中心亦跌至零下  1°C。另外，北陸地區及岐阜縣持續落大雪，岐阜縣白川村積雪達曾錄得 45厘米，福井縣小野市 42厘米，鳥取市亦有 29厘米。 (李惠珊 林智文)
+<p>氣溫方面，北海道陸別町今日低見零下 32.1°C，東京市中心亦跌至零下  1°C。另外，北陸地區及岐阜縣持續落大雪，岐阜縣白川鄉積雪曾錄得 45厘米，福井縣小野市 42厘米，鳥取市亦有 29厘米。 (李惠珊 林智文)
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277187"/>
     <published>2026-12-27T20:41:00+00:00</published>
@@ -422,6 +454,26 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1277163"/>
     <published>2026-12-27T19:01:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1277190</id>
+    <title>港澳小球賽：澳門 1-2 香港</title>
+    <updated>2026-12-27T19:00:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>本年度港澳小球埠際賽在鮑思高球場上演，澳門1比2不敵香港，連續四屆落敗。
+  </p>
+  <p>今屆輪值本澳舉行，澳門以本年度甲組七人足球錦標賽冠軍更新弟兄代表出戰，面對同往年班底差不多的香港，開賽後有來有往，澳門在上半場有不少攻勢都具威脅性，但把握力未如理想，防線方面則頂住壓力多次化解危機，雙方半場互無紀錄。香港近三屆都能夠奪冠，換邊後5分鐘把握到澳門稍有鬆懈，劉浩霖傳送給基奧雲尼一控一射，先開紀錄，有主場之利的澳門並未氣餒，相隔7分鐘一次反擊，後備入替的蘇顯能上場1分鐘便交到功課，取得皮球後推順一射，扳平比數。兩隊重回原點，再度陷入僵局，去到完場前4分鐘，香港獲得罰球機會，由射手基奧雲尼處理，直接射向龍門，力度十足，個人梅開二度。澳門之後未能扭轉敗局，最終1比2不敵香港。
+  </p>
+  <p>澳門隊隊長黃志順：“大概都滿意，只不過可能最後可能有少少緊張，亦有些少吝嗇，沒有清到那球，被他們反擊取得入球，感到很可惜。但前面打得不錯，我們亦沒有失禮澳門，都取得入球，但都感到遺憾。”
+  </p>
+  <p>香港連續四屆捧起冠軍獎盃。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1277190"/>
+    <published>2026-12-27T19:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277007</id>
@@ -1162,13 +1214,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1277031</id>
     <title>業界:聖誕旅客量理想 酒店入住率近9成</title>
-    <updated>2026-12-27T12:57:42.357330+00:00</updated>
+    <updated>2026-12-27T14:26:19.566690+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb2011d24c6659fc7fe882a0cbcf700a.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F845c66e3eb01c2531c04e430a9df8548.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1d6b2612c96ef90137b2712a56812c7.jpg&q=75"/>
 </p>
@@ -2112,65 +2162,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1276839"/>
     <published>2026-12-26T17:20:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276842</id>
-    <title>當代藝術展開幕 集澳門及內地藝術作品</title>
-    <updated>2026-12-27T12:57:42.357330+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8a3c83696a775836fcba899d64a88ea7.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F221cce36407d1a63001f32a0731abb7c.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4aa95cb97a1cb074b1cc94ed032a8945.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe915eb4a1ec6e848f75ca95e5403ef9e.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcbb2271ee2c229a2c028d3cb42f89875.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ef33ac132ac2fb6c6819479420c6ae2.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 中國當代藝術系列展覽在牛房開幕，匯聚澳門及內地 10組藝術家作品，涵蓋攝影、裝置、聲音影像等，展期至明年(2027年)1月24日。
-</p>
-<p>展覽主題為得體藝術家的自我修養。策展人雷徠受訪時稱，今次展覽主題比較特殊，且與傳統的現代藝術不同，大眾接受度較低。他表示，當代藝術更講究與大眾互動傳播的創作方式，希望透過把這個主題的作品集成展覽，放大“藝術當中的聲音”。 (陳彩新  雷翠雲)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276842"/>
-    <published>2026-12-26T17:16:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276836</id>
-    <title>日本多地今明料有暴雪</title>
-    <updated>2026-12-27T12:57:42.357330+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F41506799d0df6ca724dbf6687abb8f37.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 受寒流影響，日本廣泛地區出現強降雪，預計今明 2日(26和27日) 日本海沿岸北部及西部地區將迎來大範圍降雪，局部地區或有暴雪。
-</p>
-<p>日本傳媒報道，北海道札幌多處被雪覆蓋，部分積雪深度達 63厘米，路面濕滑，車輛需減速行駛；鳥取縣上午亦有降雪；福岡、大阪及岡山等地均錄得飄雪。
-</p>
-<p>日本氣象廳預料，至明日上午關西地區的單日降雪量最高可能達 80厘米、新潟縣 60厘米、東北地區 50厘米，北海道的降雪亦達 40厘米。 (李惠珊 林智文)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276836"/>
-    <published>2026-12-26T17:10:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276833</id>
-    <title>安徽銅陵有煉鋼廠轉爐發生噴爆致4死</title>
-    <updated>2026-12-27T12:57:42.357330+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe550e6e301e989145dd5b9794f564a88.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 安徽省銅陵市義安經濟開發區有煉鋼廠轉爐發生噴爆，造成 4人死亡。
-</p>
-<p>銅陵市義安區應急管理局發布消息，事發在昨日 (25日)下午近 2時，噴爆發生後，市、區兩級立即啟動應急預案，第一時間開展人員搜救、事故處置及善後等工作。(黃彩嬋  林智文)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276833"/>
-    <published>2026-12-26T16:14:00+00:00</published>
   </entry>
 </feed>

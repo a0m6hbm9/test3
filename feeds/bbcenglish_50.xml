@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T12:53:59+00:00</updated>
+  <updated>2026-12-27T14:00:47+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
+    <title>Funeral taking place for Hezbollah commander killed in Israeli strike</title>
+    <updated>2026-12-27T12:53:59+00:00</updated>
+    <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
+    <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
+    <published>2026-12-27T12:53:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
+    <title>Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services</title>
+    <updated>2026-12-27T14:00:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"/>
+    <summary>Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.</summary>
+    <published>2026-12-27T14:00:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo</id>
     <title>England faces more water restrictions this summer unless heavy rain falls</title>
@@ -21,34 +41,14 @@
     <published>2026-12-27T05:08:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
-    <title>Funeral procession taking place for Hezbollah commander killed in Israeli strike</title>
-    <updated>2026-12-27T12:53:59+00:00</updated>
-    <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+    <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
+    <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
+    <updated>2026-12-27T13:34:38+00:00</updated>
+    <content type="html"><![CDATA[<p>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
-    <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
-    <published>2026-12-27T12:53:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
-    <title>Scores injured as pro-Netanyahu protesters clash with Israeli police</title>
-    <updated>2026-12-27T07:58:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o"/>
-    <summary>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.</summary>
-    <published>2026-12-27T07:58:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
-    <title>Rail passengers urged not to travel as 'extremely busy' services expected</title>
-    <updated>2026-12-27T11:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Services are expected to be "exceptionally busy", rail authorities have said.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"/>
-    <summary>Services are expected to be "exceptionally busy", rail authorities have said.</summary>
-    <published>2026-12-27T11:17:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
+    <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
+    <published>2026-12-27T13:34:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>
@@ -71,6 +71,16 @@
     <published>2026-12-26T23:51:05+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
+    <title>Deluxe albums are keeping us hooked - for better or worse</title>
+    <updated>2026-12-27T07:36:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o"/>
+    <summary>Artists are adding to albums to keep us listening, but some critics question the quality of the music.</summary>
+    <published>2026-12-27T07:36:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
     <title>Beau Greaves: How the 22-year-old darts player has seen her stock rise</title>
     <updated>2026-12-27T06:23:46+00:00</updated>
@@ -91,14 +101,14 @@
     <published>2026-12-26T23:05:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
-    <title>Deluxe albums are keeping us hooked - for better or worse</title>
-    <updated>2026-12-27T07:36:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+    <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
+    <title>Scores injured as pro-Netanyahu protesters clash with Israeli police</title>
+    <updated>2026-12-27T07:58:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o"/>
-    <summary>Artists are adding to albums to keep us listening, but some critics question the quality of the music.</summary>
-    <published>2026-12-27T07:36:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o"/>
+    <summary>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.</summary>
+    <published>2026-12-27T07:58:57+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvrllk3l9598o</id>
@@ -111,24 +121,14 @@
     <published>2026-12-27T10:29:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckj00r3050rro</id>
-    <title>Man charged with murdering woman on Christmas Day</title>
-    <updated>2026-12-27T09:20:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
+    <id>https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko</id>
+    <title>Man in his 30s dies after Christmas Eve house fire</title>
+    <updated>2026-12-27T13:26:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckj00r3050rro"/>
-    <summary>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.</summary>
-    <published>2026-12-27T09:20:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
-    <title>Nine people killed in crush at Cameroon stadium before Tiakola concert</title>
-    <updated>2026-12-27T07:26:19+00:00</updated>
-    <content type="html"><![CDATA[<p>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro"/>
-    <summary>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.</summary>
-    <published>2026-12-27T07:26:19+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko"/>
+    <summary>Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.</summary>
+    <published>2026-12-27T13:26:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6y44ped40gzo</id>
@@ -141,16 +141,6 @@
     <published>2026-12-27T09:18:03+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>
-    <title>Rare The Hobbit book found in charity shop sells for £5,200</title>
-    <updated>2026-12-27T09:59:54+00:00</updated>
-    <content type="html"><![CDATA[<p>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5n44x07mrx8o"/>
-    <summary>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.</summary>
-    <published>2026-12-27T09:59:54+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/c32lldq57wppo</id>
     <title>Watch: Landslide captured on CCTV in Indonesia</title>
     <updated>2026-12-26T20:33:37+00:00</updated>
@@ -161,14 +151,14 @@
     <published>2026-12-26T20:33:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
-    <title>Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels</title>
-    <updated>2026-12-26T16:34:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
+    <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>
+    <title>Rare The Hobbit book found in charity shop sells for £5,200</title>
+    <updated>2026-12-27T09:59:54+00:00</updated>
+    <content type="html"><![CDATA[<p>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o"/>
-    <summary>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.</summary>
-    <published>2026-12-26T16:34:51+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5n44x07mrx8o"/>
+    <summary>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.</summary>
+    <published>2026-12-27T09:59:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>

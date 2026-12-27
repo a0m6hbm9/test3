@@ -1,3 +1,19 @@
+### 我相信你，這段時間和你相處我也能感受到你是一個溫柔靠譜的男生，那我也再最後勇敢一次，以後我楊可昕也認定你了，我不會輕易做選擇，但選擇了我也不想改變，未來山高水長…
+
+*2026-12-27 13:35｜Cofacts 真的假的（社群查核資料）*
+
+我相信你，這段時間和你相處我也能感受到你是一個溫柔靠譜的男生，那我也再最後勇敢一次，以後我楊可昕也認定你了，我不會輕易做選擇，但選擇了我也不想改變，未來山高水長，不管怎麼樣我都和你一起面對度過，一起品味屬於我們的那一份甜❤️也希望未來的配偶欄上能有你的名字
+
+
+---
+### 大家好，well hi everyone。我是前阿拉斯加州長薩拉·佩林，I'm former governor of Alaska Sarah Palin。此刻…
+
+*2026-12-27 13:35｜Cofacts 真的假的（社群查核資料）*
+
+大家好，well hi everyone。我是前阿拉斯加州長薩拉·佩林，I'm former governor of Alaska Sarah Palin。此刻身在阿拉斯加，up here in Alaska。我衷心祝願，I sincerely wish，張博士回到臺灣後，Dr. Zhang continue success and breakthroughs in the field of AI after returning to Taiwan，也祝願他和他的團隊，also wish him and his team greater achievements，取得更大的成就。祝張博士在臺灣的工作，I wish Dr. Zhang all the best in his work in Taiwan，一切順利。上帝保佑你們，God bless you。
+
+
+---
 ### 【今晚到明天清晨最冷：長輩起床，請記住五個字】
 
 *2026-12-27 12:25｜Cofacts 真的假的（社群查核資料）*
@@ -1467,43 +1483,3 @@ Apple Store客服中心 LINE ID:
 *2026-12-26 04:22｜Cofacts 真的假的（社群查核資料）*
 
 https://bhtmnfeu.com/products/16077983127025863936160325?utm_source=ad&utm_medium=google&utm_origin=shopline&utm_campaign=631791&utm_content=24518371431&adset_id=200974849166&utm_term=832078072248&aat
-
-
----
-### 1000
-
-*2026-12-26 03:09｜Cofacts 真的假的（社群查核資料）*
-
-QV786054DM
-
-1000000000000
-
-中
-
-中
-
-1000
-
-1000
-
-1009
-
-UJ432844PW
-
-中央印製廠
-
-1000
-
-1000
-
-【中央印製廠
-
-
----
-### 新型偽造千元鈔票💶已經開始出現在台灣市面上！
-
-*2026-12-26 03:09｜Cofacts 真的假的（社群查核資料）*
-
-大家收取千元鈔票💶要特別注意‼️
-
-（上面那張是假鈔）
