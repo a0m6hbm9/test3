@@ -30,19 +30,11 @@ President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures
 
 
 ---
-### Two women killed by intercepted Houthi missile debris in Riyadh, officials say
+### Two police motorcyclists seriously injured in M40 crash
 
-*2026-12-27 12:01*
+*2026-12-27 15:07*
 
-The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-
-
----
-### In which countries was a total solar eclipse visible this year? Try our Quiz of the Year, Part three
-
-*2026-12-26 23:51*
-
-How much attention did you pay to what happened in the world between July and September?
+Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.
 
 
 ---
@@ -54,6 +46,22 @@ Artists are adding to albums to keep us listening, but some critics question the
 
 
 ---
+### Korean food is having a global moment but is struggling at home
+
+*2026-12-26 23:05*
+
+The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+
+
+---
+### Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year
+
+*2026-12-26 23:51*
+
+How much attention did you pay to what happened in the world between July and September?
+
+
+---
 ### Beau Greaves: How the 22-year-old darts player has seen her stock rise
 
 *2026-12-27 06:23*
@@ -62,11 +70,19 @@ Beau Greaves' run to the PDC World Championship third round means she is provisi
 
 
 ---
-### Korean food is having a global moment but is struggling at home
+### Man charged with murder of teen stabbed in Eltham
 
-*2026-12-26 23:05*
+*2026-12-27 15:14*
 
-The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
+
+
+---
+### Two women killed by intercepted Houthi missile debris in Riyadh, officials say
+
+*2026-12-27 12:01*
+
+The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
 
 
 ---
@@ -83,22 +99,6 @@ Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue unt
 *2026-12-27 10:29*
 
 BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
-
-
----
-### Man in his 30s dies after Christmas Eve house fire
-
-*2026-12-27 14:50*
-
-Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.
-
-
----
-### Beirut flights to resume after street protests stopped air travel
-
-*2026-12-27 09:18*
-
-Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.
 
 
 ---

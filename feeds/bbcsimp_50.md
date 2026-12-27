@@ -24,7 +24,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>A bowl of Korean soy sauce-marinated raw crab, known as ganjang gejang, served in a light-coloured ceramic bowl on a wooden table. The crab is cut into pieces, exposing bright orange roe and flesh inside the shells, and sits in a pool of dark brown soy-based marinade. Sliced red and green chillies, sesame seeds and pieces of garlic garnish the dish.</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
@@ -666,7 +666,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 劇集主創團隊曾承諾，新劇將探索全新的故事線，這一點讓佩羅十分喜歡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>A bowl of Korean soy sauce-marinated raw crab, known as ganjang gejang, served in a light-coloured ceramic bowl on a wooden table. The crab is cut into pieces, exposing bright orange roe and flesh inside the shells, and sits in a pool of dark brown soy-based marinade. Sliced red and green chillies, sesame seeds and pieces of garlic garnish the dish.</em></p>
 
 她說：「在小說裏，妙麗告訴我們，當『麻瓜出身』的巫師（父母都不會魔法的巫師）收到霍格華茲的入學通知書時，總會有一位老師親自上門解釋。」
 
@@ -800,7 +800,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 特朗普週三接受《華爾街日報》訪問時承認，新法可能對全球經濟造成嚴重影響，稱其「很可能引發大規模貿易戰，甚至更糟」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>A bowl of Korean soy sauce-marinated raw crab, known as ganjang gejang, served in a light-coloured ceramic bowl on a wooden table. The crab is cut into pieces, exposing bright orange roe and flesh inside the shells, and sits in a pool of dark brown soy-based marinade. Sliced red and green chillies, sesame seeds and pieces of garlic garnish the dish.</em></p>
 
 中方聲明的強硬措辭，令全球兩大經濟體本週較早時候宣佈的 延長貿易戰休戰協議 蒙上陰影。
 
@@ -958,7 +958,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc697%2Flive%2F64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>潘石屹和張欣</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>A bowl of Korean soy sauce-marinated raw crab, known as ganjang gejang, served in a light-coloured ceramic bowl on a wooden table. The crab is cut into pieces, exposing bright orange roe and flesh inside the shells, and sits in a pool of dark brown soy-based marinade. Sliced red and green chillies, sesame seeds and pieces of garlic garnish the dish.</em></p>
 
 雖然中國軍隊的傷亡遠高於美軍，但聯合國軍最終在中國軍隊的攻勢下撤向朝鮮東北部，並於1950年12月24日從興南港撤離，史稱「興南大撤退」。
 

@@ -2,7 +2,7 @@
 
 *2026-12-27 21:43｜更新：2026-12-27 21:43｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA/261227-tham-thi-vi.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA/261227-tham-thi-vi.jpg.webp"></div>
 
 这是《中国简报》新闻信创办人兼主笔人、国际关系问题青年学者沈诗伟在接受越南《人民报》驻华记者专访，谈及澜湄合作机制建立10年来取得的成果以及越南在这一机制中的角色和作用时所强调的。
 
@@ -72,7 +72,7 @@
 
 *2026-12-27 21:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQv99J5HvD1SSCIcBDAHn4cnwpgp-5lfe3GL0O6uT_DgQ/kieubao.jpg.webp?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQv99J5HvD1SSCIcBDAHn4cnwpgp-5lfe3GL0O6uT_DgQ/kieubao.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51/2026/NQ-CP号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 
@@ -104,7 +104,7 @@
 
 越南时间12月15日凌晨，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束《越美互惠、公平与平衡贸易协定》内容谈判的联合声明。这是具有特别重要意义的里程碑，为双边合作奠定了稳定、长远的框架，兼顾双方正当利益并契合各自发展条件，为越美全面战略伙伴关系作出积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWgZpy81ojGZDliD3KG6VrpwSvSqbfSUBzUiNfqtUWq0HHHlCfL68udt2w0URffSh1UCPQQ-N7vPHDnP71PWndTrsXQIvJ78e1PalngumoXZbnQeJtlXNqgH473bXX1psGaHIAuW3zd2sPZb2XvEELS_DiAMeP2_SaEM9YXhr940A/vnanet-potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay.jpg.avif?w=800&ssl=1&quality=70"></div><p align="center"><em>位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWgZpy81ojGZDliD3KG6VrpwSvSqbfSUBzUiNfqtUWq0HHHlCfL68udt2w0URffSh1UCPQQ-N7vPHDnP71PWndTrsXQIvJ78e1PalngumoXZbnQeJtlXNqgH473bXX1psGaHIAuW3zd2sPZb2XvEELS_DiAMeP2_SaEM9YXhr940A/vnanet-potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。（图片来源：越通社）</em></p>
 
 五、历时14年谈判 越南与欧洲自由贸易联盟自贸协定正式签署
 
@@ -134,7 +134,7 @@
 
 *2026-12-27 20:45｜更新：2026-12-27 21:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w/cuu-ho-tau-ca.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w/cuu-ho-tau-ca.jpg.webp"></div>
 
 据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -200,7 +200,7 @@
 
 黎明兴总理及越南高级代表团参观了由5个主展厅组成的展区，展厅陈列约2000幅图片、史料和实物。展厅不仅留存教育记忆，也印证了困难时期中国人民对越南的帮助，体现了两国传统友谊在新时代的延续。自建成并对外开放以来，多位越南高层领导人曾参访纪念馆，彰显了这一红色地标的特殊意义。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI/vna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI/vna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 黎明兴总理与各位代表合影。（图片来源：越通社）
 
@@ -286,7 +286,7 @@
 
 苏林总书记、国家主席向公安部安全调查局授予“人民武装力量英雄”称号。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif"></div>
 
 苏林总书记、国家主席同各位代表合影留念。
 
@@ -768,7 +768,7 @@
 
 越南税务局12月25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q/xnc.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q/xnc.jpg.webp"></div>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 

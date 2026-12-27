@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T14:50:27+00:00</updated>
+  <updated>2026-12-27T15:14:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,24 +51,14 @@
     <published>2026-12-27T13:34:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>
-    <title>Two women killed by intercepted Houthi missile debris in Riyadh, officials say</title>
-    <updated>2026-12-27T12:01:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
+    <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
+    <title>Two police motorcyclists seriously injured in M40 crash</title>
+    <updated>2026-12-27T15:07:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"/>
-    <summary>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.</summary>
-    <published>2026-12-27T12:01:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
-    <title>In which countries was a total solar eclipse visible this year? Try our Quiz of the Year, Part three</title>
-    <updated>2026-12-26T23:51:05+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between July and September?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
-    <summary>How much attention did you pay to what happened in the world between July and September?</summary>
-    <published>2026-12-26T23:51:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
+    <summary>Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.</summary>
+    <published>2026-12-27T15:07:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
@@ -81,6 +71,26 @@
     <published>2026-12-27T07:36:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
+    <title>Korean food is having a global moment but is struggling at home</title>
+    <updated>2026-12-26T23:05:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ck987736p3v4o"/>
+    <summary>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.</summary>
+    <published>2026-12-26T23:05:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
+    <title>Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year</title>
+    <updated>2026-12-26T23:51:05+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between July and September?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
+    <summary>How much attention did you pay to what happened in the world between July and September?</summary>
+    <published>2026-12-26T23:51:05+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o</id>
     <title>Beau Greaves: How the 22-year-old darts player has seen her stock rise</title>
     <updated>2026-12-27T06:23:46+00:00</updated>
@@ -91,14 +101,24 @@
     <published>2026-12-27T06:23:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
-    <title>Korean food is having a global moment but is struggling at home</title>
-    <updated>2026-12-26T23:05:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.
+    <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
+    <title>Man charged with murder of teen stabbed in Eltham</title>
+    <updated>2026-12-27T15:14:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck987736p3v4o"/>
-    <summary>The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.</summary>
-    <published>2026-12-26T23:05:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cv8eedpjkle5o"/>
+    <summary>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.</summary>
+    <published>2026-12-27T15:14:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>
+    <title>Two women killed by intercepted Houthi missile debris in Riyadh, officials say</title>
+    <updated>2026-12-27T12:01:12+00:00</updated>
+    <content type="html"><![CDATA[<p>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"/>
+    <summary>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.</summary>
+    <published>2026-12-27T12:01:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
@@ -119,26 +139,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cvrllk3l9598o"/>
     <summary>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.</summary>
     <published>2026-12-27T10:29:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko</id>
-    <title>Man in his 30s dies after Christmas Eve house fire</title>
-    <updated>2026-12-27T14:50:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko"/>
-    <summary>Firefighters rescued the man from the blaze at a home in Dunmurry but he has since died in hospital.</summary>
-    <published>2026-12-27T14:50:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6y44ped40gzo</id>
-    <title>Beirut flights to resume after street protests stopped air travel</title>
-    <updated>2026-12-27T09:18:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6y44ped40gzo"/>
-    <summary>Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.</summary>
-    <published>2026-12-27T09:18:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwddd7vq50l4o</id>

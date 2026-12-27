@@ -454,6 +454,48 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
+### 中纪委刊文聚焦“蝇贪蚁腐” 中央指导县级查处“小官大贪”
+
+*2026-12-27 23:09｜刘柳*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0814a64c5ebfb80d2a3c0dae45ccb43ab5a480153ac25e068326d611b679f91?w=1200&ssl=1&quality=75"></div><p align="center"><em>最新一期《中国纪检监察》集中刊登数篇文章，聚焦系统性惩治“蝇贪蚁腐”，并披露中纪委直接指导县级办案，打掉一批侵害民利的“小官大贪”。 （路透社）</em></p>
+
+中共中央纪委和国家监委机关刊物《中国纪检监察》今年最后一期集中刊登多篇文章，聚焦系统性惩治“蝇贪蚁腐”，并披露中纪委直接指导县级主战场办案，打掉一批侵害民利的“小官大贪”。
+
+受访学者指出，中纪委推动提级、交叉办案，是为绕过地方关系网。但相比“打虎”，“拍蝇”更需要长期的制度建设。
+
+12月21日出版的最新一期《中国纪检监察》，刊登中纪委国家监委集中整治领导小组办公室署名文章指出，群众身边“微腐败”是啃食民心的“大祸害”，推动反腐败斗争向基层延伸、向群众身边延伸。
+
+文章披露，中纪委国家监委直接指导县级主战场办案，首次建立全国群众身边风腐问题线索台账，直办督办1万8000个典型线索案件，推动各地打出领导包案、领导办案、直查直办、提级办理、交叉办案“组合拳”。全国共查处相关问题257万个，处分178万1000人，并推动返还民众财物超过3100亿元人民币（约600亿新元）。
+
+本期杂志至少还有五篇与“蝇贪蚁腐”直接相关的文章。其中一篇提到，整治“蝇贪蚁腐”重点聚焦农村集体“三资”（资金、资产和资源）、医保基金、养老服务等领域，严查贪污侵占、截留挪用、虚报冒领、优亲厚友等侵害群众利益问题。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b45c35b51ccb9718fa9d59362f111be405f8f2b4892512cf7eeb96e289dcdee3?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共政治局开民主生活会 港媒：二十一大前高层集中“政治体检”</em></p>
+
+“蝇贪蚁腐”主要指中国基层干部以及村级管理人员等，利用手中“小微权力”谋取私利、侵害民众利益的行为。
+
+中共总书记习近平2013年提出坚持“老虎”“苍蝇”一起打。2022年，中共二十大报告进一步强调，要坚决惩治群众身边的“蝇贪”。
+
+2024年4月，中纪委启动群众身边不正之风和腐败问题集中整治。中共政治局常委、中纪委书记李希今年1月在第二十届中纪委五次全会上的工作报告中明确，今年是三年集中整治攻坚决战之年。
+
+中纪委今年10月公布的数据显示，前三季度共处分乡科级干部9万2000人，较去年同期增长9.5%；县处级干部处分人数达2万8000人，同比增长16.7%。与2024年同期相比，乡科级和县处级干部处分人数分别增长24.3%和33.3%。
+
+另一方面，截至12月24日，今年来官宣被查的中管干部增至67人， 刷新2012年中共十八大以来的“打虎”纪录 。中管干部指由中共中央组织部管理的干部，多为副部级以上官员。
+
+台湾淡江大学两岸关系研究中心主任洪耀南向《联合早报》指出，高层落马官员再多，百姓感受不到，“但村干部吞掉低保、医保、拆迁款，是每个人都碰得到的痛；经济下行、地方财政吃紧，民怨最容易从基层冒出来”。
+
+台湾开南大学人文社会学院教授张执中受访时也说，真正与民众生活联结的多是县级以下层级，包含衣食住行、生老病葬，甚至基层“村霸”“街霸”等恶势力与保护伞。
+
+洪耀南补充，县一级是熟人社会，纪委书记和被查干部常在同一圈子，查不动也不敢查，因此提级办案可绕过这层关系。但“拍蝇”案件数量庞大、证据分散，又深嵌宗族和地方利益中，更要依靠制度，“否则抓完一批，很快又长出下一批”。
+
+张执中则指出，聚焦“蝇贪蚁腐”一方面反映中央反腐工作在组织上由中纪委抓总、部门协同、市县主战的体系；另一方面，中纪委越过省级，下管两级到县，也是用来警告省级领导班子。“在中共二十一大召开前，这具有安定民心、强化中央道德制高点的作用。”
+
+標籤：中共反腐、贪腐、中纪委、中国政治、中国政坛人事
+
+
+---
 ### 卢秀燕提联合执政 黄国昌质问为何蓝绿议长选举合作
 
 *2026-12-27 22:09｜联合早报*
@@ -468,9 +510,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 他说，卢秀燕提出的构想，正是民众党过去这段时间一直在做的事，“但国民党真的是这样想吗？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d&q=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa932447c303bfd22c41309c048e8f32b6201eefbb6f04de441914acf78aef479&q=75"></div><p align="center"><em>卢秀燕卸任台中市长 称愿继续守护台湾蓝天</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a932447c303bfd22c41309c048e8f32b6201eefbb6f04de441914acf78aef479?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢秀燕卸任台中市长 称愿继续守护台湾蓝天</em></p>
 
 台湾各县市议会星期五（12月25日）举行正副议长选举，宜兰县和彰化县均出现“蓝绿配”，由国民党籍议员出任议长，民进党籍议员出任副议长。
 
@@ -498,7 +540,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 21:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F213f0bb32c0f5e4652063fbb23e6790521146246aaff956fcef56cc6f0aa2203%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东证监局近日接连查处两名无证券投资咨询从业资格却提供收费荐股服务的财经网红。图为11月17日拍摄的深圳证券交易所大楼外的公牛雕像。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/213f0bb32c0f5e4652063fbb23e6790521146246aaff956fcef56cc6f0aa2203?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国广东证监局近日接连查处两名无证券投资咨询从业资格却提供收费荐股服务的财经网红。图为11月17日拍摄的深圳证券交易所大楼外的公牛雕像。 （路透社）</em></p>
 
 中国广东证监局近日接连查处两名财经网红，指两人在不具备证券投资咨询从业资格的情况下，通过社交媒体吸引投资者，再提供收费荐股服务，并向两人发出警示函。
 
@@ -510,9 +552,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 广东证监局认定，两人的行为违反《证券、期货投资咨询管理暂行办法》，决定依据《证券法》向两人发出警示函，责令他们立即停止违法违规行为，规范网络账号的使用，并清理相关违规内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbda937ad73240e0d7ae2f31922d38974d93c08243c4e3c9d74d3795310840363&q=75"></div><p align="center"><em>中国证监会：严打利用AI非法荐股和传播虚假信息</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bda937ad73240e0d7ae2f31922d38974d93c08243c4e3c9d74d3795310840363?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国证监会：严打利用AI非法荐股和传播虚假信息</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11a850baa21c0fbdcb5dc40152d30de7a410708bc17704e426f8ec79606af7fd&q=75"></div><p align="center"><em>小红书禁恶意唱衰、非法荐股 半年处置违规笔记百万篇</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11a850baa21c0fbdcb5dc40152d30de7a410708bc17704e426f8ec79606af7fd?w=1200&ssl=1&quality=75"></div><p align="center"><em>小红书禁恶意唱衰、非法荐股 半年处置违规笔记百万篇</em></p>
 
 中国近年来持续收紧对网络金融营销活动的监管，多家社交媒体平台也加强对财经类账号的资质审核。
 
@@ -530,7 +572,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 20:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9a6ed1195531b53853b5658e9e2bbcfa2b91979c7005dbb9b156c6c23fc87cf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9a6ed1195531b53853b5658e9e2bbcfa2b91979c7005dbb9b156c6c23fc87cf?w=1200&ssl=1&quality=75"></div><p align="center"><em>辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。 （互联网）</em></p>
 
 辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。他曾因造成39人死亡的江西新余特别重大火灾事故受到党内警告处分。
 
@@ -542,7 +584,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 任珠峰长期在中国央企五矿集团任职，曾任五矿资本股份有限公司董事长、五矿资本控股有限公司董事长等职，2019年升任中国五矿集团副总经理、党组成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13b75c0cf5838744d6794b028398a45835ee70900f91e215df561476e09cf671&q=75"></div><p align="center"><em>赣州市委书记黄喜忠任江西副省长</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/13b75c0cf5838744d6794b028398a45835ee70900f91e215df561476e09cf671?w=1200&ssl=1&quality=75"></div><p align="center"><em>赣州市委书记黄喜忠任江西副省长</em></p>
 
 2021年，任珠峰从央企转战地方政坛，同年3月出任江西省副省长，八个月后跻身中共江西省委常委。
 
@@ -562,7 +604,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 20:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff39c9230ed09bff87171ffd07d98a46e321bbaa9aba8c3f03dda01ead9efb543%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>数据显示，中国大陆科考船今年在吕宋海峡海底电缆附近的作业时间，是两年前的近六倍。图为今年4月20日，“同济”号在南中国海执行春季航次任务。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f39c9230ed09bff87171ffd07d98a46e321bbaa9aba8c3f03dda01ead9efb543?w=1200&ssl=1&quality=75"></div><p align="center"><em>数据显示，中国大陆科考船今年在吕宋海峡海底电缆附近的作业时间，是两年前的近六倍。图为今年4月20日，“同济”号在南中国海执行春季航次任务。 （新华社）</em></p>
 
 中国大陆科考船今年在吕宋海峡海底电缆附近的活动时间，是两年前的近六倍。专家分析，北京可能正探测海缆的确切位置，为台海爆发冲突时切断台湾对外通信做准备。
 
@@ -574,7 +616,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 报道指出，公开的海底电缆分布图仅标示海缆的大致走向，海缆的确切位置和埋设深度则鲜为人知。Windward通过分析86万条船舶自动识别系统（AIS）定位数据，比对大陆科考船的航迹与海缆的大致走向，研判北京有意测绘海缆的确切位置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922&q=75"></div><p align="center"><em>日媒：陆科考船在台海异常活动 疑为收集海底电缆信息</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922?w=1200&ssl=1&quality=75"></div><p align="center"><em>日媒：陆科考船在台海异常活动 疑为收集海底电缆信息</em></p>
 
 美国智库兰德公司台湾政策倡议首任主任、国际安全专家郭泓均（Raymond Kuo）书面回复美国之音提问时说，北京已展现切断通往台湾的海底电缆的能力，一旦爆发冲突，可借此孤立台湾。
 
@@ -592,7 +634,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 19:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F677cb3dab388eb6a4fc2933e032f7d2b5f2f2aaa19f4a9be77c0047360817c5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>前台中市长卢秀燕（中）星期天（12月27日）展开“听台湾之旅”第二站，走访苗栗县，与苗栗县长钟东锦（左）和县议会议长李文斌（右）一同品尝当地产的草莓。 （卢秀燕脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/677cb3dab388eb6a4fc2933e032f7d2b5f2f2aaa19f4a9be77c0047360817c5b?w=1200&ssl=1&quality=75"></div><p align="center"><em>前台中市长卢秀燕（中）星期天（12月27日）展开“听台湾之旅”第二站，走访苗栗县，与苗栗县长钟东锦（左）和县议会议长李文斌（右）一同品尝当地产的草莓。 （卢秀燕脸书）</em></p>
 
 刚卸任台中市长的卢秀燕提出，台湾在野的国民党和民众党应携手迎战2028年总统大选，若能取得中央执政权，可考虑借鉴基隆市和苗栗县的蓝白联合执政模式。
 
@@ -622,7 +664,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 17:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F24c84a922777edfdf7e92ad18a5a2f6e0b78b946727e19f4c08368ce07797d06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/24c84a922777edfdf7e92ad18a5a2f6e0b78b946727e19f4c08368ce07797d06?w=1200&ssl=1&quality=75"></div>
 
 台铁132次新自强号列车12月26日下午行经台南柳营站进站时，发生脱轨事故，第8、9车厢出现明显偏移及车体受损。 （香港中通社）
 
@@ -644,7 +686,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 17:40｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开第二次交通专项执法行动。图为位于台北的101大楼。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开第二次交通专项执法行动。图为位于台北的101大楼。 （路透社档案照片）</em></p>
 
 （北京／台北综合讯）中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开 第二次交通专项执法行动 。台湾陆委会指，大陆船半年来在台湾东部海域“有换班，没离开”。
 
@@ -656,7 +698,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 报道称，执法行动总航程为1075海里（约1990公里），点验过往船舶205艘次，维护了船舶航行安全，并进一步检验了海上应急救援能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1f41b4936c5e9f313470133530cda52def490158369e11f9d07570008225392&q=75"></div><p align="center"><em>中国特稿：灰色暗流涌动 看得见与看不见的围台</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1f41b4936c5e9f313470133530cda52def490158369e11f9d07570008225392?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国特稿：灰色暗流涌动 看得见与看不见的围台</em></p>
 
 今年6月，中国大陆交通运输部同样以反制日菲海域划界谈判为由，在台湾东部海域展开 首次交通专项执法行动 。
 
@@ -706,7 +748,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 17:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8b99f03da93a1123728d93288627d71b2ef0283b279a5e2d0d598e2d54b525f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商务部星期天（12月27日）宣布，已完成对美国的两起贸易壁垒调查，将适时公布最终调查结论。图为今年9月25日悬挂在美国华盛顿白宫附近安全围栏上的中美国旗。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8b99f03da93a1123728d93288627d71b2ef0283b279a5e2d0d598e2d54b525f?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商务部星期天（12月27日）宣布，已完成对美国的两起贸易壁垒调查，将适时公布最终调查结论。图为今年9月25日悬挂在美国华盛顿白宫附近安全围栏上的中美国旗。 （路透社档案照片）</em></p>
 
 中国商务部宣布，针对美国“破坏全球产供链”和“阻碍绿色产品贸易”发起的两起贸易壁垒调查已如期完成，将适时公布最终调查结论。
 
@@ -718,7 +760,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 根据中国商务部今年3月发布的公告，针对美国“破坏全球产供链”的调查，涵盖美国限制或禁止中国产品进入美国市场、限制或禁止高新技术产品对华出口，以及限制或禁止两国在关键领域的双向投资等措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
 
 针对美国“阻碍绿色产品贸易”的调查，则涉及美方限制中国绿色产品输美、减缓新能源项目部署，以及限制绿色产品相关技术合作等措施。
 
@@ -728,21 +770,33 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
-### 渤海海峡黄海北部部分海域将执行军事任务两周
+### 法国战时总统戴高乐故居被列为历史古迹
 
-*2026-12-27 16:05｜联合早报*
+*2026-12-27 23:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ff1481ed167a5b1fe568d59b49aa708e532f2a92575f105641945b36d74cfcf?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国文化部星期天（12月27日）宣布，已将战时总统戴高乐的故居拉布瓦瑟里庄园列为历史古迹。图为1979年，庄园最初向公众开放时的照片。 （法新社档案照片）</em></p>
 
-中国海事部门发布航行警告，渤海海峡黄海北部部分海域从星期天（12月27日）下午起执行为期两周的军事任务，期间禁止船舶驶入。
+法国文化部宣布，战时领袖戴高乐的故居已被列为历史古迹，并继续保留在戴高乐家族名下。
 
-据中国海事局网站消息，大连海事局发布航行警告，星期天下午4时至明年1月10日下午4时，渤海海峡黄海北部部分海域执行军事任务，禁止驶入。
+法国文化部长佩加尔（Catherine Pégard）星期天（12月27日）发表声明，宣布这个决定以及与戴高乐孙辈达成的协议。
 
-此前，秦皇岛海事局也发布航行警告，星期天零时至星期三（30日）零时，渤海部分海域开展军事活动，禁止驶入。
+佩加尔说，她欢迎将这处“具有象征意义的纪念之地”列为古迹的决定，并称它“与自由法国领袖、第五共和国缔造者的形象，以及法国历史密不可分”。
 
-这两则航行警告都未披露相关军事任务及活动的具体内容。
+这座名为拉布瓦瑟里（La Boisserie）的庄园位于巴黎东南方约250公里处的上马恩省（Haute-Marne）科隆贝双教堂村（Colombey-les-Deux-Églises）。古迹认定也涵盖庄园场地、草地以及产业围墙。
 
-標籤：军事、中国、解放军
+戴高乐孙子皮埃尔·戴高乐（Pierre de Gaulle）的代表律师诺伊尔（Jean-Jacques Neuer）说，这座向公众开放的产业将继续归家族所有。皮埃尔持有这座庄园50%的产权。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a3c3eb57fbd77380c97640f3fec24017e5c4dcb4aa70f904bba1fa95017bd6a?w=1200&ssl=1&quality=75"></div><p align="center"><em>受野火热浪等自然威胁 希腊更重视保护古迹</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a1a0774853d4de039baca9fd426af06f3d3ae7c85b0810a0086413591f8de44?w=1200&ssl=1&quality=75"></div><p align="center"><em>景德镇手工瓷业遗存日本飞鸟藤原遗址 列入联合国世界遗产名录</em></p>
+
+拉布瓦瑟里庄园由戴高乐与妻子伊冯娜（Yvonne）于1934年购入。这不仅是戴高乐的家族住所，也是他休养、写作和款待宾客的地方；戴高乐1970年在此逝世。
+
+目前，庄园每年接待约3万5000至4万名访客。
+
+在法国，获得历史古迹地位可享有维修和修缮拨款，以及用于保护与修复的特定税务优惠等。
+
+標籤：法国、历史
 
 
 ---
@@ -868,7 +922,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:30｜姜贵瑛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
 
 韩国 化妆品 出口持续攀升，今年第三季度出口额已追平长期主导全球化妆品市场的法国，其中护肤产品表现尤为突出。业界分析，若当前增长势头得以延续，韩国有望超越法国，成为全球最大的化妆品出口国，改写全球美妆产业的竞争格局。
 
@@ -880,7 +934,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 进入第四季度，韩国化妆品出口依然保持强劲增长势头。韩国产业通商部数据显示，11月化妆品出口额同比增长53%，12月首20天也同比增长42%，显示美国“黑色星期五”购物促销季结束后，海外需求依然旺盛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36&q=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
 
 在韩国美妆最具竞争力的护肤领域，韩法两国的差距已微乎其微。
 
@@ -904,7 +958,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
 
 伊朗总统佩泽希齐扬说，尽管与美国的战争令国家财政压力加剧，伊朗仍计划明年把接近13%的公共预算用于强化军事能力。
 
@@ -916,9 +970,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 石油收入历来占伊朗国家预算的约三分之一。半官方的塔斯尼姆通讯社上周报道，尽管美国的海军封锁几乎切断伊朗的石油出口，德黑兰仍以每日售出60万桶石油作为初步财政收入的计算基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836&q=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836?w=1200&ssl=1&quality=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
 
 能源情报公司Vortexa的数据则显示，伊朗的海运石油出口已在9月第二周停止；早期出货的货款预计也将在明年初枯竭。
 
@@ -936,7 +990,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340?w=1200&ssl=1&quality=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
 
 （纽约讯）美国媒体调查发现，朝鲜黑客组织利用多款美国人工智能（AI）工具发动网络攻击，从诱骗受害者、编写恶意软件到筛查窃取的数据，几乎所有作案环节都有AI参与。
 
@@ -948,9 +1002,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 调查显示，黑客利用Gemini、Claude、ChatGPT及Grok等AI工具辅助作案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90&q=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90?w=1200&ssl=1&quality=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 美国联邦调查局将这项黑客行动称为“盗脸者”（FaceStealer），因为黑客在诱骗受害者进行视频通话时，会暗中录制对方的影像，并用这些录像来诱骗更多人，至今已窃取超过4亿美元的加密资产。
 
@@ -978,7 +1032,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 *2026-12-27 20:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
 
 （华沙/基辅综合电）一架疑似俄罗斯无人机侵入波兰领空后，在波兰东南部坠毁，未造成人员伤亡或财物损失。波兰军方相信，无人机可能受到乌克兰军方电子干扰而偏离航线。
 
@@ -992,7 +1046,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=75"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2&q=75"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
 
 波兰东南部多处响起防空警报，当局指示民众避险。北约一名官员说，北约正密切关注事态发展，并与波兰当局保持联系。
 
@@ -1024,7 +1078,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 *2026-12-27 18:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
 
 以色列特拉维夫连续第三个星期六举行反对艾森科特政府的抗议活动，并再次演变成骚乱，造成数十名警员受伤，100人被警方逮捕。
 
@@ -1036,7 +1090,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 当局部署近2000名警员，动用高压水炮和震爆弹驱散骚乱者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9&q=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
 
@@ -1049,32 +1103,6 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 艾森科特呼吁“各政治派别的领袖”采取负责任的态度，并强调：“我们必须对诉诸暴力、伤害他人以及进行危险煽动的人采取坚定行动。”
 
 標籤：以色列、抗议活动、内坦亚胡、艾森科特
-
-
----
-### 尼泊尔直升机坠毁 机上四人全罹难
-
-*2026-12-27 18:15｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33c992b1aa663482fc0146104c24393dccc5558d912c05c3a4f85f4ffc06e647%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名士兵星期天（12月27日）在直升机坠毁现场扑灭残骸火势。 （路透社）</em></p>
-
-尼泊尔一架直升机在东部坠毁，包括飞行员在内的机上四人全部遇难。
-
-法新社报道，尼泊尔警方说，这起事故发生在星期天（12月27日），当时这架由私营的西姆里克航空（Simrik Air）运营的直升机，正从首都加德满都飞往多拉卡区（Dolakha）一座水力发电站，途中不幸坠毁。
-
-警方发言人在坠机现场告诉媒体：“我们在塔马科西河河岸发现全部四具遗体。”
-
-西姆里克航空董事经理乔希（Muralidhar Joshi）透露，直升机当时载有三名水电工程师以及一些建筑材料。
-
-近年来，尼泊尔航空业蓬勃发展，不仅负责将物资与人员运往偏远地区，也载送外国徒步客与登山者。然而，由于培训与维修不足，加上尼泊尔多山的险峻地形，当地航空业长期饱受安全问题困扰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb12476898b102eb6ce8fbc6b77ad9c95e6412480af8256768f1a2dcae6ebdc2b&q=75"></div><p align="center"><em>美国佛州小飞机坠毁致九死 事发地邻近特朗普庄园</em></p>
-
-尼泊尔的航空安全记录一向欠佳。尼泊尔拥有全球部分最偏远且最棘手的飞机跑道，跑道两侧雪峰耸立，进场降落极具挑战性，即使对经验丰富的飞行员也是如此。
-
-就在上个月，珠穆朗玛峰地区也曾发生两架直升机在试图降落时相撞坠毁的事故，造成一名印度游客丧命。
-
-標籤：尼泊尔、直升机、空难
 
 
 ---
@@ -1600,7 +1628,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 阿末扎希宣布，巫统及国阵将遵从依布拉欣的谕令，继续履行现有职务。他指出，依布拉欣谕令保留国阵原有的副首相、部长及副部长职位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4&q=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
 
 马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府
 

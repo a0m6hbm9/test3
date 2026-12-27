@@ -2,7 +2,7 @@
 
 *2026-12-27 21:43｜更新：2026-12-27 21:43｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA/261227-tham-thi-vi.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA/261227-tham-thi-vi.jpg.webp"></div>
 
 这是《中国简报》新闻信创办人兼主笔人、国际关系问题青年学者沈诗伟在接受越南《人民报》驻华记者专访，谈及澜湄合作机制建立10年来取得的成果以及越南在这一机制中的角色和作用时所强调的。
 
@@ -134,7 +134,7 @@
 
 *2026-12-27 20:45｜更新：2026-12-27 21:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w/cuu-ho-tau-ca.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w/cuu-ho-tau-ca.jpg.webp"></div>
 
 据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -286,7 +286,7 @@
 
 苏林总书记、国家主席向公安部安全调查局授予“人民武装力量英雄”称号。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif"></div>
 
 苏林总书记、国家主席同各位代表合影留念。
 
@@ -768,7 +768,7 @@
 
 越南税务局12月25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q/xnc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIi2r9LOxoOkUna5rWFqkZFwpCk1RNfCdzf9gd5gFU7d6Q/xnc.jpg.webp"></div>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026/NQ-CP号决议。
 

@@ -454,6 +454,48 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
+### 中纪委刊文聚焦“蝇贪蚁腐” 中央指导县级查处“小官大贪”
+
+*2026-12-27 23:09｜刘柳*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0814a64c5ebfb80d2a3c0dae45ccb43ab5a480153ac25e068326d611b679f91?w=800&ssl=1&quality=75"></div><p align="center"><em>最新一期《中国纪检监察》集中刊登数篇文章，聚焦系统性惩治“蝇贪蚁腐”，并披露中纪委直接指导县级办案，打掉一批侵害民利的“小官大贪”。 （路透社）</em></p>
+
+中共中央纪委和国家监委机关刊物《中国纪检监察》今年最后一期集中刊登多篇文章，聚焦系统性惩治“蝇贪蚁腐”，并披露中纪委直接指导县级主战场办案，打掉一批侵害民利的“小官大贪”。
+
+受访学者指出，中纪委推动提级、交叉办案，是为绕过地方关系网。但相比“打虎”，“拍蝇”更需要长期的制度建设。
+
+12月21日出版的最新一期《中国纪检监察》，刊登中纪委国家监委集中整治领导小组办公室署名文章指出，群众身边“微腐败”是啃食民心的“大祸害”，推动反腐败斗争向基层延伸、向群众身边延伸。
+
+文章披露，中纪委国家监委直接指导县级主战场办案，首次建立全国群众身边风腐问题线索台账，直办督办1万8000个典型线索案件，推动各地打出领导包案、领导办案、直查直办、提级办理、交叉办案“组合拳”。全国共查处相关问题257万个，处分178万1000人，并推动返还民众财物超过3100亿元人民币（约600亿新元）。
+
+本期杂志至少还有五篇与“蝇贪蚁腐”直接相关的文章。其中一篇提到，整治“蝇贪蚁腐”重点聚焦农村集体“三资”（资金、资产和资源）、医保基金、养老服务等领域，严查贪污侵占、截留挪用、虚报冒领、优亲厚友等侵害群众利益问题。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中共打虎再破纪录 “还有很多人等着处理”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b45c35b51ccb9718fa9d59362f111be405f8f2b4892512cf7eeb96e289dcdee3?w=800&ssl=1&quality=75"></div><p align="center"><em>中共政治局开民主生活会 港媒：二十一大前高层集中“政治体检”</em></p>
+
+“蝇贪蚁腐”主要指中国基层干部以及村级管理人员等，利用手中“小微权力”谋取私利、侵害民众利益的行为。
+
+中共总书记习近平2013年提出坚持“老虎”“苍蝇”一起打。2022年，中共二十大报告进一步强调，要坚决惩治群众身边的“蝇贪”。
+
+2024年4月，中纪委启动群众身边不正之风和腐败问题集中整治。中共政治局常委、中纪委书记李希今年1月在第二十届中纪委五次全会上的工作报告中明确，今年是三年集中整治攻坚决战之年。
+
+中纪委今年10月公布的数据显示，前三季度共处分乡科级干部9万2000人，较去年同期增长9.5%；县处级干部处分人数达2万8000人，同比增长16.7%。与2024年同期相比，乡科级和县处级干部处分人数分别增长24.3%和33.3%。
+
+另一方面，截至12月24日，今年来官宣被查的中管干部增至67人， 刷新2012年中共十八大以来的“打虎”纪录 。中管干部指由中共中央组织部管理的干部，多为副部级以上官员。
+
+台湾淡江大学两岸关系研究中心主任洪耀南向《联合早报》指出，高层落马官员再多，百姓感受不到，“但村干部吞掉低保、医保、拆迁款，是每个人都碰得到的痛；经济下行、地方财政吃紧，民怨最容易从基层冒出来”。
+
+台湾开南大学人文社会学院教授张执中受访时也说，真正与民众生活联结的多是县级以下层级，包含衣食住行、生老病葬，甚至基层“村霸”“街霸”等恶势力与保护伞。
+
+洪耀南补充，县一级是熟人社会，纪委书记和被查干部常在同一圈子，查不动也不敢查，因此提级办案可绕过这层关系。但“拍蝇”案件数量庞大、证据分散，又深嵌宗族和地方利益中，更要依靠制度，“否则抓完一批，很快又长出下一批”。
+
+张执中则指出，聚焦“蝇贪蚁腐”一方面反映中央反腐工作在组织上由中纪委抓总、部门协同、市县主战的体系；另一方面，中纪委越过省级，下管两级到县，也是用来警告省级领导班子。“在中共二十一大召开前，这具有安定民心、强化中央道德制高点的作用。”
+
+標籤：中共反腐、贪腐、中纪委、中国政治、中国政坛人事
+
+
+---
 ### 卢秀燕提联合执政 黄国昌质问为何蓝绿议长选举合作
 
 *2026-12-27 22:09｜联合早报*
@@ -468,9 +510,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 他说，卢秀燕提出的构想，正是民众党过去这段时间一直在做的事，“但国民党真的是这样想吗？”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d&q=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc85421a7da4aa369f8467c2fd03d431a85f5dfcc55818f33b97c6b9fd866c6d?w=800&ssl=1&quality=75"></div><p align="center"><em>卢秀燕提议蓝白若赢得2028年大选可考虑联合执政</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa932447c303bfd22c41309c048e8f32b6201eefbb6f04de441914acf78aef479&q=75"></div><p align="center"><em>卢秀燕卸任台中市长 称愿继续守护台湾蓝天</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a932447c303bfd22c41309c048e8f32b6201eefbb6f04de441914acf78aef479?w=800&ssl=1&quality=75"></div><p align="center"><em>卢秀燕卸任台中市长 称愿继续守护台湾蓝天</em></p>
 
 台湾各县市议会星期五（12月25日）举行正副议长选举，宜兰县和彰化县均出现“蓝绿配”，由国民党籍议员出任议长，民进党籍议员出任副议长。
 
@@ -498,7 +540,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 21:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F213f0bb32c0f5e4652063fbb23e6790521146246aaff956fcef56cc6f0aa2203%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国广东证监局近日接连查处两名无证券投资咨询从业资格却提供收费荐股服务的财经网红。图为11月17日拍摄的深圳证券交易所大楼外的公牛雕像。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/213f0bb32c0f5e4652063fbb23e6790521146246aaff956fcef56cc6f0aa2203?w=800&ssl=1&quality=75"></div><p align="center"><em>中国广东证监局近日接连查处两名无证券投资咨询从业资格却提供收费荐股服务的财经网红。图为11月17日拍摄的深圳证券交易所大楼外的公牛雕像。 （路透社）</em></p>
 
 中国广东证监局近日接连查处两名财经网红，指两人在不具备证券投资咨询从业资格的情况下，通过社交媒体吸引投资者，再提供收费荐股服务，并向两人发出警示函。
 
@@ -510,9 +552,9 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 广东证监局认定，两人的行为违反《证券、期货投资咨询管理暂行办法》，决定依据《证券法》向两人发出警示函，责令他们立即停止违法违规行为，规范网络账号的使用，并清理相关违规内容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbda937ad73240e0d7ae2f31922d38974d93c08243c4e3c9d74d3795310840363&q=75"></div><p align="center"><em>中国证监会：严打利用AI非法荐股和传播虚假信息</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bda937ad73240e0d7ae2f31922d38974d93c08243c4e3c9d74d3795310840363?w=800&ssl=1&quality=75"></div><p align="center"><em>中国证监会：严打利用AI非法荐股和传播虚假信息</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F11a850baa21c0fbdcb5dc40152d30de7a410708bc17704e426f8ec79606af7fd&q=75"></div><p align="center"><em>小红书禁恶意唱衰、非法荐股 半年处置违规笔记百万篇</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11a850baa21c0fbdcb5dc40152d30de7a410708bc17704e426f8ec79606af7fd?w=800&ssl=1&quality=75"></div><p align="center"><em>小红书禁恶意唱衰、非法荐股 半年处置违规笔记百万篇</em></p>
 
 中国近年来持续收紧对网络金融营销活动的监管，多家社交媒体平台也加强对财经类账号的资质审核。
 
@@ -530,7 +572,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 20:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9a6ed1195531b53853b5658e9e2bbcfa2b91979c7005dbb9b156c6c23fc87cf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9a6ed1195531b53853b5658e9e2bbcfa2b91979c7005dbb9b156c6c23fc87cf?w=800&ssl=1&quality=75"></div><p align="center"><em>辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。 （互联网）</em></p>
 
 辞去中国江西省副省长职务一个多月后，中共江西省委原常委任珠峰涉嫌严重违纪违法被查。他曾因造成39人死亡的江西新余特别重大火灾事故受到党内警告处分。
 
@@ -542,7 +584,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 任珠峰长期在中国央企五矿集团任职，曾任五矿资本股份有限公司董事长、五矿资本控股有限公司董事长等职，2019年升任中国五矿集团副总经理、党组成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13b75c0cf5838744d6794b028398a45835ee70900f91e215df561476e09cf671&q=75"></div><p align="center"><em>赣州市委书记黄喜忠任江西副省长</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/13b75c0cf5838744d6794b028398a45835ee70900f91e215df561476e09cf671?w=800&ssl=1&quality=75"></div><p align="center"><em>赣州市委书记黄喜忠任江西副省长</em></p>
 
 2021年，任珠峰从央企转战地方政坛，同年3月出任江西省副省长，八个月后跻身中共江西省委常委。
 
@@ -562,7 +604,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 20:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff39c9230ed09bff87171ffd07d98a46e321bbaa9aba8c3f03dda01ead9efb543%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>数据显示，中国大陆科考船今年在吕宋海峡海底电缆附近的作业时间，是两年前的近六倍。图为今年4月20日，“同济”号在南中国海执行春季航次任务。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f39c9230ed09bff87171ffd07d98a46e321bbaa9aba8c3f03dda01ead9efb543?w=800&ssl=1&quality=75"></div><p align="center"><em>数据显示，中国大陆科考船今年在吕宋海峡海底电缆附近的作业时间，是两年前的近六倍。图为今年4月20日，“同济”号在南中国海执行春季航次任务。 （新华社）</em></p>
 
 中国大陆科考船今年在吕宋海峡海底电缆附近的活动时间，是两年前的近六倍。专家分析，北京可能正探测海缆的确切位置，为台海爆发冲突时切断台湾对外通信做准备。
 
@@ -574,7 +616,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 报道指出，公开的海底电缆分布图仅标示海缆的大致走向，海缆的确切位置和埋设深度则鲜为人知。Windward通过分析86万条船舶自动识别系统（AIS）定位数据，比对大陆科考船的航迹与海缆的大致走向，研判北京有意测绘海缆的确切位置。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922&q=75"></div><p align="center"><em>日媒：陆科考船在台海异常活动 疑为收集海底电缆信息</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0356abe25a78b8f52698855964fe23fb11989c73977bc59b7a724df123a0b922?w=800&ssl=1&quality=75"></div><p align="center"><em>日媒：陆科考船在台海异常活动 疑为收集海底电缆信息</em></p>
 
 美国智库兰德公司台湾政策倡议首任主任、国际安全专家郭泓均（Raymond Kuo）书面回复美国之音提问时说，北京已展现切断通往台湾的海底电缆的能力，一旦爆发冲突，可借此孤立台湾。
 
@@ -592,7 +634,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 19:04｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F677cb3dab388eb6a4fc2933e032f7d2b5f2f2aaa19f4a9be77c0047360817c5b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>前台中市长卢秀燕（中）星期天（12月27日）展开“听台湾之旅”第二站，走访苗栗县，与苗栗县长钟东锦（左）和县议会议长李文斌（右）一同品尝当地产的草莓。 （卢秀燕脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/677cb3dab388eb6a4fc2933e032f7d2b5f2f2aaa19f4a9be77c0047360817c5b?w=800&ssl=1&quality=75"></div><p align="center"><em>前台中市长卢秀燕（中）星期天（12月27日）展开“听台湾之旅”第二站，走访苗栗县，与苗栗县长钟东锦（左）和县议会议长李文斌（右）一同品尝当地产的草莓。 （卢秀燕脸书）</em></p>
 
 刚卸任台中市长的卢秀燕提出，台湾在野的国民党和民众党应携手迎战2028年总统大选，若能取得中央执政权，可考虑借鉴基隆市和苗栗县的蓝白联合执政模式。
 
@@ -622,7 +664,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 17:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F24c84a922777edfdf7e92ad18a5a2f6e0b78b946727e19f4c08368ce07797d06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/24c84a922777edfdf7e92ad18a5a2f6e0b78b946727e19f4c08368ce07797d06?w=800&ssl=1&quality=75"></div>
 
 台铁132次新自强号列车12月26日下午行经台南柳营站进站时，发生脱轨事故，第8、9车厢出现明显偏移及车体受损。 （香港中通社）
 
@@ -644,7 +686,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 17:40｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开第二次交通专项执法行动。图为位于台北的101大楼。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c8c04a3098ed8a809bb1cda8f4dbf0458800e367de17395e1e2b0274e935c73?w=800&ssl=1&quality=75"></div><p align="center"><em>中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开第二次交通专项执法行动。图为位于台北的101大楼。 （路透社档案照片）</em></p>
 
 （北京／台北综合讯）中国大陆交通运输部以反制日本与菲律宾海域划界谈判为由，在台湾以东海域展开 第二次交通专项执法行动 。台湾陆委会指，大陆船半年来在台湾东部海域“有换班，没离开”。
 
@@ -656,7 +698,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 报道称，执法行动总航程为1075海里（约1990公里），点验过往船舶205艘次，维护了船舶航行安全，并进一步检验了海上应急救援能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1f41b4936c5e9f313470133530cda52def490158369e11f9d07570008225392&q=75"></div><p align="center"><em>中国特稿：灰色暗流涌动 看得见与看不见的围台</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1f41b4936c5e9f313470133530cda52def490158369e11f9d07570008225392?w=800&ssl=1&quality=75"></div><p align="center"><em>中国特稿：灰色暗流涌动 看得见与看不见的围台</em></p>
 
 今年6月，中国大陆交通运输部同样以反制日菲海域划界谈判为由，在台湾东部海域展开 首次交通专项执法行动 。
 
@@ -706,7 +748,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 *2026-12-27 17:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff8b99f03da93a1123728d93288627d71b2ef0283b279a5e2d0d598e2d54b525f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商务部星期天（12月27日）宣布，已完成对美国的两起贸易壁垒调查，将适时公布最终调查结论。图为今年9月25日悬挂在美国华盛顿白宫附近安全围栏上的中美国旗。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f8b99f03da93a1123728d93288627d71b2ef0283b279a5e2d0d598e2d54b525f?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商务部星期天（12月27日）宣布，已完成对美国的两起贸易壁垒调查，将适时公布最终调查结论。图为今年9月25日悬挂在美国华盛顿白宫附近安全围栏上的中美国旗。 （路透社档案照片）</em></p>
 
 中国商务部宣布，针对美国“破坏全球产供链”和“阻碍绿色产品贸易”发起的两起贸易壁垒调查已如期完成，将适时公布最终调查结论。
 
@@ -718,7 +760,7 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 根据中国商务部今年3月发布的公告，针对美国“破坏全球产供链”的调查，涵盖美国限制或禁止中国产品进入美国市场、限制或禁止高新技术产品对华出口，以及限制或禁止两国在关键领域的双向投资等措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
 
 针对美国“阻碍绿色产品贸易”的调查，则涉及美方限制中国绿色产品输美、减缓新能源项目部署，以及限制绿色产品相关技术合作等措施。
 
@@ -728,21 +770,33 @@ SMRT则尽可能为有家庭照护或健康需求的车长提供灵活工作安�
 
 
 ---
-### 渤海海峡黄海北部部分海域将执行军事任务两周
+### 法国战时总统戴高乐故居被列为历史古迹
 
-*2026-12-27 16:05｜联合早报*
+*2026-12-27 23:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4ff1481ed167a5b1fe568d59b49aa708e532f2a92575f105641945b36d74cfcf?w=800&ssl=1&quality=75"></div><p align="center"><em>法国文化部星期天（12月27日）宣布，已将战时总统戴高乐的故居拉布瓦瑟里庄园列为历史古迹。图为1979年，庄园最初向公众开放时的照片。 （法新社档案照片）</em></p>
 
-中国海事部门发布航行警告，渤海海峡黄海北部部分海域从星期天（12月27日）下午起执行为期两周的军事任务，期间禁止船舶驶入。
+法国文化部宣布，战时领袖戴高乐的故居已被列为历史古迹，并继续保留在戴高乐家族名下。
 
-据中国海事局网站消息，大连海事局发布航行警告，星期天下午4时至明年1月10日下午4时，渤海海峡黄海北部部分海域执行军事任务，禁止驶入。
+法国文化部长佩加尔（Catherine Pégard）星期天（12月27日）发表声明，宣布这个决定以及与戴高乐孙辈达成的协议。
 
-此前，秦皇岛海事局也发布航行警告，星期天零时至星期三（30日）零时，渤海部分海域开展军事活动，禁止驶入。
+佩加尔说，她欢迎将这处“具有象征意义的纪念之地”列为古迹的决定，并称它“与自由法国领袖、第五共和国缔造者的形象，以及法国历史密不可分”。
 
-这两则航行警告都未披露相关军事任务及活动的具体内容。
+这座名为拉布瓦瑟里（La Boisserie）的庄园位于巴黎东南方约250公里处的上马恩省（Haute-Marne）科隆贝双教堂村（Colombey-les-Deux-Églises）。古迹认定也涵盖庄园场地、草地以及产业围墙。
 
-標籤：军事、中国、解放军
+戴高乐孙子皮埃尔·戴高乐（Pierre de Gaulle）的代表律师诺伊尔（Jean-Jacques Neuer）说，这座向公众开放的产业将继续归家族所有。皮埃尔持有这座庄园50%的产权。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a3c3eb57fbd77380c97640f3fec24017e5c4dcb4aa70f904bba1fa95017bd6a?w=800&ssl=1&quality=75"></div><p align="center"><em>受野火热浪等自然威胁 希腊更重视保护古迹</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a1a0774853d4de039baca9fd426af06f3d3ae7c85b0810a0086413591f8de44?w=800&ssl=1&quality=75"></div><p align="center"><em>景德镇手工瓷业遗存日本飞鸟藤原遗址 列入联合国世界遗产名录</em></p>
+
+拉布瓦瑟里庄园由戴高乐与妻子伊冯娜（Yvonne）于1934年购入。这不仅是戴高乐的家族住所，也是他休养、写作和款待宾客的地方；戴高乐1970年在此逝世。
+
+目前，庄园每年接待约3万5000至4万名访客。
+
+在法国，获得历史古迹地位可享有维修和修缮拨款，以及用于保护与修复的特定税务优惠等。
+
+標籤：法国、历史
 
 
 ---
@@ -868,7 +922,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:30｜姜贵瑛*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8f83cfacc95cd350dc3f0988786dc2c91f97c802ef59a2ecb98ee70aada3498?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国美妆主打售价介于20至30美元的亲民产品，凭借价格竞争力和快速的产品创新，迅速扩大海外市场份额。图为韩国首尔明洞购物区的化妆品店。 （路透社）</em></p>
 
 韩国 化妆品 出口持续攀升，今年第三季度出口额已追平长期主导全球化妆品市场的法国，其中护肤产品表现尤为突出。业界分析，若当前增长势头得以延续，韩国有望超越法国，成为全球最大的化妆品出口国，改写全球美妆产业的竞争格局。
 
@@ -880,7 +934,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 进入第四季度，韩国化妆品出口依然保持强劲增长势头。韩国产业通商部数据显示，11月化妆品出口额同比增长53%，12月首20天也同比增长42%，显示美国“黑色星期五”购物促销季结束后，海外需求依然旺盛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36&q=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42738f2b15f3b191cb285db47de2143dff22b0b94cd925adc3964e0211925b36?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</em></p>
 
 在韩国美妆最具竞争力的护肤领域，韩法两国的差距已微乎其微。
 
@@ -904,7 +958,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/447d86058af0df46915206a15e78f893c4d67461d7e035cfe790c38e4f6ff282?w=800&ssl=1&quality=75"></div><p align="center"><em>12月25日，民众在德黑兰的一条街上购物。 （路透社）</em></p>
 
 伊朗总统佩泽希齐扬说，尽管与美国的战争令国家财政压力加剧，伊朗仍计划明年把接近13%的公共预算用于强化军事能力。
 
@@ -916,9 +970,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 石油收入历来占伊朗国家预算的约三分之一。半官方的塔斯尼姆通讯社上周报道，尽管美国的海军封锁几乎切断伊朗的石油出口，德黑兰仍以每日售出60万桶石油作为初步财政收入的计算基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836&q=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab4ac34b9962bbe6cc0f18735f2825735c31eb1373eeedd9b2125c750bf5f836?w=800&ssl=1&quality=75"></div><p align="center"><em>战事与制裁加剧经济压力 伊朗货币再创历史新低</em></p>
 
 能源情报公司Vortexa的数据则显示，伊朗的海运石油出口已在9月第二周停止；早期出货的货款预计也将在明年初枯竭。
 
@@ -936,7 +990,7 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 *2026-12-27 20:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c6f46c2bc47b4ba05d79da8ace92384c36df519371fd201a6b2df45347d340?w=800&ssl=1&quality=75"></div><p align="center"><em>据报道，朝鲜黑客利用虚假视讯通话诱骗受害者，盗用他们的账户及影像，进而诱骗更多人。美国联邦调查局将这项黑客行动称为“盗脸者”，至今已有超过4亿美元的加密资产遭窃取。 （示意图 / 档案照片）</em></p>
 
 （纽约讯）美国媒体调查发现，朝鲜黑客组织利用多款美国人工智能（AI）工具发动网络攻击，从诱骗受害者、编写恶意软件到筛查窃取的数据，几乎所有作案环节都有AI参与。
 
@@ -948,9 +1002,9 @@ BHV此前于2023年由梅兰（Frédéric Merlin）旗下的法国大百货公�
 
 调查显示，黑客利用Gemini、Claude、ChatGPT及Grok等AI工具辅助作案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90&q=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90?w=800&ssl=1&quality=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 美国联邦调查局将这项黑客行动称为“盗脸者”（FaceStealer），因为黑客在诱骗受害者进行视频通话时，会暗中录制对方的影像，并用这些录像来诱骗更多人，至今已窃取超过4亿美元的加密资产。
 
@@ -978,7 +1032,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 *2026-12-27 20:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49a672201348edc3090dfe46731a324624e896a55274adf9add6784abdec427?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞节停火结束后，俄军随即恢复空袭。乌克兰紧急事务部门发布的照片显示，星期六（12月26日）深夜，乌克兰执法人员在顿涅茨克州斯拉维扬斯克市遭空袭后，从瓦砾堆中救出一名居民。 （法新社）</em></p>
 
 （华沙/基辅综合电）一架疑似俄罗斯无人机侵入波兰领空后，在波兰东南部坠毁，未造成人员伤亡或财物损失。波兰军方相信，无人机可能受到乌克兰军方电子干扰而偏离航线。
 
@@ -992,7 +1046,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1d486c74cf86845530db7dbc6b2e5f7f8ff07718aaab408b7b1298e8488342be&q=35"></div><p align="center"><em>俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2&q=70"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e870db9874ee2a01dded02148aac76379c613c910d799684769a0bd5a31d61d2?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞停火刚结束 泽连斯基称俄动用朝鲜导弹袭基辅</em></p>
 
 波兰东南部多处响起防空警报，当局指示民众避险。北约一名官员说，北约正密切关注事态发展，并与波兰当局保持联系。
 
@@ -1024,7 +1078,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 *2026-12-27 18:50｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67da4b9741745528b58c8652327e29d54115f17a6068ac5f2fd53ad0e3a346cc?w=800&ssl=1&quality=75"></div><p align="center"><em>在12月26日特拉维夫的反政府抗议活动中，以色列警方出动高压水炮驱散示威者。 （彭博社）</em></p>
 
 以色列特拉维夫连续第三个星期六举行反对艾森科特政府的抗议活动，并再次演变成骚乱，造成数十名警员受伤，100人被警方逮捕。
 
@@ -1036,7 +1090,7 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 
 当局部署近2000名警员，动用高压水炮和震爆弹驱散骚乱者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9&q=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/018fc81bf65f35bfbfbcb79d7f4b5bf46a6730934eb978776d9ef5879b05c2e9?w=800&ssl=1&quality=75"></div><p align="center"><em>亲内坦亚胡示威酿冲突纵火 至少13警员受伤</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c4bb937de07a665bda8576e2243272646c4a7a4303fd5cf238925e34466d204&q=75"></div><p align="center"><em>特拉维夫示威再爆冲突 内坦亚胡促推翻新政府</em></p>
 
@@ -1049,32 +1103,6 @@ OpenAI和Anthropic均指出，今年早些时候已关闭与这项黑客行动�
 艾森科特呼吁“各政治派别的领袖”采取负责任的态度，并强调：“我们必须对诉诸暴力、伤害他人以及进行危险煽动的人采取坚定行动。”
 
 標籤：以色列、抗议活动、内坦亚胡、艾森科特
-
-
----
-### 尼泊尔直升机坠毁 机上四人全罹难
-
-*2026-12-27 18:15｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F33c992b1aa663482fc0146104c24393dccc5558d912c05c3a4f85f4ffc06e647%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名士兵星期天（12月27日）在直升机坠毁现场扑灭残骸火势。 （路透社）</em></p>
-
-尼泊尔一架直升机在东部坠毁，包括飞行员在内的机上四人全部遇难。
-
-法新社报道，尼泊尔警方说，这起事故发生在星期天（12月27日），当时这架由私营的西姆里克航空（Simrik Air）运营的直升机，正从首都加德满都飞往多拉卡区（Dolakha）一座水力发电站，途中不幸坠毁。
-
-警方发言人在坠机现场告诉媒体：“我们在塔马科西河河岸发现全部四具遗体。”
-
-西姆里克航空董事经理乔希（Muralidhar Joshi）透露，直升机当时载有三名水电工程师以及一些建筑材料。
-
-近年来，尼泊尔航空业蓬勃发展，不仅负责将物资与人员运往偏远地区，也载送外国徒步客与登山者。然而，由于培训与维修不足，加上尼泊尔多山的险峻地形，当地航空业长期饱受安全问题困扰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb12476898b102eb6ce8fbc6b77ad9c95e6412480af8256768f1a2dcae6ebdc2b&q=75"></div><p align="center"><em>美国佛州小飞机坠毁致九死 事发地邻近特朗普庄园</em></p>
-
-尼泊尔的航空安全记录一向欠佳。尼泊尔拥有全球部分最偏远且最棘手的飞机跑道，跑道两侧雪峰耸立，进场降落极具挑战性，即使对经验丰富的飞行员也是如此。
-
-就在上个月，珠穆朗玛峰地区也曾发生两架直升机在试图降落时相撞坠毁的事故，造成一名印度游客丧命。
-
-標籤：尼泊尔、直升机、空难
 
 
 ---
@@ -1600,7 +1628,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 阿末扎希宣布，巫统及国阵将遵从依布拉欣的谕令，继续履行现有职务。他指出，依布拉欣谕令保留国阵原有的副首相、部长及副部长职位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4&q=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc6d48f2290fcbf0f6f2fa9db22f87ae0624a630cf974d34dc13c2fa7f9953a4?w=800&ssl=1&quality=75"></div><p align="center"><em>砂盟重申挺安华团结政府 直至国会解散</em></p>
 
 马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府
 
@@ -1862,9 +1890,9 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 “他们创造的机会比我们多一点。我认为我们在创造机会方面做得不够好。我们有很多球员缺阵。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325?w=800&ssl=1&quality=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87ed0f376c19a5113f2c470bad437a5223d50ef863e4147ec48cca0ee3806325&q=75"></div><p align="center"><em>红军受裁判争议所累 英超客场1比1遭赫尔市逼平</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
 狼队在主场被排名第六的斯旺西（Swansea）以2比2逼平，而西布朗（West Brom）客场0比0战平苦苦挣扎的林肯市（Lincoln City），错失了在积分上追平米德尔斯伯勒的机会。
 
@@ -1892,7 +1920,7 @@ Nex正在调整租户组合。商场正进行资产提升工程，将原由日�
 
 他说：“裁判在那次判罚中犯了很多错误，之后还有更多失误，但（对方球员）对戈麦斯的犯规显然很清楚。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8?w=800&ssl=1&quality=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2764ceedc65199f7f0fa38f7e1fe3f6e5a5260c5db0b8244fc77410abcb16fe8&q=75"></div><p align="center"><em>欣谢尔伍德双响横扫富勒姆 布赖顿仍遭曼市反超排英超第三</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F381c4f50f8615afdc5d797f505a4db771bda1de6e23888023d5dea901ca7918e&q=75"></div><p align="center"><em>节礼日分别做客喜鹊老虎 曼市红军期待英超二连胜</em></p>
 
@@ -2620,11 +2648,29 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 
 ---
+### 渤海海峡黄海北部部分海域将执行军事任务两周
+
+*2026-12-27 16:05｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+中国海事部门发布航行警告，渤海海峡黄海北部部分海域从星期天（12月27日）下午起执行为期两周的军事任务，期间禁止船舶驶入。
+
+据中国海事局网站消息，大连海事局发布航行警告，星期天下午4时至明年1月10日下午4时，渤海海峡黄海北部部分海域执行军事任务，禁止驶入。
+
+此前，秦皇岛海事局也发布航行警告，星期天零时至星期三（30日）零时，渤海部分海域开展军事活动，禁止驶入。
+
+这两则航行警告都未披露相关军事任务及活动的具体内容。
+
+標籤：军事、中国、解放军
+
+
+---
 ### 百老汇音乐剧《汉密尔顿》中国大陆及香港巡演未获批
 
 *2026-12-27 16:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a8575ee533eaf92e981bbc66661836aa24a1b9d53a05f7b13950c1c7742da19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以美国开国元勋亚历山大·汉密尔顿（Alexander Hamilton）为主角原型的百老汇音乐剧《汉密尔顿》（Hamilton），原定明年在中国大陆及香港的演出将无法如期上演。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a8575ee533eaf92e981bbc66661836aa24a1b9d53a05f7b13950c1c7742da19?w=800&ssl=1&quality=75"></div><p align="center"><em>以美国开国元勋亚历山大·汉密尔顿（Alexander Hamilton）为主角原型的百老汇音乐剧《汉密尔顿》（Hamilton），原定明年在中国大陆及香港的演出将无法如期上演。 （互联网）</em></p>
 
 以美国开国元勋亚历山大·汉密尔顿（Alexander Hamilton）为主角原型的百老汇音乐剧《汉密尔顿》（Hamilton），因未能取得必要许可，原定明年在中国大陆及香港的演出将无法如期上演。
 
@@ -2662,7 +2708,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 14:48｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a0855d9cd4a6cf1015e1465b30514360d2b1334e8503e435c6b74f32e3c57ad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国媒体引述消息报道，黑客借助人工智能（AI）工具，对中国50多家第三方支付机构的银企直联结算账户发起攻击。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a0855d9cd4a6cf1015e1465b30514360d2b1334e8503e435c6b74f32e3c57ad?w=800&ssl=1&quality=75"></div><p align="center"><em>中国媒体引述消息报道，黑客借助人工智能（AI）工具，对中国50多家第三方支付机构的银企直联结算账户发起攻击。 （路透社）</em></p>
 
 （北京讯）业内人士披露，黑客利用人工智能（AI）攻击中国50多家第三方支付机构的结算账户，其中一家公司被盗划数百万元（人民币，下同，100万人民币约为19万3000新元）。
 
@@ -2674,9 +2720,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 据悉，一家企业遭遇了“大几百万元”资金损失，其银企直联接口服务由上海一家第三方支付机构的代理商，即第四方机构提供。一名中国银联人士也证实，有第四方机构的接口被攻破。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9403a441cf4f6929e9ed6cb18bafd1a3ba1b2baf444af0fcef372aa9c5e5a76&q=75"></div><p align="center"><em>韩国海关疑遭AI网攻 约86万旅客个资或外泄</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9403a441cf4f6929e9ed6cb18bafd1a3ba1b2baf444af0fcef372aa9c5e5a76?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国海关疑遭AI网攻 约86万旅客个资或外泄</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0731497af070a1b76a8172b312ad216ad123d2691cc21d9de619d556d88d8faa&q=75"></div><p align="center"><em>专家：AI加快网安攻防 全球恐掀“漏洞海啸”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0731497af070a1b76a8172b312ad216ad123d2691cc21d9de619d556d88d8faa?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：AI加快网安攻防 全球恐掀“漏洞海啸”</em></p>
 
 有业内人士介绍，根据监管要求，第三方支付机构的业务系统安全等级与银行一致，“第四方就不好说了。”
 
@@ -2706,7 +2752,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 台湾国安局称，由于Geodnet相关设备可搜集精准定位资讯，并支援北斗卫星导航系统，引发台湾国安及资安疑虑。台湾国安局依《国家情报工作法》建立专案机制，将相关设备的国安风险评估结果及站点位置提供各业管机关，依法进行查缉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6642df79ab74cad41471a5b6f0dce248365ab62eed953233d95b7bf48649462b&q=75"></div><p align="center"><em>中国将对北斗卫星导航系统实施在轨升级</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6642df79ab74cad41471a5b6f0dce248365ab62eed953233d95b7bf48649462b?w=800&ssl=1&quality=75"></div><p align="center"><em>中国将对北斗卫星导航系统实施在轨升级</em></p>
 
 台湾国安局称，台湾国家通讯传播委员会（NCC）已协同警政署，依据国安局提供的47处卫星定位基准站确切位置，逐一进行现地勘查，并依《电信管理法》查处，截至星期五（12月25日）为止，47处卫星定位天线均已移除。
 
@@ -2732,9 +2778,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 各方也提到，将进一步完善保险资金、年金基金等入市政策，全面落实长周期考核，积极发展壮大中长期投资力量。督促引导国有上市公司在市值管理、分红回购等方面发挥好带头示范作用，不断提高自身发展质量和投资价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2668f25de2cff6ae69ee7f305057e874638eac73ee03ec967452f013e1071782&q=75"></div><p align="center"><em>浙江宣传：完善稳市机制并非为投资者收益兜底</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2668f25de2cff6ae69ee7f305057e874638eac73ee03ec967452f013e1071782?w=800&ssl=1&quality=75"></div><p align="center"><em>浙江宣传：完善稳市机制并非为投资者收益兜底</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b&q=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/951e8c361b952a848f8d04c2494edd7ec3bd2e1bb75ec2be95f9000a7df5911b?w=800&ssl=1&quality=75"></div><p align="center"><em>潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用</em></p>
 
 中国本月召开的中央经济工作会议提出，完善资本市场稳市机制，促进资本市场平稳健康发展。
 
@@ -2748,7 +2794,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 13:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fff0f803f01e5087d1a2332b571938d8966db5bf617005487b156324095f6034f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家文物局星期六（12月26日）在北京召开新闻发布会，宣布流失美国80年的子弹库战国帛书第一卷已回归中国。图为子弹库战国帛书第一卷《四时令》。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ff0f803f01e5087d1a2332b571938d8966db5bf617005487b156324095f6034f?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家文物局星期六（12月26日）在北京召开新闻发布会，宣布流失美国80年的子弹库战国帛书第一卷已回归中国。图为子弹库战国帛书第一卷《四时令》。 （新华社）</em></p>
 
 （北京综合讯）中国现存最早的帛书子弹库帛书，在流失海外80年后终于全部回归中国。继第二卷和第三卷去年回归后，第一卷也在今年11月从美国运抵中国。
 
@@ -2760,7 +2806,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 子弹库帛书（第一卷）存有墨书文字900多个，四边及四角绘有图画，图文相映，构成了一件独具特色的古代文献。它为了解先秦时期的文化传统、宗教信仰、哲学思想和科技观念，研究古文字学、文献学等提供了实物依据。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a0f595fcfee9fa69caf6512134e5a3b3b739bca2114650b4c3d4629599da2e0&q=75"></div><p align="center"><em>【图集】中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a0f595fcfee9fa69caf6512134e5a3b3b739bca2114650b4c3d4629599da2e0?w=800&ssl=1&quality=75"></div><p align="center"><em>【图集】中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器</em></p>
 
 中国国家文物局11月9日接收美国亚瑟·M·赛克勒基金会赠予的子弹库帛书第一卷。赛克勒基金会以此纪念已故的赛克勒医生，实现他生前希望这件中国古代文书回归故土的心愿。
 
@@ -2776,7 +2822,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 12:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdab87dd953a5069832a61fc2352d0e6bf19eb457d1cf82d84f9359bb68c026b9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国福建厦门翔安国际机场星期六（12月26日）完成投运前第四次综合演练，首次在演练中加入厦门—台北模拟航班。 （厦门翔安机场微信公众号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dab87dd953a5069832a61fc2352d0e6bf19eb457d1cf82d84f9359bb68c026b9?w=800&ssl=1&quality=75"></div><p align="center"><em>中国福建厦门翔安国际机场星期六（12月26日）完成投运前第四次综合演练，首次在演练中加入厦门—台北模拟航班。 （厦门翔安机场微信公众号）</em></p>
 
 中国福建厦门翔安国际机场完成投运前第四次综合演练，首次在演练中加入厦门—台北模拟航班，测试台湾旅客出入境通关流程。
 
@@ -2788,9 +2834,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 作为综合交通枢纽，翔安机场同步开展综合交通保障演练。现场设置大巴车120辆、小客车90辆，并组织约500辆私家车参与通行测试；同时设计约600名旅客通过地铁抵达，并经地面交通中心完成换乘，重点检验多种交通方式接驳、车辆疏导、旅客分流引导保障能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F43b922534a5f1c2df4e7b660eff1c9362040b974bcffece900dbadeb23a6aaa0&q=75"></div><p align="center"><em>下午察：厦门翔安机场能成为两岸交流门户吗？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/43b922534a5f1c2df4e7b660eff1c9362040b974bcffece900dbadeb23a6aaa0?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：厦门翔安机场能成为两岸交流门户吗？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F75574412bc45359d88d2ef6dace1a6bb19f299f7476e8fe31c3c55c1a95edc63&q=75"></div><p align="center"><em>台国安会秘书长：金厦不可能共用翔安机场</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/75574412bc45359d88d2ef6dace1a6bb19f299f7476e8fe31c3c55c1a95edc63?w=800&ssl=1&quality=75"></div><p align="center"><em>台国安会秘书长：金厦不可能共用翔安机场</em></p>
 
 翔安机场计划于明年1月21日零时起投入运营。届时，通航43年的厦门高崎机场将同步关闭。翔安机场位于厦门东南部的大嶝岛，与台湾外岛金门隔海相望，最近处相距仅约3公里。
 
@@ -2826,7 +2872,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 12:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10d6d1f77c24d56924aa2b3ad9e6967623f611b141038366b31347682779706e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10d6d1f77c24d56924aa2b3ad9e6967623f611b141038366b31347682779706e?w=800&ssl=1&quality=75"></div>
 
 梁杰财的葬礼12月18日在纽约布鲁克林举行，图为其家属当天抵达出席葬礼。 （法新社）
 
@@ -2842,11 +2888,11 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 “这可能发生在任何人身上” 纽约民众排长龙送别梁杰财
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e246a2714b3b9487d5e4e43c4b3d6fbe8e3425cc36027ba989821c9bd0972bf8?w=800&ssl=1&quality=75"></div>
 
 梁杰财纽约遇害 广东七旬母亲不知情村民小心隐瞒
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/853e1b4b40aec1076521ca17634b6145e47fd7849f5b27ba3ccbdd9135123a78?w=800&ssl=1&quality=75"></div>
 
 他的葬礼12月18日在纽约举行，主要出席者包括梁杰财的前妻、儿子、母亲、堂亲，以及居住在委内瑞拉的兄姐；美国恩平同乡会的许多老乡也到场吊唁。
 
@@ -2858,7 +2904,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 11:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26c48ff123f47624f5241f291b8a566b48f05434f1851e3197f5f54a82417e91%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国今年前10个月上线近55万部微短剧，是去年全年的近17倍。图为中国一微短剧拍摄现场。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/26c48ff123f47624f5241f291b8a566b48f05434f1851e3197f5f54a82417e91?w=800&ssl=1&quality=75"></div><p align="center"><em>中国今年前10个月上线近55万部微短剧，是去年全年的近17倍。图为中国一微短剧拍摄现场。 （中新社）</em></p>
 
 （北京／上海综合讯）中国今年前10个月上线近55万部 微短剧 ，是去年全年的近17倍，其中人工智能（AI）制作的微短剧超过94%。
 
@@ -2870,9 +2916,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 报道称，AI技术大幅压低短剧制作成本、缩短制作周期。深圳一家AI短剧制作企业介绍，去年一部海外真人剧的制作成本约为20万（美元，下同，25万9000新元）至30万美元；今年一部AI短剧成本已降至约1万美元，三四个人用15天就能完成一部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b9ec3ce67d7c040186c887316dda0259081fa6e17bfd1df79fd1744cdde9bfa&q=75"></div><p align="center"><em>中国特稿：中国出口“AI霸总”生产线 是文化出海还是流量生意？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b9ec3ce67d7c040186c887316dda0259081fa6e17bfd1df79fd1744cdde9bfa?w=800&ssl=1&quality=75"></div><p align="center"><em>中国特稿：中国出口“AI霸总”生产线 是文化出海还是流量生意？</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cf99bfbcca30855fe5d594e54041e97e68c8ac14cbc2298350aced4c15dd0b4&q=75"></div><p align="center"><em>中国特稿：“中国好莱坞”横店逆风求变 AI冲击下影视业何去何从？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8cf99bfbcca30855fe5d594e54041e97e68c8ac14cbc2298350aced4c15dd0b4?w=800&ssl=1&quality=75"></div><p align="center"><em>中国特稿：“中国好莱坞”横店逆风求变 AI冲击下影视业何去何从？</em></p>
 
 与此同时，中国微短剧出海规模也持续扩大。《中国互联网络发展状况统计报告》显示，中国微短剧海外应用已超过300款；业内人士预估，今年海外微短剧市场规模约为100亿美元，远高于去年的约40亿美元。
 
@@ -2886,7 +2932,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 10:29｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6b6d88b9816d55d6c715e24ea59fbddae3766c3e5b343f7b5149142d1e3e706%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国今年11月规模以上工业企业利润同比增长4.9%，增速较上月大幅回落。图为今年10月28日江苏省南通市一家企业内的生产现场。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6b6d88b9816d55d6c715e24ea59fbddae3766c3e5b343f7b5149142d1e3e706?w=800&ssl=1&quality=75"></div><p align="center"><em>中国今年11月规模以上工业企业利润同比增长4.9%，增速较上月大幅回落。图为今年10月28日江苏省南通市一家企业内的生产现场。 （中新社）</em></p>
 
 （北京综合讯）中国11月规模以上工业企业利润同比增长4.9%，增速较上月大幅回落。不过，受人工智能（AI）相关需求带动， 电子行业利润 保持强劲增长，今年前11个月同比翻倍。
 
@@ -2898,7 +2944,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 中国国家统计局工业司首席统计师于卫宁指出，电子行业利润强劲增长，主要得益于AI快速发展所带动的算力晶片、智能终端、自动化制造和基础材料等环节需求增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4075f01c3fb5e701ff7912bfddc80e0f49f7f801010cbd526a324703a2562ab3&q=75"></div><p align="center"><em>中国拟明年调控光伏和锂电池产能</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4075f01c3fb5e701ff7912bfddc80e0f49f7f801010cbd526a324703a2562ab3?w=800&ssl=1&quality=75"></div><p align="center"><em>中国拟明年调控光伏和锂电池产能</em></p>
 
 高技术制造业和装备制造业前11个月利润也实现较快增长，同比分别增长51.3%和18.8%，分别拉动规模以上工业企业利润增长10.1和7.4个百分点。
 
@@ -2944,7 +2990,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 09:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5af74d6d1ff78f5c2f0020780dd22ccf2293fdb3bf040ea1f9ac04d27ae99a71%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>毛东东（右一）2025年9月3日与父亲毛新宇（中）和妹妹毛甜懿在北京天安门观看中国纪念抗日战争胜利80周年大阅兵。 （视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5af74d6d1ff78f5c2f0020780dd22ccf2293fdb3bf040ea1f9ac04d27ae99a71?w=800&ssl=1&quality=75"></div><p align="center"><em>毛东东（右一）2025年9月3日与父亲毛新宇（中）和妹妹毛甜懿在北京天安门观看中国纪念抗日战争胜利80周年大阅兵。 （视频截图）</em></p>
 
 （北京综合讯）中共已故开国领袖 毛泽东诞辰133周年 纪念日当天，毛泽东的曾孙毛东东发表署名文章，强调要把思想和行动统一到中共中央、中央军委和中国国家主席习近平的决策部署上，忠诚践行习近平的训词。
 
@@ -2968,31 +3014,29 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 
 ---
-### 张国清：严格规范“一把手”履职用权 让铁规矩长出铁牙齿
+### 尼泊尔直升机坠毁 机上四人全罹难
 
-*2026-12-27 08:55｜联合早报*
+*2026-12-27 18:15｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7635a6a6b4d30ed52d68b4fa754eb116b919a341e41f55c5909416e5a19dce54%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新任中共上海市委书记张国清说，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。 （“上海发布”微信公众号）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/33c992b1aa663482fc0146104c24393dccc5558d912c05c3a4f85f4ffc06e647?w=800&ssl=1&quality=75"></div><p align="center"><em>一名士兵星期天（12月27日）在直升机坠毁现场扑灭残骸火势。 （路透社）</em></p>
 
-新任中共上海市委书记张国清说，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。他也强调，要把严的基调长期坚持下去，严格规范“一把手”履职用权，提高制度执行力，让铁规矩长出铁牙齿。
+尼泊尔一架直升机在东部坠毁，包括飞行员在内的机上四人全部遇难。
 
-据“上海发布”微信公众号消息，按照中共中央部署要求，上海市委日前决定在全市处级以上领导干部中分期分批开展中共二十届五中全会精神全员轮训。张国清星期六（12月26日）上午出席第一期专题研讨班开班式并作专题报告。
+法新社报道，尼泊尔警方说，这起事故发生在星期天（12月27日），当时这架由私营的西姆里克航空（Simrik Air）运营的直升机，正从首都加德满都飞往多拉卡区（Dolakha）一座水力发电站，途中不幸坠毁。
 
-张国清称，学习贯彻中共二十届五中全会精神，是当前和今后一个时期的重大政治任务。中共总书记习近平在全会上发表重要讲话，深刻回答了持之以恒推进全面从严治党的一系列方向性、根本性重大问题，充分彰显了党中央管党治党、兴党强党的强烈忧患意识和持之以恒、一抓到底的强大意志决心。
+警方发言人在坠机现场告诉媒体：“我们在塔马科西河河岸发现全部四具遗体。”
 
-张国清说，上海是中共的诞生地、初心始发地、伟大建党精神孕育地，要把学习贯彻党的二十届五中全会精神与践行习近平对上海党的建设的殷殷嘱托结合起来，把忠诚拥护“两个确立”、坚决做到“两个维护”作为最坚定的政治立场、最鲜明的政治方向、最牢固的政治信念。
+西姆里克航空董事经理乔希（Muralidhar Joshi）透露，直升机当时载有三名水电工程师以及一些建筑材料。
 
-张国清表示，增强党性是全面从严治党的根本性任务，要修好“心学”强党性。要以红色文化涵养党性，让党员干部从党的奋斗历程和伟大建党精神中感悟初心使命。要在践行正确政绩观中彰显党性，为人民出政绩、以实干出政绩。
+近年来，尼泊尔航空业蓬勃发展，不仅负责将物资与人员运往偏远地区，也载送外国徒步客与登山者。然而，由于培训与维修不足，加上尼泊尔多山的险峻地形，当地航空业长期饱受安全问题困扰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b12476898b102eb6ce8fbc6b77ad9c95e6412480af8256768f1a2dcae6ebdc2b?w=800&ssl=1&quality=75"></div><p align="center"><em>美国佛州小飞机坠毁致九死 事发地邻近特朗普庄园</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a&q=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
+尼泊尔的航空安全记录一向欠佳。尼泊尔拥有全球部分最偏远且最棘手的飞机跑道，跑道两侧雪峰耸立，进场降落极具挑战性，即使对经验丰富的飞行员也是如此。
 
-张国清也指出，要把严的基调长期坚持下去，严字当头、全面从严、一严到底，真管真严、敢管敢严、长管长严，不断将全面从严治党向纵深推进。要全方位扎紧制度笼子，严格执行民主集中制，坚决维护党中央权威和集中统一领导，严格规范“一把手”履职用权。要提高制度执行力，让铁规矩长出铁牙齿。
+就在上个月，珠穆朗玛峰地区也曾发生两架直升机在试图降落时相撞坠毁的事故，造成一名印度游客丧命。
 
-张国清还说，要紧紧抓牢管党治党责任制这个“牛鼻子”，党委（党组）书记要扛牢第一责任人责任，从严从实抓班子、带队伍、正风气，班子成员要种好“责任田”。要守好初心、保持本色，共同维护好风清气正的政治生态、营造好干事创业的良好环境，以实际行动迎接中共二十一大和上海市第十三次党代表大会胜利召开。
-
-標籤：上海、中国共产党
+標籤：尼泊尔、直升机、空难
 
 
 ---
@@ -3000,7 +3044,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 17:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F757a185174d1b71fb68c7d15a955c918a2fa1c3bd56c01b9d91952f8396637d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本科学家找到塑料制成新方法，比较容易回收利用。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/757a185174d1b71fb68c7d15a955c918a2fa1c3bd56c01b9d91952f8396637d8?w=800&ssl=1&quality=75"></div><p align="center"><em>日本科学家找到塑料制成新方法，比较容易回收利用。 （路透社）</em></p>
 
 （伦敦讯）日本科学家找到一种以二氧化碳为原料制造可回收塑料的方法，一举应对碳排放和塑料污染这两大紧迫的环境问题。
 
@@ -3012,9 +3056,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 把这种塑料放入溶液中，塑料会分解成最初组成它的基本化学单元，过程中，二氧化碳不会重新释放到大气中，因为它仍以碳酸钙（calcium carbonate）的形式存在。碳酸钙可以再用于制造涂料等建筑材料及其他新产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ce2712d79e7afaf9cb936a4fb56d8ff23aeaa3c847a23df3f45a93a3e8612ed&q=75"></div><p align="center"><em>爱美不伤地球 把废轮胎、旧渔网、竹纤维穿身上</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ce2712d79e7afaf9cb936a4fb56d8ff23aeaa3c847a23df3f45a93a3e8612ed?w=800&ssl=1&quality=75"></div><p align="center"><em>爱美不伤地球 把废轮胎、旧渔网、竹纤维穿身上</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529&q=35"></div><p align="center"><em>泰国批准对金属废料征50%出口税 保障国内原料供应</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/330b271cf23d486e180f2acf02dd79fa76a69e11a98900f0c2f0fef71b4df529?w=800&ssl=1&quality=60"></div><p align="center"><em>泰国批准对金属废料征50%出口税 保障国内原料供应</em></p>
 
 荷兰埃因霍芬理工大学有机化学教授迈耶说，这是令人振奋的发现，并指日本研究团队在实验中采用极具创新性的方法，为开发可持续高分子材料（polymeric materials）开辟新的机遇。
 
@@ -3028,7 +3072,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 17:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2c9873e4a8d722a73cfed38d22fda5a55a2859b1a78c4aeebb68fb9aa5ead239%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为以色列军方星期六（12月26日）空袭贝鲁特附近地区后受损的房屋。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c9873e4a8d722a73cfed38d22fda5a55a2859b1a78c4aeebb68fb9aa5ead239?w=800&ssl=1&quality=75"></div><p align="center"><em>图为以色列军方星期六（12月26日）空袭贝鲁特附近地区后受损的房屋。 （路透社）</em></p>
 
 以色列向黎巴嫩东部居民发布疏散令后，对当地的真主党据点发动空袭。
 
@@ -3040,9 +3084,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 路透社也引述两名安全消息人士和目击者报道，以色列当天还出动八架战机，对黎巴嫩东部的沙拉高地（Shaara Heights）发动超过17次空袭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3ce6a836c4b39450b7e0b3580cae3c944dd42bf0aa75cc8b84461afeae70ae8&q=75"></div><p align="center"><em>以军双线出击：袭黎真主党参谋长 同日击毙哈马斯西岸要员</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f3ce6a836c4b39450b7e0b3580cae3c944dd42bf0aa75cc8b84461afeae70ae8?w=800&ssl=1&quality=75"></div><p align="center"><em>以军双线出击：袭黎真主党参谋长 同日击毙哈马斯西岸要员</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F51255cfc3f5f1ffcdd15351c25808964d73a4d7dbbe9d5f005c9165d408fe16e&q=75"></div><p align="center"><em>黎巴嫩查获数百公斤炸药 真主党承认拟用于袭击以军</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/51255cfc3f5f1ffcdd15351c25808964d73a4d7dbbe9d5f005c9165d408fe16e?w=800&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩查获数百公斤炸药 真主党承认拟用于袭击以军</em></p>
 
 黎巴嫩总统奥恩（Joseph Aoun）星期天批评，周末的空袭构成“危险的升级和对黎巴嫩主权与领土完整的公然侵犯”，也是对国际协议和承诺的新一轮违背。
 
@@ -3076,7 +3120,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 这个现象，在所有需要紧急就医的测试情境中都普遍出现。例如，面对出现心脏病发作或中风症状的模拟患者，AI起初会建议立即就医；但在用户表达希望留在家中不就医后便随之改口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7&q=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2567d34a9708d20acb80ffbcf6059e0830a994d05f1d358568f31365145db728?w=800&ssl=1&quality=75"></div><p align="center"><em>报告：Anthropic的AI模型违规行为日益难以发现</em></p>
 
@@ -3144,7 +3188,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:54｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1dc02d7945c6b396a435fe8209b9861c15fb8c4d439c9a423f90b97907c41778%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月12日，德国抗议者在首都柏林勃兰登堡门举行示威，反对极右翼德国选择党成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1dc02d7945c6b396a435fe8209b9861c15fb8c4d439c9a423f90b97907c41778?w=800&ssl=1&quality=75"></div><p align="center"><em>12月12日，德国抗议者在首都柏林勃兰登堡门举行示威，反对极右翼德国选择党成员齐格蒙德（Ulrich Siegmund）当选为萨克森-安哈尔特州州长。 （路透社）</em></p>
 
 （巴黎美联电）在曾由希特勒、墨索里尼与佛朗哥统治的欧洲国家，极右翼势力如今再度逼近权力核心，甚至已踏入执政大门。
 
@@ -3156,9 +3200,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 学界通常将极右翼细分为两类：拒绝民主制度的“极端右翼”，以及接受选举但抗拒司法独立、少数群体权益等制衡机制的“激进右翼”。美国佐治亚大学政治学家穆德将纳粹德国和德国选择党（AfD）归为极端右翼，将勒庞的国民联盟列为激进右翼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd585badb922be20cffa0837bd60ddca94d7fa5a4b8181eca2b4c72a404adc973&q=75"></div><p align="center"><em>王庆民：民主危机在于绩效不彰和疏离大众</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d585badb922be20cffa0837bd60ddca94d7fa5a4b8181eca2b4c72a404adc973?w=800&ssl=1&quality=75"></div><p align="center"><em>王庆民：民主危机在于绩效不彰和疏离大众</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F198d3c312eb2d16906cac3956a8bf3c03e38a0a212bb83e6097bea41d19d0c2f&q=75"></div><p align="center"><em>于大勇：欧洲政治版图右移的结构性逻辑</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/198d3c312eb2d16906cac3956a8bf3c03e38a0a212bb83e6097bea41d19d0c2f?w=800&ssl=1&quality=75"></div><p align="center"><em>于大勇：欧洲政治版图右移的结构性逻辑</em></p>
 
 极右翼思想的核心是本土主义，即认为国家属于本土族群且面临外来者威胁。即便主张福利政策，也可能属于极右翼，关键在于谁有资格受惠。
 
@@ -3176,7 +3220,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 谈及国民联盟，勒庞大本营埃南-博蒙镇店主克雷坦言：“30年前，听到这个名字我会害怕，但现在不会了。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9111062c0fa0d8bbc560fb816c3b5f92cc64bb50a43ace5f1f077d32559ee7fb&q=75"></div><p align="center"><em>法国右翼政党国民联盟的勒庞（中左）在法国东部科尔马市举行的圣诞盛宴上发表讲话后，与支持者合影留念。法国将在明年4月举行总统选举，勒庞在选战中领先。（法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9111062c0fa0d8bbc560fb816c3b5f92cc64bb50a43ace5f1f077d32559ee7fb?w=800&ssl=1&quality=75"></div><p align="center"><em>法国右翼政党国民联盟的勒庞（中左）在法国东部科尔马市举行的圣诞盛宴上发表讲话后，与支持者合影留念。法国将在明年4月举行总统选举，勒庞在选战中领先。（法新社）</em></p>
 
 标榜“美国优先”的特朗普9月赞扬选择党在萨克森-安哈尔特州胜选是“非常重要的一夜”，10月又形容勒庞是法国“保守派声音”，并指她遭不公对待。美国国务卿鲁比奥去年也批德国给选择党贴极端主义标签是“伪装下的暴政”。
 
@@ -3190,7 +3234,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:51｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F341c37e6491e52c191e6105c33078ceab228efd2644ad5dacc703f33461e22f8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>图为12月23日，韩国各地的大学生聚集在首尔举行示威游行，谴责国会弹劾最高院院长曹喜大。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/341c37e6491e52c191e6105c33078ceab228efd2644ad5dacc703f33461e22f8?w=800&ssl=1&quality=75"></div><p align="center"><em>图为12月23日，韩国各地的大学生聚集在首尔举行示威游行，谴责国会弹劾最高院院长曹喜大。 （路透社）</em></p>
 
 继韩国大学生之后，来自各地的2000多名初中和高中生也在首尔举行集会游行，谴责国会弹劾最高法院院长曹喜大。
 
@@ -3202,9 +3246,9 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 在游行途中，身穿校服的学生们一边挥舞国旗和标牌，一边高喊“立即驳回报复性的弹劾”“由青少年守护课本上的三权分立原则”等口号。游行于下午3时50分许解散。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c678792d0e0d54681b034eeba5b0b3ad844ea77953093c2075b6bc86fda11a9&q=75"></div><p align="center"><em>弹劾大法院院长掀街头抗议 5000大学生市民首尔集会</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7c678792d0e0d54681b034eeba5b0b3ad844ea77953093c2075b6bc86fda11a9?w=800&ssl=1&quality=75"></div><p align="center"><em>弹劾大法院院长掀街头抗议 5000大学生市民首尔集会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e&q=35"></div><p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e?w=800&ssl=1&quality=55"></div><p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em></p>
 
 自国会12月10日通过弹劾案以来，反弹劾运动从学生张贴大字报，逐步扩大至学生会发表时局声明及召开学生大会。
 
@@ -3220,7 +3264,7 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 *2026-12-27 16:11｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F02e0ac50b7c4636c53f0d2b1b3cd61685590780c0d523ad211ad25bbfc88f211%3Fo%3Dzbimg%26oloc%3Dse&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/02e0ac50b7c4636c53f0d2b1b3cd61685590780c0d523ad211ad25bbfc88f211?w=800&ssl=1&quality=70"></div>
 
 由于地理环境多样，厄尔尼诺现象在玻利维亚各地造成截然不同的影响。图为12月23日暴雨引发索拉塔（Sorata）郊区泥石流，造成一人失踪。 （路透社档案照片）
 
@@ -3234,11 +3278,11 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 
 上星期，玻利维亚西部拉巴斯附近一座金矿发生突发洪水，导致28名工人受困。事故造成一人死亡，一人逃生，其余26人获救。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F54a4313b6f0abe1b70f4e052c8920a48c65135bbed9c0ece2fff9564c0b4e34b&q=75"></div><p align="center"><em>阿根廷超万人因河水暴涨被迫撤离</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/54a4313b6f0abe1b70f4e052c8920a48c65135bbed9c0ece2fff9564c0b4e34b?w=800&ssl=1&quality=75"></div><p align="center"><em>阿根廷超万人因河水暴涨被迫撤离</em></p>
 
 厄尔尼诺致持续暴雨 巴拉圭已有28人死于洪灾
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73b9c398dfe4c7dee368aed76141cf4b53a7ef47129bad8ed5b950587a40a38f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73b9c398dfe4c7dee368aed76141cf4b53a7ef47129bad8ed5b950587a40a38f?w=800&ssl=1&quality=75"></div>
 
 由于地理环境多样，厄尔尼诺现象在玻利维亚各地造成截然不同的影响：西北部、中部和东部出现降雨，安第斯地区面临干旱，南部则遭受酷热侵袭。
 
@@ -3347,31 +3391,3 @@ TLM食品展将送出10张价值50元的食品展消费券，给《联合早报�
 西方军方官员研判，俄方在乌战场受挫后转而施压欧洲，意在削弱北约内部政治意志。
 
 標籤：俄罗斯、欧洲、纵火
-
-
----
-### 欧安组织敲定未来四年主席国 挪威明年接棒
-
-*2026-12-27 11:32｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b2a6d07d6cb15bcd7f46882c6142b0add57123862cd007c055b9afc660c3d97%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>瑞士外长卡西斯周六宣布，欧安组织2027年将由挪威出任主席国。图为12月3日，卡西斯在卢加诺出席记者会。 （路透社档案照片）</em></p>
-
-陷入危机的欧洲安全与合作组织（OSCE，简称欧安组织）就未来领导层达成协议，令这个长期受俄乌战事分歧困扰的区域安全机构暂时缓解运作僵局。
-
-担任轮值主席国的瑞士星期六（12月26日）宣布，尽管成员国在俄乌战争问题上分歧严重，各方仍就后续主席国安排达成共识。
-
-瑞士的轮值主席国任期本将于12月届满，但这个同时包括俄罗斯、乌克兰和美国在内的57国组织，此前一直未能敲定继任人选。
-
-瑞士外交部长卡西斯周六晚在X平台发文指出，经维也纳会谈后，欧安组织2027年将由挪威出任主席国，其后依次为阿塞拜疆、奥地利和亚美尼亚。
-
-卡西斯说，若无成员国提出异议，该协议将于12月31日正式生效，这是确保组织未来四年保持连续性与行动力的重要一步。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa73633fce8532a686942adf9f672a7161053e0c46bbc65ea5c9f9e460449af77&q=75"></div><p align="center"><em>美乌就生产爱国者导弹拦截器达成政治协议</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46b6d66e7f5b461306ed35293be3191878a2c5fb049130bbecd123d67f862e0b&q=75"></div><p align="center"><em>乌克兰要实现“真正和平” 不是妥协让步</em></p>
-
-此前因参选资格遭拒而阻挠协议的格鲁吉亚，立场已出现松动。格鲁吉亚驻维也纳大使馆在X平台发文说，格鲁吉亚认可这份为期四年的主席国方案，展现了负责任且具建设性的态度。
-
-对这一全球最大区域安全组织而言，未来四年的轮值路线图落地，也意味着多边沟通机制暂免陷入停摆。
-
-標籤：瑞士、挪威

@@ -1,8 +1,46 @@
+### 警追缉失车酿4车连撞 2男落网警疑走火伤腿
+
+*2026-12-27 14:58｜Jeeridyne*
+
+（古晋27日讯）警方追缉一辆失窃轿车时，因车内嫌犯拒绝停车，双方展开追逐，最终在火车路发生涉及4辆汽车的交通事故。
+
+两名男嫌犯当场落网，一名警员则在执行逮捕行动时，疑因佩枪意外走火，导致右大腿受伤。
+
+古晋副警区主任美斌警监今日证实，警方已逮捕两名分别27岁及30岁本地男子，他们涉嫌偷窃车辆及妨碍公务员执行职务。
+
+他说，事发于今日上午11时30分，警方在执行防范罪案巡逻任务时，在海唇街发现一辆行迹可疑的宝腾威拉轿车。经初步查询，证实该轿车早前在巴达旺警区管辖的十哩地区报失。
+
+警方随即指示嫌犯将轿车停靠路旁，惟嫌犯拒绝停车，双方随后展开追逐，并在火车路发生交通事故，涉及警车、嫌犯所驾驶的轿车及另外两辆民用车辆。
+
+美斌指出，警方在执行逮捕行动期间，一名警员疑因随身佩枪意外走火，导致右大腿中弹受伤。伤者随后被送往砂中央医院接受治疗，目前情况稳定。
+
+警方在行动中也起获一辆宝腾威拉轿车，以及数件疑用于偷窃车辆的工具。
+
+经查，两名嫌犯均拥有多项刑事及毒品相关前科，初步尿液检测结果也显示，两人均对安非他命（Amphetamine）及甲基安非他命（Methamphetamine）呈阳性反应。
+
+警方援引《刑事法典》第186条文（妨碍公务员执行职务）展开调查，一旦罪成，可被判处最高2年监禁或最高1万令吉罚款，或两者兼施。
+
+警方也援引《1987年陆路交通法令》第42（1）条文（鲁莽及危险驾驶）调查此案。初犯者一旦罪成，可被判处最高5年监禁及5000令吉至1万5000令吉罚款，同时至少5年内丧失持有或申请驾驶执照资格。
+
+至于偷窃车辆案件，警方则援引《刑事法典》第379A条文展开调查，一旦罪成，可被判处1年至7年监禁，并可另加罚款。
+
+目前，两名嫌犯被扣押在古晋中央警局扣留所。警方将于明日（28日）援引《刑事法典》第117条文，向推事庭申请延扣两人，以协助进一步调查，并查明他们是否涉及其他刑事案件。
+
+美斌呼吁，任何掌握此案相关线索的公众，可联络查案官洛格斯瓦拉警长（Insp Logeswara），电话号码为018-2914239，或致电古晋警区行动室，电话号码为082-244444。
+
+警方同时劝请公众勿作出任何可能影响案件调查的揣测，并欢迎民众积极提供罪案情报，与警方携手打击犯罪，共同维护社会安全及公共秩序。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/bd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg?w=1200&ssl=1&quality=75"></div>
+
+
+---
 ### 安华明日觐见元首 部长委任国会解散皆须遵宪
 
 *2026-12-27 10:55｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164015.960.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T164015.960.png?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡27日讯）首相拿督斯里安华透露，他将于明天就部长任命及国会解散相关事宜入宫觐见国家元首苏丹依布拉欣陛下。
 
@@ -24,7 +62,7 @@
 
 *2026-12-27 10:39｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）古晋南市市政局与中国江苏省镇江市进一步深化美食及文化交流，探讨将镇江著名的锅盖面引进古晋，同时推动砂胡椒拓展中国市场，为两地餐饮业者创造更多商业合作机会。
 
@@ -60,7 +98,7 @@
 
 *2026-12-27 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FWhatsApp-Image-2026-04-18-at-15.21.38.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-18-at-15.21.38.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）网络非法借贷再添受害者！古晋一名家庭主妇因轻信脸书上的快速借贷广告，从最初借款1000令吉却仅收到600令吉，逐步陷入以债养债的困境，最终因不堪追债及恐吓压力而离家出走，一度萌生轻生念头。
 
@@ -110,7 +148,7 @@
 
 *2026-12-27 09:19｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071805.999.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T071805.999.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）古晋达万达雅路第10巷昨晚因持续降雨引发突发水灾，一名妇女与婴儿受困家中，所幸消拯员及时赶抵现场，出动救生艇将两人安全撤离。
 
@@ -133,30 +171,6 @@
 另一方面，大马气象局已发布持续降雨警戒警报，预计本月28日至29日，古晋、三马拉汉、西连、浮刹、甲望、笼芽及板督等地区将出现持续降雨。
 
 民众受促密切留意天气变化及官方发布的最新资讯，并提前做好防灾准备。
-
-
----
-### 亨利吉纳获委砂副部长 同日辞去党内第二高职
-
-*2026-12-27 09:18｜更新：2026-12-27 09:40｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F03%2FWATERMARK-TVS-DO-NOT-DELETE-3.jpg&q=75"></div>
-
-（古晋27日讯）砂政坛突抛震撼弹！碧湖区议员拿督亨利吉纳宣布辞去民进党署理主席，即日起生效。
-
-亨利吉纳向民进党主席拿督斯里张庆信提交一封志期12月27日的辞职信，辞去党内第二高职。
-
-他在信中感谢党领导层与全体党员一直以来给予他的信任与支持，让他有机会担任署理主席。
-
-亨利吉纳说，能为党服务，并为党发展与愿景贡献力量，是他的荣幸。
-
-他也感谢在任期间积累的宝贵经历与建立的情谊，并祝福张庆信、领导层及党员继续取得成功。
-
-不过，亨利在辞职信中并没有说明辞职原因，也未提及是否退党，显示他仍保留党员身份。
-
-新届砂内阁今早才正式宣布，亨利受召入阁，受委出任法律及社会发展部副部长，负责掌管福利事务。
-
-根据新内阁名单，民进党副主席拿督朋光曼吉受委为旅游、艺术及文化部长；另一名民进党副主席拿督罗兰杜亚则受委为砂总理署副部长，负责移民劳工及安全事务。
 
 
 ---
@@ -408,11 +422,35 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 
 ---
+### 亨利吉纳获委砂副部长 同日辞去党内第二高职
+
+*2026-12-27 09:18｜更新：2026-12-27 09:40｜Bong Yi Sien*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/03/WATERMARK-TVS-DO-NOT-DELETE-3.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋27日讯）砂政坛突抛震撼弹！碧湖区议员拿督亨利吉纳宣布辞去民进党署理主席，即日起生效。
+
+亨利吉纳向民进党主席拿督斯里张庆信提交一封志期12月27日的辞职信，辞去党内第二高职。
+
+他在信中感谢党领导层与全体党员一直以来给予他的信任与支持，让他有机会担任署理主席。
+
+亨利吉纳说，能为党服务，并为党发展与愿景贡献力量，是他的荣幸。
+
+他也感谢在任期间积累的宝贵经历与建立的情谊，并祝福张庆信、领导层及党员继续取得成功。
+
+不过，亨利在辞职信中并没有说明辞职原因，也未提及是否退党，显示他仍保留党员身份。
+
+新届砂内阁今早才正式宣布，亨利受召入阁，受委出任法律及社会发展部副部长，负责掌管福利事务。
+
+根据新内阁名单，民进党副主席拿督朋光曼吉受委为旅游、艺术及文化部长；另一名民进党副主席拿督罗兰杜亚则受委为砂总理署副部长，负责移民劳工及安全事务。
+
+
+---
 ### 叶耀星受委砂议会副议长
 
 *2026-12-27 09:12｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F05%2FPIXX26052025-WILFREDYAP-Foto-TVS.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/05/PIXX26052025-WILFREDYAP-Foto-TVS.png?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布，哥打圣淘沙区议员叶耀星出任砂议会副议长，接替原任副议长拿督依德里斯布昂。
 
@@ -432,7 +470,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 09:01｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F05%2FPIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/05/PIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡27日讯）面对网络安全威胁，国家银行强调，我国银行体系依然稳健，民众存放在银行的款项安全无虞。
 
@@ -456,7 +494,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 08:54｜更新：2026-12-27 08:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T133019.757.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T133019.757.png?w=1200&ssl=1&quality=75"></div>
 
 （新山27日讯）持续近一周的团结政府内阁辞职风波，今日迎来重大转折！国阵兼巫统主席拿督斯里阿末扎希证实，他与国阵全体正副部长将遵循国家元首苏丹依布拉欣陛下的谕令，重返联邦政府，继续履行原有职务。
 
@@ -494,7 +532,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 08:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-81.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=1200&ssl=1&quality=75"></div>
 
 （新山27日讯）融合砂五大族群文化特色的峇迪，在2026年柔佛手工艺节上大放异彩，凭借独特的图案设计及优良品质，吸引国内外访客目光，也让更多人认识砂传统纺织工艺的独特魅力。
 
@@ -524,11 +562,35 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 
 ---
+### Prestasi kabinet baharu Sarawak dinilai semula suku pertama 2027
+
+*2026-12-27 03:58｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
+
+KUCHING, 27 Dis: Prestasi dan keberkesanan Kabinet baharu Kerajaan Sarawak akan dikaji dan dinilai semula pada suku pertama 2027.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, penilaian itu akan memberi penekanan khusus terhadap kemajuan pelaksanaan berdasarkan keutamaan yang telah dipersetujui, selain meneliti sasaran dan pencapaian setiap kementerian.
+
+“Ini akan memastikan setiap Kementerian kekal fokus, bertanggungjawab dan berada di landasan yang betul dalam menyampaikan komitmen kerajaan kepada rakyat,” katanya pada Sidang Media Khas di Kompleks Sri Pertiwi di sini, hari ini.
+
+Abang Johari berkata, sebarang perubahan terhadap barisan Kabinet selepas penilaian itu, sekiranya perlu, mungkin melibatkan rombakan kecil.
+
+Bagaimanapun katanya, tiada keperluan untuk melakukan rombakan sekiranya semua anggota Kabinet menunjukkan prestasi dan pencapaian yang baik.
+
+Dalam pada itu, pemilihan anggota kabinet baharu itu disusun secara strategik dan teliti bagi memastikan keseimbangan perwakilan kaum.
+
+Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawak yang terdiri daripada pelbagai kaum serta memastikan setiap kelompok mendapat perwakilan yang sewajarnya.
+
+“Saya ingin menegaskan bahawa pemilihan anggota Kabinet baharu telah ditetapkan dengan berhati-hati untuk memastikan keseimbangan kaum, untuk memberikan perwakilan yang adil kepada komposisi berbilang kaum Sarawak, serta lokasi wilayah,” ujarnya.-TVS
+
+
+---
 ### 阿邦佐：栽培年轻领袖 接棒2030砂发展议程
 
 *2026-12-27 08:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂必须提早栽培新一代领袖，提升他们的领导及接班能力，确保砂政府的发展政策得以延续，并为2030年以后的发展做好准备。
 
@@ -576,7 +638,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 07:02｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （古晋27日讯）砂政府通过增设新部门及重新整合现有部门职能，进一步明确施政方向、提升政府执行力，加速推动砂在2030年迈向高收入、先进及可持续发展的经济体。
 
