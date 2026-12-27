@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-28T01:37:00+08:00</updated>
+  <updated>2026-12-28T04:31:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -10,6 +10,31 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883028-20261228.htm</id>
+    <title>加勒比共同體稱願與美國及古巴接觸紓緩緊張局勢及避免軍事對抗</title>
+    <updated>2026-12-28T04:31:00+08:00</updated>
+    <content type="html"><![CDATA[
+<p>總部設於圭亞那首都喬治敦的加勒比共同體發聲明說，隨時準備與美國及古巴政府接觸，在雙方同意下作為兩者之間溝通的橋樑，推動建設性的外交進程，紓緩緊張局勢、避免軍事對抗。 聲明說在區內採取軍事行動，可能對整個地區的社會與經濟穩定產生潛在負面影響，加共體方面重申組織的核心原則，即是不干涉他國內政、尊重國家主權、堅持法治，以及尊重人權與民主。 聲明又說，加共體各國政府首腦重申對聯合國憲章要求會員國不得以武力威脅或使用武力；以及美洲國家組織憲章中、領土不可侵犯等原則的承諾，強調將加勒比地區打造為和平地區的重要性。 加共體各國首腦呼籲所有相關方，避免採取任何可能令古巴人民本來已嚴峻的處境雪上加霜、並可能對整個加勒比地區造成深遠負面後果的行動。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883028-20261228.htm"/>
+    <summary>總部設於圭亞那首都喬治敦的加勒比共同體發聲明說，隨時準備與美國及古巴政府接觸，在雙方同意下作為兩者之間溝通的橋樑，推動建設性的外交進程，紓緩緊張局勢、避免軍事對抗。 聲明說在區內採取軍事行動，可能對整個地區的社會與經濟穩定產生潛在負面影響，...</summary>
+    <published>2026-12-28T04:31:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883027-20261228.htm</id>
+    <title>英超曼聯主場兩球淨勝諾定咸森林</title>
+    <updated>2026-12-28T04:14:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883027_1_20261228041621.jpg&q=75"/>
+</p>
+<p align="center"><em>曼聯球員慶祝取勝。（路透社）</em>
+</p>
+<p>英格蘭超級足球聯賽，曼聯取得寶貴勝仗，主場兩球淨勝諾定咸森林。 兩個入球都在下半場出現。迪拿曼斯在47分鐘射入，為主隊先開紀錄。曼聯乘勝狙擊，拉舒福特在4分鐘後接應般奴費蘭迪斯傳送，右腳建功，拉開比分。2:0比分維持至完場。 報道指賽前曼聯為免再出現球迷示威導致比賽受阻的情況，安排全隊球員在開賽前幾個小時提早到奧脫福球場備戰。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883027-20261228.htm"/>
+    <summary>英格蘭超級足球聯賽，曼聯取得寶貴勝仗，主場兩球淨勝諾定咸森林。 兩個入球都在下半場出現。迪拿曼斯在47分鐘射入，為主隊先開紀錄。曼聯乘勝狙擊，拉舒福特在4分鐘後接應般奴費蘭迪斯傳送，右腳建功，拉開比分。2:0比分維持至完場。 報道指賽前曼聯...</summary>
+    <published>2026-12-28T04:14:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883026-20261228.htm</id>
     <title>乒超聯賽山東魏橋與山東魯能分獲男女團冠軍</title>
@@ -1343,28 +1368,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882899-20261226.htm"/>
     <summary>香港冬日美食節在會展舉行，不少市民趁聖誕假期到場選購，有人說預算消費1000元以內，包括購買海味留待農曆新年做節。 有商戶表示，天氣轉冷吸引市民留在室內消費，預期今日的人流會增加。 編輯：汪溟曦</summary>
     <published>2026-12-26T12:58:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm</id>
-    <title>天文台︰早上各區降至10至12度　料下周二起氣溫回升</title>
-    <updated>2026-12-26T04:27:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>受強烈冬季季候風影響，本港天氣寒冷，今早各區氣溫普遍下降至10至12度，高地氣溫顯著較低，大帽山最低曾降至1.1度。 天文台預測，今日天氣寒冷及乾燥，下午大致多雲，晚上漸轉天晴，新界部分地區嚴寒。隨著季候風緩和，預料下周二起氣溫回升，預測星期四最高溫度23度。 此外，受天文大潮及季候風的共同影響，預料本港今晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882898-20261226.htm"/>
-    <summary>受強烈冬季季候風影響，本港天氣寒冷，今早各區氣溫普遍下降至10至12度，高地氣溫顯著較低，大帽山最低曾降至1.1度。 天文台預測，今日天氣寒冷及乾燥，下午大致多雲，晚上漸轉天晴，新界部分地區嚴寒。隨著季候風緩和，預料下周二起氣溫回升，預測星...</summary>
-    <published>2026-12-26T12:27:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882895-20261226.htm</id>
-    <title>受強烈冬季季候風影響　本港風勢頗大早晚寒冷</title>
-    <updated>2026-12-26T07:23:48.141134+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882895_1_20261226113432.jpg&q=75"/>
-</p>
-<p>天文台表示，受到強烈冬季季候風影響，本港風勢頗大，早晚寒冷，明日市區最低氣溫在9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 天文台提醒市民注意保暖，並關顧長者及慢性病患者，又說由於風勢頗大，空曠地方、特別是高地風寒效應明顯，提醒市民、尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。 天文台又說，受到天文大潮及季候風的共同影響，預料本港今晚沿岸水位較正常稍高，部分低窪地區可能出現輕微水浸。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882895-20261226.htm"/>
-    <summary>天文台表示，受到強烈冬季季候風影響，本港風勢頗大，早晚寒冷，明日市區最低氣溫在9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷。 天文台提醒市民注意保暖，並關顧長者及慢性病患者，又說由於風勢頗大，空曠地方、特別是高地風寒效應...</summary>
-    <published>2026-12-26T11:34:00+08:00</published>
   </entry>
 </feed>

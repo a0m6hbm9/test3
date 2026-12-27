@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T20:09:22+00:00</updated>
+  <updated>2026-12-27T20:42:11+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,64 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260</id>
+    <title>Heavy rain and strong winds expected from Tropical Low 04U</title>
+    <updated>2026-12-27T20:42:11+00:00</updated>
+    <author>
+      <name>Holly Richardson</name>
+    </author>
+    <content type="html"><![CDATA[<p>While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260"/>
+    <summary>While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.</summary>
+    <category term="Weather Warnings"/>
+    <category term="Rain"/>
+    <category term="Cyclones"/>
+    <published>2026-12-27T20:42:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866</id>
+    <title>Concert stampede kills 21 people in Cameroon</title>
+    <updated>2026-12-27T20:35:02+00:00</updated>
+    <content type="html"><![CDATA[<p>The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866"/>
+    <summary>The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.</summary>
+    <category term="Music"/>
+    <category term="Hip Hop"/>
+    <published>2026-12-27T20:35:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522</id>
+    <title>This remote public pool servicing a region bigger than Victoria could close</title>
+    <updated>2026-12-27T20:33:41+00:00</updated>
+    <author>
+      <name>Elsie Lange</name>
+    </author>
+    <content type="html"><![CDATA[<p>Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522"/>
+    <summary>Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer.</summary>
+    <category term="Infrastructure"/>
+    <published>2026-12-27T20:33:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978</id>
+    <title>Sydney Hobart supermaxis make their way down Tasmania's east coast</title>
+    <updated>2026-12-27T20:29:48+00:00</updated>
+    <author>
+      <name>Monty Jacka</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978"/>
+    <summary>Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.</summary>
+    <category term="Sailing"/>
+    <published>2026-12-27T20:29:48+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158</id>
-    <title>Australia will not 'curl up' as US, China challenge rules, Wong says</title>
+    <title>Australia will not 'curl up' as US and China challenge rules, Wong says</title>
     <updated>2026-12-27T20:09:22+00:00</updated>
     <content type="html"><![CDATA[<p>Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.
 </p>]]></content>
@@ -320,65 +376,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-27T07:39:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994</id>
-    <title>Government crackdown leads to record number of NDIS fraudsters jailed</title>
-    <updated>2026-12-27T06:38:45+00:00</updated>
-    <author>
-      <name>Digby Werthmuller</name>
-    </author>
-    <content type="html"><![CDATA[<p>Disability advocates are welcoming the government crackdown on NDIS fraudsters, as data reveals more scammers have been jailed in 2026.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994"/>
-    <summary>Disability advocates are welcoming the government crackdown on NDIS fraudsters, as data reveals more scammers have been jailed in 2026.</summary>
-    <category term="Disabilities"/>
-    <category term="Federal Government"/>
-    <published>2026-12-27T06:38:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/glenelg-craft-store-closes-after-four-decades-south-australia/107538992</id>
-    <title>End of an era as beloved Adelaide craft store closes after 45 years</title>
-    <updated>2026-12-27T06:33:02+00:00</updated>
-    <author>
-      <name>Will Hunter and George Yankovich</name>
-    </author>
-    <content type="html"><![CDATA[<p>After more than 40 years of knitting and sewing for generations of South Australians, Barbara Noll has closed the doors of her beloved beachside haberdashery for the final time.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/glenelg-craft-store-closes-after-four-decades-south-australia/107538992"/>
-    <summary>After more than 40 years of knitting and sewing for generations of South Australians, Barbara Noll has closed the doors of her beloved beachside haberdashery for the final time.</summary>
-    <category term="Craft"/>
-    <category term="Fashion Design"/>
-    <category term="Human Interest"/>
-    <category term="Small Businesses"/>
-    <published>2026-12-27T06:33:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074</id>
-    <title>Perth AI freeway cameras fine 2,600 drivers in two weeks</title>
-    <updated>2026-12-27T06:13:45+00:00</updated>
-    <author>
-      <name>Madigan Landry</name>
-    </author>
-    <content type="html"><![CDATA[<p>New AI cameras along Mitchell Freeway have captured more than 2,600 motorists flouting road rules during the first two weeks of December.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"/>
-    <summary>New AI cameras along Mitchell Freeway have captured more than 2,600 motorists flouting road rules during the first two weeks of December.</summary>
-    <category term="AI"/>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-27T06:13:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112</id>
-    <title>Newcombe says de Minaur can crack world's top four</title>
-    <updated>2026-12-27T03:50:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112"/>
-    <summary>Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.</summary>
-    <category term="Tennis"/>
-    <category term="Sport"/>
-    <published>2026-12-27T03:50:03+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,13 @@
+### Serbia: Student List's Radomir Saicic set to win presidential election
+
+*2026-12-27 20:31*
+
+Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
+
+標籤：News
+
+
+---
 ### Are plastic-free coffee pods better for the planet or just marketing?
 
 *2026-12-27 19:25*
@@ -5,16 +15,6 @@
 Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.
 
 標籤：Climate
-
-
----
-### Serbia: Voting wraps up as country awaits new president
-
-*2026-12-27 19:13*
-
-Polls have closed in Serbia's presidential vote, with chemistry professor Radomir Saicic being the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.
-
-標籤：News
 
 
 ---
@@ -42,7 +42,7 @@ Over 20 people lost their lives in a crowd crush at a military stadium in the Ca
 
 *2026-12-27 13:53*
 
-After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives. DW has more.
+After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives.
 
 標籤：News
 

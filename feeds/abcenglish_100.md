@@ -1,4 +1,44 @@
-### Australia will not 'curl up' as US, China challenge rules, Wong says
+### Heavy rain and strong winds expected from Tropical Low 04U
+
+*2026-12-27 20:42｜Holly Richardson*
+
+While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.
+
+標籤：Weather Warnings、Rain、Cyclones
+
+
+---
+### Concert stampede kills 21 people in Cameroon
+
+*2026-12-27 20:35*
+
+The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.
+
+標籤：Music、Hip Hop
+
+
+---
+### This remote public pool servicing a region bigger than Victoria could close
+
+*2026-12-27 20:33｜Elsie Lange*
+
+Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer.
+
+標籤：Infrastructure
+
+
+---
+### Sydney Hobart supermaxis make their way down Tasmania's east coast
+
+*2026-12-27 20:29｜Monty Jacka*
+
+Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.
+
+標籤：Sailing
+
+
+---
+### Australia will not 'curl up' as US and China challenge rules, Wong says
 
 *2026-12-27 20:09*
 
@@ -205,43 +245,3 @@ Australia's Test team is officially in transition, and New Zealand's methodical 
 A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.
 
 標籤：Cricket、Sport
-
-
----
-### Government crackdown leads to record number of NDIS fraudsters jailed
-
-*2026-12-27 06:38｜Digby Werthmuller*
-
-Disability advocates are welcoming the government crackdown on NDIS fraudsters, as data reveals more scammers have been jailed in 2026.
-
-標籤：Disabilities、Federal Government
-
-
----
-### End of an era as beloved Adelaide craft store closes after 45 years
-
-*2026-12-27 06:33｜Will Hunter and George Yankovich*
-
-After more than 40 years of knitting and sewing for generations of South Australians, Barbara Noll has closed the doors of her beloved beachside haberdashery for the final time.
-
-標籤：Craft、Fashion Design、Human Interest、Small Businesses
-
-
----
-### Perth AI freeway cameras fine 2,600 drivers in two weeks
-
-*2026-12-27 06:13｜Madigan Landry*
-
-New AI cameras along Mitchell Freeway have captured more than 2,600 motorists flouting road rules during the first two weeks of December.
-
-標籤：AI、Road Accidents and Incidents、Police
-
-
----
-### Newcombe says de Minaur can crack world's top four
-
-*2026-12-27 03:50*
-
-Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.
-
-標籤：Tennis、Sport
