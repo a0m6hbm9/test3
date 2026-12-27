@@ -52,7 +52,7 @@ In Saudi Arabia, two women were killed by falling shrapnel from an intercepted H
 
 *2026-12-26 17:10*
 
-The Ukrainian president warned that "massive" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.
+The Ukrainian president warned that "massive" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.
 
 標籤：News
 
@@ -122,7 +122,7 @@ Medical experts are concerned about a lack of surveillance and access to care in
 
 *2026-12-26 10:47*
 
-Several ski resorts in Germany have issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic output. DW has the latest.
+Several ski resorts in Germany have issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic output.
 
 標籤：News
 

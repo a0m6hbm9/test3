@@ -1,3 +1,13 @@
+### Israel strikes Lebanon while protesters clash with police in Tel Aviv
+
+*2026-12-27 00:38*
+
+The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.
+
+標籤：Unrest, Conflict and War、World Politics
+
+
+---
 ### US military repositions key aircraft near Cuba
 
 *2026-12-27 00:07*
@@ -235,13 +245,3 @@ There is no evidence of an increase in overall shark numbers, but their behaviou
 With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.
 
 標籤：Recycling and Waste Management、Sustainability、Manufacturing
-
-
----
-### Partnered, retired, and still judged for travelling solo
-
-*2026-12-26 18:52｜Angelica Silva and Libby Hogan*
-
-Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.
-
-標籤：Human Interest、Women、Travel and Tourism

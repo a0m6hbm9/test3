@@ -1,6 +1,6 @@
-### 守护广宁卡龙河畔文化地标的精神之魂
+### 守护广宁卡龙河畔文化地标的精神之魂【视频】
 
-*2026-12-26 23:56｜更新：2026-12-27 03:56｜Nhan Dan Online*
+*2026-12-26 23:56｜更新：2026-12-27 07:21｜Nhan Dan Online*
 
 在祖国边陲，海浪日夜轻拍着洁白的沙滩，沿海居民的生活与这片土地的历史沧桑紧密相连。每逢春天来临，人们总会不约而同地走向一处已有数百年历史的神圣之地。那就是广宁市芒街二坊的万宁古亭，一座承载着祖国边陲世代居民记忆、信仰与文化特色的古老建筑。
 
@@ -225,10 +225,6 @@
 ### 越南政府总理黎明兴出席外交部门2026年工作总结和2027年重点任务部署会议【组图】
 
 *2026-12-26 22:11｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrIBDXmU6vDb6nJDeje6Vo8AXsvD5JV32uXAPcka0c0KA%2Fdsc-2446.jpg.webp&q=75"></div>
-
-2026年12月26日星期六 22:11
 
 12月26日下午，越南政府总理黎明兴在河内出席外交部门2026年工作总结和2027年重点任务部署会议。
 
@@ -1065,6 +1061,42 @@ MAXHUB越南数字化转型总监黎碧玉指出，教育数字化转型需要�
 2027年APEC标志深刻体现了APEC合作精神，彰显这一机制推动亚太地区团结、自强、经济互联互通与共同繁荣的作用，同时也全面展现了越南丰富的文化特色、创新精神和蓬勃向上的国家形象。
 
 標籤：APEC、亚太经合组织、亚太经合组织标志、'APEC、亚太经合组织标志'
+
+
+---
+### 12月25日越南证券市场数据一览 【图表新闻】
+
+*2026-12-25 20:30*
+
+类别
+
+* 视频
+
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1573.14点和245.72点。HNX-Index维持在245.72点（连续第二个交易日暂停交易，以便自12月28日起将299只上市股票转至胡志明市证券交易所（HOSE））。
+
+2026年12月25日星期五 20:30
+
+; "Facebook"); "Twitter"); "Gửi mail"); "Print")
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FeQX6JvHinuy9QBCabqpy5kahclWpxyoLTo3ycuc6jbq7P1BU9R5Q2ub0mbz-scZt8KKOsJEpSGFPL0hrzqmb-w%2Fchung-khoan-20-7.png.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdBycA6J4VEl4vKU_23-lzU6Iv9TjSRloUnOg_jhFW0hdAR%2F2010.png.avif&q=75"></div>
+
+最多点击
+
+滚动新闻
+
+2026年12月10日星期四 19:22 2026年12月10日越南证券市场数据一览 【图表新闻】
+
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1672.03点和227.64点。
+
+2026年12月09日星期三 15:37 12月9日越南证券市场数据一览 【图表新闻】
+
+2026年12月09日星期三 09:02 越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月08日星期二 23:17 12月8日越南证券市场数据一览 【图表新闻】
+
+2026年12月08日星期二 13:52 ESG标准化——提升上市企业竞争力
 
 
 ---

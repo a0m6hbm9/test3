@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T00:03:03+00:00</updated>
+  <updated>2026-12-27T00:38:41+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,12 +33,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
     <title>Hezbollah's top military commander targeted in air strike, Israel says</title>
-    <updated>2026-12-26T21:38:10+00:00</updated>
+    <updated>2026-12-27T00:38:41+00:00</updated>
     <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
     <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
-    <published>2026-12-26T21:38:10+00:00</published>
+    <published>2026-12-27T00:38:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
@@ -141,14 +141,14 @@
     <published>2026-12-26T19:03:59+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo</id>
-    <title>Heavy rain and strong winds sweep in on Boxing Day</title>
-    <updated>2026-12-26T20:38:06+00:00</updated>
-    <content type="html"><![CDATA[<p>After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.
+    <id>https://www.bbc.co.uk/news/articles/c6x22ywwq58eo</id>
+    <title>The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'</title>
+    <updated>2026-12-27T00:30:37+00:00</updated>
+    <content type="html"><![CDATA[<p>A first look at what is dominating Sunday's front page headlines.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cq1kkelz982mo"/>
-    <summary>After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.</summary>
-    <published>2026-12-26T20:38:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6x22ywwq58eo"/>
+    <summary>A first look at what is dominating Sunday's front page headlines.</summary>
+    <published>2026-12-27T00:30:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o</id>
@@ -269,6 +269,16 @@
     <link href="https://www.bbc.co.uk/sport/articles/cv366e94dpn1o"/>
     <summary>Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.</summary>
     <published>2026-12-26T23:41:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo</id>
+    <title>Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings</title>
+    <updated>2026-12-26T22:00:02+00:00</updated>
+    <content type="html"><![CDATA[<p>How Newcastle and Man City players rated following their Premier League match.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo"/>
+    <summary>How Newcastle and Man City players rated following their Premier League match.</summary>
+    <published>2026-12-26T22:00:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo</id>

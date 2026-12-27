@@ -16,7 +16,7 @@ Finland's defence minister said it took the "suspected territorial violation" se
 ---
 ### Hezbollah's top military commander targeted in air strike, Israel says
 
-*2026-12-26 21:38*
+*2026-12-27 00:38*
 
 It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 
@@ -102,11 +102,11 @@ The official claims Turkey told Khalil al-Hayya they had tracked secret messages
 
 
 ---
-### Heavy rain and strong winds sweep in on Boxing Day
+### The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'
 
-*2026-12-26 20:38*
+*2026-12-27 00:30*
 
-After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.
+A first look at what is dominating Sunday's front page headlines.
 
 
 ---
@@ -203,6 +203,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-26 23:41*
 
 Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.
+
+
+---
+### Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings
+
+*2026-12-26 22:00*
+
+How Newcastle and Man City players rated following their Premier League match.
 
 
 ---

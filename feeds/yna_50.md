@@ -510,8 +510,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
-
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -530,6 +528,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 韩总统府：韩美元首会谈推动双边关系获进展
@@ -543,8 +543,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=70"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 
 ---
@@ -579,6 +577,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -673,6 +673,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -772,8 +774,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▼3.30
@@ -789,6 +789,8 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -814,6 +816,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲69.88
@@ -822,6 +826,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -829,6 +835,8 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---

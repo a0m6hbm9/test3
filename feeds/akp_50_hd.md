@@ -38,10 +38,6 @@
 
 中国通过参与人才培训、经验交流，以及推动研究成果与当地学校和社区建立联系，正在帮助柬埔寨加强考古专业人才队伍建设，并鼓励年轻一代关注和参与国家文化遗产保护工作。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -80,8 +76,6 @@
 
 该步行街沿西索瓦码头延伸，从柬埔寨邮政总局一直延伸至王宫。平时每逢星期六和星期日开放，时间为下午6时至晚上11时。
 
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -105,8 +99,6 @@
 他还呼吁司法部门加快案件审理进度，并妥善做好被查封资产的临时管理工作，以配合法院审理程序，同时维护相关资产的经济价值。
 
 此外，高乐副首相指示各级法院和检察官采取更加积极主动的工作方式，确保打击利用科技手段实施诈骗活动的专项行动取得实效。
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -132,10 +124,6 @@
 
 央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -157,8 +145,6 @@
 刘海星表示，该中心将在党的建设、国家治理以及国内外事务等领域发挥重要作用，持续形成重要研究成果，为巩固柬中铁杆友谊、推动构建柬中命运共同体作出贡献。他指出，双方将以研究中心为平台，加强两国智库之间的思想交流与经验互鉴，为两国政党和国家领导层提供决策参考，进一步推动中柬关系与合作发展。
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -184,8 +170,6 @@
 
 关于柬埔寨与泰国边境局势，洪玛奈亲王重申，柬埔寨致力于通过和平方式解决相关问题，并以国际法为基础，遵循两国现有协议。
 
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -205,8 +189,6 @@
 双方还就地区和国际形势发展进行了讨论，并分享了对当前国际局势变化的看法。 发言人指出，中国高级领导人此次访问柬埔寨，充分体现了中国对中柬关系的高度重视，也表明中国将柬埔寨视为值得信赖、可靠的朋友。
 
 此次访问预计将为两国立法机构和政治协商机构之间的合作注入新的动力，进一步深化两国全面战略合作伙伴关系和议会交往，同时有助于推动柬埔寨议会外交，并为促进地区及世界的和平、稳定与可持续发展作出贡献。
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -228,10 +210,6 @@
 
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -248,13 +226,11 @@
 
 汪文斌大使祝贺柬埔寨排雷事业取得显著成效。他强调，排雷合作是柬中务实合作的重要优先领域。中方将继续支持柬埔寨排雷事业，助力拯救生命、改善人民生活条件。双方并计划于2026年开展联合实地考察，推进相关项目落实。
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/3.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

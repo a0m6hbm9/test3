@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T00:07:02+00:00</updated>
+  <updated>2026-12-27T00:38:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874</id>
+    <title>Israel strikes Lebanon while protesters clash with police in Tel Aviv</title>
+    <updated>2026-12-27T00:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"/>
+    <summary>The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <category term="World Politics"/>
+    <published>2026-12-27T00:38:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838</id>
     <title>US military repositions key aircraft near Cuba</title>
@@ -357,21 +369,5 @@
     <category term="Sustainability"/>
     <category term="Manufacturing"/>
     <published>2026-12-26T18:57:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/solo-travel-while-in-relationship-challenges/107424308</id>
-    <title>Partnered, retired, and still judged for travelling solo</title>
-    <updated>2026-12-26T18:52:40+00:00</updated>
-    <author>
-      <name>Angelica Silva and Libby Hogan</name>
-    </author>
-    <content type="html"><![CDATA[<p>Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/solo-travel-while-in-relationship-challenges/107424308"/>
-    <summary>Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.</summary>
-    <category term="Human Interest"/>
-    <category term="Women"/>
-    <category term="Travel and Tourism"/>
-    <published>2026-12-26T18:52:40+00:00</published>
   </entry>
 </feed>

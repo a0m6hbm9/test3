@@ -436,6 +436,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### 韩国海军近日实施今年第二次独岛防御演习
@@ -510,8 +512,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
-
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -530,6 +530,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 韩总统府：韩美元首会谈推动双边关系获进展
@@ -543,8 +545,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 
 ---
@@ -580,6 +580,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
@@ -597,6 +599,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -636,6 +640,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### 韩总统府对最高院长遭弹劾引发舆情表示严重关切
@@ -674,6 +680,8 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -693,6 +701,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -715,6 +725,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -741,6 +753,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -772,8 +786,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
-
 
 ---
 ### 股市收盘:KOSDAQ▼3.30
@@ -782,6 +794,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -789,6 +803,8 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -814,6 +830,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市开盘:KOSPI▲69.88
@@ -822,6 +840,8 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -829,6 +849,8 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -847,6 +869,8 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -872,6 +896,8 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -879,6 +905,8 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -896,6 +924,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -903,6 +933,8 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122503780088100_P2.jpg&q=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -940,6 +972,8 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▼116.93
@@ -947,6 +981,8 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 *2026-12-22 15:31｜中文新闻组*
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -969,6 +1005,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 12月24日，大法院就尹锡悦涉嫌接受民调服务案进行终审宣判。 韩联社/大法院官方优兔截图（图片严禁转载复制）
 
 在此之前，金建希同样因涉嫌违法接受民调服务被另案起诉。大法院全员合议庭于上月19日就此案作出终审判决，判处相关指控不成立。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -995,8 +1033,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 按来源地看，中国大陆游客以657万人次居首，其后依次是日本游客（389万人次）、台湾游客（224万人次）、美国游客（155万人次）。中国大陆及港澳台地区游客合计952万人次，同比增加28.6%，占整体游客的45%。同期，来自美洲（208万人次）和欧洲（150万人次）的游客同比分增14.1%和20.9%。
 
 另外，今年前11个月，外国人在韩旅游相关刷卡消费额为19.9056万亿韩元（约合人民币999亿元），同比大增44.7%，创下历史新高。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F22%2FPYH2026112204630001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
 
 
 ---
@@ -1026,6 +1062,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2026年12月18日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 2026年12月24日韩国主要报纸头条新闻
 
 
@@ -1053,6 +1091,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122321480001300_P4.jpg&q=75"></div>
 
 12月23日晚，在首尔西大门区的延世路，“捍卫民主宪政秩序全国大学总学生会联合行动”举行游行前的预备集会活动。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -1216,6 +1256,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### 详讯：韩32高校联合发声 5000余人游行反对弹劾最高院院长
@@ -1239,6 +1281,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P4.jpg&q=75"></div>
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
 
 
 ---
@@ -1376,8 +1420,6 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
-
 
 ---
 ### 韩国K-POP专辑年销量时隔3年再破亿张
@@ -1426,6 +1468,8 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
+
 
 ---
 ### Stray Kids发布新数字专辑
@@ -1453,3 +1497,5 @@ Stray Kids正在全球31个地区举行世界巡演“RUN IT”，共53场。他
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100450004200_P4.jpg&q=75"></div>
 
 据朝中社12月21日报道，劳动党第九届中央委员会第三次全会20日进入第三天议程，各部门小组协议会对包含明年度目标的决议草案进行了研究。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122702500088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>

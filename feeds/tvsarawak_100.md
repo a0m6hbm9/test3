@@ -138,33 +138,11 @@
 
 
 ---
-### Kakitangan TH selamatkan RM2.59 juta simpanan pendeposit daripada penipuan
-
-*2026-12-25 23:52｜Lukman Mohd Amin*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KL-TH-SIMPANAN.jpg&q=75"></div>
-
-KUALA LUMPUR, 26 Dis: Tindakan pantas dan proaktif 18 kakitangan Lembaga Tabung Haji (TH) daripada lapan cawangan di seluruh negara berjaya menyelamatkan wang simpanan pendeposit berjumlah RM2.59 juta daripada menjadi sasaran penipuan.
-
-Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama), Dr Zulkifli Hasan berkata, kejayaan itu mendapat pengiktirafan Polis Diraja Malaysia (PDRM) menerusi pemberian sijil penghargaan kepada kakitangan terbabit.
-
-“18 kakitangan TH ini diberikan sijil penghargaan daripada Pengarah Jabatan Siasatan Jenayah Komersial (JSJK) PDRM sebagai pengiktirafan terhadap usaha dan kepekaan mereka melindungi wang simpanan pendeposit.
-
-“Setinggi tahniah dan syabas kepada semua kakitangan TH yang terlibat,” katanya menerusi hantaran di media sosial hari ini.
-
-Menurut laporan, antara kes penipuan yang berjaya digagalkan ialan melibatkan seorang wanita warga emas di Kuala Terengganu yang hampir kehilangan keseluruhan wang simpanannya berjumlah RM1.19 juta selepas diperdaya individu yang menyamar sebagai pegawai polis.
-
-Dalam satu lagi kes di Sungai Petani, kakitangan TH berjaya menyelamatkan wang simpanan seorang wanita warga emas berjumlah RM300,000 selepas mengesan transaksi mencurigakan serta mengambil inisiatif menghubungi ahli keluarga mangsa.
-
-Turut berjaya digagalkan ialah cubaan penipuan melibatkan wang simpanan pendeposit berjumlah RM790,000 di Bukit Mertajam serta masing-masing RM90,000 di Alor Setar dan Sandakan. – TVS
-
-
----
 ### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
 
 *2026-12-26 07:33｜Bernama*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2FPIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/11/PIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg?w=800&ssl=1&quality=75"></div>
 
 KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
 
@@ -206,7 +184,7 @@ Operasi dikawal pada jam 9.13 malam sebelum ditamatkan sepenuhnya pada jam 9.15 
 
 *2026-12-26 04:17｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261226-KCH-IPD-ERAMIN.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261226-KCH-IPD-ERAMIN.jpg?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 26 Dis: Seorang lelaki berusia 33 tahun ditahan polis selepas disyaki memiliki dadah jenis Erimin 5 seberat 31.40 gram dalam operasi di Jalan Song di sini, kelmarin.
 
@@ -221,6 +199,36 @@ Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, hasil pemeriksaan te
 Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember ini mengikut Seksyen 117 Kanun Prosedur Jenayah bagi membantu siasatan.
 
 “Kejayaan tangkapan itu hasil risikan berterusan serta kerjasama orang awam dalam usaha membanteras kegiatan pengedaran dan penyalahgunaan dadah,” tegasnya. – TVS
+
+
+---
+### 国家元首谕令巫统部长留任 安华：维护政治经济稳定
+
+*2026-12-26 03:22｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
+
+（浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
+
+他表示，该谕令体现了陛下的英明，充分考虑到政治稳定、经济管理以及人民福祉的重要性。
+
+他指出，国家元首所作出的明确谕令应获得正面回应，并强调，政治稳定是确保国家持续发展，以及维护经济稳定的重要基础。
+
+“对于国家元首苏丹依布拉欣陛下所作出的明确谕令，我们应当给予正面回应。陛下展现了英明的领导，充分考量国家对政治稳定、良好经济管理，以及社会福利与福祉的需求。”
+
+他说，有时候，政治领袖在权力争夺过程中，往往忽略了人民所面对的问题，而与许多政局动荡、经济局势不明朗的国家相比，马来西亚能够保持稳定，是非常重要的。
+
+另一方面，针对早前提交辞职信的部长及副部长去留问题，安华表示，相关决定将暂缓处理，以给予有关人士时间，在近期内最终确定各自的立场。
+
+安华指出，他尊重所有内阁成员的立场，包括来自巫统的部长，并强调，对于他们在政府任职期间的工作表现及合作关系，他并无任何不满。
+
+“陛下审阅后指出，除了目前合法受委的副首相职位，即由来自砂拉越、代表砂盟（GPS）的拿督斯里法迪拉担任之外，其余相关职位则悬空。”
+
+“我当然会遵从陛下的谕令。我希望政府能够保持稳固与团结，也希望所有人能够如常继续参与政府运作。”
+
+对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
+
+此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
 
 
 ---
@@ -340,41 +348,11 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 
 ---
-### 国家元首谕令巫统部长留任 安华：维护政治经济稳定
-
-*2026-12-26 03:22｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
-
-（浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
-
-他表示，该谕令体现了陛下的英明，充分考虑到政治稳定、经济管理以及人民福祉的重要性。
-
-他指出，国家元首所作出的明确谕令应获得正面回应，并强调，政治稳定是确保国家持续发展，以及维护经济稳定的重要基础。
-
-“对于国家元首苏丹依布拉欣陛下所作出的明确谕令，我们应当给予正面回应。陛下展现了英明的领导，充分考量国家对政治稳定、良好经济管理，以及社会福利与福祉的需求。”
-
-他说，有时候，政治领袖在权力争夺过程中，往往忽略了人民所面对的问题，而与许多政局动荡、经济局势不明朗的国家相比，马来西亚能够保持稳定，是非常重要的。
-
-另一方面，针对早前提交辞职信的部长及副部长去留问题，安华表示，相关决定将暂缓处理，以给予有关人士时间，在近期内最终确定各自的立场。
-
-安华指出，他尊重所有内阁成员的立场，包括来自巫统的部长，并强调，对于他们在政府任职期间的工作表现及合作关系，他并无任何不满。
-
-“陛下审阅后指出，除了目前合法受委的副首相职位，即由来自砂拉越、代表砂盟（GPS）的拿督斯里法迪拉担任之外，其余相关职位则悬空。”
-
-“我当然会遵从陛下的谕令。我希望政府能够保持稳固与团结，也希望所有人能够如常继续参与政府运作。”
-
-对于包括巫统部长在内的所有部长，他强调，他完全没有任何意见，并指所有部长的工作表现、工作能力以及彼此之间的友好合作关系，他都给予尊重，对此他没有任何问题。
-
-此外，安华透露，包括巫统及国阵在内的数名国会议员，也已表明将继续支持现有政府。其中包括天然资源及环境永续部长拿督斯里亚瑟古律。
-
-
----
 ### 安华：仍获128名国会议员支持 无需解散国会
 
 *2026-12-25 09:06｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
 
@@ -400,7 +378,7 @@ Beliau berkata, suspek direman selama lima hari bermula 26 hingga 30 Disember in
 
 *2026-12-25 08:14｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
 
@@ -428,7 +406,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2Fpixx-20230710-scam-envato-1-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=800&ssl=1&quality=75"></div>
 
 （美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
 
@@ -450,7 +428,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:46｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-ENVATO-BENDERA-SABAH-MALAYSIA.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡25日讯）针对菲律宾再度提出沙巴主权声索，马来西亚政府重申，沙巴是马来西亚不可分割的一部分，并拒绝菲律宾对沙巴任何部分地区提出毫无根据的主张。
 
@@ -474,7 +452,7 @@ PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞�
 
 *2026-12-25 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T175358.059.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T175358.059.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡25日讯）首相拿督斯里安华呼吁民众在欢庆圣诞节之际，继续加强团结精神，彼此尊重，并珍惜多元文化，因为多元文化正是马来西亚的力量所在。
 

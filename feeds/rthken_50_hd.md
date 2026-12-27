@@ -252,7 +252,7 @@ England batsman Asa Tribe will miss the rest of the Test series against South Af
 
 *2026-12-26 08:09*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882880_1_20261226080907.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882880_1_20261226080907.jpg?w=1200&ssl=1&quality=75"></div>
 
 Picture from the scene taken near the interception place where the Finnish Air Force intercepted a suspected "unmanned aircraft" in the Havukkamaki area. Photo: Reuters
 
@@ -264,7 +264,7 @@ Hours after declaring that an object shot down by fighter jets this week was pro
 
 *2026-12-25 22:03｜Aaron Tam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882863_1_20261225220331.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882863_1_20261225220331.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Ministry of Finance says that fiscal work in 2027 will place greater emphasis on investing in people. File photo: AFP
 
@@ -276,7 +276,7 @@ The nation will implement a more proactive and effective fiscal policy in 2027 a
 
 *2026-12-25 20:48*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882860_1_20261225204859.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882860_1_20261225204859.jpg?w=1200&ssl=1&quality=75"></div>
 
 Pope Leo delivers the traditional Christmas Day speech from St Peter's Basilica. Photo: Reuters
 
