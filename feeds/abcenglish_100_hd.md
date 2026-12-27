@@ -1,3 +1,43 @@
+### Can you get 10/10 in our last history quiz for 2026?
+
+*2026-12-27 18:30*
+
+We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
+
+標籤：History
+
+
+---
+### From Behemoth! to Primetime, our favourite soundtracks of 2026
+
+*2026-12-27 18:30｜Dan Golding, Meena Shamaly, Janine Marshman, Velvet Winter, and Al Newstead*
+
+Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.
+
+標籤：Soundtracks、Movies、Composers、Classical Music
+
+
+---
+### Get your finances back on track in 5 days, starting with Christmas debt
+
+*2026-12-27 18:30｜Jessica Irvine*
+
+Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 financial reset series. Today, we begin by creating a plan to clear your problematic debts.
+
+標籤：Personal Debt、Financial Planning
+
+
+---
+### Seals die from sedation injury and netting at salmon farms
+
+*2026-12-27 18:18｜Adam Holmes*
+
+Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.
+
+標籤：Fishing and Aquaculture Industry
+
+
+---
 ### Lebanon condemns Israel's 'dangerous escalation' of attacks
 
 *2026-12-27 13:01*
@@ -205,43 +245,3 @@ A physical magazine launched in 2026 and a reader-backed website are just two ex
 Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.
 
 標籤：Soccer、Sport、English Premier League
-
-
----
-### Officer dies after suffering medical episode during chase
-
-*2026-12-26 23:04*
-
-A police officer died at the scene after pursuing a 20-year-old man at Beaudesert, south of Brisbane on Boxing Day.
-
-標籤：Police
-
-
----
-### My fiancé's plane vanished when I was pregnant. I never stopped loving him
-
-*2026-12-26 23:00*
-
-Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her life.
-
-標籤：Relationships
-
-
----
-### Boxing Day break-ins leave two Canberra schools extensively damaged
-
-*2026-12-26 22:45｜Penny Travers*
-
-ACT police say two schools in Canberra's south have been broken into and extensively damaged by vandals.
-
-標籤：Vandalism
-
-
----
-### Late Carey brilliance keeps Australia in the game at stumps on day two
-
-*2026-12-26 22:42｜Chris De Silva and Henry Hanson*
-
-Alex Carey snaffles another sharp chance while up to the stumps as Australia just about stays in the fight against New Zealand at the MCG.
-
-標籤：Cricket、Sport

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T13:01:09+00:00</updated>
+  <updated>2026-12-27T18:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,63 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632</id>
+    <title>Can you get 10/10 in our last history quiz for 2026?</title>
+    <updated>2026-12-27T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632"/>
+    <summary>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.</summary>
+    <category term="History"/>
+    <published>2026-12-27T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/behemoth-hamnet-to-disclosure-day-the-best-soundtracks-of-2026/107529588</id>
+    <title>From Behemoth! to Primetime, our favourite soundtracks of 2026</title>
+    <updated>2026-12-27T18:30:00+00:00</updated>
+    <author>
+      <name>Dan Golding, Meena Shamaly, Janine Marshman, Velvet Winter, and Al Newstead</name>
+    </author>
+    <content type="html"><![CDATA[<p>Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/behemoth-hamnet-to-disclosure-day-the-best-soundtracks-of-2026/107529588"/>
+    <summary>Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.</summary>
+    <category term="Soundtracks"/>
+    <category term="Movies"/>
+    <category term="Composers"/>
+    <category term="Classical Music"/>
+    <published>2026-12-27T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/how-to-tackle-your-post-christmas-debt-hangover/107531006</id>
+    <title>Get your finances back on track in 5 days, starting with Christmas debt</title>
+    <updated>2026-12-27T18:30:00+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 financial reset series. Today, we begin by creating a plan to clear your problematic debts.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/how-to-tackle-your-post-christmas-debt-hangover/107531006"/>
+    <summary>Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 financial reset series. Today, we begin by creating a plan to clear your problematic debts.</summary>
+    <category term="Personal Debt"/>
+    <category term="Financial Planning"/>
+    <published>2026-12-27T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390</id>
+    <title>Seals die from sedation injury and netting at salmon farms</title>
+    <updated>2026-12-27T18:18:47+00:00</updated>
+    <author>
+      <name>Adam Holmes</name>
+    </author>
+    <content type="html"><![CDATA[<p>Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390"/>
+    <summary>Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.</summary>
+    <category term="Fishing and Aquaculture Industry"/>
+    <published>2026-12-27T18:18:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456</id>
     <title>Lebanon condemns Israel's 'dangerous escalation' of attacks</title>
@@ -309,56 +366,5 @@
     <category term="Sport"/>
     <category term="English Premier League"/>
     <published>2026-12-26T23:19:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814</id>
-    <title>Officer dies after suffering medical episode during chase</title>
-    <updated>2026-12-26T23:04:37+00:00</updated>
-    <content type="html"><![CDATA[<p>A police officer died at the scene after pursuing a 20-year-old man at Beaudesert, south of Brisbane on Boxing Day.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814"/>
-    <summary>A police officer died at the scene after pursuing a 20-year-old man at Beaudesert, south of Brisbane on Boxing Day.</summary>
-    <category term="Police"/>
-    <published>2026-12-26T23:04:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/love-story-yvonne-was-pregnant-when-she-lost-her-fiance-philip/107526488</id>
-    <title>My fiancé's plane vanished when I was pregnant. I never stopped loving him</title>
-    <updated>2026-12-26T23:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her life.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/love-story-yvonne-was-pregnant-when-she-lost-her-fiance-philip/107526488"/>
-    <summary>Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her life.</summary>
-    <category term="Relationships"/>
-    <published>2026-12-26T23:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742</id>
-    <title>Boxing Day break-ins leave two Canberra schools extensively damaged</title>
-    <updated>2026-12-26T22:45:29+00:00</updated>
-    <author>
-      <name>Penny Travers</name>
-    </author>
-    <content type="html"><![CDATA[<p>ACT police say two schools in Canberra's south have been broken into and extensively damaged by vandals.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742"/>
-    <summary>ACT police say two schools in Canberra's south have been broken into and extensively damaged by vandals.</summary>
-    <category term="Vandalism"/>
-    <published>2026-12-26T22:45:29+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702</id>
-    <title>Late Carey brilliance keeps Australia in the game at stumps on day two</title>
-    <updated>2026-12-26T22:42:23+00:00</updated>
-    <author>
-      <name>Chris De Silva and Henry Hanson</name>
-    </author>
-    <content type="html"><![CDATA[<p>Alex Carey snaffles another sharp chance while up to the stumps as Australia just about stays in the fight against New Zealand at the MCG.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"/>
-    <summary>Alex Carey snaffles another sharp chance while up to the stumps as Australia just about stays in the fight against New Zealand at the MCG.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-26T22:42:23+00:00</published>
   </entry>
 </feed>

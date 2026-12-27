@@ -1014,6 +1014,8 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區占2023年電動車總銷量的一半。相比之下，北部地區的銷量卻低於3%。 數據顯示 ，購買電動車較多的州大多是經濟較富裕的州，這凸顯了需要制定全國性政策，以確保所有人能平等獲得電動車。由於電動車的生產成本比燃油車高出10%至30%，這可能導致電動車僅對巴西的上層社會經濟階層可及。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fglobalvoicesonline.org%2Fwp-content%2Fuploads%2F2012%2F07%2Fburmese-citizen.jpg&q=75"></div>
+
 
 ---
 ### 非洲米翁波林地遭破壞，中國是否需要負責？

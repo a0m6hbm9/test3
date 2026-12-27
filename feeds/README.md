@@ -26,7 +26,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 官方網站 Official site：https://thecollectivehk.com/
 - 授權條款 License：CC BY（見官方版權聲明）
 - 轉載條件 Reuse terms：須標明出處《集誌社》；相片及影片版權可能屬第三方，本轉載 只轉載文字。
-- 最新文章時間 Latest article：2026-12-27 14:03 UTC
+- 最新文章時間 Latest article：2026-12-27 14:26 UTC
 - 訂閱 Subscribe：[XML 50篇](thecollectivehk_50.xml)｜[MD 50篇](thecollectivehk_50.md)｜[XML 50篇高清 HD](thecollectivehk_50_hd.xml)｜[MD 50篇高清 HD](thecollectivehk_50_hd.md)｜[XML 100篇](thecollectivehk_100.xml)｜[MD 100篇](thecollectivehk_100.md)｜[XML 100篇高清 HD](thecollectivehk_100_hd.xml)｜[MD 100篇高清 HD](thecollectivehk_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.factchecklab.org.ico" width="20" height="20"> Factcheck Lab 事實查核實驗室
@@ -107,7 +107,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：Public domain（僅限 VOA 原創內容）及公眾
 - 轉載條件 Reuse terms：VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 16:02 UTC
+- 最新文章時間 Latest article：2026-12-27 18:01 UTC
 - 訂閱 Subscribe：[XML 50篇](voachinese_50.xml)｜[MD 50篇](voachinese_50.md)｜[XML 50篇高清 HD](voachinese_50_hd.xml)｜[MD 50篇高清 HD](voachinese_50_hd.md)｜[XML 100篇](voachinese_100.xml)｜[MD 100篇](voachinese_100.md)｜[XML 100篇高清 HD](voachinese_100_hd.xml)｜[MD 100篇高清 HD](voachinese_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voacantonese.com.ico" width="20" height="20"> 美国之音粤语网 VOA Cantonese
@@ -304,7 +304,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬英國廣播公司（BBC）及公眾
 - 轉載條件 Reuse terms：BBC 內容受版權保護，須註明出處 BBC News 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：BBC 由英國納稅人電視牌照費（licence fee）公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 18:01 UTC
+- 最新文章時間 Latest article：2026-12-27 18:18 UTC
 - 訂閱 Subscribe：[XML 50篇](bbcenglish_50.xml)｜[MD 50篇](bbcenglish_50.md)｜[XML 50篇高清 HD](bbcenglish_50_hd.xml)｜[MD 50篇高清 HD](bbcenglish_50_hd.md)｜[XML 100篇](bbcenglish_100.xml)｜[MD 100篇](bbcenglish_100.md)｜[XML 100篇高清 HD](bbcenglish_100_hd.xml)｜[MD 100篇高清 HD](bbcenglish_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico" width="20" height="20"> ABC News English（澳洲廣播公司英文）
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 13:01 UTC
+- 最新文章時間 Latest article：2026-12-27 18:30 UTC
 - 訂閱 Subscribe：[XML 50篇](abcenglish_50.xml)｜[MD 50篇](abcenglish_50.md)｜[XML 50篇高清 HD](abcenglish_50_hd.xml)｜[MD 50篇高清 HD](abcenglish_50_hd.md)｜[XML 100篇](abcenglish_100.xml)｜[MD 100篇](abcenglish_100.md)｜[XML 100篇高清 HD](abcenglish_100_hd.xml)｜[MD 100篇高清 HD](abcenglish_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -475,7 +475,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬白俄羅斯國家通訊社（BelTA）所有
 - 轉載條件 Reuse terms：BelTA 為白俄羅斯國家通訊社（國有）；須註明出處 白通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：白通社（BelTA）為白俄羅斯國家通訊社（國有公帑營運）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 17:30 UTC
+- 最新文章時間 Latest article：2026-12-27 21:29 UTC
 - 訂閱 Subscribe：[XML 50篇](belta_50.xml)｜[MD 50篇](belta_50.md)｜[XML 50篇高清 HD](belta_50_hd.xml)｜[MD 50篇高清 HD](belta_50_hd.md)｜[XML 100篇](belta_100.xml)｜[MD 100篇](belta_100.md)｜[XML 100篇高清 HD](belta_100_hd.xml)｜[MD 100篇高清 HD](belta_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.trtzhongwen.com.ico" width="20" height="20"> TRT 中文（土耳其國家公共廣播電視公司）
@@ -529,7 +529,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬瑞士廣播電視集團（SRG SSR）所有
 - 轉載條件 Reuse terms：swissinfo.ch 屬 SRG SSR（收視費及聯邦政府撥款）；須註明出處 swissinfo.ch 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：瑞士資訊（swissinfo.ch）由瑞士公帑（收視費＋聯邦撥款）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 14:35 UTC
+- 最新文章時間 Latest article：2026-12-27 17:35 UTC
 - 訂閱 Subscribe：[XML 50篇](swissinfo_50.xml)｜[MD 50篇](swissinfo_50.md)｜[XML 50篇高清 HD](swissinfo_50_hd.xml)｜[MD 50篇高清 HD](swissinfo_50_hd.md)｜[XML 100篇](swissinfo_100.xml)｜[MD 100篇](swissinfo_100.md)｜[XML 100篇高清 HD](swissinfo_100_hd.xml)｜[MD 100篇高清 HD](swissinfo_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.deutschland.de.ico" width="20" height="20"> deutschland.de 中文版（德國聯邦外交部資助）
@@ -664,7 +664,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬哈薩克哈通社（Kazinform）及公眾
 - 轉載條件 Reuse terms：哈通社為哈薩克總統事務部直屬國家通訊社（QazContent 旗下）；須註明出處 哈通社並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：哈通社由哈薩克斯坦政府公帑營運；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 10:28 UTC
+- 最新文章時間 Latest article：2026-12-27 18:03 UTC
 - 訂閱 Subscribe：[XML 50篇](kazinform_50.xml)｜[MD 50篇](kazinform_50.md)｜[XML 50篇高清 HD](kazinform_50_hd.xml)｜[MD 50篇高清 HD](kazinform_50_hd.md)｜[XML 100篇](kazinform_100.xml)｜[MD 100篇](kazinform_100.md)｜[XML 100篇高清 HD](kazinform_100_hd.xml)｜[MD 100篇高清 HD](kazinform_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fsputniknews.cn.ico" width="20" height="20"> 俄羅斯衛星通訊社 Sputnik 中文（Rossiya Segodnya）
@@ -691,7 +691,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬法國國際廣播電台（RFI）及公眾
 - 轉載條件 Reuse terms：RFI 華語屬法國國有公共廣播集團 France Médias Monde；須註明出處 法廣 RFI 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：RFI 由法國政府公帑（國有公共廣播集團）資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-27 15:58 UTC
+- 最新文章時間 Latest article：2026-12-27 18:38 UTC
 - 訂閱 Subscribe：[XML 50篇](rfichinese_50.xml)｜[MD 50篇](rfichinese_50.md)｜[XML 50篇高清 HD](rfichinese_50_hd.xml)｜[MD 50篇高清 HD](rfichinese_50_hd.md)｜[XML 100篇](rfichinese_100.xml)｜[MD 100篇](rfichinese_100.md)｜[XML 100篇高清 HD](rfichinese_100_hd.xml)｜[MD 100篇高清 HD](rfichinese_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fici.radio-canada.ca.ico" width="20" height="20"> 加拿大國際廣播電臺 RCI 中文（CBC/Radio-Canada）
@@ -709,7 +709,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬 TV BRICS（多國媒體夥伴聯營網絡）及公眾
 - 轉載條件 Reuse terms：TV BRICS 為俄羅斯股份公司聯同 35+ 國 100+ 媒體夥伴聯營之多國官媒換稿網絡；須註明出處 TV BRICS 並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：TV BRICS 由多國政府媒體夥伴公帑聯營；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-24 00:00 UTC
+- 最新文章時間 Latest article：2026-12-16 00:00 UTC
 - 訂閱 Subscribe：[XML 50篇](tvbrics_50.xml)｜[MD 50篇](tvbrics_50.md)｜[XML 50篇高清 HD](tvbrics_50_hd.xml)｜[MD 50篇高清 HD](tvbrics_50_hd.md)｜[XML 100篇](tvbrics_100.xml)｜[MD 100篇](tvbrics_100.md)｜[XML 100篇高清 HD](tvbrics_100_hd.xml)｜[MD 100篇高清 HD](tvbrics_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.unesco.org.ico" width="20" height="20"> 聯合國教科文組織 UNESCO 中文（跨國政府組織）

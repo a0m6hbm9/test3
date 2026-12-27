@@ -16,7 +16,7 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 ---
 ### Two police motorcyclists seriously injured in M40 crash
 
-*2026-12-27 16:41*
+*2026-12-27 18:02*
 
 Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
@@ -24,7 +24,7 @@ Thames Valley Police says two of its motorcycle officers were seriously injured 
 ---
 ### Record Himalayan snow and rain raises threat of avalanches and landslides
 
-*2026-12-27 16:00*
+*2026-12-27 18:18*
 
 At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 
@@ -46,19 +46,19 @@ Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling
 
 
 ---
-### England faces more water restrictions this summer unless heavy rain falls
-
-*2026-12-27 05:08*
-
-Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
-
-
----
 ### El Niño-linked heatwave in Bolivia kills 13, president says
 
 *2026-12-27 13:34*
 
 President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+
+
+---
+### US northeast braces for another powerful winter storm
+
+*2026-12-27 17:48*
+
+Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
 
 
 ---
@@ -126,11 +126,11 @@ UN ambassador Mike Waltz's remarks come as speculation grows that the US is cons
 
 
 ---
-### Man in his 30s dies after Christmas Eve house fire
+### England faces more water restrictions this summer unless heavy rain falls
 
-*2026-12-27 14:50*
+*2026-12-27 05:08*
 
-Firefighters rescued the man from the blaze at a home in west Belfast but he has since died in hospital.
+Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
 
 
 ---
@@ -206,6 +206,14 @@ Gus Atkinson rescued England against South Africa and removed any doubts over hi
 
 
 ---
+### 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
+
+*2026-12-27 18:07*
+
+Joao Pedro marked his Chelsea return after two months out with a goal.
+
+
+---
 ### Dekker stuns Doets to set up potential Littler tie
 
 *2026-12-27 16:48*
@@ -219,11 +227,3 @@ Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets 
 *2026-12-27 16:20*
 
 An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.
-
-
----
-### The basketball player who has a whole tribe watching him
-
-*2026-12-27 06:16*
-
-RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.

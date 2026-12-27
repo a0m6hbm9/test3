@@ -1,8 +1,36 @@
+### 加勒比海共同体表态　愿居中斡旋古巴与美国
+
+*2026-12-27 17:35｜更新：2026-12-27 18:15｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92602222.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社盖亚那首都乔治城27日电） 随外界日益担心华府恐采军事行动推翻古巴的共党政府，加勒比海共同体（CARICOM）今天提出愿居中斡旋古巴与美国的谈判。
+
+由区域内23个国家地区组成的加勒比海共同体表示，他们「随时准备好」以对话协调者的身分与美、古政府接触，以免双方爆发冲突。美国与古巴皆非加勒比海共同体成员。
+
+加勒比海共同体在一份声明指出，他们的目标是推动「具建设性的外交进程，以缓和紧张局势、避免军事对抗、缓解人道主义危机，并创造有利于古巴逐步实现经济、社会与政治正常化的条件」。
+
+当前外界揣测美军可能军事介入古巴；法新社分析美军已向邻近古巴的佛罗里达州各基地部署至少22架军机。古巴总统则在26日誓言绝不会投降。
+
+之前有多家媒体披露，美军已针对古巴拟定军事干预计画。自今年1月委内瑞拉总统马杜洛（Nicolas Maduro）遭美军抓捕后，原本由委国供应古巴石油的管道中断，古巴实际上便一直处于美国的石油封锁之下。
+
+美国本周稍早举行大规模军事演习。总统川普24日表示，他将于未来几周内决定是否发动军事行动。
+
+加勒比海共同体在声明中说：「各国领袖对古巴人民的困境，以及军事行动对普通民众生活所带来的严重冲击表达关切。」
+
+声明强调，加勒比海共同体致力维护他们的原则，包括「不干涉、不干预他国内政、尊重主权、遵守法治，以及尊重人权与民主」。
+
+然而成员中的盖亚那（Guyana）对加勒比海共同体的表态「持保留立场」；而千里达及托巴哥（Trinidad and Tobago）则划清界线，表示「不参与这份声明」。
+
+千里达及托巴哥先前曾允许一艘美国军舰泊靠，作为华府在加勒比海军事部署的一环，当时也促成马杜洛遭美军抓捕。盖亚那则在与委内瑞拉就蕴藏丰富石油的艾瑟奎波（Essequibo）地区主权争议中，获美国支持。
+
+
+---
 ### 以军称空袭黎巴嫩东部2处真主党据点
 
 *2026-12-27 14:35｜更新：2026-12-27 15:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601851.jpg%3Fver%3De3f89fe1&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601851.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特27日电） 以色列军方今天表示，已对黎巴嫩东部2处真主党据点展开打击。
 
@@ -16,7 +44,7 @@
 
 *2026-12-27 14:20｜更新：2026-12-27 15:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601865.jpg%3Fver%3Dabfb1498&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601865.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝鲁特27日电） 黎巴嫩武装组织「真主党」（Hezbollah）执行委员会主席达穆什今天表示，以军击毙真主党参谋长伊萨，为黎巴嫩和中东区域带来危险后果，矢言他的鲜血「不会白流」。
 
@@ -30,7 +58,7 @@
 
 *2026-12-27 13:50｜更新：2026-12-27 14:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92601728.jpg%3Fver%3Dde6a638b&q=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92601728.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社马尔地夫首都玛莱27日电） 以伊斯兰教为国教的马尔地夫，近日宣布禁止庆祝耶诞节与新年，遭美国官员批评此举将会影响当地观光后，现已撤销这道禁令。
 
@@ -827,25 +855,3 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 卡利巴夫表示，伊朗与中国的关系并不限于一、两个领域。「以双方关系的层次而言，我们讨论的不只是一、两个各别议题，而是全面推动整合性的战略合作，以达成涵盖多个面向的目标」。
 
 伊朗革命卫队经常对认定为亲美国家的船只发出警告，但允许视为友好国家的船只通行。（编译：徐睿承）
-
-
----
-### 奈及利亚耶诞节食物发放活动发生踩踏　至少19死12伤
-
-*2026-12-25 17:35｜更新：2026-12-25 18:40｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92597245.jpg%3Fver%3D569cbc08&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社奈及利亚拉哥斯25日电） 奈及利亚媒体报导，南部克罗斯河州（Cross River State）今天举行耶诞节食物发放活动，由于民众争抢食物发生踩踏事故，至少造成19人死亡、12人受伤。
-
-警方表示事故发生在克罗斯河州首府卡拉巴（Calabar），当民众领取一名参议员捐赠的食物时发生推挤踩踏，死者包括15名女性、3名成年男性及1名未成年人。
-
-警方发言人阿卡塔（Sunday Etiokpah Akata）未立即回应置评请求，但告诉当地媒体这起事故另造成12人受伤。
-
-国际特赦组织（Amnesty International）声明指出，卡拉巴的悲剧令人不寒而栗，凸显当前经济危机加剧贫困人口的粮食不安问题。国际特赦组织估计，这起事故死亡人数为20人。
-
-国际特赦组织表示，自2023年以来，奈及利亚在食物发放活动中发生的踩踏事故，至少已造成180人死亡。
-
-奈及利亚总统提努布（Bola Tinubu）推动取消燃油补贴及让汇率自由浮动等经济改革。这些措施被认为早就应该实施，但也导致生活成本大幅攀升。提努布正寻求于明年1月争取连任。
-
-非洲人口最多的奈及利亚，基本生活物资对数百万民众而言难以负担。根据国际货币基金（IMF）资料，当地有63%人口生活在贫穷线以下。（编译：徐睿承）

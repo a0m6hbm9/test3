@@ -1,3 +1,33 @@
+### 巴黎百货商场BHV永久关闭，结束170年经营历史，建筑未来用途尚不明朗
+
+*2026-12-27 18:38｜更新：2026-12-27 18:43｜左依*
+
+周日（12月27日），巴黎百货商场BHV（Bazar de l'Hôtel de Ville，简称BHV）永久关闭，这座商场位于里沃利街，是玛黑区地标性建筑，拥有170年的悠久历史，早已成为了巴黎人生活的一部分。当天，不少巴黎市民纷纷前来告别，进行最后一次购物。对很多巴黎人来说，这意味着一个时代的结束。
+
+发表时间： 27/12/2026 - 19:38 更改时间： 27/12/2026 - 19:43
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9d6c10ee-0215-11f2-aab1-c96e65c7c051/w:1024/p:16x9/exterior-bhv-marais-by-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>універмаг париж</em></p>
+
+BHV Marais（Bazar de l’Hôtel de Ville）位于历史悠久的玛黑区（Marais），坐落在巴黎市政厅对面，是巴黎最古老、最著名的百货商店之一。 © 网络
+
+BHV总裁卡尔-斯特凡纳·科唐丹（Karl-Stéphane Cottendin）称：“BHV是玛黑区的商业命脉，它的关闭将影响整个街区。”
+
+此前，BHV原计划营业至1月11日，届时巴黎经济事务法院预计将就企业清算作出裁决。然而，12月18日，巴黎商业法庭裁定，所有对该商场的收购提议均不可行，现有运营商也未提出任何继续经营计划。随后，商场管理层随后于24日宣布，将于周日关门。因此，该建筑的所有者加拿大布鲁克菲尔德基金即将收购这座位于巴黎市中心、面积达5万平方米的空置建筑。
+
+这家商场地理位置属于巴黎市中心的黄金地段，却多年来一直举步维艰。
+
+2023年，弗雷德里克·梅兰（Frédéric Merlin）旗下的大型百货商场集团（SGM）从老佛爷百货集团手中收购了BHV。2026年6月，梅兰又将旗下涵盖BHV玛黑店和帕尔利2号分店的公司亏本出售给该公司的数名管理人员。后来，据管理层称，由于与商场物业所有者存在利益分歧，企业最终陷入资金短缺的困境。BHV商场老板指责物业所有者要求收取过高租金，导致商场难以维持经营。此外，2025年该商场还一度因Shein进驻而成为舆论的焦点。 Shein 在 2025 年底入驻后，反而加速了该百货公司的衰落。
+
+在司法层面，法国女装成衣联合会及29家企业已以涉嫌“滥用信任”为由，对BHV商场经营者提出刑事控告，指责其拖欠款项共计290万欧元。此外，这家百货公司650名员工的未来也并不明朗。一名销售人员称，目前没有任何重新安置的机会。春天百货和老佛爷百货对他们都没兴趣，而且这些商场的业绩本来就不好，BHV的关门或许只是一个开始。
+
+巴黎市长埃马纽埃尔·格雷瓜尔（Emmanuel Grégoire）在社交平台X上表达了对商场关闭的“愤怒”和“深切遗憾”。他认为，公共部门必须采取行动，为员工的未来争取切实保障。商场工会则称，接下来将重点争取帮助员工在其他百货商场重新就业，或确保他们在布鲁克菲尔德未来推进的新项目中获得优先录用机会。
+
+至于商场当前的所有者加拿大布鲁克菲尔德基金将如何处置这笔资产，消息人士称，商场的未来将与巴黎市政府共同商讨确定，重点是“保护历史文化遗产、维持其商业用途，尤其是保障就业”。
+
+標籤：法国、社会
+
+
+---
 ### 真主党证实其参谋长周六在以色列空袭中丧生 誓言继续对抗
 
 *2026-12-27 15:58｜古莉*
@@ -6,7 +36,7 @@
 
 发表时间： 27/12/2026 - 16:58
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fef1a2a32-020d-11f2-ac7d-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26361513523062.jpg&q=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ef1a2a32-020d-11f2-ac7d-b345180e84f4/w:1024/p:16x9/AP26361513523062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla）</em></p>
 
 2026年12月27日星期日，在黎巴嫩贝鲁特南郊达希耶（Dahiyeh），蒙面真主党人围在高级指挥官哈吉·阿布·伊萨（Hajj Abu Issa 真名穆罕默德·阿里·沙拉夫）的灵柩旁。伊萨在前一天的以色列袭击中丧生。（美联社照片/Hussein Malla） AP Photo/Hussein Malla - Hussein Malla
 
@@ -38,7 +68,7 @@
 
 发表时间： 27/12/2026 - 16:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5c27fe32-020a-11f2-ace3-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26360673785973.jpg&q=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5c27fe32-020a-11f2-ace3-216aed18483f/w:1024/p:16x9/AP26360673785973.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit）</em></p>
 
 2026年12月26日星期六夜，在以色列特拉维夫，右翼示威者挥舞着以色列国旗，抗议阿拉伯各党支持的加迪·艾森科特（Gadi Eisenkot）政府。（美联社照片/Ariel Schalit） AP Photo/Ariel Schalit - Ariel Schalit
 
@@ -88,7 +118,7 @@
 
 发表时间： 27/12/2026 - 15:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6edf2edc-f225-11f1-8045-7347ce762d59%2Fw%3A1024%2Fp%3A16x9%2FAP26341080024056.jpg&q=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6edf2edc-f225-11f1-8045-7347ce762d59/w:1024/p:16x9/AP26341080024056.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社）</em></p>
 
 在这张截取自菲律宾海岸警卫队提供的视频画面中，2026年12月5日（周六），在存在争议的南海海域，一艘中国海警船正向菲律宾海岸警卫队的“特蕾莎·马格巴努阿”号（BRP Teresa Magbanua）发射高压水炮。（图片来源：菲律宾海岸警卫队，经由美联社） Philippine Coast Guard via AP
 
@@ -244,41 +274,33 @@ The USS Hershel "Woody" Williams at sea near the coast of Cuba, December 24, 202
 
 
 ---
-### 巴黎标志性百货商店BHV在营业170年后永久关门
+### 加勒比海共同体表态　愿居中斡旋古巴与美国
 
-*2026-12-27 12:55｜古莉*
+*2026-12-27 18:12｜RFI - 法国国际广播电台*
 
-巴黎标志性百货商店BHV玛黑店（BHV Marais）因未能获得足够有力的收购要约，周日晚将永久关闭，结束其170年的历史，这令最后一批在店内流连的顾客深感惋惜。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 27/12/2026 - 13:55
+（法新社盖亚那首都乔治城27日电） 随外界日益担心华府恐采军事行动推翻古巴的共党政府，加勒比海共同体（CARICOM）今天提出愿居中斡旋古巴与美国的谈判。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7098f2ce-01bd-11f2-821a-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP25308540533663.jpg&q=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
+发表时间： 27/12/2026 - 19:12
 
-2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
+由区域内23个国家地区组成的加勒比海共同体表示，他们「随时准备好」以对话协调者的身分与美、古政府接触，以免双方爆发冲突。美国与古巴皆非加勒比海共同体成员。
 
-这个“市政厅百货”（BHV）于1856年在法国首都巴黎市政厅附近开业，多年来已成为奠定巴黎商业声誉的标志性商号之一。
+加勒比海共同体在一份声明指出，他们的目标是推动「具建设性的外交进程，以缓和紧张局势、避免军事对抗、缓解人道主义危机，并创造有利于古巴逐步实现经济、社会与政治正常化的条件」。
 
-BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就清算事宜作出裁决。但在12月18日的听证会上，经审查的所有收购要约均未达到要求。
+当前外界揣测美军可能军事介入古巴；法新社分析美军已向邻近古巴的佛罗里达州各基地部署至少22架军机。古巴总统则在26日誓言绝不会投降。
 
-据法新社报道，周日11点前不久，约有五十人正在等待商场开门，他们纷纷表达了看到这个商场最终关闭的悲伤之情。
+之前有多家媒体披露，美军已针对古巴拟定军事干预计画。自今年1月委内瑞拉总统马杜洛（Nicolas Maduro）遭美军抓捕后，原本由委国供应古巴石油的管道中断，古巴实际上便一直处于美国的石油封锁之下。
 
-弗洛拉·特里斯坦在该商场的家居修缮区回忆她儿时与母亲共度的“童年往事”说：“这真令人难过（……），一个时代就此翻篇了”。
+美国本周稍早举行大规模军事演习。总统川普24日表示，他将于未来几周内决定是否发动军事行动。
 
-法新社遇到了一位深受顾客喜爱的家居修缮区销售员，他拒绝接受采访，但还是忍不住喃喃道：“太难了，真的太难过了。”
+加勒比海共同体在声明中说：「各国领袖对古巴人民的困境，以及军事行动对普通民众生活所带来的严重冲击表达关切。」
 
-近年来一直经营困难的BHV拥有约650名员工，其困境主要源于跟供应商之间的紧张关系，以及2025年底与中国电商平台希音Shein达成合作后引发的争议。
+声明强调，加勒比海共同体致力维护他们的原则，包括「不干涉、不干预他国内政、尊重主权、遵守法治，以及尊重人权与民主」。
 
-该公司已进入停付状态，并于11月初进入司法重组程序。
+然而成员中的盖亚那（Guyana）对加勒比海共同体的表态「持保留立场」；而千里达及托巴哥（Trinidad and Tobago）则划清界线，表示「不参与这份声明」。
 
-2023年，这家百货公司曾被梅尔林（Frédéric Merlin）旗下的百货公司集团（SGM）从老佛爷百货（Galeries Lafayette）手中收购。2026年6月，梅尔林以亏损价格将SEGM BHV（旗下包括BHV Marais和位于巴黎郊区的BHV Parly2分店——后者也将于本周日关闭）转售给数名高管，这些高管随后公布了一项旨在使公司重回正轨的复兴计划。
-
-但据管理层称，由于与大楼业主存在利益分歧，公司出现了资金短缺。
-
-除了这些财务困难外，该公司还面临法律纠纷。法国女装成衣联合会以及来自时尚、装饰和美容行业的29家企业以“背信”为由对BHV百货的经营者提起诉讼，指控其拖欠290万欧元款项。
-
-企业家塞德里克·梅斯顿（Cédric Meston）——他于10月收购了著名的法国玻璃器皿品牌杜拉莱克斯（Duralex）——曾考虑收购该百货公司。但他周六向法新社表示，由于未能与物业所有者布鲁克菲尔德基金（Brookfield）就租金金额达成一致，最终未提交正式报价。
-
-標籤：法国、经济
+千里达及托巴哥先前曾允许一艘美国军舰泊靠，作为华府在加勒比海军事部署的一环，当时也促成马杜洛遭美军抓捕。盖亚那则在与委内瑞拉就蕴藏丰富石油的艾瑟奎波（Essequibo）地区主权争议中，获美国支持。
 
 
 ---
@@ -376,27 +398,41 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 
 ---
-### 塞尔维亚总统大选登场　学生运动寻求巩固胜果
+### 巴黎标志性百货商店BHV在营业170年后永久关门
 
-*2026-12-27 07:02｜RFI - 法国国际广播电台*
+*2026-12-27 12:55｜古莉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+巴黎标志性百货商店BHV玛黑店（BHV Marais）因未能获得足够有力的收购要约，周日晚将永久关闭，结束其170年的历史，这令最后一批在店内流连的顾客深感惋惜。
 
-（法新社贝尔格勒27日电） 塞尔维亚民众今天在军工厂致命爆炸的阴影下前往投票，将选出新任总统。由学生主导的运动力图巩固10月击败长期执政民族主义政党的历史性选举胜果。
+发表时间： 27/12/2026 - 13:55
 
-将 RFI 添加到 Google 收藏夹中
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7098f2ce-01bd-11f2-821a-c96e65c7c051/w:1024/p:16x9/AP25308540533663.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。</em></p>
 
-以便在搜索结果中优先显示 RFI 的内容。
+2025年11月4日，巴黎BHV百货公司（市政厅集市）的外景。 © Aurelien Morissard / AP
 
-主导塞尔维亚政坛长达14年的民族主义领袖武契奇（Aleksandar Vucic），3个月前提前结束第2个总统任期，转而争取出任总理，却在国会选举中惨败，如今塞国再度迎来投票。
+这个“市政厅百货”（BHV）于1856年在法国首都巴黎市政厅附近开业，多年来已成为奠定巴黎商业声誉的标志性商号之一。
 
-2024年一场造成重大伤亡的火车站灾难，引发持续近两年的反贪腐抗议。学生主导的运动随后在今年10月25日的选举中，取得国会明确过半席次。
+BHV原本计划营业至2027年1月11日，届时巴黎经济事务法院将就清算事宜作出裁决。但在12月18日的听证会上，经审查的所有收购要约均未达到要求。
 
-全国超过640万人具投票资格，约8300处投票所于当地时间上午7时（格林威治时间上午6时）开放投票。
+据法新社报道，周日11点前不久，约有五十人正在等待商场开门，他们纷纷表达了看到这个商场最终关闭的悲伤之情。
 
-塞尔维亚总统任期5年，职务大致属于仪式性质，但拥有提名总理及统率军队的权力。
+弗洛拉·特里斯坦在该商场的家居修缮区回忆她儿时与母亲共度的“童年往事”说：“这真令人难过（……），一个时代就此翻篇了”。
 
-若无候选人获得超过半数选票，得票最高的两人将进入第2轮决选。
+法新社遇到了一位深受顾客喜爱的家居修缮区销售员，他拒绝接受采访，但还是忍不住喃喃道：“太难了，真的太难过了。”
+
+近年来一直经营困难的BHV拥有约650名员工，其困境主要源于跟供应商之间的紧张关系，以及2025年底与中国电商平台希音Shein达成合作后引发的争议。
+
+该公司已进入停付状态，并于11月初进入司法重组程序。
+
+2023年，这家百货公司曾被梅尔林（Frédéric Merlin）旗下的百货公司集团（SGM）从老佛爷百货（Galeries Lafayette）手中收购。2026年6月，梅尔林以亏损价格将SEGM BHV（旗下包括BHV Marais和位于巴黎郊区的BHV Parly2分店——后者也将于本周日关闭）转售给数名高管，这些高管随后公布了一项旨在使公司重回正轨的复兴计划。
+
+但据管理层称，由于与大楼业主存在利益分歧，公司出现了资金短缺。
+
+除了这些财务困难外，该公司还面临法律纠纷。法国女装成衣联合会以及来自时尚、装饰和美容行业的29家企业以“背信”为由对BHV百货的经营者提起诉讼，指控其拖欠290万欧元款项。
+
+企业家塞德里克·梅斯顿（Cédric Meston）——他于10月收购了著名的法国玻璃器皿品牌杜拉莱克斯（Duralex）——曾考虑收购该百货公司。但他周六向法新社表示，由于未能与物业所有者布鲁克菲尔德基金（Brookfield）就租金金额达成一致，最终未提交正式报价。
+
+標籤：法国、经济
 
 
 ---
@@ -408,7 +444,7 @@ NASA曾表示，由于外部冷却回路21日意外停止运作，可能需要�
 
 发表时间： 27/12/2026 - 10:55 更改时间： 27/12/2026 - 12:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0eb082e-0141-11f2-aba0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg&q=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c0eb082e-0141-11f2-aba0-216aed18483f/w:1024/p:16x9/AFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
 
 Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026. AFP - OLIVER BUNIC
 
@@ -434,7 +470,7 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 
 发表时间： 27/12/2026 - 10:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97d982e8-f481-11f1-9038-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg&q=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/97d982e8-f481-11f1-9038-af8654021c81/w:1024/p:16x9/2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
 
 2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。 REUTERS - Anastasia Barashkova
 
@@ -462,7 +498,7 @@ Des panneaux d'affichage de campagne électorale du candidat à la présidence R
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -750,30 +786,6 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 
 ---
-### 德国数字化部长警告在人工智能领域依赖美国和中国
-
-*2026-12-26 18:56｜柏林特约记者 丹兰*
-
-据德国电视一台报道：在人工智能（AI）发展方面，美国和中国正以很快的速度向前推进。德国数字化部长卡斯滕·维尔德贝格（Karsten Wildberger）警告称，如果欧洲实施过多监管，就可能拖慢自身的发展步伐，进而失去竞争优势，并危及就业岗位。
-
-发表时间： 26/12/2026 - 19:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
-
-资料图片 REUTERS - Dado Ruvic
-
-维尔德贝格在接受《科隆城市报》（Kölner Stadt-Anzeiger）采访时表示：“我非常认真地看待人工智能所带来的风险。”但他同时指出，另一个风险是，欧洲在人工智能领域过度依赖美国或中国，从而危及欧洲的就业岗位。
-
-维尔德贝格指出，美国和中国在人工智能技术发展方面速度很快。为了不让欧洲与两国之间的差距进一步扩大，德国必须加快步伐，积极参与人工智能领域的价值创造。他警告说，德国不要因为过度监管而阻碍欧洲人工智能（AI）技术的发展。他表示：“我们因为过度监管，扼杀了许多创新。”德国必须亲自参与人工智能技术的研发。只有这样，“我们才能从中分享经济价值”。
-
-与此同时，维尔德贝格也呼吁制定具有国际约束力的规则。他认为，国际社会需要加强协调，并针对人工智能失去控制、自主行动，或者导致系统故障等情况制定相应规则。他表示：“世界不能变成一个巨大的试验场。”
-
-面对技术迅速发展的趋势，维尔德贝格建议年轻人选择手工业、护理行业或创意类职业。他认为，从长远来看，这些职业将保持相对稳定。人工智能虽然能够推动经济增长，但也会改变劳动力市场。对于一部分人来说，未来将更难适应这种变化。为了让学生更好地为未来做好准备，维尔德贝格呼吁加快人工智能在学校中的应用。他表示：“一位个性化的学习助手，可能比教师更能够根据每个学生的具体情况进行调整。”
-
-標籤：德国、政治
-
-
----
 ### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月27日第二次播音 北京时间19-20点
 
 *2026-12-27 14:05｜RFI - 法国国际广播电台*
@@ -844,6 +856,30 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 
 ---
+### 德国数字化部长警告在人工智能领域依赖美国和中国
+
+*2026-12-26 18:56｜柏林特约记者 丹兰*
+
+据德国电视一台报道：在人工智能（AI）发展方面，美国和中国正以很快的速度向前推进。德国数字化部长卡斯滕·维尔德贝格（Karsten Wildberger）警告称，如果欧洲实施过多监管，就可能拖慢自身的发展步伐，进而失去竞争优势，并危及就业岗位。
+
+发表时间： 26/12/2026 - 19:56
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
+
+资料图片 REUTERS - Dado Ruvic
+
+维尔德贝格在接受《科隆城市报》（Kölner Stadt-Anzeiger）采访时表示：“我非常认真地看待人工智能所带来的风险。”但他同时指出，另一个风险是，欧洲在人工智能领域过度依赖美国或中国，从而危及欧洲的就业岗位。
+
+维尔德贝格指出，美国和中国在人工智能技术发展方面速度很快。为了不让欧洲与两国之间的差距进一步扩大，德国必须加快步伐，积极参与人工智能领域的价值创造。他警告说，德国不要因为过度监管而阻碍欧洲人工智能（AI）技术的发展。他表示：“我们因为过度监管，扼杀了许多创新。”德国必须亲自参与人工智能技术的研发。只有这样，“我们才能从中分享经济价值”。
+
+与此同时，维尔德贝格也呼吁制定具有国际约束力的规则。他认为，国际社会需要加强协调，并针对人工智能失去控制、自主行动，或者导致系统故障等情况制定相应规则。他表示：“世界不能变成一个巨大的试验场。”
+
+面对技术迅速发展的趋势，维尔德贝格建议年轻人选择手工业、护理行业或创意类职业。他认为，从长远来看，这些职业将保持相对稳定。人工智能虽然能够推动经济增长，但也会改变劳动力市场。对于一部分人来说，未来将更难适应这种变化。为了让学生更好地为未来做好准备，维尔德贝格呼吁加快人工智能在学校中的应用。他表示：“一位个性化的学习助手，可能比教师更能够根据每个学生的具体情况进行调整。”
+
+標籤：德国、政治
+
+
+---
 ### 全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%
 
 *2026-12-26 18:39｜更新：2026-12-26 18:44｜左依*
@@ -852,7 +888,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:39 更改时间： 26/12/2026 - 19:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F55373404-bc45-11f1-857b-852b23529bb9%2Fw%3A1024%2Fp%3A16x9%2Fimages-296.jpg&q=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/55373404-bc45-11f1-857b-852b23529bb9/w:1024/p:16x9/images-296.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
 
 资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。 © Facebook
 
@@ -882,7 +918,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 17:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63b6a756-0148-11f2-8b7c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2Fle-g%25C3%25A9n%25C3%25A9ral-Chanane-Issakha-Acheikh-porte-parole-de-l-arm%25C3%25A9e-tchadienne-25-12-2026.png&q=75"></div><p align="center"><em>乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/63b6a756-0148-11f2-8b7c-93f4f5b28d02/w:1024/p:16x9/le-g%C3%A9n%C3%A9ral-Chanane-Issakha-Acheikh-porte-parole-de-l-arm%C3%A9e-tchadienne-25-12-2026.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日</em></p>
 
 乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日 © Reuters 视频截图
 
@@ -928,7 +964,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 14:17 更改时间： 26/12/2026 - 14:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F876be98c-012e-11f2-8630-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP25097602511866-1.jpg&q=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/876be98c-012e-11f2-8630-b345180e84f4/w:1024/p:16x9/AP25097602511866-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
 
 2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片） AP
 
@@ -1001,36 +1037,6 @@ L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a é
 古巴政府表示已更新了防卫计划，并加强了军事准备，以应对可能的袭击。
 
 標籤：美国、古巴、国际
-
-
----
-### 毛泽东诞辰韶山人潮涌入中国青年高喊“革命无罪、造反有理”
-
-*2026-12-26 12:40｜古莉*
-
-中共已故领导人毛泽东诞辰133周年。据中央社消息，在其故乡湖南韶山，毛泽东广场昨晚人潮汹涌，大批民众挥舞红旗、合唱红歌及高喊“人民万岁”、“毛主席万岁”等口号；年轻人成为纪念毛诞主力，高喊“革命无罪，造反有理”。
-
-发表时间： 26/12/2026 - 13:40
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f9eccde-0129-11f2-a250-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHunanShaoshanPlMaoZedong-2026-12-26-133400.png&q=75"></div><p align="center"><em>X平台视频截图：湖南韶山毛泽东广场 2026年12月25日</em></p>
-
-X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundnews
-
-据香港明报报导，毛广场12月25至27日采取实名预约制，加设验票闸口，核验身分证，严禁未经批准集会，但中国民众热情未减。
-
-毛广场入口两旁提供免费鲜花；周边多间文创商铺及新华书店推出优惠。当地铁路昨日和今日加开12班列车往返长沙南、韶山南及娄底南。
-
-昨天傍晚大批民众聚集在广场，有人挥舞写有“纪念伟大领袖毛泽东诞辰一三三周年”等字样红旗，前排民众并排举起多幅毛泽东不同时期的巨型画像，众人合唱「国际歌」，并高呼「人民万岁」、「毛主席万岁」、「毛爷爷生日快乐」。
-
-大批青年喊出「革命无罪，造反有理」的口号，人群中有人举起「将无产阶级革命事业进行到底」的旗帜。
-
-据极目新闻报导，连续33年专程赴韶山的74岁高女士，昨天和3名同伴到场缅怀，她称自己1952年生于上海，家中多名长辈曾参与革命工作；还有一名18岁男子说他从贵州遵义冒雨驾电单车3日赶赴韶山，称自己从小听外公讲毛泽东故事，「对毛主席满怀崇敬」。
-
-韶山当局本月初颁布「韶山革命纪念地保护利用若干规定」，严禁未经批准张挂标语及举行集会、游行、示威。稍早前，广场密集架设水马，惹议后被撤走，昨日毛泽东铜像前仍设有小量路障引导人流。
-
-据BBC中文网报导，中国年轻世代重新推崇毛泽东的现象日益显著，这股趋势不仅是历史怀旧，更反映了当代中国青年的现实焦虑、网路政治语境以及对不平等现状的情绪出口。
-
-標籤：中国、政治、社会
 
 
 ---
@@ -1346,17 +1352,47 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 毛泽东诞辰韶山人潮涌入中国青年高喊“革命无罪、造反有理”
+
+*2026-12-26 12:40｜古莉*
+
+中共已故领导人毛泽东诞辰133周年。据中央社消息，在其故乡湖南韶山，毛泽东广场昨晚人潮汹涌，大批民众挥舞红旗、合唱红歌及高喊“人民万岁”、“毛主席万岁”等口号；年轻人成为纪念毛诞主力，高喊“革命无罪，造反有理”。
+
+发表时间： 26/12/2026 - 13:40
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6f9eccde-0129-11f2-a250-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FHunanShaoshanPlMaoZedong-2026-12-26-133400.png&q=75"></div><p align="center"><em>X平台视频截图：湖南韶山毛泽东广场 2026年12月25日</em></p>
+
+X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundnews
+
+据香港明报报导，毛广场12月25至27日采取实名预约制，加设验票闸口，核验身分证，严禁未经批准集会，但中国民众热情未减。
+
+毛广场入口两旁提供免费鲜花；周边多间文创商铺及新华书店推出优惠。当地铁路昨日和今日加开12班列车往返长沙南、韶山南及娄底南。
+
+昨天傍晚大批民众聚集在广场，有人挥舞写有“纪念伟大领袖毛泽东诞辰一三三周年”等字样红旗，前排民众并排举起多幅毛泽东不同时期的巨型画像，众人合唱「国际歌」，并高呼「人民万岁」、「毛主席万岁」、「毛爷爷生日快乐」。
+
+大批青年喊出「革命无罪，造反有理」的口号，人群中有人举起「将无产阶级革命事业进行到底」的旗帜。
+
+据极目新闻报导，连续33年专程赴韶山的74岁高女士，昨天和3名同伴到场缅怀，她称自己1952年生于上海，家中多名长辈曾参与革命工作；还有一名18岁男子说他从贵州遵义冒雨驾电单车3日赶赴韶山，称自己从小听外公讲毛泽东故事，「对毛主席满怀崇敬」。
+
+韶山当局本月初颁布「韶山革命纪念地保护利用若干规定」，严禁未经批准张挂标语及举行集会、游行、示威。稍早前，广场密集架设水马，惹议后被撤走，昨日毛泽东铜像前仍设有小量路障引导人流。
+
+据BBC中文网报导，中国年轻世代重新推崇毛泽东的现象日益显著，这股趋势不仅是历史怀旧，更反映了当代中国青年的现实焦虑、网路政治语境以及对不平等现状的情绪出口。
+
+標籤：中国、政治、社会
+
+
+---
 ### 法国报纸摘要 - 费加罗报：“一场徒劳的革命....前红卫兵丁学良的自白”
 
 *2026-12-26 12:12｜更新：2026-12-26 12:12｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 26/12/2026 - 13:12
 
 因为周末原因，今天出刊的法国主要报纸只有《解放报》和《费加罗报》，其中《解放报》为2026年回望特刊，报纸盘点了35件年度国际大事件，从美伊轰炸伊朗，德黑兰封锁霍尔木兹海峡、委内瑞拉总统马杜罗被美国特种部队突袭绑架至美国受审、以及席卷数十个国家的青年抗议浪潮等影响世界地缘政治重要事件，其中涉及中国的两大事件入选，一是被称为“新雅尔塔”的美中俄元首深圳三方峰会，另一件是“AI教父”英伟达总裁黄仁勋涉疑似中国间谍门婚外情事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99022d5e-12c6-11ea-be40-005056bf7c53%2Fw%3A1024%2Fp%3A16x9%2F2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG&q=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/99022d5e-12c6-11ea-be40-005056bf7c53/w:1024/p:16x9/2013-12-24T101150Z_2107506737_GM1E9CO1DXY01_RTRMADP_3_CHINA_0.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日</em></p>
 
 文档照片，韶山举行毛泽东诞辰120周年纪念活动前夕，现场的人群。2013年12月24日 REUTERS/Stringer
 
@@ -1550,38 +1586,6 @@ Reagan National Defense Forum at Air Force One Pavilion in Simi Valley REUTERS -
 
 
 ---
-### 伊朗称在美国封锁下仍允许中国船只通过霍尔木兹海峡
-
-*2026-12-25 21:39｜安娜*
-
-伊朗议会议长卡利巴夫表示，尽管美国实施海上封锁，伊朗仍允许中国船只通过具有战略重要性的霍尔木兹海峡。
-
-发表时间： 25/12/2026 - 22:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9a98b89c-00ab-11f2-8ad6-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg&q=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
-
-Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Razieh Poudat/ISNA
-
-法新社援引伊朗官方媒体25日报道，卡利巴夫在伊朗接受中国媒体采访时表示：“由于美国实施封锁，大量中国船只在海湾地区遭遇困难，其中包括中国船东拥有的船只、配有中国船员的船只以及运载中国货物的船只。”
-
-卡利巴夫在伊朗国家电视台播出的这段采访中表示：“我们采取了特别措施，为这些船只通行提供便利，使其能够安全通过霍尔木兹海峡。”
-
-自2月底战争爆发以来，伊朗大幅限制霍尔木兹海峡的船舶通行。全球通常约有五分之一的石油和液化天然气出口经由这一海峡运输。
-
-伊朗要求船只沿指定航线通行，并计划征收通行费，以支付包括环境保护在内的各项服务费用。
-
-伊朗已对多艘未经其许可通过霍尔木兹海峡的船只采取攻击行动。
-
-作为回应，美国对伊朗港口实施封锁，宣布一系列经济制裁措施，并组建一支旨在阻断伊朗陆路交通通道的部队。
-
-同时担任伊朗对美谈判代表团团长的卡利巴夫强调了德黑兰与北京关系的战略意义。
-
-他表示：“鉴于两国关系所达到的水平，我们并非仅仅讨论一两个孤立的问题，而是要采取全面、协调一致的战略行动，以实现涵盖多个方面的目标。”他并强调：“我们与中国拥有共同的利益、共同的朋友和共同的敌人。”
-
-標籤：伊朗、中国、美国
-
-
----
 ### 微言微语 - 中国年轻世代性欲消失了？ 消费低迷导致「性萧条」连亲密关系成本都负担不起
 
 *2026-09-19 11:17｜台北特约记者 陈筱涵*
@@ -1658,6 +1662,38 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 
 ---
+### 伊朗称在美国封锁下仍允许中国船只通过霍尔木兹海峡
+
+*2026-12-25 21:39｜安娜*
+
+伊朗议会议长卡利巴夫表示，尽管美国实施海上封锁，伊朗仍允许中国船只通过具有战略重要性的霍尔木兹海峡。
+
+发表时间： 25/12/2026 - 22:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9a98b89c-00ab-11f2-8ad6-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg&q=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
+
+Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Razieh Poudat/ISNA
+
+法新社援引伊朗官方媒体25日报道，卡利巴夫在伊朗接受中国媒体采访时表示：“由于美国实施封锁，大量中国船只在海湾地区遭遇困难，其中包括中国船东拥有的船只、配有中国船员的船只以及运载中国货物的船只。”
+
+卡利巴夫在伊朗国家电视台播出的这段采访中表示：“我们采取了特别措施，为这些船只通行提供便利，使其能够安全通过霍尔木兹海峡。”
+
+自2月底战争爆发以来，伊朗大幅限制霍尔木兹海峡的船舶通行。全球通常约有五分之一的石油和液化天然气出口经由这一海峡运输。
+
+伊朗要求船只沿指定航线通行，并计划征收通行费，以支付包括环境保护在内的各项服务费用。
+
+伊朗已对多艘未经其许可通过霍尔木兹海峡的船只采取攻击行动。
+
+作为回应，美国对伊朗港口实施封锁，宣布一系列经济制裁措施，并组建一支旨在阻断伊朗陆路交通通道的部队。
+
+同时担任伊朗对美谈判代表团团长的卡利巴夫强调了德黑兰与北京关系的战略意义。
+
+他表示：“鉴于两国关系所达到的水平，我们并非仅仅讨论一两个孤立的问题，而是要采取全面、协调一致的战略行动，以实现涵盖多个方面的目标。”他并强调：“我们与中国拥有共同的利益、共同的朋友和共同的敌人。”
+
+標籤：伊朗、中国、美国
+
+
+---
 ### 经济学家呼吁欧盟对中国采取更强硬立场
 
 *2026-12-25 21:20｜更新：2026-12-25 22:39｜柏林特约记者 丹兰*
@@ -1666,7 +1702,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 发表时间： 25/12/2026 - 22:20 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6e16388c-0f43-11ea-8070-005056bfe576%2Fw%3A1024%2Fp%3A16x9%2F66c666bedab0165c912230ef111bb89d70cb9248.jpg&q=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6e16388c-0f43-11ea-8070-005056bfe576/w:1024/p:16x9/66c666bedab0165c912230ef111bb89d70cb9248.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国国有开发银行复兴银行(KfW)</em></p>
 
 德国国有开发银行复兴银行(KfW) AFP/Archivos
 
@@ -1696,7 +1732,7 @@ Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Raz
 
 本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbfc63ba2-00a7-11f2-a3c9-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP04070909886.jpg&q=75"></div><p align="center"><em>两只兔狲特写。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bfc63ba2-00a7-11f2-a3c9-93f4f5b28d02/w:1024/p:16x9/AP04070909886.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>两只兔狲特写。</em></p>
 
 两只兔狲特写。 © ASSOCIATED PRESS - TOM UHLMAN摄影
 
@@ -1914,7 +1950,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 24/12/2026 - 11:51
 
@@ -2150,7 +2186,7 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 *2026-12-23 10:53｜更新：2026-12-23 11:10｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 23/12/2026 - 11:53
 
@@ -2280,7 +2316,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=1200&ssl=1&quality=75"></div>
 
 发表时间： 22/12/2026 - 11:16
 
@@ -2458,7 +2494,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -3342,6 +3378,10 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
 （法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
 
 川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
@@ -3351,23 +3391,3 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 朱利安尼和鲍尔等川普律师在19日记者会大谈选举阴谋论，广受嘲讽。
 
 鲍尔宣称投票系统出现舞弊问题，还说「共产主义国家资金」可能与投票系统遇骇有关，这些资金来自古巴、委内瑞拉，可能还包括中国。
-
-
----
-### 哥伦比亚一天两起攻击事件 至少13死2伤 – 法国国际广播电台 - RFI
-
-*2020-11-23 07:05｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-哥伦比亚一天两起攻击事件 至少13死2伤
-
-（法新社波哥大22日电） 有关当局今天表示，哥伦比亚不同地区发生两起屠杀事件，至少13人丧生。
-
-两场屠杀分别发生在西北部的安迪奥奎亚（Antioquia）和西南部的考卡（Cauca）。
-
-自今年1月以来，哥伦比亚看到数十起屠杀事件，也就是至少3人丧生的攻击事件。这使得2020年成为政府2016年与前游击组织哥伦比亚革命军（FARC）签订和平协议以来，最惨重的一年。
-
-在安迪奥奎亚，有5名咖啡农和另外3人在农场被杀害，疑似与走私毒品有关。
-
-在考卡，同一人先后在撞球厅、酒吧和舞厅杀害5人、伤及2人。

@@ -396,27 +396,27 @@ Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam
 
 
 ---
-### Prestasi kabinet baharu Sarawak dinilai semula suku pertama 2027
+### Lantikan timbalan menteri bagi dua portfolio satu amanah besar
 
-*2026-12-27 03:58｜Amirah Shawel*
+*2026-12-27 09:23｜Amirah Shawel*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T164239.638.png?w=1200&ssl=1&quality=75"></div>
 
-KUCHING, 27 Dis: Prestasi dan keberkesanan Kabinet baharu Kerajaan Sarawak akan dikaji dan dinilai semula pada suku pertama 2027.
+KUCHING, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Tupong, Dato Fazzrudin Abdul Rahman menyifatkan pelantikannya sebagai timbalan menteri yang menggalas tanggungjawab dalam dua portfolio berbeza sebagai satu amanah besar untuk terus berkhidmat kepada rakyat serta membantu merealisasikan visi Premier Sarawak.
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, penilaian itu akan memberi penekanan khusus terhadap kemajuan pelaksanaan berdasarkan keutamaan yang telah dipersetujui, selain meneliti sasaran dan pencapaian setiap kementerian.
+Beliau dilantik sebagai Timbalan Menteri Tenaga dan Ekonomi Baharu (Hal Ehwal Korporat dan Unit Komunikasi Awam Sarawak (UKAS)) serta Timbalan Menteri Belia dan Sukan (Sukan) dalam barisan kabinet baharu Sarawak.
 
-“Ini akan memastikan setiap Kementerian kekal fokus, bertanggungjawab dan berada di landasan yang betul dalam menyampaikan komitmen kerajaan kepada rakyat,” katanya pada Sidang Media Khas di Kompleks Sri Pertiwi di sini, hari ini.
+Menurutnya, kedua-dua portfolio berkenaan memainkan peranan penting dalam merealisasikan aspirasi Strategi Pembangunan Pasca COVID-19 2030 (PCDS 2030).
 
-Abang Johari berkata, sebarang perubahan terhadap barisan Kabinet selepas penilaian itu, sekiranya perlu, mungkin melibatkan rombakan kecil.
+“Sebagai timbalan menteri, saya akan membantu menteri-menteri berkaitan dalam melaksanakan dasar serta memperkukuh usaha yang telah dirangka,” katanya dalam kenyataan hari ini.
 
-Bagaimanapun katanya, tiada keperluan untuk melakukan rombakan sekiranya semua anggota Kabinet menunjukkan prestasi dan pencapaian yang baik.
+Mengulas tanggungjawabnya di bawah Kementerian Belia dan Sukan, beliau berkata, pembangunan sukan bukan sekadar tertumpu kepada pencapaian atlet, sebaliknya turut merangkumi pembangunan modal insan, kesejahteraan masyarakat, perpaduan serta sumbangannya kepada pertumbuhan ekonomi Sarawak.
 
-Dalam pada itu, pemilihan anggota kabinet baharu itu disusun secara strategik dan teliti bagi memastikan keseimbangan perwakilan kaum.
+Sementara itu, menyentuh peranan berkaitan UKAS dan komunikasi korporat, Fazzrudin berkata, usaha memastikan rakyat memahami hala tuju pembangunan negeri serta mengetahui peluang yang tersedia amat penting bagi membolehkan mereka turut serta menjayakan agenda pembangunan Sarawak.
 
-Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawak yang terdiri daripada pelbagai kaum serta memastikan setiap kelompok mendapat perwakilan yang sewajarnya.
+“Dalam aspek UKAS dan Komunikasi Korporat pula, adalah penting untuk memastikan rakyat memahami hala tuju pembangunan Sarawak, mengetahui peluang yang tersedia dan turut serta dalam menjayakan agenda pembangunan negeri,” ujarnya.
 
-“Saya ingin menegaskan bahawa pemilihan anggota Kabinet baharu telah ditetapkan dengan berhati-hati untuk memastikan keseimbangan kaum, untuk memberikan perwakilan yang adil kepada komposisi berbilang kaum Sarawak, serta lokasi wilayah,” ujarnya.-TVS
+Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhidmatan awam dan politik dapat dimanfaatkan sebaik mungkin dalam melaksanakan tanggungjawab yang diamanahkan.-TVS
 
 
 ---
@@ -560,35 +560,11 @@ Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawa
 
 
 ---
-### Lantikan timbalan menteri bagi dua portfolio satu amanah besar
-
-*2026-12-27 09:23｜Amirah Shawel*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T164239.638.png?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Tupong, Dato Fazzrudin Abdul Rahman menyifatkan pelantikannya sebagai timbalan menteri yang menggalas tanggungjawab dalam dua portfolio berbeza sebagai satu amanah besar untuk terus berkhidmat kepada rakyat serta membantu merealisasikan visi Premier Sarawak.
-
-Beliau dilantik sebagai Timbalan Menteri Tenaga dan Ekonomi Baharu (Hal Ehwal Korporat dan Unit Komunikasi Awam Sarawak (UKAS)) serta Timbalan Menteri Belia dan Sukan (Sukan) dalam barisan kabinet baharu Sarawak.
-
-Menurutnya, kedua-dua portfolio berkenaan memainkan peranan penting dalam merealisasikan aspirasi Strategi Pembangunan Pasca COVID-19 2030 (PCDS 2030).
-
-“Sebagai timbalan menteri, saya akan membantu menteri-menteri berkaitan dalam melaksanakan dasar serta memperkukuh usaha yang telah dirangka,” katanya dalam kenyataan hari ini.
-
-Mengulas tanggungjawabnya di bawah Kementerian Belia dan Sukan, beliau berkata, pembangunan sukan bukan sekadar tertumpu kepada pencapaian atlet, sebaliknya turut merangkumi pembangunan modal insan, kesejahteraan masyarakat, perpaduan serta sumbangannya kepada pertumbuhan ekonomi Sarawak.
-
-Sementara itu, menyentuh peranan berkaitan UKAS dan komunikasi korporat, Fazzrudin berkata, usaha memastikan rakyat memahami hala tuju pembangunan negeri serta mengetahui peluang yang tersedia amat penting bagi membolehkan mereka turut serta menjayakan agenda pembangunan Sarawak.
-
-“Dalam aspek UKAS dan Komunikasi Korporat pula, adalah penting untuk memastikan rakyat memahami hala tuju pembangunan Sarawak, mengetahui peluang yang tersedia dan turut serta dalam menjayakan agenda pembangunan negeri,” ujarnya.
-
-Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhidmatan awam dan politik dapat dimanfaatkan sebaik mungkin dalam melaksanakan tanggungjawab yang diamanahkan.-TVS
-
-
----
 ### 阿邦佐：栽培年轻领袖 接棒2030砂发展议程
 
 *2026-12-27 08:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂必须提早栽培新一代领袖，提升他们的领导及接班能力，确保砂政府的发展政策得以延续，并为2030年以后的发展做好准备。
 
@@ -636,7 +612,7 @@ Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhid
 
 *2026-12-27 07:02｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂政府通过增设新部门及重新整合现有部门职能，进一步明确施政方向、提升政府执行力，加速推动砂在2030年迈向高收入、先进及可持续发展的经济体。
 

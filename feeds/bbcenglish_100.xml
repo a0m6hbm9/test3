@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T18:01:34+00:00</updated>
+  <updated>2026-12-27T18:18:37+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -33,22 +33,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
     <title>Two police motorcyclists seriously injured in M40 crash</title>
-    <updated>2026-12-27T16:41:18+00:00</updated>
+    <updated>2026-12-27T18:02:59+00:00</updated>
     <content type="html"><![CDATA[<p>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
     <summary>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.</summary>
-    <published>2026-12-27T16:41:18+00:00</published>
+    <published>2026-12-27T18:02:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
     <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
-    <updated>2026-12-27T16:00:48+00:00</updated>
+    <updated>2026-12-27T18:18:37+00:00</updated>
     <content type="html"><![CDATA[<p>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
     <summary>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
-    <published>2026-12-27T16:00:48+00:00</published>
+    <published>2026-12-27T18:18:37+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
@@ -71,16 +71,6 @@
     <published>2026-12-27T15:54:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo</id>
-    <title>England faces more water restrictions this summer unless heavy rain falls</title>
-    <updated>2026-12-27T05:08:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo"/>
-    <summary>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.</summary>
-    <published>2026-12-27T05:08:33+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
     <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
     <updated>2026-12-27T13:34:38+00:00</updated>
@@ -89,6 +79,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
     <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
     <published>2026-12-27T13:34:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3x22jev7rpqo</id>
+    <title>US northeast braces for another powerful winter storm</title>
+    <updated>2026-12-27T17:48:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3x22jev7rpqo"/>
+    <summary>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.</summary>
+    <published>2026-12-27T17:48:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
@@ -171,14 +171,14 @@
     <published>2026-12-27T08:33:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko</id>
-    <title>Man in his 30s dies after Christmas Eve house fire</title>
-    <updated>2026-12-27T14:50:27+00:00</updated>
-    <content type="html"><![CDATA[<p>Firefighters rescued the man from the blaze at a home in west Belfast but he has since died in hospital.
+    <id>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo</id>
+    <title>England faces more water restrictions this summer unless heavy rain falls</title>
+    <updated>2026-12-27T05:08:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko"/>
-    <summary>Firefighters rescued the man from the blaze at a home in west Belfast but he has since died in hospital.</summary>
-    <published>2026-12-27T14:50:27+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo"/>
+    <summary>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.</summary>
+    <published>2026-12-27T05:08:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
@@ -271,6 +271,16 @@
     <published>2026-12-27T16:40:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo</id>
+    <title>'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?</title>
+    <updated>2026-12-27T18:07:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Joao Pedro marked his Chelsea return after two months out with a goal.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo"/>
+    <summary>Joao Pedro marked his Chelsea return after two months out with a goal.</summary>
+    <published>2026-12-27T18:07:23+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
     <title>Dekker stuns Doets to set up potential Littler tie</title>
     <updated>2026-12-27T16:48:58+00:00</updated>
@@ -289,15 +299,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/crpddx49058zo"/>
     <summary>An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.</summary>
     <published>2026-12-27T16:20:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o</id>
-    <title>The basketball player who has a whole tribe watching him</title>
-    <updated>2026-12-27T06:16:51+00:00</updated>
-    <content type="html"><![CDATA[<p>RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o"/>
-    <summary>RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.</summary>
-    <published>2026-12-27T06:16:51+00:00</published>
   </entry>
 </feed>

@@ -52,7 +52,7 @@ Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after tellin
 
 *2026-12-27 09:46*
 
-Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.
+Chemistry professor Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the Serbian presidency.
 
 標籤：News
 
