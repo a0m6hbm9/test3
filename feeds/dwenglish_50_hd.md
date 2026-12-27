@@ -1,3 +1,13 @@
+### Cuba's president vows 'no surrender' as US tensions rise
+
+*2026-12-27 03:43*
+
+Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.
+
+標籤：News
+
+
+---
 ### Hezbollah blocks roads to Beirut airport, flights canceled
 
 *2026-12-26 23:28*
@@ -183,16 +193,6 @@ Sheikh Hasina's Awami League party announced that she plans to return home to Ba
 *2026-12-26 04:56*
 
 An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.
-
-標籤：News
-
-
----
-### Ecuador floods and landslides kill at least 17
-
-*2026-12-26 03:09*
-
-Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.
 
 標籤：News
 

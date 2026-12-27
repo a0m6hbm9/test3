@@ -1,4 +1,30 @@
-### Hezbollah cut off airport roads in renewed protest
+### Industrial firm profits up 14.8pc in first 11 months
+
+*2026-12-27 11:32｜Tony Sabine*
+
+Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
+
+The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
+
+Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data from the National Bureau of Statistics showed on Sunday. "Rapid advances in AI have continued to unlock demand in areas including computing chips, smart terminals, automated manufacturing and basic materials, driving up rapid profit growth in the electronics industry," said Yu Weining, chief statistician of the industrial department of the statistics bureau. Profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making it the strongest-performing sector, as Beijing doubled down on advanced manufacturing as a core economic and security pillar. By contrast, profits in traditional industries such as furniture manufacturing plunged 41.7 percent for the 11 months, according to a breakdown of the bureau's data. Profits at automakers fell 28.5 percent for the period amid weakening demand at home. Export-driven industries, resilient so far, could face new challenges next year. China has confirmed a six-month extension of its trade truce with the United States, but persistent tensions over AI chips cloud the trade outlook. US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips. Strong exports have helped keep the world's second-largest economy on track to meet its 2026 growth target of between 4.5 and five percent for the entire year. At a key economic policy conference this month, policymakers pledged to promote "more balanced trade" and address weakness in domestic demand, the job market and the property sector. Industrial profit data cover firms with annual revenue of at least 20 million yuan from their main operations. (Xinhua/Reuters)
+
+
+---
+### 'Cuba will never surrender in face of US aggression'
+
+*2026-12-27 10:56*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
+
+The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
+
+Cuban President Miguel Diaz-Canel declared on Saturday that his country would not surrender in the face of aggression from the United States amid growing speculation about a possible American military operation on the island, the state-run Granma newspaper said. Tensions have risen after the US military moved at least 22 tanker aircraft to bases in Florida — just 90 miles (145 kilometres) from Cuba — over the last 24 hours, according to an analysis of flight data conducted by AFP on Saturday. "We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here," Diaz-Canel said during a meeting with municipal delegates in the central province of Villa Clara, according to Granma's website. Several US media outlets have reported in recent days that the White House and the Pentagon are drafting plans for possible action in Cuba. On Thursday, US President Donald Trump stated that he would make a decision "in the coming weeks" whether launching military operations against Cuba was necessary. Earlier this week, American armed forces conducted military exercises near Cuba, including in the vicinity of the US naval base at Guantanamo, located on the eastern tip of the island, the US Southern Command reported on Tuesday. Diaz-Canel further said that Cuba is being subjected to intense economic pressure, as well as a "psychological war and speculation about the nation's future" — to which he pledged to respond with "intelligence and serenity," Granma noted. Since January, Washington has maintained a near-total oil embargo against Cuba and has imposed sanctions on the island's institutions and officials, exacerbating a deep economic crisis that has brought the country to the brink of collapse. (AFP)
+
+
+---
+### Hezbollah cuts off airport roads in renewed protest
 
 *2026-12-27 10:31*
 
@@ -10,7 +36,7 @@ Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after
 
 
 ---
-### Congo Ebola death toll tops 7,000
+### Congo ebola death toll tops 7,000
 
 *2026-12-27 07:58*
 
@@ -1197,27 +1223,3 @@ Local shares opened higher despite American lawmakers approving tighter restrict
 *2026-12-23 10:33*
 
 Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age of 96. The lean, laconic film giant evolved from playing such legendary outsiders as the rule-breaking lawman “Dirty” Harry Callahan to an Oscar-winning run as the director of "Unforgiven,” "Million Dollar Baby” and other anguished portraits of a violent and unfathomable world. Eastwood's death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor. A television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera. As a performer, Eastwood was heir to John Wayne as the embodiment of charismatic ruggedness, muttered straight talk and frontier justice. As a filmmaker, he mastered an understated, thoughtful style that appealed to actors, critics and audiences and served him well whether the setting was the Old West (“Unforgiven”), the streets of Boston (“Mystic River”) or the island of Iwo Jima (“Flags of Our Fathers”). (AP)
-
-
----
-### Trump ponders veto on bill to curb chip exports
-
-*2026-12-23 10:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
-
-China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
-
-US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips, a day after Congress passed legislation for tighter restrictions that prompted a rebuke from Beijing. "We'll see," Trump told reporters at his Mar-a-Lago estate in Florida when asked if he would sign the legislation approved by lawmakers on Monday. "We're looking at it now. I just got it." China and the European Union both hit out at the proposed curbs, which come weeks after it was revealed that the CEO of artificial intelligence giant Nvidia, Jensen Huang, had affair with a woman who some in the US said was linked to Chinese intelligence. Beijing has strongly denied she was an intelligence asset. China on Tuesday accused the US of undermining international rules and threatened "countermeasures" after Congress passed the tighter export controls. The measures, which Congress passed unanimously this week, could endanger a fragile trade truce between the world's top two economies. EU Commission President Ursula von der Leyen also expressed concern and called for talks with Washington. Netherlands-based chips maker ASML also criticised the legislation and said it was "concerned" the restrictions could exacerbate global semiconductor shortages, "affecting companies and industries across the United States, Europe and other economies". On Tuesday, a report from The New York Times also claimed that Iran illegally accessed American chips through intermediaries in Southeast Asia. Iranian drones inspected by US intelligence contained chips made by Nvidia, the Times reported. Among the equipment identified were Jetson Thor chips, which contain Blackwell processors, some of Nvidia's most advanced AI processors. (AFP)
-
-
----
-### No new Iran plan, Trump says after meeting Eisenkot
-
-*2026-12-23 08:15*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
-
-Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
-
-US President Donald Trump said Tuesday after meeting Israel's new prime minister Gadi Eisenkot that they had "no immediate plan" for dealing with Iran following their joint offensive earlier this year. "We'll see what happens. There's no immediate plan. we're not looking for anything immediate. Iran is doing very poorly," Trump told reporters after meeting Eisenkot for the first time at his Mar-a-Lago resort. Trump said Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after former Israeli prime minister Benjamin Netanyahu, who was replaced by Eisenkot, earlier on Tuesday called for new strikes on Iran. Speaking on Gaza, Trump said it'll be up to Eisenkot to decide how to handle Hamas, but that he would support his decision to go in to disarm the Palestinian militant group if it came to that. On Syria, Trump said he expected the new Israeli leader to have good relations with Damascus. "We dropped the (US) sanctions, and that gave them a chance to breathe, and Syria is doing very well right now. Yeah, they would like to see Israel get off their land," Trump told reporters. The US leader also said he expected protests drummed up by Netanyahu against Eisenkot to "settle down." "We discussed it (the protests) for a minute and I don't think the prime minister felt very strongly about it. Look, he had a race, a very powerful race. Bibi is a respected man. And I would imagine that would all settle down," Trump said. Eisenkot in turn hailed Trump as Israel's "best friend" following the talks. "It is a true honour to be here with President Trump, the best friend of Israel. I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting," Eisenkot told reporters. Eisenkot, who took office this month, is the first Israeli prime minister Trump has worked with other than Netanyahu. Trump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters the new Israeli leader "looks like a nice man to me." "I hear he's plenty tough, too," Trump added of the former Israeli military chief. For Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump's peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues. Americans' favourable views of Israel have fallen significantly in recent years, with 42 percent expressing a favourable view in May, down from 66 percent in mid-2018, according to Reuters/Ipsos polling. Eisenkot will face the challenge of reversing that trend, said Jonathan Rynhold, a political scientist at Bar-Ilan University in greater Tel Aviv. "Netanyahu was extremely unpopular with the American public, including the American Jewish public. Eisenkot is an unknown quantity," Rynhold said. "And so he will start in a better place than Netanyahu, but he will still have to work hard to improve Israel's standing." (Agencies)

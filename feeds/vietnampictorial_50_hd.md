@@ -842,6 +842,116 @@
 
 
 ---
+### 顺化旅游——从文化目的地迈向独具特色的遗产之城
+
+*2026-12-27 11:07｜vietnam.vnanet.vn*
+
+2026年前11个月，顺化市接待游客728万人次，旅游收入达18.47万亿越盾（约合人民币47.3亿元）。顺化正通过创新举措为遗产价值注入新活力，依托古都底蕴，致力于建设保护与发展并行的特色遗产城市。
+
+旅游业继续成为顺化市经济社会发展中的一大亮点。2026年前11个月，该市预计接待游客728万人次，同比增长24.6%；其中国际游客约225万人次，增长28.3%。旅游收入达18.47万亿越盾，增长57.3%，表明旅游资源开发效能不断提升，旅游业的经济效益也呈现积极增长态势。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F14%2Fhue-mien-tinh-lang-cua-du-lich-viet-8735137-1.jpg&q=75"></div>
+
+2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发
+
+这一成果得益于遗产保护、修复和价值弘扬方面的持续投入，基础设施的改善，旅游产品的多样化以及各类文化节庆活动的举办。四季顺化艺术节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。
+
+顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。历史价值、社区文化与自然景观的交融塑造了独特魅力，为开发有深度的旅游产品提供了优势。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F20%281%29.jpg&q=75"></div><p align="center"><em>20(1).jpg</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F202.jpg&q=75"></div><p align="center"><em>Festival Huế bốn mùa cùng nhiều chương trình nghệ thuật, trải nghiệm mới góp phần đưa di sản đến gần hơn với khách quốc tế và thế hệ trẻ.</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F60.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2F27.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F03%2F46.jpg&q=75"></div>
+
+四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社
+
+除资源优势外，创新开发模式正为目的地增添新吸引力。节庆、艺术演出、互动体验与数字技术的应用，让游客不仅停留在观光层面，更能亲身探索并与遗产互动；传统艺术与当代创意的结合，也拓宽了外界接触顺化文化的渠道。
+
+这一发展方向得到了多项方针政策的有力支撑，其中包括关于发展文化的第80-NQ/TW号决议和关于发展旅游业的第26-NQ/TW号决议。顺化市坚持以人民为中心，鼓励艺人、厨师、企业和个体工商户共同参与目的地品牌建设，致力于让每一位顺化市民都成为文化大使。
+
+为保持增长势头并提升竞争力，顺化需高效开发资源、丰富产品供给、拓展客源市场并提升服务质量。越南国家旅游局局长阮重庆强调，要加强与国内主要中心城市及国际市场的航空联通；发挥遗产旅游和会奖旅游（MICE）优势，开发专题产品，打造相互衔接的旅游体验线路，旨在吸引更多游客并延长游客停留时间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fhoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046.jpg&q=75"></div>
+
+越南国家旅游局局长阮重庆。图自越通社
+
+加大对基础设施和高端住宿设施的投入、提升服务质量，也是满足高消费客群需求的重要举措。
+
+越南文化、体育与旅游部部长林氏芳清认为，顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。
+
+这一方向要求深入研究各市场尤其是国际客源的需求与特点，打造契合细分市场的产品，提升旅游人力资源质量，同时为企业和社区共同参与创造条件。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F23%2F21088adddf1349ee8b2d6d4ca4ad180e.jpg&q=75"></div>
+
+宣传推广需突出重点，紧扣产品和目标市场，运用数据评估宣传推广成效，推进数字化转型与遗产数字化，以拓宽公众接触和体验顺化文化的渠道。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F04%2Favar-thanh.png&q=75"></div><p align="center"><em>avar thanh</em></p>
+
+顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。
+
+立足遗产基础，顺化正着力挖掘会奖旅游、文化产业、美食及生态旅游等潜力领域。古都遗迹群与会议、活动设施的结合，为促进会奖旅游发展并实现客源多元化创造了空间。美术、手工艺、美食、时尚与设计有望成为重要基石，赋予文化产业及创意经济产品独特吸引力。目前，部分相关模式已在古都遗迹群内实施，有助于将创意元素融入遗产空间。
+
+美食是得到顺化政府重视的特色优势。顺化正准备申报2027年联合国教科文组织创意城市网络，申报领域为美食。此外，活态美食博物馆、顺化集市与厨房探索之旅、顺化府邸饮食、素食及禅文化等创意构想，有望打造出独具特色的体验。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fdu-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Fvna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F07%2Ffestival-hue-2024-le-hoi-am-thuc-chay-7421761.jpg&q=75"></div>
+
+美食是顺化市重点发展的旅游优势。图自越通社
+
+开展遗产经济价值评估研究也开辟了新路径。若获政府批准，遗产总经济价值（TEV）评估方案将率先在顺化古都实施，成为越南8项世界遗产系列评估项目中的首个试点，助力精准识别遗产对经济社会发展的价值与贡献。
+
+除核心遗产区外，陵姑—景阳国家旅游区正向滨海地带拓展发展空间。四季顺化艺术节以及包括越韩艺术交流项目在内的各类当代文化活动与国际交流，持续对年轻游客和外国游客保持强劲吸引力。
+
+越南文化、体育与旅游部与顺化市签署的2026—2030年文化、体育与旅游发展协调行动计划，为新阶段指明了方向，其中明确将旅游业确立为支柱经济产业。
+
+越南国家旅游局重点支持顺化推进跨区域旅游联动、打造专题产品、遴选重点市场并加强地方协作，其中重点是协同推进陵姑—景阳国家旅游区开发，力争按照《2021—2030年时期及2045年愿景越南旅游系统规划》获得认定，同时协助制作多媒体宣传内容及联动推广项目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F14%2Fvnanet_dai_noi_hue_net_co_kinh_ben_dong_song_huong_7972756.jpg&q=75"></div>
+
+顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F16.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F30.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F41.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F40.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fvnanet-201.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fvnenet.jpg&q=75"></div><p align="center"><em>Về phía thành phố, định hướng xuyên suốt là xây dựng Huế thành đô thị văn hóa, di sản, xanh, thông minh và bền vững; gắn bảo tồn bản sắc với phát triển đô thị, du lịch, dịch vụ và nâng cao chất lượng cuộc sống-TTXVN</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2Fvna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F29.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvnp.1cdn.vn%2F2026%2F12%2F08%2F54.jpg&q=75"></div>
+
+顺化市始终坚持将本市建设成为文化、遗产、绿色、智慧且可持续的城市，将文化特色保护与城市发展、旅游业、服务业发展及生活质量提升紧密结合。该市将继续发展文化产业与创意经济，提升顺化文化节（Festival Huế）品牌影响力，举办国家级和国际级文化、体育活动，并将“越南文化日”打造成年度活动。
+
+守护文化不仅是保护遗产，更是培育城市的文化气质、激活发展资源、打造可持续发展动能；保护是为了守住文化特色，弘扬是为了让遗产价值在社区中永续传承。
+
+2026年的增长数据是一个积极信号，但顺化的长远目标不仅在于吸引更多游客，更在于打造有深度、难忘的旅行体验，鼓励游客延长停留时间、深入探索。当保护与创新同行、遗产融入生活、民众成为发展主体，顺化有望进一步确立其作为越南特色遗产城市的地位，让历史价值持续为未来赋能。（完）
+
+標籤：顺化旅游——从文化目的地迈向独具特色的遗产之城
+
+
+---
 ### 培育新动能推动九龙江三角洲 可持续发展
 
 *2026-12-18 07:34｜vietnam.vnanet.vn*
@@ -992,48 +1102,6 @@
 
 
 ---
-### 拔河——连接多元文化的遗产
-
-*2026-12-09 10:50｜vietnam.vnanet.vn*
-
-千百年来，在东亚和东南亚广袤的稻田间，拔河仪式与游戏已成为独具特色的社区文化象征，凝聚着越南、韩国、柬埔寨和菲律宾四国农耕民众对繁荣富足的美好祈愿。这一由越韩柬菲四国共同申报的遗产项目，已被联合国教科文组织（UNESCO）列入《人类非物质文化遗产代表作名录》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-21-36.jpg&q=75"></div>
-
-从本质上看，拔河是一项组织形式、道具与场地都极为朴素却富含象征意义的传统活动。比赛由人数相当的两支队伍展开，双方紧握一根长绳，绳子中央系有一条红色绸带作为标记。随着口令响起，队员们使出全身力量，充分发挥技巧和纪律性，全力将红绸拉向己方一侧。这一阵阵充满活力的拉拽，不仅增强了集体意识、纪律观念和团结精神，也寄托着整个社区的美好愿望。
-
-拔河遗产的独特魅力，正源于共同的农耕文化渊源与各地独特文化特色的交融。受自然条件与风俗习惯的影响，各国形成了各具特色的实践方式，共同绘就了一幅丰富多彩、异彩纷呈的文化画卷。
-
-在越南，拔河活动广泛分布于从平原到山区的各地，不仅在京族社区中广为流传，也深深融入赫蒙族、岱依族、傣族、瑶族等其他民族的生活之中。各地形成了各具特色的拔河习俗，为民族文化遗产宝库增添了丰富的内涵。其中，老街、永福（现属富寿省）、北宁和河内四地凭借世代相传、独具特色的仪式实践，荣获联合国教科文组织的认可并被列入相关名录。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F04%2Fdsc-02164-10-23-29.jpg&q=75"></div>
-
-放眼区域，在柬埔寨，拔河仪式与游戏与洞里萨湖（大湖）周边以及吴哥世界遗产遗址群北部地区水稻种植社区的生活紧密相连。在这片佛教文化底蕴深厚的土地上，拔河已成为传统祈求丰收节庆中不可或缺的一项活动。
-
-而在菲律宾，这一文化遗产则深深扎根于壮丽的梯田景观之中。那里层层叠叠的梯田由石墙分隔，绵延起伏，蔚为壮观。伊富高省洪端镇中心的哈帕（Hapao Proper）、农古鲁南（Nungulunan）和巴昂（Baang）等社区至今仍坚持开展拔河活动，将其视为本土文化的重要组成部分，并通过这一传统习俗维系人与山林自然之间的密切联系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F04%2Fvna-potal-giao-luu-trinh-dien-di-san-van-hoa-phi-vat-the-dai-dien-cua-nhan-loai-duoc-unesco-ghi-danh-nghi-le-tro-choi-keo-co-84113844-10-27-10.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F04%2Fvna-potal-gan-ket-cong-dong-lan-toa-tinh-than-asean-tai-new-york-89599174-10-27-8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F04%2Fvna-potal-campuchia-khai-hoi-nokor-sangkranta-chao-don-tet-co-truyen-2026-8700796-1-4-10-27-6.jpg&q=75"></div>
-
-在韩国，拔河活动流传十分广泛，农业地区几乎所有城镇都会举办，尤其盛行于唐津、南海、密阳、宜宁、昌宁和三陟等地广阔平坦的平原地区。韩国拔河最引人注目的特色在于其宏大的规模和精湛的制绳技艺。当地手工艺人用稻草精心编织巨型拔河绳，并以竹子、树皮或尼龙绳加固，使每一届节庆都成为展现社区集体力量的壮观场面。
-
-事实上，这种跨越国界的文化纽带已通过一系列丰富多彩的交流活动得到充分体现。早在2013年筹备联合申报世界非物质文化遗产期间，越南与韩国便在河内共同举办了“拔河仪式与游戏”展演交流活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F04%2Fvna-potal-nghi-le-keo-co-ngoi-truyen-thong-den-tran-vu-di-san-van-hoa-phi-vat-the-dai-dien-cua-nhan-loai-130904491-38063964-10-28-53.jpeg&q=75"></div>
-
-拔河活动不仅促进了双边文化交流，还走上多边交流舞台，成为彰显东盟团结精神的象征。2024年10月，在印度新德里举行的东盟体育与家庭日活动中，这项民间游戏成为由东盟驻新德里委员会主办的活动亮点。之前，2024年6月，在美国纽约举行的东盟家庭日活动上，越南代表团牵头组织拔河活动，吸引了众多国际友人积极参与。
-
-自被联合国教科文组织列入人类非物质文化遗产代表作名录十余年来，拔河仪式与游戏不仅得到越柬菲韩四国相关社区的珍视和保护，成为世代相传的宝贵文化遗产，而且日益成为增进各国人民友谊、促进文化交流的重要桥梁。
-
-文/越南画报 通善 图/通善 越通社
-
-標籤：拔河——连接多元文化的遗产
-
-
----
 ### 活力胡志明市——Vibrant Ho Chi Minh City 助力胡志明市品牌走向世界
 
 *2026-12-26 10:11｜vietnam.vnanet.vn*
@@ -1112,6 +1180,28 @@
 
 
 ---
+### 满载新春祝福的舰船启航赴长沙特区
+
+*2026-12-27 11:07｜vietnam.vnanet.vn*
+
+12月25日，越南海军第四区司令部在庆和省金兰军港举行欢送仪式，送行赴长沙特区向军民拜年的工作代表团。
+
+今年，海军第四区司令部的舰船继续运载数百吨物资和年货前往长沙特区各岛屿，保障丁未年春节期间驻岛军民的生活需求。
+
+除日常生活必需品外，全国各地方、企业和民众还向驻岛军民送去大量春节慰问品。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F27%2F227-11-7-1.png&q=75"></div>
+
+兴安省文江乡党委、政府和人民向长沙特区赠送的春节金橘。图自越通社 Facebook Twitter 打印 Copy link
+
+庆和省人民委员会副主席阮清河在欢送仪式上强调，赴长沙特区各岛走访慰问军民、送上春节慰问品，充分体现了陆地与远海岛屿之间的紧密联系。庆和省党委、政府和人民始终是各岛军民的坚强后盾和精神支柱，支持他们安心履职，为捍卫祖国海洋和岛屿主权作出贡献。
+
+越南海军军种政委阮安峰中将强调，此次向长沙运送物资和春节慰问品，充分体现了党、国家、国防部以及全国人民和海外侨胞对海洋岛屿的关心与支持。他相信，全体干部、战士将坚定信念、齐心协力，迎难而上，确保工作代表团安全抵达长沙，顺利完成各项任务。（完）
+
+標籤：满载新春祝福的舰船启航赴长沙特区
+
+
+---
 ### 著名舞蹈诗剧《只此青绿》首次亮相越南
 
 *2026-12-25 07:43｜vietnam.vnanet.vn*
@@ -1169,24 +1259,6 @@
 访问期间，两位夫人还共同出席“2026年越南文化日”活动开幕式，参观“越南文化色彩”展览。泰国总理阿努廷·参威拉军也出席了相关活动，体现了泰方对泰越关系及文化外交活动的重视。 12月23日，两位夫人共同参观泰国国家博物馆，听取有关泰国历史、文化特色和传统艺术的介绍，了解东南亚地区特别是越南与泰国在传统手工艺领域的文化相似之处与交融。（完）
 
 標籤：吴芳璃夫人访问泰国 促进文化交流、增进越泰友谊
-
-
----
-### 《山水同鸣》中越友好音乐会颂扬越中友谊
-
-*2026-12-23 08:53｜vietnam.vnanet.vn*
-
-《山水同鸣》中越友好音乐会21日晚在河内还剑湖剧院举行。越共中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，国会常务副主席杜文战，公安部长梁三光大将，外交部长黎怀忠，中共中央政治局常委、全国政协主席王沪宁，中国驻越南大使何炜等越中双方领导代表参加活动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F123-8-49-13.png&q=75"></div>
-
-《山水同鸣》中越友好音乐会在河内还剑湖剧院举行。图自越通社
-
-以越中两国山河之美、人文风貌、历史传统与文化底蕴为灵感，《山水同鸣》在西方交响乐精髓与东方传统艺术价值相融合的基础上打造而成。演出汇聚了来自还剑湖剧院、中国国家大剧院以及越南国家音乐学院的艺术家同台献艺。
-
-据主办方介绍，《山水同鸣》中越友好音乐会为越中两国艺术家提供了相聚交流、互学互鉴、深化表演艺术领域专业合作的契机。该活动通过音乐语言传递两国人民之间的友谊、纽带与相互理解，助力促进两国文化交流，进一步深化越中友好关系。（完）
-
-標籤：《山水同鸣》中越友好音乐会颂扬越中友谊
 
 
 ---

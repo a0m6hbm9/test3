@@ -6,14 +6,6 @@ Levy, who killed two women and raped a third while on bail for other offences, w
 
 
 ---
-### Finland accuses Russia of new airspace violation, days after shooting down suspected missile
-
-*2026-12-26 16:48*
-
-Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
-
-
----
 ### Hezbollah's top military commander targeted in air strike, Israel says
 
 *2026-12-27 00:38*
@@ -22,19 +14,27 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 
 ---
+### Scores injured as Pro-Netanyahu protesters clash with Israeli police
+
+*2026-12-27 00:40*
+
+Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
+
+
+---
+### Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+
+*2026-12-26 16:48*
+
+Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
+
+
+---
 ### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
 
 *2026-12-26 16:34*
 
 The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
-
-
----
-### Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
-
-*2026-12-26 13:05*
-
-His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
 
 
 ---
@@ -86,6 +86,14 @@ The landslide in the Mandeh area caused power outages and damage to roads and ve
 
 
 ---
+### Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
+
+*2026-12-26 13:05*
+
+His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
+
+
+---
 ### Fire crews called after Royal Navy warship HMS Glasgow takes on water
 
 *2026-12-26 16:57*
@@ -115,14 +123,6 @@ A first look at what is dominating Sunday's front page headlines.
 *2026-12-26 00:00*
 
 The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
-
-
----
-### Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria
-
-*2026-12-26 20:45*
-
-The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-26T23:28:00+00:00</updated>
+  <updated>2026-12-27T03:43:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf</id>
+    <title>Cuba's president vows 'no surrender' as US tensions rise</title>
+    <updated>2026-12-27T03:43:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.
+</p>]]></content>
+    <link href="https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.</summary>
+    <category term="News"/>
+    <published>2026-12-27T03:43:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf</id>
     <title>Hezbollah blocks roads to Beirut airport, flights canceled</title>
@@ -218,17 +229,6 @@
     <summary>An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.</summary>
     <category term="News"/>
     <published>2026-12-26T04:56:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ecuador floods and landslides kill at least 17</title>
-    <updated>2026-12-26T03:09:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.</summary>
-    <category term="News"/>
-    <published>2026-12-26T03:09:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf</id>

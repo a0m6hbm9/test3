@@ -1,4 +1,30 @@
-### Hezbollah cut off airport roads in renewed protest
+### Industrial firm profits up 14.8pc in first 11 months
+
+*2026-12-27 11:32｜Tony Sabine*
+
+Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
+
+The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
+
+Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, data from the National Bureau of Statistics showed on Sunday. "Rapid advances in AI have continued to unlock demand in areas including computing chips, smart terminals, automated manufacturing and basic materials, driving up rapid profit growth in the electronics industry," said Yu Weining, chief statistician of the industrial department of the statistics bureau. Profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making it the strongest-performing sector, as Beijing doubled down on advanced manufacturing as a core economic and security pillar. By contrast, profits in traditional industries such as furniture manufacturing plunged 41.7 percent for the 11 months, according to a breakdown of the bureau's data. Profits at automakers fell 28.5 percent for the period amid weakening demand at home. Export-driven industries, resilient so far, could face new challenges next year. China has confirmed a six-month extension of its trade truce with the United States, but persistent tensions over AI chips cloud the trade outlook. US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips. Strong exports have helped keep the world's second-largest economy on track to meet its 2026 growth target of between 4.5 and five percent for the entire year. At a key economic policy conference this month, policymakers pledged to promote "more balanced trade" and address weakness in domestic demand, the job market and the property sector. Industrial profit data cover firms with annual revenue of at least 20 million yuan from their main operations. (Xinhua/Reuters)
+
+
+---
+### 'Cuba will never surrender in face of US aggression'
+
+*2026-12-27 10:56*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
+
+The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
+
+Cuban President Miguel Diaz-Canel declared on Saturday that his country would not surrender in the face of aggression from the United States amid growing speculation about a possible American military operation on the island, the state-run Granma newspaper said. Tensions have risen after the US military moved at least 22 tanker aircraft to bases in Florida — just 90 miles (145 kilometres) from Cuba — over the last 24 hours, according to an analysis of flight data conducted by AFP on Saturday. "We are fully aware of the challenges we are facing and the latent danger of aggression against the country — a scenario for which we have been preparing — because there will be no surrender and no surprises here," Diaz-Canel said during a meeting with municipal delegates in the central province of Villa Clara, according to Granma's website. Several US media outlets have reported in recent days that the White House and the Pentagon are drafting plans for possible action in Cuba. On Thursday, US President Donald Trump stated that he would make a decision "in the coming weeks" whether launching military operations against Cuba was necessary. Earlier this week, American armed forces conducted military exercises near Cuba, including in the vicinity of the US naval base at Guantanamo, located on the eastern tip of the island, the US Southern Command reported on Tuesday. Diaz-Canel further said that Cuba is being subjected to intense economic pressure, as well as a "psychological war and speculation about the nation's future" — to which he pledged to respond with "intelligence and serenity," Granma noted. Since January, Washington has maintained a near-total oil embargo against Cuba and has imposed sanctions on the island's institutions and officials, exacerbating a deep economic crisis that has brought the country to the brink of collapse. (AFP)
+
+
+---
+### Hezbollah cuts off airport roads in renewed protest
 
 *2026-12-27 10:31*
 
@@ -10,7 +36,7 @@ Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after
 
 
 ---
-### Congo Ebola death toll tops 7,000
+### Congo ebola death toll tops 7,000
 
 *2026-12-27 07:58*
 
@@ -583,27 +609,3 @@ Bethlehem celebrated Christmas on Thursday with hopes for a better future, after
 Crowd-control measures have been implemented at West Kowloon Cultural District. Photo: RTHK
 
 Both locals and tourists were out and about on Christmas Eve, soaking up the festive atmosphere at various party hotspots around town. A tourist from Guangxi, who visited the Tsim Sha Tsui harbourfront, said she opted to celebrate Christmas in Hong Kong because of the strong holiday spirit here. She said she was impressed by decorations in the city, such as Christmas trees, bells and ribbons. Local residents were also among those soaking up the festive atmosphere. A mother of two said her daughters were excited to celebrate the holiday season. “The Christmas lights in Tsim Sha Tsui are famous, and the views of Victoria Harbour are beautiful too, so we came to soak up the atmosphere,” she said. “The kids are having fun, and we adults are happy too. “Later we will go for a buffet, and then enjoy the lights before heading to The Peak.” A man who dressed up as Santa Claus said he hopes to create wonderful childhood memories for his son. At West Kowloon Cultural District, crowd-control measures were in place. People were told to enter the area via Museum Drive through Exit E4 of MTR Kowloon Station, while those leaving may head to Kowloon or Austin station via the Artist Square Bridge or Museum Drive, or take a ferry to Hong Kong Island.
-
-
----
-### Dutch court sees Meta glasses as eyesore
-
-*2026-12-24 21:34*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882760_1_20261224213422.jpg&q=75"></div>
-
-Mark Zuckerberg tries on Meta smart glasses at the company's headquarters in California in September. File photo: Reuters
-
-A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Bans, smart glasses that were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7 million of the AI-powered devices being sold last year. Meta also makes smart glasses in partnership with Oakley. In a written summary of its findings in the case brought by Dutch privacy and consumer groups, the Amsterdam court said that it is “sufficiently plausible that the glasses are also used to record others unnoticed and that the glasses can thereby lead to large-scale and structural unlawful infringement of personal privacy”. It added that the choice of some people to wear Meta glasses means that others must consider the possibility “that any normal-looking pair of glasses might be Meta glasses”. The court said that means “people can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core.” The ruling banned Meta from selling the glasses in the Netherlands and also ordered it not to “process or use recordings of individuals residing in the Netherlands for the purpose of training AI models”. If Meta fails to comply, it faces fines of 100,000 euros (US$107,000) per day, starting January 18, up to a maximum of 10 million euros (US$10.7 million). Robbert Hoving, executive director at Offlimits, one of the groups that brought the case, called the ruling “fantastic news for all of us. The court makes it very clear that tech companies are not above the law." In a reaction emailed to The Associated Press, Meta vowed to appeal, saying the court's findings were “based on an incorrect assessment of how our products and privacy protections work”. It added that the glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations”, including the European Union's General Data Protection Regulation. Meta, the company behind Facebook, WhatsApp and Instagram, says it encourages respect for privacy and advises customers on how to use the glasses responsibly. Meta's CEO Mark Zuckerberg believes that wearables such as glasses will eventually replace smartphones as the primary way people interact with technology. At the company's annual Connect conference in September, Meta unveiled updates to its smart glasses and virtual reality goggles, which let people control their interfaces using their voice, eyes and hand and finger movements. In October, Norway’s government proposed that the nation’s parliament enact a temporary ban on Meta’s glasses in places like healthcare facilities, or fitness centres with changing rooms and showers. A major focus for Norwegian authorities is spaces where children gather – such as schools, kindergartens, playgrounds and youth clubs. The government, however, noted that it was not proposing a total ban such as the one imposed by the Dutch court and said such devices should still be allowed in some places and for private use. Hans Anders, a prominent eyewear retailer in the Netherlands, suspended sales of the Ray-Ban Meta glasses earlier this year, well before Thursday's ruling. “This decision follows the ongoing public and political debate surrounding smart glasses and the questions being raised about the conditions under which this technology can be used,” Hans Anders said in a statement. (AP)
-
-
----
-### Russia-Ukraine truce appears to hold
-
-*2026-12-24 21:10*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882756_1_20261224211047.jpg&q=75"></div>
-
-An apartment building in Zaporizhzhia, Ukraine, is damaged by a Russian drone strike before the ceasefire comes into effect. Photo: Reuters
-
-A truce between Ukraine and Russia appeared to be holding on most parts of the front line as of Thursday afternoon, although some violations were being recorded, Ukrainian President Volodymyr Zelensky said. "As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day. The situation remains calm in most sectors of the front line. Unfortunately, however, violations by the Russian side are also being recorded," Zelensky said on X. The Kremlin said it had not discussed prolonging the Christmas ceasefire in Ukraine, following calls for an extension from Zelensky and European leaders. "There have been no discussions on this matter. We have taken note of a statement on the subject. But we are operating on the assumption that three ceasefires have been agreed upon: Catholic Christmas, New Year's Day, and Orthodox Christmas. No other decisions have been made," Russian presidential spokesman Dmitry Peskov told reporters. Five European powers and the European Union said the Christmas truce offered a "unique" chance to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. "This represents a unique opportunity to move towards a more permanent peace," said a joint statement by the leaders of France, Italy, Germany, Poland and the UK along with the EU's top officials, as the first of three 48-hour ceasefires planned over the year-end period took effect. "We therefore call for the establishment of a full and continuous ceasefire, on land, in the sky and at sea, spanning the whole holiday period from December 24th to January 8th. This ceasefire could be further extended," they said. In an accompanying post on social media, EU chief Ursula von der Leyen called for the ceasefire to be "fully respected". "Now we expect Russia to honour its commitment," she wrote. "We hope this can end the appalling strikes Ukraine has again suffered yesterday." In another development, Ukraine has received the bodies of 251 presumed soldiers in an exchange with Russia, Ukrainian authorities said. Russia received the bodies of 22 soldiers in return, Russian military journalist Alexander Kots said on Telegram. Ukraine and Russia have exchanged thousands of prisoners of war, as well as war dead, since the war began in February 2022. (Reuters)

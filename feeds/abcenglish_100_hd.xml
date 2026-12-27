@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T02:36:05+00:00</updated>
+  <updated>2026-12-27T03:50:03+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112</id>
+    <title>Newcombe says de Minaur can crack world's top four</title>
+    <updated>2026-12-27T03:50:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112"/>
+    <summary>Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.</summary>
+    <category term="Tennis"/>
+    <category term="Sport"/>
+    <published>2026-12-27T03:50:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/kangaroo-lake-closed-police-search-for-missing-kayaker-victoria/107538946</id>
+    <title>'Grave fears' for kayaker who went missing on Boxing Day</title>
+    <updated>2026-12-27T03:37:02+00:00</updated>
+    <author>
+      <name>Jean Bell</name>
+    </author>
+    <content type="html"><![CDATA[<p>It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/kangaroo-lake-closed-police-search-for-missing-kayaker-victoria/107538946"/>
+    <summary>It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="Police"/>
+    <published>2026-12-27T03:37:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944</id>
-    <title>Bunnings data breach could be larger than first thought, email suggests</title>
+    <title>Bunnings email raises possibility data breach is larger than first thought</title>
     <updated>2026-12-27T02:36:05+00:00</updated>
     <author>
       <name>Dan Harrison</name>
@@ -56,10 +83,10 @@
     <author>
       <name>Scout Wallen</name>
     </author>
-    <content type="html"><![CDATA[<p>Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.
+    <content type="html"><![CDATA[<p>Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"/>
-    <summary>Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.</summary>
+    <summary>Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.</summary>
     <category term="Cyber Crime"/>
     <category term="Consumer Protection"/>
     <category term="Cyber Security"/>
@@ -67,7 +94,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238</id>
-    <title>What Darwin's deeply rooted love for its banyan trees can teach us about survival</title>
+    <title>Nature's air-con and a spiritual guide: Inside the secret life of banyan trees</title>
     <updated>2026-12-27T01:00:35+00:00</updated>
     <author>
       <name>Ruby Vella</name>
@@ -208,15 +235,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702</id>
-    <title>Live: Cummins reaches half-century as Aussie tail battles after lunch</title>
+    <title>Live: Australia hunting quick wickets after being rolled for 228</title>
     <updated>2026-12-26T22:42:23+00:00</updated>
     <author>
       <name>Chris De Silva and Henry Hanson</name>
     </author>
-    <content type="html"><![CDATA[<p>Pat Cummins continues to battle hard with the bat as wickets fall around him on day two of the Boxing Day Test against New Zealand. Follow live.
+    <content type="html"><![CDATA[<p>Australia is desperate for an early breakthrough after Rachin Ravindra took four wickets to end the hosts' first innings on 228. Follow live.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702"/>
-    <summary>Pat Cummins continues to battle hard with the bat as wickets fall around him on day two of the Boxing Day Test against New Zealand. Follow live.</summary>
+    <summary>Australia is desperate for an early breakthrough after Rachin Ravindra took four wickets to end the hosts' first innings on 228. Follow live.</summary>
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-26T22:42:23+00:00</published>
@@ -244,7 +271,7 @@
     <title>'Break a leg': Nathan Cleary and Mary Fowler announce engagement</title>
     <updated>2026-12-26T22:08:50+00:00</updated>
     <author>
-      <name>Shannon Corvo</name>
+      <name>Shannon Corvo and Nandini Dhir</name>
     </author>
     <content type="html"><![CDATA[<p>Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
 </p>]]></content>
@@ -292,6 +319,7 @@
     <link href="https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206"/>
     <summary>The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.</summary>
     <category term="Film Industry"/>
+    <category term="Movies"/>
     <published>2026-12-26T21:10:42+00:00</published>
   </entry>
   <entry>
@@ -341,31 +369,5 @@
     <category term="Grain Growing"/>
     <category term="Climate Change"/>
     <published>2026-12-26T20:59:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678</id>
-    <title>England suffer injury scare as Root goes off on opening day against South Africa</title>
-    <updated>2026-12-26T20:57:12+00:00</updated>
-    <content type="html"><![CDATA[<p>An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678"/>
-    <summary>An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-26T20:57:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624</id>
-    <title>Lightning strike knocks out Sydney Hobart hopeful, as Tribeca Loyal leads fleet</title>
-    <updated>2026-12-26T20:34:58+00:00</updated>
-    <author>
-      <name>Adam Langenberg</name>
-    </author>
-    <content type="html"><![CDATA[<p>Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624"/>
-    <summary>Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.</summary>
-    <category term="Sailing"/>
-    <published>2026-12-26T20:34:58+00:00</published>
   </entry>
 </feed>

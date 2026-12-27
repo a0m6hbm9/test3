@@ -1,4 +1,24 @@
-### Bunnings data breach could be larger than first thought, email suggests
+### Newcombe says de Minaur can crack world's top four
+
+*2026-12-27 03:50*
+
+Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.
+
+標籤：Tennis、Sport
+
+
+---
+### 'Grave fears' for kayaker who went missing on Boxing Day
+
+*2026-12-27 03:37｜Jean Bell*
+
+It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.
+
+標籤：Accidents and Emergency Incidents、Police
+
+
+---
+### Bunnings email raises possibility data breach is larger than first thought
 
 *2026-12-27 02:36｜Dan Harrison*
 
@@ -32,13 +52,13 @@ Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-f
 
 *2026-12-27 01:41｜Scout Wallen*
 
-Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.
+Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.
 
 標籤：Cyber Crime、Consumer Protection、Cyber Security
 
 
 ---
-### What Darwin's deeply rooted love for its banyan trees can teach us about survival
+### Nature's air-con and a spiritual guide: Inside the secret life of banyan trees
 
 *2026-12-27 01:00｜Ruby Vella*
 
@@ -138,11 +158,11 @@ ACT police say two schools in Canberra's south have been broken into and extensi
 
 
 ---
-### Live: Cummins reaches half-century as Aussie tail battles after lunch
+### Live: Australia hunting quick wickets after being rolled for 228
 
 *2026-12-26 22:42｜Chris De Silva and Henry Hanson*
 
-Pat Cummins continues to battle hard with the bat as wickets fall around him on day two of the Boxing Day Test against New Zealand. Follow live.
+Australia is desperate for an early breakthrough after Rachin Ravindra took four wickets to end the hosts' first innings on 228. Follow live.
 
 標籤：Cricket、Sport
 
@@ -160,7 +180,7 @@ Music has been a constant in his life, but the way Townsend understands his plac
 ---
 ### 'Break a leg': Nathan Cleary and Mary Fowler announce engagement
 
-*2026-12-26 22:08｜Shannon Corvo*
+*2026-12-26 22:08｜Shannon Corvo and Nandini Dhir*
 
 Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
 
@@ -194,7 +214,7 @@ Authorities say extreme heat and gusty winds will put lives at risk if a fire br
 
 The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.
 
-標籤：Film Industry
+標籤：Film Industry、Movies
 
 
 ---
@@ -225,23 +245,3 @@ Despite recently losing the personal data of 70,000 customers, the hardware gian
 While El Niño is a reliable rainfall predictor for the eastern states, it's an unreliable barometer when it comes to South Australia.
 
 標籤：Weather Phenomena、Grain Growing、Climate Change
-
-
----
-### England suffer injury scare as Root goes off on opening day against South Africa
-
-*2026-12-26 20:57*
-
-An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.
-
-標籤：Cricket、Sport
-
-
----
-### Lightning strike knocks out Sydney Hobart hopeful, as Tribeca Loyal leads fleet
-
-*2026-12-26 20:34｜Adam Langenberg*
-
-Defending line honours champion Tribeca Loyal is leading the Sydney Hobart fleet as the yachts make their way along the New South Wales south coast.
-
-標籤：Sailing
