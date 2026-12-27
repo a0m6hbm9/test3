@@ -2,7 +2,7 @@
 
 *2026-12-22 03:05｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Ff9MCPQtQXZq8x56vA&q=75"></div>
 
 蒙通社乌兰巴托12月22日电， 2026年，蒙古国国家队共有216名运动员，在51名教练员的指导下，参加冬季、夏季及残疾人体育项目等26个运动项目的训练和备战工作。全年，国家队运动员参加了包括世界锦标赛、亚洲锦标赛、亚运会、大满贯赛、大奖赛等在内的54项国际赛事，共获得165枚奖牌。
 
@@ -22,7 +22,7 @@
 
 *2026-12-21 08:08｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FdACiWiPmrgpDE2Cr8&q=75"></div>
 
 蒙通社乌兰巴托12月21日电， 将于2026年12月21日至12月27日举行的活动目录：
 
@@ -84,7 +84,7 @@
 
 *2026-12-26 06:49｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FesKBbQKJZvs4nXkfF&q=75"></div>
 
 据蒙通社驻色楞格省记者报道， 蒙古国前任总统倡议实施的“十亿棵树”国家行动框架下，色楞格省今年进一步加大植树造林和森林恢复工作力度，在全省11个县的2120公顷土地上种植了超过530万株树苗。
 
@@ -104,7 +104,7 @@
 
 *2026-12-25 10:48｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F77pPiGkeAkBkDtnZ6&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 12月23日，蒙古国外长巴·巴特策策格会见了即将结束任期的日本驻蒙古国大使井川原贤。
 
@@ -124,7 +124,7 @@
 
 蒙通社乌兰巴托12月25日电，“巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fgt2u9ccARudzjDEFZ&q=75"></div>
 
 “巴嘎诺尔”股份公司计划于2027年开采495万吨煤炭，实现2913亿图格里克的营业收入。与此同时，公司表示，计划将土壤剥离量减少7.5%，控制在1980万立方米。
 
@@ -140,7 +140,7 @@
 
 蒙通社乌兰巴托12月25日电，据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。 期间，外交部长巴特策策格强调，发展与中国的友好关...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F5Rx4r5KdZ7nmAaXuD&q=75"></div>
 
 据外交部新闻办消息，蒙古国外交部长巴·巴特策策格于12月25日向蒙古国驻中国呼和浩特总领事特·扎纳巴扎尔颁发了领事证书。
 
@@ -154,7 +154,7 @@
 
 *2026-12-25 03:14｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FBaBkZfnii6h9WvEgx&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 据外交部新闻办消息，12月24日，蒙古国外交部举行了以明·杭达多尔济命名的纪念堂揭幕仪式。杭达多尔济是蒙古国著名政治家、蒙古现代外交事业的奠基人之一，也是蒙古国首任外交部长，曾获和硕亲王封号。
 
@@ -174,7 +174,7 @@
 
 *2026-12-25 02:07｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fgt2u9ccARudzjDEFZ&q=75"></div>
 
 蒙通社乌兰巴托12月25日电， 据政府新闻办消息，蒙古国总理尼·乌其日勒于12月24日会见了国内企业代表，就增加国内制造业产品出口、扩大进入国外市场的机遇，以及消除企业经营活动中面临的障碍等问题进行交流。
 
@@ -190,7 +190,7 @@
 
 *2026-12-24 08:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fgt2u9ccARudzjDEFZ&q=75"></div>
 
 蒙通社乌兰巴托12月24日电， 蒙古国经济发展部认定，“成吉思汗”国家博物馆已全面满足被评定为科研机构的各项考核标准，并于12月23日正式授予其“科研机构”资格认证。
 
@@ -212,7 +212,7 @@
 
 *2026-12-24 07:23｜Myagmardulam S*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fgt2u9ccARudzjDEFZ&q=75"></div>
 
 蒙通社乌兰巴托12月24日电， 为纪念蒙古帝国建立820周年暨窝阔台汗诞辰840周年，以“蒙古帝国大汗窝阔台”为主题的学术研讨会于12月22日在乌兰巴托市举行。
 
@@ -238,7 +238,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSa4cMs2kuB7BQcJAj&q=75"></div>
 
 蒙古国政府于2026年12月23日的例行会议上决定，自2027年1月1日起，重新调整并上调国家队运动员、教练员及队医的工资。
 
@@ -254,7 +254,7 @@
 
 蒙通社乌兰巴托12月24日电，蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FesKBbQKJZvs4nXkfF&q=75"></div>
 
 蒙古国文化使者、蒙古族口簧琴协会主席宾·纳仁德勒格尔荣获蒙古国旅游协会颁发的“金星奖”。
 
@@ -268,7 +268,7 @@
 
 *2026-12-24 02:34｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2FSZFQQq5WZLA5sb9ho&q=75"></div>
 
 蒙通社乌兰巴托12月24日电， 蒙古国政府在12月23日召开的会议上决定，自2027年1月1日起至2030年1月1日止，将外接电源充电式混合动力汽车及纯电动汽车的特别消费税税率调整为《特别消费税法》第6.3条规定税额的0%；自2030年1月1日起，税率调整为规定税额的50%。
 
@@ -284,7 +284,7 @@
 
 *2026-12-23 09:33｜lkhavgadulam*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fgt2u9ccARudzjDEFZ&q=75"></div>
 
 蒙通社乌兰巴托12月23日电， “ToyArt Studio”创始人扎·娜木图雅在匈牙利首都布达佩斯开设了个人艺术画廊，并以蒙古画家巴·奥特贡图布登的部分代表作品举办了首场画展。
 
@@ -308,7 +308,7 @@
 
 蒙通社乌兰巴托12月23日电，据蒙通社驻东戈壁省记者报道，大戈壁保护区管理局于12月21日在边境地区开展了野生动物监测工作。监测结果显示，由于大戈壁保护区“B区”今年冬季气候条件较为温和，在限制区和保...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2F3y37EbvtuNEZFozQ9&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcontent.plugins.erxes.io%2Fpublic%2Ffiles%2F8573c26215d0c1b2b7339652%2Fgt2u9ccARudzjDEFZ&q=75"></div>
 
 据蒙通社驻东戈壁省记者报道，大戈壁保护区管理局于12月21日在边境地区开展了野生动物监测工作。监测结果显示，由于大戈壁保护区“B区”今年冬季气候条件较为温和，在限制区和保护区内的蒙古野驴、鹅喉羚数量较多，同时还观察到黄羊进入该区域觅食。
 

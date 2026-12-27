@@ -444,7 +444,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 第四，积极促进经贸与人文联通。中国连续多年保持越南最大贸易伙伴地位；2025年中国游客赴越南超过530万人次，是越南最大外国游客来源国；越南榴莲对华出口达30亿美元，超过泰国成为中国最大的榴莲进口供应源。越南在湄澜合作专项基金支持下已实施农村供水、流域治理、大坝安全监测、水文观测等70余个合作项目，惠及九龙江平原等广大地区民众。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/t5C6ZPQ4dVHYvlAgxnhAois4I5ce0DSsu-RLf4dt204loaQp389nPjcEwt9gD-oTbmUIT85rVA1B4M3WbTqmYvKMyUlyrQ3NlpnImO9R8zZFd6z5oYX8eHk3s0wsDTDjc92lIaS74ShNh_dv8VrexIJqwVenhUHOPaiY_CQNrsiSGnp8hHXUU9SQRnFTC8yK/vnanet_potal-viet-nam-va-quang-tay-trung-quoc-co-nhieu-tiem-nang-de-tang-cuong-hon-nua-su-ket-noi-9247703.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Ft5C6ZPQ4dVHYvlAgxnhAois4I5ce0DSsu-RLf4dt204loaQp389nPjcEwt9gD-oTbmUIT85rVA1B4M3WbTqmYvKMyUlyrQ3NlpnImO9R8zZFd6z5oYX8eHk3s0wsDTDjc92lIaS74ShNh_dv8VrexIJqwVenhUHOPaiY_CQNrsiSGnp8hHXUU9SQRnFTC8yK%2Fvnanet_potal-viet-nam-va-quang-tay-trung-quoc-co-nhieu-tiem-nang-de-tang-cuong-hon-nua-su-ket-noi-9247703.jpg.avif&q=75"></div>
 
 广西社会科学院越南研究所所长陈红升研究员
 
@@ -462,7 +462,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 20:50*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg&q=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
 
 据越通社报道，据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -488,7 +488,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 气象部门预测，明天（12月28日），南部地区大范围天气晴朗，最高气温普遍为31至34摄氏度。然而，受增强冷空气向南深入扩散影响，晚间及明日清晨气温仍将维持在较低水平。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-6747.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-6747.jpeg&q=75"></div>
 
 胡志明市市民清晨穿上外套。图：黄朝
 
@@ -500,7 +500,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 国家气象水文预报中心预测，下周初北部地区大范围寒冷天气仍将持续。在河内，清晨最低气温普遍为11至13摄氏度，中午最高气温为18至19摄氏度。下周，北部多日天气晴朗、干燥。从12月30日前后起，北部地区气温将有所回升，但升温趋势较为缓慢。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-1-1430.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-1-1430.jpg&q=75"></div>
 
 12月27日上午，河内天空出现奇特的云带。图：阮清春
 
@@ -518,7 +518,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 越南税务局212月5日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg&q=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
@@ -554,7 +554,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 随着咖啡采收季逐渐接近尾声，农民尚未急于出售咖啡，期待价格继续上涨，推动咖啡价格延续回升势头。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/thu-hoach-ca-phe-2730.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>嘉莱省咖啡采收作业。资料图：武生／越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fthu-hoach-ca-phe-2730.jpg&q=75"></div><p align="center"><em>嘉莱省咖啡采收作业。资料图：武生／越通社</em></p>
 
 越南咖啡—可可协会（VICOFA）预测，越南咖啡采收季将于2027年1月中旬（农历春节前）结束。由于天气晴朗干燥，农民主要采用日晒方式干燥咖啡豆，无须频繁烘干，有助于确保咖啡品质。
 
@@ -574,7 +574,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 18:15*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg&q=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
 
 据越通社报道，据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 
@@ -594,7 +594,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 17:45*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-1-1407.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年越南经济十大经济新闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-1-1407.jpg&q=75"></div><p align="center"><em>2026年越南经济十大经济新闻回顾</em></p>
 
 据越通社报道，革新深化、基建提速、外资加码等，2026年越南经济有哪些不可错过的瞬间？越通社评选2026年十大经济新闻为读者快速复盘这一年的关键转折与亮眼成绩。
 
@@ -608,7 +608,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 越南时间12月15日凌晨，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束《越美互惠、公平与平衡贸易协定》内容谈判的联合声明。这是具有特别重要意义的里程碑，为双边合作奠定了稳定、长远的框架，兼顾双方正当利益并契合各自发展条件，为越美全面战略伙伴关系作出积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2-626.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2-626.jpg&q=75"></div>
 
 位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。图自越通社
 
@@ -886,7 +886,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 在出口方面，越南5%碎米率大米报价为每吨465至475美元，较上周每吨470至480美元略有下降。各贸易商指出，受节日假期影响，市场交易相当淡静。胡志明市一名贸易商补充说，菲律宾买家目前尚未签订新合同，仅接收此前已签订合同的货物。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/gia-gao-4892.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fgia-gao-4892.jpeg&q=75"></div>
 
 与此同时，印度大米出口价格维持稳定，接近21个多月来的最高水平；受圣诞节和新年假期影响，亚洲大多数主要稻米交易中心的市场活动仍然淡静。
 
@@ -910,7 +910,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 12月27日，胡志明市青年工人辅助中心与铃春坊越南祖国阵线委员会联合举办“青年工人及劳动者生育健康照护日”活动，服务对象包括铃中出口加工区及铃春坊的青年工人和劳动者。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_14/ngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_14%2Fngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
 
 胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
 
@@ -1316,7 +1316,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -1628,7 +1628,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9639-4240-1999.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
 
 这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
 
@@ -1682,7 +1682,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 2027年起实施的新人口政策，重点鼓励生育两个孩子，支持婚前健康检查、产前筛查及老年人照护。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/muc-sinh-thap-8948jpg-2717.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fmuc-sinh-thap-8948jpg-2717.jpg&q=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
 
 据越南卫生部人口局称，2026年越南总和生育率预计为每名妇女生育1.90个孩子，低于2.1个孩子的更替水平生育率。在生育率下降的背景下，多个地方已出台支持女性生育的政策。
 
@@ -1692,7 +1692,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 根据新规定，若村、乡当年生育的女性中，至少60%生育两个孩子以上，并连续3年保持这一比例，即可获得鼓励和支持。若连续保持5年，补助标准将更高。负责符合上述标准地区的人口工作协作者也属于支持对象。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vowklcvo/2026_12_24/img-8012-2-4335.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvowklcvo%2F2026_12_24%2Fimg-8012-2-4335.jpg.webp&q=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
 
 另一项新内容是将婚前健康咨询和检查指标纳入鼓励政策。根据规定，若一个乡连续3年达到婚前接受健康咨询和检查的男女比例不低于90%，即可获得补助。
 
@@ -1958,7 +1958,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 据越通社报道，开放40年后，越南旅游业已发展成为全球增长最快的旅游目的地之一。2026年前11个月，越南接待国际游客近2160万人次，并第七次荣获“世界领先遗产目的地”称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/1-potal-da-nang-hut-khach-voi-chuoi-trai-nghiem-dip-quoc-khanh-5882.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>游客参观岘港著名的金桥。图：越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2F1-potal-da-nang-hut-khach-voi-chuoi-trai-nghiem-dip-quoc-khanh-5882.jpg&q=60"></div><p align="center"><em>游客参观岘港著名的金桥。图：越通社发</em></p>
 
 1960年成立时，整个旅游行业仅有9家酒店，共152间客房。随着机制逐步开放、住宿业所有制形式日益多样化，国际游客人数在1995年增至130万人次，2000年达到210万人次，并于2019年攀升至1800万人次的峰值，为国内生产总值（GDP）贡献约9.2%。
 
@@ -1970,7 +1970,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 2026年8月22日，越南党中央政治局颁布第26-号《决议》，其中提出在新时代将旅游业发展成为拳头经济产业。政府通过第263号《决议》中的行动计划，将该《决议》具体化。决议提出的目标为，到2030年越南接待国际游客4500万至5000万人次，国内游客1.6亿人次，旅游总收入达到800亿至900亿美元，旅游业直接贡献GDP的10%—12%；到2045年，接待国际游客7000万人次，跻身全球旅游竞争力最强的30个国家之列。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/2-potal-doan-chu-tich-quoc-hoi-hungary-tham-tinh-ninh-binh-3241.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2F2-potal-doan-chu-tich-quoc-hoi-hungary-tham-tinh-ninh-binh-3241.jpg&q=75"></div>
 
 游客参观宁平省长安名胜群。图：越通社
 
@@ -1980,7 +1980,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 美国退伍军人马克伊兹（Markeiz）如今是优兔频道MarkeizEatsVietnam的内容创作者。他与越南结缘七年的经历，充分展现了这种吸引力。马克伊兹说：“让越南与众不同的，正是这里完全发自内心的友善。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_25/3-khach-quoc-te-tham-quan-trai-nghiem-khu-pho-dao-ngoc-ngu-xa-ba-dinh-8836.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_25%2F3-khach-quoc-te-tham-quan-trai-nghiem-khu-pho-dao-ngoc-ngu-xa-ba-dinh-8836.jpg&q=75"></div>
 
 国际游客参观河内五社玉岛街区。图：nhandan.vn
 
@@ -2634,7 +2634,7 @@ quangcaohoavan09@gmail.com;
 
 乌克兰媒体12月18日报道，位于俄罗斯南部克拉斯诺达尔边疆区的伊利斯基炼油厂发生火灾，疑似遭到无人机袭击。该事件是在俄罗斯能源基础设施接连被报道为袭击目标的背景下发生的。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/19122026locdau-7470-4936.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F19122026locdau-7470-4936.jpeg&q=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
 
 据乌克兰通讯社Ukrinform报道，乌克兰监测频道Exilenova+发布了据称记录伊利斯基炼油厂发生火灾的视频片段。
 
@@ -2658,7 +2658,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，新加坡樟宜机场集团12月10日表示，该集团发生网络安全事件，大量与航班预订相关的个人资料被外泄，包括约170万名乘客的护照信息。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_10/2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_10%2F2025010223af3d345d964839abda037f45356e60-2025010218551cea28f44edabf4025a4c3e111b7-6723-9642.jpg&q=75"></div><p align="center"><em>游客在新加坡樟宜机场值机柜台前排队。</em></p>
 
 樟宜机场集团告知，事件于12月6日被发现，集团一个云端计算环境遭未经授权访问。该环境用于运行辅助系统，机场关键系统未受影响。初步调查显示，此次事件未涉及信用卡或银行账户资料。
 
@@ -2678,7 +2678,7 @@ quangcaohoavan09@gmail.com;
 
 12月9日上午，在也门胡塞武装威胁袭击沙特阿拉伯首都利雅得的王国中心大厦后，该大厦区域发生剧烈爆炸。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_09/kingdom-centre-6663-2670-7520-3873.png?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_09%2Fkingdom-centre-6663-2670-7520-3873.png&q=75"></div><p align="center"><em>沙特阿拉伯首都利雅得的王国中心大厦。图：王国中心</em></p>
 
 据一些通讯社报道，一个疑似导弹的飞行物击中了大厦，导致浓烟升起，但工程外部照明系统似乎仍在正常运行。目前，尚无关于人员伤亡和损失程度的确认消息。
 
@@ -2700,13 +2700,13 @@ quangcaohoavan09@gmail.com;
 
 在11月3日举行的美国中期选举中，民主党在参议院和众议院均赢得多数席位，并在共和党多个传统大本营取得压倒性胜利。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/1-5091-9629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F1-5091-9629.jpg&q=75"></div><p align="center"><em>福克斯新闻更新美国众议院计票结果。</em></p>
 
 据美国媒体报道，民主党浪潮的规模和范围仍在继续更新，但该党已在一些曾被认为难以争取的州获胜，其中包括南卡罗来纳州、得克萨斯州和艾奥瓦州等共和党传统据点。
 
 这一结果标志着华盛顿权力格局发生重大变化，民主党终结了共和党在国会的多数地位。这将使民主党在唐纳德·特朗普总统任期最后两年，对白宫议程施加更大监督压力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/2-6356-6313.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F2-6356-6313.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）确认民主党赢得参议院。
 
@@ -2714,7 +2714,7 @@ quangcaohoavan09@gmail.com;
 
 在得克萨斯州，州议员詹姆斯·塔拉里科击败共和党州总检察长肯·帕克斯顿。在俄亥俄州，民主党原参议员谢罗德·布朗击败共和党籍参议员乔恩·赫斯特德，重新夺回此前曾属于副总统JD·万斯的席位——赫斯特德此前被任命完成该任期。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/3-7207-6402.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F3-7207-6402.jpg&q=75"></div>
 
 牧师亚当·汉密尔顿。图：Getty Images
 
@@ -2724,7 +2724,7 @@ quangcaohoavan09@gmail.com;
 
 在众议院，民主党重新夺回多数，获得207席，共和党为124席，其中包括北卡罗来纳州、肯塔基州、新泽西州、宾夕法尼亚州和科罗拉多州的选区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_11_04/4-1376-7667.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F4-1376-7667.jpg&q=75"></div>
 
 亚特兰大原市长基莎·兰斯·博顿斯成为美国历史上首位当选州长的有色人种女性。图：AA
 
@@ -2746,7 +2746,7 @@ quangcaohoavan09@gmail.com;
 
 10月28日上午，国际时事出现美国中期选举的最新动态。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_28/trump-8819-3006jpg-4817-8325.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_28%2Ftrump-8819-3006jpg-4817-8325.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普于10月24日在佛罗里达州西棕榈滩投票。图：白宫</em></p>
 
 美国总统唐纳德·特朗普宣布，如果11月3日举行的中期选举是一场“诚实”的选举，他将尊重选举结果。上述讲话是在安德鲁斯联合基地发表的。
 
@@ -2764,7 +2764,7 @@ quangcaohoavan09@gmail.com;
 
 据俄罗斯国际新闻通讯社（RIA Novosti）当地时间10月20日报道，俄罗斯外长谢尔盖·拉夫罗夫宣布，俄罗斯愿意与美国谈判，但不会作出政治让步。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_10_21/nga-6951-8563-7773-3896.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_10_21%2Fnga-6951-8563-7773-3896.jpg&q=75"></div><p align="center"><em>俄罗斯外长谢尔盖·拉夫罗夫。图：RIA NOVOSTI</em></p>
 
 拉夫罗夫的表态是在美国总统特使史蒂夫·威特科夫和贾里德·库什纳正在乌克兰和俄罗斯之间进行穿梭外交背景下作出的。
 
@@ -2782,7 +2782,7 @@ quangcaohoavan09@gmail.com;
 
 美国白宫刚公布中国国家主席习近平访美日程，包括在军事基地举行迎接仪式、峰会会谈、国宴以及茶叙等一系列外交活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_19/tap-can-binh-trump-3720-437jpeg-3397-8303.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_19%2Ftap-can-binh-trump-3720-437jpeg-3397-8303.jpg&q=75"></div><p align="center"><em>2025年10月，美国总统特朗普与中国国家主席习近平在韩国釜山会晤。图:新华社</em></p>
 
 预计9月23日，美国总统唐纳德·特朗普将前往安德鲁斯空军基地，以迎接中国国家主席习近平乘专机抵达美国。
 
@@ -2804,7 +2804,7 @@ quangcaohoavan09@gmail.com;
 
 当地时间9月8日晚上，俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普通电话，商讨解决乌克兰冲突的措施和恢复双边关系的前景。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_09_09/trumpputin-2025-9731-3765jpeg-9444-3305.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_09_09%2Ftrumpputin-2025-9731-3765jpeg-9444-3305.jpg&q=75"></div><p align="center"><em>俄罗斯总统弗拉基米尔·普京与美国总统唐纳德·特朗普出席2025年在阿拉斯加举行的俄美峰会。图：新华社</em></p>
 
 据俄罗斯总统官方网站消息，俄罗斯总统助理尤里·乌沙科夫表示，此次通话本着积极、建设性和坦诚的精神进行。
 

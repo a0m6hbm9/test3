@@ -30,9 +30,9 @@
 
 警方同时劝请公众勿作出任何可能影响案件调查的揣测，并欢迎民众积极提供罪案情报，与警方携手打击犯罪，共同维护社会安全及公共秩序。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/bd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fbd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg&q=75"></div>
 
 
 ---
@@ -40,7 +40,7 @@
 
 *2026-12-27 10:55｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T164015.960.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164015.960.png&q=75"></div>
 
 （吉隆坡27日讯）首相拿督斯里安华透露，他将于明天就部长任命及国会解散相关事宜入宫觐见国家元首苏丹依布拉欣陛下。
 
@@ -62,7 +62,7 @@
 
 *2026-12-27 10:39｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg&q=75"></div>
 
 （古晋27日讯）古晋南市市政局与中国江苏省镇江市进一步深化美食及文化交流，探讨将镇江著名的锅盖面引进古晋，同时推动砂胡椒拓展中国市场，为两地餐饮业者创造更多商业合作机会。
 
@@ -98,7 +98,7 @@
 
 *2026-12-27 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-18-at-15.21.38.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FWhatsApp-Image-2026-04-18-at-15.21.38.jpeg&q=75"></div>
 
 （古晋27日讯）网络非法借贷再添受害者！古晋一名家庭主妇因轻信脸书上的快速借贷广告，从最初借款1000令吉却仅收到600令吉，逐步陷入以债养债的困境，最终因不堪追债及恐吓压力而离家出走，一度萌生轻生念头。
 
@@ -148,7 +148,7 @@
 
 *2026-12-27 09:19｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T071805.999.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071805.999.png&q=75"></div>
 
 （古晋27日讯）古晋达万达雅路第10巷昨晚因持续降雨引发突发水灾，一名妇女与婴儿受困家中，所幸消拯员及时赶抵现场，出动救生艇将两人安全撤离。
 
@@ -200,7 +200,7 @@
 
 *2026-12-27 03:56｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T115531.590.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
 
 KUCHING, 27 Dis: Dato Sri Fatimah Abdullah dan Dato Sri Lee Kim Shin akan dilantik sebagai penasihat kepada kementerian susulan penyusunan semula barisan Kabinet Sarawak yang baharu.
 
@@ -224,7 +224,7 @@ Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota 
 
 *2026-12-27 03:12｜更新：2026-12-27 05:55｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T110351.403.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
 
 KUCHING, 27 Dis: Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg mengumumkan senarai kabinet baharu Kerajaan Sarawak.
 
@@ -376,7 +376,7 @@ Timbalan Menteri (Buruh dan Keselamatan): Dato Rolland Duat Jubin
 
 *2026-12-26 23:55｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T071948.011.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071948.011.png&q=75"></div>
 
 TATAU, 27 Dis: Seorang lelaki cedera selepas lori yang dipandu terbabas di Jalan Sangan–Tatau, Ulu Merit, malam tadi.
 
@@ -396,29 +396,27 @@ Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam
 
 
 ---
-### Dua cedera dalam kemalangan
+### Prestasi kabinet baharu Sarawak dinilai semula suku pertama 2027
 
-*2026-12-26 23:46｜TVS*
+*2026-12-27 03:58｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T071619.457.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
 
-SERIAN, 27 Dis: Seorang lelaki dan wanita, cedera selepas kereta dinaiki mereka terbabit dalam kemalangan di hadapan lampu isyarat Lebuh Raya Pan Borneo Kuching–Serian, malam tadi.
+KUCHING, 27 Dis: Prestasi dan keberkesanan Kabinet baharu Kerajaan Sarawak akan dikaji dan dinilai semula pada suku pertama 2027.
 
-Dalam kejadian sekitar jam 11.54 malam itu, pemandu wanita berusia 25 tahun mengalami kecederaan ringan, manakala penumpang lelaki berusia 23 tahun mengalami patah tulang selangka.
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, penilaian itu akan memberi penekanan khusus terhadap kemajuan pelaksanaan berdasarkan keutamaan yang telah dipersetujui, selain meneliti sasaran dan pencapaian setiap kementerian.
 
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, sepasukan tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Serian digerakkan ke lokasi sejurus menerima panggilan kecemasan.
+“Ini akan memastikan setiap Kementerian kekal fokus, bertanggungjawab dan berada di landasan yang betul dalam menyampaikan komitmen kerajaan kepada rakyat,” katanya pada Sidang Media Khas di Kompleks Sri Pertiwi di sini, hari ini.
 
-“Jentera bomba tiba di lokasi pada jam 11.57 malam, kira-kira tiga minit selepas panggilan diterima.
+Abang Johari berkata, sebarang perubahan terhadap barisan Kabinet selepas penilaian itu, sekiranya perlu, mungkin melibatkan rombakan kecil.
 
-“Setibanya di lokasi, kedua-dua mangsa didapati telah dikeluarkan dari kenderaan oleh orang awam sebelum pasukan bomba memberikan bantuan awal,” menurut kenyataan itu.
+Bagaimanapun katanya, tiada keperluan untuk melakukan rombakan sekiranya semua anggota Kabinet menunjukkan prestasi dan pencapaian yang baik.
 
-Anggota bomba bertindak menstabilkan mangsa lelaki dengan memasang anduh pada tangannya sementara menunggu ketibaan ambulans Kementerian Kesihatan Malaysia (KKM).
+Dalam pada itu, pemilihan anggota kabinet baharu itu disusun secara strategik dan teliti bagi memastikan keseimbangan perwakilan kaum.
 
-Kedua-dua mangsa kemudian diserahkan kepada pihak ambulans untuk mendapatkan rawatan lanjut.
+Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawak yang terdiri daripada pelbagai kaum serta memastikan setiap kelompok mendapat perwakilan yang sewajarnya.
 
-Operasi yang diketuai PBK I Zaidel Zailani itu ditamatkan pada jam 12.12 tengah malam selepas keadaan di lokasi disahkan selamat.
-
-Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan KKM.-TVS
+“Saya ingin menegaskan bahawa pemilihan anggota Kabinet baharu telah ditetapkan dengan berhati-hati untuk memastikan keseimbangan kaum, untuk memberikan perwakilan yang adil kepada komposisi berbilang kaum Sarawak, serta lokasi wilayah,” ujarnya.-TVS
 
 
 ---
@@ -426,7 +424,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 09:18｜更新：2026-12-27 09:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/03/WATERMARK-TVS-DO-NOT-DELETE-3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F03%2FWATERMARK-TVS-DO-NOT-DELETE-3.jpg&q=75"></div>
 
 （古晋27日讯）砂政坛突抛震撼弹！碧湖区议员拿督亨利吉纳宣布辞去民进党署理主席，即日起生效。
 
@@ -450,7 +448,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 09:12｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/05/PIXX26052025-WILFREDYAP-Foto-TVS.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F05%2FPIXX26052025-WILFREDYAP-Foto-TVS.png&q=75"></div>
 
 （古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布，哥打圣淘沙区议员叶耀星出任砂议会副议长，接替原任副议长拿督依德里斯布昂。
 
@@ -470,7 +468,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 09:01｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/05/PIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F05%2FPIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg&q=75"></div>
 
 （吉隆坡27日讯）面对网络安全威胁，国家银行强调，我国银行体系依然稳健，民众存放在银行的款项安全无虞。
 
@@ -494,7 +492,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 08:54｜更新：2026-12-27 08:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T133019.757.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T133019.757.png&q=75"></div>
 
 （新山27日讯）持续近一周的团结政府内阁辞职风波，今日迎来重大转折！国阵兼巫统主席拿督斯里阿末扎希证实，他与国阵全体正副部长将遵循国家元首苏丹依布拉欣陛下的谕令，重返联邦政府，继续履行原有职务。
 
@@ -532,7 +530,7 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 *2026-12-27 08:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-81.jpg&q=75"></div>
 
 （新山27日讯）融合砂五大族群文化特色的峇迪，在2026年柔佛手工艺节上大放异彩，凭借独特的图案设计及优良品质，吸引国内外访客目光，也让更多人认识砂传统纺织工艺的独特魅力。
 
@@ -562,35 +560,11 @@ Seramai tujuh anggota BBP Serian terlibat dalam operasi berkenaan dengan bantuan
 
 
 ---
-### Prestasi kabinet baharu Sarawak dinilai semula suku pertama 2027
-
-*2026-12-27 03:58｜Amirah Shawel*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-5-3.png?w=800&ssl=1&quality=75"></div>
-
-KUCHING, 27 Dis: Prestasi dan keberkesanan Kabinet baharu Kerajaan Sarawak akan dikaji dan dinilai semula pada suku pertama 2027.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, penilaian itu akan memberi penekanan khusus terhadap kemajuan pelaksanaan berdasarkan keutamaan yang telah dipersetujui, selain meneliti sasaran dan pencapaian setiap kementerian.
-
-“Ini akan memastikan setiap Kementerian kekal fokus, bertanggungjawab dan berada di landasan yang betul dalam menyampaikan komitmen kerajaan kepada rakyat,” katanya pada Sidang Media Khas di Kompleks Sri Pertiwi di sini, hari ini.
-
-Abang Johari berkata, sebarang perubahan terhadap barisan Kabinet selepas penilaian itu, sekiranya perlu, mungkin melibatkan rombakan kecil.
-
-Bagaimanapun katanya, tiada keperluan untuk melakukan rombakan sekiranya semua anggota Kabinet menunjukkan prestasi dan pencapaian yang baik.
-
-Dalam pada itu, pemilihan anggota kabinet baharu itu disusun secara strategik dan teliti bagi memastikan keseimbangan perwakilan kaum.
-
-Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawak yang terdiri daripada pelbagai kaum serta memastikan setiap kelompok mendapat perwakilan yang sewajarnya.
-
-“Saya ingin menegaskan bahawa pemilihan anggota Kabinet baharu telah ditetapkan dengan berhati-hati untuk memastikan keseimbangan kaum, untuk memberikan perwakilan yang adil kepada komposisi berbilang kaum Sarawak, serta lokasi wilayah,” ujarnya.-TVS
-
-
----
 ### 阿邦佐：栽培年轻领袖 接棒2030砂发展议程
 
 *2026-12-27 08:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂必须提早栽培新一代领袖，提升他们的领导及接班能力，确保砂政府的发展政策得以延续，并为2030年以后的发展做好准备。
 
@@ -616,7 +590,7 @@ Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawa
 
 *2026-12-27 08:25｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T115531.590.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
 
 （古晋27日讯）砂两名资深前内阁部长拿督斯里花蒂玛阿都拉及拿督斯里李景胜，虽然未列入新一届砂内阁名单，但将获委担任相关部门顾问，继续发挥多年来累积的行政经验及专业知识。
 
@@ -638,7 +612,7 @@ Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawa
 
 *2026-12-27 07:02｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂政府通过增设新部门及重新整合现有部门职能，进一步明确施政方向、提升政府执行力，加速推动砂在2030年迈向高收入、先进及可持续发展的经济体。
 
@@ -664,7 +638,7 @@ Katanya, langkah berkenaan penting bagi mencerminkan komposisi masyarakat Sarawa
 
 *2026-12-27 05:25｜更新：2026-12-27 06:53｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T110351.403.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
 
 （古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里今天公布新一届砂内阁名单，除了他本人及3名副总理，新内阁还包括11名其他正部长和33名副部长，整个行政团队共有48人。
 

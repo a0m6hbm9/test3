@@ -272,7 +272,7 @@ AI和新能源產業的發展也帶動了銅、鋁等基礎金屬的需求。今
 
 幾個月來，美國與古巴的關係日趨緊張。川普政府不斷加大對古巴的經濟制裁力度，並威脅採取軍事行動。古巴總統迪亞斯-卡內爾表示，古巴已做好應對軍事攻擊的準備，絕不會投降。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77536249_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>古巴總統米格爾‧迪亞斯-卡內爾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77536249_605.jpg&q=75"></div><p align="center"><em>古巴總統米格爾‧迪亞斯-卡內爾</em></p>
 
 古巴總統迪亞斯-卡內爾警告美國不要對古巴發動軍事攻擊。（資料圖片，2025年6月27日） 圖片來源： Sergei Bobylev/TASS/ZUMA/picture alliance
 
@@ -442,7 +442,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 在1871年德國統一、德意志帝國誕生之前，這片土地上有著幾百個說德語的小國。直到今天，實施聯邦制的德國還能看到昔日的影子。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80190085_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子揮起斧頭砍向邊界的路障</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80190085_605.jpg&q=75"></div><p align="center"><em>一名男子揮起斧頭砍向邊界的路障</em></p>
 
 1834年的一幅漫畫：沖破小國間的邊界 圖片來源： akg-images/picture alliance
 
@@ -452,7 +452,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 歌德所言實際上還不是今天意義上的「出國旅行」，但各種障礙在家門口就開始了，現代意義上的德國，在當時還不存在。在「德國」的版圖上，那時還都是一些王國、公國、侯國和自由城市。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80190068_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>十九世紀中期的一幅畫：貴族乘坐馬車抵達目的地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80190068_605.jpg&q=75"></div><p align="center"><em>十九世紀中期的一幅畫：貴族乘坐馬車抵達目的地</em></p>
 
 十九世紀出行很艱辛，絕非浪漫 圖片來源： Scherl/SZ Photo/picture alliance
 
@@ -462,7 +462,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 在三十年戰爭（1618-1648）中， 天主教 徒和新教徒兵戎相見，屠城、廝殺了三十年，德意志地區的人口減少了三成以上，而這場曠日持久的衝突絕不僅僅是宗教之爭。從18世紀開始，普魯士崛起，這個新興的軍事強國開始與奧地利爭奪帝國的霸權。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80181878_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子半身像</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80181878_605.jpg&q=75"></div><p align="center"><em>一名男子半身像</em></p>
 
 美因茨大學的歷史學家施內特格爾（Matthias Schnettger） 圖片來源： L.L. Schott-Storch de Gracia
 
@@ -470,7 +470,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 那時，許多小邦被並入更大的國家而從地圖上消失。「那些在1806年成立的主權國家，非常重視保住自己的統治地位，」施內特格爾說道。儘管他們在1815年聯合組成了 德意志邦聯 （der Deutsche Bund），但沒有一位諸侯君主願意為建立統一的民族國家而放棄自己的邦權，「對他們來說，自身的利益比帝國的統一更為重要。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75803749_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拿破侖騎馬翻越阿爾卑斯山的著名油畫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75803749_605.jpg&q=75"></div><p align="center"><em>拿破侖騎馬翻越阿爾卑斯山的著名油畫</em></p>
 
 拿破侖橫掃歐洲的封建秩序，許多小國並入大國 圖片來源： Granger Historical Picture Archive/IMAGO
 
@@ -478,7 +478,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 歌德還負責徵收關稅。「當時的稅負比現在低得多，」施內特格爾解釋說，「關稅雖是重要的收入來源，但它們也是經濟發展的一大障礙。僅萊茵河沿岸就有幾十個海關站，因為每個沿岸國家都想分一杯羹。」據估計，1790年前後，德意志境內約有1800個海關邊境，這對任何商人來說都是一場噩夢。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80190146_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>油畫：旅遊者在邊境處</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80190146_605.jpg&q=75"></div><p align="center"><em>油畫：旅遊者在邊境處</em></p>
 
 在小國邊境，貨幣和計量單位不同帶來很大的麻煩 圖片來源： akg-images/picture alliance
 
@@ -488,7 +488,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 雇傭士兵的生意也是非常有利可圖。黑森-卡塞爾的諸侯是這方面的行家：他們以高價向外國提供軍隊，成千上萬的黑森士兵參加了美國獨立戰爭，為英國賣命。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70059069_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌德頭像</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70059069_605.jpg&q=75"></div><p align="center"><em>歌德頭像</em></p>
 
 歌德 圖片來源： H.-D. Falkenstein/imageBROKER/picture alliance
 
@@ -498,7 +498,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 「當時，德意志帝國的愛國主義是有的，人們將法國人、義大利人或英國人的文化特徵分的很清楚，」施內特格爾補充道，「但對許多人來說，他們的民族歸屬並不很重要，遠不如他們所屬的邦國或宗教信仰。」不過，精英階層另當別論，他們會效力不同的統治者，這也往往改變他們的地域歸屬。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73014054_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國德勒斯登的Zwinger</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73014054_605.jpg&q=75"></div><p align="center"><em>德國德勒斯登的Zwinger</em></p>
 
 薩克森宣帝侯奧古斯特大帝下令修建這座華美建築 圖片來源： Bildagentur-online/Exss/picture alliance
 
@@ -506,7 +506,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 施內特格爾認為，小國當然也有優勢，不必由遙遠的中央政府決定一切，「我們歐洲人不是有時也會抱怨歐盟事無巨細地干預一切嗎。」此外，統治者與被統治者之間的地理距離因為小，便於因地制宜地解決當地問題，「這使得找到合適的解決方案成為可能。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80183333_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德意志帝國在凡爾賽宮宣告成立</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80183333_605.jpg&q=75"></div><p align="center"><em>德意志帝國在凡爾賽宮宣告成立</em></p>
 
 1871年1月18日，法國凡爾賽宮鏡廳：德意志帝國宣告成立。畫中穿白衣者是俾斯麥 圖片來源： akg-images/picture alliance
 
@@ -526,7 +526,7 @@ AI郵報在一篇分析文章中指出，如果華盛頓以貿易逆差規模來
 
 二戰結束以來，德國首次出現由極右翼政黨執掌聯邦州政府的局面。在薩克森-安哈爾特州，選擇黨政府凍結對多個民間組織的資助，面對政治環境的變化，獨立媒體、教會和地方民間組織如何抵抗威權化傾向，守住民主空間？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80164706_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為薩克森-安哈爾特州州長選舉期間的抗議活動</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80164706_605.jpg&q=75"></div><p align="center"><em>圖為薩克森-安哈爾特州州長選舉期間的抗議活動</em></p>
 
 西格蒙德所屬的「德國選擇黨」（AfD）在9月的州選舉中取得了歷史性勝利，西格蒙德於12月8日當選州長，這是二戰結束以來，德國首次由極右翼政黨人士出任州長。 圖片來源： Christian Mang/REUTERS
 
@@ -784,7 +784,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 1128選舉之後，國民黨內圍繞2028年組隊權的衝突已表面化。有評論指出，鄭麗文能給北京鮮明的統一敘事，藍白合則能把反民進黨情緒變成選票。北京兩者兼得固然理想，但取捨的窗口只在2027年第一季。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76587607_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨主席鄭麗文</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76587607_605.jpg&q=75"></div><p align="center"><em>國民黨主席鄭麗文</em></p>
 
 1128地方選舉之後，國民黨內圍繞2028年組隊權的衝突已經表面化。 圖片來源： Ann Wang/REUTERS
 
@@ -1034,7 +1034,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199086_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -1046,7 +1046,7 @@ Radio Corax還與匈牙利獨立廣播電台交流，瞭解它們在歐爾班擔
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199219_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -1054,7 +1054,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 
@@ -1542,7 +1542,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -1556,7 +1556,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 美國商務部長盧特尼克（Howard Lutnick）是否對企業「放水」，也面臨質疑。盧特尼克上週出席參院銀行委員聽證會，會議上兩黨議員都批評他太晚把涉嫌走私、非法轉運輝達晶片的新加坡公司Megaspeed納入實體清單。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80260281_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80260281_605.jpg&q=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
 
 美國參議員班克斯（Jim Banks）認為，美國商務部長盧特尼克（圖中站立者）本可阻止美國高階晶片流入中國，但他卻太晚把Megaspeed公司列入實體清單。 圖片來源： Win McNamee/AP Photo/Getty Images/dpa/picture alliance
 
@@ -1580,7 +1580,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 在輝達與Megaspeed的爭議之中，最受質疑的問題之一就是海外資料中心。過去幾年，美國政府主要管控半導體設備和高階AI晶片出口，為的是防止中國將之用於解放軍發展，不利於美國國安。儘管如此，還是時有媒體消息稱中企透過各種管道取得發展AI所需的資源，例如在東南亞租用資料中心，藉此獲取美國先進AI算力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80136336_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136336_605.jpg&q=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
 
 12月以來，黃仁勳多次赴華府參加國會聽證會，但許多議員認為他對敏感提問都表現出不知情、不瞭解的態度，因此對他是否足夠坦白，打上問號。 圖片來源： Michael Brochstein/Sipa USA/picture alliance
 
@@ -1608,7 +1608,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 《沙丘3》的服裝設計師透露有靈感來自達賴喇嘛後，中國取消了該片的首映日，目前不清楚它還能不能公映。許多網友一頭霧水，急問「這衣服咋了？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80254884_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙丘3廣告</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80254884_605.jpg&q=75"></div><p align="center"><em>沙丘3廣告</em></p>
 
 廣告上的那身衣服惹禍了？ 圖片來源： picture alliance / AP Photo/Chris Pizzello
 
@@ -1616,7 +1616,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 該用戶寫道，微博上出現了關於《沙丘3》「辱華」的討論，但「涉及達賴喇嘛的圖片都掛了，也沒人敢直說究竟提到了誰、說了什麼」。結果，許多網友看得一頭霧水，評論區成了大型猜謎現場：「到底說了啥？……這衣服咋了？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpeg&q=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
 
 《沙丘3》劇照：主人公厄崔迪這身衣服的靈感來源於達賴喇嘛的服裝 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -1628,7 +1628,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 率先報導此事的《 好萊塢 報導》援引匿名消息人士的話稱，北京方面表示，韋斯特的言論觸及了「紅線」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71359310_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子在說話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71359310_605.jpg&q=75"></div><p align="center"><em>一名男子在說話</em></p>
 
 中國外交部發言人郭嘉昆：達賴喇嘛長期披著宗教外衣，從事反華分裂活動 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -1638,7 +1638,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 不過法新社的報導也指出，現在網上仍可購買12月31日在中國正式上映之後場次的《沙丘3》電影票。目前尚不清楚，影片能否如期在中國公映。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子和一名修女</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>一名男子和一名修女</em></p>
 
 《沙丘3》劇照：主人公厄崔迪同一名修女 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
@@ -1656,7 +1656,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 專家認為，亞裔美國人群體對梁傑財之死的強烈反應，折射出他們在疫情期間所經歷的集體種族創傷，以及他們在美國社會中長期感受到的邊緣化處境。除非改變助長這種敵意的社會和政治條件，否則針對亞裔的暴力不太可能消失。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210614_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210614_605.jpg&q=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
 
 我們都是梁傑財——華裔廚師遇害案讓美國亞裔團結起來 圖片來源： Karl Mondon/AFP
 
@@ -1696,7 +1696,7 @@ Pei-Te Lien 則認為，「仇恨犯罪」是一個法律術語，但針對亞�
 
 「這表明，無論我們多麼努力工作，無論我們在各自的領域取得了多大的成功，在美國社會和政治中，我們依然被視為 『永遠的外國人』 和不可信的 『局外人』。」 Lien 說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210574_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210574_605.jpg&q=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
 
 「我們只是想安全回家」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1714,7 +1714,7 @@ Kyeyoung 教授認為，要理解亞裔美國人當下的處境，需要審視�
 
 這種認知真空往往被種族主義刻板印象所填補，這些刻板印象多與西方帝國主義、不平等條約以及戰爭相關，將亞洲人（無論是作為敵人還是盟友）描繪成「非人」的存在。這種「非人化」觀念伴隨著亞洲移民進入美國；幾十年來，他們在美國一直被視為廉價且可隨意拋棄的勞動力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210535_605.jpg&q=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
 
 「停止對亞裔的仇恨」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1740,7 +1740,7 @@ Kyeyoung 教授認為，這場動員也體現了亞裔日益增強的政治意�
 
 「 在某些方面，當前的這場運動讓我想起了1982年因陳果仁被殺而興起的亞裔美國人民權運動。陳果仁的死以及隨後的司法處理，激勵了不同種族和國籍的亞裔美國人，成為泛亞裔美國人政治意識和民權運動發展史上的一個里程碑。」Kyeyoung 教授說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210587_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210587_605.jpg&q=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
 
 不少韓裔美國人，包括知名人士都在這次運動中發揮重要作用 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1754,7 +1754,7 @@ Pei-Te Lien 也提到了陳果仁案。「亞裔對正義的需求依然迫切�
 
 Pei-Te Lien 分析稱，令人印象深刻的是，主導該運動的組織（美國華人聯合會，United Chinese Americans）刻意呼籲團結，並避免在抗議標語中使用任何具有種族挑釁意味的言辭。社區領袖們努力避免重蹈2016年抗議運動的覆轍——當時，紐約市警察局（NYPD）的新晉警員梁彼得（Peter Liang）在黑暗的樓梯間意外致死黑人居民阿凱‧格利（Akai Gurley）並因此被定罪判刑，那場抗議曾引發亞裔與黑人社區之間的衝突。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/18113100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F18113100_605.jpg&q=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
 
 黑人居民阿凱‧格利致死案曾引發亞裔和非裔社群之間的衝突 圖片來源： picture-alliance/AP Photo/C. Ruttle
 
@@ -1784,7 +1784,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 據美國《紐約時報》報導，美國情報機構評估認為俄羅斯軍事情報機構格魯烏是塞爾維亞首都貝爾格萊德附近巴裡奇炸藥工廠爆炸事件的幕後黑手。但這一懷疑依據何在，目前尚不清楚。塞爾維亞未來新政府將面臨重大考驗。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80208878_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208878_605.jpg&q=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
 
 發生爆炸的普爾瓦伊斯克拉（Prva Iskra）工廠生產軍用和民用炸藥，是歐洲最大的三硝基甲苯（TNT）生產商之一 圖片來源： Marko Djurica/REUTERS
 
@@ -1798,7 +1798,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 貝爾格萊德安全政策中心研究主任佩特羅維奇（Predrag Petrovic）對德國之聲表示，莫斯科確實有理由希望這家工廠停止生產。俄羅斯情報部門在塞爾維亞具備相應的後勤能力，也曾在歐洲其他地方開展破壞活動。但這還不足以構成證據。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80207435_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80207435_605.jpg&q=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
 
 前總統武契奇在Instagram上形容這起事件是一次「沉重的打擊」，並稱爆炸「非常可疑」。 圖片來源： Ministry of the Interior of Serbia/AFP
 
@@ -1848,7 +1848,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 塞爾維亞一座大型炸藥工廠發生嚴重爆炸，造成至少16人死亡、1700多人受傷。美國《紐約時報》周六報導稱美情報部門評估認為俄羅斯情報機構涉嫌為上周塞爾維亞炸藥工廠爆炸的幕後策劃者。塞爾維亞已尋求國際協助調查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80215918_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為拍攝於2026年4月19日的衛星影像，展示了位於塞爾維亞巴裡奇的一家炸藥工廠及周邊住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80215918_605.jpg&q=75"></div><p align="center"><em>圖為拍攝於2026年4月19日的衛星影像，展示了位於塞爾維亞巴裡奇的一家炸藥工廠及周邊住宅</em></p>
 
 發生爆炸的普爾瓦伊斯克拉（Prva Iskra）工廠生產軍用和民用炸藥，是歐洲最大的三硝基甲苯（TNT）生產商之一 圖片來源： Vantor/AP Photo/picture alliance
 
@@ -1970,7 +1970,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 以為在拍電影，沒想到是親身上戰場！煙火連天、紅旗漫卷，法新社記者在貴州婁山關體驗一次「沉浸式」長征戰役，到底有多震撼？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78255431_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78255431_605.jpg&q=75"></div><p align="center"><em>中國西南部貴州省的婁山關革命游，遊客可以親身感受昔日戰場氛圍，畫面上可以看到大人小孩手裡揮舞革命紅旗。</em></p>
 
 中國西南部貴州省的婁山關「紅色旅遊景點」再現昔日戰場 圖片來源： Jade Gao/AFP
 
@@ -2342,7 +2342,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -2356,7 +2356,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 服裝設計師賈桂林‧韋斯特（Jacqueline West）在12月11日刊出的《W》雜誌專訪中說：「它的靈感來自我看到 達賴喇嘛穿過的一款服裝 的設計，但它是在義大利手工織造的。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266318_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266318_605.jpeg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，左起：安雅‧泰勒-喬伊（Anya Taylor-Joy）、蒂莫西‧查拉梅（Timothee Chalamet）。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）。 圖片來源： Niko Tavernise/Warner Bros/Everett Collection/picture alliance
 
@@ -2370,7 +2370,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 網上仍可購買12月31日在全國正式上映之後場次的電影票。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68416113_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
 
 2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
 
@@ -2386,7 +2386,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73999535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
 
 2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
 

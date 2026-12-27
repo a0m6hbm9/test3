@@ -44,9 +44,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116383.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116427.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116427.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=1"></div>
 
 標籤：柯文哲、徐永明、民眾黨
 
@@ -124,7 +124,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107583.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=1"></div>
 
 標籤：墾丁、珊瑚、破壞、重罰
 
@@ -156,6 +156,54 @@
 
 
 ---
+### 屏東鹽琉線「連假無預警停航」　遊客錯愕不知所措 - 社會
+
+*2026-12-26 12:50｜華視新聞網*
+
+屏東鹽琉線「連假無預警停航」 遊客錯愕不知所措
+
+屏東鹽埔漁港往返小琉球的船班，昨(25)日連假期間無預警停航，讓不少遊客不知所措，船公司的三艘船全都停在港邊停止航運，服務櫃台更是人去樓空，根據了解，是船公司新舊股東之間私權糾紛，新股東提前向法院聲請假扣押，因此停航，目前交旅處以及小琉球區公所正在準備相關因應做法，以維持離島居民通行權利。
+
+屏東鹽埔漁港3艘客運船，全都停在港邊，暫停航運，碼頭櫃台物品全被搬空，牆上更貼公告，售票口辦公室，在11月底終止租賃契約。25日連假期間，無預警斷航，不少遊客不知所措，有人分享下午打電話問有沒有尾班船，突然說沒開了整個大傻眼，還有人說因為不想去東港碼頭人擠人，所以都是去鹽埔搭，可惜了！
+
+屏東往返小琉球，過去有兩條航線，東琉線是從東港碼頭出發，但只要遇到連假，船班時常客滿，另一條鹽琉線從鹽埔漁港出發，因為當地商家比較少，人流沒有東港來的多，來搭船乘客幾乎都是想避開人潮。
+
+屏東交旅處副處長張瑞裕說：「就目前大福公司停航系屬於公司內部考量，縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民的通行權利。」
+
+縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民之通行權利。根據了解，疑似新舊股東之間私權問題，原本預計12月31日停航，但新股東提早向法院申請假扣押因此提早停航，目前小琉球鄉公所也在跟聯營洽談鹽琉線的航班幫忙後續載運乘客及學生上下課的問題，預計28號將重新啟航。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116326.jpg&q=75"></div>
+
+標籤：停航、小琉球、船班、鹽琉線
+
+
+---
+### 猴子大軍闖林內市區結伴過馬路　汽機車被迫停 - 綜合
+
+*2026-12-26 18:00｜華視新聞網*
+
+猴子大軍闖林內市區結伴過馬路 汽機車被迫停
+
+雲林林內鄉有民眾目擊，一整群獼猴闖進市區，不僅攀爬民宅鐵皮屋頂，還成群結隊橫越馬路，汽機車全部被迫停下來禮讓，附近住戶更無奈控訴，這些猴子不只踩破屋頂、搶買菜民眾的食物，甚至會咬人，三年前還疑似拉扯電線釀成火警。
+
+透天民宅屋頂，一群猴子沿著鐵皮屋頂和冷氣室外機，攀爬移動完全不怕生，沒多久，猴子更直接跳下地面橫越馬路，白色轎車經過，駕駛見狀趕緊放慢速度還按喇叭提醒，但猴子接二連三，一整群陸續穿越馬路，導致汽機車駕駛沒轍，全部被迫停下來，乖乖讓路給猴群先過，猴子大軍出現的地方就在雲林林內鄉，當地緊鄰山區，過去猴群大多在山邊活動，但近期開始猴子為了覓食，開始成群結隊闖進住宅區。
+
+附近住戶說：「沒有食物的時候都會下來找食物，在屋頂上這樣一直一直跑，屋頂都把它踩破掉。」，附近住戶無奈說，這些猴子在屋頂上亂竄踩破屋頂，還會搶奪用路人手上的食物，甚至3年前家中發生火警，懷疑就是猴群拉扯電線導致短路釀成火災，附近住戶說：「在散步，(猴群)突然衝出來就咬人，阿婆去買菜回來，就跟人搶。」
+
+雲林縣農業處副處長蔡耿宇說：「獼猴入侵，不要去餵食，不要去接觸，盡速通報在地公所及縣府農業處。」，猴群頻頻下山侵擾，甚至出現攻擊行為，如今更直接衝上大馬路逛大街，雲林縣農業處也提醒，民眾遇到猴群不要餵食，以免讓猴群養成依賴習慣，危及用路人安全。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109080.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116392.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116389.jpg&q=75"></div>
+
+標籤：猴子、雲林、馬路、闖
+
+
+---
 ### 廈門中醫任衛生局長惹議　陳玉珍：別用政治眼光 - 政治
 
 *2026-12-25 18:55｜華視新聞網*
@@ -179,42 +227,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
 
 標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
-
-
----
-### 寒流冷到下週一探6度！　19縣市低溫　明晨-上午最凍 - 氣象
-
-*2026-12-26 12:20｜華視新聞網*
-
-寒流冷到下週一探6度！ 19縣市低溫 明晨-上午最凍
-
-今(26)日寒流影響，各地天氣寒冷，北部及宜蘭整天氣溫只有9到15度，中部整天約12至14度，而南部及花東清晨低溫12到15度，白天高溫約15到17度，特別在清晨及夜間高雄以北及宜花地區有１０度以下低溫發生的機率，請多添加衣物注意保暖，使用瓦斯及電暖器具請注意通風及用電安全；降雨方面，北台灣降雨機率高，雨區範圍廣，其他地區也有局部短暫雨，尤其北海岸及大台北、宜花山區有局部大雨發生的機率，外出建議攜帶雨具備用；若溫度與水氣條件配合，北部、宜蘭海拔1500至2000公尺山區及其他地區海拔3000公尺以上高山有路面結冰及零星降雪的機率，山區活動請注意安全。
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
-### 猴子大軍闖林內市區結伴過馬路　汽機車被迫停 - 綜合
-
-*2026-12-26 18:00｜華視新聞網*
-
-猴子大軍闖林內市區結伴過馬路 汽機車被迫停
-
-雲林林內鄉有民眾目擊，一整群獼猴闖進市區，不僅攀爬民宅鐵皮屋頂，還成群結隊橫越馬路，汽機車全部被迫停下來禮讓，附近住戶更無奈控訴，這些猴子不只踩破屋頂、搶買菜民眾的食物，甚至會咬人，三年前還疑似拉扯電線釀成火警。
-
-透天民宅屋頂，一群猴子沿著鐵皮屋頂和冷氣室外機，攀爬移動完全不怕生，沒多久，猴子更直接跳下地面橫越馬路，白色轎車經過，駕駛見狀趕緊放慢速度還按喇叭提醒，但猴子接二連三，一整群陸續穿越馬路，導致汽機車駕駛沒轍，全部被迫停下來，乖乖讓路給猴群先過，猴子大軍出現的地方就在雲林林內鄉，當地緊鄰山區，過去猴群大多在山邊活動，但近期開始猴子為了覓食，開始成群結隊闖進住宅區。
-
-附近住戶說：「沒有食物的時候都會下來找食物，在屋頂上這樣一直一直跑，屋頂都把它踩破掉。」，附近住戶無奈說，這些猴子在屋頂上亂竄踩破屋頂，還會搶奪用路人手上的食物，甚至3年前家中發生火警，懷疑就是猴群拉扯電線導致短路釀成火災，附近住戶說：「在散步，(猴群)突然衝出來就咬人，阿婆去買菜回來，就跟人搶。」
-
-雲林縣農業處副處長蔡耿宇說：「獼猴入侵，不要去餵食，不要去接觸，盡速通報在地公所及縣府農業處。」，猴群頻頻下山侵擾，甚至出現攻擊行為，如今更直接衝上大馬路逛大街，雲林縣農業處也提醒，民眾遇到猴群不要餵食，以免讓猴群養成依賴習慣，危及用路人安全。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612063109080.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116392.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116389.jpg&q=1"></div>
-
-標籤：猴子、雲林、馬路、闖
 
 
 ---
@@ -306,9 +318,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116376.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116376.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116373.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116373.jpg&q=75"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -336,7 +348,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116373.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116373.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -448,10 +460,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116366.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116366.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116363.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116363.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

@@ -16,11 +16,11 @@
 
 前台北市議員秦慧珠說：「我是中國國民黨的忠貞黨員，我是黃復興黨部的黨員，我不會因為你支持我或者反對我，我就附和你們的言論，所有綠營朋友們，你們不要認為我在蹭你們。」秦慧珠強調自己有堅定的中心思想，也喊話綠營支持者互相尊重，與網友的立場之爭，也持續在社群上掀起話題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611203103562.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611183102408.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100870.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611133100870.jpg&q=75"></div>
 
 標籤：秦慧珠、發言、政論、立場
 
@@ -42,11 +42,11 @@
 
 事隔多年雙方釋出善意，而徐永明加入民眾黨後，將出任政策會副主委，SB民眾黨主席黃國昌，拜託他能夠出任我們政策會的副主任委員。前時代力量黨主席徐永明說：「其實昨天我跟我媽吃飯的時候，我媽罵得更難聽，她就說，你還要回去搞政治嗎，你都已經這麼慘了。」昔日時力大將如今轉戰白營，這場重逢不只翻篇7年前恩怨，也宣告徐永明正式重返政治前線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116383.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116383.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116427.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=1"></div>
 
 標籤：柯文哲、徐永明、民眾黨
 
@@ -70,11 +70,11 @@
 
 民眾黨主席黃國昌說：「因為時程非常短14日就要登記了，那如果有戶口的問題的話早上，明天只剩下一天要把它處理完成，那所以我一定要在明天早上先開中央委員會。」}沒正面回應，接下來是否還會跟國民黨討論人選，在國民黨還在舉棋不定之時，黃國昌的搶先，看似又替民眾黨留下談判籌碼！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112118.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=75"></div>
 
 標籤：立委、彰化、補選、黃國昌、吳皇昇
 
@@ -98,7 +98,7 @@
 
 中國實驗室培育鑽石顧客王小姐說：「主要是這個培育鑽，它價格也比天然鑽，確實也便宜一些，然後款型，主要是款式和顏色也比較多，然後我們選擇的方面比較多嘛。」面對白菜價中國培育鑽石，從供應和需求兩端的夾擊，礦業巨擘英美資源公司，甚至尋求出售戴比爾斯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=1"></div>
 
@@ -124,7 +124,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107583.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=1"></div>
 
 標籤：墾丁、珊瑚、破壞、重罰
 
@@ -156,41 +156,27 @@
 
 
 ---
-### 廈門中醫任衛生局長惹議　陳玉珍：別用政治眼光 - 政治
+### 屏東鹽琉線「連假無預警停航」　遊客錯愕不知所措 - 社會
 
-*2026-12-25 18:55｜華視新聞網*
+*2026-12-26 12:50｜華視新聞網*
 
-廈門中醫任衛生局長惹議 陳玉珍：別用政治眼光
+屏東鹽琉線「連假無預警停航」 遊客錯愕不知所措
 
-金門縣長陳玉珍今(25)日就任，不過她任命的衛生局長張陽揚，中醫背景卻引發質疑！原來，張陽揚被揭露，他的學歷與執照全來自中國，依法台灣根本不予採認，如今卻要管理全金門的醫療體系！不過陳玉珍也批評，不該用政治眼光看待優秀金門子弟。但張陽揚還曾受訪高喊中國是祖國，加上中國學經歷，能否讓金門醫師們服氣，成為他的任內課題。
+屏東鹽埔漁港往返小琉球的船班，昨(25)日連假期間無預警停航，讓不少遊客不知所措，船公司的三艘船全都停在港邊停止航運，服務櫃台更是人去樓空，根據了解，是船公司新舊股東之間私權糾紛，新股東提前向法院聲請假扣押，因此停航，目前交旅處以及小琉球區公所正在準備相關因應做法，以維持離島居民通行權利。
 
-金門縣長陳玉珍說：「恪遵國家法令。」金門縣長陳玉珍台上風光就任，底下小內閣各局處首長也就位，但其中陳玉珍任命的衛生局長張陽揚，背景卻受到質疑，金門縣衛生局長 張陽揚(2024/12/5)說：「然後當時就來到廈門大學念書嘛，中醫是源自於大陸，祖國大陸嘛。」
+屏東鹽埔漁港3艘客運船，全都停在港邊，暫停航運，碼頭櫃台物品全被搬空，牆上更貼公告，售票口辦公室，在11月底終止租賃契約。25日連假期間，無預警斷航，不少遊客不知所措，有人分享下午打電話問有沒有尾班船，突然說沒開了整個大傻眼，還有人說因為不想去東港碼頭人擠人，所以都是去鹽埔搭，可惜了！
 
-高喊中國是「祖國」，張陽揚兩年前就以中醫師身分，接受中國官媒專訪，事實上他從高中之後就赴中國，先後取得中國廈門大學，中醫學士中醫內科學碩士，博士班讀的則是廣州中醫藥大學針灸推拿，曾在廈門長庚醫院擔任中醫師，也曾到內蒙古偏鄉義診。
+屏東往返小琉球，過去有兩條航線，東琉線是從東港碼頭出發，但只要遇到連假，船班時常客滿，另一條鹽琉線從鹽埔漁港出發，因為當地商家比較少，人流沒有東港來的多，來搭船乘客幾乎都是想避開人潮。
 
-但台灣青年民主協會理事張育萌就質疑，單憑中國的中醫學歷，張陽揚沒有報考台灣中醫師國考的資格，更不用說看診，也就是說一個只有中國的中醫師執照，沒有台灣執業登記不能在台灣看診的人，在陳玉珍的同意之下，準備要管金門大大小小的診所，和金門的醫生、中醫師和牙醫師。
+屏東交旅處副處長張瑞裕說：「就目前大福公司停航系屬於公司內部考量，縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民的通行權利。」
 
-翻開《兩岸人民關係條例》第22條，就明定醫療法所稱醫事人員相關的大陸地區高等學校學歷不予採認，事實上張陽揚自己受訪就曾這樣說，金門縣衛生局長 張陽揚說：「大家也知道就是法律跟會計，大陸我們這邊的學歷也是不承認，那於是我就想說，那不然既然都不承認嘛，那我就選一個，可以一邊跟人家交流，又可以發揮，就是可以治病救人的這種方式。」
+縣府日前以針對航線部分以先準備相關因應做法，後續將持續協助航線正常營運，以維持離島居民之通行權利。根據了解，疑似新舊股東之間私權問題，原本預計12月31日停航，但新股東提早向法院申請假扣押因此提早停航，目前小琉球鄉公所也在跟聯營洽談鹽琉線的航班幫忙後續載運乘客及學生上下課的問題，預計28號將重新啟航。
 
-金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116326.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
-
-標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
-
-
----
-### 寒流冷到下週一探6度！　19縣市低溫　明晨-上午最凍 - 氣象
-
-*2026-12-26 12:20｜華視新聞網*
-
-寒流冷到下週一探6度！ 19縣市低溫 明晨-上午最凍
-
-今(26)日寒流影響，各地天氣寒冷，北部及宜蘭整天氣溫只有9到15度，中部整天約12至14度，而南部及花東清晨低溫12到15度，白天高溫約15到17度，特別在清晨及夜間高雄以北及宜花地區有１０度以下低溫發生的機率，請多添加衣物注意保暖，使用瓦斯及電暖器具請注意通風及用電安全；降雨方面，北台灣降雨機率高，雨區範圍廣，其他地區也有局部短暫雨，尤其北海岸及大台北、宜花山區有局部大雨發生的機率，外出建議攜帶雨具備用；若溫度與水氣條件配合，北部、宜蘭海拔1500至2000公尺山區及其他地區海拔3000公尺以上高山有路面結冰及零星降雪的機率，山區活動請注意安全。
-
-標籤：天氣、氣象、華視生活氣象
+標籤：停航、小琉球、船班、鹽琉線
 
 
 ---
@@ -215,6 +201,32 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116389.jpg&q=1"></div>
 
 標籤：猴子、雲林、馬路、闖
+
+
+---
+### 廈門中醫任衛生局長惹議　陳玉珍：別用政治眼光 - 政治
+
+*2026-12-25 18:55｜華視新聞網*
+
+廈門中醫任衛生局長惹議 陳玉珍：別用政治眼光
+
+金門縣長陳玉珍今(25)日就任，不過她任命的衛生局長張陽揚，中醫背景卻引發質疑！原來，張陽揚被揭露，他的學歷與執照全來自中國，依法台灣根本不予採認，如今卻要管理全金門的醫療體系！不過陳玉珍也批評，不該用政治眼光看待優秀金門子弟。但張陽揚還曾受訪高喊中國是祖國，加上中國學經歷，能否讓金門醫師們服氣，成為他的任內課題。
+
+金門縣長陳玉珍說：「恪遵國家法令。」金門縣長陳玉珍台上風光就任，底下小內閣各局處首長也就位，但其中陳玉珍任命的衛生局長張陽揚，背景卻受到質疑，金門縣衛生局長 張陽揚(2024/12/5)說：「然後當時就來到廈門大學念書嘛，中醫是源自於大陸，祖國大陸嘛。」
+
+高喊中國是「祖國」，張陽揚兩年前就以中醫師身分，接受中國官媒專訪，事實上他從高中之後就赴中國，先後取得中國廈門大學，中醫學士中醫內科學碩士，博士班讀的則是廣州中醫藥大學針灸推拿，曾在廈門長庚醫院擔任中醫師，也曾到內蒙古偏鄉義診。
+
+但台灣青年民主協會理事張育萌就質疑，單憑中國的中醫學歷，張陽揚沒有報考台灣中醫師國考的資格，更不用說看診，也就是說一個只有中國的中醫師執照，沒有台灣執業登記不能在台灣看診的人，在陳玉珍的同意之下，準備要管金門大大小小的診所，和金門的醫生、中醫師和牙醫師。
+
+翻開《兩岸人民關係條例》第22條，就明定醫療法所稱醫事人員相關的大陸地區高等學校學歷不予採認，事實上張陽揚自己受訪就曾這樣說，金門縣衛生局長 張陽揚說：「大家也知道就是法律跟會計，大陸我們這邊的學歷也是不承認，那於是我就想說，那不然既然都不承認嘛，那我就選一個，可以一邊跟人家交流，又可以發揮，就是可以治病救人的這種方式。」
+
+金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
+
+標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
 
 
 ---
@@ -306,7 +318,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116376.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116376.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116373.jpg&q=1"></div>
 
@@ -336,7 +348,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116373.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116373.jpg&q=1"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -448,10 +460,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116366.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116366.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116363.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612273116363.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

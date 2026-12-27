@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T15:58:11+00:00</updated>
+  <updated>2026-12-27T16:48:58+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
     <title>Funeral taking place for Hezbollah commander killed in Israeli strike</title>
-    <updated>2026-12-27T12:53:59+00:00</updated>
+    <updated>2026-12-27T16:28:24+00:00</updated>
     <content type="html"><![CDATA[<p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
     <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
-    <published>2026-12-27T12:53:59+00:00</published>
+    <published>2026-12-27T16:28:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
@@ -31,28 +31,28 @@
     <published>2026-12-27T14:00:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
-    <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
-    <updated>2026-12-27T13:34:38+00:00</updated>
-    <content type="html"><![CDATA[<p>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+    <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
+    <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
+    <updated>2026-12-27T16:00:48+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
-    <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
-    <published>2026-12-27T13:34:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
+    <summary>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
+    <published>2026-12-27T16:00:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
     <title>Two police motorcyclists seriously injured in M40 crash</title>
-    <updated>2026-12-27T15:58:11+00:00</updated>
+    <updated>2026-12-27T16:41:18+00:00</updated>
     <content type="html"><![CDATA[<p>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
     <summary>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.</summary>
-    <published>2026-12-27T15:58:11+00:00</published>
+    <published>2026-12-27T16:41:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
-    <title>Ruth Jones vows Gavin and Stacey will not return to screens</title>
+    <title>Ruth Jones rules out return of Gavin and Stacey to screens</title>
     <updated>2026-12-27T15:45:04+00:00</updated>
     <content type="html"><![CDATA[<p>Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
 </p>]]></content>
@@ -111,14 +111,14 @@
     <published>2026-12-27T05:08:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
-    <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
-    <updated>2026-12-27T15:04:29+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+    <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
+    <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
+    <updated>2026-12-27T13:34:38+00:00</updated>
+    <content type="html"><![CDATA[<p>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
-    <summary>At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
-    <published>2026-12-27T15:04:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
+    <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
+    <published>2026-12-27T13:34:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
@@ -251,24 +251,34 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo</id>
-    <title>Atkinson keeps England alive in gripping Test</title>
-    <updated>2026-12-27T15:54:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo</id>
+    <title>Captain's dream Atkinson a true all-rounder - Agnew</title>
+    <updated>2026-12-27T16:40:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo"/>
-    <summary>Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.</summary>
-    <published>2026-12-27T15:54:26+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo"/>
+    <summary>Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.</summary>
+    <published>2026-12-27T16:40:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/articles/cv366e94dpn1o</id>
-    <title>Another 'huge mistake' - even Maresca says Donnarumma may need rest</title>
-    <updated>2026-12-26T23:41:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.
+    <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
+    <title>Dekker stuns Doets to set up potential Littler tie</title>
+    <updated>2026-12-27T16:48:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/cv366e94dpn1o"/>
-    <summary>Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.</summary>
-    <published>2026-12-26T23:41:23+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"/>
+    <summary>Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.</summary>
+    <published>2026-12-27T16:48:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/crpddx49058zo</id>
+    <title>Hearts find a way amid derby bedlam as Hibs' troubles laid bare</title>
+    <updated>2026-12-27T16:20:12+00:00</updated>
+    <content type="html"><![CDATA[<p>An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/crpddx49058zo"/>
+    <summary>An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.</summary>
+    <published>2026-12-27T16:20:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o</id>

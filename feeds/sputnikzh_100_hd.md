@@ -780,7 +780,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Ramil Sitdikov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e4/07/1f/1031874910_0:0:3073:1728_1920x0_80_0_0_4d90944f9ecb1c25eb32d5d7085a2238.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e4%2F07%2F1f%2F1031874910_0%3A0%3A3073%3A1728_1920x0_80_0_0_4d90944f9ecb1c25eb32d5d7085a2238.jpg&q=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯国防部称，周日（12月27日）下午，俄军在敖德萨西南部的黑海海域击中了一艘向乌克兰运送军事物资的干货船。
 
@@ -808,7 +808,7 @@ LiveInternet counter /LiveInternet
 
 普京在接受记者帕维尔·扎鲁宾采访时说：“我希望乌克兰也能实现和平，越快越好。” 此前，普京指出，与基辅达成的和平协议必须同时为乌克兰和俄罗斯所接受。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657504_0:65:2974:1739_1920x0_80_0_0_b94998cf54d1ad4685ec60ad100bffe5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：我希望乌克兰能够实现和平并且越快越好 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0f%2F1074657504_0%3A65%3A2974%3A1739_1920x0_80_0_0_b94998cf54d1ad4685ec60ad100bffe5.jpg&q=75"></div><p align="center"><em>普京：我希望乌克兰能够实现和平并且越快越好 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯总统弗拉基米尔·普京表示，他希望乌克兰能够实现和平，越快越好。
 
@@ -826,7 +826,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -840,13 +840,13 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Stanislav Krasilnikov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/02/1074446290_0:15:3073:1743_1920x0_80_0_0_e941f1d0815138c807586b97a5c69918.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：防空部队一昼夜内击落4枚“火烈鸟”导弹和479架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F02%2F1074446290_0%3A15%3A3073%3A1743_1920x0_80_0_0_e941f1d0815138c807586b97a5c69918.jpg.webp&q=75"></div><p align="center"><em>俄国防部：防空部队一昼夜内击落4枚“火烈鸟”导弹和479架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯国防部周日称，俄罗斯防空部队一昼夜内击落4枚“火烈鸟”远程巡航导弹和479架乌克兰无人机。
 
 报告称：“防空部队击落2枚战术导弹、4枚‘火烈鸟’远程巡航导弹和479架无人机。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/1b/1074836073_0:156:1920:924_1920x0_80_0_0_52c2ae91e7a8b6ec23e595fda80dacf1.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军解放扎波罗热州新卡西扬诺夫卡居民点 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F1b%2F1074836073_0%3A156%3A1920%3A924_1920x0_80_0_0_52c2ae91e7a8b6ec23e595fda80dacf1.jpg.webp&q=75"></div><p align="center"><em>俄军解放扎波罗热州新卡西扬诺夫卡居民点 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 標籤：俄罗斯、乌克兰
 
@@ -906,18 +906,6 @@ LiveInternet counter /LiveInternet
 
 
 ---
-### 俄国防部：俄军打击乌克兰切尔卡瑟智能弹药生产厂
-
-*2026-12-27 01:07｜更新：2026-12-27 08:12｜俄罗斯卫星通讯社*
-
-俄罗斯国防部表示，俄武装力量打击了乌克兰切尔卡瑟一家生产智能弹药的军工企业。
-
-俄罗斯武装力量周六白天用无人机打击了的军工设施、能源基础设施及为乌军使用的海军舰艇。通稿中称：“对切尔卡瑟‘智能弹药’军工企业有限责任公司实施了打击。”俄罗斯武装力量还打击了敖德萨东北部黑海海域一艘向乌克兰运送军需品的干货船，以及沃伦州卢茨克一座为乌克兰军工联合体设施供电的 330 千伏变电站。
-
-標籤：俄国防部、乌克兰
-
-
----
 ### 俄驻荷大使：荷兰涉Destinus公司事件，正接近成为乌冲突参与方
 
 *2026-12-27 03:01｜更新：2026-12-27 08:53｜俄罗斯卫星通讯社*
@@ -935,6 +923,18 @@ LiveInternet counter /LiveInternet
 荷兰检察院此前表示，已就Destinus公司在乌克兰的相关活动展开调查。
 
 標籤：俄罗斯、荷兰、乌克兰
+
+
+---
+### 伊拉克军队因亲伊朗组织的威胁已进入高度戒备状态
+
+*2026-12-27 01:41｜俄罗斯卫星通讯社*
+
+伊拉克武装部队司令部新闻办公室发表声明称，由于亲伊朗组织“真主党旅”呼吁民众抗议政府解除其武装的行动，伊拉克政府已提升所有部队的战备水平。
+
+通稿称：“为保护公民的生命和财产安全以及维护国家安全稳定，所有部队、军种和机构均已接到命令，将战备水平提升至最高级别，并采取一切必要措施加强各省市的安全。”此外，为查明任何可能威胁公民安全或重要基础设施的可疑动向，军队还被命令加强情报行动，此前，因为打算举行抗议政府行为的示威活动，“真主党旅”曾命令民众在当地时间下午18时前离开美国大使馆附近的巴格达“绿区”。
+
+標籤：伊拉克、伊朗、状态
 
 
 ---
@@ -1534,7 +1534,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Aleksej Filippov
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/03/03/1039696340_0:117:2985:1796_1920x0_80_0_0_e8c874218a2798b25f96849863c0a715.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息人士：苏联功勋花样滑冰教练塔季扬娜·塔拉索娃逝世 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F03%2F03%2F1039696340_0%3A117%3A2985%3A1796_1920x0_80_0_0_e8c874218a2798b25f96849863c0a715.jpg&q=75"></div><p align="center"><em>消息人士：苏联功勋花样滑冰教练塔季扬娜·塔拉索娃逝世 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 一位知情人士向卫星通讯社表示，苏联功勋花样滑冰教练塔季扬娜·塔拉索娃逝世，享年79岁。
 
@@ -1558,7 +1558,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Grigory Sysoyev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074577104_0:51:1024:627_1920x0_80_0_0_c2fb3645de4a464f385cfedfb698fccd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京祝贺所有国家新年快乐 祝愿各国幸福安康与和平繁荣 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074577104_0%3A51%3A1024%3A627_1920x0_80_0_0_c2fb3645de4a464f385cfedfb698fccd.jpg&q=75"></div><p align="center"><em>普京祝贺所有国家新年快乐 祝愿各国幸福安康与和平繁荣 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯总统弗拉基米尔·普京祝贺所有国家新年快乐，祝愿各国幸福安康、和平繁荣。
 
@@ -1582,7 +1582,7 @@ LiveInternet counter /LiveInternet
 
 普京在接受俄罗斯记者帕维尔·扎鲁宾采访时强调：“我们之间有一种默契。我信任特朗普总统，我希望他也信任我。” 他还补充说，他和美国总统唐纳德·特朗普未能像双方希望的那样迅速解决许多问题。 此前，普京告诉扎鲁宾，俄罗斯将继续与特朗普合作，并准备好与美国政府所有部门合作。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/10/1066896227_0:0:2884:1623_1920x0_80_0_0_076c02d9c6920255026e5903ce80aba3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：我信任特朗普总统 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F10%2F1066896227_0%3A0%3A2884%3A1623_1920x0_80_0_0_076c02d9c6920255026e5903ce80aba3.jpg&q=75"></div><p align="center"><em>普京：我信任特朗普总统 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯总统弗拉基米尔·普京表示，他信任特朗普总统。
 
@@ -1610,7 +1610,7 @@ LiveInternet counter /LiveInternet
 
 扎哈罗娃说：“看来，他这话是对西欧国家说的。我们这边从未封锁过沟通渠道。”十月底，应挪威首相约纳斯·加尔·斯特勒和芬兰总统斯图布倡议，与普京进行了电话交谈。据克里姆林宫介绍，俄罗斯领导人在通话中评估了乌克兰冲突地区的当前局势，并提醒了冲突的根源。双方还讨论了美国总统特使史蒂文·威特科夫在圣彼得堡和奥斯陆的会晤。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/1d/1066611176_0:0:1280:720_1920x0_80_0_0_99fc656c0aed9903046f4ab33864a7b7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部发言人回应芬兰总统关于必须与普京对话的言论 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F1d%2F1066611176_0%3A0%3A1280%3A720_1920x0_80_0_0_99fc656c0aed9903046f4ab33864a7b7.png&q=75"></div><p align="center"><em>俄外交部发言人回应芬兰总统关于必须与普京对话的言论 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯外交部官方发言人玛丽亚·扎哈罗娃就芬兰总统亚历山大·斯图布的相关言论对俄卫星社发表了评论。斯图布称，没有欧洲代表与俄罗斯总统弗拉基米尔·普京的直接对话，就无法解决乌克兰冲突。
 
@@ -1684,7 +1684,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/02/16/1048154225_0:0:3589:2018_1920x0_80_0_0_3c6987d3014c3658b977ae5450451f4d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军打击为乌军生产军工设备的扎波罗热“超级”工厂 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F16%2F1048154225_0%3A0%3A3589%3A2018_1920x0_80_0_0_3c6987d3014c3658b977ae5450451f4d.jpg&q=75"></div><p align="center"><em>俄国防部：俄军打击为乌军生产军工设备的扎波罗热“超级”工厂 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯国防部称，俄罗斯武装力量夜间袭击了位于扎波罗热的“超级”重型变压器厂，该厂位于乌克兰军队控制的扎波罗热地区，为乌克兰军工系统生产设备。
 

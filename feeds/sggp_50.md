@@ -444,7 +444,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 第四，积极促进经贸与人文联通。中国连续多年保持越南最大贸易伙伴地位；2025年中国游客赴越南超过530万人次，是越南最大外国游客来源国；越南榴莲对华出口达30亿美元，超过泰国成为中国最大的榴莲进口供应源。越南在湄澜合作专项基金支持下已实施农村供水、流域治理、大坝安全监测、水文观测等70余个合作项目，惠及九龙江平原等广大地区民众。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/t5C6ZPQ4dVHYvlAgxnhAois4I5ce0DSsu-RLf4dt204loaQp389nPjcEwt9gD-oTbmUIT85rVA1B4M3WbTqmYvKMyUlyrQ3NlpnImO9R8zZFd6z5oYX8eHk3s0wsDTDjc92lIaS74ShNh_dv8VrexIJqwVenhUHOPaiY_CQNrsiSGnp8hHXUU9SQRnFTC8yK/vnanet_potal-viet-nam-va-quang-tay-trung-quoc-co-nhieu-tiem-nang-de-tang-cuong-hon-nua-su-ket-noi-9247703.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Ft5C6ZPQ4dVHYvlAgxnhAois4I5ce0DSsu-RLf4dt204loaQp389nPjcEwt9gD-oTbmUIT85rVA1B4M3WbTqmYvKMyUlyrQ3NlpnImO9R8zZFd6z5oYX8eHk3s0wsDTDjc92lIaS74ShNh_dv8VrexIJqwVenhUHOPaiY_CQNrsiSGnp8hHXUU9SQRnFTC8yK%2Fvnanet_potal-viet-nam-va-quang-tay-trung-quoc-co-nhieu-tiem-nang-de-tang-cuong-hon-nua-su-ket-noi-9247703.jpg.avif&q=75"></div>
 
 广西社会科学院越南研究所所长陈红升研究员
 
@@ -462,7 +462,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 20:50*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-hai-phong-cuu-nan-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-9248768-390.jpg&q=75"></div><p align="center"><em>白龙尾边防哨所派出人员和船只接应，将渔船及10名船员安全拖带进岛。图自越通社</em></p>
 
 据越通社报道，据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -488,7 +488,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 气象部门预测，明天（12月28日），南部地区大范围天气晴朗，最高气温普遍为31至34摄氏度。然而，受增强冷空气向南深入扩散影响，晚间及明日清晨气温仍将维持在较低水平。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-6747.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-6747.jpeg&q=75"></div>
 
 胡志明市市民清晨穿上外套。图：黄朝
 
@@ -500,7 +500,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 国家气象水文预报中心预测，下周初北部地区大范围寒冷天气仍将持续。在河内，清晨最低气温普遍为11至13摄氏度，中午最高气温为18至19摄氏度。下周，北部多日天气晴朗、干燥。从12月30日前后起，北部地区气温将有所回升，但升温趋势较为缓慢。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/du-bao-thoi-tiet-1-1430.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fdu-bao-thoi-tiet-1-1430.jpg&q=75"></div>
 
 12月27日上午，河内天空出现奇特的云带。图：阮清春
 
@@ -518,7 +518,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 越南税务局212月5日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-9247432-1-9541.jpg&q=75"></div><p align="center"><em>乘客在机场办理手续。图自越通社</em></p>
 
 据越通社报道，越南税务局25日下发电报，部署落实政府于同日颁布关于在执行税收管理法过程中实施特殊政策以解决纳税人困难的第51/2026号决议。
 
@@ -554,7 +554,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 随着咖啡采收季逐渐接近尾声，农民尚未急于出售咖啡，期待价格继续上涨，推动咖啡价格延续回升势头。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/thu-hoach-ca-phe-2730.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>嘉莱省咖啡采收作业。资料图：武生／越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fthu-hoach-ca-phe-2730.jpg&q=75"></div><p align="center"><em>嘉莱省咖啡采收作业。资料图：武生／越通社</em></p>
 
 越南咖啡—可可协会（VICOFA）预测，越南咖啡采收季将于2027年1月中旬（农历春节前）结束。由于天气晴朗干燥，农民主要采用日晒方式干燥咖啡豆，无须频繁烘干，有助于确保咖啡品质。
 
@@ -574,7 +574,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 18:15*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg&q=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
 
 据越通社报道，据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 
@@ -594,7 +594,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 17:45*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-1-1407.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年越南经济十大经济新闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-1-1407.jpg&q=75"></div><p align="center"><em>2026年越南经济十大经济新闻回顾</em></p>
 
 据越通社报道，革新深化、基建提速、外资加码等，2026年越南经济有哪些不可错过的瞬间？越通社评选2026年十大经济新闻为读者快速复盘这一年的关键转折与亮眼成绩。
 
@@ -608,7 +608,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 越南时间12月15日凌晨，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束《越美互惠、公平与平衡贸易协定》内容谈判的联合声明。这是具有特别重要意义的里程碑，为双边合作奠定了稳定、长远的框架，兼顾双方正当利益并契合各自发展条件，为越美全面战略伙伴关系作出积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2-626.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2-626.jpg&q=75"></div>
 
 位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。图自越通社
 
@@ -886,7 +886,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 在出口方面，越南5%碎米率大米报价为每吨465至475美元，较上周每吨470至480美元略有下降。各贸易商指出，受节日假期影响，市场交易相当淡静。胡志明市一名贸易商补充说，菲律宾买家目前尚未签订新合同，仅接收此前已签订合同的货物。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/gia-gao-4892.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fgia-gao-4892.jpeg&q=75"></div>
 
 与此同时，印度大米出口价格维持稳定，接近21个多月来的最高水平；受圣诞节和新年假期影响，亚洲大多数主要稻米交易中心的市场活动仍然淡静。
 
@@ -910,7 +910,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 12月27日，胡志明市青年工人辅助中心与铃春坊越南祖国阵线委员会联合举办“青年工人及劳动者生育健康照护日”活动，服务对象包括铃中出口加工区及铃春坊的青年工人和劳动者。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_14/ngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_14%2Fngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
 
 胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
 
@@ -1316,7 +1316,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 

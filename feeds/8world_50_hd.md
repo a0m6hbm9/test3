@@ -1,3 +1,37 @@
+### 马来亚银行网安事故 金管局：所有金融机构提高警惕
+
+*2026-12-27 23:57｜8world*
+
+摘要：马来亚银行新加坡发生网络安全事故，金管局已通知所有金融机构采取防范措施，避免遭受类似攻击，并促请它们提高警惕。
+
+金管局正密切跟进银行的调查进展、控制事态和补救措施，以及为受影响客户提供的援助，并将继续同银行合作，保障客户利益。
+
+事故影响约1160名客户，其中138名客户的账户出现未经授权的转账，涉及22万7000元。银行承诺赔偿受影响客户，并延长部分分行的营业时间。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F15%2F2025-07-15_17h04_31.png%3Fitok%3DcZQVNaAa&q=75"></div>
+
+新加坡金融管理局。（图：CNA/Syamil Sapari）
+
+马来亚银行新加坡发生网络安全事故，138名客户的账户出现未经授权的转账，涉及的总金额达到22万7000元。金融管理局受询时表示，已通知所有金融机构采取防范措施，避免遭受类似攻击，并促请它们提高警惕。
+
+金管局发言人在回复《8视界新闻网》询问时表示，当局正密切跟进马来亚银行的调查进展、控制事态和补救措施，以及银行为受影响客户提供的援助。
+
+当局指出，马来亚银行已采取预防措施，保障银行服务和客户的安全，并联系受影响的客户，承诺赔偿他们因这起网安事故出现未经授权转账而蒙受的损失。银行也延长部分分行的营业时间，为客户提供额外协助。
+
+金管局将继续同马来亚银行合作，保障客户利益，并加强银行服务的安全性和应对风险的能力。
+
+《8视界新闻网》早前报道 ，马来亚银行新加坡透露，这起网络安全事故影响约1160名客户，其中138名客户的账户出现未经授权的转账，涉及总金额达22万7000元。
+
+银行是在星期四（24日）发现部分个人客户的账户出现异常活动和交易，随即采取预防措施，暂时停止Maybank2u SG网上银行服务。
+
+標籤：Maybank、马来亚银行、网络安全、cybersecurity、网络安全事故、金融管理局、Monetary Authority of singapore
+
+
+---
 ### 金正恩盛赞新滑雪度假村 女儿金主爱大展滑雪身手
 
 *2026-12-27 23:22｜8world*
@@ -12,7 +46,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/2712daughterkju.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712daughterkju.jpg%3Fitok%3DKk0WIFA4&q=75"></div>
 
 金正恩与妻子观看女儿在三池渊滑雪，朝鲜高级官员则在一旁为她欢呼。（图：劳动新闻）
 
@@ -38,7 +72,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/13/maybank.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F13%2Fmaybank.jpg%3Fitok%3DtCHqBuRt&q=75"></div>
 
 马来亚银行新加坡发生网络安全事故，涉及22万7000元未经授权转账。（图：法新社）
 
@@ -76,7 +110,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/bke_woodlands_checkpoint_accident.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fbke_woodlands_checkpoint_accident.jpg%3Fitok%3DNu1P_-1X&q=75"></div>
 
 武吉知马快速公路往兀兰路段接连发生两起车祸，有公众拍到车祸现场。（视频截图：Facebook/柔新关卡Both Checkpoint分享站）
 
@@ -110,7 +144,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_22.46.40.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_22.46.40.jpeg%3Fitok%3DuVBzXkhN&q=75"></div>
 
 市镇理事会的工作人员在受影响的公共区域，展开电气维修，以及清洁和粉刷工程。（图：Facebook/吕思憓）
 
@@ -168,7 +202,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/2712senai.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712senai.jpeg%3Fitok%3DmymIhRsR&q=75"></div>
 
 女骑士驾驶的摩托车与另一辆摩托车相撞，当场身亡。（图：马新社）
 
@@ -192,7 +226,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/19/2025-06-19_17h17_00.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F19%2F2025-06-19_17h17_00.png%3Fitok%3DofnVarNh&q=75"></div>
 
 时尚杂志《Vogue》新加坡版的出版商Media Publishares私人有限公司拖欠员工薪水，也未按时为27名员工缴交今年11月的公积金。（图：CNA/Calvin Oh）
 
@@ -296,7 +330,7 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_223630.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_223630.png%3Fitok%3DLjzFTSGT&q=75"></div><p align="center"><em>梁杰财的老家。（图：红星新闻）</em></p>
 
 在美国纽约遇袭身亡的华裔厨师梁杰财，其 75 岁母亲今天（ 27 日）终于得知儿子离世的消息。
 
@@ -334,7 +368,7 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/2712eva.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F2712eva.jpg%3Fitok%3D1YcOML5m&q=75"></div>
 
 男乘客疑在机上偷拍空服员，之后还推挤空服员，抵达日本仙台后遭警方带走。（图：网罗）
 
@@ -343,38 +377,6 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 目击乘客指出，客机即将降落时，男子仍拒绝按规定返回座位。客机降落后，他再次试图进入商务舱，并推挤上前阻拦的空服员。 两名乘客见状，立即上前协助制止男子，并将他带回座位。 警方随后登机处理，但男子仍拒绝配合。经过一番劝说，增援警员也赶到现场，男子最终被带离客机并押上警车，整个过程耗时约50分钟。 长荣航空强调，绝不容忍任何影响或危害旅客及机组人员安全的行为，机组人员将依照标准作业程序处理相关事件，确保飞行安全。
 
 標籤：偷拍、推挤、长荣航空、失序行为
-
-
----
-### 特拉维夫反政府示威后爆发骚乱 31警伤百人被捕
-
-*2026-12-27 20:19｜8world*
-
-摘要：特拉维夫反政府示威后爆发骚乱，31名警员受伤，100人被捕。
-
-红大卫盾会称，共123人送院或现场治疗；阿亚隆高速公路被封锁7小时。
-
-警方出动近2000名警员，以水炮和震撼弹驱散人群；警马受伤、警车遭纵火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-以色列警方表示，首都特拉维夫前一天举行反政府示威，随后爆发骚乱，造成31名警员受伤，100人被捕。
-
-这是以色列前总理内坦亚胡自新总理艾森科特在这个月10日上任以来，连续第三个星期号召支持者举行反政府示威。
-
-《法新社》报道，以色列警方表示，警方一匹马被利器刺伤，一辆警车也遭纵火焚烧。这是特拉维夫一个星期内第二起警车遭纵火事件。
-
-以色列紧急救援机构红大卫盾会（Magen David Adom，简称 MDA）表示，共有123人被送院或在现场接受治疗。
-
-贯穿特拉维夫市中心的主要交通干道阿亚隆高速公路（Ayalon Highway）被封锁长达七小时。
-
-警方出动近2000名警员，并使用水炮和震撼弹驱散参与骚乱的人群。
-
-骚乱也蔓延到附近住宅区，有人在公寓大楼附近纵火和燃放烟花。
-
-標籤：以色列、示威者、警民冲突、示威活动、内坦亚胡、Israel、protests
 
 
 ---
@@ -579,46 +581,6 @@ Strongkeep网络安全公司首席执行长Gaurav Keerthi说：“即使我开�
 主办方计划，下来每年都举办VITALIS体能赛，并根据乐龄人士的反馈和喜好，不断优化赛事项目，吸引更多年长者参与。
 
 標籤：乐龄、体能赛、senior、Vitalis
-
-
----
-### 西班牙召回多款疑含剧毒种子调味料 本地业者证实未进口涉事产品
-
-*2026-12-27 15:59｜8world*
-
-摘要：西班牙多个品牌的调味料疑含剧毒鸡母珠种子而被召回，其中Dani品牌有五款产品受到影响。
-
-在本地销售Dani品牌产品的业者Wholesome Harvest答复《8视界新闻网》询问时证实，公司没有进口或销售涉事产品，因此无需采取下架、停售或召回措施。
-
-业者也证实，已接获新加坡食品局针对此事发出的通知，并已回复当局，确认没有进口涉事产品。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_155442.png%3Fitok%3DBRYDuY7I&q=75"></div>
-
-涉事调味料。（图：台湾食品药物管理署网站）
-
-西班牙多个品牌的调味料产品因可能含有剧毒的鸡母珠种子（Abrus precatorius）而被召回。在本地销售其中一个涉事品牌Dani产品的业者证实，公司并未进口涉事调味料产品。
-
-西班牙食品安全和营养局本月21日发布食品安全警报，涉及召回的产品包括多个品牌含有粉红胡椒的调味料。
-
-其中Dani品牌有五款产品受到影响，包括不同规格的综合胡椒粒盐，以及一款香草和野生浆果调味料。
-
-误食鸡母珠种子可能会引发剧毒中毒甚至死亡。
-
-根据台湾食品药物管理署24日发布的公告，指当地疑有涉事产品的进口记录，已要求相关进口商启动自主召回，并提醒民众避免购买和食用涉事产品。
-
-《8视界新闻网》记者查询发现，本地业者Wholesome Harvest在网上超市RedMart上有售卖Dani品牌的产品，但未见被召回的调味料产品。
-
-Wholesome Harvest Pte Ltd答复《8视界新闻网》询问时证实，公司并未进口涉事Dani调味料产品，相关产品也未在任何超市门店或公司的网购平台出售，因此无需采取下架、停售或召回措施。
-
-业者也证实，公司已接获新加坡食品局（SFA）针对此事发出的通知，并已回复当局，确认没有进口涉事产品。
-
-新加坡食品局答复《8视界新闻网》询问时表示，当局一般会先进行食品安全评估，再发出食品召回通知。目前，当局尚未发出任何召回通知，若情况有变，将另行通知。
-
-標籤：食品安全、调味料
 
 
 ---
@@ -1019,6 +981,38 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 系统故障的原因及受影响的旅客人数仍有待确认。
 
 標籤：border、马来西亚、关卡、技术故障、恢复运作
+
+
+---
+### 特拉维夫反政府示威后爆发骚乱 31警伤百人被捕
+
+*2026-12-27 20:19｜8world*
+
+摘要：特拉维夫反政府示威后爆发骚乱，31名警员受伤，100人被捕。
+
+红大卫盾会称，共123人送院或现场治疗；阿亚隆高速公路被封锁7小时。
+
+警方出动近2000名警员，以水炮和震撼弹驱散人群；警马受伤、警车遭纵火。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+以色列警方表示，首都特拉维夫前一天举行反政府示威，随后爆发骚乱，造成31名警员受伤，100人被捕。
+
+这是以色列前总理内坦亚胡自新总理艾森科特在这个月10日上任以来，连续第三个星期号召支持者举行反政府示威。
+
+《法新社》报道，以色列警方表示，警方一匹马被利器刺伤，一辆警车也遭纵火焚烧。这是特拉维夫一个星期内第二起警车遭纵火事件。
+
+以色列紧急救援机构红大卫盾会（Magen David Adom，简称 MDA）表示，共有123人被送院或在现场接受治疗。
+
+贯穿特拉维夫市中心的主要交通干道阿亚隆高速公路（Ayalon Highway）被封锁长达七小时。
+
+警方出动近2000名警员，并使用水炮和震撼弹驱散参与骚乱的人群。
+
+骚乱也蔓延到附近住宅区，有人在公寓大楼附近纵火和燃放烟花。
+
+標籤：以色列、示威者、警民冲突、示威活动、内坦亚胡、Israel、protests
 
 
 ---

@@ -1,6 +1,6 @@
 ### Funeral taking place for Hezbollah commander killed in Israeli strike
 
-*2026-12-27 12:53*
+*2026-12-27 16:28*
 
 It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 
@@ -14,23 +14,23 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 
 
 ---
-### El Niño-linked heatwave in Bolivia kills 13, president says
+### Record Himalayan snow and rain raises threat of avalanches and landslides
 
-*2026-12-27 13:34*
+*2026-12-27 16:00*
 
-President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 
 
 ---
 ### Two police motorcyclists seriously injured in M40 crash
 
-*2026-12-27 15:58*
+*2026-12-27 16:41*
 
 Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
 
 ---
-### Ruth Jones vows Gavin and Stacey will not return to screens
+### Ruth Jones rules out return of Gavin and Stacey to screens
 
 *2026-12-27 15:45*
 
@@ -78,11 +78,11 @@ Most of England is in drought for the second year in a row with many of the rese
 
 
 ---
-### Record Himalayan snow and rain raises threat of avalanches and landslides
+### El Niño-linked heatwave in Bolivia kills 13, president says
 
-*2026-12-27 15:04*
+*2026-12-27 13:34*
 
-At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
 
 
 ---
@@ -190,19 +190,27 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Atkinson keeps England alive in gripping Test
+### Captain's dream Atkinson a true all-rounder - Agnew
 
-*2026-12-27 15:54*
+*2026-12-27 16:40*
 
-Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.
+Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.
 
 
 ---
-### Another 'huge mistake' - even Maresca says Donnarumma may need rest
+### Dekker stuns Doets to set up potential Littler tie
 
-*2026-12-26 23:41*
+*2026-12-27 16:48*
 
-Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.
+Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.
+
+
+---
+### Hearts find a way amid derby bedlam as Hibs' troubles laid bare
+
+*2026-12-27 16:20*
+
+An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.
 
 
 ---
