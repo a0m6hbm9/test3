@@ -2096,7 +2096,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=35"></div>
 
 68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
 
@@ -2718,7 +2718,7 @@ Halong Sailing Festival 2026
 
 赛后，组委会为获奖球队和球员举行颁奖仪式。蒙阳坊队、陆魂乡队和平辽队分获冠、亚、季军。此外，组委会还颁发了多项个人奖项。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 东道主陆魂队表现出色，夺得亚军。
 

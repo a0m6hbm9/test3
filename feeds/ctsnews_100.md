@@ -152,7 +152,7 @@
 
 死刑議題，國民黨打算延伸到總統大選，民進黨如何拆彈，也先看藍營的有志大位之士，怎麼回應！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116325.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
 
 標籤：國民黨、盧秀燕、死刑、洪孟楷
 
@@ -176,7 +176,7 @@
 
 這幾天白沙屯媽祖造訪，剛好遇上寒流來襲，天氣冷颼颼，大家都想喝喝熱湯暖胃暖身，廟方的美意，也讓更多人再次品嘗到，東港飯湯的好滋味。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116325.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116326.jpg"></div>
 
@@ -228,7 +228,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116263.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116325.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
 
 標籤：寒流、機車族、騎車
 
@@ -334,22 +334,6 @@
 
 
 ---
-### 拚市占！　SK海力士提前量產第7代高頻寬記憶體 - 國際
-
-*2026-12-27 14:25｜華視新聞網*
-
-拚市占！ SK海力士提前量產第7代高頻寬記憶體
-
-南韓記憶體大廠「SK海力士」今(27)日宣布，已完成第七代高頻寬記憶體產品「HBM4E」的研發工作，並正式啟動量產。
-
-韓聯社報導，「HBM4E」為8層堆疊，是晶片業界首例。與上一代產品HBM4相比，單引腳數據傳輸速率超過每秒16GB，是業界最高水準，電能效率提高20%以上。
-
-SK海力士表示，將透過此次提前量產，向全球客戶大量提供商用樣品進行驗證。韓媒報導，SK海力士為輝達在AI晶片的供應商之一，與三星電子在HBM市場競爭激烈，如今SK宣布提前量產，也凸顯積極搶攻輝達AI商機。
-
-標籤：南韓、記憶體、SK
-
-
----
 ### 磊山保經2026年獲16項專業獎項肯定 - 產業
 
 *2026-12-24 14:07｜華視新聞網*
@@ -432,7 +416,7 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116373.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -544,7 +528,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116366.jpg"></div>
 

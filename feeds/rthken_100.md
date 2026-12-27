@@ -1,8 +1,20 @@
+### Hasina 'faces immediate arrest upon return'
+
+*2026-12-27 15:51*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882986_1_20261227155147.jpg?w=800&ssl=1&quality=75"></div>
+
+Bangladesh security forces guard the Benapole checkpoint, where Sheikh Hasina plans to return on Monday. Photo: Reuters
+
+Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, Dhaka's chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party has said. "If any perpetrator is spotted along the border, he or she will be arrested under the law relating to crimes against humanity," Bangladesh chief prosecutor Aminul Islam told reporters in the border district of Jessore. "They will be arrested immediately and sent to Dhaka. The law requires us to arrest them, whatever means they may resort to." Hasina, who has lived in exile in India since fleeing a mass uprising in 2024, on Saturday said she was determined to return home, declaring that "a death warrant does not frighten me". The former prime minister was sentenced to death in absentia in 2025 for crimes against humanity over a crackdown on protesters during the uprising, which killed an estimated 1,400 people, according to the United Nations. She has rejected the charges, dismissing her trial as a "jurisprudential joke". The chief prosecutor, who led the case against Hasina at Bangladesh's International Crimes Tribunal, said Dhaka had repeatedly asked India to extradite "fugitive offenders". "Those who are fugitives, have been convicted and are currently in India should be covered by the extradition treaty," he said. "Those fugitive offenders who are now roaming around in India should be arrested and extradited. That is our appeal to the Indian government." New Delhi has said Bangladesh's extradition request is under "legal review", but has made no public commitment to handing Hasina over. The prosecutor's comments came as supporters of Hasina's Awami League party prepared to welcome the former leader at the frontier with India. AFP teams on both sides of the border saw armed guards patrolling the heavily fortified crossing between Benapole in Bangladesh and Petrapole in India. Shahid Biswas, an Awami League worker who passed from India into Bangladesh through the Benapole crossing, said he had come to inspect the final preparations. "Our leaders, including Sheikh Hasina, will be here tomorrow in the morning," he told AFP at a makeshift canopy fitted with loudspeakers, adding that she would address supporters. "She will be welcomed by a sea of Awami League supporters who are currently on their way to the border." AFP journalists in Bangladesh saw several military vehicles, including armoured personnel carriers, along routes leading to the border post. Across the border in India's West Bengal state, local politician Tarak Nath Das said security had been strengthened in anticipation of Hasina's passage. "Local residents are expected to gather to see Sheikh Mujibur's daughter, Sheikh Hasina, pass through the area. People will watch her and bid her farewell," Das told AFP. In the Bangladesh capital Dhaka, however, several hundred members of the opposition National Citizen Party marched through the streets, chanting slogans against Hasina and India. (AFP)
+
+
+---
 ### Flu outbreak may last till CNY, says expert
 
 *2026-12-27 13:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882981_1_20261227130859.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882981_1_20261227130859.jpg?w=800&ssl=1&quality=75"></div>
 
 David Hui says the current flu outbreak is lasting longer than usual. Photo: RTHK
 
@@ -14,7 +26,7 @@ Respiratory health expert David Hui on Sunday said the flu outbreak in the city 
 
 *2026-12-27 12:24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882976_1_20261227113946.jpg?w=800&ssl=1&quality=75"></div>
 
 The Observatory called on the public to stay warm. File photo: RTHK
 
@@ -26,7 +38,7 @@ The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday 
 
 *2026-12-27 12:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882975_1_20261227113520.jpg?w=800&ssl=1&quality=75"></div>
 
 Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
 
@@ -150,7 +162,7 @@ Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882934_1_20261226194327.jpg&q=75"></div>
 
-Security forces guard the Benapole crossing where Sheikh Hasina plans to return on Monday. Photo: Reuters
+Members of India's Border Security Force guard the Petrapole crossing along the border with Bangladesh. Photo: Reuters
 
 Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party has said, urging supporters to gather in huge numbers. Around 15,000 Awami League supporters, some armed with machetes and Molotov cocktails, gathered in southern Bangladesh's Faridpur district, one of Hasina's strongholds, police said. "They detonated Molotov cocktails, set tyres on fire, vandalised toll booths and other establishments, and set them ablaze," senior police officer Mohammed Raihan Gafur told AFP. "We are protecting the police station, as the number of protesters now is 10-15,000. We are waiting for further reinforcement." At Jessore, police erected checkpoints and deployed special forces near the Benapole crossing border post with India, where Hasina has lived in exile since fleeing a student-led uprising that toppled her government in August 2024. Supporters of Hasina's banned party – thousands of whom have been arrested in recent months – have been accused of felling trees and disrupting transport in several districts of Bangladesh. The prospect of her return has reignited political divisions in the South Asian nation, with activists from the rival Bangladesh Nationalist Party (BNP) vowing to stop her supporters from mobilising. "We have kept our people on standby at all key points," Shawkat Shahid, a BNP leader in the party stronghold of Jessore, told AFP. "Even so, if they still start marching, people will beat them to death." Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters during the 2024 uprising, which killed an estimated 1,400 people, according to the United Nations. She has rejected the charges, dismissing her trial as a "jurisprudential joke". At the Benapole border crossing in Jessore, police established at least six new checkpoints, while BNP activists gathered along roads to monitor suspicious movements. "We are making sure that vehicles registered outside Jessore don't go unchecked," a police officer told AFP, requesting anonymity because he was not authorised to speak to the media. Senior police officer Rezaul Karim said four prison vans had been placed on standby. "We came to know that some people without passports and travel documents might arrive. As part of our preparations, we brought in the vans," he said. Special Weapons and Tactics teams had also been deployed "to prevent any acts of sabotage", Karim said. BNP leaders have issued warnings against any attempt by Hasina or her supporters to enter Bangladesh. "Those who flee Bangladesh with nothing but the clothes on their backs don't return with elaborate arrangements," Anindya Islam Amit, a BNP lawmaker from Jessore, told a rally on Friday. "If they really want to come back, they will have to sneak in," he said. "The people of this country have been waiting to give you a grand reception. They will take you to the tribunal to ensure that the verdict is implemented." Clashes between rival political factions have killed at least 26 people across Bangladesh since November, according to police and rights groups, with thousands of Awami League supporters arrested. The unrest has disrupted transport across large parts of Bangladesh, with more than a dozen districts cut off from the capital Dhaka. Travellers between Dhaka and southern Bangladesh were avoiding the key Padma Multipurpose Bridge over security fears after Awami League supporters staged surprise processions. (AFP)
 
@@ -1213,15 +1225,3 @@ The government has proposed amending the law to bring prize games with gambling 
 The Department of Health warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
 
 Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday. The haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines. Officers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate. Tirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea. Oral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes. Topical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site. Under the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons. The inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires. Products containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription. The Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number. The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.
-
-
----
-### Five injured in Tokyo train derailment
-
-*2026-12-23 11:21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
-
-Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
-
-A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed. Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)

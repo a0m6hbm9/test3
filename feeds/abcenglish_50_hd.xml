@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T06:38:45+00:00</updated>
+  <updated>2026-12-27T07:59:30+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390</id>
+    <title>Boomers duo hit the scoreboard in frustrating NBA defeats</title>
+    <updated>2026-12-27T07:59:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390"/>
+    <summary>Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.</summary>
+    <category term="Basketball"/>
+    <category term="Sport"/>
+    <published>2026-12-27T07:59:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056</id>
+    <title>Australia stumbles into untimely transition, with NZ poised to profit</title>
+    <updated>2026-12-27T07:52:18+00:00</updated>
+    <author>
+      <name>Dean Bilton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056"/>
+    <summary>Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-27T07:52:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788</id>
+    <title>Quick hits: Cummins the batter, Ravindra the bowler and a special grab</title>
+    <updated>2026-12-27T07:39:27+00:00</updated>
+    <author>
+      <name>Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788"/>
+    <summary>A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-27T07:39:27+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994</id>
     <title>Government crackdown leads to record number of NDIS fraudsters jailed</title>
@@ -44,15 +86,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074</id>
-    <title>Perth AI freeway cameras fine 2600 drivers in two weeks</title>
+    <title>Perth AI freeway cameras fine 2,600 drivers in two weeks</title>
     <updated>2026-12-27T06:13:45+00:00</updated>
     <author>
       <name>Madigan Landry</name>
     </author>
-    <content type="html"><![CDATA[<p>New AI cameras along Mitchell Freeway capture more than 2600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.
+    <content type="html"><![CDATA[<p>New AI cameras along Mitchell Freeway capture more than 2,600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"/>
-    <summary>New AI cameras along Mitchell Freeway capture more than 2600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.</summary>
+    <summary>New AI cameras along Mitchell Freeway capture more than 2,600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.</summary>
     <category term="AI"/>
     <category term="Road Accidents and Incidents"/>
     <category term="Police"/>
@@ -329,45 +371,5 @@
     <category term="Soccer"/>
     <category term="NRL"/>
     <published>2026-12-26T22:08:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712</id>
-    <title>Tropical low expected to reach category one off Far North Queensland</title>
-    <updated>2026-12-26T22:04:53+00:00</updated>
-    <content type="html"><![CDATA[<p>A tropical low is expected to intensify into a cyclone this afternoon before making landfall tomorrow morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"/>
-    <summary>A tropical low is expected to intensify into a cyclone this afternoon before making landfall tomorrow morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.</summary>
-    <category term="Cyclones"/>
-    <published>2026-12-26T22:04:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesday/107538640</id>
-    <title>Locals, visitors urged to leave Wimmera before catastrophic fire day</title>
-    <updated>2026-12-26T21:25:37+00:00</updated>
-    <author>
-      <name>Melissa Brown</name>
-    </author>
-    <content type="html"><![CDATA[<p>Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesday/107538640"/>
-    <summary>Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.</summary>
-    <category term="Bushfires"/>
-    <published>2026-12-26T21:25:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206</id>
-    <title>Liam Neeson's recent film raises question of cost versus profit for Australia</title>
-    <updated>2026-12-26T21:10:42+00:00</updated>
-    <author>
-      <name>Niki Burnside</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206"/>
-    <summary>The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.</summary>
-    <category term="Film Industry"/>
-    <category term="Movies"/>
-    <published>2026-12-26T21:10:42+00:00</published>
   </entry>
 </feed>

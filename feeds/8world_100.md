@@ -1,3 +1,33 @@
+### 马警于第二通道柏伶收费站执法 扣108摩托车逮126人
+
+*2026-12-27 15:37｜8world*
+
+摘要：马来西亚警方在柔佛柏伶收费站执法，扣押108辆摩托车并逮捕126人。
+
+警方指该处是非法飙摩托车族聚集热点，涉及危险动作和噪音滋扰。
+
+落网者年龄17岁至30岁；警方另开出163张罚单，充公64辆涉违法改装等摩托车。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_153508.png?w=800&ssl=1&quality=75"></div>
+
+马来西亚警方在柔佛州马新第二通道的柏伶收费站展开执法行动，扣押108辆摩托车，并逮捕126名男女。（图：星洲网/马国警方提供）
+
+马来西亚警方在柔佛州马新第二通道的柏伶收费站展开执法行动，扣押108辆摩托车，并逮捕126名男女。
+
+马国媒体报道，依斯干达公主城警区主任拉丁发表文告指出，有关地点被鉴定为非法飙摩托车族聚集热点，他们甚至在那里做出危险动作和制造噪音。
+
+落网的117名男子和9名女子，年龄介于17岁到30岁。
+
+拉丁也指出，警方一共开出163张罚单，同时充公64辆摩托车，这些车主的违法行为包括擅自改装排气管结构和车牌，违反交通规则等。
+
+標籤：马来西亚、马新第二通道、柏伶收费站、摩托车、违反交通规则、非法改装、Singapore-Malaysia Second Link、Perling Toll Plaza
+
+
+---
 ### 以新政府上台后首大规模空袭黎巴嫩 真主党参谋长身亡
 
 *2026-12-27 15:28｜8world*
@@ -12,7 +42,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ytEPUX6s--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F27%2Fw_0.jpg%3Fitok%3Dsdzp8C9E&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--ytEPUX6s--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/27/w_0.jpg?w=800&ssl=1&quality=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -36,7 +66,7 @@
 
 
 ---
-### 孟加拉检方：前总理哈西娜一旦返国即被捕
+### 孟加拉检方：前总理哈西娜一旦返国 将立即被捕
 
 *2026-12-27 15:17｜8world*
 
@@ -50,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_151717.png%3Fitok%3Dkn9tkWCL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_151717.png?w=800&ssl=1&quality=75"></div>
 
 孟加拉首席检察官阿米努尔·伊斯兰在边境地区杰索尔接受媒体采访。（图：法新社/Salahuddin Ahmed）
 
@@ -80,7 +110,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Funtitled_design_21.png%3Fitok%3DUvW6gB11&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/untitled_design_21.png?w=800&ssl=1&quality=75"></div>
 
 一辆印有送货平台Lalamove标志的货车在勿洛南1道疑似打滑翻覆。（图：Facebook/Singapura Channel）
 
@@ -112,7 +142,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2FScreenshot%25202026-12-27%2520133450.png%3Fitok%3D7h0kEca4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/Screenshot%202026-12-27%20133450.png?w=800&ssl=1&quality=75"></div>
 
 新山中央车站巴士。（图：CNA/Zamzahuri Abas）
 
@@ -142,7 +172,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fdsc_1472.jpg%3Fitok%3DsVJAiL2O&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/dsc_1472.jpg?w=800&ssl=1&quality=75"></div>
 
 涉及在快速公路驾驶巴士撞多车事故的已故纳兰基利（Nalangilli Nagarajan）亲属拉着行李箱，随警员进入停尸间。（图：亚洲新闻台CNA/Syamil Sapari）
 
@@ -154,7 +184,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 上午11点15分左右，男子在三名警员的陪同下进入停尸间办理手续。男亲属在中午12点多完成认领手续，然后随殡葬业者离开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fimg_7064.jpg%3Fitok%3D_kqOqwvv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/img_7064.jpg?w=800&ssl=1&quality=75"></div>
 
 男司机的亲属到卫生科学局的停尸间认领遗体。亲属神情凝重，多次双手合十，谢绝进一步受访。记者之后尝试与他对话但都被婉拒。（图：梁居磊）
 
@@ -162,7 +192,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 殡葬业者Eternal Glory Bereavement Services的三名职员也在场，但他们不愿受访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fc1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg%3Fitok%3DM63x2Czc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/c1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg?w=800&ssl=1&quality=75"></div>
 
 载着男司机遗体的灵车在中午12点40多分离开停尸间。（图：CNA/Syamil Sapari）
 
@@ -190,7 +220,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_131443.png%3Fitok%3DpcJrEiq-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_131443.png?w=800&ssl=1&quality=75"></div>
 
 阿末扎希在柔佛新山巴西柏兰宜王宫觐见国家元首。（图：Facebook / Zahid Hamidi﻿）
 
@@ -236,7 +266,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F12%2Fistock-2191736230.jpg%3Fitok%3DKyBgyiH_&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/12/istock-2191736230.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 公用事业局（PUB）今天（27日）下午发布预警指，受到大雨影响，部分路段可能出现突发性淹水。
 
@@ -365,40 +395,6 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 黎巴嫩当局本月1日决定，将一起涉及真主党半吨炸药遭查获的案件，移交专门审理危害国家安全罪行的法庭处理，引发真主党支持者连续数星期举行示威、封锁道路，部分示威活动更演变成暴力事件。
 
 標籤：真主党、贝鲁特国际机场、Hezbollah、暂停航班起降、反政府示威
-
-
----
-### 古巴国家主席：绝不会向美国侵略行动屈服
-
-*2026-12-27 09:58｜8world*
-
-摘要：古巴国家主席迪亚斯·卡内尔说，古巴不会向美国侵略行动屈服，也不会毫无防备地遭突袭。
-
-美军过去一天调派至少22架空中加油机到佛罗里达州，并在古巴附近部署搜救飞机和军舰。
-
-有关部署加剧外界对美国可能采取军事行动、推翻古巴共产党政府的揣测；据报道白宫和五角大楼正拟定方案。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_095810.png%3Fitok%3DgBwibmDs&q=75"></div>
-
-古巴国家主席迪亚斯·卡内尔。（图：法新社）
-
-随着外界对美国可能向古巴采取军事行动的揣测升温，古巴国家主席迪亚斯·卡内尔（Miguel Diaz-Canel）表明，古巴绝不会向美国的侵略行动屈服。
-
-古巴官方报章《格拉玛报》报道，卡内尔在中部比亚克拉拉省同地方政府代表开会时说，古巴充分了解当前面对的挑战，也清楚国家可能遭到侵略的风险，并一直为此做好准备。
-
-他强调，古巴绝不会投降，也不会在毫无防备的情况下遭到突袭。
-
-《法新社》报道，美军过去一天从美国各地调派至少22架空中加油机到邻近古巴的佛罗里达州。美国空军也出动三架搜救飞机飞往佛罗里达群岛，海军则在古巴东南部外海部署一艘大型军舰。
-
-美军的最新部署加剧了外界的揣测，认为美国可能通过军事行动推翻古巴共产党政府。另有媒体报道，白宫和美国国防部正在拟定军事行动方案。
-
-美国长期对古巴实施经济、金融封锁和贸易禁运。继今年早些时候对委内瑞拉、伊朗相继发动军事行动后，美国又对古巴发出威胁，并进一步加大对古巴施压，实施石油封锁。
-
-標籤：军事行动、迪亚斯·卡内尔、Miguel Diaz-Canel、屈服
 
 
 ---
@@ -1008,33 +1004,37 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 
 ---
-### 印尼林贾尼火山明年元旦起暂停登山活动三个月
+### 古巴国家主席：绝不会向美国侵略行动屈服
 
-*2026-12-26 10:35｜8world*
+*2026-12-27 09:58｜8world*
 
-摘要：印尼龙目岛林贾尼火山明年1月1日至3月31日暂停登山活动。
+摘要：古巴国家主席迪亚斯·卡内尔说，古巴不会向美国侵略行动屈服，也不会毫无防备地遭突袭。
 
-林贾尼国家公园管理局说，关闭是为让生态系统恢复，并防范极端天气和自然灾害风险。
+美军过去一天调派至少22架空中加油机到佛罗里达州，并在古巴附近部署搜救飞机和军舰。
 
-年底登山游客最迟本月29日订票、31日出发，明年1月3日前离园；已购票者可按票面日期登山。
+有关部署加剧外界对美国可能采取军事行动、推翻古巴共产党政府的揣测；据报道白宫和五角大楼正拟定方案。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_095810.png%3Fitok%3DgBwibmDs&q=75"></div>
 
-印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
+古巴国家主席迪亚斯·卡内尔。（图：法新社）
 
-印度尼西亚旅游胜地龙目岛的林贾尼火山（Mount Rinjani），将从明年1月1日起暂停登山活动三个月，直到3月31日。
+随着外界对美国可能向古巴采取军事行动的揣测升温，古巴国家主席迪亚斯·卡内尔（Miguel Diaz-Canel）表明，古巴绝不会向美国的侵略行动屈服。
 
-印尼安塔拉通讯社报道，林贾尼国家公园管理局表示，暂时关闭登山路线是为了让公园的生态系统得到恢复，同时防范极端天气及相关自然灾害带来的风险。
+古巴官方报章《格拉玛报》报道，卡内尔在中部比亚克拉拉省同地方政府代表开会时说，古巴充分了解当前面对的挑战，也清楚国家可能遭到侵略的风险，并一直为此做好准备。
 
-有意在今年底登山的游客，最迟必须在本月29日订票，并在31日出发登山，明年1月3日之前离开国家公园。已经购票的游客仍可按照门票注明的日期登山。
+他强调，古巴绝不会投降，也不会在毫无防备的情况下遭到突袭。
 
-关闭措施涵盖所有登山路线的入口。当局促请游客和当地居民留意相关安排，提前规划行程。
+《法新社》报道，美军过去一天从美国各地调派至少22架空中加油机到邻近古巴的佛罗里达州。美国空军也出动三架搜救飞机飞往佛罗里达群岛，海军则在古巴东南部外海部署一艘大型军舰。
 
-標籤：印度尼西亚、龙目岛、林贾尼火山、Mount Rinjani
+美军的最新部署加剧了外界的揣测，认为美国可能通过军事行动推翻古巴共产党政府。另有媒体报道，白宫和美国国防部正在拟定军事行动方案。
+
+美国长期对古巴实施经济、金融封锁和贸易禁运。继今年早些时候对委内瑞拉、伊朗相继发动军事行动后，美国又对古巴发出威胁，并进一步加大对古巴施压，实施石油封锁。
+
+標籤：军事行动、迪亚斯·卡内尔、Miguel Diaz-Canel、屈服
 
 
 ---
@@ -1282,38 +1282,6 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 
 ---
-### 俄军圣诞停火结束约一小时后袭击基辅 造成1死13伤
-
-*2026-12-27 06:49｜8world*
-
-摘要：圣诞节首轮停火26日清晨结束约一小时后，俄罗斯袭击基辅，造成1人死亡、13人受伤。
-
-泽连斯基说，俄军动用弹道导弹和喷气式无人机大举袭击乌克兰。
-
-泽连斯基指普京蓄意破坏美国外交努力，并呼吁美国更积极防止局势升级。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
-
-俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
-
-俄罗斯在圣诞节停火协议结束约一个小时后，出动导弹和无人机袭击乌克兰首都基辅，造成一人死亡、13人受伤。
-
-《路透社》报道，俄乌双方原定在佳节期间三度暂时停火，首轮停火在新加坡时间昨天（26日）清晨5点零1分结束。
-
-乌克兰总统泽连斯基说，俄军随后就出动弹道导弹和喷气式无人机，大举袭击乌克兰。
-
-泽连斯基指责俄罗斯总统普京蓄意破坏美国的外交努力，即使双方同意暂时停火，也要让乌克兰民众的生活陷入困境。他希望美国采取更积极的行动，维护外交努力取得的进展，并防止局势升级。
-
-在为期两天的停火期间，基辅居民大部分时间都面对电力供应中断的问题。最新一轮袭击使他们的处境雪上加霜。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
 ### 狮城男童游哈尔滨走散 救援队半小时助一家团圆
 
 *2026-12-27 09:33｜8world*
@@ -1328,7 +1296,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.05_am.jpeg?w=800&ssl=1&quality=75"></div>
 
 男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
 
@@ -1344,7 +1312,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg?w=800&ssl=1&quality=75"></div>
 
 救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
 
@@ -1356,7 +1324,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am.jpeg?w=800&ssl=1&quality=75"></div>
 
 狮城母子俩与救援队合影。（图：《哈尔滨日报》）
 
@@ -2604,13 +2572,13 @@ Paul也邀请顾客在餐厅结业前，携同亲友前来品尝喜爱的槟城�
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_di-ying-wenture-into-china_01.png%3Fitok%3DiCB5KyJc&q=75"></div><p align="center"><em>（图：艺人TikTok视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_di-ying-wenture-into-china_01.png?w=800&ssl=1&quality=70"></div><p align="center"><em>（图：艺人TikTok视频截图）</em></p>
 
 （综合讯）狄莺积极拓展中国大陆歌仔戏市场，近日再度前往厦门演出，合作对象是当地知名歌仔戏小生杨跃宗。
 
 狄莺早前曾介绍杨跃宗是自己的合作伙伴，两人还合唱《薛平贵与王宝钏》的经典唱段《身骑白马》。她透露，杨跃宗在厦门相当有名气，甚至让她忍不住“吃醋”，两人台上默契十足。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_di-ying-wenture-into-china_02.png%3Fitok%3DRVAoeg_r&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_di-ying-wenture-into-china_02.png?w=800&ssl=1&quality=75"></div>
 
 杨怀民（左）澄清与杨跃宗并无师徒关系。（图：互联网）
 
@@ -2644,7 +2612,7 @@ Paul也邀请顾客在餐厅结业前，携同亲友前来品尝喜爱的槟城�
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_wong-jing-says-messy-private-lives-hurt-stars-careers.png%3Fitok%3DBW3vuKJu&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_wong-jing-says-messy-private-lives-hurt-stars-careers.png?w=800&ssl=1&quality=75"></div>
 
 （综合讯）20岁的中国男星近日卷入性侵疑云，香港导演王晶近日接受采访时谈及此事，直言年轻艺人如果缺乏管教，容易在成名后迷失自我。
 
@@ -2678,7 +2646,7 @@ Hilary Swank于今年10月公开怀孕消息，当时透露宝宝将在圣诞节
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_hilary-swank-welcomes-third-child-this-christmas.png%3Fitok%3DOCvsomsv&q=75"></div><p align="center"><em>（图：艺人IG）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hilary-swank-welcomes-third-child-this-christmas.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人IG）</em></p>
 
 （综合讯）52岁的奥斯卡影后Hilary Swank在圣诞节（12月25日）分享喜讯，宣布迎来第3个孩子！她与丈夫Philip Schneider婚后育有一对龙凤胎，如今一家再添新成员。
 
@@ -2712,7 +2680,7 @@ Hilary Swank于2023年、48岁时首次成为母亲，诞下一对龙凤胎。�
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_karena-ng-husband-asks-her-did-you-marry_up.png%3Fitok%3D_VJuUiHF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_karena-ng-husband-asks-her-did-you-marry_up.png?w=800&ssl=1&quality=75"></div>
 
 （综合讯）吴千语于2023年嫁给“百亿富三代”施伯雄，两人婚后经常结伴出游、甜蜜放闪，感情依旧甜蜜。
 
@@ -2982,7 +2950,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=800&ssl=1&quality=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
 
@@ -3010,7 +2978,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=800&ssl=1&quality=75"></div>
 
 港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。
 
@@ -3020,7 +2988,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_01.jpg%3Fitok%3DVsJFZzLA&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_01.jpg?w=800&ssl=1&quality=75"></div>
 
 双金影后贾静雯与陈靖可领衔主演的都市爱情剧《紫色大丽花》，讲述中年美丽富婆辛丽花（贾静雯饰）的人生看似什么都有，实际上正站在低谷：婚姻破裂，身边还藏着家庭阴谋。她不再是等别人拯救的女主角，而是一个看得懂局、也敢下场的人。
 
@@ -3028,13 +2996,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 剧中两人各怀心思、彼此试探，辛丽花明知对方另有目的，却仍选择走进这场局。谈及这段复杂的情感关系，贾静雯以“始于欺骗，最终救赎”形容两人之间的情感转折。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_02.jpg%3Fitok%3DGS-_U06I&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 心理惊悚剧“The Twin”由Jamie Dornan、Mackenzie Davis、Gary Lewis、Iain De Caestecker及 Issy MacDonald主演。
 
 Jamie Dornan一人分饰疏远多年的同卵双胞胎Adam与Lee，Mackenzie Davis饰演Adam的妻子Nicola。当Lee突然回到两人生活，一段纠缠的旧情、一场突发事故与为保护孩子而维持的谎言，把3人推向一周的秘密风暴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_04.jpg%3Fitok%3DowQaZPXF&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 年度最具话题性的恐怖电影“Obsession”，凭借“愿望成真却逐渐失控”的独特设定，在全球掀起热烈讨论。这部作品以低制作成本，缔造了票房佳绩，并一举拿下西班牙锡切斯奇幻影展3项大奖，成为今年最令人惊艳的恐怖片黑马。
 
@@ -3066,9 +3034,9 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
 
 （图：Sony Pictures ）
 
@@ -3080,11 +3048,11 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_01.jpeg%3Fitok%3DLG0z8km3&q=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_02.jpeg%3Fitok%3DP3PYpRYa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_02.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_03.png%3Fitok%3DPnOWXSOS&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_03.png?w=800&ssl=1&quality=75"></div>
 
 其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
 
@@ -3116,7 +3084,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成本太高、制作太难而只能停留在脑海里的点子，终于有机会实现。
 
@@ -3124,7 +3092,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 来自柔佛，目前已是新加坡永久居民的丘俊鑫，在狮城生活打拼了整整10年。对他来说，涉猎儿童内容不只是事业上的新尝试，更像是用自己擅长的创意和手上的科技资源，实实在在为下一代做点有趣又有意义的事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_02.png%3Fitok%3D9881A8bg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_02.png?w=800&ssl=1&quality=75"></div>
 
 “欢”主打8岁以下的小朋友，核心成员是10个代表不同职业的动物卡通角色，例如警察、医生、飞行员、消防员等。以后不仅有好听又洗脑的原创儿歌，还会搭配轻松好玩的AI 3D动画短片。与其干巴巴地说教，不如让孩子们跟着这些可爱的小伙伴们边唱边看，在潜移默化中认识各行各业，并把勇气、爱心、责任感和团队精神这些好品格种进心里。
 
@@ -3154,7 +3122,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -3164,7 +3132,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=800&ssl=1&quality=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -3188,7 +3156,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=800&ssl=1&quality=70"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -3216,7 +3184,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg?w=800&ssl=1&quality=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3244,7 +3212,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
 海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
 
@@ -3252,7 +3220,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png?w=800&ssl=1&quality=75"></div>
 
 这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
 
@@ -3264,11 +3232,11 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg?w=800&ssl=1&quality=65"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
 
 海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
 
 海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
 
@@ -3294,9 +3262,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek.jpg?w=800&ssl=1&quality=55"></div>
 
 （图：People People Brewing Co.）
 
@@ -3306,7 +3274,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek2.jpg?w=800&ssl=1&quality=60"></div>
 
 （图：People People Brewing Co.）
 
@@ -3434,7 +3402,7 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ls_merry_christmas_01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 圣诞节年年过，但你真的了解这个节日吗？从熟悉的圣诞习俗到意想不到的节日趣闻，今天（25日）就来解锁几个圣诞冷知识，看看哪些会颠覆你的既有印象！
 
@@ -3442,11 +3410,11 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 其中一个广为流传的故事，就是他曾秘密向有需要的家庭送上金钱和帮助，后来，Saint Nicholas乐于助人的形象逐渐演变成圣诞老人送礼物的传统。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_04.jpg%3Fitok%3D-AIsPZsY&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ls_merry_christmas_04.jpg?w=800&ssl=1&quality=75"></div>
 
 圣诞袜几乎是每年布置圣诞装饰时少不了的元素，但为什么是袜子，而不是鞋子或礼物盒？其实这个习俗据说和Saint Nicholas帮助贫困家庭的故事有关，相传他曾偷偷把金子送给一户贫困家庭，金子刚好掉进挂在壁炉旁晾干的袜子里。后来，这个故事逐渐演变成圣诞节挂袜子的习俗，孩子们会在圣诞夜把袜子挂在壁炉旁或床边，期待圣诞老人把礼物放进去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_02.jpg%3Fitok%3DVfEInhoJ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ls_merry_christmas_02.jpg?w=800&ssl=1&quality=75"></div>
 
 现在一说到圣诞老人，想必你的脑海中马上浮现红色外套、白色毛边和大胡子的经典造型。不过，圣诞老人并不是从一开始就穿红色衣服！
 
@@ -3458,7 +3426,7 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 
 而这个说法在英语中早有历史，16世纪的书信里已经出现类似表达，到了1843年，英国作家Charles Dickens的经典作品“A Christmas Carol”中广泛使用Merry Christmas，加上同年商业圣诞贺卡开始流行，这句话也逐渐成为大家熟悉的节日祝福语。所以，Merry Christmas并不是随便搭配出来的，而是经过长时间的语言和文化传播，才成为今天的固定说法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_03.jpg%3Fitok%3DbAI2tIPd&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ls_merry_christmas_03.jpg?w=800&ssl=1&quality=75"></div>
 
 在不少西方圣诞电影里，常常会出现一个浪漫桥段：两个人刚好站在悬挂的槲寄生（Mistletoe）下面，就要交换一个吻。在北欧神话中，爱与美之神Frigg的儿子Baldur曾被槲寄生制成的箭射杀，Frigg的眼泪化作了槲寄生上的白色浆果，使儿子起死回生。为了感谢槲寄生，Frigg发誓，凡是站在槲寄生下的人，都不再相互仇恨，而是要以亲吻来代表爱与宽恕。
 
@@ -3469,3 +3437,63 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 如果想寄信给圣诞老人，可以寄到这个地址： Santa Claus，Tähtikuja 1，96930 Arctic Circle ， Finland。
 
 標籤：圣诞2026、圣诞节、Christmas
+
+
+---
+### 快闪新山Sutera巡店 杨明2026年收获满满
+
+*2026-12-24 11:05｜李宛纹*
+
+摘要：杨明近年积极经营餐饮事业，参与创办的丰六道烧腊铺从八打灵再也SS2起步，现已拓展至Sunway Pyramid、沙巴亚庇和新山，并以联营模式进驻Sutera潮六鲜鸡煲牛肉火锅。
+
+杨明因喜爱香港烧腊，加上长期往返马来西亚，决定把港式风味带入当地；品牌主打现烤脆皮、黑胡椒烧味，也重视辣椒酱、姜蓉和药材汤等细节。
+
+杨明坦言叉烧是最爱，也承载入行初期拍戏吃盒饭的回忆。回顾2026年，他完成《爱回家开心速递》《超时空男臣2》工作，并与庄思明结婚，事业爱情双丰收。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming1a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming2.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming5.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming9.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
+
+香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
+
+杨明于12月22日特别快闪新山巡店，与粉丝见面。谈起为什么会投资烧腊店，杨明告诉记者，早在20年前第一次来马来西亚就很喜欢这里，几乎每年都会来。后来认识了马来西亚籍太太庄思明，更经常陪伴太太回马来西亚探亲。本身就是烧腊爱好者的他，尤其钟情叉烧、烧鹅和烧鸭，也因此萌生了一个想法：为什么马来西亚没有一间像香港这样的烧腊店？在香港，几乎每条街都能找到烧腊店，于是他便与吉隆坡的朋友聊起开店的可能性。不过，杨明强调，既然要做，味道一定要达到香港的水准，尤其必须先找到好的烧腊师傅。
+
+丰六道于2026年8月从八打灵再也SS2起步，以现烤脆皮及黑胡椒风味烧味作为特色。开业后获得街坊邻居支持，甚至有人不惜开车数小时专程前来品尝，让他更有信心继续拓展。目前品牌已陆续进驻Sunway Pyramid、沙巴亚庇，并进一步来到新山，杨明希望未来在不同地方都能看到丰六道的身影。
+
+问杨明最喜欢哪一种烧腊，他毫不犹豫选择叉烧。他说：“我从小到大最喜欢吃叉烧，总之看到叉烧，不管多饱都要吃！”
+
+其实，这份对叉烧的喜爱还与他的演艺生涯有关。杨明透露，自己28年前从训练班入行，刚开始拍戏并不是每天都有工开，而在外景拍摄时，剧组通常会准备盒饭，其中最常见的就是叉烧拼鸡或拼烧肉。每次拿盒饭，他都会特别挑选有叉烧的那一份。他笑说：“可以说是烧腊饭养大我的！”
+
+对当时刚入行的他而言，能够拿到盒饭就代表当天有工作、有演出机会，因此烧腊饭也成为那段日子里一种特别的精神支柱。
+
+对于丰六道的出品，杨明表示目前还没有找到自己觉得“不好吃”的食物，因为团队一直在根据顾客反馈调整和改良。除了烧味本身，他也特别重视搭配的酱料与汤品。例如太太庄思明特别喜欢吃烧鸡，而店里有一款自行调配的辣椒酱，就是专门搭配烧鸡享用。另外，姜蓉也是坚持由香港师傅带过来的配方，因为他发现不少地方的姜蓉只有姜，却少了葱花的香气。至于店里看起来颜色有点像酱油的汤，杨明笑指，那其实不是酱油，而是以多种药材熬煮的汤品，灵感来自婆婆家里的传统煲汤方式，每天需要花上约4小时慢慢熬制。这些看似不起眼的细节，正是他希望保留的香港烧腊风味。
+
+除了经营烧腊店，丰六道也与我来也合作推出联名肉干及盆菜，其中比较特别的是大胆尝试推出黑胡椒烧鸭肉干，希望在传统年货中加入不一样的风味。至于盆菜，则象征着丰足与圆满，也承载着新年一家人团聚的美好寓意。
+
+回顾2026年，杨明形容这是相当开心、收获丰富的一年。演艺事业方面，他参与了长达3年的《爱回家开心速递》，并迎来圆满大结局，《超时空男臣2》则刚在两周前杀青。感情生活同样迎来重要里程碑，他与庄思明自2016年相恋，携手走过10年，于2026年8月在吉隆坡举行婚礼，并在12月初于香港正式完成法律登记注册。除了结婚，他还跨足餐饮业，香港的拍摄结束后，他便赶回来看店，目前在演艺工作与餐饮事业之间两边奔波。
+
+谈到2027年的愿望，杨明希望新一年能够过得更加丰富，最重要的是少一些不开心的事情。他笑说，自己其实不喜欢不开心，即使遇到不愉快的事情，也会很快忘记，可能是因为记性比较差。他也希望大家面对生活中的不开心时，都能够尽快调整心情，开开心心走下去。
+
+“我们要继续往前看，一定会有开心的事情等着我们。”
+
+📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
+
+標籤：丰六道、杨明

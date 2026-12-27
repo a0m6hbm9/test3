@@ -1,3 +1,33 @@
+### 马警于第二通道柏伶收费站执法 扣108摩托车逮126人
+
+*2026-12-27 15:37｜8world*
+
+摘要：马来西亚警方在柔佛柏伶收费站执法，扣押108辆摩托车并逮捕126人。
+
+警方指该处是非法飙摩托车族聚集热点，涉及危险动作和噪音滋扰。
+
+落网者年龄17岁至30岁；警方另开出163张罚单，充公64辆涉违法改装等摩托车。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_153508.png?w=1200&ssl=1&quality=75"></div>
+
+马来西亚警方在柔佛州马新第二通道的柏伶收费站展开执法行动，扣押108辆摩托车，并逮捕126名男女。（图：星洲网/马国警方提供）
+
+马来西亚警方在柔佛州马新第二通道的柏伶收费站展开执法行动，扣押108辆摩托车，并逮捕126名男女。
+
+马国媒体报道，依斯干达公主城警区主任拉丁发表文告指出，有关地点被鉴定为非法飙摩托车族聚集热点，他们甚至在那里做出危险动作和制造噪音。
+
+落网的117名男子和9名女子，年龄介于17岁到30岁。
+
+拉丁也指出，警方一共开出163张罚单，同时充公64辆摩托车，这些车主的违法行为包括擅自改装排气管结构和车牌，违反交通规则等。
+
+標籤：马来西亚、马新第二通道、柏伶收费站、摩托车、违反交通规则、非法改装、Singapore-Malaysia Second Link、Perling Toll Plaza
+
+
+---
 ### 以新政府上台后首大规模空袭黎巴嫩 真主党参谋长身亡
 
 *2026-12-27 15:28｜8world*
@@ -12,7 +42,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ytEPUX6s--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F27%2Fw_0.jpg%3Fitok%3Dsdzp8C9E&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--ytEPUX6s--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/12/27/w_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -36,7 +66,7 @@
 
 
 ---
-### 孟加拉检方：前总理哈西娜一旦返国即被捕
+### 孟加拉检方：前总理哈西娜一旦返国 将立即被捕
 
 *2026-12-27 15:17｜8world*
 
@@ -50,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_151717.png%3Fitok%3Dkn9tkWCL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_151717.png?w=1200&ssl=1&quality=75"></div>
 
 孟加拉首席检察官阿米努尔·伊斯兰在边境地区杰索尔接受媒体采访。（图：法新社/Salahuddin Ahmed）
 
@@ -80,7 +110,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Funtitled_design_21.png%3Fitok%3DUvW6gB11&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/untitled_design_21.png?w=1200&ssl=1&quality=75"></div>
 
 一辆印有送货平台Lalamove标志的货车在勿洛南1道疑似打滑翻覆。（图：Facebook/Singapura Channel）
 
@@ -112,7 +142,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2FScreenshot%25202026-12-27%2520133450.png%3Fitok%3D7h0kEca4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/Screenshot%202026-12-27%20133450.png?w=1200&ssl=1&quality=75"></div>
 
 新山中央车站巴士。（图：CNA/Zamzahuri Abas）
 
@@ -142,7 +172,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fdsc_1472.jpg%3Fitok%3DsVJAiL2O&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/dsc_1472.jpg?w=1200&ssl=1&quality=75"></div>
 
 涉及在快速公路驾驶巴士撞多车事故的已故纳兰基利（Nalangilli Nagarajan）亲属拉着行李箱，随警员进入停尸间。（图：亚洲新闻台CNA/Syamil Sapari）
 
@@ -154,7 +184,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 上午11点15分左右，男子在三名警员的陪同下进入停尸间办理手续。男亲属在中午12点多完成认领手续，然后随殡葬业者离开。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fimg_7064.jpg%3Fitok%3D_kqOqwvv&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/img_7064.jpg?w=1200&ssl=1&quality=75"></div>
 
 男司机的亲属到卫生科学局的停尸间认领遗体。亲属神情凝重，多次双手合十，谢绝进一步受访。记者之后尝试与他对话但都被婉拒。（图：梁居磊）
 
@@ -162,7 +192,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 殡葬业者Eternal Glory Bereavement Services的三名职员也在场，但他们不愿受访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fc1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg%3Fitok%3DM63x2Czc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/c1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg?w=1200&ssl=1&quality=75"></div>
 
 载着男司机遗体的灵车在中午12点40多分离开停尸间。（图：CNA/Syamil Sapari）
 
@@ -190,7 +220,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_131443.png%3Fitok%3DpcJrEiq-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_131443.png?w=1200&ssl=1&quality=75"></div>
 
 阿末扎希在柔佛新山巴西柏兰宜王宫觐见国家元首。（图：Facebook / Zahid Hamidi﻿）
 
@@ -236,7 +266,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F12%2Fistock-2191736230.jpg%3Fitok%3DKyBgyiH_&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/12/istock-2191736230.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 公用事业局（PUB）今天（27日）下午发布预警指，受到大雨影响，部分路段可能出现突发性淹水。
 
@@ -365,40 +395,6 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 黎巴嫩当局本月1日决定，将一起涉及真主党半吨炸药遭查获的案件，移交专门审理危害国家安全罪行的法庭处理，引发真主党支持者连续数星期举行示威、封锁道路，部分示威活动更演变成暴力事件。
 
 標籤：真主党、贝鲁特国际机场、Hezbollah、暂停航班起降、反政府示威
-
-
----
-### 古巴国家主席：绝不会向美国侵略行动屈服
-
-*2026-12-27 09:58｜8world*
-
-摘要：古巴国家主席迪亚斯·卡内尔说，古巴不会向美国侵略行动屈服，也不会毫无防备地遭突袭。
-
-美军过去一天调派至少22架空中加油机到佛罗里达州，并在古巴附近部署搜救飞机和军舰。
-
-有关部署加剧外界对美国可能采取军事行动、推翻古巴共产党政府的揣测；据报道白宫和五角大楼正拟定方案。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_095810.png%3Fitok%3DgBwibmDs&q=75"></div>
-
-古巴国家主席迪亚斯·卡内尔。（图：法新社）
-
-随着外界对美国可能向古巴采取军事行动的揣测升温，古巴国家主席迪亚斯·卡内尔（Miguel Diaz-Canel）表明，古巴绝不会向美国的侵略行动屈服。
-
-古巴官方报章《格拉玛报》报道，卡内尔在中部比亚克拉拉省同地方政府代表开会时说，古巴充分了解当前面对的挑战，也清楚国家可能遭到侵略的风险，并一直为此做好准备。
-
-他强调，古巴绝不会投降，也不会在毫无防备的情况下遭到突袭。
-
-《法新社》报道，美军过去一天从美国各地调派至少22架空中加油机到邻近古巴的佛罗里达州。美国空军也出动三架搜救飞机飞往佛罗里达群岛，海军则在古巴东南部外海部署一艘大型军舰。
-
-美军的最新部署加剧了外界的揣测，认为美国可能通过军事行动推翻古巴共产党政府。另有媒体报道，白宫和美国国防部正在拟定军事行动方案。
-
-美国长期对古巴实施经济、金融封锁和贸易禁运。继今年早些时候对委内瑞拉、伊朗相继发动军事行动后，美国又对古巴发出威胁，并进一步加大对古巴施压，实施石油封锁。
-
-標籤：军事行动、迪亚斯·卡内尔、Miguel Diaz-Canel、屈服
 
 
 ---
@@ -1008,33 +1004,37 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 
 ---
-### 印尼林贾尼火山明年元旦起暂停登山活动三个月
+### 古巴国家主席：绝不会向美国侵略行动屈服
 
-*2026-12-26 10:35｜8world*
+*2026-12-27 09:58｜8world*
 
-摘要：印尼龙目岛林贾尼火山明年1月1日至3月31日暂停登山活动。
+摘要：古巴国家主席迪亚斯·卡内尔说，古巴不会向美国侵略行动屈服，也不会毫无防备地遭突袭。
 
-林贾尼国家公园管理局说，关闭是为让生态系统恢复，并防范极端天气和自然灾害风险。
+美军过去一天调派至少22架空中加油机到佛罗里达州，并在古巴附近部署搜救飞机和军舰。
 
-年底登山游客最迟本月29日订票、31日出发，明年1月3日前离园；已购票者可按票面日期登山。
+有关部署加剧外界对美国可能采取军事行动、推翻古巴共产党政府的揣测；据报道白宫和五角大楼正拟定方案。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2Fscreenshot_2026-12-26_085927_3.png%3Fitok%3DN14cegn0&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_095810.png%3Fitok%3DgBwibmDs&q=75"></div>
 
-印度尼西亚旅游胜地龙目岛的林贾尼火山。（图：depositphotos.com）
+古巴国家主席迪亚斯·卡内尔。（图：法新社）
 
-印度尼西亚旅游胜地龙目岛的林贾尼火山（Mount Rinjani），将从明年1月1日起暂停登山活动三个月，直到3月31日。
+随着外界对美国可能向古巴采取军事行动的揣测升温，古巴国家主席迪亚斯·卡内尔（Miguel Diaz-Canel）表明，古巴绝不会向美国的侵略行动屈服。
 
-印尼安塔拉通讯社报道，林贾尼国家公园管理局表示，暂时关闭登山路线是为了让公园的生态系统得到恢复，同时防范极端天气及相关自然灾害带来的风险。
+古巴官方报章《格拉玛报》报道，卡内尔在中部比亚克拉拉省同地方政府代表开会时说，古巴充分了解当前面对的挑战，也清楚国家可能遭到侵略的风险，并一直为此做好准备。
 
-有意在今年底登山的游客，最迟必须在本月29日订票，并在31日出发登山，明年1月3日之前离开国家公园。已经购票的游客仍可按照门票注明的日期登山。
+他强调，古巴绝不会投降，也不会在毫无防备的情况下遭到突袭。
 
-关闭措施涵盖所有登山路线的入口。当局促请游客和当地居民留意相关安排，提前规划行程。
+《法新社》报道，美军过去一天从美国各地调派至少22架空中加油机到邻近古巴的佛罗里达州。美国空军也出动三架搜救飞机飞往佛罗里达群岛，海军则在古巴东南部外海部署一艘大型军舰。
 
-標籤：印度尼西亚、龙目岛、林贾尼火山、Mount Rinjani
+美军的最新部署加剧了外界的揣测，认为美国可能通过军事行动推翻古巴共产党政府。另有媒体报道，白宫和美国国防部正在拟定军事行动方案。
+
+美国长期对古巴实施经济、金融封锁和贸易禁运。继今年早些时候对委内瑞拉、伊朗相继发动军事行动后，美国又对古巴发出威胁，并进一步加大对古巴施压，实施石油封锁。
+
+標籤：军事行动、迪亚斯·卡内尔、Miguel Diaz-Canel、屈服
 
 
 ---
@@ -1282,38 +1282,6 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 
 ---
-### 俄军圣诞停火结束约一小时后袭击基辅 造成1死13伤
-
-*2026-12-27 06:49｜8world*
-
-摘要：圣诞节首轮停火26日清晨结束约一小时后，俄罗斯袭击基辅，造成1人死亡、13人受伤。
-
-泽连斯基说，俄军动用弹道导弹和喷气式无人机大举袭击乌克兰。
-
-泽连斯基指普京蓄意破坏美国外交努力，并呼吁美国更积极防止局势升级。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
-
-俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
-
-俄罗斯在圣诞节停火协议结束约一个小时后，出动导弹和无人机袭击乌克兰首都基辅，造成一人死亡、13人受伤。
-
-《路透社》报道，俄乌双方原定在佳节期间三度暂时停火，首轮停火在新加坡时间昨天（26日）清晨5点零1分结束。
-
-乌克兰总统泽连斯基说，俄军随后就出动弹道导弹和喷气式无人机，大举袭击乌克兰。
-
-泽连斯基指责俄罗斯总统普京蓄意破坏美国的外交努力，即使双方同意暂时停火，也要让乌克兰民众的生活陷入困境。他希望美国采取更积极的行动，维护外交努力取得的进展，并防止局势升级。
-
-在为期两天的停火期间，基辅居民大部分时间都面对电力供应中断的问题。最新一轮袭击使他们的处境雪上加霜。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
 ### 狮城男童游哈尔滨走散 救援队半小时助一家团圆
 
 *2026-12-27 09:33｜8world*
@@ -1328,7 +1296,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.05_am.jpeg?w=1200&ssl=1&quality=75"></div>
 
 男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
 
@@ -1344,7 +1312,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
 
@@ -1356,7 +1324,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/whatsapp_image_2026-12-27_at_9.32.04_am.jpeg?w=1200&ssl=1&quality=75"></div>
 
 狮城母子俩与救援队合影。（图：《哈尔滨日报》）
 
@@ -1789,3 +1757,27 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
 
 標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
+
+
+---
+### 晶片股走强带动 华尔街股市震荡回升
+
+*2026-12-24 09:18｜8world*
+
+股市动态：美国华尔街股市在反复震荡中回弹。道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
+
+摘要：美国华尔街股市震荡回弹，道指起325点，标普500和纳指也上扬。
+
+晶片类股走高带动大市，英伟达股价上扬4.4%。
+
+最新通胀数据强化市场对联储局明年进一步收紧货币政策的预期，令股市走势反复。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。
+
+交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
+
+標籤：全球股市、华尔街股市、stock market、America wall street stock

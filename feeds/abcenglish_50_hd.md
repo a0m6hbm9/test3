@@ -1,3 +1,33 @@
+### Boomers duo hit the scoreboard in frustrating NBA defeats
+
+*2026-12-27 07:59*
+
+Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.
+
+標籤：Basketball、Sport
+
+
+---
+### Australia stumbles into untimely transition, with NZ poised to profit
+
+*2026-12-27 07:52｜Dean Bilton*
+
+Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.
+
+標籤：Cricket、Sport
+
+
+---
+### Quick hits: Cummins the batter, Ravindra the bowler and a special grab
+
+*2026-12-27 07:39｜Henry Hanson*
+
+A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.
+
+標籤：Cricket、Sport
+
+
+---
 ### Government crackdown leads to record number of NDIS fraudsters jailed
 
 *2026-12-27 06:38｜Digby Werthmuller*
@@ -18,11 +48,11 @@ After more than 40 years of knitting and sewing for generations of South Austral
 
 
 ---
-### Perth AI freeway cameras fine 2600 drivers in two weeks
+### Perth AI freeway cameras fine 2,600 drivers in two weeks
 
 *2026-12-27 06:13｜Madigan Landry*
 
-New AI cameras along Mitchell Freeway capture more than 2600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.
+New AI cameras along Mitchell Freeway capture more than 2,600 motorists using mobile phones, speeding and not wearing seatbelts properly or at all during the first two weeks of December.
 
 標籤：AI、Road Accidents and Incidents、Police
 
@@ -215,33 +245,3 @@ Music has been a constant in his life, but the way Townsend understands his plac
 Fowler has posted a series of photos to her Instagram, with text that says: "Hi, this is my fiancé."
 
 標籤：Sport、Soccer、NRL
-
-
----
-### Tropical low expected to reach category one off Far North Queensland
-
-*2026-12-26 22:04*
-
-A tropical low is expected to intensify into a cyclone this afternoon before making landfall tomorrow morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.
-
-標籤：Cyclones
-
-
----
-### Locals, visitors urged to leave Wimmera before catastrophic fire day
-
-*2026-12-26 21:25｜Melissa Brown*
-
-Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.
-
-標籤：Bushfires
-
-
----
-### Liam Neeson's recent film raises question of cost versus profit for Australia
-
-*2026-12-26 21:10｜Niki Burnside*
-
-The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.
-
-標籤：Film Industry、Movies

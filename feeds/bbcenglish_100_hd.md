@@ -16,9 +16,17 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 ---
 ### Scores injured as Pro-Netanyahu protesters clash with Israeli police
 
-*2026-12-27 00:40*
+*2026-12-27 07:45*
 
 Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
+
+
+---
+### Demonstrators clash with police at Tel Aviv Protest
+
+*2026-12-27 07:58*
+
+Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
 
 
 ---
@@ -38,15 +46,7 @@ People started pushing at the entrance of the venue, resulting in some falling a
 
 
 ---
-### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
-
-*2026-12-26 16:34*
-
-The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
-
-
----
-### Rare Hobbit book found in Oxfam sells for £5,200
+### Rare The Hobbit book found in Oxfam sells for £5,200
 
 *2026-12-27 07:25*
 
@@ -126,11 +126,11 @@ A first look at what is dominating Sunday's front page headlines.
 
 
 ---
-### Rare 'wave clouds' captured along Antrim coast on Christmas Day
+### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
 
-*2026-12-26 13:18*
+*2026-12-26 16:34*
 
-The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
 
 
 ---
@@ -246,8 +246,8 @@ Andoni Iraola says referee Darren England made "a lot of mistakes in a row" lead
 
 
 ---
-### Bavuma battles before England dismiss South Africa for 247
+### Man Utd and Barcelona eye Mateta - Sunday's gossip
 
-*2026-12-26 16:04*
+*2026-12-26 20:21*
 
-England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.
+Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.

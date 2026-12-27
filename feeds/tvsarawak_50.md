@@ -178,27 +178,11 @@
 
 
 ---
-### MetMalaysia keluar amaran hujan berterusan tahap waspada di empat negeri
-
-*2026-12-26 07:33｜Bernama*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F11%2FPIXX-20240914-ENVATO-STORM-RAINYDAY-HUJAN-RIBUT.jpg&q=75"></div>
-
-KUALA LUMPUR, 26 Dis: Jabatan Meteorologi Malaysia (MetMalaysia) mengeluarkan amaran hujan berterusan tahap waspada di beberapa kawasan di Terengganu, Pahang dan Johor hingga esok.
-
-MetMalaysia dalam kenyataan hari ini memaklumkan, amaran itu melibatkan seluruh Terengganu, selain Kuantan, Pekan dan Rompin di Pahang serta Johor yang meliputi kawasan Mersing dan Kota Tinggi.
-
-Hujan berterusan tahap waspada juga dijangka berlaku di negeri Sarawak meliputi Samarahan, Serian, Kuching, Betong (Pusa dan Kabong), Sri Aman (Lingga dan Pantu) bermula Isnin hingga Selasa depan.
-
-Orang ramai boleh mendapatkan maklumat cuaca terkini melalui laman web dan media sosial rasmi MetMalaysia serta aplikasi mudah alih myCuaca. -TVS
-
-
----
 ### Dua lelaki ditahan curi bateri lori di Betong
 
 *2026-12-26 12:49｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T200041.844.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T200041.844.jpg?w=800&ssl=1&quality=75"></div>
 
 BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
 
@@ -241,6 +225,36 @@ JBPM menerima panggilan kecemasan pada jam 7.39 pagi semalam sebelum menggerakka
 Operasi bersepadu itu turut disertai Polis Diraja Malaysia (PDRM), Jabatan Hidupan Liar (JHL), Angkatan Pertahanan Awam Malaysia (APM) dan Pasukan Gerakan Am (PGA).
 
 Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditemukan dan akan disambung semula esok. – TVS
+
+
+---
+### Batik Sadong tarik perhatian pengunjung di Festival Kraf Johor 2026
+
+*2026-12-26 12:46｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=800&ssl=1&quality=75"></div>
+
+JOHOR BAHRU, 26 Dis: Keunikan motif yang berteraskan identiti lima etnik utama Sarawak menjadi keistimewaan Batik Sadong dari Kampung Pelandok Laut, Sadong Jaya, yang diperkenalkan pada Festival Kraf Johor 2026.
+
+Pemilik Kraf Batik Sadong, Abdul Wahab Ayob, 61, berkata, setiap motif yang dihasilkan bukan sekadar menampilkan keindahan seni tekstil, malah membawa makna tersendiri yang mencerminkan identiti dan warisan masyarakat Sarawak.
+
+Beliau berkata lima motif utama yang diketengahkan mewakili etnik Iban, Bidayuh, Orang Ulu, Melayu Sarawak dan Melanau.
+
+“Setiap etnik mempunyai identiti dan keunikan tersendiri yang diterjemahkan melalui motif batik. Kami mahu memperkenalkan kepelbagaian budaya Sarawak kepada masyarakat menerusi hasil seni ini,” katanya ketika di TVS di festival itu di sini, hari ini.
+
+Menurutnya, selain menitikberatkan keunikan motif, kualiti produk turut menjadi keutamaan bagi memastikan setiap hasil batik memenuhi standard yang ditetapkan.
+
+Beliau berkata Kraf Batik Sadong yang mula beroperasi lima tahun lalu diusahakan bersama isterinya, Piut Jawi, dengan memberi tumpuan kepada penghasilan batik berteraskan identiti dan budaya Sarawak.
+
+Sementara itu, Abdul Wahab berkata, penyertaan buat kali pertama dalam Festival Kraf Johor 2026 memberi peluang kepada pihaknya memperkenalkan Batik Sadong kepada pasaran lebih luas.
+
+“Sambutan pengunjung amat menggalakkan, khususnya dalam kalangan masyarakat Johor, selain turut mendapat perhatian pengunjung dari Singapura.
+
+Festival Kraf Johor 2026 yang berlangsung dari 17 hingga 28 Disember di Padang Akasia, Angsana Johor Bahru Mall, menghimpunkan lebih 200 usahawan kraf dari seluruh negara.
+
+Edisi ke-13 bertemakan “Kraf Inspirasi Kehidupan” itu dianjurkan Kementerian Pelancongan, Seni dan Budaya menerusi Perbadanan Kemajuan Kraftangan Malaysia bagi memperluas pasaran produk kraf tempatan, mengukuhkan jaringan perniagaan serta meningkatkan daya saing usahawan.
+
+Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonstrasi pembuatan kraf, aktiviti interaktif, pameran, persembahan kesenian dan permainan tradisional bagi memberi peluang kepada pengunjung mengenali warisan kraf negara. – TVS
 
 
 ---
@@ -362,41 +376,11 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 
 ---
-### Batik Sadong tarik perhatian pengunjung di Festival Kraf Johor 2026
-
-*2026-12-26 12:46｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=800&ssl=1&quality=75"></div>
-
-JOHOR BAHRU, 26 Dis: Keunikan motif yang berteraskan identiti lima etnik utama Sarawak menjadi keistimewaan Batik Sadong dari Kampung Pelandok Laut, Sadong Jaya, yang diperkenalkan pada Festival Kraf Johor 2026.
-
-Pemilik Kraf Batik Sadong, Abdul Wahab Ayob, 61, berkata, setiap motif yang dihasilkan bukan sekadar menampilkan keindahan seni tekstil, malah membawa makna tersendiri yang mencerminkan identiti dan warisan masyarakat Sarawak.
-
-Beliau berkata lima motif utama yang diketengahkan mewakili etnik Iban, Bidayuh, Orang Ulu, Melayu Sarawak dan Melanau.
-
-“Setiap etnik mempunyai identiti dan keunikan tersendiri yang diterjemahkan melalui motif batik. Kami mahu memperkenalkan kepelbagaian budaya Sarawak kepada masyarakat menerusi hasil seni ini,” katanya ketika di TVS di festival itu di sini, hari ini.
-
-Menurutnya, selain menitikberatkan keunikan motif, kualiti produk turut menjadi keutamaan bagi memastikan setiap hasil batik memenuhi standard yang ditetapkan.
-
-Beliau berkata Kraf Batik Sadong yang mula beroperasi lima tahun lalu diusahakan bersama isterinya, Piut Jawi, dengan memberi tumpuan kepada penghasilan batik berteraskan identiti dan budaya Sarawak.
-
-Sementara itu, Abdul Wahab berkata, penyertaan buat kali pertama dalam Festival Kraf Johor 2026 memberi peluang kepada pihaknya memperkenalkan Batik Sadong kepada pasaran lebih luas.
-
-“Sambutan pengunjung amat menggalakkan, khususnya dalam kalangan masyarakat Johor, selain turut mendapat perhatian pengunjung dari Singapura.
-
-Festival Kraf Johor 2026 yang berlangsung dari 17 hingga 28 Disember di Padang Akasia, Angsana Johor Bahru Mall, menghimpunkan lebih 200 usahawan kraf dari seluruh negara.
-
-Edisi ke-13 bertemakan “Kraf Inspirasi Kehidupan” itu dianjurkan Kementerian Pelancongan, Seni dan Budaya menerusi Perbadanan Kemajuan Kraftangan Malaysia bagi memperluas pasaran produk kraf tempatan, mengukuhkan jaringan perniagaan serta meningkatkan daya saing usahawan.
-
-Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonstrasi pembuatan kraf, aktiviti interaktif, pameran, persembahan kesenian dan permainan tradisional bagi memberi peluang kepada pengunjung mengenali warisan kraf negara. – TVS
-
-
----
 ### 希腊流感冠病住院人数激增 医疗系统承压
 
 *2026-12-26 04:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2023/04/PIXX-20230419-ENVATO-COVID-SWABTEST.jpg?w=800&ssl=1&quality=75"></div>
 
 （希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
 
@@ -416,7 +400,7 @@ Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonst
 
 *2026-12-26 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
 
@@ -440,7 +424,7 @@ Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonst
 
 *2026-12-26 03:22｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
 
@@ -470,7 +454,7 @@ Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonst
 
 *2026-12-25 09:06｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=800&ssl=1&quality=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
 
@@ -496,7 +480,7 @@ Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonst
 
 *2026-12-25 08:14｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
 

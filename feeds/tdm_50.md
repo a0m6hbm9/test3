@@ -106,6 +106,20 @@
 
 
 ---
+### 今晨低見7.3℃  明起氣溫先升後跌
+
+*2026-12-27 07:41｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/49d86902035fa693694ab85120b8545c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ddba172318710c9c835f558e05149104.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 本澳正受冬季季風影響，天氣嚴寒及極為乾燥。截至早上 7時半，大潭山氣象站錄得最低溫 7.3℃，其餘各區最低約 7.8至 8.6℃。氣象局已發出橙色低溫提示和火災風險提示，呼籲市民做好禦寒措施，並小心防火。
+
+氣象局預測明日 (28日)持續寒冷乾燥，隨後數日季風有所緩和，氣溫逐步回升，雲量增多及有微雨，早晚仍然清涼；展望週五 (1月1日) 元旦受另一股冬季季風影響，再度降溫。天氣預報顯示，明日起氣溫先升後跌，週四回升至 16至22°C，週六降至最低 11°C。 (何嘉敏 曾雪菲)
+
+
+---
 ### 吳惠嫻: 以經濟適度多元築牢經濟安全根基
 
 *2026-12-27 10:55｜澳廣視 TDM（澳門廣播電視）*
@@ -122,20 +136,6 @@
 
 
 ---
-### 今晨低見7.3℃  明起氣溫先升後跌
-
-*2026-12-27 07:41｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F49d86902035fa693694ab85120b8545c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fddba172318710c9c835f558e05149104.jpg&q=75"></div>
-
-(澳門電台消息) 本澳正受冬季季風影響，天氣嚴寒及極為乾燥。截至早上 7時半，大潭山氣象站錄得最低溫 7.3℃，其餘各區最低約 7.8至 8.6℃。氣象局已發出橙色低溫提示和火災風險提示，呼籲市民做好禦寒措施，並小心防火。
-
-氣象局預測明日 (28日)持續寒冷乾燥，隨後數日季風有所緩和，氣溫逐步回升，雲量增多及有微雨，早晚仍然清涼；展望週五 (1月1日) 元旦受另一股冬季季風影響，再度降溫。天氣預報顯示，明日起氣溫先升後跌，週四回升至 16至22°C，週六降至最低 11°C。 (何嘉敏 曾雪菲)
-
-
----
 ### 《澳門講場特派員》2026年12月21日
 
 *2026-12-21 15:46｜澳廣視 TDM（澳門廣播電視）*
@@ -147,6 +147,86 @@
 (澳門電台消息) 有《澳門講場》聽眾反映開通無耐嘅東北大馬路空中走廊，環境唔錯，但疑似有狗主帶狗狗在空中走廊隨處便溺!? 特派員在現場有發現......
 
 請點擊連結收看： https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all
+
+
+---
+### 巴西南部老人院聖誕夜火災至少14死
+
+*2026-12-27 15:54｜澳廣視 TDM（澳門廣播電視）*
+
+巴西一間老人院在聖誕夜發生火警，至少14人死亡，另有7人受傷。
+
+老人院內被燒至一片焦黑，事發在南部城市貝盧港一間老人院，當地周五晚上發生火警，消防用了約六小時滅火和搜救，由於多名長者行動不便，加上火勢迅速蔓延，造成多人死傷。消防部門稱，老人院以磚石結構為主，但內部有木質裝飾、塑膠天花板和氧氣樽，可能加劇了火勢。
+
+貝盧港市長宣布舉行為期七天的官方哀悼，又稱老人院已運營十三年，持有有效安全及營運證書。總統盧拉向死者家屬致以慰問，承諾會加強監督全國養老機構。
+
+
+---
+### 塞爾維亞總統選舉開始投票
+
+*2026-12-27 15:52｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/86eaad9658bb502dadb0677a2f03d4e8.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 塞爾維亞總統選舉在當地週日 ( 27日)早上 7時正式開始投票，投票站將於當地晚上 8時關閉。選舉共設有 8,307個投票站，其中 81個設在海外；登記選民有逾 644萬人。
+
+今次總統選舉共有 3名候選人，分別為大學教授薩伊契奇、塞爾維亞社會黨主席達契奇，以及塞爾維亞力量運動領導人卡里奇。根據當地法律，獲得過半數選票的候選人即可當選總統；若首輪投票無人獲得過半數選票，得票最多的 2名候選人將進入第 2輪投票。(黃彩嬋 李芬艷)
+
+
+---
+### 路環海上體驗附消費券 帶動人流助社區經濟
+
+*2026-12-27 15:36｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ac0eea9eccdce4152e3d12609a20318f.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6f77baf5cbf6b50c6e6ca3456f9642d6.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d81676e756f1b4254168f31e24eb901c.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/308f153d75405befc272c8a4f074204e.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2df0daacc7e89d06616e92227a07ed62.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6d94e0bb62080f7e7664db8278fc79d6.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c3fb90e228ef6978c9253b4a9b2e5080.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7bd8c82932afac07900818ce747db057.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c0ffbece94a6ca44e8ab9e4813388f15.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a3b9393f4352c170e4479cd4ba0723b.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9342abcd5b631ac0bf260e1a2a2e5c5b.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 離島工商聯會舉辦的“海陸雙賞．周末趣遊”活動今日 (27日) 迎來最後一場，20多名參加者由媽閣碼頭乘船出發前往路環碼頭，及後遊覽路環舊市區、體驗手作和到指定商戶使用消費券。有商鋪及參加者認為活動有助帶動路環人流及社區經濟。
+
+活動吸引不少家長帶同小朋友參與。家長黃先生認為，坐船屬新穎有趣的親子體驗，望海景觀比坐車好得多，而消費券於落船點附近使用亦方便，相信能帶旺社區經濟，他又期望延長航線；黎小朋友讚旅程好玩，能乘船穿過西灣大橋底、欣賞風景及吃東西。
+
+活動票價 100元，並附有 85元消費券。有參與活動的食店負責人張先生反映，有持券訪客前來用餐，尤其多一家大小，顧客消費意欲高，亦有機會自行補錢，帶動生意增長，他期望活動在天氣配合下長期舉行，並建議將不同消費券活動分開時段舉辦，避免集中於同一時段。
+
+商會秘書長李漢榮表示，活動屬良好嘗試，本月( 12月)共 8場次全部爆滿，希望讓市民及遊客從不同角度欣賞澳門海上風景，並藉導賞認識路環特色，消費券亦有助刺激經濟，參與的商戶普遍反映成效理想。他期望日後資源許可下配合船班推廣，發展更多相關活動。 (陳嘉信 黃翠婷)
+
+
+---
+### 橫琴馬拉松今早開跑逾1.8萬人參賽
+
+*2026-12-27 15:23｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/38268bf4b3eae8e9e27ba59f1bb065f6.jpg?w=800&ssl=1&quality=70"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/247c7e1a4be14a340944cdae74142410.jpg?w=800&ssl=1&quality=25"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/029754f85068eb70a997643d55ff5686.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5752666b6b11275ec449727b48172b71.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c6441e333a832b4f11cc431c78f0664b.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 2026橫琴馬拉松今早 (27日)在橫琴金融島中央公園起跑，吸引逾 1.8萬名選手參賽，其中澳門選手 754人。
+
+賽事設有全馬及半馬項目，賽道串聯橫琴天沐琴台、濕地公園、花海長廊等城市地標與景觀。橫琴馬拉松組織委員會表示，今年( 2026年)賽事將文商旅體融合作為重要方向，推動橫琴馬拉松由單一競技活動，向集體育、文化、旅遊、消費於一體的綜合城市節慶 IP升級。(譚偉浩 李芬艷)
 
 
 ---
@@ -170,19 +250,55 @@
 
 
 ---
+### 2026世界網壇回顧
+
+*2026-12-27 15:06｜澳廣視 TDM（澳門廣播電視）*
+
+2026年世界網壇留低不少難忘回憶，艾卡拿斯在澳網封王達成“全滿貫”，薛華利夫與拉芭堅娜則分別成為新任男、女單世界排名第一，而一度陷入低谷的鄭欽文，季尾在中國公開賽封后，證明自我。
+
+2026年世界網壇，有多位球手首次贏得大滿貫錦標，亦有名將樹立里程碑，在年初的澳網男單決賽，西班牙的艾卡拿斯盤數3比1反勝老將迪祖高域，首次在澳網封王，22歲之齡集齊四大滿貫的冠軍獎盃，成為史上最年輕達成“全滿貫”的球手。而澳網女單決賽，哈薩克的拉芭堅娜戰勝白俄羅斯球手莎巴蘭卡，報回三年前在決賽落敗一箭之仇，首奪澳網女單錦標。
+
+來到5月尾展開的法網，德國球手薛華利夫與意大利的哥邦利會師男單決賽，此前三次入大滿貫決賽都落敗的薛華利夫今次終於如願以償，苦戰五盤後勝出，取得生涯重大突破。而女單決賽，俄羅斯小將安達莉娃擊敗波蘭的古雲妮絲卡，年僅19歲便捧起生涯首座大滿貫錦標。
+
+至於7月的溫網，意大利名將辛拿在男單決賽，盤數3比1擊敗剛剛贏得法網的薛華利夫，連續兩屆溫網捧盃。女單決賽則上演捷克球手內訌戰，諾絲高娃大分2比1戰勝莫查洛娃，首次在大滿貫封后。
+
+而最後一項大滿貫美網，薛華利夫延續今季火熱狀態，再度躋身冠軍爭奪戰，並以盤數3比1擊敗東道主球手修頓，今年兩奪大滿貫錦標，其後首次登上男單世界排名第一寶座。女單決賽方面，拉芭堅娜再次擊敗莎巴蘭卡，今年包攬兩個硬地大滿貫賽冠軍，並取代莎巴蘭卡成為新任女單世界排名第一。
+
+在2026年，中國女子球手鄭欽文一度陷入生涯低谷，多次“一輪遊”，世界排名曾跌至160位，這位巴黎奧運女單金牌得主，沒有辜負球迷的期望，來到季尾的中國公開賽，主場作戰下鄭欽文一路過關斬將入決賽，最後直落兩盤擊敗法網冠軍安達莉娃，收穫生涯首個1000分賽事冠軍。
+
+
+---
+### 2026本地大賽回顧
+
+*2026-12-27 15:00｜澳廣視 TDM（澳門廣播電視）*
+
+2026年澳門體壇盛事連連，由乒乓球世界盃、女排總決賽到格蘭披治大賽車及國際馬拉松等相繼上演，本澳運動員亦在主場展現風采。
+
+今年澳門的大型國際賽事，既有世界高水平選手同場競技，亦有本地運動員突破自我。首有澳門國際十公里長跑賽打頭陣，埃塞俄比亞的艾斯法最後直路後來居上，成為男子冠軍；女子的前三名由肯尼亞跑手包辦，第一名屬於莫煒。澳門區男子冠軍是葉聖陶，造出個人最佳時間33分20秒；作為特邀跑手的“鐵娘子”許朗，則收穫澳門區女子冠軍。
+
+深受大眾歡迎的乒乓球，澳門主辦兩項大賽，包括國際乒聯男女子世界盃及世界乒乓球職業大聯盟澳門冠軍賽。代表隊球手麥天恩和梁安娜兩項均有參賽，雖然賽事初段就止步，但獲得與世界級球手交手的寶貴經驗。世界盃方面，國家隊包辦兩項冠軍，王楚欽4比3反勝日本的松島輝空，首次在世界盃封王；孫穎莎4比1擊敗隊友王曼昱，成為首位女單三連冠的球手。
+
+另一項焦點球類大賽是世界女排聯賽總決賽，相隔十五年重返澳門舉行，以東道主身份入圍的國家隊，八強淘汰榜首的美國，只是四強直落三局不敵土耳其止步最，後土耳其成為總冠軍，決賽局數3比1反勝巴西。
+
+至於今年第73屆澳門格蘭披治大賽車，首位澳門女車手，16歲的劉司鑾出戰四級方程式世界盃，只可惜正賽受意外波及，首圈提前退下火線。另一位澳門車手蔣文曦，今屆由方程式轉戰TCR世界巡迴賽澳門站，首次參加，兩回合分別以11及14位完成。
+
+而每年十二月壓軸的體壇盛事是澳門國際馬拉松，第45屆由肯尼亞跑手包辦男、女子全程馬拉松冠軍，其中杰志釗在男子成功衛冕，鄧寶妃成為全場女子冠軍；澳門區男、女子全程馬拉松冠軍則出現新面孔，蘇鎮傑和李瑞芸首次贏得。
+
+
+---
 ### 英超曼城2:1挫紐卡素續居次席
 
 *2026-12-27 14:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3309a86e82ca5f22af447a45378383f8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3309a86e82ca5f22af447a45378383f8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef510af0f1bfe1041f874690108b048b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ef510af0f1bfe1041f874690108b048b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3dccdb6fd7ac4030df08633496125ad3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3dccdb6fd7ac4030df08633496125ad3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9dc487917babdacc59619d8c931313f5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9dc487917babdacc59619d8c931313f5.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe46b7daa5c82a8aba8c9e54305dd0658.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e46b7daa5c82a8aba8c9e54305dd0658.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英超在聖誕拆禮物日上演多場賽事。其中，曼城作客 2:1擊敗紐卡素，夏蘭特交出 1入球 1助攻。
 
@@ -198,7 +314,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 14:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F457b451b7a437c25c06d4c30ecd066d8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/457b451b7a437c25c06d4c30ecd066d8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 黎巴嫩真主黨證實二號人物、總參謀長伊薩在以色列的襲擊中身亡。
 
@@ -212,17 +328,17 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 14:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0cc66bd31b02e4184d677c7019471bf8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0cc66bd31b02e4184d677c7019471bf8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F149be886adc0cbb50955e96578f9a370.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/149be886adc0cbb50955e96578f9a370.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa61db27409124360d4d5ad0cdd0e51a1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a61db27409124360d4d5ad0cdd0e51a1.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F53944d3d226e7795282910340c94a98b.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53944d3d226e7795282910340c94a98b.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84a144c7d1fedb5ccdb49168ae7f929a.jpg&q=60"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84a144c7d1fedb5ccdb49168ae7f929a.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F202a257291f4a1cc39f26f4812592d5a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/202a257291f4a1cc39f26f4812592d5a.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 本澳早上各區錄得最低氣溫介乎 7.3至 8.6℃。寒冷天氣下，不少市民重裝上陣，身穿羽絨服，並戴上冷帽、頸巾等禦寒。
 
@@ -354,7 +470,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 12:18｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7597fce9733b40aa266429e5aad7d534.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7597fce9733b40aa266429e5aad7d534.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國正評估是否對古巴採取軍事行動。古巴國家主席迪亞斯卡內爾表示，非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直就情況做準備，強調古巴不會投降。
 
@@ -368,13 +484,13 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 12:01｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F10b0376215b87cb5a3f26b2991fc426c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/10b0376215b87cb5a3f26b2991fc426c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa9255ed4e95a526b50ad37a7f9418b5c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a9255ed4e95a526b50ad37a7f9418b5c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe35228326aaf9badf1107ed0eb8b73ea.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e35228326aaf9badf1107ed0eb8b73ea.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fba070e83bb1c2ab0bf472f6ed2102fd3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ba070e83bb1c2ab0bf472f6ed2102fd3.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 學者同盟舉辦首屆社科研究徵文評選活動，圍繞完善“一國兩制”制度體系、保持澳門長期繁榮穩定的問題與對策等 4個主題，共 28份作品獲獎，獲獎作品將結集出版，亦會分送政府相關部門等。
 
@@ -392,21 +508,21 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 11:52｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcb2011d24c6659fc7fe882a0cbcf700a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cb2011d24c6659fc7fe882a0cbcf700a.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F845c66e3eb01c2531c04e430a9df8548.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/845c66e3eb01c2531c04e430a9df8548.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb1d6b2612c96ef90137b2712a56812c7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b1d6b2612c96ef90137b2712a56812c7.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F173bf982b36c2553a4e3fa0e964cfd0e.jpg&q=50"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/173bf982b36c2553a4e3fa0e964cfd0e.jpg?w=800&ssl=1&quality=60"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F85c1db4a2c4b064a8904bff862c51de3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/85c1db4a2c4b064a8904bff862c51de3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1829f0f8c0a6e0b05c325381af817de.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1829f0f8c0a6e0b05c325381af817de.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc012960eb027265be607f66213c45dbe.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c012960eb027265be607f66213c45dbe.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F33b368ddff3fedac54f4e244deb56bb8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/33b368ddff3fedac54f4e244deb56bb8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 聖誕節連週末假期最後一天，大三巴一帶早上有不少旅客打卡購物。
 
@@ -424,7 +540,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 11:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F70b861a875e4d2fe1d54c63222f37a8d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/70b861a875e4d2fe1d54c63222f37a8d.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 聖誕假期尾聲，治安警公布今日( 27日)截至上午 11時，本澳各口岸有 16.5萬多人次出入境，其中入境佔 10.3萬。
 
@@ -486,7 +602,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 10:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2dfe51dc9b59b87ab659467f9bbcb93d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2dfe51dc9b59b87ab659467f9bbcb93d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 巴西南部貝盧港市的養老院火災增至 14人死亡，全市哀悼 7天。總統盧拉要求查明火警原因，並檢查全國養老機構，確保符合安全標準及其他規定。
 
@@ -715,93 +831,3 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 千葉副隊長蔡永豪：“我們有時進攻的情況下，一失主導權的情況下，我們被一個反擊就容易失，他們的防守令我們進攻方面有些困難。大家都感到滿意，大家都出了百分之百的力，所以就算第二或者第一都好，我們都算是合格的。”
 
 季軍戰方面，慈青和猛虎同樣開賽後陷入僵局，半場互無紀錄。至到換邊後，慈青憑藉吳宇軒大演帽子戲法，結果以3比0擊敗猛虎，獲得季軍，來季同樣升上甲組。
-
-
----
-### 本澳流感病毒活躍度上升 當局籲盡快接種疫苗
-
-*2026-12-26 23:14｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5c5e7731db34ad73ec55ae020b81b2c.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5642abf56051426f9f24fc2d8c980893.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F12ff2f99b8ec813af01bd77195119110.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4a3b6b4c86d418c1f20c300c5e76b5ee.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3fe43f9c1f0a956d71a6478108839ec8.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe4de4e430b063e9348059523d2add006.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2ce6eacfb875c7f1b83e08298e578db8.jpg&q=55"></div>
-
-(澳門電台消息) 衛生局表示，根據監測資料，上月 (11月)中旬至今，本澳流感病毒活躍程度上升，由上月的 24.3%增至上週的 42.6%。本月 (12月)流感樣疾病群集性感染較上月上升，主要為學校及托兒所，部分檢出甲型流感病毒，多數病情輕微，早前亦接獲流感危重症報告。
-
-衛生局表示，兒童及長者群體是感染流感和較易出現併發症的風險人群，居民應提高警覺。長假期將結束，復工復課令傳染病風險上升，呼籲居民做好衛生防護，未接種本年度流感疫苗人士盡快接種。
-
-當局又稱，冬季亦是諾如病毒等急性腸胃炎高發期，呼籲返澳居民如不適應立即就醫，切勿帶病上班上學。(陳嘉信 林智文)
-
-
----
-### 工信部:明年全力保持工業經濟平穩增長
-
-*2026-12-26 22:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1185d6793583d285b387e392613f1e25.jpg&q=75"></div>
-
-(澳門電台消息) 國家工業和信息化部表示，明年 (2027年)要全力保持工業經濟平穩增長，發揮重點地區重點行業帶動作用，推動人工智能終端消費應用，培育銀髮產品、超高清、虛擬現實等消費增長點，建立保持製造業合理比重投入機制，增強新型工業化吸納就業能力。
-
-工信部稱，明年要扎實推進產業鏈供應鏈自主可控，實施新一輪製造業重點產業鏈高質量發展行動；加快發展新一代智能製造，推進 “人工智能+製造”行動，以及推進科技創新和產業創新深度融合等；加快建設新一代通信網，積極推進 6G創新發展，制定 “人工智能+平台經濟健康發展”政策措施，以及穩妥有序實施增值電信業務擴大對外開放試點等。 (李惠珊 林智文)
-
-
----
-### 民主剛果伊波拉疫情累計致逾7000死
-
-*2026-12-26 21:45｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6f674908a6c6374dbab3fd481021f12a.jpg&q=75"></div>
-
-(澳門電台消息) 非洲剛果民主共和國今輪伊波拉疫情，當地衛生部門表示，確診個案累計達 1.3萬多宗，其中逾 7,000人死亡。
-
-剛果民主共和國今年 (2026年) 5月中爆發伊波拉疫情，嚴重程度僅次 2014至 2016年期間的西非疫情，當時西非錄得逾 2.86萬人感染，超過 1.1萬人死亡。
-
-世衛總幹事譚德塞上週到訪民主剛果東部，指當地武裝衝突阻礙遏制伊波拉疫情，再次呼籲各方休戰抗疫。 (李惠珊 林智文)
-
-
----
-### 至晚上9時入境旅客16萬人次
-
-*2026-12-26 21:21｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8bef89d7c77ef78bb691f5e519436e19.jpg&q=75"></div>
-
-(澳門電台消息) 今日 (26日)聖誕節翌日，治安警公布，截至晚上 9時，各口岸共錄得 66.3萬人次出入境，當中入境 34.8萬人次，出境 31.5萬人次。
-
-期內有 16萬人次旅客入境，主要行經關閘口岸、港珠澳大橋口岸；出境旅客則有 13.3萬人次。 (陳嘉信 林智文)
-
-
----
-### 陳禮祺促深化與姐妹學校合作成效
-
-*2026-12-26 21:12｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffc24380d9f3f7dcec3ea0dd9046b543d.jpg&q=75"></div>
-
-(澳門電台消息) 議員陳禮祺提出書面質詢，促請當局與內地姐妹學校深化合作成效，推動教育跨地域發展。他指出，本澳與內地及海外已締結逾 730對姐妹學校，促請當局說明未來在拓展 “內地—澳門—海外”三地合作網絡上的具體成果及量化目標。
-
-陳禮祺提到，現行 “姐妹學校交流”資助上限按學校規模劃分，令規模較小的學校難以應付跨地交通和食宿等開支，且校領導更替影響合作延續性，促請當局優化資助及跟進機制，並建議結合中葡科普平台與人工智能教育，與姐妹學校構建 “一條龍”雙語及科創人才培養體系。 (李惠珊 林智文)
-
-
----
-### JR西日本申請調升鐵路票價
-
-*2026-12-26 20:46｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9cec35c52b665f44e654f66262174be.jpg&q=75"></div>
-
-(澳門電台消息) 西日本鐵路公司 (JR西日本)向國土交通省提交申請上調鐵路票價方案，計劃 2028年 3月起實施。
-
-根據方案，普通車票平均加幅 11.4%，新幹線特急則調升 8.5%；1至 3公里的最低票價將由現時 150日元加至 180日元。多條主要路段票價亦上調，當中來往大阪至京都調升至 630日元；來往大阪至關西機場路線，則由現時 1,180日元調升至 1,260日元。至於山陽新幹線特急列車，來往新大阪至博多由16,020日元增至17,850日元。
-
-JR西日本表示，倘方案獲批，全年預計增加 722億日元收入，將確保更新設備和留住人才，並會加強月台安全措施及更新老舊列車等。 (李惠珊 林智文)
