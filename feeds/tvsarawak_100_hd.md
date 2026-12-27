@@ -1,3 +1,29 @@
+### 砂内阁重组优化施政 新经济布局驱动转型
+
+*2026-12-27 07:02｜Jeeridyne*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（古晋27日讯）砂政府通过增设新部门及重新整合现有部门职能，进一步明确施政方向、提升政府执行力，加速推动砂在2030年迈向高收入、先进及可持续发展的经济体。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，内阁重组旨在更有效地应对砂不断变化的发展需求，同时把握新兴经济领域的发展机遇。
+
+“新内阁肩负落实砂盟第13届砂选举竞选宣言中十大转型议程的重任，并将配合《2030年后冠病疫情发展策略》，加速砂经济转型。”
+
+阿邦佐哈里指出，设立专责数字发展的新部门，是此次内阁重组一大亮点，重点推动数字化、人工智能、科技及创新发展，进一步提升砂经济竞争力。
+
+“能源与新经济领域也将重新整合，重点发展新能源、绿色能源、砂石油公司（PETROS）的油气生产、分配及供应业务，以及废料转化能源等循环经济项目。”
+
+至于新经济领域，则涵盖砂未来主权财富基金、婆罗洲航空、智轨列车系统，以及将丹绒恩邦打造成高科技、创新及低碳发展枢纽等重点项目。
+
+阿邦佐哈里也重申，新内阁将继续捍卫砂在《1963年大马建国契约》下的宪赋权益，并通过与联邦政府展开建设性协商，争取全面落实砂应有权益。
+
+同时，砂政府将持续推动乡区转型、基本建设、农业与粮食安全、再生能源、人才发展、医疗保健、房屋及社会福利。
+
+他说，砂政府也将积极推出新措施，提升经济竞争力，为人民创造更多机会，确保发展成果惠及全砂各地，不让任何社群掉队。
+
+
+---
 ### 明年首季检讨内阁表现 阿邦佐要求交出实绩
 
 *2026-12-27 05:37｜Jeeridyne*
@@ -124,34 +150,6 @@
 
 
 ---
-### 蔡文铎盼联邦政局早日恢复稳定 砂持续优化营商环境
-
-*2026-12-26 09:35｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot_2026_1226_104353.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋26日讯）砂工商联合总会会长拿督蔡文铎衷心祈愿联邦政局能够早日恢复稳定，并呼吁各政党领袖摒弃政治歧见，以国家利益和人民福祉为重，超越党派利益。
-
-他在发表2027年元旦献词时指出，该会对当前联邦政府所面对的政治动荡深表关注。
-
-“倘若政局持续不明朗，势必影响投资者的信心，打击工商界的经商信心，并对国家的经济增长与发展带来负面影响。”
-
-他说，稳定的政局、连贯的政策以及良好的施政，是推动经济持续增长与国家繁荣发展的重要基石。
-
-与此同时，蔡文铎代表砂工商联合总会，衷心祝贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在其高瞻远瞩的领导下，带领砂政党联盟（GPS）在刚落幕的砂选举中取得压倒性的胜利。
-
-“随着砂政府再次获得人民的强力委托，我们期待各项经济与发展政策能够持续稳健地推行，并寄望砂能够全面实现2030年后冠病疫情发展策略所制定的各项愿景与目标，尤其是在经济繁荣、社会包容及环境永续发展三大领域取得丰硕的成果。”
-
-他称，在砂迈入新的发展阶段之际，该会期待政府进一步优化营商环境，提升本地企业的竞争力，吸引更多优质投资，并为人民创造更多优质的就业与创业机会。
-
-展望未来，蔡文铎说，该会将继续与政府及各相关利益方保持密切合作，致力于为砂打造一个更加完善、更具竞争力及韧性的营商环境。
-
-“让我们怀抱新的希望，坚定信心，携手并进，共同开创砂更加美好与繁荣的未来。祈愿2027年是政局稳定、百业兴旺、全民共享繁荣的一年！”
-
-值此辞旧迎新之际，蔡文铎也向全体砂人民，尤其是工商界同仁，致以最诚挚的新年祝福，祝愿大家在新的一年里身体健康、阖家幸福、事业兴旺，并迎来更多的发展机遇。
-
-
----
 ### 捍卫多元宗教和谐 砂拨6.85亿挺UNIFOR
 
 *2026-12-26 08:44｜Bong Yi Sien*
@@ -246,6 +244,34 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 
 ---
+### 蔡文铎盼联邦政局早日恢复稳定 砂持续优化营商环境
+
+*2026-12-26 09:35｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot_2026_1226_104353.png?w=1200&ssl=1&quality=75"></div>
+
+（古晋26日讯）砂工商联合总会会长拿督蔡文铎衷心祈愿联邦政局能够早日恢复稳定，并呼吁各政党领袖摒弃政治歧见，以国家利益和人民福祉为重，超越党派利益。
+
+他在发表2027年元旦献词时指出，该会对当前联邦政府所面对的政治动荡深表关注。
+
+“倘若政局持续不明朗，势必影响投资者的信心，打击工商界的经商信心，并对国家的经济增长与发展带来负面影响。”
+
+他说，稳定的政局、连贯的政策以及良好的施政，是推动经济持续增长与国家繁荣发展的重要基石。
+
+与此同时，蔡文铎代表砂工商联合总会，衷心祝贺砂总理拿督巴丁宜丹斯里阿邦佐哈里，在其高瞻远瞩的领导下，带领砂政党联盟（GPS）在刚落幕的砂选举中取得压倒性的胜利。
+
+“随着砂政府再次获得人民的强力委托，我们期待各项经济与发展政策能够持续稳健地推行，并寄望砂能够全面实现2030年后冠病疫情发展策略所制定的各项愿景与目标，尤其是在经济繁荣、社会包容及环境永续发展三大领域取得丰硕的成果。”
+
+他称，在砂迈入新的发展阶段之际，该会期待政府进一步优化营商环境，提升本地企业的竞争力，吸引更多优质投资，并为人民创造更多优质的就业与创业机会。
+
+展望未来，蔡文铎说，该会将继续与政府及各相关利益方保持密切合作，致力于为砂打造一个更加完善、更具竞争力及韧性的营商环境。
+
+“让我们怀抱新的希望，坚定信心，携手并进，共同开创砂更加美好与繁荣的未来。祈愿2027年是政局稳定、百业兴旺、全民共享繁荣的一年！”
+
+值此辞旧迎新之际，蔡文铎也向全体砂人民，尤其是工商界同仁，致以最诚挚的新年祝福，祝愿大家在新的一年里身体健康、阖家幸福、事业兴旺，并迎来更多的发展机遇。
+
+
+---
 ### 【气象局警报】砂多地料迎2天持续降雨
 
 *2026-12-26 08:40｜Bong Yi Sien*
@@ -336,11 +362,41 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 
 ---
+### Batik Sadong tarik perhatian pengunjung di Festival Kraf Johor 2026
+
+*2026-12-26 12:46｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=1200&ssl=1&quality=75"></div>
+
+JOHOR BAHRU, 26 Dis: Keunikan motif yang berteraskan identiti lima etnik utama Sarawak menjadi keistimewaan Batik Sadong dari Kampung Pelandok Laut, Sadong Jaya, yang diperkenalkan pada Festival Kraf Johor 2026.
+
+Pemilik Kraf Batik Sadong, Abdul Wahab Ayob, 61, berkata, setiap motif yang dihasilkan bukan sekadar menampilkan keindahan seni tekstil, malah membawa makna tersendiri yang mencerminkan identiti dan warisan masyarakat Sarawak.
+
+Beliau berkata lima motif utama yang diketengahkan mewakili etnik Iban, Bidayuh, Orang Ulu, Melayu Sarawak dan Melanau.
+
+“Setiap etnik mempunyai identiti dan keunikan tersendiri yang diterjemahkan melalui motif batik. Kami mahu memperkenalkan kepelbagaian budaya Sarawak kepada masyarakat menerusi hasil seni ini,” katanya ketika di TVS di festival itu di sini, hari ini.
+
+Menurutnya, selain menitikberatkan keunikan motif, kualiti produk turut menjadi keutamaan bagi memastikan setiap hasil batik memenuhi standard yang ditetapkan.
+
+Beliau berkata Kraf Batik Sadong yang mula beroperasi lima tahun lalu diusahakan bersama isterinya, Piut Jawi, dengan memberi tumpuan kepada penghasilan batik berteraskan identiti dan budaya Sarawak.
+
+Sementara itu, Abdul Wahab berkata, penyertaan buat kali pertama dalam Festival Kraf Johor 2026 memberi peluang kepada pihaknya memperkenalkan Batik Sadong kepada pasaran lebih luas.
+
+“Sambutan pengunjung amat menggalakkan, khususnya dalam kalangan masyarakat Johor, selain turut mendapat perhatian pengunjung dari Singapura.
+
+Festival Kraf Johor 2026 yang berlangsung dari 17 hingga 28 Disember di Padang Akasia, Angsana Johor Bahru Mall, menghimpunkan lebih 200 usahawan kraf dari seluruh negara.
+
+Edisi ke-13 bertemakan “Kraf Inspirasi Kehidupan” itu dianjurkan Kementerian Pelancongan, Seni dan Budaya menerusi Perbadanan Kemajuan Kraftangan Malaysia bagi memperluas pasaran produk kraf tempatan, mengukuhkan jaringan perniagaan serta meningkatkan daya saing usahawan.
+
+Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonstrasi pembuatan kraf, aktiviti interaktif, pameran, persembahan kesenian dan permainan tradisional bagi memberi peluang kepada pengunjung mengenali warisan kraf negara. – TVS
+
+
+---
 ### 希腊流感冠病住院人数激增 医疗系统承压
 
 *2026-12-26 04:05｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2023/04/PIXX-20230419-ENVATO-COVID-SWABTEST.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2023%2F04%2FPIXX-20230419-ENVATO-COVID-SWABTEST.jpg&q=75"></div>
 
 （希腊26日讯）临近年关，希腊因流感和冠病入院治疗的人数激增，进一步加重当地医疗系统的负担。
 
@@ -360,7 +416,7 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 *2026-12-26 03:35｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574521_KD20_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574521_KD20_25122026_PMX-mpr.jpg&q=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华强调，政府将对任何涉及舞弊、公共资金流失和滥用职权行为采取强硬行动。
 
@@ -384,7 +440,7 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 *2026-12-26 03:22｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574519_KD18_25122026_PMX-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1574519_KD18_25122026_PMX-mpr.jpg&q=75"></div>
 
 （浮罗交怡26日讯）首相拿督斯里安华对国家元首苏丹依布拉欣陛下作出的谕令表示欢迎，即命令要求所有来自巫统的部长和副部长继续留在政府中。
 
@@ -414,7 +470,7 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 *2026-12-25 09:06｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-76.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-76.jpg&q=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，团结政府目前仍获得128名国会议员支持，执政地位稳固，没有必要在现阶段解散国会。
 
@@ -440,7 +496,7 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 *2026-12-25 08:14｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261225-KUCHING-TVS-PCIMAGE-SALE-02.jpg&q=75"></div>
 
 （古晋25日讯）配合圣诞佳节，PC IMAGE推出圣诞大促销，多款科技产品及配件折扣高达80%，笔记型电脑减价幅度更高达1500令吉。
 
@@ -459,27 +515,3 @@ PC IMAGE高级销售执行员郑嘉钜表示，这次的优惠比往年更多，
 这项促销活动从12月25号起至2027年1月3号，在全国所有参与活动的PC IMAGE分行同步举行，包括沙巴及西马。
 
 PC IMAGE每年举办两次大型促销活动，分别在5月以及配合圣诞节的12月举行。
-
-
----
-### 误信积分兑换骗局 女子损失1.7万
-
-*2026-12-25 07:35｜Wee Sing Chia*
-
-一名年约40岁女子接获假冒Touch 'n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/pixx-20230710-scam-envato-1-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-（美里25日讯）一名年约40岁女子接获假冒Touch ‘n Go（TNG）代表的电话，声称可将奖励积分兑换成现金，结果坠入网络诈骗陷阱，蒙受1万7000令吉损失。
-
-美里警区主任李炳强助理总监指出，美里商业罪案调查组于本月22日接获该名女子投报，其遭遇TNG奖励积分兑现电话诈骗。
-
-他说，受害者接获一名陌生人的来电，对方声称她拥有6000点TNG奖励积分，可兑换成现金。他说，受害者被有关优惠吸引，随后通过手机接收一个链接，并点击进入。
-
-之后，受害者陆续通过手机收到数项来自联昌国际银行（CIMB）的银行交易验证请求，并批准了有关交易。
-
-不久后，联昌国际银行联系受害者，通知她的银行账户已进行11笔交易，总金额约2万3000令吉。
-
-“经进一步检查发现，受害者的TNG账户余额增加了约6000令吉，但她最终仍蒙受约1万7000令吉的净损失。”
-
-此案目前援引《刑事法典》第420条文（诈骗）展开调查。

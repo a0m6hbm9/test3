@@ -54,7 +54,7 @@
 
 *2026-12-27 12:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9af2d93f1ebe740dc6cd859d95ee7b00.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9af2d93f1ebe740dc6cd859d95ee7b00.jpg&q=75"></div>
 
 (澳門電台消息) 明年元旦(2027年1月1日) 凌晨零時起，媽閣交通樞紐停車場的 24小時泊車封頂收費調整，私家車由 60元上調至 75元，電單車由 15元下調至 10元，其餘收費規則保持不變；重型客車首小時免費泊車優惠同步延續。
 
@@ -150,19 +150,39 @@
 
 
 ---
+### 大廈外牆加裝監控指引出台 物管界促釐清執法權限
+
+*2026-12-27 15:22｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2f2c5dd77eb1f56f457f84325a101bfb.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea161cd40c2d848b56172885eb4a7dc3.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6925e1f654a5e6f82d077bf1d6be36ca.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe882753be6e9606157ed0d5e0ee7b8bc.jpg&q=75"></div>
+
+(澳門電台消息) 個人資料保護局出台大廈外牆安裝錄像系統指引，規範申請要求、鏡頭設置、私隱保障及資料安全管理。
+
+居民譚先生稱，相信大廈外牆安裝錄像設備有利追責及加強阻嚇，但安裝角度應避免拍攝到屋內，亦要加強與住戶溝通；林婆婆稱，時有聽聞墜物事件，應加強相關行為的刑事追責；黃女士則稱，只要錄像資料僅用於事件追責，並做好保密，她支持外牆安裝錄像設備。
+
+物管業商會理事長薛婉娜表示，業界對新指引持正面態度，認為可增加阻嚇力、助力警方取證及釐清物管責任。但她認為，部分“三無大廈”缺乏業主會，或業主對分攤費用意見不一，或導致計劃難以推進。薛婉娜又稱，不少業主誤以為安裝監控便可隨時翻查紀錄、追蹤所有墮物，但法律並不允許隨意翻查，監控亦受角度、光線等因素限制，促請當局加強社區宣傳及支援。物管公司將針對前線保安及系統管理人員開展專項培訓等。 (譚偉浩 郭錦冰 雷翠雲)
+
+
+---
 ### 英超曼城2:1挫紐卡素續居次席
 
 *2026-12-27 14:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3309a86e82ca5f22af447a45378383f8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3309a86e82ca5f22af447a45378383f8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ef510af0f1bfe1041f874690108b048b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fef510af0f1bfe1041f874690108b048b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3dccdb6fd7ac4030df08633496125ad3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3dccdb6fd7ac4030df08633496125ad3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9dc487917babdacc59619d8c931313f5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9dc487917babdacc59619d8c931313f5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e46b7daa5c82a8aba8c9e54305dd0658.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe46b7daa5c82a8aba8c9e54305dd0658.jpg&q=75"></div>
 
 (澳門電台消息) 英超在聖誕拆禮物日上演多場賽事。其中，曼城作客 2:1擊敗紐卡素，夏蘭特交出 1入球 1助攻。
 
@@ -178,7 +198,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 14:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/457b451b7a437c25c06d4c30ecd066d8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F457b451b7a437c25c06d4c30ecd066d8.jpg&q=75"></div>
 
 (澳門電台消息) 黎巴嫩真主黨證實二號人物、總參謀長伊薩在以色列的襲擊中身亡。
 
@@ -192,17 +212,17 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 14:06｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0cc66bd31b02e4184d677c7019471bf8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0cc66bd31b02e4184d677c7019471bf8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/149be886adc0cbb50955e96578f9a370.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F149be886adc0cbb50955e96578f9a370.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a61db27409124360d4d5ad0cdd0e51a1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa61db27409124360d4d5ad0cdd0e51a1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/53944d3d226e7795282910340c94a98b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F53944d3d226e7795282910340c94a98b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/84a144c7d1fedb5ccdb49168ae7f929a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F84a144c7d1fedb5ccdb49168ae7f929a.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/202a257291f4a1cc39f26f4812592d5a.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F202a257291f4a1cc39f26f4812592d5a.jpg&q=75"></div>
 
 (澳門電台消息) 本澳早上各區錄得最低氣溫介乎 7.3至 8.6℃。寒冷天氣下，不少市民重裝上陣，身穿羽絨服，並戴上冷帽、頸巾等禦寒。
 
@@ -466,7 +486,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 10:38｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2dfe51dc9b59b87ab659467f9bbcb93d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2dfe51dc9b59b87ab659467f9bbcb93d.jpg&q=75"></div>
 
 (澳門電台消息) 巴西南部貝盧港市的養老院火災增至 14人死亡，全市哀悼 7天。總統盧拉要求查明火警原因，並檢查全國養老機構，確保符合安全標準及其他規定。
 
@@ -478,7 +498,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 09:36｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fbbfc910be3a9419f3435b4335c24a58.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffbbfc910be3a9419f3435b4335c24a58.jpg&q=75"></div>
 
 (澳門電台消息) 美國佛羅里達州聖彼德堡發生倫常命案，有男子在住所持刀施襲，造成 4人死亡，包括 3名兒童，另有 2名兒童重傷。疑犯事後自殘，現時情況危殆。
 
@@ -492,9 +512,9 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 08:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9b62ece59c9e4cc1f2d19a2eefc8d6a4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9b62ece59c9e4cc1f2d19a2eefc8d6a4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1661632382b70d9593825f1e07c965bf.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1661632382b70d9593825f1e07c965bf.jpg&q=75"></div>
 
 (澳門電台消息) 加沙再遭以色列空襲，至今造成 10人死亡。以軍稱，行動中擊斃巴勒斯坦武裝組織哈馬斯在約旦河西岸總部的負責人奧韋維。
 
@@ -508,7 +528,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 07:51｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9591fb920bdd19fd748c4c63c9c6d942.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9591fb920bdd19fd748c4c63c9c6d942.jpg&q=75"></div>
 
 (澳門電台消息) 波蘭防長卡梅什表示，1架疑似俄羅斯無人機越境，在波蘭東南部墜毀。
 
@@ -522,7 +542,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 07:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b36c5ff5426e26c7164167bcd7c3abdd.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb36c5ff5426e26c7164167bcd7c3abdd.jpg&q=75"></div>
 
 (澳門電台消息) 以色列空襲黎巴嫩首都貝魯特南部山區，打擊真主黨二號人物、總參謀長伊薩的藏身之所，軍方稱，行動旨在消除直接威脅，相信伊薩已被擊斃。真主黨未有回應。
 
@@ -536,7 +556,7 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 
 *2026-12-27 06:57｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5c74dad3ae438e65473300e05a8bf018.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5c74dad3ae438e65473300e05a8bf018.jpg&q=75"></div>
 
 (澳門電台消息) 尼日利亞再出現人踩人事故，至今 20人死亡。
 
@@ -785,17 +805,3 @@ NBA常規賽，夏洛特黃蜂作客險勝阿特蘭大鷹 111:107，拿斯列特
 根據方案，普通車票平均加幅 11.4%，新幹線特急則調升 8.5%；1至 3公里的最低票價將由現時 150日元加至 180日元。多條主要路段票價亦上調，當中來往大阪至京都調升至 630日元；來往大阪至關西機場路線，則由現時 1,180日元調升至 1,260日元。至於山陽新幹線特急列車，來往新大阪至博多由16,020日元增至17,850日元。
 
 JR西日本表示，倘方案獲批，全年預計增加 722億日元收入，將確保更新設備和留住人才，並會加強月台安全措施及更新老舊列車等。 (李惠珊 林智文)
-
-
----
-### 本澳4高校6隊出戰全國信息安全競賽初賽
-
-*2026-12-26 20:15｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34d8038cf6a85b67efd730ea036bdb07.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8586288bb73779ac0c1b51d7117174ae.jpg&q=75"></div>
-
-(澳門電台消息) 全國大學生信息安全競賽初賽明日 (27日) 線上舉行，本澳 4所高校共 6支隊伍將參與。初賽考核涵蓋密碼學、WEB安全、逆向工程、PWN 及 AI安全等，重點考驗學生實戰攻防能力與創新思維。
-
-澳門地區參賽工作由資訊科技協會協辦，會長徐德明表示，大賽為澳門高校學生提供能力測評與創新實踐的平台，有助於激發澳門青年對網絡安全的熱情，不僅讓澳門青年開闊專業視野、錘煉實操技能，更能樹立總體國家安全觀，厚植愛國愛澳情懷，為網絡強國、數字中國建設儲備澳門青年力量。 (陳嘉信 林智文)

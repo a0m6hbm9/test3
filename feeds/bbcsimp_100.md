@@ -322,7 +322,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/697d/live/c69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F697d%2Flive%2Fc69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>日本九州大分縣別府市，夕陽映照下，位於山谷中的市區多處溫泉浴場冒出裊裊蒸氣</em></p>
 
 圖像來源， iStock / Getty Images Plus
 
@@ -334,7 +334,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 這裏的服務大致就是如此。旅館不提供每日客房清潔服務，沒有私人浴室，也幾乎沒有酒店式的設施。取而代之的是，住客可以在庭院裏粗獷簡樸的石砌廚房自行煮食，利用從溫泉噴氣口升起的地熱蒸氣烹調食物。伊東麻子口中的「地獄」，指的正是這些蒸氣，而這種煮食方式已有數百年歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ae23/live/2487aec0-008c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鐵輪溫泉區一段冒煙的街道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fae23%2Flive%2F2487aec0-008c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鐵輪溫泉區一段冒煙的街道</em></p>
 
 圖像加註文字， 數百年來，鐵輪（Kannawa）的地熱蒸氣形塑了該地區的日常生活。
 
@@ -348,7 +348,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 數百年來，鐵輪沸騰的泥漿池和灼熱的蒸氣噴口一直令人畏懼，被稱為「地獄」。根據當地傳說，一名佛教僧侶約在1276年降服了這些狂野的地熱水域，將鐵輪變成一處讓人享受溫泉療養的避世之地。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46e0/live/8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46e0%2Flive%2F8c699da0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>日本大分縣別府市的海地獄溫泉（Umi Jigoku），藍天下可見木製釣竿和鳥居</em></p>
 
 圖像加註文字， 儘管泉水很誘人，鐵輪的海地獄的溫度卻高達98 攝氏度。
 
@@ -362,7 +362,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 如今，蔬菜、雞蛋和海鮮在雙葉莊的蒸氣爐裏烹煮，住客則可以走進庭院的足湯，或坐在椅子上休息。陌生人之間自然地聊起天來——自1940年旅館開業以來，這樣的場景已經不知重複了多少次。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e2fe/live/ac3fa3e0-008c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名男子在雙葉莊使用地熱蒸氣煮食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe2fe%2Flive%2Fac3fa3e0-008c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一名男子在雙葉莊使用地熱蒸氣煮食</em></p>
 
 圖像加註文字， 在雙葉莊，住客無論日夜，任何時間都可以使用地熱蒸氣煮食。
 
@@ -378,7 +378,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 「我當時想，這也可以稱為湯治吧。」她說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/57b0/live/f039d4d0-008c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本別府某溫泉兩位白髮男子在露天風呂浸泡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F57b0%2Flive%2Ff039d4d0-008c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>日本別府某溫泉兩位白髮男子在露天風呂浸泡</em></p>
 
 圖像加註文字， 日本別府某溫泉兩位白髮男子在露天風呂浸泡。
 
@@ -398,7 +398,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 如果說菅野正嘗試調整湯治，讓它配合現代上班族的生活節奏，那麼湯治柳屋旅館（Toji Yanagiya）的老闆橋本榮子（Eiko Hashimoto），則在重新思考傳統旅館的住宿體驗。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb08/live/27b7eaa0-008d-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>各種顏色的蔬菜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb08%2Flive%2F27b7eaa0-008d-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>各種顏色的蔬菜</em></p>
 
 圖像加註文字， 溫泉蒸氣能引出蔬菜的天然甘甜，幾乎無需多加調味。
 
@@ -416,7 +416,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 「我喜歡這裏給我的空間恰到好處。」我在柳屋的溫泉浴池裏，與一名女子聊起天來，她這樣形容旅館。她已經連續10年來這裏住宿，這次獨自住上三晚，暫時逃離工作和家務。她稱這次行程為「甚麼都不做的假期」：不自己煮食，只是外出吃飯，想浸溫泉時便去浸。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bad6/live/4bc72dc0-008d-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>柳屋老闆橋本榮子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbad6%2Flive%2F4bc72dc0-008d-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>柳屋老闆橋本榮子</em></p>
 
 圖像加註文字， 柳屋老闆橋本榮子正協助調整傳統湯治住宿方式，以配合現代生活。
 
@@ -648,7 +648,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d3bf/live/0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd3bf%2Flive%2F0c208c90-f947-11f1-91f0-89536d3253f4.jpg.webp&q=75"></div><p align="center"><em>從左至右：阿拉貝拉·史坦頓（飾演妙麗·格蘭傑）、多明尼克·麥克勞克林（飾演哈利·波特）和阿拉斯泰爾·史陶特（飾演榮恩·衛斯理）。三人身穿霍格華茲魔法學校的制服，站在一幢石砌建築前，地面和樹木覆蓋著薄薄的積雪。</em></p>
 
 圖像加註文字， 劇中三位主角：阿拉貝拉·史坦頓飾演妙麗·格蘭傑、多明尼克·麥克勞克林飾演哈利·波特，以及阿拉斯泰爾·史陶特飾演榮恩·衛斯理。
 
@@ -674,7 +674,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 編劇也為霍格華茲校長鄧不利多（Dumbledore）創作了一條全新的故事線，讓他在劇中嘗試破解一道棘手的難題。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c8d/live/394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c8d%2Flive%2F394961f0-fad3-11f1-a72f-8fcc7bf921f8.jpg.webp&q=75"></div><p align="center"><em>身穿霍格華茲魔法學校制服的珍妮弗·佩羅。</em></p>
 
 圖像加註文字， 身穿霍格華茲魔法學校制服的《哈利波特》粉絲珍妮弗·佩羅認為，新版電視劇更忠於原著。
 
@@ -694,7 +694,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 她說，她很喜歡劇集中有關妙麗家庭生活的新情節，這些都是原著沒有的內容。電視劇也有更多空間呈現電影版無法容納的細節。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c4d9/live/b6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc4d9%2Flive%2Fb6768ec0-0030-11f2-94b1-193124f6f2f9.jpg.webp&q=75"></div><p align="center"><em>來自倫敦的安娜斯塔西婭。</em></p>
 
 圖像加註文字， 12歲的《哈利波特》粉絲安娜斯塔西婭很喜歡新版電視劇，認為新版哈利和妙麗更容易讓人產生共鳴。
 
@@ -722,7 +722,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 「演員們生活在一個不可思議的平行世界。他們在攝影棚裏上學，每天都在霍格華茲的片場度過，」他說，位於英格蘭赫特福德郡的片場實際上是一幢按照霍格華茲的模樣建造、可以在裏面自由走動的建築物。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prhckw.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prhckw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 《哈利波特》演員多明尼克·麥克勞克林、阿拉貝拉·史坦頓和阿拉斯泰爾·史陶特接受BBC訪問。（英文影片）</em></p>
 
 不過，並非所有人都是《哈利波特》的粉絲。《每日郵報》（Daily Mail）的劇評指出：「對於一般觀眾，尤其是較年輕的觀眾而言，這一切可能有點太多了。」
 
@@ -750,7 +750,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 這名作家近年因在性別認同議題上直言不諱而受到關注。她表示自己是在捍衛女性權利，並否認有關她歧視跨性別者的指控。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d920/live/5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd920%2Flive%2F5f52cab0-f94f-11f1-b36e-f5b06db2f034.jpg.webp&q=75"></div><p align="center"><em>在HBO電視劇《哈利波特：神秘的魔法石》第一季中，珍妮特·麥提爾飾演的麥教授帶領一眾學生沿著霍格華茲大禮堂（學校的主要餐廳）的中央通道前行，廳內亮著桌燈和壁燈。</em></p>
 
 圖像加註文字， 珍妮特·麥提爾飾演的麥教授帶領一眾學生走進霍格華茲的餐廳。這是華納兄弟利維斯登攝影棚內新搭建的場景。
 
@@ -814,7 +814,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 他否認有關他執行出口管制不力的指控，但承認晶片「走私的確存在」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8c79/live/3c61b680-005a-11f2-a018-bd4753dcd909.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>盧特尼克身穿藍色西裝、打着領帶，在麥克風前一邊發言，一邊做手勢。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8c79%2Flive%2F3c61b680-005a-11f2-a018-bd4753dcd909.jpg.webp&q=75"></div><p align="center"><em>盧特尼克身穿藍色西裝、打着領帶，在麥克風前一邊發言，一邊做手勢。</em></p>
 
 圖像加註文字， 美國商務部長盧特尼克12月17日在國會作證。
 
@@ -954,7 +954,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1821/live/c1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
 
@@ -966,7 +966,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a151/live/40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa151%2Flive%2F40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
 
 圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
 
@@ -980,7 +980,7 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbfe/live/d29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbfe%2Flive%2Fd29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp&q=40"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
 
 圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
 
@@ -1006,7 +1006,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e45b/live/8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe45b%2Flive%2F8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp&q=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
 
 聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
 
@@ -1020,7 +1020,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/477b/live/12be7760-002c-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F477b%2Flive%2F12be7760-002c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
 
 圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
 
@@ -1900,7 +1900,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5243%2Flive%2F4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp&q=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
 
 圖像加註文字， 美國太空總署（NASA）具有歷史意義的「阿提米絲二號」任務，將四名太空人送往月球背面，再安全返回地球。
 
@@ -1910,7 +1910,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 以下是我們對今年七大科學突破的回顧。文章最後還將獨家揭曉一項新發現的命名結果。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f45b/live/d7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff45b%2Flive%2Fd7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
 
 圖像加註文字， 沉船上的部分陶罐仍留有當年盛載物品的殘餘物。
 
@@ -1924,7 +1924,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 這較中國的夏朝（約前2070年至約前1600年）更古老，夏朝是中國歷史記載的第一個中原部族世襲制朝代。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/10a3/live/a6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F10a3%2Flive%2Fa6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
 
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
@@ -1950,7 +1950,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 研究人員透過錄音、拍攝照片和詳細的基因分析，最終確認這種生性害羞的動物是一個獨立物種。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkgrpx.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pkgrpx.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
 
 科學家探測到來自人類迄今探索過的最小自然尺度的訊號。這個極微小的世界被稱為「仄米尺度宇宙」（zeptoverse）。
 
@@ -1962,7 +1962,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 這是因為根據部分理論，粒子可能在如此微小的尺度上與暗物質產生相互作用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/890a/live/04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F890a%2Flive%2F04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp&q=65"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
 
 圖像加註文字， 南極洲的冰層下隱藏着各種不同的地貌。
 
@@ -1982,7 +1982,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 布魯姆指出，藝術創作和抽象思維能力其實自人類起源於非洲之時，就已是人類與生俱來的特質。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc3b/live/74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc3b%2Flive%2F74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
 
 圖像加註文字， 為這種海藻舉行的命名比賽，收到「康沃爾海上煙肉」（Cornish Sea Bacon）和「海藻藻臉」（Weedy McWeedface）等別出心裁的提議。
 
@@ -2010,7 +2010,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 目前尚未發現感染者之間有任何關聯，科學家因此表示，必須謹慎應對這次疫情。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
 
 圖像加註文字， 新疆三例 MERS 病例目前仍不清楚其感染源頭。
 
@@ -2044,7 +2044,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 在中國出現這次中東呼吸綜合徵病例之前，大多數感染病例都在中東地區通報，亞洲、歐洲、北美洲及非洲的其他國家亦曾發現病例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b00/live/bed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b00%2Flive%2Fbed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp&q=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
 
 圖像加註文字， 駱駝是目前唯一已知的 MERS 病毒宿主。
 
@@ -2080,7 +2080,7 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 *2026-12-21 09:53*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f9d/live/b4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f9d%2Flive%2Fb4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
 中國正在向數以百萬計的大學學生和老師開放「國際學術資源訪問通道」，允許其透過校園網絡訪問谷歌（Google）、維基百科（Wikipedia）等長期在中國大陸遭屏蔽的網站。
 
@@ -2092,7 +2092,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/425c/live/8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
 圖像加註文字， 國際學術資源訪問專用通道頁面
 
@@ -2110,7 +2110,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4764/live/fed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
 圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
@@ -2120,7 +2120,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ddb8/live/33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
 香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
@@ -2136,7 +2136,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ddf/live/aa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
 
 山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
 
@@ -2158,7 +2158,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc6d%2Flive%2Fdf002c40-f926-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一張合成影像，上方顯示揮手的金正恩，下方則是其一處住所的衛星影像。</em></p>
 
 根據BBC分析，這名行事神秘的朝鮮（北韓）領導人擁有約24處豪宅建築群，其中至少七處在5月至6月期間進行翻新。
 
@@ -2166,7 +2166,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9a7/live/30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -2222,7 +2222,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/07d6/live/3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=20"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=25"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -2234,7 +2234,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5769/live/13608300-fd27-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 

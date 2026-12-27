@@ -1,70 +1,26 @@
-### 真主黨支持者封路抗議　貝魯特機場航班暫停起降 - 國際
+### 台鋼雄鷹深夜發布重磅消息！　日職好手阿部翔太加盟 - 運動
 
-*2026-12-27 14:25｜華視新聞網*
+*2026-12-27 15:20｜華視新聞網*
 
-真主黨支持者封路抗議 貝魯特機場航班暫停起降
+台鋼雄鷹深夜發布重磅消息！ 日職好手阿部翔太加盟
 
-黎巴嫩真主黨支持者，這幾天發起抗議活動，封鎖通往機場的道路，黎巴嫩民航總局昨(26)日宣布，今(27)日早上6點到中午12點，暫停貝魯特國際機場所有航班。
+體育消息，中華職棒台鋼雄鷹隊在今(27)日凌晨正式官宣，34歲的日本投手阿部翔太新賽季將來到台灣打球！他過去在日本職棒，效力歐力士猛牛6個球季，曾經是「三連霸時期」的重要戰力。今年11月他來台灣參加測試，對戰捷克國家隊先發3局、只用33球、狂飆7次三振，也因此獲得台鋼教練團的青睞。
 
-當局表示抗議者封鎖道路，導致機組人員和其他員工無法到達工作地點。黎國航空公司中東航空則另外宣布，取消36架往返貝魯特的航班。受這次混亂影響，德國漢莎航空、瑞士國際航空和卡達航空，已在26日取消飛往貝魯特的航班。
+賽事主播說：「第四任投手阿部，喔投出三振了。」霸氣投出三振，身穿日職歐力士猛牛球衣的投手阿部翔太，2027年將改穿不同戰袍，而且是要來到台灣打球，台鋼雄鷹罕見地在凌晨12點43分發布補強消息，正式簽下這一名日籍戰力。
 
-標籤：抗議、黎巴嫩、真主黨
+台鋼雄鷹總教練洪一中(2026.11.27)說：「明年見明年見啦齁。」日本籍投手阿部翔太(2026.11.27)說：「希望可以在這支球隊跟大家一起打球。」洪一中總教練，老早就預言「明年見」，11月壽星也許願，想在台鋼打球。其實阿部翔太在今年11月，就跨海來台灣參加測試，代表台鋼在交流賽，對戰捷克國家隊，先發3局、只投了33球，就讓打者9上9下，飆出7次的三振，也因此讓教練團印象深刻。
 
+34歲的阿部翔太曾經是歐力士的「牛棚核心」，6個賽季都擔任後援，2022年出賽44場，防禦率只有0.61，2023年也貢獻21次中繼成功，是球隊三連霸的重要功臣，但是隨著年紀增長，已經不在球隊的藍圖下，收到戰力外通知。
 
----
-### 拚市占！　SK海力士提前量產第7代高頻寬記憶體 - 國際
+節目旁白VS.日本投手阿部翔太說：「(阿部翔太的妻子是前偶像福本愛菜)，(兩人結婚生子就在幸福的最高峰)，(卻收到了不續約通知)，不管有多辛苦我都已經決定要繼續拼下去了，沒事的絕對沒問題。」
 
-*2026-12-27 14:25｜華視新聞網*
+台鋼雄鷹之所以選擇在深夜官宣，就是為了配合，日本TBS特別節目播出。阿部翔太為了延續球員生涯，到台灣開啟新篇章，他喊話，要幫助台鋼拿下隊史第一座總冠軍，球迷也期待，他在中職賽場，能投出什麼樣的表現。
 
-拚市占！ SK海力士提前量產第7代高頻寬記憶體
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115019.jpg"></div>
 
-南韓記憶體大廠「SK海力士」今(27)日宣布，已完成第七代高頻寬記憶體產品「HBM4E」的研發工作，並正式啟動量產。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113110894.jpg"></div>
 
-韓聯社報導，「HBM4E」為8層堆疊，是晶片業界首例。與上一代產品HBM4相比，單引腳數據傳輸速率超過每秒16GB，是業界最高水準，電能效率提高20%以上。
-
-SK海力士表示，將透過此次提前量產，向全球客戶大量提供商用樣品進行驗證。韓媒報導，SK海力士為輝達在AI晶片的供應商之一，與三星電子在HBM市場競爭激烈，如今SK宣布提前量產，也凸顯積極搶攻輝達AI商機。
-
-標籤：南韓、記憶體、SK
-
-
----
-### 日神戶公車撞公寓外牆　含駕駛至少15人傷 - 國際
-
-*2026-12-27 14:10｜華視新聞網*
-
-日神戶公車撞公寓外牆 含駕駛至少15人傷
-
-日本兵庫縣神戶市的垂水區一處住宅區，今(27)日上午傳出公車撞上公寓牆壁，造成車上至少15人受傷，不過都還保有意識。
-
-從畫面可以看到車輛停在對向人行道上，駕駛座一側的擋風玻璃嚴重毀損。發生事故的是「山陽巴士」的公車，當時車上有約20名乘客。日本放送協會指出，雖附近前一天有下雪，但意外現場並沒有積雪，目前事故起因尚不明瞭，仍有待調查。
-
-標籤：事故、公車、神戶
-
-
----
-### 全國新生兒從母姓達6.5%創新高！　台東全台居冠 - 生活
-
-*2026-12-27 13:50｜華視新聞網*
-
-全國新生兒從母姓達6.5%創新高！ 台東全台居冠
-
-新生兒出生，除了取名字外，究竟要從父姓還是從母姓，也是不少家庭討論的課題。根據內政部最新統計，2026年1到11月，全台新生兒從母姓比例達到6.5％，創下歷年新高，其中又以台東縣16.3％最高，花蓮縣14.4％居次，反映出東部地區在家庭姓氏選擇，及原住民身分傳承上的地方特色。統計資料也顯示，雖然從父姓仍是目前主要選擇，但從母姓比例有逐年增加的趨勢，除了受到性別平權觀念影響，家庭文化傳承及育兒社福考量，也成為決定姓氏的重要因素。
-
-嬰兒呱呱墜地，來到這個世界，除了名字怎麼取有講究，姓氏要跟著爸爸還是媽媽，也成為不少家庭討論的課題，根據內政部統計，2026年1月到11月，全國新生兒從母姓比例達到6.5%，創下歷年新高，其中又以台東縣比例最高，以16.3%居全台第一，花蓮縣14.4%居次，連江縣10.2%排名第三。
-
-原住民尤先生說：「原住民在那種社福啊，在相關的資源的依助上可能會佔比較多優勢啦，比方說爸爸是漢人，媽媽是原住民的話，當然就是以媽媽為主。」
-
-選擇從母姓，反映出東部地區在家庭姓氏選擇，及原住民身分傳承上的地方特色，加上性別平權意識抬頭，姓名決定方式，在父母雙方共同約定的情況下，從父姓者占96％，從母姓者占3.9％，顯示從父姓仍是目前主要選擇，但從母姓比例呈逐年增加趨勢。原住民尤先生說：「也沒有在分說一定要從爸爸的姓啊，可能說生兩個，一個姓爸爸一個姓媽媽，性別平等，都公平的嘛。」
-
-根據內政部統計，2021年和2026年同期相比，從父姓者比率下降1.4%，從母姓者比率則增加1.4%，且男女嬰從姓結構相似，雖然從父姓仍是目前主流，但從母姓比例逐年增加，也反映出傳統姓氏觀念，正隨著時代轉變，如何決定孩子跟誰姓，除了考量家庭文化與身分傳承，也可能納入育兒及社福需求，讓姓氏選擇有更多討論空間。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116341.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116343.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116331.jpg"></div>
-
-標籤：新生兒、姓氏、母姓
+標籤：加盟、雄鷹、台鋼、阿部翔太
 
 
 ---
@@ -122,11 +78,11 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 透天厝裡有神明廳，但沒有在點香，起火原因還要進一步調查，只是快要迎接新年，一場惡火燒毀家園，又遇上寒流低溫，對受災戶而言，無疑是雪上加霜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253116045.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253116045.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116324.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116324.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116318.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116318.jpg"></div>
 
 標籤：高雄、透天厝、起火
 
@@ -146,7 +102,7 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612033107930.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612213114262.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114262.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/ce/ae/c2/42/ceaec242603a990bec8a8be81f8dded2.webp"></div>
 
@@ -174,7 +130,7 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 同黨立委接連出現雙胞胎提案，也讓這場預算審查再添爭議。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116326.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116326.jpg"></div>
 
 標籤：立委、國民黨、提案、葉元之、羅廷瑋
 
@@ -196,7 +152,7 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 死刑議題，國民黨打算延伸到總統大選，民進黨如何拆彈，也先看藍營的有志大位之士，怎麼回應！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116325.jpg"></div>
 
 標籤：國民黨、盧秀燕、死刑、洪孟楷
 
@@ -220,11 +176,11 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 這幾天白沙屯媽祖造訪，剛好遇上寒流來襲，天氣冷颼颼，大家都想喝喝熱湯暖胃暖身，廟方的美意，也讓更多人再次品嘗到，東港飯湯的好滋味。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116325.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116326.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116326.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116324.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116324.jpg"></div>
 
 標籤：美食、白沙屯媽祖、東隆宮、拱天宮、飯湯
 
@@ -272,7 +228,7 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116263.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116325.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116325.jpg"></div>
 
 標籤：寒流、機車族、騎車
 
@@ -320,9 +276,9 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107400.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612013107400.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107128.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107128.jpg&q=75"></div>
 
 標籤：中醫、金門縣長、衛生局長、陳玉珍、張陽揚
 
@@ -361,6 +317,36 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612263116169.jpg&q=75"></div>
 
 標籤：猴子、雲林、馬路、闖
+
+
+---
+### 真主黨支持者封路抗議　貝魯特機場航班暫停起降 - 國際
+
+*2026-12-27 14:25｜華視新聞網*
+
+真主黨支持者封路抗議 貝魯特機場航班暫停起降
+
+黎巴嫩真主黨支持者，這幾天發起抗議活動，封鎖通往機場的道路，黎巴嫩民航總局昨(26)日宣布，今(27)日早上6點到中午12點，暫停貝魯特國際機場所有航班。
+
+當局表示抗議者封鎖道路，導致機組人員和其他員工無法到達工作地點。黎國航空公司中東航空則另外宣布，取消36架往返貝魯特的航班。受這次混亂影響，德國漢莎航空、瑞士國際航空和卡達航空，已在26日取消飛往貝魯特的航班。
+
+標籤：抗議、黎巴嫩、真主黨
+
+
+---
+### 拚市占！　SK海力士提前量產第7代高頻寬記憶體 - 國際
+
+*2026-12-27 14:25｜華視新聞網*
+
+拚市占！ SK海力士提前量產第7代高頻寬記憶體
+
+南韓記憶體大廠「SK海力士」今(27)日宣布，已完成第七代高頻寬記憶體產品「HBM4E」的研發工作，並正式啟動量產。
+
+韓聯社報導，「HBM4E」為8層堆疊，是晶片業界首例。與上一代產品HBM4相比，單引腳數據傳輸速率超過每秒16GB，是業界最高水準，電能效率提高20%以上。
+
+SK海力士表示，將透過此次提前量產，向全球客戶大量提供商用樣品進行驗證。韓媒報導，SK海力士為輝達在AI晶片的供應商之一，與三星電子在HBM市場競爭激烈，如今SK宣布提前量產，也凸顯積極搶攻輝達AI商機。
+
+標籤：南韓、記憶體、SK
 
 
 ---
@@ -414,11 +400,11 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114510.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116142.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116142.jpg&q=70"></div>
 
 標籤：高雄、佛光山、宗教、宮廟
 
@@ -428,23 +414,23 @@ SK海力士表示，將透過此次提前量產，向全球客戶大量提供商
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116150.jpg&q=75"></div>
 
@@ -520,11 +506,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116230.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116230.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612263116229.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116229.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -560,8 +546,8 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116111.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612273116366.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612263116109.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612273116363.jpg"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

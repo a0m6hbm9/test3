@@ -4,7 +4,7 @@
 
 頂著寒流低溫，台日青棒交流賽在新莊棒球場熱血開戰。台灣青棒強權穀保家商，對上日本明治神宮大賽冠軍神奈川聯隊，兩隊上演一場精彩絕倫的投手戰，雙方比數一路僵持到九局上半才分出勝負。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zghQar7yWkU/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzghQar7yWkU%2Fhqdefault.jpg&q=75"></div>
 
 儘管碰上強烈寒流來襲、氣溫驟降，台日青棒交流賽依舊熱血開戰。台灣傳統強權穀保家商，頂著低溫對決涵蓋日本青棒冠軍班底及名校菁英組成的神奈川聯隊。雙方前三局投手戰互不相讓，穀保打線連三局遭到三上三下。
 

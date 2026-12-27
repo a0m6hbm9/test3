@@ -360,6 +360,84 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 河内天空出现绵延白色云带
+
+*2026-12-27 14:29｜福文*
+
+27日上午，河内北面天空出现一道绵延的浓密白色云带，在多云区域与晴朗少云、阳光充足的区域之间形成明显分界。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9767-1901.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月27日上午的河内天空。阮雄摄</em></p>
+
+据现场观察，云带呈乳白色，绵延铺展，形成一道巨大的“天幕”，边缘较为清晰。云带上方天空湛蓝、云量较少，下方仍有阳光，能见度良好。
+
+与此同时，Zoom Earth和Windy应用程序的卫星图像显示，一大片云区覆盖中国南部，并向越南北部延伸。河内位于这片云区的南缘。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9768-3151.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+
+12月27日上午10时的卫星云图。Zoom Earth应用程序截图
+
+气温方面，12月27日上午10时，Metar系统记录显示，河内气温已从清晨的12摄氏度升至15摄氏度。尽管太阳升高，民众仍明显感受到寒意。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9769-8666.jpeg?w=800&ssl=1&quality=75"></div>
+
+河内多地均可看到绵延的白色云带。阮雄摄
+
+南部地区方面，冷空气继续向南扩散。据南部气象水文台最新消息，26日夜间至27日清晨，南部大部分地区最低气温较此前下降1至2摄氏度，南部东区天气微凉。
+
+该台表示，同奈市斜莱站记录到的最低气温为19.8摄氏度。在胡志明市地区，土龙木一站记录到22.5摄氏度，芽皮站为23.5摄氏度。
+
+12月27日和28日，南部地区大范围持续晴朗。最高气温普遍为31至34摄氏度，部分地区超过34摄氏度。夜间降雨较少，南部东区最低气温介于20至24摄氏度，东区北面部分地区低于20摄氏度；南部西区气温普遍为22至25摄氏度。
+
+南部气象水文台预测：“从12月29日起，南部地区昼夜气温将呈回升趋势。”
+
+標籤：河内、白色云带、浓密云层、卫星云图、冷空气、气温下降、最低气温、南部地区、南部东区、南部西区
+
+
+---
+### 第10号《决议》：以投资优惠政策吸引外商直接投资
+
+*2026-12-27 14:06*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9765-8324.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区的停车及货物转运区域基础设施。图片： 越通社</em></p>
+
+据越通社报道，谅山省凭借国际贸易门户的区位优势、日益完善的交通基础设施、不断扩大的工业用地规模以及投资扶持政策，正逐步从进出口货物中转地向生产、加工制造和物流业发展转型，增强对外国直接投资（FDI）的吸引力。
+
+谅山与中国接壤边境线长231多公里，是越南、东盟与中国市场之间的重要陆路贸易门户。凭借友谊国际口岸、同登国际铁路站以及面积达3.94万公顷的同登—谅山口岸经济区，该省具备发展贸易、服务业和物流业的诸多有利条件。
+
+2026年，经谅山省各类口岸通道进出口的货物总额预计达1320亿美元，比2025年增长40%，约占全国进出口总额的11%。进出口活动带来的财政收入预计达22.3万亿元，增长83%。
+
+根据政府总理于2026年9月25日签发关于批准《同登—谅山口岸经济区至2045年总体规划调整方案》的第1855
+
+号决定，该经济区将被建设成为越南北部山区与丘陵地区的贸易、服务、旅游和工业中心，同时成为连接越南、东盟与中国的战略枢纽。
+
+在发展口岸经济的同时，谅山省注重扩大工业用地规模。根据规划，到2030年，该省计划发展8个工业园区，总面积约2253公顷；建设28个产业集群，总面积超过2283公顷。其中，同彭工业园区和VSIP谅山工业园区已获批成立，为吸引入园投资者奠定了基础。
+
+在各工业园区中，VSIP谅山工业园区有望成为吸引外商直接投资的亮点。该工业园区占地近600公顷，重点吸引电子、机械制造、配套工业以及高附加值加工制造等行业。目前，已有9家企业登记投资，总用地面积约43公顷，其中4个项目已获颁投资登记证书。
+
+新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP（谅山）项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9766-398.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+
+位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。图片：越通社
+
+目前，谅山省有18个外商直接投资项目正在运营，注册资本总额超过4.1亿美元，投资者主要来自中国、韩国和新加坡。这为该省进一步扩大外资规模、提升外资质量奠定了基础。
+
+凭借区位和基础设施优势，谅山省注重落实投资、税收、土地和土地租金等方面的法律优惠政策；同时大力推进行政手续改革，实行“一站式”联动服务机制，缩短审批时间，并在项目实施过程中为投资者提供支持。
+
+劳动力资源也是谅山的一项优势。目前，全省劳动力约54.7万人，受过培训的劳动者占67%。值得注意的是，约有12万名谅山籍劳动者正在省外工业园区和工业集群就业。这些劳动者拥有一定工作经验，在当地出现合适就业机会时，有望返乡就业。
+
+WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山一号产业集群投资者吴文德表示，企业在项目实施过程中得到了地方政府和有关职能部门的指导与支持。企业希望该省继续完善基础设施，支持招聘和劳动力供应，为企业稳定、长期开展生产经营创造条件。
+
+据谅山省人委会介绍，目前该省正重点招商引资，推动一批重点项目建设，包括占地1650公顷的谅山保税区—内陆港—城市—国际货物仓储中心综合体，以及新清、那阳、同登等工业园区和内陆港。优先招商领域包括物流、口岸服务、加工制造业、配套工业、农林产品深加工和可再生能源。
+
+谅山省人委会副主席段青山表示，该省将继续改善投资环境，缩短行政手续办理时间，做好基础设施、土地资源和人力资源准备，同时积极与企业同行，及时解决企业在项目实施过程中遇到的困难和问题。
+
+谅山省本着发挥口岸优势，推动工业和物流业发展，并持续改善投资环境的方向，有望吸引更多拥有先进技术、现代化管理能力和高附加值的外商直接投资项目，为推动当地经济结构转型作出贡献。
+
+標籤：谅山省、同登、友谊口岸、同登经济区、VSIP谅山、同彭工业园、外商投资、投资优惠、口岸经济、工业园区
+
+
+---
 ### 三江泻湖发现神功炮
 
 *2026-12-27 13:40｜文胜*
@@ -492,7 +570,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 据初步消息，当日上午8时左右，餐馆底层突然起火。短短几分钟内，火势便蔓延至整个底层，滚滚黑烟冲天而起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9758-8591.jpeg&q=75"></div><p align="center"><em>餐馆突发火灾。建文摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9758-8591.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>餐馆突发火灾。建文摄</em></p>
 
 事发后，多名路人停下围观、拍摄视频，也有人高声呼喊报警。
 
@@ -500,7 +578,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 现场情况显示，截至上午9时许，职能力量仍在持续喷水灭火，餐馆内浓烟滚滚。途经双行路的车辆缓慢通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9759-1751.jpeg&q=75"></div><p align="center"><em>Xa-hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9759-1751.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa-hoi</em></p>
 
 目前，火灾原因及损失情况仍在调查核实。建文摄
 
@@ -518,7 +596,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 12月21日至27日当周，SJC金片价格先跌后回升，周末收于每两1亿3150万至1亿3550万元，与周初持平，但较年初下跌逾1700万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9749-1126.jpeg&q=75"></div><p align="center"><em>截至2026年底，金片价格较年初下跌逾1700万元。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9749-1126.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>截至2026年底，金片价格较年初下跌逾1700万元。</em></p>
 
 12月27日（星期日）上午，西贡金银珠宝公司（SJC）公布的金片买入价和卖出价分别为每两1亿3150万元和1亿3550万元，与周初持平。DOJI、PNJ及宝信孟海也维持这一价格。富贵公司的买入价为每两1亿3100万元，宝信明珠为每两1亿3040万元，两家公司的卖出价均为每两1亿3550万元。
 
@@ -526,7 +604,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 金戒方面，SJC纯度99.99%、1至5钱规格的金戒交易价为每两1亿3130万至1亿3530万元。星期二买入价和卖出价每两各下调100万元，星期四相应回升，价格恢复至周初水平。DOJI金戒报价为每两1亿3000万至1亿3400万元，宝信明珠为每两1亿3040万至1亿3440万元。富贵公司则于星期六将金戒价格每两下调50万元，降至1亿3050万至1亿3400万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9750-1176.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9750-1176.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
 
 本周，SJC金片和金戒价格波动幅度仅为每两100万元。
 
@@ -538,7 +616,7 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 与2025年最后一个交易日收盘时SJC金片每两1亿5080万至1亿5280万元的报价相比，目前金片卖出价已下跌每两1730万元，跌幅约11.3%。年初买入金片的消费者若按目前的买入价出售，每两可能亏损约2130万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9751-2664.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9751-2664.jpeg?w=800&ssl=1&quality=75"></div>
 
 土耳其安卡拉一家金饰店展示待售的黄金首饰。
 
@@ -550,15 +628,23 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 
 ---
-### 以军称打死黎真主党武装总参谋长
+### 自2027年1月1日起，商品和服务增值税税率恢复至10%
 
-*2026-12-27 10:15*
+*2026-12-27 08:06｜更新：2026-12-27 14:28｜刘水*
 
-据中新社报道，以色列国防军于12月26日晚间发表声明。
+12月26日上午，财政部通报，根据国会2025第204号《决议》实施的增值税（VAT）减税2%政策将于2026年12月31日到期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+自2027年1月1日起，此前适用增值税税率从10%降至8%的商品和服务，将根据《增值税法》恢复适用10%的税率。
 
-標籤：以军、以色列、黎巴嫩、真主党、代希耶、比拉尔、阿布伊萨、军事袭击、武装组织、总参谋长
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fvat-17-3777jpg-5742.jpg&q=75"></div><p align="center"><em>AI生成图片。制作：刘水</em></p>
+
+根据国会2025年6月17日关于减征增值税的2025第204号《决议》，自2025年7月1日起至2026年12月31日止，对适用10%增值税税率的商品和服务类别减征2%的增值税，但部分不属于减税范围的商品和服务类别除外。
+
+不属于减税范围的类别包括：电信服务；金融、银行、证券、保险业务；房地产经营；金属制品；矿产品（煤炭除外）；应征特别消费税的商品和服务（汽油除外）。
+
+为确保自2027年1月1日起统一、规范实施相关政策，财政部已发文要求税务局、海关局做好通知、宣传和组织落实工作。
+
+標籤：增值税、10%税率、《增值税法》、2025年第204号《决议》、财政部、税务局、海关局、西贡解放日报
 
 
 ---
@@ -576,7 +662,7 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 胡志明市晨光股份公司总经理陈成重表示，由于多年来与亚洲商业银行（ACB）保持信贷合作关系，企业得以获得更加灵活的融资方式。除了抵押贷款，银行还根据企业的交易记录、经营效益及偿债能力，考虑提供信用贷款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9739-9320.jpeg&q=75"></div><p align="center"><em>TPBank应用人工智能（AI）和大数据技术，实现小微企业贷款审批流程自动化。廷宝摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9739-9320.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>TPBank应用人工智能（AI）和大数据技术，实现小微企业贷款审批流程自动化。廷宝摄</em></p>
 
 除了提供流动资金，ACB还为企业提供预付款保函和合同履约保函，协助企业落实价值数百万美元的订单。
 
@@ -600,7 +686,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 据初步消息，12月26日上午8时30分左右，陈成综合港施工工地的一台吊车因钢丝绳断裂突然倒塌，横砸在乂靖苏维埃街（从51号国道通往丐密区域方向路段）上。恰在此时，29岁男子N.H.M.（居住于胡志明市隆田乡）驾驶摩托车途经该路段，不幸被倒下的吊车直接砸中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fmo-so-5jpg-7144.jpg&q=75"></div><p align="center"><em>倒塌的吊车砸中摩托车。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/mo-so-5jpg-7144.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>倒塌的吊车砸中摩托车。</em></p>
 
 事故致使N.H.M.右小腿完全断离，摩托车严重损毁。事发后，周围群众迅速协助将断肢进行低温冰敷保存，并第一时间将伤者紧急送医抢救。
 
@@ -620,7 +706,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 胡志明市文体厅代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fat9-1-ok20261207001136-9023.jpg&q=75"></div><p align="center"><em>从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。图自胡志明市文体厅</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/at9-1-ok20261207001136-9023.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。图自胡志明市文体厅</em></p>
 
 该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
 
@@ -650,7 +736,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 投资商代表表示，该项目已于2026年10月移交并开始入住。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9683-8057.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9683-8057.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
 
 1645工作组举行工作会议。清闲摄
 
@@ -672,37 +758,15 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 
 ---
-### 确保胡志明市能源、水源和粮食安全
+### 以军称打死黎真主党武装总参谋长
 
-*2026-12-25 19:00｜更新：2026-12-25 20:45｜廷余-德忠*
+*2026-12-27 10:15*
 
-12月25日上午，胡志明市越南祖国阵线委员会与本市各科学与技术联合会举行“2025—2050年时期及百年愿景胡志明市能源、水源和粮食安全”专题会议。
+据中新社报道，以色列国防军于12月26日晚间发表声明。
 
-会议共收到来自各专家、科学家、国家管理机关、研究院、大学、企业及相关组织的45篇建言献策论文。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
-胡志明市越南祖国阵线委员会非专职副主席、 本市各科学与技术联合会 主席阮文福教授、博士在会议上致开幕辞时要求会议集中识别至2050年可能面临的风险和瓶颈；提出2026-2030年阶段的指标、安全阈值、战略基础设施以及优先项目和协调机制，为将科学研究成果纳入本市规划和投资计划奠定基础。
-
-胡志明市工商厅能源管理科副科长阮黎新指出，本市能源安全面临三大主要瓶颈。能源管理科建议，本市应发展现代化、自主的能源体系，协调结合清洁液化天然气（LNG）发电、海上可再生能源、储能电池系统（BESS）以及绿色海运燃料供应链（绿色氢能、绿色氨），并结合有效的能源需求管理，推动胡志明市朝着建设国家能源工业中心和区域领先的海洋经济中心的目标迈进。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2F2-8391.jpg&q=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam2</em></p>
-
-胡志明市越南祖国阵线委员会非专职副主席、本市各科学与技术联合会主席阮文福教授、博士在会议上致开幕辞。图：德忠
-
-谈及水源安全问题，农业与环境部气象水文、环境与海洋科学分院副院长阮文鸿副教授、博士警告称，在气温上升、用水需求日益增长的背景下，2026—2027年厄尔尼诺现象有可能发展至强烈程度。
-
-从2015-2016年和2019-2020年旱季海水入侵的经验教训出发，阮文鸿副教授、博士建议，大力转向以季节气候预测、上游水源监测和工程系统灵活调度为基础的主动风险治理模式，同时适应缺水和水源过剩两种情景。
-
-与此同时，谈及能源、水源和粮食跨部门整合以及组织实施工作，胡志明市自动化协会主席黎怀国副教授、博士强调，人工智能（AI）、自动化、机器人和数字数据在需求预测、减少水资源损耗、优化电网运行及粮食配送等方面发挥着基础性作用。在此基础上，逐步建设跨部门数据平台和数字孪生模型，以便配合调度。
-
-胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞时肯定，粮食安全、水源安全和能源安全必须被视为人类安全、都市安全和发展安全的重要支柱。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2F3-4386.jpg&q=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam3</em></p>
-
-胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞。图：廷余
-
-范明俊副主席指出，在预测过程中，必须将气候变化、海平面上升、天灾、疾病、市场波动、供应链中断以及全球地缘政治等因素纳入考量；同时推动思维方式从被动应对向主动预防、风险治理和自主自强大力转变。
-
-標籤：能源安全、水源安全、粮食安全、专题会议、能源管理、清洁液化天然气、可再生能源、储能电池系统、绿色氢能、厄尔尼诺现象
+標籤：以军、以色列、黎巴嫩、真主党、代希耶、比拉尔、阿布伊萨、军事袭击、武装组织、总参谋长
 
 
 ---
@@ -712,7 +776,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 伊拉克政府当地时间12月26日指示全国安全部队和军队将警戒级别提升至最高，随时做好战斗准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9738-4820.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_27/img-9738-4820.png?w=800&ssl=1&quality=75"></div>
 
 此前，武装组织真主旅（Kataib Hezbollah）威胁居住在首都巴格达美国大使馆附近的民众，并向与伊拉克总理阿里·扎伊迪有关联的企业施压。伊拉克政府随后发布上述通告。
 
@@ -723,26 +787,6 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 观察人士认为，若巴格达无法妥善处理真主旅问题，解除其他民兵组织武装的努力也可能受阻。
 
 標籤：伊拉克、巴格达、真主旅、阿里扎伊迪、伊拉克政府、武装力量、安全部队、最高戒备、解除武装、民兵组织
-
-
----
-### 自2027年1月1日起，商品和服务增值税税率恢复至10%
-
-*2026-12-26 16:24｜刘水*
-
-12月26日上午，财政部通报，根据国会2025第204号《决议》实施的增值税（VAT）减税2%政策将于2026年12月31日到期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fvat-17-3777jpg-5742.jpg&q=75"></div><p align="center"><em>AI生成图片。制作：刘水</em></p>
-
-自2027年1月1日起，此前适用增值税税率从10%降至8%的商品和服务，将根据《增值税法》恢复适用10%的税率。
-
-根据国会2025年6月17日关于减征增值税的2025第204号《决议》，自2025年7月1日起至2026年12月31日止，对适用10%增值税税率的商品和服务类别减征2%的增值税，但部分不属于减税范围的商品和服务类别除外。
-
-不属于减税范围的类别包括：电信服务；金融、银行、证券、保险业务；房地产经营；金属制品；矿产品（煤炭除外）；应征特别消费税的商品和服务（汽油除外）。
-
-为确保自2027年1月1日起统一、规范实施相关政策，财政部已发文要求税务局、海关局做好通知、宣传和组织落实工作。
-
-標籤：增值税、10%税率、《增值税法》、2025年第204号《决议》、财政部、税务局、海关局、西贡解放日报
 
 
 ---
@@ -782,7 +826,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 *2026-12-27 07:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fpotal-pho-co-hoi-an-tap-nap-du-khach-ngay-dau-nam-2026-8507419-1-7179.jpg&q=75"></div><p align="center"><em>菲律宾国际游客团在会安古镇受到热烈欢迎。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/potal-pho-co-hoi-an-tap-nap-du-khach-ngay-dau-nam-2026-8507419-1-7179.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾国际游客团在会安古镇受到热烈欢迎。图自越通社</em></p>
 
 据越通社报道，2026年，越南旅游业继续保持积极增长态势。2027年，全行业设定了接待2800万至2900万人次国际游客的目标，同时将迎来借助越南主办2027 APEC“越南年”宣传国家形象、提升旅游目的地地位的宝贵机遇。
 
@@ -796,7 +840,7 @@ FADO总经理范晋达介绍，FADO每周在越南和中国两地开展6天直�
 
 文体与旅游部部长林氏芳青要求全部门紧扣第26号《决议》，创新思维与工作方法，严格按增长情景开展调控管理；重新优化旅游空间布局，充分发挥河内、岘港、胡志明市三大增长极的作用，并将富国岛打造成为新的增长极。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA%2Fvnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif&q=75"></div><p align="center"><em>黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2wPB82lwXOIVPf90ZGTuzv1k-om4fCwFn0q9TMCS9r87xHvsZHNuV0K0lLje6H9S2noAwh92fQ9boTp4ruDnchfcqcdk-NertnTpM3hxtLwtRB-Ja3LvqLj4Aqgyvk7zV0HidgF7ZVyZhtvQBWqxWvA/vnanet_potal-tay-ninh-diem-den-van-hoa-tam-linh-an-tuong-danh-cho-du-khach-8511476.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>黑婆山国家旅游区是西宁极具特色的文化与信仰旅游亮点。图自越通社</em></p>
 
 林氏芳青部长强调，要充分利用2027 APEC“越南年”大力推广国家旅游品牌；推动韩国客源市场恢复增长；深度挖掘2026—2027年越中旅游合作年及2027—2028年越日旅游合作年潜能。全部门须将旅游与文化、文化产业紧密结合，不断提升人力资源素质，并推进基于数据的治理模式创新。
 
@@ -888,60 +932,6 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 
 ---
-### 胡志明市公安厅2026年取得多项突出成果
-
-*2026-12-26 19:34*
-
-12月26日下午，胡志明市公安厅召开2026年公安工作总结会议暨部署2027年工作计划。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2Fcong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-1-8758jpg-4443.jpg&q=75"></div><p align="center"><em>梁三光大将向胡志明市公安厅赠送鲜花祝贺。图：越勇</em></p>
-
-2026年，胡志明市公安厅着力破解各项瓶颈，为胡志明市实现经济两位数增长目标营造有利环境。特别是发挥市科学技术、创新和数字化转型发展指导委员会常设机构的作用，市公安厅积极建言献策，推动实施100天行动计划，破解数字化转型中的多项瓶颈问题。
-
-为实现胡志明市到2030年建成无毒品城市的目标，胡志明市公安力量积极应用科学技术，建设集监督、指导和管理于一体的系统，涵盖11大功能模块，同时推进数据数字化，并通过关键绩效指标（KPI）评估各项工作的落实成效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2Fcong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-2-5842jpg-6536.jpg&q=75"></div>
-
-公安部领导和胡志明市领导出席会议。图：越勇
-
-通过开展6轮打击和镇压犯罪高峰行动，胡志明市公安厅重点识别并打击犯罪团伙及治安复杂场所，成功捣毁37个有组织犯罪团伙。这些团伙以企业名义为掩护，从事诈骗侵占财产、高利贷、敲诈勒索、组织赌博及卖淫等违法犯罪活动。
-
-2026年，胡志明市公安厅进一步加大行政改革和数字化转型力度，不断提升为民众和企业服务的质量。“数字公民服务站”模式获公安部认定为部级行政改革创新项目。截至目前，全市已有15个服务站稳定运行，累计提供10万7900人次的便民服务。市公安厅还签发27万8043份司法履历证明，并建议削减或自动化公安部门31项行政许可手续中的12项。
-
-此外，紧急信息接收与处理中心正式投入运行，将113报警热线、114消防救援热线以及“SOS—治安秩序”应用程式整合至同一系统。投入运行近两个月以来，该中心共接收并处理3万2500条报警信息，有助于提升警力调度能力，缩短各类事件的处理时间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2Fcong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-4-2687jpg-1671.jpg&q=75"></div>
-
-梁三光大将、胡志明市委书记陈留光与各位代表参观胡志明市公安厅的各项展示模型。图：越勇
-
-社会保障工作继续与维护社会治安秩序的任务相结合。胡志明市公安厅对约6000名特殊困难人员进行排查，为其办理身份证件和电子身份认证；同时协调协助499名以上戒毒康复人员及刑满释放人员申请贷款，贷款总额近370亿元。
-
-胡志明市公安厅还加快建设进度，提前建成并投入运行第五人民公安文化学校，接收、抚养和教育900多名处境特殊的学生，包括孤儿、流浪儿童、失依失学儿童以及缺乏照料和学习条件的未成年人。这一举措具有切实意义，有助于保障人民安全、扶助弱势群体，并从源头上预防和遏制犯罪。
-
-標籤：胡志明市公安厅、突出成果、100天行动计划、数字公民服务站
-
-
----
-### 日本多地大雪致大量航班取消和列车停运
-
-*2026-12-26 19:07*
-
-据新华社消息，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2F1129229224-16718041934301n-8638.jpg&q=75"></div>
-
-据日本广播协会报道，截至当地时间26日18时，日本鸟取县大山地区的24小时降雪量达到77厘米，北海道罗臼町和大树町均为52厘米，广岛县庄原市高野地区为51厘米。
-
-报道说，受降雪影响，截至当地时间26日15时，日本国内已有117个航班取消，部分高速路段封闭。
-
-另据日本共同社26日报道，大雪天气导致北海道400多趟列车停运，部分列车出现晚点情况。由于连接新千岁机场和札幌市的列车停运，可能导致乘客滞留，该机场暂时停止航班进港，直至当地时间26日20时。
-
-日本广播协会报道说，受强冷空气影响，预计27日靠近日本海一侧的日本各地积雪厚度将迅速增加。日本气象厅呼吁民众提高警惕，注意防范降雪对交通带来的影响。
-
-標籤：日本、大雪
-
-
----
 ### 多名外国人因涉毒被捕
 
 *2026-12-26 18:34｜阮新*
@@ -972,7 +962,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 12月26日，同奈市春禄坊公安表示，经核实，社交网上流传的“女子在春禄工业区遭艾滋病毒感染者持刀袭击”的消息并不属实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fimage-1225-9873png-6054.jpg&q=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_26/image-1225-9873png-6054.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>同奈市驳斥“女子遭艾滋病毒感染者持刀袭击”传言</em></p>
 
 此前，春禄坊公安在开展网络动态监测工作时，发现一个名为“T.A”的Facebook账号发布消息称，在春禄工业区风筝放飞道路区域，有艾滋病毒感染者持带血的刀具划伤自己的大腿，以此威胁并对女性实施性侵。
 
@@ -994,7 +984,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 财政部刚通报关于政府12月25日签发颁行的第51号《决议》，其中明确规定对若干欠税场合暂停适用限制出境措施。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tam-hoan-xc-1946-8651jpg-1-711.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftam-hoan-xc-1946-8651jpg-1-711.jpg&q=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
 
 该《决议》针对纳税申报卷宗、发票通知与报告、行政违法处罚、终止已存续满10年以上的税号效力以及限制出境措施等制定了多项特殊政策规定。
 
@@ -1024,17 +1014,17 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=70"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1042,7 +1032,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1058,7 +1048,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1066,13 +1056,13 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -1088,17 +1078,17 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094643-4826-6276.png?w=800&ssl=1&quality=70"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094643-4826-6276.png&q=75"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094654-5369-9361.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094654-5369-9361.png&q=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
 
 Noël Set Menu 圣诞套餐 以圣诞鸡尾酒及两款餐前小点开启，包括 Hyogo 牡蛎配 Oscietra 鱼子酱、香槟冰沙和手指青柠，以及黑松露布拉塔奶酪佛卡夏。前菜为北海道扇贝，搭配柚子、青苹果和橄榄油；随后是加拿大龙虾卡布奇诺浓汤。主菜包括香煎巴塔哥尼亚鳕鱼配苏玳甜酒冻，以及干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配鹅肝和红酒酱汁。最后以白巧克力慕斯及肉桂覆盆子果酱椰子开心果圣诞树造型甜点收尾。
 
 The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无花果酱意大利醋鹅肝马卡龙开场。前菜包括北海道扇贝及香煎西班牙红虾，搭配蒜香黄油酱和藏红花酱，随后呈上慢煮鸭肉馅意式饺子汤。主菜为西葫芦卷大西洋比目鱼，搭配柠檬白黄油刺山柑酱；随后香槟雪葩，下一道为干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配香煎鹅肝和红酒酱汁。最后的甜点为黑巧克力球形蛋糕，内含慕斯、覆盆子果酱及榛果糖。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-01-165422-7689-2733.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/document2-page-0001-1964-1601.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75"></div>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
@@ -1122,7 +1112,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-25 16:33*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_13/1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_13%2F1797157059532-5064604615932276599-5064604615932276599-c0df05f2d8f5aeb6c15c7a9d27334317-7113-1074.jpg&q=75"></div>
 
 胡志明市黄馆联勇堂国术龙狮团第五十届理事会就职暨龙狮点睛开光礼
 
@@ -1136,7 +1126,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -1430,7 +1420,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在越南共产党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fpotal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg&q=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/potal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
 
 据越通社报道，在党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
@@ -1472,7 +1462,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9639-4240-1999.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
 
 这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
 
@@ -1526,7 +1516,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 2027年起实施的新人口政策，重点鼓励生育两个孩子，支持婚前健康检查、产前筛查及老年人照护。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fmuc-sinh-thap-8948jpg-2717.jpg&q=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/muc-sinh-thap-8948jpg-2717.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
 
 据越南卫生部人口局称，2026年越南总和生育率预计为每名妇女生育1.90个孩子，低于2.1个孩子的更替水平生育率。在生育率下降的背景下，多个地方已出台支持女性生育的政策。
 
@@ -1536,7 +1526,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 根据新规定，若村、乡当年生育的女性中，至少60%生育两个孩子以上，并连续3年保持这一比例，即可获得鼓励和支持。若连续保持5年，补助标准将更高。负责符合上述标准地区的人口工作协作者也属于支持对象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvowklcvo%2F2026_12_24%2Fimg-8012-2-4335.jpg.webp&q=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/vowklcvo/2026_12_24/img-8012-2-4335.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
 
 另一项新内容是将婚前健康咨询和检查指标纳入鼓励政策。根据规定，若一个乡连续3年达到婚前接受健康咨询和检查的男女比例不低于90%，即可获得补助。
 
@@ -1556,13 +1546,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月25日，胡志明市卫生厅在国防部175军医医院举行会议，总结2026年工作，部署2027年重点任务。会议通过线上方式连接全市数百个分会场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9685-2115.jpeg&q=75"></div><p align="center"><em>胡志明市领导及代表举行数据仓库启用仪式，确保医疗跟踪、治疗及转诊过程信息畅通。光辉摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9685-2115.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市领导及代表举行数据仓库启用仪式，确保医疗跟踪、治疗及转诊过程信息畅通。光辉摄</em></p>
 
 出席并指导会议的有：党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄；党中央候补委员、市人委会副主席阮孟强。
 
 市委副书记阮福禄在会上发表指导讲话，肯定并表扬胡志明市党委、市人委会的有力领导，以及卫生厅、各医疗机构和全市医务人员在2026年的努力。公立与私立医疗机构密切配合，推动卫生部门圆满完成任务，取得10项突出成果，其中全民健康检查行动尤为亮眼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9687-2071.jpeg&q=75"></div><p align="center"><em>Yte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9687-2071.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Yte</em></p>
 
 阮福禄副书记参观国防部175军医医院传统展区。光辉摄
 
@@ -1570,7 +1560,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 此外，卫生部门还推出多项突破性举措，包括：在盛安岛乡试点发展专科医疗服务，由12家医院支援；在芹耶推动医疗自主发展，由8家医院支援；将县级医疗中心改为一级终末级医院的第二院区；将西贡全科医院并入嘉定人民医院；安排64家上级医院全面支援168个乡、坊及特区的医疗站、11个区域医疗中心和各社会保障中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9688-9353.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9688-9353.jpeg?w=800&ssl=1&quality=75"></div>
 
 市卫生厅厅长曾志上副教授、博士、医生在会上作报告。光辉摄
 
@@ -1578,13 +1568,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在此基础上，阮福禄副书记要求卫生部门紧扣第72号《决议》，着力延长人均预期寿命、提高健康水平、减轻患者医疗费用，全面推进数字化转型，提升医疗服务质量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9689-8305.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9689-8305.jpeg?w=800&ssl=1&quality=75"></div>
 
 党中央委员、胡志明市委副书记、市越南祖国阵线委员会主席阮福禄在会上发表指导讲话。光辉摄
 
 各项措施须围绕六个方向和九大优先领域同步落实，涵盖预防医学、基层医疗、家庭医学、按价值付费的医疗保险、受监管的医院自主运营，以及药品、医疗设备和疫苗安全、心理健康、学校卫生和数字化转型等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9690-3036.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9690-3036.jpeg?w=800&ssl=1&quality=75"></div>
 
 市领导及代表在会上合影。光辉摄
 
@@ -1592,7 +1582,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 市人委会副主席阮孟强在会上高度评价卫生部门已基本按照新行政区划完成机构调整，并扩大医疗服务网络，让第二区域、第三区域及昆岛特区居民也能获得高水平医疗服务。同时，卫生部门积极打击假冒食品，追查集散市场商品来源，并推广“责任绿标”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9691-962.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9691-962.jpeg?w=800&ssl=1&quality=75"></div>
 
 党中央候补委员、胡志明市人委会副主席阮孟强在会上发言。光辉摄
 
@@ -1610,13 +1600,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月25日晚，2026年第六届胡志明市国际音乐节—— Hò Dô（HOZO）在胡志明市西贡坊黎利街和阮惠步行街隆重开幕。本次活动于12月25和26日连续两晚免费向公众开放，预计将吸引超过20万人次观众到场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fanh-khai-mac-ho-do-2026-3542.jpg&q=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-khai-mac-ho-do-2026-3542.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
 
 以“世界音乐之城”（City of world music）为主题，2026年Hò Dô国际音乐节成为汇聚越南及国际多代音乐人的艺术盛会。
 
 本届音乐节的一大亮点是采用两大艺术空间并行运作的模式：设于黎利街的“Hozo Super Fest”国际主舞台，以及位于阮惠步行街的“Hozo International Inspired Talent”舞台（致力于打造社区文化空间及新生代音乐人的孵化平台）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg&q=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
 
 ﻿各位代表出席2026年Hò Dô国际音乐节开幕式。图：黄潮
 
@@ -1624,13 +1614,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 阮孟强副主席强调：“胡志明市已将发展文化产业确立为重要战略方向之一，旨在打造具有高附加值、广泛传播力以及国际市场发展与竞争力的文化产品。本市承诺将继续与国内外各机构、企业及广大文艺工作者携手同行，共同推动构建专业化、现代化、富有浓郁地方特色的音乐产业创作、合作与发展生态。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg&q=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
 
 ﻿歌手高柏兴献上融合当代音乐与本土文化素材的精彩节目。
 
 在总导演兼音乐人辉俊的统筹执导下，2026年Hò Dô国际音乐节呈现出多元包容的音乐版图，涵盖流行音乐（Pop）、独立摇滚（Indie Rock）、另类摇滚（Alternative Rock）、迷幻摇滚（Psychedelic）、放克（Funk）、爵士（Jazz）、蓝调（Blues）以及电子音乐等多种曲风。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg&q=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
 
 ﻿韩国GUGU乐队带来令人印象深刻的现场演出。图：黄潮
 
@@ -1646,7 +1636,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道，从河内熙熙攘攘的街道，到传统手工艺村以及长安山水如画的景致，在欧洲新闻台（Euronews）的镜头下，越南北部展现出迷人的魅力，将自然之美、文化底蕴与现代生活节奏融为一体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-3511.jpg&q=75"></div><p align="center"><em>视频截图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-3511.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>视频截图。</em></p>
 
 越通社驻法国记者报道，在12月23日发布题为《Grand Voyager在河内：探索越南北部历史与风光之旅》的专题报道中，欧洲新闻台带领观众跟随主持人莉莉·杜斯（Lilly Douse），一同探索构成这片土地独具吸引力的精彩之处。
 
@@ -1670,7 +1660,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-23 18:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ca-si-truc-nhan-5623-4119.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
 
 据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -1682,7 +1672,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=800&ssl=1&quality=75"></div>
 
 韩国乐队GUGU。图自组委会
 
@@ -1702,7 +1692,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 阮氏波（证件姓名：Nguyễn Thị Ba），77岁，现与丈夫居住在西宁省（原隆安省）美禄乡顺南邑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_22%2Fimg-6309-6486-2914.jpeg&q=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_22/img-6309-6486-2914.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>女儿阮氏波照料阮氏鸾。求助者供图</em></p>
 
 阮氏波患有高血压20多年，疫情期间开始出现肾病，当时仅靠服药控制病情。两年多前，肾病逐渐恶化，必须接受洗肾治疗，至今一直在7A军医医院洗肾，每周3次。由于病情严重，也引发其他并发症，包括高血压、甲状腺肿及心脏衰竭等。每月医疗费用约需600万元，对家庭而言是一笔沉重的负担。
 
@@ -1732,7 +1722,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 自2026年12月14日至2026年12月18日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_03_02/trai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
 
 捐给陈美珍 : 许福麟 200万元；诗敏-诗意、宝珊、Chen Shu Hui 各 100万元；伟成合家-福名氏、 全兴隆 各50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi 、李文丽、Thái Minh Hưng、Kitty-定慧(回向已故先姐) 各30万元；陈坚强、宗惠琼、戚海欣、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；迥向已故父母、福名氏 (编号997) 各15万元；标哥、福名氏 (编号981)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、洪婉霞、仲玲、大梅姐、锺秀娴、曹胜智 各10万元；合共1070万元。
 
@@ -1960,6 +1950,26 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 日本多地大雪致大量航班取消和列车停运
+
+*2026-12-26 19:07*
+
+据新华社消息，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_26%2F1129229224-16718041934301n-8638.jpg&q=75"></div>
+
+据日本广播协会报道，截至当地时间26日18时，日本鸟取县大山地区的24小时降雪量达到77厘米，北海道罗臼町和大树町均为52厘米，广岛县庄原市高野地区为51厘米。
+
+报道说，受降雪影响，截至当地时间26日15时，日本国内已有117个航班取消，部分高速路段封闭。
+
+另据日本共同社26日报道，大雪天气导致北海道400多趟列车停运，部分列车出现晚点情况。由于连接新千岁机场和札幌市的列车停运，可能导致乘客滞留，该机场暂时停止航班进港，直至当地时间26日20时。
+
+日本广播协会报道说，受强冷空气影响，预计27日靠近日本海一侧的日本各地积雪厚度将迅速增加。日本气象厅呼吁民众提高警惕，注意防范降雪对交通带来的影响。
+
+標籤：日本、大雪
+
+
+---
 ### 泰国沙功那空府举行圣诞星灯巡游吸引各国游客
 
 *2026-12-26 15:28*
@@ -1996,7 +2006,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
 
@@ -2026,7 +2036,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
 
@@ -2080,7 +2090,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
 
@@ -2198,7 +2208,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -2322,7 +2332,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
@@ -2334,7 +2344,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fvp0elscvktq1osnq-6072-341.jpg&q=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
 
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
@@ -2588,6 +2598,40 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 胡志明市公安厅2026年取得多项突出成果
+
+*2026-12-26 19:34*
+
+12月26日下午，胡志明市公安厅召开2026年公安工作总结会议暨部署2027年工作计划。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_26/cong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-1-8758jpg-4443.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>梁三光大将向胡志明市公安厅赠送鲜花祝贺。图：越勇</em></p>
+
+2026年，胡志明市公安厅着力破解各项瓶颈，为胡志明市实现经济两位数增长目标营造有利环境。特别是发挥市科学技术、创新和数字化转型发展指导委员会常设机构的作用，市公安厅积极建言献策，推动实施100天行动计划，破解数字化转型中的多项瓶颈问题。
+
+为实现胡志明市到2030年建成无毒品城市的目标，胡志明市公安力量积极应用科学技术，建设集监督、指导和管理于一体的系统，涵盖11大功能模块，同时推进数据数字化，并通过关键绩效指标（KPI）评估各项工作的落实成效。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_26/cong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-2-5842jpg-6536.jpg?w=800&ssl=1&quality=75"></div>
+
+公安部领导和胡志明市领导出席会议。图：越勇
+
+通过开展6轮打击和镇压犯罪高峰行动，胡志明市公安厅重点识别并打击犯罪团伙及治安复杂场所，成功捣毁37个有组织犯罪团伙。这些团伙以企业名义为掩护，从事诈骗侵占财产、高利贷、敲诈勒索、组织赌博及卖淫等违法犯罪活动。
+
+2026年，胡志明市公安厅进一步加大行政改革和数字化转型力度，不断提升为民众和企业服务的质量。“数字公民服务站”模式获公安部认定为部级行政改革创新项目。截至目前，全市已有15个服务站稳定运行，累计提供10万7900人次的便民服务。市公安厅还签发27万8043份司法履历证明，并建议削减或自动化公安部门31项行政许可手续中的12项。
+
+此外，紧急信息接收与处理中心正式投入运行，将113报警热线、114消防救援热线以及“SOS—治安秩序”应用程式整合至同一系统。投入运行近两个月以来，该中心共接收并处理3万2500条报警信息，有助于提升警力调度能力，缩短各类事件的处理时间。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_26/cong-an-tphcm-giu-binh-yen-va-kien-tao-dong-luc-phat-trien-4-2687jpg-1671.jpg?w=800&ssl=1&quality=75"></div>
+
+梁三光大将、胡志明市委书记陈留光与各位代表参观胡志明市公安厅的各项展示模型。图：越勇
+
+社会保障工作继续与维护社会治安秩序的任务相结合。胡志明市公安厅对约6000名特殊困难人员进行排查，为其办理身份证件和电子身份认证；同时协调协助499名以上戒毒康复人员及刑满释放人员申请贷款，贷款总额近370亿元。
+
+胡志明市公安厅还加快建设进度，提前建成并投入运行第五人民公安文化学校，接收、抚养和教育900多名处境特殊的学生，包括孤儿、流浪儿童、失依失学儿童以及缺乏照料和学习条件的未成年人。这一举措具有切实意义，有助于保障人民安全、扶助弱势群体，并从源头上预防和遏制犯罪。
+
+標籤：胡志明市公安厅、突出成果、100天行动计划、数字公民服务站
+
+
+---
 ### 为网约车司机免费更换机油、提供餐食
 
 *2026-12-26 17:12｜红桃*
@@ -2718,7 +2762,7 @@ quangcaohoavan09@gmail.com;
 
 2026年，海军第二区参与搜寻、救援14起，援助69人次；继续结对帮扶20名贫困的渔民子女，并开展多项关怀和帮扶活动，让渔民安心出海远航、坚守海洋。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/2-9309.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2F2-9309.jpg&q=75"></div>
 
 12月25日，海军第二区司令部在胡志明市与胡志明市、同奈市、永隆省、同塔省的宣教部、农业与环境厅，西贡贸易总公司—一成员有限责任公司（SATRA），胡志明市国立大学所属国防与安全教育中心以及各机关、单位配合举行2026年海岛宣传及人力吸引协调工作小结会议；落实 “越南海军为渔民出海作业、坚守海域提供坚实依靠”计划以及“海军结对帮扶渔民子女”活动。
 
@@ -2728,19 +2772,19 @@ quangcaohoavan09@gmail.com;
 
 2026年，海军第二区配合举行61场海岛宣传和人力资源吸引活动，参加者超过4万1000人次；面向渔民开展法律宣传普及1万2856人次，其中注重宣传合法捕捞水产的各项规定，提高保护海岛主权的意识和责任。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/1-9697.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2F1-9697.jpg&q=75"></div>
 
 海军第二区司令部首长向取得优异成绩的集体与个人颁发奖状。
 
 在开展搜寻、救援工作的同时，各单位及时救治9名在海上遇险的渔民，为156名渔民发放药品，提供7500多升淡水，并赠送1482面国旗。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/3-2582.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2F3-2582.jpg&q=75"></div>
 
 海军第二区第171旅向胡志明市渔民赠送礼物和国旗，同时开展防范和打击非法、不报告和不受管制（IUU）捕捞宣传活动。
 
 该区域各单位继续关照20名贫困渔民子女的学习和生活条件；赠送1000多份礼物，移交6间“同队屋”和1间“情义屋”。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/4-8298.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2F4-8298.jpg&q=75"></div>
 
 2026年3月，海军第二区DK1营DK1瞭望台军医救治在南部海域遇险的渔民。
 
@@ -2781,27 +2825,3 @@ quangcaohoavan09@gmail.com;
 西贡河隧道（守添隧道）于2011年投入运营，是东西大道（武文杰路—梅志寿路）最重要的工程项目。隧道全长近1.5公里，宽33米，高9米，设有6条车道。
 
 標籤：西贡河隧道、守添隧道、胡志明市、城市交通、隧道检测、结构检测、承载能力、工程维护、交通基础设施、夜间封闭
-
-
----
-### 建筑业增长率超过11.8%
-
-*2026-12-25 18:18｜碧娟*
-
-12月25日，建设部公布了2026年该行业的8项突出成就。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2Ftuyen-cao-toc-quang-ngai-hoai-nhon-12022026-5811-5281.jpg&q=75"></div><p align="center"><em>广义-怀仁高速公路。图：N.香</em></p>
-
-据估计，建筑业较2025年增长超过11.8%。其中，建筑活动增长14.5%；运输、仓储（不含邮政、快递）增长约12%；建材生产增长约14%。
-
-据建设部评估，全行业预计拉动国内生产总值（GDP）增长的贡献超过2个百分点，约占经济增幅的五分之一以上。
-
-2026年，旅客运输量预计达72亿5100万人次，同比增长17.3%；货物运输量预计达35亿零500万吨，同比增长15.8%。
-
-2026年，全国新增395公里高速公路竣工并投入运营；东面北-南高速公路全线通车，逐步实现从高平省至金瓯角的高速公路连接。
-
-建设部表示，目前全国正在继续投资建设约2643公里高速公路，预计于2030年前竣工，为实现到2030年高速公路总里程超过5000公里的目标作出贡献。
-
-在住房领域，2026年全国共建成2万1544间出租住房，完成政府下达计划的125%，为低收入群体、工人、劳动者及年轻人创造安居机会。
-
-標籤：建筑业、建设部、运输、仓储、建材生产、国内生产总值、旅客运输量、货物运输量、高速公路、东面北-南高速公路

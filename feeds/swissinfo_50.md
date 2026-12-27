@@ -1,3 +1,47 @@
+### 塞尔维亚总统大选登场　学生运动寻求巩固胜果
+
+*2026-12-27 06:50｜更新：2026-12-27 07:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600598.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社贝尔格勒27日电） 塞尔维亚民众今天在军工厂致命爆炸的阴影下前往投票，将选出新任总统。由学生主导的运动力图巩固10月击败长期执政民族主义政党的历史性选举胜果。
+
+主导塞尔维亚政坛长达14年的民族主义领袖武契奇（Aleksandar Vucic），3个月前提前结束第2个总统任期，转而争取出任总理，却在国会选举中惨败，如今塞国再度迎来投票。
+
+2024年一场造成重大伤亡的火车站灾难，引发持续近两年的反贪腐抗议。学生主导的运动随后在今年10月25日的选举中，取得国会明确过半席次。
+
+全国超过640万人具投票资格，约8300处投票所于当地时间上午7时（格林威治时间上午6时）开放投票。
+
+塞尔维亚总统任期5年，职务大致属于仪式性质，但拥有提名总理及统率军队的权力。
+
+若无候选人获得超过半数选票，得票最高的两人将进入第2轮决选。
+
+
+---
+### 喀麦隆演唱会爆发推挤踩踏事故 至少9名年轻女性死亡
+
+*2026-12-27 05:35｜更新：2026-12-27 06:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600494.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社雅恩德27日电） 喀麦隆国营媒体报导，大批群众26日进入首都雅恩德（Yaounde）1座体育场，准备观看法国饶舌歌手提亚柯拉（Tiakola）的演出时，发生推挤踩踏事件，造成至少9名女性丧生。
+
+法新社报导，雅恩德中央医院法医病理学家莫格（Dr Mogue）告诉喀麦隆国家广播电视公司（CRTV），「我们已接获9具遗体，全是年轻女性。」
+
+意外发生之际，27岁的提亚柯拉为宣传新专辑，正展开巡回演出。事故发生后，他并未在体育场登台演出。
+
+场馆外，焦急的家长四处寻找孩子；目击者则描述当时的混乱场面。
+
+一名演唱会工作人员告诉法新社，晚间7时左右，当数以千计观众试图进入会场，现场爆发推挤冲突。
+
+这名工作人员说，「我们要求民众排队，但他们不愿等待，开始互相推挤。」
+
+这名工作人员指出，主办单位原本预计演出将吸引约1万5000人到场，但实际人数似乎更多。
+
+这起致命踩踏事故发生前的12月20日，提亚柯拉才刚在象牙海岸最大城市阿必尚（Abidjan）举行演唱会，但因观众行为失序，演出被迫提前中止。
+
+
+---
 ### 美国出手协助多明尼加扣押运油船　阻止燃料运往古巴
 
 *2026-12-27 04:35｜更新：2026-12-27 05:05｜SWI swissinfo.ch*
@@ -52,7 +96,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600361.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600361.jpg%3Fver%3Da6647f86&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社波哥大26日电） 哥伦比亚总统艾思普雷雅为因应不断扩大的财政赤字，下令缩减40%政府编制，预定2027年6月前达标。但专家质疑多数法定支出无法削减，此一瘦身幅度恐难达成。
 
@@ -78,7 +122,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600375.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600375.jpg%3Fver%3D6b152e83&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那26日电） 在外界日益揣测美国可能对古巴采取军事行动之际，国营「格兰玛报」（Granma）报导，总统狄亚士-卡奈（Miguel Diaz-Canel）今天宣示，面对美方侵略绝不投降。
 
@@ -100,7 +144,7 @@
 
 *2026-12-27 03:05｜更新：2026-12-27 03:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600389.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600389.jpg%3Fver%3D4009ff7b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社日内瓦26日电） 欧洲安全暨合作组织（OSCE）轮值主席国瑞士今天表示，已就未来领导层达成协议，挪威将于2027年接任主席国，其后依序由亚塞拜然、奥地利与亚美尼亚接力。
 
@@ -122,7 +166,7 @@
 
 *2026-12-27 02:50｜更新：2026-12-27 03:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600345.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600345.jpg%3Fver%3Dfc9a4fbb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿26日电） 美军在过去一天内，至少将22架空中加油机调往佛罗里达州，同时派遣搜救机与大型军舰逼近古巴外海，外界认为美军对古巴动武的机会持续上升。
 
@@ -152,7 +196,7 @@
 
 *2026-12-27 01:05｜更新：2026-12-27 01:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600287.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600287.jpg%3Fver%3D58ade1d1&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷26日电） 继一周前，一场反对新任总理艾森科特（Gadi Eisenkot）政府的集会演变为暴力冲突后，数千人今天再度响应以色列前总理尼坦雅胡（Benjamin Netanyahu）号召，走上特拉维夫（Tel Aviv）街头。
 
@@ -176,7 +220,7 @@
 
 *2026-12-27 00:20｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600245.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600245.jpg%3Fver%3Df3228d38&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华沙26日电） 波兰国防部长科西尼亚克-卡梅什（Wladyslaw Kosiniak-Kamysz）在社群平台X发文表示，一架疑似来自俄罗斯的无人机，今天晚间坠落波兰东南部一处农田。
 
@@ -200,7 +244,7 @@
 
 *2026-12-27 00:05｜更新：2026-12-27 00:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600231.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600231.jpg%3Fver%3Dc6d70454&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社耶路撒冷26日电） 以色列军方今天表示，以军空袭黎巴嫩首都贝鲁特以南，锁定真主党军事部门首长。军方消息人士指出，目前尚未确认他是否身亡。
 
@@ -222,7 +266,7 @@
 
 *2026-12-26 22:35｜更新：2026-12-26 23:16｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600171.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600171.jpg%3Fver%3D56793088&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿/迈阿密26日电） 法新社今天检视航班资料发现，过去24小时内，美军已从全国各地调动近20架空中加油机，至距古巴仅咫尺之遥的佛罗里达州。
 
@@ -238,7 +282,7 @@
 
 *2026-12-26 22:05｜更新：2026-12-26 23:15｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600157.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600157.jpg%3Fver%3Dd58cdc11&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅26日电） 乌克兰总统泽伦斯基今天指出，耶诞节停火结束后，俄罗斯「几乎立刻」以飞弹与无人机猛轰乌克兰，导致基辅数以千计民众在低温中无暖气可用；他并警告俄方可能在跨年前发动「大规模」攻击。
 
@@ -254,7 +298,7 @@
 
 *2026-12-26 22:05｜更新：2026-12-26 22:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92600114.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92600114.jpg%3Fver%3Dbe460147&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社利雅德26日电） 沙乌地阿拉伯当局表示，叶门叛军「青年运动」发射的一枚飞弹遭拦截后，其坠落残骸今天在沙国首都利雅德造成2名妇女丧生、24人受伤。同时，获伊朗支持的青年运动也通报沙国对叶门发动致命空袭。
 
@@ -847,65 +891,3 @@ NWS表示，尽管纽约市等地的最大雨势在25日已告一段落，但洪
 澳洲气象局指出，这是2012年以来耶诞节当日最低气温，原因是「沿海低气压系统」（coastal low pressure system）影响。
 
 强风吹袭后，雪梨部分地区数以千计住户停电，电力供应商澳电网Ausgrid通报，雪梨各地均传出停电情况。
-
-
----
-### 冬季风暴袭美 平安夜交通大乱
-
-*2026-12-25 06:35｜更新：2026-12-25 07:06｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595549.jpg%3Fver%3D0843be28&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约24日电） 美国今天在耶诞假期旅运繁忙期间遭遇大型冬季风暴侵袭，强风豪雨及降雪造成纽约等地平安夜航班大乱。
-
-美国中西部部分机场及道路连续第2天因天候出现延误及事故。明尼苏达州巡警通报当地在本周交通尖峰的41小时期间发生「1起致命车祸、290辆车冲出道路」，以及20辆联结车事故。
-
-美国联邦航空总署（FAA）官员表示，明尼阿波利斯-圣保罗国际机场（Minneapolis-St. Paul International Airport）今天上午因一架客机在降雪天候下滑出跑道而出现航班延误，达美航空（Delta Air Lines）乘客必须下机并搭乘巴士前往航厦。这起事件未传出人员受伤。
-
-根据航班追踪网站FlightAware资料，截至美东时间晚间10时30分，全美整天有超过7400个航班延误，749个航班取消。
-
-美国国家气象局（National Weather Service）更新预报指出，强烈风暴系统将持续影响五大湖（Great Lakes）和美国东部地区，一直到耶诞节期间部分地区将出现大雪、强阵风、豪雨、淹水及强烈雷暴。
-
-恶劣天气预报促使纽泽西州州长薛瑞尔（Mikie Sherrill）在昨夜预先宣布紧急状态。薛瑞尔在社群平台X表示：「纽泽西州各地全天将持续降下豪雨，有发生暴洪、河川泛滥及沿海淹水的风险。」她已呼吁旅客等到明天再出发。
-
-纽约市、长岛（Long Island）及纽泽西州均发布洪水警报。
-
-尽管稍早出现航班延误，甘乃迪国际机场（JFK）与拉瓜迪亚机场（LaGuardia Airport）上午暂停航班起降数小时，联邦航空总署表示，纽约地区各机场平安夜并无重大延误。
-
-美国运输部长达菲（Sean Duffy）表示，美国航空业今年应是经历20年来最繁忙的耶诞季，光是昨天就安排近5万个航班创新高。他说，本月21日至27日预计安排超过30万5000个航班。
-
-受风暴影响，美国航空业者陆续免收改票手续费，气象预报员预期风暴在平安夜持续发威，耶诞节天气则较为稳定。
-
-根据电力资讯平台Electric Choice资料，目前有超过19万5000户停电，缅因州和康乃狄克州受影响最严重。
-
-
----
-### 美国施压之际　古巴称千里达及托巴哥断交
-
-*2026-12-25 06:35｜更新：2026-12-25 07:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595535.jpg%3Fver%3Deb754f6e&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社古巴25日电） 古巴外交部今天表示，千里达及托巴哥（Trinidad and Tobago）政府已与古巴断绝外交关系。在美国主导的施压行动下，千里达及托巴哥成为最新一个与这个共产岛国断交的国家。
-
-古巴外交部在声明中表示：「古巴断然反对千里达及托巴哥共和国政府这项恶劣且毫无正当理由的断交决定，此举反映出…对美国政策的完全屈从。」
-
-
----
-### 川普：不会否决美国晶片出口管制法案
-
-*2026-12-25 06:20｜更新：2026-12-25 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595506.jpg%3Fver%3D6057e461&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿24日电） 美国总统川普今天表示，他不会否决国会通过的一项法案。这项法案将对半导体晶片实施严格的新出口管制，尽管川普对法案可能引发北京报复行动有所顾虑。
-
-川普接受美国NBC新闻网（NBC News）访问时表示：「我认为这项法案可能造成很多问题，但我会签署。我不会行使否决权。」
-
-美国国会本周通过这项全面性法案，收紧对半导体晶片的出口管制。半导体晶片是AI技术发展不可或缺的关键。
-
-这项法案在联邦众议院和参议院均获得跨党派广泛支持。川普先前曾暗示可能动用否决权，但若他真的否决法案，国会很可能不会让否决持续太久。
-
-中国强烈反对新的出口限制措施。中国外交部发言人今天表示，新法案「严重损害」中美关系。
-
-中国外交部发言人郭嘉昆表示：「中方再次敦促美方停止将经贸和科技问题政治化，不得推动法案落地实施，否则将坚决反制。」

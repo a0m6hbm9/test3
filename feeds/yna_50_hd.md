@@ -10,7 +10,7 @@
 
 NCT WISH将于1月14日至16日首次在高尺巨蛋开唱。少女时代成员泰妍将于1月15日至17日在KSPO巨蛋举办专场演出。男团ATEEZ将于1月22日至24日在仁川办演唱会，启动新一轮世界巡演。IVE将于1月29日至31日在KSPO巨蛋举办第二轮世巡的安可演唱会，ZEROBASEONE则将于2月5日至7日在高丽大学化汀体育场开启新一轮世巡。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000500881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000500881_06_i_P4.jpg&q=75"></div>
 
 Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图（图片严禁转载复制）
 
@@ -26,7 +26,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 韩联社首尔12月27日电 在圣诞节假期和岁末年初，韩国人出境游需求明显集中在中国、日本等短途航线。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308650001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122308650001300_P4.jpg&q=75"></div>
 
 12月23日，在仁川国际机场第一航站楼出境大厅，等待接受安检的游客排起长龙。 韩联社
 
@@ -34,7 +34,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 另据“‌黄气球”旅行社发布的统计显示，日本跟团游产品预订量以30.6%的占比位居第一。对大中华地区‌的跟团游需求也扩大，中国大陆‌旅游产品‌预订量同比增加21.8%；台湾‌旅游产品‌预订量同比增加38%。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308600001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122308600001300_P4.jpg&q=75"></div>
 
 业界预测，随着明年初燃油附加费下调、中国将免签政策延长至2028年底，韩国人出境游有望进一步呈现多元化趋势。一名业界人士表示，中国延长免签政策及旅游基础设施改善等将成为利好因素，韩国人对华旅游目的地正从上海、张家界等既有热门旅游地扩展至青岛、威海、烟台、大连等北部城市。（完）
 
@@ -50,11 +50,11 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 另外，400多名初中生和高中生当天下午将在国会前集会，反对弹劾最高法院院长。全国其余各大高校也将举行学生大会，讨论就弹劾最高院长一事的立场。具体包括高丽大学世宗校区、韩国科学技术院、庆熙大学国际校区、国民大学、明知大学、顺天乡大学、大邱加图立大学等。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700190001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行表决。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700090001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700090001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学，学生们举行学生大会就反对弹劾曹喜大的决议进行举手表决。 韩联社
 
@@ -66,7 +66,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_04_i_P4.jpg&q=75"></div>
 
 图为2012年制作的金正日纪录片原版中出现的韩半岛地图（红圈）。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -74,7 +74,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 包含韩国及韩半岛地图的镜头也未出现。原版纪录片中曾出现叠加导弹、雷达、舰艇等图像的韩国地图、金正日身后大型地球仪以红色标示的韩半岛，以及未标注军事分界线的韩半岛地图等画面，而最新版中这些镜头均被删除。片中还出现朝鲜劳动党机关报《劳动新闻》1993年3月刊登的人民军最高司令命令的版面，其中的“南朝鲜”（韩国）、“韩朝”之类的词汇均被打上马赛克。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_05_i_P4.jpg&q=75"></div>
 
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -250,7 +250,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122101740001301_P4.jpg&q=75"></div>
 
 12月21日，在首尔钟路区的世宗大陆十字路口，市民穿着厚衣出行。 韩联社
 
@@ -274,7 +274,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 疑似泄露的信息包括姓名、出生日期、护照号码前三位、部分海关申报记录、随行家属人数以及是否为机组或船舶乘务人员等。关税厅正在调查具体泄露规模及事发经过。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112506720001300_P4.jpg&q=75"></div>
 
 12月25日，在仁川机场本部海关作业场，海外直购包裹等货物堆积如山。 韩联社
 
@@ -292,7 +292,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 初步调查显示，事发时两船交叉航行，“N”号因不明原因改变航向，撞上“D”号尾部。海警判断已无进一步漏油风险，正考虑将“D”号转移至木浦新港，并调查事故具体原因。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501280005400_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501280005400_P4.jpg&q=75"></div>
 
 12月25日凌晨4时20分许，一艘4060吨级化学品运输船与一艘7333吨级成品油运输船在东巨次岛以南3.7公里海域相撞。 韩联社/木浦海警供图（图片严禁转载复制）
 
@@ -308,7 +308,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501990001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122501990001300_P4.jpg&q=75"></div>
 
 12月25日圣诞节当天，首尔中区明洞小巷里市民和游客络绎不绝。 韩联社
 
@@ -372,7 +372,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 总统李在明已指示有关部门全力防止海洋污染扩散。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225000300881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225000300881_02_i_P4.jpg&q=75"></div>
 
 12月25日，珍岛附近海域两船相撞致重油泄漏。 木浦海警供图（图片严禁转载复制）
 
@@ -388,7 +388,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 据分析，这很可能是因为朝鲜和瑞士的外交摩擦所致。瑞士于1997年在平壤开设并运营人道主义合作办事处，但受新冠疫情影响，该办事处工作人员于2020年撤离。之后，瑞士决定在该办事处基础上重新设立驻平壤外交办事处，并于今年10月底正式开设。瑞士外交部长伊尼亚齐奥·卡西斯访朝出席挂牌成立仪式，并分别与朝鲜外务相崔善姬、劳动党中央书记赵甬元举行会谈。由于瑞士上月参与欧盟对俄制裁，将 朝鲜松涛园国际少年团夏令营 列为制裁对象。朝鲜随后关闭驻平壤外交办事处，并要求办事处代表阿斯捷在48小时内离境。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/31/PYH2026103100330004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F31%2FPYH2026103100330004200_P4.jpg&q=75"></div>
 
 资料图片：2026年10月30日，在平壤议事堂，朝鲜外务相崔善姬和瑞士外长举行会谈。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -459,12 +459,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702740088100_P2.jpg&q=75"></div><p align="center"><em>金正恩视察新建轻工业厂</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122702500088100_P2.jpg&q=75"></div><p align="center"><em>举手反对弹劾最高院长</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F25%2FPYH2026122504370088100_P2.jpg&q=75"></div><p align="center"><em>圣诞滑冰</em></p>
 
 
 ---

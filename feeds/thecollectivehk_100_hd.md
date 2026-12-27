@@ -1,26 +1,20 @@
+### 圖輯
+
+*2026-12-27 14:26｜更新：2026-12-27 14:31｜集誌社記者*
+
+強烈冬季季候風下，天文台發出寒冷天氣警告，低温、強風下，在塱原等地，過冬的鳥兒，羽毛也被吹得翻起，努力覓食，扺禦嚴寒。
+
+標籤：圖輯
+
+
+---
 ### 寒冷天氣警告下的聖誕假期
 
-*2026-12-27 14:03*
+*2026-12-27 14:03｜更新：2026-12-27 14:05｜集誌社記者*
 
 「茫茫然這冷冷的風」，在這個聖誕影響著香港的天氣，今早十時，天文台錄得氣温只有十度，寒冷天氣警告、紅色火災危險警告生效。強烈季候風信號在上午 11 時 45 分取消。下午一時，氣溫有 14 度。過去兩日天陰寒冷，難得今日藍天重現，陽光普照。販商在寒天下捱凍叫賣，街頭熱騰騰的小食，冷空氣中飄蕩的白煙，令食物顯得格外吸引。在最後一天的聖誕假期，你可有外出享受冬日陽光？
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02320-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02068-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01978-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01893-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02529-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01965-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01865-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02227-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+標籤：圖輯、天氣
 
 
 ---
@@ -101,54 +95,6 @@
 這邊廂港人慶祝聖誕節正日，那邊廂約 500 名在港尼泊爾林布族（Limbu）人昨晚（25日）聚首元朗大棠，慶祝豐收感恩節（Chasok Tangnam）。林布族屬喜馬拉雅山脈原住民族之一，主要世居尼泊爾東部山區，亦見於印度錫金、大吉嶺及海外社群，族人保有獨立語言、傳統文字 Kirat Sirijonga 與口傳自然信仰 Mundhum。「林布」一般意指為「弓箭手」，在尼泊爾外非正式語境，常直接以「Limbu」作名，標示族群背景。 祭典 Chasok Tangnam 寓意「獻上新穀」，藉此感謝自然與祖先庇佑豐收。昨晚族人盛裝敲擊母牛或山羊皮大鼓 Chyabrung 圍圈載歌載舞，老少同樂。尼泊爾指標性民謠歌手 Subba Bhagat 亦到場彈結他演出，他曾錄製史上首張林布語專輯，其音樂代表母語復興、原住民族權益及林布萬（Limbuwan）身份運動，現場歡呼拍照不斷。場內設燒烤及抽獎，眾人在貨櫃旁圍爐聚餐。20 多年前在港初辦活動的元老 Limbu Dirga Raj 表示，現已交棒年輕人接力，盼由他們繼續在他鄉將傳統代代傳承。
 
 標籤：圖輯
-
-
----
-### 聚焦．Podcast｜35 分鐘回顧　47人案獲批終極上訴許可　周守仁評國安　ICU 被點名人員過檔新部門　李家超述職
-
-*2026-12-25 23:58*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
-
-專業傳承 在地記錄
-
-Search
-
-* Podcast * 2026-12-25 * 11:58 pm * 集誌社記者
-
-分享：
-
-終院在平安夜頒下判詞， 批准 47 人案 11 名被告就四項法律議題提出終極上訴 ，但駁回被告就「不干預原則」的爭議、以及用「實質及嚴重不公」為由提出的申請。阿妙訪問法律學者黎恩灝分析判詞重點，以及今次終極上訴值得關注的地方。
-
-天主教香港教區主教周守仁在今年聖誕文告， 提及過份強調國家安全，對社會造成的影響 ，特區政府亦有回應。阿妙訪問資深傳媒人楊健興分析事件。
-
-《聚焦一周》繼續跟進宏福苑情況，死難者家屬對政府安排被獨立委員會報告點名的 ICU 人員，過檔新部門工作感不滿。新聞學者杜耀明，則分析宏福苑紀錄片為何要在台灣公視頻度才能播放。阿妙最後歸納李家超 任內最後一次述職 有何重點，資深傳媒人楊健興如何看宏福苑大火對明年特首選舉的影響。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/1226-DVS01775-1-e1798352876874-500x263.jpeg?v=1798352883"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02320-1-e1798351449855-500x263.jpeg?v=1798351455"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261225-YIK_1072-2-e1798300401240-500x263.jpeg?v=1798300411"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226-YIK_2048-2-e1798280062300-500x263.jpeg"></div>
-
-Prev Previous 在深水埗，採集幸福的形狀 孩童鏡頭裏的小確幸
-
-Next 圖輯｜約 500 尼泊爾林布族人 大棠賀豐收節 Next
-
-深入瞭解
-
-香港新聞
-
-新聞自由指數
-
-調解服務
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---

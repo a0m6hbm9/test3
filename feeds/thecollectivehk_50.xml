@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://thecollectivehk.com/</id>
   <title>集誌社 The Collecture</title>
-  <updated>2026-12-27T14:03:05+08:00</updated>
+  <updated>2026-12-27T14:26:55+08:00</updated>
   <author>
     <name>集誌社 The Collecture</name>
   </author>
@@ -11,14 +11,32 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fthecollectivehk.com.ico</icon>
   <subtitle>集誌社 The Collecture 自動轉載 ─ 授權：CC BY（見官方版權聲明）</subtitle>
   <entry>
+    <id>https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c-2/</id>
+    <title>圖輯</title>
+    <updated>2026-12-27T14:31:10+08:00</updated>
+    <author>
+      <name>集誌社記者</name>
+    </author>
+    <content type="html"><![CDATA[<p>強烈冬季季候風下，天文台發出寒冷天氣警告，低温、強風下，在塱原等地，過冬的鳥兒，羽毛也被吹得翻起，努力覓食，扺禦嚴寒。
+</p>]]></content>
+    <link href="https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c-2/"/>
+    <summary>強烈冬季季候風下，天文台發出寒冷天氣警告，低温、強風下，在塱原等地，過冬的鳥兒，羽毛也被吹得翻起，努力覓食，扺禦嚴寒。</summary>
+    <category term="圖輯"/>
+    <published>2026-12-27T14:26:55+08:00</published>
+  </entry>
+  <entry>
     <id>https://thecollectivehk.com/%e5%af%92%e5%86%b7%e5%a4%a9%e6%b0%a3%e8%ad%a6%e5%91%8a%e4%b8%8b%e7%9a%84%e8%81%96%e8%aa%95%e5%81%87%e6%9c%9f/</id>
     <title>寒冷天氣警告下的聖誕假期</title>
-    <updated>2026-12-27T14:03:05+08:00</updated>
+    <updated>2026-12-27T07:30:52.018467+00:00</updated>
+    <author>
+      <name>集誌社記者</name>
+    </author>
     <content type="html"><![CDATA[<p>「茫茫然這冷冷的風」，在這個聖誕影響著香港的天氣，今早十時，天文台錄得氣温只有十度，寒冷天氣警告、紅色火災危險警告生效。強烈季候風信號在上午 11 時 45 分取消。下午一時，氣溫有 14 度。過去兩日天陰寒冷，難得今日藍天重現，陽光普照。販商在寒天下捱凍叫賣，街頭熱騰騰的小食，冷空氣中飄蕩的白煙，令食物顯得格外吸引。在最後一天的聖誕假期，你可有外出享受冬日陽光？
-</p>
-<p align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02320-1024x683.jpeg"/><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02068-1024x683.jpeg"/><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01978-1024x683.jpeg"/><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01893-1024x683.jpeg"/><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02529-1024x683.jpeg"/><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01965-1024x683.jpeg"/><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS01865-1024x683.jpeg"/><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02227-1024x683.jpeg"/><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"/>
 </p>]]></content>
     <link href="https://thecollectivehk.com/%e5%af%92%e5%86%b7%e5%a4%a9%e6%b0%a3%e8%ad%a6%e5%91%8a%e4%b8%8b%e7%9a%84%e8%81%96%e8%aa%95%e5%81%87%e6%9c%9f/"/>
+    <summary>「茫茫然這冷冷的風」，在這個聖誕影響著香港的天氣，今早十時，天文台錄得氣温只有十度，寒冷天氣警告、紅色火災危險警告生效。強烈季候風信號在上午 11 時 45 分取消。下午一時，氣溫有 14</summary>
+    <category term="圖輯"/>
+    <category term="天氣"/>
     <published>2026-12-27T14:03:05+08:00</published>
   </entry>
   <entry>
@@ -113,69 +131,6 @@
     <summary>這邊廂港人慶祝聖誕節正日，那邊廂約 500 名在港尼泊爾林布族（Limbu）人昨晚（25日）聚首元朗大棠，慶祝豐收感恩節（Chasok Tangnam）。林布族屬喜馬拉雅山脈原住民族之一，主要世居尼泊爾東部山區，亦見於印度錫金、大吉嶺及海外社群，族人保有獨立語言、傳統文字 Kirat Sirijonga</summary>
     <category term="圖輯"/>
     <published>2026-12-26T13:01:47+08:00</published>
-  </entry>
-  <entry>
-    <id>https://thecollectivehk.com/podcast-%e5%9b%9e%e9%a1%a747%e4%ba%ba%e6%a1%88%e7%8d%b2%e6%89%b9%e7%b5%82%e6%a5%b5%e4%b8%8a%e8%a8%b4%e8%a8%b1%e5%8f%af/</id>
-    <title>聚焦．Podcast｜35 分鐘回顧　47人案獲批終極上訴許可　周守仁評國安　ICU 被點名人員過檔新部門　李家超述職</title>
-    <updated>2026-12-27T06:51:19.681329+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><a href="https://thecollectivehk.com/"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"/></a>
-</p>
-<p>專業傳承 在地記錄
-</p>
-<p>Search
-</p>
-<h2>聚焦．Podcast｜35 分鐘回顧 47人案獲批終極上訴許可 周守仁評國安 ICU 被點名人員過檔新部門 李家超述職
-</h2>
-<p>*   <a href="https://thecollectivehk.com/category/audio/">Podcast</a> *   2026-12-25 *   11:58 pm *   <a href="https://thecollectivehk.com/author/baochoy/">集誌社記者</a>
-</p>
-<p>分享：
-</p>
-<p>終院在平安夜頒下判詞，<a href="https://thecollectivehk.com/47%e4%ba%ba%e6%a1%88-11%e8%a2%ab%e5%91%8a%e7%94%b3%e7%b5%82%e6%a5%b5%e4%b8%8a%e8%a8%b4-%e7%b5%82%e9%99%a2%e6%89%b9%e8%a8%b1%e5%8f%af-202747%e8%81%86%e8%a8%8a/">批准 47 人案 11 名被告就四項法律議題提出終極上訴</a>，但駁回被告就「不干預原則」的爭議、以及用「實質及嚴重不公」為由提出的申請。阿妙訪問法律學者黎恩灝分析判詞重點，以及今次終極上訴值得關注的地方。
-</p>
-<p>天主教香港教區主教周守仁在今年聖誕文告，<a href="https://thecollectivehk.com/%e8%81%96%e8%aa%95%e6%96%87%e5%91%8a2026%ef%bd%9c%e5%91%a8%e5%ae%88%e4%bb%81%e6%a8%9e%e6%a9%9f%e6%8c%87%e9%81%8e%e5%ba%a6%e5%bc%b7%e8%aa%bf%e5%9c%8b%e5%ae%89%e9%80%a0%e6%88%90%e4%b8%8d%e6%bb%bf/">提及過份強調國家安全，對社會造成的影響</a>，特區政府亦有回應。阿妙訪問資深傳媒人楊健興分析事件。
-</p>
-<p>《聚焦一周》繼續跟進宏福苑情況，死難者家屬對政府安排被獨立委員會報告點名的 ICU 人員，過檔新部門工作感不滿。新聞學者杜耀明，則分析宏福苑紀錄片為何要在台灣公視頻度才能播放。阿妙最後歸納李家超<a href="https://thecollectivehk.com/%e6%9d%8e%e5%ae%b6%e8%b6%85%e8%bf%b0%e8%81%b7-%e7%bf%92%e8%bf%91%e5%b9%b3-%e8%aa%8d%e7%9c%9f%e5%b1%a5%e8%b2%ac-%e5%85%85%e5%88%86%e8%82%af%e5%ae%9a%e5%b7%a5%e4%bd%9c/">任內最後一次述職</a>有何重點，資深傳媒人楊健興如何看宏福苑大火對明年特首選舉的影響。
-</p>
-<h3>編輯推介
-</h3>
-<p align="center"><a href="https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c-2/"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/1226-DVS01775-1-e1798352876874-500x263.jpeg?v=1798352883"/></a>
-</p>
-<h4><a href="https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c-2/">圖輯｜</a>
-</h4>
-<p align="center"><a href="https://thecollectivehk.com/%e5%af%92%e5%86%b7%e5%a4%a9%e6%b0%a3%e8%ad%a6%e5%91%8a%e4%b8%8b%e7%9a%84%e8%81%96%e8%aa%95%e5%81%87%e6%9c%9f/"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02320-1-e1798351449855-500x263.jpeg?v=1798351455"/></a>
-</p>
-<h4><a href="https://thecollectivehk.com/%e5%af%92%e5%86%b7%e5%a4%a9%e6%b0%a3%e8%ad%a6%e5%91%8a%e4%b8%8b%e7%9a%84%e8%81%96%e8%aa%95%e5%81%87%e6%9c%9f/">寒冷天氣警告下的聖誕假期</a>
-</h4>
-<p align="center"><a href="https://thecollectivehk.com/%e5%90%8d%e5%af%b6%e7%9f%b3%e7%b5%90%e6%a5%ad%ef%bd%9c%e8%80%81%e7%89%8c%e8%b1%89%e6%b2%b9%e8%a5%bf%e9%a4%90%e7%9a%84%e6%9c%80%e5%be%8c%e8%81%96%e8%aa%95%e3%80%80%e4%b8%89%e4%bb%a3%e9%a3%9f%e5%ae%a2/"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261225-YIK_1072-2-e1798300401240-500x263.jpeg?v=1798300411"/></a>
-</p>
-<h4><a href="https://thecollectivehk.com/%e5%90%8d%e5%af%b6%e7%9f%b3%e7%b5%90%e6%a5%ad%ef%bd%9c%e8%80%81%e7%89%8c%e8%b1%89%e6%b2%b9%e8%a5%bf%e9%a4%90%e7%9a%84%e6%9c%80%e5%be%8c%e8%81%96%e8%aa%95%e3%80%80%e4%b8%89%e4%bb%a3%e9%a3%9f%e5%ae%a2/">名寶石結業｜老牌豉油西餐的最後聖誕 三代食客回味經典味道 俯首一甲子 負責人：都要吹雞完場</a>
-</h4>
-<p align="center"><a href="https://thecollectivehk.com/%e8%a5%bf%e8%b2%a2%e8%a1%8c%e5%b1%b1%ef%bd%9c%e7%a0%b4%e9%82%8a%e6%b4%b2%e9%a0%90%e7%b4%84%e3%80%8c%e8%be%a3%e6%8b%9b%e3%80%8d%e7%ac%ac%e4%ba%8c%e5%a4%a9%e3%80%80%e6%b0%91%e5%ae%89%e9%9a%8a%e5%ae%88/"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226-YIK_2048-2-e1798280062300-500x263.jpeg"/></a>
-</p>
-<h4><a href="https://thecollectivehk.com/%e8%a5%bf%e8%b2%a2%e8%a1%8c%e5%b1%b1%ef%bd%9c%e7%a0%b4%e9%82%8a%e6%b4%b2%e9%a0%90%e7%b4%84%e3%80%8c%e8%be%a3%e6%8b%9b%e3%80%8d%e7%ac%ac%e4%ba%8c%e5%a4%a9%e3%80%80%e6%b0%91%e5%ae%89%e9%9a%8a%e5%ae%88/">西貢行山｜破邊洲預約「辣招」第二天 民安隊泊小巴守水馬防「翻牆」 市民：收費不來</a>
-</h4>
-<p><a href="https://thecollectivehk.com/%e5%9c%a8%e6%b7%b1%e6%b0%b4%e5%9f%97%ef%bc%8c%e6%8e%a1%e9%9b%86%e5%b9%b8%e7%a6%8f%e7%9a%84%e5%bd%a2%e7%8b%80%e3%80%80%e5%ad%a9%e7%ab%a5%e9%8f%a1%e9%a0%ad%e8%a3%8f%e7%9a%84%e5%b0%8f%e7%a2%ba%e5%b9%b8/">Prev Previous 在深水埗，採集幸福的形狀 孩童鏡頭裏的小確幸</a>
-</p>
-<p><a href="https://thecollectivehk.com/%e5%9c%96%e8%bc%af%ef%bd%9c%e7%b4%84-500-%e5%b0%bc%e6%b3%8a%e7%88%be%e6%9e%97%e5%b8%83%e6%97%8f%e4%ba%ba%e3%80%80%e5%a4%a7%e6%a3%a0%e8%b3%80%e8%b1%90%e6%94%b6%e7%af%80/">Next 圖輯｜約 500 尼泊爾林布族人 大棠賀豐收節 Next</a>
-</p>
-<p>深入瞭解
-</p>
-<p>香港新聞
-</p>
-<p>新聞自由指數
-</p>
-<p>調解服務
-</p>
-<p align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"/>
-</p>
-<h4>《集誌社》（THE COLLECTIVE）
-</h4>
-<p>一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-</p>
-<p>*   <a href="https://thecollectivehk.com/%e9%97%9c%e6%96%bc%e6%88%91%e5%80%91/">關於我們</a> *   <a href="https://thecollectivehk.com/%e7%89%88%e6%ac%8a%e8%81%b2%e6%98%8e/">版權聲明</a> *   <a href="https://thecollectivehk.com/%e7%a7%81%e9%9a%b1%e5%8f%8a%e5%85%8d%e8%b2%ac%e8%81%b2%e6%98%8e/">私隱及免責聲明</a> *   電郵： info@thecollectivehk.com *   <a href="https://thecollectivehk.com/%e5%a0%b1%e6%96%99/">WhatsApp/Signal 報料：64631619</a>
-</p>]]></content>
-    <link href="https://thecollectivehk.com/podcast-%e5%9b%9e%e9%a1%a747%e4%ba%ba%e6%a1%88%e7%8d%b2%e6%89%b9%e7%b5%82%e6%a5%b5%e4%b8%8a%e8%a8%b4%e8%a8%b1%e5%8f%af/"/>
-    <published>2026-12-25T23:58:19+08:00</published>
   </entry>
   <entry>
     <id>https://thecollectivehk.com/%e5%9c%a8%e6%b7%b1%e6%b0%b4%e5%9f%97%ef%bc%8c%e6%8e%a1%e9%9b%86%e5%b9%b8%e7%a6%8f%e7%9a%84%e5%bd%a2%e7%8b%80%e3%80%80%e5%ad%a9%e7%ab%a5%e9%8f%a1%e9%a0%ad%e8%a3%8f%e7%9a%84%e5%b0%8f%e7%a2%ba%e5%b9%b8/</id>

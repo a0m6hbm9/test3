@@ -1,3 +1,71 @@
+### 以新政府上台后首大规模空袭黎巴嫩 真主党参谋长身亡
+
+*2026-12-27 15:28｜8world*
+
+摘要：以军空袭贝鲁特以南地区，目标是真主党参谋长阿布·伊萨；真主党证实他身亡。
+
+这是以色列新政府上台后首次在黎巴嫩发动大规模袭击，也是6月停火以来最接近贝鲁特的空袭。
+
+以军称行动为消除迫在眉睫的威胁；以色列官员说，空袭前已知会美国并同美军协调。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ytEPUX6s--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F27%2Fw_0.jpg%3Fitok%3Dsdzp8C9E&q=75"></div>
+
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
+
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭，目标是真主党参谋长阿布·伊萨（Bilal Abu Issa）。真主党其后证实，阿布·伊萨在以色列袭击中身亡。
+
+这是以色列总理艾森科特领导的新政府宣誓就职以来，以军首次在黎巴嫩发动大规模袭击，也是今年6月在美国斡旋下达成的停火协议生效以来，以军最接近贝鲁特的一次空袭。
+
+一名以军官员告诉《美国有线电视新闻网》，这次空袭是为了消除迫在眉睫的威胁。
+
+这名官员说，以色列发现真主党多次试图重建军事力量，而阿布·伊萨是其中的核心人物之一。
+
+社交媒体上流传的视频似乎显示，贝鲁特以南多哈特霍斯地区一个住宅区内的公寓楼受损。
+
+真主党发表声明，谴责以色列发动袭击，并形容阿布·伊萨为“殉难者”。
+
+以军发动空袭之际，真主党支持者继续在贝鲁特举行示威，部分示威者封锁了所有通往机场的道路。
+
+以色列官员透露，以方在发动空袭前已知会美国，并同美军就这次行动进行了充分协调。
+
+標籤：空袭、贝鲁特、Hezbollah、真主党、以色列、Israel
+
+
+---
+### 孟加拉检方：前总理哈西娜一旦返国即被捕
+
+*2026-12-27 15:17｜8world*
+
+摘要：孟加拉首席检察官警告，前总理哈西娜若从印度返国，将立即被捕并押送达卡。
+
+哈西娜所属人民联盟称，她将于28日尝试经孟印边境贝纳波尔口岸回国。
+
+哈西娜2024年被推翻后流亡印度，因涉及反人类罪在缺席审讯中被判死刑。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_151717.png%3Fitok%3Dkn9tkWCL&q=75"></div>
+
+孟加拉首席检察官阿米努尔·伊斯兰在边境地区杰索尔接受媒体采访。（图：法新社/Salahuddin Ahmed）
+
+孟加拉首席检察官警告，流亡印度的前总理哈西娜（Sheikh Hasina）一旦返回孟加拉，将立即被捕，并被押送到首都达卡。
+
+哈西娜所属的人民联盟早前宣布，哈西娜将在明天（28日）尝试通过孟加拉与印度接壤的贝纳波尔（Benapole）边境口岸回国。
+
+《法新社》报道，孟加拉首席检察官阿米努尔·伊斯兰（Aminul Islam）在边境地区杰索尔（Jessore）向记者表示，无论有关人员采取什么方式入境，当局都必须依法将他们立即逮捕，并押送到达卡。
+
+现年79岁的哈西娜在2024年因血腥镇压学生领导的示威运动而被推翻，之后逃往印度。她因涉及反人类罪，在缺席审讯的情况下，被判处死刑。
+
+標籤：Sheikh Hasina、流亡海外、死刑、回国、孟加拉
+
+
+---
 ### 货车疑打滑翻覆在路旁草坪 所幸无人受伤
 
 *2026-12-27 14:17｜8world*
@@ -12,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/untitled_design_21.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Funtitled_design_21.png%3Fitok%3DUvW6gB11&q=75"></div>
 
 一辆印有送货平台Lalamove标志的货车在勿洛南1道疑似打滑翻覆。（图：Facebook/Singapura Channel）
 
@@ -44,7 +112,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/Screenshot%202026-12-27%20133450.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2FScreenshot%25202026-12-27%2520133450.png%3Fitok%3D7h0kEca4&q=75"></div>
 
 新山中央车站巴士。（图：CNA/Zamzahuri Abas）
 
@@ -74,11 +142,11 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/dsc_1472.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fdsc_1472.jpg%3Fitok%3DsVJAiL2O&q=75"></div>
 
 涉及在快速公路驾驶巴士撞多车事故的已故纳兰基利（Nalangilli Nagarajan）亲属拉着行李箱，随警员进入停尸间。（图：亚洲新闻台CNA/Syamil Sapari）
 
-涉及开巴士连撞多辆车的男司机亲属今天中午，到卫生科学局的停尸间认领遗体。之后，司机的遗体将运回印度南部家乡火化。
+涉及开巴士连撞多辆车的男司机遗体，今天中午被家属认领。之后，司机的遗体将运回印度南部家乡火化。
 
 《8视界新闻网》记者今早（27日）抵达卫生科学局位于中央医院的停尸间。上午10点多，一名男子拉着蓝色行李箱步入停尸间，身旁没有其他人陪伴。
 
@@ -86,7 +154,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 上午11点15分左右，男子在三名警员的陪同下进入停尸间办理手续。男亲属在中午12点多完成认领手续，然后随殡葬业者离开。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/img_7064.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fimg_7064.jpg%3Fitok%3D_kqOqwvv&q=75"></div>
 
 男司机的亲属到卫生科学局的停尸间认领遗体。亲属神情凝重，多次双手合十，谢绝进一步受访。记者之后尝试与他对话但都被婉拒。（图：梁居磊）
 
@@ -94,7 +162,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 殡葬业者Eternal Glory Bereavement Services的三名职员也在场，但他们不愿受访。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/c1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fc1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg%3Fitok%3DM63x2Czc&q=75"></div>
 
 载着男司机遗体的灵车在中午12点40多分离开停尸间。（图：CNA/Syamil Sapari）
 
@@ -122,7 +190,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_131443.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_131443.png%3Fitok%3DpcJrEiq-&q=75"></div>
 
 阿末扎希在柔佛新山巴西柏兰宜王宫觐见国家元首。（图：Facebook / Zahid Hamidi﻿）
 
@@ -168,7 +236,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/12/istock-2191736230.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F12%2Fistock-2191736230.jpg%3Fitok%3DKyBgyiH_&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 公用事业局（PUB）今天（27日）下午发布预警指，受到大雨影响，部分路段可能出现突发性淹水。
 
@@ -194,7 +262,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/02/2026-01-02_17h23_13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F02%2F2026-01-02_17h23_13.png%3Fitok%3DdfOUNZSc&q=75"></div>
 
 社区发展理事会邻里购物券。（图：CNA/Jeremy Long）
 
@@ -228,7 +296,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 *2026-12-27 11:12｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_111155.png?w=800&ssl=1&quality=75"></div><p align="center"><em>日本松江城被大雪覆盖。（图：共同网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_111155.png%3Fitok%3DJshsM-7C&q=75"></div><p align="center"><em>日本松江城被大雪覆盖。（图：共同网）</em></p>
 
 日本气象厅预计，日本东部和西部靠近日本海的沿岸地区将迎来大雪，并警告降雪和路面结冰可能导致交通受阻。
 
@@ -256,7 +324,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3DTeP7oFK-&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 本地近期接连发生网络攻击和数据外泄事件，我国警方已确认可能同部分网络攻击事件有关的人士身份，并寻求外国执法机构协助。当局相信，干案者身处海外。 新加坡警察部队和网络安全局今早（27日）发表联合文告说，当局展开调查后发现，干案者利用人工智能驱动的工具，包括代理式攻击框架（Agentic Offensive Frameworks，简称AOF），尤其是名为ARTEX的工具来发动网络攻击。 虽然这类工具主要为合法的网络安全测试而设计，但网络罪犯也可利用这些框架策划攻击、分析结果，并调整攻击手法，以更快的速度和更大的规模，同时向多个机构发动攻击。 当局的调查发现，干案者利用这类工具找出网络安全漏洞，包括公开披露的登陆凭证或机密信息、配置不当的系统、以及安全防护不足的应用程序和应用编程接口（API）。警方说，尽管侦破涉及海外干案者的网络犯罪案件具有挑战，但当局将同合作伙伴密切配合，追查在我国干案的网络罪犯，包括身处海外的涉案人士。 由于调查仍在进行，警方目前无法透露更多详情。
 
@@ -331,62 +399,6 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 美国长期对古巴实施经济、金融封锁和贸易禁运。继今年早些时候对委内瑞拉、伊朗相继发动军事行动后，美国又对古巴发出威胁，并进一步加大对古巴施压，实施石油封锁。
 
 標籤：军事行动、迪亚斯·卡内尔、Miguel Diaz-Canel、屈服
-
-
----
-### 狮城男童游哈尔滨走散 救援队半小时助一家团圆
-
-*2026-12-27 09:33｜8world*
-
-摘要：新加坡一家四口25日到哈尔滨冰雪大世界游玩，8岁男童在人潮中与家人走散。
-
-男童华语有限，但记得父母电话号码；救援人员加上新加坡区号后联系上其母亲。
-
-救援人员先带男童取暖并协助母亲找人，一家人在半小时内团聚。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
-
-男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
-
-新加坡一家四口到中国黑龙江哈尔滨旅游，八岁儿子在冰雪大世界的人潮中与家人走散。所幸男童记得父母的电话号码，当地救援人员成功联系上他的母亲，半小时内一家团聚。
-
-《哈尔滨日报》报道，事发于圣诞节（25日）傍晚，当时哈尔滨冰雪大世界游客众多。
-
-哈尔滨市红十字蓝天救援队队员在园区巡逻时，发现一名背着书包的小男孩独自站在人群中，东张西望，似乎在找人。
-
-队员上前询问后得知，男童来自新加坡，与父母和哥哥一同到当地游玩，却不慎与家人走散。
-
-男童只会说几句简单的华语，无法清楚说明家人的位置，只是指着前方说 “在前面、在前面”。
-
-救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
-
-救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
-
-救援人员随后将男童带到园区内的应急管理指挥车，让他取暖，并递上一杯热水。
-
-男童不会拼写父母的英文名字，好在记得他们的电话号码。
-
-救援人员查询新加坡的国际电话区号，在号码前加上“+65”，成功拨通男童母亲的电话，并告知孩子所在的位置。
-
-为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
-
-狮城母子俩与救援队合影。（图：《哈尔滨日报》）
-
-男童母亲见到儿子后，激动地一把抱住他，并连声感谢救援队员和当地应急管理局工作人员。
-
-她透露，由于当晚园区游客太多，一家人不慎与小儿子走散。当时，丈夫正带着大儿子在园区内。
-
-从救援人员发现男童到母子团聚，整个过程仅用了半小时。
-
-標籤：中国、旅游、儿童、走失、China、travel、tourist
 
 
 ---
@@ -1078,7 +1090,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_082201.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_082201.png%3Fitok%3D-T2EpDfn&q=75"></div>
 
 尼日利亚过去两天的圣诞节庆祝活动接连发生人踩人事故。（图：路透社）
 
@@ -1112,7 +1124,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_081209.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_081209.png%3Fitok%3DYuiU7930&q=75"></div>
 
 风暴期间，树木被连根拔起。（图：澳大利亚新闻网）
 
@@ -1144,7 +1156,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_074208.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_074208.png%3Fitok%3Dmxnp-CPC&q=75"></div>
 
 加密货币交易平台Coinbase。（图：路透社）
 
@@ -1176,7 +1188,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_072630.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_072630.png%3Fitok%3DfQCdMdjC&q=75"></div>
 
 警方驻守在无人机坠毁的地点。（图：路透社）
 
@@ -1200,7 +1212,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 
 ---
-### 以军空袭贝鲁特以南地区 目标锁定位真主党参谋长阿布·伊萨
+### 以军空袭贝鲁特以南地区 目标锁定真主党参谋长阿布·伊萨
 
 *2026-12-27 07:11｜8world*
 
@@ -1214,7 +1226,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_071059.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_071059.png%3Fitok%3DZy14bVm6&q=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -1250,7 +1262,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_065326.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_065326.png%3Fitok%3DHiXOL0q-&q=75"></div>
 
 以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：美联社）
 
@@ -1284,7 +1296,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064952.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
 
 俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
 
@@ -1302,35 +1314,59 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 
 ---
-### 限制非伊斯兰节庆活动引美方批评 马尔代夫称度假村不受影响
+### 狮城男童游哈尔滨走散 救援队半小时助一家团圆
 
-*2026-12-26 23:27｜8world*
+*2026-12-27 09:33｜8world*
 
-摘要：马尔代夫政府26日澄清，度假村游客可照常庆祝圣诞和新年，无须更改节庆安排。
+摘要：新加坡一家四口25日到哈尔滨冰雪大世界游玩，8岁男童在人潮中与家人走散。
 
-伊斯兰事务与宗教基金部21日曾发通告，禁止公开展示非伊斯兰宗教符号和相关庆祝活动。
+男童华语有限，但记得父母电话号码；救援人员加上新加坡区号后联系上其母亲。
 
-通告引发美国关注；马尔代夫相关部门称通告未经必要批准，已展开内部审查。
+救援人员先带男童取暖并协助母亲找人，一家人在半小时内团聚。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/20200820_ls_maldives_img_20.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
 
-马尔代夫度假村。（图：pbemedia）
+男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
 
-随着一则限制节庆活动的通告引起美国批评后，马尔代夫政府星期六表示，度假村内的游客仍可照常进行圣诞和新年的庆祝活动。
+新加坡一家四口到中国黑龙江哈尔滨旅游，八岁儿子在冰雪大世界的人潮中与家人走散。所幸男童记得父母的电话号码，当地救援人员成功联系上他的母亲，半小时内一家团聚。
 
-旅游业是马尔代夫重要收入来源，许多国际游客会在圣诞和新年期间前往当地度假。路透社报道，马尔代夫旅游与民航部今天（26日）澄清说，旅游度假村将如常举办圣诞和新年庆祝活动，无须更改现有的节庆计划或安排。
+《哈尔滨日报》报道，事发于圣诞节（25日）傍晚，当时哈尔滨冰雪大世界游客众多。
 
-本月21日，马尔代夫伊斯兰事务与宗教基金部发出通告，禁止公开展示非伊斯兰宗教符号和举行相关庆祝活动，包括圣诞树、圣诞老人服饰及特定集会。
+哈尔滨市红十字蓝天救援队队员在园区巡逻时，发现一名背着书包的小男孩独自站在人群中，东张西望，似乎在找人。
 
-这样的通告引起外界关注；美国主管公共外交的副国务卿罗杰斯（Sarah Rogers）在社交平台X发文称：“在海外旅行的美国人有权了解他们将会遇到的情况。我们的领事部门随时准备协助有需要的公民。”
+队员上前询问后得知，男童来自新加坡，与父母和哥哥一同到当地游玩，却不慎与家人走散。
 
-马尔代夫伊斯兰事务与宗教基金部表示，该通告是在未获得必要批准的情况下发出的，部门已展开内部审查。
+男童只会说几句简单的华语，无法清楚说明家人的位置，只是指着前方说 “在前面、在前面”。
 
-標籤：马尔代夫、度假村、外国游客、禁止令、圣诞、宗教、Maldives
+救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
+
+救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
+
+救援人员随后将男童带到园区内的应急管理指挥车，让他取暖，并递上一杯热水。
+
+男童不会拼写父母的英文名字，好在记得他们的电话号码。
+
+救援人员查询新加坡的国际电话区号，在号码前加上“+65”，成功拨通男童母亲的电话，并告知孩子所在的位置。
+
+为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
+
+狮城母子俩与救援队合影。（图：《哈尔滨日报》）
+
+男童母亲见到儿子后，激动地一把抱住他，并连声感谢救援队员和当地应急管理局工作人员。
+
+她透露，由于当晚园区游客太多，一家人不慎与小儿子走散。当时，丈夫正带着大儿子在园区内。
+
+从救援人员发现男童到母子团聚，整个过程仅用了半小时。
+
+標籤：中国、旅游、儿童、走失、China、travel、tourist
 
 
 ---
@@ -2548,6 +2584,46 @@ Paul也邀请顾客在餐厅结业前，携同亲友前来品尝喜爱的槟城�
 
 
 ---
+### 家事放一边！狄莺积极进军中国歌仔戏圈
+
+*2026-12-27 14:55｜vibes by 8world*
+
+摘要：狄莺近日再赴厦门演出，搭档当地知名歌仔戏小生杨跃宗，持续拓展中国大陆歌仔戏市场。
+
+狄莺曾与杨跃宗合唱《身骑白马》；她指出杨跃宗在厦门颇具人气，两人台上合作默契。
+
+杨跃宗有“小杨怀民”之称，杨怀民表示两人并非师徒；杨跃宗自小受母亲影响接触戏曲，因而爱上歌仔戏。
+
+据报道，狄莺近半年积极在厦门经营人脉与商演，未来也有意成立个人戏团，进军野台及外台戏市场。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+圣诞报佳音！Mariah Carey “All I Want For Christmas Is You”抄袭案胜诉
+
+13岁Prince George身高逼近180cm？Prince William这样笑回
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_di-ying-wenture-into-china_01.png%3Fitok%3DiCB5KyJc&q=75"></div><p align="center"><em>（图：艺人TikTok视频截图）</em></p>
+
+（综合讯）狄莺积极拓展中国大陆歌仔戏市场，近日再度前往厦门演出，合作对象是当地知名歌仔戏小生杨跃宗。
+
+狄莺早前曾介绍杨跃宗是自己的合作伙伴，两人还合唱《薛平贵与王宝钏》的经典唱段《身骑白马》。她透露，杨跃宗在厦门相当有名气，甚至让她忍不住“吃醋”，两人台上默契十足。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_di-ying-wenture-into-china_02.png%3Fitok%3DRVAoeg_r&q=75"></div>
+
+杨怀民（左）澄清与杨跃宗并无师徒关系。（图：互联网）
+
+杨跃宗在当地有“小杨怀民”之称，原因可能与他的外形神韵及歌仔戏小生身份有关。对此，台湾歌仔戏小生杨怀民表示，杨跃宗是当地知名团长，演出经验丰富，几乎天天登台，两人并无师徒关系。
+
+杨跃宗的歌仔戏缘分也颇有故事。他曾透露，自己来自单亲家庭，小时候母亲常带他接触戏曲，加上欣赏杨怀民的演出，逐渐爱上歌仔戏。
+
+据报道，狄莺近半年积极在厦门拓展人脉、接洽商演，未来还有意成立个人戏团，进军野台及外台戏市场。
+
+標籤：狄莺、Di Ying、杨怀民、Yang Huai Min、杨跃宗
+
+
+---
 ### 王晶批经纪人纵容艺人 看死荣梓杉：私生活太混乱，很难红
 
 *2026-12-27 14:24｜vibes by 8world*
@@ -2568,7 +2644,7 @@ Paul也邀请顾客在餐厅结业前，携同亲友前来品尝喜爱的槟城�
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_wong-jing-says-messy-private-lives-hurt-stars-careers.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_wong-jing-says-messy-private-lives-hurt-stars-careers.png%3Fitok%3DBW3vuKJu&q=75"></div>
 
 （综合讯）20岁的中国男星近日卷入性侵疑云，香港导演王晶近日接受采访时谈及此事，直言年轻艺人如果缺乏管教，容易在成名后迷失自我。
 
@@ -2602,7 +2678,7 @@ Hilary Swank于今年10月公开怀孕消息，当时透露宝宝将在圣诞节
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_hilary-swank-welcomes-third-child-this-christmas.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人IG）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_hilary-swank-welcomes-third-child-this-christmas.png%3Fitok%3DOCvsomsv&q=75"></div><p align="center"><em>（图：艺人IG）</em></p>
 
 （综合讯）52岁的奥斯卡影后Hilary Swank在圣诞节（12月25日）分享喜讯，宣布迎来第3个孩子！她与丈夫Philip Schneider婚后育有一对龙凤胎，如今一家再添新成员。
 
@@ -2636,7 +2712,7 @@ Hilary Swank于2023年、48岁时首次成为母亲，诞下一对龙凤胎。�
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_karena-ng-husband-asks-her-did-you-marry_up.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_karena-ng-husband-asks-her-did-you-marry_up.png%3Fitok%3D_VJuUiHF&q=75"></div>
 
 （综合讯）吴千语于2023年嫁给“百亿富三代”施伯雄，两人婚后经常结伴出游、甜蜜放闪，感情依旧甜蜜。
 
@@ -2674,7 +2750,7 @@ Hilary Swank于2023年、48岁时首次成为母亲，诞下一对龙凤胎。�
 
 13岁Prince George身高逼近180cm？Prince William这样笑回
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/20261227_ent_e-news_coke-li-company-faces-financial-trouble-just-4-months-after-launch.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2F20261227_ent_e-news_coke-li-company-faces-financial-trouble-just-4-months-after-launch.jpeg%3Fitok%3DRKbZ_fMl&q=75"></div>
 
 （综合讯）李唯枫今年8月成立短视频公司“优秀先生”，没想到公司经营仅4个月，就传出财务危机。有报道指，他获得金主注资后，花钱较不节制，资金几乎见底，甚至传出房贷快缴不出来，动了卖房的念头。
 
@@ -2729,60 +2805,6 @@ Jeff分享喜悦后，粉丝和网民也纷纷留言恭喜，表示：“终于�
 Jeff连续4年拿下《红星大奖》“10大最受欢迎男艺人”人气奖项，除了广播事业顺遂以外，他本身还经营一家营销及活动策划公司，看来做得有声有色。
 
 標籤：YES 933、Jeff Goh
-
-
----
-### 2027职场红绿灯！12星座谁该大胆冲，谁该踩刹车？
-
-*2026-12-26 17:10｜陈宝珠*
-
-摘要：文章以2027年职场运势为主题，把12星座分成“绿灯组”“黄灯组”“红灯组”，对应大胆冲刺、先观望、稳住避雷3种节奏。
-
-“绿灯组”包括狮子座、天蝎座、射手座、处女座，整体事业机会较旺，适合主动接项目、谈升迁加薪，并为转职或发展提前铺路。
-
-“黄灯组”如巨蟹座、双子座、水瓶座、双鱼座、摩羯座，重点是衡量付出与回报、经营人脉、找对合作对象，并通过进修提升竞争力。
-
-“红灯组”白羊座、金牛座、天秤座今年较多考验，需避免冲动辞职，提早准备Plan B，同时划清职责界限，减少背锅与职场风险。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_01.jpg%3Fitok%3D8lpSPZW2&q=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
-
-新的一年，有人准备升职加薪，有人蠢蠢欲动想跳槽，也有人只求老板少画几个饼。2027年，你的事业运是一路绿灯，还是需要踩踩刹车？收好这份星座职场攻略，绿灯加速，黄灯观望，红灯避雷，找对节奏照样有机会逆风翻盘！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_02.jpg%3Fitok%3DAYPGxZv0&q=75"></div><p align="center"><em>（图：韩剧《好搭档2》剧照）</em></p>
-
-狮子座：职场C位预定 上半年自带主角光环，个人魅力与职场能见度双双看涨。以前要靠自己刷存在感，今年有望被老板点名委以重任。机会都送上门了，就别太客气。 Do：主动认领有分量的项目，把工作成绩变成谈薪筹码。 Don't：抢C位可以，抢功劳容易败人品。
-
-天蝎座：升职加薪有戏 上半年事业运旺，过去埋头苦干的你终于有望尝到甜头。资历够了，实力也有了，还在等老板主动给你升职加薪？是时候为自己开价了。 Do：拿出漂亮的成绩单，主动跟老板谈升迁机会。 Don't：凡事闷在心里，老板可没有读心术。
-
-射手座：下半年逆袭 上半年是练功期，下半年才是事业爆发期。有转行或拓展海外市场的野心，现在就可以偷偷练级，等机会一来马上放大招。 Do：升级技能、更新履历，提前锁定心仪的公司。 Don't：一遇到工作瓶颈就想换赛道，小心换汤不换药。
-
-处女座：终于轮到你发光 下半年事业运升温，有望解锁更大的发展空间。平时总在幕后帮人收拾残局，今年也该让大家看看真正撑起场面的是谁。 Do：大胆毛遂自荐，争取更好的职位与待遇。 Don't：过度纠结细节，改到第20版还不敢交差。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_03.jpg%3Fitok%3DitKqCAsR&q=75"></div><p align="center"><em>（图：韩剧《瑞草洞》剧照）</em></p>
-
-巨蟹座：加辛不加薪？ 今年有望迎来加薪机会，肩上的担子也可能越来越重。不过，老板口中的器重有时只是变相加码。听到“这个任务只有你能胜任”，先冷静3秒。 Do：争取与工作量相匹配的薪资和职权。 Don't：别把能者多劳活成能者过劳。
-
-双子座：人脉就是王牌 今年贵人运看涨，记得好好经营人脉。许久没联系的旧同事、前客户甚至昔日老板，都可能成为事业发展的神助攻。 Do：积极经营LinkedIn，没事也跟旧同事联络感情。 Don't：把人脉当许愿池，见人就许愿。
-
-水瓶座：找对队友少走弯路 有创意是你的强项，今年最需要的是能跟你一起搞事业的神队友。找对搭档，说不定连搁置已久的项目也能起死回生。 Do：积极寻找合作伙伴，事先谈清楚分工与利益。 Don't：轻信口头承诺，交情再好也要白纸黑字。
-
-双鱼座：换个赛道也不错 上半年有望迎来新的工作机会，下半年则适合拓展合作关系。如果上班日常只剩复制贴上，或许是时候换个环境了。 Do：摸清市场行情，看看还有哪些赛道值得一试。 Don't：被招聘广告里的神仙福利迷惑，入职后才发现货不对板。
-
-摩羯座：先升级再进阶 今年适合走出熟悉的工作领域，下半年尤其有利于进修及海外发展。工作经验越来越丰富，身价却没跟着涨？埋头苦干这么多年，也该换个打法了。 Do：投资自己，学习能提高职场竞争力的新技能。 Don't：把舒适圈待成养老院。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_04.jpg%3Fitok%3DbXMQF4bE&q=75"></div><p align="center"><em>（图：韩剧《中头奖还是要上班》剧照）</em></p>
-
-白羊座：冲动是职场魔鬼 今年的事业运比较考验耐性，工作压力可能增加，事情还未必能按照你的节奏推进。急性子的白羊最需要修炼的是情绪管理。 Do：把大目标拆成小任务，一关一关过。 Don't：气头上做重大决定，尤其是裸辞。
-
-金牛座：小心职场大洗牌 今年的工作环境可能出现变动，熟悉的岗位或团队随时迎来新安排。对喜欢稳定的金牛来说，最怕的就是公司突然宣布要拥抱变化。 Do：更新履历、储备技能，随时备好Plan B。 Don't：等到公司宣布重组，才发现自己的CV还停留在5年前。
-
-天秤座：拒当职场老好人 今年特别考验合作关系与职场界限。遇上难搞的客户或爱甩锅的同事，光靠高EQ未必能过关。你越好说话，有些人就越敢越界。 Do：明确工作职责，重要沟通留下书面记录。 Don't：为了维持表面和气，把自己活成办公室背锅侠。
-
-標籤：职场攻略、星座
 
 
 ---
@@ -2960,7 +2982,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_hongguo.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
 
@@ -2988,7 +3010,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
 港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。
 
@@ -2998,7 +3020,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_01.jpg%3Fitok%3DVsJFZzLA&q=75"></div>
 
 双金影后贾静雯与陈靖可领衔主演的都市爱情剧《紫色大丽花》，讲述中年美丽富婆辛丽花（贾静雯饰）的人生看似什么都有，实际上正站在低谷：婚姻破裂，身边还藏着家庭阴谋。她不再是等别人拯救的女主角，而是一个看得懂局、也敢下场的人。
 
@@ -3006,13 +3028,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 剧中两人各怀心思、彼此试探，辛丽花明知对方另有目的，却仍选择走进这场局。谈及这段复杂的情感关系，贾静雯以“始于欺骗，最终救赎”形容两人之间的情感转折。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_02.jpg%3Fitok%3DGS-_U06I&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 心理惊悚剧“The Twin”由Jamie Dornan、Mackenzie Davis、Gary Lewis、Iain De Caestecker及 Issy MacDonald主演。
 
 Jamie Dornan一人分饰疏远多年的同卵双胞胎Adam与Lee，Mackenzie Davis饰演Adam的妻子Nicola。当Lee突然回到两人生活，一段纠缠的旧情、一场突发事故与为保护孩子而维持的谎言，把3人推向一周的秘密风暴。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_04.jpg%3Fitok%3DowQaZPXF&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 年度最具话题性的恐怖电影“Obsession”，凭借“愿望成真却逐渐失控”的独特设定，在全球掀起热烈讨论。这部作品以低制作成本，缔造了票房佳绩，并一举拿下西班牙锡切斯奇幻影展3项大奖，成为今年最令人惊艳的恐怖片黑马。
 
@@ -3044,9 +3066,9 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
 
 （图：Sony Pictures ）
 
@@ -3058,11 +3080,11 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 经过近10年的合作，演员们早已驾轻就熟，无论是斗嘴、互相拆台，还是面对突如其来的危机时手忙脚乱的反应，都能轻易制造笑果。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_01.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_01.jpeg%3Fitok%3DLG0z8km3&q=75"></div><p align="center"><em>（图：Sony Pictures）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_02.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_02.jpeg%3Fitok%3DP3PYpRYa&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jumanjiopenworld_03.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld_03.png%3Fitok%3DPnOWXSOS&q=75"></div>
 
 其中，Dwayne Johnson与Kevin Hart的表现尤其亮眼。前者顶着一身壮硕肌肉，却要诠释胆小的中年母亲；后者则化身动不动就闹脾气的小男孩，两人充分发挥外形与内在性格之间的强烈反差，成为全片的欢乐担当。Jack Black与Karen Gillan同样展现出色的喜剧节奏，让看似荒诞的情节充满娱乐性。
 
@@ -3094,7 +3116,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_01.png%3Fitok%3DT6x62Ubm&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
 AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成本太高、制作太难而只能停留在脑海里的点子，终于有机会实现。
 
@@ -3102,7 +3124,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 来自柔佛，目前已是新加坡永久居民的丘俊鑫，在狮城生活打拼了整整10年。对他来说，涉猎儿童内容不只是事业上的新尝试，更像是用自己擅长的创意和手上的科技资源，实实在在为下一代做点有趣又有意义的事。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_music_lawrence-hiew-happy-mascots_02.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_music_lawrence-hiew-happy-mascots_02.png%3Fitok%3D9881A8bg&q=75"></div>
 
 “欢”主打8岁以下的小朋友，核心成员是10个代表不同职业的动物卡通角色，例如警察、医生、飞行员、消防员等。以后不仅有好听又洗脑的原创儿歌，还会搭配轻松好玩的AI 3D动画短片。与其干巴巴地说教，不如让孩子们跟着这些可爱的小伙伴们边唱边看，在潜移默化中认识各行各业，并把勇气、爱心、责任感和团队精神这些好品格种进心里。
 
@@ -3132,7 +3154,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -3142,7 +3164,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -3166,7 +3188,7 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_leah-dou.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
 
@@ -3194,7 +3216,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3222,7 +3244,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
 海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
 
@@ -3230,7 +3252,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
 
 这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
 
@@ -3242,11 +3264,11 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg?w=800&ssl=1&quality=65"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
 
 海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
 
 海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
 
@@ -3272,9 +3294,9 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sy.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
 
 （图：People People Brewing Co.）
 
@@ -3284,7 +3306,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_ppbc-kek2.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
 
 （图：People People Brewing Co.）
 
@@ -3297,6 +3319,60 @@ People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘
 Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5pm起 地点： People People Brewing Co.，WEAVE, Resorts World Sentosa, 26 Sentosa Gateway, #B1-209至#B1-217 网站： www.peoplepeople.co
 
 標籤：People People Brewing Co.、KEK Seafood、琼荣记海鲜
+
+
+---
+### 2027职场红绿灯！12星座谁该大胆冲，谁该踩刹车？
+
+*2026-12-26 17:10｜陈宝珠*
+
+摘要：文章以2027年职场运势为主题，把12星座分成“绿灯组”“黄灯组”“红灯组”，对应大胆冲刺、先观望、稳住避雷3种节奏。
+
+“绿灯组”包括狮子座、天蝎座、射手座、处女座，整体事业机会较旺，适合主动接项目、谈升迁加薪，并为转职或发展提前铺路。
+
+“黄灯组”如巨蟹座、双子座、水瓶座、双鱼座、摩羯座，重点是衡量付出与回报、经营人脉、找对合作对象，并通过进修提升竞争力。
+
+“红灯组”白羊座、金牛座、天秤座今年较多考验，需避免冲动辞职，提早准备Plan B，同时划清职责界限，减少背锅与职场风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_01.jpg%3Fitok%3D8lpSPZW2&q=75"></div><p align="center"><em>（图：韩剧《我的出走日记》剧照）</em></p>
+
+新的一年，有人准备升职加薪，有人蠢蠢欲动想跳槽，也有人只求老板少画几个饼。2027年，你的事业运是一路绿灯，还是需要踩踩刹车？收好这份星座职场攻略，绿灯加速，黄灯观望，红灯避雷，找对节奏照样有机会逆风翻盘！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_02.jpg%3Fitok%3DAYPGxZv0&q=75"></div><p align="center"><em>（图：韩剧《好搭档2》剧照）</em></p>
+
+狮子座：职场C位预定 上半年自带主角光环，个人魅力与职场能见度双双看涨。以前要靠自己刷存在感，今年有望被老板点名委以重任。机会都送上门了，就别太客气。 Do：主动认领有分量的项目，把工作成绩变成谈薪筹码。 Don't：抢C位可以，抢功劳容易败人品。
+
+天蝎座：升职加薪有戏 上半年事业运旺，过去埋头苦干的你终于有望尝到甜头。资历够了，实力也有了，还在等老板主动给你升职加薪？是时候为自己开价了。 Do：拿出漂亮的成绩单，主动跟老板谈升迁机会。 Don't：凡事闷在心里，老板可没有读心术。
+
+射手座：下半年逆袭 上半年是练功期，下半年才是事业爆发期。有转行或拓展海外市场的野心，现在就可以偷偷练级，等机会一来马上放大招。 Do：升级技能、更新履历，提前锁定心仪的公司。 Don't：一遇到工作瓶颈就想换赛道，小心换汤不换药。
+
+处女座：终于轮到你发光 下半年事业运升温，有望解锁更大的发展空间。平时总在幕后帮人收拾残局，今年也该让大家看看真正撑起场面的是谁。 Do：大胆毛遂自荐，争取更好的职位与待遇。 Don't：过度纠结细节，改到第20版还不敢交差。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_03.jpg%3Fitok%3DitKqCAsR&q=75"></div><p align="center"><em>（图：韩剧《瑞草洞》剧照）</em></p>
+
+巨蟹座：加辛不加薪？ 今年有望迎来加薪机会，肩上的担子也可能越来越重。不过，老板口中的器重有时只是变相加码。听到“这个任务只有你能胜任”，先冷静3秒。 Do：争取与工作量相匹配的薪资和职权。 Don't：别把能者多劳活成能者过劳。
+
+双子座：人脉就是王牌 今年贵人运看涨，记得好好经营人脉。许久没联系的旧同事、前客户甚至昔日老板，都可能成为事业发展的神助攻。 Do：积极经营LinkedIn，没事也跟旧同事联络感情。 Don't：把人脉当许愿池，见人就许愿。
+
+水瓶座：找对队友少走弯路 有创意是你的强项，今年最需要的是能跟你一起搞事业的神队友。找对搭档，说不定连搁置已久的项目也能起死回生。 Do：积极寻找合作伙伴，事先谈清楚分工与利益。 Don't：轻信口头承诺，交情再好也要白纸黑字。
+
+双鱼座：换个赛道也不错 上半年有望迎来新的工作机会，下半年则适合拓展合作关系。如果上班日常只剩复制贴上，或许是时候换个环境了。 Do：摸清市场行情，看看还有哪些赛道值得一试。 Don't：被招聘广告里的神仙福利迷惑，入职后才发现货不对板。
+
+摩羯座：先升级再进阶 今年适合走出熟悉的工作领域，下半年尤其有利于进修及海外发展。工作经验越来越丰富，身价却没跟着涨？埋头苦干这么多年，也该换个打法了。 Do：投资自己，学习能提高职场竞争力的新技能。 Don't：把舒适圈待成养老院。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F20270101_ls_horoscope-forecast_04.jpg%3Fitok%3DbXMQF4bE&q=75"></div><p align="center"><em>（图：韩剧《中头奖还是要上班》剧照）</em></p>
+
+白羊座：冲动是职场魔鬼 今年的事业运比较考验耐性，工作压力可能增加，事情还未必能按照你的节奏推进。急性子的白羊最需要修炼的是情绪管理。 Do：把大目标拆成小任务，一关一关过。 Don't：气头上做重大决定，尤其是裸辞。
+
+金牛座：小心职场大洗牌 今年的工作环境可能出现变动，熟悉的岗位或团队随时迎来新安排。对喜欢稳定的金牛来说，最怕的就是公司突然宣布要拥抱变化。 Do：更新履历、储备技能，随时备好Plan B。 Don't：等到公司宣布重组，才发现自己的CV还停留在5年前。
+
+天秤座：拒当职场老好人 今年特别考验合作关系与职场界限。遇上难搞的客户或爱甩锅的同事，光靠高EQ未必能过关。你越好说话，有些人就越敢越界。 Do：明确工作职责，重要沟通留下书面记录。 Don't：为了维持表面和气，把自己活成办公室背锅侠。
+
+標籤：职场攻略、星座
 
 
 ---
@@ -3393,141 +3469,3 @@ Roanne受访时也不忘为幕后同事发声，反映她在个人走红之余�
 如果想寄信给圣诞老人，可以寄到这个地址： Santa Claus，Tähtikuja 1，96930 Arctic Circle ， Finland。
 
 標籤：圣诞2026、圣诞节、Christmas
-
-
----
-### 快闪新山Sutera巡店 杨明2026年收获满满
-
-*2026-12-24 11:05｜李宛纹*
-
-摘要：杨明近年积极经营餐饮事业，参与创办的丰六道烧腊铺从八打灵再也SS2起步，现已拓展至Sunway Pyramid、沙巴亚庇和新山，并以联营模式进驻Sutera潮六鲜鸡煲牛肉火锅。
-
-杨明因喜爱香港烧腊，加上长期往返马来西亚，决定把港式风味带入当地；品牌主打现烤脆皮、黑胡椒烧味，也重视辣椒酱、姜蓉和药材汤等细节。
-
-杨明坦言叉烧是最爱，也承载入行初期拍戏吃盒饭的回忆。回顾2026年，他完成《爱回家开心速递》《超时空男臣2》工作，并与庄思明结婚，事业爱情双丰收。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=70"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
-
-香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
-
-杨明于12月22日特别快闪新山巡店，与粉丝见面。谈起为什么会投资烧腊店，杨明告诉记者，早在20年前第一次来马来西亚就很喜欢这里，几乎每年都会来。后来认识了马来西亚籍太太庄思明，更经常陪伴太太回马来西亚探亲。本身就是烧腊爱好者的他，尤其钟情叉烧、烧鹅和烧鸭，也因此萌生了一个想法：为什么马来西亚没有一间像香港这样的烧腊店？在香港，几乎每条街都能找到烧腊店，于是他便与吉隆坡的朋友聊起开店的可能性。不过，杨明强调，既然要做，味道一定要达到香港的水准，尤其必须先找到好的烧腊师傅。
-
-丰六道于2026年8月从八打灵再也SS2起步，以现烤脆皮及黑胡椒风味烧味作为特色。开业后获得街坊邻居支持，甚至有人不惜开车数小时专程前来品尝，让他更有信心继续拓展。目前品牌已陆续进驻Sunway Pyramid、沙巴亚庇，并进一步来到新山，杨明希望未来在不同地方都能看到丰六道的身影。
-
-问杨明最喜欢哪一种烧腊，他毫不犹豫选择叉烧。他说：“我从小到大最喜欢吃叉烧，总之看到叉烧，不管多饱都要吃！”
-
-其实，这份对叉烧的喜爱还与他的演艺生涯有关。杨明透露，自己28年前从训练班入行，刚开始拍戏并不是每天都有工开，而在外景拍摄时，剧组通常会准备盒饭，其中最常见的就是叉烧拼鸡或拼烧肉。每次拿盒饭，他都会特别挑选有叉烧的那一份。他笑说：“可以说是烧腊饭养大我的！”
-
-对当时刚入行的他而言，能够拿到盒饭就代表当天有工作、有演出机会，因此烧腊饭也成为那段日子里一种特别的精神支柱。
-
-对于丰六道的出品，杨明表示目前还没有找到自己觉得“不好吃”的食物，因为团队一直在根据顾客反馈调整和改良。除了烧味本身，他也特别重视搭配的酱料与汤品。例如太太庄思明特别喜欢吃烧鸡，而店里有一款自行调配的辣椒酱，就是专门搭配烧鸡享用。另外，姜蓉也是坚持由香港师傅带过来的配方，因为他发现不少地方的姜蓉只有姜，却少了葱花的香气。至于店里看起来颜色有点像酱油的汤，杨明笑指，那其实不是酱油，而是以多种药材熬煮的汤品，灵感来自婆婆家里的传统煲汤方式，每天需要花上约4小时慢慢熬制。这些看似不起眼的细节，正是他希望保留的香港烧腊风味。
-
-除了经营烧腊店，丰六道也与我来也合作推出联名肉干及盆菜，其中比较特别的是大胆尝试推出黑胡椒烧鸭肉干，希望在传统年货中加入不一样的风味。至于盆菜，则象征着丰足与圆满，也承载着新年一家人团聚的美好寓意。
-
-回顾2026年，杨明形容这是相当开心、收获丰富的一年。演艺事业方面，他参与了长达3年的《爱回家开心速递》，并迎来圆满大结局，《超时空男臣2》则刚在两周前杀青。感情生活同样迎来重要里程碑，他与庄思明自2016年相恋，携手走过10年，于2026年8月在吉隆坡举行婚礼，并在12月初于香港正式完成法律登记注册。除了结婚，他还跨足餐饮业，香港的拍摄结束后，他便赶回来看店，目前在演艺工作与餐饮事业之间两边奔波。
-
-谈到2027年的愿望，杨明希望新一年能够过得更加丰富，最重要的是少一些不开心的事情。他笑说，自己其实不喜欢不开心，即使遇到不愉快的事情，也会很快忘记，可能是因为记性比较差。他也希望大家面对生活中的不开心时，都能够尽快调整心情，开开心心走下去。
-
-“我们要继续往前看，一定会有开心的事情等着我们。”
-
-📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
-
-標籤：丰六道、杨明
-
-
----
-### 【JB吃喝玩乐】新山圣诞跨年新去处 Sunway Puteri Hills悠闲趴趴走
-
-*2026-12-24 10:42｜李宛纹*
-
-摘要：Sunway City Iskandar Puteri推出“HAPIDANBUI圣诞音乐节”，活动至12月27日；Sunway Big Box设有Sanrio圣诞打卡屋、小市集和亮灯仪式，消费满RM350（约S$109）可换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，成员包括Pochacco、Tuxedosam、Kerokerokeroppi、Bad Badtz-Maru、Hangyodon和Ahiru no Pekkle。
-
-Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3个印章可免费兑换Gelato冰淇淋；这里也是今年8月开放的新山休闲新地标。
-
-12月31日5pm至12am，Sunway Puteri Hills将办跨年活动，包含Live Band、市集、拍照赠礼、10家餐厅深夜营业，以及Circuit Dynamic Area烟花秀。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=65"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
-
-这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
-
-这里有个特别打造的Sanrio圣诞打卡屋，全部设计到很精致，还有小小圣诞市集，圣诞亮灯仪式还邀请了网络人气歌手Bell玲惠来演唱。在这里消费满RM350（约S$109）可兑换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气。成员包括：帕恰狗（Pochacco）、山姆企鹅（Tuxedosam）、大眼蛙（Kerokerokeroppi）、酷企鹅（Bad Badtz-Maru）、人鱼汉顿（Hangyodon）、贝克鸭（Ahiru no Pekkle）。
-
-来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=70"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=70"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
-
-今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
-
-12月31日，Sunway Puteri Hills 将举办跨年活动，从下午5pm一直持续至凌晨12am，让大家可以在比较轻松的环境中享受美食、音乐与烟花。
-
-在The Viewpoint（Reef Seafood后方），可以欣赏海边现场乐队、萨克斯风演奏，也能点歌+留下自己的故事。现场设有市集摊位，可以寻找饮料、特色小吃及本地特色商品，边逛边吃，为跨年增添热闹气氛。
-
-这里有不少值得拍照的角落，结合山坡建筑、海景、夕阳及赛车场景观，喜欢拍照的朋友可以慢慢探索。活动期间还准备了免费小礼物，包括即时照片及活动限定钥匙扣。
-
-Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Makan by Hock Kee、Reef Seafood、Khunya Thai Signature、Padi Malaya、Padi House 及 Classico Gelato。无论想吃海鲜、泰餐、日料还是甜品，都有不同选择。
-
-重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
-
-標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026

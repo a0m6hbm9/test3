@@ -2,7 +2,7 @@
 
 *2026-12-27 13:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882981_1_20261227130859.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882981_1_20261227130859.jpg&q=75"></div>
 
 David Hui says the current flu outbreak is lasting longer than usual. Photo: RTHK
 
@@ -14,7 +14,7 @@ Respiratory health expert David Hui on Sunday said the flu outbreak in the city 
 
 *2026-12-27 12:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882976_1_20261227113946.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882976_1_20261227113946.jpg&q=75"></div>
 
 The Observatory called on the public to stay warm. File photo: RTHK
 
@@ -26,7 +26,7 @@ The Observatory said it recorded a minimum temperature of 8.8 degrees on Sunday 
 
 *2026-12-27 12:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882975_1_20261227113520.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882975_1_20261227113520.jpg&q=75"></div>
 
 Paul Chan says the city's achievements this year were hard-won. File photo: RTHK
 
@@ -40,7 +40,7 @@ The government will adopt a bottom-line mindset in the coming year to manage ris
 
 Profits of China's major industrial firms increased 14.8 percent year on year during the first 11 months of 2026, d...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882974_1_20261227113202.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882974_1_20261227113202.jpg&q=75"></div>
 
 The high-tech sector has helped the country keep on track to meet its growth targets for 2026. File photo: Reuters
 
@@ -52,7 +52,7 @@ Profits of China's major industrial firms increased 14.8 percent year on year du
 
 *2026-12-27 10:56*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882972_1_20261227105630.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882972_1_20261227105630.jpg&q=75"></div>
 
 The USS Hershel "Woody" Williams at sea, reportedly near the coast of Cuba. Photo: Reuters
 
@@ -64,7 +64,7 @@ Cuban President Miguel Diaz-Canel declared on Saturday that his country would no
 
 *2026-12-27 10:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882969_1_20261227103108.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882969_1_20261227103108.jpg&q=75"></div>
 
 Tyres burn on Beirut's airport road during a protest organized by Hezbollah supporters. Photo: Reuters
 
@@ -72,13 +72,13 @@ Hezbollah supporters on Saturday blocked roads leading to Beirut's airport after
 
 
 ---
-### Congo ebola death toll tops 7,000
+### DRC Ebola death toll tops 7,000
 
 *2026-12-27 07:58*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882964_1_20261227075837.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882964_1_20261227075837.jpg&q=75"></div>
 
-Red Cross workers disinfect a hospital, as aid agencies battle an Ebola outbreak involving the Bundibugyo strain in Democratic Republic of Congo. File photo: Reuters
+Red Cross workers disinfect a hospital as aid agencies battle an Ebola outbreak involving the Bundibugyo strain in Democratic Republic of the Congo. File photo: Reuters
 
 The Ebola epidemic striking the Democratic Republic of the Congo has killed more than 7,000 people out of nearly 14,000 confirmed cases, according to the latest data from local health authorities, reviewed by AFP on Saturday. The current outbreak, which was officially declared in mid-May, is already the deadliest in the DRC's history, with 7,021 recorded deaths out of 13,946 confirmed cases, according to the figures. The worst of the outbreak is in Ituri in the northeast and North Kivu in the east, two provinces rocked by fighting between the military and armed groups. The World Health Organisation said on Friday that four of the eight provinces where the disease has been present have gone 42 days without any new cases — the threshold to be considered free of the virus. WHO chief Tedros Adhanom Ghebreyesus said they were "positive signs", but emphasised that "vigilance remains crucial to prevent a resurgence of the virus". There is no approved vaccine for the Bundibugyo strain hitting the country, which explains the high fatality rates, though trials have begun. (AFP)
 
@@ -88,11 +88,11 @@ The Ebola epidemic striking the Democratic Republic of the Congo has killed more
 
 *2026-12-27 07:48*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882962_1_20261227074845.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882962_1_20261227074845.jpg&q=75"></div>
 
 Israeli right-wing supporters protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv
 
-Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli premier Benjamin Netanyahu, a week after another rally against his successor Gadi Eisenkot's new government turned violent. Shortly after the protest began, crowds stormed past security barriers and blocked one of the city's main roads. Police, who deployed more than 2,000 personnel, said 31 officers were injured in clashes with protesters, adding 29 "rioters" had been arrested. AFP journalists saw demonstrators setting debris alight on a major road and throwing firecrackers. Netanyahu, turfed out of office this month following elections late October, has spent the weeks since denouncing his rival's governing coalition as illegitimate because of its reliance on parties from Israel's Arab minority. He has painted those parties as supporters of terrorism, and at the protest he instigated last week, which also drew thousands of people, demonstrators chanted "death to Arabs" and attacked Arab Israelis and journalists. The rally began around 8.30pm, with thousands waving Israeli flags and holding signs reading: "Shame on you, Gadi Eisenkot. Liar, crook, fraud." Netanyahu, who had urged supporters to turn out "en masse", addressed the crowd in a live video speech. "We will not let you destroy our one and only country. We will keep fighting," he declared. On Friday, Eisenkot took aim at his predecessor, saying "hollow calls to end the violence have no value if they are immediately followed by the spreading of hateful, false and vile statements". More than 8,000 people attended last Saturday's rally, according to AFP journalists' estimates. That protest descended into riots, leaving 43 people injured and 45 arrested, police said. The crowd also blocked a major thoroughfare in Tel Aviv, Israel's commercial hub. Demonstrators threw rocks and metal barriers at security forces, torched police vehicles and lobbed pyrotechnics, while police responded with water cannons and tear gas. Protesters also made it onto nearby railway tracks, blocking services for several hours. Netanyahu has condemned violence at previous anti-government protests, while continuing to allege that the new government is "controlled by supporters of terrorism who want to bring an end to the Jewish state". In his speech Saturday, he called for peaceful protests, saying: "Do not raise a hand against a police officer. Do not raise a hand against anyone. Do not chant 'Death to Arabs' or call for anyone's death." Eisenkot said Saturday that political leaders had a duty to distinguish between real protest and dangerous incitement. "It is the duty of leaders to draw a clear line between legitimate and appropriate protest and dangerous, false incitement intended to inflame the streets and fuel strife and discord," he wrote on X. Among the Arab politicians that Netanyahu and his Likud Party have accused of supporting Palestinian militant group Hamas is Mansour Abbas, head of Raam, who has condemned the October 7, 2023 attack against Israel and indirectly labelled the group terrorists. The other major Arab party, the Joint List, has not labelled Hamas a terror group. It abstained in the vote that installed Eisenkot as premier, and he has enough votes for his government to survive without its support. Eisenkot has announced a special meeting on Sunday of the National Security Council on "violence and the incitement of hatred in Israeli society". (AFP)
+Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli premier Benjamin Netanyahu, a week after another rally against his successor Gadi Eisenkot's new government turned violent. Shortly after the protest began, crowds stormed past security barriers and blocked one of the city's main roads. Police, who deployed more than 2,000 personnel, said 31 officers were injured in clashes with protesters, adding 29 "rioters" had been arrested. AFP journalists saw demonstrators setting debris alight on a major road and throwing firecrackers. Netanyahu, turfed out of office this month following elections late October, has spent the weeks since denouncing his rival's governing coalition as illegitimate because of its reliance on parties from Israel's Arab minority. He has painted those parties as supporters of terrorism, and at the protest he instigated last week, which also drew thousands of people, demonstrators chanted "death to Arabs" and attacked Arab Israelis and journalists. The rally began around 8.30pm, with thousands waving Israeli flags and holding signs reading: "Shame on you, Gadi Eisenkot. Liar, crook, fraud." Netanyahu, who had urged supporters to turn out "en masse", addressed the crowd in a live video speech. "We will not let you destroy our one and only country. We will keep fighting," he declared. On Friday, Eisenkot took aim at his predecessor, saying "hollow calls to end the violence have no value if they are immediately followed by the spreading of hateful, false and vile statements". More than 8,000 people attended last Saturday's rally, according to AFP journalists' estimates. That protest descended into riots, leaving 43 people injured and 45 arrested, police said. The crowd also blocked a major thoroughfare in Tel Aviv, Israel's commercial hub. Demonstrators threw rocks and metal barriers at security forces, torched police vehicles and lobbed pyrotechnics, while police responded with water cannons and tear gas. Protesters also made it onto nearby railway tracks, blocking services for several hours. Netanyahu has condemned violence at previous anti-government protests, while continuing to allege that the new government is "controlled by supporters of terrorism who want to bring an end to the Jewish state". In his speech on Saturday, he called for peaceful protests, saying: "Do not raise a hand against a police officer. Do not raise a hand against anyone. Do not chant 'Death to Arabs' or call for anyone's death." Eisenkot said on Saturday that political leaders had a duty to distinguish between real protest and dangerous incitement. "It is the duty of leaders to draw a clear line between legitimate and appropriate protest and dangerous, false incitement intended to inflame the streets and fuel strife and discord," he wrote on X. Among the Arab politicians that Netanyahu and his Likud Party have accused of supporting Palestinian militant group Hamas is Mansour Abbas, head of Raam, who has condemned the October 7, 2023 attack against Israel and indirectly labelled the group terrorists. The other major Arab party, the Joint List, has not labelled Hamas a terror group. It abstained in the vote that installed Eisenkot as premier, and he has enough votes for his government to survive without its support. Eisenkot has announced a special meeting on Sunday of the National Security Council on "violence and the incitement of hatred in Israeli society". (AFP)
 
 
 ---
@@ -100,7 +100,7 @@ Thousands gathered in Tel Aviv on Saturday evening at the call of former Israeli
 
 *2026-12-27 07:32*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882961_1_20261227073232.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882961_1_20261227073232.jpg&q=75"></div>
 
 Manchester City's Erling Haaland celebrates scoring their first goal. Photo: Reuters
 
@@ -112,7 +112,7 @@ Manchester City beat Newcastle 2-1 to cut Arsenal's Premier League lead to three
 
 *2026-12-26 22:27*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882943_1_20261226222716.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882943_1_20261226222716.jpg&q=75"></div>
 
 Mahamat Idriss Deby says operations to find the militants were ongoing. File photo: Reuters
 
@@ -124,7 +124,7 @@ The president of Chad, Mahamat Idriss Deby, said on Saturday that Boko Haram mil
 
 *2026-12-26 22:19*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882942_1_20261226221945.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882942_1_20261226221945.jpg&q=75"></div>
 
 Authorities say the crowd surged and broke through the main gate, triggering the crush. Photo: Reuters
 
@@ -148,7 +148,7 @@ Evening News on TV32 - Dec 26
 
 Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took to the streets on Saturday and som...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882934_1_20261226194327.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882934_1_20261226194327.jpg&q=75"></div>
 
 Security forces guard the Benapole crossing where Sheikh Hasina plans to return on Monday. Photo: Reuters
 
@@ -162,7 +162,7 @@ Thousands of supporters of Bangladesh's ousted prime minister Sheikh Hasina took
 
 Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Christmas ceasefire ended, killing one...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882922_1_20261226172124.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882922_1_20261226172124.jpg&q=75"></div>
 
 A resident walks on a dark street near a cafe powered by a generator during a power blackout in Kyiv after critical civil infrastructure was hit by Russian missile and drone strikes earlier. Photo: Reuters
 
@@ -174,7 +174,7 @@ Ukraine's capital, Kyiv, was attacked by missiles and drones after a 48-hour Chr
 
 *2026-12-26 17:10*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882915_1_20261226163852.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882915_1_20261226163852.jpg&q=75"></div>
 
 New Chitose on Hokkaido is one of the airports inundated with snow. Photo: AFP
 
@@ -186,7 +186,7 @@ Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday,
 
 *2026-12-26 17:01*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882909_1_20261226170137.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882909_1_20261226170137.jpg&q=75"></div>
 
 The observatory has warned that it will be very cold in the New Territories on Saturday night and Sunday morning. Photo: RTHK
 

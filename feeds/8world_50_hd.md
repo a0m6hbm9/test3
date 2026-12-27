@@ -1,3 +1,71 @@
+### 以新政府上台后首大规模空袭黎巴嫩 真主党参谋长身亡
+
+*2026-12-27 15:28｜8world*
+
+摘要：以军空袭贝鲁特以南地区，目标是真主党参谋长阿布·伊萨；真主党证实他身亡。
+
+这是以色列新政府上台后首次在黎巴嫩发动大规模袭击，也是6月停火以来最接近贝鲁特的空袭。
+
+以军称行动为消除迫在眉睫的威胁；以色列官员说，空袭前已知会美国并同美军协调。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--ytEPUX6s--%2Fc_fill%2Cg_auto%2Ch_780%2Cw_1390%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F27%2Fw_0.jpg%3Fitok%3Dsdzp8C9E&q=75"></div>
+
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
+
+以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭，目标是真主党参谋长阿布·伊萨（Bilal Abu Issa）。真主党其后证实，阿布·伊萨在以色列袭击中身亡。
+
+这是以色列总理艾森科特领导的新政府宣誓就职以来，以军首次在黎巴嫩发动大规模袭击，也是今年6月在美国斡旋下达成的停火协议生效以来，以军最接近贝鲁特的一次空袭。
+
+一名以军官员告诉《美国有线电视新闻网》，这次空袭是为了消除迫在眉睫的威胁。
+
+这名官员说，以色列发现真主党多次试图重建军事力量，而阿布·伊萨是其中的核心人物之一。
+
+社交媒体上流传的视频似乎显示，贝鲁特以南多哈特霍斯地区一个住宅区内的公寓楼受损。
+
+真主党发表声明，谴责以色列发动袭击，并形容阿布·伊萨为“殉难者”。
+
+以军发动空袭之际，真主党支持者继续在贝鲁特举行示威，部分示威者封锁了所有通往机场的道路。
+
+以色列官员透露，以方在发动空袭前已知会美国，并同美军就这次行动进行了充分协调。
+
+標籤：空袭、贝鲁特、Hezbollah、真主党、以色列、Israel
+
+
+---
+### 孟加拉检方：前总理哈西娜一旦返国即被捕
+
+*2026-12-27 15:17｜8world*
+
+摘要：孟加拉首席检察官警告，前总理哈西娜若从印度返国，将立即被捕并押送达卡。
+
+哈西娜所属人民联盟称，她将于28日尝试经孟印边境贝纳波尔口岸回国。
+
+哈西娜2024年被推翻后流亡印度，因涉及反人类罪在缺席审讯中被判死刑。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_151717.png%3Fitok%3Dkn9tkWCL&q=75"></div>
+
+孟加拉首席检察官阿米努尔·伊斯兰在边境地区杰索尔接受媒体采访。（图：法新社/Salahuddin Ahmed）
+
+孟加拉首席检察官警告，流亡印度的前总理哈西娜（Sheikh Hasina）一旦返回孟加拉，将立即被捕，并被押送到首都达卡。
+
+哈西娜所属的人民联盟早前宣布，哈西娜将在明天（28日）尝试通过孟加拉与印度接壤的贝纳波尔（Benapole）边境口岸回国。
+
+《法新社》报道，孟加拉首席检察官阿米努尔·伊斯兰（Aminul Islam）在边境地区杰索尔（Jessore）向记者表示，无论有关人员采取什么方式入境，当局都必须依法将他们立即逮捕，并押送到达卡。
+
+现年79岁的哈西娜在2024年因血腥镇压学生领导的示威运动而被推翻，之后逃往印度。她因涉及反人类罪，在缺席审讯的情况下，被判处死刑。
+
+標籤：Sheikh Hasina、流亡海外、死刑、回国、孟加拉
+
+
+---
 ### 货车疑打滑翻覆在路旁草坪 所幸无人受伤
 
 *2026-12-27 14:17｜8world*
@@ -12,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/untitled_design_21.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Funtitled_design_21.png%3Fitok%3DUvW6gB11&q=75"></div>
 
 一辆印有送货平台Lalamove标志的货车在勿洛南1道疑似打滑翻覆。（图：Facebook/Singapura Channel）
 
@@ -44,7 +112,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/Screenshot%202026-12-27%20133450.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2FScreenshot%25202026-12-27%2520133450.png%3Fitok%3D7h0kEca4&q=75"></div>
 
 新山中央车站巴士。（图：CNA/Zamzahuri Abas）
 
@@ -74,11 +142,11 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/dsc_1472.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fdsc_1472.jpg%3Fitok%3DsVJAiL2O&q=75"></div>
 
 涉及在快速公路驾驶巴士撞多车事故的已故纳兰基利（Nalangilli Nagarajan）亲属拉着行李箱，随警员进入停尸间。（图：亚洲新闻台CNA/Syamil Sapari）
 
-涉及开巴士连撞多辆车的男司机亲属今天中午，到卫生科学局的停尸间认领遗体。之后，司机的遗体将运回印度南部家乡火化。
+涉及开巴士连撞多辆车的男司机遗体，今天中午被家属认领。之后，司机的遗体将运回印度南部家乡火化。
 
 《8视界新闻网》记者今早（27日）抵达卫生科学局位于中央医院的停尸间。上午10点多，一名男子拉着蓝色行李箱步入停尸间，身旁没有其他人陪伴。
 
@@ -86,7 +154,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 上午11点15分左右，男子在三名警员的陪同下进入停尸间办理手续。男亲属在中午12点多完成认领手续，然后随殡葬业者离开。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/img_7064.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fimg_7064.jpg%3Fitok%3D_kqOqwvv&q=75"></div>
 
 男司机的亲属到卫生科学局的停尸间认领遗体。亲属神情凝重，多次双手合十，谢绝进一步受访。记者之后尝试与他对话但都被婉拒。（图：梁居磊）
 
@@ -94,7 +162,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 殡葬业者Eternal Glory Bereavement Services的三名职员也在场，但他们不愿受访。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/c1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fc1c06369-cfd2-4d7a-b25b-01d3af7c48c9.jpg%3Fitok%3DM63x2Czc&q=75"></div>
 
 载着男司机遗体的灵车在中午12点40多分离开停尸间。（图：CNA/Syamil Sapari）
 
@@ -122,7 +190,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_131443.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_131443.png%3Fitok%3DpcJrEiq-&q=75"></div>
 
 阿末扎希在柔佛新山巴西柏兰宜王宫觐见国家元首。（图：Facebook / Zahid Hamidi﻿）
 
@@ -168,7 +236,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/12/12/istock-2191736230.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F12%2F12%2Fistock-2191736230.jpg%3Fitok%3DKyBgyiH_&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 公用事业局（PUB）今天（27日）下午发布预警指，受到大雨影响，部分路段可能出现突发性淹水。
 
@@ -194,7 +262,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/02/2026-01-02_17h23_13.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F02%2F2026-01-02_17h23_13.png%3Fitok%3DdfOUNZSc&q=75"></div>
 
 社区发展理事会邻里购物券。（图：CNA/Jeremy Long）
 
@@ -228,7 +296,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 *2026-12-27 11:12｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_111155.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本松江城被大雪覆盖。（图：共同网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_111155.png%3Fitok%3DJshsM-7C&q=75"></div><p align="center"><em>日本松江城被大雪覆盖。（图：共同网）</em></p>
 
 日本气象厅预计，日本东部和西部靠近日本海的沿岸地区将迎来大雪，并警告降雪和路面结冰可能导致交通受阻。
 
@@ -256,7 +324,7 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg%3Fitok%3DTeP7oFK-&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 本地近期接连发生网络攻击和数据外泄事件，我国警方已确认可能同部分网络攻击事件有关的人士身份，并寻求外国执法机构协助。当局相信，干案者身处海外。 新加坡警察部队和网络安全局今早（27日）发表联合文告说，当局展开调查后发现，干案者利用人工智能驱动的工具，包括代理式攻击框架（Agentic Offensive Frameworks，简称AOF），尤其是名为ARTEX的工具来发动网络攻击。 虽然这类工具主要为合法的网络安全测试而设计，但网络罪犯也可利用这些框架策划攻击、分析结果，并调整攻击手法，以更快的速度和更大的规模，同时向多个机构发动攻击。 当局的调查发现，干案者利用这类工具找出网络安全漏洞，包括公开披露的登陆凭证或机密信息、配置不当的系统、以及安全防护不足的应用程序和应用编程接口（API）。警方说，尽管侦破涉及海外干案者的网络犯罪案件具有挑战，但当局将同合作伙伴密切配合，追查在我国干案的网络罪犯，包括身处海外的涉案人士。 由于调查仍在进行，警方目前无法透露更多详情。
 
@@ -331,62 +399,6 @@ Facebook专页Singapore Stuff分享的视频显示，事故发生后，一群工
 美国长期对古巴实施经济、金融封锁和贸易禁运。继今年早些时候对委内瑞拉、伊朗相继发动军事行动后，美国又对古巴发出威胁，并进一步加大对古巴施压，实施石油封锁。
 
 標籤：军事行动、迪亚斯·卡内尔、Miguel Diaz-Canel、屈服
-
-
----
-### 狮城男童游哈尔滨走散 救援队半小时助一家团圆
-
-*2026-12-27 09:33｜8world*
-
-摘要：新加坡一家四口25日到哈尔滨冰雪大世界游玩，8岁男童在人潮中与家人走散。
-
-男童华语有限，但记得父母电话号码；救援人员加上新加坡区号后联系上其母亲。
-
-救援人员先带男童取暖并协助母亲找人，一家人在半小时内团聚。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
-
-男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
-
-新加坡一家四口到中国黑龙江哈尔滨旅游，八岁儿子在冰雪大世界的人潮中与家人走散。所幸男童记得父母的电话号码，当地救援人员成功联系上他的母亲，半小时内一家团聚。
-
-《哈尔滨日报》报道，事发于圣诞节（25日）傍晚，当时哈尔滨冰雪大世界游客众多。
-
-哈尔滨市红十字蓝天救援队队员在园区巡逻时，发现一名背着书包的小男孩独自站在人群中，东张西望，似乎在找人。
-
-队员上前询问后得知，男童来自新加坡，与父母和哥哥一同到当地游玩，却不慎与家人走散。
-
-男童只会说几句简单的华语，无法清楚说明家人的位置，只是指着前方说 “在前面、在前面”。
-
-救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
-
-救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
-
-救援人员随后将男童带到园区内的应急管理指挥车，让他取暖，并递上一杯热水。
-
-男童不会拼写父母的英文名字，好在记得他们的电话号码。
-
-救援人员查询新加坡的国际电话区号，在号码前加上“+65”，成功拨通男童母亲的电话，并告知孩子所在的位置。
-
-为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
-
-狮城母子俩与救援队合影。（图：《哈尔滨日报》）
-
-男童母亲见到儿子后，激动地一把抱住他，并连声感谢救援队员和当地应急管理局工作人员。
-
-她透露，由于当晚园区游客太多，一家人不慎与小儿子走散。当时，丈夫正带着大儿子在园区内。
-
-从救援人员发现男童到母子团聚，整个过程仅用了半小时。
-
-標籤：中国、旅游、儿童、走失、China、travel、tourist
 
 
 ---
@@ -1078,7 +1090,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_082201.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_082201.png%3Fitok%3D-T2EpDfn&q=75"></div>
 
 尼日利亚过去两天的圣诞节庆祝活动接连发生人踩人事故。（图：路透社）
 
@@ -1112,7 +1124,7 @@ Ahmad’s炸鸡创立于冠病疫情期间。创办品牌的一对巫裔夫妇�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_081209.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_081209.png%3Fitok%3DYuiU7930&q=75"></div>
 
 风暴期间，树木被连根拔起。（图：澳大利亚新闻网）
 
@@ -1144,7 +1156,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_074208.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_074208.png%3Fitok%3Dmxnp-CPC&q=75"></div>
 
 加密货币交易平台Coinbase。（图：路透社）
 
@@ -1176,7 +1188,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_072630.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_072630.png%3Fitok%3DfQCdMdjC&q=75"></div>
 
 警方驻守在无人机坠毁的地点。（图：路透社）
 
@@ -1200,7 +1212,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 
 ---
-### 以军空袭贝鲁特以南地区 目标锁定位真主党参谋长阿布·伊萨
+### 以军空袭贝鲁特以南地区 目标锁定真主党参谋长阿布·伊萨
 
 *2026-12-27 07:11｜8world*
 
@@ -1214,7 +1226,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_071059.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_071059.png%3Fitok%3DZy14bVm6&q=75"></div>
 
 以色列国防军在黎巴嫩首都贝鲁特以南地区发动空袭。（图：路透社）
 
@@ -1250,7 +1262,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_065326.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_065326.png%3Fitok%3DHiXOL0q-&q=75"></div>
 
 以色列前总理内坦亚胡的支持者再次在特拉维夫举行示威。（图：美联社）
 
@@ -1284,7 +1296,7 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/27/screenshot_2026-12-27_064952.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fscreenshot_2026-12-27_064952.png%3Fitok%3DniSdhy0g&q=75"></div>
 
 俄罗斯出动导弹和无人机袭击乌克兰首都基辅。（图：法新社）
 
@@ -1302,35 +1314,59 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 
 
 ---
-### 限制非伊斯兰节庆活动引美方批评 马尔代夫称度假村不受影响
+### 狮城男童游哈尔滨走散 救援队半小时助一家团圆
 
-*2026-12-26 23:27｜8world*
+*2026-12-27 09:33｜8world*
 
-摘要：马尔代夫政府26日澄清，度假村游客可照常庆祝圣诞和新年，无须更改节庆安排。
+摘要：新加坡一家四口25日到哈尔滨冰雪大世界游玩，8岁男童在人潮中与家人走散。
 
-伊斯兰事务与宗教基金部21日曾发通告，禁止公开展示非伊斯兰宗教符号和相关庆祝活动。
+男童华语有限，但记得父母电话号码；救援人员加上新加坡区号后联系上其母亲。
 
-通告引发美国关注；马尔代夫相关部门称通告未经必要批准，已展开内部审查。
+救援人员先带男童取暖并协助母亲找人，一家人在半小时内团聚。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/20200820_ls_maldives_img_20.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.05_am.jpeg%3Fitok%3DsMugMYCf&q=75"></div>
 
-马尔代夫度假村。（图：pbemedia）
+男童被带到应急管理指挥车，救援队为他提供热水。（图：《哈尔滨日报》）
 
-随着一则限制节庆活动的通告引起美国批评后，马尔代夫政府星期六表示，度假村内的游客仍可照常进行圣诞和新年的庆祝活动。
+新加坡一家四口到中国黑龙江哈尔滨旅游，八岁儿子在冰雪大世界的人潮中与家人走散。所幸男童记得父母的电话号码，当地救援人员成功联系上他的母亲，半小时内一家团聚。
 
-旅游业是马尔代夫重要收入来源，许多国际游客会在圣诞和新年期间前往当地度假。路透社报道，马尔代夫旅游与民航部今天（26日）澄清说，旅游度假村将如常举办圣诞和新年庆祝活动，无须更改现有的节庆计划或安排。
+《哈尔滨日报》报道，事发于圣诞节（25日）傍晚，当时哈尔滨冰雪大世界游客众多。
 
-本月21日，马尔代夫伊斯兰事务与宗教基金部发出通告，禁止公开展示非伊斯兰宗教符号和举行相关庆祝活动，包括圣诞树、圣诞老人服饰及特定集会。
+哈尔滨市红十字蓝天救援队队员在园区巡逻时，发现一名背着书包的小男孩独自站在人群中，东张西望，似乎在找人。
 
-这样的通告引起外界关注；美国主管公共外交的副国务卿罗杰斯（Sarah Rogers）在社交平台X发文称：“在海外旅行的美国人有权了解他们将会遇到的情况。我们的领事部门随时准备协助有需要的公民。”
+队员上前询问后得知，男童来自新加坡，与父母和哥哥一同到当地游玩，却不慎与家人走散。
 
-马尔代夫伊斯兰事务与宗教基金部表示，该通告是在未获得必要批准的情况下发出的，部门已展开内部审查。
+男童只会说几句简单的华语，无法清楚说明家人的位置，只是指着前方说 “在前面、在前面”。
 
-標籤：马尔代夫、度假村、外国游客、禁止令、圣诞、宗教、Maldives
+救援人员担心男童再次被人潮冲散，陪他在附近寻找家人，但始终未果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am_1.jpeg%3Fitok%3DJia9spIh&q=75"></div>
+
+救援队在冰雪大世界发现男童独自一人。（图：《哈尔滨日报》）
+
+救援人员随后将男童带到园区内的应急管理指挥车，让他取暖，并递上一杯热水。
+
+男童不会拼写父母的英文名字，好在记得他们的电话号码。
+
+救援人员查询新加坡的国际电话区号，在号码前加上“+65”，成功拨通男童母亲的电话，并告知孩子所在的位置。
+
+为了方便男童母亲寻找，救援人员还提前到附近等候，再带她前往指挥车。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fwhatsapp_image_2026-12-27_at_9.32.04_am.jpeg%3Fitok%3D9qk4W7fz&q=75"></div>
+
+狮城母子俩与救援队合影。（图：《哈尔滨日报》）
+
+男童母亲见到儿子后，激动地一把抱住他，并连声感谢救援队员和当地应急管理局工作人员。
+
+她透露，由于当晚园区游客太多，一家人不慎与小儿子走散。当时，丈夫正带着大儿子在园区内。
+
+从救援人员发现男童到母子团聚，整个过程仅用了半小时。
+
+標籤：中国、旅游、儿童、走失、China、travel、tourist
 
 
 ---
@@ -1753,27 +1789,3 @@ Coinbase称黑客利用系统漏洞，公司已修复并追查涉案人员、设
 美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
 
 標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
-
-
----
-### 晶片股走强带动 华尔街股市震荡回升
-
-*2026-12-24 09:18｜8world*
-
-股市动态：美国华尔街股市在反复震荡中回弹。道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
-
-摘要：美国华尔街股市震荡回弹，道指起325点，标普500和纳指也上扬。
-
-晶片类股走高带动大市，英伟达股价上扬4.4%。
-
-最新通胀数据强化市场对联储局明年进一步收紧货币政策的预期，令股市走势反复。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-道琼斯工商指数起325点，报5万零106点；标准与普尔500指数上扬60点，报7378点；反映科技股走势的纳斯达克指数也起283点，报2万5029点。
-
-交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
-
-標籤：全球股市、华尔街股市、stock market、America wall street stock

@@ -22,14 +22,6 @@ Riot police use stun grenades as hundreds of demonstrators break through barrica
 
 
 ---
-### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
-
-*2026-12-26 16:34*
-
-The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
-
-
----
 ### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
 
 *2026-12-27 02:07*
@@ -38,19 +30,27 @@ UN ambassador Mike Waltz's remarks come as speculation grows that the US is cons
 
 
 ---
-### Rare 'wave clouds' captured along Antrim coast on Christmas Day
+### Nine people killed in crush at Cameroon stadium before Tiakola concert
 
-*2026-12-26 13:18*
+*2026-12-27 07:26*
 
-The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+People started pushing at the entrance of the venue, resulting in some falling and being trampled on.
 
 
 ---
-### Police investigating double murderer Simon Levy over new sexual assault reports
+### Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
 
-*2026-12-26 13:35*
+*2026-12-26 16:34*
 
-Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
+
+
+---
+### Rare Hobbit book found in Oxfam sells for £5,200
+
+*2026-12-27 07:25*
+
+The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
 
 
 ---
@@ -94,6 +94,14 @@ His warning comes after one person was killed and 13 others injured in a strike 
 
 
 ---
+### Police investigating double murderer Simon Levy over new sexual assault reports
+
+*2026-12-26 13:35*
+
+Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+
+
+---
 ### Fire crews called after Royal Navy warship HMS Glasgow takes on water
 
 *2026-12-26 16:57*
@@ -112,17 +120,17 @@ The official claims Turkey told Khalil al-Hayya they had tracked secret messages
 ---
 ### The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'
 
-*2026-12-27 00:30*
+*2026-12-27 07:13*
 
 A first look at what is dominating Sunday's front page headlines.
 
 
 ---
-### Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds
+### Rare 'wave clouds' captured along Antrim coast on Christmas Day
 
-*2026-12-26 00:00*
+*2026-12-26 13:18*
 
-The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
+The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
 
 
 ---

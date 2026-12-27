@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T06:48:17+00:00</updated>
+  <updated>2026-12-27T07:26:19+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -41,16 +41,6 @@
     <published>2026-12-27T00:40:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
-    <title>Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels</title>
-    <updated>2026-12-26T16:34:51+00:00</updated>
-    <content type="html"><![CDATA[<p>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o"/>
-    <summary>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.</summary>
-    <published>2026-12-26T16:34:51+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
     <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention</title>
     <updated>2026-12-27T02:07:06+00:00</updated>
@@ -61,24 +51,34 @@
     <published>2026-12-27T02:07:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o</id>
-    <title>Rare 'wave clouds' captured along Antrim coast on Christmas Day</title>
-    <updated>2026-12-26T13:18:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
+    <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
+    <title>Nine people killed in crush at Cameroon stadium before Tiakola concert</title>
+    <updated>2026-12-27T07:26:19+00:00</updated>
+    <content type="html"><![CDATA[<p>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o"/>
-    <summary>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.</summary>
-    <published>2026-12-26T13:18:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cv5yye85lrrro"/>
+    <summary>People started pushing at the entrance of the venue, resulting in some falling and being trampled on.</summary>
+    <published>2026-12-27T07:26:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cj4ggx43ek5po</id>
-    <title>Police investigating double murderer Simon Levy over new sexual assault reports</title>
-    <updated>2026-12-26T13:35:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+    <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>
+    <title>Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels</title>
+    <updated>2026-12-26T16:34:51+00:00</updated>
+    <content type="html"><![CDATA[<p>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
-    <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
-    <published>2026-12-26T13:35:20+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o"/>
+    <summary>The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.</summary>
+    <published>2026-12-26T16:34:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>
+    <title>Rare Hobbit book found in Oxfam sells for £5,200</title>
+    <updated>2026-12-27T07:25:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5n44x07mrx8o"/>
+    <summary>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.</summary>
+    <published>2026-12-27T07:25:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
@@ -131,6 +131,16 @@
     <published>2026-12-26T13:05:14+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cj4ggx43ek5po</id>
+    <title>Police investigating double murderer Simon Levy over new sexual assault reports</title>
+    <updated>2026-12-26T13:35:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cj4ggx43ek5po"/>
+    <summary>Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.</summary>
+    <published>2026-12-26T13:35:20+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm79914yllelo</id>
     <title>Fire crews called after Royal Navy warship HMS Glasgow takes on water</title>
     <updated>2026-12-26T16:57:16+00:00</updated>
@@ -153,22 +163,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6x22ywwq58eo</id>
     <title>The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'</title>
-    <updated>2026-12-27T00:30:37+00:00</updated>
+    <updated>2026-12-27T07:13:09+00:00</updated>
     <content type="html"><![CDATA[<p>A first look at what is dominating Sunday's front page headlines.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6x22ywwq58eo"/>
     <summary>A first look at what is dominating Sunday's front page headlines.</summary>
-    <published>2026-12-27T00:30:37+00:00</published>
+    <published>2026-12-27T07:13:09+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o</id>
-    <title>Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds</title>
-    <updated>2026-12-26T00:00:17+00:00</updated>
-    <content type="html"><![CDATA[<p>The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?
+    <id>https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o</id>
+    <title>Rare 'wave clouds' captured along Antrim coast on Christmas Day</title>
+    <updated>2026-12-26T13:18:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o"/>
-    <summary>The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?</summary>
-    <published>2026-12-26T00:00:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o"/>
+    <summary>The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.</summary>
+    <published>2026-12-26T13:18:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkk011ggjno</id>
