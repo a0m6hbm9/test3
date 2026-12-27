@@ -90,63 +90,11 @@
 ---
 ### 圖輯｜約 500 尼泊爾林布族人　大棠賀豐收節
 
-*2026-12-26 13:01*
+*2026-12-26 13:01｜更新：2026-12-26 13:03｜集誌社記者*
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
+這邊廂港人慶祝聖誕節正日，那邊廂約 500 名在港尼泊爾林布族（Limbu）人昨晚（25日）聚首元朗大棠，慶祝豐收感恩節（Chasok Tangnam）。林布族屬喜馬拉雅山脈原住民族之一，主要世居尼泊爾東部山區，亦見於印度錫金、大吉嶺及海外社群，族人保有獨立語言、傳統文字 Kirat Sirijonga 與口傳自然信仰 Mundhum。「林布」一般意指為「弓箭手」，在尼泊爾外非正式語境，常直接以「Limbu」作名，標示族群背景。 祭典 Chasok Tangnam 寓意「獻上新穀」，藉此感謝自然與祖先庇佑豐收。昨晚族人盛裝敲擊母牛或山羊皮大鼓 Chyabrung 圍圈載歌載舞，老少同樂。尼泊爾指標性民謠歌手 Subba Bhagat 亦到場彈結他演出，他曾錄製史上首張林布語專輯，其音樂代表母語復興、原住民族權益及林布萬（Limbuwan）身份運動，現場歡呼拍照不斷。場內設燒烤及抽獎，眾人在貨櫃旁圍爐聚餐。20 多年前在港初辦活動的元老 Limbu Dirga Raj 表示，現已交棒年輕人接力，盼由他們繼續在他鄉將傳統代代傳承。
 
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-26 * 1:01 pm * 集誌社記者
-
-分享：
-
-這邊廂港人慶祝聖誕節正日，那邊廂約 500 名在港尼泊爾林布族（Limbu）人昨晚（25日）聚首元朗大棠，慶祝豐收感恩節（Chasok Tangnam）。林布族屬喜馬拉雅山脈原住民族之一，主要世居尼泊爾東部山區，亦見於印度錫金、大吉嶺及海外社群，族人保有獨立語言、傳統文字 Kirat Sirijonga 與口傳自然信仰 Mundhum。「林布」一般意指為「弓箭手」，在尼泊爾外非正式語境，常直接以「Limbu」作名，標示族群背景。
-
-祭典 Chasok Tangnam 寓意「獻上新穀」，藉此感謝自然與祖先庇佑豐收。昨晚族人盛裝敲擊母牛或山羊皮大鼓 Chyabrung 圍圈載歌載舞，老少同樂。尼泊爾指標性民謠歌手 Subba Bhagat 亦到場彈結他演出，他曾錄製史上首張林布語專輯，其音樂代表母語復興、原住民族權益及林布萬（Limbuwan）身份運動，現場歡呼拍照不斷。場內設燒烤及抽獎，眾人在貨櫃旁圍爐聚餐。20 多年前在港初辦活動的元老 Limbu Dirga Raj 表示，現已交棒年輕人接力，盼由他們繼續在他鄉將傳統代代傳承。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-1-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-2-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-3-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-4-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-5-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-6-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-7-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-8-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-9-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226_chasokTangnam-10-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/1226-DVS01775-1-e1798352876874-500x263.jpeg?v=1798352883"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02320-1-e1798351449855-500x263.jpeg?v=1798351455"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261225-YIK_1072-2-e1798300401240-500x263.jpeg?v=1798300411"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261226-YIK_2048-2-e1798280062300-500x263.jpeg"></div>
-
-* 圖輯
-
-Prev Previous 聚焦．Podcast｜35 分鐘回顧 47人案獲批終極上訴許可 周守仁評國安 ICU 被點名人員過檔新部門 李家超述職
-
-Next 西貢行山｜破邊洲預約「辣招」第二天 民安隊泊小巴守水馬防「翻牆」 市民：收費不來 Next
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+標籤：圖輯
 
 
 ---
@@ -204,9 +152,19 @@ Kevin 形容，攝影應有其社會影響力，「深水埗其實好多個面�
 
 
 ---
+### 圖輯｜聖誕平安
+
+*2026-12-25 01:59｜更新：2026-12-25 02:07｜集誌社記者*
+
+平安夜，大批市民到街上迎接聖誕，節日氣氛下，情侶也格外浪漫，在街頭擁吻。尖沙嘴的街頭，警方、食環等部門採取聯合行動，掃蕩小販。佳節當前，有團體不忘向弱勢社群送暖，到深水埗派飯。天主教香港教區，在平安夜至聖誕節，凌晨舉行耶穌聖誕節子夜彌撒，由周守仁樞機主禮。周守仁樞機在講道時提及，要節制、公平、公正，對主虔敬，需要以謙虛態度，祈求公平公正。
+
+標籤：圖輯、聖誕節
+
+
+---
 ### 聖誕節｜子夜彌撒　周守仁樞機主禮　「上主正義建基於慈悲，不是復仇」
 
-*2026-12-25 01:25*
+*2026-12-25 01:25｜更新：2026-12-25 01:42｜集誌社記者*
 
 天主教香港教區，在平安夜至聖誕節，凌晨舉行耶穌聖誕節子夜彌撒，由周守仁樞機主禮。周守仁樞機在講道時提及，要節制、公平、公正，對主虔敬，需要以謙虛態度，祈求公平公正。他又提到，如濫用人工智能，最後受害的會是人性的尊嚴。他又指，追求公正公義，包括關係上的修補，他指，上主的正義，是建基於慈悲之上，而不是復仇之上，「係共鳴之後一齊行會更好」，也要不時檢討。
 
@@ -214,37 +172,7 @@ Kevin 形容，攝影應有其社會影響力，「深水埗其實好多個面�
 
 周守仁樞機日前發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」政府發言人回應指，特區有維護國家安全憲制責任，《香港國安法》及《維護國家安全條例》只針對極少數危害國家安全犯罪分子，不影響市民依法享有的各項權利和自由。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09758-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09708-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00198-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00135-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09854-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09960-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09535-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09508-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09338-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09622-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00359-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08833-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09839-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09203-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09101-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09131-1024x683.jpeg"></div>
+標籤：周守仁、天主教香港教區、聖誕節
 
 
 ---

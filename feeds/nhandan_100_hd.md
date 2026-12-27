@@ -2,7 +2,7 @@
 
 *2026-12-27 16:12｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA/bithu.jpg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQCa_y-qg38TPPpWsFw9v3olHQm4Gj1Dm6RKVL1pfjtnA%2Fbithu.jpg.webp&q=75"></div>
 
 入选宁平省2026年全国优秀党支部书记受表彰名单的三名个人之一，嘉丰乡春权建设有限责任公司党支部书记、经理阮文权先生为公司党支部赢得了荣誉。更重要的是，这一成绩充分彰显了非国有企业党建工作的强大生命力，为推动该模式继续在当地得到推广注入了动力。
 
@@ -44,7 +44,7 @@
 
 苏林总书记、国家主席提出，侦查安全工作必须为营造和平与稳定、未雨绸缪地捍卫制度安全与执政安全作出重要贡献。新革命阶段的侦查安全工作不能仅停留在以往的传统思维下查处涉案人员；更为重要的是，通过办理危害国家安全案件，要主动发现并及时建议处置来自国境线之外及内部的国家安全风险与挑战，坚决防止陷入被动、突发、出乎意料的局面。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWv7jmX2riHUHZO7sZ9sgpM/cand2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWv7jmX2riHUHZO7sZ9sgpM%2Fcand2.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林向公安部安全调查局授予“人民武装力量英雄”称号。（图：阮登科 摄）
 
@@ -68,47 +68,47 @@
 
 12月27日上午，越南公安部在河内举行侦查安全力量传统日75周年纪念典礼（1951年12月31日—2026年12月31日），暨“人民武装力量英雄”称号颁授仪式（第二次）。越共中央总书记、国家主席苏林出席典礼并发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWiQjwTfDNvbjNLD4xw5-I2/cand1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWiQjwTfDNvbjNLD4xw5-I2%2Fcand1.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林出席侦查安全力量传统日75周年纪念典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVctdAKyPRtz7aoaWqLvrCC/cand3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVctdAKyPRtz7aoaWqLvrCC%2Fcand3.jpg.avif&q=75"></div>
 
 出席活动的各位领导、代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWqkdEPIlqo4-ErkFbNqCrd/cand6.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWqkdEPIlqo4-ErkFbNqCrd%2Fcand6.jpg.avif&q=75"></div>
 
 出席活动的代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXmjDjD5qxfToGUyLT0zzqn/cand8.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXmjDjD5qxfToGUyLT0zzqn%2Fcand8.jpg.avif&q=75"></div>
 
 出席活动的代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXv991n_M-VPUPaxRAA87Qh/cand4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXv991n_M-VPUPaxRAA87Qh%2Fcand4.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席在纪念典礼上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWdbWooby9JpHPALAzuSpp2/cand5.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWdbWooby9JpHPALAzuSpp2%2Fcand5.jpg.avif&q=75"></div>
 
 出席典礼的代表发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW3SpmbRsJRgzLWSEtiGO9j/cand7.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW3SpmbRsJRgzLWSEtiGO9j%2Fcand7.jpg.avif&q=75"></div>
 
 出席典礼的代表发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWvTcmmqamc1mQNx62okNeh/cand.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWvTcmmqamc1mQNx62okNeh%2Fcand.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席在侦查安全力量传统日75周年纪念典礼上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXd0hOPku2KV59rkDgzh8nv/cand0.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXd0hOPku2KV59rkDgzh8nv%2Fcand0.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席向公安部安全调查局授予“人民武装力量英雄”称号。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE%2Fcand9.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席同各位代表合影留念。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWZ5RsxGe9tV55B2es6CuMg/cand10.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWZ5RsxGe9tV55B2es6CuMg%2Fcand10.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席同各位代表合影留念。
 
@@ -124,7 +124,7 @@
 
 会见中，黎明兴总理对广西经济社会发展成就表示祝贺，相信广西落实好中国党和国家提出的战略定位，早日建成繁荣富裕、美丽和谐的社会主义现代化自治区。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN/quangtay1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXI-VhQMZ0zTC_9xk_zaxVN%2Fquangtay1.jpg.avif&q=75"></div>
 
 出席会见的黎明兴总理与越南高级代表团。（图：何清江 摄）
 
@@ -132,7 +132,7 @@
 
 双方共同回顾了近年来合作成果，同时强调广西与越南各地方的合作正处于极其有利的时期，黎明兴总理建议双方努力打造“五个典范”，即落实高层重要共识的典范；基础设施互联互通与跨境经济发展的典范；科技创新合作的典范；人文交流与友好纽带的典范；建设和平、友好、合作、发展边界线的典范。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVDe3qYVtQZ83CV7F_xYV6H/quangtay3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVDe3qYVtQZ83CV7F_xYV6H%2Fquangtay3.jpg.avif&q=75"></div>
 
 会议现场。（图：何清江 摄）
 
@@ -142,7 +142,7 @@
 
 广西壮族自治区党委书记陈刚重申，广西将继续同越南各部委及地方密切配合、发挥合作与交流机制效能，推动落实高层重要共识。陈刚同志希望推动双方经贸合作可持续发展，尤其是农产品贸易；重申广西愿为扩大进口越南优质农产品创造便利条件，并加强检验检疫合作。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXfIOaVbW7SyM4jKvT4ujr9/quangtay4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXfIOaVbW7SyM4jKvT4ujr9%2Fquangtay4.jpg.avif&q=75"></div>
 
 越南政府总理黎明兴与广西壮族自治区党委书记陈刚见证河内市与广西签署加强数字化转型合作谅解备忘录。（图：何清江 摄）
 
@@ -170,7 +170,7 @@
 
 通过此次考察，旅游企业有机会与昆岛当地有关单位就旅游线路、各景点停留时间及团队组织方式进行交流，从而根据不同游客群体的特点，制定结合生态体验的寻根之旅项目。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyURvH0e-GhCbQUGCCx8iHdJlHQm4Gj1Dm6RKVL1pfjtnA/vnanet-vung-tau.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyURvH0e-GhCbQUGCCx8iHdJlHQm4Gj1Dm6RKVL1pfjtnA%2Fvnanet-vung-tau.jpg.avif&q=75"></div><p align="center"><em>在胡志明市头顿坊三胜塔广场区域，水上体育活动精彩纷呈。（图片来源：越通社）</em></p>
 
 2026年12月，头顿坊举办了一系列活动，包括艺术表演、文化体验、传统手工艺村体验、地方美食展示和旅游产品推介。胡志明市旅游部门与当地政府组织这一系列活动，旨在为民众和游客提供丰富多样的休闲、娱乐和体验空间，同时宣传头顿坊乃至胡志明市的形象和旅游产品。
 
@@ -196,7 +196,7 @@
 
 湄澜合作第五次领导人会议于12月27日至29日在桂林市举行，由中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持。越南政府总理黎明兴、柬埔寨首相洪玛奈（Hun Manet）、老挝总理沙伦赛·贡玛西（Saleumxay Kommasith）以及缅甸总统敏昂莱（Min Aung Hlaing）应邀出席。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4/vnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif&q=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
 
 湄澜合作第五次领导人会议具有重要意义，标志着该合作机制走过十年形成与发展历程，也是各成员国回顾过去十年合作成果、评估《湄澜合作五年行动计划（2023—2027）》落实情况，并就下一阶段战略方向与合作重点达成共识的重要契机。
 
@@ -214,7 +214,7 @@
 
 *2026-12-27 10:22｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQFX2RDy2V3RZ3rXusQBnCGnISMkTVr9Du_pddyqdefhw/leminhhung.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQFX2RDy2V3RZ3rXusQBnCGnISMkTVr9Du_pddyqdefhw%2Fleminhhung.jpg.webp&q=75"></div>
 
 据越通社报道，12月27日上午，越南政府总理黎明兴率越南高级代表团离开河内，应中国国务院总理李强邀请启程赴中国出席于2026年12月27日至28日举行的湄澜合作第五次领导人会议。
 
@@ -266,7 +266,7 @@
 
 黎明兴总理坦率地指出了一些存在的问题和挑战，并强调，面对当前的要求和挑战，各级各部门特别是从事对外和国际融入工作的力量，需要定期审视和评估存在的不足、局限与挑战，从而主动提出具体、适当的解决方案；外交部门需要准确识别2027年国家及经济面临的突出问题，以制定具有针对性且行之有效的重点应对方案。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUEUb6dtQf3ATEwyTJSrFLS/ngoaigiao.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUEUb6dtQf3ATEwyTJSrFLS%2Fngoaigiao.jpg.avif&q=75"></div>
 
 出席会议的领导、代表。
 
@@ -490,7 +490,7 @@ Bluetour国际旅游股份公司总经理、河内青年企业家协会对外委
 
 新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP（谅山）项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUpctXZy7hvB3_8LTIkMfyWCYNib9mNW_p77PlVkhvBos_9SLsQ6YntT5TplH4ZEsRh5gjqQIoEgqc5Cnyg-qdf/vnanet-potal-lang-son-xay-dung-ha-tang-logistics-hien-dai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUpctXZy7hvB3_8LTIkMfyWCYNib9mNW_p77PlVkhvBos_9SLsQ6YntT5TplH4ZEsRh5gjqQIoEgqc5Cnyg-qdf%2Fvnanet-potal-lang-son-xay-dung-ha-tang-logistics-hien-dai.jpg.avif&q=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。（图片来源：越通社）</em></p>
 
 目前，谅山省有18个外商直接投资项目正在运营，注册资本总额超过4.1亿美元，投资者主要来自中国、韩国和新加坡。这为该省进一步扩大外资规模、提升外资质量奠定了基础。
 
@@ -514,7 +514,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-27 12:18｜更新：2026-12-27 13:38｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLssTuijT2B_S-QkoXLMM0J_qCQ0WvAxDacU64z4HPug/ca-mau.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLssTuijT2B_S-QkoXLMM0J_qCQ0WvAxDacU64z4HPug%2Fca-mau.jpg.webp&q=75"></div>
 
 2026年，金瓯省22项主要指标中有20项达到或超过计划目标，初步彰显了该省在攻坚克难过程中展现出的内生动力。这也为全省坚定信心、迈入2027年加速发展新阶段、奋力实现两位数增长目标奠定了基础。
 
@@ -560,7 +560,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 23:56｜更新：2026-12-27 03:56｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGCgTJ9KtDTsyn1fke8Oa5ifwx4Cje8Wr0ZJFZzxcvOLGBlWKL4wFc6DrGXTZv_RAJ9chqZL6QYoD-6npO7tMrHIidFeU1aiX8dTF5LU7IFjoeNtf1c_cBycafKXJ0F2WUn-oJDRa8DENpxTrjPgc-6/1798224905331-7804174344200615546-g3407721013316432509-572ad5005e14c9aa223aa13d34f38cdb.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGCgTJ9KtDTsyn1fke8Oa5ifwx4Cje8Wr0ZJFZzxcvOLGBlWKL4wFc6DrGXTZv_RAJ9chqZL6QYoD-6npO7tMrHIidFeU1aiX8dTF5LU7IFjoeNtf1c_cBycafKXJ0F2WUn-oJDRa8DENpxTrjPgc-6%2F1798224905331-7804174344200615546-g3407721013316432509-572ad5005e14c9aa223aa13d34f38cdb.jpg.webp&q=75"></div>
 
 成立10年来，湄公河—澜沧江合作机制（MLC，以下简称湄澜合作机制）稳步发展，逐步成为富有活力的次区域合作框架，在巩固睦邻友好关系、促进经济互联互通、增进民生福祉等方面发挥了积极作用。越南与其他成员国一道，积极参与机制建设，为推动实现区域共同发展愿景作出贡献。
 
@@ -794,35 +794,35 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越共中央总书记、国家主席苏林12月25日上午在党中央总部主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q/261225bct02.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct02.png.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q/261225bct03.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q%2F261225bct03.png.avif&q=75"></div>
 
 越共中央委员、中央民运、阵线及中央各团体党委常务副书记阮飞龙在会上作报告。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q/261225bct04.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q%2F261225bct04.png.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林在会上发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q/261225bct05.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct05.png.avif&q=75"></div>
 
 越共中央政治局委员、中央书记处书记、中央民运、阵线及中央各团体党委书记、越南祖国阵线中央委员会主席裴氏明怀在会上发言。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q/261225bct06.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct06.png.avif&q=75"></div>
 
 党、国家领导同志和各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q/261225bct07.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct07.png.avif&q=75"></div>
 
 中央民运、阵线及中央各团体党委常委会同志出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q/261225bct08.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q%2F261225bct08.png.avif&q=75"></div>
 
 各位代表出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q/261225bct09.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q%2F261225bct09.png.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林和党、国家领导人同与会代表合影。
 
@@ -834,7 +834,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-27 13:37｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII/vnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnSyORJfbItcEpQiA8hUZCxXZwtcDbgDM6afS3k53-MfukQ-j-wRlqd573r5qFX5VW-yPElpdwZoD6uCIbfgwyxKCrgU9dLxgJh0qFrXBKGN-2OTP22j-4qH31LxpaVipII%2Fvnanet-potal-khoi-cong-nha-may-dien-gio-dau-tien-cua-mien-bac-tai-quang-ninh.jpg.webp&q=75"></div>
 
 随着《电力法》（修正案）将于2027年6月1日起正式生效，越南海上风电发展的法律框架已逐步完善，有助于破解初期发展瓶颈。
 
@@ -874,7 +874,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 23:55｜更新：2026-12-27 03:56｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ/toan-canh-an-ninh-mang-tuong-lai.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ%2Ftoan-canh-an-ninh-mang-tuong-lai.png.webp&q=75"></div>
 
 网络攻击的严重性及其广泛影响正对许多国家的安全、经济稳定和社会生活构成直接威胁。网络空间正在形成复杂的对抗态势，国际社会亟须采取更加有力的行动。
 
@@ -922,7 +922,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越共中央政治局第57-NQ/TW号决议明确指出，人民和企业是国家科技创新和数字化转型发展的中心、主体、资源和主要动力。该决议专门提出一系列任务和解决方案，旨在大力推动企业开展科学技术、创新和数字化转型活动，其中强调要制定优惠和鼓励政策，支持企业，特别是中小企业，投入研究、应用科学技术、推进技术创新和数字化转型，以提高生产经营和企业管理效率。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpIqDcxOgW2l1CvL7bPr_oSEv3c62heywpiZD5r0y8nlarTX9XbkD7GHIjPbbOX_EXnVdlDrLIzOoMN02Clw7ewL4xR3irk9akrmexZmzNOxSinlMGtQiNiv2VY52MG5UwMSQB8rcvF_23vdpLsn4yb/1797894999762-8045670994625634192-g9076580649026870465-8a9074419d7e64a62f19dcb264071b8c.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpIqDcxOgW2l1CvL7bPr_oSEv3c62heywpiZD5r0y8nlarTX9XbkD7GHIjPbbOX_EXnVdlDrLIzOoMN02Clw7ewL4xR3irk9akrmexZmzNOxSinlMGtQiNiv2VY52MG5UwMSQB8rcvF_23vdpLsn4yb%2F1797894999762-8045670994625634192-g9076580649026870465-8a9074419d7e64a62f19dcb264071b8c.jpg.webp&q=75"></div>
 
 为落实这一主张，近期，越南科学技术部推出了一项面向企业的新扶持政策，即对企业购买用于技术应用和转让的机器设备及生产线所产生的贷款给予利息补贴。企业可获得国家技术创新基金（NATIF）按信贷合同约定贷款利率的50%给予的利息补贴，补贴利率最高不超过6%，最长补贴期限为5年。通过分担部分融资成本，国家能够进一步动员社会资源投入技术创新，同时发挥企业在投资决策中的主动性。
 
@@ -952,7 +952,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk/vnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlqesEc27nI7DN-fk7MBnMxgjqqwhd7LsZRDNqmNcoyNDbqFLztHyMxcOqJxQBPh0wT7CjLKdR7l1T6ee0g24acOErxqS47gV08fF9pivZmIk%2Fvnanet-potal-phat-huy-gia-tri-van-hoa-muong-tao-suc-hut-du-lich-o-ninh-binh.jpg.webp&q=75"></div>
 
 依托芒族文化价值优势，宁平省各地正逐步将文化转化为旅游发展资源。通过保护和传承民间艺术形式、传统习俗与特色饮食，并将其与体验活动有机结合，当地成功打造了独具魅力的旅游目的地，为民众开辟了可持续的生计发展新路径。
 
@@ -988,7 +988,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFf1EufqW3_J05X__nM-tVPico8TvfzZUE-Vh7go75uag/hoichosua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFf1EufqW3_J05X__nM-tVPico8TvfzZUE-Vh7go75uag%2Fhoichosua.jpg.webp&q=75"></div>
 
 据越通社报道，河内市人民委员会日前批准了在2027年节假日期间共23天为民众和游客免收公交车及城市铁路票价的建议。具体包括：元旦假期（1月1日至3日）、春节假期（2月4日至10日）、雄王祭祖日（4月16日至18日）、4·30南方解放日及5·1国际劳动节（4月30日至5月3日）、荣军烈士节（7月27日）、国庆节（9月2日至5日）以及越南文化日（11月24日）。免费政策覆盖河内市所有享受财政补贴的公交线路以及两条城市轨道交通线路——2A号线吉灵—河东段和3.1号线呠—河内火车站高架段，所有乘客均可免费乘坐。
 
@@ -1008,7 +1008,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 22:14｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlcHK6ut_J1wV4MTYBVyYquF485L1SHf4X1M-AJxcd7NZEra9MRCmyMqaLB2ySZD3OII6y464FXnf9YSbLt0rsAO1tNmvKesyM3854IZQEOZUCQg584deLF1_xoQz5kTaV/vnanet-potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAEWwDbVAyuDQwNQEByNSZqlcHK6ut_J1wV4MTYBVyYquF485L1SHf4X1M-AJxcd7NZEra9MRCmyMqaLB2ySZD3OII6y464FXnf9YSbLt0rsAO1tNmvKesyM3854IZQEOZUCQg584deLF1_xoQz5kTaV%2Fvnanet-potal-ky-niem-65-nam-ngay-dan-so-viet-nam-dan-so-khoe-dat-nuoc-phon-vinh-gia-dinh-hanh-phuc.jpg.webp&q=75"></div>
 
 越南人口老龄化速度居世界前列，但多数老年人养老储备不足，养老服务体系也不健全。面对这一局面，发展银发经济正成为越南开辟新增长空间的重要方向：既回应老年群体日益增长的需求，也让他们继续发挥经验和专长，为社会出力。
 
@@ -1050,7 +1050,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 15:08｜更新：2026-12-26 22:08｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD/a2.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD%2Fa2.jpg.webp&q=75"></div>
 
 12月26日上午，越南政府总理黎明兴在河内出席建设部2026年工作总结暨2027年工作任务部署会议，要求重点发展战略性交通基础设施和现代物流体系，加快推进重点项目建设，强化区域和国际互联互通，提升国家竞争力，为经济增长注入新动力。
 
@@ -1084,7 +1084,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-11-03 11:25｜更新：2026-11-04 04:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
@@ -1110,7 +1110,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-10-28 10:14｜更新：2026-10-28 11:34｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75"></div>
 
 10月27日上午，广义省人民委员会召开会议，听取关于打击非法、不报告和不受管制（IUU）捕捞行动计划实施情况的报告。广义省人民委员会副主席杜心显要求各厅局、部门和地方在11月10日前完成水产品来源追溯软件（eCDT）的安装工作，同时对存在较高违规风险的渔船实施全天候监管。
 
@@ -1134,7 +1134,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
 
 据越通社报道，实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
@@ -1166,7 +1166,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
 
 6月4日下午，越南外交部发言人范秋姮在外交部例行记者会上回答记者关于中国与荷兰近期就荷兰海军护卫舰德- 鲁伊特（De Ruyter）号在越南黄沙群岛附近海域活动发表的声明提出的提问时表示：
 
@@ -1222,7 +1222,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 越共中央对外与融入国际指导委员会12月25日下午在河内举行2026年工作总结暨2027年工作部署会议。越共中央总书记、国家主席、指导委员会主任苏林主持会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXnSj7_fVSLMMgknJ-Ws5M4eJ_qCQ0WvAxDacU64z4HPug/dsc-2446.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>与会代表合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXnSj7_fVSLMMgknJ-Ws5M4eJ_qCQ0WvAxDacU64z4HPug%2Fdsc-2446.jpg.avif&q=75"></div><p align="center"><em>与会代表合影。</em></p>
 
 標籤：越共中央对外与融入国际指导委员会、'越共中央对外与融入国际指导委员会'
 
@@ -1316,7 +1316,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-27 16:11｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQtCCtCVxq-HdBu5-NTNGVEj92UNTzLJQVAxJbJjnHuyg/phuquoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQtCCtCVxq-HdBu5-NTNGVEj92UNTzLJQVAxJbJjnHuyg%2Fphuquoc.jpg.webp&q=75"></div>
 
 创新正日益成为塑造各经济体竞争力与增长前景的重要动力之一。在此背景下，科学、技术与创新合作越来越受到亚太经合组织（APEC）各经济体的关注。这也是越南提出的2027 APEC年主题——“共建自立自强、创新创意与共同繁荣的新纪元”中的突出内容。 创新——区域发展的动力
 
@@ -1358,7 +1358,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-26 12:28｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFCX_N3S-NO2_rur0bLS0OzsNXwk0rqrrSiMpKMs_zgcfFxvHwkplSoISjD_SzM7s0/at9-1-ok20261207001136.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFCX_N3S-NO2_rur0bLS0OzsNXwk0rqrrSiMpKMs_zgcfFxvHwkplSoISjD_SzM7s0%2Fat9-1-ok20261207001136.jpg.webp&q=75"></div>
 
 从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。“活力胡志明市”（Vibrant Ho Chi Minh City）宣传活动旨在推广旅游，传播一座现代、富有特色且融入国际的大都市形象。
 
@@ -1386,7 +1386,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向和重点任务。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gG2CrAM8rg2mRfe8-MO32eL70nuW8k7DAuCQ0s4p1EjQ/vnanet-kieu-bao.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gG2CrAM8rg2mRfe8-MO32eL70nuW8k7DAuCQ0s4p1EjQ%2Fvnanet-kieu-bao.png.webp&q=75"></div>
 
 越南外交部副部长黎氏秋姮在会上高度评价新闻媒体机构的支持与配合，认为各媒体及时、全面地报道越南各项对外活动，为2026年国家外交工作取得成功作出了贡献。
 
@@ -1428,7 +1428,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 在纪念活动上，与会代表共同回顾了65年前胡志明主席视察中央体育中专（即北宁体育大学前身）这一历史性时刻。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh/261227a02.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn7LDhH7VjMHGlJPLQvAXBOh%2F261227a02.png.avif&q=75"></div>
 
 与会代表在北宁体育大学校史馆合影。（图片来源：NH）
 
@@ -1440,7 +1440,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 近年来，学校不断提高体育人才培养质量，注重人才培养，加大科学研究力度，推动科技成果应用与转让。学校干部、教师、学生和运动员积极参与各项政治任务和社会活动，服务国家举办的多项重大活动，留下了美好的印记。凭借优异成绩，学校以及众多集体和个人荣获党和国家授予的多项崇高奖励和荣誉称号。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I/261227a03.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zHAjFolDkHzXXFxMZAkaOn73wpv7zgbrd6tu1GZkC80I%2F261227a03.png.avif&q=75"></div>
 
 文化体育与旅游部领导向2025年竞赛运动先进单位——北宁体育大学赠送竞赛锦旗。（图片来源：NH）
 
@@ -1460,7 +1460,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1478,7 +1478,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 *2026-12-21 21:06｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag/dua-xe-dap.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag%2Fdua-xe-dap.jpg.webp&q=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
@@ -1500,7 +1500,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 2026年外交成就表明，越南在主动参与、积极贡献和塑造地区及国际议程方面发挥着日益重要的作用。在此基础上，担任2027年亚太经济合作组织（APEC）东道主是越南推动地区共识、加强多边合作和提高国际地位的机会。这是澳大利亚国立大学（ANU）科拉尔·贝尔亚太事务学院国际关系专业研究生潘春勇在接受越通社驻澳大利亚记者采访时的评价。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ/2512apec.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ%2F2512apec.jpg.webp&q=75"></div>
 
 评价越南2026年对外活动时，潘春勇先生强调了三大印记。第一，与大国关系继续朝着平衡方向巩固，取得许多务实成果。第二，伙伴网络不断扩展，伙伴关系不断深化。第三，越南在多边事务中的声音和作用日益受到重视，体现在对地区和国际问题的积极贡献上。
 
@@ -1528,7 +1528,7 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 
 美国国土安全部（DHS）部长马克韦恩·马林明确表示，尽管民主党在11月3日举行的中期选举后掌控了国会，但唐纳德·特朗普总统领导的政府仍将继续严格执行联邦移民法律，不会放松对非法移民的遣返力度。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpQQli-2g7A33ptD7J1C03pCk1RNfCdzf9gd5gFU7d6Q/2612mi.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpQQli-2g7A33ptD7J1C03pCk1RNfCdzf9gd5gFU7d6Q%2F2612mi.jpg.webp&q=75"></div>
 
 在回答媒体有关减少移民执法行动呼声的提问时，马林部长强调，特朗普政府不会改变现行政策。他表示，防止发生危害美国民众生命安全的事件，是有关部门继续履行职责的重要动力。
 
@@ -2254,7 +2254,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月26日上午，嘉莱省绥福乡人民委员会在广云村举行“家乡渔船之路”落成仪式，并正式推出“江村－绥福”社区生态旅游线路。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrEbGEPA_Lc-Zs0WhQ1RBqySSUYgpXZqIshoUm09kjQsg/tp-c-b7.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrEbGEPA_Lc-Zs0WhQ1RBqySSUYgpXZqIshoUm09kjQsg%2Ftp-c-b7.jpg.webp&q=75"></div>
 
 据越通社报道，绥福乡文化社会处处长阮氏清竹介绍，“家乡渔船之路”的创意源于当地落实支持渔民转产、拆解不再使用或不符合捕捞条件的渔船政策。当地将这些曾经陪伴渔民出海的旧渔船重新利用，改造成文化展示载体，并邀请艺术家在船体上进行艺术创作，让退役渔船焕发新的生机。
 
@@ -2278,7 +2278,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月25日，永隆省文化、体育和旅游厅举行2026年全省旅游活动总结会议，并公布“越南自然洲渚体系最多地方”纪录。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhKLnsGJgNZ07uRBZW8JPA-w/2026-12-25a12.png.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw5vQQjTpX5JDxFziKO1EfAhKLnsGJgNZ07uRBZW8JPA-w%2F2026-12-25a12.png.webp&q=75"></div>
 
 永隆省人民委员会副主席阮黄善在会议上表示，旅游促进、宣传、对接、合作活动日益扩大，有助于提高永隆在越南旅游版图上的地位。2027年，该省力争接待游客近700万人次，逐步使旅游成为经济增长动力之一。
 
@@ -2296,7 +2296,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-10 22:08｜更新：2026-12-25 19:03｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfARqNKHmxSLMtuv4j2kpJ-YY0ypop-M5_VhaW8Rqc739/1080.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfARqNKHmxSLMtuv4j2kpJ-YY0ypop-M5_VhaW8Rqc739%2F1080.jpg.avif&q=75"></div>
 
 位于越南东北部、山海交汇之地的翁门祠，是广宁省最具代表性的国家级特别历史遗迹之一。这里不仅承载着一段辉煌的历史印记，也保存着当地社区生活中源远流长的文化与信仰价值。
 
@@ -2386,7 +2386,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 国会主席陈青敏建议，对外工作要紧密服务国家经济增长目标，继续完善体制机制，推动各项承诺落地见效；同时，加强面向海外越南人的宣传工作，帮助侨胞深入了解党和国家的路线、方针和政策，并制定具体计划，保护、传承越南语和民族文化。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PWmtExZRQ7AvgMi4NDe6W9jNGvLHoTm4iqV0DQ2f6sHA/2026-12-25tbt6.png.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PWmtExZRQ7AvgMi4NDe6W9jNGvLHoTm4iqV0DQ2f6sHA%2F2026-12-25tbt6.png.avif&q=75"></div>
 
 2026年工作总结暨2027年工作部署会议现场。（登科 摄）
 
@@ -2470,7 +2470,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越南政府总理近日颁布第2459/QĐ-TTg号决定，发布落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。
 
-<div align="center"><img src="https://i0.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
 该计划旨在具体化并同步、全面、有效落实战略各项任务和措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。
 
@@ -2500,7 +2500,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 巴西—越南友好协会（ABRAVIET）秘书长佩德罗·德奥利维拉（Pedro de Oliveira）评价称，2026年越南外交活动亮点纷呈，进一步巩固了其作为地区和国际舞台上具有战略意义、积极且负责任的伙伴的地位。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ipb3RjrXJt76I7wVDbVQQjJ_qCQ0WvAxDacU64z4HPug/2512trump.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ipb3RjrXJt76I7wVDbVQQjJ_qCQ0WvAxDacU64z4HPug%2F2512trump.jpg.webp&q=75"></div>
 
 德奥利维拉秘书长在接受越通社驻南美记者采访时强调，越南的外交成就体现在日益主动地参与多边论坛并发挥突出作用，同时推动和深化重要的双边伙伴关系。这些成果表明越南的国际作用和影响力持续提升，契合越南独立、自主、国际关系多样化、多边化的对外路线。
 
@@ -2522,7 +2522,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 岁序更替，2026年即将落下帷幕，2027年的新篇章即将开启。值此辞旧迎新之际，越通社盘点并推出2026年国内十大新闻。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i-Cu9cEETPjNRt_AZlG6tgHkO3i02eaoDnB-9VyY4dbg/2512daihoi.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i-Cu9cEETPjNRt_AZlG6tgHkO3i02eaoDnB-9VyY4dbg%2F2512daihoi.jpg.webp&q=75"></div>
 
 越共十四大于1月19日至23日在首都河内举行，1586名代表出席。大会选举产生了由200名同志组成的第十四届中央委员会，苏林同志当选总书记。大会确立了新的增长模式以及制度、人力资源、基础设施三大战略突破口；强调行动精神，决心实现到2030年越南成为具有现代工业、中高收入的发展中国家，以及到2045年成为高收入发达国家的愿景目标。
 
@@ -2570,7 +2570,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 国会主席陈青敏强调，2027年是实施2026—2030年五年经济社会发展规划、实现两位数增长目标的第二年，也是越南承办亚太经合组织（APEC）领导人会议之年。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dDTX2pxrRZ_svOhQdwlaoI9vQUbWCpn7QAXWBr7xjJSLZ1pEuO60T6NOEO3xRZJk1Bv-VR95j_7WoyOFTeWvuxVieyRAnkQd1XHTGYNmgNxXQmtEUKD4xKFWdleH_uyF4QA0ry5nwhY2SLnrctpVNHHkO3i02eaoDnB-9VyY4dbg/vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dDTX2pxrRZ_svOhQdwlaoI9vQUbWCpn7QAXWBr7xjJSLZ1pEuO60T6NOEO3xRZJk1Bv-VR95j_7WoyOFTeWvuxVieyRAnkQd1XHTGYNmgNxXQmtEUKD4xKFWdleH_uyF4QA0ry5nwhY2SLnrctpVNHHkO3i02eaoDnB-9VyY4dbg%2Fvnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai.jpg.avif&q=75"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。（图片来源： 越通社）</em></p>
 
 国会主席陈青敏希望越南驻外大使和各代表机构负责人在今后一段时间重点落实好以下四项任务：
 
@@ -2600,7 +2600,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 他要求继续完善货币和银行领域的体制机制及法律法规，疏通发展堵点，特别是加大不良贷款处置力度；全面推进信贷机构体系重组，稳妥处置薄弱金融机构；改革检查监督工作，严明纪律规矩，维护金融体系安全稳定。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e4pMVAF-gwft7SLwghXogRBwoL_TDgSVK-a9hS8M5gPrI0J7R-UN9LXhWzekjf4NFrXD3bxCxwgtuohbvuxpYDmxdB8lKhMee6KHNuiO2aeHYP9KdbhQjOnIjXTY5BIEs/vnanet-potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴出席银行业2026年工作总结暨2027年任务部署会议。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e4pMVAF-gwft7SLwghXogRBwoL_TDgSVK-a9hS8M5gPrI0J7R-UN9LXhWzekjf4NFrXD3bxCxwgtuohbvuxpYDmxdB8lKhMee6KHNuiO2aeHYP9KdbhQjOnIjXTY5BIEs%2Fvnanet-potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴出席银行业2026年工作总结暨2027年任务部署会议。（图片来源：越通社）</em></p>
 
 银行业还要在科技、创新和数字化转型方面发挥引领作用，将其与普惠金融、政策性信贷和社会保障相结合；切实保障支付系统安全，维护客户和存款人的合法权益，严厉打击网络犯罪和网络诈骗。银行业数字化转型应让民众尤其是偏远地区群众以更低成本、更便捷地享受金融服务。
 
@@ -2628,7 +2628,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越共中央总书记、国家主席苏林强调，初步取得的这些成果值得肯定，但绝不能因此产生麻痹思想或满足情绪；必须继续采取更加坚决有力的措施，因为腐败、浪费和消极现象仍然发生在多个领域，特别是在土地管理、建设投资、银行、能源等资源高度集中的领域以及国家重点工程项目中。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLT_d9VsJBX305oE2M386N2CiBlgtBE3e-aBnJ-ho5nT_tzNsBlpe1o8PRjge07WGdbhj-7uMX3jkt4pTQTNmfYv_WIvh0bCfx9ut6ZluO5OUoel7maA9jYkYtgtQaJDSbkn-oJDRa8DENpxTrjPgc-6/vnanet-potal-hoi-nghi-toan-quoc-tong-ket-cong-tac-phong-chong-tham-nhung-lang-phi-tieu-cuc-nam.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>会议现场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLT_d9VsJBX305oE2M386N2CiBlgtBE3e-aBnJ-ho5nT_tzNsBlpe1o8PRjge07WGdbhj-7uMX3jkt4pTQTNmfYv_WIvh0bCfx9ut6ZluO5OUoel7maA9jYkYtgtQaJDSbkn-oJDRa8DENpxTrjPgc-6%2Fvnanet-potal-hoi-nghi-toan-quoc-tong-ket-cong-tac-phong-chong-tham-nhung-lang-phi-tieu-cuc-nam.jpg.avif&q=75"></div><p align="center"><em>会议现场。</em></p>
 
 关于2027年的方向和任务，越共中央总书记、国家主席要求建设廉洁、坚强的党组织，打造廉洁奉公、有担当、有能力、敢于为共同利益承担责任的干部队伍。党支部必须成为党员畅所欲言、相互提醒、帮助彼此改正缺点的地方。评价一个党组织，不能只看发现了多少案件和问题，还要看是谁发现的，党委和主要负责人如何处理；鼓励和保护主动发现问题、如实报告的人员，同时严肃处理隐瞒、包庇违规行为的人员。
 
@@ -2650,7 +2650,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 扎根海岛三十余载，庆和燕窝国有独资有限责任公司A1-A2岛党支部书记、安保管理处处长阮士宁不仅是一位潜心投入燕窝岛管理保护工作的奉献者，更是创新领导方式的核心人物，将党建工作与建设团结集体、守护燕窝岛“白金”资源的任务紧密结合。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1sHwEgQtWvsnPYmFhRvohBUKklqawwjO1phl7VB5muBQ/1-3154.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1sHwEgQtWvsnPYmFhRvohBUKklqawwjO1phl7VB5muBQ%2F1-3154.jpg.webp&q=75"></div>
 
 在庆和燕窝公司的发展历程中，燕窝岛管理保护力量始终发挥着尤为重要的作用。生于1966年的阮士宁拥有超过30年驻岛护海的经验，深谙每一道海浪、每一阵海风，也透彻了解守岛职业的特殊性与艰辛。
 
@@ -2688,7 +2688,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月23日下午，清化省公安厅与老挝华潘省公安厅在那苗国际口岸边防站举行2026年社会治安秩序保障工作交班会，并为两省打击跨境毒品犯罪及各类犯罪联络办公室（BLO）揭牌。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD34O8JKnWh4WGj0KSF75tIPY7rP1VsF15JbhGR854NnMA/1-7860.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD34O8JKnWh4WGj0KSF75tIPY7rP1VsF15JbhGR854NnMA%2F1-7860.jpg.webp&q=75"></div>
 
 据越通社报道，会上，双方重点评估了2026年协调合作成果，并就2027年合作方向和任务达成一致。据此，两省公安机关将有效落实2024年12月11日签署的合作谅解备忘录，建立清化省16个边境乡公安机关与华潘省9个边境乡公安机关之间的合作机制，逐步构建包括省公安厅、业务处（县级公安）以及乡级公安机关在内的三级协同机制。
 
@@ -2712,7 +2712,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在各教区、教会团体，博爱精神通过探访慰问、向贫困群众赠送礼物、帮助处境困难的儿童、照顾孤寡老人和社会弱势群体等活动得到体现。许多活动由宗教组织、政府、祖国阵线和地方群众团体协同举办，旨在不分宗教地关心和改善民众生活。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e_GG7VkcBBlRwH4v7MEx5n2ZDlZ5fOodVyyNHk2-LiJHUlDNMtZ1b3_S-BXwITypImbj2OqdCdQeMik0UoW9qonUXZIJ3BWGEm2xRVuZ_FmFwd2wB0ZlYgmHYYdf7iSUzwn4SI-4PaSTj-p5hNLuuT/vnanet-potal-ha-noi-ruc-ro-sac-mau-giang-sinh-lan-toa-niem-vui-va-nhung-khoanh-khac-sum-vay.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>近日，从中心街道到教堂区域，红色和绿色装饰、闪烁的灯光以及绚丽的圣诞树，共同营造出年末特有的节日面貌。圣诞节不仅是庆祝宗教节日的时机，还成为游玩、相聚和联结社区的空间。图为：河内太阳幼儿园的小朋友们兴致勃勃地观察、探索咸龙教堂院内的动物和活动空间。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e_GG7VkcBBlRwH4v7MEx5n2ZDlZ5fOodVyyNHk2-LiJHUlDNMtZ1b3_S-BXwITypImbj2OqdCdQeMik0UoW9qonUXZIJ3BWGEm2xRVuZ_FmFwd2wB0ZlYgmHYYdf7iSUzwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-ha-noi-ruc-ro-sac-mau-giang-sinh-lan-toa-niem-vui-va-nhung-khoanh-khac-sum-vay.jpg.avif&q=75"></div><p align="center"><em>近日，从中心街道到教堂区域，红色和绿色装饰、闪烁的灯光以及绚丽的圣诞树，共同营造出年末特有的节日面貌。圣诞节不仅是庆祝宗教节日的时机，还成为游玩、相聚和联结社区的空间。图为：河内太阳幼儿园的小朋友们兴致勃勃地观察、探索咸龙教堂院内的动物和活动空间。（图片来源： 越通社）</em></p>
 
 根据越南天主教团结委员会中央委员会2026年工作总结报告，一些地方天主教徒用于慈善和社会保障活动的资源投入达到可观规模：同奈省筹集资金超过2740亿越盾，芹苴市超过229亿越盾，金瓯省超过148亿越盾，安江省超过142亿越盾，同塔省超过134亿越盾。
 
@@ -2724,7 +2724,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 值此2026年圣诞节之际，民族与宗教部向各省、市人民委员会发出文件，就宗教活动的管理和组织工作作出指导，要求为基督教信众创造便利条件，及时解决其正当宗教活动需求。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e4pMVAF-gwft7SLwghXogR6jGkwIxdY-33hjIfHsTS0VEBK9rgM0MVQrewsY3KfKlfszs4Mmoc7AqclEq53zJuAFWGnWYzJ-2-IT59zChkNw/vnanet-potal-tp-ho-chi-minh-ruc-ro-sac-mau-trong-khong-khi-don-giang-sinh.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市多条街道、商业中心和教堂的2026年圣诞节气氛热闹非凡。各建筑装点得光彩夺目，闪烁的灯光和圣诞景观吸引了众多民众和游客。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e4pMVAF-gwft7SLwghXogR6jGkwIxdY-33hjIfHsTS0VEBK9rgM0MVQrewsY3KfKlfszs4Mmoc7AqclEq53zJuAFWGnWYzJ-2-IT59zChkNw%2Fvnanet-potal-tp-ho-chi-minh-ruc-ro-sac-mau-trong-khong-khi-don-giang-sinh.jpg.avif&q=75"></div><p align="center"><em>胡志明市多条街道、商业中心和教堂的2026年圣诞节气氛热闹非凡。各建筑装点得光彩夺目，闪烁的灯光和圣诞景观吸引了众多民众和游客。（图片来源：越通社）</em></p>
 
 值得注意的是，今年圣诞季正值第07/2026/QH16号《信仰与宗教法》及其实施指导法令即将于2027年1月1日生效之际。
 
@@ -2740,7 +2740,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-23 22:12｜更新：2026-12-23 22:48｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0KIkHwiMdrCxdPgiUjXA79HkO3i02eaoDnB-9VyY4dbg/01-8761.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0KIkHwiMdrCxdPgiUjXA79HkO3i02eaoDnB-9VyY4dbg%2F01-8761.jpg.webp&q=75"></div>
 
 日本强调将积极配合并支持越南成功举办2027越南APEC年。日方在12月23日下午于胡志明市举行的第二次越日外交和国防副部长级对话（2+2对话）上作出上述表态。
 
@@ -2766,7 +2766,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-23 21:52｜更新：2026-12-23 22:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1cyiGLccvrk4ouvg3RSG6dHkO3i02eaoDnB-9VyY4dbg/01-9939.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1cyiGLccvrk4ouvg3RSG6dHkO3i02eaoDnB-9VyY4dbg%2F01-9939.jpg.webp&q=75"></div>
 
 12月23日下午，越南政府常务副总理范嘉足出席由工贸部举办的2026年商务参赞会议全体会议并发表指导性讲话。
 
@@ -2806,7 +2806,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg%2F01-7084.jpg.webp&q=75"></div>
 
 就两国形势与合作方向交换意见时，郑文决同志高度评价越中关系取得的积极发展；强调需继续巩固社会基础，增进两国人民特别是青年一代的相互了解与友好情谊。在数字媒体和社交媒体影响力日益深远的背景下，思想与宣传工作机构需创新传播内容与方式，主动弘扬两国关系的美好价值，为减少虚假信息的影响作出贡献。
 
@@ -2848,7 +2848,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 关于法律规范性文件体系全面梳理结果及总体处理方案，指导委员会要求抓紧落实梳理结果，强化主要负责人责任；大力创新思维，坚决摒弃“管不了就禁”的思维。梳理结果必须进行标准化。对相互矛盾、重叠、存在不足及不符合实际情况的规定的处理工作必须在2027年内基本完成。推动从被动接收反映向主动早发现、及时疏通法律堵点转变；加强数字技术应用并严格执行《法律规范性文件颁布法》。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfFxsivtmeVl2vUNb1Zv3wS_Nd_AnrNUQ0-356t9l05fmVVdoioNL55h0oYjmmUuHjyQbvGcm2qnu1jJntEE_ye0/2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfFxsivtmeVl2vUNb1Zv3wS_Nd_AnrNUQ0-356t9l05fmVVdoioNL55h0oYjmmUuHjyQbvGcm2qnu1jJntEE_ye0%2F2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg.avif&q=75"></div>
 
 关于《新时代越南法律体系完善战略》方案草案，指导委员会一致同意草案中的指导观点、目标以及各项任务和解决方案。该战略必须明确体现新发展阶段法律体系革新的愿景，全面涵盖政策和法律的全生命周期；从政策制定阶段起就将立法与执法紧密结合起来。
 
@@ -2870,7 +2870,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2kncLxzTMySQfTLMLBRLptHkO3i02eaoDnB-9VyY4dbg/01-4594.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2kncLxzTMySQfTLMLBRLptHkO3i02eaoDnB-9VyY4dbg%2F01-4594.jpg.webp&q=75"></div>
 
 当天上午，黎明兴总理在胡志明国家政治学院向第十四届中央委员会候补委员知识更新培训班作主题为《提升政府治理能力，为快速可持续发展和两位数增长创造强劲突破》的专题报告。
 
@@ -2946,7 +2946,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-24 19:12｜更新：2026-12-24 20:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2qEHY8YHmxC1W4XQv_izHFMZc-v8w4SJUMU-QZGGNmig/8x0a6069.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2qEHY8YHmxC1W4XQv_izHFMZc-v8w4SJUMU-QZGGNmig%2F8x0a6069.jpg.webp&q=75"></div>
 
 著名舞蹈诗剧《只此青绿》（The Journey of a Legendary Landscape Painting）将首次亮相越南，于2027年1月12日至15日在河内还剑湖剧院演出5场。
 
@@ -2972,7 +2972,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 据组委会介绍，此次活动吸引了来自该地区6个省市的近500名艺人和演员参与演出，为当地民众和游客献上了精彩纷呈的表演。多项极具特色、富有传统文化印记的活动给国内外公众留下了深刻印象，如“中部—西原地区各民族传统服饰”展览、“土锦之路”展示空间以及6个地方的传统服饰展演等。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLQOs6ISrBoFVI4vC_OA_vHPyIaYl3EGtIVPGHcwaKcbIcXNbmbk7OY3g1gO5xCbq1VPkA-txEqu7uVjlcewqk59qwemvTq9hVs3UPhhnD2ats_oXAEmxXzwY2ObzLcHzkJYsglQPrULzJtC7nEzmLx5/vnanet-potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年越南土锦文化节闭幕会令人印象深刻。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLQOs6ISrBoFVI4vC_OA_vHPyIaYl3EGtIVPGHcwaKcbIcXNbmbk7OY3g1gO5xCbq1VPkA-txEqu7uVjlcewqk59qwemvTq9hVs3UPhhnD2ats_oXAEmxXzwY2ObzLcHzkJYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen.jpg.avif&q=75"></div><p align="center"><em>2026年越南土锦文化节闭幕会令人印象深刻。</em></p>
 
 林同省人民委员会副主席丁文俊在闭幕式上发表讲话时强调，本届联欢会及文化节框架内的系列活动生动讲述了各民族群体的渊源、风俗以及奋发向上的渴望。此次活动还有助于加强各地方之间的联系，共同向国际友人推广越南文化特色。
 
@@ -2988,7 +2988,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 越南驻韩国大使武胡近日在韩国首都首尔出席“2026年与外交使团共度圣诞节——感恩与友谊之夜”活动并发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQu3PMvib4b3_nTV6_rqdrI8XG8fCSmVKghKMP9LMzuzQ/hq.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQu3PMvib4b3_nTV6_rqdrI8XG8fCSmVKghKMP9LMzuzQ%2Fhq.jpg.webp&q=75"></div>
 
 武胡大使在致辞中强调，圣诞节是一个契机，让大家共同表达对和平、幸福和更加美好未来的期盼，超越国籍、文化和信仰上的差异。外交有助于拉近国家之间的距离，而文化则拉近人与人之间的距离。各国人民之间的相互理解与信任，将为国家间持久友好关系奠定基础。
 
@@ -3016,7 +3016,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 此次时装秀的亮点是一个包含21款设计作品的联合系列，两国设计师在创作中互换使用对方国家的面料。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW67wEbRUW_mZzHW0EN6PTO8XG8fCSmVKghKMP9LMzuzQ/ngophuongly2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW67wEbRUW_mZzHW0EN6PTO8XG8fCSmVKghKMP9LMzuzQ%2Fngophuongly2.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林夫人吴芳璃和泰国总理阿努廷·参威拉军夫人塔纳农·参威拉军在泰国出席“越南河粉——遗产之旅”美食节。
 
@@ -3036,7 +3036,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 近400名人参加了活动，其中众多越南和捷克儿童及家庭齐聚首都布拉格，在温馨的文化交流氛围中共迎圣诞佳节。活动不仅为参与者带来了丰富的节日体验，也进一步拉近了两个社群之间的距离，传播海外年轻一代越南人对民族文化的热爱，鼓励他们在融入当地社会的同时，不忘民族文化根脉。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
 
 在年末喜庆热闹的节日氛围中，越南和捷克家庭共同参加了多项两国文化特色的体验活动。孩子们通过装饰姜饼、倒蜡占卜、按照传统方式切苹果等活动，了解捷克人的圣诞习俗。此外，孩子们还有机会进一步感受越南文化，了解即将到来的越南农历新年及其文化内涵。
 
@@ -3046,7 +3046,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FjlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N%2F6.jpg.avif&q=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
 
 Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
 
@@ -3060,9 +3060,9 @@ Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希
 
 捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6%2F9.jpg.avif&q=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
 
 捷克特殊教育教师达利博尔·兹多宾斯基（Dalibor Zdobinský）则认为，越南文化在一定程度上已成为捷克文化的一部分。两种文化能够在多元、开放的环境中和谐共存、相互补充、共同发展。
 
@@ -3110,7 +3110,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 40年来，在国家革新和发展进程中，河内市始终发挥模范带头作用，率先落实各项任务，取得了多项重要成就，将建设文明、现代、人民幸福的首都这一目标逐步转化为现实。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpWfdX7STDzCJesKyIucQZQJ_qCQ0WvAxDacU64z4HPug/111.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpWfdX7STDzCJesKyIucQZQJ_qCQ0WvAxDacU64z4HPug%2F111.jpg.webp&q=75"></div>
 
 这些也为河内稳步迈入新的发展时代奠定了重要基础。
 
@@ -3150,7 +3150,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 *2026-12-22 23:46｜更新：2026-12-23 05:04｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iT-ahl8t1uiSv8S9iX98I78J-EiPuD2kk4_qeYTS7rkw/2212man.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iT-ahl8t1uiSv8S9iX98I78J-EiPuD2kk4_qeYTS7rkw%2F2212man.jpg.webp&q=75"></div>
 
 12月20日晚，林同省政府在大叻市春香坊林园广场举行第十一届大叻花卉节开幕式。越南国会主席陈青敏出席开幕式并发表讲话。
 
@@ -3182,7 +3182,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 在为期3天的活动中，越南驻斯里兰卡大使馆、旅斯越南人社群以及越南企业、餐厅和展位向斯里兰卡及国际友人推介了30多种来自越南各地的特色美食和产品。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVTcudmTRPQaPk1dPDdK6_g/sri2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVTcudmTRPQaPk1dPDdK6_g%2Fsri2.jpg.avif&q=75"></div>
 
 牛肉河粉、鸡肉河粉吸引了众多嘉宾和游客。（越南驻斯里兰卡大使馆供图）
 
@@ -3192,7 +3192,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 凭借丰富多样的品类、独特的风味、精致的烹饪方式以及营养健康价值，越南美食日益受到斯里兰卡民众的欢迎。科伦坡的越南餐厅数量大幅增加，目前已有约15家越南餐饮店，这充分体现了越南美食日益增强的吸引力，也展现出两国在食品、服务和商贸领域开展交流与合作的广阔前景，特别是在两国于2026年8月开通直航航线之后。近期，一家斯里兰卡公司已与Vione签署协议，进口该品牌的方便米粉和方便河粉，并在斯里兰卡进行分销。另一家公司正与中原集团进行洽谈，争取尽早将该集团的产品引入斯里兰卡市场。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUdqukhQtdTstGLvhPJ7Fws/sri3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUdqukhQtdTstGLvhPJ7Fws%2Fsri3.jpg.avif&q=75"></div>
 
 郑氏心大使（身穿红色奥黛）在越南法棍面包展示柜台旁。（越南驻斯里兰卡大使馆供图）
 
@@ -3214,7 +3214,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 在越南驻瑞典王国特命全权大使范氏金花和大使馆负责文化外交的一等秘书郑春兴的见证下，瑞典电影学院领导向越南电影学院领导移交了这4部影片。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dwMO9l8xUo0_l6MweE3ThZ/2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dwMO9l8xUo0_l6MweE3ThZ%2F2.jpg.avif&q=75"></div>
 
 越南电影学院代表团与瑞典电影学院代表合影。（图片来源：VFI）
 
@@ -3224,7 +3224,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 此外，瑞典电影学院还赠送了影片《美国在越南的战争罪行》——这是世界上唯一一部记录1967年在斯德哥尔摩（瑞典）和哥本哈根（丹麦）举行的“罗素国际法庭”审判美帝国主义的珍贵纪录片。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eGPe7KSTBeTtjneL2HcAgu/3.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eGPe7KSTBeTtjneL2HcAgu%2F3.jpg.avif&q=75"></div>
 
 越南电影学院院长了解瑞典电影学院馆藏的涉越影片档案。（图片来源：VFI）
 
@@ -3234,7 +3234,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 此前，12月16日，越南电影学院代表团前往越南驻瑞典大使馆开展工作交流。范氏金花大使和黎氏河院长会见了导演博·奥伦（Bo Öhlén）夫妇，并对他们在保存和捐赠涉越影像资料方面所作出的宝贵贡献致以深切谢意。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_cx5ZnmM8_0Gd0edPuUgQaF/4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_cx5ZnmM8_0Gd0edPuUgQaF%2F4.jpg.avif&q=75"></div>
 
 越南电影学院代表团与越南驻瑞典大使馆座谈，并会见导演博·奥伦夫妇致谢。（图片来源：VFI）
 
@@ -3252,7 +3252,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 作为一部诞生于80多年前的儿童文学作品中的主人公，“蟋蟀”（Dế Mèn）如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》（Harry Potter）、《福尔摩斯探案集》（Sherlock Holmes）或《花木兰》（Mulan）等经典IP的模式。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p/vnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p%2Fvnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp&q=75"></div>
 
 文化产业中的IP（知识产权）是指能够延展开发为电影、舞台剧、动画、游戏、旅游及文创纪念品等多元产品与体验的创意资产。放眼全球，许多知名IP均起源于文学作品，随后逐步拓展至影视、音乐剧、游戏及商业衍生品领域，从而延长作品生命周期并倍增经济与文化价值。英国作家J·K·罗琳（J. K. Rowling）创作的《哈利·波特》便是典型范例，其商业版图涵盖了电影、电视剧集、音乐剧、主题乐园及各类周边商品。
 
@@ -3274,7 +3274,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 *2026-12-18 23:59｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug/giaolluusua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug%2Fgiaolluusua.jpg.webp&q=75"></div>
 
 据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
 
@@ -3294,7 +3294,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 *2026-12-18 18:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y/vnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y%2Fvnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp&q=75"></div>
 
 据越通社报道，为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。
 
@@ -3330,7 +3330,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 在两国即将迎来建立外交关系60周年之际，总领事强调了此次活动的重要意义，并表示相信，活动中共同分享的友谊之味将有助于进一步巩固团结情谊，同时为班迭棉吉省与越南各地方之间开展更多务实合作创造机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA2q-DcDoDg0W7ubVUKe2FG/amp1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA2q-DcDoDg0W7ubVUKe2FG%2Famp1.jpg.avif&q=75"></div>
 
 各位代表参观活动现场的美食展位。
 
@@ -3344,7 +3344,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 在介绍为此次活动准备的菜肴时，班迭棉吉省省长乌姆·列特雷(Oum Reatrey)表示，通过介绍每道菜肴的制作方法、食材和独特风味，该省希望向各位代表和国际友人展示高棉传统美食文化的魅力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAda8qbpP7GbBxScra6wgib/camp1.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAda8qbpP7GbBxScra6wgib%2Fcamp1.jpg.avif&q=75"></div>
 
 出席活动的各位代表合影留念。
 
@@ -3366,7 +3366,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 婉转的官贺民歌、飘逸的传统奥黛、每个家庭中延续的越南语，抑或端上国际餐桌的一碗越南河粉等，正不断拉近越南文化与世界友人的距离。在对外融入与民族文化推广中充分发挥侨胞的作用，是当前凝聚合力、提升国家软实力的重要要求之一。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULnEy2_jjCg6GUbbXyl5rZv8XG8fCSmVKghKMP9LMzuzQ/1-2984.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULnEy2_jjCg6GUbbXyl5rZv8XG8fCSmVKghKMP9LMzuzQ%2F1-2984.jpg.webp&q=75"></div>
 
 值此第五届全球海外越南人会议之际，优秀侨胞代表团前往北宁省都庙上香，欣赏官贺民歌，了解东湖画，并体验当地传统手工艺村。
 
@@ -3400,7 +3400,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 *2026-12-16 18:46｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA/taihiensua.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA%2Ftaihiensua.jpg.webp&q=75"></div>
 
 12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
 

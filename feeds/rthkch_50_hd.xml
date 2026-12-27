@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-27T18:25:00+08:00</updated>
+  <updated>2026-12-27T18:58:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882996-20261227.htm</id>
+    <title>雅培宣布召回部分治療用營養品</title>
+    <updated>2026-12-27T18:58:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882996_1_20261227172749.jpg&q=75"/>
+</p>
+<p>雅培宣布自願召回存在變質風險的52批次治療用營養品。（法新社資料圖片）
+</p>
+<p>美國食品和藥物管理局發布公告，指出藥廠雅培在過去的星期三宣布自願召回存在變質風險的52批次治療用營養品。 公告表示，有關產品是8盎司液體裝，主要銷售給醫院、養老院和醫療中心等機構客戶，以及地處美國及部分加勒比島嶼的經銷商。這次召回不影響面向普通消費者零售的類似產品，嬰兒配方奶粉亦不受影響。 公告說，機構、經銷商和患者應立即停止使用或分銷被召回批次的產品，並予以銷毀，食用變質產品可能導致短暫腸胃症狀。 雅培2022年2月曾因產品安全問題召回數款配方奶粉，並關閉設在美國密歇根州的工廠。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882996-20261227.htm"/>
+    <summary>美國食品和藥物管理局發布公告，指出藥廠雅培在過去的星期三宣布自願召回存在變質風險的52批次治療用營養品。 公告表示，有關產品是8盎司液體裝，主要銷售給醫院、養老院和醫療中心等機構客戶，以及地處美國及部分加勒比島嶼的經銷商。這次召回不影響面向...</summary>
+    <published>2026-12-27T18:58:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883001-20261227.htm</id>
     <title>截至下午4時　近55萬4千人次出入境</title>
-    <updated>2026-12-27T18:25:00+08:00</updated>
+    <updated>2026-12-27T10:25:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883001_1_20261227182503.jpg&q=75"/>
 </p>
 <p>截至下午4時，有近55萬4千人次出入境。（港台圖片）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883000-20261227.htm</id>
     <title>高鐵西九龍站下午人潮不絕　有內地旅客來港感受聖誕氣氛</title>
-    <updated>2026-12-27T18:18:00+08:00</updated>
+    <updated>2026-12-27T10:18:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883000_1_20261227181822.jpg&q=75"/>
 </p>
 <p>聖誕假期尾聲，高鐵西九龍站下午人潮不絕。（鄧穎琳攝）
@@ -41,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882998-20261227.htm</id>
     <title>政府開放18間臨時避寒中心供有需要市民避寒</title>
-    <updated>2026-12-27T17:57:00+08:00</updated>
+    <updated>2026-12-27T09:57:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882998_1_20261227180226.jpg&q=75"/>
 </p>
 <p>民政事務總署已在各區開放共18間臨時避寒中心。（港台圖片）.jpg
@@ -55,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882995-20261227.htm</id>
     <title>雷諾因起火風險　要求逾千輛電動車停駛</title>
-    <updated>2026-12-27T17:57:00+08:00</updated>
+    <updated>2026-12-27T09:57:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882995_1_20261227171930.jpg&q=75"/>
 </p>
 <p>雷諾要求相關車主停止使用車輛，正為受影響車主尋求解決方案。（法新社資料圖片）
@@ -683,19 +697,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882935-20261226.htm"/>
     <summary>日本警方以涉嫌詐騙和盜竊拘捕9名中國人，涉嫌以非法積分在連鎖折扣與綜合零售企業「唐吉訶德」，購買高檔酒類和遊戲機等商品。 9名男女介乎20至30多歲，分別住在埼玉縣及東京都。警方調查顯示，10月17日至18日期間，有人非法訪問營運唐吉訶德的...</summary>
     <published>2026-12-26T20:21:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882933-20261226.htm</id>
-    <title>漁護署：全日約2150人預約到訪破邊洲段　當中約740人爽約</title>
-    <updated>2026-12-27T02:51:26.598715+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882933_1_20261226194109.jpg&q=75"/>
-</p>
-<p>漁護署說到訪破邊洲段遊人有序排隊，由工作人員進行預約核證。（漁護署社交專頁）
-</p>
-<p>漁護署表示，全日約2150人預約到訪萬宜水庫東壩破邊洲段，實際約1420人到訪，約740人爽約；約1470人在預約時段開始前24小時取消預約，與早前未設爽約處理機制期間相比，爽約人數有減少。 署方在社交專頁指，漁護署人員密切監察入場情況，加派人員處理預約核證。訪客非常配合現場人員指示，於幾分鐘內順利完成核證，有序入場，提醒明日破邊洲段預約已全日滿額。 署方又指，已加派人員在場巡邏及維持秩序，並在萬宜地質步道東壩段及標尖角段分別安排打卡點及導賞服務，協助分散人流，今日萬宜水庫東壩一帶的山徑及觀景台的人流與預期相若，整體情況大致暢順，秩序良好。 署方提到，截至今日下午5時，漁護署在西貢東郊野公園一共有8宗執法個案，包括亂拋垃圾、隨地吐痰、非法露營等，強調署方對任何違法行為會果斷執法。 另外，漁護署假期期間按計劃加強鹹田灣營地、浪茄灣營地及西灣營地的管理、清潔同垃圾收集工作，並使用閉路電視系統協助監察營地情況，亦加派人員日夜巡邏同駐守，署方於鹹田灣和西灣營地預備小型爐火架，供有需要的營友使用，昨晚於鹹田灣營地、浪茄灣營地及西灣營地共有約180個帳篷。 橋咀洲方面，今日有約100人到訪，署方派員在海岸位置巡查，提醒遊人切勿採集海洋生物，人流秩序大致良好。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882933-20261226.htm"/>
-    <summary>漁護署表示，全日約2150人預約到訪萬宜水庫東壩破邊洲段，實際約1420人到訪，約740人爽約；約1470人在預約時段開始前24小時取消預約，與早前未設爽約處理機制期間相比，爽約人數有減少。 署方在社交專頁指，漁護署人員密切監察入場情況，加...</summary>
-    <published>2026-12-26T19:41:00+08:00</published>
   </entry>
 </feed>

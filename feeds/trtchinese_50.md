@@ -4,7 +4,7 @@
 
 埃尔多安总统说："年仅18个月大、还被抱在母亲怀中时就成为子弹目标的我们的小宝贝图尔坎·费祖拉赫，既成为了日夫科夫政权下所遭受压迫的象征，也成为了我们同胞争取权利与自由的斗争的象征。"
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/21/6b29238afb3b205161c09f7f/original/7b317367-022d-470f-9e0e-c3aba17abf11-1797858186746.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F21%2F6b29238afb3b205161c09f7f%2Foriginal%2F7b317367-022d-470f-9e0e-c3aba17abf11-1797858186746.jpg&q=75"></div>
 
 土耳其总统埃尔多安在其NSosyal账号上发文称，今天（12月26日）是图尔坎宝宝遇害42周年，这一事件在保加利亚突厥人的记忆中留下了深深的伤痕。
 
@@ -22,7 +22,7 @@
 
 土耳其总统感谢古特雷斯与土耳其的合作，并表示安卡拉将继续努力应对人道主义危机，尤其是加沙和苏丹的危机。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/09/22/6ab2bd735c30be7f7b606ac1/original/8eaa077d-6751-4fd7-8e02-92581326b4f0-1790098803572.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F09%2F22%2F6ab2bd735c30be7f7b606ac1%2Foriginal%2F8eaa077d-6751-4fd7-8e02-92581326b4f0-1790098803572.jpg&q=75"></div>
 
 土耳其总统府通讯署表示，总统雷杰普·塔伊普·埃尔多安周五与联合国秘书长安东尼奥·古特雷斯通电话，讨论了地区及全球局势。
 
@@ -204,7 +204,7 @@
 
 土耳其表示，对巴拉圭发生的洪灾造成的人员伤亡和财产损失深表痛心。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2ce27ae59bf2a18a14a830/original/b9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2ce27ae59bf2a18a14a830%2Foriginal%2Fb9193ed2-e27a-46aa-8136-de915aeac7bd-1798103674173.webp&q=75"></div>
 
 土耳其共和国外交部就巴拉圭发生的洪灾发表书面声明。
 
@@ -644,7 +644,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 多米尼加当局表示，在美国与古巴局势紧张之际，他们在一艘开往古巴的船只上查获了7万加仑柴油。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/04/07/69d46520d830c9294693fc38/original/6a7b5a4b-6ab3-4dce-9762-79e49f4aefa5-1775527200263.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F04%2F07%2F69d46520d830c9294693fc38%2Foriginal%2F6a7b5a4b-6ab3-4dce-9762-79e49f4aefa5-1775527200263.jpg&q=75"></div>
 
 多米尼加共和国当局从一艘驶往古巴的船只上扣押了7万加仑柴油。与此同时，美国正加大对古巴政府的施压力度，引发外界对美国可能进行军事干预的猜测。
 
@@ -676,7 +676,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 埃尔多安同时批评那些试图诋毁土耳其国防工业的人。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/26/6b2fadabfe2c14b55e3106fe/original/dfa4048a-3bfb-495a-956e-0addcf8b2331-1798286763390.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F26%2F6b2fadabfe2c14b55e3106fe%2Foriginal%2Fdfa4048a-3bfb-495a-956e-0addcf8b2331-1798286763390.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示，土耳其将继续耐心、坚定地努力，直至国防工业实现完全自主。
 
@@ -706,7 +706,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 胡塞武装对沙特首都发动袭击后，土耳其外交部重申全力支持沙特阿拉伯。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/18/6a0aea6ff5cf4ce34038f9b5/original/de3d6cee-13f9-471c-9082-809eeac53500-1779100271805.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F18%2F6a0aea6ff5cf4ce34038f9b5%2Foriginal%2Fde3d6cee-13f9-471c-9082-809eeac53500-1779100271805.webp&q=75"></div>
 
 土耳其强烈谴责胡塞武装针对沙特阿拉伯首都利雅得发动的袭击，并表示与沙特团结一致。
 
@@ -732,7 +732,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 英国有60%的民众表示对智能眼镜的使用感到不满。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/10/27/6ae084774c55048e9295077e/original/0eb392d0-33dc-4477-8fe4-27a5f784686a-1793098871723.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F10%2F27%2F6ae084774c55048e9295077e%2Foriginal%2F0eb392d0-33dc-4477-8fe4-27a5f784686a-1793098871723.jpg&q=75"></div>
 
 英国《卫报》委托调查机构益普索开展的一项民意调查显示，受访者对智能眼镜持反感态度。
 
@@ -862,7 +862,7 @@ Anthropic将限制Claude在大语言模型预训练研究中的使用
 
 自2023年以来，以色列占领者为推进使约旦河西岸占领长期化的举措，已更改了59个非法定居点及定居项目的名称。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/01/6abe20e20a8a4fe78a481ffb/original/6140557a-b118-4e91-87af-d24e938cfe72-1790845154405.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe20e20a8a4fe78a481ffb%2Foriginal%2F6140557a-b118-4e91-87af-d24e938cfe72-1790845154405.jpg&q=75"></div>
 
 巴勒斯坦反隔离墙与定居点委员会发布报告，指出以色列当局利用宗教和政治符号，使其对约旦河西岸的占领永久化。
 
@@ -884,7 +884,7 @@ Anthropic将限制Claude在大语言模型预训练研究中的使用
 
 安卡拉就叙利亚首都发生车辆爆炸事件致3人死亡、7人受伤表示哀悼，并承诺将继续支持恢复稳定与安全的各项努力。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/04/6b1265596f649c4aa3fd9b7f/original/c66d73ba-0608-4851-9c02-c17e01b44bb9-1796367705759.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F04%2F6b1265596f649c4aa3fd9b7f%2Foriginal%2Fc66d73ba-0608-4851-9c02-c17e01b44bb9-1796367705759.webp&q=75"></div>
 
 土耳其强烈谴责叙利亚首都大马士革发生的致命爆炸事件，并重申支持叙利亚打击恐怖主义、实现持久和平与稳定的努力。
 
@@ -912,7 +912,7 @@ Anthropic将限制Claude在大语言模型预训练研究中的使用
 
 这份为期五年的新协议标志着东京在承担驻日美军费用方面的贡献大幅增加，并包括为美国驻日部队新司令部提供的资金。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/25/6b2e1e82df6c7f86757fb786/original/48d9dabf-ea55-4c1a-8822-e0205644edd1-1798184578558.JPG?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F25%2F6b2e1e82df6c7f86757fb786%2Foriginal%2F48d9dabf-ea55-4c1a-8822-e0205644edd1-1798184578558.JPG&q=75"></div>
 
 日本周五表示，根据一项从2027财年起生效、为期五年的新协议，日本将提供创纪录的102.5亿美元，用于支持驻日美军。2027财年从4月开始。
 
@@ -940,7 +940,7 @@ Anthropic将限制Claude在大语言模型预训练研究中的使用
 
 国防工业秘书处确认可汗-1（KAAN-1）首次试飞成功，并表彰参与这款战斗机研发的750家企业。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/25/6b2e3aaafe2c14b55e3103fd/original/1e17191d-53ea-422b-a7aa-0d454525dd0d-1798191786636.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F25%2F6b2e3aaafe2c14b55e3103fd%2Foriginal%2F1e17191d-53ea-422b-a7aa-0d454525dd0d-1798191786636.webp&q=75"></div>
 
 土耳其国防工业局（SSB）周五宣布，随着国产第五代战斗机“可汗”（KAAN）最新原型机成功首飞，土耳其朝着该战机的批量生产迈出了重要一步。
 
@@ -972,7 +972,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 伊拉克总理阿里·扎伊迪表示，有人企图刺杀他，并称其政府的首要任务是消除阻碍发展进程的腐败问题。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/01/6abe390a98f720619c7f823a/original/04a8ce8c-4a02-4fd1-9abf-c942a1b67959-1790851338798.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe390a98f720619c7f823a%2Foriginal%2F04a8ce8c-4a02-4fd1-9abf-c942a1b67959-1790851338798.jpg&q=75"></div>
 
 扎伊迪昨天借圣诞节之际会见了一个由基督教神职人员、意见领袖和家庭代表组成的代表团，并就自己受到的威胁及政府的工作重点发表了讲话。
 
@@ -990,7 +990,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 乌克兰和俄罗斯领导人表示，尽管有一些违规指控，48小时圣诞节停火大体上得到了遵守。基辅及其主要欧洲盟友则呼吁在节日期间延长停火时间。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/24/6b2d689bc81492dd6585cffc/original/bcffe322-9054-4eed-8220-c6adcea568d1-1798138011780.jpg?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F24%2F6b2d689bc81492dd6585cffc%2Foriginal%2Fbcffe322-9054-4eed-8220-c6adcea568d1-1798138011780.jpg%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，没有发生大规模空袭，前线局势总体平静。不过，他说，规模较小的无人机袭击、炮击和枪击造成了“人员伤亡”。
 
@@ -1016,7 +1016,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 古巴总统米格尔·迪亚斯-卡内尔表示，古巴仍“愿意通过认真负责的对话，寻求解决部分分歧的办法”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/02/69f63e9af5cf4ce3402a011d/original/69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F02%2F69f63e9af5cf4ce3402a011d%2Foriginal%2F69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg&q=75"></div>
 
 古巴国家主席米格尔·迪亚斯-卡内尔誓言，任何攻击古巴的人都将遭遇“人间地狱”，对来自美国的威胁作出强硬回应。
 
@@ -1052,7 +1052,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 在与韩国总统李在明会晤期间，美国总统特朗普表示，他与朝鲜领导人金正恩之间有着“非常好的关系”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/18/6b25aea51be4763db0e35c5c/original/029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F18%2F6b25aea51be4763db0e35c5c%2Foriginal%2F029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普表示，他很可能于明年某个时候与朝鲜领导人金正恩会面。
 
@@ -1556,7 +1556,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 *2026-12-19 07:45*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabdffcbf956558db1c2f24/original/91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabdffcbf956558db1c2f24%2Foriginal%2F91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg&q=75"></div>
 
 联合国安理会尚未就2026年底前接替安东尼奥·古特雷斯的继任人选达成一致。周一可能会任命一名临时联合国秘书长。
 
@@ -1590,7 +1590,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 乌克兰总统称：“可以是瑞士、任何一个中立国家、沙特阿拉伯、阿拉伯联合酋长国（阿联酋）、卡塔尔等此前曾提出过提议的近东国家，又或者是一直表示希望担任调停者的土耳其，甚至可以是某个亚洲国家。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b227bccfc627b401b30f4f9/original/6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b227bccfc627b401b30f4f9%2Foriginal%2F6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基没有接受俄罗斯总统弗拉基米尔·普京提出的在俄罗斯首都莫斯科举行和平谈判的邀请。
 
@@ -1614,7 +1614,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 （泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2c32f5c30be7f7b606d45/original/914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2c32f5c30be7f7b606d45%2Foriginal%2F914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
 
@@ -1640,7 +1640,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75"></div>
 
 西班牙实行议会君主制。该国17个自治区之一的马德里，教师罢工已持续至第二个月。
 
@@ -1662,7 +1662,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1690,7 +1690,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 西班牙公共广播电视公司（RTVE）董事会决定，鉴于以色列参赛，西班牙也将不参加2027年欧洲歌唱大赛。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2c00e05fb7c92fdd7eb784/original/f7a5c0ef-6806-415e-a5c4-7fbcb493c772-1798045920554.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2c00e05fb7c92fdd7eb784%2Foriginal%2Ff7a5c0ef-6806-415e-a5c4-7fbcb493c772-1798045920554.jpg&q=75"></div>
 
 西班牙公共广播电视公司（RTVE）在美国社交媒体平台X的官方账号上就此发表声明。
 
@@ -1718,7 +1718,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 *2026-10-09 08:49*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/01/6abe96bfbcb1c019efe1c2f7/original/a29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75"></div>
 
 由各突厥国家联合组建的突厥世界组织（TDT）正日益壮大，声誉日益提升。
 
@@ -1788,7 +1788,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 近年来，公共卫生专家在用地理位置、人群甚至动物来命名疾病时变得更加谨慎。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/10/24/66def4ae70d76a8772003aa7/image/AP23144753871232.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F10%2F24%2F66def4ae70d76a8772003aa7%2Fimage%2FAP23144753871232.jpg&q=30"></div>
 
 周三，世界卫生组织（WHO）就 M痘（Mpox） 病毒感染的一种致命新变种宣布了全球公共卫生紧急状态。该病毒在刚果民主共和国及其邻近非洲国家被发现并迅速传播，世界卫生组织总干事谭德塞（Tedros Adhanom Ghebreyesus）将其形容为“非常令人担忧”。
 

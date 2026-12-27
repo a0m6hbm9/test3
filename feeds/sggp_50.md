@@ -210,7 +210,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴中国出席湄公河—澜沧江合作第五次领导人会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_27/potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-4986.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-4986.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林讲话。图自越通社</em></p>
 
 標籤：黎明兴、李强、越南总理、中国、领导人会议、第五次会议、高级代表团、越南政府、中国国务院、越中关系
 
@@ -220,7 +220,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 *2026-12-27 16:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248604-9074.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴会见中国广西壮族自治区党委书记陈刚。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248604-9074.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴会见中国广西壮族自治区党委书记陈刚。图自越通社</em></p>
 
 据越通报道，12月27日，出席在中国广西壮族自治区桂林市举行的湄澜合作第五次领导人会议期间，越南政府总理黎明兴会见了中共中央委员、广西壮族自治区党委书记陈刚。
 
@@ -230,7 +230,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 双方共同回顾了近年来合作成果，同时强调广西与越南各地方的合作正处于极其有利的时期，越南政府总理黎明兴建议双方努力打造“五个典范”，即落实高层重要共识的典范；基础设施互联互通与跨境经济发展的典范；科技创新合作的典范；人文交流与友好纽带的典范；建设和平、友好、合作、发展边界线的典范。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248523-2946.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248523-2946.jpg&q=75"></div>
 
 会议现场。图自越通社
 
@@ -240,7 +240,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 广西壮族自治区党委书记陈刚重申，广西将继续同越南各部委及地方密切配合、发挥合作与交流机制效能，推动落实高层重要共识。陈刚希望推动双方经贸合作可持续发展，尤其是农产品贸易；重申广西愿为扩大进口越南优质农产品创造便利条件，并加强检验检疫合作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248604-9614.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248604-9614.jpg&q=75"></div>
 
 越南政府总理黎明兴与广西壮族自治区党委书记陈刚见证河内市与广西签署加强数字化转型合作谅解备忘录。图自越通社
 
@@ -256,13 +256,13 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 胡志明市人委会副主席张明辉武强调，2027年将是越南国际金融中心各项机制投入运作的一年，朝着推出具体产品、开展实质性交易的方向迈进。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9776-587.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰在党中央委员、市委常务副书记阮文得见证下，向MB Global和Techcombank International颁发成立及营业许可证。阮绒摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9776-587.jpeg&q=75"></div><p align="center"><em>胡志明市人委会主席黎国峰在党中央委员、市委常务副书记阮文得见证下，向MB Global和Techcombank International颁发成立及营业许可证。阮绒摄</em></p>
 
 12月27日，胡志明市越南国际金融中心（VIFC-HCMC）举行颁发成立及营业许可证仪式，向MB全球一成员有限责任银行（MB Global）和技商国际一成员有限责任银行（Techcombank International）颁发许可证。这是首批加入胡志明市国际金融中心银行生态体系的两家银行。
 
 出席仪式的有：党中央委员、胡志明市委常务副书记阮文得；党中央委员、市人委会主席黎国峰；市人委会副主席、市越南国际金融中心调度机关主席张明辉武。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9777-6930.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9777-6930.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 市人委会副主席、胡志明市越南国际金融中心（VIFC-HCMC）调度机关主席张明辉武在活动上发表讲话。阮绒摄
 
@@ -270,7 +270,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 活动期间，MB银行与台北富邦商业银行（Taipei Fubon Bank）签署合作谅解备忘录（MOU），拟为MB Global筹措首笔国际资金，规模预计为1亿美元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9778-7326.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9778-7326.jpeg&q=75"></div>
 
 MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措首笔国际资金，规模预计为1亿美元。阮绒摄
 
@@ -278,7 +278,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 此外，技商银行与新加坡大华银行（UOB）也签署谅解备忘录，拟为技商国际银行首批融资交易安排最高1亿美元资金，预计用于重点基础设施项目。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9779-8196.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9779-8196.jpeg&q=75"></div>
 
 技商银行与新加坡大华银行（UOB）签署谅解备忘录，拟安排最高1亿美元资金。阮绒摄
 
@@ -294,7 +294,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 15:19*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-4986.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-4986.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林讲话。图自越通社</em></p>
 
 据越通社报道，越南公安部12月27日上午在河内举行侦查安全力量传统日75周年纪念典礼（1951年12月31日—2026年12月31日），暨“人民武装力量英雄”称号颁授仪式（第二次）。
 
@@ -316,7 +316,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 发扬光荣传统，依托经验丰富、富有热忱、怀揣革新与奉献抱负的干部队伍，苏林总书记、国家主席希望侦查安全力量按照“忠诚、尽责、机智、人文、公正”的方针生活、战斗和开展工作。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-1-4434.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-tong-bi-thu-chu-tich-nuoc-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-9248547-1-4434.jpg&q=75"></div>
 
 越南党中央总书记、国家主席苏林向公安部安全调查局授予“人民武装力量英雄”称号。图自越通社
 
@@ -332,7 +332,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 据越通社报道，应中华人民共和国国务院总理李强邀请，12月27日上午，越南政府总理黎明兴及越南高级代表团抵达中国广西桂林市两江机场，开始出席湄公河—澜沧江合作第五次领导人会议的行程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_27/1000010295-8654.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_27%2F1000010295-8654.jpg&q=75"></div>
 
 前往机场迎接黎明兴总理及越南高级代表团的中方代表有：广西壮族自治区政协主席孙大伟、中国驻越南大使何炜以及广西外事办领导等。越方代表有：越南驻华大使范青平、越南驻南宁总领事阮氏香以及大使馆和总领事馆工作人员。
 
@@ -342,7 +342,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 作为湄澜合作的创始成员国，越南始终主动、积极、负责任地参与该机制合作方向与项目的制定与落实，并作出实质性贡献。这是黎明兴总理首次以越南政府总理身份出席湄澜合作领导人会议。借此契机，黎明兴总理将接任2027—2028年越南与中国共同主持会议的职务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_27/1000010296-1744.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_27%2F1000010296-1744.jpg&q=75"></div>
 
 越南政府总理黎明兴抵达中国广西桂林市，开始出席湄澜合作第五次领导人会议之行。图自越通社
 
@@ -394,17 +394,17 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 活动当天，各分会代表先后向两个剧团送上诚挚祝福，部分分会还赠送礼物，以表达祝贺之意，并勉励剧团继续发扬优良传统，积极开展演出活动，为群众带来更多精彩节目。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6613-7187.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>市各少数民族文学艺术协会领导、代表和统一粤潮剧团负责人一起切生日蛋糕。曾原健/摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6613-7187.jpeg&q=75"></div><p align="center"><em>市各少数民族文学艺术协会领导、代表和统一粤潮剧团负责人一起切生日蛋糕。曾原健/摄</em></p>
 
 会上，市各少数民族文学艺术协会主席张四妹表示，统一粤潮剧团走过50年历程，经历了不少起伏与挑战，至今仍坚持传承和推广传统戏曲艺术，精神值得肯定。随着科技发展和网络娱乐日益普及，传统戏曲面对观众逐渐减少、年轻一代兴趣不足等问题，如何吸引观众、提升演出质量，已成为两个剧团共同面对的问题。
 
 她指出，值得欣慰的是，两个剧团的负责人和全体艺人、团员始终团结一心，坚守岗位，认真对待每一场演出，积极为群众服务，其敬业精神令人敬佩，也获得市级多个单位的表扬与肯定。她希望两个剧团在继续做好演出的同时，更加重视年轻人才的培养，积极发掘和栽培新秀，为传统民族艺术注入新活力，确保优秀文化得以薪火相传。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6616-8408.jpeg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6616-8408.jpeg&q=75"></div>
 
 张四妹主席向统一粤剧团全体成员赠送红包祝贺。曾原健/摄
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6617-2704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>IMG_6617.jpeg-người-hoa</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6617-2704.jpeg&q=75"></div><p align="center"><em>IMG_6617.jpeg-người-hoa</em></p>
 
 张四妹主席向统一潮剧团赠送红包祝贺。曾原健/摄
 
@@ -414,11 +414,11 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 活动期间，张四妹还以个人名义向两个剧团全体团员赠送红包，表达祝贺与鼓励。现场并安排抽奖活动，多位与会者也登台献唱，欢声笑语不断，洋溢着热烈欢快的气氛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6614-5631.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6614-5631.jpeg&q=75"></div>
 
 统一粤剧团与各位领导、各分会正副会长合照留念。曾原健/摄
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6615-5339.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>IMG_6615.jpeg-quang-kien</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6615-5339.jpeg&q=75"></div><p align="center"><em>IMG_6615.jpeg-quang-kien</em></p>
 
 统一潮剧团与各位领导、各分会正副会长合照留念。曾原健/摄
 
@@ -426,11 +426,31 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 
 ---
+### 越南外交部要求加紧普及税收新政，助力侨胞安心回国
+
+*2026-12-27 18:15*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg&q=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
+
+据越通社报道，据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
+
+根据政府总理黎明兴的指示，外交部已下发公函，要求越南各驻外代表机构加紧向当地越南人群体广泛普及该决议内容，帮助侨胞深入了解政策，安心回国探亲，特别是在即将到来的春节期间。
+
+外交部同时要求驻外代表机构在政策落实过程中主动掌握情况及侨胞反馈，及时向国内做出反映以便协调解决。
+
+政府及时颁布第51号决议，体现了越南党和国家在关心和保障包括海外越南人群体在内的民众权益方面的一贯主张和政策，坚持在政策制定和落实过程中将人民置于中心位置。
+
+越南外交部海外越南人国家委员会将继续与财政部税务局及相关部门密切配合，及时更新信息，协助侨胞解决新出现的困难和障碍。
+
+標籤：越南政府第51号决议、税收管理特殊政策、越南外交部、海外越南人国家委员会、海外越南人税收义务、暂缓出境问题、税号办理手续、侨胞回国探亲、春节返乡、越南驻外代表机构
+
+
+---
 ### 2026年越南经济十大经济新闻回顾
 
 *2026-12-27 17:45*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-1-1407.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年越南经济十大经济新闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-1-1407.jpg&q=75"></div><p align="center"><em>2026年越南经济十大经济新闻回顾</em></p>
 
 据越通社报道，革新深化、基建提速、外资加码等，2026年越南经济有哪些不可错过的瞬间？越通社评选2026年十大经济新闻为读者快速复盘这一年的关键转折与亮眼成绩。
 
@@ -444,7 +464,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 越南时间12月15日凌晨，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署关于结束《越美互惠、公平与平衡贸易协定》内容谈判的联合声明。这是具有特别重要意义的里程碑，为双边合作奠定了稳定、长远的框架，兼顾双方正当利益并契合各自发展条件，为越美全面战略伙伴关系作出积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2-626.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-10-su-kien-noi-bat-cua-viet-nam-nam-2026-do-binh-chon-su-kien-3tang-truong-gdp-cao-nhat-tu-truoc-den-nay-9244902-2-626.jpg&q=75"></div>
 
 位于宁平省同文二号工业区的本田越南公司生产线上的熟练工人。图自越通社
 
@@ -478,25 +498,25 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 2027年“志愿春节”活动计划动员至少12万名志愿者，在胡志明市168个坊、乡及特区开展多项春节关怀活动，重点照顾生活困难民众，为家家户户送上新春温暖。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9770-5451.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9770-5451.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 胡志明市青年2027年“志愿春节”活动出征仪式于12月27日上午举行。图片：意玲
 
 12月27日上午，胡志明市共青团市委、市青年联合会及市学生会在苡安坊广场举行2027年“志愿春节”活动出征仪式，逾3000名团员、会员及青少年参加。出席仪式的有市委常务处委员、市越南祖国阵线委员会常务副主席张氏碧幸。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9771-7317.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9771-7317.jpeg&q=75"></div>
 
 张氏碧幸同志在出征仪式上向青年赠送礼物。图片：意玲
 
 张氏碧幸副主席在仪式上致辞时，表扬各级团组织、市青联会及学生会18年来坚持举办并不断发展“志愿春节”活动。张氏碧幸副主席强调，这是本市青年每逢春节期间的一项特色活动。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9772-323.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9772-323.jpeg&q=75"></div>
 
 出席仪式的代表与“志愿春节”活动志愿者一同捞起粽子和方粽，赠送给贫困者。图片：意玲
 
 活动计划向生活困难的中小学生、大学生及青年工人赠送至少2万份礼物，每份价值50万元；关怀至少15所学生宿舍、95个文化住宿区及工人出租屋；为至少6000人提供健康检查、健康咨询及免费施药；向至少4000名儿童病患及贫困患者赠送礼物；赠送至少2万个粽子和方粽，并动员民众捐献至少2000单位血液。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9773-4710.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9773-4710.jpeg&q=75"></div>
 
 2027年“志愿春节”活动将开展多项丁未年春节关怀项目，特别关注贫困者。图片：意玲
 
@@ -512,7 +532,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 12月27日，胡志明市青年工人辅助中心与铃春坊越南祖国阵线委员会联合举办“青年工人及劳动者生育健康照护日”活动，服务对象包括铃中出口加工区及铃春坊的青年工人和劳动者。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cqjwqcadl/2026_11_14/ngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_14%2Fngay-hoi-dai-doan-ket-phuong-linh-xuan-1-2519-6131-2015-9039.jpg&q=75"></div><p align="center"><em>胡志明市人民议会主席武文明向第十六街区赠送绿树表示祝贺。图：越勇</em></p>
 
 胡志明市人民议会主席武文明：凝聚工人力量 巩固出租房区自管模式
 
@@ -526,7 +546,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 自2027年1月1日起，经济、财政、税务及国家管理领域多项新政策和规定将正式生效。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9774-4452.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图：进庆／越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9774-4452.jpeg&q=75"></div><p align="center"><em>资料图：进庆／越通社</em></p>
 
 国会第59号《国家预算法》整合国家预算和公共投资相关规定，以五年财政计划取代中期公共投资计划。该法进一步扩大地方分权，赋予省级人民议会决定省级与乡级之间收入来源及支出任务的权限；乡级人委会则有权决定属于其权限范围内的B组项目投资主张。
 
@@ -556,7 +576,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 根据政府第399号《议定》（取代第293号《议定》），新的月最低工资和小时最低工资标准如下：
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9775-7330.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9775-7330.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 资料图：功峰／越通社
 
@@ -586,19 +606,19 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 27日上午，河内北面天空出现一道绵延的浓密白色云带，在多云区域与晴朗少云、阳光充足的区域之间形成明显分界。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9767-1901.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>12月27日上午的河内天空。阮雄摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9767-1901.jpeg&q=75"></div><p align="center"><em>12月27日上午的河内天空。阮雄摄</em></p>
 
 据现场观察，云带呈乳白色，绵延铺展，形成一道巨大的“天幕”，边缘较为清晰。云带上方天空湛蓝、云量较少，下方仍有阳光，能见度良好。
 
 与此同时，Zoom Earth和Windy应用程序的卫星图像显示，一大片云区覆盖中国南部，并向越南北部延伸。河内位于这片云区的南缘。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9768-3151.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9768-3151.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 12月27日上午10时的卫星云图。Zoom Earth应用程序截图
 
 气温方面，12月27日上午10时，Metar系统记录显示，河内气温已从清晨的12摄氏度升至15摄氏度。尽管太阳升高，民众仍明显感受到寒意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9769-8666.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9769-8666.jpeg&q=75"></div>
 
 河内多地均可看到绵延的白色云带。阮雄摄
 
@@ -618,7 +638,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 *2026-12-27 14:06*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9765-8324.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区的停车及货物转运区域基础设施。图片： 越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9765-8324.jpeg&q=75"></div><p align="center"><em>位于同登-谅山口岸经济区内Viettel谅山物流园区的停车及货物转运区域基础设施。图片： 越通社</em></p>
 
 据越通社报道，谅山省凭借国际贸易门户的区位优势、日益完善的交通基础设施、不断扩大的工业用地规模以及投资扶持政策，正逐步从进出口货物中转地向生产、加工制造和物流业发展转型，增强对外国直接投资（FDI）的吸引力。
 
@@ -636,7 +656,7 @@ MB银行与台北富邦商业银行签署谅解备忘录，拟为MB Global筹措
 
 新加坡胜科发展有限公司总经理兼VSIP Group理事会主席李沃文（Lee Ark Boon）表示，VSIP（谅山）项目是该集团在越南北部山区和丘陵地区投资开发的首个项目。该项目具有门户区位优势，能够连接越南北部与中国南部的供应链生态体系，有望吸引高科技投资者，创造就业机会，培养当地技能型人才。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9766-398.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9766-398.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 位于同登-谅山口岸经济区内Viettel谅山物流园区物流基础设施实现同步投资建设。图片：越通社
 
@@ -655,30 +675,6 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 谅山省本着发挥口岸优势，推动工业和物流业发展，并持续改善投资环境的方向，有望吸引更多拥有先进技术、现代化管理能力和高附加值的外商直接投资项目，为推动当地经济结构转型作出贡献。
 
 標籤：谅山省、同登、友谊口岸、同登经济区、VSIP谅山、同彭工业园、外商投资、投资优惠、口岸经济、工业园区
-
-
----
-### 三江泻湖发现神功炮
-
-*2026-12-27 13:40｜文胜*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9740-92.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众在三江泻湖发现并打捞起的神功炮。顺化皇宫文物博物馆供图</em></p>
-
-顺化古都遗迹保护中心于12月26日晚表示，顺化皇宫文物博物馆正完善档案，并向顺化市文化、体育与旅游厅提交报告，办理接收这门17世纪铜铸神功炮的手续。该文物由民众在三江泻湖一带发现后，自愿移交博物馆。
-
-此前，居住在顺化市顺安坊新美居民区的阮权主动联系顺化皇宫文物博物馆，自愿移交一件铜制神功炮。阮权夫妇于12月10日在顺安坊海进居民区一带捕鱼时发现该文物。
-
-经初步鉴定，研究人员认为，这门神功炮具有历史、文化和科学价值，与阮福濒主时期有关，可能铸造于顺化市铸炮坊。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9741-5733.jpeg?w=800&ssl=1&quality=40"></div><p align="center"><em>Xa_hoi</em></p>
-
-民众在三江泻湖捕鱼时发现并打捞起的神功炮。
-
-该炮以铜铸造，长162.5厘米。炮身笔直，向尾部逐渐加粗，表面铸有凸棱、花纹、徽章、图案及铭文。炮身中部设有两个圆柱形炮耳，用于固定在炮架或炮座上；上方设有两个瑞兽造型的提环。
-
-该文物整体保存较为完整，但因长期浸泡在水中，表面附着泥土，部分位置出现刮痕和腐蚀，炮身上的花纹和铭文仍清晰可辨。
-
-標籤：顺化、三江泻湖、神功炮、铜铸炮、阮福濒、顺安坊、铸炮坊、古代文物、历史遗物、皇宫文物
 
 
 ---
@@ -720,13 +716,13 @@ WINSON APPAREL（越南）有限责任公司总经理、谅山省友陇乡胡山
 ---
 ### 自2027年1月1日起，商品和服务增值税税率恢复至10%
 
-*2026-12-27 08:06｜更新：2026-12-27 14:28｜刘水*
+*2026-12-26 16:24｜刘水*
 
 12月26日上午，财政部通报，根据国会2025第204号《决议》实施的增值税（VAT）减税2%政策将于2026年12月31日到期。
 
-自2027年1月1日起，此前适用增值税税率从10%降至8%的商品和服务，将根据《增值税法》恢复适用10%的税率。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_26%2Fvat-17-3777jpg-5742.jpg&q=75"></div><p align="center"><em>AI生成图片。制作：刘水</em></p>
+
+自2027年1月1日起，此前适用增值税税率从10%降至8%的商品和服务，将根据《增值税法》恢复适用10%的税率。
 
 根据国会2025年6月17日关于减征增值税的2025第204号《决议》，自2025年7月1日起至2026年12月31日止，对适用10%增值税税率的商品和服务类别减征2%的增值税，但部分不属于减税范围的商品和服务类别除外。
 
@@ -778,7 +774,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 据初步消息，当日上午8时左右，餐馆底层突然起火。短短几分钟内，火势便蔓延至整个底层，滚滚黑烟冲天而起。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9758-8591.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>餐馆突发火灾。建文摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9758-8591.jpeg&q=75"></div><p align="center"><em>餐馆突发火灾。建文摄</em></p>
 
 事发后，多名路人停下围观、拍摄视频，也有人高声呼喊报警。
 
@@ -786,7 +782,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 现场情况显示，截至上午9时许，职能力量仍在持续喷水灭火，餐馆内浓烟滚滚。途经双行路的车辆缓慢通行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9759-1751.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa-hoi</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9759-1751.jpeg&q=75"></div><p align="center"><em>Xa-hoi</em></p>
 
 目前，火灾原因及损失情况仍在调查核实。建文摄
 
@@ -826,21 +822,21 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 此次活动主要关怀当地孤寡老人、残疾人士及贫困家庭，共派发160份爱心礼物，每份包括日常必需品及各类食品，总价值达9000万元。同时，活动还安排中午爱心餐，让受惠者感受到社会的温暖与新年的喜庆气氛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075167-6169.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075167-6169.jpg&q=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
 
 堤岸坊越南祖国阵线委员会主席武明哲表示，感谢华人方济各（圣心）教堂积极配合坊开展关爱贫困户活动，充分体现华人团体热心公益、关怀社区的精神。此次活动不仅为弱势群体送上物质上的帮助，也让他们感受到社会各界的关爱与温暖。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075168-3496.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075168-3496.jpg&q=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075170-8252.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075170-8252.jpg&q=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图：心雨
 
 现场气氛温馨热闹，个个笑逐颜开，充分感受到社会各界的关爱与新年的喜庆气氛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075169-3241.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075169-3241.jpg&q=75"></div>
 
 老人们中午爱心餐。
 
@@ -856,7 +852,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 胡志明市文体厅代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/at9-1-ok20261207001136-9023.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。图自胡志明市文体厅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fat9-1-ok20261207001136-9023.jpg&q=75"></div><p align="center"><em>从美国纽约、澳大利亚墨尔本到德国柏林，胡志明市的形象亮相全球各大城市的LED大屏。图自胡志明市文体厅</em></p>
 
 该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
 
@@ -874,13 +870,37 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 
 ---
+### 三江泻湖发现神功炮
+
+*2026-12-27 13:40｜文胜*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9740-92.jpeg&q=75"></div><p align="center"><em>民众在三江泻湖发现并打捞起的神功炮。顺化皇宫文物博物馆供图</em></p>
+
+顺化古都遗迹保护中心于12月26日晚表示，顺化皇宫文物博物馆正完善档案，并向顺化市文化、体育与旅游厅提交报告，办理接收这门17世纪铜铸神功炮的手续。该文物由民众在三江泻湖一带发现后，自愿移交博物馆。
+
+此前，居住在顺化市顺安坊新美居民区的阮权主动联系顺化皇宫文物博物馆，自愿移交一件铜制神功炮。阮权夫妇于12月10日在顺安坊海进居民区一带捕鱼时发现该文物。
+
+经初步鉴定，研究人员认为，这门神功炮具有历史、文化和科学价值，与阮福濒主时期有关，可能铸造于顺化市铸炮坊。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9741-5733.jpeg&q=40"></div><p align="center"><em>Xa_hoi</em></p>
+
+民众在三江泻湖捕鱼时发现并打捞起的神功炮。
+
+该炮以铜铸造，长162.5厘米。炮身笔直，向尾部逐渐加粗，表面铸有凸棱、花纹、徽章、图案及铭文。炮身中部设有两个圆柱形炮耳，用于固定在炮架或炮座上；上方设有两个瑞兽造型的提环。
+
+该文物整体保存较为完整，但因长期浸泡在水中，表面附着泥土，部分位置出现刮痕和腐蚀，炮身上的花纹和铭文仍清晰可辨。
+
+標籤：顺化、三江泻湖、神功炮、铜铸炮、阮福濒、顺安坊、铸炮坊、古代文物、历史遗物、皇宫文物
+
+
+---
 ### 2027年欧洲经济展望：年初承压，年底向好
 
 *2026-12-27 13:02｜杜高*
 
 根据美国万事达卡经济研究所的报告，受能源成本上涨及金融环境趋紧影响，预计2027年初欧洲经济将面临诸多挑战。不过，投资活动复苏，尤其是国防、能源基础设施和人工智能（AI）领域的投资，有望为下半年经济增长注入动力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9752-8531.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月6日，人民在西班牙首都马德里选购圣诞用品。新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9752-8531.jpeg&q=75"></div><p align="center"><em>2026年12月6日，人民在西班牙首都马德里选购圣诞用品。新华社</em></p>
 
 万事达卡经济研究所报告指出，预计2027年欧洲经济将增长1.5%，欧元区国内生产总值（GDP）则预计增长1.1%，与2026年的增长率持平。
 
@@ -912,7 +932,7 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 *2026-12-27 12:32*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9748-4399.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴国家主席迪亚斯-卡内尔。资料图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9748-4399.jpeg&q=75"></div><p align="center"><em>古巴国家主席迪亚斯-卡内尔。资料图</em></p>
 
 据中新社报道，当地时间12月26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。
 
@@ -934,13 +954,13 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 
 回顾2026年12月21日至26日越南十大经济要闻。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9753-1323.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>税务机关根据特殊政策，刚自动撤销近20万份欠税暂缓出境通知，并将继续运行系统，预计再为近10万宗个案解除相关措施。图片：国庆／越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9753-1323.jpeg&q=75"></div><p align="center"><em>税务机关根据特殊政策，刚自动撤销近20万份欠税暂缓出境通知，并将继续运行系统，预计再为近10万宗个案解除相关措施。图片：国庆／越通社</em></p>
 
 一、近20万名欠税者获自动解除暂缓出境措施 ：12月25日晚，税务管理系统根据政府第51号《决议》，自动撤销近20万名符合条件者的暂缓出境通知；预计未来还将有近10万人获解除相关措施。
 
 二、越南全国2026年建成逾10万7000间社会住房及出租住房 ：据建设部称，2026年完成数量超出政府下达指标10%；截至目前，全国共有987个项目，规模达93万8198间，投资总额约为866万5200亿元，相当于2021年至2030年建设至少100万间住房计划目标的93.8%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9754-9238.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9754-9238.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：泰纯／越通社
 
@@ -952,7 +972,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 六、河内2027年节假日期间23天免费乘搭公交车及城市轨道交通 ：河内市人委会同意在2027年23天节假日期间，向全体市民及游客提供免费乘车服务，适用范围包括获得补贴的公交线路，以及两条城市轨道交通线路，即2A号线（吉灵—河东）和3.1号线（呠—河内站高架路段）。相关节假日包括元旦、农历新年、雄王诞忌日、4月30日至5月1日、7月27日、9月2日国庆节及11月24日越南文化日。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9755-2069.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9755-2069.jpeg&q=75"></div>
 
 乘客在纸桥街登上电动公交车。图片：黄孝／越通社
 
@@ -962,7 +982,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 九、越南航空自12月24日起恢复胡志明市—金瓯航线 ：2026年12月24日至31日，该航线每周安排3班由空中客车A321执飞的航班，以及每天1班由ATR72执飞的航班；自2027年1月1日起，增至每天2班，分别由A321和ATR72各执飞1班。初期单程票价为85万元，已含税费。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9756-6867.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9756-6867.jpeg&q=75"></div>
 
 投资者在胡志明市证券交易所（HOSE）交易大厅关注股市走势。图片：许忠／越通社
 
@@ -978,7 +998,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 12月21日至27日当周，SJC金片价格先跌后回升，周末收于每两1亿3150万至1亿3550万元，与周初持平，但较年初下跌逾1700万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9749-1126.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>截至2026年底，金片价格较年初下跌逾1700万元。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9749-1126.jpeg&q=75"></div><p align="center"><em>截至2026年底，金片价格较年初下跌逾1700万元。</em></p>
 
 12月27日（星期日）上午，西贡金银珠宝公司（SJC）公布的金片买入价和卖出价分别为每两1亿3150万元和1亿3550万元，与周初持平。DOJI、PNJ及宝信孟海也维持这一价格。富贵公司的买入价为每两1亿3100万元，宝信明珠为每两1亿3040万元，两家公司的卖出价均为每两1亿3550万元。
 
@@ -986,7 +1006,7 @@ QMHP Computer有限责任公司已建成的QMHP员工住宿区全景。图片：
 
 金戒方面，SJC纯度99.99%、1至5钱规格的金戒交易价为每两1亿3130万至1亿3530万元。星期二买入价和卖出价每两各下调100万元，星期四相应回升，价格恢复至周初水平。DOJI金戒报价为每两1亿3000万至1亿3400万元，宝信明珠为每两1亿3040万至1亿3440万元。富贵公司则于星期六将金戒价格每两下调50万元，降至1亿3050万至1亿3400万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9750-1176.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9750-1176.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 本周，SJC金片和金戒价格波动幅度仅为每两100万元。
 
@@ -998,7 +1018,7 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 与2025年最后一个交易日收盘时SJC金片每两1亿5080万至1亿5280万元的报价相比，目前金片卖出价已下跌每两1730万元，跌幅约11.3%。年初买入金片的消费者若按目前的买入价出售，每两可能亏损约2130万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9751-2664.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9751-2664.jpeg&q=75"></div>
 
 土耳其安卡拉一家金饰店展示待售的黄金首饰。
 
@@ -1074,7 +1094,7 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 财政部刚通报关于政府12月25日签发颁行的第51号《决议》，其中明确规定对若干欠税场合暂停适用限制出境措施。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/tam-hoan-xc-1946-8651jpg-1-711.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Ftam-hoan-xc-1946-8651jpg-1-711.jpg&q=75"></div><p align="center"><em>民众在机场办理海关申报手续。图：L.T</em></p>
 
 该《决议》针对纳税申报卷宗、发票通知与报告、行政违法处罚、终止已存续满10年以上的税号效力以及限制出境措施等制定了多项特殊政策规定。
 
@@ -1104,17 +1124,17 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1122,7 +1142,7 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1138,7 +1158,7 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1146,13 +1166,13 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -1168,17 +1188,17 @@ PNJ金戒是本周价格波动幅度最大的产品。星期二买入价和卖�
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094643-4826-6276.png?w=800&ssl=1&quality=70"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094643-4826-6276.png&q=75"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094654-5369-9361.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094654-5369-9361.png&q=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
 
 Noël Set Menu 圣诞套餐 以圣诞鸡尾酒及两款餐前小点开启，包括 Hyogo 牡蛎配 Oscietra 鱼子酱、香槟冰沙和手指青柠，以及黑松露布拉塔奶酪佛卡夏。前菜为北海道扇贝，搭配柚子、青苹果和橄榄油；随后是加拿大龙虾卡布奇诺浓汤。主菜包括香煎巴塔哥尼亚鳕鱼配苏玳甜酒冻，以及干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配鹅肝和红酒酱汁。最后以白巧克力慕斯及肉桂覆盆子果酱椰子开心果圣诞树造型甜点收尾。
 
 The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无花果酱意大利醋鹅肝马卡龙开场。前菜包括北海道扇贝及香煎西班牙红虾，搭配蒜香黄油酱和藏红花酱，随后呈上慢煮鸭肉馅意式饺子汤。主菜为西葫芦卷大西洋比目鱼，搭配柠檬白黄油刺山柑酱；随后香槟雪葩，下一道为干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配香煎鹅肝和红酒酱汁。最后的甜点为黑巧克力球形蛋糕，内含慕斯、覆盆子果酱及榛果糖。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-01-165422-7689-2733.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/document2-page-0001-1964-1601.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75"></div>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
@@ -1204,7 +1224,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道， 越南教育与培训部12月25日公布教育部门2026年十大重要成果，集中于完善体制、革新治理、保障教育公平、发展人才队伍和推进数字化转型。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/potal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fpotal-ha-noi-chia-se-kinh-nghiem-dua-tieng-anh-tro-thanh-ngon-ngu-thu-hai-trong-truong-hoc-2563.jpg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 2026年，与教育培训领域有关的4部法律和1项《决议》同步生效，包括《教师法》、《教育法》若干条款修改补充法、《高等教育法》、《职业教育法》和2025年第十五届国会关于促进教育培训突破性发展的若干特殊机制和政策的第248号《决议》。
 
@@ -1498,7 +1518,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在越南共产党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/potal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fpotal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg&q=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
 
 据越通社报道，在党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
@@ -1531,33 +1551,3 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 第四，需针对不同群体设计差异化政策：大型企业开展长期研发（R&D）投入，而中小企业则获得咨询指导、技能培训以及以合理成本获取技术平台的支持，从而具备选择、运营和改进技术的能力。
 
 標籤：科学技术、第57号《决议》、创新、数字化转型、西贡解放日报
-
-
----
-### 2026年十大科技突出事件公布
-
-*2026-12-24 15:15｜诗红*
-
-12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
-
-这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
-
-评选领域包括机制与政策、自然科学、社会科学与人文科学、应用科学、科学家表彰及国际合作。
-
-二、河内公布30项重大课题，推动科学技术、创新及数字化转型工作思维的根本转变。
-
-四、通过公私合作吸引全球优秀越南青年科学家。
-
-六、越南自主设计的首款安全芯片及半导体平台正式亮相。
-
-七、VAG GROUP的绿色水稻生产与循环农业相结合模式。
-
-八、ACIT主导大容量电池储能系统（BESS）的解决方案及生产。
-
-九、陈鸿泰教授、博士当选世界科学院院士。
-
-十、越南倡议并自主掌握的国际海底光缆线路动工建设。
-
-標籤：科学技术、基础科研、科学研究、战略技术、河内、胡志明市、公私合作、青年科学家、敬天殿、半导体

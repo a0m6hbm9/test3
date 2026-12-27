@@ -1,3 +1,29 @@
+### 塞尔维亚总统选举：民主转型成为核心议题
+
+*2026-12-27 09:55｜更新：2026-12-27 11:44｜艾娃*
+
+塞尔维亚今天（12月27日）举行总统选举，这一选举被视为该国民主转型的重要一步。前总统武契奇辞职后，由反腐败、支持民主的学生运动所支持的政治力量，在10月25日的议会选举中获胜，取得多数席位。
+
+发表时间： 27/12/2026 - 10:55 更改时间： 27/12/2026 - 12:44
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc0eb082e-0141-11f2-aba0-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3D483H-v1-HighRes-SerbiaPoliticsElection.jpg&q=75"></div><p align="center"><em>Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026.</em></p>
+
+Des panneaux d'affichage de campagne électorale du candidat à la présidence Radomir Saicic (à gauche), sur lesquels on peut lire « Nous savons qui », et du candidat à la présidence Ivica Dacic (à droite), sur lesquels on peut lire « Pas de capitulation », à Belgrade, en Serbie, le 24 décembre 2026. AFP - OLIVER BUNIC
+
+据报道，本次总统选举共有三名候选人，包括学生运动推举的贝尔格莱德大学化学教授拉多米尔·赛西奇、即将卸任的内政部长伊维察·达契奇，以及商人博戈柳布·卡里奇。前总统武契奇领导的塞尔维亚进步党没有推出候选人。此前民调显示，大选教授赛西奇的支持率领先其他候选人。
+
+本台驻贝尔格莱德记者发回的报道指出，塞尔维亚学生运动的崛起，源于2024年11月诺维萨德火车站顶棚坍塌事故。事故造成16人死亡，引发大规模反腐败抗议。此后，学生运动逐渐发展成为政治力量，并在议会选举中获得250个席位中的140席。
+
+新议会成立后，司法和警察系统展开一系列反腐行动，超过150名前政府时期的官员和商界人士被捕，其中包括前政府高层及安全部门负责人。不过，武契奇阵营仍保有约100个议席，并持续批评学生运动的政治路线。
+
+不过，塞尔维亚学生运动并未采取传统政党模式，而是通过各院系的学生举行会议，也就是所谓的“全体会议”，以集体讨论和投票方式决定政治事务。这种去中心化组织方式，既受到支持者的欢迎，也成为政治争议的焦点。
+
+新政府预计将于明年1月就职。反腐败、媒体透明度，以及安全部门改革，将成为新政治格局面临的主要挑战。不过，塞尔维亚是否能借本次选举实现制度性转型，仍有待观察。
+
+標籤：塞尔维亚、选举、欧洲
+
+
+---
 ### 东京举行要求释放被俄罗斯扣押的日本记者集会
 
 *2026-12-27 09:17｜东京特约记者 楚良一*
@@ -6,7 +32,7 @@
 
 发表时间： 27/12/2026 - 10:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/97d982e8-f481-11f1-9038-af8654021c81/w:1024/p:16x9/2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F97d982e8-f481-11f1-9038-af8654021c81%2Fw%3A1024%2Fp%3A16x9%2F2026-12-09T162154Z-194527299-RC2F4PAIG9B1-RTRMADP-3-RUSSIA-JAPAN-JOURNALIST.jpg&q=75"></div><p align="center"><em>2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。</em></p>
 
 2026年12月9日，日本《北海道新闻》记者今井裕基，在莫斯科出席庭审后离开法庭。此前，法庭裁定延长了对其的审前羁押期限。 REUTERS - Anastasia Barashkova
 
@@ -34,7 +60,7 @@
 
 发表时间： 27/12/2026 - 10:08 更改时间： 27/12/2026 - 10:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2eea108a-01d4-11f2-9ff2-216aed18483f/w:1024/p:16x9/2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2eea108a-01d4-11f2-9ff2-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T074304Z-1370663693-RC2K8OACWEQM-RTRMADP-3-CYBERSECURITY-BORDER.jpg&q=75"></div><p align="center"><em>路透社黑客网络攻击图片</em></p>
 
 路透社黑客网络攻击图片 REUTERS - Dado Ruvic
 
@@ -60,7 +86,7 @@
 
 发表时间： 26/12/2026 - 22:17
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bbdaaf26-0171-11f2-b906-216aed18483f/w:1024/p:16x9/2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbbdaaf26-0171-11f2-b906-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach</em></p>
 
 US President Donald Trump and first lady Melania Trump talk to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach REUTERS - Nathan Howard
 
@@ -106,7 +132,7 @@ US President Donald Trump and first lady Melania Trump talk to members of the US
 
 发表时间： 26/12/2026 - 22:21
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/256e28a6-fdf7-11f1-96f7-b345180e84f4/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F256e28a6-fdf7-11f1-96f7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg&q=75"></div><p align="center"><em>Anti-tank barriers on Poland's border with Russia</em></p>
 
 Anti-tank barriers on Poland's border with Russia REUTERS - Kuba Stezycki
 
@@ -128,13 +154,13 @@ Anti-tank barriers on Poland's border with Russia REUTERS - Kuba Stezycki
 
 *2026-12-26 21:48*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
 发表时间： 26/12/2026 - 22:48
 
 长期以来，劳工议题一直是中国社会颇具争议的议题之一，往往能带来激烈的讨论，这次也不例外。星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7bf4675e-0175-11f2-b91d-216aed18483f/w:1024/p:16x9/Screenshot-2026-12-26-223619.png?w=800&ssl=1&quality=75"></div><p align="center"><em>星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7bf4675e-0175-11f2-b91d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FScreenshot-2026-12-26-223619.png&q=75"></div><p align="center"><em>星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。</em></p>
 
 星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。 © 网络视频截图
 
@@ -168,7 +194,7 @@ Anti-tank barriers on Poland's border with Russia REUTERS - Kuba Stezycki
 
 发表时间： 26/12/2026 - 22:24
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b2295b2a-0172-11f2-bed6-93f4f5b28d02/w:1024/p:16x9/2026-12-26T124052Z-2016077022-RC2OFPAYPF9Z-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Aftermath of a Russian airstrike in Zaporizhzhia</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb2295b2a-0172-11f2-bed6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T124052Z-2016077022-RC2OFPAYPF9Z-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg&q=75"></div><p align="center"><em>Aftermath of a Russian airstrike in Zaporizhzhia</em></p>
 
 Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY SERVICE OF UKRAI
 
@@ -204,39 +230,49 @@ Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY S
 
 
 ---
-### 欧安组织成员国就未来四年轮值主席国安排达成共识
+### 马来西亚国阵同意续留安华政府
 
-*2026-12-26 21:31｜更新：2026-12-26 21:32｜安娜*
+*2026-12-27 10:32｜RFI - 法国国际广播电台*
 
-欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-发表时间： 26/12/2026 - 22:31 更改时间： 26/12/2026 - 22:32
+（法新社吉隆坡27日电） 马来西亚具影响力政治联盟「国民阵线」领导人暨联盟主要政党巫统主席阿末扎希今天表示，他与国家元首苏丹伊布拉欣会面后，同意继续留在首相安华的团结政府。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b5fac58a-0173-11f2-97bc-c96e65c7c051/w:1024/p:16x9/2026-12-26T211514Z-1969814075-RC2H0PAQJ0J1-RTRMADP-3-OSCE-CHAIR.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>33rd OSCE Ministerial Council in Lugano</em></p>
+发表时间： 27/12/2026 - 11:32
 
-33rd OSCE Ministerial Council in Lugano via REUTERS - MICHAEL BUHOLZER
+「国民阵线」（Barisan Nasional，BN）1周前撤回对安华（Anwar Ibrahim）政府的支持，拒绝担任任何内阁职务。但其后伊布拉欣（Ibrahim）为确保国内政局稳定，谕令所有正副部长留任，包括来自国阵的内阁成员。
 
-欧安组织是世界上最大的区域性安全组织，拥有57个成员国，也是为数不多的俄罗斯与乌克兰及西方国家共同参与的国际论坛之一。
+兼任马来西亚副首相的阿末扎希（Ahmad Zahid Hamidi）今天在Instagram发文表示：「陛下谕令我与所有国阵同僚继续履行职责，我谨以谦卑之心向陛下致上最深谢意。」他还说，这么做是「将国家稳定、联邦政府的延续及人民福祉置于优先」。
 
-由于在乌克兰战争问题上存在分歧，欧安组织成员国此前一直未能就接替瑞士担任轮值主席国的人选达成一致。瑞士的任期将于12月底届满。
+安华领导的「希望联盟」（Pakatan Harapan）在2022年大选未能取得足够组阁席次，导致安华在国家元首期待下与昔日政敌巫统（UMNO）及国阵结盟。但在最近几场州选举双方出现分裂迹象，国阵和巫统皆推派自家候选人。
 
-欧安组织成员国周六在奥地利首都维也纳举行会议，最终不仅就下一任轮值主席国达成共识，还确定了未来四年的轮值主席国安排。
+由于马来西亚距离最晚须在2028年2月举行大选仅剩约1年时间，国阵上周撤回对安华政府的支持，令他面临执政联盟摇摇欲坠困境。
 
-瑞士外交部长卡西斯在社交平台X上表示：“常设理事会已批准有关挪威（2027年）、阿塞拜疆（2028年）、奥地利（2029年）和亚美尼亚（2030年）担任轮值主席国的提议。”他强调，这是“确保欧安组织未来四年工作连续性和行动能力的一项重大进展”。
+尽管安华表示，他的政府持续在国会「掌握稳固多数」；但巫统要求安华解散国会提前大选，以取得新的民意授权。
 
-卡西斯表示，这项决定草案现已进入为期五天的所谓“默许程序”。如果欧安组织57个成员国均未提出异议，该决定将于12月31日正式获得通过。
+阿末扎希在晋见伊布拉欣后还透露，大选可能最晚在明年6月举行。
 
-12月初，欧安组织在瑞士卢加诺举行年度峰会，但成员国未能就轮值主席国安排达成任何协议。
 
-经过数周的外交斡旋，应美国、法国、德国和英国等国的请求，挪威表示愿意于2027年接任轮值主席国。俄罗斯也表示不会提出反对，但格鲁吉亚周二阻止了协议的达成。
+---
+### 尼泊尔东部直升机坠毁　警方寻获4具遗体
 
-格鲁吉亚自身竞选轮值主席国的申请遭到拒绝，因此此前一直反对由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任未来四年轮值主席国的折中方案，指责这一安排未能顾及格鲁吉亚的利益。
+*2026-12-27 10:02｜RFI - 法国国际广播电台*
 
-格鲁吉亚最终放弃反对，使各方得以达成共识。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
-格鲁吉亚驻奥地利大使馆在社交平台X上表示：“格鲁吉亚展现了负责任和建设性的态度，同意欧安组织未来四年的轮值主席国安排，并同意成立一个专门工作组，推动建立按国名字母顺序轮任主席国的机制。”
+（法新社加德满都27日电） 尼泊尔警方表示，1架直升机今天在尼泊尔东部坠毁，机上包含飞行员在内的4人全数罹难。
 
-標籤：欧洲、政治、瑞士
+发表时间： 27/12/2026 - 11:02
+
+尼泊尔飞安纪录欠佳，过去数十年陆续发生多起小型飞机与直升机坠毁事故，造成人员丧命。
+
+尼泊尔多拉卡区（Dolakha）官员阿雅尔（Ramesh Aryal）表示，西姆里克航空（Simrik Air）1架直升机原订飞往区内1座水力发电厂，却在比古村（Bigu）坠毁。多拉卡区接壤中国西藏自治区。
+
+多拉卡区警方发言人卡德卡（Santosh Kumar Khadka）在案发现场告诉法新社：「我们已在塔马科西河（Tamakoshi River）河岸寻获全部4具罹难者遗体。」
+
+西姆里克航空总经理约希（Muralidhar Joshi）表示，这架直升机载有3名水力发电工程师和部分建材。
+
+加德满都机场救援协调中心（Rescue Coordination Centre）官员坎乃尔（Pramila Khanal）表示，事故详情及坠机原因尚不清楚。
 
 
 ---
@@ -314,57 +350,39 @@ Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY S
 
 
 ---
-### 美国出手协助多明尼加扣押运油船　阻止燃料运往古巴
+### 欧安组织成员国就未来四年轮值主席国安排达成共识
 
-*2026-12-27 05:02｜RFI - 法国国际广播电台*
+*2026-12-26 21:31｜更新：2026-12-26 21:32｜安娜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
+欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。
 
-（法新社圣多明哥26日电） 多明尼加共和国工业部今天表示，该国已在美国协助下扣押1艘运载燃料、原定驶往古巴的船只。近期华府正对古巴加强施压。
+发表时间： 26/12/2026 - 22:31 更改时间： 26/12/2026 - 22:32
 
-发表时间： 27/12/2026 - 06:02
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb5fac58a-0173-11f2-97bc-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T211514Z-1969814075-RC2H0PAQJ0J1-RTRMADP-3-OSCE-CHAIR.jpg&q=75"></div><p align="center"><em>33rd OSCE Ministerial Council in Lugano</em></p>
 
-法新社报导，古巴今年初以来面临柴油短缺，不仅冲击国内经济，还造成长时间停电。
+33rd OSCE Ministerial Council in Lugano via REUTERS - MICHAEL BUHOLZER
 
-多明尼加工业部表示，当局扣押的货物包括10个货柜，共装有约26万5000公升柴油。这次行动是在美国政府机关协助下执行。
+欧安组织是世界上最大的区域性安全组织，拥有57个成员国，也是为数不多的俄罗斯与乌克兰及西方国家共同参与的国际论坛之一。
 
-今年1月，美国几乎阻断有石油输入古巴的管道，并持续施压，企图切断哈瓦那（Havana）的燃料供应，迫使古巴政府屈服。
+由于在乌克兰战争问题上存在分歧，欧安组织成员国此前一直未能就接替瑞士担任轮值主席国的人选达成一致。瑞士的任期将于12月底届满。
 
-工业部指出，遭扣押船只悬挂葛摩联邦（Comoros）国旗，事发当时已进入多明尼加海纳港（Haina），申报目的地则是古巴。
+欧安组织成员国周六在奥地利首都维也纳举行会议，最终不仅就下一任轮值主席国达成共识，还确定了未来四年的轮值主席国安排。
 
-这次扣押行动前，美国总统川普表示正考虑对古巴采取军事行动。
+瑞士外交部长卡西斯在社交平台X上表示：“常设理事会已批准有关挪威（2027年）、阿塞拜疆（2028年）、奥地利（2029年）和亚美尼亚（2030年）担任轮值主席国的提议。”他强调，这是“确保欧安组织未来四年工作连续性和行动能力的一项重大进展”。
 
-华府自2025年8月起在加勒比海维持军事部署，名义上是为打击区域毒品走私，这项部署行动也为美军今年1月逮捕委内瑞拉总统马杜洛（Nicolas Maduro）创造有利条件。
+卡西斯表示，这项决定草案现已进入为期五天的所谓“默许程序”。如果欧安组织57个成员国均未提出异议，该决定将于12月31日正式获得通过。
 
-马杜洛是古巴总统狄亚士－卡奈（Miguel Diaz-Canel）及多位前任总统的亲密盟友，过去也向古巴供应石油。马杜洛被捕后，华府禁止委国向古巴供油。
+12月初，欧安组织在瑞士卢加诺举行年度峰会，但成员国未能就轮值主席国安排达成任何协议。
 
-美国本月22日开始在古巴东南岸的关达那摩湾（Guantanamo Bay）海军基地附近举行军事演习。
+经过数周的外交斡旋，应美国、法国、德国和英国等国的请求，挪威表示愿意于2027年接任轮值主席国。俄罗斯也表示不会提出反对，但格鲁吉亚周二阻止了协议的达成。
 
-美国海军「赫舍尔．伍迪．威廉斯号」（USS Hershel "Woody" Williams）近日在距离古巴海岸不到20公里的海域航行。飞航资料则显示，近20架空中加油机已从美国各地调往佛罗里达州，当地距离古巴仅约145公里。
+格鲁吉亚自身竞选轮值主席国的申请遭到拒绝，因此此前一直反对由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任未来四年轮值主席国的折中方案，指责这一安排未能顾及格鲁吉亚的利益。
 
+格鲁吉亚最终放弃反对，使各方得以达成共识。
 
----
-### 欧安组织动荡不已 挪威接任轮值主席国
+格鲁吉亚驻奥地利大使馆在社交平台X上表示：“格鲁吉亚展现了负责任和建设性的态度，同意欧安组织未来四年的轮值主席国安排，并同意成立一个专门工作组，推动建立按国名字母顺序轮任主席国的机制。”
 
-*2026-12-27 03:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社日内瓦26日电） 欧洲安全暨合作组织（OSCE）轮值主席国瑞士今天表示，已就未来领导层达成协议，挪威将于2027年接任主席国，其后依序由亚塞拜然、奥地利与亚美尼亚接力。
-
-发表时间： 27/12/2026 - 04:32
-
-瑞士表示，在成员国致力处理因俄罗斯对乌克兰发动战争而引发的严重分歧之际，深陷危机的安全论坛欧安组织，已就未来领导层达成协议。
-
-瑞士外交部长凯西斯（Ignazio Cassis）今天晚间在社群平台X表示，经过在维也纳进行的会谈后，挪威将于2027年领导欧安组织，其后依序由亚塞拜然、奥地利与亚美尼亚轮值。
-
-欧安组织拥有57个成员国，是全球最大的区域安全组织。美国是其中成员，俄罗斯与乌克兰亦是。
-
-瑞士任期于12月届满之际，成员原先一直无法就下任轮值主席国达成共识。乔治亚先前申请担任主席国遭拒后，一直阻挠协议达成。
-
-协议达成后，乔治亚驻维也纳大使馆在X上表示：「乔治亚展现负责且具建设性态度，支持此一欧安组织的4年主席国方案。」
-
-凯西斯表示，这项协议若无成员国异议，将于12月31日生效，这是「确保欧安组织在未来4年维持延续性与行动能力的重大一步」。
+標籤：欧洲、政治、瑞士
 
 
 ---
@@ -376,7 +394,7 @@ Aftermath of a Russian airstrike in Zaporizhzhia via REUTERS - STATE EMERGENCY S
 
 发表时间： 26/12/2026 - 22:28 更改时间： 26/12/2026 - 22:28
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/40e054e0-0173-11f2-94d8-93f4f5b28d02/w:1024/p:16x9/2026-12-25T122207Z-132306580-RC2DEPA1R985-RTRMADP-3-HEALTH-EBOLA-CONGO-CHRISTMAS.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40e054e0-0173-11f2-94d8-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T122207Z-132306580-RC2DEPA1R985-RTRMADP-3-HEALTH-EBOLA-CONGO-CHRISTMAS.jpg&q=75"></div><p align="center"><em>Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni</em></p>
 
 Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Beni REUTERS - Gradel Muyisa Mumbere
 
@@ -412,7 +430,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:58
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/75f195ca-ebdb-11f1-acc1-1991d4929b54/w:1024/p:16x9/AP26285558238982.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F75f195ca-ebdb-11f1-acc1-1991d4929b54%2Fw%3A1024%2Fp%3A16x9%2FAP26285558238982.jpg&q=75"></div><p align="center"><em>2026年10月12日，民众参观巴黎车展上的比亚迪展位。</em></p>
 
 2026年10月12日，民众参观巴黎车展上的比亚迪展位。 AP Photo/Thibault Camus - Thibault Camus
 
@@ -458,7 +476,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:56
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2286102c-f997-11f1-bbdb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg&q=75"></div><p align="center"><em>资料图片</em></p>
 
 资料图片 REUTERS - Dado Ruvic
 
@@ -482,7 +500,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 19:39 更改时间： 26/12/2026 - 19:44
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/55373404-bc45-11f1-857b-852b23529bb9/w:1024/p:16x9/images-296.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F55373404-bc45-11f1-857b-852b23529bb9%2Fw%3A1024%2Fp%3A16x9%2Fimages-296.jpg&q=75"></div><p align="center"><em>资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。</em></p>
 
 资料图片：中国金融监管部门出台房地产融资新举措，中国金融监管部门发布了五项房地产融资试点措施。 © Facebook
 
@@ -512,7 +530,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 17:23
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/63b6a756-0148-11f2-8b7c-93f4f5b28d02/w:1024/p:16x9/le-g%C3%A9n%C3%A9ral-Chanane-Issakha-Acheikh-porte-parole-de-l-arm%C3%A9e-tchadienne-25-12-2026.png?w=800&ssl=1&quality=75"></div><p align="center"><em>乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F63b6a756-0148-11f2-8b7c-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2Fle-g%25C3%25A9n%25C3%25A9ral-Chanane-Issakha-Acheikh-porte-parole-de-l-arm%25C3%25A9e-tchadienne-25-12-2026.png&q=75"></div><p align="center"><em>乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日</em></p>
 
 乍得军队发言人沙纳内·伊萨卡·阿谢赫（Chanane Issakha Acheikh）将军周五晚间在国家电视台表示，“我们悼念56名在荣誉战场上牺牲的烈士；另有145人受伤，其中3人伤势严重。2026年12月25日 © Reuters 视频截图
 
@@ -558,7 +576,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 14:17 更改时间： 26/12/2026 - 14:18
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/876be98c-012e-11f2-8630-b345180e84f4/w:1024/p:16x9/AP25097602511866-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F876be98c-012e-11f2-8630-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP25097602511866-1.jpg&q=75"></div><p align="center"><em>2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片）</em></p>
 
 2025年4月7日星期一，俄罗斯远东太平洋沿岸城市符拉迪沃斯托克（海参崴）的商业海港集装箱码头。（美联社照片） AP
 
@@ -580,7 +598,7 @@ Christmas gifts bring cheer to children at Ebola treatment centre in Congo's Ben
 
 发表时间： 26/12/2026 - 16:45
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2a5cac80-0143-11f2-8f28-216aed18483f/w:1024/p:16x9/Pantin-jumelles-2026-12-24.png?w=800&ssl=1&quality=75"></div><p align="center"><em>L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2a5cac80-0143-11f2-8f28-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FPantin-jumelles-2026-12-24.png&q=75"></div><p align="center"><em>L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre.</em></p>
 
 L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a été mis en examen pour meurtre et tentatives de meurtre, ce samedi 26 décembre. © media_express
 
@@ -614,7 +632,7 @@ L’homme suspecté d’avoir défenestré les jumelles de 3 mois à Pantin a é
 
 发表时间： 26/12/2026 - 13:59
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/91f54ae0-012b-11f2-a07f-dda51d11c6f2/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F91f54ae0-012b-11f2-a07f-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg&q=75"></div><p align="center"><em>2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。</em></p>
 
 2026年12月24日，古巴海岸附近海域，美国海军军舰赫歇尔·伍迪·威廉姆斯号（USS Hershel "Woody” Williams）在航行中。此图截取自一段视频。 Scott Sanfilippo via REUTERS - Scott Sanfilippo
 
@@ -720,6 +738,78 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 
 ---
+### 法国世界报 - 中国的反腐斗争永无止境
+
+*2026-12-27 09:52｜艾娃*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
+
+发表时间： 27/12/2026 - 10:52
+
+《以色列：政府渴望与过去决裂》是周二出版的法国世界报的头版头条，指出加迪·艾森科特政府上任仅数日，便发布了一系列与前任内塔尼亚胡政策截然不同的声明。周一，政府批准成立一个调查2023年10月7日哈马斯袭击以色列事件及后续冲突的j委员会，而这位前总理一直拒绝这样做。新任国家安全部长亚伊尔·戈兰希望将打击被占领的西岸地区的定居者暴力作为其工作重点之一。欧洲方面对这些初步声明表示欢迎，但仍希望保持压力，并且不打算撤回制裁威胁。而一群知识分子在《世界报》发表评论文章，呼吁在巴勒斯坦举行自由选举。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5508ebc6-eab2-11f1-bd22-77d069279b82%2Fw%3A1024%2Fp%3A16x9%2F2026-11-27T064049Z-1774773498-RC2JJ6AQ6YTD-RTRMADP-3-CHINA-POLITICS.jpg&q=75"></div><p align="center"><em>资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。</em></p>
+
+资料照片。2024年3月11日，在中国北京人民大会堂举行的全国人民代表大会闭幕式上，上海市委书记陈吉宁从中国国家主席习近平身旁走过。 REUTERS - Tingshu Wang
+
+《中国的反腐斗争永无止境》是世界报发表的一篇专栏文章，指出虽然中国已有98.3万人因贪腐受到制裁，增幅超过10%，但清洗仍然是清除党内敌对派系的主要手段。
+
+12月9日周三上午在被执行死刑前，69岁的杨有林与亲人见了最后一面。这位南京的高级官员因在担任南京开发区经理期间贪污巨额资金而被判处死刑。在长达三十年的行政晋升过程中，他被控累计收受贿赂22亿元人民币。
+
+文章指出，中国法院很少对贪污案件判处死刑。通常情况下，严重的腐败案件会被判处“死缓”，即两年后改为无期徒刑。然而，杨有林是少数因贪污超过10亿元人民币而被定罪的官员之一。他曾掌控建筑许可证的发放，他被指控在2012年至2014年担任高新技术产业开发区副区长的期间挪用人民币1200万元。2023年，他通过向其秘密控制的公司发放贷款洗钱100万元人民币。
+
+然而，公开这类案件是一把双刃剑。它表明，习近平在2012年11月就任党和国家领导人后不久发起的反腐运动并未减弱。但同时也表明，近15年后，腐败问题仍然没有得到彻底解决，中国的反腐斗争远未结束。据中央纪委的统计，仅2025年，有98.3万人受到纪律处分，比上年增长10.6%。
+
+这些数字持续攀升，凸显了当局整顿内部的决心。中国领导人反复强调说：“我们必须反躬自省”。继今年1月军方最高指挥官张又侠下台后，11月底上海市委书记陈吉宁被撤职，再次震动了中共内部。
+
+到目前为止，对此举的解释尚未给出。文章认为很可能是为了2027年秋季召开的中共二十一次大做准备，这加剧了党内的权力斗争。习近平预计届时将连任，再干五年，但围绕总书记的高层职位之争可能会让一些老问题浮出水面。10月底，376名中央委员中有四分之一缺席了召开的二十届五中全会。
+
+这些事件也提醒人们，清洗运动的政治化趋势仍在持续。历史上，在没有选举的情况下，清洗一直是清除中共党内派系的主要手段。然而，矛盾的是，这些案例反而凸显了腐败问题的顽固性。持续不断的清洗运动在国家和政党内都营造了一种恐惧氛围。高档酒类、名牌钢笔和餐饮消费的下降，就是这种恐惧氛围的切实体现。
+
+文章最后写道，腐败的持续存在也凸显了这种做法的局限性。在新加坡和香港，自上世纪70年代以来，打击这种弊病的措施之一是提高公务员的薪资，而北京却极不愿这样做，这是为了避免让普通民众觉得党在剥削他们。地方债务也削弱了当地政府支付奖金的能力，而这些奖金原本是为了提高公务员职业吸引力的。最后一点，对地方媒体和网络内容的更严格控制，正在进一步压缩中国记者为揭露地方弊端而开辟的空间。如果出现问题，党希望独自解决。
+
+標籤：中国、政治、法国世界报
+
+
+---
+### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月27日第一次播音 北京时间6点至7点
+
+*2026-12-26 23:31｜更新：2026-12-26 23:32*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+
+第一次播音 北京时间 06:00-07:00 © RFI
+
+標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
+
+
+---
+### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月26日第二次播音 北京时间19-20点
+
+*2026-12-26 12:18｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbf0f7618-0ec6-11ea-80cc-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音（一小时） 北京时间 19:00-20:00</em></p>
+
+第二次播音（一小时） 北京时间 19:00-20:00 RFI
+
+第二次播音 2026年12月25日 北京时间19点-20点
+
+第二次播音 2026年12月24日 北京时间19点-20点
+
+第二次播音 2026年12月23日 北京时间19点-20点
+
+第二次播音 2026年12月22日 北京时间19点-20点
+
+第二次播音 2026年12月20日 北京时间19点-20点
+
+標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
+
+
+---
 ### 法国报纸摘要 - 费加罗报：“一场徒劳的革命....前红卫兵丁学良的自白”
 
 *2026-12-26 12:12｜更新：2026-12-26 12:12｜林兰*
@@ -758,123 +848,17 @@ X平台视频截图：湖南韶山毛泽东广场 2026年12月25日 © resoundne
 
 
 ---
-### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月27日第一次播音 北京时间6点至7点
-
-*2026-12-26 23:31｜更新：2026-12-26 23:32*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84a2951c-7471-11ea-b63e-005056bff430/w:1024/p:16x9/1e%20tranche.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
-
-第一次播音 北京时间 06:00-07:00 © RFI
-
-標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
-
-
----
-### 第二次播音 19:00 - 20:00（北京时间） - 法广2026年12月26日第二次播音 北京时间19-20点
-
-*2026-12-26 12:18｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbf0f7618-0ec6-11ea-80cc-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fdi_er_ci_bo_yin_wb19272-rfi-cn-20100414_cartouche.jpg&q=75"></div><p align="center"><em>第二次播音（一小时） 北京时间 19:00-20:00</em></p>
-
-第二次播音（一小时） 北京时间 19:00-20:00 RFI
-
-第二次播音 2026年12月25日 北京时间19点-20点
-
-第二次播音 2026年12月24日 北京时间19点-20点
-
-第二次播音 2026年12月23日 北京时间19点-20点
-
-第二次播音 2026年12月22日 北京时间19点-20点
-
-第二次播音 2026年12月20日 北京时间19点-20点
-
-標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
-
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月2 6日第一次播音 北京时间6点至7点
 
 *2026-12-25 23:18*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/84a2951c-7471-11ea-b63e-005056bff430/w:1024/p:16x9/1e%20tranche.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F84a2951c-7471-11ea-b63e-005056bff430%2Fw%3A1024%2Fp%3A16x9%2F1e%2520tranche.JPG&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 © RFI
 
 標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
-
-
----
-### 要闻分析 - 俄罗斯军机涉嫌在芬兰湾上空侵犯芬兰领空，芬兰空军击落疑似俄罗斯导弹
-
-*2026-12-25 22:40｜安东尼*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div>
-
-发表时间： 25/12/2026 - 23:40
-
-芬兰与俄罗斯关系紧张。芬兰国防部在一份声明中表示，周五傍晚，一架俄罗斯军机涉嫌在芬兰湾上空侵犯芬兰领空。另外， 芬兰总统亚历山大·斯图布（Alexander Stubb）周五表示，芬兰空军本周击落的一个物体很可能是一枚携带爆炸物的俄罗斯导弹。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc044e900-0ec6-11ea-9859-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75"></div><p align="center"><em>要闻分析</em></p>
-
-要闻分析 RFI
-
-芬兰总统在新闻发布会上表示，在芬兰中部被击落的那个物体“极有可能是俄罗斯的Kh-101巡航导弹，且内部装有爆炸物”。
-
-他形容此次事件“非常严重且罕见”，但补充道：“我们没有理由认为这是一起针对芬兰的蓄意行为。”
-
-法新社报道，芬兰空军司令蒂莫·赫拉宁（Timo Herranen）少将在新闻发布会上透露，在相关物体进入芬兰领空之前，圣彼得堡地区的空中交通管制部门曾向芬兰发出过警告。
-
-据芬兰边防警卫队称，此次侵犯领空事件持续了约35分钟。芬兰F/A-18“大黄蜂”战斗机紧急升空进行追踪，并在芬兰中部皮赫蒂普达斯（Pihtipudas）市附近的乡村上空将其击落。
-
-芬兰外交部长埃琳娜·瓦尔托宁（Elina Valtonen）在社交媒体上宣布，她已召见俄罗斯大使，要求“俄罗斯当局就12月23日发生的严重且罕见的侵犯芬兰领空事件作出解释”。
-
-芬兰总理佩特里·奥尔波（Petteri Orpo）表示：“俄罗斯在乌克兰发动的侵略战争已波及我们的邻近地区，并导致了此类鲁莽而危险的局面。”
-
-作为乌克兰的坚定支持者，芬兰与俄罗斯拥有长达1340公里的边界。此前，芬兰曾多次抱怨俄罗斯无人机侵犯其领空，但此前尚未涉及导弹。
-
-斯图布表示，他已与其他国家政府取得联系，芬兰边防部门也已与俄罗斯相关部门进行了沟通。
-
-芬兰的盟友纷纷谴责这一侵犯行为。北约秘书长马克·吕特（Mark Rutte）称这是由俄罗斯对乌克兰发动的战争所引发的“又一起危险事件”。
-
-欧盟外交与安全政策高级代表卡娅·卡拉斯（Kaja Kallas）则谴责了莫斯科的“鲁莽挑衅”。
-
-当法新社（AFP）就此事询问克里姆林宫发言人德米特里·佩斯科夫（Dmitry Peskov）时，他在周四表示，在“进行适当调查”之前，他不会发表评论。
-
-芬兰的盟友谴责了俄罗斯，指出其针对乌克兰的战争正导致安全事件频发。
-
-法国外交部发言人谴责了俄罗斯的“不负责任行为”，并补充称，法国“决心加大施压，以削弱其战争能力并制止其敌对行动”。
-
-欧盟外交与安全政策高级代表卡拉斯（Kallas）表示：“这是莫斯科一系列日益频繁的鲁莽挑衅行为中的最新一起。”
-
-她称赞了芬兰“迅速而果断的反应”，英国、法国和德国也表达了同样的看法。
-
-英国外交大臣埃德·米利班德（Ed Miliband）在社交平台X上写道：“俄罗斯的鲁莽行径必须停止。我们对芬兰、乌克兰以及所有北约盟友的支持绝不会动摇。”
-
-德国外交政策专家约翰·瓦德普尔（Johann Wadephul）在社交媒体上写道，芬兰和北约正保持“高度警惕，随时准备做出回应”。
-
-在俄罗斯入侵乌克兰后，芬兰于2023年加入了北约。今年，已有数架与这场战争有关的无人机误入芬兰领土。
-
-乌克兰外交部长安德里·西比哈（Andriy Sybiha）表示，乌克兰愿分享其“独特的战场经验”，以帮助芬兰加强防空能力。
-
-芬兰本月已宣布将采购一套新的反无人机系统。
-
-芬兰政府本周还宣布，芬兰的防空系统将于2027年初整合至北约的通用作战系统中，这将有助于北约加强对外部威胁的追踪能力。
-
-今年，芬兰已多次经历与这场战争相关的安全警报，其中包括无人机侵犯领空事件。
-
-本月，芬兰情报机构（SUPO）指责俄罗斯特工部门试图“劫持”芬兰负责外交与安全政策的政府官员所使用的Signal即时通讯账号。
-
-11月，一架乌克兰无人机在芬兰湾击中了一艘俄罗斯军舰。芬兰湾是波罗的海最东端的海湾，也是俄罗斯的一条重要海上航道。
-
-同一月份，一艘名为“斯巴达2号”（Sparta II）的俄罗斯货船在海湾地区遭到了乌克兰无人机的袭击；该船当时正处于乌克兰和美国的制裁之下，据信载有军事装备。
-
-標籤：芬兰、国际、要闻分析
 
 
 ---
@@ -1041,38 +1025,6 @@ Reagan National Defense Forum at Air Force One Pavilion in Simi Valley REUTERS -
 报告还提出一项包含十点措施的行动计划，要求整合针对中国的网络和情报行动，并进一步运用美国的网络能力，维护和推进美国在西半球各地的利益。
 
 標籤：美国、中国、人工智能、科技、美洲
-
-
----
-### 伊朗称在美国封锁下仍允许中国船只通过霍尔木兹海峡
-
-*2026-12-25 21:39｜安娜*
-
-伊朗议会议长卡利巴夫表示，尽管美国实施海上封锁，伊朗仍允许中国船只通过具有战略重要性的霍尔木兹海峡。
-
-发表时间： 25/12/2026 - 22:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9a98b89c-00ab-11f2-8ad6-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg&q=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
-
-Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Razieh Poudat/ISNA
-
-法新社援引伊朗官方媒体25日报道，卡利巴夫在伊朗接受中国媒体采访时表示：“由于美国实施封锁，大量中国船只在海湾地区遭遇困难，其中包括中国船东拥有的船只、配有中国船员的船只以及运载中国货物的船只。”
-
-卡利巴夫在伊朗国家电视台播出的这段采访中表示：“我们采取了特别措施，为这些船只通行提供便利，使其能够安全通过霍尔木兹海峡。”
-
-自2月底战争爆发以来，伊朗大幅限制霍尔木兹海峡的船舶通行。全球通常约有五分之一的石油和液化天然气出口经由这一海峡运输。
-
-伊朗要求船只沿指定航线通行，并计划征收通行费，以支付包括环境保护在内的各项服务费用。
-
-伊朗已对多艘未经其许可通过霍尔木兹海峡的船只采取攻击行动。
-
-作为回应，美国对伊朗港口实施封锁，宣布一系列经济制裁措施，并组建一支旨在阻断伊朗陆路交通通道的部队。
-
-同时担任伊朗对美谈判代表团团长的卡利巴夫强调了德黑兰与北京关系的战略意义。
-
-他表示：“鉴于两国关系所达到的水平，我们并非仅仅讨论一两个孤立的问题，而是要采取全面、协调一致的战略行动，以实现涵盖多个方面的目标。”他并强调：“我们与中国拥有共同的利益、共同的朋友和共同的敌人。”
-
-標籤：伊朗、中国、美国
 
 
 ---
@@ -1332,6 +1284,38 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 
 ---
+### 伊朗称在美国封锁下仍允许中国船只通过霍尔木兹海峡
+
+*2026-12-25 21:39｜安娜*
+
+伊朗议会议长卡利巴夫表示，尽管美国实施海上封锁，伊朗仍允许中国船只通过具有战略重要性的霍尔木兹海峡。
+
+发表时间： 25/12/2026 - 22:39
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9a98b89c-00ab-11f2-8ad6-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T181208Z-959225504-RC237PANVP6E-RTRMADP-3-IRAN-CRISIS-HORMUZ.jpg&q=75"></div><p align="center"><em>Vessels in the Strait of Hormuz near the beach of Bandar Abbas</em></p>
+
+Vessels in the Strait of Hormuz near the beach of Bandar Abbas via REUTERS - Razieh Poudat/ISNA
+
+法新社援引伊朗官方媒体25日报道，卡利巴夫在伊朗接受中国媒体采访时表示：“由于美国实施封锁，大量中国船只在海湾地区遭遇困难，其中包括中国船东拥有的船只、配有中国船员的船只以及运载中国货物的船只。”
+
+卡利巴夫在伊朗国家电视台播出的这段采访中表示：“我们采取了特别措施，为这些船只通行提供便利，使其能够安全通过霍尔木兹海峡。”
+
+自2月底战争爆发以来，伊朗大幅限制霍尔木兹海峡的船舶通行。全球通常约有五分之一的石油和液化天然气出口经由这一海峡运输。
+
+伊朗要求船只沿指定航线通行，并计划征收通行费，以支付包括环境保护在内的各项服务费用。
+
+伊朗已对多艘未经其许可通过霍尔木兹海峡的船只采取攻击行动。
+
+作为回应，美国对伊朗港口实施封锁，宣布一系列经济制裁措施，并组建一支旨在阻断伊朗陆路交通通道的部队。
+
+同时担任伊朗对美谈判代表团团长的卡利巴夫强调了德黑兰与北京关系的战略意义。
+
+他表示：“鉴于两国关系所达到的水平，我们并非仅仅讨论一两个孤立的问题，而是要采取全面、协调一致的战略行动，以实现涵盖多个方面的目标。”他并强调：“我们与中国拥有共同的利益、共同的朋友和共同的敌人。”
+
+標籤：伊朗、中国、美国
+
+
+---
 ### 英国国王查尔斯三世圣诞致辞呼吁不要让科技掩盖人性
 
 *2026-12-25 21:44｜安娜*
@@ -1340,7 +1324,7 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 发表时间： 25/12/2026 - 22:44
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/4a521526-00ac-11f2-b64a-216aed18483f/w:1024/p:16x9/2026-12-23T222748Z-1960190362-RC2YDPAQB3J8-RTRMADP-3-BRITAIN-ROYALS-KING.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>King's Christmas broadcast</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4a521526-00ac-11f2-b64a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T222748Z-1960190362-RC2YDPAQB3J8-RTRMADP-3-BRITAIN-ROYALS-KING.jpg&q=75"></div><p align="center"><em>King's Christmas broadcast</em></p>
 
 King's Christmas broadcast via REUTERS - Aaron Chown
 
@@ -1372,7 +1356,7 @@ King's Christmas broadcast via REUTERS - Aaron Chown
 
 发表时间： 25/12/2026 - 22:50
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3a507bb2-00ad-11f2-8ca7-b345180e84f4/w:1024/p:16x9/2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3a507bb2-00ad-11f2-8ca7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T222537Z-1220935844-RC2LEPANR21B-RTRMADP-3-CHRISTMAS-SEASON-USA-TRAVEL.jpg&q=75"></div><p align="center"><em>A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey</em></p>
 
 A board displays delayed and cancelled flights during holiday travel season at Newark International Airport in Newark, New Jersey REUTERS - Eduardo Munoz
 
@@ -1520,7 +1504,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 20:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f4d4e8b0-fee6-11f1-917a-216aed18483f/w:1024/p:16x9/AP26357548312890.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff4d4e8b0-fee6-11f1-917a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26357548312890.jpg&q=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
 
 芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。 © llmavoimat via AP摄影
 
@@ -1552,7 +1536,7 @@ A board displays delayed and cancelled flights during holiday travel season at N
 
 发表时间： 25/12/2026 - 19:08 更改时间： 25/12/2026 - 23:39
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8fc41ca4-f327-11f1-a0ef-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg&q=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
 
 美国国防部长赫格塞斯（Pete Hegseth） REUTERS - Evelyn Hockstein
 
@@ -1591,58 +1575,6 @@ A board displays delayed and cancelled flights during holiday travel season at N
 随着新一届国会明年1月展开工作，赫格塞斯将面对民主党针对战争决策、军事损失及财政开支的密集质询，而国防预算能否通过，以及两党如何处理伊朗战争，也将成为特朗普政府的重要政治考验。
 
 標籤：美国、政治
-
-
----
-### 塞尔维亚总统大选前瞻：选民要将权力都交给学生名单
-
-*2026-12-25 17:19｜古莉*
-
-塞尔维亚本周日举行总统选举，热门候选人是“学生名单”推举的一名前化学教授。这次总统选举的背景是12月12日一家军火厂发生原因尚未查明的大爆炸，造成至少20人死亡，数百人受伤，震惊了全国。
-
-发表时间： 25/12/2026 - 18:19
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
-
-塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
-
-据法新社报道，学生名单支持的化学教授拉多米尔·赛契奇（Radomir Saičić）被视为总统热门人选，65岁的他曾投身学术界，后转入政坛。他承诺若当选将“打击犯罪和黑手党”。
-
-塞尔维亚选民之所以要在周日再次投票，是因为该国政坛的核心人物，前总统亚历山大·武契奇（Aleksandar Vucic）缩短了自己的任期，并试图竞选总理一职，但最终未能如愿。
-
-而且，武契奇领导的塞尔维亚进步党（SNS）既未推出任何候选人与学生名单推举的赛契奇竞争，也未发布任何投票指导意见。
-
-现任内政部长伊维察·达契奇和商人博戈柳布·卡里奇虽已加入竞选，但鉴于当前社会普遍呼吁变革的氛围，他们获胜的希望被指微乎其微。
-
-自2024年火车站雨篷坍塌造成16人死亡引发近两年的反腐败示威以来，塞尔维亚人打算将议会和总统的全部权力都移交给学生名单。
-
-尽管所有候选人都因本月12日贝尔格莱德附近巴里克镇炸药厂的致命大爆炸而暂停了竞选活动，但分析人士拉萨·内德尔耶科夫（Rasa Nedeljekov）不认为这场灾难会对投票率产生影响。
-
-这位独立选举监督机构CRTA的专家告诉法新社，“这场灾难盖过了一切，因为必须紧急救助受灾的人”。“大多数人仍然处于震惊之中，并且非常担忧”。
-
-法新社报道说，在这个拥有650万人口的巴尔干国家街头，几乎看不到印有候选人肖像的横幅和海报。
-
-25岁的选民奥利维拉·尼科利奇在首都表示：“任何铺张的竞选活动都会显得不合时宜”。
-
-炸药厂的爆炸事件使该国外交政策问题重新成为焦点，尤其是塞尔维亚力图在与俄罗斯的关系和加入欧盟的雄心之间维持的微妙平衡。
-
-尽管在塞尔维亚的政治体系中，外交政策由政府主导，但国家元首同时也是军队总司令，并拥有外交特权。
-
-贝尔格莱德正处于莫斯科与西方之间紧张局势的中心。《纽约时报》周二报道称，初步证据表明俄罗斯军事情报部门涉嫌参与了针对该工厂的无人机袭击。
-
-巴里克（Baric）炸药厂作为欧洲首批TNT生产商之一，在塞尔维亚国防工业的供应链中占据核心地位；自2025年以来，俄罗斯情报部门一直指控塞尔维亚向乌克兰提供武器。
-
-莫斯科否认与此有任何牵连，塞尔维亚当局尚未查明爆炸原因，向西方寻求援助。
-
-此次危机发生之际，塞尔维亚正经历政治动荡期，这削弱了其在国际舞台上的地位。
-
-除了周日的总统选举外，学生名单”推举的经济学家德扬·索斯基奇周三被任命组建政府一事，也让人得以一窥该国未来的发展方向。
-
-59岁的德扬·索斯基奇支持通过改革使本国更接近欧洲标准，但反对对俄罗斯实施制裁。
-
-人们正期待他即将公布的内阁名单，应有助于稳定国家局势，并结束长达数月的政治动荡。
-
-標籤：塞尔维亚、选举、国际
 
 
 ---
@@ -1762,36 +1694,68 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 
 ---
-### 中国考虑停止出口稀土—— 德国汽车业可能受影响
+### 要闻分析 - 俄罗斯军机涉嫌在芬兰湾上空侵犯芬兰领空，芬兰空军击落疑似俄罗斯导弹
 
-*2026-12-24 18:25｜柏林特约记者 丹兰*
+*2026-12-25 22:40｜安东尼*
 
-据德国《焦点》周刊报道，美国试图限制中国获取高性能人工智能芯片。北京可能采取的反制措施，也可能波及德国汽车制造商。投资者已经开始在股市中感受到相关影响。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
-发表时间： 24/12/2026 - 19:25
+发表时间： 25/12/2026 - 23:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9bf527e0-1204-11ea-80ac-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fterres_rares_rfi_0.jpg&q=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
+芬兰与俄罗斯关系紧张。芬兰国防部在一份声明中表示，周五傍晚，一架俄罗斯军机涉嫌在芬兰湾上空侵犯芬兰领空。另外， 芬兰总统亚历山大·斯图布（Alexander Stubb）周五表示，芬兰空军本周击落的一个物体很可能是一枚携带爆炸物的俄罗斯导弹。
 
-存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc044e900-0ec6-11ea-9859-005056a9aa4d%2Fw%3A1024%2Fp%3A16x9%2Fyao_wen_fen_xi_wb161920-rfi-cn-20150123_news-politics_cartouche.jpg&q=75"></div><p align="center"><em>要闻分析</em></p>
 
-据路透社周三援引两名知情人士的消息报道，在与美国的争端中，中国正在考虑大幅收紧稀土出口限制，甚至不排除实施出口禁令。
+要闻分析 RFI
 
-北京方面还在研究，是否对含有中国稀土、但在海外制造的芯片生产设备也实施限制。目前尚不清楚中国是否会采取这些措施，以及哪些国家可能受到影响。
+芬兰总统在新闻发布会上表示，在芬兰中部被击落的那个物体“极有可能是俄罗斯的Kh-101巡航导弹，且内部装有爆炸物”。
 
-引发中国考虑采取上述措施的原因，是美国国会于本周一通过的一项法案。该法案旨在禁止向中国企业出售性能特别强大的美国芯片。这类处理器被用于训练人工智能模型。此前，尽管美国已经实施出口管制，先进的英伟达芯片仍然流入中国，这也是推动新法案出台的原因之一。今后，美国企业将必须追踪芯片的最终流向。此外，美国还希望荷兰和日本进一步限制向中国出售芯片制造设备。
+他形容此次事件“非常严重且罕见”，但补充道：“我们没有理由认为这是一起针对芬兰的蓄意行为。”
 
-美国总统唐纳德·特朗普周二尚未明确表示是否会签署这项法案。据路透社报道，特朗普周三上午在给《华尔街日报》的消息中警告称，可能爆发大规模贸易战。特朗普表示，美国应该只限制英伟达Blackwell这一代芯片以及未来的顶尖型号，而其他所有芯片仍应继续向中国出售。
+法新社报道，芬兰空军司令蒂莫·赫拉宁（Timo Herranen）少将在新闻发布会上透露，在相关物体进入芬兰领空之前，圣彼得堡地区的空中交通管制部门曾向芬兰发出过警告。
 
-周二，英伟达股价在华尔街下跌了4.6%。同一天，评级机构标准普尔下调了该公司的信用评级。新的出口规定对英伟达造成的直接经济损失可能相对有限，因为此前的限制措施已经使该公司基本失去了中国数据中心市场。
+据芬兰边防警卫队称，此次侵犯领空事件持续了约35分钟。芬兰F/A-18“大黄蜂”战斗机紧急升空进行追踪，并在芬兰中部皮赫蒂普达斯（Pihtipudas）市附近的乡村上空将其击落。
 
-但荷兰芯片设备制造商ASML面临的情况则有所不同。ASML生产的设备能够将极其微小的电路图案印制到硅片上。据路透社分析，中国市场约占ASML营业收入的四分之一。美国新的出口规定甚至可能涉及已经售出设备的维护服务。如果ASML因此限制对华供货，公司将面临营业收入下降的风险。但另一方面，如果北京采取反制措施，限制稀土出口，ASML自身也可能缺少重要零部件。
+芬兰外交部长埃琳娜·瓦尔托宁（Elina Valtonen）在社交媒体上宣布，她已召见俄罗斯大使，要求“俄罗斯当局就12月23日发生的严重且罕见的侵犯芬兰领空事件作出解释”。
 
-根据公司年度报告，自2024年以来，ASML一直在为中国可能限制磁体出口做准备。周二，ASML在阿姆斯特丹的股价下跌了3.2%。
+芬兰总理佩特里·奥尔波（Petteri Orpo）表示：“俄罗斯在乌克兰发动的侵略战争已波及我们的邻近地区，并导致了此类鲁莽而危险的局面。”
 
-德国汽车制造商同样依赖中国稀土磁体。稀土是制造高性能永磁体的重要原材料，而这类磁体被广泛应用于许多电动汽车的驱动系统。
+作为乌克兰的坚定支持者，芬兰与俄罗斯拥有长达1340公里的边界。此前，芬兰曾多次抱怨俄罗斯无人机侵犯其领空，但此前尚未涉及导弹。
 
-2025年4月，中国对七种稀土实施出口许可制度。据国际能源署（IEA）称，当时一些汽车制造商不得不减少生产，甚至暂时停产。
+斯图布表示，他已与其他国家政府取得联系，芬兰边防部门也已与俄罗斯相关部门进行了沟通。
 
-德国复兴信贷银行（KfW）对德国的进口数据进行了分析。结果显示：2026年1月至8月，德国从欧盟以外国家进口的稀土中，有97%直接来自中国。这意味着，如果中国进一步收紧稀土出口，德国工业，尤其是汽车制造业，也可能受到明显影响。
+芬兰的盟友纷纷谴责这一侵犯行为。北约秘书长马克·吕特（Mark Rutte）称这是由俄罗斯对乌克兰发动的战争所引发的“又一起危险事件”。
 
-標籤：德国、美国、稀土、汽车、中国
+欧盟外交与安全政策高级代表卡娅·卡拉斯（Kaja Kallas）则谴责了莫斯科的“鲁莽挑衅”。
+
+当法新社（AFP）就此事询问克里姆林宫发言人德米特里·佩斯科夫（Dmitry Peskov）时，他在周四表示，在“进行适当调查”之前，他不会发表评论。
+
+芬兰的盟友谴责了俄罗斯，指出其针对乌克兰的战争正导致安全事件频发。
+
+法国外交部发言人谴责了俄罗斯的“不负责任行为”，并补充称，法国“决心加大施压，以削弱其战争能力并制止其敌对行动”。
+
+欧盟外交与安全政策高级代表卡拉斯（Kallas）表示：“这是莫斯科一系列日益频繁的鲁莽挑衅行为中的最新一起。”
+
+她称赞了芬兰“迅速而果断的反应”，英国、法国和德国也表达了同样的看法。
+
+英国外交大臣埃德·米利班德（Ed Miliband）在社交平台X上写道：“俄罗斯的鲁莽行径必须停止。我们对芬兰、乌克兰以及所有北约盟友的支持绝不会动摇。”
+
+德国外交政策专家约翰·瓦德普尔（Johann Wadephul）在社交媒体上写道，芬兰和北约正保持“高度警惕，随时准备做出回应”。
+
+在俄罗斯入侵乌克兰后，芬兰于2023年加入了北约。今年，已有数架与这场战争有关的无人机误入芬兰领土。
+
+乌克兰外交部长安德里·西比哈（Andriy Sybiha）表示，乌克兰愿分享其“独特的战场经验”，以帮助芬兰加强防空能力。
+
+芬兰本月已宣布将采购一套新的反无人机系统。
+
+芬兰政府本周还宣布，芬兰的防空系统将于2027年初整合至北约的通用作战系统中，这将有助于北约加强对外部威胁的追踪能力。
+
+今年，芬兰已多次经历与这场战争相关的安全警报，其中包括无人机侵犯领空事件。
+
+本月，芬兰情报机构（SUPO）指责俄罗斯特工部门试图“劫持”芬兰负责外交与安全政策的政府官员所使用的Signal即时通讯账号。
+
+11月，一架乌克兰无人机在芬兰湾击中了一艘俄罗斯军舰。芬兰湾是波罗的海最东端的海湾，也是俄罗斯的一条重要海上航道。
+
+同一月份，一艘名为“斯巴达2号”（Sparta II）的俄罗斯货船在海湾地区遭到了乌克兰无人机的袭击；该船当时正处于乌克兰和美国的制裁之下，据信载有军事装备。
+
+標籤：芬兰、国际、要闻分析

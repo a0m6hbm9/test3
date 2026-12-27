@@ -16,14 +16,6 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 ---
 ### Scores injured as pro-Netanyahu protesters clash with Israeli police
 
-*2026-12-27 09:13*
-
-Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
-
-
----
-### Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv
-
 *2026-12-27 07:58*
 
 Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
@@ -35,6 +27,14 @@ Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue unt
 *2026-12-27 09:20*
 
 The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.
+
+
+---
+### Rail passengers urged not to travel as 'extremely busy' services expected
+
+*2026-12-27 11:17*
+
+Services are expected to be "exceptionally busy", rail authorities have said.
 
 
 ---
@@ -54,11 +54,11 @@ Beau Greaves' run to the PDC World Championship third round means she is provisi
 
 
 ---
-### Deluxe albums are keeping us hooked - for better or worse
+### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
 
-*2026-12-27 07:36*
+*2026-12-26 23:51*
 
-Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+How much attention did you pay to what happened in the world over the past seven days?
 
 
 ---
@@ -70,11 +70,11 @@ The unique culinary traditions that have long defined Korean food are becoming h
 
 
 ---
-### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
+### Deluxe albums are keeping us hooked - for better or worse
 
-*2026-12-26 23:51*
+*2026-12-27 07:36*
 
-How much attention did you pay to what happened in the world over the past seven days?
+Artists are adding to albums to keep us listening, but some critics question the quality of the music.
 
 
 ---
@@ -94,22 +94,6 @@ People started pushing at the entrance of the venue, resulting in some falling a
 
 
 ---
-### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
-
-*2026-12-27 08:33*
-
-UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
-
-
----
-### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
-
-*2026-12-26 19:03*
-
-The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
-
-
----
 ### Watch: Landslide captured on CCTV in Indonesia
 
 *2026-12-26 20:33*
@@ -123,6 +107,22 @@ The landslide in the Mandeh area caused power outages and damage to roads and ve
 *2026-12-27 07:13*
 
 A first look at what is dominating Sunday's front page headlines.
+
+
+---
+### US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+
+*2026-12-27 08:33*
+
+UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+
+
+---
+### Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells
+
+*2026-12-26 19:03*
+
+The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
 
 
 ---

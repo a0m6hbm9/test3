@@ -4,19 +4,19 @@
 
 韩联社首尔12月27日电 继韩国大学生举行集会游行后，来自各地的初中和高中生27日在首尔汝矣岛的国会前举行集会，并游行至朝野两大党总部大楼，谴责国会弹劾大法院（最高法院）院长曹喜大。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706610001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122706610001300_P4.jpg&q=75"></div>
 
 12月27日，在首尔汝矣岛的韩国国会前，来自各地的初中生和高中生举行集会，反对国会弹劾大法院院长曹喜大。 韩联社
 
 “12·27青少年校服行进”活动参加者于当天下午2时35分许从首尔地铁国会议事堂站出发，随后途经最大在野党国民力量党总部大楼，游行至执政党共同民主党总部大楼。据主办方估算，以当天下午2时为准，约2100余名学生参加集会，为预先报备人员（1000人）的两倍以上。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706630001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122706630001300_P4.jpg&q=75"></div>
 
 在游行途中，身穿校服的学生们一边挥舞国旗和标牌，一边高喊“立即驳回报复性的弹劾”“由青少年守护课本上的三权分立原则”等口号，并于3时50分许解散。
 
 另外，学生们在游行前发表联合声明称，我们身穿的校服不仅是学生身份的象征，更是作为将在这一国家的宪政秩序下生活下去的下一代国民的庄严证明。我们在学校学过“三权分立”原则，司法部门的独立是宪法第103条明确规定的最后防线。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000600881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000600881_03_i_P4.jpg&q=75"></div>
 
 截至当天，以高丽大学为起点，中央大学、釜山大学、延世大学、西江大学、首尔大学、梨花女子大学、庆熙大学和檀国大学等全国22所高校陆续举行学生大会，表决通过关于谴责国会弹劾大法院院长的决议。本月23日，多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”在首尔新村举行大规模集会，并游行前往国会。（完）
 
@@ -34,7 +34,7 @@
 
 NCT WISH将于1月14日至16日首次在高尺巨蛋开唱。少女时代成员泰妍将于1月15日至17日在KSPO巨蛋举办专场演出。男团ATEEZ将于1月22日至24日在仁川办演唱会，启动新一轮世界巡演。IVE将于1月29日至31日在KSPO巨蛋举办第二轮世巡的安可演唱会，ZEROBASEONE则将于2月5日至7日在高丽大学化汀体育场开启新一轮世巡。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000500881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000500881_06_i_P4.jpg&q=75"></div>
 
 Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图（图片严禁转载复制）
 
@@ -50,7 +50,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 韩联社首尔12月27日电 在圣诞节假期和岁末年初，韩国人出境游需求明显集中在中国、日本等短途航线。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308650001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122308650001300_P4.jpg&q=75"></div>
 
 12月23日，在仁川国际机场第一航站楼出境大厅，等待接受安检的游客排起长龙。 韩联社
 
@@ -58,7 +58,7 @@ Stray Kids（上）和魔力红乐队 JPY娱乐、Live Nation韩国公司供图�
 
 另据“‌黄气球”旅行社发布的统计显示，日本跟团游产品预订量以30.6%的占比位居第一。对大中华地区‌的跟团游需求也扩大，中国大陆‌旅游产品‌预订量同比增加21.8%；台湾‌旅游产品‌预订量同比增加38%。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122308600001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122308600001300_P4.jpg&q=75"></div>
 
 业界预测，随着明年初燃油附加费下调、中国将免签政策延长至2028年底，韩国人出境游有望进一步呈现多元化趋势。一名业界人士表示，中国延长免签政策及旅游基础设施改善等将成为利好因素，韩国人对华旅游目的地正从上海、张家界等既有热门旅游地扩展至青岛、威海、烟台、大连等北部城市。（完）
 
@@ -298,7 +298,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 疑似泄露的信息包括姓名、出生日期、护照号码前三位、部分海关申报记录、随行家属人数以及是否为机组或船舶乘务人员等。关税厅正在调查具体泄露规模及事发经过。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112506720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112506720001300_P4.jpg&q=75"></div>
 
 12月25日，在仁川机场本部海关作业场，海外直购包裹等货物堆积如山。 韩联社
 
@@ -366,7 +366,7 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 
 据韩国外交部介绍，两国外长重申就维护坚如磐石的韩美同盟关系的意志。任雄淳将于下月访问美国华盛顿，同鲁比奥举行会谈，并就落实韩美元首共识、推进韩半岛无核化等事宜进行讨论。任雄淳还解释，韩国对美贸易顺差并非源自不公正贸易等贸易惯性。在18日举行的韩美首脑会谈上，特朗普就韩国对美贸易顺差提出质疑，并谈及驻韩美军撤离可能性。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225001000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225001000881_01_i_P4.jpg&q=75"></div>
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
@@ -434,12 +434,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 李在明呼吁公共机构配合地方迁移计划
@@ -457,12 +451,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -556,12 +544,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 韩总统府：韩美元首会谈推动双边关系获进展
@@ -610,12 +592,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
@@ -633,12 +609,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -677,12 +647,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -740,12 +704,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -767,12 +725,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -799,12 +751,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122705070088100_P2.jpg&q=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -858,12 +804,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲22.99
@@ -871,12 +811,6 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -908,12 +842,6 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -921,12 +849,6 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -945,12 +867,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -976,12 +892,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -989,12 +899,6 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1012,12 +916,6 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -1025,12 +923,6 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1068,12 +960,6 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 2026年12月25日韩国历史上的今天
@@ -1106,12 +992,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 2018年 在距韩朝铁路和公路对接及升级改造项目开工仪式仅剩一天之际，载有30多名韩方相关人士和开工仪式所需物资的车辆由陆路启程赴朝。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 
 ---
 ### 韩国高校学生会要求政界就曹喜大弹劾案作出回应
@@ -1133,12 +1013,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P4.jpg&q=75"></div>
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1184,7 +1058,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 韩联社首尔12月24日电 韩国前总统尹锡悦涉嫌违法接受民调服务案24日迎来终审宣判，尹锡悦被判无罪。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
 
@@ -1192,17 +1066,11 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 今年7月，一审法院认定其中14次属实，相应的2792万韩元民调费用属于政治资金，并判处尹锡悦有期徒刑2年、明泰均有期徒刑1年6个月。但二审法院10月推翻一审判决，判处两人均无罪。二审法院认定，难以将明泰均向尹锡悦夫妇提供的利益视为“财产利益”，以受贿方取得财产利益为前提条件的“政治基金捐赠行为”不成立。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406520001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122406520001300_P4.jpg&q=75"></div>
 
 12月24日，大法院就尹锡悦涉嫌接受民调服务案进行终审宣判。 韩联社/大法院官方优兔截图（图片严禁转载复制）
 
 在此之前，金建希同样因涉嫌违法接受民调服务被另案起诉。大法院全员合议庭于上月19日就此案作出终审判决，判处相关指控不成立。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1258,12 +1126,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
-
 2026年12月24日韩国主要报纸头条新闻
 
 
@@ -1274,7 +1136,7 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 韩联社首尔12月24日电 韩国多所高校学生23日举行大规模集会，谴责国会弹劾大法院（最高法院）院长曹喜大。学生们当天下午从首尔新村出发，游行至国会前，并于晚间结束集会。在历时约6小时的集会和游行中未发生特别的冲突。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323500001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122323500001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔新村，大学生们准备游行前往国会。 韩联社
 
@@ -1284,19 +1146,13 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 另外，在游行之前，联合行动发表题为《民主不该是这样》的联合宣言文，共32所大学总学生会参与。声明指出，将此次弹劾定性为不满判决结果而实施的政治报复，国会不是大法院的上级机构，议席多少不能成为判断法院审判结果的标准。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000200881_04_i_P4.jpg&q=75"></div>
 
 高丽大学毕业生向师弟师妹们提供的餐车 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122321480001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122321480001300_P4.jpg&q=75"></div>
 
 12月23日晚，在首尔西大门区的延世路，“捍卫民主宪政秩序全国大学总学生会联合行动”举行游行前的预备集会活动。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>
 
 
 ---
@@ -1481,9 +1337,3 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122707730088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>天然雪场</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706680088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>提前洒融雪剂应对降雪</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705070088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青少年集会反对弹劾最高院长</em></p>

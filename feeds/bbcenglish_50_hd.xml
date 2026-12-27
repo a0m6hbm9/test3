@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T10:44:03+00:00</updated>
+  <updated>2026-12-27T11:17:00+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,18 +31,8 @@
     <published>2026-12-27T06:48:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo</id>
-    <title>Scores injured as pro-Netanyahu protesters clash with Israeli police</title>
-    <updated>2026-12-27T09:13:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"/>
-    <summary>Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.</summary>
-    <published>2026-12-27T09:13:58+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o</id>
-    <title>Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv</title>
+    <title>Scores injured as pro-Netanyahu protesters clash with Israeli police</title>
     <updated>2026-12-27T07:58:57+00:00</updated>
     <content type="html"><![CDATA[<p>Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.
 </p>]]></content>
@@ -59,6 +49,16 @@
     <link href="https://www.bbc.co.uk/news/articles/ckj00r3050rro"/>
     <summary>The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.</summary>
     <published>2026-12-27T09:20:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
+    <title>Rail passengers urged not to travel as 'extremely busy' services expected</title>
+    <updated>2026-12-27T11:17:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Services are expected to be "exceptionally busy", rail authorities have said.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"/>
+    <summary>Services are expected to be "exceptionally busy", rail authorities have said.</summary>
+    <published>2026-12-27T11:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>
@@ -81,14 +81,14 @@
     <published>2026-12-27T06:23:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
-    <title>Deluxe albums are keeping us hooked - for better or worse</title>
-    <updated>2026-12-27T07:36:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Artists are adding to albums to keep us listening, but some critics question the quality of the music.
+    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
+    <title>Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?</title>
+    <updated>2026-12-26T23:51:05+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o"/>
-    <summary>Artists are adding to albums to keep us listening, but some critics question the quality of the music.</summary>
-    <published>2026-12-27T07:36:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
+    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
+    <published>2026-12-26T23:51:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ck987736p3v4o</id>
@@ -101,14 +101,14 @@
     <published>2026-12-26T23:05:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
-    <title>Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?</title>
-    <updated>2026-12-26T23:51:05+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world over the past seven days?
+    <id>https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o</id>
+    <title>Deluxe albums are keeping us hooked - for better or worse</title>
+    <updated>2026-12-27T07:36:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Artists are adding to albums to keep us listening, but some critics question the quality of the music.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd773pyq2pyo"/>
-    <summary>How much attention did you pay to what happened in the world over the past seven days?</summary>
-    <published>2026-12-26T23:51:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o"/>
+    <summary>Artists are adding to albums to keep us listening, but some critics question the quality of the music.</summary>
+    <published>2026-12-27T07:36:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cvrllk3l9598o</id>
@@ -131,26 +131,6 @@
     <published>2026-12-27T07:26:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
-    <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention</title>
-    <updated>2026-12-27T08:33:11+00:00</updated>
-    <content type="html"><![CDATA[<p>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"/>
-    <summary>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.</summary>
-    <published>2026-12-27T08:33:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo</id>
-    <title>Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells</title>
-    <updated>2026-12-26T19:03:59+00:00</updated>
-    <content type="html"><![CDATA[<p>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"/>
-    <summary>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.</summary>
-    <published>2026-12-26T19:03:59+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/c32lldq57wppo</id>
     <title>Watch: Landslide captured on CCTV in Indonesia</title>
     <updated>2026-12-26T20:33:37+00:00</updated>
@@ -169,6 +149,26 @@
     <link href="https://www.bbc.co.uk/news/articles/c6x22ywwq58eo"/>
     <summary>A first look at what is dominating Sunday's front page headlines.</summary>
     <published>2026-12-27T07:13:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
+    <title>US ambassador says Cuba's regime is 'shaky' as military activity draws attention</title>
+    <updated>2026-12-27T08:33:11+00:00</updated>
+    <content type="html"><![CDATA[<p>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"/>
+    <summary>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.</summary>
+    <published>2026-12-27T08:33:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo</id>
+    <title>Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells</title>
+    <updated>2026-12-26T19:03:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"/>
+    <summary>The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.</summary>
+    <published>2026-12-26T19:03:59+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o</id>

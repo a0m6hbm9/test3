@@ -1,8 +1,30 @@
+### 安华明日觐见元首 部长委任国会解散皆须遵宪
+
+*2026-12-27 10:55｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164015.960.png&q=75"></div>
+
+（吉隆坡27日讯）首相拿督斯里安华透露，他将于明天就部长任命及国会解散相关事宜入宫觐见国家元首苏丹依布拉欣陛下。
+
+安华今日在脸书专页发文指出，联邦宪法规定，无论是部长委任或国会解散，皆仅限于首相建议和国家元首权限。
+
+“我明天将觐见国家元首苏丹依布拉欣陛下，向陛下提出劝告，并听取陛下谕令。”
+
+在安华发表这项声明之前，巫统主席拿督斯里阿末扎希刚宣布，他与所有来自国阵的部长及副部长将重返联邦政府内阁，继续履行委托，并保留各自原有部门职务。
+
+阿末扎希今天在新山巴西柏兰宜王宫觐见国家元首后也透露，苏丹依布拉欣已下达御令，指示第16届全国大选最迟须于2027年6月举行。
+
+早前在12月24日，苏丹依布拉欣曾下旨指示所有部长及副部长继续留任联邦政府，以确保国家政局稳定及行政运作不受影响。
+
+在这之前，随着巫统与国阵于12月21日决定撤回对团结政府的支持，国阵7名部长及5名副部长随后向首相递交了辞职信。
+
+
+---
 ### 镇江锅盖面有望进驻古晋 砂胡椒放眼拓展中国市场
 
 *2026-12-27 10:39｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-2.08.35-PM.jpeg&q=75"></div>
 
 （古晋27日讯）古晋南市市政局与中国江苏省镇江市进一步深化美食及文化交流，探讨将镇江著名的锅盖面引进古晋，同时推动砂胡椒拓展中国市场，为两地餐饮业者创造更多商业合作机会。
 
@@ -38,7 +60,7 @@
 
 *2026-12-27 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-18-at-15.21.38.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F04%2FWhatsApp-Image-2026-04-18-at-15.21.38.jpeg&q=75"></div>
 
 （古晋27日讯）网络非法借贷再添受害者！古晋一名家庭主妇因轻信脸书上的快速借贷广告，从最初借款1000令吉却仅收到600令吉，逐步陷入以债养债的困境，最终因不堪追债及恐吓压力而离家出走，一度萌生轻生念头。
 
@@ -88,7 +110,7 @@
 
 *2026-12-27 09:19｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T071805.999.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071805.999.png&q=75"></div>
 
 （古晋27日讯）古晋达万达雅路第10巷昨晚因持续降雨引发突发水灾，一名妇女与婴儿受困家中，所幸消拯员及时赶抵现场，出动救生艇将两人安全撤离。
 
@@ -118,7 +140,7 @@
 
 *2026-12-27 09:18｜更新：2026-12-27 09:40｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/03/WATERMARK-TVS-DO-NOT-DELETE-3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F03%2FWATERMARK-TVS-DO-NOT-DELETE-3.jpg&q=75"></div>
 
 （古晋27日讯）砂政坛突抛震撼弹！碧湖区议员拿督亨利吉纳宣布辞去民进党署理主席，即日起生效。
 
@@ -138,53 +160,11 @@
 
 
 ---
-### 叶耀星受委砂议会副议长
-
-*2026-12-27 09:12｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/05/PIXX26052025-WILFREDYAP-Foto-TVS.png?w=1200&ssl=1&quality=75"></div>
-
-（古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布，哥打圣淘沙区议员叶耀星出任砂议会副议长，接替原任副议长拿督依德里斯布昂。
-
-阿邦佐哈里今天在特别新闻发布会上公布新一届砂内阁名单时，同时宣布这项人事安排。
-
-随着这项委任，来自砂人联党的叶耀星将肩负新职责，协助主持砂议会会议及维护议会秩序。
-
-拥有法律专业背景的叶耀星，在踏入政坛前已累积超过30年执业律师经验。
-
-在第13届砂选举中，叶耀星代表砂盟捍卫哥打圣淘沙选区，成功击败砂行动党主席张健仁，蝉联该区议员。
-
-随着新一届砂内阁阵容揭晓，叶耀星获委出任副议长，也标志着砂议会领导层迎来新人事布局。
-
-
----
-### Dua lelaki ditahan curi bateri lori di Betong
-
-*2026-12-26 12:49｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T200041.844.jpg?w=1200&ssl=1&quality=75"></div>
-
-BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
-
-Ketua Polis Daerah Betong, Superintendan Irwan Saimi berkata, kedua-dua suspek berusia 19 dan 20 tahun itu ditahan di lokasi berasingan hasil tindakan susulan dan siasatan polis.
-
-“Kejadian dipercayai berlaku kira-kira jam 8 pagi apabila seorang pekerja mendapati penghadang bateri lori terbuka dan mempunyai kesan umpilan.
-
-“Kecurian itu menyebabkan kerugian dianggarkan sebanyak RM350,” katanya dalam kenyataan hari ini.
-
-Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.30 pagi hingga 11.20 pagi pada hari sama.
-
-“Maklumat yang diperoleh daripada suspek turut membantu polis menemukan dan merampas semula bateri yang dicuri.
-
-“Kedua-dua suspek akan dibawa ke mahkamah esok, 27 Disember, bagi permohonan reman untuk membantu siasatan lanjut,” tegasnya.-TVS
-
-
----
 ### Batik Sadong tarik perhatian pengunjung di Festival Kraf Johor 2026
 
 *2026-12-26 12:46｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-81.jpg&q=75"></div>
 
 JOHOR BAHRU, 26 Dis: Keunikan motif yang berteraskan identiti lima etnik utama Sarawak menjadi keistimewaan Batik Sadong dari Kampung Pelandok Laut, Sadong Jaya, yang diperkenalkan pada Festival Kraf Johor 2026.
 
@@ -210,11 +190,33 @@ Selain jualan produk kraf, festival selama 12 hari itu turut menampilkan demonst
 
 
 ---
+### Dua lelaki ditahan curi bateri lori di Betong
+
+*2026-12-26 12:49｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T200041.844.jpg&q=75"></div>
+
+BETONG, 26 Dis: Dua lelaki ditahan polis kerana disyaki terlibat dalam kes kecurian bateri lori di hadapan sebuah premis perniagaan di sini, pagi tadi.
+
+Ketua Polis Daerah Betong, Superintendan Irwan Saimi berkata, kedua-dua suspek berusia 19 dan 20 tahun itu ditahan di lokasi berasingan hasil tindakan susulan dan siasatan polis.
+
+“Kejadian dipercayai berlaku kira-kira jam 8 pagi apabila seorang pekerja mendapati penghadang bateri lori terbuka dan mempunyai kesan umpilan.
+
+“Kecurian itu menyebabkan kerugian dianggarkan sebanyak RM350,” katanya dalam kenyataan hari ini.
+
+Katanya, hasil siasatan membawa kepada penahanan kedua-dua suspek antara jam 10.30 pagi hingga 11.20 pagi pada hari sama.
+
+“Maklumat yang diperoleh daripada suspek turut membantu polis menemukan dan merampas semula bateri yang dicuri.
+
+“Kedua-dua suspek akan dibawa ke mahkamah esok, 27 Disember, bagi permohonan reman untuk membantu siasatan lanjut,” tegasnya.-TVS
+
+
+---
 ### Lelaki dikhuatiri dibaham buaya di Sungai Lasun belum ditemui
 
 *2026-12-26 13:29｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T202252.405.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T202252.405.jpg&q=75"></div>
 
 LAHAD DATU, 26 Dis: Seorang lelaki berusia 45 tahun yang dipercayai dibaham buaya ketika memancing di Sungai Lasun, di sini, masih belum ditemukan selepas operasi mencari dan menyelamat (SAR) memasuki hari kedua hari ini.
 
@@ -242,7 +244,7 @@ Operasi pencarian ditangguhkan pada jam 5 petang tadi selepas mangsa gagal ditem
 
 *2026-12-26 12:12｜更新：2026-12-26 12:17｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-26T201227.557.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-26T201227.557.jpg&q=75"></div>
 
 KUALA LUMPUR, 26 Dis: Datuk Seri Arthur Joseph Kurup bersedia untuk terus berkhidmat sebagai anggota pentadbiran kerajaan Persekutuan susulan titah Yang di-Pertuan Agong Sultan Ibrahim.
 
@@ -270,7 +272,7 @@ Sebelum ini, Menteri Pelaburan, Perdagangan dan Industri Datuk Seri Johari Abdul
 
 *2026-12-26 14:00｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/981939273_1783485573133002_3853762059115512783_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F981939273_1783485573133002_3853762059115512783_n.jpg&q=75"></div>
 
 KUALA LUMPUR, 26 Dis: Perdana Menteri Datuk Seri Anwar Ibrahim menzahirkan ucapan selamat ulang tahun kelahiran ke-77 kepada Presiden Timor-Leste Jose Ramos-Horta.
 
@@ -288,11 +290,31 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 
 ---
+### 叶耀星受委砂议会副议长
+
+*2026-12-27 09:12｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F05%2FPIXX26052025-WILFREDYAP-Foto-TVS.png&q=75"></div>
+
+（古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布，哥打圣淘沙区议员叶耀星出任砂议会副议长，接替原任副议长拿督依德里斯布昂。
+
+阿邦佐哈里今天在特别新闻发布会上公布新一届砂内阁名单时，同时宣布这项人事安排。
+
+随着这项委任，来自砂人联党的叶耀星将肩负新职责，协助主持砂议会会议及维护议会秩序。
+
+拥有法律专业背景的叶耀星，在踏入政坛前已累积超过30年执业律师经验。
+
+在第13届砂选举中，叶耀星代表砂盟捍卫哥打圣淘沙选区，成功击败砂行动党主席张健仁，蝉联该区议员。
+
+随着新一届砂内阁阵容揭晓，叶耀星获委出任副议长，也标志着砂议会领导层迎来新人事布局。
+
+
+---
 ### 国行：银行体系稳健 存款安全无虞
 
 *2026-12-27 09:01｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/05/PIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F05%2FPIXX-20230706-KUCHING-FAITULLAHMORNI-BNM-03-1.jpg&q=75"></div>
 
 （吉隆坡27日讯）面对网络安全威胁，国家银行强调，我国银行体系依然稳健，民众存放在银行的款项安全无虞。
 
@@ -316,7 +338,7 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 *2026-12-27 08:54｜更新：2026-12-27 08:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T133019.757.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T133019.757.png&q=75"></div>
 
 （新山27日讯）持续近一周的团结政府内阁辞职风波，今日迎来重大转折！国阵兼巫统主席拿督斯里阿末扎希证实，他与国阵全体正副部长将遵循国家元首苏丹依布拉欣陛下的谕令，重返联邦政府，继续履行原有职务。
 
@@ -354,7 +376,7 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 *2026-12-27 08:43｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-81.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-81.jpg&q=75"></div>
 
 （新山27日讯）融合砂五大族群文化特色的峇迪，在2026年柔佛手工艺节上大放异彩，凭借独特的图案设计及优良品质，吸引国内外访客目光，也让更多人认识砂传统纺织工艺的独特魅力。
 
@@ -388,7 +410,7 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 *2026-12-27 08:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.18-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂必须提早栽培新一代领袖，提升他们的领导及接班能力，确保砂政府的发展政策得以延续，并为2030年以后的发展做好准备。
 
@@ -414,7 +436,7 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 *2026-12-27 08:25｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T115531.590.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T115531.590.png&q=75"></div>
 
 （古晋27日讯）砂两名资深前内阁部长拿督斯里花蒂玛阿都拉及拿督斯里李景胜，虽然未列入新一届砂内阁名单，但将获委担任相关部门顾问，继续发挥多年来累积的行政经验及专业知识。
 
@@ -436,7 +458,7 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 *2026-12-27 07:02｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-10.57.17-AM.jpeg&q=75"></div>
 
 （古晋27日讯）砂政府通过增设新部门及重新整合现有部门职能，进一步明确施政方向、提升政府执行力，加速推动砂在2030年迈向高收入、先进及可持续发展的经济体。
 
@@ -462,7 +484,7 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 *2026-12-27 05:37｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Watermark-5-3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
 
 （古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
 
@@ -484,7 +506,7 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 *2026-12-27 05:25｜更新：2026-12-27 06:53｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-27T110351.403.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T110351.403.png&q=75"></div>
 
 （古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里今天公布新一届砂内阁名单，除了他本人及3名副总理，新内阁还包括11名其他正部长和33名副部长，整个行政团队共有48人。
 
@@ -564,20 +586,4 @@ Ramos-Horta, yang dilahirkan pada 26 Dis 1949, ialah penerima Hadiah Keamanan No
 
 张庆信强调，干净及安全的自来水是人民最基本的生活需求，居民不应该为了获得正常供水，每天浪费时间排放浑浊的水，承担额外水费及购买矿泉水的开销。有关单位必须拿出实际行动，从源头解决问题，不能让居民继续为反复发生的供水问题付出时间、金钱及生活品质的代价。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.48.57.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>
-
-
----
-### 圣多玛座堂欢庆圣诞 砂元首与总理亲临同庆
-
-*2026-12-26 09:39｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-78.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋26日讯）砂元首敦旺朱乃迪与砂元首后杜潘弗兹雅，今日出席在古晋圣多玛教堂举办的圣诞节开放门户活动。元首伉俪抵达时，受到砂总理阿邦佐哈里与其千金达央诺姬韩的迎接。
-
-活动在两首圣诞歌曲的歌声中拉开序幕，随后由圣多玛座堂长许统民牧师主持开幕祷告。
-
-接着，由砂汶圣公会主教拿督唐纳祖致欢迎词，随后由砂总理致词。
-
-砂元首也在会上颁发5000令吉的爱心捐款予3个慈善团体，分别是古晋自闭症协会、砂儿童癌症协会，以及砂特殊儿童家长协会。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-26-at-17.48.57.jpeg&q=75"></div><p align="center"><em>民都鲁多个住宅区居民长期面对自来水浑浊问题。</em></p>

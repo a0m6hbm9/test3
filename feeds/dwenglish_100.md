@@ -1,3 +1,13 @@
+### Israel hits east Lebanon after strike kills Hezbollah leader
+
+*2026-12-27 10:53*
+
+Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.
+
+標籤：News
+
+
+---
 ### Serbia votes for president in shadow of factory blasts
 
 *2026-12-27 09:46*
@@ -185,16 +195,6 @@ Medical experts are concerned about a lack of surveillance and access to care in
 Several ski resorts in Germany have issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic output.
 
 標籤：News
-
-
----
-### Sudan: Rival armies clash near Ethiopian border, both claim victory
-
-*2026-12-26 10:10*
-
-Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.
-
-標籤：World
 
 
 ---
