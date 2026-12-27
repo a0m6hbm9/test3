@@ -1,3 +1,23 @@
+### Breaking: Popovic departs as Socceroos coach
+
+*2026-12-27 23:07*
+
+Tony Popovic will leave his role as Socceroos coach as he looks to "pursue a new opportunity in club football".
+
+標籤：Soccer、Socceroos、Australia Soccer、Sport
+
+
+---
+### Live: Australia strikes with second ball on day three after horror NZ mix-up
+
+*2026-12-27 22:44｜Chris De Silva and Henry Hanson*
+
+Australia is gifted a wicket in the opening over of day three as Rachin Ravindra and nightwatchman Michael Rae have a mix-up while running. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
 ### Melbourne man dies after Christmas Day e-scooter crash
 
 *2026-12-27 22:12*
@@ -8,7 +28,7 @@ Victoria Police said the 45-year-old man died in hospital after crashing an e-sc
 
 
 ---
-### Songbird blamed for killing eucalypt trees
+### Fears native songbird's deadly habit could be spreading
 
 *2026-12-27 21:21｜Mikayla McGuirk-Scolaro*
 
@@ -32,7 +52,7 @@ It has sparked calls to simplify the process, especially in extreme circumstance
 
 *2026-12-27 20:42｜Holly Richardson*
 
-While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.
+While the system is no longer expected to develop into a cyclone, the weather bureau says rain and strong winds are still a danger.
 
 標籤：Weather Warnings、Rain、Cyclones
 
@@ -58,7 +78,7 @@ Without an urgent funding injection, the Barkly Regional Council fears the area'
 
 
 ---
-### Sydney Hobart supermaxis make their way down Tasmania's east coast
+### Tactical battle ahead as leading Sydney Hobart yachts approach finish
 
 *2026-12-27 20:29｜Monty Jacka*
 
@@ -225,23 +245,3 @@ Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 fin
 Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.
 
 標籤：Fishing and Aquaculture Industry
-
-
----
-### Lebanon condemns Israel's 'dangerous escalation' of attacks
-
-*2026-12-27 13:01*
-
-Israeli strikes continue to rain down on Lebanon in a fresh wave of attacks against Hezbollah despite a ceasefire.
-
-標籤：Unrest, Conflict and War
-
-
----
-### Beyond The Valley cancels first two days due to extreme weather
-
-*2026-12-27 12:21*
-
-Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.
-
-標籤：Extreme Weather Events、Pop Music

@@ -8,7 +8,7 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 ---
 ### Trump says he will not sign bill that puts tight limits on AI chip exports
 
-*2026-12-27 22:34*
+*2026-12-27 22:57*
 
 Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
 
@@ -56,7 +56,7 @@ Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning t
 ---
 ### Record Himalayan snow and rain raises threat of avalanches and landslides
 
-*2026-12-27 18:18*
+*2026-12-27 22:37*
 
 At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 
@@ -214,6 +214,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?
+
+*2026-12-27 23:01*
+
+Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.
+
+
+---
 ### Disasi defiant, Tzolis struggles - Palace v Arsenal ratings
 
 *2026-12-27 21:09*
@@ -243,11 +251,3 @@ Youri Tielemans and Marcus Rashford scored in Manchester United's win against No
 *2026-12-27 22:11*
 
 Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.
-
-
----
-### Captain's dream Atkinson a true all-rounder - Agnew
-
-*2026-12-27 16:40*
-
-Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T22:12:44+00:00</updated>
+  <updated>2026-12-27T23:07:17+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028</id>
+    <title>Breaking: Popovic departs as Socceroos coach</title>
+    <updated>2026-12-27T23:07:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Tony Popovic will leave his role as Socceroos coach as he looks to "pursue a new opportunity in club football".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028"/>
+    <summary>Tony Popovic will leave his role as Socceroos coach as he looks to "pursue a new opportunity in club football".</summary>
+    <category term="Soccer"/>
+    <category term="Socceroos"/>
+    <category term="Australia Soccer"/>
+    <category term="Sport"/>
+    <published>2026-12-27T23:07:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726</id>
+    <title>Live: Australia strikes with second ball on day three after horror NZ mix-up</title>
+    <updated>2026-12-27T22:44:07+00:00</updated>
+    <author>
+      <name>Chris De Silva and Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia is gifted a wicket in the opening over of day three as Rachin Ravindra and nightwatchman Michael Rae have a mix-up while running. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726"/>
+    <summary>Australia is gifted a wicket in the opening over of day three as Rachin Ravindra and nightwatchman Michael Rae have a mix-up while running. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-27T22:44:07+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966</id>
     <title>Melbourne man dies after Christmas Day e-scooter crash</title>
@@ -23,7 +52,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986</id>
-    <title>Songbird blamed for killing eucalypt trees</title>
+    <title>Fears native songbird's deadly habit could be spreading</title>
     <updated>2026-12-27T21:21:46+00:00</updated>
     <author>
       <name>Mikayla McGuirk-Scolaro</name>
@@ -57,10 +86,10 @@
     <author>
       <name>Holly Richardson</name>
     </author>
-    <content type="html"><![CDATA[<p>While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.
+    <content type="html"><![CDATA[<p>While the system is no longer expected to develop into a cyclone, the weather bureau says rain and strong winds are still a danger.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260"/>
-    <summary>While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.</summary>
+    <summary>While the system is no longer expected to develop into a cyclone, the weather bureau says rain and strong winds are still a danger.</summary>
     <category term="Weather Warnings"/>
     <category term="Rain"/>
     <category term="Cyclones"/>
@@ -94,7 +123,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978</id>
-    <title>Sydney Hobart supermaxis make their way down Tasmania's east coast</title>
+    <title>Tactical battle ahead as leading Sydney Hobart yachts approach finish</title>
     <updated>2026-12-27T20:29:48+00:00</updated>
     <author>
       <name>Monty Jacka</name>
@@ -351,28 +380,5 @@
     <summary>Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.</summary>
     <category term="Fishing and Aquaculture Industry"/>
     <published>2026-12-27T18:18:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456</id>
-    <title>Lebanon condemns Israel's 'dangerous escalation' of attacks</title>
-    <updated>2026-12-27T13:01:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Israeli strikes continue to rain down on Lebanon in a fresh wave of attacks against Hezbollah despite a ceasefire.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"/>
-    <summary>Israeli strikes continue to rain down on Lebanon in a fresh wave of attacks against Hezbollah despite a ceasefire.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-27T13:01:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488</id>
-    <title>Beyond The Valley cancels first two days due to extreme weather</title>
-    <updated>2026-12-27T12:21:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488"/>
-    <summary>Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.</summary>
-    <category term="Extreme Weather Events"/>
-    <category term="Pop Music"/>
-    <published>2026-12-27T12:21:39+00:00</published>
   </entry>
 </feed>

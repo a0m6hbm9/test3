@@ -2116,6 +2116,22 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 俄大使馆：英国自2022年2月以来向基辅拨款355亿英镑
+
+*2026-12-28 07:02｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯驻英国临时代办瓦西里·齐加诺夫接受卫星通讯社采访时表示，英国自2022年2月以来向基辅拨款355亿英镑，其中165亿属于军事用途。
+
+俄罗斯外交部发言人8月评论说，俄英关系很久以来一直处于深刻的危机之中，政治对话冻结，政府间接触不存在，经济联系似乎中断。
+
+齐加诺夫说：“英国自2022年2月以来向基辅拨款355亿英镑，其中165亿直接属于军事用途，这无疑给国库造成了额外的负担。”
+
+俄罗斯曾多次表示，向乌克兰提供武器阻碍冲突的解决，会导致北约国家直接卷入冲突，是在玩火。克宫曾表示，西方向乌克兰输送武器无助于谈判，将会产生负面效果。
+
+標籤：国际、英国、乌克兰、资金
+
+
+---
 ### 北约一架飞机在乌克兰和波兰边境侦察
 
 *2026-12-28 06:48｜俄罗斯卫星通讯社*
@@ -2244,7 +2260,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Mikhail Kutuzov
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F02%2F18%2F1057252388_0%3A160%3A3072%3A1888_1920x0_80_0_0_024c0f776f26ae784784474c6328f92b.jpg&q=75"></div><p align="center"><em>欧元 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/02/18/1057252388_0:160:3072:1888_1920x0_80_0_0_024c0f776f26ae784784474c6328f92b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧元 - 俄罗斯卫星通讯社, 1920, 28.12.2026</em></p>
 
 俄罗斯卫星通讯社巴黎电 法国政党“爱国者”党领袖弗洛里安·菲利波表示，流向基辅的资金正在加剧乌克兰和法国的腐败。
 
@@ -2252,7 +2268,7 @@ LiveInternet counter /LiveInternet
 
 还说，大部分汇入乌克兰的资金以回扣形式返回。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F08%2F18%2F1043345488_0%3A146%3A3075%3A1376_1920x0_80_0_0_8dca1cfcd37e125b5e8b86f7353de546.jpg&q=75"></div><p align="center"><em>美媒：乌克兰已沦为欧洲电信诈骗之都 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/08/18/1043345488_0:146:3075:1376_1920x0_80_0_0_8dca1cfcd37e125b5e8b86f7353de546.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：乌克兰已沦为欧洲电信诈骗之都 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 標籤：国际、法国、乌克兰、腐败
 
@@ -2306,7 +2322,7 @@ LiveInternet counter /LiveInternet
 
 泽连斯基经常批评华盛顿。2025年2月，他在白宫与特朗普发生争吵；2026年，尽管美国总统发出呼吁，他仍拒绝停止打击俄罗斯炼油厂。华盛顿方面此前已指出，泽连斯基的做法极不尊重人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F17%2F1072447233_0%3A52%3A1042%3A470_1920x0_80_0_0_38278372f8c074c62e1ee506347dd1e4.jpg&q=75"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/07/17/1072447233_0:52:1042:470_1920x0_80_0_0_38278372f8c074c62e1ee506347dd1e4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：美国、泽连斯基、乌克兰、国际
 
@@ -2362,7 +2378,7 @@ The World Bank Group headquarters building in Washington, D.C
 
 乌总理：乌克兰已收到世界银行提供的超14亿美元
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102978%2F45%2F1029784573_0%3A313%3A2529%3A1736_1920x0_80_0_0_2e54b87ccddb1ccf254372c126d26616.jpg&q=75"></div><p align="center"><em>乌总理：乌克兰已收到世界银行提供的超14亿美元 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102978/45/1029784573_0:313:2529:1736_1920x0_80_0_0_2e54b87ccddb1ccf254372c126d26616.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌总理：乌克兰已收到世界银行提供的超14亿美元 - 俄罗斯卫星通讯社, 1920, 26.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月25日电 乌克兰总理谢尔盖·科列茨基12月25日表示，乌克兰已收到世界银行提供的超过14亿美元资金。
 
@@ -2411,17 +2427,3 @@ LiveInternet counter /LiveInternet
 此外，以军还在地道内发现了大量作战阵地、摩托车以及数十件武器，其中包括爆炸装置、地雷、手榴弹和反坦克火箭筒。
 
 標籤：以色列、国际、真主党、黎巴嫩
-
-
----
-### 安卡拉表示与美国就F-35和S-400相关问题进行的对话已取得重大进展
-
-*2026-12-25 23:10｜更新：2026-12-25 23:11｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社安卡拉12月25日电 土耳其总统府新闻局局长布尔汉丁·杜兰表示，土耳其和美国在涉及俄罗斯S-400防空导弹系统以及美国向土耳其交付F-35战斗机的问题上取得了重要进展。
-
-路透社12月24日援引消息人士的话报道，土耳其准备在未来数小时内将俄罗斯S-400防空导弹系统交付给印度尼西亚。
-
-土耳其《Aksam》报援引杜兰的话表示：“我们与美国的关系中有着丰富的议题。围绕、F-35以及CAATSA法案（针对土耳其国防工业实施的制裁）等问题，已取得重要进展。截至12月，我们可以说，这些问题正处于一个重要阶段。”
-
-標籤：土耳其、国际、美国

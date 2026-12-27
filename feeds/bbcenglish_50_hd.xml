@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T22:35:16+00:00</updated>
+  <updated>2026-12-27T23:01:46+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
     <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
-    <updated>2026-12-27T22:34:25+00:00</updated>
+    <updated>2026-12-27T22:57:46+00:00</updated>
     <content type="html"><![CDATA[<p>Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
     <summary>Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.</summary>
-    <published>2026-12-27T22:34:25+00:00</published>
+    <published>2026-12-27T22:57:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
@@ -83,12 +83,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
     <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
-    <updated>2026-12-27T18:18:37+00:00</updated>
+    <updated>2026-12-27T22:37:54+00:00</updated>
     <content type="html"><![CDATA[<p>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
     <summary>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
-    <published>2026-12-27T18:18:37+00:00</published>
+    <published>2026-12-27T22:37:54+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqm223kp3py8o</id>
@@ -281,6 +281,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro</id>
+    <title>'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?</title>
+    <updated>2026-12-27T23:01:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro"/>
+    <summary>Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.</summary>
+    <published>2026-12-27T23:01:46+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo</id>
     <title>Disasi defiant, Tzolis struggles - Palace v Arsenal ratings</title>
     <updated>2026-12-27T21:09:17+00:00</updated>
@@ -319,15 +329,5 @@
     <link href="https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo"/>
     <summary>Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.</summary>
     <published>2026-12-27T22:11:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo</id>
-    <title>Captain's dream Atkinson a true all-rounder - Agnew</title>
-    <updated>2026-12-27T16:40:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo"/>
-    <summary>Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.</summary>
-    <published>2026-12-27T16:40:12+00:00</published>
   </entry>
 </feed>

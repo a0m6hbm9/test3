@@ -1,3 +1,19 @@
+### 【潮玩科技】回看2026年：科技改變世界 也改變了我們？
+
+*2026-12-28 09:45*
+
+2026 年即將畫上句號。過去一年，見證科技急速發展，除了技術上的突破，人類本身又有多少改變？今年最後一集《潮玩科技》與大家一起回顧與反思，科技進步的意義。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### SBS九點半新聞 (2026 年 12 月 28 日)
+
+*2026-12-28 09:33*
+
+2026 年 12 月 28日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【文化360】中國古代婦女的職業（一）
 
 *2026-12-27 10:00*
@@ -22,11 +38,11 @@
 
 
 ---
-### 陳列 28 年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐
+### 陳列28年搖身變成「聖膽樹」 創作醫生寄語記得吃早餐
 
 *2026-12-26 19:58*
 
-聖誕樹大家見得多，但利用人體取出來的膽結石砌成的聖誕樹，相信大家未必見過。 #sbsaudiopodc#sbsaudiopodcast #sbscantonese #cantonese ast
+聖誕樹大家見得多，利用人體取出膽結石砌成的聖誕樹，相信未必見過。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -779,19 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 09:34*
 
 陳婆婆 60 多歲時來澳照顧兒孫，如今已有 6 名孫輩、3 名曾孫。上星期 110 歲生日，在墨爾本護老院接受 SBS 廣東話訪問，談起昔日在香港大埔的魚欄、妹妹寄來的練拳錄影帶、在澳生活點滴，也說起自己的生日願望。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 15 日)
-
-*2026-12-15 09:33*
-
-2026 年 12 月 15 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 塔州大學收生不足 校園部份土地將改作其他用途
-
-*2026-12-15 08:30*
-
-塔州西北部地區一所大學因學生不足而需將大學部份是土地更改用途。 #sbsaudiopodcast #sbscantonese #cantonese
