@@ -396,30 +396,6 @@ Beliau berharap pengalaman yang diperoleh sepanjang penglibatannya dalam perkhid
 
 
 ---
-### Lelaki cedera selepas lori dipandu terbabas di Jalan Sangan–Tatau
-
-*2026-12-26 23:55｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071948.011.png&q=75"></div>
-
-TATAU, 27 Dis: Seorang lelaki cedera selepas lori yang dipandu terbabas di Jalan Sangan–Tatau, Ulu Merit, malam tadi.
-
-Dalam kejadian sekitar jam 8.13 malam, mangsa terlebih dahulu dikeluarkan oleh orang awam sebelum dibawa ke Klinik Tatau menggunakan ambulans Kementerian Kesihatan Malaysia (KKM).
-
-Menurut kenyataan Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan kecemasan berhubung kejadian itu sebelum anggota dari Balai Bomba dan Penyelamat (BBP) Tatau digerakkan ke lokasi.
-
-“Pasukan bomba tiba di lokasi pada jam 9.15 malam selepas menempuh perjalanan sejauh 61 kilometer.
-
-“Bagaimanapun, jentera bomba tidak dapat memasuki kawasan kejadian berikutan laluan berkenaan merupakan jalan balak yang tidak berturap selain keadaan bukit yang mengalami gelongsoran tanah sehingga menutupi sebahagian jalan akibat hujan,” menurut kenyataan itu.
-
-Bagi mengelakkan risiko kepada jentera, anggota bomba menaiki kenderaan polis bersama peralatan menyelamat untuk melakukan pemantauan di lokasi kejadian.
-
-Pemeriksaan mendapati tiada mangsa lain terlibat dan keadaan di lokasi disahkan selamat.
-
-Operasi dikawal pada jam 10 malam sebelum ditamatkan sepenuhnya pada 10.30 malam.-TVS
-
-
----
 ### 亨利吉纳获委砂副部长 同日辞去党内第二高职
 
 *2026-12-27 09:18｜更新：2026-12-27 09:40｜Bong Yi Sien*

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T19:30:25+00:00</updated>
+  <updated>2026-12-27T20:01:39+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,24 +31,34 @@
     <published>2026-12-27T19:16:26+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cm700qxlwqylo</id>
+    <title>Astronauts complete six-hour spacewalk to fix faulty pump on ISS</title>
+    <updated>2026-12-27T19:07:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm700qxlwqylo"/>
+    <summary>Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.</summary>
+    <published>2026-12-27T19:07:14+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
     <title>Two police motorcyclists seriously injured in M40 crash</title>
-    <updated>2026-12-27T19:30:25+00:00</updated>
+    <updated>2026-12-27T19:55:12+00:00</updated>
     <content type="html"><![CDATA[<p>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
     <summary>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.</summary>
-    <published>2026-12-27T19:30:25+00:00</published>
+    <published>2026-12-27T19:55:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
     <title>Polls close in Serbia's election for new president weeks after Vučić ousted</title>
-    <updated>2026-12-27T19:30:03+00:00</updated>
+    <updated>2026-12-27T20:01:39+00:00</updated>
     <content type="html"><![CDATA[<p>The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro"/>
     <summary>The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.</summary>
-    <published>2026-12-27T19:30:03+00:00</published>
+    <published>2026-12-27T20:01:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
@@ -81,14 +91,14 @@
     <published>2026-12-27T18:18:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
-    <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
-    <updated>2026-12-27T13:34:38+00:00</updated>
-    <content type="html"><![CDATA[<p>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+    <id>https://www.bbc.co.uk/news/articles/c68005drrme8o</id>
+    <title>Tributes to men killed in Christmas Day house fire</title>
+    <updated>2026-12-27T19:27:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
-    <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
-    <published>2026-12-27T13:34:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c68005drrme8o"/>
+    <summary>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.</summary>
+    <published>2026-12-27T19:27:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22jev7rpqo</id>
@@ -151,6 +161,16 @@
     <published>2026-12-27T07:36:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
+    <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
+    <updated>2026-12-27T13:34:38+00:00</updated>
+    <content type="html"><![CDATA[<p>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3y0085rxvlko"/>
+    <summary>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</summary>
+    <published>2026-12-27T13:34:38+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yye85lrrro</id>
     <title>More than 20 killed in crush at Cameroon stadium before Tiakola concert</title>
     <updated>2026-12-27T15:37:15+00:00</updated>
@@ -169,16 +189,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"/>
     <summary>UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.</summary>
     <published>2026-12-27T08:33:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo</id>
-    <title>England faces more water restrictions this summer unless heavy rain falls</title>
-    <updated>2026-12-27T05:08:33+00:00</updated>
-    <content type="html"><![CDATA[<p>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo"/>
-    <summary>Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.</summary>
-    <published>2026-12-27T05:08:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o</id>

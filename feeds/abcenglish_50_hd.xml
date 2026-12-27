@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T19:24:32+00:00</updated>
+  <updated>2026-12-27T20:09:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,50 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158</id>
+    <title>Australia will not 'curl up' as US, China challenge rules, Wong says</title>
+    <updated>2026-12-27T20:09:22+00:00</updated>
+    <content type="html"><![CDATA[<p>Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158"/>
+    <summary>Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.</summary>
+    <category term="Foreign Affairs"/>
+    <category term="Federal Government"/>
+    <published>2026-12-27T20:09:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518</id>
+    <title>Gold Coast police officer smashes second pull-up world record</title>
+    <updated>2026-12-27T19:42:56+00:00</updated>
+    <author>
+      <name>Danielle Mahe</name>
+    </author>
+    <content type="html"><![CDATA[<p>Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518"/>
+    <summary>Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.</summary>
+    <category term="Sports Record"/>
+    <category term="Exercise and Fitness"/>
+    <published>2026-12-27T19:42:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/beehives-across-canberra-ravaged-by-varroa-mite/107503134</id>
+    <title>Beehives across Canberra ravaged by varroa mite</title>
+    <updated>2026-12-27T19:41:58+00:00</updated>
+    <author>
+      <name>Peter Lusted</name>
+    </author>
+    <content type="html"><![CDATA[<p>Experts say that despite efforts to slow the spread of the varroa mite, the number of bees in the ACT will continue to decrease over the next year or two.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/beehives-across-canberra-ravaged-by-varroa-mite/107503134"/>
+    <summary>Experts say that despite efforts to slow the spread of the varroa mite, the number of bees in the ACT will continue to decrease over the next year or two.</summary>
+    <category term="Beekeeping"/>
+    <category term="Environment"/>
+    <published>2026-12-27T19:41:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120</id>
-    <title>'Second home' for Sydney youth could soon close its doors</title>
+    <title>Long-running Sydney youth hub forced to make 'heartbreaking' decision</title>
     <updated>2026-12-27T19:24:32+00:00</updated>
     <author>
       <name>Nandini Dhir</name>
@@ -27,7 +69,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204</id>
-    <title>Medical scrubs give patients with communication disability a voice</title>
+    <title>Symbol on scrubs help patients communicate symptoms and needs</title>
     <updated>2026-12-27T19:19:33+00:00</updated>
     <author>
       <name>Natarsha Kallios</name>
@@ -338,47 +380,5 @@
     <category term="Tennis"/>
     <category term="Sport"/>
     <published>2026-12-27T03:50:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/kangaroo-lake-closed-police-search-for-missing-kayaker-victoria/107538946</id>
-    <title>'Grave fears' for kayaker who went missing on Boxing Day</title>
-    <updated>2026-12-27T03:37:02+00:00</updated>
-    <author>
-      <name>Jean Bell</name>
-    </author>
-    <content type="html"><![CDATA[<p>It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/kangaroo-lake-closed-police-search-for-missing-kayaker-victoria/107538946"/>
-    <summary>It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.</summary>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-27T03:37:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944</id>
-    <title>Bunnings email raises possibility data breach is larger than first thought</title>
-    <updated>2026-12-27T02:36:05+00:00</updated>
-    <author>
-      <name>Dan Harrison</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"/>
-    <summary>Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Retail Industry"/>
-    <category term="Consumer Protection"/>
-    <published>2026-12-27T02:36:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054</id>
-    <title>Neighbours woken by sounds of fire that left woman dead</title>
-    <updated>2026-12-27T02:31:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054"/>
-    <summary>Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.</summary>
-    <category term="House Fires"/>
-    <published>2026-12-27T02:31:34+00:00</published>
   </entry>
 </feed>

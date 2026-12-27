@@ -1,3 +1,13 @@
+### Are plastic-free coffee pods better for the planet or just marketing?
+
+*2026-12-27 19:25*
+
+Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.
+
+標籤：Climate
+
+
+---
 ### Serbia: Voting wraps up as country awaits new president
 
 *2026-12-27 19:13*
@@ -185,16 +195,6 @@ Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on 
 From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.
 
 標籤：World
-
-
----
-### Iraq vows 'iron fist' response as militia threatens US embassy
-
-*2026-12-26 15:45*
-
-Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.
-
-標籤：News
 
 
 ---

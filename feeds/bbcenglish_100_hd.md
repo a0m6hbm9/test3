@@ -14,9 +14,17 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 
 
 ---
+### Astronauts complete six-hour spacewalk to fix faulty pump on ISS
+
+*2026-12-27 19:07*
+
+Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
+
+
+---
 ### Two police motorcyclists seriously injured in M40 crash
 
-*2026-12-27 19:30*
+*2026-12-27 19:55*
 
 Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
@@ -24,7 +32,7 @@ Thames Valley Police says two of its motorcycle officers were seriously injured 
 ---
 ### Polls close in Serbia's election for new president weeks after Vučić ousted
 
-*2026-12-27 19:30*
+*2026-12-27 20:01*
 
 The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.
 
@@ -54,11 +62,11 @@ At least 12 people have died in the region in the past 48 hours, with experts li
 
 
 ---
-### El Niño-linked heatwave in Bolivia kills 13, president says
+### Tributes to men killed in Christmas Day house fire
 
-*2026-12-27 13:34*
+*2026-12-27 19:27*
 
-President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
 
 
 ---
@@ -110,6 +118,14 @@ Artists are adding to albums to keep us listening, but some critics question the
 
 
 ---
+### El Niño-linked heatwave in Bolivia kills 13, president says
+
+*2026-12-27 13:34*
+
+President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.
+
+
+---
 ### More than 20 killed in crush at Cameroon stadium before Tiakola concert
 
 *2026-12-27 15:37*
@@ -123,14 +139,6 @@ People started pushing at the entrance of the venue, resulting in some falling a
 *2026-12-27 08:33*
 
 UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.
-
-
----
-### England faces more water restrictions this summer unless heavy rain falls
-
-*2026-12-27 05:08*
-
-Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.
 
 
 ---

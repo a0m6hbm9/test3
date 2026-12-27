@@ -1,4 +1,34 @@
-### 'Second home' for Sydney youth could soon close its doors
+### Australia will not 'curl up' as US, China challenge rules, Wong says
+
+*2026-12-27 20:09*
+
+Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.
+
+標籤：Foreign Affairs、Federal Government
+
+
+---
+### Gold Coast police officer smashes second pull-up world record
+
+*2026-12-27 19:42｜Danielle Mahe*
+
+Jade Henderson has the record for the most pull-ups in 12 hours and is awaiting official confirmation of a 24-hour attempt that could be her third world record.
+
+標籤：Sports Record、Exercise and Fitness
+
+
+---
+### Beehives across Canberra ravaged by varroa mite
+
+*2026-12-27 19:41｜Peter Lusted*
+
+Experts say that despite efforts to slow the spread of the varroa mite, the number of bees in the ACT will continue to decrease over the next year or two.
+
+標籤：Beekeeping、Environment
+
+
+---
+### Long-running Sydney youth hub forced to make 'heartbreaking' decision
 
 *2026-12-27 19:24｜Nandini Dhir*
 
@@ -8,7 +38,7 @@ A youth hub that provides food, support and a safe space for many young people i
 
 
 ---
-### Medical scrubs give patients with communication disability a voice
+### Symbol on scrubs help patients communicate symptoms and needs
 
 *2026-12-27 19:19｜Natarsha Kallios*
 
@@ -215,33 +245,3 @@ New AI cameras along Mitchell Freeway have captured more than 2,600 motorists fl
 Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.
 
 標籤：Tennis、Sport
-
-
----
-### 'Grave fears' for kayaker who went missing on Boxing Day
-
-*2026-12-27 03:37｜Jean Bell*
-
-It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.
-
-標籤：Accidents and Emergency Incidents、Police
-
-
----
-### Bunnings email raises possibility data breach is larger than first thought
-
-*2026-12-27 02:36｜Dan Harrison*
-
-Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.
-
-標籤：Cyber Crime、Retail Industry、Consumer Protection
-
-
----
-### Neighbours woken by sounds of fire that left woman dead
-
-*2026-12-27 02:31*
-
-Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.
-
-標籤：House Fires

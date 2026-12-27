@@ -244,13 +244,13 @@
 
 
 ---
-### 俄罗斯空军基地遭到大规模袭击
+### 泰国被囚禁数周的240人获救
 
-*2025-06-02 08:30｜Sherzod Isayev*
+*2026-12-21 21:50｜Sherzod Isayev*
 
-6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
+泰国官员12月21日宣布解救了240人，并开始揭露一个涉嫌从事人口贩卖的网络。起因是两名孟加拉国公民游到甲米府一个村庄，报告称被囚禁了数周。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F11%2F29%2F17%2F13%2FelGqxVf7JZHL6h4JRA9wZywyX841Gfdw_low.jpg&q=75"></div><p align="center"><em>泰国洪灾受灾人数达145人</em></p>
 
 
 ---
