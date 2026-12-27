@@ -142,7 +142,7 @@
 
 *2026-12-21 15:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F905ea92db9729a0e6ed80c9502daecf9.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/905ea92db9729a0e6ed80c9502daecf9.png?w=800&ssl=1&quality=75"></div>
 
 東北大馬路空中走廊淪為狗公廁？！
 

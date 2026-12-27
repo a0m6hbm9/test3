@@ -2212,7 +2212,7 @@ Aston Villa remain unbeaten in 13 Premier League matches to climb to fifth 💪 
 
 不过，如果将警方从接获通报到开枪后的处置连起来看，会发现贯穿整个过程的，其实是同一个问题：如何在制止危险的同时，避免让更多无辜者陷入险境？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185&q=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185?w=1200&ssl=1&quality=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F904327b71181f470ab6a9669399020175ef3c9fdefe12c96ab1ae4a87b73b673&q=75"></div><p align="center"><em>驾巴士在快速公路上连撞20多辆车 警朝有精神病史司机开枪</em></p>
 

@@ -198,6 +198,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Rashford on target in vital Man Utd win - how they rated at Old Trafford
+
+*2026-12-27 18:24*
+
+Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.
+
+
+---
 ### Captain's dream Atkinson a true all-rounder - Agnew
 
 *2026-12-27 16:40*
@@ -219,11 +227,3 @@ Joao Pedro marked his Chelsea return after two months out with a goal.
 *2026-12-27 16:48*
 
 Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.
-
-
----
-### Hearts find a way amid derby bedlam as Hibs' troubles laid bare
-
-*2026-12-27 16:20*
-
-An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.

@@ -1,10 +1,30 @@
-### Can you get 10/10 in our last history quiz for 2026?
+### Unravelling the demerit points scam promoted by a non-existent British lawyer
 
-*2026-12-27 18:30*
+*2026-12-27 18:52｜Tom Hartley and Xanthe Kleinig*
 
-We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
+A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.
 
-標籤：History
+標籤：Scams and Fraud、AI、Traffic Offences、Social Media
+
+
+---
+### Plastic rubbish floats from Indonesia to Victorian coastline
+
+*2026-12-27 18:41｜Jean Bell*
+
+New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050.
+
+標籤：Oceans、Environmental Impacts、Environmental Health、Environmental Policy、Fishing and Aquaculture Industry、Recreational Fishing、Community Organisations、Volunteering
+
+
+---
+### Body of missing kayaker found in lake in Victoria's north
+
+*2026-12-27 18:37*
+
+Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.
+
+標籤：Accidents and Emergency Incidents
 
 
 ---
@@ -15,6 +35,16 @@ We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federati
 Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.
 
 標籤：Soundtracks、Movies、Composers、Classical Music
+
+
+---
+### Can you get 10/10 in our last history quiz for 2026?
+
+*2026-12-27 18:30*
+
+We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
+
+標籤：History
 
 
 ---
@@ -215,33 +245,3 @@ The movements came as speculation grew that the US could launch an operation to 
 Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.
 
 標籤：Environmental Management、Indigenous Culture、Human Interest、Women
-
-
----
-### Cobb & Co restorer finds connection, mateship and something to do in retirement
-
-*2026-12-26 23:48｜Lachlan Ford*
-
-In his backyard workshop, the former drover has resurrected Cobb & Co wagons from piles of scrap and shared his wheelwrighting skills with a mate.
-
-標籤：History、Leisure、Agricultural Workers
-
-
----
-### The niche publications taking back control of video game journalism
-
-*2026-12-26 23:35｜Mitchell Abram*
-
-A physical magazine launched in 2026 and a reader-backed website are just two examples of a new wave of independent outlets covering the video game industry.
-
-標籤：Video Games、Journalism、Technology
-
-
----
-### Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games
-
-*2026-12-26 23:19*
-
-Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.
-
-標籤：Soccer、Sport、English Premier League

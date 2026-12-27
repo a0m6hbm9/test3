@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T18:30:00+00:00</updated>
+  <updated>2026-12-27T18:52:41+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,15 +11,53 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632</id>
-    <title>Can you get 10/10 in our last history quiz for 2026?</title>
-    <updated>2026-12-27T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
+    <id>https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856</id>
+    <title>Unravelling the demerit points scam promoted by a non-existent British lawyer</title>
+    <updated>2026-12-27T18:52:41+00:00</updated>
+    <author>
+      <name>Tom Hartley and Xanthe Kleinig</name>
+    </author>
+    <content type="html"><![CDATA[<p>A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632"/>
-    <summary>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.</summary>
-    <category term="History"/>
-    <published>2026-12-27T18:30:00+00:00</published>
+    <link href="https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856"/>
+    <summary>A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.</summary>
+    <category term="Scams and Fraud"/>
+    <category term="AI"/>
+    <category term="Traffic Offences"/>
+    <category term="Social Media"/>
+    <published>2026-12-27T18:52:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/coastal-residents-taking-marine-debris-into-own-hands/107479496</id>
+    <title>Plastic rubbish floats from Indonesia to Victorian coastline</title>
+    <updated>2026-12-27T18:41:49+00:00</updated>
+    <author>
+      <name>Jean Bell</name>
+    </author>
+    <content type="html"><![CDATA[<p>New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/coastal-residents-taking-marine-debris-into-own-hands/107479496"/>
+    <summary>New modelling estimates the amount of overseas plastic washing up on Australian shores will double by 2050.</summary>
+    <category term="Oceans"/>
+    <category term="Environmental Impacts"/>
+    <category term="Environmental Health"/>
+    <category term="Environmental Policy"/>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Recreational Fishing"/>
+    <category term="Community Organisations"/>
+    <category term="Volunteering"/>
+    <published>2026-12-27T18:41:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/missing-kayaker-found-kangaroo-lake/107539808</id>
+    <title>Body of missing kayaker found in lake in Victoria's north</title>
+    <updated>2026-12-27T18:37:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/missing-kayaker-found-kangaroo-lake/107539808"/>
+    <summary>Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.</summary>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-27T18:37:33+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/behemoth-hamnet-to-disclosure-day-the-best-soundtracks-of-2026/107529588</id>
@@ -36,6 +74,17 @@
     <category term="Movies"/>
     <category term="Composers"/>
     <category term="Classical Music"/>
+    <published>2026-12-27T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632</id>
+    <title>Can you get 10/10 in our last history quiz for 2026?</title>
+    <updated>2026-12-27T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632"/>
+    <summary>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.</summary>
+    <category term="History"/>
     <published>2026-12-27T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -321,50 +370,5 @@
     <category term="Human Interest"/>
     <category term="Women"/>
     <published>2026-12-27T00:00:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176</id>
-    <title><![CDATA[Cobb & Co restorer finds connection, mateship and something to do in retirement]]></title>
-    <updated>2026-12-26T23:48:17+00:00</updated>
-    <author>
-      <name>Lachlan Ford</name>
-    </author>
-    <content type="html"><![CDATA[<p>In his backyard workshop, the former drover has resurrected Cobb & Co wagons from piles of scrap and shared his wheelwrighting skills with a mate.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176"/>
-    <summary><![CDATA[In his backyard workshop, the former drover has resurrected Cobb & Co wagons from piles of scrap and shared his wheelwrighting skills with a mate.]]></summary>
-    <category term="History"/>
-    <category term="Leisure"/>
-    <category term="Agricultural Workers"/>
-    <published>2026-12-26T23:48:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936</id>
-    <title>The niche publications taking back control of video game journalism</title>
-    <updated>2026-12-26T23:35:09+00:00</updated>
-    <author>
-      <name>Mitchell Abram</name>
-    </author>
-    <content type="html"><![CDATA[<p>A physical magazine launched in 2026 and a reader-backed website are just two examples of a new wave of independent outlets covering the video game industry.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936"/>
-    <summary>A physical magazine launched in 2026 and a reader-backed website are just two examples of a new wave of independent outlets covering the video game industry.</summary>
-    <category term="Video Games"/>
-    <category term="Journalism"/>
-    <category term="Technology"/>
-    <published>2026-12-26T23:35:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652</id>
-    <title>Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games</title>
-    <updated>2026-12-26T23:19:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"/>
-    <summary>Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.</summary>
-    <category term="Soccer"/>
-    <category term="Sport"/>
-    <category term="English Premier League"/>
-    <published>2026-12-26T23:19:30+00:00</published>
   </entry>
 </feed>
