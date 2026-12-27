@@ -722,39 +722,43 @@ LiveInternet counter /LiveInternet
 ---
 ### “北溪”管道遭恐怖袭击
 
-*2025-09-26 23:31｜更新：2025-09-27 00:28｜俄罗斯卫星通讯社*
+*2025-09-26 23:31｜更新：2026-11-11 22:17｜俄罗斯卫星通讯社*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/03/11/1048767085_0:0:3640:2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg?w=800&quality=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F03%2F11%2F1048767085_0%3A0%3A3640%3A2047_600x0_80_0_0_4f398af69631bd8af7f9b8c9ed0b8b18.jpg&q=75"></div><p align="center"><em>“北溪”爆炸 - 俄罗斯卫星通讯社</em></p>
 
 “北溪-1”（全长1224公里）与“北溪-2”（全长1200公里）是俄罗斯经由波罗的海海底向欧洲输送天然气的管道项目，旨在实现绕过渡境国的直接供气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620803_395:0:901:900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg?w=800&quality=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620102.png&q=75"></div><p align="center"><em>“北溪”管道遭袭事件 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620824_75:0:1275:900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg?w=800&quality=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07e9%2F09%2F1a%2F1067620044.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067620865_75:0:1275:900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg?w=800&quality=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620803_395%3A0%3A901%3A900_600x0_80_0_0_27e48cef91e8ab2b5aa0ba579e2a72a4.jpg&q=75"></div><p align="center"><em>“北溪-2”天然气管道 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620824_75%3A0%3A1275%3A900_600x0_80_0_0_9cf221dec73f9230bb5316453f864059.jpg&q=75"></div><p align="center"><em>铺管船“福尔图娜”号离开维斯马港 - 俄罗斯卫星通讯社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067620865_75%3A0%3A1275%3A900_600x0_80_0_0_fba84090e297c32ed1cbe9bd2aae53de.jpg&q=75"></div><p align="center"><em>员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。 - 俄罗斯卫星通讯社</em></p>
 
 员工在俄罗斯列宁格勒地区金吉谢普市附近的“北溪-2”管道施工现场工作。“北溪-2”项目包括建设一条双线管道，每年将向德国及其他欧洲国家输送约550亿立方米的天然气。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/103159/94/1031599456_0:0:1000:541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg?w=800&quality=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103159%2F94%2F1031599456_0%3A0%3A1000%3A541_600x0_80_0_0_1dad3f013ef08ee302ac04fd83dab8fb.jpg&q=75"></div><p align="center"><em>北溪-2天然气管道施工现场一名工人的安全帽 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053654801_0:0:0:0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png?w=800&quality=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053654801_0%3A0%3A0%3A0_600x0_80_0_0_7f9e50c71693d703ef706e5d59d5cb0e.png&q=75"></div><p align="center"><em>“北溪”管道爆炸事件一周年 - 俄罗斯卫星通讯社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705im_/https:/cdn.sputniknews.cn/img/07e7/09/1a/1053655236_0:0:0:0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F09%2F1a%2F1053655236_0%3A0%3A0%3A0_600x0_80_0_0_6bd8c1c736d5b56e9349b71633247fee.png&q=75"></div>
 
 2022年10月，瑞典《快报》首次发布“北溪”管道受损画面。水下无人机拍摄到管道严重损坏。
 
 若要查看此视频，请启用JavaScript，并考虑升级到支持HTML5视频的网络浏览器。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e6/09/1b/1044305868_227:0:921:694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg?w=800&quality=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F09%2F1b%2F1044305868_227%3A0%3A921%3A694_600x0_80_0_0_8f69117e6baf9e0a79dbe5769e42c717.jpg&q=75"></div><p align="center"><em>"北溪-2"管道天然气泄漏点。9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降 - 俄罗斯卫星通讯社</em></p>
 
 "北溪-2"管道天然气泄漏点。 9月26日，"北溪-2"天然气管道公司报告称，"北溪-2"管道在丹麦博恩霍尔姆岛附近海域的一条支线发生事故，管内压力骤降
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e7/02/10/1047983529_204:0:757:553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F10%2F1047983529_204%3A0%3A757%3A553_600x0_80_0_0_613035d70f2d4b7429328a0eb3c0c6ec.png&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月27日提供的照片显示，其飞机在波罗的海上空拍摄到"北溪"管道泄漏的天然气
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260815074705/https:/cdn.sputniknews.cn/img/07e9/09/1a/1067622736_140:0:699:559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg?w=800&quality=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F09%2F1a%2F1067622736_140%3A0%3A699%3A559_600x0_80_0_0_d8847b5aef53216656d955084df83fe9.jpg&q=75"></div><p align="center"><em>瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏 - 俄罗斯卫星通讯社</em></p>
 
 瑞典海岸警卫队2022年9月28日提供的照片显示，"北溪-2"管道发生小规模泄漏
 
@@ -1448,6 +1452,22 @@ NBC电视台25日报道，美国总统特朗普表示，尽管对法案可能带
 
 
 ---
+### 俄外交部：亚美尼亚人民应当在欧亚经济联盟和欧盟之间做出选择
+
+*2026-12-28 06:55｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月28日电 俄罗斯外交部副部长亚历山大·潘金在接受卫星通讯社采访时表示，亚美尼亚人民应自行选择该国是留在欧亚经济联盟还是加入欧盟。
+
+潘金在接受卫星通讯社采访时表示：“只有亚美尼亚人民能够应当选择他希望自己的国家加入哪个一体化组织。俄方从一开始就秉持这一立场”。
+
+他强调，此后的一切步骤都将取决于亚美尼亚人民所作的选择。
+
+亚美尼亚议会于2025年3月通过了一项关于启动该国加入进程的法律。俄方曾指出，同时留在关税同盟与欧盟以及欧亚经济联盟是不可能的。欧亚经济联盟领导人此前在该组织峰会上通过声明，表示期待亚美尼亚在2027年12月1日前就其在该联盟中的未来举行全民公投。
+
+標籤：国际、俄罗斯、亚美尼亚、欧亚经济联盟
+
+
+---
 ### 萨克森州州长呼吁德国恢复从俄罗斯购买天然气和石油
 
 *2026-12-28 04:55｜俄罗斯卫星通讯社*
@@ -1747,34 +1767,6 @@ LiveInternet counter /LiveInternet
 打击及其控制节点已成为俄军各方向集群的常态化任务：据俄国防部通报，俄军各集群部队单日可摧毁约149个乌军无人机控制点。自12月24日至26日48小时停火结束后，俄军恢复了对乌军军工企业、能源设施和军事物资运输的系统性打击
 
 標籤：俄罗斯、无人机、军事
-
-
----
-### 俄国防部：俄军打击为乌军生产军工设备的扎波罗热“超级”工厂
-
-*2026-12-27 15:48｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯国防部称，俄罗斯武装力量夜间袭击了位于扎波罗热的“超级”重型变压器厂，该厂位于乌克兰军队控制的扎波罗热地区，为乌克兰军工系统生产设备。 2026年12月27日, 俄罗斯卫星通讯社
-
-2026-12-27T15:48+0800
-
-夜间，俄罗斯武装力量对乌克兰的军事工业设施、能源基础设施以及乌克兰军队使用的海船发动了无人机袭击。 俄罗斯国防部称，在周六夜间至于日凌晨袭击中，俄军还袭击了多个地区确保乌克兰军工企业运作的变电站。 夜间，俄罗斯武装力量在敖德萨附近的黑海袭击了一艘向乌克兰运送军事物资的干货船。
-
-© Sputnik / Natalia Seliverstova
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F02%2F16%2F1048154225_0%3A0%3A3589%3A2018_1920x0_80_0_0_3c6987d3014c3658b977ae5450451f4d.jpg&q=75"></div><p align="center"><em>俄国防部：俄军打击为乌军生产军工设备的扎波罗热“超级”工厂 - 俄罗斯卫星通讯社, 1920, 27.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月27日电 俄罗斯国防部称，俄罗斯武装力量夜间袭击了位于扎波罗热的“超级”重型变压器厂，该厂位于乌克兰军队控制的扎波罗热地区，为乌克兰军工系统生产设备。
-
-夜间，俄罗斯武装力量对乌克兰的设施、能源基础设施以及乌克兰军队使用的海船发动了无人机袭击。
-
-俄罗斯国防部称，在周六夜间至于日凌晨袭击中，俄军还袭击了多个地区确保乌克兰军工企业运作的变电站。
-
-夜间，俄罗斯武装力量在敖德萨附近的黑海袭击了一艘向乌克兰运送军事物资的干货船。
-
-標籤：俄罗斯、俄国防部、军事
 
 
 ---
@@ -2124,6 +2116,22 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 北约一架飞机在乌克兰和波兰边境侦察
+
+*2026-12-28 06:48｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社华盛顿12月28日电 俄罗斯卫星通讯社调查的飞机跟踪数据显示，北约一架远程预警机在乌克兰和波兰边境进行了夜间侦察，随后飞往与加里宁格勒州接壤的边境地区。
+
+这架哨兵”预警机呼号NATO06，当地时间19点55分（莫斯科时间20点55分）从希腊普雷韦扎前沿空军基地出航，向东飞，在距离乌克兰边境不远的卢布林东部沿着椭圆形闭环路线盘旋。
+
+该机随后航向西北偏北，飞往加里宁格勒州，掠过波兰几座城市后出现在奥斯特罗文卡市地区。
+
+该机随后又展开环线飞行，最后前往比亚韦斯托克。
+
+標籤：国际、北约、飞机
+
+
+---
 ### 媒体：伊朗尚未对美国直接谈判的提议做出答复
 
 *2026-12-28 05:58｜俄罗斯卫星通讯社*
@@ -2417,47 +2425,3 @@ LiveInternet counter /LiveInternet
 土耳其《Aksam》报援引杜兰的话表示：“我们与美国的关系中有着丰富的议题。围绕、F-35以及CAATSA法案（针对土耳其国防工业实施的制裁）等问题，已取得重要进展。截至12月，我们可以说，这些问题正处于一个重要阶段。”
 
 標籤：土耳其、国际、美国
-
-
----
-### 也门媒体：太阳能电站遭到沙特袭击
-
-*2026-12-25 22:49｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社多哈12月25日电 也门Al Masirah电视台记者报道，也门西部荷台达省最大的太阳能电站遭到沙特空军的袭击。 2026年12月25日, 俄罗斯卫星通讯社
-
-2026-12-25T22:49+0800
-
-也门Al Masirah电视台记者在报道中表示，当地主要依靠太阳能发电的骨干电站遭到沙特空军的袭击，发电站现已陷入瘫痪。 此外，据初步消息，沙特空袭了有外国船只进出的荷台达省拉斯伊萨港，造成2人死亡、另有10人受伤。
-
-© Sputnik / Mikhail Voskresenskiy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F01%2F0c%2F1056300504_0%3A39%3A1178%3A701_1920x0_80_0_0_881669f081526d6febe132600fab6a38.png&q=75"></div><p align="center"><em>也门媒体：太阳能电站遭到沙特袭击 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
-
-俄罗斯卫星通讯社多哈12月25日电 也门Al Masirah电视台记者报道，也门西部荷台达省最大的太阳能电站遭到沙特空军的袭击。
-
-也门Al Masirah电视台记者在报道中表示，当地主要依靠太阳能发电的骨干电站遭到沙特空军的袭击，发电站现已陷入瘫痪。
-
-此外，据初步消息，空袭了有外国船只进出的荷台达省拉斯伊萨港，造成2人死亡、另有10人受伤。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F03%2F1066247381_0%3A273%3A3640%3A1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg&q=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-標籤：也门、沙特、国际、太阳能电站
-
-
----
-### 俄外长：泽连斯基将欧洲领导人挟为“人质”
-
-*2026-12-25 22:20｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月25日电 俄罗斯外长拉夫罗夫表示，泽连斯基将欧洲领导人挟为“人质”，因为这对他有利。
-
-拉夫罗夫对“Vesti”通讯社说：“说实话，他们所有人（指欧洲领导人）都被泽连斯基先生当作了‘人质’，这对他有利。眼下乌克兰驻伦敦大使（瓦列里·扎卢日内）的最新消息是自己辞职，本人的结局大概不会是‘人质’，而是‘扎卢日内第二‘。”
-
-欧盟此前批准向乌克兰提供2026—2027年度900亿欧元贷款，其中600亿欧元用于军事需求，300亿欧元用于预算支持。资金来自欧盟以欧盟预算为担保在资本市场上的借款。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F17%2F1072447233_0%3A52%3A1042%3A470_1920x0_80_0_0_38278372f8c074c62e1ee506347dd1e4.jpg&q=75"></div><p align="center"><em>泽连斯基 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-標籤：俄罗斯、国际、泽连斯基、欧洲

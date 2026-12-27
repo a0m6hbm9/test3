@@ -1,3 +1,13 @@
+### Melbourne man dies after Christmas Day e-scooter crash
+
+*2026-12-27 22:12*
+
+Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.
+
+標籤：Road Accidents and Incidents
+
+
+---
 ### Songbird blamed for killing eucalypt trees
 
 *2026-12-27 21:21｜Mikayla McGuirk-Scolaro*
@@ -235,13 +245,3 @@ Israeli strikes continue to rain down on Lebanon in a fresh wave of attacks agai
 Organisers of the popular Victorian music festival have shortened the four-day event amid forecasts of extreme heat, strong winds and increased fire danger on Monday and Tuesday.
 
 標籤：Extreme Weather Events、Pop Music
-
-
----
-### Boomers duo hit the scoreboard in frustrating NBA defeats
-
-*2026-12-27 07:59*
-
-Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.
-
-標籤：Basketball、Sport

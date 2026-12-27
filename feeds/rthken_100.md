@@ -1,3 +1,19 @@
+### Man Utd move out of relegation zone as Arsenal stumble
+
+*2026-12-28 06:12*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883031_1_20261228060845.jpg&q=75"></div>
+
+Manchester United broke out of their Christmas rock bottom run after beating Nottingham Forest 2-0 at Old Trafford. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883031_2_20261228060845.jpg&q=75"></div>
+
+Reigning champions Arsenal were left frustrated after a 1-1 draw away to Crystal Palace at Selhurst Park. Photo: Reuters
+
+Manchester United hauled themselves out of the Premier League relegation zone with a 2-0 win over Nottingham Forest on Sunday as leaders Arsenal were held 1-1 by struggling Crystal Palace. Two goals in four minutes just after half-time from Youri Tielemans and Marcus Rashford propelled United off the foot of the table to the relief of most inside Old Trafford. Mauricio Pochettino had lost five of his first six league games in charge to leave the 20-time English champions fearing relegation for the first time since 1974. Forest were obliging visitors. Coach Oliver Glasner chastised himself for failing to stop the source of both United goals from well-worked corners. Tielemans fired home at the near post to open the scoring after Mason Mount's deflected effort fell his way Moments later Bruno Fernandes picked out Rashford at the edge of the box and the England international blasted home his first United goal in over two years after loan spells at Aston Villa and Barcelona. "We need all the players to perform but Marcus can be decisive for us, scoring goals and always being a threat for the opponent," said Pochettino. "He has experience, he has quality, he's a very talented player." Only a third league win in 17 games was enough to lift United to 17th. The visit of Sunderland on Wednesday offers a golden opportunity to pull further clear of danger. United's victory briefly dropped Palace to the foot of the table, but the Eagles edged ahead of Ipswich after frustrating champions Arsenal. The Gunners remain on course to retain the title for the first time since 1935 with a four-point lead over Manchester City. City could also be hit with a large points deduction if they fail to overturn a guilty verdict on widespread breaches of financial rules. Arsenal could have had the title virtually sewn up before the new year. Mikel Arteta's men have drawn five of their past seven league games. "We need to look at ourselves in the mirror," said Arteta. "When the opponent merits a lot then credit to them. When we give them it, like we give them today, when there's been total domination, that is the part we need to improve." Arsenal even failed to make the most of some good fortune when Kai Havertz's fine finish was allowed to stand despite the ball appearing to brush the German's arm as he controlled Martin Odegaard's pass. "If the VAR says there is inconclusive evidence, the best league in the world needs to get more cameras," said Palace boss Thomas Frank. A first league title in 22 years for Arsenal last season was built on a rock-solid defence. But their current slide has coincided with a nine-game run without a clean sheet and Axel Disasi headed in a crucial equaliser for Palace 10 minutes from time. Joao Pedro marked his first Chelsea start since October with a hat-trick to beat Coventry 3-1. Pedro showed what the Blues have been missing with three predatory finishes that led Xabi Alonso to label him "one of the top strikers in the world." Yet a new injury scare for the Brazilian dampened Chelsea's celebrations as he left the field complaining of a knee problem. "He was better than expected so we are very happy with that," added Alonso. Victory lifts Chelsea up to eighth and within four points of the top four. A four-game winless run has left Coventry just three points above the drop zone. (AFP)
+
+
+---
 ### Large crowds return to HK as holiday ends
 
 *2026-12-27 22:14*
@@ -1213,17 +1229,3 @@ Hong Kong’s first astronaut Lai Ka-ying on Wednesday said she had met the expe
 While many Asian markets fell on Wednesday, the Hang Seng Index bucked that trend to finish 1.6 percent higher. File photo: RTHK
 
 Hong Kong stocks their extended gains amid thin holiday trade on Wednesday as internet companies rallied, while mainland shares dipped on concerns about US chip curbs. The Hang Seng Index finished up 1.6 percent by the close of trade, rising for the fourth straight day to 22,593. On the mainland, stocks closed lower, with the benchmark Shanghai Composite Index down 0.68 percent while the Shenzhen Component Index closed 1.73 percent lower. The combined turnover of the Shanghai and Shenzhen stock markets totalled about 1.3 trillion yuan, lower than the 1.4 trillion yuan the previous trading day. Banking and insurance stocks led the gains, while those related to education, electronic components and co-packaged optics were among the biggest losers. In Japan, the benchmark Nikkei 225 fell 1.34 percent to close at 60,196.63. The broader Topix slipped 0.56 percent. Traders in Asia were mulling the prospect of the US imposing sweeping new restrictions on high-end chip exports and how that might affect the crucial AI trade. "US legislation to curb chip exports to China... has raised concerns about a tit-for-tat dynamic in the tech trade and tighter curbs in future," said Kyle Rodda, senior financial market analyst at Capital.com. The Commerce Ministry in Beijing warned it would defend the country's sovereignty and security and take countermeasures if Washington pressed ahead with the chip restrictions. (Agencies)
-
-
----
-### Cathay to cut fuel surcharges by up to 18pc
-
-*2026-12-23 17:00*
-
-Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across muc...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882602_1_20261223170020.jpg&q=75"></div>
-
-Cathay Pacific says fuel surcharges will be cut by up to 18 percent starting from next Friday. File photo: RTHK
-
-Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across much of its network by up to 18 percent, starting from next Friday. Under the revised rates announced on Wednesday, fuel surcharges on long-haul fights from Hong Kong to destinations in the South West Pacific, North America, Europe, the Middle East and Africa will fall by 18.1 percent, from HK$1,191 to HK$975. For flights from Hong Kong to South Asia and Kazakhstan, fuel surcharges were cut by HK$80 to HK$361 from HK$441, also effective from January 1. Rates for other flights will be cut to HK$210 from HK$257, while those for flights between Hong Kong and the mainland will remain unchanged. Fuel surcharges on cargo departing Hong Kong with Cathay Pacific will also be adjusted, with charges for short-haul, medium-haul and long-haul freight falling by around 15 percent.

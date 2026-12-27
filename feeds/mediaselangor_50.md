@@ -874,7 +874,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 巴生甘榜布迪曼昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
 
 （莎阿南26日讯）巴生甘榜布迪曼（Kampung Budiman）昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
@@ -912,7 +912,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=70"></div><p align="center"><em>甘榜布迪曼土崩巨石阻路 明早清理及移除</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div>
 
 （莎阿南26日讯）巴生甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam） 土崩事故巨石滚落 阻挡道路，雪兰莪大臣机构（MBI）已委任承包商，预计明早展开清理及移除巨石工程，以恢复道路通行。
 

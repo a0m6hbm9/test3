@@ -6,6 +6,22 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 
 ---
+### Trump says he will not sign bill that puts tight limits on AI chip exports
+
+*2026-12-27 22:34*
+
+Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
+
+
+---
+### Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
+
+*2026-12-27 22:35*
+
+Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+
+
+---
 ### Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services
 
 *2026-12-27 19:16*
@@ -19,14 +35,6 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 *2026-12-27 19:07*
 
 Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.
-
-
----
-### Two police motorcyclists seriously injured in M40 crash
-
-*2026-12-27 19:55*
-
-Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
 
 ---
@@ -46,14 +54,6 @@ Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning t
 
 
 ---
-### Trump says he plans to ban US cash transfers to Somalia
-
-*2026-12-27 21:44*
-
-The US president said on Sunday he will be signing an executive order to ban US remittances to Somalia. The country receives an estimated $2bn a year in overseas funds from its diaspora.
-
-
----
 ### Record Himalayan snow and rain raises threat of avalanches and landslides
 
 *2026-12-27 18:18*
@@ -62,17 +62,25 @@ At least 12 people have died in the region in the past 48 hours, with experts li
 
 
 ---
-### Tributes to men killed in Christmas Day house fire
+### Trump says he plans to ban US cash transfers to Somalia
 
-*2026-12-27 19:27*
+*2026-12-27 21:44*
 
-Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
+The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
+
+
+---
+### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
+
+*2026-12-27 18:22*
+
+Simon Harris says the Irish government will step up its planning for unification in the new year.
 
 
 ---
 ### US northeast braces for another powerful winter storm
 
-*2026-12-27 17:48*
+*2026-12-27 22:04*
 
 Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
 
@@ -134,11 +142,11 @@ People started pushing at the entrance of the venue, resulting in some falling a
 
 
 ---
-### 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues
+### Two police motorcyclists seriously injured in M40 crash
 
-*2026-12-27 18:22*
+*2026-12-27 19:55*
 
-Simon Harris says the Irish government will step up its planning for unification in the new year.
+Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
 
 ---
@@ -158,19 +166,19 @@ The deaths are the first in the Saudi capital as a consequence of fighting with 
 
 
 ---
+### Tributes to men killed in Christmas Day house fire
+
+*2026-12-27 19:27*
+
+Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
+
+
+---
 ### Investigation launched after Royal Navy warship HMS Glasgow took on water
 
 *2026-12-27 10:29*
 
 BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
-
-
----
-### Rare The Hobbit book found in charity shop sells for £5,200
-
-*2026-12-27 18:01*
-
-The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
 
 
 ---
@@ -230,16 +238,16 @@ Youri Tielemans and Marcus Rashford scored in Manchester United's win against No
 
 
 ---
+### Woods wants to play majors in 2027 after 'long journey'
+
+*2026-12-27 22:11*
+
+Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.
+
+
+---
 ### Captain's dream Atkinson a true all-rounder - Agnew
 
 *2026-12-27 16:40*
 
 Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.
-
-
----
-### 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
-
-*2026-12-27 21:32*
-
-Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?

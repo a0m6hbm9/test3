@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T21:55:31+00:00</updated>
+  <updated>2026-12-27T22:35:16+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -19,6 +19,26 @@
     <link href="https://www.bbc.co.uk/news/articles/cw5yy4l24873o"/>
     <summary>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</summary>
     <published>2026-12-27T17:51:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo</id>
+    <title>Trump says he will not sign bill that puts tight limits on AI chip exports</title>
+    <updated>2026-12-27T22:34:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"/>
+    <summary>Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.</summary>
+    <published>2026-12-27T22:34:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
+    <title>Beau Greaves makes history as first woman to reach last 16 of World Darts Championship</title>
+    <updated>2026-12-27T22:35:16+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"/>
+    <summary>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.</summary>
+    <published>2026-12-27T22:35:16+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
@@ -41,16 +61,6 @@
     <published>2026-12-27T19:07:14+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
-    <title>Two police motorcyclists seriously injured in M40 crash</title>
-    <updated>2026-12-27T19:55:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
-    <summary>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.</summary>
-    <published>2026-12-27T19:55:12+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cw2447qzr0vro</id>
     <title>Serbia's student-led movement declares victory in presidential election</title>
     <updated>2026-12-27T21:08:48+00:00</updated>
@@ -71,16 +81,6 @@
     <published>2026-12-27T15:45:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqm223kp3py8o</id>
-    <title>Trump says he plans to ban US cash transfers to Somalia</title>
-    <updated>2026-12-27T21:44:15+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president said on Sunday he will be signing an executive order to ban US remittances to Somalia. The country receives an estimated $2bn a year in overseas funds from its diaspora.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqm223kp3py8o"/>
-    <summary>The US president said on Sunday he will be signing an executive order to ban US remittances to Somalia. The country receives an estimated $2bn a year in overseas funds from its diaspora.</summary>
-    <published>2026-12-27T21:44:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
     <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
     <updated>2026-12-27T18:18:37+00:00</updated>
@@ -91,24 +91,34 @@
     <published>2026-12-27T18:18:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c68005drrme8o</id>
-    <title>Tributes to men killed in Christmas Day house fire</title>
-    <updated>2026-12-27T19:27:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
+    <id>https://www.bbc.co.uk/news/articles/cqm223kp3py8o</id>
+    <title>Trump says he plans to ban US cash transfers to Somalia</title>
+    <updated>2026-12-27T21:44:15+00:00</updated>
+    <content type="html"><![CDATA[<p>The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c68005drrme8o"/>
-    <summary>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.</summary>
-    <published>2026-12-27T19:27:49+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqm223kp3py8o"/>
+    <summary>The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.</summary>
+    <published>2026-12-27T21:44:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
+    <title>'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues</title>
+    <updated>2026-12-27T18:22:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Simon Harris says the Irish government will step up its planning for unification in the new year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"/>
+    <summary>Simon Harris says the Irish government will step up its planning for unification in the new year.</summary>
+    <published>2026-12-27T18:22:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22jev7rpqo</id>
     <title>US northeast braces for another powerful winter storm</title>
-    <updated>2026-12-27T17:48:06+00:00</updated>
+    <updated>2026-12-27T22:04:40+00:00</updated>
     <content type="html"><![CDATA[<p>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c3x22jev7rpqo"/>
     <summary>Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.</summary>
-    <published>2026-12-27T17:48:06+00:00</published>
+    <published>2026-12-27T22:04:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
@@ -181,14 +191,14 @@
     <published>2026-12-27T21:55:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o</id>
-    <title>'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues</title>
-    <updated>2026-12-27T18:22:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Simon Harris says the Irish government will step up its planning for unification in the new year.
+    <id>https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo</id>
+    <title>Two police motorcyclists seriously injured in M40 crash</title>
+    <updated>2026-12-27T19:55:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"/>
-    <summary>Simon Harris says the Irish government will step up its planning for unification in the new year.</summary>
-    <published>2026-12-27T18:22:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"/>
+    <summary>Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.</summary>
+    <published>2026-12-27T19:55:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo</id>
@@ -211,6 +221,16 @@
     <published>2026-12-27T12:01:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c68005drrme8o</id>
+    <title>Tributes to men killed in Christmas Day house fire</title>
+    <updated>2026-12-27T19:27:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c68005drrme8o"/>
+    <summary>Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.</summary>
+    <published>2026-12-27T19:27:49+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cvrllk3l9598o</id>
     <title>Investigation launched after Royal Navy warship HMS Glasgow took on water</title>
     <updated>2026-12-27T10:29:17+00:00</updated>
@@ -219,16 +239,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cvrllk3l9598o"/>
     <summary>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.</summary>
     <published>2026-12-27T10:29:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5n44x07mrx8o</id>
-    <title>Rare The Hobbit book found in charity shop sells for £5,200</title>
-    <updated>2026-12-27T18:01:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5n44x07mrx8o"/>
-    <summary>The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.</summary>
-    <published>2026-12-27T18:01:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
@@ -301,6 +311,16 @@
     <published>2026-12-27T21:30:23+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo</id>
+    <title>Woods wants to play majors in 2027 after 'long journey'</title>
+    <updated>2026-12-27T22:11:59+00:00</updated>
+    <content type="html"><![CDATA[<p>Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo"/>
+    <summary>Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.</summary>
+    <published>2026-12-27T22:11:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo</id>
     <title>Captain's dream Atkinson a true all-rounder - Agnew</title>
     <updated>2026-12-27T16:40:12+00:00</updated>
@@ -309,15 +329,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo"/>
     <summary>Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.</summary>
     <published>2026-12-27T16:40:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo</id>
-    <title>'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?</title>
-    <updated>2026-12-27T21:32:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo"/>
-    <summary>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?</summary>
-    <published>2026-12-27T21:32:06+00:00</published>
   </entry>
 </feed>

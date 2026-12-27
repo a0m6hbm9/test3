@@ -770,15 +770,15 @@ Vietcombank副总经理白成龙建议企业通过银行账户办理收支业务
 ---
 ### 尚未开业餐馆突发火灾，疑因电线短路
 
-*2026-12-27 11:06｜阮新*
+*2026-12-27 11:06｜更新：2026-12-27 11:54｜阮新*
 
 位于福门乡双行街的一家餐馆尚未开业便突然发生火灾，黑烟冲起数十米高。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9758-8591.jpeg&q=75"></div><p align="center"><em>餐馆突发火灾。建文摄</em></p>
 
 截至12月27日上午10时左右，福门乡公安与有关单位封锁现场，勘查火灾现场并调查起火原因。
 
 据初步消息，当日上午8时左右，餐馆底层突然起火。短短几分钟内，火势便蔓延至整个底层，滚滚黑烟冲天而起。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9758-8591.jpeg&q=75"></div><p align="center"><em>餐馆突发火灾。建文摄</em></p>
 
 事发后，多名路人停下围观、拍摄视频，也有人高声呼喊报警。
 

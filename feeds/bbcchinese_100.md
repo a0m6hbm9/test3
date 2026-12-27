@@ -24,6 +24,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+
 不久後，數以千計東德居民開始湧向邊境檢查站。
 
 沙波斯基那場措辭失當的宣布發表後短短數小時，柏林圍牆便不再是東西德之間的屏障。人們爬上圍牆，在牆頂跳舞慶祝。到了翌晚，我也成為他們的一員。
@@ -151,6 +153,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 這些困境在韓國已愈來愈普遍。自2018年以來，供應傳統韓國料理的餐廳佔比逐年下降。儘管韓式餐廳仍佔全國食肆的大多數，但日式餐廳和漢堡店正日益興盛。去年，至少有7,000家韓式餐廳結業。
 
 酸辣的泡菜、色彩繽紛的韓式拌飯，以及鮮嫩多汁的韓式烤肉，憑藉韓劇和Netflix《黑白大廚》等節目風靡全球，但在韓國本土，情況卻截然不同。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 數十年的經濟增長重塑了韓國的餐飲業，也令那些塑造韓國飲食特色的獨特烹飪傳統愈來愈難以延續。
 
@@ -664,6 +668,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 劇集主創團隊曾承諾，新劇將探索全新的故事線，這一點讓佩羅十分喜歡。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
+
 她說：「在小說裏，妙麗告訴我們，當『麻瓜出身』的巫師（父母都不會魔法的巫師）收到霍格華茲的入學通知書時，總會有一位老師親自上門解釋。」
 
 「而在電視劇裏，我們真的看到了這一幕。我覺得非常棒。」
@@ -795,6 +801,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 「美相關立法如若實施，必將引發國際產供鏈的巨大震盪和混亂，美方對此應承擔全部責任。」聲明說。
 
 特朗普週三接受《華爾街日報》訪問時承認，新法可能對全球經濟造成嚴重影響，稱其「很可能引發大規模貿易戰，甚至更糟」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 中方聲明的強硬措辭，令全球兩大經濟體本週較早時候宣佈的 延長貿易戰休戰協議 蒙上陰影。
 
@@ -929,6 +937,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 *2026-12-25 07:43*
 
 學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc3c2%2Flive%2Fdc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 圖像加註文字， 中國的聖誕節慶祝活動近年屢遭打壓。
 

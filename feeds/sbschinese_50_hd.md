@@ -318,46 +318,6 @@ Updated 2 days ago, 5:20 pm
 
 
 ---
-### 聖誕暴雨襲雪梨 機場附近道路水浸交通受阻
-
-*2026-12-25 15:16*
-
-新州聖誕節 (12 月 25 日) 假期受惡劣天氣影響，雪梨機場附近多條主要道路出現水浸，交通大受影響，駕駛人士需要預留額外時間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbc%2Ffa%2Fae530d9445bf935c5b712784c15d%2F20261225168574668575-original.jpg&q=75"></div>
-
-新州多個地區聖誕日天氣不穩定，雪梨機場附近因路面積水，一度造成混亂。 Source: AAP / Anthony Behar
-
-Published 25 December 2026 3:16 pm
-
-Updated 25 December 2026 11:01 pm
-
-Presented by Aaron Wan
-
-新州交通部門表示，雪梨 Wolli Creek 區 Princes Highway 近 Gertrude Street 一帶出現路面積水，南行方向有一條行車線需要封閉。
-
-鄰近 Arncliffe 的 Marsh Street，來回方向亦受交通擠塞影響。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0f%2F3c%2Fba1eccfb43f580882a68f5029768%2F20261225126415311777-original.jpg&q=75"></div>
-
-雪梨橫風橫雨，多處地方出現水浸。 Source: AAP / CHRISTIAN GILLIES
-
-當局呼籲駕駛人士減慢車速、小心駕駛，出發前先查閱最新交通消息，切勿駛入被洪水淹浸的道路。
-
-澳洲氣象局警告，新州多個地區仍然受到惡劣天氣警告，大雨及具破壞力的強風吹襲可能持續至星期六，雪梨大都會區亦有出現突發水浸 (flash flooding) 風險。
-
-各地近日天氣兩極。經過連串溫暖天氣後，新州雪山地區平安夜錄得降雪，部份地區，包括 Charlotte Pass、Thredbo 及 Perisher 可能出現近 20 年來最寒冷聖誕節。
-
-若降雪持續，將是澳洲大陸自 2006 年以來，首次出現白色聖誕節。截至 25 日下午，沒有降大雪報告，預計大部份積雪將於晚上至翌天清晨融化。
-
-另一方面，西澳南部包括珀斯在內的地區，氣溫遠高於平均水平，部份內陸地區列為極端火災危險級別。
-
-此外，新州緊急服務部預計，過去星期三 (12 月 23 日) 風暴造成的善後工作將持續至周六 (12 月 26日)。當局早前接獲數百宗求助電話，涉及供電電線受損，增加清理工作的難度。
-
-發言人 Andrew Edmunds 表示，Hornsby、雪梨市中心及 Parramatta 是受影響最嚴重地區，清理工作仍需時間。
-
-
----
 ### 新加坡保健系統遭非法登入 三度受襲料110萬人資料被存取
 
 *2026-12-25 16:03*
@@ -692,83 +652,21 @@ Published 26 December 2026 8:18 am
 
 
 ---
-### 一文睇清聖誕新年假期商舖營業時間
+### 我們的團隊 - Meet the Cantonese team
 
-*2026-12-22 13:18*
+*2014-09-26 14:09*
 
-澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
+SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2a%2Fd8%2F800490fd458b8aa4de2ce039b07b%2F20231224001881622757-original.jpg&q=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
 
-2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
+31 December 2024 11:23 am
 
-Published 22 December 2026 1:18 pm
+Skip to article content
 
-Updated 22 December 2026 5:03 pm
+為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
 
-部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F08%2F13%2F55a05a6c40d7bebace1b633694cc%2F20230120001754572442-originalwoolworths.jpg&q=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
-
-Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
-
-Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
-
-昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F62%2F9d%2Faf76f4e041309d93fff282ea9585%2Fcoles-faces-the-accc-in-court-aap.jpg&q=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
-
-Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
-
-部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
-
-昆州、新州、維州、首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbe966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg&q=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
-
-聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
-
-Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
-
-北領地、塔州及首都領地沒有 Aldi 分店。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fhanif_rahimi_iga_-4.jpg&q=75"></div><p align="center"><em>Hanif Rahimi</em></p>
-
-IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
-
-IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
-
-部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
-
-不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2F3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg&q=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
-
-Kmart 聖誕節及新年假期營業時間。 Source: AAP
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Ftarget.jpg&q=75"></div><p align="center"><em>Target will be restructured</em></p>
-
-Target 分店營業時間各有不同。 Source: AAP
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbigw.jpg&q=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
-
-消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
-
-Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fmyer_0.jpg&q=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
-
-Myer 假期調整分店營業時間。 Source: AAP
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2F21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg&q=75"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
-
-Westfield 分店於聖誕節全部休息。 Source: AAP
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fnsw_campbelltown_bunnings_has_a_covid_infected_case.jpg&q=75"></div><p align="center"><em>Bunnings store</em></p>
-
-Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
-
-Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
+廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
 
 
 ---
@@ -823,24 +721,6 @@ Published 24 December 2026 2:16 pm
 世衞暫時沒有因今次感染個案而建議實施國際旅遊限制。而新加坡傳染病管理局日前宣布加強邊境衛生防疫措施。新加坡目前尚未接獲任何 MERS 確診通報，評估病毒輸入當地風險仍屬偏低。
 
 澳洲方面，疾控中心表示，至今未曾在澳洲人口或駱駝群中，發現中東呼吸綜合症病毒。當局建議前往有傳播地區人士，避免接觸駱駝、飲用未經巴士德消毒的駱駝奶或進食未煮熟的駱駝肉。若從受影響地區返澳後兩星期內出現呼吸道症狀，應盡快求醫，並告知醫護人員近期的外遊紀錄。
-
-
----
-### 我們的團隊 - Meet the Cantonese team
-
-*2014-09-26 14:09*
-
-SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
-
-31 December 2024 11:23 am
-
-Skip to article content
-
-為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
-
-廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
 
 
 ---
@@ -1439,6 +1319,46 @@ By Niv Sadrolodabaee
 一则留言写道：“她是一位领袖，也是灵感的源泉。罗达长者智慧、慷慨、善良、充满关怀。她让这个世界变得更好。”
 
 罗伯茨的家人已授权SBS和国家原住民电视台（NITV）播出其影像资料，以纪念并致敬她的一生与不朽遗产。
+
+
+---
+### 聖誕暴雨襲雪梨 機場附近道路水浸交通受阻
+
+*2026-12-25 15:16*
+
+新州聖誕節 (12 月 25 日) 假期受惡劣天氣影響，雪梨機場附近多條主要道路出現水浸，交通大受影響，駕駛人士需要預留額外時間。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbc%2Ffa%2Fae530d9445bf935c5b712784c15d%2F20261225168574668575-original.jpg&q=75"></div>
+
+新州多個地區聖誕日天氣不穩定，雪梨機場附近因路面積水，一度造成混亂。 Source: AAP / Anthony Behar
+
+Published 25 December 2026 3:16 pm
+
+Updated 25 December 2026 11:01 pm
+
+Presented by Aaron Wan
+
+新州交通部門表示，雪梨 Wolli Creek 區 Princes Highway 近 Gertrude Street 一帶出現路面積水，南行方向有一條行車線需要封閉。
+
+鄰近 Arncliffe 的 Marsh Street，來回方向亦受交通擠塞影響。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F0f%2F3c%2Fba1eccfb43f580882a68f5029768%2F20261225126415311777-original.jpg&q=75"></div>
+
+雪梨橫風橫雨，多處地方出現水浸。 Source: AAP / CHRISTIAN GILLIES
+
+當局呼籲駕駛人士減慢車速、小心駕駛，出發前先查閱最新交通消息，切勿駛入被洪水淹浸的道路。
+
+澳洲氣象局警告，新州多個地區仍然受到惡劣天氣警告，大雨及具破壞力的強風吹襲可能持續至星期六，雪梨大都會區亦有出現突發水浸 (flash flooding) 風險。
+
+各地近日天氣兩極。經過連串溫暖天氣後，新州雪山地區平安夜錄得降雪，部份地區，包括 Charlotte Pass、Thredbo 及 Perisher 可能出現近 20 年來最寒冷聖誕節。
+
+若降雪持續，將是澳洲大陸自 2006 年以來，首次出現白色聖誕節。截至 25 日下午，沒有降大雪報告，預計大部份積雪將於晚上至翌天清晨融化。
+
+另一方面，西澳南部包括珀斯在內的地區，氣溫遠高於平均水平，部份內陸地區列為極端火災危險級別。
+
+此外，新州緊急服務部預計，過去星期三 (12 月 23 日) 風暴造成的善後工作將持續至周六 (12 月 26日)。當局早前接獲數百宗求助電話，涉及供電電線受損，增加清理工作的難度。
+
+發言人 Andrew Edmunds 表示，Hornsby、雪梨市中心及 Parramatta 是受影響最嚴重地區，清理工作仍需時間。
 
 
 ---

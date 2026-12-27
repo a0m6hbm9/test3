@@ -70,11 +70,11 @@
 
 民眾黨主席黃國昌說：「因為時程非常短14日就要登記了，那如果有戶口的問題的話早上，明天只剩下一天要把它處理完成，那所以我一定要在明天早上先開中央委員會。」}沒正面回應，接下來是否還會跟國民黨討論人選，在國民黨還在舉棋不定之時，黃國昌的搶先，看似又替民眾黨留下談判籌碼！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116331.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112118.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612093110046.jpg&q=75"></div>
 
 標籤：立委、彰化、補選、黃國昌、吳皇昇
 
@@ -100,7 +100,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112326.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611243104669.jpg&q=75"></div>
 
 標籤：價格、中國、市場、鑽石
 
@@ -148,7 +148,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116416.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116415.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116415.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612273116408.jpg&q=75"></div>
 
@@ -203,6 +203,20 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104418.jpg&q=75"></div>
 
 標籤：苗栗、里長、補選、身亡、自撞
+
+
+---
+### 台南「耶誕老人屋」掀打卡潮　屋主不堪亂象無奈拆 - 生活
+
+*2026-12-27 09:05｜華視新聞網*
+
+台南「耶誕老人屋」掀打卡潮 屋主不堪亂象無奈拆
+
+台南有一處「耶誕老人屋」，氛圍十足變身民眾打卡熱點，不過也衍伸交通亂象。
+
+台南安平一處民宅外牆爬滿了「充氣耶誕老人」，原來這是屋主為了滿足女兒的耶誕願望布置的，不過意外變成了民眾的打卡好去處，卻也產生停車亂象，民眾大聲聊天也造成住戶困擾，對此，屋主曾經多次喊話勸導但成效不彰，原先規劃展示到農曆年前，只好提前在26日熄燈全數裝飾拆除。
+
+標籤：台南、亂象、房屋、耶誕老人、打卡
 
 
 ---

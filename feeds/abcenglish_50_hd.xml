@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T21:21:46+00:00</updated>
+  <updated>2026-12-27T22:12:44+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966</id>
+    <title>Melbourne man dies after Christmas Day e-scooter crash</title>
+    <updated>2026-12-27T22:12:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966"/>
+    <summary>Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-27T22:12:44+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986</id>
     <title>Songbird blamed for killing eucalypt trees</title>
@@ -363,17 +374,5 @@
     <category term="Extreme Weather Events"/>
     <category term="Pop Music"/>
     <published>2026-12-27T12:21:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390</id>
-    <title>Boomers duo hit the scoreboard in frustrating NBA defeats</title>
-    <updated>2026-12-27T07:59:30+00:00</updated>
-    <content type="html"><![CDATA[<p>Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390"/>
-    <summary>Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-27T07:59:30+00:00</published>
   </entry>
 </feed>

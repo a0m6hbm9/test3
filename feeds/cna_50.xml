@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-28T05:17:00+08:00</updated>
+  <updated>2026-12-28T06:12:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -11,9 +11,52 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.cna.com.tw.ico</icon>
   <subtitle>中央社 CNA 全球書面語新聞 自動轉載 ─ 授權：版權屬中央通訊社（中央社 CNA）及公眾</subtitle>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612280009.aspx</id>
+    <title>川普改口拒簽晶片管制法案　稱傷美中關係與美農民</title>
+    <updated>2026-12-28T06:26:00+08:00</updated>
+    <author>
+      <name>陳亦偉</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261228%2F960x640_wmkn_953625730908_0.jpg&q=75"/>
+</p>
+<p align="center"><em>美國總統川普（右）27日表示，晶片管制法案會損害美中關係。（OLI SCARFF/Pool via 路透社）</em>
+</p>
+<p>（中央社華盛頓27日綜合外電報導）美國總統川普今天在社群媒體貼出長文，改口說他不會簽署晶片管制法案。川普說這項法案沒必要，卻會損害美中關係，且這項法案會對美國農民帶來空前傷害。
+</p>
+<p>另據Axios新聞網掌握到的消息，白宮在耶誕假期期間代表川普向共和黨籍國會議員發出訊息，警告限制晶片出口的立法恐引發第三次世界大戰。
+</p>
+<p>美國參、眾兩院上週先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等3大配套。
+</p>
+<p>AI監督法案將川普政府禁止向中國、伊朗、古巴及北韓等對手國出口最先進AI晶片的措施法制化，並賦予國會審查及否決特定出口許可的權力；MATCH法案禁止向「對手國家」境內的企業銷售晶片製造設備，並要求美國盟友一同配合；晶片安全法案則要求加裝安全機制，以偵測晶片是否遭非法轉運。
+</p>
+<p>川普早先認為這項法案將損害美國晶片產業，並可能引發與中國貿易戰。但他24日表示會簽署法案，不過也暗示可能會在執行層面上放寬力道。
+</p>
+<p>然而川普27日下午在真實社群（Truth Social）貼出長文，改口說不會簽署晶片管制法案。
+</p>
+<p>川普說：「我不會簽署2026年現代化出口管制法案（Export Controls Modernization Act of 2026），因為這項法案沒有必要，卻會嚴重損害我們與中國的關係。」
+</p>
+<p>「重要的是，現代化出口管制法案對美國農民造成的傷害，將超過以往任何一項法案。中國原本準備大幅增加採購美國農產品....如今，這一切全都泡湯了！而這一切只是為虛張聲勢，讓某些參議員有機會炫耀自己有多『強硬』。」
+</p>
+<p>川普強調，美國已有相關法案賦予政府保護晶片等產業所需的權力，而新的管制法案將迫使中國大幅加快晶片製造進程，「在這項荒謬法案通過之前，中國原本根本無意這麼做」。（編譯： 陳亦偉 ）1151228
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F2000x2340_wmkn_6372932821309_0.jpg&q=75"/>
+</p>
+<p align="center"><em>美國晶片出口管制法案重點。（中央社製圖）</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612280009.aspx"/>
+    <summary>美國總統川普今天在社群媒體貼出長文，改口說他不會簽署晶片管制法案。川普說這項法案沒必要，卻會損害美中關係，且這項法案會對美國農民帶來空前傷害。</summary>
+    <category term="現代化出口管制法案"/>
+    <category term="硬體技術管制多邊協調法案"/>
+    <category term="第三次世界大戰"/>
+    <category term="川普"/>
+    <category term="中國"/>
+    <category term="人工智慧"/>
+    <published>2026-12-28T06:12:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612280008.aspx</id>
     <title>川普政府考慮對古巴動武　民主黨議員齊聲反對</title>
-    <updated>2026-12-28T05:38:00+08:00</updated>
+    <updated>2026-12-27T22:36:27.163656+00:00</updated>
     <author>
       <name>廖漢原</name>
     </author>
@@ -54,7 +97,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612280007.aspx</id>
     <title>塞爾維亞總統大選　學生運動宣布自家候選人高票當選</title>
-    <updated>2026-12-27T21:59:13.263002+00:00</updated>
+    <updated>2026-12-27T22:36:27.163656+00:00</updated>
     <author>
       <name>陳亦偉</name>
     </author>
@@ -278,54 +321,6 @@
     <category term="美國空軍"/>
     <category term="中國"/>
     <published>2026-12-28T00:53:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612270174.aspx</id>
-    <title>忘了科技7雄 華爾街看好明年股市由超大型雲端業者占鰲頭</title>
-    <updated>2026-12-27T15:43:00+00:00</updated>
-    <author>
-      <name>張正芊</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社紐約27日綜合外電報導）近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。
-</p>
-<p>「華爾街日報」（The Wall Street Journal）報導，「科技7雄」（Magnificent Seven）原本在近幾年還是火熱話題，但已是過去；晶片股雖曾在今年初爆發強勁漲勢，之後也已大幅消風。如今投資人將目光轉向這群AI超大型雲端業者。
-</p>
-<p>這類企業通常包括科技7雄中的亞馬遜（Amazon）、Google（谷歌）母公司Alphabet和微軟（Microsoft），以及臉書（Facebook）母公司Meta，有時還加入甲骨文（Oracle）和SpaceX（太空探索科技公司）。
-</p>
-<p>超大型雲端業者股價現行季先是走軟，最後2週再反轉走揚；其中亞馬遜股價本月至今上漲約6%，甲骨文更勁揚近9%。
-</p>
-<p>這些業者的優勢，包括資產負債表相對強健、核心業務暢旺及在AI普及過程中扮演領導角色。它們的大規模支出計畫，也預期將推動股市AI熱潮延續至明年。
-</p>
-<p>高盛（Goldman Sachs）分析師便預估，超大型雲端業者明年資本支出將較今年增加58%，達到1兆4000億餘美元（約新台幣46兆2000億元）。
-</p>
-<p>包括高盛、摩根士丹利（Morgan Stanley）和摩根大通（JPMorgan）等華爾街大投行都看好超大型雲端業者，理由之一是無論資料中心相關投資熱潮會持續或縮手，都不會影響其受惠。
-</p>
-<p>根據市場人士說法，在龐大的產業投資來自少數幾家超大型雲端業者的情況下，實際上讓它們主導AI類股走勢。
-</p>
-<p>若這些業者繼續按計畫投資資料中心，就能讓AI產業的循環綿延不絕，並使得這波科技熱潮仰賴的算力最終大多掌握在其手中。
-</p>
-<p>而若超大型雲端業者接下來減少支出，或許會衝擊AI生態圈中其他業者獲利；但這些業者因之前為了跟上競賽而不斷消耗現金，若開始減支，反而能讓其資產負債表更強健。
-</p>
-<p>加上這些超大型雲端業者的核心業務已站穩腳步，很可能將帶來源源不絕的獲利。它們甚至可能出手買庫藏股，讓股東受惠。
-</p>
-<p>這和晶片製造商、電力供應商及資料中心承包商等基礎設施類股形成對比，這類業者常直接受惠於超大型雲端業者支出，股價也在今年稍早大漲；但隨著愈來愈多投資人擔心AI建設擴張已近高峰，其股價也開始明顯走跌。
-</p>
-<p>Argent資本管理公司（Argent Capital Management）投資組合經理人艾勒布魯克（Jed Ellerbroek）便直言，超大型雲端業者是較穩健標的，因為「它們不必依靠明年興建比今年更多的資料中心」。（編譯： 張正芊 ）1151227
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612270174.aspx"/>
-    <summary>近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。</summary>
-    <category term="甲骨文"/>
-    <category term="臉書"/>
-    <category term="人工智慧"/>
-    <category term="資料中心"/>
-    <category term="科技股"/>
-    <category term="資本支出"/>
-    <category term="微軟"/>
-    <category term="華爾街日報"/>
-    <category term="股市"/>
-    <category term="高盛"/>
-    <published>2026-12-27T23:43:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612270118.aspx</id>
@@ -654,6 +649,57 @@
     <published>2026-12-26T21:00:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612270174.aspx</id>
+    <title>忘了科技7雄 華爾街看好明年股市由超大型雲端業者占鰲頭</title>
+    <updated>2026-12-27T22:36:27.163656+00:00</updated>
+    <author>
+      <name>張正芊</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261228%2F2000x1122_wmkn_365244172412_0.jpg&q=75"/>
+</p>
+<p align="center"><em>示意圖。（圖取自Unsplash圖庫）</em>
+</p>
+<p>（中央社紐約27日綜合外電報導）近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。
+</p>
+<p>「華爾街日報」（The Wall Street Journal）報導，「科技7雄」（Magnificent Seven）原本在近幾年還是火熱話題，但已是過去；晶片股雖曾在今年初爆發強勁漲勢，之後也已大幅消風。如今投資人將目光轉向這群AI超大型雲端業者。
+</p>
+<p>這類企業通常包括科技7雄中的亞馬遜（Amazon）、Google（谷歌）母公司Alphabet和微軟（Microsoft），以及臉書（Facebook）母公司Meta，有時還加入甲骨文（Oracle）和SpaceX（太空探索科技公司）。
+</p>
+<p>超大型雲端業者股價現行季先是走軟，最後2週再反轉走揚；其中亞馬遜股價本月至今上漲約6%，甲骨文更勁揚近9%。
+</p>
+<p>這些業者的優勢，包括資產負債表相對強健、核心業務暢旺及在AI普及過程中扮演領導角色。它們的大規模支出計畫，也預期將推動股市AI熱潮延續至明年。
+</p>
+<p>高盛（Goldman Sachs）分析師便預估，超大型雲端業者明年資本支出將較今年增加58%，達到1兆4000億餘美元（約新台幣46兆2000億元）。
+</p>
+<p>包括高盛、摩根士丹利（Morgan Stanley）和摩根大通（JPMorgan）等華爾街大投行都看好超大型雲端業者，理由之一是無論資料中心相關投資熱潮會持續或縮手，都不會影響其受惠。
+</p>
+<p>根據市場人士說法，在龐大的產業投資來自少數幾家超大型雲端業者的情況下，實際上讓它們主導AI類股走勢。
+</p>
+<p>若這些業者繼續按計畫投資資料中心，就能讓AI產業的循環綿延不絕，並使得這波科技熱潮仰賴的算力最終大多掌握在其手中。
+</p>
+<p>而若超大型雲端業者接下來減少支出，或許會衝擊AI生態圈中其他業者獲利；但這些業者因之前為了跟上競賽而不斷消耗現金，若開始減支，反而能讓其資產負債表更強健。
+</p>
+<p>加上這些超大型雲端業者的核心業務已站穩腳步，很可能將帶來源源不絕的獲利。它們甚至可能出手買庫藏股，讓股東受惠。
+</p>
+<p>這和晶片製造商、電力供應商及資料中心承包商等基礎設施類股形成對比，這類業者常直接受惠於超大型雲端業者支出，股價也在今年稍早大漲；但隨著愈來愈多投資人擔心AI建設擴張已近高峰，其股價也開始明顯走跌。
+</p>
+<p>Argent資本管理公司（Argent Capital Management）投資組合經理人艾勒布魯克（Jed Ellerbroek）便直言，超大型雲端業者是較穩健標的，因為「它們不必依靠明年興建比今年更多的資料中心」。（編譯：張正芊）1151227
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612270174.aspx"/>
+    <summary>近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。</summary>
+    <category term="甲骨文"/>
+    <category term="臉書"/>
+    <category term="人工智慧"/>
+    <category term="資料中心"/>
+    <category term="科技股"/>
+    <category term="資本支出"/>
+    <category term="微軟"/>
+    <category term="華爾街日報"/>
+    <category term="股市"/>
+    <category term="高盛"/>
+    <published>2026-12-27T23:43:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612270173.aspx</id>
     <title>以色列央行總裁請辭　稱留任至2027年3月以利交接</title>
     <updated>2026-12-27T15:29:00+00:00</updated>
@@ -684,36 +730,6 @@
     <category term="哈瑪斯"/>
     <category term="尼坦雅胡"/>
     <published>2026-12-27T23:29:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612270169.aspx</id>
-    <title>真主黨：參謀長身亡為黎巴嫩和中東帶來危險後果</title>
-    <updated>2026-12-27T14:29:00+00:00</updated>
-    <author>
-      <name>洪啓原</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社貝魯特27日綜合外電報導）黎巴嫩武裝組織「真主黨」（Hezbollah）執行委員會主席達穆什今天表示，以色列軍隊擊斃真主黨參謀長伊薩，為黎巴嫩和中東區域帶來危險後果，矢言他的鮮血「不會白流」。
-</p>
-<p>法新社報導，真主黨在自家大本營貝魯特南郊為伊薩舉行葬禮。伊薩（Bilal Abu Issa）本名是穆罕默德．阿里．夏夫（Mohammed Ali Sharf），他負責作戰規劃與戰力重建。
-</p>
-<p>達穆什（Ali Damoush）在葬禮中表示：「這位偉大的指揮官遭暗殺…意味黎巴嫩和整個地區進入一個美以兩國促使局勢升高的新階段，不僅對黎巴嫩、對整個區域都將產生危險的後果與反彈。」
-</p>
-<p>同時，以色列軍方今天表示，已對黎巴嫩東部2處真主黨據點展開打擊。
-</p>
-<p>獲美國支持的黎巴嫩總統奧恩（Joseph Aoun）表示，週末這些空襲構成「危險的情勢升高，公然侵犯黎巴嫩主權與領土完整」，也再次違反國際協議與承諾。
-</p>
-<p>以軍發表聲明說，已對真主黨在黎巴嫩貝卡（Beqaa）地區使用的「1處軍事據點內設施」和1處「武器儲存設施」發動打擊。（編譯： 洪啓原 ）1151227
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612270169.aspx"/>
-    <summary>黎巴嫩武裝組織「真主黨」（Hezbollah）執行委員會主席達穆什今天表示，以色列軍隊擊斃真主黨參謀長伊薩，為黎巴嫩和中東區域帶來危險後果，矢言他的鮮血「不會白流」。</summary>
-    <category term="奧恩"/>
-    <category term="美國"/>
-    <category term="貝魯特"/>
-    <category term="黎巴嫩"/>
-    <category term="以色列"/>
-    <category term="真主黨"/>
-    <published>2026-12-27T22:29:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612270172.aspx</id>
