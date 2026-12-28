@@ -50,6 +50,22 @@
 
 
 ---
+### 国际象棋：战胜哈萨克斯坦队的我国青年将在半决赛与白俄罗斯同龄人较量
+
+*2026-12-28 16:15｜Sherzod Isayev*
+
+在土耳其伊斯坦布尔市举行的国际象棋中小学生“FIDE ISCF World Schools Team Championship 2026”团体世界锦标赛四分之一决赛已结束。
+
+
+---
+### 哈萨克斯坦将为外国投资者和高技能专家引入“黄金签证”
+
+*2026-12-28 15:56｜Sherzod Isayev*
+
+据哈萨克斯坦共和国议会新闻处消息，“黄金签证”（Altyn Visa）获得权将授予外国投资者和商业移民、高技能专家、为在国家和国有部门工作而吸引的董事会成员和官员，以及在国际或国家层面取得成就的人士。
+
+
+---
 ### 学院以515枚奖牌、科学增长和新任务总结年度
 
 *2026-12-28 15:04｜Sherzod Isayev*
@@ -172,23 +188,7 @@
 
 移民局驻大韩民国代表处为在大韩民国天安市临时从事劳动活动的250名同胞组织了新年节日活动和流动接待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F13%2F09%2F04%2FEwKeIbn7smZthgWQXL3nj1jVoqXb2fy9_low.jpg&q=75"></div><p align="center"><em>我国元首与在韩国的同胞会见了</em></p>
-
-
----
-### 在德国达成了吸引1.1亿美元的协议
-
-*2026-12-25 16:50｜Sherzod Isayev*
-
-“商业发展银行”股份公司代表团在德国法兰克福市进行了工作访问。访问期间，与该国领先银行就吸引总额1.1亿美元的信贷资源达成协议。
-
-
----
-### 穆扎法尔别克·图拉博耶夫在“World Judo Masters”历史上创下独特成绩
-
-*2026-12-25 15:41｜Sherzod Isayev*
-
-乌兹别克斯坦柔道运动员穆扎法尔别克·图拉博耶夫被认定为在“World Judo Masters”赛事中于不同重量级别两次夺冠的唯一运动员。
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/13/09/04/EwKeIbn7smZthgWQXL3nj1jVoqXb2fy9_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>我国元首与在韩国的同胞会见了</em></p>
 
 
 ---
@@ -350,6 +350,8 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+
 
 ---
 ### 青年携手解决环境问题
@@ -397,6 +399,8 @@
 *2026-12-24 19:55｜Sherzod Isayev*
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月24日接见了由伊朗伊斯兰共和国外交部长赛义德·阿巴斯·阿拉格齐率领的代表团。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/03/08/13/20/usVUxOnTBbmMgpqNSSmIy2N7G0GpoUeA_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦副总理会见伊朗外交部长</em></p>
 
 
 ---

@@ -22,12 +22,6 @@
 
 此外，省政府还呼吁省内所有相关部门、机构、市县行政机构以及各级地方政府密切配合，共同落实活动计划，并广泛宣传活动相关信息。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -58,12 +52,6 @@
 
 双方同意鼓励边境地区地方政府及相关执法机构保持密切协调，共同预防和打击违法行为及跨国犯罪，从而维护边境地区的安全、稳定与安宁，造福两国人民。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -91,12 +79,6 @@
 发言人表示，作为邻国，柬埔寨和泰国肩负着维护和平、安全与稳定的重大共同责任，以造福两国人民及子孙后代。
 
 发言人补充说，恪守双方承诺并通过和平方式解决分歧，也将有助于维护地区稳定，并推动建设团结、凝聚力强且繁荣发展的东盟共同体。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -142,12 +124,6 @@
 
 中国通过参与人才培训、经验交流，以及推动研究成果与当地学校和社区建立联系，正在帮助柬埔寨加强考古专业人才队伍建设，并鼓励年轻一代关注和参与国家文化遗产保护工作。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -186,12 +162,6 @@
 
 该步行街沿西索瓦码头延伸，从柬埔寨邮政总局一直延伸至王宫。平时每逢星期六和星期日开放，时间为下午6时至晚上11时。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -215,12 +185,6 @@
 他还呼吁司法部门加快案件审理进度，并妥善做好被查封资产的临时管理工作，以配合法院审理程序，同时维护相关资产的经济价值。
 
 此外，高乐副首相指示各级法院和检察官采取更加积极主动的工作方式，确保打击利用科技手段实施诈骗活动的专项行动取得实效。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -246,12 +210,6 @@
 
 央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -274,12 +232,6 @@
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -301,12 +253,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/DXCy6EawlyRMzVHDSX4furBCjehDY5u2a155DBe7.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/jWfawEXN4wlIm1rzg2xEiPT9P4Iqa0vrOZGObyDR.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/28/Yp5YKo6BZStWxMecwXMnmeyMzP3iLAUQCkKiXXWy.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -350,23 +296,23 @@
 
 *2026-03-27｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
@@ -388,13 +334,13 @@
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_5.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75"></div>
 
@@ -434,13 +380,13 @@
 
 柬新社华盛顿，2026年2月20日 --
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75"></div>
 

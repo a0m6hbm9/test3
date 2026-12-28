@@ -38,6 +38,270 @@
 
 
 ---
+### 228 trường hợp OHCA do nhiệt độ giảm sâu trong 5 ngày qua
+
+*2026-12-28 18:48｜Minh Hà*
+
+Do ảnh hưởng của đợt rét đậm từ phía Bắc tràn về, trong 5 ngày qua toàn Đài Loan có tổng cộng 228 ca ngưng tim ngoại viện không do chấn thương. Theo các bác sĩ khuyến cáo, mức chênh lệch nhiệt độ lớn dễ gây ra những nguy cơ sức khỏe, đặc biệt do thay đổi nhiệt độ đột ngột vào các thời điểm như ngủ dậy hoặc trước và sau khi tắm, vì vậy cần hết sức lưu ý giữ ấm để tránh xảy ra sự cố đáng tiếc.
+
+Vài ngày nay, do ảnh hưởng của đợt rét đậm, nên toàn Đài Loan xảy ra nhiều trường hợp OHCA ngưng tim ngoại viện không do chấn thương. Tuy nhiên, theo cơ quan cứu hộ đặc biệt nhắc nhở, OHCA có thể do nhiều tình trạng bệnh lý nội khoa khác nhau, mà không phải tất cả đều liên quan trực tiếp đến thời tiết lạnh. Mặc dù không thể kết luận thay đổi nhiệt độ trực tiếp ảnh hưởng đến số lượng những ca bị OHCA, nhưng bác sĩ vẫn khuyến cáo nhóm người cao tuổi cũng như những người bị cao huyết áp, mỡ máu cao hoặc đường huyết cao, cần đề phòng sự chênh lệch nhiệt độ có thể gây ra những nguy cơ sức khỏe.
+
+==Bác sĩ Lâm Vị Văn // Khoa tim mạch Bệnh viện Tai-An== Vì sự kích thích đột ngột của hệ thần kinh tự chủ gây co mạch, tăng huyết áp và nhịp tim đập nhanh hơn, có thể dẫn đến sự dao động huyết áp, gây ra tai biến tim mạch và mạch máu não.
+
+Thay đổi nhiệt độ không chỉ xảy ra ngoài trời, những chi tiết nhỏ trong cuộc sống hàng ngày cũng có thể gây ra nguy cơ sức khỏe. Theo nhân viên cứu hộ tuyến đầu nhắc nhở, khi thức dậy vào sáng sớm hoặc trước và sau khi tắm là những thời điểm thay đổi nhiệt độ dễ bị mọi người lơ là. Vì vậy khuyến cáo cần để cơ thể thích nghi với môi trường trước khi làm bất kỳ việc nào tiếp theo, để tránh mạch máu bị kích thích đột ngột.
+
+==Đội trưởng Mục Hào Kiệt // Đại đội 4 Đội Shilin - Sở PCCC và Cứu hộ T.P Đài Bắc== Trước tiên hãy giữa thật ấm cho cơ thể khi vừa ngủ dậy, mặc thêm quần áo nếu cần, sau đó mới từ từ xuống giường. Về việc tắm rửa, cũng nhắc nhở mọi người, nếu muốn tắm rửa, nên nghỉ ngơi một chút sau khi về nhà để cơ thể ấm lên trước khi đi tắm.
+
+Ngoài ra, cơ quan cứu hộ cũng nhắc nhở mọi người nên mặc nhiều lớp quần áo khi ra ngoài. Khi ở trong nhà, đừng đứng quá gần máy sưởi điện, hãy giữ khoảng cách an toàn từ 1 đến 2 mét. Tuyệt đối không phơi quần áo trên máy sưởi, tránh việc giữ ấm không đạt hiệu quả mà còn gây sự cố ngoài ý muốn. Ngoài ra, nếu cảm thấy tức ngực, khó thở hoặc chóng mặt, đừng coi thường những triệu chứng này, hãy đến cơ sở y tế ngay để được điều trị kịp thời.
+
+
+---
+### Do hiện tượng bức xạ tản nhiệt, nhiều nơi nhiệt độ xuống dưới 8 độ C
+
+*2026-12-28 18:48｜Quốc Đạt*
+
+Do ảnh hưởng của hiện tượng bức xạ tản nhiệt, sáng nay, nhiệt độ tại một số khu vực giảm thấp chỉ còn 8 độ C. Dù nhiệt độ dự kiến tăng dần trong hai ngày thứ Ba và thứ Tư, nhưng đến đêm giao thừa, thời tiết sẽ tiếp tục chuyển lạnh. Đến ngày đầu năm mới, một đợt không khí lạnh tiếp tục tràn về, khiến nhiệt độ tại miền Trung, miền Bắc và Đông Bắc Đài Loan giảm xuống khoảng 11-12 độ C. Đến cuối tuần, có khả năng xuất hiện tuyết rơi tại các vùng núi cao.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306241%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Hôm nay dù trời nắng, những người đi xe máy ra đường lúc sáng sớm vẫn phải mặc áo khoác dày để chống rét. Do ảnh hưởng bởi luồng không khí lạnh di chuyển về phía Đông kèm theohiện tượng bức xạ tản nhiệt, vào sáng thứ Hai, nhiệt độ nhiều nơi giảm xuống dưới 12 độ C. Một số khu vực như Tân Trúc, Miêu Lật, Kim Môn và Mã Tổ xuống dưới 8 độ C. Từ thứ Ba, độ ẩm tăng nhẹ, khu vực từ Trung bộ trở lên phía Bắc và phía Đông Đài Loan có mưa rải rác. Tới đêm giao thừa 31/12, gió mùa Đông Bắc mạnh lên khiến nhiệt độ tụt mạnh. Trong dịp Tết Dương lịch, nhiệt độ thấp nhất tại khu vực từ miềnTrung trở lên phía Bắc và phía Đông Bắc có thể giảm xuống chỉ còn 11-12 độ C. Người dân có kế hoạch tham gia các hoạt động ngoài trời hoặc ngắm tuyết cần chú ý giữ ấm.
+
+
+---
+### Đường sắt Đài Loan liên tiếp xảy ra nhiều vụ tàu hỏa trật bánh
+
+*2026-12-28 18:47｜Minh Hà*
+
+Trong kỳ nghỉ lễ vừa qua, đường sắt Đài Loan liên tiếp xảy ra sự cố, sau vụ tàu trật bánh tại ga Liu-ying (Đài Nam) hôm thứ Bảy, và thậm chí toa tàu sự cố còn trượt khỏi đường ray thêm hai lần trong quá trình cứu hộ, thì đến sáng nay tại ga Xin-zuo-ying (Cao Hùng) lại xuất hiện sự cố tín hiệu, làm trễ giờ 12 chuyến tàu. Tính từ đầu năm đến nay, đường sắt Đài Loan đã ghi nhận 8 vụ trật bánh, mức cao kỷ lục trong 5 năm qua, làm dấy lên lo ngại lớn về an toàn vận tải.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306240%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Rất đông hành khách xếp hàng trên sân ga để đợi chuyến tàu chạy qua ga Đài Nam. Sáng sớm ngày 28/12, một sự cố tín hiệu đã xảy ra tại ga Xinzuoying ở Cao Hùng, mặc dù đã được khắc phục sửa chữa, nhưng vẫn làm chậm giờ 12 chuyến tàu, khiến hành khách thấy ngao ngán.
+
+==Hành khách chờ tàu== Trễ 18 phút. Có ghi ở đó. (Có ghi lý do không?) Tôi không biết.
+
+Trong kỳ nghỉ 3 ngày vừa qua, vào ngày 26/12, một chuyến tàu Xinziqiang đang đi qua ga Liuying, Đài Nam thì đột nhiên rung lắc dữ dội, và phát ra âm thanh bất thường, sau đó toa số 9 đột ngột trật bánh và va đập với sân ga, làm một hành khách bị thương. Theo điều tra sơ bộ của Ủy ban An toàn Giao thông cho thấy dấu vết của vật thể lạ kéo lê trên đường ray, hiện đang tiến hành điều tra để làm rõ nguyên nhân sự cố.
+
+==Hành khách (ngày 26/12/2026) (Video nguồn từ: threads obrix._7x)== Có bấm không? (Không có) bấm nút chuông báo khẩn cấp
+
+Tại thời điểm xảy ra sự cố, một hành khách đã nhấn nút chuông báo khẩn cấp bên trong toa tàu nhưng không nhận được phản hồi.
+
+Ngoài ra, toa tàu bị hỏng đã xảy ra tình trạng hai lần bị trượt trên đường được chuyển đến ga Xinying vào hôm sau. Theo thống kê, Đường sắt Đài Loan đã ghi nhận tổng cộng 31 vụ trật bánh trong 5 năm qua, trung bình 6,2 vụ mỗi năm. Riêng năm nay đã có 8 vụ, lập mức cao kỷ lục trong vòng 5 năm.
+
+==Tổng Thư ký Chu Trí Vũ // Công đoàn Ngành Đường sắt Đài Loan== Các chính sách về quản lý và an toàn do Công ty Đường sắt thiết lập liệu có đi sai hướng hay không?
+
+Công đoàn ngành Đường sắt Đài Loan không chỉ kêu gọi công ty hãy điều tra kỹ vụ việc, mà cũng đề xuất phải rà soát toàn diện các biện pháp quản lý và an toàn hiện hành, để duy trì an toàn vận chuyển cho các tuyến đường sắt.
+
+
+---
+### Đạo luật chip Mỹ: Cảnh báo nguy cơ Trung Quốc tấn công Đài Loan
+
+*2026-12-28 18:47｜Minh Hà*
+
+Tổng thống Mỹ Donald Trump tuyên bố sẽ không ký ban hành Đạo luật kiểm soát Xuất khẩu chip bán dẫn, mà để Đạo luật tự động có hiệu lực. Theo truyền thông Mỹ, ông Trump đã cảnh báo riêng với các nghị viên quốc hội về khả năng Trung Quốc tấn công Đài Loan do tác động của Đạo luật này, thậm chí dẫn đến thế chiến thứ 3. Trong khi đó, một số học giả lại cho rằng, việc siết chặt kiểm soát xuất khẩu chip có thể ảnh hưởng tiêu cực đến kinh tế Đài Loan trong năm tới.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306239%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Tổng thống Mỹ Donald Trump đã thay đổi lập trường về Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu Chip năm 2026 , từ việc ký ban hành sang không ký nhưng sẽ cho phép dự luật này tự động có hiệu lực mà không cần có chữ ký của mình. Các học giả nhận định rằng, việc kiểm soát xuất khẩu nghiêm ngặt hơn có thể ảnh hưởng đến Đài Loan.
+
+==Trưởng Điều hành Ngô Đại Nhiệm // Trung tâm Nghiên cứu Kinh tế Đài Loan, Đại học Quốc gia Trung ương== Về mức xuất khẩu tăng trưởng nhanh nhất của chúng ta năm nay là thuộc mảng xuất khẩu sang Đông Nam Á. Nếu Mỹ áp đặt biện pháp kiểm soát nghiêm ngặt đối với phân khúc này, chắc chắn sẽ ảnh hưởng tới xuất khẩu. Trường hợp nghiêm trọng, tăng trưởng có thể tụt về 0. Một khi giảm về 0, điều đó không chỉ tăng trưởng bằng 0 mà sẽ xảy ra suy thoái kinh tế.
+
+Truyền thông Mỹ tiết lộ rằng, ông Trump đã cảnh báo riêng các thành viên Quốc hội, cho biết đạo luật kiểm soát xuất khẩu chip có thể gây ra một cuộc tấn công của Trung Quốc vào Đài Loan, với tuyên bố Đài Loan là một phần của Trung Quốc. Đáp lại, Bộ Ngoại giao Đài Loan đã bác bỏ điều này, nhấn mạnh rằng: "Đài Loan là Đài Loan", và những phát ngôn sai lệch như vậy không có lợi cho hợp tác công nghệ Đài-Mỹ. Nhà sáng lập Acer, ông Thi Chấn Vinh cho rằng, Đài Loan đóng vai trò quan trọng trong ngành công nghiệp AI toàn cầu, và thế giới sẽ thiếu một phần quan trọng nếu không có Đài Loan.
+
+==Ông Thi Chấn Vinh // Người sáng lập Tập đoàn Công nghệ Acer== Đài Loan sẽ không bị ảnh hưởng, Đài Loan vẫn sẽ đóng góp vào AI trong tương lai, bao gồm cả chip AI, máy chủ cho cơ sở hạ tầng, và lớp trí tuệ thứ sáu hiện đang được đề xuất, vẫn sẽ có nhiều đóng góp cụ thể vào công cuộc phát triển AI của toàn thế giới.
+
+Các học giả tiếp tục cảnh báo rằng, sự tăng trưởng kinh tế của Đài Loan trong hai năm qua chủ yếu dựa vào xuất khẩu. Nếu xuất khẩu của Đài Loan đảo chiều vào năm tới, sẽ gây tác động đáng kể đến Đài Loan, vì vậy cần tiếp tục quan sát mức độ thực thi Đạo luật kiểm soát xuất khẩu chip của Mỹ.
+
+
+---
+### Thảm họa giẫm đạp ở Cameroon: 21 người chết, 31 người bị thương
+
+*2026-12-28 18:46｜Quốc Đạt*
+
+Nam rapper nổi tiếng người Pháp Tiakola tổ chức buổi biểu diễn tại thủ đô của Cameroon vào ngày 26/12. Do lượng khán giả vượt dự kiến, lối vào chật hẹp và quá trình kiểm soát vé chậm trễ, đám đông xảy ra tình trạng chen lấn, giẫm đạp, khiến ít nhất 21 người thiệt mạng và 31 người bị thương.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306238%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Sân vận động Quân sự tại thủ đô Yaoundé, Cameroon vô cùng hỗn loạn sau thảm kịch giẫm đạp xảy ra tại buổi hòa nhạc thuộc chuyến lưu diễn châu Phi của nam rapper người Pháp, Tiakola, 27 tuổi. Tại hiện trường, giày dép, quần áo và ba lô của các nạn nhân nằm vương vãi khắp nơi. Thảm kịch này xảy ra vào tối 26/12, buổi hòa nhạc dự kiến đón 15.000 khán giả, nhưng do lượng người thực tế vượt xa sức chứa. Cùng với tình trạng kiểm soát vé chậm trễ và nhiệt độ lên tới 37 độ C, đã khiến đám đông chen lấn, xô đẩy dẫn đến thảm kịch giẫm đạp. Trong số 21 người thiệt mạng có 19 nữ và 2 nam, đều là người trẻ tuổi. Ngày 27/12, Chính phủ Cameroon đã tổ chức cuộc họp khẩn cấp, triển khai công tác ứng phó y tế và mở cuộc điều tra nguyên nhân tai nạn.
+
+
+---
+### ฤทธิ์มวลอากาศเย็น พบผู้ป่วยหัวใจหยุดเต้นนอก รพ. 228 รายใน 5 วัน
+
+*2026-12-28 18:22｜จารุวรรณ สุทธิธนกูล*
+
+ช่วงหลายวันที่ผ่านมา มวลอากาศเย็นกำลังแรงแผ่ลงมาปกคลุมไต้หวัน ส่งผลให้ระหว่างวันที่ 23 ถึง 26 ธ.ค. มีผู้ป่วยเกิดภาวะหัวใจหยุดเต้น 228 ราย แพทย์เตือนให้ระวังการเปลี่ยนแปลงของอุณหภูมิอย่างฉับพลัน ซึ่งอาจส่งผลกระทบต่อร่างกาย โดยเฉพาะช่วงตื่นนอนและช่วงก่อนหรือหลังอาบน้ำ พร้อมย้ำว่าควรรักษาร่างกายให้อบอุ่นอยู่เสมอ
+
+มวลอากาศเย็นแผ่ปกคลุม พร้อมกับมีรายงานผู้ป่วยภาวะหัวใจหยุดเต้นนอกโรงพยาบาล (OHCA) ในหลายพื้นที่ อย่างไรก็ตาม กองป้องกันและบรรเทาสาธารณภัยระบุว่า ภาวะดังกล่าวครอบคลุมโรคทางอายุรกรรมหลายชนิด ไม่ได้เกิดจากอากาศหนาวอย่างเดียว ขณะเดียวกัน แพทย์เตือนผู้ที่มีความดันโลหิตสูง ไขมันและน้ำตาลในเลือดสูง รวมถึงผู้สูงอายุ ให้ระวังอากาศแปรปรวน ซึ่งอาจกระตุ้นให้เกิดปัญหาสุขภาพได้
+
+==นพ.หลินเวยเหวิน // อายุรแพทย์โรคหัวใจ รพ.Taiwan Adventist== เมื่อระบบประสาทอัตโนมัติถูกกระตุ้นอย่างฉับพลัน จะส่งผลให้หลอดเลือดหดตัว ความดันโลหิตสูงขึ้น และหัวใจเต้นเร็วขึ้น ซึ่งอาจนำไปสู่ภาวะความดันโลหิตแปรปรวน จนเกิดเหตุกับหัวใจหรือเส้นเลือดในสมองอย่างฉับพลันได้
+
+นอกจากอุณหภูมิภายนอกอาคารแล้ว เจ้าหน้าที่ยังแนะนำว่า ช่วงตื่นนอน รวมถึงก่อนและหลังอาบน้ำ ควรให้ร่างกายปรับตัวกับอากาศก่อน เพื่อลดการกระตุ้นหลอดเลือดอย่างฉับพลัน
+
+==มู่หาวเจี๋ย // ผบ. หน่วยที่ 4 เขตซื่อหลิน กองป้องกันและบรรเทาสาธารณภัยกรุงไทเป== ช่วงที่เพิ่งตื่นนอน ให้สังเกตความอบอุ่นของร่างกาย สวมเสื้อผ้าเพิ่มตามความเหมาะสม แล้วค่อยๆ ลุกขึ้นอย่างช้าๆ สำหรับการอาบน้ำ ขอเตือนว่าเมื่อกลับถึงบ้านให้นั่งพักสักครู่ รอให้ร่างกายอุ่นขึ้น ค่อยอาบน้ำ
+
+นอกจากนี้ กองป้องกันและบรรเทาสาธารณภัยยังเตือนให้สวมเสื้อผ้าหลายชั้นเมื่อออกนอกบ้าน และไม่ควรอยู่ใกล้ฮีตเตอร์จนเกินไป ควรเว้นระยะห่างอย่างน้อย 1–2 เมตร และห้ามนำเสื้อผ้าไปตากบนเครื่องโดยเด็ดขาด เพื่อป้องกันอันตราย ทั้งนี้ หากพบอาการผิดปกติ อาทิ แน่นหน้าอก หายใจถี่ หรือวิงเวียนศีรษะ ควรรีบไปพบแพทย์ทันที
+
+
+---
+### หนาวจัด! ซินจู๋ เหมียวลี่ จินเหมินและมาจู่อุณหภูมิลดเหลือต่ำกว่า 8 องศา
+
+*2026-12-28 18:22｜สุชาวดี ตันตารา*
+
+อิทธิพลของการแผ่รังสีความเย็น ส่งผลให้เช้ามืดวันนี้ บางพื้นที่ในซินจู๋ เหมียวลี่ จินเหมิน และมาจู่ อุณหภูมิลดเหลือต่ำกว่า 8 องศาเซลเซียส แม้วันอังคารและพุธอากาศจะอุ่นขึ้น แต่คืนส่งท้ายปีเก่าจะกลับมาหนาวเย็นอีกครั้ง โดยวันขึ้นปีใหม่จะมีมวลอากาศเย็นจากจีนระลอกใหม่แผ่ลงมา ส่งผลให้ภาคกลางขึ้นไปทางเหนือและภาคตะวันออกเฉียงเหนือมีอุณหภูมิต่ำสุด 11-12 องศาเซลเซียส ส่วนพื้นที่ภูเขาสูงมีโอกาสเกิดหิมะตกในช่วงสุดสัปดาห์นี้
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306235%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+แม้ท้องฟ้าจะเริ่มมีแดด แต่ผู้ขี่รถจักรยานยนต์ไปทำงานในช่วงเช้ายังคงต้องสวมเสื้อกันหนาวหนา ๆ เนื่องจากอิทธิพลของความกดอากาศสูงที่เคลื่อนตัวไปทางตะวันออก ประกอบกับการแผ่รังสีความเย็น ส่งผลให้เช้าวันนี้ อุณหภูมิทั่วไต้หวันลดเหลือต่ำกว่า 12 องศาเซลเซียส โดยบางพื้นที่ในเขตซินจู๋ เหมียวลี่ จินเหมิน และมาจู่ ต่ำกว่า 8 องศาเซลเซียส ตั้งแต่วันอังคารเป็นต้นไป ความชื้นจะเพิ่มขึ้นเล็กน้อย ภาคกลางขึ้นไปทางภาคเหนือและภาคตะวันออกมีฝนตกประปราย ส่วนคืนส่งท้ายปีเก่า ลมมรสุมตะวันออกเฉียงเหนือจะมีกำลังแรงขึ้น ส่งผลให้อุณหภูมิลดลงต่อเนื่อง โดยช่วงวันหยุดปีใหม่ ภาคกลางขึ้นไปทางเหนือและภาคตะวันออกเฉียงเหนือ อุณหภูมิต่ำสุดอาจลดลงเหลือ 11-12 องศาเซลเซียส ผู้ที่วางแผนทำกิจกรรมกลางแจ้ง ควรดูแลร่างกายให้อบอุ่นอยู่เสมอ
+
+
+---
+### รถไฟตกรางที่สถานีหลิ่วอิ๋ง ระบบอาณัติสัญญาณขัดข้องที่สถานีซินจั่วอิ๋ง
+
+*2026-12-28 18:22｜จารุวรรณ สุทธิธนกูล*
+
+ช่วงวันหยุดยาวที่ผ่านมา การรถไฟไต้หวันเกิดเหตุขัดข้องต่อเนื่องหลายครั้ง โดยเมื่อวันเสาร์ที่ผ่านมา เกิดเหตุรถไฟด่วน EMU3000 ตกรางที่สถานีหลิ่วอิ๋ง ในนครไถหนาน และระหว่างเคลื่อนย้ายตู้รถไฟที่ประสบเหตุ ยังเกิดปัญหาตู้รถไฟหลุดจากขบวนถึง 2 ครั้ง ขณะที่วันนี้ สถานีซินจั่วอิ๋ง นครเกาสง เกิดเหตุระบบสัญญาณขัดข้อง ส่งผลให้รถไฟ 12 ขบวนล่าช้า อย่างไรก็ดี ปีนี้การรถไฟไต้หวันเกิดอุบัติเหตุรถไฟตกรางแล้ว 8 ครั้ง สูงสุดในรอบ 5 ปี ทำให้ประเด็นความปลอดภัยในการเดินรถถูกจับตามองเป็นพิเศษ
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306234%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เมื่อช่วงเช้าวันนี้ (28 ธ.ค. 69) สถานีรถไฟซินจั่วอิ๋งในนครเกาสง เกิดเหตุระบบอาณัติสัญญาณขัดข้อง เจ้าหน้าที่เร่งซ่อมแซมจนกลับมาใช้งานได้ปกติ แต่ก็ทำให้รถไฟล่าช้า 12 ขบวน ผู้โดยสารรอเต็มชานชาลา
+
+==ผู้โดยสารรอรถไฟ== ล่าช้า 18 นาที ตรงนั้นเขียนไว้ (ได้ระบุไหมว่าเกิดจากอะไร) ไม่รู้เหมือนกัน
+
+ช่วงหยุดยาว 3 วันที่ผ่านมา เมื่อวันที่ 26 ธ.ค. รถไฟด่วนพิเศษขบวนหนึ่งที่แล่นผ่านสถานีหลิ่วอิ๋ง นครไถหนาน เกิดสั่นสะเทือนอย่างรุนแรงและมีเสียงดังผิดปกติ ก่อนตู้โดยสารที่ 9 จะตกรางและครูดกับชานชาลา ส่งผลให้มีผู้โดยสารบาดเจ็บ 1 ราย จากการตรวจสอบเบื้องต้นพบรอยลากวัตถุบนราง ขณะนี้อยู่ระหว่างสอบสวนเพิ่มเติม
+
+==ผู้โดยสาร (26 ธ.ค. 69) ภาพจาก Threads @obrix._7x== กดหรือยัง (ยัง) กดปุ่มฉุกเฉิน อันนั้น
+
+ขณะเกิดเหตุ มีผู้โดยสารกดปุ่มฉุกเฉินบนรถไฟ เพื่อขอความช่วยเหลือ แต่กลับไร้เสียงตอบรับ
+
+ทั้งนี้ จากสถิติของการรถไฟไต้หวัน พบว่ามีอุบัติเหตุตกรางสะสม 31 ครั้ง เฉลี่ยปีละ 6.2 ครั้ง ขณะที่ปีนี้สูงถึง 8 ครั้ง สูงสุดในรอบ 5 ปี
+
+==จูจื้ออวี่ // เลขาธิการสหภาพแรงงานการรถไฟไต้หวัน== นโยบายการบริหารจัดการของบริษัท รวมถึงนโยบายด้านความปลอดภัย มีปัญหาหรือเปล่า
+
+สหภาพแรงงานรถไฟไต้หวันเรียกร้องให้เร่งหาสาเหตุ พร้อมทบทวนระบบการบริหารจัดการและมาตรการความปลอดภัยอย่างรอบด้าน
+
+
+---
+### ทรัมป์กลับลำไม่ลงนาม กม. คุมชิป หวั่นจีนบุกไต้หวัน-ก่อสงครามโลกครั้งที่ 3
+
+*2026-12-28 18:21｜จารุวรรณ สุทธิธนกูล*
+
+ประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ แสดงท่าทีว่าจะไม่ลงนามในร่างกฎหมายควบคุมการส่งออกชิป แต่จะปล่อยให้มีผลบังคับใช้โดยอัตโนมัติ ขณะที่สื่อสหรัฐฯ เผยว่า ทรัมป์ได้เตือนสมาชิกสภาคองเกรสเป็นการส่วนตัวว่า กฎหมายดังกล่าวอาจยั่วยุให้จีนโจมตีไต้หวัน และลุกลามถึงขั้นเกิดสงครามโลกครั้งที่ 3 ด้านนักวิชาการเตือนว่า การคุมเข้มการส่งออกอาจกระทบต่อการเติบโตทางเศรษฐกิจของไต้หวันในปีหน้า
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306233%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ประธานาธิบดีโดนัลด์ ทรัมป์ กลับลำเรื่องร่างกฎหมายควบคุมการส่งออกชิป จากเดิมมีแผนว่าจะลงนาม เปลี่ยนเป็นไม่ลงนาม แต่ปล่อยให้กฎหมายมีผลบังคับใช้ ขณะที่นักวิชาการชี้ว่าหากคุมเข้มการส่งออก อาจส่งผลกระทบต่อไต้หวัน
+
+==อู๋ต้าเหริ่น // ผอ. ศูนย์วิจัยเศรษฐกิจไต้หวัน มหาวิทยาลัยแห่งชาติจงยาง (NCU)== ตลาดส่งออกที่โตเร็วสุดตลอดปีนี้คืออาเซียน หากสหรัฐฯ คุมเข้มหนัก ส่วนนี้กระทบแน่นอน และถ้าหนักมาก อาจถึงขั้นเป็นศูนย์ ซึ่งเมื่อถึงจุดนั้น ไม่ใช่แค่โตเป็นศูนย์ แต่จะพลิกเป็นหดตัว
+
+สื่อสหรัฐฯ เผยว่า โดนัลด์ ทรัมป์ ได้เตือนสมาชิกสภาคองเกรสเป็นการส่วนตัวว่า กฎหมายควบคุมการส่งออกชิปอาจกระตุ้นให้จีนบุกไต้หวัน พร้อมกล่าวว่าไต้หวันเป็นส่วนหนึ่งของจีน ด้านกระทรวงการต่างประเทศของไต้หวันระบุว่า “ไต้หวันก็คือไต้หวัน” และถ้อยแถลงที่บิดเบือนไม่เป็นผลดีต่อความร่วมมือด้านเทคโนโลยีระหว่างไต้หวันกับสหรัฐฯ ขณะที่ซือเจิ้นหรง ผู้ก่อตั้งเอเซอร์ มองว่าไต้หวันมีบทบาทสำคัญในอุตสาหกรรม AI โลก
+
+==ซือเจิ้นหรง // ผู้ก่อตั้งเอเซอร์== ไต้หวันคงไม่ได้รับผลกระทบอะไรมากนัก เพราะในยุค AI ทั้งชิป เซิร์ฟเวอร์โครงสร้างพื้นฐาน ไปจนถึงกรอบแนวคิดสูงสุดอย่างปัญญาชั้นที่ 6 ไต้หวันยังมีบทบาทสำคัญ และสร้างคุณูปการที่เป็นรูปธรรม ต่อการพัฒนา AI ในระดับโลก
+
+นักวิชาการเตือนว่า เศรษฐกิจไต้หวันในช่วง 2 ปีที่ผ่านมา พึ่งพาการส่งออกเป็นหลัก หากปีหน้าการส่งออกพลิกกลับมาชะลอตัวหรือหดตัว จะส่งผลกระทบต่อไต้หวันอย่างมาก อย่างไรก็ตาม ยังต้องจับตาการบังคับใช้กฎหมายควบคุมการส่งออกชิปของสหรัฐฯ ต่อไป
+
+
+---
+### สลด! คอนเสิร์ตในแคเมอรูนเหยียบกันดับ 21 ราย เจ็บ 31 ราย
+
+*2026-12-28 18:21｜สุชาวดี ตันตารา*
+
+เมื่อวันที่ 26 ธ.ค. เกิดเหตุโศกนาฏกรรมในคอนเสิร์ตของเทียโคลา แร็ปเปอร์ชื่อดังชาวฝรั่งเศส ซึ่งจัดขึ้นที่ประเทศแคเมอรูน หลังมีแฟนเพลงมากกว่าที่คาดการณ์ไว้ ประกอบกับทางเข้าที่คับแคบและการตรวจบัตรล่าช้า ส่งผลให้เกิดเหตุเบียดเสียดและเหยียบกัน เป็นเหตุให้มีผู้เสียชีวิตอย่างน้อย 21 ราย และบาดเจ็บอีก 31 ราย
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306232%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+สนามกีฬาทหารในกรุงยาอุนเด เมืองหลวงของแคเมอรูน อยู่ในสภาพโกลาหล หลังเกิดเหตุผู้ชมเบียดเสียดและเหยียบกันระหว่างคอนเสิร์ตทัวร์แอฟริกาของเทียโคลา (Tayc) แร็ปเปอร์ชาวฝรั่งเศสวัย 27 ปี เมื่อค่ำวันที่ 26 ธ.ค. คอนเสิร์ตครั้งนี้เปิดให้ผู้ชมเข้าร่วมได้ 15,000 คน แต่มีผู้เข้าชมมากกว่าที่คาดการณ์ไว้ ประกอบกับการตรวจบัตรเข้างานที่ล่าช้าและอากาศร้อนจัดถึง 37 องศาเซลเซียส ส่งผลให้เกิดเหตุเบียดเสียดจนมีผู้เสียชีวิต 21 ราย เป็นหญิง 19 ราย และชาย 2 ราย ซึ่งทั้งหมดเป็นคนหนุ่มสาว ด้านรัฐบาลแคเมอรูนได้เรียกประชุมฉุกเฉินเมื่อวันที่ 27 ธ.ค. พร้อมสั่งการให้หน่วยแพทย์เข้ารับมือสถานการณ์ และเร่งสอบสวนหาสาเหตุแล้ว
+
+
+---
+### Massa udara dingin landa Taiwan, 228 kasus OHCA non-traumatik dalam 5 hari
+
+*2026-12-28 18:15｜Shantina*
+
+Terjangan massa udara dingin mengakibatkan 228 insiden henti jantung non-traumatik selama lima hari terakhir. Dokter mengingatkan, fluktuasi suhu terutama saat bangun tidur atau sebelum dan sesudah mandi merupakan periode paling berbahaya. Warga diimbau untuk tidak mengabaikan pentingnya menjaga kehangatan tubuh.
+
+Massa udara dingin melanda Taiwan, diiringi laporan kasus henti jantung non-trauma di luar rumah sakit atau OHCA di berbagai wilayah. Namun, pihak damkar mengingatkan kasus OHCA non-traumatis bukan cuma dipicu akibat cuaca dingin, tapi juga berbagai penyakit internal. Meski begitu, dokter mengimbau lansia serta penderita gejala 3 tinggi (hipertensi, diabetes dan kolesterol) untuk tetap mewaspadai perubahan suhu drastis yang membahayakan kesehatan.
+
+==Lin Wei-wen // Dokter Spesialis Kardiologi Taiwan Adventist Hospital== Ketika sistem saraf otonom tiba-tiba terstimulasi Pembuluh darah akan menyempit, tensi darah naik, detak jantung jadi cepat (Hal ini) dapat memicu fluktuasi tensi darah dan berpotensi menyebabkan Gangguan serius pada jantung dan pembuluh darah otak
+
+Perbedaan suhu tidak hanya terjadi di luar ruangan, tetapi juga mengiringi rutinitas sehari-hari. Petugas damkar menyebutkan, periode bangun pagi, sebelum dan sesudah mandi kerap luput dari perhatian. Sebelum beraktivitas, warga diimbau memberi jeda bagi tubuh untuk beradaptasi agar tidak menimbulkan stimulasi mendadak terhadap pembuluh darah.
+
+==Mu Hao-chieh // Kepala Regu Kompi Shilin, Unit IV, Departemen Pemadam Kebakaran Kota Taipei== Saat baru bangun tidur, perhatikan apakah tubuh sudah cukup hangat Tambahkan pakaian sesuai kebutuhan, baru bangun secara perlahan Untuk aktivitas mandi, kami juga mengingatkan Agar setelah tiba di rumah, beristirahatlah sejenak Biarkan tubuh kembali hangat sebelum masuk ke kamar mandi
+
+Departemen Pemadam Kebakaran mengingatkan warga untuk mengenakan pakaian berlapis bak bawang bombai saat beraktivitas di luar. Gunakan pemanas listrik dengan jarak satu sampai dua meter, dan hindari menjemur pakaian di atasnya agar tidak memicu kecelakaan. Bila mengalami sesak dada, napas pendek, atau pusing, segera cari pertolongan medis agar penanganan darurat tidak terlambat.
+
+
+---
+### Efek pendinginan radiatif, suhu di Hsinchu, Miaoli, Kinmen, Matsu capai 8°C
+
+*2026-12-28 18:14｜Jonathan*
+
+Efek pendinginan radiatif membuat suhu subuh di sebagian wilayah Hsinchu, Miaoli, Kinmen dan Matsu turun hingga 8°C. Suhu berangsur menghangat mulai Selasa dan Rabu, namun akan kembali anjlok hingga kisaran 11–12°C pada malam tahun baru. Salju juga berpeluang turun di area pegunungan tinggi selama akhir pekan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306230%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Kendati mentari bersinar pada pagi ini, para pengendara motor tetap mengenakan pakaian tebal. Seiring tibanya massa udara dingin dan efek pendinginan radiatif, suhu di seluruh wilayah pada Senin subuh turun di bawah 12°C, bahkan mencapai 8°C di sebagian wilayah Hsinchu, Miaoli, Kinmen dan Matsu. Mulai Selasa, peningkatan uap air menurunkan hujan sporadis dari wilayah sentral ke utara dan timur. Tibanya angin timur laut pada malam tahun baru tanggal 31 membuat suhu anjlok, terutama dari wilayah sentral ke utara dan timur laut yang diperkirakan berkisar antara 11-12°C. Warga diingatkan untuk mengenakan pakaian hangat saat beraktivitas di luar ruangan.
+
+
+---
+### TRC alami insiden terlepasnya gerbong kereta dan kerusakan sistem sinyal
+
+*2026-12-28 18:14｜Shantina*
+
+Serangkaian insiden kereta terjadi selama akhir pekan lalu, diawali dengan terlepasnya gerbong kereta ekspres "New Tze-Chiang" sebanyak dua kali di Stasiun Liuying, Tainan, disusul dengan kerusakan sistem sinyal di Stasiun Xinzuoying, Kaohsiung hari ini, mengakibatkan 12 sif kereta tertunda. Jumlah insiden kereta TRC tahun ini mencapai delapan kasus, mencatat rekor tertinggi dalam lima tahun terakhir.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306229%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Peron dipenuhi penumpang yang menunggu kereta. Senin tanggal 28 pagi, gangguan sinyal terjadi di Stasiun Xinzuoying, Kaohsiung. Meski telah diperbaiki, 12 sif kereta tertunda, meresahkan para komuter.
+
+==Penumpang yang menunggu kereta== Di sana tertulis, terlambat 18 menit (Apakah diberi tahu alasannya?) Saya tidak tahu
+
+Saat liburan panjang tanggal 26 tiga hari lalu, kereta New Tze-Chiang yang melintasi Stasiun Liuying, Tainan, tiba-tiba berguncang hebat disertai bunyi tak lazim. Gerbong ke-9 tergelincir dan menyerempet peron hingga melukai seorang penumpang. Pemeriksaan awal Dewan Keselamatan Transportasi menemukan bekas seretan benda asing di rel. Hingga kini, investigasi masih berlanjut.
+
+==Penumpang (26 Desember 2026) == Apakah sudah ditekan? (Belum) Tekan tombol daruratnya
+
+Saat kejadian, penumpang sempat menekan tombol darurat di dalam gerbong, tetapi tidak ada respons.
+
+Selain itu, gerbong rusak sempat dua kali terlepas saat ditarik ke Stasiun Xinying keesokan harinya. Data lima tahun terakhir mencatat 31 insiden kereta yang tergelincir, dengan rata-rata 6,2 kasus per tahun. Tahun ini bahkan mencapai angka tertinggi dengan total 8 kasus.
+
+==Chu Chih-yu // Sekretaris Jenderal Serikat Pekerja Industri Perkeretaapian Taiwan (TRIU)== Kebijakan yang diluncurkan perusahaan Terkait pengelolaan dan keselamatan Apakah memang sudah bermasalah?
+
+Selain mendesak agar kasus ini diusut tuntas, Serikat Pekerja Industri Perkeretaapian Taiwan juga menyerukan evaluasi menyeluruh terhadap manajemen dan langkah keselamatan demi menjaga keamanan transportasi kereta api.
+
+
+---
+### Trump khawatir UU pengendalian cip picu Tiongkok serang Taiwan dan PD III
+
+*2026-12-28 18:13｜Shantina*
+
+Presiden Donald Trump menyatakan penolakan dalam menandatangani undang-undang pengendalian ekspor cip, namun akan membiarkan RUU tersebut berlaku sendiri. Trump memperingatkan anggota Kongres bahwa RUU tersebut berpotensi memicu serangan Tiongkok terhadap Taiwan, bahkan Perang Dunia III. Pakar juga memperingatkan, pemberlakuan kontrol ekspor ketat dapat menghambat pertumbuhan ekonomi Taiwan tahun depan.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306228%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Presiden Amerika Serikat, Donald Trump batal menandatangani RUU pengendalian ekspor cip AS dan membiarkan RUU tersebut berlaku sendiri. Akademisi menilai aturan yang diperketat akan berdampak bagi Taiwan.
+
+==Dachrahn Wu // Direktur Eksekutif Pusat Penelitian Ekonomi Taiwan, National Central University == Pertumbuhan ekspor tercepat Taiwan tahun ini Justru berasal dari kawasan Asia Tenggara Jika Amerika Serikat menerapkan pembatasan ketat Kegiatan ekspor tentu akan terdampak Dalam kondisi serius, pertumbuhan ekspor bisa turun hingga nol Jika sampai mencapai nol, artinya bukan sekadar tidak ada pertumbuhan Melainkan bisa berubah menjadi penurunan (kemerosotan)
+
+Media AS mengungkapkan, Trump secara tertutup memperingatkan Kongres bahwa RUU pengendalian ekspor cip bisa memicu Tiongkok menyerang Taiwan, ia bahkan menyebutkan bahwa Taiwan merupakan bagian dari Tiongkok. Kementerian Luar Negeri Taiwan (MOFA) menilai ucapan tersebut merugikan kerja sama teknologi dan membantah tegas dengan menyatakan “Taiwan adalah Taiwan”. Sementara pendiri Acer, Stan Shih menegaskan, tanpa Taiwan, industri AI global akan kehilangan komponen krusial.
+
+==Stan Shih // Pendiri Acer Group== Taiwan tidak akan terlalu terdampak Bagaimana pun, posisi Taiwan di era AI mendatang Khususnya di bidang-bidang seperti cip, server untuk infrastruktur Lapisan ke-6 di urutan teratas Yakni aspek kecerdasan yang tengah diusulkan saat ini Dan perkembangan industri AI di masa mendatang (Taiwan) tetap akan memberikan kontribusi nyata secara global
+
+Akademisi mengingatkan, pertumbuhan ekonomi Taiwan dalam dua tahun terakhir ditopang oleh ekspor. Jika tahun depan ekspor melemah, dampaknya akan cukup besar, sehingga seberapa ketat pembatasan ekspor cip AS menjadi kunci utama yang perlu terus dicermati.
+
+
+---
+### Desak-desakan penonton konser rapper di Kamerun tewaskan 21+lukai 31 korban
+
+*2026-12-28 18:13｜Jonathan*
+
+Konser di Kamerun yang menampilkan rapper ternama Prancis, Tiakola berakhir tragis tanggal 26. Lonjakan penonton di luar perkiraan awal yang berkerumun di area pintu masuk sempit ditambah dengan lambannya proses pemeriksaan karcis menimbulkan desak-desakan yang menewaskan setidaknya 21 orang dan melukai 31 lainnya.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306227%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Sepatu, pakaian dan tas punggung para korban yang berserakan di stadion olahraga menandai insiden mematikan saat rapper Prancis berusia 27 tahun, Tiakola meluncurkan konsernya di Yaoundé, ibu kota Kamerun tanggal 26 malam. Jumlah penonton yang semula diprediksi mencapai 15.000 orang membludak di luar perkiraan. Lambannya proses pemeriksaan karcis dan suhu gerah setinggi 37°C memicu insiden desak-desakan fatal yang menewaskan 21 korban (19 wanita dan dua pria) berusia muda. Tanggal 27, pemerintah Kamerun mengadakan rapat darurat guna mengaktifkan upaya penanganan medis dan investigasi kasus.
+
+
+---
 ### 駕照管理3新制12/31上路 75歲以上肇事者換照須自費上課
 
 *2026-12-28 15:57｜更新：2026-12-28 16:01｜吳仲安*
@@ -1999,251 +2263,3 @@ Google Deep Mind聲明中也提及，已開始為最新的Gemini模型Carbon及N
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306039%2Fconversions%2F01MAPFWC357XPRPWRFCA8ARTPB-webp.webp&q=75"></div>
 
 而對於黨員的跑票行為，國民黨喊話，違紀者一律開除黨籍；民進黨也重申「違紀投票」有待地方黨部回報事證後，同樣開除黨籍處分。
-
-
----
-### Hít khí độc tại cống hộp Cao Hùng, 2 lao động nước ngoài tử vong
-
-*2026-12-25 17:17｜Tố Nga*
-
-Hôm qua, ngày 24/12, tại một công trường ở khu Yàn-cháo Cao Hùng, đã xảy ra vụ tai nạn lao động thương tâm trong lúc thi công cống hộp. Do công trường không thực hiện thông gió đầy đủ và thiếu người chuyên trách giám sát, khiến 5 lao động nước ngoài đang làm việc tại hiện trường, đã hít phải khí độc. Vụ tai nạn làm cho 2 lao động Indonesia tử vong, 1 lao động Việt Nam hiện đang phải nhập viện điều trị.
-
-Hiện trường đã được giăng dây phong tỏa để phục vụ công tác điều tra, bảo đảm an ninh. Chiều 24/12, một vụ tai nạn lao động nghiêm trọng đã xảy ra tại công trình thoát nước ở khu Yan-chao, Cao Hùng. Khi đang thi công dưới cống hộp, một nhóm lao động di trú đã hít phải khí độc, khiến 2 lao động Indonesia tử vong, dù được đưa đi cấp cứu.
-
-==Nhân chứng== Thấy có người đang la thất thanh ở phía đó. Hai người đầu tiên được khiêng ra trông như có vẻ như hơi chóng mặt. Khoảng mười mấy phút sau lại khiêng thêm một người gần như không cử động anh ấy được đưa sang bên cạnh để hồi sức tim phổi.
-
-Xác minh ban đầu cho thấy, nhóm thi công dưới cống hộp gồm 5 lao động nước ngoài quốc tịch khác nhau, nghi do phơi nhiễm khí độc. Ngoài 2 lao động Indonesia đã tử vong, 1 lao động người Việt Nam vẫn phải nằm viện điều trị, còn 2 người khác đã được xuất viện.
-
-==Phó Giám đốc Dương Sùng Vĩ // Đồn Cảnh sát Yan-chao, Cao Hùng== Vụ việc đã được trình báo với Sở Kiểm sát Địa phương Qiao-tou để khám nghiệm tử thi, vụ việc cũng được thông báo cho Cục Lao động để đến hiện trường điều tra theo quy định.
-
-Để ngăn sự cố tái diễn, Cục Lao động yêu cầu các đơn vị thi công cần đảm bảo thông gió, kiểm tra nồng độ khí và bố trí người giám sát khi người lao động làm việc trong không gian chật hẹp. Bên cạnh đó đó, Phòng Kiểm tra Lao động cũng đã cử cán bộ hỗ trợ nạn nhân và gia đình giải quyết thủ tục y tế, bồi thường.
-
-
----
-### Mỹ thêm 3 nhóm hàng Đài Loan vào "Danh sách lao động cưỡng bức"
-
-*2026-12-25 17:17｜Tố Nga*
-
-Hiện nay, nhiều ngành sản xuất tại Đài Loan sử dụng lao động di trú. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ cập nhật "danh sách sản phẩm có sử dụng lao động trẻ em và lao động cưỡng bức", bổ sung thêm 3 nhóm hàng của Đài Loan: gồm xe đạp, sản phẩm điện tử và dệt may, bên cạnh thủy sản khai thác xa bờ đã có tên trước đó. Đây không phải lệnh cấm thương mại, nhưng là cảnh báo về "nguy cơ lao động cưỡng bức" đối với khách mua hàng quốc tế, khi thu mua những sản phẩm này.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306036%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Hình ảnh lao động nước ngoài vận hành máy đùn trong các nhà máy dây và cáp điện vốn đã rất quen thuộc tại các cơ sở sản xuất ở Đài Loan. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ vừa cập nhật "Danh sách hàng hóa do lao động trẻ em hoặc lao động cưỡng bức sản xuất". Theo đó, ngoài thủy hải sản đánh bắt xa bờ từng bị nêu tên trước đây, Đài Loan có thêm 3 nhóm sản phẩm bị đưa vào danh sách là xe đạp, sản phẩm điện tử và hàng dệt may, nâng tổng số mặt hàng bị liệt kê lên 4 nhóm.
-
-==Nhà sáng lập kiêm Giám đốc điều hành Thái Dịch Khiết // Tập đoàn Công nghệ DTF == (Phí môi giới) những năm trước đúng là có chuyện đó lúc đó chúng tôi có nói vì vấn đề chênh lệch thông tin nên nhiều người muốn tuyển dụng rất khó vì khó nên chủ sử dụng lao động phải chi một khoản tiền, và họ (lao động di trú) muốn ra nước ngoài cũng rất khó nên mức phí họ phải trả cũng tương đối cao.
-
-Nhu cầu nhân lực lớn của ngành sản xuất tại Đài Loan đã kéo theo làn sóng tuyển dụng lao động di trú, nhưng tư duy quản lý nhân sự lạc hậu ở một số doanh nghiệp đã khiến người lao động chịu ảnh hưởng bởi điều kiện làm việc chưa đảm bảo cùng mức phí môi giới cao, mặc dù các bất cập này đang từng bước được khắc phục trong những năm gần đây. Phía Bộ Kinh tế nhấn mạnh danh sách mới cập nhật của phía Mỹ chỉ mang tính "cảnh báo hành chính", không phải lệnh cấm thương mại, nhằm nâng cao nhận thức rủi ro cho doanh nghiệp, công chúng và nhắc nhở người tiêu dùng quốc tế lưu ý nguy cơ lao động cưỡng bức khi thu mua một số mặt hàng.
-
-==Đại diện đàm phán Trịnh Cẩm Tùng // Ban Đàm phán Kinh tế và Thương mại, Viện Hành chính== Các thương hiệu quốc tế cũng như các nhà bán lẻ họ có thể sẽ tăng cường kiểm tra, rà soát chuỗi cung ứng. Cơ quan Hải quan Mỹ cũng sẽ tiến hành tăng cường kiểm tra.
-
-Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác động không nhỏ. Ở ngành xe đạp, những tên tuổi như Merida hay nhà sản xuất xích lớn KMC có thể phải đối mặt với các đợt kiểm tra điều kiện lao động khắt khe hơn từ khách hàng Âu – Mỹ. Trong ngành điện tử, các tập đoàn lớn như Foxconn, Quanta hay Wistron đều sử dụng lao động di trú tại các nhà máy ở Đài Loan, do đó giới học giả dự báo chi phí tuân thủ quy định của các doanh nghiệp sẽ bị đẩy lên cao.
-
-
----
-### Đợt không khí lạnh tràn về, miền Bắc nhiệt độ giảm sâu
-
-*2026-12-25 17:16｜Liên Hương*
-
-Đợt không khí lạnh đầu tiên của mùa đông năm nay đã bắt đầu ảnh hưởng đến Đài Loan kể từ hôm nay, khiến nhiệt độ miền Bắc giảm dần. Đến tối, khu vực miền Trung và miền Nam cũng sẽ cảm nhận rõ trời lạnh. Đợt lạnh này được dự báo sẽ đạt đỉnh vào thứ Bảy và Chủ nhật tuần này, nhiệt độ tại một số nơi có thể xuống thấp tới 6 độ C.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306035%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Đợt không khí lạnh đầu mùa đông đang tràn về khiến nhiệt độ giảm liên tục; khu vực miền Trung và miền Nam khi về đêm cũng sẽ cảm nhận rõ rệt cái rét. Không khí lạnh mang theo hơi ẩm tràn vào, nên từ thứ Sáu đến thứ Bảy, các nơi đều cảm thấy lạnh ẩm. Từ thứ Bảy đến Chủ nhật, hơi ẩm giảm dần, trời khô ráo hơn, nhưng nhiệt độ vẫn tiếp tục chạm đáy. Đây sẽ là thời điểm đợt rét đậm này ảnh hưởng rõ rệt nhất. Ngoài ra tại các vùng núi cao trên 3.000 mét trên toàn Đài Loan có khả năng mặt đường sẽ bị đóng băng và xuất hiện tuyết rơi lác đác. Các vùng núi cao từ 1500 đến 2000 mét ở miền Bắc cũng có cơ hội có tuyết. Nền nhiệt thấp của đợt rét đậm này sẽ kéo dài đến rạng sáng thứ Hai tuần tới, người dân cần chú ý giữ ấm cơ thể.
-
-
----
-### Rò rỉ dữ liệu: Tài khoản Costco và hồ sơ bệnh nhân bị đánh cắp
-
-*2026-12-25 17:15｜Tố Nga*
-
-Hệ thống siêu thị Mỹ Costco tại Đài Loan vừa xảy ra rò rỉ thông tin cá nhân hội viên. Đội ngũ an ninh mạng của Costco Đài Loan phát hiện, có "đối tượng tấn công từ bên ngoài", đã chiếm đoạt tài khoản để xâm nhập hệ thống trái phép, khiến cho 870 hồ sơ hội viên bị ảnh hưởng. Ngoài ra, gần đây cũng có hacker Trung Quốc tuyên bố, đang nắm giữ 99 cơ sở dữ liệu, với tổng cộng 4,22 triệu hồ sơ bệnh nhân tại Đài Loan, làm dấy lên lo ngại về nguy cơ rò rỉ dữ liệu.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306034%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Là chuỗi siêu thị kiểu Mỹ sở hữu hơn 4 triệu hội viên tại Đài Loan, Costco vừa xác nhận xảy ra một sự cố an ninh mạng. Trong thông cáo ngày 24/12, hãng cho biết đội ngũ bảo mật phát hiện "đối tượng tấn công từ bên ngoài" đã chiếm đoạt tài khoản hội viên để truy cập bất thường vào hệ thống. Kết quả điều tra bước đầu ghi nhận tổng cộng 870 hồ sơ bị xâm nhập trái phép, với 511 hồ sơ lộ họ tên, email, số điện thoại, địa chỉ và số thẻ căn cước công dân; 359 hồ sơ còn lại chỉ liên quan đến số thẻ hội viên. Costco nhấn mạnh vụ việc không ảnh hưởng đến mật khẩu hay dữ liệu thẻ tín dụng đầy đủ của khách hàng.
-
-==Tổng cố vấn Trần Lượng Hoành // Công ty TNHH Tư vấn HR-Strategy== Những thứ gọi là dữ liệu cá nhân hoặc có liên quan đến tài chính nếu mục đích của tin tặc là để kiếm tiền thì chúng có thể sẽ chọn những mục tiêu này những mục tiêu có giá trị tương đối cao để tấn công và tất nhiên AI chính là một chất xúc tác tăng tốc.
-
-Không riêng Costco, từ ngày 21/12, một tin tặc đã lên diễn đàn web đen của Trung Quốc để rao bán dữ liệu bệnh nhân tại các phòng khám ở Đài Loan. Đối tượng tuyên bố nắm giữ 99 cơ sở dữ liệu với 4,22 triệu hồ sơ, rao giá 2.000 USD và đã công khai thông tin của 49 phòng khám trải dài từ Đài Bắc, Tân Bắc, Đào Viên đến Đài Trung, Cao Hùng.
-
-Tâm điểm nghi vấn rò rỉ dữ liệu lần này chủ yếu là các phòng khám tuyến cơ sở. Bộ Y tế và Phúc lợi cho biết hệ thống thông tin y tế của các phòng khám trong nước đa phần do một số nhà cung cấp phần mềm bảo trì, hiện đã đồng loạt thông báo để các đơn vị liên quan quét lỗ hổng an ninh mạng, nhằm xác minh nguy cơ bị xâm nhập, cũng như tình trạng rò rỉ dữ liệu.
-
-
----
-### Giáng sinh xen khói lửa chiến tranh, khắp nơi cầu hòa bình đoàn tụ
-
-*2026-12-25 17:15｜Liên Hương*
-
-Không khí Giáng sinh tràn ngập khắp thế giới, với những hoạt động rộn ràng cùng những lời chúc bình an. Tại Thái Lan, các chú voi hóa thân thành ông già Noel phát quà cho người dân; Trong khi tại Ba Lan, những chuyến xe điện trang trí rực rỡ lăn bánh trên đường phố. Trái ngược với sự náo nhiệt đó, tại Beth-le-hem và Ga-za, nơi vẫn chịu ảnh hưởng của xung đột ở Trung Đông, người dân thắp đèn để cầu nguyện hòa bình trong đêm Giáng sinh.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306033%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Bầu trời Jerusalem rực sáng dưới ánh siêu trăng lớn nhất năm. Dù Bethlehem và Gaza vẫn chìm trong bất ổn, người dân vẫn đến nhà thờ và quảng trường Máng Cỏ thắp đèn cầu nguyện. Tại thủ đô Beirut của Lebanon, cây thông Giáng sinh vừa bị phóng hỏa cũng nhanh chóng được trang hoàng và thắp sáng trở lại.
-
-Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Giáng sinh diễu hành trên phố và nhảy múa cùng học sinh. Ở Budapest, Hungary, nhiều người hóa trang thành ông già Noel trong trang phục mát mẻ, tham gia chạy bộ gây quỹ từ thiện. Còn tại Warsaw, Ba Lan, những chuyến xe điện rực rỡ sắc màu mang đậm không khí lễ hội. Mỗi nơi một cách, cùng chào đón Giáng sinh.
-
-
----
-### มวลอากาศหนาวระลอกแรกมาแล้ว ภาคเหนืออุณหภูมิลดต่อเนื่อง
-
-*2026-12-25 17:13｜พรญาณี งามจรัสฤทัย*
-
-มวลอากาศหนาวระลอกแรกเริ่มปกคลุมไต้หวันแล้วตั้งแต่วันนี้ ภาคเหนืออุณหภูมิลดลงอย่างต่อเนื่อง ส่วนภาคกลางและภาคใต้ จะเย็นลงอย่างต่อเนื่องในช่วงค่ำ คาดว่าสุดสัปดาห์นี้จะหนาวที่สุด บางพื้นที่อาจแตะ 6 องศาเซลเซียส
-
-มวลอากาศหนาวระลอกแรกของฤดูหนาวกำลังแผ่ลงมาทางใต้ ทำให้อุณหภูมิจะลดลงอย่างต่อเนื่อง โดยภาคกลางและภาคใต้จะเริ่มรู้สึกถึงความหนาวเย็นอย่างชัดเจนในช่วงค่ำ ส่วนสุดสัปดาห์แม้ความชื้นจะลดลงแต่อุณหภูมิจะลดลงอีกและเป็นช่วงที่หนาวที่สุด ในส่วนของภูเขาทั่วไต้หวันสูงตั้งแต่ 3,000 เมตรขึ้นไป อาจมีน้ำแข็งเกาะถนนและหิมะตกประปราย ขณะที่ภูเขาทางภาคเหนือที่ระดับความสูง 1,500–2,000 เมตร ก็มีโอกาสเกิดหิมะตกเช่นกัน อากาศจะยังคงหนาวเย็นไปจนถึงช่วงเช้ามืดวันจันทร์หน้า ประชาชนควรรักษาร่างกายให้อบอุ่น
-
-
----
-### อุบัติเหตุอุโมงค์ระบายน้ำเกาสง แรงงานอินโดนีเซียสูดก๊าซพิษดับ 2 ราย
-
-*2026-12-25 17:13｜สุชาวดี ตันตารา*
-
-เมื่อวานนี้ เกิดอุบัติเหตุจากการทำงานที่ไซต์ก่อสร้างแห่งหนึ่งในเขตเยี่ยนเฉา นครเกาสง ขณะปฏิบัติงานภายในอุโมงค์ระบายน้ำ เนื่องจากไม่มีมาตรการระบายอากาศที่เหมาะสม และขาดเจ้าหน้าที่ดูแล ทำให้คนงาน 5 รายสูดดมก๊าซพิษ ส่งผลให้แรงงานอินโดนีเซียเสียชีวิต 2 ราย และแรงงานเวียดนามบาดเจ็บ 1 ราย ขณะนี้ยังอยู่ระหว่างเฝ้าสังเกตอาการ
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306031%2Fconversions%2Fcover-cover_lg.webp&q=70"></div>
-
-เจ้าหน้าที่ตั้งแนวกั้นพื้นที่เพื่อเฝ้าระวัง หลังเกิดอุบัติเหตุจากการทำงานในโครงการก่อสร้างท่อระบายน้ำใต้ดินที่เขตเยี่ยนเฉา นครเกาสง เมื่อช่วงบ่ายวันที่ 24 ธ.ค. โดยคนงานสูดดมก๊าซพิษขณะทำงานภายในท่อระบายน้ำ ส่งผลให้แรงงานอินโดนีเซีย 2 รายถูกนำตัวส่งโรงพยาบาล แต่เสียชีวิตในเวลาต่อมา
-
-==ผู้พบเห็นเหตุการณ์ == เห็นคนตะโกนเรียกอยู่ตรงนั้น ตอนแรกมีคนงาน 2 คนถูกหามขึ้นมาก่อน ดูเหมือนจะมีอาการเวียนหัว หน้ามืด ผ่านไปประมาณ 10 กว่านาที ก็มีคนงานอีกคนถูกหามขึ้นมา ร่างกายอ่อนแรง จึงถูกพาไปด้านข้าง เพื่อปั๊มหัวใจ
-
-ขณะเกิดเหตุ มีคนงาน 5 คนกำลังทำงานติดตั้งแบบหล่อในท่อระบายน้ำ แรงงานชาวอินโดนีเซีย 2 รายเสียชีวิตหลังจากถูกนำตัวส่งโรงพยาบาล แรงงานชาวเวียดนาม 1 รายยังคงรักษาตัวอยู่ในโรงพยาบาล ส่วนอีก 2 รายได้รับอนุญาตให้กลับบ้านแล้ว
-
-==หยางฉงเหว่ย // รองผู้กำกับสถานีตำรวจเยี่ยนเฉา นครเกาสง== นอกจากแจ้งอัยการสำนักงานอัยการเฉียวโถวให้ชันสูตรศพแล้ว ยังได้แจ้งหน่วยงานตรวจสอบความปลอดภัยในที่ทำงาน เข้าตรวจสอบด้วย
-
-สำนักงานตรวจสอบความปลอดภัยในการทำงานระบุว่า ได้มอบหมายเจ้าหน้าที่ช่วยเหลือแรงงานที่ประสบเหตุและครอบครัวทั้งการรักษาพยาบาลและการจ่ายเงินชดเชย กรมแรงงานเตือนว่า การทำงานในพื้นที่อับอากาศต้องมีระบบระบายอากาศ ตรวจวัดความเข้มข้นของก๊าซ และจัดเจ้าหน้าที่เฝ้าระวังอย่างเคร่งครัดเพื่อป้องกันไม่ให้เกิดเหตุสลดซ้ำอีก
-
-
----
-### สหรัฐฯ ขึ้นบัญชีดำสินค้าไต้หวันอีก 3 รายการ ใช้แรงงานบังคับ
-
-*2026-12-25 17:13｜สุชาวดี ตันตารา*
-
-อุตสาหกรรมการผลิตของไต้หวันมีการว่าจ้างแรงงานข้ามชาติอย่างแพร่หลาย ล่าสุดเมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าอีก 3 ประเภท ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ แม้จะไม่ใช่มาตรการห้ามทางการค้า แต่ถือว่าเป็นสัญญาณให้ผู้ซื้อระมัดระวังในการซื้อสินค้าที่อาจเกี่ยวข้องกับการบังคับใช้แรงงาน
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306030%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-โรงงานผลิตสายไฟและสายเคเบิลเป็นหนึ่งในอุตสาหกรรมการผลิตของไต้หวันที่มีการว่าจ้างแรงงานต่างชาติจำนวนมากเข้ามาช่วยในกระบวนการผลิต อย่างไรก็ตาม เมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าไต้หวันอีก 3 รายการ ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ จากเดิมที่มีเพียงผลิตภัณฑ์ประมงน้ำลึก ส่งผลให้ปัจจุบันมีสินค้าไต้หวันอยู่ในบัญชีดังกล่าวรวม 4 ประเภท
-
-==ไช่อี้เจี๋ย // ผู้ก่อตั้งและซีอีโอ เครือ DTF Tech group== (ค่าเอเยนต์) คนที่มาแรก ๆ ต้องยอมรับว่าค่อนข้างสูงมาก เพราะตอนนั้น ข้อมูลข่าวสารยังไม่ทั่วถึง ทำให้หาคนมาทำงานได้ยาก เพราะมันยาก นายจ้างจึงต้องจ่ายเงินก้อนหนึ่ง และแรงงานต่างชาติจะเดินทางมาทำงานก็ไม่ง่าย ดังนั้น ค่าใช้จ่ายที่พวกเขาต้องจ่ายจึงค่อนข้างสูง
-
-ภาคการผลิตมีความต้องการจ้างแรงงานต่างชาติสูง แต่แรงงานต่างชาติบางโรงงานกลับต้องเผชิญกับสภาพการทำงานที่ย่ำแย่และปัญหาค่าเอเยนต์ที่สูงเกินไป ทั้งนี้ ในช่วงหลายปีที่ผ่านมา สถานการณ์เริ่มได้รับการปรับปรุงให้ดีขึ้น ด้านกระทรวงเศรษฐกิจไต้หวันชี้แจงว่า บัญชีรายชื่อดังกล่าวเป็นเพียงคำเตือน ไม่ใช่การห้ามค้าขาย มีวัตถุประสงค์เพื่อสร้างความตระหนักรู้แก่สาธารณชนและภาคธุรกิจ พร้อมเตือนผู้ซื้อในต่างประเทศถึงความเสี่ยงในการใช้แรงงานบังคับในสินค้าจากบางประเทศ
-
-==เจิ้งจิ่นซง // ผู้แทนเจรจาการค้า สภาบริหารไต้หวัน แบรนด์สินค้านานาชาติ รวมถึงผู้ค้าปลีก อาจเพิ่มความเข้มงวดในการตรวจสอบห่วงโซ่อุปทาน ด้านศุลกากรสหรัฐฯ ก็จะเพิ่มความเข้มงวดในการตรวจสอบเช่นกัน
-
-อย่างไรก็ตาม หลายฝ่ายกังวลว่ามาตรการดังกล่าวจะส่งผลกระทบต่อผู้ประกอบการไต้หวันไม่น้อย โดยเฉพาะผู้ผลิตจักรยานอย่าง Merida และผู้ผลิตโซ่จักรยานรายใหญ่อย่าง KMC ซึ่งอาจถูกลูกค้าในยุโรปและสหรัฐฯ เข้มงวดในการตรวจสอบมาตรฐานแรงงานมากขึ้น ส่วนอุตสาหกรรมอิเล็กทรอนิกส์ เช่น Foxconn, Quanta และ Wistron ต่างมีการจ้างแรงงานต่างชาติจำนวนมากในโรงงานที่ไต้หวัน นักวิชาการคาดการณ์ว่า ภาคธุรกิจจะมีต้นทุนในการปฏิบัติตามกฎระเบียบเพิ่มสูงขึ้นตามไปด้วย
-
-
----
-### ข้อมูลสมาชิก Costco ถูกแฮก ส่วนข้อมูลผู้ป่วยก็ถูกแฮกและรั่วไหล
-
-*2026-12-25 17:12｜สุชาวดี ตันตารา*
-
-เกิดเหตุข้อมูลสมาชิก Costco ห้างค้าปลีกสัญชาติอเมริกันรั่วไหล หลังทีมรักษาความปลอดภัยทางไซเบอร์ในไต้หวันตรวจพบมีผู้ลักลอบใช้บัญชีเข้าระบบอย่างผิดปกติ จากการตรวจสอบพบว่า มีข้อมูลสมาชิกถูกเข้าถึงโดยไม่ได้รับอนุญาตรวม 870 รายการขณะเดียวกันก็มีแฮกเกอร์อ้างว่า ครอบครองฐานข้อมูลถึง 99 แห่ง ซึ่งมีข้อมูลผู้ป่วยในไต้หวันรวมสูงถึง 4.22 ล้านรายการ
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306029%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Costco ห้างค้าส่งสัญชาติอเมริกัน ซึ่งมีสมาชิกในไต้หวันกว่า 4 ล้านคน กำลังเผชิญเหตุข้อมูลรั่วไหล หลังจากเมื่อวันที่ 24 ธ.ค. Costco ออกแถลงการณ์ยืนยันว่า ตรวจพบการโจมตีทางไซเบอร์จากบุคคลภายนอก โดยมีการแฮกบัญชีสมาชิกและเข้าถึงระบบอย่างผิดปกติ จากการตรวจสอบพบว่า ข้อมูลสมาชิก 870 รายการถูกเข้าถึงโดยไม่ได้รับอนุญาต ในจำนวนนี้ 511 รายการมีข้อมูลส่วนบุคคล ได้แก่ ชื่อ อีเมล หมายเลขโทรศัพท์ ที่อยู่ และเลขประจำตัวประชาชน ส่วนอีก 359 รายการมีเพียงหมายเลขบัตรสมาชิก ทั้งนี้ Costco ยืนยันว่า รหัสผ่านสมาชิกและข้อมูลบัตรเครดิตฉบับเต็มไม่ได้รับผลกระทบ
-
-==เฉินเลี่ยงหง // ที่ปรึกษาอาวุโส บริษัท HR-Strategy Consultancy== ข้อมูลส่วนบุคคล หรือข้อมูลที่เกี่ยวข้องกับการเงิน หากแฮกเกอร์มีเป้าหมายเพื่อหารายได้ พวกเขาก็อาจเลือกโจมตีข้อมูลเหล่านี้ เพราะเป็นข้อมูลที่มีมูลค่าสูง แน่นอนว่า AI เป็นตัวเร่งความเร็ว
-
-นอกจาก Costco แล้ว ตั้งแต่วันที่ 21 ธ.ค. ที่ผ่านมา ยังมีแฮกเกอร์ในเว็บใต้ดินของจีนที่ว่า "Chang'an Night" ได้โพสต์ข้อมูลส่วนบุคคลของผู้ป่วยในไต้หวัน โดยอ้างว่ามีฐานข้อมูล 99 ฐาน รวมข้อมูลผู้ป่วยชาวไต้หวันกว่า 4.22 ล้านรายการ ราคา 2,000 ดอลลาร์สหรัฐ นอกจากนี้ ยังเผยแพร่ข้อมูลของคลินิก 49 แห่ง ที่ตั้งอยู่ในไทเป นิวไทเป เถาหยวน ไทจง และเกาสง
-
-กรณีข้อมูลรั่วไหลครั้งนี้ คาดว่ามุ่งเป้าไปที่คลินิกชุมชนเป็นหลัก โดยกระทรวงสาธารณสุขและสวัสดิการไต้หวันระบุว่า ระบบสารสนเทศทางการแพทย์ของคลินิกในไต้หวันส่วนใหญ่ดูแลจากบริษัทผู้ให้บริการเพียงไม่กี่แห่ง จึงได้แจ้งให้บริษัทที่เกี่ยวข้องเร่งตรวจสอบความปลอดภัยทางไซเบอร์ เพื่อหาช่องโหว่และตรวจสอบว่ามีข้อมูลรั่วไหลหรือไม่
-
-
----
-### คริสต์มาสท่ามกลางไฟสงคราม ทั่วโลกภาวนาขอสันติภาพ
-
-*2026-12-25 17:12｜พรญาณี งามจรัสฤทัย*
-
-ทั่วโลกเฉลิมฉลองเทศกาลคริสต์มาสท่ามกลางบรรยากาศแห่งความสุขและความหวัง ที่ไทย ช้างแปลงโฉมเป็นซานตาคลอสแจกของขวัญ ส่วนโปแลนด์มีรถรางคริสต์มาสวิ่งตามท้องถนน ขณะที่เมืองเบธเลเฮมและฉนวนกาซา แม้ยังอยู่ท่ามกลางไฟสงคราม แต่ก็มีการจุดไฟอธิษฐานในคืนคริสต์มาสอีฟเช่นกัน
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306028%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-ซูเปอร์มูนที่ใหญ่ที่สุดของปีปรากฏเหนือกรุงเยรูซาเลม แม้เบธเลเฮมและกาซายังเผชิญความไม่สงบ แต่ประชาชนยังคงไปจุดไฟภาวนาที่โบสถ์และจัตุรัสเมนเจอร์ ส่วนที่กรุงเบรุตของเลบานอน แม้ต้นคริสต์มาสใจกลางเมืองเพิ่งถูกลอบเผา แต่ประชาชนก็เร่งตกแต่งและประดับไฟใหม่
-
-ที่อยุธยา เหล่าช้างแต่งตัวตามบรรยากาศคริสต์มาสออกเดินขบวนและเต้นรำกับเด็กนักเรียน ส่วนที่กรุงบูดาเปสต์ของฮังการี ประชาชนแต่งกายชุดซานตาคลอสร่วมวิ่งการกุศล ขณะที่รถรางคริสต์มาสในกรุงวอร์ซอของโปแลนด์ ก็ช่วยเติมสีสันให้กับเทศกาล นับเป็นการต้อนรับคริสต์มาสที่มีเอกลักษณ์แตกต่างกันไปในแต่ละพื้นที่ทั่วโลก
-
-
----
-### Kecelakaan konstruksi gorong-gorong di Kaohsiung, 2 PMA tewas, 1 terluka
-
-*2026-12-25 17:10｜Shantina*
-
-Kecelakaan kerja terjadi di sebuah konstruksi gorong-gorong di Distrik Yanchao, Kaohsiung, kemarin. Lokasi proyek tidak dilengkapi ventilasi yang memadai, dan tidak ada petugas pengawas, mengakibatkan lima pekerja terpapar gas berbahaya. Insiden ini menewaskan dua PMI, dan melukai satu PMA Vietnam yang kini dirawat di rumah sakit.
-
-Garis polisi terpasang di lokasi kejadian. Kecelakaan terjadi 24 Desember sore di proyek saluran pembuangan bawah tanah di Yanchao, Kaohsiung. Usai menghirup gas berbahaya di dalam gorong-gorong, dua pekerja migran asal Indonesia meninggal dunia meski sempat dilarikan ke rumah sakit.
-
-==Saksi Mata== Saya melihat ada yang berteriak di sana Dua orang diangkat keluar terlebih dahulu Sepertinya mereka mengalami pusing Lebih kurang sepuluh menit kemudian Satu orang lagi diangkat keluar dalam kondisi lemas Dia kemudian ditolong dengan resusitasi jantung paru
-
-Saat kejadian, lima pekerja tengah bekerja di bawah jalur kereta cepat. Selain dua PMI yang meninggal, satu pekerja Vietnam masih dirawat, sementara dua lainnya telah dipulangkan dari rumah sakit.
-
-==Yang Chung-wei // Wakil Kepala Kantor Polisi Kaohsiung Cabang Yanchao== Kasus ini dilaporkan ke Kantor Kejaksaan Distrik Qiaotou untuk pemeriksaan Dan juga ke Divisi Inspeksi Ketenagakerjaan untuk penyelidikan
-
-Divisi Inspeksi Ketenagakerjaan menugaskan petugas khusus mendampingi korban dan keluarga mengurus perawatan serta kompensasi. Biro Tenaga Kerja mengingatkan, untuk pekerjaan di ruang terbatas, perusahaan wajib memastikan ventilasi baik, memeriksa konsentrasi gas, dan menempatkan pengawas demi mencegah kecelakaan berulang.
-
-
----
-### MOL rencana longgarkan aturan perekrutan pengasuh migran kedua
-
-*2026-12-25 17:09｜Shantina*
-
-Guna meringankan beban keluarga yang merawat penyandang disabilitas, Kementerian Ketenagakerjaan baru-baru ini berencana merevisi peraturan. Keluarga dengan kebutuhan perawatan intensif, berpeluang merekrut perawat migran kedua, paling cepat mulai bulan depan. Selain itu, ketentuan yang mewajibkan majikan menunggu 30 hari untuk mencari pengganti, setelah PMA hilang kontak, juga akan dihapus.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306026%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Perawatan pasien disabilitas berat kerap menuntut pendampingan 24 jam. Paling cepat pertengahan Januari depan, Kementerian Ketenagakerjaan (MOL) berencana memperluas izin pengasuh migran kedua bagi kebutuhan intensif, di luar kasus vegetatif atau skor Barthel nol.
-
-==Chang Shu-ching // Sekretaris Jenderal Federasi Kesejahteraan Lansia Taiwan (FWE)== Untuk perawatan intensitas tinggi selama 24 jam penuh Jika hanya mempekerjakan satu pekerja migran Tentu akan sangat memberatkan pekerja tersebut
-
-Demi mencegah kekosongan perawatan, MOL menyiapkan revisi aturan Januari depan agar majikan tak perlu menunggu 30 hari untuk mengganti pengasuh migran yang mengundurkan diri. Saat pengasuh cuti, pemberi kerja tetap bisa mengakses layanan perawatan jangka panjang (PJP) sesuai kebutuhan.
-
-Menaker Hung Sun-han, pada 24 Desember, mengakui perlindungan pengasuh migran lewat UU Standar Ketenagakerjaan masih sulit direalisasikan.
-
-==Hung Sun-han // Menteri Ketenagakerjaan Taiwan== Prioritas utama kami adalah Melakukan perbaikan sistem untuk memenuhi Kebutuhan keluarga pemberi kerja dalam hal perawatan
-
-MOL akan menyederhanakan perekrutan pekerja migran dan menghubungkannya dengan layanan perawatan PJP. Dengan sistem yang lebih mapan, pemerintah menyebut akan ada ruang yang lebih luas membahas perlindungan pekerja migran domestik.
-
-
----
-### AS perbarui daftar produk kerja paksa, Taiwan tambah 3 kategori
-
-*2026-12-25 17:09｜Shantina*
-
-Pada tanggal 21, Departemen Tenaga Kerja AS memperbarui daftar produk yang terlibat praktik kerja paksa. Selain perikanan laut lepas yang sudah tercantum, kini tiga kategori produk Taiwan lain juga dimasukkan, yakni sepeda, elektronik, dan tekstil. Memang bukan larangan perdagangan, namun daftar ini mengingatkan pembeli global akan kemungkinan risiko kerja paksa saat membeli produk tertentu.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306025%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Pekerja migran mengoperasikan mesin ekstruder dengan hati-hati. Banyaknya pekerja migran di pabrik seperti ini sudah sangat umum di industri manufaktur Taiwan. Namun, Departemen Tenaga Kerja AS memperbarui daftar produk kerja paksa pada tanggal 21 lalu. Selain perikanan laut lepas, sepeda, elektronik dan tekstil produk Taiwan, kini juga dimasukkan, sehingga totalnya menjadi empat kategori produk.
-
-==Tsai Yi-chieh // Pendiri sekaligus Direktur Utama Grup Teknologi DTF== Pada masa awal, (biaya agen) memang cukup tinggi Saat itu, karena adanya kesenjangan informasi Banyak yang mengalami kesulitan untuk merekrut pekerja Jadi perekrut harus membayar sejumlah uang Dan pekerja migran yang mau bekerja keluar negeri juga sulit Sehingga biaya yang mereka keluarkan juga tinggi
-
-Tingginya permintaan pekerja migran di manufaktur Taiwan masih diiringi kondisi kerja kurang layak dan biaya agen tinggi, meski belakangan ini mulai diperbaiki. Kementerian Perekonomian pun menegaskan daftar tersebut bersifat peringatan administratif, bukan larangan perdagangan, guna mengingatkan publik dan pembeli internasional akan potensi risiko kerja paksa pada produk tertentu.
-
-==Cheng Chin-sung // Perwakilan Negosiasi Kantor Perundingan Perdagangan dan Ekonomi, Yuan Eksekutif== Perusahaan merek internasional dan peritel Mungkin akan memperketat pemeriksaan rantai pasok mereka Bea Cukai AS juga akan memperketat pemeriksaan
-
-Namun, kebijakan ini dikhawatirkan berdampak besar bagi perusahaan Taiwan. Produsen sepeda Merida dan produsen rantai sepeda KMC berisiko menghadapi pemeriksaan standar ketenagakerjaan lebih ketat dari pembeli Eropa dan Amerika. Sementara itu, banyak perusahaan raksasa elektronik juga mempekerjakan banyak pekerja migran. Akademisi memperkirakan biaya kepatuhan standar ketenagakerjaan akan semakin meningkat.
-
-
----
-### Gelombang pertama udara dingin beku tiba, dan suhu di wilayah utara terus turun
-
-*2026-12-25 17:08｜Diana Lee*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306024%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan, menyebabkan suhu anjlok. Wilayah tengah dan selatan akan merasakan hawa dingin yang kentara setelah malam tiba. Udara dingin datang bersama uap air membuat seluruh Taiwan terasa dingin dan lembap pada Jumat hingga Sabtu. Kandungan uap air berangsur berkurang pada Sabtu hingga Minggu, namun suhu terus menyentuh titik terendah, merupakan periode paling signifikan dari dampak gelombang dingin ini. Selain itu, pegunungan di atas 3.000 meter di seluruh Taiwan berpeluang mengalami jalan membeku dan salju sporadis. Pegunungan di utara setinggi 1.500 hingga 2.000 meter juga berpeluang turun salju. Massa udara dingin beku ini akan berlangsung hingga Senin pagi pekan depan, warga diimbau menjaga kehangatan tubuh.
-
-
----
-### Sukacita Natal di tengah konflik perang, semua orang harapkan perdamaian
-
-*2026-12-25 17:08｜Diana Lee*
-
-Perayaan Natal dipenuhi suasana sukacita dan doa di seluruh dunia. Gajah mengenakan kostum Sinterklas sambil membagikan hadiah di Tailan, trem Natal melintasi jalan di Polandia. Warga di Betlehem dan Gaza yang masih dilanda konflik di Timur Tengah, juga menyalakan lampu dan berdoa pada malam Natal.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306023%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-Langit malam Yerusalem menyambut "bulan super" terbesar tahun ini. Kendati Betlehem dan Gaza masih dibayangi gejolak konflik, warga tetap mendatangi gereja dan Alun-alun Palungan untuk menyalakan lampu dan berdoa. Sementara itu, pohon Natal di pusat kota Beirut, Lebanon, yang sebelumnya hangus terbakar, segera dihias dan dinyalakan kembali oleh warga .
-
-Gajah di Ayutthaya, Tailan, mengenakan kostum Natal berparade di jalan dan menari bersama siswa. Warga mengenakan kostum Sinterklas tipis mengikuti lari amal di Budapest, Hungaria. Trem Natal juga menghadirkan nuansa perayaan yang hangat di Warsawa, Polandia. Berbagai wilayah di belahan dunia menyambut perayaan Natal dengan caranya masing-masing.

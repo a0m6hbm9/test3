@@ -1,3 +1,49 @@
+### 越南政府总理黎明兴会见中国两大集团领导人
+
+*2026-12-28 17:53*
+
+据越通社报道，12月28日下午，在中国广西壮族自治区桂林市出席湄公河—澜沧江合作第五次领导人会议期间，越南政府总理黎明兴会见了中国从事交通运输、物流和发动机制造领域两家大型企业的领导人。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-tiep-ong-ly-han-duong-chu-tich-hoi-dong-quan-tri-cong-ty-co-phan-co-khi-yuchai-quang-tay-anh-ttxvn-6827.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴会见玉柴集团党委书记、董事长李汉阳。图：越通社</em></p>
+
+会见时，玉柴集团党委书记、董事长李汉阳表示，玉柴是中国最大的发动机制造企业之一，自1997年进入越南市场以来，该集团为越南市场提供19万多台发动机，应用于卡车、客车、工程机械、农业机械、船舶和发电设备等领域。特别是玉柴与金龙汽车在顺化合作建设的汽车发动机生产制造厂，已达到世界领先的高度自动化水平。
+
+李汉阳董事长感谢越南政府及有关部门长期以来给予的支持和有效协助，并强调，玉柴将继续扩大与越南的合作，实施绿色、智能、现代化、先进的工业项目，同时分享经验、转让技术并开展人才培养合作等。
+
+越南政府总理黎明兴高度评价玉柴在越南的经营和合作成果，认为这些成果为推动越南与广西在工业生产领域开展务实合作作出了贡献。黎明兴总理表示，近年来，越中两国经贸、投资合作持续强劲发展，已成为两国关系的重要支柱之一，其中广西发挥着十分重要的作用。
+
+越南正在大力转变发展模式，以科技、创新和数字化转型作为基础动力，提高经济的生产率、质量、效益和竞争力；优先吸引高质量投资，将技术转让、绿色转型、数字化转型与国内企业合作相结合。越南政府欢迎具有实力、信誉良好、代表中国技术发展水平的中国企业扩大在越南的投资和经营活动。
+
+越南政府总理黎明兴建议玉柴集团充分发挥与越南企业合作取得的成果，扩大在越南的生产制造和产品研发活动，并与技术转让相结合，尤其是在交通运输、工程机械、农业机械、船舶发动机和发电设备等领域；研究在越南投资生产新一代发动机、传动系统、零部件和配件，服务包括东盟在内的市场；开展绿色技术、节能和减排合作；提高本土化率，支持越南企业更深入地参与供应链，提升制造能力、质量标准、管理能力和生产水平；推动拥有适用技术的合作伙伴赴越南投资。
+
+越南政府总理黎明兴强调，越南有关部门将继续关注并为玉柴扩大经营、合作和投资活动创造便利条件，随时听取并解决项目实施过程中出现的困难和障碍。
+
+*同日，越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-tiep-ong-ho-hoa-binh-chu-tich-hoi-dong-quan-tri-tap-doan-cang-vu-quoc-te-vinh-bac-bo-quang-tay-anh-ttxvn-5328.jpg&q=75"></div>
+
+越南政府总理黎明兴还会见了北部湾国际港务集团党委书记、董事长胡华平。图：越通社
+
+胡华平董事长表示，该集团在中国企业500强中排名第253位，在港口投资、运营以及多式联运组织方面具有优势；在广西新近投入运营的平陆运河开发和运营中发挥主力作用，并参与发展新国际陆海贸易通道，连接北部湾港口体系与东盟，运输速度大幅提升，成本较以往降低约10%。
+
+该集团与越南海事总公司（VIMC）建立了战略合作关系；已开通39条通往越南的集装箱运输航线，在东盟国家中数量最多。2026年前11个月，通往越南航线的重箱运输量达到18.4万标准箱（TEU），同比增长52%；同时运营前往下龙、岘港的邮轮旅游航线，在2025—2026年邮轮季共执行18个航次，接待游客约3.8万人次。
+
+胡华平董事长强调，越南是广西最重要的合作伙伴，也是该集团最大的合作伙伴，是集团开展东盟合作的“重中之重”。他建议越南支持该集团在越南投资、建设和运营海港、仓储及物流设施；发展运输航线，组织双向货源；在港口、物流和电子商务领域应用人工智能（AI）等。
+
+黎明兴总理高度评价该集团近期与越南海事总公司的合作成果，认为这为促进两国贸易往来作出了贡献。中国继续保持越南最大贸易伙伴地位；越南是中国在东盟的最大贸易伙伴，并首次成为中国全球第三大贸易伙伴。越南连续27年成为广西最大的贸易伙伴，双方各项合作活动也取得了显著成效。
+
+黎明兴总理表示，越南正集中发展配套、现代化的战略基础设施，提高竞争力并降低物流成本——这是越南政府2027年的重点优先事项之一。
+
+黎明兴总理认为，广西与越南各地方的合作潜力巨大，并欢迎具有实力和良好信誉的中国企业扩大在越南的投资和经营活动，特别是在符合越南可持续发展需求和中国优势的领域开展合作，实现互利共赢，为按照两国高层领导人达成的共识推动越中合作关系发展作出贡献。
+
+黎明兴总理建议北部湾国际港务集团继续与越南合作伙伴和企业协调配合，务实、高效地开展多式联运和现代物流项目，发挥平陆运河的优势，加强越南港口体系与广西及中国西南地区的连接，发展江海联运网络，拓展经济合作空间，降低物流成本；为越南商品，特别是农产品以最便利的方式和最合理的成本进入中国内地市场创造条件；推动人工智能（AI）、自动化和数字技术应用合作，发展智慧港口、绿色港口，开展人才培训和技术转让。
+
+黎明兴总理强调，越南政府将不断改善投资营商环境，保障外国企业和投资者，包括中国投资者的合法、正当权益。
+
+標籤：越南、中国、政府总理、黎明兴、广西壮族自治区、桂林市、湄公河—澜沧江合作第五次领导人会议、玉柴集团、李汉阳、金龙汽车
+
+
+---
 ### 越南政府总理黎明兴在澜湄合作第五次领导人会议全体会议上发表讲话
 
 *2026-12-28 13:48*
@@ -10,7 +56,7 @@
 
 <div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/MqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1N7K4NGL_PAaEIIj01I0prXE/vnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249728-8.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/MqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1N0kbJ8o39CCgH53aKpWEIn8/vnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249705.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴率越南代表团出席湄公河—澜沧江合作第五次领导人会议。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1N0kbJ8o39CCgH53aKpWEIn8%2Fvnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249705.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴率越南代表团出席湄公河—澜沧江合作第五次领导人会议。图自越通社</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/MqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1N21cSLVYmORaDQSAOEEbBpk/vnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249728-7.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>湄公河—澜沧江合作领导人会议在中国广西桂林正式开幕，中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持开幕式。图自越通社</em></p>
 
@@ -18,9 +64,9 @@
 
 <div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/MqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1N3B0izPgw54QJqGAbXggzeQ/vnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249728-5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在澜湄合作第五次领导人会议（MLC）全体会议上发表讲话。图自越通社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/MqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1NxLEl6oqffzBRz_fg-x6wpo/vnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249728-4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国务院总理李强在澜湄合作第五次领导人会议（MLC）全体会议上发言。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1NxLEl6oqffzBRz_fg-x6wpo%2Fvnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249728-4.jpg.avif&q=75"></div><p align="center"><em>中国国务院总理李强在澜湄合作第五次领导人会议（MLC）全体会议上发言。图自越通社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/MqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1N7VFaUkKrmieN98oBkUKzP0/vnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249728-3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>本届会议以“共启金色新十年，共绘合作新图景”为主题，标志着这一重要合作机制成立与发展十周年。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FMqgK707J2pvrWc8mvewiHxD0PhfOAt2JNiveRH54CM92pbMDPEeIhQP6exQUlEj4TWWn043EZ7MoUK73bQLhQAQYbbGeK6kBRjI41-z-vW0QErf1iExtawgBSaJaH_zPNwhiLOlTyHRuKXR6qKr6jAHAqv0JI3g7lq2X376q1jPzQ-oAblN_M_J4eBFwY7ZrtlDhyx1yIuaV0JDIzqo1N7VFaUkKrmieN98oBkUKzP0%2Fvnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249728-3.jpg.avif&q=75"></div><p align="center"><em>本届会议以“共启金色新十年，共绘合作新图景”为主题，标志着这一重要合作机制成立与发展十周年。图自越通社</em></p>
 
 標籤：黎明兴、澜湄合作第五次领导人会议、湄公河—澜沧江合作、广西桂林、李强、阿努廷·参威拉军、共同主席国、共启金色新十年、共绘合作新图景、西贡解放日报
 
@@ -32,7 +78,7 @@
 
 12月28日上午，党中央总书记、国家主席苏林在党中央办事处主持召开2026年党建工作总结及2027年任务部署全国会议。会议以线上线下相结合方式举行，共设2754个分会场，与会代表2万8545人。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/1798425155354-5842312963394305847-5842312963394305847-76cf8a641c7e72dcf780986aa2c2a61d-4703jpg-7205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在胡志明市分会场，胡志明市市委副书记文氏白雪作报告。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2F1798425155354-5842312963394305847-5842312963394305847-76cf8a641c7e72dcf780986aa2c2a61d-4703jpg-7205.jpg&q=75"></div><p align="center"><em>在胡志明市分会场，胡志明市市委副书记文氏白雪作报告。图：越勇</em></p>
 
 在胡志明市分会场出席会议的有：党中央委员、胡志明市市委常务副书记阮文得；胡志明市市委副书记文氏白雪。
 
@@ -60,7 +106,7 @@
 
 据越通社报道，越南政府总理黎明兴26日下午在河内出席2026年外交工作总结暨2027年重点方向和任务部署会议，并发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9736-8966.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9736-8966.jpeg&q=75"></div><p align="center"><em>越南政府总理黎明兴发表讲话。图自越通社</em></p>
 
 2026年，越南外交工作和融入国际为营造有利发展局面、巩固与各伙伴关系、拓展发展空间以及提升国家地位等作出了重要贡献。据党“十四大”四中全会评估，外交工作继续是“一个亮点”。
 
@@ -90,7 +136,7 @@
 
 黎明兴总理坦率地指出了一些存在的问题和挑战，并强调，面对当前的要求和挑战，各级各部门特别是从事对外和国际融入工作的力量，需要定期审视和评估存在的不足、局限与挑战，从而主动提出具体、适当的解决方案；外交部门需要准确识别2027年国家及经济面临的突出问题，以制定具有针对性且行之有效的重点应对方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_27/img-9737-6189.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9737-6189.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
 
 会议现场。图自越通社
 
@@ -130,7 +176,7 @@
 
 据越通社报道， 12月25日上午，党中央政治局、党中央书记处同祖国阵线和中央各群众团体党委常委会在河内举行工作会议，总结2026年民情及群众工作情况。党中央总书记、国家主席苏林主持会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_25/potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-1-4383-5228.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>会议现场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_25%2Fpotal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-1-4383-5228.jpeg&q=75"></div><p align="center"><em>会议现场。</em></p>
 
 党中央总书记、国家主席苏林代表党中央政治局、党中央书记处在会议总结讲话中强调，2026年，随着国家经济保持高增长，人民的物质和精神生活持续改善；人民对党、国家以及国家发展前景的信心不断增强；爱国精神与奋发向上的渴望得到充分彰显。
 
@@ -146,7 +192,7 @@
 
 苏林总书记、国家主席强调，要推动群众工作深入基层，聚焦解决人民群众切身利益问题。要特别关心困难群体、弱势群体和易受伤害群体，在国家发展进程中不让任何人掉队；必须从根本上解决消极的思想问题和社会情绪。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/potal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-2-800.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2Fpotal-bo-chinh-tri-ban-bi-thu-lam-viec-voi-ban-thuong-vu-dang-uy-dan-van-mat-tran-va-cac-doan-the-trung-uong-9245741-2-800.jpeg&q=75"></div>
 
 苏林总书记、国家主席致辞。
 
@@ -166,7 +212,7 @@
 
 胡志明市人委会主席黎国峰希望西贡坊努力建设成为本市模范坊，打造绿色、清洁、美观、友善、文明、安全的环境，发挥引领和示范作用，带动其他地方共同进步。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9678-7876.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>西贡坊党委执委会第十二次（扩大）会议。越勇摄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9678-7876.jpeg&q=75"></div><p align="center"><em>西贡坊党委执委会第十二次（扩大）会议。越勇摄</em></p>
 
 12月25日上午，胡志明市西贡坊党委执委会召开第十二次（扩大）会议，总结2026年党建、政府建设和民运工作，并部署2027年工作方向和任务。
 
@@ -174,7 +220,7 @@
 
 会上，黎国峰主席肯定，西贡坊在落实党中央“十四大”和胡志明市党部代表大会决议的首年，为本市整体发展作出了积极贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9679-2121.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9679-2121.jpeg&q=75"></div><p align="center"><em>Ctri</em></p>
 
 党中央委员、胡志明市委副书记、市人委会主席黎国峰在会上发表指导讲话。越勇摄
 
@@ -194,7 +240,7 @@
 
 黎国峰主席建议西贡坊党委于2027年1月内主动制定科学、合理的人员安排方案，注重数字化转型和辅助工具的应用，提高干部队伍的工作效率。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9680-8420.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9680-8420.jpeg&q=75"></div>
 
 西贡坊党委书记裴春强在会上发言。越勇摄
 
@@ -210,7 +256,7 @@
 
 据越通社报道，12月28日上午，越南政府总理黎明兴率领越南高级代表团在中国广西壮族自治区桂林市出席湄公河—澜沧江合作（MLC）第五次领导人会议并发表讲话。会议由中国国务院总理李强和泰国总理阿努廷·参威拉军共同主持，柬埔寨首相洪玛奈、老挝总理沙伦塞·贡马西和缅甸总统敏昂莱出席会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 本次会议以“共启金色新十年，共绘合作新图景”为主题，是湄公河—澜沧江各国领导人共同评估过去十年合作成果、就未来十年的方向和战略愿景达成共识的重要契机。
 
@@ -224,7 +270,7 @@
 
 第一，共同打造以科学、技术和创新为基础，充满活力、联动发展且具有较强竞争力的经济发展空间，重点加强互联互通、掌握核心技术、实现生产能力现代化和提高劳动生产率，建设具有较强韧性的供应链，并打造与东盟各项互联互通计划相衔接的MLC经济发展带。黎明兴总理提出“湄澜优质农产品供应链”倡议，旨在推动从生产到加工各环节按照高标准实现联动，提高农产品附加值和人民收入。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-trung-quoc-ly-cuong-cung-thu-tuong-le-minh-hung-va-cac-truong-doan-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-chup-anh-chung-anh-ttxvn-3659.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-trung-quoc-ly-cuong-cung-thu-tuong-le-minh-hung-va-cac-truong-doan-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-chup-anh-chung-anh-ttxvn-3659.jpg&q=75"></div>
 
 越南政府总理黎明兴同与会的各国领导人合影。图自越通社
 
@@ -246,7 +292,7 @@
 
 *2026-12-28 14:15*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/1000045380-875.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议开幕式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2F1000045380-875.png&q=75"></div><p align="center"><em>越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议开幕式。图自越通社</em></p>
 
 据越通社报道，12月28日上午，湄公河—澜沧江合作领导人会议在中国广西桂林正式开幕，中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持开幕式。越南政府总理黎明兴率越南代表团出席会议。
 
@@ -254,59 +300,13 @@
 
 回顾过去十年的历程，李强总理强调，湄澜合作已将一江相连的自然纽带转化为团结协作的合力；从夯基垒台、立柱架梁到逐步走向深耕与务实，该机制推动经贸往来日益密切，切实增进民众福祉，并为区域现代化进程注入新活力。面对新形势，李强总理表示愿同各方全面梳理合作进程，谋划下一阶段重点。他提出坚持问题导向、民生为本、行动至上，同高质量共建“一带一路”相衔接，携手打造团结、绿色创新、和平与共赢的家园。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5hqixE9UMMpHw3Yk1JOFIZ5P8f9sG5ouRyWOCe65FqCWQz2LKufdhbDnKFMF6zN8ocO2JIdwFh_hUnFL1oBLzaH7CL8S9PQyIO_Bx23XIFY24prpGtJ8sbbvJRiW_zQUwBd8kx-G0-vTd58wpN-jvZrbGONpH4X7zGWFOAaE4UMCs-GZ4tFhh6HqKSH_crNdiHu5VigB_G5nuWzRBksYWbI/vnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249651-2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>各国代表合影。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5hqixE9UMMpHw3Yk1JOFIZ5P8f9sG5ouRyWOCe65FqCWQz2LKufdhbDnKFMF6zN8ocO2JIdwFh_hUnFL1oBLzaH7CL8S9PQyIO_Bx23XIFY24prpGtJ8sbbvJRiW_zQUwBd8kx-G0-vTd58wpN-jvZrbGONpH4X7zGWFOAaE4UMCs-GZ4tFhh6HqKSH_crNdiHu5VigB_G5nuWzRBksYWbI%2Fvnanet_potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-9249651-2.jpg.avif&q=75"></div><p align="center"><em>各国代表合影。图自越通社</em></p>
 
 作为会议共同主席，泰国总理阿努廷对泰国曾发起次区域可持续发展探讨、为2016年澜湄合作机制诞生奠定基础深感自豪。泰国总理阿努廷高度评价过去十年在增进互信与区域互联互通方面取得的成果，同时指出当前地缘政治、经济、环境、跨国安全及技术转让迅速等挑战，要求六国开展更紧密的合作。
 
 阿努廷呼吁“黄金新十年”应带来更强韧性、更深层次互联互通，并以民众福祉为中心。泰国致力于构建坚韧、灵活应变、重在行动且始终包容的湄澜合作愿景，愿同中国及各成员国一道重申承诺、明确优先事项，为子孙后代创造更广阔的机遇。
 
 標籤：公河—澜沧江合作第五次领导人会议、黎明兴、中国国务院总理、李强、泰国总理阿努廷·参威拉军
-
-
----
-### 胡志明市环市三路主线17公里路段正式通车
-
-*2026-12-28 11:58｜坚强、黄朝*
-
-12月28日上午，胡志明市人委会与胡志明市交通工程投建项目管委会（简称交通工程管委会）为环市三路胡志明市段项目的胡志明市环市三路主线17公里路段（从胡志明市—隆城—油曳高速公路交汇处到新万交汇处路段）举行通车仪式。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075304-5015.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
-
-出席仪式的有：党中央委员、胡志明市委副书记、胡志明市人委会主席黎国锋；党中央委员、胡志明市人民议会主席武文明；胡志明市委副书记阮生日新、邓明通；市委常委、胡志明市人委会副主席黄原营；市委常委、胡志明市委宣教处主任裴青仁，以及胡志明市和同奈市各厅、部门领导代表。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075305-799.jpg?w=1200&ssl=1&quality=75"></div>
-
-胡志明市人委会主席黎国锋与胡志明市委副书记邓明通出席通车仪式。图片：黄朝
-
-在通车仪式上，胡志明市人委会副主席黄原营表示，环市三路主线17公里路段正式通车，将有助于实现从仁泽桥至胡志明市—隆城—油曳高速公路，连接美福—新万干道的交通顺畅衔接，对胡志明市东面门户地区具有重要意义。
-
-该路段投入运营后，将有助于分担现有超负荷道路的交通流量，形成连接胡志明市与隆城国际机场及东北面工业区的快速便捷交通走廊；同时扩大城市发展空间，加强区域互联互通，为胡志明市未来几年继续保持地区生产总值（GRDP）10%以上的增长速度注入新动力。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075306-2694.jpg?w=1200&ssl=1&quality=75"></div>
-
-环市三路主线17公里路段建成通车，有助于缓解区域交通压力。图片：黄朝
-
-胡志明市环市三路项目全长约76公里，途经胡志明市、同奈市和西宁省，其中胡志明市路段长58公里。
-
-除美福—新万公路路段及仁泽桥是独立项目投资建设外，由各地方负责实施的其余76公里以上路段，总投资额近75.4万亿元。整个项目预计于2027年竣工。
-
-经过3年多施工，此次正式通车的胡志明市环市三路主线长约17公里，采用高架道路设计，设有4车道，通行时速为80公里。该路段途经隆长坊、隆福坊、隆平坊及东和坊，起点连接仁泽桥，终点连接美福—新万公路。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075307-387.jpg?w=1200&ssl=1&quality=75"></div>
-
-从高空俯瞰环市三路全线。图片：黄雄
-
-根据胡志明市建设厅批准的交通组织方案，自12月28日12时起，上述路段正式投入第一阶段运营，仅允许16座以下客车及1.5吨以下货车通行。
-
-除主线道路外，隆长交汇处还设有6条匝道，连接环市三高架公路与胡志明市—隆城—油曳高速公路及仁泽桥引道。目前，该工程已投入使用。
-
-交汇处全面建成后，车辆可从环市三路经仁泽桥，再沿25B号、25C号省道前往同奈隆城机场。车辆也可转入胡志明市—隆城—油曳高速公路，前往市中心或同奈市，并连接51号国道及边和—头顿高速公路。
-
-在另一端，新万交汇处也正在加快施工进度，以便与高架道路路段同步建成。
-
-在第一阶段，环市三路主线将从现有位于1号国道的新万立交桥上方通过，形成三层立体交汇枢纽。部分匝道桥也将陆续兴建，以连接下方道路系统，方便车辆转换行驶方向。
-
-標籤：仁泽桥、胡志明市东部门户地区、胡志明市人委会主席黎国锋、胡志明市委副书记阮生日新、胡志明市人民议会主席武文明、城市发展、隆城国际机场、环市三路、环市三路主线17公里路段、胡志明市—隆城—油曳高速公路
 
 
 ---
@@ -318,15 +318,15 @@
 
 会议通过播放总结影片，回顾2026年堤岸坊越南祖国阵线的工作成果。同时，堤岸坊越南祖国阵线委员会主席武明哲汇报2026年工作成果，并部署2027年工作方向。同时，感谢各单位过去一年来积极响应坊人委会发起的各项社会公益与民生关怀活动，及时向当地贫困户伸出援手。其中，各华人会馆给予大力支持，积极参与社区公益事业，为关怀弱势群体贡献力量。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075308-205.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>各家华人会馆及各单位获得表彰。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075308-205.jpg&q=75"></div><p align="center"><em>各家华人会馆及各单位获得表彰。图：心雨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075309-2924.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075309-2924.jpg&q=75"></div>
 
 堤岸坊越南祖国阵线委员会主席武明哲报告2026年工作成果，并部署2027年工作方向。图：心雨
 
 值得一提的是，该坊在各华人会馆推动地方文化传承与旅游发展方面也作出积极贡献。其中，坊越南祖国阵线委员会在穗城会馆设立胡志明文化空间，并推出以VR360虚拟现实技术为基础的会馆介绍及宣传产品，提供越文、中文和英文版本，让国内外民众及游客通过数字平台参观，深入了解会馆独特的文化价值与建筑艺术特色，进一步吸引游客前来实地参观，助力地方旅游发展。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075311-2056.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075311-2056.jpg&q=75"></div>
 
 堤岸坊妇女会表扬典范妇女，其中有华人温陵会馆常值副理事长吳丽株获表扬。图：心雨
 
@@ -336,13 +336,99 @@
 
 
 ---
+### 政府常务副总理范家足：坚决打击数字平台上的走私和假冒伪劣行为
+
+*2026-12-28 18:19*
+
+据越通社报道，各职能部门必须持续开展打击走私、商业欺诈、制售假冒伪劣商品及侵犯知识产权行为的专项行动，做到不留禁区、不搞例外。政府常务副总理范家足于12月28日在国家打击走私、商业欺诈和假冒伪劣商品指委会2026年工作总结暨2027年任务部署全国视频会议上提出上述要求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-hoi-nghi-truc-tuyen-toan-quoc-tong-ket-cong-tac-phong-chong-buon-lau-gian-lan-thuong-mai-va-hang-gia-9250057-1-1884.jpg&q=75"></div><p align="center"><em>政府常务副总理范家足在会上发表讲话。图自越通社</em></p>
+
+据指委会统计，2026年，各职能部门共查处走私、商业欺诈和假冒伪劣商品问题15万2019起，同比增长23.08%；上缴国库金额超过24.87万亿元，同比增长61.60%；立案调查2631起，涉案人员4603名。
+
+政府常务副总理范家足在肯定各部委、地方及有关执法力量所作努力的同时指出，2026年取得的成效尚不稳固，违法行为形势依然复杂。假冒伪劣产品涉及药品、保健食品、化妆品等多个直接关系民众健康的领域。电子商务平台和社交媒体上的违法活动手段日趋隐蔽、复杂，给查明卖家身份、货源、仓库位置及资金流向带来重重困难。
+
+政府常务副总理范家足强调，必须将保护民众健康及合法权益置于首位，要求各部委、各行业主管部门和地方政府主要负责人对任务落实情况负直接责任，严禁推诿扯皮。各执法力量需严格管控边境、口岸、海港、航空港以及集结中转地；坚决捣毁违法犯罪团伙、窝点和据点，严厉惩处幕后策划者、组织者、领导者以及提供协助、包庇纵容违法行为的人员。在电子商务和数字平台领域，必须明确卖家、电商平台运营方、支付中介、物流运输企业及仓储单位的责任，迅速查明经营主体，追溯货源和资金流向，防止不法分子利用非本人实名账户和匿名交易逃避责任。
+
+越南边防部队副司令阮文善少将表示，2026年边境及海域走私、运输违禁品形势依然复杂，突出涉及毒品、烟花爆竹、香烟、一氧化二氮（笑气）、黄金、外币及来源不明商品。
+
+越南海警力量配合公安部毒品犯罪调查警察局（C04）及边防部队，在毗邻印度尼西亚和越南的国际海域成功侦破一起跨国可卡因运输团伙，在涉案船只上缴获毒品1145公斤。
+
+公安部代表、经济、贪腐及走私犯罪调查局（C03）副局长陶鸿山少将通报，2026年，公安机关共立案起诉制售假冒伪劣商品、侵犯知识产权案件1538起，涉及被告人2352名；立案起诉走私及非法跨境运输货物、货币案件175起，涉及被告人467名。 据公安部门分析，当前犯罪活动日益形成相互交织的犯罪链条，涉及走私、商业欺诈、逃税、利用政策谋取不当利益以及洗钱等行为。
+
+河内市人委会副主席阮春留表示，该市有关部门共开展检查2.6万次，刑事立案221起，涉及被告人4466名，上缴国库6万1260亿元。然而，网络违法查处仍面临较大困难，主要原因在于不法分子频繁更换账号、链接并删除广告，且相关服务器、支付机构或合作伙伴多设在境外。
+
+河内市代表建议加大对制售假冒伪劣商品行为的处罚力度，特别是对威胁民众健康安全的违法行为从严惩处；同时建立发票、海关、营业执照及各类许可证等电子数据共享机制，以便及时识别并遏制违法违规行为。
+
+標籤：越南、政府常务副总理、范家足、犯罪团伙、越南边防部队、越南海警力量、公安部、毒品犯罪调查警察局（C04）、经济、贪腐及走私犯罪调查局（C03）
+
+
+---
+### HNX转板至HOSE交易首日 VN-Index大幅下跌
+
+*2026-12-28 18:08｜绒阮*
+
+大多数从河内证券交易所（HNX）转至胡志明市证券交易所（HOSE）上市交易的股票同步下跌，其中多只股票跌停。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fco-phieu-7046.jpg&q=75"></div><p align="center"><em>多个行业大批股票跌停。</em></p>
+
+12月28日，越南股市交易日遭遇大范围抛售压力。尽管部分大型市值股票上涨，但支撑力度不足以帮助VN-Index避免大幅下跌。多个行业的大批股票跌停。
+
+值得注意的是，多只刚从HNX转至HOSE交易的股票，在首个交易日便大幅下跌。MSB、BAB、CEO、SHS、NVB等股票跌停。
+
+大多数行业板块均呈下跌走势。其中，房地产板块跌幅最大，DIG、DXG、NVL、CEO、NLG、HDC等多只股票跌停或接近跌停；TAL下跌5.82%，TCH下跌6.1%……
+
+其他多个行业也出现跌停股票。金融板块中，SHS、MBS、NVB跌停；工业板块中，VCG、HVN跌停；原材料板块中，CSV跌停；消费板块中，PNJ、HNG跌停……
+
+另一方面，Vingroup旗下两只权重股（VIC上涨3%，VPL上涨2.1%）为VN-Index贡献近1点。此外，部分其他大市值股票仍然上涨，在一定程度上限制了VN-Index的跌势，包括HCM上涨4.84%、VIB上涨1.93%、VJC上涨1.72%、PET上涨1.13%、KLB上涨2.6%……值得注意的是，KLB股价连续上涨的纪录延续至24个交易日，股价升至每股2万7450元。
+
+在当天交易中，外资在HOSE市场的净买入金额接近485亿元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_28%2Fco-phieu-1-6816.jpg&q=75"></div>
+
+股市大幅下跌当日外资在HOSE市场净买入额排名。
+
+交易结束时，VN-Index下跌16.2点，跌幅为1.03%，收于1556.94点。HOSE市场共有108只股票上涨、398只下跌、57只持平。总成交额超过13.8万亿元，较前一交易日增加约1.3万亿元。
+
+標籤：越南股市大幅下跌、VN-Index下跌1.03%、HNX转板至HOSE、转板股票跌停、MSB与BAB跌停、CEO与SHS跌停、房地产板块领跌、金融板块普遍下跌、工业板块股票跌停、原材料与消费板块下跌
+
+
+---
+### 携手共建和平、共同发展的越中边境
+
+*2026-12-28 17:55*
+
+据越通社报道，越南奠边省边防部队阿巴寨（A Pa Chải）边防哨所、莲尚（Sen Thượng）边防哨所与中国江城边境管理大队、龙富分站结对共建仪式暨2026年下半年实地会谈12月28日在越中边界线上3号界碑地区举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-2-2027.jpg&q=75"></div><p align="center"><em>越中边防力量加强协调与合作。图自越通社</em></p>
+
+这是落实《越南国防部与中国公安部关于建立口岸地区边防和陆地边境管理三级执法协调机制的合作协议》的举动；同时落实越南奠边、莱州、老街、宣光四省边防部队与中国云南省出入境边防检查总站第二十次会谈纪要的各项内容。
+
+在达成建设和平、稳定与发展边境线共同目标的基础上，双方确立了常态化协作机制，每年轮流举行两次定期业务会谈；按季度开展双边联合巡逻及法律宣传普及活动；通过热线电话保持常态化联系，并在发生紧急事件时互派联络员。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fpotal-tang-cuong-hop-tac-xay-dung-bien-gioi-viet-nam-trung-quoc-hoa-binh-cung-phat-trien-1-7807.jpg&q=75"></div>
+
+会谈现场。图自越通社
+
+双方一致同意加强信息交流，配合打击各类跨境违法犯罪行为，特别是毒品犯罪、人口贩运、走私、非法出入境及恐怖主义犯罪；相互支持应对疫情、自然灾害及突发灾难；大力推动科技进步在边境及口岸管理中的应用；在重大节庆期间加强文体交流活动，培育两国边境管理与防卫力量的团结与友谊。
+
+在2026年下半年实地会谈框架内，双方一致同意下一阶段就围绕阿巴寨—龙富双边口岸建设与升级改造交换信息，共同监督边境地区各项工程施工，及时破解困难与堵点，确保工程按期推进。
+
+各单位将继续有效实施10项越中边境管理措施；提高信息交流质量；配合做好涉及走私、非法出入境、非法居留及非法务工人员的遣返与移交工作。此外，双方将维持以双语开展法律宣传普及的机制，并主动及时高效配合处置边境地区发生的各类突发情况。
+
+结对共建和实地会谈机制为双方提升边境管理与防卫协作效能、巩固团结友谊与互信奠定了坚实基础，同时也为促进边境贸易往来及社经发展营造了有利环境，助力建设和平、稳定、友好、合作、共同发展的越中边界线。
+
+標籤：越南、阿巴寨—龙富双边口岸、越中边境、奠边省边防部队、奠边省、中国、江城边境管理大队、阿巴寨（A Pa Chải）边防哨所、莲尚（Sen Thượng）边防哨所、公安部
+
+
+---
 ### 越南巴刹—中国坝洒红河界河公路大桥合龙
 
 *2026-12-28 17:04*
 
 据越通社报导，12月28日，越南巴刹—中国坝洒红河界河公路大桥合龙仪式在越南老街省巴刹乡隆重举行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_28/potal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246-2425.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南巴刹—中国坝洒红河界河公路大桥合龙仪式。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_28%2Fpotal-lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-9250246-2425.png&q=75"></div><p align="center"><em>越南巴刹—中国坝洒红河界河公路大桥合龙仪式。图自越通社</em></p>
 
 该大桥项目由越南和中国政府于2023年12月12日签署相关协定和议定书，上述协定和议定书自2024年4月29日起生效。两国于2025年3月31日正式启动该工程建设。
 
@@ -364,7 +450,7 @@
 
 12月28日，共青年胡志明市市委公布了2026年22名“胡志明市模范年轻公民”名单。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/lanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Flanh-dao-tphcm-chup-hinh-cung-cac-cong-dan-tre-tieu-bieu-tphcm-nam-2025-chuong-trinh-vinh-danh-cong-dan-tre-tieu-bieu-tphcm-duoc-to-chuc-vao-ngay-1-1-hang-nam-8020.jpg&q=75"></div><p align="center"><em>胡志明市领导与2025年“胡志明市模范年轻公民”合影留念。“胡志明市模范年轻公民”表彰活动于每年1月1日举行。示意图：越勇</em></p>
 
 根据公布的名单，获表彰的22名模范年轻公民涵盖科学研究、创新、学习、国防安全、文化、体育及医疗卫生等多个领域。表彰大会预计将于2027年1月1日举行。上述杰出代表是由评委会从全市78个单位推荐的167份正式申报材料中层层遴选、严格评议产生。
 
@@ -382,13 +468,13 @@
 
 12月28日下午，林同省职能力量正在加紧调查发生在该省绥德乡的爆炸事故原因。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/anh-hien-truong-xay-ra-vu-viec-2613.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>事发现场画面。图：通讯员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fanh-hien-truong-xay-ra-vu-viec-2613.jpg&q=75"></div><p align="center"><em>事发现场画面。图：通讯员</em></p>
 
 据初步消息，同日上午9时左右，绥德乡布姆布兰-亚卢村一间民宅突发剧烈爆炸，导致从事挖掘机驾驶员的33岁男子H.V.Đ.（籍贯北宁市，暂住林同省广新乡1村）当场死亡。
 
 斯次爆炸还导致42岁房主Y.L以及43岁男子T.Đ.T.（寓居广新乡1村）受伤。目前，两名伤者已被紧急送往医院救治。
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/1-no-lam-dong-7996-9453.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2F1-no-lam-dong-7996-9453.jpg&q=75"></div>
 
 ﻿职能机关封锁爆炸事故现场。图：通讯员
 
@@ -408,7 +494,7 @@
 
 自2027年1月1日起，守德区域全科医院将在接收濠庄区域医疗中心全部资源的基础上，正式按照“一机构、两院区”模式运营。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/trung-tam-y-te-khu-vuc-ho-tram-1299.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Ftrung-tam-y-te-khu-vuc-ho-tram-1299.jpg&q=75"></div><p align="center"><em>濠庄区域医疗中心。</em></p>
 
 胡志明市人委会近日颁布《决定》，将濠庄区域医疗中心并入隶属于胡志明市卫生厅的守德区域全科医院。
 
@@ -430,7 +516,7 @@
 
 12月28日上午，胡志明市证券交易所（HOSE）举行了从河内证券交易所（HNX）接收挂牌上市股票的仪式。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_28/cac-dai-bieu-thuc-hien-nghi-thuc-chuyen-giao-299-co-phieu-niem-yet-tu-hnx-sang-hose-1091.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位代表共同举行仪式，见证299只上市股票从HNX正式转板至HOSE。图：绒阮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fcac-dai-bieu-thuc-hien-nghi-thuc-chuyen-giao-299-co-phieu-niem-yet-tu-hnx-sang-hose-1091.jpg&q=75"></div><p align="center"><em>各位代表共同举行仪式，见证299只上市股票从HNX正式转板至HOSE。图：绒阮</em></p>
 
 随着成功接收来自HNX的299只股票，在HOSE挂牌交易的股票总数增至711只，标志着越南上市股票交易市场重组规划路线图圆满收官。
 
@@ -443,6 +529,186 @@
 HOSE代理董事长郑山鸿表示:“在下一阶段，HOSE将继续把保障市场安全、稳定、顺畅运行确立为贯穿始终的核心任务；在持续提升信息技术系统承载能力、市场管理与监管效能以及上市证券品种质量的同时，HOSE还将进一步加强与行业内各相关单位、企业界及市场成员的协同联动，致力于构建一个日益现代化、公开透明、高效运行且具备深度融入国际金融市场能力的越南证券市场。”。
 
 標籤：越南证券交易所（VNX）、胡志明市证券交易所（HOSE）、河内证券交易所（HNX）、股票、财政部2025年12月30日的第139号《通知》、未上市公众公司股票交易市场（UPCoM）
+
+
+---
+### 西贡河沿岸多条道路因潮汛积水
+
+*2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
+
+2026年底，西贡河出现高潮水位，超过三级警戒线，导致沿河及河涌旁多条道路持续受到淹水影响。
+
+12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075314-1341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
+
+据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075315-8528.jpg&q=75"></div>
+
+据土龙木市场商贩表示，这是今年以来淹水情况最严重的一次。图：维陈
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075316-5750.jpg?w=1200&ssl=1&quality=75"></div>
+
+土龙木坊吴权街积水20至30厘米。图：维陈
+
+在土龙木坊沿涌的道路区域，潮水从排水口倒灌，导致阮泰学街、八月革命街、李常杰街、陈子平街、吴权街等多条道路部分路段积水20至40厘米。一些地势低洼的道路积水深度甚至达到50厘米，严重影响沿涌居民的出行及日常生活。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075317-3252.jpg?w=1200&ssl=1&quality=75"></div>
+
+高潮水位导致沿河及河涌旁多个低洼地区发生淹水。图：
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075318-250.jpg?w=1200&ssl=1&quality=75"></div>
+
+高潮水位导致土龙木坊八月革命街淹水。图：维陈
+
+据土龙木市场的商贩表示，自12月26日以来，2026年底这一轮高潮水位持续上涨，造成的淹水情况比此前几轮更加严重。
+
+標籤：西贡河、高潮水位、三级警戒线、道路淹水、居民出行、年终潮汐、八月革命街、年终水患、防洪排水、南部地区
+
+
+---
+### 年底促销商品吸引顾客“抢购”
+
+*2026-12-28 10:01｜更新：2026-12-28 14:53｜诗红*
+
+2026年岁末，胡志明市购物气氛日益热闹。消费者抓紧选购促销商品；许多零售企业增加备货量，加大降价促销力度，为满足2027年元旦及丁未年春节期间的消费需求做好准备。
+
+据实地了解，周末期间，在翁领桥坊贡琼Co.opmart超市，安富、平富、协富等MM Mega Market 超市和购物中心，服装、美妆、日用消费品及食品等商品凭借促销活动吸引了不少顾客。
+
+今年，融入浓浓地方特色产品的春节礼篮纷纷亮相。在Co.opmart、MM Mega Market、GO!等超市的货架上，地方农产品、各地特产，以及符合VietGAP、GlobalGAP标准并带有二维码溯源标识的OCOP产品，被优先摆放在醒目位置。
+
+与以往偏爱进口洋酒或盒装蜜饯不同，如今许多家庭和企业转而选择进口水果搭配地方特产的礼篮，例如炼炉(Lò Rèn)莲雾、绿皮柚、和禄沙芒果等。目前，部分大型零售系统（MM Mega Market、AEON、Saigon Co.op等）的越南商品占比保持在90%以上。
+
+据胡志明市工商厅数据，2026年前11个月，商品零售总额和消费服务收入预计超过1870万亿元，同比增长15.5%；其中，商品零售额达866万7400亿元，增长18.2%。预计春节前两个月（2027年1月7日至3月8日）的消费旺季，消费需求将比平常月份增长15%至20%，其中消费高峰集中在除夕前10至15天。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_28%2Fsanhanggiamgia-2898jpg-255.jpg&q=75"></div><p align="center"><em>顾客在GO!超市挑选2027年春节礼篮。图：新青</em></p>
+
+积极投入春节备货和促销活动的，当属各大零售巨头。其中，Saigon Co.op为2027年春节销售季投入约10万亿元，将平抑市场价格商品的储备量提高至1万2000多吨（比平时增加30%），重点保障生活必需品。该零售系统还将对3500种商品降价，并计划为工人组织300场流动销售活动。
+
+与此同时，SATRA市场研究与零售系统管理经理武阳军表示，该单位已储备价值约4000亿元的商品，推出6轮促销活动，最高降价49%，并在出口加工区和工业区组织30场流动销售活动。
+
+对于外资零售系统，越南AEON也增加了商品供应，以服务2027年元旦消费需求，并提前为春节做好准备。
+
+部分商品大幅降价50%至70%；食品则推出买二付一等促销活动等。同样，越南MM Mega Market也已提前完成与合作伙伴的签约，预计将增加约30%的商品供应量，并设定15%的增长目标。
+
+標籤：打折商品、胡志明市、2027年元旦、丁未年春节、春节礼篮、Co.opmart、MM Mega Market、GO!、AEON、Saigon Co.op
+
+
+---
+### 胡志明市清晨气温降至摄氏22度
+
+*2026-12-28 08:35｜更新：2026-12-28 13:58*
+
+28日上午，受加强冷空气影响，胡志明市气温降至摄氏22度，天气微凉。白天，市区天气晴朗，预计气温将升至摄氏33度左右。
+
+根据记录，28日清晨，胡志明市气温为摄氏22度，天气略显清凉。
+
+南部气象水文台表示，加强冷空气向南扩散，导致南部地区气温下降，南部东区夜间及清晨天气较为凉爽。此前，12月27日，南部大部分地区气温下降1至2摄氏度。同奈省斜莉气象站录得最低气温为摄氏19.8度。胡志明市的土龙木和芽皮站气温分别为22.5及23.5摄氏度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1798420656197-618762590631194436-618762590631194436-640be69ca05dc1d65b72a39c268ca838-2051.jpg&q=75"></div><p align="center"><em>胡志明市民众清晨穿上保暖外套。图：黄朝</em></p>
+
+南部气象水文台预测，12月28日，南部地区大范围天气晴朗，最高气温普遍介于31至34摄氏度。胡志明市白天气温约33摄氏度，夜间则降至22摄氏度左右。
+
+南部气象水文台预测，南部地区傍晚及夜间部分地方出现阵雨和雷阵雨，东北风风力2至3级。从12月29日起，冷空气将逐渐减弱，地区气温预计回升。
+
+標籤：胡志明市、天气转凉、清晨气温、摄氏22度、气温下降、冷空气、南部气候、东北季风、雷阵雨、水位上升
+
+
+---
+### 市级中文演讲比赛吸引逾50所学校参与
+
+*2026-12-27 20:54｜更新：2026-12-28 08:46｜心雨*
+
+为提高学生学习中文的兴趣，增强中文表达及演讲能力，市教育培训厅发动市级中文演讲比赛，鼓励各校学生积极参与，营造良好的中文学习氛围。
+
+比赛先由各所学校自行举行初赛，并从中选出各名表现优秀的学生组成代表队，参加市级决赛。12月26日，市教育培训厅举行市级比赛轮，共有62支队伍报名参赛，其中小学组12队、初中组27队、高中组24队，每队由3名学生组成，参赛学校逾50所。一般情况下，每所学校派出一支队伍，若学校设有多个教育阶段，则可按不同学段派队参赛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075285-6369.jpg&q=75"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075281-8898.jpg&q=75"></div>
+
+鸣凤学校（旧范文二学校）学生参加比赛。图：心雨
+
+此次比赛吸引麦剑雄、鸣凤（旧范文二）、陈佩姬及阮曰春、明德学校等多所设有华文增强班学校踊跃参加，充分展现各校对华文教育及学生语言能力培养的重视。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075283-5475.jpg&q=75"></div>
+
+明德学校的学生参加市级中文演讲比赛中。图：心雨
+
+市教育培训厅专员王桂秋老师表示，斯次是市级首次举行中文演讲比赛，目前正积极整理及评审比赛成绩，争取于2027年1月公布比赛结果。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_27%2F1000075288-9439.jpg&q=75"></div>
+
+麦剑雄学校学生参加中文演讲比赛。图心雨
+
+標籤：市教育培训厅、华文学习、华文教育、学习兴趣、演讲能力、麦剑雄学校、华文人才培养、鸣凤学校、阮曰春、陈佩姬学校
+
+
+---
+### 咖啡价格连续第二周大幅上涨
+
+*2026-12-27 18:45｜碧红—庆莉／越通社*
+
+过去一周，越南国内咖啡价格继续上涨，每公斤较前一周上涨2500至2800元，收购价升至每公斤7.46万至7.5万元。这也是国内咖啡市场在经历一段时间大幅下跌后，连续第二周上涨。
+
+具体是，嘉莱省咖啡价格每公斤上涨2500元，售价为每公斤7.48万元；得乐省咖啡价格每公斤上涨2700元，每公斤售价7.5万元。林同省收购价每公斤上涨2500至2800元，介于每公斤7.46万至7.5万元之间。
+
+随着咖啡采收季逐渐接近尾声，农民尚未急于出售咖啡，期待价格继续上涨，推动咖啡价格延续回升势头。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fthu-hoach-ca-phe-2730.jpg&q=75"></div><p align="center"><em>嘉莱省咖啡采收作业。资料图：武生／越通社</em></p>
+
+越南咖啡—可可协会（VICOFA）预测，越南咖啡采收季将于2027年1月中旬（农历春节前）结束。由于天气晴朗干燥，农民主要采用日晒方式干燥咖啡豆，无须频繁烘干，有助于确保咖啡品质。
+
+据地方和企业汇总反映，在已完成采收的咖啡种植面积中，实际产量较本季初的预测低约5%至7%，但仍比上一季增加5%。如果厄尔尼诺现象如预测般持续，将对2027—2028产季咖啡树开花、结果及产量造成重大影响。
+
+在国际咖啡市场，纽约交易所的阿拉比卡咖啡与伦敦交易所的罗布斯塔咖啡价格，在最近一个交易日（12月24日）走势相反。
+
+当天收盘时，阿拉比卡咖啡价格下跌2.3美分，跌幅为0.8%，降至每磅2.9315美元。此前，该价格一度触及每磅2.9750美元，创八周以来新高（1磅=0.4535公斤）。交易商表示，巴西天气已转为干燥温暖，可能对阿拉比卡咖啡树的生长造成不利影响。
+
+与此同时，罗布斯塔咖啡价格收盘上涨1.1%，达到每吨2889美元。越南作为全球主要罗布斯塔咖啡生产国，当地农民放缓销售步伐，为市场提供支撑。一名在越南咖啡种植区经营的商人表示，当地农民仍犹豫是否出售咖啡，继续等待价格上涨。各交易市场于12月25日因节日休市。
+
+標籤：越南咖啡、咖啡价格上涨、咖啡收购价、嘉莱省、得乐省、林同省、咖啡采收季、越南咖啡—可可协会、厄尔尼诺现象、阿拉比卡咖啡
+
+
+---
+### 胡志明市文学艺术界祝贺统一粤潮剧团成立50周年
+
+*2026-12-27 16:13｜更新：2026-12-27 17:25｜仁建*
+
+值胡志明市统一粤潮剧团成立50周年之际，胡志明市各少数民族文学艺术协会于12月27日举行专题联欢活动，向剧团致以祝贺。市各少数民族文学艺术协会原主席刘金华、主席张四妹，以及该协会旗下各分会正、副会长代表和两个剧团全体成员出席。
+
+活动当天，各分会代表先后向两个剧团送上诚挚祝福，部分分会还赠送礼物，以表达祝贺之意，并勉励剧团继续发扬优良传统，积极开展演出活动，为群众带来更多精彩节目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6613-7187.jpeg&q=75"></div><p align="center"><em>市各少数民族文学艺术协会领导、代表和统一粤潮剧团负责人一起切生日蛋糕。曾原健/摄</em></p>
+
+会上，市各少数民族文学艺术协会主席张四妹表示，统一粤潮剧团走过50年历程，经历了不少起伏与挑战，至今仍坚持传承和推广传统戏曲艺术，精神值得肯定。随着科技发展和网络娱乐日益普及，传统戏曲面对观众逐渐减少、年轻一代兴趣不足等问题，如何吸引观众、提升演出质量，已成为两个剧团共同面对的问题。
+
+她指出，值得欣慰的是，两个剧团的负责人和全体艺人、团员始终团结一心，坚守岗位，认真对待每一场演出，积极为群众服务，其敬业精神令人敬佩，也获得市级多个单位的表扬与肯定。她希望两个剧团在继续做好演出的同时，更加重视年轻人才的培养，积极发掘和栽培新秀，为传统民族艺术注入新活力，确保优秀文化得以薪火相传。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6616-8408.jpeg&q=75"></div>
+
+张四妹主席向统一粤剧团全体成员赠送红包祝贺。曾原健/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6617-2704.jpeg&q=75"></div><p align="center"><em>IMG_6617.jpeg-người-hoa</em></p>
+
+张四妹主席向统一潮剧团赠送红包祝贺。曾原健/摄
+
+张四妹还表示，两个剧团多年来一直获得穗城会馆、义安会馆等单位的热心赞助与支持。为此，两个剧团分别于12月15日和16日晚举行聚会庆祝成立周年，并借此机会向长期以来给予支持的各会馆、社团、顾问及热心人士、观众表达谢意。
+
+统一粤潮剧团联团长陈映诗致辞时，衷心感谢市各级领导，尤其是市各少数民族文学艺术协会长期以来的关怀、指导与支持，使剧团各项工作及演出得以顺利开展。她表示，剧团将继续团结全体团员，秉持传承传统艺术的初心，不断提升演出水平，以更认真、更出色的表现回馈社会各界的关爱，继续为群众带来精彩的文艺节目。
+
+活动期间，张四妹还以个人名义向两个剧团全体团员赠送红包，表达祝贺与鼓励。现场并安排抽奖活动，多位与会者也登台献唱，欢声笑语不断，洋溢着热烈欢快的气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6614-5631.jpeg&q=75"></div>
+
+统一粤剧团与各位领导、各分会正副会长合照留念。曾原健/摄
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzdjwptrnw%2F2026_12_27%2Fimg-6615-5339.jpeg&q=75"></div><p align="center"><em>IMG_6615.jpeg-quang-kien</em></p>
+
+统一潮剧团与各位领导、各分会正副会长合照留念。曾原健/摄
+
+標籤：市各少数民族文学艺术协会、张四妹、统一粤潮剧团、统一粤剧团、统一潮剧团、穗城会馆、义安会馆、仁建、成立50周年、培养新秀
 
 
 ---
@@ -514,186 +780,6 @@ HOSE代理董事长郑山鸿表示:“在下一阶段，HOSE将继续把保障�
 
 
 ---
-### 西贡河沿岸多条道路因潮汛积水
-
-*2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
-
-2026年底，西贡河出现高潮水位，超过三级警戒线，导致沿河及河涌旁多条道路持续受到淹水影响。
-
-12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075314-1341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
-
-据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075315-8528.jpg?w=1200&ssl=1&quality=75"></div>
-
-据土龙木市场商贩表示，这是今年以来淹水情况最严重的一次。图：维陈
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075316-5750.jpg?w=1200&ssl=1&quality=75"></div>
-
-土龙木坊吴权街积水20至30厘米。图：维陈
-
-在土龙木坊沿涌的道路区域，潮水从排水口倒灌，导致阮泰学街、八月革命街、李常杰街、陈子平街、吴权街等多条道路部分路段积水20至40厘米。一些地势低洼的道路积水深度甚至达到50厘米，严重影响沿涌居民的出行及日常生活。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075317-3252.jpg?w=1200&ssl=1&quality=75"></div>
-
-高潮水位导致沿河及河涌旁多个低洼地区发生淹水。图：
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075318-250.jpg?w=1200&ssl=1&quality=75"></div>
-
-高潮水位导致土龙木坊八月革命街淹水。图：维陈
-
-据土龙木市场的商贩表示，自12月26日以来，2026年底这一轮高潮水位持续上涨，造成的淹水情况比此前几轮更加严重。
-
-標籤：西贡河、高潮水位、三级警戒线、道路淹水、居民出行、年终潮汐、八月革命街、年终水患、防洪排水、南部地区
-
-
----
-### 年底促销商品吸引顾客“抢购”
-
-*2026-12-28 10:01｜更新：2026-12-28 14:53｜诗红*
-
-2026年岁末，胡志明市购物气氛日益热闹。消费者抓紧选购促销商品；许多零售企业增加备货量，加大降价促销力度，为满足2027年元旦及丁未年春节期间的消费需求做好准备。
-
-据实地了解，周末期间，在翁领桥坊贡琼Co.opmart超市，安富、平富、协富等MM Mega Market 超市和购物中心，服装、美妆、日用消费品及食品等商品凭借促销活动吸引了不少顾客。
-
-今年，融入浓浓地方特色产品的春节礼篮纷纷亮相。在Co.opmart、MM Mega Market、GO!等超市的货架上，地方农产品、各地特产，以及符合VietGAP、GlobalGAP标准并带有二维码溯源标识的OCOP产品，被优先摆放在醒目位置。
-
-与以往偏爱进口洋酒或盒装蜜饯不同，如今许多家庭和企业转而选择进口水果搭配地方特产的礼篮，例如炼炉(Lò Rèn)莲雾、绿皮柚、和禄沙芒果等。目前，部分大型零售系统（MM Mega Market、AEON、Saigon Co.op等）的越南商品占比保持在90%以上。
-
-据胡志明市工商厅数据，2026年前11个月，商品零售总额和消费服务收入预计超过1870万亿元，同比增长15.5%；其中，商品零售额达866万7400亿元，增长18.2%。预计春节前两个月（2027年1月7日至3月8日）的消费旺季，消费需求将比平常月份增长15%至20%，其中消费高峰集中在除夕前10至15天。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/sanhanggiamgia-2898jpg-255.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>顾客在GO!超市挑选2027年春节礼篮。图：新青</em></p>
-
-积极投入春节备货和促销活动的，当属各大零售巨头。其中，Saigon Co.op为2027年春节销售季投入约10万亿元，将平抑市场价格商品的储备量提高至1万2000多吨（比平时增加30%），重点保障生活必需品。该零售系统还将对3500种商品降价，并计划为工人组织300场流动销售活动。
-
-与此同时，SATRA市场研究与零售系统管理经理武阳军表示，该单位已储备价值约4000亿元的商品，推出6轮促销活动，最高降价49%，并在出口加工区和工业区组织30场流动销售活动。
-
-对于外资零售系统，越南AEON也增加了商品供应，以服务2027年元旦消费需求，并提前为春节做好准备。
-
-部分商品大幅降价50%至70%；食品则推出买二付一等促销活动等。同样，越南MM Mega Market也已提前完成与合作伙伴的签约，预计将增加约30%的商品供应量，并设定15%的增长目标。
-
-標籤：打折商品、胡志明市、2027年元旦、丁未年春节、春节礼篮、Co.opmart、MM Mega Market、GO!、AEON、Saigon Co.op
-
-
----
-### 胡志明市清晨气温降至摄氏22度
-
-*2026-12-28 08:35｜更新：2026-12-28 13:58*
-
-28日上午，受加强冷空气影响，胡志明市气温降至摄氏22度，天气微凉。白天，市区天气晴朗，预计气温将升至摄氏33度左右。
-
-根据记录，28日清晨，胡志明市气温为摄氏22度，天气略显清凉。
-
-南部气象水文台表示，加强冷空气向南扩散，导致南部地区气温下降，南部东区夜间及清晨天气较为凉爽。此前，12月27日，南部大部分地区气温下降1至2摄氏度。同奈省斜莉气象站录得最低气温为摄氏19.8度。胡志明市的土龙木和芽皮站气温分别为22.5及23.5摄氏度。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1798420656197-618762590631194436-618762590631194436-640be69ca05dc1d65b72a39c268ca838-2051.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市民众清晨穿上保暖外套。图：黄朝</em></p>
-
-南部气象水文台预测，12月28日，南部地区大范围天气晴朗，最高气温普遍介于31至34摄氏度。胡志明市白天气温约33摄氏度，夜间则降至22摄氏度左右。
-
-南部气象水文台预测，南部地区傍晚及夜间部分地方出现阵雨和雷阵雨，东北风风力2至3级。从12月29日起，冷空气将逐渐减弱，地区气温预计回升。
-
-標籤：胡志明市、天气转凉、清晨气温、摄氏22度、气温下降、冷空气、南部气候、东北季风、雷阵雨、水位上升
-
-
----
-### 市级中文演讲比赛吸引逾50所学校参与
-
-*2026-12-27 20:54｜更新：2026-12-28 08:46｜心雨*
-
-为提高学生学习中文的兴趣，增强中文表达及演讲能力，市教育培训厅发动市级中文演讲比赛，鼓励各校学生积极参与，营造良好的中文学习氛围。
-
-比赛先由各所学校自行举行初赛，并从中选出各名表现优秀的学生组成代表队，参加市级决赛。12月26日，市教育培训厅举行市级比赛轮，共有62支队伍报名参赛，其中小学组12队、初中组27队、高中组24队，每队由3名学生组成，参赛学校逾50所。一般情况下，每所学校派出一支队伍，若学校设有多个教育阶段，则可按不同学段派队参赛。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075285-6369.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>市教育培训厅颁发奖状给参加市级中文演讲比赛的学生。图：心雨</em></p>
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075281-8898.jpg?w=1200&ssl=1&quality=75"></div>
-
-鸣凤学校（旧范文二学校）学生参加比赛。图：心雨
-
-此次比赛吸引麦剑雄、鸣凤（旧范文二）、陈佩姬及阮曰春、明德学校等多所设有华文增强班学校踊跃参加，充分展现各校对华文教育及学生语言能力培养的重视。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075283-5475.jpg?w=1200&ssl=1&quality=75"></div>
-
-明德学校的学生参加市级中文演讲比赛中。图：心雨
-
-市教育培训厅专员王桂秋老师表示，斯次是市级首次举行中文演讲比赛，目前正积极整理及评审比赛成绩，争取于2027年1月公布比赛结果。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_27/1000075288-9439.jpg?w=1200&ssl=1&quality=75"></div>
-
-麦剑雄学校学生参加中文演讲比赛。图心雨
-
-標籤：市教育培训厅、华文学习、华文教育、学习兴趣、演讲能力、麦剑雄学校、华文人才培养、鸣凤学校、阮曰春、陈佩姬学校
-
-
----
-### 咖啡价格连续第二周大幅上涨
-
-*2026-12-27 18:45｜碧红—庆莉／越通社*
-
-过去一周，越南国内咖啡价格继续上涨，每公斤较前一周上涨2500至2800元，收购价升至每公斤7.46万至7.5万元。这也是国内咖啡市场在经历一段时间大幅下跌后，连续第二周上涨。
-
-具体是，嘉莱省咖啡价格每公斤上涨2500元，售价为每公斤7.48万元；得乐省咖啡价格每公斤上涨2700元，每公斤售价7.5万元。林同省收购价每公斤上涨2500至2800元，介于每公斤7.46万至7.5万元之间。
-
-随着咖啡采收季逐渐接近尾声，农民尚未急于出售咖啡，期待价格继续上涨，推动咖啡价格延续回升势头。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fthu-hoach-ca-phe-2730.jpg&q=75"></div><p align="center"><em>嘉莱省咖啡采收作业。资料图：武生／越通社</em></p>
-
-越南咖啡—可可协会（VICOFA）预测，越南咖啡采收季将于2027年1月中旬（农历春节前）结束。由于天气晴朗干燥，农民主要采用日晒方式干燥咖啡豆，无须频繁烘干，有助于确保咖啡品质。
-
-据地方和企业汇总反映，在已完成采收的咖啡种植面积中，实际产量较本季初的预测低约5%至7%，但仍比上一季增加5%。如果厄尔尼诺现象如预测般持续，将对2027—2028产季咖啡树开花、结果及产量造成重大影响。
-
-在国际咖啡市场，纽约交易所的阿拉比卡咖啡与伦敦交易所的罗布斯塔咖啡价格，在最近一个交易日（12月24日）走势相反。
-
-当天收盘时，阿拉比卡咖啡价格下跌2.3美分，跌幅为0.8%，降至每磅2.9315美元。此前，该价格一度触及每磅2.9750美元，创八周以来新高（1磅=0.4535公斤）。交易商表示，巴西天气已转为干燥温暖，可能对阿拉比卡咖啡树的生长造成不利影响。
-
-与此同时，罗布斯塔咖啡价格收盘上涨1.1%，达到每吨2889美元。越南作为全球主要罗布斯塔咖啡生产国，当地农民放缓销售步伐，为市场提供支撑。一名在越南咖啡种植区经营的商人表示，当地农民仍犹豫是否出售咖啡，继续等待价格上涨。各交易市场于12月25日因节日休市。
-
-標籤：越南咖啡、咖啡价格上涨、咖啡收购价、嘉莱省、得乐省、林同省、咖啡采收季、越南咖啡—可可协会、厄尔尼诺现象、阿拉比卡咖啡
-
-
----
-### 胡志明市文学艺术界祝贺统一粤潮剧团成立50周年
-
-*2026-12-27 16:13｜更新：2026-12-27 17:25｜仁建*
-
-值胡志明市统一粤潮剧团成立50周年之际，胡志明市各少数民族文学艺术协会于12月27日举行专题联欢活动，向剧团致以祝贺。市各少数民族文学艺术协会原主席刘金华、主席张四妹，以及该协会旗下各分会正、副会长代表和两个剧团全体成员出席。
-
-活动当天，各分会代表先后向两个剧团送上诚挚祝福，部分分会还赠送礼物，以表达祝贺之意，并勉励剧团继续发扬优良传统，积极开展演出活动，为群众带来更多精彩节目。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6613-7187.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>市各少数民族文学艺术协会领导、代表和统一粤潮剧团负责人一起切生日蛋糕。曾原健/摄</em></p>
-
-会上，市各少数民族文学艺术协会主席张四妹表示，统一粤潮剧团走过50年历程，经历了不少起伏与挑战，至今仍坚持传承和推广传统戏曲艺术，精神值得肯定。随着科技发展和网络娱乐日益普及，传统戏曲面对观众逐渐减少、年轻一代兴趣不足等问题，如何吸引观众、提升演出质量，已成为两个剧团共同面对的问题。
-
-她指出，值得欣慰的是，两个剧团的负责人和全体艺人、团员始终团结一心，坚守岗位，认真对待每一场演出，积极为群众服务，其敬业精神令人敬佩，也获得市级多个单位的表扬与肯定。她希望两个剧团在继续做好演出的同时，更加重视年轻人才的培养，积极发掘和栽培新秀，为传统民族艺术注入新活力，确保优秀文化得以薪火相传。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6616-8408.jpeg?w=1200&ssl=1&quality=75"></div>
-
-张四妹主席向统一粤剧团全体成员赠送红包祝贺。曾原健/摄
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6617-2704.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>IMG_6617.jpeg-người-hoa</em></p>
-
-张四妹主席向统一潮剧团赠送红包祝贺。曾原健/摄
-
-张四妹还表示，两个剧团多年来一直获得穗城会馆、义安会馆等单位的热心赞助与支持。为此，两个剧团分别于12月15日和16日晚举行聚会庆祝成立周年，并借此机会向长期以来给予支持的各会馆、社团、顾问及热心人士、观众表达谢意。
-
-统一粤潮剧团联团长陈映诗致辞时，衷心感谢市各级领导，尤其是市各少数民族文学艺术协会长期以来的关怀、指导与支持，使剧团各项工作及演出得以顺利开展。她表示，剧团将继续团结全体团员，秉持传承传统艺术的初心，不断提升演出水平，以更认真、更出色的表现回馈社会各界的关爱，继续为群众带来精彩的文艺节目。
-
-活动期间，张四妹还以个人名义向两个剧团全体团员赠送红包，表达祝贺与鼓励。现场并安排抽奖活动，多位与会者也登台献唱，欢声笑语不断，洋溢着热烈欢快的气氛。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6614-5631.jpeg?w=1200&ssl=1&quality=75"></div>
-
-统一粤剧团与各位领导、各分会正副会长合照留念。曾原健/摄
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zdjwptrnw/2026_12_27/img-6615-5339.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>IMG_6615.jpeg-quang-kien</em></p>
-
-统一潮剧团与各位领导、各分会正副会长合照留念。曾原健/摄
-
-標籤：市各少数民族文学艺术协会、张四妹、统一粤潮剧团、统一粤剧团、统一潮剧团、穗城会馆、义安会馆、仁建、成立50周年、培养新秀
-
-
----
 ### 第十五区域海关预计国家财政收入达11万亿元
 
 *2026-12-28 14:30｜诗红*
@@ -711,6 +797,52 @@ HOSE代理董事长郑山鸿表示:“在下一阶段，HOSE将继续把保障�
 第十五区域海关负责新山一国际机场（胡志明市）和隆城国际机场（同奈市）的海关业务，下辖4个口岸及非口岸海关单位，分别为：新山一国际机场口岸海关、快递海关、第一国际机场口岸海关及第二国际机场口岸海关（后两者均位于同奈市隆城）。
 
 標籤：第十五区域海关、海关工作、国家财政收入、海关收入、进出口贸易、进出口总额、隆城国际机场、毒品走私、新山一国际机场、第二国际机场口岸海关
+
+
+---
+### 胡志明市环市三路主线17公里路段正式通车
+
+*2026-12-28 11:58｜坚强、黄朝*
+
+12月28日上午，胡志明市人委会与胡志明市交通工程投建项目管委会（简称交通工程管委会）为环市三路胡志明市段项目的胡志明市环市三路主线17公里路段（从胡志明市—隆城—油曳高速公路交汇处到新万交汇处路段）举行通车仪式。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075304-5015.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月28日上午，代表们为环市三路17公里路段通车举行剪彩仪式。图片：黄朝</em></p>
+
+出席仪式的有：党中央委员、胡志明市委副书记、胡志明市人委会主席黎国锋；党中央委员、胡志明市人民议会主席武文明；胡志明市委副书记阮生日新、邓明通；市委常委、胡志明市人委会副主席黄原营；市委常委、胡志明市委宣教处主任裴青仁，以及胡志明市和同奈市各厅、部门领导代表。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075305-799.jpg?w=1200&ssl=1&quality=75"></div>
+
+胡志明市人委会主席黎国锋与胡志明市委副书记邓明通出席通车仪式。图片：黄朝
+
+在通车仪式上，胡志明市人委会副主席黄原营表示，环市三路主线17公里路段正式通车，将有助于实现从仁泽桥至胡志明市—隆城—油曳高速公路，连接美福—新万干道的交通顺畅衔接，对胡志明市东面门户地区具有重要意义。
+
+该路段投入运营后，将有助于分担现有超负荷道路的交通流量，形成连接胡志明市与隆城国际机场及东北面工业区的快速便捷交通走廊；同时扩大城市发展空间，加强区域互联互通，为胡志明市未来几年继续保持地区生产总值（GRDP）10%以上的增长速度注入新动力。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075306-2694.jpg?w=1200&ssl=1&quality=75"></div>
+
+环市三路主线17公里路段建成通车，有助于缓解区域交通压力。图片：黄朝
+
+胡志明市环市三路项目全长约76公里，途经胡志明市、同奈市和西宁省，其中胡志明市路段长58公里。
+
+除美福—新万公路路段及仁泽桥是独立项目投资建设外，由各地方负责实施的其余76公里以上路段，总投资额近75.4万亿元。整个项目预计于2027年竣工。
+
+经过3年多施工，此次正式通车的胡志明市环市三路主线长约17公里，采用高架道路设计，设有4车道，通行时速为80公里。该路段途经隆长坊、隆福坊、隆平坊及东和坊，起点连接仁泽桥，终点连接美福—新万公路。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_28/1000075307-387.jpg?w=1200&ssl=1&quality=75"></div>
+
+从高空俯瞰环市三路全线。图片：黄雄
+
+根据胡志明市建设厅批准的交通组织方案，自12月28日12时起，上述路段正式投入第一阶段运营，仅允许16座以下客车及1.5吨以下货车通行。
+
+除主线道路外，隆长交汇处还设有6条匝道，连接环市三高架公路与胡志明市—隆城—油曳高速公路及仁泽桥引道。目前，该工程已投入使用。
+
+交汇处全面建成后，车辆可从环市三路经仁泽桥，再沿25B号、25C号省道前往同奈隆城机场。车辆也可转入胡志明市—隆城—油曳高速公路，前往市中心或同奈市，并连接51号国道及边和—头顿高速公路。
+
+在另一端，新万交汇处也正在加快施工进度，以便与高架道路路段同步建成。
+
+在第一阶段，环市三路主线将从现有位于1号国道的新万立交桥上方通过，形成三层立体交汇枢纽。部分匝道桥也将陆续兴建，以连接下方道路系统，方便车辆转换行驶方向。
+
+標籤：仁泽桥、胡志明市东部门户地区、胡志明市人委会主席黎国锋、胡志明市委副书记阮生日新、胡志明市人民议会主席武文明、城市发展、隆城国际机场、环市三路、环市三路主线17公里路段、胡志明市—隆城—油曳高速公路
 
 
 ---
@@ -743,98 +875,6 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 ﻿《西贡解放报》副总编辑范文长和副总编辑范氏云英向出席座谈会的嘉宾赠花致谢。图：黄雄
 
 標籤：SAWACO、西贡供水总公司、数字化转型、民众满意度、西贡解放报、供水行业数字化转型：触达便民服务、开启数字未来、范文长、阮文邓、范氏云英
-
-
----
-### 突破370亿美元大关：越南电商逐步走出“灰色地带”
-
-*2026-12-28 10:50*
-
-据越通社报道，2026年，越南电子商务市场规模预计达约375亿美元，实现连续第10年增长。在规模扩张的同时，卖家实名认证、平台代扣代缴税款以及在线交易商品海关监管等法规框架已基本成型，按照党中央政治局关于推进国家科学技术、创新与数字化转型突破发展的第57-NQ/TW号《决议》精神，推动数字市场迈入以数据驱动透明化的新阶段。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075297-1440.jpg&q=75"></div><p align="center"><em>电商助力促进商品销售。图自越通社</em></p>
-
-据工商部电子商务局在12月底刚召开的2026年工商部门总结会议上公布的数据，2026年越南电子商务规模同比增长21.1%，达成政府设定的20%—22%增长目标。市场仍高度集中于河内与胡志明市，合计占比逾60%；跨境线上出口仅占出口总额约0.22%。在规模扩张的同时，监管与秩序亦同步收紧，年内累计下架违规商品逾11.8万件，查封关闭店铺逾3.1万家。
-
-制度层面的转折点始于2026年7月1日，两份文件同步生效：国会于2025年12月10日通过的《电子商务法》（第122/2025/QH15号）以及政府于2026年6月30日颁布、就该法若干条款作出细化规定的第248/2026/NĐ-CP号《议定》。核心要求在于商品或服务展示前须完成卖家身份核验：境内个人须提供姓名、出生日期、个人识别号及居住地；组织与个体工商户须提供名称、地址、编号及法定代表人信息；境外卖家须持有有效期不少于6个月的护照或同等有效证件。
-
-SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品单证要求虽然在短期内迫使卖家及直播带货机构调整运营模式，但从长远来看有助于压缩假冒伪劣商品空间，营造公开透明的竞争环境。
-
-《税务管理法》（第108/2025/QH15号，2026年7月1日生效）规定，个人及个体工商户的税号即为其个人识别号。自2026年1月1日起，根据第68-NQ/TW号《决议》与第198/2025/QH15号《决议》，个体工商户和个人经营者终止定额征税，改为自行申报；具备下单、支付功能的国内外电子商务平台及数字平台运营方须履行代扣代缴及代为申报纳税义务。
-
-第252/2026/NĐ-CP号《议定》（2026年6月30日）专门设章规范数字平台经营活动，通过电子通知机制避免重复扣税，并在取消订单或退货时办理税款抵扣与退还。第89/2026/TT-BTC号通知（2026年6月30日）规定合并计算多渠道营收以核定每年10亿元的门槛，未超限额者可予抵扣或退还；法律同时规定应纳税额在5万元及以下的免予征税。
-
-财政部税务局电子商务税务分局副局长吴氏垂玲表示，平台代缴税款将在电子税务账户中自动更新，清晰区分已代扣部分与自行申报部分。河内多平台美妆店主武氏秋水指出，卖家必须核对实际营收、已代扣税款并妥善留存数据。
-
-胡志明市税务咨询与代理协会副主席阮玉静提醒，若属于应开票范围，缺少进项发票的存货在销售时仍须开具发票；可扣除费用及纳税义务则取决于计税方法。
-
-据财政部数据，截至2026年10月底，电子商务及数字平台税收收入约达241万亿元，同比增长42%。
-
-在海关领域，2025年12月15日至2026年12月14日期间，海关部门共受理近1.061亿份电商小额申报单。第417/2026/NĐ-CP号《议定》首次针对电子商务海关监管作出专门规定：单笔不超过100万元的进口商品免征进口关税，每人每年上限为4800万元。
-
-当前挑战仍在于市场份额向拥有外资背景的平台集中，以及约30%的从业人员尚未接受系统培训。监管部门应按照第57-NQ/TW号《决议》精神，充分依托共享数据，避免要求企业重复提交已有信息。
-
-標籤：河内、越南电子商务、个人识别号、电子商务法、税务管理、数字平台、胡志明市、跨境电商、电子商务规模、商品监管
-
-
----
-### 加强年底传染病防控
-
-*2026-12-28 10:14*
-
-目前，登革热、手足口病及多种传染病仍在社区传播，而中国出现中东呼吸综合征冠状病毒（MERS-CoV）感染病例，使加强对输入性传染病的监测工作成为当前一项重要任务。面对节假日期间人群聚集的情况，卫生部门呼吁民众主动采取各项疾病预防措施。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075298-2229.jpg&q=75"></div><p align="center"><em>胡志明市第一儿童医院医护人员为流感患儿进行检查。图：成安</em></p>
-
-据卫生部疾病预防局消息，中国近日确认3例感染中东呼吸综合征冠状病毒（MERS-CoV）的病例，其中1例死亡。3名患者均超过50岁，并患有基础疾病。
-
-自发现首例病例以来，截至2026年11月，全球累计记录2637例MERS-CoV感染病例，其中965例死亡。中央热带病医院病毒与寄生虫科副科长吴青霞博士、医生表示，尽管MERS-CoV的死亡率较高，但其人际传播能力远低于SARS-CoV-2。目前，尚未出现该病毒在社区持续传播的情况。然而，老年人、慢性病患者或免疫力低下者一旦感染，病情可能发展为重症。
-
-在胡志明市，截至目前，登革热疫情仍未出现降温迹象。据胡志明市疾控中心（HCDC）统计，该市第51周新增2209例登革热病例，使今年年初至今的累计病例数升至6万零828例。值得关注的是，近3周来，每周新增病例数持续维持在2200例以上。
-
-除了登革热和手足口病外，南部地区脑膜炎球菌病及猴痘病例数也比往年有所增加。
-
-卫生部副部长阮氏莲香表示，在提高民众疾病预防意识的同时，各地方也须加强流行病学监测，主动确保防疫工作所需的人力物力；及早发现疫情，及时划定疫区范围并采取处理措施，防止疫情暴发及大范围传播，为民众在2027年农历新年期间的健康提供保障。
-
-標籤：疾病预防、年底疫情、传染病防控、登革热、手足口病、中东呼吸综合症、MERS-CoV-2、冠状病毒、胡志明市疾病控制中心、卫生部
-
-
----
-### 政府总理就组织欢乐、安全、节俭的2027丁未春节作出指示
-
-*2026-12-28 10:07*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_28/potal-chuong-trinh-chao-don-xuan-binh-ngo-happy-tet-tet-la-hanh-phuc-8578329-4153.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图：2026年2月6日晚，河内市旅游局与升龙遗产保护中心联合举办迎接丙午年新春的“春节快乐”活动。图自越通社</em></p>
-
-据越通社报道，政府总理黎明兴最近签发2026年12月26日第43号《指示》，其中要求组织好2027年丁未春节，确保节日欢乐、健康、安全、节俭。
-
-为做好各项准备工作，为人民群众欢度春节创造良好条件，政府总理要求各部部长、部级机关首长以及各省、市人委会主席集中落实以下主要任务。
-
-工商部牵头，与各部委、行业和地方配合，密切跟踪市场供求和价格变化；指导企业主动制定方案，做好生活必需品以及春节期间消费需求较大的商品的货源准备；确保商品持续供应、质量有保障、价格合理，防止出现商品短缺、供应中断和价格不合理上涨的情况。
-
-文体与旅游部牵头，会同各部委、行业和地方，指导各机关、单位加强组织文化、文艺、体育、游乐和娱乐活动，丰富人民群众的节日文化生活，确保活动内容务实、文明、安全、节俭，弘扬传统文化和文化遗产价值。
-
-财政部牵头，与各部委、行业和地方主动开展排查，及时掌握实际情况和救助需求，及时按规定向符合条件的对象调拨国家储备物资，以保障社会民生，确保人民群众春节期间和青黄不接时期不挨饿。
-
-财政部与各部委、行业和地方协调，统筹并确保国家预算资金，用于支付社会保障政策待遇，以及革命有功人员、社会保障对象、贫困人口、生活困难人员和失业劳动者的相关补助；指导越南社会保险机构在2027年1月的发放期内，将2027年1月和2月两个月的退休金及每月社保补助合并发放，为政策受益者欢度新春、喜迎春节创造条件。
-
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbahqixE9UMMpHw3Yk1JOFIZ4UzHY8oyOSnpqInoTfMWlhikWFSu8mG8rUaNyT-ISLt-XdolvwNpvvzaXKRLs5_Es/vnanet_potal-ve-que-don-tet-8592325.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图：2026年2月14日（腊月二十七）上午，即丙午年春节假期首日，通往首都出入口的各条道路再次出现车流排队驶离河内的景象。图自越通社</em></p>
-
-建设部牵头，与各部委、行业和地方加强运输调度，严格运输组织管理，做好各种运输方式之间的衔接，满足人民群众出行需求；不得出现因运力不足而导致旅客不能及时返乡过年的情况；加强对运输服务价格申报、运输价格及火车票价、汽车票价公示情况的检查。
-
-在春节前、春节期间和春节后开展打击犯罪专项行动
-
-公安部牵头，与各部委、行业和地方配合，绝对确保党和国家领导人的各项活动、重点目标和重点工程、国家重大政治、对外、文化和社会活动以及年初各项节庆活动的安全。
-
-在春节前、春节期间和春节后组织开展打击犯罪专项行动，重点打击和捣毁犯罪团伙及犯罪网络；主动开展斗争和防范工作，防止春节期间出现非法燃放爆竹的情况。
-
-指导并督促落实有关劳动者合法、正当权益的制度和政策，确保劳动者足额领取工资和奖金；帮助生活困难的劳动者返乡过年，或在工作岗位所在地过好春节。
-
-各省、市人委会根据实际情况以及当地的能力和条件，决定是否举行迎新年烟花燃放活动，确保节俭、绝对安全并严格遵守相关规定。
-
-关心和保障各阶层人民的物质和精神生活；掌握生产经营、就业和人民生活情况；加强市场管理，稳定物价，确保商品和服务供求平衡；对辖区内交通秩序和交通安全工作负全面责任，确保春节期间不发生局部交通拥堵。
-
-標籤：政府总理、黎明兴、第43号《指示》、2027年丁未春节、工贸部、文化、体育与旅游部、财政部、建设部、公安部
 
 
 ---
@@ -978,40 +1018,6 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
-### 2027年欧洲经济展望：年初承压，年底向好
-
-*2026-12-27 13:02｜杜高*
-
-根据美国万事达卡经济研究所的报告，受能源成本上涨及金融环境趋紧影响，预计2027年初欧洲经济将面临诸多挑战。不过，投资活动复苏，尤其是国防、能源基础设施和人工智能（AI）领域的投资，有望为下半年经济增长注入动力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_27%2Fimg-9752-8531.jpeg&q=75"></div><p align="center"><em>2026年12月6日，人民在西班牙首都马德里选购圣诞用品。新华社</em></p>
-
-万事达卡经济研究所报告指出，预计2027年欧洲经济将增长1.5%，欧元区国内生产总值（GDP）则预计增长1.1%，与2026年的增长率持平。
-
-欧洲经济增长动力正在发生转变。包括家庭消费和投资在内的内需将继续发挥主导作用，但各项因素的贡献程度将有所变化。
-
-万事达卡经济研究所欧洲区首席经济学家娜塔莉娅·莱赫马诺娃表示，在通胀可能于年初几个月达到峰值、给家庭支出带来压力的情况下，投资复苏将有助于维持经济增长势头。
-
-预计2027年，中欧和东欧地区将跻身欧洲经济增长最快的地区之列。波兰预计以3.3%的增长率居首，其次是罗马尼亚，预计增长2.8%。捷克和匈牙利的经济增长率均预计为2.4%。中欧和东欧地区的增长动力，主要来自其与发达经济体之间的差距逐步缩小。
-
-收入水平较低的国家正积极改善基础设施、提升劳动力技能，并应用已在较高收入经济体普遍使用的技术。
-
-万事达卡经济研究所欧洲区首席经济学家娜塔莉娅·莱赫马诺娃指出，人工智能可能需要数年时间才能显著提升生产力。短期内，这项技术更有可能帮助企业节省处理日常工作的时间，而非立即大幅提升生产力和利润。
-
-莱赫马诺娃认为，2027年，国防制造、电气设备、建筑、工程和科技等行业有望受益。企业信心正在改善，而制造商尚未完成的订单量仍然较大。
-
-2026年，欧元区企业投资仍相对疲弱，尤其是在法国、德国，以及与德国供应链联系紧密的邻近经济体。不过，德国的扩张性财政政策，以及增加国防、能源基础设施和人工智能领域投资的计划，有望推动经济复苏。
-
-万事达卡预计，欧元区通胀率将从2027年第二季度起逐步下降，到年底降至2.3%。对消费者而言，2027年的购买力也有望出现积极变化。
-
-此外，与人工智能相关的支出，尤其是数据中心建设和计算设备采购，将成为英国及北欧国家的增长动力。目前，北欧企业应用人工智能的程度明显高于欧元区平均水平。
-
-万事达卡经济研究所的交易数据显示，2026年，英国和德国小型企业首次使用银行卡购买人工智能相关产品和服务的数量，已较2025年12月增加一倍以上。
-
-標籤：欧洲经济、经济增长、万事达卡、经济研究所、欧元区、波兰、罗马尼亚、捷克、匈牙利、能源成本
-
-
----
 ### 越南教育培训部公布2026年十大突出成果
 
 *2026-12-26 09:40*
@@ -1046,7 +1052,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1068,17 +1074,17 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 组委会表示初赛将于2027年1月2日至3日，在胡志明市体育师范大学体育馆（堤岸坊阮廌街639号）举行。应届赛事吸引来自全国各地的26支龙狮队伍参赛。除了胡志明市的龙狮队伍外，还有来自安江、林同、德乐、同塔等省市的队伍报名角逐，充分展现各地龙狮艺术的精湛技艺与独特魅力。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074862-2493-9679.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074862-2493-9679.jpg&q=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
 
 堤岸HTV国际龙狮锦标赛已逐渐发展成为规模较大、影响广泛的传统体育文化活动。赛事旨在迎接新春佳节，同时为各地龙狮队伍提供交流经验、切磋技艺的平台。今年赛事竞争预计更加激烈，经过两天的初赛角逐后，将选出表现优秀的队伍晋级决赛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074863-4661-7709.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div>
 
 市龙狮协会主席、穗城会馆理事长卢耀南鼓励各队。图：心雨
 
 据悉，决赛阶段还将邀请3支外国龙狮队伍前来参赛，与国内优秀队伍同场竞技，为观众呈现一场精彩纷呈的国际龙狮文化盛会。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074864-7365-9768.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div>
 
 各队参加初赛抽签。图：心雨
 
@@ -1092,13 +1098,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
 
 老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1114,41 +1120,41 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1164,27 +1170,27 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song2-7798-6928.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song3-930-6748.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song4-511-2188.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song5-3597-3033.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=75"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song6-8674-9893.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=75"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
@@ -1202,7 +1208,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
 
 搜救人员进入倒塌楼房展开搜救。
 
@@ -1210,13 +1216,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
 
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
@@ -1256,7 +1262,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 在越南共产党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/potal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fpotal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg&q=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
 
 据越通社报道，在党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
@@ -1298,7 +1304,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9639-4240-1999.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
 
 这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
 
@@ -1322,19 +1328,41 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
+### 加强年底传染病防控
+
+*2026-12-28 10:14*
+
+目前，登革热、手足口病及多种传染病仍在社区传播，而中国出现中东呼吸综合征冠状病毒（MERS-CoV）感染病例，使加强对输入性传染病的监测工作成为当前一项重要任务。面对节假日期间人群聚集的情况，卫生部门呼吁民众主动采取各项疾病预防措施。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075298-2229.jpg&q=75"></div><p align="center"><em>胡志明市第一儿童医院医护人员为流感患儿进行检查。图：成安</em></p>
+
+据卫生部疾病预防局消息，中国近日确认3例感染中东呼吸综合征冠状病毒（MERS-CoV）的病例，其中1例死亡。3名患者均超过50岁，并患有基础疾病。
+
+自发现首例病例以来，截至2026年11月，全球累计记录2637例MERS-CoV感染病例，其中965例死亡。中央热带病医院病毒与寄生虫科副科长吴青霞博士、医生表示，尽管MERS-CoV的死亡率较高，但其人际传播能力远低于SARS-CoV-2。目前，尚未出现该病毒在社区持续传播的情况。然而，老年人、慢性病患者或免疫力低下者一旦感染，病情可能发展为重症。
+
+在胡志明市，截至目前，登革热疫情仍未出现降温迹象。据胡志明市疾控中心（HCDC）统计，该市第51周新增2209例登革热病例，使今年年初至今的累计病例数升至6万零828例。值得关注的是，近3周来，每周新增病例数持续维持在2200例以上。
+
+除了登革热和手足口病外，南部地区脑膜炎球菌病及猴痘病例数也比往年有所增加。
+
+卫生部副部长阮氏莲香表示，在提高民众疾病预防意识的同时，各地方也须加强流行病学监测，主动确保防疫工作所需的人力物力；及早发现疫情，及时划定疫区范围并采取处理措施，防止疫情暴发及大范围传播，为民众在2027年农历新年期间的健康提供保障。
+
+標籤：疾病预防、年底疫情、传染病防控、登革热、手足口病、中东呼吸综合症、MERS-CoV-2、冠状病毒、胡志明市疾病控制中心、卫生部
+
+
+---
 ### 航班延后30分钟起飞，为患儿运送移植心脏
 
 *2026-12-26 11:58｜玉蓉*
 
 12月26日，富寿省全科医院表示，12月24日晚，越南国家航空公司（Vietnam Airlines）的编号VN267航班已推迟30分钟起飞，全力等候医护团队将一例脑死亡捐献者的心脏从该院跨省运往胡志明市，用于救治胡志明市第二儿童医院的一名患儿。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fanh-luc-luong-an-ninh-san-bay-ho-tro-e-kip-bac-si-van-chuyen-trai-tim-len-may-bay-5409.jpg&q=75"></div><p align="center"><em>机场安检力量协助医护团队护送心脏登机。图：院方提供</em></p>
 
 此次器官捐献者为一名61岁男性患者，籍贯富寿省，因意外跌倒导致多发伤及重型颅脑外伤，经临床医学判定已处于脑死亡状态。患者家属大爱无私，一致同意捐献其器官及组织以挽救他人生命。富寿省全科医院立即与国家人体器官移植协调中心及多家医院配合，紧急开展器官获取与分配协调工作。
 
 其中，心脏获紧急空运至胡志明市，为第二儿童医院的一名患儿进行移植；两枚肾脏留在该院，成功移植给两名肾功能衰竭患者；肝脏转运至108军队中央医院；两枚眼角膜送往中央眼科医院；肌腱及人体组织则运抵越德友谊医院。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1-luc-luong-canh-sat-giao-thong-ho-tro-mo-duong-van-chuyen-mo-tang-den-san-bay-va-cac-benh-vien-6405.jpg&q=75"></div><p align="center"><em>1-Lực lượng cảnh sát giao thông hỗ trợ mở đường vận chuyển mô, tạng đến sân bay và các bệnh viện.jpg</em></p>
 
 ﻿交警力量全力开辟绿色通道，护送器官及人体组织前往机场和各家医院。图：院方提供
 
@@ -1366,13 +1394,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 12月25日晚，2026年第六届胡志明市国际音乐节—— Hò Dô（HOZO）在胡志明市西贡坊黎利街和阮惠步行街隆重开幕。本次活动于12月25和26日连续两晚免费向公众开放，预计将吸引超过20万人次观众到场。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/anh-khai-mac-ho-do-2026-3542.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2Fanh-khai-mac-ho-do-2026-3542.jpg&q=75"></div><p align="center"><em>Khai mạc Hò Dô 2026. Ảnh: HOÀNG TRIỀU 2026年Hò Dô国际音乐节开幕现场。图：黄潮</em></p>
 
 以“世界音乐之城”（City of world music）为主题，2026年Hò Dô国际音乐节成为汇聚越南及国际多代音乐人的艺术盛会。
 
 本届音乐节的一大亮点是采用两大艺术空间并行运作的模式：设于黎利街的“Hozo Super Fest”国际主舞台，以及位于阮惠步行街的“Hozo International Inspired Talent”舞台（致力于打造社区文化空间及新生代音乐人的孵化平台）。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F1-cac-dai-bieu-du-khai-mac-ho-do-2026-7654.jpg&q=75"></div><p align="center"><em>1-Các đại biểu dự khai mạc Hò Dô 2026.jpg</em></p>
 
 ﻿各位代表出席2026年Hò Dô国际音乐节开幕式。图：黄潮
 
@@ -1380,13 +1408,13 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 阮孟强副主席强调：“胡志明市已将发展文化产业确立为重要战略方向之一，旨在打造具有高附加值、广泛传播力以及国际市场发展与竞争力的文化产品。本市承诺将继续与国内外各机构、企业及广大文艺工作者携手同行，共同推动构建专业化、现代化、富有浓郁地方特色的音乐产业创作、合作与发展生态。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F2-tiet-muc-bieu-dien-hoa-quyen-giua-am-nhac-duong-dai-voi-chat-lieu-van-hoa-ban-dia-cua-ca-si-cao-ba-hung-9427.jpg&q=75"></div><p align="center"><em>2-Tiết mục biểu diễn hòa quyện giữa âm nhạc đương đại với chất liệu văn hóa bản địa của ca sĩ Cao Bá Hưng.jpg</em></p>
 
 ﻿歌手高柏兴献上融合当代音乐与本土文化素材的精彩节目。
 
 在总导演兼音乐人辉俊的统筹执导下，2026年Hò Dô国际音乐节呈现出多元包容的音乐版图，涵盖流行音乐（Pop）、独立摇滚（Indie Rock）、另类摇滚（Alternative Rock）、迷幻摇滚（Psychedelic）、放克（Funk）、爵士（Jazz）、蓝调（Blues）以及电子音乐等多种曲风。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_26/3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_26%2F3-ban-nhac-gugu-han-quoc-trinh-dien-an-tuong-4175.jpg&q=75"></div><p align="center"><em>3-Ban nhạc GUGU (Hàn Quốc) trình diễn ấn tượng.jpg</em></p>
 
 ﻿韩国GUGU乐队带来令人印象深刻的现场演出。图：黄潮
 
@@ -1404,21 +1432,21 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 此次活动主要关怀当地孤寡老人、残疾人士及贫困家庭，共派发160份爱心礼物，每份包括日常必需品及各类食品，总价值达9000万元。同时，活动还安排中午爱心餐，让受惠者感受到社会的温暖与新年的喜庆气氛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075167-6169.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075167-6169.jpg&q=75"></div><p align="center"><em>堤岸坊越南祖国阵线委员会武明哲向贫困户赠送礼物。图：心雨</em></p>
 
 堤岸坊越南祖国阵线委员会主席武明哲表示，感谢华人方济各（圣心）教堂积极配合坊开展关爱贫困户活动，充分体现华人团体热心公益、关怀社区的精神。此次活动不仅为弱势群体送上物质上的帮助，也让他们感受到社会各界的关爱与温暖。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075168-3496.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075168-3496.jpg&q=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图心雨
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075170-8252.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075170-8252.jpg&q=75"></div>
 
 堤岸坊携手华人方济各教堂关爱贫困户。图：心雨
 
 现场气氛温馨热闹，个个笑逐颜开，充分感受到社会各界的关爱与新年的喜庆气氛。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_26/1000075169-3241.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_26%2F1000075169-3241.jpg&q=75"></div>
 
 老人们中午爱心餐。
 
@@ -1453,39 +1481,3 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免错漏。感谢您的爱心与配合！
 
 標籤：阮氏波、阮氏鸾、洗肾、7A军医医院、伸出援手、西贡解放报、阮氏明开街、棋盘坊、社会慈善工作组、隆安省
-
-
----
-### 人人为大家 (自2026.12.14至2026.12.18)
-
-*2026-12-23 07:00｜本报社会慈善工作组*
-
-自2026年12月14日至2026年12月18日，本报社会慈善工作组收到以下热心读者捐赠给各单位与个人的善款如下 (恕不称呼):
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_03_02%2Ftrai-tim-tu-thien-3981-6970-894-8760-2532-3342-2627-7199-8218-6078.jpg&q=75"></div><p align="center"><em>捐赠善款传递爱心</em></p>
-
-捐给陈美珍 : 许福麟 200万元；诗敏-诗意、宝珊、Chen Shu Hui 各 100万元；伟成合家-福名氏、 全兴隆 各50万元；滴水、声电发 各40万元；Công ty Tân Vĩnh Lợi 、李文丽、Thái Minh Hưng、Kitty-定慧(回向已故先姐) 各30万元；陈坚强、宗惠琼、戚海欣、张汝慧-傅振兴、陈玉桂、陈彩虹、为善乐 各20万元；迥向已故父母、福名氏 (编号997) 各15万元；标哥、福名氏 (编号981)、梁宅、刘进喜、朱荣利、郑馨振、朱德志、洪婉霞、仲玲、大梅姐、锺秀娴、曹胜智 各10万元；合共1070万元。
-
-捐给丁晋发 : 张勲成-潘肖鸾-张铭浩-冯小卿 60万元；杨有用30万元；昊欣15万元；读者(编号89133) 10万元；合共115万元。
-
-捐给阮氏金菊 : 杨有用、DIEP HIEU DINH各30万元；合共60万元。
-
-捐给 盖氏霞: 杨有用 30万元；昊欣15万元；读者(编号89133) 10万元；合共55万元。
-
-捐给胡志明市故乡人道中心: 郑文豪-郑俊海-郑嘉玲-郑佩欣-郑佩莹-郑佩芝-黄伟伦-胡康伟-杜宇泰-黄秀萍 300万元；叶宣佑 50万元；Kitty-定慧(回向已故先姐) 30万元；回向一切众生 15万元；合共395万元。
-
-捐给 胡志明市安东坊将来残疾学校: 许福麟 300万元。
-
-备注：本工作组于日前收到赖谦女士乐捐6000万元，以帮助今年第四季度的穷苦病人。◆
-
-有意捐助者，敬请亲临《西贡解放报》办公楼
-
-地址： 胡志明市棋盘坊（原第三郡）阮氏明开街432- 434号。
-
-账户名称： 西贡解放报 （BAO SAI GON GIAI PHONG）
-
-银行：越南投资与发展商业股份银行 - 胡志明市分行（BIDV - 胡志明市分行）
-
-各位如通过转账方式捐助，请在备注中注明受助者的越文姓名，以方便我们核对跟进，避免遗漏或误会。感谢您的爱心与配合！
-
-標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报

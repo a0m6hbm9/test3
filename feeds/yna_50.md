@@ -6,13 +6,13 @@
 
 推荐委当天向法务部长官李镕喆提交检察总长候选人名单，分别为现任代理检察总长李定炫、现任首尔中央地方公诉厅厅长朴哲宇（音）、法务法人同人所属律师吕运国、法务法人地平所属律师成昌益。李镕喆将在其中选出一人，并提请总统李在明予以提名。获李在明提名的检察总长人选将经国会人事听证后正式获得任命。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003200881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003200881_01_i_P4.jpg&q=75"></div>
 
 资料图片：检察总长候选人李定炫（左上起顺时针方向）、朴哲宇、吕运国、成昌益 韩联社
 
 前检察总长沈雨廷去年7月离任之后，该职位已空缺约1年5个月。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122813620001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122813620001300_P4.jpg&q=75"></div>
 
 12月28日，在中央政府果川办公楼，检察总长人选推荐委员会委员长文武一发言。 韩联社
 
@@ -50,7 +50,7 @@ KQ娱乐警告称，公司正通过自主监测和粉丝举报，收集散布虚
 
 据朝中社28日报道，朝鲜国务委员会委员长金正恩前一日在平壤议事堂出席“纪念朝鲜民主主义人民共和国宪法节升国旗仪式暨中央宣誓大会”，表明维护宪法的决心。这是金正恩连续两年亮相宪法节纪念活动。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228002800881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228002800881_01_i_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
 
@@ -62,7 +62,7 @@ KQ娱乐警告称，公司正通过自主监测和粉丝举报，收集散布虚
 
 韩联社首尔12月28日电 韩国外交部长官任雄淳28日下午会见美国驻韩国大使米歇尔·斯蒂尔，双方就“联合情况说明”（韩美领导人2025年会谈成果文件）落实方案等交换了意见。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_03_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_03_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）会见美国驻韩大使米歇尔·斯蒂尔。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
@@ -70,11 +70,11 @@ KQ娱乐警告称，公司正通过自主监测和粉丝举报，收集散布虚
 
 斯蒂尔当天下午1时53分许抵达位于首尔钟路区的外交部大楼，面对记者提问，其未作答。这是任雄淳就任外长之后，两人首次会面。任雄淳将于明年1月访问美国。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122809940001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122809940001300_P4.jpg&q=75"></div>
 
 12月28日，米歇尔·斯蒂尔步入外交部大楼。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228003000881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228003000881_01_i_P4.jpg&q=75"></div>
 
 12月28日，任雄淳（右）发文介绍与美国驻韩大使米歇尔·斯蒂尔会见情况。 任雄淳社交平台X账号截图（图片严禁转载复制）
 
@@ -100,7 +100,7 @@ KQ娱乐警告称，公司正通过自主监测和粉丝举报，收集散布虚
 
 据海军介绍，“茶山丁若镛”号长170米、宽21米，8200吨级，配备最新宙斯盾战斗系统、韩国型垂直发射系统和尖端综合声纳探测系统。相较既有的“世宗大王”级宙斯盾驱逐舰，其战斗能力、机动性和生命力均实现跨越式提升。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228001600881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228001600881_01_i_P4.jpg&q=75"></div>
 
 12月28日，在釜山海军作战基地，“茶山丁若镛”号舰员们在舰艇前合影留念。 韩联社/海军作战司令部供图（图片严禁转载复制）
 
@@ -140,7 +140,7 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 李在明当地时间19日在结束访美启程回国前，曾在美国佛罗里达州瓦科达哈奇湿地公园与随行记者团座谈，具体谈话内容未对外公开。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122002440088100_P4.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F20%2FPYH2026122002440088100_P4.jpg&q=70"></div>
 
 资料图片：当地时间12月19日，在美国佛罗里达州瓦科达哈契湿地公园，韩国总统李在明与随行记者团座谈。 韩联社
 
@@ -152,7 +152,7 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 韩联社首尔12月28日电 据韩国国税厅28日发布的指南，在韩工作的约70万名外籍劳动者也须在明年2月底前完成2026年度个人所得税汇算清缴。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/01/14/PYH2026011410400001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F01%2F14%2FPYH2026011410400001300_P4.jpg&q=75"></div>
 
 资料图片：个人所得税汇算清缴说明手册 韩联社
 
@@ -172,7 +172,7 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 韩联社首尔12月28日电 韩国总统李在明28日在总统府青瓦台向新任国务委员及情报机构负责人颁发任命书。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806320001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806320001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向行政安全部长官韩俊镐颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
@@ -180,7 +180,7 @@ KOSPI收盘报5139.09点，较前一交易日下跌107.34点。
 
 近日，韩俊镐获任行安部长官持续引发争议，多所高校学生纷纷反对弹劾大法院（最高法院）院长曹喜大，韩国政局陷入混乱。分析认为，李在明在此情况下颁发任命书，或意在扭转当前局面，摆脱施政困局。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122806350001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F28%2FPYH2026122806350001300_P4.jpg&q=75"></div>
 
 12月28日，在青瓦台，韩国总统李在明（左）向国情院院长康锦实颁发任命书。 韩联社/青瓦台供图（图片严禁转载复制）
 
@@ -206,7 +206,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 据消息，继高丽大学世宗校区、东亚大学、韩东大学和韩国圣书大学27日通过决议后，国立韩国交通大学也于当天零时45分许通过决议。至此，通过相关决议的高校增至26所。另一方面，随着各高校学期结束和假期的到来，部分高校因未能达到学生大会应到人数而导致会议流产。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122700250001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F27%2FPYH2026122700250001300_P4.jpg&q=75"></div>
 
 12月26日晚，在首尔中区的东国大学校园，学生们举行学生大会，就反对弹劾曹喜大的决议进行表决。 韩联社
 
@@ -226,7 +226,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 另外，古宫及王陵自助售票机提供的语言服务将在目前的英、中、日三种语言基础上，新增阿拉伯语、法语、俄罗斯语、西班牙语四种语言。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102817120088100_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102817120088100_P4.jpg&q=75"></div>
 
 资料图片：10月28日，在首尔景福宫，外国游客穿韩服拍照打卡。 韩联社
 
@@ -240,7 +240,7 @@ XTNS由9人组成，其中8名成员曾作为练习生团队SMTR25，在去年�
 
 李在明前一日在强调公共机构迁往地方的必要性时表示，职权是能够违背他人意愿强制推行某项事务的力量。之后，国民力量批评相关言论为“无视国民意愿的独裁宣言”。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/28/ACK20261228000600881_05_i_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：李在明 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F28%2FACK20261228000600881_05_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：李在明 韩联社</em></p>
 
 李在明就前一日的言论解释称，职权是赋予公职人员的基本权力。当公共利益与私人利益发生冲突时，若缺乏站在国民立场上进行协调和落实的力量，即没有相应职权，任何矛盾和社会问题都将无法得到解决。他还表示，应先通过讨论和协商缩小分歧，若未能弥合分歧，主管部门公职人员就应行使职权、承担责任，这是公职人员的职责所在。
 
@@ -292,7 +292,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/28/MYH20261228011700038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>李在明向外长等新任部长颁发任命书</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F28%2FMYH20261228011700038_P1.jpg&q=75"></div><p align="center"><em>李在明向外长等新任部长颁发任命书</em></p>
 
 2026年12月28日韩国主要报纸头条新闻
 
@@ -360,7 +360,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 据韩国外交部介绍，两国外长重申就维护坚如磐石的韩美同盟关系的意志。任雄淳将于下月访问美国华盛顿，同鲁比奥举行会谈，并就落实韩美元首共识、推进韩半岛无核化等事宜进行讨论。任雄淳还解释，韩国对美贸易顺差并非源自不公正贸易等贸易惯性。在18日举行的韩美首脑会谈上，特朗普就韩国对美贸易顺差提出质疑，并谈及驻韩美军撤离可能性。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/25/ACK20261225001000881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F25%2FACK20261225001000881_01_i_P4.jpg&q=75"></div>
 
 当地时间12月24日，美国国务院发布新闻稿称，韩美外长日前通电话。 美国国务院资料截图（图片严禁转载复制）
 
@@ -378,7 +378,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 在韩美元首会谈上，特朗普不仅就美国对美贸易逆差达900亿美元表示不满，还以此为由提出驻韩美军撤离的可能性。当天会议可能就特朗普发言的真实意图进行分析，并就防止经贸问题影响到国家安全方面的方案进行讨论。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
@@ -396,7 +396,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 
@@ -466,7 +466,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000800881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000800881_01_i_P4.jpg&q=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。 韩联社
 
@@ -488,7 +488,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
@@ -526,7 +526,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公布具体时间。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700040001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700040001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -536,7 +536,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 对于外界有关战权移交后将采取“平行式指挥结构”以及韩美联军司令部可能解散的猜测，该官员予以否认。他说，有关联军司令部解散或平行式指挥结构已成定局的说法完全不属实。双方从未以采取平行式指挥结构为前提，讨论过解散司令部的问题。他同时表示，从近期战争史和未来战争形态来看，现在正是需要推动联合指挥结构适应新威胁、实现演进或变革的时期，但这一切的基础和起点都应是联军司令部体制。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700030001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -548,7 +548,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 韩联社首尔12月27日电 朝鲜媒体按照“韩朝敌对的两个国家”路线，删除已故最高领导人金正日纪录片中涉及“祖国统一”的表述，以及韩国、韩半岛相关镜头。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_04_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_04_i_P4.jpg&q=75"></div>
 
 图为2012年制作的金正日纪录片原版中出现的韩半岛地图（红圈）。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -556,7 +556,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 包含韩国及韩半岛地图的镜头也未出现。原版纪录片中曾出现叠加导弹、雷达、舰艇等图像的韩国地图、金正日身后大型地球仪以红色标示的韩半岛，以及未标注军事分界线的韩半岛地图等画面，而最新版中这些镜头均被删除。片中还出现朝鲜劳动党机关报《劳动新闻》1993年3月刊登的人民军最高司令命令的版面，其中的“南朝鲜”（韩国）、“韩朝”之类的词汇均被打上马赛克。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/27/ACK20261227000200881_05_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F27%2FACK20261227000200881_05_i_P4.jpg&q=75"></div>
 
 图为朝媒近期播放的金正日纪录片中出现的《劳动新闻》版面对“南朝鲜““韩朝”等表述进行马赛克处理。 朝鲜央视画面截图（图片仅限韩国国内使用，严禁转载复制）
 
@@ -574,7 +574,7 @@ KOSDAQ开盘报730.41点，较前一交易日下跌6.82点。
 
 名义GNI为48.5万亿韩元，为韩国（2717.1万亿韩元）的五十六分之一水平。朝鲜人均GNI同比增长9%，为187.3万韩元，与韩国（5257万韩元）相差27.1倍。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714240004200_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121714240004200_P4.jpg&q=75"></div>
 
 资料图片：12月16日，朝鲜平安北道宣川郡的轻工业工厂和综合服务中心竣工。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -698,7 +698,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312440001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
@@ -710,7 +710,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_01_i_P4.jpg&q=75"></div>
 
 三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
 

@@ -1,3 +1,13 @@
+### Beau Greaves: History-making darts player aiming for world title
+
+*2026-12-28 11:04*
+
+Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?
+
+標籤：Sports
+
+
+---
 ### Are Kurdish gains unraveling across the Middle East?
 
 *2026-12-28 10:14*
@@ -32,7 +42,7 @@ From companionship and sensory satisfaction to sexual arousal, DW looks at the s
 
 *2026-12-28 08:53*
 
-Neighbors reported being woken by a loud bang before dawn in the western German city of Leverkusen. Emergency crews pulled one person alive from the rubble and evacuated two neighboring buildings.
+Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.
 
 標籤：News
 
@@ -185,16 +195,6 @@ A helicopter carrying equipment for a hydropower project crashed in Nepal's nort
 Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.
 
 標籤：World
-
-
----
-### Israel kills Hezbollah chief of staff in strike south of Beirut
-
-*2026-12-27 06:17*
-
-In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.
-
-標籤：News
 
 
 ---

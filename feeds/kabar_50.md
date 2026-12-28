@@ -2,7 +2,7 @@
 
 *2026-12-28 16:40*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/What_h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/What_h.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 （比什凯克，12月28日，卡巴尔通讯社） 据卡巴尔通讯社报道，从投资活跃度动态看，吉尔吉斯斯坦正以加快的速度吸引外资进入大型发展项目。据专家评估，正在发生的变化确实巨大：仅过去5至6年，共和国建成和创造的项目就超过此前三十年。
 
@@ -140,7 +140,7 @@
 
 *2026-12-28 16:36*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/luch_c.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/luch_c.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 据卡巴尔通讯社报道，吉尔吉斯斯坦国家投资署署长拉夫尚别克·萨比罗夫在卡巴尔通讯社新闻发布会上表示，国家投资署AI助手运行首月发现30多名潜在投资者，总兴趣金额超过3亿美元。
 
@@ -160,7 +160,7 @@
 
 *2026-12-28 16:31*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/images_LcwzerQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/images_LcwzerQ.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 （比什凯克，12月28日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦总统下属国家投资署署长拉夫尚别克·萨比罗夫在卡巴尔通讯社新闻发布会上表示，该署跟进183个投资项目，总价值426亿美元。
 
@@ -180,7 +180,7 @@
 
 *2026-12-28 16:34*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/3_r5D4wMV.2e16.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/3_r5D4wMV.2e16.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 （比什凯克，12月28日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦总统下属国家投资署署长拉夫尚别克·萨比罗夫在卡巴尔通讯社新闻发布会上表示，2026年1月至11月，国家投资署收到106份投资者诉求。其中约60%涉及行业问题、土地关系和处于司法审理阶段的纠纷。
 
@@ -222,7 +222,7 @@
 
 *2026-12-28 16:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/2_wtSY.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/2_wtSY.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 （比什凯克，12月28日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯水文气象局发布了12月28日至1月3日比什凯克和吉尔吉斯斯坦各地区天气预报。根据预报，新年期间首都预计逐步转暖。
 
@@ -410,7 +410,7 @@
 
 *2026-12-22 17:18*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/image__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦经济在年末继续呈现稳定增长。2026年前11个月，国内生产总值增长10.2%，关键发展指标已连续四年保持两位数增长。
 
@@ -1182,7 +1182,7 @@
 
 *2026-12-22 08:13*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/image__zMCPlwN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 （比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦拥有可使其成为中亚主要山地滑雪旅游目的地之一的自然条件。漫长的冬季、高山景观和雪坡为行业发展奠定了基础，而新度假区建设、数亿美元投资和交通基础设施现代化正逐步将这一潜力转化为实际项目。
 
@@ -1272,7 +1272,7 @@
 
 *2026-12-21 17:08*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__z5kIK3D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn.kabar.kg/media/images/image__z5kIK3D.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg"></div>
 
 （比什凯克，12月21日，卡巴尔通讯社） 据卡巴尔通讯社报道，英国刊物《独立报》发表了记者劳拉·米勒的文章，介绍吉尔吉斯斯坦的旅游潜力、游牧遗产和第六届世界游牧民族运动会。该材料基于作者对这个国家为期10天的旅行撰写。
 

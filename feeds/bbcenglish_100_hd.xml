@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T10:28:26+00:00</updated>
+  <updated>2026-12-28T11:09:35+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo"/>
     <summary>In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.</summary>
     <published>2026-12-28T09:35:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1wweylqrpvo</id>
+    <title>UK should condemn US strike on Cuba as illegal, says senior Labour MP</title>
+    <updated>2026-12-28T11:09:35+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump said on Monday that the US carried out a "precision strike" on Cuba.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo"/>
+    <summary>Trump said on Monday that the US carried out a "precision strike" on Cuba.</summary>
+    <published>2026-12-28T11:09:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o</id>
@@ -161,16 +171,6 @@
     <published>2026-12-28T07:20:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck877d4jv8rxo</id>
-    <title>The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'</title>
-    <updated>2026-12-28T06:26:54+00:00</updated>
-    <content type="html"><![CDATA[<p>A first look at what is dominating Monday's front page headlines.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck877d4jv8rxo"/>
-    <summary>A first look at what is dominating Monday's front page headlines.</summary>
-    <published>2026-12-28T06:26:54+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro</id>
     <title>'I'm not a size 10!' - Your rights to return Christmas presents</title>
     <updated>2026-12-28T09:25:52+00:00</updated>
@@ -181,6 +181,16 @@
     <published>2026-12-28T09:25:52+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1dv22z4q6po</id>
+    <title>Dog attack victim meets doctor who saved her sight</title>
+    <updated>2026-12-28T07:06:58+00:00</updated>
+    <content type="html"><![CDATA[<p>Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1dv22z4q6po"/>
+    <summary>Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.</summary>
+    <published>2026-12-28T07:06:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqd01k5xle15o</id>
     <title>I was love-bombed and stalked on Snapchat</title>
     <updated>2026-12-28T06:18:58+00:00</updated>
@@ -189,6 +199,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cqd01k5xle15o"/>
     <summary>Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.</summary>
     <published>2026-12-28T06:18:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/cqj9914kk88ko</id>
+    <title>Indian-administered Kashmir sees heaviest snowfall in a decade</title>
+    <updated>2026-12-28T10:32:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cqj9914kk88ko"/>
+    <summary>Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.</summary>
+    <published>2026-12-28T10:32:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw5yy4l24873o</id>
@@ -209,36 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"/>
     <summary>Simon Harris says the Irish government will step up its planning for unification in the new year.</summary>
     <published>2026-12-27T18:22:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo</id>
-    <title>Ruth Jones rules out return of Gavin and Stacey to screens</title>
-    <updated>2026-12-27T15:45:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo"/>
-    <summary>Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.</summary>
-    <published>2026-12-27T15:45:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq788x74yjz2o</id>
-    <title>Record Himalayan snow and rain raises threat of avalanches and landslides</title>
-    <updated>2026-12-27T22:37:54+00:00</updated>
-    <content type="html"><![CDATA[<p>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq788x74yjz2o"/>
-    <summary>At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.</summary>
-    <published>2026-12-27T22:37:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqm223kp3py8o</id>
-    <title>Trump says he plans to ban US cash transfers to Somalia</title>
-    <updated>2026-12-27T21:44:15+00:00</updated>
-    <content type="html"><![CDATA[<p>The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqm223kp3py8o"/>
-    <summary>The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.</summary>
-    <published>2026-12-27T21:44:15+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3n0019vj08do</id>
@@ -321,16 +311,6 @@
     <published>2026-12-28T07:15:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko</id>
-    <title>Who has made Troy's Premier League team of the week?</title>
-    <updated>2026-12-27T23:56:04+00:00</updated>
-    <content type="html"><![CDATA[<p>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko"/>
-    <summary>After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?</summary>
-    <published>2026-12-27T23:56:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo</id>
     <title>'Player farming' and loyalty bonuses - inside football's loan market</title>
     <updated>2026-12-28T08:46:22+00:00</updated>
@@ -339,5 +319,15 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo"/>
     <summary>Loans have become big business for clubs in the Premier League.</summary>
     <published>2026-12-28T08:46:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo</id>
+    <title>From the sublime to the ridiculous - the A to Z of Scottish football in 2026</title>
+    <updated>2026-12-28T10:48:42+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo"/>
+    <summary>BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.</summary>
+    <published>2026-12-28T10:48:42+00:00</published>
   </entry>
 </feed>

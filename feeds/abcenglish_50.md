@@ -1,4 +1,4 @@
-### Breaking: Two dead, one critical after jet ski hits swimmers at Melbourne beach
+### Two dead, two injured after jet ski hits swimmers at Melbourne beach
 
 *2026-12-28 08:15*
 

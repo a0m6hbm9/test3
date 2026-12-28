@@ -1,230 +1,220 @@
-### 中国广西学者期待越桂双方依托澜湄合作平台深化人文交流
+### 以自动导引运输设备实现智慧口岸新突破
 
-*2026-12-28 13:08｜Nhan Dan Online*
+*2026-12-28 17:55｜Nhan Dan Online*
 
-越南政府总理黎明兴正在应邀赴华出席澜湄合作第五次领导人会议。值此之际，中国广西民族大学东南亚语言文化学院越南语系主任陈海丽博士、副教授接受了越南《人民报》驻华记者的专访，表示期待广西依托澜湄合作平台深化与越南的人文交流。
+智能导引车（IGV）在友谊国际口岸投入试运行，标志着谅山省智慧口岸试点建设方案取得新进展。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3G22uQm2TmaND9r3JIvEaBtHMAWPG_D1ouz1FVF4BtMA/261228-tran-hai-le.jpg.webp?w=800&ssl=1&quality=75"></div>
+除了在进出口货物运输方式方面实现创新外，这也是贯彻落实越共中央政治局关于推动科技发展、创新和国家数字化转型实现突破的第57-NQ/TW号决议精神，在应用科学技术、推动数字化转型、提升通关能力方面迈出的具体步伐。
 
-谈及十年来澜湄合作取得的成果以及越南在这一机制中的角色和作用时，陈海丽认为，澜湄合作已成为中国与湄公河国家共谋发展、共促安全、共筑友谊的重要平台。
+12月10日晚，越南同登—谅山口岸经济区管委会与中国广西壮族自治区口岸办公室联合在友谊（越南）—友谊关（中国）国际口岸1119—1120号界碑区域的货运专用通道，启动首次夜间智能导引车（IGV）通关试运行。
 
-第一，塑造共商共建共享的次区域合作新模式。十年来六国共同建立了包括领导人会议、外长会、高官会、联合工作组会在内的多层次、宽领域合作架构，并设立水资源、环境、农业、青年交流、综合执法安全等多个合作中心作为支撑平台，推动高层沟通常态化，使各国达成的共识能够高效落地。
+活动中，7辆45英尺标准IGV在智慧口岸4条车道内，从Km0分界线向越南一侧约50米范围内，运送电子元器件、地板垫层、新集装箱箱体等货物。试运行预计持续约3个月，每日运行时间为18时至20时。
 
-第二，澜湄合作聚焦务实合作，持续夯实民意根基。六国围绕政治安全、经济可持续发展、社会人文三大支柱，在基础设施联通、农业发展、水资源等领域协商合作，助力沿岸国家减贫发展，缩小区域发展差距，澜湄合作专项基金已支持逾千个“小而美”项目，像“丰收澜湄”“光明行”等，精准对接普通民众最直接、最现实的生产生活需求。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fXsiJZjRIplAPQeyTrun_H%2F2.jpg.avif&q=75"></div>
 
-第三，推动区域从共同发展迈向共同现代化。六国不仅注重基础设施建设等传统领域，还积极向数字经济、绿色低碳、网络安全、智慧口岸等新兴领域合作拓展，为次区域长远发展注入新动能，推动澜湄合作实现从1.0版本向2.0版本提质升级。
+中方智能导引车驶入越南边境一侧。（国达 摄）
 
-陈海丽强调，越南是澜湄合作不可或缺的重要参与者，发挥着独特的协调与推动作用。首先，越南依托区位优势积极参与跨境经贸、水利、农业等务实合作；其次，越南充分发挥了中等国家的作用，以自身经济的高增长为区域合作注入新动能。
+IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物。货物由IGV运至集结地点后，再转装至短驳车辆运往越南一侧货场。
 
-对于越南政府总理黎明兴率团来华出席会议，陈海丽表示，此次来华出席会议，是黎明兴总理就任后首次访华，兼具双边与多边双重意义，也是在中国—东盟自贸区3.0版升级议定书生效之后中越间的一次互动，体现了越方对中越关系及深化澜湄合作机制的高度重视。
+同登—谅山口岸经济区管委会副主任黄越东表示，这是检验两国职能部门和企业在技术方案、提前共享申报数据、车辆调度以及货物查验监管等全流程协同配合能力的重要契机。
 
-在双边层面，越方将借此梳理高层共识落实进展，特别是越共中央总书记、国家主席苏林于2026年4月中旬对华进行国事访问取得的成果；并确定2027年合作重点，从而进一步巩固中越两国间的政治互信，推动按照“六个更”总体目标构建具有战略意义的中越命运共同体。本次高层会晤有利于巩固中越之间的政治互信，协调经贸、边境、人文、旅游等领域事宜，凝聚合作共识。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dnL1T4i49X6EXaM_RZkyo8%2F3.jpg.avif&q=75"></div>
 
-在多边层面，越南将同中国及其他成员国一道，共同深化互联互通、产业链供应链、数字经济、智慧口岸建设和绿色发展等领域合作，增强区域发展的内生动力和抗风险能力，推动区域繁荣发展。
+中方技术人员使用无线设备操控智能导引车。（国达 摄）
 
-作为从事越南语言文化研究与教学的从业者，陈海丽博士、副教授十分看好广西依托澜湄合作平台深化与越南的人文交流。她认为，广西是中国唯一与越南既有陆地接壤又有海上通道的省份，是中国面向东盟的前沿枢纽，在澜湄合作中承担着重要的桥梁作用。根据2026年4月17日发表的《中越联合声明》，2026-2027年为“中越旅游合作年”，在2026年的基础上，广西与越南的人文交流将会更上一个新台阶。对此，陈海丽提出四点建议：
+黄越东副主任说：“目前，友谊国际口岸区域的通关能力约为每昼夜1200辆次。我们预计IGV投入运行后将提升至每昼夜3000至5000辆次，从而最大限度缩短等待时间并降低物流成本。同时，国家管理工作也将实现全面数字化，确保通关畅通。”
 
-第一，持续深化人才联合培养。依托广西高校越南语专业和东盟研究平台，继续扩大双向留学生、师资互访规模，搭建中越青年学者对话平台，培养通晓语言、熟悉区域国情的复合型人才，为澜湄合作储备人文沟通力量。
+为确保夜间运行安全，边防、海关及相关单位已部署力量，引导、调度车辆，全程监管集装箱运输和换装作业，并按规定严格查验货物。
 
-第二，丰富文体旅融合载体，拓宽民间交往场景。国之交在于民相亲。广西可依托“广西三月三 八桂嘉年华”等民族节庆平台，嵌入跨境体育互动场景；在中越跨境足球友谊联赛、跨境马拉松、青少年篮球赛等体育赛事基础上，形成“节庆+常设联赛”双轨互动局面，推动广西与越南文体旅深度融合发展；同时利用好平陆运河通航契机，拓展水上文旅、沿江联海文化体验新空间，丰富广西与越南民众文化交流活动。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eiGI75Z-5iPOjIX4Pi-OlQ%2F4.jpg.avif&q=75"></div>
 
-第三，让中越“红色研学之旅”走深走实。2025年4月，习近平总书记与苏林总书记共同启动了“越南青年来华红色研学之旅”项目。‌‌中越两国不断整合中越红色文化资源，联合开发跨境红色研学线路，增进两国青年历史共情。
+越方车辆进入现场进行换装作业。（国达 摄）
 
-第四，创新数字人文传播方式。借助微短剧、短视频等新兴媒体平台，把中国的优质文旅创意、数字文旅技术在广西集成，与越南及东盟国家共享，拉近中越两国民众尤其是年轻人的距离，共同讲好中越友好故事。（完）
+友谊国际口岸边防屯屯长裴廷中上校表示：“在试运行前，我们已配合省公安厅消防警察力量演练可能发生的各类情况。今后，单位将继续完善预案，全力保障安全与治安”。
 
-標籤：中国、澜湄合作、广西民大、陈海丽、'中国、陈海丽'
+企业方面，友谊春刚股份公司总经理阮氏凤表示，公司已做好人力准备，投资短途专用车辆及标准集装箱正面吊，并主动配合制定智慧口岸进出口流程。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fCiDXzGy1H-dWwVxtN-gUq%2F5.jpg.avif&q=75"></div>
 
----
-### 越南航空在2027年元旦假期增加胡志明市—奠边航线航班
+越中两国边防力量商定安全保障方案。（国达 摄）
 
-*2026-12-28 13:05｜Nhan Dan Online*
+阮氏凤分享道：“除优化现有基础设施外，我们重点加大技术投入，以提升货场作业能力。目前企业已完成数字化转型，掌握了全部运营数据，正推进人工智能（AI）的应用，实现工作流程自动化。”
 
-为配合奠边省招商引资、发展旅游，特别是在该省举办迎接2027年新年樱花节系列活动期间，越南国家航空（Vietnam Airlines）决定于2027年1月1日增加胡志明市—奠边航线航班。
+此外，谅山省科学技术厅副厅长陈友江表示，服务于智慧口岸管理的数据互联共享总体方案正在征求省内各部门意见，并将于12月15日前提交中央各部委，力争于12月内发布，为相关单位和企业开展实施工作提供依据。
 
-此前，12月25日，越南国家航空驻奠边办事处代表通报，该航司将于2027年1月3日恢复胡志明市—奠边—河内—胡志明市环线航班，具体时刻如下：8时从新山一国际机场起飞，预计10时20分抵达奠边机场；
+按照谅山省部署，智慧口岸试点建设方案力争于2027年第一季度正式运行。在IGV试运行结束后，该省将继续配合中方完善基础设施、技术条件、业务流程及协调机制。
 
-随后，奠边—河内航段于11时起飞，12时抵达内排国际机场；12时40分从内排国际机场起飞，预计14时55分抵达新山一国际机场。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eAliFcaHiC2PhoNh8i_A0S%2F6.jpg.avif&q=75"></div>
 
-12月26日，越航决定于2027年1月1日增开一班胡志明市—奠边航班，具体时刻为：预计8时从胡志明市起飞，10时20分抵达奠边机场。
+中方智能导引车返回边境一侧。（国达 摄）
 
-越南国家航空于2027年1月1日增开胡志明市—奠边航线航班是一项务实举措，体现了该航司与奠边省携手招商引资、吸引游客、发展旅游业的积极行动。
+谅山省在推进智慧口岸试点建设方案过程中采取的具体举措，是贯彻落实越共中央政治局2024年12月22日关于推动科技发展、创新和国家数字化转型实现突破的第57-NQ/TW号决议精神的生动体现。同时，这一新模式将为谅山省提升其在跨境物流与贸易网络中的地位奠定基础，为国家经济发展作出切实贡献。（完）
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fyIcV7yJyD9W5FV48hupAX/1-9741.jpg.avif?w=800&ssl=1&quality=55"></div>
-
-奠边省已做好各项准备，迎接游客前来参观、体验樱花节。（黎兰 摄）
-
-据《人民报》此前报道，2027年1月1日至4日，奠边省将在花岛举办樱花节，推出多项丰富多彩的文化、体育和旅游体验活动。
-
-其中亮点包括2027年迎新系列活动、《前锋报》奠边探索马拉松赛，以及在奠边省芒丰社花岛举办的日本文化与美食体验活动。
-
-为欢迎游客到访奠边，1月1日，奠边省将举行迎接新年首个航班和首批新年游客的仪式。（完）
-
-標籤：奠边省、越南航空、樱花节、航班、新年游客、'奠边省、新年游客'
+標籤：''
 
 
 ---
-### 大叻花节期间悠闲漫步春香湖畔
+### 以色列友人高度评价胡志明主席的和平思想与历史遗产
 
-*2026-12-28 11:52｜更新：2026-12-28 13:07｜Nhan Dan Online*
+*2026-12-28 16:57｜更新：2026-12-28 17:55｜Nhan Dan Online*
 
-周末的傍晚，我不紧不慢地漫步于林同省大叻花节期间风景如画的春香湖畔。高原特有的清冷阳光下，游人悠然漫步，赏花、拍照，享受片刻宁静与惬意。
+越南驻以色列大使馆12月27日举行纪录片《胡志明——构建和平文化之旅》展映活动并举办胡志明主席专题研讨会，旨在向以色列友人更广泛、深入地介绍越南人民敬爱的领袖胡志明主席的生平、革命事业、思想与文化遗产。
 
-在2026年第十一届大叻花节期间，环绕春香湖漫步一周，我更加真切地感受到这座“万花之城”的蓬勃生机。这里是大自然赋予秀丽风光和温和气候的土地，也是艺术创意的空间，更是一座天然的“大型影视拍摄基地”。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5fTCobensoT1T62QOLpJvAf3a5DrTBbqXpCd19HMz4mF82gKRGwKB4Hg56Ot2W8qYwwyK3ZxBKHcvZp9WJUfdXOgp7dGgzDgtHy_743toWsUFQzLQJ-1k9cWo8dJMvyWn%2Fvnanet-potal-ban-be-israel-danh-gia-cao-tu-tuong-hoa-binh-va-di-san-cua-chu-tich-ho-chi-minh.jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_S0Uajg76LqjHEsXV9owYkeQ7eLTZ5qgOcH71XJjh1u/2.jpg.avif?w=800&ssl=1&quality=75"></div>
+据越通社驻特拉维夫记者报道，越南驻以色列大使阮奇山强调，胡志明主席不仅是越南民族的领袖，也是在世界争取民族独立、自由与和平斗争运动中具有深远影响的人物。他的一生与事业充分体现了渴望独立、人文精神、热爱和平以及尊重各民族的崇高情怀。本次活动有助于进一步增进越南与以色列两国人民之间的相互了解与友好情谊。
 
-2026年第十一届大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
+该纪录片运用珍贵历史影像资料，生动刻画了越南争取民族独立的奋斗历程，突出展现了胡志明主席的和平思想、和睦精神与仁爱之心。影片强调，和平与民族独立、自决权以及相互尊重紧密相连。
 
-大叻是鲜花之城、松林之城、雾霭之城，也是爱情的天堂。大叻人温和、优雅、热情好客。今天，漫步在花节期间的街头，往昔花季的记忆不禁涌上心头。从前，花农们在寒冷的晨雾中披星戴月、早起晚睡，精心守候，只为让一朵朵承载生计的鲜花恰逢节庆和春节如期绽放。渐渐地，河东、万成、泰番、多成、多善等传统花村相继形成，高科技花卉种植区也不断发展。“大叻花卉”品牌获得保护，声名远播，为美化从乡村到城市居民的生活增添了亮色。
+以色列共产党对外委员会主席丽姆·哈赞（Reem Hazan）高度评价胡志明主席是杰出的革命家、越南共产党和越南国家的缔造者，同时也是民族解放运动的导师。她强调，胡志明思想将民族解放与社会解放有机结合，创造性地将理论运用于越南革命实践。她认为，越南的历史充分证明，一个目标坚定、团结一心并获得国际支持的民族，完全能够化解力量对比上的不利条件，最终赢得胜利。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWyIRGbLxKaRQcmI7ktKmgw0eQ7eLTZ5qgOcH71XJjh1u/3.jpg.avif?w=800&ssl=1&quality=75"></div>
+以色列—越南友好协会主席埃亚尔·布维尔斯基（Eyal Buvilski）回顾了1946年夏天胡志明主席与以色列国父大卫·本-古里安在巴黎的历史性会晤。他由衷敬仰胡志明主席的人格风范和思想遗产，尤其钦佩他对和平的执着追求、友好宽容的精神以及“越南人的生命与法国人的生命同样宝贵”这一充满人道主义精神的深刻理念。
 
-大叻林园坊泰番花村的农户在收获季节绽放笑容。（宝文 摄）
+在由阮奇山大使主持的研讨交流环节中，与会代表围绕和平、独立自主、国际团结思想以及胡志明遗产的时代价值展开深入探讨，一致强调对话、尊重差异以及各民族间合作的重要意义。
 
-如今的大叻，花既是风景，也是生计，更是城市特色和文化标识。花卉所承载的非物质文化内涵，融入有形文化之中，成为音乐与诗歌的灵感源泉。有些地方让人铭记的是巍峨的山峦、奔流的河川、著名的旅游景点，或是某个历史里程碑、历史事件。而大叻似乎是因花而被人们铭记。因此，人们称它为“万花之城”。
+此次活动是一次富有意义的文化外交实践，有助于向以色列友人宣传推广越南的国家形象、风土人情与历史文化，进一步密切两国间的友好联系。（完）
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW_qVJ4GFwGpCISCPqFEnqvIeQ7eLTZ5qgOcH71XJjh1u/4.jpg.avif?w=800&ssl=1&quality=70"></div>
-
-大叻，往昔的樱花季。（宝文 摄）
-
-在大叻，岁月以花季为刻度。新春伊始，便是樱花季，粉中透紫的花朵魅力十足，吸引着八方游客纷至沓来。三四月间，蓝花楹为古老的街道换上新颜。深秋时节，肿柄菊染黄山坡和丘陵。初冬，珍珠相思依偎在飞瀑旁，粉红草铺展于草原和山坡之间······这些花卉是大自然的馈赠，无须人工栽培，也总会如期绽放。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW2mMvB9Z2ihQ3u78sxEGBGgeQ7eLTZ5qgOcH71XJjh1u/5.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-一双双勤劳的双手，精心凝聚“土地之精华、天地之芬芳”，共同打造“万花之城大叻”品牌。（宝文 摄）
-
-还有另一类花，并非随着大自然的时令如期绽放，而是由人们亲手培育，在山坡上绵延的花园和一座座温室里常年盛开：玫瑰、菊花、康乃馨、百合、非洲菊、蝴蝶兰以及数百种其他花卉。大叻之所以被称为“万花之城”，正是因为如此：其中，“非物质”部分源自大自然，“物质”部分则凝聚着一代又一代高原花农的辛勤耕耘。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3VkctZbdgNpE_qjYH63ZSoeQ7eLTZ5qgOcH71XJjh1u/6.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-花节期间的大叻高原城市韵律。（宝文 摄）
-
-往昔的花季绵延不绝。春香湖畔，不知从何处忽然传来一段旋律：“聆听暮色降临梦幻之城······”歌声悠扬，饱含深情。松树荫下，伴着大叻那令人怀念的缤纷花色，一位外国游客在石凳旁驻足休憩；湖畔的绿草坪上，一位年轻姑娘静静地坐着读书······
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWxDfKzfNGBRpvln2i68Ma3seQ7eLTZ5qgOcH71XJjh1u/7.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-大叻花节期间，春香湖畔的傍晚。（宝文 摄）
-
-我依然缓步前行。这里是格贺族、占族的文化空间，回荡着竹筒琴T’rưng的悠扬旋律、锣铮声、笛声、鼓声和扇舞。这里也是小提琴、吉他等乐器交织的艺术空间。在高原清冷的阳光下，还能听到来自京北地区的连兄、连姐在这片绿色高原安家创业后带来的官贺民歌。正因如此，音乐家武铁才创作出《在高原聆听官贺曲》这首乐曲，以悠扬旋律抒发对这片红土地的深深眷恋。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u/9.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-大叻花节期间，春香湖畔响起官贺民歌。（宝文 摄）
-
-12月下旬，春香湖畔披上了花节的绚丽盛装。精心布置的花卉景观和微缩艺术景观，在青翠的松林、草木和高原城市特色建筑的映衬下竞相绽放。夕阳西斜，鸟儿在湖面上空翩翩飞翔，女士们身着缤纷花衣，盛装参加花节······高原城市车水马龙，游人如织。然而，这里也有宁静悠远、令人怀旧的空间。或许，正是大自然与文化的“美妙联姻”造就了大叻独特的城市风貌！
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2V1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-花节期间的春香湖畔。（宝文 摄）
-
-20世纪初来到大叻的法国人曾赠予这座城市一句寓意深远的格言：“为一些人带来欢乐，为另一些人带来清凉”（Dat Aliis Laetitiam Aliis Temperiem）。来到大叻，似乎每个人都会不知不觉融入这里的生活方式。从漫步者的脚步节奏，到言谈举止，再到咖啡馆里的坐姿、招呼结账的方式，一切都显得从容而缓慢。慢，却不拖沓，这正是大叻人的独特之处。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-花节期间的高原城市之夜。（宝文 摄）
-
-游人依然络绎不绝地前往春香湖畔各处艺术花卉景观打卡。今年，花卉景观和微缩艺术景观分布在多个地点，串联成一条供市民和游客观赏的游览路线。每处景观都独具特色，将色彩、造型、材质与高原地区特色花卉品种巧妙结合。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-第十一届大叻花节期间，春香湖畔的微缩艺术景观。（宝文 摄）
-
-与往届花节不同的是，第十一届大叻花节的微缩艺术景观中增添了帆船、火龙果以及来自林同省蔚蓝海滨地区的各种“元素”；既有以花蜜精心酿制的蜂蜜罐，也有飞机腾空起飞的象征图案······这展现了这片汇聚高原、中游和沿海三大生态区域的土地充满希望的发展新征程，也体现了从莽莽群山、万花之城到蔚蓝海洋的无缝连接，共同奏响新发展征程上的“林同——绿色交响曲”。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vsrt8-TLMTbAeDPYM-cMI-/13.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-春香湖畔展示的林同省特色产品象征元素。（宝文 摄）
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VusMX3bwEXvvBiB3Pa6ytL/14.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-与往届花节不同的是，第十一届大叻花节的微缩艺术景观中增添了帆船、火龙果以及来自林同省蔚蓝海滨地区的各种“元素”（宝文 摄）
-
-在各个展区，鲜花被精心布置成层次丰富、造型柔美、优雅绚丽且令人印象深刻的艺术作品。粉、黄、紫、白等色彩交相辉映，营造出一个个引人入胜的观赏空间。每一处景观的背后，都凝聚着花农、花卉艺术家和生产单位的精心打造。从常见花卉到新品种，各类鲜花共同讲述着这片土地悠久的花卉种植传统，展现了鲜花如何成为当地生活、文化和城市特色的重要组成部分。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vhd1LK2UN6OalP0WdfKXe3/16.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-凝聚着大叻一个个花季精华的蜂蜜罐。（宝文 摄）
-
-大叻自古以来便是一座花园城市，花园与街巷交融相映。蜿蜒起伏的道路、环绕城区的片片花园，簇拥着一幢幢宁静安详的民居。加之清新宜人的气候，大叻农民的形象为这座高原山城增添了独特的色彩。同样是常年与草木田园为伴的农耕生活，但他们身上始终透着一份自在与从容，仿佛从未经历过辛劳。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc/17.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-春香湖畔的艺术花卉空间。（宝文 摄）
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VgRW6XxgZLU7evsopCpqMK/18.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-外国游客体验大叻花节。（宝文 摄）
-
-对许多人而言，只有在微凉的天气里品尝一杯咖啡，了解当地特色产品，聆听花卉种植业的故事，并与那些打造大叻—林同农产品品牌的人们交流，才能让大叻之行更加圆满。这些体验让旅游行程从欣赏自然风光延伸至探寻当地生活、文化和社区生计。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2UDtA8fUJSR4x6jt0xjMAwL/19.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-2026年第十一届大叻花节以“大叻——花色与音乐的交响”为主题。或许，这一主题将“万花之城大叻”的品牌形象与联合国教科文组织创意音乐之城的主题相结合，同时将花节的“辐射范围”拓展至三大区域——莽莽群山、万花之城和蔚蓝海滨，共同奏响新发展征程上的“林同——绿色交响曲”。
-
-夕阳西下，春香湖呈现出温婉柔美的景致。花节期间，环湖漫步，邂逅缤纷花色与艺术情怀。花节落幕后，花卉景观或许会陆续撤去，但这座山城的“心脏”、松涛阵阵的林荫道路，以及漫步万花之城的悠然步履或许将永远留存在每个人的记忆中。（完）
-
-標籤：越南、大叻、大叻花节、春香湖、旅游目的地、'越南、旅游目的地'
+標籤：以色列友人、胡志明主席、和平思想、历史遗产、'以色列友人、历史遗产'
 
 
 ---
-### 自2027年1月1日起越南商品与服务增值税税率恢复至10%
+### 顺化系列迎新活动精彩纷呈2027顺化艺术节即将启幕
 
-*2026-12-28 11:52｜更新：2026-12-28 13:02｜Nhan Dan Online*
+*2026-12-28 16:48｜更新：2026-12-28 17:55｜Nhan Dan Online*
 
-越南财政部日前发文要求税务局、海关局做好通知、宣传及组织落实工作，自2027年1月1日起将此前享受2%减税政策的商品和服务增值税（GTGT）税率由8%恢复至10%。
+顺化市文化、体育与旅游局12月26日表示，为迎接2027年新年，顺化市将举办一系列丰富多彩的文化艺术活动，同时拉开2027顺化艺术节的序幕。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3KRrmqPEZZBnbAtW1LXT9hr52LsSanENGOsUneYXivrw/003a-1044.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI5CsSXZ04HkbSC7jjwi4EKJ_qCQ0WvAxDacU64z4HPug%2Fdu-lich.jpg.webp&q=75"></div>
 
-根据公文，税务机关、海关机关及相关单位须主动向纳税人通报2%增值税减税政策即将结束的信息；同时加大宣传、指导与支持力度，协助各组织、企业、个体工商户及个人严格遵守关于纳税申报、税额计算、电子发票使用及相关义务的各项规定。
+“迎接2027新年倒计时”文艺晚会12月31日晚将在顺化市文化体育广场举行，主题为“百声问候迎新春，万般情谊紧相连”。晚会融合大型音乐演出与电子舞曲（EDM），以越南春节走亲访友的传统习俗为灵感，将顺化文化特色与现代音乐、舞台艺术相结合，展现亲情、代际交流和邻里守望的温暖情谊，为市民和游客带来一场充满青春活力的迎新盛会。
 
-主动更新政策信息、提前做好发票与凭证系统准备并严格按规定执行税率，将有助于企业和个体工商户在政策过渡期间最大限度减少差错，确保自2027年初起纳税义务顺畅履行。
+2027年1月1日，顺化艺术节组委会将在顺化皇城午门举行2027顺化艺术节发布仪式，并重现阮朝颁朔礼，即颁发新年历书的宫廷仪式，让公众和游客近距离感受阮朝宫廷文化的独特魅力。
 
-此前，根据越南国会2025年6月17日颁布关于下调增值税的第204/2025/QH15号决议，自2025年7月1日至2026年12月31日止，对适用10%税率的商品和服务类别实施下调2个百分点的增值税减税政策（部分不适用减税政策的商品和服务类别除外）。
+顺化艺术节2027将继续采用“四季节庆”模式，全年推出各具特色的文化艺术活动，让市民和游客在不同季节感受古都的文化魅力与遗产价值。
 
-具体而言，享受减税的商品和服务包括根据第48/2024/QH15号《增值税法》第9条第3款规定适用10%税率的品类，其税率下调至8%。
+春季艺术节以“古都之春”为主题，于1月至3月举行，重点展示宫廷礼仪、传统节庆和特色民俗活动；夏季艺术节以“皇城璀璨”为主题，于4月至6月举行，主要活动包括“梦幻皇宫”、2027年越南传统手工艺精华节、顺化国际艺术节周和顺化国际灯光节。
 
-不适用减税政策的类别包括：电信；金融、银行、证券及保险活动；房地产经营；金属制品；采矿产品（煤炭除外）；以及需缴纳特别消费税的商品和服务（汽油除外）。
+秋季艺术节以“顺化秋韵”为主题，于7月至9月举行，将推出文化、艺术、体育和遗产体验活动，包括顺化国际音乐与遗产周、“顺化奥黛”周、顺化体育节和顺化国际武术节。
 
-减税政策的结束意味着此前按规定适用8%税率的商品和服务，将依据第48/2024/QH15号《增值税法》第9条第3款的规定恢复适用10%的税率。这是严格按照国会已决定之减税政策期限执行的正常调整，并非出台新的增值税加税政策。其他税率及不适用减税政策的情形将继续依照现行增值税法律法规执行。（完）
+冬季艺术节以“顺化之冬”为主题，于10月至12月举行，主要活动包括庆祝越南文化日、越南文化遗产日系列活动以及顺化国际茶叶节。
 
-標籤：2027年1月1日、商品、服务、增值税、10%、'2027年1月1日、10%'
+此外，2027年1月1日至3日，顺化市还将在安旧坊光中皇帝纪念碑区举办“槟山——西山豪气”主题活动，纪念阮惠登基称帝、率军北伐并大败清军238周年。
+
+槟山是阮惠登基称帝、改元光忠并率军北伐的重要历史地点。1789年己酉年春，阮惠率军取得玉回—栋多大捷。此次活动旨在缅怀民族英雄光忠皇帝，弘扬爱国传统，激发民族自豪感，同时保护和弘扬历史文化遗产，推动当地文化旅游发展。
+
+顺化市希望借助年初系列活动，营造喜庆热烈的迎新氛围，让市民和游客在欢度新年的同时，进一步感受古都深厚的历史底蕴和独特的文化魅力。（完）
+
+標籤：顺化、2027顺化艺术节、迎接2027新年、顺化皇城、阮朝颁朔礼、光中皇帝、玉回—栋多大捷、文化旅游、'顺化、文化旅游'
 
 
 ---
-### 数据数字化为农业增长注入新动能
+### 广治省加快山区风电开发 完善电力输送网络
 
-*2026-12-28 10:58｜更新：2026-12-28 13:02｜Nhan Dan Online*
+*2026-12-28 16:41｜更新：2026-12-28 17:55｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2_lzyPHkbnwugQVnQu_H_UHkO3i02eaoDnB-9VyY4dbg/01-2708.jpg.webp?w=800&ssl=1&quality=75"></div>
+广治省正加大能源项目招商引资力度，重点推动风电项目及配套输电基础设施向西南部山区布局，发挥当地风能资源优势。
 
-2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUIIDdblIQ4OQdM9p5aODhU5Fh9lgqGblZWsXAWBZuGdPFjOU52T600jMKbYH1V1cVIbagaYrh6Hnm16osEFa4_xATVGR19Qpk6X6FsvKRhw8g%2Fvnanet-potal-tuyen-duong-ven-bien-tinh-quang-tri-tang-toc-ve-dich.jpg.webp&q=75"></div>
 
-越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。
+截至2026年底，全省已有24个风电项目投入商业运行，总装机容量超过1100兆瓦。另有12个项目获批投资主张，总装机容量979兆瓦；14个项目正在办理投资主张审批手续，总装机容量1203兆瓦。仅2026年12月，西南部山区向逢乡就有3个风电项目开工建设，总装机容量122兆瓦，投资总额逾4.66万亿越盾。
 
-另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。
+广治省力争到2030年实现风电规划装机容量4614兆瓦。根据调整后的《第八个电力发展规划》，该省已有30个风电项目、总装机容量2609兆瓦纳入规划，全省规划风电项目增至77个。
 
-在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。
+在加快风电项目建设的同时，广治省正着力破解电力输送瓶颈，加快推进由越南电力集团（EVN）投资的老保—广治2号500千伏输变电工程群。该工程包括老保500千伏变电站及220千伏接入线路、老保至广治2号500千伏开关站输电线路，以及广治2号500千伏开关站及其接入线路。其中，老保变电站规模为2×900兆伏安，老保至广治2号开关站的500千伏输电线路全长约36公里。
 
-全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。
+广治省人民委员会表示，该工程群属于国家重点工程和能源行业重点项目，对完善电力输送网络、提高全省电源项目的电力外送能力具有重要意义，计划于2027年第四季度建成投运。
 
-打通数据堵点 为2027年增长注入新动能
+广治省人民委员会副主席黎德进要求各厅局、地方政府、投资方及有关单位加快项目实施，主动协调解决投资手续、土地、补偿安置和征地拆迁等问题，及时排除困难，确保工程按期推进。
 
-2027年，越南农业与环境部门设定了GDP增长3.8%至4%、出口额达772亿至780亿美元的目标；同时完善国家土地数据库，实现100%专业数据与国家数据中心互联互通，推动农产品交易所投入运营，并提高溯源效果。
+此前，向新220千伏变电站及其接入老保变电站的输电线路已于2021年9月投入运行，为丰辽、丰辉和丰源等风电项目输送电力提供了重要支撑。根据调整后的第八个电力发展规划，另有9个风电项目规划接入向新220千伏变电站。（完）
 
-为实现上述目标，农业部门需要解决与科技、数据共享相关的财务障碍，并优先发展战略基础设施，为协会和企业参与研究、投资绿色生产创造便利条件，实现数据无缝对接。
+標籤：广治省、越南风电、风电项目、长山山脉、向逢乡、老保500千伏输变电工程、第八个电力发展规划、'广治省、第八个电力发展规划'
 
-事实上，不少企业科技解决方案有利于破除现有的“瓶颈”。金种子科技有限责任公司（GST）研发了TrustID解决方案，通过电子日志、语音及定位数据对每批农产品进行识别与溯源。当出现质量问题时，该技术有助于精准定位种植区及生产资料使用过程。
 
-2027—2030年阶段，农业与环境部将为主力出口产业链扩大全流程电子溯源，优先覆盖高风险品类及要求逐批核验的出口市场，将数据与国家数据中心联通。
+---
+### 越南政府总理黎明兴：提升合作联动水平，共同创造价值、共享湄澜合作发展成果
 
-推进土地、种植区、耕作档案、产品数据数字化进程正逐步形成农业同步透明的管理方式，助力提高价值链透明度，提升生产效果和农产品竞争力，为越南农业可持续发展注入强劲动力。（完）
+*2026-12-28 16:37｜更新：2026-12-28 17:55｜Nhan Dan Online*
 
-標籤：数据数字化、农业、贸易顺差、国内生产总值、粮食安全、'数据数字化、粮食安全'
+越南政府总理黎明兴12月28日上午率领越南高级代表团在中国广西壮族自治区桂林市出席湄公河—澜沧江合作（MLC）第五次领导人会议并发表讲话。会议由中国国务院总理李强和泰国总理阿努廷·参威拉军共同主持，柬埔寨首相洪玛奈、老挝总理沙伦塞·贡马西和缅甸总统敏昂莱出席会议。
+
+本次会议以“共启金色新十年，共绘合作新图景”为主题，是湄公河—澜沧江各国领导人共同评估过去十年合作成果、就未来十年的方向和战略愿景达成共识的重要契机。
+
+在讨论未来发展方向时，各国领导人强调，致力于建设湄公河—澜沧江各国和平繁荣的命运共同体，并坚持MLC合作的基本原则，即协商一致、自愿、平等、互利、共同贡献、共同受益，尊重国际法和各成员国法律。会议一致同意加强多领域合作，特别是注重以科学、技术和创新为基础培育新的增长动力，加强供应链互联互通，发展新兴产业，推动绿色转型，适应气候变化，加强灾害管理，提高执法能力，打击跨境犯罪，保障人民安全。
+
+各国领导人还就建设2.0版湄澜合作达成方向共识，提出五大特点：团结与和平、开放与共赢、绿色发展并以创新为动力、不同文明相互借鉴、和平与安宁。
+
+在会议上发表讲话时，越南政府总理黎明兴强调，在第一个十年里，六国已将MLC合作打造成为友好情谊和紧密邻里关系的生动象征，使其成为一个全面合作机制，在多个领域发挥引领作用，为次区域人民和企业带来切实利益，并推动东盟—中国战略伙伴关系发展。
+
+越南政府总理黎明兴强调，未来十年，湄澜合作需要实现重要转变：从开发现有潜力转向共同培育新的发展动力，从加强互联互通转向提升合作联动质量，从协调应对挑战转向主动提升次区域的韧性和承受力。为建设和平、稳定、自强、可持续和繁荣的湄公河—澜沧江区域，黎明兴总理提出三大战略方向：
+
+第一，共同打造以科学、技术和创新为基础，充满活力、联动发展且具有较强竞争力的经济发展空间，重点加强互联互通、掌握核心技术、实现生产能力现代化和提高劳动生产率，建设具有较强韧性的供应链，并打造与东盟各项互联互通计划相衔接的MLC经济发展带。黎明兴总理提出“湄澜优质农产品供应链”倡议，旨在推动从生产到加工各环节按照高标准实现联动，提高农产品附加值和人民收入。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00Ify1DLObTAA_oYUfmE7F2jiBIcl_em1VEQ4Lasjw3vQCeBTz3VFBD10rx3n3kdU5ov8XXgizddHDElSpOLW1Em3S65sdBLcee4tw5n0XBNLcdttqf4sFEyqNV_NmOlO5zqp_3Tc7NBhFIZ2Z75hJ0r2zbeUj3P8izstTamvUzTEi-I-8T6TPyY0CO7dVoQccoLwwswa943RCQJRxMnNtvAW33kYX4Z-jZJ0r3hk5D0bbQQ%2Fvnanet-thu-tuong-trung-quoc-ly-cuong-cung-thu-tuong-le-minh-hung-va-cac-truong-doan-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-chup-anh-chung-anh-ttxvn.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴同与会的各国领导人合影。（图片来源：越通社）</em></p>
+
+第二，共同建设安全、文明、和谐、紧密相连的社会，坚持以人民为中心，将人民作为合作的主体和目标，通过发展人力资源，加强教育、医疗卫生、文化、旅游领域合作，打击跨国犯罪，推动地方合作、民间交流和青年一代之间的联系。为推动这一努力，越南提出“湄澜互联互通之旅”倡议，为六国青年分享发展经验、培育年轻一代对整个流域共同未来的责任意识创造平台。
+
+第三，共同维护湄澜地区长期发展的基础，将水资源安全和可持续发展作为战略优先事项。黎明兴总理强调，MLC合作需要采取全面、跨部门的方式，保障水资源、能源和粮食安全，应对气候变化、自然灾害和疾病，并提高湄公河水资源可持续利用效率。
+
+在MLC合作共同主席职务交接仪式上发表讲话时，黎明兴总理祝贺泰国成功担任2024—2026年期间的共同主席，并表示越南荣幸首次承担这一重要职责，承诺与各成员国携手推动MLC合作不断取得更大成效、更加务实，为各国和地区的发展作出切实贡献。
+
+在担任2027—2028年MLC合作共同主席期间，黎明兴总理表示，越南希望与中国及其他国家重点推进三项优先事项：巩固政治互信基础；加强务实合作，特别是在科学技术、水资源可持续管理和基础设施互联互通领域的合作；以及培育紧密相连的共同体。黎明兴总理强调，应以提升联动水平、共同创造价值和共享发展成果为战略愿景，推动新十年的湄澜合作真正成为团结合作、共同建设和平繁荣共同未来的典范机制。
+
+会议结束时，各国领导人通过了《桂林宣言》、MLC 2.0合作概念文件，以及七项倡议和合作计划，涉及水资源管理、绿色转型和减少碳排放、清洁空气、基于人工智能的数字化转型、产业和供应链合作及营商环境改善、海外公民保护，以及打击跨境犯罪等领域。（完）
+
+標籤：黎明兴、湄澜、湄公河—澜沧江、'黎明兴、湄公河—澜沧江'
+
+
+---
+### 越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议开幕式【组图】
+
+*2026-12-28 14:35｜更新：2026-12-28 17:56｜Nhan Dan Online*
+
+12月28日上午，越南政府总理黎明兴出席在中国广西壮族自治区桂林市举行的湄公河—澜沧江合作领导人会议，并发表了讲话。本次会议的主题为“共启金色新十年，共绘合作新图景”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ6f2KP1ugc3n3wbezJQ3lXc%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-8577.jpg.avif&q=75"></div><p align="center"><em>中国国务院总理李强迎接黎明兴总理前来出席湄公河—澜沧江合作领导人会议。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8BVHCaZ9Q8ljgfOjM0Qr-DCC_FT0AmgdPYjg29umltRA%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-5104.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8EY4723m2IMXQh6C0Hj7YgvwE_7u40IWZL5R1M2OXY1s%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-6056.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ3ifHpB4JKePTQGCbE_bD94%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-806.jpg.avif&q=75"></div><p align="center"><em>湄公河—澜沧江合作第五次领导人会议场景。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiEWePt4WJXjxUR9kGg2EvGHpCk1RNfCdzf9gd5gFU7d6Q%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiGPLU88qQ3JcgkfVVmiDAmHHkO3i02eaoDnB-9VyY4dbg%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-414.jpg.avif&q=75"></div><p align="center"><em>中国国务院总理李强在会议开幕上致辞。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8qG7nszhIqdEIiZrb2NIRpx1tvSdvASYyqcCiRiCcfZg%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-1696.jpg.avif&q=75"></div><p align="center"><em>黎明兴总理在会上发表讲话。</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEzwtyO7CrTwmWYGIBpObQQniHmUQDayX5J0eJg-eXul2oEZYN7Txm6oGcC4ZPt65AxJyRiwyW2SKlEk7HilGMCiEd1v-xEnoQxJDDKYLhhZsusdhUCvw7WftUTj2eutdY1Q%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-9105.jpg.avif&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQaF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC8GW6zmpU13ryNWykCsYXLQ1CpJamsMIztaYZe1QeZrgU%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-854.jpg.avif&q=75"></div><p align="center"><em>泰国总理阿努廷·查恩维拉库尔向越南政府总理黎明兴移交湄公河—澜沧江合作领导人会议共同主席国职责。</em></p>
+
+標籤：黎明兴、湄公河、澜沧、湄公河－澜沧江合作、湄公河—澜沧江合作第五次领导人会、'黎明兴、湄公河—澜沧江合作第五次领导人会'
+
+
+---
+### 越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议开幕式
+
+*2026-12-28 13:54｜更新：2026-12-28 17:55｜Nhan Dan Online*
+
+湄公河—澜沧江合作领导人会议12月28日上午在中国广西桂林正式开幕，中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持开幕式。越南政府总理黎明兴率越南代表团出席会议。
+
+越通社驻中国记者报道，本届会议以“共启金色新十年，共绘合作新图景”为主题，标志着这一重要合作机制成立与发展十周年。
+
+在会议开幕致辞中，中国国务院总理李强热烈欢迎柬埔寨、老挝、缅甸、泰国等成员国领导人以及越南政府总理黎明兴来华出席湄公河-澜沧江合作第五次领导人会议。回顾过去十年的历程，李强总理强调，湄澜合作已将一江相连的自然纽带转化为团结协作的合力；从夯基垒台、立柱架梁到逐步走向深耕与务实，该机制推动经贸往来日益密切，切实增进民众福祉，并为区域现代化进程注入新活力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00Ifx3EF0mlGkP87Mpawfer0yyrxOBGUCbZfg8pgFDBqBEz6LeWF9RzpoaygLWPKmSLBQHad9_lu94esrfxlnCJt32f903OzQYRSGdme-YSdK9s23lI9z_Is7LU2pr1M0xIviPvE-kz8mNAju3VaEHHKC81qAftuof_9b2x-HqysuAH5PNkAIudgRzxyGkZLB8Lls%2Fvna-potal-thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-tai-que-lam-3015.jpg.avif&q=75"></div>
+
+越南政府总理黎明兴出席湄公河—澜沧江合作第五次领导人会议开幕式。
+
+面对新形势，李强总理表示愿同各方全面梳理合作进程，谋划下一阶段重点。他提出坚持问题导向、民生为本、行动至上，同高质量共建“一带一路”相衔接，携手打造团结、绿色创新、和平与共赢的家园。
+
+作为会议共同主席，泰国总理阿努廷对泰国曾发起次区域可持续发展探讨、为2016年澜湄合作机制诞生奠定基础深感自豪。泰国总理阿努廷高度评价过去十年在增进互信与区域互联互通方面取得的成果，同时指出当前地缘政治、经济、环境、跨国安全及技术转让迅速等挑战，要求六国开展更紧密的合作。
+
+阿努廷总理呼吁“黄金新十年”应带来更强韧性、更深层次互联互通，并以民众福祉为中心。泰国致力于构建坚韧、灵活应变、重在行动且始终包容的湄澜合作愿景，愿同中国及各成员国一道重申承诺、明确优先事项，为子孙后代创造更广阔的机遇。（完）
+
+標籤：湄澜合作峰会、桂林、金色新十年、黎明兴总理、李强总理、阿努廷总理、一带一路对接、绿色创新共赢、'湄澜合作峰会、绿色创新共赢'
 
 
 ---
@@ -234,7 +224,7 @@
 
 越南政府总理黎明兴刚签发2026年12月26日第43/CT-TTg号指示，其中要求组织好2027年丁未春节，确保节日欢乐、健康、安全、节俭。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3GbNv6IZ1gpp2VWktKCkkRbrDF928BF77wYgdz2usrSw/003a-474.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3GbNv6IZ1gpp2VWktKCkkRbrDF928BF77wYgdz2usrSw%2F003a-474.jpg.webp&q=75"></div>
 
 为做好各项准备工作，为人民群众欢度春节创造良好条件，政府总理要求各部部长、部级机关首长以及各省、市人民委员会主席集中落实以下主要任务。
 
@@ -270,7 +260,7 @@
 
 2026年，越南开展了多项重要外交活动，为提升越南在国际舞台上的地位和威望作出了贡献。对于海外越南人社群而言，国家取得的外交成就不仅激发了民族自豪感，也进一步增强了他们的信心，拓展了融入国际社会的机遇，并更好地发挥连接越南与所在国的桥梁作用。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g424eLnWsi0N4rih39os4HkO3i02eaoDnB-9VyY4dbg/01-3996.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g424eLnWsi0N4rih39os4HkO3i02eaoDnB-9VyY4dbg%2F01-3996.jpg.webp&q=75"></div>
 
 接受越通社驻首尔记者采访时，韩国越南人总会（AVCK）主席、韩国越南企业协会（BAViK）主席陶俊雄表示，2026年，越南充满活力、保持稳定、展现自信的国家形象日益鲜明，成为全球价值链中负责任、值得信赖的合作伙伴，并在地区和国际事务中拥有越来越大的发言权。他对过去一年越南发生的三大变化印象尤为深刻，包括高科技合作和绿色经济实现突破、坚定推进体制改革，以及海外越南人群体的地位日益提升。
 
@@ -292,13 +282,33 @@
 
 
 ---
+### 自2027年1月1日起越南商品与服务增值税税率恢复至10%
+
+*2026-12-28 11:52｜更新：2026-12-28 13:02｜Nhan Dan Online*
+
+越南财政部日前发文要求税务局、海关局做好通知、宣传及组织落实工作，自2027年1月1日起将此前享受2%减税政策的商品和服务增值税（GTGT）税率由8%恢复至10%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3KRrmqPEZZBnbAtW1LXT9hr52LsSanENGOsUneYXivrw%2F003a-1044.jpg.webp&q=75"></div>
+
+根据公文，税务机关、海关机关及相关单位须主动向纳税人通报2%增值税减税政策即将结束的信息；同时加大宣传、指导与支持力度，协助各组织、企业、个体工商户及个人严格遵守关于纳税申报、税额计算、电子发票使用及相关义务的各项规定。
+
+主动更新政策信息、提前做好发票与凭证系统准备并严格按规定执行税率，将有助于企业和个体工商户在政策过渡期间最大限度减少差错，确保自2027年初起纳税义务顺畅履行。
+
+此前，根据越南国会2025年6月17日颁布关于下调增值税的第204/2025/QH15号决议，自2025年7月1日至2026年12月31日止，对适用10%税率的商品和服务类别实施下调2个百分点的增值税减税政策（部分不适用减税政策的商品和服务类别除外）。
+
+具体而言，享受减税的商品和服务包括根据第48/2024/QH15号《增值税法》第9条第3款规定适用10%税率的品类，其税率下调至8%。
+
+不适用减税政策的类别包括：电信；金融、银行、证券及保险活动；房地产经营；金属制品；采矿产品（煤炭除外）；以及需缴纳特别消费税的商品和服务（汽油除外）。
+
+减税政策的结束意味着此前按规定适用8%税率的商品和服务，将依据第48/2024/QH15号《增值税法》第9条第3款的规定恢复适用10%的税率。这是严格按照国会已决定之减税政策期限执行的正常调整，并非出台新的增值税加税政策。其他税率及不适用减税政策的情形将继续依照现行增值税法律法规执行。（完）
+
+標籤：2027年1月1日、商品、服务、增值税、10%、'2027年1月1日、10%'
+
+
+---
 ### 越南政府总理黎明兴会见中国广西壮族自治区党委书记陈刚
 
 *2026-12-27 17:39｜更新：2026-12-27 21:43｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhhDeauj9VX6N9HKL2XaGrV/1.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-2026年12月27日星期日 17:39
 
 12月27日，正在中国广西壮族自治区桂林市出席的湄澜合作第五次领导人会议的越南政府总理黎明兴会见了中共中央委员、广西壮族自治区党委书记陈刚。
 
@@ -344,7 +354,7 @@
 
 *2026-12-27 20:39｜更新：2026-12-27 21:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjF4CIXgWVu1EVh1afyGAzMdg_0p1uFCM6ciNdNjkEgSw/vung-ang.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjF4CIXgWVu1EVh1afyGAzMdg_0p1uFCM6ciNdNjkEgSw%2Fvung-ang.jpg.webp&q=75"></div>
 
 12月27日，越南天然气总公司与河静省在河静省横山坊永昂经济区联合举行永昂液化天然气（LNG）接收站项目（北中部LNG枢纽）开工仪式。越共中央政治局委员、政府常务副总理范嘉足出席开工仪式。
 
@@ -374,7 +384,7 @@
 
 黎明兴总理及越南高级代表团参观了由5个主展厅组成的展区，展厅陈列约2000幅图片、史料和实物。展厅不仅留存教育记忆，也印证了困难时期中国人民对越南的帮助，体现了两国传统友谊在新时代的延续。自建成并对外开放以来，多位越南高层领导人曾参访纪念馆，彰显了这一红色地标的特殊意义。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI/vna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByeqClTvRFCyOxHdngkWn9qDkaT9Ypx1iLs965__mKhJerxBjLumAC6pUgluua3ZiGUqkucuwMG6roV5xVO1GuJKcWjV75c9MfE-2gW1S7FOQD_v_uJnDNrLDy1cQcdcVf5nkvhgyxHmVW3byWv0MUNI%2Fvna-potal-thu-tuong-le-minh-hung-tham-nha-ky-niem-cac-truong-hoc-viet-nam-tai-que-lam-1415.jpg.avif&q=75"></div>
 
 黎明兴总理与各位代表合影。（图片来源：越通社）
 
@@ -400,7 +410,7 @@
 
 苏林总书记、国家主席提出，侦查安全工作必须为营造和平与稳定、未雨绸缪地捍卫制度安全与执政安全作出重要贡献。新革命阶段的侦查安全工作不能仅停留在以往的传统思维下查处涉案人员；更为重要的是，通过办理危害国家安全案件，要主动发现并及时建议处置来自国境线之外及内部的国家安全风险与挑战，坚决防止陷入被动、突发、出乎意料的局面。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWv7jmX2riHUHZO7sZ9sgpM/cand2.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWv7jmX2riHUHZO7sZ9sgpM%2Fcand2.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林向公安部安全调查局授予“人民武装力量英雄”称号。（图：阮登科 摄）
 
@@ -424,277 +434,51 @@
 
 12月27日上午，越南公安部在河内举行侦查安全力量传统日75周年纪念典礼（1951年12月31日—2026年12月31日），暨“人民武装力量英雄”称号颁授仪式（第二次）。越共中央总书记、国家主席苏林出席典礼并发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWiQjwTfDNvbjNLD4xw5-I2/cand1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWiQjwTfDNvbjNLD4xw5-I2%2Fcand1.jpg.avif&q=75"></div>
 
 越共中央总书记、国家主席苏林出席侦查安全力量传统日75周年纪念典礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVctdAKyPRtz7aoaWqLvrCC/cand3.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVctdAKyPRtz7aoaWqLvrCC%2Fcand3.jpg.avif&q=75"></div>
 
 出席活动的各位领导、代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWqkdEPIlqo4-ErkFbNqCrd/cand6.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWqkdEPIlqo4-ErkFbNqCrd%2Fcand6.jpg.avif&q=75"></div>
 
 出席活动的代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXmjDjD5qxfToGUyLT0zzqn/cand8.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXmjDjD5qxfToGUyLT0zzqn%2Fcand8.jpg.avif&q=75"></div>
 
 出席活动的代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXv991n_M-VPUPaxRAA87Qh/cand4.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXv991n_M-VPUPaxRAA87Qh%2Fcand4.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席在纪念典礼上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWdbWooby9JpHPALAzuSpp2/cand5.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWdbWooby9JpHPALAzuSpp2%2Fcand5.jpg.avif&q=75"></div>
 
 出席典礼的代表发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW3SpmbRsJRgzLWSEtiGO9j/cand7.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW3SpmbRsJRgzLWSEtiGO9j%2Fcand7.jpg.avif&q=75"></div>
 
 出席典礼的代表发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWvTcmmqamc1mQNx62okNeh/cand.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWvTcmmqamc1mQNx62okNeh%2Fcand.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席在侦查安全力量传统日75周年纪念典礼上发表讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXd0hOPku2KV59rkDgzh8nv/cand0.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXd0hOPku2KV59rkDgzh8nv%2Fcand0.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席向公安部安全调查局授予“人民武装力量英雄”称号。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE/cand9.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXURAaEyCqpCm_q26x7CDoE%2Fcand9.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席同各位代表合影留念。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWZ5RsxGe9tV55B2es6CuMg/cand10.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWZ5RsxGe9tV55B2es6CuMg%2Fcand10.jpg.avif&q=75"></div>
 
 苏林总书记、国家主席同各位代表合影留念。
 
 標籤：越共中央总书记、国家主席苏林、公安部、安全调查局、“人民武装力量英雄”称号、侦查安全力量传统日、75周年、纪念典礼、'越共中央总书记、纪念典礼'
-
-
----
-### 越南政府总理黎明兴抵达中国广西桂林市 开始出席湄澜合作第五次领导人会议之行
-
-*2026-12-27 13:38｜Nhan Dan Online*
-
-应中华人民共和国国务院总理李强邀请，12月27日上午，越南政府总理黎明兴及越南高级代表团抵达中国广西桂林市两江机场，开始出席湄公河-澜沧江合作第五次领导人会议的行程。
-
-前往机场迎接黎明兴总理及越南高级代表团的中方代表有：广西壮族自治区政协主席孙大伟、中国驻越南大使何炜以及广西外事办领导等。越方代表有：越南驻华大使范清平、越南驻南宁总领事阮氏香以及大使馆和总领事馆工作人员。
-
-湄澜合作第五次领导人会议于12月27日至29日在桂林市举行，由中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持。越南政府总理黎明兴、柬埔寨首相洪玛奈（Hun Manet）、老挝总理沙伦赛·贡玛西（Saleumxay Kommasith）以及缅甸总统敏昂莱（Min Aung Hlaing）应邀出席。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4/vnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
-
-湄澜合作第五次领导人会议具有重要意义，标志着该合作机制走过十年形成与发展历程，也是各成员国回顾过去十年合作成果、评估《湄澜合作五年行动计划（2023—2027）》落实情况，并就下一阶段战略方向与合作重点达成共识的重要契机。
-
-作为湄澜合作的创始成员国，越南始终主动、积极、负责任地参与该机制合作方向与项目的制定与落实，并作出实质性贡献。这是黎明兴首次以越南政府总理身份出席湄澜合作领导人会议。借此契机，黎明兴总理将接任2027—2028年越南与中国共同主持会议的职务。
-
-此访期间，黎明兴总理将同中国国务院总理李强举行首次面对面会谈，预计重点围绕加强政治关系、推动务实合作的方向与重大举措展开深入交流，特别是经贸、投资、战略基础设施互联互通、文化、教育培训以及科技等领域，并进一步密切在多边机制和论坛中的协调配合。黎明兴总理还将会见中国广西壮族自治区党委书记陈刚，就推动越南各部委、地方与广西的关系，加强人文交流及各领域合作等举措交换意见。
-
-越南出席湄澜合作第五次领导人会议，旨在进一步重申独立自主、对外关系多边化多样化以及主动、积极、深层次、全面、高效融入国际社会的外交路线，体现越南对湄公河次区域合作及与各成员国友好合作关系的高度重视。（完）
-
-標籤：黎明兴总理、桂林两江机场、湄澜合作峰会、机制成立十周年、五年行动计划、李强与阿努廷、次区域合作共识、'黎明兴总理、次区域合作共识'
-
-
----
-### 越南政府总理黎明兴启程赴华出席湄澜合作第五次领导人会议
-
-*2026-12-27 10:22｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnQFX2RDy2V3RZ3rXusQBnCGnISMkTVr9Du_pddyqdefhw/leminhhung.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-据越通社报道，12月27日上午，越南政府总理黎明兴率越南高级代表团离开河内，应中国国务院总理李强邀请启程赴中国出席于2026年12月27日至28日举行的湄澜合作第五次领导人会议。
-
-越共中央政治局委员、外交部长黎怀忠；越共中央委员、政府办公厅主任邓春峰；越共中央委员、建设部长陈会宏明；越共中央委员、农业与环境部长郑越雄；越共中央委员、中央检查委员会副主任段英勇；越共中央委员、中央内政部副部长裴文严；越共中央委员、中央政策与战略部副部长阮文方；越共中央委员、国防部副部长阮长胜上将；越共中央委员、公安部副部长黎文线上将；越共中央委员、外交部常务副部长阮明宇；越共中央委员、老街省委书记杨国辉；越共中央委员、河内市人民委员会主席武大胜；越共中央办公厅副主任武成兴、越南驻华大使范清平等领导代表陪同出访。
-
-这是黎明兴同志首次以政府总理身份出席湄澜合作领导人会议，体现了越南对湄公河次区域合作以及与各成员国友好合作关系的高度重视。
-
-作为湄澜合作机制的创始成员国，越南始终积极主动、负责任地参与机制建设，为制定和落实合作方向及合作计划作出务实贡献。过去10年来，越南积极参与确立合作原则、制定长期合作文件，确定符合各国发展需求、兼顾成员国共同利益的优先合作领域。
-
-同时，越南积极发挥推动湄澜合作机制与其他区域合作框架相互衔接、优势互补的桥梁纽带作用；促进湄公河与印度、美国、日本、韩国等伙伴的各项合作机制协调推进，形成协同效应，更好地满足次区域发展需求。
-
-当前，湄公河次区域合作呈现积极发展势头。作为湄澜合作第二个十年的开局会议，本次会议将为各成员国提供契机，回顾过去十年的合作成果，评估《2023—2027年湄澜合作行动计划》落实情况，并就下一阶段的战略方向和合作重点达成共识。（完）
-
-標籤：黎明兴、李强、湄澜合作、第五次湄澜合作领导人会议、越南高级代表团、湄公河次区域合作、区域合作、越中关系、中国、越南
-
-
----
-### 投资总额为4800亿越盾的旅游项目在山罗省动工兴建
-
-*2026-12-28 10:25｜更新：2026-12-28 13:05｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhaV3Xb-hRlqlLYgJu7rQItJ_qCQ0WvAxDacU64z4HPug/son-la.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-12月27日上午，长安山罗旅游股份公司在山罗省长安坊鱼村举行长安极光（Chiềng An Aurora）项目开工仪式。该项目投资总额为4800亿越盾，占地面积12.26公顷。项目建成后有望进一步丰富当地旅游产品，创造更多就业机会，推动地方经济发展。
-
-出席开工仪式的有越南佛教协会中央理事会副主席释清决上座，山罗省委常务副书记、省人民议会主席炉明雄同志。
-
-2026年10月25日，山罗省人民委员会签发第2688/QĐ-UBND号决定，批准长安极光项目的投资主张，同时核准该项目的投资方。2026年11月20日，长安坊人民委员会签发第971/QĐ-UBND号决定，批准该项目1/500比例尺的详细规划。
-
-项目总占地面积12.26公顷，其中7.26公顷保持原有地貌，以保护自然景观；其余5公顷用于建设技术设施和服务设施。
-
-根据设计，项目建成后每年可接待游客30万至40万人次。项目资金通过银行最高达3840亿越盾的信贷承诺予以保障。
-
-项目分两个阶段实施。其中，第一阶段占地8公顷，投资额2640亿越盾，预计于2028年第三季度投入试运行。主要建设内容包括一套一级电梯系统(塔高132.2米)、一座长46.525米的空中玻璃桥、一座面积约2000平方米的景观湖、服务及商业区及13栋度假屋。
-
-第二阶段占地4.26公顷，投资额2160亿越盾，预计于2030年第四季度全面投入运营。建设内容包括城堡群、餐厅、观景塔、面积1000平方米的无边际泳池、酒店、接待中心及综合服务区。
-
-在仪式上，长安山罗旅游股份公司代表承诺，将集中投入资金、人力和设备资源，确保项目按进度推进，保障工程质量。投资方确认，将严格遵守投资、建设、土地、环境保护、消防和劳动安全等方面的法律规定，最大限度减少项目建设对当地居民生活的影响。
-
-投入运营后，长安极光项目有望成为山罗省新的旅游产品，助力挖掘当地自然景观和文化特色资源，提升区域旅游吸引力。项目还将着力拓展农产品销售市场，增加财政收入，并为当地约160名劳动者提供稳定就业岗位。
-
-值此之际，长安坊人民委员会向在长安极光项目实施过程中表现突出的1个集体和11名个人颁发了表彰证书，长安山罗旅游股份公司向祖国阵线委员会捐赠3000万越盾，并向鱼村管理委员会赠送电脑。（完）
-
-標籤：山罗省、旅游项目、长安极光、旅游产品、'山罗省、旅游产品'
-
-
----
-### 可再生能源转型大势
-
-*2026-12-28 09:56｜Nhan Dan Online*
-
-亚洲在很大程度上依赖外部石油和液化天然气（LNG）供应，许多经济体因此面临供应中断、燃料价格攀升和通胀压力等风险。然而，正是这些冲击，为该地区加快向可再生能源转型增添了新的动力。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRtPXQqh4Ol1gir4Jb2wE1maenrwwU5Lw1kr5whfUKUOQ/nangluong.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-2025年，经霍尔木兹海峡运输的石油及石油产品约80%、液化天然气近90%均运往亚洲国家，该地区的依赖程度由此可见一斑。
-
-这种依赖使中东局势一有动荡，亚洲便很快面临经济风险。因此，发展可再生能源不单是履行减排承诺，更日益成为减少进口依赖、巩固自主权和增强经济韧性的迫切要求。
-
-亚太地区正崛起为能源转型的“火车头”。2025年，全球新增可再生能源装机容量一半以上来自中国。预计2026年至2031年，印度新增装机容量将位居全球第二。泰国大力发展生物燃料，以减少对进口原油的依赖；随着民众和企业希望自主掌握电力来源，泰国和菲律宾的屋顶光伏需求也大幅增长。
-
-值得关注的是，能源转型正超越清洁电力生产的范畴，拓展为涵盖电动汽车、电池技术、储能、充电基础设施和智慧用电管理的新型经济生态系统。这为各经济体带来了机遇，不仅可以降低能源成本，还能吸引投资、发展高科技产业、创造就业，并提升在全球供应链中的地位。
-
-可再生能源由此正从一种环保选择转变为经济竞争优势。然而，有潜力并不等于有能力开发。可再生能源资源分布不均，输电和储能基础设施以及资金仍是主要瓶颈。
-
-据国际能源署（IEA）统计，全球约有3000吉瓦的可再生能源和电池储能项目已取得实质性进展，但仍在等待并网。这表明，当前的挑战不仅在于新建更多清洁能源电厂，还在于能否以合理的成本，将电力适时输送到需要的地方。亚太地区同时面临环境危机，转型压力因而更加突出。
-
-联合国亚洲及太平洋经济社会委员会（亚太经社会，ESCAP）下属的环境与发展委员会警告称，到2030年，该地区多达88%的环境相关可持续发展目标可能无法实现；约90%的人口经常暴露在超出安全限值的空气污染之中。
-
-上述数据表明，能源转型与转变增长模式、保护生态系统和提高生活质量的要求密不可分。在此背景下，区域合作具有特别重要的意义。东盟电网倡议旨在实现各成员国电力系统互联互通，促进跨境电力贸易，更加高效地开发利用可再生能源。
-
-与此同时，亚太经合组织（APEC）采取灵活的方式，尊重各经济体在条件和发展水平上的差异，并强调“先立后破”原则，即先建设新能源，再逐步替代传统能源。事实上，尽管国际气候合作仍存在诸多分歧，经济动力和能源自主需求仍在推动可再生能源向前发展。
-
-关键在于各国必须将决心转化为行动：统筹投资电网和储能技术，破除融资障碍，加强技术转让，扩大跨境能源互联互通。尤其要确保民众和企业能够以合理的成本获得清洁能源，避免转型进程加剧不平等。
-
-为将挑战转化为增长动力，亚太各国正着力提升自主掌握技术的能力，保障能源稳定供应，创造新的经济价值。这已不再是一道选择题，而是正在成为地区各国巩固能源安全、在未来绿色经济中确立自身地位的战略要求。（完）
-
-標籤：可再生能源、转型、石油、液化天然气、'可再生能源、液化天然气'
-
-
----
-### 赓续湄澜合作之流
-
-*2026-12-27 21:48｜更新：2026-12-27 22:58｜Nhan Dan Online*
-
-应中华人民共和国国务院总理李强邀请，越南社会主义共和国政府总理黎明兴率领越南高级代表团，于2026年12月27日至28日赴中国出席湄公河—澜沧江合作（以下简称“湄澜合作”）第五次领导人会议。
-
-这是黎明兴就任政府总理后首次出席湄澜合作领导人会议。借此机会，黎明兴总理将代表越南接任2027—2028年湄澜合作共同主席国，与中国共同主持这一机制。
-
-此访有助于落实越共十四大确定的对外路线，传播越南作为积极、主动并为湄澜合作作出实质性贡献的成员国形象，发挥越南在湄澜合作中的核心作用，推动合作走深走实、取得实效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW1jN2hAHEYl2o7n9j93sP37f8MBYn4kLqCpzy0hbR_mu%2F1-6767.jpg.avif&q=75"></div>
-
-越南政府总理黎明兴。（图片来源：越通社）
-
-此访体现了越南对包括湄澜合作在内的湄公河次区域合作的重视，以及越南主动推动经济联系、应对地区共同挑战的积极姿态。特别是，越南此次以2027—2028年合作共同主席国身份出席会议。黎明兴总理将提出契合各成员国和整个次区域发展需求与优先事项的构想和倡议，特别是在基础设施互联互通、农产品供应链、绿色转型、创新、水资源可持续管理等方面。
-
-湄澜合作由柬埔寨、老挝、缅甸、泰国、越南和中国六国组成，总体目标是推动全面合作，服务次区域共同利益。湄澜合作致力于增进互信和相互了解，维护和平与稳定；促进可持续发展和减贫，缩小发展差距，推动融入区域和全球经济；加强湄澜各国人民之间的友谊和睦邻关系。
-
-湄澜合作秉持协商一致、平等、协调配合、互利以及尊重《联合国宪章》和国际法等基本原则，不断发展并取得诸多成就，为各国人民带来实实在在的利益。湄澜合作专项基金于2017年设立，旨在支持各成员国在落实湄澜合作行动计划过程中实施的中小型项目。迄今为止，中国已向该基金出资3亿美元，基金已为各国近1000个项目提供资金支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWycMao0f7EOo6y-0YabsFlhegwcJimUq1dyCCZ8PxUGZ%2F2-628.jpg.avif&q=75"></div>
-
-（七）司法和执法合作（2025年新增）。
-
-越南从湄澜合作筹建阶段起就积极参与，并为制定合作愿景和目标作出诸多贡献。越南主动参与制定具有合作导向意义的重要文件，其中涵盖水资源合作、经济互联互通、创新等优先合作领域。迄今为止，越南已从湄澜合作专项基金争取到约1100万美元，用于各部委、行业和地方的31个项目，集中在减贫、清洁用水、跨境合作和改善民众生计等领域。越南各部委、行业积极参与湄澜合作框架内的各工作组、合作中心和倡议。
-
-2026年，越南主办第二届湄澜水资源合作部长级会议，主题为“促进全流域合作，迈向湄公河—澜沧江流域水资源可持续发展”。会议期间举行了《关于共享湄公河—澜沧江流域水文信息的谅解备忘录》签署仪式，各方同意共享24个重点水文站的实时信息。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5Xfuw7s0zV4tYqQ9ROqRtwAVgyZUzLOG4OqP72GHkzp%2F3-2048.jpg.avif&q=75"></div>
-
-2026年11月19日，第二届湄澜水资源合作部长级会议在河内举行。（图片来源：越南政府电子报）
-
-2026年是湄澜合作这一具有代表性的次区域合作机制建立和发展10周年。湄澜合作第五次领导人会议具有特别重要的意义，是各成员国回顾和全面评估湄澜合作10年历程的契机。
-
-此次会议将开启合作新阶段，目标是提升合作成效、提升区域联通水平、提升各成员国自强能力等迈入新的合作十年，越南希望巩固和发扬已有成果，同时创新合作思维和方式，推动合作重心从拓展领域切实转向提高质量、落实成效以及产出具体成果的能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_U_dLhWX_bA_5k1ZKjbzwfUZC2kbuWazqdZRQDBH6K_%2F4-2358.jpg.avif&q=75"></div>
-
-2026年11月4日，越共中央政治局委员、外交部长黎怀忠在中国北京举行的湄澜合作第十一次外长会上与各代表团团长合影。（图片来源：越通社）
-
-除具有多边意义外，黎明兴总理此次出访也有助于进一步加强越中关系。2026年以来，两国关系保持良好发展势头，并取得了积极进展。双方继续通过多种灵活形式开展高层交流与接触。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwLvrHPSC16OPFiXF5vFJVEFU5PczmP3OoGdV12VLcXS%2F5-1872.jpg.avif&q=75"></div>
-
-2026年5月12日，黎明兴总理会见中华人民共和国驻越南特命全权大使何炜。（图片来源：越通社）
-
-特别是，2026年4月14日至17日，越共中央总书记、国家主席苏林对中国进行的国事访问取得圆满成功，成果丰富、全面且务实。双方发表关于继续深化全面战略合作伙伴关系、推动构建具有更高战略意义的新时代越中命运共同体的联合声明；签署了32份合作文件，涵盖党际合作以及公安、司法、经济、生产链、供应链、海关合作、科技、民生、人力资源开发、传媒和地方合作等领域。
-
-双方在重点领域上的交流与合作持续开展，其中亮点包括首次举行外交-国防-公安部长级会议，第十届越中边境国防友好交流活动，以及第九次打击犯罪部长级会议。双方司法合作持续推进并不断深化，定期开展代表团互访，分享司法改革经验，开展干部培训和司法协助合作，共同打击跨国犯罪，并妥善处理两国民间交往、经贸和投资活动中产生的法律问题。地方合作十分活跃，务实性不断增强。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6y1VFcNc5B-pytR6kHgpC7udBDzKEeYrbLGpmBdqpo0%2F6-1304.jpg.avif&q=75"></div>
-
-2026年11月28日，越中（谅山）国际贸易旅游博览会开幕。（图片来源：越通社）
-
-经贸、投资和旅游合作取得积极成果。2025年，中国是越南最大的贸易伙伴，越南则是中国在东盟的最大贸易伙伴。2026年前11个月，双边贸易额达3300亿美元。
-
-有关旅游合作方面，2025年，越南接待中国游客528万人次，占入境外国游客总数的25%，中国位居越南客源市场首位。2026年前11个月，越南接待中国游客约482万人次，同比增长12.6%。双方本着加强多边协调与合作的精神，在多边机制框架内保持良好协调与合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW089PDQQnPgcs9uXihforh0OiViRFM8MFiMmr0jJdyay%2F7-6047.jpg.avif&q=75"></div>
-
-2026年12月25日，嘉莱省在符吉机场迎接一架来自中国深圳的包机，机上载有185名国际游客。（图片来源：越通社）
-
-越南外交部常务副部长阮明宇表示，此次出访期间，越南政府总理黎明兴将首次与中国国务院总理李强举行面对面会谈，预计双方将重点就加强政治关系、推动务实合作的重大方向和措施交换意见，特别是在经济、贸易、投资、战略基础设施互联互通、文化、教育培训、科学技术等领域上深化合作，并在各多边机制和论坛上加强密切协调。
-
-越南政府总理此次访华将有力推动两国共识和协议的落实，将其转化为具体工程项目和合作成果，让两国人民和企业从中获益。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW4F5vWn2M_elOd_qoMP2iISlLQ1c--vuq7bhww21P6LV%2F8-9469.jpg.avif&q=75"></div>
-
-2026年9月21日晚，由中国云南省代表团于2026年9月20日至22日在越南举办的2026越中中秋文艺晚会和“月照澜湄一江情”幸福云工坊中秋文明集市活动在剑湖剧院（河内），举行。（图片来源：越通社）
-
-作为未来湄公河次区域合作（MLC）的共同主席国，越南希望与中国及其他成员国一道，巩固和发挥已有合作成果，将次区域的潜力和优势转化为新的发展动力。越南政府总理黎明兴出席在中国举行的第五次湄公河合作领导人会议将有助于推动次区域合作迈上新台阶，为越中关系注入新的动力，促进地区和世界的和平、合作与发展。
-
-出版日期： 2026年12月27日星期日
-
-制作： 周鸿胜 范长山 阮河 明姮 黄河
-
-標籤：''
-
-
----
-### 越南接任澜湄合作共同主席国 为中越合作释放更大潜力
-
-*2026-12-27 21:43｜更新：2026-12-27 21:43｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2FWQwNl34sedVX6hWu8HM5OsGs27mfHUiICoorYNBZpA%2F261227-tham-thi-vi.jpg.webp&q=75"></div>
-
-这是《中国简报》新闻信创办人兼主笔人、国际关系问题青年学者沈诗伟在接受越南《人民报》驻华记者专访，谈及澜湄合作机制建立10年来取得的成果以及越南在这一机制中的角色和作用时所强调的。
-
-沈诗伟先生认为，澜湄合作启动十年来，取得了可喜的普惠成果，正如中国外长王毅称赞该合作机制已成为区域合作的“金色样板”。十年来，中国同湄公河五国贸易额历史性突破5000亿美元，较十年前增长150%。澜湄合作专项基金支持超过1000个发展项目，涵盖水资源、农业、减贫、卫生等民生领域。
-
-中老铁路、中越跨境铁路等标志性工程稳步推进，区域互联互通格局基本形成，产业链供应链深度融合，澜湄国家命运共同体建设走在构建人类命运共同体时代前列。
-
-沈诗伟先生强调，作为澜湄合作创始成员国，越南始终积极主动、负责任地参与机制建设。越南在确立合作原则、制定长期合作文件、确定优先合作领域等方面作出务实贡献。
-
-同时，越南积极发挥桥梁纽带作用，推动澜湄合作机制与其他区域合作框架相互衔接、优势互补，促进湄公河与美国、日本、韩国等伙伴的合作机制协调推进，形成协同效应。2027年到2028年，越南将接任澜湄合作共同主席国，这将为中越在澜湄流域的合作释放更大潜力。
-
-有关越南政府总理黎明兴率团来华本次会议，沈诗伟先生表示，黎明兴总理此访是其就任后首次来华，是推动两国关系发展的重要契机。两党两国领导人曾在多个双多边场合表示将在新时期持续深化全面战略合作伙伴关系、推动构建更高水平具有战略意义的中越命运共同体。此次访问旨在将两党两国高层共识落到实处，转化为具体的合作成果。
-
-沈诗伟先生谈到，此次会议的举办地广西与越南接壤，是中国同越南乃至东盟合作的重要通道，在两国经贸往来和互联互通中发挥着关键作用。双方多年来的合作重点聚焦农产品和工业品进出口、智慧口岸建设、跨境经济合作区以及科技特别是人工智能应用等议题。广西桂林在中越两党两国革命历史上有着重要地位。如今，桂林仍保留着胡志明主席从事革命活动的历史印记，承载着几代越南留学生的共同记忆。此次访问将加深两国青年对传统友谊的了解，推动友好情谊世代相传。
-
-沈诗伟先生强调，中越在APEC、澜湄合作等多边机制中协调配合密切。双方坚定维护以世贸组织为核心的多边贸易体制，反对产业链供应链政治化，高质量实施《区域全面经济伙伴关系协定》（RCEP），共同推动《中国—东盟自贸区3.0版升级议定书》生效。双方均坚持贸易和投资自由化，反对把经济问题政治化，为地区经济发展提供了稳定支撑。
-
-沈诗伟先生建议，未来两国可以在四个方面加强合作：一是加强战略对接，将澜湄合作与“一带一路”倡议、全球发展倡议、全球安全倡议、全球文明倡议深度对接，形成合力。
-
-二是深化务实合作，聚焦气候变化、干旱、洪水、海水入侵以及跨境犯罪等共同挑战，在互联互通、产能合作、跨境经济、水资源、农业和减贫等优先领域推进更多标志性项目落地。
-
-三是拓展新兴领域，在交通物流、能源、数字经济、人工智能、智慧农业、绿色能源等领域培育合作新亮点。
-
-四是维护地区稳定，坚持通过对话协商管控分歧，推进海上务实合作。
-
-沈诗伟先生强调，中越作为山水相连的社会主义友好邻邦，在双多边机制中的协调配合不仅服务于各自发展目标，更为地区和世界的和平稳定与发展注入了更多稳定性和正能量。（完）
-
-標籤：中国、澜湄合作、越南总理黎明兴、'中国、越南总理黎明兴'
 
 
 ---
@@ -734,13 +518,37 @@
 
 
 ---
+### 越南政府总理黎明兴抵达中国广西桂林市 开始出席湄澜合作第五次领导人会议之行
+
+*2026-12-27 13:38｜Nhan Dan Online*
+
+应中华人民共和国国务院总理李强邀请，12月27日上午，越南政府总理黎明兴及越南高级代表团抵达中国广西桂林市两江机场，开始出席湄公河-澜沧江合作第五次领导人会议的行程。
+
+前往机场迎接黎明兴总理及越南高级代表团的中方代表有：广西壮族自治区政协主席孙大伟、中国驻越南大使何炜以及广西外事办领导等。越方代表有：越南驻华大使范清平、越南驻南宁总领事阮氏香以及大使馆和总领事馆工作人员。
+
+湄澜合作第五次领导人会议于12月27日至29日在桂林市举行，由中国国务院总理李强与泰国总理阿努廷·参威拉军（Anutin Charnvirakul）共同主持。越南政府总理黎明兴、柬埔寨首相洪玛奈（Hun Manet）、老挝总理沙伦赛·贡玛西（Saleumxay Kommasith）以及缅甸总统敏昂莱（Min Aung Hlaing）应邀出席。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWtZjS8q60sMH4FiQ6KSDtiZx9bnC5k--xdq6EbY38V2V223sy6XOy0MW6RrBN4gRJ99Wfzha-Z7pOhg2k_gkQyr4_d7EPtyQGddDh-tNseo1_sr9fGzO3SO3vw6ijIgcjx-pKWjk1HRSmtTPCiqC5qYZHMlCHoCnoT8diKMyWl1R5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-thu-tuong-le-minh-hung-bat-dau-chuyen-tham-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc.jpg.avif&q=75"></div><p align="center"><em>中方为黎明兴总理一行举行欢迎仪式。（图片来源：越通社）</em></p>
+
+湄澜合作第五次领导人会议具有重要意义，标志着该合作机制走过十年形成与发展历程，也是各成员国回顾过去十年合作成果、评估《湄澜合作五年行动计划（2023—2027）》落实情况，并就下一阶段战略方向与合作重点达成共识的重要契机。
+
+作为湄澜合作的创始成员国，越南始终主动、积极、负责任地参与该机制合作方向与项目的制定与落实，并作出实质性贡献。这是黎明兴首次以越南政府总理身份出席湄澜合作领导人会议。借此契机，黎明兴总理将接任2027—2028年越南与中国共同主持会议的职务。
+
+此访期间，黎明兴总理将同中国国务院总理李强举行首次面对面会谈，预计重点围绕加强政治关系、推动务实合作的方向与重大举措展开深入交流，特别是经贸、投资、战略基础设施互联互通、文化、教育培训以及科技等领域，并进一步密切在多边机制和论坛中的协调配合。黎明兴总理还将会见中国广西壮族自治区党委书记陈刚，就推动越南各部委、地方与广西的关系，加强人文交流及各领域合作等举措交换意见。
+
+越南出席湄澜合作第五次领导人会议，旨在进一步重申独立自主、对外关系多边化多样化以及主动、积极、深层次、全面、高效融入国际社会的外交路线，体现越南对湄公河次区域合作及与各成员国友好合作关系的高度重视。（完）
+
+標籤：黎明兴总理、桂林两江机场、湄澜合作峰会、机制成立十周年、五年行动计划、李强与阿努廷、次区域合作共识、'黎明兴总理、次区域合作共识'
+
+
+---
 ### 越南总理黎明兴就任后首次访华：时机特殊 意义多重
 
 *2026-12-26 12:26｜Nhan Dan Online*
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议，是其就任后首次访华，时机特殊、意义多重。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8/261225-dai-su-truong-kien-quoc.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV0SOU4jxwyfiChxZboEGzRPAfAs546VNZBa0sRkecswDOU44HDQ0mFQW7f-qUrGm_8%2F261225-dai-su-truong-kien-quoc.jpg.webp&q=75"></div>
 
 这是中国察哈尔学会秘书长张建国大使在越南政府总理黎明兴即将来华出席澜湄合作第五次领导人会议前夕接受越南《人民报》驻华记者专访时所强调的。
 
@@ -778,13 +586,183 @@
 
 
 ---
+### 中国广西学者期待越桂双方依托澜湄合作平台深化人文交流
+
+*2026-12-28 13:08｜Nhan Dan Online*
+
+越南政府总理黎明兴正在应邀赴华出席澜湄合作第五次领导人会议。值此之际，中国广西民族大学东南亚语言文化学院越南语系主任陈海丽博士、副教授接受了越南《人民报》驻华记者的专访，表示期待广西依托澜湄合作平台深化与越南的人文交流。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV3G22uQm2TmaND9r3JIvEaBtHMAWPG_D1ouz1FVF4BtMA%2F261228-tran-hai-le.jpg.webp&q=75"></div>
+
+谈及十年来澜湄合作取得的成果以及越南在这一机制中的角色和作用时，陈海丽认为，澜湄合作已成为中国与湄公河国家共谋发展、共促安全、共筑友谊的重要平台。
+
+第一，塑造共商共建共享的次区域合作新模式。十年来六国共同建立了包括领导人会议、外长会、高官会、联合工作组会在内的多层次、宽领域合作架构，并设立水资源、环境、农业、青年交流、综合执法安全等多个合作中心作为支撑平台，推动高层沟通常态化，使各国达成的共识能够高效落地。
+
+第二，澜湄合作聚焦务实合作，持续夯实民意根基。六国围绕政治安全、经济可持续发展、社会人文三大支柱，在基础设施联通、农业发展、水资源等领域协商合作，助力沿岸国家减贫发展，缩小区域发展差距，澜湄合作专项基金已支持逾千个“小而美”项目，像“丰收澜湄”“光明行”等，精准对接普通民众最直接、最现实的生产生活需求。
+
+第三，推动区域从共同发展迈向共同现代化。六国不仅注重基础设施建设等传统领域，还积极向数字经济、绿色低碳、网络安全、智慧口岸等新兴领域合作拓展，为次区域长远发展注入新动能，推动澜湄合作实现从1.0版本向2.0版本提质升级。
+
+陈海丽强调，越南是澜湄合作不可或缺的重要参与者，发挥着独特的协调与推动作用。首先，越南依托区位优势积极参与跨境经贸、水利、农业等务实合作；其次，越南充分发挥了中等国家的作用，以自身经济的高增长为区域合作注入新动能。
+
+对于越南政府总理黎明兴率团来华出席会议，陈海丽表示，此次来华出席会议，是黎明兴总理就任后首次访华，兼具双边与多边双重意义，也是在中国—东盟自贸区3.0版升级议定书生效之后中越间的一次互动，体现了越方对中越关系及深化澜湄合作机制的高度重视。
+
+在双边层面，越方将借此梳理高层共识落实进展，特别是越共中央总书记、国家主席苏林于2026年4月中旬对华进行国事访问取得的成果；并确定2027年合作重点，从而进一步巩固中越两国间的政治互信，推动按照“六个更”总体目标构建具有战略意义的中越命运共同体。本次高层会晤有利于巩固中越之间的政治互信，协调经贸、边境、人文、旅游等领域事宜，凝聚合作共识。
+
+在多边层面，越南将同中国及其他成员国一道，共同深化互联互通、产业链供应链、数字经济、智慧口岸建设和绿色发展等领域合作，增强区域发展的内生动力和抗风险能力，推动区域繁荣发展。
+
+作为从事越南语言文化研究与教学的从业者，陈海丽博士、副教授十分看好广西依托澜湄合作平台深化与越南的人文交流。她认为，广西是中国唯一与越南既有陆地接壤又有海上通道的省份，是中国面向东盟的前沿枢纽，在澜湄合作中承担着重要的桥梁作用。根据2026年4月17日发表的《中越联合声明》，2026-2027年为“中越旅游合作年”，在2026年的基础上，广西与越南的人文交流将会更上一个新台阶。对此，陈海丽提出四点建议：
+
+第一，持续深化人才联合培养。依托广西高校越南语专业和东盟研究平台，继续扩大双向留学生、师资互访规模，搭建中越青年学者对话平台，培养通晓语言、熟悉区域国情的复合型人才，为澜湄合作储备人文沟通力量。
+
+第二，丰富文体旅融合载体，拓宽民间交往场景。国之交在于民相亲。广西可依托“广西三月三 八桂嘉年华”等民族节庆平台，嵌入跨境体育互动场景；在中越跨境足球友谊联赛、跨境马拉松、青少年篮球赛等体育赛事基础上，形成“节庆+常设联赛”双轨互动局面，推动广西与越南文体旅深度融合发展；同时利用好平陆运河通航契机，拓展水上文旅、沿江联海文化体验新空间，丰富广西与越南民众文化交流活动。
+
+第三，让中越“红色研学之旅”走深走实。2025年4月，习近平总书记与苏林总书记共同启动了“越南青年来华红色研学之旅”项目。‌‌中越两国不断整合中越红色文化资源，联合开发跨境红色研学线路，增进两国青年历史共情。
+
+第四，创新数字人文传播方式。借助微短剧、短视频等新兴媒体平台，把中国的优质文旅创意、数字文旅技术在广西集成，与越南及东盟国家共享，拉近中越两国民众尤其是年轻人的距离，共同讲好中越友好故事。（完）
+
+標籤：中国、澜湄合作、广西民大、陈海丽、'中国、陈海丽'
+
+
+---
+### 大叻花节期间悠闲漫步春香湖畔
+
+*2026-12-28 11:52｜更新：2026-12-28 13:07｜Nhan Dan Online*
+
+周末的傍晚，我不紧不慢地漫步于林同省大叻花节期间风景如画的春香湖畔。高原特有的清冷阳光下，游人悠然漫步，赏花、拍照，享受片刻宁静与惬意。
+
+在2026年第十一届大叻花节期间，环绕春香湖漫步一周，我更加真切地感受到这座“万花之城”的蓬勃生机。这里是大自然赋予秀丽风光和温和气候的土地，也是艺术创意的空间，更是一座天然的“大型影视拍摄基地”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_S0Uajg76LqjHEsXV9owYkeQ7eLTZ5qgOcH71XJjh1u%2F2.jpg.avif&q=75"></div>
+
+2026年第十一届大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
+
+大叻是鲜花之城、松林之城、雾霭之城，也是爱情的天堂。大叻人温和、优雅、热情好客。今天，漫步在花节期间的街头，往昔花季的记忆不禁涌上心头。从前，花农们在寒冷的晨雾中披星戴月、早起晚睡，精心守候，只为让一朵朵承载生计的鲜花恰逢节庆和春节如期绽放。渐渐地，河东、万成、泰番、多成、多善等传统花村相继形成，高科技花卉种植区也不断发展。“大叻花卉”品牌获得保护，声名远播，为美化从乡村到城市居民的生活增添了亮色。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWyIRGbLxKaRQcmI7ktKmgw0eQ7eLTZ5qgOcH71XJjh1u%2F3.jpg.avif&q=75"></div>
+
+大叻林园坊泰番花村的农户在收获季节绽放笑容。（宝文 摄）
+
+如今的大叻，花既是风景，也是生计，更是城市特色和文化标识。花卉所承载的非物质文化内涵，融入有形文化之中，成为音乐与诗歌的灵感源泉。有些地方让人铭记的是巍峨的山峦、奔流的河川、著名的旅游景点，或是某个历史里程碑、历史事件。而大叻似乎是因花而被人们铭记。因此，人们称它为“万花之城”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW_qVJ4GFwGpCISCPqFEnqvIeQ7eLTZ5qgOcH71XJjh1u%2F4.jpg.avif&q=70"></div>
+
+大叻，往昔的樱花季。（宝文 摄）
+
+在大叻，岁月以花季为刻度。新春伊始，便是樱花季，粉中透紫的花朵魅力十足，吸引着八方游客纷至沓来。三四月间，蓝花楹为古老的街道换上新颜。深秋时节，肿柄菊染黄山坡和丘陵。初冬，珍珠相思依偎在飞瀑旁，粉红草铺展于草原和山坡之间······这些花卉是大自然的馈赠，无须人工栽培，也总会如期绽放。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2mMvB9Z2ihQ3u78sxEGBGgeQ7eLTZ5qgOcH71XJjh1u%2F5.jpg.avif&q=75"></div>
+
+一双双勤劳的双手，精心凝聚“土地之精华、天地之芬芳”，共同打造“万花之城大叻”品牌。（宝文 摄）
+
+还有另一类花，并非随着大自然的时令如期绽放，而是由人们亲手培育，在山坡上绵延的花园和一座座温室里常年盛开：玫瑰、菊花、康乃馨、百合、非洲菊、蝴蝶兰以及数百种其他花卉。大叻之所以被称为“万花之城”，正是因为如此：其中，“非物质”部分源自大自然，“物质”部分则凝聚着一代又一代高原花农的辛勤耕耘。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW3VkctZbdgNpE_qjYH63ZSoeQ7eLTZ5qgOcH71XJjh1u%2F6.jpg.avif&q=75"></div>
+
+花节期间的大叻高原城市韵律。（宝文 摄）
+
+往昔的花季绵延不绝。春香湖畔，不知从何处忽然传来一段旋律：“聆听暮色降临梦幻之城······”歌声悠扬，饱含深情。松树荫下，伴着大叻那令人怀念的缤纷花色，一位外国游客在石凳旁驻足休憩；湖畔的绿草坪上，一位年轻姑娘静静地坐着读书······
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxDfKzfNGBRpvln2i68Ma3seQ7eLTZ5qgOcH71XJjh1u%2F7.jpg.avif&q=75"></div>
+
+大叻花节期间，春香湖畔的傍晚。（宝文 摄）
+
+我依然缓步前行。这里是格贺族、占族的文化空间，回荡着竹筒琴T’rưng的悠扬旋律、锣铮声、笛声、鼓声和扇舞。这里也是小提琴、吉他等乐器交织的艺术空间。在高原清冷的阳光下，还能听到来自京北地区的连兄、连姐在这片绿色高原安家创业后带来的官贺民歌。正因如此，音乐家武铁才创作出《在高原聆听官贺曲》这首乐曲，以悠扬旋律抒发对这片红土地的深深眷恋。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOW3yZvP_ndJ6ubP4cpSpaIvYeQ7eLTZ5qgOcH71XJjh1u/8.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+大叻花节期间，春香湖畔的文化艺术体验空间。（宝文 摄）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW8C3JqubmY_MXetSVvsLb9keQ7eLTZ5qgOcH71XJjh1u%2F9.jpg.avif&q=1"></div>
+
+大叻花节期间，春香湖畔响起官贺民歌。（宝文 摄）
+
+12月下旬，春香湖畔披上了花节的绚丽盛装。精心布置的花卉景观和微缩艺术景观，在青翠的松林、草木和高原城市特色建筑的映衬下竞相绽放。夕阳西斜，鸟儿在湖面上空翩翩飞翔，女士们身着缤纷花衣，盛装参加花节······高原城市车水马龙，游人如织。然而，这里也有宁静悠远、令人怀旧的空间。或许，正是大自然与文化的“美妙联姻”造就了大叻独特的城市风貌！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2V1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
+
+花节期间的春香湖畔。（宝文 摄）
+
+20世纪初来到大叻的法国人曾赠予这座城市一句寓意深远的格言：“为一些人带来欢乐，为另一些人带来清凉”（Dat Aliis Laetitiam Aliis Temperiem）。来到大叻，似乎每个人都会不知不觉融入这里的生活方式。从漫步者的脚步节奏，到言谈举止，再到咖啡馆里的坐姿、招呼结账的方式，一切都显得从容而缓慢。慢，却不拖沓，这正是大叻人的独特之处。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+花节期间的高原城市之夜。（宝文 摄）
+
+游人依然络绎不绝地前往春香湖畔各处艺术花卉景观打卡。今年，花卉景观和微缩艺术景观分布在多个地点，串联成一条供市民和游客观赏的游览路线。每处景观都独具特色，将色彩、造型、材质与高原地区特色花卉品种巧妙结合。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+第十一届大叻花节期间，春香湖畔的微缩艺术景观。（宝文 摄）
+
+与往届花节不同的是，第十一届大叻花节的微缩艺术景观中增添了帆船、火龙果以及来自林同省蔚蓝海滨地区的各种“元素”；既有以花蜜精心酿制的蜂蜜罐，也有飞机腾空起飞的象征图案······这展现了这片汇聚高原、中游和沿海三大生态区域的土地充满希望的发展新征程，也体现了从莽莽群山、万花之城到蔚蓝海洋的无缝连接，共同奏响新发展征程上的“林同——绿色交响曲”。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vsrt8-TLMTbAeDPYM-cMI-/13.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+春香湖畔展示的林同省特色产品象征元素。（宝文 摄）
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VusMX3bwEXvvBiB3Pa6ytL/14.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+与往届花节不同的是，第十一届大叻花节的微缩艺术景观中增添了帆船、火龙果以及来自林同省蔚蓝海滨地区的各种“元素”（宝文 摄）
+
+在各个展区，鲜花被精心布置成层次丰富、造型柔美、优雅绚丽且令人印象深刻的艺术作品。粉、黄、紫、白等色彩交相辉映，营造出一个个引人入胜的观赏空间。每一处景观的背后，都凝聚着花农、花卉艺术家和生产单位的精心打造。从常见花卉到新品种，各类鲜花共同讲述着这片土地悠久的花卉种植传统，展现了鲜花如何成为当地生活、文化和城市特色的重要组成部分。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2Vhd1LK2UN6OalP0WdfKXe3/16.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+凝聚着大叻一个个花季精华的蜂蜜罐。（宝文 摄）
+
+大叻自古以来便是一座花园城市，花园与街巷交融相映。蜿蜒起伏的道路、环绕城区的片片花园，簇拥着一幢幢宁静安详的民居。加之清新宜人的气候，大叻农民的形象为这座高原山城增添了独特的色彩。同样是常年与草木田园为伴的农耕生活，但他们身上始终透着一份自在与从容，仿佛从未经历过辛劳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VnwqcPFn_BjXMwCowAGzrc%2F17.jpg.avif&q=70"></div>
+
+春香湖畔的艺术花卉空间。（宝文 摄）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2VgRW6XxgZLU7evsopCpqMK%2F18.jpg.avif&q=1"></div>
+
+外国游客体验大叻花节。（宝文 摄）
+
+对许多人而言，只有在微凉的天气里品尝一杯咖啡，了解当地特色产品，聆听花卉种植业的故事，并与那些打造大叻—林同农产品品牌的人们交流，才能让大叻之行更加圆满。这些体验让旅游行程从欣赏自然风光延伸至探寻当地生活、文化和社区生计。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YuNGaVIm8U_xlQMeyrmOWx1TNg4NYAWdUt2ZeaMbM2UDtA8fUJSR4x6jt0xjMAwL/19.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2026年第十一届大叻花节以“大叻——花色与音乐的交响”为主题。或许，这一主题将“万花之城大叻”的品牌形象与联合国教科文组织创意音乐之城的主题相结合，同时将花节的“辐射范围”拓展至三大区域——莽莽群山、万花之城和蔚蓝海滨，共同奏响新发展征程上的“林同——绿色交响曲”。
+
+夕阳西下，春香湖呈现出温婉柔美的景致。花节期间，环湖漫步，邂逅缤纷花色与艺术情怀。花节落幕后，花卉景观或许会陆续撤去，但这座山城的“心脏”、松涛阵阵的林荫道路，以及漫步万花之城的悠然步履或许将永远留存在每个人的记忆中。（完）
+
+標籤：越南、大叻、大叻花节、春香湖、旅游目的地、'越南、旅游目的地'
+
+
+---
+### 越南航空在2027年元旦假期增加胡志明市—奠边航线航班
+
+*2026-12-28 13:05｜Nhan Dan Online*
+
+为配合奠边省招商引资、发展旅游，特别是在该省举办迎接2027年新年樱花节系列活动期间，越南国家航空（Vietnam Airlines）决定于2027年1月1日增加胡志明市—奠边航线航班。
+
+此前，12月25日，越南国家航空驻奠边办事处代表通报，该航司将于2027年1月3日恢复胡志明市—奠边—河内—胡志明市环线航班，具体时刻如下：8时从新山一国际机场起飞，预计10时20分抵达奠边机场；
+
+随后，奠边—河内航段于11时起飞，12时抵达内排国际机场；12时40分从内排国际机场起飞，预计14时55分抵达新山一国际机场。
+
+12月26日，越航决定于2027年1月1日增开一班胡志明市—奠边航班，具体时刻为：预计8时从胡志明市起飞，10时20分抵达奠边机场。
+
+越南国家航空于2027年1月1日增开胡志明市—奠边航线航班是一项务实举措，体现了该航司与奠边省携手招商引资、吸引游客、发展旅游业的积极行动。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fyIcV7yJyD9W5FV48hupAX%2F1-9741.jpg.avif&q=65"></div>
+
+奠边省已做好各项准备，迎接游客前来参观、体验樱花节。（黎兰 摄）
+
+据《人民报》此前报道，2027年1月1日至4日，奠边省将在花岛举办樱花节，推出多项丰富多彩的文化、体育和旅游体验活动。
+
+其中亮点包括2027年迎新系列活动、《前锋报》奠边探索马拉松赛，以及在奠边省芒丰社花岛举办的日本文化与美食体验活动。
+
+为欢迎游客到访奠边，1月1日，奠边省将举行迎接新年首个航班和首批新年游客的仪式。（完）
+
+標籤：奠边省、越南航空、樱花节、航班、新年游客、'奠边省、新年游客'
+
+
+---
 ### 越南外汇和黄金市场的相关信息【图表新闻】
 
 *2026-12-28 09:00｜更新：2026-12-28 13:05｜Nhan Dan Online*
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1dTiN-lK_4uptB5oxZgFucjQXAgwvJ8JculC3tTfghkQ/ty-gia-9057.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-2026年12月28日星期一 09:00
 
 2026年12月28日上午，越南国家银行所公布的越盾对美元的中心汇率为25701。
 
@@ -792,11 +770,43 @@
 
 
 ---
+### 数据数字化为农业增长注入新动能
+
+*2026-12-28 10:58｜更新：2026-12-28 13:02｜Nhan Dan Online*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2_lzyPHkbnwugQVnQu_H_UHkO3i02eaoDnB-9VyY4dbg%2F01-2708.jpg.webp&q=75"></div>
+
+2026年，尽管面临全球供应链波动、投入成本增加、绿色标准日益严格和技术障碍多样等挑战，越南农业仍保持生产稳定，促进出口增长。值得关注的是，数据数字化进程得到大力推进，逐步革新管理与生产方式，为农业开辟发展空间。
+
+越南农业与环境部副部长邓玉碟表示，2026年，全行业国内生产总值（GDP）增长超过4%，创8年来新高；稻谷产量预计达4367万吨。农林水产品出口额约达750亿美元，贸易顺差超过210亿美元，为保护国家粮食安全，确保农村居民生计作出贡献。
+
+另外，数据数字化正在推动农业管理发生深刻变革。截至2026年12月14日，全国已完成约7500万块土地数据的同步工作，其中6718万块土地数据已接入国家数据中心。
+
+在农产品生产领域，农业与环境部的农产品溯源系统自2026年6月30日起正式运行。截至12月中旬，该系统已记录252家企业、3059户农户登记超过130万种产品，其中超过16.5万种产品具备实际溯源数据。
+
+全国累计发放种植区代码10252个、包装厂代码1841个。值得关注的是，中国批准了1577个榴莲种植区代码和247个榴莲包装厂代码。农业与环境部已针对输华15个集装箱的榴莲开展全流程电子溯源试点，缩短了通关时间，提升产品竞争力。
+
+打通数据堵点 为2027年增长注入新动能
+
+2027年，越南农业与环境部门设定了GDP增长3.8%至4%、出口额达772亿至780亿美元的目标；同时完善国家土地数据库，实现100%专业数据与国家数据中心互联互通，推动农产品交易所投入运营，并提高溯源效果。
+
+为实现上述目标，农业部门需要解决与科技、数据共享相关的财务障碍，并优先发展战略基础设施，为协会和企业参与研究、投资绿色生产创造便利条件，实现数据无缝对接。
+
+事实上，不少企业科技解决方案有利于破除现有的“瓶颈”。金种子科技有限责任公司（GST）研发了TrustID解决方案，通过电子日志、语音及定位数据对每批农产品进行识别与溯源。当出现质量问题时，该技术有助于精准定位种植区及生产资料使用过程。
+
+2027—2030年阶段，农业与环境部将为主力出口产业链扩大全流程电子溯源，优先覆盖高风险品类及要求逐批核验的出口市场，将数据与国家数据中心联通。
+
+推进土地、种植区、耕作档案、产品数据数字化进程正逐步形成农业同步透明的管理方式，助力提高价值链透明度，提升生产效果和农产品竞争力，为越南农业可持续发展注入强劲动力。（完）
+
+標籤：数据数字化、农业、贸易顺差、国内生产总值、粮食安全、'数据数字化、粮食安全'
+
+
+---
 ### 突破370亿美元大关：越南电商逐步走出“灰色地带”
 
 *2026-12-28 09:57｜更新：2026-12-28 13:02｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1fJ97w8oaXluCfMST_kIoAJ_qCQ0WvAxDacU64z4HPug/01-238.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1fJ97w8oaXluCfMST_kIoAJ_qCQ0WvAxDacU64z4HPug%2F01-238.jpg.webp&q=75"></div>
 
 2026年，越南电子商务市场规模预计达约375亿美元，实现连续第10年增长。在规模扩张的同时，卖家实名认证、平台代扣代缴税款以及在线交易商品海关监管等法规框架已基本成型，按照越共中央政治局关于推进国家科学技术、创新与数字化转型突破发展的第57-NQ/TW号决议精神，推动数字市场迈入以数据驱动透明化的新阶段。
 
@@ -906,7 +916,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 *2026-12-27 20:45｜更新：2026-12-27 21:41｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w/cuu-ho-tau-ca.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhLqOmRs9hQ2WgSZT8oQdKueuHUStDwkzTG5czZkeP95w%2Fcuu-ho-tau-ca.jpg.webp&q=75"></div>
 
 据海防市边防部队指挥部消息，白龙尾边防哨所近日同有关职能部门配合，在白龙尾岛海域及时营救了一艘遇险渔船上的10名船员。
 
@@ -1218,7 +1228,7 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 在祖国边陲，海浪日夜轻拍着洁白的沙滩，沿海居民的生活与这片土地的历史沧桑紧密相连。每逢春天来临，人们总会不约而同地走向一处已有数百年历史的神圣之地。那就是广宁市芒街二坊的万宁古亭，一座承载着祖国边陲世代居民记忆、信仰与文化特色的古老建筑。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V/720.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FdKaI-aTn3OQ-53S3BhdByVjN2hAHEYl2o7n9j93sP36vqbVrnjKQq6BOmn8lyT7V%2F720.jpg.avif&q=75"></div>
 
 每年初春，当节庆彩旗将整个村庄装点得一片火红时，万宁村民便齐聚村亭，共同参加万宁亭传统庙会。这是一项具有浓郁东北沿海文化特色的传统节庆活动。
 
@@ -1315,6 +1325,36 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 截至12月13日下午，本届展会累计接待观众约70万人次，是2024年上届展会的两倍。展会不仅为促进国际合作搭建了平台，也让民众有机会亲眼见证越南国防工业的发展成就，进一步激发爱国情怀和民族自豪感。（完）
 
 標籤：国际防务展、嘉林机场、武器装备、军事技术、'国际防务展、军事技术'
+
+
+---
+### 投资总额为4800亿越盾的旅游项目在山罗省动工兴建
+
+*2026-12-28 10:25｜更新：2026-12-28 13:05｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhaV3Xb-hRlqlLYgJu7rQItJ_qCQ0WvAxDacU64z4HPug/son-la.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+12月27日上午，长安山罗旅游股份公司在山罗省长安坊鱼村举行长安极光（Chiềng An Aurora）项目开工仪式。该项目投资总额为4800亿越盾，占地面积12.26公顷。项目建成后有望进一步丰富当地旅游产品，创造更多就业机会，推动地方经济发展。
+
+出席开工仪式的有越南佛教协会中央理事会副主席释清决上座，山罗省委常务副书记、省人民议会主席炉明雄同志。
+
+2026年10月25日，山罗省人民委员会签发第2688/QĐ-UBND号决定，批准长安极光项目的投资主张，同时核准该项目的投资方。2026年11月20日，长安坊人民委员会签发第971/QĐ-UBND号决定，批准该项目1/500比例尺的详细规划。
+
+项目总占地面积12.26公顷，其中7.26公顷保持原有地貌，以保护自然景观；其余5公顷用于建设技术设施和服务设施。
+
+根据设计，项目建成后每年可接待游客30万至40万人次。项目资金通过银行最高达3840亿越盾的信贷承诺予以保障。
+
+项目分两个阶段实施。其中，第一阶段占地8公顷，投资额2640亿越盾，预计于2028年第三季度投入试运行。主要建设内容包括一套一级电梯系统(塔高132.2米)、一座长46.525米的空中玻璃桥、一座面积约2000平方米的景观湖、服务及商业区及13栋度假屋。
+
+第二阶段占地4.26公顷，投资额2160亿越盾，预计于2030年第四季度全面投入运营。建设内容包括城堡群、餐厅、观景塔、面积1000平方米的无边际泳池、酒店、接待中心及综合服务区。
+
+在仪式上，长安山罗旅游股份公司代表承诺，将集中投入资金、人力和设备资源，确保项目按进度推进，保障工程质量。投资方确认，将严格遵守投资、建设、土地、环境保护、消防和劳动安全等方面的法律规定，最大限度减少项目建设对当地居民生活的影响。
+
+投入运营后，长安极光项目有望成为山罗省新的旅游产品，助力挖掘当地自然景观和文化特色资源，提升区域旅游吸引力。项目还将着力拓展农产品销售市场，增加财政收入，并为当地约160名劳动者提供稳定就业岗位。
+
+值此之际，长安坊人民委员会向在长安极光项目实施过程中表现突出的1个集体和11名个人颁发了表彰证书，长安山罗旅游股份公司向祖国阵线委员会捐赠3000万越盾，并向鱼村管理委员会赠送电脑。（完）
+
+標籤：山罗省、旅游项目、长安极光、旅游产品、'山罗省、旅游产品'
 
 
 ---
@@ -1420,126 +1460,42 @@ SwiftHub股份公司首席运营官陈公欢认为，完善身份认证与产品
 
 
 ---
-### 湄澜合作：越方作用主要体现在四个方面
+### 白俄罗斯大使博罗维科夫希望越白两国政治合作成果转化为实质性合作项目
 
-*2026-12-27 17:02｜更新：2026-12-27 21:42｜Nhan Dan Online*
+*2026-12-28 13:48｜更新：2026-12-28 17:54｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
+在2026年收官之际接受越通社记者采访时，白俄罗斯驻越南特命全权大使弗拉基米尔·博罗维科夫（Vladimir Borovikov）评价称，2026年是两国关系的“突破之年”，希望政治成果能够转化为实质性的经贸合作以及人文交流，尤其是面向年轻一代的交流。
 
-湄公河—澜沧江合作第五次领导人会议于2026年12月27日至28日在中国广西桂林举行。本次会议具有重要意义，标志着该机制形成和发展的10年历程。
+2026年实现突破，为新合作阶段奠定基础
 
-接受越通社驻华记者关于越南在湄澜合作机制的作用和贡献的采访时，广西社会科学院越南研究所所长陈红升研究员表示，越南是湄澜合作的共同发起国、积极参与者和重要贡献者，越方作用主要体现在四个方面。
+博罗维科夫大使表示，白俄罗斯总统亚历山大·卢卡申科（Aleksandr Lukashenko）于12月1日至3日对越南进行的正式访问取得圆满成功。2026年两国高层交往密集的动力，源于2025年5月越共中央总书记苏林访问白俄罗斯时，两国领导人决定将双边关系提升至战略伙伴水平。
 
-第一，积极参与机制建设和议程设置。越南围绕基础设施互联互通、物流与供应链、数字经济、区域机制协调等提出多项倡议，推动湄澜合作更好对接各国发展需求，并加强与东盟、湄公河委员会及大湄公河次区域经济合作等机制的衔接。越南还将于第五次领导人会议后接任湄澜合作共同主席国，为机制未来发展承担更多责任。
+博罗维科夫大使重点提及了今年的两大亮点。在互联互通方面，两国人民首次乘坐白俄罗斯航空（Belavia）的直飞航班往返两国（涵盖包机与定期航线），这是促进两国公民面对面交流的关键因素。在文化交流方面，白俄罗斯大剧院演员首次赴河内演出，登上了还剑湖剧院的舞台。
 
-第二，积极推动水资源可持续治理。2026年11月19日，越南农业与环境部部长郑越雄与中国水利部副部长刘冬顺在河内共同主持第二届湄澜水资源合作部长级会议。会议以“推进全流域合作，实现湄澜流域水资源可持续发展”为主题，审议通过了《第二届湄澜水资源合作部长级会议联合声明》和“湄澜兴水惠民行动”项目库，并见证《在湄澜水资源合作机制下相互提供湄公河—澜沧江流域水文信息的谅解备忘录》的签署，实现湄澜六国全流域24个关键水文站全年水文信息常态化共享，为谋划水资源合作“2.0版”发挥了重要作用。
+经贸合作也取得了重要进展，双边贸易实现了强劲增长。然而，白俄罗斯大使指出，两国领导人设定的目标是把政治成果与互信转化为经贸领域的实际成效。此访期间签署的2027—2029年合作发展路线图，正是下一阶段的“行动纲领”。“白俄罗斯与越南的任务，就是实现两国领导人既定的目标。我相信我们一定能够达成这一目标。” 白俄罗斯大使博罗维科夫强调。
 
-第三，持续拓展安全与发展合作。2026年3月，首次中越外交、国防、公安“3+3”战略对话部长级会议在河内举行；4月，越南外长签署《加入书》、公安部长签署《声明》，正式加入湄公河—澜沧江综合执法安全合作中心，成为中心第五个成员国，为六国加强情报共享、跨国犯罪协查、联合执法及执法能力建设提供了新的支撑。越南公安部已明确表示，将积极推动设立打击跨国网络诈骗工作组、深化执法能力建设合作。
+博罗维科夫大使认为，经贸合作是衡量各国之间互信程度的“试金石”。机械制造、制药及农产品等领域将继续得到推进。
 
-第四，积极促进经贸与人文联通。中国连续多年保持越南最大贸易伙伴地位；2025年中国游客赴越南超过530万人次，是越南最大外国游客来源国；越南榴莲对华出口达30亿美元，超过泰国成为中国最大的榴莲进口供应源。越南在湄澜合作专项基金支持下已实施农村供水、流域治理、大坝安全监测、水文观测等70余个合作项目，惠及九龙江平原等广大地区民众。
+面对物流与地理距离带来的制约，博罗维科夫大使指出，双方有必要从单纯的贸易模式向更深层次的产业合作领域转型。
 
-陈红升所长认为，从广西角度看，越南既是澜湄合作的重要成员，也是广西面向东盟开放合作的重要伙伴。双方可将地方合作同多边机制建设相衔接，把桂越合作形成的实践经验转化为服务澜湄区域发展的公共产品。
+以成功案例为例，博罗维科夫大使提到了位于兴安省的组装白俄罗斯车型和有望拓展至东盟市场的MAZ汽车厂。借助12月初访问之机，白方在兴安省开工建设农产品与食品生产加工厂，其中包括乳制品加工。博罗维科夫大使表示，该厂将采用白俄罗斯原料与技术，生产契合越南市场的乳制品，助力保障越南的粮食与食品安全。
 
-谈到湄澜合作机制的形成与发展时，陈红升所长指出，2016年启动以来，湄澜合作已由“搭框架、拓领域”的建设期逐步迈入“强机制、重实效”的深耕期，当前正处在向“湄澜合作2.0版”提质升级的新阶段。她认为，机制保持蓬勃发展的根本原因，在于六国始终将睦邻友好作为政治基础，将共同发展作为首要任务，将民众福祉作为价值归宿，坚持以平等协商凝聚共识、以务实项目落实共识、以开放包容拓展合作。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKF8F7wAQv0LYdzjlG00IfytvJkKusRY264RORwMR6ptJ_qCQ0WvAxDacU64z4HPug%2Fvnanet-daisu-1227.jpg.avif&q=75"></div><p align="center"><em>白俄罗斯驻越南特命全权大使弗拉基米尔·博罗维科夫接受越通社记者采访。（图片来源：越通社）</em></p>
 
-陈红升所长强调，十年来，六国秉持“发展为先、平等协商、务实高效、开放包容”的澜湄精神，创造了“天天有进展、月月有成果、年年上台阶”的澜湄速度。（完）
+2026年，白俄罗斯还开始向越南出口牛肉，预计将很快完成禽肉的认证程序。博罗维科夫大使认为，双方需继续完善彼此商品准入的相关手续，其中包括涉及《越南—欧亚经济联盟（EAEU）自由贸易协定》的问题以及白俄罗斯商品进入东盟市场的议题。
 
-標籤：越南、中国、湄澜合作、越中友谊、'越南、越中友谊'
+白俄罗斯愿依托自身技术在越南生产具有竞争力的产品；反过来，在白俄罗斯，双方可借助越方经验生产面向欧亚经济联盟成员国供应的商品。“携手同行，我们将更加强盛。” 博罗维科夫大使说。
 
+在教育领域中，博罗维科夫大使表示，胡志明主席访问明斯克之后，越南专家赴白俄罗斯高校深造的培养项目正式启动。苏联时期，白俄罗斯曾为越南培养了相当数量的专家、副博士与科学博士，其中许多人至今仍在为越南的经济发展做出贡献。后苏联时代赴白俄罗斯留学的越南学生数量虽大幅减少，但双方正积极营造双向吸引留学生的良好前景；关于人才培养的补充协议已经签署，博罗维科夫希望该协议能尽早生效。
 
----
-### 网络攻击：跨境威胁
+在科技领域，负责该领域的政府间委员会已于2026年召开会议，明确人工智能、数字化转型与技术转让为需要持续推进的方向。博罗维科夫强调，必须加快将研究成果转化为经济实践，即“实现已有成果的商业化”。
 
-*2026-12-26 23:55｜更新：2026-12-27 03:56｜Nhan Dan Online*
+在越生活与工作四年后，他坦言称，若缺乏面对面的人际交往，便难以推动商业合作或落实任何项目。“我们需要当面交流、直视彼此、增进理解并携手向前。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGS_QW5vBLH8rFFlAU3cqGNkrNtThZ16oGrSlmbflBjkEb9V_05jQJYBZCEWfoIHmQ%2Ftoan-canh-an-ninh-mang-tuong-lai.png.webp&q=75"></div>
+博罗维科夫大使表示，2027年两国将迎来建交35周年及胡志明主席首次访问明斯克70周年。双方计划举办一系列活动，包括国家级对外活动及若干标志性文化活动。白俄罗斯大剧院演员将继续赴越演出，希望演出范围能拓展至各地方省市；越南艺术家也将赴白俄罗斯演出。
 
-网络攻击的严重性及其广泛影响正对许多国家的安全、经济稳定和社会生活构成直接威胁。网络空间正在形成复杂的对抗态势，国际社会亟须采取更加有力的行动。
+在向年轻一代传递寄语时，博罗维科夫大使表示，越南人在白俄罗斯始终受到热情接待，同时直飞航班正为白俄罗斯青年探索越南创造便利条件，从而成为两国关系持续发展的根基。博罗维科夫大使希望越来越多的越南儿童赴白俄罗斯访问。
 
-全球范围内，利用人工智能（AI）实施的网络攻击不断增加，攻击目标涉及大型企业、政府机构、金融机构、零售企业以及交通、能源等关键基础设施，网络安全形势令人担忧。在比利时，零售、银行、邮政和教育科技等领域的大型企业成为黑客攻击的目标。希腊银行间支付系统DIAS遭到黑客入侵，部分个人数据因此泄露。在捷克，黑客利用软件漏洞入侵系统，导致一些城市被迫断开部分服务器的连接，公共服务也因此受到干扰。
+值此新年之际，白俄罗斯大使博罗维科夫祝愿在两国政治与经贸关系中具有历史意义的2027年带来更多美好成果，同时表示正热切期待于2027年2月与越南人民共庆农历春节。（完）
 
-法国发生一起数据盗窃事件，近15.7万人的个人信息遭到窃取，其中包括多名记者。俄罗斯网络安全专家也警告称，针对企业会计部门、利用自动转账手段实施的网络攻击案件急剧增加，估计造成的损失高达数十亿卢布。尽管各类网络攻击在规模和手段上有所不同，但这些事件反映了一个不容忽视的现实，即没有任何国家、组织或行业能置身于网络安全风险之外。
-
-当前值得关注的是人工智能正在改变网络威胁的性质。过去，实施复杂的网络攻击往往需要高水平的黑客团队，并进行长时间准备，而如今，AI已能够将多个环节自动化，包括信息搜集、漏洞探测、入侵方案制定和数据利用。据法国国家网络安全局局长文森特·斯特吕贝尔（Vincent Strubel）警告，过去一些需要数周时间准备的工作，如今利用人工智能只需数小时就能完成。微软公司首席执行官萨提亚·纳德拉（Satya Nadella）认为，令人担忧的是黑客发现并利用漏洞的速度可能远远超过相关机构更新系统和修复漏洞的速度。攻击者正是利用了这一防御薄弱环节。
-
-网络攻击背后交织着经济利益、间谍活动、战略竞争和地缘政治因素，使网络安全形势更加复杂。攻击目标也从数据和金融账户扩大到对经济发展至关重要的关键基础设施。网络犯罪团伙日益专业化，逐渐形成跨境犯罪网络，从事被盗数据和恶意软件交易，并提供系统入侵服务。与此同时，针对政府机构、科研组织和科技企业的网络攻击则可能旨在窃取商业机密、战略信息和知识产权。韩国蔚山科学技术院教授李世石（Lee Se Dol）警告称，网络攻击可能导致国家电网运行中断。这一警告表明，网络攻击不仅会造成经济损失，还可能对国家安全构成威胁。
-
-面对日益严峻的挑战，各国亟须从被动应对转向主动防范。保护能源、金融、电信、交通、医疗等关键基础设施以及国家数据库，应成为各国网络安全工作的首要任务。国际合作是应对网络安全威胁的重要支柱，因为攻击者可能在一个国家实施攻击，利用另一个国家的服务器，而受害者则可能遍布世界各地。加强网络威胁信息共享、协调开展调查、追踪非法资金流向，并在发生重大网络安全事件时积极相互支持都是应对网络安全威胁的重要举措。（完）
-
-標籤：网络、攻击、威胁、软件漏洞、'网络、软件漏洞'
-
-
----
-### 美国不会放松对非法移民的遣返力度
-
-*2026-12-26 20:10｜更新：2026-12-26 22:10｜Nhan Dan Online*
-
-美国国土安全部（DHS）部长马克韦恩·马林明确表示，尽管民主党在11月3日举行的中期选举后掌控了国会，但唐纳德·特朗普总统领导的政府仍将继续严格执行联邦移民法律，不会放松对非法移民的遣返力度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jpQQli-2g7A33ptD7J1C03pCk1RNfCdzf9gd5gFU7d6Q%2F2612mi.jpg.webp&q=75"></div>
-
-在回答媒体有关减少移民执法行动呼声的提问时，马林部长强调，特朗普政府不会改变现行政策。他表示，防止发生危害美国民众生命安全的事件，是有关部门继续履行职责的重要动力。
-
-马林部长认为，国会力量对比的变化不会影响美国国土安全部的执法职责。他强调，美国国土安全部没有立法权，其职责是执行国会通过的法律。因此，在国会对相关法律作出调整之前，该部门将继续执行现行规定。
-
-马林部长还批评部分政客利用移民问题谋取党派利益，同时强调，美国国土安全部的职责是维护美国领土安全、保障民众安全，不受政治盘算的左右。
-
-据白宫提供的数据，自特朗普总统重返白宫以来，约有350万名非法移民被驱逐出境或自愿离开美国。其中，约130万人被驱逐出境，另有约220万人自愿离开美国。美国政府还记录了约140万次移民执法逮捕。
-
-特朗普总统于2025年7月4日签署的《大而美法案》（OBBBA）追加拨款450亿美元，用于扩大美国移民与海关执法局（ICE）的移民拘留能力。这笔资金可使用至2029年9月30日。
-
-马林部长表示，在特朗普总统的领导下，美国已连续19个月没有将边境地区的非法移民释放并安置到美国内陆地区。他还表示，美国治安状况在多个方面有所改善，其中，因芬太尼过量服用而死亡的人数下降了45%，相当于挽救了约4.7万人的生命。他认为，这是值得肯定的成果，不应成为政治争议的议题。
-
-在国家安全方面，马林部长表示，特朗普政府已逮捕2600多名被认定或涉嫌与恐怖主义活动有关的人员，并将2700多名此类人员驱逐出境。
-
-美国安全部门使用“已知或疑似恐怖分子”（Known or Suspected Terrorists，简称KSTs）这一术语，指被列为已知或疑似与恐怖主义活动有关的人员。然而，被列为KST人员并不意味着其已被法院判定犯有恐怖主义罪行，也不意味着其一定是在上一届政府执政期间进入美国的。
-
-上述表态表明，特朗普政府继续将移民执法和边境管控视为政策优先事项之一，同时释放出信号，即使民主党从2027年初开始掌控国会，特朗普政府仍将坚持这一政策方向。然而，双方在预算、移民管理机构运作监督以及移民权益保障规定等问题上的分歧，可能成为新一届国会中两党争论的焦点。（完）
-
-標籤：美国、非法移民、美国国土安全部、'美国、美国国土安全部'
-
-
----
-### 从寻于豪气到西南部土地与人民的英雄赞歌
-
-*2026-12-22 10:50｜更新：2026-12-22 13:33｜Nhan Dan Online*
-
-1945年9月23日法国殖民者再次开枪侵略我国后，响应胡伯伯发出的全国抗战号召，秉持抗击外国侵略者的爱国精神，西南部地区军民组织了多场战斗，给敌军造成重大损失。其中，最具代表性的是芹苴寻于（Tầm Vu）大捷。1946年至1948年间接连进行的四次伏击战，不仅使法军的扫荡和补给图谋破产，还标志着革命武装力量的跨越式成长和人民团结的力量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLK1IlVF-0pU2K2tWDWksgnRS7HWy-_CKCDpJzySrxRQv7-xb5Le2ngLhMLkHB8l01Q%2Fhatien.jpg.webp&q=75"></div>
-
-1945年底，法军从丐冷战线出发占领丐则，企图打通通往隆美、渭清、迪石和上乌明北部地区的道路。芹苴、迪石的主力部队与新富盛乡游击队坚守阵地，在这条交通要道上不断阻击敌军。掌握敌方运兵运粮机动车队的行动规律后，我军决定在寻于桥头设伏。
-
-据芹苴省党部历史记载，1946年1月20日上午，一支近一个排的突击队分成三个班提前埋伏。
-
-当由一辆小轿车领头，后面跟着两辆满载士兵的护卫卡车进入火力射程时,各班突然同时开火。法军士兵惊慌跳车，向道路两侧疯狂扫射。面对敌方火力，我军迅速沿河岸安全撤离。寻于第一战毙伤敌军10余人，其中包括法国远征军西部司令德赛尔（Dessert）上校，他是法军在印度支那战场的五名高级军官之一。
-
-10多个月后，1946年11月12日，在同一条道路上，第68连与城市工作队、冲锋公安队和奉协游击排在吴鸿佳同志的指挥下，再次对法军车队予以沉重打击。仅约15分钟的交战中，我军摧毁敌车3辆，歼灭法军60人，缴获各类枪支60支以及大量军需物资。寻于第二战的胜利吸引了大批民兵和游击队员申请加入第68连，为战线增添了生力军。
-
-约半年后，1947年5月3日，由西南部区区长黄潘户指挥的区属部队和芹苴武装力量（吴鸿佳同志指挥芹苴武装力量）在寻于第三战中取得新的进展。凭借区兵工厂自制的地雷、手榴弹，结合缴获的武器，并增配一个装备重机枪和迫击炮的火力支援排，我军在距寻于桥500米、朝着沥瑰（Rạch Gòi）方向设伏，截击从芹苴出发为京穷（Kinh Cùng）哨所运送补给的敌车队。此战我军摧毁敌军车8辆中的6辆，毙伤法军近200人，缴获重机枪8挺和大量枪支弹药，我方仅6名战士负伤。
-
-近一年后，1948年4月19日，由区长陈文饶和参谋长武光英指挥的寻于第四战，无论在规模还是作战艺术上都达到了巅峰。此时，芹苴武装力量已发展为第122团。此战集中了主力部队、地方部队、武装公安特动队三种部队以及民兵游击队和前线民工的协同力量。
-
-此战经过一个多月的周密准备，以佯攻、诱敌、迷惑敌人的战术给人留下深刻印象。1948年4月18日下午，部队秘密进入埋伏阵地。4月19日15时，敌车队从沥瑰方向开往芹苴，进入伏击圈，我军同时开火。此战歼敌100余人（其中有一名上尉），俘敌80人，摧毁敌机动车14辆中的12辆，缴获枪支200余支，并首次缴获一门105毫米重炮。当地群众牵来一对水牛帮助拖炮，并用船只将其安全运回根据地。
-
-寻于第四战的胜利是西南部战场与1947年秋冬战役主战场的紧密配合的结果，削弱和牵制了敌军力量，使其无法支援主战场；彰显了指挥艺术的成熟和抗击外国侵略战争中“依靠人民”的力量。寻于大捷的豪迈气势鼓舞、激励了西南部地区军民，形成强大的感召力，推动他们奋起抗敌救国。
-
-寻于第四战的胜利是西南部战场与1947年秋冬战役主战场的紧密配合，削弱和牵制了敌军力量，使其无法支援主战场；彰显了指挥艺术的成熟和抗击外国侵略战争中“依靠人民”的力量。
-
-在迪石—河仙水乡（今坚江省及周边地区），这一精神迅速融入全国的共同脉搏，将沼泽地和河渠变成战斗堡垒和坚强后方。
-
-据省委宣教部编纂、2015年出版的《坚江抗法斗争（1930—1954）》一书，响应这一号召，迪石、河仙地区军民投入战斗，主动态势日益明显。从1946年底到1947年，锄奸、破伪政权、发展救国团体的运动广泛开展，瘫痪了敌人的许多基层机构，扩大了农村的自主地区。
-
-卫国团、“黄守部队”“陈胜部队”“陈骑部队”等地方武装力量与民兵游击队接连立功：在翁虎角伏击敌车队，在白旗击沉装甲船，拔除隆梁哨所，破坏群桥，阻断敌人水陆交通。到1947年底，迪石和河仙的许多村社已摆脱殖民者的“平定”统治。
-
-在河网密布的地区，我军民筑坝拦河、挖沟破路，成为抗战运动中富有力量的创举。从安边县的第四、第六、第七堤坝，洪民县的扎冰堤坝、塘莫堤坝，到永济河、迪石—河仙运河上的各堤坝，群众既拦截敌船，又巧妙地开挖便道、用树木筑坝以保护水流和农田。1948年8月4日在迪石—朔隋线上的伏击战、1948年12月对忠师密探网络的打击等多场大胆的战斗，沉重打击了敌人的平定和侦察图谋。
-
-在军事斗争的同时，解放区也是建设新生活的地方。抗战政权逐步实行减租，向农民临时分配土地，动员献田，开办平民学务班扫除文盲，关心医疗卫生和文化生活。在后方，“养军米缸”、战士母亲会，以及碾米、缝衣、照料伤病员的一个个夜晚，深刻铭刻了鱼水般的军民情谊。
-
-1949年至1951年间，当地党部和军民面临重重考验：敌人疯狂镇压，农业歉收，有时出现饥荒，机械执行经济封锁方针导致粮食积压，给群众带来不便。然而，正是在艰难困苦中，坚持依靠人民、纠正错误、团结一致的精神使运动重新振作起来。经济政策更加贴近实际，集体生产和商品流通得到疏通等。
-
-据安江省委宣教部副部长李玉定介绍，根据原坚江省党部历史资料，进入1953—1954年冬春，与“煊赫五洲，震动地球”的奠边府大捷相呼应，迪石—河仙、安边地区军民同时发起进攻，将作战与敌运工作紧密结合。从1954年2月初攻打第三市镇，到1954年3月6日的浮门大捷，再到1954年4月底完全解放安边县，解放区不断扩大。到1954年7月初，原来两个省的大部分地区已获得解放。此后，《日内瓦协议》于1954年7月21日签署，为艰苦卓绝而光荣的抗法战争画上句号。
-
-从当年的全国抗战号召到威震四方的寻于大捷，西南部地区军民所形成的感召力和豪迈气势表明：党心与民心相融合时，人民战争的力量能够战胜一切历史风暴，走向全面胜利。（完）
-
-標籤：寻于、西南部、全国抗战、法国殖民者、'寻于、法国殖民者'
+標籤：越白战略伙伴、卢卡申科访越、白航直飞开通、深度产业合作、兴安汽车、食品厂、路线图、建交、'越白战略伙伴、建交'

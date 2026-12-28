@@ -4,25 +4,27 @@
 
 因應聯邦政府有意收回達爾文港 (Darwin Port) 租約，中方已就此訴諸美國的調解中心，指控澳洲違反國際規則。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/86/d2/b4cbd59e425db9754c7e8a3b3f8a/20240512163699053090-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A sign is seen at the entry to Darwin Port in Darwin with both English and Chinese characters.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F86%2Fd2%2Fb4cbd59e425db9754c7e8a3b3f8a%2F20240512163699053090-original.jpg&q=75"></div><p align="center"><em>A sign is seen at the entry to Darwin Port in Darwin with both English and Chinese characters.</em></p>
 
 北領地政府將達爾文港租給中企 99 年，一直被質疑不利於國家利益。 Source: AAP / Darren England
 
 Published 28 December 2026 6:00 pm
 
-澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向總部位於美國華盛頓的國際投資爭端解決中心 (International Centre for Settlement of Investment Disputes, ICSID) 提出申訴，指控澳洲政府違反國際規則。
+Updated Just now, 10:18 pm
 
-公司指，聯邦政府「違反了澳洲和中國政府之間的自由貿易協定」，因為公司受到了在類似情況下不及給予本國投資者的待遇。
+澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
-澳廣獲得的文件顯示，中心已受理案件，可能需要 24 個月的時間審理，而嵐橋和澳洲政府已分別支付了 20 萬美元的初期訴訟費用。文件也確認了雙方聘請的法律顧問，其中澳方有來自雪梨和倫敦的知名大律師。
+嵐橋集團聲稱，聯邦政府違反澳中自由貿易協定，沒有給予公司與同類情況下澳洲本土投資者相同的待遇。
 
-2015 年，北領地政府以 5.06 億元的價格將達爾文港租給嵐橋 99 年，之後該交易一直被澳洲政界人士質疑不利於國家利益。
+ABC 取得文件顯示，國際投資爭端解決中心已正式受理案件，預計審理過程可能長達 24 個月。嵐橋集團及澳洲政府分別支付 20 萬美元的初期訴訟費用。文件披露雙方聘請的法律代表，澳洲政府法律團隊包括來自雪梨及倫敦的知名大律師。
 
-工黨政府上台後，表示會採取行動，將港口重新置於澳方控制之下。總理艾巴尼斯 (Anthony Albanese) 在 11 月在華出席亞太經合組織峰會期間，被記者問到，對達爾文港的承諾會否在本屆任期內兌現。
+2015 年，北領地政府以 5.06 億元，將達爾文港租予嵐橋集團，租期長達 99 年。這宗交易其後一直受到澳洲政界人士質疑，認為可能損害國家利益。
 
-他回答：「是的，這是我們所做的承諾，而且是始終如一的承諾。當然還有一些手續需要進行，包括國際程序，但我們已明確表明了我們的立場：達爾文港應該由澳洲人掌控。」
+工黨政府上台後，表示會採取行動，將港口重新置於澳方控制下。總理艾巴尼斯 (Anthony Albanese) 11 月出席亞太經合組織峰會期間，被記者問到，對達爾文港的承諾會否在本屆任期內兌現。
 
-不過，嵐橋表示該公司從未就達爾文港的租約問題與聯邦政府進行磋商或談判。
+他回答：「這是我們所作承諾，而且是始終如一的承諾。當然還有一些手續需要進行，包括國際程序，但我們已明確表明立場，達爾文港應由澳洲人掌控。」
+
+嵐橋表示，公司從未就達爾文港的租約問題與聯邦政府進行磋商或談判。
 
 
 ---
@@ -32,7 +34,7 @@ Published 28 December 2026 6:00 pm
 
 澳洲國內航空市場可能有新廉航加入，有望增加市場競爭，令國內機票價格下降。不過，過往多間新航空公司先後倒閉，外界關注新公司能否長遠經營。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/65/7a/2b678b5440edb8764fdad9ce5411/20261224147816155944-original-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>People in high-vis vests wave Australian flags on an airport tarmac as a red, yellow and white passenger jet sits nearby.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F65%2F7a%2F2b678b5440edb8764fdad9ce5411%2F20261224147816155944-original-2.jpg&q=75"></div><p align="center"><em>People in high-vis vests wave Australian flags on an airport tarmac as a red, yellow and white passenger jet sits nearby.</em></p>
 
 越捷澳洲航空 (Vietjet Australia) 計劃於 2027 年中，開辦澳洲國內航線。 Source: AAP / Darren England
 
@@ -90,13 +92,13 @@ Cherrie 航空公司行政總裁梅伊 (David May) 今年 10 月表示，公司�
 
 聯邦政府加強打擊國家殘障保險計劃 (NDIS) 詐騙，表示相關監管措施帶來約 25 億元的節省及資源效益。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/e2/0d/310f79194192b3c84387d4ba77df/20260803194712076577-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>NDIS STOCK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe2%2F0d%2F310f79194192b3c84387d4ba77df%2F20260803194712076577-original.jpg&q=75"></div><p align="center"><em>NDIS STOCK</em></p>
 
 雪梨一名 57 歲女子因詐騙 NDIS 資金，被判囚七年半，創下同類案件最高刑期紀錄。 Source: AAP / JAMES ROSS/AAPIMAGE
 
 Published 28 December 2026 11:36 am
 
-Updated 10 hrs ago, 11:39 am
+Updated 11 hrs ago, 11:39 am
 
 聯邦政府加強打擊國家殘障保險計劃詐騙。政府公布數據顯示，2026 年 10 宗 NDIS 欺詐定罪案件中，有 9 宗判處監禁，刑期合共超過 36 年，另有七名被告已認罪，預計 2027 年判刑。
 
@@ -124,7 +126,7 @@ Updated 10 hrs ago, 11:39 am
 
 熱帶氣旋歐文 (Owen) 預料於周日及周一影響昆州最北部沿岸地區。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/73/6f/93b8063a48539f8f9512adaf6e39/cyclone-owen-storm-far-north-queensland.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A car goes through a flooded road lined with trees, splashing water around it</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F73%2F6f%2F93b8063a48539f8f9512adaf6e39%2Fcyclone-owen-storm-far-north-queensland.jpg&q=75"></div><p align="center"><em>A car goes through a flooded road lined with trees, splashing water around it</em></p>
 
 澳洲氣象局表示，凱恩斯以北地區預料受到惡劣天氣影響。 Source: AAP / Brian Cassey
 
@@ -164,13 +166,13 @@ Updated 12 hrs ago, 9:59 am
 
 數十年來，科學家一直尋找暗星系存在的證據。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/31/8b/4a9aac8d4e9695d75556b85ca1b4/20260410190659116955-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F31%2F8b%2F4a9aac8d4e9695d75556b85ca1b4%2F20260410190659116955-original.jpg&q=75"></div><p align="center"><em>Night sky filled with thousands of stars, with the Milky Way stretching diagonally across the image and dark clouds of interstellar dust visible among the stars.</em></p>
 
 澳洲研究人員相信，近日發現的天體可能是一個幾乎不含任何恆星的星系。 Source: AAP / NASA / PA
 
 Published 27 December 2026 12:31 pm
 
-Updated 11 hrs ago, 10:13 am
+Updated 12 hrs ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
@@ -216,7 +218,7 @@ Updated 11 hrs ago, 10:13 am
 
 *2026-12-27 09:20*
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/0a/43/62727efd4d4881660451a51c0943/gettyimages-2009717153.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg&q=75"></div><p align="center"><em>A helicopter drops water onto a bushfire burning across a steep hillside, with bright orange flames spreading through vegetation and thick smoke filling the sky.</em></p>
 
 這場山火令人想起新西蘭 Port Hills 於 2024 年發生山火，當時數百名當地居民被迫撤離。 Source: Getty / Joe Allison
 
@@ -242,7 +244,7 @@ Published 27 December 2026 9:20 am
 
 *2026-12-26 13:54*
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/63/bf/411b881f4fdaa6006e093b6c05b5/20190118001380803592-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>(FILE) GERMANY CRIME IT SECURITY DATA LEAK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2Fbf%2F411b881f4fdaa6006e093b6c05b5%2F20190118001380803592-original.jpg&q=75"></div><p align="center"><em>(FILE) GERMANY CRIME IT SECURITY DATA LEAK</em></p>
 
 家電製造商伊萊克斯 (Electrolux) 及旗下四個品牌的澳洲網站，遭受網絡攻擊。 Credit: SASCHA STEINBACH/EPA
 
@@ -262,7 +264,7 @@ Updated 26 December 2026 5:31 pm
 
 女裝零售品牌 Supré 亦於星期四 (12 月 24 日) 在網站發現「未經授權活動」，其後就事件發表道歉聲明。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/83/be/213486654bada32888022e774852/20261225113976370922-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SUPRE CYBER ATTACK</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F83%2Fbe%2F213486654bada32888022e774852%2F20261225113976370922-original.jpg&q=75"></div><p align="center"><em>SUPRE CYBER ATTACK</em></p>
 
 女裝零售商 Supré 星期四 (12 月 24 日) 在網站發現「未經授權活動」。 Source: AAP / JAMES ROSS/AAPIMAGE
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T10:14:00+00:00</updated>
+  <updated>2026-12-28T11:04:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf</id>
+    <title>Beau Greaves: History-making darts player aiming for world title</title>
+    <updated>2026-12-28T11:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?
+</p>]]></content>
+    <link href="https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?</summary>
+    <category term="Sports"/>
+    <published>2026-12-28T11:04:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf</id>
     <title>Are Kurdish gains unraveling across the Middle East?</title>
@@ -47,10 +58,10 @@
     <id>https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf</id>
     <title>Germany: One dead, several missing after apartment building collapses</title>
     <updated>2026-12-28T08:53:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Neighbors reported being woken by a loud bang before dawn in the western German city of Leverkusen. Emergency crews pulled one person alive from the rubble and evacuated two neighboring buildings.
+    <content type="html"><![CDATA[<p>Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.
 </p>]]></content>
     <link href="https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Neighbors reported being woken by a loud bang before dawn in the western German city of Leverkusen. Emergency crews pulled one person alive from the rubble and evacuated two neighboring buildings.</summary>
+    <summary>Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least one person dead.</summary>
     <category term="News"/>
     <published>2026-12-28T08:53:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.</summary>
     <category term="World"/>
     <published>2026-12-27T08:44:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf</id>
-    <title>Israel kills Hezbollah chief of staff in strike south of Beirut</title>
-    <updated>2026-12-27T06:17:00+00:00</updated>
-    <content type="html"><![CDATA[<p>In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.
-</p>]]></content>
-    <link href="https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf"/>
-    <summary>In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.</summary>
-    <category term="News"/>
-    <published>2026-12-27T06:17:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>

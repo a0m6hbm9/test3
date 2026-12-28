@@ -14,6 +14,14 @@ In the hours before the attack, Cuba had accused the US of "dangerously" present
 
 
 ---
+### UK should condemn US strike on Cuba as illegal, says senior Labour MP
+
+*2026-12-28 11:09*
+
+Trump said on Monday that the US carried out a "precision strike" on Cuba.
+
+
+---
 ### Alcohol-related liver disease surges in over-60s in England, requiring more hospital care
 
 *2026-12-28 09:09*
@@ -118,14 +126,6 @@ Meg Draper was 18 when she died from meningitis while at university in October 2
 
 
 ---
-### The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'
-
-*2026-12-28 06:26*
-
-A first look at what is dominating Monday's front page headlines.
-
-
----
 ### 'I'm not a size 10!' - Your rights to return Christmas presents
 
 *2026-12-28 09:25*
@@ -134,11 +134,27 @@ Consumers have various rights for returns, exchanges or refunds - but shops ofte
 
 
 ---
+### Dog attack victim meets doctor who saved her sight
+
+*2026-12-28 07:06*
+
+Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.
+
+
+---
 ### I was love-bombed and stalked on Snapchat
 
 *2026-12-28 06:18*
 
 Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.
+
+
+---
+### Indian-administered Kashmir sees heaviest snowfall in a decade
+
+*2026-12-28 10:32*
+
+Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
 
 
 ---
@@ -155,30 +171,6 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 *2026-12-27 18:22*
 
 Simon Harris says the Irish government will step up its planning for unification in the new year.
-
-
----
-### Ruth Jones rules out return of Gavin and Stacey to screens
-
-*2026-12-27 15:45*
-
-Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.
-
-
----
-### Record Himalayan snow and rain raises threat of avalanches and landslides
-
-*2026-12-27 22:37*
-
-At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
-
-
----
-### Trump says he plans to ban US cash transfers to Somalia
-
-*2026-12-27 21:44*
-
-The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.
 
 
 ---
@@ -246,16 +238,16 @@ The Kansas City Chiefs give the rest of the NFL a timely reminder as a record ru
 
 
 ---
-### Who has made Troy's Premier League team of the week?
-
-*2026-12-27 23:56*
-
-After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?
-
-
----
 ### 'Player farming' and loyalty bonuses - inside football's loan market
 
 *2026-12-28 08:46*
 
 Loans have become big business for clubs in the Premier League.
+
+
+---
+### From the sublime to the ridiculous - the A to Z of Scottish football in 2026
+
+*2026-12-28 10:48*
+
+BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.

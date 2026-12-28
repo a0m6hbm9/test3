@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://bernama.com/man/</id>
   <title>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</title>
-  <updated>2026-12-28T17:58:00+00:00</updated>
+  <updated>2026-12-28T18:54:00+00:00</updated>
   <author>
     <name>馬新社中文網 BERNAMA（馬來西亞國家新聞社）</name>
   </author>
@@ -66,7 +66,7 @@
     <author>
       <name>BERNAMA</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03?w=800&ssl=1&quality=60"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03"/>
 </p>
 <p>（布城28日马新社讯）交通部长陆兆福指出，该部正准备一份内阁文件，建议为每日往返新山与新加坡且使用柔新捷运系统（RTS）通勤的马来西亚人推出月票。
 </p>
@@ -231,7 +231,7 @@
   <entry>
     <id>https://bernama.com/man/news.php?id=2652628</id>
     <title>为免引发混淆负面观感维护党形象·亨利否认闹情绪辞民进党署理主席</title>
-    <updated>2026-12-28T16:18:00+00:00</updated>
+    <updated>2026-12-28T18:54:00+00:00</updated>
     <author>
       <name>BERNAMA</name>
     </author>
@@ -260,12 +260,20 @@
 <p>“福利事务涉及社会各阶层，无论老少、贫富、男女、子女、父亲或母亲，都会受到影响。这是一项重大挑战。”
 </p>
 <p>较早前，共有44名州议员，即11名部长和33名副部长，在砂拉越州元首府礼堂举行的仪式上接获委任状，并宣誓就职。
+</p>
+<p>另一方面，张庆信今日在砂拉越土保党总部出席砂拉越政党联盟（GPS）最高理事会会议后，向媒体证实该党已接获亨利的辞职信。
+</p>
+<p>他说，接受亨利辞职与否，将先交由民进党下一次最高理事会会议讨论。
+</p>
+<p>“我只是对拿督亨利辞去署理主席职感到遗憾。希望他能冷静下来，平复情绪，然后我们再看看接下来该怎么做。”
+</p>
+<p>针对亨利建议直接委任朋光填补有关职务空缺，张庆信指出，此举不可行，必须获得党代表的同意，或通过下一届党选程序决定。
 </p>]]></content>
     <link href="https://bernama.com/man/news.php?id=2652628"/>
     <summary>为免引发混淆负面观感维护党形象·亨</summary>
     <category term="为免引发混淆负面观感维护党形象·亨利否认闹情绪辞民进党署理主席"/>
     <category term="news malaysia"/>
-    <published>2026-12-28T16:18:00+00:00</published>
+    <published>2026-12-28T18:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://bernama.com/man/news.php?id=2652553</id>

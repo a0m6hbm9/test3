@@ -1,8 +1,48 @@
+### 元首谕令维持政府阵容 御准内阁小幅改组
+
+*2026-12-28 10:53｜Dawson*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20260627-KL-BERNAMA-AGONG-SULTANIBRAHIM-ATM.jpg&q=75"></div>
+
+（吉隆坡28日讯）国家元首苏丹依布拉欣陛下谕令，维持联邦政府现有阵容，同时御准首相提出小幅度内阁改组建议，并强调一切须以人民利益及国家稳定为优先考量。
+
+国家王宫今日发表文告指出，陛下已御准所有部长及副部长恢复履行内阁职务，以确保国家行政工作得以持续运作。
+
+根据文告，联邦政府现有阵容将继续维持，直至首相在本届国会任期届满前，向国家元首提呈解散国会的建议为止。
+
+陛下今日接见首相拿督斯里安华后，作出上述谕令。
+
+较早前，巫统主席拿督斯里阿末扎希于周日声称，他在觐见国家元首后获悉，陛下谕令第16届全国大选最迟须于2027年6月举行。
+
+对此，安华强调，无论是内阁部长的委任，还是国会解散事宜，均须遵循联邦宪法所规定的程序，并依据首相建议及国家元首获宪法赋予的权限处理。
+
+
+---
+### 豪雨涨潮巨鳄闯甘榜 捕鳄团队耗5小时擒获
+
+*2026-12-28 10:47｜Dawson*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fcrocodile.jpg&q=55"></div>
+
+（古晋28日讯）豪雨涨潮，巨鳄现踪！古晋石角甘榜登雅双溪（Kampung Tengah Sungai）昨晚迎来一名“不速之客”，一条长达15尺4寸的雄性鳄鱼，疑在豪雨导致水位上涨后，随潮水进入甘榜，更一度横卧在村内道路上。
+
+这条巨鳄于昨晚约10时被发现，庞大身躯横挡道路，并张开血盆大口，场面令人心惊胆战。
+
+为确保当地居民安全，大马民防部队与砂森林企业机构随即展开捕鳄行动。由于鳄鱼体型庞大，增加了捕捉难度，团队耗时约5小时，最终于今日凌晨3时10分成功将巨鳄捕获。
+
+砂拥有丰富自然生态，境内河流密布，是湾鳄（俗称咸水鳄）的天然栖息地。然而，由于湾鳄具有较强攻击性，人鳄冲突事件时有发生，甚至造成人命伤亡。
+
+随着砂进入年杪雨季，豪雨及水位上涨可能导致鳄鱼活动范围扩大，甚至进入人类居住区域。
+
+民众受促在防范水患的同时，也须提高警惕，格外留意鳄鱼出没，切勿贸然靠近，并及时向有关当局通报，以免发生不幸事故。
+
+
+---
 ### 亨利吉纳辞党职让贤 否认未获擢升闹情绪
 
 *2026-12-28 10:42｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/08/NOOOOO-WATERMARK-14-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F08%2FNOOOOO-WATERMARK-14-2.jpg&q=75"></div>
 
 （古晋28日讯）昨日辞去民进党署理主席职的拿督亨利吉纳澄清，他辞去有关职位，主要是为了维护党形象、声誉及内部团结，同时为获擢升为砂内阁正部长的民进党高级副主席拿督朋光曼吉让路，让后者拥有更稳固的党内领导平台，与党主席携手推动党发展。
 
@@ -56,7 +96,7 @@
 
 *2026-12-28 10:23｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-28-182136.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-182136.png&q=75"></div>
 
 （古晋28日讯）砂人联党在新一届砂内阁及砂议会人事布局中，有超过半数砂议员获得委任，不仅扩大该党在行政及议会体系中的参与面，也为培养新一代领导人才创造更多机会。
 
@@ -114,7 +154,7 @@
 
 *2026-12-28 10:08｜更新：2026-12-28 10:15｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-28-181507.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-28-181507.png&q=75"></div>
 
 （古晋28日讯）砂新内阁大幅重组，不仅涉及人事调整及部门职权重新分配，更释放出砂未来经济发展与治理模式转型的重要信号。
 
@@ -144,51 +184,11 @@
 
 
 ---
-### 莎丽花：推动砂法律现代化 契合时代发展需求
-
-*2026-12-28 09:46｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T144514.217.png?w=800&ssl=1&quality=75"></div>
-
-（古晋28日讯）砂法律及社会发展部长拿督莎丽花哈茜达表示，其部门将全面检讨并评估更新及现代化砂法律需求，以确保相关法令能与时并进，贴合砂未来发展方向。
-
-她指出，更新及现代化砂法律，有助于确保法律制度与时并进，并配合砂总理拿督巴丁宜丹斯里阿邦佐哈里放眼2030年，让砂迈向进步与繁荣发展愿景。
-
-莎丽花哈茜达今日在砂元首府出席内阁部长及副部长委任状颁发暨宣誓仪式后，受访时，这么表示。
-
-同时，她透露，部门将会延续现有社会发展计划，同时探讨更有效方案，进一步加强社会发展工作。
-
-针对她与受委为顾问的前砂妇女、儿童及社区和谐发展部长拿督斯里花蒂玛阿都拉的合作，莎丽花表示，她将会借重花蒂玛丰富的经验，向对方寻求意见与指导。
-
-莎丽花在部门内将获得三名副部长协助，分别是负责法律事务的拿督程明智、负责福利事务的拿督亨利吉纳，以及负责社区福祉事务的拿督陈冠勋。
-
-
----
-### 元首严正警告：不再理会政党游说
-
-*2026-12-28 09:40｜Bong Yi Sien*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20260627-KL-BERNAMA-AGONG-SULTANIBRAHIM-ATM.jpg?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡28日讯）国家元首苏丹依布拉欣陛下发出严正警告，今后将不再理会任何涉及政党政治事务的游说。任何觐见国家元首的安排，仅限于涉及国家行政工作事宜。
-
-陛下也谕令各方继续履行各自职责，以人民利益和国家稳定为重。
-
-陛下强调，这理应是本届任期初宣誓就职的政府所专注的首要任务。
-
-上述谕令是在苏丹依布拉欣陛下今日于柔佛新山巴西柏兰宜王宫，接见首相拿督斯里安华后发出。
-
-早前，在12月24日，苏丹依布拉欣陛下已谕令所有国阵部长及副部长留任，以确保政治稳定及国家行政得以延续。
-
-在此之前，由于巫统与国阵在12月21日决定撤回对团结政府的支持，国阵旗下7名部长和5名副部长随后向首相提呈辞职信。
-
-
----
 ### Safiee sedia pikul tanggungjawab baharu
 
 *2026-12-27 12:34｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T203402.545.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T203402.545.png&q=75"></div>
 
 SIBU, 27 Dis: Ahli Dewan Undangan Negeri (ADUN) Daro, Dr Safiee Ahmad menyifatkan pelantikannya sebagai Timbalan Menteri di Jabatan Premier Sarawak (Integriti dan Ombudsman) sebagai satu penghormatan serta amanah besar yang akan dilaksanakan dengan penuh komitmen dan tanggungjawab.
 
@@ -252,9 +252,9 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 警方同时劝请公众勿作出任何可能影响案件调查的揣测，并欢迎民众积极提供罪案情报，与警方携手打击犯罪，共同维护社会安全及公共秩序。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/bd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fbd4eb46d-f376-4d08-a16f-2de91712ac57.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F8ec54687-8d49-47bd-b875-8d6b40a0726c.jpeg&q=75"></div>
 
 
 ---
@@ -262,7 +262,7 @@ Jelasnya, agenda pembangunan negeri perlu dilaksanakan seiring dengan usaha menj
 
 *2026-12-27 14:15｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/09/WATERMARK-TVS-DO-NOT-DELETE-2026-09-07T112149.282.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F09%2FWATERMARK-TVS-DO-NOT-DELETE-2026-09-07T112149.282.jpg&q=75"></div>
 
 TANGERANG (Banten), 27 Dis: Lima anggota kru syarikat penerbangan didapati positif dadah menerusi ujian air kencing yang dijalankan di Lapangan Terbang Antarabangsa Soekarno-Hatta di Tangerang, Banten, pada Sabtu, dalam operasi polis yang melibatkan saringan terhadap 153 individu, lapor agensi berita ANTARA.
 
@@ -286,51 +286,149 @@ Handrio menggesa orang ramai agar melaporkan sebarang kegiatan penyalahgunaan at
 
 
 ---
-### 安华明日觐见元首 部长委任国会解散皆须遵宪
+### Jaringan lewat Okwuosa hadiah tiga mata buat Kuching City
 
-*2026-12-27 10:55｜Bong Yi Sien*
+*2026-12-27 14:28｜Luqman Muhammad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164015.960.png&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-26-2.png&q=75"></div>
 
-（吉隆坡27日讯）首相拿督斯里安华透露，他将于明天就部长任命及国会解散相关事宜入宫觐见国家元首苏丹依布拉欣陛下。
+KUCHING, 27 Dis: Kuching City FC mencatat kemenangan dramatik 3-2 ke atas Star City FC dalam aksi Liga Super selepas jaringan lewat James Okwuosa memastikan tiga mata menjadi milik pasukan tuan rumah di Stadium Taha Ariffin, sebentar tadi.
 
-安华今日在脸书专页发文指出，联邦宪法规定，无论是部长委任或国会解散，皆仅限于首相建议和国家元首权限。
+Dalam perlawanan yang menyaksikan kedua-dua pasukan saling berbalas jaringan, Star City FC terlebih dahulu membuka tirai jaringan menerusi Endrick Dos Santos pada minit ke-13.
 
-“我明天将觐见国家元首苏丹依布拉欣陛下，向陛下提出劝告，并听取陛下谕令。”
+Star City FC kembali menambah dereta tuan rumah apabila Pedro Henrique Oliveira menyempurnakan sepakan penalti pada minit ke-30.
 
-在安华发表这项声明之前，巫统主席拿督斯里阿末扎希刚宣布，他与所有来自国阵的部长及副部长将重返联邦政府内阁，继续履行委托，并保留各自原有部门职务。
+Kuching City FC bagaimanapun bangkit mencari gol pembukaan menerusi sepakan penalti Ajdin Mujagic pada minit ke-33 sebelum Joao Pedro menyamakan kedudukan , tujuh minit kemudian.
 
-阿末扎希今天在新山巴西柏兰宜王宫觐见国家元首后也透露，苏丹依布拉欣已下达御令，指示第16届全国大选最迟须于2027年6月举行。
+Ketika perlawanan seakan berakhir dengan keputusan seri, James Okwuosa muncul wira Kuching City FC apabila meledak gol kemenangan pada minit ke-90.
 
-早前在12月24日，苏丹依布拉欣曾下旨指示所有部长及副部长继续留任联邦政府，以确保国家政局稳定及行政运作不受影响。
-
-在这之前，随着巫统与国阵于12月21日决定撤回对团结政府的支持，国阵7名部长及5名副部长随后向首相递交了辞职信。
+Kemenangan itu menyaksikan Kuching City FC menamatkan perlawanan dengan keputusan 3-2 di hadapan 3,532 penonton yang hadir menyaksikan aksi berkenaan. -TVS
 
 
 ---
-### PM mempunyai prerogatif mohon pembubaran Parlimen, tentukan tarikh PRU
+### Kerajaan pastikan sebanyak mungkin hasil negara dikembalikan kepada rakyat - PM Anwar
 
-*2026-12-27 11:12｜Lukman Mohd Amin*
+*2026-12-27 13:51｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-27T191137.407.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-16.jpg&q=75"></div>
 
-KUALA LUMPUR, 27 Dis: Perdana Menteri mempunyai prerogatif untuk memohon pembubaran Parlimen serta menentukan masa yang sesuai bagi mengadakan Pilihan Raya Umum (PRU), selaras dengan konvensyen perlembagaan.
+KUALA LUMPUR, 27 Dis: Kerajaan MADANI akan sentiasa mengambil pendekatan yang memastikan sebanyak mungkin hasil negara dikembalikan kepada rakyat, kata Perdana Menteri Datuk Seri Anwar Ibrahim.
 
-Jabatan Peguam Negara (AGC) dalam kenyataan hari ini menjelaskan bahawa dalam keadaan biasa iaitu tanpa melibatkan isu kehilangan sokongan majoriti, pembubaran Parlimen boleh dilakukan oleh Yang di-Pertuan Agong atas nasihat jemaah menteri.
+Anwar berkata sejak menggalas amanah mentadbir negara pada penghujung 2022 sehingga kini, beliau dan pasukan telah berusaha keras membetulkan kepincangan sistem pentadbiran, membanteras rasuah yang telah berakar serta memulihkan ribuan infrastruktur awam yang sekian lama terbiar, rosak dan daif.
 
-Menurut AGC, perkara itu diperuntukkan di bawah Perkara 55(2) Perlembagaan Persekutuan yang dibaca bersama Perkara 40(1) dan Perkara 40(1A).
+Beliau berkata dalam tempoh empat tahun itu, sekolah yang terbengkalai sekian lama berjaya disiapkan, klinik daif dinaik taraf, elaun yang bertahun-tahun tidak disemak juga dinaikkan, selain bangunan warisan turut dipulihkan sebagai lambang jati diri dan kebanggaan negara.
 
-“Yang di-Pertuan Agong boleh membubarkan Parlimen atas nasihat jemaah menteri atau nasihat seseorang yang bertindak di bawah kuasa am jemaah menteri” menurut kenyataan itu.
+“Saya tidak mahu mewariskan masalah yang sama kepada generasi mendatang. Selagi diberi amanah, selagi itulah kita akan bekerja, terus membetulkan yang pincang dan menyelesaikan yang tertangguh demi Malaysia yang lebih baik.
 
-Dalam kenyataan sama, AGC turut menjelaskan bahawa pelantikan menteri dan tiimbalan menteri oleh Yang di-Pertuan Agong adalah berdasarkan nasihat Perdana Menteri.
+“Kita berbangga dengan bangunan pencakar langit, megah dengan projek berbilion ringgit dan gah melaungkan hidup Melayu, tetapi tandas untuk anak-anak kita di sekolah pun sanggup dibiarkan rosak bertahun-tahun lamanya,” kata beliau menerusi hantaran di Facebook, hari ini.
 
-Menurutnya, Perkara 43(2)(b) Perlembagaan Persekutuan memperuntukkan bahawa Yang di-Pertuan Agong hendaklah melantik menteri lain daripada kalangan ahli mana-mana satu Majlis Parlimen untuk menganggotai jemaah menteri atas nasihat Perdana Menteri.
+Perdana Menteri dalam hantaran sama turut menempelak pemimpin yang diberi amanah tetapi sanggup menjarah khazanah negara demi kekayaan sendiri.
 
-Sementara itu, Perkara 43A(1) pula memperuntukkan bahawa Seri Paduka Baginda boleh melantik timbalan menteri daripada kalangan ahli mana-mana satu Majlis Parlimen atas nasihat Perdana Menteri.
+“Sehinggakan selipar yang dipakai pun berharga ribuan ringgit, namun sanggup membiarkan institusi rakyat seperti FELDA dan Tabung Haji dirosakkan, rumah rakyat dan sekolah terbengkalai, manakala klinik, hospital dan pasar kekal daif dan usang,” kata beliau. -TVS
 
-Penjelasan AGC itu hadir susulan perkembangan berkaitan kemungkinan pelaksanaan PRU-16 termasuk kenyataan Perdana Menteri, Datuk Seri Anwar Ibrahim bahawa beliau akan menghadap Yang di-Pertuan Agong, Sultan Ibrahim esok bagi mempersembahkan nasihat serta menerima titah Seri Paduka Baginda.
 
-Terdahulu, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi hari ini mendakwa Sultan Ibrahim menitahkan supaya PRU-16 diadakan selewat-lewatnya pada Jun 2027.-TVS
+---
+### 莎丽花：推动砂法律现代化 契合时代发展需求
+
+*2026-12-28 09:46｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T144514.217.png&q=75"></div>
+
+（古晋28日讯）砂法律及社会发展部长拿督莎丽花哈茜达表示，其部门将全面检讨并评估更新及现代化砂法律需求，以确保相关法令能与时并进，贴合砂未来发展方向。
+
+她指出，更新及现代化砂法律，有助于确保法律制度与时并进，并配合砂总理拿督巴丁宜丹斯里阿邦佐哈里放眼2030年，让砂迈向进步与繁荣发展愿景。
+
+莎丽花哈茜达今日在砂元首府出席内阁部长及副部长委任状颁发暨宣誓仪式后，受访时，这么表示。
+
+同时，她透露，部门将会延续现有社会发展计划，同时探讨更有效方案，进一步加强社会发展工作。
+
+针对她与受委为顾问的前砂妇女、儿童及社区和谐发展部长拿督斯里花蒂玛阿都拉的合作，莎丽花表示，她将会借重花蒂玛丰富的经验，向对方寻求意见与指导。
+
+莎丽花在部门内将获得三名副部长协助，分别是负责法律事务的拿督程明智、负责福利事务的拿督亨利吉纳，以及负责社区福祉事务的拿督陈冠勋。
+
+
+---
+### 元首严正警告：不再理会政党游说
+
+*2026-12-28 09:40｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20260627-KL-BERNAMA-AGONG-SULTANIBRAHIM-ATM.jpg&q=75"></div>
+
+（吉隆坡28日讯）国家元首苏丹依布拉欣陛下发出严正警告，今后将不再理会任何涉及政党政治事务的游说。任何觐见国家元首的安排，仅限于涉及国家行政工作事宜。
+
+陛下也谕令各方继续履行各自职责，以人民利益和国家稳定为重。
+
+陛下强调，这理应是本届任期初宣誓就职的政府所专注的首要任务。
+
+上述谕令是在苏丹依布拉欣陛下今日于柔佛新山巴西柏兰宜王宫，接见首相拿督斯里安华后发出。
+
+早前，在12月24日，苏丹依布拉欣陛下已谕令所有国阵部长及副部长留任，以确保政治稳定及国家行政得以延续。
+
+在此之前，由于巫统与国阵在12月21日决定撤回对团结政府的支持，国阵旗下7名部长和5名副部长随后向首相提呈辞职信。
+
+
+---
+### 砂新内阁聚焦经济发展 李国宗：成效取决于政策落实
+
+*2026-12-28 09:35｜Bong Yi Sien*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FDatuk-Dr-Lee-.jpg&q=75"></div>
+
+（古晋28日讯）砂新内阁通过部门重组，进一步明确发展方向，也让更多年轻领袖参与行政管理。不过，新内阁能否兼顾经济转型与城乡发展，仍是外界关注焦点。
+
+沙巴大学社会科学与人文系副教授拿督李国宗博士认为，关键在于落实政策，确保发展成果真正惠及人民。
+
+李国宗指出，砂政府设立专门负责绿色能源、新经济，以及数字与通讯事务部门，涵盖人工智能、网络安全及数据治理等领域，反映砂政府有意加快推动经济转型，并落实2030年后冠病疫情发展策略目标。
+
+至于法律部门重组，则显示砂政府更重视法律事务及1963年大马建国契约（MA63）相关权益，以便未来与联邦政府展开更有系统及深入的战略性谈判。
+
+李国宗今日在接受本台记者访问时也提到，新内阁不仅调整原有部门架构，也保留多名资深部长，并重新分配部分职务，以确保政策延续性，避免领导层更替影响现有发展计划。
+
+他认为，将相关事务整合在同一部门之下，有助于加强部门之间的协调、加快决策过程，并减少行政程序上的繁琐，从而提升政府服务效率。
+
+“部长职务的安排相信是根据个人背景、专业及过往表现作出考量。例如，拿督安华拉拜继续负责教育及创新事务，同时增加财务治理职责；拿督程明智则受委负责法律事务，与其律师专业背景相符。”
+
+此外，随着砂行政事务日益复杂，增加部门数量也有助于更细致地划分职责，让更多年轻领袖及来自不同族群的代表参与行政管理。
+
+不过，李国宗强调，新内阁真正考验在于政策落实。
+
+“人民关注的不只是投资额，以及数十亿令吉发展计划，更希望看到这些政策为日常生活带来实际改善。”
+
+他提醒，尽管新内阁把重点放在数字经济及人工智能等未来领域，但砂政府也不能忽略内陆地区的基本需求，必须避免城乡之间的经济及科技差距进一步扩大。
+
+他指出，砂政府必须确保各项发展计划真正改善人民生活，同时加强行政透明度、廉洁治理及问责机制，以实际施政表现回应社会监督，争取人民信任。
+
+
+---
+### 砂新内阁重效率问责 黄笃荣：政策须真正惠民
+
+*2026-12-28 09:28｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-2.48.41-PM.jpeg&q=75"></div>
+
+（古晋28日讯）砂人联党古晋支部代秘书兼青年团团长黄笃荣认为，砂新内阁的成立不仅是行政阵容调整，更重要的是通过明确部门分工及绩效评估机制，提升政府施政效率，确保各项发展政策落到实处，真正惠及人民。
+
+黄笃荣今日发文告指出，砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布将在明年首季检视新内阁成员的工作表现，充分体现砂政府对行政效率及施政问责的重视。
+
+“部长职务不仅是一份荣誉，更是一份责任。人民真正关心的，是政府能否有效解决民生问题，以及各项政策能否取得实质成效。”
+
+黄笃荣也认同阿邦佐哈里要求内阁成员深入基层的施政理念。他说，政府决策必须建立在充分了解民情基础上，唯有贴近基层、聆听民意，才能准确掌握人民面对的问题，并制定符合实际需求的政策。
+
+他指出，随着砂朝2030年先进经济体目标迈进，新内阁部门架构及职能分工也必须顺应时代需求。
+
+“尤其是设立专责数字发展事务部门，以及进一步明确能源、新经济、旅游及人才发展等领域的职责，将有助于政府整合资源，更有效地推动经济转型。”
+
+黄笃荣也祝贺砂副总理兼砂人联党主席拿督阿玛沈桂贤，以及获委进入新内阁的砂人联党领袖，并期许他们充分发挥各自专业优势及行政经验，为砂发展作出贡献。
+
+他指出，砂人联党作为砂盟成员党，肩负着反映基层民意及参与政府决策的责任，尤其在城市建设、公共卫生、地方政府服务及青年发展等领域，更应积极回应人民实际需求。
+
+对于年轻一代发展需求，黄笃荣希望新内阁在推动大型经济发展项目的同时，也能更加关注就业机会、创业环境、可负担房屋及生活成本等民生课题，让经济成长切实转化为人民生活素质的提升。
+
+他表示，第13届砂选举已落幕，接下来是各方认真履行职责、务实施政及推动建设的时候。
+
+他与砂人联党古晋支部也将继续扎根基层，聆听居民及商家心声，并通过适当渠道向砂政府反映民意，协助解决各项民生问题。
+
+黄笃荣期许新内阁秉持专业、效率及责任感，积极落实各项施政目标，让人民不仅看到砂经济版图的改变，更能在日常生活中切实感受到发展成果。
 
 
 ---
@@ -340,7 +438,7 @@ Terdahulu, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi hari ini mendakwa Sul
 
 大马气象局发布持续降雨警报，预计多个地区将持续降雨，直到12月29日（星期二）。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/28122026-met-msia.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F28122026-met-msia.jpg&q=75"></div>
 
 （古晋28日讯）大马气象局发布持续降雨警报，彭亨、柔佛和砂拉越预计多个地区将持续降雨，直到12月29日（星期二）。
 
@@ -356,7 +454,7 @@ Terdahulu, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi hari ini mendakwa Sul
 
 *2026-12-28 09:07｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/35ecbc9af53069984a6d2b4906e38793.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F35ecbc9af53069984a6d2b4906e38793.jpeg&q=75"></div>
 
 （瓜拉登嘉楼28日讯）登嘉楼5个县的沿海地区，在12月21日至26日期间，接连发现多包神秘包裹。警方随后展开搜查行动，成功起获重达111.74公斤、估计市值高达890万令吉大麻花。
 
@@ -418,57 +516,29 @@ Terdahulu, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi hari ini mendakwa Sul
 
 吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
 
 
 ---
-### 【网贷陷阱】妻不堪追债压力离家 夫偿还巨款仍遭恐吓
+### 安华明日觐见元首 部长委任国会解散皆须遵宪
 
-*2026-12-27 10:28｜Jeeridyne*
+*2026-12-27 10:55｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-18-at-15.21.38.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-27T164015.960.png&q=75"></div>
 
-（古晋27日讯）网络非法借贷再添受害者！古晋一名家庭主妇因轻信脸书上的快速借贷广告，从最初借款1000令吉却仅收到600令吉，逐步陷入以债养债的困境，最终因不堪追债及恐吓压力而离家出走，一度萌生轻生念头。
+（吉隆坡27日讯）首相拿督斯里安华透露，他将于明天就部长任命及国会解散相关事宜入宫觐见国家元首苏丹依布拉欣陛下。
 
-丈夫得知实情后，前后已偿还约2万1500令吉，却仍不断遭人追债，甚至收到威胁绑架儿子及贩卖其器官的恐吓讯息，令一家人陷入恐慌。
+安华今日在脸书专页发文指出，联邦宪法规定，无论是部长委任或国会解散，皆仅限于首相建议和国家元首权限。
 
-砂人联党公共投诉局主任符祥威日前接获事主丈夫求助后，严厉谴责有关借贷集团以恐吓及勒索手段向受害者追债，并呼吁警方与大马通讯及多媒体委员会（MCMC）联手打击社交媒体上的非法借贷活动。
+“我明天将觐见国家元首苏丹依布拉欣陛下，向陛下提出劝告，并听取陛下谕令。”
 
-据事主丈夫叙述，其妻子最初在脸书上看到快速借贷广告后，主动联系对方。
+在安华发表这项声明之前，巫统主席拿督斯里阿末扎希刚宣布，他与所有来自国阵的部长及副部长将重返联邦政府内阁，继续履行委托，并保留各自原有部门职务。
 
-当时，对方提出的借贷条件是借款1000令吉，实际仅汇入600令吉，却要求她在7天内偿还全额1000令吉。
+阿末扎希今天在新山巴西柏兰宜王宫觐见国家元首后也透露，苏丹依布拉欣已下达御令，指示第16届全国大选最迟须于2027年6月举行。
 
-由于妻子无法如期还款，对方便以逾期一天罚款500令吉相威胁。
+早前在12月24日，苏丹依布拉欣曾下旨指示所有部长及副部长继续留任联邦政府，以确保国家政局稳定及行政运作不受影响。
 
-就在她不知所措之际，另一名自称借贷公司代表的人士通过WhatsApp主动联系她，声称可以提供另一笔贷款，以偿还原有债务。
-
-妻子在恐慌之下不断借新债还旧债，导致债务越滚越大，而借贷条件也越来越苛刻，从借款1000令吉仅收到500令吉，恶化至仅收到400令吉，却必须在3天内全数偿还。
-
-符祥威指出，这类借贷手法使受害者陷入难以摆脱的债务困境，最终无力偿还。
-
-本月2日，事主妻子为了偿还网络借贷债务，甚至向本地借贷者借了3000令吉。
-
-到了本月5日，她因无法承受连日遭追债及恐吓的压力，收拾行李离家出走，一度萌生轻生念头，所幸最终打消念头，并发讯息向丈夫求助。
-
-丈夫得知实情后，主动要求妻子将自己的电话号码交给追债者，希望独自承担债务，让妻子摆脱困境。
-
-然而，他前后已向不同借贷者支付约2万1500令吉，原以为事情能就此了结，岂料仍不断有人出现，声称尚有债务未清。
-
-当丈夫决定停止付款并封锁对方的电话号码后，竟收到恐吓讯息，威胁要绑架其儿子，并将孩子卖到器官市场。
-
-符祥威指出，有关行为已超出一般追债范畴，涉及涉嫌刑事恐吓、勒索及绑架威胁，严重危及受害者及其家人安全。
-
-符祥威呼吁警方立即介入调查，并促请通讯部及大马通讯及多媒体委员会加强监管社交媒体平台，打击非法借贷广告，避免更多民众受害。
-
-他也提醒民众，切勿轻信社交媒体上的快速借贷广告，更不要在陷入债务困境后，试图通过借新债偿还旧债。
-
-一旦遭遇非法借贷或恐吓，应立即报警，并妥善保存所有通讯记录、恐吓讯息、转账凭证及相关银行户头资料，以协助警方调查。
-
-若恐吓涉及家人或孩子安全，也应及时通知家人及校方，提高警惕。
-
-符祥威透露，其办公室几乎每天都接获类似求助个案，网络非法借贷不仅导致受害者蒙受经济损失，也严重影响家庭生活及身心健康。
-
-他说，事主目前已在他的劝说下报警，他将持续跟进此案，并促请有关执法单位采取行动，遏制网络非法借贷活动，保障民众安全。
+在这之前，随着巫统与国阵于12月21日决定撤回对团结政府的支持，国阵7名部长及5名副部长随后向首相递交了辞职信。
 
 
 ---
@@ -505,77 +575,3 @@ Terdahulu, Presiden UMNO, Datuk Seri Dr Ahmad Zahid Hamidi hari ini mendakwa Sul
 黄鸿圣也邀请镇江厨师参与2027年古晋节，展示更多地道的镇江美食，并与本地厨师及餐饮业者交流烹饪知识和技艺。
 
 古晋南市市政局希望通过这些举措，进一步深化与镇江的友好关系，以美食为桥梁，促进文化交流、旅游推广、创业发展及经济合作，为两地民众创造更多互惠共赢的发展机会。
-
-
----
-### 达万达雅路突发水灾 消拯员出艇救援母子
-
-*2026-12-27 09:19｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-27T071805.999.png&q=75"></div>
-
-（古晋27日讯）古晋达万达雅路第10巷昨晚因持续降雨引发突发水灾，一名妇女与婴儿受困家中，所幸消拯员及时赶抵现场，出动救生艇将两人安全撤离。
-
-由于当地地势低洼，事发时积水一度深达约3英尺。
-
-砂消拯局行动中心发文告指出，当局于昨晚10时39分接获求救投报后，立即调派达万再也消拯局人员赶往现场，并在6分钟后抵达展开救援。
-
-救援人员随后出动救生艇及罗里，在受灾地区展开巡查，并协助受水灾影响的居民。
-
-消拯员利用救生艇将受困母子安全送至大路旁，两人随后自行前往亲友家暂住。
-
-巡查期间，救援人员发现当地仍有数间民宅受到积水波及，不过水位已逐渐下降，当时仍下着毛毛细雨。
-
-整项救援及监测行动于今日凌晨12时30分受控，消拯员在确认现场安全后，于凌晨1时30分结束行动并收队。
-
-此次行动共出动9名达万再也消拯局人员，警方也到场协助维持秩序。
-
-消拯局指出，当局将继续在当地展开定期巡查，并提醒居民，若有需要，可随时联络达万再也消拯局，或拨打999紧急热线求助。
-
-另一方面，大马气象局已发布持续降雨警戒警报，预计本月28日至29日，古晋、三马拉汉、西连、浮刹、甲望、笼芽及板督等地区将出现持续降雨。
-
-民众受促密切留意天气变化及官方发布的最新资讯，并提前做好防灾准备。
-
-
----
-### 亨利吉纳获委砂副部长 同日辞去党内第二高职
-
-*2026-12-27 09:18｜更新：2026-12-27 09:40｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F03%2FWATERMARK-TVS-DO-NOT-DELETE-3.jpg&q=75"></div>
-
-（古晋27日讯）砂政坛突抛震撼弹！碧湖区议员拿督亨利吉纳宣布辞去民进党署理主席，即日起生效。
-
-亨利吉纳向民进党主席拿督斯里张庆信提交一封志期12月27日的辞职信，辞去党内第二高职。
-
-他在信中感谢党领导层与全体党员一直以来给予他的信任与支持，让他有机会担任署理主席。
-
-亨利吉纳说，能为党服务，并为党发展与愿景贡献力量，是他的荣幸。
-
-他也感谢在任期间积累的宝贵经历与建立的情谊，并祝福张庆信、领导层及党员继续取得成功。
-
-不过，亨利在辞职信中并没有说明辞职原因，也未提及是否退党，显示他仍保留党员身份。
-
-新届砂内阁今早才正式宣布，亨利受召入阁，受委出任法律及社会发展部副部长，负责掌管福利事务。
-
-根据新内阁名单，民进党副主席拿督朋光曼吉受委为旅游、艺术及文化部长；另一名民进党副主席拿督罗兰杜亚则受委为砂总理署副部长，负责移民劳工及安全事务。
-
-
----
-### 叶耀星受委砂议会副议长
-
-*2026-12-27 09:12｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F05%2FPIXX26052025-WILFREDYAP-Foto-TVS.png&q=75"></div>
-
-（古晋27日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里宣布，哥打圣淘沙区议员叶耀星出任砂议会副议长，接替原任副议长拿督依德里斯布昂。
-
-阿邦佐哈里今天在特别新闻发布会上公布新一届砂内阁名单时，同时宣布这项人事安排。
-
-随着这项委任，来自砂人联党的叶耀星将肩负新职责，协助主持砂议会会议及维护议会秩序。
-
-拥有法律专业背景的叶耀星，在踏入政坛前已累积超过30年执业律师经验。
-
-在第13届砂选举中，叶耀星代表砂盟捍卫哥打圣淘沙选区，成功击败砂行动党主席张健仁，蝉联该区议员。
-
-随着新一届砂内阁阵容揭晓，叶耀星获委出任副议长，也标志着砂议会领导层迎来新人事布局。

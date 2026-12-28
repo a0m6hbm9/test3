@@ -1,3 +1,153 @@
+### 雪州道路蓝图以交通效率为基础 助力经济区发展
+
+*2026-12-28 11:30｜Siti Rohaizah Zainal*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/03/30c3c6b163eb6a6823fbf3f1a680cb86.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州道路蓝图以交通效率为基础 助力经济区发展</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/fa00ffb3dc44367ebbe960e61307c828.jpg?w=1200&ssl=1&quality=75"></div>
+
+（莎阿南28日讯）2026至2035年雪兰莪州道路及大道策略蓝图（JALUR Selangor）不仅着眼于缓解交通拥堵，也将通过提升道路基础设施效率，进一步带动州内经济发展。
+
+雪州基础设施行政议员依兹汉哈欣指出，更高效且衔接完善的道路网络，将改善工业区、商业中心及经济发展枢纽的交通可达性。
+
+他说，JALUR Selangor也将让未来道路基础设施发展更具系统性、整合性，并以数据作为规划依据。
+
+“新道路兴建及现有道路提升工程，将根据实际交通需求和未来预测进行规划，以避免道路发展缺乏协调。
+
+“这项蓝图也将支持策略性经济区的发展，同时加强雪州的经济竞争力。”
+
+依兹汉接受《雪兰莪媒体》访问时，这么指出。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/214318912b821cb325e7896af5255d5c.jpg?w=1200&ssl=1&quality=75"></div>
+
+雪州政府于9月30日推介雪兰莪州道路及大道策略蓝图， 拨款总额达770亿令吉 ，旨在配合州内持续发展，确保交通管理更加顺畅。
+
+这项为期10年的策略蓝图由雪州大臣拿督斯里阿米鲁丁沙里主持推介，共规划115项建议工程，包括兴建35条新道路、将64条双车道道路提升为四车道，以及提升16个交通路口，以改善交通流量。
+
+依兹汉指出，各项工程的优先次序将根据当前交通分析结果决定，评估因素包括交通需求、拥堵程度、道路容量及功能、道路使用者安全，以及工程落实成本。
+
+他说，评估也将考量道路网络效率，包括缩短行程时间、改善道路衔接，以及提高通往经济发展区的交通可达性。
+
+“这旨在确保优先落实的工程，能够为道路使用者及州内发展带来最大效益。”
+
+他指出，这项蓝图也将人口增长、经济发展及车辆数量增加等因素纳入考量，确保雪州道路网络能够应付截至2035年的交通需求。
+
+他说，通过交通模拟分析，当局可规划拓宽道路、兴建替代路线、连接尚未衔接的道路路段，以及改善交通路口，以协助缓解交通拥堵，并确保早晚交通高峰时段的行程更加顺畅。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/0655ab8de18eedc90cd0fef8308077f6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雪州扩大青年发展议程 加强辩论等知识型活动</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/afbf2922a85c3eb59e334ed0895df7b2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>直落昂新建桥梁与衔接道路 料缓解当地交通拥堵</em></p>
+
+標籤：JALUR Selangor、交通、依兹汉
+
+
+---
+### 张庆信证实接获亨利辞职信 交由民进党最高理事会议决
+
+*2026-12-28 11:23｜马新社*
+
+砂拉越民主进步党主席拿督斯里张庆信今日在砂拉越土保党总部出席砂拉越政党联盟（GPS）最高理事会会议后，向媒体证实该党已接获石隆门州议员拿督亨利吉聂的辞职信。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/09/5e73064f162103769fa4b53159492aeb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>张庆信证实接获亨利辞职信 交由民进党最高理事会议决</em></p>
+
+张庆信今日在砂拉越土保党总部出席砂拉越政党联盟（GPS）最高理事会会议后，向媒体证实该党已接获的辞职信。
+
+（古晋28日讯）砂拉越民主进步党主席拿督斯里
+
+他说，接受亨利辞职与否，将先交由民进党下一次最高理事会会议讨论。
+
+“我只是对拿督亨利辞去署理主席职感到遗憾。希望他能冷静下来，平复情绪，然后我们再看看接下来该怎么做。”
+
+针对亨利建议直接委任朋光填补有关职务空缺，张庆信指出，此举不可行，必须获得党代表的同意，或通过下一届党选程序决定。
+
+標籤：砂拉越、民进党、张庆信、亨利吉聂
+
+
+---
+### ECRL列车厕所内吸烟 69岁男子遭警方逮捕
+
+*2026-12-28 11:12｜雪兰莪媒体团队*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5792875bd73eaab6a7aad5bbaf3fb2e5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ECRL列车厕所内吸烟 69岁男子遭警方逮捕</em></p>
+
+（关丹28日讯）一名69岁男子因涉嫌在东海岸铁路（ECRL）列车厕所内吸烟，遭警方逮捕。
+
+马兰警区主任黄健威今日发文告指出，马兰东海岸铁路车站辅警于昨日下午4时31分接获行动中心通知，指一名从哥打峇鲁前往鹅唛的乘客在列车厕所内吸烟。
+
+他说，列车抵达马兰东海岸铁路车站后，辅警随即采取行动，逮捕该名涉嫌在列车厕所内吸烟的男子。
+
+该名男子随后被带往北根阿瓦警局接受进一步调查，并于当晚9时19分在该警局报案，以便交由铁路公司及卫生部跟进处理。
+
+“马兰卫生局官员随后前往北根阿瓦警局，并向涉案男子开出罚单，罚款金额则将在他出庭时决定。”
+
+黄健威也提醒公众遵守禁烟区相关规定，包括公共交通工具内的禁烟条例。
+
+標籤：ECRL、列车、吸烟、警方
+
+
+---
+### ECRL延伸路线获乘客欢迎 盼加强公共交通接驳
+
+*2026-12-28 10:52｜Aida Nyan*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b3d30b5ec7b6512ea041f627e441bf55.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ECRL延伸路线获乘客欢迎 盼加强公共交通接驳</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a0cf0da6b9e85ca3c22c092004a8fe3b.jpg?w=1200&ssl=1&quality=75"></div>
+
+（鹅唛28日讯） 东海岸铁路 （ECRL）第二阶段工程将从鹅唛延伸至巴生港口，预计让更多巴生谷居民有机会享用这项铁路服务，进一步提升公共交通便利。
+
+《雪兰莪媒体》记者昨日走访鹅唛综合交通终站（TBG）时发现，受访乘客普遍欢迎这项延伸计划，认为新路线有望方便更多居民出行，尤其是居住在现有车站较远地区的民众。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/2590722ad1050206a4edf0184d01e1c1.jpg?w=1200&ssl=1&quality=75"></div>
+
+英迪国际大学学院讲师拉丽达（47岁）指出，路线延伸后，更多居住在鹅唛以外地区的居民将有机会搭乘东海岸铁路，无须长途跋涉前往鹅唛车站。
+
+她当时准备与家人乘搭东海岸铁路前往吉兰丹旅游，也是她首次体验这项铁路服务。
+
+她说，购票程序简便，加上整体乘车体验顺畅，让她愿意向公众推荐这项服务。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/202ae9e55628cbb4e942047b4d65754a.jpg?w=1200&ssl=1&quality=75"></div>
+
+来自本查阿南的玛拉工艺大学学生艾曼（18岁）则期待第二阶段路线落实，因为这将让他日后往返住家更加方便。
+
+“我很期待，因为车站会更靠近住家。现在要来这里，回程也需要一个小时。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4bc785056978dd5fdd1edfa126cc60a4.jpg?w=1200&ssl=1&quality=75"></div>
+
+市场营销员彭恩琪（译音Enji Phang，29岁）指出，东海岸铁路让她有机会首次前往吉兰丹，无须亲自驾车。
+
+她认为，这项服务不仅能节省交通时间及开销，乘客也能在旅途中欣赏沿途风景。
+
+不过，她希望未来能进一步改善通往东海岸铁路车站的公共交通接驳服务，让没有私人交通工具的乘客也能方便抵达车站。
+
+“如果有捷运连接这里，我会选择搭捷运，就不必支付停车费。我曾到中国旅游，发现当地公共交通的衔接及准时程度都非常好。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/baf467ae1de7e34cc0f489869ed60152.jpg?w=1200&ssl=1&quality=75"></div>
+
+来自吉兰丹的莫哈末纳比（31岁）则认为，东海岸铁路提供更舒适的乘车体验，尤其适合与家人同行的乘客。
+
+这名已搭乘两次东海岸铁路的乘客说，列车内的设施完善，让他即使面对约5小时的车程，也能舒适出行，同时列车环境也相当适合儿童。
+
+“东海岸铁路对儿童相当友善，也为儿童及特定群体提供票价折扣，有助于吸引更多人乘搭。”
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8fed690d7bda7e6b3b93c7be8e4b484d.jpg?w=1200&ssl=1&quality=75"></div>
+
+60岁的商贩马兹兰则表示，东海岸铁路已成为他前往巴生谷探访家人的交通选择。
+
+他也欢迎铁路服务为乐龄人士提供50%票价折扣，并希望未来票价继续保持合理，同时进一步提升车站设施，尤其是在佳节期间。
+
+“以前我搭飞机，但航班经常延误。东海岸铁路有助于缓解交通拥堵，也能缩短旅程时间。”
+
+“不过，希望未来票价不要上涨，同时在佳节期间，尤其是人潮较多的时候，能够增加相关设施。”
+
+交通部长陆兆福于12月12日宣布， 第二阶段的东海岸铁路 ，即鹅唛至巴生港口路段，目标是在2027年底竣工，并于2028年1月全面投入运作。
+
+他说，东海岸铁路网络也有望通过连接关丹港口与巴生港口的铁路陆桥，进一步巩固马来西亚作为区域交通枢纽的地位。
+
+標籤：ECRL、乘客、巴生谷
+
+
+---
 ### 疑知名传教士陈尸DUKE休息区 警方待剖验确认死因
 
 *2026-12-28 10:39｜雪兰莪媒体团队*
@@ -502,56 +652,6 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 
 ---
-### 新春生鲜礼盒增至1000份 王诗棋：惠及更多乐龄人士
-
-*2026-12-28 07:05｜刘淑美*
-
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-19-at-10.46.17-1-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新春生鲜礼盒增至1000份 王诗棋：惠及更多乐龄人士</em></p>
-
-（沙登28日讯）史里肯邦安州选区明年将增加新春生鲜礼盒派发数量至1000份，供选区内70岁及以上乐龄人士申请，让更多长者共享新春佳节的喜悦。
-
-史里肯邦安区州议员王诗棋指出，州选区每年都会通过物资派发活动，协助有需要的群体，其中也包括配合农历新年推出的新春生鲜礼盒。
-
-“过去每逢农历新年，史里肯邦安州选区都会向沙登乐龄人士派发猪肉，2025年起则改为派发生鲜礼盒，内有新鲜肉鸡，派发数量也从2025年的800份，增加至今年的900份，明年更将增至1000份。”
-
-她今日出席派发保健品及鸡精予200名沙登年长村民的活动后指出，除了沙登，沙登拉也及怡观园年满70岁的乐龄人士，也符合申请资格。
-
-她说，相关活动每年都获得热烈响应，从各项物资派发及福利活动的参与情况来看，区内乐龄人士人数不少，因此长者群体的福利需求值得关注。
-
-根据往年安排，新春生鲜礼盒内含一只新鲜肉鸡、5公斤白米及腊肠。
-
-另外，王诗棋宣布，将于12月31日（星期四）在沙登岭山顶小公园举办跨年倒数活动，并欢迎民众踊跃出席，一同迎接新一年的到来。
-
-標籤：史里肯邦安、生鲜礼盒、王诗棋
-
-
----
-### 住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟
-
-*2026-12-28 06:52｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a69fffacca1573682db9f740286fa3bb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9cb92a0f3f48b3db0a4f3658476ea6e2.jpg?w=1200&ssl=1&quality=75"></div>
-
-（莎阿南28日讯）瓜拉冷岳市议会（MPKL）日前对丹绒士拔一间住宅单位展开执法行动，发现业者在经营餐饮业务期间，直接将烹饪废油排入沟渠，且未安装隔油器。
-
-瓜拉冷岳市议会发文告指出，市议会固体废料管理及环境卫生组于12月22日联合建筑管制组及执法组展开检查，并揭发上述违规行为。
-
-市议会指出，执法人员检查时发现，该单位并未安装隔油器，导致烹饪废油直接排入沟渠。
-
-“市议会援引1994年瓜拉冷岳市议会防止滋扰法令第3（c）条文，向业者发出违规通知及警告信。”
-
-市议会说，业者也受促立即停止将液体废料及油脂排入沟渠，以免造成环境污染，并影响排水系统正常运作。
-
-此外，市议会建筑管制组及执法组也针对业者将住宅单位用作商业用途的行为采取执法行动。
-
-市议会强调，市议会将持续展开监督及执法行动，以确保沟渠及公共环境保持清洁。
-
-標籤：MPKL、住宅、商业、餐饮业、隔油器
-
-
----
 ### 槟柔雪成贸易主力 11月进出口双双增长
 
 *2026-12-28 06:38｜雪兰莪媒体团队*
@@ -688,79 +788,53 @@ MBI说，当局也劝请居民遵守现场工作人员的指示，并在有关�
 
 
 ---
-### 【空军基地运毒案】大卫乌丁今起在SOSMA下被扣
+### 新春生鲜礼盒增至1000份 王诗棋：惠及更多乐龄人士
 
-*2026-12-28 05:42｜马新社*
+*2026-12-28 07:05｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/84d2e1fa31517bf59f290d2d84978146.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【空军基地运毒案】大卫乌丁今起在SOSMA下被扣</em></p>
+<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-19-at-10.46.17-1-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新春生鲜礼盒增至1000份 王诗棋：惠及更多乐龄人士</em></p>
 
-（吉隆坡28日讯）涉嫌利用空军资产走私毒品的犯罪集团主嫌 大卫乌丁 ，从今日起在2012年国家安全罪行（特别措施）法令（SOSMA）下被扣留。
+（沙登28日讯）史里肯邦安州选区明年将增加新春生鲜礼盒派发数量至1000份，供选区内70岁及以上乐龄人士申请，让更多长者共享新春佳节的喜悦。
 
-武吉阿曼毒品罪案调查局总监拿督胡申向马新社证实，现年47岁的大卫乌丁与另外4名人士将在同一法令下被扣。
+史里肯邦安区州议员王诗棋指出，州选区每年都会通过物资派发活动，协助有需要的群体，其中也包括配合农历新年推出的新春生鲜礼盒。
 
-此前，大卫乌丁的延扣期限于12月23日延长6天至今日，以协助警方援引1952年危险毒品法令第39B条文及第15（1）（a）条文，展开调查。
+“过去每逢农历新年，史里肯邦安州选区都会向沙登乐龄人士派发猪肉，2025年起则改为派发生鲜礼盒，内有新鲜肉鸡，派发数量也从2025年的800份，增加至今年的900份，明年更将增至1000份。”
 
-他此前从印尼被大马警方带回国，以协助调查此案，并从12月17日起被扣留6天。
+她今日出席派发保健品及鸡精予200名沙登年长村民的活动后指出，除了沙登，沙登拉也及怡观园年满70岁的乐龄人士，也符合申请资格。
 
-这名据信活跃于沙巴毒品走私活动的嫌犯在逃往国外后，于印尼北加里曼丹省打拉根被执法当局逮捕。
+她说，相关活动每年都获得热烈响应，从各项物资派发及福利活动的参与情况来看，区内乐龄人士人数不少，因此长者群体的福利需求值得关注。
 
-印尼国家警察总长苏尤迪将军指出，大卫乌丁是于12月9日在两国警方共享情报后落网。
+根据往年安排，新春生鲜礼盒内含一只新鲜肉鸡、5公斤白米及腊肠。
 
-截至目前，在 空军基地运毒 案件中，共有29人被捕，包括9名空军军人、2名监狱局人员、1名关税局官员、15名平民及1名外籍人士。此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
+另外，王诗棋宣布，将于12月31日（星期四）在沙登岭山顶小公园举办跨年倒数活动，并欢迎民众踊跃出席，一同迎接新一年的到来。
 
-標籤：大卫乌丁、空军基地、运毒
-
-
----
-### 印尼银行加强网络安全 圣诞及新年期间收紧转账额度
-
-*2026-12-28 05:30｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/aed1e8fd2c27ddbc12ba9007002a503f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印尼银行加强网络安全 圣诞及新年期间收紧转账额度</em></p>
-
-（雅加达28日讯）印尼多家银行配合监管机构加强网络安全及交易保障的要求，在圣诞节及新年假期期间，暂时调低数码银行转账限额，部分限制措施将持续至2027年1月5日。
-
-印尼马银行（Maybank Indonesia）、印尼曼迪利银行（Bank Mandiri）、印尼中央亚洲银行（BCA）及印尼华侨银行（OCBC Indonesia）分别通过官方网站公布相关措施。
-
-印尼马银行（Maybank Indonesia）宣布，将企业客户通过印尼央行（BI）快速支付系统BI-FAST进行跨银行转账的每日限额，从200亿印尼盾调低至5亿印尼盾。
-
-该银行于12月23日发布公告指出，为降低这段期间的网络安全及诈骗风险，旗下企业客户使用M2E平台进行交易的限额将暂时调整，措施从2026年12月24日起生效，直至2027年1月5日。
-
-有关措施是在印尼央行于12月23日发出提醒后落实。根据当地媒体报道，印尼央行促请支付服务供应商加强交易安全及风险管理，并在发现风险上升时，考虑限制交易金额及交易时段。
-
-BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行跨银行转账的每日限额，从3亿印尼盾调低至1亿5000万印尼盾。
-
-此外，用户通过BI-FAST进行单笔转账的限额，也从2亿5000万印尼盾调低至1亿印尼盾。
-
-印尼曼迪利银行也调整旗下手机银行应用程式Livin’的线上转账每日限额，从2亿5000万印尼盾降至1亿印尼盾。有关措施分两个时段实施，分别为12月24日至27日，以及明年1月1日至3日。
-
-印尼华侨银行则基于网络安全及诈骗风险考量，将BI-FAST部分类别转账的每日限额，从10亿印尼盾调低至2亿5000万印尼盾，措施从12月24日起生效，直至明年1月5日。
-
-根据周日当地媒体报道，其他采取类似限制措施的银行还包括印尼国家银行（BNI）、 印尼联昌国际商业银行（CIMB Niaga） 及数家数码银行。
-
-標籤：印尼、网络威胁、银行、转账
+標籤：史里肯邦安、生鲜礼盒、王诗棋
 
 
 ---
-### 砂拉越新内阁今组成 11部长33副部长宣誓
+### 住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟
 
-*2026-12-28 05:16｜马新社*
+*2026-12-28 06:52｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/58373df2dcf2d2b091eeb6e3336e3baa.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂拉越新内阁今组成 11部长33副部长宣誓</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a69fffacca1573682db9f740286fa3bb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>住宅经营餐饮未装隔油器 MPKL揭业者排废油入沟</em></p>
 
-（古晋28日讯）砂拉越新届州政府今日展开新篇章，11名部长及33名副部长在砂拉越元首敦旺祖乃迪面前，宣誓就职。
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9cb92a0f3f48b3db0a4f3658476ea6e2.jpg?w=1200&ssl=1&quality=75"></div>
 
-州内阁委任状移交及宣誓就职仪式于今早10时，在砂拉越州元首府礼仪厅举行，并由砂拉越总理丹斯里阿邦佐哈里见证。
+（莎阿南28日讯）瓜拉冷岳市议会（MPKL）日前对丹绒士拔一间住宅单位展开执法行动，发现业者在经营餐饮业务期间，直接将烹饪废油排入沟渠，且未安装隔油器。
 
-阿邦佐哈里及3名副总理，即拿督阿玛道格拉斯、拿督阿玛阿旺登雅及拿督阿玛沈桂贤，早前已率先宣誓就职。
+瓜拉冷岳市议会发文告指出，市议会固体废料管理及环境卫生组于12月22日联合建筑管制组及执法组展开检查，并揭发上述违规行为。
 
-随着今日举行宣誓仪式，砂拉越新届州内阁正式组成，共有48名成员，包括总理、14名部长包括3名副总理，以及33名副部长。
+市议会指出，执法人员检查时发现，该单位并未安装隔油器，导致烹饪废油直接排入沟渠。
 
-阿邦佐哈里昨日（27日）宣布砂拉越新内阁阵容，部长人数从10人增至14人，同时有13名新面孔，全部受委为副部长。
+“市议会援引1994年瓜拉冷岳市议会防止滋扰法令第3（c）条文，向业者发出违规通知及警告信。”
 
-他强调，新内阁的表现和施政成效将在2027年首季接受检讨，重点评估各项既定优先事项、目标和预期成果的落实进度。
+市议会说，业者也受促立即停止将液体废料及油脂排入沟渠，以免造成环境污染，并影响排水系统正常运作。
 
-標籤：砂拉越、宣誓就职、州政府
+此外，市议会建筑管制组及执法组也针对业者将住宅单位用作商业用途的行为采取执法行动。
+
+市议会强调，市议会将持续展开监督及执法行动，以确保沟渠及公共环境保持清洁。
+
+標籤：MPKL、住宅、商业、餐饮业、隔油器
 
 
 ---
@@ -888,13 +962,13 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 
 *2026-12-28 02:00｜Nurdini Rosliza*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fea36db0df0ab5e19e7213362d78208bb.webp&q=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea36db0df0ab5e19e7213362d78208bb.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>专家：轨道交通效益不限交通领域 提升人民整体福祉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F7f1a0ff35558e5857e811bd5343ed115.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/7f1a0ff35558e5857e811bd5343ed115.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F3fc7d372367fa534919d14fce19cf677.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/3fc7d372367fa534919d14fce19cf677.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fd6dea63cda248d12d9aa948c48495661.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/d6dea63cda248d12d9aa948c48495661.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南28日讯）发展轨道交通基础设施不仅能提升公共交通的便利性，也有望通过提高劳动力生产力、增强民众购买力，以及带动车站周边商业活动，进一步推动雪兰莪州经济增长。
 
@@ -912,7 +986,7 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 
 他说，这将间接提高民众的购买力及生活素质。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754137cd3048d9a025cbef63a3d6bd4b.jpg&q=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754137cd3048d9a025cbef63a3d6bd4b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Pakar cadang perkenal sistem tram di bandar</em></p>
 
 另一方面，阿末拉兹曼表示，轨道交通建设也可通过公交导向型发展（TOD）模式，创造新的经济增长机会，使车站周边地区成为商业及经济活动中心。
 
@@ -942,7 +1016,7 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 
 *2026-12-28 01:15｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/139b93a484d8b0d8baa87e5ac39d3d34.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“重返校园”市集今2地点举办 所有开学用品折扣30%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F139b93a484d8b0d8baa87e5ac39d3d34.jpg&q=75"></div><p align="center"><em>“重返校园”市集今2地点举办 所有开学用品折扣30%</em></p>
 
 （莎阿南28日讯）由受惠群体经济发展公司（TERAS）主办的“昌明慈悯促销：重返校园”活动，将于今日举办，让家长有机会以更实惠的价格，购买各类开学用品。
 
@@ -966,9 +1040,9 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 
 *2026-12-28 00:00｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/18fa805ac41385a0e52eb20d8631e7b1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加影精明巴士载客量达320万人次 KJ01路线以146万人次居冠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F18fa805ac41385a0e52eb20d8631e7b1.jpg&q=75"></div><p align="center"><em>加影精明巴士载客量达320万人次 KJ01路线以146万人次居冠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/11/2d91c73df46dab4469aa1f7dc6ed264d.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F11%2F2d91c73df46dab4469aa1f7dc6ed264d.jpg&q=75"></div>
 
 （莎阿南2日讯）加影市议会（MPKJ）管辖区内共有4条精明巴士路线，从2020年至2026年6月累计载客量达320万零21人次，其中KJ01路线的载客量最高，达146万1279人次。
 
@@ -976,7 +1050,7 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 
 除了KJ01路线载客量居首，KJ02路线也累计载客83万8509人次，其次为KJ03路线，载客量达68万5885人次，以及KJ04路线的19万8348人次。4条路线各有10辆巴士投入运作。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b6b80a418444e876631d9002fc856f65.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fb6b80a418444e876631d9002fc856f65.jpg&q=75"></div>
 
 加影市议员陈狄源向《雪兰莪媒体》指出，目前尚无精明巴士路线途经双溪龙，当地居民主要依赖快捷通（Rapid KL）巴士服务。
 
@@ -1172,11 +1246,11 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 
 *2026-12-27 04:20｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fea0ece0bcdc23a11a621c136caf9d3a1.jpg&q=75"></div><p align="center"><em>PUJ 7山坡排水沟断裂水流直下 黄思汉：抢修工程料需一个月</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea0ece0bcdc23a11a621c136caf9d3a1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>PUJ 7山坡排水沟断裂水流直下 黄思汉：抢修工程料需一个月</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb1df5456384b664e30d2f994c58707be.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1df5456384b664e30d2f994c58707be.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa6bfbaf2260a6ccd42ce10b16901b571.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a6bfbaf2260a6ccd42ce10b16901b571.jpg?w=1200&ssl=1&quality=75"></div>
 
 （莎阿南27日讯）武吉加里尔高峰花园（Taman Puncak Jalil）PUJ 7区山坡上方的排水沟出现断裂，导致沟内积水无法正常排出，水流顺着山坡往下流。
 
@@ -1223,60 +1297,6 @@ BCA则于12月24日宣布，将普通用户通过数码银行平台myBCA进行�
 如有任何疑问或需要技术协助，可拨打03-3289 1439、03-3289 1549或03-3289 6331，转接分机109或225，或电邮至itsys@mpks.gov.my查询。
 
 標籤：MPKS、门牌税、线上服务
-
-
----
-### 女性搭公交安全不应只限车厢 包括出门到返家过程保障
-
-*2026-12-27 02:05｜Suhaila Shahrul Annuar*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa44bbb1995517ff7bb795ffdf2d69d72.jpg&q=75"></div><p align="center"><em>女性搭公交安全不应只限车厢 包括出门到返家过程保障</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fa7b8048d36745edb5c237ca7514154ca.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F03%2Fb9002cf07d0e831dad59117b71ecb85f.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F857ad82e0d36f26646f41c412dfdb993.jpg&q=75"></div>
-
-（莎阿南27日讯）女性使用公共交通工具的安全保障，不应仅局限于列车车厢或车站范围，而应涵盖从住家出发、前往目的地，直到安全返家的整个出行过程。
-
-雪兰莪妇女增值中心（WBS）总执行长西蒂法丽达表示，尽管目前公共交通系统已通过设置女性专用车厢、闭路电视及辅警巡逻等措施，提升乘客的安全保障，但仍有许多方面需要改善。
-
-她接受《雪兰莪媒体》访问时指出，有待改善的环节包括安全的候车环境、紧急求助设施、班次准时率，以及不同公共交通服务之间的衔接。
-
-“现有的安全措施确实发挥一定作用，但仍须进一步加强。尤其是女性乘客的安全，不能只关注她们乘坐交通工具时的情况。”
-
-“我们必须确保女性从踏出家门、前往车站、候车、乘搭公共交通工具，直到抵达目的地及安全返家，整个过程都受到保障。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fdc18d8da29bb134bbfe5c8b112acad6b.jpg&q=75"></div>
-
-西蒂法丽达强调， 公共交通 安全设施的改善，应涵盖乘客前往巴士站或车站沿途的照明，而非仅限于月台及候车区。
-
-她指出，即使车站内部设施完善，但乘客离开车站后，若必须经过昏暗的道路，或前往缺乏照明的上下客区，仍可能面对安全威胁。
-
-她也呼吁公共交通营运商维持夜间服务班次，以满足加班或深夜下班女性的出行需求。
-
-她希望营运商不要仅因担心夜间可能发生骚扰或其他安全问题，便减少夜间公共交通服务。
-
-她说，也必须改善公共交通班次的准时率及不同交通工具之间的衔接，以免乘客长时间候车，增加潜在风险。
-
-她强调，这些改善措施有助于增强女性使用公共交通工具的信心，尤其是独自出行或夜间乘车的女性。
-
-此外，紧急求助设施也必须确保运作正常，并设置在容易使用的位置，让乘客在发生突发事故时，能够迅速获得援助。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F86aaf288fc7860d9931e23268051cf6e.jpg&q=75"></div>
-
-另一方面，西蒂法丽达透露，雪州妇女增值中心计划从明年起，针对州内女性使用公共交通工具的情况展开专项研究，以了解她们的实际需求及面对的安全挑战。
-
-她说，这项研究将收集更详细的数据，包括女性的出行时间、经常往返的地点、偏好的公共交通工具，以及不同情况下的安全需求。
-
-她强调，女性乘搭公共交通工具所面对的安全风险，不应只聚焦于性骚扰问题，也必须关注抢夺、偷窃、恐吓、尾随，以及行人通道不安全等潜在威胁。
-
-“不同女性群体的安全需求也有所不同，包括孕妇、年长女性、残障女性，以及携带年幼孩子的母亲，都需要适当的无障碍设施及相关支援。”
-
-她认为，只有全面了解不同女性群体的 出行需求 ，才能制定更完善的公共交通安全措施，让女性能够更安心地使用公共交通服务。
-
-標籤：女性车厢、WBS、公共交通
 
 
 ---

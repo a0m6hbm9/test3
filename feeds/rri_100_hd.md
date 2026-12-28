@@ -4,8 +4,6 @@
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
 
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg"></div><p align="center"><em>罗首都工商会推介中国提供的商机</em></p>
-
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆、上海的国家会展中心、罗马尼亚出口理事会、中国-罗马尼亚国际贸易经济促进会（AFPICE）以及布加勒斯特工商会联合举办的，并且获得了中国银行（布加勒斯特 – 中东欧分行）的支持。
@@ -37,8 +35,6 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 *2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div><p align="center"><em>春节快乐！</em></p>
 
 
 ---
@@ -914,13 +910,23 @@ Xuebin Burican (学斌) , 23.11.2026, 18:18
 
 
 ---
+### 2026年12月28日:充满挑战的一年
+
+*2026-12-28 10:24｜Nora Zainea（小玉）*
+
+对于罗马尼亚来说，这是充满复杂局势的一年，政治动荡不断，同时还必须持续付出努力，以承担较高的社会成本为代价，采取必要措施，将国家财政状况维持在有利于吸引投资的可接受水平。除了国内挑战之外，罗马尼亚还面临着外部威胁，包括俄罗斯发动的混合战争，以及无人机事件。这些因素使黑海成为世界上最危险的海域。罗马尼亚在经济温和衰退的情况下结束了这一年。欧盟委员会预计，我国经济将萎缩0.3%。欧盟委员会认为，造成这一局面的主要原因是罗政府承诺实施的财政整顿措施。然而，这些措施对居民消费造成了重大影响，而居民消费曾经是推动罗马尼亚经济增长的主要动力。2026年，罗马尼亚成为欧盟国家中一个并不光彩的纪录保持者——通货膨胀率最高，超过7%。推动通胀上涨的主要因素是能源价格，尤其是电价。由于长期干旱以及多瑙河水流量下降，罗马尼亚东南部的核电站被迫暂时关闭两座核反应堆。在公共财政方面，预计今年的财政赤字将达到国内生产总值（GDP）的6%，仍然处于较高水平。三大国际信用评级机构——标准普尔（Standard & Poor’s）、惠誉（Fitch）和穆迪（Moody’s）——肯定了由自由党人总理伊利耶·博洛冉领导的政府为削减财政赤字所作出的努力，并将罗马尼亚的主权信用评级维持在BBB-，展望为负面。这一评级意味着，罗马尼亚目前仍被认为具备投资资格，但评级机构并未忽视此前几年高额财政赤字，以及政治和财政政策变化所带来的风险。在维持该评级的过程中，罗马尼亚通过《国家复苏与韧性计划》（PNRR），在实施必要改革的同时获得的欧盟资金，也发挥了重要作用。
+
+Nora Zainea（小玉） , 28.12.2026, 12:24
+
+
+---
 ### 2026年12月24日: 2027年预算案通过承担责任的方式获得通过
 
 *2026-12-24 10:51｜Xuebin Burican (学斌)*
 
 面对时间紧迫的局面，布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任。由社会民主党（左翼）主导的布加勒斯特政府在议会重新召开的全体会议上承担了2027年全部预算的责任，其中包括国家预算法、国家社会保险预算法和财政预算上限法。总理卢卡·尼库列斯库在议会发表讲话时宣布，国家预算有三大优先事项：重振经济、保障购买力和稳定。总理还谈到了重建信任。罗马尼亚总理卢卡·尼库列斯库指出：“我们希望通过这份预算重建信任。重建罗马尼亚人民对国家保障其生活水平能力的信任，重建企业家、投资者和国际伙伴的信任。”从宏观经济角度来看，政府公布的数据表明，财政调整将循序渐进，旨在不阻碍投资，并刺激经济复苏。明年的预算基于1.9%的稳健经济增长预期。2027年预算赤字目标设定为GDP的5.3%，并有望在2028年降至4.4%。公共债务上限设定为GDP的63%，这一阈值受到金融市场和欧盟委员会的密切监控。超过110亿列伊（约合20亿欧元）的资金将用于刺激国内生产、创新和创造就业机会。与此同时，政府并未将通过征收新税费获得的额外资金纳入预算。卢卡·尼库列斯库再次表示：“我们对公民和商业环境最重要的承诺之一就是不征收新税费。此外，我们将彻底取消最低营业额税和医疗领域的团结税。”另一方面，总理解释说，行政部门已启动责任承担程序，绕过议会辩论，以便预算方案能够迅速生效，甚至从2027年1月1日起即可生效。在承担责任之前，以自由党和拯救罗马尼亚联盟党为代表的中右翼反对派提交了多项预算草案修正案，特别是增加教育、卫生和国防的拨款。政府已将这些修正案纳入预算，总额超过6亿列伊（约合9300万欧元）。与此同时，民粹主义民族主义政党罗马尼亚统一联盟试图收集签名，发起对尼库列斯库政府的不信任动议，但未获成功。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fbuget-2027-foto-AGERPRES-1.jpg&q=75"></div><p align="center"><em>фото: Agerpres</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/buget-2027-foto-AGERPRES-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>фото: Agerpres</em></p>
 
 Xuebin Burican (学斌) , 24.12.2026, 12:51
 
@@ -1068,7 +1074,7 @@ Nora Zainea（小玉） , 11.12.2026, 17:02
 
 罗马尼亚外交部长丹·内库勒耶斯库表示，罗马尼亚与美国的战略伙伴关系至关重要，“稳固的跨大西洋关系比以往任何时候都更加重要”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fdan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg&q=75"></div><p align="center"><em>(Dan Neculăescu</em></p>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/dan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>(Dan Neculăescu</em></p>
 
 Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
@@ -1156,36 +1162,6 @@ Serban Toader (谢芦宾) , 04.12.2026, 16:57
 
 
 ---
-### 2026年12月3日：有关毒品走私和使用的调查
-
-*2026-12-03 10:11｜Radio România Internațional*
-
-欧洲人希望采取更强硬的措施打击毒品贩运，但对于使用行为更倾向于帮助和支持，而非惩罚行动。
-
-Radio România Internațional , 03.12.2026, 12:11
-
-根据欧盟毒品问题局（EUDA）十一月发布的首份调查报告，60%的欧洲人认为，贩毒和吸毒在其居住地区构成严重或非常严重的问题。这一比例从丹麦的44%到塞浦路斯的78%不等，而在罗马尼亚达到59%，非常接近欧洲平均水平。
-
-近半数受访者（49%）认为，过去五年里其所在地区的毒品走私活动有所增加。仅有14%的欧洲人认为在此期间毒品走私有所减少。与此同时，未成年人和青少年卷入毒品走私是30%的欧洲人对此问题的主要担忧，这一比例高于其他担忧，27%受访者担心与毒品相关的暴力行为，另有26%担心吸毒后驾驶行为。
-
-在应对毒品问题的措施方面，39%受访者希望对贩毒者采取更严厉的措施，37%的人主张瓦解贩毒网络，而仅有13%的人支持毒品合法化与监管。
-
-与此同时，45%受访者支持警方对毒品贩运和分销行为采取更强硬的行动，而43%的人认为应采取措施帮助吸毒成瘾人群重新融入劳动力市场和日常生活。另有10%的人认为，处以小额罚款即可。
-
-在毒品对健康的影响方面，39%的受访者将心理健康列为主要关切，其次，另有30%，最担心新型合成毒品带来的危害。
-
-欧盟毒品与药物滥用监测中心开展的这项调查还涉及毒品的消费和获取情况。48%的欧洲人认为，他们可以在24小时内买到大麻，而在24岁及以下的年轻人群中，这一比例为55%。三分之一的受访者表示相信，可以在同样的时间范围内购买可卡因或MDMA（摇头丸），其中15至24岁的年轻人比例更高。
-
-16%的欧洲人认为大麻制品应可自由获取，32%的人则认为进行监管更为妥当。仅有38%的人认为应禁止使用大麻。与此同时，仅有10%的欧洲人赞成无限制购买可卡因或MDMA，15%的人则希望对这两类物质进行监管。
-
-欧洲人更倾向于支持和帮助吸毒者解毒，而非对其进行惩罚。因此，45%的人支持为吸毒且涉及司法系统的人员提供援助，而31%的人则支持刑事定罪或监禁处罚。另有10%受访者支持轻微处罚，例如罚款。
-
-社会对吸毒者的接纳度较低，仅有31%的欧洲人愿意与吸毒者做邻居，和只有19%的人会接受亲属与吸毒者结婚。
-
-该调查基于来自35个欧洲国家（包括欧盟27个成员国）的9万5883名15岁以上受访者的回答。
-
-
----
 ### 2026年12月26日：2026年的年度回顾
 
 *2026-12-25 08:23｜Nora Zainea（小玉）*
@@ -1194,7 +1170,7 @@ Radio România Internațional , 03.12.2026, 12:11
 
 对于罗马尼亚来说，这是充满复杂局势的一年，政治动荡不断，同时还必须持续付出努力，以承担较高的社会成本为代价，采取必要措施，将国家财政状况维持在有利于吸引投资的可接受水平。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 25.12.2026, 10:23
 
@@ -1216,7 +1192,7 @@ Nora Zainea（小玉） , 25.12.2026, 10:23
 
 罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
@@ -1258,7 +1234,7 @@ Roxana Ribu (洛河) , 21.11.2026, 13:20
 
 欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 14.11.2026, 13:58
 
@@ -1296,7 +1272,7 @@ Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025.jpg&q=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Roxana Ribu (洛河) , 31.10.2026, 12:09
 
@@ -1344,7 +1320,7 @@ Roxana Vasile 和 Irina Ivașcu （逸雪） , 24.10.2026, 12:00
 
 罗马尼亚总统尼库索尔·丹正在布鲁塞尔参加欧洲领导人峰会，峰会的主要议题是欧盟2028-2034年预算。由于27个成员国之间存在分歧——一些成员国希望削减预算，而另一些成员国则希望增加预算——讨论气氛紧张。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 17.10.2026, 14:54
 
@@ -1392,7 +1368,7 @@ Nora Zainea（小玉） , 17.10.2026, 14:54
 
 罗总理候任人、自由党籍欧洲议会议员齐格弗里德·穆雷尚向议会提交了政府纲领和内阁部长名单。获得自由党、“拯救罗马尼亚联盟”党和匈牙民联支持的穆雷尚指出，下周初将在议会举行听证会并进行全体会议表决。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 26.09.2026, 13:01
 
@@ -1444,7 +1420,7 @@ Sorin Iordan 和 Irina Ivașcu （逸雪） , 05.09.2026, 12:00
 
 8月24日，恰逢乌克兰宣布独立35周年，基辅成为所谓“志愿者联盟”新一轮会议的举办地。该联盟由支持乌克兰的30多个国家组成的。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.rri.ro%2Fwp-content%2Fuploads%2F2025%2F05%2Feveniment-top-ND-2025-16x9-1.jpg&q=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 29.08.2026, 13:18
 
