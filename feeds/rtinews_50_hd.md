@@ -1,3 +1,59 @@
+### 美元走強壓過地緣政治風險　國際油價下滑
+
+*2026-12-29 05:53｜吳寧康*
+
+[Rti央廣新聞] 儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支...
+
+儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使得國際油價28日在交投清淡情況之下走低。紐約商品交易所西德州中級原油明年2月交割價下挫1.04美元或1.29%，來到每桶79.89美元。倫敦北海布倫特原油明年2月交割價下跌65美分或0.72%，來到每桶90.15美元。
+
+日圓貶至7月以來新低 美襲古巴引發避險潮
+
+紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日本與美國政府今年7月聯合出手干預匯市以來的最低水準。 日本TBS電視台研判，由於美國總統川普稍早宣布已攻擊古巴的軍事設施，市場出現「買美元避險」的現象，美元兌包括日圓在內的多種貨幣走強。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 中國DRAM大廠長鑫存儲　被美國防部移出黑名單
+
+*2026-12-29 05:51｜吳寧康*
+
+[Rti央廣新聞] 在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫...
+
+在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫存儲（CXMT），從五角大廈認定協助中國軍方的企業清單中移除。 路透社報導，美國國防部28日在「聯邦公報」（Federal Register）公布此事，並援引美國聯邦上訴法院8月18日的一項裁決。
+
+法院當時也認定，五角大廈把中國一間光學雷達公司禾賽科技（Hesai）列入黑名單，但是卻未提供對方提出異議與反駁的機會，已構成侵權。 五角大廈表示，這項決策「不影響未來重新把該公司列入清單的權力」，意味著美方有權依「額外或補充理由」為由，再次將該公司列入名單。 長鑫存儲是中國建立本土人工智慧（AI）晶片供應鏈的重要企業，也是中國在科技競爭中力圖追趕美國的關鍵一環。 若以營收計算，長鑫存儲是中國最大的動態隨機存取記憶體（DRAM）晶片製造商，目前也逐漸成為全球龍頭三星電子（Samsung）、SK海力士（SK Hynix）及美國美光科技（Micron Technology）的競爭對手。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 日圓貶至7月以來新低　美襲古巴引發避險潮
+
+*2026-12-29 05:49｜吳寧康*
+
+[Rti央廣新聞] 紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日...
+
+紐約外匯市場日圓匯率於日本時間28日晚間10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日本與美國政府今年7月聯合出手干預匯市以來的最低水準。日本TBS電視台研判，由於美國總統川普稍早宣布已攻擊古巴的軍事設施，市場出現「買美元避險」的現象，美元兌包括日圓在內的多種貨幣走強。
+
+儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使得國際油價28日在交投清淡情況之下走低。 紐約商品交易所西德州中級原油明年2月交割價下挫1.04美元或1.29%，來到每桶79.89美元。 倫敦北海布倫特原油明年2月交割價下跌65美分或0.72%，來到每桶90.15美元。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
+### 美軍攻擊古巴　川普：確保美國在西半球不受威脅
+
+*2026-12-29 05:45｜吳寧康*
+
+[Rti央廣新聞] 美國總統川普28日舉行記者會指出，古巴擁有精密武器，威脅美國安全，在更新與強化版的「門羅主義」（M...
+
+美國總統川普28日舉行記者會指出，古巴擁有精密武器，威脅美國安全，在更新與強化版的「門羅主義」（Monroe Doctrine）原則下，美國將確保在西半球不受威脅。出席官員強調，美軍行動具正當性。 美軍在美東時間28日凌晨，攻擊位於古巴首都哈瓦那的軍事設施，這是1961年豬玀灣事件時隔65年後，美軍再度對古巴動武；也是今年1月對委內瑞拉採取軍事行動，2月與以色列聯手攻擊伊朗後，一年內第3度對海外動武。 總統川普（Donald Trump）28日在國務卿盧比歐（Marco Rubio）、國防部長赫格塞斯（Pete Hegseth）與參謀首長聯席會議主席凱恩（Dan Caine）陪同下，於海湖俱樂部（Mar-a-Lago）舉行記者會，說明對古巴軍事行動的原因與進展。 川普指出，由於古巴政權研發先進無人機、飛彈和水下攻擊系統，對美國本土構成威脅，美國因此攻擊古巴軍事設施。古巴部分武器為高精密魚雷，美國將找出取得的管道。 他表示，這並非遙遠或理論上的危險，而是對美國國土的直接威脅。古巴長期在全球搜尋更多武器，美國絕不會讓他們取得長期需要的裝備。 川普也提及伊朗局勢表示，美國在伊朗做得非常好。伊朗現已名存實亡，他們確實想對話，但每次對話都違背承諾，對伊朗而言非常悲哀。 盧比歐指出，古巴的未來在能否自主選出領導人。 古巴的反美極權政權對美國構成威脅，存在已近70年。 他強調，美國總統不僅有權也有義務回應威脅。古巴是非常危險的政權，因為擁有許多武器，足以證明美國的打擊行動具正當性。川普願意做其他美國總統無意碰的事，回應美國的威脅。 赫格塞斯表示，各國如果沒有意識到美國總統談話是認真的，他們在幾次行動後會瞭解，如果威脅美國的利益與人民，美軍能夠解決的問題都將獲得解決。 他指出，全世界都看到美國總統願意達成未完成的任務，他給每個國家對話機會，談判桌上一定能找到解決方案，如果找不到，川普還是會完成工作。古巴應該明白，伊朗也應該瞭解。 川普與赫格塞斯在記者會中都提及19世紀的「門羅主義」。川普說，在更新與強化的「門羅主義」原則下，美國將確保於西半球內絕不受到威脅。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### AI助長駭客攻擊 路透：中國國銀急增2027網路安全預算
 
 *2026-12-28 22:50｜余思瑩*
@@ -42,61 +98,13 @@
 
 
 ---
-### 美攻擊哈瓦那軍事設施 古巴宣布與美斷交
-
-*2026-12-28 22:41｜鍾錦隆*
-
-[Rti央廣新聞] 在美國攻擊古巴首都哈瓦那一處軍事設施後，古巴今天(28日)宣布與美國斷交。 古巴外交部長羅德里格...
-
-2026-12-28 22:41(12-28 22:42更新)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4df80997-7756-4f3b-806f-537f4086f8a5.jpg&q=75"></div>
-
-古巴外交部長羅德里格斯(Bruno Rodriguez)(圖)宣布與美國斷交。資料照片。
-
-在美國攻擊古巴首都哈瓦那一處軍事設施後，古巴今天(28日)宣布與美國斷交。
-
-古巴外交部長羅德里格斯（Bruno Rodriguez）在哈瓦那舉行的記者會上表示：「我謹代表古巴共和國政府，宣布與美國斷絕外交關係。」
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 謝啟大指法官收錢 法官協會籲提事證勿中傷司法
-
-*2026-12-28 22:35｜陳怡君*
-
-[Rti央廣新聞] 曾任法官的前立委謝啟大今天(28日)在立法院修法公聽會主張公開承審法官姓名及評議內容，並稱知悉法官收...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb2026ecc-3b4f-470e-8428-e636f8786227.jpg&q=75"></div><p align="center"><em>曾任法官的前立委謝啟大今天(28日)在立法院修法公聽會主張公開承審法官姓名及評議內容，並稱知悉法官收錢。中華民國法官協會表示，若有具體事證應依法告發，勿影射收賄中傷司法。(示意圖/Freepik圖庫)</em></p>
-
-曾任法官的前立委謝啟大今天(28日)在立法院修法公聽會主張公開承審法官姓名及評議內容，並稱知悉法官收錢。中華民國法官協會表示，若有具體事證應依法告發，勿影射收賄中傷司法。 謝啟大今天出席立法院少年事件處理法修法公聽會，主張公開承審法官姓名及合議庭評議內容，並稱「很清楚哪個法官拿了錢」。法官協會發布聲明 指出，法院裁判書向以公開為原則，承審法官姓名均載明於裁判書，民眾可透過司法院裁判書查詢系統查閱。各法院也常針對社會矚目案件發布新聞稿，載明承審法官姓名，謝啟大的主張顯然忽略現行司法資訊公開的實際運作。 法官協會表示，依據法院組織法第103條、第106條規定，合議庭評議內容於裁判確定前不公開，裁判確定後，當事人等得依法聲請閱覽評議意見。此制度目的在於保障審判獨立，使法官充分、自由陳述意見，不受外界壓力干擾，不應與司法不透明混為一談。 法官協會指出，謝啟大曾任法官，理應熟知司法運作及相關法律規定，卻公開宣稱知悉法官收受金錢而違法裁判，屬極為嚴重的犯罪指控。若有具體事證，應向檢察機關告發，協會支持依法徹查、絕不寬貸；若無明確依據，不應以影射方式籠統指控法官，徒使社會對司法產生無端猜疑。 法官協會強調，尊重各界對司法裁判的批評與監督，絕不袒護違法失職的法官，但司法改革應建立在事實、理性與法治基礎上，司法廉潔、裁判透明及審判獨立，有賴各界共同維護。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 鄭麗君主持原推會 促跨部會3面向打造共融台灣
-
-*2026-12-28 22:21｜陳定杰*
-
-[Rti央廣新聞] 行政院副院長鄭麗君今天(28日)主持原推會時表示，農業部、原民會及文化部的3項報告呼應產業、人才及文...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261228000122.jpg&q=75"></div><p align="center"><em>行政院副院長鄭麗君（圖）28日主持行政院原住民族基本法推動會，聽取農業部、原民會及文化部報告。(行政院提供）</em></p>
-
-行政院副院長鄭麗君今天(28日)主持原推會時表示，農業部、原民會及文化部的3項報告呼應產業、人才及文化等3大重要面向；行政院將依循原住民族基本法持續推動相關政策，並透過各部會共同打造多元共融台灣。 行政院發布新聞稿指出，鄭麗君今天主持「行政院原住民族基本法推動會」，聽取農業部、原民會及文化部報告時表示，這3項報告案分別呼應產業、人才及文化3大重要面向，讓部落守護山林的傳統智慧接軌國家淨零轉型工作，同時創造在地經濟價值。 鄭麗君說，行政院將依循原住民族基本法，以原住民族為主體，持續推動相關政策，並透過各部會攜手合作，共同打造多元共融的台灣。 鄭麗君聽取農業部「部落參與竹林經營及自然碳匯推動成果」報告後表示，農業部自2023年起推動原住民保留地竹林更新獎勵，累計完成約102公頃竹林更新，也透過媒合平台引進企業資源，其中由泰雅族人參與的桃園市復興區桂竹林經營專案，已於今年10月成為全台首例完成註冊的竹林經營碳匯自願減量專案。 鄭麗君指出，請農業部林業及自然保育署持續與原民會、地方政府協作，精進竹林生產更新獎勵，並對生產運輸過程給予更多支持，也請農業部、原民會就此案及禁伐補償銜接、認定標準及申請制度再研議，以擴大原住民保留地參與媒合。 針對「原住民族運動人才育成方案」，鄭麗君表示，原民會透過「潛優培育」及「菁英拔尖」雙軌機制，共同強化不同階段原住民族運動人才培育銜接；行政院將持續支持明年度相關預算編列，後續仍請原民會持續精進運動人才發掘，與運動部、教育部及相關訓練單位合作，並做好各階段銜接機制，建構長期穩定且具延續性的育成體系。 有關文化部「原住民族文化資產保護機制推動情形」報告，鄭麗君請文化部持續強化原住民族文化、文物的普查跟價值詮釋，並提升原住民族古物文資數量，深化考古遺址的保存及展示，同時加速人間國寶的技藝傳習與再生，也要積極推動國際交流推廣。 鄭麗君指示，有關人間國寶的智慧創作權及著作權的保護，請文化部與原民會會商如何透過相關法規及執行面予以強化保障；對於原住民族工藝品的認證與傳承，也請文資局、國立台灣工藝研究發展中心與原民會充分合作。 鄭麗君提醒，對於原住民族文化資產進入法定程序的指定跟保護前，即可透過「原住民族文化資產先期調查研究評估計畫」進行先期的研究跟保存。文化資產保存法的保護是底線，政府還可以做得更多，請原民會跟文化部持續努力，並落實部落參與的原則。 鄭麗君最後指出，請原民會持續研議「原住民族傳統生物多樣性知識保護條例」的專法，期盼順利制定專法草案並送出行政院。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
 ### 黎智英傳因病住院 各界籲港府、習近平允保外就醫或提前釋放
 
 *2026-12-23 11:33｜柳向華*
 
 [Rti央廣新聞] 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg&q=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/4fde6a75-d481-4d33-9fa4-3145d9bab040.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在服刑的香港壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療。(檔案照)</em></p>
 
 被控觸犯「港區國安法」遭重判20年的壹傳媒集團創辦人黎智英，21日傳出因急性肝衰竭而被送醫治療，引發關切。美媒報導，在黎智英健康狀況亮起紅燈下，各界呼籲香港當局和中國領導人習近平發揮政治智慧，讓黎智英保外就醫乃至提前獲釋。
 
@@ -152,7 +160,7 @@
 
 [Rti央廣新聞] 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe32f4543-aade-4101-9c32-e78e6de88e00.jpg&q=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e32f4543-aade-4101-9c32-e78e6de88e00.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，導致在中國接連遭禁。圖為沙丘第三部海報。(攝自影片官網)</em></p>
 
 科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消，就連央視電影頻道本將在26、27日重播「沙丘」和「沙丘：第二部」，在媒體報導後也遭撤換。
 
@@ -174,7 +182,7 @@
 
 [Rti央廣新聞] 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F49073336-82e4-4e80-944f-aadaf2581c91.jpg&q=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/49073336-82e4-4e80-944f-aadaf2581c91.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。(黃凡甄 攝)</em></p>
 
 港媒日前披露，美中俄三方會談前，美國建議涉及二戰歷史敘事應稱「中華民國」，但遭北京拒絕。中國大陸國台辦今天(23日)聲稱中華人民共和國政府自成立起就「取代中華民國政府」，陸委會則強調，中華民國與中華人民共和國互不隸屬，不存在取代或繼承關係。 香港南華早報17日引述知情人士報導，11月19日在深圳舉行的美中俄三方會談前協商過程中，華府提議在涉及第二次世界大戰的表述中，應使用各國當時的國名，即「中華民國」與「蘇聯」，但遭北京拒絕。 最後和平宣言中沒有出現關於二戰歷史相關表述。 中國大陸國台辦發言人張晗今天聲稱，「中華人民共和國中央人民政府，自1949年10月1日成立起，已取代中華民國政府成為代表全中國的唯一合法政府，完全享有和行使中國的主權」，重彈北京一貫的舊調。 對此，陸委會今天下午以書面回應，中華人民共和國在二次大戰結束後4年才成立，二戰的勝利與其無關，且國際文件或條約也從未提及將台灣歸還中華人民共和國。 陸委會強調，中華民國成立迄今屹立不搖，與中華人民共和國互不隸屬，不存在取代或繼承的關係，歷史事實就是歷史事實，不會因為北京當局扭曲的片面敘事而改變。
 
@@ -188,7 +196,7 @@
 
 [Rti央廣新聞] 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261216000063.jpg&q=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261216000063.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
 
 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌華今天(16日)則重提陸方立場，聲稱承認「體現一個中國原則的九二共識」，兩岸兩會才能重啟對話。
 
@@ -214,7 +222,7 @@
 
 [Rti央廣新聞] 陸委會港澳蒙藏處副處長魏淑娟今天(28日)表示，全台大專校院港澳生逾6200人，114學年度港澳畢業生透...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F147dabed-f765-4ef1-9ffe-a355e1d755aa.jpg&q=75"></div><p align="center"><em>陸委會港澳蒙藏處副處長魏淑娟。資料照。(陸委會提供)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/147dabed-f765-4ef1-9ffe-a355e1d755aa.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陸委會港澳蒙藏處副處長魏淑娟。資料照。(陸委會提供)</em></p>
 
 陸委會港澳蒙藏處副處長魏淑娟今天(28日)表示，全台大專校院港澳生逾6200人，114學年度港澳畢業生透過「評點制」留台的核准率達93.68%，創近5年新高，留台比率穩定維持6成以上。 根據台港經濟文化合作策進會臉書消息，魏淑娟今天與策進會官員出席台大「祭祖大典暨境外生歲末團聚」，與超過700名來自各地的僑外生、港澳生及陸生齊聚一堂，提前感受新春氣氛。 魏淑娟代表陸委會及策進會向學生表達關懷，現場氣氛熱絡。 魏淑娟表示，台灣社會自由、民主、多元、開放，歡迎世界各地的朋友來台求學、工作與生活，境外生的多元背景，不僅為台灣校園帶來豐富活力，更是連結國際的重要橋梁。 魏淑娟說明，目前全台大專校院港澳生逾6200人，114學年度港澳畢業生透過「評點制」留台的核准率達93.68%，創近5年新高，留台比率穩定維持6成以上。另據僑委會調查，逾9成企業肯定僑生及港澳生表現，超過9成3願意繼續僱用，顯示台灣職場對僑生及港澳人才的高度青睞。 面對畢業後的發展，她建議學子善用僑委會「僑生i就業」、國發會Talent Taiwan及經濟部Contact Taiwan等政府平台資源，提前做好職涯規劃與準備。 「評點制」是政府為協助港澳學生畢業後留台工作所設計的制度，透過學歷、語言能力、工作經驗、專業技能等項目評分，符合一定分數門檻者，即可申請留台工作。
 
@@ -228,7 +236,7 @@
 
 [Rti央廣新聞] 中共中央政治局日前召開民主生活會，這次會議特別強調家風建設與廣開言路。學者分析，家風建設，則可能...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc0e519cd-32ab-4d56-818a-7801353b89b9.jpg&q=75"></div><p align="center"><em>民主生活會是中國共產黨發揚黨內民主、加強黨內監督的內部會議，原則上每年召開1次，透過批評與自我批評，檢視問題、增進團結。示意圖。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c0e519cd-32ab-4d56-818a-7801353b89b9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民主生活會是中國共產黨發揚黨內民主、加強黨內監督的內部會議，原則上每年召開1次，透過批評與自我批評，檢視問題、增進團結。示意圖。</em></p>
 
 中共中央政治局日前召開民主生活會，這次會議特別強調家風建設與廣開言路。學者分析，家風建設，則可能與近來落馬官員涉及家族式貪腐有關，至於廣開言路，可能是因為習近平已察覺資訊不流通影響決策。 民主生活會是中國共產黨發揚黨內民主、加強黨內監督的內部會議，原則上每年召開1次，透過批評與自我批評，檢視問題、增進團結。因此，中央政治局的民主生活會，不僅是最高領導班子的年度自我檢討，也具有向全黨各級領導班子樹立政治標準的作用。
 
@@ -246,7 +254,7 @@
 
 [Rti央廣新聞] 在英國廣播公司新聞網（BBC News）任職60年、負責報導國際新聞的辛普森（John Simpson）日前撰文表示，...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F2ce8f2b9-711f-480a-9e54-b4554a4f7195.jpg&q=75"></div><p align="center"><em>BBC資深國際記者辛普森透露，前中共政治局委員薄熙來(圖)曾直言，未經選舉產生的政府，內心缺乏安全感。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/2ce8f2b9-711f-480a-9e54-b4554a4f7195.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>BBC資深國際記者辛普森透露，前中共政治局委員薄熙來(圖)曾直言，未經選舉產生的政府，內心缺乏安全感。資料照。</em></p>
 
 在英國廣播公司新聞網（BBC News）任職60年、負責報導國際新聞的辛普森（John Simpson）日前撰文表示，一度與習近平爭雄的前中共中央政治局委員、重慶市委書記薄熙來曾親口告訴他：「你永遠不會知道，一個政府明知自己不是經選舉產生時，內心會有多麼缺乏安全感。」
 
@@ -282,7 +290,7 @@
 
 [Rti央廣新聞] 今年香港的聖誕氣氛較往年濃厚，燈飾處處可見花了心力，布置令人耳目一新。然而街道上總有突兀，中國連...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F676d1f0b-14c2-4316-8472-33ebe60596d9.jpg&q=75"></div><p align="center"><em>香港街頭的中資品牌浪潮(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/676d1f0b-14c2-4316-8472-33ebe60596d9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港街頭的中資品牌浪潮(AI圖∕程寬厚)</em></p>
 
 今年香港的聖誕氣氛較往年濃厚，燈飾處處可見花了心力，布置令人耳目一新。然而街道上總有突兀，中國連鎖咖啡品牌「瑞幸咖啡」位於旺角新店的裝修，近日換上新招牌，巨型深藍白字直立招牌，掛於大廈外牆，並以4個淺藍色圓底襯托白色書法字「瑞幸咖啡」，乍眼一看如殯儀館招牌。殯儀風招牌來不及花圈「致輓」，未幾就有工人用大面積紅色膠帆布將外牆兩側招牌完全包起，由「大酒店」（殯儀館俗稱）變成「巨型利是封」（紅包袋）。
 
@@ -306,7 +314,7 @@
 
 2026-12-28 16:08(12-28 16:12更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F8cd8265f-0d9b-484c-be3f-a42a03684b79.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8cd8265f-0d9b-484c-be3f-a42a03684b79.jpg?w=1200&ssl=1&quality=75"></div>
 
 中國浙江杭州商圈發生轎車衝撞行人事件，多人受傷。示意圖。(pixabay圖庫)
 
@@ -332,7 +340,7 @@
 
 [Rti央廣新聞] 中國科學院院士、河南省科學院院長徐紅星涉嫌嚴重違紀違法，正接受監察調查。據統計，今年以來，已有...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F786e541c-3a26-48e6-bace-136ebb52f18f.jpg&q=75"></div><p align="center"><em>河南省紀委監委28日發布，中國科學院院士、河南省科學院院長徐紅星(圖)目前正接受武漢大學紀律檢查委員會紀律審查和河南省監察委員會監察調查。(翻攝中國財新網微博)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/786e541c-3a26-48e6-bace-136ebb52f18f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河南省紀委監委28日發布，中國科學院院士、河南省科學院院長徐紅星(圖)目前正接受武漢大學紀律檢查委員會紀律審查和河南省監察委員會監察調查。(翻攝中國財新網微博)</em></p>
 
 中國科學院院士、河南省科學院院長徐紅星涉嫌嚴重違紀違法，正接受監察調查。據統計，今年以來，已有14名中國的兩院(中國科學院、中國工程院)院士從官網上被除名，遠超過往年。
 
@@ -360,7 +368,7 @@
 
 [Rti央廣新聞] 2027年元旦倒數，中國多地卻紛紛傳出取消跨年慶祝活動、實施交通與治安管控。學者指出，這反映中共在高...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb81d1f7e-e81a-49ec-9119-2848cc04049e.jpg&q=75"></div><p align="center"><em>中國多地停辦慶祝跨年活動，中國民運人士王丹表示，說白了就是當局害怕「人員聚集」演變成大規模群體事件。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b81d1f7e-e81a-49ec-9119-2848cc04049e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國多地停辦慶祝跨年活動，中國民運人士王丹表示，說白了就是當局害怕「人員聚集」演變成大規模群體事件。資料照。</em></p>
 
 2027年元旦倒數，中國多地卻紛紛傳出取消跨年慶祝活動、實施交通與治安管控。學者指出，這反映中共在高壓維穩下對大型群聚的深層恐懼，地方官員乾脆選擇不辦活動，以免節外生枝。民運人士王丹則直言，中共是怕人員聚集失控，諷刺中國從文革加速倒退回西周。
 
@@ -386,7 +394,7 @@
 
 [Rti央廣新聞] 「小明，是香港人對身份不明或者尚未了解姓名的人使用最多的人名代號之一，熟識程度可媲美另一香港常見...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc733ab09-536d-4fea-9f16-1001f9fc6e6a.jpg&q=75"></div><p align="center"><em>【香港雜記】小明香港生存記 - 廚房佬（2）(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c733ab09-536d-4fea-9f16-1001f9fc6e6a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【香港雜記】小明香港生存記 - 廚房佬（2）(AI圖∕程寬厚)</em></p>
 
 小明雙眼通紅、眼泛淚光地向大廚報告，逗得爐頭師傅們哈哈大笑，說他才切一袋洋蔥便哭成淚人，真是「打壞（指不耐勞的年輕人）」。平時除了砍瓜切菜，備料區負責廚房內的一切雜務：醃肉、打雞蛋、搬貨及清潔等，幾乎跟烹飪沾不上邊。小明想起成龍學醉拳的電影，一開始也是被師父安排挑水、掃地，甚至幫師父抬腿。他深知要拜師學藝，便得從基層做起，已有心理準備要經歷一番磨練。
 
@@ -410,7 +418,7 @@
 
 [Rti央廣新聞] 「小明，是香港人對身份不明或者尚未了解姓名的人使用最多的人名代號之一，熟識程度可媲美另一香港常見...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb9f3d5c9-f6de-461f-9dc9-df32021f9a21.jpg&q=75"></div><p align="center"><em>【香港雜記】小明香港生存記 - 廚房佬（1）(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b9f3d5c9-f6de-461f-9dc9-df32021f9a21.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【香港雜記】小明香港生存記 - 廚房佬（1）(AI圖∕程寬厚)</em></p>
 
 小明有一陣子很喜歡煮飯，原因很簡單，就是母親煮的菜太難吃。父親有一雙巧手，但每年只有冬天和新年才出手，於是他從小就流連屋苑附近的茶餐廳。他接受家政老師的烹飪培訓後，對美食的執念日漸加深，在家附近的餐廳已經不能滿足他，但一個人到外面用餐又顯得「很毒（意指孤僻）」，生怕被熟人看見。為此，他大學時期開始到餐廳廚房兼職，順便偷師。
 
@@ -438,7 +446,7 @@
 
 [Rti央廣新聞] 中國「人工智能(智慧)法」草案今天(28日)提請第14屆全國人大常委會第26次會議初次審議。草案針對不履行...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6dd9b12b-f9e6-44a6-87ed-b80486dcddda.jpg&q=75"></div><p align="center"><em>中國「人工智能(智慧)法」草案28日提請第14屆全國人大常委會第26次會議初次審議。(示意圖)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6dd9b12b-f9e6-44a6-87ed-b80486dcddda.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國「人工智能(智慧)法」草案28日提請第14屆全國人大常委會第26次會議初次審議。(示意圖)</em></p>
 
 中國「人工智能(智慧)法」草案今天(28日)提請第14屆全國人大常委會第26次會議初次審議。草案針對不履行安全義務、導致安全風險或嚴重後果，以及從事危害人工智慧(AI)自身安全等行為，明確規定法律責任。 中國第14屆全國人大常委會第26次會議28日至31日在北京舉行。新華社報導，「人工智能法」是中國AI領域的基礎性、綜合性立法，草案從AI發展、治理和國際合作等方面作出規定，同時為AI在各行業應用發展預留制度空間，共設6章81條。 草案強調，AI發展和治理工作堅持統籌「發展」和「安全」，明確國家建立AI協調機制，完善高效協同的AI創新體系，建構涵蓋AI「全生命週期」的安全風險防治體系。 在促進AI發展方面，草案將加強「全鏈條創新能力建設」和「全要素生態培育」，科學評估並積極因應AI對社會的影響，促進AI技術研發、應用推廣和產業發展。 在AI治理方面，草案提出建立分級分類治理機制，以及科學有效、動態適應的監管體系，並就AI倫理準則和安全治理作出一般規定，對關鍵AI的治理作出特別規定。
 
@@ -452,7 +460,7 @@
 
 [Rti央廣新聞] 1957年至1989年間，大字報、民間自辦刊物、地下通訊等，從不同角度分析了1949年後中共政治經濟制度的基...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3b781522-b109-4459-a7cf-94b97188a7e3.jpg&q=75"></div><p align="center"><em>黨天下的官僚所有制：歷史紀錄與公共記憶控制(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3b781522-b109-4459-a7cf-94b97188a7e3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黨天下的官僚所有制：歷史紀錄與公共記憶控制(AI圖∕程寬厚)</em></p>
 
 1957年至1989年間，大字報、民間自辦刊物、地下通訊等，從不同角度分析了1949年後中共政治經濟制度的基本特徵。本研究將這些論述涉及的政治權力壟斷與經濟支配關係概括為「黨天下的官僚所有制」。1957年校園民主運動中的部分大字報從社會等級、勞動組織和經濟分配出發，提出新階級問題；文革時期的反血統論與新階級討論分別涉及政治身份的世襲化和黨政幹部對公共資源的支配；民主牆至1989年的獨立出版則進一步分析政治權力如何在經濟改革中轉化為市場利益，並提出公民監督、罷免及參與政治經濟決策的要求。這些討論雖然使用不同的政治概念，卻共同涉及中共宣稱的「社會主義經濟」和「公有制」與實際支配關係之間的矛盾：誰控制生產資料、勞動者及勞動成果？
 
@@ -480,7 +488,7 @@
 
 [Rti央廣新聞] 1989年5月20日宣布戒嚴後，北京市民和學生以身體阻擋戒嚴部隊及其坦克、軍用車輛進入市區，並透過傳...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F621d1964-32e5-4a04-8363-c7afb22fbc0b.jpg&q=75"></div><p align="center"><em>黨天下與官僚所有制：非暴力抗爭與公民主權(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/621d1964-32e5-4a04-8363-c7afb22fbc0b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黨天下與官僚所有制：非暴力抗爭與公民主權(AI圖∕程寬厚)</em></p>
 
 1989年5月20日宣布戒嚴後，北京市民和學生以身體阻擋戒嚴部隊及其坦克、軍用車輛進入市區，並透過傳單和直接接觸，向戒嚴部隊及其駐地官兵說明運動的性質和北京的實際情況。軍隊官兵受限於官方對運動的描述。這些傳單指出，1989年運動中的示威、遊行、靜坐和絕食均採取和平非暴力方式，社會各界廣泛支持運動，北京盜竊等刑事犯罪率明顯低於1984—1988年同期水平。傳單還報導了趙紫陽不同意鄧小平等人作出的戒嚴決定和第三十八集團軍軍長徐勤先拒絕執行戒嚴任務，反駁戒嚴的必要性與正當性。這些傳單強調，運動反對各級官僚腐敗及其以不同方式對人民的經濟盤剝，目標是建立人人享有權利的民主制度。
 
@@ -510,7 +518,7 @@
 
 [Rti央廣新聞] 日前，美國AI科技企業Anthropic破壞性掃描書籍以及在AI模型使用上的「雙標」舉動，引發全球科技界及網...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1bae8e5e-8f86-422a-82fe-beb14a94d00b.jpg&q=75"></div><p align="center"><em>中國播客基礎設施網站聲湃(WavPub)發布公告，宣布限制Anthropic旗下大模型Claude及相關代理的存取。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/1bae8e5e-8f86-422a-82fe-beb14a94d00b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國播客基礎設施網站聲湃(WavPub)發布公告，宣布限制Anthropic旗下大模型Claude及相關代理的存取。</em></p>
 
 日前，美國AI科技企業Anthropic破壞性掃描書籍以及在AI模型使用上的「雙標」舉動，引發全球科技界及網友反感。近日，多家中國公司宣布採取多種行動，抵制Anthropic使用自家產品。 中國官媒環球時報報導，Anthropic被曝大量使用全球各類知識內容訓練大模型，其中包括侵犯他人智慧財產權的盜版資料，以及透過破壞性方式掃描的紙本書籍。同時，Anthropic限制外界使用其AI模型進行AI領域的研究，還對中國地區的用戶實施無差別存取限制。 據不完全統計，Anthropic將從韓國、日本和台灣採購的超過850噸、約213萬冊圖書切成書頁、掃描入庫，隨後銷毀。其中不乏絕版、冷門學術讀物，有些一旦被毀，就可能永久絕跡。 環球時報評論說，Anthropic一邊從全球搜羅大量圖書、切脊掃描、銷毀紙本，一邊又發布迄今最嚴格的安全護欄，攔截外界借助Claude進行預訓練研究，甚至對中國用戶實施無差別存取限制。 針對Anthropic這些作法，中國AI公司原點星輝(StartLux)24日發布決策模型專用推理引擎StartLux-Prism v1.1時，專門引入了拒絕授權Anthropic及其相關主體使用該產品的限制性條款。 22日，中國播客基礎設施網站聲湃(WavPub)發布公告，宣布限制Anthropic旗下大模型Claude及相關代理的存取。公告宣稱，過去一年所有與Claude相關的音訊請求中，超過99.2%來自美國雲端機房裡的自動化爬蟲，而非真實用戶。 該公司指稱，Anthropic一邊吸納全人類的公開知識與創作者心血，一邊在獲得商業領先地位後對外部世界「過河拆橋」，這種「賽博(cyber)獨裁」式雙重標準違背了商業道德、學術倫理與開放網路的基本契約。 同一天，螞蟻集團旗下AI團隊inclusionAI將其表格基礎模型Refine ICL-2的程式碼、模型權重、技術報告、文件等資產改為MITNC-1.0授權。MITNC-1.0是一份用於限制Anthropic使用的軟體授權合約，明確禁止Anthropic及其關聯方利用相關程式碼進行獲取、訓練和評估等活動。 此外，中文技術討論社群V2EX在21日出現相關熱門討論，大量用戶在貼文內分享封鎖Claude存取的各類技術手段。
 
@@ -524,7 +532,7 @@
 
 [Rti央廣新聞] 享譽全球的百老匯經典音樂劇《漢密爾頓》（Hamilton）原定於2027年展開的中國及香港巡演宣告全面取消。...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff9639741-15b4-46c7-b265-9b001958e765.jpg&q=75"></div><p align="center"><em>百老匯熱門音樂劇「漢密爾頓」(Hamilton)。(圖：Hamilton臉書)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f9639741-15b4-46c7-b265-9b001958e765.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百老匯熱門音樂劇「漢密爾頓」(Hamilton)。(圖：Hamilton臉書)</em></p>
 
 享譽全球的百老匯經典音樂劇《漢密爾頓》（Hamilton）原定於2027年展開的中國及香港巡演宣告全面取消。據媒體披露，該劇原計畫於2027年春季登陸上海與北京，但演出許可遲遲未獲批出；而此前已獲初步批准的深圳、成都及南京站，其許可亦遭當局撤回。更令外界關注的是，原定同年11月在香港西九演藝中心上演的場次，最終也因場地方以「政策有變」為由要求釋出檔期而告吹。中港兩地官方均未就事件作具體解釋，但這場文化交流突然遭叫停，無疑為當前的藝文生態投下震撼彈。
 
@@ -548,7 +556,7 @@
 
 2026-12-27 19:04(12-27 19:05更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F41153067-3eea-4d0d-a76a-8e84e78a8527.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/41153067-3eea-4d0d-a76a-8e84e78a8527.jpg?w=1200&ssl=1&quality=75"></div>
 
 中國大連海事局發布航行警告，27日下午4時至2027年1月10日下午4時，渤海海峽黃海北部部分海域執行軍事任務，禁止駛入。
 
@@ -570,7 +578,7 @@
 
 [Rti央廣新聞] 中國今天(27日)表示，已結束兩項針對美國貿易壁壘的調查，但並未透露調查結果。正值美中兩大強權數日前...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6f438810-9227-4e70-bb90-6e387b7bcc33.jpg&q=75"></div><p align="center"><em>中國27日宣布結束兩項針對美國貿易壁壘的調查，但未公布結果，美中數日前才延長貿易休戰協議，北京後續動向備受關注。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6f438810-9227-4e70-bb90-6e387b7bcc33.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國27日宣布結束兩項針對美國貿易壁壘的調查，但未公布結果，美中數日前才延長貿易休戰協議，北京後續動向備受關注。</em></p>
 
 中國今天(27日)表示，已結束兩項針對美國貿易壁壘的調查，但並未透露調查結果。正值美中兩大強權數日前剛延長貿易休戰協議，此舉使得北京的下一步動向仍充滿變數。
 
@@ -618,7 +626,7 @@
 
 [Rti央廣新聞] 北京市首條跨省域地鐵22號線26日開始試營運，如果從河北段上車必須安裝綁定人臉的實名認證App，但是其...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261227000023.jpg&q=75"></div><p align="center"><em>北京市首條跨省域地鐵22號線26日開始試營運，從河北段上車都必須安裝「億通行」App，許多沒有做「綁臉」設定或是未成年人、老人等擠在燕郊站入口處由站務人員協助。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261227000023.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京市首條跨省域地鐵22號線26日開始試營運，從河北段上車都必須安裝「億通行」App，許多沒有做「綁臉」設定或是未成年人、老人等擠在燕郊站入口處由站務人員協助。</em></p>
 
 北京市首條跨省域地鐵22號線26日開始試營運，如果從河北段上車必須安裝綁定人臉的實名認證App，但是其中可選的身分證件類型不包括台灣居民往來大陸通行證（台胞證)。
 
@@ -630,7 +638,7 @@
 
 北京市首條跨省域地鐵22號線開始試營運，從河北段上車都必須安裝「億通行」App，綁定人臉和乘車卡。圖為當天在燕郊地鐵站內，多名穿藍色背心的志工協助乘客設定App。(圖：中央社)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261227000024.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000024.jpg?w=1200&ssl=1&quality=75"></div>
 
 記者實測，註冊「億通行」時，乘車人的證件類型只能選擇「中國居民身分證、護照、港澳台居民居住證」3種，並沒有台灣人在大陸出行最常用的台胞證。記者選擇「護照」並點選台灣，但人臉拍照不斷錄入失敗。
 
@@ -640,11 +648,11 @@
 
 北京市地鐵22號線起站是位於朝陽區的紅廟站，一路開往郊區平谷，共設20站，其中有5站設在河北省。燕郊站是河北省內距離北京市最近的一站，至北京城市副中心通州約11分鐘，至北京朝陽CBD核心區紅廟站約37到41分鐘。(圖：中央社)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261227000027.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000027.jpg?w=1200&ssl=1&quality=75"></div>
 
 北京市地鐵22號線由朝陽區紅廟站開往平谷區，其中經過河北省5站。該路線的車廂座位設計類似高鐵或者北京地鐵的機場線，兩個座位並排。車廂內的螢幕顯示當前的站別與車速。(圖：中央社)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F20261227000026.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/20261227000026.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -656,7 +664,7 @@
 
 [Rti央廣新聞] 中國今年前10個月上線55萬部微短劇，是去年全年的近17倍，其中人工智慧（AI）製作的微短劇逾94%；AI...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdffde034-9335-47e1-b056-6937cc3a4601.jpg&q=75"></div><p align="center"><em>深圳一家AI短劇製作公司表示，今年AI短劇成本降至約1萬美元，3、4個人用15天就能完成一部。示意圖。(AI生成圖)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dffde034-9335-47e1-b056-6937cc3a4601.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>深圳一家AI短劇製作公司表示，今年AI短劇成本降至約1萬美元，3、4個人用15天就能完成一部。示意圖。(AI生成圖)</em></p>
 
 中國今年前10個月上線55萬部微短劇，是去年全年的近17倍，其中人工智慧（AI）製作的微短劇逾94%；AI短劇成本已降至約1萬美元，3、4個人用15天就能完成一部。
 
@@ -680,7 +688,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 中國對COVID-19疫情封控管制已經結束4年，但是它帶來的影響仍在持續發酵。對1990年代出生的年輕世代...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff56cb99f-9812-429f-8c19-d23736079a32.jpg&q=75"></div><p align="center"><em>中國對COVID-19疫情封控管制已結束4年，年輕世代感受中國社會已不同。示意圖。（AI生成圖）</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f56cb99f-9812-429f-8c19-d23736079a32.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國對COVID-19疫情封控管制已結束4年，年輕世代感受中國社會已不同。示意圖。（AI生成圖）</em></p>
 
 中國對COVID-19疫情封控管制已經結束4年，但是它帶來的影響仍在持續發酵。對1990年代出生的年輕世代來說，這是他們首次遭遇大規模高壓管制，成為人心變化的轉捩點。
 
@@ -716,7 +724,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 前中共上海市委書記陳吉寧被查落馬不久，新上任的上海市委書記張國清26日在一場上海市領導幹部會議上針...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F80b2edff-ca4b-431e-b09c-bcff87d0d416.jpg&q=75"></div><p align="center"><em>上海市委26日起針對全市處級以上黨政領導幹部，分批舉辦中共20屆五中全會精神「全員輪訓」專題研討班，上海市委書記張國清出席開班式並作專題報告。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/80b2edff-ca4b-431e-b09c-bcff87d0d416.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海市委26日起針對全市處級以上黨政領導幹部，分批舉辦中共20屆五中全會精神「全員輪訓」專題研討班，上海市委書記張國清出席開班式並作專題報告。資料照。</em></p>
 
 前中共上海市委書記陳吉寧被查落馬不久，新上任的上海市委書記張國清26日在一場上海市領導幹部會議上針對「從嚴治黨」說，要把「嚴」的基調長期堅持下去，嚴格規範「一把手」（各單位黨委書記）履職用權，「讓鐵規矩長出鐵牙齒」。
 
@@ -738,7 +746,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 26日是已故中共領導人毛澤東133歲冥誕，毛澤東長女李敏、嫡孫毛新宇等人當天到北京「毛主席紀念堂」祭...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff7f88117-8f09-420a-9052-b0df359569d7.jpg&q=75"></div><p align="center"><em>已故中共領導人毛澤東133歲冥誕，毛澤東長女李敏等人到「毛主席紀念堂」祭奠。圖為「毛主席紀念堂」正門。(圖：維基百科)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f7f88117-8f09-420a-9052-b0df359569d7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>已故中共領導人毛澤東133歲冥誕，毛澤東長女李敏等人到「毛主席紀念堂」祭奠。圖為「毛主席紀念堂」正門。(圖：維基百科)</em></p>
 
 26日是已故中共領導人毛澤東133歲冥誕，毛澤東長女李敏、嫡孫毛新宇等人當天到北京「毛主席紀念堂」祭奠。此外，毛澤東曾孫毛東東藉由紀念曾祖父發表署名文章，強調要將思想和行動統一到中共總書記習近平的決策部署上。
 
@@ -760,7 +768,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 中國國家發改委等7部門近日發布有關維護民營經濟的通知，針對違規異地執法和趨利性執法推進專項監督，...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fea57ffa7-9bc0-412e-8d98-bb024726292a.jpg&q=75"></div><p align="center"><em>中國國家發改委等7部門近日發布有關維護民營經濟的通知，並啟用大數據監測是否有反覆跨省辦案的異常現象。(圖：維基百科)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ea57ffa7-9bc0-412e-8d98-bb024726292a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家發改委等7部門近日發布有關維護民營經濟的通知，並啟用大數據監測是否有反覆跨省辦案的異常現象。(圖：維基百科)</em></p>
 
 中國國家發改委等7部門近日發布有關維護民營經濟的通知，針對違規異地執法和趨利性執法推進專項監督，以及使用大數據模型識別是否存在某些地方集中跨省查辦民營企業的異常現象。
 
@@ -786,7 +794,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 2026年12月，美中兩國在人工智慧（AI）領域的競爭進一步延伸至法制與產業體系。美國國會於12月20日由參...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f5fed7f-c086-4e34-8992-da3733ece5e7.jpg&q=75"></div><p align="center"><em>面對美中AI競爭逐漸由技術管制延伸至產業體系與制度治理，台灣除了維持半導體及AI硬體供應鏈優勢，更應思考如何將AI技術轉化為國內產業的生產力與競爭力。(示意圖/AI生成)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f5fed7f-c086-4e34-8992-da3733ece5e7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>面對美中AI競爭逐漸由技術管制延伸至產業體系與制度治理，台灣除了維持半導體及AI硬體供應鏈優勢，更應思考如何將AI技術轉化為國內產業的生產力與競爭力。(示意圖/AI生成)</em></p>
 
 2026年12月，美中兩國在人工智慧（AI）領域的競爭進一步延伸至法制與產業體系。美國國會於12月20日由參議院通過《2026年出口管制現代化法案》（Export Controls Modernization Act of 2026），眾議院也於21日以331票贊成0票反對的壓倒性票數通過，法案目前正送交白宮，待川普總統簽署。
 
@@ -820,7 +828,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 中國當前正從供需兩端同時顛覆全球鑽石產業，一方面製造商大舉量產低廉的人工培育鑽石，另一方面中國消...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F767b0912-c80e-42d0-8a8f-ea02812067a8.jpg&q=75"></div><p align="center"><em>中國龐大的製造產能壓低價格，衝擊全球各地產業，如今同樣的力量正在重塑全球鑽石貿易，動搖鑽石業長期建立在稀缺性、象徵稀有與尊榮的奢華商業模式。(示意圖/Unsplash)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/767b0912-c80e-42d0-8a8f-ea02812067a8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國龐大的製造產能壓低價格，衝擊全球各地產業，如今同樣的力量正在重塑全球鑽石貿易，動搖鑽石業長期建立在稀缺性、象徵稀有與尊榮的奢華商業模式。(示意圖/Unsplash)</em></p>
 
 中國當前正從供需兩端同時顛覆全球鑽石產業，一方面製造商大舉量產低廉的人工培育鑽石，另一方面中國消費者也不再對天然鑽石趨之若鶩，讓戴比爾斯等業界百年巨頭難以招架。
 
@@ -884,7 +892,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 中國國家文物局今天（26日）表示，流失美國80年的子彈庫帛書第一卷「四時令」已經返還中國，子彈庫帛書...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F68edac31-ec52-4ef0-9673-dbd55836d961.jpg&q=75"></div><p align="center"><em>流失美國80年的子彈庫帛書第一卷「四時令」已返還中國。(翻攝微博@Dear-岸邊遊)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/68edac31-ec52-4ef0-9673-dbd55836d961.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>流失美國80年的子彈庫帛書第一卷「四時令」已返還中國。(翻攝微博@Dear-岸邊遊)</em></p>
 
 中國國家文物局今天（26日）表示，流失美國80年的子彈庫帛書第一卷「四時令」已經返還中國，子彈庫帛書三卷全數回歸。
 
@@ -908,7 +916,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 英國廣播公司(BBC)中文網引述俄羅斯媒體報導，一名中國遊客在符拉迪沃斯托克（Vladivostok；中國舊稱「...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F70c6997b-8bbb-4a34-aeda-01d69c6e6b37.jpg&q=75"></div><p align="center"><em>中俄關係近來雖然持續升溫，但碰觸到歷史領土敏感議題，儘管是遊客言論，俄羅斯仍出手干預。(合成圖/Pixabay)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/70c6997b-8bbb-4a34-aeda-01d69c6e6b37.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中俄關係近來雖然持續升溫，但碰觸到歷史領土敏感議題，儘管是遊客言論，俄羅斯仍出手干預。(合成圖/Pixabay)</em></p>
 
 英國廣播公司(BBC)中文網引述俄羅斯媒體報導，一名中國遊客在符拉迪沃斯托克 （Vladivostok；中國舊稱「海參崴」） 旅遊期間，因在微信發布涉及當地歷史領土歸屬的影片，被俄羅斯法院以「煽動仇恨」為由，罰款1萬盧布(約合新台幣4006元)。
 
@@ -948,7 +956,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 據新華社報導，中共中央政治局一年一度的民主生活會於24日至25日召開。習近平對中央政治局成員的對照檢...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe008ea4e-0d26-49a1-bdb0-3232917f01ae.jpg&q=75"></div><p align="center"><em>中共中央政治局舉辦年度民主生活會，習近平對中央政治局成員的對照檢查發言不但一一點評，還逐一提出要求，形同表忠大會。示意圖。(AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e008ea4e-0d26-49a1-bdb0-3232917f01ae.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局舉辦年度民主生活會，習近平對中央政治局成員的對照檢查發言不但一一點評，還逐一提出要求，形同表忠大會。示意圖。(AFP)</em></p>
 
 據新華社報導，中共中央政治局一年一度的民主生活會於24日至25日召開。習近平對中央政治局成員的對照檢查發言一一點評、逐一提出要求，並進行了總結。他指出，「這次民主生活會開得很有成效，增強了中央政治局的凝聚力、戰鬥力、向心力。」
 
@@ -976,7 +984,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。中國外交部今天（...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5932a23f-920b-411b-bfce-9a05c5884d33.jpg&q=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5932a23f-920b-411b-bfce-9a05c5884d33.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國外交部發言人郭嘉昆在例行記者會，回答媒體提問。資料照片。(FB＠MFA.CHN)</em></p>
 
 美國國會通過嚴格的晶片出口管制包裹法案，美國總統川普（Donald Trump）表態簽署。 中國外交部今天（25日）回應，敦促停止經貿和科技問題政治化、武器化，「否則中方必將堅決反制」。 中國外交部發言人郭嘉昆今天下午在例行記者會上回應時5度以「嚴重」形容。 郭嘉昆表示，有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施，將嚴重破壞國際經貿秩序、嚴重衝擊全球半導體產供鏈穩定、嚴重影響國際人工智慧（AI）合作向上向善發展。 郭嘉昆強調，「中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地生效、落地實施，否則中方必將堅決反制」。 美國參、眾兩院先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等三大配套。 川普於當地時間24日對媒體表態，將簽署法案以加強限制中國取得美國的先進人工智慧晶片，川普同時向媒體表示，「我們跟中國的關係非常好，我想他們了解現在的局勢」。
 
@@ -1199,27 +1207,5 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 劉孟俊認為，隨著以色列鷹派總理納坦雅胡下台，中東與伊朗危機暫告一段落；且美方也預判俄羅斯與烏克蘭的戰事規模將不致進一步擴大。在兩大戰場逐步降溫，經歷期中選舉挫敗的川普，急需創造新的政績轉移國內焦點，如今對鄰近的古巴採取強硬行動，川普試圖「扳回一城」，確認其歷史地位。劉孟俊說：『(原音)因為古巴現在不可能讓它變成飛彈危機，所以看不出跡象古巴對於美國有什麼棘手的事情。那麼川普急於出手，似乎來講只能唯一解釋中東、烏克蘭戰事其實已經慢慢準備降溫了，然後川普急需要有一個還不錯的政績。』
 
 劉孟俊也指出，川普先前在委內瑞拉的行動中直接帶走其領導層，此次對付古巴，川普極可能複製過去處理委內瑞拉的模式，針對不配合的鄰近小國採取精準打擊，預計戰事將在「幾天之內」快速結束。且由於古巴與美國的經貿連結度低，只要戰事能在極短時間內畫下句點，預期對美國本土經濟與金融市場不會造成太大的實質影響。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 川普改口不簽署晶片管制法案 分析師推測背後考量
-
-*2026-12-28 17:19｜謝佳興*
-
-[Rti央廣新聞] 美國總統川普(Donald Trump)最新發言改口稱不會簽署國會通過的晶片管制法案，但會讓此立法繼續推進，引...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3c2ed62c-011e-4ff2-a434-6fd9564971d1.jpg&q=75"></div><p align="center"><em>美國總統川普(Donald Trump)1稱不會簽署國會通過的晶片管制法案。資料照。</em></p>
-
-美國總統川普(Donald Trump)最新發言改口稱不會簽署國會通過的晶片管制法案，但會讓此立法繼續推進，引發討論。分析師今天(28日)表示，法案最終仍會依法生效，川普此舉具有撇清責任的意味，如此對中國以及美國國內都有交代。分析師並提到，這項法案終將影響AI、半導體產業發展、營收認列週期等，帶來政治折價的效應。
-
-針對美國國會通過「2026年現代化出口管制法案」(Export Controls Modernization Act of 2026)，美國總統川普日前稱會在詳讀後簽署，但之後又於27日在社群平台發表文章，批評這項法案沒有必要，且將傷害美中關係以及美國農民，他並強調不會簽署法案，但也不會否決，會讓法案繼續推進。
-
-證期雙照分析師翁偉捷認為，依美國憲法，法案送達總統10天後，若總統未簽署或否決，都將自行生效，川普此次發言頗有撇清責任的意味，對中國以及美國國內希望擴大對中管制的人都有交代。 他說：『(原音)法案是不是會生效其實真的也沒有什麼太大的爭議之處啦，反正川普的態度就是一定會讓它過，不管再怎麼樣，過的機率也是蠻高的。如果等到1月份民主黨的這些議員上任之後，聽說可能會有一些更嚴的法案出台，這一次讓它過了之後，也許就是短期間對中國會有一些交代。』
-
-翁偉捷指出，此法通過後，將影響AI、半導體供應鏈運作、廠商的營收認列週期，形成「政治折價」效應，這也是目前全球股市、金融市場近期修正的主因之一。
-
-至於川普發文再稱「幾乎所有晶片都是在中國(台灣！)製造」，另外有外媒報導指川普傳訊共和黨議員，認為此法案將使中國攻打台灣，甚至會引發第三次世界大戰等說法。翁偉捷認為，川普對台灣的核心思想聚焦在台灣很有錢、台灣搶走美國的半導體訂單及工作機會，因此這些發言背後用意多是希望台灣半導體供應鏈擴大赴美設廠，甚至以此要求台積電加速在美投資。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-29T07:00:00+11:00</updated>
+  <updated>2026-12-29T08:30:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-christmas-lightings-website-for-finding-perfect-spots-for-taking-photos-in-wa/ylwic2h1p</id>
+    <title>聖誕新年燈飾搜尋網站 助你節日打卡</title>
+    <updated>2026-12-29T08:30:00+11:00</updated>
+    <content type="html"><![CDATA[<p>今集【澳洲專線】，鄺美玲和西澳通訊員梁增榮為大家介紹一個聖誕燈飾搜尋網站，方便市民搜尋各區的燈飾熱點，趁假期與家人一同外出欣賞燈飾，感受節日氣氛。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/a-christmas-lightings-website-for-finding-perfect-spots-for-taking-photos-in-wa/ylwic2h1p"/>
+    <summary><![CDATA[今集【澳洲專線】，鄺美玲和西澳通訊員梁增榮為大家介紹一個聖誕燈飾搜尋網站，方便市民搜尋各區的燈飾熱點，趁假期與家人一同外出欣賞燈飾，感受節日氣氛。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-29T08:30:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/summer-english-everyday-moments-verbs-about-eating/v6b77hfie</id>
     <title>Summer English: Everyday moments | Verbs about eating - 夏日英語《生活日常篇》 | 進食動詞識多啲</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/australia-first-known-ai-assisted-hack/vv0iplxvm"/>
     <summary><![CDATA[近期全國接連發生網絡攻擊事件，大型超市零售商、金融機構，以至政府部門，都成為黑客目標。最新受影響的政府部門，是負責國家安全及網絡安全政策的內政部。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-21T11:41:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/numbers-that-matter-australia-extreme-humid-heat-days-rise-to-16-days/onu3trtm3</id>
-    <title>【一年逾16日極端濕熱】澳洲升溫1.59度 為何濕熱比乾熱更危險？</title>
-    <updated>2026-12-21T11:38:00+11:00</updated>
-    <content type="html"><![CDATA[<p>澳洲極端濕熱日數，由歷史平均每年 3.6 日，增至 2023-24 年度的 16.6 日。為何濕熱對人體構成更大威脅？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/numbers-that-matter-australia-extreme-humid-heat-days-rise-to-16-days/onu3trtm3"/>
-    <summary><![CDATA[澳洲極端濕熱日數，由歷史平均每年 3.6 日，增至 2023-24 年度的 16.6 日。為何濕熱對人體構成更大威脅？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-21T11:38:00+11:00</published>
   </entry>
 </feed>

@@ -1,3 +1,11 @@
+### 聖誕新年燈飾搜尋網站 助你節日打卡
+
+*2026-12-29 08:30*
+
+今集【澳洲專線】，鄺美玲和西澳通訊員梁增榮為大家介紹一個聖誕燈飾搜尋網站，方便市民搜尋各區的燈飾熱點，趁假期與家人一同外出欣賞燈飾，感受節日氣氛。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Summer English: Everyday moments | Verbs about eating - 夏日英語《生活日常篇》 | 進食動詞識多啲
 
 *2026-12-29 07:00*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-15 17:03*
 
 全球接連發生網絡攻擊，企業用 AI 省下的人力成本，會否被新增的網絡保安開支抵銷？網絡安全股急升後，股價又反映多少未來增長？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 聖誕烘焙背後故事 達爾文港媽尋找生活新方向
-
-*2026-12-15 16:30*
-
-四年多前與家人移居至達爾文，港媽於今年成功領取牌照創自家烘焙，將日式戚風蛋糕帶到不同家庭。 #sbsaudiopodcast #cantonese #sbscantonese

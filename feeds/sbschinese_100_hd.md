@@ -132,7 +132,7 @@ Updated 21 hrs ago, 11:39 am
 
 Published 27 December 2026 1:10 pm
 
-Updated 22 hrs ago, 9:59 am
+Updated 23 hrs ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -172,7 +172,7 @@ Updated 22 hrs ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 22 hrs ago, 10:13 am
+Updated 23 hrs ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
@@ -240,54 +240,6 @@ Published 27 December 2026 9:20 am
 
 
 ---
-### 家電及服裝品牌中招 假冒付款頁面疑盜取信用卡及個人資料
-
-*2026-12-26 13:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2Fbf%2F411b881f4fdaa6006e093b6c05b5%2F20190118001380803592-original.jpg&q=75"></div><p align="center"><em>(FILE) GERMANY CRIME IT SECURITY DATA LEAK</em></p>
-
-家電製造商伊萊克斯 (Electrolux) 及旗下四個品牌的澳洲網站，遭受網絡攻擊。 Credit: SASCHA STEINBACH/EPA
-
-Published 26 December 2026 1:54 pm
-
-Updated 26 December 2026 5:31 pm
-
-伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
-
-據報，網絡保安研究人員在上述網站的結帳系統中，發現隱藏惡意軟件。伊萊克斯表示，正就事件展開調查，已採取預防措施，暫停網上付款系統運作。
-
-據報，有關惡意軟件在結帳過程中，顯示高度仿真的假冒付款頁面。當顧客輸入信用卡資料後，假頁面便會消失，由真正公司付款頁面取代，令整個付款過程看似正常。但顧客輸入的資料可能已直接傳送至黑客手上。
-
-目前，伊萊克斯尚未確認有關惡意程式在旗下網站運作多久，亦未證實是否有顧客資料外洩，或有多少消費者可能受影響。
-
-公司發言人表示：「伊萊克斯集團非常重視這些通報，並嚴肅看待消費者資料的安全問題。」
-
-女裝零售品牌 Supré 亦於星期四 (12 月 24 日) 在網站發現「未經授權活動」，其後就事件發表道歉聲明。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F83%2Fbe%2F213486654bada32888022e774852%2F20261225113976370922-original.jpg&q=75"></div><p align="center"><em>SUPRE CYBER ATTACK</em></p>
-
-女裝零售商 Supré 星期四 (12 月 24 日) 在網站發現「未經授權活動」。 Source: AAP / JAMES ROSS/AAPIMAGE
-
-Supré 表示，發生的資料外洩事件，可能波及 32,462 名客戶；受影響客戶已於星期四接獲通知。
-
-公司發現一個外部分析服務網站遭黑客利用，導致自 11 月 10 日起落單的顧客支付卡及個人資料被竊取。
-
-Supré 發言人在聲明中表示：「保護顧客及個人資料，對我們非常重要。」
-
-聲明又指：「我們理解這項消息令人擔憂，對此造成的任何不安或不便，深表歉意。」
-
-公司指，偵測到有黑客入侵後，隨即停用涉事的分析網站服務。今天「拆禮物日」減價，Supré 亦向客戶保證網站已可以安全運作。
-
-發言人表示：「經內部保安團隊及獨立網絡安全專家確認，網站目前運作安全。」
-
-Supré 已將這次黑客入侵事件通報澳洲資訊專員辦公室 (Office of the Australian Information Commissioner) 及澳洲網絡安全中心 (Australian Cyber Security Centre)。
-
-Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。品牌於 2013 年被 Cotton On 集團收購。
-
-兩宗事件是自 12 月以來，澳洲多個知名品牌接連遭受網絡攻擊的其中兩宗，反映近期針對企業的網絡攻擊事件持續增加。
-
-
----
 ### 芬蘭擊落疑似俄羅斯巡航導彈 歐洲多國領袖譴責
 
 *2026-12-27 11:27*
@@ -300,7 +252,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 27 December 2026 11:27 am
 
-Updated 22 hrs ago, 10:08 am
+Updated 23 hrs ago, 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 
@@ -644,45 +596,51 @@ Published 26 December 2026 8:18 am
 
 
 ---
-### 天氣變幻莫測 雪梨至荷巴特帆船大賽熱門船隊面臨考驗
+### 家電及服裝品牌中招 假冒付款頁面疑盜取信用卡及個人資料
 
-*2026-12-26 12:54*
+*2026-12-26 13:54*
 
-「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 今日舉行，風向轉變可能為賽事增添變數，令部份奪冠熱門船隊面臨嚴峻考驗。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F63%2Fbf%2F411b881f4fdaa6006e093b6c05b5%2F20190118001380803592-original.jpg&q=75"></div><p align="center"><em>(FILE) GERMANY CRIME IT SECURITY DATA LEAK</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F50%2F88%2F20997ecf4d04b3acd5f59bc4bafe%2F20261225114814648666-original.jpg&q=75"></div><p align="center"><em>A person wearing a transparent rain poncho holds a purple umbrella while photographing rough seas from a waterfront lookout under dark, stormy skies.</em></p>
+家電製造商伊萊克斯 (Electrolux) 及旗下四個品牌的澳洲網站，遭受網絡攻擊。 Credit: SASCHA STEINBACH/EPA
 
-雪梨剛經歷有紀錄以來，風勢最強勁的聖誕節。 Source: AAP / Christian Gillies
+Published 26 December 2026 1:54 pm
 
-Published 26 December 2026 12:54 pm
+Updated 26 December 2026 5:31 pm
 
-Updated 26 December 2026 5:40 pm
+伊萊克斯集團 (Electrolux Group) 昨日 (12 月 25 日) 發表聲明，證實接獲「可疑活動」通報後，已暫停旗下所有網上平台付款功能。受影響網站，包括 Electrolux、Westinghouse、AEG Australia、Beefeater BBQ 及 Unilux。
 
-在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
+據報，網絡保安研究人員在上述網站的結帳系統中，發現隱藏惡意軟件。伊萊克斯表示，正就事件展開調查，已採取預防措施，暫停網上付款系統運作。
 
-聖誕節當天，雪梨不但受強風吹襲，雨量亦創下 1887 年以來最高的聖誕節紀錄。雪梨港錄得 48 海里的陣風，機場風速達 51 海里。
+據報，有關惡意軟件在結帳過程中，顯示高度仿真的假冒付款頁面。當顧客輸入信用卡資料後，假頁面便會消失，由真正公司付款頁面取代，令整個付款過程看似正常。但顧客輸入的資料可能已直接傳送至黑客手上。
 
-雖然聖誕節當天，大賽起點一帶受惡劣天氣影響，但主辦單位已向參賽的 92 艘船隊表示，最惡劣的天氣已過去。不過南下航程的天氣預報顯示，船隊將面對嚴峻考驗。
+目前，伊萊克斯尚未確認有關惡意程式在旗下網站運作多久，亦未證實是否有顧客資料外洩，或有多少消費者可能受影響。
 
-預計強風吹襲過後，海面波濤洶湧。賽事初期，東北風將逐漸減弱，其後風勢進一步放緩，可能拖慢船隊駛向終點的速度。
+公司發言人表示：「伊萊克斯集團非常重視這些通報，並嚴肅看待消費者資料的安全問題。」
 
-對於四艘角逐冠軍的「超級大帆船」(supermaxis)，多變的天氣可能徹底改變競爭形勢。
+女裝零售品牌 Supré 亦於星期四 (12 月 24 日) 在網站發現「未經授權活動」，其後就事件發表道歉聲明。
 
-奪冠熱門船隊「Tribeca Loyal」及「InfoTrack」可能因強風及海面狀況而處於劣勢，反而對手「Palm Beach XI」及被視為黑馬的「Wild Thing 100」有機會佔據上風。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F83%2Fbe%2F213486654bada32888022e774852%2F20261225113976370922-original.jpg&q=75"></div><p align="center"><em>SUPRE CYBER ATTACK</em></p>
 
-「Tribeca Loyal」船長貝爾 (Anthony Bell) 表示，天氣不穩將令賽事結果充滿變數。他說：「這場比賽沒有絕對的熱門船隊。」
+女裝零售商 Supré 星期四 (12 月 24 日) 在網站發現「未經授權活動」。 Source: AAP / JAMES ROSS/AAPIMAGE
 
-「所有駕駛超級大帆船隊伍，曾被視為奪冠熱門，但亦有失利經歷。天氣因素影響很大，而各支隊伍都有競爭實力。」
+Supré 表示，發生的資料外洩事件，可能波及 32,462 名客戶；受影響客戶已於星期四接獲通知。
 
-貝爾又表示：「這就像一場頂尖對決，你希望所有對手都發揮最佳水平，而這場比賽確實有這種感覺。」
+公司發現一個外部分析服務網站遭黑客利用，導致自 11 月 10 日起落單的顧客支付卡及個人資料被竊取。
 
-天氣變化多端，將令船上領航員 (navigator) 角色變得格外重要。貝爾對於奧運金牌得主斯林斯比 (Tom Slingsby) 回歸，擔任船隊領航員，感到高興。貝爾形容斯林斯比是「帆船界碧咸」，讚揚他擁有「神奇天賦」。他指出，斯林斯比不但擅長操控帆船、掌舵及提升船速，領導能力亦相當出色。
+Supré 發言人在聲明中表示：「保護顧客及個人資料，對我們非常重要。」
 
-若風勢如預期般減弱，規模較小的大型帆船或會因此佔優。其中，URM Group 船隊希望重現 2023 年佳績，再次成為最先衝線船隊，贏得讓賽冠軍。
+聲明又指：「我們理解這項消息令人擔憂，對此造成的任何不安或不便，深表歉意。」
 
-URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問時表示：「接下來會有一段順風航段，但之後的天氣似乎變得難以預測。這對我們這類船隻來說，是爭取突圍的機會。」
+公司指，偵測到有黑客入侵後，隨即停用涉事的分析網站服務。今天「拆禮物日」減價，Supré 亦向客戶保證網站已可以安全運作。
 
-又說：「我們最終取得甚麼成績，取決於能否妥善應對瞬息萬變的天氣。我們會密切留意機會，一旦時機出現，會全力衝刺。」
+發言人表示：「經內部保安團隊及獨立網絡安全專家確認，網站目前運作安全。」
+
+Supré 已將這次黑客入侵事件通報澳洲資訊專員辦公室 (Office of the Australian Information Commissioner) 及澳洲網絡安全中心 (Australian Cyber Security Centre)。
+
+Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。品牌於 2013 年被 Cotton On 集團收購。
+
+兩宗事件是自 12 月以來，澳洲多個知名品牌接連遭受網絡攻擊的其中兩宗，反映近期針對企業的網絡攻擊事件持續增加。
 
 
 ---
@@ -1327,6 +1285,48 @@ By Niv Sadrolodabaee
 一则留言写道：“她是一位领袖，也是灵感的源泉。罗达长者智慧、慷慨、善良、充满关怀。她让这个世界变得更好。”
 
 罗伯茨的家人已授权SBS和国家原住民电视台（NITV）播出其影像资料，以纪念并致敬她的一生与不朽遗产。
+
+
+---
+### 天氣變幻莫測 雪梨至荷巴特帆船大賽熱門船隊面臨考驗
+
+*2026-12-26 12:54*
+
+「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 今日舉行，風向轉變可能為賽事增添變數，令部份奪冠熱門船隊面臨嚴峻考驗。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F50%2F88%2F20997ecf4d04b3acd5f59bc4bafe%2F20261225114814648666-original.jpg&q=75"></div><p align="center"><em>A person wearing a transparent rain poncho holds a purple umbrella while photographing rough seas from a waterfront lookout under dark, stormy skies.</em></p>
+
+雪梨剛經歷有紀錄以來，風勢最強勁的聖誕節。 Source: AAP / Christian Gillies
+
+Published 26 December 2026 12:54 pm
+
+Updated 26 December 2026 5:40 pm
+
+在雪梨經歷有紀錄以來風勢最強的聖誕節後，參加「雪梨至荷巴特帆船大賽」(Sydney to Hobart Yacht Race) 船隊嚴陣以待，準備應對難以預測的天氣。
+
+聖誕節當天，雪梨不但受強風吹襲，雨量亦創下 1887 年以來最高的聖誕節紀錄。雪梨港錄得 48 海里的陣風，機場風速達 51 海里。
+
+雖然聖誕節當天，大賽起點一帶受惡劣天氣影響，但主辦單位已向參賽的 92 艘船隊表示，最惡劣的天氣已過去。不過南下航程的天氣預報顯示，船隊將面對嚴峻考驗。
+
+預計強風吹襲過後，海面波濤洶湧。賽事初期，東北風將逐漸減弱，其後風勢進一步放緩，可能拖慢船隊駛向終點的速度。
+
+對於四艘角逐冠軍的「超級大帆船」(supermaxis)，多變的天氣可能徹底改變競爭形勢。
+
+奪冠熱門船隊「Tribeca Loyal」及「InfoTrack」可能因強風及海面狀況而處於劣勢，反而對手「Palm Beach XI」及被視為黑馬的「Wild Thing 100」有機會佔據上風。
+
+「Tribeca Loyal」船長貝爾 (Anthony Bell) 表示，天氣不穩將令賽事結果充滿變數。他說：「這場比賽沒有絕對的熱門船隊。」
+
+「所有駕駛超級大帆船隊伍，曾被視為奪冠熱門，但亦有失利經歷。天氣因素影響很大，而各支隊伍都有競爭實力。」
+
+貝爾又表示：「這就像一場頂尖對決，你希望所有對手都發揮最佳水平，而這場比賽確實有這種感覺。」
+
+天氣變化多端，將令船上領航員 (navigator) 角色變得格外重要。貝爾對於奧運金牌得主斯林斯比 (Tom Slingsby) 回歸，擔任船隊領航員，感到高興。貝爾形容斯林斯比是「帆船界碧咸」，讚揚他擁有「神奇天賦」。他指出，斯林斯比不但擅長操控帆船、掌舵及提升船速，領導能力亦相當出色。
+
+若風勢如預期般減弱，規模較小的大型帆船或會因此佔優。其中，URM Group 船隊希望重現 2023 年佳績，再次成為最先衝線船隊，贏得讓賽冠軍。
+
+URM Group 強斯頓 (Anthony Johnston) 接受澳洲聯合新聞社 (AAP) 訪問時表示：「接下來會有一段順風航段，但之後的天氣似乎變得難以預測。這對我們這類船隻來說，是爭取突圍的機會。」
+
+又說：「我們最終取得甚麼成績，取決於能否妥善應對瞬息萬變的天氣。我們會密切留意機會，一旦時機出現，會全力衝刺。」
 
 
 ---

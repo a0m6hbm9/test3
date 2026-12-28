@@ -140,7 +140,7 @@
 
 *2026-12-28 09:27｜Madeline Dugat*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
 
@@ -481,38 +481,6 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 针对她与受委为顾问的前砂妇女、儿童及社区和谐发展部长拿督斯里花蒂玛阿都拉的合作，莎丽花表示，她将会借重花蒂玛丰富的经验，向对方寻求意见与指导。
 
 莎丽花在部门内将获得三名副部长协助，分别是负责法律事务的拿督程明智、负责福利事务的拿督亨利吉纳，以及负责社区福祉事务的拿督陈冠勋。
-
-
----
-### Ibrahim Baki dahului senarai Istiadat Angkat Sumpah Kabinet Sarawak
-
-*2026-12-28 05:13｜Luqman Muhammad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-1.07.02-PM-2.jpeg&q=75"></div>
-
-KUCHING, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Satok, Datuk Ibrahim Baki mendahului istiadat pengurniaan surat pelantikan dan angkat sumpah Ahli Majlis Mesyuarat Kerajaan Negeri dan Timbalan Menteri Sarawak apabila mengangkat sumpah sebagai Menteri II Tenaga dan Ekonomi Baharu.
-
-Istiadat yang berlangsung di Dewan Istiadat, Astana Negeri, hari ini disempurnakan di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg turut menyaksikan istiadat berkenaan.
-
-Istiadat kemudian diteruskan dengan ADUN Kemena, Dato Sri Dr Stephen Rundi Utom yang mengangkat sumpah sebagai Menteri Industri Makanan, Komoditi dan Pembangunan Pertanian.
-
-Turut mengangkat sumpah ialah ADUN Sebuyau, Dato Sri Julaihi Narawi sebagai Menteri Utiliti dan Telekomunikasi, diikuti ADUN Asajaya, Dato Sri Abdul Karim Rahman Hamzah sebagai Menteri Perdagangan, Perindustrian, Industri Kreatif dan Pembangunan Usahawan.
-
-Sementara itu, ADUN Tarat, Dato Sri Roland Sagah Wee Inn dilantik sebagai Menteri Pendidikan, Inovasi dan Pembangunan Bakat, manakala ADUN Kuala Rajang, Datuk Len Talif Salleh menggalas portfolio Menteri Digital dan Komunikasi.
-
-ADUN Marudi, Datuk Dr Penguang Manggil pula dilantik sebagai Menteri Pelancongan, Seni dan Budaya, sementara ADUN Piasau, Datuk Sebastian Ting Chiew Yew mengangkat sumpah sebagai Menteri Belia dan Sukan.
-
-Turut mengangkat sumpah ialah ADUN Samariang, Datuk Sharifah Hasidah Sayeed Aman Ghazali sebagai Menteri Undang-Undang dan Pembangunan Sosial.
-
-ADUN Kakus, Dato Sri John Sikie Tayai pula dilantik sebagai Menteri di Jabatan Premier Sarawak (Undang-Undang dan Hak Adat Bumiputera), manakala ADUN Mulu, Datuk Gerawat Gala menggalas portfolio Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan).
-
-Istiadat seterusnya menyaksikan seramai 33 Timbalan Menteri mengangkat sumpah jawatan di hadapan Yang di-Pertua Negeri sebelum menandatangani surat cara pelantikan masing-masing.
-
-Istiadat berkenaan menandakan penyempurnaan proses pelantikan barisan baharu Kabinet Sarawak bagi penggal pentadbiran akan datang.
-
-Turut hadir isteri Tun Wan Junaidi, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, anakanda kepada Premier Sarawak, Dayang Norjihan serta dif-dif kenamaan yang lain.
 
 
 ---

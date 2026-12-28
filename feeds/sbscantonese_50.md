@@ -1,3 +1,11 @@
+### 聖誕新年燈飾搜尋網站 助你節日打卡
+
+*2026-12-29 08:30*
+
+今集【澳洲專線】，鄺美玲和西澳通訊員梁增榮為大家介紹一個聖誕燈飾搜尋網站，方便市民搜尋各區的燈飾熱點，趁假期與家人一同外出欣賞燈飾，感受節日氣氛。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### Summer English: Everyday moments | Verbs about eating - 夏日英語《生活日常篇》 | 進食動詞識多啲
 
 *2026-12-29 07:00*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-21 11:41*
 
 近期全國接連發生網絡攻擊事件，大型超市零售商、金融機構，以至政府部門，都成為黑客目標。最新受影響的政府部門，是負責國家安全及網絡安全政策的內政部。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【一年逾16日極端濕熱】澳洲升溫1.59度 為何濕熱比乾熱更危險？
-
-*2026-12-21 11:38*
-
-澳洲極端濕熱日數，由歷史平均每年 3.6 日，增至 2023-24 年度的 16.6 日。為何濕熱對人體構成更大威脅？ #sbsaudiopodcast #sbscantonese #cantonese

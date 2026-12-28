@@ -132,7 +132,7 @@ The US president said he had authorized a 'precision' strike on a key Cuban nava
 
 *2026-12-28 05:02*
 
-India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.
+India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach.
 
 標籤：News
 

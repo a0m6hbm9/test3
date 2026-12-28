@@ -484,38 +484,6 @@ Keputusan itu dimaklumkan menerusi surat rasmi bertarikh sama yang dihantar kepa
 
 
 ---
-### Ibrahim Baki dahului senarai Istiadat Angkat Sumpah Kabinet Sarawak
-
-*2026-12-28 05:13｜Luqman Muhammad*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-1.07.02-PM-2.jpeg&q=75"></div>
-
-KUCHING, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Satok, Datuk Ibrahim Baki mendahului istiadat pengurniaan surat pelantikan dan angkat sumpah Ahli Majlis Mesyuarat Kerajaan Negeri dan Timbalan Menteri Sarawak apabila mengangkat sumpah sebagai Menteri II Tenaga dan Ekonomi Baharu.
-
-Istiadat yang berlangsung di Dewan Istiadat, Astana Negeri, hari ini disempurnakan di hadapan Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg turut menyaksikan istiadat berkenaan.
-
-Istiadat kemudian diteruskan dengan ADUN Kemena, Dato Sri Dr Stephen Rundi Utom yang mengangkat sumpah sebagai Menteri Industri Makanan, Komoditi dan Pembangunan Pertanian.
-
-Turut mengangkat sumpah ialah ADUN Sebuyau, Dato Sri Julaihi Narawi sebagai Menteri Utiliti dan Telekomunikasi, diikuti ADUN Asajaya, Dato Sri Abdul Karim Rahman Hamzah sebagai Menteri Perdagangan, Perindustrian, Industri Kreatif dan Pembangunan Usahawan.
-
-Sementara itu, ADUN Tarat, Dato Sri Roland Sagah Wee Inn dilantik sebagai Menteri Pendidikan, Inovasi dan Pembangunan Bakat, manakala ADUN Kuala Rajang, Datuk Len Talif Salleh menggalas portfolio Menteri Digital dan Komunikasi.
-
-ADUN Marudi, Datuk Dr Penguang Manggil pula dilantik sebagai Menteri Pelancongan, Seni dan Budaya, sementara ADUN Piasau, Datuk Sebastian Ting Chiew Yew mengangkat sumpah sebagai Menteri Belia dan Sukan.
-
-Turut mengangkat sumpah ialah ADUN Samariang, Datuk Sharifah Hasidah Sayeed Aman Ghazali sebagai Menteri Undang-Undang dan Pembangunan Sosial.
-
-ADUN Kakus, Dato Sri John Sikie Tayai pula dilantik sebagai Menteri di Jabatan Premier Sarawak (Undang-Undang dan Hak Adat Bumiputera), manakala ADUN Mulu, Datuk Gerawat Gala menggalas portfolio Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan).
-
-Istiadat seterusnya menyaksikan seramai 33 Timbalan Menteri mengangkat sumpah jawatan di hadapan Yang di-Pertua Negeri sebelum menandatangani surat cara pelantikan masing-masing.
-
-Istiadat berkenaan menandakan penyempurnaan proses pelantikan barisan baharu Kabinet Sarawak bagi penggal pentadbiran akan datang.
-
-Turut hadir isteri Tun Wan Junaidi, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, anakanda kepada Premier Sarawak, Dayang Norjihan serta dif-dif kenamaan yang lain.
-
-
----
 ### 元首严正警告：不再理会政党游说
 
 *2026-12-28 09:40｜Bong Yi Sien*

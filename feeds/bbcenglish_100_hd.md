@@ -1,6 +1,6 @@
 ### Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
-*2026-12-28 21:06*
+*2026-12-28 21:15*
 
 Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
@@ -94,14 +94,6 @@ England will need to make history to win the second Test against South Africa af
 
 
 ---
-### The US and Cuba: How we got here
-
-*2026-12-28 19:52*
-
-After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.
-
-
----
 ### Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?
 
 *2026-12-28 01:01*
@@ -115,14 +107,6 @@ How much attention did you pay to what happened in the world over the last three
 *2026-12-28 11:14*
 
 Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.
-
-
----
-### Don't miss vaccine deadline, say parents of uni student who died from meningitis
-
-*2026-12-28 07:20*
-
-Meg Draper was 18 when she died from meningitis while at university in October 2025.
 
 
 ---
@@ -222,11 +206,11 @@ BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plu
 
 
 ---
-### Anderson through but Self's dream run ends
+### Humphries shakes off slow start but Self, 17, bows out
 
-*2026-12-28 20:43*
+*2026-12-28 21:43*
 
-Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
+Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.
 
 
 ---

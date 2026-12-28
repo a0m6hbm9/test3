@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T21:06:34+00:00</updated>
+  <updated>2026-12-28T21:43:39+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6d99q3lgje4o</id>
     <title>Trump said Cuba's drones and weapons were a threat - what do analysts believe?</title>
-    <updated>2026-12-28T21:06:34+00:00</updated>
+    <updated>2026-12-28T21:15:46+00:00</updated>
     <content type="html"><![CDATA[<p>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"/>
     <summary>Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.</summary>
-    <published>2026-12-28T21:06:34+00:00</published>
+    <published>2026-12-28T21:15:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o</id>
@@ -131,16 +131,6 @@
     <published>2026-12-28T16:06:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmkggngw9n96o</id>
-    <title>The US and Cuba: How we got here</title>
-    <updated>2026-12-28T19:52:02+00:00</updated>
-    <content type="html"><![CDATA[<p>After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmkggngw9n96o"/>
-    <summary>After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.</summary>
-    <published>2026-12-28T19:52:02+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
     <title>Quiz of the Year 2026, Part 4: How much did Diana's revenge dress sell for?</title>
     <updated>2026-12-28T01:01:56+00:00</updated>
@@ -159,16 +149,6 @@
     <link href="https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o"/>
     <summary>Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.</summary>
     <published>2026-12-28T11:14:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o</id>
-    <title>Don't miss vaccine deadline, say parents of uni student who died from meningitis</title>
-    <updated>2026-12-28T07:20:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Meg Draper was 18 when she died from meningitis while at university in October 2025.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o"/>
-    <summary>Meg Draper was 18 when she died from meningitis while at university in October 2025.</summary>
-    <published>2026-12-28T07:20:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro</id>
@@ -292,13 +272,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
-    <title>Anderson through but Self's dream run ends</title>
-    <updated>2026-12-28T20:43:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
+    <title>Humphries shakes off slow start but Self, 17, bows out</title>
+    <updated>2026-12-28T21:43:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
-    <summary>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.</summary>
-    <published>2026-12-28T20:43:26+00:00</published>
+    <summary>Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.</summary>
+    <published>2026-12-28T21:43:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo</id>

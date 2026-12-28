@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-28T21:06:10+00:00</updated>
+  <updated>2026-12-28T21:29:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,68 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/cairns-man-arrested-after-man-dies-from-gunshot-wound-in-ayr/107542146</id>
+    <title>Man dies from chest gunshot wound in north Queensland hospital</title>
+    <updated>2026-12-28T21:29:46+00:00</updated>
+    <author>
+      <name>Vanessa Jarrett</name>
+    </author>
+    <content type="html"><![CDATA[<p>The injured man was rushed to hospital by two women, but he later died.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/cairns-man-arrested-after-man-dies-from-gunshot-wound-in-ayr/107542146"/>
+    <summary>The injured man was rushed to hospital by two women, but he later died.</summary>
+    <category term="Police"/>
+    <published>2026-12-28T21:29:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258</id>
+    <title>Why conditions are so dangerous across half of Victoria today</title>
+    <updated>2026-12-28T21:19:04+00:00</updated>
+    <author>
+      <name>Melissa Brown</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258"/>
+    <summary>The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.</summary>
+    <category term="Fires"/>
+    <category term="Bushfires"/>
+    <category term="Public Emergencies"/>
+    <published>2026-12-28T21:19:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396</id>
+    <title>Artist turns battered old swags into award-winning portraits</title>
+    <updated>2026-12-28T21:14:53+00:00</updated>
+    <author>
+      <name>Mietta Adams</name>
+    </author>
+    <content type="html"><![CDATA[<p>At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396"/>
+    <summary>At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.</summary>
+    <category term="Painting"/>
+    <category term="Regional Communities"/>
+    <category term="Contemporary Art"/>
+    <category term="Visual Art"/>
+    <published>2026-12-28T21:14:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/support-services-roadblocks-faced-by-domestic-violence-victim/107339696</id>
+    <title>Lucy left a 'high conflict' partner. Then the service roadblocks emerged</title>
+    <updated>2026-12-28T21:10:31+00:00</updated>
+    <author>
+      <name>Isabella Ross</name>
+    </author>
+    <content type="html"><![CDATA[<p>A woman who left her "coercive and controlling" partner has lifted the lid on what it is like to access NSW's overwhelmed domestic violence services.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/support-services-roadblocks-faced-by-domestic-violence-victim/107339696"/>
+    <summary>A woman who left her "coercive and controlling" partner has lifted the lid on what it is like to access NSW's overwhelmed domestic violence services.</summary>
+    <category term="Domestic Violence"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-28T21:10:31+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574</id>
     <title>Scientists rush to protect endangered frogs isolated on mountains</title>
@@ -92,7 +154,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482</id>
-    <title>Feral animals, climate change spark perfect ecological storm in Arnhem Land</title>
+    <title>Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains</title>
     <updated>2026-12-28T20:33:48+00:00</updated>
     <author>
       <name>Tilda Colling</name>
@@ -154,7 +216,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430</id>
-    <title>Buying a second-hand electric vehicle? Here's what to look for</title>
+    <title>More used EVs are for sale. But are they a good buy?</title>
     <updated>2026-12-28T19:18:49+00:00</updated>
     <author>
       <name>James Purtill</name>
@@ -199,7 +261,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540</id>
-    <title>The US and Cuba's fraught diplomacy stretches back more than a century</title>
+    <title>The moments that defined the US volatile relationship with Cuba</title>
     <updated>2026-12-28T19:05:31+00:00</updated>
     <author>
       <name>Elissa Fitzgerald</name>
@@ -262,22 +324,6 @@
     <published>2026-12-28T18:38:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178</id>
-    <title>Day 2 of resetting your finances for 2027: Time to slash your bills</title>
-    <updated>2026-12-28T18:30:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178"/>
-    <summary>About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.</summary>
-    <category term="Cost of Living"/>
-    <category term="Personal Finance"/>
-    <category term="New Year"/>
-    <published>2026-12-28T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044</id>
     <title>Snow Patrol had a problem only Kylie Minogue could solve</title>
     <updated>2026-12-28T18:30:00+00:00</updated>
@@ -310,7 +356,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-29/quiz-visual-arts-trivia-questions/107523570</id>
-    <title>Fancy yourself an art aficionado? Take our quiz to test yourself</title>
+    <title>Quiz: How well do you know Australian arts?</title>
     <updated>2026-12-28T18:30:00+00:00</updated>
     <author>
       <name>Bhakthi Puvanenthiran</name>
@@ -327,76 +373,35 @@
     <published>2026-12-28T18:30:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178</id>
+    <title>How to slash your bills and curb your cost of living</title>
+    <updated>2026-12-28T18:30:00+00:00</updated>
+    <author>
+      <name>Jessica Irvine</name>
+    </author>
+    <content type="html"><![CDATA[<p>About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178"/>
+    <summary>About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.</summary>
+    <category term="Cost of Living"/>
+    <category term="Personal Finance"/>
+    <category term="New Year"/>
+    <published>2026-12-28T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492</id>
     <title>Victorian bushfire survivors say early preparation key to leaving safely</title>
     <updated>2026-12-28T18:21:27+00:00</updated>
     <author>
       <name>Tyrone Dalton and Andrew Mangelsdorf</name>
     </author>
-    <content type="html"><![CDATA[<p>Authorities have forecast a catastrophic fire day for Victoria on Tuesday. These Victorians faced bushfires last summer and share what it was like to face fire or leave their properties.
+    <content type="html"><![CDATA[<p>Authorities have forecast a catastrophic fire day for Victoria today. These Victorians faced bushfires last summer and share what it was like to face a fire or leave their properties.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492"/>
-    <summary>Authorities have forecast a catastrophic fire day for Victoria on Tuesday. These Victorians faced bushfires last summer and share what it was like to face fire or leave their properties.</summary>
-    <category term="Fires"/>
-    <category term="House Fires"/>
-    <published>2026-12-28T18:21:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/heatwave-and-fire-warnings-tasmania/107540022</id>
-    <title>Dry lightning, severe heatwave could bring 'erratic fire conditions' to Tasmania</title>
-    <updated>2026-12-28T18:20:14+00:00</updated>
-    <author>
-      <name>Rani Fletcher</name>
-    </author>
-    <content type="html"><![CDATA[<p>Fire crews are bracing for dangerous conditions across Tasmania, with 100km/h winds, dry lightning and a severe heatwave forecast to threaten containment efforts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/heatwave-and-fire-warnings-tasmania/107540022"/>
-    <summary>Fire crews are bracing for dangerous conditions across Tasmania, with 100km/h winds, dry lightning and a severe heatwave forecast to threaten containment efforts.</summary>
-    <category term="Weather Warnings"/>
+    <summary>Authorities have forecast a catastrophic fire day for Victoria today. These Victorians faced bushfires last summer and share what it was like to face a fire or leave their properties.</summary>
     <category term="Bushfires"/>
-    <published>2026-12-28T18:20:14+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/public-figures-celebrities-who-died-2026/107389428</id>
-    <title>Remembering the public figures and celebrities who died in 2026</title>
-    <updated>2026-12-28T18:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>From actors and designers to politicians and broadcasters, these men and women made their mark.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/public-figures-celebrities-who-died-2026/107389428"/>
-    <summary>From actors and designers to politicians and broadcasters, these men and women made their mark.</summary>
-    <category term="Human Interest"/>
-    <category term="Celebrities"/>
-    <category term="Popular Culture"/>
-    <category term="Bands and Artists"/>
-    <category term="Fashion Design"/>
-    <category term="Actors"/>
-    <published>2026-12-28T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794</id>
-    <title>Live: Trump says US 'not finished' in Cuba as UN condemns strikes</title>
-    <updated>2026-12-28T17:57:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Cuba's president says Havana has "neither acquired nor developed offensive weapons to attack US territory". Follow live.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"/>
-    <summary>Cuba's president says Havana has "neither acquired nor developed offensive weapons to attack US territory". Follow live.</summary>
-    <category term="Armed Conflict"/>
-    <category term="World Politics"/>
-    <published>2026-12-28T17:57:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960</id>
-    <title>Trump says Cuba faces 'overwhelming attack' if it retaliates against strike</title>
-    <updated>2026-12-28T15:30:34+00:00</updated>
-    <author>
-      <name>Brad Ryan</name>
-    </author>
-    <content type="html"><![CDATA[<p>The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960"/>
-    <summary>The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.</summary>
-    <category term="War"/>
-    <category term="World Politics"/>
-    <published>2026-12-28T15:30:34+00:00</published>
+    <category term="House Fires"/>
+    <category term="Public Emergencies"/>
+    <published>2026-12-28T18:21:27+00:00</published>
   </entry>
 </feed>

@@ -1,3 +1,15 @@
+### 德法股市收市上升　英股休市
+
+*2026-12-29 05:17*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883190_1_20261229051145.jpg?w=800&ssl=1&quality=75"></div>
+
+德國DAX指數收市報26454點，升148點，升幅近0.6%。（法新社資料圖片）
+
+德法股市收市上升，英國股市假期休市。 德國DAX指數收市報26454點，升148點，升幅近0.6%。 法國CAC指數報8401點，升18點，升幅0.2%。
+
+
+---
 ### 勇士史堤芬居里須接受磁力共振檢查　料將缺席作客鳳凰城太陽
 
 *2026-12-29 04:55*
@@ -18,6 +30,10 @@
 
 *2026-12-29 03:25*
 
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883187_1_20261229054300.jpg?w=800&ssl=1&quality=75"></div>
+
+迪亞斯卡內爾（中）指今次襲擊是美國數十年來對古巴實施制裁等一系列敵對行動的一部分。（路透社資料圖片)
+
 古巴國家主席迪亞斯卡內爾於當地星期一發表電視講話，指美國政府企圖消滅古巴，古巴政府將堅決捍衞國家。 迪亞斯卡內爾說，古巴無法容忍與一個對自己發動襲擊的國家維持外交關係，今次襲擊是美國數十年來對古巴實施制裁等一系列敵對行動的一部分，有關行徑構成對古巴人民的種族滅絕，目的是消滅古巴人民，抹去古巴革命的一切痕跡。 他說古巴重申革命以來一以貫之的立場，即是願意在平等與尊重古巴主權的基礎上，與美國開展建設性對話。
 
 
@@ -25,6 +41,8 @@
 ### 美軍指攻擊機及戰鬥機仍待命　隨時準備按需要對古巴採取行動
 
 *2026-12-29 03:16*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883186_1_20261229051643.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>凱恩交代美軍打擊古巴的行動。（路透社）</em></p>
 
 美軍參謀長聯席會議主席凱恩說，美軍攻擊機及戰鬥機等仍在待命，隨時準備按需要對古巴採取行動。 凱恩在新聞發布會交代軍事打擊古巴的行動時說，在美國東岸時間星期一凌晨一時半前，美國總統特朗普下達命令，要求美軍南方司令部司令多諾萬執行今次行動，4架戰鬥機投下小直徑炸彈，擊中目標。 凱恩說，美軍戰機實施打擊時，都不在受對方威脅的範圍內，任務完成後，所有戰機返回各自起飛的基地。行動期間，無任何火力針對美軍戰機或艦船。
 
@@ -34,6 +52,10 @@
 
 *2026-12-29 02:55*
 
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883185_1_20261229051407.jpg?w=800&ssl=1&quality=75"></div>
+
+特朗普說今次行動由美軍南方司令部實施，旨在摧毀古巴的導彈計劃。（路透社）
+
 美國軍事打擊古巴。美國總統特朗普於當地星期一在佛羅里達州海湖莊園舉行的新聞發布會上說，美軍當日凌晨發動的「精確打擊」已達成目標，針對古巴的軍事打擊完全成功。 特朗普說今次行動由美軍南方司令部實施，旨在摧毀古巴的導彈計劃，以及數量眾多而威力強大的攻擊型無人機，所有預定目標被摧毀，位於哈瓦那港的軍事設施及海軍造船廠內的進攻型武器亦被徹底摧毀。 他指古巴一直秘密開發武器計劃，當中包括各類無人機、導彈及無人水底攻擊系統，這些武器將威脅美方艦船與航運通道，美國將確保本土在西半球絕不會受到任何威脅。 被問到是否有證據表明古巴計劃襲擊美國；特朗普說無發現古巴準備襲美的相關聲明，但美方有充分理由確信，遲早會發生某種襲擊，不過現在所有裝備都已被摧毀。 特朗普警告，古巴如果試圖報復，將是最愚蠢的行為，會遭受毀滅性打擊，美方已作好準備，隨時可以行動。 特朗普又說美國將與古巴展開對話，他本人可能會與古巴領導層溝通，但如果事情發展達不到滿意程度，美方不會罷休，事態發展需要一段時間才能分曉。
 
 
@@ -42,7 +64,7 @@
 
 *2026-12-29 01:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883183_1_20261229021420.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883183_1_20261229021420.jpg?w=800&ssl=1&quality=75"></div>
 
 鄭欽文說目前身體處於較好狀態，對自己一直都很有信心。（新華社資料圖片）
 
@@ -54,7 +76,7 @@
 
 *2026-12-29 01:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883182_1_20261229021701.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883182_1_20261229021701.jpg?w=800&ssl=1&quality=75"></div>
 
 馮德萊恩呼籲尊重包括《聯合國憲章》在內的國際法。（路透社資料圖片）
 
@@ -66,7 +88,7 @@
 
 *2026-12-29 01:21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883181_1_20261229021903.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883181_1_20261229021903.jpg?w=800&ssl=1&quality=75"></div>
 
 美國航空取消於當地周一往返佛羅里達與哈瓦那的航班。（路透社資料圖片）
 
@@ -78,7 +100,7 @@
 
 *2026-12-29 01:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883180_1_20261229022304.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883180_1_20261229022304.jpg?w=800&ssl=1&quality=75"></div>
 
 美國國會兩黨多名議員要求解釋為何未經國會授權就動用軍事力量。（路透社資料圖片）
 
@@ -90,7 +112,7 @@
 
 *2026-12-29 01:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883179_1_20261229022106.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883179_1_20261229022106.jpg?w=800&ssl=1&quality=75"></div>
 
 古特雷斯敦促美國與古巴通過對話及和平方式解決分歧。（路透社資料圖片）
 
@@ -102,7 +124,7 @@
 
 *2026-12-29 00:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883176_1_20261229002103.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1883176_1_20261229002103.jpg?w=800&ssl=1&quality=75"></div>
 
 金管局指出系統運作一切正常。（港台圖片）
 
@@ -559,15 +581,3 @@
 人行預告明日開展2000億元人民幣7天期逆回購操作，以保持銀行體系流動性充裕。（港台圖片）
 
 人民銀行預告，為保持銀行體系流動性充裕，明日開展2000億元人民幣7天期逆回購操作，將以固定數量、利率招標、多重價位中標方式開展。
-
-
----
-### 在岸人民幣微跌收市
-
-*2026-12-28 17:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883129_1_20261228165151.jpg&q=75"></div>
-
-在岸人民幣收市報約6.6843兌一美元，較上周五收市價跌約3點子。（港台圖片）
-
-在岸人民幣收市報約6.6843兌一美元，較上周五收市價跌約3點子。 市場人士指，臨近元旦假期，市場交投相對淡靜，預計人民幣短期內繼續跟隨美元表現波動。

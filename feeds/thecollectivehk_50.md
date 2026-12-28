@@ -28,7 +28,7 @@
 
 王惠芬解釋，現時不同機構定期需提交建議書，務求爭取到足夠資金維持服務。若前線同工發現建議書中的活動未必回應服務對象需要，便應向管理層提出意見，「呢個都係建設性建議嚟㗎喎！如果你鏟除咗，覺得你提出任何意見同機構方向相反，就係一種挑戰喇，咁我覺得呢個對業界管治、同工嘅關係係無好處」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261228162131im_/https:/thecollectivehk.com/wp-content/uploads/2025/10/DSC06604.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261228162131im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F10%2FDSC06604.jpeg&q=75"></div>
 
 保密原則修訂 95.1%擔心更難堅持專業
 

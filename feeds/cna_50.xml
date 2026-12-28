@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-29T04:47:00+08:00</updated>
+  <updated>2026-12-29T05:19:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -40,9 +40,39 @@
     <published>2026-12-29T03:37:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612290011.aspx</id>
+    <title>中國DRAM大廠長鑫存儲　被美國防部移出黑名單</title>
+    <updated>2026-12-29T05:19:00+08:00</updated>
+    <author>
+      <name>楊惟敬</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社華盛頓28日綜合外電報導）在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫存儲（CXMT），從五角大廈認定協助中國軍方的企業清單中移除。
+</p>
+<p>路透社報導，美國國防部今天在「聯邦公報」（Federal Register）公布此事，並援引美國聯邦上訴法院8月18日的一項裁決。法院當時也認定，五角大廈把中國一間光學雷達公司禾賽科技（Hesai）列入黑名單，但是卻未提供對方提出異議與反駁的機會，已構成侵權。
+</p>
+<p>五角大廈表示，這項決策「不影響未來重新把該公司列入清單的權力」，意味著美方有權依「額外或補充理由」為由，再次將該公司列入名單。
+</p>
+<p>長鑫存儲是中國建立本土人工智慧（AI）晶片供應鏈的重要企業，也是中國在科技競爭中力圖追趕美國的關鍵一環。
+</p>
+<p>若以營收計算，長鑫存儲是中國最大的動態隨機存取記憶體（DRAM）晶片製造商，目前也逐漸成為全球龍頭三星電子（Samsung）、SK海力士（SK Hynix）及美國美光科技（Micron Technology）的競爭對手。（編譯： 楊惟敬 ）1151229
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612290011.aspx"/>
+    <summary>在華府加強限制中國取得先進科技之際，美國國防部決定把中國動態隨機存取記憶體（DRAM）晶片製造商長鑫存儲（CXMT），從五角大廈認定協助中國軍方的企業清單中移除。</summary>
+    <category term="聯邦公報"/>
+    <category term="美光科技"/>
+    <category term="人工智慧"/>
+    <category term="美國國防部"/>
+    <category term="五角大廈"/>
+    <category term="三星電子"/>
+    <category term="SK海力士"/>
+    <category term="DRAM"/>
+    <published>2026-12-29T05:19:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612290010.aspx</id>
     <title>美軍空襲哈瓦那　古巴要求聯合國安理會開緊急會議</title>
-    <updated>2026-12-29T04:47:00+08:00</updated>
+    <updated>2026-12-28T20:47:00+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
@@ -224,32 +254,6 @@
     <category term="英國廣播公司"/>
     <category term="川普"/>
     <published>2026-12-29T01:22:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/asoc/202612290003.aspx</id>
-    <title>新竹市里長參加聚會遭毆傷　警方通知涉案人說明</title>
-    <updated>2026-12-28T16:34:00+00:00</updated>
-    <author>
-      <name>郭宣彣</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社記者 郭宣彣 新竹市29日電）新竹市一位朱姓里長昨天晚間參加聚會，自述頭部遭人從後方毆打受傷；警方表示，朱姓里長已對特定對象提出傷害告訴，相關人員將到案說明。
-</p>
-<p>新竹市警察局第一分局昨晚透過文字指出，昨天晚間8時許接獲通報，在西大路某市民活動中心有民眾遭毆打，立即派員到場處理。
-</p>
-<p>警方表示，朱姓里長自述在聚會結束時，頭部突遭人從後方毆打，因身體不適，由救護人員送醫診治，無生命危險。
-</p>
-<p>警方訪查在場多名與會民眾，均表示未目擊衝突或聽聞爭執聲響，且活動中心內未裝設監視器，周邊路口監視器也未拍攝到案發經過。
-</p>
-<p>警方指出，已依法通知涉案人及相關證人到案說明，釐清事發經過，全案詢後將依傷害罪嫌函送新竹地檢署偵辦。（編輯：陳彥鈞）1151229
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/asoc/202612290003.aspx"/>
-    <summary>新竹市一位朱姓里長昨天晚間參加聚會，自述頭部遭人從後方毆打受傷；警方表示，朱姓里長已對特定對象提出傷害告訴，相關人員將到案說明。</summary>
-    <category term="西大路"/>
-    <category term="新竹地檢署"/>
-    <category term="新竹市警察局第一分局"/>
-    <category term="新竹市"/>
-    <published>2026-12-29T00:34:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612280305.aspx</id>
@@ -729,26 +733,6 @@
     <category term="英國廣播公司"/>
     <category term="川普"/>
     <published>2026-12-28T23:37:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612280321.aspx</id>
-    <title>美國攻擊古巴　聯合國秘書長：違反國際法</title>
-    <updated>2026-12-28T15:24:00+00:00</updated>
-    <author>
-      <name>陳正健</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社紐約28日綜合外電報導）在美國對古巴發動軍事攻擊後，聯合國秘書長古特瑞斯（Antonio Guterres）今天譴責此舉「違反國際法」，並呼籲有關各方「保持最大限度的克制」。
-</p>
-<p>法新社報導，古特瑞斯表示：「我們這個世界最不需要的，就是再發生一場軍事對抗。」他並呼籲透過對話與外交解決問題。（編譯：）1151228
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612280321.aspx"/>
-    <summary>在美國對古巴發動軍事攻擊後，聯合國秘書長古特瑞斯（Antonio Guterres）今天譴責此舉「違反國際法」，並呼籲有關各方「保持最大限度的克制」。</summary>
-    <category term="美國"/>
-    <category term="古特瑞斯"/>
-    <category term="古巴"/>
-    <category term="聯合國"/>
-    <published>2026-12-28T23:24:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612280297.aspx</id>
@@ -1701,5 +1685,43 @@
     <category term="諾貝爾獎"/>
     <category term="美國食品暨藥物管理局"/>
     <published>2026-12-28T14:29:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ait/202612280016.aspx</id>
+    <title>輝達布局前沿AI模型　收購Hugging Face成關鍵拼圖</title>
+    <updated>2026-12-28T03:57:18.355684+00:00</updated>
+    <author>
+      <name>陳昱婷</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261027%2F800x600_wmky_780822136271_0.jpg&q=60"/>
+</p>
+<p align="center"><em>圖為輝達企業標誌。（中央社檔案照片）</em>
+</p>
+<p>（中央社舊金山27日綜合外電報導）輝達執行長黃仁勳接受訪問時表示，輝達計劃成為前沿AI模型的開發者，布局範圍涵蓋語言模型、實體AI、機器人、生物科技及交通運輸等領域。
+</p>
+<p>黃仁勳因婚外情風波請辭又回任後，22日首度接受專訪時表示：「輝達（Nvidia）將跨足一個全新的領域，成為前沿AI模型公司。我們不只在語言模型領域處於前沿地位，在實體AI、機器人技術、生物學及交通運輸領域也是如此。」
+</p>
+<p>他在No Priors Podcast節目中表示：「除了語言模型以外，其他領域我們都處於前沿。我們在其他每個領域都定義了前沿標準。」
+</p>
+<p>值得注意的是，黃仁勳並不認為輝達能在短期內超越Anthropic、Google、OpenAI及xAI開發的通用大型語言模型（LLM）。
+</p>
+<p>相反地，輝達計劃提供開放式基礎模型，使其能力足以接近目前領先的專有通用LLM，讓合作夥伴能透過微調，並運用強化學習，在特定應用領域擊敗這些通用型模型。黃仁勳點名的這類合作夥伴包括Cognition、Mistral和Perplexity。
+</p>
+<p>輝達與Mistral合作的初步成果之一，是Mistral推出的Mistral 5 Nano及Flash開放權重模型。兩家公司透過輝達DSX平台共同進行模型預訓練，並於12月17日發布。
+</p>
+<p>輝達成為前沿AI模型開發者的野心，也讓外界對其擬以 129.3億美元（約新台幣4265億元）收購Hugging Face一案有了截然不同的解讀。
+</p>
+<p>去年9月宣布這項交易時，Hugging Face平台上已有超過300萬個AI模型、50萬個資料集及100萬個應用程式，全球使用者包括超過1800萬名開發人員、研究人員及創作者。（編譯： 陳昱婷 ）1151228
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ait/202612280016.aspx"/>
+    <summary>輝達執行長黃仁勳接受訪問時表示，輝達計劃成為前沿AI模型的開發者，布局範圍涵蓋語言模型、實體AI、機器人、生物科技及交通運輸等領域。</summary>
+    <category term="Mistral"/>
+    <category term="Anthropic"/>
+    <category term="xAI"/>
+    <category term="輝達"/>
+    <category term="黃仁勳"/>
+    <category term="OpenAI"/>
+    <category term="Google"/>
+    <published>2026-12-28T08:42:00+08:00</published>
   </entry>
 </feed>

@@ -1,3 +1,43 @@
+### Man dies from chest gunshot wound in north Queensland hospital
+
+*2026-12-28 21:29｜Vanessa Jarrett*
+
+The injured man was rushed to hospital by two women, but he later died.
+
+標籤：Police
+
+
+---
+### Why conditions are so dangerous across half of Victoria today
+
+*2026-12-28 21:19｜Melissa Brown*
+
+The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.
+
+標籤：Fires、Bushfires、Public Emergencies
+
+
+---
+### Artist turns battered old swags into award-winning portraits
+
+*2026-12-28 21:14｜Mietta Adams*
+
+At a remote cattle station in WA's Kimberley region, William Upchurch stumbled upon a unique way of painting those closest to him, winning regional and national recognition.
+
+標籤：Painting、Regional Communities、Contemporary Art、Visual Art
+
+
+---
+### Lucy left a 'high conflict' partner. Then the service roadblocks emerged
+
+*2026-12-28 21:10｜Isabella Ross*
+
+A woman who left her "coercive and controlling" partner has lifted the lid on what it is like to access NSW's overwhelmed domestic violence services.
+
+標籤：Domestic Violence、State and Territory Government
+
+
+---
 ### Scientists rush to protect endangered frogs isolated on mountains
 
 *2026-12-28 21:06｜Rosanne Maloney*
@@ -48,7 +88,7 @@ A crime scene has been declared at the property and investigators are asking any
 
 
 ---
-### Feral animals, climate change spark perfect ecological storm in Arnhem Land
+### Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains
 
 *2026-12-28 20:33｜Tilda Colling*
 
@@ -88,7 +128,7 @@ From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten cla
 
 
 ---
-### Buying a second-hand electric vehicle? Here's what to look for
+### More used EVs are for sale. But are they a good buy?
 
 *2026-12-28 19:18｜James Purtill*
 
@@ -118,7 +158,7 @@ Police charge a man with domestic violence-related murder after a body was found
 
 
 ---
-### The US and Cuba's fraught diplomacy stretches back more than a century
+### The moments that defined the US volatile relationship with Cuba
 
 *2026-12-28 19:05｜Elissa Fitzgerald*
 
@@ -158,16 +198,6 @@ SA Power Networks says it is warning around 75,000 customers about the possibili
 
 
 ---
-### Day 2 of resetting your finances for 2027: Time to slash your bills
-
-*2026-12-28 18:30｜Jessica Irvine*
-
-About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.
-
-標籤：Cost of Living、Personal Finance、New Year
-
-
----
 ### Snow Patrol had a problem only Kylie Minogue could solve
 
 *2026-12-28 18:30｜Dan Condon*
@@ -188,7 +218,7 @@ A Victorian nut grower using artificial intelligence to irrigate his trees says 
 
 
 ---
-### Fancy yourself an art aficionado? Take our quiz to test yourself
+### Quiz: How well do you know Australian arts?
 
 *2026-12-28 18:30｜Bhakthi Puvanenthiran*
 
@@ -198,50 +228,20 @@ How many times did Brett Whiteley win the Archibald Prize? And what was the pric
 
 
 ---
+### How to slash your bills and curb your cost of living
+
+*2026-12-28 18:30｜Jessica Irvine*
+
+About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.
+
+標籤：Cost of Living、Personal Finance、New Year
+
+
+---
 ### Victorian bushfire survivors say early preparation key to leaving safely
 
 *2026-12-28 18:21｜Tyrone Dalton and Andrew Mangelsdorf*
 
-Authorities have forecast a catastrophic fire day for Victoria on Tuesday. These Victorians faced bushfires last summer and share what it was like to face fire or leave their properties.
+Authorities have forecast a catastrophic fire day for Victoria today. These Victorians faced bushfires last summer and share what it was like to face a fire or leave their properties.
 
-標籤：Fires、House Fires
-
-
----
-### Dry lightning, severe heatwave could bring 'erratic fire conditions' to Tasmania
-
-*2026-12-28 18:20｜Rani Fletcher*
-
-Fire crews are bracing for dangerous conditions across Tasmania, with 100km/h winds, dry lightning and a severe heatwave forecast to threaten containment efforts.
-
-標籤：Weather Warnings、Bushfires
-
-
----
-### Remembering the public figures and celebrities who died in 2026
-
-*2026-12-28 18:00*
-
-From actors and designers to politicians and broadcasters, these men and women made their mark.
-
-標籤：Human Interest、Celebrities、Popular Culture、Bands and Artists、Fashion Design、Actors
-
-
----
-### Live: Trump says US 'not finished' in Cuba as UN condemns strikes
-
-*2026-12-28 17:57*
-
-Cuba's president says Havana has "neither acquired nor developed offensive weapons to attack US territory". Follow live.
-
-標籤：Armed Conflict、World Politics
-
-
----
-### Trump says Cuba faces 'overwhelming attack' if it retaliates against strike
-
-*2026-12-28 15:30｜Brad Ryan*
-
-The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.
-
-標籤：War、World Politics
+標籤：Bushfires、House Fires、Public Emergencies
