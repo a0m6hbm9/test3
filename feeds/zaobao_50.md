@@ -226,7 +226,7 @@
 
 中医管理委员会注册官林诗晖教授同日较早前接受《联合早报》采访时说，当局发布《针灸治疗方法咨询》的目的是确保病患安全，并非为了禁用火针。
 
-这名现任新加坡国立脑神经医学院神经内科高级顾问医生，就传统中医的火针疗法应该如何安全使用，给中医师提出三个建议：“第一，你得对患者症状做出准确诊断；第二，得确保火针对治疗相关症状确实有好处；第三，这些中医师得问自己，火针之外，是否还有其他更安全的替代治疗方案？”
+这名新加坡国立脑神经医学院现任神经内科高级顾问医生，对使用火针疗法的中医师给出三个建议：“第一，你得对患者症状做出准确诊断；第二，得确保火针对治疗相关症状确实有好处；第三，这些中医师得问自己，火针之外，是否还有其他更安全的替代治疗方案？”
 
 他提醒，中医师在使用火针治疗时，要向病患充分介绍疗前和疗后的安全须知，包括获得病患的知情同意书，方便当局在发生医疗纠纷时进行专业公正的调查，保护病患和中医师的合法权利。
 
@@ -740,7 +740,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18?w=800&ssl=1&quality=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 他强调，任何国家都不能将自己的意志强加于其他国家，拉美应是一个和平与合作的地区。
 
@@ -820,7 +820,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 不过，美国国会资历最深的古巴裔议员、共和党籍众议员迪亚斯—巴拉特对空袭表示欢迎，认为这是推翻执政近70年的古巴共产党政府的重要一步。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=70"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
@@ -912,7 +912,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f6f6f5393831ca5dbeb9da8dd6e5dda98b315c9be0cefd64c4ce9898e7f12b76?w=800&ssl=1&quality=75"></div><p align="center"><em>空袭古巴引发共和党内部分歧 民主党议员促切断军费</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=75"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/817bafa4767798ce700c7eca856dd33699b98510819680c647f645e4c3068e62?w=800&ssl=1&quality=70"></div><p align="center"><em>美监控古巴军备数月 前情报官员质疑无人机威胁</em></p>
 
 “古巴从未采购或研发用于攻击美国领土的进攻性武器，今后也不会这么做。”
 
@@ -948,7 +948,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 特朗普当天早些时候在社媒平台Truth Social 宣布美军空袭古巴 ，并发布多张无人机和导弹的照片，称这些是古巴扩充军备过程中积累的部分强大武器。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=800&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49f84c0f90f19a8b1dab73b297fd28539198e3f2efb7419a8ad25865a64621b8?w=800&ssl=1&quality=75"></div><p align="center"><em>美国冷战以来多次军事干预拉丁美洲</em></p>
 

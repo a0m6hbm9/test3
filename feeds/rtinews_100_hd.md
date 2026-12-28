@@ -1318,7 +1318,7 @@ AI也加快了短劇海外發行流程。深圳一家企業負責人表示，過
 
 [Rti央廣新聞] 台北股市今天(28日)走勢震盪，盤中最低下跌逾800點，終場下跌169.68點，跌破38000點關卡，收在37870.3...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3907a39a-ead2-471a-895e-70c3df1ea7c0.jpg&q=75"></div><p align="center"><em>台股28日終場下跌169.68點，跌破38000點關卡，收在37870.34點。資料照。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3907a39a-ead2-471a-895e-70c3df1ea7c0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台股28日終場下跌169.68點，跌破38000點關卡，收在37870.34點。資料照。</em></p>
 
 台北股市今天(28日)走勢震盪，盤中最低下跌逾800點，終場下跌169.68點，跌破38000點關卡，收在37870.34點，成交值萎縮至新台幣5283.6億元，為今年次低量。
 

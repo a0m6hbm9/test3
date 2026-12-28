@@ -1,3 +1,11 @@
+### 吉扎克州2027年发展规划已审议
+
+*2026-12-28 20:47｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统主持召开了关于吉扎克州社会经济开发、保障居民就业和提高收入的措施会议。
+
+
+---
 ### 咨文的主要目标只是为人民利益服务、尊崇人的价值
 
 *2026-12-25 15:24｜Sherzod Isayev*
@@ -12,7 +20,7 @@
 
 国家元首强调，供水在实施发展经济、建设新企业的计划中具有决定性意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F25%2F18%2F41%2FC92aF1pEtywApS6asifWrtNXX6vTtqsq_low.jpg&q=75"></div><p align="center"><em>考虑了有效利用水利用地和洪水资源的措施</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/25/18/41/C92aF1pEtywApS6asifWrtNXX6vTtqsq_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>考虑了有效利用水利用地和洪水资源的措施</em></p>
 
 
 ---
@@ -22,7 +30,7 @@
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F15%2F00%2F9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg&q=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/04/22/15/00/9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
 
 
 ---
@@ -42,11 +50,13 @@
 
 
 ---
-### 乌兹别克斯坦历史上首次进入收入高于平均水平的国家行列
+### 为在鞑靼斯坦工作的同胞组织了节日活动
 
-*2026-12-25 12:36｜Sherzod Isayev*
+*2026-12-28 22:35｜Sherzod Isayev*
 
-沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+12月23日，移民局为在鞑靼斯坦共和国拉伊舍沃区“叶戈里耶夫斯基温室”有限责任公司工作的近100名乌兹别克斯坦公民组织了新年节日活动。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2023/09/21/12/44/2HFsEd9wLBpaETDzgr2bjmqefEWvw6iB_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这个节日是友谊、和平和艺术团结的盛会</em></p>
 
 
 ---
@@ -80,7 +90,7 @@
 
 过去一年，乌兹别克斯坦国立体育学院的学生运动员共获得515枚奖牌，其中222枚来自国际比赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F31%2F195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg&q=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/09/31/195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
 
 
 ---
@@ -90,7 +100,7 @@
 
 在阿曼苏丹国举行的第四届市政委员会选举中，有效利用了数字技术潜力来提高选民积极性、确保投票过程透明度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F18%2F19%2F18%2FM1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg&q=75"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/04/18/19/18/M1vYTaiw5sahCZCnsOh1qnBbzpJK400c_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智能的未来将在塔什干峰会上进行讨论</em></p>
 
 
 ---
@@ -174,22 +184,6 @@
 
 
 ---
-### 美国的限制可能使印度成为新的全球技术中心
-
-*2026-12-25 18:04｜Sherzod Isayev*
-
-“East Asia Forum”发表的文章称，特朗普政府收紧签证政策可能加速印度技术部门发展，并吸引高技能专家进入该行业。
-
-
----
-### 利比亚一座停运十多年的机场重新开放
-
-*2026-12-25 17:14｜Sherzod Isayev*
-
-利比亚民族团结政府周四正式重新启用的黎波里国际机场用于商业航班。
-
-
----
 ### G20峰会上的倡议是迈向经济发展的又一重要步骤
 
 *2026-12-17 09:48｜Sherzod Isayev*
@@ -228,7 +222,7 @@
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=800&ssl=1&quality=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -280,7 +274,7 @@
 
 伊朗战争和法国债券抛售引发的通胀恐慌，使欧元区经济前景受到质疑。就这样，欧元兑美元正经历十多年来最大的年度跌幅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/29/18/44/3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -300,15 +294,7 @@
 
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
-
-
----
-### 直播：国家元首向最高会议和乌兹别克斯坦人民发表咨文
-
-*2026-12-25 11:42｜Sherzod Isayev*
-
-我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -316,7 +302,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F25%2Fb53180aec22b9c3541b8cd29c77273be_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/25/b53180aec22b9c3541b8cd29c77273be_low.jpg?w=800&ssl=1&quality=75"></div>
 
 
 ---
@@ -326,7 +312,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -336,7 +322,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=800&ssl=1&quality=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -348,7 +334,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -376,11 +362,27 @@
 
 
 ---
+### 乌兹别克斯坦历史上首次进入收入高于平均水平的国家行列
+
+*2026-12-25 12:36｜Sherzod Isayev*
+
+沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
+
+
+---
 ### 总统与贾沃希尔·辛达罗夫及其亲属一同进入咨文发表现场
 
 *2026-12-25 11:55｜Sherzod Isayev*
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表咨文正在进行。
+
+
+---
+### 直播：国家元首向最高会议和乌兹别克斯坦人民发表咨文
+
+*2026-12-25 11:42｜Sherzod Isayev*
+
+我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
 
 
 ---

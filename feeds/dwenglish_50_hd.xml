@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T16:33:00+00:00</updated>
+  <updated>2026-12-28T17:38:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why South Korea's students have lost faith in another leader</title>
+    <updated>2026-12-28T17:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?</summary>
+    <category term="World"/>
+    <published>2026-12-28T17:38:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf</id>
     <title>Why Cuba's economy is collapsing</title>
@@ -42,17 +53,6 @@
     <summary>From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?</summary>
     <category term="Technology"/>
     <published>2026-12-28T14:09:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf</id>
-    <title>Why South Korea's students have lost faith in another leader</title>
-    <updated>2026-12-28T13:34:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?
-</p>]]></content>
-    <link href="https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?</summary>
-    <category term="World"/>
-    <published>2026-12-28T13:34:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf</id>

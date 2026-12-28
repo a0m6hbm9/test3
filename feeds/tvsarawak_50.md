@@ -166,6 +166,44 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 
 ---
+### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
+
+*2026-12-28 09:27｜Madeline Dugat*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX2026-RK-2026-12-28T171851.400.png?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
+
+Tiong berkata, beliau kesal dengan keputusan berkenaan, namun berharap Henry memberi ruang kepada parti untuk meneliti langkah seterusnya.
+
+“Saya kesal Henry meletakkan jawatan sebagai timbalan presiden. Saya berharap beliau dapat bertenang dan mempertimbangkan semula keputusannya.
+
+“Selepas itu, kita akan melihat langkah seterusnya yang boleh diambil,” katanya.
+
+Beliau berkata demikian kepada pemberita selepas Mesyuarat Majlis Kepimpinan Tertinggi Gabungan Parti Sarawak (GPS) di Ibu Pejabat Parti Pesaka Bumiputera Bersatu (PBB), hari ini.
+
+Menurut Tiong, pejabat PDP telah menerima surat peletakan jawatan berkenaan dan perkara itu akan dibawa ke mesyuarat majlis tertinggi parti untuk perbincangan lanjut.
+
+Mengulas kedudukan Henry dalam pembentukan Kabinet Sarawak, beliau menjelaskan bahawa PDP sebelum ini telah mencadangkan nama Henry untuk mengisi jawatan menteri penuh.
+
+Katanya, cadangan itu selaras dengan permintaan PDP untuk mendapatkan satu jawatan menteri penuh dan dua jawatan timbalan menteri dalam barisan pentadbiran negeri.
+
+Bagaimanapun, Tiong menegaskan bahawa pelantikan anggota kabinet merupakan hak prerogatif Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+
+“Henry Jinep telah dicadangkan untuk mengisi jawatan menteri penuh. Namun, Premier mempunyai hak untuk memilih individu yang difikirkan sesuai bagi mengisi jawatan berkenaan dan kita perlu menghormati keputusan yang telah dibuat,” ujarnya.
+
+Dalam pada itu, Tiong berkata, PDP perlu mengambil kira kedudukan parti yang mempunyai enam kerusi Dewan Undangan Negeri (DUN), dengan lima wakil berada di peringkat negeri selepas beliau berkhidmat di peringkat Persekutuan.
+
+Menurutnya, parti itu menerima tiga jawatan dalam barisan Kabinet Sarawak, bersamaan kira-kira 50 peratus daripada jumlah wakil DUN PDP.
+
+Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry, Tiong menafikan perkara itu dan menegaskan tiada konflik dalam parti.
+
+Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
+
+Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
+
+
+---
 ### 紫辉阁新春布施送暖 吻龙雅沙再也60户受惠
 
 *2026-12-28 04:35｜Jeeridyne*
@@ -200,7 +238,7 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
 
 
 ---
@@ -208,7 +246,7 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 *2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FWATERMARK-TVS-DO-NOT-DELETE-1.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/WATERMARK-TVS-DO-NOT-DELETE-1.png?w=800&ssl=1&quality=75"></div>
 
 MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
 
@@ -225,44 +263,6 @@ Kali terakhir masyarakat Orang Ulu mempunyai wakil sebagai Menteri penuh ialah m
 Premier Sarawak dilaporkan menyifatkan pelantikan itu sebagai pengiktirafan kepada masyarakat Orang Ulu serta satu perkembangan penting dalam peranan komuniti berkenaan dalam pentadbiran negeri.
 
 Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin yang memegang portfolio Buruh dan Keselamatan. – TVS
-
-
----
-### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
-
-*2026-12-28 09:27｜Madeline Dugat*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
-
-KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
-
-Tiong berkata, beliau kesal dengan keputusan berkenaan, namun berharap Henry memberi ruang kepada parti untuk meneliti langkah seterusnya.
-
-“Saya kesal Henry meletakkan jawatan sebagai timbalan presiden. Saya berharap beliau dapat bertenang dan mempertimbangkan semula keputusannya.
-
-“Selepas itu, kita akan melihat langkah seterusnya yang boleh diambil,” katanya.
-
-Beliau berkata demikian kepada pemberita selepas Mesyuarat Majlis Kepimpinan Tertinggi Gabungan Parti Sarawak (GPS) di Ibu Pejabat Parti Pesaka Bumiputera Bersatu (PBB), hari ini.
-
-Menurut Tiong, pejabat PDP telah menerima surat peletakan jawatan berkenaan dan perkara itu akan dibawa ke mesyuarat majlis tertinggi parti untuk perbincangan lanjut.
-
-Mengulas kedudukan Henry dalam pembentukan Kabinet Sarawak, beliau menjelaskan bahawa PDP sebelum ini telah mencadangkan nama Henry untuk mengisi jawatan menteri penuh.
-
-Katanya, cadangan itu selaras dengan permintaan PDP untuk mendapatkan satu jawatan menteri penuh dan dua jawatan timbalan menteri dalam barisan pentadbiran negeri.
-
-Bagaimanapun, Tiong menegaskan bahawa pelantikan anggota kabinet merupakan hak prerogatif Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
-
-“Henry Jinep telah dicadangkan untuk mengisi jawatan menteri penuh. Namun, Premier mempunyai hak untuk memilih individu yang difikirkan sesuai bagi mengisi jawatan berkenaan dan kita perlu menghormati keputusan yang telah dibuat,” ujarnya.
-
-Dalam pada itu, Tiong berkata, PDP perlu mengambil kira kedudukan parti yang mempunyai enam kerusi Dewan Undangan Negeri (DUN), dengan lima wakil berada di peringkat negeri selepas beliau berkhidmat di peringkat Persekutuan.
-
-Menurutnya, parti itu menerima tiga jawatan dalam barisan Kabinet Sarawak, bersamaan kira-kira 50 peratus daripada jumlah wakil DUN PDP.
-
-Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry, Tiong menafikan perkara itu dan menegaskan tiada konflik dalam parti.
-
-Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
-
-Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
 
 
 ---

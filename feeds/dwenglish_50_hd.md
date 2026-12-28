@@ -1,3 +1,13 @@
+### Why South Korea's students have lost faith in another leader
+
+*2026-12-28 17:38*
+
+Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?
+
+標籤：World
+
+
+---
 ### Why Cuba's economy is collapsing
 
 *2026-12-28 16:33*
@@ -25,16 +35,6 @@ Donald Trump's airstrikes on Cuba have drawn international condemnation and thre
 From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?
 
 標籤：Technology
-
-
----
-### Why South Korea's students have lost faith in another leader
-
-*2026-12-28 13:34*
-
-Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?
-
-標籤：World
 
 
 ---

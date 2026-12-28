@@ -46,7 +46,7 @@
 
 *2026-12-28 15:31｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b8408a5e1a674c25a1c8682aab50cc0d6b18fe82dff03?w=800&ssl=1&quality=60"></div>
 
 （布城28日马新社讯）交通部长陆兆福指出，该部正准备一份内阁文件，建议为每日往返新山与新加坡且使用柔新捷运系统（RTS）通勤的马来西亚人推出月票。
 

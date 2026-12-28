@@ -226,7 +226,7 @@
 
 中医管理委员会注册官林诗晖教授同日较早前接受《联合早报》采访时说，当局发布《针灸治疗方法咨询》的目的是确保病患安全，并非为了禁用火针。
 
-这名现任新加坡国立脑神经医学院神经内科高级顾问医生，就传统中医的火针疗法应该如何安全使用，给中医师提出三个建议：“第一，你得对患者症状做出准确诊断；第二，得确保火针对治疗相关症状确实有好处；第三，这些中医师得问自己，火针之外，是否还有其他更安全的替代治疗方案？”
+这名新加坡国立脑神经医学院现任神经内科高级顾问医生，对使用火针疗法的中医师给出三个建议：“第一，你得对患者症状做出准确诊断；第二，得确保火针对治疗相关症状确实有好处；第三，这些中医师得问自己，火针之外，是否还有其他更安全的替代治疗方案？”
 
 他提醒，中医师在使用火针治疗时，要向病患充分介绍疗前和疗后的安全须知，包括获得病患的知情同意书，方便当局在发生医疗纠纷时进行专业公正的调查，保护病患和中医师的合法权利。
 
@@ -740,7 +740,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc83ff673d292bfdd4970ab4760e7cbd25c8d21dd09ff03b14b8628f3acbaf18?w=1200&ssl=1&quality=75"></div><p align="center"><em>美对古巴动武惹众怒 欧洲盟友与中俄齐斥违国际法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2?w=1200&ssl=1&quality=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf9732c5a46af718735ab4f51427fe7148d8f2937a7c47b0d01b7e457c996eb2&q=75"></div><p align="center"><em>从猪湾事件到美军空袭 回顾美古逾60年恩怨</em></p>
 
 他强调，任何国家都不能将自己的意志强加于其他国家，拉美应是一个和平与合作的地区。
 
@@ -1084,7 +1084,7 @@ MyRepublic星期一答复《联合早报》询问时证实，公司后来接获�
 
 特朗普将此次军事打击形容为削弱古巴共产党政府的行动。他说：“你知道，古巴人民过着地狱般的生活。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1&q=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7c7479af166f9cec6e23a2f3f77237afa3c607eefe6b2e8a0a99cfc309eae71a&q=75"></div><p align="center"><em>特朗普：空袭前数小时已通知古巴领导层</em></p>
 
@@ -3190,7 +3190,7 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 *2026-12-28 18:21｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
 
 俄罗斯 强烈谴责美国空袭盟友 古巴 ，指美方公然发动侵略，并警告此举可能影响美俄关系。莫斯科正评估局势，再决定如何回应。
 
@@ -3566,7 +3566,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 美国战争部长赫格塞斯透露，美军出动F-35战斗机空袭古巴，行动由美军南方司令部主导。据美国媒体报道，美方目前没有进一步发动袭击的计划。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 12月28日，古巴哈瓦那的一处古巴海军基地仓库冒出滚滚浓烟。此前，美军出动F-35战机对古巴实施打击。 （法新社）
 

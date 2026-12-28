@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-29T01:25:00+08:00</updated>
+  <updated>2026-12-29T01:57:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,10 +11,27 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1883183-20261229.htm</id>
+    <title>鄭欽文稱身體健康是最大期待　要做到場上逐分拼搏</title>
+    <updated>2026-12-29T01:57:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883183_1_20261229021420.jpg&q=75"/>
+</p>
+<p>鄭欽文說目前身體處於較好狀態，對自己一直都很有信心。（新華社資料圖片）
+</p>
+<p>中國女子網球名將鄭欽文說，保持身體健康是自己最大的期待。 鄭欽文即將在布里斯班國際賽迎來新賽季首次亮相，現年24歲的她在賽事主辦單位安排下受訪時說，最大的期待是健康，其次是成績，要做到在場上一分一分拼搏。她說無辦法控制結果走向，對她而言是希望將每一場比賽，都好像對待人生中最重要的比賽一樣。 鄭欽文又說，過去兩年經常受傷病困擾，令她更深刻體會到保持健康對一名運動員來說是多麼重要，目前身體處於較好狀態，對自己一直都很有信心，經歷了一個非常嚴格的冬訓後，期待取得更好成績。 2027年布里斯班國際賽將於下月3日開賽，在女單參賽陣容中，世界排名前11位的選手中有8人參賽，包括目前排前三的賴芭堅娜、安祖莉娃及莎芭蓮卡。 鄭欽文目前世界排名第22位，將以11號種子身份出戰。她說新賽季每人都會以更好狀態回歸，因為大家都進行了很好的季前訓練，現在每名球手都會更難對付。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883183-20261229.htm"/>
+    <summary>中國女子網球名將鄭欽文說，保持身體健康是自己最大的期待。 鄭欽文即將在布里斯班國際賽迎來新賽季首次亮相，現年24歲的她在賽事主辦單位安排下受訪時說，最大的期待是健康，其次是成績，要做到在場上一分一分拼搏。她說無辦法控制結果走向，對她而言是希...</summary>
+    <published>2026-12-29T01:57:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883182-20261229.htm</id>
     <title>馮德萊恩稱歐盟密切關注美國軍事打擊古巴後局勢發展</title>
-    <updated>2026-12-29T01:25:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-28T18:40:44.342919+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883182_1_20261229021701.jpg&q=75"/>
+</p>
+<p>馮德萊恩呼籲尊重包括《聯合國憲章》在內的國際法。（路透社資料圖片）
+</p>
 <p>歐盟委員會主席馮德萊恩發聲明說，歐盟正密切關注美國對古巴發動軍事打擊後的局勢發展，呼籲各方保持最大限度克制，尋求透過外交途徑解決問題，盡快緩和局勢，尊重包括《聯合國憲章》在內的國際法。 歐盟外交與安全政策高級代表卡拉斯就在社交媒體上發文說，美國對古巴使用武力的法律依據，在國際法與《聯合國憲章》框架下存在嚴重疑問，強調必須避免古巴局勢進一步升級，敦促美古雙方透過外交途徑解決分歧。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883182-20261229.htm"/>
@@ -24,9 +41,12 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883181-20261229.htm</id>
     <title>美國航空及美國西南航空取消當地周一往返佛羅里達與哈瓦那航班</title>
-    <updated>2026-12-29T01:21:00+08:00</updated>
-    <content type="html"><![CDATA[
-<p>美國航空、美國西南航空取消於當地星期一往返佛羅里達與古巴首都哈瓦那的航班。 美國聯邦航空局當日凌晨發通告，要求美國各航空公司的航班在12小時內，避開古巴領空。局方指實施有關禁令，是基於持續進行的軍事活動帶來的風險。雖然美國長期經濟制裁古巴，但兩國之間的民航往來未完全中斷。 另外，歐盟航空安全局建議航空運營商在明年1月4日前，避免進入古巴空域，報道指有關建議不具強制性。西班牙歐洲航空表示，根據歐盟航空安全局建議，決定取消西班牙首都馬德里與古巴首都哈瓦那之間在當地星期一及二的航班。
+    <updated>2026-12-28T18:40:44.342919+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883181_1_20261229021903.jpg&q=75"/>
+</p>
+<p>美國航空取消於當地周一往返佛羅里達與哈瓦那的航班。（路透社資料圖片）
+</p>
+<p>美國航空、美國西南航空取消於當地星期一往返佛羅里達與古巴首都哈瓦那的航班。 美國聯邦航空局當日凌晨發通告，要求美國各航空公司的航班在12小時內，避開古巴領空。局方指實施有關禁令，是基於持續進行的軍事活動帶來的風險。雖然美國長期經濟制裁古巴，但兩國之間的民航往來未完全中斷。 另外，歐盟航空安全局建議航空營運商在明年1月4日前，避免進入古巴空域，報道指有關建議不具強制性。西班牙歐洲航空表示，根據歐盟航空安全局建議，決定取消西班牙首都馬德里與古巴首都哈瓦那之間在當地星期一及二的航班。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883181-20261229.htm"/>
     <summary>美國航空、美國西南航空取消於當地星期一往返佛羅里達與古巴首都哈瓦那的航班。 美國聯邦航空局當日凌晨發通告，要求美國各航空公司的航班在12小時內，避開古巴領空。局方指實施有關禁令，是基於持續進行的軍事活動帶來的風險。雖然美國長期經濟制裁古巴，...</summary>
@@ -35,8 +55,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883180-20261229.htm</id>
     <title>美國會兩黨多名議員不滿軍事打擊古巴　要求解釋為何未經國會授權</title>
-    <updated>2026-12-29T01:17:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-28T18:40:44.342919+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883180_1_20261229022304.jpg&q=75"/>
+</p>
+<p>美國國會兩黨多名議員要求解釋為何未經國會授權就動用軍事力量。（路透社資料圖片）
+</p>
 <p>美國國會兩黨多名議員在社交媒體發文，對總統特朗普政府軍事打擊古巴表達不滿，認為是毫無必要，要求解釋為何未經國會授權就動用軍事力量。 參議院民主黨領袖舒默批評，特朗普政府採取了魯莽的軍事冒險主義。俄勒岡州民主黨籍眾議員德克斯特就形容是一場無端發動的襲擊，完全違反憲法。華盛頓州民主黨聯邦眾議員賈亞帕爾指古巴根本無對美國構成任何威脅，軍事行動可能為古巴平民、美國軍人及人民帶來極嚴重後果。 肯塔基州共和黨眾議員梅西說，國會未授權這次軍事行動，古巴亦未構成迫在眉睫的威脅。猶他州共和黨參議員邁克李亦質問，政府為何無尋求國會授權就動用軍事力量。 美國傳媒認為，對古巴採取軍事打擊一事，很可能成為新一屆國會履職之初的重點議題，到時民主黨將掌控參眾兩院，或將發起調查特朗普政府的軍事行動。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883180-20261229.htm"/>
@@ -46,8 +69,11 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883179-20261229.htm</id>
     <title>古特雷斯譴責美國軍事打擊古巴　促兩國對話及以和平方式解決分歧</title>
-    <updated>2026-12-29T01:15:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-28T18:40:44.342919+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883179_1_20261229022106.jpg&q=75"/>
+</p>
+<p>古特雷斯敦促美國與古巴通過對話及和平方式解決分歧。（路透社資料圖片）
+</p>
 <p>聯合國秘書長古特雷斯譴責美國軍事打擊古巴，呼籲各方保持最大限度克制，避免採取進一步軍事行動，並立即採取紓緩緊張局勢的措施，尤其是鑑於古巴日益惡化的人道主義狀況。 古特雷斯在記者會上説，美方行為違反國際法，聯合國憲章禁止對任何國家使用、或威脅使用武力，危害其領土完整及政治獨立。 古特雷斯敦促美國與古巴在充分尊重國際法的基礎上，通過對話及和平方式解決分歧。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883179-20261229.htm"/>
@@ -57,7 +83,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm</id>
     <title>金管局貼現窗向市場投放353億港元　系統運作正常</title>
-    <updated>2026-12-29T00:18:00+08:00</updated>
+    <updated>2026-12-28T16:18:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883176_1_20261229002103.jpg&q=75"/>
 </p>
 <p>金管局指出系統運作一切正常。（港台圖片）
@@ -679,19 +705,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1883122-20261228.htm"/>
     <summary>浙江杭州發生嚴重交通意外，多人受傷，其中兩人傷勢較重。內地傳媒報道，涉事25歲姓高的男司機已被公安機關控制，排除酒後駕駛的嫌疑。 事發於下午1時許，內地傳媒引述目擊者報道，一輛白色私家車在延安路與學士路交界，突然衝向正在過斑馬綫的行人。 網...</summary>
     <published>2026-12-28T16:03:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1883120-20261228.htm</id>
-    <title>美好家庭選舉接受報名　當局稱弘揚積極正向家庭價值觀</title>
-    <updated>2026-12-28T10:18:05.513064+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1883120_1_20261228160707.jpg&q=75"/>
-</p>
-<p>適逢明年香港特區成立三十周年，第二屆全港美好家庭選舉以「同行三十載 家愛永傳承」為主題，推動和諧共融的家庭價值。
-</p>
-<p>由民政及青年事務局和家庭議會合辦的全港美好家庭選舉2027今日開始接受報名，截止報名日期為明年2月28日。 適逢明年為香港特區成立三十周年，第二屆全港美好家庭選舉以「同行三十載 家愛永傳承」為主題，推動和諧共融的家庭價值，並見證家庭與香港特區共同成長的動人片段及溫馨時光。 活動將透過表揚及分享真實的家庭好故事，激發社會對家庭的重視、弘揚積極正向的家庭價值觀及傳承優良家教家風，並凝聚「家力量」，向社會傳遞正能量，共同促進香港大家庭的持續發展。本屆「全港美好家庭選舉」共設30個獎項，得獎家庭將獲頒發獎座、主題公園入場券及酒店住宿、家庭攝影服務及購物禮券。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1883120-20261228.htm"/>
-    <summary>由民政及青年事務局和家庭議會合辦的全港美好家庭選舉2027今日開始接受報名，截止報名日期為明年2月28日。 適逢明年為香港特區成立三十周年，第二屆全港美好家庭選舉以「同行三十載　家愛永傳承」為主題，推動和諧共融的家庭價值，並見證家庭與香港特...</summary>
-    <published>2026-12-28T15:48:00+08:00</published>
   </entry>
 </feed>

@@ -324,10 +324,6 @@
 
 *2026-03-09｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/9/M_24.jpg"></div>
-
-<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/9/M_25.jpg"></div>
-
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

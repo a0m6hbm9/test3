@@ -1,3 +1,11 @@
+### Trump chose a limited strike on Cuba - but what comes next is unclear
+
+*2026-12-28 18:15*
+
+The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+
+
+---
 ### 'It's bombs, not thunder': Cubans at home and abroad react
 
 *2026-12-28 16:53*
@@ -152,7 +160,7 @@ Philip Quinn appears in court charged with the murder of a 41-year-old woman in 
 ---
 ### British couple in Iran sign letter appealing for help
 
-*2026-12-28 14:25*
+*2026-12-28 18:24*
 
 The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 
@@ -179,22 +187,6 @@ Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie
 *2026-12-28 07:15*
 
 Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.
-
-
----
-### Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
-
-*2026-12-26 23:51*
-
-How much attention did you pay to what happened in the world between July and September?
-
-
----
-### Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026
-
-*2026-12-24 00:09*
-
-A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
 
 
 ---
@@ -243,3 +235,11 @@ Former Sunderland captain Bobby Kerr dies at the age of 79.
 *2026-12-28 16:05*
 
 Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
+
+
+---
+### Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo
+
+*2026-12-28 17:40*
+
+Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.

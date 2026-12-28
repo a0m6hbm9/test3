@@ -166,68 +166,6 @@ Bagaimanapun, kedua-dua insiden disiasat secara berasingan dan polis belum membu
 
 
 ---
-### 紫辉阁新春布施送暖 吻龙雅沙再也60户受惠
-
-*2026-12-28 04:35｜Jeeridyne*
-
-（古晋28日讯）新春未至，温情先行！晋汉省德教会紫辉阁昨日分别前往吻龙及雅沙再也，派发2027丁未年新春布施礼盒及红包，让当地约60户贫困及弱势家庭受惠，提前感受农历新年的喜悦与温暖。
-
-吻龙及雅沙再也是紫辉阁今年在晋汉省六个乡镇展开新春布施活动的首两站。
-
-紫辉阁新春布施大会筹委会主席谢玶豪在雅沙再也中公体育馆举行布施仪式上致词时指出，布施不仅是物资上的给予，更是心灵上的关怀；行善不在于付出多少，而在于是否拥有一颗愿意奉献的心。
-
-他说，紫辉阁深入乡区展开布施活动，希望将关怀送到社区每个角落，不让任何有需要家庭因距离而被忽略。
-
-“农历新年是充满喜悦、团圆与希望的佳节，但在欢庆新年的同时，社会上仍有不少家庭需要关怀与援助。”
-
-因此，紫辉阁多年来坚持举办新春布施活动，希望在佳节来临之际，将温暖、祝福及实质援助送到有需要家庭手中，让他们感受到社会关爱。
-
-谢玶豪也感谢善心人士、热心商家、社会贤达及各界人士慷慨支持，让紫辉阁得以凝聚社会力量，将善心化为实际行动，惠及更多弱势家庭。
-
-他同时感谢参与筹备及执行工作的德长、同德及义工们，不辞劳苦地协助筹募、整理物资及安排各布施站的工作，充分体现德教会慈悲济世、行善积德精神。
-
-“一人行善，力量有限；众人行善，温暖无限。”
-
-他希望大家继续秉持德教会宗旨，以德化人、以善为本，让爱心延续，让慈悲传递。
-
-另一方面，雅沙再也社区领袖代表甲必丹蔡锦强致词时，感谢紫辉阁每年在农历新年来临之际举办布施活动，关怀当地各族贫困及弱势家庭，让他们也能欢度佳节。
-
-他表示，这项善举值得肯定与学习，并鼓励当地社区组织及JKKK以紫辉阁为榜样，积极推动社区关怀工作，共同营造充满温情的社会。
-
-雅沙再也本曼查杨慈德也率领当地各区甲必丹及市议员出席活动，共同主持布施礼盒及红包派发仪式。
-
-较早前，紫辉阁一众领导在谢玶豪及总务彭国良等人带领下，前往吻龙福德天圣宫亲善大会堂，向当地受惠家庭派发近30份新春布施礼盒及红包。
-
-吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
-
-
----
-### Gerawat hargai kepercayaan Premier Sarawak, amanah turut bawa makna buat Orang Ulu
-
-*2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FWATERMARK-TVS-DO-NOT-DELETE-1.png&q=75"></div>
-
-MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
-
-Beliau berkata kepercayaan yang diberikan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bukan sahaja satu pengiktirafan peribadi, malah penghargaan kepada masyarakat Orang Ulu yang selama ini bersama-sama mendukung perjuangan beliau.
-
-“Saya amat bersyukur dan berbesar hati atas kepercayaan yang diberikan oleh YAB Premier Sarawak. Penghargaan ini juga milik seluruh masyarakat yang telah bersama-sama mendukung perjuangan kita selama ini.
-
-“Semoga saya terus diberikan hikmat, kekuatan dan kerendahan hati untuk menggalas amanah ini demi kesejahteraan seluruh rakyat Sarawak,” menurutnya menerusi hantaran di Facebook semalam.
-
-Pelantikan Gerawat sebagai Menteri penuh turut mencatat sejarah apabila masyarakat Orang Ulu kembali mempunyai perwakilan pada peringkat itu dalam Kabinet Sarawak selepas penantian selama 40 tahun.
-
-Kali terakhir masyarakat Orang Ulu mempunyai wakil sebagai Menteri penuh ialah menerusi mendiang Datuk Seri Joseph Balan Seling yang memegang portfolio Kerajaan Tempatan Sarawak dari 1978 hingga 1986.
-
-Premier Sarawak dilaporkan menyifatkan pelantikan itu sebagai pengiktirafan kepada masyarakat Orang Ulu serta satu perkembangan penting dalam peranan komuniti berkenaan dalam pentadbiran negeri.
-
-Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin yang memegang portfolio Buruh dan Keselamatan. – TVS
-
-
----
 ### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
 
 *2026-12-28 09:27｜Madeline Dugat*
@@ -263,6 +201,68 @@ Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry,
 Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
 
 Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
+
+
+---
+### 紫辉阁新春布施送暖 吻龙雅沙再也60户受惠
+
+*2026-12-28 04:35｜Jeeridyne*
+
+（古晋28日讯）新春未至，温情先行！晋汉省德教会紫辉阁昨日分别前往吻龙及雅沙再也，派发2027丁未年新春布施礼盒及红包，让当地约60户贫困及弱势家庭受惠，提前感受农历新年的喜悦与温暖。
+
+吻龙及雅沙再也是紫辉阁今年在晋汉省六个乡镇展开新春布施活动的首两站。
+
+紫辉阁新春布施大会筹委会主席谢玶豪在雅沙再也中公体育馆举行布施仪式上致词时指出，布施不仅是物资上的给予，更是心灵上的关怀；行善不在于付出多少，而在于是否拥有一颗愿意奉献的心。
+
+他说，紫辉阁深入乡区展开布施活动，希望将关怀送到社区每个角落，不让任何有需要家庭因距离而被忽略。
+
+“农历新年是充满喜悦、团圆与希望的佳节，但在欢庆新年的同时，社会上仍有不少家庭需要关怀与援助。”
+
+因此，紫辉阁多年来坚持举办新春布施活动，希望在佳节来临之际，将温暖、祝福及实质援助送到有需要家庭手中，让他们感受到社会关爱。
+
+谢玶豪也感谢善心人士、热心商家、社会贤达及各界人士慷慨支持，让紫辉阁得以凝聚社会力量，将善心化为实际行动，惠及更多弱势家庭。
+
+他同时感谢参与筹备及执行工作的德长、同德及义工们，不辞劳苦地协助筹募、整理物资及安排各布施站的工作，充分体现德教会慈悲济世、行善积德精神。
+
+“一人行善，力量有限；众人行善，温暖无限。”
+
+他希望大家继续秉持德教会宗旨，以德化人、以善为本，让爱心延续，让慈悲传递。
+
+另一方面，雅沙再也社区领袖代表甲必丹蔡锦强致词时，感谢紫辉阁每年在农历新年来临之际举办布施活动，关怀当地各族贫困及弱势家庭，让他们也能欢度佳节。
+
+他表示，这项善举值得肯定与学习，并鼓励当地社区组织及JKKK以紫辉阁为榜样，积极推动社区关怀工作，共同营造充满温情的社会。
+
+雅沙再也本曼查杨慈德也率领当地各区甲必丹及市议员出席活动，共同主持布施礼盒及红包派发仪式。
+
+较早前，紫辉阁一众领导在谢玶豪及总务彭国良等人带领下，前往吻龙福德天圣宫亲善大会堂，向当地受惠家庭派发近30份新春布施礼盒及红包。
+
+吻龙福德天圣宫理事会主席汪木传、文书杨六亿及甲必丹杨立现也受邀主持派发仪式，共同将新春祝福与关怀送到受惠家庭手中。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-27-at-7.15.27-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紫辉阁新春佈施筹委会在雅沙再也佈施大会上合影。</em></p>
+
+
+---
+### Gerawat hargai kepercayaan Premier Sarawak, amanah turut bawa makna buat Orang Ulu
+
+*2026-12-28 01:08｜更新：2026-12-28 01:11｜Muqri Aziz*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/WATERMARK-TVS-DO-NOT-DELETE-1.png?w=1200&ssl=1&quality=75"></div>
+
+MIRI, 28 Dis: Menteri di Jabatan Premier Sarawak (Imigresen, Buruh dan Keselamatan), Datuk Gerawat Gala menyifatkan pelantikannya sebagai Menteri penuh dalam Kabinet Sarawak sebagai satu penghormatan besar yang turut membawa makna kepada seluruh masyarakat Orang Ulu.
+
+Beliau berkata kepercayaan yang diberikan Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg bukan sahaja satu pengiktirafan peribadi, malah penghargaan kepada masyarakat Orang Ulu yang selama ini bersama-sama mendukung perjuangan beliau.
+
+“Saya amat bersyukur dan berbesar hati atas kepercayaan yang diberikan oleh YAB Premier Sarawak. Penghargaan ini juga milik seluruh masyarakat yang telah bersama-sama mendukung perjuangan kita selama ini.
+
+“Semoga saya terus diberikan hikmat, kekuatan dan kerendahan hati untuk menggalas amanah ini demi kesejahteraan seluruh rakyat Sarawak,” menurutnya menerusi hantaran di Facebook semalam.
+
+Pelantikan Gerawat sebagai Menteri penuh turut mencatat sejarah apabila masyarakat Orang Ulu kembali mempunyai perwakilan pada peringkat itu dalam Kabinet Sarawak selepas penantian selama 40 tahun.
+
+Kali terakhir masyarakat Orang Ulu mempunyai wakil sebagai Menteri penuh ialah menerusi mendiang Datuk Seri Joseph Balan Seling yang memegang portfolio Kerajaan Tempatan Sarawak dari 1978 hingga 1986.
+
+Premier Sarawak dilaporkan menyifatkan pelantikan itu sebagai pengiktirafan kepada masyarakat Orang Ulu serta satu perkembangan penting dalam peranan komuniti berkenaan dalam pentadbiran negeri.
+
+Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin yang memegang portfolio Buruh dan Keselamatan. – TVS
 
 
 ---

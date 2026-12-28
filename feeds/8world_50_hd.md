@@ -1,25 +1,3 @@
-### 新加坡渣打银行数码银行服务中断至少七小时后恢复
-
-*2026-12-28 23:28｜8world*
-
-摘要：新加坡渣打银行的数码银行服务在中断至少七小时后恢复运作。
-
-银行表示，截至目前的调查显示，事故与网络攻击无关。
-
-部分用户在银行宣布服务恢复后仍无法登录，记者晚上11点23分测试转账成功。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F3628722-20170327-sg-stanchart-1.jpg%3Fitok%3D0L3UT7bL&q=75"></div><p align="center"><em>渣打银行。（图：路透社）</em></p>
-
-新加坡渣打银行的数码银行服务在中断至少七小时后，今晚恢复运作。银行表示，截至目前为止的调查显示，事故与网络安全无关。新加坡渣打银行今天（28日）晚上9点23分在Facebook发文表示，所有渠道的数码银行服务已恢复运作。银行强调，保护客户及维持银行服务的韧性仍是首要任务。银行也就事故给客户造成不便致歉，并感谢客户的耐心等候和体谅。不过，仍有几名用户在晚上9点30分反映无法照常登录手机应用程序，应用程序界面显示系统正在升级。记者在晚上11点23分尝试登录手机应用程序，并成功转账。，新加坡渣打银行的网上和手机银行服务也曾在这个月5日中断，6日起陆续恢复，直到7日才全面恢复。
-
-標籤：渣打银行、standard chartered bank、服务中断、数码银行
-
-
----
 ### 穿短裤上课遭提醒 疑似外籍交换生反呛马国讲师
 
 *2026-12-28 23:29｜8world*
@@ -43,6 +21,30 @@
 拍摄视频的学生事后将片段放上网，并指出根据校方规定，学生不得穿短裤进入课室上课。 据了解，拉曼大学的学生衣着指南规定，学生在校园内须穿着整齐得体，不得穿短裤及拖鞋进入课室等学术场所。 事件也引发网民对大学衣着规范，以及外籍学生是否了解当地校园规定的讨论。
 
 標籤：短裤、拉曼大学、争执、穿着
+
+
+---
+### 新加坡渣打银行数码银行服务中断至少七小时后恢复
+
+*2026-12-28 23:28｜8world*
+
+摘要：新加坡渣打银行的数码银行服务在中断至少七小时后恢复运作。
+
+银行表示，截至目前的调查显示，事故与网络攻击无关。
+
+部分用户在银行宣布服务恢复后仍无法登录，记者晚上11点23分测试转账成功。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F3628722-20170327-sg-stanchart-1.jpg%3Fitok%3D0L3UT7bL&q=75"></div><p align="center"><em>渣打银行。（图：路透社）</em></p>
+
+新加坡渣打银行的数码银行服务在中断至少七小时后，今晚恢复运作。银行表示，截至目前为止的调查显示，事故与网络安全无关。新加坡渣打银行今天（28日）晚上9点23分在Facebook发文表示，所有渠道的数码银行服务已恢复运作。银行强调，保护客户及维持银行服务的韧性仍是首要任务。银行也就事故给客户造成不便致歉，并感谢客户的耐心等候和体谅。不过，仍有几名用户在晚上9点30分反映无法照常登录手机应用程序，应用程序界面显示系统正在升级。记者在晚上11点23分尝试登录手机应用程序，并成功转账。
+
+马来西亚和香港的渣打银行今天也出现类似的数码银行服务中断情况。，新加坡渣打银行的网上和手机银行服务也曾在这个月5日中断，6日起陆续恢复，直到7日才全面恢复。
+
+標籤：渣打银行、standard chartered bank、服务中断、数码银行
 
 
 ---
@@ -840,113 +842,23 @@ Noelle早前被关在友诺士路边的铁笼里。（图：Facebook/Chained Dog
 ---
 ### 马国拟为每日往返新柔通勤的马国人 推出RTS月票
 
-*2026-12-28 14:54*
+*2026-12-28 14:54｜8world*
 
-摘要：[x] 简体 繁体
+摘要：马来西亚政府考虑为每天搭新柔地铁往返新山和新加坡工作的马国民众推出月票，减轻交通费负担。
+
+交通部将向内阁提呈建议，回应公众对新柔地铁近期公布票价的意见。
+
+月票详情须经内阁讨论批准；票价由马新合资营运公司制定，并须兼顾双边协议和长期财务可持续性。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-Edition:
-
-8world
-
-- [x] 简体 繁体
-
-- [x]
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Fdark_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Ficons%2Flight_mode_toggle_icon.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F25%2Fsns_facebook_icn_white.png%3Fitok%3DYdM1VeKo&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftelegram.png%3Fitok%3DL85vZ4TZ&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fwebee.png%3Fitok%3Dnks355pB&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Finstagram.png%3Fitok%3Dl8mPJC46&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Ftictok.png%3Fitok%3D3xopQwsK&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F16%2Fyoutubr.png%3Fitok%3DFPEwcf6A&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F27%2Fwhatsapp_white.png%3Fitok%3DloeSmlLw&q=75"></div>
-
-可以玩游戏啦
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-blue.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fimages%2Fweather%2Fweather-Cloudy-white.svg&q=75"></div>
-
-* 25-34ºC * PSI 31-36 * PM2.5 7-12 Cloudy
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fwhite_search_icn.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fsticky-logo-news-white.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-vibes.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-sticky-logo-soyoung.svg&q=75"></div>
-
-听新闻
-
-我要听
-
-正在听
-
-暂停
-
-分钟
-
-此音频由AI生成
-
-词典
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Fblack_dictionary_icn.svg&q=75"></div>
-
-字号
-
-* 极小 * 小 * 中 * 大 * 特大
-
-收藏 分享
-
-UH-OH! 难免有故障。请稍后再试。
-
-* 发布: 28 Dec 2026 15:01 * 更新: 7小时前
-
-点选设定，提升 Google搜索功能。知道了
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Frts11.jpeg%3Fitok%3DskKn81xM&q=75"></div>
-
-（图：CNA/Lim Li Ting）
-
-新功能!
-
-听新闻，按这里!
-
-我要听，按这里!
-
-知道了
-
-词典
-
-新功能
-
-查看词典，学华文！
-
-点击文内词语，看词语解释、发音及翻译
-
-收藏 收藏
-
-分享
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F02%2Frts11.jpeg%3Fitok%3DskKn81xM&q=75"></div><p align="center"><em>（图：CNA/Lim Li Ting）</em></p>
 
 马来西亚政府正考虑为每天乘搭新柔地铁系统（RTS Link）往返新山和新加坡工作的马国民众推出月票，以减轻他们的交通费用负担。
 
 据马来西亚《马来邮报》报道，马国交通部长陆兆福今天（28日）发表文告说，交通部正准备向内阁提呈相关建议，以回应公众对新柔地铁近期公布的票价所提出的意见。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2Fnew-logo-news-black.svg&q=75"></div>
 
 他说，政府了解每天往返新山和新加坡工作的马国民众，对交通费用的担忧。
 
@@ -958,121 +870,7 @@ UH-OH! 难免有故障。请稍后再试。
 
 他说，指定票价时也必须考虑项目长期营运及财务方面的可持续性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_mailing_graphic_1.png%3Fitok%3Dmn9D8AZe&q=75"></div>
-
-每日接收头条新闻内容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_app_graphic_1.png%3Fitok%3DRlv4Qjoo&q=75"></div>
-
-一机在手，掌握天下事
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fnews_telegram_graphic-1.png%3Fitok%3DUacDyVqA&q=75"></div>
-
-天天送上精选好内容！
-
-27s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798471819-image.jpg%3Fitok%3DNFazrGQw&q=75"></div>
-
-1m 38s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798463432-image.jpg%3Fitok%3DCjmpFsxV&q=75"></div>
-
-23s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798462853-image.jpg%3Fitok%3D7TrI0gYd&q=75"></div>
-
-2m 17s
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798455317-image.jpg%3Fitok%3Di8OI1-2s&q=75"></div>
-
-* 中港台
-
-28/12/2026 00:09
-
-5
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_at_2.04.42_pm.png%3Fitok%3DGQI_QRoI&q=75"></div>
-
-* 新加坡
-
-28/12/2026 03:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F04%2Fistock-2166763945_1.jpg%3Fitok%3DUSJgIpZJ&q=75"></div>
-
-28/12/2026 06:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_185625.png%3Fitok%3Da9MR2Xnl&q=75"></div>
-
-* 东南亚
-
-28/12/2026 02:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_151911.png%3Fitok%3DXSd2q9Ok&q=75"></div>
-
-* 国际
-
-28/12/2026 08:16
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2FW.jpg%3Fitok%3DiEqneYL-&q=75"></div>
-
-28/12/2026 03:56
-
-.jpg?itok=v8VCLtXk)
-
-28/12/2026 23:09
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2Fs--4Xvej5FF--%2Fc_fill%2Cg_auto%2Ch_360%2Cw_640%2Ff_auto%2Cq_auto%2Fv1%2F8world%2Fimages%2F2026%2F12%2F28%2Fw_1.jpg%3Fitok%3Dj3LjtJ3C&q=75"></div>
-
-28/12/2026 20:31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812cubapresident.jpg%3Fitok%3DxEkAU4QX&q=75"></div>
-
-28/12/2026 18:17
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F26%2F929969418_1608659714640679_8281940498410875647_n.png%3Fitok%3DATm3EuuU&q=75"></div>
-
-24/12/2026 20:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fhybrid_attack_thumbnail_-_huihan_poy.jpg%3Fitok%3DGTHTUgfA&q=75"></div>
-
-28/12/2026 18:51
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fhainan_goose.jpg%3Fitok%3D_AXnJmv1&q=75"></div>
-
-28/12/2026 15:01
-
-28/12/2026 21:55
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F20261228_hs_tott_thumb.jpeg%3Fitok%3Dwvc1JDxR&q=75"></div>
-
-精选内容速递，时时刻刻掌握最新动态。
-
-- [x] 8world
-
-- [x] vibes by 8world
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.8world.com%2Fthemes%2Fcustom%2Fmc_8world_theme%2Fimages%2Flogo%2F8world-logo.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fapplestore.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fgoogleplay.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fonecms-res.cloudinary.com%2Fimage%2Fupload%2Fhuaweistore_0.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F13%2F8world_app_dark.png%3Fitok%3DZn-UlI5q&q=75"></div>
-
-Mediacorp News Group © 2026
-
-✓
-
-Thanks for sharing!
-
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F159.0.0.0%20Safari%2F537.36&date=1798479301253&response_time=87&recs=8world-3382856%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383056%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383121%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382986%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383266%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383071%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
-
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=02794290-54d8-49e2-acde-5ecdd48a1782&iiqpciddate=1798479301210&tsrnd=155_1798479301210&vrref=&jsver=5.082"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D6387bdca-0b62-4d17-a037-9d1cecb628ab-1798479294889%26meid%3D74b347f2-0bf6-4615-88d1-5055aba1951e%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dcf1d69a4-6c16-4706-92bd-079a979e347e%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3382886%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fsoutheast-asia%252Frts-link-pass-for-malaysians-commuting-daily-to-singapore-3382886%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75"></div>
+標籤：马来西亚、Malaysia、RTS Link、新柔地铁、新柔地铁系统
 
 
 ---

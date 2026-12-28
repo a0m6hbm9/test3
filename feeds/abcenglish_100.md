@@ -1,3 +1,93 @@
+### Power cut warning as South Australia braces for catastrophic fire day
+
+*2026-12-28 18:38｜Thomas Kelsall, Shannon Pearce, and Cassandra Hough*
+
+SA Power Networks says it is warning around 75,000 customers about the possibility of "last resort" power cuts as the state braces for another day of catastrophic fire danger.
+
+標籤：Bushfires、Public Emergencies、Weather Warnings
+
+
+---
+### Day 2 of resetting your finances for 2027: Time to slash your bills
+
+*2026-12-28 18:30｜Jessica Irvine*
+
+About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.
+
+標籤：Cost of Living、Personal Finance、New Year
+
+
+---
+### Snow Patrol had a problem only Kylie Minogue could solve
+
+*2026-12-28 18:30｜Dan Condon*
+
+Snow Patrol recorded a song they knew wasn't quite finished. There was only one person who could complete it.
+
+標籤：Music、Arts, Culture and Entertainment
+
+
+---
+### Farmers hope AI will be the innovation of their lifetime for saving water
+
+*2026-12-28 18:30｜Rio Davis*
+
+A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.
+
+標籤：Irrigated Farming、Water Saving、AI
+
+
+---
+### Fancy yourself an art aficionado? Take our quiz to test yourself
+
+*2026-12-28 18:30｜Bhakthi Puvanenthiran*
+
+How many times did Brett Whiteley win the Archibald Prize? And what was the price tag of Lindy Lee's Ouroboros sculpture? Welcome to the arts quiz.
+
+標籤：Visual Art、Arts, Culture and Entertainment、Libraries, Museums and Galleries、Painting、Contemporary Art
+
+
+---
+### Victorian bushfire survivors say early preparation key to leaving safely
+
+*2026-12-28 18:21｜Tyrone Dalton and Andrew Mangelsdorf*
+
+Authorities have forecast a catastrophic fire day for Victoria on Tuesday. These Victorians faced bushfires last summer and share what it was like to face fire or leave their properties.
+
+標籤：Fires、House Fires
+
+
+---
+### Dry lightning, severe heatwave could bring 'erratic fire conditions' to Tasmania
+
+*2026-12-28 18:20｜Rani Fletcher*
+
+Fire crews are bracing for dangerous conditions across Tasmania, with 100km/h winds, dry lightning and a severe heatwave forecast to threaten containment efforts.
+
+標籤：Weather Warnings、Bushfires
+
+
+---
+### Remembering the public figures and celebrities who died in 2026
+
+*2026-12-28 18:00*
+
+From actors and designers to politicians and broadcasters, these men and women made their mark.
+
+標籤：Human Interest、Celebrities、Popular Culture、Bands and Artists、Fashion Design、Actors
+
+
+---
+### Live: Trump says US 'not finished' in Cuba as UN condemns strikes
+
+*2026-12-28 17:57*
+
+Cuba's president says Havana has "neither acquired nor developed offensive weapons to attack US territory". Follow live.
+
+標籤：Armed Conflict、World Politics
+
+
+---
 ### Trump says Cuba faces 'overwhelming attack' if it retaliates against strike
 
 *2026-12-28 15:30｜Brad Ryan*
@@ -153,93 +243,3 @@ Police say the woman had been staying at the property with her husband and two c
 Affected communities say David Jones stores will be missed, limiting in-store retail experiences and impacting local jobs.
 
 標籤：Retail Industry
-
-
----
-### Tribeca Loyal takes out Sydney Hobart win, as it happened
-
-*2026-12-28 05:02｜Daniel Miller*
-
-The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.
-
-標籤：Sailing
-
-
----
-### Man drowns at Trigg Beach over Christmas weekend
-
-*2026-12-28 04:56｜Keane Bourke*
-
-A man, believed to be a Chinese international student, drowned at Trigg Beach in Perth over the Christmas weekend.
-
-標籤：Accidents and Emergency Incidents、Crime、Marine Incidents
-
-
----
-### Cuban president vows 'no surrender' as potential US invasion looms
-
-*2026-12-28 04:46｜Andrew Thorpe*
-
-Politicians from both major parties in the United States speak out about the possibility President Donald Trump will take military action against Cuba, amid tensions heightened by the presence of a US warship off the island's coast.
-
-標籤：World Politics、Unrest, Conflict and War
-
-
----
-### Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
-
-*2026-12-28 04:26*
-
-Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.
-
-標籤：Law, Crime and Justice、Corporate Crimes、Courts
-
-
----
-### Canberra childcare centre 'heartbroken' after fire razes building
-
-*2026-12-28 04:16｜Madeleine Rojahn*
-
-Nan's Early Learning Centre says it will rebuild and return to operations as soon as possible, after the site was destroyed by a fire deemed suspicious by authorities.
-
-標籤：Bushfires、Child Care
-
-
----
-### Chinese company’s legal fight over Darwin port heads to Washington DC
-
-*2026-12-28 04:09｜Matt Garrick*
-
-A Chinese-company’s international legal challenge over the Port of Darwin could prove costly for Australian taxpayers, new documents reveal.
-
-標籤：Trade、Foreign Affairs、Infrastructure
-
-
----
-### Catastrophic fire conditions in SA a 'different beast', CFS warns
-
-*2026-12-28 03:56｜Eva Blandis*
-
-Catastrophic fire conditions are forecast for four of South Australia's districts tomorrow, with authorities warning of potentially "very significant" consequences to any breakouts and urging members of the public to rethink travel plans.
-
-標籤：Bushfires、Public Emergencies、Weather、Emergency Services
-
-
----
-### Beau Greaves first woman to reach last 16 at world darts titles
-
-*2026-12-28 03:28*
-
-Beau Greaves makes history at Alexandra Palace, becoming the first woman to reach the last 16 at the World Darts Championships.
-
-標籤：Darts、Sport
-
-
----
-### Scale of Bunnings cyber attack will take a long time to understand, expert warns
-
-*2026-12-28 03:24｜Brianna Morris-Grant*
-
-It could be some time before the true number of customers affected by a series of high-profile cyber attacks is known, a cybersecurity expert says.
-
-標籤：Cyber Security
