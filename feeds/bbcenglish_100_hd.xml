@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T21:43:39+00:00</updated>
+  <updated>2026-12-28T21:49:34+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -51,14 +51,14 @@
     <published>2026-12-28T20:28:25+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o</id>
-    <title>Macron and UN say US strikes on Cuba violated international law</title>
-    <updated>2026-12-28T21:01:46+00:00</updated>
-    <content type="html"><![CDATA[<p>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
+    <id>https://www.bbc.co.uk/news/articles/cm1wweylqrpvo</id>
+    <title>Cross-party MPs urge Burnham to condemn US strike on Cuba</title>
+    <updated>2026-12-28T21:49:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The group of MPs and peers say the US strike on Havana "bypasses the international rule of law".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o"/>
-    <summary>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.</summary>
-    <published>2026-12-28T21:01:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo"/>
+    <summary>The group of MPs and peers say the US strike on Havana "bypasses the international rule of law".</summary>
+    <published>2026-12-28T21:49:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m223jg817po</id>
@@ -261,16 +261,6 @@
     <published>2026-12-28T19:25:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6700jl72718o</id>
-    <title>Sutton's predictions v superstar DJ Paul Oakenfold</title>
-    <updated>2026-12-28T16:21:26+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6700jl72718o"/>
-    <summary>BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.</summary>
-    <published>2026-12-28T16:21:26+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
     <title>Humphries shakes off slow start but Self, 17, bows out</title>
     <updated>2026-12-28T21:43:39+00:00</updated>
@@ -279,6 +269,16 @@
     <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
     <summary>Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.</summary>
     <published>2026-12-28T21:43:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6700jl72718o</id>
+    <title>Sutton's predictions v superstar DJ Paul Oakenfold</title>
+    <updated>2026-12-28T16:21:26+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6700jl72718o"/>
+    <summary>BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.</summary>
+    <published>2026-12-28T16:21:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo</id>

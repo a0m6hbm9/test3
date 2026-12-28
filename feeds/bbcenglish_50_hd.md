@@ -30,11 +30,11 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 
 
 ---
-### Macron and UN say US strikes on Cuba violated international law
+### Cross-party MPs urge Burnham to condemn US strike on Cuba
 
-*2026-12-28 21:01*
+*2026-12-28 21:49*
 
-Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
+The group of MPs and peers say the US strike on Havana "bypasses the international rule of law".
 
 
 ---
@@ -198,19 +198,19 @@ Everton's absent owners are at the heart of the club's latest crisis - but manag
 
 
 ---
-### Sutton's predictions v superstar DJ Paul Oakenfold
-
-*2026-12-28 16:21*
-
-BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
-
-
----
 ### Humphries shakes off slow start but Self, 17, bows out
 
 *2026-12-28 21:43*
 
 Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.
+
+
+---
+### Sutton's predictions v superstar DJ Paul Oakenfold
+
+*2026-12-28 16:21*
+
+BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
 
 
 ---
