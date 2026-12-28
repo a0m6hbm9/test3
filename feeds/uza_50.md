@@ -284,13 +284,23 @@
 
 
 ---
+### 克里斯蒂亚诺·罗纳尔多又向历史里程碑迈进一步
+
+*2026-12-24 10:01｜Sherzod Isayev*
+
+沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/28/17/42/MqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+
+
+---
 ### 俄罗斯空军基地遭到大规模袭击
 
 *2025-06-02 08:30｜Sherzod Isayev*
 
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -299,16 +309,6 @@
 *2026-12-25 11:42｜Sherzod Isayev*
 
 我国总统沙夫卡特·米尔济约耶夫正在向最高会议和乌兹别克斯坦人民发表咨文。可通过本链接观看国家元首讲话的直播。
-
-
----
-### 克里斯蒂亚诺·罗纳尔多又向历史里程碑迈进一步
-
-*2026-12-24 10:01｜Sherzod Isayev*
-
-沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
 
 
 ---

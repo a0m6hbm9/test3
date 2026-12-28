@@ -4,7 +4,7 @@
 
 <div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261228234249_83.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261228234249_41.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261228234249_41.jpg?w=1200&ssl=1&quality=75"></div>
 
 連江縣政府修正「連江縣體育績優獎勵辦法」，提高全國運動會金牌獎金至30萬元，鼓勵選手持續精進，厚植馬祖競技實力。（圖：本報資料室）
 
@@ -18,7 +18,7 @@
 
 *2026-12-29*
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261228234344_40.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261228234344_40.jpg?w=1200&ssl=1&quality=75"></div>
 
 東莒猛澳碼頭事故平台船目前仍停泊港區，廠商已採取繫纜、錨固措施，並安排船員駐船管理。（圖：東莒記者蔡夢玲）
 
@@ -32,7 +32,7 @@
 
 *2026-12-29*
 
-<div align="center"><img src="https://www.matsu-news.gov.tw/uploads/news/thumb/20261228235721_42.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261228235721_42.jpg?w=1200&ssl=1&quality=75"></div>
 
 【本報訊】內政部公布民國115年11月底戶口統計資料，連江縣在人口結構上，每戶平均人口數3.27人，居全國第一；性別比例139.20，也是全國最高，代表每100名女性相對有139.2名男性。此外，15至64歲工作年齡人口占比達73%，同樣高居全國第一，顯示馬祖人口結構與其他縣市有所不同。 根據統計，115年11月底全國平均戶量為2.33人，連江縣以3.27人居冠，其次為金門縣2.92人、彰化縣2.68人。連江縣每戶平均人口數明顯高於全國平均，也反映離島家庭人口規模的不同特徵。 在人口性別結構方面，全國性別比例為96.61，連江縣則高達139.20，為全國最高，其次為嘉義縣106.83及苗栗縣105.36。連江縣男性人口明顯多於女性，與其他縣市呈現不同的人口性別分布。 其他人口統計數據方面，連江縣11月粗死亡率為2.68‰，是全國最低；粗離婚率則為2.68‰，高居全國第一。原住民人口364人，為全國各縣市最少。 整體而言，連江縣在人口戶量、性別比例及工作年齡人口占比等項目，均呈現鮮明的離島人口結構特色。至於人口自然增減、高齡化及人口流動趨勢，仍須搭配出生、死亡及遷徙等長期統計資料，才能進一步掌握馬祖人口發展現況。
 
@@ -54,7 +54,7 @@
 
 *2026-12-28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261227232750_58.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261227232750_58.jpg?w=1200&ssl=1&quality=75"></div>
 
 【本報訊】為簡化申辦流程，自116年1月1日起，連江縣敬老、愛心、愛陪、低收入戶及中低收入戶赴大陸社會參與交通船補助，全面改採購票系統直接折抵補助金額，無須再持船票票根至鄉公所申請補助。由縣府全額補助往琅岐、黃岐航線單程全票票價，每人每年最高補助金額新臺幣3,900元整。 符合資格鄉親可至「馬祖海上交通訂位購票系統」（ https://www.matsuebs.com/ ）辦理訂位，透過系統即可使用相關優惠額度免費購票。縣府補充說明，南竿至黃岐航班票種請選擇全票縣敬老或全票縣愛心，北竿至黃岐及南竿至琅岐航班票種請選擇一般全票，系統將會自動檢查身分，資格符合時，則自動折抵票價，並同時顯示補助剩餘額度。 補助航線範圍為由本縣福澳、白沙碼頭前往大陸琅岐、黃岐的小三通客輪，補助項目為船票費用。額度以赴琅岐、黃岐航線的單程全票票價全額補助，每人每年累計最高3900元；年度上限並非每次搭乘均可領取的金額，補助方向也以本縣出發赴陸的單程航段為限。 此次調整著重簡化補助作業流程，讓符合資格的鄉親在購票階段即可使用補助。過去民眾須要保留票根，再至鄉公所辦理申請補助，新制改由購票系統直接扣除補助金額，將補助程序整合於購票作業，減少往返洽辦及整理申請資料的負擔。
 
@@ -66,7 +66,7 @@
 
 *2026-12-28*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261227232959_36.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261227232959_36.jpg?w=1200&ssl=1&quality=75"></div>
 
 澎金馬公車互惠免費搭乘，明年元旦起正式上路。（圖：本報資料室）
 
@@ -82,9 +82,9 @@
 
 連江縣警友會昨（27）日在神 居召開第二屆第二次會員大會暨理監事聯誼會暨餐會，現場氣氛熱絡。警友會理事長張永江捐出20萬元支持會務，感謝各界對警察同仁與警務發展的支持，希望社會各界多給基層警員鼓勵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261227233103_78.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261227233103_78.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261227233103_83.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261227233103_83.jpg?w=1200&ssl=1&quality=75"></div>
 
 連江縣警友會第二屆第二次會員大會，理事長張永江捐贈20萬給警友會，支持警務推動，並聘任北竿議員謝秉軒擔任警友會副理事長，協助新年度會務。（圖／文：鄭綿綿）
 
@@ -98,7 +98,7 @@
 
 *2026-12-28｜鄭綿綿*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261227233211_51.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261227233211_51.jpg?w=1200&ssl=1&quality=75"></div>
 
 【記者鄭綿綿報導】行憲紀念日連假結束，許多鄉親、旅客返回台灣，昨（27）日南竿往台北、台中共6班，共287人，北竿2班總計78人搭機返台，新臺馬輪因海象不佳而停航，昨日馬祖至台灣的疏運主要靠飛機航班，總計共疏運365人返台。 昨日飛機順利起降航班疏運工作相當順暢，南竿往台北5班，往台中1班，總計287人；北竿共2班機，第一班36人，第二班42人，總計78人搭機。 新臺馬輪昨日海象不佳停航，昨日空中天候狀況佳，空中疏運皆正常無延誤且順利，讓鄉親、旅客可以順利返台。
 
@@ -120,7 +120,7 @@
 
 *2026-12-27｜馮紹夫*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261226233431_81.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261226233431_81.jpg?w=1200&ssl=1&quality=75"></div>
 
 介壽地下及立體停車場12月28日起分階段實施系統整合，明年1月起合併試營運。（圖／文：馮紹夫）
 
@@ -136,9 +136,9 @@
 
 *2026-12-27｜馮紹夫*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261226233708_15.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261226233708_15.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261226233708_20.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261226233708_20.jpg?w=1200&ssl=1&quality=75"></div>
 
 由於天候因素有大量軍民滯留馬祖，昨天啟動一架次軍機疏運。（圖／文：馮紹夫、馬祖航空站）
 
@@ -152,7 +152,7 @@
 
 *2026-12-27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261226233824_59.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261226233824_59.jpg?w=1200&ssl=1&quality=75"></div>
 
 【本報訊】連江縣交通旅遊局統計115年11月台馬空中航線直飛率，11月份台馬航班總計505架次，W8航路使用380架次，W2航路飛行125架次，直飛率使用75.2%；飛機直飛每班機節省約10分鐘時間，未來在推動票價降低上，也能有正面助力。 台馬空中航線主航線為W2航線；副航線（直飛航線）為W8航線，距離約200公里，主副航線相差50公里，飛行時間相差約近10分鐘。 交旅局提供資料指出，11月份台馬航班（往返松山-北竿、松山-南竿、臺中-南竿及高雄-南竿）共計505架次，其中經軍方同意使用W8航路計380架次（佔比75.2%），使用W2航路計125架次（佔比24.8%）。 交旅局表示，維持高直飛率是現階段改善空中交通重要的政策，節省時間就代表節省成本以及增加班機調度空間，將來希望直飛都能夠成為常態。
 
@@ -164,7 +164,7 @@
 
 *2026-12-27*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261226233931_45.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261226233931_45.jpg?w=1200&ssl=1&quality=75"></div>
 
 【本報訊】彭姓男子飲酒後仍駕駛自小客車上路，行經南竿某路段時，車輛右側車輪陷入路旁溝渠，巡邏員警到場協助時，發現彭男身上散發酒氣，經酒測確認吐氣酒精濃度達每公升0.75毫克。法院審理後，依不能安全駕駛動力交通工具罪，判處有期徒刑4個月，得易科罰金。 判決指出，彭男於115年10月21日晚間在餐廳飲用啤酒後，明知酒後駕車可能危害交通安全，仍心存僥倖駕車上路，不料行經南竿某路段時，車輪陷入路旁溝渠，經巡邏員警發現並上前協助，進一步察覺其身上有酒氣，實施酒測後確認酒精濃度超標。 法院另查出，彭男曾於民國93年及95年間，因酒後駕車案件遭法院判刑確定，此次再度酒駕，依法論以累犯。全案經檢方偵查後聲請簡易判決處刑，法院審理後判處有期徒刑4個月，如易科罰金，以新臺幣1000元折算1日。
 
@@ -266,7 +266,7 @@
 
 *2026-12-25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261224232617_41.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261224232617_41.jpg?w=1200&ssl=1&quality=75"></div>
 
 【本報訊】寒流今天（25日）南下，馬祖氣溫隨之急速下滑，26、27日寒流威力持續發揮，將是入冬以來最寒冷的週末。受到強勁東北季風影響，體感溫度更可能降至零下1度，天氣非常寒冷，連江縣衛生局呼籲鄉親要做好保暖。 上一波冷氣團南下，馬祖在12月21日清晨曾出現6.7度低溫，寫下入冬以來低溫紀錄。這次寒流強度更強，預估26、27日氣溫將進一步探低，最低可能降至6度以下，將再度挑戰入冬低溫紀錄。 根據連江縣一週天氣預報，今天白天馬祖氣溫約10至14度，晚間降至8至10度，體感溫度最低可能降至0度。26日寒流持續發威，白天氣溫僅7至9度，晚間進一步降至6至7度；27日白天最低更只有6度，夜間約9度，兩天體感低溫都將降至零下1度。 除了低溫，強勁東北風也將加劇寒冷感受。氣象署預報，25日至27日台灣附近海面平均風力達7至8級，陣風9至10級，其中25日白天起台灣海峽北部平均風力將增強至8至9級，最大陣風11級，各海面浪高約3至6公尺。馬祖海域風浪也將明顯增強，船隻注意。 這波寒流預計28日逐漸減弱，馬祖白天氣溫回升至9至11度，晚間約11度，體感溫度仍只有4至7度。29日氣溫進一步回升，白天約11至14度，晚間13至14度，體感溫度約6至10度；30日水氣增加，天氣轉為有雨，氣溫則維持在12至14度。 不過，短暫回暖後，31日又有另一波冷空氣南下，元旦至1月2日持續影響，北部、東北部及東部天氣轉冷，後續冷空氣強度仍有不確定性，須持續留意最新預報。
 
@@ -278,9 +278,9 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232106_39.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232106_39.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232106_70.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232106_70.jpg?w=1200&ssl=1&quality=75"></div>
 
 泰山企業擔任馬祖酒廠總代理推廣馬祖酒品，3年代理結束，王忠銘縣長致贈奔馬琉璃紀念合作情誼。（圖：縣府）
 
@@ -294,7 +294,7 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232232_44.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232232_44.jpg?w=1200&ssl=1&quality=75"></div>
 
 【本報訊】連江縣環境資源局表示，受東北季風或大陸冷氣團南下影響，12月25日至12月27日期間，馬祖地區可能受境外污染物影響，空氣品質有轉差趨勢，恐達對敏感族群不良的橘色等級（AQI 大於 100）。請鄉親留意天氣與空品變化，外出做好防範。 環資局表示，東北季風或大陸冷氣團增強時，大陸沿海地區的細懸浮微粒與污染物容易隨氣流南下，影響馬祖空氣品質。該局將持續監測空品變化，並隨時發布最新資訊。提醒民眾，空品達橘色等級時，抵抗力較弱的老人、小孩及心血管疾病患者應儘量減少外出。如需外出，請配戴口罩，減少在通風不佳場所停留。 目前正值流感高峰期，除降低空氣污染影響外，也請加強呼吸防護與保暖，並避免前往人潮聚集處，以降低染疫風險。如出現咳嗽、胸悶、呼吸困難等不適，請儘速就醫。 環資局指出，請民眾隨時留意環境部「環境即時通-綠生活地圖」APP 及該局公告之空品資訊，掌握所在地的最新空品變化。該APP 提供空氣品質指標（AQI）、細懸浮微粒（PM2.5）數據、臭氧超標預警，以及「空氣品質指標12小時逐時預測服務」，可協助民眾預先規劃最適的戶外活動時段。「環境即時通-綠生活地圖」可由 Google Play 或 App Store 搜尋下載。
 
@@ -306,7 +306,7 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232351_31.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232351_31.jpg?w=1200&ssl=1&quality=75"></div>
 
 【本報訊】明年228和平紀念日有3天連假，民航局公布離島管制航線疏運規劃，馬祖航線將提供84架次、5790個座位，並自12月28日上午9時起開放訂位。疏運期間為明年2月26日至3月2日，共5天，提醒有返鄉或旅遊需求的鄉親及早訂位，妥善安排往返行程。 明年228連假自2月27日（六）至3月1日（一），民航局將澎湖、金門及馬祖列為疏運重點，3條離島管制航線合計提供1038架次、7萬9638個座位。其中，澎湖航線490架次、3萬3304個座位；金門航線464架次、4萬544個座位；馬祖航線84架次、5790個座位。民航局表示，將持續掌握訂位情形，並視旅運需求適時增班。 民航局提醒，尖峰時段機票將加註「限當日當班次」、「逾期作廢」使用限制，臺灣往離島方向為2月26日至28日，離島返臺方向則為2月28日至3月2日，並實施退票費用分級制。 退票費用依航班起飛時間分為3個級距，起飛前7日以上最高收取票面價10%；起飛前1日至6日最高收取20%；航班起飛當日、起飛前最高收取30%。旅客如因故無法搭乘原訂班次，務必於起飛前通知航空公司取消訂位，並向原開票處依機票規定辦理退票，以免影響自身權益。 由於馬祖航線容易受到東北季風及天候因素影響，航班可能臨時異動，提醒鄉親訂妥機位後，仍應隨時留意航空公司航班資訊及最新氣象狀況，預留行程彈性。搭機當日也請提早前往機場辦理報到，並攜帶有效身分證件，以利順利搭機。
 
@@ -318,7 +318,7 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232702_12.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232702_12.jpg?w=1200&ssl=1&quality=75"></div>
 
 衛生局11月市售食品抽驗27件全數合格，並提醒民眾年節採購注意食品安全。（圖：衛生局）
 

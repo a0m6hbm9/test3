@@ -656,13 +656,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 ---
 ### 西贡河沿岸多条道路因潮汛积水
 
-*2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
+*2026-12-28 14:04｜维陈*
 
 2026年底，西贡河出现高潮水位，超过三级警戒线，导致沿河及河涌旁多条道路持续受到淹水影响。
 
-12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075314-1341.jpg&q=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
+
+12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
 
 据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
 
@@ -1954,7 +1954,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社驻华盛顿记者报导，美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：特朗普、军事设施、古巴、发动精确打击、美国军方、哈瓦那港
 
@@ -2020,7 +2020,7 @@ quangcaohoavan09@gmail.com;
 
 据中新社报道，以色列国防军于12月26日晚间发表声明。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：以军、以色列、黎巴嫩、真主党、代希耶、比拉尔、阿布伊萨、军事袭击、武装组织、总参谋长
 
@@ -2102,7 +2102,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报道，尼日利亚克罗斯河州警方12月25日说，该州当天发生一起踩踏事故，造成19人死亡、12人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：奥约州、圣诞游园会、踩踏事件、尼日利亚、克罗斯河州
 
@@ -2132,7 +2132,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社援引巴西媒体报道，巴西南部圣卡塔琳娜州贝卢港市一家养老院12月25日晚发生火灾，目前已造成13人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：巴西、圣卡塔琳娜州、贝卢港市、火灾、养老院
 
@@ -2186,7 +2186,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
 
@@ -2304,7 +2304,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
 
@@ -2354,7 +2354,7 @@ quangcaohoavan09@gmail.com;
 
 据新华社报导，新绛县应急管理局24日通报称，当地时间12月23日22时10分左右，中国山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡，5名工人失联、1名工人轻伤。现场救援、医疗救治正在进行，事故原因正在进一步调查中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_28%2Fthu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_28/thu-tuong-le-minh-hung-phat-bieu-tai-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-mlc-lan-thu-5-anh-ttxvn-3596.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话。图自越通社</em></p>
 
 標籤：山西新绛、化工厂爆炸
 
@@ -2794,7 +2794,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 *2026-12-27 18:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg&q=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
 
 据越通社报道，据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 

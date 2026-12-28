@@ -656,13 +656,13 @@ STARMASON正是两国合作升级的生动缩影。该项目由新加坡胜科�
 ---
 ### 西贡河沿岸多条道路因潮汛积水
 
-*2026-12-28 14:04｜更新：2026-12-28 17:28｜维陈*
+*2026-12-28 14:04｜维陈*
 
 2026年底，西贡河出现高潮水位，超过三级警戒线，导致沿河及河涌旁多条道路持续受到淹水影响。
 
-12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_28%2F1000075314-1341.jpg&q=75"></div><p align="center"><em>2026年底的高潮水位导致西贡河沿岸多个地区发生淹水。图：维陈</em></p>
+
+12月28日上午，南部地区各河流、河涌的潮汐水位仍然居高不下，其中西贡河水位尤其高涨。富安、芽皮及土龙木等水文监测站的水位均超过三级警戒线。
 
 据预测，从12月28日下午至傍晚，西贡河水位仍将维持在三级警戒线。
 
@@ -2794,7 +2794,7 @@ SAWACO不仅推进内部流程数字化，还对服务处理时限作出具体�
 
 *2026-12-27 18:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_27%2Fpotal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg&q=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_27/potal-nganh-thue-trien-khai-chinh-sach-go-vuong-no-thue-va-tam-hoan-xuat-canh-4685.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乘客办理登机手续。图自越通社</em></p>
 
 据越通社报道，据越南外交部消息，2026年12月25日，越南政府颁布了关于在执行税收管理法过程中实施特殊政策的第51号决议，旨在解决包括海外定居越南人在内的纳税人在未履行纳税义务导致的暂缓出境及税号办理手续方面面临的困难和障碍。
 

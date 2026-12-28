@@ -986,39 +986,39 @@ UH-OH! 难免有故障。请稍后再试。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F1798455317-image.jpg%3Fitok%3Di8OI1-2s&q=75"></div>
 
-* 新加坡
+* 中港台
 
-27/12/2026 00:42
+28/12/2026 00:09
 
 5
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F27%2Fdsc_1472.jpg%3Fitok%3Diu7x6zZf&q=75"></div>
-
-* 中港台
-
-28/12/2026 01:09
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_at_2.04.42_pm.png%3Fitok%3DGQI_QRoI&q=75"></div>
+
+* 新加坡
+
+28/12/2026 03:41
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F04%2Fistock-2166763945_1.jpg%3Fitok%3DUSJgIpZJ&q=75"></div>
+
+28/12/2026 06:10
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_185625.png%3Fitok%3Da9MR2Xnl&q=75"></div>
 
 * 东南亚
 
-28/12/2026 03:30
+28/12/2026 02:30
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F11%2Fscreenshot_2026-11-11_151911.png%3Fitok%3DXSd2q9Ok&q=75"></div>
 
-28/12/2026 05:51
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fhainan_goose.jpg%3Fitok%3DLBaAmCt0&q=75"></div>
-
 * 国际
 
-28/12/2026 02:12
+28/12/2026 08:16
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fscreenshot_2026-12-28_150953.png%3Fitok%3DKGjgAnIH&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2FW.jpg%3Fitok%3DiEqneYL-&q=75"></div>
 
-26/12/2026 18:40
+28/12/2026 03:56
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FCapture_1046.JPG%3Fitok%3DgSuUx4au&q=75"></div>
+.jpg?itok=v8VCLtXk)
 
 28/12/2026 23:09
 
@@ -1027,8 +1027,6 @@ UH-OH! 难免有故障。请稍后再试。
 28/12/2026 20:31
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2F2812cubapresident.jpg%3Fitok%3DxEkAU4QX&q=75"></div>
-
-* 新加坡
 
 28/12/2026 18:17
 
@@ -1039,6 +1037,8 @@ UH-OH! 难免有故障。请稍后再试。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fhybrid_attack_thumbnail_-_huihan_poy.jpg%3Fitok%3DGTHTUgfA&q=75"></div>
 
 28/12/2026 18:51
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F28%2Fhainan_goose.jpg%3Fitok%3D_AXnJmv1&q=75"></div>
 
 28/12/2026 15:01
 
@@ -1068,11 +1068,11 @@ Mediacorp News Group © 2026
 
 Thanks for sharing!
 
-%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F159.0.0.0%20Safari%2F537.36&date=1798473381480&response_time=87&recs=8world-3382096%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382856%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382986%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383106%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382896%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3381971%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
+%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F159.0.0.0%20Safari%2F537.36&date=1798479301253&response_time=87&recs=8world-3382856%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383056%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383121%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3382986%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383266%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201%2C8world-3383071%7C8world_item_embedding_v4%7C8world_web_article_contextual_ranker_v2_1%7C%7CSlot%20Group%201)
 
-<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=83d15d9f-e36c-4720-a1a9-0a5c443c81b5&iiqpciddate=1798473381367&tsrnd=808_1798473381367&vrref=&jsver=5.082"></div>
+<div align="center"><img src="https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=undefined&iiqidtype=2&iiqpcid=02794290-54d8-49e2-acde-5ecdd48a1782&iiqpciddate=1798479301210&tsrnd=155_1798479301210&vrref=&jsver=5.082"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3Df390775b-0703-422e-8820-c23f66e5c124-1798473379713%26meid%3D34d1af31-6349-4254-bf6a-aac964d1d238%26widget_id%3D0bpDBDfeZFo%26is_webview%3Dfalse%26request_id%3Dd9181741-e888-4dfc-8873-8bc9f15bb58e%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cmab%253A%253APNW2_2%252Cengine%253A%253AChallenger%252Cothers%253A%253Aparent_lCTxEaKZzi%26content_id%3D3382886%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fsoutheast-asia%252Frts-link-pass-for-malaysians-commuting-daily-to-singapore-3382886%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fboost-recommend.mediacorp.sg%2Fpixel.gif%3Fevent_type%3Dimpression%26site%3D8world%26page_session_id%3D6387bdca-0b62-4d17-a037-9d1cecb628ab-1798479294889%26meid%3D74b347f2-0bf6-4615-88d1-5055aba1951e%26widget_id%3DlCTxEaKZzi%26is_webview%3Dfalse%26request_id%3Dcf1d69a4-6c16-4706-92bd-079a979e347e%26endpoint%3Dendpoint_recommendation-serving.prod.reco.com%26abtesting_id%3Dj3wFXBqVn8z%26targeted%3Dfalse%26tags%3Dproject%253A%253AONECMS%252Cplatform%253A%253AWeb%252Cpage%253A%253AArticle%2520Detail%2520Page%252Cothers%253A%253Aimpr_cap_8_1mo%252Cengine%253A%253AChampion%26content_id%3D3382886%26url%3Dhttps%253A%252F%252Fwww.8world.com%252Fsoutheast-asia%252Frts-link-pass-for-malaysians-commuting-daily-to-singapore-3382886%26referrer%3D%26user_agent%3DMozilla%252F5.0%2520%28X11%253B%2520Linux%2520x86_64&q=75"></div>
 
 
 ---

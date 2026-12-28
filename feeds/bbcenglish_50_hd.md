@@ -1,16 +1,24 @@
+### 'It's bombs, not thunder': Cubans at home and abroad react
+
+*2026-12-28 16:53*
+
+The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+
+
+---
 ### What we know so far about US attack on Cuba
 
-*2026-12-28 14:23*
+*2026-12-28 16:36*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 
 
 ---
-### UK 'concerned' after US military strike on Cuba
+### Macron and UN say US strikes on Cuba violated international law
 
-*2026-12-28 15:34*
+*2026-12-28 17:05*
 
-US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
+Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 
 
 ---
@@ -59,6 +67,14 @@ The firm is under scrutiny over alleged chip smuggling and an ex-executive's aff
 *2026-12-28 14:16*
 
 The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.
+
+
+---
+### Brilliant Bedingham leaves England needing history
+
+*2026-12-28 16:06*
+
+England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.
 
 
 ---
@@ -134,11 +150,19 @@ Philip Quinn appears in court charged with the murder of a 41-year-old woman in 
 
 
 ---
-### Couple in Iran sign open letter appealing for help
+### British couple in Iran sign letter appealing for help
 
 *2026-12-28 14:25*
 
 The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
+
+
+---
+### Horner in the running to be Ferrari team boss
+
+*2026-12-28 16:25*
+
+Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
 
 
 ---
@@ -147,14 +171,6 @@ The pair have been held in Iran since January 2025, after being sentenced to 10 
 *2026-12-28 12:02*
 
 Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.
-
-
----
-### Indian-administered Kashmir sees heaviest snowfall in a decade
-
-*2026-12-28 10:32*
-
-Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
 
 
 ---
@@ -198,11 +214,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### McNulty's Premier League half-term report: How have teams fared so far?
+### Anderson through but Self's dream run ends
 
-*2026-12-28 12:02*
+*2026-12-28 16:22*
 
-BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.
+Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
+
+
+---
+### Sutton's predictions v superstar DJ Paul Oakenfold
+
+*2026-12-28 16:21*
+
+BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
 
 
 ---
@@ -214,8 +238,8 @@ Former Sunderland captain Bobby Kerr dies at the age of 79.
 
 
 ---
-### Fishery Lane claims shock Welsh Grand National win
+### Paul considering retirement after defeat by Doumbe
 
-*2026-12-28 15:31*
+*2026-12-28 16:05*
 
-Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.
+Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.

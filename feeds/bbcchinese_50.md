@@ -2334,8 +2334,6 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe6b3%2Flive%2Fa6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp&q=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
-
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。

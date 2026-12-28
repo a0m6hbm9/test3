@@ -228,11 +228,49 @@ Gerawat akan dibantu seorang timbalan menterinya iaitu Dato Rolland Duat Jubin y
 
 
 ---
+### Tiong harap Henry bertenang, pertimbang semula peletakan jawatan
+
+*2026-12-28 09:27｜Madeline Dugat*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX2026-RK-2026-12-28T171851.400.png&q=75"></div>
+
+KUCHING, 28 Dis: Presiden Parti Demokratik Progresif (PDP), Datuk Seri Tiong King Sing berharap Datuk Henry Harry Jinep bertenang dan mempertimbangkan semula keputusannya meletakkan jawatan sebagai timbalan presiden parti itu.
+
+Tiong berkata, beliau kesal dengan keputusan berkenaan, namun berharap Henry memberi ruang kepada parti untuk meneliti langkah seterusnya.
+
+“Saya kesal Henry meletakkan jawatan sebagai timbalan presiden. Saya berharap beliau dapat bertenang dan mempertimbangkan semula keputusannya.
+
+“Selepas itu, kita akan melihat langkah seterusnya yang boleh diambil,” katanya.
+
+Beliau berkata demikian kepada pemberita selepas Mesyuarat Majlis Kepimpinan Tertinggi Gabungan Parti Sarawak (GPS) di Ibu Pejabat Parti Pesaka Bumiputera Bersatu (PBB), hari ini.
+
+Menurut Tiong, pejabat PDP telah menerima surat peletakan jawatan berkenaan dan perkara itu akan dibawa ke mesyuarat majlis tertinggi parti untuk perbincangan lanjut.
+
+Mengulas kedudukan Henry dalam pembentukan Kabinet Sarawak, beliau menjelaskan bahawa PDP sebelum ini telah mencadangkan nama Henry untuk mengisi jawatan menteri penuh.
+
+Katanya, cadangan itu selaras dengan permintaan PDP untuk mendapatkan satu jawatan menteri penuh dan dua jawatan timbalan menteri dalam barisan pentadbiran negeri.
+
+Bagaimanapun, Tiong menegaskan bahawa pelantikan anggota kabinet merupakan hak prerogatif Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg.
+
+“Henry Jinep telah dicadangkan untuk mengisi jawatan menteri penuh. Namun, Premier mempunyai hak untuk memilih individu yang difikirkan sesuai bagi mengisi jawatan berkenaan dan kita perlu menghormati keputusan yang telah dibuat,” ujarnya.
+
+Dalam pada itu, Tiong berkata, PDP perlu mengambil kira kedudukan parti yang mempunyai enam kerusi Dewan Undangan Negeri (DUN), dengan lima wakil berada di peringkat negeri selepas beliau berkhidmat di peringkat Persekutuan.
+
+Menurutnya, parti itu menerima tiga jawatan dalam barisan Kabinet Sarawak, bersamaan kira-kira 50 peratus daripada jumlah wakil DUN PDP.
+
+Mengulas kemungkinan berlaku pergolakan dalaman susulan peletakan jawatan Henry, Tiong menafikan perkara itu dan menegaskan tiada konflik dalam parti.
+
+Beliau turut mengingatkan bahawa Henry masih memegang jawatan timbalan menteri dan boleh meneruskan tanggungjawab dalam pentadbiran kerajaan negeri.
+
+Terdahulu, Henry mengumumkan peletakan jawatannya sebagai Timbalan Presiden PDP susulan pengumuman barisan Kabinet Sarawak bagi penggal 2026–2030.-TVS
+
+
+---
 ### Ibrahim Baki dahului senarai Istiadat Angkat Sumpah Kabinet Sarawak
 
 *2026-12-28 05:13｜Luqman Muhammad*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-28-at-1.07.02-PM-2.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-1.07.02-PM-2.jpeg?w=800&ssl=1&quality=75"></div>
 
 KUCHING, 28 Dis: Ahli Dewan Undangan Negeri (ADUN) Satok, Datuk Ibrahim Baki mendahului istiadat pengurniaan surat pelantikan dan angkat sumpah Ahli Majlis Mesyuarat Kerajaan Negeri dan Timbalan Menteri Sarawak apabila mengangkat sumpah sebagai Menteri II Tenaga dan Ekonomi Baharu.
 
@@ -257,40 +295,6 @@ Istiadat seterusnya menyaksikan seramai 33 Timbalan Menteri mengangkat sumpah ja
 Istiadat berkenaan menandakan penyempurnaan proses pelantikan barisan baharu Kabinet Sarawak bagi penggal pentadbiran akan datang.
 
 Turut hadir isteri Tun Wan Junaidi, Toh Puan Datuk Patinggi Fauziah Mohd Sanusi, anakanda kepada Premier Sarawak, Dayang Norjihan serta dif-dif kenamaan yang lain.
-
-
----
-### Limbang sasar hampir dua juta pengunjung tahun ini
-
-*2026-12-28 02:42｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FIMG20261226221945_01.jpg.jpeg&q=75"></div>
-
-LIMBANG, 28 Dis: Limbang dijangka merekodkan kehadiran hampir dua juta pengunjung tahun ini menerusi dua pintu masuk utama iaitu Pandaruan dan Tedungan serta laluan udara, sekali gus menjadikan daerah itu antara penyumbang penting kepada kemasukan pelancong ke Sarawak.
-
-Ahli Dewan Undangan Negeri (ADUN) Bukit Kota, Datuk Dr Abdul Rahman Ismail berkata, kedudukan strategik Limbang yang terletak di laluan antara Malaysia, Brunei Darussalam dan Sabah memberikan kelebihan kepada daerah itu untuk berkembang sebagai destinasi pelancongan serantau.
-
-Menurutnya, Limbang mempunyai pelbagai produk pelancongan menarik yang berpotensi diketengahkan bagi menarik lebih ramai pelancong domestik dan antarabangsa.
-
-“Ini merupakan satu perkembangan yang sangat baik kerana pertubuhan bukan kerajaan (NGO) turut memainkan peranan dalam membantu mempergiat sektor pelancongan di Limbang.
-
-“Kita berharap lebih banyak pihak tampil mempromosikan Limbang sebagai destinasi pelancongan kerana daerah ini mempunyai banyak produk menarik untuk diketengahkan,” katanya.
-
-Beliau berkata demikian ketika ditemui media pada Malam Kebudayaan Trip Border Borneo yang diadakan bagi meraikan kehadiran 20 pelancong dari Melaka dan Negeri Sembilan, malam tadi.
-
-Turut hadir ialah Pengurus Stesen RTM Limbang, Idzham Hadi Sidik serta Pengerusi Kelab Zumba Padang Limbang, Julia Ali.
-
-Antara produk pelancongan yang menjadi tarikan di Limbang termasuk Esplanade Limbang, Lumpur Bebuak, Jeti Santaba dan Taman Tasik Bukit Mas, selain kraftangan, tenunan tradisional serta pelbagai makanan tempatan.
-
-Dr Abdul Rahman berkata, penglibatan NGO dalam menganjurkan aktiviti dan pakej pelancongan seumpama itu merupakan satu perkembangan positif yang mampu membantu memperluas promosi serta merancakkan industri pelancongan tempatan.
-
-Dalam masa sama, beliau menggalakkan masyarakat setempat agar sentiasa bersedia menerima kehadiran pelancong dengan mengamalkan budaya sopan santun serta menawarkan perkhidmatan dan produk tempatan yang berkualiti.
-
-Katanya, perkembangan sektor pelancongan bukan sahaja meningkatkan daya tarikan Limbang, malah berpotensi memberikan limpahan ekonomi kepada penduduk setempat, khususnya pengusaha kraftangan, makanan dan perkhidmatan pelancongan.
-
-Beliau optimis sektor pelancongan Limbang akan terus berkembang menjelang 2027 menerusi usaha promosi berterusan serta kerjasama erat semua pihak.
-
-Sementara itu, rombongan seramai 20 pelancong dari Melaka dan Negeri Sembilan, termasuk seorang pelancong warga Thailand, berpeluang mengunjungi beberapa destinasi menarik di Limbang, Brunei Darussalam dan Labuan sepanjang program lawatan selama lima hari itu.-TVS
 
 
 ---

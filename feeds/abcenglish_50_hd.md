@@ -2,7 +2,7 @@
 
 *2026-12-28 15:30｜Brad Ryan*
 
-Donald Trump says the US will carry out a "crippling, devastating and overwhelming attack" on Cuba if it attempts to retaliate against Monday's strike on its capital, Havana.
+The US president accuses Cuba of posing a direct threat to the US and claims "something would have happened" if he had not authorised a strike on its capital, Havana.
 
 標籤：War、World Politics
 

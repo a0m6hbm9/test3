@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T15:41:22+00:00</updated>
+  <updated>2026-12-28T17:05:14+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,24 +11,34 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o</id>
+    <title>'It's bombs, not thunder': Cubans at home and abroad react</title>
+    <updated>2026-12-28T16:53:59+00:00</updated>
+    <content type="html"><![CDATA[<p>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o"/>
+    <summary>The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.</summary>
+    <published>2026-12-28T16:53:59+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo</id>
     <title>What we know so far about US attack on Cuba</title>
-    <updated>2026-12-28T14:23:43+00:00</updated>
+    <updated>2026-12-28T16:36:02+00:00</updated>
     <content type="html"><![CDATA[<p>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"/>
     <summary>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</summary>
-    <published>2026-12-28T14:23:43+00:00</published>
+    <published>2026-12-28T16:36:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1wweylqrpvo</id>
-    <title>UK 'concerned' after US military strike on Cuba</title>
-    <updated>2026-12-28T15:34:05+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".
+    <id>https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o</id>
+    <title>Macron and UN say US strikes on Cuba violated international law</title>
+    <updated>2026-12-28T17:05:14+00:00</updated>
+    <content type="html"><![CDATA[<p>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1wweylqrpvo"/>
-    <summary>US President Donald Trump says Monday's strike on Havana was to destroy Cuba's "offensive drone and missile program".</summary>
-    <published>2026-12-28T15:34:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o"/>
+    <summary>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.</summary>
+    <published>2026-12-28T17:05:14+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
@@ -89,6 +99,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo"/>
     <summary>The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.</summary>
     <published>2026-12-28T14:16:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o</id>
+    <title>Brilliant Bedingham leaves England needing history</title>
+    <updated>2026-12-28T16:06:35+00:00</updated>
+    <content type="html"><![CDATA[<p>England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o"/>
+    <summary>England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.</summary>
+    <published>2026-12-28T16:06:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo</id>
@@ -182,13 +202,23 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o</id>
-    <title>Couple in Iran sign open letter appealing for help</title>
+    <title>British couple in Iran sign letter appealing for help</title>
     <updated>2026-12-28T14:25:12+00:00</updated>
     <content type="html"><![CDATA[<p>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"/>
     <summary>The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.</summary>
     <published>2026-12-28T14:25:12+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo</id>
+    <title>Horner in the running to be Ferrari team boss</title>
+    <updated>2026-12-28T16:25:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo"/>
+    <summary>Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.</summary>
+    <published>2026-12-28T16:25:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c94gg365ge5eo</id>
@@ -199,16 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c94gg365ge5eo"/>
     <summary>Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.</summary>
     <published>2026-12-28T12:02:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cqj9914kk88ko</id>
-    <title>Indian-administered Kashmir sees heaviest snowfall in a decade</title>
-    <updated>2026-12-28T10:32:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cqj9914kk88ko"/>
-    <summary>Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.</summary>
-    <published>2026-12-28T10:32:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yyewknr3go</id>
@@ -261,14 +281,24 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo</id>
-    <title>McNulty's Premier League half-term report: How have teams fared so far?</title>
-    <updated>2026-12-28T12:02:20+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.
+    <id>https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o</id>
+    <title>Anderson through but Self's dream run ends</title>
+    <updated>2026-12-28T16:22:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo"/>
-    <summary>BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.</summary>
-    <published>2026-12-28T12:02:20+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o"/>
+    <summary>Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.</summary>
+    <published>2026-12-28T16:22:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6700jl72718o</id>
+    <title>Sutton's predictions v superstar DJ Paul Oakenfold</title>
+    <updated>2026-12-28T16:21:26+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6700jl72718o"/>
+    <summary>BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.</summary>
+    <published>2026-12-28T16:21:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c3j448758708o</id>
@@ -281,13 +311,13 @@
     <published>2026-12-28T15:41:22+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo</id>
-    <title>Fishery Lane claims shock Welsh Grand National win</title>
-    <updated>2026-12-28T15:31:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o</id>
+    <title>Paul considering retirement after defeat by Doumbe</title>
+    <updated>2026-12-28T16:05:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo"/>
-    <summary>Outsider Fishery Lane wins the 2027 Welsh Grand National over the fences at Chepstow.</summary>
-    <published>2026-12-28T15:31:23+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o"/>
+    <summary>Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.</summary>
+    <published>2026-12-28T16:05:27+00:00</published>
   </entry>
 </feed>

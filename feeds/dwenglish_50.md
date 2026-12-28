@@ -1,3 +1,13 @@
+### Why Cuba's economy is collapsing
+
+*2026-12-28 16:33*
+
+Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.
+
+標籤：Business
+
+
+---
 ### Four Hills Tournament: Women jump for the first time
 
 *2026-12-28 15:25*
@@ -48,11 +58,11 @@ It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. 
 
 
 ---
-### Mada Masr case puts press freedom on trial in Egypt
+### Egypt: Mada Masr case highlights press freedom crackdown
 
 *2026-12-28 10:07*
 
-A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.
 
 標籤：World
 
@@ -188,16 +198,6 @@ After a street attack this week, Berlin police are investigating a second homoph
 
 
 ---
-### Kashmir: Srinagar sees heaviest snowfall in decades
-
-*2026-12-27 13:33*
-
-Victims were recorded in two separate incidents related to the extreme weather in Srinagar. This comes at a time when tourists flock to the region for New Year's celebrations.
-
-標籤：News
-
-
----
 ### Ukraine: Zelenskyy warns of large Russian strikes before New Year
 
 *2026-12-26 17:10*
@@ -218,11 +218,11 @@ Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on 
 
 
 ---
-### Far right in power: How Europe's parties compare to AfD
+### How Europe's far-right parties compare to Germany's hardline AfD
 
 *2026-12-26 10:58*
 
-The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?
+Far-right parties are gaining ground across Europe, with some already in government. What's driving their success, and how do they differ?
 
 標籤：World
 

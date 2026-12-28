@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T15:25:00+00:00</updated>
+  <updated>2026-12-28T16:33:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why Cuba's economy is collapsing</title>
+    <updated>2026-12-28T16:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.</summary>
+    <category term="Business"/>
+    <published>2026-12-28T16:33:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf</id>
     <title>Four Hills Tournament: Women jump for the first time</title>
@@ -66,13 +77,13 @@
     <published>2026-12-28T10:14:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf</id>
-    <title>Mada Masr case puts press freedom on trial in Egypt</title>
+    <id>https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf</id>
+    <title>Egypt: Mada Masr case highlights press freedom crackdown</title>
     <updated>2026-12-28T10:07:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.
+    <content type="html"><![CDATA[<p>Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.
 </p>]]></content>
-    <link href="https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.</summary>
+    <link href="https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure.</summary>
     <category term="World"/>
     <published>2026-12-28T10:07:00+00:00</published>
   </entry>
@@ -220,17 +231,6 @@
     <published>2026-12-27T13:53:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf</id>
-    <title>Kashmir: Srinagar sees heaviest snowfall in decades</title>
-    <updated>2026-12-27T13:33:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Victims were recorded in two separate incidents related to the extreme weather in Srinagar. This comes at a time when tourists flock to the region for New Year's celebrations.
-</p>]]></content>
-    <link href="https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Victims were recorded in two separate incidents related to the extreme weather in Srinagar. This comes at a time when tourists flock to the region for New Year's celebrations.</summary>
-    <category term="News"/>
-    <published>2026-12-27T13:33:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine: Zelenskyy warns of large Russian strikes before New Year</title>
     <updated>2026-12-26T17:10:00+00:00</updated>
@@ -253,13 +253,13 @@
     <published>2026-12-26T16:03:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf</id>
-    <title>Far right in power: How Europe's parties compare to AfD</title>
+    <id>https://www.dw.com/en/how-europe-s-far-right-parties-compare-to-germany-s-hardline-afd/a-80272507?maca=en-rss-en-all-1573-rdf</id>
+    <title>How Europe's far-right parties compare to Germany's hardline AfD</title>
     <updated>2026-12-26T10:58:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?
+    <content type="html"><![CDATA[<p>Far-right parties are gaining ground across Europe, with some already in government. What's driving their success, and how do they differ?
 </p>]]></content>
-    <link href="https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?</summary>
+    <link href="https://www.dw.com/en/how-europe-s-far-right-parties-compare-to-germany-s-hardline-afd/a-80272507?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Far-right parties are gaining ground across Europe, with some already in government. What's driving their success, and how do they differ?</summary>
     <category term="World"/>
     <published>2026-12-26T10:58:00+00:00</published>
   </entry>
