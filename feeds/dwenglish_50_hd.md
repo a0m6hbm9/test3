@@ -1,3 +1,13 @@
+### Are Kurdish gains unraveling across the Middle East?
+
+*2026-12-28 10:14*
+
+It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.
+
+標籤：World
+
+
+---
 ### Mada Masr case puts press freedom on trial in Egypt
 
 *2026-12-28 10:07*
@@ -38,11 +48,11 @@ The US president said he had ordered a "precision strike" against Cuba to destro
 
 
 ---
-### Germany news: Job market faces 'lackluster' 2027
+### Germany news: Arms exports hit record high in 2026
 
 *2026-12-28 07:41*
 
-Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.
+Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.
 
 標籤：News
 
@@ -183,16 +193,6 @@ Another protest against the new Israeli government has turned violent, with seve
 *2026-12-27 06:17*
 
 In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.
-
-標籤：News
-
-
----
-### India news: Texas couple held over child sexual abuse
-
-*2026-12-27 05:54*
-
-The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.
 
 標籤：News
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-28T10:07:00+00:00</updated>
+  <updated>2026-12-28T10:14:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf</id>
+    <title>Are Kurdish gains unraveling across the Middle East?</title>
+    <updated>2026-12-28T10:14:00+00:00</updated>
+    <content type="html"><![CDATA[<p>It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.
+</p>]]></content>
+    <link href="https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf"/>
+    <summary>It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.</summary>
+    <category term="World"/>
+    <published>2026-12-28T10:14:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf</id>
     <title>Mada Masr case puts press freedom on trial in Egypt</title>
@@ -55,13 +66,13 @@
     <published>2026-12-28T08:42:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf</id>
-    <title>Germany news: Job market faces 'lackluster' 2027</title>
+    <id>https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Arms exports hit record high in 2026</title>
     <updated>2026-12-28T07:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.
+    <content type="html"><![CDATA[<p>Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.
 </p>]]></content>
-    <link href="https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.</summary>
+    <link href="https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.</summary>
     <category term="News"/>
     <published>2026-12-28T07:41:00+00:00</published>
   </entry>
@@ -218,17 +229,6 @@
     <summary>In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.</summary>
     <category term="News"/>
     <published>2026-12-27T06:17:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf</id>
-    <title>India news: Texas couple held over child sexual abuse</title>
-    <updated>2026-12-27T05:54:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.</summary>
-    <category term="News"/>
-    <published>2026-12-27T05:54:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf</id>

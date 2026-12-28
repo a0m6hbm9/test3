@@ -1,6 +1,6 @@
 ### 特朗普稱美軍「精準攻擊」哈瓦那設施 古巴斥「違反國際法」
 
-*2026-12-28 07:24｜更新：2026-12-28 10:11*
+*2026-12-28 07:24｜更新：2026-12-28 10:24*
 
 特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。
 
@@ -79,6 +79,22 @@ BBC駐古巴記者威爾·格蘭特（Will Grant）
 這一刻——以及當前的衝突——與解凍相去甚遠，對於大多數古巴人來說，今天的解凍似乎已經是上輩子的事了。
 
 當他們開始得知這個消息時，他們的恐懼將會進一步升級。
+
+BBC國際媒體觀察部（BBC Monitoring）拉丁美洲專家帕斯卡・弗萊徹（Pascal Fletcher）
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fa84/live/d046d150-02a8-11f2-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日清晨，古巴哈瓦那，在傳出美方發動攻擊後，車輛行駛在哈瓦那港的一條道路上</em></p>
+
+古巴官媒在最初的新聞報導中，竟引用美國總統特朗普的說法作為消息來源，這顯示古巴政府對此感到相當錯愕。
+
+然而，此事具有明確的歷史意義——這似乎是自1961年美國中央情報局（CIA）支持的「豬灣事件」（Bay of Pigs invasion）以來，美國首次直接攻擊古巴領土。
+
+網路上流傳著據信由古巴一般民眾拍攝的影片，畫面顯示哈瓦那港口一帶出現閃光，並伴隨著劇烈的爆炸。
+
+不過，古巴政府或軍方尚未針對此次攻擊造成的影響，立即發表任何聲明。
+
+古巴的反應預料將充滿憤怒與激憤，並將試圖爭取國際社會對美國此舉的譴責。
+
+古巴官媒目前已廣泛引用伊朗、俄羅斯及中國政府的批評，同時也納入了美國國內部分政治人物早先發出的抨擊聲浪。
 
 美國官員向BBC的美國媒體合作夥伴哥倫比亞廣播公司（CBS）表示，針對古巴的軍事行動於星期一美國東部時間02:00（格林尼治標準時間07:00）展開，擊中了四個倉庫單位。
 
@@ -534,6 +550,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 中共十八大以來，全國紀檢監察機關累計立案810.5萬件，處分792.2萬人，包括963名中管幹部。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 隨着2027年下半年中共二十一大臨近，反腐被放在下一輪最高層人事布局的背景下理解。習近平屆時預計將尋求第四個五年任期，如何在維持個人權力主導地位的同時安排下一代官員，將成為觀察中國政治走向的重要切入點。
@@ -634,6 +652,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 
 彈道導彈以火箭推進，在下降過程中速度極快；巡航導彈則由噴射引擎推動，通常以較低高度飛行。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
 俄羅斯布良斯克州州長葉戈爾·科瓦爾丘克（Egor Kovalchuk）表示，導彈擊中卡拉齊夫，造成三人受傷，並損毀建築物及民用基礎設施。他沒有提及該工廠。
 
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pvq5bj.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：關於烏克蘭新型彈道導彈，我們已知道什麼？（英語影片）</em></p>
@@ -691,6 +711,8 @@ NeeDoh英國分銷商Bigjigs Toys的營運總監薩姆·愛爾蘭（Sam Ireland�
 查謨和克什米爾（Jammu and Kashmir）首席部長奧馬爾·阿卜杜拉（Omar Abdullah）週六向記者表示：「在索納馬爾格（Sonamarg）(積雪接近9英尺），我們很可能從未見過12月有如此大的降雪量。」
 
 拉達克（Ladakh）及喜馬偕爾邦（Himachal Pradesh）部分高海拔地區亦錄得大雪。區內已通報十多宗雪崩及山體滑坡，當局因此發出警報。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 喜馬拉雅山脈西部所有12宗與山體滑坡及雪崩有關的死亡個案，均在過去48小時內通報。
 
@@ -860,6 +882,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 記者會由東德電視台現場直播，消息迅速傳遍東西德。當有人問他，民眾何時可以開始申請前往西德時，他翻查手上的文件，隨即脫口而出：「Unverzüglich」——「立即」。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
 <div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月10日，位於新加坡海洋金融中心的數據中心公司超速國際（Megaspeed）辦公室內，其標誌出現在照片中</em></p>
 
 不久後，數以千計東德居民開始湧向邊境檢查站。
@@ -992,6 +1016,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 
 法院公開文件顯示，俄羅斯聯邦安全局（FSB）濱海邊疆區邊防部門在網絡監察期間發現影片，隨後將材料移交檢察機關。法院委託符拉迪沃斯托克國立大學的專家分析，認為影片傳播對俄羅斯人的負面刻板印象，並試圖透過歷史領土問題激發中國人的民族情緒。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
+
 男子在庭上承認違規並表示悔意，但強調自己只是引用歷史資料，並尊重俄羅斯法律。法院將其認錯及悔意列為從輕處罰因素。
 
 值得注意的是，影片並非發布於俄羅斯社交平台，而是在中國廣泛使用的微信。微信既是私人通訊及熟人社交工具，也設有公開發布內容的功能。法院文件指出，涉案影片可供不特定人數觀看，因此認定其屬於公開傳播，而非私人通訊。
@@ -1067,6 +1093,8 @@ BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會
 這些困境在韓國已愈來愈普遍。自2018年以來，供應傳統韓國料理的餐廳佔比逐年下降。儘管韓式餐廳仍佔全國食肆的大多數，但日式餐廳和漢堡店正日益興盛。去年，至少有7,000家韓式餐廳結業。
 
 酸辣的泡菜、色彩繽紛的韓式拌飯，以及鮮嫩多汁的韓式烤肉，憑藉韓劇和Netflix《黑白大廚》等節目風靡全球，但在韓國本土，情況卻截然不同。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F200f%2Flive%2Fe2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg.webp&q=75"></div><p align="center"><em>美國總統唐納德·特朗普在平安夜，於加州棕櫚灘的海湖莊園透過視像通話與美軍人員交談（24/12/2026）</em></p>
 
 數十年的經濟增長重塑了韓國的餐飲業，也令那些塑造韓國飲食特色的獨特烹飪傳統愈來愈難以延續。
 
@@ -1669,8 +1697,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4e43/live/d76fb1e0-0299-11f2-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月28日，美國國防部長皮特·赫格塞斯表示，美軍F-35隱形戰機對古巴發動打擊後，位於哈瓦那的一座古巴海軍基地內，一個倉庫冒出滾滾濃煙。</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 

@@ -684,7 +684,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/28/128-7-45-58.png?w=800&ssl=1&quality=45"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/228-16-54-54.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/228-16-54-54.png?w=800&ssl=1&quality=70"></div>
 
 標籤：富国岛：2027年APEC领导人会议周举办地
 
@@ -760,7 +760,7 @@
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/228-16-54-54.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/228-16-54-54.png?w=800&ssl=1&quality=70"></div>
 
 標籤：越南入境人员防疫规定
 
@@ -782,7 +782,7 @@
 
 顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。历史价值、社区文化与自然景观的交融塑造了独特魅力，为开发有深度的旅游产品提供了优势。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/20%281%29.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20(1).jpg</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/04/20%281%29.jpg"></div><p align="center"><em>20(1).jpg</em></p>
 
 <div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/202.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Festival Huế bốn mùa cùng nhiều chương trình nghệ thuật, trải nghiệm mới góp phần đưa di sản đến gần hơn với khách quốc tế và thế hệ trẻ.</em></p>
 
@@ -810,11 +810,11 @@
 
 这一方向要求深入研究各市场尤其是国际客源的需求与特点，打造契合细分市场的产品，提升旅游人力资源质量，同时为企业和社区共同参与创造条件。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/23/21088adddf1349ee8b2d6d4ca4ad180e.jpg?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/23/21088adddf1349ee8b2d6d4ca4ad180e.jpg"></div>
 
 宣传推广需突出重点，紧扣产品和目标市场，运用数据评估宣传推广成效，推进数字化转型与遗产数字化，以拓宽公众接触和体验顺化文化的渠道。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/12/04/avar-thanh.png?w=800&ssl=1&quality=75"></div><p align="center"><em>avar thanh</em></p>
+<div align="center"><img src="https://vnp.1cdn.vn/2026/12/04/avar-thanh.png"></div><p align="center"><em>avar thanh</em></p>
 
 顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。
 
@@ -1100,7 +1100,7 @@
 
 胡志明市文化与体育局代表在介绍自2026年11月20日起正式启动的该项宣传活动的意义时强调：“让胡志明市形象在纽约、墨尔本、柏林等国际大都市以及本市核心空间同步亮相，不仅是年底促进旅游消费的活动，更是胡志明市对外宣传与文化品牌推广战略中的具体举措。通过现代视觉语言和多触点传播方式，我们希望向国际友人介绍一个历史底蕴深厚、文化特色鲜明，同时又充满青春活力、富有创新精神和融入国际的胡志明市。”
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/26/426-10-9-15.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/26/426-10-9-15.png?w=800&ssl=1&quality=70"></div>
 
 该活动通过户外数字广告（DOOH）及程序化户外数字广告（Programmatic DOOH）系统，在美国、澳大利亚和德国三大重点市场展开。
 
@@ -1546,7 +1546,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/24/624-7-53-37.png?w=800&ssl=1&quality=45"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/228-16-54-54.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/28/228-16-54-54.png?w=800&ssl=1&quality=70"></div>
 
 標籤：安江省：集中资源推进服务APEC 2027的项目
 

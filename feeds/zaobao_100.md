@@ -1,3 +1,47 @@
+### 重返职场率回温 初级白领被裁找工压力仍大
+
+*2026-12-28 18:29｜郑智浩*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1132073451bc5d82fe340ff2ecb0d6d0ac3ddfcda598efb33e53feb3a9cbc15?w=800&ssl=1&quality=75"></div><p align="center"><em>我国裁员人数连续五季攀升，所幸PMET居民被裁半年内找到工作的重返职场率有回温，今年第三季是57.2%，同比多了2.9个百分点，也比上季多。 （示意图／何家俊摄）</em></p>
+
+25岁的软件工程师陈淑恩（化名）的职业生涯刚起步，却因公司重组失去了第一份全职工作。
+
+对这名年轻的白领人而言，失业不仅带来经济压力，也担心很难找到下一份工作。
+
+陈淑恩接受《联合早报》电邮采访时说，她主要通过职场社交平台领英找工作。求职初期，她闯过一家公司的三轮面试，最终却没录用她。“本来期待很快就能收到录用通知，不必失业太久，因此得知落选时很难过。”
+
+密集求职三个月，虽获得数个面试机会，却迟迟未有着落，陈淑恩的信心逐渐动摇。她于是决定寻求职业辅导，并靠规律作息和适时休息来调整心态。
+
+今年6月底，她终于获一家公司聘为软件工程高级专员，待遇也有提高。经历裁员，她更重视学习机会，也意识到不能等到失业才留意就业市场，须及早规划职涯。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/df124a48b129b4ca620bc4d66f9faef4635401742dffc3475c8faad67d2adef5?w=800&ssl=1&quality=75"></div><p align="center"><em>10年职场风向变 白领PMET饭碗难保？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e?w=800&ssl=1&quality=75"></div><p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em></p>
+
+我国裁员人数连续五季攀升 ，但专业人员、经理、执行人员及技师（PMET），也就是俗称白领的居民被裁半年内重返职场的比率有回温，今年第三季是57.2%，同比多了2.9个百分点，也比上季多。纵观10年，这一数据多在五至七成之间波动。
+
+今年9月，每名失业者对应1.44个职位空缺，显示劳动市场仍有工位待补。不过，像陈淑恩这样的初级PMET，正面临越来越大的求职压力，职位空缺三个月减少1700个，至9月份的共3万个。
+
+据新加坡国立大学商学院策略与政策系讲师徐乐博士研判，未来一两年的失业或裁员趋势将持续走高。学校和培训机构还在摸清市场需求、设置课程，现有PMET的技能可能无法满足AI时代新需求，形成技能错位。
+
+至于有职缺却不补人的现象，徐乐说，雇主不想轻易承担风险，过去没AI只能硬着头皮请人，如今老员工可用AI提高生产力暂时顶上，直到雇主找到合适的新人。
+
+根据世界经济论坛发布的《2027年未来就业报告》，雇主预计到2032年，全球新增2亿1700万个岗位，但同时有1亿2800万个岗位消失，而AI是岗位创造和流失的重要因素。
+
+报告也说，从事需求萎缩岗位的员工，转向需求增长岗位的途径有限。到2032年近三分之二的员工须接受培训，但其中14%难获得相关资源。
+
+全国职工总会助理秘书长郑德源说，不少经济体都面临科技变革、地缘政治与经济格局日益碎片化等因素带来的冲击，新加坡也不例外。
+
+他指出，劳动市场虽持续创造就业机会，挑战在于新岗位是否符合被裁员工的技能、经验和薪资期望。职总将通过就业与职能培训中心（e2i）提供职业指导、职位配对和转职支援，职总恒习也提供培训课程，帮助员工掌握新技能。
+
+郑德源说，雇主也须承担更大责任，在引进科技的同时重新设计工作、提升员工技能，协助他们转向更高价值的岗位，并在转型初期就与员工和工会沟通，不把裁员视为首选。
+
+点击查看《联合早报》互动新闻“ 10年职场风向转变 白领饭碗哪儿去了？ ”。
+
+標籤：裁员、人力部、职场
+
+
+---
 ### 安微尼亚山医院网安事件 约1万2300笔病人资料遭未授权访问
 
 *2026-12-28 18:09｜陈可扬*
@@ -14,7 +58,7 @@
 
 安微尼亚山医院上星期六（26日）首次在脸书发文披露这起网安事件，当时并未透露事件详情。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=800&ssl=1&quality=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院系统出现网安问题 院方正调查</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/656cb15438373d8f3cd41a9f7d4804481784d4d25cf44c5ae9d31158a806acd1?w=800&ssl=1&quality=75"></div><p align="center"><em>两个月逾30家公司机构遭网袭 我国提高警戒 个资保护委会加强执法</em></p>
 
@@ -30,7 +74,7 @@
 
 社会政策统筹部长兼保健卫生部长王乙康当时指出，尚无证据显示相关资料遭窜改、损坏、下载或窃取外传，当局也未收到任何勒索要求，事件可能是利用人工智能工具寻找系统漏洞的伺机攻击。
 
-標籤：安微尼亚山医院、网络安全
+標籤：安微尼亚山医院、网络安全、资料外泄、医院
 
 
 ---
@@ -50,7 +94,7 @@
 
 从身居管理要职到求职屡屡碰壁，赵进才的经历折射出当下一些白领的窘境。过去10年间，新加坡经历企业区域重组与人工智能（AI）普及等浪潮，专业人员、经理、执行人员及技师（PMET）愈发难以保住饭碗。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/879548bd10556483f04ed342f26bf9380282d15fc467c7df5b7bf673fb66927e?w=800&ssl=1&quality=75"></div><p align="center"><em>说法识法：收到离职协议别急签字 替代通知金非裁员补偿 裁员与解雇性质须分清</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9e7536a0e3231964ba2e38e8efa077452a564abea741bfd1051564251d70921?w=800&ssl=1&quality=75"></div><p align="center"><em>10年职场风向转变 白领饭碗哪儿去了?</em></p>
 
 人力部最新数据显示， 我国总裁员人数连续五季攀升，今年第三季达4890人 。其中，PMET占4260人或87.1%，正趋近2020年第三季、冠病疫情期间4550人的高点。
 
@@ -238,9 +282,9 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 记者同日上午11时走访裕廊坊分行时，发现分行尚未开门，门外已有十多名顾客排队等候。大部分顾客是前来办理日常银行业务，也有人看到新闻后，特地到场了解户头情况。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88&q=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b69126c93bb7cb694e45543cf0f5ce68fdd7de8d725c433801f9ed289abf5c88?w=800&ssl=1&quality=75"></div><p align="center"><em>马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad&q=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad?w=800&ssl=1&quality=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
 
 客户郑德顺（70岁，退休者）说，他将全部存款都存在马来亚银行。虽然没有接获银行通知，但看到新闻后，还是立即到银行的自动提款机查询余额，所幸存款没有减少。他说，自己在马来西亚还有家人，经常需要汇款，使用马来亚银行比较方便；因此，虽然担心日后再发生类似事件，他仍不打算换银行。
 
@@ -291,56 +335,6 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 在《防止骚扰法令》下，若蓄意传播带有威胁或侮辱性的信息，引起他人恐慌或焦虑，一旦罪成可被判罚款最高5000元。
 
 標籤：法庭新闻、种族歧视、儿童
-
-
----
-### 我国主导跨国执法行动 联手英泰起获1.27公吨大麻
-
-*2026-12-28 15:03｜姚进顺*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a37e9f443e6e49c4642e7e334f8599a5b0c45c077deee0f18fdc15763feb1272?w=800&ssl=1&quality=75"></div><p align="center"><em>今年1月3日，执法人员在巴西班让扫描站检查一个20英尺长的入境集装箱时，起获902包大麻，重约509公斤。 （中央肃毒局提供）</em></p>
-
-新加坡 中央肃毒局 主导一项跨国执法行动，联手英国和泰国执法机构重创一个 贩毒 网络，三国共起获约1.27公吨 大麻 ，七人在英国落网。
-
-落网者包括一名贩毒网络核心成员，他已在英国被判监九年。一家涉及非法出口 毒品 的泰国公司也已解散。
-
-中央肃毒局星期一（12月28日）发文告说，这项代号为“Operation Boreal”的跨国联合行动，源于今年初在巴西班让侦破的一起 毒品走私 案。
-
-参与行动的海外执法机构包括英国的内政部国际业务部门、边境部队和西米德兰兹区域有组织犯罪小组，以及泰国肃毒委员会办公室。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6bf331fa280baff5d4e708ba575fb1b9c4df0bd5d7be61a0d17775697840a57?w=800&ssl=1&quality=75"></div><p align="center"><em>当局在一个入境新加坡的20英尺集装箱中起获大麻。（中央肃毒局提供）</em></p>
-
-今年1月3日， 移民与关卡局 和肃毒局人员在巴西班让扫描站检查一个20英尺长的入境集装箱时， 起获902包大麻，重约509公斤 。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd96e8763a8534867313103009d276e715c7a83c07883c58a839ba29d93e2750?w=800&ssl=1&quality=75"></div><p align="center"><em>试图走私1407克海洛英入境 24岁马国男子大士关卡被捕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e17f00736f764d244290df01d9867ae05ed228318b8635cb11bcd95e8cc0c6db?w=800&ssl=1&quality=75"></div><p align="center"><em>巴西班让扫描站截获近400公斤大麻 藏乳胶手套箱拟经新加坡转运</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a61d7d385f6dceafb6969ad09c5d06a25a1d17eee6964433c82d143834d456f?w=800&ssl=1&quality=75"></div><p align="center"><em>肃毒局人员从集装箱内起获装有大麻的箱子。（中央肃毒局提供）</em></p>
-
-肃毒局调查后证实，这批大麻并非供应本地市场，而是经由新加坡转运往英国。肃毒局随即与英国执法机构展开跨境合作， 英国当局于2月25日截获另一个装有约412公斤大麻的集装箱 。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/327dfb837d3b374ed6109552ca9576e41d4dd17dff4492b3c795f436e9c45ed6?w=800&ssl=1&quality=75"></div><p align="center"><em>英国当局今年2月25日截获一个运往英国的集装箱，从中起获约412公斤大麻。（中央肃毒局提供）</em></p>
-
-英国执法人员随后展开行动，再起获一批大麻，并逮捕七人。英国当局目前也正采取行动，追讨犯罪所得。
-
-继英国当局展开执法行动后，肃毒局根据行动中掌握的情报和调查结果，继续追查这个贩毒网络的另一环，并将相关情报提供给泰国肃毒委员会办公室。
-
-泰国当局对一家当地出口商展开调查，揭发更多非法出口毒品的活动，于7月15日在林查班港（Laem Chabang Port）截获一批准备运往土耳其的货物。执法人员从中起获约350公斤大麻，毒品藏在多箱橡胶手套之间。
-
-泰国肃毒委员会办公室随后进一步追查涉及非法出口毒品的个人和企业。这家出口公司目前已解散，泰国当局仍在追查与公司有关联的人士。
-
-中央肃毒局副局长（行动）邓志雄指出，这次行动充分说明，各国执法机构坚定合作，能够有效打击跨国贩毒网络。
-
-他说，各国执法机构凭借迅速的行动、敏锐的侦查能力和密切的跨境协调，得以打击贩毒网络的多个环节，重创其运作。
-
-他也警告企图利用合法贸易、航运路线及新加坡四通八达的全球网络运毒的贩毒集团，新加坡绝不是它们运送毒品或从事犯罪活动的安全通道。
-
-他说：“如果你们企图利用新加坡跨境运毒，我们将循线追查，切断运毒路线，并与各国执法伙伴联手捣毁背后的贩毒网络。距离和国界都无法让你们逃避执法行动。”
-
-肃毒局说，随着各国继续调查，当局将在必要时为海外执法伙伴提供协助。
-
-標籤：民生民声、中央肃毒局、毒品、大麻、贩毒、毒品走私
 
 
 ---
@@ -606,6 +600,76 @@ AI代理近来也大规模被引进职场，白领首当其冲。徐乐说，AI�
 
 
 ---
+### 德国西部公寓楼爆炸倒塌 至少一死四伤
+
+*2026-12-28 18:35｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/128b989e31f74b9725baeb7a7658b4013ca8d2c6fcb000102bfd7c2077fd8884?w=800&ssl=1&quality=75"></div><p align="center"><em>12月28日，德国西部城市勒沃库森的一栋建筑在夜间倒塌，救援人员携搜救犬在废墟中搜寻幸存者。 （法新社）</em></p>
+
+德国西部一栋公寓楼星期一凌晨 发生爆炸后倒塌 ，造成至少一人死亡、四人受伤，另有多人失踪。救援人员仍在废墟中搜寻生还者。
+
+事故发生在北莱茵—威斯特法伦州勒沃库森市。当局说，爆炸原因仍在调查中。
+
+德国《图片报》报道，事发地点位于勒沃库森市的阿尔肯拉特区（Alkenrath）。附近居民听到一声巨响后，这栋四层楼高的公寓楼于星期一（12月28日）凌晨3时33分（新加坡时间上午10时33分）倒塌。
+
+当局说，这栋公寓楼登记在册的居民有15人，但尚不清楚事发时有多少人在楼内。
+
+约300名应急人员在现场参与救援，包括提供紧急心理辅导的人员。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a7097483e5c26801527c7bc351b7281abd6e0d5dc48624c892fc9550671e423b?w=800&ssl=1&quality=65"></div><p align="center"><em>纽约布鲁克林三层公寓倒塌 致至少1死10伤</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4fcb677bf8053533919af6c677687b288877022103a44359090a939bc6187ad4?w=800&ssl=1&quality=75"></div><p align="center"><em>加沙公寓楼深夜倒塌 至少20人死亡近100人受困废墟下</em></p>
+
+救援人员出动搜救犬，并用手和镐头挖掘废墟，搜寻生还者。当局也调来起重机，移走沉重的混凝土碎块。事发现场星期一上午仍不断冒烟，附近建筑内的居民已疏散。
+
+北莱茵－威斯特法伦州内政部长罗伊尔接受德国西部广播公司访问时说：“爆炸看来发生在楼上，而非楼下。”
+
+当地居民告诉德国西部广播公司，出事的公寓楼没有接驳燃气管道，采用的是区域集中供暖系统。
+
+標籤：德国、爆炸
+
+
+---
+### 俄罗斯谴责美国侵略古巴 警告美俄关系或受影响
+
+*2026-12-28 18:21｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯总统助理乌沙科夫批评美国对古巴的空袭是公然的侵略，称这可能影响到美俄关系。 （法新社）</em></p>
+
+俄罗斯 强烈谴责美国空袭盟友 古巴 ，指美方公然发动侵略，并警告此举可能影响美俄关系。莫斯科正评估局势，再决定如何回应。
+
+综合法新社、路透社和塔斯社报道，俄罗斯总统助理乌沙科夫星期一（12月28日）告诉俄罗斯国营媒体：“这是公然的侵略，完全是在没有受到任何挑衅的情况下发动的。”
+
+他另向记者表明：“我们谴责这一行径，并予以最坚决的谴责。”
+
+乌沙科夫说，美国袭击古巴可能“在一定程度上”影响美俄关系，但没有进一步说明。
+
+谈及俄方接下来将采取什么行动时，他说：“目前须先弄清楚事情的细节，我们的相关部门正在处理。之后，我们才会决定如何回应。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ee91cc9942af3a7862f0627457d43a2e61dcd4fe66548a700bc5d97f7837a288?w=800&ssl=1&quality=75"></div><p align="center"><em>美军出动F-35空袭古巴 暂无进一步打击计划</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1071019d330e25dd5515b2a5b1fc8cf067d1dae0274cb7212e368b429e295ec1?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴独裁政权不应继续存在</em></p>
+
+据俄罗斯媒体RBC报道，乌沙科夫也透露，俄方暂未安排与古巴领导层接触。
+
+俄罗斯外交部另发表声明，谴责美国的军事打击违反国际法，指华盛顿正在“破坏拉丁美洲的稳定与安全”。
+
+俄外交部指责美国企图“摧毁古巴现有的合法政治秩序”，因为古巴拒绝屈服于美方的最后通牒和霸权行径。
+
+俄方表示，愿意协助寻找和平解决冲突的办法。
+
+“我们呼吁立即重回政治和外交途径，避免局势进一步升级，并立即停止对哈瓦那的讹诈与挑衅。”
+
+俄罗斯和古巴自苏联时期结盟以来，一直保持密切的政治和经济关系。
+
+古巴外长罗德里格斯今年2月访问莫斯科，会见俄罗斯总统普京和外长拉夫罗夫。面对美国对古巴实施的石油封锁，俄罗斯随后以人道援助名义向古巴运送73万桶原油。
+
+俄罗斯副外长里亚布科夫4月访问哈瓦那时，形容俄古两国关系“特殊”，强调俄罗斯不会抛弃古巴。
+
+標籤：俄罗斯、古巴、美国、苏联
+
+
+---
 ### 美国冷战以来多次军事干预拉丁美洲
 
 *2026-12-28 18:14｜联合早报*
@@ -772,7 +836,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 “这是她为争取回国所做的最重要一次尝试，显然他们已竭尽全力阻止她。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356&q=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356?w=800&ssl=1&quality=70"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/80950db8bf4b2327a64cc6ff81bb1705bf872b9cdb1fd2bcf0d28a5deb2de364?w=800&ssl=1&quality=75"></div><p align="center"><em>哈西娜现身印孟边境 吁国际组织助她回国</em></p>
 
@@ -940,76 +1004,6 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 
 ---
-### 美军出动F-35空袭古巴 暂无进一步打击计划
-
-*2026-12-28 16:49｜联合早报*
-
-美国战争部长赫格塞斯透露，美军出动F-35战斗机空袭古巴，行动由美军南方司令部主导。据美国媒体报道，美方目前没有进一步发动袭击的计划。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=800&ssl=1&quality=75"></div>
-
-12月28日，古巴哈瓦那的一处古巴海军基地仓库冒出滚滚浓烟。此前，美军出动F-35战机对古巴实施打击。 （法新社）
-
-战争部长赫格塞斯透露，美军出动F-35战斗机空袭古巴，行动由美军南方司令部主导。据美国媒体报道，美方目前没有进一步发动袭击的计划。
-
-综合路透社和美联社报道，赫格塞斯星期一（12月28日）说，古巴一直在秘密采购、组装、储存和测试攻击型无人机。
-
-美国哥伦比亚广播公司（CBS）一名记者在社媒平台X说，消息人士称，美军于古巴时间凌晨3时（新加坡时间下午3时）展开空袭，击中首都哈瓦那四个仓库，目前没有进一步的打击计划。
-
-美国总统当天早些时候宣布，美军已摧毁哈瓦那港的军事设施和海军造船厂，旨在消除古巴的进攻型无人机和导弹计划。
-
-不过，美联社指出，目前尚不清楚古巴是否拥有这类武器研发计划。特朗普执政以来，美军官员也未曾公开强调古巴对美国构成的军事威胁。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
-
-美国会对古巴动武吗？五点看懂美古紧张局势
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e?w=800&ssl=1&quality=75"></div>
-
-古巴一再否认对美国构成威胁，暂未就美军发动空袭作出回应。
-
-標籤：古巴、美国、特朗普
-
-
----
-### 美国拟放宽对日韩武器出口管制
-
-*2026-12-28 15:34｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fba6522b14137bd60cc49447cfc670b960dba826e8478481adc3fa50b11b7cb7?w=800&ssl=1&quality=75"></div><p align="center"><em>11月18日，日本海上自卫队最上级护卫舰名取号停靠在日本横须贺海军基地。 （路透社）</em></p>
-
-美国国务院将简化向日本和韩国等可信赖盟友出口非敏感军事装备的程序，以促进造船等国防工业领域的合作。
-
-《日经亚洲》报道，美国负责政治军事事务的助理国务卿怀特（Fleet White）本月初发表演讲时说，着眼于加强与韩国的造船合作，华盛顿将在未来几个月公布修订后的出口管制条例。
-
-他说，美国政府也计划对部分出口许可证申请采取“原则上予以批准”的做法，并强调：“这是思维上的重大转变。”
-
-美国国务院一名官员告诉《日经亚洲》，新规也将适用于日本。
-
-这名官员说，改革将惠及美国所有盟友，尤其是那些投入资源加强自身防御能力、在美国的计划和行动中扮演关键角色或占据重要地理位置，或为美国经济安全作出贡献的盟友。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68ab32332d00b94c2b0d17ba02b6d27a774b9874dc18e1a1e025f701def45563?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜警告将日本远程武器部署地点列为打击目标</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f90a3dc5108dd7e46c45210fe3c0f7df350c8dd7da9cceb796cd9eb85fb5c01c?w=800&ssl=1&quality=75"></div><p align="center"><em>日本拟设国防工业支持机构 强化军备出口与技术发展</em></p>
-
-许多武器采用机密军事技术，美国一直严格管制武器出口，以防技术泄露给敌国。
-
-各国可通过美国的对外军售计划或直接商业销售计划采购武器。尽管美国正将重心转向耗时较短的直接销售，相关交易仍须遵守《国际武器贸易条例》（ITAR）。
-
-美国国务院正考虑制定一套机制，允许非敏感军事装备免办条例规定的出口许可证，以减轻美国和进口国的行政负担。
-
-美国国务院说，在截至今年9月的财政年里，国务院共审理约2万5000份出口许可证申请。通过缩小须严格审查的武器清单范围，部分国防装备可预先获准出口到可信赖的国家。
-
-韩国正推动与美国企业合作，韩国军工企业韩华集团已收购美国费城造船厂。韩国业界希望放宽贸易限制，进一步整合美韩供应链。
-
-美国正加速发展国防工业，以遏制中国的军事扩张。美国总统特朗普今年2月签署行政令，推出“美国优先武器转让战略”，鼓励与盟友联合研发军事装备。
-
-日本造船业也对美日合作寄予厚望。美国海军内部有人呼吁采用日本研发的新一代最上级护卫舰。若美日同意合作研发大型军舰，简化出口管制程序将有助于双方合作。
-
-標籤：美国、日本、韩国、武器、出口
-
-
----
 ### 2026年最后交易周首日亚太股市下跌 海指微涨0.04%
 
 *2026-12-28 17:56｜张仕婷*
@@ -1106,7 +1100,7 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 全球各地多个领域也正接连遭到网安袭击。《联合早报》带你一文看看近三个月主要的全球网安事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad&q=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad?w=800&ssl=1&quality=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c46b2131d04f85262fd49978f23858f9591f5abce026bc4d3ecbf394af89d6ef?w=800&ssl=1&quality=75"></div><p align="center"><em>渣打银行因“异常活动”中断数码银行服务 分析：中断持续情况极不寻常</em></p>
 
@@ -1238,39 +1232,41 @@ Axios取得的信息副本显示，美方已有推进谈判的方案，并准备
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F342b35aa911e370e45ec028ff4897785d52e2652c3164340570cf4395a198dad%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>本地银行的浮动利率房贷配套一般以三个月SORA为基准，再加上银行设定的利差来计算贷款利率。这一利率突破1.5%，意味着部分房贷借款人的利息负担将加重。 （邝启聪摄）</em></p>
 
-作为本地浮动利率房屋贷款主要参考指标的三个月 新元隔夜利率 （SORA）已突破1.5%，创15个月新高，这意味着部分房贷借款人的利息负担将加重。
+新加坡浮动利率房屋贷款主要参考指标，即三个月 新元隔夜利率 （SORA）已突破1.5%，创15个月新高，市面上房贷利率也已攀高，这意味着部分房贷借款人的利息负担将加重。
 
-新加坡金融管理局 星期一（12月28日）公布的数据显示，三个月复合新元隔夜利率上星期四（24日）进一步升至1.5462%。这一利率在上星期二（22日）首次突破1.5%。
+新加坡金融管理局 星期一（12月28日）公布的数据显示，三个月复合新元隔夜利率上星期四（24日）进一步升至1.5462%。这一利率在上星期二（22日）年内首次突破1.5%。
 
-三个月SORA今年先跌后升，年初报1.1797%，一路走低，在4月底跌至今年最低的1.0182%，随后震荡回升，并从8月中旬开始明显走高。
+三个月SORA今年先跌后升，年初报1.1797%，一路走低，在4月底跌至今年最低的1.0182%，随后震荡回升，并从8月中开始明显走高，进入第四季的升势加速。
 
-进入第四季，三个月SORA的升势加快，从10月初的约1.23%，升至11月初的约1.30%，12月初进一步升至约1.39%。
+与年初相比，三个月SORA上升约37个基点；与年内低点相比，则上升近53个基点，升幅约52%。
 
-与年初相比，三个月SORA已上升约37个基点，较年内低点则上升近53个基点，升幅约52%。
+本地银行的浮动利率房贷配套一般以三个月SORA为基准，再加上银行设定的利差来计算贷款利率。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67e9d8d7505da07e451088dda9b65ef8aec8b30b219b6e489330e233a73b8af4&q=75"></div><p align="center"><em>食品和服务价格上涨 11月核心通胀升至1.9%超预期</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1859ced1a38c1077fe6e2ddb41146f5b4f653377fcb82e4b391ee120b5db58a6&q=75"></div><p align="center"><em>美联储加息25基点明年或再加息 美元黄金亚太市场剧烈拉锯</em></p>
 
-SORA反映新元无抵押隔夜银行间借贷交易的成交利率，三个月复合SORA则反映过去三个月的隔夜利率走势，因此相较每日隔夜利率，波动较小。
+以一笔50万元、剩余还款期为25年的房贷为例，假设银行设定的利差为0.5个百分点，随着三个月SORA从今年低点回升至最新水平，房贷利率从约1.52%升至2.05%，每月还款额从约2004元增至2131元，即每月多约127元或6%。
 
-本地银行的浮动利率房贷配套一般以三个月SORA为基准，再加上银行设定的利差来计算贷款利率。
+根据房贷经纪公司Mortgagewise.sg的资料，50万元的组屋房贷再融资，市面上目前最低的固定利率配套，利率达到2.15%，但只有第一年为固定利率，之后与三个月SORA挂钩。若是首两年为固定利率，利率则超过2.3%。这明显高于9月时的房贷利率。
 
-以一笔50万元、剩余还款期为25年的房贷为例，假设银行设定的利差为0.5个百分点，随着三个月SORA从今年低点回升至最新水平，房贷利率从约1.52%升至2.05%，每月还款额从约2004元增至2131元，即每月多约127元。
+东方汇理财富管理亚洲首席策略师陈达德接受《联合早报》访问时说，上周三个月SORA升破1.5%，主要反映市场对美国加息预期的升温。
 
-华侨银行汇率及利率策略主管张淑娴此前接受《联合早报》访问时说，由于SORA与短期新元利率走高且逐步正常化，与SORA挂钩的浮动房贷或其他短期贷款成本预计将温和上行，不过，整体水平仍处于相对低位，不像美元利率那样大幅攀升。
+美国通货膨胀居高不下，促使 美国联邦储备局本月加息25个基点 ，并释放明年进一步加息的信号。美国最新公布的通胀数据进一步提高市场对加息的预期。
 
-美国通货膨胀居高不下，促使 美联储本月加息25个基点 ，并释放明年进一步加息的信号。美国最新公布的通胀数据进一步强化市场对加息的预期，11月个人消费支出（PCE）价格指数同比上升3.8%，剔除食品和能源价格的核心指数则同比上升3.4%，为三年来最高，远超美联储的2%通胀目标。
+芝加哥商品交易所的美联储观察工具显示，截至上星期三（23日），交易员预计美联储明年1月加息25个基点的概率约85%，3月再度加息的概率也超过五成。
 
-芝加哥商品交易所的美联储观察工具显示，截至上星期三（23日），交易员预计美联储明年1月加息25个基点的概率约为85%，3月再度加息的概率也超过五成。
+陈达德说，新加坡金管局通过汇率调控货币政策，本地利率很大程度上受全球利率走势，尤其是美国利率，以及国内流动资金情况和新元走势影响。
 
-新加坡金融管理局通过汇率调控货币政策，本地利率很大程度上受全球利率走势影响，尤其是美国利率。若美联储明年进一步加息，本地利率也可能面对更大的上行压力。
+上星期公布的数据显示， 本地11月核心通胀率升至1.9% ，高于市场预测的1.5%和10月的1.5%，不过，经济师普遍预计1月金管局会保持货币政策不变。
 
-上周公布的数据显示， 本地11月核心通胀率升至1.9% ，高于市场预测的1.5%和10月的1.5%，不过经济师普遍预计1月金管局会保持货币政策不变。
-
-花旗新加坡经济师吉伟正在报告中指出，新加坡经济各领域增长速度参差不齐，贸易相关指标表现强劲，但访客人数环比停滞不前，可能继续拖累零售和餐饮销售，房地产销售也在11月放缓，金管局应该不会倾向于在明年收紧货币政策。他预计金管局明年整年都维持现有政策不变。
+花旗新加坡经济师吉伟正在报告中指出，新加坡经济各领域增长速度参差不齐，贸易相关指标表现强劲，但访客人数环比停滞不前，可能继续拖累零售和餐饮销售，房地产销售也在11月放缓，金管局应该不会倾向于在明年收紧货币政策。他预计，金管局明年整年都维持现有政策不变。
 
 当美元利率走高，若新元汇率走势保持不变，投资者会要求新元提供更高回报率，即利率上涨。
+
+展望明年，陈达德预计，三个月SORA将在年中逼近2%。他认为，美联储1月会暂停加息，先评估12月加息的影响，之后在3月再加息25个基点。
+
+他说：“对于新加坡屋主来说，房贷利率快速下滑的日子可能已经过去了，不过，根据我们的基本预测，我们不会回到2023和2024年的高利率环境。” 2023年时的房贷利率一度达到4.5%至4.6%。
 
 標籤：利率、房贷、加息、新元隔夜利率、新加坡金融管理局、贷款
 
@@ -1399,6 +1395,34 @@ Grab也在上星期二（22日）通知用户，将从2027年起调高平台与�
 此前也有其他分析机构对康福德高的德士业务前景感到担忧，星展集团研究上个月就已将目标价从1.4元下调至1.3元，维持“持有”评级。
 
 標籤：康福德高、私召车、股票、股市
+
+
+---
+### 缅甸总统敏昂莱将访港两天 与李家超会面
+
+*2026-12-28 18:29｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7714b7c66d160a0ba7e61148edc2a0acb8b4bbab70a489e09e56f7ac480c2fd0?w=800&ssl=1&quality=75"></div><p align="center"><em>敏昂莱今年6月曾到中国与中国国家主席习近平会晤。中国是他出任总统后首批出访的亚洲国家之一。 （路透社）</em></p>
+
+缅甸 总统敏昂莱在广西桂林与 中国及东南亚多国领导人会晤后 ，将于星期二（12月29日）起对香港展开为期两天的正式访问。
+
+法新社报道，香港特区政府星期一（28日）发声明说，敏昂莱将于星期二抵港，香港行政长官李家超星期三（30日）将在礼宾府与他会面。
+
+敏昂莱此前抵达桂林，出席澜沧江—湄公河合作第五次领导人会议。中国高官以及泰国、柬埔寨、老挝和越南的政府首脑也出席会议。
+
+敏昂莱今年6月曾到中国与中国国家主席 习近平 会晤。中国是他出任总统后首批出访的亚洲国家之一。
+
+中国是缅甸最重要的盟友。敏昂莱2021年发动军事政变，推翻翁山淑枝领导的民选政府，导致缅甸陷入外交孤立，中国是此后少数一直与缅甸保持合作关系的国家之一。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8fa143f598f18566362da346ae08e158c784663a8b0772ee94eda1d9cea7b7e5?w=800&ssl=1&quality=75"></div><p align="center"><em>缅甸领导人敏昂莱明起访华 到桂林参加区域峰会</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b7b93557486d02d5712af54d12b82fc889234c7876d3634f917b984ffd9ca20?w=800&ssl=1&quality=75"></div><p align="center"><em>安华与敏昂莱通话 重申马国支持缅甸和平进程</em></p>
+
+缅甸虽因内战陷入严重贫困，却是全球主要稀土矿供应国之一。稀土是中国生产可再生能源技术设备不可或缺的原材料。
+
+缅甸也是中国“一带一路”倡议的重要一环。中国计划通过缅甸境内的铁路和油气管道，将西南内陆地区与印度洋连接起来。
+
+標籤：缅甸、香港、敏昂莱、中国、稀土
 
 
 ---
@@ -1671,28 +1695,6 @@ RTSO12月22日发文告说 ，预计明年2月开通的新柔地铁，单程车�
 这也是今年第二波撤勋行动，端姑慕力兹此前已撤销八人的勋衔，包括三名前酋长等人。
 
 標籤：马来西亚、森美兰
-
-
----
-### 安华将会见元首 媒体冒雨守候新山王宫
-
-*2026-12-28 11:29｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/70059dc6cea514f1bc1d21dce6e408fc1bdf0a5e22df2174c41f7bc842c59fcb?w=800&ssl=1&quality=75"></div>
-
-12月22日，安华改组内阁并撤换副首相后，在新内阁部长宣誓就职仪式结束后离开国家王宫。 （路透社）
-
-马来西亚首相安华预料星期一（12月28日）在柔佛新山巴西柏兰宜王宫觐见国家元首苏丹依布拉欣。据《东方日报》报道，约20名媒体人员自上午9时起守候在王宫主要入口外，密切关注动向。
-
-报道称，现场天色阴沉并下起细雨，媒体仍未撤离，王宫外围自早间起便成为焦点。
-
-安华星期天（27日）在脸书发文证实，他将入宫就当前政局提出建议并聆听谕令，同时重申内阁部长委任及解散国会须按《联邦宪法》程序，由首相提出建议，国家元首行使权力。
-
-此前，巫统兼国阵主席阿末扎希已于星期天率先到巴西柏兰宜王宫觐见元首。他会后透露，元首谕令保留国阵原有的副首相、部长及副部长职务，并指第16届全国大选最迟须于2027年6月举行。
-
-巫统与国阵12月21日宣布撤回对团结政府的支持，元首随后于24日据报谕令正副部长留任，以防政局陷入动荡。
-
-標籤：安华、马来西亚国家元首、巫统、国民阵线
 
 
 ---
@@ -2056,6 +2058,56 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 
 ---
+### 我国主导跨国执法行动 联手英泰起获1.27公吨大麻
+
+*2026-12-28 15:03｜姚进顺*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a37e9f443e6e49c4642e7e334f8599a5b0c45c077deee0f18fdc15763feb1272?w=800&ssl=1&quality=75"></div><p align="center"><em>今年1月3日，执法人员在巴西班让扫描站检查一个20英尺长的入境集装箱时，起获902包大麻，重约509公斤。 （中央肃毒局提供）</em></p>
+
+新加坡 中央肃毒局 主导一项跨国执法行动，联手英国和泰国执法机构重创一个 贩毒 网络，三国共起获约1.27公吨 大麻 ，七人在英国落网。
+
+落网者包括一名贩毒网络核心成员，他已在英国被判监九年。一家涉及非法出口 毒品 的泰国公司也已解散。
+
+中央肃毒局星期一（12月28日）发文告说，这项代号为“Operation Boreal”的跨国联合行动，源于今年初在巴西班让侦破的一起 毒品走私 案。
+
+参与行动的海外执法机构包括英国的内政部国际业务部门、边境部队和西米德兰兹区域有组织犯罪小组，以及泰国肃毒委员会办公室。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6bf331fa280baff5d4e708ba575fb1b9c4df0bd5d7be61a0d17775697840a57?w=800&ssl=1&quality=75"></div><p align="center"><em>当局在一个入境新加坡的20英尺集装箱中起获大麻。（中央肃毒局提供）</em></p>
+
+今年1月3日， 移民与关卡局 和肃毒局人员在巴西班让扫描站检查一个20英尺长的入境集装箱时， 起获902包大麻，重约509公斤 。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd96e8763a8534867313103009d276e715c7a83c07883c58a839ba29d93e2750?w=800&ssl=1&quality=75"></div><p align="center"><em>试图走私1407克海洛英入境 24岁马国男子大士关卡被捕</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e17f00736f764d244290df01d9867ae05ed228318b8635cb11bcd95e8cc0c6db?w=800&ssl=1&quality=75"></div><p align="center"><em>巴西班让扫描站截获近400公斤大麻 藏乳胶手套箱拟经新加坡转运</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4a61d7d385f6dceafb6969ad09c5d06a25a1d17eee6964433c82d143834d456f?w=800&ssl=1&quality=75"></div><p align="center"><em>肃毒局人员从集装箱内起获装有大麻的箱子。（中央肃毒局提供）</em></p>
+
+肃毒局调查后证实，这批大麻并非供应本地市场，而是经由新加坡转运往英国。肃毒局随即与英国执法机构展开跨境合作， 英国当局于2月25日截获另一个装有约412公斤大麻的集装箱 。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/327dfb837d3b374ed6109552ca9576e41d4dd17dff4492b3c795f436e9c45ed6?w=800&ssl=1&quality=75"></div><p align="center"><em>英国当局今年2月25日截获一个运往英国的集装箱，从中起获约412公斤大麻。（中央肃毒局提供）</em></p>
+
+英国执法人员随后展开行动，再起获一批大麻，并逮捕七人。英国当局目前也正采取行动，追讨犯罪所得。
+
+继英国当局展开执法行动后，肃毒局根据行动中掌握的情报和调查结果，继续追查这个贩毒网络的另一环，并将相关情报提供给泰国肃毒委员会办公室。
+
+泰国当局对一家当地出口商展开调查，揭发更多非法出口毒品的活动，于7月15日在林查班港（Laem Chabang Port）截获一批准备运往土耳其的货物。执法人员从中起获约350公斤大麻，毒品藏在多箱橡胶手套之间。
+
+泰国肃毒委员会办公室随后进一步追查涉及非法出口毒品的个人和企业。这家出口公司目前已解散，泰国当局仍在追查与公司有关联的人士。
+
+中央肃毒局副局长（行动）邓志雄指出，这次行动充分说明，各国执法机构坚定合作，能够有效打击跨国贩毒网络。
+
+他说，各国执法机构凭借迅速的行动、敏锐的侦查能力和密切的跨境协调，得以打击贩毒网络的多个环节，重创其运作。
+
+他也警告企图利用合法贸易、航运路线及新加坡四通八达的全球网络运毒的贩毒集团，新加坡绝不是它们运送毒品或从事犯罪活动的安全通道。
+
+他说：“如果你们企图利用新加坡跨境运毒，我们将循线追查，切断运毒路线，并与各国执法伙伴联手捣毁背后的贩毒网络。距离和国界都无法让你们逃避执法行动。”
+
+肃毒局说，随着各国继续调查，当局将在必要时为海外执法伙伴提供协助。
+
+標籤：民生民声、中央肃毒局、毒品、大麻、贩毒、毒品走私
+
+
+---
 ### 两电单车相撞 狮城女大生丧命
 
 *2026-12-28 14:57｜黄慧君*
@@ -2326,7 +2378,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-28 10:45｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/73ae0fccad9bdbaf76a1795948d8bafb5fdbc1c0a96b9885c90dfd4f900a57a0?w=800&ssl=1&quality=75"></div><p align="center"><em>家属透露，纳兰基利（图）最担心的就是儿子不会说话，而父子俩进行视频通话时，是孩子少有愿意开口说话的时候。 （家属提供、档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73ae0fccad9bdbaf76a1795948d8bafb5fdbc1c0a96b9885c90dfd4f900a57a0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>家属透露，纳兰基利（图）最担心的就是儿子不会说话，而父子俩进行视频通话时，是孩子少有愿意开口说话的时候。 （家属提供、档案照片）</em></p>
 
 在快速公路上连撞45车、遭警开枪制止后不治的40岁印度籍巴士司机纳兰基利，遗体已于上星期天（12月27日）被认领，预计星期一（28日）运返印度。
 
@@ -2338,9 +2390,9 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 这起事件发生在上星期三（23日） ，纳兰基利在快速公路上危险驾驶，造成45辆车受损、21人送院治疗。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9844da9e24398189447d699376a9d29904fed0a3df7c307d3266bfe9e19a8b0b?w=800&ssl=1&quality=75"></div><p align="center"><em>印度籍司机生前最挂心自闭症儿子 家属就事件请求公众原谅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9844da9e24398189447d699376a9d29904fed0a3df7c307d3266bfe9e19a8b0b&q=75"></div><p align="center"><em>印度籍司机生前最挂心自闭症儿子 家属就事件请求公众原谅</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185?w=800&ssl=1&quality=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F397aee15b0b8490a755e0d534053e2420e707b2ed22c21fdf6577ad1c0d69185&q=75"></div><p align="center"><em>快速公路上连撞45车巴士司机身份曝光 家属盼运遗体回乡</em></p>
 
 警方早前透露，纳兰基利持工作准证，2010年起在本地工作，受雇于YYX Transport，平日负责接送工人。
 
@@ -2360,7 +2412,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-28 10:30｜姚可嘉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4616db967c0bcb3d48fae87636937d6ee39bcc6e243816b5cb52cb91a2b2e4da?w=800&ssl=1&quality=75"></div><p align="center"><em>来自Sreenivasan Chambers LLC的高级律师斯尼华申（N Sreenivasan，中）、穆拉里（Muralli Rajaram，右）和沙迪亚（Sathya Narayanan，左）星期一（12月28日）代表超速国际出庭。 （唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4616db967c0bcb3d48fae87636937d6ee39bcc6e243816b5cb52cb91a2b2e4da%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>来自Sreenivasan Chambers LLC的高级律师斯尼华申（N Sreenivasan，中）、穆拉里（Muralli Rajaram，右）和沙迪亚（Sathya Narayanan，左）星期一（12月28日）代表超速国际出庭。 （唐家鸿摄）</em></p>
 
 涉嫌串谋转移价值超过1.6亿美元（约2.08亿新元）的服务器，超速国际被控上法庭。
 
@@ -2372,9 +2424,9 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 超速国际已聘请律师，律师星期一代表公司出庭，表示公司在平安夜才收到通知，目前仍需时间研读控状和接受指示，申请将案件展期八周。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27fc5bae7e3d196590ae8303643abbcf501df9a0f6fbda8403d807400a584e26?w=800&ssl=1&quality=75"></div><p align="center"><em>新加坡只是超速国际记账中心 尚穆根：参与业务环节完全合法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27fc5bae7e3d196590ae8303643abbcf501df9a0f6fbda8403d807400a584e26&q=75"></div><p align="center"><em>新加坡只是超速国际记账中心 尚穆根：参与业务环节完全合法</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece?w=800&ssl=1&quality=75"></div><p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faaee91fb1468ba429c3e89bf998a6e40f2dea7cd5efe7abcd84d43ea16301ece&q=75"></div><p align="center"><em>政府援引公司法 委派调查官彻查超速国际及三家企业</em></p>
 
 法官批准律师申请，案展明年2月22日再度过堂。
 
@@ -2400,7 +2452,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-28 10:30｜黄佳琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8b753114480ee07e3992596be619886ea8a38fb05fe1f931ecdce967d548488?w=800&ssl=1&quality=75"></div><p align="center"><em>当局会在沿路安装显眼的新限速标志，车内的智能行车器也会显示相关信息提醒驾车者。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8b753114480ee07e3992596be619886ea8a38fb05fe1f931ecdce967d548488%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>当局会在沿路安装显眼的新限速标志，车内的智能行车器也会显示相关信息提醒驾车者。 （吴先邦摄）</em></p>
 
 西海岸路部分路段的最高时速限制调低至50公里，以更好地保障道路使用者的安全。
 
@@ -2412,9 +2464,9 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 当局会在沿路安装显眼的新限速标志，车内的智能行车器也会显示相关信息提醒驾车者。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6?w=800&ssl=1&quality=75"></div><p align="center"><em>交警加强打击酒驾力度 明年3月起收紧酒测标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac5dd07b6fc3368c4e4d7bb15f223d8fe6a5a584e52e4816f5da2e9b7e3558e6&q=75"></div><p align="center"><em>交警加强打击酒驾力度 明年3月起收紧酒测标准</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe83b6021062f50e69b00f2f85256c996040f7fddad7dc1814db4f51e014284d?w=800&ssl=1&quality=75"></div><p align="center"><em>公路交通新法12月1日生效 开车蓄意伤人可坐牢15年 握手机即违法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe83b6021062f50e69b00f2f85256c996040f7fddad7dc1814db4f51e014284d&q=75"></div><p align="center"><em>公路交通新法12月1日生效 开车蓄意伤人可坐牢15年 握手机即违法</em></p>
 
 交通警察此前宣布，将从明年1月1日起收紧“驾驶者赏罚记分制”（Driver Improvement Points System），以加大对交通违规者的惩治力度。持有驾照超过一年的驾驶者，一旦在24个月内累积被记18分，驾照就会被吊销，吊销期也从更长的四个月起跳。
 
@@ -2428,7 +2480,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-28 09:12｜周岳翔*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c3225d4dbd5826e3e19c4f4588b05154ddc2ee26f7ee7ba0cace04a1961b542?w=800&ssl=1&quality=75"></div><p align="center"><em>郑蓓蓓今年11月在新加坡海洋生态馆完成终身大事，最令她难忘的是，证婚和婚礼致辞时，魔鬼鱼两度从上方游过。 （郑蓓蓓友人汤佳卫提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c3225d4dbd5826e3e19c4f4588b05154ddc2ee26f7ee7ba0cace04a1961b542%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>郑蓓蓓今年11月在新加坡海洋生态馆完成终身大事，最令她难忘的是，证婚和婚礼致辞时，魔鬼鱼两度从上方游过。 （郑蓓蓓友人汤佳卫提供）</em></p>
 
 别人办婚礼，宾客名单上少不了亲朋好友；35岁的郑蓓蓓办婚礼，还有一群不会说话的特殊“嘉宾”——她每天打交道的海洋生物。
 
@@ -2440,7 +2492,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 “能在我爱的人和动物围绕下结婚，真的再好不过了。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90aa70f0532aa2e649a45a5bd29a0b7c42cc84e182ff85aa80b2a47876e945ea?w=800&ssl=1&quality=75"></div><p align="center"><em>放下教鞭 六宝爸从零学编程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90aa70f0532aa2e649a45a5bd29a0b7c42cc84e182ff85aa80b2a47876e945ea&q=75"></div><p align="center"><em>放下教鞭 六宝爸从零学编程</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc96529269c430ebf9b221fff232d3880a006694ab9617681527e47a315d42d0&q=75"></div><p align="center"><em>构思网络约会保险产品 中四生创新赛夺双料奖项</em></p>
 
@@ -2464,7 +2516,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 *2026-12-28 05:00｜吴佳芸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffae497761e41e657ba7dfab109df77e327cfb8b65d636d67e18ecca966efb38?w=800&ssl=1&quality=75"></div><p align="center"><em>27岁回炉重造攻读计算机专业，学位到手后又熬过一年半的待业期，如今33岁的黄财杰是风图智能科技（Venti Technologies）的全栈软件工程师，参与开发自驾车的车队调度与管理系统。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fffae497761e41e657ba7dfab109df77e327cfb8b65d636d67e18ecca966efb38%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>27岁回炉重造攻读计算机专业，学位到手后又熬过一年半的待业期，如今33岁的黄财杰是风图智能科技（Venti Technologies）的全栈软件工程师，参与开发自驾车的车队调度与管理系统。 （吴先邦摄）</em></p>
 
 当过财务顾问、室内设计项目经理，黄财杰在27岁那年“灵光一现”，离职返校攻读计算机专业，希望转入科技领域。不料学位到手后，他在长达18个月的时间里向多家科技公司投递简历，却都石沉大海。
 
@@ -2476,9 +2528,9 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 回顾“来时路”，黄财杰笑说，自己对科技的热爱源自电脑游戏。“我休息日一半的时间都在打游戏、了解最新的科技，有一天我突然灵光一现：何尝不把科技变成我的主业？”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fbfe217dad7139f63851f215d216013e705d580730f493bd85d69a66acca954b?w=800&ssl=1&quality=75"></div><p align="center"><em>康福德高成立自驾培训学院 助德士司机转型掌握新技能</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffbfe217dad7139f63851f215d216013e705d580730f493bd85d69a66acca954b&q=75"></div><p align="center"><em>康福德高成立自驾培训学院 助德士司机转型掌握新技能</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b2b36ca4e30a4b0ce1c54f2677ee8006e3cb83d05f8d81529ebedba5d4a3bbb?w=800&ssl=1&quality=75"></div><p align="center"><em>Grab自驾车队半年内增至50辆 服务范围拟逐步扩大至其他地区</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b2b36ca4e30a4b0ce1c54f2677ee8006e3cb83d05f8d81529ebedba5d4a3bbb&q=75"></div><p align="center"><em>Grab自驾车队半年内增至50辆 服务范围拟逐步扩大至其他地区</em></p>
 
 可是生活远不如游戏简单，即使通过新加坡管理学院（SIM—UOL）考获伦敦大学计算机专业学士学位，求职时也屡次碰壁。
 
@@ -2486,7 +2538,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 他至今也会阅读各种技术论文和书籍，提高自己对自驾车的认知。“我会看关于亚马逊如何运作的文章，学习具体的算法，以及更多工作中可以用到的思路。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ce08bd0512bc34ce06764c7e4b8d60df98b33c46599776aed26d14efcee46c6?w=800&ssl=1&quality=75"></div><p align="center"><em>从电动车充电公司跨入自动驾驶科技行业，文远知行（WeRide）技术项目经理郑廷（28岁）一直痴迷于出行领域“尚未定型的事情”。非技术出身的他，在自驾巴士项目中发现，除了技术层面的知识，他也需要了解业内的监管要求，并参与日常运营工作。（吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ce08bd0512bc34ce06764c7e4b8d60df98b33c46599776aed26d14efcee46c6&q=75"></div><p align="center"><em>从电动车充电公司跨入自动驾驶科技行业，文远知行（WeRide）技术项目经理郑廷（28岁）一直痴迷于出行领域“尚未定型的事情”。非技术出身的他，在自驾巴士项目中发现，除了技术层面的知识，他也需要了解业内的监管要求，并参与日常运营工作。（吴先邦摄）</em></p>
 
 与黄财杰相反，28岁的郑廷在加入中国自动驾驶科技公司文远知行（WeRide）之前，没有任何技术背景。
 
@@ -2506,7 +2558,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 然而，新岗位涌现的同时，不免有人面临被时代淘汰的风险，如德士和私召车司机、货车司机和邮递员。 Grab 旗下学习与能力发展平台“GrabAcademy”至今已培训超过30名自驾车安全操作员，其中六人也是远程操控员，也有人已晋升至督导或培训员岗位。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5319f57fd8ae7c888fd8621ed1d5c0aac3c2e36b12b33f25c5d619f2fc814047?w=800&ssl=1&quality=75"></div><p align="center"><em>Grab旗下学习与能力发展平台“GrabAcademy”自去年起与文远知行合作，为Grab私召车司机或配送员提供自动驾驶相关培训。（Grab提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5319f57fd8ae7c888fd8621ed1d5c0aac3c2e36b12b33f25c5d619f2fc814047&q=75"></div><p align="center"><em>Grab旗下学习与能力发展平台“GrabAcademy”自去年起与文远知行合作，为Grab私召车司机或配送员提供自动驾驶相关培训。（Grab提供）</em></p>
 
 今年8月起在本地试行自驾物流车的新加坡邮政说，由于当前邮递员劳动力紧缺，自驾车能够与团队互补，还为员工带来提升技能的契机，让他们学会操作和监控车辆。“即使自驾车实现自动化运输，我们依然需要一线人员。”
 
@@ -2517,46 +2569,6 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 黄财杰则希望自动驾驶技术有一天可以“飞上天”，拓展至航空物流领域。
 
 標籤：自动驾驶、无人驾驶、人工智能、陆路交通管理局、Grab、康福德高
-
-
----
-### 马来亚银行新加坡分行发生网安事件 138名客户损失22万7000元
-
-*2026-12-28 00:29｜林伟杰*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1c8ad644c3ee89992c22f80e808b4e40ac4c11c9905e3d32eb4777ac52c0757%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来亚银行（新加坡）（Maybank Singapore）星期天（12月27日）在官网发布通告，透露正在处理一起影响旗下Maybank2u SG网上银行平台的网络安全事件。 （档案照片）</em></p>
-
-马来亚银行 新加坡分行的网上银行平台发生 网络安全 事件，有138名客户被转走共22万7000元存款，银行承诺将赔偿损失。
-
-马来亚银行（新加坡）（Maybank Singapore）星期天（12月27日）在官网发布通告，透露正在处理一起影响旗下Maybank2u SG网上银行平台的网络安全事件。这可能是在本地的银行第一次在网安事件中涉及金钱损失。
-
-这家银行的网上银行服务自星期五圣诞节（25日）起受影响，但手机银行应用服务、银行卡和自动提款机仍可正常使用。银行将在确保安全的前提下，尽快恢复受影响的服务。
-
-根据通告，银行是在星期四（24日）发现部分个人客户的账户出现异常活动和交易。银行立即采取预防措施，暂停网上银行平台的登入权限。
-
-银行也临时调整了所有个人和企业客户的转账限额，以加强快速转账、电汇、PayNow、PayNow跨境转账和扫码支付等线上转账方式的安全保障，并同时加强诈骗活动监测和安全监控。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a29469dc842dd72c1ceaeda24319c30c84f65006f43fbc0f12973aa383b9ad&q=75"></div><p align="center"><em>本地机构接连遭AI工具攻击 警方已掌握海外涉案者身份</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F15e8c462e4df3a9a9afb9a582ea256dcd16647f8389ee179bd0fd7ac0bd78cb1&q=75"></div><p align="center"><em>安微尼亚山医院系统出现网安问题 院方正调查</em></p>
-
-约有1160名客户受到未经授权的账户活动影响，其中138名客户的账户被转走总额达22万7000元的款项。
-
-银行已联系账户受影响的客户，并将赔偿他们的财务损失。银行也对服务中断给客户带来不便和忧虑深表歉意，强调保障客户的资金和信息安全是银行的首要任务。
-
-为进一步加强安全保障，银行接下来几天可能增设安全措施与验证措施，并会尽可能提前通知客户。
-
-在检讨安全防护措施的同时，银行也正与 新加坡金融管理局 、 新加坡网络安全局 和 新加坡警察部队 商讨并调查这起事件。
-
-银行提醒客户保持警惕，防范诈骗和冒充他人身份的行为，尤其要提防声称可协助恢复网上银行登入权限的信息。客户不应向任何人透露银行密码、个人识别码（PIN）或一次性密码（OTP），包括自称代表马来亚银行的人。
-
-客户如发现账户有可疑活动或需要协助，可拨打马来亚银行客户服务热线1800-6292265或+65-65335229（海外拨打）。
-
-金管局答复《联合早报》询问时说，已知晓新加坡马来亚银行发生的网络安全事件，并正密切跟进银行的调查进展、控制与补救措施，以及向受影响客户提供的援助。
-
-金管局强调，将继续与马来亚银行合作，以保障客户利益，并加强其银行服务的安全性与韧性。金管局已提醒所有金融机构采取预防措施防范类似攻击，并建议各机构保持高度警惕。
-
-標籤：网络安全、银行、网络攻击、马来亚银行
 
 
 ---
@@ -2944,6 +2956,76 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 
 ---
+### 美军出动F-35空袭古巴 暂无进一步打击计划
+
+*2026-12-28 16:49｜联合早报*
+
+美国战争部长赫格塞斯透露，美军出动F-35战斗机空袭古巴，行动由美军南方司令部主导。据美国媒体报道，美方目前没有进一步发动袭击的计划。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4181d8bca0a0bbb197f346f88125325f8bd31578d9d8a3554f14bcbebfc4bbfa?w=800&ssl=1&quality=75"></div>
+
+12月28日，古巴哈瓦那的一处古巴海军基地仓库冒出滚滚浓烟。此前，美军出动F-35战机对古巴实施打击。 （法新社）
+
+战争部长赫格塞斯透露，美军出动F-35战斗机空袭古巴，行动由美军南方司令部主导。据美国媒体报道，美方目前没有进一步发动袭击的计划。
+
+综合路透社和美联社报道，赫格塞斯星期一（12月28日）说，古巴一直在秘密采购、组装、储存和测试攻击型无人机。
+
+美国哥伦比亚广播公司（CBS）一名记者在社媒平台X说，消息人士称，美军于古巴时间凌晨3时（新加坡时间下午3时）展开空袭，击中首都哈瓦那四个仓库，目前没有进一步的打击计划。
+
+美国总统当天早些时候宣布，美军已摧毁哈瓦那港的军事设施和海军造船厂，旨在消除古巴的进攻型无人机和导弹计划。
+
+不过，美联社指出，目前尚不清楚古巴是否拥有这类武器研发计划。特朗普执政以来，美军官员也未曾公开强调古巴对美国构成的军事威胁。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/64c7f2b194e48c3ee886e394dc5a3d878bdef8b4f161a90988eadf2591f22fb4?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称美军精准打击古巴 摧毁军事设施</em></p>
+
+美国会对古巴动武吗？五点看懂美古紧张局势
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e?w=800&ssl=1&quality=75"></div>
+
+古巴一再否认对美国构成威胁，暂未就美军发动空袭作出回应。
+
+標籤：古巴、美国、特朗普
+
+
+---
+### 美国拟放宽对日韩武器出口管制
+
+*2026-12-28 15:34｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fba6522b14137bd60cc49447cfc670b960dba826e8478481adc3fa50b11b7cb7?w=800&ssl=1&quality=75"></div><p align="center"><em>11月18日，日本海上自卫队最上级护卫舰名取号停靠在日本横须贺海军基地。 （路透社）</em></p>
+
+美国国务院将简化向日本和韩国等可信赖盟友出口非敏感军事装备的程序，以促进造船等国防工业领域的合作。
+
+《日经亚洲》报道，美国负责政治军事事务的助理国务卿怀特（Fleet White）本月初发表演讲时说，着眼于加强与韩国的造船合作，华盛顿将在未来几个月公布修订后的出口管制条例。
+
+他说，美国政府也计划对部分出口许可证申请采取“原则上予以批准”的做法，并强调：“这是思维上的重大转变。”
+
+美国国务院一名官员告诉《日经亚洲》，新规也将适用于日本。
+
+这名官员说，改革将惠及美国所有盟友，尤其是那些投入资源加强自身防御能力、在美国的计划和行动中扮演关键角色或占据重要地理位置，或为美国经济安全作出贡献的盟友。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68ab32332d00b94c2b0d17ba02b6d27a774b9874dc18e1a1e025f701def45563?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜警告将日本远程武器部署地点列为打击目标</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f90a3dc5108dd7e46c45210fe3c0f7df350c8dd7da9cceb796cd9eb85fb5c01c?w=800&ssl=1&quality=75"></div><p align="center"><em>日本拟设国防工业支持机构 强化军备出口与技术发展</em></p>
+
+许多武器采用机密军事技术，美国一直严格管制武器出口，以防技术泄露给敌国。
+
+各国可通过美国的对外军售计划或直接商业销售计划采购武器。尽管美国正将重心转向耗时较短的直接销售，相关交易仍须遵守《国际武器贸易条例》（ITAR）。
+
+美国国务院正考虑制定一套机制，允许非敏感军事装备免办条例规定的出口许可证，以减轻美国和进口国的行政负担。
+
+美国国务院说，在截至今年9月的财政年里，国务院共审理约2万5000份出口许可证申请。通过缩小须严格审查的武器清单范围，部分国防装备可预先获准出口到可信赖的国家。
+
+韩国正推动与美国企业合作，韩国军工企业韩华集团已收购美国费城造船厂。韩国业界希望放宽贸易限制，进一步整合美韩供应链。
+
+美国正加速发展国防工业，以遏制中国的军事扩张。美国总统特朗普今年2月签署行政令，推出“美国优先武器转让战略”，鼓励与盟友联合研发军事装备。
+
+日本造船业也对美日合作寄予厚望。美国海军内部有人呼吁采用日本研发的新一代最上级护卫舰。若美日同意合作研发大型军舰，简化出口管制程序将有助于双方合作。
+
+標籤：美国、日本、韩国、武器、出口
+
+
+---
 ### 特朗普称美军精准打击古巴 摧毁军事设施
 
 *2026-12-28 15:26｜联合早报*
@@ -3042,7 +3124,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1d88347a822dde54faf5ea713d2b649bddf9b51905f2b7d11bfd13d8ec583ec4?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉流亡前总理动身前往印孟边境 数百支持者集结</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356&q=75"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aeda312ae655b9f6995de6b0019678a5146daf0deeb5a3b6901aff35f9d51356?w=800&ssl=1&quality=70"></div><p align="center"><em>孟加拉流亡前总理哈西娜重申将回国 政府斥政治作秀</em></p>
 
 孟加拉边防卫队官员说，当局已在贝纳波尔部署包括女警在内的逾1500名安保人员，以及一辆囚车。军方也在边境部署部队，现场可见坦克。
 
@@ -3106,7 +3188,7 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4c467451d35674e078d1ddae79605780ed99d2207e013fb0b85f4142bc8f78e?w=800&ssl=1&quality=75"></div><p align="center"><em>美国会对古巴动武吗？五点看懂美古紧张局势</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44?w=800&ssl=1&quality=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9c7c8dbb336e14fbc4da5b84b8a0dd772621bed02dbf16209626edb853200c44&q=75"></div><p align="center"><em>美军集结引发动武揣测 古巴誓言绝不投降</em></p>
 
 “古巴对美国不构成威胁，也永远不会构成威胁，正如古巴从未对世界上任何其他国家构成威胁一样。”
 
@@ -3231,67 +3313,3 @@ When Bruno gave Marcus the nod 👀 pic.twitter.com/34eEw8XDDE
 俄罗斯入侵乌克兰后，芬兰于2023年加入北约。今年已有多架与俄乌战争有关的无人机误闯芬兰境内。
 
 標籤：芬兰、俄罗斯、导弹、俄乌战争
-
-
----
-### 日本处决两死囚 其中一人杀害19名残障者
-
-*2026-12-28 11:08｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6d1aec3d864ef4158c656d0a72c7646447ad7dd7af6a20ea3307c64cd19c564?w=800&ssl=1&quality=75"></div><p align="center"><em>2016年7月27日，涉嫌在残障人士安养院持刀行凶的植松圣（Satoshi Uematsu）坐在警车内，离开日本神奈川县相模原市的一所警署，被押送至检察机关。 （美联社档案照片）</em></p>
-
-日本对两名死囚执行绞刑，其中一人是2016年在一家安养院持刀杀害19名残障人士的植松圣（Satoshi Uematsu）。
-
-法新社报道，日本法务部长山下贵司星期一（12月28日）在记者会上说：“经过最审慎的考虑后，我下令对这两人执行死刑。”
-
-这是日本自今年8月以来首次执行死刑，也是高市早苗内阁去年上台以来的第二次。
-
-现年36岁的植松圣曾在东京西南部相模原市的涉案安养院工作。这起案件是日本死亡人数最多的大规模杀人案之一。植松圣抱持残障人士会给人带来不幸的歧视性观念，也是这起案件震惊日本社会的原因之一。
-
-山下贵司说：“那些突然被夺去生命的受害者所经历的痛苦、恐惧和煎熬，是无法估量的。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/63e8eb20bd5e55787e41e72dcf96192d5e748f7572aa3f440f80a0de255304e0?w=800&ssl=1&quality=75"></div><p align="center"><em>八年前诱杀九人 日本网络杀人魔正法</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/327d6ccaf8a5018ba988be9a27dcecfa2b47bbbfa492a8cd3876e9ee401d5bc3?w=800&ssl=1&quality=75"></div><p align="center"><em>冤狱半世纪 日本死囚重审无罪</em></p>
-
-“遇难者家属以及那些将至亲托付给这家安养院的人所承受的悲痛，令人难以想象。”
-
-植松圣从未否认自己涉及这起命案，但他的律师辩称，他患有与吸食大麻有关的“精神障碍”。
-
-另一名被处决的死囚西山省三（Shozo Nishiyama）曾因抢劫杀人罪服刑，1992年在假释期间再度犯下同类罪行。
-
-山下贵司说，西山省三因欠下巨额赌债，出于“极度自私的动机”，与他人合谋勒死一名独居老人，犯罪情节尤其恶劣。
-
-日本和美国是七国集团（G7）中仅有的两个保留死刑的国家。日本民众普遍支持死刑，政府2024年的一项调查显示，83%的受访者认为死刑“无可避免”。
-
-日本通常以绞刑执行死刑，死囚往往到行刑当天清晨才获通知。
-
-日本上一次执行死刑是在今年8月，一名男子因2009年在大阪一家弹珠机店纵火，造成五人死亡而被处以绞刑。
-
-標籤：日本、死刑
-
-
----
-### 黑客通过供应商入侵三星电子 员工个资外泄
-
-*2026-12-28 10:46｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b5b98ce7aaa40641c177084b51817541647a1cdc52c1fbdefba610bcc87ca4a4?w=800&ssl=1&quality=75"></div><p align="center"><em>三星电子是韩国在网络安全方面投入最多的企业。 （路透社）</em></p>
-
-韩国一名国会议员透露，黑客通过入侵三星电子一家供应商的系统，攻破这家晶片制造商的云端系统，导致员工个人资料外泄。
-
-路透社星期一（12月28日）报道，韩国国会议员金炯渊（Kim Hyung-yun）引述政府网络安全机构的资料说，黑客利用从供应商窃取的三星电子系统安全证书，入侵三星电子负责晶片业务的设备解决方案（Device Solutions，简称DS）部门，窃取超过1600个电话号码和145名员工的姓名。
-
-金炯渊指出，黑客日益频繁地将与大型企业集团有业务往来的公司作为攻击目标，以绕过大企业的安全防护措施。
-
-他说，即使是韩国网络安全开支最高的企业三星电子，也未能阻止黑客通过供应商发动的攻击。
-
-韩国个人信息保护委员会接获三星电子的通报后，已对这起事件展开调查。三星电子说，公司正等待调查结果。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe15321463b88e3f06c1c6b5c496d50b06cb89d60d098dc4c5610f9af8f09c90?w=800&ssl=1&quality=75"></div><p align="center"><em>Coinbase遭黑客攻击 估计超过8000万美元资产被盗取</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe8a82cd50131682e4d522860761974a62659ef7ea79e2dea45c7e787cfb97e7?w=800&ssl=1&quality=75"></div><p align="center"><em>消息：黑客用AI攻击逾50家中国第三方支付机构</em></p>
-
-今年以来，韩国越来越多金融、电信和公共机构遭遇手法日益复杂的网络攻击。韩国计划加重对网络犯罪的刑罚，并利用人工智能（AI）应对网络攻击。
-
-標籤：韩国、三星、黑客、网络攻击、资料外泄、网络安全

@@ -46,7 +46,7 @@ A local business and animal refuge in the tiny town of Silverton is facing closu
 
 
 ---
-### Live: US launches 'precision strike' against Cuba, Trump says
+### Live: US launches 'precision strike' against Cuba
 
 *2026-12-28 07:22｜Georgie Hewson and Tessa Flemming*
 

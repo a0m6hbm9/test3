@@ -130,7 +130,7 @@ Updated 10 hrs ago, 11:39 am
 
 Published 27 December 2026 1:10 pm
 
-Updated 11 hrs ago, 9:59 am
+Updated 12 hrs ago, 9:59 am
 
 澳洲今個風季首個熱帶氣旋即將形成，預料將登陸沿岸地區，當局呼籲居民做好防範措施。
 
@@ -298,7 +298,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 27 December 2026 11:27 am
 
-Updated 11 hrs ago, 10:08 am
+Updated 12 hrs ago, 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 

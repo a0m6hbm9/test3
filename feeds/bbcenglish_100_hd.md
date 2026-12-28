@@ -1,6 +1,6 @@
 ### Why has the US struck Cuba and what do we know so far?
 
-*2026-12-28 10:11*
+*2026-12-28 10:28*
 
 Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
 
