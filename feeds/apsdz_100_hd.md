@@ -2,7 +2,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F56a03997fda21e2684abdf79285e4e66.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/56a03997fda21e2684abdf79285e4e66.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔——据共和国总统府发表的一份声明称，共和国总统、武装力量最高统帅兼国防部长阿卜杜勒马吉德·特本先生今天周一主持召开了一场专门打击跨境走私的工作会议，会上作出了严厉决定，以遏制已对国民经济造成损害的“失血”现象。
 
@@ -12,7 +12,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b293b4707b6e20f573e6f73b3628bfbc.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
 
@@ -24,7 +24,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F54c2f528e82c9181e4fbe1c6118d535e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/54c2f528e82c9181e4fbe1c6118d535e.webp?w=1200&ssl=1&quality=75"></div>
 
 阿尔及尔——共和国总统阿卜杜勒马吉德·特本先生于周日对发生在兄弟国家突尼斯共和国境内的一起交通事故表示悲痛。该事故涉及阿尔及尔穆卢迪亚足球俱乐部 (MCA) 的球迷，并导致其中一名球迷不幸遇难。总统向遇难者家属、俱乐部及其球迷表示诚挚的哀悼。
 

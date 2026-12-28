@@ -934,17 +934,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-国际
-
-14/12/2026 04:23 PM
+*2026-12-14 16:23｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
@@ -958,55 +948,7 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-KEYWORDS
-
-9h ago
-
-10h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2647927#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 
 ---
@@ -1230,13 +1172,15 @@ SOURCE: YYForce Inc.
 ---
 ### Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
-*2026-12-18 18:24*
+*2026-12-18 18:24｜BERNAMA*
 
-_Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物_
+Parabilis Medicines 启动 Zolucatetide 治疗硬
 
-_PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布_
+Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物
 
-_Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来_ _——_ _三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物_
+PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布
+
+Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来 —— 三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物
 
 马萨诸塞州剑桥市, Dec 18 (Bernama) -- Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克素来无成药性的靶点，为重疾患者开发卓越药物。该公司今日宣布启动 PEDESTAL 试验，这是其首个全球 3 期注册临床试验，旨在评估 zolucatetide 对硬纤维瘤患者的疗效。Zolucatetide 是该公司的核心在研 Helicon® 药物，也是首个且唯一直接抑制 β-catenin:TCF 相互作用（这一相互作用此前极难靶向）的药物。
 
@@ -1254,11 +1198,7 @@ Zolucatetide 还表现出良好的安全性和耐受性特征，治疗相关不�
 
 Zolucatetide 已获得 FDA 授予的用于治疗硬纤维瘤的快速通道资格和罕用药资格。1/2 期试验目前仍在进行中，研究人员正持续对硬纤维瘤患者进行随访，并评估 zolucatetide 在其他由 Wnt/β-catenin 信号通路异常驱动的疾病中的疗效，这些疾病包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及多种其他类型的肿瘤。
 
-关于硬纤维瘤
-
 硬纤维瘤是起源于结缔组织的局部浸润性软组织肿瘤，具有侵袭性且易复发，常导致慢性疼痛、活动受限、身体畸形和器官功能障碍。据估计，仅在美国就有约 30,000 名硬纤维瘤患者，其中约 11,000 人正在接受积极治疗；放眼全球，巨大的治疗需求亟待满足。硬纤维瘤通常发生于年轻人，以女性为主，许多患者需要长期或间歇性治疗。Wnt/β-catenin 通路激活突变是硬纤维瘤的致病驱动因子，但目前尚无获批疗法能够直接靶向该疾病的潜在生物学机制。
-
-关于 Zolucatetide
 
 Zolucatetide 是一款处于研究阶段的同类首创药物，也是目前唯一能够直接抑制 β-catenin 与 T 细胞因子 (TCF) 家族转录因子之间相互作用的药物。这种相互作用已被基因研究证实是多种癌症及其他严重疾病的驱动因子，但长期以来一直被认为是无成药性的靶点。Zolucatetide 依托 Parabilis 公司的 Helicon® 肽平台开发，旨在通过直接靶向 Wnt/β-catenin 通路中的关键下游节点——β-catenin，阻止致病基因的激活。该方法有望解决 Wnt/β-catenin 信号通路异常问题，而不受导致通路激活的上游 APC 或 β-catenin 突变的影响，从而有可能克服针对该通路更上游环节的治疗方法所存在的一项关键局限。
 
@@ -1268,8 +1208,6 @@ Zolucatetide 的疗效目前正在接受一项 1/2 期临床试验 ( NCT05919264
 
 Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克长期被认为无成药性且具有重要生物学意义的靶点，为重疾患者开发卓越药物。该公司开创了一类新型 α-螺旋肽——Helicons®，能够调节传统药物历来无法触及的细胞内蛋白。该公司的核心在研药物 zolucatetide 是首个且唯一直接抑制 β-catenin:TCF 相互作用的药物。这种相互作用是 Wnt/β-catenin 通路的核心节点，数十年来一直令药物研发人员束手无策。目前对 zolucatetide 疗效开展评估的研究项目包括一项针对硬纤维瘤的 3 期临床试验，以及一项针对多种其他 Wnt/β-catenin 驱动型疾病（包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及其他罕见和常见实体瘤适应症）的 1/2 期临床试验。除 zolucatetide 外，Parabilis 还在推进后续的 β-catenin 降解剂项目，并继续开发基于 Helicon 平台、针对其他难以攻克靶点的项目，包括前列腺癌中的 ERG 和变构 ARON。公司相信，这些药物有望为患者的生活带来重大改变。如需了解更多信息，请浏览 www.parabilismed.com 或在 LinkedIn 上关注我们。
 
-前瞻性陈述
-
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的“前瞻性陈述”。除历史事实外，所有陈述均为前瞻性陈述。这些陈述包括但不限于关于以下内容的明示或暗示陈述：zolucatetide 治疗硬纤维瘤的 PEDESTAL 3 期临床试验的设计、受试者招募、开展情况及时间安排（包括预计于 2029 年公布的主要试验结果）；我们与美国 Food and Drug Administration (FDA) 就注册临床开发的剂量和给药方案、试验设计和主要终点进行的沟通；zolucatetide 正在进行的 1/2 期试验，包括对受试者的持续随访；zolucatetide 的潜在治疗获益、安全性、耐受性和差异化优势，以及其扩大潜在获益患者群体的潜力；快速通道资格和罕用药资格的潜在益处；zolucatetide 在其他适应症（包括 FAP、ACP、HCC 和其他 Wnt 驱动型肿瘤）中的开发；我们的战略、计划和目标。
 
 “预期”、“相信”、“继续”、“可能”、“估计”、“期望”、“打算”、“或许”、“计划”、“潜在”、“预测”、“预计”、“应该”、“目标”、“将”、“会”等词和类似的表达方式旨在识别前瞻性陈述，尽管并非所有前瞻性陈述都包含这些识别词。
@@ -1278,7 +1216,11 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 如需进一步了解这些风险及其他相关风险，请参阅我们截至 2026 年 9 月 30 日的季度报告（10-Q 表格）中的“Risk Factors”章节，以及我们随后向美国证券交易委员会提交的文件。本新闻稿中包含的任何前瞻性陈述仅代表截至本新闻稿发布之日的情况。除非法律要求，无论是由于新信息、未来事件或其他原因，我们均不承担更新或修改任何前瞻性陈述的义务。
 
-联系人
+投资者联系人 Kristen Kelleher investors@parabilismed.com
+
+SOURCE: Parabilis Medicines, Inc.
+
+標籤：news malaysia
 
 
 ---
@@ -1362,43 +1304,19 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 ---
 ### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
 
-*2026-12-17 19:16*
+*2026-12-17 19:16｜BERNAMA*
+
+AWING 深耕越南十年后战略焕新，推出
 
 越南河内, Dec 17 (Bernama) -- 在进入越南市场十年之际，Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 正式发布全新品牌定位：“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），并同步推出由四大商业解决方案与两大技术平台构成的六大解决方案生态体系。这套生态体系旨在增强消费者互动、优化营销活动，同时推动业务增长。
-
-从位置定向广告，到真实世界智能
 
 如今，企业越来越希望根据消费者的实际行为触达他们，因此，把数字化数据与真实世界触点打通，已成为一项关键竞争优势。品牌既要触达合适的受众，也要读懂消费者所处的具体情境，并把每一次互动转化为可衡量的业务成果。
 
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
-六大解决方案，助力品牌实现业务增长
-
 AWING 的生态体系由四大商业解决方案构成：
 
-* AWING Location-Based Intelligence（位置定向智能）： 通过场景化广告和广泛的场所网络，帮助各品牌根据消费者的位置和真实世界情境触达目标人群。 * AWING Retail Media & Activation（零售媒体与激活）： 借助产品试用、优惠券、促销等零售激活手段，将营销传播与店内购物行为打通。 * AWING Measurement（效果衡量）： 通过到店访问、品牌提升、转化情况及对销售的影响，衡量营销活动效果。 * AWING Insights（洞察）： 提供有关消费者行为、市场趋势和地理位置的深度数据与分析，为品牌制定战略提供支持。
-
-支撑上述解决方案的是两大技术平台： * AWING Network（网络）： 连接并规范线下场所网络、基础设施及现实场景中的广告资源。 * AWING Ads Manager（广告管理平台）： 为大规模位置定向广告活动提供智能规划、管理、监测和优化服务。
-
-六大解决方案共同构成一个综合生态体系，涵盖消费者研究、触点选择、媒体执行、店内激活和效果衡量。两大技术平台则提供基础设施，支撑资源连接、运营标准化和规模化部署。
-
-通过战略合作，构建长期价值
-
-AWING 将合作视为增长战略的关键驱动力。公司旨在整合在线下场所、基础设施、技术和执行方面各具优势的合作伙伴，拓展自身网络，并为多个利益相关方创造价值。
-
-谈及这一方向， AWING 首席执行官 Vu Thanh Cong 先生表示 ：“每个合作伙伴都拥有自己的优势、经验和目标。但只要我们找到共同利益，就能创造出远超任何一方单独行动所能实现的价值和机遇。”
-
-AWING 的全新定位和六大解决方案生态体系，标志着公司在越南发展十年后进入下一阶段。在位置定向广告业务的基础上，AWING 正不断拓展自身在数据、技术和合作伙伴关系方面的能力，致力于连接实体世界与业务增长，让营销活动更加贴合消费者行为，并带来可衡量的业务成果。
-
-关于 AWING
-
-Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 是越南移动位置定向广告领域的先行企业。以“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长）为定位，AWING 整合数据、技术、线下场所网络及合作伙伴资源，帮助企业触达消费者、增强互动并提升业务表现。
-
-官网： https://awing.vcn/en
-
-媒体联系信息 Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 电子邮箱： contact@awing.vn
-
-SOURCE: Viet Nam AWING Technologies and Media Joint Stock Company --BERNAMA
+標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
 
 ---

@@ -20,6 +20,14 @@
 
 立委(民)王義川說：「現在中央就是禮拜三黨才會公布名單啊，後續的想法，這個都是黨在決定的。」立委補選戰鼓未響，地方已經先行布局，最後由誰出線，就等黨中央最後拍板。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109655.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116630.jpg&q=75"></div>
@@ -48,6 +56,14 @@
 
 除了普發現金，何欣純也把交通改革，列為上任後的首要市政急事之一，但交通、財政兩大局長懸缺，能否順利落實選前政見，將會是何欣純上任後的新挑戰。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116588.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612253115887.jpg&q=75"></div>
@@ -58,27 +74,13 @@
 
 
 ---
-### 台南「耶誕老人屋」掀打卡潮　屋主不堪亂象無奈拆 - 生活
-
-*2026-12-27 09:05｜華視新聞網*
-
-台南「耶誕老人屋」掀打卡潮 屋主不堪亂象無奈拆
-
-台南有一處「耶誕老人屋」，氛圍十足變身民眾打卡熱點，不過也衍伸交通亂象。
-
-台南安平一處民宅外牆爬滿了「充氣耶誕老人」，原來這是屋主為了滿足女兒的耶誕願望布置的，不過意外變成了民眾的打卡好去處，卻也產生停車亂象，民眾大聲聊天也造成住戶困擾，對此，屋主曾經多次喊話勸導但成效不彰，原先規劃展示到農曆年前，只好提前在26日熄燈全數裝飾拆除。
-
-標籤：台南、亂象、房屋、耶誕老人、打卡
-
-
----
 ### 116年度租金補貼元旦開放受理　「2新規」一次看 - 生活
 
 *2026-12-28 11:24｜華視新聞網*
 
 116年度租金補貼元旦開放受理 「2新規」一次看
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div><p align="center"><em>示意圖 / 資料照</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a5/1f/52/25/a51f5225757d55d70633138f4623eeda.webp"></div><p align="center"><em>示意圖 / 資料照</em></p>
 
 為減輕租屋族居住負擔，內政部國土管理署持續推動擴大租金補貼專案計畫，並針對單身青年、新婚家庭、育有未成年子女家庭及經濟或社會弱勢族群提供加碼支持。116 年度租金補貼將自明（116）年 1 月 1 日上午 9 時起至 12 月 31 日下午 5 時止開放受理，符合舊戶帶入條件的既有核定戶，由系統直接帶入申請，無須重新提出申請，相關申請資格規定、應備文件及受理進度，可至300億元中央擴大租金補貼專區查詢( https://has.nlma.gov.tw/house300e/ )，讓租屋家庭的補貼支持不中斷。
 
@@ -88,7 +90,15 @@
 
 國土署最後表示，為持續強化租屋族居住安全， 明年起一般民眾無論新、舊戶均需承租合法房屋 ， 建物必須完成建物保存登記或有相關合法證明文件，且具房屋稅籍，才能申請租金補貼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611193102938.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611193102938.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
 
@@ -96,31 +106,109 @@
 
 
 ---
-### 藍委鄭正鈐國會辦公室遭搜索　國民黨團批：「光速」辦在野、「龜速」辦綠 - 政治
+### 2027新北跨河煙火交通管制出爐　捷運淡水站步行3分鐘直達會場 - 生活
 
-*2026-12-28 11:25｜華視新聞網*
+*2026-12-28 11:45｜華視新聞網*
 
-藍委鄭正鈐國會辦公室遭搜索 國民黨團批：「光速」辦在野、「龜速」辦綠
+2027新北跨河煙火交通管制出爐 捷運淡水站步行3分鐘直達會場
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/de/40/fc/02/de40fc0252544cdb1d8a4bf8d010e4c1.webp"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
 
-國民黨立委鄭正鈐的國會辦公室今(28)日上午遭檢調搜索，新北地檢署稍早證實指揮偵辦，但因案件仍在執行中，詳細案情不便透露。國民黨立法院團書記長許宇甄則開嗆，司法偵辦在野黨的速度非常迅速，可是針對執政黨候選人的案件卻「龜速」處理，呼籲司法能夠毋枉毋縱、公正辦案。
+迎接2027年，新北歲末盛事「閃耀新北1314跨河煙火」將於12月31日晚間8點27分施放長達13分14秒、展演範圍逾2公里的超廣角煙火。今年因應活動場域移至淡水金色水岸，新北市政府公布周邊交通管制及疏運措施，並建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場。
 
-檢調今上午搜索國民黨籍新竹市立委鄭正鈐的國會辦公室，據了解。他本人並未在辦公室內。立法院則表示，係依法及立法院往例由檢方通知院方後，派員陪同配合，基於偵查不公開，院方對詳細案情並無所悉。
+<div align="center"><img src="https://www.cts.com.tw/data/images/96/c2/8a/69/96c28a694d80d63473d66cc21024e9c7.webp"></div>
 
-國民黨立法院團書記長許宇甄表示，黨團一貫主張司法應該公正、毋枉毋縱，也希望司法能夠依據事證辦理，必須有事證才能繼續偵辦，在還沒有任何事證之前，就應該依據無罪推定的原則。
+新北市政府表示，為維護活動期間行人安全及交通順暢，12月31日下午4點至晚間11點，淡水中正路（淡水老街）、公明街及環河道路將實施交通管制，規劃為行人徒步區，除救護等緊急車輛外，汽、機車禁止進入；自行車於中正路開放牽行，其餘管制路段禁止進入，周邊道路亦可能受到影響，請用路人配合現場交通指揮及改道標示，並預留交通管制及散場疏運時間。
 
-許宇甄也嗆，從九合一選舉到現在，司法偵辦在野黨的速度非常迅速，可是對於執政黨候選人所涉及的各項檢舉，到現在卻沒有看到相關的偵辦。針對在野黨候選人的案件，用「光速」的速度辦理；可是針對執政黨候選人的案件卻「龜速」處理，這是大部分民眾都無法認同的。
+汽車管制時間為晚間8點至11點，中正路（中正路一段往淡江大橋沙崙路口沿線）禁止左（迴）轉，周邊相關交叉路口亦禁止左轉併入淡水市區車流；腳踏車部分，下午4點至晚間10點淡江大橋上游側（近煙火施放）禁止腳踏車進入，下游側（近漁人碼頭）請牽行上橋。
 
-許宇甄強調，希望執政黨能夠針對這個部分好好反省、檢討，也希望司法能夠毋枉毋縱、公正辦案。
+考量活動周邊停車空間有限，建議民眾搭乘大眾運輸前往會場，捷運淡水信義線至「淡水站」，出站後步行約3分鐘即可抵達活動會場，因應煙火結束後的大量散場人潮，捷運淡水站將自晚間8點20分起至活動結束實施出口分流管制，1號出口開放進、出站，2號出口僅供出站，3號出口僅供進站，散場民眾請依現場指標及工作人員引導。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2a%2Fc7%2F2e%2Fff%2F2ac72effa088c11216582f924c224122.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/79/3c/1d/1c793c1d5ee8ea9c281e889ea89db46e.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F96%2F96%2F13%2Fea%2F969613eaf285de2ef36639b4e4e428f5.webp&q=75"></div>
+公車部分，配合當日交通管制，593路公車於下午4點至晚間11點將取消單邊停靠「電力公司（滬尾漁港）」、「郵局（滬尾偕醫館）」、「馬偕花園（客船碼頭）」、「福佑宮（渡船頭）」、「金色水岸口」及「淡水區農會」等6處站位，實際管制時間將視現場狀況調整，請搭乘民眾留意公車改道及站位異動資訊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116508.jpg&q=75"></div>
+下午3點至晚間10點，YouBike「輕軌漁人碼頭站」、「淡江大橋橋管中心」及「淡水轉運站」暫停營運，新北河濱自行車淡水租借站於下午4點後停止提供借車服務；八里端亦將視停車場容量與人流狀況，啟動道路封閉與車輛管制措施，請民眾配合現場告示牌面、警義交及工作人員指揮。
 
-標籤：立委、國民黨、搜索、鄭正鈐
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F79%2F13%2F36%2F45%2F79133645d6042c357884d2a318778b9b.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa5%2F1f%2F52%2F25%2Fa51f5225757d55d70633138f4623eeda.webp&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/2a/c7/2e/ff/2ac72effa088c11216582f924c224122.webp"></div>
+
+標籤：淡水、煙火、跨年、交通管制
+
+
+---
+### 統促黨滲透全台宮廟！南崁五福宮被點名　廟方澄清：絕無此事 - 生活
+
+*2026-12-28 17:05｜華視新聞網*
+
+統促黨滲透全台宮廟！南崁五福宮被點名 廟方澄清：絕無此事
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div><p align="center"><em>(圖/翻攝自 南崁五福宮開臺玄壇元帥 臉書)</em></p>
+
+國安調查報告揭露，統促黨長期透過安排黨員和幹部擔任宮廟職務等方式，利用宗教進行統戰，相關名單涵蓋新北、桃園、新竹、苗栗、彰化、雲林、嘉義、台南及花蓮等9縣市、一共25個宗教據點。其中被點名的桃園南崁五福宮今(28)日發出聲明澄清，「絕無此事」。
+
+週刊報導指出，統促黨組織觸角延伸至地方宗教界，相關宗教據點遍及全台9個縣市，共計25處，包括香火鼎盛的雲林北港朝天宮、嘉義新港奉天宮都被點名。其中，位於桃園市蘆竹區五福路的南崁五福宮，被指有統促黨謝玄黨部主委林吟謚擔任顧問。
+
+對此，南崁五福宮今發出嚴正澄清聲明，針對媒體報導指出，統促黨將組織觸角深入宗教據點，並點名桃園市南崁五福宮由謝玄黨部主委林吟謚擔任顧問一事，「本宮在此嚴正澄清：絕無此事！」
+
+南崁五福宮說明，目前宮內有 41 名顧問，包含 35 名里長顧問與 6 名廟務顧問，名單中並無「林吟謚」此人。全體幹部皆不認識林吟謚，外界傳聞其擔任本宮顧問一職實屬誤會。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107585.jpg"></div>
+
+標籤：統戰、宮廟、統促黨、南崁五福宮
+
+
+---
+### 修繕僅7個月！新竹高鐵台鐵空橋又封閉　通勤族喊苦 - 生活
+
+*2026-12-28 13:00｜華視新聞網*
+
+修繕僅7個月！新竹高鐵台鐵空橋又封閉 通勤族喊苦
+
+連接新竹高鐵站和台鐵六家車站之間的空橋，今年5月底才剛完成修繕工程，沒想到才用不到7個月，26日又因要進行地磚工程再次封閉通廊，讓不少轉乘的通勤族好無奈。因原本只要步行1、2分鐘就能輕鬆轉乘，現在空橋封閉，旅客只能繞行車站外圍，轉乘時間從原本不到2分鐘，可能增加到10分鐘以上，讓不少通勤族大喊不方便，更質疑空橋怎麼才剛修好又要修了。對此，台鐵回覆，具體封閉時間仍在和廠商協調中。
+
+空橋被圍起來無法通行，讓轉乘高鐵和台鐵的旅客，實在好無奈，因為這座橋修了又修，但還是沒修好。用三角錐和連接桿，圍出好幾塊區域，空橋地面頻繁進行修繕工程，讓當地通勤的民眾直呼，簡直就是障礙賽，現在更慘了直接完全不能走。
+
+民眾說：「滿不方便的，尤其是像那種比如說他們要推輪椅啊，或者是那些使用無障礙部分的民眾，可能會更加不方便，因為有時候時間就很趕了，那你到了之後可能又發現，欸在施工，那時間可能就趕不上搭車。」
+
+民眾VS.記者說：「有時候都是接剛剛好的時間，(所以你現在變成要繞一圈走下去)，對對對對對。」
+
+民眾急匆匆趕著要走，因為轉車時間要拉更長了，這座空橋是連接新竹高鐵站，和台鐵六家車站的空中廊道，走空橋可以直接從車站2樓轉乘，只要步行約150-200公尺1-2分鐘就能轉車，但空橋封閉後，乘客要先下1樓出口，再沿著外圍人行道繞行，之後還要上2樓轉乘，步行距離約450-600公尺，如果加上下樓時間，大概要花約10-13分鐘，轉乘時間多出超過10分鐘。
+
+事實上這座空橋，今年3到5月才剛施工完畢，沒想到才用不到7個月，12月開始陸續有局部修繕，到了26日更是直接封閉不能走，民眾痛批部分班次高鐵轉乘時間已相當緊迫，如今又遇上通道施工，要每日往返的通勤旅客該如何順利銜接，目前台鐵官方表示，還在跟廠商協調中。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110002.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609283083895.jpg"></div>
+
+標籤：新竹、台鐵、高鐵、封閉、空橋
 
 
 ---
@@ -170,7 +258,7 @@
 
 學童對紅肉種紅龍果感到十分新奇，並喜愛其清爽甜脆的口感。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F66%2F24%2F4f%2Fc566244f3a4c5bbf716ee47ee69b4201.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc5%2F66%2F24%2F4f%2Fc566244f3a4c5bbf716ee47ee69b4201.webp&q=75"></div>
 
 為結合供餐與食農教育，校方營養規劃教師運用農業部提供的教材，向學童介紹臺灣紅龍果的生產特色與營養成分。紅龍果含有水分及膳食纖維，紅肉種果肉並具有天然甜菜色素；透過教材解說與實際品嚐，讓日本學童從認識產地、觀察果肉色澤到體驗風味，增加對不同水果的認識，豐富校園飲食教育內容。
 
@@ -182,11 +270,11 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2F40%2F68%2F22%2F9c4068227c710787b6ebc8ced4473e02.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2Fd2%2Fa0%2F8a%2F4fd2a08a7564d6a58d9504e7f4d1bcc6.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2Fd2%2Fa0%2F8a%2F4fd2a08a7564d6a58d9504e7f4d1bcc6.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610143089572.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116570.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116570.jpg&q=75"></div>
 
 標籤：紅龍果
 
@@ -218,9 +306,17 @@
 
 2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fde%2F93%2F93%2F5b%2Fde93935bb76e08d0a3a77e4232cd5e39.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612283116694.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612283116694.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612283116689.jpg&q=1"></div>
 
@@ -250,7 +346,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F0d%2F16%2F50%2F15%2F0d165015a7b5f8be0e8ed7069fc02556.webp&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -323,6 +419,14 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 宜蘭縣代理縣長林茂盛說：「從我們腳所踏的土地，到我們呼吸的空氣，那從大海到我們的這一個平原，甚至到高山，都是我們在場館理面，所佈置的相關的內容。」
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/kQXU8RV3d0Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/nWtSeql3wx0/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/PNZWZ0EUoVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/u0abL6BNpIA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 

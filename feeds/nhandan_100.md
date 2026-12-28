@@ -2516,7 +2516,7 @@ IGV是一种无人驾驶的智能运输设备，可自动控制并运送货物�
 
 *2026-12-26 15:08｜更新：2026-12-26 22:08｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD/a2.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHZ2jq5f74O2c2pPTVHQ4bD/a2.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月26日上午，越南政府总理黎明兴在河内出席建设部2026年工作总结暨2027年工作任务部署会议，要求重点发展战略性交通基础设施和现代物流体系，加快推进重点项目建设，强化区域和国际互联互通，提升国家竞争力，为经济增长注入新动力。
 

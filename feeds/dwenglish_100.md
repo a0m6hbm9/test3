@@ -2,7 +2,7 @@
 
 *2026-12-28 19:26*
 
-After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak counterpart Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.
+After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.
 
 標籤：News
 

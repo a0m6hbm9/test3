@@ -56,7 +56,7 @@
 
 在保持通关活动稳定的同时，广宁市注重提升各力量间的协同配合效率，严格管控出入境活动，严厉打击走私和商业欺诈，并大力推进口岸区域行政审批制度改革。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG_MK2qQKLyQk83cAXg2fDR71ApUNVRfZwCnysbhnCiMrtSH7x22ugNpQESiQXxunJkLy2cmDeRwD4h8Nc5dxEua14reGLWyqB8x19-iowuEb3YZySUj6o4TgCWoJbKZDLfn3xQ2Ww-QuftGNzW7GqSv5IFH_Afy-St6GrC18Bbt4lScxWEXZWYU2DNp4uo0pgaKzV69w8pADnOibJG_hbk0xTD6h-yxnEyyrGCoqMDCIMnnLKo1L-jA-V1O3bJDN39jbI91-P-hYcxCoAsyQggHcpSw68AJxDF28QP8hnqZQ/bo-phan-tiep-nhan-giai-quyet-tthc-tap-trung-tai-cua-khau-bac-luan-ii-khai-truong-di-vao-hoat-dong-tu-ngay-13-6-2026-tao-thuan-loi-cho-cac-doanh-nghiep-thuc-hien-thu-tuc-xuat-nhap-canh-xuat-nhap-khau-20261227.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG_MK2qQKLyQk83cAXg2fDR71ApUNVRfZwCnysbhnCiMrtSH7x22ugNpQESiQXxunJkLy2cmDeRwD4h8Nc5dxEua14reGLWyqB8x19-iowuEb3YZySUj6o4TgCWoJbKZDLfn3xQ2Ww-QuftGNzW7GqSv5IFH_Afy-St6GrC18Bbt4lScxWEXZWYU2DNp4uo0pgaKzV69w8pADnOibJG_hbk0xTD6h-yxnEyyrGCoqMDCIMnnLKo1L-jA-V1O3bJDN39jbI91-P-hYcxCoAsyQggHcpSw68AJxDF28QP8hnqZQ/bo-phan-tiep-nhan-giai-quyet-tthc-tap-trung-tai-cua-khau-bac-luan-ii-khai-truong-di-vao-hoat-dong-tu-ngay-13-6-2026-tao-thuan-loi-cho-cac-doanh-nghiep-thuc-hien-thu-tuc-xuat-nhap-canh-xuat-nhap-khau-20261227.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 北仑二桥区域集中行政手续受理与办理点自2026年6月13日起正式揭牌运行，为企业办理出入境及进出口手续提供了便利。
 
@@ -202,7 +202,7 @@
 
 在完善硬件配套的同时，运营机制同样备受重视。按照建议方案，“山歌之乡一日游”项目将由大翼合作社或选定的服务团队统筹协调，参与接待的农户与民间艺人按服务人次获得报酬。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH9X4lEac9JhHqs5z61sy8KRbIX0PV2liqicwxCg4uAwA/58-20261227.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH9X4lEac9JhHqs5z61sy8KRbIX0PV2liqicwxCg4uAwA/58-20261227.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 富有山子族特色的传统民居为山歌之乡发展体验式旅游开辟了新空间
 
@@ -636,7 +636,7 @@
 
 广宁市人民委员会副主席武氏梅英表示，近年来，越南广宁与中国广西密切配合，在经贸、旅游、文化及人文交流等领域取得了务实的合作成效。在这一合作关系中，文化、艺术与旅游发挥着尤为重要的作用，是连接民心与民心的桥梁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri%2Fvt1.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri/vt1.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 由音乐家德郑作曲、黎自明填越南语词、梁天宇填中文词的歌曲《友谊之河》，在歌手玉河、乔明的深情演绎以及小提琴独奏和舞蹈团的配合下，拉开了晚会的帷幕。
 
@@ -654,7 +654,7 @@
 
 这场文艺演出是一场文化色彩与艺术心灵的盛会，成为一座稳固的文化桥梁，助力两地友好合作关系不断向纵深发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2FLyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ%2Fvt3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ/vt3.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 文艺演出在两国歌手共同唱响的《广宁—广西友谊之歌》中圆满落幕。
 
@@ -2572,7 +2572,7 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 无论是搭配糯米饭、越式蒸粉卷，还是佐酒小酌，墨鱼饼都别具风味。刚出锅的墨鱼饼金黄热腾，蘸上少许辣椒鱼露或辣椒酱，再配上一小撮香草，更是鲜香可口。如今在广宁，几乎家家户户办喜宴都少不了这道佳肴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.baoquangninh.vn%2Fimages%2F4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4%2F1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfjb7zh2_7t-bV9a_unyIBTzqplIli7zGZ3JDa5SUHxRL2wc3DK8dBGfAwb3cEEbgg9VQxStPAFJ6KLOqj-P81SwmVLwUtcneNsAWJhBAvI0BKZaM9SYb-2YlHITju8YQ61P7Htrr16FIlTAhNtpKp4/1796111681928-1502084405356562099-4577866785801237228-39fdb8645eb3a7e79e1816104844d0cc.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 一桌极具先安风味的特色佳肴。
 

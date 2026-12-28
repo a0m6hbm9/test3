@@ -10,7 +10,7 @@
 
 Published 28 December 2026 6:00 pm
 
-Updated 8 hrs ago, 10:18 pm
+Updated 9 hrs ago, 10:18 pm
 
 澳洲廣播公司 (ABC) 報道，中國企業嵐橋集團 (Landbridge) 已向設於美國華盛頓的國際投資爭端解決中心 (ICSID) 提出仲裁申請，指控澳洲政府違反國際規則。
 
@@ -172,7 +172,7 @@ Updated 21 hrs ago, 9:59 am
 
 Published 27 December 2026 12:31 pm
 
-Updated 20 hrs ago, 10:13 am
+Updated 21 hrs ago, 10:13 am
 
 澳洲一名博士研究生可能發現至今最有力的暗星系 (Dark Galaxy) 候選天體之一。暗星系是一種神秘星系，據推測幾乎不含任何恆星。
 
@@ -300,7 +300,7 @@ Supré 於 1984 年在雪梨創立，澳洲全國各地設有數十間門市。�
 
 Published 27 December 2026 11:27 am
 
-Updated 20 hrs ago, 10:08 am
+Updated 21 hrs ago, 10:08 am
 
 芬蘭周五表示，兩日前在該國領空擊落的飛行物，「極有可能」是俄羅斯巡航導彈。這是俄烏戰事爆發以來，北歐及波羅的海地區首宗有報告同類攔截事件。
 

@@ -1,3 +1,23 @@
+### The South American bug keeping Queensland waterways weed-free
+
+*2026-12-28 19:44｜Joshua McIntosh*
+
+In large water tanks on an empty lot in Brisbane's north, scientists are breeding weevils to keep an invasive weed from spreading.
+
+標籤：Invasive Species、Aquatic Weeds
+
+
+---
+### Students to be taught most subjects in 'lost' Indigenous language
+
+*2026-12-28 19:37｜Claire Simmonds*
+
+From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales.
+
+標籤：Aboriginal Language、Indigenous Culture
+
+
+---
 ### Buying a second-hand electric vehicle? Here's what to look for
 
 *2026-12-28 19:18｜James Purtill*
@@ -223,23 +243,3 @@ Multiple Airnorth flights coming in and out of the Northern Territory have been 
 A local business and animal refuge in the tiny town of Silverton is facing closure due to falling tourist numbers in the region.
 
 標籤：Rural and Remote Communities、Travel and Tourism、Tourism and Leisure Industry、Small Businesses
-
-
----
-### US launches 'precision strike' against Cuba - as it happened
-
-*2026-12-28 07:22｜Georgie Hewson and Tessa Flemming*
-
-President Donald Trump says US forces have launched a "precision strike" against Cuba, destroying a military facility and shipyard in Havana. Look back on our coverage.
-
-標籤：Unrest, Conflict and War、World Politics
-
-
----
-### Protesters rally against Tasmanian salmon farms using antibiotics
-
-*2026-12-28 06:51｜Lucy MacDonald*
-
-Tasmanians concerned about the use of antibiotics on salmon farms have shared their concerns at a protest on Hobart's waterfront.
-
-標籤：Fishing and Aquaculture Industry、Environmental Management

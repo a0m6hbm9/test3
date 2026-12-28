@@ -24,7 +24,7 @@ Trump says the US struck a naval facility in Havana after days of speculation th
 ---
 ### Macron and UN say US strikes on Cuba violated international law
 
-*2026-12-28 17:05*
+*2026-12-28 19:39*
 
 Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 
@@ -232,7 +232,7 @@ BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plu
 ---
 ### McParland hat-trick helps Northampton past Quins
 
-*2026-12-28 19:09*
+*2026-12-28 19:47*
 
 Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.
 
@@ -242,4 +242,4 @@ Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try
 
 *2026-12-28 19:25*
 
-Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
+Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.

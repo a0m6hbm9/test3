@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-28T19:25:37+00:00</updated>
+  <updated>2026-12-28T19:47:10+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -43,12 +43,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o</id>
     <title>Macron and UN say US strikes on Cuba violated international law</title>
-    <updated>2026-12-28T17:05:14+00:00</updated>
+    <updated>2026-12-28T19:39:18+00:00</updated>
     <content type="html"><![CDATA[<p>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o"/>
     <summary>Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.</summary>
-    <published>2026-12-28T17:05:14+00:00</published>
+    <published>2026-12-28T19:39:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm755z9y31plo</id>
@@ -303,21 +303,21 @@
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo</id>
     <title>McParland hat-trick helps Northampton past Quins</title>
-    <updated>2026-12-28T19:09:33+00:00</updated>
+    <updated>2026-12-28T19:47:10+00:00</updated>
     <content type="html"><![CDATA[<p>Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo"/>
     <summary>Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.</summary>
-    <published>2026-12-28T19:09:33+00:00</published>
+    <published>2026-12-28T19:47:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o</id>
     <title>Everton owners at heart of crisis - but Moyes must also take blame</title>
     <updated>2026-12-28T19:25:37+00:00</updated>
-    <content type="html"><![CDATA[<p>Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
+    <content type="html"><![CDATA[<p>Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o"/>
-    <summary>Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.</summary>
+    <summary>Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.</summary>
     <published>2026-12-28T19:25:37+00:00</published>
   </entry>
 </feed>
