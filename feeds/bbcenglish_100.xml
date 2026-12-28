@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-27T23:01:46+00:00</updated>
+  <updated>2026-12-27T23:45:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,24 @@
     <published>2026-12-27T22:57:46+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cx2447z85m8do</id>
+    <title>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</title>
+    <updated>2026-12-27T23:05:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cx2447z85m8do"/>
+    <summary>Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.</summary>
+    <published>2026-12-27T23:05:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo</id>
     <title>Beau Greaves makes history as first woman to reach last 16 of World Darts Championship</title>
-    <updated>2026-12-27T22:35:16+00:00</updated>
+    <updated>2026-12-27T23:45:03+00:00</updated>
     <content type="html"><![CDATA[<p>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo"/>
     <summary>Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.</summary>
-    <published>2026-12-27T22:35:16+00:00</published>
+    <published>2026-12-27T23:45:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo</id>
@@ -121,16 +131,6 @@
     <published>2026-12-27T22:04:40+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
-    <title>Man charged with murder of teen stabbed in Eltham</title>
-    <updated>2026-12-27T15:14:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv8eedpjkle5o"/>
-    <summary>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.</summary>
-    <published>2026-12-27T15:14:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd773pyq2pyo</id>
     <title>Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year</title>
     <updated>2026-12-26T23:51:05+00:00</updated>
@@ -169,6 +169,16 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o"/>
     <summary>BBC Sport takes a look at five under-the-radar players in the Women's Super League.</summary>
     <published>2026-12-27T08:35:14+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv8eedpjkle5o</id>
+    <title>Man charged with murder of teen stabbed in Eltham</title>
+    <updated>2026-12-27T15:14:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv8eedpjkle5o"/>
+    <summary>Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.</summary>
+    <published>2026-12-27T15:14:10+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3y0085rxvlko</id>
@@ -231,16 +241,6 @@
     <published>2026-12-27T19:27:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvrllk3l9598o</id>
-    <title>Investigation launched after Royal Navy warship HMS Glasgow took on water</title>
-    <updated>2026-12-27T10:29:17+00:00</updated>
-    <content type="html"><![CDATA[<p>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvrllk3l9598o"/>
-    <summary>BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.</summary>
-    <published>2026-12-27T10:29:17+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
     <title>Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026</title>
     <updated>2026-12-24T00:09:06+00:00</updated>
@@ -281,6 +281,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/ck86634eg437o</id>
+    <title>Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope</title>
+    <updated>2026-12-27T23:21:56+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/ck86634eg437o"/>
+    <summary>Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.</summary>
+    <published>2026-12-27T23:21:56+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro</id>
     <title>'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?</title>
     <updated>2026-12-27T23:01:46+00:00</updated>
@@ -289,16 +299,6 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro"/>
     <summary>Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.</summary>
     <published>2026-12-27T23:01:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo</id>
-    <title>Disasi defiant, Tzolis struggles - Palace v Arsenal ratings</title>
-    <updated>2026-12-27T21:09:17+00:00</updated>
-    <content type="html"><![CDATA[<p>How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo"/>
-    <summary>How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.</summary>
-    <published>2026-12-27T21:09:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro</id>
@@ -311,16 +311,6 @@
     <published>2026-12-27T21:11:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo</id>
-    <title>A rare win - but who rated highest for Man Utd against Nottm Forest?</title>
-    <updated>2026-12-27T21:30:23+00:00</updated>
-    <content type="html"><![CDATA[<p>Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo"/>
-    <summary>Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.</summary>
-    <published>2026-12-27T21:30:23+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo</id>
     <title>Woods wants to play majors in 2027 after 'long journey'</title>
     <updated>2026-12-27T22:11:59+00:00</updated>
@@ -329,5 +319,15 @@
     <link href="https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo"/>
     <summary>Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.</summary>
     <published>2026-12-27T22:11:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo</id>
+    <title>'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?</title>
+    <updated>2026-12-27T21:32:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo"/>
+    <summary>Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?</summary>
+    <published>2026-12-27T21:32:06+00:00</published>
   </entry>
 </feed>

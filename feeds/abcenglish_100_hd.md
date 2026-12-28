@@ -1,4 +1,44 @@
-### Breaking: Popovic departs as Socceroos coach
+### The island that is 'the nearest thing to utopia' is at a turning point
+
+*2026-12-27 23:37｜James Tugwell*
+
+Next to a former leper colony on an island that was once home to a punitive government-run reserve, some residents want to open their tropical paradise to tourism. But the locals are divided.
+
+標籤：Indigenous Culture、Travel and Tourism、History
+
+
+---
+### Grampians visitors asked to leave before Tuesday's catastrophic fire danger
+
+*2026-12-27 23:35｜Tyrone Dalton*
+
+Parks Victoria is asking all visitors and campers to leave park areas in the Wimmera and Mallee, including the Grampians (Gariwerd) National Park, ahead of catastrophic fire danger forecast on Tuesday.
+
+標籤：Fires、Emergency Services、Disaster and Emergency Response
+
+
+---
+### Catastrophic fire danger for Vic and SA as intense rain threatens north Qld
+
+*2026-12-27 23:25｜Scout Wallen*
+
+From catastrophic fire danger to a tropical low system, wild weather is expected across the country today and tomorrow.
+
+標籤：Fires、Storms
+
+
+---
+### Delayed paperwork leaves landmark WA town in limbo
+
+*2026-12-27 23:13｜Kimberley Putland*
+
+Six years after Dampier was meant to be transferred from Rio Tinto to the City of Karratha, the WA government continues to sit on the required approvals.
+
+標籤：Land Management、Sports Organisations、Clubs and Associations、Local Government、State and Territory Government
+
+
+---
+### Popovic departs as Socceroos coach
 
 *2026-12-27 23:07*
 
@@ -205,43 +245,3 @@ New modelling estimates the amount of overseas plastic washing up on Australian 
 Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.
 
 標籤：Accidents and Emergency Incidents
-
-
----
-### From Behemoth! to Primetime, our favourite soundtracks of 2026
-
-*2026-12-27 18:30｜Dan Golding, Meena Shamaly, Janine Marshman, Velvet Winter, and Al Newstead*
-
-Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.
-
-標籤：Soundtracks、Movies、Composers、Classical Music
-
-
----
-### Can you get 10/10 in our last history quiz for 2026?
-
-*2026-12-27 18:30*
-
-We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
-
-標籤：History
-
-
----
-### Get your finances back on track in 5 days, starting with Christmas debt
-
-*2026-12-27 18:30｜Jessica Irvine*
-
-Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 financial reset series. Today, we begin by creating a plan to clear your problematic debts.
-
-標籤：Personal Debt、Financial Planning
-
-
----
-### Seals die from sedation injury and netting at salmon farms
-
-*2026-12-27 18:18｜Adam Holmes*
-
-Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.
-
-標籤：Fishing and Aquaculture Industry

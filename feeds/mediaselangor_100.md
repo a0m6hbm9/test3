@@ -1,3 +1,35 @@
+### 加影精明巴士载客量达320万人次 KJ01路线以146万人次居冠
+
+*2026-12-28 00:00｜刘淑美*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F18fa805ac41385a0e52eb20d8631e7b1.jpg&q=75"></div><p align="center"><em>加影精明巴士载客量达320万人次 KJ01路线以146万人次居冠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F11%2F2d91c73df46dab4469aa1f7dc6ed264d.jpg&q=75"></div>
+
+（莎阿南2日讯）加影市议会（MPKJ）管辖区内共有4条精明巴士路线，从2020年至2026年6月累计载客量达320万零21人次，其中KJ01路线的载客量最高，达146万1279人次。
+
+加影市议会 辖下的4条精明巴士路线分别为KJ01（加影镇-加影综合巴士站）、KJ02（万宜火车站-万宜武吉皇冠城）、KJ03（敦胡先翁捷运站-敦霹雳路花园），以及KJ04（加影综合巴士站-万宜新镇）。
+
+除了KJ01路线载客量居首，KJ02路线也累计载客83万8509人次，其次为KJ03路线，载客量达68万5885人次，以及KJ04路线的19万8348人次。4条路线各有10辆巴士投入运作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fb6b80a418444e876631d9002fc856f65.jpg&q=75"></div>
+
+加影市议员陈狄源向《雪兰莪媒体》指出，目前尚无精明巴士路线途经双溪龙，当地居民主要依赖快捷通（Rapid KL）巴士服务。
+
+他说，根据市议会提供的乘客量数据，从双溪龙前往武吉杜贡（Bukit Dukung）捷运站的乘客较多。
+
+“据我了解，巴士班次约每15分钟一趟，但居民仍投诉巴士经常出现满载情况，导致部分人被迫改为开车出行，因此我们将进一步探讨有关情况，包括是否有必要增加巴士班次。”
+
+他指出，随着双溪龙一带发展日益蓬勃，人口持续增加，当地主要路口在交通高峰时段经常出现拥堵，因此，鼓励居民减少依赖私家车，改用公共交通，是缓解交通压力的方式之一，惟前提是必须提供完善且便捷的公共交通接驳服务。
+
+雪州精明巴士计划 的营运费用由地方政府及雪州政府共同承担，其中，KJ02路线的费用由地方政府负责，KJ01、KJ03及KJ04路线则由雪州政府承担。
+
+雪州政府2026年为有关计划拨出31万5324令吉，其余281万4132令吉80仙则由地方政府承担。
+
+標籤：MPKj、精明巴士、载客量
+
+
+---
 ### 总检察署阐明宪法规定 部长委任及国会解散须依程序
 
 *2026-12-27 12:08｜雪兰莪媒体团队*
@@ -874,7 +906,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 巴生甘榜布迪曼昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>【甘榜布迪曼土崩】已恢复电供 MBI评估情况采取紧急措施</em></p>
 
 （莎阿南26日讯）巴生甘榜布迪曼（Kampung Budiman）昨日发生土崩事故，导致部分道路受阻及电力供应中断，雪兰莪大臣机构（MBI）将于明日（27日）清晨展开清理及移除巨石工程，以恢复居民出入通道。
 
@@ -912,7 +944,7 @@ Aneka Walk是雪州发展机构（PKNS）在莎阿南第14区推动的SA Sentral
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=70"></div><p align="center"><em>甘榜布迪曼土崩巨石阻路 明早清理及移除</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div>
 
 （莎阿南26日讯）巴生甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam） 土崩事故巨石滚落 阻挡道路，雪兰莪大臣机构（MBI）已委任承包商，预计明早展开清理及移除巨石工程，以恢复道路通行。
 
@@ -1199,42 +1231,6 @@ Amcorp Mall的特色也吸引不少访客前来寻找特定商品，或与家人
 当局也将继续配合“乌雪便利营商”倡议，推动当地投资与经济发展。
 
 標籤：MPHS、雪州速度政策、就业机会
-
-
----
-### 分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景
-
-*2026-12-26 03:00｜Sheeda Fathil*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F11%2F08ada5f6d79bbf7bc6af26b7200788c2.jpg&q=75"></div><p align="center"><em>分析：雪大臣权力交接考验蓝眼团结 牵动希盟巫统合作前景</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F09%2F79eb13e2f4a7b7ae261b44397d8bbf73.jpg&q=75"></div>
-
-（莎阿南26日讯）政治分析员拿督西瓦慕鲁甘认为，雪兰莪州务大臣的更迭过程，将成为考验人民公正党内部团结的重要关卡。
-
-他提醒，若大臣职的权力交接过程，缺乏妥善安排，恐为党内的势力角逐开放空间，并引发外界对“党内出现分裂”的观感。
-
-他表示，公正党拥有稳固的政治基础，足以捍卫雪州大臣职，惟希望联盟也必须考虑各成员党之间的政治共识。
-
-他是针对雪州领导层权力交接的最新进展，发表评论时说：“（公正党）必须考虑各成员党之间的共识。更重要的是，有关人选必须能获得雪州立法议会多数议员的支持，并确保州政府行政稳定。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff730480ae31373925aaeac67ece65044.jpg&q=75"></div>
-
-此外，西瓦慕鲁甘说，这次的权力交接，也将考验希盟与巫统在雪州的合作关系，包括双方是否继续维持合作，或在选举来临前重新评估彼此的政治共识。
-
-他认为，尽管希盟在雪州议会仍占有多数议席的优势，但巫统作为州政府的政治合作伙伴，依然具有战略价值。
-
-他说，这项政治发展也将促使巫统，重新评估来届州选举前的政治策略及合作选项，包括加强基层组织力量，并重新赢回马来选民的信心。
-
-国阵主席拿督斯里阿末扎希于12月21日宣布， 国阵决定撤回 对团结政府的支持，并透露所有国阵部长及副部长将辞去内阁职务。
-
-他同时指出，国阵所有正副部长与巫统兼国阵主席达成共识，决定辞去内阁职务。
-
-随后，安华宣布昌明政府内阁改组，并委任 雪州大臣兼鹅唛区国会议员拿督斯里阿米鲁丁 出任首相署部长 。
-
-这是因为国家元首谕令政府 等待正式呈交辞职信 ，原因是部分原本表明有意辞职的部长及副部长，已同意继续留在政府服务。
-
-標籤：政治分析员、雪州大臣、公正党、国阵总辞、首相署部长
 
 
 ---

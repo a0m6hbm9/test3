@@ -174,28 +174,6 @@
 
 
 ---
-### 明年首季检讨内阁表现 阿邦佐要求交出实绩
-
-*2026-12-27 05:37｜Jeeridyne*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
-
-（古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
-
-砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，检讨工作将重点评估各部门在落实施政重点、工作目标及预期成果方面的进展，确保各部门履行职责，并按计划推进各项工作。
-
-他说，身为砂总理，他将全面监督各部门运作，确保各项政策、发展计划及措施得到有效协调和落实，并符合砂整体发展方向。
-
-阿邦佐哈里强调，新内阁成员的遴选经过审慎考量，兼顾族群平衡，确保砂多元族群获得公平代表。
-
-“委任新面孔及年轻成员，也体现砂政府对领导层新老交替及接班人培养的重视，确保砂在2030年及未来发展具有延续性。”
-
-他强调，年轻领袖将有机会累积经验、提升领导能力，为未来肩负更大责任做好准备，而资深内阁成员则可凭借丰富经验，为新一代领袖提供指导。
-
-阿邦佐哈里也要求所有内阁成员秉持廉正、尽责及问责精神，以果断领导、有效执行力及可衡量的施政成果，兑现对人民的承诺，不负人民所托。
-
-
----
 ### Fatimah, Kim Shin penasihat kementerian
 
 *2026-12-27 03:56｜Amirah Shawel*
@@ -217,6 +195,28 @@ Lee Kim Shin yang menerajui Kementerian Pengangkutan Sarawak sejak penubuhannya 
 Dalam pada itu, Abang Johari mengumumkan Ahli Dewan Undangan Negeri (ADUN) Kota Sentosa, Wilfred Yap Yao Sin sebagai Timbalan Speaker Dewan Undangan Negeri (DUN) Sarawak.
 
 “Saya juga berbesar hati untuk mengumumkan bahawa Ahli bagi N12, Kota Sontasa, Wilfred Yap akan dilantik sebagai Timbalan Speaker bagi Dewan Undangan Negeri Sarawak,” ujarnya.-TVS
+
+
+---
+### 明年首季检讨内阁表现 阿邦佐要求交出实绩
+
+*2026-12-27 05:37｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWatermark-5-3.png&q=75"></div>
+
+（古晋27日讯）新一届砂内阁的表现及施政成效，将于2027年第一季度接受检讨，以确保各部门落实既定目标，并以实际成果兑现对人民的承诺。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里今天在公布新一届砂内阁名单时指出，检讨工作将重点评估各部门在落实施政重点、工作目标及预期成果方面的进展，确保各部门履行职责，并按计划推进各项工作。
+
+他说，身为砂总理，他将全面监督各部门运作，确保各项政策、发展计划及措施得到有效协调和落实，并符合砂整体发展方向。
+
+阿邦佐哈里强调，新内阁成员的遴选经过审慎考量，兼顾族群平衡，确保砂多元族群获得公平代表。
+
+“委任新面孔及年轻成员，也体现砂政府对领导层新老交替及接班人培养的重视，确保砂在2030年及未来发展具有延续性。”
+
+他强调，年轻领袖将有机会累积经验、提升领导能力，为未来肩负更大责任做好准备，而资深内阁成员则可凭借丰富经验，为新一代领袖提供指导。
+
+阿邦佐哈里也要求所有内阁成员秉持廉正、尽责及问责精神，以果断领导、有效执行力及可衡量的施政成果，兑现对人民的承诺，不负人民所托。
 
 
 ---

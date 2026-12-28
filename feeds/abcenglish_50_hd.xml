@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-27T23:07:17+00:00</updated>
+  <updated>2026-12-27T23:37:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,73 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984</id>
+    <title>The island that is 'the nearest thing to utopia' is at a turning point</title>
+    <updated>2026-12-27T23:37:50+00:00</updated>
+    <author>
+      <name>James Tugwell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Next to a former leper colony on an island that was once home to a punitive government-run reserve, some residents want to open their tropical paradise to tourism. But the locals are divided.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984"/>
+    <summary>Next to a former leper colony on an island that was once home to a punitive government-run reserve, some residents want to open their tropical paradise to tourism. But the locals are divided.</summary>
+    <category term="Indigenous Culture"/>
+    <category term="Travel and Tourism"/>
+    <category term="History"/>
+    <published>2026-12-27T23:37:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004</id>
+    <title>Grampians visitors asked to leave before Tuesday's catastrophic fire danger</title>
+    <updated>2026-12-27T23:35:09+00:00</updated>
+    <author>
+      <name>Tyrone Dalton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Parks Victoria is asking all visitors and campers to leave park areas in the Wimmera and Mallee, including the Grampians (Gariwerd) National Park, ahead of catastrophic fire danger forecast on Tuesday.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"/>
+    <summary>Parks Victoria is asking all visitors and campers to leave park areas in the Wimmera and Mallee, including the Grampians (Gariwerd) National Park, ahead of catastrophic fire danger forecast on Tuesday.</summary>
+    <category term="Fires"/>
+    <category term="Emergency Services"/>
+    <category term="Disaster and Emergency Response"/>
+    <published>2026-12-27T23:35:09+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940</id>
+    <title>Catastrophic fire danger for Vic and SA as intense rain threatens north Qld</title>
+    <updated>2026-12-27T23:25:10+00:00</updated>
+    <author>
+      <name>Scout Wallen</name>
+    </author>
+    <content type="html"><![CDATA[<p>From catastrophic fire danger to a tropical low system, wild weather is expected across the country today and tomorrow.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940"/>
+    <summary>From catastrophic fire danger to a tropical low system, wild weather is expected across the country today and tomorrow.</summary>
+    <category term="Fires"/>
+    <category term="Storms"/>
+    <published>2026-12-27T23:25:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-28/dampier-land-transfer-leaves-town-in-limbo/107409712</id>
+    <title>Delayed paperwork leaves landmark WA town in limbo</title>
+    <updated>2026-12-27T23:13:12+00:00</updated>
+    <author>
+      <name>Kimberley Putland</name>
+    </author>
+    <content type="html"><![CDATA[<p>Six years after Dampier was meant to be transferred from Rio Tinto to the City of Karratha, the WA government continues to sit on the required approvals.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-28/dampier-land-transfer-leaves-town-in-limbo/107409712"/>
+    <summary>Six years after Dampier was meant to be transferred from Rio Tinto to the City of Karratha, the WA government continues to sit on the required approvals.</summary>
+    <category term="Land Management"/>
+    <category term="Sports Organisations"/>
+    <category term="Clubs and Associations"/>
+    <category term="Local Government"/>
+    <category term="State and Territory Government"/>
+    <published>2026-12-27T23:13:12+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028</id>
-    <title>Breaking: Popovic departs as Socceroos coach</title>
+    <title>Popovic departs as Socceroos coach</title>
     <updated>2026-12-27T23:07:17+00:00</updated>
     <content type="html"><![CDATA[<p>Tony Popovic will leave his role as Socceroos coach as he looks to "pursue a new opportunity in club football".
 </p>]]></content>
@@ -323,62 +388,5 @@
     <summary>Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.</summary>
     <category term="Accidents and Emergency Incidents"/>
     <published>2026-12-27T18:37:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/behemoth-hamnet-to-disclosure-day-the-best-soundtracks-of-2026/107529588</id>
-    <title>From Behemoth! to Primetime, our favourite soundtracks of 2026</title>
-    <updated>2026-12-27T18:30:00+00:00</updated>
-    <author>
-      <name>Dan Golding, Meena Shamaly, Janine Marshman, Velvet Winter, and Al Newstead</name>
-    </author>
-    <content type="html"><![CDATA[<p>Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/behemoth-hamnet-to-disclosure-day-the-best-soundtracks-of-2026/107529588"/>
-    <summary>Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.</summary>
-    <category term="Soundtracks"/>
-    <category term="Movies"/>
-    <category term="Composers"/>
-    <category term="Classical Music"/>
-    <published>2026-12-27T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632</id>
-    <title>Can you get 10/10 in our last history quiz for 2026?</title>
-    <updated>2026-12-27T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632"/>
-    <summary>We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.</summary>
-    <category term="History"/>
-    <published>2026-12-27T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/how-to-tackle-your-post-christmas-debt-hangover/107531006</id>
-    <title>Get your finances back on track in 5 days, starting with Christmas debt</title>
-    <updated>2026-12-27T18:30:00+00:00</updated>
-    <author>
-      <name>Jessica Irvine</name>
-    </author>
-    <content type="html"><![CDATA[<p>Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 financial reset series. Today, we begin by creating a plan to clear your problematic debts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/how-to-tackle-your-post-christmas-debt-hangover/107531006"/>
-    <summary>Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 financial reset series. Today, we begin by creating a plan to clear your problematic debts.</summary>
-    <category term="Personal Debt"/>
-    <category term="Financial Planning"/>
-    <published>2026-12-27T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390</id>
-    <title>Seals die from sedation injury and netting at salmon farms</title>
-    <updated>2026-12-27T18:18:47+00:00</updated>
-    <author>
-      <name>Adam Holmes</name>
-    </author>
-    <content type="html"><![CDATA[<p>Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390"/>
-    <summary>Fur seals are continuing to die at Tasmanian salmon farms from known risk factors, including sedation darts, net entanglement and being struck by vessels, according to documents obtained by the ABC.</summary>
-    <category term="Fishing and Aquaculture Industry"/>
-    <published>2026-12-27T18:18:47+00:00</published>
   </entry>
 </feed>

@@ -14,9 +14,17 @@ Donald Trump said the bill will damage the US relationship with China, but that 
 
 
 ---
+### Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
+
+*2026-12-27 23:05*
+
+Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
+
+
+---
 ### Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
 
-*2026-12-27 22:35*
+*2026-12-27 23:45*
 
 Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
 
@@ -86,14 +94,6 @@ Major cities including New York, Philadelphia and Washington are under flood wat
 
 
 ---
-### Man charged with murder of teen stabbed in Eltham
-
-*2026-12-27 15:14*
-
-Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
-
-
----
 ### Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year
 
 *2026-12-26 23:51*
@@ -123,6 +123,14 @@ Artists are adding to albums to keep us listening, but some critics question the
 *2026-12-27 08:35*
 
 BBC Sport takes a look at five under-the-radar players in the Women's Super League.
+
+
+---
+### Man charged with murder of teen stabbed in Eltham
+
+*2026-12-27 15:14*
+
+Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.
 
 
 ---
@@ -174,14 +182,6 @@ Lincolnshire Police say three people have been arrested in connection with the f
 
 
 ---
-### Investigation launched after Royal Navy warship HMS Glasgow took on water
-
-*2026-12-27 10:29*
-
-BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.
-
-
----
 ### Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026
 
 *2026-12-24 00:09*
@@ -214,19 +214,19 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope
+
+*2026-12-27 23:21*
+
+Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.
+
+
+---
 ### 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?
 
 *2026-12-27 23:01*
 
 Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.
-
-
----
-### Disasi defiant, Tzolis struggles - Palace v Arsenal ratings
-
-*2026-12-27 21:09*
-
-How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.
 
 
 ---
@@ -238,16 +238,16 @@ Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corn
 
 
 ---
-### A rare win - but who rated highest for Man Utd against Nottm Forest?
-
-*2026-12-27 21:30*
-
-Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.
-
-
----
 ### Woods wants to play majors in 2027 after 'long journey'
 
 *2026-12-27 22:11*
 
 Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his "long journey" back to the sport's elite level.
+
+
+---
+### 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?
+
+*2026-12-27 21:32*
+
+Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?

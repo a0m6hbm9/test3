@@ -4,7 +4,7 @@
 
 [Rti央廣新聞] 美聯社報導，美國總統川普(Donald Trump)27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案，但允許這...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e052ac87-59e8-480b-a721-56df16b3d4c8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案。 (檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe052ac87-59e8-480b-a721-56df16b3d4c8.jpg&q=75"></div><p align="center"><em>美國總統川普27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案。 (檔案照)</em></p>
 
 美聯社報導，美國總統川普(Donald Trump)27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案，但允許這項法案在明年1月1日自動成為法律。
 
@@ -40,7 +40,7 @@
 
 [Rti央廣新聞] 中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000016.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左右或以下低溫。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261226000016.jpg&q=75"></div><p align="center"><em>中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左右或以下低溫。</em></p>
 
 中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左右或以下低溫，其他地區也只有11至14度，請多添加衣物注意保暖，使用瓦斯及電暖器具時，請注意通風及用電安全。白天起隨著強烈大陸冷氣團減弱，各地氣溫將有較明顯回升，北部、東北部及東部高溫約18至20度，中南部及台東則可達21至23度；日夜溫差大，請留意氣溫變化，適時調整穿著。降雨方面，花東地區、西半部山區及恆春半島有零星短暫雨，其他地區為多雲；晚間起中層水氣增多，西半部地區也有零星短暫雨，晚歸建議攜帶雨具備用。
 
@@ -60,7 +60,7 @@
 
 [Rti央廣新聞] 美軍在加勒比海地區動作不斷，川普政府可能對鄰國古巴採取軍事行動。多位民主黨籍國會領袖及部分共和黨...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/82478357-5aad-403a-8df0-f642071ce1c3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>明年將任眾院議長的民主黨籍聯邦眾議員傑福瑞斯(Hakeem Jeffries)26日在X貼文表示，古巴人道危機必須處理，戰爭侵略不是答案。 (檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F82478357-5aad-403a-8df0-f642071ce1c3.jpg&q=75"></div><p align="center"><em>明年將任眾院議長的民主黨籍聯邦眾議員傑福瑞斯(Hakeem Jeffries)26日在X貼文表示，古巴人道危機必須處理，戰爭侵略不是答案。 (檔案照)</em></p>
 
 美軍在加勒比海地區動作不斷，川普政府可能對鄰國古巴採取軍事行動。多位民主黨籍國會領袖及部分共和黨籍議員齊聲反對，認為美國不應再發動另一場戰爭。
 
@@ -92,7 +92,7 @@
 
 [Rti央廣新聞] 塞爾維亞「學生名單」（Student List）運動宣布，他們所推出的總統候選人、貝爾格勒大學化學教授賽契奇...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/53609d17-6ef9-497f-8f91-c6580f572c8d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞爾維亞「學生名單」總統候選人賽契奇(Radomir Saicic)在27日舉行的總統選舉勝出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F53609d17-6ef9-497f-8f91-c6580f572c8d.jpg&q=75"></div><p align="center"><em>塞爾維亞「學生名單」總統候選人賽契奇(Radomir Saicic)在27日舉行的總統選舉勝出。</em></p>
 
 塞爾維亞「學生名單」（Student List）運動宣布，他們所推出的總統候選人、貝爾格勒大學化學教授賽契奇（Radomir Saicic）在27日舉行的總統選舉勝出。
 
@@ -2090,7 +2090,7 @@ Cyberattaque.org表示，瓦萊邦其他公共服務機構近來也成為目標�
 
 [Rti央廣新聞] 美國民眾在期中選舉後出現囤積武器與糧食飲水的現象。槍枝銷售激增反映出美國人對2027年的憂慮，包括對...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/88c07e41-ccf2-4d8b-979a-75901e7c81d0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>擔憂政治與AI不確定性，美國民眾增加買槍囤糧。圖為美國亞利桑那州販售槍枝的一家店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F88c07e41-ccf2-4d8b-979a-75901e7c81d0.jpg&q=75"></div><p align="center"><em>擔憂政治與AI不確定性，美國民眾增加買槍囤糧。圖為美國亞利桑那州販售槍枝的一家店。</em></p>
 
 美國民眾在期中選舉後出現囤積武器與糧食飲水的現象。槍枝銷售激增反映出美國人對2027年的憂慮，包括對華府政局可能動盪，以及AI進步恐超出人類控制範圍。
 
@@ -2122,7 +2122,7 @@ Axios新聞網報導，關注槍械新聞與政策的新聞網站The Reload主�
 
 [Rti央廣新聞] 美國持續收緊中國取得先進晶片之際，深度求索（DeepSeek）、月之暗面（Moonshot）等中國人工智慧（AI）...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9d41bb5d-5687-4f62-913e-fd6ddd87d484.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DeepSeek等中國AI公司與同業正深化合作，加速採用華為晶片進行AI研發。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9d41bb5d-5687-4f62-913e-fd6ddd87d484.jpg&q=75"></div><p align="center"><em>DeepSeek等中國AI公司與同業正深化合作，加速採用華為晶片進行AI研發。</em></p>
 
 美國持續收緊中國取得先進晶片之際，深度求索（DeepSeek）、月之暗面（Moonshot）等中國人工智慧（AI）公司與同業正深化合作，加速採用華為晶片進行AI研發。
 
@@ -2156,7 +2156,7 @@ DeepSeek也開源利用華為昇騰晶片來提升V4.1 Flash推論效率的軟�
 
 [Rti央廣新聞] 美國總統川普27日發文表示將頒布一道行政命令，禁止從美國匯款至索馬利亞。他在未提出證據下指控在美索...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d0b58e47-172d-47cb-8d89-5f4387d442e0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統川普27日發文表示將頒布一道行政命令，禁止從美國匯款至索馬利亞。(檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd0b58e47-172d-47cb-8d89-5f4387d442e0.jpg&q=75"></div><p align="center"><em>美國總統川普27日發文表示將頒布一道行政命令，禁止從美國匯款至索馬利亞。(檔案照)</em></p>
 
 美國總統川普27日發文表示將頒布一道行政命令，禁止從美國匯款至索馬利亞。他在未提出證據下指控在美索馬利亞人匯回國家的錢，常流入「罪犯、恐怖與激進份子」手中。
 
@@ -2178,7 +2178,7 @@ DeepSeek也開源利用華為昇騰晶片來提升V4.1 Flash推論效率的軟�
 
 [Rti央廣新聞] 隨外界日益擔心華府恐採軍事行動推翻古巴的共黨政府，加勒比海共同體（CARICOM）27日提出願居中斡旋古...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6636ab34-5901-4609-9bbb-a397d088ef07.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加勒比海共同體(CARICOM)27日提出願居中斡旋古巴與美國的談判。(圖:X@CARICOMorg)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6636ab34-5901-4609-9bbb-a397d088ef07.jpg&q=75"></div><p align="center"><em>加勒比海共同體(CARICOM)27日提出願居中斡旋古巴與美國的談判。(圖:X@CARICOMorg)</em></p>
 
 隨外界日益擔心華府恐採軍事行動推翻古巴的共黨政府，加勒比海共同體（CARICOM）27日提出願居中斡旋古巴與美國的談判。
 
@@ -2209,6 +2209,8 @@ DeepSeek也開源利用華為昇騰晶片來提升V4.1 Flash推論效率的軟�
 *2026-12-28 06:09｜鄭景懋*
 
 [Rti央廣新聞] 美國空軍委外的一項機密研究指出，美軍於伊朗戰爭初期在作戰規劃、目標鎖定及通聯方面有連串嚴重失誤，...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F1da2f949-7d51-4709-92ff-e483d0b8633b.jpg&q=75"></div><p align="center"><em>美國空軍委外的一項機密研究指出，美軍於伊朗戰爭初期在作戰規劃、目標鎖定及通聯方面有連串嚴重失誤。 (圖:AI生成)</em></p>
 
 美國空軍委外的一項機密研究指出，美軍於伊朗戰爭初期在作戰規劃、目標鎖定及通聯方面有連串嚴重失誤，直言若不解決這些問題，在面對中國等實力更強大對手時恐陷極度劣勢。
 
@@ -2246,7 +2248,7 @@ DeepSeek也開源利用華為昇騰晶片來提升V4.1 Flash推論效率的軟�
 
 [Rti央廣新聞] 近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hypersc...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/30f513f9-20d7-4923-b3ba-d134e74ad7ed.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「華爾街日報」報導，「科技7雄」原本在近幾年還是火熱話題，但已是過去；如今投資人將目光轉向AI超大型雲端業者。示意圖。 (圖:Pixabay)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F30f513f9-20d7-4923-b3ba-d134e74ad7ed.jpg&q=75"></div><p align="center"><em>「華爾街日報」報導，「科技7雄」原本在近幾年還是火熱話題，但已是過去；如今投資人將目光轉向AI超大型雲端業者。示意圖。 (圖:Pixabay)</em></p>
 
 近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。
 
@@ -2284,7 +2286,7 @@ Argent資本管理公司（Argent Capital Management）投資組合經理人艾�
 
 [Rti央廣新聞] 以色列銀行（Bank of Israel，央行）總裁雅隆（Amir Yaron）27日宣布請辭，表示將留任至2027年3月，使...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/48cf4630-6432-4b6f-8205-1d195004947d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列銀行(Bank of Israel，央行)總裁雅隆(Amir Yaron)27日宣布請辭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F48cf4630-6432-4b6f-8205-1d195004947d.jpg&q=75"></div><p align="center"><em>以色列銀行(Bank of Israel，央行)總裁雅隆(Amir Yaron)27日宣布請辭。</em></p>
 
 以色列銀行（Bank of Israel，央行）總裁雅隆（Amir Yaron）27日宣布請辭，表示將留任至2027年3月，使政府有時間任命繼任者並確保業務順利交接。
 
@@ -2312,7 +2314,7 @@ Argent資本管理公司（Argent Capital Management）投資組合經理人艾�
 
 [Rti央廣新聞] 黎巴嫩武裝組織「真主黨」（Hezbollah）執行委員會主席達穆什27日表示，以色列軍隊擊斃真主黨參謀長伊...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/640e38e3-36a4-4c11-a17b-f121f6f0148c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩武裝組織真主黨27日為參謀長伊薩舉行葬禮。伊薩本名是穆罕默德．阿里．夏夫。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F640e38e3-36a4-4c11-a17b-f121f6f0148c.jpg&q=75"></div><p align="center"><em>黎巴嫩武裝組織真主黨27日為參謀長伊薩舉行葬禮。伊薩本名是穆罕默德．阿里．夏夫。</em></p>
 
 黎巴嫩武裝組織「真主黨」（Hezbollah）執行委員會主席達穆什27日 表示，以色列軍隊擊斃真主黨參謀長伊薩，為黎巴嫩和中東區域帶來危險後果，矢言他的鮮血「不會白流」。
 
@@ -2440,7 +2442,7 @@ Argent資本管理公司（Argent Capital Management）投資組合經理人艾�
 
 2026-12-27 20:40(12-27 20:41更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0ecfdb84-9516-449c-af40-f85a66309a3a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0ecfdb84-9516-449c-af40-f85a66309a3a.jpg&q=75"></div>
 
 日本皇宮儀衛隊首度納入女性成員，預計明年1月2日皇宮新年一般參賀活動中首度亮相。(圖:皇宮警察本部)
 

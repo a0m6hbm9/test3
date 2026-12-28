@@ -4,7 +4,7 @@
 
 [Rti央廣新聞] 美聯社報導，美國總統川普(Donald Trump)27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案，但允許這...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/e052ac87-59e8-480b-a721-56df16b3d4c8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統川普27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案。 (檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fe052ac87-59e8-480b-a721-56df16b3d4c8.jpg&q=75"></div><p align="center"><em>美國總統川普27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案。 (檔案照)</em></p>
 
 美聯社報導，美國總統川普(Donald Trump)27日表示，他拒絕簽署更嚴格管制先進晶片出口的法案，但允許這項法案在明年1月1日自動成為法律。
 
@@ -40,7 +40,7 @@
 
 [Rti央廣新聞] 中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261226000016.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左右或以下低溫。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261226000016.jpg&q=75"></div><p align="center"><em>中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左右或以下低溫。</em></p>
 
 中央氣象署指出，昨晚(27日)至今天(28日)清晨各地天氣仍然寒冷，台南以北及宜蘭局部地區出現攝氏10度左右或以下低溫，其他地區也只有11至14度，請多添加衣物注意保暖，使用瓦斯及電暖器具時，請注意通風及用電安全。白天起隨著強烈大陸冷氣團減弱，各地氣溫將有較明顯回升，北部、東北部及東部高溫約18至20度，中南部及台東則可達21至23度；日夜溫差大，請留意氣溫變化，適時調整穿著。降雨方面，花東地區、西半部山區及恆春半島有零星短暫雨，其他地區為多雲；晚間起中層水氣增多，西半部地區也有零星短暫雨，晚歸建議攜帶雨具備用。
 
@@ -60,7 +60,7 @@
 
 [Rti央廣新聞] 美軍在加勒比海地區動作不斷，川普政府可能對鄰國古巴採取軍事行動。多位民主黨籍國會領袖及部分共和黨...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/82478357-5aad-403a-8df0-f642071ce1c3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>明年將任眾院議長的民主黨籍聯邦眾議員傑福瑞斯(Hakeem Jeffries)26日在X貼文表示，古巴人道危機必須處理，戰爭侵略不是答案。 (檔案照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F82478357-5aad-403a-8df0-f642071ce1c3.jpg&q=75"></div><p align="center"><em>明年將任眾院議長的民主黨籍聯邦眾議員傑福瑞斯(Hakeem Jeffries)26日在X貼文表示，古巴人道危機必須處理，戰爭侵略不是答案。 (檔案照)</em></p>
 
 美軍在加勒比海地區動作不斷，川普政府可能對鄰國古巴採取軍事行動。多位民主黨籍國會領袖及部分共和黨籍議員齊聲反對，認為美國不應再發動另一場戰爭。
 
@@ -92,7 +92,7 @@
 
 [Rti央廣新聞] 塞爾維亞「學生名單」（Student List）運動宣布，他們所推出的總統候選人、貝爾格勒大學化學教授賽契奇...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/53609d17-6ef9-497f-8f91-c6580f572c8d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞爾維亞「學生名單」總統候選人賽契奇(Radomir Saicic)在27日舉行的總統選舉勝出。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F53609d17-6ef9-497f-8f91-c6580f572c8d.jpg&q=75"></div><p align="center"><em>塞爾維亞「學生名單」總統候選人賽契奇(Radomir Saicic)在27日舉行的總統選舉勝出。</em></p>
 
 塞爾維亞「學生名單」（Student List）運動宣布，他們所推出的總統候選人、貝爾格勒大學化學教授賽契奇（Radomir Saicic）在27日舉行的總統選舉勝出。
 
